@@ -74,6 +74,7 @@ export default {
   'catalog.exercise.cable-glute-kickback': 'Kickbacks am Kabelzug',
   'catalog.exercise.standing-calf-raise': 'Wadenheben im Stehen',
   'catalog.exercise.seated-calf-raise': 'Wadenheben im Sitzen',
+  'catalog.exercise.machine-hip-abduction': 'Hüftabduktion sitzend am Gerät',
   'catalog.exercise.machine-hip-adduction': 'Hüftadduktion an der Maschine',
   'catalog.exercise.kettlebell-swing': 'Kettlebell-Swing',
   'catalog.exercise.plank': 'Unterarmstütz',

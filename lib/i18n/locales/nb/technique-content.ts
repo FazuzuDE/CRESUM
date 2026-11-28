@@ -847,6 +847,18 @@ export default {
     'Hvis føttene sklir, plasser dem på nytt.',
   'guide.seated-calf-raise.adaptation':
     'Sittende tåhev er tilpasset apparatet. Følg anvisningen for utløser og sikkerhetsstopp.',
+  'guide.machine-hip-abduction.scope':
+    'Før begge lårene utover sittende mot motstanden fra apparatet.',
+  'guide.machine-hip-abduction.setup.0':
+    'Velg en komfortabel startstilling. Støtt ryggen mot ryggstøtten, sett føttene på fotstøttene og plasser putene på utsiden av lårene rett over knærne.',
+  'guide.machine-hip-abduction.movement.0':
+    'Press lårene utover fra hoftene mens du puster ut. Ta en kort pause og før dem rolig tilbake mens du puster inn.',
+  'guide.machine-hip-abduction.checks.0':
+    'Hold bekkenet på setet, hendene på håndtakene og føttene på støttene.',
+  'guide.machine-hip-abduction.mistakes.0':
+    'Unngå å gynge med overkroppen, tvinge fram større utslag eller la vektmagasinet smelle.',
+  'guide.machine-hip-abduction.adaptation':
+    'Juster putene og bruk utløseren slik apparatets veiledning beskriver.',
   'guide.machine-hip-adduction.scope': 'Sittende hofteadduksjon i apparat.',
   'guide.machine-hip-adduction.setup.0':
     'Støtt føttene og ryggen. Velg en behagelig startbredde med innsiden av lårene mot putene.',

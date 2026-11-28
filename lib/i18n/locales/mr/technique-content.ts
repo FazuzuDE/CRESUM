@@ -696,6 +696,18 @@ export default {
   'guide.seated-calf-raise.mistakes.2': 'पाय घसरणे: पुन्हा ठेवा.',
   'guide.seated-calf-raise.adaptation':
     'बसलेल्या काफ तंत्राचे मशीनसाठी रूपांतर; लॉक उघडणे/सुरक्षा मशीनवरील सूचनांनुसार करा.',
+  'guide.machine-hip-abduction.scope':
+    'बसून मशीनच्या प्रतिकाराविरुद्ध दोन्ही मांड्या बाहेर नेणे.',
+  'guide.machine-hip-abduction.setup.0':
+    'सुरुवातीची सोयीची स्थिती निवडा. पाठ टेकवा, पाय आधारांवर ठेवा आणि पॅड गुडघ्यांच्या थोडे वर मांड्यांच्या बाहेरील बाजूस लावा.',
+  'guide.machine-hip-abduction.movement.0':
+    'श्वास सोडताना नितंबांच्या सांध्यांतून मांड्या बाहेर ढकला. क्षणभर थांबा आणि श्वास घेत हळू परत या.',
+  'guide.machine-hip-abduction.checks.0':
+    'श्रोणी आसनावर, हात हँडलवर आणि पाय आधारांवर ठेवा.',
+  'guide.machine-hip-abduction.mistakes.0':
+    'धड हलवू नका, हालचालीची व्याप्ती जबरदस्तीने वाढवू नका आणि वजनाच्या प्लेट्स आपटू देऊ नका.',
+  'guide.machine-hip-abduction.adaptation':
+    'पॅड आणि लॉक सोडण्याची यंत्रणा मशीनच्या सूचनांनुसार वापरा.',
   'guide.machine-hip-adduction.scope': 'बसून हिप अॅडक्शन मशीन.',
   'guide.machine-hip-adduction.setup.0':
     'पाय आणि पाठीला आधार द्या; आतल्या मांड्या पॅडला टेकवून आरामदायक सुरुवातीची रुंदी ठरवा.',

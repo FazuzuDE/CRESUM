@@ -65,6 +65,7 @@ export default {
   'catalog.exercise.cable-glute-kickback': 'Beinspark bakover i kabel',
   'catalog.exercise.standing-calf-raise': 'Stående tåhev',
   'catalog.exercise.seated-calf-raise': 'Sittende tåhev',
+  'catalog.exercise.machine-hip-abduction': 'Sittende hofteabduksjon i maskin',
   'catalog.exercise.machine-hip-adduction': 'Hofteadduksjon i apparat',
   'catalog.exercise.kettlebell-swing': 'Sving med kettlebell',
   'catalog.exercise.plank': 'Planke',

@@ -833,6 +833,18 @@ export default {
   'guide.seated-calf-raise.mistakes.2': 'Pies resbaladizos: reposicionamiento.',
   'guide.seated-calf-raise.adaptation':
     'Adaptación de la máquina de la técnica de caldo sentado; liberación de la máquina / seguridades siguen su cartel.',
+  'guide.machine-hip-abduction.scope':
+    'Apertura de ambos muslos en posición sentada contra la resistencia de la máquina.',
+  'guide.machine-hip-abduction.setup.0':
+    'Elige una posición inicial cómoda. Apoya la espalda y los pies; coloca las almohadillas por fuera de los muslos, justo por encima de las rodillas.',
+  'guide.machine-hip-abduction.movement.0':
+    'Abre los muslos desde las caderas al exhalar. Haz una pausa breve y vuelve despacio al inhalar.',
+  'guide.machine-hip-abduction.checks.0':
+    'Mantén la pelvis en el asiento, las manos en los agarres y los pies apoyados.',
+  'guide.machine-hip-abduction.mistakes.0':
+    'Evita balancear el tronco, forzar el recorrido o dejar que las placas golpeen.',
+  'guide.machine-hip-abduction.adaptation':
+    'Ajusta las almohadillas y usa el desbloqueo siguiendo las instrucciones de la máquina.',
   'guide.machine-hip-adduction.scope': 'Aducción de cadera sentado en máquina.',
   'guide.machine-hip-adduction.setup.0':
     'Sostén los pies y la espalda; establece un ancho de inicio cómodo con muslos interiores contra almohadillas.',

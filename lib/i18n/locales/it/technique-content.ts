@@ -830,6 +830,18 @@ export default {
   'guide.seated-calf-raise.mistakes.2': 'Piedi scivolati: riposizionamento.',
   'guide.seated-calf-raise.adaptation':
     'Adattamento a macchina della tecnica del polpaccio seduto; il rilascio/le sicurezze della macchina seguono il suo cartello.',
+  'guide.machine-hip-abduction.scope':
+    'Apertura di entrambe le cosce da seduti contro la resistenza della macchina.',
+  'guide.machine-hip-abduction.setup.0':
+    'Imposta una posizione iniziale comoda. Appoggia schiena e piedi e posiziona i cuscinetti all’esterno delle cosce, poco sopra le ginocchia.',
+  'guide.machine-hip-abduction.movement.0':
+    'Apri le cosce a partire dalle anche espirando. Fai una breve pausa e torna lentamente inspirando.',
+  'guide.machine-hip-abduction.checks.0':
+    'Tieni il bacino sul sedile, le mani sulle maniglie e i piedi sui supporti.',
+  'guide.machine-hip-abduction.mistakes.0':
+    'Evita di oscillare con il busto, forzare l’escursione o far sbattere i pesi.',
+  'guide.machine-hip-abduction.adaptation':
+    'Regola i cuscinetti e usa lo sblocco secondo le istruzioni della macchina.',
   'guide.machine-hip-adduction.scope':
     'Adduzione dell’anca da seduti alla macchina.',
   'guide.machine-hip-adduction.setup.0':

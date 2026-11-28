@@ -735,6 +735,18 @@ export default {
   'guide.seated-calf-raise.mistakes.2': 'Chân trượt: đặt lại.',
   'guide.seated-calf-raise.adaptation':
     'Điều chỉnh kỹ thuật nhón gót ngồi sang máy; cơ cấu mở khóa/an toàn theo bảng hướng dẫn.',
+  'guide.machine-hip-abduction.scope':
+    'Ngồi và đưa cả hai đùi ra ngoài chống lại lực cản của máy.',
+  'guide.machine-hip-abduction.setup.0':
+    'Chọn vị trí bắt đầu thoải mái. Tựa lưng, đặt bàn chân lên giá đỡ và để đệm áp vào mặt ngoài đùi ngay phía trên gối.',
+  'guide.machine-hip-abduction.movement.0':
+    'Thở ra khi đẩy hai đùi ra ngoài từ khớp hông. Dừng một nhịp rồi hít vào và từ từ trở về.',
+  'guide.machine-hip-abduction.checks.0':
+    'Giữ mông trên ghế, tay nắm tay cầm và chân trên giá đỡ.',
+  'guide.machine-hip-abduction.mistakes.0':
+    'Không đung đưa thân, ép biên độ hoặc để các tấm tạ va mạnh vào nhau.',
+  'guide.machine-hip-abduction.adaptation':
+    'Chỉnh đệm và dùng chốt nhả theo hướng dẫn của máy.',
   'guide.machine-hip-adduction.scope': 'Máy khép đùi ngồi.',
   'guide.machine-hip-adduction.setup.0':
     'Đỡ chân và lưng; đặt độ rộng ban đầu thoải mái với mặt trong đùi tựa đệm.',

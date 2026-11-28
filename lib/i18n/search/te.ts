@@ -259,6 +259,11 @@ export default {
       'kurchoni madamalu ettadam',
       'seated calf raise',
     ],
+    'machine-hip-abduction': [
+      'హిప్ అబ్డక్టర్ మెషిన్',
+      'తొడలు విప్పే యంత్రం',
+      'సీటెడ్ హిప్ అబ్డక్షన్',
+    ],
     'machine-hip-adduction': [
       'లోపలి తొడల మెషిన్',
       'lopali todala machine',

@@ -131,6 +131,11 @@ export default {
     ],
     'standing-calf-raise': ['gémeos em pé', 'elevações de calcanhares em pé'],
     'seated-calf-raise': ['gémeos sentado', 'elevações de calcanhares sentado'],
+    'machine-hip-abduction': [
+      'Máquina de abdutores',
+      'Abertura de pernas na máquina',
+      'Abdução da anca na máquina',
+    ],
     'machine-hip-adduction': ['adutora', 'adução de pernas na máquina'],
     'kettlebell-swing': ['swing com kettlebell', 'balanço com peso russo'],
     plank: ['prancha', 'prancha nos cotovelos'],

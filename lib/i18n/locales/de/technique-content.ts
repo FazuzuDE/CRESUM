@@ -1010,6 +1010,23 @@ export default flattenTechniqueText({
     adaptation:
       'Geräteanpassung der sitzenden Wadentechnik; Entriegelung und Sicherungen richten sich nach dem Geräteschild.',
   },
+  'machine-hip-abduction': {
+    scope:
+      'Beidseitiges Abspreizen der Oberschenkel im Sitzen gegen den Gerätewiderstand.',
+    setup: [
+      'Stelle eine angenehme Startposition ein. Lehne den Rücken an, setze die Füße auf die Ablagen und platziere die Polster außen an den Oberschenkeln knapp oberhalb der Knie.',
+    ],
+    movement: [
+      'Drücke beide Oberschenkel aus der Hüfte nach außen und atme aus. Halte kurz inne und kehre beim Einatmen langsam zurück.',
+    ],
+    checks: [
+      'Halte das Becken auf dem Sitz, die Hände an den Griffen und die Füße auf den Ablagen.',
+    ],
+    mistakes: [
+      'Vermeide Schwung, erzwungene Bewegungsweite und ein Aufschlagen des Gewichtsblocks.',
+    ],
+    adaptation: 'Stelle Polster und Entriegelung nach der Geräteanleitung ein.',
+  },
   'machine-hip-adduction': {
     scope: 'Adduktionsgerät im Sitzen.',
     setup: [

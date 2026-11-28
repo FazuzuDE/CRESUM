@@ -31,6 +31,7 @@ describe('canonical exercise metadata', () => {
               'lying-barbell-triceps-extension',
               'kettlebell-goblet-squat',
               'captains-chair-knee-raise',
+              'machine-hip-abduction',
               'hanging-straight-leg-raise',
             ].includes(id),
         )

@@ -224,6 +224,7 @@ describe('exercise asset specifications', () => {
             'seated-cable-row-close-neutral-v-handle',
             'kettlebell-goblet-squat',
             'captains-chair-knee-raise',
+            'machine-hip-abduction',
             'hanging-straight-leg-raise',
           ].includes(id),
       ),

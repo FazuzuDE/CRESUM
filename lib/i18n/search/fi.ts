@@ -241,6 +241,11 @@ export default {
       'pohjenousulaite istuen',
       'seated calf raise',
     ],
+    'machine-hip-abduction': [
+      'Loitontajalaite',
+      'Lonkan loitonnus laitteessa',
+      'Reisien loitonnus istuen',
+    ],
     'machine-hip-adduction': [
       'sisäreisilaite',
       'reisien lähennys laitteessa',

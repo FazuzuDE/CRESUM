@@ -78,6 +78,8 @@ export default {
     'Extension de hanche vers l’arrière à la poulie',
   'catalog.exercise.standing-calf-raise': 'Élévations des mollets debout',
   'catalog.exercise.seated-calf-raise': 'Élévations des mollets assis',
+  'catalog.exercise.machine-hip-abduction':
+    'Abduction des hanches assis à la machine',
   'catalog.exercise.machine-hip-adduction':
     'Adduction des hanches à la machine',
   'catalog.exercise.kettlebell-swing': 'Swing avec kettlebell',

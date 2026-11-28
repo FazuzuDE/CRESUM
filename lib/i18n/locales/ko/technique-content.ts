@@ -806,6 +806,18 @@ export default {
   'guide.seated-calf-raise.mistakes.2': '발이 미끄러짐: 위치를 다시 잡으세요.',
   'guide.seated-calf-raise.adaptation':
     '시티드 카프 동작을 머신에 맞게 조정했습니다. 잠금 해제와 안전장치는 해당 기구 안내를 따르세요.',
+  'guide.machine-hip-abduction.scope':
+    '앉아서 기구의 저항을 이기며 양쪽 허벅지를 바깥으로 벌립니다.',
+  'guide.machine-hip-abduction.setup.0':
+    '편안한 시작 위치를 정합니다. 등을 등받이에 대고 발을 받침에 올린 뒤, 패드가 무릎 바로 위 허벅지 바깥쪽에 닿게 합니다.',
+  'guide.machine-hip-abduction.movement.0':
+    '숨을 내쉬면서 고관절에서 허벅지를 바깥으로 벌립니다. 잠깐 멈춘 후 숨을 들이쉬며 천천히 돌아옵니다.',
+  'guide.machine-hip-abduction.checks.0':
+    '엉덩이를 좌석에 붙이고 손잡이를 잡으며 발은 받침에 둡니다.',
+  'guide.machine-hip-abduction.mistakes.0':
+    '몸통을 흔들거나 가동 범위를 억지로 늘리거나 무게판을 부딪치게 하지 않습니다.',
+  'guide.machine-hip-abduction.adaptation':
+    '패드와 잠금 해제 장치는 기구 안내에 따라 조절합니다.',
   'guide.machine-hip-adduction.scope': '앉아서 하는 힙 어덕션 머신입니다.',
   'guide.machine-hip-adduction.setup.0':
     '발과 등을 지지하고 허벅지 안쪽을 패드에 댄 채 편안한 시작 간격을 설정하세요.',

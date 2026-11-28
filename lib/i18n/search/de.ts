@@ -91,6 +91,11 @@ export default {
     'cable-glute-kickback': ['Kabel Kickbacks', 'Beinrückführen Kabel'],
     'standing-calf-raise': ['Wadenheben stehend', 'stehende Waden'],
     'seated-calf-raise': ['Wadenheben sitzend', 'sitzende Waden'],
+    'machine-hip-abduction': [
+      'Abduktorenmaschine',
+      'Beine spreizen am Gerät',
+      'Hüftabduktion am Gerät',
+    ],
     'machine-hip-adduction': ['Adduktorenmaschine', 'Beine zusammenführen'],
     'kettlebell-swing': ['Kettlebell Schwung', 'Kugelhantel Swing'],
     plank: ['Unterarmstütz', 'Planks'],

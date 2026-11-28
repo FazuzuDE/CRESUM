@@ -87,6 +87,11 @@ export default {
     'cable-glute-kickback': ['cable kickback', 'makara kalça tekme'],
     'standing-calf-raise': ['ayakta calf raise', 'ayakta baldır'],
     'seated-calf-raise': ['oturarak calf raise', 'oturarak baldır'],
+    'machine-hip-abduction': [
+      'Abdüktör makinesi',
+      'Bacak açma makinesi',
+      'Oturarak kalça açışı',
+    ],
     'machine-hip-adduction': ['adductor', 'iç bacak makinesi'],
     'kettlebell-swing': ['kettlebell swing', 'girya sallama'],
     plank: ['plank', 'dirsek plank'],

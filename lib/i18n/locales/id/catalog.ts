@@ -66,6 +66,8 @@ export default {
   'catalog.exercise.cable-glute-kickback': 'Kickback Bokong Kabel',
   'catalog.exercise.standing-calf-raise': 'Angkat Tumit Berdiri',
   'catalog.exercise.seated-calf-raise': 'Angkat Tumit Duduk',
+  'catalog.exercise.machine-hip-abduction':
+    'Abduksi pinggul duduk dengan mesin',
   'catalog.exercise.machine-hip-adduction': 'Adduksi Pinggul Mesin',
   'catalog.exercise.kettlebell-swing': 'Ayunan Kettlebell',
   'catalog.exercise.plank': 'Plank',

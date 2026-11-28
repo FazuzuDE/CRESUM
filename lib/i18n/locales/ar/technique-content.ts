@@ -696,6 +696,18 @@ export default {
   'guide.seated-calf-raise.mistakes.2': 'انزلاق القدمين: أعد وضعهما.',
   'guide.seated-calf-raise.adaptation':
     'تكييف رفع الكعبين جلوسًا للجهاز؛ التحرير ووسائل الأمان تتبع تعليماته.',
+  'guide.machine-hip-abduction.scope':
+    'إبعاد الفخذين إلى الخارج أثناء الجلوس ضد مقاومة الجهاز.',
+  'guide.machine-hip-abduction.setup.0':
+    'اضبط وضع بداية مريحًا. أسند ظهرك، وضع قدميك على الدعامتين، والوسادتين على جانبي الفخذين الخارجيين فوق الركبتين مباشرة.',
+  'guide.machine-hip-abduction.movement.0':
+    'ادفع الفخذين للخارج من مفصلي الورك مع الزفير. توقف قليلًا ثم عد ببطء مع الشهيق.',
+  'guide.machine-hip-abduction.checks.0':
+    'أبقِ الحوض على المقعد، واليدين على المقبضين، والقدمين على الدعامتين.',
+  'guide.machine-hip-abduction.mistakes.0':
+    'تجنب تأرجح الجذع أو إجبار مدى الحركة أو ارتطام ألواح الأوزان.',
+  'guide.machine-hip-abduction.adaptation':
+    'اضبط الوسادتين واستخدم آلية التحرير وفق تعليمات الجهاز.',
   'guide.machine-hip-adduction.scope': 'جهاز ضمّ الفخذين جلوسًا.',
   'guide.machine-hip-adduction.setup.0':
     'أسند القدمين والظهر؛ اضبط عرض بداية مريحًا وباطن الفخذين مقابل الوسائد.',

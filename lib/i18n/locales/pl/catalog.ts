@@ -76,6 +76,8 @@ export default {
   'catalog.exercise.cable-glute-kickback': 'Odwodzenie nogi w tył na wyciągu',
   'catalog.exercise.standing-calf-raise': 'Wspięcia na palce stojąc',
   'catalog.exercise.seated-calf-raise': 'Wspięcia na palce siedząc',
+  'catalog.exercise.machine-hip-abduction':
+    'Odwodzenie nóg w siadzie na maszynie',
   'catalog.exercise.machine-hip-adduction': 'Przywodzenie nóg na maszynie',
   'catalog.exercise.kettlebell-swing': 'Wymach kettlebellem',
   'catalog.exercise.plank': 'Deska',

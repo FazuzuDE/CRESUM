@@ -98,6 +98,11 @@ export default {
     'cable-glute-kickback': ['cable kickback', 'glute cable kick'],
     'standing-calf-raise': ['standing calves', 'standing calf raises'],
     'seated-calf-raise': ['seated calves', 'seated calf raises'],
+    'machine-hip-abduction': [
+      'Hip Abductor Machine',
+      'Outer Thigh Machine',
+      'Machine Hip Abduction',
+    ],
     'machine-hip-adduction': ['hip adductor machine', 'inner thigh machine'],
     'kettlebell-swing': ['KB swing', 'kettlebell swings'],
     plank: ['front plank', 'forearm plank'],

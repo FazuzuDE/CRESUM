@@ -22,17 +22,18 @@ const records = {
   muscle: muscleTaxonomy,
 };
 
-it.each(['treadmill-walking', 'upright-stationary-bike'] as const)(
-  'finds %s by its aliases in every locale',
-  (id) => {
-    for (const locale of Object.keys(localeRegistry) as AppLocale[]) {
-      const aliases = searchAliases[locale].exercise[id];
-      for (const alias of aliases) {
-        expect(ids(alias, locale)).toContain(id);
-      }
+it.each([
+  'treadmill-walking',
+  'upright-stationary-bike',
+  'machine-hip-abduction',
+] as const)('finds %s by its aliases in every locale', (id) => {
+  for (const locale of Object.keys(localeRegistry) as AppLocale[]) {
+    const aliases = searchAliases[locale].exercise[id];
+    for (const alias of aliases) {
+      expect(ids(alias, locale)).toContain(id);
     }
-  },
-);
+  }
+});
 
 it('preserves meaningful Devanagari marks across all interface languages', () => {
   expect(normalizeSearch('पैलॉफ')).toBe(

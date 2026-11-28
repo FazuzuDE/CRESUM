@@ -274,6 +274,11 @@ export default {
       'baith kar airiyan uthana',
       'seated calf raise',
     ],
+    'machine-hip-abduction': [
+      'ہپ ابڈکٹر مشین',
+      'بیرونی ران کی مشین',
+      'بیٹھ کر ہپ ابڈکشن',
+    ],
     'machine-hip-adduction': [
       'اندرونی رانوں کی مشین',
       'androoni raan ki machine',

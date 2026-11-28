@@ -853,6 +853,18 @@ export default {
     'Hvis fødderne glider, så placér dem igen.',
   'guide.seated-calf-raise.adaptation':
     'Siddende læghævning tilpasset maskine. Følg maskinens vejledning for lås og sikkerhedsstop.',
+  'guide.machine-hip-abduction.scope':
+    'Før begge lår ud til siden siddende mod maskinens modstand.',
+  'guide.machine-hip-abduction.setup.0':
+    'Vælg en behagelig startstilling. Støt ryggen mod ryglænet, sæt fødderne på fodstøtterne og placér puderne på ydersiden af lårene lige over knæene.',
+  'guide.machine-hip-abduction.movement.0':
+    'Pres lårene ud fra hofterne på en udånding. Hold en kort pause, og vend langsomt tilbage på en indånding.',
+  'guide.machine-hip-abduction.checks.0':
+    'Hold bækkenet på sædet, hænderne på håndtagene og fødderne på støtterne.',
+  'guide.machine-hip-abduction.mistakes.0':
+    'Undgå at rokke med overkroppen, forcere bevægeudslaget eller lade vægtstakken slå sammen.',
+  'guide.machine-hip-abduction.adaptation':
+    'Indstil puderne, og brug udløseren efter maskinens anvisninger.',
   'guide.machine-hip-adduction.scope': 'Siddende hofteadduktion i maskine.',
   'guide.machine-hip-adduction.setup.0':
     'Støt fødder og ryg. Vælg en behagelig startbredde med lårenes indersider mod puderne.',

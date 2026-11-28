@@ -82,6 +82,7 @@ export default {
   'cable-glute-kickback': 'cable-glute-kickback',
   'standing-calf-raise': 'standing-calf-raise',
   'seated-calf-raise': 'seated-calf-raise',
+  'machine-hip-abduction': 'machine-hip-abduction',
   'machine-hip-adduction': 'machine-hip-adduction',
   'kettlebell-swing': 'kettlebell-swing',
   'captains-chair-knee-raise': 'captains-chair-knee-raise',

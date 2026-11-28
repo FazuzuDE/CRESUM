@@ -187,6 +187,11 @@ export default {
       'sittande vadlyft',
       'tåhävningar sittande',
     ],
+    'machine-hip-abduction': [
+      'Abduktormaskin',
+      'Höftabduktion i maskin',
+      'Utåtpress med benen',
+    ],
     'machine-hip-adduction': [
       'insida lår i maskin',
       'adduktormaskin',

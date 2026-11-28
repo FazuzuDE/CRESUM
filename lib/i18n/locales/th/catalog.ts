@@ -62,6 +62,7 @@ export default {
   'catalog.exercise.cable-glute-kickback': 'เตะขาไปด้านหลังด้วยเคเบิล',
   'catalog.exercise.standing-calf-raise': 'ยืนเขย่งน่อง',
   'catalog.exercise.seated-calf-raise': 'นั่งเขย่งน่อง',
+  'catalog.exercise.machine-hip-abduction': 'กางสะโพกในท่านั่งด้วยเครื่อง',
   'catalog.exercise.machine-hip-adduction': 'หนีบขาด้วยเครื่อง',
   'catalog.exercise.kettlebell-swing': 'เหวี่ยงเคตเทิลเบล',
   'catalog.exercise.plank': 'แพลงก์',

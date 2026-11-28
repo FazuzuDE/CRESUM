@@ -111,6 +111,11 @@ export default {
     ],
     'standing-calf-raise': ['ஸ்டாண்டிங் கால்ஃப் ரேஸ்', 'standing calf raise'],
     'seated-calf-raise': ['சீட்டட் கால்ஃப் ரேஸ்', 'seated calf raise'],
+    'machine-hip-abduction': [
+      'இடுப்பு அப்டக்டர் இயந்திரம்',
+      'தொடைகளை விரிக்கும் இயந்திரம்',
+      'அமர்ந்த இடுப்பு அப்டக்ஷன்',
+    ],
     'machine-hip-adduction': ['ஹிப் அடக்ஷன் மெஷின்', 'hip adduction machine'],
     'kettlebell-swing': ['கெட்டில்பெல் ஊசலாட்டம்', 'kettlebell swing'],
     plank: ['முன்கை பிளாங்க்', 'forearm plank'],

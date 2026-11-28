@@ -477,6 +477,16 @@ export const exerciseLibrary = [
     movementPattern: 'isolation',
   }),
   exercise({
+    id: 'machine-hip-abduction',
+    name: 'Seated Hip Abduction (Machine)',
+    imageKey: 'machine-hip-abduction',
+    primaryMuscles: ['glutes'],
+    secondaryMuscles: [],
+    movementPattern: 'isolation',
+    measurement: 'repetitions',
+    equipment: ['machine'],
+  }),
+  exercise({
     id: 'machine-hip-adduction',
     name: 'Machine Hip Adduction',
     primaryMuscles: ['adductors'],

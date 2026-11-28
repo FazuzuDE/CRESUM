@@ -70,6 +70,8 @@ export default {
   'catalog.exercise.cable-glute-kickback': 'Patada de glúteo en polea',
   'catalog.exercise.standing-calf-raise': 'Elevación de talones de pie',
   'catalog.exercise.seated-calf-raise': 'Elevación de talones sentado',
+  'catalog.exercise.machine-hip-abduction':
+    'Abducción de cadera sentado en máquina',
   'catalog.exercise.machine-hip-adduction': 'Aducción de cadera en máquina',
   'catalog.exercise.kettlebell-swing': 'Balanceo con pesa rusa',
   'catalog.exercise.plank': 'Plancha abdominal',

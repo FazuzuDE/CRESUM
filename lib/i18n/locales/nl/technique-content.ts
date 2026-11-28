@@ -867,6 +867,18 @@ export default {
     'Je voeten glijden weg: zet je voorvoeten opnieuw stevig neer.',
   'guide.seated-calf-raise.adaptation':
     'De zittende kuitoefening is aangepast aan een toestel. Volg de aanwijzingen op het toestel voor de ontgrendeling en de veiligheidsvoorzieningen.',
+  'guide.machine-hip-abduction.scope':
+    'Beide bovenbenen zittend naar buiten bewegen tegen de weerstand van het toestel.',
+  'guide.machine-hip-abduction.setup.0':
+    'Kies een comfortabele startpositie. Steun met je rug tegen de leuning, zet je voeten op de steunen en plaats de kussens aan de buitenkant van de bovenbenen, net boven de knieën.',
+  'guide.machine-hip-abduction.movement.0':
+    'Duw de bovenbenen vanuit de heupen naar buiten terwijl je uitademt. Pauzeer kort en keer langzaam terug terwijl je inademt.',
+  'guide.machine-hip-abduction.checks.0':
+    'Houd je bekken op de zitting, je handen aan de handgrepen en je voeten op de steunen.',
+  'guide.machine-hip-abduction.mistakes.0':
+    'Vermijd schommelen, een geforceerde bewegingsuitslag en het laten neerkomen van de gewichtsstapel met een klap.',
+  'guide.machine-hip-abduction.adaptation':
+    'Verstel de kussens en gebruik de ontgrendeling volgens de handleiding.',
   'guide.machine-hip-adduction.scope':
     'Zittend de bovenbenen naar elkaar toe bewegen op een toestel.',
   'guide.machine-hip-adduction.setup.0':

@@ -74,6 +74,11 @@ export default {
     'cable-glute-kickback': ['slanci dietro cavo', 'kickback glutei'],
     'standing-calf-raise': ['polpacci in piedi', 'calf in piedi'],
     'seated-calf-raise': ['polpacci seduto', 'calf seduto'],
+    'machine-hip-abduction': [
+      'Macchina per abduttori',
+      'Abductor machine',
+      'Apertura delle gambe alla macchina',
+    ],
     'machine-hip-adduction': ['adduttori macchina', 'interno coscia'],
     'kettlebell-swing': ['slanci kettlebell', 'swing kettlebell'],
     plank: ['plank', 'ponte sugli avambracci'],

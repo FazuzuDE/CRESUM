@@ -641,6 +641,17 @@ export default {
   'guide.seated-calf-raise.mistakes.2': 'ถ้าเท้าลื่น ให้จัดหน้าเท้าให้มั่น',
   'guide.seated-calf-raise.adaptation':
     'ใช้เครื่องสำหรับท่านั่งเขย่ง ให้ปลดล็อกและตั้งนิรภัยตามป้ายเครื่อง',
+  'guide.machine-hip-abduction.scope': 'นั่งกางต้นขาทั้งสองออกต้านแรงของเครื่อง',
+  'guide.machine-hip-abduction.setup.0':
+    'ปรับตำแหน่งเริ่มต้นให้สบาย พิงพนัก วางเท้าบนที่รอง และให้แผ่นรองสัมผัสต้นขาด้านนอกเหนือเข่าเล็กน้อย',
+  'guide.machine-hip-abduction.movement.0':
+    'หายใจออกขณะดันต้นขาออกจากข้อสะโพก หยุดสั้น ๆ แล้วค่อย ๆ กลับพร้อมหายใจเข้า',
+  'guide.machine-hip-abduction.checks.0':
+    'ให้เชิงกรานแนบเบาะ มือจับด้าม และเท้าอยู่บนที่รอง',
+  'guide.machine-hip-abduction.mistakes.0':
+    'อย่าโยกลำตัว ฝืนช่วงการเคลื่อนไหว หรือปล่อยให้แผ่นน้ำหนักกระแทกกัน',
+  'guide.machine-hip-abduction.adaptation':
+    'ปรับแผ่นรองและใช้ตัวปลดล็อกตามคู่มือของเครื่อง',
   'guide.machine-hip-adduction.scope': 'นั่งหุบขาด้วยเครื่อง',
   'guide.machine-hip-adduction.setup.0':
     'พิงหลังและรองรับเท้า ตั้งระยะเริ่มที่สบายโดยให้ต้นขาด้านในแนบเบาะ',

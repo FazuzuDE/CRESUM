@@ -647,6 +647,18 @@ export default {
   'guide.seated-calf-raise.mistakes.2': '雙腳打滑：重新放好。',
   'guide.seated-calf-raise.adaptation':
     '根據坐姿抬腳跟要領改編到器材，解鎖和安全設定以說明牌為準。',
+  'guide.machine-hip-abduction.scope':
+    '坐姿下克服器械阻力，將兩側大腿向外打開。',
+  'guide.machine-hip-abduction.setup.0':
+    '調到舒適的起始位置。背靠椅背，雙腳放在踏板上，將靠墊貼在膝蓋上方的大腿外側。',
+  'guide.machine-hip-abduction.movement.0':
+    '吐氣時從髖關節帶動大腿向外打開。短暫停頓，再吸氣並緩慢回到起始位置。',
+  'guide.machine-hip-abduction.checks.0':
+    '骨盆貼住座椅，雙手握住把手，雙腳保持在踏板上。',
+  'guide.machine-hip-abduction.mistakes.0':
+    '不要晃動軀幹、強行加大幅度或讓配重片撞擊。',
+  'guide.machine-hip-abduction.adaptation':
+    '依器械說明調整靠墊及使用解鎖裝置。',
   'guide.machine-hip-adduction.scope': '坐姿髖內收器材。',
   'guide.machine-hip-adduction.setup.0':
     '雙腳和背部保持支撐，設定舒適的起始寬度，大腿內側貼靠墊。',
