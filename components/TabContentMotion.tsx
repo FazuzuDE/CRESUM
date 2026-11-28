@@ -6,7 +6,13 @@ import {
   useState,
   type ReactNode,
 } from 'react';
-import { Platform, StyleSheet, View, type ViewStyle } from 'react-native';
+import {
+  Platform,
+  StyleSheet,
+  useWindowDimensions,
+  View,
+  type ViewStyle,
+} from 'react-native';
 import Animated, {
   cancelAnimation,
   makeMutable,
@@ -129,12 +135,20 @@ export function TabScene({
   const visible = selected || name === transition?.from;
   const entering = selected ? transition : undefined;
   const progress = entering?.progress;
-  const fade = useAnimatedStyle(() => ({ opacity: progress?.get() ?? 1 }));
+  const { width } = useWindowDimensions();
+  const travel = Math.sign(entering?.offset ?? 0) * width;
+  const reveal = useAnimatedStyle(() => ({
+    transform: [{ translateX: travel * (1 - (progress?.get() ?? 1)) }],
+  }));
+  // Counter the moving clip so the fixed header never slides with its edge.
+  const fixed = useAnimatedStyle(() => ({
+    transform: [{ translateX: -travel * (1 - (progress?.get() ?? 1)) }],
+  }));
   return (
     <View
       testID={`tab-scene-${name}`}
       style={[
-        StyleSheet.absoluteFill,
+        styles.viewport,
         { zIndex: selected ? 1 : 0 },
         !visible && styles.hidden,
       ]}
@@ -144,10 +158,16 @@ export function TabScene({
       importantForAccessibility={selected ? 'auto' : 'no-hide-descendants'}
     >
       <TabContentLayout.Provider value={{ transition: entering, headerHeight }}>
-        <Animated.View
-          style={[styles.surface, { backgroundColor: colors.background }, fade]}
-        >
-          {children}
+        <Animated.View style={[styles.clip, reveal]}>
+          <Animated.View
+            style={[
+              styles.surface,
+              { backgroundColor: colors.background },
+              fixed,
+            ]}
+          >
+            {children}
+          </Animated.View>
         </Animated.View>
       </TabContentLayout.Provider>
     </View>
@@ -181,6 +201,8 @@ export function TabHeaderMeasure({
 }
 
 const styles = StyleSheet.create({
+  viewport: { ...StyleSheet.absoluteFill, overflow: 'hidden' },
+  clip: { flex: 1, overflow: 'hidden' },
   surface: { flex: 1 },
   headerMeasure: {
     position: 'absolute',

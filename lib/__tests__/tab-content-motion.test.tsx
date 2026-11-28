@@ -1,5 +1,5 @@
-import { AccessibilityInfo, View } from 'react-native';
-import { withTiming } from 'react-native-reanimated';
+import { AccessibilityInfo, StyleSheet, View } from 'react-native';
+import { makeMutable, withTiming } from 'react-native-reanimated';
 import { LayoutDirectionContext } from '../../components/LayoutDirectionContext';
 import { TabScene, useTabNavigation } from '../../components/TabContentMotion';
 
@@ -80,6 +80,52 @@ it.each([
       mockTiming.mockReset();
       mockSubscription.mockRestore();
       mockPreference.mockRestore();
+    }
+  },
+);
+
+it.each([24, -24])(
+  'reveals an opaque scene with a fixed header at offset %d',
+  (offset) => {
+    let view!: ReturnType<typeof create>;
+    act(() => {
+      view = create(
+        <TabScene
+          name="progress"
+          active="progress"
+          transition={{
+            id: 1,
+            from: 'workout',
+            offset,
+            progress: makeMutable(0.5),
+          }}
+        >
+          <View />
+        </TabScene>,
+      );
+    });
+    try {
+      const moving = view.root
+        .findAllByType(View)
+        .map((node: { props: { style: import('react-native').ViewStyle } }) =>
+          StyleSheet.flatten(node.props.style),
+        )
+        .filter(
+          (style: import('react-native').ViewStyle | undefined) =>
+            style?.transform,
+        );
+      expect(moving).toHaveLength(2);
+      const clip = moving[0].transform[0].translateX;
+      expect(clip * offset).toBeGreaterThan(0);
+      expect(moving[0].overflow).toBe('hidden');
+      expect(moving[1]).toMatchObject({
+        backgroundColor: expect.any(String),
+        transform: [{ translateX: -clip }],
+      });
+      expect(moving[0].opacity).toBeUndefined();
+      expect(moving[1].opacity).toBeUndefined();
+    } finally {
+      act(() => view.unmount());
     }
   },
 );
