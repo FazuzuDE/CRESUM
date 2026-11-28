@@ -84,10 +84,10 @@ export function useRestNotifications(title: string, channelName: string) {
           value.ios?.status === api.IosAuthorizationStatus.PROVISIONAL ||
           value.ios?.status === api.IosAuthorizationStatus.EPHEMERAL;
         state.current.granted = allowed;
-        setCanEnable(!allowed && value.canAskAgain);
         sync();
+        return !allowed && value.canAskAgain;
       } catch {
-        setCanEnable(false);
+        return false;
       } finally {
         state.current.querying = false;
       }
@@ -95,20 +95,29 @@ export function useRestNotifications(title: string, channelName: string) {
     [supported, sync],
   );
 
+  const updatePermission = useCallback(
+    (request = false) => {
+      void refresh(request).then((offer) => {
+        if (offer !== undefined) setCanEnable(offer);
+      });
+    },
+    [refresh],
+  );
+
   useEffect(() => {
     state.current.title = title;
     state.current.channelName = channelName;
-    if (state.current.granted !== undefined) void refresh();
-  }, [title, channelName, refresh]);
+    if (state.current.granted !== undefined) updatePermission();
+  }, [title, channelName, updatePermission]);
 
   useEffect(() => {
     if (!supported) return;
-    void refresh();
+    updatePermission();
     const subscription = AppState.addEventListener('change', (next) => {
-      if (next === 'active') void refresh();
+      if (next === 'active') updatePermission();
     });
     return () => subscription.remove();
-  }, [refresh, supported]);
+  }, [updatePermission, supported]);
 
   const onCommitted = useCallback(
     (session: RestDeadline | null) => {
@@ -130,10 +139,6 @@ export function useRestNotifications(title: string, channelName: string) {
   );
   return {
     onCommitted,
-    enable: canEnable
-      ? () => {
-          void refresh(true);
-        }
-      : undefined,
+    enable: canEnable ? () => updatePermission(true) : undefined,
   };
 }
