@@ -59,6 +59,7 @@ export default {
   'workout.completeNamed': 'Завершить подход {{index}}',
   'workout.addSet': 'Добавить подход',
   'workout.restActive': 'Таймер отдыха',
+  'workout.enableRestNotifications': 'Включить уведомления об отдыхе',
   'workout.restDone': 'Отдых завершён',
   'workout.remaining': {
     one: 'Осталась {{count, number}} секунда',

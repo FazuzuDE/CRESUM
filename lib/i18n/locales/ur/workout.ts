@@ -56,6 +56,7 @@ export default {
   'workout.completeNamed': 'سیٹ {{index}} مکمل کریں',
   'workout.addSet': 'سیٹ شامل کریں',
   'workout.restActive': 'وقفے کا ٹائمر',
+  'workout.enableRestNotifications': 'آرام کی اطلاعات آن کریں',
   'workout.restDone': 'وقفہ ختم',
   'workout.remaining': {
     one: '{{count, number}} سیکنڈ باقی',

@@ -58,6 +58,7 @@ export default {
   'workout.completeNamed': 'Set {{index}} afronden',
   'workout.addSet': 'Set toevoegen',
   'workout.restActive': 'Rusttimer',
+  'workout.enableRestNotifications': 'Rustmeldingen inschakelen',
   'workout.restDone': 'Rusttijd voorbij',
   'workout.remaining': {
     one: 'Nog {{count, number}} seconde',

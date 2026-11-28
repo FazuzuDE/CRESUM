@@ -56,6 +56,7 @@ export default {
   'workout.completeNamed': 'Markér sæt {{index}} som færdigt',
   'workout.addSet': 'Tilføj sæt',
   'workout.restActive': 'Pausetimer',
+  'workout.enableRestNotifications': 'Aktivér notifikationer om pauser',
   'workout.restDone': 'Pausen er slut',
   'workout.remaining': {
     one: '{{count, number}} sekund tilbage',

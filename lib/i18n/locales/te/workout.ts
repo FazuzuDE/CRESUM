@@ -54,6 +54,7 @@ export default {
   'workout.completeNamed': 'సెట్ {{index}} పూర్తి చేయండి',
   'workout.addSet': 'సెట్ జోడించండి',
   'workout.restActive': 'విరామ టైమర్',
+  'workout.enableRestNotifications': 'విశ్రాంతి నోటిఫికేషన్‌లను ఆన్ చేయండి',
   'workout.restDone': 'విరామం పూర్తయింది',
   'workout.remaining': {
     one: '{{count, number}} సెకన్లు మిగిలాయి',

@@ -55,6 +55,7 @@ export default {
   'workout.completeNamed': 'সেট {{index}} সম্পন্ন করুন',
   'workout.addSet': 'সেট যোগ করুন',
   'workout.restActive': 'বিশ্রামের টাইমার',
+  'workout.enableRestNotifications': 'বিশ্রামের বিজ্ঞপ্তি চালু করুন',
   'workout.restDone': 'বিশ্রাম শেষ',
   'workout.remaining': {
     one: '{{count, number}} সেকেন্ড বাকি',

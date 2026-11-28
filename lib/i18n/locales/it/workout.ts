@@ -62,6 +62,7 @@ export default {
   'workout.completeNamed': 'Completa la serie {{index}}',
   'workout.addSet': 'Aggiungi serie',
   'workout.restActive': 'Timer di recupero',
+  'workout.enableRestNotifications': 'Attiva le notifiche di recupero',
   'workout.restDone': 'Recupero terminato',
   'workout.remaining': {
     one: '{{count, number}} secondo rimanente',

@@ -55,6 +55,7 @@ export default {
   'workout.completeNamed': 'Hoàn thành hiệp {{index}}',
   'workout.addSet': 'Thêm hiệp',
   'workout.restActive': 'Hẹn giờ nghỉ',
+  'workout.enableRestNotifications': 'Bật thông báo nghỉ',
   'workout.restDone': 'Đã nghỉ xong',
   'workout.remaining': {
     other: 'Còn {{count, number}} giây',

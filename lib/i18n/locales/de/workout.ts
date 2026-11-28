@@ -59,6 +59,7 @@ export default {
   'workout.completeNamed': 'Satz {{index}} abschließen',
   'workout.addSet': 'Satz hinzufügen',
   'workout.restActive': 'Pausentimer',
+  'workout.enableRestNotifications': 'Pausenbenachrichtigungen aktivieren',
   'workout.restDone': 'Pause beendet',
   'workout.remaining': {
     one: 'Noch {{count, number}} Sekunde',

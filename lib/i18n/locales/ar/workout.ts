@@ -59,6 +59,7 @@ export default {
   'workout.completeNamed': 'إكمال المجموعة ⁨{{index}}⁩',
   'workout.addSet': 'إضافة مجموعة',
   'workout.restActive': 'مؤقت الراحة',
+  'workout.enableRestNotifications': 'تفعيل إشعارات الراحة',
   'workout.restDone': 'انتهت الراحة',
   'workout.remaining': {
     zero: 'الثواني المتبقية: ⁨{{count, number}}⁩',

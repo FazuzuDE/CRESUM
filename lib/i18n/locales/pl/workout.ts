@@ -60,6 +60,7 @@ export default {
   'workout.completeNamed': 'Ukończ serię {{index}}',
   'workout.addSet': 'Dodaj serię',
   'workout.restActive': 'Minutnik przerwy',
+  'workout.enableRestNotifications': 'Włącz powiadomienia o przerwie',
   'workout.restDone': 'Koniec przerwy',
   'workout.remaining': {
     one: 'Pozostała {{count, number}} sekunda',

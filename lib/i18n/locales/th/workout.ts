@@ -53,6 +53,7 @@ export default {
   'workout.completeNamed': 'ทำเซต {{index}} เสร็จ',
   'workout.addSet': 'เพิ่มเซต',
   'workout.restActive': 'ตัวจับเวลาพัก',
+  'workout.enableRestNotifications': 'เปิดการแจ้งเตือนเวลาพัก',
   'workout.restDone': 'พักครบแล้ว',
   'workout.remaining': {
     other: 'เหลือ {{count, number}} วินาที',

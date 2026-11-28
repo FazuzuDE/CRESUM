@@ -54,6 +54,7 @@ export default {
   'workout.completeNamed': '{{index}}세트 완료',
   'workout.addSet': '세트 추가',
   'workout.restActive': '휴식 타이머',
+  'workout.enableRestNotifications': '휴식 알림 켜기',
   'workout.restDone': '휴식 완료',
   'workout.remaining': {
     other: '{{count, number}}초 남음',

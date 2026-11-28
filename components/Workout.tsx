@@ -108,6 +108,7 @@ export function Workout({
   pendingSet,
   exerciseRestSeconds,
   saveExerciseRest,
+  enableRestNotifications,
   finish,
   discard,
   busy,
@@ -130,6 +131,7 @@ export function Workout({
   pendingSet?: SetWriteMarker | null;
   exerciseRestSeconds?: Readonly<Record<string, number>>;
   saveExerciseRest?: SaveExerciseRest;
+  enableRestNotifications?: () => void;
   finish: () => void;
   discard?: () => void;
   busy: boolean;
@@ -1027,6 +1029,13 @@ export function Workout({
                 />
               </View>
             </View>
+            {rest > 0 && enableRestNotifications ? (
+              <AppButton
+                title={t('workout.enableRestNotifications')}
+                onPress={enableRestNotifications}
+                secondary
+              />
+            ) : null}
           </GlassCard>
         )}
         <View style={s.actionRow}>
