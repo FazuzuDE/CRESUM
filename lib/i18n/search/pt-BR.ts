@@ -84,6 +84,11 @@ export default {
     'cable-glute-kickback': ['coice polia', 'glúteo cabo'],
     'standing-calf-raise': ['panturrilha em pé', 'gêmeos em pé'],
     'seated-calf-raise': ['panturrilha sentado', 'gêmeos sentado'],
+    'machine-hip-abduction': [
+      'Cadeira abdutora',
+      'Máquina abdutora',
+      'Abdução de quadril sentado',
+    ],
     'machine-hip-adduction': ['cadeira adutora', 'adutora'],
     'kettlebell-swing': ['balanço kettlebell', 'swing'],
     plank: ['prancha', 'prancha antebraços'],

@@ -177,6 +177,11 @@ export default {
       'standing calf raise',
     ],
     'seated-calf-raise': ['سمانة قاعد', 'رفع كعب جالس', 'seated calf raise'],
+    'machine-hip-abduction': [
+      'جهاز إبعاد الورك',
+      'جهاز فتح الفخذين',
+      'تمرين الفخذ الخارجي على الجهاز',
+    ],
     'machine-hip-adduction': [
       'جهاز ضم الرجل',
       'فخذ داخلي جهاز',

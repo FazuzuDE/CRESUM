@@ -63,6 +63,8 @@ export default {
   'catalog.exercise.cable-glute-kickback': 'கேபிள் குளூட் கிக்பேக்',
   'catalog.exercise.standing-calf-raise': 'நின்று குதிகால் உயர்த்தல்',
   'catalog.exercise.seated-calf-raise': 'அமர்ந்து குதிகால் உயர்த்தல்',
+  'catalog.exercise.machine-hip-abduction':
+    'இயந்திரத்தில் அமர்ந்து தொடைகளைப் பக்கவாட்டில் விரித்தல்',
   'catalog.exercise.machine-hip-adduction': 'இயந்திரத்தில் தொடைகளைச் சேர்த்தல்',
   'catalog.exercise.kettlebell-swing': 'கெட்டில்பெல் ஸ்விங்',
   'catalog.exercise.plank': 'பிளாங்க்',

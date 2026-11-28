@@ -360,6 +360,20 @@ export const techniqueSources = {
     url: 'https://www.manualslib.com/manual/2274445/Life-Fitness-Insignia-Series.html?page=11',
     checkedOn: '2026-10-12',
   },
+  'lf-axiom-hip-abduction': {
+    publisher: 'Life Fitness',
+    title:
+      'Axiom Series Single and Dual Stations, OP-HAA exercise instructions',
+    url: 'https://kb.cybexintl.com/Owners_Manuals/Strength/OM-OP_Life_Fitness_Axiom_Single_Station_Series_1014208-0001.pdf',
+    checkedOn: '2026-11-28',
+  },
+  'seated-abduction-emg': {
+    publisher: 'Journal of Bodywork and Movement Therapies',
+    title:
+      'Hip abduction machine is better than free weights to target the gluteus medius while minimizing tensor fascia latae activation',
+    url: 'https://pubmed.ncbi.nlm.nih.gov/35500965/',
+    checkedOn: '2026-11-28',
+  },
   'lf-adduction': {
     publisher: 'Life Fitness (manufacturer manual; ManualMachine mirror)',
     title: 'Signature Hip Adduction / Back Extension: exercise sections',

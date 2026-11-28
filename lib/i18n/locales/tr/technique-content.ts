@@ -778,6 +778,18 @@ export default {
   'guide.seated-calf-raise.mistakes.2': 'Ayak kayması: reposition.',
   'guide.seated-calf-raise.adaptation':
     'Oturmuş-kalf tekniğinin makine uyarlaması; makine bırakma/güvenlik levhasını takip eder.',
+  'guide.machine-hip-abduction.scope':
+    'Makinenin direncine karşı oturarak her iki uyluğu dışa açma.',
+  'guide.machine-hip-abduction.setup.0':
+    'Rahat bir başlangıç konumu ayarlayın. Sırtınızı dayayın, ayaklarınızı desteklere koyun ve pedleri dizlerin hemen üstünde uylukların dışına yerleştirin.',
+  'guide.machine-hip-abduction.movement.0':
+    'Nefes verirken uylukları kalçadan dışa doğru itin. Kısa bir an durun, ardından nefes alarak yavaşça geri dönün.',
+  'guide.machine-hip-abduction.checks.0':
+    'Pelvisinizi oturaktan kaldırmayın; tutamakları kavrayın ve ayaklarınızı desteklerde tutun.',
+  'guide.machine-hip-abduction.mistakes.0':
+    'Gövdenizi sallamayın, hareket aralığını zorlamayın ve ağırlık plakalarının çarpmasına izin vermeyin.',
+  'guide.machine-hip-abduction.adaptation':
+    'Pedleri ve kilit açma mekanizmasını makinenin talimatına göre ayarlayın.',
   'guide.machine-hip-adduction.scope':
     'Oturarak makinede bacakları içe yaklaştırma.',
   'guide.machine-hip-adduction.setup.0':

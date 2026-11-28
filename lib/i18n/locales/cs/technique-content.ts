@@ -804,6 +804,18 @@ export default {
     'Klouzání chodidel: upravte jejich polohu.',
   'guide.seated-calf-raise.adaptation':
     'Technika výponů vsedě je přizpůsobená stroji. Při ovládání pojistky a dorazů se řiďte návodem na stroji.',
+  'guide.machine-hip-abduction.scope':
+    'Pohyb obou stehen ven vsedě proti odporu stroje.',
+  'guide.machine-hip-abduction.setup.0':
+    'Nastavte pohodlnou výchozí polohu. Opřete záda a chodidla, opěrky umístěte na vnější stranu stehen těsně nad kolena.',
+  'guide.machine-hip-abduction.movement.0':
+    'S výdechem tlačte obě stehna ven pohybem z kyčlí. Krátce vyčkejte a s nádechem se pomalu vraťte.',
+  'guide.machine-hip-abduction.checks.0':
+    'Pánev nechte na sedadle, ruce na madlech a chodidla na opěrkách.',
+  'guide.machine-hip-abduction.mistakes.0':
+    'Nehoupejte trupem, nevynucujte větší rozsah a nenechte závaží prudce dosednout.',
+  'guide.machine-hip-abduction.adaptation':
+    'Opěrky a odjištění nastavujte podle návodu ke stroji.',
   'guide.machine-hip-adduction.scope': 'Přitahování stehen vsedě na stroji.',
   'guide.machine-hip-adduction.setup.0':
     'Opřete chodidla a záda. Nastavte pohodlnou výchozí šířku s vnitřní stranou stehen přitisknutou k opěrkám.',

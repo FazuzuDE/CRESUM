@@ -698,6 +698,18 @@ export default {
   'guide.seated-calf-raise.mistakes.2': 'पैर फिसलना: दोबारा रखें।',
   'guide.seated-calf-raise.adaptation':
     'सीटेड-काफ तकनीक का मशीन रूपांतरण। मशीन रिलीज़/सेफ्टी के लिए उसके निर्देश मानें।',
+  'guide.machine-hip-abduction.scope':
+    'बैठकर मशीन के प्रतिरोध के विरुद्ध दोनों जाँघों को बाहर ले जाना।',
+  'guide.machine-hip-abduction.setup.0':
+    'आरामदायक शुरुआती स्थिति चुनें। पीठ टिकाएँ, पैर सपोर्ट पर रखें और पैड घुटनों के ठीक ऊपर जाँघों की बाहरी तरफ लगाएँ।',
+  'guide.machine-hip-abduction.movement.0':
+    'साँस छोड़ते हुए कूल्हे के जोड़ों से जाँघें बाहर धकेलें। थोड़ी देर रुकें, फिर साँस लेते हुए धीरे लौटें।',
+  'guide.machine-hip-abduction.checks.0':
+    'श्रोणि सीट पर रखें, हैंडल पकड़ें और पैर सपोर्ट पर टिकाए रखें।',
+  'guide.machine-hip-abduction.mistakes.0':
+    'धड़ न झुलाएँ, गति की सीमा को मजबूर न करें और वज़न की प्लेटें न टकराने दें।',
+  'guide.machine-hip-abduction.adaptation':
+    'पैड और लॉक खोलने की व्यवस्था मशीन के निर्देशों के अनुसार इस्तेमाल करें।',
   'guide.machine-hip-adduction.scope': 'बैठकर हिप-एडडक्शन मशीन।',
   'guide.machine-hip-adduction.setup.0':
     'पैर और पीठ टिकाएँ। अंदर की जाँघें पैड से लगाकर आरामदायक शुरुआती चौड़ाई सेट करें।',

@@ -1077,6 +1077,25 @@ export const techniqueCatalog = {
     adaptation:
       'Machine adaptation of seated-calf technique; machine release/safeties follow its placard.',
   },
+  'machine-hip-abduction': {
+    revision: 1,
+    sources: ['lf-axiom-hip-abduction', 'seated-abduction-emg'],
+    scope: 'Seated outward movement of both thighs against the machine pads.',
+    setup: [
+      'Set a comfortable starting range. Sit with your back supported, feet on the rests, and pads against the outer thighs just above the knees.',
+    ],
+    movement: [
+      'Press both thighs outward from the hips, exhale, pause briefly, then inhale as you return slowly.',
+    ],
+    checks: [
+      'Keep your pelvis on the seat, hold the handles and keep both feet supported.',
+    ],
+    mistakes: [
+      'Avoid swinging your torso, forcing the range or letting the weight stack slam.',
+    ],
+    adaptation:
+      'Adjust the pads and release mechanism according to the machine’s instructions.',
+  },
   'machine-hip-adduction': {
     revision: 1,
     scope: 'Seated hip-adduction machine.',

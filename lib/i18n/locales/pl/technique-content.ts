@@ -826,6 +826,18 @@ export default {
   'guide.seated-calf-raise.mistakes.2': 'Pochylanie się stóp: zmiana pozycji.',
   'guide.seated-calf-raise.adaptation':
     'Dostosowanie maszyny do techniki siedzącej łydki; zwolnienie maszyny / bezpieczeństwo postępuje zgodnie z jej plakietką.',
+  'guide.machine-hip-abduction.scope':
+    'Jednoczesne odwodzenie obu ud w siadzie wbrew oporowi maszyny.',
+  'guide.machine-hip-abduction.setup.0':
+    'Ustaw wygodną pozycję początkową. Oprzyj plecy i stopy; poduszki ustaw po zewnętrznej stronie ud tuż nad kolanami.',
+  'guide.machine-hip-abduction.movement.0':
+    'Z wydechem rozsuń uda ruchem z bioder. Zatrzymaj się na chwilę i powoli wróć z wdechem.',
+  'guide.machine-hip-abduction.checks.0':
+    'Trzymaj miednicę na siedzisku, dłonie na uchwytach, a stopy na podpórkach.',
+  'guide.machine-hip-abduction.mistakes.0':
+    'Nie kołysz tułowiem, nie wymuszaj większego zakresu i nie uderzaj stosem obciążeń.',
+  'guide.machine-hip-abduction.adaptation':
+    'Reguluj poduszki i używaj blokady zgodnie z instrukcją maszyny.',
   'guide.machine-hip-adduction.scope': 'Przywodzenie nóg na maszynie siedząc.',
   'guide.machine-hip-adduction.setup.0':
     'Podparcie stóp i pleców; ustawić wygodną szerokość startową z wewnętrznych ud przed klocki.',

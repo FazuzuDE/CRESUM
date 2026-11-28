@@ -231,6 +231,11 @@ export default {
       'sittende tåhevapparat',
       'seated calf raise',
     ],
+    'machine-hip-abduction': [
+      'Abduktormaskin',
+      'Hofteabduksjon i apparat',
+      'Utoverpress med beina',
+    ],
     'machine-hip-adduction': [
       'innside lår i apparat',
       'innoverføring av lår',

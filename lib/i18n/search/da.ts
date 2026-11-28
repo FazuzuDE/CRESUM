@@ -244,6 +244,11 @@ export default {
       'siddende lægpres',
       'seated calf raise',
     ],
+    'machine-hip-abduction': [
+      'Abduktormaskine',
+      'Hofteabduktion på maskine',
+      'Benspredning i maskine',
+    ],
     'machine-hip-adduction': [
       'inderlårsmaskine',
       'saml benene i maskine',

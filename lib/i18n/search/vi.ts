@@ -225,6 +225,11 @@ export default {
       'nhón gót ngồi',
       'seated calf raise',
     ],
+    'machine-hip-abduction': [
+      'Máy dang đùi',
+      'Máy tập đùi ngoài',
+      'Dang đùi ngồi',
+    ],
     'machine-hip-adduction': [
       'máy khép đùi',
       'tập đùi trong máy',

@@ -852,6 +852,18 @@ export default {
     'Deixar os pés deslizar: volte a posicioná-los.',
   'guide.seated-calf-raise.adaptation':
     'A técnica sentada foi adaptada à máquina. Use os mecanismos de desbloqueio e segurança segundo as instruções da máquina.',
+  'guide.machine-hip-abduction.scope':
+    'Afastamento das duas coxas na posição sentada contra a resistência da máquina.',
+  'guide.machine-hip-abduction.setup.0':
+    'Escolhe uma posição inicial confortável. Apoia as costas e os pés e coloca as almofadas no exterior das coxas, logo acima dos joelhos.',
+  'guide.machine-hip-abduction.movement.0':
+    'Afasta as coxas a partir das ancas enquanto expiras. Faz uma pausa breve e regressa devagar enquanto inspiras.',
+  'guide.machine-hip-abduction.checks.0':
+    'Mantém a bacia no assento, as mãos nas pegas e os pés nos apoios.',
+  'guide.machine-hip-abduction.mistakes.0':
+    'Evita balançar o tronco, forçar a amplitude ou deixar as placas bater.',
+  'guide.machine-hip-abduction.adaptation':
+    'Ajusta as almofadas e usa o desbloqueio segundo as instruções da máquina.',
   'guide.machine-hip-adduction.scope':
     'Adução da anca na máquina, em posição sentada.',
   'guide.machine-hip-adduction.setup.0':

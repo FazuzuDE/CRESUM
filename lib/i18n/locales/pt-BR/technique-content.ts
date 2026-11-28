@@ -814,6 +814,18 @@ export default {
   'guide.seated-calf-raise.mistakes.2': 'Pés escorregando: reposicionamento.',
   'guide.seated-calf-raise.adaptation':
     'Adaptação da máquina da técnica sentada-calf; a liberação/segurança da máquina segue seu placard.',
+  'guide.machine-hip-abduction.scope':
+    'Abertura das duas coxas na posição sentada contra a resistência do aparelho.',
+  'guide.machine-hip-abduction.setup.0':
+    'Escolha uma posição inicial confortável. Apoie as costas e os pés e coloque as almofadas na parte externa das coxas, logo acima dos joelhos.',
+  'guide.machine-hip-abduction.movement.0':
+    'Afaste as coxas a partir dos quadris enquanto solta o ar. Faça uma pausa breve e volte devagar enquanto inspira.',
+  'guide.machine-hip-abduction.checks.0':
+    'Mantenha a pelve no assento, as mãos nas manoplas e os pés nos apoios.',
+  'guide.machine-hip-abduction.mistakes.0':
+    'Evite balançar o tronco, forçar a amplitude ou deixar as placas baterem.',
+  'guide.machine-hip-abduction.adaptation':
+    'Ajuste as almofadas e use a trava conforme as instruções do aparelho.',
   'guide.machine-hip-adduction.scope': 'Adução de quadril na máquina, sentado.',
   'guide.machine-hip-adduction.setup.0':
     'Apoio pés e costas; definir uma largura de partida confortável com coxas internas contra almofadas.',

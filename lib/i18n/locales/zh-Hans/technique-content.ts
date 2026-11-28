@@ -636,6 +636,18 @@ export default {
   'guide.seated-calf-raise.mistakes.2': '双脚打滑：重新放好。',
   'guide.seated-calf-raise.adaptation':
     '根据坐姿提踵要领适配到器械，解锁和安全设置以说明牌为准。',
+  'guide.machine-hip-abduction.scope':
+    '坐姿下克服器械阻力，将双侧大腿向外打开。',
+  'guide.machine-hip-abduction.setup.0':
+    '调到舒适的起始位置。背靠靠垫，双脚放在踏板上，将护垫贴在膝盖上方的大腿外侧。',
+  'guide.machine-hip-abduction.movement.0':
+    '呼气，从髋关节带动大腿向外打开。短暂停顿，吸气并缓慢回到起始位置。',
+  'guide.machine-hip-abduction.checks.0':
+    '骨盆贴住座椅，双手握住把手，双脚保持在踏板上。',
+  'guide.machine-hip-abduction.mistakes.0':
+    '不要晃动躯干、强行扩大幅度或让配重片撞击。',
+  'guide.machine-hip-abduction.adaptation':
+    '按照器械说明调节护垫并使用解锁装置。',
   'guide.machine-hip-adduction.scope': '坐姿髋内收器械。',
   'guide.machine-hip-adduction.setup.0':
     '双脚和背部保持支撑，设置舒适的起始宽度，大腿内侧贴靠垫。',

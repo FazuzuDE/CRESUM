@@ -127,6 +127,11 @@ export default {
     ],
     'standing-calf-raise': ['výpony ve stoji', 'standing calf raise'],
     'seated-calf-raise': ['výpony v sedu', 'seated calf raise'],
+    'machine-hip-abduction': [
+      'Stroj na abdukci kyčlí',
+      'Abdukce kyčlí vsedě',
+      'Roznožování na stroji',
+    ],
     'machine-hip-adduction': [
       'snožování na stroji',
       'stroj na vnitřní stehna',

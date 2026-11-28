@@ -717,6 +717,18 @@ export default {
   'guide.seated-calf-raise.mistakes.2': 'পা পিছলানো: অবস্থান ঠিক করুন।',
   'guide.seated-calf-raise.adaptation':
     'বসে কাফ রেইজের মেশিন অভিযোজন; রিলিজ/সেফটিতে মেশিনের নির্দেশনা মানুন।',
+  'guide.machine-hip-abduction.scope':
+    'বসে মেশিনের প্রতিরোধের বিপরীতে দুই ঊরু বাইরে সরানো।',
+  'guide.machine-hip-abduction.setup.0':
+    'আরামদায়ক শুরুর অবস্থান বেছে নিন। পিঠ ঠেকান, পা ভর রাখার জায়গায় রাখুন এবং প্যাড হাঁটুর ঠিক ওপরে ঊরুর বাইরের দিকে লাগান।',
+  'guide.machine-hip-abduction.movement.0':
+    'শ্বাস ছাড়তে ছাড়তে নিতম্বের সন্ধি থেকে ঊরু বাইরে ঠেলুন। একটু থেমে শ্বাস নিতে নিতে ধীরে ফিরে আসুন।',
+  'guide.machine-hip-abduction.checks.0':
+    'শ্রোণি আসনে রাখুন, হাতলে ধরুন এবং পা ঠেকিয়ে রাখুন।',
+  'guide.machine-hip-abduction.mistakes.0':
+    'ধড় দোলাবেন না, নড়াচড়ার সীমা জোর করে বাড়াবেন না এবং ওজনের পাতগুলো ধাক্কা খেতে দেবেন না।',
+  'guide.machine-hip-abduction.adaptation':
+    'মেশিনের নির্দেশনা অনুযায়ী প্যাড সামঞ্জস্য করুন এবং লক খোলার ব্যবস্থা ব্যবহার করুন।',
   'guide.machine-hip-adduction.scope': 'বসে হিপ অ্যাডাকশন মেশিন।',
   'guide.machine-hip-adduction.setup.0':
     'পা ও পিঠ সাপোর্টে রাখুন; উরুর ভেতর প্যাডে ঠেকিয়ে আরামদায়ক শুরুর প্রস্থ নিন।',

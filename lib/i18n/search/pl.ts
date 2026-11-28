@@ -90,6 +90,11 @@ export default {
     'cable-glute-kickback': ['wymach nogi w tył wyciąg', 'pośladki wyciąg'],
     'standing-calf-raise': ['łydki stojąc', 'wspięcia stojąc'],
     'seated-calf-raise': ['łydki siedząc', 'wspięcia siedząc'],
+    'machine-hip-abduction': [
+      'Maszyna do odwodzenia nóg',
+      'Odwodzenie bioder na maszynie',
+      'Odwodzenie ud w siadzie',
+    ],
     'machine-hip-adduction': ['przywodzenie nóg', 'maszyna przywodziciele'],
     'kettlebell-swing': ['wymach kettlebell', 'swing odważnikiem'],
     plank: ['deska', 'podpór na przedramionach'],

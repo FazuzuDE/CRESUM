@@ -185,6 +185,11 @@ export default {
       'standing calf raise',
     ],
     'seated-calf-raise': ['बैठकर काफ रेज', 'सीटेड कैल्फ रेज़', 'seated calf raise'],
+    'machine-hip-abduction': [
+      'हिप एबडक्टर मशीन',
+      'जाँघ खोलने की मशीन',
+      'सीटेड हिप एबडक्शन',
+    ],
     'machine-hip-adduction': [
       'इनर थाई मशीन',
       'हिप एडडक्टर मशीन',

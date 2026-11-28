@@ -64,6 +64,7 @@ export default {
   'catalog.exercise.cable-glute-kickback': 'केबल ग्लूट किकबॅक',
   'catalog.exercise.standing-calf-raise': 'उभे राहून काफ रेझ',
   'catalog.exercise.seated-calf-raise': 'बसून काफ रेझ',
+  'catalog.exercise.machine-hip-abduction': 'मशीनवर बसून मांड्या बाहेर नेणे',
   'catalog.exercise.machine-hip-adduction': 'मशीन हिप अॅडक्शन',
   'catalog.exercise.kettlebell-swing': 'केटलबेल स्विंग',
   'catalog.exercise.plank': 'प्लँक',

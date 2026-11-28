@@ -809,6 +809,18 @@ export default {
   'guide.seated-calf-raise.mistakes.2': '足が滑る：置き直します。',
   'guide.seated-calf-raise.adaptation':
     '座位カーフレイズをマシン用に調整しています。ロック解除とセーフティーは、その機種の説明表示に従ってください。',
+  'guide.machine-hip-abduction.scope':
+    '座った姿勢でマシンの抵抗に逆らい、両太ももを外側に開きます。',
+  'guide.machine-hip-abduction.setup.0':
+    '無理のない開始位置に調整します。背もたれに背をつけ、足を台に置き、パッドを膝の少し上の太ももの外側に当てます。',
+  'guide.machine-hip-abduction.movement.0':
+    '息を吐きながら股関節から太ももを外へ開きます。一瞬止め、息を吸いながらゆっくり戻します。',
+  'guide.machine-hip-abduction.checks.0':
+    '骨盤を座面につけ、グリップを握り、足を台から離さないようにします。',
+  'guide.machine-hip-abduction.mistakes.0':
+    '上体を揺らす、無理に開く、ウエイトを勢いよく戻す動作は避けます。',
+  'guide.machine-hip-abduction.adaptation':
+    'パッドの調整やロック解除はマシンの説明に従います。',
   'guide.machine-hip-adduction.scope': '座位の股関節内転マシンです。',
   'guide.machine-hip-adduction.setup.0':
     '足と背中を支え、太ももの内側をパッドに当て、無理のない開始幅に設定します。',

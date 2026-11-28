@@ -63,6 +63,7 @@ export default {
   'catalog.exercise.cable-glute-kickback': '케이블 글루트 킥백',
   'catalog.exercise.standing-calf-raise': '스탠딩 카프 레이즈',
   'catalog.exercise.seated-calf-raise': '시티드 카프 레이즈',
+  'catalog.exercise.machine-hip-abduction': '시티드 힙 어브덕션 머신',
   'catalog.exercise.machine-hip-adduction': '머신 힙 어덕션',
   'catalog.exercise.kettlebell-swing': '케틀벨 스윙',
   'catalog.exercise.plank': '플랭크',

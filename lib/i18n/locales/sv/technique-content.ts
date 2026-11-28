@@ -833,6 +833,18 @@ export default {
     'Fötterna glider: sätt framfötterna stadigt på stödet igen.',
   'guide.seated-calf-raise.adaptation':
     'Sittande tåhävning har anpassats till en maskin. Följ maskinens anvisningar för lås och säkerhetsstopp.',
+  'guide.machine-hip-abduction.scope':
+    'För båda låren utåt sittande mot maskinens motstånd.',
+  'guide.machine-hip-abduction.setup.0':
+    'Ställ in ett bekvämt startläge. Stöd ryggen mot ryggstödet, sätt fötterna på stöden och placera dynorna på utsidan av låren strax ovanför knäna.',
+  'guide.machine-hip-abduction.movement.0':
+    'Pressa låren utåt från höfterna medan du andas ut. Pausa kort och återgå långsamt medan du andas in.',
+  'guide.machine-hip-abduction.checks.0':
+    'Håll bäckenet på sitsen, händerna på handtagen och fötterna på stöden.',
+  'guide.machine-hip-abduction.mistakes.0':
+    'Undvik att gunga med överkroppen, tvinga fram större rörelse eller låta viktmagasinet slå ihop.',
+  'guide.machine-hip-abduction.adaptation':
+    'Justera dynorna och använd spärren enligt maskinens anvisningar.',
   'guide.machine-hip-adduction.scope': 'Sittande höftadduktion i maskin.',
   'guide.machine-hip-adduction.setup.0':
     'Stöd fötterna och ryggen. Välj ett bekvämt startavstånd med insidan av låren mot dynorna.',

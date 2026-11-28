@@ -843,6 +843,18 @@ export default {
     'Jos jalat lipsuvat, aseta ne uudelleen.',
   'guide.seated-calf-raise.adaptation':
     'Ohje on sovitettu istuttavaan pohjelaitteeseen. Noudata laitteen lukituksen ja turvarajoittimien käyttöohjeita.',
+  'guide.machine-hip-abduction.scope':
+    'Molempien reisien loitonnus istuen laitteen vastusta vasten.',
+  'guide.machine-hip-abduction.setup.0':
+    'Säädä mukava aloitusasento. Tue selkä selkänojaan ja jalat jalkatukiin. Aseta pehmusteet reisien ulkosivuille hieman polvien yläpuolelle.',
+  'guide.machine-hip-abduction.movement.0':
+    'Paina reisiä ulospäin lonkista ja hengitä ulos. Pysähdy hetkeksi ja palaa hitaasti sisään hengittäen.',
+  'guide.machine-hip-abduction.checks.0':
+    'Pidä lantio istuimella, kädet kahvoilla ja jalat tuilla.',
+  'guide.machine-hip-abduction.mistakes.0':
+    'Älä heijaa vartaloa, pakota liikerataa tai anna painopakan kolahtaa.',
+  'guide.machine-hip-abduction.adaptation':
+    'Säädä pehmusteet ja käytä vapautinta laitteen ohjeen mukaan.',
   'guide.machine-hip-adduction.scope': 'Lonkan lähennys laitteessa istuen.',
   'guide.machine-hip-adduction.setup.0':
     'Tue jalat ja selkä. Valitse luonteva aloitusleveys ja aseta reisien sisäpinnat pehmusteita vasten.',

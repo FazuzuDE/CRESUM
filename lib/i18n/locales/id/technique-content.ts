@@ -828,6 +828,18 @@ export default {
   'guide.seated-calf-raise.mistakes.2': 'Kaki tergelincir: ubah posisi.',
   'guide.seated-calf-raise.adaptation':
     'Adaptasi mesin dari teknik angkat tumit duduk; pelepas dan pengaman mesin mengikuti petunjuknya.',
+  'guide.machine-hip-abduction.scope':
+    'Kedua paha bergerak ke luar saat duduk melawan tahanan mesin.',
+  'guide.machine-hip-abduction.setup.0':
+    'Atur posisi awal yang nyaman. Sandarkan punggung, letakkan kaki di pijakan, dan tempatkan bantalan di sisi luar paha tepat di atas lutut.',
+  'guide.machine-hip-abduction.movement.0':
+    'Dorong kedua paha ke luar dari sendi pinggul sambil mengembuskan napas. Berhenti sejenak lalu kembali perlahan sambil menarik napas.',
+  'guide.machine-hip-abduction.checks.0':
+    'Jaga panggul tetap di dudukan, tangan memegang pegangan, dan kaki tetap di pijakan.',
+  'guide.machine-hip-abduction.mistakes.0':
+    'Hindari mengayun badan, memaksakan rentang gerak, atau membiarkan tumpukan beban membentur.',
+  'guide.machine-hip-abduction.adaptation':
+    'Atur bantalan dan gunakan pengunci sesuai petunjuk mesin.',
   'guide.machine-hip-adduction.scope': 'Mesin adduksi pinggul duduk.',
   'guide.machine-hip-adduction.setup.0':
     'Tumpukan kaki dan punggung; atur lebar awal yang nyaman dengan paha dalam menempel pada bantalan.',

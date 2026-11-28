@@ -123,6 +123,11 @@ export default {
     'cable-glute-kickback': ['tendang belakang kabel', 'glute kick back kabel'],
     'standing-calf-raise': ['jinjit berdiri', 'calf raise berdiri'],
     'seated-calf-raise': ['jinjit duduk', 'calf raise duduk'],
+    'machine-hip-abduction': [
+      'Mesin abduktor pinggul',
+      'Mesin paha luar',
+      'Buka paha dengan mesin',
+    ],
     'machine-hip-adduction': ['mesin paha dalam', 'rapatkan paha mesin'],
     'kettlebell-swing': ['ayun kettlebell', 'KB swing'],
     plank: ['plank siku', 'plank lengan bawah'],

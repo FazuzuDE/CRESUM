@@ -1029,6 +1029,24 @@ export default flattenTechniqueText({
     adaptation:
       'Adaptation à la machine de la technique des mollets assis ; déverrouillage et sécurités suivent les indications de l’appareil.',
   },
+  'machine-hip-abduction': {
+    scope:
+      'Écartement des deux cuisses en position assise contre la résistance de la machine.',
+    setup: [
+      'Choisissez une position de départ confortable. Dos contre le dossier, posez les pieds sur les supports et placez les coussins à l’extérieur des cuisses, juste au-dessus des genoux.',
+    ],
+    movement: [
+      'Écartez les cuisses depuis les hanches en expirant. Marquez une courte pause, puis revenez lentement en inspirant.',
+    ],
+    checks: [
+      'Gardez le bassin sur le siège, les mains sur les poignées et les pieds sur les supports.',
+    ],
+    mistakes: [
+      'Évitez de balancer le buste, de forcer l’amplitude ou de laisser claquer les plaques.',
+    ],
+    adaptation:
+      'Réglez les coussins et utilisez le déverrouillage selon la notice de la machine.',
+  },
   'machine-hip-adduction': {
     scope: 'Machine d’adduction des hanches assise.',
     setup: [

@@ -60,6 +60,7 @@ export default {
   'catalog.exercise.cable-glute-kickback': '绳索后踢腿',
   'catalog.exercise.standing-calf-raise': '站姿提踵',
   'catalog.exercise.seated-calf-raise': '坐姿提踵',
+  'catalog.exercise.machine-hip-abduction': '坐姿器械髋外展',
   'catalog.exercise.machine-hip-adduction': '器械髋内收',
   'catalog.exercise.kettlebell-swing': '壶铃摆动',
   'catalog.exercise.plank': '平板支撑',
