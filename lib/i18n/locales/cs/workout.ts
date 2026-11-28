@@ -57,6 +57,7 @@ export default {
   'workout.completeNamed': 'Dokončit sérii {{index}}',
   'workout.addSet': 'Přidat sérii',
   'workout.restActive': 'Časovač pauzy',
+  'workout.enableRestNotifications': 'Zapnout oznámení o pauze',
   'workout.restDone': 'Pauza skončila',
   'workout.remaining': {
     one: 'Zbývá {{count, number}} sekunda',

@@ -109,6 +109,7 @@ import {
   WorkoutTemplate as Template,
 } from '@/lib/workout-model';
 import { WorkoutRepository } from '@/lib/workout-repository';
+import { useRestNotifications } from '@/components/useRestNotifications';
 import { WorkoutStore } from '@/lib/workout-store';
 import {
   hasMeaningfulWorkoutData,
@@ -458,9 +459,16 @@ function AppContent({
   const s = useStyles();
   const localization = useLocalization();
   const { t, locale } = localization;
+  const restNotifications = useRestNotifications(
+    t('workout.restDone'),
+    t('workout.restActive'),
+  );
   const localBackups = useBackupArchive();
   const [store] = useState(
-    () => new WorkoutStore(new WorkoutRepository(AsyncStorage)),
+    () =>
+      new WorkoutStore(
+        new WorkoutRepository(AsyncStorage, restNotifications.onCommitted),
+      ),
   );
   const { data, ready, busy, error, pendingSet } = useSyncExternalStore(
     store.subscribe,
@@ -1142,6 +1150,7 @@ function AppContent({
         await bodyWeightRepository.waitForPendingWrites();
       });
       store.resetAfterLocalDataRemoval();
+      restNotifications.onCommitted(null);
       await localization.store?.load();
       await localBackups.refresh();
       setOnboardingState(initialOnboardingState);
@@ -1657,6 +1666,7 @@ function AppContent({
                   }
                   pendingSet={pendingSet}
                   exerciseRestSeconds={data.exerciseRestSeconds}
+                  enableRestNotifications={restNotifications.enable}
                   saveExerciseRest={(sessionId, exerciseId, seconds) =>
                     localDataAccess.isReady()
                       ? store.saveExerciseRest(sessionId, exerciseId, seconds)

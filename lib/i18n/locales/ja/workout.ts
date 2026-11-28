@@ -54,6 +54,7 @@ export default {
   'workout.completeNamed': 'セット{{index}}を完了',
   'workout.addSet': 'セットを追加',
   'workout.restActive': '休憩タイマー',
+  'workout.enableRestNotifications': '休憩の通知を有効にする',
   'workout.restDone': '休憩終了',
   'workout.remaining': {
     other: '残り{{count, number}}秒',

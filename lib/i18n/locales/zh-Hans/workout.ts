@@ -53,6 +53,7 @@ export default {
   'workout.completeNamed': '完成第 {{index}} 组',
   'workout.addSet': '添加一组',
   'workout.restActive': '休息计时器',
+  'workout.enableRestNotifications': '开启休息提醒',
   'workout.restDone': '休息结束',
   'workout.remaining': {
     other: '剩余 {{count, number}} 秒',

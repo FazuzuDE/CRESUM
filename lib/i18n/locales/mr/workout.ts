@@ -55,6 +55,7 @@ export default {
   'workout.completeNamed': 'सेट {{index}} पूर्ण करा',
   'workout.addSet': 'सेट जोडा',
   'workout.restActive': 'विश्रांतीचा टाइमर',
+  'workout.enableRestNotifications': 'विश्रांतीच्या सूचना सुरू करा',
   'workout.restDone': 'विश्रांती पूर्ण',
   'workout.remaining': {
     one: '{{count, number}} सेकंद बाकी',

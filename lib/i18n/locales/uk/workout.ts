@@ -59,6 +59,7 @@ export default {
   'workout.completeNamed': 'Позначити підхід {{index}} як виконаний',
   'workout.addSet': 'Додати підхід',
   'workout.restActive': 'Таймер відпочинку',
+  'workout.enableRestNotifications': 'Увімкнути сповіщення про відпочинок',
   'workout.restDone': 'Відпочинок завершено',
   'workout.remaining': {
     one: 'Залишилася {{count, number}} секунда',

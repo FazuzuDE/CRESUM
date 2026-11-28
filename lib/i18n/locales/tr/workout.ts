@@ -57,6 +57,7 @@ export default {
   'workout.completeNamed': '{{index}}. seti tamamla',
   'workout.addSet': 'Set ekle',
   'workout.restActive': 'Dinlenme sayacı',
+  'workout.enableRestNotifications': 'Dinlenme bildirimlerini aç',
   'workout.restDone': 'Dinlenme bitti',
   'workout.remaining': {
     one: '{{count, number}} saniye kaldı',

@@ -55,6 +55,7 @@ export default {
   'workout.completeNamed': 'Slutför set {{index}}',
   'workout.addSet': 'Lägg till set',
   'workout.restActive': 'Viloklocka',
+  'workout.enableRestNotifications': 'Aktivera vilonotiser',
   'workout.restDone': 'Vilan är klar',
   'workout.remaining': {
     one: '{{count, number}} sekund kvar',
