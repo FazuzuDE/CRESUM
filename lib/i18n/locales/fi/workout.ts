@@ -58,6 +58,7 @@ export default {
   'workout.completeNamed': 'Merkitse sarja {{index}} tehdyksi',
   'workout.addSet': 'Lisää sarja',
   'workout.restActive': 'Lepoajastin',
+  'workout.enableRestNotifications': 'Ota taukoilmoitukset käyttöön',
   'workout.restDone': 'Lepoaika päättyi',
   'workout.remaining': {
     one: '{{count, number}} sekunti jäljellä',

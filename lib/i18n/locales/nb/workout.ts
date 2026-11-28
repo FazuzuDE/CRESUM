@@ -56,6 +56,7 @@ export default {
   'workout.completeNamed': 'Fullfør sett {{index}}',
   'workout.addSet': 'Legg til sett',
   'workout.restActive': 'Pausetidtaker',
+  'workout.enableRestNotifications': 'Slå på pausevarsler',
   'workout.restDone': 'Pausen er over',
   'workout.remaining': {
     one: '{{count, number}} sekund igjen',

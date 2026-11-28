@@ -706,5 +706,21 @@
     "context": "StringLiteral/ArrayLiteralExpression/JsxExpression/JsxAttribute:edges/JsxAttributes",
     "kind": "internal",
     "reason": "Safe-area edge used by the persistent dock header measurement."
+  },
+  {
+    "file": "components/useRestNotifications.ts",
+    "line": 9,
+    "text": "workout-rest",
+    "context": "StringLiteral/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable identifier for native rest timer notification scheduling."
+  },
+  {
+    "file": "lib/rest-notifications.ts",
+    "line": 3,
+    "text": "cresum.rest.",
+    "context": "StringLiteral/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable identifier for native rest timer notification scheduling."
   }
 ]

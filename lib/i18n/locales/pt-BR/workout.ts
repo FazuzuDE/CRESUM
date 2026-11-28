@@ -62,6 +62,7 @@ export default {
   'workout.completeNamed': 'Concluir a série {{index}}',
   'workout.addSet': 'Adicionar série',
   'workout.restActive': 'Temporizador de descanso',
+  'workout.enableRestNotifications': 'Ativar notificações de descanso',
   'workout.restDone': 'Fim do descanso',
   'workout.remaining': {
     zero: 'restantes {{count, number}} segundos',

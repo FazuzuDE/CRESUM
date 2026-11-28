@@ -55,6 +55,7 @@ export default {
   'workout.completeNamed': 'Selesaikan set {{index}}',
   'workout.addSet': 'Tambah set',
   'workout.restActive': 'Pengatur waktu istirahat',
+  'workout.enableRestNotifications': 'Aktifkan notifikasi istirahat',
   'workout.restDone': 'Istirahat selesai',
   'workout.remaining': {
     other: 'Sisa {{count, number}} detik',

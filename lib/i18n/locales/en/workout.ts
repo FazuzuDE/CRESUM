@@ -55,6 +55,7 @@ export default {
   'workout.completeNamed': 'Complete set {{index}}',
   'workout.addSet': 'Add set',
   'workout.restActive': 'Rest timer',
+  'workout.enableRestNotifications': 'Enable rest notifications',
   'workout.restDone': 'Rest complete',
   'workout.remaining': {
     one: '{{count, number}} second remaining',

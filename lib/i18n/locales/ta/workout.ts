@@ -56,6 +56,7 @@ export default {
   'workout.completeNamed': 'செட் {{index}} ஐ நிறைவு செய்',
   'workout.addSet': 'செட்டைச் சேர்',
   'workout.restActive': 'ஓய்வு நேரக்காட்டி',
+  'workout.enableRestNotifications': 'ஓய்வு அறிவிப்புகளை இயக்கவும்',
   'workout.restDone': 'ஓய்வு முடிந்தது',
   'workout.remaining': {
     one: '{{count, number}} நொடிகள் மீதி',

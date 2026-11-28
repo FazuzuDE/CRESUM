@@ -340,11 +340,18 @@ function normalize(value: unknown, legacy = false): WorkoutState {
 
 export class WorkoutRepository {
   private pending: Promise<void> = Promise.resolve();
-  constructor(private readonly storage: KeyValueStorage) {}
+  constructor(
+    private readonly storage: KeyValueStorage,
+    private readonly onCommitted?: (active: WorkoutSession | null) => void,
+  ) {}
 
   async load(): Promise<WorkoutState> {
     const raw = await this.storage.getItem(STATE_KEY);
-    if (raw !== null) return normalize(parse(raw));
+    if (raw !== null) {
+      const state = normalize(parse(raw));
+      this.onCommitted?.(state.activeWorkout);
+      return state;
+    }
     const [history, active, templates] = await Promise.all(
       LEGACY_KEYS.map((key) => this.storage.getItem(key)),
     );
@@ -366,7 +373,10 @@ export class WorkoutRepository {
     const payload = JSON.stringify(state);
     const write = this.pending
       .catch(() => {})
-      .then(() => this.storage.setItem(STATE_KEY, payload));
+      .then(async () => {
+        await this.storage.setItem(STATE_KEY, payload);
+        this.onCommitted?.(state.activeWorkout);
+      });
     this.pending = write;
     return write;
   }
@@ -393,8 +403,12 @@ export class WorkoutRepository {
           }
         }
       });
-    this.pending = write.then(() => {});
-    return write;
+    const verified = write.then((result) => {
+      if (result.data) this.onCommitted?.(result.data.activeWorkout);
+      return result;
+    });
+    this.pending = verified.then(() => {});
+    return verified;
   }
 
   async waitForWrites(): Promise<void> {
