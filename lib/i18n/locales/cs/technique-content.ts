@@ -804,6 +804,15 @@ export default {
     'Klouzání chodidel: upravte jejich polohu.',
   'guide.seated-calf-raise.adaptation':
     'Technika výponů vsedě je přizpůsobená stroji. Při ovládání pojistky a dorazů se řiďte návodem na stroji.',
+  'guide.machine-hack-squat.scope': 'Hacken dřep na stroji pod úhlem 45°',
+  'guide.machine-hack-squat.setup.0':
+    'Nastav bezpečnostní dorazy podle návodu. Celá chodidla polož na plošinu, záda opři o opěrku a ramena dej pod polstry.',
+  'guide.machine-hack-squat.movement.0':
+    'Převezmi zátěž, uvolni západky a kontrolovaně klesej. Zatlač celými chodidly a nahoře nezamykej kolena. Po sérii vozík zajisti.',
+  'guide.machine-hack-squat.checks.0':
+    'Paty drž na plošině a kolena ve směru špiček.',
+  'guide.machine-hack-squat.mistakes.0':
+    'Zkrať rozsah, pokud se pánev odlepuje.',
   'guide.machine-hip-abduction.scope':
     'Pohyb obou stehen ven vsedě proti odporu stroje.',
   'guide.machine-hip-abduction.setup.0':

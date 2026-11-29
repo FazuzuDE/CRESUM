@@ -127,6 +127,11 @@ export default {
     ],
     'standing-calf-raise': ['výpony ve stoji', 'standing calf raise'],
     'seated-calf-raise': ['výpony v sedu', 'seated calf raise'],
+    'machine-hack-squat': [
+      'Hack squat',
+      'Hacken dřep',
+      'Stroj na hacken dřepy',
+    ],
     'machine-hip-abduction': [
       'Stroj na abdukci kyčlí',
       'Abdukce kyčlí vsedě',

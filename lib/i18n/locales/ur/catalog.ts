@@ -67,6 +67,7 @@ export default {
   'catalog.exercise.cable-glute-kickback': 'کیبل گلوٹ کک بیک',
   'catalog.exercise.standing-calf-raise': 'کھڑے ہو کر کاف ریز',
   'catalog.exercise.seated-calf-raise': 'بیٹھ کر کاف ریز',
+  'catalog.exercise.machine-hack-squat': 'مشین پر 45° ہیک اسکواٹ',
   'catalog.exercise.machine-hip-abduction': 'مشین پر بیٹھ کر رانیں باہر کھولنا',
   'catalog.exercise.machine-hip-adduction': 'مشین پر رانیں اندر لانا',
   'catalog.exercise.kettlebell-swing': 'کیٹل بیل سوئنگ',

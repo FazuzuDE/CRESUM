@@ -84,6 +84,7 @@ export default {
     'cable-glute-kickback': ['coice polia', 'glúteo cabo'],
     'standing-calf-raise': ['panturrilha em pé', 'gêmeos em pé'],
     'seated-calf-raise': ['panturrilha sentado', 'gêmeos sentado'],
+    'machine-hack-squat': ['Agachamento hack', 'Hack squat', 'Máquina hack'],
     'machine-hip-abduction': [
       'Cadeira abdutora',
       'Máquina abdutora',

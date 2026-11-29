@@ -65,6 +65,7 @@ export default {
   'catalog.exercise.cable-glute-kickback': 'Đá chân sau với cáp',
   'catalog.exercise.standing-calf-raise': 'Đứng nhón gót',
   'catalog.exercise.seated-calf-raise': 'Ngồi nhón gót',
+  'catalog.exercise.machine-hack-squat': 'Hack squat 45° bằng máy',
   'catalog.exercise.machine-hip-abduction': 'Dang hông ngồi trên máy',
   'catalog.exercise.machine-hip-adduction': 'Khép đùi với máy',
   'catalog.exercise.kettlebell-swing': 'Vung tạ ấm',

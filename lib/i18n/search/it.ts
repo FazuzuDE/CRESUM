@@ -74,6 +74,11 @@ export default {
     'cable-glute-kickback': ['slanci dietro cavo', 'kickback glutei'],
     'standing-calf-raise': ['polpacci in piedi', 'calf in piedi'],
     'seated-calf-raise': ['polpacci seduto', 'calf seduto'],
+    'machine-hack-squat': [
+      'Hack squat',
+      'Macchina hack squat',
+      'Squat alla slitta inclinata',
+    ],
     'machine-hip-abduction': [
       'Macchina per abduttori',
       'Abductor machine',

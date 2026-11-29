@@ -814,6 +814,15 @@ export default {
   'guide.seated-calf-raise.mistakes.2': 'Pés escorregando: reposicionamento.',
   'guide.seated-calf-raise.adaptation':
     'Adaptação da máquina da técnica sentada-calf; a liberação/segurança da máquina segue seu placard.',
+  'guide.machine-hack-squat.scope': 'Agachamento hack na máquina a 45°',
+  'guide.machine-hack-squat.setup.0':
+    'Regule os limitadores de segurança seguindo as instruções da máquina. Mantenha os pés inteiros na plataforma, as costas no encosto e os ombros sob as almofadas.',
+  'guide.machine-hack-squat.movement.0':
+    'Sustente a carga e solte as travas. Desça o carrinho com controle e suba empurrando com toda a planta do pé, sem travar os joelhos. Trave o carrinho após a série.',
+  'guide.machine-hack-squat.checks.0':
+    'Não tire os calcanhares da plataforma e alinhe os joelhos com os dedos dos pés.',
+  'guide.machine-hack-squat.mistakes.0':
+    'Reduza a profundidade se o quadril se afastar do encosto.',
   'guide.machine-hip-abduction.scope':
     'Abertura das duas coxas na posição sentada contra a resistência do aparelho.',
   'guide.machine-hip-abduction.setup.0':

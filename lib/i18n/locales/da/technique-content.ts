@@ -853,6 +853,15 @@ export default {
     'Hvis fødderne glider, så placér dem igen.',
   'guide.seated-calf-raise.adaptation':
     'Siddende læghævning tilpasset maskine. Følg maskinens vejledning for lås og sikkerhedsstop.',
+  'guide.machine-hack-squat.scope': '45° hack squat i maskine',
+  'guide.machine-hack-squat.setup.0':
+    'Indstil sikkerhedsstop efter maskinens vejledning. Sæt begge fødder fladt på pladen, med ryggen mod puden og skuldrene under puderne.',
+  'guide.machine-hack-squat.movement.0':
+    'Tag vægten, og frigør låsene. Sænk slæden kontrolleret, og pres op med hele foden uden at låse knæene. Lås slæden efter sættet.',
+  'guide.machine-hack-squat.checks.0':
+    'Hold hælene nede og knæene i tæernes retning.',
+  'guide.machine-hack-squat.mistakes.0':
+    'Gå mindre dybt, hvis bækkenet løfter sig.',
   'guide.machine-hip-abduction.scope':
     'Før begge lår ud til siden siddende mod maskinens modstand.',
   'guide.machine-hip-abduction.setup.0':

@@ -26,6 +26,7 @@ it.each([
   'treadmill-walking',
   'upright-stationary-bike',
   'machine-hip-abduction',
+  'machine-hack-squat',
 ] as const)('finds %s by its aliases in every locale', (id) => {
   for (const locale of Object.keys(localeRegistry) as AppLocale[]) {
     const aliases = searchAliases[locale].exercise[id];
@@ -700,4 +701,17 @@ it.each([
   ['prensa de pernas', 'leg-press'],
 ])('ranks European Portuguese query %s first for %s', (query, id) => {
   expect(ids(query, 'pt-PT')[0]).toBe(id);
+});
+
+it('finds the exact hack squat by its localized title and has three aliases per language', () => {
+  for (const locale of Object.keys(localeRegistry) as AppLocale[]) {
+    const label = catalogs[locale]['catalog.exercise.machine-hack-squat'];
+    expect(ids(label, locale)).toContain('machine-hack-squat');
+    expect(searchAliases[locale].exercise['machine-hack-squat']).toHaveLength(
+      3,
+    );
+  }
+  for (const query of ['Гакк-присед', 'Гакк-машина', 'Гакк-тренажёр']) {
+    expect(ids(query, 'ru')[0]).toBe('machine-hack-squat');
+  }
 });

@@ -177,6 +177,11 @@ export default {
       'standing calf raise',
     ],
     'seated-calf-raise': ['سمانة قاعد', 'رفع كعب جالس', 'seated calf raise'],
+    'machine-hack-squat': [
+      'هاك سكوات',
+      'جهاز الهاك سكوات',
+      'القرفصاء على جهاز هاك',
+    ],
     'machine-hip-abduction': [
       'جهاز إبعاد الورك',
       'جهاز فتح الفخذين',

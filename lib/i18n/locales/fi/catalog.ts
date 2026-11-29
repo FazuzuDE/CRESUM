@@ -67,6 +67,7 @@ export default {
   'catalog.exercise.cable-glute-kickback': 'Pakarapotku taljassa',
   'catalog.exercise.standing-calf-raise': 'Pohjenousu seisten',
   'catalog.exercise.seated-calf-raise': 'Pohjenousu istuen',
+  'catalog.exercise.machine-hack-squat': '45° hack-kyykky laitteessa',
   'catalog.exercise.machine-hip-abduction':
     'Lonkan loitonnus istuen laitteessa',
   'catalog.exercise.machine-hip-adduction': 'Lonkan lähennys laitteessa',

@@ -164,6 +164,11 @@ export default {
     'cable-glute-kickback': ['kabel-kickback voor billen', 'glute kickback'],
     'standing-calf-raise': ['staande kuithef', 'standing calf raise'],
     'seated-calf-raise': ['zittende kuithef', 'seated calf raise'],
+    'machine-hack-squat': [
+      'Hack squat',
+      'Hack-squatmachine',
+      'Hack squat met slede',
+    ],
     'machine-hip-abduction': [
       'Abductormachine',
       'Heupabductieapparaat',

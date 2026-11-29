@@ -828,6 +828,15 @@ export default {
   'guide.seated-calf-raise.mistakes.2': 'Kaki tergelincir: ubah posisi.',
   'guide.seated-calf-raise.adaptation':
     'Adaptasi mesin dari teknik angkat tumit duduk; pelepas dan pengaman mesin mengikuti petunjuknya.',
+  'guide.machine-hack-squat.scope': 'Hack Squat 45° dengan Mesin',
+  'guide.machine-hack-squat.setup.0':
+    'Atur pembatas pengaman sesuai petunjuk mesin. Tempelkan seluruh telapak kaki ke pelat, punggung ke bantalan, dan bahu di bawah bantalan bahu.',
+  'guide.machine-hack-squat.movement.0':
+    'Tahan beban sebelum membuka kunci. Turunkan kereta secara terkendali, lalu dorong dengan seluruh telapak kaki tanpa mengunci lutut. Kunci kereta setelah set.',
+  'guide.machine-hack-squat.checks.0':
+    'Jaga tumit tetap menempel dan arah lutut mengikuti jari kaki.',
+  'guide.machine-hack-squat.mistakes.0':
+    'Kurangi kedalaman jika panggul terangkat dari bantalan.',
   'guide.machine-hip-abduction.scope':
     'Kedua paha bergerak ke luar saat duduk melawan tahanan mesin.',
   'guide.machine-hip-abduction.setup.0':

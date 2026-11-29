@@ -259,6 +259,7 @@ export default {
       'kurchoni madamalu ettadam',
       'seated calf raise',
     ],
+    'machine-hack-squat': ['హ్యాక్ స్క్వాట్', 'హ్యాక్ స్క్వాట్ మెషీన్', 'Hack squat'],
     'machine-hip-abduction': [
       'హిప్ అబ్డక్టర్ మెషిన్',
       'తొడలు విప్పే యంత్రం',

@@ -32,6 +32,7 @@ describe('canonical exercise metadata', () => {
               'kettlebell-goblet-squat',
               'captains-chair-knee-raise',
               'machine-hip-abduction',
+              'machine-hack-squat',
               'hanging-straight-leg-raise',
             ].includes(id),
         )
@@ -244,4 +245,14 @@ it('derives the machine abduction group and filtering from one regional profile'
   for (const muscle of ['quadriceps', 'calves', 'adductors'] as const) {
     expect(filterExercises([abduction], { muscle })).toEqual([]);
   }
+});
+
+it('classifies the inclined hack squat as quad-primary with glutes and hamstrings assisting', () => {
+  expect(findExercise('machine-hack-squat')).toMatchObject({
+    primaryMuscles: ['quadriceps'],
+    secondaryMuscles: ['glutes', 'hamstrings'],
+    measurement: 'repetitions',
+    movementPattern: 'squat',
+    equipment: ['machine'],
+  });
 });

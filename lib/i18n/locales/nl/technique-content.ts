@@ -867,6 +867,15 @@ export default {
     'Je voeten glijden weg: zet je voorvoeten opnieuw stevig neer.',
   'guide.seated-calf-raise.adaptation':
     'De zittende kuitoefening is aangepast aan een toestel. Volg de aanwijzingen op het toestel voor de ontgrendeling en de veiligheidsvoorzieningen.',
+  'guide.machine-hack-squat.scope': '45° hack squat op de machine',
+  'guide.machine-hack-squat.setup.0':
+    'Stel de veiligheidsstops volgens de handleiding in. Zet beide voeten plat op de plaat, houd je rug tegen de rugsteun en plaats je schouders onder de kussens.',
+  'guide.machine-hack-squat.movement.0':
+    'Neem de last over en ontgrendel de slede. Zak beheerst en duw met je hele voeten omhoog zonder je knieën op slot te zetten. Vergrendel de slede na de set.',
+  'guide.machine-hack-squat.checks.0':
+    'Houd je hielen op de plaat en beweeg je knieën in de richting van je tenen.',
+  'guide.machine-hack-squat.mistakes.0':
+    'Zak minder diep als je bekken loskomt.',
   'guide.machine-hip-abduction.scope':
     'Beide bovenbenen zittend naar buiten bewegen tegen de weerstand van het toestel.',
   'guide.machine-hip-abduction.setup.0':

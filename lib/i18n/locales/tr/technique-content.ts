@@ -778,6 +778,15 @@ export default {
   'guide.seated-calf-raise.mistakes.2': 'Ayak kayması: reposition.',
   'guide.seated-calf-raise.adaptation':
     'Oturmuş-kalf tekniğinin makine uyarlaması; makine bırakma/güvenlik levhasını takip eder.',
+  'guide.machine-hack-squat.scope': '45° makinede hack squat',
+  'guide.machine-hack-squat.setup.0':
+    'Emniyet durdurucularını makinenin talimatına göre ayarla. Ayak tabanlarını platforma, sırtını mindere ve omuzlarını pedlerin altına yerleştir.',
+  'guide.machine-hack-squat.movement.0':
+    'Yükü aldıktan sonra kilitleri aç. Kızağı kontrollü indir; dizlerini kilitlemeden ayak tabanlarının tamamıyla iterek yüksel. Set sonunda kızağı kilitle.',
+  'guide.machine-hack-squat.checks.0':
+    'Topuklarını kaldırma ve dizlerini ayak parmaklarınla aynı yönde tut.',
+  'guide.machine-hack-squat.mistakes.0':
+    'Kalçan destekten ayrılıyorsa daha az in.',
   'guide.machine-hip-abduction.scope':
     'Makinenin direncine karşı oturarak her iki uyluğu dışa açma.',
   'guide.machine-hip-abduction.setup.0':
