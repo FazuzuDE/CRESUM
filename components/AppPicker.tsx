@@ -1,11 +1,20 @@
 import { createThemedStyles } from '@/components/AppThemeProvider';
-import { useEffect, useRef, useReducer, useState, useMemo } from 'react';
-import type { ComponentType } from 'react';
+import {
+  useEffect,
+  useRef,
+  useReducer,
+  useState,
+  useMemo,
+  useCallback,
+} from 'react';
+import type { ComponentRef, ComponentType } from 'react';
 import {
   Animated,
   FlatList,
   Platform,
   Pressable,
+  ScrollView,
+  type ScrollViewProps,
   View,
   useWindowDimensions,
   type ViewProps,
@@ -18,6 +27,7 @@ import { useWheelClick } from './useWheelClick';
 
 type Props = {
   flexible?: boolean;
+  inline?: boolean;
   cyclic?: boolean;
   audible?: boolean;
   columns: string[][];
@@ -28,7 +38,7 @@ type Props = {
 };
 type NativeProps = Omit<
   Props,
-  'onChange' | 'onInteractionChange' | 'cyclic' | 'audible'
+  'onChange' | 'onInteractionChange' | 'cyclic' | 'audible' | 'inline'
 > &
   ViewProps & {
     selectionRevision: number;
@@ -52,6 +62,7 @@ export function AppPicker({
   onChange,
   onInteractionChange,
   flexible = false,
+  inline = false,
   cyclic = false,
   audible = false,
 }: Props) {
@@ -99,6 +110,7 @@ export function AppPicker({
           <WheelColumn
             key={component}
             options={options}
+            inline={inline && !cyclic}
             cyclic={cyclic}
             audible={audible}
             selected={selected[component] ?? 0}
@@ -121,6 +133,7 @@ export function AppPicker({
 }
 function WheelColumn({
   options,
+  inline,
   cyclic,
   audible,
   selected,
@@ -132,6 +145,7 @@ function WheelColumn({
   onInteractionChange,
 }: {
   options: string[];
+  inline: boolean;
   cyclic: boolean;
   audible: boolean;
   selected: number;
@@ -160,6 +174,16 @@ function WheelColumn({
     [options, looping],
   );
   const list = useRef<FlatList<string>>(null);
+  const inlineScroll = useRef<ComponentRef<typeof ScrollView>>(null);
+  const [initialOffset] = useState(() => ({ x: 0, y: selected * height }));
+  const scrollToRow = useCallback(
+    (row: number, animated: boolean) => {
+      if (inline)
+        inlineScroll.current?.scrollTo({ x: 0, y: row * height, animated });
+      else list.current?.scrollToOffset({ offset: row * height, animated });
+    },
+    [height, inline],
+  );
   const physical = useRef(origin + selected);
   const [scrollOffset] = useState(
     () => new Animated.Value((origin + selected) * height),
@@ -192,10 +216,7 @@ function WheelColumn({
       clearSettle();
       physical.current = origin + selected;
       scrollOffset.setValue(physical.current * height);
-      list.current?.scrollToOffset({
-        offset: physical.current * height,
-        animated: false,
-      });
+      scrollToRow(physical.current, false);
       onInteractionChange?.(false);
     }
   }, [
@@ -205,16 +226,14 @@ function WheelColumn({
     origin,
     revision,
     scrollOffset,
+    scrollToRow,
     onInteractionChange,
   ]);
   const recenter = () => {
     if (!looping) return;
     physical.current = origin + last.current;
     scrollOffset.setValue(physical.current * height);
-    list.current?.scrollToOffset({
-      offset: physical.current * height,
-      animated: false,
-    });
+    scrollToRow(physical.current, false);
   };
   const choose = (row: number, haptic = true) => {
     if (!options.length) return;
@@ -271,145 +290,157 @@ function WheelColumn({
       },
     },
   );
-  return (
-    <View style={{ flex: 1, height: viewport }}>
-      <Animated.FlatList
-        ref={list}
-        data={rows}
-        accessible
-        accessibilityRole="adjustable"
-        accessibilityLabel={label}
-        accessibilityHint={t('picker.hint')}
-        accessibilityValue={{
-          min: 0,
-          max: Math.max(0, options.length - 1),
-          now: selected,
-          text: options[selected],
-        }}
-        accessibilityActions={[{ name: 'increment' }, { name: 'decrement' }]}
-        onAccessibilityAction={({ nativeEvent }) => {
-          if (
-            nativeEvent.actionName !== 'increment' &&
-            nativeEvent.actionName !== 'decrement'
-          )
-            return;
+  const wheelProps: ScrollViewProps = {
+    accessible: true,
+    accessibilityRole: 'adjustable',
+    accessibilityLabel: label,
+    accessibilityHint: t('picker.hint'),
+    accessibilityValue: {
+      min: 0,
+      max: Math.max(0, options.length - 1),
+      now: selected,
+      text: options[selected],
+    },
+    accessibilityActions: [{ name: 'increment' }, { name: 'decrement' }],
+    onAccessibilityAction: ({ nativeEvent }) => {
+      if (
+        nativeEvent.actionName !== 'increment' &&
+        nativeEvent.actionName !== 'decrement'
+      )
+        return;
+      clearSettle();
+      dragging.current = false;
+      momentum.current = false;
+      if (options.length > 1) click();
+      choose(
+        physical.current + (nativeEvent.actionName === 'increment' ? 1 : -1),
+      );
+      recenter();
+      scrollOffset.setValue(physical.current * height);
+      scrollToRow(physical.current, false);
+      onInteractionChange?.(false);
+    },
+    contentContainerStyle: { paddingVertical: padding },
+    snapToInterval: height,
+    decelerationRate: looping ? 'normal' : 'fast',
+    showsVerticalScrollIndicator: false,
+    scrollEventThrottle: 16,
+    onScrollBeginDrag: () => {
+      clearSettle();
+      onInteractionChange?.(true);
+      dragging.current = true;
+      momentum.current = true;
+      released.current = false;
+    },
+    onScroll: scroll,
+    onScrollEndDrag: ({ nativeEvent }) => {
+      if (looping) {
+        track(nativeEvent.contentOffset.y);
+        dragging.current = false;
+        released.current = true;
+        waitForIdle();
+      } else {
+        if (dragging.current)
+          choose(Math.round(nativeEvent.contentOffset.y / height));
+        dragging.current = false;
+        onInteractionChange?.(false);
+      }
+    },
+    onMomentumScrollBegin: () => {
+      clearSettle();
+      if (momentum.current) onInteractionChange?.(true);
+      if (looping && momentum.current) waitForIdle();
+      else if (!looping) dragging.current = momentum.current;
+    },
+    onMomentumScrollEnd: ({ nativeEvent }) => {
+      if (looping) {
+        if (dragging.current || momentum.current)
+          track(nativeEvent.contentOffset.y);
+        finish();
+      } else {
+        clearSettle();
+        if (dragging.current)
+          choose(Math.round(nativeEvent.contentOffset.y / height));
+        dragging.current = false;
+        momentum.current = false;
+        onInteractionChange?.(false);
+      }
+    },
+  };
+  const renderRow = ({ item, index }: { item: string; index: number }) => {
+    const inputRange = [-2.5, -1, 0, 1, 2.5].map(
+      (distance) => (index + distance) * height,
+    );
+    const tilt = scrollOffset.interpolate({
+      inputRange,
+      outputRange: [58, 22, 0, -22, -58].map((angle) => `${angle}deg`),
+      extrapolate: 'clamp',
+    });
+    const opacity = scrollOffset.interpolate({
+      inputRange,
+      outputRange: [0.14, 0.58, 1, 0.58, 0.14],
+      extrapolate: 'clamp',
+    });
+    return (
+      <Pressable
+        key={index}
+        accessible={false}
+        style={[s.row, { height }]}
+        onPress={() => {
           clearSettle();
           dragging.current = false;
           momentum.current = false;
-          if (options.length > 1) click();
-          choose(
-            physical.current +
-              (nativeEvent.actionName === 'increment' ? 1 : -1),
-          );
-          recenter();
-          scrollOffset.setValue(physical.current * height);
-          list.current?.scrollToOffset({
-            offset: physical.current * height,
-            animated: false,
-          });
+          if (index % options.length !== last.current) click();
+          choose(index);
+          scrollToRow(index, true);
           onInteractionChange?.(false);
         }}
-        initialScrollIndex={origin + selected}
-        getItemLayout={(_, index) => ({
-          length: height,
-          offset: index * height,
-          index,
-        })}
-        contentContainerStyle={{ paddingVertical: padding }}
-        snapToInterval={height}
-        decelerationRate={looping ? 'normal' : 'fast'}
-        showsVerticalScrollIndicator={false}
-        scrollEventThrottle={16}
-        onScrollBeginDrag={() => {
-          clearSettle();
-          onInteractionChange?.(true);
-          dragging.current = true;
-          momentum.current = true;
-          released.current = false;
-        }}
-        onScroll={scroll}
-        onScrollEndDrag={({ nativeEvent }) => {
-          if (looping) {
-            track(nativeEvent.contentOffset.y);
-            dragging.current = false;
-            released.current = true;
-            waitForIdle();
-          } else {
-            if (dragging.current)
-              choose(Math.round(nativeEvent.contentOffset.y / height));
-            dragging.current = false;
-            onInteractionChange?.(false);
-          }
-        }}
-        onMomentumScrollBegin={() => {
-          clearSettle();
-          if (momentum.current) onInteractionChange?.(true);
-          if (looping && momentum.current) waitForIdle();
-          else if (!looping) dragging.current = momentum.current;
-        }}
-        onMomentumScrollEnd={({ nativeEvent }) => {
-          if (looping) {
-            if (dragging.current || momentum.current)
-              track(nativeEvent.contentOffset.y);
-            finish();
-          } else {
-            clearSettle();
-            if (dragging.current)
-              choose(Math.round(nativeEvent.contentOffset.y / height));
-            dragging.current = false;
-            momentum.current = false;
-            onInteractionChange?.(false);
-          }
-        }}
-        keyExtractor={(_, i) => String(i)}
-        renderItem={({ item, index }) => {
-          const inputRange = [-2.5, -1, 0, 1, 2.5].map(
-            (distance) => (index + distance) * height,
-          );
-          const tilt = scrollOffset.interpolate({
-            inputRange,
-            outputRange: [58, 22, 0, -22, -58].map((angle) => `${angle}deg`),
-            extrapolate: 'clamp',
-          });
-          const opacity = scrollOffset.interpolate({
-            inputRange,
-            outputRange: [0.14, 0.58, 1, 0.58, 0.14],
-            extrapolate: 'clamp',
-          });
-          return (
-            <Pressable
-              accessible={false}
-              style={[s.row, { height }]}
-              onPress={() => {
-                clearSettle();
-                dragging.current = false;
-                momentum.current = false;
-                if (index % options.length !== last.current) click();
-                choose(index);
-                list.current?.scrollToOffset({
-                  offset: index * height,
-                  animated: true,
-                });
-                onInteractionChange?.(false);
-              }}
-            >
-              <Animated.Text
-                numberOfLines={1}
-                adjustsFontSizeToFit
-                style={[
-                  s.text,
-                  {
-                    opacity,
-                    transform: [{ perspective: 480 }, { rotateX: tilt }],
-                  },
-                ]}
-              >
-                {item}
-              </Animated.Text>
-            </Pressable>
-          );
-        }}
-      />
+      >
+        <Animated.Text
+          numberOfLines={1}
+          adjustsFontSizeToFit
+          style={[
+            s.text,
+            {
+              opacity,
+              transform: [{ perspective: 480 }, { rotateX: tilt }],
+            },
+          ]}
+        >
+          {item}
+        </Animated.Text>
+      </Pressable>
+    );
+  };
+  return (
+    <View style={{ flex: 1, height: viewport }}>
+      {inline ? (
+        // The bounded inline wheel keeps its own scrolling inside the form.
+        <Animated.ScrollView
+          {...wheelProps}
+          ref={inlineScroll}
+          nestedScrollEnabled
+          automaticallyAdjustContentInsets={false}
+          keyboardShouldPersistTaps="handled"
+          contentOffset={initialOffset}
+        >
+          {rows.map((item, index) => renderRow({ item, index }))}
+        </Animated.ScrollView>
+      ) : (
+        <Animated.FlatList
+          {...wheelProps}
+          ref={list}
+          data={rows}
+          initialScrollIndex={origin + selected}
+          getItemLayout={(_, index) => ({
+            length: height,
+            offset: index * height,
+            index,
+          })}
+          keyExtractor={(_, index) => String(index)}
+          renderItem={renderRow}
+        />
+      )}
     </View>
   );
 }

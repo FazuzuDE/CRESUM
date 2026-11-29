@@ -4815,3 +4815,11 @@ Reuse the interaction for comparable horizontal segments. Tapping Profile again
 while editing personalization returns to the Profile overview. See
 [Product](PRODUCT.md#fast-set-entry-and-profile-personalization--approved-2026-11-29)
 and [Design System](DESIGN_SYSTEM.md#sliding-selection--approved-2026-11-29).
+
+## 2026-11-29 — Tab reselection and full-row personalization
+
+Apply reselection to all four dock tabs, including a second tap before a queued
+tab appears. Return to that tab’s main screen and reset its scroll position.
+Keep the active workout and its timer in the workout store. Focus or expand an
+editable personalization row from any point on the row. The birthday wheel
+stays inline with bounded non-virtualized columns in the fallback.

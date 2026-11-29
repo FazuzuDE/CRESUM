@@ -1882,5 +1882,61 @@
     "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'ace-captains-chair'/ObjectLiteralExpression",
     "kind": "bibliography",
     "reason": "Publisher and title of the referenced manual."
+  },
+  {
+    "file": "app/index.tsx",
+    "line": 1660,
+    "text": "`home-${tabReselections.home}`",
+    "context": "TemplateExpression/JsxExpression/JsxAttribute:key/JsxAttributes/JsxOpeningElement",
+    "kind": "internal",
+    "reason": "React scene key for returning a dock tab to its root."
+  },
+  {
+    "file": "app/index.tsx",
+    "line": 1690,
+    "text": "`workout-${tabReselections.workout}`",
+    "context": "TemplateExpression/JsxExpression/JsxAttribute:key/JsxAttributes/JsxOpeningElement",
+    "kind": "internal",
+    "reason": "React scene key for returning a dock tab to its root."
+  },
+  {
+    "file": "app/index.tsx",
+    "line": 1831,
+    "text": "`profile-${tabReselections.profile}`",
+    "context": "TemplateExpression/JsxExpression/JsxAttribute:key/JsxAttributes/JsxOpeningElement",
+    "kind": "internal",
+    "reason": "React scene key for returning a dock tab to its root."
+  },
+  {
+    "file": "components/AppPicker.tsx",
+    "line": 304,
+    "text": "increment",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/ArrayLiteralExpression/PropertyAssignment:accessibilityActions",
+    "kind": "internal",
+    "reason": "React Native accessibility action or wheel deceleration identifier."
+  },
+  {
+    "file": "components/AppPicker.tsx",
+    "line": 304,
+    "text": "decrement",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/ArrayLiteralExpression/PropertyAssignment:accessibilityActions",
+    "kind": "internal",
+    "reason": "React Native accessibility action or wheel deceleration identifier."
+  },
+  {
+    "file": "components/AppPicker.tsx",
+    "line": 325,
+    "text": "normal",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:decelerationRate/ObjectLiteralExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "React Native accessibility action or wheel deceleration identifier."
+  },
+  {
+    "file": "components/AppPicker.tsx",
+    "line": 325,
+    "text": "fast",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:decelerationRate/ObjectLiteralExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "React Native accessibility action or wheel deceleration identifier."
   }
 ]

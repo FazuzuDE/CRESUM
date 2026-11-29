@@ -145,6 +145,7 @@ function Stats({
   visible,
   section,
   onSectionChange,
+  overviewKey,
   history,
   activeWorkout,
   measurements,
@@ -153,6 +154,7 @@ function Stats({
   visible: boolean;
   section: 'overview' | 'muscles';
   onSectionChange: (section: 'overview' | 'muscles') => void;
+  overviewKey: number;
   history: Session[];
   activeWorkout?: Session;
   measurements: BodyWeightProps & { updatedAt: number };
@@ -199,6 +201,7 @@ function Stats({
     <View style={s.progressPane}>
       <RetainedProgressPane active={section === 'overview'}>
         <ProgressScrollView
+          key={overviewKey}
           contentContainerStyle={[s.content, s.progressContent]}
           sections={[
             {
@@ -510,11 +513,20 @@ function AppContent({
   const {
     active: tab,
     select: setTab,
+    press: pressTab,
     transition,
     headerHeight,
     setHeaderHeight,
   } = useTabNavigation(initialTab);
   const scenes = { active: tab, transition, headerHeight };
+  const [tabReselections, setTabReselections] = useState<
+    Record<DockTab, number>
+  >({
+    home: 0,
+    workout: 0,
+    progress: 0,
+    profile: 0,
+  });
   const [progressSection, setProgressSection] = useState<
     'overview' | 'muscles'
   >('overview');
@@ -1643,7 +1655,11 @@ function AppContent({
           <View style={s.tabViewport}>
             <TabHeaderMeasure onHeight={setHeaderHeight} />
             {tab === 'home' || transition?.from === 'home' ? (
-              <TabScene name="home" {...scenes}>
+              <TabScene
+                name="home"
+                key={`home-${tabReselections.home}`}
+                {...scenes}
+              >
                 <HomeDashboard
                   design={homeDesign.value}
                   onStartEmpty={startEmpty}
@@ -1669,7 +1685,11 @@ function AppContent({
               </TabScene>
             ) : null}
             {tab === 'workout' || transition?.from === 'workout' ? (
-              <TabScene name="workout" {...scenes}>
+              <TabScene
+                name="workout"
+                key={`workout-${tabReselections.workout}`}
+                {...scenes}
+              >
                 <Workout
                   session={data.activeWorkout}
                   timedActivities={timedActivitiesForWorkout(
@@ -1749,6 +1769,7 @@ function AppContent({
                     tab === 'progress' || transition?.from === 'progress'
                   }
                   section={progressSection}
+                  overviewKey={tabReselections.progress}
                   onSectionChange={setProgressSection}
                   history={data.history}
                   activeWorkout={data.activeWorkout ?? undefined}
@@ -1805,7 +1826,11 @@ function AppContent({
                 />
               </TabScene>
             ) : null}
-            <TabScene name="profile" {...scenes}>
+            <TabScene
+              name="profile"
+              key={`profile-${tabReselections.profile}`}
+              {...scenes}
+            >
               {editingPersonalization ? (
                 <Personalization
                   answers={onboardingState.answers}
@@ -1920,9 +1945,16 @@ function AppContent({
           <Dock
             active={tab}
             onChange={(next) => {
-              if (next === 'profile' && tab === 'profile')
+              if (!pressTab(next)) return;
+              if (next === 'profile') {
+                if (personalizationOperation.current) return;
                 closePersonalization();
-              setTab(next, true);
+              }
+              if (next === 'progress') setProgressSection('overview');
+              setTabReselections((counts) => ({
+                ...counts,
+                [next]: counts[next] + 1,
+              }));
             }}
             onHeightChange={setDockSpace}
             transparency={dockGlass.value}
