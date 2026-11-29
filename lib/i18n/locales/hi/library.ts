@@ -20,6 +20,7 @@ export default {
   'library.closeLibrary': 'अभ्यास लाइब्रेरी बंद करें',
   'library.back': 'वापस',
   'library.close': 'बंद करें',
+  'library.hideKeyboard': 'कीबोर्ड छिपाएँ',
   'library.searchLabel': 'अभ्यास लाइब्रेरी में खोजें',
   'library.searchPlaceholder': 'अभ्यास खोजें',
   'library.muscle': 'मांसपेशी',

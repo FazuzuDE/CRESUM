@@ -18,6 +18,7 @@ export default {
   'library.closeLibrary': 'ปิดคลังท่าออกกำลังกาย',
   'library.back': 'ย้อนกลับ',
   'library.close': 'ปิด',
+  'library.hideKeyboard': 'ซ่อนแป้นพิมพ์',
   'library.searchLabel': 'ค้นหาในคลังท่าออกกำลังกาย',
   'library.searchPlaceholder': 'ค้นหาท่า',
   'library.muscle': 'กล้ามเนื้อ',

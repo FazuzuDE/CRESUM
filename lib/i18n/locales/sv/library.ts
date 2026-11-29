@@ -20,6 +20,7 @@ export default {
   'library.closeLibrary': 'Stäng övningsbiblioteket',
   'library.back': 'Tillbaka',
   'library.close': 'Stäng',
+  'library.hideKeyboard': 'Dölj tangentbordet',
   'library.searchLabel': 'Sök i övningsbiblioteket',
   'library.searchPlaceholder': 'Sök övningar',
   'library.muscle': 'Muskler',

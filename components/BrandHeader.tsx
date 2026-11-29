@@ -104,6 +104,7 @@ export function BrandHeaderBackdrop({
   const glass = (
     <GlassMaterial
       borderRadius={0}
+      edgeToEdge
       solid={transparency === 0 || (Platform.OS === 'ios' && reduced)}
       transparency={transparency}
     />

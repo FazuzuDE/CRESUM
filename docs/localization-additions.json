@@ -1290,5 +1290,13 @@
     "context": "TemplateExpression/JsxExpression/JsxAttribute:transform/JsxAttributes/JsxSelfClosingElement",
     "kind": "internal",
     "reason": "Static vector outline or affine transform; never shown as text."
+  },
+  {
+    "file": "components/ExerciseLibrary.tsx",
+    "line": 599,
+    "text": "M3 8v9a2 2 0 0 0 2 2h13M7 6h12a2 2 0 0 1 2 2v8M7 11h.01m3 0h.01m4 0h.01m3 0h.01M8 15h7M3 3l18 18",
+    "context": "StringLiteral/JsxAttribute:d/JsxAttributes/JsxSelfClosingElement/JsxElement",
+    "kind": "internal",
+    "reason": "Vector path for the keyboard dismiss icon."
   }
 ]

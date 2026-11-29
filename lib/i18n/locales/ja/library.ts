@@ -19,6 +19,7 @@ export default {
   'library.closeLibrary': 'エクササイズライブラリを閉じる',
   'library.back': '戻る',
   'library.close': '閉じる',
+  'library.hideKeyboard': 'キーボードを隠す',
   'library.searchLabel': 'エクササイズライブラリを検索',
   'library.searchPlaceholder': 'エクササイズを検索',
   'library.muscle': '筋肉',
