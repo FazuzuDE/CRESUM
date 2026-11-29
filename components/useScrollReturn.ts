@@ -8,7 +8,6 @@ import {
   progressScrollTarget,
   type ProgressSectionPosition,
 } from '@/lib/progress-scroll';
-import { spacing } from '@/lib/theme';
 
 export function useScrollReturn(
   scrollTo: (y: number, animated: boolean) => void,
@@ -17,7 +16,9 @@ export function useScrollReturn(
   const positions = useRef<Record<string, ProgressSectionPosition>>({});
   const offset = useRef(0);
   const armed = useRef(false);
-  const [visible, setVisible] = useState(false);
+  const [atTop, setAtTop] = useState(true);
+  const [viewport, setViewport] = useState(0);
+  const [content, setContent] = useState(0);
   const [toTop, setToTop] = useState(false);
   useEffect(() => {
     let mounted = true;
@@ -50,7 +51,10 @@ export function useScrollReturn(
     [reset],
   );
   return {
-    visible,
+    visible: atTop ? viewport > 0 && content > viewport + 1 : true,
+    atTop,
+    setViewport,
+    setContent,
     toTop,
     reset,
     register,
@@ -60,9 +64,16 @@ export function useScrollReturn(
     },
     onScroll(event: NativeSyntheticEvent<NativeScrollEvent>) {
       offset.current = Math.max(0, event.nativeEvent.contentOffset.y);
-      setVisible(offset.current > spacing.xxl);
+      const top = offset.current <= 1;
+      setAtTop(top);
+      if (top && armed.current) reset();
     },
     jump() {
+      if (offset.current <= 1) {
+        const target = Math.min(viewport, content - viewport);
+        if (target > 1) scrollTo(target, !reducedMotion.current);
+        return;
+      }
       const target = progressScrollTarget(
         offset.current,
         Object.values(positions.current),

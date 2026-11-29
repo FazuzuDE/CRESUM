@@ -4,6 +4,7 @@ export default {
   'artwork.generic': '운동 이미지를 사용할 수 없습니다',
   'backup.shareTitle': 'CRESUM 백업 저장',
   'workout.retrySaveLoad': '저장 또는 불러오기 다시 시도',
+  'scroll.down': '아래로 스크롤',
   'scroll.top': '페이지 맨 위로',
   'scroll.section': '섹션 처음으로',
   'scroll.hint':

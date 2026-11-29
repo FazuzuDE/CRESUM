@@ -4,6 +4,7 @@ export default {
   'artwork.generic': 'ไม่มีภาพประกอบท่านี้',
   'backup.shareTitle': 'บันทึกข้อมูลสำรอง CRESUM',
   'workout.retrySaveLoad': 'ลองบันทึกหรือโหลดอีกครั้ง',
+  'scroll.down': 'เลื่อนลง',
   'scroll.top': 'กลับไปด้านบน',
   'scroll.section': 'กลับไปต้นส่วน',
   'scroll.hint': 'แตะครั้งแรกเพื่อกลับไปต้นส่วน แตะอีกครั้งเพื่อกลับไปด้านบนสุดของหน้า',

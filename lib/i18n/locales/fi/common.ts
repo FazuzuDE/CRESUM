@@ -4,6 +4,7 @@ export default {
   'artwork.generic': 'Liikkeen kuvaa ei ole saatavilla',
   'backup.shareTitle': 'Tallenna CRESUM-varmuuskopio',
   'workout.retrySaveLoad': 'Yritä tallennusta tai latausta uudelleen',
+  'scroll.down': 'Vieritä alas',
   'scroll.top': 'Takaisin sivun alkuun',
   'scroll.section': 'Takaisin osion alkuun',
   'scroll.hint': 'Ensimmäinen napautus vie osion alkuun, toinen sivun alkuun',

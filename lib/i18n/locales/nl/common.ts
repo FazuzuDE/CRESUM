@@ -4,6 +4,7 @@ export default {
   'artwork.generic': 'Oefenafbeelding niet beschikbaar',
   'backup.shareTitle': 'CRESUM-back-up opslaan',
   'workout.retrySaveLoad': 'Opslaan of laden opnieuw proberen',
+  'scroll.down': 'Omlaag scrollen',
   'scroll.top': 'Naar boven',
   'scroll.section': 'Naar het begin van dit onderdeel',
   'scroll.hint':

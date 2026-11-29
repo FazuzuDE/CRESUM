@@ -1477,6 +1477,9 @@ locally saved exercise and state.
 Appearance provides a separate notification transparency slider. The floating
 scroll-return button uses the same glass and transparency value as the bottom
 menu. Respect the system's Reduce Transparency preference for both surfaces.
+On scrollable vertical pages and sheets, show a down arrow at the top in the
+same glass circle. It advances up to one viewport. After scrolling, show the
+existing up arrow with its section and page-top actions.
 
 ### Finish Workout
 

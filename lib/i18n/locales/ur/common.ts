@@ -4,6 +4,7 @@ export default {
   'artwork.generic': 'ورزش کی تصویر دستیاب نہیں',
   'backup.shareTitle': 'CRESUM کا بیک اپ محفوظ کریں',
   'workout.retrySaveLoad': 'محفوظ کرنے یا لوڈ کرنے کی دوبارہ کوشش کریں',
+  'scroll.down': 'نیچے اسکرول کریں',
   'scroll.top': 'صفحے کے اوپر جائیں',
   'scroll.section': 'حصے کے شروع میں جائیں',
   'scroll.hint':

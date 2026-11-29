@@ -4,6 +4,7 @@ export default {
   'artwork.generic': 'Ilustrasi latihan tidak tersedia',
   'backup.shareTitle': 'Simpan cadangan CRESUM',
   'workout.retrySaveLoad': 'Coba simpan atau muat lagi',
+  'scroll.down': 'Gulir ke bawah',
   'scroll.top': 'Kembali ke atas halaman',
   'scroll.section': 'Kembali ke awal bagian',
   'scroll.hint':

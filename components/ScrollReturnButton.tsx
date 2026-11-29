@@ -42,13 +42,17 @@ export function ScrollReturnButton({
     >
       <FloatingGlassButton
         accessibilityLabel={
-          control.toTop ? t('scroll.top') : t('scroll.section')
+          control.atTop
+            ? t('scroll.down')
+            : control.toTop
+              ? t('scroll.top')
+              : t('scroll.section')
         }
-        accessibilityHint={t('scroll.hint')}
+        accessibilityHint={control.atTop ? undefined : t('scroll.hint')}
         onPress={control.jump}
       >
         <Ionicons
-          name="arrow-up"
+          name={control.atTop ? 'arrow-down' : 'arrow-up'}
           size={24}
           color={colors.textPrimary}
           accessible={false}

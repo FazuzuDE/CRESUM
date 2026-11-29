@@ -4,6 +4,7 @@ export default {
   'artwork.generic': 'பயிற்சி வரைபடம் இல்லை',
   'backup.shareTitle': 'CRESUM காப்புக்கோப்பினை சேமி',
   'workout.retrySaveLoad': 'சேமிப்பதை அல்லது ஏற்றுவதைத் திரும்ப முயற்சிக்கவும்',
+  'scroll.down': 'கீழே உருட்டவும்',
   'scroll.top': 'பக்கத்தின் மேல்',
   'scroll.section': 'பகுதி ஆரம்பத்திற்கு திரும்பு',
   'scroll.hint':

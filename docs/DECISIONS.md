@@ -4823,3 +4823,10 @@ tab appears. Return to that tab’s main screen and reset its scroll position.
 Keep the active workout and its timer in the workout store. Focus or expand an
 editable personalization row from any point on the row. The birthday wheel
 stays inline with bounded non-virtualized columns in the fallback.
+
+## 2026-11-29 — Directional scroll arrow and equipment sheets
+
+Show the down arrow at the start of scrollable vertical content and the up
+arrow after scrolling. Tapping down advances up to one viewport. Give the
+equipment catalog and equipment chooser a bounded sheet height so their
+scrollable rows have space on iOS and Android.

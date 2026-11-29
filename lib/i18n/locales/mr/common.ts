@@ -4,6 +4,7 @@ export default {
   'artwork.generic': 'व्यायामाचे चित्र उपलब्ध नाही',
   'backup.shareTitle': 'CRESUM बॅकअप जतन करा',
   'workout.retrySaveLoad': 'जतन करणे किंवा लोड करणे पुन्हा प्रयत्न करा',
+  'scroll.down': 'खाली स्क्रोल करा',
   'scroll.top': 'पानाच्या सुरुवातीला जा',
   'scroll.section': 'विभागाच्या सुरुवातीला जा',
   'scroll.hint':

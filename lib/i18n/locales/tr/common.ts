@@ -4,6 +4,7 @@ export default {
   'artwork.generic': 'Egzersiz görseli kullanılamıyor',
   'backup.shareTitle': 'CRESUM yedeğini kaydet',
   'workout.retrySaveLoad': 'Kaydetmeyi veya yüklemeyi yeniden dene',
+  'scroll.down': 'Aşağı kaydır',
   'scroll.top': 'Sayfanın başına dön',
   'scroll.section': 'Bölümün başına dön',
   'scroll.hint':

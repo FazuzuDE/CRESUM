@@ -4,6 +4,7 @@ export default {
   'artwork.generic': 'ব্যায়ামের ছবি পাওয়া যাচ্ছে না',
   'backup.shareTitle': 'CRESUM ব্যাকআপ সেভ করুন',
   'workout.retrySaveLoad': 'সেভ বা লোড করার জন্য আবার চেষ্টা করুন',
+  'scroll.down': 'নিচে স্ক্রল করুন',
   'scroll.top': 'পৃষ্ঠার শুরুতে ফিরুন',
   'scroll.section': 'এই অংশের শুরুতে ফিরুন',
   'scroll.hint': 'প্রথম ট্যাপে বর্তমান অংশের শুরুতে এবং পরের ট্যাপে পৃষ্ঠার শুরুতে যান',
