@@ -51,6 +51,8 @@ export const AppScrollView = forwardRef<
     contentContainerStyle,
     onScroll,
     onScrollBeginDrag,
+    onLayout,
+    onContentSizeChange,
     sectionPositions,
     ...props
   },
@@ -90,6 +92,14 @@ export const AppScrollView = forwardRef<
           { paddingBottom: spacing.xxxl + spacing.lg + bottomOverlay },
         ]}
         scrollEventThrottle={props.scrollEventThrottle ?? 16}
+        onLayout={(event) => {
+          control.setViewport(event.nativeEvent.layout.height);
+          onLayout?.(event);
+        }}
+        onContentSizeChange={(width, height) => {
+          control.setContent(height);
+          onContentSizeChange?.(width, height);
+        }}
         onScroll={(event) => {
           control.onScroll(event);
           onScroll?.(event);
@@ -121,7 +131,7 @@ export const AppScrollView = forwardRef<
         control={control}
         bottomOverlay={bottomOverlay}
         safeAreaBottom={safeAreaEdges.includes('bottom')}
-        disabled={props.scrollEnabled === false}
+        disabled={props.horizontal || props.scrollEnabled === false}
       />
     </BackSwipeBoundary>
   );

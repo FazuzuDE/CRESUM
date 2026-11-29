@@ -4,6 +4,7 @@ export default {
   'artwork.generic': 'Иллюстрация упражнения недоступна',
   'backup.shareTitle': 'Сохранить резервную копию CRESUM',
   'workout.retrySaveLoad': 'Повторить сохранение или загрузку',
+  'scroll.down': 'Прокрутить вниз',
   'scroll.top': 'К началу страницы',
   'scroll.section': 'К началу раздела',
   'scroll.hint':

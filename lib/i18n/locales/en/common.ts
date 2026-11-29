@@ -4,6 +4,7 @@ export default {
   'artwork.generic': 'Exercise illustration unavailable',
   'backup.shareTitle': 'Save CRESUM backup',
   'workout.retrySaveLoad': 'Retry saving or loading',
+  'scroll.down': 'Scroll down',
   'scroll.top': 'Back to page top',
   'scroll.section': 'Back to section start',
   'scroll.hint':

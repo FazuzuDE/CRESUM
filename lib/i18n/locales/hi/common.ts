@@ -4,6 +4,7 @@ export default {
   'artwork.generic': 'अभ्यास का चित्र उपलब्ध नहीं है',
   'backup.shareTitle': 'CRESUM बैकअप सहेजें',
   'workout.retrySaveLoad': 'सहेजने या लोड करने का फिर प्रयास करें',
+  'scroll.down': 'नीचे स्क्रॉल करें',
   'scroll.top': 'पेज के शीर्ष पर लौटें',
   'scroll.section': 'इस भाग की शुरुआत पर लौटें',
   'scroll.hint': 'पहले टैप से मौजूदा भाग की शुरुआत पर और अगले टैप से पेज के शीर्ष पर जाएँ',

@@ -4,6 +4,7 @@ export default {
   'artwork.generic': 'エクササイズの画像を表示できません',
   'backup.shareTitle': 'CRESUMのバックアップを保存',
   'workout.retrySaveLoad': '保存または読み込みを再試行',
+  'scroll.down': '下にスクロール',
   'scroll.top': 'ページの先頭に戻る',
   'scroll.section': 'セクションの先頭に戻る',
   'scroll.hint':

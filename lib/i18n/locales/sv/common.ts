@@ -4,6 +4,7 @@ export default {
   'artwork.generic': 'Övningsillustrationen saknas',
   'backup.shareTitle': 'Spara CRESUM-säkerhetskopia',
   'workout.retrySaveLoad': 'Försök att spara eller läsa in igen',
+  'scroll.down': 'Rulla nedåt',
   'scroll.top': 'Till toppen',
   'scroll.section': 'Till avsnittets början',
   'scroll.hint':

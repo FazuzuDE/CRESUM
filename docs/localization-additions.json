@@ -1938,5 +1938,21 @@
     "context": "StringLiteral/ConditionalExpression/PropertyAssignment:decelerationRate/ObjectLiteralExpression/VariableDeclaration",
     "kind": "internal",
     "reason": "React Native accessibility action or wheel deceleration identifier."
+  },
+  {
+    "file": "components/ScrollReturnButton.tsx",
+    "line": 55,
+    "text": "arrow-down",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Ionicons glyph selected by the scroll position."
+  },
+  {
+    "file": "components/ScrollReturnButton.tsx",
+    "line": 55,
+    "text": "arrow-up",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Ionicons glyph selected by the scroll position."
   }
 ]

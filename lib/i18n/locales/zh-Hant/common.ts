@@ -4,6 +4,7 @@ export default {
   'artwork.generic': '暫無動作示範圖',
   'backup.shareTitle': '儲存 CRESUM 備份',
   'workout.retrySaveLoad': '再試一次儲存或載入',
+  'scroll.down': '向下捲動',
   'scroll.top': '返回頁面頂部',
   'scroll.section': '返回當前區域頂部',
   'scroll.hint': '首次輕點返回當前區域頂部，再次輕點返回頁面頂部',
