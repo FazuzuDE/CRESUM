@@ -6,18 +6,18 @@ export default {
   'guide.standing-dual-cable-reverse-fly.checks.0': 'Kontrolujte návrat.',
   'guide.standing-dual-cable-reverse-fly.mistakes.0': 'Vyhněte se švihu.',
   'guide.standing-dual-cable-reverse-fly.scope':
-    'obrácené rozpažování na kladkách',
+    'Obrácené rozpažování na kladkách',
   'guide.standing-dual-cable-reverse-fly.setup.0':
     'Postav se čelem ke kladkám ve výši ramen a každou rukou uchop protilehlou rukojeť.',
   'guide.standing-dual-cable-reverse-fly.movement.0':
     'Rozpaž s neměnným mírným ohnutím v loktech. Nezvedej ramena a pomalu se vrať.',
   'guide.standing-cable-wood-chop-high-to-low.scope':
-    'dřevorubec na kladce shora dolů',
+    'Dřevorubec na kladce shora dolů',
   'guide.standing-cable-wood-chop-high-to-low.setup.0':
     'Postav se bokem k horní kladce a uchop jednu rukojeť oběma rukama.',
   'guide.standing-cable-wood-chop-high-to-low.movement.0':
     'S otočením trupu táhni šikmo od bližšího ramene k protilehlé kyčli. Lokty nech mírně pokrčené, kontrolovaně se vrať a vyměň stranu.',
-  'guide.cable-rope-pull-through.scope': 'pull-through na kladce',
+  'guide.cable-rope-pull-through.scope': 'Pull-through na kladce',
   'guide.cable-rope-pull-through.setup.0':
     'Postav se zády ke spodní kladce a uchop každý konec lana jednou rukou.',
   'guide.cable-rope-pull-through.movement.0':

@@ -10,18 +10,18 @@ export default {
   'guide.standing-dual-cable-reverse-fly.mistakes.0':
     'Не виконуйте рух ривком.',
   'guide.standing-dual-cable-reverse-fly.scope':
-    'зворотне розведення рук у кросовері',
+    'Зворотне розведення рук у кросовері',
   'guide.standing-dual-cable-reverse-fly.setup.0':
     'Стань обличчям до блоків на висоті плечей і візьми протилежну рукоятку кожною рукою.',
   'guide.standing-dual-cable-reverse-fly.movement.0':
     'Розведи руки в боки, зберігаючи легкий згин ліктів. Не піднімай плечі та повільно повернися.',
   'guide.standing-cable-wood-chop-high-to-low.scope':
-    'дроворуб на блоці згори вниз',
+    'Дроворуб на блоці згори вниз',
   'guide.standing-cable-wood-chop-high-to-low.setup.0':
     'Стань боком до верхнього блока й візьми одну рукоятку обома руками.',
   'guide.standing-cable-wood-chop-high-to-low.movement.0':
     'З поворотом тулуба веди її по діагоналі від ближнього плеча до протилежного стегна. Тримай лікті трохи зігнутими й повертайся під контролем; зміни бік.',
-  'guide.cable-rope-pull-through.scope': 'тяга каната між ногами',
+  'guide.cable-rope-pull-through.scope': 'Тяга каната між ногами',
   'guide.cable-rope-pull-through.setup.0':
     'Стань спиною до нижнього блока й візьми по кінцю каната в кожну руку.',
   'guide.cable-rope-pull-through.movement.0':

@@ -8,18 +8,18 @@ export default {
   'guide.standing-dual-cable-reverse-fly.mistakes.0':
     'Vältä vauhdin ottamista.',
   'guide.standing-dual-cable-reverse-fly.scope':
-    'takavipunosto ristikkäistaljassa',
+    'Takavipunosto ristikkäistaljassa',
   'guide.standing-dual-cable-reverse-fly.setup.0':
     'Seiso hartiankorkuisten taljojen edessä ja tartu vastakkaisiin kahvoihin.',
   'guide.standing-dual-cable-reverse-fly.movement.0':
     'Avaa kädet sivuille niin, että kyynärpäät pysyvät hieman koukussa. Älä kohauta hartioita ja palaa hitaasti.',
   'guide.standing-cable-wood-chop-high-to-low.scope':
-    'puunhakkaaja taljassa ylhäältä alas',
+    'Puunhakkaaja taljassa ylhäältä alas',
   'guide.standing-cable-wood-chop-high-to-low.setup.0':
     'Seiso sivuttain ylätaljaan nähden ja tartu yhteen kahvaan molemmin käsin.',
   'guide.standing-cable-wood-chop-high-to-low.movement.0':
     'Kierrä vartaloa ja vedä viistosti läheltä olkapäältä vastakkaiselle lonkalle. Pidä kyynärpäät hieman koukussa, palaa hallitusti ja vaihda puolta.',
-  'guide.cable-rope-pull-through.scope': 'pull-through taljassa',
+  'guide.cable-rope-pull-through.scope': 'Pull-through taljassa',
   'guide.cable-rope-pull-through.setup.0':
     'Seiso selkä alataljaa kohti ja ota köyden päät käsiin.',
   'guide.cable-rope-pull-through.movement.0':

@@ -1,8 +1,8 @@
 export default {
-  'catalog.exercise.standing-dual-cable-reverse-fly': 'omvända flyes i kabel',
+  'catalog.exercise.standing-dual-cable-reverse-fly': 'Omvända flyes i kabel',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':
-    'woodchop i kabel uppifrån och ned',
-  'catalog.exercise.cable-rope-pull-through': 'cable pull-through',
+    'Woodchop i kabel uppifrån och ned',
+  'catalog.exercise.cable-rope-pull-through': 'Cable pull-through',
   'catalog.exercise.cable-rope-face-pull': 'Face pull med rep',
   'catalog.exercise.upright-stationary-bike': 'Upprätt motionscykel',
   'catalog.exercise.treadmill-walking': 'Gång på löpband',

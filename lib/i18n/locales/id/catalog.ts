@@ -1,8 +1,8 @@
 export default {
-  'catalog.exercise.standing-dual-cable-reverse-fly': 'reverse fly kabel',
+  'catalog.exercise.standing-dual-cable-reverse-fly': 'Reverse fly kabel',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':
-    'wood chop kabel dari atas ke bawah',
-  'catalog.exercise.cable-rope-pull-through': 'cable pull through',
+    'Wood chop kabel dari atas ke bawah',
+  'catalog.exercise.cable-rope-pull-through': 'Cable pull through',
   'catalog.exercise.cable-rope-face-pull': 'Tarikan tali ke wajah dengan kabel',
   'catalog.exercise.upright-stationary-bike': 'Sepeda statis tegak',
   'catalog.exercise.treadmill-walking': 'Jalan kaki di treadmill',
