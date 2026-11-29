@@ -2,19 +2,8 @@ const fs = require('node:fs');
 const ts = require('typescript');
 const prettier = require('prettier');
 async function main() {
-  const code = ts.transpileModule(
-    fs.readFileSync('lib/exercise-library.ts', 'utf8'),
-    {
-      compilerOptions: {
-        module: ts.ModuleKind.CommonJS,
-        target: ts.ScriptTarget.ES2022,
-      },
-    },
-  ).outputText;
-  const loaded = { exports: {} };
-  new Function('exports', code)(loaded.exports);
   const pathModule = require('node:path');
-  const cache = new Map([['lib/exercise-library.ts', loaded.exports]]);
+  const cache = new Map();
   function load(file) {
     if (cache.has(file)) return cache.get(file);
     const exports = {};
@@ -35,13 +24,14 @@ async function main() {
     });
     return exports;
   }
+  const { exerciseLibrary } = load('lib/exercise-library.ts');
   const families = Object.fromEntries(
     load('lib/exercise-catalog-adapter.ts')
       .catalogVariants.filter((v) => v.configuration === 'specific')
       .map((v) => [v.id, v.familyId]),
   );
   const values = Object.fromEntries(
-    loaded.exports.exerciseLibrary
+    exerciseLibrary
       .filter((e) => !e.measurement || e.measurement === 'repetitions')
       .map((e) => [e.id, e.id]),
   );

@@ -1,4 +1,15 @@
 export default {
+  'catalog.muscle.gluteus-medius': 'กล้ามเนื้อก้นมัดกลาง',
+  'catalog.muscle.gluteus-minimus': 'กล้ามเนื้อก้นมัดเล็ก',
+  'catalog.muscle.tensor-fasciae-latae': 'กล้ามเนื้อดึงพังผืดต้นขาด้านข้าง',
+  'catalog.muscle.gluteus-maximus-upper': 'เส้นใยส่วนบนของกล้ามเนื้อก้นมัดใหญ่',
+  'muscle.action.gluteus-medius': 'กางต้นขาออกด้านข้างและช่วยให้เชิงกรานมั่นคง',
+  'muscle.action.gluteus-minimus':
+    'ช่วยกางต้นขาและทำให้ข้อสะโพกมั่นคง อยู่ใต้กล้ามเนื้อก้นมัดกลาง',
+  'muscle.action.tensor-fasciae-latae':
+    'ช่วยกางต้นขา แผนที่แสดงส่วนที่มองเห็นได้บริเวณด้านหน้าเยื้องออกด้านข้างของต้นขาส่วนบน',
+  'muscle.action.gluteus-maximus-upper':
+    'อาจช่วยกางต้นขา แบบจำลองพื้นผิวแสดงกล้ามเนื้อทั้งมัดและไม่มีขอบเขตแยกสำหรับเส้นใยส่วนนี้',
   'muscle.guideExample': 'ตัวอย่างหนึ่งเซตที่ทำเสร็จ',
   'muscle.guideNoSets': 'สีเทาหมายถึงยังไม่มีเซตที่บันทึก',
   'muscle.guideCount': 'หนึ่งเซตนับได้กับหลายกล้ามเนื้อตามบทบาทของแต่ละมัดในท่านั้น',

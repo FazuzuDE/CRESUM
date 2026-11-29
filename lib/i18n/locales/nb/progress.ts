@@ -1,4 +1,16 @@
 export default {
+  'catalog.muscle.gluteus-medius': 'Mellomste setemuskel',
+  'catalog.muscle.gluteus-minimus': 'Lille setemuskel',
+  'catalog.muscle.tensor-fasciae-latae': 'Den brede lårfasciens strammer',
+  'catalog.muscle.gluteus-maximus-upper': 'Øvre fibre i den store setemuskelen',
+  'muscle.action.gluteus-medius':
+    'Fører låret ut til siden og bidrar til å stabilisere bekkenet.',
+  'muscle.action.gluteus-minimus':
+    'Bidrar til å føre låret ut til siden og stabilisere hoften. Den ligger under den mellomste setemuskelen.',
+  'muscle.action.tensor-fasciae-latae':
+    'Bidrar til å føre låret ut til siden. Kartet viser det synlige området øverst på utsiden av lårets forside.',
+  'muscle.action.gluteus-maximus-upper':
+    'Kan bidra til å føre låret ut til siden. Overflatemodellen viser hele muskelen uten egen avgrensning av disse fibrene.',
   'muscle.guideExample': 'Eksempel på ett utført sett',
   'muscle.guideNoSets': 'Grått betyr at ingen sett er registrert',
   'muscle.guideCount':

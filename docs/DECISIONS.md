@@ -4783,3 +4783,12 @@ The owner approved saving rest per exercise and per local plan exercise.
 Apply saved seconds to future set completions. Zero skips rest and a blank
 value restores inheritance. Preserve running deadlines and scope new temporary
 range choices to the exact active exercise. See [Competitive development](COMPETITIVE_ROADMAP.md#p0--individual-rest-preferences).
+
+## 2026-11-29 — Seated machine hip abduction anatomy
+
+Use an exact exercise profile for `machine-hip-abduction`. Gluteus medius and
+minimus are Primary. Tensor fasciae latae and the upper fibers of gluteus
+maximus are Secondary. Reuse the bilateral visible medius and TFL masks.
+Explain deep minimus and the lack of a separate upper-maximus contour in
+Details. Progress keeps one factual Primary Glutes count per completed set.
+See [regional mapping and sources](MUSCLE_REGIONAL_MAPPING.md#seated-machine-hip-abduction--2026-11-29).

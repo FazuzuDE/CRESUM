@@ -1,4 +1,16 @@
 export default {
+  'catalog.muscle.gluteus-medius': 'মধ্য নিতম্ব পেশি',
+  'catalog.muscle.gluteus-minimus': 'ছোট নিতম্ব পেশি',
+  'catalog.muscle.tensor-fasciae-latae': 'উরুর প্রশস্ত ফ্যাসিয়া টানকারী পেশি',
+  'catalog.muscle.gluteus-maximus-upper': 'বড় নিতম্ব পেশির ওপরের তন্তু',
+  'muscle.action.gluteus-medius':
+    'উরু পাশের দিকে সরায় এবং শ্রোণি স্থির রাখতে সাহায্য করে।',
+  'muscle.action.gluteus-minimus':
+    'উরু পাশের দিকে সরাতে এবং নিতম্বের সন্ধি স্থির রাখতে সাহায্য করে। এটি মধ্য নিতম্ব পেশির নিচে থাকে।',
+  'muscle.action.tensor-fasciae-latae':
+    'উরু পাশের দিকে সরাতে সাহায্য করে। মানচিত্রে উরুর ওপরের সামনের বাইরের দিকে এর দৃশ্যমান অংশ দেখানো হয়েছে।',
+  'muscle.action.gluteus-maximus-upper':
+    'উরু পাশের দিকে সরাতে সাহায্য করতে পারে। উপরিভাগের মডেলে পুরো পেশি দেখানো হয়েছে, এই তন্তুগুলোর আলাদা সীমানা নেই।',
   'muscle.guideExample': 'একটি সম্পন্ন সেটের উদাহরণ',
   'muscle.guideNoSets': 'ধূসর মানে কোনো সেট রেকর্ড হয়নি',
   'muscle.guideCount':

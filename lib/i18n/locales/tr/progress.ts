@@ -1,4 +1,16 @@
 export default {
+  'catalog.muscle.gluteus-medius': 'Orta kalça kası',
+  'catalog.muscle.gluteus-minimus': 'Küçük kalça kası',
+  'catalog.muscle.tensor-fasciae-latae': 'Uyluğun geniş fasyasını geren kas',
+  'catalog.muscle.gluteus-maximus-upper': 'Büyük kalça kasının üst lifleri',
+  'muscle.action.gluteus-medius':
+    'Uyluğu yana açar ve leğen kemiğini sabitlemeye yardımcı olur.',
+  'muscle.action.gluteus-minimus':
+    'Uyluğu yana açmaya ve kalça eklemini sabitlemeye yardımcı olur. Orta kalça kasının altında yer alır.',
+  'muscle.action.tensor-fasciae-latae':
+    'Uyluğu yana açmaya yardımcı olur. Harita uyluğun üst ön-dış kısmında görünen alanı gösterir.',
+  'muscle.action.gluteus-maximus-upper':
+    'Uyluğu yana açmaya yardımcı olabilir. Yüzey modeli kasın tamamını gösterir ve bu lifleri ayrı sınırlamaz.',
   'muscle.guideExample': 'Tamamlanmış bir set örneği',
   'muscle.guideNoSets': 'Gri alanlarda kayıtlı set yoktur',
   'muscle.guideCount':

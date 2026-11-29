@@ -1,4 +1,16 @@
 export default {
+  'catalog.muscle.gluteus-medius': 'मध्य नितंब पेशी',
+  'catalog.muscle.gluteus-minimus': 'लघु नितंब पेशी',
+  'catalog.muscle.tensor-fasciae-latae': 'जांघ की चौड़ी प्रावरणी को तानने वाली पेशी',
+  'catalog.muscle.gluteus-maximus-upper': 'बड़ी नितंब पेशी के ऊपरी तंतु',
+  'muscle.action.gluteus-medius':
+    'जांघ को बगल की ओर ले जाती है और श्रोणि को स्थिर रखने में मदद करती है।',
+  'muscle.action.gluteus-minimus':
+    'जांघ को बगल की ओर ले जाने और कूल्हे के जोड़ को स्थिर रखने में मदद करती है। यह मध्य नितंब पेशी के नीचे होती है।',
+  'muscle.action.tensor-fasciae-latae':
+    'जांघ को बगल की ओर ले जाने में मदद करती है। मानचित्र जांघ के ऊपरी आगे-बाहरी भाग में इसका दिखाई देने वाला क्षेत्र दिखाता है।',
+  'muscle.action.gluteus-maximus-upper':
+    'जांघ को बगल की ओर ले जाने में मदद कर सकते हैं। सतही मॉडल में पूरी पेशी दिखाई गई है और इन तंतुओं की अलग सीमा नहीं दी गई है।',
   'muscle.guideExample': 'एक पूरे किए गए सेट का उदाहरण',
   'muscle.guideNoSets': 'धूसर रंग का मतलब है कि कोई सेट दर्ज नहीं है',
   'muscle.guideCount':

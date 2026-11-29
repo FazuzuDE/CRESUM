@@ -1,4 +1,16 @@
 export default {
+  'catalog.muscle.gluteus-medius': 'Glúteo médio',
+  'catalog.muscle.gluteus-minimus': 'Glúteo mínimo',
+  'catalog.muscle.tensor-fasciae-latae': 'Tensor da fáscia lata',
+  'catalog.muscle.gluteus-maximus-upper': 'Fibras superiores do glúteo máximo',
+  'muscle.action.gluteus-medius':
+    'Afasta a coxa para o lado e ajuda a estabilizar a bacia.',
+  'muscle.action.gluteus-minimus':
+    'Ajuda a afastar a coxa e a estabilizar a anca. Situa-se sob o glúteo médio.',
+  'muscle.action.tensor-fasciae-latae':
+    'Ajuda a afastar a coxa. O mapa mostra a zona visível na região superior anterolateral da coxa.',
+  'muscle.action.gluteus-maximus-upper':
+    'Podem ajudar a afastar a coxa. O modelo de superfície mostra o músculo inteiro, sem delimitar estas fibras.',
   'muscle.guideExample': 'Exemplo de um série concluído',
   'muscle.guideNoSets': 'O cinzento indica que não há séries registadas',
   'muscle.guideCount':

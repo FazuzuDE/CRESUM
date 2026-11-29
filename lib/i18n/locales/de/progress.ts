@@ -1,4 +1,17 @@
 export default {
+  'catalog.muscle.gluteus-medius': 'Mittlerer Gesäßmuskel',
+  'catalog.muscle.gluteus-minimus': 'Kleiner Gesäßmuskel',
+  'catalog.muscle.tensor-fasciae-latae': 'Schenkelbindenspanner',
+  'catalog.muscle.gluteus-maximus-upper':
+    'Obere Fasern des großen Gesäßmuskels',
+  'muscle.action.gluteus-medius':
+    'Führt den Oberschenkel seitlich nach außen und hilft, das Becken zu stabilisieren.',
+  'muscle.action.gluteus-minimus':
+    'Hilft, den Oberschenkel abzuspreizen und das Hüftgelenk zu stabilisieren. Er liegt unter dem mittleren Gesäßmuskel.',
+  'muscle.action.tensor-fasciae-latae':
+    'Unterstützt das Abspreizen des Oberschenkels. Die Karte zeigt den sichtbaren Bereich vorne außen am oberen Oberschenkel.',
+  'muscle.action.gluteus-maximus-upper':
+    'Können das Abspreizen des Oberschenkels unterstützen. Das Oberflächenmodell zeigt den ganzen Muskel ohne eigene Grenze für diese Fasern.',
   'muscle.guideExample': 'Beispiel für einen abgeschlossenen Satz',
   'muscle.guideNoSets': 'Grau zeigt Bereiche ohne erfasste Sätze',
   'muscle.guideCount':

@@ -1,3 +1,4 @@
+import type { AnatomicalMuscleId } from './exercise-muscle-roles';
 import atlas from '@/assets/muscle-map/male-anatomy-v1/runtime-atlas.json';
 import { muscleTaxonomy, type MuscleId } from './exercise-taxonomy';
 
@@ -12,3 +13,13 @@ export const anatomicalRegions = atlas.regions as (Omit<
   (typeof atlas.regions)[number],
   'groupId'
 > & { groupId: MuscleId | null })[];
+
+export const regionalAnatomicalPatches = {
+  'gluteus-medius': ['gluteus-medius-left', 'gluteus-medius-right'],
+  'gluteus-minimus': [],
+  'tensor-fasciae-latae': [
+    'tensor-fasciae-latae-left',
+    'tensor-fasciae-latae-right',
+  ],
+  'gluteus-maximus-upper': [],
+} as const satisfies Record<AnatomicalMuscleId, readonly string[]>;

@@ -1,11 +1,11 @@
+import { exerciseMuscleRoles } from '@/lib/exercise-muscle-roles';
+import { exerciseMuscleLabel, catalogLabel } from '@/lib/i18n/catalog';
 import { createThemedStyles } from '@/components/AppThemeProvider';
 import {
   LocalizedText as Text,
   LocalizedTextInput as TextInput,
 } from '@/components/LayoutDirection';
 import { findExercise } from '@/lib/exercise-library';
-import { catalogLabel } from '@/lib/i18n/catalog';
-import { muscleLabel } from '@/lib/exercise-taxonomy';
 import { localizedTechnique } from '@/lib/i18n/technique';
 import { useState } from 'react';
 import { Pressable, View } from 'react-native';
@@ -321,14 +321,14 @@ export function ExerciseGroupComposer({
         <View>
           <Text style={s.label}>
             {t('muscle.primary')}:{' '}
-            {selectedExercise.primaryMuscles
-              .map((id) => catalogLabel(locale, 'muscle', id, muscleLabel(id)))
+            {exerciseMuscleRoles(selectedExercise)
+              .primary.map((id) => exerciseMuscleLabel(locale, id))
               .join(' · ')}
           </Text>
           <Text style={s.label}>
             {t('muscle.secondary')}:{' '}
-            {selectedExercise.secondaryMuscles
-              .map((id) => catalogLabel(locale, 'muscle', id, muscleLabel(id)))
+            {exerciseMuscleRoles(selectedExercise)
+              .secondary.map((id) => exerciseMuscleLabel(locale, id))
               .join(' · ')}
           </Text>
           {guide?.checks[0] ? (

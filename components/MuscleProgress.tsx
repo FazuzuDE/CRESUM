@@ -100,7 +100,12 @@ export function MuscleProgress({
   const detail = muscle ? (
     <View style={s.detail}>
       <View style={s.detailAtlas}>
-        <MuscleMap muscles={[muscle]} selected={muscle.id} fullWidth />
+        <MuscleMap
+          muscles={data.mapMuscles.filter(({ id }) => id === muscle.id)}
+          regional={muscle.id === 'glutes' ? data.regional : undefined}
+          selected={muscle.id}
+          fullWidth
+        />
       </View>
       <MuscleFunction id={muscle.id} onExample={setExample} />
       <Text style={s.heading} accessibilityRole="header">
@@ -234,7 +239,8 @@ export function MuscleProgress({
               <Text style={s.body}>{data.workoutName}</Text>
             ) : null}
             <MuscleMap
-              muscles={data.muscles}
+              muscles={data.mapMuscles}
+              regional={data.regional}
               selected={selected}
               onSelect={selectFromMap}
             />

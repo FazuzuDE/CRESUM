@@ -1,3 +1,4 @@
+import type { ExerciseMuscleId } from '../exercise-muscle-roles';
 import {
   canonicalExerciseId,
   exerciseLibrary,
@@ -6,7 +7,7 @@ import {
   type ExerciseFilters,
 } from '../exercise-library';
 import type { LibraryExercise, WorkoutExercise } from '../workout-model';
-import { muscleTaxonomy } from '../exercise-taxonomy';
+import { muscleTaxonomy, muscleLabel } from '../exercise-taxonomy';
 import { catalogs, type MessageCatalog } from './messages';
 import type { AppLocale } from './registry';
 import { exerciseSearchScore, prepareExerciseQuery } from './search/engine';
@@ -22,6 +23,10 @@ export function catalogLabel(
     `catalog.${kind}.${canonical}`
   ];
   return typeof value === 'string' ? value : fallback;
+}
+
+export function exerciseMuscleLabel(locale: AppLocale, id: ExerciseMuscleId) {
+  return catalogLabel(locale, 'muscle', id, muscleLabel(id));
 }
 
 export function workoutExerciseLabel(

@@ -154,3 +154,51 @@ describe('factual muscle participation', () => {
     );
   });
 });
+
+it('projects legacy abduction sets into regional highlights and only one parent count', () => {
+  const saved = workout('saved-abduction', 'machine-hip-abduction');
+  saved.exercises[0].muscle = 'Glutes';
+  saved.exercises[0].sets = [
+    {
+      id: 'legacy',
+      weight: '30',
+      reps: '10',
+      done: true,
+    } as unknown as WorkoutSession['exercises'][number]['sets'][number],
+  ];
+  const snapshot = JSON.stringify(saved);
+  const result = projectMuscleParticipation([saved], undefined, '7d', now);
+  expect(result).toMatchObject({
+    totalSets: 1,
+    unmappedSets: 0,
+    regional: {
+      primary: ['gluteus-medius', 'gluteus-minimus'],
+      secondary: ['tensor-fasciae-latae', 'gluteus-maximus-upper'],
+    },
+  });
+  expect(result.muscles.filter((row) => row.primary || row.secondary)).toEqual([
+    expect.objectContaining({
+      id: 'glutes',
+      primary: 1,
+      secondary: 0,
+      sets: [
+        expect.objectContaining({ setId: 'legacy', weight: '30', reps: '10' }),
+      ],
+    }),
+  ]);
+  expect(
+    result.mapMuscles.every((muscle) => !muscle.primary && !muscle.secondary),
+  ).toBe(true);
+  expect(JSON.stringify(saved)).toBe(snapshot);
+
+  const mixed = projectMuscleParticipation(
+    [saved, workout('hip-thrust', 'barbell-hip-thrust')],
+    undefined,
+    '7d',
+    now,
+  );
+  expect(mixed.totalSets).toBe(2);
+  expect(mixed.muscles.find(({ id }) => id === 'glutes')?.primary).toBe(2);
+  expect(mixed.mapMuscles.find(({ id }) => id === 'glutes')?.primary).toBe(1);
+  expect(mixed.regional).toEqual(result.regional);
+});

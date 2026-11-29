@@ -1,13 +1,28 @@
+import {
+  parentMuscleRoles,
+  type RegionalMuscleRoles,
+} from './exercise-muscle-roles';
 import type { LibraryExercise } from './workout-model';
 import type { EquipmentId, MuscleId } from './exercise-taxonomy';
 
-const exercise = (
-  value: Omit<LibraryExercise, 'imageKey'> & { imageKey?: string },
-): LibraryExercise => ({
-  measurement: 'repetitions',
-  ...value,
-  imageKey: value.imageKey ?? value.id,
-});
+type LibraryExerciseInput = Omit<
+  LibraryExercise,
+  'imageKey' | 'primaryMuscles' | 'secondaryMuscles' | 'regionalMuscles'
+> & { imageKey?: string } & (
+    | Pick<LibraryExercise, 'primaryMuscles' | 'secondaryMuscles'>
+    | { regionalMuscles: RegionalMuscleRoles }
+  );
+
+const exercise = (value: LibraryExerciseInput): LibraryExercise => {
+  const base = {
+    measurement: 'repetitions' as const,
+    ...value,
+    imageKey: value.imageKey ?? value.id,
+  };
+  if ('primaryMuscles' in base) return base;
+  const { primary, secondary } = parentMuscleRoles(base.regionalMuscles);
+  return { ...base, primaryMuscles: primary, secondaryMuscles: secondary };
+};
 
 export const exerciseLibrary = [
   exercise({
@@ -480,8 +495,10 @@ export const exerciseLibrary = [
     id: 'machine-hip-abduction',
     name: 'Seated Hip Abduction (Machine)',
     imageKey: 'machine-hip-abduction',
-    primaryMuscles: ['glutes'],
-    secondaryMuscles: [],
+    regionalMuscles: {
+      primary: ['gluteus-medius', 'gluteus-minimus'],
+      secondary: ['tensor-fasciae-latae', 'gluteus-maximus-upper'],
+    },
     movementPattern: 'isolation',
     measurement: 'repetitions',
     equipment: ['machine'],

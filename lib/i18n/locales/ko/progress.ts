@@ -1,4 +1,16 @@
 export default {
+  'catalog.muscle.gluteus-medius': '중간볼기근',
+  'catalog.muscle.gluteus-minimus': '작은볼기근',
+  'catalog.muscle.tensor-fasciae-latae': '넙다리근막긴장근',
+  'catalog.muscle.gluteus-maximus-upper': '큰볼기근의 위쪽 섬유',
+  'muscle.action.gluteus-medius':
+    '넓적다리를 바깥으로 벌리고 골반을 안정시키는 데 도움을 줍니다.',
+  'muscle.action.gluteus-minimus':
+    '넓적다리를 바깥으로 벌리고 엉덩관절을 안정시키는 데 도움을 줍니다. 중간볼기근 아래에 있습니다.',
+  'muscle.action.tensor-fasciae-latae':
+    '넓적다리를 바깥으로 벌리는 움직임을 돕습니다. 지도는 넓적다리 위쪽 앞가쪽에서 보이는 영역을 표시합니다.',
+  'muscle.action.gluteus-maximus-upper':
+    '넓적다리를 바깥으로 벌리는 데 도움을 줄 수 있습니다. 표면 모형은 근육 전체를 보여 주며 이 섬유의 경계를 따로 표시하지 않습니다.',
   'muscle.guideExample': '완료한 1세트 예시',
   'muscle.guideNoSets': '회색은 기록된 세트가 없는 부위입니다',
   'muscle.guideCount':

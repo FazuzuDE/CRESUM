@@ -1,3 +1,4 @@
+import { findExercise } from '../exercise-library';
 import { Image, StyleSheet, Text } from 'react-native';
 import Svg, { Path, G, Mask, ClipPath } from 'react-native-svg';
 import { MuscleMap } from '../../components/MuscleMap';
@@ -358,4 +359,46 @@ it('binds all four accepted medial-thigh patches to the adductor parent', () => 
   ]);
   expect(anatomicalMissingGroups).toEqual([]);
   act(() => v!.unmount());
+});
+
+it('renders the accepted bilateral medius and TFL patches with separate roles', () => {
+  const exercise = findExercise('machine-hip-abduction')!;
+  let view!: ReturnType<typeof create>;
+  act(() => {
+    view = create(
+      <MuscleMap muscles={[]} regional={exercise.regionalMuscles} />,
+    );
+  });
+  const active = view.root
+    .findAllByType(Path)
+    .filter(
+      ({ props }: { props: { testID?: string; fill?: string } }) =>
+        props.testID?.startsWith('anatomical-region-') &&
+        props.fill !== 'transparent',
+    );
+  expect(
+    active.map(({ props }: { props: { testID: string; fill: string } }) => [
+      props.testID,
+      props.fill,
+    ]),
+  ).toEqual([
+    ['anatomical-region-tensor-fasciae-latae-left', colors.muscleSecondary],
+    ['anatomical-region-tensor-fasciae-latae-right', colors.muscleSecondary],
+    ['anatomical-region-gluteus-medius-left', colors.musclePrimary],
+    ['anatomical-region-gluteus-medius-right', colors.musclePrimary],
+  ]);
+  const medius = require('../../assets/muscle-map/male-anatomy-v1/gluteus-medius-surface-v2/selected-geometry.json');
+  const tfl = require('../../assets/muscle-map/male-anatomy-v1/tensor-fasciae-latae-surface-study/selected-geometry.json');
+  for (const geometry of [medius, tfl]) {
+    for (const approved of geometry.regions) {
+      const node = active.find(
+        ({ props }: { props: { testID: string } }) =>
+          props.testID === `anatomical-region-${approved.id}`,
+      );
+      expect(node?.props.d).toBe(approved.path);
+      expect(node?.props.transform).toBe(approved.transform);
+      expect(node?.props.mask).toContain('combined-clip-');
+    }
+  }
+  act(() => view.unmount());
 });

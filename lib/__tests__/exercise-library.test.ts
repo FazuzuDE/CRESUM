@@ -227,3 +227,21 @@ describe('exercise library filtering', () => {
     ).toEqual([]);
   });
 });
+
+it('derives the machine abduction group and filtering from one regional profile', () => {
+  const abduction = findExercise('machine-hip-abduction')!;
+  expect(abduction).toMatchObject({
+    regionalMuscles: {
+      primary: ['gluteus-medius', 'gluteus-minimus'],
+      secondary: ['tensor-fasciae-latae', 'gluteus-maximus-upper'],
+    },
+    primaryMuscles: ['glutes'],
+    secondaryMuscles: [],
+  });
+  expect(filterExercises([abduction], { muscle: 'glutes' })).toEqual([
+    abduction,
+  ]);
+  for (const muscle of ['quadriceps', 'calves', 'adductors'] as const) {
+    expect(filterExercises([abduction], { muscle })).toEqual([]);
+  }
+});

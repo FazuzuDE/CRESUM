@@ -1,4 +1,16 @@
 export default {
+  'catalog.muscle.gluteus-medius': 'Cơ mông nhỡ',
+  'catalog.muscle.gluteus-minimus': 'Cơ mông bé',
+  'catalog.muscle.tensor-fasciae-latae': 'Cơ căng mạc đùi',
+  'catalog.muscle.gluteus-maximus-upper': 'Các thớ trên của cơ mông lớn',
+  'muscle.action.gluteus-medius':
+    'Dạng đùi sang bên và giúp giữ vững khung chậu.',
+  'muscle.action.gluteus-minimus':
+    'Giúp dạng đùi và giữ vững khớp háng. Cơ này nằm dưới cơ mông nhỡ.',
+  'muscle.action.tensor-fasciae-latae':
+    'Hỗ trợ dạng đùi. Bản đồ cho thấy phần nhìn thấy được ở phía trước ngoài của đùi trên.',
+  'muscle.action.gluteus-maximus-upper':
+    'Có thể hỗ trợ dạng đùi. Mô hình bề mặt hiển thị toàn bộ cơ, không có ranh giới riêng cho các thớ này.',
   'muscle.guideExample': 'Ví dụ về một hiệp đã hoàn thành',
   'muscle.guideNoSets': 'Màu xám cho biết chưa có hiệp được ghi',
   'muscle.guideCount':

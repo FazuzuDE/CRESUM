@@ -1,4 +1,17 @@
 export default {
+  'catalog.muscle.gluteus-medius': 'Середній сідничний м’яз',
+  'catalog.muscle.gluteus-minimus': 'Малий сідничний м’яз',
+  'catalog.muscle.tensor-fasciae-latae': 'М’яз-натягувач широкої фасції стегна',
+  'catalog.muscle.gluteus-maximus-upper':
+    'Верхні волокна великого сідничного м’яза',
+  'muscle.action.gluteus-medius':
+    'Відводить стегно й допомагає стабілізувати таз.',
+  'muscle.action.gluteus-minimus':
+    'Допомагає відводити стегно й стабілізувати кульшовий суглоб. Лежить під середнім сідничним м’язом.',
+  'muscle.action.tensor-fasciae-latae':
+    'Допомагає відводити стегно. На карті показано видиму ділянку у верхній передньобічній частині стегна.',
+  'muscle.action.gluteus-maximus-upper':
+    'Можуть допомагати відводити стегно. Поверхнева модель показує весь м’яз без окремої межі цих волокон.',
   'muscle.guideExample': 'Приклад одного виконаного підходу',
   'muscle.guideNoSets': 'Сірий означає відсутність зарахованих підходів',
   'muscle.guideCount':

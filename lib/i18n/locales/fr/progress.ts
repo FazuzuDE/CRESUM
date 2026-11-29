@@ -1,4 +1,16 @@
 export default {
+  'catalog.muscle.gluteus-medius': 'Moyen fessier',
+  'catalog.muscle.gluteus-minimus': 'Petit fessier',
+  'catalog.muscle.tensor-fasciae-latae': 'Tenseur du fascia lata',
+  'catalog.muscle.gluteus-maximus-upper': 'Fibres supérieures du grand fessier',
+  'muscle.action.gluteus-medius':
+    'Écarte la cuisse et aide à stabiliser le bassin.',
+  'muscle.action.gluteus-minimus':
+    'Aide à écarter la cuisse et à stabiliser la hanche. Il se trouve sous le moyen fessier.',
+  'muscle.action.tensor-fasciae-latae':
+    'Contribue à écarter la cuisse. La carte montre sa partie visible en haut, à l’avant et sur le côté de la cuisse.',
+  'muscle.action.gluteus-maximus-upper':
+    'Peuvent contribuer à écarter la cuisse. Le modèle de surface montre le muscle entier sans délimiter ces fibres.',
   'muscle.guideExample': 'Exemple d’une série terminée',
   'muscle.guideNoSets': 'Le gris indique l’absence de séries enregistrées',
   'muscle.guideCount':

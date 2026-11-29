@@ -1,4 +1,16 @@
 export default {
+  'catalog.muscle.gluteus-medius': '中殿筋',
+  'catalog.muscle.gluteus-minimus': '小殿筋',
+  'catalog.muscle.tensor-fasciae-latae': '大腿筋膜張筋',
+  'catalog.muscle.gluteus-maximus-upper': '大殿筋の上部線維',
+  'muscle.action.gluteus-medius':
+    '股関節で太ももを外側へ開き、骨盤の安定を助けます。',
+  'muscle.action.gluteus-minimus':
+    '太ももを外側へ開き、股関節を安定させる働きを助けます。中殿筋の下にあります。',
+  'muscle.action.tensor-fasciae-latae':
+    '太ももを外側へ開く動きを補助します。マップは太ももの上部の前外側で見える範囲を示します。',
+  'muscle.action.gluteus-maximus-upper':
+    '太ももを外側へ開く動きを補助することがあります。表面モデルは筋肉全体を示し、これらの線維の境界は分けていません。',
   'muscle.guideExample': '完了した1セットの例',
   'muscle.guideNoSets': '灰色は記録されたセットがない部位です',
   'muscle.guideCount':

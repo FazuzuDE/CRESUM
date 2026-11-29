@@ -1,4 +1,16 @@
 export default {
+  'catalog.muscle.gluteus-medius': 'Keskimmäinen pakaralihas',
+  'catalog.muscle.gluteus-minimus': 'Pieni pakaralihas',
+  'catalog.muscle.tensor-fasciae-latae': 'Leveän peitinkalvon jännittäjälihas',
+  'catalog.muscle.gluteus-maximus-upper': 'Ison pakaralihaksen ylemmät säikeet',
+  'muscle.action.gluteus-medius':
+    'Loitontaa reittä ja auttaa vakauttamaan lantiota.',
+  'muscle.action.gluteus-minimus':
+    'Auttaa loitontamaan reittä ja vakauttamaan lonkkaniveltä. Se sijaitsee keskimmäisen pakaralihaksen alla.',
+  'muscle.action.tensor-fasciae-latae':
+    'Auttaa loitontamaan reittä. Kartta näyttää näkyvän alueen reiden yläosan etu-ulkosivulla.',
+  'muscle.action.gluteus-maximus-upper':
+    'Voivat auttaa loitontamaan reittä. Pintamalli näyttää koko lihaksen erottelematta näitä säikeitä.',
   'muscle.guideExample': 'Esimerkki yhdestä tehdystä sarjasta',
   'muscle.guideNoSets': 'Harmaa tarkoittaa, ettei sarjoja ole kirjattu',
   'muscle.guideCount':

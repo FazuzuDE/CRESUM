@@ -1,4 +1,14 @@
 export default {
+  'catalog.muscle.gluteus-medius': '臀中肌',
+  'catalog.muscle.gluteus-minimus': '臀小肌',
+  'catalog.muscle.tensor-fasciae-latae': '阔筋膜张肌',
+  'catalog.muscle.gluteus-maximus-upper': '臀大肌上部纤维',
+  'muscle.action.gluteus-medius': '使大腿向外侧打开，并帮助稳定骨盆。',
+  'muscle.action.gluteus-minimus': '帮助大腿外展并稳定髋关节，位于臀中肌深层。',
+  'muscle.action.tensor-fasciae-latae':
+    '协助大腿外展。图中显示大腿上段前外侧可见的部分。',
+  'muscle.action.gluteus-maximus-upper':
+    '可协助大腿外展。表面模型显示整块肌肉，未单独划出这些纤维。',
   'muscle.guideExample': '一个已完成组的示例',
   'muscle.guideNoSets': '灰色表示没有记录的训练组',
   'muscle.guideCount':

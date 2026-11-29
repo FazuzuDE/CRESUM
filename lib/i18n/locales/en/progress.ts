@@ -1,4 +1,16 @@
 export default {
+  'catalog.muscle.gluteus-medius': 'Gluteus medius',
+  'catalog.muscle.gluteus-minimus': 'Gluteus minimus',
+  'catalog.muscle.tensor-fasciae-latae': 'Tensor fasciae latae',
+  'catalog.muscle.gluteus-maximus-upper': 'Upper fibers of gluteus maximus',
+  'muscle.action.gluteus-medius':
+    'Moves the thigh outward at the hip and helps steady the pelvis.',
+  'muscle.action.gluteus-minimus':
+    'Helps move the thigh outward and steady the hip. It lies beneath the gluteus medius.',
+  'muscle.action.tensor-fasciae-latae':
+    'Assists with moving the thigh outward. The map shows its visible area at the upper outer front of the thigh.',
+  'muscle.action.gluteus-maximus-upper':
+    'Can assist with moving the thigh outward. The surface model shows the whole muscle without a separate boundary for these fibers.',
   'muscle.guideExample': 'Example of one completed set',
   'muscle.guideNoSets': 'Gray indicates no recorded sets',
   'muscle.guideCount':

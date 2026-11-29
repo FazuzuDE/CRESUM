@@ -1,4 +1,17 @@
 export default {
+  'catalog.muscle.gluteus-medius': 'Middelste bilspier',
+  'catalog.muscle.gluteus-minimus': 'Kleine bilspier',
+  'catalog.muscle.tensor-fasciae-latae': 'Spanner van het brede dijbeenvlies',
+  'catalog.muscle.gluteus-maximus-upper':
+    'Bovenste vezels van de grote bilspier',
+  'muscle.action.gluteus-medius':
+    'Beweegt het bovenbeen naar buiten en helpt het bekken te stabiliseren.',
+  'muscle.action.gluteus-minimus':
+    'Helpt het bovenbeen naar buiten te bewegen en de heup te stabiliseren. Ligt onder de middelste bilspier.',
+  'muscle.action.tensor-fasciae-latae':
+    'Helpt het bovenbeen naar buiten te bewegen. De kaart toont het zichtbare deel hoog aan de voor-buitenzijde van het bovenbeen.',
+  'muscle.action.gluteus-maximus-upper':
+    'Kunnen het bovenbeen helpen naar buiten te bewegen. Het oppervlaktemodel toont de hele spier zonder afzonderlijke begrenzing van deze vezels.',
   'muscle.guideExample': 'Voorbeeld van één voltooide set',
   'muscle.guideNoSets': 'Grijs geeft aan dat er geen sets zijn geregistreerd.',
   'muscle.guideCount':

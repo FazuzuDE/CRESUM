@@ -1,4 +1,17 @@
 export default {
+  'catalog.muscle.gluteus-medius': 'Средняя ягодичная мышца',
+  'catalog.muscle.gluteus-minimus': 'Малая ягодичная мышца',
+  'catalog.muscle.tensor-fasciae-latae': 'Напрягатель широкой фасции бедра',
+  'catalog.muscle.gluteus-maximus-upper':
+    'Верхние волокна большой ягодичной мышцы',
+  'muscle.action.gluteus-medius':
+    'Отводит бедро и помогает стабилизировать таз.',
+  'muscle.action.gluteus-minimus':
+    'Помогает отводить бедро и стабилизировать тазобедренный сустав. Лежит под средней ягодичной мышцей.',
+  'muscle.action.tensor-fasciae-latae':
+    'Помогает отводить бедро. На карте показан видимый участок в верхней передненаружной части бедра.',
+  'muscle.action.gluteus-maximus-upper':
+    'Могут помогать отводить бедро. На поверхностной модели большая ягодичная мышца показана целиком, без отдельной границы этих волокон.',
   'muscle.guideExample': 'Пример одного выполненного подхода',
   'muscle.guideNoSets': 'Серый означает, что подходы не учтены',
   'muscle.guideCount':

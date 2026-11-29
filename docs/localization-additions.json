@@ -834,5 +834,85 @@
     "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'seated-abduction-emg'/ObjectLiteralExpression",
     "kind": "bibliography",
     "reason": "Bibliographic record or source reference for the seated hip abduction guide."
+  },
+  {
+    "file": "components/MuscleMap.tsx",
+    "line": 257,
+    "text": "`anatomical-region-${patch.id}`",
+    "context": "TemplateExpression/JsxExpression/JsxAttribute:testID/JsxAttributes/JsxSelfClosingElement",
+    "kind": "internal",
+    "reason": "Stable anatomy identity, mask ID, or SVG reference."
+  },
+  {
+    "file": "components/MuscleMap.tsx",
+    "line": 262,
+    "text": "`url(#${prefix}${patch.clipId})`",
+    "context": "TemplateExpression/ConditionalExpression/JsxExpression/JsxAttribute:mask/JsxAttributes",
+    "kind": "internal",
+    "reason": "Stable anatomy identity, mask ID, or SVG reference."
+  },
+  {
+    "file": "lib/anatomical-muscle-map.ts",
+    "line": 18,
+    "text": "gluteus-medius-left",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:'gluteus-medius'/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "Stable anatomy identity, mask ID, or SVG reference."
+  },
+  {
+    "file": "lib/anatomical-muscle-map.ts",
+    "line": 18,
+    "text": "gluteus-medius-right",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:'gluteus-medius'/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "Stable anatomy identity, mask ID, or SVG reference."
+  },
+  {
+    "file": "lib/anatomical-muscle-map.ts",
+    "line": 21,
+    "text": "tensor-fasciae-latae-left",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:'tensor-fasciae-latae'/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "Stable anatomy identity, mask ID, or SVG reference."
+  },
+  {
+    "file": "lib/anatomical-muscle-map.ts",
+    "line": 22,
+    "text": "tensor-fasciae-latae-right",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:'tensor-fasciae-latae'/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "Stable anatomy identity, mask ID, or SVG reference."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 499,
+    "text": "gluteus-medius",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:primary/ObjectLiteralExpression/PropertyAssignment:regionalMuscles",
+    "kind": "internal",
+    "reason": "Stable anatomy identity, mask ID, or SVG reference."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 499,
+    "text": "gluteus-minimus",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:primary/ObjectLiteralExpression/PropertyAssignment:regionalMuscles",
+    "kind": "internal",
+    "reason": "Stable anatomy identity, mask ID, or SVG reference."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 500,
+    "text": "tensor-fasciae-latae",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:secondary/ObjectLiteralExpression/PropertyAssignment:regionalMuscles",
+    "kind": "internal",
+    "reason": "Stable anatomy identity, mask ID, or SVG reference."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 500,
+    "text": "gluteus-maximus-upper",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:secondary/ObjectLiteralExpression/PropertyAssignment:regionalMuscles",
+    "kind": "internal",
+    "reason": "Stable anatomy identity, mask ID, or SVG reference."
   }
 ]
