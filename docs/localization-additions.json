@@ -445,14 +445,6 @@
   },
   {
     "file": "components/AppFlatList.tsx",
-    "line": 44,
-    "text": "top",
-    "context": "StringLiteral/ArrayLiteralExpression/JsxExpression/JsxAttribute:safeAreaEdges/JsxAttributes",
-    "kind": "internal",
-    "reason": "Native view property or internal illustration phase identifier."
-  },
-  {
-    "file": "components/AppFlatList.tsx",
     "line": 56,
     "text": "bottom",
     "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/JsxExpression/JsxAttribute:edges",
@@ -1018,5 +1010,37 @@
     "context": "TemplateExpression/ArrowFunction/VariableDeclaration/VariableDeclarationList/FirstStatement",
     "kind": "internal",
     "reason": "Layout percentage for positioning atlas artwork."
+  },
+  {
+    "file": "components/AppFlatList.tsx",
+    "line": 28,
+    "text": "top",
+    "context": "StringLiteral/ArrayLiteralExpression/BindingElement/ObjectBindingPattern/Parameter",
+    "kind": "internal",
+    "reason": "Safe-area edge used for the fixed header and its scrolling content."
+  },
+  {
+    "file": "components/ExerciseLibrary.tsx",
+    "line": 248,
+    "text": "top",
+    "context": "StringLiteral/ArrayLiteralExpression/JsxExpression/JsxAttribute:safeAreaEdges/JsxAttributes",
+    "kind": "internal",
+    "reason": "Safe-area edge used for the fixed header and its scrolling content."
+  },
+  {
+    "file": "components/ExerciseLibrary.tsx",
+    "line": 248,
+    "text": "left",
+    "context": "StringLiteral/ArrayLiteralExpression/JsxExpression/JsxAttribute:safeAreaEdges/JsxAttributes",
+    "kind": "internal",
+    "reason": "Safe-area edge used for the fixed header and its scrolling content."
+  },
+  {
+    "file": "components/ExerciseLibrary.tsx",
+    "line": 248,
+    "text": "right",
+    "context": "StringLiteral/ArrayLiteralExpression/JsxExpression/JsxAttribute:safeAreaEdges/JsxAttributes",
+    "kind": "internal",
+    "reason": "Safe-area edge used for the fixed header and its scrolling content."
   }
 ]

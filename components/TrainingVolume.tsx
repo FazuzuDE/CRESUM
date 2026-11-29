@@ -366,6 +366,7 @@ export function TrainingVolume({
       >
         <SafeAreaView edges={['top', 'left', 'right']} style={s.sheet}>
           <BrandHeader
+            backdropInset={spacing.md}
             back={{
               accessibilityLabel: t('volume.close'),
               onPress: () => setAllOpen(false),

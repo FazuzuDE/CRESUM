@@ -7,7 +7,13 @@ import {
   LocalizedText as Text,
 } from '@/components/LayoutDirection';
 import { createContext, useContext } from 'react';
-import { Platform, Pressable, View, useWindowDimensions } from 'react-native';
+import {
+  Platform,
+  Pressable,
+  StyleSheet,
+  View,
+  useWindowDimensions,
+} from 'react-native';
 import { DEFAULT_GLASS_TRANSPARENCY, GlassMaterial } from './GlassMaterial';
 import { useReducedTransparency } from './useReducedTransparency';
 import { spacing, typography } from '@/lib/theme';
@@ -26,9 +32,11 @@ export type BrandBackAction = BackSwipeAction & {
 
 export function BrandHeader({
   back,
+  backdropInset = 0,
   reserveLanguageControl = false,
 }: {
   back?: BrandBackAction;
+  backdropInset?: number;
   reserveLanguageControl?: boolean;
 } = {}) {
   useBackSwipeAction(back);
@@ -40,7 +48,9 @@ export function BrandHeader({
   const backdropProvided = useContext(HeaderBackdropProvided);
   return (
     <View testID="brand-header" pointerEvents="box-none" style={s.root}>
-      {backdropProvided ? null : <BrandHeaderBackdrop />}
+      {backdropProvided ? null : (
+        <BrandHeaderBackdrop horizontalInset={backdropInset} />
+      )}
       <BrandWordmark />
       <View
         pointerEvents="box-none"
@@ -86,15 +96,30 @@ export function BrandHeader({
     </View>
   );
 }
-export function BrandHeaderBackdrop() {
+export function BrandHeaderBackdrop({
+  horizontalInset = 0,
+}: { horizontalInset?: number } = {}) {
   const transparency = useContext(HeaderTransparency);
   const reduced = useReducedTransparency();
-  return (
+  const glass = (
     <GlassMaterial
       borderRadius={0}
       solid={transparency === 0 || (Platform.OS === 'ios' && reduced)}
       transparency={transparency}
     />
+  );
+  return horizontalInset ? (
+    <View
+      pointerEvents="none"
+      style={[
+        StyleSheet.absoluteFill,
+        { left: -horizontalInset, right: -horizontalInset },
+      ]}
+    >
+      {glass}
+    </View>
+  ) : (
+    glass
   );
 }
 

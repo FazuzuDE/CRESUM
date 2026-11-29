@@ -238,16 +238,14 @@ export function ExerciseLibrary({
   };
 
   const content = (
-    <SafeAreaView
-      edges={presentation === 'page' ? [] : ['left', 'right']}
-      style={s.sheet}
-    >
+    <SafeAreaView edges={[]} style={s.sheet}>
       <View
         style={s.libraryContent}
         accessibilityElementsHidden={Boolean(overlay)}
         importantForAccessibility={overlay ? 'no-hide-descendants' : undefined}
       >
         <AppFlatList
+          safeAreaEdges={['top', 'left', 'right']}
           dockAware={presentation === 'page'}
           fixedHeader={
             <BrandHeader
@@ -257,7 +255,7 @@ export function ExerciseLibrary({
                     ? 'library.backProfile'
                     : 'library.closeLibrary',
                 ),
-                onPress: close,
+                onPress: overlay ? (onCloseOverlay ?? close) : close,
               }}
             />
           }
@@ -537,7 +535,6 @@ function FilterButton({
 const useStyles = createThemedStyles((colors) => ({
   sheet: {
     flex: 1,
-    paddingHorizontal: spacing.md,
     backgroundColor: colors.background,
   },
   libraryContent: { flex: 1 },
@@ -549,7 +546,7 @@ const useStyles = createThemedStyles((colors) => ({
     left: 0,
     backgroundColor: colors.background,
   },
-  content: { paddingTop: spacing.sm },
+  content: { paddingTop: spacing.sm, paddingHorizontal: spacing.md },
   header: {
     minHeight: 56,
     flexDirection: 'row',

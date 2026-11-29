@@ -4,14 +4,18 @@ import {
   useContext,
   useRef,
   type ComponentType,
-  type ReactNode,
 } from 'react';
-import { FlatList, View, type FlatListProps } from 'react-native';
+import { FlatList, type FlatListProps } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { spacing } from '@/lib/theme';
 import { useScrollReturn } from './useScrollReturn';
 import { ScrollReturnButton } from './ScrollReturnButton';
-import { ContentScrollView } from './ContentScrollView';
+import {
+  BackSwipeScrollView,
+  ContentScrollView,
+  type SafeAreaScrollProps,
+} from './ContentScrollView';
+import { BackSwipeBoundary } from './BackSwipe';
 import { DockSpace } from './DockSpace';
 
 export function AppFlatList<T>({
@@ -21,9 +25,10 @@ export function AppFlatList<T>({
   onScrollBeginDrag,
   ListFooterComponent,
   fixedHeader,
+  safeAreaEdges = ['top'],
   dockAware = false,
   ...props
-}: FlatListProps<T> & { fixedHeader?: ReactNode; dockAware?: boolean }) {
+}: FlatListProps<T> & SafeAreaScrollProps & { dockAware?: boolean }) {
   const dockSpace = useContext(DockSpace);
   const bottomOverlay = dockAware ? dockSpace : 0;
   const ref = useRef<FlatList<T>>(null);
@@ -31,7 +36,7 @@ export function AppFlatList<T>({
     ref.current?.scrollToOffset({ offset, animated }),
   );
   return (
-    <View style={[{ flex: 1 }, style]}>
+    <BackSwipeBoundary style={[{ flex: 1 }, style]}>
       <FlatList
         {...props}
         ref={ref}
@@ -41,11 +46,14 @@ export function AppFlatList<T>({
                 <ContentScrollView
                   {...scrollProps}
                   fixedHeader={fixedHeader}
-                  safeAreaEdges={['top']}
+                  safeAreaEdges={safeAreaEdges}
                   animateTabContent={dockAware}
                 />
               )
-            : props.renderScrollComponent
+            : (props.renderScrollComponent ??
+              (props.horizontal || props.onRefresh
+                ? undefined
+                : (scrollProps) => <BackSwipeScrollView {...scrollProps} />))
         }
         contentInsetAdjustmentBehavior={
           props.contentInsetAdjustmentBehavior ?? 'never'
@@ -81,6 +89,6 @@ export function AppFlatList<T>({
         safeAreaBottom={!dockAware}
         disabled={props.scrollEnabled === false}
       />
-    </View>
+    </BackSwipeBoundary>
   );
 }

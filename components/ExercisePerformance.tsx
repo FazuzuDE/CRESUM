@@ -174,6 +174,7 @@ export function ExercisePerformance({ history, period, now }: Props) {
       >
         <SafeAreaView edges={['top', 'left', 'right']} style={s.sheet}>
           <BrandHeader
+            backdropInset={spacing.md}
             back={{
               accessibilityLabel: t('performance.closeSets'),
               onPress: () => setSetsOpen(false),
@@ -239,6 +240,7 @@ export function ExercisePerformance({ history, period, now }: Props) {
       >
         <SafeAreaView edges={['top', 'left', 'right']} style={s.sheet}>
           <BrandHeader
+            backdropInset={spacing.md}
             back={{
               accessibilityLabel: t('performance.closeSelector'),
               onPress: close,
