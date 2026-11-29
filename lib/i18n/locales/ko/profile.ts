@@ -1,4 +1,10 @@
 export default {
+  'profile.personalDetails': '개인 정보',
+  'profile.trainingGoal': '운동 목표',
+  'profile.weightUnits': '무게 단위',
+  'profile.byRegion': '지역에 따름',
+  'profile.pounds': '파운드',
+  'profile.savePersonalization': '변경 사항 저장',
   'profile.homeDesign': '홈 디자인',
   'profile.homeDesignOriginal': '기본 디자인',
   'profile.notificationTransparency': '알림 투명도',

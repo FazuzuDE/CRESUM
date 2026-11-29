@@ -339,18 +339,14 @@ it('keeps character selection in Profile when editing personalization', async ()
     .findAllByType(TextInput)
     .find((n: any) => n.props.accessibilityLabel === 'Your name');
   await act(async () => name.props.onChangeText('Ihor'));
-  await act(async () => button(view, 'Continue').props.onPress());
   expect(button(view, 'Female')).toBeUndefined();
-  expect(button(view, 'Continue without body details')).toBeDefined();
-  await act(async () =>
-    view.root
-      .find(
-        (node: any) =>
-          isPressable(node) && node.props.accessibilityLabel === 'Back',
-      )
-      .props.onPress(),
-  );
-  expect(view.root.findByType(Onboarding).props.state.step).toBe('welcome');
+  await act(async () => button(view, 'Save changes').props.onPress());
+  expect(view.root.findByType(Dock).props.active).toBe('profile');
+  expect(view.root.findAllByType(Onboarding)).toHaveLength(0);
+  expect(
+    JSON.parse((await AsyncStorage.getItem(ONBOARDING_KEY))!).answers
+      .displayName,
+  ).toBe('Ihor');
   await act(async () => view.unmount());
 });
 

@@ -30,7 +30,7 @@ export default {
   'home.local': '· gemt lokalt',
   'home.totalVolume': 'Samlet træningsvolumen',
   'home.tonnes': '{{value}} t',
-  'home.kilograms': '{{value}} kg',
+  'home.kilograms': '{{value}} {{weightUnit}}',
   'home.week': 'Din uge',
   'home.workouts': {
     one: '{{count, number}} træning',
@@ -41,7 +41,7 @@ export default {
   'home.day': '{{date}}: {{completed}}',
   'home.dayToday': '{{date}}: {{completed}}, i dag',
   'home.last': 'SENESTE TRÆNING',
-  'home.volume': '{{value}} kg i alt',
+  'home.volume': '{{value}} {{weightUnit}} i alt',
   'home.empty':
     'Du har endnu ikke fuldført nogen træning. Afslut en træning for at se den her.',
   'home.templates': 'Træningsskabeloner',

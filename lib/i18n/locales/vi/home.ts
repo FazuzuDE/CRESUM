@@ -27,7 +27,7 @@ export default {
   'home.local': ' · đã lưu cục bộ',
   'home.totalVolume': 'Tổng khối lượng tập',
   'home.tonnes': '{{value}} t',
-  'home.kilograms': '{{value}} kg',
+  'home.kilograms': '{{value}} {{weightUnit}}',
   'home.week': 'Tuần của bạn',
   'home.workouts': {
     other: '{{count, number}} buổi tập',
@@ -37,7 +37,7 @@ export default {
   'home.day': '{{date}}: {{completed}}',
   'home.dayToday': '{{date}}: {{completed}}, hôm nay',
   'home.last': 'BUỔI TẬP GẦN NHẤT',
-  'home.volume': 'Khối lượng tập {{value}} kg',
+  'home.volume': 'Khối lượng tập {{value}} {{weightUnit}}',
   'home.empty':
     'Chưa có buổi tập hoàn thành. Hoàn thành một buổi để xem hoạt động tập luyện gần đây.',
   'home.templates': 'Mẫu buổi tập',

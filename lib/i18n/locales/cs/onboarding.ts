@@ -71,7 +71,7 @@ export default {
   'onboarding.birth': 'Datum narození',
   'onboarding.chooseDate': 'Vybrat datum',
   'onboarding.height': 'Výška (cm)',
-  'onboarding.weight': 'Tělesná hmotnost (kg)',
+  'onboarding.weight': 'Tělesná hmotnost ({{weightUnit}})',
   'onboarding.notProvided': 'Neuvedeno',
   'onboarding.skipBody': 'Pokračovat bez tělesných údajů',
   'onboarding.ready': 'Můžete začít',

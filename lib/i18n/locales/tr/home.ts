@@ -30,7 +30,7 @@ export default {
   'home.local': '; yerel olarak kaydedildi',
   'home.totalVolume': 'Toplam hacim',
   'home.tonnes': '{{value}} t',
-  'home.kilograms': '{{value}} kg',
+  'home.kilograms': '{{value}} {{weightUnit}}',
   'home.week': 'haftan',
   'home.workouts': {
     one: '{{count, number}} antrenman',
@@ -41,7 +41,7 @@ export default {
   'home.day': '{{date}}: {{completed}}',
   'home.dayToday': '{{date}}: {{completed}}, bugün',
   'home.last': 'SON ANTRENMAN',
-  'home.volume': '{{value}} kg hacim',
+  'home.volume': '{{value}} {{weightUnit}} hacim',
   'home.empty':
     'Henüz tamamlanmış bir antrenman yok. Son antrenmanınızı görmek için birini bitirin.',
   'home.templates': 'Egzersiz şablonları',

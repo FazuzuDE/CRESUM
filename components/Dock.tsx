@@ -8,13 +8,12 @@ import {
   DirectionalIcon as Ionicons,
 } from '@/components/LayoutDirection';
 
-import { useEffect, useMemo, useState } from 'react';
-import { Animated, Platform, Pressable, View } from 'react-native';
+import { Platform, Pressable, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { cardShadow, radius, spacing, typography } from '@/lib/theme';
 import { DEFAULT_GLASS_TRANSPARENCY, GlassMaterial } from './GlassMaterial';
 import { useLocalization } from './LocalizationProvider';
-import { useReducedMotionPreference } from './useReducedMotionPreference';
+import { SlidingSelection } from './SlidingSelection';
 import { useReducedTransparency } from './useReducedTransparency';
 
 const tabs = [
@@ -48,33 +47,6 @@ export function Dock({
   const direction = useLayoutDirection();
   const visualTabs = direction === 'rtl' ? [...tabs].reverse() : tabs;
   const selectedIndex = visualTabs.findIndex(([id]) => id === active);
-  const [position] = useState(
-    () => new Animated.Value(Math.max(0, selectedIndex)),
-  );
-  const [tabWidth, setTabWidth] = useState(0);
-  const translateX = useMemo(
-    () => Animated.multiply(position, tabWidth),
-    [position, tabWidth],
-  );
-  const reduceMotion = useReducedMotionPreference();
-  useEffect(() => {
-    if (selectedIndex < 0) return;
-    if (reduceMotion || !tabWidth) {
-      position.setValue(selectedIndex);
-      return;
-    }
-    const animation = Animated.spring(position, {
-      toValue: selectedIndex,
-      stiffness: 285,
-      damping: 30,
-      mass: 1,
-      overshootClamping: true,
-      useNativeDriver: Platform.OS !== 'web',
-    });
-    animation.start();
-    return () => animation.stop();
-  }, [position, reduceMotion, selectedIndex, tabWidth]);
-
   const clarity = transparency / 100;
   return (
     <SafeAreaView
@@ -92,25 +64,13 @@ export function Dock({
             solid={reduced}
             transparency={transparency}
           />
-          <View
-            style={[s.row, { direction: 'ltr' }]}
-            onLayout={({ nativeEvent }) =>
-              setTabWidth(nativeEvent.layout.width / tabs.length)
-            }
+          <SlidingSelection
+            count={tabs.length}
+            selected={selectedIndex}
+            onPick={(index) => onChange(visualTabs[index][0])}
+            color={colors.primaryTint}
+            opacity={reduced ? 1 : 1 - clarity * 0.72}
           >
-            {tabWidth > 0 && selectedIndex >= 0 ? (
-              <Animated.View
-                pointerEvents="none"
-                style={[
-                  s.selectedItem,
-                  {
-                    width: tabWidth,
-                    opacity: reduced ? 1 : 1 - clarity * 0.72,
-                    transform: [{ translateX }],
-                  },
-                ]}
-              />
-            ) : null}
             {visualTabs.map(([id, label, icon]) => {
               const selected = active === id;
               return (
@@ -134,7 +94,7 @@ export function Dock({
                 </Pressable>
               );
             })}
-          </View>
+          </SlidingSelection>
         </View>
       </View>
     </SafeAreaView>
@@ -164,7 +124,6 @@ const useStyles = createThemedStyles((colors) => ({
     overflow: 'hidden',
     padding: spacing.xxs,
   },
-  row: { flexDirection: 'row' },
   item: {
     flex: 1,
     minHeight: 54,
@@ -175,14 +134,6 @@ const useStyles = createThemedStyles((colors) => ({
     alignItems: 'center',
     justifyContent: 'center',
     gap: spacing.xxs,
-  },
-  selectedItem: {
-    position: 'absolute',
-    start: 0,
-    top: 0,
-    bottom: 0,
-    borderRadius: radius.pill,
-    backgroundColor: colors.primaryTint,
   },
   pressed: { opacity: 0.64 },
   label: {

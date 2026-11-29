@@ -2,13 +2,13 @@ export default {
   'history.title': 'Riwayat',
   'history.details': 'Detail sesi latihan',
   'history.back': 'Kembali ke Riwayat',
-  'history.metadata': 'Durasi {{time}} · {{sets}} · {{volume}} kg',
+  'history.metadata': 'Durasi {{time}} · {{sets}} · {{volume}} {{weightUnit}}',
   'history.completedSets': {
     other: '{{count, number}} set selesai',
   },
-  'history.set': 'Set {{index, number}} · {{weight}} kg × {{reps}}',
+  'history.set': 'Set {{index, number}} · {{weight}} {{weightUnit}} × {{reps}}',
   'history.bilateralSet':
-    'Set {{index, number}} · {{weight}} kg × {{reps}} kiri / {{other}} kanan',
+    'Set {{index, number}} · {{weight}} {{weightUnit}} × {{reps}} kiri / {{other}} kanan',
   'history.noSets': 'Belum ada set selesai',
   'history.filterButton': 'Filter · {{filter}}',
   'history.filter': 'Filter Riwayat',

@@ -16,7 +16,7 @@ export default {
   'editor.unavailable': 'Esercizio non disponibile',
   'editor.unavailableNamed': 'Esercizio non disponibile {{id}}',
   'editor.sets': 'serie pianificati',
-  'editor.weight': 'Peso iniziale (kg) · facoltativo',
+  'editor.weight': 'Peso iniziale ({{weightUnit}}) · facoltativo',
   'editor.weightLabel': 'Peso iniziale in chilogrammi',
   'editor.unset': 'Non impostato',
   'editor.help':
@@ -34,7 +34,7 @@ export default {
     many: '{{count, number}} serie',
     other: '{{count, number}} serie',
   },
-  'editor.weightValue': '{{weight}} kg',
+  'editor.weightValue': '{{weight}} {{weightUnit}}',
   'editor.weightUnset': 'peso non impostato',
   'editor.editNamed': 'Modifica {{name}}',
   'editor.up': 'Spostare {{name}} in alto',

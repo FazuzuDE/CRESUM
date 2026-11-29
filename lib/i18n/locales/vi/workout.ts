@@ -1,4 +1,8 @@
 export default {
+  'entry.copyPrevious': 'Sao chép hiệp trước',
+  'entry.applyIncomplete': 'Áp dụng cho các hiệp chưa hoàn thành',
+  'entry.apply': 'Áp dụng',
+  'entry.repeat': 'Lặp lại {{summary}}',
   'workout.exerciseRestDefault': 'Thời gian nghỉ mặc định của bài tập (giây)',
   'workout.restSecondsHint':
     'Nhập từ 0 đến 3600 giây. Để trống để dùng thời gian mặc định. Nhập 0 để bỏ qua thời gian nghỉ.',
@@ -29,7 +33,7 @@ export default {
   'workout.keepSet': 'Giữ hiệp',
   'workout.elapsed': 'Đã tập {{time}}',
   'workout.summary': {
-    other: '{{completed}}/{{count}} hiệp · {{volume}} kg',
+    other: '{{completed}}/{{count}} hiệp · {{volume}} {{weightUnit}}',
   },
   'workout.last': 'Lần trước: {{summary}}',
   'workout.first': 'Buổi đầu tiên được ghi lại',
@@ -40,9 +44,10 @@ export default {
   'workout.warmup':
     'Khởi động riêng. Chọn mức tải phù hợp; giữ lại khả năng thực hiện thêm 2–3 lần.',
   'workout.changeRest': 'Nghỉ: {{seconds}} giây · đổi',
-  'workout.stepUp': 'Bước lên bục không thêm tạ · nhập tải ngoài 0 kg.',
+  'workout.stepUp':
+    'Bước lên bục không thêm tạ · nhập tải ngoài 0 {{weightUnit}}.',
   'workout.tableSet': 'HIỆP',
-  'workout.tableKg': 'KG',
+  'workout.tableKg': '{{weightUnitUpper}}',
   'workout.tableReps': 'SỐ LẦN',
   'workout.tableDone': 'XONG',
   'workout.removeNamed': 'Xóa hiệp {{index}}',
@@ -82,7 +87,7 @@ export default {
   'workout.discarding': 'Đang bỏ…',
   'workout.saved': 'Đã lưu buổi tập',
   'workout.savedSummary': {
-    other: '{{count, number}} hiệp · {{volume}} kg · {{time}}',
+    other: '{{count, number}} hiệp · {{volume}} {{weightUnit}} · {{time}}',
   },
   'workout.position': '{{muscle}} · Bài {{index}} trong {{total}}',
   'workout.allExercises': 'Tất cả bài tập',
@@ -105,7 +110,7 @@ export default {
   'entry.useKeypad': 'Dùng bàn phím',
   'entry.wheel': 'Bánh xe',
   'entry.keypad': 'Bàn phím',
-  'entry.weightHeading': 'MỨC TẠ · KG',
+  'entry.weightHeading': 'MỨC TẠ · {{weightUnitUpper}}',
   'entry.leftHeading': 'SỐ LẦN TRÁI',
   'entry.rightHeading': 'SỐ LẦN PHẢI',
   'entry.repsHeading': 'SỐ LẦN',
@@ -116,7 +121,7 @@ export default {
   'entry.phReps': 'Số lần',
   'entry.phLeft': 'Trái',
   'entry.phRight': 'Phải',
-  'entry.stepWeight': 'Bước · {{step}} kg',
+  'entry.stepWeight': 'Bước · {{step}} {{weightUnit}}',
   'entry.stepReps': 'Bước · 1 lần',
   'entry.decreaseWeight': 'Giảm mức tạ',
   'entry.increaseWeight': 'Tăng mức tạ',
@@ -127,13 +132,13 @@ export default {
   'entry.decreaseRight': 'Giảm số lần bên phải',
   'entry.increaseRight': 'Tăng số lần bên phải',
   'entry.errorStepUp':
-    'Bước lên bục không thêm tạ dùng 0 kg. Nhập số lần nguyên dương cho mỗi bên.',
+    'Bước lên bục không thêm tạ dùng 0 {{weightUnit}}. Nhập số lần nguyên dương cho mỗi bên.',
   'entry.errorNumbers': 'Nhập mức tạ không âm và số lần nguyên dương.',
   'entry.saveValues': 'Lưu giá trị hiệp',
   'entry.saveSummary': 'Lưu · {{summary}}',
   'entry.saveSet': 'Lưu hiệp',
-  'entry.singleSummary': '{{weight}} kg × {{reps}}',
-  'entry.bilateralSummary': '{{weight}} kg × {{reps}} / {{other}}',
+  'entry.singleSummary': '{{weight}} {{weightUnit}} × {{reps}}',
+  'entry.bilateralSummary': '{{weight}} {{weightUnit}} × {{reps}} / {{other}}',
   'error.invalidSet': 'Nhập mức tạ hợp lệ và số lần là số nguyên.',
   'error.invalidEntry':
     'Nhập mức tạ hợp lệ và số lần nguyên dương cho mỗi bên.',

@@ -1,4 +1,10 @@
 export default {
+  'profile.personalDetails': 'Persoonlijke gegevens',
+  'profile.trainingGoal': 'Trainingsdoel',
+  'profile.weightUnits': 'Gewichtseenheden',
+  'profile.byRegion': 'Volgens regio',
+  'profile.pounds': 'Pond',
+  'profile.savePersonalization': 'Wijzigingen opslaan',
   'profile.homeDesign': 'Ontwerp van het beginscherm',
   'profile.homeDesignOriginal': 'Origineel',
   'profile.notificationTransparency': 'Transparantie van meldingen',

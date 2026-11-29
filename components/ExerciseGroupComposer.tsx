@@ -1,3 +1,5 @@
+import { WeightInput } from './WeightInput';
+import { useWeightUnits } from './WeightUnitsProvider';
 import { exerciseMuscleRoles } from '@/lib/exercise-muscle-roles';
 import { exerciseMuscleLabel, catalogLabel } from '@/lib/i18n/catalog';
 import { createThemedStyles } from '@/components/AppThemeProvider';
@@ -66,6 +68,7 @@ export function ExerciseGroupComposer({
 }) {
   const s = useStyles();
   const { t, locale } = useLocalization();
+  const { unit } = useWeightUnits();
   const [draft, setDraft] = useState<EquipmentCompositionDraft>(() => {
     if (initialDraft) return initialDraft;
     const group = initialEntries.find((e) => e.exerciseGroup)
@@ -353,8 +356,11 @@ export function ExerciseGroupComposer({
         </View>
         <View style={s.field}>
           <Text style={s.label}>{t('workout.tableKg')}</Text>
-          <TextInput
-            accessibilityLabel={t('editor.weightLabel')}
+          <WeightInput
+            key={draft.selectedId}
+            accessibilityLabel={t(
+              unit === 'kg' ? 'editor.weightLabel' : 'editor.weight',
+            )}
             value={values.weight}
             onChangeText={(v) => field('weight', v)}
             keyboardType="decimal-pad"
@@ -419,7 +425,7 @@ export function ExerciseGroupComposer({
             {(entry.plannedSets ?? []).map((row, i) => (
               <View key={row.id} style={s.inputs}>
                 <Text style={s.number}>{start + i + 1}</Text>
-                <TextInput
+                <WeightInput
                   accessibilityLabel={t('equipment.rowWeight', {
                     index: start + i + 1,
                   })}

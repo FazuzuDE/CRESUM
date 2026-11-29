@@ -29,7 +29,7 @@ export default {
   'home.local': ' · स्थानीय रूप से सहेजा गया',
   'home.totalVolume': 'कुल ट्रेनिंग वॉल्यूम',
   'home.tonnes': '{{value}} टन',
-  'home.kilograms': '{{value}} किग्रा',
+  'home.kilograms': '{{value}} {{weightUnit}}',
   'home.week': 'आपका हफ्ता',
   'home.workouts': {
     one: '{{count, number}} वर्कआउट',
@@ -40,7 +40,7 @@ export default {
   'home.day': '{{date}}: {{completed}}',
   'home.dayToday': '{{date}}: {{completed}}, आज',
   'home.last': 'पिछला वर्कआउट',
-  'home.volume': '{{value}} किग्रा ट्रेनिंग वॉल्यूम',
+  'home.volume': '{{value}} {{weightUnit}} ट्रेनिंग वॉल्यूम',
   'home.empty':
     'अभी कोई वर्कआउट पूरा नहीं हुआ है। हाल की ट्रेनिंग देखने के लिए एक वर्कआउट पूरा करें।',
   'home.templates': 'वर्कआउट टेम्पलेट',

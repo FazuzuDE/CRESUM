@@ -977,11 +977,15 @@ type TextOf<V> = V extends string
   : V[keyof V] extends string
     ? V[keyof V]
     : never;
+type RequiredVars<V> = Exclude<
+  Vars<TextOf<V>>,
+  'weightUnit' | 'weightUnitUpper'
+>;
 type ParamValue<K> = K extends 'count' ? number : string | number;
 export type MessageParams = {
-  [K in MessageKey]: [Vars<TextOf<(typeof en)[K]>>] extends [never]
+  [K in MessageKey]: [RequiredVars<(typeof en)[K]>] extends [never]
     ? undefined
-    : { [P in Vars<TextOf<(typeof en)[K]>>]: ParamValue<P> };
+    : { [P in RequiredVars<(typeof en)[K]>]: ParamValue<P> };
 };
 export type Translate = <K extends MessageKey>(
   key: K,

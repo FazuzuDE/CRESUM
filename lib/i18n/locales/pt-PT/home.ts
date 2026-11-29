@@ -33,7 +33,7 @@ export default {
   'home.local': '· guardado neste dispositivo',
   'home.totalVolume': 'Volume total',
   'home.tonnes': '{{value}} t',
-  'home.kilograms': '{{value}} kg',
+  'home.kilograms': '{{value}} {{weightUnit}}',
   'home.week': 'A sua semana',
   'home.workouts': {
     one: '{{count, number}} treino',
@@ -45,7 +45,7 @@ export default {
   'home.day': '{{date}}: {{completed}}',
   'home.dayToday': '{{date}}: {{completed}}, hoje',
   'home.last': 'Último treino',
-  'home.volume': '{{value}} kg de volume',
+  'home.volume': '{{value}} {{weightUnit}} de volume',
   'home.empty':
     'Ainda não há treinos concluídos. Termine um treino para o ver aqui.',
   'home.templates': 'Modelos de treino',

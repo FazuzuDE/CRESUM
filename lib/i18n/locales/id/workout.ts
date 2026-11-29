@@ -1,4 +1,8 @@
 export default {
+  'entry.copyPrevious': 'Salin set sebelumnya',
+  'entry.applyIncomplete': 'Terapkan ke set yang belum selesai',
+  'entry.apply': 'Terapkan',
+  'entry.repeat': 'Ulangi {{summary}}',
   'workout.exerciseRestDefault': 'Jeda bawaan untuk latihan ini (detik)',
   'workout.restSecondsHint':
     'Masukkan 0–3600 detik. Kosongkan untuk memakai nilai bawaan. Masukkan 0 untuk melewati jeda.',
@@ -29,7 +33,7 @@ export default {
   'workout.keepSet': 'Pertahankan set',
   'workout.elapsed': 'Durasi {{time}}',
   'workout.summary': {
-    other: '{{completed}}/{{count}} set · {{volume}} kg',
+    other: '{{completed}}/{{count}} set · {{volume}} {{weightUnit}}',
   },
   'workout.last': 'Terakhir: {{summary}}',
   'workout.first': 'Sesi pertama yang tercatat',
@@ -40,9 +44,10 @@ export default {
   'workout.warmup':
     'Lakukan pemanasan terpisah. Pilih beban yang mampu dikendalikan; sisakan kemampuan 2–3 repetisi.',
   'workout.changeRest': 'Istirahat: {{seconds}} dtk · ubah',
-  'workout.stepUp': 'Naik pijakan tanpa beban · masukkan beban tambahan 0 kg.',
+  'workout.stepUp':
+    'Naik pijakan tanpa beban · masukkan beban tambahan 0 {{weightUnit}}.',
   'workout.tableSet': 'SET',
-  'workout.tableKg': 'KG',
+  'workout.tableKg': '{{weightUnitUpper}}',
   'workout.tableReps': 'REP',
   'workout.tableDone': 'SELESAI',
   'workout.removeNamed': 'Hapus set {{index}}',
@@ -83,7 +88,7 @@ export default {
   'workout.discarding': 'Membuang…',
   'workout.saved': 'Sesi latihan disimpan',
   'workout.savedSummary': {
-    other: '{{count, number}} set · {{volume}} kg · {{time}}',
+    other: '{{count, number}} set · {{volume}} {{weightUnit}} · {{time}}',
   },
   'workout.position': '{{muscle}} · Latihan {{index}} dari {{total}}',
   'workout.allExercises': 'Semua latihan',
@@ -106,7 +111,7 @@ export default {
   'entry.useKeypad': 'Gunakan papan angka',
   'entry.wheel': 'Roda',
   'entry.keypad': 'Papan angka',
-  'entry.weightHeading': 'BEBAN · KG',
+  'entry.weightHeading': 'BEBAN · {{weightUnitUpper}}',
   'entry.leftHeading': 'REP KIRI',
   'entry.rightHeading': 'REP KANAN',
   'entry.repsHeading': 'REPETISI',
@@ -117,7 +122,7 @@ export default {
   'entry.phReps': 'Rep',
   'entry.phLeft': 'Kiri',
   'entry.phRight': 'Kanan',
-  'entry.stepWeight': 'Langkah · {{step}} kg',
+  'entry.stepWeight': 'Langkah · {{step}} {{weightUnit}}',
   'entry.stepReps': 'Langkah · 1 rep',
   'entry.decreaseWeight': 'Kurangi beban',
   'entry.increaseWeight': 'Tambah beban',
@@ -128,14 +133,14 @@ export default {
   'entry.decreaseRight': 'Kurangi repetisi kanan',
   'entry.increaseRight': 'Tambah repetisi kanan',
   'entry.errorStepUp':
-    'Naik pijakan tanpa beban menggunakan 0 kg. Masukkan repetisi bulat positif untuk setiap sisi.',
+    'Naik pijakan tanpa beban menggunakan 0 {{weightUnit}}. Masukkan repetisi bulat positif untuk setiap sisi.',
   'entry.errorNumbers':
     'Masukkan beban tidak negatif dan repetisi bulat positif.',
   'entry.saveValues': 'Simpan nilai set',
   'entry.saveSummary': 'Simpan · {{summary}}',
   'entry.saveSet': 'Simpan set',
-  'entry.singleSummary': '{{weight}} kg × {{reps}}',
-  'entry.bilateralSummary': '{{weight}} kg × {{reps}} / {{other}}',
+  'entry.singleSummary': '{{weight}} {{weightUnit}} × {{reps}}',
+  'entry.bilateralSummary': '{{weight}} {{weightUnit}} × {{reps}} / {{other}}',
   'error.invalidSet': 'Masukkan beban yang valid dan jumlah repetisi bulat.',
   'error.invalidEntry':
     'Masukkan beban yang valid dan repetisi bulat positif untuk setiap sisi.',

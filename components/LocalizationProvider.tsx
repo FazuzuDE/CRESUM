@@ -24,6 +24,9 @@ import { createTranslator } from '@/lib/i18n/engine';
 import { formatLocaleTag } from '@/lib/i18n/format';
 import { spacing, typography } from '@/lib/theme';
 import { AppButton } from './AppButton';
+import type { WeightUnit } from '@/lib/weight-units';
+
+export const WeightUnits = createContext<WeightUnit>('kg');
 
 const Context = createContext<LocaleStore | null>(null);
 const english: LocaleSnapshot = {
@@ -36,13 +39,17 @@ const english: LocaleSnapshot = {
 const noopSubscribe = () => () => {};
 const englishSnapshot = () => english;
 export function useLocalization() {
+  const unit = useContext(WeightUnits);
   const store = useContext(Context);
   const snapshot = useSyncExternalStore(
     store?.subscribe ?? noopSubscribe,
     store?.getSnapshot ?? englishSnapshot,
     store?.getSnapshot ?? englishSnapshot,
   );
-  const t = useMemo(() => createTranslator(snapshot.locale), [snapshot.locale]);
+  const t = useMemo(
+    () => createTranslator(snapshot.locale, undefined, unit),
+    [snapshot.locale, unit],
+  );
   return { ...snapshot, t, store, select: store?.select, retry: store?.load };
 }
 export function LocalizationProvider({

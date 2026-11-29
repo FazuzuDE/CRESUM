@@ -2,14 +2,14 @@ export default {
   'history.title': 'Geschiedenis',
   'history.details': 'Trainingsdetails',
   'history.back': 'Terug naar de geschiedenis',
-  'history.metadata': 'Duur: {{time}} · {{sets}} · {{volume}} kg',
+  'history.metadata': 'Duur: {{time}} · {{sets}} · {{volume}} {{weightUnit}}',
   'history.completedSets': {
     one: '{{count, number}} voltooide set',
     other: '{{count, number}} complete sets',
   },
-  'history.set': 'Set {{index, number}} · {{weight}} kg × {{reps}}',
+  'history.set': 'Set {{index, number}} · {{weight}} {{weightUnit}} × {{reps}}',
   'history.bilateralSet':
-    'Set {{index, number}} · {{weight}} kg × {{reps}} links / {{other}} rechts',
+    'Set {{index, number}} · {{weight}} {{weightUnit}} × {{reps}} links / {{other}} rechts',
   'history.noSets': 'Geen voltooide sets',
   'history.filterButton': 'Filter · {{filter}}',
   'history.filter': 'Geschiedenis filteren',

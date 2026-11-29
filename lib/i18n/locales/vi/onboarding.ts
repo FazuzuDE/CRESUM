@@ -71,7 +71,7 @@ export default {
   'onboarding.birth': 'Ngày sinh',
   'onboarding.chooseDate': 'Chọn ngày',
   'onboarding.height': 'Chiều cao (cm)',
-  'onboarding.weight': 'Cân nặng (kg)',
+  'onboarding.weight': 'Cân nặng ({{weightUnit}})',
   'onboarding.notProvided': 'Chưa cung cấp',
   'onboarding.skipBody': 'Tiếp tục không thêm thông tin cơ thể',
   'onboarding.ready': 'Bạn đã sẵn sàng bắt đầu',

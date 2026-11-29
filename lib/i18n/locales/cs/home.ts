@@ -35,7 +35,7 @@ export default {
   'home.local': '· uloženo v zařízení',
   'home.totalVolume': 'Celkový objem',
   'home.tonnes': '{{value}} t',
-  'home.kilograms': '{{value}} kg',
+  'home.kilograms': '{{value}} {{weightUnit}}',
   'home.week': 'Váš týden',
   'home.workouts': {
     one: '{{count, number}} trénink',
@@ -48,7 +48,7 @@ export default {
   'home.day': '{{date}}: {{completed}}',
   'home.dayToday': '{{date}}: {{completed}}, dnes',
   'home.last': 'Poslední trénink',
-  'home.volume': 'Objem {{value}} kg',
+  'home.volume': 'Objem {{value}} {{weightUnit}}',
   'home.empty': 'Dokončete první trénink a zobrazí se zde.',
   'home.templates': 'Šablony tréninků',
   'home.moreTemplates': 'Další šablony',

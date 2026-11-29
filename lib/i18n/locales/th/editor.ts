@@ -14,7 +14,7 @@ export default {
   'editor.unavailable': 'ท่านี้ไม่พร้อมใช้งาน',
   'editor.unavailableNamed': 'ท่านี้ไม่พร้อมใช้งาน: {{id}}',
   'editor.sets': 'เซตตามแผน',
-  'editor.weight': 'น้ำหนักเริ่มต้น (กก.) · ไม่บังคับ',
+  'editor.weight': 'น้ำหนักเริ่มต้น ({{weightUnit}}) · ไม่บังคับ',
   'editor.weightLabel': 'น้ำหนักเริ่มต้นเป็นกิโลกรัม',
   'editor.unset': 'ยังไม่กำหนด',
   'editor.help': 'แก้ค่าที่วางแผนไว้ระหว่างฝึกได้',
@@ -27,7 +27,7 @@ export default {
   'editor.setCount': {
     other: '{{count, number}} เซต',
   },
-  'editor.weightValue': '{{weight}} กก.',
+  'editor.weightValue': '{{weight}} {{weightUnit}}',
   'editor.weightUnset': 'ยังไม่ตั้งน้ำหนัก',
   'editor.editNamed': 'แก้ไข {{name}}',
   'editor.up': 'เลื่อน {{name}} ขึ้น',

@@ -15,7 +15,7 @@ export default {
   'editor.unavailable': '이용할 수 없는 운동',
   'editor.unavailableNamed': '운동 {{id}} 이용 불가',
   'editor.sets': '계획 세트',
-  'editor.weight': '시작 중량(kg) · 선택 사항',
+  'editor.weight': '시작 중량({{weightUnit}}) · 선택 사항',
   'editor.weightLabel': '시작 중량(킬로그램)',
   'editor.unset': '미설정',
   'editor.help': '계획한 값은 운동 중에 변경할 수 있습니다.',
@@ -28,7 +28,7 @@ export default {
   'editor.setCount': {
     other: '{{count, number}}세트',
   },
-  'editor.weightValue': '{{weight}} kg',
+  'editor.weightValue': '{{weight}} {{weightUnit}}',
   'editor.weightUnset': '중량 미설정',
   'editor.editNamed': '{{name}} 편집',
   'editor.up': '{{name}} 위로 이동',

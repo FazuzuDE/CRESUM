@@ -1,4 +1,8 @@
 export default {
+  'entry.copyPrevious': 'Copy previous set',
+  'entry.applyIncomplete': 'Apply to incomplete sets',
+  'entry.apply': 'Apply',
+  'entry.repeat': 'Repeat {{summary}}',
   'workout.exerciseRestDefault': 'Exercise rest default (seconds)',
   'workout.restSecondsHint':
     'Enter 0–3600 seconds. Leave blank to use the default. Enter 0 to skip rest.',
@@ -28,8 +32,8 @@ export default {
   'workout.keepSet': 'Keep set',
   'workout.elapsed': '{{time}} elapsed',
   'workout.summary': {
-    one: '{{completed}}/{{count}} set · {{volume}} kg',
-    other: '{{completed}}/{{count}} sets · {{volume}} kg',
+    one: '{{completed}}/{{count}} set · {{volume}} {{weightUnit}}',
+    other: '{{completed}}/{{count}} sets · {{volume}} {{weightUnit}}',
   },
   'workout.last': 'Last: {{summary}}',
   'workout.first': 'First recorded session',
@@ -40,9 +44,9 @@ export default {
   'workout.warmup':
     'Warm up separately. Choose a manageable load; keep 2–3 reps in reserve.',
   'workout.changeRest': 'Rest: {{seconds}}s · change',
-  'workout.stepUp': 'Unloaded step-up · enter 0 kg external load.',
+  'workout.stepUp': 'Unloaded step-up · enter 0 {{weightUnit}} external load.',
   'workout.tableSet': 'SET',
-  'workout.tableKg': 'KG',
+  'workout.tableKg': '{{weightUnitUpper}}',
   'workout.tableReps': 'REPS',
   'workout.tableDone': 'DONE',
   'workout.removeNamed': 'Remove set {{index}}',
@@ -83,8 +87,8 @@ export default {
   'workout.discarding': 'Discarding…',
   'workout.saved': 'Workout saved',
   'workout.savedSummary': {
-    one: '{{count, number}} set · {{volume}} kg · {{time}}',
-    other: '{{count, number}} sets · {{volume}} kg · {{time}}',
+    one: '{{count, number}} set · {{volume}} {{weightUnit}} · {{time}}',
+    other: '{{count, number}} sets · {{volume}} {{weightUnit}} · {{time}}',
   },
   'workout.position': '{{muscle}} · Exercise {{index}} of {{total}}',
   'workout.allExercises': 'All exercises',
@@ -107,7 +111,7 @@ export default {
   'entry.useKeypad': 'Use keypad',
   'entry.wheel': 'Wheel',
   'entry.keypad': 'Keypad',
-  'entry.weightHeading': 'WEIGHT · KG',
+  'entry.weightHeading': 'WEIGHT · {{weightUnitUpper}}',
   'entry.leftHeading': 'LEFT REPS',
   'entry.rightHeading': 'RIGHT REPS',
   'entry.repsHeading': 'REPETITIONS',
@@ -118,7 +122,7 @@ export default {
   'entry.phReps': 'Reps',
   'entry.phLeft': 'Left',
   'entry.phRight': 'Right',
-  'entry.stepWeight': 'Step · {{step}} kg',
+  'entry.stepWeight': 'Step · {{step}} {{weightUnit}}',
   'entry.stepReps': 'Step · 1 rep',
   'entry.decreaseWeight': 'Decrease weight',
   'entry.increaseWeight': 'Increase weight',
@@ -129,14 +133,14 @@ export default {
   'entry.decreaseRight': 'Decrease right repetitions',
   'entry.increaseRight': 'Increase right repetitions',
   'entry.errorStepUp':
-    'Unloaded step-up uses 0 kg. Enter positive whole repetitions for each side.',
+    'Unloaded step-up uses 0 {{weightUnit}}. Enter positive whole repetitions for each side.',
   'entry.errorNumbers':
     'Enter a non-negative weight and positive whole repetitions.',
   'entry.saveValues': 'Save set values',
   'entry.saveSummary': 'Save · {{summary}}',
   'entry.saveSet': 'Save set',
-  'entry.singleSummary': '{{weight}} kg × {{reps}}',
-  'entry.bilateralSummary': '{{weight}} kg × {{reps}} / {{other}}',
+  'entry.singleSummary': '{{weight}} {{weightUnit}} × {{reps}}',
+  'entry.bilateralSummary': '{{weight}} {{weightUnit}} × {{reps}} / {{other}}',
   'error.invalidSet': 'Enter a valid weight and a whole number of reps.',
   'error.invalidEntry':
     'Enter a valid weight and positive whole repetitions for each side.',

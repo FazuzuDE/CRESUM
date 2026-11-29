@@ -30,7 +30,7 @@ export default {
   'home.local': ' · آلے پر محفوظ',
   'home.totalVolume': 'مجموعی وزن',
   'home.tonnes': '{{value}} ٹن',
-  'home.kilograms': '{{value}} کلوگرام',
+  'home.kilograms': '{{value}} {{weightUnit}}',
   'home.week': 'آپ کا ہفتہ',
   'home.workouts': {
     one: '{{count, number}} سیشن',
@@ -41,7 +41,7 @@ export default {
   'home.day': '{{date}}: {{completed}}',
   'home.dayToday': '{{date}}: {{completed}}، آج',
   'home.last': 'آخری سیشن',
-  'home.volume': 'مجموعی وزن {{value}} کلوگرام',
+  'home.volume': 'مجموعی وزن {{value}} {{weightUnit}}',
   'home.empty':
     'ابھی کوئی سیشن مکمل نہیں ہوا۔ حالیہ ورزش دیکھنے کے لیے ایک سیشن مکمل کریں۔',
   'home.templates': 'ورزش کے ٹیمپلیٹس',

@@ -1,4 +1,8 @@
 export default {
+  'entry.copyPrevious': 'Kopiér forrige sæt',
+  'entry.applyIncomplete': 'Anvend på ufuldførte sæt',
+  'entry.apply': 'Anvend',
+  'entry.repeat': 'Gentag {{summary}}',
   'workout.exerciseRestDefault': 'Standardpause for øvelsen (sekunder)',
   'workout.restSecondsHint':
     'Angiv 0 til 3600 sekunder. Lad feltet stå tomt for at bruge standardværdien. Angiv 0 for at springe pausen over.',
@@ -29,8 +33,8 @@ export default {
   'workout.keepSet': 'Behold sæt',
   'workout.elapsed': 'Træningstid: {{time}}',
   'workout.summary': {
-    one: '{{completed}}/{{count}} sæt · {{volume}} kg',
-    other: '{{completed}}/{{count}} sæt · {{volume}} kg',
+    one: '{{completed}}/{{count}} sæt · {{volume}} {{weightUnit}}',
+    other: '{{completed}}/{{count}} sæt · {{volume}} {{weightUnit}}',
   },
   'workout.last': 'Sidst: {{summary}}',
   'workout.first': 'Første registrerede træning',
@@ -41,9 +45,10 @@ export default {
   'workout.warmup':
     'Varm op inden arbejdssættene. Vælg en belastning, du kan styre, og hold 2–3 gentagelser i reserve.',
   'workout.changeRest': 'Pause: {{seconds}} sek. · Skift',
-  'workout.stepUp': 'Step-up med egen kropsvægt · Angiv 0 kg ekstra vægt.',
+  'workout.stepUp':
+    'Step-up med egen kropsvægt · Angiv 0 {{weightUnit}} ekstra vægt.',
   'workout.tableSet': 'SÆT',
-  'workout.tableKg': 'KG',
+  'workout.tableKg': '{{weightUnitUpper}}',
   'workout.tableReps': 'GENT.',
   'workout.tableDone': 'FÆRDIG',
   'workout.removeNamed': 'Fjern sæt {{index}}',
@@ -85,8 +90,8 @@ export default {
   'workout.discarding': 'Kasserer…',
   'workout.saved': 'Træningen er gemt',
   'workout.savedSummary': {
-    one: '{{count, number}} sæt · {{volume}} kg · {{time}}',
-    other: '{{count, number}} sæt · {{volume}} kg · {{time}}',
+    one: '{{count, number}} sæt · {{volume}} {{weightUnit}} · {{time}}',
+    other: '{{count, number}} sæt · {{volume}} {{weightUnit}} · {{time}}',
   },
   'workout.position': '{{muscle}} · Øvelse {{index}} af {{total}}',
   'workout.allExercises': 'Alle øvelser',
@@ -109,7 +114,7 @@ export default {
   'entry.useKeypad': 'Brug tastatur',
   'entry.wheel': 'Hjul',
   'entry.keypad': 'Tastatur',
-  'entry.weightHeading': 'VÆGT · KG',
+  'entry.weightHeading': 'VÆGT · {{weightUnitUpper}}',
   'entry.leftHeading': 'GENT. VENSTRE',
   'entry.rightHeading': 'GENT. HØJRE',
   'entry.repsHeading': 'GENTAGELSER',
@@ -120,7 +125,7 @@ export default {
   'entry.phReps': 'Gentagelser',
   'entry.phLeft': 'Venstre',
   'entry.phRight': 'Højre',
-  'entry.stepWeight': 'Trin · {{step}} kg',
+  'entry.stepWeight': 'Trin · {{step}} {{weightUnit}}',
   'entry.stepReps': 'Trin · 1 gentagelse',
   'entry.decreaseWeight': 'Sænk vægten',
   'entry.increaseWeight': 'Øg vægten',
@@ -131,14 +136,14 @@ export default {
   'entry.decreaseRight': 'Sænk antal gentagelser på højre side',
   'entry.increaseRight': 'Øg antal gentagelser på højre side',
   'entry.errorStepUp':
-    'Step-up med egen kropsvægt bruger 0 kg. Angiv et positivt helt antal gentagelser for hver side.',
+    'Step-up med egen kropsvægt bruger 0 {{weightUnit}}. Angiv et positivt helt antal gentagelser for hver side.',
   'entry.errorNumbers':
     'Angiv en vægt på mindst 0 kg og et positivt helt antal gentagelser.',
   'entry.saveValues': 'Gem sættets værdier',
   'entry.saveSummary': 'Gem · {{summary}}',
   'entry.saveSet': 'Gem sæt',
-  'entry.singleSummary': '{{weight}} kg × {{reps}}',
-  'entry.bilateralSummary': '{{weight}} kg × {{reps}} / {{other}}',
+  'entry.singleSummary': '{{weight}} {{weightUnit}} × {{reps}}',
+  'entry.bilateralSummary': '{{weight}} {{weightUnit}} × {{reps}} / {{other}}',
   'error.invalidSet': 'Angiv en gyldig vægt og et helt antal gentagelser.',
   'error.invalidEntry':
     'Indtast en gyldig vægt og positive hele gentagelser for hver side.',

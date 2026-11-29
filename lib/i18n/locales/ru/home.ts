@@ -36,7 +36,7 @@ export default {
   'home.local': ' · сохранено на устройстве',
   'home.totalVolume': 'Общий объём',
   'home.tonnes': '{{value}} т',
-  'home.kilograms': '{{value}} кг',
+  'home.kilograms': '{{value}} {{weightUnit}}',
   'home.week': 'Ваша неделя',
   'home.workouts': {
     one: '{{count, number}} тренировка',
@@ -49,7 +49,7 @@ export default {
   'home.day': '{{date}}: {{completed}}',
   'home.dayToday': '{{date}}: {{completed}}, сегодня',
   'home.last': 'ПОСЛЕДНЯЯ ТРЕНИРОВКА',
-  'home.volume': 'Объём: {{value}} кг',
+  'home.volume': 'Объём: {{value}} {{weightUnit}}',
   'home.empty':
     'Завершённых тренировок пока нет. Завершите тренировку, чтобы увидеть её здесь.',
   'home.templates': 'Шаблоны тренировок',

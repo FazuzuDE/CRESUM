@@ -1,3 +1,5 @@
+import { useWeightUnits } from './WeightUnitsProvider';
+import { displayWeightNumber } from '@/lib/weight-units';
 import {
   createThemedStyles,
   useAppColors,
@@ -241,11 +243,16 @@ function TrainingSummaryWidget({
   const [measuredWidth, setMeasuredWidth] = useState<number>();
   const available = measuredWidth ?? width - spacing.md * 2;
   const workouts = formatNumber(locale, completedCount);
-  const inTonnes = totalVolume >= 1000;
+  const { unit } = useWeightUnits();
+  const inTonnes = unit === 'kg' && totalVolume >= 1000;
   const volumeParams = {
-    value: formatNumber(locale, inTonnes ? totalVolume / 1000 : totalVolume, {
-      maximumFractionDigits: 6,
-    }),
+    value: formatNumber(
+      locale,
+      inTonnes ? totalVolume / 1000 : displayWeightNumber(totalVolume, unit),
+      {
+        maximumFractionDigits: 6,
+      },
+    ),
   };
   const volumeLabel = inTonnes
     ? t('home.tonnes', volumeParams)
@@ -413,6 +420,7 @@ function LatestWorkoutWidget({
 }) {
   const s = useStyles();
   const { t, locale } = useLocalization();
+  const { number: weightNumber } = useWeightUnits();
   return latest ? (
     <GlassCard style={s.recent}>
       <Text style={s.cardLabel}>{t('home.last')}</Text>
@@ -423,7 +431,7 @@ function LatestWorkoutWidget({
         })}
       </Text>
       <Text style={s.sub}>
-        {t('home.volume', { value: formatNumber(locale, latest.volume) })}
+        {t('home.volume', { value: weightNumber(latest.volume) })}
       </Text>
       <AppButton
         title={t('history.details')}
@@ -530,6 +538,7 @@ export function HomeDashboard({
   const colors = useAppColors();
   const s = useStyles();
   const { t, locale } = useLocalization();
+  const { number: weightNumber } = useWeightUnits();
   const homeLayout = useHomeLayout();
   const isRoute = design === 'bca';
   const { scheme } = useAppTheme();
@@ -668,7 +677,7 @@ export function HomeDashboard({
     : t('home.workouts', { count: data.week.completedCount });
   const loggedSet = (weight: number, reps: number) =>
     t('progress.loggedSet', {
-      weight: formatNumber(locale, weight),
+      weight: weightNumber(weight),
       reps: formatNumber(locale, reps),
     });
 
@@ -748,7 +757,7 @@ export function HomeDashboard({
           count: completedSetCount(showResult.session),
         }),
         t('home.volume', {
-          value: formatNumber(locale, volume(showResult.session)),
+          value: weightNumber(volume(showResult.session)),
         }),
       ].join(' · '),
       action: t('history.details'),

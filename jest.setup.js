@@ -123,3 +123,9 @@ jest.mock('@react-native-community/slider', () => ({
 jest.mock('./components/ScreenModal', () => ({
   ScreenModal: jest.requireActual('react-native').Modal,
 }));
+
+// Most renderer fixtures represent a device with no reported region.
+jest.mock('expo-localization', () => ({
+  ...jest.requireActual('expo-localization'),
+  useLocales: jest.fn(() => [{ regionCode: null }]),
+}));

@@ -71,7 +71,7 @@ export default {
   'onboarding.birth': 'Doğum tarihi',
   'onboarding.chooseDate': 'Tarih seçin',
   'onboarding.height': 'Yükseklik (cm)',
-  'onboarding.weight': 'Vücut ağırlığı (kg)',
+  'onboarding.weight': 'Vücut ağırlığı ({{weightUnit}})',
   'onboarding.notProvided': 'Sağlanmadı',
   'onboarding.skipBody': 'Vücut detayları olmadan devam edin',
   'onboarding.ready': 'Başlamaya hazırsın',

@@ -2,16 +2,17 @@ export default {
   'history.title': 'Historie',
   'history.details': 'Podrobnosti tréninku',
   'history.back': 'Zpět do historie',
-  'history.metadata': 'Doba {{time}} · {{sets}} · {{volume}} kg',
+  'history.metadata': 'Doba {{time}} · {{sets}} · {{volume}} {{weightUnit}}',
   'history.completedSets': {
     one: '{{count, number}} dokončená série',
     few: '{{count, number}} dokončené série',
     other: '{{count, number}} dokončených sérií',
     many: '{{count, number}} dokončené série',
   },
-  'history.set': 'Série {{index, number}} · {{weight}} kg × {{reps}}',
+  'history.set':
+    'Série {{index, number}} · {{weight}} {{weightUnit}} × {{reps}}',
   'history.bilateralSet':
-    'Série {{index, number}} · {{weight}} kg × {{reps}} L / {{other}} P',
+    'Série {{index, number}} · {{weight}} {{weightUnit}} × {{reps}} L / {{other}} P',
   'history.noSets': 'Žádné dokončené série',
   'history.filterButton': 'Filtr · {{filter}}',
   'history.filter': 'Filtrovat historii',

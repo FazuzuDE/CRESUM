@@ -308,3 +308,37 @@ it('keeps the exact weight and every row index when rolling away and back', () =
     act(() => v.unmount());
   }
 });
+
+it('copies the previous bilateral set and requires confirmation before applying it', () => {
+  const onApply = jest.fn();
+  const view = render({
+    set: { id: 's', weight: '', reps: '', otherSideReps: '' },
+    previous: { id: 'prior', weight: '20', reps: '10', otherSideReps: '8' },
+    incomplete: [
+      { id: 's', index: 3 },
+      { id: 'next', index: 4 },
+    ],
+    onApply,
+  });
+  const action = (title: string) =>
+    view.root
+      .findAllByType(AppButton)
+      .find((node: any) => node.props.title === title);
+  try {
+    act(() => action('Copy previous set')!.props.onPress());
+    act(() => action('Apply to incomplete sets')!.props.onPress());
+    expect(JSON.stringify(view.toJSON())).toContain('20 kg × 10 / 8');
+    expect(onApply).not.toHaveBeenCalled();
+    act(() => action('Cancel')!.props.onPress());
+    expect(onApply).not.toHaveBeenCalled();
+    act(() => action('Apply to incomplete sets')!.props.onPress());
+    act(() => action('Apply')!.props.onPress());
+    expect(onApply).toHaveBeenCalledWith(['s', 'next'], {
+      weight: '20',
+      reps: '10',
+      otherSideReps: '8',
+    });
+  } finally {
+    act(() => view.unmount());
+  }
+});

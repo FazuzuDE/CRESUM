@@ -1,3 +1,5 @@
+import { displayWeightNumber } from '@/lib/weight-units';
+import { useWeightUnits } from './WeightUnitsProvider';
 import { createThemedStyles } from '@/components/AppThemeProvider';
 import { LocalizedText as Text } from '@/components/LayoutDirection';
 import { useMemo, useState } from 'react';
@@ -8,7 +10,7 @@ import { volumeChartScale, volumeChartTick } from '@/lib/training-volume-chart';
 import { progressTypography, spacing, typography } from '@/lib/theme';
 import { useLocalization } from './LocalizationProvider';
 import { formatDate } from '@/lib/i18n/format';
-import { progressDate, volumeNumber } from '@/lib/i18n/progress';
+import { progressDate } from '@/lib/i18n/progress';
 
 export function VolumeTrendChart({
   workouts,
@@ -33,6 +35,7 @@ export function VolumeTrendChart({
 }) {
   const s = useStyles();
   const { t, locale } = useLocalization();
+  const { unit, number: weightNumber } = useWeightUnits();
   const measureLabel = customMeasureLabel ?? t('chart.workoutVolume');
   const singlePointMessage = customSinglePointMessage ?? t('chart.oneWorkout');
   const itemLabel = customItemLabel ?? t('chart.workout');
@@ -51,7 +54,7 @@ export function VolumeTrendChart({
       : volumeChartScale(workouts.map((p) => p.volume)).ticks
     ).map(
       (tick) =>
-        volumeChartTick(tick, locale).length *
+        volumeChartTick(displayWeightNumber(tick, unit), locale).length *
         progressTypography.chart.fontSize *
         0.5 *
         Math.max(1, fontScale),
@@ -88,7 +91,7 @@ export function VolumeTrendChart({
       : t('progress.point', {
           name: p.workoutName,
           date: progressDate(locale, p.finishedAt),
-          value: volumeNumber(locale, p.volume),
+          value: weightNumber(p.volume),
         });
   return (
     <View
@@ -115,7 +118,7 @@ export function VolumeTrendChart({
                 },
               ]}
             >
-              {volumeChartTick(tick, locale)}
+              {volumeChartTick(displayWeightNumber(tick, unit), locale)}
             </Text>
           ))}
         </View>

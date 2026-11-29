@@ -1,5 +1,11 @@
 import {
+  displayWeight,
+  resolveWeightUnit,
+  storedWeight,
+} from '../weight-units';
+import {
   entryStep,
+  applySetEntry,
   weightOptions,
   adjustEntry,
   saveSetEntry,
@@ -102,4 +108,47 @@ it('finds the same completed set ordinal in the newest finished matching session
   expect(
     previousEntry([old, recent], 'barbell-bench-press', 2),
   ).toBeUndefined();
+});
+
+it('applies both repetition counts only to confirmed incomplete sets', () => {
+  const session = startWorkout(defaultTemplates[0], exerciseLibrary, 1000);
+  session.restEndsAt = 8000;
+  const exercise = session.exercises[0];
+  const [first, second, third] = exercise.sets;
+  first.completedAt = 2000;
+  exercise.sets.forEach((set) => {
+    set.otherSideReps = '5';
+  });
+  const next = applySetEntry(
+    session,
+    session.id,
+    exercise.id,
+    [first.id, second.id],
+    {
+      weight: '20',
+      reps: '8',
+      otherSideReps: '7',
+    },
+  );
+  expect(next.exercises[0].sets[0]).toEqual(first);
+  expect(next.exercises[0].sets[1]).toEqual({
+    ...second,
+    weight: '20',
+    reps: '8',
+    otherSideReps: '7',
+    entered: true,
+  });
+  expect(next.exercises[0].sets[2]).toEqual(third);
+  expect(next.restEndsAt).toBe(8000);
+});
+
+it('resolves region independently of language and converts pounds to exact kilograms', () => {
+  expect(resolveWeightUnit('region', 'US')).toBe('lb');
+  expect(resolveWeightUnit('region', 'GB')).toBe('kg');
+  expect(resolveWeightUnit('region')).toBe('kg');
+  expect(resolveWeightUnit('kg', 'US')).toBe('kg');
+  expect(resolveWeightUnit('lb', 'DE')).toBe('lb');
+  expect(displayWeight('78.5', 'lb')).toBe('173.06');
+  expect(storedWeight('100,25', 'lb')).toBe('45.4726350925');
+  expect(entryStep('barbell-bench-press', 'lb')).toBe(5);
 });

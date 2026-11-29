@@ -172,7 +172,7 @@ it('keeps the dock pill under the visually selected tab in RTL without relying o
     const style = StyleSheet.flatten(n.props.style as never);
     return (
       style?.position === 'absolute' &&
-      style?.start === 0 &&
+      style?.left === 0 &&
       style?.width === 100
     );
   })!;

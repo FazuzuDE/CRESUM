@@ -27,7 +27,7 @@ export default {
   'home.local': ' · 기기에 저장됨',
   'home.totalVolume': '총 볼륨',
   'home.tonnes': '{{value}} t',
-  'home.kilograms': '{{value}} kg',
+  'home.kilograms': '{{value}} {{weightUnit}}',
   'home.week': '이번 주',
   'home.workouts': {
     other: '운동 {{count, number}}회',
@@ -37,7 +37,7 @@ export default {
   'home.day': '{{date}}: {{completed}}',
   'home.dayToday': '{{date}}: {{completed}}, 오늘',
   'home.last': '최근 운동',
-  'home.volume': '볼륨 {{value}} kg',
+  'home.volume': '볼륨 {{value}} {{weightUnit}}',
   'home.empty':
     '아직 완료한 운동이 없습니다. 운동을 완료하면 최근 기록을 볼 수 있습니다.',
   'home.templates': '운동 템플릿',

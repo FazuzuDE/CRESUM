@@ -1,4 +1,10 @@
 export default {
+  'profile.personalDetails': 'Kişisel bilgiler',
+  'profile.trainingGoal': 'Antrenman hedefi',
+  'profile.weightUnits': 'Ağırlık birimleri',
+  'profile.byRegion': 'Bölgeye göre',
+  'profile.pounds': 'Libre',
+  'profile.savePersonalization': 'Değişiklikleri kaydet',
   'profile.homeDesign': 'Ana ekran tasarımı',
   'profile.homeDesignOriginal': 'Orijinal',
   'profile.notificationTransparency': 'Bildirim saydamlığı',

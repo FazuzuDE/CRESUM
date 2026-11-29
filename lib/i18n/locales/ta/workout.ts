@@ -1,4 +1,8 @@
 export default {
+  'entry.copyPrevious': 'முந்தைய செட்டை நகலெடு',
+  'entry.applyIncomplete': 'முடிக்காத செட்களுக்குப் பயன்படுத்து',
+  'entry.apply': 'பயன்படுத்து',
+  'entry.repeat': '{{summary}} மீண்டும் செய்',
   'workout.exerciseRestDefault': 'பயிற்சியின் இயல்புநிலை ஓய்வு நேரம் (விநாடிகள்)',
   'workout.restSecondsHint':
     '0 முதல் 3600 விநாடிகள் வரை உள்ளிடவும். இயல்புநிலை நேரத்தைப் பயன்படுத்த காலியாக விடவும். ஓய்வைத் தவிர்க்க 0 என உள்ளிடவும்.',
@@ -29,8 +33,8 @@ export default {
   'workout.keepSet': 'செட்டை வைத்திரு',
   'workout.elapsed': 'கடந்த நேரம் {{time}}',
   'workout.summary': {
-    one: '{{completed}}/{{count}} செட் · {{volume}} கிலோ',
-    other: '{{completed}}/{{count}} செட்கள் · {{volume}} கிலோ',
+    one: '{{completed}}/{{count}} செட் · {{volume}} {{weightUnit}}',
+    other: '{{completed}}/{{count}} செட்கள் · {{volume}} {{weightUnit}}',
   },
   'workout.last': 'கடைசி: {{summary}}',
   'workout.first': 'முதல் பதிவு செய்யப்பட்ட அமர்வு',
@@ -41,9 +45,10 @@ export default {
   'workout.warmup':
     'தனியாக உடலைத் தயார்படுத்துங்கள். கட்டுப்படுத்தக்கூடிய எடையுடன் இன்னும் 2–3 முறை செய்ய முடியும் நிலையில் நிறுத்துங்கள்.',
   'workout.changeRest': 'ஓய்வு: {{seconds}} வினாடி · மாற்று',
-  'workout.stepUp': 'கூடுதல் எடையில்லாமல் படியேறுதல் · எடையை 0 கிலோ என உள்ளிடுங்கள்.',
+  'workout.stepUp':
+    'கூடுதல் எடையில்லாமல் படியேறுதல் · எடையை 0 {{weightUnit}} என உள்ளிடுங்கள்.',
   'workout.tableSet': 'செட்',
-  'workout.tableKg': 'கிலோ',
+  'workout.tableKg': '{{weightUnitUpper}}',
   'workout.tableReps': 'முறை',
   'workout.tableDone': 'முடிந்தது',
   'workout.removeNamed': 'செட் {{index}} ஐ நீக்கு',
@@ -84,8 +89,8 @@ export default {
   'workout.discarding': 'கைவிடப்படுகிறது…',
   'workout.saved': 'பயிற்சி சேமிக்கப்பட்டது',
   'workout.savedSummary': {
-    one: '{{count, number}} செட் · {{volume}} கிலோ · {{time}}',
-    other: '{{count, number}} செட்கள் · {{volume}} கிலோ · {{time}}',
+    one: '{{count, number}} செட் · {{volume}} {{weightUnit}} · {{time}}',
+    other: '{{count, number}} செட்கள் · {{volume}} {{weightUnit}} · {{time}}',
   },
   'workout.position': '{{muscle}} · {{total}} இல் பயிற்சி {{index}}',
   'workout.allExercises': 'அனைத்து பயிற்சிகளும்',
@@ -108,7 +113,7 @@ export default {
   'entry.useKeypad': 'எண் விசைப்பலகையைப் பயன்படுத்து',
   'entry.wheel': 'சுழல் தேர்வி',
   'entry.keypad': 'விசைப்பலகை',
-  'entry.weightHeading': 'எடை · கிலோ',
+  'entry.weightHeading': 'எடை · {{weightUnitUpper}}',
   'entry.leftHeading': 'இடது பக்க முறை',
   'entry.rightHeading': 'வலது பக்க முறை',
   'entry.repsHeading': 'முறை எண்ணிக்கை',
@@ -119,7 +124,7 @@ export default {
   'entry.phReps': 'முறை',
   'entry.phLeft': 'இடது',
   'entry.phRight': 'வலது',
-  'entry.stepWeight': 'மாற்ற அளவு · {{step}} கிலோ',
+  'entry.stepWeight': 'மாற்ற அளவு · {{step}} {{weightUnit}}',
   'entry.stepReps': 'மாற்ற அளவு · 1 முறை',
   'entry.decreaseWeight': 'எடை குறை',
   'entry.increaseWeight': 'எடையை அதிகரி',
@@ -130,14 +135,14 @@ export default {
   'entry.decreaseRight': 'வலது பக்க முறை எண்ணிக்கையைக் குறை',
   'entry.increaseRight': 'வலது பக்க முறை எண்ணிக்கையை அதிகரி',
   'entry.errorStepUp':
-    'கூடுதல் எடையில்லாப் படியேற்றத்துக்கு 0 கிலோவைப் பயன்படுத்துங்கள். ஒவ்வொரு பக்கத்துக்கும் பூச்சியத்தைவிட அதிகமான முழு முறை எண்ணிக்கையை உள்ளிடுங்கள்.',
+    'கூடுதல் எடையில்லாப் படியேற்றத்துக்கு 0 {{weightUnit}}வைப் பயன்படுத்துங்கள். ஒவ்வொரு பக்கத்துக்கும் பூச்சியத்தைவிட அதிகமான முழு முறை எண்ணிக்கையை உள்ளிடுங்கள்.',
   'entry.errorNumbers':
     'பூச்சியம் அல்லது அதற்கு மேற்பட்ட எடையையும், பூச்சியத்தைவிட அதிகமான முழு முறை எண்ணிக்கையையும் உள்ளிடுங்கள்.',
   'entry.saveValues': 'செட் மதிப்புகளைச் சேமி',
   'entry.saveSummary': 'சேமி · {{summary}}',
   'entry.saveSet': 'செட்டைச் சேமி',
-  'entry.singleSummary': '{{weight}} கிலோ × {{reps}}',
-  'entry.bilateralSummary': '{{weight}} கிலோ × {{reps}} / {{other}}',
+  'entry.singleSummary': '{{weight}} {{weightUnit}} × {{reps}}',
+  'entry.bilateralSummary': '{{weight}} {{weightUnit}} × {{reps}} / {{other}}',
   'error.invalidSet': 'சரியான எடையையும் முழு முறை எண்ணிக்கையையும் உள்ளிடுங்கள்.',
   'error.invalidEntry':
     'சரியான எடையையும் ஒவ்வொரு பக்கத்துக்கும் பூச்சியத்தைவிட அதிகமான முழு முறை எண்ணிக்கையையும் உள்ளிடுங்கள்.',

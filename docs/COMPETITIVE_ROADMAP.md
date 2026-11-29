@@ -38,16 +38,17 @@ acceptance.
 
 ### P0.3 Fast set entry
 
-The [entry sheet](../components/SetEntrySheet.tsx) already shows the previous
-completed set at the same position and separates Save from completion.
-[Set-entry logic](../lib/set-entry.ts) supports exact decimals, localized
-digits, bilateral values and predefined increments by equipment type.
-Add explicit Copy previous and Apply to incomplete sets. Protect completed
-sets and keep completion explicit. Validate kg/lb behavior and configurable
-increments without reinterpreting stored loads.
-Proposed usability target: repeat prior values and complete a set in at most
-two taps from focused exercise where valid values already exist. Test invalid
-values, cancellation, navigation, locale switching and keyboard accessibility.
+The [entry sheet](../components/SetEntrySheet.tsx) supports wheel and exact
+keypad input, copying the previous set, and reviewing a batch before applying
+values to incomplete sets. [Set-entry logic](../lib/set-entry.ts) preserves
+completed sets, exact decimals and both sides, with equipment-aware kg/lb
+increments. The focused set supports Repeat followed by explicit completion
+through the ordinary rest flow. Profile sets the weight unit with a manual
+override and a device-region default (US lb, otherwise kg).
+
+Verify the two-tap repeat path, invalid values, cancellation, navigation,
+locale switching, storage compatibility and keyboard/accessibility behavior.
+Physical iOS and Android interaction acceptance is pending.
 
 ### P0.4 Locked-phone timers
 

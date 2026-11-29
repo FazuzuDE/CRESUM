@@ -70,7 +70,7 @@ export default {
   'onboarding.birth': 'Geboortedatum',
   'onboarding.chooseDate': 'Kies datum',
   'onboarding.height': 'Lengte (cm)',
-  'onboarding.weight': 'Lichaamsgewicht (kg)',
+  'onboarding.weight': 'Lichaamsgewicht ({{weightUnit}})',
   'onboarding.notProvided': 'Niet opgegeven',
   'onboarding.skipBody': 'Doorgaan zonder lichaamsdetails',
   'onboarding.ready': 'Je bent klaar om te beginnen.',

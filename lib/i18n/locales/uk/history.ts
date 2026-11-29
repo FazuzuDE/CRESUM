@@ -2,16 +2,17 @@ export default {
   'history.title': 'Історія',
   'history.details': 'Деталі тренування',
   'history.back': 'Назад до історії',
-  'history.metadata': '{{time}} · {{sets}} · {{volume}} кг',
+  'history.metadata': '{{time}} · {{sets}} · {{volume}} {{weightUnit}}',
   'history.completedSets': {
     one: '{{count, number}} виконаний підхід',
     few: '{{count, number}} виконані підходи',
     many: '{{count, number}} виконаних підходів',
     other: '{{count, number}} виконаного підходу',
   },
-  'history.set': 'Підхід {{index, number}} · {{weight}} кг × {{reps}}',
+  'history.set':
+    'Підхід {{index, number}} · {{weight}} {{weightUnit}} × {{reps}}',
   'history.bilateralSet':
-    'Підхід {{index, number}} · {{weight}} кг × {{reps}} лів. / {{other}} прав.',
+    'Підхід {{index, number}} · {{weight}} {{weightUnit}} × {{reps}} лів. / {{other}} прав.',
   'history.noSets': 'Немає виконаних підходів',
   'history.filterButton': 'Фільтр · {{filter}}',
   'history.filter': 'Фільтрувати історію',

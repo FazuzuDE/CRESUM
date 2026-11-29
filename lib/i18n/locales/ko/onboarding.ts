@@ -71,7 +71,7 @@ export default {
   'onboarding.birth': '생년월일',
   'onboarding.chooseDate': '날짜 선택',
   'onboarding.height': '키(cm)',
-  'onboarding.weight': '체중(kg)',
+  'onboarding.weight': '체중({{weightUnit}})',
   'onboarding.notProvided': '입력하지 않음',
   'onboarding.skipBody': '신체 정보 없이 계속',
   'onboarding.ready': '시작할 준비가 되었습니다',

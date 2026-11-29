@@ -30,7 +30,7 @@ export default {
   'home.local': ' · lagret lokalt',
   'home.totalVolume': 'Totalt treningsvolum',
   'home.tonnes': '{{value}} t',
-  'home.kilograms': '{{value}} kg',
+  'home.kilograms': '{{value}} {{weightUnit}}',
   'home.week': 'Uka di',
   'home.workouts': {
     one: '{{count, number}} økt',
@@ -41,7 +41,7 @@ export default {
   'home.day': '{{date}}: {{completed}}',
   'home.dayToday': '{{date}}: {{completed}}, i dag',
   'home.last': 'SISTE ØKT',
-  'home.volume': '{{value}} kg treningsvolum',
+  'home.volume': '{{value}} {{weightUnit}} treningsvolum',
   'home.empty':
     'Ingen fullførte økter ennå. Fullfør en økt for å se den siste treningen din.',
   'home.templates': 'Øktmaler',

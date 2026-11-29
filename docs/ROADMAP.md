@@ -1,5 +1,13 @@
 # CRESUM — Development Roadmap
 
+## P0.3 fast set entry — approved 2026-11-29
+
+Repeat and complete the focused set in two taps. The editor copies the previous
+set and previews changes to incomplete sets. Profile Personalization includes
+device-region and manual weight units. See
+[competitive development](COMPETITIVE_ROADMAP.md#p03-fast-set-entry) for
+verification and device acceptance.
+
 ## bca Home design — approved 2026-11-28
 
 Ship as an optional, reversible Home design while Original remains the default. Physical acceptance covers cold reopen, preserved Original widget order, and available actions at 320–390 px, in RTL, and with larger text. No other tab redesign is included in this step.

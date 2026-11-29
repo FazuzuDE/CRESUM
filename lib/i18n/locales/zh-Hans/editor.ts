@@ -14,7 +14,7 @@ export default {
   'editor.unavailable': '动作不可用',
   'editor.unavailableNamed': '动作 {{id}} 不可用',
   'editor.sets': '计划组数',
-  'editor.weight': '起始重量（千克）· 可选',
+  'editor.weight': '起始重量（{{weightUnit}}）· 可选',
   'editor.weightLabel': '起始重量（千克）',
   'editor.unset': '未设置',
   'editor.help': '计划数值可在训练过程中修改。',
@@ -27,7 +27,7 @@ export default {
   'editor.setCount': {
     other: '{{count, number}} 组',
   },
-  'editor.weightValue': '{{weight}} 千克',
+  'editor.weightValue': '{{weight}} {{weightUnit}}',
   'editor.weightUnset': '未设置重量',
   'editor.editNamed': '编辑 {{name}}',
   'editor.up': '上移 {{name}}',

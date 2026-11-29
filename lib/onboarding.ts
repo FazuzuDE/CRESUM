@@ -1,3 +1,4 @@
+import type { WeightPreference } from './weight-units';
 import type { WorkoutState } from './workout-model';
 import type { AssetModel } from './exercise-variant-model';
 import { isBuiltInTemplate } from './workout-templates';
@@ -32,6 +33,7 @@ export type OnboardingAnswers = {
   age?: string;
   heightCm?: string;
   bodyWeightKg?: string;
+  weightPreference?: WeightPreference;
 };
 export type OnboardingState = {
   version: 1;
@@ -83,6 +85,8 @@ export function parseOnboardingState(value: unknown): OnboardingState {
     throw invalid();
   const answers = value.answers;
   if (
+    (answers.weightPreference !== undefined &&
+      !oneOf(answers.weightPreference, ['region', 'kg', 'lb'])) ||
     (answers.artworkModel !== undefined &&
       !oneOf(answers.artworkModel, ['male', 'female'])) ||
     (answers.goal !== undefined &&
@@ -121,6 +125,9 @@ export function parseOnboardingState(value: unknown): OnboardingState {
     status: value.status,
     step: value.step,
     answers: {
+      ...(answers.weightPreference === undefined
+        ? {}
+        : { weightPreference: answers.weightPreference }),
       ...(answers.artworkModel === undefined
         ? {}
         : { artworkModel: answers.artworkModel }),

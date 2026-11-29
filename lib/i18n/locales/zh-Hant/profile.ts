@@ -1,4 +1,10 @@
 export default {
+  'profile.personalDetails': '個人資料',
+  'profile.trainingGoal': '訓練目標',
+  'profile.weightUnits': '重量單位',
+  'profile.byRegion': '依地區',
+  'profile.pounds': '磅',
+  'profile.savePersonalization': '儲存變更',
   'profile.homeDesign': '首頁設計',
   'profile.homeDesignOriginal': '原版',
   'profile.notificationTransparency': '通知透明度',

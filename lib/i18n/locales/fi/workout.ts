@@ -1,4 +1,8 @@
 export default {
+  'entry.copyPrevious': 'Kopioi edellinen sarja',
+  'entry.applyIncomplete': 'Käytä keskeneräisiin sarjoihin',
+  'entry.apply': 'Käytä',
+  'entry.repeat': 'Toista {{summary}}',
   'workout.exerciseRestDefault': 'Liikkeen oletustauko (sekuntia)',
   'workout.restSecondsHint':
     'Syötä 0–3600 sekuntia. Jätä kenttä tyhjäksi, jos haluat käyttää oletusarvoa. Ohita tauko syöttämällä 0.',
@@ -30,8 +34,8 @@ export default {
   'workout.keepSet': 'Säilytä sarja',
   'workout.elapsed': 'Kulunut aika {{time}}',
   'workout.summary': {
-    one: '{{completed}}/{{count}} sarja · {{volume}} kg',
-    other: '{{completed}}/{{count}} sarjaa · {{volume}} kg',
+    one: '{{completed}}/{{count}} sarja · {{volume}} {{weightUnit}}',
+    other: '{{completed}}/{{count}} sarjaa · {{volume}} {{weightUnit}}',
   },
   'workout.last': 'Edellinen: {{summary}}',
   'workout.first': 'Ensimmäinen kirjattu treeni',
@@ -43,9 +47,9 @@ export default {
     'Lämmittele erikseen. Valitse hallittava paino ja jätä 2–3 toistoa varastoon.',
   'workout.changeRest': 'Lepo: {{seconds}} s · muuta',
   'workout.stepUp':
-    'Nousu korokkeelle ilman lisäpainoa · syötä lisäpainoksi 0 kg.',
+    'Nousu korokkeelle ilman lisäpainoa · syötä lisäpainoksi 0 {{weightUnit}}.',
   'workout.tableSet': 'SARJA',
-  'workout.tableKg': 'KG',
+  'workout.tableKg': '{{weightUnitUpper}}',
   'workout.tableReps': 'TOISTOT',
   'workout.tableDone': 'VALMIS',
   'workout.removeNamed': 'Poista sarja {{index}}',
@@ -87,8 +91,8 @@ export default {
   'workout.discarding': 'Hylätään…',
   'workout.saved': 'Treeni tallennettu',
   'workout.savedSummary': {
-    one: '{{count, number}} sarja · {{volume}} kg · {{time}}',
-    other: '{{count, number}} sarjaa · {{volume}} kg · {{time}}',
+    one: '{{count, number}} sarja · {{volume}} {{weightUnit}} · {{time}}',
+    other: '{{count, number}} sarjaa · {{volume}} {{weightUnit}} · {{time}}',
   },
   'workout.position': '{{muscle}} · Liike {{index}} / {{total}}',
   'workout.allExercises': 'Kaikki liikkeet',
@@ -110,7 +114,7 @@ export default {
   'entry.useKeypad': 'Käytä numeronäppäimistöä',
   'entry.wheel': 'Rulla',
   'entry.keypad': 'Näppäimistö',
-  'entry.weightHeading': 'PAINO · KG',
+  'entry.weightHeading': 'PAINO · {{weightUnitUpper}}',
   'entry.leftHeading': 'VAS. TOISTOT',
   'entry.rightHeading': 'OIK. TOISTOT',
   'entry.repsHeading': 'TOISTOT',
@@ -121,7 +125,7 @@ export default {
   'entry.phReps': 'Toistot',
   'entry.phLeft': 'Vasen',
   'entry.phRight': 'Oikea',
-  'entry.stepWeight': 'Askel · {{step}} kg',
+  'entry.stepWeight': 'Askel · {{step}} {{weightUnit}}',
   'entry.stepReps': 'Askel · 1 toisto',
   'entry.decreaseWeight': 'Pienennä painoa',
   'entry.increaseWeight': 'Lisää painoa',
@@ -132,14 +136,14 @@ export default {
   'entry.decreaseRight': 'Vähennä oikean puolen toistoja',
   'entry.increaseRight': 'Lisää oikean puolen toistoja',
   'entry.errorStepUp':
-    'Kehonpainolla korokkeelle noustessa lisäpaino on 0 kg. Syötä kummallekin puolelle positiivinen kokonaisluku.',
+    'Kehonpainolla korokkeelle noustessa lisäpaino on 0 {{weightUnit}}. Syötä kummallekin puolelle positiivinen kokonaisluku.',
   'entry.errorNumbers':
     'Syötä painoksi vähintään nolla ja toistomääräksi positiivinen kokonaisluku.',
   'entry.saveValues': 'Tallenna sarjan arvot',
   'entry.saveSummary': 'Tallenna · {{summary}}',
   'entry.saveSet': 'Tallenna sarja',
-  'entry.singleSummary': '{{weight}} kg × {{reps}}',
-  'entry.bilateralSummary': '{{weight}} kg × {{reps}} / {{other}}',
+  'entry.singleSummary': '{{weight}} {{weightUnit}} × {{reps}}',
+  'entry.bilateralSummary': '{{weight}} {{weightUnit}} × {{reps}} / {{other}}',
   'error.invalidSet': 'Syötä kelvollinen paino ja toistomääräksi kokonaisluku.',
   'error.invalidEntry':
     'Syötä kelvollinen paino ja kummallekin puolelle positiivinen kokonaisluku.',

@@ -65,7 +65,7 @@ export default {
   'onboarding.birth': 'పుట్టిన తేదీ',
   'onboarding.chooseDate': 'తేదీ ఎంచుకోండి',
   'onboarding.height': 'ఎత్తు (సెం.మీ.)',
-  'onboarding.weight': 'శరీర బరువు (కిలోలు)',
+  'onboarding.weight': 'శరీర బరువు ({{weightUnit}})',
   'onboarding.notProvided': 'ఇవ్వలేదు',
   'onboarding.skipBody': 'శరీర వివరాలు లేకుండా కొనసాగించండి',
   'onboarding.ready': 'ప్రారంభించడానికి మీరు సిద్ధంగా ఉన్నారు',

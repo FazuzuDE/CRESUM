@@ -1,3 +1,4 @@
+import { useWeightUnits } from './WeightUnitsProvider';
 import { previousExercise } from '@/lib/set-entry';
 import { LocalizedText as Text } from '@/components/LayoutDirection';
 import { Pressable, View } from 'react-native';
@@ -53,6 +54,7 @@ export function ExerciseAttachmentBlock({
 }) {
   const s = useWorkoutStyles();
   const { t, locale } = useLocalization();
+  const { entry: weightText } = useWeightUnits();
   const exercise = session.exercises[index];
   const previous = previousExercise(
     history,
@@ -94,11 +96,11 @@ export function ExerciseAttachmentBlock({
                 .map((set) =>
                   set.otherSideReps === undefined
                     ? t('entry.singleSummary', {
-                        weight: formatEntryNumber(locale, set.weight),
+                        weight: weightText(set.weight),
                         reps: formatEntryNumber(locale, set.reps),
                       })
                     : t('entry.bilateralSummary', {
-                        weight: formatEntryNumber(locale, set.weight),
+                        weight: weightText(set.weight),
                         reps: formatEntryNumber(locale, set.reps),
                         other: formatEntryNumber(locale, set.otherSideReps),
                       }),
@@ -164,7 +166,11 @@ export function ExerciseAttachmentBlock({
               </Text>
             </Pressable>
             {[
-              { field: 'weight', value: set.weight, placeholder: '0' },
+              {
+                field: 'weight',
+                value: weightText(set.weight),
+                placeholder: '0',
+              },
               {
                 field:
                   set.otherSideReps === undefined

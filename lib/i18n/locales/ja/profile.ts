@@ -1,4 +1,10 @@
 export default {
+  'profile.personalDetails': '個人情報',
+  'profile.trainingGoal': 'トレーニングの目標',
+  'profile.weightUnits': '重量の単位',
+  'profile.byRegion': '地域に合わせる',
+  'profile.pounds': 'ポンド',
+  'profile.savePersonalization': '変更を保存',
   'profile.homeDesign': 'ホームのデザイン',
   'profile.homeDesignOriginal': 'オリジナル',
   'profile.notificationTransparency': '通知の透明度',

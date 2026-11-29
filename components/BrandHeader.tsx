@@ -27,6 +27,7 @@ export const HeaderBackdropProvided = createContext(false);
 
 export type BrandBackAction = BackSwipeAction & {
   accessibilityLabel?: string;
+  label?: string;
   testID?: string;
 };
 
@@ -87,7 +88,7 @@ export function BrandHeader({
             />
             {compact ? null : (
               <Text numberOfLines={1} style={s.backLabel}>
-                {t('library.back')}
+                {back.label ?? t('library.back')}
               </Text>
             )}
           </Pressable>

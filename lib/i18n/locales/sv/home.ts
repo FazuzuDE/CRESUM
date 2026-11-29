@@ -30,7 +30,7 @@ export default {
   'home.local': '· sparat lokalt',
   'home.totalVolume': 'Total volym',
   'home.tonnes': '{{value}} t',
-  'home.kilograms': '{{value}} kg',
+  'home.kilograms': '{{value}} {{weightUnit}}',
   'home.week': 'Din vecka',
   'home.workouts': {
     one: '{{count, number}} pass',
@@ -41,7 +41,7 @@ export default {
   'home.day': '{{date}}: {{completed}}',
   'home.dayToday': '{{date}}: {{completed}}, idag',
   'home.last': 'SENASTE PASSET',
-  'home.volume': '{{value}} kg volym',
+  'home.volume': '{{value}} {{weightUnit}} volym',
   'home.empty': 'Inga slutförda pass ännu. Avsluta ett pass så visas det här.',
   'home.templates': 'Träningsmallar',
   'home.moreTemplates': 'Fler mallar',

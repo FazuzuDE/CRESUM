@@ -1282,5 +1282,213 @@
     "context": "StringLiteral/JsxAttribute:d/JsxAttributes/JsxSelfClosingElement/JsxElement",
     "kind": "internal",
     "reason": "Vector path for the keyboard dismiss icon."
+  },
+  {
+    "file": "app/index.tsx",
+    "line": 863,
+    "text": "Profile storage is unavailable.",
+    "context": "StringLiteral/NewExpression/ThrowStatement/Block/IfStatement",
+    "kind": "diagnostic",
+    "reason": "Internal save failure mapped to the existing translated onboarding error."
+  },
+  {
+    "file": "app/index.tsx",
+    "line": 1416,
+    "text": "kilogram",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:unit/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Standard measurement symbol, region code, unit identifier or stored preference value."
+  },
+  {
+    "file": "app/index.tsx",
+    "line": 1416,
+    "text": "pound",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:unit/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Standard measurement symbol, region code, unit identifier or stored preference value."
+  },
+  {
+    "file": "components/BodyWeight.tsx",
+    "line": 145,
+    "text": "`${latest.kg - initial.kg >= 0 ? '+' : ''}${weightNumber(Number((latest.kg - initial.kg).toFixed(2)))}`",
+    "context": "TemplateExpression/PropertyAssignment:change/ObjectLiteralExpression/CallExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Formatted measurement composed from localized numeric text and a unit label."
+  },
+  {
+    "file": "components/BodyWeight.tsx",
+    "line": 220,
+    "text": "error.bodyWeight",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/CallExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Identifier for an existing fully translated message."
+  },
+  {
+    "file": "components/ExerciseGroupComposer.tsx",
+    "line": 362,
+    "text": "editor.weightLabel",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:accessibilityLabel",
+    "kind": "internal",
+    "reason": "Identifier for an existing fully translated message."
+  },
+  {
+    "file": "components/ExerciseGroupComposer.tsx",
+    "line": 362,
+    "text": "editor.weight",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:accessibilityLabel",
+    "kind": "internal",
+    "reason": "Identifier for an existing fully translated message."
+  },
+  {
+    "file": "components/Onboarding.tsx",
+    "line": 262,
+    "text": "`${(height ? value : displayWeight(value, weightUnit)) || '—'} ${unit}`",
+    "context": "TemplateExpression/JsxExpression/JsxAttribute:title/JsxAttributes/JsxSelfClosingElement",
+    "kind": "internal",
+    "reason": "Formatted measurement composed from localized numeric text and a unit label."
+  },
+  {
+    "file": "components/Personalization.tsx",
+    "line": 83,
+    "text": "lb",
+    "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Standard measurement symbol, region code, unit identifier or stored preference value."
+  },
+  {
+    "file": "components/Personalization.tsx",
+    "line": 87,
+    "text": "T00:00:00",
+    "context": "StringLiteral/BinaryExpression/NewExpression/PropertyAccessExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Date, layout, icon or exercise phase identifier."
+  },
+  {
+    "file": "components/Personalization.tsx",
+    "line": 117,
+    "text": "chevron-up",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Date, layout, icon or exercise phase identifier."
+  },
+  {
+    "file": "components/Personalization.tsx",
+    "line": 117,
+    "text": "chevron-down",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Date, layout, icon or exercise phase identifier."
+  },
+  {
+    "file": "components/Personalization.tsx",
+    "line": 169,
+    "text": "padding",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:behavior/JsxAttributes",
+    "kind": "internal",
+    "reason": "Date, layout, icon or exercise phase identifier."
+  },
+  {
+    "file": "components/Personalization.tsx",
+    "line": 357,
+    "text": "error.nameRequired",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/AsExpression/ParenthesizedExpression",
+    "kind": "internal",
+    "reason": "Identifier for an existing fully translated message."
+  },
+  {
+    "file": "components/TemplateEditor.tsx",
+    "line": 490,
+    "text": "editor.weightLabel",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:accessibilityLabel",
+    "kind": "internal",
+    "reason": "Identifier for an existing fully translated message."
+  },
+  {
+    "file": "components/TemplateEditor.tsx",
+    "line": 490,
+    "text": "editor.weight",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:accessibilityLabel",
+    "kind": "internal",
+    "reason": "Identifier for an existing fully translated message."
+  },
+  {
+    "file": "components/WeightUnitsProvider.tsx",
+    "line": 22,
+    "text": "lb",
+    "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Standard measurement symbol, region code, unit identifier or stored preference value."
+  },
+  {
+    "file": "lib/onboarding.ts",
+    "line": 89,
+    "text": "region",
+    "context": "StringLiteral/ArrayLiteralExpression/CallExpression/PrefixUnaryExpression/BinaryExpression",
+    "kind": "internal",
+    "reason": "Standard measurement symbol, region code, unit identifier or stored preference value."
+  },
+  {
+    "file": "lib/onboarding.ts",
+    "line": 89,
+    "text": "kg",
+    "context": "StringLiteral/ArrayLiteralExpression/CallExpression/PrefixUnaryExpression/BinaryExpression",
+    "kind": "internal",
+    "reason": "Standard measurement symbol, region code, unit identifier or stored preference value."
+  },
+  {
+    "file": "lib/onboarding.ts",
+    "line": 89,
+    "text": "lb",
+    "context": "StringLiteral/ArrayLiteralExpression/CallExpression/PrefixUnaryExpression/BinaryExpression",
+    "kind": "internal",
+    "reason": "Standard measurement symbol, region code, unit identifier or stored preference value."
+  },
+  {
+    "file": "lib/weight-units.ts",
+    "line": 13,
+    "text": "US",
+    "context": "StringLiteral/BinaryExpression/ConditionalExpression/ConditionalExpression/ReturnStatement",
+    "kind": "internal",
+    "reason": "Standard measurement symbol, region code, unit identifier or stored preference value."
+  },
+  {
+    "file": "lib/weight-units.ts",
+    "line": 14,
+    "text": "lb",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/ReturnStatement/Block",
+    "kind": "internal",
+    "reason": "Standard measurement symbol, region code, unit identifier or stored preference value."
+  },
+  {
+    "file": "lib/weight-units.ts",
+    "line": 15,
+    "text": "kg",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/ReturnStatement/Block",
+    "kind": "internal",
+    "reason": "Standard measurement symbol, region code, unit identifier or stored preference value."
+  },
+  {
+    "file": "components/BodyWeight.tsx",
+    "line": 219,
+    "text": "body.invalid",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/CallExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Identifier for an existing fully translated message."
+  },
+  {
+    "file": "components/TechniquePhaseControl.tsx",
+    "line": 17,
+    "text": "START",
+    "context": "StringLiteral/PropertyAssignment:value/ObjectLiteralExpression/ArrayLiteralExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Date, layout, icon or exercise phase identifier."
+  },
+  {
+    "file": "components/TechniquePhaseControl.tsx",
+    "line": 22,
+    "text": "FINISH",
+    "context": "StringLiteral/PropertyAssignment:value/ObjectLiteralExpression/ArrayLiteralExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Date, layout, icon or exercise phase identifier."
   }
 ]

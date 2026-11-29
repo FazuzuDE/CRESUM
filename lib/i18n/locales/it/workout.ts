@@ -1,4 +1,8 @@
 export default {
+  'entry.copyPrevious': 'Copia la serie precedente',
+  'entry.applyIncomplete': 'Applica alle serie incomplete',
+  'entry.apply': 'Applica',
+  'entry.repeat': 'Ripeti {{summary}}',
   'workout.exerciseRestDefault':
     'Recupero predefinito per l’esercizio (secondi)',
   'workout.restSecondsHint':
@@ -31,9 +35,9 @@ export default {
   'workout.keepSet': 'Mantieni serie',
   'workout.elapsed': '{{time}} trascorso',
   'workout.summary': {
-    one: '{{completed}}/{{count}} serie · {{volume}} kg',
-    many: '{{completed}}/{{count}} serie · {{volume}} kg',
-    other: '{{completed}}/{{count}} serie · {{volume}} kg',
+    one: '{{completed}}/{{count}} serie · {{volume}} {{weightUnit}}',
+    many: '{{completed}}/{{count}} serie · {{volume}} {{weightUnit}}',
+    other: '{{completed}}/{{count}} serie · {{volume}} {{weightUnit}}',
   },
   'workout.last': 'Ultima sessione: {{summary}}',
   'workout.first': 'Prima sessione registrata',
@@ -45,9 +49,9 @@ export default {
     'Riscaldati a parte. Scegli un carico che riesci a controllare e tieni da 2 a 3 ripetizioni in riserva.',
   'workout.changeRest': 'Recupero: {{seconds}} s · Modifica',
   'workout.stepUp':
-    'Salita su rialzo a corpo libero · inserisci 0 kg di carico esterno.',
+    'Salita su rialzo a corpo libero · inserisci 0 {{weightUnit}} di carico esterno.',
   'workout.tableSet': 'SERIE',
-  'workout.tableKg': 'KG',
+  'workout.tableKg': '{{weightUnitUpper}}',
   'workout.tableReps': 'RIP.',
   'workout.tableDone': 'FATTA',
   'workout.removeNamed': 'Rimuovi la serie {{index}}',
@@ -92,9 +96,9 @@ export default {
   'workout.discarding': 'Scartamento…',
   'workout.saved': 'Allenamento salvato',
   'workout.savedSummary': {
-    one: '{{count, number}} serie · {{volume}} kg · {{time}}',
-    many: '{{count, number}} serie · {{volume}} kg · {{time}}',
-    other: '{{count, number}} serie · {{volume}} kg · {{time}}',
+    one: '{{count, number}} serie · {{volume}} {{weightUnit}} · {{time}}',
+    many: '{{count, number}} serie · {{volume}} {{weightUnit}} · {{time}}',
+    other: '{{count, number}} serie · {{volume}} {{weightUnit}} · {{time}}',
   },
   'workout.position': '{{muscle}} · Esercizio {{index}} di {{total}}',
   'workout.allExercises': 'Tutti gli esercizi',
@@ -117,7 +121,7 @@ export default {
   'entry.useKeypad': 'Usa il tastierino',
   'entry.wheel': 'Selettore',
   'entry.keypad': 'Tastierino',
-  'entry.weightHeading': 'PESO · KG',
+  'entry.weightHeading': 'PESO · {{weightUnitUpper}}',
   'entry.leftHeading': 'RIP. SINISTRA',
   'entry.rightHeading': 'RIP. DESTRA',
   'entry.repsHeading': 'RIPETIZIONI',
@@ -128,7 +132,7 @@ export default {
   'entry.phReps': 'Rip.',
   'entry.phLeft': 'Sinistra',
   'entry.phRight': 'Destra',
-  'entry.stepWeight': 'Incremento · {{step}} kg',
+  'entry.stepWeight': 'Incremento · {{step}} {{weightUnit}}',
   'entry.stepReps': 'Incremento · 1 ripetizione',
   'entry.decreaseWeight': 'Diminuire il peso',
   'entry.increaseWeight': 'Aumentare il peso',
@@ -139,14 +143,14 @@ export default {
   'entry.decreaseRight': 'Diminuire le ripetizioni giuste',
   'entry.increaseRight': 'Aumentare le ripetizioni giuste',
   'entry.errorStepUp':
-    'Per la salita su rialzo a corpo libero, usa 0 kg e inserisci un numero intero positivo di ripetizioni per lato.',
+    'Per la salita su rialzo a corpo libero, usa 0 {{weightUnit}} e inserisci un numero intero positivo di ripetizioni per lato.',
   'entry.errorNumbers':
     'Inserire un peso non negativo e ripetizioni intere positive.',
   'entry.saveValues': 'Salva i valori della serie',
   'entry.saveSummary': 'Salva · {{summary}}',
   'entry.saveSet': 'Salva serie',
-  'entry.singleSummary': '{{weight}} kg × {{reps}}',
-  'entry.bilateralSummary': '{{weight}} kg × {{reps}} / {{other}}',
+  'entry.singleSummary': '{{weight}} {{weightUnit}} × {{reps}}',
+  'entry.bilateralSummary': '{{weight}} {{weightUnit}} × {{reps}} / {{other}}',
   'error.invalidSet':
     'Inserire un peso valido e un numero intero di ripetizioni.',
   'error.invalidEntry':

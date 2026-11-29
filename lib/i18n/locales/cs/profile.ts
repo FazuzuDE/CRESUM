@@ -1,4 +1,10 @@
 export default {
+  'profile.personalDetails': 'Osobní údaje',
+  'profile.trainingGoal': 'Tréninkový cíl',
+  'profile.weightUnits': 'Jednotky hmotnosti',
+  'profile.byRegion': 'Podle oblasti',
+  'profile.pounds': 'Libry',
+  'profile.savePersonalization': 'Uložit změny',
   'profile.homeDesign': 'Vzhled domovské stránky',
   'profile.homeDesignOriginal': 'Původní',
   'profile.notificationTransparency': 'Průhlednost oznámení',

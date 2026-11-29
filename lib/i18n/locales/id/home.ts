@@ -27,7 +27,7 @@ export default {
   'home.local': ' · disimpan di perangkat',
   'home.totalVolume': 'Total volume latihan',
   'home.tonnes': '{{value}} t',
-  'home.kilograms': '{{value}} kg',
+  'home.kilograms': '{{value}} {{weightUnit}}',
   'home.week': 'Minggu Anda',
   'home.workouts': {
     other: '{{count, number}} sesi latihan',
@@ -37,7 +37,7 @@ export default {
   'home.day': '{{date}}: {{completed}}',
   'home.dayToday': '{{date}}: {{completed}}, hari ini',
   'home.last': 'SESI LATIHAN TERAKHIR',
-  'home.volume': 'Volume {{value}} kg',
+  'home.volume': 'Volume {{value}} {{weightUnit}}',
   'home.empty':
     'Belum ada sesi latihan selesai. Selesaikan satu sesi untuk melihat latihan terbaru Anda.',
   'home.templates': 'Templat sesi latihan',

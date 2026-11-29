@@ -2,14 +2,14 @@ export default {
   'history.title': 'History',
   'history.details': 'Workout details',
   'history.back': 'Back to History',
-  'history.metadata': '{{time}} elapsed · {{sets}} · {{volume}} kg',
+  'history.metadata': '{{time}} elapsed · {{sets}} · {{volume}} {{weightUnit}}',
   'history.completedSets': {
     one: '{{count, number}} completed set',
     other: '{{count, number}} completed sets',
   },
-  'history.set': 'Set {{index, number}} · {{weight}} kg × {{reps}}',
+  'history.set': 'Set {{index, number}} · {{weight}} {{weightUnit}} × {{reps}}',
   'history.bilateralSet':
-    'Set {{index, number}} · {{weight}} kg × {{reps}} L / {{other}} R',
+    'Set {{index, number}} · {{weight}} {{weightUnit}} × {{reps}} L / {{other}} R',
   'history.noSets': 'No completed sets',
   'history.filterButton': 'Filter · {{filter}}',
   'history.filter': 'Filter History',

@@ -2,14 +2,15 @@ export default {
   'history.title': 'చరిత్ర',
   'history.details': 'వర్కౌట్ వివరాలు',
   'history.back': 'చరిత్రకు తిరిగి వెళ్లండి',
-  'history.metadata': 'గడిచిన సమయం {{time}} · {{sets}} · {{volume}} కిలోలు',
+  'history.metadata':
+    'గడిచిన సమయం {{time}} · {{sets}} · {{volume}} {{weightUnit}}',
   'history.completedSets': {
     one: '{{count, number}} పూర్తి సెట్లు',
     other: '{{count, number}} పూర్తి సెట్లు',
   },
-  'history.set': 'సెట్ {{index, number}} · {{weight}} కిలోలు × {{reps}}',
+  'history.set': 'సెట్ {{index, number}} · {{weight}} {{weightUnit}} × {{reps}}',
   'history.bilateralSet':
-    'సెట్ {{index, number}} · {{weight}} కిలోలు × ఎడమ {{reps}} / కుడి {{other}}',
+    'సెట్ {{index, number}} · {{weight}} {{weightUnit}} × ఎడమ {{reps}} / కుడి {{other}}',
   'history.noSets': 'పూర్తి చేసిన సెట్లు లేవు',
   'history.filterButton': 'ఫిల్టర్ · {{filter}}',
   'history.filter': 'వర్కౌట్ చరిత్రను ఫిల్టర్ చేయండి',

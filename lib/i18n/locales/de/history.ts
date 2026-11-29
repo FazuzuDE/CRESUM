@@ -2,14 +2,16 @@ export default {
   'history.title': 'Verlauf',
   'history.details': 'Trainingsdetails',
   'history.back': 'Zurück zum Verlauf',
-  'history.metadata': '{{time}} verstrichen · {{sets}} · {{volume}} kg',
+  'history.metadata':
+    '{{time}} verstrichen · {{sets}} · {{volume}} {{weightUnit}}',
   'history.completedSets': {
     one: '{{count, number}} abgeschlossener Satz',
     other: '{{count, number}} abgeschlossene Sätze',
   },
-  'history.set': 'Satz {{index, number}} · {{weight}} kg × {{reps}}',
+  'history.set':
+    'Satz {{index, number}} · {{weight}} {{weightUnit}} × {{reps}}',
   'history.bilateralSet':
-    'Satz {{index, number}} · {{weight}} kg × {{reps}} links / {{other}} rechts',
+    'Satz {{index, number}} · {{weight}} {{weightUnit}} × {{reps}} links / {{other}} rechts',
   'history.noSets': 'Keine abgeschlossenen Sätze',
   'history.filterButton': 'Filter · {{filter}}',
   'history.filter': 'Verlauf filtern',

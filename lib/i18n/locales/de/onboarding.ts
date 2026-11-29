@@ -74,7 +74,7 @@ export default {
   'onboarding.birth': 'Geburtsdatum',
   'onboarding.chooseDate': 'Datum wählen',
   'onboarding.height': 'Körpergröße (cm)',
-  'onboarding.weight': 'Körpergewicht (kg)',
+  'onboarding.weight': 'Körpergewicht ({{weightUnit}})',
   'onboarding.notProvided': 'Nicht angegeben',
   'onboarding.skipBody': 'Ohne Körperdaten fortfahren',
   'onboarding.ready': 'Du bist bereit',

@@ -1,3 +1,4 @@
+import { Personalization } from '../../components/Personalization';
 import { StarterProgramSchedule } from '../../components/StarterProgramSchedule';
 import { AppPicker } from '../../components/AppPicker';
 import AsyncStorage from '@react-native-async-storage/async-storage';
@@ -355,5 +356,44 @@ it('places Exercise Library immediately after WORKOUTS and opens a separate brow
     expect(button(v, 'My workouts')).toBeDefined();
   } finally {
     if (v) await act(async () => v.unmount());
+  }
+});
+
+it('keeps the dock visible, returns on Profile reselection and persists the manual weight unit', async () => {
+  const original = {
+    version: 1,
+    status: 'completed',
+    step: 'complete',
+    answers: { displayName: 'Ihor', bodyWeightKg: '78.5' },
+  };
+  await AsyncStorage.setItem(ONBOARDING_KEY, JSON.stringify(original));
+  let view!: ReturnType<typeof create>;
+  await act(async () => {
+    view = create(<App />);
+  });
+  const dock = () => view.root.findByType(Dock);
+  try {
+    act(() => dock().props.onChange('profile'));
+    await act(async () => button(view, 'Personalization').props.onPress());
+    expect(view.root.findByType(Personalization)).toBeDefined();
+    expect(dock().props.active).toBe('profile');
+    act(() => dock().props.onChange('profile'));
+    expect(view.root.findAllByType(Personalization)).toHaveLength(0);
+
+    await act(async () => button(view, 'Personalization').props.onPress());
+    const pounds = view.root.find(
+      (node: any) =>
+        isPressable(node) && node.props.accessibilityLabel === 'Pounds',
+    );
+    act(() => pounds.props.onPress());
+    expect(JSON.stringify(view.toJSON())).toContain('173.06');
+    await act(async () => button(view, 'Save changes').props.onPress());
+    expect(JSON.parse((await AsyncStorage.getItem(ONBOARDING_KEY))!)).toEqual({
+      ...original,
+      answers: { ...original.answers, weightPreference: 'lb' },
+    });
+    expect(dock().props.active).toBe('profile');
+  } finally {
+    await act(async () => view.unmount());
   }
 });

@@ -29,7 +29,7 @@ export default {
   'home.local': '· உள்ளமைவாக சேமிக்கப்பட்டது',
   'home.totalVolume': 'மொத்தப் பயிற்சிச் சுமை',
   'home.tonnes': '{{value}} டன்',
-  'home.kilograms': '{{value}} கிலோ',
+  'home.kilograms': '{{value}} {{weightUnit}}',
   'home.week': 'உங்கள் வாரம்',
   'home.workouts': {
     one: '{{count, number}} பயிற்சி',
@@ -40,7 +40,7 @@ export default {
   'home.day': '{{date}}: {{completed}}',
   'home.dayToday': '{{date}}: {{completed}}, இன்று',
   'home.last': 'கடைசிப் பயிற்சி',
-  'home.volume': '{{value}} கிலோ நிறை',
+  'home.volume': '{{value}} {{weightUnit}} நிறை',
   'home.empty':
     'இன்னும் பயிற்சி முடிக்கப்படவில்லை. ஒரு பயிற்சியை முடித்து உங்கள் சமீபத்திய பயிற்சியை பார்க்கவும்.',
   'home.templates': 'பயிற்சி வார்ப்புருக்கள்',

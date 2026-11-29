@@ -2,7 +2,8 @@ export default {
   'history.title': 'السجل',
   'history.details': 'تفاصيل التمرين',
   'history.back': 'العودة إلى السجل',
-  'history.metadata': 'المدة ⁨{{time}}⁩ · ⁨{{sets}}⁩ · ⁨{{volume}}⁩ كجم',
+  'history.metadata':
+    'المدة ⁨{{time}}⁩ · ⁨{{sets}}⁩ · ⁨{{volume}}⁩ {{weightUnit}}',
   'history.completedSets': {
     zero: 'المجموعات المكتملة: ⁨{{count, number}}⁩',
     one: 'المجموعات المكتملة: ⁨{{count, number}}⁩',
@@ -11,9 +12,10 @@ export default {
     many: 'المجموعات المكتملة: ⁨{{count, number}}⁩',
     other: 'المجموعات المكتملة: ⁨{{count, number}}⁩',
   },
-  'history.set': 'المجموعة ⁨{{index, number}}⁩ · ⁨{{weight}}⁩ كجم × ⁨{{reps}}⁩',
+  'history.set':
+    'المجموعة ⁨{{index, number}}⁩ · ⁨{{weight}}⁩ {{weightUnit}} × ⁨{{reps}}⁩',
   'history.bilateralSet':
-    'المجموعة ⁨{{index, number}}⁩ · ⁨{{weight}}⁩ كجم × يسار ⁨{{reps}}⁩ / يمين ⁨{{other}}⁩',
+    'المجموعة ⁨{{index, number}}⁩ · ⁨{{weight}}⁩ {{weightUnit}} × يسار ⁨{{reps}}⁩ / يمين ⁨{{other}}⁩',
   'history.noSets': 'لا توجد مجموعات مكتملة',
   'history.filterButton': 'المرشح · ⁨{{filter}}⁩',
   'history.filter': 'ترشيح السجل',

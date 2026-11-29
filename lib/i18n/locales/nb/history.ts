@@ -2,14 +2,15 @@ export default {
   'history.title': 'Historikk',
   'history.details': 'Øktdetaljer',
   'history.back': 'Tilbake til historikken',
-  'history.metadata': '{{time}} brukt · {{sets}} · {{volume}} kg',
+  'history.metadata': '{{time}} brukt · {{sets}} · {{volume}} {{weightUnit}}',
   'history.completedSets': {
     one: '{{count, number}} utført sett',
     other: '{{count, number}} utførte sett',
   },
-  'history.set': 'Sett {{index, number}} · {{weight}} kg × {{reps}}',
+  'history.set':
+    'Sett {{index, number}} · {{weight}} {{weightUnit}} × {{reps}}',
   'history.bilateralSet':
-    'Sett {{index, number}} · {{weight}} kg × {{reps}} V / {{other}} H',
+    'Sett {{index, number}} · {{weight}} {{weightUnit}} × {{reps}} V / {{other}} H',
   'history.noSets': 'Ingen utførte sett',
   'history.filterButton': 'Filter · {{filter}}',
   'history.filter': 'Filtrer historikken',

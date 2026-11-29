@@ -2,13 +2,15 @@ export default {
   'history.title': 'Lịch sử',
   'history.details': 'Chi tiết buổi tập',
   'history.back': 'Về Lịch sử',
-  'history.metadata': 'Thời gian {{time}} · {{sets}} · {{volume}} kg',
+  'history.metadata':
+    'Thời gian {{time}} · {{sets}} · {{volume}} {{weightUnit}}',
   'history.completedSets': {
     other: '{{count, number}} hiệp đã hoàn thành',
   },
-  'history.set': 'Hiệp {{index, number}} · {{weight}} kg × {{reps}}',
+  'history.set':
+    'Hiệp {{index, number}} · {{weight}} {{weightUnit}} × {{reps}}',
   'history.bilateralSet':
-    'Hiệp {{index, number}} · {{weight}} kg × trái {{reps}} / phải {{other}}',
+    'Hiệp {{index, number}} · {{weight}} {{weightUnit}} × trái {{reps}} / phải {{other}}',
   'history.noSets': 'Không có hiệp hoàn thành',
   'history.filterButton': 'Lọc · {{filter}}',
   'history.filter': 'Lọc lịch sử',

@@ -1,3 +1,5 @@
+import { WeightInput } from './WeightInput';
+import { useWeightUnits } from './WeightUnitsProvider';
 import {
   createThemedStyles,
   useAppColors,
@@ -83,6 +85,7 @@ export function TemplateEditor({
   const colors = useAppColors();
   const s = useStyles();
   const { t, locale } = useLocalization();
+  const { unit, entry: weightText } = useWeightUnits();
   const [equipmentOpen, setEquipmentOpen] = useState(false);
   const equipmentFocus = useEquipmentFocus(equipmentOpen);
   const [phase, setPhase] = useState<TechniquePhase>('START');
@@ -481,8 +484,11 @@ export function TemplateEditor({
               style={s.input}
             />
             <Text style={s.label}>{t('editor.weight')}</Text>
-            <TextInput
-              accessibilityLabel={t('editor.weightLabel')}
+            <WeightInput
+              key={configuration.exerciseId}
+              accessibilityLabel={t(
+                unit === 'kg' ? 'editor.weightLabel' : 'editor.weight',
+              )}
               value={configuration.weight}
               onChangeText={(weight) => {
                 setConfiguration({ ...configuration, weight });
@@ -506,7 +512,7 @@ export function TemplateEditor({
             ) : null}
             {configuration.plannedSets?.map((row, index) => (
               <View key={row.id} style={{ gap: spacing.xs }}>
-                <TextInput
+                <WeightInput
                   accessibilityLabel={t('equipment.rowWeight', {
                     index: index + 1,
                   })}
@@ -617,7 +623,7 @@ export function TemplateEditor({
                             {t('history.set', {
                               index: i + 1,
                               weight: row.weight
-                                ? formatEntryNumber(locale, row.weight)
+                                ? weightText(row.weight)
                                 : t('editor.unset'),
                               reps: row.reps
                                 ? formatEntryNumber(locale, row.reps)
@@ -634,10 +640,7 @@ export function TemplateEditor({
                           }),
                           weight: planned?.weight
                             ? t('editor.weightValue', {
-                                weight: formatEntryNumber(
-                                  locale,
-                                  planned.weight,
-                                ),
+                                weight: weightText(planned.weight),
                               })
                             : t('editor.weightUnset'),
                         })}

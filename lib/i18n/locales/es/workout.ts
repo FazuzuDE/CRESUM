@@ -1,4 +1,8 @@
 export default {
+  'entry.copyPrevious': 'Copiar la serie anterior',
+  'entry.applyIncomplete': 'Aplicar a las series pendientes',
+  'entry.apply': 'Aplicar',
+  'entry.repeat': 'Repetir {{summary}}',
   'workout.exerciseRestDefault':
     'Descanso predeterminado del ejercicio (segundos)',
   'workout.restSecondsHint':
@@ -31,9 +35,9 @@ export default {
   'workout.keepSet': 'Conservar la serie',
   'workout.elapsed': '{{time}} transcurridos',
   'workout.summary': {
-    one: '{{completed}}/{{count}} serie · {{volume}} kg',
-    many: '{{completed}}/{{count}} series · {{volume}} kg',
-    other: '{{completed}}/{{count}} series · {{volume}} kg',
+    one: '{{completed}}/{{count}} serie · {{volume}} {{weightUnit}}',
+    many: '{{completed}}/{{count}} series · {{volume}} {{weightUnit}}',
+    other: '{{completed}}/{{count}} series · {{volume}} {{weightUnit}}',
   },
   'workout.last': 'Último: {{summary}}',
   'workout.first': 'Primera sesión',
@@ -45,9 +49,9 @@ export default {
     'Calienta por separado. Elige una carga que puedas controlar y deja 2–3 repeticiones en reserva.',
   'workout.changeRest': 'Descanso: {{seconds}} s · Cambiar',
   'workout.stepUp':
-    'Subida al cajón sin carga · introduce 0 kg de carga externa.',
+    'Subida al cajón sin carga · introduce 0 {{weightUnit}} de carga externa.',
   'workout.tableSet': 'SERIE',
-  'workout.tableKg': 'KG',
+  'workout.tableKg': '{{weightUnitUpper}}',
   'workout.tableReps': 'REPS.',
   'workout.tableDone': 'HECHA',
   'workout.removeNamed': 'Eliminar la serie {{index}}',
@@ -92,9 +96,9 @@ export default {
   'workout.discarding': 'Descartando…',
   'workout.saved': 'Se ha guardado el entrenamiento',
   'workout.savedSummary': {
-    one: '{{count, number}} serie · {{volume}} kg · {{time}}',
-    many: '{{count, number}} series · {{volume}} kg · {{time}}',
-    other: '{{count, number}} series · {{volume}} kg · {{time}}',
+    one: '{{count, number}} serie · {{volume}} {{weightUnit}} · {{time}}',
+    many: '{{count, number}} series · {{volume}} {{weightUnit}} · {{time}}',
+    other: '{{count, number}} series · {{volume}} {{weightUnit}} · {{time}}',
   },
   'workout.position': '{{muscle}} · Ejercicio {{index}} de {{total}}',
   'workout.allExercises': 'Todos los ejercicios',
@@ -117,7 +121,7 @@ export default {
   'entry.useKeypad': 'Usar teclado',
   'entry.wheel': 'Rueda',
   'entry.keypad': 'Teclado',
-  'entry.weightHeading': 'PESO · KG',
+  'entry.weightHeading': 'PESO · {{weightUnitUpper}}',
   'entry.leftHeading': 'REPS. IZQUIERDA',
   'entry.rightHeading': 'REPS. DERECHA',
   'entry.repsHeading': 'REPETICIONES',
@@ -128,7 +132,7 @@ export default {
   'entry.phReps': 'Reps.',
   'entry.phLeft': 'Izquierda',
   'entry.phRight': 'Derecha',
-  'entry.stepWeight': 'Paso · {{step}} kg',
+  'entry.stepWeight': 'Paso · {{step}} {{weightUnit}}',
   'entry.stepReps': 'Incremento · 1 repetición',
   'entry.decreaseWeight': 'Disminuir el peso',
   'entry.increaseWeight': 'Aumentar el peso',
@@ -139,14 +143,14 @@ export default {
   'entry.decreaseRight': 'Reducir las repeticiones del lado derecho',
   'entry.increaseRight': 'Aumentar las repeticiones del lado derecho',
   'entry.errorStepUp':
-    'Para las subidas al cajón sin carga, usa 0 kg e introduce un número entero positivo de repeticiones por lado.',
+    'Para las subidas al cajón sin carga, usa 0 {{weightUnit}} e introduce un número entero positivo de repeticiones por lado.',
   'entry.errorNumbers':
     'Introduce un peso de 0 kg o más y un número entero positivo de repeticiones.',
   'entry.saveValues': 'Guardar los valores de la serie',
   'entry.saveSummary': 'Guardar · {{summary}}',
   'entry.saveSet': 'Guardar serie',
-  'entry.singleSummary': '{{weight}} kg × {{reps}}',
-  'entry.bilateralSummary': '{{weight}} kg × {{reps}} / {{other}}',
+  'entry.singleSummary': '{{weight}} {{weightUnit}} × {{reps}}',
+  'entry.bilateralSummary': '{{weight}} {{weightUnit}} × {{reps}} / {{other}}',
   'error.invalidSet':
     'Ingrese un peso válido y un número entero de repeticiones.',
   'error.invalidEntry':

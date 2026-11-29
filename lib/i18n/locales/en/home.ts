@@ -30,7 +30,7 @@ export default {
   'home.local': ' · saved locally',
   'home.totalVolume': 'Total volume',
   'home.tonnes': '{{value}} t',
-  'home.kilograms': '{{value}} kg',
+  'home.kilograms': '{{value}} {{weightUnit}}',
   'home.week': 'Your week',
   'home.workouts': {
     one: '{{count, number}} workout',
@@ -41,7 +41,7 @@ export default {
   'home.day': '{{date}}: {{completed}}',
   'home.dayToday': '{{date}}: {{completed}}, today',
   'home.last': 'LAST WORKOUT',
-  'home.volume': '{{value}} kg volume',
+  'home.volume': '{{value}} {{weightUnit}} volume',
   'home.empty':
     'No completed workouts yet. Finish one to see your recent training.',
   'home.templates': 'Workout templates',

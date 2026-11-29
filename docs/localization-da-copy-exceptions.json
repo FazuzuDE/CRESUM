@@ -1,8 +1,4 @@
 {
-  "body.point": {
-    "reason": "International measurement unit with language-neutral values and symbols.",
-    "text": "{{date}} · {{value}} kg"
-  },
   "catalog.equipment.kettlebell": {
     "reason": "Established Danish gym term for this equipment.",
     "text": "Kettlebell"
@@ -23,25 +19,9 @@
     "reason": "International measurement unit with language-neutral values and symbols.",
     "text": "{{weight}} kg × {{reps}} / {{other}} · {{status}}"
   },
-  "editor.weightValue": {
-    "reason": "International measurement unit with language-neutral values and symbols.",
-    "text": "{{weight}} kg"
-  },
-  "entry.bilateralSummary": {
-    "reason": "International measurement unit with language-neutral values and symbols.",
-    "text": "{{weight}} kg × {{reps}} / {{other}}"
-  },
-  "entry.singleSummary": {
-    "reason": "International measurement unit with language-neutral values and symbols.",
-    "text": "{{weight}} kg × {{reps}}"
-  },
   "history.filterButton": {
     "reason": "Filter is an established Danish noun.",
     "text": "Filter · {{filter}}"
-  },
-  "home.kilograms": {
-    "reason": "International measurement unit with language-neutral values and symbols.",
-    "text": "{{value}} kg"
   },
   "home.start": {
     "reason": "Start is the Danish imperative for starting a workout.",
@@ -87,10 +67,6 @@
     "reason": "International measurement unit with language-neutral values and symbols.",
     "text": "kg"
   },
-  "progress.loggedSet": {
-    "reason": "International measurement unit with language-neutral values and symbols.",
-    "text": "{{weight}} kg × {{reps}}"
-  },
   "progress.period.1M": {
     "reason": "Compact Danish abbreviation for one month (måned).",
     "text": "1M"
@@ -102,14 +78,6 @@
   "progress.period.6M": {
     "reason": "Compact Danish abbreviation for six months (måneder).",
     "text": "6M"
-  },
-  "progress.point": {
-    "reason": "International measurement unit with language-neutral values and symbols.",
-    "text": "{{name}}, {{date}}, {{value}} kg"
-  },
-  "progress.valueKg": {
-    "reason": "International measurement unit with language-neutral values and symbols.",
-    "text": "{{value}} kg"
   },
   "sharing.linkRef": {
     "reason": "Technical link ID and date label; link is a Danish loanword.",
@@ -130,10 +98,6 @@
   "templates.startNamed": {
     "reason": "Start is the Danish imperative for beginning the named workout.",
     "text": "Start {{name}}"
-  },
-  "workout.tableKg": {
-    "reason": "International measurement unit with language-neutral values and symbols.",
-    "text": "KG"
   },
   "profile.homeDesignOriginal": {
     "text": "Original",

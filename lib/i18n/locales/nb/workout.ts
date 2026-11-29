@@ -1,4 +1,8 @@
 export default {
+  'entry.copyPrevious': 'Kopier forrige sett',
+  'entry.applyIncomplete': 'Bruk for ufullførte sett',
+  'entry.apply': 'Bruk',
+  'entry.repeat': 'Gjenta {{summary}}',
   'workout.exerciseRestDefault': 'Standardpause for øvelsen (sekunder)',
   'workout.restSecondsHint':
     'Skriv inn 0 til 3600 sekunder. La feltet stå tomt for å bruke standardverdien. Skriv inn 0 for å hoppe over pausen.',
@@ -29,8 +33,8 @@ export default {
   'workout.keepSet': 'Behold sett',
   'workout.elapsed': '{{time}} brukt',
   'workout.summary': {
-    one: '{{completed}}/{{count}} sett · {{volume}} kg',
-    other: '{{completed}}/{{count}} sett · {{volume}} kg',
+    one: '{{completed}}/{{count}} sett · {{volume}} {{weightUnit}}',
+    other: '{{completed}}/{{count}} sett · {{volume}} {{weightUnit}}',
   },
   'workout.last': 'Sist: {{summary}}',
   'workout.first': 'Første registrerte økt',
@@ -41,9 +45,10 @@ export default {
   'workout.warmup':
     'Varm opp separat. Velg en vekt du mestrer, og ha 2–3 repetisjoner i reserve.',
   'workout.changeRest': 'Pause: {{seconds}} s · endre',
-  'workout.stepUp': 'Oppsteg uten ekstra vekt · angi 0 kg ytre belastning.',
+  'workout.stepUp':
+    'Oppsteg uten ekstra vekt · angi 0 {{weightUnit}} ytre belastning.',
   'workout.tableSet': 'SETT',
-  'workout.tableKg': 'KG',
+  'workout.tableKg': '{{weightUnitUpper}}',
   'workout.tableReps': 'REP.',
   'workout.tableDone': 'FERDIG',
   'workout.removeNamed': 'Fjern sett {{index}}',
@@ -84,8 +89,8 @@ export default {
   'workout.discarding': 'Forkaster …',
   'workout.saved': 'Økta er lagret',
   'workout.savedSummary': {
-    one: '{{count, number}} sett · {{volume}} kg · {{time}}',
-    other: '{{count, number}} sett · {{volume}} kg · {{time}}',
+    one: '{{count, number}} sett · {{volume}} {{weightUnit}} · {{time}}',
+    other: '{{count, number}} sett · {{volume}} {{weightUnit}} · {{time}}',
   },
   'workout.position': '{{muscle}} · Øvelse {{index}} av {{total}}',
   'workout.allExercises': 'Alle øvelser',
@@ -108,7 +113,7 @@ export default {
   'entry.useKeypad': 'Bruk talltastatur',
   'entry.wheel': 'Hjulvelger',
   'entry.keypad': 'Talltastatur',
-  'entry.weightHeading': 'VEKT · KG',
+  'entry.weightHeading': 'VEKT · {{weightUnitUpper}}',
   'entry.leftHeading': 'REP. VENSTRE',
   'entry.rightHeading': 'REP. HØYRE',
   'entry.repsHeading': 'REPETISJONER',
@@ -119,7 +124,7 @@ export default {
   'entry.phReps': 'Rep.',
   'entry.phLeft': 'Venstre',
   'entry.phRight': 'Høyre',
-  'entry.stepWeight': 'Trinn · {{step}} kg',
+  'entry.stepWeight': 'Trinn · {{step}} {{weightUnit}}',
   'entry.stepReps': 'Trinn · 1 rep.',
   'entry.decreaseWeight': 'Reduser vekten',
   'entry.increaseWeight': 'Øk vekten',
@@ -130,14 +135,14 @@ export default {
   'entry.decreaseRight': 'Reduser antall repetisjoner på høyre side',
   'entry.increaseRight': 'Øk antall repetisjoner på høyre side',
   'entry.errorStepUp':
-    'Oppsteg uten ekstra vekt bruker 0 kg. Angi et positivt helt antall repetisjoner per side.',
+    'Oppsteg uten ekstra vekt bruker 0 {{weightUnit}}. Angi et positivt helt antall repetisjoner per side.',
   'entry.errorNumbers':
     'Angi en vekt på null eller mer og et positivt helt antall repetisjoner.',
   'entry.saveValues': 'Lagre settverdier',
   'entry.saveSummary': 'Lagre · {{summary}}',
   'entry.saveSet': 'Lagre sett',
-  'entry.singleSummary': '{{weight}} kg × {{reps}}',
-  'entry.bilateralSummary': '{{weight}} kg × {{reps}} / {{other}}',
+  'entry.singleSummary': '{{weight}} {{weightUnit}} × {{reps}}',
+  'entry.bilateralSummary': '{{weight}} {{weightUnit}} × {{reps}} / {{other}}',
   'error.invalidSet': 'Angi en gyldig vekt og et helt antall repetisjoner.',
   'error.invalidEntry':
     'Angi en gyldig vekt og et positivt helt antall repetisjoner per side.',

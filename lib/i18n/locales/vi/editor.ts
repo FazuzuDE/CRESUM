@@ -15,7 +15,7 @@ export default {
   'editor.unavailable': 'Bài tập không khả dụng',
   'editor.unavailableNamed': 'Bài tập {{id}} không khả dụng',
   'editor.sets': 'Số hiệp dự kiến',
-  'editor.weight': 'Mức tạ ban đầu (kg) · tùy chọn',
+  'editor.weight': 'Mức tạ ban đầu ({{weightUnit}}) · tùy chọn',
   'editor.weightLabel': 'Mức tạ ban đầu tính bằng kilôgam',
   'editor.unset': 'Chưa đặt',
   'editor.help': 'Bạn có thể thay đổi các giá trị dự kiến trong lúc tập.',
@@ -28,7 +28,7 @@ export default {
   'editor.setCount': {
     other: '{{count, number}} hiệp',
   },
-  'editor.weightValue': '{{weight}} kg',
+  'editor.weightValue': '{{weight}} {{weightUnit}}',
   'editor.weightUnset': 'chưa đặt mức tạ',
   'editor.editNamed': 'Chỉnh sửa {{name}}',
   'editor.up': 'Di chuyển {{name}} lên',

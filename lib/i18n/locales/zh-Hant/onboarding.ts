@@ -65,7 +65,7 @@ export default {
   'onboarding.birth': '出生日期',
   'onboarding.chooseDate': '選擇日期',
   'onboarding.height': '身高（釐米）',
-  'onboarding.weight': '體重（公斤）',
+  'onboarding.weight': '體重（{{weightUnit}}）',
   'onboarding.notProvided': '未提供',
   'onboarding.skipBody': '暫不填寫身體資料，繼續',
   'onboarding.ready': '準備開始吧',

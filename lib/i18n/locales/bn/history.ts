@@ -2,14 +2,15 @@ export default {
   'history.title': 'ইতিহাস',
   'history.details': 'ওয়ার্কআউটের বিবরণ',
   'history.back': 'ইতিহাসে ফিরুন',
-  'history.metadata': '{{time}} সময় লেগেছে · {{sets}} · {{volume}} কেজি',
+  'history.metadata':
+    '{{time}} সময় লেগেছে · {{sets}} · {{volume}} {{weightUnit}}',
   'history.completedSets': {
     one: '{{count, number}} সম্পন্ন সেট',
     other: '{{count, number}} সম্পন্ন সেট',
   },
-  'history.set': 'সেট {{index, number}} · {{weight}} কেজি × {{reps}}',
+  'history.set': 'সেট {{index, number}} · {{weight}} {{weightUnit}} × {{reps}}',
   'history.bilateralSet':
-    'সেট {{index, number}} · {{weight}} কেজি × বাম {{reps}} / ডান {{other}}',
+    'সেট {{index, number}} · {{weight}} {{weightUnit}} × বাম {{reps}} / ডান {{other}}',
   'history.noSets': 'কোনো সম্পন্ন সেট নেই',
   'history.filterButton': 'ফিল্টার · {{filter}}',
   'history.filter': 'ইতিহাস ফিল্টার করুন',

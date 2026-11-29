@@ -27,7 +27,7 @@ export default {
   'home.local': '・端末に保存済み',
   'home.totalVolume': '総トレーニング量',
   'home.tonnes': '{{value}} t',
-  'home.kilograms': '{{value}} kg',
+  'home.kilograms': '{{value}} {{weightUnit}}',
   'home.week': '今週の予定',
   'home.workouts': {
     other: 'ワークアウト{{count, number}}回',
@@ -37,7 +37,7 @@ export default {
   'home.day': '{{date}}：{{completed}}',
   'home.dayToday': '{{date}}：{{completed}}、今日',
   'home.last': '前回のワークアウト',
-  'home.volume': 'トレーニング量{{value}} kg',
+  'home.volume': 'トレーニング量{{value}} {{weightUnit}}',
   'home.empty':
     '完了したワークアウトはまだありません。1回完了すると最近のトレーニングが表示されます。',
   'home.templates': 'ワークアウトテンプレート',

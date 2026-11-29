@@ -1,3 +1,11 @@
+import { createTranslator } from '@/lib/i18n/engine';
+import { useLocales } from 'expo-localization';
+import { Personalization } from '@/components/Personalization';
+import {
+  WeightUnitsProvider,
+  useWeightUnits,
+} from '@/components/WeightUnitsProvider';
+import { displayWeightNumber, resolveWeightUnit } from '@/lib/weight-units';
 import { GlassDialog } from '@/components/GlassDialog';
 import { ContentScrollView } from '@/components/ContentScrollView';
 import { ScrollReturnTransparency } from '@/components/ScrollReturnButton';
@@ -44,7 +52,6 @@ import {
   periodLabel,
   periodDescription,
   fixedEstimateNumber,
-  volumeNumber,
 } from '@/lib/i18n/progress';
 import {
   useCallback,
@@ -152,6 +159,7 @@ function Stats({
 }) {
   const s = useStyles();
   const { t, locale } = useLocalization();
+  const { unit, number: weightNumber } = useWeightUnits();
   const { fontScale } = useWindowDimensions();
   const [period, setPeriod] = useState<ProgressPeriodId>(
     DEFAULT_PROGRESS_PERIOD,
@@ -316,7 +324,7 @@ function Stats({
                             </Text>
                             <Text style={s.sub}>
                               {t('progress.loggedSet', {
-                                weight: volumeNumber(locale, r.weight),
+                                weight: weightNumber(r.weight),
                                 reps: formatNumber(locale, r.reps),
                               })}
                             </Text>
@@ -329,7 +337,10 @@ function Stats({
                               {t('progress.valueKg', {
                                 value: fixedEstimateNumber(
                                   locale,
-                                  r.estimatedOneRepMax,
+                                  displayWeightNumber(
+                                    r.estimatedOneRepMax,
+                                    unit,
+                                  ),
                                 ),
                               })}
                             </Text>
@@ -627,6 +638,14 @@ function AppContent({
   const [onboardingLoadFailed, setOnboardingLoadFailed] = useState(false);
   const [onboardingBypass, setOnboardingBypass] = useState(false);
   const [editingPersonalization, setEditingPersonalization] = useState(false);
+  const [savingPersonalization, setSavingPersonalization] = useState(false);
+  const personalizationOperation = useRef(false);
+  const region = useLocales()?.[0]?.regionCode;
+  const weightUnit = resolveWeightUnit(
+    onboardingState.answers.weightPreference,
+    region,
+  );
+  const weightT = createTranslator(locale, undefined, weightUnit);
   const [acceptingProgram, setAcceptingProgram] = useState(false);
   const onboardingWrites = useRef(Promise.resolve());
   const onboardingEpoch = useRef(0);
@@ -829,6 +848,38 @@ function AppContent({
     // Recovery runs once per load, after both repositories are ready.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [ready, onboardingReady]);
+  const closePersonalization = () => {
+    if (!personalizationOperation.current) setEditingPersonalization(false);
+  };
+  const savePersonalization = async (answers: OnboardingState['answers']) => {
+    if (personalizationOperation.current) return;
+    if (
+      !onboardingReady ||
+      onboardingLoadFailed ||
+      resetInProgress.current ||
+      backupInProgress.current ||
+      !localDataAccess.isReady()
+    ) {
+      throw new Error('Profile storage is unavailable.');
+    }
+    const next = {
+      ...onboardingState,
+      ...(onboardingState.status === 'completed'
+        ? { step: 'complete' as const }
+        : {}),
+      answers,
+    };
+    personalizationOperation.current = true;
+    setSavingPersonalization(true);
+    try {
+      await queueOnboardingSave(next, false);
+      setOnboardingState(next);
+      setEditingPersonalization(false);
+    } finally {
+      personalizationOperation.current = false;
+      setSavingPersonalization(false);
+    }
+  };
   const saveOnboardingProgress = (next: OnboardingState) => {
     if (resetInProgress.current) return;
     setOnboardingState(next);
@@ -972,7 +1023,12 @@ function AppContent({
     backup?: PreparedBackup,
     mode: 'export' | 'restore' | 'import' | 'automatic' | 'saved' = 'restore',
   ) => {
-    if (resetInProgress.current || backupInProgress.current) return;
+    if (
+      resetInProgress.current ||
+      backupInProgress.current ||
+      personalizationOperation.current
+    )
+      return;
     let importedCount = 0;
     runDataOperation(
       async (allowReloadAfterRecovery) => {
@@ -1199,14 +1255,13 @@ function AppContent({
     onboardingReady &&
     hiddenReady &&
     !showOnboarding &&
-    !editingPersonalization &&
     !acceptingProgram;
   const showOnboardingPage =
     ready &&
     onboardingReady &&
     hiddenReady &&
     !(onboardingError && showOnboarding) &&
-    (showOnboarding || editingPersonalization || acceptingProgram);
+    (showOnboarding || acceptingProgram);
   const content = (
     <SafeAreaView
       edges={showDock || showOnboardingPage ? ['left', 'right'] : undefined}
@@ -1345,8 +1400,11 @@ function AppContent({
                 {t('workout.exercisesDone', { count: recap.exercises })}
               </Text>
               <Text style={s.h3}>
-                {t('home.volume', {
-                  value: formatNumber(locale, recap.totalVolume),
+                {weightT('home.volume', {
+                  value: formatNumber(
+                    locale,
+                    displayWeightNumber(recap.totalVolume, weightUnit),
+                  ),
                 })}
               </Text>
             </View>
@@ -1355,11 +1413,15 @@ function AppContent({
                 ? t('volume.noComparison')
                 : t('workout.vsSimilar', {
                     change: [
-                      formatNumber(locale, recap.change, {
-                        style: 'unit',
-                        unit: 'kilogram',
-                        signDisplay: 'exceptZero',
-                      }),
+                      formatNumber(
+                        locale,
+                        displayWeightNumber(recap.change, weightUnit),
+                        {
+                          style: 'unit',
+                          unit: weightUnit === 'kg' ? 'kilogram' : 'pound',
+                          signDisplay: 'exceptZero',
+                        },
+                      ),
                       ...(recap.fraction !== undefined &&
                       Number.isFinite(recap.fraction)
                         ? [
@@ -1555,19 +1617,7 @@ function AppContent({
         </View>
       ) : showOnboardingPage ? (
         <Onboarding
-          key={editingPersonalization ? 'edit' : 'first-run'}
-          state={
-            editingPersonalization
-              ? {
-                  ...onboardingState,
-                  step:
-                    onboardingState.step === 'complete'
-                      ? 'welcome'
-                      : onboardingState.step,
-                }
-              : onboardingState
-          }
-          editing={editingPersonalization}
+          state={onboardingState}
           history={data.history}
           busy={busy}
           onChange={saveOnboardingProgress}
@@ -1576,7 +1626,7 @@ function AppContent({
           onExit={() => {
             setEditingPersonalization(false);
             setAcceptingProgram(false);
-            setTab(editingPersonalization ? 'profile' : 'home');
+            setTab('home');
           }}
         />
       ) : (
@@ -1756,110 +1806,124 @@ function AppContent({
               </TabScene>
             ) : null}
             <TabScene name="profile" {...scenes}>
-              <ProfileSettings
-                homeDesign={homeDesign}
-                dockTransparency={dockGlass.value}
-                notificationTransparency={notificationGlass}
-                headerOpacity={100 - headerGlass.value}
-                onHeaderOpacityChange={(value) =>
-                  headerGlass.preview(100 - value)
-                }
-                onHeaderOpacityCommit={(value) =>
-                  headerGlass.commit(100 - value)
-                }
-                onDockTransparencyChange={dockGlass.preview}
-                onDockTransparencyCommit={dockGlass.commit}
-                account={{
-                  ...account,
-                  sync: account.historyRpc ? cloud.controls : undefined,
-                  deleteAccount: account.deleteAccount
-                    ? (id) =>
-                        account.deleteAccount!(id, async () => {
-                          if (
-                            resetInProgress.current ||
-                            backupInProgress.current
-                          )
-                            throw new Error(
-                              'Finish the current data operation first.',
-                            );
-                          return cloud.quiesce(true);
-                        })
-                    : undefined,
-                }}
-                history={data.history}
-                templates={visibleTemplates}
-                busy={busy || hiddenBusy || characterSaving}
-                version={Constants.expoConfig?.version}
-                createTemplate={(draft) => store.createTemplate(draft)}
-                updateTemplate={(templateId, draft) =>
-                  store.updateTemplate(templateId, draft)
-                }
-                deleteTemplate={(templateId) =>
-                  store.deleteTemplate(templateId)
-                }
-                duplicateTemplate={(templateId) =>
-                  store.duplicateTemplate(templateId)
-                }
-                startTemplate={startTemplate}
-                onOpenPlans={(onManage) => {
-                  setManagePlans(() => onManage);
-                  setSharingOpen(true);
-                }}
-                hideBuiltIn={(templateId) =>
-                  updateHiddenBuiltIns([...hiddenBuiltInIds, templateId])
-                }
-                restoreBuiltIn={(templateId) =>
-                  updateHiddenBuiltIns(
-                    hiddenBuiltInIds.filter((id) => id !== templateId),
-                  )
-                }
-                hiddenBuiltInIds={hiddenBuiltInIds}
-                hiddenError={hiddenError}
-                hasActiveWorkout={Boolean(data.activeWorkout)}
-                backup={{
-                  policy: localBackups.policy,
-                  settingsLoaded: localBackups.loaded,
-                  settingsBusy: localBackups.saving,
-                  settingsError: localBackups.error,
-                  automaticSupported: localBackups.supported,
-                  lastCopy: localBackups.copy
-                    ? {
-                        createdAt: localBackups.copy.createdAt,
-                        workouts: localBackups.copy.backup.summary.workouts,
-                        routines: localBackups.copy.backup.summary.routines,
-                      }
-                    : undefined,
-                  onPolicy: localBackups.savePolicy,
-                  onRetrySettings: localBackups.refresh,
-                  onImport: (backup) => backupOperation(backup, 'import'),
-                  onUseSaved: () => backupOperation(undefined, 'saved'),
-                  disabled:
-                    !ready ||
-                    !programReady ||
-                    busy ||
-                    hiddenBusy ||
-                    bodyWeightBusy ||
-                    !onboardingReady ||
-                    !hiddenReady,
-                  hasActiveWorkout: !!data.activeWorkout,
-                  onExport: () => backupOperation(undefined, 'export'),
-                  onRestore: (backup) => backupOperation(backup, 'restore'),
-                }}
-                onPersonalize={() => {
-                  if (!characterOperation.current)
-                    setEditingPersonalization(true);
-                }}
-                onResetLocalData={() => {
-                  if (characterOperation.current) return;
-                  setResetError(undefined);
-                  setConfirmReset(true);
-                }}
-              />
+              {editingPersonalization ? (
+                <Personalization
+                  answers={onboardingState.answers}
+                  region={region}
+                  busy={savingPersonalization}
+                  onClose={closePersonalization}
+                  onSave={savePersonalization}
+                />
+              ) : (
+                <ProfileSettings
+                  homeDesign={homeDesign}
+                  dockTransparency={dockGlass.value}
+                  notificationTransparency={notificationGlass}
+                  headerOpacity={100 - headerGlass.value}
+                  onHeaderOpacityChange={(value) =>
+                    headerGlass.preview(100 - value)
+                  }
+                  onHeaderOpacityCommit={(value) =>
+                    headerGlass.commit(100 - value)
+                  }
+                  onDockTransparencyChange={dockGlass.preview}
+                  onDockTransparencyCommit={dockGlass.commit}
+                  account={{
+                    ...account,
+                    sync: account.historyRpc ? cloud.controls : undefined,
+                    deleteAccount: account.deleteAccount
+                      ? (id) =>
+                          account.deleteAccount!(id, async () => {
+                            if (
+                              resetInProgress.current ||
+                              backupInProgress.current
+                            )
+                              throw new Error(
+                                'Finish the current data operation first.',
+                              );
+                            return cloud.quiesce(true);
+                          })
+                      : undefined,
+                  }}
+                  history={data.history}
+                  templates={visibleTemplates}
+                  busy={busy || hiddenBusy || characterSaving}
+                  version={Constants.expoConfig?.version}
+                  createTemplate={(draft) => store.createTemplate(draft)}
+                  updateTemplate={(templateId, draft) =>
+                    store.updateTemplate(templateId, draft)
+                  }
+                  deleteTemplate={(templateId) =>
+                    store.deleteTemplate(templateId)
+                  }
+                  duplicateTemplate={(templateId) =>
+                    store.duplicateTemplate(templateId)
+                  }
+                  startTemplate={startTemplate}
+                  onOpenPlans={(onManage) => {
+                    setManagePlans(() => onManage);
+                    setSharingOpen(true);
+                  }}
+                  hideBuiltIn={(templateId) =>
+                    updateHiddenBuiltIns([...hiddenBuiltInIds, templateId])
+                  }
+                  restoreBuiltIn={(templateId) =>
+                    updateHiddenBuiltIns(
+                      hiddenBuiltInIds.filter((id) => id !== templateId),
+                    )
+                  }
+                  hiddenBuiltInIds={hiddenBuiltInIds}
+                  hiddenError={hiddenError}
+                  hasActiveWorkout={Boolean(data.activeWorkout)}
+                  backup={{
+                    policy: localBackups.policy,
+                    settingsLoaded: localBackups.loaded,
+                    settingsBusy: localBackups.saving,
+                    settingsError: localBackups.error,
+                    automaticSupported: localBackups.supported,
+                    lastCopy: localBackups.copy
+                      ? {
+                          createdAt: localBackups.copy.createdAt,
+                          workouts: localBackups.copy.backup.summary.workouts,
+                          routines: localBackups.copy.backup.summary.routines,
+                        }
+                      : undefined,
+                    onPolicy: localBackups.savePolicy,
+                    onRetrySettings: localBackups.refresh,
+                    onImport: (backup) => backupOperation(backup, 'import'),
+                    onUseSaved: () => backupOperation(undefined, 'saved'),
+                    disabled:
+                      !ready ||
+                      !programReady ||
+                      busy ||
+                      hiddenBusy ||
+                      bodyWeightBusy ||
+                      !onboardingReady ||
+                      !hiddenReady,
+                    hasActiveWorkout: !!data.activeWorkout,
+                    onExport: () => backupOperation(undefined, 'export'),
+                    onRestore: (backup) => backupOperation(backup, 'restore'),
+                  }}
+                  onPersonalize={() => {
+                    if (!characterOperation.current && !onboardingLoadFailed)
+                      setEditingPersonalization(true);
+                  }}
+                  onResetLocalData={() => {
+                    if (characterOperation.current) return;
+                    setResetError(undefined);
+                    setConfirmReset(true);
+                  }}
+                />
+              )}
             </TabScene>
           </View>
           <Dock
             active={tab}
-            onChange={(next) => setTab(next, true)}
+            onChange={(next) => {
+              if (next === 'profile' && tab === 'profile')
+                closePersonalization();
+              setTab(next, true);
+            }}
             onHeightChange={setDockSpace}
             transparency={dockGlass.value}
           />
@@ -1893,7 +1957,7 @@ function AppContent({
     >
       <HeaderTransparency.Provider value={headerGlass.value}>
         <ScrollReturnTransparency.Provider value={dockGlass.value}>
-          {content}
+          <WeightUnitsProvider unit={weightUnit}>{content}</WeightUnitsProvider>
         </ScrollReturnTransparency.Provider>
       </HeaderTransparency.Provider>
     </ExerciseCharacterProvider>

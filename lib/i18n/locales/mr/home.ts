@@ -29,7 +29,7 @@ export default {
   'home.local': ' · स्थानिकरीत्या जतन',
   'home.totalVolume': 'एकूण प्रशिक्षण भार',
   'home.tonnes': '{{value}} टन',
-  'home.kilograms': '{{value}} किलो',
+  'home.kilograms': '{{value}} {{weightUnit}}',
   'home.week': 'तुमचा आठवडा',
   'home.workouts': {
     one: '{{count, number}} व्यायाम सत्र',
@@ -40,7 +40,7 @@ export default {
   'home.day': '{{date}}: {{completed}}',
   'home.dayToday': '{{date}}: {{completed}}, आज',
   'home.last': 'मागील व्यायाम सत्र',
-  'home.volume': 'प्रशिक्षण भार {{value}} किलो',
+  'home.volume': 'प्रशिक्षण भार {{value}} {{weightUnit}}',
   'home.empty':
     'अद्याप पूर्ण झालेले सत्र नाही. अलीकडील प्रशिक्षण पाहण्यासाठी एक सत्र पूर्ण करा.',
   'home.templates': 'व्यायाम सत्रांचे नमुने',
