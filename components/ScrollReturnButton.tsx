@@ -1,3 +1,4 @@
+import { KeyboardControlsInset } from './KeyboardControlsContext';
 import {
   createThemedStyles,
   useAppColors,
@@ -33,7 +34,8 @@ export function ScrollReturnButton({
   const s = useStyles();
   const { t } = useLocalization();
   const colors = useAppColors();
-  if (!control.visible || disabled) return null;
+  const keyboardInset = useContext(KeyboardControlsInset);
+  if (!control.visible || disabled || keyboardInset > 0) return null;
   return (
     <SafeAreaView
       pointerEvents="box-none"

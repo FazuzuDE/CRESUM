@@ -19,31 +19,10 @@ import { BrandHeader } from './BrandHeader';
 import { AppPicker } from './AppPicker';
 import { WheelPickerSheet } from './WheelPickerSheet';
 import { GlassMaterial } from './GlassMaterial';
-import { DockSpace } from './DockSpace';
-import {
-  FloatingGlassButton,
-  FLOATING_GLASS_BUTTON_SIZE,
-} from './ScrollReturnButton';
-import Svg, { Path } from 'react-native-svg';
 import { useReducedTransparency } from './useReducedTransparency';
 
-import {
-  useContext,
-  useEffect,
-  useMemo,
-  useRef,
-  useState,
-  type ComponentRef,
-  type ReactNode,
-} from 'react';
-import {
-  Pressable,
-  Keyboard,
-  Platform,
-  View,
-  type KeyboardEvent,
-  type LayoutRectangle,
-} from 'react-native';
+import { useEffect, useMemo, useState, type ReactNode } from 'react';
+import { Pressable, Keyboard, Platform, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { ExerciseEquipmentRow } from './ExerciseEquipmentRow';
 import { ExerciseEquipmentSheet } from './ExerciseEquipmentSheet';
@@ -120,40 +99,6 @@ export function ExerciseLibrary({
   const [gobletId, setGobletId] = useState<string>();
   const [gobletEquipmentOpen, setGobletEquipmentOpen] = useState(false);
   const [query, setQuery] = useState('');
-  const [searchFocused, setSearchFocused] = useState(false);
-  const listFrame = useRef<ComponentRef<typeof View>>(null);
-  const [listLayout, setListLayout] = useState<LayoutRectangle>();
-  const dockSpace = useContext(DockSpace);
-  const [keyboardTop, setKeyboardTop] = useState<number>();
-  const [keyboardOverlap, setKeyboardOverlap] = useState(0);
-  useEffect(() => {
-    if (!visible || Platform.OS === 'web') return;
-    const show = (event: KeyboardEvent) =>
-      setKeyboardTop(event.endCoordinates.screenY);
-    const hide = () => setKeyboardTop(undefined);
-    const subscriptions = [
-      Keyboard.addListener('keyboardDidShow', show),
-      Keyboard.addListener('keyboardDidHide', hide),
-    ];
-    if (Platform.OS === 'ios') {
-      subscriptions.push(
-        Keyboard.addListener('keyboardWillChangeFrame', show),
-        Keyboard.addListener('keyboardWillHide', hide),
-      );
-    }
-    return () => subscriptions.forEach((subscription) => subscription.remove());
-  }, [visible]);
-  useEffect(() => {
-    if (!visible || !searchFocused || keyboardTop === undefined) return;
-    let active = true;
-    // Measure in window coordinates so native sheets use their own bottom edge.
-    listFrame.current?.measureInWindow((_x, y, _width, height) => {
-      if (active) setKeyboardOverlap(Math.max(0, y + height - keyboardTop));
-    });
-    return () => {
-      active = false;
-    };
-  }, [keyboardTop, listLayout, searchFocused, visible]);
   const [muscle, setMuscle] = useState<MuscleId>();
   const [equipment, setEquipment] = useState<EquipmentId>();
   const [filterDraft, setFilterDraft] = useState<{
@@ -205,9 +150,6 @@ export function ExerciseLibrary({
 
   useEffect(() => {
     if (!visible) {
-      setSearchFocused(false);
-      setKeyboardTop(undefined);
-      setKeyboardOverlap(0);
       setDetailAddition(undefined);
       setGobletId(undefined);
       setGobletEquipmentOpen(false);
@@ -296,25 +238,9 @@ export function ExerciseLibrary({
     );
   };
 
-  const keyboardButtonVisible =
-    visible &&
-    searchFocused &&
-    keyboardTop !== undefined &&
-    !guide &&
-    !overlay &&
-    !filterDraft &&
-    !gobletEquipmentOpen;
-  const keyboardButtonBottom = Math.max(
-    keyboardOverlap,
-    presentation === 'page' ? dockSpace : 0,
-  );
-
   const content = (
     <SafeAreaView edges={[]} style={s.sheet}>
       <View
-        ref={listFrame}
-        collapsable={false}
-        onLayout={(event) => setListLayout(event.nativeEvent.layout)}
         style={s.libraryContent}
         accessibilityElementsHidden={Boolean(overlay)}
         importantForAccessibility={overlay ? 'no-hide-descendants' : undefined}
@@ -322,14 +248,6 @@ export function ExerciseLibrary({
         <AppFlatList
           safeAreaEdges={['top', 'left', 'right']}
           dockAware={presentation === 'page'}
-          hideScrollReturn={keyboardButtonVisible}
-          ListFooterComponent={
-            keyboardButtonVisible ? (
-              <View
-                style={{ height: keyboardOverlap + FLOATING_GLASS_BUTTON_SIZE }}
-              />
-            ) : undefined
-          }
           fixedHeader={
             <BrandHeader
               back={{
@@ -364,12 +282,6 @@ export function ExerciseLibrary({
                 accessibilityLabel={t('library.searchLabel')}
                 value={query}
                 onChangeText={setQuery}
-                onFocus={() => {
-                  setSearchFocused(true);
-                  const frame = Keyboard.metrics?.();
-                  if (frame) setKeyboardTop(frame.screenY);
-                }}
-                onBlur={() => setSearchFocused(false)}
                 onSubmitEditing={Keyboard.dismiss}
                 placeholder={t('library.searchPlaceholder')}
                 placeholderTextColor={colors.textTertiary}
@@ -497,21 +409,6 @@ export function ExerciseLibrary({
             );
           }}
         />
-        {keyboardButtonVisible ? (
-          <View
-            style={[
-              s.keyboardButton,
-              { bottom: spacing.sm + keyboardButtonBottom },
-            ]}
-          >
-            <FloatingGlassButton
-              accessibilityLabel={t('library.hideKeyboard')}
-              onPress={Keyboard.dismiss}
-            >
-              <KeyboardOffIcon color={colors.textPrimary} />
-            </FloatingGlassButton>
-          </View>
-        ) : null}
       </View>
       {overlay ? <View style={s.overlay}>{overlay}</View> : null}
       {visible && filterDraft ? (
@@ -592,21 +489,6 @@ export function ExerciseLibrary({
   );
 }
 
-function KeyboardOffIcon({ color }: { color: string }) {
-  return (
-    <Svg width={24} height={24} viewBox="0 0 24 24" accessible={false}>
-      <Path
-        d="M3 8v9a2 2 0 0 0 2 2h13M7 6h12a2 2 0 0 1 2 2v8M7 11h.01m3 0h.01m4 0h.01m3 0h.01M8 15h7M3 3l18 18"
-        fill="none"
-        stroke={color}
-        strokeWidth={1.75}
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-    </Svg>
-  );
-}
-
 function LibraryRowSpacer() {
   return <View style={{ height: spacing.sm }} />;
 }
@@ -658,7 +540,6 @@ const useStyles = createThemedStyles((colors) => ({
     backgroundColor: colors.background,
   },
   libraryContent: { flex: 1 },
-  keyboardButton: { position: 'absolute', right: spacing.md },
   overlay: {
     position: 'absolute',
     top: 0,
