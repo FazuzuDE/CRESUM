@@ -234,7 +234,7 @@ it('shows all four names and explains the two unavailable surface regions', () =
   act(() => v.unmount());
 });
 
-it('shows the Face Pull upper-body preview and lists unsupported middle-trapezius coverage honestly', () => {
+it('shows the full Face Pull atlas with standard highlights in both modes', () => {
   let v: any;
   act(() => {
     v = create(
@@ -242,7 +242,8 @@ it('shows the Face Pull upper-body preview and lists unsupported middle-trapeziu
     );
   });
   const compact = v.root.findByType(MuscleMap);
-  expect(compact.props.focusShoulders).toBe(true);
+  expect(compact.findAllByType(Svg)).toHaveLength(1);
+  expect(compact.findByType(Svg).props.viewBox).toBe('40 0 1232 1199');
   expect(copy(v)).toContain('Rhomboids');
   expect(copy(v)).toContain('Middle trapezius · Infraspinatus · Biceps');
   expect(copy(v)).toContain('beneath trapezius');
@@ -271,14 +272,29 @@ it('shows the Face Pull upper-body preview and lists unsupported middle-trapeziu
         (item: any) => item.props.testID === `anatomical-region-${id}`,
       );
       expect(path?.props.fill).toBe(palettes.light[color]);
-      if (id.startsWith('upper-back-projection'))
-        expect(path?.props.strokeDasharray).toEqual([4, 3]);
+      expect(path?.props.strokeDasharray).toBeUndefined();
     }
   };
   hasActiveRegion(compact);
   press(v, 'Muscle details for Cable Rope Face Pull');
   const [, expanded] = v.root.findAllByType(MuscleMap);
-  expect(expanded.props.focusShoulders).toBeUndefined();
+  expect(expanded.findByType(Svg).props.viewBox).toBe(
+    compact.findByType(Svg).props.viewBox,
+  );
   hasActiveRegion(expanded);
+  act(() => v.unmount());
+});
+
+it('shows the illustrated fixed Face Pull rope in Technique', () => {
+  let v: any;
+  act(() => {
+    v = create(
+      <ExerciseTechnique
+        exercise={findExercise('cable-rope-face-pull')!}
+        onClose={() => {}}
+      />,
+    );
+  });
+  expect(copy(v)).toContain('Rope');
   act(() => v.unmount());
 });

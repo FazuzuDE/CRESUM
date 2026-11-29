@@ -8,6 +8,7 @@ type EquipmentLabelKey = Extract<
   | 'equipment.handle'
   | 'equipment.accessories'
   | 'equipment.compact'
+  | 'equipment.rope'
   | 'equipment.vHandle'
   | 'equipment.wideBar'
   | 'equipment.closeNeutral'
@@ -89,6 +90,12 @@ export function equipmentPolicyFor(
           nameKey: 'catalog.equipment.kettlebell',
         },
       ],
+    };
+  if (id === 'cable-rope-face-pull')
+    return {
+      label: 'equipment.handle',
+      requirement: 'required',
+      choices: [{ id: 'rope', variantId: id, nameKey: 'equipment.rope' }],
     };
   if (id === 'seated-cable-row-close-neutral-v-handle')
     return {

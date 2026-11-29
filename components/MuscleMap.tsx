@@ -43,10 +43,6 @@ const hipBounds: Record<(typeof views)[number], Bounds> = {
   front: [207, 375, 320, 380],
   back: [778, 375, 320, 380],
 };
-const shoulderBounds: Record<(typeof views)[number], Bounds> = {
-  front: [122, 0, 492, 425],
-  back: [693, 0, 492, 425],
-};
 const percent = (ratio: number): `${number}%` => `${ratio * 100}%`;
 const regions = anatomicalRegions.filter((region) => region.groupId !== null);
 
@@ -67,31 +63,22 @@ export function MuscleMap({
   height = muscleMapPresentation.height,
   fullWidth = false,
   focusHips = false,
-  focusShoulders = false,
   ...data
 }: MuscleMapData & {
   height?: number;
   fullWidth?: boolean;
   focusHips?: boolean;
-  focusShoulders?: boolean;
 }) {
   const s = useStyles();
   const { t } = useLocalization();
-  const pairedBounds = focusHips
-    ? hipBounds
-    : focusShoulders
-      ? shoulderBounds
-      : undefined;
+  const pairedBounds = focusHips ? hipBounds : undefined;
   const aspect = pairedBounds
     ? (pairedBounds.front[2] * 2) / pairedBounds.front[3]
     : atlasAspect;
   return (
     <View style={[s.atlas, !fullWidth && { maxWidth: height * aspect }]}>
       {pairedBounds ? (
-        <View
-          style={s.paired}
-          testID={focusHips ? 'muscle-hip-detail' : 'muscle-shoulder-detail'}
-        >
+        <View style={s.paired} testID="muscle-hip-detail">
           {views.map((view) => (
             <MuscleMapCanvas
               key={view}
@@ -363,24 +350,6 @@ function MuscleMapCanvas({
                   }
                   fill={highlights[level].fill}
                   opacity={highlights[level].opacity}
-                  stroke={
-                    patch.representation ===
-                    'schematic-projection-beneath-trapezius'
-                      ? highlights[level].fill
-                      : undefined
-                  }
-                  strokeWidth={
-                    patch.representation ===
-                    'schematic-projection-beneath-trapezius'
-                      ? 2
-                      : undefined
-                  }
-                  strokeDasharray={
-                    patch.representation ===
-                    'schematic-projection-beneath-trapezius'
-                      ? [4, 3]
-                      : undefined
-                  }
                   onPress={
                     parent && onSelect ? () => onSelect(parent) : undefined
                   }

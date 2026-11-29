@@ -125,7 +125,6 @@ export function ExerciseMuscles({ exercise }: { exercise: LibraryExercise }) {
             muscles={muscles}
             regional={regional}
             focusHips={exercise.id === 'machine-hip-abduction'}
-            focusShoulders={exercise.id === 'cable-rope-face-pull'}
             height={muscleMapPresentation.compactHeight}
           />
         </View>
