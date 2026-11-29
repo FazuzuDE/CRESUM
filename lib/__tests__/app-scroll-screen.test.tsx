@@ -216,3 +216,37 @@ it('keeps the standard dock header inset during interim native layout events', (
     act(() => view.unmount());
   }
 });
+
+it('keeps the down arrow headed to the final row as the virtualized list measures more content', () => {
+  let view!: ReturnType<typeof create>;
+  const rows = Array.from({ length: 100 }, (_, index) => String(index));
+  act(() => {
+    view = create(
+      <AppFlatList
+        data={rows}
+        renderItem={({ item }) => <Text>{item}</Text>}
+      />,
+    );
+  });
+  try {
+    const list = view.root.findByType(FlatList);
+    const jump = jest
+      .spyOn(list.instance, 'scrollToOffset')
+      .mockImplementation(() => {});
+    act(() =>
+      list.props.onLayout({ nativeEvent: { layout: { height: 400 } } }),
+    );
+    act(() => list.props.onContentSizeChange(320, 1400));
+    act(() => view.root.findAll(isPressable)[0].props.onPress());
+    expect(jump).toHaveBeenLastCalledWith({ offset: 1000, animated: true });
+    act(() => list.props.onContentSizeChange(320, 3900));
+    act(() => list.props.onContentSizeChange(320, 9900));
+    expect(jump).toHaveBeenNthCalledWith(2, { offset: 3500, animated: true });
+    expect(jump).toHaveBeenNthCalledWith(3, { offset: 9500, animated: true });
+    act(() => list.props.onScrollBeginDrag({}));
+    act(() => list.props.onContentSizeChange(320, 10100));
+    expect(jump).toHaveBeenCalledTimes(3);
+  } finally {
+    act(() => view.unmount());
+  }
+});

@@ -2,6 +2,7 @@ import {
   createElement,
   isValidElement,
   useContext,
+  useLayoutEffect,
   useRef,
   type ComponentType,
 } from 'react';
@@ -36,9 +37,14 @@ export function AppFlatList<T>({
   const dockSpace = useContext(DockSpace);
   const bottomOverlay = dockAware ? dockSpace : 0;
   const ref = useRef<FlatList<T>>(null);
-  const control = useScrollReturn((offset, animated) =>
-    ref.current?.scrollToOffset({ offset, animated }),
+  const control = useScrollReturn(
+    (offset, animated) => ref.current?.scrollToOffset({ offset, animated }),
+    !props.getItemLayout,
   );
+  const cancelEndJump = control.cancelEndJump;
+  useLayoutEffect(() => {
+    cancelEndJump();
+  }, [cancelEndJump, props.data, hideScrollReturn, props.scrollEnabled]);
   return (
     <BackSwipeBoundary style={[{ flex: 1 }, style]}>
       <FlatList
@@ -91,6 +97,7 @@ export function AppFlatList<T>({
           onScroll?.(event);
         }}
         onScrollBeginDrag={(event) => {
+          control.cancelEndJump();
           control.reset();
           onScrollBeginDrag?.(event);
         }}

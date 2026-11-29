@@ -4830,3 +4830,9 @@ Show the down arrow at the start of scrollable vertical content and the up
 arrow after scrolling. Tapping down advances up to one viewport. Give the
 equipment catalog and equipment chooser a bounded sheet height so their
 scrollable rows have space on iOS and Android.
+
+## 2026-11-29 — Down arrow reaches the end
+
+The shared down arrow moves to the end of the current vertical page in one tap,
+regardless of length. Virtualized lists follow newly measured rows during the
+jump. Manual scrolling cancels that jump. Up-arrow behavior is unchanged.
