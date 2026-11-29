@@ -1,4 +1,27 @@
 export default {
+  'guide.cable-rope-pull-through.checks.0': 'Controle a volta.',
+  'guide.cable-rope-pull-through.mistakes.0': 'Evite usar impulso.',
+  'guide.standing-cable-wood-chop-high-to-low.checks.0': 'Controle a volta.',
+  'guide.standing-cable-wood-chop-high-to-low.mistakes.0':
+    'Evite usar impulso.',
+  'guide.standing-dual-cable-reverse-fly.checks.0': 'Controle a volta.',
+  'guide.standing-dual-cable-reverse-fly.mistakes.0': 'Evite usar impulso.',
+  'guide.standing-dual-cable-reverse-fly.scope': 'crucifixo inverso na polia',
+  'guide.standing-dual-cable-reverse-fly.setup.0':
+    'Fique de frente para as polias na altura dos ombros e segure a alça oposta em cada mão.',
+  'guide.standing-dual-cable-reverse-fly.movement.0':
+    'Abra os braços sem mudar a leve flexão dos cotovelos. Não encolha os ombros e volte devagar.',
+  'guide.standing-cable-wood-chop-high-to-low.scope':
+    'lenhador na polia de cima para baixo',
+  'guide.standing-cable-wood-chop-high-to-low.setup.0':
+    'Fique de lado para a polia alta e segure uma alça com as duas mãos.',
+  'guide.standing-cable-wood-chop-high-to-low.movement.0':
+    'Gire o tronco e puxe na diagonal do ombro próximo ao quadril oposto. Mantenha os cotovelos levemente flexionados, volte com controle e troque de lado.',
+  'guide.cable-rope-pull-through.scope': 'pull through na polia',
+  'guide.cable-rope-pull-through.setup.0':
+    'Fique de costas para a polia baixa e segure uma ponta da corda em cada mão.',
+  'guide.cable-rope-pull-through.movement.0':
+    'Leve o quadril para trás, flexione levemente os joelhos e mantenha a coluna neutra. Estenda o quadril sem se inclinar para trás e volte devagar.',
   'guide.cable-rope-face-pull.scope':
     'Puxada em pé para o rosto com corda na polia.',
   'guide.cable-rope-face-pull.setup.0':

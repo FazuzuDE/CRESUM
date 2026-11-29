@@ -1,4 +1,6 @@
 export default {
+  'catalog.muscle.gluteus-maximus': 'Büyük kalça kası',
+  'catalog.muscle.external-obliques': 'Dış oblik karın kasları',
   'catalog.muscle.rhomboids': 'Romboid kaslar',
   'catalog.muscle.trapezius-middle': 'Orta trapez kası',
   'catalog.muscle.infraspinatus': 'İnfraspinatus',

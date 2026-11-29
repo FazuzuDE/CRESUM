@@ -3,6 +3,21 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-dual-cable-reverse-fly': [
+      'croce inversa ai cavi',
+      'aperture inverse ai cavi',
+      'reverse fly ai cavi',
+    ],
+    'standing-cable-wood-chop-high-to-low': [
+      'woodchop al cavo alto',
+      'rotazione diagonale al cavo alto',
+      'rotazioni diagonali al cavo alto',
+    ],
+    'cable-rope-pull-through': [
+      'pull-through con corda',
+      'estensione dell’anca al cavo basso',
+      'estensioni dell’anca con corda',
+    ],
     'cable-rope-face-pull': [
       'Face pull',
       'Face pull ai cavi',

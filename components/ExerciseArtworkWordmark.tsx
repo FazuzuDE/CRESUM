@@ -1,6 +1,10 @@
 import Svg, { Path } from 'react-native-svg';
 import { View, type DimensionValue } from 'react-native';
 import { BrandWordmark, brandWordmarkPath } from './BrandWordmark';
+import {
+  resolvePilotWordmark,
+  type PilotPhase,
+} from '@/lib/exercise-pilot-wordmark';
 import type { AssetModel } from '@/lib/exercise-variant-model';
 
 const artworkPlacements: Readonly<
@@ -32,10 +36,34 @@ const facePullOverlay = {
 export function ExerciseArtworkWordmark({
   imageKey,
   model = 'male',
+  phase = 'start',
 }: {
   imageKey: string;
   model?: AssetModel;
+  phase?: PilotPhase;
 }) {
+  const pilot = resolvePilotWordmark(imageKey, model, phase);
+  if (pilot)
+    return (
+      <View
+        pointerEvents="none"
+        accessibilityElementsHidden
+        importantForAccessibility="no-hide-descendants"
+        style={facePullOverlay}
+      >
+        <Svg width="100%" height="100%" viewBox="0 0 1 1">
+          <Path
+            d={brandWordmarkPath}
+            transform={`matrix(${pilot.matrixNormalized.join(' ')})`}
+            fill="none"
+            stroke="#253239"
+            strokeWidth={3.7}
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+        </Svg>
+      </View>
+    );
   if (imageKey === 'cable-rope-face-pull')
     return (
       <View

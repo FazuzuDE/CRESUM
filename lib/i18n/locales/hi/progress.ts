@@ -1,4 +1,6 @@
 export default {
+  'catalog.muscle.gluteus-maximus': 'बड़ी नितंब मांसपेशी',
+  'catalog.muscle.external-obliques': 'पेट की बाहरी तिरछी मांसपेशियाँ',
   'catalog.muscle.rhomboids': 'रॉम्बॉइड मांसपेशियाँ',
   'catalog.muscle.trapezius-middle': 'ट्रैपेज़ियस का मध्य भाग',
   'catalog.muscle.infraspinatus': 'इन्फ्रास्पाइनेटस मांसपेशी',

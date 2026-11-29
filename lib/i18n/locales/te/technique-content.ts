@@ -1,4 +1,26 @@
 export default {
+  'guide.cable-rope-pull-through.checks.0': 'తిరిగి వచ్చే కదలికను నియంత్రించండి.',
+  'guide.cable-rope-pull-through.mistakes.0': 'ఒక్కసారిగా లాగవద్దు.',
+  'guide.standing-cable-wood-chop-high-to-low.checks.0':
+    'తిరిగి వచ్చే కదలికను నియంత్రించండి.',
+  'guide.standing-cable-wood-chop-high-to-low.mistakes.0': 'ఒక్కసారిగా లాగవద్దు.',
+  'guide.standing-dual-cable-reverse-fly.checks.0': 'తిరిగి వచ్చే కదలికను నియంత్రించండి.',
+  'guide.standing-dual-cable-reverse-fly.mistakes.0': 'ఒక్కసారిగా లాగవద్దు.',
+  'guide.standing-dual-cable-reverse-fly.scope': 'కేబుల్ రివర్స్ ఫ్లై',
+  'guide.standing-dual-cable-reverse-fly.setup.0':
+    'భుజాల ఎత్తులో ఉన్న పుల్లీలకు ఎదురుగా నిలబడి, ప్రతి చేత్తో ఎదురువైపు హ్యాండిల్‌ను పట్టుకోండి.',
+  'guide.standing-dual-cable-reverse-fly.movement.0':
+    'మోచేతుల స్వల్ప వంపును ఉంచి చేతులను పక్కలకు తెరవండి. భుజాలను పైకి ఎత్తకుండా నెమ్మదిగా తిరిగి రండి.',
+  'guide.standing-cable-wood-chop-high-to-low.scope': 'పై నుంచి కిందికి కేబుల్ వుడ్ చాప్',
+  'guide.standing-cable-wood-chop-high-to-low.setup.0':
+    'ఎత్తైన పుల్లీకి పక్కగా నిలబడి, ఒక హ్యాండిల్‌ను రెండు చేతులతో పట్టుకోండి.',
+  'guide.standing-cable-wood-chop-high-to-low.movement.0':
+    'మొండెం తిప్పుతూ దగ్గరి భుజం నుంచి ఎదురువైపు తుంటి వరకు వాలుగా లాగండి. మోచేతులను కొద్దిగా వంచి నియంత్రణతో తిరిగి వచ్చి, వైపు మార్చండి.',
+  'guide.cable-rope-pull-through.scope': 'కేబుల్ పుల్ త్రూ',
+  'guide.cable-rope-pull-through.setup.0':
+    'తక్కువ పుల్లీకి వెనుక తిరిగి నిలబడి, ప్రతి చేతిలో తాడు ఒక చివర పట్టుకోండి.',
+  'guide.cable-rope-pull-through.movement.0':
+    'మోకాళ్లను కొద్దిగా వంచి, నడుము సహజంగా ఉంచుతూ తుంటిని వెనక్కి తీసుకెళ్లండి. వెనక్కి వాలకుండా తుంటిని నిటారుచేసి, నెమ్మదిగా తిరిగి రండి.',
   'guide.cable-rope-face-pull.scope':
     'కేబుల్ యంత్రం ముందు నిలబడి తాడును ముఖం వైపు లాగే వ్యాయామం.',
   'guide.cable-rope-face-pull.setup.0':

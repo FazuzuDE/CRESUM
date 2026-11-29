@@ -1,4 +1,8 @@
 export default {
+  'catalog.exercise.standing-dual-cable-reverse-fly': 'Reverse Fly am Kabelzug',
+  'catalog.exercise.standing-cable-wood-chop-high-to-low':
+    'Holzhacker am Kabelzug von oben nach unten',
+  'catalog.exercise.cable-rope-pull-through': 'Kabelzug-Pull-through',
   'catalog.exercise.cable-rope-face-pull': 'Face Pull am Kabelzug mit Seil',
   'catalog.exercise.upright-stationary-bike': 'Aufrechtes Fahrradergometer',
   'catalog.exercise.treadmill-walking': 'Gehen auf dem Laufband',

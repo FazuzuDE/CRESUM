@@ -131,6 +131,18 @@ const femalePairs: Readonly<
     }
   >
 > = {
+  'standing-dual-cable-reverse-fly': {
+    start: require('../assets/exercises/standing-dual-cable-reverse-fly/female/start.webp'),
+    finish: require('../assets/exercises/standing-dual-cable-reverse-fly/female/finish.webp'),
+  },
+  'standing-cable-wood-chop-high-to-low': {
+    start: require('../assets/exercises/standing-cable-wood-chop-high-to-low/female/start.webp'),
+    finish: require('../assets/exercises/standing-cable-wood-chop-high-to-low/female/finish.webp'),
+  },
+  'cable-rope-pull-through': {
+    start: require('../assets/exercises/cable-rope-pull-through/female/start.webp'),
+    finish: require('../assets/exercises/cable-rope-pull-through/female/finish.webp'),
+  },
   'upright-stationary-bike': {
     start: require('../assets/exercises/upright-stationary-bike/female/start.webp'),
     finish: require('../assets/exercises/upright-stationary-bike/female/finish.webp'),
@@ -627,6 +639,21 @@ export function resolveExerciseArtwork(
   if (variantId === 'kettlebell-swing') return kettlebellSwingPair[phase];
   if (variantId === 'machine-hip-adduction') return hipAdductionPair[phase];
   if (variantId === 'cable-rope-face-pull') return cableRopeFacePullPair[phase];
+  if (variantId === 'standing-dual-cable-reverse-fly')
+    return {
+      start: require('../assets/exercises/standing-dual-cable-reverse-fly/start.webp'),
+      finish: require('../assets/exercises/standing-dual-cable-reverse-fly/finish.webp'),
+    }[phase];
+  if (variantId === 'standing-cable-wood-chop-high-to-low')
+    return {
+      start: require('../assets/exercises/standing-cable-wood-chop-high-to-low/start.webp'),
+      finish: require('../assets/exercises/standing-cable-wood-chop-high-to-low/finish.webp'),
+    }[phase];
+  if (variantId === 'cable-rope-pull-through')
+    return {
+      start: require('../assets/exercises/cable-rope-pull-through/start.webp'),
+      finish: require('../assets/exercises/cable-rope-pull-through/finish.webp'),
+    }[phase];
   if (variantId === 'machine-hack-squat') return machineHackSquatPair[phase];
   if (variantId === 'machine-hip-abduction') return hipAbductionPair[phase];
   if (variantId === 'seated-calf-raise') return seatedCalfPair[phase];
@@ -705,6 +732,12 @@ export function resolveExerciseArtwork(
 export function resolveAttachmentArtwork(
   variantId: string,
 ): ImageSourcePropType | null {
+  if (variantId === 'standing-dual-cable-reverse-fly')
+    return require('../assets/equipment/single-d-handle.webp');
+  if (variantId === 'standing-cable-wood-chop-high-to-low')
+    return require('../assets/equipment/single-d-handle.webp');
+  if (variantId === 'cable-rope-pull-through')
+    return require('../assets/equipment/triceps-rope.webp');
   if (variantId === 'cable-rope-face-pull')
     return require('../assets/equipment/triceps-rope.webp');
   if (variantId === ergonomic) return attachment;

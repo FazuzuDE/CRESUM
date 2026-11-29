@@ -3,6 +3,24 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-dual-cable-reverse-fly': [
+      'cable reverse fly',
+      'cable reverse flies',
+      'reverse cable flyes',
+      'rear delt cable fly',
+    ],
+    'standing-cable-wood-chop-high-to-low': [
+      'high-to-low cable wood chop',
+      'cable wood chops',
+      'cable woodchopper high to low',
+      'high cable chop',
+    ],
+    'cable-rope-pull-through': [
+      'cable rope pull-through',
+      'cable pull through',
+      'cable pull-throughs',
+      'rope hip hinge',
+    ],
     'cable-rope-face-pull': [
       'Face Pull',
       'Rope Face Pull',

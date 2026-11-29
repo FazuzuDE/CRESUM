@@ -34,6 +34,9 @@ describe('canonical exercise metadata', () => {
               'machine-hip-abduction',
               'machine-hack-squat',
               'cable-rope-face-pull',
+              'cable-rope-pull-through',
+              'standing-cable-wood-chop-high-to-low',
+              'standing-dual-cable-reverse-fly',
               'hanging-straight-leg-raise',
             ].includes(id),
         )

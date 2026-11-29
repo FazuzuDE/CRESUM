@@ -1,4 +1,6 @@
 export default {
+  'catalog.muscle.gluteus-maximus': 'Grande gluteo',
+  'catalog.muscle.external-obliques': 'Obliqui esterni dell’addome',
   'catalog.muscle.rhomboids': 'Romboidi',
   'catalog.muscle.trapezius-middle': 'Trapezio medio',
   'catalog.muscle.infraspinatus': 'Infraspinato',

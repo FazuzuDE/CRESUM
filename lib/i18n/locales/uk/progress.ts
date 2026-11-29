@@ -1,4 +1,6 @@
 export default {
+  'catalog.muscle.gluteus-maximus': 'Великий сідничний м’яз',
+  'catalog.muscle.external-obliques': 'Зовнішні косі м’язи живота',
   'catalog.muscle.rhomboids': 'Ромбоподібні м’язи',
   'catalog.muscle.trapezius-middle': 'Середня частина трапецієподібного м’яза',
   'catalog.muscle.infraspinatus': 'Підостьовий м’яз',

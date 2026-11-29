@@ -2,6 +2,17 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-dual-cable-reverse-fly': [
+      '滑輪反飛鳥',
+      '雙滑輪反向飛鳥',
+      '滑輪後三角飛鳥',
+    ],
+    'standing-cable-wood-chop-high-to-low': [
+      '滑輪伐木由上往下',
+      '高位滑輪斜拉',
+      '高到低纜繩砍木',
+    ],
+    'cable-rope-pull-through': ['滑輪拉穿', '胯下滑輪拉', '低位滑輪髖伸'],
     'cable-rope-face-pull': [
       '面拉',
       '拉繩面拉',

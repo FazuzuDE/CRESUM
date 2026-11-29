@@ -3,6 +3,21 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-dual-cable-reverse-fly': [
+      'odwrotnych rozpiętek na wyciągu',
+      'odwrotna rozpiętka na bramie',
+      'tył barków na bramie',
+    ],
+    'standing-cable-wood-chop-high-to-low': [
+      'drwala na wyciągu górnym',
+      'skręty tułowia po skosie na wyciągu górnym',
+      'woodchop na wyciągu górnym',
+    ],
+    'cable-rope-pull-through': [
+      'pull-through z liną',
+      'przeciąganie liny między nogami',
+      'wyprosty bioder z liną na wyciągu',
+    ],
     'cable-rope-face-pull': [
       'Face pull',
       'Przyciąganie linki do twarzy',

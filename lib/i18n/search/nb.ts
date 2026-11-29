@@ -2,6 +2,21 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-dual-cable-reverse-fly': [
+      'reverse flyes i kabel',
+      'omvendte flyes i kabel',
+      'bakside skuldre med kabel',
+    ],
+    'standing-cable-wood-chop-high-to-low': [
+      'høy til lav cable chop',
+      'diagonalt trekk fra høy trinse',
+      'wood chops ovenfra og ned',
+    ],
+    'cable-rope-pull-through': [
+      'pull through med tau',
+      'hofteekstensjon med tau i kabel',
+      'trekk tauet mellom beina',
+    ],
     'cable-rope-face-pull': [
       'Facepull',
       'Tautrekk mot ansiktet',

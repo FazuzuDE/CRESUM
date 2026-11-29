@@ -3,6 +3,21 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-dual-cable-reverse-fly': [
+      'Reverse Flys am Kabelzug',
+      'Kabelzug-Reverse-Flys',
+      'hintere Schulter am Kabelzug',
+    ],
+    'standing-cable-wood-chop-high-to-low': [
+      'Holzhackerübung am Kabelzug',
+      'hoher Cable Woodchop',
+      'diagonale Kabelzüge von oben',
+    ],
+    'cable-rope-pull-through': [
+      'Pull-throughs am Kabelzug',
+      'Kabelzug Pullthrough',
+      'Hüftstrecken mit Seilzug',
+    ],
     'cable-rope-face-pull': [
       'Facepull',
       'Seilzug zum Gesicht',

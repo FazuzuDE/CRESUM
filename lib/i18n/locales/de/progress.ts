@@ -1,4 +1,6 @@
 export default {
+  'catalog.muscle.gluteus-maximus': 'Großer Gesäßmuskel',
+  'catalog.muscle.external-obliques': 'Äußere schräge Bauchmuskeln',
   'catalog.muscle.rhomboids': 'Rautenmuskeln',
   'catalog.muscle.trapezius-middle': 'Mittlerer Trapezmuskel',
   'catalog.muscle.infraspinatus': 'Untergrätenmuskel',

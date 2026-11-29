@@ -39,6 +39,9 @@ const attachments: readonly Attachment[] = [
 export const exerciseEquipmentCatalog = [...equipmentTaxonomy, ...attachments];
 
 const illustratedAttachments: ReadonlyMap<string, string> = new Map([
+  ['standing-dual-cable-reverse-fly', 'single-handle'],
+  ['standing-cable-wood-chop-high-to-low', 'single-handle'],
+  ['cable-rope-pull-through', 'rope'],
   ['cable-straight-arm-pulldown', 'short-straight-bar'],
   ['cable-biceps-curl', 'short-straight-bar'],
   ['lat-pulldown-reverse-grip', 'wide-bar'],

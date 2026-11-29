@@ -9,6 +9,7 @@ type EquipmentLabelKey = Extract<
   | 'equipment.accessories'
   | 'equipment.compact'
   | 'equipment.rope'
+  | 'equipment.singleHandle'
   | 'equipment.vHandle'
   | 'equipment.wideBar'
   | 'equipment.closeNeutral'
@@ -17,6 +18,7 @@ type EquipmentLabelKey = Extract<
 
 export type EquipmentChoice = {
   id: string;
+  quantity?: number;
   variantId: string;
   nameKey?: EquipmentLabelKey;
   gripKey?: EquipmentLabelKey;
@@ -74,6 +76,40 @@ export function equipmentPolicyFor(
   exerciseId: string,
 ): ExerciseEquipmentPolicy | null {
   const id = findExercise(exerciseId)?.id;
+  if (id === 'standing-dual-cable-reverse-fly')
+    return {
+      label: 'equipment.handle',
+      requirement: 'required',
+      choices: [
+        {
+          id: 'single-handle',
+          variantId: id,
+          nameKey: 'equipment.singleHandle',
+          quantity: 2,
+        },
+      ],
+    };
+  if (id === 'standing-cable-wood-chop-high-to-low')
+    return {
+      label: 'equipment.handle',
+      requirement: 'required',
+      choices: [
+        {
+          id: 'single-handle',
+          variantId: id,
+          nameKey: 'equipment.singleHandle',
+          quantity: 1,
+        },
+      ],
+    };
+  if (id === 'cable-rope-pull-through')
+    return {
+      label: 'equipment.handle',
+      requirement: 'required',
+      choices: [
+        { id: 'rope', variantId: id, nameKey: 'equipment.rope', quantity: 1 },
+      ],
+    };
   if (id === 'goblet-squat' || id === 'kettlebell-goblet-squat')
     return {
       label: 'library.equipment',

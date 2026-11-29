@@ -1,4 +1,6 @@
 export default {
+  'catalog.muscle.gluteus-maximus': 'Большая ягодичная мышца',
+  'catalog.muscle.external-obliques': 'Наружные косые мышцы живота',
   'catalog.muscle.rhomboids': 'Ромбовидные мышцы',
   'catalog.muscle.trapezius-middle': 'Средняя часть трапециевидной мышцы',
   'catalog.muscle.infraspinatus': 'Подостная мышца',

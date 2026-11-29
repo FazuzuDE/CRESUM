@@ -1,4 +1,8 @@
 export default {
+  'catalog.exercise.standing-dual-cable-reverse-fly': 'رفرفة خلفية بالكابل',
+  'catalog.exercise.standing-cable-wood-chop-high-to-low':
+    'سحب قطري بالكابل من أعلى إلى أسفل',
+  'catalog.exercise.cable-rope-pull-through': 'سحب الحبل بين الساقين',
   'catalog.exercise.cable-rope-face-pull': 'سحب الحبل نحو الوجه',
   'catalog.exercise.upright-stationary-bike': 'دراجة تمارين ثابتة عمودية',
   'catalog.exercise.treadmill-walking': 'المشي على جهاز المشي',

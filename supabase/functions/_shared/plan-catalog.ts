@@ -97,4 +97,8 @@ export default {
   'bodyweight-step-up': 'bodyweight-step-up',
   'dumbbell-floor-glute-bridge': 'dumbbell-floor-glute-bridge',
   'lying-barbell-triceps-extension': 'lying-barbell-triceps-extension',
+  'standing-dual-cable-reverse-fly': 'standing-dual-cable-reverse-fly',
+  'standing-cable-wood-chop-high-to-low':
+    'standing-cable-wood-chop-high-to-low',
+  'cable-rope-pull-through': 'cable-rope-pull-through',
 } as const;

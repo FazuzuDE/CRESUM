@@ -1,4 +1,25 @@
 export default {
+  'guide.cable-rope-pull-through.checks.0': '控制还原动作。',
+  'guide.cable-rope-pull-through.mistakes.0': '避免借惯性猛拉。',
+  'guide.standing-cable-wood-chop-high-to-low.checks.0': '控制还原动作。',
+  'guide.standing-cable-wood-chop-high-to-low.mistakes.0': '避免借惯性猛拉。',
+  'guide.standing-dual-cable-reverse-fly.checks.0': '控制还原动作。',
+  'guide.standing-dual-cable-reverse-fly.mistakes.0': '避免借惯性猛拉。',
+  'guide.standing-dual-cable-reverse-fly.scope': '绳索反向飞鸟',
+  'guide.standing-dual-cable-reverse-fly.setup.0':
+    '面向肩高的双滑轮站立，双手交叉握住对侧把手。',
+  'guide.standing-dual-cable-reverse-fly.movement.0':
+    '手肘保持微屈，双臂向两侧打开。 不要耸肩，再缓慢还原。',
+  'guide.standing-cable-wood-chop-high-to-low.scope': '高位绳索伐木',
+  'guide.standing-cable-wood-chop-high-to-low.setup.0':
+    '侧对高位滑轮站立，双手握同一个把手。',
+  'guide.standing-cable-wood-chop-high-to-low.movement.0':
+    '转动躯干，从靠近滑轮一侧的肩部斜向拉至对侧髋部。 手肘保持微屈，控制还原后换边。',
+  'guide.cable-rope-pull-through.scope': '绳索胯下拉',
+  'guide.cable-rope-pull-through.setup.0':
+    '背对低位滑轮站立，双手各握绳索一端。',
+  'guide.cable-rope-pull-through.movement.0':
+    '膝盖微屈，髋部向后移，背部保持中立。 伸髋站直，不向后仰，再缓慢回到起始位。',
   'guide.cable-rope-face-pull.scope': '站立使用拉力器的双头绳向面部拉动。',
   'guide.cable-rope-face-pull.setup.0':
     '把滑轮调到接近眼睛的高度。双手各握绳子一端，后退至钢索绷紧。手臂接近伸直，膝盖微弯。',

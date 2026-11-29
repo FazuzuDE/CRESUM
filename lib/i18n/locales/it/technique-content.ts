@@ -1,4 +1,29 @@
 export default {
+  'guide.cable-rope-pull-through.checks.0': 'Controlla il ritorno.',
+  'guide.cable-rope-pull-through.mistakes.0': 'Evita di prendere slancio.',
+  'guide.standing-cable-wood-chop-high-to-low.checks.0':
+    'Controlla il ritorno.',
+  'guide.standing-cable-wood-chop-high-to-low.mistakes.0':
+    'Evita di prendere slancio.',
+  'guide.standing-dual-cable-reverse-fly.checks.0': 'Controlla il ritorno.',
+  'guide.standing-dual-cable-reverse-fly.mistakes.0':
+    'Evita di prendere slancio.',
+  'guide.standing-dual-cable-reverse-fly.scope': 'croci inverse ai cavi',
+  'guide.standing-dual-cable-reverse-fly.setup.0':
+    'Rivolgiti verso le carrucole all’altezza delle spalle e afferra la maniglia opposta con ciascuna mano.',
+  'guide.standing-dual-cable-reverse-fly.movement.0':
+    'Apri le braccia mantenendo i gomiti lievemente flessi. Non sollevare le spalle e torna lentamente.',
+  'guide.standing-cable-wood-chop-high-to-low.scope':
+    'wood chop al cavo dall’alto in basso',
+  'guide.standing-cable-wood-chop-high-to-low.setup.0':
+    'Mettiti di lato alla carrucola alta e afferra una maniglia con entrambe le mani.',
+  'guide.standing-cable-wood-chop-high-to-low.movement.0':
+    'Ruota il busto e tira in diagonale dalla spalla vicina all’anca opposta. Mantieni i gomiti leggermente flessi, torna con controllo e cambia lato.',
+  'guide.cable-rope-pull-through.scope': 'pull through al cavo',
+  'guide.cable-rope-pull-through.setup.0':
+    'Mettiti di spalle alla carrucola bassa e afferra un’estremità della corda per mano.',
+  'guide.cable-rope-pull-through.movement.0':
+    'Spingi indietro il bacino, piega appena le ginocchia e mantieni la schiena neutra. Estendi le anche senza inclinarti all’indietro e torna lentamente.',
   'guide.cable-rope-face-pull.scope':
     'Trazione in piedi verso il viso con corda al cavo.',
   'guide.cable-rope-face-pull.setup.0':

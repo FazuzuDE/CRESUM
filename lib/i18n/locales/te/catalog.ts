@@ -1,4 +1,8 @@
 export default {
+  'catalog.exercise.standing-dual-cable-reverse-fly': 'కేబుల్ రివర్స్ ఫ్లై',
+  'catalog.exercise.standing-cable-wood-chop-high-to-low':
+    'పై నుంచి కిందికి కేబుల్ వుడ్ చాప్',
+  'catalog.exercise.cable-rope-pull-through': 'కేబుల్ పుల్ త్రూ',
   'catalog.exercise.cable-rope-face-pull': 'కేబుల్ రోప్ ఫేస్ పుల్',
   'catalog.exercise.upright-stationary-bike': 'నిటారు స్టేషనరీ సైకిల్',
   'catalog.exercise.treadmill-walking': 'ట్రెడ్‌మిల్ నడక',

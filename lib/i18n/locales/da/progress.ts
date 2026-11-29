@@ -1,4 +1,6 @@
 export default {
+  'catalog.muscle.gluteus-maximus': 'Den store sædemuskel',
+  'catalog.muscle.external-obliques': 'De ydre skrå mavemuskler',
   'catalog.muscle.rhomboids': 'Rombemusklerne',
   'catalog.muscle.trapezius-middle': 'Midterste trapezmuskel',
   'catalog.muscle.infraspinatus': 'Infraspinatus',

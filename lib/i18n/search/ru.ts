@@ -3,6 +3,21 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-dual-cable-reverse-fly': [
+      'обратное разведение на блоках',
+      'разведений на заднюю дельту в кроссовере',
+      'задняя дельта на двух блоках',
+    ],
+    'standing-cable-wood-chop-high-to-low': [
+      'дровосека на блоке',
+      'дровосеки на блоке',
+      'диагональная тяга сверху вниз',
+    ],
+    'cable-rope-pull-through': [
+      'тяги каната между ног',
+      'тягу каната между ног',
+      'пулл-тру на блоке',
+    ],
     'cable-rope-face-pull': [
       'Фейс-пул',
       'Тяга блока к лицу',

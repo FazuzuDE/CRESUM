@@ -1,4 +1,6 @@
 export default {
+  'catalog.muscle.gluteus-maximus': 'Cơ mông lớn',
+  'catalog.muscle.external-obliques': 'Cơ chéo bụng ngoài',
   'catalog.muscle.rhomboids': 'Cơ trám',
   'catalog.muscle.trapezius-middle': 'Phần giữa cơ thang',
   'catalog.muscle.infraspinatus': 'Cơ dưới gai',

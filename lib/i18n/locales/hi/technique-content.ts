@@ -1,4 +1,26 @@
 export default {
+  'guide.cable-rope-pull-through.checks.0': 'वापसी की गति नियंत्रित रखें।',
+  'guide.cable-rope-pull-through.mistakes.0': 'झटके से न खींचें।',
+  'guide.standing-cable-wood-chop-high-to-low.checks.0':
+    'वापसी की गति नियंत्रित रखें।',
+  'guide.standing-cable-wood-chop-high-to-low.mistakes.0': 'झटके से न खींचें।',
+  'guide.standing-dual-cable-reverse-fly.checks.0': 'वापसी की गति नियंत्रित रखें।',
+  'guide.standing-dual-cable-reverse-fly.mistakes.0': 'झटके से न खींचें।',
+  'guide.standing-dual-cable-reverse-fly.scope': 'केबल रिवर्स फ्लाई',
+  'guide.standing-dual-cable-reverse-fly.setup.0':
+    'कंधों की ऊँचाई वाली पुलियों की ओर मुँह करें और हर हाथ से विपरीत हैंडल पकड़ें।',
+  'guide.standing-dual-cable-reverse-fly.movement.0':
+    'कोहनियों का हल्का मोड़ रखते हुए बाँहें बगल में खोलें। कंधे ऊपर न उठाएँ और धीरे लौटें।',
+  'guide.standing-cable-wood-chop-high-to-low.scope': 'ऊपर से नीचे केबल वुड चॉप',
+  'guide.standing-cable-wood-chop-high-to-low.setup.0':
+    'ऊपरी पुली की ओर करवट करके खड़े हों और एक हैंडल दोनों हाथों से पकड़ें।',
+  'guide.standing-cable-wood-chop-high-to-low.movement.0':
+    'धड़ घुमाते हुए पास के कंधे से विपरीत कूल्हे तक तिरछा खींचें। कोहनियाँ हल्की मुड़ी रखें, नियंत्रण से लौटें और पक्ष बदलें।',
+  'guide.cable-rope-pull-through.scope': 'केबल पुल थ्रू',
+  'guide.cable-rope-pull-through.setup.0':
+    'निचली पुली की ओर पीठ करके खड़े हों और रस्सी का एक सिरा हर हाथ में लें।',
+  'guide.cable-rope-pull-through.movement.0':
+    'घुटने हल्के मोड़कर कूल्हे पीछे ले जाएँ और पीठ तटस्थ रखें। पीछे झुके बिना कूल्हे सीधे करें और धीरे लौटें।',
   'guide.cable-rope-face-pull.scope':
     'केबल मशीन पर खड़े होकर दो सिरों वाली रस्सी चेहरे की ओर खींचने का व्यायाम।',
   'guide.cable-rope-face-pull.setup.0':

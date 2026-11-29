@@ -3,6 +3,21 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'standing-dual-cable-reverse-fly': [
+      'reverse fly di mesin kabel',
+      'cable rear delt fly',
+      'bukaan terbalik dengan dua kabel',
+    ],
+    'standing-cable-wood-chop-high-to-low': [
+      'high to low cable woodchop',
+      'tarikan diagonal dari katrol atas',
+      'cable chop atas ke bawah',
+    ],
+    'cable-rope-pull-through': [
+      'pull-through dengan tali',
+      'menarik tali di antara kaki',
+      'ekstensi panggul dengan kabel bawah',
+    ],
     'cable-rope-face-pull': [
       'Face pull',
       'Tarik tali ke muka',

@@ -3,6 +3,21 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'standing-dual-cable-reverse-fly': [
+      '케이블 리버스플라이',
+      '케이블 리어 델트 플라이',
+      '케이블 후면 어깨 플라이',
+    ],
+    'standing-cable-wood-chop-high-to-low': [
+      '케이블 우드촙 위에서 아래로',
+      '하이투로우 우드초퍼',
+      '케이블 대각선 아래 당기기',
+    ],
+    'cable-rope-pull-through': [
+      '케이블 풀 스루',
+      '로프 풀스루',
+      '다리 사이 로프 당기기',
+    ],
     'cable-rope-face-pull': [
       '페이스 풀',
       '페이스풀',

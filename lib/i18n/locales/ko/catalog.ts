@@ -1,4 +1,8 @@
 export default {
+  'catalog.exercise.standing-dual-cable-reverse-fly': '케이블 리버스 플라이',
+  'catalog.exercise.standing-cable-wood-chop-high-to-low':
+    '하이 투 로우 케이블 우드찹',
+  'catalog.exercise.cable-rope-pull-through': '케이블 풀스루',
   'catalog.exercise.cable-rope-face-pull': '케이블 로프 페이스 풀',
   'catalog.exercise.upright-stationary-bike': '업라이트 실내 자전거',
   'catalog.exercise.treadmill-walking': '트레드밀 걷기',

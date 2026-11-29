@@ -2,6 +2,21 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-dual-cable-reverse-fly': [
+      'takavipunostot taljassa',
+      'takavipunosto taljassa takaolkapäille',
+      'reverse fly taljassa',
+    ],
+    'standing-cable-wood-chop-high-to-low': [
+      'ylätaljan puunhakkaaja',
+      'viistoveto ylätaljassa',
+      'ylätaljan viistovedot',
+    ],
+    'cable-rope-pull-through': [
+      'pull through köydellä',
+      'lonkan ojennus alataljassa',
+      'lonkan ojennukset köydellä',
+    ],
     'cable-rope-face-pull': [
       'Facepull',
       'Köysiveto kasvoille',

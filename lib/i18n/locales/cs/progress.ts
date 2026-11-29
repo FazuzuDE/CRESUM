@@ -1,4 +1,6 @@
 export default {
+  'catalog.muscle.gluteus-maximus': 'Velký hýžďový sval',
+  'catalog.muscle.external-obliques': 'Zevní šikmé břišní svaly',
   'catalog.muscle.rhomboids': 'Rombické svaly',
   'catalog.muscle.trapezius-middle': 'Střední část trapézového svalu',
   'catalog.muscle.infraspinatus': 'Podhřebenový sval',

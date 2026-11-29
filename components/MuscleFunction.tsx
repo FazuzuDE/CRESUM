@@ -46,12 +46,18 @@ export function MuscleFunction({
       ? examples[id as MuscleId]
       : undefined;
   const exercise = exampleId ? findExercise(exampleId) : undefined;
+  const actionId =
+    id === 'gluteus-maximus'
+      ? 'glutes'
+      : id === 'external-obliques'
+        ? 'abs'
+        : id;
   return (
     <GlassCard style={s.card}>
       <Text style={s.title} accessibilityRole="header">
         {showName ? exerciseMuscleLabel(locale, id) : t('muscle.function')}
       </Text>
-      <Text style={s.copy}>{t(`muscle.action.${id}`)}</Text>
+      <Text style={s.copy}>{t(`muscle.action.${actionId}`)}</Text>
       {exercise && onExample ? (
         <AppButton
           title={catalogLabel(locale, 'exercise', exercise.id, exercise.name)}

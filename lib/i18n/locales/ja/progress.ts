@@ -1,4 +1,6 @@
 export default {
+  'catalog.muscle.gluteus-maximus': '大殿筋',
+  'catalog.muscle.external-obliques': '外腹斜筋',
   'catalog.muscle.rhomboids': '菱形筋群',
   'catalog.muscle.trapezius-middle': '僧帽筋中部',
   'catalog.muscle.infraspinatus': '棘下筋',

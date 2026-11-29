@@ -1,4 +1,28 @@
 export default {
+  'guide.cable-rope-pull-through.checks.0': 'Kiểm soát chuyển động trở về.',
+  'guide.cable-rope-pull-through.mistakes.0': 'Tránh giật mạnh.',
+  'guide.standing-cable-wood-chop-high-to-low.checks.0':
+    'Kiểm soát chuyển động trở về.',
+  'guide.standing-cable-wood-chop-high-to-low.mistakes.0': 'Tránh giật mạnh.',
+  'guide.standing-dual-cable-reverse-fly.checks.0':
+    'Kiểm soát chuyển động trở về.',
+  'guide.standing-dual-cable-reverse-fly.mistakes.0': 'Tránh giật mạnh.',
+  'guide.standing-dual-cable-reverse-fly.scope': 'dang tay ngược với cáp',
+  'guide.standing-dual-cable-reverse-fly.setup.0':
+    'Đứng quay mặt về hai ròng rọc ngang vai, mỗi tay nắm tay cầm phía đối diện.',
+  'guide.standing-dual-cable-reverse-fly.movement.0':
+    'Dang tay sang hai bên, giữ khuỷu tay hơi gập. Không nhún vai và từ từ trở về.',
+  'guide.standing-cable-wood-chop-high-to-low.scope':
+    'kéo cáp chéo từ cao xuống thấp',
+  'guide.standing-cable-wood-chop-high-to-low.setup.0':
+    'Đứng nghiêng người so với ròng rọc cao và nắm một tay cầm bằng cả hai tay.',
+  'guide.standing-cable-wood-chop-high-to-low.movement.0':
+    'Xoay thân và kéo chéo từ vai gần ròng rọc đến hông đối diện. Giữ khuỷu tay hơi gập, trở về có kiểm soát rồi đổi bên.',
+  'guide.cable-rope-pull-through.scope': 'kéo cáp qua háng',
+  'guide.cable-rope-pull-through.setup.0':
+    'Đứng quay lưng về ròng rọc thấp và mỗi tay nắm một đầu dây.',
+  'guide.cable-rope-pull-through.movement.0':
+    'Đẩy hông ra sau, hơi chùng gối và giữ lưng trung lập. Duỗi hông đứng thẳng mà không ngả ra sau, rồi trở về chậm.',
   'guide.cable-rope-face-pull.scope':
     'Kéo tay cầm dây thừng về phía mặt khi đứng trước máy cáp.',
   'guide.cable-rope-face-pull.setup.0':

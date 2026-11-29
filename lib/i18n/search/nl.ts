@@ -2,6 +2,21 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-dual-cable-reverse-fly': [
+      "reverse fly's aan de kabel",
+      'omgekeerde fly aan de kabel',
+      'rear delt fly aan de kabel',
+    ],
+    'standing-cable-wood-chop-high-to-low': [
+      'hoge cable woodchop',
+      'diagonale trekkracht van boven naar beneden',
+      'cable woodchops hoog naar laag',
+    ],
+    'cable-rope-pull-through': [
+      'pull through met touw',
+      'pull-throughs aan de kabel',
+      'heupstrekking aan de lage kabel',
+    ],
     'cable-rope-face-pull': [
       'Face pull',
       'Facepull',

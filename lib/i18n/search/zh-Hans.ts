@@ -3,6 +3,17 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-dual-cable-reverse-fly': [
+      '龙门架反向飞鸟',
+      '双绳索反向飞鸟',
+      '绳索后三角飞鸟',
+    ],
+    'standing-cable-wood-chop-high-to-low': [
+      '绳索伐木从上到下',
+      '高位绳索斜拉',
+      '高到低绳索砍木',
+    ],
+    'cable-rope-pull-through': ['绳索拉穿', '胯下绳索拉', '低位绳索髋伸'],
     'cable-rope-face-pull': [
       '面拉',
       '拉绳面拉',

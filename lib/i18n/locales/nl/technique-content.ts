@@ -1,4 +1,28 @@
 export default {
+  'guide.cable-rope-pull-through.checks.0': 'Beheers de teruggaande beweging.',
+  'guide.cable-rope-pull-through.mistakes.0': 'Vermijd zwaaien.',
+  'guide.standing-cable-wood-chop-high-to-low.checks.0':
+    'Beheers de teruggaande beweging.',
+  'guide.standing-cable-wood-chop-high-to-low.mistakes.0': 'Vermijd zwaaien.',
+  'guide.standing-dual-cable-reverse-fly.checks.0':
+    'Beheers de teruggaande beweging.',
+  'guide.standing-dual-cable-reverse-fly.mistakes.0': 'Vermijd zwaaien.',
+  'guide.standing-dual-cable-reverse-fly.scope': 'reverse fly aan de kabel',
+  'guide.standing-dual-cable-reverse-fly.setup.0':
+    'Sta met je gezicht naar de katrollen op schouderhoogte en pak met iedere hand de tegenoverliggende greep.',
+  'guide.standing-dual-cable-reverse-fly.movement.0':
+    'Open je armen zijwaarts met licht gebogen ellebogen. Trek je schouders niet op en keer langzaam terug.',
+  'guide.standing-cable-wood-chop-high-to-low.scope':
+    'woodchop aan de kabel van hoog naar laag',
+  'guide.standing-cable-wood-chop-high-to-low.setup.0':
+    'Sta zijwaarts naast de hoge katrol en pak één handgreep met beide handen.',
+  'guide.standing-cable-wood-chop-high-to-low.movement.0':
+    'Draai je romp en trek diagonaal van de nabije schouder naar de tegenoverliggende heup. Houd je ellebogen licht gebogen, keer beheerst terug en wissel van kant.',
+  'guide.cable-rope-pull-through.scope': 'cable pull-through',
+  'guide.cable-rope-pull-through.setup.0':
+    'Sta met je rug naar de lage katrol en pak in elke hand een uiteinde van het touw.',
+  'guide.cable-rope-pull-through.movement.0':
+    'Breng je heupen naar achteren met licht gebogen knieën en een neutrale rug. Strek je heupen zonder achterover te leunen en keer rustig terug.',
   'guide.cable-rope-face-pull.scope':
     'Staande face pull met een touw aan de kabelmachine.',
   'guide.cable-rope-face-pull.setup.0':

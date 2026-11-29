@@ -2,6 +2,21 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-dual-cable-reverse-fly': [
+      'కేబుల్ రియర్ డెల్ట్ ఫ్లై',
+      'వెనుక భుజాలకు కేబుల్ ఫ్లై',
+      'రెండు కేబుళ్లతో రివర్స్ ఫ్లై',
+    ],
+    'standing-cable-wood-chop-high-to-low': [
+      'హై టు లో వుడ్ చాప్',
+      'ఎత్తు పుల్లీ నుంచి అడ్డంగా లాగడం',
+      'హై టు లో కేబుల్ వుడ్‌చాపర్',
+    ],
+    'cable-rope-pull-through': [
+      'రోప్ పుల్ త్రూ',
+      'కాళ్ల మధ్య నుంచి తాడు లాగడం',
+      'లో పుల్లీ హిప్ ఎక్స్‌టెన్షన్',
+    ],
     'cable-rope-face-pull': [
       'ఫేస్ పుల్',
       'ముఖం వైపు తాడు లాగడం',

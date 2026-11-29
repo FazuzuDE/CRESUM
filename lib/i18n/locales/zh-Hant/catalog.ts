@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.standing-dual-cable-reverse-fly': '滑輪反向飛鳥',
+  'catalog.exercise.standing-cable-wood-chop-high-to-low': '高位滑輪伐木',
+  'catalog.exercise.cable-rope-pull-through': '繩索胯下拉',
   'catalog.exercise.cable-rope-face-pull': '繩索面拉',
   'catalog.exercise.upright-stationary-bike': '直立式健身車',
   'catalog.exercise.treadmill-walking': '跑步機健走',

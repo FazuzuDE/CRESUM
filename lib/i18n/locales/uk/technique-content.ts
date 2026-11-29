@@ -1,4 +1,31 @@
 export default {
+  'guide.cable-rope-pull-through.checks.0': 'Повертайтеся під контролем.',
+  'guide.cable-rope-pull-through.mistakes.0': 'Не виконуйте рух ривком.',
+  'guide.standing-cable-wood-chop-high-to-low.checks.0':
+    'Повертайтеся під контролем.',
+  'guide.standing-cable-wood-chop-high-to-low.mistakes.0':
+    'Не виконуйте рух ривком.',
+  'guide.standing-dual-cable-reverse-fly.checks.0':
+    'Повертайтеся під контролем.',
+  'guide.standing-dual-cable-reverse-fly.mistakes.0':
+    'Не виконуйте рух ривком.',
+  'guide.standing-dual-cable-reverse-fly.scope':
+    'зворотне розведення рук у кросовері',
+  'guide.standing-dual-cable-reverse-fly.setup.0':
+    'Стань обличчям до блоків на висоті плечей і візьми протилежну рукоятку кожною рукою.',
+  'guide.standing-dual-cable-reverse-fly.movement.0':
+    'Розведи руки в боки, зберігаючи легкий згин ліктів. Не піднімай плечі та повільно повернися.',
+  'guide.standing-cable-wood-chop-high-to-low.scope':
+    'дроворуб на блоці згори вниз',
+  'guide.standing-cable-wood-chop-high-to-low.setup.0':
+    'Стань боком до верхнього блока й візьми одну рукоятку обома руками.',
+  'guide.standing-cable-wood-chop-high-to-low.movement.0':
+    'З поворотом тулуба веди її по діагоналі від ближнього плеча до протилежного стегна. Тримай лікті трохи зігнутими й повертайся під контролем; зміни бік.',
+  'guide.cable-rope-pull-through.scope': 'тяга каната між ногами',
+  'guide.cable-rope-pull-through.setup.0':
+    'Стань спиною до нижнього блока й візьми по кінцю каната в кожну руку.',
+  'guide.cable-rope-pull-through.movement.0':
+    'Відведи таз назад, трохи зігни коліна й тримай спину нейтрально. Випрямися за рахунок розгинання кульшових суглобів без прогину і повільно повернися.',
   'guide.cable-rope-face-pull.scope':
     'Тяга до обличчя стоячи з канатною рукояткою на блоці.',
   'guide.cable-rope-face-pull.setup.0':

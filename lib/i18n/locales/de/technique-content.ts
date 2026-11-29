@@ -1,5 +1,38 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'standing-dual-cable-reverse-fly': {
+    scope: 'Reverse Fly am Kabelzug',
+    setup: [
+      'Steh mit Blick zu den Rollen auf Schulterhöhe und greife jeweils den gegenüberliegenden Griff.',
+    ],
+    movement: [
+      'Öffne die Arme seitlich, bei gleichbleibend leicht gebeugten Ellbogen. Ziehe die Schultern nicht hoch und kehre langsam zurück.',
+    ],
+    checks: ['Führe die Rückbewegung kontrolliert aus.'],
+    mistakes: ['Vermeide Schwung.'],
+  },
+  'standing-cable-wood-chop-high-to-low': {
+    scope: 'Holzhacker am Kabelzug von oben nach unten',
+    setup: [
+      'Steh seitlich zur oberen Rolle und greife einen Griff mit beiden Händen.',
+    ],
+    movement: [
+      'Ziehe ihn mit einer Rumpfdrehung diagonal von der nahen Schulter zur gegenüberliegenden Hüfte. Halte die Ellbogen leicht gebeugt und kehre kontrolliert zurück; wechsle die Seite.',
+    ],
+    checks: ['Führe die Rückbewegung kontrolliert aus.'],
+    mistakes: ['Vermeide Schwung.'],
+  },
+  'cable-rope-pull-through': {
+    scope: 'Kabelzug-Pull-through',
+    setup: [
+      'Stell dich mit dem Rücken zur unteren Rolle und greife je ein Seilende.',
+    ],
+    movement: [
+      'Schiebe die Hüfte nach hinten, beuge die Knie leicht und halte den Rücken neutral. Strecke die Hüfte bis zum aufrechten Stand, ohne dich zurückzulehnen, und kehre langsam zurück.',
+    ],
+    checks: ['Führe die Rückbewegung kontrolliert aus.'],
+    mistakes: ['Vermeide Schwung.'],
+  },
   'cable-rope-face-pull': {
     scope: 'Face Pull im Stand mit einem Seilgriff am Kabelzug.',
     setup: [

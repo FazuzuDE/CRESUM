@@ -1,4 +1,6 @@
 export default {
+  'catalog.muscle.gluteus-maximus': '대둔근',
+  'catalog.muscle.external-obliques': '외복사근',
   'catalog.muscle.rhomboids': '능형근',
   'catalog.muscle.trapezius-middle': '중부 승모근',
   'catalog.muscle.infraspinatus': '극하근',

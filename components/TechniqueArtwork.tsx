@@ -131,7 +131,11 @@ function TechniqueImagePair({
           />
         ) : null;
       })}
-      <ExerciseArtworkWordmark imageKey={imageKey} model={model} />
+      <ExerciseArtworkWordmark
+        imageKey={imageKey}
+        model={model}
+        phase={shown === 'START' ? 'start' : 'finish'}
+      />
     </View>
   );
 }

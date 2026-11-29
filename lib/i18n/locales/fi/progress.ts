@@ -1,4 +1,6 @@
 export default {
+  'catalog.muscle.gluteus-maximus': 'Iso pakaralihas',
+  'catalog.muscle.external-obliques': 'Ulommat vinot vatsalihakset',
   'catalog.muscle.rhomboids': 'Suunnikaslihakset',
   'catalog.muscle.trapezius-middle': 'Epäkäslihaksen keskiosa',
   'catalog.muscle.infraspinatus': 'Alempi lapalihas',
