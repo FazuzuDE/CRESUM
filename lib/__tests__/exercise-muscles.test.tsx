@@ -1,3 +1,4 @@
+import Svg from 'react-native-svg';
 import * as Native from 'react-native';
 import { AppButton } from '../../components/AppButton';
 import { MuscleFunction } from '../../components/MuscleFunction';
@@ -212,11 +213,21 @@ it('shows all four names and explains the two unavailable surface regions', () =
       <ExerciseMuscles exercise={findExercise('machine-hip-abduction')!} />,
     );
   });
+  const compact = v.root.findByType(MuscleMap);
+  expect(compact.props.focusHips).toBe(true);
+  expect(
+    compact
+      .findAllByType(Svg)
+      .map((svg: { props: { viewBox: string } }) => svg.props.viewBox),
+  ).toEqual(['207 375 320 380', '778 375 320 380']);
   expect(copy(v)).toContain('Gluteus medius · Gluteus minimus');
   expect(copy(v)).toContain(
     'Tensor fasciae latae · Upper fibers of gluteus maximus',
   );
   press(v, 'Muscle details for Seated Hip Abduction (Machine)');
+  const [, expanded] = v.root.findAllByType(MuscleMap);
+  expect(expanded.props.focusHips).toBeUndefined();
+  expect(expanded.findAllByType(Svg)).toHaveLength(1);
   expect(copy(v)).toContain('lies beneath the gluteus medius');
   expect(copy(v)).toContain('without a separate boundary for these fibers');
   act(() => v.unmount());

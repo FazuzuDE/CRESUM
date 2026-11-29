@@ -1010,5 +1010,13 @@
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:stroke/JsxAttributes",
     "kind": "internal",
     "reason": "Projected brand geometry or stroke color; not displayed as text."
+  },
+  {
+    "file": "components/MuscleMap.tsx",
+    "line": 47,
+    "text": "`${ratio * 100}%`",
+    "context": "TemplateExpression/ArrowFunction/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Layout percentage for positioning atlas artwork."
   }
 ]

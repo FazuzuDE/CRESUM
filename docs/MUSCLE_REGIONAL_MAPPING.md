@@ -149,6 +149,10 @@ in the muscle list and descriptions. The atlas image, contours and transforms
 are the existing ones, with the selected paths and clips reused by the
 exercise and logged-set views.
 
+The compact card crops the same front and back atlas to show the hips at
+a readable scale. The expanded details show the full atlas. Both views
+use the same paths, clips and role colors.
+
 The catalog derives one Primary entry for the existing Glutes group. A set
 appears once in that group, with Primary taking precedence over Secondary.
 TFL has no corresponding stable parent in the 17-group taxonomy. The group
