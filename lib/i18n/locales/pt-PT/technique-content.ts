@@ -1,4 +1,27 @@
 export default {
+  'guide.cable-rope-pull-through.checks.0': 'Controla o regresso.',
+  'guide.cable-rope-pull-through.mistakes.0': 'Evita ganhar balanço.',
+  'guide.standing-cable-wood-chop-high-to-low.checks.0': 'Controla o regresso.',
+  'guide.standing-cable-wood-chop-high-to-low.mistakes.0':
+    'Evita ganhar balanço.',
+  'guide.standing-dual-cable-reverse-fly.checks.0': 'Controla o regresso.',
+  'guide.standing-dual-cable-reverse-fly.mistakes.0': 'Evita ganhar balanço.',
+  'guide.standing-dual-cable-reverse-fly.scope': 'abertura inversa na polia',
+  'guide.standing-dual-cable-reverse-fly.setup.0':
+    'Fica de frente para as polias à altura dos ombros e segura o manípulo oposto em cada mão.',
+  'guide.standing-dual-cable-reverse-fly.movement.0':
+    'Abre os braços mantendo a ligeira flexão dos cotovelos. Não encolhas os ombros e regressa devagar.',
+  'guide.standing-cable-wood-chop-high-to-low.scope':
+    'lenhador na polia de cima para baixo',
+  'guide.standing-cable-wood-chop-high-to-low.setup.0':
+    'Fica de lado para a polia alta e segura um manípulo com as duas mãos.',
+  'guide.standing-cable-wood-chop-high-to-low.movement.0':
+    'Roda o tronco e puxa na diagonal do ombro mais próximo à anca oposta. Mantém os cotovelos ligeiramente fletidos, regressa com controlo e muda de lado.',
+  'guide.cable-rope-pull-through.scope': 'pull-through na polia',
+  'guide.cable-rope-pull-through.setup.0':
+    'Fica de costas para a polia baixa e segura uma ponta da corda em cada mão.',
+  'guide.cable-rope-pull-through.movement.0':
+    'Leva a anca para trás, flete ligeiramente os joelhos e mantém a coluna neutra. Estende a anca sem te inclinares para trás e regressa devagar.',
   'guide.cable-rope-face-pull.scope':
     'Puxada de pé em direção ao rosto com corda na polia.',
   'guide.cable-rope-face-pull.setup.0':

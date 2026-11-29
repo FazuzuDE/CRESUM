@@ -3,6 +3,21 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'standing-dual-cable-reverse-fly': [
+      'ケーブル・リバースフライ',
+      'ケーブルリアデルトフライ',
+      '両側ケーブルのリアレイズ',
+    ],
+    'standing-cable-wood-chop-high-to-low': [
+      'ハイ・トゥ・ロー・ウッドチョップ',
+      'ケーブルウッドチョッパー 上から下',
+      '上段ケーブルの斜め引き',
+    ],
+    'cable-rope-pull-through': [
+      'ケーブル・プルスルー',
+      'ローププルスルー',
+      '股の間を通すケーブルヒップヒンジ',
+    ],
     'cable-rope-face-pull': [
       'フェイスプル',
       'ロープフェイスプル',

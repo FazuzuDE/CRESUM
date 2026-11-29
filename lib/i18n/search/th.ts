@@ -2,6 +2,21 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-dual-cable-reverse-fly': [
+      'กางแขนย้อนด้วยเคเบิล',
+      'เคเบิลฟลายไหล่ด้านหลัง',
+      'รีเวิร์สฟลายด้วยเคเบิลคู่',
+    ],
+    'standing-cable-wood-chop-high-to-low': [
+      'วูดช็อปจากรอกบน',
+      'ดึงเคเบิลเฉียงลงข้ามลำตัว',
+      'ไฮทูโลว์เคเบิลวูดช็อป',
+    ],
+    'cable-rope-pull-through': [
+      'พูลทรูด้วยเชือก',
+      'ดึงเชือกผ่านหว่างขา',
+      'ฮิปฮินจ์ด้วยเคเบิลล่าง',
+    ],
     'cable-rope-face-pull': [
       'เฟซพูล',
       'ดึงเชือกเข้าหาใบหน้า',

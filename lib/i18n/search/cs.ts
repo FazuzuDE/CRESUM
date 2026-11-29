@@ -2,6 +2,21 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-dual-cable-reverse-fly': [
+      'obráceného rozpažování na kladkách',
+      'zadní delty na protisměrných kladkách',
+      'reverse fly na kladkách',
+    ],
+    'standing-cable-wood-chop-high-to-low': [
+      'dřevorubce na horní kladce',
+      'diagonální tah na horní kladce',
+      'wood chop na horní kladce',
+    ],
+    'cable-rope-pull-through': [
+      'pull through s lanem',
+      'protažení lana mezi nohama',
+      'extenze kyčlí na spodní kladce',
+    ],
     'cable-rope-face-pull': [
       'Face pull',
       'Přítahy lana k obličeji',

@@ -1,4 +1,24 @@
 export default {
+  'guide.cable-rope-pull-through.checks.0': 'ควบคุมจังหวะกลับ',
+  'guide.cable-rope-pull-through.mistakes.0': 'อย่ากระชาก',
+  'guide.standing-cable-wood-chop-high-to-low.checks.0': 'ควบคุมจังหวะกลับ',
+  'guide.standing-cable-wood-chop-high-to-low.mistakes.0': 'อย่ากระชาก',
+  'guide.standing-dual-cable-reverse-fly.checks.0': 'ควบคุมจังหวะกลับ',
+  'guide.standing-dual-cable-reverse-fly.mistakes.0': 'อย่ากระชาก',
+  'guide.standing-dual-cable-reverse-fly.scope': 'เคเบิลรีเวิร์สฟลาย',
+  'guide.standing-dual-cable-reverse-fly.setup.0':
+    'ยืนหันหน้าเข้าหารอกที่ระดับไหล่ จับด้ามฝั่งตรงข้ามด้วยมือแต่ละข้าง',
+  'guide.standing-dual-cable-reverse-fly.movement.0':
+    'กางแขนออกด้านข้างโดยคงมุมงอศอกเล็กน้อย ไม่ยกไหล่ แล้วค่อย ๆ กลับ',
+  'guide.standing-cable-wood-chop-high-to-low.scope': 'เคเบิลวูดช็อปจากบนลงล่าง',
+  'guide.standing-cable-wood-chop-high-to-low.setup.0':
+    'ยืนหันข้างให้รอกบน จับด้ามเดียวด้วยสองมือ',
+  'guide.standing-cable-wood-chop-high-to-low.movement.0':
+    'หมุนลำตัวแล้วดึงเฉียงจากไหล่ด้านใกล้รอกลงไปยังสะโพกฝั่งตรงข้าม งอศอกเล็กน้อย ควบคุมจังหวะกลับ แล้วสลับข้าง',
+  'guide.cable-rope-pull-through.scope': 'เคเบิลพูลทรู',
+  'guide.cable-rope-pull-through.setup.0': 'ยืนหันหลังให้รอกล่าง จับปลายเชือกข้างละมือ',
+  'guide.cable-rope-pull-through.movement.0':
+    'ดันสะโพกไปด้านหลัง งอเข่าเล็กน้อยและรักษาแนวหลังตามธรรมชาติ เหยียดสะโพกขึ้นยืนตรงโดยไม่เอนไปด้านหลัง แล้วค่อย ๆ กลับ',
   'guide.cable-rope-face-pull.scope':
     'ท่ายืนดึงเชือกสองปลายเข้าหาใบหน้าด้วยเครื่องเคเบิล',
   'guide.cable-rope-face-pull.setup.0':

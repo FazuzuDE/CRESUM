@@ -3,6 +3,21 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'standing-dual-cable-reverse-fly': [
+      'কেবল রিয়ার ডেল্ট ফ্লাই',
+      'কেবলে কাঁধের পেছনের ফ্লাই',
+      'দুই কেবলে রিভার্স ফ্লাই',
+    ],
+    'standing-cable-wood-chop-high-to-low': [
+      'হাই টু লো উডচপ',
+      'উপরের পুলি থেকে আড়াআড়ি টান',
+      'কেবল উডচপার হাই টু লো',
+    ],
+    'cable-rope-pull-through': [
+      'রোপ পুল থ্রু',
+      'দুই পায়ের মাঝ দিয়ে দড়ি টানা',
+      'নিচের পুলিতে হিপ এক্সটেনশন',
+    ],
     'cable-rope-face-pull': [
       'ফেস পুল',
       'মুখের দিকে দড়ি টানা',

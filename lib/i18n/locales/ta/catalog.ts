@@ -1,4 +1,8 @@
 export default {
+  'catalog.exercise.standing-dual-cable-reverse-fly': 'கேபிள் ரிவர்ஸ் ஃப்ளை',
+  'catalog.exercise.standing-cable-wood-chop-high-to-low':
+    'மேலிருந்து கீழாக கேபிள் வுட் சாப்',
+  'catalog.exercise.cable-rope-pull-through': 'கேபிள் புல் த்ரூ',
   'catalog.exercise.cable-rope-face-pull': 'கேபிள் கயிறு ஃபேஸ் புல்',
   'catalog.exercise.upright-stationary-bike': 'நிலையான உடற்பயிற்சி சைக்கிள்',
   'catalog.exercise.treadmill-walking': 'டிரெட்மில்லில் நடைப்பயிற்சி',

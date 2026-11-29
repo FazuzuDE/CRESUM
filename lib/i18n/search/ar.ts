@@ -3,6 +3,21 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'standing-dual-cable-reverse-fly': [
+      'تفتيح عكسي بالكابل',
+      'تمرين الكتف الخلفي بالكابلين',
+      'ريفيرس فلاي بالكابل',
+    ],
+    'standing-cable-wood-chop-high-to-low': [
+      'قطع الحطب بالكابل من أعلى لأسفل',
+      'تمرين الحطاب بالبكرة العلوية',
+      'وود تشوب من أعلى لأسفل',
+    ],
+    'cable-rope-pull-through': [
+      'سحب حبل البكرة من بين الساقين',
+      'تمديد الورك بالبكرة السفلية',
+      'بول ثرو بالكابل',
+    ],
     'cable-rope-face-pull': [
       'فيس بول',
       'سحب الكابل للوجه',

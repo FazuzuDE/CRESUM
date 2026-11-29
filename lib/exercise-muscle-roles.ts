@@ -2,6 +2,9 @@ import type { MuscleId } from './exercise-taxonomy';
 import type { LibraryExercise } from './workout-model';
 
 const exerciseMuscleGroups = {
+  'gluteus-maximus': 'glutes',
+  'external-obliques': 'abs',
+  hamstrings: 'hamstrings',
   'rear-delts': 'rear-delts',
   rhomboids: 'upper-back',
   'trapezius-middle': 'traps',

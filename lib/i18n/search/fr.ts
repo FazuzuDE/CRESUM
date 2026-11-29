@@ -3,6 +3,21 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-dual-cable-reverse-fly': [
+      'oiseau aux poulies',
+      'écarté inversé à la poulie',
+      'écartés inversés aux poulies',
+    ],
+    'standing-cable-wood-chop-high-to-low': [
+      'bûcheron à la poulie de haut en bas',
+      'coupes diagonales à la poulie haute',
+      'rotation diagonale à la poulie haute',
+    ],
+    'cable-rope-pull-through': [
+      'pull through à la corde',
+      'pull-throughs à la poulie',
+      'extension de hanches à la poulie basse',
+    ],
     'cable-rope-face-pull': [
       'Face pull',
       'Tirage corde visage',

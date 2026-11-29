@@ -3,6 +3,21 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-dual-cable-reverse-fly': [
+      'ters kablo açışı',
+      'kabloyla arka omuz açışı',
+      'cable reverse fly arka omuz',
+    ],
+    'standing-cable-wood-chop-high-to-low': [
+      'yukarıdan aşağı kabloyla odun kesme',
+      'kabloda çapraz gövde dönüşü',
+      'üst makaradan çapraz çekiş',
+    ],
+    'cable-rope-pull-through': [
+      'kablo pull-through',
+      'bacak arasından halat çekişi',
+      'alt makarada kalça ekstansiyonu',
+    ],
     'cable-rope-face-pull': [
       'Face pull',
       'Yüze halat çekişi',

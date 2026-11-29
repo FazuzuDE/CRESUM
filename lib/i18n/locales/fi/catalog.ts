@@ -1,4 +1,9 @@
 export default {
+  'catalog.exercise.standing-dual-cable-reverse-fly':
+    'takavipunosto ristikkäistaljassa',
+  'catalog.exercise.standing-cable-wood-chop-high-to-low':
+    'puunhakkaaja taljassa ylhäältä alas',
+  'catalog.exercise.cable-rope-pull-through': 'pull-through taljassa',
   'catalog.exercise.cable-rope-face-pull': 'Face pull köydellä',
   'catalog.exercise.upright-stationary-bike': 'Kuntopyöräily',
   'catalog.exercise.treadmill-walking': 'Kävely juoksumatolla',

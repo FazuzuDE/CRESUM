@@ -1,5 +1,38 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'standing-dual-cable-reverse-fly': {
+    scope: 'oiseau à la poulie',
+    setup: [
+      'Face aux poulies à hauteur d’épaules, prends la poignée opposée dans chaque main.',
+    ],
+    movement: [
+      'Écarte les bras sans changer la légère flexion des coudes. Ne hausse pas les épaules et reviens lentement.',
+    ],
+    checks: ['Contrôle le retour.'],
+    mistakes: ['Évite de prendre de l’élan.'],
+  },
+  'standing-cable-wood-chop-high-to-low': {
+    scope: 'woodchop à la poulie haute',
+    setup: [
+      'Place-toi de côté par rapport à la poulie haute, les deux mains sur une poignée.',
+    ],
+    movement: [
+      'En tournant le buste, tire en diagonale de l’épaule proche vers la hanche opposée. Garde les coudes légèrement fléchis et reviens avec contrôle ; change de côté.',
+    ],
+    checks: ['Contrôle le retour.'],
+    mistakes: ['Évite de prendre de l’élan.'],
+  },
+  'cable-rope-pull-through': {
+    scope: 'pull-through à la poulie',
+    setup: [
+      'Place-toi dos à la poulie basse, une extrémité de la corde dans chaque main.',
+    ],
+    movement: [
+      'Recule les hanches, fléchis légèrement les genoux et garde le dos neutre. Redresse-toi en étendant les hanches sans te pencher en arrière, puis reviens lentement.',
+    ],
+    checks: ['Contrôle le retour.'],
+    mistakes: ['Évite de prendre de l’élan.'],
+  },
   'cable-rope-face-pull': {
     scope: 'Tirage debout vers le visage avec une corde à deux brins.',
     setup: [

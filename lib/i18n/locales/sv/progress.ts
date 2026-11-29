@@ -1,4 +1,6 @@
 export default {
+  'catalog.muscle.gluteus-maximus': 'Stora sätesmuskeln',
+  'catalog.muscle.external-obliques': 'Yttre sneda bukmusklerna',
   'catalog.muscle.rhomboids': 'Rombmusklerna',
   'catalog.muscle.trapezius-middle': 'Mellersta kappmuskeln',
   'catalog.muscle.infraspinatus': 'Underkamsmuskeln',

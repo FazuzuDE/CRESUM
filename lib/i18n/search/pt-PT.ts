@@ -2,6 +2,21 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-dual-cable-reverse-fly': [
+      'aberturas inversas nas polias',
+      'crucifixo invertido na polia',
+      'reverse fly nas polias',
+    ],
+    'standing-cable-wood-chop-high-to-low': [
+      'rotação diagonal na polia alta',
+      'rotações diagonais na polia alta',
+      'woodchop na polia alta',
+    ],
+    'cable-rope-pull-through': [
+      'pull through com corda',
+      'extensão da anca na polia baixa',
+      'extensões da anca com corda',
+    ],
     'cable-rope-face-pull': [
       'Face pull',
       'Puxar a corda ao rosto',

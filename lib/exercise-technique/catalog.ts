@@ -1,6 +1,45 @@
 import type { ExerciseId } from '../exercise-library';
 import type { ExerciseTechnique } from './types';
 export const techniqueCatalog = {
+  'standing-dual-cable-reverse-fly': {
+    revision: 1,
+    scope: 'cable reverse fly',
+    setup: [
+      'Face the pulleys at shoulder height, holding the opposite handle in each hand.',
+    ],
+    movement: [
+      'Open the arms to the sides with a slight fixed elbow bend. Do not shrug; return slowly.',
+    ],
+    checks: ['Keep the return controlled.'],
+    mistakes: ['Avoid using momentum.'],
+    sources: ['pilot-fly-manual'],
+  },
+  'standing-cable-wood-chop-high-to-low': {
+    revision: 1,
+    scope: 'high-to-low cable wood chop',
+    setup: [
+      'Stand side-on to the high pulley and hold one handle with both hands.',
+    ],
+    movement: [
+      'Pull diagonally from the near shoulder to the far hip as your trunk turns. Keep the elbows soft and return under control; repeat on the other side.',
+    ],
+    checks: ['Keep the return controlled.'],
+    mistakes: ['Avoid using momentum.'],
+    sources: ['pilot-chop-manual'],
+  },
+  'cable-rope-pull-through': {
+    revision: 1,
+    scope: 'cable rope pull-through',
+    setup: [
+      'Face away from the low pulley and hold one rope end in each hand.',
+    ],
+    movement: [
+      'Hinge at the hips with soft knees and a neutral back. Stand by extending the hips without leaning back, then return slowly.',
+    ],
+    checks: ['Keep the return controlled.'],
+    mistakes: ['Avoid using momentum.'],
+    sources: ['pilot-pull-manual'],
+  },
   'upright-stationary-bike': {
     revision: 1,
     scope: 'Seated cycling on an upright stationary bike.',

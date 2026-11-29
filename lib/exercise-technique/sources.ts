@@ -1,4 +1,22 @@
 export const techniqueSources = {
+  'pilot-fly-manual': {
+    publisher: 'Life Fitness',
+    title: 'Cable Motion Multi Jungle Owner’s Manual',
+    url: 'https://fitnesssuperstore.info/pdfs/Life%20Fitness%20Cable%20Motion-Multi%20Jungle%20Owners%20Manual.pdf',
+    checkedOn: '2026-11-29',
+  },
+  'pilot-chop-manual': {
+    publisher: 'Speediance',
+    title: 'Cable Wood Chop: High-to-Low vs Low-to-High',
+    url: 'https://www.speediance.com/blogs/fitness/cable-wood-chop-high-to-low-vs-low-to-high',
+    checkedOn: '2026-11-29',
+  },
+  'pilot-pull-manual': {
+    publisher: 'Lifespan Fitness',
+    title: 'CSST-SM25 exercise chart',
+    url: 'https://share.lifespanonline.com.au/workout-charts/CSST-SM25_Workout.pdf',
+    checkedOn: '2026-11-29',
+  },
   'nasm-face-pull': {
     publisher: 'National Academy of Sports Medicine',
     title: 'Face Pull',

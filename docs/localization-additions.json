@@ -1490,5 +1490,397 @@
     "context": "StringLiteral/PropertyAssignment:value/ObjectLiteralExpression/ArrayLiteralExpression/JsxExpression",
     "kind": "internal",
     "reason": "Date, layout, icon or exercise phase identifier."
+  },
+  {
+    "file": "components/ExerciseArtworkWordmark.tsx",
+    "line": 57,
+    "text": "`matrix(${pilot.matrixNormalized.join(' ')})`",
+    "context": "TemplateExpression/JsxExpression/JsxAttribute:transform/JsxAttributes/JsxSelfClosingElement",
+    "kind": "internal",
+    "reason": "Stable identifier, localized key, runtime geometry or technique phase; not displayed verbatim."
+  },
+  {
+    "file": "components/MuscleFunction.tsx",
+    "line": 51,
+    "text": "glutes",
+    "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable identifier, localized key, runtime geometry or technique phase; not displayed verbatim."
+  },
+  {
+    "file": "components/MuscleFunction.tsx",
+    "line": 53,
+    "text": "abs",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Stable identifier, localized key, runtime geometry or technique phase; not displayed verbatim."
+  },
+  {
+    "file": "components/TechniqueArtwork.tsx",
+    "line": 137,
+    "text": "START",
+    "context": "StringLiteral/BinaryExpression/ConditionalExpression/JsxExpression/JsxAttribute:phase",
+    "kind": "internal",
+    "reason": "Stable identifier, localized key, runtime geometry or technique phase; not displayed verbatim."
+  },
+  {
+    "file": "components/TechniqueArtwork.tsx",
+    "line": 137,
+    "text": "start",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:phase/JsxAttributes",
+    "kind": "internal",
+    "reason": "Stable identifier, localized key, runtime geometry or technique phase; not displayed verbatim."
+  },
+  {
+    "file": "components/TechniqueArtwork.tsx",
+    "line": 137,
+    "text": "finish",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:phase/JsxAttributes",
+    "kind": "internal",
+    "reason": "Stable identifier, localized key, runtime geometry or technique phase; not displayed verbatim."
+  },
+  {
+    "file": "lib/anatomical-muscle-map.ts",
+    "line": 18,
+    "text": "gluteus-maximus-left",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:'gluteus-maximus'/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "Stable identifier, localized key, runtime geometry or technique phase; not displayed verbatim."
+  },
+  {
+    "file": "lib/anatomical-muscle-map.ts",
+    "line": 18,
+    "text": "gluteus-maximus-right",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:'gluteus-maximus'/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "Stable identifier, localized key, runtime geometry or technique phase; not displayed verbatim."
+  },
+  {
+    "file": "lib/anatomical-muscle-map.ts",
+    "line": 19,
+    "text": "external-oblique-left",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:'external-obliques'/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "Stable identifier, localized key, runtime geometry or technique phase; not displayed verbatim."
+  },
+  {
+    "file": "lib/anatomical-muscle-map.ts",
+    "line": 19,
+    "text": "external-oblique-right",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:'external-obliques'/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "Stable identifier, localized key, runtime geometry or technique phase; not displayed verbatim."
+  },
+  {
+    "file": "lib/anatomical-muscle-map.ts",
+    "line": 21,
+    "text": "hamstrings-left-biceps-femoris",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:hamstrings/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "Stable identifier, localized key, runtime geometry or technique phase; not displayed verbatim."
+  },
+  {
+    "file": "lib/anatomical-muscle-map.ts",
+    "line": 22,
+    "text": "hamstrings-right-biceps-femoris",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:hamstrings/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "Stable identifier, localized key, runtime geometry or technique phase; not displayed verbatim."
+  },
+  {
+    "file": "lib/anatomical-muscle-map.ts",
+    "line": 23,
+    "text": "hamstrings-left-semitendinosus",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:hamstrings/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "Stable identifier, localized key, runtime geometry or technique phase; not displayed verbatim."
+  },
+  {
+    "file": "lib/anatomical-muscle-map.ts",
+    "line": 24,
+    "text": "hamstrings-right-semitendinosus",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:hamstrings/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "Stable identifier, localized key, runtime geometry or technique phase; not displayed verbatim."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 42,
+    "text": "standing-dual-cable-reverse-fly",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable identifier, localized key, runtime geometry or technique phase; not displayed verbatim."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 43,
+    "text": "standing-cable-wood-chop-high-to-low",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable identifier, localized key, runtime geometry or technique phase; not displayed verbatim."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 44,
+    "text": "cable-rope-pull-through",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable identifier, localized key, runtime geometry or technique phase; not displayed verbatim."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 30,
+    "text": "Standing Dual-Cable Reverse Fly",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Exercise guide or library label with all enabled locale entries."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 33,
+    "text": "rhomboids",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:secondary/ObjectLiteralExpression/PropertyAssignment:regionalMuscles",
+    "kind": "internal",
+    "reason": "Stable identifier, localized key, runtime geometry or technique phase; not displayed verbatim."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 40,
+    "text": "Standing High-to-Low Cable Wood Chop",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Exercise guide or library label with all enabled locale entries."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 41,
+    "text": "external-obliques",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:primary/ObjectLiteralExpression/PropertyAssignment:regionalMuscles",
+    "kind": "internal",
+    "reason": "Stable identifier, localized key, runtime geometry or technique phase; not displayed verbatim."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 47,
+    "text": "Cable Rope Pull-Through",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Exercise guide or library label with all enabled locale entries."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 49,
+    "text": "gluteus-maximus",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:primary/ObjectLiteralExpression/PropertyAssignment:regionalMuscles",
+    "kind": "internal",
+    "reason": "Stable identifier, localized key, runtime geometry or technique phase; not displayed verbatim."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 50,
+    "text": "hamstrings",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:secondary/ObjectLiteralExpression/PropertyAssignment:regionalMuscles",
+    "kind": "internal",
+    "reason": "Stable identifier, localized key, runtime geometry or technique phase; not displayed verbatim."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 6,
+    "text": "cable reverse fly",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'standing-dual-cable-reverse-fly'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Exercise guide or library label with all enabled locale entries."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 8,
+    "text": "Face the pulleys at shoulder height, holding the opposite handle in each hand.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'standing-dual-cable-reverse-fly'",
+    "kind": "canonical",
+    "reason": "Exercise guide or library label with all enabled locale entries."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 11,
+    "text": "Open the arms to the sides with a slight fixed elbow bend. Do not shrug; return slowly.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'standing-dual-cable-reverse-fly'",
+    "kind": "canonical",
+    "reason": "Exercise guide or library label with all enabled locale entries."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 13,
+    "text": "Keep the return controlled.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'standing-dual-cable-reverse-fly'",
+    "kind": "canonical",
+    "reason": "Exercise guide or library label with all enabled locale entries."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 14,
+    "text": "Avoid using momentum.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'standing-dual-cable-reverse-fly'",
+    "kind": "canonical",
+    "reason": "Exercise guide or library label with all enabled locale entries."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 15,
+    "text": "pilot-fly-manual",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'standing-dual-cable-reverse-fly'",
+    "kind": "internal",
+    "reason": "Stable identifier, localized key, runtime geometry or technique phase; not displayed verbatim."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 19,
+    "text": "high-to-low cable wood chop",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'standing-cable-wood-chop-high-to-low'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Exercise guide or library label with all enabled locale entries."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 21,
+    "text": "Stand side-on to the high pulley and hold one handle with both hands.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'standing-cable-wood-chop-high-to-low'",
+    "kind": "canonical",
+    "reason": "Exercise guide or library label with all enabled locale entries."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 24,
+    "text": "Pull diagonally from the near shoulder to the far hip as your trunk turns. Keep the elbows soft and return under control; repeat on the other side.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'standing-cable-wood-chop-high-to-low'",
+    "kind": "canonical",
+    "reason": "Exercise guide or library label with all enabled locale entries."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 26,
+    "text": "Keep the return controlled.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'standing-cable-wood-chop-high-to-low'",
+    "kind": "canonical",
+    "reason": "Exercise guide or library label with all enabled locale entries."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 27,
+    "text": "Avoid using momentum.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'standing-cable-wood-chop-high-to-low'",
+    "kind": "canonical",
+    "reason": "Exercise guide or library label with all enabled locale entries."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 28,
+    "text": "pilot-chop-manual",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'standing-cable-wood-chop-high-to-low'",
+    "kind": "internal",
+    "reason": "Stable identifier, localized key, runtime geometry or technique phase; not displayed verbatim."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 32,
+    "text": "cable rope pull-through",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'cable-rope-pull-through'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Exercise guide or library label with all enabled locale entries."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 34,
+    "text": "Face away from the low pulley and hold one rope end in each hand.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'cable-rope-pull-through'",
+    "kind": "canonical",
+    "reason": "Exercise guide or library label with all enabled locale entries."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 37,
+    "text": "Hinge at the hips with soft knees and a neutral back. Stand by extending the hips without leaning back, then return slowly.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'cable-rope-pull-through'",
+    "kind": "canonical",
+    "reason": "Exercise guide or library label with all enabled locale entries."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 39,
+    "text": "Keep the return controlled.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'cable-rope-pull-through'",
+    "kind": "canonical",
+    "reason": "Exercise guide or library label with all enabled locale entries."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 40,
+    "text": "Avoid using momentum.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'cable-rope-pull-through'",
+    "kind": "canonical",
+    "reason": "Exercise guide or library label with all enabled locale entries."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 41,
+    "text": "pilot-pull-manual",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'cable-rope-pull-through'",
+    "kind": "internal",
+    "reason": "Stable identifier, localized key, runtime geometry or technique phase; not displayed verbatim."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 3,
+    "text": "Life Fitness",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'pilot-fly-manual'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Publisher and title of the referenced manual."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 4,
+    "text": "Cable Motion Multi Jungle Owner’s Manual",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'pilot-fly-manual'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Publisher and title of the referenced manual."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 9,
+    "text": "Speediance",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'pilot-chop-manual'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Publisher and title of the referenced manual."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 10,
+    "text": "Cable Wood Chop: High-to-Low vs Low-to-High",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'pilot-chop-manual'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Publisher and title of the referenced manual."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 15,
+    "text": "Lifespan Fitness",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'pilot-pull-manual'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Publisher and title of the referenced manual."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 16,
+    "text": "CSST-SM25 exercise chart",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'pilot-pull-manual'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Publisher and title of the referenced manual."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 51,
+    "text": "American Council on Exercise",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'ace-captains-chair'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Publisher and title of the referenced manual."
   }
 ]

@@ -3,6 +3,21 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'standing-dual-cable-reverse-fly': [
+      'reverse fly bằng cáp',
+      'dang tay tập vai sau với cáp',
+      'cable rear delt fly',
+    ],
+    'standing-cable-wood-chop-high-to-low': [
+      'wood chop cáp cao xuống thấp',
+      'xoay thân kéo cáp chéo xuống',
+      'high to low cable chop',
+    ],
+    'cable-rope-pull-through': [
+      'cable pull through',
+      'kéo dây thừng qua giữa hai chân',
+      'duỗi hông với cáp thấp',
+    ],
     'cable-rope-face-pull': [
       'Face pull',
       'Kéo cáp ngang mặt',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.muscle.gluteus-maximus': 'Den store setemuskelen',
+  'catalog.muscle.external-obliques': 'De ytre skrå magemusklene',
   'catalog.muscle.rhomboids': 'Rombemusklene',
   'catalog.muscle.trapezius-middle': 'Midtre del av kappemuskelen',
   'catalog.muscle.infraspinatus': 'Infraspinatus',

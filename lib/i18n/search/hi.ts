@@ -3,6 +3,21 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search-only aliases. They never change exercise identities or stored names.
   exercise: {
+    'standing-dual-cable-reverse-fly': [
+      'केबल रिवर्स फ्लाइज',
+      'केबल पर रियर डेल्ट फ्लाई',
+      'पीछे के कंधों की केबल फ्लाई',
+    ],
+    'standing-cable-wood-chop-high-to-low': [
+      'हाई टू लो केबल वुडचॉप',
+      'ऊपरी पुली से तिरछा खिंचाव',
+      'केबल वुड चॉपर हाई टू लो',
+    ],
+    'cable-rope-pull-through': [
+      'रोप पुल थ्रू',
+      'पैरों के बीच से रस्सी खींचना',
+      'लो पुली के साथ हिप एक्सटेंशन',
+    ],
     'cable-rope-face-pull': [
       'फेस पुल',
       'चेहरे की ओर रस्सी खींचना',

@@ -2,6 +2,21 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-dual-cable-reverse-fly': [
+      'کیبل سے الٹی فلائی',
+      'کیبل سے پچھلے کندھوں کی فلائی',
+      'دو کیبلوں پر ریورس فلائی',
+    ],
+    'standing-cable-wood-chop-high-to-low': [
+      'اوپر سے نیچے ترچھا کیبل کھینچنا',
+      'ہائی ٹو لو ووڈ چاپ',
+      'اوپری پلی سے ترچھا کھینچاؤ',
+    ],
+    'cable-rope-pull-through': [
+      'کیبل پل تھرو',
+      'لو پلی پر رسی سے کولہے سیدھے کرنا',
+      'رسی والا پل تھرو',
+    ],
     'cable-rope-face-pull': [
       'فیس پل',
       'رسی چہرے کی طرف کھینچنا',

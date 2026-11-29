@@ -1,4 +1,9 @@
 export default {
+  'catalog.exercise.standing-dual-cable-reverse-fly':
+    'зворотне розведення рук у кросовері',
+  'catalog.exercise.standing-cable-wood-chop-high-to-low':
+    'дроворуб на блоці згори вниз',
+  'catalog.exercise.cable-rope-pull-through': 'тяга каната між ногами',
   'catalog.exercise.cable-rope-face-pull': 'Тяга каната до обличчя',
   'catalog.exercise.upright-stationary-bike': 'Вертикальний велотренажер',
   'catalog.exercise.treadmill-walking': 'Ходьба на біговій доріжці',

@@ -1,4 +1,8 @@
 export default {
+  'catalog.exercise.standing-dual-cable-reverse-fly': 'কেবল রিভার্স ফ্লাই',
+  'catalog.exercise.standing-cable-wood-chop-high-to-low':
+    'উপর থেকে নিচে কেবল উড চপ',
+  'catalog.exercise.cable-rope-pull-through': 'কেবল পুল থ্রু',
   'catalog.exercise.cable-rope-face-pull': 'কেবল রোপ ফেস পুল',
   'catalog.exercise.upright-stationary-bike': 'সোজা ভঙ্গির স্থির ব্যায়ামের সাইকেল',
   'catalog.exercise.treadmill-walking': 'ট্রেডমিলে হাঁটা',

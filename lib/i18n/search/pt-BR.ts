@@ -3,6 +3,21 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-dual-cable-reverse-fly': [
+      'crucifixos inversos na polia',
+      'crucifixo invertido no crossover',
+      'voador inverso no cabo',
+    ],
+    'standing-cable-wood-chop-high-to-low': [
+      'lenhador na polia alta',
+      'rotações diagonais na polia alta',
+      'wood chop na polia alta',
+    ],
+    'cable-rope-pull-through': [
+      'pull-through com corda',
+      'extensão de quadril na polia baixa',
+      'extensões de quadril com corda',
+    ],
     'cable-rope-face-pull': [
       'Face pull',
       'Puxada para o rosto na polia',

@@ -1,4 +1,30 @@
 export default {
+  'guide.cable-rope-pull-through.checks.0': '戻す動きをコントロールします。',
+  'guide.cable-rope-pull-through.mistakes.0': '反動を使わないでください。',
+  'guide.standing-cable-wood-chop-high-to-low.checks.0':
+    '戻す動きをコントロールします。',
+  'guide.standing-cable-wood-chop-high-to-low.mistakes.0':
+    '反動を使わないでください。',
+  'guide.standing-dual-cable-reverse-fly.checks.0':
+    '戻す動きをコントロールします。',
+  'guide.standing-dual-cable-reverse-fly.mistakes.0':
+    '反動を使わないでください。',
+  'guide.standing-dual-cable-reverse-fly.scope': 'ケーブルリバースフライ',
+  'guide.standing-dual-cable-reverse-fly.setup.0':
+    '肩の高さに合わせたプーリーに向かって立ち、左右反対側のハンドルを握ります。',
+  'guide.standing-dual-cable-reverse-fly.movement.0':
+    '肘の軽い曲げを保って腕を横に開きます。 肩をすくめず、ゆっくり戻します。',
+  'guide.standing-cable-wood-chop-high-to-low.scope':
+    'ケーブルウッドチョップ 上から下',
+  'guide.standing-cable-wood-chop-high-to-low.setup.0':
+    '上段プーリーに対して横向きに立ち、1つのハンドルを両手で握ります。',
+  'guide.standing-cable-wood-chop-high-to-low.movement.0':
+    '体幹をひねり、近い肩から反対側の腰へ斜めに引きます。 肘を軽く曲げたまま、ゆっくり戻して反対側も行います。',
+  'guide.cable-rope-pull-through.scope': 'ケーブルプルスルー',
+  'guide.cable-rope-pull-through.setup.0':
+    '下段プーリーに背を向け、ロープの両端を片手ずつ握ります。',
+  'guide.cable-rope-pull-through.movement.0':
+    '膝を軽く曲げ、背中を中立に保ってお尻を後ろに引きます。 反り返らず股関節を伸ばして立ち、ゆっくり戻します。',
   'guide.cable-rope-face-pull.scope':
     'ケーブルマシンの前に立ち、ロープを顔に向かって引く種目。',
   'guide.cable-rope-face-pull.setup.0':

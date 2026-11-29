@@ -1,4 +1,8 @@
 export default {
+  'catalog.exercise.standing-dual-cable-reverse-fly': 'केबल रिव्हर्स फ्लाय',
+  'catalog.exercise.standing-cable-wood-chop-high-to-low':
+    'वरून खाली केबल वुड चॉप',
+  'catalog.exercise.cable-rope-pull-through': 'केबल पुल थ्रू',
   'catalog.exercise.cable-rope-face-pull': 'केबलवर दोरीने फेस पुल',
   'catalog.exercise.upright-stationary-bike':
     'सरळ बसून चालवायची स्थिर व्यायाम सायकल',

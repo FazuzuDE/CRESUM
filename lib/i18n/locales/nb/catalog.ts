@@ -1,4 +1,8 @@
 export default {
+  'catalog.exercise.standing-dual-cable-reverse-fly': 'reverse fly i kabel',
+  'catalog.exercise.standing-cable-wood-chop-high-to-low':
+    'woodchop i kabel ovenfra og ned',
+  'catalog.exercise.cable-rope-pull-through': 'cable pull-through',
   'catalog.exercise.cable-rope-face-pull': 'Face pull med tau',
   'catalog.exercise.upright-stationary-bike': 'Oppreist ergometersykkel',
   'catalog.exercise.treadmill-walking': 'Gange på tredemølle',

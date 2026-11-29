@@ -1,4 +1,6 @@
 export default {
+  'catalog.muscle.gluteus-maximus': 'Grand fessier',
+  'catalog.muscle.external-obliques': 'Obliques externes de l’abdomen',
   'catalog.muscle.rhomboids': 'Rhomboïdes',
   'catalog.muscle.trapezius-middle': 'Trapèze moyen',
   'catalog.muscle.infraspinatus': 'Infra-épineux',

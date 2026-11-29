@@ -1,4 +1,6 @@
 export default {
+  'catalog.muscle.gluteus-maximus': 'పెద్ద పిరుదు కండరం',
+  'catalog.muscle.external-obliques': 'బయటి వాలు ఉదర కండరాలు',
   'catalog.muscle.rhomboids': 'రోంబాయిడ్ కండరాలు',
   'catalog.muscle.trapezius-middle': 'ట్రాపీజియస్ మధ్య భాగం',
   'catalog.muscle.infraspinatus': 'ఇన్‌ఫ్రాస్పైనేటస్ కండరం',

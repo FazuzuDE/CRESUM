@@ -1,4 +1,6 @@
 export default {
+  'catalog.muscle.gluteus-maximus': 'Grote bilspier',
+  'catalog.muscle.external-obliques': 'Buitenste schuine buikspieren',
   'catalog.muscle.rhomboids': 'Ruitvormige spieren',
   'catalog.muscle.trapezius-middle': 'Middelste monnikskapspier',
   'catalog.muscle.infraspinatus': 'Onderdoornspier',

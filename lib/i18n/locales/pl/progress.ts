@@ -1,4 +1,6 @@
 export default {
+  'catalog.muscle.gluteus-maximus': 'Mięsień pośladkowy wielki',
+  'catalog.muscle.external-obliques': 'Mięśnie skośne zewnętrzne brzucha',
   'catalog.muscle.rhomboids': 'Mięśnie równoległoboczne',
   'catalog.muscle.trapezius-middle': 'Środkowa część mięśnia czworobocznego',
   'catalog.muscle.infraspinatus': 'Mięsień podgrzebieniowy',

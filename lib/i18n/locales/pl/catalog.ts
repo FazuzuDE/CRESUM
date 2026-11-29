@@ -1,4 +1,9 @@
 export default {
+  'catalog.exercise.standing-dual-cable-reverse-fly':
+    'odwrotne rozpiętki na wyciągu',
+  'catalog.exercise.standing-cable-wood-chop-high-to-low':
+    'drwal na wyciągu z góry w dół',
+  'catalog.exercise.cable-rope-pull-through': 'pull through na wyciągu',
   'catalog.exercise.cable-rope-face-pull': 'Przyciąganie liny do twarzy',
   'catalog.exercise.upright-stationary-bike': 'Pionowy rower stacjonarny',
   'catalog.exercise.treadmill-walking': 'Marsz na bieżni',

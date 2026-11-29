@@ -1,4 +1,27 @@
 export default {
+  'guide.cable-rope-pull-through.checks.0': 'परत येतानाची हालचाल नियंत्रित ठेवा.',
+  'guide.cable-rope-pull-through.mistakes.0': 'झटका देऊ नका.',
+  'guide.standing-cable-wood-chop-high-to-low.checks.0':
+    'परत येतानाची हालचाल नियंत्रित ठेवा.',
+  'guide.standing-cable-wood-chop-high-to-low.mistakes.0': 'झटका देऊ नका.',
+  'guide.standing-dual-cable-reverse-fly.checks.0':
+    'परत येतानाची हालचाल नियंत्रित ठेवा.',
+  'guide.standing-dual-cable-reverse-fly.mistakes.0': 'झटका देऊ नका.',
+  'guide.standing-dual-cable-reverse-fly.scope': 'केबल रिव्हर्स फ्लाय',
+  'guide.standing-dual-cable-reverse-fly.setup.0':
+    'खांद्यांच्या उंचीवरच्या पुलींकडे तोंड करून प्रत्येक हाताने विरुद्ध हँडल धरा.',
+  'guide.standing-dual-cable-reverse-fly.movement.0':
+    'कोपरांचा हलका बाक कायम ठेवून हात बाजूंना पसरा. खांदे उचलू नका आणि हळू परत या.',
+  'guide.standing-cable-wood-chop-high-to-low.scope': 'वरून खाली केबल वुड चॉप',
+  'guide.standing-cable-wood-chop-high-to-low.setup.0':
+    'वरच्या पुलीकडे बाजू करून उभे रहा आणि एक हँडल दोन्ही हातांनी धरा.',
+  'guide.standing-cable-wood-chop-high-to-low.movement.0':
+    'धड वळवत जवळच्या खांद्याकडून विरुद्ध नितंबाकडे तिरपे ओढा. कोपरे किंचित वाकवून नियंत्रितपणे परत या आणि बाजू बदला.',
+  'guide.cable-rope-pull-through.scope': 'केबल पुल थ्रू',
+  'guide.cable-rope-pull-through.setup.0':
+    'खालच्या पुलीकडे पाठ करून उभे रहा आणि दोरीचे एक टोक प्रत्येक हातात घ्या.',
+  'guide.cable-rope-pull-through.movement.0':
+    'गुडघे किंचित वाकवून कंबर मागे न्या आणि पाठ नैसर्गिक स्थितीत ठेवा. मागे न झुकता नितंब सरळ करा आणि हळू परत या.',
   'guide.cable-rope-face-pull.scope':
     'केबल मशीनवर उभे राहून दोरी चेहऱ्याकडे ओढण्याचा व्यायाम.',
   'guide.cable-rope-face-pull.setup.0':

@@ -77,7 +77,10 @@ function ExerciseVariantEquipmentRow({
       </View>
       <View style={s.copy}>
         <Text style={s.detail}>{t(policy.label)}</Text>
-        <Text style={s.name}>{name}</Text>
+        <Text style={s.name}>
+          {name}
+          {choice?.quantity === 2 ? ' ×2' : null}
+        </Text>
         <Text style={s.detail}>
           {choice?.gripKey
             ? t(choice.gripKey)

@@ -3,6 +3,21 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-dual-cable-reverse-fly': [
+      'apertura inversa en polea',
+      'vuelo inverso en poleas',
+      'pájaros en polea',
+    ],
+    'standing-cable-wood-chop-high-to-low': [
+      'leñador con polea alta',
+      'giros diagonales en polea alta',
+      'woodchop en polea alta',
+    ],
+    'cable-rope-pull-through': [
+      'pull-through con cuerda',
+      'extensión de cadera en polea baja',
+      'extensiones de cadera con cuerda',
+    ],
     'cable-rope-face-pull': [
       'Face pull',
       'Jalón a la cara',

@@ -15,6 +15,14 @@ export const anatomicalRegions = atlas.regions as (Omit<
 > & { groupId: MuscleId | null })[];
 
 export const regionalAnatomicalPatches = {
+  'gluteus-maximus': ['gluteus-maximus-left', 'gluteus-maximus-right'],
+  'external-obliques': ['external-oblique-left', 'external-oblique-right'],
+  hamstrings: [
+    'hamstrings-left-biceps-femoris',
+    'hamstrings-right-biceps-femoris',
+    'hamstrings-left-semitendinosus',
+    'hamstrings-right-semitendinosus',
+  ],
   'rear-delts': [
     'posterior-shoulder-surface-left-reference',
     'posterior-shoulder-surface-right-reference',

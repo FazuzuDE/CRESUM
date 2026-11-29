@@ -1,4 +1,28 @@
 export default {
+  'guide.cable-rope-pull-through.checks.0': 'ফেরার গতি নিয়ন্ত্রণে রাখুন।',
+  'guide.cable-rope-pull-through.mistakes.0': 'ঝাঁকুনি দিয়ে টানবেন না।',
+  'guide.standing-cable-wood-chop-high-to-low.checks.0':
+    'ফেরার গতি নিয়ন্ত্রণে রাখুন।',
+  'guide.standing-cable-wood-chop-high-to-low.mistakes.0':
+    'ঝাঁকুনি দিয়ে টানবেন না।',
+  'guide.standing-dual-cable-reverse-fly.checks.0': 'ফেরার গতি নিয়ন্ত্রণে রাখুন।',
+  'guide.standing-dual-cable-reverse-fly.mistakes.0': 'ঝাঁকুনি দিয়ে টানবেন না।',
+  'guide.standing-dual-cable-reverse-fly.scope': 'কেবল রিভার্স ফ্লাই',
+  'guide.standing-dual-cable-reverse-fly.setup.0':
+    'কাঁধের সমান উচ্চতার পুলির দিকে মুখ করে প্রতিটি হাতে বিপরীত হাতল ধরুন।',
+  'guide.standing-dual-cable-reverse-fly.movement.0':
+    'কনুই সামান্য ভাঁজ রেখেই বাহু দুপাশে খুলুন। কাঁধ উঁচু করবেন না এবং ধীরে ফিরুন।',
+  'guide.standing-cable-wood-chop-high-to-low.scope':
+    'উপর থেকে নিচে কেবল উড চপ',
+  'guide.standing-cable-wood-chop-high-to-low.setup.0':
+    'ওপরের পুলির দিকে কাত হয়ে এক হাতল দুই হাতে ধরুন।',
+  'guide.standing-cable-wood-chop-high-to-low.movement.0':
+    'ধড় ঘুরিয়ে কাছের কাঁধ থেকে বিপরীত নিতম্বের দিকে তির্যকভাবে টানুন। কনুই সামান্য ভাঁজ রাখুন, নিয়ন্ত্রণে ফিরুন ও পাশ বদলান।',
+  'guide.cable-rope-pull-through.scope': 'কেবল পুল থ্রু',
+  'guide.cable-rope-pull-through.setup.0':
+    'নিচের পুলির দিকে পিঠ দিয়ে দাঁড়ান এবং দড়ির একটি করে প্রান্ত ধরুন।',
+  'guide.cable-rope-pull-through.movement.0':
+    'হাঁটু হালকা ভাঁজ করে নিতম্ব পেছনে নিন এবং পিঠ স্বাভাবিক রাখুন। পেছনে না হেলে নিতম্ব সোজা করুন, তারপর ধীরে ফিরুন।',
   'guide.cable-rope-face-pull.scope':
     'কেবল মেশিনের সামনে দাঁড়িয়ে দুই প্রান্তের দড়ি মুখের দিকে টানার ব্যায়াম।',
   'guide.cable-rope-face-pull.setup.0':

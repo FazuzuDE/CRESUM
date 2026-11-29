@@ -1,4 +1,26 @@
 export default {
+  'guide.cable-rope-pull-through.checks.0': 'Controla el regreso.',
+  'guide.cable-rope-pull-through.mistakes.0': 'Evita impulsarte.',
+  'guide.standing-cable-wood-chop-high-to-low.checks.0': 'Controla el regreso.',
+  'guide.standing-cable-wood-chop-high-to-low.mistakes.0': 'Evita impulsarte.',
+  'guide.standing-dual-cable-reverse-fly.checks.0': 'Controla el regreso.',
+  'guide.standing-dual-cable-reverse-fly.mistakes.0': 'Evita impulsarte.',
+  'guide.standing-dual-cable-reverse-fly.scope': 'aperturas inversas en polea',
+  'guide.standing-dual-cable-reverse-fly.setup.0':
+    'Mira hacia las poleas a la altura de los hombros y sujeta con cada mano la empuñadura opuesta.',
+  'guide.standing-dual-cable-reverse-fly.movement.0':
+    'Abre los brazos manteniendo una ligera flexión de los codos. No encojas los hombros y vuelve despacio.',
+  'guide.standing-cable-wood-chop-high-to-low.scope':
+    'leñador en polea de arriba abajo',
+  'guide.standing-cable-wood-chop-high-to-low.setup.0':
+    'Ponte de lado a la polea alta y agarra una empuñadura con las dos manos.',
+  'guide.standing-cable-wood-chop-high-to-low.movement.0':
+    'Gira el tronco y tira en diagonal desde el hombro más cercano hasta la cadera contraria. Mantén los codos ligeramente flexionados, vuelve con control y cambia de lado.',
+  'guide.cable-rope-pull-through.scope': 'pull through en polea',
+  'guide.cable-rope-pull-through.setup.0':
+    'Ponte de espaldas a la polea baja y sujeta un extremo de la cuerda con cada mano.',
+  'guide.cable-rope-pull-through.movement.0':
+    'Lleva la cadera atrás, flexiona un poco las rodillas y mantén la espalda neutra. Extiende la cadera sin inclinarte hacia atrás y vuelve despacio.',
   'guide.cable-rope-face-pull.scope':
     'Tirón de pie hacia la cara con cuerda en polea.',
   'guide.cable-rope-face-pull.setup.0':

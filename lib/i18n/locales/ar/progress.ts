@@ -1,4 +1,6 @@
 export default {
+  'catalog.muscle.gluteus-maximus': 'العضلة الألوية الكبرى',
+  'catalog.muscle.external-obliques': 'العضلات المائلة الخارجية للبطن',
   'catalog.muscle.rhomboids': 'العضلات المعينية',
   'catalog.muscle.trapezius-middle': 'الجزء الأوسط من العضلة شبه المنحرفة',
   'catalog.muscle.infraspinatus': 'العضلة تحت الشوكة',

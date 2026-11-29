@@ -1,4 +1,28 @@
 export default {
+  'guide.cable-rope-pull-through.checks.0': 'Styr bevægelsen tilbage.',
+  'guide.cable-rope-pull-through.mistakes.0': 'Undgå at bruge sving.',
+  'guide.standing-cable-wood-chop-high-to-low.checks.0':
+    'Styr bevægelsen tilbage.',
+  'guide.standing-cable-wood-chop-high-to-low.mistakes.0':
+    'Undgå at bruge sving.',
+  'guide.standing-dual-cable-reverse-fly.checks.0': 'Styr bevægelsen tilbage.',
+  'guide.standing-dual-cable-reverse-fly.mistakes.0': 'Undgå at bruge sving.',
+  'guide.standing-dual-cable-reverse-fly.scope': 'reverse fly i kabel',
+  'guide.standing-dual-cable-reverse-fly.setup.0':
+    'Stå med front mod trisserne i skulderhøjde, og tag det modsatte håndtag i hver hånd.',
+  'guide.standing-dual-cable-reverse-fly.movement.0':
+    'Før armene ud til siderne med et let, fast bøj i albuerne. Løft ikke skuldrene, og vend langsomt tilbage.',
+  'guide.standing-cable-wood-chop-high-to-low.scope':
+    'woodchop i kabel fra høj til lav',
+  'guide.standing-cable-wood-chop-high-to-low.setup.0':
+    'Stå med siden til den høje trisse, og hold ét håndtag med begge hænder.',
+  'guide.standing-cable-wood-chop-high-to-low.movement.0':
+    'Drej overkroppen, og træk diagonalt fra den nærmeste skulder til den modsatte hofte. Hold albuerne let bøjede, vend kontrolleret tilbage, og skift side.',
+  'guide.cable-rope-pull-through.scope': 'cable pull-through',
+  'guide.cable-rope-pull-through.setup.0':
+    'Stå med ryggen til den lave trisse, og hold en rebende i hver hånd.',
+  'guide.cable-rope-pull-through.movement.0':
+    'Skub hoften bagud med let bøjede knæ og neutral ryg. Stræk hoften til oprejst stilling uden at læne dig bagud, og vend langsomt tilbage.',
   'guide.cable-rope-face-pull.scope':
     'Stående træk mod ansigtet med et reb i kabeltårnet.',
   'guide.cable-rope-face-pull.setup.0':

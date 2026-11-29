@@ -1,4 +1,6 @@
 export default {
+  'catalog.muscle.gluteus-maximus': 'பெரிய புட்டத் தசை',
+  'catalog.muscle.external-obliques': 'வயிற்றின் வெளிப்புறச் சாய்வுத் தசைகள்',
   'catalog.muscle.rhomboids': 'ரோம்பாய்டு தசைகள்',
   'catalog.muscle.trapezius-middle': 'டிராப்பீசியஸ் தசையின் நடுப்பகுதி',
   'catalog.muscle.infraspinatus': 'இன்ஃப்ராஸ்பினேட்டஸ் தசை',

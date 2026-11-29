@@ -1,4 +1,6 @@
 export default {
+  'catalog.muscle.gluteus-maximus': 'मोठा नितंब स्नायू',
+  'catalog.muscle.external-obliques': 'पोटाचे बाहेरील तिरपे स्नायू',
   'catalog.muscle.rhomboids': 'रॉम्बॉइड स्नायू',
   'catalog.muscle.trapezius-middle': 'ट्रॅपिझियसचा मधला भाग',
   'catalog.muscle.infraspinatus': 'इन्फ्रास्पायनेटस स्नायू',

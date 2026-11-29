@@ -1,4 +1,6 @@
 export default {
+  'catalog.muscle.gluteus-maximus': 'کولہے کا بڑا عضلہ',
+  'catalog.muscle.external-obliques': 'پیٹ کے بیرونی ترچھے عضلات',
   'catalog.muscle.rhomboids': 'رومبوئیڈ عضلات',
   'catalog.muscle.trapezius-middle': 'ٹریپیزیئس کا درمیانی حصہ',
   'catalog.muscle.infraspinatus': 'انفراسپائنیٹس عضلہ',

@@ -1,4 +1,29 @@
 export default {
+  'guide.cable-rope-pull-through.checks.0': 'واپسی کی حرکت قابو میں رکھیں۔',
+  'guide.cable-rope-pull-through.mistakes.0': 'جھٹکے سے حرکت نہ کریں۔',
+  'guide.standing-cable-wood-chop-high-to-low.checks.0':
+    'واپسی کی حرکت قابو میں رکھیں۔',
+  'guide.standing-cable-wood-chop-high-to-low.mistakes.0':
+    'جھٹکے سے حرکت نہ کریں۔',
+  'guide.standing-dual-cable-reverse-fly.checks.0':
+    'واپسی کی حرکت قابو میں رکھیں۔',
+  'guide.standing-dual-cable-reverse-fly.mistakes.0': 'جھٹکے سے حرکت نہ کریں۔',
+  'guide.standing-dual-cable-reverse-fly.scope': 'کیبل ریورس فلائی',
+  'guide.standing-dual-cable-reverse-fly.setup.0':
+    'کندھوں کی اونچائی والی پلیوں کی طرف منہ کر کے کھڑے ہوں اور ہر ہاتھ سے سامنے والے مخالف ہینڈل کو پکڑیں۔',
+  'guide.standing-dual-cable-reverse-fly.movement.0':
+    'کہنیوں کا ہلکا خم برقرار رکھتے ہوئے بازو اطراف میں کھولیں۔ کندھے نہ اٹھائیں اور آہستہ واپس آئیں۔',
+  'guide.standing-cable-wood-chop-high-to-low.scope':
+    'کیبل ووڈ چاپ اوپر سے نیچے',
+  'guide.standing-cable-wood-chop-high-to-low.setup.0':
+    'اوپری پلی کی طرف پہلو کر کے کھڑے ہوں اور ایک ہینڈل دونوں ہاتھوں سے پکڑیں۔',
+  'guide.standing-cable-wood-chop-high-to-low.movement.0':
+    'دھڑ گھماتے ہوئے قریب کے کندھے سے مخالف کولہے تک ترچھا کھینچیں۔ کہنیاں ذرا مڑی رہیں؛ قابو سے واپس آئیں اور رخ بدلیں۔',
+  'guide.cable-rope-pull-through.scope': 'ٹانگوں کے بیچ سے رسی کھینچنا',
+  'guide.cable-rope-pull-through.setup.0':
+    'نچلی پلی کی طرف پشت کر کے کھڑے ہوں اور رسی کا ایک سرا ہر ہاتھ میں لیں۔',
+  'guide.cable-rope-pull-through.movement.0':
+    'کولہے پیچھے لے جائیں، گھٹنے ذرا موڑیں اور کمر کو قدرتی حالت میں رکھیں۔ پیچھے جھکے بغیر کولہے سیدھے کریں، پھر آہستہ واپس آئیں۔',
   'guide.cable-rope-face-pull.scope':
     'کیبل مشین پر کھڑے ہو کر رسی کو چہرے کی طرف کھینچنے کی ورزش۔',
   'guide.cable-rope-face-pull.setup.0':

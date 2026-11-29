@@ -1,4 +1,6 @@
 export default {
+  'catalog.muscle.gluteus-maximus': 'Otot bokong besar',
+  'catalog.muscle.external-obliques': 'Otot perut serong luar',
   'catalog.muscle.rhomboids': 'Otot romboid',
   'catalog.muscle.trapezius-middle': 'Trapezius tengah',
   'catalog.muscle.infraspinatus': 'Infraspinatus',

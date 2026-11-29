@@ -1,4 +1,8 @@
 export default {
+  'catalog.exercise.standing-dual-cable-reverse-fly': 'เคเบิลรีเวิร์สฟลาย',
+  'catalog.exercise.standing-cable-wood-chop-high-to-low':
+    'เคเบิลวูดช็อปจากบนลงล่าง',
+  'catalog.exercise.cable-rope-pull-through': 'เคเบิลพูลทรู',
   'catalog.exercise.cable-rope-face-pull': 'เฟซพูลด้วยเชือกกับเครื่องเคเบิล',
   'catalog.exercise.upright-stationary-bike': 'จักรยานออกกำลังกายแบบนั่งตรง',
   'catalog.exercise.treadmill-walking': 'เดินบนลู่วิ่ง',

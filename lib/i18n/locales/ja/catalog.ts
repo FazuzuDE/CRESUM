@@ -1,4 +1,8 @@
 export default {
+  'catalog.exercise.standing-dual-cable-reverse-fly': 'ケーブルリバースフライ',
+  'catalog.exercise.standing-cable-wood-chop-high-to-low':
+    'ケーブルウッドチョップ 上から下',
+  'catalog.exercise.cable-rope-pull-through': 'ケーブルプルスルー',
   'catalog.exercise.cable-rope-face-pull': 'ケーブルロープ・フェイスプル',
   'catalog.exercise.upright-stationary-bike': 'アップライト型エアロバイク',
   'catalog.exercise.treadmill-walking': 'トレッドミルでのウォーキング',

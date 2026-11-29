@@ -1,4 +1,6 @@
 export default {
+  'catalog.muscle.gluteus-maximus': 'বড় নিতম্ব পেশি',
+  'catalog.muscle.external-obliques': 'পেটের বাইরের তির্যক পেশি',
   'catalog.muscle.rhomboids': 'রম্বয়েড পেশি',
   'catalog.muscle.trapezius-middle': 'ট্র্যাপিজিয়াসের মাঝের অংশ',
   'catalog.muscle.infraspinatus': 'ইনফ্রাস্পাইনাটাস পেশি',

@@ -1,4 +1,30 @@
 export default {
+  'guide.cable-rope-pull-through.checks.0': 'Kontroluj ruch powrotny.',
+  'guide.cable-rope-pull-through.mistakes.0': 'Nie wykonuj ruchu z zamachem.',
+  'guide.standing-cable-wood-chop-high-to-low.checks.0':
+    'Kontroluj ruch powrotny.',
+  'guide.standing-cable-wood-chop-high-to-low.mistakes.0':
+    'Nie wykonuj ruchu z zamachem.',
+  'guide.standing-dual-cable-reverse-fly.checks.0': 'Kontroluj ruch powrotny.',
+  'guide.standing-dual-cable-reverse-fly.mistakes.0':
+    'Nie wykonuj ruchu z zamachem.',
+  'guide.standing-dual-cable-reverse-fly.scope':
+    'odwrotne rozpiętki na wyciągu',
+  'guide.standing-dual-cable-reverse-fly.setup.0':
+    'Stań przodem do wyciągów na wysokości barków i chwyć przeciwległy uchwyt każdą ręką.',
+  'guide.standing-dual-cable-reverse-fly.movement.0':
+    'Rozłóż ręce na boki, zachowując lekkie ugięcie łokci. Nie unoś barków i wróć powoli.',
+  'guide.standing-cable-wood-chop-high-to-low.scope':
+    'drwal na wyciągu z góry w dół',
+  'guide.standing-cable-wood-chop-high-to-low.setup.0':
+    'Stań bokiem do górnego wyciągu i chwyć jeden uchwyt obiema rękami.',
+  'guide.standing-cable-wood-chop-high-to-low.movement.0':
+    'Obróć tułów i pociągnij po skosie od bliższego barku do przeciwnego biodra. Trzymaj łokcie lekko ugięte, wróć pod kontrolą i zmień stronę.',
+  'guide.cable-rope-pull-through.scope': 'pull through na wyciągu',
+  'guide.cable-rope-pull-through.setup.0':
+    'Stań tyłem do dolnego wyciągu i chwyć po jednym końcu liny.',
+  'guide.cable-rope-pull-through.movement.0':
+    'Cofnij biodra, lekko ugnij kolana i zachowaj neutralną pozycję kręgosłupa. Wyprostuj biodra bez odchylania się do tyłu i powoli wróć.',
   'guide.cable-rope-face-pull.scope':
     'Przyciąganie liny do twarzy w pozycji stojącej przy wyciągu.',
   'guide.cable-rope-face-pull.setup.0':

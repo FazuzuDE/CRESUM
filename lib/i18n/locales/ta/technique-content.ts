@@ -1,4 +1,28 @@
 export default {
+  'guide.cable-rope-pull-through.checks.0': 'திரும்பும் இயக்கத்தைக் கட்டுப்படுத்துங்கள்.',
+  'guide.cable-rope-pull-through.mistakes.0': 'திடீரென இழுக்காதீர்கள்.',
+  'guide.standing-cable-wood-chop-high-to-low.checks.0':
+    'திரும்பும் இயக்கத்தைக் கட்டுப்படுத்துங்கள்.',
+  'guide.standing-cable-wood-chop-high-to-low.mistakes.0': 'திடீரென இழுக்காதீர்கள்.',
+  'guide.standing-dual-cable-reverse-fly.checks.0':
+    'திரும்பும் இயக்கத்தைக் கட்டுப்படுத்துங்கள்.',
+  'guide.standing-dual-cable-reverse-fly.mistakes.0': 'திடீரென இழுக்காதீர்கள்.',
+  'guide.standing-dual-cable-reverse-fly.scope': 'கேபிள் ரிவர்ஸ் ஃப்ளை',
+  'guide.standing-dual-cable-reverse-fly.setup.0':
+    'தோள் உயரத்தில் உள்ள புல்லிகளை நோக்கி நின்று, ஒவ்வொரு கையாலும் எதிர்ப்பக்கக் கைப்பிடியைப் பிடியுங்கள்.',
+  'guide.standing-dual-cable-reverse-fly.movement.0':
+    'முழங்கைகளைச் சற்று மடக்கியபடியே கைகளைப் பக்கங்களுக்குத் திறக்கவும். தோள்களை உயர்த்தாமல் மெதுவாகத் திரும்புங்கள்.',
+  'guide.standing-cable-wood-chop-high-to-low.scope':
+    'மேலிருந்து கீழாக கேபிள் வுட் சாப்',
+  'guide.standing-cable-wood-chop-high-to-low.setup.0':
+    'மேல் புல்லிக்குப் பக்கவாட்டில் நின்று, ஒரு கைப்பிடியை இரண்டு கைகளாலும் பிடியுங்கள்.',
+  'guide.standing-cable-wood-chop-high-to-low.movement.0':
+    'உடற்பகுதியைத் திருப்பி, அருகிலுள்ள தோளிலிருந்து எதிர்ப்புற இடுப்பு நோக்கிக் குறுக்காக இழுங்கள். முழங்கைகளைச் சற்று மடக்கி, கட்டுப்பாட்டுடன் திரும்பி, பக்கத்தை மாற்றுங்கள்.',
+  'guide.cable-rope-pull-through.scope': 'கேபிள் புல் த்ரூ',
+  'guide.cable-rope-pull-through.setup.0':
+    'கீழ் புல்லிக்கு முதுகைக் காட்டி நின்று, கயிற்றின் ஒவ்வொரு முனையையும் ஒரு கையில் பிடியுங்கள்.',
+  'guide.cable-rope-pull-through.movement.0':
+    'முழங்கால்களைச் சற்று மடக்கி இடுப்பைப் பின்னே தள்ளி, முதுகை இயல்பாக வைத்திருங்கள். பின்னே சாயாமல் இடுப்பை நீட்டி நிமிர்ந்து, மெதுவாகத் திரும்புங்கள்.',
   'guide.cable-rope-face-pull.scope':
     'கேபிள் இயந்திரத்தில் நின்று கயிற்றை முகத்தை நோக்கி இழுக்கும் பயிற்சி.',
   'guide.cable-rope-face-pull.setup.0':

@@ -3,6 +3,21 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'standing-dual-cable-reverse-fly': [
+      'केबल रिअर डेल्ट फ्लाय',
+      'केबलवर मागच्या खांद्याचा फ्लाय',
+      'दोन केबल्सवर रिव्हर्स फ्लाय',
+    ],
+    'standing-cable-wood-chop-high-to-low': [
+      'हाय टू लो केबल वुडचॉप',
+      'वरच्या पुलीवरून तिरका ओढ',
+      'हाय टू लो वुडचॉपर',
+    ],
+    'cable-rope-pull-through': [
+      'रोप पुल थ्रू',
+      'पायांच्या मधून दोरी ओढणे',
+      'लो पुलीवर हिप एक्स्टेन्शन',
+    ],
     'cable-rope-face-pull': [
       'फेस पुल',
       'चेहऱ्याकडे दोरी ओढणे',

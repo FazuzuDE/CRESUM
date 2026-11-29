@@ -1,4 +1,27 @@
 export default {
+  'guide.cable-rope-pull-through.checks.0': 'تحكم في حركة العودة.',
+  'guide.cable-rope-pull-through.mistakes.0': 'تجنب السحب المفاجئ.',
+  'guide.standing-cable-wood-chop-high-to-low.checks.0': 'تحكم في حركة العودة.',
+  'guide.standing-cable-wood-chop-high-to-low.mistakes.0':
+    'تجنب السحب المفاجئ.',
+  'guide.standing-dual-cable-reverse-fly.checks.0': 'تحكم في حركة العودة.',
+  'guide.standing-dual-cable-reverse-fly.mistakes.0': 'تجنب السحب المفاجئ.',
+  'guide.standing-dual-cable-reverse-fly.scope': 'رفرفة خلفية بالكابل',
+  'guide.standing-dual-cable-reverse-fly.setup.0':
+    'واجه البكرتين عند مستوى الكتفين وأمسك المقبض المقابل بكل يد.',
+  'guide.standing-dual-cable-reverse-fly.movement.0':
+    'افتح الذراعين إلى الجانبين مع الحفاظ على ثني خفيف للمرفقين. لا ترفع الكتفين وعد ببطء.',
+  'guide.standing-cable-wood-chop-high-to-low.scope':
+    'سحب قطري بالكابل من أعلى إلى أسفل',
+  'guide.standing-cable-wood-chop-high-to-low.setup.0':
+    'قف جانبًا إلى البكرة العلوية وأمسك مقبضًا واحدًا بكلتا يديك.',
+  'guide.standing-cable-wood-chop-high-to-low.movement.0':
+    'أدر الجذع واسحب قطريًا من الكتف الأقرب إلى الورك المقابل. أبق المرفقين مثنيين قليلًا وعد بتحكم ثم بدّل الجانب.',
+  'guide.cable-rope-pull-through.scope': 'سحب الحبل بين الساقين',
+  'guide.cable-rope-pull-through.setup.0':
+    'قف وظهرك إلى البكرة السفلية وأمسك طرف الحبل بكل يد.',
+  'guide.cable-rope-pull-through.movement.0':
+    'ادفع الوركين إلى الخلف مع ثني الركبتين قليلًا وحافظ على وضع الظهر المحايد. مد الوركين حتى تستقيم دون الميل للخلف ثم عد ببطء.',
   'guide.cable-rope-face-pull.scope':
     'سحب الحبل المزدوج نحو الوجه من وضع الوقوف على جهاز الكابل.',
   'guide.cable-rope-face-pull.setup.0':

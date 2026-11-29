@@ -1,4 +1,8 @@
 export default {
+  'catalog.exercise.standing-dual-cable-reverse-fly': 'کیبل ریورس فلائی',
+  'catalog.exercise.standing-cable-wood-chop-high-to-low':
+    'کیبل ووڈ چاپ اوپر سے نیچے',
+  'catalog.exercise.cable-rope-pull-through': 'ٹانگوں کے بیچ سے رسی کھینچنا',
   'catalog.exercise.cable-rope-face-pull': 'کیبل پر رسی سے فیس پُل',
   'catalog.exercise.upright-stationary-bike': 'سیدھی اسٹیشنری سائیکل',
   'catalog.exercise.treadmill-walking': 'ٹریڈ مل پر چہل قدمی',

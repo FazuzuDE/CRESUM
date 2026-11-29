@@ -1,4 +1,6 @@
 export default {
+  'catalog.muscle.gluteus-maximus': 'Glúteo máximo',
+  'catalog.muscle.external-obliques': 'Oblíquos externos do abdômen',
   'catalog.muscle.rhomboids': 'Romboides',
   'catalog.muscle.trapezius-middle': 'Trapézio médio',
   'catalog.muscle.infraspinatus': 'Infraespinhal',

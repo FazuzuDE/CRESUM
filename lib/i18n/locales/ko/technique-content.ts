@@ -1,4 +1,29 @@
 export default {
+  'guide.cable-rope-pull-through.checks.0': '돌아가는 동작을 통제합니다.',
+  'guide.cable-rope-pull-through.mistakes.0': '반동을 쓰지 마세요.',
+  'guide.standing-cable-wood-chop-high-to-low.checks.0':
+    '돌아가는 동작을 통제합니다.',
+  'guide.standing-cable-wood-chop-high-to-low.mistakes.0':
+    '반동을 쓰지 마세요.',
+  'guide.standing-dual-cable-reverse-fly.checks.0':
+    '돌아가는 동작을 통제합니다.',
+  'guide.standing-dual-cable-reverse-fly.mistakes.0': '반동을 쓰지 마세요.',
+  'guide.standing-dual-cable-reverse-fly.scope': '케이블 리버스 플라이',
+  'guide.standing-dual-cable-reverse-fly.setup.0':
+    '어깨 높이의 풀리를 마주보고 각 손으로 반대쪽 손잡이를 잡습니다.',
+  'guide.standing-dual-cable-reverse-fly.movement.0':
+    '팔꿈치를 살짝 굽힌 상태로 팔을 옆으로 벌립니다. 어깨를 으쓱하지 말고 천천히 돌아옵니다.',
+  'guide.standing-cable-wood-chop-high-to-low.scope':
+    '하이 투 로우 케이블 우드찹',
+  'guide.standing-cable-wood-chop-high-to-low.setup.0':
+    '높은 풀리에 옆으로 서서 손잡이 하나를 두 손으로 잡습니다.',
+  'guide.standing-cable-wood-chop-high-to-low.movement.0':
+    '몸통을 돌려 가까운 어깨에서 반대쪽 엉덩이까지 대각선으로 당깁니다. 팔꿈치는 살짝 구부린 채 천천히 돌아오고 반대쪽도 합니다.',
+  'guide.cable-rope-pull-through.scope': '케이블 풀스루',
+  'guide.cable-rope-pull-through.setup.0':
+    '낮은 풀리를 등지고 서서 로프 끝을 한 손에 하나씩 잡습니다.',
+  'guide.cable-rope-pull-through.movement.0':
+    '무릎을 살짝 굽히고 등을 중립으로 유지하며 엉덩이를 뒤로 보냅니다. 뒤로 기대지 않고 고관절을 펴서 선 뒤 천천히 돌아옵니다.',
   'guide.cable-rope-face-pull.scope':
     '케이블 머신 앞에 서서 로프를 얼굴 쪽으로 당기는 운동.',
   'guide.cable-rope-face-pull.setup.0':

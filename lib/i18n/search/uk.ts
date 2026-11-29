@@ -3,6 +3,21 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-dual-cable-reverse-fly': [
+      'зворотні розведення рук у кросовері',
+      'зворотних розведень у кросовері',
+      'задні дельти в кросовері',
+    ],
+    'standing-cable-wood-chop-high-to-low': [
+      'дроворуба на блоці',
+      'діагональна тяга згори вниз',
+      'діагональні тяги на блоці згори вниз',
+    ],
+    'cable-rope-pull-through': [
+      'тяги каната між ногами',
+      'тягу каната між ногами',
+      'пул-тру на блоці',
+    ],
     'cable-rope-face-pull': [
       'Фейс-пул',
       'Тяга блока до обличчя',

@@ -639,6 +639,34 @@ export const exerciseLibrary = [
     equipment: ['barbell', 'bench'],
     movementPattern: 'isolation',
   }),
+  exercise({
+    id: 'standing-dual-cable-reverse-fly',
+    name: 'Standing Dual-Cable Reverse Fly',
+    regionalMuscles: {
+      primary: ['rear-delts'],
+      secondary: ['rhomboids', 'trapezius-middle'],
+    },
+    equipment: ['cable'],
+    movementPattern: 'isolation',
+  }),
+  exercise({
+    id: 'standing-cable-wood-chop-high-to-low',
+    name: 'Standing High-to-Low Cable Wood Chop',
+    regionalMuscles: { primary: ['external-obliques'], secondary: [] },
+    equipment: ['cable'],
+    movementPattern: 'core',
+    perSide: true,
+  }),
+  exercise({
+    id: 'cable-rope-pull-through',
+    name: 'Cable Rope Pull-Through',
+    regionalMuscles: {
+      primary: ['gluteus-maximus'],
+      secondary: ['hamstrings'],
+    },
+    equipment: ['cable'],
+    movementPattern: 'hinge',
+  }),
 ] as const satisfies readonly LibraryExercise[];
 
 export type ExerciseId = (typeof exerciseLibrary)[number]['id'];
