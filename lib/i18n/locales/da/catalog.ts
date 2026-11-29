@@ -68,6 +68,7 @@ export default {
   'catalog.exercise.cable-glute-kickback': 'Hoftestræk bagud i kabel',
   'catalog.exercise.standing-calf-raise': 'Stående læghævning',
   'catalog.exercise.seated-calf-raise': 'Siddende læghævning',
+  'catalog.exercise.machine-hack-squat': '45° hack squat i maskine',
   'catalog.exercise.machine-hip-abduction': 'Siddende hofteabduktion i maskine',
   'catalog.exercise.machine-hip-adduction': 'Hofteadduktion i maskine',
   'catalog.exercise.kettlebell-swing': 'Sving med kettlebell',

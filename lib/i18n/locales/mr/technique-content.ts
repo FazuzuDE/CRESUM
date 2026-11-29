@@ -696,6 +696,14 @@ export default {
   'guide.seated-calf-raise.mistakes.2': 'पाय घसरणे: पुन्हा ठेवा.',
   'guide.seated-calf-raise.adaptation':
     'बसलेल्या काफ तंत्राचे मशीनसाठी रूपांतर; लॉक उघडणे/सुरक्षा मशीनवरील सूचनांनुसार करा.',
+  'guide.machine-hack-squat.scope': 'मशीनवरील 45° हॅक स्क्वॅट',
+  'guide.machine-hack-squat.setup.0':
+    'मशीनच्या सूचनांप्रमाणे सुरक्षा स्टॉपर लावा. दोन्ही तळपाय प्लेटवर टेकवा, पाठ पॅडला लावा आणि खांदे पॅडखाली ठेवा.',
+  'guide.machine-hack-squat.movement.0':
+    'भार सांभाळून लॉक सोडा. स्लेड नियंत्रितपणे खाली आणा आणि संपूर्ण तळपायांनी ढकलून वर या; गुडघे लॉक करू नका. सेटनंतर स्लेड लॉक करा.',
+  'guide.machine-hack-squat.checks.0':
+    'टाचा प्लेटवर ठेवा आणि गुडघे पायाच्या बोटांच्या दिशेत न्या.',
+  'guide.machine-hack-squat.mistakes.0': 'कंबर पॅडपासून सुटत असल्यास कमी खाली जा.',
   'guide.machine-hip-abduction.scope':
     'बसून मशीनच्या प्रतिकाराविरुद्ध दोन्ही मांड्या बाहेर नेणे.',
   'guide.machine-hip-abduction.setup.0':

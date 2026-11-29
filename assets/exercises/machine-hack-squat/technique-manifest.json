@@ -1,0 +1,30 @@
+{
+  "revision": 3,
+  "sourceArchive": "CRESUM-Hack-Squat-Card-r3.zip; originals retained privately",
+  "sourceArchiveSha256": "6935e8220f817bb14d7422dcd6ce9d94a243a2d840f6588ac0a4e8bc516322a5",
+  "equipmentReference": "https://www.lifefitness.com/en-us/catalog/strength-training/plate-loaded/hack-squat",
+  "geometryReference": "https://fitwill.app/exercise/2384/sled-hack-squat/",
+  "artwork": {
+    "assets/exercises/machine-hack-squat/female/finish.webp": "d76c2af70ae65125a5dfc479b800c96584d3f31e189bf1efba3fc8735d1b2f75",
+    "assets/exercises/machine-hack-squat/female/start.webp": "b663edf42aee47091756384bdc94bb2f98feb9c2c5bff3304f65c6532c307e20",
+    "assets/exercises/machine-hack-squat/finish.webp": "486b90f7c4248c157e2dcecb6c2a94e85a7a75ef592e9132bcc934266733601e",
+    "assets/exercises/machine-hack-squat/start.webp": "b7aa67ea707dbe59d249e8d7297eb175e989786b3217c28d6e60eb9cb82ccc2a"
+  },
+  "phaseLabels": {
+    "start": "top, knees soft",
+    "finish": "controlled lower reference; one full rep returns to the top"
+  },
+  "assetSize": [887, 887],
+  "sourceDiptychSize": [1774, 887],
+  "export": "Exact crop from approved PNG master, one-pass WebP quality 92 / method 6, no resize",
+  "brandOverlay": {
+    "projectedQuadPx": [
+      [317, 752],
+      [464, 765],
+      [463, 788],
+      [316, 773]
+    ],
+    "surface": "stationary lower metal beam",
+    "baked": false
+  }
+}

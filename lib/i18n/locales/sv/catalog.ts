@@ -65,6 +65,7 @@ export default {
   'catalog.exercise.cable-glute-kickback': 'Bakåtspark i kabel',
   'catalog.exercise.standing-calf-raise': 'Stående tåhävning',
   'catalog.exercise.seated-calf-raise': 'Sittande tåhävning',
+  'catalog.exercise.machine-hack-squat': '45° hack squat i maskin',
   'catalog.exercise.machine-hip-abduction': 'Sittande höftabduktion i maskin',
   'catalog.exercise.machine-hip-adduction': 'Höftadduktion i maskin',
   'catalog.exercise.kettlebell-swing': 'Kettlebellsving',

@@ -197,6 +197,7 @@ export default {
       'বসে পায়ের ডিমের ব্যায়াম',
       'boshe calf raise',
     ],
+    'machine-hack-squat': ['হ্যাক স্কোয়াট', 'হ্যাক স্কোয়াট মেশিন', 'Hack squat'],
     'machine-hip-abduction': [
       'হিপ অ্যাবডাক্টর মেশিন',
       'বাইরের ঊরুর মেশিন',

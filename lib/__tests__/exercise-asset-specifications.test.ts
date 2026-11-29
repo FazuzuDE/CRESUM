@@ -225,6 +225,7 @@ describe('exercise asset specifications', () => {
             'kettlebell-goblet-squat',
             'captains-chair-knee-raise',
             'machine-hip-abduction',
+            'machine-hack-squat',
             'hanging-straight-leg-raise',
           ].includes(id),
       ),

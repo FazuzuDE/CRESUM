@@ -63,6 +63,7 @@ export default {
   'catalog.exercise.cable-glute-kickback': 'কেবল গ্লুট কিকব্যাক',
   'catalog.exercise.standing-calf-raise': 'দাঁড়িয়ে কাফ রেইজ',
   'catalog.exercise.seated-calf-raise': 'বসে কাফ রেইজ',
+  'catalog.exercise.machine-hack-squat': 'মেশিনে 45° হ্যাক স্কোয়াট',
   'catalog.exercise.machine-hip-abduction': 'মেশিনে বসে ঊরু বাইরে ছড়ানো',
   'catalog.exercise.machine-hip-adduction': 'মেশিন হিপ অ্যাডাকশন',
   'catalog.exercise.kettlebell-swing': 'কেটলবেল সুইং',

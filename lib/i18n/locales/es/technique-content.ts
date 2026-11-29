@@ -833,6 +833,15 @@ export default {
   'guide.seated-calf-raise.mistakes.2': 'Pies resbaladizos: reposicionamiento.',
   'guide.seated-calf-raise.adaptation':
     'Adaptación de la máquina de la técnica de caldo sentado; liberación de la máquina / seguridades siguen su cartel.',
+  'guide.machine-hack-squat.scope': 'Sentadilla hack en máquina a 45°',
+  'guide.machine-hack-squat.setup.0':
+    'Ajusta los topes de seguridad según las instrucciones. Apoya ambos pies por completo en la plataforma, con la espalda contra el respaldo y los hombros bajo las almohadillas.',
+  'guide.machine-hack-squat.movement.0':
+    'Toma la carga y libera los seguros. Baja el carro con control y sube empujando con toda la planta sin bloquear las rodillas. Asegura el carro al terminar.',
+  'guide.machine-hack-squat.checks.0':
+    'Mantén los talones apoyados y las rodillas en la dirección de los dedos.',
+  'guide.machine-hack-squat.mistakes.0':
+    'Reduce la profundidad si la pelvis se separa del respaldo.',
   'guide.machine-hip-abduction.scope':
     'Apertura de ambos muslos en posición sentada contra la resistencia de la máquina.',
   'guide.machine-hip-abduction.setup.0':

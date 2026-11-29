@@ -69,6 +69,7 @@ export default {
   'catalog.exercise.cable-glute-kickback': 'ケーブルグルートキックバック',
   'catalog.exercise.standing-calf-raise': 'スタンディングカーフレイズ',
   'catalog.exercise.seated-calf-raise': 'シーテッドカーフレイズ',
+  'catalog.exercise.machine-hack-squat': '45°ハックスクワット（マシン）',
   'catalog.exercise.machine-hip-abduction':
     'シーテッド・ヒップアブダクション（マシン）',
   'catalog.exercise.machine-hip-adduction': 'マシンヒップアダクション',

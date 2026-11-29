@@ -71,6 +71,7 @@ export default {
   'catalog.exercise.cable-glute-kickback': 'Extensão da anca na polia',
   'catalog.exercise.standing-calf-raise': 'Elevação de gémeos em pé',
   'catalog.exercise.seated-calf-raise': 'Elevação de gémeos sentado',
+  'catalog.exercise.machine-hack-squat': 'Agachamento hack na máquina a 45°',
   'catalog.exercise.machine-hip-abduction':
     'Abdução da anca sentado na máquina',
   'catalog.exercise.machine-hip-adduction': 'Adução da anca na máquina',

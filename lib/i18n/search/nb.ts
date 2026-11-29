@@ -231,6 +231,11 @@ export default {
       'sittende tåhevapparat',
       'seated calf raise',
     ],
+    'machine-hack-squat': [
+      'Hack squat',
+      'Hack squat-maskin',
+      'Hack squat med slede',
+    ],
     'machine-hip-abduction': [
       'Abduktormaskin',
       'Hofteabduksjon i apparat',

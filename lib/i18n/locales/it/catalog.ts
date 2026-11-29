@@ -66,6 +66,7 @@ export default {
   'catalog.exercise.cable-glute-kickback': 'Slanci posteriori al cavo',
   'catalog.exercise.standing-calf-raise': 'Calf raise in piedi',
   'catalog.exercise.seated-calf-raise': 'Calf raise da seduti',
+  'catalog.exercise.machine-hack-squat': 'Hack squat a 45° alla macchina',
   'catalog.exercise.machine-hip-abduction':
     'Abduzione dell’anca da seduti alla macchina',
   'catalog.exercise.machine-hip-adduction': 'Adduzioni dell’anca alla macchina',

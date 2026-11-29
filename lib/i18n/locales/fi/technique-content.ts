@@ -843,6 +843,15 @@ export default {
     'Jos jalat lipsuvat, aseta ne uudelleen.',
   'guide.seated-calf-raise.adaptation':
     'Ohje on sovitettu istuttavaan pohjelaitteeseen. Noudata laitteen lukituksen ja turvarajoittimien käyttöohjeita.',
+  'guide.machine-hack-squat.scope': '45° hack-kyykky laitteessa',
+  'guide.machine-hack-squat.setup.0':
+    'Säädä turvarajoittimet laitteen ohjeiden mukaan. Pidä jalkapohjat levyllä, selkä tukea vasten ja hartiat pehmusteiden alla.',
+  'guide.machine-hack-squat.movement.0':
+    'Ota kuorma kannateltavaksi ja vapauta lukot. Laske kelkka hallitusti ja ponnista koko jalkapohjalla ilman polvien lukitsemista. Lukitse kelkka sarjan jälkeen.',
+  'guide.machine-hack-squat.checks.0':
+    'Pidä kantapäät alustalla ja polvet varpaiden suuntaisina.',
+  'guide.machine-hack-squat.mistakes.0':
+    'Lyhennä liikettä, jos lantio irtoaa tuesta.',
   'guide.machine-hip-abduction.scope':
     'Molempien reisien loitonnus istuen laitteen vastusta vasten.',
   'guide.machine-hip-abduction.setup.0':

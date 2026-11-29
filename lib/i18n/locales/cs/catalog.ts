@@ -75,6 +75,7 @@ export default {
   'catalog.exercise.cable-glute-kickback': 'Zanožování na kladce',
   'catalog.exercise.standing-calf-raise': 'Výpony na lýtka ve stoje',
   'catalog.exercise.seated-calf-raise': 'Výpony na lýtka vsedě',
+  'catalog.exercise.machine-hack-squat': 'Hacken dřep na stroji pod úhlem 45°',
   'catalog.exercise.machine-hip-abduction': 'Roznožování vsedě na stroji',
   'catalog.exercise.machine-hip-adduction': 'Přitahování stehen na stroji',
   'catalog.exercise.kettlebell-swing': 'Švih s kettlebellem',

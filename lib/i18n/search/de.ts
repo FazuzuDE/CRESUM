@@ -91,6 +91,11 @@ export default {
     'cable-glute-kickback': ['Kabel Kickbacks', 'Beinrückführen Kabel'],
     'standing-calf-raise': ['Wadenheben stehend', 'stehende Waden'],
     'seated-calf-raise': ['Wadenheben sitzend', 'sitzende Waden'],
+    'machine-hack-squat': [
+      'Hack Squat',
+      'Hackenschmidt-Maschine',
+      'Hackenschmidt-Kniebeuge',
+    ],
     'machine-hip-abduction': [
       'Abduktorenmaschine',
       'Beine spreizen am Gerät',

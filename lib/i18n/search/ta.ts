@@ -111,6 +111,7 @@ export default {
     ],
     'standing-calf-raise': ['ஸ்டாண்டிங் கால்ஃப் ரேஸ்', 'standing calf raise'],
     'seated-calf-raise': ['சீட்டட் கால்ஃப் ரேஸ்', 'seated calf raise'],
+    'machine-hack-squat': ['ஹேக் ஸ்குவாட்', 'ஹேக் ஸ்குவாட் இயந்திரம்', 'Hack squat'],
     'machine-hip-abduction': [
       'இடுப்பு அப்டக்டர் இயந்திரம்',
       'தொடைகளை விரிக்கும் இயந்திரம்',

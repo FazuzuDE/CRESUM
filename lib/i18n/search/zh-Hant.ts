@@ -75,6 +75,7 @@ export default {
     'cable-glute-kickback': ['滑輪臀部後踢', '滑輪踢臀'],
     'standing-calf-raise': ['站姿提踵', '站姿小腿抬舉'],
     'seated-calf-raise': ['坐姿提踵', '坐姿小腿抬舉'],
+    'machine-hack-squat': ['哈克深蹲', '哈克蹲', '哈克機'],
     'machine-hip-abduction': ['髖外展機', '坐姿外展機', '大腿外展機'],
     'machine-hip-adduction': ['夾腿機', '坐姿大腿內收'],
     'kettlebell-swing': ['壺鈴擺盪', '壺鈴擺盪練習', 'kettlebell swing'],

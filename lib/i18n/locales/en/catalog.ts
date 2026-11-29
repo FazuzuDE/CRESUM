@@ -43,6 +43,7 @@ export default {
   "catalog.exercise.assisted-dip-machine": "Assisted Dip Machine",
   "catalog.exercise.barbell-back-squat": "Barbell Back Squat",
   "catalog.exercise.barbell-front-squat": "Barbell Front Squat",
+  "catalog.exercise.machine-hack-squat": "45° Hack Squat (Machine)",
   "catalog.exercise.leg-press": "Leg Press",
   "catalog.exercise.smith-machine-squat": "Smith Machine Squat",
   "catalog.exercise.goblet-squat": "Goblet Squat",

@@ -73,6 +73,7 @@ export default {
     'Been achterwaarts strekken aan de kabel',
   'catalog.exercise.standing-calf-raise': 'Staand kuiten heffen',
   'catalog.exercise.seated-calf-raise': 'Zittend kuiten heffen',
+  'catalog.exercise.machine-hack-squat': '45° hack squat op de machine',
   'catalog.exercise.machine-hip-abduction': 'Zittende heupabductie op machine',
   'catalog.exercise.machine-hip-adduction': 'Heupadductie op machine',
   'catalog.exercise.kettlebell-swing': 'Kettlebellzwaai',

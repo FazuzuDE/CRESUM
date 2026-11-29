@@ -70,6 +70,7 @@ export default {
   'catalog.exercise.cable-glute-kickback': 'Patada de glúteo en polea',
   'catalog.exercise.standing-calf-raise': 'Elevación de talones de pie',
   'catalog.exercise.seated-calf-raise': 'Elevación de talones sentado',
+  'catalog.exercise.machine-hack-squat': 'Sentadilla hack en máquina a 45°',
   'catalog.exercise.machine-hip-abduction':
     'Abducción de cadera sentado en máquina',
   'catalog.exercise.machine-hip-adduction': 'Aducción de cadera en máquina',

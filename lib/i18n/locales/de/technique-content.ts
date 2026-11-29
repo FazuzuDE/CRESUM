@@ -1010,6 +1010,17 @@ export default flattenTechniqueText({
     adaptation:
       'Geräteanpassung der sitzenden Wadentechnik; Entriegelung und Sicherungen richten sich nach dem Geräteschild.',
   },
+  'machine-hack-squat': {
+    scope: '45°-Hackenschmidt-Kniebeuge an der Maschine',
+    setup: [
+      'Stell die Sicherheitsanschläge nach Geräteanleitung ein. Stell beide Füße flach auf die Plattform, den Rücken ans Polster und die Schultern unter die Schulterpolster.',
+    ],
+    movement: [
+      'Übernimm die Last und löse die Arretierung. Senk den Schlitten kontrolliert und drück dich über die ganzen Fußsohlen hoch, ohne die Knie durchzudrücken. Arretiere den Schlitten nach dem Satz.',
+    ],
+    checks: ['Lass die Fersen unten und führe die Knie in Richtung der Zehen.'],
+    mistakes: ['Begrenze die Tiefe, falls sich das Becken vom Polster löst.'],
+  },
   'machine-hip-abduction': {
     scope:
       'Beidseitiges Abspreizen der Oberschenkel im Sitzen gegen den Gerätewiderstand.',
