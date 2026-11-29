@@ -184,7 +184,9 @@ function MuscleMapCanvas({
     paired && groups.length === 0
       ? new Set(
           regionalHighlights
-            .filter(({ patch }) => visibleViews.includes(patch.view))
+            .filter(({ patch }) =>
+              visibleViews.some((view) => view === patch.view),
+            )
             .map(({ patch }) => patch.clipId),
         )
       : undefined;
