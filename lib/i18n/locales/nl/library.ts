@@ -20,6 +20,7 @@ export default {
   'library.closeLibrary': 'Oefeningenbibliotheek sluiten',
   'library.back': 'Terug',
   'library.close': 'Sluiten',
+  'library.hideKeyboard': 'Toetsenbord verbergen',
   'library.searchLabel': 'Zoeken in de oefeningenbibliotheek',
   'library.searchPlaceholder': 'Zoek een oefening',
   'library.muscle': 'Spier',

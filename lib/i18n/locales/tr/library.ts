@@ -20,6 +20,7 @@ export default {
   'library.closeLibrary': 'Yakın egzersiz kütüphanesi',
   'library.back': 'Geri',
   'library.close': 'Kapat',
+  'library.hideKeyboard': 'Klavyeyi gizle',
   'library.searchLabel': 'Egzersiz kütüphanesinde ara',
   'library.searchPlaceholder': 'Egzersiz ara',
   'library.muscle': 'Kas',

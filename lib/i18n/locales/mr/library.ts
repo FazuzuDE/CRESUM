@@ -20,6 +20,7 @@ export default {
   'library.closeLibrary': 'व्यायाम ग्रंथालय बंद करा',
   'library.back': 'मागे',
   'library.close': 'बंद करा',
+  'library.hideKeyboard': 'कीबोर्ड लपवा',
   'library.searchLabel': 'व्यायाम ग्रंथालयात शोधा',
   'library.searchPlaceholder': 'व्यायाम शोधा',
   'library.muscle': 'स्नायू',

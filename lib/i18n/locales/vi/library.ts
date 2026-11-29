@@ -19,6 +19,7 @@ export default {
   'library.closeLibrary': 'Đóng thư viện bài tập',
   'library.back': 'Quay lại',
   'library.close': 'Đóng',
+  'library.hideKeyboard': 'Ẩn bàn phím',
   'library.searchLabel': 'Tìm trong thư viện bài tập',
   'library.searchPlaceholder': 'Tìm bài tập',
   'library.muscle': 'Nhóm cơ',

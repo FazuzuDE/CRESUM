@@ -27,8 +27,10 @@ export function AppFlatList<T>({
   fixedHeader,
   safeAreaEdges = ['top'],
   dockAware = false,
+  hideScrollReturn = false,
   ...props
-}: FlatListProps<T> & SafeAreaScrollProps & { dockAware?: boolean }) {
+}: FlatListProps<T> &
+  SafeAreaScrollProps & { dockAware?: boolean; hideScrollReturn?: boolean }) {
   const dockSpace = useContext(DockSpace);
   const bottomOverlay = dockAware ? dockSpace : 0;
   const ref = useRef<FlatList<T>>(null);
@@ -87,7 +89,7 @@ export function AppFlatList<T>({
         control={control}
         bottomOverlay={bottomOverlay}
         safeAreaBottom={!dockAware}
-        disabled={props.scrollEnabled === false}
+        disabled={hideScrollReturn || props.scrollEnabled === false}
       />
     </BackSwipeBoundary>
   );

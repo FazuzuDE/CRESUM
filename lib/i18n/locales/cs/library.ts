@@ -22,6 +22,7 @@ export default {
   'library.closeLibrary': 'Zavřít knihovnu cviků',
   'library.back': 'Zpět',
   'library.close': 'Zavřít',
+  'library.hideKeyboard': 'Skrýt klávesnici',
   'library.searchLabel': 'Hledat v knihovně cviků',
   'library.searchPlaceholder': 'Hledat cviky',
   'library.muscle': 'Svaly',

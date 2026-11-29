@@ -20,6 +20,7 @@ export default {
   'library.closeLibrary': 'ورزشوں کی فہرست بند کریں',
   'library.back': 'واپس',
   'library.close': 'بند کریں',
+  'library.hideKeyboard': 'کی بورڈ چھپائیں',
   'library.searchLabel': 'ورزشوں کی فہرست میں تلاش',
   'library.searchPlaceholder': 'ورزش تلاش کریں',
   'library.muscle': 'عضلہ',

@@ -18,6 +18,7 @@ export default {
   'library.closeLibrary': '关闭动作库',
   'library.back': '返回',
   'library.close': '关闭',
+  'library.hideKeyboard': '隐藏键盘',
   'library.searchLabel': '搜索动作库',
   'library.searchPlaceholder': '搜索动作',
   'library.muscle': '肌群',

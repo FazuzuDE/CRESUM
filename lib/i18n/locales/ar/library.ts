@@ -23,6 +23,7 @@ export default {
   'library.closeLibrary': 'إغلاق مكتبة التمارين',
   'library.back': 'رجوع',
   'library.close': 'إغلاق',
+  'library.hideKeyboard': 'إخفاء لوحة المفاتيح',
   'library.searchLabel': 'البحث في مكتبة التمارين',
   'library.searchPlaceholder': 'ابحث عن تمرين',
   'library.muscle': 'العضلة',

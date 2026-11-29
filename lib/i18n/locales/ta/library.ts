@@ -20,6 +20,7 @@ export default {
   'library.closeLibrary': 'பயிற்சி நூலகத்தை மூடு',
   'library.back': 'பின்னால்',
   'library.close': 'மூடு',
+  'library.hideKeyboard': 'விசைப்பலகையை மறை',
   'library.searchLabel': 'பயிற்சி நூலகத்தில் தேடு',
   'library.searchPlaceholder': 'பயிற்சிகளைத் தேடு',
   'library.muscle': 'தசை',

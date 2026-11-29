@@ -22,6 +22,7 @@ export default {
   'library.closeLibrary': 'Zamknij bibliotekę ćwiczeń',
   'library.back': 'Tył',
   'library.close': 'Zamknij',
+  'library.hideKeyboard': 'Ukryj klawiaturę',
   'library.searchLabel': 'Szukaj w bibliotece ćwiczeń',
   'library.searchPlaceholder': 'Szukaj ćwiczeń',
   'library.muscle': 'Mięśnie',

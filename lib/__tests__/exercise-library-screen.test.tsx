@@ -1,6 +1,13 @@
 import { renderedText } from './rendered-text';
 import { isPressable } from './pressable';
-import { ScrollView, StyleSheet, TextInput } from 'react-native';
+import {
+  Keyboard,
+  Platform,
+  ScrollView,
+  StyleSheet,
+  TextInput,
+  View,
+} from 'react-native';
 import type { StyleProp, ViewStyle } from 'react-native';
 import type { ReactElement } from 'react';
 import { ExerciseLibrary } from '../../components/ExerciseLibrary';
@@ -101,6 +108,63 @@ describe('ExerciseLibrary', () => {
       exerciseLibrary.find((record) => record.id === 'hammer-curl'),
     );
     act(() => view.unmount());
+  });
+
+  it('hides the keyboard without clearing a filtered exercise search', async () => {
+    const platform = jest.replaceProperty(Platform, 'OS', 'ios');
+    const listeners = new Map<string, (event: unknown) => void>();
+    const addListener = jest
+      .spyOn(Keyboard, 'addListener')
+      .mockImplementation((name, handler) => {
+        listeners.set(name, handler as (event: unknown) => void);
+        return { remove: () => listeners.delete(name) };
+      });
+    const dismiss = jest
+      .spyOn(Keyboard, 'dismiss')
+      .mockImplementation(() => {});
+    let view!: ReturnType<typeof create>;
+    await act(async () => {
+      view = create(
+        <ExerciseLibrary visible presentation="page" onClose={jest.fn()} />,
+      );
+    });
+    try {
+      const viewport = view.root
+        .findAllByType(View)
+        .find(
+          ({ props }: { props: Record<string, unknown> }) =>
+            props.collapsable === false && props.onLayout && props.ref,
+        );
+      viewport.props.ref.current = {
+        measureInWindow: (callback: (...values: number[]) => void) =>
+          callback(0, 60, 390, 740),
+      };
+      const search = () => view.root.findByType(TextInput);
+      act(() => search().props.onChangeText('bench press'));
+      act(() => search().props.onFocus({}));
+      expect(findPressable(view, 'Hide keyboard')).toBeUndefined();
+      await act(async () =>
+        listeners.get('keyboardWillChangeFrame')?.({
+          endCoordinates: { screenY: 500 },
+        }),
+      );
+      const button = findPressable(view, 'Hide keyboard');
+      const anchor = button.parent.parent;
+      expect(StyleSheet.flatten(anchor.props.style).bottom).toBe(312);
+      const matches = resultLabels(view, 'Technique for ');
+      act(() => button.props.onPress());
+      expect(dismiss).toHaveBeenCalledTimes(1);
+      act(() => listeners.get('keyboardDidHide')?.({}));
+      expect(findPressable(view, 'Hide keyboard')).toBeUndefined();
+      expect(search().props.value).toBe('bench press');
+      expect(resultLabels(view, 'Technique for ')).toEqual(matches);
+      expect(matches).toContain('Technique for Barbell Bench Press');
+    } finally {
+      act(() => view.unmount());
+      addListener.mockRestore();
+      dismiss.mockRestore();
+      platform.restore();
+    }
   });
 
   it('searches names case-insensitively and renders no-results state', () => {

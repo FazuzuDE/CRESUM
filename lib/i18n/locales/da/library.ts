@@ -20,6 +20,7 @@ export default {
   'library.closeLibrary': 'Luk øvelsesbiblioteket',
   'library.back': 'Tilbage',
   'library.close': 'Luk',
+  'library.hideKeyboard': 'Skjul tastaturet',
   'library.searchLabel': 'Søg i øvelsesbiblioteket',
   'library.searchPlaceholder': 'Søg efter øvelser',
   'library.muscle': 'Muskel',

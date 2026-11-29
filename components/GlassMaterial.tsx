@@ -11,10 +11,12 @@ export const DEFAULT_GLASS_TRANSPARENCY = 66;
 
 export function GlassMaterial({
   borderRadius,
+  edgeToEdge = false,
   solid,
   transparency = DEFAULT_GLASS_TRANSPARENCY,
 }: {
   borderRadius: number;
+  edgeToEdge?: boolean;
   solid: boolean;
   transparency?: number;
 }) {
@@ -22,7 +24,10 @@ export function GlassMaterial({
   const { scheme } = useAppTheme();
   const translucent = Platform.OS === 'ios' && !solid;
   const nativeGlass =
-    translucent && isGlassEffectAPIAvailable() && isLiquidGlassAvailable();
+    translucent &&
+    !edgeToEdge &&
+    isGlassEffectAPIAvailable() &&
+    isLiquidGlassAvailable();
   const clarity = transparency / 100;
   const opacity = solid ? 1 : 1 - clarity * (translucent ? 1 : 0.92);
   const bounds = [s.bounds, { borderRadius }];
@@ -45,7 +50,9 @@ export function GlassMaterial({
         />
       ) : null}
       <View pointerEvents="none" style={[bounds, s.tint, { opacity }]} />
-      <View pointerEvents="none" style={[bounds, s.edge]} />
+      {edgeToEdge ? null : (
+        <View pointerEvents="none" style={[bounds, s.edge]} />
+      )}
     </>
   );
 }

@@ -22,6 +22,7 @@ export default {
   'library.closeLibrary': 'Fechar biblioteca de exercícios',
   'library.back': 'Voltar',
   'library.close': 'Fechar',
+  'library.hideKeyboard': 'Ocultar teclado',
   'library.searchLabel': 'Buscar na biblioteca de exercícios',
   'library.searchPlaceholder': 'Buscar exercícios',
   'library.muscle': 'Músculo',

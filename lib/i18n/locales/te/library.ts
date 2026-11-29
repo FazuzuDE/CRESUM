@@ -18,6 +18,7 @@ export default {
   'library.closeLibrary': 'వ్యాయామాల లైబ్రరీని మూసివేయండి',
   'library.back': 'వెనక్కి',
   'library.close': 'మూసివేయండి',
+  'library.hideKeyboard': 'కీబోర్డ్‌ను దాచండి',
   'library.searchLabel': 'వ్యాయామాల లైబ్రరీలో వెతకండి',
   'library.searchPlaceholder': 'వ్యాయామాలు వెతకండి',
   'library.muscle': 'కండరం',

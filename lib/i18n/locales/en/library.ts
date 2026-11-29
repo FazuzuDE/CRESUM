@@ -21,6 +21,7 @@ export default {
   'library.closeLibrary': 'Close exercise library',
   'library.back': 'Back',
   'library.close': 'Close',
+  'library.hideKeyboard': 'Hide keyboard',
   'library.searchLabel': 'Search exercise library',
   'library.searchPlaceholder': 'Search exercises',
   'library.muscle': 'Muscle',

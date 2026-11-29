@@ -23,6 +23,7 @@ export default {
   'library.closeLibrary': 'Закрыть библиотеку упражнений',
   'library.back': 'Назад',
   'library.close': 'Закрыть',
+  'library.hideKeyboard': 'Скрыть клавиатуру',
   'library.searchLabel': 'Поиск в библиотеке упражнений',
   'library.searchPlaceholder': 'Найти упражнение',
   'library.muscle': 'Мышцы',
