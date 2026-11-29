@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.cable-rope-face-pull': '케이블 로프 페이스 풀',
   'catalog.exercise.upright-stationary-bike': '업라이트 실내 자전거',
   'catalog.exercise.treadmill-walking': '트레드밀 걷기',
   'catalog.exercise.barbell-bench-press': '바벨 벤치 프레스',

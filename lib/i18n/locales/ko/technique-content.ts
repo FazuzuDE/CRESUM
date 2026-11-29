@@ -1,4 +1,14 @@
 export default {
+  'guide.cable-rope-face-pull.scope':
+    '케이블 머신 앞에 서서 로프를 얼굴 쪽으로 당기는 운동.',
+  'guide.cable-rope-face-pull.setup.0':
+    '도르래를 대략 눈높이에 맞춥니다. 로프의 양 끝을 한 손씩 잡고 케이블이 팽팽해질 때까지 뒤로 물러납니다. 팔은 거의 펴고 무릎은 살짝 구부립니다.',
+  'guide.cable-rope-face-pull.movement.0':
+    '로프를 얼굴 쪽으로 당깁니다. 팔꿈치를 바깥쪽과 뒤쪽으로 보내고 로프 양 끝을 관자놀이 쪽으로 벌립니다. 천천히 돌아옵니다.',
+  'guide.cable-rope-face-pull.checks.0':
+    '몸통을 고정하고 손목을 곧게 유지하며 어깨를 으쓱하지 않습니다.',
+  'guide.cable-rope-face-pull.mistakes.0':
+    '어깨가 들리거나 몸이 뒤로 젖혀지거나 가슴 쪽으로 당기게 되면 중량을 낮춥니다.',
   'guide.upright-stationary-bike.scope':
     '업라이트 고정식 자전거에 앉아 페달을 밟는 운동.',
   'guide.upright-stationary-bike.setup.0':

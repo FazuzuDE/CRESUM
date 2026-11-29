@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.cable-rope-face-pull': 'سحب الحبل نحو الوجه',
   'catalog.exercise.upright-stationary-bike': 'دراجة تمارين ثابتة عمودية',
   'catalog.exercise.treadmill-walking': 'المشي على جهاز المشي',
   'catalog.exercise.barbell-bench-press': 'ضغط صدر بالبار على مقعد مستوٍ',

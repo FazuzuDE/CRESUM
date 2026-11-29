@@ -1,4 +1,14 @@
 export default {
+  'guide.cable-rope-face-pull.scope':
+    'ケーブルマシンの前に立ち、ロープを顔に向かって引く種目。',
+  'guide.cable-rope-face-pull.setup.0':
+    '滑車を目の高さに近い位置に設定する。ロープの両端を片手ずつ握って後ろに下がり、ケーブルを張る。腕はほぼ伸ばし、膝は軽く曲げる。',
+  'guide.cable-rope-face-pull.movement.0':
+    'ロープを顔に引き寄せる。肘を外側から後ろへ動かし、両端をこめかみの方向に開く。ゆっくり戻す。',
+  'guide.cable-rope-face-pull.checks.0':
+    '胴体を動かさず、手首をまっすぐに保ち、肩をすくめない。',
+  'guide.cable-rope-face-pull.mistakes.0':
+    '肩が上がる、上体が反る、胸に向かって引く場合は負荷を下げる。',
   'guide.upright-stationary-bike.scope':
     'アップライト型エアロバイクでの座位ペダリング。',
   'guide.upright-stationary-bike.setup.0':

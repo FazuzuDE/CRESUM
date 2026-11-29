@@ -1,4 +1,10 @@
 export default {
+  'catalog.muscle.rhomboids': 'Ромбовидные мышцы',
+  'catalog.muscle.trapezius-middle': 'Средняя часть трапециевидной мышцы',
+  'catalog.muscle.infraspinatus': 'Подостная мышца',
+  'muscle.action.rhomboids': 'Сводят лопатки к позвоночнику.',
+  'muscle.action.trapezius-middle': 'Помогает сводить лопатки.',
+  'muscle.action.infraspinatus': 'Поворачивает плечевую кость наружу.',
   'catalog.muscle.gluteus-medius': 'Средняя ягодичная мышца',
   'catalog.muscle.gluteus-minimus': 'Малая ягодичная мышца',
   'catalog.muscle.tensor-fasciae-latae': 'Напрягатель широкой фасции бедра',

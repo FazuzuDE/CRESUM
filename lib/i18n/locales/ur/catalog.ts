@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.cable-rope-face-pull': 'کیبل پر رسی سے فیس پُل',
   'catalog.exercise.upright-stationary-bike': 'سیدھی اسٹیشنری سائیکل',
   'catalog.exercise.treadmill-walking': 'ٹریڈ مل پر چہل قدمی',
   'catalog.exercise.barbell-bench-press': 'باربل بینچ پریس',

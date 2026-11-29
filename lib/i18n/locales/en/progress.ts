@@ -1,4 +1,10 @@
 export default {
+  'catalog.muscle.rhomboids': 'Rhomboids',
+  'catalog.muscle.trapezius-middle': 'Middle trapezius',
+  'catalog.muscle.infraspinatus': 'Infraspinatus',
+  'muscle.action.rhomboids': 'Draw the shoulder blades toward the spine.',
+  'muscle.action.trapezius-middle': 'Helps retract the shoulder blades.',
+  'muscle.action.infraspinatus': 'Rotates the upper arm outward.',
   'catalog.muscle.gluteus-medius': 'Gluteus medius',
   'catalog.muscle.gluteus-minimus': 'Gluteus minimus',
   'catalog.muscle.tensor-fasciae-latae': 'Tensor fasciae latae',

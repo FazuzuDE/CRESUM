@@ -1,4 +1,11 @@
 export default {
+  'catalog.muscle.rhomboids': 'رومبوئیڈ عضلات',
+  'catalog.muscle.trapezius-middle': 'ٹریپیزیئس کا درمیانی حصہ',
+  'catalog.muscle.infraspinatus': 'انفراسپائنیٹس عضلہ',
+  'muscle.action.rhomboids': 'شانے کی ہڈیوں کو ریڑھ کی ہڈی کی طرف کھینچتے ہیں۔',
+  'muscle.action.trapezius-middle':
+    'شانے کی دونوں ہڈیوں کو قریب لانے میں مدد دیتا ہے۔',
+  'muscle.action.infraspinatus': 'بازو کے اوپری حصے کو باہر کی طرف گھماتا ہے۔',
   'catalog.muscle.gluteus-medius': 'درمیانی سرینی عضلہ',
   'catalog.muscle.gluteus-minimus': 'چھوٹا سرینی عضلہ',
   'catalog.muscle.tensor-fasciae-latae':

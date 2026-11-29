@@ -1,4 +1,10 @@
 export default {
+  'catalog.muscle.rhomboids': 'Ромбоподібні м’язи',
+  'catalog.muscle.trapezius-middle': 'Середня частина трапецієподібного м’яза',
+  'catalog.muscle.infraspinatus': 'Підостьовий м’яз',
+  'muscle.action.rhomboids': 'Зводять лопатки до хребта.',
+  'muscle.action.trapezius-middle': 'Допомагає зводити лопатки.',
+  'muscle.action.infraspinatus': 'Обертає плечову кістку назовні.',
   'catalog.muscle.gluteus-medius': 'Середній сідничний м’яз',
   'catalog.muscle.gluteus-minimus': 'Малий сідничний м’яз',
   'catalog.muscle.tensor-fasciae-latae': 'М’яз-натягувач широкої фасції стегна',

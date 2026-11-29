@@ -1,4 +1,10 @@
 export default {
+  'catalog.muscle.rhomboids': '菱形肌',
+  'catalog.muscle.trapezius-middle': '斜方肌中部',
+  'catalog.muscle.infraspinatus': '冈下肌',
+  'muscle.action.rhomboids': '将肩胛骨拉向脊柱。',
+  'muscle.action.trapezius-middle': '协助肩胛骨向内收拢。',
+  'muscle.action.infraspinatus': '使上臂向外旋转。',
   'catalog.muscle.gluteus-medius': '臀中肌',
   'catalog.muscle.gluteus-minimus': '臀小肌',
   'catalog.muscle.tensor-fasciae-latae': '阔筋膜张肌',

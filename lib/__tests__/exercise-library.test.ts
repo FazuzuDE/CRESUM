@@ -33,6 +33,7 @@ describe('canonical exercise metadata', () => {
               'captains-chair-knee-raise',
               'machine-hip-abduction',
               'machine-hack-squat',
+              'cable-rope-face-pull',
               'hanging-straight-leg-raise',
             ].includes(id),
         )
@@ -254,5 +255,19 @@ it('classifies the inclined hack squat as quad-primary with glutes and hamstring
     measurement: 'repetitions',
     movementPattern: 'squat',
     equipment: ['machine'],
+  });
+});
+
+it('uses specific working regions without shading the entire trapezius for face pulls', () => {
+  expect(findExercise('cable-rope-face-pull')).toMatchObject({
+    primaryMuscles: ['rear-delts', 'upper-back'],
+    secondaryMuscles: ['traps', 'biceps'],
+    regionalMuscles: {
+      primary: ['rear-delts', 'rhomboids'],
+      secondary: ['trapezius-middle', 'infraspinatus', 'biceps'],
+    },
+    measurement: 'repetitions',
+    movementPattern: 'horizontal-pull',
+    equipment: ['cable'],
   });
 });

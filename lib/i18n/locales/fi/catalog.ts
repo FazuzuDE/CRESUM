@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.cable-rope-face-pull': 'Face pull köydellä',
   'catalog.exercise.upright-stationary-bike': 'Kuntopyöräily',
   'catalog.exercise.treadmill-walking': 'Kävely juoksumatolla',
   'catalog.exercise.barbell-bench-press': 'Penkkipunnerrus tangolla',

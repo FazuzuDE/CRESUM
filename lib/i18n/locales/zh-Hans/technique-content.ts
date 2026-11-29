@@ -1,4 +1,13 @@
 export default {
+  'guide.cable-rope-face-pull.scope': '站立使用拉力器的双头绳向面部拉动。',
+  'guide.cable-rope-face-pull.setup.0':
+    '把滑轮调到接近眼睛的高度。双手各握绳子一端，后退至钢索绷紧。手臂接近伸直，膝盖微弯。',
+  'guide.cable-rope-face-pull.movement.0':
+    '把绳子拉向面部。双肘向两侧和后方移动，将两端分开拉向太阳穴，再慢慢回位。',
+  'guide.cable-rope-face-pull.checks.0':
+    '躯干保持稳定，手腕伸直，肩膀远离耳朵。',
+  'guide.cable-rope-face-pull.mistakes.0':
+    '如果出现耸肩、身体后仰或拉向胸口，请减轻重量。',
   'guide.upright-stationary-bike.scope': '在立式健身车上坐姿骑行。',
   'guide.upright-stationary-bike.setup.0': '开始前调好并锁定座椅高度。',
   'guide.upright-stationary-bike.movement.0': '保持坐姿踩踏。',

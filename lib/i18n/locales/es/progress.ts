@@ -1,4 +1,10 @@
 export default {
+  'catalog.muscle.rhomboids': 'Romboides',
+  'catalog.muscle.trapezius-middle': 'Trapecio medio',
+  'catalog.muscle.infraspinatus': 'Infraespinoso',
+  'muscle.action.rhomboids': 'Acercan los omóplatos a la columna.',
+  'muscle.action.trapezius-middle': 'Ayuda a juntar los omóplatos.',
+  'muscle.action.infraspinatus': 'Rota el brazo hacia fuera en el hombro.',
   'catalog.muscle.gluteus-medius': 'Glúteo medio',
   'catalog.muscle.gluteus-minimus': 'Glúteo menor',
   'catalog.muscle.tensor-fasciae-latae': 'Tensor de la fascia lata',

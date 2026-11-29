@@ -1,4 +1,10 @@
 export default {
+  'catalog.muscle.rhomboids': 'Rombmusklerna',
+  'catalog.muscle.trapezius-middle': 'Mellersta kappmuskeln',
+  'catalog.muscle.infraspinatus': 'Underkamsmuskeln',
+  'muscle.action.rhomboids': 'För skulderbladen mot ryggraden.',
+  'muscle.action.trapezius-middle': 'Hjälper till att dra ihop skulderbladen.',
+  'muscle.action.infraspinatus': 'Roterar överarmen utåt.',
   'catalog.muscle.gluteus-medius': 'Mellersta sätesmuskeln',
   'catalog.muscle.gluteus-minimus': 'Lilla sätesmuskeln',
   'catalog.muscle.tensor-fasciae-latae': 'Breda lårfascians spännare',

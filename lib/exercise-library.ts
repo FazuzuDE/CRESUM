@@ -108,6 +108,16 @@ export const exerciseLibrary = [
     movementPattern: 'horizontal-pull',
   }),
   exercise({
+    id: 'cable-rope-face-pull',
+    name: 'Cable Rope Face Pull',
+    regionalMuscles: {
+      primary: ['rear-delts', 'rhomboids'],
+      secondary: ['trapezius-middle', 'infraspinatus', 'biceps'],
+    },
+    equipment: ['cable'],
+    movementPattern: 'horizontal-pull',
+  }),
+  exercise({
     id: 'seated-cable-row',
     name: 'Seated Cable Row',
     primaryMuscles: ['upper-back', 'lats'],

@@ -1,4 +1,14 @@
 export default {
+  'guide.cable-rope-face-pull.scope':
+    'Seisten tehtävä köysiveto kohti kasvoja taljassa.',
+  'guide.cable-rope-face-pull.setup.0':
+    'Säädä talja suunnilleen silmien korkeudelle. Tartu kumpaankin köyden päähän eri kädellä ja astu taakse, kunnes vaijeri kiristyy. Pidä kädet lähes suorina ja polvet hieman koukussa.',
+  'guide.cable-rope-face-pull.movement.0':
+    'Vedä köyttä kasvoja kohti. Vie kyynärpäät sivuille ja taakse, köyden päät ohimoille. Palaa hitaasti alkuun.',
+  'guide.cable-rope-face-pull.checks.0':
+    'Pidä vartalo paikallaan, ranteet suorina ja hartiat alhaalla.',
+  'guide.cable-rope-face-pull.mistakes.0':
+    'Kevennä kuormaa, jos nostat hartioita, nojaat taakse tai vedät kohti rintaa.',
   'guide.upright-stationary-bike.scope':
     'Istuen polkeminen pystymallisella kuntopyörällä.',
   'guide.upright-stationary-bike.setup.0':

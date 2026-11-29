@@ -3,6 +3,19 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'cable-rope-face-pull': [
+      'Face pull',
+      'Face pull ai cavi',
+      'Tirata al viso',
+      'Facepull',
+      'Face pulls',
+      'Trazioni al viso con corda',
+      'Tirate al viso ai cavi',
+      'Face pull alla carrucola',
+      'Tirare la corda verso il viso',
+      'Facepull con corda',
+      'Trazione al volto con corda',
+    ],
     'upright-stationary-bike': ['cyclette', 'bici da camera'],
     'treadmill-walking': ['tapis roulant', 'camminare sul tapis roulant'],
     'barbell-bench-press': ['panca piana', 'panca bilanciere'],

@@ -1,4 +1,11 @@
 export default {
+  'catalog.muscle.rhomboids': 'Rombemusklene',
+  'catalog.muscle.trapezius-middle': 'Midtre del av kappemuskelen',
+  'catalog.muscle.infraspinatus': 'Infraspinatus',
+  'muscle.action.rhomboids': 'Trekker skulderbladene inn mot ryggraden.',
+  'muscle.action.trapezius-middle':
+    'Hjelper med å trekke skulderbladene sammen.',
+  'muscle.action.infraspinatus': 'Roterer overarmen utover.',
   'catalog.muscle.gluteus-medius': 'Mellomste setemuskel',
   'catalog.muscle.gluteus-minimus': 'Lille setemuskel',
   'catalog.muscle.tensor-fasciae-latae': 'Den brede lårfasciens strammer',

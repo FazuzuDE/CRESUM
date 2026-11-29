@@ -1,4 +1,10 @@
 export default {
+  'catalog.muscle.rhomboids': 'Rhomboïdes',
+  'catalog.muscle.trapezius-middle': 'Trapèze moyen',
+  'catalog.muscle.infraspinatus': 'Infra-épineux',
+  'muscle.action.rhomboids': 'Rapprochent les omoplates de la colonne.',
+  'muscle.action.trapezius-middle': 'Aide à rapprocher les omoplates.',
+  'muscle.action.infraspinatus': 'Tourne le bras vers l’extérieur à l’épaule.',
   'catalog.muscle.gluteus-medius': 'Moyen fessier',
   'catalog.muscle.gluteus-minimus': 'Petit fessier',
   'catalog.muscle.tensor-fasciae-latae': 'Tenseur du fascia lata',

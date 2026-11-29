@@ -3,6 +3,19 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'cable-rope-face-pull': [
+      'Face pull',
+      'Tarik tali ke muka',
+      'Face pull kabel',
+      'Facepull',
+      'Face pull pakai tali',
+      'Tarik rope ke wajah',
+      'Menarik tali ke arah wajah',
+      'Tarik tali setinggi muka',
+      'Facepull dengan tali',
+      'Tarikan tali ke muka',
+      'Cable face pull pakai rope',
+    ],
     'upright-stationary-bike': ['sepeda olahraga', 'bersepeda statis'],
     'treadmill-walking': ['treadmill', 'jalan di treadmill'],
     'barbell-bench-press': [

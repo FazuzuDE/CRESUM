@@ -2,6 +2,11 @@ import type { MuscleId } from './exercise-taxonomy';
 import type { LibraryExercise } from './workout-model';
 
 const exerciseMuscleGroups = {
+  'rear-delts': 'rear-delts',
+  rhomboids: 'upper-back',
+  'trapezius-middle': 'traps',
+  infraspinatus: null,
+  biceps: 'biceps',
   'gluteus-medius': 'glutes',
   'gluteus-minimus': 'glutes',
   'tensor-fasciae-latae': null,

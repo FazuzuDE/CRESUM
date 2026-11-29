@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.cable-rope-face-pull': 'Tirón a la cara con cuerda',
   'catalog.exercise.upright-stationary-bike': 'Bicicleta estática vertical',
   'catalog.exercise.treadmill-walking': 'Caminata en cinta',
   'catalog.exercise.barbell-bench-press': 'Press de banca con barra',

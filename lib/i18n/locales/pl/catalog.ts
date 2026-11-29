@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.cable-rope-face-pull': 'Przyciąganie liny do twarzy',
   'catalog.exercise.upright-stationary-bike': 'Pionowy rower stacjonarny',
   'catalog.exercise.treadmill-walking': 'Marsz na bieżni',
   'catalog.exercise.barbell-bench-press':

@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.cable-rope-face-pull': 'Přitahování lana k obličeji',
   'catalog.exercise.upright-stationary-bike': 'Rotoped',
   'catalog.exercise.treadmill-walking': 'Chůze na běžeckém pásu',
   'catalog.exercise.barbell-bench-press':

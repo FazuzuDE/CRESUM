@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.cable-rope-face-pull': 'কেবল রোপ ফেস পুল',
   'catalog.exercise.upright-stationary-bike': 'সোজা ভঙ্গির স্থির ব্যায়ামের সাইকেল',
   'catalog.exercise.treadmill-walking': 'ট্রেডমিলে হাঁটা',
   'catalog.exercise.barbell-bench-press': 'বারবেল বেঞ্চ প্রেস',

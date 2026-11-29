@@ -15,6 +15,14 @@ export const anatomicalRegions = atlas.regions as (Omit<
 > & { groupId: MuscleId | null })[];
 
 export const regionalAnatomicalPatches = {
+  'rear-delts': [
+    'posterior-shoulder-surface-left-reference',
+    'posterior-shoulder-surface-right-reference',
+  ],
+  rhomboids: ['upper-back-projection-left', 'upper-back-projection-right'],
+  'trapezius-middle': [],
+  infraspinatus: ['infraspinatus-left', 'infraspinatus-right'],
+  biceps: ['biceps-left-reference', 'biceps-right-reference'],
   'gluteus-medius': ['gluteus-medius-left', 'gluteus-medius-right'],
   'gluteus-minimus': [],
   'tensor-fasciae-latae': [

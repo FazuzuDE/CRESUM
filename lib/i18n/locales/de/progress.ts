@@ -1,4 +1,11 @@
 export default {
+  'catalog.muscle.rhomboids': 'Rautenmuskeln',
+  'catalog.muscle.trapezius-middle': 'Mittlerer Trapezmuskel',
+  'catalog.muscle.infraspinatus': 'Untergrätenmuskel',
+  'muscle.action.rhomboids': 'Ziehen die Schulterblätter zur Wirbelsäule.',
+  'muscle.action.trapezius-middle':
+    'Hilft, die Schulterblätter zusammenzuführen.',
+  'muscle.action.infraspinatus': 'Dreht den Oberarm nach außen.',
   'catalog.muscle.gluteus-medius': 'Mittlerer Gesäßmuskel',
   'catalog.muscle.gluteus-minimus': 'Kleiner Gesäßmuskel',
   'catalog.muscle.tensor-fasciae-latae': 'Schenkelbindenspanner',

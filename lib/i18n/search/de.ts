@@ -3,6 +3,21 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'cable-rope-face-pull': [
+      'Facepull',
+      'Seilzug zum Gesicht',
+      'Face Pulls am Kabelturm',
+      'Facepulls',
+      'Face Pulls',
+      'Kabelzug zum Gesicht',
+      'Gesichtszug am Kabel',
+      'Seil zum Gesicht ziehen',
+      'Seilzüge zum Gesicht',
+      'Facepull mit Seil',
+      'Face Pull am Seilzug',
+      'Facepulls am Kabel',
+      'Face Pull am Kabelzug für hintere Schultern',
+    ],
     'upright-stationary-bike': ['Heimtrainer', 'Ergometer fahren'],
     'treadmill-walking': ['Laufband', 'Laufband gehen'],
     'barbell-bench-press': ['Flachbank', 'Bankdrücken Langhantel'],

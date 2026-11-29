@@ -1,4 +1,11 @@
 export default {
+  'catalog.muscle.rhomboids': 'Ruitvormige spieren',
+  'catalog.muscle.trapezius-middle': 'Middelste monnikskapspier',
+  'catalog.muscle.infraspinatus': 'Onderdoornspier',
+  'muscle.action.rhomboids': 'Trekken de schouderbladen naar de wervelkolom.',
+  'muscle.action.trapezius-middle':
+    'Helpt de schouderbladen naar elkaar toe te bewegen.',
+  'muscle.action.infraspinatus': 'Draait de bovenarm naar buiten.',
   'catalog.muscle.gluteus-medius': 'Middelste bilspier',
   'catalog.muscle.gluteus-minimus': 'Kleine bilspier',
   'catalog.muscle.tensor-fasciae-latae': 'Spanner van het brede dijbeenvlies',

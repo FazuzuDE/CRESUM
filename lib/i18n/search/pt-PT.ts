@@ -2,6 +2,19 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'cable-rope-face-pull': [
+      'Face pull',
+      'Puxar a corda ao rosto',
+      'Face pull na polia',
+      'Facepull',
+      'Face pulls com corda',
+      'Puxadas ao rosto com corda',
+      'Puxar corda até à cara',
+      'Puxada à cara com corda',
+      'Puxar a corda na direção da face',
+      'Face pull de pé no cabo',
+      'Puxada com corda à cara',
+    ],
     'upright-stationary-bike': ['bicicleta de ginásio', 'bicicleta estática'],
     'treadmill-walking': ['passadeira', 'andar na passadeira'],
     'barbell-bench-press': ['supino plano', 'bench press'],

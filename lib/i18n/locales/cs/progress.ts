@@ -1,4 +1,10 @@
 export default {
+  'catalog.muscle.rhomboids': 'Rombické svaly',
+  'catalog.muscle.trapezius-middle': 'Střední část trapézového svalu',
+  'catalog.muscle.infraspinatus': 'Podhřebenový sval',
+  'muscle.action.rhomboids': 'Přitahují lopatky k páteři.',
+  'muscle.action.trapezius-middle': 'Pomáhá přitahovat lopatky k sobě.',
+  'muscle.action.infraspinatus': 'Otáčí paží v rameni zevně.',
   'catalog.muscle.gluteus-medius': 'Střední hýžďový sval',
   'catalog.muscle.gluteus-minimus': 'Malý hýžďový sval',
   'catalog.muscle.tensor-fasciae-latae': 'Napínač stehenní povázky',

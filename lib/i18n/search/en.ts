@@ -3,6 +3,22 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'cable-rope-face-pull': [
+      'Face Pull',
+      'Rope Face Pull',
+      'Standing Cable Face Pull',
+      'facepull',
+      'facepulls',
+      'face pulls',
+      'cable face pulls',
+      'rope facepull',
+      'rope to face',
+      'face pull with rope',
+      'rope pull to face',
+      'face pulls on cable',
+      'face pulls for rear delts',
+      'high cable rope face pull',
+    ],
     'upright-stationary-bike': ['exercise bike', 'stationary cycling'],
     'treadmill-walking': ['treadmill', 'walk on treadmill'],
     'barbell-bench-press': ['bench', 'flat bench', 'BB bench'],

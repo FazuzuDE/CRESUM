@@ -61,6 +61,10 @@ const hipAdductionPair = {
   start: require('../assets/exercises/machine-hip-adduction/start.webp'),
   finish: require('../assets/exercises/machine-hip-adduction/finish.webp'),
 };
+const cableRopeFacePullPair = {
+  start: require('../assets/exercises/cable-rope-face-pull/start.webp'),
+  finish: require('../assets/exercises/cable-rope-face-pull/finish.webp'),
+};
 const machineHackSquatPair = {
   start: require('../assets/exercises/machine-hack-squat/start.webp'),
   finish: require('../assets/exercises/machine-hack-squat/finish.webp'),
@@ -363,6 +367,10 @@ const femalePairs: Readonly<
     start: require('../assets/exercises/machine-hip-adduction/female/start.webp'),
     finish: require('../assets/exercises/machine-hip-adduction/female/finish.webp'),
   },
+  'cable-rope-face-pull': {
+    start: require('../assets/exercises/cable-rope-face-pull/female/start.webp'),
+    finish: require('../assets/exercises/cable-rope-face-pull/female/finish.webp'),
+  },
   'machine-hack-squat': {
     start: require('../assets/exercises/machine-hack-squat/female/start.webp'),
     finish: require('../assets/exercises/machine-hack-squat/female/finish.webp'),
@@ -618,6 +626,7 @@ export function resolveExerciseArtwork(
   if (variantId === 'plank') return plankPair[phase];
   if (variantId === 'kettlebell-swing') return kettlebellSwingPair[phase];
   if (variantId === 'machine-hip-adduction') return hipAdductionPair[phase];
+  if (variantId === 'cable-rope-face-pull') return cableRopeFacePullPair[phase];
   if (variantId === 'machine-hack-squat') return machineHackSquatPair[phase];
   if (variantId === 'machine-hip-abduction') return hipAbductionPair[phase];
   if (variantId === 'seated-calf-raise') return seatedCalfPair[phase];

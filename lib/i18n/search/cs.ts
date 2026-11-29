@@ -2,6 +2,19 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'cable-rope-face-pull': [
+      'Face pull',
+      'Přítahy lana k obličeji',
+      'Face pull na kladce',
+      'Facepull',
+      'Facepully',
+      'Tah lana k obličeji',
+      'Tahání lana k obličeji',
+      'Přitáhnout lano k obličeji',
+      'Přítahu lana k obličeji',
+      'Přitahování provazu k obličeji',
+      'Facepull s lanem',
+    ],
     'upright-stationary-bike': ['stacionární kolo', 'cyklotrenažér'],
     'treadmill-walking': ['běžecký pás', 'treadmill'],
     'barbell-bench-press': ['bench press', 'tlak na lavici', 'benč'],

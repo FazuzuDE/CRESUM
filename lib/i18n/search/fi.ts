@@ -2,6 +2,19 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'cable-rope-face-pull': [
+      'Facepull',
+      'Köysiveto kasvoille',
+      'Face pull taljassa',
+      'Facepullit',
+      'Face pullit',
+      'Köyden veto kasvoille',
+      'Köydellä kasvoille',
+      'Kasvoveto taljassa',
+      'Köysiveto kasvoihin',
+      'Facepullit taljassa',
+      'Taljassa köydellä kasvoille',
+    ],
     'upright-stationary-bike': [
       'kuntopyörä',
       'kuntopyörällä polkeminen',

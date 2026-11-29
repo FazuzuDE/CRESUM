@@ -3,6 +3,19 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'cable-rope-face-pull': [
+      'Face pull',
+      'Kéo cáp ngang mặt',
+      'Kéo dây thừng về mặt',
+      'Facepull',
+      'Face pull dây thừng',
+      'Kéo cáp về phía mặt',
+      'Kéo dây ngang mặt',
+      'Kéo dây tới ngang mặt',
+      'Kéo dây thừng về phía mặt',
+      'Face pull với cáp',
+      'Kéo cáp bằng dây thừng về mặt',
+    ],
     'upright-stationary-bike': ['xe đạp tập tại chỗ', 'đạp xe tại chỗ'],
     'treadmill-walking': ['máy chạy bộ', 'đi bộ trên máy chạy bộ'],
     'barbell-bench-press': [

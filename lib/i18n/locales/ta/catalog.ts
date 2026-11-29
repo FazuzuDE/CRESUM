@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.cable-rope-face-pull': 'கேபிள் கயிறு ஃபேஸ் புல்',
   'catalog.exercise.upright-stationary-bike': 'நிலையான உடற்பயிற்சி சைக்கிள்',
   'catalog.exercise.treadmill-walking': 'டிரெட்மில்லில் நடைப்பயிற்சி',
   'catalog.exercise.barbell-bench-press': 'பார்பெல் பெஞ்ச் பிரஸ்',

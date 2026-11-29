@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.cable-rope-face-pull': 'కేబుల్ రోప్ ఫేస్ పుల్',
   'catalog.exercise.upright-stationary-bike': 'నిటారు స్టేషనరీ సైకిల్',
   'catalog.exercise.treadmill-walking': 'ట్రెడ్‌మిల్ నడక',
   'catalog.exercise.barbell-bench-press': 'బార్‌బెల్ బెంచ్ ప్రెస్',

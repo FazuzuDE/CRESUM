@@ -3,6 +3,19 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'cable-rope-face-pull': [
+      '페이스 풀',
+      '페이스풀',
+      '로프 페이스 풀',
+      '케이블 페이스풀',
+      '페이스풀 로프',
+      '로프 페이스풀',
+      '얼굴 쪽 로프 당기기',
+      '케이블로 얼굴 쪽 당기기',
+      '스탠딩 페이스 풀',
+      '페이스풀 운동',
+      '후면 어깨 페이스풀',
+    ],
     'upright-stationary-bike': ['실내 사이클', '고정식 자전거'],
     'treadmill-walking': ['러닝머신', '러닝머신 걷기'],
     'barbell-bench-press': ['벤치프레스', '바벨 벤치', '플랫 벤치프레스'],

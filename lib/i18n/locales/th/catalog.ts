@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.cable-rope-face-pull': 'เฟซพูลด้วยเชือกกับเครื่องเคเบิล',
   'catalog.exercise.upright-stationary-bike': 'จักรยานออกกำลังกายแบบนั่งตรง',
   'catalog.exercise.treadmill-walking': 'เดินบนลู่วิ่ง',
   'catalog.exercise.barbell-bench-press': 'เบนช์เพรสบาร์เบล',

@@ -2,6 +2,19 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'cable-rope-face-pull': [
+      'Face pull',
+      'Facepull',
+      'Touw naar gezicht trekken',
+      'Facepulls',
+      'Face pulls',
+      'Facepull met touw',
+      'Trekken met touw naar het gezicht',
+      'Touwtrek naar het gezicht',
+      'Face pull aan de kabel',
+      'Staande facepull',
+      'Kabeltrek naar het gezicht met touw',
+    ],
     'upright-stationary-bike': [
       'hometrainer',
       'trainingsfiets',

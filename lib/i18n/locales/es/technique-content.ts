@@ -1,4 +1,14 @@
 export default {
+  'guide.cable-rope-face-pull.scope':
+    'Tirón de pie hacia la cara con cuerda en polea.',
+  'guide.cable-rope-face-pull.setup.0':
+    'Ajusta la polea aproximadamente a la altura de los ojos. Sujeta un extremo con cada mano y retrocede hasta tensar el cable, con los brazos casi extendidos y las rodillas ligeramente flexionadas.',
+  'guide.cable-rope-face-pull.movement.0':
+    'Tira hacia la cara. Lleva los codos hacia fuera y atrás y separa los extremos hacia las sienes. Regresa despacio.',
+  'guide.cable-rope-face-pull.checks.0':
+    'Mantén el tronco quieto, las muñecas rectas y los hombros bajos.',
+  'guide.cable-rope-face-pull.mistakes.0':
+    'Si encoges los hombros, te inclinas atrás o tiras hacia el pecho, baja el peso.',
   'guide.upright-stationary-bike.scope':
     'Pedaleo sentado en una bicicleta estática vertical.',
   'guide.upright-stationary-bike.setup.0':

@@ -3,6 +3,20 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'cable-rope-face-pull': [
+      '面拉',
+      '拉绳面拉',
+      '站姿绳索面拉',
+      '绳索拉脸',
+      '拉绳到脸',
+      '站姿面拉',
+      '滑轮面拉',
+      '拉力器面拉',
+      '绳索面部拉',
+      '绳子拉向脸',
+      '练后束的面拉',
+      '面拉怎么做',
+    ],
     'upright-stationary-bike': ['立式动感单车', '室内健身单车'],
     'treadmill-walking': ['跑步机', '跑步机快走'],
     'barbell-bench-press': ['平板杠铃卧推', '平板卧推'],

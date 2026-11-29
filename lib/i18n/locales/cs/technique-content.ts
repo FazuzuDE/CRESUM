@@ -1,4 +1,14 @@
 export default {
+  'guide.cable-rope-face-pull.scope':
+    'Přitahování lana k obličeji ve stoje na kladce.',
+  'guide.cable-rope-face-pull.setup.0':
+    'Nastavte kladku přibližně do výšky očí. Uchopte jeden konec lana do každé ruky a ustupte, až se lanko napne. Paže nechte téměř natažené a kolena mírně pokrčená.',
+  'guide.cable-rope-face-pull.movement.0':
+    'Táhněte lano k obličeji. Veďte lokty do stran a dozadu a konce lana ke spánkům. Pomalu se vraťte.',
+  'guide.cable-rope-face-pull.checks.0':
+    'Trup držte nehybně, zápěstí rovně a ramena dole.',
+  'guide.cable-rope-face-pull.mistakes.0':
+    'Pokud zvedáte ramena, zakláníte se nebo táhnete k hrudníku, snižte zátěž.',
   'guide.upright-stationary-bike.scope': 'Jízda vsedě na rotopedu.',
   'guide.upright-stationary-bike.setup.0':
     'Před jízdou nastavte a zajistěte výšku sedla.',

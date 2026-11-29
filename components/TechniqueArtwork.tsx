@@ -131,7 +131,7 @@ function TechniqueImagePair({
           />
         ) : null;
       })}
-      <ExerciseArtworkWordmark imageKey={imageKey} />
+      <ExerciseArtworkWordmark imageKey={imageKey} model={model} />
     </View>
   );
 }

@@ -3,6 +3,20 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'cable-rope-face-pull': [
+      'فيس بول',
+      'سحب الكابل للوجه',
+      'سحب الحبل للوجه واقفًا',
+      'فيسبول',
+      'فيس بل',
+      'فيسبول بالكابل',
+      'الفيس بول',
+      'سحب الحبل إلى الوجه',
+      'شد الحبل للوجه',
+      'تمرين فيس بول',
+      'سحب الوجه بالكابل والحبل',
+      'سحب الحبل تجاه الوجه',
+    ],
     'upright-stationary-bike': ['دراجة ثابتة', 'دراجة رياضية'],
     'treadmill-walking': ['جهاز المشي', 'المشي على السير'],
     'barbell-bench-press': ['بنش بار مستوي', 'بنش برس', 'bench press'],

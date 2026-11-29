@@ -2,6 +2,19 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'cable-rope-face-pull': [
+      'Facepull',
+      'Repdrag mot ansiktet',
+      'Face pull i kabelmaskin',
+      'Face pulls',
+      'Facepulls',
+      'Facepull med rep',
+      'Repdrag till ansiktet',
+      'Dra repet mot ansiktet',
+      'Ansiktsdrag med rep',
+      'Facepulls i kabelmaskin',
+      'Face pull med kabel',
+    ],
     'upright-stationary-bike': [
       'motionscykel',
       'träningscykel',

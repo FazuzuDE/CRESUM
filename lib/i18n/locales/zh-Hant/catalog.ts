@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.cable-rope-face-pull': '繩索面拉',
   'catalog.exercise.upright-stationary-bike': '直立式健身車',
   'catalog.exercise.treadmill-walking': '跑步機健走',
   'catalog.exercise.barbell-bench-press': '槓鈴臥推',

@@ -43,6 +43,7 @@ const illustratedAttachments: ReadonlyMap<string, string> = new Map([
   ['cable-biceps-curl', 'short-straight-bar'],
   ['lat-pulldown-reverse-grip', 'wide-bar'],
   ['cable-triceps-pushdown', 'rope'],
+  ['cable-rope-face-pull', 'rope'],
   ['overhead-cable-triceps-extension', 'rope'],
   ['cable-lateral-raise', 'single-handle'],
   ['cable-chest-fly', 'single-handle'],

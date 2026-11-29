@@ -1,4 +1,14 @@
 export default {
+  'guide.cable-rope-face-pull.scope':
+    'Stående træk mod ansigtet med et reb i kabeltårnet.',
+  'guide.cable-rope-face-pull.setup.0':
+    'Sæt trissen omtrent i øjenhøjde. Tag en rebende i hver hånd, og træd tilbage, til kablet er stramt. Hold armene næsten strakte og knæene let bøjede.',
+  'guide.cable-rope-face-pull.movement.0':
+    'Træk rebet mod ansigtet. Før albuerne ud og tilbage og rebenderne mod tindingerne. Vend langsomt tilbage.',
+  'guide.cable-rope-face-pull.checks.0':
+    'Hold overkroppen stille, håndleddene lige og skuldrene nede.',
+  'guide.cable-rope-face-pull.mistakes.0':
+    'Sænk vægten, hvis du løfter skuldrene, læner dig bagud eller trækker mod brystet.',
   'guide.upright-stationary-bike.scope':
     'Siddende cykling på en opret motionscykel.',
   'guide.upright-stationary-bike.setup.0':

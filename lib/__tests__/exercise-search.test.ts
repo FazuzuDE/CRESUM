@@ -2,7 +2,7 @@ import { exerciseLibrary } from '../exercise-library';
 import { exerciseEquipmentCatalog } from '../exercise-equipment-catalog';
 import { muscleTaxonomy } from '../exercise-taxonomy';
 import { searchLocalizedExercises } from '../i18n/catalog';
-import { catalogs } from '../i18n/messages';
+import { catalogs, type MessageCatalog } from '../i18n/messages';
 import { localeRegistry, type AppLocale } from '../i18n/registry';
 import { searchAliases } from '../i18n/search/aliases';
 import {
@@ -714,4 +714,102 @@ it('finds the exact hack squat by its localized title and has three aliases per 
   for (const query of ['Гакк-присед', 'Гакк-машина', 'Гакк-тренажёр']) {
     expect(ids(query, 'ru')[0]).toBe('machine-hack-squat');
   }
+});
+
+it('finds the cable face pull by every title, with all technique and muscle copy', () => {
+  for (const locale of Object.keys(localeRegistry) as AppLocale[]) {
+    const label = catalogs[locale]['catalog.exercise.cable-rope-face-pull'];
+    expect(ids(label, locale)).toContain('cable-rope-face-pull');
+    const aliases = searchAliases[locale].exercise['cable-rope-face-pull'];
+    expect(aliases.length).toBeGreaterThanOrEqual(8);
+    for (const alias of aliases) {
+      expect(
+        exerciseSearchScore(
+          'cable-rope-face-pull',
+          prepareExerciseQuery(alias),
+          locale,
+        ),
+      ).toBeGreaterThanOrEqual(1000);
+    }
+    for (const field of [
+      'scope',
+      'setup.0',
+      'movement.0',
+      'checks.0',
+      'mistakes.0',
+    ] as const) {
+      expect(
+        (catalogs[locale] as MessageCatalog)[
+          `guide.cable-rope-face-pull.${field}`
+        ],
+      ).toBeTruthy();
+    }
+  }
+  for (const query of [
+    'Фейс-пул',
+    'Тяга блока к лицу',
+    'Тяга канатной рукояти к лицу',
+  ]) {
+    expect(ids(query, 'ru')[0]).toBe('cable-rope-face-pull');
+  }
+});
+
+it.each([
+  ['ru', 'фейспулл'],
+  ['ru', 'фэйс-пул'],
+  ['ru', 'фейспулом'],
+  ['ru', 'фейс пуллами'],
+  ['ru', 'тягу канатика к лицу'],
+  ['ru', 'тяги троса к лицу'],
+  ['ru', 'тягой каната к лицу'],
+  ['ru', 'косичка к лицу'],
+  ['ru', 'как делать фейспул'],
+  ['ru', 'feyspull'],
+  ['de', 'tyaga kanata k litsu'],
+  ['de', 'фейспул'],
+  ['ru', 'Face-Pulls'],
+  ['en', 'ＦＡＣＥＰＵＬＬ'],
+  ['en', 'facpull'],
+  ['de', 'Seilzüge zum Gesicht'],
+  ['uk', 'фейспулі'],
+  ['uk', 'тягою троса до обличчя'],
+  ['fr', 'tirages au visage à la corde'],
+  ['es', 'jalones a la cara con cuerda'],
+  ['pl', 'przyciąganie sznura do twarzy'],
+  ['hi', 'फेसपुल'],
+  ['ar', 'فيسبول'],
+  ['th', 'เฟสพูล'],
+  ['ja', 'フェースプル'],
+  ['ko', '케이블 페이스풀'],
+  ['zh-Hans', '站姿面拉'],
+  ['zh-Hant', '滑輪面拉'],
+] as const)('ranks face pull first in %s for %s', (locale, query) => {
+  expect(ids(query, locale)[0]).toBe('cable-rope-face-pull');
+});
+
+it.each([
+  ['ru', 'тяга блока к поясу', 'seated-cable-row'],
+  ['ru', 'верхний блок', 'lat-pulldown'],
+  ['ru', 'высокая тяга', 'machine-high-row'],
+  ['ru', 'пек дек', 'pec-deck-fly'],
+  ['en', 'rope triceps pushdown', 'cable-triceps-pushdown'],
+  ['en', 'resistance band pull apart', 'resistance-band-pull-apart'],
+] as const)(
+  'preserves the rank of the different exercise %s / %s',
+  (locale, query, expected) => {
+    expect(ids(query, locale)[0]).toBe(expected);
+  },
+);
+
+it('keeps a generic rope query shared between cable exercises', () => {
+  expect(ids('канат', 'ru')).toEqual(
+    expect.arrayContaining(['cable-rope-face-pull', 'cable-triceps-pushdown']),
+  );
+  expect(
+    exerciseSearchScore(
+      'cable-rope-face-pull',
+      prepareExerciseQuery('канат'),
+      'ru',
+    ),
+  ).toBeLessThan(1000);
 });

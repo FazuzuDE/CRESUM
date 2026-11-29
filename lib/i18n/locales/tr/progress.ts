@@ -1,4 +1,11 @@
 export default {
+  'catalog.muscle.rhomboids': 'Romboid kaslar',
+  'catalog.muscle.trapezius-middle': 'Orta trapez kası',
+  'catalog.muscle.infraspinatus': 'İnfraspinatus',
+  'muscle.action.rhomboids': 'Kürek kemiklerini omurgaya doğru çeker.',
+  'muscle.action.trapezius-middle':
+    'Kürek kemiklerini birbirine yaklaştırmaya yardımcı olur.',
+  'muscle.action.infraspinatus': 'Üst kolu dışa döndürür.',
   'catalog.muscle.gluteus-medius': 'Orta kalça kası',
   'catalog.muscle.gluteus-minimus': 'Küçük kalça kası',
   'catalog.muscle.tensor-fasciae-latae': 'Uyluğun geniş fasyasını geren kas',
