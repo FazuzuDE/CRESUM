@@ -1,3 +1,4 @@
+import { KeyboardControls } from '@/components/KeyboardControls';
 import { createTranslator } from '@/lib/i18n/engine';
 import { useLocales } from 'expo-localization';
 import { Personalization } from '@/components/Personalization';
@@ -1989,7 +1990,11 @@ function AppContent({
     >
       <HeaderTransparency.Provider value={headerGlass.value}>
         <ScrollReturnTransparency.Provider value={dockGlass.value}>
-          <WeightUnitsProvider unit={weightUnit}>{content}</WeightUnitsProvider>
+          <WeightUnitsProvider unit={weightUnit}>
+            <KeyboardControls bottomOverlay={showDock ? dockSpace : 0}>
+              {content}
+            </KeyboardControls>
+          </WeightUnitsProvider>
         </ScrollReturnTransparency.Provider>
       </HeaderTransparency.Provider>
     </ExerciseCharacterProvider>
