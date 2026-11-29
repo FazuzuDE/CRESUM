@@ -1,5 +1,5 @@
 import { useContext } from 'react';
-import { Keyboard, type KeyboardEvent } from 'react-native';
+import { Dimensions, Keyboard, View, type KeyboardEvent } from 'react-native';
 import { KeyboardControls } from '@/components/KeyboardControls';
 import { KeyboardModalHost } from '@/components/KeyboardControlsContext';
 import { FloatingGlassButton } from '@/components/ScrollReturnButton';
@@ -16,6 +16,12 @@ it('shows one keyboard control above the active surface and dismisses the keyboa
         typeof Keyboard.addListener
       >;
     });
+  const getDimensions = jest.spyOn(Dimensions, 'get').mockReturnValue({
+    width: 390,
+    height: 800,
+    scale: 1,
+    fontScale: 1,
+  });
   const dismiss = jest.spyOn(Keyboard, 'dismiss').mockImplementation(() => {});
   function ModalExample() {
     const renderHost = useContext(KeyboardModalHost)!;
@@ -25,16 +31,25 @@ it('shows one keyboard control above the active surface and dismisses the keyboa
   const frame = {
     endCoordinates: { screenY: 510, height: 270 },
   } as KeyboardEvent;
+  function measureHost(index: number) {
+    const viewport = view.root
+      .findAllByType(View)
+      .filter(
+        ({ props }: { props: Record<string, unknown> }) =>
+          props.collapsable === false && props.onLayout && props.ref,
+      )[index];
+    viewport.props.ref.current = {
+      measureInWindow: (callback: (...values: number[]) => void) =>
+        callback(0, 20, 390, 760),
+    };
+    act(() => viewport.props.onLayout());
+  }
   try {
     await act(async () => {
-      view = create(<KeyboardControls>{null}</KeyboardControls>, {
-        createNodeMock: () => ({
-          measureInWindow: (cb: (...args: number[]) => void) =>
-            cb(0, 20, 390, 760),
-        }),
-      });
+      view = create(<KeyboardControls>{null}</KeyboardControls>);
     });
     expect(view.root.findAllByType(FloatingGlassButton)).toHaveLength(0);
+    measureHost(0);
     act(() => listeners.get('keyboardDidShow')!(frame));
     expect(
       view.root.findByType(FloatingGlassButton).props.accessibilityLabel,
@@ -46,6 +61,7 @@ it('shows one keyboard control above the active surface and dismisses the keyboa
         </KeyboardControls>,
       ),
     );
+    measureHost(1);
     expect(view.root.findAllByType(FloatingGlassButton)).toHaveLength(1);
     act(() => view.root.findByType(FloatingGlassButton).props.onPress());
     expect(dismiss).toHaveBeenCalledTimes(1);
@@ -55,5 +71,6 @@ it('shows one keyboard control above the active surface and dismisses the keyboa
     if (view) act(() => view.unmount());
     subscription.mockRestore();
     dismiss.mockRestore();
+    getDimensions.mockRestore();
   }
 });
