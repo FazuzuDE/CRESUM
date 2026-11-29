@@ -1252,22 +1252,6 @@
     "reason": "Publisher and title of the original exercise source."
   },
   {
-    "file": "components/MuscleMap.tsx",
-    "line": 93,
-    "text": "muscle-hip-detail",
-    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
-    "kind": "internal",
-    "reason": "Stable non-visible test selector for the anatomical viewport."
-  },
-  {
-    "file": "components/MuscleMap.tsx",
-    "line": 93,
-    "text": "muscle-shoulder-detail",
-    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
-    "kind": "internal",
-    "reason": "Stable non-visible test selector for the anatomical viewport."
-  },
-  {
     "file": "lib/exercise-equipment-catalog.ts",
     "line": 46,
     "text": "cable-rope-face-pull",

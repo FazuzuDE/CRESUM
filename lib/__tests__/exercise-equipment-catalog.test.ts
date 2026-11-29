@@ -37,3 +37,10 @@ it('distinguishes cleared equipment from missing or corrupt preferences', () => 
     'rope',
   ]);
 });
+
+it('selects both the cable station and rope by default for Face Pull', () => {
+  expect(defaultExerciseEquipment('cable-rope-face-pull')).toEqual([
+    'cable',
+    'rope',
+  ]);
+});

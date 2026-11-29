@@ -705,6 +705,8 @@ export function resolveExerciseArtwork(
 export function resolveAttachmentArtwork(
   variantId: string,
 ): ImageSourcePropType | null {
+  if (variantId === 'cable-rope-face-pull')
+    return require('../assets/equipment/triceps-rope.webp');
   if (variantId === ergonomic) return attachment;
   if (variantId === 'lat-pulldown-close-neutral-v-handle')
     return vHandleAttachment;

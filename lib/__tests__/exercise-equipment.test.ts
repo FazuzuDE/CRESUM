@@ -54,3 +54,14 @@ it('offers exact reviewed alternatives without making unknown equipment optional
     }),
   ).toBe(false);
 });
+
+it('sets the Face Pull rope as a fixed attachment, not a set-group variant', () => {
+  const id = 'cable-rope-face-pull';
+  const policy = equipmentPolicyFor(id)!;
+  expect(policy).toEqual({
+    label: 'equipment.handle',
+    requirement: 'required',
+    choices: [{ id: 'rope', variantId: id, nameKey: 'equipment.rope' }],
+  });
+  expect(isValidEquipmentPolicy(policy)).toBe(true);
+});

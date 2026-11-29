@@ -159,6 +159,7 @@ export function ExerciseEquipmentCatalog({
                       accessibilityRole="checkbox"
                       accessibilityLabel={name}
                       accessibilityState={{ checked }}
+                      aria-checked={checked}
                       onPress={() =>
                         setDraft((current) =>
                           current?.includes(item.id)
