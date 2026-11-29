@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.cable-rope-face-pull': 'Tarikan tali ke wajah dengan kabel',
   'catalog.exercise.upright-stationary-bike': 'Sepeda statis tegak',
   'catalog.exercise.treadmill-walking': 'Jalan kaki di treadmill',
   'catalog.exercise.barbell-bench-press': 'Bench Press Barbel',

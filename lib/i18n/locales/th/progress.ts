@@ -1,4 +1,10 @@
 export default {
+  'catalog.muscle.rhomboids': 'กล้ามเนื้อรอมบอยด์',
+  'catalog.muscle.trapezius-middle': 'กล้ามเนื้อทราพีเซียสส่วนกลาง',
+  'catalog.muscle.infraspinatus': 'กล้ามเนื้ออินฟราสไปนาตัส',
+  'muscle.action.rhomboids': 'ดึงสะบักเข้าหากระดูกสันหลัง',
+  'muscle.action.trapezius-middle': 'ช่วยดึงสะบักทั้งสองข้างเข้าหากัน',
+  'muscle.action.infraspinatus': 'หมุนต้นแขนออกด้านนอก',
   'catalog.muscle.gluteus-medius': 'กล้ามเนื้อก้นมัดกลาง',
   'catalog.muscle.gluteus-minimus': 'กล้ามเนื้อก้นมัดเล็ก',
   'catalog.muscle.tensor-fasciae-latae': 'กล้ามเนื้อดึงพังผืดต้นขาด้านข้าง',

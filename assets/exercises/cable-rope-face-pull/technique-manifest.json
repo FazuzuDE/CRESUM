@@ -1,0 +1,22 @@
+{
+  "revision": 5,
+  "sourceArchive": "CRESUM-Face-Pull-Review-r5.zip; originals retained privately",
+  "sourceArchiveSha256": "2ebbcc68d6744c9b0e4944d5c4954d457f7001c6c96bf86542f956fe3a1ea7db",
+  "artwork": {
+    "assets/exercises/cable-rope-face-pull/start.webp": "4c8adfeb649f185f27eb53b2e0b532f67967caa9701dd7f0260cff6f6124bbbb",
+    "assets/exercises/cable-rope-face-pull/finish.webp": "29997ba0b52f4a0978805621a84e72cecc7c108e052a59aea3c437db9eada4cc",
+    "assets/exercises/cable-rope-face-pull/female/start.webp": "495442997940efdadf7af3b6caf424aa0af74b22ff503c02149bf2a7f9394ca2",
+    "assets/exercises/cable-rope-face-pull/female/finish.webp": "7b282b8ee87e75d1056d25e1a4dafaa40d5082483a9bbd5b3931024eb5ec9cc5"
+  },
+  "assetSize": [887, 887],
+  "sourceDiptychSize": [1774, 887],
+  "export": "exact half crop, RGB, single encode, quality 92 method 6",
+  "brandOverlay": {
+    "fixedSurface": "front face of static base beam",
+    "transformByModel": {
+      "male": "matrix(.51 .082 -.038 .64 134 751)",
+      "female": "matrix(.50 .082 -.035 .64 129 779)"
+    },
+    "baked": false
+  }
+}

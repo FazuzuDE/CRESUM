@@ -1,4 +1,11 @@
 export default {
+  'catalog.muscle.rhomboids': 'Rombemusklerne',
+  'catalog.muscle.trapezius-middle': 'Midterste trapezmuskel',
+  'catalog.muscle.infraspinatus': 'Infraspinatus',
+  'muscle.action.rhomboids': 'Trækker skulderbladene mod rygsøjlen.',
+  'muscle.action.trapezius-middle':
+    'Hjælper med at trække skulderbladene sammen.',
+  'muscle.action.infraspinatus': 'Drejer overarmen udad.',
   'catalog.muscle.gluteus-medius': 'Mellemste sædemuskel',
   'catalog.muscle.gluteus-minimus': 'Lille sædemuskel',
   'catalog.muscle.tensor-fasciae-latae': 'Spænderen af lårets brede fascie',

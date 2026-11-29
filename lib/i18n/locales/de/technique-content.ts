@@ -1,5 +1,20 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'cable-rope-face-pull': {
+    scope: 'Face Pull im Stand mit einem Seilgriff am Kabelzug.',
+    setup: [
+      'Stelle die Rolle etwa auf Augenhöhe. Fasse je ein Seilende und gehe zurück, bis das Kabel straff ist. Die Arme bleiben fast gestreckt, die Knie leicht gebeugt.',
+    ],
+    movement: [
+      'Ziehe das Seil zum Gesicht. Führe die Ellbogen nach außen und hinten und die Seilenden zu den Schläfen. Kehre langsam zurück.',
+    ],
+    checks: [
+      'Halte den Oberkörper ruhig, die Handgelenke gerade und die Schultern tief.',
+    ],
+    mistakes: [
+      'Wenn du die Schultern hochziehst, dich zurücklehnst oder zur Brust ziehst, reduziere das Gewicht.',
+    ],
+  },
   'upright-stationary-bike': {
     scope: 'Radfahren im Sitzen auf einem aufrechten Ergometer.',
     setup: [

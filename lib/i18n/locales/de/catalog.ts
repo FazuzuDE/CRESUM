@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.cable-rope-face-pull': 'Face Pull am Kabelzug mit Seil',
   'catalog.exercise.upright-stationary-bike': 'Aufrechtes Fahrradergometer',
   'catalog.exercise.treadmill-walking': 'Gehen auf dem Laufband',
   'catalog.exercise.hanging-straight-leg-raise':

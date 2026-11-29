@@ -1,6 +1,7 @@
 import Svg, { Path } from 'react-native-svg';
 import { View, type DimensionValue } from 'react-native';
-import { BrandWordmark } from './BrandWordmark';
+import { BrandWordmark, brandWordmarkPath } from './BrandWordmark';
+import type { AssetModel } from '@/lib/exercise-variant-model';
 
 const artworkPlacements: Readonly<
   Record<string, { centerX: number; centerY: number; width: number }>
@@ -12,7 +13,51 @@ const artworkPlacements: Readonly<
 const aspect = 182 / 24;
 const percent = (value: number): DimensionValue => `${value}%`;
 
-export function ExerciseArtworkWordmark({ imageKey }: { imageKey: string }) {
+const facePullOverlayMatrices: Record<
+  AssetModel,
+  [number, number, number, number, number, number]
+> = {
+  male: [0.51, 0.082, -0.038, 0.64, 134, 751],
+  female: [0.5, 0.082, -0.035, 0.64, 129, 779],
+};
+const facePullOverlay = {
+  position: 'absolute',
+  top: 0,
+  left: 0,
+  width: '100%',
+  height: '100%',
+  direction: 'ltr',
+} as const;
+
+export function ExerciseArtworkWordmark({
+  imageKey,
+  model = 'male',
+}: {
+  imageKey: string;
+  model?: AssetModel;
+}) {
+  if (imageKey === 'cable-rope-face-pull')
+    return (
+      <View
+        pointerEvents="none"
+        accessibilityElementsHidden
+        importantForAccessibility="no-hide-descendants"
+        style={facePullOverlay}
+      >
+        <Svg width="100%" height="100%" viewBox="0 0 887 887">
+          <Path
+            d={brandWordmarkPath}
+            transform={`matrix(${facePullOverlayMatrices[model].join(' ')})`}
+            fill="none"
+            stroke="#202831"
+            strokeWidth={3.4}
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+        </Svg>
+      </View>
+    );
+
   const hackSquat = imageKey === 'machine-hack-squat';
   if (imageKey === 'machine-hip-abduction' || hackSquat)
     return (

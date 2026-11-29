@@ -32,6 +32,7 @@ export default {
   'pec-deck-fly': 'pec-deck-fly',
   'push-up': 'push-up',
   'barbell-bent-over-row': 'barbell-bent-over-row',
+  'cable-rope-face-pull': 'cable-rope-face-pull',
   'seated-cable-row': 'seated-cable-row',
   'seated-cable-row-close-neutral-v-handle':
     'seated-cable-row-close-neutral-v-handle',

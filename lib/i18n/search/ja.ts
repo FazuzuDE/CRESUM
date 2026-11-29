@@ -3,6 +3,19 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'cable-rope-face-pull': [
+      'フェイスプル',
+      'ロープフェイスプル',
+      'ケーブルフェイスプル',
+      'フェースプル',
+      'フェイス プル',
+      'ロープでフェイスプル',
+      'ケーブルでフェースプル',
+      'ロープを顔に引く',
+      '顔の高さにロープを引く',
+      'スタンディングフェイスプル',
+      'フェイスプルのやり方',
+    ],
     'upright-stationary-bike': ['エアロバイク', 'フィットネスバイク'],
     'treadmill-walking': ['ランニングマシン', 'トレッドミル歩行'],
     'barbell-bench-press': ['ベンチプレス', 'バーベルベンチ', 'BP'],

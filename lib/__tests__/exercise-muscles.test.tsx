@@ -1,4 +1,5 @@
-import Svg from 'react-native-svg';
+import Svg, { Path } from 'react-native-svg';
+import { palettes } from '../theme';
 import * as Native from 'react-native';
 import { AppButton } from '../../components/AppButton';
 import { MuscleFunction } from '../../components/MuscleFunction';
@@ -230,5 +231,54 @@ it('shows all four names and explains the two unavailable surface regions', () =
   expect(expanded.findAllByType(Svg)).toHaveLength(1);
   expect(copy(v)).toContain('lies beneath the gluteus medius');
   expect(copy(v)).toContain('without a separate boundary for these fibers');
+  act(() => v.unmount());
+});
+
+it('shows the Face Pull upper-body preview and lists unsupported middle-trapezius coverage honestly', () => {
+  let v: any;
+  act(() => {
+    v = create(
+      <ExerciseMuscles exercise={findExercise('cable-rope-face-pull')!} />,
+    );
+  });
+  const compact = v.root.findByType(MuscleMap);
+  expect(compact.props.focusShoulders).toBe(true);
+  expect(copy(v)).toContain('Rhomboids');
+  expect(copy(v)).toContain('Middle trapezius · Infraspinatus · Biceps');
+  expect(copy(v)).toContain('beneath trapezius');
+  expect(copy(v).match(/Middle trapezius/g)).toHaveLength(2);
+  const expected = [
+    ['posterior-shoulder-surface-left-reference', 'musclePrimary'],
+    ['posterior-shoulder-surface-right-reference', 'musclePrimary'],
+    ['upper-back-projection-left', 'musclePrimary'],
+    ['upper-back-projection-right', 'musclePrimary'],
+    ['infraspinatus-left', 'muscleSecondary'],
+    ['infraspinatus-right', 'muscleSecondary'],
+    ['biceps-left-reference', 'muscleSecondary'],
+    ['biceps-right-reference', 'muscleSecondary'],
+  ] as const;
+  const hasActiveRegion = (map: any) => {
+    const highlighted = map
+      .findAllByType(Path)
+      .filter((item: any) =>
+        [palettes.light.musclePrimary, palettes.light.muscleSecondary].includes(
+          item.props.fill,
+        ),
+      );
+    expect(highlighted).toHaveLength(expected.length);
+    for (const [id, color] of expected) {
+      const path = highlighted.find(
+        (item: any) => item.props.testID === `anatomical-region-${id}`,
+      );
+      expect(path?.props.fill).toBe(palettes.light[color]);
+      if (id.startsWith('upper-back-projection'))
+        expect(path?.props.strokeDasharray).toEqual([4, 3]);
+    }
+  };
+  hasActiveRegion(compact);
+  press(v, 'Muscle details for Cable Rope Face Pull');
+  const [, expanded] = v.root.findAllByType(MuscleMap);
+  expect(expanded.props.focusShoulders).toBeUndefined();
+  hasActiveRegion(expanded);
   act(() => v.unmount());
 });

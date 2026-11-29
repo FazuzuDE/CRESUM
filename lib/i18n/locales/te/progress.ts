@@ -1,4 +1,10 @@
 export default {
+  'catalog.muscle.rhomboids': 'రోంబాయిడ్ కండరాలు',
+  'catalog.muscle.trapezius-middle': 'ట్రాపీజియస్ మధ్య భాగం',
+  'catalog.muscle.infraspinatus': 'ఇన్‌ఫ్రాస్పైనేటస్ కండరం',
+  'muscle.action.rhomboids': 'భుజఫలకాలను వెన్నెముక వైపు లాగుతాయి.',
+  'muscle.action.trapezius-middle': 'భుజఫలకాలను ఒకదానికొకటి దగ్గర చేయడంలో తోడ్పడుతుంది.',
+  'muscle.action.infraspinatus': 'పైచేతిని బయటికి తిప్పుతుంది.',
   'catalog.muscle.gluteus-medius': 'మధ్య పిరుదు కండరం',
   'catalog.muscle.gluteus-minimus': 'చిన్న పిరుదు కండరం',
   'catalog.muscle.tensor-fasciae-latae': 'తొడ వెడల్పాటి కండరపొరను బిగించే కండరం',

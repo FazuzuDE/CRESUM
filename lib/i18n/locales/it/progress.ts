@@ -1,4 +1,10 @@
 export default {
+  'catalog.muscle.rhomboids': 'Romboidi',
+  'catalog.muscle.trapezius-middle': 'Trapezio medio',
+  'catalog.muscle.infraspinatus': 'Infraspinato',
+  'muscle.action.rhomboids': 'Avvicinano le scapole alla colonna.',
+  'muscle.action.trapezius-middle': 'Aiuta ad avvicinare le scapole.',
+  'muscle.action.infraspinatus': 'Ruota il braccio verso l’esterno.',
   'catalog.muscle.gluteus-medius': 'Medio gluteo',
   'catalog.muscle.gluteus-minimus': 'Piccolo gluteo',
   'catalog.muscle.tensor-fasciae-latae': 'Tensore della fascia lata',

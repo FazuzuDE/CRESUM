@@ -3,6 +3,19 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'cable-rope-face-pull': [
+      'Face pull',
+      'Puxada para o rosto na polia',
+      'Face pull com corda',
+      'Facepull',
+      'Face pulls',
+      'Puxadas para o rosto com corda',
+      'Puxar a corda até o rosto',
+      'Puxada alta em direção ao rosto com corda',
+      'Puxada com corda no rosto',
+      'Face pull no cabo',
+      'Facepull na corda',
+    ],
     'upright-stationary-bike': ['bicicleta ergométrica', 'bike ergométrica'],
     'treadmill-walking': ['esteira', 'caminhar na esteira'],
     'barbell-bench-press': ['supino reto', 'supino barra'],

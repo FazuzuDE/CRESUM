@@ -1,4 +1,16 @@
 export const techniqueSources = {
+  'nasm-face-pull': {
+    publisher: 'National Academy of Sports Medicine',
+    title: 'Face Pull',
+    url: 'https://www.nasm.org/resource-center/exercise-library/face-pull',
+    checkedOn: '2026-11-29',
+  },
+  'nsca-face-pull': {
+    publisher: 'National Strength and Conditioning Association',
+    title: 'Strength Training Practices for Rowing — Part 1, Figure 5',
+    url: 'https://www.nsca.com/contentassets/b65087f4bf1a4ae4b3178735dfc0ad56/coach-6.4.1-strength-training-practices-for-rowing-part-1-reducing-injuries.pdf',
+    checkedOn: '2026-11-29',
+  },
   'horizon-upright-bike-owner-guide': {
     publisher: 'Horizon Fitness',
     title: 'Upright and Recumbent Exercise Bike Owner’s Guide',

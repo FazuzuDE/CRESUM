@@ -1,5 +1,20 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'cable-rope-face-pull': {
+    scope: 'Tirage debout vers le visage avec une corde à deux brins.',
+    setup: [
+      'Réglez la poulie à peu près à hauteur des yeux. Prenez un brin par main et reculez pour tendre le câble, bras presque tendus et genoux souples.',
+    ],
+    movement: [
+      'Tirez la corde vers le visage. Écartez les coudes vers l’arrière et les brins vers les tempes. Revenez lentement.',
+    ],
+    checks: [
+      'Gardez le buste immobile, les poignets droits et les épaules basses.',
+    ],
+    mistakes: [
+      'Si vous haussez les épaules, vous penchez en arrière ou tirez vers la poitrine, réduisez la charge.',
+    ],
+  },
   'upright-stationary-bike': {
     scope: 'Pédalage assis sur un vélo d’appartement droit.',
     setup: ['Règle et verrouille la hauteur de la selle avant de commencer.'],

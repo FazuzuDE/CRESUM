@@ -45,7 +45,7 @@ export function ExerciseArtwork({
           accessibilityLabel={name}
           style={[{ width: size, height: size }, frame]}
         />
-        <ExerciseArtworkWordmark imageKey={imageKey} />
+        <ExerciseArtworkWordmark imageKey={imageKey} model={model} />
       </View>
     );
   return (

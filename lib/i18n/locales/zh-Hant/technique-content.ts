@@ -1,4 +1,14 @@
 export default {
+  'guide.cable-rope-face-pull.scope':
+    '站立使用滑輪機的雙頭繩，將繩索拉向臉部。',
+  'guide.cable-rope-face-pull.setup.0':
+    '將滑輪調到接近眼睛的高度。雙手各握繩子一端，後退至鋼索拉緊。手臂接近伸直，膝蓋微彎。',
+  'guide.cable-rope-face-pull.movement.0':
+    '把繩子拉向臉部。雙肘向兩側和後方移動，將兩端分開拉向太陽穴，再慢慢回到起始位置。',
+  'guide.cable-rope-face-pull.checks.0':
+    '軀幹保持穩定，手腕伸直，肩膀遠離耳朵。',
+  'guide.cable-rope-face-pull.mistakes.0':
+    '若出現聳肩、身體後仰或拉向胸口，請降低重量。',
   'guide.upright-stationary-bike.scope': '在直立式健身車上坐姿騎行。',
   'guide.upright-stationary-bike.setup.0': '開始前調好並鎖定座椅高度。',
   'guide.upright-stationary-bike.movement.0': '保持坐姿踩踏。',

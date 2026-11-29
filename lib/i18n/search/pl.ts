@@ -3,6 +3,19 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'cable-rope-face-pull': [
+      'Face pull',
+      'Przyciąganie linki do twarzy',
+      'Face pull na wyciągu',
+      'Facepull',
+      'Face pulle',
+      'Przyciągania liny do twarzy',
+      'Przyciąganie sznura do twarzy',
+      'Ciągnięcie liny do twarzy',
+      'Przyciągać linę do twarzy',
+      'Facepull z liną',
+      'Przyciągnięcie liny do twarzy',
+    ],
     'upright-stationary-bike': [
       'rowerek stacjonarny',
       'jazda na rowerze stacjonarnym',

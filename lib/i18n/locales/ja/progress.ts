@@ -1,4 +1,10 @@
 export default {
+  'catalog.muscle.rhomboids': '菱形筋群',
+  'catalog.muscle.trapezius-middle': '僧帽筋中部',
+  'catalog.muscle.infraspinatus': '棘下筋',
+  'muscle.action.rhomboids': '肩甲骨を背骨側に引き寄せる。',
+  'muscle.action.trapezius-middle': '左右の肩甲骨を寄せるのを助ける。',
+  'muscle.action.infraspinatus': '上腕を外側に回す。',
   'catalog.muscle.gluteus-medius': '中殿筋',
   'catalog.muscle.gluteus-minimus': '小殿筋',
   'catalog.muscle.tensor-fasciae-latae': '大腿筋膜張筋',

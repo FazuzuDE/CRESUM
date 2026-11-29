@@ -2,6 +2,19 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'cable-rope-face-pull': [
+      'فیس پل',
+      'رسی چہرے کی طرف کھینچنا',
+      'کیبل فیس پل',
+      'فیسپل',
+      'فیس پول',
+      'رسی والا فیس پُل',
+      'چہرے تک رسی کھینچنا',
+      'کیبل کی رسی چہرے تک کھینچنا',
+      'کھڑے ہو کر فیس پل',
+      'رسّی سے فیس پول',
+      'کندھوں کے لیے فیس پل',
+    ],
     'upright-stationary-bike': [
       'ورزش کی سائیکل',
       'warzish ki cycle',

@@ -1,4 +1,14 @@
 export default {
+  'guide.cable-rope-face-pull.scope':
+    'Puxada em pé para o rosto com corda na polia.',
+  'guide.cable-rope-face-pull.setup.0':
+    'Ajuste a polia aproximadamente à altura dos olhos. Segure uma ponta em cada mão e recue até tensionar o cabo, com os braços quase estendidos e os joelhos levemente flexionados.',
+  'guide.cable-rope-face-pull.movement.0':
+    'Puxe a corda em direção ao rosto. Leve os cotovelos para os lados e para trás, e as pontas em direção às têmporas. Volte devagar.',
+  'guide.cable-rope-face-pull.checks.0':
+    'Mantenha o tronco firme, os punhos retos e os ombros baixos.',
+  'guide.cable-rope-face-pull.mistakes.0':
+    'Se elevar os ombros, inclinar o tronco para trás ou puxar para o peito, reduza a carga.',
   'guide.upright-stationary-bike.scope':
     'Pedalada sentada em bicicleta ergométrica vertical.',
   'guide.upright-stationary-bike.setup.0':

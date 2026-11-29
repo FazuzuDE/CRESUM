@@ -1,4 +1,14 @@
 export default {
+  'guide.cable-rope-face-pull.scope':
+    'Stående drag mot ansiktet med rep i kabelmaskin.',
+  'guide.cable-rope-face-pull.setup.0':
+    'Ställ trissan ungefär i ögonhöjd. Greppa en repände i varje hand och kliv bakåt tills vajern är spänd. Håll armarna nästan raka och knäna lätt böjda.',
+  'guide.cable-rope-face-pull.movement.0':
+    'Dra repet mot ansiktet. För armbågarna utåt och bakåt, och repändarna mot tinningarna. Återgå långsamt.',
+  'guide.cable-rope-face-pull.checks.0':
+    'Håll bålen stilla, handlederna raka och axlarna sänkta.',
+  'guide.cable-rope-face-pull.mistakes.0':
+    'Minska vikten om du höjer axlarna, lutar dig bakåt eller drar mot bröstet.',
   'guide.upright-stationary-bike.scope':
     'Sittande cykling på en upprätt motionscykel.',
   'guide.upright-stationary-bike.setup.0':

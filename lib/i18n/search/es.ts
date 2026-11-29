@@ -3,6 +3,20 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'cable-rope-face-pull': [
+      'Face pull',
+      'Jalón a la cara',
+      'Face pull en polea',
+      'Facepull',
+      'Face pulls',
+      'Jalones a la cara con cuerda',
+      'Tirones a la cara con cuerda',
+      'Jalón al rostro en polea',
+      'Tirar de la cuerda hacia la cara',
+      'Facepull con cuerda',
+      'Tracción hacia el rostro en polea',
+      'Tirón con cuerda hacia la cara',
+    ],
     'upright-stationary-bike': ['bicicleta fija', 'pedalear en estática'],
     'treadmill-walking': ['cinta de correr', 'caminar en cinta'],
     'barbell-bench-press': ['press banca', 'press de banca con barra'],

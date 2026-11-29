@@ -3,6 +3,19 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search-only aliases. They never change exercise identities or stored names.
   exercise: {
+    'cable-rope-face-pull': [
+      'फेस पुल',
+      'चेहरे की ओर रस्सी खींचना',
+      'केबल फेस पुल',
+      'फेसपुल',
+      'फ़ेस पुल',
+      'रोप फेस पुल',
+      'रस्सी को चेहरे तक खींचना',
+      'चेहरे तक केबल रस्सी खींचना',
+      'कंधों के लिए फेस पुल',
+      'खड़े होकर रोप फेस पुल',
+      'facepull rassi',
+    ],
     'upright-stationary-bike': ['एक्सरसाइज़ बाइक', 'स्टेशनरी बाइक'],
     'treadmill-walking': ['ट्रेडमिल', 'ट्रेडमिल पर चलना'],
     'barbell-bench-press': ['बेंचप्रेस', 'बारबेल चेस्ट प्रेस', 'barbel bench'],

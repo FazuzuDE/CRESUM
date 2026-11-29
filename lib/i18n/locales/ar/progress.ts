@@ -1,4 +1,10 @@
 export default {
+  'catalog.muscle.rhomboids': 'العضلات المعينية',
+  'catalog.muscle.trapezius-middle': 'الجزء الأوسط من العضلة شبه المنحرفة',
+  'catalog.muscle.infraspinatus': 'العضلة تحت الشوكة',
+  'muscle.action.rhomboids': 'تسحب لوحي الكتف نحو العمود الفقري.',
+  'muscle.action.trapezius-middle': 'يساعد على تقريب لوحي الكتف.',
+  'muscle.action.infraspinatus': 'تدير أعلى الذراع إلى الخارج.',
   'catalog.muscle.gluteus-medius': 'العضلة الألوية المتوسطة',
   'catalog.muscle.gluteus-minimus': 'العضلة الألوية الصغرى',
   'catalog.muscle.tensor-fasciae-latae': 'العضلة الموترة للفافة العريضة',

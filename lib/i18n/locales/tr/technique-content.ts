@@ -1,4 +1,14 @@
 export default {
+  'guide.cable-rope-face-pull.scope':
+    'Kablo istasyonunda ayakta halatla yüze çekiş.',
+  'guide.cable-rope-face-pull.setup.0':
+    'Makarayı yaklaşık göz hizasına ayarla. Her elinle halatın bir ucunu tut ve kablo gerilene kadar geri adım at. Kolların neredeyse düz, dizlerin hafif bükülü olsun.',
+  'guide.cable-rope-face-pull.movement.0':
+    'Halatı yüzüne çek. Dirseklerini yana ve arkaya, halat uçlarını şakaklarına doğru götür. Yavaşça geri dön.',
+  'guide.cable-rope-face-pull.checks.0':
+    'Gövdeni sabit, bileklerini düz ve omuzlarını aşağıda tut.',
+  'guide.cable-rope-face-pull.mistakes.0':
+    'Omuzlarını kaldırıyor, geriye yaslanıyor veya göğsüne çekiyorsan ağırlığı azalt.',
   'guide.upright-stationary-bike.scope':
     'Dik kondisyon bisikletinde oturarak pedal çevirme.',
   'guide.upright-stationary-bike.setup.0':

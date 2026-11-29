@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.cable-rope-face-pull': 'केबलवर दोरीने फेस पुल',
   'catalog.exercise.upright-stationary-bike':
     'सरळ बसून चालवायची स्थिर व्यायाम सायकल',
   'catalog.exercise.treadmill-walking': 'ट्रेडमिलवर चालणे',

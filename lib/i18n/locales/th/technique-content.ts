@@ -1,4 +1,13 @@
 export default {
+  'guide.cable-rope-face-pull.scope':
+    'ท่ายืนดึงเชือกสองปลายเข้าหาใบหน้าด้วยเครื่องเคเบิล',
+  'guide.cable-rope-face-pull.setup.0':
+    'ตั้งรอกให้อยู่ประมาณระดับสายตา จับเชือกข้างละปลายแล้วถอยจนสายตึง แขนเกือบเหยียดตรงและเข่างอเล็กน้อย',
+  'guide.cable-rope-face-pull.movement.0':
+    'ดึงเชือกเข้าหาใบหน้า กางศอกออกด้านข้างและไปด้านหลัง แยกปลายเชือกไปทางขมับทั้งสองข้าง แล้วค่อย ๆ กลับ',
+  'guide.cable-rope-face-pull.checks.0': 'ให้ลำตัวอยู่นิ่ง ข้อมือตรง และไม่ยกไหล่ขึ้นชิดหู',
+  'guide.cable-rope-face-pull.mistakes.0':
+    'ลดน้ำหนักหากต้องยกไหล่ เอนหลัง หรือดึงเชือกเข้าหาหน้าอก',
   'guide.upright-stationary-bike.scope': 'ปั่นจักรยานออกกำลังกายในท่านั่งตัวตรง',
   'guide.upright-stationary-bike.setup.0': 'ปรับความสูงของอานและล็อกให้แน่นก่อนเริ่ม',
   'guide.upright-stationary-bike.movement.0': 'นั่งบนอานตลอดเวลาที่ปั่น',

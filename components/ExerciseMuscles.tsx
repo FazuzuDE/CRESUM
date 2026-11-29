@@ -98,7 +98,7 @@ export function ExerciseMuscles({ exercise }: { exercise: LibraryExercise }) {
       {involved.includes('rear-delts') ? (
         <Text style={s.note}>{t('muscle.rearDeltRegion')}</Text>
       ) : null}
-      {involved.includes('upper-back') ? (
+      {involved.includes('upper-back') || involved.includes('rhomboids') ? (
         <Text style={s.note}>{t('muscle.upperBackProjection')}</Text>
       ) : null}
       {involved.includes('lower-back') ? (
@@ -125,6 +125,7 @@ export function ExerciseMuscles({ exercise }: { exercise: LibraryExercise }) {
             muscles={muscles}
             regional={regional}
             focusHips={exercise.id === 'machine-hip-abduction'}
+            focusShoulders={exercise.id === 'cable-rope-face-pull'}
             height={muscleMapPresentation.compactHeight}
           />
         </View>

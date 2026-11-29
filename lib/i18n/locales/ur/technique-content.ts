@@ -1,4 +1,14 @@
 export default {
+  'guide.cable-rope-face-pull.scope':
+    'کیبل مشین پر کھڑے ہو کر رسی کو چہرے کی طرف کھینچنے کی ورزش۔',
+  'guide.cable-rope-face-pull.setup.0':
+    'چرخی تقریباً آنکھوں کی سطح پر لگائیں۔ ہر ہاتھ میں رسی کا ایک سرا پکڑیں اور پیچھے ہٹیں تاکہ کیبل تن جائے۔ بازو تقریباً سیدھے اور گھٹنے ہلکے مڑے رکھیں۔',
+  'guide.cable-rope-face-pull.movement.0':
+    'رسی چہرے کی طرف کھینچیں۔ کہنیاں باہر اور پیچھے لے جائیں اور دونوں سرے کنپٹیوں کی طرف الگ کریں۔ آہستہ واپس آئیں۔',
+  'guide.cable-rope-face-pull.checks.0':
+    'دھڑ ساکن، کلائیاں سیدھی اور کندھے کانوں سے دور رکھیں۔',
+  'guide.cable-rope-face-pull.mistakes.0':
+    'اگر کندھے اٹھیں، آپ پیچھے جھکیں یا رسی سینے کی طرف آئے تو وزن کم کریں۔',
   'guide.upright-stationary-bike.scope':
     'سیدھی اسٹیشنری سائیکل پر بیٹھ کر پیڈل چلانا۔',
   'guide.upright-stationary-bike.setup.0':

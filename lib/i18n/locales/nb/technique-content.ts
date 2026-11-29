@@ -1,4 +1,14 @@
 export default {
+  'guide.cable-rope-face-pull.scope':
+    'Stående trekk mot ansiktet med tau i kabelapparat.',
+  'guide.cable-rope-face-pull.setup.0':
+    'Still trinsen omtrent i øyehøyde. Hold én tauende i hver hånd og gå bakover til kabelen er stram. Hold armene nesten strake og knærne lett bøyd.',
+  'guide.cable-rope-face-pull.movement.0':
+    'Trekk tauet mot ansiktet. Før albuene ut og bak, og tauendene mot tinningene. Gå rolig tilbake.',
+  'guide.cable-rope-face-pull.checks.0':
+    'Hold overkroppen i ro, håndleddene rette og skuldrene senket.',
+  'guide.cable-rope-face-pull.mistakes.0':
+    'Senk vekten hvis du hever skuldrene, lener deg bakover eller trekker mot brystet.',
   'guide.upright-stationary-bike.scope':
     'Sykling sittende på en oppreist ergometersykkel.',
   'guide.upright-stationary-bike.setup.0':

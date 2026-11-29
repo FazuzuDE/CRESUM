@@ -3,6 +3,19 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'cable-rope-face-pull': [
+      'ফেস পুল',
+      'মুখের দিকে দড়ি টানা',
+      'কেবল ফেস পুল',
+      'ফেসপুল',
+      'ফেইস পুল',
+      'রোপ দিয়ে ফেস পুল',
+      'মুখ পর্যন্ত দড়ি টানা',
+      'কেবলে মুখের দিকে টান',
+      'কাঁধের জন্য ফেস পুল',
+      'দড়ির ফেসপুল',
+      'দাঁড়িয়ে কেবল ফেসপুল',
+    ],
     'upright-stationary-bike': ['এক্সারসাইজ বাইক', 'স্টেশনারি বাইক'],
     'treadmill-walking': ['ট্রেডমিল', 'ট্রেডমিলে হাঁটার ব্যায়াম'],
     'barbell-bench-press': ['বেঞ্চপ্রেস', 'ফ্ল্যাট বেঞ্চ প্রেস', 'buker bench press'],

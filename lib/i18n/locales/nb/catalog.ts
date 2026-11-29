@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.cable-rope-face-pull': 'Face pull med tau',
   'catalog.exercise.upright-stationary-bike': 'Oppreist ergometersykkel',
   'catalog.exercise.treadmill-walking': 'Gange på tredemølle',
   'catalog.exercise.barbell-bench-press': 'Benkpress med stang',

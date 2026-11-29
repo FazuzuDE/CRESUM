@@ -1,4 +1,14 @@
 export default {
+  'guide.cable-rope-face-pull.scope':
+    'Staande face pull met een touw aan de kabelmachine.',
+  'guide.cable-rope-face-pull.setup.0':
+    'Zet de katrol ongeveer op ooghoogte. Pak in elke hand een uiteinde en stap achteruit tot de kabel strak staat, met bijna gestrekte armen en licht gebogen knieën.',
+  'guide.cable-rope-face-pull.movement.0':
+    'Trek het touw naar je gezicht. Beweeg je ellebogen naar buiten en achteren en de uiteinden naar je slapen. Keer langzaam terug.',
+  'guide.cable-rope-face-pull.checks.0':
+    'Houd je romp stil, polsen recht en schouders laag.',
+  'guide.cable-rope-face-pull.mistakes.0':
+    'Ga lichter als je je schouders optrekt, achteroverleunt of naar je borst trekt.',
   'guide.upright-stationary-bike.scope':
     'Zittend fietsen op een hometrainer met rechte zithouding.',
   'guide.upright-stationary-bike.setup.0':

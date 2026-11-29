@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.cable-rope-face-pull': 'Face pull met touw',
   'catalog.exercise.upright-stationary-bike': 'Hometrainer (rechtop)',
   'catalog.exercise.treadmill-walking': 'Wandelen op de loopband',
   'catalog.exercise.barbell-bench-press': 'Bankdrukken met halterstang',

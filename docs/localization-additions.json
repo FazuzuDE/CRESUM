@@ -1042,5 +1042,253 @@
     "context": "StringLiteral/ArrayLiteralExpression/JsxExpression/JsxAttribute:safeAreaEdges/JsxAttributes",
     "kind": "internal",
     "reason": "Safe-area edge used for the fixed header and its scrolling content."
+  },
+  {
+    "file": "components/AppFlatList.tsx",
+    "line": 44,
+    "text": "top",
+    "context": "StringLiteral/ArrayLiteralExpression/JsxExpression/JsxAttribute:safeAreaEdges/JsxAttributes",
+    "kind": "internal",
+    "reason": "Native view property or internal illustration phase identifier."
+  },
+  {
+    "file": "lib/anatomical-muscle-map.ts",
+    "line": 19,
+    "text": "posterior-shoulder-surface-left-reference",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:'rear-delts'/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "Stable anatomy mask, muscle, or source identifier."
+  },
+  {
+    "file": "lib/anatomical-muscle-map.ts",
+    "line": 20,
+    "text": "posterior-shoulder-surface-right-reference",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:'rear-delts'/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "Stable anatomy mask, muscle, or source identifier."
+  },
+  {
+    "file": "lib/anatomical-muscle-map.ts",
+    "line": 22,
+    "text": "upper-back-projection-left",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:rhomboids/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "Stable anatomy mask, muscle, or source identifier."
+  },
+  {
+    "file": "lib/anatomical-muscle-map.ts",
+    "line": 22,
+    "text": "upper-back-projection-right",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:rhomboids/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "Stable anatomy mask, muscle, or source identifier."
+  },
+  {
+    "file": "lib/anatomical-muscle-map.ts",
+    "line": 24,
+    "text": "infraspinatus-left",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:infraspinatus/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "Stable anatomy mask, muscle, or source identifier."
+  },
+  {
+    "file": "lib/anatomical-muscle-map.ts",
+    "line": 24,
+    "text": "infraspinatus-right",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:infraspinatus/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "Stable anatomy mask, muscle, or source identifier."
+  },
+  {
+    "file": "lib/anatomical-muscle-map.ts",
+    "line": 25,
+    "text": "biceps-left-reference",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:biceps/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "Stable anatomy mask, muscle, or source identifier."
+  },
+  {
+    "file": "lib/anatomical-muscle-map.ts",
+    "line": 25,
+    "text": "biceps-right-reference",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:biceps/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "Stable anatomy mask, muscle, or source identifier."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 112,
+    "text": "Cable Rope Face Pull",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Standing cable face pull text translated in every supported locale."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 114,
+    "text": "rear-delts",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:primary/ObjectLiteralExpression/PropertyAssignment:regionalMuscles",
+    "kind": "internal",
+    "reason": "Stable anatomy mask, muscle, or source identifier."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 114,
+    "text": "rhomboids",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:primary/ObjectLiteralExpression/PropertyAssignment:regionalMuscles",
+    "kind": "internal",
+    "reason": "Stable anatomy mask, muscle, or source identifier."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 115,
+    "text": "trapezius-middle",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:secondary/ObjectLiteralExpression/PropertyAssignment:regionalMuscles",
+    "kind": "internal",
+    "reason": "Stable anatomy mask, muscle, or source identifier."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 115,
+    "text": "infraspinatus",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:secondary/ObjectLiteralExpression/PropertyAssignment:regionalMuscles",
+    "kind": "internal",
+    "reason": "Stable anatomy mask, muscle, or source identifier."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 115,
+    "text": "biceps",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:secondary/ObjectLiteralExpression/PropertyAssignment:regionalMuscles",
+    "kind": "internal",
+    "reason": "Stable anatomy mask, muscle, or source identifier."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 213,
+    "text": "Standing face pull with a two-ended rope on a cable machine.",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'cable-rope-face-pull'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Standing cable face pull text translated in every supported locale."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 215,
+    "text": "Set the pulley at about eye level. Grip one end per hand and step back until the cable is taut, arms almost straight and knees soft.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'cable-rope-face-pull'",
+    "kind": "canonical",
+    "reason": "Standing cable face pull text translated in every supported locale."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 218,
+    "text": "Pull the rope toward your face. Move your elbows out and back and separate the ends toward your temples. Return slowly.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'cable-rope-face-pull'",
+    "kind": "canonical",
+    "reason": "Standing cable face pull text translated in every supported locale."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 221,
+    "text": "Keep your torso still, wrists neutral and shoulders away from your ears.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'cable-rope-face-pull'",
+    "kind": "canonical",
+    "reason": "Standing cable face pull text translated in every supported locale."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 224,
+    "text": "If you shrug, lean back or pull toward your chest, reduce the weight.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'cable-rope-face-pull'",
+    "kind": "canonical",
+    "reason": "Standing cable face pull text translated in every supported locale."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 226,
+    "text": "nasm-face-pull",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'cable-rope-face-pull'",
+    "kind": "internal",
+    "reason": "Stable anatomy mask, muscle, or source identifier."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 226,
+    "text": "nsca-face-pull",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'cable-rope-face-pull'",
+    "kind": "internal",
+    "reason": "Stable anatomy mask, muscle, or source identifier."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 3,
+    "text": "National Academy of Sports Medicine",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'nasm-face-pull'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Publisher and title of the original exercise source."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 4,
+    "text": "Face Pull",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'nasm-face-pull'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Publisher and title of the original exercise source."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 9,
+    "text": "National Strength and Conditioning Association",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'nsca-face-pull'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Publisher and title of the original exercise source."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 10,
+    "text": "Strength Training Practices for Rowing — Part 1, Figure 5",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'nsca-face-pull'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Publisher and title of the original exercise source."
+  },
+  {
+    "file": "components/MuscleMap.tsx",
+    "line": 93,
+    "text": "muscle-hip-detail",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
+    "kind": "internal",
+    "reason": "Stable non-visible test selector for the anatomical viewport."
+  },
+  {
+    "file": "components/MuscleMap.tsx",
+    "line": 93,
+    "text": "muscle-shoulder-detail",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
+    "kind": "internal",
+    "reason": "Stable non-visible test selector for the anatomical viewport."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 46,
+    "text": "cable-rope-face-pull",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable exercise identifier linked to the existing rope attachment."
+  },
+  {
+    "file": "components/BrandWordmark.tsx",
+    "line": 6,
+    "text": "M22 5H9Q5 5 5 9V15Q5 19 9 19H22 M35 19V5H49Q54 5 54 8.5Q54 12 49 12H35 M46 12L55 19 M84 5H65V19H84 M65 12H81 M114 5H99Q95 5 95 8.5Q95 12 99 12H110Q114 12 114 15.5Q114 19 110 19H95 M125 5V15Q125 19 129 19H140Q144 19 144 15V5 M155 19V5L166 14L177 5V19",
+    "context": "StringLiteral/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Static vector outline or affine transform; never shown as text."
+  },
+  {
+    "file": "components/ExerciseArtworkWordmark.tsx",
+    "line": 50,
+    "text": "`matrix(${facePullOverlayMatrices[model].join(' ')})`",
+    "context": "TemplateExpression/JsxExpression/JsxAttribute:transform/JsxAttributes/JsxSelfClosingElement",
+    "kind": "internal",
+    "reason": "Static vector outline or affine transform; never shown as text."
   }
 ]

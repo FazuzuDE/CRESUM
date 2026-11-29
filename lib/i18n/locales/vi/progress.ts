@@ -1,4 +1,10 @@
 export default {
+  'catalog.muscle.rhomboids': 'Cơ trám',
+  'catalog.muscle.trapezius-middle': 'Phần giữa cơ thang',
+  'catalog.muscle.infraspinatus': 'Cơ dưới gai',
+  'muscle.action.rhomboids': 'Kéo xương bả vai về phía cột sống.',
+  'muscle.action.trapezius-middle': 'Hỗ trợ kéo hai xương bả vai lại gần nhau.',
+  'muscle.action.infraspinatus': 'Xoay cánh tay trên ra ngoài.',
   'catalog.muscle.gluteus-medius': 'Cơ mông nhỡ',
   'catalog.muscle.gluteus-minimus': 'Cơ mông bé',
   'catalog.muscle.tensor-fasciae-latae': 'Cơ căng mạc đùi',

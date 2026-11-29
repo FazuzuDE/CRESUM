@@ -1,4 +1,10 @@
 export default {
+  'catalog.muscle.rhomboids': 'रॉम्बॉइड स्नायू',
+  'catalog.muscle.trapezius-middle': 'ट्रॅपिझियसचा मधला भाग',
+  'catalog.muscle.infraspinatus': 'इन्फ्रास्पायनेटस स्नायू',
+  'muscle.action.rhomboids': 'खांद्याची पाती मणक्याकडे ओढतात.',
+  'muscle.action.trapezius-middle': 'खांद्याची पाती एकमेकांकडे आणण्यास मदत करतो.',
+  'muscle.action.infraspinatus': 'दंड बाहेरच्या दिशेने फिरवतो.',
   'catalog.muscle.gluteus-medius': 'मध्यम नितंब स्नायू',
   'catalog.muscle.gluteus-minimus': 'लहान नितंब स्नायू',
   'catalog.muscle.tensor-fasciae-latae': 'मांडीच्या रुंद प्रावरणीला ताण देणारा स्नायू',

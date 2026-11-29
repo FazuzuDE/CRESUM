@@ -138,5 +138,9 @@
   "profile.homeDesignOriginal": {
     "text": "Original",
     "reason": "Original is the standard Danish label for the unmodified design."
+  },
+  "catalog.muscle.infraspinatus": {
+    "text": "Infraspinatus",
+    "reason": "International Latin anatomical name also used in local practice."
   }
 }

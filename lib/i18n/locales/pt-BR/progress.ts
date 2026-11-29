@@ -1,4 +1,10 @@
 export default {
+  'catalog.muscle.rhomboids': 'Romboides',
+  'catalog.muscle.trapezius-middle': 'Trapézio médio',
+  'catalog.muscle.infraspinatus': 'Infraespinhal',
+  'muscle.action.rhomboids': 'Aproximam as escápulas da coluna.',
+  'muscle.action.trapezius-middle': 'Ajuda a aproximar as escápulas.',
+  'muscle.action.infraspinatus': 'Gira o braço para fora no ombro.',
   'catalog.muscle.gluteus-medius': 'Glúteo médio',
   'catalog.muscle.gluteus-minimus': 'Glúteo mínimo',
   'catalog.muscle.tensor-fasciae-latae': 'Tensor da fáscia lata',

@@ -1403,3 +1403,31 @@ it('keeps Reverse Lunge attachment fallback', () => {
 it('keeps Bulgarian Split Squat attachment fallback', () => {
   expect(resolveAttachmentArtwork('bulgarian-split-squat')).toBeNull();
 });
+
+jest.mock('../../assets/exercises/cable-rope-face-pull/start.webp', () => 7101);
+jest.mock(
+  '../../assets/exercises/cable-rope-face-pull/finish.webp',
+  () => 7102,
+);
+jest.mock(
+  '../../assets/exercises/cable-rope-face-pull/female/start.webp',
+  () => 7103,
+);
+jest.mock(
+  '../../assets/exercises/cable-rope-face-pull/female/finish.webp',
+  () => 7104,
+);
+it('resolves the approved Face Pull art for each model and phase', () => {
+  expect(resolveExerciseArtwork('cable-rope-face-pull', 'start', 'male')).toBe(
+    7101,
+  );
+  expect(resolveExerciseArtwork('cable-rope-face-pull', 'finish', 'male')).toBe(
+    7102,
+  );
+  expect(
+    resolveExerciseArtwork('cable-rope-face-pull', 'start', 'female'),
+  ).toBe(7103);
+  expect(
+    resolveExerciseArtwork('cable-rope-face-pull', 'finish', 'female'),
+  ).toBe(7104);
+});

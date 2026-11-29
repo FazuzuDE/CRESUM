@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.cable-rope-face-pull': 'Tirage au visage à la corde',
   'catalog.exercise.upright-stationary-bike': 'Vélo d’appartement vertical',
   'catalog.exercise.treadmill-walking': 'Marche sur tapis',
   'catalog.exercise.hanging-straight-leg-raise':

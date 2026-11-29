@@ -1,4 +1,14 @@
 export default {
+  'guide.cable-rope-face-pull.scope':
+    'Kéo tay cầm dây thừng về phía mặt khi đứng trước máy cáp.',
+  'guide.cable-rope-face-pull.setup.0':
+    'Đặt ròng rọc gần ngang tầm mắt. Mỗi tay nắm một đầu dây rồi lùi đến khi cáp căng. Giữ tay gần duỗi thẳng và gối hơi chùng.',
+  'guide.cable-rope-face-pull.movement.0':
+    'Kéo dây về mặt. Đưa khuỷu tay sang hai bên và ra sau, tách hai đầu dây về phía thái dương. Trở về chậm.',
+  'guide.cable-rope-face-pull.checks.0':
+    'Giữ thân người yên, cổ tay thẳng và vai không nhún.',
+  'guide.cable-rope-face-pull.mistakes.0':
+    'Giảm tạ nếu bạn nhún vai, ngả người ra sau hoặc kéo về ngực.',
   'guide.upright-stationary-bike.scope':
     'Đạp xe ở tư thế ngồi trên xe đạp tập đứng.',
   'guide.upright-stationary-bike.setup.0':

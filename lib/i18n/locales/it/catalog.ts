@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.cable-rope-face-pull': 'Trazione al viso con corda',
   'catalog.exercise.upright-stationary-bike': 'Cyclette verticale',
   'catalog.exercise.treadmill-walking': 'Camminata sul tapis roulant',
   'catalog.exercise.barbell-bench-press': 'Panca piana con bilanciere',

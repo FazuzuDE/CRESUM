@@ -1,4 +1,10 @@
 export default {
+  'catalog.muscle.rhomboids': 'ரோம்பாய்டு தசைகள்',
+  'catalog.muscle.trapezius-middle': 'டிராப்பீசியஸ் தசையின் நடுப்பகுதி',
+  'catalog.muscle.infraspinatus': 'இன்ஃப்ராஸ்பினேட்டஸ் தசை',
+  'muscle.action.rhomboids': 'தோள்பட்டை எலும்புகளை முதுகுத்தண்டை நோக்கி இழுக்கின்றன.',
+  'muscle.action.trapezius-middle': 'தோள்பட்டை எலும்புகளை நெருக்க உதவுகிறது.',
+  'muscle.action.infraspinatus': 'மேற்கையை வெளிப்புறமாகச் சுழற்றுகிறது.',
   'catalog.muscle.gluteus-medius': 'நடுத்தரப் புட்டத் தசை',
   'catalog.muscle.gluteus-minimus': 'சிறிய புட்டத் தசை',
   'catalog.muscle.tensor-fasciae-latae': 'தொடையின் அகலத் திசுப்படலத்தை இறுக்கும் தசை',

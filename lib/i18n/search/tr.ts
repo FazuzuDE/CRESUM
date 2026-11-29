@@ -3,6 +3,19 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'cable-rope-face-pull': [
+      'Face pull',
+      'Yüze halat çekişi',
+      'Kablo face pull',
+      'Facepull',
+      'Face pull hareketi',
+      'Yüze kablo çekişi',
+      'Yüze halatla çekme',
+      'Halatı yüze çekmek',
+      'Yüze doğru halat çekişi',
+      'Facepull halatla',
+      'Kabloyla yüze çekiş',
+    ],
     'upright-stationary-bike': ['sabit bisiklet', 'egzersiz bisikleti'],
     'treadmill-walking': ['koşu bandı', 'bantta yürüyüş'],
     'barbell-bench-press': ['bench press', 'düz sehpa bar press'],

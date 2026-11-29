@@ -1,4 +1,14 @@
 export default {
+  'guide.cable-rope-face-pull.scope':
+    'Puxada de pé em direção ao rosto com corda na polia.',
+  'guide.cable-rope-face-pull.setup.0':
+    'Ajusta a roldana aproximadamente à altura dos olhos. Segura uma ponta com cada mão e recua até o cabo ficar tenso, com os braços quase esticados e os joelhos ligeiramente fletidos.',
+  'guide.cable-rope-face-pull.movement.0':
+    'Puxa a corda em direção ao rosto. Leva os cotovelos para os lados e para trás e afasta as pontas na direção das têmporas. Regressa devagar.',
+  'guide.cable-rope-face-pull.checks.0':
+    'Mantém o tronco imóvel, os pulsos direitos e os ombros baixos.',
+  'guide.cable-rope-face-pull.mistakes.0':
+    'Se levantares os ombros, te inclinares para trás ou puxares para o peito, reduz a carga.',
   'guide.upright-stationary-bike.scope':
     'Pedalar sentado numa bicicleta estática vertical.',
   'guide.upright-stationary-bike.setup.0':

@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.cable-rope-face-pull': 'Тяга каната к лицу',
   'catalog.exercise.upright-stationary-bike': 'Вертикальный велотренажёр',
   'catalog.exercise.treadmill-walking': 'Ходьба на беговой дорожке',
   'catalog.exercise.hanging-straight-leg-raise': 'Подъём прямых ног в висе',

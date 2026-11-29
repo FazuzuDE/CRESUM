@@ -1,4 +1,10 @@
 export default {
+  'catalog.muscle.rhomboids': 'Otot romboid',
+  'catalog.muscle.trapezius-middle': 'Trapezius tengah',
+  'catalog.muscle.infraspinatus': 'Infraspinatus',
+  'muscle.action.rhomboids': 'Menarik tulang belikat ke arah tulang belakang.',
+  'muscle.action.trapezius-middle': 'Membantu merapatkan kedua tulang belikat.',
+  'muscle.action.infraspinatus': 'Memutar lengan atas ke luar.',
   'catalog.muscle.gluteus-medius': 'Otot gluteus medius',
   'catalog.muscle.gluteus-minimus': 'Otot gluteus minimus',
   'catalog.muscle.tensor-fasciae-latae': 'Otot tensor fasia lata',

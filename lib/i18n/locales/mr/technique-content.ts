@@ -1,4 +1,14 @@
 export default {
+  'guide.cable-rope-face-pull.scope':
+    'केबल मशीनवर उभे राहून दोरी चेहऱ्याकडे ओढण्याचा व्यायाम.',
+  'guide.cable-rope-face-pull.setup.0':
+    'पुली साधारण डोळ्यांच्या उंचीवर लावा. प्रत्येक हातात दोरीचे एक टोक धरून केबल ताणली जाईपर्यंत मागे या. हात जवळपास सरळ आणि गुडघे किंचित वाकलेले ठेवा.',
+  'guide.cable-rope-face-pull.movement.0':
+    'दोरी चेहऱ्याकडे ओढा. कोपरे बाजूला व मागे न्या आणि दोरीची टोके कानशिलांकडे वेगळी करा. हळू परत या.',
+  'guide.cable-rope-face-pull.checks.0':
+    'धड स्थिर, मनगटे सरळ आणि खांदे कानांपासून दूर ठेवा.',
+  'guide.cable-rope-face-pull.mistakes.0':
+    'खांदे उचलत असाल, मागे झुकत असाल किंवा छातीकडे ओढत असाल तर वजन कमी करा.',
   'guide.upright-stationary-bike.scope':
     'उभ्या प्रकारच्या स्थिर व्यायाम सायकलवर बसून पेडल चालवणे.',
   'guide.upright-stationary-bike.setup.0':

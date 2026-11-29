@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.cable-rope-face-pull': 'ケーブルロープ・フェイスプル',
   'catalog.exercise.upright-stationary-bike': 'アップライト型エアロバイク',
   'catalog.exercise.treadmill-walking': 'トレッドミルでのウォーキング',
   'catalog.exercise.barbell-bench-press': 'バーベルベンチプレス',

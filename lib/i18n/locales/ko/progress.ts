@@ -1,4 +1,10 @@
 export default {
+  'catalog.muscle.rhomboids': '능형근',
+  'catalog.muscle.trapezius-middle': '중부 승모근',
+  'catalog.muscle.infraspinatus': '극하근',
+  'muscle.action.rhomboids': '어깨뼈를 척추 쪽으로 당깁니다.',
+  'muscle.action.trapezius-middle': '양쪽 어깨뼈를 모으는 데 도움을 줍니다.',
+  'muscle.action.infraspinatus': '위팔을 바깥으로 돌립니다.',
   'catalog.muscle.gluteus-medius': '중간볼기근',
   'catalog.muscle.gluteus-minimus': '작은볼기근',
   'catalog.muscle.tensor-fasciae-latae': '넙다리근막긴장근',

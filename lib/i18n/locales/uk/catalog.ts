@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.cable-rope-face-pull': 'Тяга каната до обличчя',
   'catalog.exercise.upright-stationary-bike': 'Вертикальний велотренажер',
   'catalog.exercise.treadmill-walking': 'Ходьба на біговій доріжці',
   'catalog.exercise.barbell-bench-press': 'Жим штанги лежачи',

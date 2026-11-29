@@ -1,4 +1,10 @@
 export default {
+  'catalog.muscle.rhomboids': 'Suunnikaslihakset',
+  'catalog.muscle.trapezius-middle': 'Epäkäslihaksen keskiosa',
+  'catalog.muscle.infraspinatus': 'Alempi lapalihas',
+  'muscle.action.rhomboids': 'Vetävät lapaluita kohti selkärankaa.',
+  'muscle.action.trapezius-middle': 'Auttaa vetämään lapaluita yhteen.',
+  'muscle.action.infraspinatus': 'Kiertää olkavartta ulospäin.',
   'catalog.muscle.gluteus-medius': 'Keskimmäinen pakaralihas',
   'catalog.muscle.gluteus-minimus': 'Pieni pakaralihas',
   'catalog.muscle.tensor-fasciae-latae': 'Leveän peitinkalvon jännittäjälihas',

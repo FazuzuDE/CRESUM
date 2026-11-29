@@ -1,4 +1,14 @@
 export default {
+  'guide.cable-rope-face-pull.scope':
+    'Przyciąganie liny do twarzy w pozycji stojącej przy wyciągu.',
+  'guide.cable-rope-face-pull.setup.0':
+    'Ustaw bloczek mniej więcej na wysokości oczu. Chwyć po jednym końcu liny każdą dłonią i cofnij się, aż linka się napnie. Ręce niemal proste, kolana lekko ugięte.',
+  'guide.cable-rope-face-pull.movement.0':
+    'Pociągnij linę ku twarzy. Skieruj łokcie na boki i do tyłu, a końce liny ku skroniom. Powoli wróć.',
+  'guide.cable-rope-face-pull.checks.0':
+    'Trzymaj tułów nieruchomo, nadgarstki prosto, a barki z dala od uszu.',
+  'guide.cable-rope-face-pull.mistakes.0':
+    'Jeśli unosisz barki, odchylasz się lub ciągniesz ku klatce, zmniejsz obciążenie.',
   'guide.upright-stationary-bike.scope':
     'Jazda w pozycji siedzącej na pionowym rowerze stacjonarnym.',
   'guide.upright-stationary-bike.setup.0':

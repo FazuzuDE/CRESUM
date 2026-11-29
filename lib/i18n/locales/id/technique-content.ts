@@ -1,4 +1,14 @@
 export default {
+  'guide.cable-rope-face-pull.scope':
+    'Tarikan ke wajah sambil berdiri dengan pegangan tali pada mesin kabel.',
+  'guide.cable-rope-face-pull.setup.0':
+    'Atur katrol kira-kira setinggi mata. Pegang satu ujung tali dengan tiap tangan dan mundur sampai kabel tegang. Lengan hampir lurus dan lutut sedikit ditekuk.',
+  'guide.cable-rope-face-pull.movement.0':
+    'Tarik tali ke arah wajah. Arahkan siku ke samping dan belakang, lalu pisahkan ujung tali ke arah pelipis. Kembali perlahan.',
+  'guide.cable-rope-face-pull.checks.0':
+    'Jaga badan tetap diam, pergelangan tangan lurus, dan bahu tidak terangkat.',
+  'guide.cable-rope-face-pull.mistakes.0':
+    'Kurangi beban bila bahu terangkat, badan condong ke belakang, atau tarikan mengarah ke dada.',
   'guide.upright-stationary-bike.scope':
     'Mengayuh sambil duduk di sepeda statis tegak.',
   'guide.upright-stationary-bike.setup.0':

@@ -1,4 +1,12 @@
 export default {
+  'catalog.muscle.rhomboids': 'रॉम्बॉइड मांसपेशियाँ',
+  'catalog.muscle.trapezius-middle': 'ट्रैपेज़ियस का मध्य भाग',
+  'catalog.muscle.infraspinatus': 'इन्फ्रास्पाइनेटस मांसपेशी',
+  'muscle.action.rhomboids':
+    'कंधे की पत्तीनुमा हड्डियों (स्कैपुला) को रीढ़ की ओर खींचती हैं।',
+  'muscle.action.trapezius-middle':
+    'दोनों स्कैपुला को एक-दूसरे के पास लाने में मदद करता है।',
+  'muscle.action.infraspinatus': 'ऊपरी बाँह को बाहर की ओर घुमाती है।',
   'catalog.muscle.gluteus-medius': 'मध्य नितंब पेशी',
   'catalog.muscle.gluteus-minimus': 'लघु नितंब पेशी',
   'catalog.muscle.tensor-fasciae-latae': 'जांघ की चौड़ी प्रावरणी को तानने वाली पेशी',

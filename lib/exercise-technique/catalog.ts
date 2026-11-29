@@ -208,6 +208,23 @@ export const techniqueCatalog = {
     adaptation:
       'The source shows an overhand-grip example; this generic catalog ID does not prescribe one grip.',
   },
+  'cable-rope-face-pull': {
+    revision: 1,
+    scope: 'Standing face pull with a two-ended rope on a cable machine.',
+    setup: [
+      'Set the pulley at about eye level. Grip one end per hand and step back until the cable is taut, arms almost straight and knees soft.',
+    ],
+    movement: [
+      'Pull the rope toward your face. Move your elbows out and back and separate the ends toward your temples. Return slowly.',
+    ],
+    checks: [
+      'Keep your torso still, wrists neutral and shoulders away from your ears.',
+    ],
+    mistakes: [
+      'If you shrug, lean back or pull toward your chest, reduce the weight.',
+    ],
+    sources: ['nasm-face-pull', 'nsca-face-pull'],
+  },
   'seated-cable-row': {
     revision: 1,
     scope: 'Seated cable row; attachment remains unspecified.',

@@ -1,4 +1,14 @@
 export default {
+  'guide.cable-rope-face-pull.scope':
+    'سحب الحبل المزدوج نحو الوجه من وضع الوقوف على جهاز الكابل.',
+  'guide.cable-rope-face-pull.setup.0':
+    'اضبط البكرة على مستوى العينين تقريبًا. أمسك طرفًا من الحبل بكل يد وتراجع حتى يصبح الكابل مشدودًا. أبقِ الذراعين شبه ممدودتين والركبتين مثنيتين قليلًا.',
+  'guide.cable-rope-face-pull.movement.0':
+    'اسحب الحبل نحو وجهك، وحرك المرفقين للخارج والخلف وأبعد الطرفين نحو الصدغين. عد ببطء.',
+  'guide.cable-rope-face-pull.checks.0':
+    'ثبّت الجذع وأبقِ الرسغين مستقيمين والكتفين بعيدين عن الأذنين.',
+  'guide.cable-rope-face-pull.mistakes.0':
+    'خفف الوزن إذا رفعت كتفيك أو ملت للخلف أو سحبت نحو الصدر.',
   'guide.upright-stationary-bike.scope':
     'التبديل جلوسًا على دراجة تمرين ثابتة عمودية.',
   'guide.upright-stationary-bike.setup.0':

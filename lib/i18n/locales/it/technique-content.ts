@@ -1,4 +1,14 @@
 export default {
+  'guide.cable-rope-face-pull.scope':
+    'Trazione in piedi verso il viso con corda al cavo.',
+  'guide.cable-rope-face-pull.setup.0':
+    'Regola la puleggia all’incirca all’altezza degli occhi. Afferra un’estremità per mano e arretra fino a tendere il cavo, con braccia quasi distese e ginocchia morbide.',
+  'guide.cable-rope-face-pull.movement.0':
+    'Tira la corda verso il viso. Porta i gomiti in fuori e indietro e separa le estremità verso le tempie. Ritorna lentamente.',
+  'guide.cable-rope-face-pull.checks.0':
+    'Tieni il busto fermo, i polsi dritti e le spalle basse.',
+  'guide.cable-rope-face-pull.mistakes.0':
+    'Se sollevi le spalle, ti inclini indietro o tiri al petto, riduci il carico.',
   'guide.upright-stationary-bike.scope':
     'Pedalata da seduti su una cyclette verticale.',
   'guide.upright-stationary-bike.setup.0':

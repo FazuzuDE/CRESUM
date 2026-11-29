@@ -1,4 +1,10 @@
 export default {
+  'catalog.muscle.rhomboids': 'Mięśnie równoległoboczne',
+  'catalog.muscle.trapezius-middle': 'Środkowa część mięśnia czworobocznego',
+  'catalog.muscle.infraspinatus': 'Mięsień podgrzebieniowy',
+  'muscle.action.rhomboids': 'Przyciągają łopatki do kręgosłupa.',
+  'muscle.action.trapezius-middle': 'Pomaga zbliżać łopatki do siebie.',
+  'muscle.action.infraspinatus': 'Obraca ramię na zewnątrz.',
   'catalog.muscle.gluteus-medius': 'Mięsień pośladkowy średni',
   'catalog.muscle.gluteus-minimus': 'Mięsień pośladkowy mały',
   'catalog.muscle.tensor-fasciae-latae': 'Napinacz powięzi szerokiej',

@@ -1,4 +1,10 @@
 export default {
+  'catalog.muscle.rhomboids': 'রম্বয়েড পেশি',
+  'catalog.muscle.trapezius-middle': 'ট্র্যাপিজিয়াসের মাঝের অংশ',
+  'catalog.muscle.infraspinatus': 'ইনফ্রাস্পাইনাটাস পেশি',
+  'muscle.action.rhomboids': 'কাঁধের ফলক মেরুদণ্ডের দিকে টানে।',
+  'muscle.action.trapezius-middle': 'কাঁধের দুই ফলক কাছাকাছি আনতে সাহায্য করে।',
+  'muscle.action.infraspinatus': 'বাহুর ওপরের অংশ বাইরের দিকে ঘোরায়।',
   'catalog.muscle.gluteus-medius': 'মধ্য নিতম্ব পেশি',
   'catalog.muscle.gluteus-minimus': 'ছোট নিতম্ব পেশি',
   'catalog.muscle.tensor-fasciae-latae': 'উরুর প্রশস্ত ফ্যাসিয়া টানকারী পেশি',

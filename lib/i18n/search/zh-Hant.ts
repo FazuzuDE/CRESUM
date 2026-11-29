@@ -2,6 +2,20 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'cable-rope-face-pull': [
+      '面拉',
+      '拉繩面拉',
+      '站姿繩索面拉',
+      '繩索拉臉',
+      '拉繩到臉',
+      '站姿面拉',
+      '滑輪面拉',
+      '滑輪機面拉',
+      '繩索面部拉',
+      '繩子拉向臉',
+      '練後束的面拉',
+      '面拉怎麼做',
+    ],
     'upright-stationary-bike': ['健身腳踏車', '室內健身車', 'stationary bike'],
     'treadmill-walking': ['跑步機', '跑步機快走', 'treadmill'],
     'barbell-bench-press': ['臥推', '平板槓鈴臥推', 'bench press'],

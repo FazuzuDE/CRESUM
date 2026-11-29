@@ -3,6 +3,19 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'cable-rope-face-pull': [
+      'फेस पुल',
+      'चेहऱ्याकडे दोरी ओढणे',
+      'केबल फेस पुल',
+      'फेसपुल',
+      'फेस-पुल व्यायाम',
+      'दोरी चेहऱ्याकडे खेचणे',
+      'केबलवर चेहऱ्याकडे खेचणे',
+      'दोरीचा फेस पुल',
+      'खांद्यांसाठी फेस पुल',
+      'उभ्याने केबल फेस पुल',
+      'रोप फेसपुल',
+    ],
     'upright-stationary-bike': ['व्यायामाची सायकल', 'स्टेशनरी बाईक'],
     'treadmill-walking': ['ट्रेडमिल', 'ट्रेडमिलवर पायी चालणे'],
     'barbell-bench-press': [
