@@ -1,8 +1,8 @@
 export default {
-  'catalog.exercise.standing-dual-cable-reverse-fly': 'dang tay ngược với cáp',
+  'catalog.exercise.standing-dual-cable-reverse-fly': 'Dang tay ngược với cáp',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':
-    'kéo cáp chéo từ cao xuống thấp',
-  'catalog.exercise.cable-rope-pull-through': 'kéo cáp qua háng',
+    'Kéo cáp chéo từ cao xuống thấp',
+  'catalog.exercise.cable-rope-pull-through': 'Kéo cáp qua háng',
   'catalog.exercise.cable-rope-face-pull': 'Kéo dây cáp về mặt',
   'catalog.exercise.upright-stationary-bike': 'Xe đạp tập dáng đứng',
   'catalog.exercise.treadmill-walking': 'Đi bộ trên máy chạy',

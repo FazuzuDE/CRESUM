@@ -1,3 +1,5 @@
+import { catalogs } from '../i18n/messages';
+import type { AppLocale } from '../i18n/registry';
 import hindiSearch from '../i18n/search/hi';
 import { catalogLabel, searchLocalizedExercises } from '../i18n/catalog';
 import { exerciseLibrary } from '../exercise-library';
@@ -157,4 +159,27 @@ it('covers every exact exercise with Hindi aliases and matches slang without cha
       'hi',
     ).map((x) => x.id),
   ).toContain('barbell-bench-press');
+});
+
+it('keeps pilot display titles and guide scope capitalized without relying on search aliases', () => {
+  for (const locale of Object.keys(catalogs) as AppLocale[]) {
+    for (const id of [
+      'cable-rope-pull-through',
+      'standing-cable-wood-chop-high-to-low',
+      'standing-dual-cable-reverse-fly',
+    ] as const) {
+      const messages = catalogs[locale] as Record<string, string>;
+      const title = catalogLabel(locale, 'exercise', id, '');
+      expect(title).not.toBe('');
+      expect(title).not.toMatch(/^\p{Ll}/u);
+      expect(messages[`guide.${id}.scope`]).toBeTruthy();
+      expect(messages[`guide.${id}.scope`]).not.toMatch(/^\p{Ll}/u);
+    }
+  }
+  expect(catalogLabel('ru', 'exercise', 'cable-rope-pull-through', '')).toBe(
+    'Тяга каната между ног',
+  );
+  expect(searchLocalizedExercises({ query: 'дровосек' }, 'ru')[0]?.id).toBe(
+    'standing-cable-wood-chop-high-to-low',
+  );
 });

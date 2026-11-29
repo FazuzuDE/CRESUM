@@ -3,7 +3,7 @@ import type { ExerciseTechnique } from './types';
 export const techniqueCatalog = {
   'standing-dual-cable-reverse-fly': {
     revision: 1,
-    scope: 'cable reverse fly',
+    scope: 'Cable reverse fly',
     setup: [
       'Face the pulleys at shoulder height, holding the opposite handle in each hand.',
     ],
@@ -16,7 +16,7 @@ export const techniqueCatalog = {
   },
   'standing-cable-wood-chop-high-to-low': {
     revision: 1,
-    scope: 'high-to-low cable wood chop',
+    scope: 'High-to-low cable wood chop',
     setup: [
       'Stand side-on to the high pulley and hold one handle with both hands.',
     ],
@@ -29,7 +29,7 @@ export const techniqueCatalog = {
   },
   'cable-rope-pull-through': {
     revision: 1,
-    scope: 'cable rope pull-through',
+    scope: 'Cable rope pull-through',
     setup: [
       'Face away from the low pulley and hold one rope end in each hand.',
     ],

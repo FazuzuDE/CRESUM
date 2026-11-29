@@ -8,18 +8,18 @@ export default {
   'guide.standing-dual-cable-reverse-fly.checks.0': 'Başlangıca kontrollü dön.',
   'guide.standing-dual-cable-reverse-fly.mistakes.0':
     'Hız alarak hareket etme.',
-  'guide.standing-dual-cable-reverse-fly.scope': 'kabloda ters açış',
+  'guide.standing-dual-cable-reverse-fly.scope': 'Kabloda ters açış',
   'guide.standing-dual-cable-reverse-fly.setup.0':
     'Omuz hizasındaki makaralara dön ve her elinle karşı taraftaki tutamağı al.',
   'guide.standing-dual-cable-reverse-fly.movement.0':
     'Dirseklerdeki hafif bükülmeyi koruyarak kollarını yana aç. Omuzlarını kaldırma ve yavaşça dön.',
   'guide.standing-cable-wood-chop-high-to-low.scope':
-    'üstten alta kablo wood chop',
+    'Üstten alta kablo wood chop',
   'guide.standing-cable-wood-chop-high-to-low.setup.0':
     'Yüksek makaraya yan dön ve tek tutamağı iki elle kavra.',
   'guide.standing-cable-wood-chop-high-to-low.movement.0':
     'Gövdeni çevirerek yakın omuzdan karşı kalçaya çapraz çek. Dirseklerini hafif bükülü tut, kontrollü dön ve taraf değiştir.',
-  'guide.cable-rope-pull-through.scope': 'kabloda pull through',
+  'guide.cable-rope-pull-through.scope': 'Kabloda pull through',
   'guide.cable-rope-pull-through.setup.0':
     'Alçak makaraya sırtını dön ve ipin bir ucunu her elinde tut.',
   'guide.cable-rope-pull-through.movement.0':

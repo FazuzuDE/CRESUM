@@ -1,8 +1,8 @@
 export default {
-  'catalog.exercise.standing-dual-cable-reverse-fly': 'croci inverse ai cavi',
+  'catalog.exercise.standing-dual-cable-reverse-fly': 'Croci inverse ai cavi',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':
-    'wood chop al cavo dall’alto in basso',
-  'catalog.exercise.cable-rope-pull-through': 'pull through al cavo',
+    'Wood chop al cavo dall’alto in basso',
+  'catalog.exercise.cable-rope-pull-through': 'Pull through al cavo',
   'catalog.exercise.cable-rope-face-pull': 'Trazione al viso con corda',
   'catalog.exercise.upright-stationary-bike': 'Cyclette verticale',
   'catalog.exercise.treadmill-walking': 'Camminata sul tapis roulant',

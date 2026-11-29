@@ -1,8 +1,8 @@
 export default {
-  'catalog.exercise.standing-dual-cable-reverse-fly': 'kabloda ters açış',
+  'catalog.exercise.standing-dual-cable-reverse-fly': 'Kabloda ters açış',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':
-    'üstten alta kablo wood chop',
-  'catalog.exercise.cable-rope-pull-through': 'kabloda pull through',
+    'Üstten alta kablo wood chop',
+  'catalog.exercise.cable-rope-pull-through': 'Kabloda pull through',
   'catalog.exercise.cable-rope-face-pull': 'Kabloda halatla yüze çekiş',
   'catalog.exercise.upright-stationary-bike': 'Dik kondisyon bisikleti',
   'catalog.exercise.treadmill-walking': 'Koşu bandında yürüyüş',

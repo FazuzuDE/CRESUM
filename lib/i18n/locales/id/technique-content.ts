@@ -9,18 +9,18 @@ export default {
     'Kendalikan gerakan kembali.',
   'guide.standing-dual-cable-reverse-fly.mistakes.0':
     'Jangan menarik dengan hentakan.',
-  'guide.standing-dual-cable-reverse-fly.scope': 'reverse fly kabel',
+  'guide.standing-dual-cable-reverse-fly.scope': 'Reverse fly kabel',
   'guide.standing-dual-cable-reverse-fly.setup.0':
     'Hadap ke dua katrol setinggi bahu dan pegang pegangan sisi seberang dengan tiap tangan.',
   'guide.standing-dual-cable-reverse-fly.movement.0':
     'Buka lengan ke samping dengan siku tetap sedikit menekuk. Jangan mengangkat bahu dan kembali perlahan.',
   'guide.standing-cable-wood-chop-high-to-low.scope':
-    'wood chop kabel dari atas ke bawah',
+    'Wood chop kabel dari atas ke bawah',
   'guide.standing-cable-wood-chop-high-to-low.setup.0':
     'Berdiri menyamping terhadap katrol atas dan pegang satu pegangan dengan kedua tangan.',
   'guide.standing-cable-wood-chop-high-to-low.movement.0':
     'Putar badan sambil menarik secara diagonal dari bahu terdekat ke pinggul seberang. Tekuk siku sedikit, kembali dengan terkendali, lalu ganti sisi.',
-  'guide.cable-rope-pull-through.scope': 'cable pull through',
+  'guide.cable-rope-pull-through.scope': 'Cable pull through',
   'guide.cable-rope-pull-through.setup.0':
     'Berdiri membelakangi katrol bawah dan pegang satu ujung tali di tiap tangan.',
   'guide.cable-rope-pull-through.movement.0':

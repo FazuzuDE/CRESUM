@@ -1,7 +1,7 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
   'standing-dual-cable-reverse-fly': {
-    scope: 'oiseau à la poulie',
+    scope: 'Oiseau à la poulie',
     setup: [
       'Face aux poulies à hauteur d’épaules, prends la poignée opposée dans chaque main.',
     ],
@@ -12,7 +12,7 @@ export default flattenTechniqueText({
     mistakes: ['Évite de prendre de l’élan.'],
   },
   'standing-cable-wood-chop-high-to-low': {
-    scope: 'woodchop à la poulie haute',
+    scope: 'Woodchop à la poulie haute',
     setup: [
       'Place-toi de côté par rapport à la poulie haute, les deux mains sur une poignée.',
     ],
@@ -23,7 +23,7 @@ export default flattenTechniqueText({
     mistakes: ['Évite de prendre de l’élan.'],
   },
   'cable-rope-pull-through': {
-    scope: 'pull-through à la poulie',
+    scope: 'Pull-through à la poulie',
     setup: [
       'Place-toi dos à la poulie basse, une extrémité de la corde dans chaque main.',
     ],
