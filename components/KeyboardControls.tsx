@@ -12,6 +12,7 @@ import {
   type ComponentRef,
 } from 'react';
 import {
+  Dimensions,
   Keyboard,
   Platform,
   StyleSheet,
@@ -62,8 +63,14 @@ export function KeyboardControls({
   }, []);
   useEffect(() => {
     if (Platform.OS === 'web') return;
-    const show = ({ endCoordinates }: KeyboardEvent) =>
-      setTop(endCoordinates.height > 0 ? endCoordinates.screenY : undefined);
+    const show = ({ endCoordinates }: KeyboardEvent) => {
+      const { screenY, height } = endCoordinates;
+      setTop(
+        height > 0 && screenY < Dimensions.get('screen').height
+          ? screenY
+          : undefined,
+      );
+    };
     const hide = () => setTop(undefined);
     const subscriptions = [
       Keyboard.addListener('keyboardDidShow', show),
@@ -80,11 +87,18 @@ export function KeyboardControls({
   const front = layers.at(-1);
   return (
     <KeyboardState.Provider value={{ top, front: front?.id, register }}>
-      <KeyboardModalHost.Provider value={ModalKeyboardLayer}>
+      <KeyboardModalHost.Provider value={renderModalKeyboardLayer}>
         <KeyboardLayer bottomOverlay={bottomOverlay}>{children}</KeyboardLayer>
       </KeyboardModalHost.Provider>
     </KeyboardState.Provider>
   );
+}
+
+function renderModalKeyboardLayer(props: {
+  active: boolean;
+  children: ReactNode;
+}) {
+  return <ModalKeyboardLayer {...props} />;
 }
 
 function ModalKeyboardLayer({

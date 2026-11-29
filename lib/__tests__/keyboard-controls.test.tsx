@@ -18,8 +18,8 @@ it('shows one keyboard control above the active surface and dismisses the keyboa
     });
   const dismiss = jest.spyOn(Keyboard, 'dismiss').mockImplementation(() => {});
   function ModalExample() {
-    const Host = useContext(KeyboardModalHost)!;
-    return <Host active>{null}</Host>;
+    const renderHost = useContext(KeyboardModalHost)!;
+    return renderHost({ active: true, children: null });
   }
   let view!: ReturnType<typeof create>;
   const frame = {
