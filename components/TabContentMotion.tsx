@@ -86,6 +86,13 @@ export function useTabNavigation(initial: DockTab) {
     setNavigation(state);
   }, []);
 
+  const press = (next: DockTab) => {
+    // A second tap can arrive before a queued tab has been shown.
+    if (next === (pending.current ?? current.current.active)) return true;
+    select(next, true);
+    return false;
+  };
+
   const complete = useCallback(
     (id: number) => {
       if (current.current.transition?.id !== id) return;
@@ -116,7 +123,7 @@ export function useTabNavigation(initial: DockTab) {
     return () => cancelAnimation(progress);
   }, [complete, reduced, transition]);
 
-  return { ...navigation, select, headerHeight, setHeaderHeight };
+  return { ...navigation, select, press, headerHeight, setHeaderHeight };
 }
 
 export function TabScene({

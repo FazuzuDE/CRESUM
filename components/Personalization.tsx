@@ -1,4 +1,9 @@
-import { useRef, useState } from 'react';
+import {
+  useRef,
+  useState,
+  type ComponentRef,
+  type ComponentProps,
+} from 'react';
 import {
   Keyboard,
   KeyboardAvoidingView,
@@ -51,6 +56,33 @@ const experience = {
   some: 'onboarding.some',
   experienced: 'onboarding.experienced',
 } as const;
+
+function EditableRow({
+  label,
+  unit,
+  ...input
+}: ComponentProps<typeof TextInput> & { label: string; unit?: string }) {
+  const s = useStyles();
+  const ref = useRef<ComponentRef<typeof TextInput>>(null);
+  return (
+    <Pressable
+      accessible={false}
+      focusable={false}
+      disabled={input.editable === false}
+      onPress={() => ref.current?.focus()}
+      style={s.row}
+    >
+      <Text style={s.label}>{label}</Text>
+      <TextInput
+        {...input}
+        ref={ref}
+        accessibilityLabel={input.accessibilityLabel ?? label}
+        style={s.input}
+      />
+      {unit ? <Text style={s.unit}>{unit}</Text> : null}
+    </Pressable>
+  );
+}
 
 export function Personalization({
   answers,
@@ -188,19 +220,16 @@ export function Personalization({
           <Text accessibilityRole="header" style={s.heading}>
             {t('profile.personalDetails')}
           </Text>
-          <View style={s.row}>
-            <Text style={s.label}>{t('onboarding.name')}</Text>
-            <TextInput
-              accessibilityLabel={t('onboarding.name')}
-              autoCapitalize="words"
-              autoComplete="given-name"
-              editable={!busy}
-              maxLength={80}
-              value={draft.displayName ?? ''}
-              onChangeText={(value) => setField('displayName', value)}
-              style={s.input}
-            />
-          </View>
+          <EditableRow
+            label={t('onboarding.name')}
+            autoCapitalize="words"
+            autoComplete="given-name"
+            editable={!busy}
+            maxLength={80}
+            value={draft.displayName ?? ''}
+            onFocus={() => setExpanded(undefined)}
+            onChangeText={(value) => setField('displayName', value)}
+          />
           {row(
             'dateOfBirth',
             t('onboarding.birth'),
@@ -209,6 +238,7 @@ export function Personalization({
           {expanded === 'dateOfBirth' ? (
             <View style={s.date}>
               <AppDatePicker
+                inline
                 value={date}
                 minimum={calendarTime(today.getFullYear() - 120, 0, 1)}
                 maximum={today.getTime()}
@@ -228,41 +258,36 @@ export function Personalization({
               />
             </View>
           ) : null}
-          <View style={s.row}>
-            <Text style={s.label}>{t('onboarding.heightLabel')}</Text>
-            <TextInput
-              accessibilityLabel={t('onboarding.height')}
-              keyboardType="decimal-pad"
-              editable={!busy}
-              maxLength={12}
-              value={draft.heightCm ?? ''}
-              onChangeText={(value) => setField('heightCm', value)}
-              style={s.input}
-            />
-            <Text style={s.unit}>{t('onboarding.cm')}</Text>
-          </View>
-          <View style={s.row}>
-            <Text style={s.label}>{t('body.title')}</Text>
-            <TextInput
-              accessibilityLabel={t('body.title')}
-              keyboardType="decimal-pad"
-              editable={!busy}
-              maxLength={16}
-              value={
-                weightText ??
-                formatEntryNumber(
-                  locale,
-                  displayWeight(draft.bodyWeightKg ?? '', unit),
-                )
-              }
-              onChangeText={(value) => {
-                setProblem(undefined);
-                setWeightText(value);
-              }}
-              style={s.input}
-            />
-            <Text style={s.unit}>{unitLabel}</Text>
-          </View>
+          <EditableRow
+            label={t('onboarding.heightLabel')}
+            accessibilityLabel={t('onboarding.height')}
+            unit={t('onboarding.cm')}
+            keyboardType="decimal-pad"
+            editable={!busy}
+            maxLength={12}
+            value={draft.heightCm ?? ''}
+            onFocus={() => setExpanded(undefined)}
+            onChangeText={(value) => setField('heightCm', value)}
+          />
+          <EditableRow
+            label={t('body.title')}
+            unit={unitLabel}
+            keyboardType="decimal-pad"
+            editable={!busy}
+            maxLength={16}
+            value={
+              weightText ??
+              formatEntryNumber(
+                locale,
+                displayWeight(draft.bodyWeightKg ?? '', unit),
+              )
+            }
+            onFocus={() => setExpanded(undefined)}
+            onChangeText={(value) => {
+              setProblem(undefined);
+              setWeightText(value);
+            }}
+          />
         </View>
         <View style={s.group}>
           <Text accessibilityRole="header" style={s.heading}>

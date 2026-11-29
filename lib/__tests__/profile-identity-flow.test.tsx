@@ -1,8 +1,11 @@
+import { TabScene } from '../../components/TabContentMotion';
+import { ProgressScrollView } from '../../components/ProgressScrollView';
+import { MuscleProgress } from '../../components/MuscleProgress';
 import { Personalization } from '../../components/Personalization';
 import { StarterProgramSchedule } from '../../components/StarterProgramSchedule';
 import { AppPicker } from '../../components/AppPicker';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { Modal, TextInput } from 'react-native';
+import { FlatList, Modal, ScrollView, TextInput } from 'react-native';
 import { SharingHub } from '../../components/workout-sharing/SharingHub';
 import App from '../../app/index';
 import { AppButton } from '../../components/AppButton';
@@ -395,5 +398,87 @@ it('keeps the dock visible, returns on Profile reselection and persists the manu
     expect(dock().props.active).toBe('profile');
   } finally {
     await act(async () => view.unmount());
+  }
+});
+
+it('returns every reselected tab to its root while retaining the muscle map', async () => {
+  await AsyncStorage.setItem(
+    ONBOARDING_KEY,
+    JSON.stringify({
+      version: 1,
+      status: 'completed',
+      step: 'complete',
+      answers: {},
+    }),
+  );
+  let view!: ReturnType<typeof create>;
+  await act(async () => {
+    view = create(<App />);
+  });
+  const press = (tab: string) =>
+    act(() => view.root.findByType(Dock).props.onChange(tab));
+  const scene = (name: string) =>
+    view.root
+      .findAllByType(TabScene)
+      .find((node: any) => node.props.name === name);
+  try {
+    for (const tab of ['home', 'workout', 'profile']) {
+      press(tab);
+      if (tab === 'profile')
+        act(() => button(view, 'Appearance').props.onPress());
+      const before = scene(tab);
+      expect(before).toBeDefined();
+      press(tab);
+      expect(scene(tab)).not.toBe(before);
+    }
+    expect(button(view, 'Personalization')).toBeDefined();
+
+    press('progress');
+    act(() => button(view, 'Muscles').props.onPress());
+    const map = view.root.findByType(MuscleProgress);
+    expect(map.props.active).toBe(true);
+    const overview = view.root.findByType(ProgressScrollView);
+    press('progress');
+    expect(map.props.active).toBe(false);
+    expect(view.root.findByType(ProgressScrollView)).not.toBe(overview);
+    expect(view.root.findByType(MuscleProgress)).toBe(map);
+  } finally {
+    await act(async () => view.unmount());
+  }
+});
+
+it('uses three bounded date scrollers inside Personalization without a VirtualizedList', async () => {
+  let view!: ReturnType<typeof create>;
+  const error = jest.spyOn(console, 'error');
+  try {
+    await act(async () => {
+      view = create(
+        <Personalization
+          answers={{ dateOfBirth: '2000-06-15' }}
+          busy={false}
+          onClose={() => {}}
+          onSave={async () => {}}
+        />,
+      );
+    });
+    const birth = view.root
+      .findAll(isPressable)
+      .find((node: any) => node.props.accessibilityLabel === 'Date of birth');
+    act(() => birth.props.onPress());
+    const picker = view.root.findByType(AppPicker);
+    expect(picker.findAllByType(FlatList)).toHaveLength(0);
+    expect(
+      picker
+        .findAllByType(ScrollView)
+        .filter((node: any) => node.props.nestedScrollEnabled),
+    ).toHaveLength(3);
+    expect(
+      error.mock.calls.some(([message]) =>
+        String(message).includes('VirtualizedLists should never be nested'),
+      ),
+    ).toBe(false);
+  } finally {
+    if (view) await act(async () => view.unmount());
+    error.mockRestore();
   }
 });

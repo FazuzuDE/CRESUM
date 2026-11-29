@@ -4,8 +4,11 @@
 
 Profile → Personalization is a single screen with inline identity, body and
 training preference fields. Save persists the edited profile locally, without
-installing a new training plan. The bottom menu stays available. Pressing the
-selected Profile tab from Personalization returns to the Profile overview.
+installing a new training plan. Tap anywhere on an editable row to focus its
+field or expand its choices. The bottom menu stays available. A repeated press
+on any dock tab returns to that tab’s main screen and scrolls to its start.
+This includes a second press while the destination tab is entering. An active
+workout and its rest timer stay in the workout store.
 
 Weight preference follows the device region by default: US uses pounds and other
 or unknown regions use kilograms. Users can select either unit manually or

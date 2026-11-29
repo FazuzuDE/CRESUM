@@ -9,12 +9,14 @@ export function AppDatePicker({
   minimum,
   maximum,
   flexible,
+  inline,
 }: {
   value: number;
   onChange: (time: number) => void;
   minimum?: number;
   maximum?: number;
   flexible?: boolean;
+  inline?: boolean;
 }) {
   const { t, locale } = useLocalization();
   const { columns, selected } = projectDatePicker(
@@ -26,6 +28,7 @@ export function AppDatePicker({
   return (
     <AppPicker
       flexible={flexible}
+      inline={inline}
       columns={columns}
       selected={selected}
       labels={[t('date.day'), t('date.month'), t('date.year')]}

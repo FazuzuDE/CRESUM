@@ -12,7 +12,9 @@ RTL layouts, and retain accessible tap targets and selected states.
 
 Personalization uses an inline form with grouped fields and a segmented weight
 selector. Date of birth, goal and experience expand within their own rows. The
-branded header and dock remain available while editing.
+branded header and dock remain available while editing. The entire width of
+each editable row is a tap target. The date wheel uses bounded scrollers in
+the embedded Expo Go and Android fallback.
 
 ## bca Home design — approved 2026-11-28
 
