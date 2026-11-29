@@ -53,7 +53,7 @@ export function ExerciseEquipmentSheet({
       />
       <SafeAreaView
         edges={['left', 'right']}
-        style={[s.sheet, inline && s.inlineSheet]}
+        style={s.sheet}
         accessibilityViewIsModal
       >
         <View style={s.grabber} />
@@ -164,11 +164,10 @@ const useStyles = createThemedStyles((colors) => ({
     backgroundColor: colors.surface,
     borderTopLeftRadius: radius.xxl,
     borderTopRightRadius: radius.xxl,
-    maxHeight: '80%',
+    height: '80%',
     paddingHorizontal: spacing.md,
     paddingTop: spacing.xs,
   },
-  inlineSheet: { height: '80%' },
   grabber: {
     alignSelf: 'center',
     width: 36,

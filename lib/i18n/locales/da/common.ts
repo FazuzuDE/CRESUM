@@ -4,6 +4,7 @@ export default {
   'artwork.generic': 'Illustrationen af øvelsen er ikke tilgængelig',
   'backup.shareTitle': 'Gem sikkerhedskopi af CRESUM',
   'workout.retrySaveLoad': 'Prøv at gemme eller indlæse igen',
+  'scroll.down': 'Rul ned',
   'scroll.top': 'Tilbage til toppen',
   'scroll.section': 'Tilbage til afsnittets start',
   'scroll.hint':

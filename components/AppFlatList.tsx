@@ -23,6 +23,8 @@ export function AppFlatList<T>({
   contentContainerStyle,
   onScroll,
   onScrollBeginDrag,
+  onLayout,
+  onContentSizeChange,
   ListFooterComponent,
   fixedHeader,
   safeAreaEdges = ['top'],
@@ -76,6 +78,14 @@ export function AppFlatList<T>({
           { paddingBottom: spacing.xxxl + spacing.lg + bottomOverlay },
         ]}
         scrollEventThrottle={props.scrollEventThrottle ?? 16}
+        onLayout={(event) => {
+          control.setViewport(event.nativeEvent.layout.height);
+          onLayout?.(event);
+        }}
+        onContentSizeChange={(width, height) => {
+          control.setContent(height);
+          onContentSizeChange?.(width, height);
+        }}
         onScroll={(event) => {
           control.onScroll(event);
           onScroll?.(event);
@@ -89,7 +99,9 @@ export function AppFlatList<T>({
         control={control}
         bottomOverlay={bottomOverlay}
         safeAreaBottom={!dockAware}
-        disabled={hideScrollReturn || props.scrollEnabled === false}
+        disabled={
+          hideScrollReturn || props.horizontal || props.scrollEnabled === false
+        }
       />
     </BackSwipeBoundary>
   );

@@ -4,6 +4,7 @@ export default {
   'artwork.generic': 'Illustrazione dell’esercizio non disponibile',
   'backup.shareTitle': 'Salva il backup di CRESUM',
   'workout.retrySaveLoad': 'Riprova a salvare o a caricare',
+  'scroll.down': 'Scorri verso il basso',
   'scroll.top': 'Torna all’inizio della pagina',
   'scroll.section': 'Torna all’inizio della sezione',
   'scroll.hint':

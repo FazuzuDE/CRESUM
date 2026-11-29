@@ -4,6 +4,7 @@ export default {
   'artwork.generic': 'Øvelsesillustrasjonen er utilgjengelig',
   'backup.shareTitle': 'Lagre sikkerhetskopi av CRESUM',
   'workout.retrySaveLoad': 'Prøv å lagre eller laste inn på nytt',
+  'scroll.down': 'Rull ned',
   'scroll.top': 'Til toppen av siden',
   'scroll.section': 'Til starten av delen',
   'scroll.hint':

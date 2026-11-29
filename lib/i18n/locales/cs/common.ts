@@ -4,6 +4,7 @@ export default {
   'artwork.generic': 'Ilustrace cviku není k dispozici',
   'backup.shareTitle': 'Uložit zálohu CRESUM',
   'workout.retrySaveLoad': 'Znovu uložit nebo načíst',
+  'scroll.down': 'Posunout dolů',
   'scroll.top': 'Zpět na začátek stránky',
   'scroll.section': 'Zpět na začátek sekce',
   'scroll.hint':

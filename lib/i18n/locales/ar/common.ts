@@ -4,6 +4,7 @@ export default {
   'artwork.generic': 'صورة التمرين غير متاحة',
   'backup.shareTitle': 'حفظ نسخة CRESUM الاحتياطية',
   'workout.retrySaveLoad': 'إعادة محاولة الحفظ أو التحميل',
+  'scroll.down': 'التمرير لأسفل',
   'scroll.top': 'العودة إلى أعلى الصفحة',
   'scroll.section': 'العودة إلى بداية القسم',
   'scroll.hint':

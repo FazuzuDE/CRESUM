@@ -199,7 +199,7 @@ export function ExerciseEquipmentCatalog({
                   {t('equipment.saveError')}
                 </Text>
               ) : null}
-              <View style={s.row}>
+              <View style={[s.row, s.actions]}>
                 <Pressable
                   accessibilityRole="button"
                   onPress={close}
@@ -242,7 +242,7 @@ const useStyles = createThemedStyles((colors) => ({
     backgroundColor: colors.surface,
     borderTopLeftRadius: radius.xxl,
     borderTopRightRadius: radius.xxl,
-    maxHeight: '85%',
+    height: '85%',
     padding: spacing.md,
   },
   row: {
@@ -252,6 +252,7 @@ const useStyles = createThemedStyles((colors) => ({
     gap: spacing.sm,
     minHeight: 48,
   },
+  actions: { flexWrap: 'wrap' },
   copy: { flex: 1 },
   title: { ...typography.headline, color: colors.textPrimary },
   rowTitle: { flexShrink: 1, minWidth: 0 },
