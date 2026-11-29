@@ -160,6 +160,7 @@ export function ExerciseMuscles({ exercise }: { exercise: LibraryExercise }) {
             accessibilityViewIsModal
           >
             <BrandHeader
+              backdropInset={spacing.md}
               back={{
                 accessibilityLabel: t('exerciseMuscles.close'),
                 onPress: () => setOpen(false),

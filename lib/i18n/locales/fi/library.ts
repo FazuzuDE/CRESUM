@@ -20,6 +20,7 @@ export default {
   'library.closeLibrary': 'Sulje liikekirjasto',
   'library.back': 'Takaisin',
   'library.close': 'Sulje',
+  'library.hideKeyboard': 'Piilota näppäimistö',
   'library.searchLabel': 'Hae liikekirjastosta',
   'library.searchPlaceholder': 'Hae liikkeitä',
   'library.muscle': 'Lihas',

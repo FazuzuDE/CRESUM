@@ -19,6 +19,7 @@ export default {
   'library.closeLibrary': '운동 라이브러리 닫기',
   'library.back': '뒤로',
   'library.close': '닫기',
+  'library.hideKeyboard': '키보드 숨기기',
   'library.searchLabel': '운동 라이브러리 검색',
   'library.searchPlaceholder': '운동 검색',
   'library.muscle': '근육',

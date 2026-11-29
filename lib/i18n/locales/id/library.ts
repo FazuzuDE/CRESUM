@@ -19,6 +19,7 @@ export default {
   'library.closeLibrary': 'Tutup pustaka latihan',
   'library.back': 'Kembali',
   'library.close': 'Tutup',
+  'library.hideKeyboard': 'Sembunyikan papan ketik',
   'library.searchLabel': 'Cari di pustaka latihan',
   'library.searchPlaceholder': 'Cari latihan',
   'library.muscle': 'Otot',

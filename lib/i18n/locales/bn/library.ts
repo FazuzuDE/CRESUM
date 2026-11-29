@@ -20,6 +20,7 @@ export default {
   'library.closeLibrary': 'ব্যায়ামের লাইব্রেরি বন্ধ করুন',
   'library.back': 'ফিরুন',
   'library.close': 'বন্ধ করুন',
+  'library.hideKeyboard': 'কিবোর্ড লুকান',
   'library.searchLabel': 'ব্যায়ামের লাইব্রেরিতে খুঁজুন',
   'library.searchPlaceholder': 'ব্যায়াম খুঁজুন',
   'library.muscle': 'পেশি',

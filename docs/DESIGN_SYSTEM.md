@@ -60,13 +60,16 @@ scrolling pages, use `AppScrollView branded`. For custom page layouts use
 the same header above scrolling content, or pass it as `fixedHeader`.
 The top safe area clears the status bar or Dynamic Island; the brand block
 has matching 12 pt padding above the wordmark and below the slogan.
-Use one edge-to-edge backdrop with the same clear glass material as the dock.
-Use the shared light blur fallback on older iOS and the shared translucent tint
-on Android and web. The Appearance header opacity slider controls the header
+Use one edge-to-edge backdrop with no frame. On iOS use the shared blur material without a raised glass rim. Use the shared translucent tint on Android and web. The Appearance header opacity slider controls the header
 independently. Full opacity and iOS Reduce Transparency use a solid surface.
 Scroll page content independently from the header. Keep the final action
 reachable above the dock or home indicator. Compact dialogs scroll within
 their own bounds.
+
+When the exercise search keyboard is open, use the round glass scroll control
+style for a crossed-out keyboard button just above the keyboard. Dismissing the
+keyboard preserves the query, filters and results. Show the scroll-return button
+again when the keyboard closes.
 
 On nested branded pages, pass the return action to the shared header.
 Show the localized Back control at the leading edge on the slogan line.

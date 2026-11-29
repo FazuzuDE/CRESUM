@@ -23,6 +23,7 @@ export default {
   'library.closeLibrary': 'Закрити бібліотеку вправ',
   'library.back': 'Назад',
   'library.close': 'Закрити',
+  'library.hideKeyboard': 'Приховати клавіатуру',
   'library.searchLabel': 'Пошук у бібліотеці вправ',
   'library.searchPlaceholder': 'Пошук вправ',
   'library.muscle': 'М’яз',

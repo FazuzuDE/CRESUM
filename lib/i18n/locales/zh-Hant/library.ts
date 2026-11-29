@@ -18,6 +18,7 @@ export default {
   'library.closeLibrary': '關閉動作資料庫',
   'library.back': '返回',
   'library.close': '關閉',
+  'library.hideKeyboard': '隱藏鍵盤',
   'library.searchLabel': '搜尋動作資料庫',
   'library.searchPlaceholder': '搜尋動作',
   'library.muscle': '肌群',
