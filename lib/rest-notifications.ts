@@ -40,11 +40,18 @@ export class RestNotifications {
         const retained = scheduled.some(
           (item) => item.identifier === identifier && item.title === title,
         );
+        let canceledObsolete = true;
         for (const item of scheduled) {
-          if (item.identifier !== identifier || item.title !== title)
+          if (revision !== this.revision) return;
+          if (item.identifier === identifier && item.title === title) continue;
+          try {
             await this.port.cancel(item.identifier);
+          } catch {
+            canceledObsolete = false;
+          }
         }
         if (
+          canceledObsolete &&
           !retained &&
           identifier &&
           deadline !== undefined &&
