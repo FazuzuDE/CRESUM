@@ -31,6 +31,20 @@ const [left, top, frontWidth, atlasHeight] =
   anatomicalAtlas.views.front.viewBox;
 const atlasWidth = frontWidth + anatomicalAtlas.views.back.viewBox[2];
 const atlasAspect = atlasWidth / atlasHeight;
+type Bounds = readonly [
+  left: number,
+  top: number,
+  width: number,
+  height: number,
+];
+const atlasBounds: Bounds = [left, top, atlasWidth, atlasHeight];
+// Paired viewports in the unchanged atlas coordinates.
+const hipBounds: Record<(typeof views)[number], Bounds> = {
+  front: [207, 375, 320, 380],
+  back: [778, 375, 320, 380],
+};
+const hipAspect = (hipBounds.front[2] * 2) / hipBounds.front[3];
+const percent = (ratio: number): `${number}%` => `${ratio * 100}%`;
 const regions = anatomicalRegions.filter((region) => region.groupId !== null);
 
 const regionsById = new Map(
@@ -39,24 +53,70 @@ const regionsById = new Map(
 
 const source = require('../assets/muscle-map/male-anatomy-v1/source.png');
 
-export function MuscleMap({
-  muscles,
-  regional,
-  selected,
-  onSelect,
-  height = muscleMapPresentation.height,
-  fullWidth = false,
-}: {
+type MuscleMapData = {
   muscles: readonly { id: MuscleId; primary: number; secondary: number }[];
   regional?: RegionalMuscleRoles;
   selected?: MuscleId;
   onSelect?: (id: MuscleId) => void;
+};
+
+export function MuscleMap({
+  height = muscleMapPresentation.height,
+  fullWidth = false,
+  focusHips = false,
+  ...data
+}: MuscleMapData & {
   height?: number;
   fullWidth?: boolean;
+  focusHips?: boolean;
+}) {
+  const s = useStyles();
+  const { t } = useLocalization();
+  const aspect = focusHips ? hipAspect : atlasAspect;
+  return (
+    <View style={[s.atlas, !fullWidth && { maxWidth: height * aspect }]}>
+      {focusHips ? (
+        <View style={s.paired} testID="muscle-hip-detail">
+          {views.map((view) => (
+            <MuscleMapCanvas
+              key={view}
+              {...data}
+              bounds={hipBounds[view]}
+              visibleViews={[view]}
+              paired
+            />
+          ))}
+        </View>
+      ) : (
+        <MuscleMapCanvas {...data} bounds={atlasBounds} visibleViews={views} />
+      )}
+      <View testID="muscle-view-labels" style={s.row}>
+        {views.map((view) => (
+          <Text key={view} style={s.label}>
+            {t(view === 'front' ? 'muscle.front' : 'muscle.back')}
+          </Text>
+        ))}
+      </View>
+    </View>
+  );
+}
+
+function MuscleMapCanvas({
+  muscles,
+  regional,
+  selected,
+  onSelect,
+  bounds,
+  visibleViews,
+  paired,
+}: MuscleMapData & {
+  bounds: Bounds;
+  visibleViews: readonly (typeof views)[number][];
+  paired?: boolean;
 }) {
   const colors = useAppColors();
   const s = useStyles();
-  const { t } = useLocalization();
+  const [x, y, width, height] = bounds;
   const instance = useId().replace(/[^a-zA-Z0-9]/g, '');
   const [ready, setReady] = useState(false);
   const highlights = [
@@ -94,12 +154,14 @@ export function MuscleMap({
         }
       : undefined;
   // Keep the visible winning projection above even neutral selectable traps.
-  const groups = projectionWins
-    ? [
-        ...anatomicalGroups.filter((g) => g.id !== 'upper-back'),
-        ...anatomicalGroups.filter((g) => g.id === 'upper-back'),
-      ]
-    : anatomicalGroups;
+  const groups = paired
+    ? anatomicalGroups.filter(({ id }) => role(id) > 0)
+    : projectionWins
+      ? [
+          ...anatomicalGroups.filter((g) => g.id !== 'upper-back'),
+          ...anatomicalGroups.filter((g) => g.id === 'upper-back'),
+        ]
+      : anatomicalGroups;
   const regionalHighlights = [
     ...(regional?.secondary.map((id) => ({ id, level: 1 as const })) ?? []),
     ...(regional?.primary.map((id) => ({ id, level: 2 as const })) ?? []),
@@ -118,62 +180,87 @@ export function MuscleMap({
     .filter(({ parent, level }) => !parent || level > role(parent));
   const overridden = new Set(regionalHighlights.map(({ patch }) => patch.id));
   const prefix = `anatomy${instance}`;
+  const regionalClips =
+    paired && groups.length === 0
+      ? new Set(
+          regionalHighlights
+            .filter(({ patch }) => visibleViews.includes(patch.view))
+            .map(({ patch }) => patch.clipId),
+        )
+      : undefined;
   // The native Image reports readiness for both fresh and cached artwork.
   return (
-    <View style={[s.atlas, !fullWidth && { maxWidth: height * atlasAspect }]}>
-      <View style={s.canvas} pointerEvents={ready ? 'auto' : 'none'}>
-        <AtlasImage
-          source={source}
-          accessible={false}
-          fadeDuration={0}
-          resizeMode="stretch"
-          onLoad={() => setReady(true)}
-          style={[s.source, !ready && s.loading]}
-        />
-        <Svg
-          width="100%"
-          height="100%"
-          viewBox={`${left} ${top} ${atlasWidth} ${atlasHeight}`}
-          preserveAspectRatio="none"
-          accessible={false}
-          opacity={ready ? 1 : 0}
-          style={StyleSheet.absoluteFill}
-        >
-          <Defs>
-            {cutout ? (
-              <Mask
-                id={`${prefix}role-occlusion`}
-                testID="anatomical-role-occlusion-back"
-                maskUnits="userSpaceOnUse"
-                maskContentUnits="userSpaceOnUse"
-                maskType="luminance"
+    <View
+      style={[
+        s.canvas,
+        paired ? s.panel : s.fullCanvas,
+        { aspectRatio: width / height },
+      ]}
+      pointerEvents={ready ? 'auto' : 'none'}
+    >
+      <AtlasImage
+        source={source}
+        accessible={false}
+        fadeDuration={0}
+        resizeMode="stretch"
+        onLoad={() => setReady(true)}
+        style={[
+          s.source,
+          {
+            left: percent(-x / width),
+            top: percent(-y / height),
+            width: percent(sourceWidth / width),
+            height: percent(sourceHeight / height),
+          },
+          !ready && s.loading,
+        ]}
+      />
+      <Svg
+        width="100%"
+        height="100%"
+        viewBox={bounds.join(' ')}
+        preserveAspectRatio="none"
+        accessible={false}
+        opacity={ready ? 1 : 0}
+        style={StyleSheet.absoluteFill}
+      >
+        <Defs>
+          {cutout ? (
+            <Mask
+              id={`${prefix}role-occlusion`}
+              testID="anatomical-role-occlusion-back"
+              maskUnits="userSpaceOnUse"
+              maskContentUnits="userSpaceOnUse"
+              maskType="luminance"
+              x={0}
+              y={0}
+              width={sourceWidth}
+              height={sourceHeight}
+            >
+              <Rect
                 x={0}
                 y={0}
                 width={sourceWidth}
                 height={sourceHeight}
-              >
-                <Rect
-                  x={0}
-                  y={0}
-                  width={sourceWidth}
-                  height={sourceHeight}
-                  fill="white"
-                />
-                {regions
-                  .filter(
-                    (r) => r.view === 'back' && r.groupId === cutout.occluder,
-                  )
-                  .map((r) => (
-                    <Path
-                      key={r.id}
-                      d={r.path}
-                      transform={r.transform || undefined}
-                      fill="black"
-                    />
-                  ))}
-              </Mask>
-            ) : null}
-            {anatomicalAtlas.clips.map((clip) => (
+                fill="white"
+              />
+              {regions
+                .filter(
+                  (r) => r.view === 'back' && r.groupId === cutout.occluder,
+                )
+                .map((r) => (
+                  <Path
+                    key={r.id}
+                    d={r.path}
+                    transform={r.transform || undefined}
+                    fill="black"
+                  />
+                ))}
+            </Mask>
+          ) : null}
+          {anatomicalAtlas.clips
+            .filter((clip) => !regionalClips || regionalClips.has(clip.id))
+            .map((clip) => (
               <Mask
                 key={clip.id}
                 id={`${prefix}${clip.id}`}
@@ -194,111 +281,92 @@ export function MuscleMap({
                 />
               </Mask>
             ))}
-            {regions
-              .filter((r) => r.partitionPath)
-              .map((r) => (
-                <ClipPath key={r.id} id={`${prefix}${r.id}`}>
-                  <Path d={r.partitionPath!} />
-                </ClipPath>
-              ))}
-          </Defs>
-          {views.map((view) => (
-            <G key={view}>
-              {groups.map((group) => {
-                const parts = regions.filter(
-                  (r) =>
-                    r.view === view &&
-                    r.groupId === group.id &&
-                    !overridden.has(r.id),
-                );
-                if (!parts.length) return null;
-                const highlight = highlights[role(group.id)];
-                return (
-                  <G
-                    key={group.id}
-                    testID={`anatomical-group-${view}-${group.id}`}
-                    opacity={highlight.opacity}
-                    mask={
-                      view === 'back' && cutout?.occluded === group.id
-                        ? `url(#${prefix}role-occlusion)`
-                        : undefined
-                    }
-                  >
-                    {parts.map((r) => (
-                      <G
-                        key={r.id}
-                        mask={
-                          r.clipId ? `url(#${prefix}${r.clipId})` : undefined
+          {regions
+            .filter((r) => !regionalClips && r.partitionPath)
+            .map((r) => (
+              <ClipPath key={r.id} id={`${prefix}${r.id}`}>
+                <Path d={r.partitionPath!} />
+              </ClipPath>
+            ))}
+        </Defs>
+        {visibleViews.map((view) => (
+          <G key={view}>
+            {groups.map((group) => {
+              const parts = regions.filter(
+                (r) =>
+                  r.view === view &&
+                  r.groupId === group.id &&
+                  !overridden.has(r.id),
+              );
+              if (!parts.length) return null;
+              const highlight = highlights[role(group.id)];
+              return (
+                <G
+                  key={group.id}
+                  testID={`anatomical-group-${view}-${group.id}`}
+                  opacity={highlight.opacity}
+                  mask={
+                    view === 'back' && cutout?.occluded === group.id
+                      ? `url(#${prefix}role-occlusion)`
+                      : undefined
+                  }
+                >
+                  {parts.map((r) => (
+                    <G
+                      key={r.id}
+                      mask={r.clipId ? `url(#${prefix}${r.clipId})` : undefined}
+                    >
+                      <Path
+                        testID={`anatomical-region-${r.id}`}
+                        d={r.path}
+                        transform={r.transform || undefined}
+                        clipPath={
+                          r.partitionPath ? `url(#${prefix}${r.id})` : undefined
                         }
-                      >
-                        <Path
-                          testID={`anatomical-region-${r.id}`}
-                          d={r.path}
-                          transform={r.transform || undefined}
-                          clipPath={
-                            r.partitionPath
-                              ? `url(#${prefix}${r.id})`
-                              : undefined
-                          }
-                          fill={highlight.fill}
-                          onPress={
-                            onSelect ? () => onSelect(group.id) : undefined
-                          }
-                        />
-                      </G>
-                    ))}
-                  </G>
-                );
-              })}
-              {regionalHighlights
-                .filter(({ patch }) => patch.view === view)
-                .map(({ patch, parent, level }) => (
-                  <Path
-                    key={patch.id}
-                    testID={`anatomical-region-${patch.id}`}
-                    d={patch.path}
-                    transform={patch.transform || undefined}
-                    mask={
-                      patch.clipId
-                        ? `url(#${prefix}${patch.clipId})`
-                        : undefined
-                    }
-                    fill={highlights[level].fill}
-                    opacity={highlights[level].opacity}
-                    onPress={
-                      parent && onSelect ? () => onSelect(parent) : undefined
-                    }
-                  />
-                ))}
-            </G>
-          ))}
-        </Svg>
-      </View>
-      <View testID="muscle-view-labels" style={s.row}>
-        {views.map((view) => (
-          <Text key={view} style={s.label}>
-            {t(view === 'front' ? 'muscle.front' : 'muscle.back')}
-          </Text>
+                        fill={highlight.fill}
+                        onPress={
+                          onSelect ? () => onSelect(group.id) : undefined
+                        }
+                      />
+                    </G>
+                  ))}
+                </G>
+              );
+            })}
+            {regionalHighlights
+              .filter(({ patch }) => patch.view === view)
+              .map(({ patch, parent, level }) => (
+                <Path
+                  key={patch.id}
+                  testID={`anatomical-region-${patch.id}`}
+                  d={patch.path}
+                  transform={patch.transform || undefined}
+                  mask={
+                    patch.clipId ? `url(#${prefix}${patch.clipId})` : undefined
+                  }
+                  fill={highlights[level].fill}
+                  opacity={highlights[level].opacity}
+                  onPress={
+                    parent && onSelect ? () => onSelect(parent) : undefined
+                  }
+                />
+              ))}
+          </G>
         ))}
-      </View>
+      </Svg>
     </View>
   );
 }
 const useStyles = createThemedStyles((colors) => ({
   atlas: { alignSelf: 'center', width: '100%' },
   canvas: {
-    width: '100%',
-    aspectRatio: atlasAspect,
     direction: 'ltr',
     overflow: 'hidden',
   },
-  source: {
-    position: 'absolute',
-    left: `${(-left / atlasWidth) * 100}%`,
-    top: `${(-top / atlasHeight) * 100}%`,
-    width: `${(sourceWidth / atlasWidth) * 100}%`,
-    height: `${(sourceHeight / atlasHeight) * 100}%`,
-  },
+  paired: { direction: 'ltr', flexDirection: 'row', gap: spacing.xxs },
+  panel: { flex: 1 },
+  fullCanvas: { width: '100%' },
+  source: { position: 'absolute' },
   loading: { opacity: 0 },
   row: { direction: 'ltr', flexDirection: 'row', paddingTop: spacing.xxs },
   label: {
