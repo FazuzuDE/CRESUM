@@ -78,7 +78,8 @@ export function useScrollReturn(
         target > 1 &&
         target !== endJump.current
       ) {
-        jumpToMeasuredEnd(target, !reducedMotion.current);
+        // Do not restart a smooth animation on every newly rendered batch.
+        jumpToMeasuredEnd(target, false);
       }
     },
     cancelEndJump,

@@ -241,8 +241,8 @@ it('keeps the down arrow headed to the final row as the virtualized list measure
     expect(jump).toHaveBeenLastCalledWith({ offset: 1000, animated: true });
     act(() => list.props.onContentSizeChange(320, 3900));
     act(() => list.props.onContentSizeChange(320, 9900));
-    expect(jump).toHaveBeenNthCalledWith(2, { offset: 3500, animated: true });
-    expect(jump).toHaveBeenNthCalledWith(3, { offset: 9500, animated: true });
+    expect(jump).toHaveBeenNthCalledWith(2, { offset: 3500, animated: false });
+    expect(jump).toHaveBeenNthCalledWith(3, { offset: 9500, animated: false });
     act(() => list.props.onScrollBeginDrag({}));
     act(() => list.props.onContentSizeChange(320, 10100));
     expect(jump).toHaveBeenCalledTimes(3);
