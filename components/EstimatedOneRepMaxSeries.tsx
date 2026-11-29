@@ -148,6 +148,7 @@ export function EstimatedOneRepMaxSeries({ points, period, now }: Props) {
       >
         <SafeAreaView edges={['top', 'left', 'right']} style={s.sheet}>
           <BrandHeader
+            backdropInset={spacing.md}
             back={{
               accessibilityLabel: t('series.close'),
               onPress: () => setAllOpen(false),

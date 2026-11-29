@@ -344,6 +344,7 @@ function LoggedExerciseSets({
     >
       <SafeAreaView edges={['top', 'left', 'right']} style={s.sheet}>
         <BrandHeader
+          backdropInset={spacing.md}
           back={{ accessibilityLabel: t('stats.backA11y'), onPress: onClose }}
         />
         <AppScrollView

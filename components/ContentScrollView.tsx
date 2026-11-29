@@ -6,7 +6,12 @@ import {
   type ReactElement,
   type ReactNode,
 } from 'react';
-import { ScrollView, StyleSheet, type ScrollViewProps } from 'react-native';
+import {
+  Platform,
+  ScrollView,
+  StyleSheet,
+  type ScrollViewProps,
+} from 'react-native';
 import {
   GestureDetector,
   useNativeGesture,
@@ -68,8 +73,9 @@ export const ContentScrollView = forwardRef<
     ? StyleSheet.flatten(contentContainerStyle)?.flexGrow
     : undefined;
   const canScroll = scrollEnabled !== false && !fits;
+  const Scroll = horizontal ? ScrollView : BackSwipeScrollView;
   const scrollView = (
-    <ScrollView
+    <Scroll
       {...props}
       ref={ref}
       contentInsetAdjustmentBehavior={
@@ -105,7 +111,7 @@ export const ContentScrollView = forwardRef<
       ) : (
         children
       )}
-    </ScrollView>
+    </Scroll>
   );
   const scroll = horizontal ? (
     <HorizontalScrollGesture enabled={canScroll}>
@@ -138,7 +144,16 @@ export const ContentScrollView = forwardRef<
       >
         <BrandHeaderBackdrop />
         <HeaderBackdropProvided.Provider value>
-          {fixedHeader}
+          <SafeAreaView
+            edges={
+              requestedEdges?.filter(
+                (edge) => edge === 'left' || edge === 'right',
+              ) ?? []
+            }
+            pointerEvents="box-none"
+          >
+            {fixedHeader}
+          </SafeAreaView>
         </HeaderBackdropProvided.Provider>
       </SafeAreaView>
     </BackSwipeBoundary>
@@ -165,6 +180,25 @@ function SlidingTabContent({
     </Animated.View>
   );
 }
+
+export const BackSwipeScrollView = forwardRef<
+  ComponentRef<typeof ScrollView>,
+  ScrollViewProps
+>(function BackSwipeScrollView(props, ref) {
+  const back = useBackSwipeGesture();
+  // The native scroll pan must coexist with Back until the direction is clear.
+  const scroll = useNativeGesture({
+    enabled: Boolean(back) && props.scrollEnabled !== false,
+    simultaneousWith: back,
+    delaysChildPressedState: false,
+  });
+  const view = <ScrollView {...props} ref={ref} />;
+  return Platform.OS === 'ios' || Platform.OS === 'android' ? (
+    <GestureDetector gesture={scroll}>{view}</GestureDetector>
+  ) : (
+    view
+  );
+});
 
 function HorizontalScrollGesture({
   enabled,

@@ -8,7 +8,10 @@ import { withTiming } from 'react-native-reanimated';
 import { AppScrollView } from '../../components/AppScrollView';
 import { AppButton } from '../../components/AppButton';
 import { AppSlider } from '../../components/AppSlider';
-import { ContentScrollView } from '../../components/ContentScrollView';
+import {
+  BackSwipeScrollView,
+  ContentScrollView,
+} from '../../components/ContentScrollView';
 import { BrandHeader } from '../../components/BrandHeader';
 import { ExerciseLibrary } from '../../components/ExerciseLibrary';
 import { ExerciseTechnique } from '../../components/ExerciseTechnique';
@@ -37,8 +40,12 @@ jest.mock('expo-blur', () => ({
 }));
 
 function gestures(view: ReturnType<typeof create>) {
+  const verticalScrolls = view.root
+    .findAllByType(BackSwipeScrollView)
+    .flatMap((node: any) => node.findAllByType(GestureDetector).slice(0, 1));
   return view.root
     .findAllByType(GestureDetector)
+    .filter((node: any) => !verticalScrolls.includes(node))
     .filter((node: { props: { gesture?: unknown } }) => node.props.gesture)
     .map((node: { props: { gesture: PanGesture } }) => node.props.gesture);
 }
@@ -387,6 +394,12 @@ it('closes the exercise card before leaving the library and preserves search', (
       <ExerciseLibrary visible presentation="page" onClose={onClose} />,
     );
   });
+  const verticalScroll = view.root
+    .findByType(BackSwipeScrollView)
+    .findByType(GestureDetector).props.gesture;
+  expect(verticalScroll.gestureRelations.simultaneousHandlers).toContain(
+    gestures(view)[0].handlerTag,
+  );
   const query = 'barbell bench press';
   act(() => view.root.findByType(TextInput).props.onChangeText(query));
   const row = view.root.find(
