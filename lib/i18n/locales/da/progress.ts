@@ -1,4 +1,16 @@
 export default {
+  'catalog.muscle.gluteus-medius': 'Mellemste sædemuskel',
+  'catalog.muscle.gluteus-minimus': 'Lille sædemuskel',
+  'catalog.muscle.tensor-fasciae-latae': 'Spænderen af lårets brede fascie',
+  'catalog.muscle.gluteus-maximus-upper': 'Øvre fibre af den store sædemuskel',
+  'muscle.action.gluteus-medius':
+    'Fører låret ud til siden og hjælper med at stabilisere bækkenet.',
+  'muscle.action.gluteus-minimus':
+    'Hjælper med at føre låret ud til siden og stabilisere hoften. Den ligger under den mellemste sædemuskel.',
+  'muscle.action.tensor-fasciae-latae':
+    'Hjælper med at føre låret ud til siden. Kortet viser det synlige område øverst på forsiden og ydersiden af låret.',
+  'muscle.action.gluteus-maximus-upper':
+    'Kan hjælpe med at føre låret ud til siden. Overflademodellen viser hele musklen uden en særskilt afgrænsning af disse fibre.',
   'muscle.guideExample': 'Eksempel på et færdigt sæt',
   'muscle.guideNoSets': 'Gråt betyder, at der ikke er registreret sæt',
   'muscle.guideCount':

@@ -15,11 +15,13 @@ import Svg, {
   G,
   Rect,
 } from 'react-native-svg';
+import type { RegionalMuscleRoles } from '@/lib/exercise-muscle-roles';
 import type { MuscleId } from '@/lib/exercise-taxonomy';
 import {
   anatomicalAtlas,
   anatomicalGroups,
   anatomicalRegions,
+  regionalAnatomicalPatches,
 } from '@/lib/anatomical-muscle-map';
 import { spacing, typography, muscleMapPresentation } from '@/lib/theme';
 
@@ -31,16 +33,22 @@ const atlasWidth = frontWidth + anatomicalAtlas.views.back.viewBox[2];
 const atlasAspect = atlasWidth / atlasHeight;
 const regions = anatomicalRegions.filter((region) => region.groupId !== null);
 
+const regionsById = new Map(
+  anatomicalRegions.map((region) => [region.id, region]),
+);
+
 const source = require('../assets/muscle-map/male-anatomy-v1/source.png');
 
 export function MuscleMap({
   muscles,
+  regional,
   selected,
   onSelect,
   height = muscleMapPresentation.height,
   fullWidth = false,
 }: {
   muscles: readonly { id: MuscleId; primary: number; secondary: number }[];
+  regional?: RegionalMuscleRoles;
   selected?: MuscleId;
   onSelect?: (id: MuscleId) => void;
   height?: number;
@@ -67,8 +75,12 @@ export function MuscleMap({
     },
   ] as const;
   const role = (id: MuscleId) => {
-    if (selected === id) return 3;
     const value = muscles.find((m) => m.id === id);
+    if (
+      selected === id &&
+      (id !== 'glutes' || !regional || value?.primary || value?.secondary)
+    )
+      return 3;
     return value?.primary ? 2 : value?.secondary ? 1 : 0;
   };
   const upperRole = role('upper-back'),
@@ -88,6 +100,23 @@ export function MuscleMap({
         ...anatomicalGroups.filter((g) => g.id === 'upper-back'),
       ]
     : anatomicalGroups;
+  const regionalHighlights = [
+    ...(regional?.secondary.map((id) => ({ id, level: 1 as const })) ?? []),
+    ...(regional?.primary.map((id) => ({ id, level: 2 as const })) ?? []),
+  ]
+    .flatMap(({ id, level }) =>
+      regionalAnatomicalPatches[id].map((patchId) => {
+        const patch = regionsById.get(patchId)!;
+        const parent = patch.groupId;
+        return {
+          patch,
+          parent,
+          level: parent && selected === parent ? (3 as const) : level,
+        };
+      }),
+    )
+    .filter(({ parent, level }) => !parent || level > role(parent));
+  const overridden = new Set(regionalHighlights.map(({ patch }) => patch.id));
   const prefix = `anatomy${instance}`;
   // The native Image reports readiness for both fresh and cached artwork.
   return (
@@ -176,7 +205,10 @@ export function MuscleMap({
             <G key={view}>
               {groups.map((group) => {
                 const parts = regions.filter(
-                  (r) => r.view === view && r.groupId === group.id,
+                  (r) =>
+                    r.view === view &&
+                    r.groupId === group.id &&
+                    !overridden.has(r.id),
                 );
                 if (!parts.length) return null;
                 const highlight = highlights[role(group.id)];
@@ -217,6 +249,26 @@ export function MuscleMap({
                   </G>
                 );
               })}
+              {regionalHighlights
+                .filter(({ patch }) => patch.view === view)
+                .map(({ patch, parent, level }) => (
+                  <Path
+                    key={patch.id}
+                    testID={`anatomical-region-${patch.id}`}
+                    d={patch.path}
+                    transform={patch.transform || undefined}
+                    mask={
+                      patch.clipId
+                        ? `url(#${prefix}${patch.clipId})`
+                        : undefined
+                    }
+                    fill={highlights[level].fill}
+                    opacity={highlights[level].opacity}
+                    onPress={
+                      parent && onSelect ? () => onSelect(parent) : undefined
+                    }
+                  />
+                ))}
             </G>
           ))}
         </Svg>

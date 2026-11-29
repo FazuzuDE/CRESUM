@@ -1,3 +1,4 @@
+import type { AnatomicalMuscleId } from './exercise-muscle-roles';
 import { findExercise } from './exercise-library';
 import { muscleTaxonomy } from './exercise-taxonomy';
 import { filterProgressWorkouts } from './progress-periods';
@@ -52,6 +53,10 @@ export function projectMuscleParticipation(
     secondary: 0,
     sets: [] as ParticipationSet[],
   }));
+  const groupMap = new Map(
+    muscleTaxonomy.map(({ id }) => [id, { id, primary: 0, secondary: 0 }]),
+  );
+  const regionalMap = new Map<AnatomicalMuscleId, ParticipationSet['role']>();
   let totalSets = 0;
   let unmappedSets = 0;
   for (const session of sessions) {
@@ -70,6 +75,12 @@ export function projectMuscleParticipation(
           unmappedSets++;
           return;
         }
+        if (catalog.regionalMuscles) {
+          for (const id of catalog.regionalMuscles.secondary)
+            if (!regionalMap.has(id)) regionalMap.set(id, 'secondary');
+          for (const id of catalog.regionalMuscles.primary)
+            regionalMap.set(id, 'primary');
+        }
         for (const muscle of muscles) {
           const role = catalog.primaryMuscles.includes(muscle.id)
             ? 'primary'
@@ -78,6 +89,7 @@ export function projectMuscleParticipation(
               : undefined;
           if (!role) continue;
           muscle[role]++;
+          if (!catalog.regionalMuscles) groupMap.get(muscle.id)![role]++;
           muscle.sets.push({
             workoutId: session.id,
             workoutName: session.name,
@@ -98,6 +110,17 @@ export function projectMuscleParticipation(
   }
   return {
     muscles,
+    mapMuscles: [...groupMap.values()],
+    regional: regionalMap.size
+      ? {
+          primary: [...regionalMap.keys()].filter(
+            (id) => regionalMap.get(id) === 'primary',
+          ),
+          secondary: [...regionalMap.keys()].filter(
+            (id) => regionalMap.get(id) === 'secondary',
+          ),
+        }
+      : undefined,
     totalSets,
     unmappedSets,
     context:

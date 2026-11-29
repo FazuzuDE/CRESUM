@@ -204,3 +204,20 @@ it.each(muscleTaxonomy)(
     act(() => view.unmount());
   },
 );
+
+it('shows all four names and explains the two unavailable surface regions', () => {
+  let v: any;
+  act(() => {
+    v = create(
+      <ExerciseMuscles exercise={findExercise('machine-hip-abduction')!} />,
+    );
+  });
+  expect(copy(v)).toContain('Gluteus medius · Gluteus minimus');
+  expect(copy(v)).toContain(
+    'Tensor fasciae latae · Upper fibers of gluteus maximus',
+  );
+  press(v, 'Muscle details for Seated Hip Abduction (Machine)');
+  expect(copy(v)).toContain('lies beneath the gluteus medius');
+  expect(copy(v)).toContain('without a separate boundary for these fibers');
+  act(() => v.unmount());
+});

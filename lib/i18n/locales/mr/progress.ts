@@ -1,4 +1,16 @@
 export default {
+  'catalog.muscle.gluteus-medius': 'मध्यम नितंब स्नायू',
+  'catalog.muscle.gluteus-minimus': 'लहान नितंब स्नायू',
+  'catalog.muscle.tensor-fasciae-latae': 'मांडीच्या रुंद प्रावरणीला ताण देणारा स्नायू',
+  'catalog.muscle.gluteus-maximus-upper': 'मोठ्या नितंब स्नायूचे वरचे तंतू',
+  'muscle.action.gluteus-medius':
+    'मांडी बाजूला नेतो आणि ओटीपोटाचा अस्थिवलय स्थिर ठेवण्यास मदत करतो.',
+  'muscle.action.gluteus-minimus':
+    'मांडी बाजूला नेण्यास आणि खुब्याचा सांधा स्थिर ठेवण्यास मदत करतो. तो मध्यम नितंब स्नायूखाली असतो.',
+  'muscle.action.tensor-fasciae-latae':
+    'मांडी बाजूला नेण्यास मदत करतो. नकाशात मांडीच्या वरच्या, पुढील बाहेरील बाजूचा दिसणारा भाग दाखवला आहे.',
+  'muscle.action.gluteus-maximus-upper':
+    'मांडी बाजूला नेण्यास मदत करू शकतात. पृष्ठीय प्रतिमेत संपूर्ण स्नायू दिसतो, या तंतूंची स्वतंत्र सीमा दिसत नाही.',
   'muscle.guideExample': 'पूर्ण केलेल्या एका सेटचे उदाहरण',
   'muscle.guideNoSets': 'करडा रंग म्हणजे सेट नोंदलेले नाहीत',
   'muscle.guideCount':

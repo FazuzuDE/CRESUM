@@ -1,4 +1,17 @@
 export default {
+  'catalog.muscle.gluteus-medius': 'درمیانی سرینی عضلہ',
+  'catalog.muscle.gluteus-minimus': 'چھوٹا سرینی عضلہ',
+  'catalog.muscle.tensor-fasciae-latae':
+    'ران کی چوڑی فاشیا کو تناؤ دینے والا عضلہ',
+  'catalog.muscle.gluteus-maximus-upper': 'بڑے سرینی عضلے کے اوپری ریشے',
+  'muscle.action.gluteus-medius':
+    'ران کو باہر کی طرف لے جاتا ہے اور حوض کو مستحکم رکھنے میں مدد دیتا ہے۔',
+  'muscle.action.gluteus-minimus':
+    'ران کو باہر لے جانے اور کولہے کے جوڑ کو مستحکم رکھنے میں مدد دیتا ہے۔ یہ درمیانی سرینی عضلے کے نیچے ہے۔',
+  'muscle.action.tensor-fasciae-latae':
+    'ران کو باہر لے جانے میں مدد دیتا ہے۔ نقشہ ران کے اوپری اگلے بیرونی حصے میں اس کا نظر آنے والا علاقہ دکھاتا ہے۔',
+  'muscle.action.gluteus-maximus-upper':
+    'ران کو باہر لے جانے میں مدد دے سکتے ہیں۔ سطحی ماڈل مکمل عضلہ دکھاتا ہے اور ان ریشوں کی الگ حد نہیں دکھاتا۔',
   'muscle.guideExample': 'ایک مکمل سیٹ کی مثال',
   'muscle.guideNoSets': 'سرمئی رنگ بتاتا ہے کہ کوئی سیٹ درج نہیں',
   'muscle.guideCount':

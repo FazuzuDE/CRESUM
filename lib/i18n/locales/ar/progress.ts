@@ -1,4 +1,17 @@
 export default {
+  'catalog.muscle.gluteus-medius': 'العضلة الألوية المتوسطة',
+  'catalog.muscle.gluteus-minimus': 'العضلة الألوية الصغرى',
+  'catalog.muscle.tensor-fasciae-latae': 'العضلة الموترة للفافة العريضة',
+  'catalog.muscle.gluteus-maximus-upper':
+    'الألياف العلوية للعضلة الألوية الكبرى',
+  'muscle.action.gluteus-medius':
+    'تُبعد الفخذ إلى الخارج وتساعد على تثبيت الحوض.',
+  'muscle.action.gluteus-minimus':
+    'تساعد على إبعاد الفخذ وتثبيت مفصل الورك. تقع تحت العضلة الألوية المتوسطة.',
+  'muscle.action.tensor-fasciae-latae':
+    'تساعد على إبعاد الفخذ. تُظهر الخريطة الجزء المرئي أعلى الناحية الأمامية الوحشية من الفخذ.',
+  'muscle.action.gluteus-maximus-upper':
+    'قد تساعد على إبعاد الفخذ. يُظهر النموذج السطحي العضلة كاملة من دون تحديد مستقل لهذه الألياف.',
   'muscle.guideExample': 'مثال على مجموعة مكتملة واحدة',
   'muscle.guideNoSets': 'يشير اللون الرمادي إلى عدم وجود مجموعات مسجلة',
   'muscle.guideCount':

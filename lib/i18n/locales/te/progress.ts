@@ -1,4 +1,16 @@
 export default {
+  'catalog.muscle.gluteus-medius': 'మధ్య పిరుదు కండరం',
+  'catalog.muscle.gluteus-minimus': 'చిన్న పిరుదు కండరం',
+  'catalog.muscle.tensor-fasciae-latae': 'తొడ వెడల్పాటి కండరపొరను బిగించే కండరం',
+  'catalog.muscle.gluteus-maximus-upper': 'పెద్ద పిరుదు కండరం పైభాగపు తంతువులు',
+  'muscle.action.gluteus-medius':
+    'తొడను పక్కకు కదిలిస్తుంది, కటి ప్రాంతాన్ని స్థిరంగా ఉంచడంలో సహాయపడుతుంది.',
+  'muscle.action.gluteus-minimus':
+    'తొడను పక్కకు కదిలించడంలో, తుంటి కీలును స్థిరంగా ఉంచడంలో సహాయపడుతుంది. ఇది మధ్య పిరుదు కండరం కింద ఉంటుంది.',
+  'muscle.action.tensor-fasciae-latae':
+    'తొడను పక్కకు కదిలించడంలో సహాయపడుతుంది. పటంలో తొడ పైభాగంలో ముందు-బయటి వైపు కనిపించే భాగాన్ని చూపించారు.',
+  'muscle.action.gluteus-maximus-upper':
+    'తొడను పక్కకు కదిలించడంలో తోడ్పడవచ్చు. ఉపరితల నమూనాలో కండరం మొత్తం కనిపిస్తుంది. ఈ తంతువులకు ప్రత్యేక సరిహద్దు లేదు.',
   'muscle.guideExample': 'పూర్తయిన ఒక సెట్ ఉదాహరణ',
   'muscle.guideNoSets': 'బూడిద రంగు అంటే సెట్లు నమోదు కాలేదు',
   'muscle.guideCount':

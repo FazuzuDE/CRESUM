@@ -3,9 +3,10 @@ import { createThemedStyles } from './AppThemeProvider';
 import { GlassCard } from './GlassCard';
 import { AppButton } from './AppButton';
 import { useLocalization } from './LocalizationProvider';
-import { catalogLabel } from '@/lib/i18n/catalog';
+import { catalogLabel, exerciseMuscleLabel } from '@/lib/i18n/catalog';
 import { findExercise } from '@/lib/exercise-library';
-import { muscleLabel, type MuscleId } from '@/lib/exercise-taxonomy';
+import type { MuscleId } from '@/lib/exercise-taxonomy';
+import type { ExerciseMuscleId } from '@/lib/exercise-muscle-roles';
 import { spacing, typography } from '@/lib/theme';
 import type { LibraryExercise } from '@/lib/workout-model';
 
@@ -34,19 +35,21 @@ export function MuscleFunction({
   showName,
   onExample,
 }: {
-  id: MuscleId;
+  id: ExerciseMuscleId;
   showName?: boolean;
   onExample?: (exercise: LibraryExercise) => void;
 }) {
   const s = useStyles();
   const { locale, t } = useLocalization();
-  const exercise = onExample ? findExercise(examples[id]) : undefined;
+  const exampleId =
+    onExample && Object.hasOwn(examples, id)
+      ? examples[id as MuscleId]
+      : undefined;
+  const exercise = exampleId ? findExercise(exampleId) : undefined;
   return (
     <GlassCard style={s.card}>
       <Text style={s.title} accessibilityRole="header">
-        {showName
-          ? catalogLabel(locale, 'muscle', id, muscleLabel(id))
-          : t('muscle.function')}
+        {showName ? exerciseMuscleLabel(locale, id) : t('muscle.function')}
       </Text>
       <Text style={s.copy}>{t(`muscle.action.${id}`)}</Text>
       {exercise && onExample ? (

@@ -1,4 +1,16 @@
 export default {
+  'catalog.muscle.gluteus-medius': 'Glúteo medio',
+  'catalog.muscle.gluteus-minimus': 'Glúteo menor',
+  'catalog.muscle.tensor-fasciae-latae': 'Tensor de la fascia lata',
+  'catalog.muscle.gluteus-maximus-upper': 'Fibras superiores del glúteo mayor',
+  'muscle.action.gluteus-medius':
+    'Separa el muslo hacia fuera y ayuda a estabilizar la pelvis.',
+  'muscle.action.gluteus-minimus':
+    'Ayuda a separar el muslo y a estabilizar la cadera. Está debajo del glúteo medio.',
+  'muscle.action.tensor-fasciae-latae':
+    'Ayuda a separar el muslo. El mapa muestra la parte visible en la región anterolateral superior del muslo.',
+  'muscle.action.gluteus-maximus-upper':
+    'Pueden ayudar a separar el muslo. El modelo superficial muestra el músculo completo sin delimitar estas fibras.',
   'muscle.guideExample': 'Ejemplo de una serie completada',
   'muscle.guideNoSets': 'El gris indica que no hay series registradas',
   'muscle.guideCount':

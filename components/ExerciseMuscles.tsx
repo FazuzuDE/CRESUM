@@ -12,14 +12,17 @@ import { useState } from 'react';
 import { Pressable, StyleSheet, View, useWindowDimensions } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
+import { muscleTaxonomy } from '@/lib/exercise-taxonomy';
 import {
-  muscleTaxonomy,
-  muscleLabel,
-  type MuscleId,
-} from '@/lib/exercise-taxonomy';
-import { anatomicalMissingGroups } from '@/lib/anatomical-muscle-map';
+  anatomicalMissingGroups,
+  regionalAnatomicalPatches,
+} from '@/lib/anatomical-muscle-map';
+import {
+  exerciseMuscleRoles,
+  type ExerciseMuscleId,
+} from '@/lib/exercise-muscle-roles';
 import type { LibraryExercise } from '@/lib/workout-model';
-import { catalogLabel } from '@/lib/i18n/catalog';
+import { catalogLabel, exerciseMuscleLabel } from '@/lib/i18n/catalog';
 import {
   muscleMapPresentation,
   radius,
@@ -44,35 +47,40 @@ export function ExerciseMuscles({ exercise }: { exercise: LibraryExercise }) {
     width < muscleMapPresentation.compactStackWidth ||
     fontScale > muscleMapPresentation.compactStackFontScale;
   const name = catalogLabel(locale, 'exercise', exercise.id, exercise.name);
-  const label = (id: MuscleId) =>
-    catalogLabel(locale, 'muscle', id, muscleLabel(id));
-  const names = (ids: readonly MuscleId[]) =>
-    ids.map(label).join(' · ') || t('exerciseMuscles.none');
-  const muscles = muscleTaxonomy.map(({ id }) => ({
-    id,
-    primary: Number(exercise.primaryMuscles.includes(id)),
-    secondary: Number(exercise.secondaryMuscles.includes(id)),
-  }));
-  const involved = [
-    ...new Set([...exercise.primaryMuscles, ...exercise.secondaryMuscles]),
-  ];
-  const missing = anatomicalMissingGroups
-    .filter(({ id }) => involved.includes(id))
-    .map(({ id }) => id);
+  const { primary, secondary } = exerciseMuscleRoles(exercise);
+  const names = (ids: readonly ExerciseMuscleId[]) =>
+    ids.map((id) => exerciseMuscleLabel(locale, id)).join(' · ') ||
+    t('exerciseMuscles.none');
+  const regional = exercise.regionalMuscles;
+  const muscles = regional
+    ? []
+    : muscleTaxonomy.map(({ id }) => ({
+        id,
+        primary: Number(exercise.primaryMuscles.includes(id)),
+        secondary: Number(exercise.secondaryMuscles.includes(id)),
+      }));
+  const involved = [...new Set([...primary, ...secondary])];
+  const missing = regional
+    ? [...regional.primary, ...regional.secondary].filter(
+        (id) => !regionalAnatomicalPatches[id].length,
+      )
+    : anatomicalMissingGroups
+        .filter(({ id }) => involved.includes(id))
+        .map(({ id }) => id);
   const roles = () => (
     <View style={s.roles}>
       <View style={s.role}>
         <View style={[s.dot, { backgroundColor: colors.musclePrimary }]} />
         <View style={s.copy}>
           <Text style={s.roleTitle}>{t('muscle.primary')}</Text>
-          <Text style={s.body}>{names(exercise.primaryMuscles)}</Text>
+          <Text style={s.body}>{names(primary)}</Text>
         </View>
       </View>
       <View style={s.role}>
         <View style={[s.dot, { backgroundColor: colors.muscleSecondary }]} />
         <View style={s.copy}>
           <Text style={s.roleTitle}>{t('muscle.secondary')}</Text>
-          <Text style={s.body}>{names(exercise.secondaryMuscles)}</Text>
+          <Text style={s.body}>{names(secondary)}</Text>
         </View>
       </View>
     </View>
@@ -115,6 +123,7 @@ export function ExerciseMuscles({ exercise }: { exercise: LibraryExercise }) {
         >
           <MuscleMap
             muscles={muscles}
+            regional={regional}
             height={muscleMapPresentation.compactHeight}
           />
         </View>
@@ -171,6 +180,7 @@ export function ExerciseMuscles({ exercise }: { exercise: LibraryExercise }) {
               >
                 <MuscleMap
                   muscles={muscles}
+                  regional={regional}
                   height={muscleMapPresentation.height}
                 />
               </View>

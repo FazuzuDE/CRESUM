@@ -52,7 +52,7 @@ export const movementPatterns = [
 
 export type MovementPatternId = (typeof movementPatterns)[number];
 
-export const muscleLabel = (id: MuscleId): string =>
+export const muscleLabel = (id: string): string =>
   muscleTaxonomy.find((item) => item.id === id)?.label ?? id;
 
 export const equipmentLabel = (id: EquipmentId): string =>

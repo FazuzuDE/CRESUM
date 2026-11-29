@@ -342,6 +342,12 @@ History, without percentages or measured activation/recovery claims. Retain
 text for unmapped groups and explain relevant coverage limits. All copy is
 bundled in EN/RU/DE/FR. See the exercise-muscle-card design specification.
 
+The seated machine hip abduction card uses the exact muscle roles from the
+catalog. Its map highlights the visible paired gluteus medius and tensor
+fasciae latae surfaces. Details explain the deeper gluteus minimus and the
+upper gluteus maximus fibers. Progress retains one Primary Glutes count per
+completed set. See [evidence and atlas coverage](MUSCLE_REGIONAL_MAPPING.md#seated-machine-hip-abduction--2026-11-29).
+
 ### Technique source dates — correction prepared 2026-10-27
 
 The Sources disclosure shows each reference's authored `checkedOn` date beside

@@ -1,3 +1,4 @@
+import type { RegionalMuscleRoles } from './exercise-muscle-roles';
 import type {
   EquipmentId,
   MovementPatternId,
@@ -100,6 +101,7 @@ export type LibraryExercise = {
   name: string;
   primaryMuscles: readonly MuscleId[];
   secondaryMuscles: readonly MuscleId[];
+  regionalMuscles?: RegionalMuscleRoles;
   equipment: readonly EquipmentId[];
   movementPattern: MovementPatternId;
   imageKey: string;

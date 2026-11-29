@@ -1,4 +1,17 @@
 export default {
+  'catalog.muscle.gluteus-medius': 'Otot gluteus medius',
+  'catalog.muscle.gluteus-minimus': 'Otot gluteus minimus',
+  'catalog.muscle.tensor-fasciae-latae': 'Otot tensor fasia lata',
+  'catalog.muscle.gluteus-maximus-upper':
+    'Serabut bagian atas otot gluteus maximus',
+  'muscle.action.gluteus-medius':
+    'Menggerakkan paha ke samping dan membantu menstabilkan panggul.',
+  'muscle.action.gluteus-minimus':
+    'Membantu menggerakkan paha ke samping dan menstabilkan sendi panggul. Letaknya di bawah otot gluteus medius.',
+  'muscle.action.tensor-fasciae-latae':
+    'Membantu menggerakkan paha ke samping. Peta menunjukkan bagian yang terlihat di sisi depan-luar paha atas.',
+  'muscle.action.gluteus-maximus-upper':
+    'Dapat membantu menggerakkan paha ke samping. Model permukaan menampilkan seluruh otot tanpa batas tersendiri untuk serabut ini.',
   'muscle.guideExample': 'Contoh satu set yang selesai',
   'muscle.guideNoSets': 'Warna abu-abu berarti tidak ada set tercatat',
   'muscle.guideCount':

@@ -1,3 +1,9 @@
+import { exerciseMuscleRoles } from '@/lib/exercise-muscle-roles';
+import {
+  exerciseMuscleLabel,
+  catalogLabel,
+  searchLocalizedExercises,
+} from '@/lib/i18n/catalog';
 import {
   createThemedStyles,
   useAppColors,
@@ -30,7 +36,6 @@ import {
 import { ExerciseLibraryAction } from './ExerciseLibraryAction';
 import { ExerciseTechnique } from './ExerciseTechnique';
 import { ExerciseArtwork } from './ExerciseArtwork';
-import { catalogLabel, searchLocalizedExercises } from '@/lib/i18n/catalog';
 import { useLocalization } from './LocalizationProvider';
 import {
   equipmentTaxonomy,
@@ -354,8 +359,8 @@ export function ExerciseLibrary({
                   >
                     <Text style={s.name}>{name}</Text>
                     <Text style={s.metadata}>
-                      {exercise.primaryMuscles
-                        .map((id) => catalogLabel(locale, 'muscle', id, id))
+                      {exerciseMuscleRoles(exercise)
+                        .primary.map((id) => exerciseMuscleLabel(locale, id))
                         .join(' · ')}
                     </Text>
                     <Text style={s.metadata}>

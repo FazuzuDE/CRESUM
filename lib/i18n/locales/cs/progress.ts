@@ -1,4 +1,16 @@
 export default {
+  'catalog.muscle.gluteus-medius': 'Střední hýžďový sval',
+  'catalog.muscle.gluteus-minimus': 'Malý hýžďový sval',
+  'catalog.muscle.tensor-fasciae-latae': 'Napínač stehenní povázky',
+  'catalog.muscle.gluteus-maximus-upper':
+    'Horní vlákna velkého hýžďového svalu',
+  'muscle.action.gluteus-medius': 'Unožuje stehno a pomáhá stabilizovat pánev.',
+  'muscle.action.gluteus-minimus':
+    'Pomáhá při unožení a stabilizaci kyčelního kloubu. Leží pod středním hýžďovým svalem.',
+  'muscle.action.tensor-fasciae-latae':
+    'Pomáhá při unožení. Mapa ukazuje viditelnou oblast nahoře na přední zevní straně stehna.',
+  'muscle.action.gluteus-maximus-upper':
+    'Mohou pomáhat při unožení. Povrchový model zobrazuje celý sval bez oddělené hranice těchto vláken.',
   'muscle.guideExample': 'Příklad jedné dokončené série',
   'muscle.guideNoSets': 'Šedá označuje svaly bez zaznamenaných sérií',
   'muscle.guideCount':

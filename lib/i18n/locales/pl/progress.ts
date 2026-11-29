@@ -1,4 +1,16 @@
 export default {
+  'catalog.muscle.gluteus-medius': 'Mięsień pośladkowy średni',
+  'catalog.muscle.gluteus-minimus': 'Mięsień pośladkowy mały',
+  'catalog.muscle.tensor-fasciae-latae': 'Napinacz powięzi szerokiej',
+  'catalog.muscle.gluteus-maximus-upper':
+    'Górne włókna mięśnia pośladkowego wielkiego',
+  'muscle.action.gluteus-medius': 'Odwodzi udo i pomaga stabilizować miednicę.',
+  'muscle.action.gluteus-minimus':
+    'Pomaga odwodzić udo i stabilizować staw biodrowy. Leży pod mięśniem pośladkowym średnim.',
+  'muscle.action.tensor-fasciae-latae':
+    'Pomaga odwodzić udo. Mapa pokazuje widoczny obszar w górnej przednio-bocznej części uda.',
+  'muscle.action.gluteus-maximus-upper':
+    'Mogą pomagać w odwodzeniu uda. Model powierzchniowy pokazuje cały mięsień bez osobnej granicy tych włókien.',
   'muscle.guideExample': 'Przykład jednej ukończonej serii',
   'muscle.guideNoSets': 'Szary oznacza brak zapisanych serii',
   'muscle.guideCount':

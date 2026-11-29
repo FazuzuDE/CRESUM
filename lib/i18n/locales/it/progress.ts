@@ -1,4 +1,16 @@
 export default {
+  'catalog.muscle.gluteus-medius': 'Medio gluteo',
+  'catalog.muscle.gluteus-minimus': 'Piccolo gluteo',
+  'catalog.muscle.tensor-fasciae-latae': 'Tensore della fascia lata',
+  'catalog.muscle.gluteus-maximus-upper': 'Fibre superiori del grande gluteo',
+  'muscle.action.gluteus-medius':
+    'Sposta la coscia verso l’esterno e aiuta a stabilizzare il bacino.',
+  'muscle.action.gluteus-minimus':
+    'Aiuta a spostare la coscia verso l’esterno e a stabilizzare l’anca. Si trova sotto il medio gluteo.',
+  'muscle.action.tensor-fasciae-latae':
+    'Aiuta a spostare la coscia verso l’esterno. La mappa mostra la parte visibile in alto, sul lato anteriore esterno della coscia.',
+  'muscle.action.gluteus-maximus-upper':
+    'Possono aiutare a spostare la coscia verso l’esterno. Il modello superficiale mostra il muscolo intero senza delimitare queste fibre.',
   'muscle.guideExample': 'Esempio di una serie completata',
   'muscle.guideNoSets': 'Il grigio indica l’assenza di serie registrate',
   'muscle.guideCount':

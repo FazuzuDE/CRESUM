@@ -1,4 +1,16 @@
 export default {
+  'catalog.muscle.gluteus-medius': 'Mellersta sätesmuskeln',
+  'catalog.muscle.gluteus-minimus': 'Lilla sätesmuskeln',
+  'catalog.muscle.tensor-fasciae-latae': 'Breda lårfascians spännare',
+  'catalog.muscle.gluteus-maximus-upper': 'Övre fibrer i stora sätesmuskeln',
+  'muscle.action.gluteus-medius':
+    'För låret ut åt sidan och hjälper till att stabilisera bäckenet.',
+  'muscle.action.gluteus-minimus':
+    'Hjälper till att föra låret ut åt sidan och stabilisera höftleden. Den ligger under mellersta sätesmuskeln.',
+  'muscle.action.tensor-fasciae-latae':
+    'Hjälper till att föra låret ut åt sidan. Kartan visar det synliga området högt upp på lårets främre utsida.',
+  'muscle.action.gluteus-maximus-upper':
+    'Kan hjälpa till att föra låret ut åt sidan. Ytmodellen visar hela muskeln utan en egen gräns för dessa fibrer.',
   'muscle.guideExample': 'Exempel på ett slutfört set',
   'muscle.guideNoSets': 'Grått visar att inga set har registrerats',
   'muscle.guideCount':

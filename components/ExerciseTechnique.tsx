@@ -1,3 +1,5 @@
+import { exerciseMuscleRoles } from '@/lib/exercise-muscle-roles';
+import { exerciseMuscleLabel, catalogLabel } from '@/lib/i18n/catalog';
 import {
   createThemedStyles,
   useAppColors,
@@ -28,11 +30,10 @@ import {
   techniqueSources,
   type TechniquePhase,
 } from '@/lib/exercise-technique';
-import { equipmentLabel, muscleLabel } from '@/lib/exercise-taxonomy';
+import { equipmentLabel } from '@/lib/exercise-taxonomy';
 import type { LibraryExercise, WorkoutSession } from '@/lib/workout-model';
 import { radius, spacing, typography } from '@/lib/theme';
 import { useLocalization } from './LocalizationProvider';
-import { catalogLabel } from '@/lib/i18n/catalog';
 import { formatDate } from '@/lib/i18n/format';
 import { localizedTechnique } from '@/lib/i18n/technique';
 
@@ -121,10 +122,8 @@ export function ExerciseTechnique({
                   {exerciseName}
                 </Text>
                 <Text style={s.metadata}>
-                  {exercise.primaryMuscles
-                    .map((id) =>
-                      catalogLabel(locale, 'muscle', id, muscleLabel(id)),
-                    )
+                  {exerciseMuscleRoles(exercise)
+                    .primary.map((id) => exerciseMuscleLabel(locale, id))
                     .join(' · ')}{' '}
                   ·{' '}
                   {exercise.equipment
