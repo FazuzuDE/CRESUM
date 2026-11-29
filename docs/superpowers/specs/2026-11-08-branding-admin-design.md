@@ -71,3 +71,20 @@ adding or removing a sponsor does not move the primary logo.
 Publish both positions together through the existing revision contract, with
 authorization, rollback and bundled fallback. The treadmill editor prototype
 covers preview only. Mobile delivery and authorized publication are pending.
+
+## Machine base placements — approved 2026-11-29
+
+Use the [machine branding rule](../../DESIGN_SYSTEM.md#machine-artwork-branding).
+Keep the wordmark separate and retain the reviewed per-frame projection when
+an authorized administrator replaces, moves, scales, or hides it. Movement
+and scaling stay within the permitted metal face. Store normalized geometry
+per target, artwork revision, character, and phase. Measure and verify
+placements again when promoting preview artwork to the 887 × 887 production
+frames; never reuse review-preview coordinates for a different asset as-is.
+
+Bind the overlay to the artwork currently visible, not to a phase still
+loading. Validate both directions under delayed image loading and the
+expanded view. A thumbnail with a different crop uses its own placement,
+or renders without a logo until one is reviewed. Preserve the existing
+kettlebell behavior and offline fallback. The three pilot cards and the live
+publisher integration are not shipped by this decision.

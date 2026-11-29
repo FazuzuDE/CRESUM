@@ -1,5 +1,18 @@
 # CRESUM Decision Log
 
+## 2026-11-29 — Machine wordmark placement and editability
+
+The owner approved the pilot r5 wordmark layout. On comparable machine bases,
+center it on the front metal face between the dark fittings and below the
+bright reflection, keeping the high-to-low cable wood chop as the visual
+reference. Keep the artwork clean and the logo editable separately, following
+the kettlebell admin pattern. See [Design System](DESIGN_SYSTEM.md) and
+[Branding](superpowers/specs/2026-11-08-branding-admin-design.md).
+
+This approval covers the preview and placement rule. Production-size exercise
+frames and integration of these placements with the live publisher are separate
+deliverables.
+
 ## 2026-11-28 — Opt-in bca Home design
 
 The owner approved the «Маршрут» concept as a second switchable variant named **bca**. Keep the current Home as **Original**, the default. Place the selector under Profile → Appearance, save it locally, and reuse existing workout state and navigation. Device acceptance is pending.
