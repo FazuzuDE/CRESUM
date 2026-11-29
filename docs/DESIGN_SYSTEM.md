@@ -42,6 +42,19 @@ when the current workout or selection contains the displayed variant.
 In an active workout, tapping the green action removes the displayed exercise.
 If it has progress, use the same V7 contour for all three dialog actions.
 
+## Machine artwork branding
+
+For a machine with the front metal base shown, place the CRESUM wordmark on
+that face, just below the bright reflection and centered between its dark
+end fittings. Follow the face’s local angle and perspective. Keep the same
+relative margins across characters and phases. The approved high-to-low cable
+wood chop preview is the reference for this treatment. For other machine
+geometry, choose and review a comparable visible surface instead of forcing
+this placement onto the floor, reflection, or a fitting.
+
+Keep the wordmark separate from the clean artwork. Use revision-specific
+placements as described in the [Branding specification](superpowers/specs/2026-11-08-branding-admin-design.md).
+
 ## Exercise technique phases
 
 Use the shared phase labels for the artwork and phase selector on every
