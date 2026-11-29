@@ -1,9 +1,9 @@
 export default {
   'catalog.exercise.standing-dual-cable-reverse-fly':
-    'obrácené rozpažování na kladkách',
+    'Obrácené rozpažování na kladkách',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':
-    'dřevorubec na kladce shora dolů',
-  'catalog.exercise.cable-rope-pull-through': 'pull-through na kladce',
+    'Dřevorubec na kladce shora dolů',
+  'catalog.exercise.cable-rope-pull-through': 'Pull-through na kladce',
   'catalog.exercise.cable-rope-face-pull': 'Přitahování lana k obličeji',
   'catalog.exercise.upright-stationary-bike': 'Rotoped',
   'catalog.exercise.treadmill-walking': 'Chůze na běžeckém pásu',

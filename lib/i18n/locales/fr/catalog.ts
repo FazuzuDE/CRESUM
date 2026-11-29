@@ -1,8 +1,8 @@
 export default {
-  'catalog.exercise.standing-dual-cable-reverse-fly': 'oiseau à la poulie',
+  'catalog.exercise.standing-dual-cable-reverse-fly': 'Oiseau à la poulie',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':
-    'woodchop à la poulie haute',
-  'catalog.exercise.cable-rope-pull-through': 'pull-through à la poulie',
+    'Woodchop à la poulie haute',
+  'catalog.exercise.cable-rope-pull-through': 'Pull-through à la poulie',
   'catalog.exercise.cable-rope-face-pull': 'Tirage au visage à la corde',
   'catalog.exercise.upright-stationary-bike': 'Vélo d’appartement vertical',
   'catalog.exercise.treadmill-walking': 'Marche sur tapis',

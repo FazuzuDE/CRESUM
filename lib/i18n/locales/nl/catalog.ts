@@ -1,9 +1,9 @@
 export default {
   'catalog.exercise.standing-dual-cable-reverse-fly':
-    'reverse fly aan de kabel',
+    'Reverse fly aan de kabel',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':
-    'woodchop aan de kabel van hoog naar laag',
-  'catalog.exercise.cable-rope-pull-through': 'cable pull-through',
+    'Woodchop aan de kabel van hoog naar laag',
+  'catalog.exercise.cable-rope-pull-through': 'Cable pull-through',
   'catalog.exercise.cable-rope-face-pull': 'Face pull met touw',
   'catalog.exercise.upright-stationary-bike': 'Hometrainer (rechtop)',
   'catalog.exercise.treadmill-walking': 'Wandelen op de loopband',

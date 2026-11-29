@@ -1686,7 +1686,7 @@
   {
     "file": "lib/exercise-technique/catalog.ts",
     "line": 6,
-    "text": "cable reverse fly",
+    "text": "Cable reverse fly",
     "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'standing-dual-cable-reverse-fly'/ObjectLiteralExpression",
     "kind": "canonical",
     "reason": "Exercise guide or library label with all enabled locale entries."
@@ -1734,7 +1734,7 @@
   {
     "file": "lib/exercise-technique/catalog.ts",
     "line": 19,
-    "text": "high-to-low cable wood chop",
+    "text": "High-to-low cable wood chop",
     "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'standing-cable-wood-chop-high-to-low'/ObjectLiteralExpression",
     "kind": "canonical",
     "reason": "Exercise guide or library label with all enabled locale entries."
@@ -1782,7 +1782,7 @@
   {
     "file": "lib/exercise-technique/catalog.ts",
     "line": 32,
-    "text": "cable rope pull-through",
+    "text": "Cable rope pull-through",
     "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'cable-rope-pull-through'/ObjectLiteralExpression",
     "kind": "canonical",
     "reason": "Exercise guide or library label with all enabled locale entries."

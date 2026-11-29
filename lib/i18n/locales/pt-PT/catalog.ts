@@ -1,9 +1,9 @@
 export default {
   'catalog.exercise.standing-dual-cable-reverse-fly':
-    'abertura inversa na polia',
+    'Abertura inversa na polia',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':
-    'lenhador na polia de cima para baixo',
-  'catalog.exercise.cable-rope-pull-through': 'pull-through na polia',
+    'Lenhador na polia de cima para baixo',
+  'catalog.exercise.cable-rope-pull-through': 'Pull-through na polia',
   'catalog.exercise.cable-rope-face-pull': 'Puxada ao rosto com corda',
   'catalog.exercise.upright-stationary-bike': 'Bicicleta estática vertical',
   'catalog.exercise.treadmill-walking': 'Caminhada na passadeira',

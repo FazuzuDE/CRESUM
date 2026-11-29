@@ -7,18 +7,18 @@ export default {
     'Undvik att ta sats.',
   'guide.standing-dual-cable-reverse-fly.checks.0': 'Kontrollera återgången.',
   'guide.standing-dual-cable-reverse-fly.mistakes.0': 'Undvik att ta sats.',
-  'guide.standing-dual-cable-reverse-fly.scope': 'omvända flyes i kabel',
+  'guide.standing-dual-cable-reverse-fly.scope': 'Omvända flyes i kabel',
   'guide.standing-dual-cable-reverse-fly.setup.0':
     'Stå vänd mot trissorna i axelhöjd och håll motsatt handtag i varje hand.',
   'guide.standing-dual-cable-reverse-fly.movement.0':
     'För ut armarna åt sidorna med samma lätta böj i armbågarna. Dra inte upp axlarna och återgå långsamt.',
   'guide.standing-cable-wood-chop-high-to-low.scope':
-    'woodchop i kabel uppifrån och ned',
+    'Woodchop i kabel uppifrån och ned',
   'guide.standing-cable-wood-chop-high-to-low.setup.0':
     'Stå med sidan mot den höga trissan och håll ett handtag med båda händerna.',
   'guide.standing-cable-wood-chop-high-to-low.movement.0':
     'Vrid bålen och dra diagonalt från närmaste axel till motsatt höft. Håll armbågarna lätt böjda, återgå kontrollerat och byt sida.',
-  'guide.cable-rope-pull-through.scope': 'cable pull-through',
+  'guide.cable-rope-pull-through.scope': 'Cable pull-through',
   'guide.cable-rope-pull-through.setup.0':
     'Stå med ryggen mot den låga trissan och håll en repände i varje hand.',
   'guide.cable-rope-pull-through.movement.0':

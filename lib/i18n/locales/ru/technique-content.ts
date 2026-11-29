@@ -1,7 +1,7 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
   'standing-dual-cable-reverse-fly': {
-    scope: 'обратные разведения в кроссовере',
+    scope: 'Обратные разведения в кроссовере',
     setup: [
       'Встань лицом к блокам на высоте плеч и возьми противоположную рукоятку каждой рукой.',
     ],
@@ -12,7 +12,7 @@ export default flattenTechniqueText({
     mistakes: ['Не делайте движение рывком.'],
   },
   'standing-cable-wood-chop-high-to-low': {
-    scope: 'дровосек на блоке сверху вниз',
+    scope: 'Дровосек на блоке сверху вниз',
     setup: [
       'Встань боком к верхнему блоку и возьми одну рукоятку двумя руками.',
     ],
@@ -23,7 +23,7 @@ export default flattenTechniqueText({
     mistakes: ['Не делайте движение рывком.'],
   },
   'cable-rope-pull-through': {
-    scope: 'тяга каната между ног',
+    scope: 'Тяга каната между ног',
     setup: [
       'Встань спиной к нижнему блоку, возьми концы каната и пропусти трос между ног.',
     ],
