@@ -60,6 +60,7 @@ export default {
   'catalog.exercise.cable-glute-kickback': '滑輪後踢腿',
   'catalog.exercise.standing-calf-raise': '站姿抬腳跟',
   'catalog.exercise.seated-calf-raise': '坐姿抬腳跟',
+  'catalog.exercise.machine-hack-squat': '45°哈克深蹲（器械）',
   'catalog.exercise.machine-hip-abduction': '坐姿器械髖外展',
   'catalog.exercise.machine-hip-adduction': '髖內收機',
   'catalog.exercise.kettlebell-swing': '壺鈴擺動',

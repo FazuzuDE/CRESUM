@@ -847,6 +847,15 @@ export default {
     'Hvis føttene sklir, plasser dem på nytt.',
   'guide.seated-calf-raise.adaptation':
     'Sittende tåhev er tilpasset apparatet. Følg anvisningen for utløser og sikkerhetsstopp.',
+  'guide.machine-hack-squat.scope': '45° hack squat i apparat',
+  'guide.machine-hack-squat.setup.0':
+    'Still inn sikkerhetsstoppene etter bruksanvisningen. Plasser begge føttene flatt på platen, med ryggen mot puten og skuldrene under skulderputene.',
+  'guide.machine-hack-squat.movement.0':
+    'Ta vekten før du løsner låsene. Senk sleden kontrollert og press opp med hele foten uten å låse knærne. Lås sleden etter settet.',
+  'guide.machine-hack-squat.checks.0':
+    'Hold hælene nede og knærne i tærnes retning.',
+  'guide.machine-hack-squat.mistakes.0':
+    'Gå mindre dypt hvis bekkenet løfter seg.',
   'guide.machine-hip-abduction.scope':
     'Før begge lårene utover sittende mot motstanden fra apparatet.',
   'guide.machine-hip-abduction.setup.0':

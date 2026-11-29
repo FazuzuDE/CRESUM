@@ -647,6 +647,13 @@ export default {
   'guide.seated-calf-raise.mistakes.2': '雙腳打滑：重新放好。',
   'guide.seated-calf-raise.adaptation':
     '根據坐姿抬腳跟要領改編到器材，解鎖和安全設定以說明牌為準。',
+  'guide.machine-hack-squat.scope': '45°哈克深蹲（器械）',
+  'guide.machine-hack-squat.setup.0':
+    '依器材說明調整安全擋位。雙腳全掌踩穩踏板，背部貼靠墊，雙肩放在肩墊下。',
+  'guide.machine-hack-squat.movement.0':
+    '承住負重後鬆開卡榫，控制滑架下移，再用全腳掌發力站起，膝蓋不要鎖死。一組結束後扣好滑架。',
+  'guide.machine-hack-squat.checks.0': '腳跟不抬起，膝蓋朝腳尖方向。',
+  'guide.machine-hack-squat.mistakes.0': '若骨盆離開靠墊就減少深度。',
   'guide.machine-hip-abduction.scope':
     '坐姿下克服器械阻力，將兩側大腿向外打開。',
   'guide.machine-hip-abduction.setup.0':

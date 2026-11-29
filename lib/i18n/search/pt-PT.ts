@@ -131,6 +131,11 @@ export default {
     ],
     'standing-calf-raise': ['gémeos em pé', 'elevações de calcanhares em pé'],
     'seated-calf-raise': ['gémeos sentado', 'elevações de calcanhares sentado'],
+    'machine-hack-squat': [
+      'Agachamento hack',
+      'Máquina de hack squat',
+      'Agachamento hack com trenó',
+    ],
     'machine-hip-abduction': [
       'Máquina de abdutores',
       'Abertura de pernas na máquina',

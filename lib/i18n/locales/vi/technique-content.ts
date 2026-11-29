@@ -735,6 +735,14 @@ export default {
   'guide.seated-calf-raise.mistakes.2': 'Chân trượt: đặt lại.',
   'guide.seated-calf-raise.adaptation':
     'Điều chỉnh kỹ thuật nhón gót ngồi sang máy; cơ cấu mở khóa/an toàn theo bảng hướng dẫn.',
+  'guide.machine-hack-squat.scope': 'Hack squat 45° bằng máy',
+  'guide.machine-hack-squat.setup.0':
+    'Chỉnh chốt an toàn theo hướng dẫn của máy. Đặt cả bàn chân trên bàn đạp, áp lưng vào đệm và đưa vai vào dưới đệm vai.',
+  'guide.machine-hack-squat.movement.0':
+    'Đỡ tải rồi nhả khóa. Hạ bàn trượt có kiểm soát, sau đó đẩy lên bằng cả bàn chân, không khóa gối. Khóa bàn trượt sau hiệp.',
+  'guide.machine-hack-squat.checks.0':
+    'Giữ gót chân trên bàn đạp và hướng gối theo mũi chân.',
+  'guide.machine-hack-squat.mistakes.0': 'Giảm độ sâu nếu hông rời đệm.',
   'guide.machine-hip-abduction.scope':
     'Ngồi và đưa cả hai đùi ra ngoài chống lại lực cản của máy.',
   'guide.machine-hip-abduction.setup.0':

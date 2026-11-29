@@ -241,6 +241,7 @@ export default {
       'pohjenousulaite istuen',
       'seated calf raise',
     ],
+    'machine-hack-squat': ['Hack-kyykky', 'Hack-kyykkylaite', 'Hack squat'],
     'machine-hip-abduction': [
       'Loitontajalaite',
       'Lonkan loitonnus laitteessa',

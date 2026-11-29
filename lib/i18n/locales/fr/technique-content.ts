@@ -1029,6 +1029,19 @@ export default flattenTechniqueText({
     adaptation:
       'Adaptation à la machine de la technique des mollets assis ; déverrouillage et sécurités suivent les indications de l’appareil.',
   },
+  'machine-hack-squat': {
+    scope: 'Hack squat à 45° à la machine',
+    setup: [
+      'Réglez les butées de sécurité selon la notice. Posez les deux pieds à plat, dos contre le dossier, épaules sous les coussins.',
+    ],
+    movement: [
+      'Prenez la charge, puis déverrouillez le chariot. Descendez lentement et remontez en poussant avec toute la plante du pied, sans verrouiller les genoux. Reverrouillez le chariot en fin de série.',
+    ],
+    checks: [
+      'Gardez les talons en appui et orientez les genoux vers les orteils.',
+    ],
+    mistakes: ['Réduisez la profondeur si le bassin quitte le dossier.'],
+  },
   'machine-hip-abduction': {
     scope:
       'Écartement des deux cuisses en position assise contre la résistance de la machine.',

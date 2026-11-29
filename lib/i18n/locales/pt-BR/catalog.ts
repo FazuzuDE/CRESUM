@@ -71,6 +71,7 @@ export default {
   'catalog.exercise.cable-glute-kickback': 'Coice na polia',
   'catalog.exercise.standing-calf-raise': 'Panturrilha em pé',
   'catalog.exercise.seated-calf-raise': 'Panturrilha sentada',
+  'catalog.exercise.machine-hack-squat': 'Agachamento hack na máquina a 45°',
   'catalog.exercise.machine-hip-abduction':
     'Abdução de quadril na cadeira abdutora',
   'catalog.exercise.machine-hip-adduction': 'Cadeira adutora',

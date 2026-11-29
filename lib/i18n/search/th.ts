@@ -168,6 +168,7 @@ export default {
     'cable-glute-kickback': ['เคเบิลคิกแบ็ก', 'เตะก้นเคเบิล', 'cable kickback'],
     'standing-calf-raise': ['ยืนยกส้น', 'ยืนคาล์ฟเรส', 'standing calf raise'],
     'seated-calf-raise': ['นั่งยกส้น', 'นั่งคาล์ฟเรส', 'seated calf raise'],
+    'machine-hack-squat': ['แฮ็กสควอต', 'เครื่องแฮ็กสควอต', 'Hack squat'],
     'machine-hip-abduction': [
       'เครื่องกางขา',
       'เครื่องฝึกต้นขาด้านนอก',

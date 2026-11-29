@@ -717,6 +717,14 @@ export default {
   'guide.seated-calf-raise.mistakes.2': 'পা পিছলানো: অবস্থান ঠিক করুন।',
   'guide.seated-calf-raise.adaptation':
     'বসে কাফ রেইজের মেশিন অভিযোজন; রিলিজ/সেফটিতে মেশিনের নির্দেশনা মানুন।',
+  'guide.machine-hack-squat.scope': 'মেশিনে 45° হ্যাক স্কোয়াট',
+  'guide.machine-hack-squat.setup.0':
+    'যন্ত্রের নির্দেশ অনুযায়ী সেফটি স্টপ ঠিক করুন। পুরো পায়ের পাতা প্লেটে রাখুন, পিঠ প্যাডে ঠেকান এবং কাঁধ প্যাডের নিচে রাখুন।',
+  'guide.machine-hack-squat.movement.0':
+    'ভার ধরে লক খুলুন। স্লেড নিয়ন্ত্রণ করে নামান, তারপর পুরো পায়ের পাতা দিয়ে ঠেলে উঠুন, হাঁটু লক করবেন না। সেট শেষে স্লেড লক করুন।',
+  'guide.machine-hack-squat.checks.0':
+    'গোড়ালি প্লেটে রাখুন এবং হাঁটু পায়ের আঙুলের দিকে চালান।',
+  'guide.machine-hack-squat.mistakes.0': 'শ্রোণি প্যাড থেকে উঠলে কম নিচে নামুন।',
   'guide.machine-hip-abduction.scope':
     'বসে মেশিনের প্রতিরোধের বিপরীতে দুই ঊরু বাইরে সরানো।',
   'guide.machine-hip-abduction.setup.0':

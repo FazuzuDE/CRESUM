@@ -360,6 +360,12 @@ export const techniqueSources = {
     url: 'https://www.manualslib.com/manual/2274445/Life-Fitness-Insignia-Series.html?page=11',
     checkedOn: '2026-10-12',
   },
+  'lf-plate-loaded-hack-squat': {
+    publisher: 'Life Fitness / Hammer Strength',
+    title: 'Plate Loaded Hack Squat (PL-HSQ2)',
+    url: 'https://www.lifefitness.com/en-us/catalog/strength-training/plate-loaded/hack-squat',
+    checkedOn: '2026-11-29',
+  },
   'lf-axiom-hip-abduction': {
     publisher: 'Life Fitness',
     title:

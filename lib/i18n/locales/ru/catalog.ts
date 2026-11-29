@@ -71,6 +71,7 @@ export default {
   'catalog.exercise.cable-glute-kickback': 'Отведение ноги назад на блоке',
   'catalog.exercise.standing-calf-raise': 'Подъём на носки стоя',
   'catalog.exercise.seated-calf-raise': 'Подъём на носки сидя',
+  'catalog.exercise.machine-hack-squat': 'Гакк-присед в тренажёре 45°',
   'catalog.exercise.machine-hip-abduction': 'Разведение ног сидя в тренажёре',
   'catalog.exercise.machine-hip-adduction': 'Сведение ног в тренажёре',
   'catalog.exercise.kettlebell-swing': 'Махи гирей',

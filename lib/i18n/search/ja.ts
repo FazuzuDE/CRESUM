@@ -156,6 +156,11 @@ export default {
     ],
     'standing-calf-raise': ['スタンディングカーフレイズ', '立位カーフレイズ'],
     'seated-calf-raise': ['シーテッドカーフレイズ', '座位カーフレイズ'],
+    'machine-hack-squat': [
+      'ハックスクワット',
+      'ハックスクワットマシン',
+      'マシンハックスクワット',
+    ],
     'machine-hip-abduction': [
       'ヒップアブダクターマシン',
       'アウターサイ',

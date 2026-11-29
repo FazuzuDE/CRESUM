@@ -808,6 +808,23 @@ export const techniqueCatalog = {
     ],
     sources: ['nsca-front'],
   },
+  'machine-hack-squat': {
+    revision: 1,
+    scope: 'Bilateral 45° sled hack squat with a fixed, inclined footplate.',
+    setup: [
+      'Set the safety stops as shown on the machine. Place both feet flat on the platform, with your back against the pad and shoulders under the pads.',
+    ],
+    movement: [
+      'Support the load, release the catches, and lower the sled under control. Push through your whole feet to rise without locking your knees. Re-engage the catches at the end of the set.',
+    ],
+    checks: [
+      'Keep both heels on the plate and let your knees track in the direction of your toes.',
+    ],
+    mistakes: [
+      'If your pelvis lifts away from the back pad, shorten the descent.',
+    ],
+    sources: ['lf-plate-loaded-hack-squat'],
+  },
   'leg-press': {
     revision: 1,
     scope: 'Leg press; seated or inclined machine geometry differs.',

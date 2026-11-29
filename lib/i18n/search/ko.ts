@@ -89,6 +89,7 @@ export default {
     'cable-glute-kickback': ['케이블 킥백', '케이블 힙 익스텐션'],
     'standing-calf-raise': ['스탠딩 카프레이즈', '서서 종아리 들기'],
     'seated-calf-raise': ['시티드 카프레이즈', '앉아서 종아리 들기'],
+    'machine-hack-squat': ['핵 스쿼트', '핵 스쿼트 머신', '머신 핵 스쿼트'],
     'machine-hip-abduction': [
       '힙 어브덕터 머신',
       '힙 어브덕션',

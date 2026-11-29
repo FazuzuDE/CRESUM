@@ -64,6 +64,7 @@ export default {
   'catalog.exercise.cable-glute-kickback': 'Kabloyla geriye kalça itişi',
   'catalog.exercise.standing-calf-raise': 'Ayakta topuk kaldırma',
   'catalog.exercise.seated-calf-raise': 'Oturarak topuk kaldırma',
+  'catalog.exercise.machine-hack-squat': '45° makinede hack squat',
   'catalog.exercise.machine-hip-abduction':
     'Makinede oturarak kalça abdüksiyonu',
   'catalog.exercise.machine-hip-adduction': 'Makinede iç bacak sıkıştırma',

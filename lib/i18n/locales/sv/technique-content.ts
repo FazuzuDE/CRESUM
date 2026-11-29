@@ -833,6 +833,14 @@ export default {
     'Fötterna glider: sätt framfötterna stadigt på stödet igen.',
   'guide.seated-calf-raise.adaptation':
     'Sittande tåhävning har anpassats till en maskin. Följ maskinens anvisningar för lås och säkerhetsstopp.',
+  'guide.machine-hack-squat.scope': '45° hack squat i maskin',
+  'guide.machine-hack-squat.setup.0':
+    'Ställ in säkerhetsstoppen enligt instruktionen. Placera fötterna plant på plattan, ryggen mot stödet och axlarna under kuddarna.',
+  'guide.machine-hack-squat.movement.0':
+    'Ta vikten och frigör spärrarna. Sänk släden kontrollerat och pressa upp genom hela fötterna utan att låsa knäna. Lås släden efter setet.',
+  'guide.machine-hack-squat.checks.0':
+    'Håll hälarna nere och låt knäna följa tårnas riktning.',
+  'guide.machine-hack-squat.mistakes.0': 'Minska djupet om bäckenet lyfter.',
   'guide.machine-hip-abduction.scope':
     'För båda låren utåt sittande mot maskinens motstånd.',
   'guide.machine-hip-abduction.setup.0':

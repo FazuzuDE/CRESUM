@@ -225,6 +225,11 @@ export default {
       'nhón gót ngồi',
       'seated calf raise',
     ],
+    'machine-hack-squat': [
+      'Hack squat',
+      'Máy hack squat',
+      'Squat với máy trượt 45°',
+    ],
     'machine-hip-abduction': [
       'Máy dang đùi',
       'Máy tập đùi ngoài',

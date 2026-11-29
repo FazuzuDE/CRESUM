@@ -852,6 +852,15 @@ export default {
     'Deixar os pés deslizar: volte a posicioná-los.',
   'guide.seated-calf-raise.adaptation':
     'A técnica sentada foi adaptada à máquina. Use os mecanismos de desbloqueio e segurança segundo as instruções da máquina.',
+  'guide.machine-hack-squat.scope': 'Agachamento hack na máquina a 45°',
+  'guide.machine-hack-squat.setup.0':
+    'Ajusta os batentes de segurança segundo as instruções da máquina. Apoia os pés por inteiro na plataforma, as costas no encosto e os ombros sob as almofadas.',
+  'guide.machine-hack-squat.movement.0':
+    'Assume a carga e destranca o trenó. Desce de forma controlada e sobe com apoio em todo o pé, sem bloquear os joelhos. Tranca o trenó no fim da série.',
+  'guide.machine-hack-squat.checks.0':
+    'Mantém os calcanhares apoiados e os joelhos alinhados com os dedos dos pés.',
+  'guide.machine-hack-squat.mistakes.0':
+    'Reduz a profundidade se a bacia descolar do encosto.',
   'guide.machine-hip-abduction.scope':
     'Afastamento das duas coxas na posição sentada contra a resistência da máquina.',
   'guide.machine-hip-abduction.setup.0':

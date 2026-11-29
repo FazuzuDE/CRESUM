@@ -67,6 +67,7 @@ export default {
   'assisted-dip-machine': 'assisted-dip-machine',
   'barbell-back-squat': 'barbell-back-squat',
   'barbell-front-squat': 'barbell-front-squat',
+  'machine-hack-squat': 'machine-hack-squat',
   'leg-press': 'leg-press',
   'smith-machine-squat': 'smith-machine-squat',
   'goblet-squat': 'goblet-squat',

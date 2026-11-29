@@ -62,6 +62,7 @@ export default {
   'catalog.exercise.cable-glute-kickback': 'కేబుల్ గ్లూట్ కిక్‌బ్యాక్',
   'catalog.exercise.standing-calf-raise': 'నిలబడి కాఫ్ రైజ్',
   'catalog.exercise.seated-calf-raise': 'కూర్చొని కాఫ్ రైజ్',
+  'catalog.exercise.machine-hack-squat': 'మెషీన్‌పై 45° హ్యాక్ స్క్వాట్',
   'catalog.exercise.machine-hip-abduction': 'మెషిన్‌పై కూర్చొని తొడలను బయటకు జరపడం',
   'catalog.exercise.machine-hip-adduction': 'తొడలను లోపలికి తెచ్చే మెషిన్',
   'catalog.exercise.kettlebell-swing': 'కెటిల్‌బెల్ స్వింగ్',

@@ -809,6 +809,15 @@ export default {
   'guide.seated-calf-raise.mistakes.2': '足が滑る：置き直します。',
   'guide.seated-calf-raise.adaptation':
     '座位カーフレイズをマシン用に調整しています。ロック解除とセーフティーは、その機種の説明表示に従ってください。',
+  'guide.machine-hack-squat.scope': '45°ハックスクワット（マシン）',
+  'guide.machine-hack-squat.setup.0':
+    'マシンの説明に従って安全ストッパーを設定します。足裏全体をプレートに置き、背中をパッドにつけ、肩を肩パッドの下に入れます。',
+  'guide.machine-hack-squat.movement.0':
+    '荷重を支えてからロックを解除します。そりをゆっくり下ろし、足裏全体で押し上げ、膝を伸ばし切らないようにします。セット後はそりを固定します。',
+  'guide.machine-hack-squat.checks.0':
+    'かかとを浮かせず、膝はつま先と同じ方向へ。',
+  'guide.machine-hack-squat.mistakes.0':
+    '骨盤がパッドから離れる場合は浅くします。',
   'guide.machine-hip-abduction.scope':
     '座った姿勢でマシンの抵抗に逆らい、両太ももを外側に開きます。',
   'guide.machine-hip-abduction.setup.0':

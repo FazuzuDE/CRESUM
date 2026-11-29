@@ -830,6 +830,15 @@ export default {
   'guide.seated-calf-raise.mistakes.2': 'Piedi scivolati: riposizionamento.',
   'guide.seated-calf-raise.adaptation':
     'Adattamento a macchina della tecnica del polpaccio seduto; il rilascio/le sicurezze della macchina seguono il suo cartello.',
+  'guide.machine-hack-squat.scope': 'Hack squat a 45° alla macchina',
+  'guide.machine-hack-squat.setup.0':
+    'Regola i fermi di sicurezza secondo le istruzioni. Appoggia completamente i piedi sulla pedana, la schiena allo schienale e le spalle sotto le imbottiture.',
+  'guide.machine-hack-squat.movement.0':
+    'Prendi il carico e sblocca il carrello. Scendi con controllo e risali spingendo con tutta la pianta dei piedi senza bloccare le ginocchia. Blocca il carrello al termine.',
+  'guide.machine-hack-squat.checks.0':
+    'Tieni i talloni appoggiati e le ginocchia in linea con le punte.',
+  'guide.machine-hack-squat.mistakes.0':
+    'Riduci la profondità se il bacino si stacca.',
   'guide.machine-hip-abduction.scope':
     'Apertura di entrambe le cosce da seduti contro la resistenza della macchina.',
   'guide.machine-hip-abduction.setup.0':

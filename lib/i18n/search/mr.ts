@@ -189,6 +189,7 @@ export default {
       'ubhe rahun calf raise',
     ],
     'seated-calf-raise': ['बसून पोटऱ्या उचलणे', 'सीटेड काफ रेझ', 'basun calf raise'],
+    'machine-hack-squat': ['हॅक स्क्वॅट', 'हॅक स्क्वॅट मशीन', 'Hack squat'],
     'machine-hip-abduction': [
       'हिप ॲबडक्टर मशीन',
       'मांड्या उघडण्याचे मशीन',

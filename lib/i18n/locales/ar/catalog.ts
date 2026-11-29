@@ -66,6 +66,7 @@ export default {
   'catalog.exercise.cable-glute-kickback': 'مدّ الورك للخلف بالكابل',
   'catalog.exercise.standing-calf-raise': 'رفع الكعبين وقوفًا',
   'catalog.exercise.seated-calf-raise': 'رفع الكعبين جلوسًا',
+  'catalog.exercise.machine-hack-squat': 'هاك سكوات على جهاز بزاوية 45°',
   'catalog.exercise.machine-hip-abduction': 'إبعاد الوركين جلوسًا على الجهاز',
   'catalog.exercise.machine-hip-adduction': 'ضمّ الفخذين بالجهاز',
   'catalog.exercise.kettlebell-swing': 'أرجحة الكيتل بيل',

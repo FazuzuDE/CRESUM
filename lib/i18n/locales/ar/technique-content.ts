@@ -696,6 +696,14 @@ export default {
   'guide.seated-calf-raise.mistakes.2': 'انزلاق القدمين: أعد وضعهما.',
   'guide.seated-calf-raise.adaptation':
     'تكييف رفع الكعبين جلوسًا للجهاز؛ التحرير ووسائل الأمان تتبع تعليماته.',
+  'guide.machine-hack-squat.scope': 'هاك سكوات على جهاز بزاوية 45°',
+  'guide.machine-hack-squat.setup.0':
+    'اضبط محددات الأمان وفق تعليمات الجهاز. ضع كامل القدمين على المنصة وأسنِد الظهر إلى الوسادة وضع الكتفين تحت الوسادتين.',
+  'guide.machine-hack-squat.movement.0':
+    'احمل الوزن قبل تحرير الأقفال. أنزل العربة بتحكم ثم ادفع بكامل القدمين للصعود دون قفل الركبتين. أعد قفل العربة بعد المجموعة.',
+  'guide.machine-hack-squat.checks.0':
+    'ثبّت الكعبين ووجّه الركبتين مع أصابع القدم.',
+  'guide.machine-hack-squat.mistakes.0': 'قلّل العمق إن ابتعد الحوض عن المسند.',
   'guide.machine-hip-abduction.scope':
     'إبعاد الفخذين إلى الخارج أثناء الجلوس ضد مقاومة الجهاز.',
   'guide.machine-hip-abduction.setup.0':

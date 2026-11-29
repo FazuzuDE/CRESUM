@@ -87,6 +87,11 @@ export default {
     'cable-glute-kickback': ['kickback poulie', 'extension hanche poulie'],
     'standing-calf-raise': ['mollets debout', 'extension mollets debout'],
     'seated-calf-raise': ['mollets assis', 'extension mollets assis'],
+    'machine-hack-squat': [
+      'Hack squat',
+      'Hack squat sur chariot',
+      'Machine de hack squat',
+    ],
     'machine-hip-abduction': [
       'Machine à abducteurs',
       'Ouverture des cuisses à la machine',

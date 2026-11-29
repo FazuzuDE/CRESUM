@@ -826,6 +826,15 @@ export default {
   'guide.seated-calf-raise.mistakes.2': 'Pochylanie się stóp: zmiana pozycji.',
   'guide.seated-calf-raise.adaptation':
     'Dostosowanie maszyny do techniki siedzącej łydki; zwolnienie maszyny / bezpieczeństwo postępuje zgodnie z jej plakietką.',
+  'guide.machine-hack-squat.scope': 'Hack-przysiad na maszynie 45°',
+  'guide.machine-hack-squat.setup.0':
+    'Ustaw ograniczniki zgodnie z instrukcją. Oprzyj całe stopy na platformie, plecy na oparciu, a barki pod poduszkami.',
+  'guide.machine-hack-squat.movement.0':
+    'Przejmij ciężar i zwolnij blokady. Opuść wózek powoli i wstań, odpychając się całymi stopami, bez blokowania kolan. Zablokuj wózek po serii.',
+  'guide.machine-hack-squat.checks.0':
+    'Nie odrywaj pięt, prowadź kolana zgodnie z kierunkiem palców.',
+  'guide.machine-hack-squat.mistakes.0':
+    'Skróć ruch, jeśli miednica odrywa się od oparcia.',
   'guide.machine-hip-abduction.scope':
     'Jednoczesne odwodzenie obu ud w siadzie wbrew oporowi maszyny.',
   'guide.machine-hip-abduction.setup.0':

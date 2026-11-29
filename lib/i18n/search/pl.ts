@@ -90,6 +90,11 @@ export default {
     'cable-glute-kickback': ['wymach nogi w tył wyciąg', 'pośladki wyciąg'],
     'standing-calf-raise': ['łydki stojąc', 'wspięcia stojąc'],
     'seated-calf-raise': ['łydki siedząc', 'wspięcia siedząc'],
+    'machine-hack-squat': [
+      'Hack squat',
+      'Hack-przysiad',
+      'Maszyna do hack-przysiadów',
+    ],
     'machine-hip-abduction': [
       'Maszyna do odwodzenia nóg',
       'Odwodzenie bioder na maszynie',

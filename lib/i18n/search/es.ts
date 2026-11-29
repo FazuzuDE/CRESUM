@@ -83,6 +83,11 @@ export default {
     'cable-glute-kickback': ['patada glúteo polea', 'patada atrás polea'],
     'standing-calf-raise': ['gemelos de pie', 'pantorrillas de pie'],
     'seated-calf-raise': ['gemelos sentado', 'pantorrillas sentado'],
+    'machine-hack-squat': [
+      'Sentadilla hack',
+      'Máquina hack',
+      'Sentadilla jaca',
+    ],
     'machine-hip-abduction': [
       'Máquina de abductores',
       'Apertura de piernas en máquina',

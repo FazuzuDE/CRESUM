@@ -187,6 +187,11 @@ export default {
       'sittande vadlyft',
       'tåhävningar sittande',
     ],
+    'machine-hack-squat': [
+      'Hack squat',
+      'Hack squat-maskin',
+      'Hack squat med släde',
+    ],
     'machine-hip-abduction': [
       'Abduktormaskin',
       'Höftabduktion i maskin',

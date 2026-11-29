@@ -87,6 +87,11 @@ export default {
     'cable-glute-kickback': ['cable kickback', 'makara kalça tekme'],
     'standing-calf-raise': ['ayakta calf raise', 'ayakta baldır'],
     'seated-calf-raise': ['oturarak calf raise', 'oturarak baldır'],
+    'machine-hack-squat': [
+      'Hack squat',
+      'Hack squat makinesi',
+      'Kızaklı hack squat',
+    ],
     'machine-hip-abduction': [
       'Abdüktör makinesi',
       'Bacak açma makinesi',

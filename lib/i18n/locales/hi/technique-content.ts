@@ -698,6 +698,14 @@ export default {
   'guide.seated-calf-raise.mistakes.2': 'पैर फिसलना: दोबारा रखें।',
   'guide.seated-calf-raise.adaptation':
     'सीटेड-काफ तकनीक का मशीन रूपांतरण। मशीन रिलीज़/सेफ्टी के लिए उसके निर्देश मानें।',
+  'guide.machine-hack-squat.scope': 'मशीन पर 45° हैक स्क्वाट',
+  'guide.machine-hack-squat.setup.0':
+    'मशीन के निर्देशों के अनुसार सुरक्षा स्टॉपर लगाएँ। दोनों तलवे प्लेट पर टिकाएँ, पीठ पीछे के पैड से सटाएँ और कंधे कंधों के पैड के नीचे रखें।',
+  'guide.machine-hack-squat.movement.0':
+    'भार सँभालकर लॉक खोलें। स्लेड को नियंत्रण से नीचे लाएँ, फिर पूरे तलवों से धक्का देकर ऊपर जाएँ और घुटनों को लॉक न करें। सेट के बाद स्लेड लॉक करें।',
+  'guide.machine-hack-squat.checks.0':
+    'एड़ियाँ टिकी रहें और घुटने पंजों की दिशा में जाएँ।',
+  'guide.machine-hack-squat.mistakes.0': 'कूल्हे पैड से उठें तो कम नीचे जाएँ।',
   'guide.machine-hip-abduction.scope':
     'बैठकर मशीन के प्रतिरोध के विरुद्ध दोनों जाँघों को बाहर ले जाना।',
   'guide.machine-hip-abduction.setup.0':

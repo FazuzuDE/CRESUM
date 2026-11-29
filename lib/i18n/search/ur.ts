@@ -274,6 +274,7 @@ export default {
       'baith kar airiyan uthana',
       'seated calf raise',
     ],
+    'machine-hack-squat': ['ہیک اسکواٹ', 'ہیک اسکواٹ مشین', 'Hack squat'],
     'machine-hip-abduction': [
       'ہپ ابڈکٹر مشین',
       'بیرونی ران کی مشین',

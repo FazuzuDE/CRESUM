@@ -244,6 +244,11 @@ export default {
       'siddende lægpres',
       'seated calf raise',
     ],
+    'machine-hack-squat': [
+      'Hack squat',
+      'Hack squat-maskine',
+      'Hack squat med slæde',
+    ],
     'machine-hip-abduction': [
       'Abduktormaskine',
       'Hofteabduktion på maskine',

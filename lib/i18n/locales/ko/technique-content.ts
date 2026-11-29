@@ -806,6 +806,15 @@ export default {
   'guide.seated-calf-raise.mistakes.2': '발이 미끄러짐: 위치를 다시 잡으세요.',
   'guide.seated-calf-raise.adaptation':
     '시티드 카프 동작을 머신에 맞게 조정했습니다. 잠금 해제와 안전장치는 해당 기구 안내를 따르세요.',
+  'guide.machine-hack-squat.scope': '45° 핵 스쿼트 (머신)',
+  'guide.machine-hack-squat.setup.0':
+    '기구 설명에 따라 안전 스토퍼를 맞춥니다. 발바닥 전체를 발판에 대고 등을 등받이에 밀착한 채 어깨를 패드 아래에 넣습니다.',
+  'guide.machine-hack-squat.movement.0':
+    '하중을 지탱한 뒤 잠금을 풉니다. 슬레드를 천천히 내렸다가 발바닥 전체로 밀어 올라오되 무릎을 잠그지 않습니다. 세트가 끝나면 슬레드를 잠급니다.',
+  'guide.machine-hack-squat.checks.0':
+    '뒤꿈치를 붙이고 무릎은 발끝 방향으로 움직입니다.',
+  'guide.machine-hack-squat.mistakes.0':
+    '골반이 패드에서 떨어지면 깊이를 줄입니다.',
   'guide.machine-hip-abduction.scope':
     '앉아서 기구의 저항을 이기며 양쪽 허벅지를 바깥으로 벌립니다.',
   'guide.machine-hip-abduction.setup.0':
