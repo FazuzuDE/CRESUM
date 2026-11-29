@@ -1,4 +1,5 @@
-import { forwardRef } from 'react';
+import { KeyboardModalHost } from './KeyboardControlsContext';
+import { forwardRef, useContext } from 'react';
 import {
   Modal as NativeModal,
   Text as NativeText,
@@ -92,6 +93,7 @@ export function LocalizedModal({
   ...props
 }: LocalizedModalProps) {
   const direction = useLayoutDirection();
+  const renderKeyboardHost = useContext(KeyboardModalHost);
   return (
     <NativeModal {...props}>
       <GestureHandlerRootView style={{ flex: 1 }}>
@@ -101,7 +103,9 @@ export function LocalizedModal({
           style={{ flex: 1, direction }}
         >
           {swipeBack ? <ModalBackAction action={swipeBack} /> : null}
-          {children}
+          {renderKeyboardHost
+            ? renderKeyboardHost({ active: props.visible !== false, children })
+            : children}
         </BackSwipeBoundary>
       </GestureHandlerRootView>
     </NativeModal>

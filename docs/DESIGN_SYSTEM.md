@@ -95,10 +95,10 @@ Scroll page content independently from the header. Keep the final action
 reachable above the dock or home indicator. Compact dialogs scroll within
 their own bounds.
 
-When the exercise search keyboard is open, use the round glass scroll control
-style for a crossed-out keyboard button just above the keyboard. Dismissing the
-keyboard preserves the query, filters and results. Show the scroll-return button
-again when the keyboard closes.
+When the native keyboard is open, show the round glass button with the
+crossed-out keyboard just above it on every page and on the frontmost modal.
+Dismissing the keyboard preserves entered values and filters. Show the
+scroll-return control again when the keyboard closes.
 
 On nested branded pages, pass the return action to the shared header.
 Show the localized Back control at the leading edge on the slogan line.

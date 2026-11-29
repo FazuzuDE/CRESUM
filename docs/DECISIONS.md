@@ -4831,6 +4831,12 @@ arrow after scrolling. Tapping down advances up to one viewport. Give the
 equipment catalog and equipment chooser a bounded sheet height so their
 scrollable rows have space on iOS and Android.
 
+## 2026-11-29 — Default keyboard dismiss control
+
+Use the existing glass crossed-out keyboard button throughout the app. Show
+it above the open native keyboard on the active page or frontmost modal.
+Tapping it dismisses the keyboard and preserves the current draft.
+
 ## 2026-11-29 — Down arrow reaches the end
 
 The shared down arrow moves to the end of the current vertical page in one tap,

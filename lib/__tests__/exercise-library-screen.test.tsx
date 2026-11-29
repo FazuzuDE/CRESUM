@@ -1,6 +1,7 @@
 import { renderedText } from './rendered-text';
 import { isPressable } from './pressable';
 import {
+  Dimensions,
   Keyboard,
   Platform,
   ScrollView,
@@ -10,6 +11,7 @@ import {
 } from 'react-native';
 import type { StyleProp, ViewStyle } from 'react-native';
 import type { ReactElement } from 'react';
+import { KeyboardControls } from '../../components/KeyboardControls';
 import { ExerciseLibrary } from '../../components/ExerciseLibrary';
 import { Workout } from '../../components/Workout';
 import { AppPicker } from '../../components/AppPicker';
@@ -112,6 +114,12 @@ describe('ExerciseLibrary', () => {
 
   it('hides the keyboard without clearing a filtered exercise search', async () => {
     const platform = jest.replaceProperty(Platform, 'OS', 'ios');
+    const getDimensions = jest.spyOn(Dimensions, 'get').mockReturnValue({
+      width: 390,
+      height: 800,
+      scale: 1,
+      fontScale: 1,
+    });
     const listeners = new Map<string, (event: unknown) => void>();
     const addListener = jest
       .spyOn(Keyboard, 'addListener')
@@ -125,7 +133,9 @@ describe('ExerciseLibrary', () => {
     let view!: ReturnType<typeof create>;
     await act(async () => {
       view = create(
-        <ExerciseLibrary visible presentation="page" onClose={jest.fn()} />,
+        <KeyboardControls>
+          <ExerciseLibrary visible presentation="page" onClose={jest.fn()} />
+        </KeyboardControls>,
       );
     });
     try {
@@ -141,11 +151,10 @@ describe('ExerciseLibrary', () => {
       };
       const search = () => view.root.findByType(TextInput);
       act(() => search().props.onChangeText('bench press'));
-      act(() => search().props.onFocus({}));
       expect(findPressable(view, 'Hide keyboard')).toBeUndefined();
       await act(async () =>
         listeners.get('keyboardWillChangeFrame')?.({
-          endCoordinates: { screenY: 500 },
+          endCoordinates: { screenY: 500, height: 300 },
         }),
       );
       const button = findPressable(view, 'Hide keyboard');
@@ -163,6 +172,7 @@ describe('ExerciseLibrary', () => {
       act(() => view.unmount());
       addListener.mockRestore();
       dismiss.mockRestore();
+      getDimensions.mockRestore();
       platform.restore();
     }
   });

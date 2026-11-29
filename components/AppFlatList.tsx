@@ -1,3 +1,4 @@
+import { KeyboardControlsInset } from './KeyboardControlsContext';
 import {
   createElement,
   isValidElement,
@@ -35,6 +36,7 @@ export function AppFlatList<T>({
 }: FlatListProps<T> &
   SafeAreaScrollProps & { dockAware?: boolean; hideScrollReturn?: boolean }) {
   const dockSpace = useContext(DockSpace);
+  const keyboardInset = useContext(KeyboardControlsInset);
   const bottomOverlay = dockAware ? dockSpace : 0;
   const ref = useRef<FlatList<T>>(null);
   const control = useScrollReturn(
@@ -81,7 +83,12 @@ export function AppFlatList<T>({
         style={{ flex: 1 }}
         contentContainerStyle={[
           contentContainerStyle,
-          { paddingBottom: spacing.xxxl + spacing.lg + bottomOverlay },
+          {
+            paddingBottom:
+              spacing.xxxl +
+              spacing.lg +
+              Math.max(bottomOverlay, props.horizontal ? 0 : keyboardInset),
+          },
         ]}
         scrollEventThrottle={props.scrollEventThrottle ?? 16}
         onLayout={(event) => {
