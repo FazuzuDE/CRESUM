@@ -66,6 +66,7 @@ import type {
   PlannedExercise,
   WorkoutTemplate,
   WorkoutExercise,
+  WorkoutSet,
 } from '@/lib/workout-model';
 import { WorkoutProgram } from './WorkoutProgram';
 import { useProgramScroll } from './useProgramScroll';
@@ -318,25 +319,25 @@ export function Workout({
       : previousEntry(history, exercise.libraryId, nextSet, session);
   const lastCompleted = (target: WorkoutExercise, setIndex: number) =>
     target.sets.slice(0, setIndex).findLast(isSetComplete);
-  const previousSet =
-    exercise && nextSet >= 0
-      ? (lastCompleted(exercise, nextSet) ?? historicalSet)
-      : undefined;
-  const repeat =
-    previousSet &&
+  const usablePrior = (candidate?: WorkoutSet) =>
+    candidate &&
     exercise &&
-    (previousSet.otherSideReps === undefined) ===
+    (candidate.otherSideReps === undefined) ===
       (exercise.sets[nextSet].otherSideReps === undefined) &&
-    entryIsValid(previousSet, exercise.libraryId)
-      ? previousSet
+    entryIsValid(candidate, exercise.libraryId)
+      ? candidate
       : undefined;
-  const setValues = (i: number) => {
-    return suggestSetValues(
+  const historical = usablePrior(historicalSet);
+  const repeat =
+    (exercise && nextSet >= 0
+      ? usablePrior(lastCompleted(exercise, nextSet))
+      : undefined) ?? historical;
+  const setValues = (i: number) =>
+    suggestSetValues(
       exercise,
       exercise.sets[i],
-      i === nextSet ? historicalSet : undefined,
+      i === nextSet ? historical : undefined,
     );
-  };
   const priorSummary =
     repeat &&
     (repeat.otherSideReps === undefined

@@ -107,6 +107,7 @@ export function Personalization({
       accessibilityLabel={label}
       accessibilityValue={{ text: value }}
       accessibilityState={{ expanded: expanded === key }}
+      aria-expanded={expanded === key}
       disabled={busy}
       onPress={() => toggle(key)}
       style={s.row}
@@ -173,6 +174,7 @@ export function Personalization({
         branded
         back={{
           accessibilityLabel: t('profile.back'),
+          label: t('nav.profile'),
           onPress: onClose,
           disabled: busy,
         }}

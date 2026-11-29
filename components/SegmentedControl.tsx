@@ -38,6 +38,7 @@ export function SegmentedControl<T extends string>({
             accessibilityRole="button"
             accessibilityLabel={item.accessibilityLabel ?? item.label}
             accessibilityState={{ selected: item.value === value, disabled }}
+            aria-pressed={item.value === value}
             disabled={disabled}
             onPress={() => onChange(item.value)}
             style={s.option}

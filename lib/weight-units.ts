@@ -20,9 +20,14 @@ export function displayWeight(value: string, unit: WeightUnit): string {
   const normalized = normalizeDecimalInput(value);
   if (unit === 'kg' || normalized === null) return value;
   const pounds = displayWeightNumber(Number(normalized), unit);
-  // An exponent cannot be fed back to the existing decimal editor.
-  if (!Number.isFinite(pounds) || /e/.test(String(pounds))) return value;
-  return String(pounds);
+  const [significand, exponent] = String(pounds).split('e');
+  if (exponent === undefined) return significand;
+  const [integer, fraction = ''] = significand.split('.');
+  const digits = integer + fraction;
+  const point = integer.length + Number(exponent);
+  if (point <= 0) return '0.' + '0'.repeat(-point) + digits;
+  if (point >= digits.length) return digits.padEnd(point, '0');
+  return digits.slice(0, point) + '.' + digits.slice(point);
 }
 
 export function displayWeightNumber(value: number, unit: WeightUnit): number {
