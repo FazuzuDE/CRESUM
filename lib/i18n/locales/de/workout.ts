@@ -1,4 +1,8 @@
 export default {
+  'entry.copyPrevious': 'Vorherigen Satz kopieren',
+  'entry.applyIncomplete': 'Auf offene Sätze anwenden',
+  'entry.apply': 'Anwenden',
+  'entry.repeat': '{{summary}} wiederholen',
   'workout.exerciseRestDefault': 'Standardpause für diese Übung (Sekunden)',
   'workout.restSecondsHint':
     'Gib 0–3600 Sekunden ein. Ein leeres Feld verwendet den Standard. Mit 0 überspringst du die Pause.',
@@ -32,8 +36,8 @@ export default {
   'workout.keepSet': 'Satz behalten',
   'workout.elapsed': '{{time}} vergangen',
   'workout.summary': {
-    one: '{{completed}}/{{count}} Satz · {{volume}} kg',
-    other: '{{completed}}/{{count}} Sätze · {{volume}} kg',
+    one: '{{completed}}/{{count}} Satz · {{volume}} {{weightUnit}}',
+    other: '{{completed}}/{{count}} Sätze · {{volume}} {{weightUnit}}',
   },
   'workout.last': 'Zuletzt: {{summary}}',
   'workout.first': 'Erste aufgezeichnete Ausführung',
@@ -44,9 +48,10 @@ export default {
   'workout.warmup':
     'Wärme dich separat auf. Wähle ein gut kontrollierbares Gewicht und lasse 2–3 Wiederholungen in Reserve.',
   'workout.changeRest': 'Pause: {{seconds}} s · ändern',
-  'workout.stepUp': 'Aufsteigen ohne Zusatzgewicht · 0 kg Zusatzlast eingeben.',
+  'workout.stepUp':
+    'Aufsteigen ohne Zusatzgewicht · 0 {{weightUnit}} Zusatzlast eingeben.',
   'workout.tableSet': 'SATZ',
-  'workout.tableKg': 'KG',
+  'workout.tableKg': '{{weightUnitUpper}}',
   'workout.tableReps': 'WDH.',
   'workout.tableDone': 'FERTIG',
   'workout.removeNamed': 'Satz {{index}} entfernen',
@@ -88,8 +93,8 @@ export default {
   'workout.discarding': 'Wird verworfen…',
   'workout.saved': 'Training gespeichert',
   'workout.savedSummary': {
-    one: '{{count, number}} Satz · {{volume}} kg · {{time}}',
-    other: '{{count, number}} Sätze · {{volume}} kg · {{time}}',
+    one: '{{count, number}} Satz · {{volume}} {{weightUnit}} · {{time}}',
+    other: '{{count, number}} Sätze · {{volume}} {{weightUnit}} · {{time}}',
   },
   'workout.position': '{{muscle}} · Übung {{index}} von {{total}}',
   'workout.allExercises': 'Alle Übungen',
@@ -113,7 +118,7 @@ export default {
   'entry.useKeypad': 'Tastatur verwenden',
   'entry.wheel': 'Auswahlrad',
   'entry.keypad': 'Tastatur',
-  'entry.weightHeading': 'GEWICHT · KG',
+  'entry.weightHeading': 'GEWICHT · {{weightUnitUpper}}',
   'entry.leftHeading': 'LINKE WDH.',
   'entry.rightHeading': 'RECHTE WDH.',
   'entry.repsHeading': 'WIEDERHOLUNGEN',
@@ -124,7 +129,7 @@ export default {
   'entry.phReps': 'Wdh.',
   'entry.phLeft': 'Links',
   'entry.phRight': 'Rechts',
-  'entry.stepWeight': 'Schritt · {{step}} kg',
+  'entry.stepWeight': 'Schritt · {{step}} {{weightUnit}}',
   'entry.stepReps': 'Schritt · 1 Wdh.',
   'entry.decreaseWeight': 'Gewicht verringern',
   'entry.increaseWeight': 'Gewicht erhöhen',
@@ -135,14 +140,14 @@ export default {
   'entry.decreaseRight': 'Rechte Wiederholungen verringern',
   'entry.increaseRight': 'Rechte Wiederholungen erhöhen',
   'entry.errorStepUp':
-    'Beim Aufsteigen ohne Zusatzgewicht 0 kg eingeben. Gib für jede Seite eine positive ganze Wiederholungszahl ein.',
+    'Beim Aufsteigen ohne Zusatzgewicht 0 {{weightUnit}} eingeben. Gib für jede Seite eine positive ganze Wiederholungszahl ein.',
   'entry.errorNumbers':
     'Gib ein nicht negatives Gewicht und eine positive ganze Wiederholungszahl ein.',
   'entry.saveValues': 'Satzwerte speichern',
   'entry.saveSummary': 'Speichern · {{summary}}',
   'entry.saveSet': 'Satz speichern',
-  'entry.singleSummary': '{{weight}} kg × {{reps}}',
-  'entry.bilateralSummary': '{{weight}} kg × {{reps}} / {{other}}',
+  'entry.singleSummary': '{{weight}} {{weightUnit}} × {{reps}}',
+  'entry.bilateralSummary': '{{weight}} {{weightUnit}} × {{reps}} / {{other}}',
   'error.invalidSet':
     'Gib ein gültiges Gewicht und eine ganze Wiederholungszahl ein.',
   'error.invalidEntry':

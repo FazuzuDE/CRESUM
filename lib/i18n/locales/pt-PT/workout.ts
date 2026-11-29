@@ -1,4 +1,8 @@
 export default {
+  'entry.copyPrevious': 'Copiar série anterior',
+  'entry.applyIncomplete': 'Aplicar às séries incompletas',
+  'entry.apply': 'Aplicar',
+  'entry.repeat': 'Repetir {{summary}}',
   'workout.exerciseRestDefault': 'Descanso predefinido do exercício (segundos)',
   'workout.restSecondsHint':
     'Introduz um valor entre 0 e 3600 segundos. Deixa em branco para usar a predefinição. Introduz 0 para saltar o descanso.',
@@ -31,9 +35,9 @@ export default {
   'workout.keepSet': 'Manter a série',
   'workout.elapsed': '{{time}} decorridos',
   'workout.summary': {
-    one: '{{completed}}/{{count}} série · {{volume}} kg',
-    other: '{{completed}}/{{count}} séries · {{volume}} kg',
-    many: '{{completed}}/{{count}} séries · {{volume}} kg',
+    one: '{{completed}}/{{count}} série · {{volume}} {{weightUnit}}',
+    other: '{{completed}}/{{count}} séries · {{volume}} {{weightUnit}}',
+    many: '{{completed}}/{{count}} séries · {{volume}} {{weightUnit}}',
   },
   'workout.last': 'Último: {{summary}}',
   'workout.first': 'Primeira sessão registada',
@@ -44,9 +48,10 @@ export default {
   'workout.warmup':
     'Faça o aquecimento à parte. Escolha uma carga controlável e deixe 2 a 3 repetições em reserva.',
   'workout.changeRest': 'Descanso: {{seconds}} s · alterar',
-  'workout.stepUp': 'Subida sem carga · introduza 0 kg de carga externa.',
+  'workout.stepUp':
+    'Subida sem carga · introduza 0 {{weightUnit}} de carga externa.',
   'workout.tableSet': 'SÉRIE',
-  'workout.tableKg': 'KG',
+  'workout.tableKg': '{{weightUnitUpper}}',
   'workout.tableReps': 'REPETIÇÕES',
   'workout.tableDone': 'CONCLUÍDA',
   'workout.removeNamed': 'Remover série {{index}}',
@@ -89,9 +94,9 @@ export default {
   'workout.discarding': 'A descartar…',
   'workout.saved': 'O treino foi guardado',
   'workout.savedSummary': {
-    one: '{{count, number}} série · {{volume}} kg · {{time}}',
-    other: '{{count, number}} séries · {{volume}} kg · {{time}}',
-    many: '{{count, number}} séries · {{volume}} kg · {{time}}',
+    one: '{{count, number}} série · {{volume}} {{weightUnit}} · {{time}}',
+    other: '{{count, number}} séries · {{volume}} {{weightUnit}} · {{time}}',
+    many: '{{count, number}} séries · {{volume}} {{weightUnit}} · {{time}}',
   },
   'workout.position': '{{muscle}} · Exercício {{index}} de {{total}}',
   'workout.allExercises': 'Todos os exercícios',
@@ -115,7 +120,7 @@ export default {
   'entry.useKeypad': 'Usar o teclado',
   'entry.wheel': 'Roda',
   'entry.keypad': 'Teclado',
-  'entry.weightHeading': 'PESO · KG',
+  'entry.weightHeading': 'PESO · {{weightUnitUpper}}',
   'entry.leftHeading': 'REPETIÇÕES À ESQUERDA',
   'entry.rightHeading': 'REPETIÇÕES À DIREITA',
   'entry.repsHeading': 'REPETIÇÕES',
@@ -126,7 +131,7 @@ export default {
   'entry.phReps': 'Repet.',
   'entry.phLeft': 'Esquerda',
   'entry.phRight': 'Direita',
-  'entry.stepWeight': 'Passo · {{step}} kg',
+  'entry.stepWeight': 'Passo · {{step}} {{weightUnit}}',
   'entry.stepReps': 'Incremento · 1 repetição',
   'entry.decreaseWeight': 'Diminuir o peso',
   'entry.increaseWeight': 'Aumentar o peso',
@@ -137,14 +142,14 @@ export default {
   'entry.decreaseRight': 'Diminuir o número de repetições à direita',
   'entry.increaseRight': 'Aumentar o número de repetições à direita',
   'entry.errorStepUp':
-    'Use 0 kg para a subida sem carga. Introduza um número inteiro positivo de repetições para cada lado.',
+    'Use 0 {{weightUnit}} para a subida sem carga. Introduza um número inteiro positivo de repetições para cada lado.',
   'entry.errorNumbers':
     'Introduza um peso não negativo e repetições inteiras positivas.',
   'entry.saveValues': 'Gravar os valores do série',
   'entry.saveSummary': 'Guardar · {{summary}}',
   'entry.saveSet': 'Gravar o série',
-  'entry.singleSummary': '{{weight}} kg × {{reps}}',
-  'entry.bilateralSummary': '{{weight}} kg × {{reps}} / {{other}}',
+  'entry.singleSummary': '{{weight}} {{weightUnit}} × {{reps}}',
+  'entry.bilateralSummary': '{{weight}} {{weightUnit}} × {{reps}} / {{other}}',
   'error.invalidSet':
     'Introduza um peso válido e um número inteiro de repetições.',
   'error.invalidEntry':

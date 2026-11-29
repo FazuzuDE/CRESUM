@@ -10,13 +10,14 @@ import {
   type WorkoutSet,
 } from './workout-model';
 export type SetValues = Pick<WorkoutSet, 'weight' | 'reps' | 'otherSideReps'>;
-export function entryStep(id: string): number {
+export function entryStep(id: string, unit: 'kg' | 'lb' = 'kg'): number {
   const equipment = findExercise(id)?.equipment ?? [];
-  if (equipment.includes('barbell')) return 2.5;
+  if (equipment.includes('barbell')) return unit === 'lb' ? 5 : 2.5;
   if (equipment.includes('dumbbell') || equipment.includes('kettlebell'))
-    return 1;
-  if (equipment.includes('machine') || equipment.includes('cable')) return 5;
-  return 2.5;
+    return unit === 'lb' ? 2.5 : 1;
+  if (equipment.includes('machine') || equipment.includes('cable'))
+    return unit === 'lb' ? 10 : 5;
+  return unit === 'lb' ? 5 : 2.5;
 }
 export function normalizedEntry(v: SetValues): SetValues {
   return {
@@ -33,9 +34,14 @@ export function entryIsValid(v: SetValues, id: string): boolean {
     (id !== 'bodyweight-step-up' || Number(v.weight.replace(',', '.')) === 0)
   );
 }
-export function weightOptions(value: string, step: number): string[] {
-  const values = Array.from({ length: Math.floor(500 / step) + 1 }, (_, i) =>
-      String(i * step),
+export function weightOptions(
+  value: string,
+  step: number,
+  maximum = 500,
+): string[] {
+  const values = Array.from(
+      { length: Math.floor(maximum / step) + 1 },
+      (_, i) => String(i * step),
     ),
     exact = Number(value.replace(',', '.'));
   if (
@@ -119,7 +125,7 @@ export function saveSetEntry(
   exerciseId: string,
   setId: string,
   values: SetValues,
-  markEntered = true,
+  markEntered: boolean | 'always' = true,
 ): WorkoutSession {
   if (session.id !== sessionId || session.finishedAt !== undefined)
     return session;
@@ -142,11 +148,28 @@ export function saveSetEntry(
   if (
     saved.weight === draft.weight &&
     saved.reps === draft.reps &&
-    saved.otherSideReps === draft.otherSideReps
+    saved.otherSideReps === draft.otherSideReps &&
+    (markEntered !== 'always' || original.entered)
   )
     return session;
-  return updateSet(session, e, s, draft, markEntered);
+  return updateSet(session, e, s, draft, Boolean(markEntered));
 }
+export function applySetEntry(
+  session: WorkoutSession,
+  sessionId: string,
+  exerciseId: string,
+  setIds: readonly string[],
+  values: SetValues,
+): WorkoutSession {
+  // One transform writes one snapshot. The normal editor guards also apply to
+  // every confirmed target, including sets completed while the sheet was open.
+  return setIds.reduce(
+    (current, id) =>
+      saveSetEntry(current, sessionId, exerciseId, id, values, 'always'),
+    session,
+  );
+}
+
 // New fragments carry their origin in the ID. The finish cutoff also excludes
 // untagged legacy fragments created during the current session.
 export function isPriorWorkout(

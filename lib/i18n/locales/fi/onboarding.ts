@@ -69,7 +69,7 @@ export default {
   'onboarding.birth': 'Syntymäaika',
   'onboarding.chooseDate': 'Valitse päivämäärä',
   'onboarding.height': 'Pituus (cm)',
-  'onboarding.weight': 'Kehonpaino (kg)',
+  'onboarding.weight': 'Kehonpaino ({{weightUnit}})',
   'onboarding.notProvided': 'Ei annettu',
   'onboarding.skipBody': 'Jatka ilman kehon tietoja',
   'onboarding.ready': 'Olet valmis aloittamaan',

@@ -1,4 +1,10 @@
 export default {
+  'profile.personalDetails': 'Особисті дані',
+  'profile.trainingGoal': 'Мета тренувань',
+  'profile.weightUnits': 'Одиниці ваги',
+  'profile.byRegion': 'За регіоном',
+  'profile.pounds': 'Фунти',
+  'profile.savePersonalization': 'Зберегти зміни',
   'profile.homeDesign': 'Дизайн головної',
   'profile.homeDesignOriginal': 'Оригінал',
   'profile.notificationTransparency': 'Прозорість сповіщень',

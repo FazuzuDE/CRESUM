@@ -1,3 +1,10 @@
+import { WeightInput } from './WeightInput';
+import { useWeightUnits } from './WeightUnitsProvider';
+import {
+  displayWeight,
+  displayWeightNumber,
+  storedWeight,
+} from '@/lib/weight-units';
 import {
   createThemedStyles,
   useAppColors,
@@ -93,6 +100,7 @@ export function Onboarding({
   const colors = useAppColors();
   const s = useStyles();
   const { t, locale } = useLocalization();
+  const { unit: weightUnit, label: weightLabel } = useWeightUnits();
   const { width, height } = useWindowDimensions();
   const welcomeArtworkWidth = Math.min(width, maxContentWidth);
   const welcomeArtworkNaturalHeight = welcomeArtworkWidth / welcomeArtworkRatio;
@@ -243,7 +251,7 @@ export function Onboarding({
   ) => {
     const height = name === 'heightCm';
     const value = state.answers[name] ?? '';
-    const unit = t(height ? 'onboarding.cm' : 'onboarding.kg');
+    const unit = height ? t('onboarding.cm') : weightLabel;
     if (row) {
       return (
         <View style={[s.bodyRow, s.bodyDivider]}>
@@ -251,13 +259,20 @@ export function Onboarding({
             {t(height ? 'onboarding.heightLabel' : 'onboarding.weightLabel')}
           </Text>
           <AppButton
-            title={`${value || '—'} ${unit}`}
+            title={`${(height ? value : displayWeight(value, weightUnit)) || '—'} ${unit}`}
             accessibilityLabel={label}
             presentation="text"
             secondary
             onPress={() => {
-              const max = height ? 300 : 1000;
-              const number = Number(value.replace(',', '.'));
+              const max = height
+                ? 300
+                : Math.floor(displayWeightNumber(1000, weightUnit));
+              const number = Number(
+                (height ? value : displayWeight(value, weightUnit)).replace(
+                  ',',
+                  '.',
+                ),
+              );
               setMeasurement({
                 field: name,
                 tenths:
@@ -265,7 +280,7 @@ export function Onboarding({
                     ? Math.min(max * 10, Math.round(number * 10))
                     : height
                       ? 1700
-                      : 700,
+                      : Math.round(displayWeightNumber(70, weightUnit) * 10),
                 whole: Array.from({ length: max + 1 }, (_, i) => String(i)),
               });
             }}
@@ -273,10 +288,11 @@ export function Onboarding({
         </View>
       );
     }
+    const Input = height ? TextInput : WeightInput;
     return (
       <View style={s.field}>
         <Text style={s.label}>{t('onboarding.optional', { label })}</Text>
-        <TextInput
+        <Input
           accessibilityLabel={label}
           value={value}
           onChangeText={(next) => {
@@ -882,7 +898,10 @@ export function Onboarding({
               ...state,
               answers: {
                 ...state.answers,
-                [measurement.field]: String(measurement.tenths / 10),
+                [measurement.field]:
+                  measurement.field === 'heightCm'
+                    ? String(measurement.tenths / 10)
+                    : storedWeight(String(measurement.tenths / 10), weightUnit),
               },
             });
             setMeasurement(undefined);
@@ -902,11 +921,9 @@ export function Onboarding({
               measurement.tenths % 10,
             ]}
             labels={[
-              t(
-                measurement.field === 'heightCm'
-                  ? 'onboarding.cm'
-                  : 'onboarding.kg',
-              ),
+              measurement.field === 'heightCm'
+                ? t('onboarding.cm')
+                : weightLabel,
               t('onboarding.decimalPart'),
             ]}
             onChange={(column, row) => {

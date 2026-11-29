@@ -1,3 +1,5 @@
+import { useWeightUnits } from './WeightUnitsProvider';
+import { storedWeight } from '@/lib/weight-units';
 import {
   createThemedStyles,
   useAppColors,
@@ -16,7 +18,7 @@ import { GlassCard } from './GlassCard';
 import { VolumeTrendChart } from './VolumeTrendChart';
 import { useLocalization } from './LocalizationProvider';
 import { formatDate } from '@/lib/i18n/format';
-import { volumeNumber, periodLabel } from '@/lib/i18n/progress';
+import { periodLabel } from '@/lib/i18n/progress';
 import { parseBodyWeight, type BodyWeightEntry } from '@/lib/body-weight';
 import {
   progressPeriodStart,
@@ -42,6 +44,7 @@ export function BodyWeight({
   const colors = useAppColors();
   const s = useStyles();
   const { t, locale } = useLocalization();
+  const { unit, label: unitLabel, number: weightNumber } = useWeightUnits();
   const [adding, setAdding] = useState(false),
     [value, setValue] = useState(''),
     [problem, setProblem] = useState(''),
@@ -67,8 +70,9 @@ export function BodyWeight({
     }
   };
   const save = async () => {
+    const kg = storedWeight(value, unit);
     try {
-      parseBodyWeight(value);
+      parseBodyWeight(kg);
     } catch {
       setProblem('invalid');
       return;
@@ -76,7 +80,7 @@ export function BodyWeight({
     try {
       setSaving(true);
       setProblem('');
-      await onRecord(value);
+      await onRecord(kg);
       setAdding(false);
       setValue('');
     } catch {
@@ -124,21 +128,21 @@ export function BodyWeight({
             <View>
               <Text style={s.label}>{t('body.initial')}</Text>
               <Text style={s.value}>
-                {volumeNumber(locale, initial.kg)}{' '}
-                <Text style={s.unit}>{t('progress.kg')}</Text>
+                {weightNumber(initial.kg)}{' '}
+                <Text style={s.unit}>{unitLabel}</Text>
               </Text>
             </View>
             <View>
               <Text style={s.label}>{t('body.current')}</Text>
               <Text style={s.value}>
-                {volumeNumber(locale, latest.kg)}{' '}
-                <Text style={s.unit}>{t('progress.kg')}</Text>
+                {weightNumber(latest.kg)}{' '}
+                <Text style={s.unit}>{unitLabel}</Text>
               </Text>
             </View>
           </View>
           <Text style={s.sub}>
             {t('body.change', {
-              change: `${latest.kg - initial.kg >= 0 ? '+' : ''}${volumeNumber(locale, Number((latest.kg - initial.kg).toFixed(2)))}`,
+              change: `${latest.kg - initial.kg >= 0 ? '+' : ''}${weightNumber(Number((latest.kg - initial.kg).toFixed(2)))}`,
             })}
           </Text>
         </>
@@ -162,7 +166,7 @@ export function BodyWeight({
           formatPoint={(p) =>
             t('body.point', {
               date: formatDate(locale, p.finishedAt),
-              value: volumeNumber(locale, p.volume),
+              value: weightNumber(p.volume),
             })
           }
           singlePointMessage={t('body.one')}
@@ -198,7 +202,7 @@ export function BodyWeight({
                 <TextInput
                   accessibilityLabel={t('body.input')}
                   keyboardType="decimal-pad"
-                  placeholder={t('progress.kg')}
+                  placeholder={unitLabel}
                   placeholderTextColor={colors.textTertiary}
                   style={s.input}
                   maxLength={32}
@@ -209,7 +213,13 @@ export function BodyWeight({
               </View>
               {problem ? (
                 <Text style={s.error} accessibilityRole="alert">
-                  {t(problem === 'invalid' ? 'body.invalid' : 'body.saveError')}
+                  {t(
+                    problem === 'invalid'
+                      ? unit === 'kg'
+                        ? 'body.invalid'
+                        : 'error.bodyWeight'
+                      : 'body.saveError',
+                  )}
                 </Text>
               ) : null}
               <AppButton

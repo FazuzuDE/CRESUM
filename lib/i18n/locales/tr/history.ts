@@ -2,14 +2,14 @@ export default {
   'history.title': 'Tarihçe',
   'history.details': 'Egzersiz detayları',
   'history.back': 'Tarihe Dön',
-  'history.metadata': '{{time}} geçti ; {{sets}} ; {{volume}} kg',
+  'history.metadata': '{{time}} geçti ; {{sets}} ; {{volume}} {{weightUnit}}',
   'history.completedSets': {
     one: '{{count, number}} tamamlanan set',
     other: '{{count, number}} tamamlanan set',
   },
-  'history.set': 'Set {{index, number}} ; {{weight}} kg x {{reps}}',
+  'history.set': 'Set {{index, number}} ; {{weight}} {{weightUnit}} x {{reps}}',
   'history.bilateralSet':
-    'Set {{index, number}} ; {{weight}} kg x {{reps}} L / {{other}} R',
+    'Set {{index, number}} ; {{weight}} {{weightUnit}} x {{reps}} L / {{other}} R',
   'history.noSets': 'Tamamlanmış set yok',
   'history.filterButton': 'Filtre; {{filter}}',
   'history.filter': 'Filtre Geçmişi',

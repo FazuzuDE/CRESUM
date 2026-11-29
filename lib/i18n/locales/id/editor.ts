@@ -16,7 +16,7 @@ export default {
   'editor.unavailable': 'Latihan tidak tersedia',
   'editor.unavailableNamed': 'Latihan {{id}} tidak tersedia',
   'editor.sets': 'Set yang direncanakan',
-  'editor.weight': 'Beban awal (kg) · opsional',
+  'editor.weight': 'Beban awal ({{weightUnit}}) · opsional',
   'editor.weightLabel': 'Beban awal dalam kilogram',
   'editor.unset': 'Belum diatur',
   'editor.help': 'Nilai rencana dapat diubah saat berlatih.',
@@ -29,7 +29,7 @@ export default {
   'editor.setCount': {
     other: '{{count, number}} set',
   },
-  'editor.weightValue': '{{weight}} kg',
+  'editor.weightValue': '{{weight}} {{weightUnit}}',
   'editor.weightUnset': 'beban belum diatur',
   'editor.editNamed': 'Ubah {{name}}',
   'editor.up': 'Pindahkan {{name}} ke atas',

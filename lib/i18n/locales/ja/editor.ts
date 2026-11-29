@@ -15,7 +15,7 @@ export default {
   'editor.unavailable': '利用できないエクササイズ',
   'editor.unavailableNamed': 'エクササイズ{{id}}は利用できません',
   'editor.sets': '予定セット数',
-  'editor.weight': '開始重量（kg）・任意',
+  'editor.weight': '開始重量（{{weightUnit}}）・任意',
   'editor.weightLabel': '開始重量（キログラム）',
   'editor.unset': '未設定',
   'editor.help': '予定の値はワークアウト中に変更できます。',
@@ -28,7 +28,7 @@ export default {
   'editor.setCount': {
     other: '{{count, number}}セット',
   },
-  'editor.weightValue': '{{weight}} kg',
+  'editor.weightValue': '{{weight}} {{weightUnit}}',
   'editor.weightUnset': '重量未設定',
   'editor.editNamed': '{{name}}を編集',
   'editor.up': '{{name}}を上へ移動',

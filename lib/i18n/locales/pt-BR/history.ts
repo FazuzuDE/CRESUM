@@ -2,16 +2,18 @@ export default {
   'history.title': 'História',
   'history.details': 'Detalhes do treino',
   'history.back': 'Voltar para História',
-  'history.metadata': '{{time}} decorridos · {{sets}} · {{volume}} kg',
+  'history.metadata':
+    '{{time}} decorridos · {{sets}} · {{volume}} {{weightUnit}}',
   'history.completedSets': {
     zero: '{{count, number}} séries concluídas',
     one: '{{count, number}} série concluída',
     many: '{{count, number}} séries concluídas',
     other: '{{count, number}} séries concluídas',
   },
-  'history.set': 'Série {{index, number}} · {{weight}} kg × {{reps}}',
+  'history.set':
+    'Série {{index, number}} · {{weight}} {{weightUnit}} × {{reps}}',
   'history.bilateralSet':
-    'Série {{index, number}} · {{weight}} kg × {{reps}} L / {{other}} R',
+    'Série {{index, number}} · {{weight}} {{weightUnit}} × {{reps}} L / {{other}} R',
   'history.noSets': 'Sem séries concluídos',
   'history.filterButton': 'Filtro · {{filter}}',
   'history.filter': 'Filtrar histórico',

@@ -1,4 +1,10 @@
 export default {
+  'profile.personalDetails': 'Thông tin cá nhân',
+  'profile.trainingGoal': 'Mục tiêu tập luyện',
+  'profile.weightUnits': 'Đơn vị khối lượng',
+  'profile.byRegion': 'Theo khu vực',
+  'profile.pounds': 'Pao',
+  'profile.savePersonalization': 'Lưu thay đổi',
   'profile.homeDesign': 'Thiết kế màn hình chính',
   'profile.homeDesignOriginal': 'Bản gốc',
   'profile.notificationTransparency': 'Độ trong suốt của thông báo',

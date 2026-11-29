@@ -2,14 +2,15 @@ export default {
   'history.title': 'Historia',
   'history.details': 'Treenin tiedot',
   'history.back': 'Takaisin historiaan',
-  'history.metadata': 'Kesto {{time}} · {{sets}} · {{volume}} kg',
+  'history.metadata': 'Kesto {{time}} · {{sets}} · {{volume}} {{weightUnit}}',
   'history.completedSets': {
     one: '{{count, number}} tehty sarja',
     other: '{{count, number}} tehtyä sarjaa',
   },
-  'history.set': 'Sarja {{index, number}} · {{weight}} kg × {{reps}}',
+  'history.set':
+    'Sarja {{index, number}} · {{weight}} {{weightUnit}} × {{reps}}',
   'history.bilateralSet':
-    'Sarja {{index, number}} · {{weight}} kg × {{reps}} V / {{other}} O',
+    'Sarja {{index, number}} · {{weight}} {{weightUnit}} × {{reps}} V / {{other}} O',
   'history.noSets': 'Ei tehtyjä sarjoja',
   'history.filterButton': 'Suodatin · {{filter}}',
   'history.filter': 'Suodata historiaa',

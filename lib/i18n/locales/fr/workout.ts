@@ -1,4 +1,8 @@
 export default {
+  'entry.copyPrevious': 'Copier la série précédente',
+  'entry.applyIncomplete': 'Appliquer aux séries non terminées',
+  'entry.apply': 'Appliquer',
+  'entry.repeat': 'Répéter {{summary}}',
   'workout.exerciseRestDefault':
     'Repos par défaut pour cet exercice (secondes)',
   'workout.restSecondsHint':
@@ -32,9 +36,9 @@ export default {
   'workout.keepSet': 'Garder la série',
   'workout.elapsed': '{{time}} écoulé',
   'workout.summary': {
-    one: '{{completed}}/{{count}} série · {{volume}} kg',
-    many: '{{completed}}/{{count}} séries · {{volume}} kg',
-    other: '{{completed}}/{{count}} séries · {{volume}} kg',
+    one: '{{completed}}/{{count}} série · {{volume}} {{weightUnit}}',
+    many: '{{completed}}/{{count}} séries · {{volume}} {{weightUnit}}',
+    other: '{{completed}}/{{count}} séries · {{volume}} {{weightUnit}}',
   },
   'workout.last': 'Dernière fois : {{summary}}',
   'workout.first': 'Première exécution enregistrée',
@@ -46,9 +50,9 @@ export default {
     'Échauffe-toi séparément. Choisis une charge maîtrisable et garde 2 à 3 répétitions en réserve.',
   'workout.changeRest': 'Repos : {{seconds}} s · modifier',
   'workout.stepUp':
-    'Montée sans charge supplémentaire · saisis 0 kg de charge externe.',
+    'Montée sans charge supplémentaire · saisis 0 {{weightUnit}} de charge externe.',
   'workout.tableSet': 'SÉRIE',
-  'workout.tableKg': 'KG',
+  'workout.tableKg': '{{weightUnitUpper}}',
   'workout.tableReps': 'RÉP.',
   'workout.tableDone': 'FAIT',
   'workout.removeNamed': 'Supprimer la série {{index}}',
@@ -92,9 +96,9 @@ export default {
   'workout.discarding': 'Abandon en cours…',
   'workout.saved': 'Séance enregistrée',
   'workout.savedSummary': {
-    one: '{{count, number}} série · {{volume}} kg · {{time}}',
-    many: '{{count, number}} séries · {{volume}} kg · {{time}}',
-    other: '{{count, number}} séries · {{volume}} kg · {{time}}',
+    one: '{{count, number}} série · {{volume}} {{weightUnit}} · {{time}}',
+    many: '{{count, number}} séries · {{volume}} {{weightUnit}} · {{time}}',
+    other: '{{count, number}} séries · {{volume}} {{weightUnit}} · {{time}}',
   },
   'workout.position': '{{muscle}} · Exercice {{index}} sur {{total}}',
   'workout.allExercises': 'Tous les exercices',
@@ -118,7 +122,7 @@ export default {
   'entry.useKeypad': 'Utiliser le clavier',
   'entry.wheel': 'Molette',
   'entry.keypad': 'Clavier',
-  'entry.weightHeading': 'POIDS · KG',
+  'entry.weightHeading': 'POIDS · {{weightUnitUpper}}',
   'entry.leftHeading': 'RÉP. À GAUCHE',
   'entry.rightHeading': 'RÉP. À DROITE',
   'entry.repsHeading': 'RÉPÉTITIONS',
@@ -129,7 +133,7 @@ export default {
   'entry.phReps': 'Rép.',
   'entry.phLeft': 'Gauche',
   'entry.phRight': 'Droite',
-  'entry.stepWeight': 'Pas · {{step}} kg',
+  'entry.stepWeight': 'Pas · {{step}} {{weightUnit}}',
   'entry.stepReps': 'Pas · 1 rép.',
   'entry.decreaseWeight': 'Diminuer le poids',
   'entry.increaseWeight': 'Augmenter le poids',
@@ -140,14 +144,14 @@ export default {
   'entry.decreaseRight': 'Diminuer les répétitions à droite',
   'entry.increaseRight': 'Augmenter les répétitions à droite',
   'entry.errorStepUp':
-    'Pour la montée sans charge supplémentaire, saisis 0 kg. Indique un nombre entier positif de répétitions pour chaque côté.',
+    'Pour la montée sans charge supplémentaire, saisis 0 {{weightUnit}}. Indique un nombre entier positif de répétitions pour chaque côté.',
   'entry.errorNumbers':
     'Saisis un poids positif ou nul et un nombre entier positif de répétitions.',
   'entry.saveValues': 'Enregistrer les valeurs de la série',
   'entry.saveSummary': 'Enregistrer · {{summary}}',
   'entry.saveSet': 'Enregistrer la série',
-  'entry.singleSummary': '{{weight}} kg × {{reps}}',
-  'entry.bilateralSummary': '{{weight}} kg × {{reps}} / {{other}}',
+  'entry.singleSummary': '{{weight}} {{weightUnit}} × {{reps}}',
+  'entry.bilateralSummary': '{{weight}} {{weightUnit}} × {{reps}} / {{other}}',
   'error.invalidSet':
     'Saisis un poids valide et un nombre entier de répétitions.',
   'error.invalidEntry':

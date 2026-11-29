@@ -69,7 +69,7 @@ export default {
   'onboarding.birth': 'Födelsedatum',
   'onboarding.chooseDate': 'Välj datum',
   'onboarding.height': 'Längd (cm)',
-  'onboarding.weight': 'Kroppsvikt (kg)',
+  'onboarding.weight': 'Kroppsvikt ({{weightUnit}})',
   'onboarding.notProvided': 'Ej angivet',
   'onboarding.skipBody': 'Fortsätt utan kroppsuppgifter',
   'onboarding.ready': 'Du är redo att börja',

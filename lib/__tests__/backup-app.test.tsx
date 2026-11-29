@@ -1,8 +1,9 @@
 import { SharingHub } from '../../components/workout-sharing/SharingHub';
 import App from '../../app/index';
 import { ProfileSettings } from '../../components/ProfileSettings';
-import { Onboarding } from '../../components/Onboarding';
-import { Text } from 'react-native';
+import { Personalization } from '../../components/Personalization';
+import { AppButton } from '../../components/AppButton';
+import { Text, TextInput } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { completeOnboardingForTest } from './onboarding-fixture';
 import {
@@ -68,63 +69,57 @@ it('exports a validated file through actual App/Profile without changing saved d
   expect(await AsyncStorage.getItem('fitflow_state_v1')).toBe(before);
   act(() => view.unmount());
 });
-it('does not replace data when personalization fails while waiting for pending writes', async () => {
+it('blocks a restore during a profile write and retains the draft if saving fails', async () => {
   let view: any;
   await act(async () => {
     view = create(<App />);
   });
+  const profile = view.root.findByType(ProfileSettings);
+  const restore = profile.props.backup.onRestore;
   const backup = await parseLocalBackup(await createLocalBackup(AsyncStorage));
+  const before = await AsyncStorage.getItem(ONBOARDING_KEY);
   const setter = jest.mocked(AsyncStorage.setItem);
   const original = setter.getMockImplementation()!;
   let reject!: (reason: Error) => void;
-  const pending = new Promise<void>((_, r) => {
-    reject = r;
+  const pending = new Promise<void>((_, rejectSave) => {
+    reject = rejectSave;
   });
-  let once = true;
-  setter.mockImplementation(async (k, v) => {
-    if (k === ONBOARDING_KEY && once) {
-      once = false;
-      await pending;
-    }
-    return original(k, v);
+  setter.mockImplementation(async (key, value) => {
+    if (key === ONBOARDING_KEY) await pending;
+    return original(key, value);
   });
-  act(() => view.root.findByType(ProfileSettings).props.onPersonalize());
-  act(() => {
-    const onboarding = view.root.findByType(Onboarding);
-    onboarding.props.onChange({
-      ...onboarding.props.state,
-      answers: {
-        ...onboarding.props.state.answers,
-        displayName: 'Unsaved name',
-      },
+  try {
+    act(() => profile.props.onPersonalize());
+    const personalization = view.root.findByType(Personalization);
+    const name = personalization
+      .findAllByType(TextInput)
+      .find((node: any) => node.props.accessibilityLabel === 'Your name');
+    act(() => name.props.onChangeText('Unsaved name'));
+    act(() =>
+      personalization
+        .findAllByType(AppButton)
+        .find((node: any) => node.props.title === 'Save changes')
+        .props.onPress(),
+    );
+    await act(async () => {
+      restore(backup);
+      reject(Error('disk full'));
+      await Promise.resolve();
     });
-    onboarding.props.onExit();
-  });
-  await act(async () => {
-    await Promise.resolve();
-  });
-  const beforeJournal = setter.mock.calls.filter(
-    ([k]) => k === RESTORE_JOURNAL_KEY,
-  ).length;
-  act(() =>
-    view.root.findByType(ProfileSettings).props.backup.onRestore(backup),
-  );
-  await act(async () => {
-    reject(Error('disk full'));
-    await Promise.resolve();
-  });
-  expect(
-    setter.mock.calls.filter(([k]) => k === RESTORE_JOURNAL_KEY),
-  ).toHaveLength(beforeJournal);
-  expect(
-    view.root
-      .findAllByType(Text)
-      .map((n: any) => n.props.children)
-      .flat()
-      .join(' '),
-  ).toContain('Save or retry');
-  setter.mockImplementation(original);
-  act(() => view.unmount());
+    expect(await AsyncStorage.getItem(RESTORE_JOURNAL_KEY)).toBeNull();
+    expect(await AsyncStorage.getItem(ONBOARDING_KEY)).toBe(before);
+    expect(name.props.value).toBe('Unsaved name');
+    expect(
+      personalization
+        .findAllByType(Text)
+        .some((node: any) =>
+          String(node.props.children).includes('could not be saved'),
+        ),
+    ).toBe(true);
+  } finally {
+    setter.mockImplementation(original);
+    act(() => view.unmount());
+  }
 });
 
 it('queues an incoming plan while restore is running and opens it only after reload', async () => {

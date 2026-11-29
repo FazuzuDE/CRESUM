@@ -70,7 +70,7 @@ export default {
   'onboarding.birth': 'تاریخ پیدائش',
   'onboarding.chooseDate': 'تاریخ منتخب کریں',
   'onboarding.height': 'قد (سینٹی میٹر)',
-  'onboarding.weight': 'جسمانی وزن (کلوگرام)',
+  'onboarding.weight': 'جسمانی وزن ({{weightUnit}})',
   'onboarding.notProvided': 'درج نہیں',
   'onboarding.skipBody': 'جسمانی تفصیل کے بغیر جاری رکھیں',
   'onboarding.ready': 'آپ شروع کرنے کے لیے تیار ہیں',

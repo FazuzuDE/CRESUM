@@ -1,4 +1,10 @@
 export default {
+  'profile.personalDetails': 'தனிப்பட்ட விவரங்கள்',
+  'profile.trainingGoal': 'பயிற்சி இலக்கு',
+  'profile.weightUnits': 'எடை அலகுகள்',
+  'profile.byRegion': 'பிராந்தியத்தின்படி',
+  'profile.pounds': 'பவுண்டுகள்',
+  'profile.savePersonalization': 'மாற்றங்களைச் சேமி',
   'profile.homeDesign': 'முகப்புத் திரை வடிவமைப்பு',
   'profile.homeDesignOriginal': 'அசல்',
   'profile.notificationTransparency': 'அறிவிப்புகளின் வெளிப்படைத்தன்மை',

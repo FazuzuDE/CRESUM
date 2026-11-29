@@ -2,13 +2,14 @@ export default {
   'history.title': '历史记录',
   'history.details': '训练详情',
   'history.back': '返回历史记录',
-  'history.metadata': '用时 {{time}} · {{sets}} · {{volume}} 千克',
+  'history.metadata': '用时 {{time}} · {{sets}} · {{volume}} {{weightUnit}}',
   'history.completedSets': {
     other: '已完成 {{count, number}} 组',
   },
-  'history.set': '第 {{index, number}} 组 · {{weight}} 千克 × {{reps}}',
+  'history.set':
+    '第 {{index, number}} 组 · {{weight}} {{weightUnit}} × {{reps}}',
   'history.bilateralSet':
-    '第 {{index, number}} 组 · {{weight}} 千克 × 左 {{reps}} / 右 {{other}}',
+    '第 {{index, number}} 组 · {{weight}} {{weightUnit}} × 左 {{reps}} / 右 {{other}}',
   'history.noSets': '暂无已完成的训练组',
   'history.filterButton': '筛选 · {{filter}}',
   'history.filter': '筛选历史记录',

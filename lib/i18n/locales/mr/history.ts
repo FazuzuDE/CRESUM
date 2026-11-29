@@ -2,14 +2,14 @@ export default {
   'history.title': 'इतिहास',
   'history.details': 'व्यायाम सत्राचे तपशील',
   'history.back': 'इतिहासावर परत जा',
-  'history.metadata': '{{time}} कालावधी · {{sets}} · {{volume}} किलो',
+  'history.metadata': '{{time}} कालावधी · {{sets}} · {{volume}} {{weightUnit}}',
   'history.completedSets': {
     one: '{{count, number}} पूर्ण सेट',
     other: '{{count, number}} पूर्ण सेट',
   },
-  'history.set': 'सेट {{index, number}} · {{weight}} किलो × {{reps}}',
+  'history.set': 'सेट {{index, number}} · {{weight}} {{weightUnit}} × {{reps}}',
   'history.bilateralSet':
-    'सेट {{index, number}} · {{weight}} किलो × डावे {{reps}} / उजवे {{other}}',
+    'सेट {{index, number}} · {{weight}} {{weightUnit}} × डावे {{reps}} / उजवे {{other}}',
   'history.noSets': 'पूर्ण झालेले सेट नाहीत',
   'history.filterButton': 'फिल्टर · {{filter}}',
   'history.filter': 'इतिहास फिल्टर करा',

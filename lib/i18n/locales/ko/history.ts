@@ -2,13 +2,14 @@ export default {
   'history.title': '기록',
   'history.details': '운동 상세',
   'history.back': '기록으로 돌아가기',
-  'history.metadata': '경과 시간 {{time}} · {{sets}} · {{volume}} kg',
+  'history.metadata':
+    '경과 시간 {{time}} · {{sets}} · {{volume}} {{weightUnit}}',
   'history.completedSets': {
     other: '완료한 {{count, number}}세트',
   },
-  'history.set': '{{index, number}}세트 · {{weight}} kg × {{reps}}',
+  'history.set': '{{index, number}}세트 · {{weight}} {{weightUnit}} × {{reps}}',
   'history.bilateralSet':
-    '{{index, number}}세트 · {{weight}} kg × 왼쪽 {{reps}} / 오른쪽 {{other}}',
+    '{{index, number}}세트 · {{weight}} {{weightUnit}} × 왼쪽 {{reps}} / 오른쪽 {{other}}',
   'history.noSets': '완료한 세트 없음',
   'history.filterButton': '필터 · {{filter}}',
   'history.filter': '기록 필터',

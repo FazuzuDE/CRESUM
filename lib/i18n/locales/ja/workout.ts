@@ -1,4 +1,8 @@
 export default {
+  'entry.copyPrevious': '前のセットをコピー',
+  'entry.applyIncomplete': '未完了のセットに適用',
+  'entry.apply': '適用',
+  'entry.repeat': '{{summary}} を繰り返す',
   'workout.exerciseRestDefault': '種目の既定の休憩時間（秒）',
   'workout.restSecondsHint':
     '0〜3600秒を入力してください。空欄にすると既定値を使用し、0を入力すると休憩をスキップします。',
@@ -28,7 +32,7 @@ export default {
   'workout.keepSet': 'セットを残す',
   'workout.elapsed': '経過{{time}}',
   'workout.summary': {
-    other: '{{completed}}/{{count}}セット・{{volume}} kg',
+    other: '{{completed}}/{{count}}セット・{{volume}} {{weightUnit}}',
   },
   'workout.last': '前回：{{summary}}',
   'workout.first': '最初に記録するセッション',
@@ -39,9 +43,9 @@ export default {
     'ウォームアップは別に行ってください。無理のない重量を選び、あと2〜3回できる余力を残しましょう。',
   'workout.changeRest': '休憩：{{seconds}}秒・変更',
   'workout.stepUp':
-    '追加重量なしのステップアップ・外部負荷は0 kgと入力してください。',
+    '追加重量なしのステップアップ・外部負荷は0 {{weightUnit}}と入力してください。',
   'workout.tableSet': 'セット',
-  'workout.tableKg': 'kg',
+  'workout.tableKg': '{{weightUnitUpper}}',
   'workout.tableReps': '回数',
   'workout.tableDone': '完了',
   'workout.removeNamed': 'セット{{index}}を削除',
@@ -81,7 +85,7 @@ export default {
   'workout.discarding': '破棄中…',
   'workout.saved': 'ワークアウトを保存しました',
   'workout.savedSummary': {
-    other: '{{count, number}}セット・{{volume}} kg・{{time}}',
+    other: '{{count, number}}セット・{{volume}} {{weightUnit}}・{{time}}',
   },
   'workout.position': '{{muscle}}・{{total}}種目中{{index}}種目目',
   'workout.allExercises': 'すべてのエクササイズ',
@@ -104,7 +108,7 @@ export default {
   'entry.useKeypad': 'キーパッドを使う',
   'entry.wheel': 'ホイール',
   'entry.keypad': 'キーパッド',
-  'entry.weightHeading': '重量・kg',
+  'entry.weightHeading': '重量・{{weightUnitUpper}}',
   'entry.leftHeading': '左側の回数',
   'entry.rightHeading': '右側の回数',
   'entry.repsHeading': '回数',
@@ -115,7 +119,7 @@ export default {
   'entry.phReps': '回数',
   'entry.phLeft': '左',
   'entry.phRight': '右',
-  'entry.stepWeight': '刻み幅・{{step}} kg',
+  'entry.stepWeight': '刻み幅・{{step}} {{weightUnit}}',
   'entry.stepReps': '刻み幅・1回',
   'entry.decreaseWeight': '重量を減らす',
   'entry.increaseWeight': '重量を増やす',
@@ -126,13 +130,13 @@ export default {
   'entry.decreaseRight': '右側の回数を減らす',
   'entry.increaseRight': '右側の回数を増やす',
   'entry.errorStepUp':
-    '追加重量なしのステップアップは0 kgです。両側の回数を正の整数で入力してください。',
+    '追加重量なしのステップアップは0 {{weightUnit}}です。両側の回数を正の整数で入力してください。',
   'entry.errorNumbers': '0以上の重量と、正の整数の回数を入力してください。',
   'entry.saveValues': 'セットの値を保存',
   'entry.saveSummary': '保存・{{summary}}',
   'entry.saveSet': 'セットを保存',
-  'entry.singleSummary': '{{weight}} kg × {{reps}}',
-  'entry.bilateralSummary': '{{weight}} kg × {{reps}}／{{other}}',
+  'entry.singleSummary': '{{weight}} {{weightUnit}} × {{reps}}',
+  'entry.bilateralSummary': '{{weight}} {{weightUnit}} × {{reps}}／{{other}}',
   'error.invalidSet': '有効な重量と整数の回数を入力してください。',
   'error.invalidEntry':
     '有効な重量と、両側の正の整数の回数を入力してください。',

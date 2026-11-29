@@ -1,4 +1,10 @@
 export default {
+  'profile.personalDetails': 'Personuppgifter',
+  'profile.trainingGoal': 'Träningsmål',
+  'profile.weightUnits': 'Viktenheter',
+  'profile.byRegion': 'Utifrån region',
+  'profile.pounds': 'Pund',
+  'profile.savePersonalization': 'Spara ändringar',
   'profile.homeDesign': 'Startsidans design',
   'profile.homeDesignOriginal': 'Original',
   'profile.notificationTransparency': 'Genomskinlighet för aviseringar',

@@ -64,7 +64,7 @@ export default {
   'onboarding.birth': 'วันเกิด',
   'onboarding.chooseDate': 'เลือกวันที่',
   'onboarding.height': 'ส่วนสูง (ซม.)',
-  'onboarding.weight': 'น้ำหนักตัว (กก.)',
+  'onboarding.weight': 'น้ำหนักตัว ({{weightUnit}})',
   'onboarding.notProvided': 'ยังไม่ได้ระบุ',
   'onboarding.skipBody': 'ข้ามข้อมูลร่างกาย',
   'onboarding.ready': 'พร้อมเริ่มแล้ว',

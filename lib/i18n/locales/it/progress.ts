@@ -113,11 +113,12 @@ export default {
   'progress.close': 'Chiudi',
   'progress.saving': 'Salvataggio…',
   'progress.vsPrevious': 'rispetto al periodo precedente',
-  'progress.valueKg': '{{value}} kg',
-  'progress.point': '{{name}}, {{date}}, {{value}} kg',
+  'progress.valueKg': '{{value}} {{weightUnit}}',
+  'progress.point': '{{name}}, {{date}}, {{value}} {{weightUnit}}',
   'progress.bilateral': '{{reps}} sx / {{other}} dx',
-  'progress.loggedSet': '{{weight}} kg × {{reps}}',
-  'progress.loggedBilateral': '{{weight}} kg × {{reps}} sx / {{other}} dx',
+  'progress.loggedSet': '{{weight}} {{weightUnit}} × {{reps}}',
+  'progress.loggedBilateral':
+    '{{weight}} {{weightUnit}} × {{reps}} sx / {{other}} dx',
   'muscle.map': 'Mappa muscolare',
   'muscle.workout': 'Allenamento',
   'muscle.seven': '7 giorni',
@@ -150,7 +151,7 @@ export default {
   'muscle.hideSets': 'Nascondere serie completati',
   'muscle.setRole': 'Serie {{index, number}} · {{role}}',
   'muscle.logged':
-    'Peso bloccato: {{weight}} kg · Ripetizioni bloccate: {{reps}}',
+    'Peso bloccato: {{weight}} {{weightUnit}} · Ripetizioni bloccate: {{reps}}',
   'muscle.front': 'Fronte',
   'muscle.back': 'Indietro',
   'volume.heading': 'VOLUME DI ALLENAMENTO',
@@ -161,14 +162,14 @@ export default {
   'volume.unchanged':
     'Volume di allenamento invariato rispetto al periodo precedente',
   'volume.increased':
-    'Volume di allenamento aumentato di {{amount}} kg rispetto al periodo precedente',
+    'Volume di allenamento aumentato di {{amount}} {{weightUnit}} rispetto al periodo precedente',
   'volume.decreased':
-    'Volume di allenamento ridotto di {{amount}} kg rispetto al periodo precedente',
+    'Volume di allenamento ridotto di {{amount}} {{weightUnit}} rispetto al periodo precedente',
   'volume.empty': 'Nessun allenamento in questo periodo ancora.',
   'volume.recent':
     'allenamenti recenti · {{shown, number}} di {{total, number}}',
-  'volume.lastThirty': 'Ultimi 30 giorni · kg',
-  'volume.byWorkout': 'Volume per allenamento · kg',
+  'volume.lastThirty': 'Ultimi 30 giorni · {{weightUnit}}',
+  'volume.byWorkout': 'Volume per allenamento · {{weightUnit}}',
   'volume.viewAll': 'Vedi tutti gli allenamenti in {{period}}',
   'volume.listTitle': 'Volumi di allenamento',
   'volume.close': 'Chiudere i volumi di allenamento',
@@ -188,9 +189,9 @@ export default {
   'chart.oneWorkout': 'Un allenamento salvato; nessuna curva ancora.',
   'chart.point': '{{measure}}: {{point}}',
   'series.point':
-    'Stima 1RM: {{name}}, {{date}}, {{value}} kg stimati da {{weight}} kg × {{reps}}',
-  'series.value': '{{value}} kg stimati',
-  'series.source': 'Da {{weight}} kg × {{reps}}',
+    'Stima 1RM: {{name}}, {{date}}, {{value}} {{weightUnit}} stimati da {{weight}} {{weightUnit}} × {{reps}}',
+  'series.value': '{{value}} {{weightUnit}} stimati',
+  'series.source': 'Da {{weight}} {{weightUnit}} × {{reps}}',
   'series.title': 'Stima 1RM · per allenamento',
   'series.empty':
     'Non ci sono dati 1RM stimati per questo esercizio in {{period}}.',
@@ -222,7 +223,7 @@ export default {
   'stats.logged': 'serie bloccati',
   'stats.back': '‹ Statistiche',
   'stats.backA11y': 'Torna alle statistiche di esercizio',
-  'stats.source': 'Da {{weight}} kg × {{reps}} · Stima Epley',
+  'stats.source': 'Da {{weight}} {{weightUnit}} × {{reps}} · Stima Epley',
   'stats.included':
     'Sono inclusi solo le serie completati per questo esercizio.',
   'performance.title': 'Prestazioni di esercizio logged',
@@ -248,22 +249,22 @@ export default {
   'performance.choice': 'Visualizza {{name}} prestazioni',
   'body.title': 'Peso corporeo',
   'body.add': 'Aggiungere la misurazione',
-  'body.recorded': 'Misurazioni registrate · kg',
+  'body.recorded': 'Misurazioni registrate · {{weightUnit}}',
   'body.loadError':
     'Il peso corporeo salvato non è disponibile. Le tue misure non sono state modificate.',
   'body.retry': 'Riprovare le misurazioni',
   'body.initial': 'Iniziale',
   'body.current': 'Corrente',
-  'body.change': '{{change}} kg dalla prima misurazione',
+  'body.change': '{{change}} {{weightUnit}} dalla prima misurazione',
   'body.empty':
     'Aggiungi la tua prima misurazione per iniziare a monitorare il peso corporeo.',
-  'body.point': '{{date}} · {{value}} kg',
+  'body.point': '{{date}} · {{value}} {{weightUnit}}',
   'body.one':
     "Una misura salvata. Aggiungine un'altra per vedere il tuo trend.",
   'body.noPeriod':
     'Nessuna misurazione in {{period}}. Le tue misurazioni precedenti vengono mantenute.',
   'body.addCurrent': 'Aggiungi la tua misura attuale. {{date}}',
-  'body.input': 'Peso corporeo attuale (kg)',
+  'body.input': 'Peso corporeo attuale ({{weightUnit}})',
   'body.save': 'Salva la misurazione',
   'body.invalid': 'Inserire un peso corporeo valido compreso tra 0 e 1.000 kg.',
   'body.saveError': 'Impossibile salvare la misurazione. Riprova.',
@@ -295,9 +296,10 @@ export default {
     other: 'Tutti gli allenamenti {{count, number}} in {{period}}',
   },
   'series.count': {
-    one: '{{count, number}} allenamento in {{period}} · kg stimato',
-    many: '{{count, number}} allenamenti in {{period}} · kg stimati',
-    other: '{{count, number}} allenamenti in {{period}} · kg stimati',
+    one: '{{count, number}} allenamento in {{period}} · {{weightUnit}} stimato',
+    many: '{{count, number}} allenamenti in {{period}} · {{weightUnit}} stimati',
+    other:
+      '{{count, number}} allenamenti in {{period}} · {{weightUnit}} stimati',
   },
   'series.viewAllA11y': {
     one: 'Mostra {{count, number}} punto dell’1RM stimato in {{period}}',

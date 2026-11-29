@@ -71,7 +71,7 @@ export default {
   'onboarding.birth': 'जन्मतिथि',
   'onboarding.chooseDate': 'तारीख चुनें',
   'onboarding.height': 'लंबाई (सेमी)',
-  'onboarding.weight': 'शरीर का वजन (किग्रा)',
+  'onboarding.weight': 'शरीर का वजन ({{weightUnit}})',
   'onboarding.notProvided': 'नहीं बताया गया',
   'onboarding.skipBody': 'शरीर की जानकारी दिए बिना जारी रखें',
   'onboarding.ready': 'आप शुरू करने के लिए तैयार हैं',

@@ -72,7 +72,7 @@ export default {
   'onboarding.birth': 'تاريخ الميلاد',
   'onboarding.chooseDate': 'اختر التاريخ',
   'onboarding.height': 'الطول (سم)',
-  'onboarding.weight': 'وزن الجسم (كجم)',
+  'onboarding.weight': 'وزن الجسم ({{weightUnit}})',
   'onboarding.notProvided': 'غير مقدم',
   'onboarding.skipBody': 'المتابعة دون بيانات الجسم',
   'onboarding.ready': 'أنت جاهز للبدء',

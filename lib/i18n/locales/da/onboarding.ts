@@ -70,7 +70,7 @@ export default {
   'onboarding.birth': 'Fødselsdato',
   'onboarding.chooseDate': 'Vælg dato',
   'onboarding.height': 'Højde (cm)',
-  'onboarding.weight': 'Kropsvægt (kg)',
+  'onboarding.weight': 'Kropsvægt ({{weightUnit}})',
   'onboarding.notProvided': 'Ikke oplyst',
   'onboarding.skipBody': 'Fortsæt uden kropsoplysninger',
   'onboarding.ready': 'Du er klar til at starte',

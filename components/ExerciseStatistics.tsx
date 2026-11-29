@@ -1,3 +1,6 @@
+import { SegmentedControl } from './SegmentedControl';
+import { useWeightUnits } from './WeightUnitsProvider';
+import { displayWeightNumber } from '@/lib/weight-units';
 import { createThemedStyles } from '@/components/AppThemeProvider';
 import { LocalizedText as Text } from '@/components/LayoutDirection';
 import { ScreenModal } from './ScreenModal';
@@ -24,12 +27,7 @@ import { radius, spacing, typography } from '@/lib/theme';
 import { useLocalization } from './LocalizationProvider';
 import { catalogLabel } from '@/lib/i18n/catalog';
 import { formatNumber } from '@/lib/i18n/format';
-import {
-  progressNumber,
-  progressDate,
-  periodLabel,
-  volumeNumber,
-} from '@/lib/i18n/progress';
+import { progressNumber, progressDate, periodLabel } from '@/lib/i18n/progress';
 
 const metrics = [
   { id: 'estimated1RM', key: 'progress.estimated' },
@@ -50,8 +48,9 @@ export function ExerciseStatistics({
 }) {
   const s = useStyles();
   const { t, locale } = useLocalization();
+  const { unit, label: unitLabel } = useWeightUnits();
   const number = (v: number, estimate = false) =>
-    progressNumber(locale, v, estimate);
+    progressNumber(locale, displayWeightNumber(v, unit), estimate);
   const date = (v: number) => progressDate(locale, v);
   const goblet =
     exerciseId === 'goblet-squat' || exerciseId === 'kettlebell-goblet-squat';
@@ -121,69 +120,49 @@ export function ExerciseStatistics({
   return (
     <View style={s.content}>
       {goblet ? (
-        <View style={s.segments} accessibilityLabel={t('library.equipment')}>
-          {['all', 'goblet-squat', 'kettlebell-goblet-squat'].map((id) => {
-            const title = id === 'all' ? t('library.all') : equipmentName(id);
-            return (
-              <Pressable
-                key={id}
-                accessibilityRole="button"
-                accessibilityLabel={title}
-                accessibilityState={{ selected: equipment === id }}
-                onPress={() => {
-                  setEquipment(id);
-                  setSelected(undefined);
-                }}
-                style={[s.segment, equipment === id && s.active]}
-              >
-                <Text style={[s.segmentText, equipment === id && s.activeText]}>
-                  {title}
-                </Text>
-              </Pressable>
-            );
-          })}
-        </View>
+        <SegmentedControl
+          accessibilityLabel={t('library.equipment')}
+          options={['all', 'goblet-squat', 'kettlebell-goblet-squat'].map(
+            (value) => ({
+              value,
+              label: value === 'all' ? t('library.all') : equipmentName(value),
+            }),
+          )}
+          value={equipment}
+          onChange={(value) => {
+            setEquipment(value);
+            setSelected(undefined);
+          }}
+        />
       ) : null}
-      <View style={s.segments} accessibilityLabel={t('stats.periodGroup')}>
-        {PROGRESS_PERIODS.map((p) => (
-          <Pressable
-            key={p.id}
-            accessibilityRole="button"
-            accessibilityLabel={t('stats.periodAction', {
-              period: periodLabel(t, p.id),
-            })}
-            accessibilityState={{ selected: p.id === period }}
-            onPress={() => {
-              setPeriod(p.id);
-              setSelected(undefined);
-            }}
-            style={[s.segment, p.id === period && s.active]}
-          >
-            <Text style={[s.segmentText, p.id === period && s.activeText]}>
-              {periodLabel(t, p.id)}
-            </Text>
-          </Pressable>
-        ))}
-      </View>
-      <View style={s.segments} accessibilityLabel={t('stats.metricGroup')}>
-        {metrics.map((m) => (
-          <Pressable
-            key={m.id}
-            accessibilityRole="button"
-            accessibilityLabel={t('stats.metricAction', { metric: t(m.key) })}
-            accessibilityState={{ selected: m.id === metric }}
-            onPress={() => {
-              setMetric(m.id);
-              setSelected(undefined);
-            }}
-            style={[s.segment, m.id === metric && s.active]}
-          >
-            <Text style={[s.segmentText, m.id === metric && s.activeText]}>
-              {t(m.key)}
-            </Text>
-          </Pressable>
-        ))}
-      </View>
+      <SegmentedControl
+        accessibilityLabel={t('stats.periodGroup')}
+        options={PROGRESS_PERIODS.map(({ id }) => ({
+          value: id,
+          label: periodLabel(t, id),
+          accessibilityLabel: t('stats.periodAction', {
+            period: periodLabel(t, id),
+          }),
+        }))}
+        value={period}
+        onChange={(value) => {
+          setPeriod(value);
+          setSelected(undefined);
+        }}
+      />
+      <SegmentedControl
+        accessibilityLabel={t('stats.metricGroup')}
+        options={metrics.map(({ id, key }) => ({
+          value: id,
+          label: t(key),
+          accessibilityLabel: t('stats.metricAction', { metric: t(key) }),
+        }))}
+        value={metric}
+        onChange={(value) => {
+          setMetric(value);
+          setSelected(undefined);
+        }}
+      />
       <View style={s.card}>
         <Text style={s.caption}>
           {label.toUpperCase()}
@@ -196,7 +175,7 @@ export function ExerciseStatistics({
             {result.value === undefined
               ? '—'
               : number(result.value, metric === 'estimated1RM')}{' '}
-            <Text style={s.unit}>{t('progress.kg')}</Text>
+            <Text style={s.unit}>{unitLabel}</Text>
           </Text>
           {comparison ? (
             <View style={s.comparison}>
@@ -331,8 +310,9 @@ function LoggedExerciseSets({
 }) {
   const s = useStyles();
   const { t, locale } = useLocalization();
+  const { unit, number: weightNumber } = useWeightUnits();
   const number = (v: number, estimate = false) =>
-    progressNumber(locale, v, estimate);
+    progressNumber(locale, displayWeightNumber(v, unit), estimate);
   const date = (v: number) => progressDate(locale, v);
   return (
     <ScreenModal
@@ -412,7 +392,7 @@ function LoggedExerciseSets({
               </Text>
               <Text style={s.note}>
                 {t('stats.source', {
-                  weight: volumeNumber(locale, point.estimateSource!.weight),
+                  weight: weightNumber(point.estimateSource!.weight),
                   reps: formatNumber(locale, point.estimateSource!.reps),
                 })}
               </Text>
@@ -426,31 +406,6 @@ function LoggedExerciseSets({
 }
 const useStyles = createThemedStyles((colors) => ({
   content: { gap: spacing.md, paddingBottom: spacing.lg },
-  segments: {
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    gap: spacing.xxs,
-    backgroundColor: colors.surfaceSubtle,
-    borderRadius: radius.md,
-    padding: spacing.xxs,
-  },
-  segment: {
-    flexGrow: 1,
-    flexBasis: 44,
-    minHeight: 44,
-    justifyContent: 'center',
-    alignItems: 'center',
-    paddingHorizontal: spacing.xs,
-    paddingVertical: spacing.xs,
-    borderRadius: radius.sm,
-  },
-  segmentText: {
-    ...typography.caption,
-    color: colors.textSecondary,
-    textAlign: 'center',
-  },
-  active: { backgroundColor: colors.primaryTint },
-  activeText: { color: colors.primary },
   card: {
     gap: spacing.sm,
     backgroundColor: colors.surface,

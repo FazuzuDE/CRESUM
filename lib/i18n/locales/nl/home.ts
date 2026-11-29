@@ -30,7 +30,7 @@ export default {
   'home.local': '· lokaal opgeslagen',
   'home.totalVolume': 'Totaal volume',
   'home.tonnes': '{{value}} t',
-  'home.kilograms': '{{value}} kg',
+  'home.kilograms': '{{value}} {{weightUnit}}',
   'home.week': 'Je week',
   'home.workouts': {
     one: '{{count, number}} training',
@@ -41,7 +41,7 @@ export default {
   'home.day': '{{date}}: {{completed}}',
   'home.dayToday': '{{date}}: {{completed}}, vandaag',
   'home.last': 'LAATSTE TRAININGEN',
-  'home.volume': 'Trainingsvolume: {{value}} kg',
+  'home.volume': 'Trainingsvolume: {{value}} {{weightUnit}}',
   'home.empty':
     'Nog geen voltooide trainingen. Maak er een af om je recente training te zien.',
   'home.templates': 'Trainingsplannen',

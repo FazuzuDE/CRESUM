@@ -1,3 +1,5 @@
+import { displayWeightNumber } from '@/lib/weight-units';
+import { useWeightUnits } from './WeightUnitsProvider';
 import {
   createThemedStyles,
   useAppColors,
@@ -25,11 +27,7 @@ import { progressTypography, radius, spacing, typography } from '@/lib/theme';
 import { volumeChartScale, volumeChartTick } from '@/lib/training-volume-chart';
 import { useLocalization } from './LocalizationProvider';
 import { formatDate } from '@/lib/i18n/format';
-import {
-  volumeNumber as localizedVolume,
-  progressDate,
-  periodLabel,
-} from '@/lib/i18n/progress';
+import { progressDate, periodLabel } from '@/lib/i18n/progress';
 
 type Props = {
   totalVolume: number;
@@ -50,7 +48,7 @@ export function TrainingVolume({
   const s = useStyles();
   const { t, locale } = useLocalization();
   const periodText = periodLabel(t, period);
-  const volumeNumber = (v: number) => localizedVolume(locale, v);
+  const { unit, number: volumeNumber, label: unitLabel } = useWeightUnits();
   const volumeLabel = (v: number) =>
     t('progress.valueKg', { value: volumeNumber(v) });
   const fullDate = (v: number) => progressDate(locale, v);
@@ -72,7 +70,7 @@ export function TrainingVolume({
     spacing.xxl,
     ...scale.ticks.map(
       (tick) =>
-        volumeChartTick(tick, locale).length *
+        volumeChartTick(displayWeightNumber(tick, unit), locale).length *
         progressTypography.chart.fontSize *
         0.5 *
         textScale,
@@ -158,8 +156,7 @@ export function TrainingVolume({
       <Text style={s.cardLabel}>{t('volume.heading')}</Text>
       <View style={s.totalRow}>
         <Text style={[s.big, { flexBasis: spacing.xxxl * 4 * textScale }]}>
-          {volumeNumber(totalVolume)}{' '}
-          <Text style={s.unit}>{t('progress.kg')}</Text>
+          {volumeNumber(totalVolume)} <Text style={s.unit}>{unitLabel}</Text>
         </Text>
         {comparison ? (
           <View
@@ -272,7 +269,10 @@ export function TrainingVolume({
                             },
                           ]}
                         >
-                          {volumeChartTick(tick, locale)}
+                          {volumeChartTick(
+                            displayWeightNumber(tick, unit),
+                            locale,
+                          )}
                         </Text>
                       ))}
                     </View>

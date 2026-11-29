@@ -1,3 +1,5 @@
+import { useWeightUnits } from './WeightUnitsProvider';
+import { displayWeightNumber } from '@/lib/weight-units';
 import {
   createThemedStyles,
   useAppColors,
@@ -27,9 +29,10 @@ export function EstimatedOneRepMaxBars({
   const colors = useAppColors();
   const s = useStyles();
   const { t, locale } = useLocalization();
+  const { unit } = useWeightUnits();
   const measureLabel = customMeasureLabel ?? t('progress.estimated');
   const volumeNumber = (value: number) =>
-    progressNumber(locale, value, value !== 0);
+    progressNumber(locale, displayWeightNumber(value, unit), value !== 0);
   const shortMonth = (time: number) =>
     formatDate(locale, time, { month: 'short' });
   const { width, fontScale } = useWindowDimensions();
@@ -42,7 +45,7 @@ export function EstimatedOneRepMaxBars({
     spacing.xxl,
     ...scale.ticks.map(
       (tick) =>
-        volumeChartTick(tick, locale).length *
+        volumeChartTick(displayWeightNumber(tick, unit), locale).length *
         progressTypography.chart.fontSize *
         0.5 *
         textScale,
@@ -124,7 +127,7 @@ export function EstimatedOneRepMaxBars({
                     },
                   ]}
                 >
-                  {volumeChartTick(tick, locale)}
+                  {volumeChartTick(displayWeightNumber(tick, unit), locale)}
                 </Text>
               ))}
             </View>

@@ -70,7 +70,7 @@ export default {
   'onboarding.birth': 'பிறந்த தேதி',
   'onboarding.chooseDate': 'தேதியை தேர்ந்தெடு',
   'onboarding.height': 'உயரம் (செ.மீ)',
-  'onboarding.weight': 'உடல் எடை (கிலோ)',
+  'onboarding.weight': 'உடல் எடை ({{weightUnit}})',
   'onboarding.notProvided': 'வழங்கப்படவில்லை',
   'onboarding.skipBody': 'உடல் விவரங்களுடன் தொடர்க',
   'onboarding.ready': 'துவக்கத் தயாராக இருக்கிறீர்கள்',

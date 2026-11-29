@@ -2,13 +2,14 @@ export default {
   'history.title': '履歴',
   'history.details': 'ワークアウトの詳細',
   'history.back': '履歴に戻る',
-  'history.metadata': '経過{{time}}・{{sets}}・{{volume}} kg',
+  'history.metadata': '経過{{time}}・{{sets}}・{{volume}} {{weightUnit}}',
   'history.completedSets': {
     other: '完了{{count, number}}セット',
   },
-  'history.set': 'セット{{index, number}}・{{weight}} kg × {{reps}}',
+  'history.set':
+    'セット{{index, number}}・{{weight}} {{weightUnit}} × {{reps}}',
   'history.bilateralSet':
-    'セット{{index, number}}・{{weight}} kg × 左{{reps}}／右{{other}}',
+    'セット{{index, number}}・{{weight}} {{weightUnit}} × 左{{reps}}／右{{other}}',
   'history.noSets': '完了したセットはありません',
   'history.filterButton': '絞り込み・{{filter}}',
   'history.filter': '履歴を絞り込む',

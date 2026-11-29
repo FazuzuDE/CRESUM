@@ -2,14 +2,15 @@ export default {
   'history.title': 'Historik',
   'history.details': 'Træningsdetaljer',
   'history.back': 'Tilbage til historikken',
-  'history.metadata': '{{time}} træningstid · {{sets}} · {{volume}} kg',
+  'history.metadata':
+    '{{time}} træningstid · {{sets}} · {{volume}} {{weightUnit}}',
   'history.completedSets': {
     one: '{{count, number}} færdigt sæt',
     other: '{{count, number}} færdige sæt',
   },
-  'history.set': 'Sæt {{index, number}} · {{weight}} kg × {{reps}}',
+  'history.set': 'Sæt {{index, number}} · {{weight}} {{weightUnit}} × {{reps}}',
   'history.bilateralSet':
-    'Sæt {{index, number}} · {{weight}} kg × {{reps}} V / {{other}} H',
+    'Sæt {{index, number}} · {{weight}} {{weightUnit}} × {{reps}} V / {{other}} H',
   'history.noSets': 'Ingen færdige sæt',
   'history.filterButton': 'Filter · {{filter}}',
   'history.filter': 'Filtrér historikken',

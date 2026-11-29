@@ -1,4 +1,10 @@
 export default {
+  'profile.personalDetails': 'Личные данные',
+  'profile.trainingGoal': 'Цель тренировок',
+  'profile.weightUnits': 'Единицы веса',
+  'profile.byRegion': 'По региону',
+  'profile.pounds': 'Фунты',
+  'profile.savePersonalization': 'Сохранить изменения',
   'profile.homeDesign': 'Дизайн главной',
   'profile.homeDesignOriginal': 'Оригинал',
   'profile.notificationTransparency': 'Прозрачность уведомлений',

@@ -71,7 +71,7 @@ export default {
   'onboarding.birth': 'Tanggal lahir',
   'onboarding.chooseDate': 'Pilih tanggal',
   'onboarding.height': 'Tinggi badan (cm)',
-  'onboarding.weight': 'Berat badan (kg)',
+  'onboarding.weight': 'Berat badan ({{weightUnit}})',
   'onboarding.notProvided': 'Belum diisi',
   'onboarding.skipBody': 'Lanjutkan tanpa detail tubuh',
   'onboarding.ready': 'Anda siap memulai',

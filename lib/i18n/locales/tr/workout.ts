@@ -1,4 +1,8 @@
 export default {
+  'entry.copyPrevious': 'Önceki seti kopyala',
+  'entry.applyIncomplete': 'Tamamlanmamış setlere uygula',
+  'entry.apply': 'Uygula',
+  'entry.repeat': '{{summary}} tekrar et',
   'workout.exerciseRestDefault':
     'Hareketin varsayılan dinlenme süresi (saniye)',
   'workout.restSecondsHint':
@@ -30,8 +34,8 @@ export default {
   'workout.keepSet': 'Seti tut',
   'workout.elapsed': '{{time}} geçti',
   'workout.summary': {
-    one: '{{completed}}/{{count}} set · {{volume}} kg',
-    other: '{{completed}}/{{count}} set · {{volume}} kg',
+    one: '{{completed}}/{{count}} set · {{volume}} {{weightUnit}}',
+    other: '{{completed}}/{{count}} set · {{volume}} {{weightUnit}}',
   },
   'workout.last': 'Son seans: {{summary}}',
   'workout.first': 'Kaydedilen ilk seans',
@@ -42,9 +46,10 @@ export default {
   'workout.warmup':
     'Önce ısın. Kontrol edebildiğin bir ağırlık seç ve sette 2–3 tekrar yedekte bırak.',
   'workout.changeRest': 'Dinlenme: {{seconds}} sn · Değiştir',
-  'workout.stepUp': 'Ağırlıksız basamak çıkışı · Harici ağırlığı 0 kg gir.',
+  'workout.stepUp':
+    'Ağırlıksız basamak çıkışı · Harici ağırlığı 0 {{weightUnit}} gir.',
   'workout.tableSet': 'SET',
-  'workout.tableKg': 'KG',
+  'workout.tableKg': '{{weightUnitUpper}}',
   'workout.tableReps': 'TEKRAR',
   'workout.tableDone': 'BİTTİ',
   'workout.removeNamed': '{{index}}. seti kaldır',
@@ -86,8 +91,8 @@ export default {
   'workout.discarding': 'Atılıyor…',
   'workout.saved': 'Antrenman kaydedildi',
   'workout.savedSummary': {
-    one: '{{count, number}} set · {{volume}} kg · {{time}}',
-    other: '{{count, number}} set · {{volume}} kg · {{time}}',
+    one: '{{count, number}} set · {{volume}} {{weightUnit}} · {{time}}',
+    other: '{{count, number}} set · {{volume}} {{weightUnit}} · {{time}}',
   },
   'workout.position': '{{muscle}} ; Egzersiz {{index}} / {{total}}',
   'workout.allExercises': 'Tüm egzersizler',
@@ -111,7 +116,7 @@ export default {
   'entry.useKeypad': 'Sayısal tuş takımını kullan',
   'entry.wheel': 'Çark',
   'entry.keypad': 'Tuş takımı',
-  'entry.weightHeading': 'AĞIRLIK · KG',
+  'entry.weightHeading': 'AĞIRLIK · {{weightUnitUpper}}',
   'entry.leftHeading': 'SOL TEKRAR',
   'entry.rightHeading': 'SAĞ TEKRAR',
   'entry.repsHeading': 'TEKRAR',
@@ -122,7 +127,7 @@ export default {
   'entry.phReps': 'Tekrar',
   'entry.phLeft': 'Sol',
   'entry.phRight': 'Sağ',
-  'entry.stepWeight': 'Artış · {{step}} kg',
+  'entry.stepWeight': 'Artış · {{step}} {{weightUnit}}',
   'entry.stepReps': 'Artış · 1 tekrar',
   'entry.decreaseWeight': 'Ağırlığı azaltın',
   'entry.increaseWeight': 'Ağırlığı arttırın',
@@ -133,14 +138,14 @@ export default {
   'entry.decreaseRight': 'Doğru tekrarları azaltın',
   'entry.increaseRight': 'Doğru tekrarları arttırın',
   'entry.errorStepUp':
-    'Ağırlıksız basamak çıkışında 0 kg gir ve her taraf için sıfırdan büyük bir tam sayı olarak tekrar sayısını gir.',
+    'Ağırlıksız basamak çıkışında 0 {{weightUnit}} gir ve her taraf için sıfırdan büyük bir tam sayı olarak tekrar sayısını gir.',
   'entry.errorNumbers':
     'Negatif olmayan bir ağırlık ve pozitif tam tekrarlar girin.',
   'entry.saveValues': 'Set değerlerini kaydet',
   'entry.saveSummary': 'Kaydet ; {{summary}}',
   'entry.saveSet': 'Seti kaydet',
-  'entry.singleSummary': '{{weight}} kg x {{reps}}',
-  'entry.bilateralSummary': '{{weight}} kg x {{reps}} / {{other}}',
+  'entry.singleSummary': '{{weight}} {{weightUnit}} x {{reps}}',
+  'entry.bilateralSummary': '{{weight}} {{weightUnit}} x {{reps}} / {{other}}',
   'error.invalidSet': 'Geçerli bir ağırlık ve tam sayıda tekrar girin.',
   'error.invalidEntry':
     'Her bir taraf için geçerli bir ağırlık ve pozitif tam tekrarlar girin.',

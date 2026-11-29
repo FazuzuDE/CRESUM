@@ -2,14 +2,14 @@ export default {
   'history.title': 'ورزش کا ریکارڈ',
   'history.details': 'سیشن کی تفصیل',
   'history.back': 'ریکارڈ پر واپس',
-  'history.metadata': 'دورانیہ {{time}} · {{sets}} · {{volume}} کلوگرام',
+  'history.metadata': 'دورانیہ {{time}} · {{sets}} · {{volume}} {{weightUnit}}',
   'history.completedSets': {
     one: '{{count, number}} مکمل سیٹ',
     other: '{{count, number}} مکمل سیٹ',
   },
-  'history.set': 'سیٹ {{index, number}} · {{weight}} کلوگرام × {{reps}}',
+  'history.set': 'سیٹ {{index, number}} · {{weight}} {{weightUnit}} × {{reps}}',
   'history.bilateralSet':
-    'سیٹ {{index, number}} · {{weight}} کلوگرام × بایاں {{reps}} / دایاں {{other}}',
+    'سیٹ {{index, number}} · {{weight}} {{weightUnit}} × بایاں {{reps}} / دایاں {{other}}',
   'history.noSets': 'کوئی سیٹ مکمل نہیں',
   'history.filterButton': 'فلٹر · {{filter}}',
   'history.filter': 'ورزش کا ریکارڈ فلٹر کریں',

@@ -29,7 +29,7 @@ export default {
   'home.local': ' · ডিভাইসে সেভ করা',
   'home.totalVolume': 'মোট ভলিউম',
   'home.tonnes': '{{value}} টন',
-  'home.kilograms': '{{value}} কেজি',
+  'home.kilograms': '{{value}} {{weightUnit}}',
   'home.week': 'আপনার সপ্তাহ',
   'home.workouts': {
     one: '{{count, number}} ওয়ার্কআউট',
@@ -40,7 +40,7 @@ export default {
   'home.day': '{{date}}: {{completed}}',
   'home.dayToday': '{{date}}: {{completed}}, আজ',
   'home.last': 'সর্বশেষ ওয়ার্কআউট',
-  'home.volume': '{{value}} কেজি ভলিউম',
+  'home.volume': '{{value}} {{weightUnit}} ভলিউম',
   'home.empty':
     'এখনও কোনো ওয়ার্কআউট সম্পন্ন হয়নি। সাম্প্রতিক ট্রেনিং দেখতে একটি শেষ করুন।',
   'home.templates': 'ওয়ার্কআউট টেমপ্লেট',

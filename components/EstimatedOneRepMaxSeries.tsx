@@ -1,3 +1,5 @@
+import { useWeightUnits } from './WeightUnitsProvider';
+import { displayWeightNumber, type WeightUnit } from '@/lib/weight-units';
 import { createThemedStyles } from '@/components/AppThemeProvider';
 import { BrandHeader } from './BrandHeader';
 import { LocalizedText as Text } from '@/components/LayoutDirection';
@@ -33,22 +35,28 @@ const pointLabel = (
   t: Translate,
   locale: AppLocale,
   point: EstimatedOneRepMaxPoint,
+  unit: WeightUnit,
 ) =>
   t('series.point', {
     name: point.workoutName,
     date: progressDate(locale, point.finishedAt),
-    value: progressNumber(locale, point.estimatedOneRepMax, true),
-    weight: volumeNumber(locale, point.weight),
+    value: progressNumber(
+      locale,
+      displayWeightNumber(point.estimatedOneRepMax, unit),
+      true,
+    ),
+    weight: volumeNumber(locale, displayWeightNumber(point.weight, unit)),
     reps: formatNumber(locale, point.reps),
   });
 
 function PointRow({ point }: { point: EstimatedOneRepMaxPoint }) {
   const s = useStyles();
   const { t, locale } = useLocalization();
+  const { unit } = useWeightUnits();
   return (
     <View
       accessible
-      accessibilityLabel={pointLabel(t, locale, point)}
+      accessibilityLabel={pointLabel(t, locale, point, unit)}
       style={s.row}
     >
       <View style={s.rowCopy}>
@@ -58,12 +66,19 @@ function PointRow({ point }: { point: EstimatedOneRepMaxPoint }) {
       <View style={s.estimateCopy}>
         <Text style={s.value}>
           {t('series.value', {
-            value: progressNumber(locale, point.estimatedOneRepMax, true),
+            value: progressNumber(
+              locale,
+              displayWeightNumber(point.estimatedOneRepMax, unit),
+              true,
+            ),
           })}
         </Text>
         <Text style={s.source}>
           {t('series.source', {
-            weight: volumeNumber(locale, point.weight),
+            weight: volumeNumber(
+              locale,
+              displayWeightNumber(point.weight, unit),
+            ),
             reps: formatNumber(locale, point.reps),
           })}
         </Text>
@@ -75,6 +90,7 @@ function PointRow({ point }: { point: EstimatedOneRepMaxPoint }) {
 export function EstimatedOneRepMaxSeries({ points, period, now }: Props) {
   const s = useStyles();
   const { t, locale } = useLocalization();
+  const { unit } = useWeightUnits();
   const periodText = periodLabel(t, period);
   const [allOpen, setAllOpen] = useState(false);
   const recent = period === '1W' ? points.slice(-7) : points;
@@ -89,6 +105,7 @@ export function EstimatedOneRepMaxSeries({ points, period, now }: Props) {
       t,
       locale,
       points.find((p) => p.workoutId === point.workoutId)!,
+      unit,
     );
   return (
     <View style={s.section}>

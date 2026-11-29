@@ -1,11 +1,12 @@
 import 'intl-pluralrules';
+import type { WeightUnit } from '../weight-units';
 import { createInstance } from 'i18next';
 import { catalogs, type MessageCatalog, type Translate } from './messages';
 import type { AppLocale } from './registry';
 import { displayNumberingSystem, formatLocaleTag } from './format';
 // UI callers receive only a translation function, never the mutable engine.
 // Share one engine per locale instead of rebuilding its resources per component.
-const translators = new Map<AppLocale, Translate>();
+const translators = new Map<string, Translate>();
 function flatten(catalog: MessageCatalog): Record<string, string> {
   return Object.fromEntries(
     Object.entries(catalog).flatMap(([key, value]) =>
@@ -21,9 +22,12 @@ function flatten(catalog: MessageCatalog): Record<string, string> {
 export function createTranslator(
   locale: AppLocale,
   overrides?: MessageCatalog,
+  weightUnit: WeightUnit = 'kg',
 ): Translate {
+  const cacheKey = locale + '-' + weightUnit;
+  const unit = weightUnit === 'kg' ? catalogs[locale]['progress.kg'] : 'lb';
   if (!overrides) {
-    const cached = translators.get(locale);
+    const cached = translators.get(cacheKey);
     if (cached) return cached;
   }
   const engine = createInstance();
@@ -37,7 +41,13 @@ export function createTranslator(
       en: { translation: flatten(catalogs.en) },
       [locale]: { translation: flatten({ ...catalogs[locale], ...overrides }) },
     },
-    interpolation: { escapeValue: false },
+    interpolation: {
+      escapeValue: false,
+      defaultVariables: {
+        weightUnit: unit,
+        weightUnitUpper: unit.toUpperCase(),
+      },
+    },
   });
   // Pin locale-specific presentation digits across CLDR/runtime defaults. Raw numbers and
   // plural selection remain numeric; exact editable strings are never rounded here.
@@ -52,6 +62,6 @@ export function createTranslator(
     });
   const translate = ((key: string, options?: Record<string, unknown>) =>
     engine.t(key, options)) as Translate;
-  if (!overrides) translators.set(locale, translate);
+  if (!overrides) translators.set(cacheKey, translate);
   return translate;
 }

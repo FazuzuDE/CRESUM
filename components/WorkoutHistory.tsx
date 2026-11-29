@@ -28,10 +28,10 @@ import { volume } from '@/lib/workout-metrics';
 import { isSetComplete, type WorkoutSession } from '@/lib/workout-model';
 import { spacing, typography } from '@/lib/theme';
 import { useLocalization } from './LocalizationProvider';
-import { formatDate, formatEntryNumber, formatNumber } from '@/lib/i18n/format';
+import { useWeightUnits } from './WeightUnitsProvider';
+import { formatDate, formatEntryNumber } from '@/lib/i18n/format';
 import { localizedHistoryFilterLabel } from '@/lib/i18n/history';
 import type { Translate } from '@/lib/i18n/messages';
-import type { AppLocale } from '@/lib/i18n/registry';
 
 const completedAt = (workout: WorkoutSession): number =>
   workout.finishedAt ?? workout.startedAt;
@@ -39,7 +39,7 @@ const completedAt = (workout: WorkoutSession): number =>
 const workoutMetadata = (
   workout: WorkoutSession,
   t: Translate,
-  locale: AppLocale,
+  weightNumber: (value: number) => string,
 ): string => {
   if (
     workout.exercises.length &&
@@ -56,7 +56,7 @@ const workoutMetadata = (
   return t('history.metadata', {
     time: duration(completedAt(workout) - workout.startedAt),
     sets: t('history.completedSets', { count: completed }),
-    volume: formatNumber(locale, volume(workout)),
+    volume: weightNumber(volume(workout)),
   });
 };
 
@@ -71,6 +71,7 @@ export function WorkoutHistory({
 }) {
   const s = useStyles();
   const { t, locale } = useLocalization();
+  const { entry: weightText, number: weightNumber } = useWeightUnits();
   const [selectedId, setSelectedId] = useState(initialWorkoutId);
   const [cardioHistory, setCardioHistory] =
     useState<ReadonlyMap<string, CardioTimer>>();
@@ -127,7 +128,9 @@ export function WorkoutHistory({
               second: 'numeric',
             })}
           </Text>
-          <Text style={s.metadata}>{workoutMetadata(selected, t, locale)}</Text>
+          <Text style={s.metadata}>
+            {workoutMetadata(selected, t, weightNumber)}
+          </Text>
           {cardio && elapsed ? (
             <Text style={s.metadata}>
               {catalogLabel(locale, 'exercise', cardio.id, cardio.name)} ·{' '}
@@ -177,7 +180,7 @@ export function WorkoutHistory({
                                 (row) => row.id === set.id,
                               ),
                             ),
-                            weight: formatEntryNumber(locale, set.weight),
+                            weight: weightText(set.weight),
                             reps: formatEntryNumber(locale, set.reps),
                           })
                         : t('history.bilateralSet', {
@@ -188,7 +191,7 @@ export function WorkoutHistory({
                                 (row) => row.id === set.id,
                               ),
                             ),
-                            weight: formatEntryNumber(locale, set.weight),
+                            weight: weightText(set.weight),
                             reps: formatEntryNumber(locale, set.reps),
                             other: formatEntryNumber(locale, set.otherSideReps),
                           })}
@@ -242,7 +245,7 @@ export function WorkoutHistory({
                 })}
               </Text>
               <Text style={s.metadata}>
-                {workoutMetadata(workout, t, locale)}
+                {workoutMetadata(workout, t, weightNumber)}
               </Text>
             </GlassCard>
           </Pressable>

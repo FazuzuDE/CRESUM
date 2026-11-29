@@ -1,4 +1,8 @@
 export default {
+  'entry.copyPrevious': 'Kopiera föregående set',
+  'entry.applyIncomplete': 'Använd för oavslutade set',
+  'entry.apply': 'Använd',
+  'entry.repeat': 'Upprepa {{summary}}',
   'workout.exerciseRestDefault': 'Standardvila för övningen (sekunder)',
   'workout.restSecondsHint':
     'Ange 0 till 3 600 sekunder. Lämna fältet tomt för att använda standardvärdet. Ange 0 för att hoppa över vilan.',
@@ -28,8 +32,8 @@ export default {
   'workout.keepSet': 'Behåll set',
   'workout.elapsed': '{{time}} har gått',
   'workout.summary': {
-    one: '{{completed}}/{{count}} set · {{volume}} kg',
-    other: '{{completed}}/{{count}} set · {{volume}} kg',
+    one: '{{completed}}/{{count}} set · {{volume}} {{weightUnit}}',
+    other: '{{completed}}/{{count}} set · {{volume}} {{weightUnit}}',
   },
   'workout.last': 'Senast: {{summary}}',
   'workout.first': 'Första registrerade passet',
@@ -40,9 +44,9 @@ export default {
   'workout.warmup':
     'Värm upp separat. Välj en vikt du kan kontrollera och lämna 2–3 repetitioner i reserv.',
   'workout.changeRest': 'Vila: {{seconds}} s · ändra',
-  'workout.stepUp': 'Uppsteg utan extra vikt · ange 0 kg.',
+  'workout.stepUp': 'Uppsteg utan extra vikt · ange 0 {{weightUnit}}.',
   'workout.tableSet': 'SET',
-  'workout.tableKg': 'KG',
+  'workout.tableKg': '{{weightUnitUpper}}',
   'workout.tableReps': 'REP',
   'workout.tableDone': 'KLART',
   'workout.removeNamed': 'Ta bort set {{index}}',
@@ -83,8 +87,8 @@ export default {
   'workout.discarding': 'Tar bort passet …',
   'workout.saved': 'Passet sparat',
   'workout.savedSummary': {
-    one: '{{count, number}} set · {{volume}} kg · {{time}}',
-    other: '{{count, number}} set · {{volume}} kg · {{time}}',
+    one: '{{count, number}} set · {{volume}} {{weightUnit}} · {{time}}',
+    other: '{{count, number}} set · {{volume}} {{weightUnit}} · {{time}}',
   },
   'workout.position': '{{muscle}} · Övning {{index}} av {{total}}',
   'workout.allExercises': 'Alla övningar',
@@ -107,7 +111,7 @@ export default {
   'entry.useKeypad': 'Använd sifferknapparna',
   'entry.wheel': 'Inställningshjul',
   'entry.keypad': 'Sifferknappar',
-  'entry.weightHeading': 'VIKT · KG',
+  'entry.weightHeading': 'VIKT · {{weightUnitUpper}}',
   'entry.leftHeading': 'VÄNSTER',
   'entry.rightHeading': 'HÖGER',
   'entry.repsHeading': 'REPETITIONER',
@@ -118,7 +122,7 @@ export default {
   'entry.phReps': 'Repetitioner',
   'entry.phLeft': 'Vänster',
   'entry.phRight': 'Höger',
-  'entry.stepWeight': 'Steg {{step}} kg',
+  'entry.stepWeight': 'Steg {{step}} {{weightUnit}}',
   'entry.stepReps': 'Steg · 1 repetition',
   'entry.decreaseWeight': 'Minska vikt',
   'entry.increaseWeight': 'Öka vikt',
@@ -129,14 +133,14 @@ export default {
   'entry.decreaseRight': 'Minska repetitioner på höger sida',
   'entry.increaseRight': 'Öka repetitioner på höger sida',
   'entry.errorStepUp':
-    'Uppsteg utan extra vikt har 0 kg. Ange ett positivt heltal för repetitioner på varje sida.',
+    'Uppsteg utan extra vikt har 0 {{weightUnit}}. Ange ett positivt heltal för repetitioner på varje sida.',
   'entry.errorNumbers':
     'Ange en vikt på minst noll och ett positivt heltal för repetitioner.',
   'entry.saveValues': 'Spara värden',
   'entry.saveSummary': 'Spara {{summary}}',
   'entry.saveSet': 'Spara set',
-  'entry.singleSummary': '{{weight}} kg × {{reps}}',
-  'entry.bilateralSummary': '{{weight}} kg × {{reps}} / {{other}}',
+  'entry.singleSummary': '{{weight}} {{weightUnit}} × {{reps}}',
+  'entry.bilateralSummary': '{{weight}} {{weightUnit}} × {{reps}} / {{other}}',
   'error.invalidSet': 'Ange en giltig vikt och ett helt antal repetitioner.',
   'error.invalidEntry':
     'Ange en giltig vikt och ett positivt heltal för repetitioner på varje sida.',

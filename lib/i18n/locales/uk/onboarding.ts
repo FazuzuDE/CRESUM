@@ -75,7 +75,7 @@ export default {
   'onboarding.birth': 'Дата народження',
   'onboarding.chooseDate': 'Вибрати дату',
   'onboarding.height': 'Зріст (см)',
-  'onboarding.weight': 'Вага тіла (кг)',
+  'onboarding.weight': 'Вага тіла ({{weightUnit}})',
   'onboarding.notProvided': 'Не вказано',
   'onboarding.skipBody': 'Продовжити без даних про тіло',
   'onboarding.ready': 'Усе готово до старту',

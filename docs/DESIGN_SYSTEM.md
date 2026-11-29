@@ -1,5 +1,19 @@
 # CRESUM Design System v1.0
 
+## Sliding selection — approved 2026-11-29
+
+Use a single sliding indicator in the glass bottom menu and equivalent
+horizontal segmented controls. A tap slides the highlight to the selected
+option. Holding the highlight lifts it slightly and a horizontal drag lets it
+follow the finger. Release over an option to select it. Cancel restores the
+previous selection. Keep the existing dock surface, colors, safe area and
+transparency setting. Respect Reduce Motion, follow the visible option order in
+RTL layouts, and retain accessible tap targets and selected states.
+
+Personalization uses an inline form with grouped fields and a segmented weight
+selector. Date of birth, goal and experience expand within their own rows. The
+branded header and dock remain available while editing.
+
 ## bca Home design — approved 2026-11-28
 
 The opt-in bca Home keeps the branded header, glass dock and round calendar markers. Put the Today action first, then the week, then optional comparable exercise history. Use the scoped pine and lime palette for the hero only; do not change the shared theme. Keep the main action available with large text, mirrored RTL and no art dependency.

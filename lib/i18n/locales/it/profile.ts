@@ -1,4 +1,10 @@
 export default {
+  'profile.personalDetails': 'Dati personali',
+  'profile.trainingGoal': 'Obiettivo di allenamento',
+  'profile.weightUnits': 'Unità di peso',
+  'profile.byRegion': 'In base alla regione',
+  'profile.pounds': 'Libbre',
+  'profile.savePersonalization': 'Salva modifiche',
   'profile.homeDesign': 'Design della schermata iniziale',
   'profile.homeDesignOriginal': 'Originale',
   'profile.notificationTransparency': 'Trasparenza delle notifiche',

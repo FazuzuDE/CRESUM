@@ -1,4 +1,10 @@
 export default {
+  'profile.personalDetails': 'ذاتی معلومات',
+  'profile.trainingGoal': 'تربیت کا ہدف',
+  'profile.weightUnits': 'وزن کی اکائیاں',
+  'profile.byRegion': 'علاقے کے مطابق',
+  'profile.pounds': 'پاؤنڈ',
+  'profile.savePersonalization': 'تبدیلیاں محفوظ کریں',
   'profile.homeDesign': 'ہوم اسکرین کا ڈیزائن',
   'profile.homeDesignOriginal': 'اصل',
   'profile.notificationTransparency': 'اطلاعات کی شفافیت',

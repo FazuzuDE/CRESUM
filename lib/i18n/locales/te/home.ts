@@ -29,7 +29,7 @@ export default {
   'home.local': ' · ఈ పరికరంలో సేవ్ అయింది',
   'home.totalVolume': 'మొత్తం బరువు',
   'home.tonnes': '{{value}} టన్నులు',
-  'home.kilograms': '{{value}} కిలోలు',
+  'home.kilograms': '{{value}} {{weightUnit}}',
   'home.week': 'మీ వారం',
   'home.workouts': {
     one: '{{count, number}} వర్కౌట్‌లు',
@@ -40,7 +40,7 @@ export default {
   'home.day': '{{date}}: {{completed}}',
   'home.dayToday': '{{date}}: {{completed}}, ఈరోజు',
   'home.last': 'చివరి వర్కౌట్',
-  'home.volume': 'మొత్తం {{value}} కిలోలు',
+  'home.volume': 'మొత్తం {{value}} {{weightUnit}}',
   'home.empty': 'ఇంకా పూర్తి వర్కౌట్‌లు లేవు. ఇటీవలి వ్యాయామం చూడడానికి ఒక వర్కౌట్ పూర్తి చేయండి.',
   'home.templates': 'వర్కౌట్ టెంప్లేట్లు',
   'home.moreTemplates': 'మరిన్ని టెంప్లేట్లు',

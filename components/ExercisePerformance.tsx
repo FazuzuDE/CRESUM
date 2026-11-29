@@ -1,3 +1,4 @@
+import { useWeightUnits } from './WeightUnitsProvider';
 import { workoutExerciseLabel } from '@/lib/i18n/catalog';
 import {
   createThemedStyles,
@@ -23,7 +24,7 @@ import {
   exerciseSearchScore,
   prepareExerciseQuery,
 } from '@/lib/i18n/search/engine';
-import { progressDate, periodLabel, volumeNumber } from '@/lib/i18n/progress';
+import { progressDate, periodLabel } from '@/lib/i18n/progress';
 import {
   listPerformanceExercises,
   projectEstimatedOneRepMaxSeries,
@@ -43,6 +44,7 @@ export function ExercisePerformance({ history, period, now }: Props) {
   const colors = useAppColors();
   const s = useStyles();
   const { t, locale } = useLocalization();
+  const { number: weightNumber } = useWeightUnits();
   const [identityKey, setIdentityKey] = useState<string>();
   const [selectorOpen, setSelectorOpen] = useState(false);
   const [setsOpen, setSetsOpen] = useState(false);
@@ -214,11 +216,11 @@ export function ExercisePerformance({ history, period, now }: Props) {
                         <Text style={s.set}>
                           {set.otherSideReps === undefined
                             ? t('progress.loggedSet', {
-                                weight: volumeNumber(locale, set.weight),
+                                weight: weightNumber(set.weight),
                                 reps: formatNumber(locale, set.reps),
                               })
                             : t('progress.loggedBilateral', {
-                                weight: volumeNumber(locale, set.weight),
+                                weight: weightNumber(set.weight),
                                 reps: formatNumber(locale, set.reps),
                                 other: formatNumber(locale, set.otherSideReps),
                               })}

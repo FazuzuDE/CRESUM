@@ -1,3 +1,4 @@
+import { useWeightUnits } from './WeightUnitsProvider';
 import { cardioExerciseIds } from '@/lib/cardio-timer';
 import { View } from 'react-native';
 import { createThemedStyles, useAppColors } from './AppThemeProvider';
@@ -8,7 +9,7 @@ import {
 import { ExerciseArtwork } from './ExerciseArtwork';
 import { useLocalization } from './LocalizationProvider';
 import { catalogLabel } from '@/lib/i18n/catalog';
-import { formatEntryNumber, formatNumber } from '@/lib/i18n/format';
+import { formatNumber } from '@/lib/i18n/format';
 import { programDayLabel } from '@/lib/i18n/program';
 import { findExercise } from '@/lib/exercise-library';
 import type {
@@ -29,6 +30,7 @@ export function StarterProgramReview({
 }) {
   const s = useStyles();
   const { t, locale } = useLocalization();
+  const { label: weightUnit, entry: weightText } = useWeightUnits();
   const weights = new Map<string, string>();
   for (const session of newestFirstHistory(history)) {
     for (const exercise of session.exercises) {
@@ -79,8 +81,7 @@ export function StarterProgramReview({
                     {formatNumber(locale, movement.repMin)}–
                     {formatNumber(locale, movement.repMax)}
                     {' · '}
-                    {t('onboarding.kg')}{' '}
-                    {weight ? formatEntryNumber(locale, weight) : '—'}
+                    {weightUnit} {weight ? weightText(weight) : '—'}
                   </Text>
                 </View>
               </View>

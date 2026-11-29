@@ -2,13 +2,13 @@ export default {
   'history.title': 'ประวัติ',
   'history.details': 'รายละเอียดการฝึก',
   'history.back': 'กลับไปประวัติ',
-  'history.metadata': 'ใช้เวลา {{time}} · {{sets}} · {{volume}} กก.',
+  'history.metadata': 'ใช้เวลา {{time}} · {{sets}} · {{volume}} {{weightUnit}}',
   'history.completedSets': {
     other: 'ทำแล้ว {{count, number}} เซต',
   },
-  'history.set': 'เซต {{index, number}} · {{weight}} กก. × {{reps}}',
+  'history.set': 'เซต {{index, number}} · {{weight}} {{weightUnit}} × {{reps}}',
   'history.bilateralSet':
-    'เซต {{index, number}} · {{weight}} กก. × ซ้าย {{reps}} / ขวา {{other}}',
+    'เซต {{index, number}} · {{weight}} {{weightUnit}} × ซ้าย {{reps}} / ขวา {{other}}',
   'history.noSets': 'ยังไม่มีเซตที่ทำเสร็จ',
   'history.filterButton': 'ตัวกรอง · {{filter}}',
   'history.filter': 'กรองประวัติ',

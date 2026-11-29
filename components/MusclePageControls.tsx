@@ -3,8 +3,9 @@ import {
   useAppColors,
 } from '@/components/AppThemeProvider';
 import { DirectionalIcon, LocalizedText as Text } from './LayoutDirection';
-import { Pressable, View } from 'react-native';
-import { radius, spacing, typography } from '@/lib/theme';
+import { Pressable } from 'react-native';
+import { SegmentedControl } from './SegmentedControl';
+import { spacing, typography } from '@/lib/theme';
 
 export function MuscleSegments<T extends string>({
   options,
@@ -15,25 +16,14 @@ export function MuscleSegments<T extends string>({
   value: NoInfer<T>;
   onChange: (value: T) => void;
 }) {
-  const s = useStyles();
   return (
-    <View style={s.segments}>
-      {(Object.entries(options) as [T, string][]).map(([id, label]) => (
-        <Pressable
-          key={id}
-          accessibilityRole="button"
-          accessibilityState={{ selected: id === value }}
-          onPress={() => onChange(id)}
-          style={({ pressed }) => [
-            s.segment,
-            id === value && s.selected,
-            pressed && s.pressed,
-          ]}
-        >
-          <Text style={[s.segmentText, id === value && s.accent]}>{label}</Text>
-        </Pressable>
-      ))}
-    </View>
+    <SegmentedControl
+      options={(Object.entries(options) as [T, string][]).map(
+        ([value, label]) => ({ value, label }),
+      )}
+      value={value}
+      onChange={onChange}
+    />
   );
 }
 
@@ -74,27 +64,6 @@ export function MuscleDisclosure({
 }
 
 const useStyles = createThemedStyles((colors) => ({
-  segments: {
-    flexDirection: 'row',
-    backgroundColor: colors.surfaceSubtle,
-    borderRadius: radius.md,
-    padding: spacing.xxs,
-    gap: spacing.xxs,
-  },
-  segment: {
-    flex: 1,
-    minHeight: 44,
-    justifyContent: 'center',
-    padding: spacing.xxs,
-    borderRadius: radius.sm,
-  },
-  selected: { backgroundColor: colors.surface },
-  segmentText: {
-    ...typography.footnote,
-    color: colors.textSecondary,
-    textAlign: 'center',
-  },
-  accent: { color: colors.primary, fontWeight: '600' },
   pressed: { opacity: 0.65 },
   disclosure: {
     minHeight: 44,

@@ -1,4 +1,8 @@
 export default {
+  'entry.copyPrevious': '이전 세트 복사',
+  'entry.applyIncomplete': '미완료 세트에 적용',
+  'entry.apply': '적용',
+  'entry.repeat': '{{summary}} 반복',
   'workout.exerciseRestDefault': '운동의 기본 휴식 시간(초)',
   'workout.restSecondsHint':
     '0~3600초를 입력하세요. 비워 두면 기본값을 사용합니다. 휴식을 건너뛰려면 0을 입력하세요.',
@@ -29,7 +33,7 @@ export default {
   'workout.keepSet': '세트 유지',
   'workout.elapsed': '경과 시간 {{time}}',
   'workout.summary': {
-    other: '{{completed}}/{{count}}세트 · {{volume}} kg',
+    other: '{{completed}}/{{count}}세트 · {{volume}} {{weightUnit}}',
   },
   'workout.last': '최근: {{summary}}',
   'workout.first': '첫 기록 세션',
@@ -39,9 +43,10 @@ export default {
   'workout.warmup':
     '준비운동은 별도로 하세요. 조절 가능한 중량을 선택하고 2–3회를 더 할 여유를 남기세요.',
   'workout.changeRest': '휴식: {{seconds}}초 · 변경',
-  'workout.stepUp': '추가 중량 없는 스텝업 · 외부 중량은 0 kg으로 입력하세요.',
+  'workout.stepUp':
+    '추가 중량 없는 스텝업 · 외부 중량은 0 {{weightUnit}}으로 입력하세요.',
   'workout.tableSet': '세트',
-  'workout.tableKg': 'KG',
+  'workout.tableKg': '{{weightUnitUpper}}',
   'workout.tableReps': '횟수',
   'workout.tableDone': '완료',
   'workout.removeNamed': '{{index}}세트 삭제',
@@ -81,7 +86,7 @@ export default {
   'workout.discarding': '버리는 중…',
   'workout.saved': '운동 저장됨',
   'workout.savedSummary': {
-    other: '{{count, number}}세트 · {{volume}} kg · {{time}}',
+    other: '{{count, number}}세트 · {{volume}} {{weightUnit}} · {{time}}',
   },
   'workout.position': '{{muscle}} · 운동 {{index}} / {{total}}',
   'workout.allExercises': '모든 운동',
@@ -103,7 +108,7 @@ export default {
   'entry.useKeypad': '숫자 키패드 사용',
   'entry.wheel': '휠',
   'entry.keypad': '숫자 키패드',
-  'entry.weightHeading': '중량 · KG',
+  'entry.weightHeading': '중량 · {{weightUnitUpper}}',
   'entry.leftHeading': '왼쪽 횟수',
   'entry.rightHeading': '오른쪽 횟수',
   'entry.repsHeading': '반복 횟수',
@@ -114,7 +119,7 @@ export default {
   'entry.phReps': '횟수',
   'entry.phLeft': '왼쪽',
   'entry.phRight': '오른쪽',
-  'entry.stepWeight': '간격 · {{step}} kg',
+  'entry.stepWeight': '간격 · {{step}} {{weightUnit}}',
   'entry.stepReps': '간격 · 1회',
   'entry.decreaseWeight': '중량 줄이기',
   'entry.increaseWeight': '중량 늘리기',
@@ -125,13 +130,13 @@ export default {
   'entry.decreaseRight': '오른쪽 반복 횟수 줄이기',
   'entry.increaseRight': '오른쪽 반복 횟수 늘리기',
   'entry.errorStepUp':
-    '추가 중량 없는 스텝업은 0 kg을 사용합니다. 각 방향에 1 이상의 정수 반복 횟수를 입력하세요.',
+    '추가 중량 없는 스텝업은 0 {{weightUnit}}을 사용합니다. 각 방향에 1 이상의 정수 반복 횟수를 입력하세요.',
   'entry.errorNumbers': '0 이상의 중량과 1 이상의 정수 반복 횟수를 입력하세요.',
   'entry.saveValues': '세트 값 저장',
   'entry.saveSummary': '저장 · {{summary}}',
   'entry.saveSet': '세트 저장',
-  'entry.singleSummary': '{{weight}} kg × {{reps}}',
-  'entry.bilateralSummary': '{{weight}} kg × {{reps}} / {{other}}',
+  'entry.singleSummary': '{{weight}} {{weightUnit}} × {{reps}}',
+  'entry.bilateralSummary': '{{weight}} {{weightUnit}} × {{reps}} / {{other}}',
   'error.invalidSet': '올바른 중량과 정수 반복 횟수를 입력하세요.',
   'error.invalidEntry':
     '올바른 중량과 각 방향에 1 이상의 정수 반복 횟수를 입력하세요.',

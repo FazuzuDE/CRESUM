@@ -1,4 +1,10 @@
 export default {
+  'profile.personalDetails': 'ব্যক্তিগত তথ্য',
+  'profile.trainingGoal': 'প্রশিক্ষণের লক্ষ্য',
+  'profile.weightUnits': 'ওজনের একক',
+  'profile.byRegion': 'অঞ্চল অনুযায়ী',
+  'profile.pounds': 'পাউন্ড',
+  'profile.savePersonalization': 'পরিবর্তন সংরক্ষণ করুন',
   'profile.homeDesign': 'হোমের নকশা',
   'profile.homeDesignOriginal': 'মূল',
   'profile.notificationTransparency': 'বিজ্ঞপ্তির স্বচ্ছতা',

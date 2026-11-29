@@ -44,8 +44,10 @@ import type {
   CardioGuidance,
   ProgramHold,
 } from '@/lib/training-programs/model';
+import { useWeightUnits } from './WeightUnitsProvider';
 import { SetEntrySheet } from './SetEntrySheet';
 import {
+  applySetEntry,
   entryIsValid,
   normalizedEntry,
   previousEntry,
@@ -63,6 +65,7 @@ import type {
   LibraryExercise,
   PlannedExercise,
   WorkoutTemplate,
+  WorkoutExercise,
 } from '@/lib/workout-model';
 import { WorkoutProgram } from './WorkoutProgram';
 import { useProgramScroll } from './useProgramScroll';
@@ -152,6 +155,7 @@ export function Workout({
   const colors = useAppColors();
   const s = useWorkoutStyles();
   const { t, locale } = useLocalization();
+  const { entry: weightText, number: weightNumber } = useWeightUnits();
   const [now, setNow] = useState(Date.now());
   const [removal, setRemoval] = useState<{
     sessionId: string;
@@ -308,10 +312,16 @@ export function Workout({
       isSetComplete,
     );
   const nextSet = exercise?.sets.findIndex((set) => !isSetComplete(set)) ?? -1;
-  const previousSet =
+  const historicalSet =
     nextSet < 0 || !exercise
       ? undefined
       : previousEntry(history, exercise.libraryId, nextSet, session);
+  const lastCompleted = (target: WorkoutExercise, setIndex: number) =>
+    target.sets.slice(0, setIndex).findLast(isSetComplete);
+  const previousSet =
+    exercise && nextSet >= 0
+      ? (lastCompleted(exercise, nextSet) ?? historicalSet)
+      : undefined;
   const repeat =
     previousSet &&
     exercise &&
@@ -324,18 +334,18 @@ export function Workout({
     return suggestSetValues(
       exercise,
       exercise.sets[i],
-      i === nextSet ? repeat : undefined,
+      i === nextSet ? historicalSet : undefined,
     );
   };
   const priorSummary =
     repeat &&
     (repeat.otherSideReps === undefined
       ? t('entry.singleSummary', {
-          weight: formatEntryNumber(locale, repeat.weight),
+          weight: weightText(repeat.weight),
           reps: formatEntryNumber(locale, repeat.reps),
         })
       : t('entry.bilateralSummary', {
-          weight: formatEntryNumber(locale, repeat.weight),
+          weight: weightText(repeat.weight),
           reps: formatEntryNumber(locale, repeat.reps),
           other: formatEntryNumber(locale, repeat.otherSideReps),
         }));
@@ -528,7 +538,7 @@ export function Workout({
               {t('workout.summary', {
                 completed: formatNumber(locale, completed),
                 count: total,
-                volume: formatNumber(locale, volume(session)),
+                volume: weightNumber(volume(session)),
               })}
             </Text>
           </View>
@@ -660,20 +670,14 @@ export function Workout({
                                 .map((set) =>
                                   set.otherSideReps === undefined
                                     ? t('entry.singleSummary', {
-                                        weight: formatEntryNumber(
-                                          locale,
-                                          set.weight,
-                                        ),
+                                        weight: weightText(set.weight),
                                         reps: formatEntryNumber(
                                           locale,
                                           set.reps,
                                         ),
                                       })
                                     : t('entry.bilateralSummary', {
-                                        weight: formatEntryNumber(
-                                          locale,
-                                          set.weight,
-                                        ),
+                                        weight: weightText(set.weight),
                                         reps: formatEntryNumber(
                                           locale,
                                           set.reps,
@@ -769,7 +773,9 @@ export function Workout({
                                   </Pressable>
                                   {repeat ? (
                                     <AppButton
-                                      title={t('workout.reusePrevious')}
+                                      title={t('entry.repeat', {
+                                        summary: priorSummary!,
+                                      })}
                                       secondary
                                       presentation="text"
                                       disabled={busy}
@@ -781,6 +787,7 @@ export function Workout({
                                             exercise.id,
                                             set.id,
                                             repeat,
+                                            'always',
                                           ),
                                         )
                                       }
@@ -816,7 +823,7 @@ export function Workout({
                               {[
                                 {
                                   field: 'weight',
-                                  value: shown.weight,
+                                  value: weightText(shown.weight),
                                   placeholder: '—',
                                   label: t('entry.weightHeading'),
                                 },
@@ -1166,12 +1173,43 @@ export function Workout({
             editedIndex,
           )}
           libraryId={editedExercise.libraryId}
-          previous={previousEntry(
-            history,
-            editedExercise.libraryId,
-            editedIndex,
-            session,
+          previous={
+            lastCompleted(editedExercise, editedIndex) ??
+            previousEntry(
+              history,
+              editedExercise.libraryId,
+              editedIndex,
+              session,
+            )
+          }
+          incomplete={editedExercise.sets.flatMap((set, index) =>
+            isSetComplete(set)
+              ? []
+              : [
+                  {
+                    id: set.id,
+                    index: setNumberInGroup(
+                      session,
+                      session.exercises.indexOf(editedExercise),
+                      index,
+                    ),
+                  },
+                ],
           )}
+          onApply={(ids, values) => {
+            if (busy) return;
+            update((current) =>
+              applySetEntry(
+                current,
+                editing.sessionId,
+                editing.exerciseId,
+                ids,
+                values,
+              ),
+            );
+            setEditing(null);
+            setInputError(null);
+          }}
           busy={busy}
           onCancel={() => setEditing(null)}
           onSave={(values) => {

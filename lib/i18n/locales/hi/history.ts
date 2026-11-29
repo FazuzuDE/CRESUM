@@ -2,14 +2,14 @@ export default {
   'history.title': 'इतिहास',
   'history.details': 'वर्कआउट की जानकारी',
   'history.back': 'इतिहास पर लौटें',
-  'history.metadata': 'समय {{time}} · {{sets}} · {{volume}} किग्रा',
+  'history.metadata': 'समय {{time}} · {{sets}} · {{volume}} {{weightUnit}}',
   'history.completedSets': {
     one: '{{count, number}} पूरा किया सेट',
     other: '{{count, number}} पूरे किए सेट',
   },
-  'history.set': 'सेट {{index, number}} · {{weight}} किग्रा × {{reps}}',
+  'history.set': 'सेट {{index, number}} · {{weight}} {{weightUnit}} × {{reps}}',
   'history.bilateralSet':
-    'सेट {{index, number}} · {{weight}} किग्रा × {{reps}} बायाँ / {{other}} दायाँ',
+    'सेट {{index, number}} · {{weight}} {{weightUnit}} × {{reps}} बायाँ / {{other}} दायाँ',
   'history.noSets': 'कोई पूरा किया सेट नहीं',
   'history.filterButton': 'फ़िल्टर · {{filter}}',
   'history.filter': 'इतिहास फ़िल्टर करें',

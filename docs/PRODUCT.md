@@ -1,5 +1,25 @@
 # CRESUM — Product Definition
 
+## Fast set entry and Profile personalization — approved 2026-11-29
+
+Profile → Personalization is a single screen with inline identity, body and
+training preference fields. Save persists the edited profile locally, without
+installing a new training plan. The bottom menu stays available. Pressing the
+selected Profile tab from Personalization returns to the Profile overview.
+
+Weight preference follows the device region by default: US uses pounds and other
+or unknown regions use kilograms. Users can select either unit manually or
+restore the regional default. Convert weight at the input and presentation
+boundaries. Persist workouts, plans, body measurements and file interchange in
+kilograms so changing the preference does not rewrite saved values.
+
+From the focused set, Repeat selects the preceding valid completed set in the
+current exercise, falling back to the matching historical set. Complete records
+it and triggers the normal rest policy. In the editor, Copy previous fills the
+draft. Apply to incomplete sets previews the targets and values, then saves the
+approved weight and repetitions, including both sides where relevant. Completed
+sets and existing rest deadlines keep their values.
+
 ## Optional Home design — approved 2026-11-28
 
 **Profile → Appearance → Home design** offers **Original** (default) and **bca**. The choice is an offline device appearance preference and does not change saved workouts, templates, history, program, global color mode or the Original widget order. bca serves the same Start/Resume, calendar and saved-workout actions with a route-inspired layout. Plan targets and actual previous values are distinct.

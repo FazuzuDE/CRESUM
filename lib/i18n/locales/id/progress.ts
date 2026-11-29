@@ -115,11 +115,12 @@ export default {
   'progress.close': 'Tutup',
   'progress.saving': 'Menyimpan…',
   'progress.vsPrevious': 'dibanding periode sebelumnya',
-  'progress.valueKg': '{{value}} kg',
-  'progress.point': '{{name}}, {{date}}, {{value}} kg',
+  'progress.valueKg': '{{value}} {{weightUnit}}',
+  'progress.point': '{{name}}, {{date}}, {{value}} {{weightUnit}}',
   'progress.bilateral': '{{reps}} kiri / {{other}} kanan',
-  'progress.loggedSet': '{{weight}} kg × {{reps}}',
-  'progress.loggedBilateral': '{{weight}} kg × {{reps}} kiri / {{other}} kanan',
+  'progress.loggedSet': '{{weight}} {{weightUnit}} × {{reps}}',
+  'progress.loggedBilateral':
+    '{{weight}} {{weightUnit}} × {{reps}} kiri / {{other}} kanan',
   'muscle.map': 'Peta otot',
   'muscle.workout': 'Sesi latihan',
   'muscle.seven': '7 hari',
@@ -152,7 +153,7 @@ export default {
   'muscle.hideSets': 'Sembunyikan set selesai',
   'muscle.setRole': 'Set {{index, number}} · {{role}}',
   'muscle.logged':
-    'Beban tercatat: {{weight}} kg · Repetisi tercatat: {{reps}}',
+    'Beban tercatat: {{weight}} {{weightUnit}} · Repetisi tercatat: {{reps}}',
   'muscle.front': 'Depan',
   'muscle.back': 'Belakang',
   'volume.heading': 'VOLUME LATIHAN',
@@ -162,14 +163,14 @@ export default {
   'volume.unchanged':
     'Volume latihan tidak berubah dibanding periode sebelumnya',
   'volume.increased':
-    'Volume latihan naik {{amount}} kg dibanding periode sebelumnya',
+    'Volume latihan naik {{amount}} {{weightUnit}} dibanding periode sebelumnya',
   'volume.decreased':
-    'Volume latihan turun {{amount}} kg dibanding periode sebelumnya',
+    'Volume latihan turun {{amount}} {{weightUnit}} dibanding periode sebelumnya',
   'volume.empty': 'Belum ada sesi latihan dalam periode ini.',
   'volume.recent':
     'Sesi latihan terbaru · {{shown, number}} dari {{total, number}}',
-  'volume.lastThirty': '30 hari terakhir · kg',
-  'volume.byWorkout': 'Volume per sesi latihan · kg',
+  'volume.lastThirty': '30 hari terakhir · {{weightUnit}}',
+  'volume.byWorkout': 'Volume per sesi latihan · {{weightUnit}}',
   'volume.viewAll': 'Lihat semua sesi latihan dalam {{period}}',
   'volume.listTitle': 'Volume sesi latihan',
   'volume.close': 'Tutup volume sesi latihan',
@@ -189,9 +190,9 @@ export default {
   'chart.oneWorkout': 'Satu sesi latihan tersimpan; kurva belum tersedia.',
   'chart.point': '{{measure}}: {{point}}',
   'series.point':
-    'Perkiraan 1RM: {{name}}, {{date}}, {{value}} kg diperkirakan dari {{weight}} kg × {{reps}}',
-  'series.value': 'Perkiraan {{value}} kg',
-  'series.source': 'Dari {{weight}} kg × {{reps}}',
+    'Perkiraan 1RM: {{name}}, {{date}}, {{value}} {{weightUnit}} diperkirakan dari {{weight}} {{weightUnit}} × {{reps}}',
+  'series.value': 'Perkiraan {{value}} {{weightUnit}}',
+  'series.source': 'Dari {{weight}} {{weightUnit}} × {{reps}}',
   'series.title': 'Perkiraan 1RM · per sesi latihan',
   'series.empty':
     'Tidak ada data perkiraan 1RM untuk latihan ini dalam {{period}}.',
@@ -223,7 +224,7 @@ export default {
   'stats.logged': 'Set tercatat',
   'stats.back': '‹ Statistik',
   'stats.backA11y': 'Kembali ke statistik latihan',
-  'stats.source': 'Dari {{weight}} kg × {{reps}} · perkiraan Epley',
+  'stats.source': 'Dari {{weight}} {{weightUnit}} × {{reps}} · perkiraan Epley',
   'stats.included': 'Hanya set selesai untuk latihan ini yang disertakan.',
   'performance.title': 'Performa latihan tercatat',
   'performance.subtitle': 'Set selesai tersimpan · beban × repetisi',
@@ -248,22 +249,22 @@ export default {
   'performance.choice': 'Lihat performa {{name}}',
   'body.title': 'Berat badan',
   'body.add': 'Tambah pengukuran',
-  'body.recorded': 'Pengukuran tercatat · kg',
+  'body.recorded': 'Pengukuran tercatat · {{weightUnit}}',
   'body.loadError':
     'Berat badan tersimpan tidak tersedia. Pengukuran Anda tidak diubah.',
   'body.retry': 'Coba muat pengukuran lagi',
   'body.initial': 'Awal',
   'body.current': 'Saat ini',
-  'body.change': '{{change}} kg sejak pengukuran pertama',
+  'body.change': '{{change}} {{weightUnit}} sejak pengukuran pertama',
   'body.empty':
     'Tambahkan pengukuran pertama untuk mulai memantau berat badan.',
-  'body.point': '{{date}} · {{value}} kg',
+  'body.point': '{{date}} · {{value}} {{weightUnit}}',
   'body.one':
     'Satu pengukuran tersimpan. Tambahkan lagi untuk melihat tren Anda.',
   'body.noPeriod':
     'Tidak ada pengukuran dalam {{period}}. Pengukuran sebelumnya tetap tersimpan.',
   'body.addCurrent': 'Tambahkan pengukuran Anda saat ini. {{date}}',
-  'body.input': 'Berat badan saat ini (kg)',
+  'body.input': 'Berat badan saat ini ({{weightUnit}})',
   'body.save': 'Simpan pengukuran',
   'body.invalid': 'Masukkan berat badan yang valid antara 0 dan 1.000 kg.',
   'body.saveError': 'Pengukuran tidak dapat disimpan. Coba lagi.',
@@ -284,7 +285,8 @@ export default {
     other: 'Semua {{count, number}} sesi latihan dalam {{period}}',
   },
   'series.count': {
-    other: '{{count, number}} sesi latihan dalam {{period}} · perkiraan kg',
+    other:
+      '{{count, number}} sesi latihan dalam {{period}} · perkiraan {{weightUnit}}',
   },
   'series.viewAllA11y': {
     other: 'Lihat semua {{count, number}} titik perkiraan 1RM dalam {{period}}',

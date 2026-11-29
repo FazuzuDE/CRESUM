@@ -2,13 +2,14 @@ export default {
   'history.title': '訓練紀錄',
   'history.details': '訓練詳細資訊',
   'history.back': '返回訓練紀錄',
-  'history.metadata': '用時 {{time}} · {{sets}} · {{volume}} 公斤',
+  'history.metadata': '用時 {{time}} · {{sets}} · {{volume}} {{weightUnit}}',
   'history.completedSets': {
     other: '已完成 {{count, number}} 組',
   },
-  'history.set': '第 {{index, number}} 組 · {{weight}} 公斤 × {{reps}}',
+  'history.set':
+    '第 {{index, number}} 組 · {{weight}} {{weightUnit}} × {{reps}}',
   'history.bilateralSet':
-    '第 {{index, number}} 組 · {{weight}} 公斤 × 左 {{reps}} / 右 {{other}}',
+    '第 {{index, number}} 組 · {{weight}} {{weightUnit}} × 左 {{reps}} / 右 {{other}}',
   'history.noSets': '暫無已完成的訓練組',
   'history.filterButton': '篩選 · {{filter}}',
   'history.filter': '篩選訓練紀錄',

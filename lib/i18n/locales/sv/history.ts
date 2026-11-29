@@ -2,14 +2,14 @@ export default {
   'history.title': 'Historik',
   'history.details': 'Passdetaljer',
   'history.back': 'Tillbaka till historiken',
-  'history.metadata': '{{time}} · {{sets}} · {{volume}} kg',
+  'history.metadata': '{{time}} · {{sets}} · {{volume}} {{weightUnit}}',
   'history.completedSets': {
     one: '{{count, number}} slutfört set',
     other: '{{count, number}} slutförda set',
   },
-  'history.set': 'Set {{index, number}} · {{weight}} kg × {{reps}}',
+  'history.set': 'Set {{index, number}} · {{weight}} {{weightUnit}} × {{reps}}',
   'history.bilateralSet':
-    'Set {{index, number}} · {{weight}} kg × {{reps}} V / {{other}} H',
+    'Set {{index, number}} · {{weight}} {{weightUnit}} × {{reps}} V / {{other}} H',
   'history.noSets': 'Inga slutförda set',
   'history.filterButton': 'Filtrera · {{filter}}',
   'history.filter': 'Filtrera historik',

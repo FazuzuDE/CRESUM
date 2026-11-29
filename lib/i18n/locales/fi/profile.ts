@@ -1,4 +1,10 @@
 export default {
+  'profile.personalDetails': 'Henkilötiedot',
+  'profile.trainingGoal': 'Harjoittelun tavoite',
+  'profile.weightUnits': 'Painoyksiköt',
+  'profile.byRegion': 'Alueen mukaan',
+  'profile.pounds': 'Paunat',
+  'profile.savePersonalization': 'Tallenna muutokset',
   'profile.homeDesign': 'Etusivun ulkoasu',
   'profile.homeDesignOriginal': 'Alkuperäinen',
   'profile.notificationTransparency': 'Ilmoitusten läpinäkyvyys',

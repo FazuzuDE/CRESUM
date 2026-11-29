@@ -1,0 +1,75 @@
+import { Pressable, View } from 'react-native';
+import { radius, spacing, typography } from '@/lib/theme';
+import { createThemedStyles, useAppColors } from './AppThemeProvider';
+import { LocalizedText as Text, useLayoutDirection } from './LayoutDirection';
+import { SlidingSelection } from './SlidingSelection';
+
+type Option<T> = { value: T; label: string; accessibilityLabel?: string };
+
+export function SegmentedControl<T extends string>({
+  options,
+  value,
+  onChange,
+  disabled,
+  accessibilityLabel,
+}: {
+  options: readonly Option<T>[];
+  value: T;
+  onChange: (value: T) => void;
+  disabled?: boolean;
+  accessibilityLabel?: string;
+}) {
+  const s = useStyles();
+  const colors = useAppColors();
+  const rtl = useLayoutDirection() === 'rtl';
+  const visible = rtl ? [...options].reverse() : options;
+  return (
+    <View style={s.track} accessibilityLabel={accessibilityLabel}>
+      <SlidingSelection
+        count={visible.length}
+        selected={visible.findIndex((item) => item.value === value)}
+        onPick={(index) => onChange(visible[index].value)}
+        color={colors.primaryTint}
+        disabled={disabled}
+      >
+        {visible.map((item) => (
+          <Pressable
+            key={item.value}
+            accessibilityRole="button"
+            accessibilityLabel={item.accessibilityLabel ?? item.label}
+            accessibilityState={{ selected: item.value === value, disabled }}
+            disabled={disabled}
+            onPress={() => onChange(item.value)}
+            style={s.option}
+          >
+            <Text style={[s.label, item.value === value && s.active]}>
+              {item.label}
+            </Text>
+          </Pressable>
+        ))}
+      </SlidingSelection>
+    </View>
+  );
+}
+
+const useStyles = createThemedStyles((colors) => ({
+  track: {
+    backgroundColor: colors.surfaceSubtle,
+    borderRadius: radius.pill,
+    padding: spacing.xxs,
+  },
+  option: {
+    flex: 1,
+    minWidth: 0,
+    minHeight: 44,
+    alignItems: 'center',
+    justifyContent: 'center',
+    paddingHorizontal: spacing.xxs,
+  },
+  label: {
+    ...typography.footnote,
+    color: colors.textSecondary,
+    textAlign: 'center',
+  },
+  active: { color: colors.primary, fontWeight: '600' },
+}));

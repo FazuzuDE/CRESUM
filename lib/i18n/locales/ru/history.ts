@@ -2,16 +2,18 @@ export default {
   'history.title': 'История',
   'history.details': 'Сведения о тренировке',
   'history.back': 'Назад к истории',
-  'history.metadata': 'Длительность: {{time}} · {{sets}} · {{volume}} кг',
+  'history.metadata':
+    'Длительность: {{time}} · {{sets}} · {{volume}} {{weightUnit}}',
   'history.completedSets': {
     one: '{{count, number}} завершённый подход',
     few: '{{count, number}} завершённых подхода',
     many: '{{count, number}} завершённых подходов',
     other: '{{count, number}} завершённого подхода',
   },
-  'history.set': 'Подход {{index, number}} · {{weight}} кг × {{reps}}',
+  'history.set':
+    'Подход {{index, number}} · {{weight}} {{weightUnit}} × {{reps}}',
   'history.bilateralSet':
-    'Подход {{index, number}} · {{weight}} кг × {{reps}} слева / {{other}} справа',
+    'Подход {{index, number}} · {{weight}} {{weightUnit}} × {{reps}} слева / {{other}} справа',
   'history.noSets': 'Нет завершённых подходов',
   'history.filterButton': 'Фильтр · {{filter}}',
   'history.filter': 'Фильтр истории',

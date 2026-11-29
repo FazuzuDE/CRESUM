@@ -26,7 +26,7 @@ export default {
   'home.local': ' · 已儲存在本機',
   'home.totalVolume': '總訓練量',
   'home.tonnes': '{{value}} 噸',
-  'home.kilograms': '{{value}} 公斤',
+  'home.kilograms': '{{value}} {{weightUnit}}',
   'home.week': '本週訓練',
   'home.workouts': {
     other: '{{count, number}} 次訓練',
@@ -36,7 +36,7 @@ export default {
   'home.day': '{{date}}：{{completed}}',
   'home.dayToday': '{{date}}：{{completed}}，今天',
   'home.last': '上次訓練',
-  'home.volume': '訓練量 {{value}} 公斤',
+  'home.volume': '訓練量 {{value}} {{weightUnit}}',
   'home.empty': '尚無已完成的訓練。完成一次訓練後即可檢視最近記錄。',
   'home.templates': '訓練範本',
   'home.moreTemplates': '更多範本',

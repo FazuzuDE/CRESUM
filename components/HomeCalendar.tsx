@@ -1,3 +1,4 @@
+import { useWeightUnits } from './WeightUnitsProvider';
 import { createThemedStyles } from '@/components/AppThemeProvider';
 import { LocalizedText as Text } from '@/components/LayoutDirection';
 import { ScreenModal } from './ScreenModal';
@@ -11,7 +12,7 @@ import { volume } from '@/lib/workout-metrics';
 import type { WorkoutSession } from '@/lib/workout-model';
 import { spacing, typography } from '@/lib/theme';
 import { useLocalization } from './LocalizationProvider';
-import { formatDate, formatNumber } from '@/lib/i18n/format';
+import { formatDate } from '@/lib/i18n/format';
 
 export function HomeCalendar({
   history,
@@ -26,6 +27,7 @@ export function HomeCalendar({
 }) {
   const s = useStyles();
   const { t, locale } = useLocalization();
+  const { number: weightNumber } = useWeightUnits();
   const [selected, setSelected] = useState(() => {
     const d = new Date(initialDate);
     return calendarTime(d.getFullYear(), d.getMonth(), d.getDate());
@@ -94,7 +96,7 @@ export function HomeCalendar({
                       minute: '2-digit',
                     }),
                     volume: t('home.volume', {
-                      value: formatNumber(locale, volume(session)),
+                      value: weightNumber(volume(session)),
                     }),
                   })}
                 </Text>

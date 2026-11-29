@@ -1,8 +1,4 @@
 {
-  "body.point": {
-    "text": "{{date}} · {{value}} kg",
-    "reason": "Localized numeric data with international units or symbols."
-  },
   "conflict.setValue": {
     "text": "{{weight}} kg × {{reps}} · {{status}}",
     "reason": "Localized numeric data with international units or symbols."
@@ -11,25 +7,9 @@
     "text": "{{weight}} kg × {{reps}} / {{other}} · {{status}}",
     "reason": "Localized numeric data with international units or symbols."
   },
-  "editor.weightValue": {
-    "text": "{{weight}} kg",
-    "reason": "Localized numeric data with international units or symbols."
-  },
-  "entry.bilateralSummary": {
-    "text": "{{weight}} kg × {{reps}} / {{other}}",
-    "reason": "Localized numeric data with international units or symbols."
-  },
-  "entry.singleSummary": {
-    "text": "{{weight}} kg × {{reps}}",
-    "reason": "Localized numeric data with international units or symbols."
-  },
   "history.filterButton": {
     "text": "Filter · {{filter}}",
     "reason": "Filter is also the Norwegian term."
-  },
-  "home.kilograms": {
-    "text": "{{value}} kg",
-    "reason": "Localized numeric data with international units or symbols."
   },
   "home.startNamed": {
     "text": "Start {{name}}",
@@ -67,18 +47,6 @@
     "text": "kg",
     "reason": "Localized numeric data with international units or symbols."
   },
-  "progress.loggedSet": {
-    "text": "{{weight}} kg × {{reps}}",
-    "reason": "Localized numeric data with international units or symbols."
-  },
-  "progress.point": {
-    "text": "{{name}}, {{date}}, {{value}} kg",
-    "reason": "Localized numeric data with international units or symbols."
-  },
-  "progress.valueKg": {
-    "text": "{{value}} kg",
-    "reason": "Localized numeric data with international units or symbols."
-  },
   "sharing.weight": {
     "text": "{{weight}} kg",
     "reason": "Localized numeric data with international units or symbols."
@@ -90,10 +58,6 @@
   "templates.startNamed": {
     "text": "Start {{name}}",
     "reason": "Start is the Norwegian imperative of starte."
-  },
-  "workout.tableKg": {
-    "text": "KG",
-    "reason": "Localized numeric data with international units or symbols."
   },
   "profile.homeDesignOriginal": {
     "text": "Original",

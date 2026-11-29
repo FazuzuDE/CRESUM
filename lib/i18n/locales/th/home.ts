@@ -26,7 +26,7 @@ export default {
   'home.local': '· บันทึกบนอุปกรณ์',
   'home.totalVolume': 'ปริมาณรวม',
   'home.tonnes': '{{value}} ตัน',
-  'home.kilograms': '{{value}} กก.',
+  'home.kilograms': '{{value}} {{weightUnit}}',
   'home.week': 'สัปดาห์ของคุณ',
   'home.workouts': {
     other: 'ฝึก {{count, number}} ครั้ง',
@@ -36,7 +36,7 @@ export default {
   'home.day': '{{date}}: {{completed}}',
   'home.dayToday': '{{date}}: {{completed}} วันนี้',
   'home.last': 'การฝึกล่าสุด',
-  'home.volume': 'ปริมาณ {{value}} กก.',
+  'home.volume': 'ปริมาณ {{value}} {{weightUnit}}',
   'home.empty': 'ยังไม่มีการฝึกที่จบแล้ว จบการฝึกหนึ่งครั้งเพื่อดูล่าสุดที่นี่',
   'home.templates': 'เทมเพลตการฝึก',
   'home.moreTemplates': 'เทมเพลตเพิ่มเติม',

@@ -1,4 +1,10 @@
 export default {
+  'profile.personalDetails': 'వ్యక్తిగత వివరాలు',
+  'profile.trainingGoal': 'శిక్షణ లక్ష్యం',
+  'profile.weightUnits': 'బరువు యూనిట్లు',
+  'profile.byRegion': 'ప్రాంతం ప్రకారం',
+  'profile.pounds': 'పౌండ్లు',
+  'profile.savePersonalization': 'మార్పులను సేవ్ చేయండి',
   'profile.homeDesign': 'హోమ్ స్క్రీన్ డిజైన్',
   'profile.homeDesignOriginal': 'అసలు',
   'profile.notificationTransparency': 'నోటిఫికేషన్‌ల పారదర్శకత',

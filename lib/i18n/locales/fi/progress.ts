@@ -110,11 +110,12 @@ export default {
   'progress.close': 'Sulje',
   'progress.saving': 'Tallennetaan…',
   'progress.vsPrevious': 'verrattuna edelliseen jaksoon',
-  'progress.valueKg': '{{value}} kg',
-  'progress.point': '{{name}}, {{date}}, {{value}} kg',
+  'progress.valueKg': '{{value}} {{weightUnit}}',
+  'progress.point': '{{name}}, {{date}}, {{value}} {{weightUnit}}',
   'progress.bilateral': '{{reps}} V / {{other}} O',
-  'progress.loggedSet': '{{weight}} kg × {{reps}}',
-  'progress.loggedBilateral': '{{weight}} kg × {{reps}} V / {{other}} O',
+  'progress.loggedSet': '{{weight}} {{weightUnit}} × {{reps}}',
+  'progress.loggedBilateral':
+    '{{weight}} {{weightUnit}} × {{reps}} V / {{other}} O',
   'muscle.map': 'Lihaskartta',
   'muscle.workout': 'Treeni',
   'muscle.seven': '7 päivää',
@@ -147,7 +148,7 @@ export default {
   'muscle.hideSets': 'Piilota tehdyt sarjat',
   'muscle.setRole': 'Sarja {{index, number}} · {{role}}',
   'muscle.logged':
-    'Kirjattu paino {{weight}} kg · kirjattu toistomäärä {{reps}}',
+    'Kirjattu paino {{weight}} {{weightUnit}} · kirjattu toistomäärä {{reps}}',
   'muscle.front': 'Edestä',
   'muscle.back': 'Takaa',
   'volume.heading': 'TREENIVOLYYMI',
@@ -157,14 +158,14 @@ export default {
   'volume.unchanged':
     'Treenivolyymi ei muuttunut edelliseen jaksoon verrattuna',
   'volume.increased':
-    'Treenivolyymi kasvoi {{amount}} kg edelliseen jaksoon verrattuna',
+    'Treenivolyymi kasvoi {{amount}} {{weightUnit}} edelliseen jaksoon verrattuna',
   'volume.decreased':
-    'Treenivolyymi väheni {{amount}} kg edelliseen jaksoon verrattuna',
+    'Treenivolyymi väheni {{amount}} {{weightUnit}} edelliseen jaksoon verrattuna',
   'volume.empty': 'Ei vielä treenejä tällä jaksolla.',
   'volume.recent':
     'Viimeaikaiset treenit · {{shown, number}} / {{total, number}}',
-  'volume.lastThirty': 'Viimeiset 30 päivää · kg',
-  'volume.byWorkout': 'Volyymi treeneittäin · kg',
+  'volume.lastThirty': 'Viimeiset 30 päivää · {{weightUnit}}',
+  'volume.byWorkout': 'Volyymi treeneittäin · {{weightUnit}}',
   'volume.viewAll': 'Näytä kaikki jakson treenit: {{period}}',
   'volume.listTitle': 'Treenien volyymit',
   'volume.close': 'Sulje treenien volyymit',
@@ -185,9 +186,9 @@ export default {
     'Yksi treeni on tallennettu. Käyrä näkyy, kun treenejä on useampia.',
   'chart.point': '{{measure}}: {{point}}',
   'series.point':
-    'Arvioitu 1RM: {{name}}, {{date}}, {{value}} kg. Laskettu sarjasta {{weight}} kg × {{reps}}.',
-  'series.value': 'Arvio {{value}} kg',
-  'series.source': 'Sarjasta {{weight}} kg × {{reps}}',
+    'Arvioitu 1RM: {{name}}, {{date}}, {{value}} {{weightUnit}}. Laskettu sarjasta {{weight}} {{weightUnit}} × {{reps}}.',
+  'series.value': 'Arvio {{value}} {{weightUnit}}',
+  'series.source': 'Sarjasta {{weight}} {{weightUnit}} × {{reps}}',
   'series.title': 'Arvioitu 1RM · treeneittäin',
   'series.empty': 'Ei arvioitua 1RM:ää tälle liikkeelle jaksolla {{period}}.',
   'series.one':
@@ -218,7 +219,8 @@ export default {
   'stats.logged': 'Kirjatut sarjat',
   'stats.back': '‹ Tilastot',
   'stats.backA11y': 'Takaisin liiketilastoihin',
-  'stats.source': 'Sarjasta {{weight}} kg × {{reps}} · Epleyn arvio',
+  'stats.source':
+    'Sarjasta {{weight}} {{weightUnit}} × {{reps}} · Epleyn arvio',
   'stats.included': 'Vain tämän liikkeen tehdyt sarjat lasketaan mukaan.',
   'performance.title': 'Kirjatut liiketulokset',
   'performance.subtitle': 'Tallennetut tehdyt sarjat · paino × toistot',
@@ -243,20 +245,20 @@ export default {
   'performance.choice': 'Näytä liikkeen tulokset: {{name}}',
   'body.title': 'Kehonpaino',
   'body.add': 'Lisää mittaus',
-  'body.recorded': 'Tallennetut mittaukset · kg',
+  'body.recorded': 'Tallennetut mittaukset · {{weightUnit}}',
   'body.loadError':
     'Tallennettu kehonpaino ei ole saatavilla. Mittauksesi säilyivät ennallaan.',
   'body.retry': 'Lataa mittaukset uudelleen',
   'body.initial': 'Ensimmäinen',
   'body.current': 'Viimeisin',
-  'body.change': '{{change}} kg ensimmäisestä mittauksesta lähtien',
+  'body.change': '{{change}} {{weightUnit}} ensimmäisestä mittauksesta lähtien',
   'body.empty': 'Lisää ensimmäinen mittauksesi aloittaaksesi painonseurannan.',
-  'body.point': '{{date}} · {{value}} kg',
+  'body.point': '{{date}} · {{value}} {{weightUnit}}',
   'body.one': 'Yksi mittaus tallennettu. Lisää toinen nähdäksesi kehityksen.',
   'body.noPeriod':
     'Ei mittauksia jaksolla {{period}}. Aiemmat mittaukset säilyvät.',
   'body.addCurrent': 'Lisää tämänhetkinen mittaus. {{date}}',
-  'body.input': 'Nykyinen kehonpaino (kg)',
+  'body.input': 'Nykyinen kehonpaino ({{weightUnit}})',
   'body.save': 'Tallenna mittaus',
   'body.invalid': 'Syötä kelvollinen kehonpaino väliltä 0–1 000 kg.',
   'body.saveError': 'Mittausta ei voitu tallentaa. Yritä uudelleen.',
@@ -283,8 +285,9 @@ export default {
     other: 'Kaikki {{count, number}} treeniä jaksolla {{period}}',
   },
   'series.count': {
-    one: '{{count, number}} treeni jaksolla {{period}} · arvio kg',
-    other: '{{count, number}} treeniä jaksolla {{period}} · arvio kg',
+    one: '{{count, number}} treeni jaksolla {{period}} · arvio {{weightUnit}}',
+    other:
+      '{{count, number}} treeniä jaksolla {{period}} · arvio {{weightUnit}}',
   },
   'series.viewAllA11y': {
     one: 'Näytä {{count, number}} arvioitu 1RM-piste jaksolla {{period}}',

@@ -30,7 +30,7 @@ export default {
   'home.local': ' · tallennettu laitteelle',
   'home.totalVolume': 'Treenin kokonaisvolyymi',
   'home.tonnes': '{{value}} t',
-  'home.kilograms': '{{value}} kg',
+  'home.kilograms': '{{value}} {{weightUnit}}',
   'home.week': 'Viikkosi',
   'home.workouts': {
     one: '{{count, number}} treeni',
@@ -41,7 +41,7 @@ export default {
   'home.day': '{{date}}: {{completed}}',
   'home.dayToday': '{{date}}: {{completed}}, tänään',
   'home.last': 'VIIMEISIN TREENI',
-  'home.volume': '{{value}} kg treenivolyymia',
+  'home.volume': '{{value}} {{weightUnit}} treenivolyymia',
   'home.empty':
     'Ei vielä suoritettuja treenejä. Suorita treeni, niin näet sen täällä.',
   'home.templates': 'Treenimallit',

@@ -1,4 +1,10 @@
 export default {
+  'profile.personalDetails': 'Data pribadi',
+  'profile.trainingGoal': 'Tujuan latihan',
+  'profile.weightUnits': 'Satuan berat',
+  'profile.byRegion': 'Sesuai wilayah',
+  'profile.pounds': 'Pon',
+  'profile.savePersonalization': 'Simpan perubahan',
   'profile.homeDesign': 'Desain beranda',
   'profile.homeDesignOriginal': 'Asli',
   'profile.notificationTransparency': 'Transparansi notifikasi',

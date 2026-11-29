@@ -1,4 +1,8 @@
 export default {
+  'entry.copyPrevious': 'Vorige set kopiëren',
+  'entry.applyIncomplete': 'Toepassen op onafgeronde sets',
+  'entry.apply': 'Toepassen',
+  'entry.repeat': '{{summary}} herhalen',
   'workout.exerciseRestDefault': 'Standaardrust voor deze oefening (seconden)',
   'workout.restSecondsHint':
     'Vul 0 tot 3600 seconden in. Laat leeg om de standaardwaarde te gebruiken. Vul 0 in om de rust over te slaan.',
@@ -31,8 +35,8 @@ export default {
   'workout.keepSet': 'Set behouden',
   'workout.elapsed': '{{time}} verstreken',
   'workout.summary': {
-    one: '{{completed}}/{{count}} Set · {{volume}} kg',
-    other: '{{completed}}/{{count}} sets · {{volume}} kg',
+    one: '{{completed}}/{{count}} Set · {{volume}} {{weightUnit}}',
+    other: '{{completed}}/{{count}} sets · {{volume}} {{weightUnit}}',
   },
   'workout.last': 'Laatste: {{summary}}',
   'workout.first': 'Eerste geregistreerde training',
@@ -43,9 +47,9 @@ export default {
   'workout.warmup':
     'Warm apart op. Kies een gewicht waarmee je nog 2–3 extra herhalingen zou kunnen doen.',
   'workout.changeRest': 'Rust: {{seconds}} s · wijzigen',
-  'workout.stepUp': 'Step-up zonder extra gewicht · voer 0 kg in.',
+  'workout.stepUp': 'Step-up zonder extra gewicht · voer 0 {{weightUnit}} in.',
   'workout.tableSet': 'SET',
-  'workout.tableKg': 'KG',
+  'workout.tableKg': '{{weightUnitUpper}}',
   'workout.tableReps': 'HERHALINGEN',
   'workout.tableDone': 'KLAAR',
   'workout.removeNamed': 'Verwijder set {{index}}',
@@ -87,8 +91,8 @@ export default {
   'workout.discarding': 'Verwijderen...',
   'workout.saved': 'Opgeslagen training',
   'workout.savedSummary': {
-    one: '{{count, number}} Set · {{volume}} kg · {{time}}',
-    other: '{{count, number}} sets · {{volume}} kg · {{time}}',
+    one: '{{count, number}} Set · {{volume}} {{weightUnit}} · {{time}}',
+    other: '{{count, number}} sets · {{volume}} {{weightUnit}} · {{time}}',
   },
   'workout.position': '{{muscle}} · Oefening {{index}} van {{total}}',
   'workout.allExercises': 'Alle oefeningen',
@@ -111,7 +115,7 @@ export default {
   'entry.useKeypad': 'Toetsenbord gebruiken',
   'entry.wheel': 'Keuzewiel',
   'entry.keypad': 'Toetsenbord',
-  'entry.weightHeading': 'GEWICHT · KG',
+  'entry.weightHeading': 'GEWICHT · {{weightUnitUpper}}',
   'entry.leftHeading': 'LINKS',
   'entry.rightHeading': 'RECHTS',
   'entry.repsHeading': 'HERHALINGEN',
@@ -122,7 +126,7 @@ export default {
   'entry.phReps': 'Herhalingen',
   'entry.phLeft': 'Links',
   'entry.phRight': 'Rechts',
-  'entry.stepWeight': 'Stap · {{step}} kg',
+  'entry.stepWeight': 'Stap · {{step}} {{weightUnit}}',
   'entry.stepReps': 'Stapgrootte · 1 herhaling',
   'entry.decreaseWeight': 'Gewicht verlagen',
   'entry.increaseWeight': 'Gewicht verhogen',
@@ -133,14 +137,14 @@ export default {
   'entry.decreaseRight': 'Minder herhalingen rechts',
   'entry.increaseRight': 'Meer herhalingen rechts',
   'entry.errorStepUp':
-    'Voor een step-up zonder extra gewicht vul je 0 kg in. Voer voor iedere kant een positief geheel aantal herhalingen in.',
+    'Voor een step-up zonder extra gewicht vul je 0 {{weightUnit}} in. Voer voor iedere kant een positief geheel aantal herhalingen in.',
   'entry.errorNumbers':
     'Vul een gewicht in dat nul of hoger is en een positief geheel aantal herhalingen.',
   'entry.saveValues': 'Waarden opslaan',
   'entry.saveSummary': 'Opslaan · {{summary}}',
   'entry.saveSet': 'Set opslaan',
-  'entry.singleSummary': '{{weight}} kg × {{reps}}',
-  'entry.bilateralSummary': '{{weight}} kg × {{reps}} / {{other}}',
+  'entry.singleSummary': '{{weight}} {{weightUnit}} × {{reps}}',
+  'entry.bilateralSummary': '{{weight}} {{weightUnit}} × {{reps}} / {{other}}',
   'error.invalidSet':
     'Vul een geldig gewicht en een heel aantal herhalingen in.',
   'error.invalidEntry':

@@ -41,7 +41,7 @@ export default {
   'home.local': ' · محفوظ محليًا',
   'home.totalVolume': 'إجمالي الحجم التدريبي',
   'home.tonnes': '⁨{{value}}⁩ طن',
-  'home.kilograms': '⁨{{value}}⁩ كجم',
+  'home.kilograms': '⁨{{value}}⁩ {{weightUnit}}',
   'home.week': 'أسبوعك',
   'home.workouts': {
     zero: 'عدد الحصص: ⁨{{count, number}}⁩',
@@ -56,7 +56,7 @@ export default {
   'home.day': '⁨{{date}}⁩: ⁨{{completed}}⁩',
   'home.dayToday': '⁨{{date}}⁩: ⁨{{completed}}⁩، اليوم',
   'home.last': 'آخر تمرين',
-  'home.volume': 'حجم تدريبي ⁨{{value}}⁩ كجم',
+  'home.volume': 'حجم تدريبي ⁨{{value}}⁩ {{weightUnit}}',
   'home.empty': 'لا توجد تمارين مكتملة بعد. أنهِ تمرينًا لعرض تدريبك الأخير.',
   'home.templates': 'قوالب التمرين',
   'home.moreTemplates': 'مزيد من القوالب',

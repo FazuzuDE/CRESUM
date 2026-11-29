@@ -4792,3 +4792,13 @@ maximus are Secondary. Reuse the bilateral visible medius and TFL masks.
 Explain deep minimus and the lack of a separate upper-maximus contour in
 Details. Progress keeps one factual Primary Glutes count per completed set.
 See [regional mapping and sources](MUSCLE_REGIONAL_MAPPING.md#seated-machine-hip-abduction--2026-11-29).
+
+## 2026-11-29 — Fast sets, personalization and horizontal selection
+
+Approved repeat and confirmed bulk entry, a single Profile personalization
+screen and kg/lb selection by region or manual preference. Use the existing
+glass dock with a sliding highlight that enlarges on hold and follows a drag.
+Reuse the interaction for comparable horizontal segments. Tapping Profile again
+while editing personalization returns to the Profile overview. See
+[Product](PRODUCT.md#fast-set-entry-and-profile-personalization--approved-2026-11-29)
+and [Design System](DESIGN_SYSTEM.md#sliding-selection--approved-2026-11-29).

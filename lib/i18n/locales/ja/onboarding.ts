@@ -71,7 +71,7 @@ export default {
   'onboarding.birth': '生年月日',
   'onboarding.chooseDate': '日付を選択',
   'onboarding.height': '身長（cm）',
-  'onboarding.weight': '体重（kg）',
+  'onboarding.weight': '体重（{{weightUnit}}）',
   'onboarding.notProvided': '未入力',
   'onboarding.skipBody': '身体の情報なしで続ける',
   'onboarding.ready': '始める準備ができました',

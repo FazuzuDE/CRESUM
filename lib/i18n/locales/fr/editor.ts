@@ -15,7 +15,7 @@ export default {
   'editor.unavailable': 'Exercice indisponible',
   'editor.unavailableNamed': 'Exercice indisponible {{id}}',
   'editor.sets': 'Séries prévues',
-  'editor.weight': 'Charge de départ (kg) · facultatif',
+  'editor.weight': 'Charge de départ ({{weightUnit}}) · facultatif',
   'editor.weightLabel': 'Charge de départ en kilogrammes',
   'editor.unset': 'Non définie',
   'editor.help':
@@ -33,7 +33,7 @@ export default {
     many: '{{count, number}} séries',
     other: '{{count, number}} séries',
   },
-  'editor.weightValue': '{{weight}} kg',
+  'editor.weightValue': '{{weight}} {{weightUnit}}',
   'editor.weightUnset': 'charge non définie',
   'editor.editNamed': 'Modifier {{name}}',
   'editor.up': 'Monter {{name}}',

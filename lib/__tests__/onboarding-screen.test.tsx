@@ -348,32 +348,35 @@ it('lets a completed user reopen and update personalization from Profile', async
   const view = await mount();
   act(() => view.root.findByType(Dock).props.onChange('profile'));
   await act(async () => button(view, 'Personalization')?.props.onPress());
-  expect(button(view, 'Continue')).toBeDefined();
+  expect(button(view, 'Save changes')).toBeDefined();
   await act(async () => backToProfile(view)?.props.onPress());
   expect(view.root.findByType(Dock).props.active).toBe('profile');
   await act(async () => view.unmount());
 });
 
-it('resumes an unfinished Profile body-details edit after reopening', async () => {
+it('preserves stored Profile body details from the previous onboarding editor', async () => {
   await AsyncStorage.setItem(
     ONBOARDING_KEY,
     JSON.stringify({
       version: 1,
       status: 'completed',
-      step: 'complete',
-      answers: {},
+      step: 'profile',
+      answers: { heightCm: '182' },
     }),
   );
   const view = await mount();
   act(() => view.root.findByType(Dock).props.onChange('profile'));
   await act(async () => button(view, 'Personalization')?.props.onPress());
-  await enterBody(view);
-  await act(async () => backToProfile(view)?.props.onPress());
+  await act(async () => button(view, 'Save changes')?.props.onPress());
   await act(async () => view.unmount());
   const restored = await mount();
   act(() => restored.root.findByType(Dock).props.onChange('profile'));
   await act(async () => button(restored, 'Personalization')?.props.onPress());
-  expect(button(restored, 'Continue without body details')).toBeDefined();
+  expect(
+    restored.root
+      .findAllByType(TextInput)
+      .some((input: any) => input.props.value === '182'),
+  ).toBe(true);
   await act(async () => restored.unmount());
 });
 

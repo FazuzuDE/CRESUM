@@ -2,14 +2,14 @@ export default {
   'history.title': 'வரலாறு',
   'history.details': 'பயிற்சி விவரங்கள்',
   'history.back': 'வரலாற்றிற்கு திரும்பு',
-  'history.metadata': '{{time}} நேரம் · {{sets}} · {{volume}} கிலோ',
+  'history.metadata': '{{time}} நேரம் · {{sets}} · {{volume}} {{weightUnit}}',
   'history.completedSets': {
     one: '{{count, number}} நிறைவடைந்த செட்',
     other: '{{count, number}} நிறைவடைந்த செட்கள்',
   },
-  'history.set': 'செட் {{index, number}} · {{weight}} கிலோ × {{reps}}',
+  'history.set': 'செட் {{index, number}} · {{weight}} {{weightUnit}} × {{reps}}',
   'history.bilateralSet':
-    'செட் {{index, number}} · {{weight}} கிலோ × இடது {{reps}} / வலது {{other}}',
+    'செட் {{index, number}} · {{weight}} {{weightUnit}} × இடது {{reps}} / வலது {{other}}',
   'history.noSets': 'நிறைவடைந்த செட்கள் இல்லை',
   'history.filterButton': 'வடிகட்டி · {{filter}}',
   'history.filter': 'வடிகட்டி வரலாறு',

@@ -16,7 +16,7 @@ export default {
   'editor.unavailable': 'Oefening niet beschikbaar',
   'editor.unavailableNamed': 'Oefening niet beschikbaar: {{id}}',
   'editor.sets': 'Geplande sets',
-  'editor.weight': 'Begingewicht (kg) · facultatief',
+  'editor.weight': 'Begingewicht ({{weightUnit}}) · facultatief',
   'editor.weightLabel': 'Begingewicht in kilogram',
   'editor.unset': 'Niet ingesteld',
   'editor.help':
@@ -32,7 +32,7 @@ export default {
     one: '{{count, number}} set',
     other: '{{count, number}} sets',
   },
-  'editor.weightValue': '{{weight}} kg',
+  'editor.weightValue': '{{weight}} {{weightUnit}}',
   'editor.weightUnset': 'Geen startgewicht',
   'editor.editNamed': '{{name}} bewerken',
   'editor.up': '{{name}} omhoog verplaatsen',
