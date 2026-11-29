@@ -5,7 +5,7 @@ import {
 import { LocalizedText as Text } from '@/components/LayoutDirection';
 import { useId, useState } from 'react';
 import { useLocalization } from './LocalizationProvider';
-import { Image as AtlasImage, View } from 'react-native';
+import { Image as AtlasImage, StyleSheet, View } from 'react-native';
 import Svg, {
   Defs,
   Image,
@@ -137,6 +137,7 @@ export function MuscleMap({
           preserveAspectRatio="none"
           accessible={false}
           opacity={ready ? 1 : 0}
+          style={StyleSheet.absoluteFill}
         >
           <Defs>
             {cutout ? (
