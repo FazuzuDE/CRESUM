@@ -168,7 +168,7 @@ it('keeps pilot display titles and guide scope capitalized without relying on se
       'standing-cable-wood-chop-high-to-low',
       'standing-dual-cable-reverse-fly',
     ] as const) {
-      const messages = catalogs[locale] as Record<string, string>;
+      const messages = catalogs[locale] as Record<string, unknown>;
       const title = catalogLabel(locale, 'exercise', id, '');
       expect(title).not.toBe('');
       expect(title).not.toMatch(/^\p{Ll}/u);
