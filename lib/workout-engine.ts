@@ -448,6 +448,7 @@ export function removeWorkoutExercises(
   const recorded = finishWorkout(
     {
       id: workoutFragmentId(session.id, historyId),
+      ...(session.gym ? { gym: session.gym } : {}),
       templateId: session.templateId,
       name: removed[0].name,
       startedAt: session.startedAt,
@@ -808,6 +809,18 @@ export const finishWorkout = (
       : {}),
     finishedAt: now,
     restEndsAt: undefined,
+    ...(session.gym
+      ? {
+          gym: {
+            ...session.gym,
+            settings: Object.fromEntries(
+              Object.entries(session.gym.settings).filter(([id]) =>
+                session.exercises.some(({ libraryId }) => libraryId === id),
+              ),
+            ),
+          },
+        }
+      : {}),
     exercises: session.exercises.map((item) => {
       const exercise = { ...item };
       delete exercise.originalPrescription;

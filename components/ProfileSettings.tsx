@@ -10,6 +10,7 @@ import type { useHomeDesign } from './useHomeDesign';
 import { formatNumber } from '@/lib/i18n/format';
 import { useLocalization } from './LocalizationProvider';
 import { displayAppVersion } from '@/lib/app-version';
+import { GymProfilePage, type GymProfileControls } from './GymProfilePage';
 import { AccountPage } from './AccountPage';
 import type { AccountSectionProps } from './AccountSection';
 
@@ -47,6 +48,7 @@ export type ProfileSettingsProps = {
   onDockTransparencyCommit?: (value: number) => void;
   templates: WorkoutTemplate[];
   history?: readonly WorkoutSession[];
+  gyms?: GymProfileControls;
   busy: boolean;
   version?: string;
   createTemplate: (draft: TemplateDraft) => Promise<TemplateMutationResult>;
@@ -80,6 +82,7 @@ export function ProfileSettings({
   onDockTransparencyCommit,
   templates,
   history = [],
+  gyms,
   busy,
   version,
   createTemplate,
@@ -105,11 +108,14 @@ export function ProfileSettings({
   const [detail, setDetail] = useState<
     'appearance' | 'character' | 'data' | null
   >(null);
+  const [gymsOpen, setGymsOpen] = useState(false);
   const [accountOpen, setAccountOpen] = useState(false);
   const [backupOpen, setBackupOpen] = useState(false);
   const [libraryOpen, setLibraryOpen] = useState(false);
   const [workoutsOpen, setWorkoutsOpen] = useState(false);
   const [workoutEditing, setWorkoutEditing] = useState(false);
+  if (gymsOpen && gyms)
+    return <GymProfilePage {...gyms} onClose={() => setGymsOpen(false)} />;
   if (accountOpen && account)
     return (
       <AccountPage account={account} onClose={() => setAccountOpen(false)} />
@@ -323,6 +329,19 @@ export function ProfileSettings({
           presentation="settings"
           onPress={() => setLibraryOpen(true)}
         />
+        {gyms ? (
+          <AppButton
+            title={t('gym.title')}
+            icon="location-outline"
+            value={
+              gyms.value?.profiles.find(
+                ({ id }) => id === gyms.value?.selectedId,
+              )?.name ?? t('gym.none')
+            }
+            presentation="settings"
+            onPress={() => setGymsOpen(true)}
+          />
+        ) : null}
       </ProfileGroup>
       <ProfileGroup title={t('profile.settingsSection')}>
         {onPersonalize ? (

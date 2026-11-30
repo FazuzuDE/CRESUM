@@ -1,3 +1,8 @@
+import {
+  isGymProfiles,
+  type GymProfile,
+  type GymProfiles,
+} from './gym-profiles';
 import { createWorkoutSnapshotId } from './workout-snapshot-id';
 import { sharedPlanDraft } from './workout-sharing/adapter';
 import { validPlanOrigin } from './workout-sharing/import';
@@ -405,8 +410,54 @@ export class WorkoutStore {
     );
     if (!allowEmpty && !activeWorkout.exercises.length)
       throw new Error('This template has no available exercises.');
-    this.persist({ ...data, activeWorkout });
+    const gym = data.gyms?.profiles.find(
+      ({ id }) => id === data.gyms?.selectedId,
+    );
+    this.persist({
+      ...data,
+      activeWorkout: gym ? { ...activeWorkout, gym } : activeWorkout,
+    });
   }
+
+  async changeGyms(
+    change:
+      | { select: string | undefined }
+      | { save: Omit<GymProfile, 'id'>; id?: string }
+      | { remove: string },
+  ) {
+    const { data, ready, busy } = this.snapshot;
+    if (!ready || busy || this.pendingSetData) return false;
+    const current: GymProfiles = data.gyms ?? { profiles: [] };
+    let { profiles, selectedId } = current;
+    if ('select' in change) {
+      selectedId = change.select;
+    } else if ('remove' in change) {
+      profiles = profiles.filter(({ id }) => id !== change.remove);
+      if (selectedId === change.remove) selectedId = undefined;
+    } else {
+      const id = change.id ?? createWorkoutSnapshotId();
+      const gym: GymProfile = { ...change.save, id };
+      if (change.id && !profiles.some((profile) => profile.id === id))
+        return false;
+      profiles = change.id
+        ? profiles.map((profile) => (profile.id === id ? gym : profile))
+        : [...profiles, gym];
+    }
+
+    const gyms = { profiles, selectedId };
+    if (!isGymProfiles(gyms)) return false;
+    ++this.revision;
+    this.publish({ busy: true });
+    try {
+      const result = await this.repository.saveVerified({ ...data, gyms });
+      if (!result.data) return false;
+      this.publish({ data: result.data });
+      return true;
+    } finally {
+      this.publish({ busy: false });
+    }
+  }
+
   private async commitTemplates(
     change: (templates: readonly WorkoutTemplate[]) => {
       templates: WorkoutTemplate[];
@@ -600,12 +651,10 @@ export class WorkoutStore {
       );
       const mergedHistory = history.map((workout) => {
         const local = localById.get(workout.id);
-        if (
-          !local ||
-          local === workout ||
-          !local.exercises.some(({ cardio }) => cardio)
-        )
-          return workout;
+        if (!local || local === workout) return workout;
+        const withGym =
+          local.gym && !workout.gym ? { ...workout, gym: local.gym } : workout;
+        if (!local.exercises.some(({ cardio }) => cardio)) return withGym;
         const localExercises = new Map(
           local.exercises.map((exercise) => [exercise.id, exercise]),
         );
@@ -620,8 +669,8 @@ export class WorkoutStore {
         return exercises.some(
           (exercise, index) => exercise !== workout.exercises[index],
         )
-          ? { ...workout, exercises }
-          : workout;
+          ? { ...withGym, exercises }
+          : withGym;
       });
       const result = await this.repository.saveVerified({
         ...data,

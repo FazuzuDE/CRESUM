@@ -1,5 +1,12 @@
 # CRESUM Decision Log
 
+## 2026-11-30 — Local gym profiles
+
+Gym selection is optional and applies when a new workout starts. Save
+user-authored machine settings by exact exercise identity and capture the
+gym context in that workout so profile edits never rewrite old sessions.
+Use the existing equipment taxonomy, local workout document and full backup.
+
 ## 2026-11-30 — Cloud history for set types
 
 The owner approved syncing warm-up and working set types through the existing

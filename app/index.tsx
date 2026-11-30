@@ -1889,6 +1889,15 @@ function AppContent({
                   }}
                   history={data.history}
                   templates={visibleTemplates}
+                  gyms={{
+                    value: data.gyms,
+                    disabled:
+                      !ready || busy || !!pendingSet || !localDataAccess.ready,
+                    change: (action) =>
+                      localDataAccess.isReady()
+                        ? store.changeGyms(action)
+                        : Promise.resolve(false),
+                  }}
                   busy={busy || hiddenBusy || characterSaving}
                   version={Constants.expoConfig?.version}
                   createTemplate={(draft) => store.createTemplate(draft)}

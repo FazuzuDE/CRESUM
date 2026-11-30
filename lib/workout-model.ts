@@ -4,6 +4,7 @@ import type {
   MovementPatternId,
   MuscleId,
 } from './exercise-taxonomy';
+import type { GymProfile, GymProfiles } from './gym-profiles';
 import type { CardioTimer } from './cardio-timer';
 
 export type ExerciseTarget = {
@@ -83,6 +84,7 @@ export type WorkoutSuperset = {
 };
 
 export type WorkoutSession = {
+  gym?: GymProfile;
   programSlot?: ProgramSlotContext;
   id: string;
   templateId: string;
@@ -132,6 +134,7 @@ export type LibraryExercise = {
 };
 
 export type WorkoutState = {
+  gyms?: GymProfiles;
   schemaVersion: 1;
   programInstallations?: string[];
   exerciseRestSeconds?: Record<string, number>;

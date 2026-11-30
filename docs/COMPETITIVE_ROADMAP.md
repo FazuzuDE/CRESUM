@@ -377,12 +377,13 @@ original planned identity and active substitution remain device-local.
 
 ### P1 — Gym profiles
 
-Extend P1.2 equipment settings and historical notes. Optional local profiles
-have stable IDs, user-defined names, available equipment and machine-specific
-settings. Select a profile without requiring location or account access.
-Copy relevant context into the workout snapshot; editing or deleting a profile
-does not alter past workouts. Reuse the canonical equipment catalog. Test
-multiple gyms, no gym, unavailable equipment, reset and backup/restore.
+The first P1.2 slice covers local gym profiles, equipment availability and
+machine settings keyed by exact exercise ID. Profile selects the gym for
+subsequent workouts. Workout shows the snapshot and nonblocking equipment
+availability; History shows the captured gym and exercise settings. Full
+local backup/restore and reset use the existing workout document. No account
+or location is needed. Template-level notes and cloud gym data are outside
+this slice. Physical iOS and Android acceptance is pending.
 
 ### P1 — Deload
 
