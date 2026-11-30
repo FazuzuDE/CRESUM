@@ -34,6 +34,7 @@ export default {
   'character.pendingShort': 'กำลังเตรียม',
   'character.title': 'ตัวละครในภาพท่าฝึก',
   'character.description': 'เลือกตัวละครในภาพประกอบท่าฝึก เปลี่ยนได้ทุกเมื่อในโปรไฟล์',
+  'character.profileDescription': 'เลือกตัวละครในภาพประกอบท่าฝึก',
   'character.male': 'ชาย',
   'character.female': 'หญิง',
   'character.saving': 'กำลังบันทึกตัวละคร…',

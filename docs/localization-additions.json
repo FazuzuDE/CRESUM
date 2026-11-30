@@ -2050,5 +2050,13 @@
     "context": "TemplateExpression/ConditionalExpression/JsxExpression/JsxElement/JsxElement",
     "kind": "internal",
     "reason": "Deload message key, standard weight unit or composition of translated labels and locale-formatted values."
+  },
+  {
+    "file": "components/ProfileSettings.tsx",
+    "line": 233,
+    "text": "top",
+    "context": "StringLiteral/ArrayLiteralExpression/JsxExpression/JsxAttribute:edges/JsxAttributes",
+    "kind": "internal",
+    "reason": "Native safe area edge identifier, not user-facing copy."
   }
 ]

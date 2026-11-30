@@ -16,11 +16,19 @@ import type { AccountSectionProps } from './AccountSection';
 
 import type { BackupControlsProps } from './BackupControls';
 import { BackupPage, type BackupPageOptions } from './BackupPage';
-import { Children, useState, type ReactNode } from 'react';
+import { Children, useContext, useState, type ReactNode } from 'react';
 import { useExerciseCharacter } from './ExerciseCharacterProvider';
 import { LanguageSettings } from './LanguageSettings';
 import { ExerciseCharacterSettings } from './ExerciseCharacterPicker';
 import { AppScrollView } from './AppScrollView';
+import { BackSwipeBoundary } from './BackSwipe';
+import {
+  BrandHeader,
+  BrandHeaderBackdrop,
+  HeaderBackdropProvided,
+} from './BrandHeader';
+import { DockSpace } from './DockSpace';
+import { SafeAreaView } from 'react-native-safe-area-context';
 import { StyleSheet, View } from 'react-native';
 import { GlassCard } from './GlassCard';
 import { AppButton } from './AppButton';
@@ -105,6 +113,7 @@ export function ProfileSettings({
   const { t, locale } = useLocalization();
   const { preference } = useAppTheme();
   const { model } = useExerciseCharacter();
+  const dockSpace = useContext(DockSpace);
   const [detail, setDetail] = useState<
     'appearance' | 'character' | 'data' | null
   >(null);
@@ -215,13 +224,42 @@ export function ProfileSettings({
         ) : null}
       </AppScrollView>
     );
+  if (detail === 'character') {
+    return (
+      <BackSwipeBoundary
+        style={s.characterPage}
+        testID="profile-character-page"
+      >
+        <SafeAreaView edges={['top']} pointerEvents="box-none">
+          <BrandHeaderBackdrop />
+          <HeaderBackdropProvided.Provider value>
+            <BrandHeader
+              back={{
+                accessibilityLabel: t('profile.back'),
+                onPress: () => setDetail(null),
+              }}
+            />
+          </HeaderBackdropProvided.Provider>
+        </SafeAreaView>
+        <View
+          style={[
+            s.characterContent,
+            { paddingBottom: dockSpace + spacing.sm },
+          ]}
+        >
+          <Text style={s.title} accessibilityRole="header">
+            {t('character.title')}
+          </Text>
+          <ExerciseCharacterSettings />
+        </View>
+      </BackSwipeBoundary>
+    );
+  }
   if (detail) {
     const title =
       detail === 'appearance'
         ? t('profile.appearance')
-        : detail === 'character'
-          ? t('character.title')
-          : t('profile.localData');
+        : t('profile.localData');
     return (
       <AppScrollView
         key={detail}
@@ -276,11 +314,6 @@ export function ProfileSettings({
               />
             ) : null}
           </>
-        ) : null}
-        {detail === 'character' ? (
-          <GlassCard style={s.card}>
-            <ExerciseCharacterSettings />
-          </GlassCard>
         ) : null}
         {detail === 'data' ? (
           <GlassCard style={s.card}>
@@ -535,6 +568,17 @@ const useStyles = createThemedStyles((colors) => ({
     padding: spacing.md,
     paddingBottom: spacing.lg,
     gap: spacing.lg,
+  },
+  characterPage: { flex: 1 },
+  characterContent: {
+    flex: 1,
+    minHeight: 0,
+    width: '100%',
+    maxWidth: 600,
+    alignSelf: 'center',
+    paddingHorizontal: spacing.md,
+    paddingTop: spacing.sm,
+    gap: spacing.sm,
   },
   title: { ...typography.largeTitle, color: colors.textPrimary },
   sub: { ...typography.footnote, color: colors.textSecondary },

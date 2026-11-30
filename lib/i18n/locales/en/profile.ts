@@ -36,6 +36,8 @@ export default {
   'character.title': 'Exercise character',
   'character.description':
     'Choose who appears in exercise illustrations. You can change this anytime in Profile.',
+  'character.profileDescription':
+    'Choose who appears in exercise illustrations.',
   'character.male': 'Male',
   'character.female': 'Female',
   'character.saving': 'Saving character…',

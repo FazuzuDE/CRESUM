@@ -35,6 +35,7 @@ export default {
   'character.pendingShort': '准备中',
   'character.title': '动作示范角色',
   'character.description': '选择动作示范图中的角色，可随时在个人资料中更改。',
+  'character.profileDescription': '选择动作示范图中的角色。',
   'character.male': '男性',
   'character.female': '女性',
   'character.saving': '正在保存角色…',

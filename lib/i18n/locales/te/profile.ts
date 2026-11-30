@@ -35,6 +35,7 @@ export default {
   'character.pendingShort': 'సిద్ధం చేస్తున్నాం',
   'character.title': 'వ్యాయామ పాత్ర',
   'character.description': 'బొమ్మల్లో ఎవరు కనిపించాలో ఎంచుకోండి. ప్రొఫైల్‌లో ఎప్పుడైనా మార్చవచ్చు.',
+  'character.profileDescription': 'బొమ్మల్లో ఎవరు కనిపించాలో ఎంచుకోండి.',
   'character.male': 'పురుషుడు',
   'character.female': 'మహిళ',
   'character.saving': 'పాత్ర సేవ్ అవుతోంది…',

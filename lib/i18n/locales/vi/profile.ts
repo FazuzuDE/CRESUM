@@ -36,6 +36,8 @@ export default {
   'character.title': 'Nhân vật minh họa bài tập',
   'character.description':
     'Chọn người xuất hiện trong hình minh họa bài tập. Bạn có thể đổi bất cứ lúc nào trong Hồ sơ.',
+  'character.profileDescription':
+    'Chọn người xuất hiện trong hình minh họa bài tập.',
   'character.male': 'Nam',
   'character.female': 'Nữ',
   'character.saving': 'Đang lưu nhân vật…',

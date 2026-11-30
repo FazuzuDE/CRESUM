@@ -36,6 +36,7 @@ export default {
   'character.title': '動作示範人物',
   'character.description':
     '選擇動作示範圖中的人物。之後可隨時在個人檔案中更改。',
+  'character.profileDescription': '選擇動作示範圖中的人物。',
   'character.male': '男性',
   'character.female': '女性',
   'character.saving': '正在儲存人物設定…',

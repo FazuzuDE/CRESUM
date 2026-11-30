@@ -36,6 +36,8 @@ export default {
   'character.title': 'Figur i övningsbilderna',
   'character.description':
     'Välj vem som visas i träningsillustrationer. Du kan ändra detta när som helst i Profil.',
+  'character.profileDescription':
+    'Välj vem som visas i träningsillustrationer.',
   'character.male': 'Man',
   'character.female': 'Kvinna',
   'character.saving': 'Sparar figur …',

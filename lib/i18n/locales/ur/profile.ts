@@ -36,6 +36,7 @@ export default {
   'character.title': 'ورزش کا کردار',
   'character.description':
     'منتخب کریں کہ ورزش کی تصویروں میں کون دکھے۔ اسے کسی وقت پروفائل میں بدل سکتے ہیں۔',
+  'character.profileDescription': 'منتخب کریں کہ ورزش کی تصویروں میں کون دکھے۔',
   'character.male': 'مرد',
   'character.female': 'عورت',
   'character.saving': 'کردار محفوظ ہو رہا ہے…',

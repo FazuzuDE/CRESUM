@@ -36,6 +36,7 @@ export default {
   'character.title': 'Person på øvelsesbilleder',
   'character.description':
     'Vælg, hvem der vises på øvelsesbillederne. Du kan altid ændre valget under Profil.',
+  'character.profileDescription': 'Vælg, hvem der vises på øvelsesbillederne.',
   'character.male': 'Mand',
   'character.female': 'Kvinde',
   'character.saving': 'Gemmer valg…',

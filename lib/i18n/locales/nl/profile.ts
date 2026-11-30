@@ -36,6 +36,8 @@ export default {
   'character.title': 'Oefeningsteken',
   'character.description':
     'Kies wie verschijnt in oefeningsillustraties. Je kunt dit op elk moment wijzigen in Profiel.',
+  'character.profileDescription':
+    'Kies wie verschijnt in oefeningsillustraties.',
   'character.male': 'Man',
   'character.female': 'Vrouwen',
   'character.saving': 'Opslaan van karakter...',

@@ -36,6 +36,7 @@ export default {
   'character.title': '운동 캐릭터',
   'character.description':
     '운동 이미지에 표시할 캐릭터를 선택하세요. 프로필에서 언제든 변경할 수 있습니다.',
+  'character.profileDescription': '운동 이미지에 표시할 캐릭터를 선택하세요.',
   'character.male': '남성',
   'character.female': '여성',
   'character.saving': '캐릭터 저장 중…',

@@ -36,6 +36,8 @@ export default {
   'character.title': 'Postać na ilustracjach',
   'character.description':
     'Wybierz postać widoczną na ilustracjach ćwiczeń. Możesz ją zmienić w dowolnym momencie w Profilu.',
+  'character.profileDescription':
+    'Wybierz postać widoczną na ilustracjach ćwiczeń.',
   'character.male': 'Mężczyzna',
   'character.female': 'Kobieta',
   'character.saving': 'Zapisywanie znaków',
