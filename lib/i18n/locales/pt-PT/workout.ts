@@ -169,4 +169,11 @@ export default {
     'Não foi possível guardar o treino. O treino ativo continua disponível. Tente terminar novamente.',
   'error.templateSave':
     'Não foi possível gravar as alterações do modelo. Tente novamente.',
+  'workout.setType': 'Tipo de série',
+  'workout.setUnclassified': 'Sem classificação',
+  'workout.setWarmup': 'Aquecimento',
+  'workout.setWorking': 'Série de trabalho',
+  'workout.restBySetType': 'Descanso por tipo de série',
+  'workout.warmupRest': 'Descanso após o aquecimento (s)',
+  'workout.workingRest': 'Descanso após a série de trabalho (s)',
 } as const;

@@ -114,6 +114,15 @@ export class HistoryRpc {
       !supported
     )
       throw new HistoryProtocolError('unsupported');
+    if (
+      payload?.exercises.some((exercise) =>
+        exercise.sets.some((set) => set.set_type !== undefined),
+      ) &&
+      (!supported ||
+        !object(capabilities) ||
+        capabilities.historySetTypes !== 1)
+    )
+      throw new HistoryProtocolError('unsupported');
     return supported;
   }
   private async call(

@@ -158,4 +158,11 @@ export default {
   'error.workoutSave':
     'ওয়ার্কআউট সেভ করা যায়নি। চলমান ওয়ার্কআউট এখানেই আছে। আবার শেষ করার চেষ্টা করুন।',
   'error.templateSave': 'টেমপ্লেটের পরিবর্তন সেভ করা যায়নি। আবার চেষ্টা করুন।',
+  'workout.setType': 'সেটের ধরন',
+  'workout.setUnclassified': 'শ্রেণিবিহীন',
+  'workout.setWarmup': 'ওয়ার্ম-আপ',
+  'workout.setWorking': 'মূল সেট',
+  'workout.restBySetType': 'সেটের ধরন অনুযায়ী বিশ্রাম',
+  'workout.warmupRest': 'ওয়ার্ম-আপের পর বিশ্রাম (সেকেন্ড)',
+  'workout.workingRest': 'মূল সেটের পর বিশ্রাম (সেকেন্ড)',
 } as const;

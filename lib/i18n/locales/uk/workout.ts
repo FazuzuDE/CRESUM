@@ -167,4 +167,11 @@ export default {
   'error.workoutSave':
     'Не вдалося зберегти тренування. Активне тренування досі доступне. Спробуйте завершити його ще раз.',
   'error.templateSave': 'Не вдалося зберегти зміни шаблону. Спробуйте ще раз.',
+  'workout.setType': 'Тип підходу',
+  'workout.setUnclassified': 'Без типу',
+  'workout.setWarmup': 'Розминковий',
+  'workout.setWorking': 'Робочий',
+  'workout.restBySetType': 'Відпочинок за типом підходу',
+  'workout.warmupRest': 'Відпочинок після розминки (с)',
+  'workout.workingRest': 'Відпочинок після робочого підходу (с)',
 } as const;

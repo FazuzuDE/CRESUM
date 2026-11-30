@@ -159,4 +159,11 @@ export default {
     'Det gick inte att spara passet. Ditt pågående pass finns kvar. Försök avsluta det igen.',
   'error.templateSave':
     'Det gick inte att spara ändringarna i mallen. Försök igen.',
+  'workout.setType': 'Typ av set',
+  'workout.setUnclassified': 'Utan typ',
+  'workout.setWarmup': 'Uppvärmning',
+  'workout.setWorking': 'Arbetsset',
+  'workout.restBySetType': 'Vila per typ av set',
+  'workout.warmupRest': 'Vila efter uppvärmning (sek.)',
+  'workout.workingRest': 'Vila efter arbetsset (sek.)',
 } as const;

@@ -35,7 +35,7 @@ import {
   weightOptions,
   type SetValues,
 } from '@/lib/set-entry';
-import type { WorkoutSet } from '@/lib/workout-model';
+import type { SetType, WorkoutSet } from '@/lib/workout-model';
 import { radius, spacing, typography } from '@/lib/theme';
 
 /** Mounted per snapshot; drafts never reach storage before Save. */
@@ -56,7 +56,7 @@ export function SetEntrySheet({
   previous?: WorkoutSet;
   busy?: boolean;
   onCancel: () => void;
-  onSave: (values: SetValues) => void;
+  onSave: (values: SetValues, type?: SetType) => void;
   incomplete?: readonly { id: string; index: number }[];
   onApply?: (ids: readonly string[], values: SetValues) => void;
 }) {
@@ -65,6 +65,9 @@ export function SetEntrySheet({
   const { t, locale } = useLocalization();
   const { unit, entry: weightText } = useWeightUnits();
   const [sourceWeight, setSourceWeight] = useState(set.weight);
+  const [setType, setSetType] = useState<SetType | 'unclassified'>(
+    set.type ?? 'unclassified',
+  );
   const [draft, setDraft] = useState<SetValues>(() => ({
     weight: displayWeight(set.weight, unit),
     reps: set.reps,
@@ -298,6 +301,20 @@ export function SetEntrySheet({
                 />
               ) : null}
               <SegmentedControl
+                accessibilityLabel={t('workout.setType')}
+                options={[
+                  {
+                    value: 'unclassified',
+                    label: t('workout.setUnclassified'),
+                  },
+                  { value: 'warmup', label: t('workout.setWarmup') },
+                  { value: 'working', label: t('workout.setWorking') },
+                ]}
+                value={setType}
+                disabled={locked}
+                onChange={setSetType}
+              />
+              <SegmentedControl
                 options={[
                   {
                     value: 'wheel',
@@ -466,7 +483,9 @@ export function SetEntrySheet({
               }
               disabled={locked || !valid}
               onPress={() => {
-                if (!locked && valid) onSave(values);
+                if (locked || !valid) return;
+                if (setType === 'unclassified') onSave(values);
+                else onSave(values, setType);
               }}
             />
           </KeyboardAvoidingView>

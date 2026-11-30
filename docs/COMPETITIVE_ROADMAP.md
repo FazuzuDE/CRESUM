@@ -226,6 +226,11 @@ Legacy sets retain their prior meaning; do not invent historical warm-up
 classification. Review analytics inclusion and progression eligibility,
 and test partial rounds, removed members, reordering and restart.
 
+The first delivery adds optional set types and per-type rest settings scoped
+to the current workout. The existing rest timer, restart and notification
+flow use the selected duration. Superset scheduling and server capability
+for syncing typed history are separate deliveries.
+
 ### P1 — Muscle statistics granularity
 
 Reuse MuscleProgress.tsx, muscle-participation.ts, muscle-exercise-discovery.ts

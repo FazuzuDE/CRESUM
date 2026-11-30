@@ -164,4 +164,11 @@ export default {
     'De training kon niet worden opgeslagen. Je actieve training is nog steeds hier. Probeer het nog eens.',
   'error.templateSave':
     'Sjabloonwijzigingen konden niet worden opgeslagen. Probeer het opnieuw.',
+  'workout.setType': 'Settype',
+  'workout.setUnclassified': 'Zonder type',
+  'workout.setWarmup': 'Opwarmset',
+  'workout.setWorking': 'Werkset',
+  'workout.restBySetType': 'Rust per settype',
+  'workout.warmupRest': 'Rust na opwarmset (sec.)',
+  'workout.workingRest': 'Rust na werkset (sec.)',
 } as const;

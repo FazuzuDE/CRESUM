@@ -171,4 +171,11 @@ export default {
     'Impossible d’enregistrer la séance. Ta séance en cours est conservée. Réessaie de la terminer.',
   'error.templateSave':
     'Impossible d’enregistrer les modifications du programme. Réessaie.',
+  'workout.setType': 'Type de série',
+  'workout.setUnclassified': 'Sans type',
+  'workout.setWarmup': 'Échauffement',
+  'workout.setWorking': 'Série de travail',
+  'workout.restBySetType': 'Repos par type de série',
+  'workout.warmupRest': 'Repos après l’échauffement (s)',
+  'workout.workingRest': 'Repos après une série de travail (s)',
 } as const;

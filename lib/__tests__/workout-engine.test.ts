@@ -18,6 +18,7 @@ import {
   restartRest,
   setCurrentExercise,
   setInputIsValid,
+  setWorkoutSetType,
   skipRest,
   startWorkout,
   toggleSet,
@@ -26,7 +27,7 @@ import {
   updateSet,
   workoutIsComplete,
 } from '../workout-engine';
-import { volume } from '../workout-metrics';
+import { completedSetMetrics, volume } from '../workout-metrics';
 import {
   WorkoutRepository,
   STATE_KEY,
@@ -52,6 +53,50 @@ const logSet = (session = start(), ei = 0, si = 0, now = 2000) =>
     si,
     now,
   ).session;
+
+it('uses per-type rest and keeps warm-ups in logged volume without estimating a record', () => {
+  const seed = { ...start(), setTypeRestSeconds: { warmup: 45, working: 120 } };
+  const exercise = seed.exercises[0];
+  const warmup = logSet(
+    setWorkoutSetType(
+      seed,
+      seed.id,
+      exercise.id,
+      exercise.sets[0].id,
+      'warmup',
+    ),
+  );
+  expect(warmup.restEndsAt).toBe(47_000);
+  expect(restartRest(warmup, 3000).restEndsAt).toBe(48_000);
+  expect(completedSetMetrics(warmup.exercises[0].sets[0])).toMatchObject({
+    volume: 805,
+  });
+  expect(
+    completedSetMetrics(warmup.exercises[0].sets[0])?.estimatedOneRepMax,
+  ).toBeUndefined();
+  const working = logSet(
+    setWorkoutSetType(
+      warmup,
+      seed.id,
+      exercise.id,
+      exercise.sets[1].id,
+      'working',
+    ),
+    0,
+    1,
+    3000,
+  );
+  expect(working.restEndsAt).toBe(123_000);
+  const unclassified = logSet(working, 0, 2, 4000);
+  expect(unclassified.restEndsAt).toBe(94_000);
+  const history = finishWorkout(unclassified, 5000);
+  expect(history.setTypeRestSeconds).toBeUndefined();
+  expect(history.exercises[0].sets.map((set) => set.type)).toEqual([
+    'warmup',
+    'working',
+    undefined,
+  ]);
+});
 
 it('chooses rest from the completed exercise and never carries it to the next one', () => {
   const bench = 'barbell-bench-press';

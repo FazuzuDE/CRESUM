@@ -161,4 +161,11 @@ export default {
   'error.workoutSave':
     'Treeniä ei voitu tallentaa. Käynnissä oleva treeni on tallella. Yritä päättää treeni uudelleen.',
   'error.templateSave': 'Mallin muutoksia ei voitu tallentaa. Yritä uudelleen.',
+  'workout.setType': 'Sarjatyyppi',
+  'workout.setUnclassified': 'Ei luokitusta',
+  'workout.setWarmup': 'Lämmittely',
+  'workout.setWorking': 'Työsarja',
+  'workout.restBySetType': 'Tauko sarjatyypin mukaan',
+  'workout.warmupRest': 'Tauko lämmittelysarjan jälkeen (s)',
+  'workout.workingRest': 'Tauko työsarjan jälkeen (s)',
 } as const;

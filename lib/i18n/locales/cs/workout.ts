@@ -165,4 +165,11 @@ export default {
   'error.workoutSave':
     'Trénink se nepodařilo uložit. Probíhající trénink je stále k dispozici. Zkuste jej znovu dokončit.',
   'error.templateSave': 'Změny šablon nelze uložit. Zkuste to znovu.',
+  'workout.setType': 'Typ série',
+  'workout.setUnclassified': 'Bez typu',
+  'workout.setWarmup': 'Zahřívací',
+  'workout.setWorking': 'Pracovní',
+  'workout.restBySetType': 'Pauza podle typu série',
+  'workout.warmupRest': 'Pauza po zahřívací sérii (s)',
+  'workout.workingRest': 'Pauza po pracovní sérii (s)',
 } as const;

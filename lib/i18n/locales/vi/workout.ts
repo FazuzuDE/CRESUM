@@ -156,4 +156,11 @@ export default {
   'error.workoutSave':
     'Không lưu được buổi tập. Buổi tập đang diễn ra vẫn còn ở đây. Thử Kết thúc lần nữa.',
   'error.templateSave': 'Không lưu được thay đổi của mẫu. Vui lòng thử lại.',
+  'workout.setType': 'Loại hiệp',
+  'workout.setUnclassified': 'Chưa phân loại',
+  'workout.setWarmup': 'Khởi động',
+  'workout.setWorking': 'Hiệp chính',
+  'workout.restBySetType': 'Nghỉ theo loại hiệp',
+  'workout.warmupRest': 'Nghỉ sau hiệp khởi động (giây)',
+  'workout.workingRest': 'Nghỉ sau hiệp chính (giây)',
 } as const;

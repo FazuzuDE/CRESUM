@@ -2,7 +2,12 @@ import { validPlanOrigin } from './workout-sharing/import';
 import { validLocalDate } from './training-programs/assignment';
 import type { ProgramSlotContext } from './workout-model';
 import { defaultTemplates } from './workout-catalog';
-import { WorkoutSession, WorkoutState, WorkoutTemplate } from './workout-model';
+import {
+  isSetType,
+  WorkoutSession,
+  WorkoutState,
+  WorkoutTemplate,
+} from './workout-model';
 import {
   validPlannedExerciseShape,
   validPlannedTarget,
@@ -143,6 +148,16 @@ function session(
       return invalid();
   }
   const startedAt = value.startedAt;
+  const typeRest = value.setTypeRestSeconds;
+  if (
+    typeRest !== undefined &&
+    (!object(typeRest) ||
+      Array.isArray(typeRest) ||
+      Object.entries(typeRest).some(
+        ([key, seconds]) => !isSetType(key) || !validRestSeconds(seconds),
+      ))
+  )
+    return invalid();
   const finishedAt = value.finishedAt as number | undefined;
   if (
     (kind === 'active' && finishedAt !== undefined) ||
@@ -208,6 +223,7 @@ function session(
           !string(set.reps) ||
           (set.otherSideReps !== undefined && !string(set.otherSideReps)) ||
           !optionalNumber(set.completedAt) ||
+          (set.type !== undefined && !isSetType(set.type)) ||
           (set.entered !== undefined && set.entered !== true) ||
           (set.plannedWeight !== undefined && set.plannedWeight !== true) ||
           (set.plannedReps !== undefined && set.plannedReps !== true) ||
@@ -220,6 +236,7 @@ function session(
           id: set.id,
           weight: legacy ? set.weight.replace(',', '.') : set.weight,
           reps: set.reps,
+          ...(set.type === undefined ? {} : { type: set.type }),
           ...(set.otherSideReps === undefined
             ? {}
             : { otherSideReps: set.otherSideReps as string }),
@@ -271,6 +288,13 @@ function session(
       ? {}
       : { baseRestSeconds: value.baseRestSeconds }),
     restEndsAt: value.restEndsAt as number | undefined,
+    ...(typeRest === undefined
+      ? {}
+      : {
+          setTypeRestSeconds: {
+            ...typeRest,
+          } as WorkoutSession['setTypeRestSeconds'],
+        }),
     ...(value.restOverrideSeconds === undefined
       ? {}
       : { restOverrideSeconds: value.restOverrideSeconds as number }),

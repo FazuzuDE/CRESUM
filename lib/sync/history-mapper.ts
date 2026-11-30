@@ -3,6 +3,7 @@ import type {
   ProgramSlotContext,
   WorkoutSession,
   ExerciseGroupSnapshot,
+  SetType,
 } from '../workout-model';
 import { readCompletedWorkout } from '../workout-repository';
 
@@ -31,6 +32,7 @@ export type CloudHistoryWorkout = {
       reps: string;
       other_side_reps: string | null;
       completed_at_ms: number | null;
+      set_type?: SetType;
     }[];
   }[];
 };
@@ -72,6 +74,7 @@ export function encodeHistoryWorkout(
         reps: s.reps,
         other_side_reps: s.otherSideReps ?? null,
         completed_at_ms: s.completedAt ?? null,
+        ...(s.type === undefined ? {} : { set_type: s.type }),
       })),
     })),
   };
@@ -109,6 +112,7 @@ export function decodeHistoryWorkout(value: unknown): WorkoutSession {
             id: s.set_id,
             weight: s.weight,
             reps: s.reps,
+            ...(s.set_type == null ? {} : { type: s.set_type }),
             ...(s.other_side_reps == null
               ? {}
               : { otherSideReps: s.other_side_reps }),

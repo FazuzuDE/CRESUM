@@ -163,4 +163,11 @@ export default {
   'error.workoutSave':
     'Egzersiz kaydedilemedi. Aktif egzersiziniz hala burada. Bitirmeyi tekrar deneyin.',
   'error.templateSave': 'Şablon değişiklikleri kaydedilemedi. Tekrar deneyin.',
+  'workout.setType': 'Set türü',
+  'workout.setUnclassified': 'Sınıflandırılmamış',
+  'workout.setWarmup': 'Isınma seti',
+  'workout.setWorking': 'Çalışma seti',
+  'workout.restBySetType': 'Set türüne göre dinlenme',
+  'workout.warmupRest': 'Isınma seti sonrası dinlenme (sn)',
+  'workout.workingRest': 'Çalışma seti sonrası dinlenme (sn)',
 } as const;

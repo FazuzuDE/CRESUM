@@ -158,4 +158,11 @@ export default {
   'error.workoutSave':
     'Sesi latihan tidak dapat disimpan. Sesi latihan aktif Anda masih ada. Coba Selesai lagi.',
   'error.templateSave': 'Perubahan templat tidak dapat disimpan. Coba lagi.',
+  'workout.setType': 'Jenis set',
+  'workout.setUnclassified': 'Tanpa kategori',
+  'workout.setWarmup': 'Pemanasan',
+  'workout.setWorking': 'Set kerja',
+  'workout.restBySetType': 'Jeda menurut jenis set',
+  'workout.warmupRest': 'Jeda setelah pemanasan (detik)',
+  'workout.workingRest': 'Jeda setelah set kerja (detik)',
 } as const;

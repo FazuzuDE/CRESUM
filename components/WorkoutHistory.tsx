@@ -171,6 +171,11 @@ export function WorkoutHistory({
                 {completedSets.length ? (
                   completedSets.map((set, index) => (
                     <Text key={set.id} style={s.setValue}>
+                      {set.type
+                        ? (set.type === 'warmup'
+                            ? t('workout.setWarmup')
+                            : t('workout.setWorking')) + ' · '
+                        : ''}
                       {set.otherSideReps === undefined
                         ? t('history.set', {
                             index: setNumberInGroup(
