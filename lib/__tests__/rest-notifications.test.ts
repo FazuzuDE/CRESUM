@@ -2,6 +2,9 @@ import {
   REST_NOTIFICATION_PREFIX,
   RestNotifications,
 } from '../rest-notifications';
+import { exerciseLibrary } from '../workout-catalog';
+import { skipRest, startWorkout } from '../workout-engine';
+import { WorkoutRepository } from '../workout-repository';
 
 function port() {
   const scheduled = new Map([['unrelated', 'Other']]);
@@ -54,4 +57,79 @@ it('retries after a native scheduling error without rejecting the workout commit
   ).resolves.toBeUndefined();
   await sync.reconcile(rest, 'Rest complete', true);
   expect(native.schedule).toHaveBeenCalledTimes(2);
+});
+
+it('cleans up other stale requests when one cancellation fails and retries before scheduling', async () => {
+  const native = port();
+  const first = REST_NOTIFICATION_PREFIX + 'session.200';
+  const second = REST_NOTIFICATION_PREFIX + 'old-session.250';
+  native.scheduled.set(first, 'Rest complete');
+  native.scheduled.set(second, 'Rest complete');
+  native.cancel.mockRejectedValueOnce(new Error('Cancellation unavailable'));
+  const sync = new RestNotifications(native, () => 100);
+  const active = { id: 'session', restEndsAt: 300 };
+
+  await sync.reconcile(active, 'Rest complete', true);
+  expect([...native.scheduled.keys()]).toEqual(['unrelated', first]);
+  expect(native.schedule).not.toHaveBeenCalled();
+
+  await sync.reconcile(active, 'Rest complete', true);
+  expect([...native.scheduled.keys()]).toEqual([
+    'unrelated',
+    REST_NOTIFICATION_PREFIX + 'session.300',
+  ]);
+  expect(native.schedule).toHaveBeenCalledTimes(1);
+});
+
+it('reconciles a restored workout deadline and a committed skip across restarts', async () => {
+  let saved: string | null = null;
+  const storage = {
+    getItem: async () => saved,
+    setItem: async (_key: string, value: string) => {
+      saved = value;
+    },
+  };
+  const native = port();
+  const active = {
+    ...startWorkout(
+      {
+        id: 'plan',
+        name: 'Plan',
+        exerciseIds: ['barbell-bench-press'],
+      },
+      exerciseLibrary,
+      1000,
+    ),
+    restEndsAt: 30_000,
+  };
+  const identifier = REST_NOTIFICATION_PREFIX + active.id + '.30000';
+  const repository = new WorkoutRepository(storage);
+  const initial = await repository.load();
+  await repository.save({ ...initial, activeWorkout: active });
+  native.scheduled.set(identifier, 'Rest complete');
+  native.scheduled.set(
+    REST_NOTIFICATION_PREFIX + 'stale.20000',
+    'Rest complete',
+  );
+
+  const sync = new RestNotifications(native, () => 5000);
+  let reconciliation: Promise<void> | undefined;
+  const reopened = new WorkoutRepository(storage, (rest) => {
+    reconciliation = sync.reconcile(rest, 'Rest complete', true);
+  });
+  const restored = await reopened.load();
+  await reconciliation;
+  expect(restored.activeWorkout).toMatchObject({
+    id: active.id,
+    restEndsAt: active.restEndsAt,
+  });
+  expect([...native.scheduled.keys()]).toEqual(['unrelated', identifier]);
+  expect(native.schedule).not.toHaveBeenCalled();
+
+  await reopened.save({ ...restored, activeWorkout: skipRest(active) });
+  await reconciliation;
+  expect([...native.scheduled.keys()]).toEqual(['unrelated']);
+  expect(
+    (await new WorkoutRepository(storage).load()).activeWorkout?.restEndsAt,
+  ).toBeUndefined();
 });
