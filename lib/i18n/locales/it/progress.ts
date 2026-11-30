@@ -1,4 +1,9 @@
 export default {
+  'catalog.muscle.pectoralis-major-clavicular':
+    'Porzione clavicolare del grande pettorale',
+  'catalog.muscle.pectoralis-major-sternocostal':
+    'Porzione sternocostale del grande pettorale',
+
   'catalog.muscle.gluteus-maximus': 'Grande gluteo',
   'catalog.muscle.external-obliques': 'Obliqui esterni dell’addome',
   'catalog.muscle.rhomboids': 'Romboidi',

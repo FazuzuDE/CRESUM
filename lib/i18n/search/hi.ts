@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search-only aliases. They never change exercise identities or stored names.
   exercise: {
+    'incline-barbell-bench-press': [
+      'इंक्लाइन बेंच प्रेस बारबेल से',
+      'बारबेल इंक्लाइन चेस्ट प्रेस',
+      'ढलानदार बेंच पर बारबेल प्रेस',
+      'बारबेल से इंक्लाइन प्रेस',
+    ],
     'standing-dual-cable-reverse-fly': [
       'केबल रिवर्स फ्लाइज',
       'केबल पर रियर डेल्ट फ्लाई',

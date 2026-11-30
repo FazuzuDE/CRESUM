@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'incline-barbell-bench-press': [
+      'انکلائن باربل بینچ پریس',
+      'باربل سے انکلائن چیسٹ پریس',
+      'ڈھلوان بینچ پر بار سے سینے کی پریس',
+      'مائل بینچ پر باربل پریس',
+    ],
     'standing-dual-cable-reverse-fly': [
       'کیبل سے الٹی فلائی',
       'کیبل سے پچھلے کندھوں کی فلائی',

@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'incline-barbell-bench-press': [
+      'incline bench press met halterstang',
+      'schuine barbell bench press',
+      'hellend bankdrukken met stang',
+      'incline barbell press',
+    ],
     'standing-dual-cable-reverse-fly': [
       "reverse fly's aan de kabel",
       'omgekeerde fly aan de kabel',

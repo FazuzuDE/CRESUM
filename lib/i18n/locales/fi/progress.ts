@@ -1,4 +1,9 @@
 export default {
+  'catalog.muscle.pectoralis-major-clavicular':
+    'Ison rintalihaksen solisluuosa',
+  'catalog.muscle.pectoralis-major-sternocostal':
+    'Ison rintalihaksen rintalasta-kylkiluuosa',
+
   'catalog.muscle.gluteus-maximus': 'Iso pakaralihas',
   'catalog.muscle.external-obliques': 'Ulommat vinot vatsalihakset',
   'catalog.muscle.rhomboids': 'Suunnikaslihakset',

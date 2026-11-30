@@ -1,4 +1,9 @@
 export default {
+  'catalog.muscle.pectoralis-major-clavicular':
+    'Schlüsselbeinanteil des großen Brustmuskels',
+  'catalog.muscle.pectoralis-major-sternocostal':
+    'Brustbein-Rippen-Anteil des großen Brustmuskels',
+
   'catalog.muscle.gluteus-maximus': 'Großer Gesäßmuskel',
   'catalog.muscle.external-obliques': 'Äußere schräge Bauchmuskeln',
   'catalog.muscle.rhomboids': 'Rautenmuskeln',

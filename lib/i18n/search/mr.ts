@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'incline-barbell-bench-press': [
+      'बारबेलने इन्क्लाइन बेंच प्रेस',
+      'कलत्या बाकावर बारबेल प्रेस',
+      'इन्क्लाइन बारबेल चेस्ट प्रेस',
+      'बारबेल इन्क्लाइन प्रेस',
+    ],
     'standing-dual-cable-reverse-fly': [
       'केबल रिअर डेल्ट फ्लाय',
       'केबलवर मागच्या खांद्याचा फ्लाय',

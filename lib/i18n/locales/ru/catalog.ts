@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.incline-barbell-bench-press':
+    'Жим штанги на наклонной скамье',
+
   'catalog.exercise.standing-dual-cable-reverse-fly':
     'Обратные разведения в кроссовере',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':

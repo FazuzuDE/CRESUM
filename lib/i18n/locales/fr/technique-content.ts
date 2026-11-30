@@ -1,5 +1,17 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'incline-barbell-bench-press': {
+    scope: 'Développé incliné à la barre',
+    setup: [
+      'Règle le dossier à environ 30°. Pose les pieds à plat et garde la tête, le haut du dos et le bassin sur le banc. Saisis la barre en pronation, pouces refermés, un peu plus large que les épaules.',
+    ],
+    movement: [
+      'Descends la barre avec contrôle vers le haut de la poitrine, sous les clavicules.',
+      'Pousse vers le haut et légèrement vers l’arrière, jusqu’à tendre les bras avec la barre au-dessus des épaules.',
+    ],
+    checks: ['Utilise des butées de sécurité ou un partenaire.'],
+    mistakes: ['Garde les poignets au-dessus des coudes et évite tout rebond.'],
+  },
   'standing-dual-cable-reverse-fly': {
     scope: 'Oiseau à la poulie',
     setup: [

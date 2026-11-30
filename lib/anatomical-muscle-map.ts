@@ -15,6 +15,16 @@ export const anatomicalRegions = atlas.regions as (Omit<
 > & { groupId: MuscleId | null })[];
 
 export const regionalAnatomicalPatches = {
+  'pectoralis-major-clavicular': [
+    'pectoralis-major-clavicular-left',
+    'pectoralis-major-clavicular-right',
+  ],
+  'pectoralis-major-sternocostal': [
+    'pectoralis-major-sternocostal-left',
+    'pectoralis-major-sternocostal-right',
+  ],
+  'front-delts': ['deltoid-anterior-left', 'deltoid-anterior-right'],
+  triceps: ['triceps-left-approved', 'triceps-right-approved'],
   'gluteus-maximus': ['gluteus-maximus-left', 'gluteus-maximus-right'],
   'external-obliques': ['external-oblique-left', 'external-oblique-right'],
   hamstrings: [

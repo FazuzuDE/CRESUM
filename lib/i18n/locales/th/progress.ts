@@ -1,4 +1,8 @@
 export default {
+  'catalog.muscle.pectoralis-major-clavicular': 'กล้ามเนื้ออกใหญ่ส่วนไหปลาร้า',
+  'catalog.muscle.pectoralis-major-sternocostal':
+    'กล้ามเนื้ออกใหญ่ส่วนกระดูกอกและซี่โครง',
+
   'catalog.muscle.gluteus-maximus': 'กล้ามเนื้อก้นใหญ่',
   'catalog.muscle.external-obliques': 'กล้ามเนื้อหน้าท้องเฉียงชั้นนอก',
   'catalog.muscle.rhomboids': 'กล้ามเนื้อรอมบอยด์',

@@ -1,4 +1,16 @@
 export default {
+  'guide.incline-barbell-bench-press.scope': 'Жим штанги на похилій лаві',
+  'guide.incline-barbell-bench-press.setup.0':
+    'Встанови спинку приблизно на 30°. Стопи повністю на підлозі, голова, верх спини й таз на лаві. Візьми гриф закритим хватом зверху трохи ширше плечей.',
+  'guide.incline-barbell-bench-press.movement.0':
+    'Плавно опусти гриф до верхньої частини грудей, нижче ключиць.',
+  'guide.incline-barbell-bench-press.movement.1':
+    'Вичави штангу вгору й трохи назад, доки гриф не опиниться над плечима, а руки не випрямляться.',
+  'guide.incline-barbell-bench-press.checks.0':
+    'Використовуй страхувальні упори або допомогу партнера.',
+  'guide.incline-barbell-bench-press.mistakes.0':
+    'Тримай зап’ястки над ліктями й не відбивай гриф від грудей.',
+
   'guide.cable-rope-pull-through.checks.0': 'Повертайтеся під контролем.',
   'guide.cable-rope-pull-through.mistakes.0': 'Не виконуйте рух ривком.',
   'guide.standing-cable-wood-chop-high-to-low.checks.0':

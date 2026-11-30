@@ -1,4 +1,8 @@
 export default {
+  'catalog.muscle.pectoralis-major-clavicular': 'বড় বক্ষপেশির কলারবোন-সংলগ্ন অংশ',
+  'catalog.muscle.pectoralis-major-sternocostal':
+    'বড় বক্ষপেশির বুকের হাড় ও পাঁজর-সংলগ্ন অংশ',
+
   'catalog.muscle.gluteus-maximus': 'বড় নিতম্ব পেশি',
   'catalog.muscle.external-obliques': 'পেটের বাইরের তির্যক পেশি',
   'catalog.muscle.rhomboids': 'রম্বয়েড পেশি',

@@ -1,4 +1,16 @@
 export default {
+  'guide.incline-barbell-bench-press.scope': 'Supino inclinado com barra',
+  'guide.incline-barbell-bench-press.setup.0':
+    'Ajuste o encosto para cerca de 30°. Mantenha os pés apoiados por inteiro e a cabeça, a parte alta das costas e o quadril no banco. Segure a barra com pegada pronada fechada, um pouco mais aberta que os ombros.',
+  'guide.incline-barbell-bench-press.movement.0':
+    'Desça a barra com controle até a parte superior do peito, abaixo das clavículas.',
+  'guide.incline-barbell-bench-press.movement.1':
+    'Empurre para cima e um pouco para trás até estender os braços, com a barra sobre os ombros.',
+  'guide.incline-barbell-bench-press.checks.0':
+    'Use travas de segurança ou peça ajuda a um parceiro.',
+  'guide.incline-barbell-bench-press.mistakes.0':
+    'Mantenha os punhos sobre os cotovelos e não deixe a barra quicar.',
+
   'guide.cable-rope-pull-through.checks.0': 'Controle a volta.',
   'guide.cable-rope-pull-through.mistakes.0': 'Evite usar impulso.',
   'guide.standing-cable-wood-chop-high-to-low.checks.0': 'Controle a volta.',

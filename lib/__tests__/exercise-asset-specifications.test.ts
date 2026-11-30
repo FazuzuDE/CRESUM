@@ -231,6 +231,7 @@ describe('exercise asset specifications', () => {
             'standing-cable-wood-chop-high-to-low',
             'standing-dual-cable-reverse-fly',
             'hanging-straight-leg-raise',
+            'incline-barbell-bench-press',
           ].includes(id),
       ),
     ).toHaveLength(58);

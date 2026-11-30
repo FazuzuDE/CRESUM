@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.incline-barbell-bench-press': 'ইনক্লাইন বারবেল বেঞ্চ প্রেস',
+
   'catalog.exercise.standing-dual-cable-reverse-fly': 'কেবল রিভার্স ফ্লাই',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':
     'উপর থেকে নিচে কেবল উড চপ',

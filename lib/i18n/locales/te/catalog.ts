@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.incline-barbell-bench-press': 'ఇంక్లైన్ బార్‌బెల్ బెంచ్ ప్రెస్',
+
   'catalog.exercise.standing-dual-cable-reverse-fly': 'కేబుల్ రివర్స్ ఫ్లై',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':
     'పై నుంచి కిందికి కేబుల్ వుడ్ చాప్',

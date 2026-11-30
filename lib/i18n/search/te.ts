@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'incline-barbell-bench-press': [
+      'బార్‌బెల్‌తో ఇంక్లైన్ బెంచ్ ప్రెస్',
+      'వాలు బెంచ్‌పై బార్‌బెల్ ప్రెస్',
+      'ఇంక్లైన్ బార్‌బెల్ చెస్ట్ ప్రెస్',
+      'బార్‌బెల్ ఇంక్లైన్ ప్రెస్',
+    ],
     'standing-dual-cable-reverse-fly': [
       'కేబుల్ రియర్ డెల్ట్ ఫ్లై',
       'వెనుక భుజాలకు కేబుల్ ఫ్లై',

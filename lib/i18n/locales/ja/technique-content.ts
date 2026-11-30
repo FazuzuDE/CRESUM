@@ -1,4 +1,16 @@
 export default {
+  'guide.incline-barbell-bench-press.scope': 'インクラインバーベルベンチプレス',
+  'guide.incline-barbell-bench-press.setup.0':
+    '背もたれを約30度に設定します。足裏を床につけ、頭と背中上部、お尻をベンチにつけます。肩幅よりやや広く、親指を回してバーを順手で握ります。',
+  'guide.incline-barbell-bench-press.movement.0':
+    'バーを鎖骨より下の胸上部へゆっくり下ろします。',
+  'guide.incline-barbell-bench-press.movement.1':
+    '腕が伸びてバーが肩の真上にくるまで、上方かつわずかに後方へ押し上げます。',
+  'guide.incline-barbell-bench-press.checks.0':
+    'セーフティバーを使うか、補助者をつけます。',
+  'guide.incline-barbell-bench-press.mistakes.0':
+    '手首を肘の真上に保ち、胸でバーを弾ませないようにします。',
+
   'guide.cable-rope-pull-through.checks.0': '戻す動きをコントロールします。',
   'guide.cable-rope-pull-through.mistakes.0': '反動を使わないでください。',
   'guide.standing-cable-wood-chop-high-to-low.checks.0':

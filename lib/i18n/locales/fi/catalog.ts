@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.incline-barbell-bench-press':
+    'Vinopenkkipunnerrus levytangolla',
+
   'catalog.exercise.standing-dual-cable-reverse-fly':
     'Takavipunosto ristikkäistaljassa',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':

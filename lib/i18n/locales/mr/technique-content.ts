@@ -1,4 +1,16 @@
 export default {
+  'guide.incline-barbell-bench-press.scope': 'इन्क्लाइन बारबेल बेंच प्रेस',
+  'guide.incline-barbell-bench-press.setup.0':
+    'पाठीचा आधार सुमारे 30° वर ठेवा. दोन्ही पाय जमिनीवर सपाट ठेवा आणि डोके, पाठीचा वरचा भाग व नितंब बाकावर टेकवा. खांद्यांपेक्षा किंचित रुंद पकड घेऊन बार वरून धरा आणि अंगठे बारभोवती गुंडाळा.',
+  'guide.incline-barbell-bench-press.movement.0':
+    'बार हळूवारपणे हंसलीखाली छातीच्या वरच्या भागापर्यंत खाली आणा.',
+  'guide.incline-barbell-bench-press.movement.1':
+    'हात सरळ होऊन बार खांद्यांच्या वर येईपर्यंत वर व किंचित मागे ढकला.',
+  'guide.incline-barbell-bench-press.checks.0':
+    'सुरक्षेचे आधार किंवा साथीदाराची मदत घ्या.',
+  'guide.incline-barbell-bench-press.mistakes.0':
+    'मनगटे कोपरांच्या वर ठेवा आणि बार छातीवरून उसळू देऊ नका.',
+
   'guide.cable-rope-pull-through.checks.0': 'परत येतानाची हालचाल नियंत्रित ठेवा.',
   'guide.cable-rope-pull-through.mistakes.0': 'झटका देऊ नका.',
   'guide.standing-cable-wood-chop-high-to-low.checks.0':

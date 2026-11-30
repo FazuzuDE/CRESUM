@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'incline-barbell-bench-press': [
+      'バーベルインクラインベンチプレス',
+      'インクラインベンチプレス（バーベル）',
+      'バーベルでインクラインプレス',
+      '斜めベンチのバーベルプレス',
+    ],
     'standing-dual-cable-reverse-fly': [
       'ケーブル・リバースフライ',
       'ケーブルリアデルトフライ',

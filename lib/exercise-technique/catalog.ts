@@ -1,6 +1,20 @@
 import type { ExerciseId } from '../exercise-library';
 import type { ExerciseTechnique } from './types';
 export const techniqueCatalog = {
+  'incline-barbell-bench-press': {
+    revision: 1,
+    scope: 'Incline Barbell Bench Press',
+    setup: [
+      'Set the backrest to about 30°. Keep both feet flat, and your head, upper back and hips supported. Take a closed overhand grip slightly wider than shoulder width.',
+    ],
+    movement: [
+      'Lower the bar under control to your upper chest, below the collarbones.',
+      'Press up and slightly back until the bar is over your shoulders and your arms are extended.',
+    ],
+    checks: ['Use safety arms or a spotter.'],
+    mistakes: ["Keep your wrists over your elbows; don't bounce the bar."],
+    sources: ['nasm-incline-barbell', 'rodriguez-ridao-incline-emg'],
+  },
   'standing-dual-cable-reverse-fly': {
     revision: 1,
     scope: 'Cable reverse fly',

@@ -1,4 +1,16 @@
 export default {
+  'guide.incline-barbell-bench-press.scope': 'ఇంక్లైన్ బార్‌బెల్ బెంచ్ ప్రెస్',
+  'guide.incline-barbell-bench-press.setup.0':
+    'బెంచ్ బ్యాక్‌రెస్ట్‌ను సుమారు 30°కి సర్దండి. పాదాలను నేలపై పూర్తిగా ఉంచి, తల, వీపు పైభాగం, తుంటిని బెంచ్‌కు ఆనించండి. భుజాల కంటే కొంచెం వెడల్పుగా, బొటనవేళ్లను చుట్టి బార్‌ను పైనుంచి పట్టుకోండి.',
+  'guide.incline-barbell-bench-press.movement.0':
+    'బార్‌ను నియంత్రణతో కాలర్‌బోన్ల కింద ఛాతీ పైభాగం వైపు దించండి.',
+  'guide.incline-barbell-bench-press.movement.1':
+    'చేతులు చాచి బార్ భుజాలపైకి వచ్చే వరకు పైకి, కొద్దిగా వెనక్కి నెట్టండి.',
+  'guide.incline-barbell-bench-press.checks.0':
+    'సేఫ్టీ ఆర్మ్స్ వాడండి లేదా తోడుగా ఒకరిని ఉంచుకోండి.',
+  'guide.incline-barbell-bench-press.mistakes.0':
+    'మణికట్లు మోచేతుల పైన ఉంచండి; బార్ ఛాతీపై నుంచి ఎగరకూడదు.',
+
   'guide.cable-rope-pull-through.checks.0': 'తిరిగి వచ్చే కదలికను నియంత్రించండి.',
   'guide.cable-rope-pull-through.mistakes.0': 'ఒక్కసారిగా లాగవద్దు.',
   'guide.standing-cable-wood-chop-high-to-low.checks.0':

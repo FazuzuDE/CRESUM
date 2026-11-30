@@ -1,4 +1,9 @@
 export default {
+  'catalog.muscle.pectoralis-major-clavicular':
+    'बड़ी छाती की मांसपेशी का हंसली वाला भाग',
+  'catalog.muscle.pectoralis-major-sternocostal':
+    'बड़ी छाती की मांसपेशी का उरोस्थि और पसलियों वाला भाग',
+
   'catalog.muscle.gluteus-maximus': 'बड़ी नितंब मांसपेशी',
   'catalog.muscle.external-obliques': 'पेट की बाहरी तिरछी मांसपेशियाँ',
   'catalog.muscle.rhomboids': 'रॉम्बॉइड मांसपेशियाँ',

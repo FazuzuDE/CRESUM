@@ -25,6 +25,7 @@ export const planFamilyByVariant = {
 } as const;
 export default {
   'barbell-bench-press': 'barbell-bench-press',
+  'incline-barbell-bench-press': 'incline-barbell-bench-press',
   'incline-dumbbell-press': 'incline-dumbbell-press',
   'dumbbell-bench-press': 'dumbbell-bench-press',
   'machine-chest-press': 'machine-chest-press',

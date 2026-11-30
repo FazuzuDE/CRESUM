@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'incline-barbell-bench-press': [
+      'vinopenkki tangolla',
+      'vinopenkkipunnerrukset tangolla',
+      'levytankopunnerrus vinopenkillä',
+      'vinopenkkipunnerrusta levytangolla',
+    ],
     'standing-dual-cable-reverse-fly': [
       'takavipunostot taljassa',
       'takavipunosto taljassa takaolkapäille',

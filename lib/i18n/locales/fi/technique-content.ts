@@ -1,4 +1,16 @@
 export default {
+  'guide.incline-barbell-bench-press.scope': 'Vinopenkkipunnerrus levytangolla',
+  'guide.incline-barbell-bench-press.setup.0':
+    'Säädä selkänoja noin 30 asteeseen. Pidä jalkapohjat maassa sekä pää, yläselkä ja pakarat penkillä. Tartu tankoon peukalot tangon ympäri, myötäotteella hieman hartioita leveämmältä.',
+  'guide.incline-barbell-bench-press.movement.0':
+    'Laske tanko hallitusti kohti rintakehän yläosaa solisluiden alapuolelle.',
+  'guide.incline-barbell-bench-press.movement.1':
+    'Työnnä tankoa ylös ja hieman taakse, kunnes kädet ovat ojentuneet ja tanko on hartioiden yläpuolella.',
+  'guide.incline-barbell-bench-press.checks.0':
+    'Käytä turvarautoja tai varmistajaa.',
+  'guide.incline-barbell-bench-press.mistakes.0':
+    'Pidä ranteet kyynärpäiden yläpuolella äläkä pompauta tankoa rinnasta.',
+
   'guide.cable-rope-pull-through.checks.0': 'Palaa hallitusti.',
   'guide.cable-rope-pull-through.mistakes.0': 'Vältä vauhdin ottamista.',
   'guide.standing-cable-wood-chop-high-to-low.checks.0': 'Palaa hallitusti.',

@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.incline-barbell-bench-press':
+    'Schuin bankdrukken met halterstang',
+
   'catalog.exercise.standing-dual-cable-reverse-fly':
     'Reverse fly aan de kabel',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':

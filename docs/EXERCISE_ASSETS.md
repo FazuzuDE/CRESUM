@@ -2585,3 +2585,19 @@ The provider-neutral foundation builds deterministic UTF-8/LF prompt packages an
 QA accepts only supported structured outcomes and binds review to candidate content, tracker revision and prompt hash. Approval captures a frozen value snapshot. Exporting an approved reference rechecks that evidence against current provenance; a status label alone is insufficient. This validates integrity, not a human reviewer's identity or a cryptographic signature. After `needs revision`, a new explicit asset revision, generated draft and complete QA are required. Invalid tracker identity or revision values are rejected.
 
 Track each planned family/variant/model and its START/FINISH pair separately from canonical Exercise Library records. The lifecycle is `planned → generated draft → approved → needs revision`; after correction, a revised draft must pass QA again before approval. Generation alone is never approval. Record the identity, model, phase-file references, status, and QA/revision notes when asset production starts. The foundation creates no real production entries or application integration.
+
+## Incline barbell bench press (30°), 2026-11-30
+
+Exact variant `incline-barbell-bench-press`, free straight barbell, never Smith
+or incline dumbbell. Both 1774 × 887 diptychs were cropped to exact 887 × 887
+halves with no resize and WebP quality 92, effort 6. The owner accepted r2
+with CRESUM below the white highlight on the frame; no raster was changed by
+the r2 logo adjustment. START is the lowered bar at upper chest, FINISH is
+extended arms above shoulders. Preserve the existing standalone barbell and
+bench equipment images and do not infer new rack equipment IDs.
+
+The Library source archive is `CRESUM-Incline-Press-r2.zip`, retained
+privately with diptychs, prompt history, the original references and hashes.
+Runtime artwork is clean; `wordmark-placement.json` retains separate
+normalized placement and checksum for each model and phase, aligned to the
+actually visible image. No changes to the admin branding publisher.

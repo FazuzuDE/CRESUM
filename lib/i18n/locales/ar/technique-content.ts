@@ -1,4 +1,16 @@
 export default {
+  'guide.incline-barbell-bench-press.scope': 'ضغط الصدر بالبار على مقعد مائل',
+  'guide.incline-barbell-bench-press.setup.0':
+    'اضبط مسند الظهر على نحو 30 درجة. ثبّت قدميك بالكامل على الأرض وأبقِ الرأس وأعلى الظهر والوركين على المقعد. أمسك البار من الأعلى بقبضة مغلقة أوسع قليلاً من الكتفين.',
+  'guide.incline-barbell-bench-press.movement.0':
+    'أنزل البار بتحكّم نحو أعلى الصدر أسفل الترقوتين.',
+  'guide.incline-barbell-bench-press.movement.1':
+    'ادفع البار لأعلى وإلى الخلف قليلاً حتى تمتد الذراعان ويصبح فوق الكتفين.',
+  'guide.incline-barbell-bench-press.checks.0':
+    'استخدم دعامات الأمان أو استعِن بشريك.',
+  'guide.incline-barbell-bench-press.mistakes.0':
+    'أبقِ الرسغين فوق المرفقين ولا تجعل البار يرتدّ عن الصدر.',
+
   'guide.cable-rope-pull-through.checks.0': 'تحكم في حركة العودة.',
   'guide.cable-rope-pull-through.mistakes.0': 'تجنب السحب المفاجئ.',
   'guide.standing-cable-wood-chop-high-to-low.checks.0': 'تحكم في حركة العودة.',

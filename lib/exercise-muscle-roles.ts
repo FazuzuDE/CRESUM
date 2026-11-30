@@ -2,6 +2,10 @@ import type { MuscleId } from './exercise-taxonomy';
 import type { LibraryExercise } from './workout-model';
 
 const exerciseMuscleGroups = {
+  'pectoralis-major-clavicular': 'chest',
+  'pectoralis-major-sternocostal': 'chest',
+  'front-delts': 'front-delts',
+  triceps: 'triceps',
   'gluteus-maximus': 'glutes',
   'external-obliques': 'abs',
   hamstrings: 'hamstrings',

@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.incline-barbell-bench-press':
+    'Eğimli Sehpada Barbell Bench Press',
+
   'catalog.exercise.standing-dual-cable-reverse-fly': 'Kabloda ters açış',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':
     'Üstten alta kablo wood chop',

@@ -1,4 +1,15 @@
 export default {
+  'guide.incline-barbell-bench-press.scope': 'บาร์เบลเบนช์เพรสบนม้านั่งเอียง',
+  'guide.incline-barbell-bench-press.setup.0':
+    'ปรับพนักพิงประมาณ 30° ให้ฝ่าเท้าแนบพื้น และให้ศีรษะ หลังส่วนบน และสะโพกแนบม้านั่ง จับบาร์แบบคว่ำมือ กว้างกว่าไหล่เล็กน้อย โดยให้นิ้วโป้งโอบบาร์',
+  'guide.incline-barbell-bench-press.movement.0':
+    'ลดบาร์อย่างควบคุมลงมาที่อกส่วนบนใต้กระดูกไหปลาร้า',
+  'guide.incline-barbell-bench-press.movement.1':
+    'ดันบาร์ขึ้นและไปด้านหลังเล็กน้อยจนแขนเหยียดและบาร์อยู่เหนือไหล่',
+  'guide.incline-barbell-bench-press.checks.0': 'ใช้แขนรับนิรภัยหรือให้คู่ฝึกช่วยดูแล',
+  'guide.incline-barbell-bench-press.mistakes.0':
+    'ให้ข้อมืออยู่เหนือข้อศอกและอย่าให้บาร์เด้งจากอก',
+
   'guide.cable-rope-pull-through.checks.0': 'ควบคุมจังหวะกลับ',
   'guide.cable-rope-pull-through.mistakes.0': 'อย่ากระชาก',
   'guide.standing-cable-wood-chop-high-to-low.checks.0': 'ควบคุมจังหวะกลับ',

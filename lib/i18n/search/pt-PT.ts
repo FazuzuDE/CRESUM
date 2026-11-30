@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'incline-barbell-bench-press': [
+      'press inclinado com barra',
+      'supinos inclinados com barra',
+      'supino com barra em banco inclinado',
+      'press com barra no banco inclinado',
+    ],
     'standing-dual-cable-reverse-fly': [
       'aberturas inversas nas polias',
       'crucifixo invertido na polia',

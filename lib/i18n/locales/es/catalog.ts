@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.incline-barbell-bench-press': 'Press inclinado con barra',
+
   'catalog.exercise.standing-dual-cable-reverse-fly':
     'Aperturas inversas en polea',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':

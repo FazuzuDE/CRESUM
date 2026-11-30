@@ -1,4 +1,9 @@
 export default {
+  'catalog.muscle.pectoralis-major-clavicular':
+    'Bagian klavikula otot dada besar',
+  'catalog.muscle.pectoralis-major-sternocostal':
+    'Bagian sternokostal otot dada besar',
+
   'catalog.muscle.gluteus-maximus': 'Otot bokong besar',
   'catalog.muscle.external-obliques': 'Otot perut serong luar',
   'catalog.muscle.rhomboids': 'Otot romboid',

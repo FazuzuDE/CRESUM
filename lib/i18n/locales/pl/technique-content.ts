@@ -1,4 +1,17 @@
 export default {
+  'guide.incline-barbell-bench-press.scope':
+    'Wyciskanie sztangi na ławce skośnej dodatniej',
+  'guide.incline-barbell-bench-press.setup.0':
+    'Ustaw oparcie pod kątem około 30°. Oprzyj całe stopy o podłoże, a głowę, górną część pleców i pośladki o ławkę. Chwyć gryf zamkniętym nachwytem nieco szerzej niż barki.',
+  'guide.incline-barbell-bench-press.movement.0':
+    'Opuść gryf pod kontrolą do górnej części klatki piersiowej poniżej obojczyków.',
+  'guide.incline-barbell-bench-press.movement.1':
+    'Wyciśnij sztangę w górę i lekko w tył, aż ręce się wyprostują, a gryf znajdzie się nad barkami.',
+  'guide.incline-barbell-bench-press.checks.0':
+    'Użyj podpór zabezpieczających lub asekuracji.',
+  'guide.incline-barbell-bench-press.mistakes.0':
+    'Trzymaj nadgarstki nad łokciami i nie odbijaj gryfu.',
+
   'guide.cable-rope-pull-through.checks.0': 'Kontroluj ruch powrotny.',
   'guide.cable-rope-pull-through.mistakes.0': 'Nie wykonuj ruchu z zamachem.',
   'guide.standing-cable-wood-chop-high-to-low.checks.0':

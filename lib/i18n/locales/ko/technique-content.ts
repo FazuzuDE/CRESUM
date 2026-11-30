@@ -1,4 +1,16 @@
 export default {
+  'guide.incline-barbell-bench-press.scope': '인클라인 바벨 벤치 프레스',
+  'guide.incline-barbell-bench-press.setup.0':
+    '등받이를 약 30도로 맞춥니다. 양발을 바닥에 붙이고 머리, 등 위쪽, 엉덩이를 벤치에 댑니다. 어깨보다 조금 넓게, 엄지로 감싸 오버핸드 그립으로 바를 잡습니다.',
+  'guide.incline-barbell-bench-press.movement.0':
+    '바를 쇄골 아래의 가슴 윗부분으로 천천히 내립니다.',
+  'guide.incline-barbell-bench-press.movement.1':
+    '팔이 펴지고 바가 어깨 위에 올 때까지 위로, 약간 뒤쪽으로 밀어 올립니다.',
+  'guide.incline-barbell-bench-press.checks.0':
+    '안전바를 사용하거나 보조자에게 도움을 받습니다.',
+  'guide.incline-barbell-bench-press.mistakes.0':
+    '손목은 팔꿈치 위에 두고 바를 가슴에서 튕기지 않습니다.',
+
   'guide.cable-rope-pull-through.checks.0': '돌아가는 동작을 통제합니다.',
   'guide.cable-rope-pull-through.mistakes.0': '반동을 쓰지 마세요.',
   'guide.standing-cable-wood-chop-high-to-low.checks.0':

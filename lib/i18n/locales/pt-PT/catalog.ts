@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.incline-barbell-bench-press': 'Supino inclinado com barra',
+
   'catalog.exercise.standing-dual-cable-reverse-fly':
     'Abertura inversa na polia',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':

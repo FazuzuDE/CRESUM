@@ -1,4 +1,16 @@
 export default {
+  'guide.incline-barbell-bench-press.scope': 'ইনক্লাইন বারবেল বেঞ্চ প্রেস',
+  'guide.incline-barbell-bench-press.setup.0':
+    'বেঞ্চের পিঠ প্রায় ৩০° কোণে রাখুন। পায়ের পাতা মেঝেতে এবং মাথা, পিঠের ওপরের অংশ ও নিতম্ব বেঞ্চে রাখুন। কাঁধের চেয়ে সামান্য চওড়া করে ওপর থেকে বার ধরুন, বুড়ো আঙুল বার ঘিরে রাখুন।',
+  'guide.incline-barbell-bench-press.movement.0':
+    'নিয়ন্ত্রণ রেখে কলারবোনের নিচে বুকের ওপরের অংশের দিকে বার নামান।',
+  'guide.incline-barbell-bench-press.movement.1':
+    'হাত সোজা হয়ে বার কাঁধের ওপরে না আসা পর্যন্ত ওপরে ও সামান্য পেছনে ঠেলুন।',
+  'guide.incline-barbell-bench-press.checks.0':
+    'সেফটি আর্ম বা সঙ্গীর সহায়তা নিন।',
+  'guide.incline-barbell-bench-press.mistakes.0':
+    'কবজি কনুইয়ের ওপর রাখুন এবং বুক থেকে বার লাফিয়ে তুলবেন না।',
+
   'guide.cable-rope-pull-through.checks.0': 'ফেরার গতি নিয়ন্ত্রণে রাখুন।',
   'guide.cable-rope-pull-through.mistakes.0': 'ঝাঁকুনি দিয়ে টানবেন না।',
   'guide.standing-cable-wood-chop-high-to-low.checks.0':

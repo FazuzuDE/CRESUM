@@ -1,4 +1,8 @@
 export default {
+  'catalog.muscle.pectoralis-major-clavicular': 'Phần đòn của cơ ngực lớn',
+  'catalog.muscle.pectoralis-major-sternocostal':
+    'Phần ức-sườn của cơ ngực lớn',
+
   'catalog.muscle.gluteus-maximus': 'Cơ mông lớn',
   'catalog.muscle.external-obliques': 'Cơ chéo bụng ngoài',
   'catalog.muscle.rhomboids': 'Cơ trám',

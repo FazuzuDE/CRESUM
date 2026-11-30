@@ -1,4 +1,8 @@
 export default {
+  'catalog.muscle.pectoralis-major-clavicular': 'పెద్ద ఛాతీ కండరంలో కాలర్‌బోన్ భాగం',
+  'catalog.muscle.pectoralis-major-sternocostal':
+    'పెద్ద ఛాతీ కండరంలో రొమ్మెముక, పక్కటెముకల భాగం',
+
   'catalog.muscle.gluteus-maximus': 'పెద్ద పిరుదు కండరం',
   'catalog.muscle.external-obliques': 'బయటి వాలు ఉదర కండరాలు',
   'catalog.muscle.rhomboids': 'రోంబాయిడ్ కండరాలు',

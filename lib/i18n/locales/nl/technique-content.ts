@@ -1,4 +1,17 @@
 export default {
+  'guide.incline-barbell-bench-press.scope':
+    'Schuin bankdrukken met halterstang',
+  'guide.incline-barbell-bench-press.setup.0':
+    'Zet de rugleuning op ongeveer 30°. Houd je voeten plat en laat je hoofd, bovenrug en billen op de bank rusten. Pak de stang bovenhands vast, met gesloten duimen en iets breder dan schouderbreedte.',
+  'guide.incline-barbell-bench-press.movement.0':
+    'Laat de stang beheerst zakken naar de bovenkant van je borst, onder je sleutelbeenderen.',
+  'guide.incline-barbell-bench-press.movement.1':
+    'Druk omhoog en iets naar achteren totdat je armen gestrekt zijn en de stang boven je schouders staat.',
+  'guide.incline-barbell-bench-press.checks.0':
+    'Gebruik veiligheidssteunen of een spotter.',
+  'guide.incline-barbell-bench-press.mistakes.0':
+    'Houd je polsen boven je ellebogen en laat de stang niet stuiteren.',
+
   'guide.cable-rope-pull-through.checks.0': 'Beheers de teruggaande beweging.',
   'guide.cable-rope-pull-through.mistakes.0': 'Vermijd zwaaien.',
   'guide.standing-cable-wood-chop-high-to-low.checks.0':

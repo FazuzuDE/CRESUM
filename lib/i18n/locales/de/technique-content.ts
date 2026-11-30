@@ -1,5 +1,19 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'incline-barbell-bench-press': {
+    scope: 'Schrägbankdrücken mit der Langhantel',
+    setup: [
+      'Stell die Lehne auf etwa 30°. Beide Füße stehen flach, Kopf, oberer Rücken und Gesäß bleiben auf der Bank. Greif die Stange im geschlossenen Obergriff etwas breiter als schulterbreit.',
+    ],
+    movement: [
+      'Senk die Stange kontrolliert zur oberen Brust unterhalb der Schlüsselbeine.',
+      'Drück nach oben und leicht zurück, bis die Stange über den Schultern steht und die Arme gestreckt sind.',
+    ],
+    checks: ['Nutze Sicherheitsablagen oder lass dich sichern.'],
+    mistakes: [
+      'Halte die Handgelenke über den Ellbogen und lass die Stange nicht abfedern.',
+    ],
+  },
   'standing-dual-cable-reverse-fly': {
     scope: 'Reverse Fly am Kabelzug',
     setup: [

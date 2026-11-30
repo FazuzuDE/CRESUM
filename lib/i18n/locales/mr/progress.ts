@@ -1,4 +1,9 @@
 export default {
+  'catalog.muscle.pectoralis-major-clavicular':
+    'मोठ्या छातीच्या स्नायूचा हंसलीकडील भाग',
+  'catalog.muscle.pectoralis-major-sternocostal':
+    'मोठ्या छातीच्या स्नायूचा उरोस्थी व बरगड्यांकडील भाग',
+
   'catalog.muscle.gluteus-maximus': 'मोठा नितंब स्नायू',
   'catalog.muscle.external-obliques': 'पोटाचे बाहेरील तिरपे स्नायू',
   'catalog.muscle.rhomboids': 'रॉम्बॉइड स्नायू',

@@ -291,7 +291,10 @@ function MuscleMapCanvas({
               </Mask>
             ))}
           {regions
-            .filter((r) => !regionalClips && r.partitionPath)
+            .filter(
+              (r) =>
+                r.partitionPath && (!regionalClips || overridden.has(r.id)),
+            )
             .map((r) => (
               <ClipPath key={r.id} id={`${prefix}${r.id}`}>
                 <Path d={r.partitionPath!} />
@@ -352,6 +355,11 @@ function MuscleMapCanvas({
                   transform={patch.transform || undefined}
                   mask={
                     patch.clipId ? `url(#${prefix}${patch.clipId})` : undefined
+                  }
+                  clipPath={
+                    patch.partitionPath
+                      ? `url(#${prefix}${patch.id})`
+                      : undefined
                   }
                   fill={highlights[level].fill}
                   opacity={highlights[level].opacity}

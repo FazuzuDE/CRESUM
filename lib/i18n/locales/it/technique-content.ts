@@ -1,4 +1,17 @@
 export default {
+  'guide.incline-barbell-bench-press.scope':
+    'Distensioni su panca inclinata con bilanciere',
+  'guide.incline-barbell-bench-press.setup.0':
+    'Regola lo schienale a circa 30°. Appoggia bene i piedi e mantieni testa, parte alta della schiena e bacino sulla panca. Impugna il bilanciere con presa prona chiusa poco più larga delle spalle.',
+  'guide.incline-barbell-bench-press.movement.0':
+    'Abbassa il bilanciere con controllo verso la parte alta del petto, sotto le clavicole.',
+  'guide.incline-barbell-bench-press.movement.1':
+    'Spingi in alto e leggermente indietro fino a distendere le braccia con la barra sopra le spalle.',
+  'guide.incline-barbell-bench-press.checks.0':
+    'Usa le sicurezze del rack o fatti assistere.',
+  'guide.incline-barbell-bench-press.mistakes.0':
+    'Tieni i polsi sopra i gomiti e non far rimbalzare la barra.',
+
   'guide.cable-rope-pull-through.checks.0': 'Controlla il ritorno.',
   'guide.cable-rope-pull-through.mistakes.0': 'Evita di prendere slancio.',
   'guide.standing-cable-wood-chop-high-to-low.checks.0':

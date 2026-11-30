@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.incline-barbell-bench-press':
+    'Incline Bench Press dengan Barbel',
+
   'catalog.exercise.standing-dual-cable-reverse-fly': 'Reverse fly kabel',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':
     'Wood chop kabel dari atas ke bawah',

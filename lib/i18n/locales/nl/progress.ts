@@ -1,4 +1,9 @@
 export default {
+  'catalog.muscle.pectoralis-major-clavicular':
+    'Sleutelbeendeel van de grote borstspier',
+  'catalog.muscle.pectoralis-major-sternocostal':
+    'Borstbeen-ribdeel van de grote borstspier',
+
   'catalog.muscle.gluteus-maximus': 'Grote bilspier',
   'catalog.muscle.external-obliques': 'Buitenste schuine buikspieren',
   'catalog.muscle.rhomboids': 'Ruitvormige spieren',

@@ -38,6 +38,7 @@ describe('canonical exercise metadata', () => {
               'standing-cable-wood-chop-high-to-low',
               'standing-dual-cable-reverse-fly',
               'hanging-straight-leg-raise',
+              'incline-barbell-bench-press',
             ].includes(id),
         )
         .map(({ id }) => id),

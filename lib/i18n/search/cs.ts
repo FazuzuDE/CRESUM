@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'incline-barbell-bench-press': [
+      'tlak s velkou činkou na šikmé lavici',
+      'tlaky s velkou činkou na šikmé lavici',
+      'šikmý bench s osou',
+      'benchpress na šikmé lavici s činkou',
+    ],
     'standing-dual-cable-reverse-fly': [
       'obráceného rozpažování na kladkách',
       'zadní delty na protisměrných kladkách',

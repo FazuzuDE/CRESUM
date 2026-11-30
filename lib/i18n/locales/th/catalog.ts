@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.incline-barbell-bench-press': 'บาร์เบลเบนช์เพรสบนม้านั่งเอียง',
+
   'catalog.exercise.standing-dual-cable-reverse-fly': 'เคเบิลรีเวิร์สฟลาย',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':
     'เคเบิลวูดช็อปจากบนลงล่าง',

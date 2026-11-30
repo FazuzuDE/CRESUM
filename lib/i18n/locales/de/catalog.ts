@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.incline-barbell-bench-press':
+    'Schrägbankdrücken mit der Langhantel',
+
   'catalog.exercise.standing-dual-cable-reverse-fly': 'Reverse Fly am Kabelzug',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':
     'Holzhacker am Kabelzug von oben nach unten',

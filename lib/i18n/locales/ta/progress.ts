@@ -1,4 +1,9 @@
 export default {
+  'catalog.muscle.pectoralis-major-clavicular':
+    'பெரிய மார்புத் தசையின் கழுத்தெலும்புப் பகுதி',
+  'catalog.muscle.pectoralis-major-sternocostal':
+    'பெரிய மார்புத் தசையின் மார்பெலும்பு மற்றும் விலா எலும்புப் பகுதி',
+
   'catalog.muscle.gluteus-maximus': 'பெரிய புட்டத் தசை',
   'catalog.muscle.external-obliques': 'வயிற்றின் வெளிப்புறச் சாய்வுத் தசைகள்',
   'catalog.muscle.rhomboids': 'ரோம்பாய்டு தசைகள்',

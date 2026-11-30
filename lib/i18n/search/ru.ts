@@ -3,6 +3,14 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'incline-barbell-bench-press': [
+      'наклонный жим штанги',
+      'наклонный жим со штангой',
+      'жимы штанги на наклонной скамье',
+      'жим штанги на наклонке',
+      'жима штанги на наклонной',
+      'наклонный жим штангой',
+    ],
     'standing-dual-cable-reverse-fly': [
       'обратное разведение на блоках',
       'разведений на заднюю дельту в кроссовере',

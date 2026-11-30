@@ -1,4 +1,15 @@
 export default {
+  'guide.incline-barbell-bench-press.scope': 'इंक्लाइन बारबेल बेंच प्रेस',
+  'guide.incline-barbell-bench-press.setup.0':
+    'बेंच का बैकरेस्ट करीब 30° पर रखें। दोनों पैर पूरे तलवे के साथ ज़मीन पर और सिर, ऊपरी पीठ व कूल्हे बेंच पर रखें। बार को ऊपर से, कंधों से थोड़ा चौड़ा, अंगूठों को लपेटकर पकड़ें।',
+  'guide.incline-barbell-bench-press.movement.0':
+    'बार को नियंत्रण से हंसलियों के नीचे ऊपरी छाती तक उतारें।',
+  'guide.incline-barbell-bench-press.movement.1':
+    'बार को ऊपर और थोड़ा पीछे धकेलें, जब तक बाँहें सीधी न हो जाएँ और बार कंधों के ऊपर न आ जाए।',
+  'guide.incline-barbell-bench-press.checks.0': 'सेफ्टी आर्म या साथी की मदद लें।',
+  'guide.incline-barbell-bench-press.mistakes.0':
+    'कलाइयाँ कोहनियों के ऊपर रखें और बार को छाती से उछालें नहीं।',
+
   'guide.cable-rope-pull-through.checks.0': 'वापसी की गति नियंत्रित रखें।',
   'guide.cable-rope-pull-through.mistakes.0': 'झटके से न खींचें।',
   'guide.standing-cable-wood-chop-high-to-low.checks.0':

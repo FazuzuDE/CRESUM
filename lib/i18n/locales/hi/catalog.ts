@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.incline-barbell-bench-press': 'इंक्लाइन बारबेल बेंच प्रेस',
+
   'catalog.exercise.standing-dual-cable-reverse-fly': 'केबल रिवर्स फ्लाई',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':
     'ऊपर से नीचे केबल वुड चॉप',
