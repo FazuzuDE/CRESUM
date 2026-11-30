@@ -147,4 +147,11 @@ export default {
     '无法放弃训练。请保持应用打开并重试，当前训练仍保留在此处。',
   'error.workoutSave': '无法保存训练。当前训练仍保留在此处，请重试结束训练。',
   'error.templateSave': '无法保存模板修改，请重试。',
+  'workout.setType': '组类型',
+  'workout.setUnclassified': '未分类',
+  'workout.setWarmup': '热身组',
+  'workout.setWorking': '正式组',
+  'workout.restBySetType': '按组类型设置休息',
+  'workout.warmupRest': '热身组后休息（秒）',
+  'workout.workingRest': '正式组后休息（秒）',
 } as const;

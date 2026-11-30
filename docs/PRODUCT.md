@@ -11,6 +11,21 @@ offline use, actual history and explicit user confirmation. No automatic
 photo upload, microphone monitoring or new vendor is approved. See
 [competitive specification](COMPETITIVE_ROADMAP.md#follow-up--approved-2026-11-30).
 
+## Warm-up and working sets
+
+The set editor lets a user mark an incomplete set as warm-up or working, or
+clear its type. Bulk entry copies values and preserves each set's type. The
+current workout can override rest after each type from 0 to 3600 seconds.
+A blank field uses the existing rest policy. Zero skips rest. Changes apply
+when the next set completes and preserve any timer already running.
+
+The app retains the type in local history and full backups. Previous-value
+suggestions compare warm-up sets with warm-up sets and use working or
+unclassified sets for ordinary suggestions. Warm-ups count toward logged
+sets and volume. Estimated one-rep-max records use working and unclassified
+sets. Older records stay unclassified. Cloud upload of classified workouts
+waits for a server that advertises support for set types.
+
 ## Fast set entry and Profile personalization — approved 2026-11-29
 
 Profile → Personalization is a single screen with inline identity, body and

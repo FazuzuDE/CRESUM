@@ -1,3 +1,5 @@
+import type { SetType } from './workout-model';
+
 type VolumeSession = {
   exercises: {
     sets: {
@@ -6,6 +8,7 @@ type VolumeSession = {
       otherSideReps?: string;
       completedAt?: number;
       done?: boolean;
+      type?: SetType;
     }[];
   }[];
 };
@@ -83,7 +86,7 @@ export const completedSetMetrics = (
     reps,
     volume: setVolume,
     ...(otherSideReps === undefined
-      ? weight > 0
+      ? weight > 0 && set.type !== 'warmup'
         ? { estimatedOneRepMax }
         : {}
       : { otherSideReps }),

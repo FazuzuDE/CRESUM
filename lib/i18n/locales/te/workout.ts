@@ -156,4 +156,11 @@ export default {
   'error.workoutSave':
     'వర్కౌట్ సేవ్ కాలేదు. కొనసాగుతున్న వర్కౌట్ అలాగే ఉంది. ముగించడానికి మళ్లీ ప్రయత్నించండి.',
   'error.templateSave': 'టెంప్లేట్ మార్పులు సేవ్ కాలేదు. మళ్లీ ప్రయత్నించండి.',
+  'workout.setType': 'సెట్ రకం',
+  'workout.setUnclassified': 'వర్గీకరించలేదు',
+  'workout.setWarmup': 'వార్మప్',
+  'workout.setWorking': 'వర్కింగ్ సెట్',
+  'workout.restBySetType': 'సెట్ రకాన్ని బట్టి విశ్రాంతి',
+  'workout.warmupRest': 'వార్మప్ తర్వాత విశ్రాంతి (సెకన్లు)',
+  'workout.workingRest': 'వర్కింగ్ సెట్ తర్వాత విశ్రాంతి (సెకన్లు)',
 } as const;

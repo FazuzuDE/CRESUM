@@ -158,4 +158,11 @@ export default {
   'error.workoutSave':
     'Workout could not be saved. Your active workout is still here. Try Finish again.',
   'error.templateSave': 'Template changes could not be saved. Try again.',
+  'workout.setType': 'Set type',
+  'workout.setUnclassified': 'Unclassified',
+  'workout.setWarmup': 'Warm-up',
+  'workout.setWorking': 'Working',
+  'workout.restBySetType': 'Rest by set type',
+  'workout.warmupRest': 'Rest after warm-up (seconds)',
+  'workout.workingRest': 'Rest after working set (seconds)',
 } as const;

@@ -160,4 +160,11 @@ export default {
   'error.workoutSave':
     'Kunne ikke lagre økta. Den aktive økta er beholdt. Prøv å fullføre på nytt.',
   'error.templateSave': 'Kunne ikke lagre endringene i malen. Prøv igjen.',
+  'workout.setType': 'Settype',
+  'workout.setUnclassified': 'Uten type',
+  'workout.setWarmup': 'Oppvarming',
+  'workout.setWorking': 'Arbeidssett',
+  'workout.restBySetType': 'Pause per settype',
+  'workout.warmupRest': 'Pause etter oppvarmingssett (sek.)',
+  'workout.workingRest': 'Pause etter arbeidssett (sek.)',
 } as const;

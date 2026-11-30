@@ -168,4 +168,11 @@ export default {
     'Не удалось сохранить тренировку. Активная тренировка осталась на месте. Попробуйте завершить её снова.',
   'error.templateSave':
     'Не удалось сохранить изменения программы. Повторите попытку.',
+  'workout.setType': 'Тип подхода',
+  'workout.setUnclassified': 'Без типа',
+  'workout.setWarmup': 'Разминочный',
+  'workout.setWorking': 'Рабочий',
+  'workout.restBySetType': 'Отдых по типу подхода',
+  'workout.warmupRest': 'Отдых после разминки (сек.)',
+  'workout.workingRest': 'Отдых после рабочего подхода (сек.)',
 } as const;

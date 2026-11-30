@@ -88,6 +88,60 @@ it('blocks invalid values without discarding the keypad draft and saves valid va
     act(() => v.unmount());
   }
 });
+
+it('sets a draft classification and uses the workout rest settings on completion', () => {
+  const seed = startWorkout(defaultTemplates[0], exerciseLibrary);
+  seed.exercises[0].sets[0].weight = '60';
+  seed.restEndsAt = Date.now() + 20_000;
+  function Harness() {
+    const [session, setSession] = useState(seed);
+    return (
+      <Workout
+        session={session}
+        history={[]}
+        update={setSession}
+        finish={() => {}}
+        busy={false}
+      />
+    );
+  }
+  let view: any;
+  act(() => {
+    view = create(<Harness />);
+  });
+  const session = () => view.root.findByType(Workout).props.session;
+  const pressTitle = (title: string) =>
+    act(() =>
+      view.root
+        .findAllByType(AppButton)
+        .find((node: any) => node.props.title === title)
+        .props.onPress(),
+    );
+  try {
+    pressTitle('Rest by set type');
+    act(() =>
+      field(view, 'Rest after warm-up (seconds)').props.onChangeText('0'),
+    );
+    act(() =>
+      field(view, 'Rest after working set (seconds)').props.onChangeText('90'),
+    );
+    pressTitle('Done');
+    expect(session().setTypeRestSeconds).toEqual({ warmup: 0, working: 90 });
+    expect(session().restEndsAt).toBe(seed.restEndsAt);
+    act(() => button(view, 'Edit set 1 weight').props.onPress());
+    act(() => button(view, 'Warm-up').props.onPress());
+    expect(session().exercises[0].sets[0].type).toBeUndefined();
+    act(() => save(view).props.onPress());
+    expect(session().exercises[0].sets[0].type).toBe('warmup');
+    act(() => button(view, 'Complete set 1').props.onPress());
+    expect(session().exercises[0].sets[0].completedAt).toEqual(
+      expect.any(Number),
+    );
+    expect(session().restEndsAt).toBeUndefined();
+  } finally {
+    act(() => view.unmount());
+  }
+});
 it('retains independent left/right repetitions and disables save while busy', () => {
   const v = render({
     set: { id: 's', weight: '20', reps: '9', otherSideReps: '7' },

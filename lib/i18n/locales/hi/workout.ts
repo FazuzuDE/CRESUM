@@ -153,4 +153,11 @@ export default {
   'error.workoutSave':
     'वर्कआउट सहेजा नहीं गया। आपका चालू वर्कआउट यहीं है। समाप्त करने का फिर प्रयास करें।',
   'error.templateSave': 'टेम्पलेट के बदलाव सहेजे नहीं गए। फिर प्रयास करें।',
+  'workout.setType': 'सेट का प्रकार',
+  'workout.setUnclassified': 'अवर्गीकृत',
+  'workout.setWarmup': 'वार्म-अप',
+  'workout.setWorking': 'वर्किंग सेट',
+  'workout.restBySetType': 'सेट के प्रकार के अनुसार आराम',
+  'workout.warmupRest': 'वार्म-अप के बाद आराम (सेकंड)',
+  'workout.workingRest': 'वर्किंग सेट के बाद आराम (सेकंड)',
 } as const;

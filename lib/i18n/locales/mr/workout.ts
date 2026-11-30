@@ -156,4 +156,11 @@ export default {
   'error.workoutSave':
     'व्यायाम सत्र जतन झाले नाही. सुरू असलेले सत्र इथेच आहे. पूर्ण करा पुन्हा निवडा.',
   'error.templateSave': 'नमुन्यातील बदल जतन झाले नाहीत. पुन्हा प्रयत्न करा.',
+  'workout.setType': 'सेटचा प्रकार',
+  'workout.setUnclassified': 'वर्गीकृत नाही',
+  'workout.setWarmup': 'वॉर्म-अप',
+  'workout.setWorking': 'मुख्य सेट',
+  'workout.restBySetType': 'सेटच्या प्रकारानुसार विश्रांती',
+  'workout.warmupRest': 'वॉर्म-अपनंतर विश्रांती (सेकंद)',
+  'workout.workingRest': 'मुख्य सेटनंतर विश्रांती (सेकंद)',
 } as const;

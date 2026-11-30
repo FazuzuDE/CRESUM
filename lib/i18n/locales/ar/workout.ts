@@ -171,4 +171,11 @@ export default {
   'error.workoutSave':
     'تعذّر حفظ التمرين. تمرينك الجاري ما زال هنا. أعد محاولة الإنهاء.',
   'error.templateSave': 'تعذّر حفظ تغييرات القالب. أعد المحاولة.',
+  'workout.setType': 'نوع المجموعة',
+  'workout.setUnclassified': 'بلا تصنيف',
+  'workout.setWarmup': 'إحماء',
+  'workout.setWorking': 'مجموعة عمل',
+  'workout.restBySetType': 'الراحة حسب نوع المجموعة',
+  'workout.warmupRest': 'الراحة بعد الإحماء (ثانية)',
+  'workout.workingRest': 'الراحة بعد مجموعة العمل (ثانية)',
 } as const;

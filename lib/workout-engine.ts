@@ -8,6 +8,7 @@ import {
   WorkoutSession,
   WorkoutSet,
   WorkoutTemplate,
+  type SetType,
 } from './workout-model';
 import { canonicalExerciseId } from './exercise-library';
 import {
@@ -212,6 +213,26 @@ export const setInputIsValid = (set: WorkoutSet): boolean => {
   );
 };
 
+export function setWorkoutSetType(
+  session: WorkoutSession,
+  sessionId: string,
+  exerciseId: string,
+  setId: string,
+  type?: SetType,
+): WorkoutSession {
+  if (session.id !== sessionId || session.finishedAt !== undefined)
+    return session;
+  const e = session.exercises.findIndex((item) => item.id === exerciseId);
+  const s =
+    session.exercises[e]?.sets.findIndex((item) => item.id === setId) ?? -1;
+  const set = session.exercises[e]?.sets[s];
+  if (!set || isSetComplete(set) || set.type === type) return session;
+  const next = clone(session);
+  if (type === undefined) delete next.exercises[e].sets[s].type;
+  else next.exercises[e].sets[s].type = type;
+  return next;
+}
+
 export type CompleteSetResult = {
   session: WorkoutSession;
   startedRest: boolean;
@@ -269,11 +290,13 @@ export const toggleSet = (
   set.weight = set.weight.replace(',', '.').trim();
   set.reps = set.reps.trim();
   set.completedAt = now;
-  const restSeconds = restSecondsForExercise(
-    next,
-    next.exercises[exerciseIndex],
-    exerciseDefaultRest,
-  );
+  const restSeconds =
+    (set.type && next.setTypeRestSeconds?.[set.type]) ??
+    restSecondsForExercise(
+      next,
+      next.exercises[exerciseIndex],
+      exerciseDefaultRest,
+    );
   next.baseRestSeconds ??= session.restDurationSeconds;
   if (restSeconds > 0) next.restDurationSeconds = restSeconds;
   next.restEndsAt = restSeconds > 0 ? now + restSeconds * 1000 : undefined;
@@ -602,6 +625,7 @@ export const finishWorkout = (
   }
   const completed = { ...session };
   delete completed.baseRestSeconds;
+  delete completed.setTypeRestSeconds;
   return {
     ...completed,
     ...(session.programSlot && completedSetCount(session) === 0

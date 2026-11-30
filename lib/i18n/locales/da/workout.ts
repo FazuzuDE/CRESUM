@@ -162,4 +162,11 @@ export default {
     'Træningen kunne ikke gemmes. Din aktive træning er stadig tilgængelig. Vælg Afslut igen.',
   'error.templateSave':
     'Ændringerne i skabelonen kunne ikke gemmes. Prøv igen.',
+  'workout.setType': 'Sættype',
+  'workout.setUnclassified': 'Uden type',
+  'workout.setWarmup': 'Opvarmning',
+  'workout.setWorking': 'Arbejdssæt',
+  'workout.restBySetType': 'Pause efter sættype',
+  'workout.warmupRest': 'Pause efter opvarmning (sek.)',
+  'workout.workingRest': 'Pause efter arbejdssæt (sek.)',
 } as const;

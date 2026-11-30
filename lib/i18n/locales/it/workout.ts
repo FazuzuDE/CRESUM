@@ -170,4 +170,11 @@ export default {
     'Impossibile salvare l’allenamento. L’allenamento attivo è ancora disponibile. Prova di nuovo a terminarlo.',
   'error.templateSave':
     'Non è stato possibile salvare le modifiche del modello.',
+  'workout.setType': 'Tipo di serie',
+  'workout.setUnclassified': 'Senza tipo',
+  'workout.setWarmup': 'Riscaldamento',
+  'workout.setWorking': 'Serie di lavoro',
+  'workout.restBySetType': 'Recupero per tipo di serie',
+  'workout.warmupRest': 'Recupero dopo il riscaldamento (s)',
+  'workout.workingRest': 'Recupero dopo una serie di lavoro (s)',
 } as const;

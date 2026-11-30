@@ -62,6 +62,20 @@ const request = () => ({
   workout: workout(),
 });
 
+it('preserves classified snapshots and queues them when the server cannot store set types', async () => {
+  const value = workout();
+  value.exercises[0].sets[0].type = 'warmup';
+  expect(decodeHistoryWorkout(encodeHistoryWorkout(value))).toEqual(value);
+  const rpc = jest.fn(async (_name: string) => ({
+    data: { historyGroups: 1, historyProtocol: 2 },
+    error: null,
+  }));
+  await expect(
+    new HistoryRpc(rpc).publish({ ...request(), workout: value }),
+  ).rejects.toMatchObject({ kind: 'unsupported' });
+  expect(rpc.mock.calls).toEqual([['get_equipment_group_capabilities', {}]]);
+});
+
 it('round trips exact historical strings, order, duplicates, optional context and large rest durations', () => {
   const before = workout();
   const encoded = encodeHistoryWorkout(before);

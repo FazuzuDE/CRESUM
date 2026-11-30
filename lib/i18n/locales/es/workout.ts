@@ -170,4 +170,11 @@ export default {
     'El entrenamiento no se pudo guardar. Su entrenamiento activo todavía está aquí. Intente terminar de nuevo.',
   'error.templateSave':
     'Los cambios de plantilla no se pudieron guardar. Inténtalo de nuevo.',
+  'workout.setType': 'Tipo de serie',
+  'workout.setUnclassified': 'Sin clasificar',
+  'workout.setWarmup': 'Calentamiento',
+  'workout.setWorking': 'Serie de trabajo',
+  'workout.restBySetType': 'Descanso por tipo de serie',
+  'workout.warmupRest': 'Descanso tras el calentamiento (s)',
+  'workout.workingRest': 'Descanso tras una serie de trabajo (s)',
 } as const;

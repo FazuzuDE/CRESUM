@@ -155,4 +155,11 @@ export default {
     '운동을 저장할 수 없습니다. 진행 중인 운동은 유지되어 있습니다. 완료를 다시 시도하세요.',
   'error.templateSave':
     '템플릿 변경 사항을 저장할 수 없습니다. 다시 시도하세요.',
+  'workout.setType': '세트 유형',
+  'workout.setUnclassified': '미분류',
+  'workout.setWarmup': '워밍업',
+  'workout.setWorking': '본 세트',
+  'workout.restBySetType': '세트 유형별 휴식',
+  'workout.warmupRest': '워밍업 후 휴식(초)',
+  'workout.workingRest': '본 세트 후 휴식(초)',
 } as const;

@@ -159,4 +159,11 @@ export default {
     'سیشن محفوظ نہیں ہو سکا۔ جاری سیشن موجود ہے۔ ختم کرنے کی دوبارہ کوشش کریں۔',
   'error.templateSave':
     'ٹیمپلیٹ کی تبدیلیاں محفوظ نہیں ہو سکیں۔ دوبارہ کوشش کریں۔',
+  'workout.setType': 'سیٹ کی قسم',
+  'workout.setUnclassified': 'بلا درجہ بندی',
+  'workout.setWarmup': 'وارم اپ',
+  'workout.setWorking': 'ورکنگ سیٹ',
+  'workout.restBySetType': 'سیٹ کی قسم کے مطابق آرام',
+  'workout.warmupRest': 'وارم اپ کے بعد آرام (سیکنڈ)',
+  'workout.workingRest': 'ورکنگ سیٹ کے بعد آرام (سیکنڈ)',
 } as const;

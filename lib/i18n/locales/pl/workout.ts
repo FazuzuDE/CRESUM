@@ -167,4 +167,11 @@ export default {
   'error.workoutSave':
     'Trening nie mógł zostać zapisany. Twój aktywny trening jest nadal tutaj. Spróbuj ponownie zakończyć.',
   'error.templateSave': 'Nie można zapisać zmian szablonu. Spróbuj ponownie.',
+  'workout.setType': 'Typ serii',
+  'workout.setUnclassified': 'Bez typu',
+  'workout.setWarmup': 'Rozgrzewkowa',
+  'workout.setWorking': 'Robocza',
+  'workout.restBySetType': 'Przerwa według typu serii',
+  'workout.warmupRest': 'Przerwa po serii rozgrzewkowej (s)',
+  'workout.workingRest': 'Przerwa po serii roboczej (s)',
 } as const;

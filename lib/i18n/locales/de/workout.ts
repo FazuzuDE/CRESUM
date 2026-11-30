@@ -167,4 +167,11 @@ export default {
     'Das Training konnte nicht gespeichert werden. Dein aktives Training bleibt erhalten. Versuche erneut, es zu beenden.',
   'error.templateSave':
     'Änderungen am Trainingsplan konnten nicht gespeichert werden. Versuche es erneut.',
+  'workout.setType': 'Satztyp',
+  'workout.setUnclassified': 'Ohne Typ',
+  'workout.setWarmup': 'Aufwärmsatz',
+  'workout.setWorking': 'Arbeitssatz',
+  'workout.restBySetType': 'Pause nach Satztyp',
+  'workout.warmupRest': 'Pause nach Aufwärmsatz (Sek.)',
+  'workout.workingRest': 'Pause nach Arbeitssatz (Sek.)',
 } as const;

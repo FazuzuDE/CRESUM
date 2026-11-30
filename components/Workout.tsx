@@ -14,6 +14,7 @@ import {
   type SaveExerciseRest,
 } from './ExerciseRestControls';
 import { ExerciseGroupComposer } from './ExerciseGroupComposer';
+import { SetTypeRestControls } from './SetTypeRestControls';
 import { equipmentPolicyFor } from '@/lib/exercise-equipment';
 import { projectExerciseGroups, setNumberInGroup } from '@/lib/exercise-groups';
 import { useLocalization } from './LocalizationProvider';
@@ -83,6 +84,7 @@ import {
   removeSet,
   restartRest,
   setCurrentExercise,
+  setWorkoutSetType,
   skipRest,
   toggleSet,
   totalSetCount,
@@ -317,11 +319,24 @@ export function Workout({
     nextSet < 0 || !exercise
       ? undefined
       : previousEntry(history, exercise.libraryId, nextSet, session);
+  const editedHistoricalSet =
+    editedExercise && editedSet
+      ? previousEntry(history, editedExercise.libraryId, editedIndex, session)
+      : undefined;
+  const comparable = (candidate: WorkoutSet, target: WorkoutSet) =>
+    (candidate.type === 'warmup') === (target.type === 'warmup');
   const lastCompleted = (target: WorkoutExercise, setIndex: number) =>
-    target.sets.slice(0, setIndex).findLast(isSetComplete);
+    target.sets
+      .slice(0, setIndex)
+      .findLast(
+        (candidate) =>
+          isSetComplete(candidate) &&
+          comparable(candidate, target.sets[setIndex]),
+      );
   const usablePrior = (candidate?: WorkoutSet) =>
     candidate &&
     exercise &&
+    comparable(candidate, exercise.sets[nextSet]) &&
     (candidate.otherSideReps === undefined) ===
       (exercise.sets[nextSet].otherSideReps === undefined) &&
     entryIsValid(candidate, exercise.libraryId)
@@ -559,6 +574,14 @@ export function Workout({
               update={update}
               scroll={programScroll}
             />
+            {!exercise.cardio ? (
+              <SetTypeRestControls
+                key={session.id}
+                session={session}
+                busy={busy || !!pendingSet}
+                update={update}
+              />
+            ) : null}
             {exercise.exerciseGroup && station ? (
               <>
                 <Text style={s.heading} accessibilityRole="header">
@@ -803,6 +826,13 @@ export function Workout({
                                     : t('entry.noPrevious')}
                                 </Text>
                               </>
+                            ) : null}
+                            {set.type ? (
+                              <Text style={s.previous}>
+                                {set.type === 'warmup'
+                                  ? t('workout.setWarmup')
+                                  : t('workout.setWorking')}
+                              </Text>
                             ) : null}
                             <View style={s.setRow}>
                               {!focused ? (
@@ -1176,12 +1206,9 @@ export function Workout({
           libraryId={editedExercise.libraryId}
           previous={
             lastCompleted(editedExercise, editedIndex) ??
-            previousEntry(
-              history,
-              editedExercise.libraryId,
-              editedIndex,
-              session,
-            )
+            (editedHistoricalSet && comparable(editedHistoricalSet, editedSet)
+              ? editedHistoricalSet
+              : undefined)
           }
           incomplete={editedExercise.sets.flatMap((set, index) =>
             isSetComplete(set)
@@ -1213,27 +1240,34 @@ export function Workout({
           }}
           busy={busy}
           onCancel={() => setEditing(null)}
-          onSave={(values) => {
-            if (busy) return;
+          onSave={(values, type) => {
+            if (busy || pendingSet) return;
             const plan = normalizedEntry(
               suggestSetValues(editedExercise, editedSet),
             );
-            if (
+            const saveValues =
               !editedExercise.target ||
               plan.weight !== values.weight ||
               plan.reps !== values.reps ||
-              plan.otherSideReps !== values.otherSideReps
-            ) {
-              update((current) =>
-                saveSetEntry(
-                  current,
-                  editing.sessionId,
-                  editing.exerciseId,
-                  editing.setId,
-                  values,
-                ),
+              plan.otherSideReps !== values.otherSideReps;
+            update((current) => {
+              const entered = saveValues
+                ? saveSetEntry(
+                    current,
+                    editing.sessionId,
+                    editing.exerciseId,
+                    editing.setId,
+                    values,
+                  )
+                : current;
+              return setWorkoutSetType(
+                entered,
+                editing.sessionId,
+                editing.exerciseId,
+                editing.setId,
+                type,
               );
-            }
+            });
             setEditing(null);
             setInputError(null);
           }}

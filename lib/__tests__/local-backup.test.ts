@@ -41,7 +41,12 @@ it('round trips exercise and plan rest preferences in a full local backup', asyn
     ...emptyWorkoutState(),
     templates,
     exerciseRestSeconds: { [id]: 80 },
-    activeWorkout: startWorkout(templates[1], exerciseLibrary, now),
+    activeWorkout: (() => {
+      const active = startWorkout(templates[1], exerciseLibrary, now);
+      active.setTypeRestSeconds = { warmup: 0, working: 120 };
+      active.exercises[0].sets[0].type = 'warmup';
+      return active;
+    })(),
   });
   const target = storage();
   await restoreLocalBackup(
@@ -52,6 +57,12 @@ it('round trips exercise and plan rest preferences in a full local backup', asyn
   expect(restored.exerciseRestSeconds).toEqual({ [id]: 80 });
   expect(restored.templates).toEqual(templates);
   expect(restored.activeWorkout?.exercises[0].plannedRestSeconds).toBe(0);
+  expect(restored.activeWorkout?.setTypeRestSeconds).toEqual({
+    warmup: 0,
+    working: 120,
+  });
+  expect(restored.activeWorkout?.exercises[0].sets[0].type).toBe('warmup');
+  expect(restored.activeWorkout?.exercises[0].sets[1].type).toBeUndefined();
 });
 
 it('never exports language and preserves the target device language on restore', async () => {

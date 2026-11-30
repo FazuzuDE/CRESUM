@@ -160,4 +160,11 @@ export default {
   'error.workoutSave':
     'பயிற்சியைச் சேமிக்க முடியவில்லை. நடப்புப் பயிற்சி இங்கே உள்ளது. முடிக்க மீண்டும் முயலுங்கள்.',
   'error.templateSave': 'வார்ப்புரு மாற்றங்களைச் சேமிக்க முடியவில்லை. மீண்டும் முயலுங்கள்.',
+  'workout.setType': 'செட் வகை',
+  'workout.setUnclassified': 'வகைப்படுத்தப்படாதது',
+  'workout.setWarmup': 'வார்ம்-அப்',
+  'workout.setWorking': 'முதன்மை செட்',
+  'workout.restBySetType': 'செட் வகைப்படி ஓய்வு',
+  'workout.warmupRest': 'வார்ம்-அப்பிற்குப் பின் ஓய்வு (விநாடிகள்)',
+  'workout.workingRest': 'முதன்மை செட்டிற்குப் பின் ஓய்வு (விநாடிகள்)',
 } as const;

@@ -25,6 +25,12 @@ export type AuthoredTarget = {
   perSide?: boolean;
 };
 export type PlannedTarget = ExerciseTarget | AuthoredTarget;
+export type SetType = 'warmup' | 'working';
+export type SetTypeRestSeconds = Partial<Record<SetType, number>>;
+
+export const isSetType = (value: unknown): value is SetType =>
+  value === 'warmup' || value === 'working';
+
 export type WorkoutSet = {
   id: string;
   weight: string;
@@ -34,6 +40,7 @@ export type WorkoutSet = {
   plannedWeight?: true;
   plannedReps?: true;
   otherSideReps?: string;
+  type?: SetType;
 };
 
 export type ExerciseGroupSnapshot = {
@@ -74,6 +81,7 @@ export type WorkoutSession = {
   baseRestSeconds?: number;
   restOverrideSeconds?: number;
   restEndsAt?: number;
+  setTypeRestSeconds?: SetTypeRestSeconds;
   exercises: WorkoutExercise[];
 };
 

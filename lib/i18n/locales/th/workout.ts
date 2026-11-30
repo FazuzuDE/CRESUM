@@ -144,4 +144,11 @@ export default {
   'error.workoutDiscard': 'ละทิ้งการฝึกไม่ได้ เปิดแอปค้างไว้แล้วลองอีกครั้ง การฝึกยังอยู่',
   'error.workoutSave': 'บันทึกการฝึกไม่ได้ การฝึกปัจจุบันยังอยู่ ลองจบการฝึกอีกครั้ง',
   'error.templateSave': 'บันทึกการแก้ไขเทมเพลตไม่ได้ ลองอีกครั้ง',
+  'workout.setType': 'ประเภทเซต',
+  'workout.setUnclassified': 'ไม่ระบุประเภท',
+  'workout.setWarmup': 'วอร์มอัป',
+  'workout.setWorking': 'เซตทำงาน',
+  'workout.restBySetType': 'เวลาพักตามประเภทเซต',
+  'workout.warmupRest': 'เวลาพักหลังวอร์มอัป (วินาที)',
+  'workout.workingRest': 'เวลาพักหลังเซตทำงาน (วินาที)',
 } as const;

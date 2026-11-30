@@ -149,4 +149,11 @@ export default {
   'error.workoutSave':
     '無法儲存訓練。當前訓練仍保留在此處，請再試一次結束訓練。',
   'error.templateSave': '無法儲存範本修改，請再試一次。',
+  'workout.setType': '組類型',
+  'workout.setUnclassified': '未分類',
+  'workout.setWarmup': '熱身組',
+  'workout.setWorking': '正式組',
+  'workout.restBySetType': '依組類型設定休息',
+  'workout.warmupRest': '熱身組後休息（秒）',
+  'workout.workingRest': '正式組後休息（秒）',
 } as const;

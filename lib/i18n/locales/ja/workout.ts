@@ -155,4 +155,11 @@ export default {
     'ワークアウトを保存できませんでした。進行中のワークアウトは残っています。終了を再試行してください。',
   'error.templateSave':
     'テンプレートの変更を保存できませんでした。再試行してください。',
+  'workout.setType': 'セットの種類',
+  'workout.setUnclassified': '未分類',
+  'workout.setWarmup': 'ウォームアップ',
+  'workout.setWorking': 'メインセット',
+  'workout.restBySetType': 'セットの種類別の休憩',
+  'workout.warmupRest': 'ウォームアップ後の休憩（秒）',
+  'workout.workingRest': 'メインセット後の休憩（秒）',
 } as const;
