@@ -1,5 +1,15 @@
 # CRESUM Design System v1.0
 
+## Competitive interaction continuity — approved 2026-11-30
+
+Preserve familiar control positions, shared glass components, V7 and navigation
+unless approved changes or demonstrated usability defects justify adjustment.
+Keep alternatives and gym selection explicit, deload proposals editable,
+session effort optional, planned and actual rest distinct, and interval phase
+visible. Native timer display must mirror durable state. Photo sharing and
+voice recording require explicit actions; voice drafts use existing set entry.
+Detailed layouts require focused review. See [competitive specification](COMPETITIVE_ROADMAP.md).
+
 ## Sliding selection — approved 2026-11-29
 
 Use a single sliding indicator in the glass bottom menu and equivalent

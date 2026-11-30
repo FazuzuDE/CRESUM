@@ -1,5 +1,12 @@
 # CRESUM Decision Log
 
+## 2026-11-30 — Competitive follow-up
+
+Owner approved twelve additional directions across P0–P3. Extend existing
+workstreams and preserve stable IDs, history, offline Core and approved UI.
+See [competitive specification](COMPETITIVE_ROADMAP.md#follow-up--approved-2026-11-30).
+This approval is not implementation, native acceptance or vendor selection.
+
 ## 2026-11-29 — Machine wordmark placement and editability
 
 The owner approved the pilot r5 wordmark layout. On comparable machine bases,

@@ -298,3 +298,133 @@ All nine directions are approved; detailed precedence, metrics and technical
 options above are proposed engineering acceptance rules. Recheck live code
 before each implementation PR, run all required checks and translate all
 new app-controlled text into every current registry locale.
+
+## Follow-up — approved 2026-11-30
+
+Baseline: develop 0.3.75, merged PR #375. Targeted inspection of workout
+model, engine, repository, templates, Workout, cardio timer, analytics,
+backup and package dependencies. These twelve approved directions extend
+existing workstreams; acceptance rules below are engineering proposals,
+not shipped features.
+
+### P0 — Interaction continuity
+
+Extend P0.2 and DESIGN_SYSTEM.md. Keep established control locations,
+navigation, gestures, glass and V7 interactions unless an approved change
+or measured usability defect justifies moving them. Reuse shared components.
+Regression-test core paths, tab/root navigation, keyboard dismissal,
+back gestures, accessibility, RTL and 320/390 px layouts. Compare interaction
+counts before and after; avoid increasing the steps needed to log a set.
+No new parallel navigation framework.
+
+### P0 — Upgrade durability
+
+Extend P0.1 using workout-repository.ts schema-v1 validation, legacy migration
+and existing backup contracts. Test upgrading from representative supported
+older builds with an active workout, completed history, custom plans,
+personalization, units, language, rest settings and pending timer state.
+Preserve IDs, timestamps, exact values and acknowledged writes. Test interrupted
+migration, low storage, unknown versions and retry; no silent reset. Use
+installed-build upgrade tests on iOS/Android in addition to fixture tests.
+Do not change native identifiers or schema versions merely for PR numbering.
+
+### P1 — Temporary exercise alternatives
+
+Extend the existing active exercise editor, canonical library and plan
+snapshots. Allow a user-selected compatible alternative when equipment is
+unavailable, without rewriting the source template. Compare exact movement,
+muscle roles, equipment and user constraints; alternatives are suggestions,
+not medical equivalents. Keep original planned identity and actual performed
+identity distinct; do not copy working weights across incompatible variants.
+Preserve logged sets with existing V7 protection. Test cancel, revert, partial
+completion, repeated variants, backup and history analytics.
+
+### P1 — Gym profiles
+
+Extend P1.2 equipment settings and historical notes. Optional local profiles
+have stable IDs, user-defined names, available equipment and machine-specific
+settings. Select a profile without requiring location or account access.
+Copy relevant context into the workout snapshot; editing or deleting a profile
+does not alter past workouts. Reuse the canonical equipment catalog. Test
+multiple gyms, no gym, unavailable equipment, reset and backup/restore.
+
+### P1 — Deload
+
+Extend P1.1 RIR/RPE, double progression and return-after-break recommendations.
+Offer an optional temporary reduction in load and/or working-set count while
+preserving the underlying program targets. Show the reason and editable
+proposal; never silently change actual logs. Distinguish planned deload from
+missed training and ordinary progression. Define evidence-based thresholds,
+duration and return rules before implementation; no fixed percentages approved.
+Test manual overrides, missing feedback, interrupted weeks and history.
+
+### P1 — Session effort
+
+Extend the existing saved-workout summary. Optional subjective session effort
+on a 1–10 scale, separate from set RPE/RIR; missing remains unknown. Saving
+the workout must not depend on answering. Store against the completed workout
+ID, preserve backup/import semantics and allow explicit correction. Do not
+infer physiological recovery or upload to health platforms without consent.
+Test skip, retry, duplicates, old history and accessibility.
+
+### P1 — Actual rest duration
+
+Extend the existing rest deadline/override engine, not a separate timer.
+WorkoutSet currently records completedAt, not a verified next-set start.
+Define explicit observed rest start/end events; do not label elapsed time
+between set completions as actual rest. Keep planned duration, observed
+duration and unknown distinct. Record pause, skip, restart and exercise
+switch semantics; handle clock changes and recovery. Compare only valid
+comparable samples. Never fabricate measurements for legacy history.
+
+### P1 — HIIT
+
+Extend cardio-timer.ts and CardioCountdown rather than duplicate timer state.
+Support editable work/rest durations and round count, explicit start/pause,
+phase transitions and optional audible/haptic cues. Define final-rest behavior
+and distinguish planned versus completed intervals. Persist phase/deadline,
+handle background/lock/reboot and cancel stale notifications using existing
+P0.4 reconciliation. No duplicate completion or automatic strength-set logging.
+
+### P1 — Separate activity analytics
+
+Extend P1.6 and existing Progress/History projections. Distinguish strength,
+cardio, stretching and ordinary activity; allow mixed sessions while attributing
+only eligible performed work to each metric. Keep strength volume separate
+from distance/time, avoid counting imported duplicates, and preserve unknown
+legacy types. Test mixed sessions, fragments, imports and period boundaries.
+
+### P2 — Live Activities and Android ongoing display
+
+Extend P0.4, which already has opt-in local OS rest notifications through
+expo-notifications and startup reconciliation. Do not recreate that system.
+Evaluate ActivityKit/Live Activities and Android supported ongoing notification
+surfaces in native builds. Show current rest countdown and next exercise where
+supported; derive from durable session state. Handle skip, finish, reset,
+permission denial, expiry, background and reboot. No exact-delivery guarantee;
+phone-only foreground timer remains usable. Native dependencies and platform
+entitlements require separate feasibility review.
+
+### P2 — Private progress photo diary
+
+Optional user-selected photos with dates, private app-local storage by default,
+comparison and explicit deletion/export. Reuse existing body-measurement
+history without inferring health or body composition from images. Review
+OS backup exclusions, encryption/access protection, metadata stripping and
+retention before implementation. No automatic cloud upload, sharing or
+inclusion in coach reports. Test permissions, interrupted imports, storage
+limits, reset, deletion and backup policy. No image vendor selected.
+
+### P3 — Voice set entry
+
+Discovery only. Optional explicit microphone activation, localized parsing
+of weight/unit/reps and reviewable draft using existing set-entry validation.
+No automatic set completion; manual input and plan precedence stay intact.
+Handle ambiguity, noise, incorrect units, offline/permission denial and
+cancellation. Evaluate on-device recognition first, consent and data retention
+before any network service. No background listening or vendor commitment.
+
+All twelve directions are approved. Merge overlapping requirements into
+their owning workstreams, preserve prior decisions and recheck source before
+implementation. All new app-controlled text requires every registry locale.
+Native acceptance and detailed UX/algorithm choices remain separate.

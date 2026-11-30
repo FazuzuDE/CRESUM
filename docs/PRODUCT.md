@@ -1,5 +1,16 @@
 # CRESUM — Product Definition
 
+## Competitive follow-up — approved 2026-11-30
+
+The owner approved twelve additions covering interaction continuity, upgrade
+durability, temporary exercise alternatives, gym profiles, deload, optional
+session effort, observed rest duration, HIIT, separate activity analytics,
+native ongoing timer display, private progress photos and voice set entry.
+Extend existing Core and analytics rather than duplicating them. Preserve
+offline use, actual history and explicit user confirmation. No automatic
+photo upload, microphone monitoring or new vendor is approved. See
+[competitive specification](COMPETITIVE_ROADMAP.md#follow-up--approved-2026-11-30).
+
 ## Fast set entry and Profile personalization — approved 2026-11-29
 
 Profile → Personalization is a single screen with inline identity, body and
