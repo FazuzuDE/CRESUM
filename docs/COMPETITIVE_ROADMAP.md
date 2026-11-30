@@ -387,7 +387,7 @@ this slice. Physical iOS and Android acceptance is pending.
 
 ### P1 — Deload
 
-Proposed first release: an explicitly planned reduction for one week of an
+The first release supports an explicitly planned reduction for one week of an
 assigned strength program. The [schedule projector](../lib/training-programs/schedule.ts)
 already identifies the program week and slots using the assignment and local
 calendar dates. The [workout store](../lib/workout-store.ts) already starts an

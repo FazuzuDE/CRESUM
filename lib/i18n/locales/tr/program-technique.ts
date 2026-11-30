@@ -1,4 +1,18 @@
 export default {
+  'deload.title': 'Hafifletme haftası',
+  'deload.reason': 'Toparlanmak için antrenman hacmini geçici olarak azalt.',
+  'deload.previous': 'Önceki hafta',
+  'deload.next': 'Sonraki hafta',
+  'deload.sets': 'Çalışma setleri',
+  'deload.load': 'Planlanan ağırlık',
+  'deload.empty': 'Bu hafta hedefleri değiştirilebilen başka egzersiz yok.',
+  'deload.invalid': 'Daha az çalışma seti veya daha düşük bir ağırlık gir.',
+  'deload.conflict':
+    'Bazı hedefler değişti. Bu hedefler için güncel program hedefleri uygulanacak.',
+  'deload.remove': 'Hafifletme planını kaldır',
+  'deload.removeConfirm':
+    'Onaylamak için “Hafifletme planını kaldır” seçeneğine tekrar dokun.',
+  'deload.ordinary': 'Normal program hedefleri',
   'technique.image': '{{name}}: {{phase}}',
   'templates.deleteTitle': 'Egzersizi silmek mi?',
   'templates.deleteMessage':

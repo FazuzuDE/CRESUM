@@ -1,3 +1,4 @@
+import type { DeloadWeek } from '@/lib/training-programs/deload';
 import { useWeightUnits } from './WeightUnitsProvider';
 import { displayWeightNumber } from '@/lib/weight-units';
 import {
@@ -124,6 +125,8 @@ type HomeProps = {
   onStartEmpty?: () => void;
   displayName?: string;
   assignment?: ProgramAssignment | null;
+  deloadWeeks?: readonly DeloadWeek[];
+  saveDeloadWeek?: (week: DeloadWeek) => Promise<boolean>;
   startProgramSlot?: (
     slot: ProjectedProgramSlot,
     template: WorkoutTemplate,
@@ -454,6 +457,8 @@ function WorkoutTemplatesWidget({
   templates: HomeTemplateDetails[];
   activeWorkout: WorkoutSession | null;
   assignment?: ProgramAssignment | null;
+  deloadWeeks?: readonly DeloadWeek[];
+  saveDeloadWeek?: (week: DeloadWeek) => Promise<boolean>;
   startTemplate: HomeProps['startTemplate'];
 }) {
   const colors = useAppColors();
@@ -533,6 +538,8 @@ export function HomeDashboard({
   createTemplate,
   busy = false,
   assignment,
+  deloadWeeks,
+  saveDeloadWeek,
   startProgramSlot,
 }: HomeProps) {
   const colors = useAppColors();
@@ -1121,6 +1128,16 @@ export function HomeDashboard({
                   guardedProfile?.();
                 }}
                 allowFutureStart={false}
+                deload={
+                  saveDeloadWeek
+                    ? {
+                        plans: deloadWeeks,
+                        activeWorkout,
+                        busy: Boolean(busy),
+                        save: saveDeloadWeek,
+                      }
+                    : undefined
+                }
               />
             </AppScrollView>
           </ScreenModal>

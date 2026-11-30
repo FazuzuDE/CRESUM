@@ -1,4 +1,18 @@
 export default {
+  'deload.title': 'হালকা প্রশিক্ষণের সপ্তাহ',
+  'deload.reason': 'সেরে ওঠার জন্য সাময়িকভাবে প্রশিক্ষণের পরিমাণ কমান।',
+  'deload.previous': 'আগের সপ্তাহ',
+  'deload.next': 'পরের সপ্তাহ',
+  'deload.sets': 'ওয়ার্কিং সেট',
+  'deload.load': 'নির্ধারিত ওজন',
+  'deload.empty': 'এই সপ্তাহে লক্ষ্য বদলানো যায় এমন কোনো আসন্ন ব্যায়াম নেই।',
+  'deload.invalid': 'ওয়ার্কিং সেটের সংখ্যা বা নির্ধারিত ওজন কম দিন।',
+  'deload.conflict':
+    'কিছু লক্ষ্য বদলেছে। সেগুলোর জন্য প্রোগ্রামের বর্তমান লক্ষ্য প্রযোজ্য হবে।',
+  'deload.remove': 'হালকা প্রশিক্ষণের পরিকল্পনা সরান',
+  'deload.removeConfirm':
+    'নিশ্চিত করতে আবার «হালকা প্রশিক্ষণের পরিকল্পনা সরান» চাপুন।',
+  'deload.ordinary': 'প্রোগ্রামের স্বাভাবিক লক্ষ্য',
   'technique.image': '{{name}}: {{phase}}',
   'templates.deleteTitle': 'ওয়ার্কআউট মুছবেন?',
   'templates.deleteMessage':

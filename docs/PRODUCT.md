@@ -28,6 +28,15 @@ protocol v3, the app restores set types from the cloud and retries previously
 blocked uploads with their original operation IDs. Older clients can still
 sync unclassified history and must update when a response contains typed sets.
 
+## Deload weeks
+
+Open the assigned program schedule to plan a current or future deload week.
+Review the ordinary targets and enter fewer working sets or a lower explicit
+planned weight. The next ordinary week uses the underlying program again.
+The workout captures the applied adjustments when it starts, and History shows
+the completed sets under a deload label. Full local backup includes the plan
+and captured metadata. The existing cloud history flow syncs the actual sets.
+
 ## Gym profiles
 
 Profile → Workouts → Gyms stores optional local gym profiles with a name,

@@ -1,4 +1,16 @@
 export default {
+  'deload.title': '減量週',
+  'deload.reason': '暫時減少訓練量以便恢復。',
+  'deload.previous': '上一週',
+  'deload.next': '下一週',
+  'deload.sets': '正式組',
+  'deload.load': '計畫重量',
+  'deload.empty': '本週接下來沒有可調整目標的動作。',
+  'deload.invalid': '請輸入較少的正式組數或較輕的計畫重量。',
+  'deload.conflict': '部分目標已變更。相關動作將採用目前的計畫目標。',
+  'deload.remove': '刪除減量計畫',
+  'deload.removeConfirm': '再次點選「刪除減量計畫」進行確認。',
+  'deload.ordinary': '一般計畫目標',
   'technique.image': '{{name}}：{{phase}}',
   'templates.deleteTitle': '刪除訓練？',
   'templates.deleteMessage':

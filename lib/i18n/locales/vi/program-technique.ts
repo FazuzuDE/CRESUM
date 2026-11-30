@@ -1,4 +1,17 @@
 export default {
+  'deload.title': 'Tuần giảm tải',
+  'deload.reason': 'Tạm giảm khối lượng tập để phục hồi.',
+  'deload.previous': 'Tuần trước',
+  'deload.next': 'Tuần tiếp theo',
+  'deload.sets': 'Hiệp chính',
+  'deload.load': 'Mức tạ theo kế hoạch',
+  'deload.empty': 'Tuần này không còn bài tập nào có mục tiêu điều chỉnh được.',
+  'deload.invalid': 'Nhập ít hiệp chính hơn hoặc mức tạ thấp hơn.',
+  'deload.conflict':
+    'Một số mục tiêu đã thay đổi. Các mục tiêu hiện tại của chương trình sẽ được áp dụng cho những bài đó.',
+  'deload.remove': 'Xóa kế hoạch giảm tải',
+  'deload.removeConfirm': 'Nhấn lại «Xóa kế hoạch giảm tải» để xác nhận.',
+  'deload.ordinary': 'Mục tiêu thông thường của chương trình',
   'technique.image': '{{name}}: {{phase}}',
   'templates.deleteTitle': 'Xóa buổi tập?',
   'templates.deleteMessage':

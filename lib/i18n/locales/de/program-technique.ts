@@ -1,4 +1,19 @@
 export default {
+  'deload.title': 'Entlastungswoche',
+  'deload.reason': 'Reduziere den Trainingsumfang vorübergehend zur Erholung.',
+  'deload.previous': 'Vorherige Woche',
+  'deload.next': 'Nächste Woche',
+  'deload.sets': 'Arbeitssätze',
+  'deload.load': 'Geplantes Gewicht',
+  'deload.empty': 'Diese Woche stehen keine Übungen mit anpassbaren Zielen an.',
+  'deload.invalid':
+    'Gib weniger Arbeitssätze oder ein geringeres Plangewicht ein.',
+  'deload.conflict':
+    'Einige Ziele haben sich geändert. Für sie gelten die aktuellen Programmziele.',
+  'deload.remove': 'Entlastungsplan entfernen',
+  'deload.removeConfirm':
+    'Tippe zur Bestätigung erneut auf „Entlastungsplan entfernen“.',
+  'deload.ordinary': 'Reguläre Programmziele',
   'technique.image': '{{name}}: {{phase}}',
   'templates.deleteTitle': 'Training löschen?',
   'templates.deleteMessage':

@@ -1,4 +1,17 @@
 export default {
+  'deload.title': '디로드 주간',
+  'deload.reason': '회복을 위해 운동량을 일시적으로 줄입니다.',
+  'deload.previous': '이전 주',
+  'deload.next': '다음 주',
+  'deload.sets': '본 세트',
+  'deload.load': '계획 중량',
+  'deload.empty': '이번 주에 목표를 조정할 수 있는 예정 운동이 없습니다.',
+  'deload.invalid': '본 세트 수를 줄이거나 계획 중량을 낮춰 입력하세요.',
+  'deload.conflict':
+    '일부 목표가 변경되었습니다. 해당 운동에는 현재 프로그램 목표가 적용됩니다.',
+  'deload.remove': '디로드 계획 삭제',
+  'deload.removeConfirm': '확인하려면 ‘디로드 계획 삭제’를 다시 누르세요.',
+  'deload.ordinary': '일반 프로그램 목표',
   'technique.image': '{{name}}: {{phase}}',
   'templates.deleteTitle': '운동을 삭제할까요?',
   'templates.deleteMessage':

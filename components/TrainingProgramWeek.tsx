@@ -1,3 +1,5 @@
+import { DeloadWeekEditor } from './DeloadWeekEditor';
+import { deloadWeekFor, type DeloadWeek } from '@/lib/training-programs/deload';
 import { createThemedStyles } from '@/components/AppThemeProvider';
 import { LocalizedText as Text } from '@/components/LayoutDirection';
 import { useState } from 'react';
@@ -25,6 +27,12 @@ type Props = {
   now: number;
   onStart: (slot: ProjectedProgramSlot, template: WorkoutTemplate) => void;
   onManage?: () => void;
+  deload?: {
+    plans?: readonly DeloadWeek[];
+    activeWorkout: WorkoutSession | null;
+    busy: boolean;
+    save: (week: DeloadWeek) => Promise<boolean>;
+  };
   onStartUnscheduled?: (template: WorkoutTemplate) => void;
 };
 export function TrainingProgramWeek({
@@ -37,6 +45,7 @@ export function TrainingProgramWeek({
   allowFutureStart = true,
   onManage,
   onStartUnscheduled,
+  deload,
 }: Props) {
   const s = useStyles();
   const { t, locale } = useLocalization();
@@ -133,6 +142,9 @@ export function TrainingProgramWeek({
         );
       })}
       <Text style={s.meta}>{t('plan.recovery')}</Text>
+      {deloadWeekFor(deload?.plans, assignment.id, week.weekIndex) ? (
+        <Text style={s.name}>{t('deload.title')}</Text>
+      ) : null}
       {assignment.reducedFirstSession && week.weekIndex === 0 ? (
         <Text style={s.meta}>{t('plan.reduced')}</Text>
       ) : null}
@@ -175,6 +187,19 @@ export function TrainingProgramWeek({
         />
       ) : null}
       {active ? <Text style={s.meta}>{t('plan.resume')}</Text> : null}
+      {deload ? (
+        <DeloadWeekEditor
+          key={assignment.id}
+          assignment={assignment}
+          history={history}
+          activeWorkout={deload.activeWorkout}
+          templates={templates}
+          today={localDate(new Date(now))}
+          busy={deload.busy}
+          plans={deload.plans}
+          onSave={deload.save}
+        />
+      ) : null}
       {!week.nextSlot ? <Text style={s.name}>{t('plan.complete')}</Text> : null}
       {unavailable && onManage ? (
         <AppButton title={t('plan.manage')} secondary onPress={onManage} />

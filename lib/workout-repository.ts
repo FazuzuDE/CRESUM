@@ -1,3 +1,4 @@
+import { isDeloadWeek } from './training-programs/deload';
 import { validPlanOrigin } from './workout-sharing/import';
 import { validLocalDate } from './training-programs/assignment';
 import type { ProgramSlotContext } from './workout-model';
@@ -150,6 +151,12 @@ function session(
     )
       return invalid();
   }
+  const deload = value.deload;
+  if (
+    deload !== undefined &&
+    (!isDeloadWeek(deload) || deload.sessions.length !== 1)
+  )
+    return invalid();
   const gym = value.gym;
   if (gym !== undefined && !isGymProfile(gym)) return invalid();
   const startedAt = value.startedAt;
@@ -318,6 +325,7 @@ function session(
   return {
     id: value.id,
     ...(gym === undefined ? {} : { gym }),
+    ...(deload === undefined ? {} : { deload }),
     ...(value.programSlot === undefined
       ? {}
       : { programSlot: { ...(value.programSlot as ProgramSlotContext) } }),
@@ -380,6 +388,18 @@ function normalize(value: unknown, legacy = false): WorkoutState {
     !Array.isArray(value.templates)
   )
     return invalid();
+  const deloadWeeks = value.deloadWeeks;
+  if (
+    deloadWeeks !== undefined &&
+    (!Array.isArray(deloadWeeks) ||
+      !deloadWeeks.every(isDeloadWeek) ||
+      new Set(
+        deloadWeeks.map(({ assignmentId, weekIndex }) =>
+          JSON.stringify([assignmentId, weekIndex]),
+        ),
+      ).size !== deloadWeeks.length)
+  )
+    return invalid();
   const gyms = value.gyms;
   if (gyms !== undefined && !isGymProfiles(gyms)) return invalid();
   const history = value.history.map((item) => session(item, 'history', legacy));
@@ -405,6 +425,7 @@ function normalize(value: unknown, legacy = false): WorkoutState {
   return {
     schemaVersion: 1,
     ...(gyms === undefined ? {} : { gyms }),
+    ...(deloadWeeks === undefined ? {} : { deloadWeeks }),
     ...(value.programInstallations === undefined
       ? {}
       : {

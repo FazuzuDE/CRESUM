@@ -1,5 +1,13 @@
 # CRESUM Decision Log
 
+## 2026-11-30 — Manual deload week
+
+The owner approved implementing the [deload specification](COMPETITIVE_ROADMAP.md#p1--deload).
+Use the existing program week, an explicit confirmation and editable working-set
+targets. Lower weight only when the program prescribes a supported load.
+Capture the applied changes at start and return to the underlying program after
+the chosen week. Keep the plan and snapshot in local backups.
+
 ## 2026-11-30 — Local gym profiles
 
 Gym selection is optional and applies when a new workout starts. Save

@@ -1,4 +1,19 @@
 export default {
+  'deload.title': 'Kevennysviikko',
+  'deload.reason': 'Vähennä harjoitusmäärää tilapäisesti palautumista varten.',
+  'deload.previous': 'Edellinen viikko',
+  'deload.next': 'Seuraava viikko',
+  'deload.sets': 'Työsarjat',
+  'deload.load': 'Suunniteltu paino',
+  'deload.empty':
+    'Tällä viikolla ei ole tulossa liikkeitä, joiden tavoitteita voi muuttaa.',
+  'deload.invalid': 'Anna vähemmän työsarjoja tai pienempi suunniteltu paino.',
+  'deload.conflict':
+    'Osa tavoitteista on muuttunut. Niihin sovelletaan ohjelman nykyisiä tavoitteita.',
+  'deload.remove': 'Poista kevennyssuunnitelma',
+  'deload.removeConfirm':
+    'Vahvista napauttamalla uudelleen ”Poista kevennyssuunnitelma”.',
+  'deload.ordinary': 'Ohjelman normaalit tavoitteet',
   'technique.image': '{{name}}: {{phase}}',
   'templates.deleteTitle': 'Poistetaanko treeni?',
   'templates.deleteMessage':

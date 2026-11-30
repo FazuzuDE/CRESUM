@@ -1,4 +1,21 @@
 export default {
+  'deload.title': 'Semaine de décharge',
+  'deload.reason':
+    'Réduisez temporairement le volume d’entraînement pour récupérer.',
+  'deload.previous': 'Semaine précédente',
+  'deload.next': 'Semaine suivante',
+  'deload.sets': 'Séries de travail',
+  'deload.load': 'Charge prévue',
+  'deload.empty':
+    'Aucun exercice à venir avec des objectifs ajustables cette semaine.',
+  'deload.invalid':
+    'Saisissez moins de séries de travail ou une charge plus légère.',
+  'deload.conflict':
+    'Certains objectifs ont changé. Les objectifs actuels du programme s’appliqueront.',
+  'deload.remove': 'Supprimer le plan de décharge',
+  'deload.removeConfirm':
+    'Touchez de nouveau « Supprimer le plan de décharge » pour confirmer.',
+  'deload.ordinary': 'Objectifs habituels du programme',
   'technique.image': '{{name}} : {{phase}}',
   'templates.deleteTitle': 'Supprimer l’entraînement ?',
   'templates.deleteMessage':

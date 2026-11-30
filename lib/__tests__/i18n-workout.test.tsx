@@ -10,6 +10,10 @@ import App from '../../app/index';
 import { Workout } from '../../components/Workout';
 import { SetEntrySheet } from '../../components/SetEntrySheet';
 import { AppButton } from '../../components/AppButton';
+import { LocalizedTextInput } from '../../components/LayoutDirection';
+import { TrainingProgramWeek } from '../../components/TrainingProgramWeek';
+import { ProgramRepository } from '../training-programs/repository';
+import { GlassDialog } from '../../components/GlassDialog';
 import { Confirmation } from '../../components/Confirmation';
 import { LocalizationProvider } from '../../components/LocalizationProvider';
 import { LocaleStore } from '../i18n/preference-store';
@@ -275,4 +279,102 @@ it('keeps a real editor draft and rest deadline across language switches, then f
   expect(data.history[0].id).toBe(sessionId);
   expect(data.history[0].exercises[0].name).toBe('Barbell Bench Press');
   expect(data.activeWorkout).toBeNull();
+});
+
+it('plans deload in the schedule and shares confirmation between Home and program starts', async () => {
+  jest.useFakeTimers().setSystemTime(new Date(2026, 10, 30, 12));
+  try {
+    await AsyncStorage.clear();
+    await completeOnboardingForTest();
+    const assignment = makeAssignment(
+      selectProgram('get_stronger', 'beginner')!,
+      'deload-screen',
+      '2026-11-30',
+    );
+    await new ProgramRepository(AsyncStorage).save({
+      version: 1,
+      assignment,
+      pending: null,
+    });
+    await AsyncStorage.setItem(
+      STATE_KEY,
+      JSON.stringify({
+        schemaVersion: 1,
+        history: [],
+        activeWorkout: null,
+        templates: [...defaultTemplates, ...assignment.templates],
+        programInstallations: [assignment.id],
+      }),
+    );
+    const locale = new LocaleStore(
+      { getItem: async () => null, setItem: async () => {} },
+      () => ['en'],
+    );
+    await act(async () => {
+      mounted = create(
+        <LocalizationProvider store={locale}>
+          <App />
+        </LocalizationProvider>,
+      );
+    });
+    const view = mounted!;
+    const button = (title: string) =>
+      view.root
+        .findAllByType(AppButton)
+        .find(
+          (node: { props: { title: string } }) => node.props.title === title,
+        );
+    const press = (title: string) =>
+      act(async () => button(title).props.onPress());
+    const plannedStart = () =>
+      view.root
+        .findByType(TrainingProgramWeek)
+        .findAllByType(AppButton)
+        .find((node: { props: { title: string } }) =>
+          node.props.title.startsWith('Start planned workout'),
+        );
+
+    await press('Weekly schedule');
+    await press('Deload week');
+    const firstSets = view.root.findAllByType(LocalizedTextInput)[0];
+    expect(Number(firstSets.props.placeholder)).toBeGreaterThan(1);
+    act(() => firstSets.props.onChangeText('0'));
+    expect(button('Save changes').props.disabled).toBe(true);
+    act(() => firstSets.props.onChangeText('1'));
+    await press('Save changes');
+    expect(
+      JSON.parse((await AsyncStorage.getItem(STATE_KEY))!).deloadWeeks[0]
+        .weekIndex,
+    ).toBe(0);
+
+    await act(async () => plannedStart().props.onPress());
+    expect(JSON.stringify(view.toJSON())).toContain('→ 1');
+    await press('Cancel');
+
+    const homeStart = view.root
+      .findByType(HomeDashboard)
+      .findAllByType(AppButton)
+      .find((node: { props: { title: string } }) =>
+        node.props.title.startsWith('Start '),
+      );
+    await act(async () => homeStart.props.onPress());
+    expect(JSON.stringify(view.toJSON())).toContain('→ 1');
+    const confirmation = view.root
+      .findAllByType(GlassDialog)
+      .flatMap((dialog: ReturnType<typeof create>['root']) =>
+        dialog.findAllByType(AppButton),
+      )
+      .find(
+        (node: { props: { title: string } }) =>
+          node.props.title === 'Start Workout',
+      );
+    await act(async () => confirmation.props.onPress());
+    const session = view.root.findByType(Workout).props.session;
+    expect(session.deload.weekIndex).toBe(0);
+    expect(session.exercises[0].sets).toHaveLength(1);
+  } finally {
+    if (mounted) act(() => mounted!.unmount());
+    mounted = undefined;
+    jest.useRealTimers();
+  }
 });

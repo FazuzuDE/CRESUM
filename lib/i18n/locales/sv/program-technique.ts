@@ -1,4 +1,18 @@
 export default {
+  'deload.title': 'Avlastningsvecka',
+  'deload.reason': 'Minska träningsvolymen tillfälligt för att återhämta dig.',
+  'deload.previous': 'Föregående vecka',
+  'deload.next': 'Nästa vecka',
+  'deload.sets': 'Arbetsset',
+  'deload.load': 'Planerad vikt',
+  'deload.empty': 'Inga kommande övningar med justerbara mål den här veckan.',
+  'deload.invalid': 'Ange färre arbetsset eller en lägre planerad vikt.',
+  'deload.conflict':
+    'Vissa mål har ändrats. Programmets aktuella mål gäller för dem.',
+  'deload.remove': 'Ta bort avlastningsplanen',
+  'deload.removeConfirm':
+    'Tryck på ”Ta bort avlastningsplanen” igen för att bekräfta.',
+  'deload.ordinary': 'Ordinarie programmål',
   'technique.image': '{{name}}: {{phase}}',
   'templates.deleteTitle': 'Ta bort träningspasset?',
   'templates.deleteMessage':
