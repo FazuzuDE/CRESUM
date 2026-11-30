@@ -11,10 +11,12 @@ export function MuscleSegments<T extends string>({
   options,
   value,
   onChange,
+  largeText,
 }: {
   options: Record<T, string>;
   value: NoInfer<T>;
   onChange: (value: T) => void;
+  largeText?: boolean;
 }) {
   return (
     <SegmentedControl
@@ -23,6 +25,7 @@ export function MuscleSegments<T extends string>({
       )}
       value={value}
       onChange={onChange}
+      largeText={largeText}
     />
   );
 }
@@ -72,5 +75,5 @@ const useStyles = createThemedStyles((colors) => ({
     justifyContent: 'space-between',
     gap: spacing.xs,
   },
-  link: { ...typography.subheadline, color: colors.primary, flexShrink: 1 },
+  link: { ...typography.body, color: colors.primary, flexShrink: 1 },
 }));

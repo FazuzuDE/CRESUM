@@ -63,11 +63,13 @@ export function MuscleMap({
   height = muscleMapPresentation.height,
   fullWidth = false,
   focusHips = false,
+  largeLabels = false,
   ...data
 }: MuscleMapData & {
   height?: number;
   fullWidth?: boolean;
   focusHips?: boolean;
+  largeLabels?: boolean;
 }) {
   const s = useStyles();
   const { t } = useLocalization();
@@ -94,7 +96,10 @@ export function MuscleMap({
       )}
       <View testID="muscle-view-labels" style={s.row}>
         {views.map((view) => (
-          <Text key={view} style={s.label}>
+          <Text
+            key={view}
+            style={[s.label, largeLabels && typography.subheadline]}
+          >
             {t(view === 'front' ? 'muscle.front' : 'muscle.back')}
           </Text>
         ))}

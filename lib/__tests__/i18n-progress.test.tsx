@@ -1,6 +1,5 @@
 import { Modal, Text, TextInput } from 'react-native';
 import { MuscleProgress } from '../../components/MuscleProgress';
-import { MuscleSegments } from '../../components/MusclePageControls';
 import { MuscleMap } from '../../components/MuscleMap';
 import { ExerciseStatistics } from '../../components/ExerciseStatistics';
 import { ExercisePerformance } from '../../components/ExercisePerformance';
@@ -314,12 +313,18 @@ it('keeps the overview period and stored records when switching sections and lan
     expect(ui.text()).toContain('Объём и расчётные силовые рекорды');
     await ui.press('Период прогресса 3М');
     expect(ui.view.root.findByType(TrainingVolume).props.period).toBe('3M');
-    await ui.button('Мышцы');
+    await ui.press('Мышцы');
     await act(async () => {
       await ui.locale.select('fr');
     });
     await act(async () =>
-      ui.view.root.findAllByType(MuscleSegments)[0].props.onChange('overview'),
+      ui.view.root
+        .findAll(isPressable)
+        .find(
+          (n: { props: { testID?: string } }) =>
+            n.props.testID === 'progress-muscle-back',
+        )!
+        .props.onPress(),
     );
     expect(ui.view.root.findByType(TrainingVolume).props.period).toBe('3M');
     expect(ui.text()).toContain('Volume et records de force estimés');

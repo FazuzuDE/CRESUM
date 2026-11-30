@@ -20,6 +20,7 @@ export function RetainedProgressPane({
       ]}
       pointerEvents={active ? 'auto' : 'none'}
       accessibilityElementsHidden={!active}
+      aria-hidden={!active}
       importantForAccessibility={active ? 'auto' : 'no-hide-descendants'}
     >
       {children}

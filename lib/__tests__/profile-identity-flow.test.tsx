@@ -435,7 +435,15 @@ it('returns every reselected tab to its root while retaining the muscle map', as
     expect(button(view, 'Personalization')).toBeDefined();
 
     press('progress');
-    act(() => button(view, 'Muscles').props.onPress());
+    act(() =>
+      view.root
+        .findAll(isPressable)
+        .find(
+          (node: { props: { accessibilityLabel?: string } }) =>
+            node.props.accessibilityLabel === 'Muscles',
+        )!
+        .props.onPress(),
+    );
     const map = view.root.findByType(MuscleProgress);
     expect(map.props.active).toBe(true);
     act(() => button(view, 'Find exercises').props.onPress());
@@ -450,7 +458,15 @@ it('returns every reselected tab to its root while retaining the muscle map', as
     expect(map.props.active).toBe(false);
     expect(view.root.findByType(ProgressScrollView)).not.toBe(overview);
     expect(view.root.findByType(MuscleProgress)).toBe(map);
-    act(() => button(view, 'Muscles').props.onPress());
+    act(() =>
+      view.root
+        .findAll(isPressable)
+        .find(
+          (node: { props: { accessibilityLabel?: string } }) =>
+            node.props.accessibilityLabel === 'Muscles',
+        )!
+        .props.onPress(),
+    );
     expect(map.props.active).toBe(true);
     expect(view.root.findAllByType(MuscleExerciseDiscovery)).toHaveLength(0);
   } finally {

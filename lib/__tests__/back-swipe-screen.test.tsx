@@ -354,10 +354,11 @@ it('gives an enabled horizontal scroller priority inside its own fixed header', 
 });
 
 it('returns from muscle results to selection and then to the map', () => {
+  const onOverview = jest.fn();
   let view: ReturnType<typeof create>;
   act(() => {
     view = create(
-      <MuscleProgress history={[]} now={0} onOverview={jest.fn()} />,
+      <MuscleProgress history={[]} now={0} onOverview={onOverview} />,
     );
   });
   const press = (title: string) =>
@@ -379,10 +380,10 @@ it('returns from muscle results to selection and then to the map', () => {
     expect.objectContaining({ id: 'chest' }),
   ]);
   swipe(gestures(view).find((gesture: PanGesture) => gesture.config.enabled));
-  expect(
-    gestures(view).some((gesture: PanGesture) => gesture.config.enabled),
-  ).toBe(false);
   expect(view.root.findByType(MuscleMap)).toBeDefined();
+  expect(onOverview).not.toHaveBeenCalled();
+  swipe(gestures(view).find((gesture: PanGesture) => gesture.config.enabled));
+  expect(onOverview).toHaveBeenCalledTimes(1);
   act(() => view.unmount());
 });
 
