@@ -387,13 +387,92 @@ this slice. Physical iOS and Android acceptance is pending.
 
 ### P1 — Deload
 
-Extend P1.1 RIR/RPE, double progression and return-after-break recommendations.
-Offer an optional temporary reduction in load and/or working-set count while
-preserving the underlying program targets. Show the reason and editable
-proposal; never silently change actual logs. Distinguish planned deload from
-missed training and ordinary progression. Define evidence-based thresholds,
-duration and return rules before implementation; no fixed percentages approved.
-Test manual overrides, missing feedback, interrupted weeks and history.
+Proposed first release: an explicitly planned reduction for one week of an
+assigned strength program. The [schedule projector](../lib/training-programs/schedule.ts)
+already identifies the program week and slots using the assignment and local
+calendar dates. The [workout store](../lib/workout-store.ts) already starts an
+active session with the selected slot, and records actual sets independently
+of the prescription. Extend those entry points so Home and the program screen
+use the same approved adjustments.
+
+#### Activation and duration
+
+- Offer an optional action to plan a deload for a specific current or future
+  week of the active assignment. Show the week dates, affected sessions and
+  reason for reduced training stress. The user explicitly confirms or
+  dismisses the plan. Selecting a week is a scheduling choice.
+- Volume reduction is the starting option. Let the user reduce the number of
+  working sets and optionally lower an explicit planned weight. Show each
+  authored target beside the editable adjustment. A changed working-set
+  target must be a positive integer below the baseline. Compare planned
+  weights in the existing stored unit and accept only supported nonnegative
+  values below a known baseline. Preserve warm-up sets, rep targets and rest
+  settings. When a weight or working-set baseline is unavailable, leave that
+  dimension unchanged. Apply only to eligible repetitions-based strength
+  exercises with an unambiguous working prescription.
+- Require at least one confirmed reduction. Leave timed/cardio work unchanged.
+  Preserve exercise identities, superset/attachment order and required set
+  invariants. If a change would break group structure or cannot be mapped
+  unambiguously to a revised prescription, show the conflict before start
+  and keep the affected baseline until the user reviews it.
+- Use the assignment-relative week index and its existing seven local
+  calendar days. The plan applies to eligible scheduled starts in that week.
+  Keep the normal schedule and slot completion rules. Missed slots stay
+  missed. Discarding a workout or training on fewer days does not extend the plan.
+
+#### Start, return and history
+
+- Apply the temporary target when the scheduled session starts, without
+  editing the program definition, assignment or saved templates. Capture the
+  planned deload context alongside the workout for recovery and History.
+  A finish after the week boundary still belongs to the captured workout.
+  Edits or cancellation apply to unstarted sessions. Confirmation failures
+  retain the draft and leave the previous durable plan available.
+- Return to the underlying target for the next scheduled week. Show the
+  ordinary target for review before start and preserve explicit manual set
+  edits. If the user wants another reduced week, require a new explicit plan.
+  Missing feedback leaves recovery status unknown. An interrupted deload has
+  the same calendar boundary as a completed one.
+- History identifies planned deload sessions and reports actual completed
+  working sets and loads. Those sets remain valid for factual History and
+  volume. Exclude them from any future ordinary double-progression inputs
+  and keep their targets distinct from missed work or a return after a break.
+  Include the plan and captured workout context in full local backups.
+  Keep deload metadata device-local in the first release. Verify cloud
+  history merging preserves local context and continues to sync performed sets.
+
+#### Evidence and recommendation boundary
+
+The international Delphi consensus supports reducing training volume. It
+describes several ways to do so and did not establish a standardized
+dose or schedule. A randomized trial tested one week of complete training
+cessation during a nine-week program and did not test continuing training
+with reduced sets or load. These sources support the direction of an
+optional reduction. They do not establish universal trigger thresholds,
+load percentages or readiness criteria.
+
+- Bell et al., _Sports Medicine - Open_ (2023),
+  [Delphi consensus](https://doi.org/10.1186/s40798-023-00633-0).
+- Coleman et al., _PeerJ_ (2024),
+  [one-week training cessation trial](https://doi.org/10.7717/peerj.16777).
+
+Activation in the first release is user-confirmed. Automatic proposals based
+on perceived effort or performance await shipped P1.1 inputs and evidence
+for validated decision thresholds. Any later proposal must explain its
+basis in comparable working-set data. Missing RIR/RPE, missed sessions and
+a single low-performance session are insufficient to trigger it.
+
+#### Acceptance
+
+Verify selection, edit, cancel and save retry. Compare the same projected
+program slot from Home and the program screen. Test no eligible baseline,
+explicit load edits in kg/lb, missed sessions, a resumed workout across a
+week boundary, and confirmation before a second deload week. Reopen after
+process death. Verify the next ordinary target, accurate History, backup
+round-trip, legacy reads and cloud merge. Confirm that a reduced target
+never rewrites completed sets or creates an artificial progression signal.
+Use the existing review controls and verify localized copy, screen readers
+and large text on both mobile platforms.
 
 ### P1 — Session effort
 
