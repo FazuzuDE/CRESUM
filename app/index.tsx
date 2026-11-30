@@ -109,6 +109,8 @@ import {
   TabScene,
   useTabNavigation,
 } from '@/components/TabContentMotion';
+import { ProgressMusclePane } from '@/components/ProgressMusclePane';
+import { SegmentedControl } from '@/components/SegmentedControl';
 import { RetainedProgressPane } from '@/components/RetainedProgressPane';
 import { BodyWeightRepository, type BodyWeightEntry } from '@/lib/body-weight';
 import { workoutRecap } from '@/lib/workout-recap';
@@ -216,7 +218,7 @@ function Stats({
   const musclesVisible = visible && section === 'muscles';
   return (
     <View style={s.progressPane}>
-      <RetainedProgressPane active={section === 'overview'}>
+      <RetainedProgressPane active={section === 'overview'} behind>
         <ProgressScrollView
           key={overviewKey}
           contentContainerStyle={[s.content, s.progressContent]}
@@ -236,24 +238,15 @@ function Stats({
                       </Text>
                     </View>
                   </View>
-                  <View
-                    style={{
-                      flexDirection: 'row',
-                      flexWrap: 'wrap',
-                      gap: spacing.xs,
-                    }}
-                  >
-                    <AppButton
-                      title={t('progress.overview')}
-                      selected
-                      onPress={() => {}}
-                    />
-                    <AppButton
-                      title={t('progress.muscles')}
-                      secondary
-                      onPress={() => onSectionChange('muscles')}
-                    />
-                  </View>
+                  <SegmentedControl
+                    options={[
+                      { value: 'overview', label: t('progress.overview') },
+                      { value: 'muscles', label: t('progress.muscles') },
+                    ]}
+                    value={section}
+                    onChange={onSectionChange}
+                    largeText
+                  />
                   <View
                     style={s.periods}
                     accessibilityLabel={t('progress.periodGroup')}
@@ -411,7 +404,7 @@ function Stats({
           ]}
         />
       </RetainedProgressPane>
-      <RetainedProgressPane active={musclesVisible}>
+      <ProgressMusclePane open={section === 'muscles'} active={musclesVisible}>
         <MuscleProgress
           active={musclesVisible}
           navigationReset={overviewKey}
@@ -420,7 +413,7 @@ function Stats({
           now={now}
           onOverview={() => onSectionChange('overview')}
         />
-      </RetainedProgressPane>
+      </ProgressMusclePane>
     </View>
   );
 }
@@ -2198,7 +2191,7 @@ function AppContent({
 const useStyles = createThemedStyles((colors) => ({
   root: { flex: 1, backgroundColor: colors.background },
   onboardingRoot: { backgroundColor: colors.surface },
-  progressPane: { flex: 1 },
+  progressPane: { flex: 1, overflow: 'hidden' },
   tabViewport: { flex: 1 },
   content: {
     padding: spacing.md,

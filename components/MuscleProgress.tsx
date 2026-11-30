@@ -1,9 +1,10 @@
 import { useWeightUnits } from './WeightUnitsProvider';
 import { createThemedStyles } from '@/components/AppThemeProvider';
 import { LocalizedText as Text } from '@/components/LayoutDirection';
-import { useCallback, useMemo, useState } from 'react';
-import { StyleSheet, View } from 'react-native';
+import { useCallback, useEffect, useMemo, useState } from 'react';
+import { BackHandler, StyleSheet, View } from 'react-native';
 import { AppButton } from './AppButton';
+import { BackSwipeBoundary } from './BackSwipe';
 import { AppScrollView } from './AppScrollView';
 import { GlassCard } from './GlassCard';
 import { MuscleMap } from './MuscleMap';
@@ -84,6 +85,17 @@ export function MuscleProgress({
         )
       : t(period === '7d' ? 'muscle.lastSeven' : 'muscle.lastFour');
   const closeDiscovery = useCallback(() => setDiscovery(undefined), []);
+  useEffect(() => {
+    if (!active || discover) return;
+    const subscription = BackHandler.addEventListener(
+      'hardwareBackPress',
+      () => {
+        onOverview();
+        return true;
+      },
+    );
+    return () => subscription.remove();
+  }, [active, discover, onOverview]);
   const openDiscovery = (initialMuscle?: MuscleId) =>
     setDiscovery({ navigationReset, initialMuscle });
   function select(id?: MuscleId) {
@@ -206,35 +218,30 @@ export function MuscleProgress({
     </View>
   ) : null;
   return (
-    <View style={s.page}>
+    <BackSwipeBoundary isolate active={active} style={s.page}>
       <RetainedProgressPane
         active={active && !discover}
         behind={active && !!discover}
       >
-        <AppScrollView branded dockAware contentContainerStyle={s.content}>
+        <AppScrollView
+          branded
+          dockAware
+          back={{
+            onPress: onOverview,
+            disabled: !active || !!discover,
+            testID: 'progress-muscle-back',
+          }}
+          contentContainerStyle={s.content}
+        >
           <Text style={s.title} accessibilityRole="header">
-            {t('progress.title')}
+            {t('muscle.map')}
           </Text>
-          <MuscleSegments
-            options={{
-              overview: t('progress.overview'),
-              muscles: t('progress.muscles'),
-            }}
-            value="muscles"
-            onChange={(tab) => {
-              if (tab === 'overview') onOverview();
-            }}
-          />
           <GlassCard style={s.card}>
-            <View style={s.cardHeader}>
-              <Text style={s.heading} accessibilityRole="header">
-                {t('muscle.map')}
-              </Text>
-              <Text style={s.count}>
-                {t('muscle.completed', { count: data.totalSets })}
-              </Text>
-            </View>
+            <Text style={s.count}>
+              {t('muscle.completed', { count: data.totalSets })}
+            </Text>
             <MuscleSegments
+              largeText
               options={{
                 workout: t('muscle.workout'),
                 '7d': t('muscle.seven'),
@@ -254,6 +261,7 @@ export function MuscleProgress({
               regional={data.regional}
               selected={selected}
               onSelect={selectFromMap}
+              largeLabels
             />
             <View style={s.legend}>
               <MuscleRole role="primary" />
@@ -323,7 +331,7 @@ export function MuscleProgress({
           onClose={() => setExample(undefined)}
         />
       ) : null}
-    </View>
+    </BackSwipeBoundary>
   );
 }
 const useStyles = createThemedStyles((colors) => ({
@@ -332,17 +340,11 @@ const useStyles = createThemedStyles((colors) => ({
   title: { ...typography.largeTitle, color: colors.textPrimary },
   heading: { ...typography.headline, color: colors.textPrimary },
   body: { ...typography.subheadline, color: colors.textSecondary },
-  note: { ...typography.footnote, color: colors.textSecondary },
+  note: { ...typography.subheadline, color: colors.textSecondary },
   card: { gap: spacing.sm },
-  cardHeader: {
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    alignItems: 'center',
-    justifyContent: 'space-between',
-    gap: spacing.xs,
-  },
   count: {
-    ...typography.caption,
+    ...typography.subheadline,
+    alignSelf: 'flex-start',
     color: colors.textSecondary,
     backgroundColor: colors.surfaceSubtle,
     paddingHorizontal: spacing.xs,

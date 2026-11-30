@@ -12,12 +12,14 @@ export function SegmentedControl<T extends string>({
   onChange,
   disabled,
   accessibilityLabel,
+  largeText = false,
 }: {
   options: readonly Option<T>[];
   value: T;
   onChange: (value: T) => void;
   disabled?: boolean;
   accessibilityLabel?: string;
+  largeText?: boolean;
 }) {
   const s = useStyles();
   const colors = useAppColors();
@@ -43,7 +45,13 @@ export function SegmentedControl<T extends string>({
             onPress={() => onChange(item.value)}
             style={s.option}
           >
-            <Text style={[s.label, item.value === value && s.active]}>
+            <Text
+              style={[
+                s.label,
+                largeText && s.largeText,
+                item.value === value && s.active,
+              ]}
+            >
               {item.label}
             </Text>
           </Pressable>
@@ -72,5 +80,6 @@ const useStyles = createThemedStyles((colors) => ({
     color: colors.textSecondary,
     textAlign: 'center',
   },
+  largeText: { ...typography.headline },
   active: { color: colors.primary, fontWeight: '600' },
 }));

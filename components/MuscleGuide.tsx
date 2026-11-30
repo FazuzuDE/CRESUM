@@ -82,6 +82,10 @@ const useStyles = createThemedStyles((colors) => ({
   roleBlock: { gap: spacing.xxs },
   role: { flexDirection: 'row', alignItems: 'center', gap: spacing.xs },
   dot: { width: spacing.xs, height: spacing.xs, borderRadius: spacing.xs },
-  note: { ...typography.footnote, color: colors.textSecondary, flexShrink: 1 },
+  note: {
+    ...typography.subheadline,
+    color: colors.textSecondary,
+    flexShrink: 1,
+  },
   copy: { ...typography.subheadline, color: colors.textSecondary },
 }));

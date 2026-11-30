@@ -1701,6 +1701,15 @@ remains 13 / 18 semibold textPrimary. Blue identifies actions, selection and
 the existing active estimated-value emphasis; it does not color metadata.
 All type still follows native font scaling and wrapping.
 
+### Progress muscle map navigation
+
+Progress Overview owns the enlarged Overview / Muscles segmented control.
+Muscles opens a dedicated page that slides up over Overview and uses the shared
+branded Back control; closing reverses the transition, while reduced motion skips
+it. Retain the Overview period and scroll position and the muscle period.
+Keep only the time-period switch inside the map, with enlarged labels, set count,
+legend and disclosure links. Do not change the anatomy or highlights.
+
 ### Progress comparison and chart readability — 2026-10-10
 
 Place the recorded-volume difference to the right of the large total, using a

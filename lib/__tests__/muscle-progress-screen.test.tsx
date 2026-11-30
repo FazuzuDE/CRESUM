@@ -1,5 +1,6 @@
 import { Modal, Text } from 'react-native';
 import { MuscleProgress } from '../../components/MuscleProgress';
+import { MuscleExerciseDiscovery } from '../../components/MuscleExerciseDiscovery';
 import { MuscleGuide } from '../../components/MuscleGuide';
 import { MuscleMap } from '../../components/MuscleMap';
 import { AppButton } from '../../components/AppButton';
@@ -71,7 +72,12 @@ it('opens muscle details, shows source sets and closes stale details on period c
           node.props.children === 'Historical bench',
       ),
   ).toBe(true);
-  act(() => view.root.findAllByType(MuscleSegments)[1].props.onChange('4w'));
+  act(() =>
+    view.root
+      .findAllByType(MuscleSegments)
+      .find((n: { props: { value: string } }) => n.props.value === '7d')!
+      .props.onChange('4w'),
+  );
   expect(
     view.root
       .findAllByType(AppButton)
@@ -80,9 +86,14 @@ it('opens muscle details, shows source sets and closes stale details on period c
           button.props.title === 'View completed sets',
       ),
   ).toBe(false);
-  act(() =>
-    view.root.findAllByType(MuscleSegments)[0].props.onChange('overview'),
-  );
+  const back = view.root
+    .findAll(isPressable)
+    .find(
+      (button: { props: { testID?: string } }) =>
+        button.props.testID === 'progress-muscle-back',
+    );
+  expect(back).toBeDefined();
+  act(() => back!.props.onPress());
   expect(onOverview).toHaveBeenCalledTimes(1);
   act(() => view.unmount());
 });
@@ -149,7 +160,12 @@ it('expands an illustrated guide inline without replacing the map or resetting i
       <MuscleProgress history={history} now={now} onOverview={() => {}} />,
     );
   });
-  act(() => view.root.findAllByType(MuscleSegments)[1].props.onChange('4w'));
+  act(() =>
+    view.root
+      .findAllByType(MuscleSegments)
+      .find((n: { props: { value: string } }) => n.props.value === '7d')!
+      .props.onChange('4w'),
+  );
   act(() => view.root.findAllByType(MuscleDisclosure)[0].props.onPress());
   expect(
     view.root.findByType(MuscleGuide).findByType(MuscleMap).props.muscles,
@@ -162,7 +178,7 @@ it('expands an illustrated guide inline without replacing the map or resetting i
   expect(view.root.findAllByType(Modal)).toHaveLength(0);
   act(() => view.root.findAllByType(MuscleDisclosure)[0].props.onPress());
   expect(view.root.findAllByType(MuscleMap)).toHaveLength(1);
-  expect(view.root.findAllByType(MuscleSegments)[1].props.value).toBe('4w');
+  expect(view.root.findByType(MuscleSegments).props.value).toBe('4w');
   act(() => view.unmount());
 });
 
@@ -219,9 +235,9 @@ it('synchronizes map and checkboxes, filters the catalog and retains selection o
       .findAllByType(AppButton)
       .find((n: any) => n.props.title === title);
   const pressable = (label: string) =>
-    view.root.find(
-      (n: any) => isPressable(n) && n.props.accessibilityLabel === label,
-    );
+    view.root
+      .findByType(MuscleExerciseDiscovery)
+      .find((n: any) => isPressable(n) && n.props.accessibilityLabel === label);
   const map = () => view.root.findAllByType(MuscleMap).at(-1);
   const displayed = (value: string) =>
     view.root.findAllByType(Text).some((n: any) => n.props.children === value);

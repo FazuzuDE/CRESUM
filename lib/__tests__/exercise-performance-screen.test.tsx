@@ -6,7 +6,6 @@ import { EstimatedOneRepMaxBars } from '../../components/EstimatedOneRepMaxBars'
 import { ExercisePerformance } from '../../components/ExercisePerformance';
 import { WorkoutHistory } from '../../components/WorkoutHistory';
 import { Dock } from '../../components/Dock';
-import { AppButton } from '../../components/AppButton';
 import { MuscleProgress } from '../../components/MuscleProgress';
 import { MuscleSegments } from '../../components/MusclePageControls';
 import App from '../../app/index';
@@ -92,17 +91,21 @@ it('uses the same Progress period after loading history without filtering the ar
   press(view, 'Progress period ALL');
   expect(view.root.findByType(ExercisePerformance).props.period).toBe('ALL');
   expect(view.root.findByType(WorkoutHistory).props.history).toEqual(history);
-  act(() =>
-    view.root
-      .findAllByType(AppButton)
-      .find(
-        (node: { props: { title: string } }) => node.props.title === 'Muscles',
-      )!
-      .props.onPress(),
-  );
+  press(view, 'Muscles');
   const muscles = view.root.findByType(MuscleProgress);
   expect(muscles.props.history).toEqual(history);
-  const period = () => muscles.findAllByType(MuscleSegments)[1];
+  expect(
+    view.root.findByProps({ testID: 'progress-muscle-pane' }).props
+      .pointerEvents,
+  ).toBe('auto');
+  expect(
+    muscles
+      .findAll(isPressable)
+      .some((node: { props: { accessibilityLabel?: string } }) =>
+        ['Muscles', 'Overview'].includes(node.props.accessibilityLabel ?? ''),
+      ),
+  ).toBe(false);
+  const period = () => muscles.findByType(MuscleSegments);
   act(() => period().props.onChange('4w'));
   act(() => view.root.findByType(Dock).props.onChange('profile'));
   expect(muscles.props.active).toBe(false);
@@ -110,7 +113,17 @@ it('uses the same Progress period after loading history without filtering the ar
   expect(view.root.findByType(MuscleProgress)).toBe(muscles);
   expect(muscles.props.active).toBe(true);
   expect(period().props.value).toBe('4w');
-  act(() => view.root.findByType(MuscleProgress).props.onOverview());
+  const back = muscles
+    .findAll(isPressable)
+    .find(
+      (node: { props: { testID?: string } }) =>
+        node.props.testID === 'progress-muscle-back',
+    );
+  act(() => back!.props.onPress());
+  expect(
+    view.root.findByProps({ testID: 'progress-muscle-pane' }).props
+      .pointerEvents,
+  ).toBe('none');
   expect(view.root.findByType(ExercisePerformance).props.period).toBe('ALL');
   act(() => view.unmount());
 });
