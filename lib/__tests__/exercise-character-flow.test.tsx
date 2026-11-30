@@ -189,6 +189,26 @@ it('chooses female during welcome, keeps it through back and relaunch', async ()
   await act(async () => reopened.unmount());
 });
 
+function expectCharacterHighlight(
+  view: ReturnType<typeof create>,
+  selected: 'male' | 'female',
+) {
+  for (const model of ['male', 'female']) {
+    const half = view.root.findAllByProps({
+      testID: 'exercise-character-visual-state',
+      nativeID: model,
+    })[0];
+    const style = StyleSheet.flatten(half.props.style);
+    if (model === selected) {
+      expect(style.borderWidth).toBe(2);
+      expect(style.backgroundColor).toBeUndefined();
+    } else {
+      expect(style.backgroundColor).toBeDefined();
+      expect(style.borderWidth).toBeUndefined();
+    }
+  }
+}
+
 it('changes the Profile preference without modifying workouts and restores it on restart', async () => {
   await completeOnboardingForTest();
   const active = toggleSet(
@@ -214,16 +234,19 @@ it('changes the Profile preference without modifying workouts and restores it on
   act(() => button(view, 'Exercise character').props.onPress());
   const workouts = await AsyncStorage.getItem(STATE_KEY);
   expect(button(view, 'Male').props.selected).toBe(true);
-  expect(
-    view.root.findAllByProps({ testID: 'exercise-character-preview-male' })
-      .length,
-  ).toBeGreaterThan(0);
+  expectCharacterHighlight(view, 'male');
+  const profileArtwork = view.root
+    .findByType(ExerciseCharacterPicker)
+    .findByType(Image);
+  expect(profileArtwork.props.resizeMode).toBe('contain');
+  expect(StyleSheet.flatten(profileArtwork.props.style)).toMatchObject({
+    width: '100%',
+    height: '100%',
+  });
+
   await act(async () => button(view, 'Female').props.onPress());
   expect(button(view, 'Female').props.selected).toBe(true);
-  expect(
-    view.root.findAllByProps({ testID: 'exercise-character-preview-female' })
-      .length,
-  ).toBeGreaterThan(0);
+  expectCharacterHighlight(view, 'female');
   expect(await AsyncStorage.getItem(STATE_KEY)).toBe(workouts);
   await act(async () => view.unmount());
   const reopened = await mount();
@@ -294,10 +317,7 @@ it('serializes character changes and keeps personalization closed until saving f
     await act(async () => {
       button(view, 'Female').props.onPress();
     });
-    expect(
-      view.root.findAllByProps({ testID: 'exercise-character-preview-female' })
-        .length,
-    ).toBeGreaterThan(0);
+    expectCharacterHighlight(view, 'female');
     expect(button(view, 'Male').props.disabled).toBe(true);
     act(() => backToProfile(view).props.onPress());
     act(() => button(view, 'Local data').props.onPress());

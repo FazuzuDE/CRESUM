@@ -2073,9 +2073,10 @@ available width between symmetric insets that match the function card's text
 padding. Keep the atlas proportions and apply these defaults to every muscle
 detail. Use the function copy for every catalog exercise and equipment variant.
 
-Profile's Exercise character setting shows the selected Male or Female
-portrait using the existing onboarding artwork. The portrait updates when
-the selection is pressed and returns to the saved character if saving fails.
+Profile's Exercise character setting uses the full-length onboarding artwork,
+showing both characters side by side. Keep the chosen figure at full brightness
+with the selected outline; dim only the other half. Update the selection
+visually on press and restore the saved choice if saving fails.
 
 ### Muscle Map visual refinement — 2026-10-17
 

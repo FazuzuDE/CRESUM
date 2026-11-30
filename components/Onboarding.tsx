@@ -440,7 +440,6 @@ export function Onboarding({
         <ExerciseCharacterPicker
           value={state.answers.artworkModel}
           disabled={busy || saving}
-          previews
           onChange={(artworkModel) =>
             change({
               ...state,
