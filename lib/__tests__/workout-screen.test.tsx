@@ -675,3 +675,61 @@ it('scopes Progress by the selected period while keeping the full History archiv
     nowSpy.mockRestore();
   }
 });
+
+it('can cancel a replacement after a logged set and then save it under the performed exercise', async () => {
+  await AsyncStorage.clear();
+  await completeOnboardingForTest();
+  let view: ReturnType<typeof create>;
+  await act(async () => {
+    view = create(<App />);
+  });
+  const button = (title: string) =>
+    view.root
+      .findAllByType(AppButton)
+      .find((node: { props: { title: string } }) => node.props.title === title);
+  const pressable = (label: string) =>
+    view.root
+      .findAll(isPressable)
+      .find(
+        (node: { props: { accessibilityLabel: string } }) =>
+          node.props.accessibilityLabel === label,
+      );
+  await act(async () => {
+    pressable('Start Upper Body').props.onPress();
+  });
+  editWorkoutSet(view, 1, '60', '8');
+  await act(async () => {
+    pressable('Complete set 1').props.onPress();
+  });
+  await act(async () => {
+    button('Replace exercise').props.onPress();
+  });
+  await act(async () => {
+    pressable('Select Dumbbell Bench Press').props.onPress();
+  });
+  await act(async () => {
+    pressable('Cancel').props.onPress();
+  });
+  expect(pressable('Save and replace')).toBeUndefined();
+  expect(
+    view.root.findByType(Workout).props.session.exercises[0].libraryId,
+  ).toBe('barbell-bench-press');
+  await act(async () => {
+    pressable('Select Dumbbell Bench Press').props.onPress();
+  });
+  await act(async () => {
+    pressable('Save and replace').props.onPress();
+  });
+  const { session, history } = view.root.findByType(Workout).props;
+  expect(session.exercises[0]).toMatchObject({
+    libraryId: 'dumbbell-bench-press',
+    alternativeTo: 'barbell-bench-press',
+  });
+  expect(history[0].exercises[0]).toMatchObject({
+    libraryId: 'barbell-bench-press',
+    sets: [{ weight: '60', reps: '8' }],
+  });
+  await act(async () => {
+    view.unmount();
+  });
+});

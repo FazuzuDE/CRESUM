@@ -1,4 +1,10 @@
 export default {
+  'workout.replaceExercise': 'Übung ersetzen',
+  'workout.originalExercise': 'Ursprüngliche Übung: {{name}}',
+  'workout.replaceExerciseWarning':
+    'Speichere die erfassten Sätze vor dem Wechsel im Verlauf oder verwirf sie.',
+  'workout.saveAndReplace': 'Speichern und ersetzen',
+  'workout.discardAndReplace': 'Verwerfen und ersetzen',
   'entry.copyPrevious': 'Vorherigen Satz kopieren',
   'entry.applyIncomplete': 'Auf offene Sätze anwenden',
   'entry.apply': 'Anwenden',

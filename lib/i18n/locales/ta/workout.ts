@@ -1,4 +1,10 @@
 export default {
+  'workout.replaceExercise': 'பயிற்சியை மாற்று',
+  'workout.originalExercise': 'அசல் பயிற்சி: {{name}}',
+  'workout.replaceExerciseWarning':
+    'பயிற்சியை மாற்றும் முன் உள்ளிட்ட செட்களை வரலாற்றில் சேமிக்கவும் அல்லது நீக்கவும்.',
+  'workout.saveAndReplace': 'சேமித்து மாற்று',
+  'workout.discardAndReplace': 'நீக்கி மாற்று',
   'entry.copyPrevious': 'முந்தைய செட்டை நகலெடு',
   'entry.applyIncomplete': 'முடிக்காத செட்களுக்குப் பயன்படுத்து',
   'entry.apply': 'பயன்படுத்து',

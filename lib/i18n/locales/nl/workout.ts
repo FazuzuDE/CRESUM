@@ -1,4 +1,10 @@
 export default {
+  'workout.replaceExercise': 'Oefening vervangen',
+  'workout.originalExercise': 'Oorspronkelijke oefening: {{name}}',
+  'workout.replaceExerciseWarning':
+    'Sla de ingevoerde sets op in je geschiedenis of verwijder ze voordat je wisselt.',
+  'workout.saveAndReplace': 'Opslaan en vervangen',
+  'workout.discardAndReplace': 'Verwijderen en vervangen',
   'entry.copyPrevious': 'Vorige set kopiëren',
   'entry.applyIncomplete': 'Toepassen op onafgeronde sets',
   'entry.apply': 'Toepassen',

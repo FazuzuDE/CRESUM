@@ -14,6 +14,11 @@ Switching dock tabs preserves an open Progress exercise discovery screen.
 Explicitly reselecting Progress returns to its overview and closes that
 discovery screen while keeping the muscle map mounted.
 
+Use the existing settings-row button for **Replace exercise** in the active
+exercise editor and the shared Library sheet for exact variants. Show the
+original exercise below the replacement title and reuse the glass V7 dialog
+for choosing what to do with entered sets.
+
 ## Sliding selection — approved 2026-11-29
 
 Use a single sliding indicator in the glass bottom menu and equivalent

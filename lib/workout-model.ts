@@ -55,6 +55,13 @@ export type WorkoutExercise = {
   exerciseGroup?: ExerciseGroupSnapshot;
   id: string;
   libraryId: string;
+  alternativeTo?: string;
+  originalPrescription?: {
+    target?: PlannedTarget;
+    plannedRestSeconds?: number;
+    restOverrideSeconds?: number;
+    sets: Pick<PlannedSet, 'weight' | 'reps'>[];
+  };
   name: string;
   muscle: string;
   target?: PlannedTarget;

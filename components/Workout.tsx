@@ -60,6 +60,7 @@ import {
 } from '@/lib/set-entry';
 import {
   canonicalExerciseId,
+  exerciseLibrary,
   findExercise,
   isManualWorkoutExercise,
 } from '@/lib/exercise-library';
@@ -76,6 +77,9 @@ import {
   addSet,
   appendExercise,
   completedSetCount,
+  canReplaceWorkoutExercise,
+  isWorkoutAlternative,
+  type replaceWorkoutExercise,
   exerciseIdsMatch,
   hasExerciseProgress,
   hasWorkoutResults,
@@ -121,6 +125,7 @@ export function Workout({
   busy,
   appendGroup,
   removeExercises,
+  replaceExercise,
   templates = [],
   onStartTemplate,
   onStartPlan,
@@ -151,6 +156,12 @@ export function Workout({
     ids: readonly string[],
     save: boolean,
   ) => Promise<boolean>;
+  replaceExercise?: (
+    sessionId: string,
+    exerciseId: string,
+    candidateId: string,
+    choice: Parameters<typeof replaceWorkoutExercise>[3],
+  ) => Promise<boolean>;
   appendGroup?: (
     entries: readonly PlannedExercise[],
     expectedSessionId: string,
@@ -168,6 +179,12 @@ export function Workout({
     failed?: boolean;
   }>();
   const [picker, setPicker] = useState(false);
+  const [alternativePicker, setAlternativePicker] = useState<{
+    sessionId: string;
+    exerciseId: string;
+    candidate?: LibraryExercise;
+    failed?: boolean;
+  }>();
   const [technique, setTechnique] = useState<LibraryExercise | null>(null);
   const [inputError, setInputError] = useState<unknown>(null);
   const [editing, setEditing] = useState<{
@@ -306,6 +323,18 @@ export function Workout({
   const station = projectExerciseGroups(session.exercises).find((g) =>
     g.indices.includes(index),
   );
+  const alternatives =
+    replaceExercise && exercise && canReplaceWorkoutExercise(session, exercise)
+      ? exerciseLibrary.filter((candidate) =>
+          isWorkoutAlternative(session, exercise, candidate),
+        )
+      : [];
+  const alternativeOpen =
+    alternativePicker?.sessionId === session.id &&
+    alternativePicker.exerciseId === exercise?.id;
+  const originalExercise = exercise?.alternativeTo
+    ? findExercise(exercise.alternativeTo)
+    : undefined;
   const nextStation = (station?.indices.at(-1) ?? index) + 1;
   const rest = remainingRestSeconds(session, now);
   const completed = completedSetCount(session);
@@ -439,6 +468,82 @@ export function Workout({
       void removeExercises(session.id, ids, false);
     }
   };
+  const applyAlternative = async (
+    candidate: LibraryExercise,
+    choice: Parameters<typeof replaceWorkoutExercise>[3],
+  ) => {
+    if (!alternativeOpen || busy || pendingSet) return;
+    if (
+      await replaceExercise?.(session.id, exercise.id, candidate.id, choice)
+    ) {
+      setAlternativePicker(undefined);
+    } else {
+      setAlternativePicker(
+        (current) => current && { ...current, failed: true },
+      );
+    }
+  };
+  const chooseAlternative = (candidate: LibraryExercise) => {
+    if (!alternativeOpen || busy || pendingSet) return;
+    if (hasExerciseProgress(exercise)) {
+      setAlternativePicker({ ...alternativePicker, candidate, failed: false });
+    } else {
+      void applyAlternative(candidate, 'untouched');
+    }
+  };
+  const alternativeCandidate = alternativeOpen
+    ? alternativePicker.candidate
+    : undefined;
+  const clearAlternativeChoice = () => {
+    if (!busy)
+      setAlternativePicker(
+        (current) =>
+          current && { ...current, candidate: undefined, failed: false },
+      );
+  };
+  const alternativeDialog = alternativeCandidate ? (
+    <GlassDialog onClose={clearAlternativeChoice}>
+      <ContentScrollView>
+        <Text style={s.heading}>
+          {catalogLabel(
+            locale,
+            'exercise',
+            alternativeCandidate.id,
+            alternativeCandidate.name,
+          )}
+        </Text>
+        <Text style={s.previous}>{t('workout.replaceExerciseWarning')}</Text>
+        {alternativePicker?.failed ? (
+          <Text accessibilityRole="alert" style={s.error}>
+            {t('error.workoutOperation')}
+          </Text>
+        ) : null}
+        {[
+          { label: t('common.cancel'), onPress: clearAlternativeChoice },
+          {
+            label: t('workout.saveAndReplace'),
+            onPress: () => void applyAlternative(alternativeCandidate, 'save'),
+          },
+          {
+            label: t('workout.discardAndReplace'),
+            onPress: () =>
+              void applyAlternative(alternativeCandidate, 'discard'),
+          },
+        ].map(({ label, onPress }) => (
+          <ExerciseLibraryAction
+            key={label}
+            showIcon={false}
+            selected={false}
+            toggle={false}
+            unavailable={busy || !!pendingSet}
+            label={label}
+            accessibilityLabel={label}
+            onPress={onPress}
+          />
+        ))}
+      </ContentScrollView>
+    </GlassDialog>
+  ) : undefined;
   const removalDialog =
     removal?.sessionId === session.id ? (
       <GlassDialog
@@ -653,6 +758,31 @@ export function Workout({
                     </Pressable>
                   ) : null}
                 </View>
+                {originalExercise ? (
+                  <Text style={s.previous}>
+                    {t('workout.originalExercise', {
+                      name: catalogLabel(
+                        locale,
+                        'exercise',
+                        originalExercise.id,
+                        originalExercise.name,
+                      ),
+                    })}
+                  </Text>
+                ) : null}
+                {alternatives.length ? (
+                  <AppButton
+                    title={t('workout.replaceExercise')}
+                    presentation="settings"
+                    disabled={busy || !!pendingSet}
+                    onPress={() =>
+                      setAlternativePicker({
+                        sessionId: session.id,
+                        exerciseId: exercise.id,
+                      })
+                    }
+                  />
+                ) : null}
                 <ExerciseEquipmentCatalog
                   key={exercise.libraryId}
                   exerciseId={exercise.libraryId}
@@ -1160,6 +1290,28 @@ export function Workout({
           ) : undefined
         }
       />
+      {alternativeOpen ? (
+        <ExerciseLibrary
+          visible
+          history={history}
+          alternatives={{
+            ids: alternatives.map(({ id }) => id),
+            busy: busy || !!pendingSet,
+            onSelect: chooseAlternative,
+          }}
+          actionDialog={alternativeDialog}
+          inlineFeedback={
+            alternativePicker.failed && !alternativeCandidate ? (
+              <Text accessibilityRole="alert" style={s.error}>
+                {t('error.workoutOperation')}
+              </Text>
+            ) : undefined
+          }
+          onClose={() => {
+            if (!busy) setAlternativePicker(undefined);
+          }}
+        />
+      ) : null}
       {technique ? (
         <ExerciseTechnique
           key={technique.id}

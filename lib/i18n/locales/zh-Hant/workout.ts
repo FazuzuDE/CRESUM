@@ -1,4 +1,10 @@
 export default {
+  'workout.replaceExercise': '替換動作',
+  'workout.originalExercise': '原計畫動作：{{name}}',
+  'workout.replaceExerciseWarning':
+    '替換前，請將已輸入的組數保存至歷史紀錄，或予以捨棄。',
+  'workout.saveAndReplace': '儲存並替換',
+  'workout.discardAndReplace': '捨棄並替換',
   'entry.copyPrevious': '複製上一組',
   'entry.applyIncomplete': '套用至未完成的組',
   'entry.apply': '套用',

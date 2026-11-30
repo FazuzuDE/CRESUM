@@ -1,4 +1,10 @@
 export default {
+  'workout.replaceExercise': 'Замінити вправу',
+  'workout.originalExercise': 'Початкова вправа: {{name}}',
+  'workout.replaceExerciseWarning':
+    'Перед заміною збережи введені підходи в історії або видали їх.',
+  'workout.saveAndReplace': 'Зберегти й замінити',
+  'workout.discardAndReplace': 'Видалити й замінити',
   'entry.copyPrevious': 'Скопіювати попередній підхід',
   'entry.applyIncomplete': 'Застосувати до незавершених підходів',
   'entry.apply': 'Застосувати',

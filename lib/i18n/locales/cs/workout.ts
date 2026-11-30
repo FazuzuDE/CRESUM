@@ -1,4 +1,10 @@
 export default {
+  'workout.replaceExercise': 'Nahradit cvik',
+  'workout.originalExercise': 'Původní cvik: {{name}}',
+  'workout.replaceExerciseWarning':
+    'Před výměnou ulož zadané série do historie, nebo je zahoď.',
+  'workout.saveAndReplace': 'Uložit a nahradit',
+  'workout.discardAndReplace': 'Zahodit a nahradit',
   'entry.copyPrevious': 'Zkopírovat předchozí sérii',
   'entry.applyIncomplete': 'Použít na nedokončené série',
   'entry.apply': 'Použít',

@@ -1,4 +1,10 @@
 export default {
+  'workout.replaceExercise': '운동 바꾸기',
+  'workout.originalExercise': '원래 운동: {{name}}',
+  'workout.replaceExerciseWarning':
+    '운동을 바꾸기 전에 입력한 세트를 기록에 저장하거나 삭제하세요.',
+  'workout.saveAndReplace': '저장하고 바꾸기',
+  'workout.discardAndReplace': '삭제하고 바꾸기',
   'entry.copyPrevious': '이전 세트 복사',
   'entry.applyIncomplete': '미완료 세트에 적용',
   'entry.apply': '적용',

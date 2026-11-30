@@ -1,4 +1,9 @@
 export default {
+  'workout.replaceExercise': 'เปลี่ยนท่าออกกำลังกาย',
+  'workout.originalExercise': 'ท่าเดิม: {{name}}',
+  'workout.replaceExerciseWarning': 'บันทึกเซตที่กรอกไว้ในประวัติหรือลบทิ้งก่อนเปลี่ยนท่า',
+  'workout.saveAndReplace': 'บันทึกแล้วเปลี่ยน',
+  'workout.discardAndReplace': 'ลบทิ้งแล้วเปลี่ยน',
   'entry.copyPrevious': 'คัดลอกเซตก่อนหน้า',
   'entry.applyIncomplete': 'ใช้กับเซตที่ยังไม่เสร็จ',
   'entry.apply': 'นำไปใช้',

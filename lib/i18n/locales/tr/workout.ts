@@ -1,4 +1,10 @@
 export default {
+  'workout.replaceExercise': 'Egzersizi değiştir',
+  'workout.originalExercise': 'Orijinal egzersiz: {{name}}',
+  'workout.replaceExerciseWarning':
+    'Egzersizi değiştirmeden önce girdiğin setleri geçmişe kaydet veya sil.',
+  'workout.saveAndReplace': 'Kaydet ve değiştir',
+  'workout.discardAndReplace': 'Sil ve değiştir',
   'entry.copyPrevious': 'Önceki seti kopyala',
   'entry.applyIncomplete': 'Tamamlanmamış setlere uygula',
   'entry.apply': 'Uygula',

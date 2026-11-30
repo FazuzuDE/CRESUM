@@ -11,7 +11,7 @@ import {
   WorkoutTemplate,
   type SetType,
 } from './workout-model';
-import { canonicalExerciseId } from './exercise-library';
+import { canonicalExerciseId, findExercise } from './exercise-library';
 import {
   cardioElapsed,
   isCardioExerciseId,
@@ -333,8 +333,10 @@ export const addSet = (
   )
     return session;
   const next = clone(session);
-  const previous = next.exercises[exerciseIndex].sets.at(-1);
-  next.exercises[exerciseIndex].sets.push({
+  const exercise = next.exercises[exerciseIndex];
+  const previous = exercise.sets.at(-1);
+  exercise.originalPrescription?.sets.push({});
+  exercise.sets.push({
     id: idFactory(),
     weight: previous?.weight ?? '',
     ...(previous?.plannedWeight ? { plannedWeight: true as const } : {}),
@@ -354,7 +356,9 @@ export const removeSet = (
 ): WorkoutSession => {
   const next = clone(session);
   if (next.exercises[exerciseIndex].sets.length <= 1) return next;
-  next.exercises[exerciseIndex].sets.splice(setIndex, 1);
+  const exercise = next.exercises[exerciseIndex];
+  exercise.sets.splice(setIndex, 1);
+  exercise.originalPrescription?.sets.splice(setIndex, 1);
   return next;
 };
 
@@ -453,6 +457,163 @@ export function removeWorkoutExercises(
     },
     Math.max(now, session.startedAt),
   );
+  return { active, recorded };
+}
+
+function isStrengthRepetition(exercise: LibraryExercise) {
+  return (
+    exercise.movementPattern !== 'cardio' &&
+    (exercise.measurement === undefined ||
+      exercise.measurement === 'repetitions')
+  );
+}
+
+export function canReplaceWorkoutExercise(
+  session: WorkoutSession,
+  exercise: WorkoutExercise,
+) {
+  const original = findExercise(exercise.alternativeTo ?? exercise.libraryId);
+  return (
+    session.finishedAt === undefined &&
+    session.templateId !== 'ad-hoc' &&
+    !exercise.exerciseGroup &&
+    !exercise.cardio &&
+    exercise.sets.some((set) => !isSetComplete(set)) &&
+    !!original &&
+    isStrengthRepetition(original)
+  );
+}
+
+export function isWorkoutAlternative(
+  session: WorkoutSession,
+  exercise: WorkoutExercise,
+  candidate: LibraryExercise,
+) {
+  const original = findExercise(exercise.alternativeTo ?? exercise.libraryId);
+  if (!original || exerciseIdsMatch(exercise.libraryId, candidate.id))
+    return false;
+  if (candidate.id === original.id) return !!exercise.alternativeTo;
+  return (
+    !session.exercises.some(
+      (row) =>
+        row.id !== exercise.id && exerciseIdsMatch(row.libraryId, candidate.id),
+    ) &&
+    isStrengthRepetition(candidate) &&
+    candidate.movementPattern === original.movementPattern &&
+    Boolean(candidate.perSide) === Boolean(original.perSide) &&
+    candidate.primaryMuscles.some((muscle) =>
+      original.primaryMuscles.includes(muscle),
+    )
+  );
+}
+
+export function replaceWorkoutExercise(
+  session: WorkoutSession,
+  exerciseId: string,
+  candidateId: string,
+  choice: 'untouched' | 'save' | 'discard',
+  historyId: string,
+  idFactory: IdFactory = defaultIdFactory,
+): { active: WorkoutSession; recorded?: WorkoutSession } | undefined {
+  const index = session.exercises.findIndex((row) => row.id === exerciseId);
+  const original = session.exercises[index];
+  const candidate = findExercise(candidateId);
+  if (
+    !original ||
+    !candidate ||
+    !canReplaceWorkoutExercise(session, original) ||
+    !isWorkoutAlternative(session, original, candidate) ||
+    (choice === 'untouched' && hasExerciseProgress(original))
+  )
+    return undefined;
+
+  const originalId = original.alternativeTo ?? original.libraryId;
+  const restore = exerciseIdsMatch(candidate.id, originalId);
+  const prescription = original.originalPrescription ?? {
+    ...(original.target ? { target: original.target } : {}),
+    ...(original.plannedRestSeconds === undefined
+      ? {}
+      : { plannedRestSeconds: original.plannedRestSeconds }),
+    ...(original.restOverrideSeconds === undefined
+      ? {}
+      : { restOverrideSeconds: original.restOverrideSeconds }),
+    sets: original.sets.map((row) => ({
+      ...(row.plannedWeight ? { weight: row.weight } : {}),
+      ...(row.plannedReps ? { reps: row.reps } : {}),
+    })),
+  };
+  const recorded =
+    choice === 'save'
+      ? removeWorkoutExercises(session, [exerciseId], true, historyId).recorded
+      : undefined;
+  // A save consumes both completed and entered sets. The new exercise only
+  // receives the remaining slots, or one new slot when all drafts were saved.
+  const available = original.sets
+    .map((row, rowIndex) => ({ row, rowIndex }))
+    .filter(
+      ({ row }) => choice !== 'save' || (!isSetComplete(row) && !row.entered),
+    );
+  const slots = available.length
+    ? available.map(({ rowIndex }) => rowIndex)
+    : [-1];
+  const replacement = createExercise(candidate, idFactory);
+  replacement.sets = slots.map((rowIndex) => {
+    const planned = restore ? prescription.sets[rowIndex] : undefined;
+    return {
+      id: idFactory(),
+      weight: planned?.weight ?? '',
+      reps:
+        planned?.reps ??
+        ((restore && prescription.target) || candidate.perSide ? '' : '10'),
+      ...(planned?.weight === undefined ? {} : { plannedWeight: true }),
+      ...(planned?.reps === undefined ? {} : { plannedReps: true }),
+      ...(candidate.perSide ? { otherSideReps: '' } : {}),
+      ...(original.sets[rowIndex]?.type
+        ? { type: original.sets[rowIndex].type }
+        : {}),
+    };
+  });
+  if (restore) {
+    replacement.target = prescription.target;
+    replacement.plannedRestSeconds = prescription.plannedRestSeconds;
+    replacement.restOverrideSeconds = prescription.restOverrideSeconds;
+  } else {
+    replacement.alternativeTo = originalId;
+    // Keep prescription rows aligned when V7 saves only part of the exercise.
+    replacement.originalPrescription = {
+      ...prescription,
+      sets: slots.map((rowIndex) => prescription.sets[rowIndex] ?? {}),
+    };
+  }
+  const exercises = [...session.exercises];
+  exercises[index] = replacement;
+  const active = { ...session, exercises };
+  if (session.supersets) {
+    // Once a round has started, detaching the old member avoids mixing
+    // completed rounds from one exercise with the new exercise's first round.
+    const supersets = session.supersets.flatMap((pair) => {
+      if (!pair.exerciseIds.includes(exerciseId)) return [pair];
+      if (
+        session.exercises.some(
+          (row) =>
+            pair.exerciseIds.includes(row.id) && hasExerciseProgress(row),
+        )
+      )
+        return [];
+      const [first, second] = pair.exerciseIds;
+      return [
+        {
+          ...pair,
+          exerciseIds: [
+            first === exerciseId ? replacement.id : first,
+            second === exerciseId ? replacement.id : second,
+          ] as [string, string],
+        },
+      ];
+    });
+    if (supersets.length) active.supersets = supersets;
+    else delete active.supersets;
+  }
   return { active, recorded };
 }
 
@@ -649,6 +810,7 @@ export const finishWorkout = (
     restEndsAt: undefined,
     exercises: session.exercises.map((item) => {
       const exercise = { ...item };
+      delete exercise.originalPrescription;
       delete exercise.plannedRestSeconds;
       delete exercise.restOverrideSeconds;
       if (exercise.cardio)

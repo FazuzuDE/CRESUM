@@ -11,6 +11,7 @@ import {
 import {
   validPlannedExerciseShape,
   validPlannedTarget,
+  validPlannedSet,
   validExerciseGroup,
   DEFAULT_REST_SECONDS,
   validRestSeconds,
@@ -185,7 +186,32 @@ function session(
       !Array.isArray(exercise.sets)
     )
       return invalid();
-    const cardio = exercise.cardio;
+    const { alternativeTo, originalPrescription, cardio } = exercise;
+    if (
+      alternativeTo !== undefined &&
+      (!string(alternativeTo) ||
+        !alternativeTo.trim() ||
+        alternativeTo === exercise.libraryId)
+    )
+      return invalid();
+    if (
+      originalPrescription !== undefined &&
+      (kind !== 'active' ||
+        alternativeTo === undefined ||
+        !object(originalPrescription) ||
+        (originalPrescription.target !== undefined &&
+          !validPlannedTarget(originalPrescription.target)) ||
+        (originalPrescription.plannedRestSeconds !== undefined &&
+          !validRestSeconds(originalPrescription.plannedRestSeconds)) ||
+        (originalPrescription.restOverrideSeconds !== undefined &&
+          !validRestSeconds(originalPrescription.restOverrideSeconds)) ||
+        !Array.isArray(originalPrescription.sets) ||
+        originalPrescription.sets.length !== exercise.sets.length ||
+        !originalPrescription.sets.every(
+          (row) => object(row) && validPlannedSet({ ...row, id: 'original' }),
+        ))
+    )
+      return invalid();
     if (
       cardio !== undefined &&
       (!isCardioTimer(cardio) ||
@@ -204,6 +230,14 @@ function session(
         : exercise.id.split('-')[0],
       name: exercise.name,
       muscle: exercise.muscle,
+      ...(alternativeTo === undefined ? {} : { alternativeTo }),
+      ...(originalPrescription === undefined
+        ? {}
+        : {
+            originalPrescription: JSON.parse(
+              JSON.stringify(originalPrescription),
+            ),
+          }),
       ...(exercise.exerciseGroup === undefined
         ? {}
         : { exerciseGroup: { ...exercise.exerciseGroup } }),
