@@ -2957,3 +2957,13 @@ Place the schedule flexibility note above the large Done checkmark. Keep the
 checkmark gray until three days are selected. Place Skip and start below it.
 Show a welcome dialog on Home with an OK button and a wish for new personal
 records. Only the saved-schedule path confirms the schedule.
+
+### Overflow-only scroll shortcuts
+
+Show the floating down/up shortcut only after measuring that the page can
+scroll vertically, whether it is at the top or already scrolled. If the
+content fits, remove the shortcut from sight and from accessibility. Evaluate
+the rule again after content or viewport changes. Profile's exercise character
+screen fits both full-height figures and both choices above the dock without
+vertical scrolling. Use one title and one brief explanation. Keep the chosen
+figure at full brightness and dim the other; do not draw a selection outline.

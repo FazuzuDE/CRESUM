@@ -58,6 +58,13 @@ export function useScrollReturn(
     armed.current = false;
     setToTop(false);
   }, []);
+  const visible = viewport > 0 && content > viewport + 1;
+  function resetFittingPage() {
+    offset.current = 0;
+    setAtTop(true);
+    reset();
+    cancelEndJump();
+  }
   const register = useCallback(
     (id: string, y: number) => {
       if (positions.current[id]?.y === y) return;
@@ -67,12 +74,19 @@ export function useScrollReturn(
     [reset],
   );
   return {
-    visible: atTop ? viewport > 0 && content > viewport + 1 : true,
+    visible,
     atTop,
-    setViewport,
+    setViewport(height: number) {
+      setViewport(height);
+      if (height <= 0 || content <= height + 1) resetFittingPage();
+    },
     setContent(height: number) {
       setContentHeight(height);
       const target = height - viewport;
+      if (target <= 1) {
+        resetFittingPage();
+        return;
+      }
       if (
         endJump.current !== null &&
         target > 1 &&
@@ -91,12 +105,14 @@ export function useScrollReturn(
         if (!ids.includes(id)) delete positions.current[id];
     },
     onScroll(event: NativeSyntheticEvent<NativeScrollEvent>) {
+      if (!visible) return;
       offset.current = Math.max(0, event.nativeEvent.contentOffset.y);
       const top = offset.current <= 1;
       setAtTop(top);
       if (top && armed.current) reset();
     },
     jump() {
+      if (!visible) return;
       if (offset.current <= 1) {
         const target = content - viewport;
         if (target > 1) {

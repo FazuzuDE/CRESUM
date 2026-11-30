@@ -36,6 +36,8 @@ export default {
   'character.title': 'Øvelsesfigur',
   'character.description':
     'Velg hvem som vises i øvelsesillustrasjonene. Du kan endre valget når som helst i Profil.',
+  'character.profileDescription':
+    'Velg hvem som vises i øvelsesillustrasjonene.',
   'character.male': 'Mann',
   'character.female': 'Kvinne',
   'character.saving': 'Lagrer figur …',

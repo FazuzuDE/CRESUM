@@ -36,6 +36,7 @@ export default {
   'character.title': 'व्यायामातील पात्र',
   'character.description':
     'व्यायामाच्या चित्रांमध्ये कोण दिसेल ते निवडा. प्रोफाइलमध्ये कधीही बदलता येईल.',
+  'character.profileDescription': 'व्यायामाच्या चित्रांमध्ये कोण दिसेल ते निवडा.',
   'character.male': 'पुरुष',
   'character.female': 'स्त्री',
   'character.saving': 'पात्र जतन होत आहे…',

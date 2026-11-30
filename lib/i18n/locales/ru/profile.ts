@@ -36,6 +36,8 @@ export default {
   'character.title': 'Персонаж упражнений',
   'character.description':
     'Выберите персонажа для иллюстраций упражнений. Его можно изменить в профиле в любое время.',
+  'character.profileDescription':
+    'Выберите персонажа для иллюстрации упражнений',
   'character.male': 'Мужской',
   'character.female': 'Женский',
   'character.saving': 'Сохраняем персонажа…',

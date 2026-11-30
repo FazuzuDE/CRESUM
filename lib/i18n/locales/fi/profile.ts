@@ -36,6 +36,7 @@ export default {
   'character.title': 'Liikekuvien hahmo',
   'character.description':
     'Valitse, kuka näkyy liikekuvissa. Voit vaihtaa hahmoa milloin tahansa profiilissa.',
+  'character.profileDescription': 'Valitse, kuka näkyy liikekuvissa.',
   'character.male': 'Mies',
   'character.female': 'Nainen',
   'character.saving': 'Tallennetaan hahmoa…',

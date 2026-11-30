@@ -36,6 +36,8 @@ export default {
   'character.title': 'Karakter latihan',
   'character.description':
     'Pilih siapa yang tampil pada ilustrasi latihan. Anda dapat mengubahnya kapan saja di Profil.',
+  'character.profileDescription':
+    'Pilih siapa yang tampil pada ilustrasi latihan.',
   'character.male': 'Pria',
   'character.female': 'Wanita',
   'character.saving': 'Menyimpan karakter…',

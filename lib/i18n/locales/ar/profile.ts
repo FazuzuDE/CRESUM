@@ -36,6 +36,7 @@ export default {
   'character.title': 'شخصية التمارين',
   'character.description':
     'اختر من يظهر في صور التمارين. يمكنك التغيير في الملف الشخصي في أي وقت.',
+  'character.profileDescription': 'اختر من يظهر في صور التمارين.',
   'character.male': 'رجل',
   'character.female': 'امرأة',
   'character.saving': 'جارٍ حفظ الشخصية…',

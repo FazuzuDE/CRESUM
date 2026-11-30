@@ -36,6 +36,8 @@ export default {
   'character.title': 'Personagem das ilustrações',
   'character.description':
     'Escolha quem aparece nas ilustrações dos exercícios. Pode mudar a seleção a qualquer momento no perfil.',
+  'character.profileDescription':
+    'Escolha quem aparece nas ilustrações dos exercícios.',
   'character.male': 'Masculino',
   'character.female': 'Feminino',
   'character.saving': 'A guardar a personagem…',

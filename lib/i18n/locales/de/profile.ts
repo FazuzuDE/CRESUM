@@ -36,6 +36,7 @@ export default {
   'character.title': 'Übungsfigur',
   'character.description':
     'Wähle die Figur für Übungsbilder. Du kannst sie jederzeit im Profil ändern.',
+  'character.profileDescription': 'Wähle die Figur für Übungsbilder.',
   'character.male': 'Männlich',
   'character.female': 'Weiblich',
   'character.saving': 'Figur wird gespeichert…',

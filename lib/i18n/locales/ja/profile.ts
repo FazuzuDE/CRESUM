@@ -36,6 +36,8 @@ export default {
   'character.title': 'エクササイズのキャラクター',
   'character.description':
     'エクササイズのイラストに表示するキャラクターを選びます。プロフィールでいつでも変更できます。',
+  'character.profileDescription':
+    'エクササイズのイラストに表示するキャラクターを選びます。',
   'character.male': '男性',
   'character.female': '女性',
   'character.saving': 'キャラクターを保存中…',

@@ -36,6 +36,8 @@ export default {
   'character.title': 'Egzersiz karakteri',
   'character.description':
     'Egzersiz görsellerinde hangi karakterin görüneceğini seç. Bu seçimi Profil’den istediğin zaman değiştirebilirsin.',
+  'character.profileDescription':
+    'Egzersiz görsellerinde hangi karakterin görüneceğini seç.',
   'character.male': 'Erkek',
   'character.female': 'Kadın',
   'character.saving': 'Karakter kaydediliyor…',

@@ -36,6 +36,7 @@ export default {
   'character.title': 'ব্যায়ামের চরিত্র',
   'character.description':
     'ব্যায়ামের ছবিতে কাকে দেখাবেন বেছে নিন। প্রোফাইল থেকে যেকোনো সময় বদলাতে পারবেন।',
+  'character.profileDescription': 'ব্যায়ামের ছবিতে কাকে দেখাবেন বেছে নিন।',
   'character.male': 'পুরুষ',
   'character.female': 'নারী',
   'character.saving': 'চরিত্র সেভ হচ্ছে…',

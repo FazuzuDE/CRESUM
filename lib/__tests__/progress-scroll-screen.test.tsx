@@ -5,7 +5,7 @@ const { act, create } = jest.requireActual('react-test-renderer');
 jest.mock('@expo/vector-icons', () => ({
   Ionicons: jest.requireActual('react-native').View,
 }));
-it('shows the arrow only after scrolling and resets its two-step action after manual dragging', () => {
+it('shows the arrow only for measured overflow and resets its two-step action after manual dragging', () => {
   let view!: ReturnType<typeof create>;
   act(() => {
     view = create(
@@ -25,7 +25,13 @@ it('shows the arrow only after scrolling and resets its two-step action after ma
       .findAllByType(View)
       .find((node: { props: { onLayout?: unknown } }) => node.props.onLayout);
     act(() => section?.props.onLayout({ nativeEvent: { layout: { y: 900 } } }));
+    act(() =>
+      scroll.props.onLayout({ nativeEvent: { layout: { height: 400 } } }),
+    );
+    act(() => scroll.props.onContentSizeChange(320, 400));
     expect(view.root.findAll(isPressable)).toHaveLength(0);
+    act(() => scroll.props.onContentSizeChange(320, 1800));
+    expect(view.root.findAll(isPressable)).not.toHaveLength(0);
     act(() =>
       scroll.props.onScroll({ nativeEvent: { contentOffset: { y: 1200 } } }),
     );
@@ -67,6 +73,10 @@ it('animates the return by default and switches immediately when Reduce Motion c
     const jump = jest
       .spyOn(scroll.instance, 'scrollTo')
       .mockImplementation(() => {});
+    act(() =>
+      scroll.props.onLayout({ nativeEvent: { layout: { height: 400 } } }),
+    );
+    act(() => scroll.props.onContentSizeChange(320, 1300));
     act(() =>
       scroll.props.onScroll({ nativeEvent: { contentOffset: { y: 600 } } }),
     );

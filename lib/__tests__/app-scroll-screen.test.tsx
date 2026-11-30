@@ -51,6 +51,10 @@ it('preserves the workout native ref, scrolling callbacks and layout coordinates
       .find((node: { props: { onLayout?: unknown } }) => node.props.onLayout);
     act(() => section.props.onLayout({ nativeEvent: { layout: { y: 400 } } }));
     act(() =>
+      scroll.props.onLayout({ nativeEvent: { layout: { height: 400 } } }),
+    );
+    act(() => scroll.props.onContentSizeChange(320, 1500));
+    act(() =>
       scroll.props.onScroll({ nativeEvent: { contentOffset: { y: 650 } } }),
     );
     act(() => view.root.findAll(isPressable)[0].props.onPress());
@@ -88,10 +92,16 @@ it('animates a virtualized detail list to its start without replacing the list',
       .spyOn(list.instance, 'scrollToOffset')
       .mockImplementation(() => {});
     act(() =>
+      list.props.onLayout({ nativeEvent: { layout: { height: 400 } } }),
+    );
+    act(() => list.props.onContentSizeChange(320, 1200));
+    act(() =>
       list.props.onScroll({ nativeEvent: { contentOffset: { y: 500 } } }),
     );
     act(() => view.root.findAll(isPressable)[0].props.onPress());
     expect(jump).toHaveBeenLastCalledWith({ offset: 0, animated: true });
+    act(() => list.props.onContentSizeChange(320, 400));
+    expect(view.root.findAll(isPressable)).toHaveLength(0);
   } finally {
     act(() => view.unmount());
   }
@@ -118,6 +128,10 @@ it('returns to the current Home widget before going to page top', async () => {
     const grid = view.root.findByType(DashboardGrid);
     act(() => grid.props.onLayout({ nativeEvent: { layout: { y: 200 } } }));
     act(() => grid.props.onRowLayout('week', 500));
+    act(() =>
+      scroll.props.onLayout({ nativeEvent: { layout: { height: 400 } } }),
+    );
+    act(() => scroll.props.onContentSizeChange(320, 1800));
     act(() =>
       scroll.props.onScroll({ nativeEvent: { contentOffset: { y: 900 } } }),
     );

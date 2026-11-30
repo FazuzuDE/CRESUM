@@ -36,6 +36,7 @@ export default {
   'character.title': 'अभ्यास का पात्र',
   'character.description':
     'अभ्यास के चित्रों में दिखने वाला पात्र चुनें। इसे प्रोफाइल में कभी भी बदल सकते हैं।',
+  'character.profileDescription': 'अभ्यास के चित्रों में दिखने वाला पात्र चुनें।',
   'character.male': 'पुरुष',
   'character.female': 'महिला',
   'character.saving': 'पात्र सहेजा जा रहा है…',

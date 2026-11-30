@@ -36,6 +36,7 @@ export default {
   'character.title': 'Personnage des exercices',
   'character.description':
     'Choisissez le personnage des illustrations. Vous pouvez le modifier à tout moment dans le profil.',
+  'character.profileDescription': 'Choisissez le personnage des illustrations.',
   'character.male': 'Masculin',
   'character.female': 'Féminin',
   'character.saving': 'Enregistrement du personnage…',

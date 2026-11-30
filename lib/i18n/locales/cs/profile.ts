@@ -36,6 +36,8 @@ export default {
   'character.title': 'Postava na ilustracích',
   'character.description':
     'Vyberte postavu, která se zobrazí na ilustracích cviků. Volbu můžete kdykoli změnit v profilu.',
+  'character.profileDescription':
+    'Vyberte postavu, která se zobrazí na ilustracích cviků.',
   'character.male': 'Muž',
   'character.female': 'Žena',
   'character.saving': 'Ukládání postavy…',

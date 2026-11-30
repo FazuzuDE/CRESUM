@@ -200,7 +200,7 @@ function expectCharacterHighlight(
     })[0];
     const style = StyleSheet.flatten(half.props.style);
     if (model === selected) {
-      expect(style.borderWidth).toBe(2);
+      expect(style.borderWidth).toBeUndefined();
       expect(style.backgroundColor).toBeUndefined();
     } else {
       expect(style.backgroundColor).toBeDefined();
@@ -238,6 +238,38 @@ it('changes the Profile preference without modifying workouts and restores it on
   const profileArtwork = view.root
     .findByType(ExerciseCharacterPicker)
     .findByType(Image);
+  const layout = view.root.findAllByProps({
+    testID: 'exercise-character-preview-space',
+  })[0];
+  const frame = () =>
+    StyleSheet.flatten(
+      view.root.findAllByProps({
+        testID: 'exercise-character-preview-frame',
+      })[0].props.style,
+    );
+  act(() =>
+    layout.props.onLayout({
+      nativeEvent: { layout: { width: 290, height: 280 } },
+    }),
+  );
+  expect(frame()).toMatchObject({ width: 210, height: 280 });
+  act(() =>
+    layout.props.onLayout({
+      nativeEvent: { layout: { width: 320, height: 480 } },
+    }),
+  );
+  expect(frame()).toMatchObject({ width: 320, height: 320 / 0.75 });
+  const page = view.root.findAllByProps({
+    testID: 'profile-character-page',
+  })[0];
+  expect(
+    page
+      .findAllByProps({ accessibilityRole: 'header' })
+      .filter((node: { type: unknown }) => node.type === 'Text'),
+  ).toHaveLength(1);
+  expect(JSON.stringify(view.toJSON())).not.toContain(
+    'You can change this anytime in Profile.',
+  );
   expect(profileArtwork.props.resizeMode).toBe('contain');
   expect(StyleSheet.flatten(profileArtwork.props.style)).toMatchObject({
     width: '100%',

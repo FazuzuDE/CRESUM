@@ -36,6 +36,8 @@ export default {
   'character.title': 'Персонаж на ілюстраціях',
   'character.description':
     'Виберіть, кого показувати на ілюстраціях вправ. Вибір можна будь-коли змінити в профілі.',
+  'character.profileDescription':
+    'Виберіть, кого показувати на ілюстраціях вправ.',
   'character.male': 'Чоловік',
   'character.female': 'Жінка',
   'character.saving': 'Зберігаємо вибір…',

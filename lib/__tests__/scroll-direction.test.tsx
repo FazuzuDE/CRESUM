@@ -46,6 +46,20 @@ it('shows down at the top of scrollable content, then returns to sections and th
     act(() => control.setContent(450));
     act(() => control.jump());
     expect(scrollTo).toHaveBeenLastCalledWith(50, expect.any(Boolean));
+
+    scroll(50);
+    act(() => control.setContent(401));
+    expect(control.visible).toBe(false);
+    const calls = scrollTo.mock.calls.length;
+    act(() => control.jump());
+    expect(scrollTo).toHaveBeenCalledTimes(calls);
+    act(() => control.setContent(700));
+    expect(control).toMatchObject({ visible: true, atTop: true });
+    scroll(80);
+    act(() => control.setViewport(720));
+    expect(control.visible).toBe(false);
+    act(() => control.setViewport(400));
+    expect(control).toMatchObject({ visible: true, atTop: true });
   } finally {
     act(() => view.unmount());
   }
