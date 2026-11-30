@@ -29,12 +29,12 @@ it('shows down at the top of scrollable content, then returns to sections and th
       control.setContent(400);
     });
     expect(control.visible).toBe(false);
-    act(() => control.setContent(1000));
+    act(() => control.setContent(3200));
     expect(control).toMatchObject({ visible: true, atTop: true });
     act(() => control.jump());
-    expect(scrollTo).toHaveBeenLastCalledWith(400, expect.any(Boolean));
+    expect(scrollTo).toHaveBeenLastCalledWith(2800, expect.any(Boolean));
     act(() => control.register('second', 320));
-    scroll(400);
+    scroll(2800);
     expect(control).toMatchObject({ visible: true, atTop: false });
     act(() => control.jump());
     expect(scrollTo).toHaveBeenLastCalledWith(320, expect.any(Boolean));

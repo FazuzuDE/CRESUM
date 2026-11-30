@@ -11,6 +11,7 @@ import {
 
 export function useScrollReturn(
   scrollTo: (y: number, animated: boolean) => void,
+  followMeasuredEnd = false,
 ) {
   const reducedMotion = useRef(false);
   const positions = useRef<Record<string, ProgressSectionPosition>>({});
@@ -18,7 +19,22 @@ export function useScrollReturn(
   const armed = useRef(false);
   const [atTop, setAtTop] = useState(true);
   const [viewport, setViewport] = useState(0);
-  const [content, setContent] = useState(0);
+  const [content, setContentHeight] = useState(0);
+  const endJump = useRef<number | null>(null);
+  const endIdle = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
+  const cancelEndJump = useCallback(() => {
+    endJump.current = null;
+    clearTimeout(endIdle.current);
+  }, []);
+  useEffect(() => cancelEndJump, [cancelEndJump]);
+
+  function jumpToMeasuredEnd(target: number, animated: boolean) {
+    // Without fixed row sizes, FlatList exposes more content as the tail mounts.
+    endJump.current = target;
+    clearTimeout(endIdle.current);
+    endIdle.current = setTimeout(cancelEndJump, 2000);
+    scrollTo(target, animated);
+  }
   const [toTop, setToTop] = useState(false);
   useEffect(() => {
     let mounted = true;
@@ -54,7 +70,19 @@ export function useScrollReturn(
     visible: atTop ? viewport > 0 && content > viewport + 1 : true,
     atTop,
     setViewport,
-    setContent,
+    setContent(height: number) {
+      setContentHeight(height);
+      const target = height - viewport;
+      if (
+        endJump.current !== null &&
+        target > 1 &&
+        target !== endJump.current
+      ) {
+        // Do not restart a smooth animation on every newly rendered batch.
+        jumpToMeasuredEnd(target, false);
+      }
+    },
+    cancelEndJump,
     toTop,
     reset,
     register,
@@ -70,10 +98,15 @@ export function useScrollReturn(
     },
     jump() {
       if (offset.current <= 1) {
-        const target = Math.min(viewport, content - viewport);
-        if (target > 1) scrollTo(target, !reducedMotion.current);
+        const target = content - viewport;
+        if (target > 1) {
+          if (followMeasuredEnd && viewport > 0) {
+            jumpToMeasuredEnd(target, !reducedMotion.current);
+          } else if (viewport > 0) scrollTo(target, !reducedMotion.current);
+        }
         return;
       }
+      cancelEndJump();
       const target = progressScrollTarget(
         offset.current,
         Object.values(positions.current),

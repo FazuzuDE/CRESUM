@@ -4836,3 +4836,9 @@ scrollable rows have space on iOS and Android.
 Use the existing glass crossed-out keyboard button throughout the app. Show
 it above the open native keyboard on the active page or frontmost modal.
 Tapping it dismisses the keyboard and preserves the current draft.
+
+## 2026-11-29 — Down arrow reaches the end
+
+The shared down arrow moves to the end of the current vertical page in one tap,
+regardless of length. Virtualized lists follow newly measured rows during the
+jump. Manual scrolling cancels that jump. Up-arrow behavior is unchanged.
