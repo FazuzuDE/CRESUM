@@ -6,6 +6,7 @@ import { AppButton } from '../../components/AppButton';
 import { Confirmation } from '../../components/Confirmation';
 import { Dock } from '../../components/Dock';
 import { GlassCard } from '../../components/GlassCard';
+import { LocalizedTextInput } from '../../components/LayoutDirection';
 import { Workout } from '../../components/Workout';
 import { TrainingVolume } from '../../components/TrainingVolume';
 import AsyncStorage from '@react-native-async-storage/async-storage';
@@ -732,4 +733,69 @@ it('can cancel a replacement after a logged set and then save it under the perfo
   await act(async () => {
     view.unmount();
   });
+});
+
+it('sets up and selects a gym from Profile, then displays its settings in Workout', async () => {
+  await AsyncStorage.clear();
+  await completeOnboardingForTest();
+  let view: ReturnType<typeof create>;
+  await act(async () => {
+    view = create(<App />);
+  });
+  const press = (title: string) =>
+    act(async () => {
+      view.root
+        .findAllByType(AppButton)
+        .find(
+          (node: { props: { title: string } }) => node.props.title === title,
+        )
+        .props.onPress();
+    });
+  const enter = (label: string, value: string) =>
+    act(() => {
+      view.root
+        .findAllByType(LocalizedTextInput)
+        .find(
+          (node: { props: { accessibilityLabel: string } }) =>
+            node.props.accessibilityLabel === label,
+        )
+        .props.onChangeText(value);
+    });
+  await act(async () => {
+    view.root.findByType(Dock).props.onChange('profile');
+  });
+  await press('Gyms');
+  await press('Add gym');
+  enter('Gym name', 'Downtown');
+  await press('Barbell');
+  enter('Search exercise library', 'Barbell Bench Press');
+  await press('Barbell Bench Press');
+  enter('Machine settings', 'Rack 4');
+  await press('Save changes');
+  await press('Downtown');
+  await act(async () => {
+    view.root.findByType(Dock).props.onChange('home');
+  });
+  await act(async () => {
+    view.root
+      .findAll(isPressable)
+      .find(
+        (node: { props: { accessibilityLabel: string } }) =>
+          node.props.accessibilityLabel === 'Start Upper Body',
+      )
+      .props.onPress();
+  });
+  expect(view.root.findByType(Workout).props.session.gym).toMatchObject({
+    name: 'Downtown',
+    equipment: ['barbell'],
+    settings: { 'barbell-bench-press': 'Rack 4' },
+  });
+  const text = view.root
+    .findAllByType(Text)
+    .map((node: { props: { children: unknown } }) => node.props.children)
+    .flat()
+    .join(' ');
+  expect(text).toContain('Rack 4');
+  expect(text).toContain('Equipment not listed at this gym');
+  act(() => view.unmount());
 });

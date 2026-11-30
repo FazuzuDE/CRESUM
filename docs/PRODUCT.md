@@ -28,6 +28,21 @@ protocol v3, the app restores set types from the cloud and retries previously
 blocked uploads with their original operation IDs. Older clients can still
 sync unclassified history and must update when a response contains typed sets.
 
+## Gym profiles
+
+Profile → Workouts → Gyms stores optional local gym profiles with a name,
+equipment categories from the library, and free-text settings for exact
+exercises. The choice applies to the next workout, including free and
+scheduled workouts. Workouts show the selected gym and exercise settings.
+Equipment absent from the gym list is flagged while the exercise remains
+available. Users can choose No gym at any time.
+
+Gym details are captured at workout start. Edits and deletion change future
+sessions. Completed history retains the gym and relevant exercise settings
+recorded in that session. Gym profiles and snapshots are included in full local
+backups and removed by local reset. Cloud history continues to carry exercise
+and set data. Gym details remain device-local.
+
 ## Temporary exercise alternatives
 
 During a template or program workout, the user can temporarily replace an

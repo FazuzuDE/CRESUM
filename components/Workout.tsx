@@ -1,3 +1,4 @@
+import { gymSetting } from '@/lib/gym-profiles';
 import type { SetWriteMarker } from '@/lib/workout-store';
 import { CardioCountdown } from './CardioCountdown';
 import { cardioExerciseIds, isCardioExerciseId } from '@/lib/cardio-timer';
@@ -318,6 +319,32 @@ export function Workout({
         ) : null}
       </AppScrollView>
     );
+  const gymDetails = (libraryId: string) => {
+    const gym = session.gym;
+    if (!gym) return null;
+    const setting = gymSetting(gym, libraryId);
+    const missing =
+      findExercise(libraryId)?.equipment.filter(
+        (id) => id !== 'bodyweight' && !gym.equipment.includes(id),
+      ) ?? [];
+    return (
+      <>
+        {setting ? (
+          <Text style={s.previous}>
+            {t('gym.setup')} · {setting}
+          </Text>
+        ) : null}
+        {missing.length ? (
+          <Text style={s.previous}>
+            {t('gym.missing')} ·{' '}
+            {missing
+              .map((id) => catalogLabel(locale, 'equipment', id, id))
+              .join(', ')}
+          </Text>
+        ) : null}
+      </>
+    );
+  };
   const index = session.currentExerciseIndex;
   const exercise = session.exercises[index];
   const station = projectExerciseGroups(session.exercises).find((g) =>
@@ -656,6 +683,9 @@ export function Workout({
                 </Text>
               </View>
             </View>
+            {session.gym ? (
+              <Text style={s.summary}>{session.gym.name}</Text>
+            ) : null}
             <Text style={s.summary}>
               {t('workout.summary', {
                 completed: formatNumber(locale, completed),
@@ -700,6 +730,7 @@ export function Workout({
                         {t('equipment.changeAttachment')}
                       </Text>
                     ) : null}
+                    {gymDetails(session.exercises[child].libraryId)}
                     <ExerciseAttachmentBlock
                       pendingSetId={pendingSet?.id}
                       restPreference={exerciseRestPreference(
@@ -758,6 +789,7 @@ export function Workout({
                     </Pressable>
                   ) : null}
                 </View>
+                {gymDetails(exercise.libraryId)}
                 {originalExercise ? (
                   <Text style={s.previous}>
                     {t('workout.originalExercise', {

@@ -19,6 +19,7 @@ import {
 import { validGroupSequence } from './exercise-groups';
 import { canonicalExerciseId } from './exercise-library';
 import { isCardioTimer } from './cardio-timer';
+import { isGymProfile, isGymProfiles } from './gym-profiles';
 import { validWorkoutSupersets } from './workout-supersets';
 
 // Stable on-device identifiers survive the CRESUM rebrand; renaming them
@@ -149,6 +150,8 @@ function session(
     )
       return invalid();
   }
+  const gym = value.gym;
+  if (gym !== undefined && !isGymProfile(gym)) return invalid();
   const startedAt = value.startedAt;
   const typeRest = value.setTypeRestSeconds;
   if (
@@ -314,6 +317,7 @@ function session(
     : 0;
   return {
     id: value.id,
+    ...(gym === undefined ? {} : { gym }),
     ...(value.programSlot === undefined
       ? {}
       : { programSlot: { ...(value.programSlot as ProgramSlotContext) } }),
@@ -376,6 +380,8 @@ function normalize(value: unknown, legacy = false): WorkoutState {
     !Array.isArray(value.templates)
   )
     return invalid();
+  const gyms = value.gyms;
+  if (gyms !== undefined && !isGymProfiles(gyms)) return invalid();
   const history = value.history.map((item) => session(item, 'history', legacy));
   const active =
     value.activeWorkout === null
@@ -398,6 +404,7 @@ function normalize(value: unknown, legacy = false): WorkoutState {
   // the pre-v1 multi-key format, where an interrupted finish was non-atomic.
   return {
     schemaVersion: 1,
+    ...(gyms === undefined ? {} : { gyms }),
     ...(value.programInstallations === undefined
       ? {}
       : {

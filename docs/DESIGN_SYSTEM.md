@@ -1,5 +1,13 @@
 # CRESUM Design System v1.0
 
+## Gym profiles
+
+Place Gyms in Profile’s Workouts group. Show the choice for the next workout
+with an explicit No gym option. Use shared choice rows for equipment and
+localized exercise search for machine settings. In Workout, show the captured
+gym and exercise-specific settings and identify equipment missing from the
+gym list without disabling logging.
+
 ## Competitive interaction continuity — approved 2026-11-30
 
 Preserve familiar control positions, shared glass components, V7 and navigation

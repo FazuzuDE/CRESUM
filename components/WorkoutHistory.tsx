@@ -1,3 +1,4 @@
+import { gymSetting } from '@/lib/gym-profiles';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import {
   cardioElapsed,
@@ -118,6 +119,9 @@ export function WorkoutHistory({
         </View>
         <GlassCard style={s.detailCard}>
           <Text style={s.detailTitle}>{selected.name}</Text>
+          {selected.gym ? (
+            <Text style={s.metadata}>{selected.gym.name}</Text>
+          ) : null}
           <Text style={s.metadata}>
             {formatDate(locale, completedAt(selected), {
               year: 'numeric',
@@ -138,6 +142,7 @@ export function WorkoutHistory({
             </Text>
           ) : null}
           {selected.exercises.map((exercise, exerciseIndex) => {
+            const setting = gymSetting(selected.gym, exercise.libraryId);
             if (exercise.cardio) {
               return exercise.cardio.elapsedMs > 0 ? (
                 <View key={exercise.id} style={s.exercise}>
@@ -147,6 +152,11 @@ export function WorkoutHistory({
                   <Text style={s.setValue}>
                     {duration(exercise.cardio.elapsedMs)}
                   </Text>
+                  {setting ? (
+                    <Text style={s.metadata}>
+                      {t('gym.setup')} · {setting}
+                    </Text>
+                  ) : null}
                 </View>
               ) : null;
             }
@@ -176,6 +186,11 @@ export function WorkoutHistory({
                         original.name,
                       ),
                     })}
+                  </Text>
+                ) : null}
+                {setting ? (
+                  <Text style={s.metadata}>
+                    {t('gym.setup')} · {setting}
                   </Text>
                 ) : null}
                 {exercise.exerciseGroup ? (
