@@ -57,12 +57,13 @@ export function VolumeTrendChart({
           })
         : axis.tick(tick));
   const measureLabel = customMeasureLabel ?? t('chart.workoutVolume');
-  const axisLabel = volumeDisplay
-    ? t('progress.valueKg', {
-        value: t('chart.title', { measure: measureLabel }),
-        weightUnit: volumeDisplay.axisUnit,
-      })
-    : t('chart.scale', { measure: measureLabel });
+  const axisLabel =
+    !volumeDisplay && unit === 'kg' && axis.unitLabel === t('progress.kg')
+      ? t('chart.scale', { measure: measureLabel })
+      : t('progress.valueKg', {
+          value: t('chart.title', { measure: measureLabel }),
+          weightUnit: volumeDisplay?.axisUnit ?? axis.unitLabel,
+        });
   const singlePointMessage = customSinglePointMessage ?? t('chart.oneWorkout');
   const itemLabel = customItemLabel ?? t('chart.workout');
   const { width, fontScale } = useWindowDimensions();

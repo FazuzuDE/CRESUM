@@ -128,9 +128,14 @@ export function EstimatedOneRepMaxBars({
         {rows.map((row, rowIndex) => (
           <View key={rowIndex} style={s.plotRow}>
             <View
-              accessibilityLabel={t('chart.scale', {
-                measure: measureLabel,
-              })}
+              accessibilityLabel={
+                unit === 'kg' && axis.unitLabel === t('progress.kg')
+                  ? t('chart.scale', { measure: measureLabel })
+                  : t('progress.valueKg', {
+                      value: t('chart.title', { measure: measureLabel }),
+                      weightUnit: axis.unitLabel,
+                    })
+              }
               style={{ width: axisWidth }}
             >
               {scale.ticks.map((tick, index) => (

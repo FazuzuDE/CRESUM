@@ -17,7 +17,12 @@ import { spacing, typography } from '@/lib/theme';
 import { useLocalization } from './LocalizationProvider';
 import { formatMass } from '@/lib/i18n/measurements';
 import { formatNumber } from '@/lib/i18n/format';
-import { progressNumber, progressDate, periodLabel } from '@/lib/i18n/progress';
+import {
+  progressNumber,
+  progressDate,
+  periodLabel,
+  volumeNumber,
+} from '@/lib/i18n/progress';
 import type { AppLocale } from '@/lib/i18n/registry';
 import type { Translate } from '@/lib/i18n/messages';
 
@@ -36,7 +41,9 @@ const pointLabel = (
   const estimate = formatMass(locale, point.estimatedOneRepMax, unit, (n) =>
     progressNumber(locale, n, true),
   );
-  const source = formatMass(locale, point.weight, unit);
+  const source = formatMass(locale, point.weight, unit, (n) =>
+    volumeNumber(locale, n),
+  );
   const reps = formatNumber(locale, point.reps);
   const context = {
     name: point.workoutName,
