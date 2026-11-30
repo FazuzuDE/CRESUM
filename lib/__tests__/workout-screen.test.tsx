@@ -649,7 +649,7 @@ it('scopes Progress by the selected period while keeping the full History archiv
       expect(periodButton(view, '1M')?.props.accessibilityState.selected).toBe(
         true,
       );
-      expect(metricCard(view, 0)).toContain('250');
+      expect(metricCard(view, 0)).toContain('0.25');
       expect(view.root.findByType(TrainingVolume).props.totalVolume).toBe(250);
       expect(
         view.root
@@ -697,7 +697,7 @@ it('scopes Progress by the selected period while keeping the full History archiv
       ).toHaveLength(3);
 
       act(() => periodButton(view, 'ALL')?.props.onPress());
-      expect(metricCard(view, 0)).toContain('750');
+      expect(metricCard(view, 0)).toContain('0.75');
       expect(metricCard(view, 1)).toContain('older exercise');
       expect(metricCard(view, 1)).not.toContain('future exercise');
       await act(async () => view.unmount());

@@ -851,6 +851,11 @@ completed sets and storage remain unchanged.
 
 ### Progress
 
+In Progress → Overview, the Training Volume card displays metric tonnes with
+up to three fractional digits, including the period total, comparison, charts
+and workout list. Sum saved kilogram volumes before converting; this display
+does not affect workout history, source weights or the weight unit preference.
+
 Training Volume compares the selected rolling window with the immediately
 preceding window of the same duration. 1M is the last 30 local-calendar days,
 not calendar-month subtraction; 1W remains seven days and longer finite periods

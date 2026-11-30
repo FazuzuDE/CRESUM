@@ -1,5 +1,3 @@
-import { displayWeightNumber } from '@/lib/weight-units';
-import { useWeightUnits } from './WeightUnitsProvider';
 import {
   createThemedStyles,
   useAppColors,
@@ -24,10 +22,15 @@ import {
   type ProgressPeriodId,
 } from '@/lib/progress-periods';
 import { progressTypography, radius, spacing, typography } from '@/lib/theme';
-import { volumeChartScale, volumeChartTick } from '@/lib/training-volume-chart';
+import { volumeChartScale } from '@/lib/training-volume-chart';
 import { useLocalization } from './LocalizationProvider';
-import { formatDate } from '@/lib/i18n/format';
-import { progressDate, periodLabel } from '@/lib/i18n/progress';
+import { METRIC_TONNE, metricTonneLabel } from '@/lib/i18n/engine';
+import { formatDate, formatNumber } from '@/lib/i18n/format';
+import {
+  progressDate,
+  periodLabel,
+  trainingVolumeTonnes,
+} from '@/lib/i18n/progress';
 
 type Props = {
   totalVolume: number;
@@ -46,11 +49,21 @@ export function TrainingVolume({
 }: Props) {
   const colors = useAppColors();
   const s = useStyles();
-  const { t, locale } = useLocalization();
+  const { t, locale } = useLocalization(METRIC_TONNE);
   const periodText = periodLabel(t, period);
-  const { unit, number: volumeNumber, label: unitLabel } = useWeightUnits();
-  const volumeLabel = (v: number) =>
-    t('progress.valueKg', { value: volumeNumber(v) });
+  const unitLabel = metricTonneLabel(locale);
+  const volumeNumber = (kg: number) => trainingVolumeTonnes(locale, kg);
+  // Axis graduations show numeric values; only measured positive volumes
+  // may use the below-precision marker.
+  const axisTick = (kg: number) =>
+    formatNumber(locale, kg / 1_000, {
+      maximumFractionDigits: 3,
+      ...(kg >= 1e9 || (kg > 0 && kg < 1) ? { notation: 'scientific' } : {}),
+    });
+  const formatAxisTick = (kg: number, index: number) =>
+    index === 0 ? volumeLabel(kg, axisTick(kg)) : axisTick(kg);
+  const volumeLabel = (v: number, value = volumeNumber(v)) =>
+    t('progress.valueKg', { value });
   const fullDate = (v: number) => progressDate(locale, v);
   const shortMonth = (v: number) => formatDate(locale, v, { month: 'short' });
   const pointLabel = (p: WorkoutVolume) =>
@@ -69,8 +82,8 @@ export function TrainingVolume({
   const axisWidth = Math.max(
     spacing.xxl,
     ...scale.ticks.map(
-      (tick) =>
-        volumeChartTick(displayWeightNumber(tick, unit), locale).length *
+      (tick, index) =>
+        formatAxisTick(tick, index).length *
         progressTypography.chart.fontSize *
         0.5 *
         textScale,
@@ -131,13 +144,17 @@ export function TrainingVolume({
     comparison && comparison.kind !== 'unavailable'
       ? volumeNumber(Math.abs(comparison.delta))
       : undefined;
+  const changeSign =
+    comparison && 'delta' in comparison && comparison.delta > 0 ? '+' : '−';
   const changeText =
     !comparison || comparison.kind === 'unavailable'
       ? t('volume.noData')
       : comparison.kind === 'unchanged'
         ? t('volume.noChange')
         : t('progress.valueKg', {
-            value: `${comparison.delta > 0 ? '+' : '−'}${changeAmount}`,
+            value: changeAmount?.startsWith('<')
+              ? changeAmount
+              : changeSign + changeAmount,
           });
   const changeLabel =
     !comparison || comparison.kind === 'unavailable'
@@ -151,12 +168,19 @@ export function TrainingVolume({
             { amount: changeAmount! },
           );
 
+  const measure = t('chart.workoutVolume');
+  const chartAxisLabel = t('progress.valueKg', {
+    value: t('chart.title', { measure }),
+  });
+
   return (
     <GlassCard style={s.card}>
       <Text style={s.cardLabel}>{t('volume.heading')}</Text>
       <View style={s.totalRow}>
         <Text style={[s.big, { flexBasis: spacing.xxxl * 4 * textScale }]}>
-          {volumeNumber(totalVolume)} <Text style={s.unit}>{unitLabel}</Text>
+          {volumeNumber(totalVolume)}
+          {'\u00a0'}
+          <Text style={s.unit}>{unitLabel}</Text>
         </Text>
         {comparison ? (
           <View
@@ -230,6 +254,10 @@ export function TrainingVolume({
                 Math.min(now, ...workoutVolumes.map((p) => p.finishedAt))
               }
               end={now}
+              volumeDisplay={{
+                formatNumber: volumeNumber,
+                formatTick: formatAxisTick,
+              }}
             />
           ) : (
             <View
@@ -249,9 +277,7 @@ export function TrainingVolume({
                 {rows.map((row, rowIndex) => (
                   <View key={rowIndex} style={s.plotRow}>
                     <View
-                      accessibilityLabel={t('chart.scale', {
-                        measure: t('chart.workoutVolume'),
-                      })}
+                      accessibilityLabel={chartAxisLabel}
                       style={{ width: axisWidth }}
                     >
                       {scale.ticks.map((tick, index) => (
@@ -269,10 +295,7 @@ export function TrainingVolume({
                             },
                           ]}
                         >
-                          {volumeChartTick(
-                            displayWeightNumber(tick, unit),
-                            locale,
-                          )}
+                          {formatAxisTick(tick, index)}
                         </Text>
                       ))}
                     </View>
