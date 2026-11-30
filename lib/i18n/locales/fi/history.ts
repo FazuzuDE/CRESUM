@@ -1,4 +1,8 @@
 export default {
+  'effort.title': 'Treenin kuormittavuus',
+  'effort.scale': '{{low, number}} Helppo · {{high, number}} Erittäin raskas',
+  'effort.edit': 'Muokkaa arviota',
+  'effort.clear': 'Poista arvio',
   'history.title': 'Historia',
   'history.details': 'Treenin tiedot',
   'history.back': 'Takaisin historiaan',

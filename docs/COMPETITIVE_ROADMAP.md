@@ -476,7 +476,7 @@ and large text on both mobile platforms.
 
 ### P1 — Session effort
 
-Extend the existing saved-workout summary. Optional subjective session effort
+The saved-workout summary offers optional subjective session effort
 on a 1–10 scale, separate from set RPE/RIR; missing remains unknown. Saving
 the workout must not depend on answering. Store against the completed workout
 ID, preserve backup/import semantics and allow explicit correction. Do not

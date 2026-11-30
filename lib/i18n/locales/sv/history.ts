@@ -1,4 +1,8 @@
 export default {
+  'effort.title': 'Träningspassets svårighetsgrad',
+  'effort.scale': '{{low, number}} Lätt · {{high, number}} Mycket hårt',
+  'effort.edit': 'Ändra betyg',
+  'effort.clear': 'Ta bort betyg',
   'history.title': 'Historik',
   'history.details': 'Passdetaljer',
   'history.back': 'Tillbaka till historiken',

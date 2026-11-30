@@ -1,4 +1,8 @@
 export default {
+  'effort.title': 'Náročnost tréninku',
+  'effort.scale': '{{low, number}} Lehký · {{high, number}} Velmi náročný',
+  'effort.edit': 'Upravit hodnocení',
+  'effort.clear': 'Smazat hodnocení',
   'history.title': 'Historie',
   'history.details': 'Podrobnosti tréninku',
   'history.back': 'Zpět do historie',

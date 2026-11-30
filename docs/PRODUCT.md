@@ -37,6 +37,13 @@ The workout captures the applied adjustments when it starts, and History shows
 the completed sets under a deload label. Full local backup includes the plan
 and captured metadata. The existing cloud history flow syncs the actual sets.
 
+## Workout difficulty
+
+After a workout is saved, rate its overall difficulty from 1 to 10 or close
+the summary. Open the completed workout in History to add, edit or clear its
+rating. Full local backups and additive History imports include saved ratings.
+Ratings stay on the device alongside the completed workout.
+
 ## Gym profiles
 
 Profile → Workouts → Gyms stores optional local gym profiles with a name,

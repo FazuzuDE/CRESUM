@@ -21,6 +21,7 @@ import {
   startWorkout,
 } from './workout-engine';
 import {
+  isSessionEffort,
   ProgramSlotContext,
   WorkoutSession,
   WorkoutState,
@@ -498,6 +499,42 @@ export class WorkoutStore {
     }
   }
 
+  async setSessionEffort(workoutId: string, effort: number | undefined) {
+    const { data, ready, busy } = this.snapshot;
+    if (
+      !ready ||
+      busy ||
+      this.pendingSetData ||
+      (effort !== undefined && !isSessionEffort(effort))
+    )
+      return false;
+    const completed = data.history.find(({ id }) => workoutId === id);
+    if (!completed || completed.finishedAt === undefined) return false;
+    if (completed.effort === effort) return true;
+
+    const corrected = { ...completed };
+    if (effort === undefined) delete corrected.effort;
+    else corrected.effort = effort;
+
+    this.publish({ busy: true });
+    try {
+      await this.repository.waitForWrites();
+      if (this.snapshot.error) return false;
+      ++this.revision;
+      const result = await this.repository.saveVerified({
+        ...data,
+        history: data.history.map((workout) =>
+          workout === completed ? corrected : workout,
+        ),
+      });
+      if (!result.data) return false;
+      this.publish({ data: result.data });
+      return true;
+    } finally {
+      this.publish({ busy: false });
+    }
+  }
+
   private async commitTemplates(
     change: (templates: readonly WorkoutTemplate[]) => {
       templates: WorkoutTemplate[];
@@ -694,12 +731,16 @@ export class WorkoutStore {
         if (!local || local === workout) return workout;
         const gym = workout.gym ?? local.gym;
         const deload = workout.deload ?? local.deload;
+        const effort = local.effort ?? workout.effort;
         const withLocalContext =
-          gym !== workout.gym || deload !== workout.deload
+          gym !== workout.gym ||
+          deload !== workout.deload ||
+          effort !== workout.effort
             ? {
                 ...workout,
                 ...(gym ? { gym } : {}),
                 ...(deload ? { deload } : {}),
+                ...(effort === undefined ? {} : { effort }),
               }
             : workout;
         if (!local.exercises.some(({ cardio }) => cardio))

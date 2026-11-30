@@ -1,4 +1,8 @@
 export default {
+  'effort.title': 'Độ khó của buổi tập',
+  'effort.scale': '{{low, number}} Dễ · {{high, number}} Rất khó',
+  'effort.edit': 'Sửa đánh giá',
+  'effort.clear': 'Xóa đánh giá',
   'history.title': 'Lịch sử',
   'history.details': 'Chi tiết buổi tập',
   'history.back': 'Về Lịch sử',

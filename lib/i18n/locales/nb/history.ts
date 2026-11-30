@@ -1,4 +1,8 @@
 export default {
+  'effort.title': 'Hvor hard var økten?',
+  'effort.scale': '{{low, number}} Lett · {{high, number}} Svært hard',
+  'effort.edit': 'Rediger vurdering',
+  'effort.clear': 'Fjern vurdering',
   'history.title': 'Historikk',
   'history.details': 'Øktdetaljer',
   'history.back': 'Tilbake til historikken',

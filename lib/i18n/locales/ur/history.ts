@@ -1,4 +1,8 @@
 export default {
+  'effort.title': 'ورزش کی دشواری',
+  'effort.scale': '{{low, number}} آسان · {{high, number}} بہت مشکل',
+  'effort.edit': 'درجہ بندی بدلیں',
+  'effort.clear': 'درجہ بندی ہٹائیں',
   'history.title': 'ورزش کا ریکارڈ',
   'history.details': 'سیشن کی تفصیل',
   'history.back': 'ریکارڈ پر واپس',

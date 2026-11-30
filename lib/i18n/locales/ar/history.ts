@@ -1,4 +1,8 @@
 export default {
+  'effort.title': 'صعوبة التمرين',
+  'effort.scale': '{{low, number}} سهل · {{high, number}} صعب جدًا',
+  'effort.edit': 'تعديل التقييم',
+  'effort.clear': 'إزالة التقييم',
   'history.title': 'السجل',
   'history.details': 'تفاصيل التمرين',
   'history.back': 'العودة إلى السجل',

@@ -1,4 +1,8 @@
 export default {
+  'effort.title': 'Сложность тренировки',
+  'effort.scale': '{{low, number}} — легко · {{high, number}} — очень тяжело',
+  'effort.edit': 'Изменить оценку',
+  'effort.clear': 'Удалить оценку',
   'history.title': 'История',
   'history.details': 'Сведения о тренировке',
   'history.back': 'Назад к истории',

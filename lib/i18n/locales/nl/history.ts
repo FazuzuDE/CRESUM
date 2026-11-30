@@ -1,4 +1,8 @@
 export default {
+  'effort.title': 'Zwaarte van de training',
+  'effort.scale': '{{low, number}} Licht · {{high, number}} Zeer zwaar',
+  'effort.edit': 'Beoordeling bewerken',
+  'effort.clear': 'Beoordeling verwijderen',
   'history.title': 'Geschiedenis',
   'history.details': 'Trainingsdetails',
   'history.back': 'Terug naar de geschiedenis',

@@ -1,4 +1,8 @@
 export default {
+  'effort.title': 'Difficoltà dell’allenamento',
+  'effort.scale': '{{low, number}} Facile · {{high, number}} Molto difficile',
+  'effort.edit': 'Modifica valutazione',
+  'effort.clear': 'Cancella valutazione',
   'history.title': 'Storia',
   'history.details': 'Dettagli allenamento',
   'history.back': 'Torna alla storia',

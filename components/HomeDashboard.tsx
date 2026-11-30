@@ -1,4 +1,5 @@
 import type { DeloadWeek } from '@/lib/training-programs/deload';
+import type { SessionEffortControls } from './SessionEffortEditor';
 import { useWeightUnits } from './WeightUnitsProvider';
 import { displayWeightNumber } from '@/lib/weight-units';
 import {
@@ -132,6 +133,7 @@ type HomeProps = {
     template: WorkoutTemplate,
   ) => void;
   history: WorkoutSession[];
+  effortControls?: SessionEffortControls;
   activeWorkout: WorkoutSession | null;
   onResume: () => void;
   startTemplate: (template: WorkoutTemplate) => void;
@@ -529,6 +531,7 @@ export function HomeDashboard({
   onStartEmpty,
   displayName,
   history,
+  effortControls,
   activeWorkout,
   onResume,
   startTemplate,
@@ -1286,6 +1289,7 @@ export function HomeDashboard({
               <WorkoutHistory
                 history={history}
                 initialWorkoutId={resultId}
+                effortControls={effortControls}
                 onCloseDetails={() => setResultId(undefined)}
               />
             </AppScrollView>

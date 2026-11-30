@@ -1,4 +1,8 @@
 export default {
+  'effort.title': '운동 난이도',
+  'effort.scale': '{{low, number}} 쉬움 · {{high, number}} 매우 힘듦',
+  'effort.edit': '평가 수정',
+  'effort.clear': '평가 지우기',
   'history.title': '기록',
   'history.details': '운동 상세',
   'history.back': '기록으로 돌아가기',

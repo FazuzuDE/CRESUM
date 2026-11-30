@@ -84,6 +84,12 @@ export type WorkoutSuperset = {
   roundRestSeconds: number;
 };
 
+export const isSessionEffort = (value: unknown): value is number =>
+  typeof value === 'number' &&
+  Number.isInteger(value) &&
+  value >= 1 &&
+  value <= 10;
+
 export type WorkoutSession = {
   gym?: GymProfile;
   deload?: DeloadWeek;
@@ -93,6 +99,7 @@ export type WorkoutSession = {
   name: string;
   startedAt: number;
   finishedAt?: number;
+  effort?: number;
   currentExerciseIndex: number;
   restDurationSeconds: number;
   baseRestSeconds?: number;

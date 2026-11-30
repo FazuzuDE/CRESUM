@@ -1,4 +1,8 @@
 export default {
+  'effort.title': 'Trainingsschwierigkeit',
+  'effort.scale': '{{low, number}} Leicht · {{high, number}} Sehr anstrengend',
+  'effort.edit': 'Bewertung ändern',
+  'effort.clear': 'Bewertung entfernen',
   'history.title': 'Verlauf',
   'history.details': 'Trainingsdetails',
   'history.back': 'Zurück zum Verlauf',

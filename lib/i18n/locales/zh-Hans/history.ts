@@ -1,4 +1,8 @@
 export default {
+  'effort.title': '训练难度',
+  'effort.scale': '{{low, number}} 轻松 · {{high, number}} 非常吃力',
+  'effort.edit': '修改评分',
+  'effort.clear': '清除评分',
   'history.title': '历史记录',
   'history.details': '训练详情',
   'history.back': '返回历史记录',
