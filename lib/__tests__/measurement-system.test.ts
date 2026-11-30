@@ -30,6 +30,11 @@ it('switches at 1,000 kg before rounding, and gives tonnes exactly three decimal
     weightUnit: 't',
   });
   expect(formatMass('en', 0.1 + 0.2, 'kg').value).toBe('0.3');
+  expect(formatMass('en', 999.99, 'kg', (n) => n.toFixed(1))).toEqual({
+    value: '999.99',
+    weightUnit: 'kg',
+  });
+  expect(formatDistance('en', 999.999, 'kg')).toBe('999.999 m');
 });
 
 it('displays pounds from canonical kilograms without rewriting the original measurement', () => {

@@ -40,13 +40,16 @@ export function formatMass(
     smallMassNumber(locale, value),
 ): WeightDisplay {
   const tonne = usesTonnes(kg, unit);
+  const closeToTonne = unit === 'kg' && !tonne && Math.abs(kg) >= 999.95;
   return {
     value: tonne
       ? formatNumber(locale, kg / 1_000, {
           ...fixedThree,
           ...(Math.abs(kg) >= 1e9 ? { notation: 'scientific' } : {}),
         })
-      : formatSmall(displayWeightNumber(kg, unit)),
+      : closeToTonne
+        ? smallMassNumber(locale, kg)
+        : formatSmall(displayWeightNumber(kg, unit)),
     weightUnit: tonne
       ? metricTonneLabel(locale)
       : unit === 'kg'
