@@ -1,8 +1,22 @@
 import { useWeightUnits } from './WeightUnitsProvider';
 import { createThemedStyles } from '@/components/AppThemeProvider';
 import { LocalizedText as Text } from '@/components/LayoutDirection';
-import { useCallback, useEffect, useMemo, useState } from 'react';
-import { BackHandler, StyleSheet, View } from 'react-native';
+import {
+  useCallback,
+  useEffect,
+  useLayoutEffect,
+  useMemo,
+  useRef,
+  useState,
+} from 'react';
+import { BackHandler, Platform, StyleSheet, View } from 'react-native';
+import {
+  GestureStateManager,
+  PointerType,
+  usePanGesture,
+} from 'react-native-gesture-handler';
+import { useSharedValue } from 'react-native-reanimated';
+import { scheduleOnRN } from 'react-native-worklets';
 import { AppButton } from './AppButton';
 import { BackSwipeBoundary } from './BackSwipe';
 import { AppScrollView } from './AppScrollView';
@@ -65,6 +79,59 @@ export function MuscleProgress({
     discovery?.navigationReset === navigationReset ? discovery : undefined;
   const [example, setExample] = useState<LibraryExercise>();
   const [expandedHistory, setExpandedHistory] = useState<string>();
+  const rootActive = active && !discover && !example;
+  const native = Platform.OS === 'ios' || Platform.OS === 'android';
+  const scrollY = useSharedValue(0);
+  const trackingDismiss = useSharedValue(false);
+  const dismissAction = useRef<(() => void) | undefined>(undefined);
+  useLayoutEffect(() => {
+    dismissAction.current = rootActive ? onOverview : undefined;
+    return () => {
+      dismissAction.current = undefined;
+    };
+  }, [rootActive, onOverview]);
+  const dismiss = () => dismissAction.current?.();
+  const swipeDown = usePanGesture({
+    enabled: native && rootActive,
+    maxPointers: 1,
+    activeOffsetY: 24,
+    failOffsetY: -10,
+    failOffsetX: [-18, 18],
+    onBegin: ({ handlerTag, pointerType, numberOfPointers }) => {
+      'worklet';
+      // Reaching the top during an ordinary scroll must not close the page.
+      const canDismiss =
+        pointerType === PointerType.TOUCH &&
+        numberOfPointers === 1 &&
+        scrollY.get() <= 1;
+      trackingDismiss.set(canDismiss);
+      if (!canDismiss) GestureStateManager.fail(handlerTag);
+    },
+    onTouchesDown: ({ numberOfTouches, handlerTag }) => {
+      'worklet';
+      if (numberOfTouches > 1) {
+        trackingDismiss.set(false);
+        GestureStateManager.fail(handlerTag);
+      }
+    },
+    onDeactivate: ({ canceled, translationX, translationY, velocityY }) => {
+      'worklet';
+      if (!trackingDismiss.get()) return;
+      trackingDismiss.set(false);
+      if (
+        !canceled &&
+        scrollY.get() <= 1 &&
+        translationY >= 2 * Math.abs(translationX) &&
+        (translationY >= 80 || (translationY >= 40 && velocityY >= 600))
+      ) {
+        scheduleOnRN(dismiss);
+      }
+    },
+    onFinalize: () => {
+      'worklet';
+      trackingDismiss.set(false);
+    },
+  });
   const data = useMemo(
     () => projectMuscleParticipation(history, activeWorkout, period, now),
     [history, activeWorkout, period, now],
@@ -220,6 +287,7 @@ export function MuscleProgress({
   return (
     <BackSwipeBoundary isolate active={active} style={s.page}>
       <RetainedProgressPane
+        gesture={native ? swipeDown : undefined}
         active={active && !discover}
         behind={active && !!discover}
       >
@@ -232,6 +300,10 @@ export function MuscleProgress({
             testID: 'progress-muscle-back',
           }}
           contentContainerStyle={s.content}
+          simultaneousVerticalPan={native && rootActive ? swipeDown : undefined}
+          onScroll={({ nativeEvent }) =>
+            scrollY.set(nativeEvent.contentOffset.y)
+          }
         >
           <Text style={s.title} accessibilityRole="header">
             {t('muscle.map')}

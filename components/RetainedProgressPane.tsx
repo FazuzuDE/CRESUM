@@ -1,18 +1,22 @@
 import type { ReactNode } from 'react';
+import { GestureDetector, type PanGesture } from 'react-native-gesture-handler';
 import { Platform, StyleSheet, View, type ViewStyle } from 'react-native';
 
 /** Keep the scroll view and its loaded artwork alive while another pane is shown. */
 export function RetainedProgressPane({
   active,
   behind = false,
+  gesture,
   children,
 }: {
   active: boolean;
   behind?: boolean;
+  gesture?: PanGesture;
   children: ReactNode;
 }) {
-  return (
+  const pane = (
     <View
+      collapsable={gesture ? false : undefined}
       style={[
         styles.pane,
         !active && styles.inactive,
@@ -25,6 +29,11 @@ export function RetainedProgressPane({
     >
       {children}
     </View>
+  );
+  return gesture ? (
+    <GestureDetector gesture={gesture}>{pane}</GestureDetector>
+  ) : (
+    pane
   );
 }
 

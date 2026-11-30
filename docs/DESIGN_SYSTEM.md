@@ -1706,7 +1706,10 @@ All type still follows native font scaling and wrapping.
 Progress Overview owns the enlarged Overview / Muscles segmented control.
 Muscles opens a dedicated page that slides up over Overview and uses the shared
 branded Back control; closing reverses the transition, while reduced motion skips
-it. Retain the Overview period and scroll position and the muscle period.
+it. A deliberate single-finger downward swipe on iOS/Android also closes the
+map, but only when the swipe starts at the top. Ordinary scrolling and nested
+screens must not dismiss the map. Retain the Overview period and scroll position
+and the muscle period.
 Keep only the time-period switch inside the map, with enlarged labels, set count,
 legend and disclosure links. Do not change the anatomy or highlights.
 
