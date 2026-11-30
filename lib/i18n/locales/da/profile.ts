@@ -12,7 +12,7 @@ export default {
   'gym.remove': 'Slet træningscenter',
   'profile.personalDetails': 'Personlige oplysninger',
   'profile.trainingGoal': 'Træningsmål',
-  'profile.weightUnits': 'Vægtenheder',
+  'profile.weightUnits': 'Målesystem',
   'profile.byRegion': 'Efter område',
   'profile.pounds': 'Pund',
   'profile.savePersonalization': 'Gem ændringer',
@@ -322,7 +322,7 @@ export default {
   'conflict.started': 'Startet: {{date}}',
   'conflict.finished': 'Afsluttet: {{date}}',
   'conflict.unknownEdit': 'Tidspunkt for ændring ukendt',
-  'conflict.volume': '{{volume}} kg registreret træningsvolumen',
+  'conflict.volume': '{{volume}} {{weightUnit}} registreret træningsvolumen',
   'conflict.noVolume': 'Træningsvolumen er ikke tilgængelig',
   'conflict.partialVolume':
     '{{measured}} af {{completed}} færdige sæt har data om træningsvolumen',

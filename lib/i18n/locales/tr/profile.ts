@@ -12,7 +12,7 @@ export default {
   'gym.remove': 'Spor salonunu sil',
   'profile.personalDetails': 'Kişisel bilgiler',
   'profile.trainingGoal': 'Antrenman hedefi',
-  'profile.weightUnits': 'Ağırlık birimleri',
+  'profile.weightUnits': 'Ölçü sistemi',
   'profile.byRegion': 'Bölgeye göre',
   'profile.pounds': 'Libre',
   'profile.savePersonalization': 'Değişiklikleri kaydet',
@@ -315,7 +315,7 @@ export default {
   'conflict.started': 'Çalışma: {{date}}',
   'conflict.finished': 'Bitirme: {{date}}',
   'conflict.unknownEdit': 'Bilinmeyen zamanı düzenle',
-  'conflict.volume': '{{volume}} kg kaydedilmiş hacim',
+  'conflict.volume': '{{volume}} {{weightUnit}} kaydedilmiş hacim',
   'conflict.noVolume': 'Ses kullanılamıyor',
   'conflict.partialVolume':
     '{{measured}} / {{completed}} tamamlanan setler hacim verisine sahiptir',

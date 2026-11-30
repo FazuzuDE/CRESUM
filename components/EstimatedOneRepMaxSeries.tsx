@@ -1,5 +1,5 @@
 import { useWeightUnits } from './WeightUnitsProvider';
-import { displayWeightNumber, type WeightUnit } from '@/lib/weight-units';
+import { type WeightUnit } from '@/lib/weight-units';
 import { createThemedStyles } from '@/components/AppThemeProvider';
 import { BrandHeader } from './BrandHeader';
 import { LocalizedText as Text } from '@/components/LayoutDirection';
@@ -15,13 +15,9 @@ import type { EstimatedOneRepMaxPoint } from '@/lib/exercise-performance';
 import type { ProgressPeriodId } from '@/lib/progress-periods';
 import { spacing, typography } from '@/lib/theme';
 import { useLocalization } from './LocalizationProvider';
+import { formatMass } from '@/lib/i18n/measurements';
 import { formatNumber } from '@/lib/i18n/format';
-import {
-  progressNumber,
-  progressDate,
-  periodLabel,
-  volumeNumber,
-} from '@/lib/i18n/progress';
+import { progressNumber, progressDate, periodLabel } from '@/lib/i18n/progress';
 import type { AppLocale } from '@/lib/i18n/registry';
 import type { Translate } from '@/lib/i18n/messages';
 
@@ -36,23 +32,38 @@ const pointLabel = (
   locale: AppLocale,
   point: EstimatedOneRepMaxPoint,
   unit: WeightUnit,
-) =>
-  t('series.point', {
+) => {
+  const estimate = formatMass(locale, point.estimatedOneRepMax, unit, (n) =>
+    progressNumber(locale, n, true),
+  );
+  const source = formatMass(locale, point.weight, unit);
+  const reps = formatNumber(locale, point.reps);
+  const context = {
     name: point.workoutName,
     date: progressDate(locale, point.finishedAt),
-    value: progressNumber(
-      locale,
-      displayWeightNumber(point.estimatedOneRepMax, unit),
-      true,
-    ),
-    weight: volumeNumber(locale, displayWeightNumber(point.weight, unit)),
-    reps: formatNumber(locale, point.reps),
+  };
+  if (estimate.weightUnit !== source.weightUnit) {
+    return [
+      t('progress.point', { ...context, ...estimate }),
+      t('series.source', {
+        weight: source.value,
+        weightUnit: source.weightUnit,
+        reps,
+      }),
+    ].join(' · ');
+  }
+  return t('series.point', {
+    ...context,
+    ...estimate,
+    weight: source.value,
+    reps,
   });
+};
 
 function PointRow({ point }: { point: EstimatedOneRepMaxPoint }) {
   const s = useStyles();
   const { t, locale } = useLocalization();
-  const { unit } = useWeightUnits();
+  const { unit, recordedWeight } = useWeightUnits();
   return (
     <View
       accessible
@@ -66,19 +77,14 @@ function PointRow({ point }: { point: EstimatedOneRepMaxPoint }) {
       <View style={s.estimateCopy}>
         <Text style={s.value}>
           {t('series.value', {
-            value: progressNumber(
-              locale,
-              displayWeightNumber(point.estimatedOneRepMax, unit),
-              true,
+            ...formatMass(locale, point.estimatedOneRepMax, unit, (n) =>
+              progressNumber(locale, n, true),
             ),
           })}
         </Text>
         <Text style={s.source}>
           {t('series.source', {
-            weight: volumeNumber(
-              locale,
-              displayWeightNumber(point.weight, unit),
-            ),
+            ...recordedWeight(point.weight),
             reps: formatNumber(locale, point.reps),
           })}
         </Text>
@@ -119,7 +125,18 @@ export function EstimatedOneRepMaxSeries({ points, period, now }: Props) {
           <Text style={s.note}>
             {points.length === 1 && period === '1W'
               ? t('series.one')
-              : t('series.count', { count: points.length, period: periodText })}
+              : t('series.count', {
+                  count: points.length,
+                  period: periodText,
+                  weightUnit: formatMass(
+                    locale,
+                    points.reduce(
+                      (max, point) => Math.max(max, point.estimatedOneRepMax),
+                      0,
+                    ),
+                    unit,
+                  ).weightUnit,
+                })}
           </Text>
           {period === '1W' ? (
             <EstimatedOneRepMaxBars

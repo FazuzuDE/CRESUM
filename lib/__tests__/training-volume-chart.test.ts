@@ -1,4 +1,3 @@
-import { trainingVolumeTonnes } from '../i18n/progress';
 import { volumeChartScale, volumeChartTick } from '../training-volume-chart';
 
 it('gives the selected reference volumes a zero-based readable kg scale', () => {
@@ -44,11 +43,4 @@ it('keeps scale bounds and relative heights finite at numeric extremes', () => {
   }
   const scale = volumeChartScale([1e307, 1e308]);
   expect(1e307 / scale.upper / (1e308 / scale.upper)).toBeCloseTo(0.1);
-});
-
-it('localizes the tonne decimal and preserves tiny positive values as below the display precision', () => {
-  expect(trainingVolumeTonnes('ru', 8582.699999999999)).toBe('8,583');
-  expect(trainingVolumeTonnes('en', 6200)).toBe('6.2');
-  expect(trainingVolumeTonnes('ru', 0.1)).toBe('<0,001');
-  expect(trainingVolumeTonnes('ru', 0)).toBe('0');
 });

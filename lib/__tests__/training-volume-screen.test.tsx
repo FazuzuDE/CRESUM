@@ -3,6 +3,7 @@ import { Dimensions, FlatList, StyleSheet, Text, View } from 'react-native';
 import type { StyleProp, ViewStyle } from 'react-native';
 import App from '../../app/index';
 import { TrainingVolume } from '../../components/TrainingVolume';
+import { WeightUnitsProvider } from '../../components/WeightUnitsProvider';
 import { Dock } from '../../components/Dock';
 import { WorkoutHistory } from '../../components/WorkoutHistory';
 import AsyncStorage from '@react-native-async-storage/async-storage';
@@ -131,7 +132,7 @@ it('selects actual curve points without rounding tiny positive volume to zero', 
     expect(
       text(view).some(
         (item: string) =>
-          item.includes('tiny workout') && item.includes('<0.001 t'),
+          item.includes('tiny workout') && item.includes('1e-30 kg'),
       ),
     ).toBe(true);
     act(() =>
@@ -142,7 +143,7 @@ it('selects actual curve points without rounding tiny positive volume to zero', 
     expect(
       text(view).some(
         (item: string) =>
-          item.includes('latest workout') && item.includes('0.1 t'),
+          item.includes('latest workout') && item.includes('100 kg'),
       ),
     ).toBe(true);
   } finally {
@@ -159,7 +160,7 @@ it('shows source-derived volume change, updates the comparison with periods and 
     expect(
       view.root.findByProps({
         accessibilityLabel:
-          'Training volume increased by 0.3 t vs previous period',
+          'Training volume increased by 300 kg vs previous period',
       }),
     ).toBeDefined();
     press(view, 'Progress period 1W');
@@ -185,12 +186,12 @@ it('shows factual values beside dated bars, including fractional and zero volume
       points[0]
         .findAllByType(Text)
         .map((node: { props: { children: unknown } }) => node.props.children),
-    ).toContain('0.1');
+    ).toContain('100.25 kg');
     expect(
       points[1]
         .findAllByType(Text)
         .map((node: { props: { children: unknown } }) => node.props.children),
-    ).toContain('0');
+    ).toContain('0 kg');
     expect(view.root.findByType(WorkoutHistory).props.history).toHaveLength(2);
   } finally {
     act(() => view.unmount());
@@ -277,7 +278,7 @@ it('repeats the same scale for large text without losing workouts or value label
       ),
     ).toBe(true);
     expect(chartPoints(view)).toHaveLength(7);
-    expect(text(view)).toContain('5.8');
+    expect(text(view)).toContain('5.800 t');
   } finally {
     act(() => view.unmount());
   }
@@ -290,16 +291,16 @@ it('shows sparse same-day workouts as separate dated points and preserves full H
   const future = session('future', at(24), '200');
   const history = [future, evening, old, morning];
   const view = await renderProgress(history);
-  expect(text(view)).toContain('Last 30 days · t');
+  expect(text(view)).toContain('Last 30 days · kg');
   expect(chartPoints(view)).toHaveLength(2);
   const labels = chartPoints(view).map(
     (item: { props: { accessibilityLabel: string } }) =>
       item.props.accessibilityLabel,
   );
   expect(labels[0]).toContain('morning workout');
-  expect(labels[0]).toContain('0.1 t');
+  expect(labels[0]).toContain('100 kg');
   expect(labels[1]).toContain('evening workout');
-  expect(labels[1]).toContain('0.15 t');
+  expect(labels[1]).toContain('150 kg');
   expect(labels[0]).toContain(new Date(at(22, 9)).toLocaleString());
   expect(labels[1]).toContain(new Date(at(22, 19)).toLocaleString());
   expect(view.root.findByType(WorkoutHistory).props.history).toEqual(history);
@@ -318,10 +319,10 @@ it('shows sparse same-day workouts as separate dated points and preserves full H
         item.props.accessibilityLabel,
     );
   expect(fullLabels).toContain(
-    `evening workout, ${new Date(at(22, 19)).toLocaleString()}, 0.15 t`,
+    `evening workout, ${new Date(at(22, 19)).toLocaleString()}, 150 kg`,
   );
   expect(fullLabels).toContain(
-    `morning workout, ${new Date(at(22, 9)).toLocaleString()}, 0.1 t`,
+    `morning workout, ${new Date(at(22, 9)).toLocaleString()}, 100 kg`,
   );
   act(() => view.unmount());
 });
@@ -332,7 +333,7 @@ it('shows all ten individual workouts on the ALL curve and in details', async ()
   );
   const view = await renderProgress(history);
   press(view, 'Progress period ALL');
-  expect(text(view)).toContain('Volume by workout · t');
+  expect(text(view)).toContain('Volume by workout · kg');
   expect(chartPoints(view)).toHaveLength(10);
   press(view, 'View all 10 workout volumes in ALL');
   const all = view.root.findByType(FlatList).props.data;
@@ -347,7 +348,7 @@ it('shows a single zero-volume workout without a positive bar height', async () 
   press(view, 'Progress period 1W');
 
   expect(chartPoints(view)).toHaveLength(1);
-  expect(chartPoints(view)[0].props.accessibilityLabel).toContain('0 t');
+  expect(chartPoints(view)[0].props.accessibilityLabel).toContain('0 kg');
   const bar = chartPoints(view)[0]
     .findAllByType(View)
     .find(
@@ -362,18 +363,18 @@ it('does not label a small positive workout volume as zero', async () => {
   const view = await renderProgress([session('small', at(22), '0.0001')]);
   press(view, 'Progress period 1W');
 
-  expect(chartPoints(view)[0].props.accessibilityLabel).toContain('<0.001 t');
+  expect(chartPoints(view)[0].props.accessibilityLabel).toContain('0.0001 kg');
   expect(
     view.root
       .findAllByType(Text)
       .some((item: { props: { children: unknown } }) =>
         Array.isArray(item.props.children)
-          ? item.props.children[0] === '<0.001'
+          ? item.props.children[0] === '0.0001'
           : false,
       ),
   ).toBe(true);
   press(view, 'View all 1 workout volumes in 1W');
-  expect(text(view)).toContain('<0.001 t');
+  expect(text(view)).toContain('0.0001 kg');
   act(() => view.unmount());
 });
 
@@ -478,4 +479,46 @@ it('adds recorded values before rounding the period total to three tonne decimal
   } finally {
     act(() => view.unmount());
   }
+});
+
+it('reformats the same raw history when measurement system changes', () => {
+  const values = [999, 1000];
+  const workouts = values.map((volume, i) => ({
+    volume,
+    workoutName: 'Workout ' + i,
+    workoutId: String(i),
+    finishedAt: at(21 + i),
+    completedSetCount: 1,
+  }));
+  const screen = (unit: 'kg' | 'lb') => (
+    <WeightUnitsProvider unit={unit}>
+      <TrainingVolume
+        totalVolume={1999}
+        workoutVolumes={workouts}
+        period="1W"
+        now={now}
+      />
+    </WeightUnitsProvider>
+  );
+  let view!: ReturnType<typeof create>;
+  act(() => {
+    view = create(screen('kg'));
+  });
+  expect(
+    chartPoints(view).map((node: any) => node.props.accessibilityLabel),
+  ).toEqual([
+    expect.stringContaining('1.000 t'),
+    expect.stringContaining('999 kg'),
+  ]);
+  act(() => view.update(screen('lb')));
+  expect(
+    chartPoints(view).map((node: any) => node.props.accessibilityLabel),
+  ).toEqual([
+    expect.stringContaining('2,204.62 lb'),
+    expect.stringContaining('2,202.42 lb'),
+  ]);
+  act(() => view.update(screen('kg')));
+  expect(chartPoints(view)[0].props.accessibilityLabel).toContain('1.000 t');
+  expect(workouts.map((point) => point.volume)).toEqual(values);
+  act(() => view.unmount());
 });

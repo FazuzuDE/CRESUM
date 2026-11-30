@@ -12,7 +12,7 @@ export default {
   'gym.remove': 'Ta bort gym',
   'profile.personalDetails': 'Personuppgifter',
   'profile.trainingGoal': 'Träningsmål',
-  'profile.weightUnits': 'Viktenheter',
+  'profile.weightUnits': 'Måttsystem',
   'profile.byRegion': 'Utifrån region',
   'profile.pounds': 'Pund',
   'profile.savePersonalization': 'Spara ändringar',
@@ -322,7 +322,7 @@ export default {
   'conflict.started': 'Träning: {{date}}',
   'conflict.finished': 'Avslutad: {{date}}',
   'conflict.unknownEdit': 'Okänd redigeringstid',
-  'conflict.volume': '{{volume}} kg registrerad volym',
+  'conflict.volume': '{{volume}} {{weightUnit}} registrerad volym',
   'conflict.noVolume': 'Volym otillgänglig',
   'conflict.partialVolume':
     '{{measured}} av {{completed}} slutförda set har volymdata',

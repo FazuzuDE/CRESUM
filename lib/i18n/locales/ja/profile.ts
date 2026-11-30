@@ -12,7 +12,7 @@ export default {
   'gym.remove': 'ジムを削除',
   'profile.personalDetails': '個人情報',
   'profile.trainingGoal': 'トレーニングの目標',
-  'profile.weightUnits': '重量の単位',
+  'profile.weightUnits': '単位系',
   'profile.byRegion': '地域に合わせる',
   'profile.pounds': 'ポンド',
   'profile.savePersonalization': '変更を保存',
@@ -324,7 +324,7 @@ export default {
   'conflict.started': 'ワークアウト：{{date}}',
   'conflict.finished': '終了：{{date}}',
   'conflict.unknownEdit': '編集日時不明',
-  'conflict.volume': '記録されたトレーニング量 {{volume}} kg',
+  'conflict.volume': '記録されたトレーニング量 {{volume}} {{weightUnit}}',
   'conflict.noVolume': 'トレーニング量を取得できません',
   'conflict.partialVolume':
     '完了した{{completed}}セット中{{measured}}セットにトレーニング量のデータがあります',

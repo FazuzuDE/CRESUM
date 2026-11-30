@@ -4888,3 +4888,12 @@ sets under the existing protocol.
 A downward swipe from the top of the map returns to Progress Overview via
 the same transition as header Back. A scroll that starts below the top stays
 on the map. The gesture is scoped to the map, not its nested screens.
+
+## 2026-11-30 — Measurement system and adaptive units
+
+Use kilograms below 1,000 kg and metric tonnes with three fractional digits
+at and above it. Use the same threshold for metres and kilometres. The
+existing region/manual preference controls both formatting families;
+imperial uses pounds, feet and miles. Keep source values and entry rules
+independent from presentation, and sum before formatting. See
+[Product](PRODUCT.md#progress).

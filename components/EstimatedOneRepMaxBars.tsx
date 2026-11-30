@@ -1,5 +1,5 @@
 import { useWeightUnits } from './WeightUnitsProvider';
-import { displayWeightNumber } from '@/lib/weight-units';
+import { formatMass, massAxis } from '@/lib/i18n/measurements';
 import {
   createThemedStyles,
   useAppColors,
@@ -9,7 +9,7 @@ import { useState } from 'react';
 import { Pressable, View, useWindowDimensions } from 'react-native';
 import type { WorkoutVolume } from '@/lib/progress-analytics';
 import { progressTypography, radius, spacing } from '@/lib/theme';
-import { volumeChartScale, volumeChartTick } from '@/lib/training-volume-chart';
+import { volumeChartScale } from '@/lib/training-volume-chart';
 import { useLocalization } from './LocalizationProvider';
 import { formatDate } from '@/lib/i18n/format';
 import { progressNumber } from '@/lib/i18n/progress';
@@ -32,20 +32,37 @@ export function EstimatedOneRepMaxBars({
   const { unit } = useWeightUnits();
   const measureLabel = customMeasureLabel ?? t('progress.estimated');
   const volumeNumber = (value: number) =>
-    progressNumber(locale, displayWeightNumber(value, unit), value !== 0);
+    t(
+      'progress.valueKg',
+      formatMass(locale, value, unit, (n) =>
+        progressNumber(locale, n, n !== 0),
+      ),
+    );
   const shortMonth = (time: number) =>
     formatDate(locale, time, { month: 'short' });
   const { width, fontScale } = useWindowDimensions();
   const [measuredWidth, setMeasuredWidth] = useState<number>();
   const recent = workouts.slice(-pointLimit);
   const scale = volumeChartScale(recent.map((point) => point.volume));
+  const axis = massAxis(
+    locale,
+    unit,
+    recent.reduce((max, point) => Math.max(max, point.volume), 0),
+  );
+  const axisTick = (tick: number, index: number) =>
+    index === 0
+      ? t('progress.valueKg', {
+          value: axis.tick(tick),
+          weightUnit: axis.unitLabel,
+        })
+      : axis.tick(tick);
   const textScale = Math.max(1, fontScale);
   const plotHeight = spacing.xxxl * 2 * textScale;
   const axisWidth = Math.max(
     spacing.xxl,
     ...scale.ticks.map(
-      (tick) =>
-        volumeChartTick(displayWeightNumber(tick, unit), locale).length *
+      (tick, index) =>
+        axisTick(tick, index).length *
         progressTypography.chart.fontSize *
         0.5 *
         textScale,
@@ -111,7 +128,9 @@ export function EstimatedOneRepMaxBars({
         {rows.map((row, rowIndex) => (
           <View key={rowIndex} style={s.plotRow}>
             <View
-              accessibilityLabel={t('chart.scale', { measure: measureLabel })}
+              accessibilityLabel={t('chart.scale', {
+                measure: measureLabel,
+              })}
               style={{ width: axisWidth }}
             >
               {scale.ticks.map((tick, index) => (
@@ -127,7 +146,7 @@ export function EstimatedOneRepMaxBars({
                     },
                   ]}
                 >
-                  {volumeChartTick(displayWeightNumber(tick, unit), locale)}
+                  {axisTick(tick, index)}
                 </Text>
               ))}
             </View>

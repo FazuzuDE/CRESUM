@@ -987,7 +987,21 @@ export type MessageParams = {
     ? undefined
     : { [P in RequiredVars<(typeof en)[K]>]: ParamValue<P> };
 };
+type WeightUnitOverride<K extends MessageKey> =
+  'weightUnit' extends Vars<TextOf<(typeof en)[K]>>
+    ? { weightUnit?: string }
+    : never;
+
 export type Translate = <K extends MessageKey>(
   key: K,
-  ...args: MessageParams[K] extends undefined ? [] : [MessageParams[K]]
+  ...args: MessageParams[K] extends undefined
+    ? [WeightUnitOverride<K>] extends [never]
+      ? []
+      : [WeightUnitOverride<K>?]
+    : [
+        MessageParams[K] &
+          ([WeightUnitOverride<K>] extends [never]
+            ? object
+            : WeightUnitOverride<K>),
+      ]
 ) => string;

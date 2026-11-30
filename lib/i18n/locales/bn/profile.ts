@@ -12,7 +12,7 @@ export default {
   'gym.remove': 'জিম মুছুন',
   'profile.personalDetails': 'ব্যক্তিগত তথ্য',
   'profile.trainingGoal': 'প্রশিক্ষণের লক্ষ্য',
-  'profile.weightUnits': 'ওজনের একক',
+  'profile.weightUnits': 'পরিমাপ পদ্ধতি',
   'profile.byRegion': 'অঞ্চল অনুযায়ী',
   'profile.pounds': 'পাউন্ড',
   'profile.savePersonalization': 'পরিবর্তন সংরক্ষণ করুন',
@@ -310,7 +310,7 @@ export default {
   'conflict.started': 'ওয়ার্কআউট: {{date}}',
   'conflict.finished': 'শেষ হয়েছে: {{date}}',
   'conflict.unknownEdit': 'সম্পাদনার সময় অজানা',
-  'conflict.volume': '{{volume}} কেজি রেকর্ড করা ভলিউম',
+  'conflict.volume': '{{volume}} {{weightUnit}} রেকর্ড করা ভলিউম',
   'conflict.noVolume': 'ভলিউম পাওয়া যাচ্ছে না',
   'conflict.partialVolume':
     '{{completed}} সম্পন্ন সেটের মধ্যে {{measured}}টির ভলিউমের তথ্য আছে',

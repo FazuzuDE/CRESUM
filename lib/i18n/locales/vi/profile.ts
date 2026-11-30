@@ -12,7 +12,7 @@ export default {
   'gym.remove': 'Xóa phòng tập',
   'profile.personalDetails': 'Thông tin cá nhân',
   'profile.trainingGoal': 'Mục tiêu tập luyện',
-  'profile.weightUnits': 'Đơn vị khối lượng',
+  'profile.weightUnits': 'Hệ đo lường',
   'profile.byRegion': 'Theo khu vực',
   'profile.pounds': 'Pao',
   'profile.savePersonalization': 'Lưu thay đổi',
@@ -313,7 +313,7 @@ export default {
   'conflict.started': 'Buổi tập: {{date}}',
   'conflict.finished': 'Kết thúc: {{date}}',
   'conflict.unknownEdit': 'Không rõ thời gian sửa',
-  'conflict.volume': 'Khối lượng tập đã ghi {{volume}} kg',
+  'conflict.volume': 'Khối lượng tập đã ghi {{volume}} {{weightUnit}}',
   'conflict.noVolume': 'Không có khối lượng tập',
   'conflict.partialVolume':
     '{{measured}} trong {{completed}} hiệp hoàn thành có dữ liệu khối lượng tập',

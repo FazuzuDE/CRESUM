@@ -3,7 +3,7 @@ import { normalizeDecimalInput } from './i18n/format';
 export type WeightUnit = 'kg' | 'lb';
 export type WeightPreference = 'region' | WeightUnit;
 
-const kilogramsPerPound = 0.45359237;
+export const kilogramsPerPound = 0.45359237;
 
 export function resolveWeightUnit(
   preference: WeightPreference = 'region',

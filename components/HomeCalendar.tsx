@@ -27,7 +27,7 @@ export function HomeCalendar({
 }) {
   const s = useStyles();
   const { t, locale } = useLocalization();
-  const { number: weightNumber } = useWeightUnits();
+  const { mass } = useWeightUnits();
   const [selected, setSelected] = useState(() => {
     const d = new Date(initialDate);
     return calendarTime(d.getFullYear(), d.getMonth(), d.getDate());
@@ -96,7 +96,7 @@ export function HomeCalendar({
                       minute: '2-digit',
                     }),
                     volume: t('home.volume', {
-                      value: weightNumber(volume(session)),
+                      ...mass(volume(session)),
                     }),
                   })}
                 </Text>

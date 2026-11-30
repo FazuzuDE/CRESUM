@@ -12,7 +12,7 @@ export default {
   'gym.remove': 'Usuń siłownię',
   'profile.personalDetails': 'Dane osobowe',
   'profile.trainingGoal': 'Cel treningu',
-  'profile.weightUnits': 'Jednostki masy',
+  'profile.weightUnits': 'System miar',
   'profile.byRegion': 'Według regionu',
   'profile.pounds': 'Funty',
   'profile.savePersonalization': 'Zapisz zmiany',
@@ -320,7 +320,7 @@ export default {
   'conflict.started': 'Trening: {{date}}',
   'conflict.finished': 'Wykończone: {{date}}',
   'conflict.unknownEdit': 'Edytuj czas nieznany',
-  'conflict.volume': 'Zanotowana objętość {{volume}} kg',
+  'conflict.volume': 'Zanotowana objętość {{volume}} {{weightUnit}}',
   'conflict.noVolume': 'Niedostępna objętość',
   'conflict.partialVolume':
     '{{measured}} z {{completed}} kompletnych serii posiada dane dotyczące objętości',
