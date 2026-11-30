@@ -12,7 +12,7 @@ export default {
   'gym.remove': '删除健身房',
   'profile.personalDetails': '个人资料',
   'profile.trainingGoal': '训练目标',
-  'profile.weightUnits': '重量单位',
+  'profile.weightUnits': '计量单位制',
   'profile.byRegion': '按地区',
   'profile.pounds': '磅',
   'profile.savePersonalization': '保存更改',
@@ -279,7 +279,7 @@ export default {
   'conflict.started': '训练：{{date}}',
   'conflict.finished': '结束：{{date}}',
   'conflict.unknownEdit': '修改时间未知',
-  'conflict.volume': '记录训练量 {{volume}} 千克',
+  'conflict.volume': '记录训练量 {{volume}} {{weightUnit}}',
   'conflict.noVolume': '训练量不可用',
   'conflict.partialVolume':
     '{{completed}} 个已完成组中有 {{measured}} 组具有训练量数据',

@@ -12,7 +12,7 @@ export default {
   'gym.remove': 'జిమ్‌ను తొలగించండి',
   'profile.personalDetails': 'వ్యక్తిగత వివరాలు',
   'profile.trainingGoal': 'శిక్షణ లక్ష్యం',
-  'profile.weightUnits': 'బరువు యూనిట్లు',
+  'profile.weightUnits': 'కొలతల వ్యవస్థ',
   'profile.byRegion': 'ప్రాంతం ప్రకారం',
   'profile.pounds': 'పౌండ్లు',
   'profile.savePersonalization': 'మార్పులను సేవ్ చేయండి',
@@ -284,7 +284,7 @@ export default {
   'conflict.started': 'వర్కౌట్: {{date}}',
   'conflict.finished': 'ముగింపు: {{date}}',
   'conflict.unknownEdit': 'మార్చిన సమయం తెలియదు',
-  'conflict.volume': 'నమోదైన మొత్తం బరువు {{volume}} కిలోలు',
+  'conflict.volume': 'నమోదైన మొత్తం బరువు {{volume}} {{weightUnit}}',
   'conflict.noVolume': 'మొత్తం బరువు అందుబాటులో లేదు',
   'conflict.partialVolume':
     '{{completed}} పూర్తి సెట్లలో {{measured}} సెట్లకు మొత్తం బరువు ఉంది',

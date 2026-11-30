@@ -24,13 +24,10 @@ import {
 import { progressTypography, radius, spacing, typography } from '@/lib/theme';
 import { volumeChartScale } from '@/lib/training-volume-chart';
 import { useLocalization } from './LocalizationProvider';
-import { METRIC_TONNE, metricTonneLabel } from '@/lib/i18n/engine';
-import { formatDate, formatNumber } from '@/lib/i18n/format';
-import {
-  progressDate,
-  periodLabel,
-  trainingVolumeTonnes,
-} from '@/lib/i18n/progress';
+import { massAxis } from '@/lib/i18n/measurements';
+import { useWeightUnits } from './WeightUnitsProvider';
+import { formatDate } from '@/lib/i18n/format';
+import { progressDate, periodLabel } from '@/lib/i18n/progress';
 
 type Props = {
   totalVolume: number;
@@ -49,34 +46,38 @@ export function TrainingVolume({
 }: Props) {
   const colors = useAppColors();
   const s = useStyles();
-  const { t, locale } = useLocalization(METRIC_TONNE);
+  const { t, locale } = useLocalization();
+  const { unit, mass } = useWeightUnits();
   const periodText = periodLabel(t, period);
-  const unitLabel = metricTonneLabel(locale);
-  const volumeNumber = (kg: number) => trainingVolumeTonnes(locale, kg);
-  // Axis graduations show numeric values; only measured positive volumes
-  // may use the below-precision marker.
-  const axisTick = (kg: number) =>
-    formatNumber(locale, kg / 1_000, {
-      maximumFractionDigits: 3,
-      ...(kg >= 1e9 || (kg > 0 && kg < 1) ? { notation: 'scientific' } : {}),
-    });
-  const formatAxisTick = (kg: number, index: number) =>
-    index === 0 ? volumeLabel(kg, axisTick(kg)) : axisTick(kg);
-  const volumeLabel = (v: number, value = volumeNumber(v)) =>
-    t('progress.valueKg', { value });
+  const total = mass(totalVolume);
+  const volumeLabel = (kg: number) => t('progress.valueKg', mass(kg));
   const fullDate = (v: number) => progressDate(locale, v);
   const shortMonth = (v: number) => formatDate(locale, v, { month: 'short' });
   const pointLabel = (p: WorkoutVolume) =>
     t('progress.point', {
       name: p.workoutName,
       date: fullDate(p.finishedAt),
-      value: volumeNumber(p.volume),
+      ...mass(p.volume),
     });
   const [allOpen, setAllOpen] = useState(false);
   const { width, fontScale } = useWindowDimensions();
   const [measuredWidth, setMeasuredWidth] = useState<number>();
   const recent = workoutVolumes.slice(0, 7).reverse();
   const scale = volumeChartScale(recent.map((point) => point.volume));
+  // One unit for all axis ticks. Individual points use their own display unit.
+  const axisPoints = period === '1W' ? recent : workoutVolumes;
+  const axis = massAxis(
+    locale,
+    unit,
+    axisPoints.reduce((max, point) => Math.max(max, point.volume), 0),
+  );
+  const axisUnit = axis.unitLabel;
+  const formatAxisTick = (kg: number, index: number) => {
+    const value = axis.tick(kg);
+    return index === 0
+      ? t('progress.valueKg', { value, weightUnit: axisUnit })
+      : value;
+  };
   const textScale = Math.max(1, fontScale);
   const plotHeight = spacing.xxxl * 2 * textScale;
   const axisWidth = Math.max(
@@ -114,7 +115,7 @@ export function TrainingVolume({
     1,
     ...recent.map((point) =>
       Math.ceil(
-        (volumeNumber(point.volume).length *
+        (volumeLabel(point.volume).length *
           progressTypography.chartValue.fontSize *
           0.6 *
           textScale) /
@@ -142,7 +143,7 @@ export function TrainingVolume({
         : colors.textSecondary;
   const changeAmount =
     comparison && comparison.kind !== 'unavailable'
-      ? volumeNumber(Math.abs(comparison.delta))
+      ? mass(Math.abs(comparison.delta))
       : undefined;
   const changeSign =
     comparison && 'delta' in comparison && comparison.delta > 0 ? '+' : '−';
@@ -152,9 +153,8 @@ export function TrainingVolume({
       : comparison.kind === 'unchanged'
         ? t('volume.noChange')
         : t('progress.valueKg', {
-            value: changeAmount?.startsWith('<')
-              ? changeAmount
-              : changeSign + changeAmount,
+            value: changeSign + changeAmount!.value,
+            weightUnit: changeAmount!.weightUnit,
           });
   const changeLabel =
     !comparison || comparison.kind === 'unavailable'
@@ -165,12 +165,16 @@ export function TrainingVolume({
             comparison.kind === 'increase'
               ? 'volume.increased'
               : 'volume.decreased',
-            { amount: changeAmount! },
+            {
+              amount: changeAmount!.value,
+              weightUnit: changeAmount!.weightUnit,
+            },
           );
 
   const measure = t('chart.workoutVolume');
   const chartAxisLabel = t('progress.valueKg', {
     value: t('chart.title', { measure }),
+    weightUnit: axisUnit,
   });
 
   return (
@@ -178,9 +182,9 @@ export function TrainingVolume({
       <Text style={s.cardLabel}>{t('volume.heading')}</Text>
       <View style={s.totalRow}>
         <Text style={[s.big, { flexBasis: spacing.xxxl * 4 * textScale }]}>
-          {volumeNumber(totalVolume)}
+          {total.value}
           {'\u00a0'}
-          <Text style={s.unit}>{unitLabel}</Text>
+          <Text style={s.unit}>{total.weightUnit}</Text>
         </Text>
         {comparison ? (
           <View
@@ -228,8 +232,8 @@ export function TrainingVolume({
                     total: workoutVolumes.length,
                   })
                 : period === '1M'
-                  ? t('volume.lastThirty')
-                  : t('volume.byWorkout')}
+                  ? t('volume.lastThirty', { weightUnit: axisUnit })
+                  : t('volume.byWorkout', { weightUnit: axisUnit })}
             </Text>
             <Pressable
               accessibilityRole="button"
@@ -255,7 +259,8 @@ export function TrainingVolume({
               }
               end={now}
               volumeDisplay={{
-                formatNumber: volumeNumber,
+                formatPoint: pointLabel,
+                axisUnit,
                 formatTick: formatAxisTick,
               }}
             />
@@ -337,7 +342,7 @@ export function TrainingVolume({
                               ]}
                             >
                               <Text style={s.pointValue}>
-                                {volumeNumber(point.volume)}
+                                {volumeLabel(point.volume)}
                               </Text>
                               <View
                                 style={[

@@ -851,10 +851,17 @@ completed sets and storage remain unchanged.
 
 ### Progress
 
-In Progress → Overview, the Training Volume card displays metric tonnes with
-up to three fractional digits, including the period total, comparison, charts
-and workout list. Sum saved kilogram volumes before converting; this display
-does not affect workout history, source weights or the weight unit preference.
+Profile → Personalization → Measurement system applies to mass and distance.
+Region keeps the existing default. Metric presents recorded mass below 1,000 kg
+in kilograms and at/above 1,000 kg in metric tonnes with exactly three decimal
+places. Imperial presents mass in pounds. Sum saved kilogram volumes before
+converting, including totals and period differences. Charts use one scale unit;
+individual points and rows display their actual units. Inputs continue to use
+kg or lb, converting to canonical kg at save without rewriting saved data on
+a preference change. The distance formatter uses metres below 1,000 m, then
+kilometres with three decimal places; in imperial it uses feet below one mile,
+then miles with three decimal places. No new distance entry or change to
+existing workout records is introduced by this formatting rule.
 
 Training Volume compares the selected rolling window with the immediately
 preceding window of the same duration. 1M is the last 30 local-calendar days,

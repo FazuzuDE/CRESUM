@@ -1,4 +1,4 @@
-import { displayWeightNumber } from '@/lib/weight-units';
+import { massAxis } from '@/lib/i18n/measurements';
 import { useWeightUnits } from './WeightUnitsProvider';
 import { createThemedStyles } from '@/components/AppThemeProvider';
 import { LocalizedText as Text } from '@/components/LayoutDirection';
@@ -6,10 +6,9 @@ import { useMemo, useState } from 'react';
 import { Pressable, View, useWindowDimensions } from 'react-native';
 import type { WorkoutVolume } from '@/lib/progress-analytics';
 import { volumeTrendModel, nearestTrendPoint } from '@/lib/volume-trend';
-import { volumeChartScale, volumeChartTick } from '@/lib/training-volume-chart';
+import { volumeChartScale } from '@/lib/training-volume-chart';
 import { progressTypography, spacing, typography } from '@/lib/theme';
 import { useLocalization } from './LocalizationProvider';
-import { METRIC_TONNE } from '@/lib/i18n/engine';
 import { formatDate } from '@/lib/i18n/format';
 import { progressDate } from '@/lib/i18n/progress';
 
@@ -31,7 +30,8 @@ export function VolumeTrendChart({
   measureLabel?: string;
   formatPoint?: (point: WorkoutVolume) => string;
   volumeDisplay?: {
-    formatNumber: (value: number) => string;
+    formatPoint: (point: WorkoutVolume) => string;
+    axisUnit: string;
     formatTick: (value: number, index: number) => string;
   };
   singlePointMessage?: string;
@@ -40,20 +40,30 @@ export function VolumeTrendChart({
   onSelectPoint?: (point: WorkoutVolume) => void;
 }) {
   const s = useStyles();
-  const { t, locale } = useLocalization(
-    volumeDisplay ? METRIC_TONNE : undefined,
+  const { t, locale } = useLocalization();
+  const { unit, mass } = useWeightUnits();
+  const axis = massAxis(
+    locale,
+    unit,
+    workouts.reduce((max, point) => Math.max(max, point.volume), 0),
   );
-  const { unit, number: weightNumber } = useWeightUnits();
   const tickLabel =
     volumeDisplay?.formatTick ??
-    ((tick: number) =>
-      volumeChartTick(displayWeightNumber(tick, unit), locale));
+    ((tick: number, index: number) =>
+      index === 0
+        ? t('progress.valueKg', {
+            value: axis.tick(tick),
+            weightUnit: axis.unitLabel,
+          })
+        : axis.tick(tick));
   const measureLabel = customMeasureLabel ?? t('chart.workoutVolume');
-  const axisLabel = volumeDisplay
-    ? t('progress.valueKg', {
-        value: t('chart.title', { measure: measureLabel }),
-      })
-    : t('chart.scale', { measure: measureLabel });
+  const axisLabel =
+    !volumeDisplay && unit === 'kg' && axis.unitLabel === t('progress.kg')
+      ? t('chart.scale', { measure: measureLabel })
+      : t('progress.valueKg', {
+          value: t('chart.title', { measure: measureLabel }),
+          weightUnit: volumeDisplay?.axisUnit ?? axis.unitLabel,
+        });
   const singlePointMessage = customSinglePointMessage ?? t('chart.oneWorkout');
   const itemLabel = customItemLabel ?? t('chart.workout');
   const { width, fontScale } = useWindowDimensions();
@@ -103,13 +113,12 @@ export function VolumeTrendChart({
     model.points.find((p) => p.data.workoutId === selectedId) ??
     model.points.at(-1);
   const label = (p: WorkoutVolume) =>
-    formatPoint
-      ? formatPoint(p)
-      : t('progress.point', {
-          name: p.workoutName,
-          date: progressDate(locale, p.finishedAt),
-          value: (volumeDisplay?.formatNumber ?? weightNumber)(p.volume),
-        });
+    (formatPoint ?? volumeDisplay?.formatPoint)?.(p) ??
+    t('progress.point', {
+      name: p.workoutName,
+      date: progressDate(locale, p.finishedAt),
+      ...mass(p.volume),
+    });
   return (
     <View
       style={{ direction: 'ltr' }}

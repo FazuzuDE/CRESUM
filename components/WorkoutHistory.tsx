@@ -36,6 +36,7 @@ import { useLocalization } from './LocalizationProvider';
 import { useWeightUnits } from './WeightUnitsProvider';
 import { formatDate, formatEntryNumber } from '@/lib/i18n/format';
 import { localizedHistoryFilterLabel } from '@/lib/i18n/history';
+import type { WeightDisplay } from '@/lib/i18n/measurements';
 import type { Translate } from '@/lib/i18n/messages';
 
 const completedAt = (workout: WorkoutSession): number =>
@@ -44,7 +45,7 @@ const completedAt = (workout: WorkoutSession): number =>
 const workoutMetadata = (
   workout: WorkoutSession,
   t: Translate,
-  weightNumber: (value: number) => string,
+  mass: (value: number) => WeightDisplay,
 ): string => {
   if (
     workout.exercises.length &&
@@ -58,10 +59,12 @@ const workoutMetadata = (
     );
   }
   const completed = completedSetCount(workout);
+  const displayed = mass(volume(workout));
   return t('history.metadata', {
     time: duration(completedAt(workout) - workout.startedAt),
     sets: t('history.completedSets', { count: completed }),
-    volume: weightNumber(volume(workout)),
+    volume: displayed.value,
+    weightUnit: displayed.weightUnit,
   });
 };
 
@@ -78,7 +81,7 @@ export function WorkoutHistory({
 }) {
   const s = useStyles();
   const { t, locale } = useLocalization();
-  const { entry: weightText, number: weightNumber } = useWeightUnits();
+  const { mass, recordedWeight } = useWeightUnits();
   const [selectedId, setSelectedId] = useState(initialWorkoutId);
   const [cardioHistory, setCardioHistory] =
     useState<ReadonlyMap<string, CardioTimer>>();
@@ -141,9 +144,7 @@ export function WorkoutHistory({
               second: 'numeric',
             })}
           </Text>
-          <Text style={s.metadata}>
-            {workoutMetadata(selected, t, weightNumber)}
-          </Text>
+          <Text style={s.metadata}>{workoutMetadata(selected, t, mass)}</Text>
           {effortControls ? (
             <SessionEffortEditor
               key={selected.id}
@@ -232,7 +233,7 @@ export function WorkoutHistory({
                                 (row) => row.id === set.id,
                               ),
                             ),
-                            weight: weightText(set.weight),
+                            ...recordedWeight(set.weight),
                             reps: formatEntryNumber(locale, set.reps),
                           })
                         : t('history.bilateralSet', {
@@ -243,7 +244,7 @@ export function WorkoutHistory({
                                 (row) => row.id === set.id,
                               ),
                             ),
-                            weight: weightText(set.weight),
+                            ...recordedWeight(set.weight),
                             reps: formatEntryNumber(locale, set.reps),
                             other: formatEntryNumber(locale, set.otherSideReps),
                           })}
@@ -297,7 +298,7 @@ export function WorkoutHistory({
                 })}
               </Text>
               <Text style={s.metadata}>
-                {workoutMetadata(workout, t, weightNumber)}
+                {workoutMetadata(workout, t, mass)}
                 {workout.deload ? ` · ${t('deload.title')}` : ''}
               </Text>
             </GlassCard>

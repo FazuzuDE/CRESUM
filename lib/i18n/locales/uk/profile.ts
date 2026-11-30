@@ -12,7 +12,7 @@ export default {
   'gym.remove': 'Видалити зал',
   'profile.personalDetails': 'Особисті дані',
   'profile.trainingGoal': 'Мета тренувань',
-  'profile.weightUnits': 'Одиниці ваги',
+  'profile.weightUnits': 'Система мір',
   'profile.byRegion': 'За регіоном',
   'profile.pounds': 'Фунти',
   'profile.savePersonalization': 'Зберегти зміни',
@@ -321,7 +321,7 @@ export default {
   'conflict.started': 'Тренування: {{date}}',
   'conflict.finished': 'Завершено: {{date}}',
   'conflict.unknownEdit': 'Час редагування невідомий',
-  'conflict.volume': '{{volume}} кг зафіксованого обсягу',
+  'conflict.volume': '{{volume}} {{weightUnit}} зафіксованого обсягу',
   'conflict.noVolume': 'Дані про обсяг відсутні',
   'conflict.partialVolume':
     'Дані про обсяг є для {{measured}} із {{completed}} завершених підходів',

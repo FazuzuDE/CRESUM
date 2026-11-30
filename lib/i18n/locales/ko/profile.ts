@@ -12,7 +12,7 @@ export default {
   'gym.remove': '헬스장 삭제',
   'profile.personalDetails': '개인 정보',
   'profile.trainingGoal': '운동 목표',
-  'profile.weightUnits': '무게 단위',
+  'profile.weightUnits': '측정 단위계',
   'profile.byRegion': '지역에 따름',
   'profile.pounds': '파운드',
   'profile.savePersonalization': '변경 사항 저장',
@@ -311,7 +311,7 @@ export default {
   'conflict.started': '운동: {{date}}',
   'conflict.finished': '완료: {{date}}',
   'conflict.unknownEdit': '편집 시간 알 수 없음',
-  'conflict.volume': '기록 볼륨 {{volume}} kg',
+  'conflict.volume': '기록 볼륨 {{volume}} {{weightUnit}}',
   'conflict.noVolume': '볼륨 이용 불가',
   'conflict.partialVolume':
     '완료한 {{completed}}세트 중 {{measured}}세트에 볼륨 데이터가 있습니다',

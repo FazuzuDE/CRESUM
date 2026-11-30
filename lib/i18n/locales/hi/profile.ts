@@ -12,7 +12,7 @@ export default {
   'gym.remove': 'जिम हटाएँ',
   'profile.personalDetails': 'व्यक्तिगत जानकारी',
   'profile.trainingGoal': 'प्रशिक्षण का लक्ष्य',
-  'profile.weightUnits': 'वज़न की इकाइयाँ',
+  'profile.weightUnits': 'मापन प्रणाली',
   'profile.byRegion': 'क्षेत्र के अनुसार',
   'profile.pounds': 'पाउंड',
   'profile.savePersonalization': 'बदलाव सहेजें',
@@ -300,7 +300,7 @@ export default {
   'conflict.started': 'वर्कआउट: {{date}}',
   'conflict.finished': 'समाप्त: {{date}}',
   'conflict.unknownEdit': 'बदलाव का समय पता नहीं',
-  'conflict.volume': 'दर्ज ट्रेनिंग वॉल्यूम {{volume}} किग्रा',
+  'conflict.volume': 'दर्ज ट्रेनिंग वॉल्यूम {{volume}} {{weightUnit}}',
   'conflict.noVolume': 'ट्रेनिंग वॉल्यूम उपलब्ध नहीं है',
   'conflict.partialVolume':
     '{{completed}} पूरे किए सेट में से {{measured}} में वॉल्यूम डेटा है',

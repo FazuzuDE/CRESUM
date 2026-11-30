@@ -1,3 +1,4 @@
+import { distanceUnits } from '@/lib/i18n/measurements';
 import {
   useRef,
   useState,
@@ -370,11 +371,10 @@ export function Personalization({
               setProblem(undefined);
             }}
           />
-          {preference === 'region' ? (
-            <Text style={s.unit}>
-              {t('profile.byRegion')} · {unitLabel}
-            </Text>
-          ) : null}
+          <Text style={s.unit}>
+            {preference === 'region' ? t('profile.byRegion') + ' · ' : ''}
+            {unitLabel} · {distanceUnits(locale, unit)}
+          </Text>
         </View>
         {problem ? (
           <Text accessibilityRole="alert" style={s.error}>

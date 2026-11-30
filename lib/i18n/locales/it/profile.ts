@@ -12,7 +12,7 @@ export default {
   'gym.remove': 'Elimina palestra',
   'profile.personalDetails': 'Dati personali',
   'profile.trainingGoal': 'Obiettivo di allenamento',
-  'profile.weightUnits': 'Unità di peso',
+  'profile.weightUnits': 'Sistema di misura',
   'profile.byRegion': 'In base alla regione',
   'profile.pounds': 'Libbre',
   'profile.savePersonalization': 'Salva modifiche',
@@ -322,7 +322,7 @@ export default {
   'conflict.started': 'Allenamento: {{date}}',
   'conflict.finished': 'Finito: {{date}}',
   'conflict.unknownEdit': 'Modifica tempo sconosciuto',
-  'conflict.volume': '{{volume}} kg volume registrato',
+  'conflict.volume': '{{volume}} {{weightUnit}} volume registrato',
   'conflict.noVolume': 'Volume non disponibile',
   'conflict.partialVolume':
     '{{measured}} di {{completed}} serie completati hanno dati di volume',

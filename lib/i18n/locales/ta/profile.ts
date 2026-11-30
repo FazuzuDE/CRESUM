@@ -12,7 +12,7 @@ export default {
   'gym.remove': 'கூடத்தை நீக்கு',
   'profile.personalDetails': 'தனிப்பட்ட விவரங்கள்',
   'profile.trainingGoal': 'பயிற்சி இலக்கு',
-  'profile.weightUnits': 'எடை அலகுகள்',
+  'profile.weightUnits': 'அளவீட்டு முறை',
   'profile.byRegion': 'பிராந்தியத்தின்படி',
   'profile.pounds': 'பவுண்டுகள்',
   'profile.savePersonalization': 'மாற்றங்களைச் சேமி',
@@ -316,7 +316,7 @@ export default {
   'conflict.started': 'உடற்பயிற்சி: {{date}}',
   'conflict.finished': 'முடிந்தது: {{date}}',
   'conflict.unknownEdit': 'தெரியாத நேரம்',
-  'conflict.volume': '{{volume}} கிலோ பதிவு செய்யப்பட்ட அளவு',
+  'conflict.volume': '{{volume}} {{weightUnit}} பதிவு செய்யப்பட்ட அளவு',
   'conflict.noVolume': 'தொகுதி கிடைக்கவில்லை',
   'conflict.partialVolume':
     '{{completed}} ல் {{measured}} முடிந்த தொகுப்புகள் அளவு தரவுகளைக் கொண்டுள்ளன',

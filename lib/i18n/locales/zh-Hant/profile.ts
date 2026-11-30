@@ -12,7 +12,7 @@ export default {
   'gym.remove': '刪除健身房',
   'profile.personalDetails': '個人資料',
   'profile.trainingGoal': '訓練目標',
-  'profile.weightUnits': '重量單位',
+  'profile.weightUnits': '度量衡制度',
   'profile.byRegion': '依地區',
   'profile.pounds': '磅',
   'profile.savePersonalization': '儲存變更',
@@ -283,7 +283,7 @@ export default {
   'conflict.started': '訓練：{{date}}',
   'conflict.finished': '結束：{{date}}',
   'conflict.unknownEdit': '修改時間未知',
-  'conflict.volume': '記錄訓練量 {{volume}} 公斤',
+  'conflict.volume': '記錄訓練量 {{volume}} {{weightUnit}}',
   'conflict.noVolume': '訓練量無法使用',
   'conflict.partialVolume':
     '{{completed}} 個已完成組中有 {{measured}} 組具有訓練量資料',

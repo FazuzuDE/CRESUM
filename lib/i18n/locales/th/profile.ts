@@ -12,7 +12,7 @@ export default {
   'gym.remove': 'ลบยิม',
   'profile.personalDetails': 'ข้อมูลส่วนตัว',
   'profile.trainingGoal': 'เป้าหมายการฝึก',
-  'profile.weightUnits': 'หน่วยน้ำหนัก',
+  'profile.weightUnits': 'ระบบการวัด',
   'profile.byRegion': 'ตามภูมิภาค',
   'profile.pounds': 'ปอนด์',
   'profile.savePersonalization': 'บันทึกการเปลี่ยนแปลง',
@@ -271,7 +271,7 @@ export default {
   'conflict.started': 'ฝึกวันที่ {{date}}',
   'conflict.finished': 'จบเมื่อ {{date}}',
   'conflict.unknownEdit': 'ไม่ทราบเวลาแก้ไข',
-  'conflict.volume': 'ปริมาณที่บันทึก {{volume}} กก.',
+  'conflict.volume': 'ปริมาณที่บันทึก {{volume}} {{weightUnit}}',
   'conflict.noVolume': 'ไม่มีข้อมูลปริมาณ',
   'conflict.partialVolume':
     'มีข้อมูลปริมาณ {{measured}} จาก {{completed}} เซตที่ทำเสร็จ',

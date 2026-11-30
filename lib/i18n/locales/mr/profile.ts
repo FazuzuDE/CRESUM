@@ -12,7 +12,7 @@ export default {
   'gym.remove': 'व्यायामशाळा हटवा',
   'profile.personalDetails': 'वैयक्तिक माहिती',
   'profile.trainingGoal': 'प्रशिक्षणाचे उद्दिष्ट',
-  'profile.weightUnits': 'वजनाची एकके',
+  'profile.weightUnits': 'मापन पद्धती',
   'profile.byRegion': 'प्रदेशानुसार',
   'profile.pounds': 'पाउंड',
   'profile.savePersonalization': 'बदल जतन करा',
@@ -301,7 +301,7 @@ export default {
   'conflict.started': 'व्यायाम सत्र: {{date}}',
   'conflict.finished': 'पूर्ण झाले: {{date}}',
   'conflict.unknownEdit': 'बदलण्याची वेळ माहीत नाही',
-  'conflict.volume': 'नोंदवलेला प्रशिक्षण भार {{volume}} किलो',
+  'conflict.volume': 'नोंदवलेला प्रशिक्षण भार {{volume}} {{weightUnit}}',
   'conflict.noVolume': 'प्रशिक्षण भार उपलब्ध नाही',
   'conflict.partialVolume':
     '{{completed}} पूर्ण सेटपैकी {{measured}} सेटमध्ये प्रशिक्षण भाराचा डेटा आहे',
