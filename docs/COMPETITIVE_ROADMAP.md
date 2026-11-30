@@ -328,6 +328,21 @@ migration, low storage, unknown versions and retry; no silent reset. Use
 installed-build upgrade tests on iOS/Android in addition to fixture tests.
 Do not change native identifiers or schema versions merely for PR numbering.
 
+The upgrade durability tests load a synthetic, frozen fixture with the keys
+and layout used by 0.3.75. The fixture covers an active workout and rest
+deadline, history, a custom plan, exercise rest preferences, profile, manual
+weight units and language, and a running program cardio timer. A separate
+legacy fixture simulates a rejected migration write and verifies that retry
+keeps the source documents and restores one copy of each workout.
+
+Installed-build acceptance is still pending. On each platform, write the
+same representative data in an earlier installable build, record the
+build and values, and install the candidate over it without clearing data.
+Check the first offline launch, resume and finish the active workout, then
+relaunch to verify history contains the completion exactly once. Repeat
+with a running rest deadline and after its expiry. Record the real device,
+OS, both builds and results.
+
 ### P1 — Temporary exercise alternatives
 
 Extend the existing active exercise editor, canonical library and plan
