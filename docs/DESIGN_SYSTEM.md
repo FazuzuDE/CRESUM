@@ -10,6 +10,10 @@ visible. Native timer display must mirror durable state. Photo sharing and
 voice recording require explicit actions; voice drafts use existing set entry.
 Detailed layouts require focused review. See [competitive specification](COMPETITIVE_ROADMAP.md).
 
+Switching dock tabs preserves an open Progress exercise discovery screen.
+Explicitly reselecting Progress returns to its overview and closes that
+discovery screen while keeping the muscle map mounted.
+
 ## Sliding selection — approved 2026-11-29
 
 Use a single sliding indicator in the glass bottom menu and equivalent
