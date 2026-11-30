@@ -163,4 +163,10 @@ export default {
   'workout.restBySetType': 'Nghỉ theo loại hiệp',
   'workout.warmupRest': 'Nghỉ sau hiệp khởi động (giây)',
   'workout.workingRest': 'Nghỉ sau hiệp chính (giây)',
+  'workout.supersets': 'Superset',
+  'workout.supersetAdd': 'Thêm superset',
+  'workout.supersetRemove': 'Xóa superset',
+  'workout.supersetOrder': 'Chọn hai bài tập theo thứ tự muốn thực hiện.',
+  'workout.supersetMemberRest': 'Nghỉ giữa các bài tập (giây)',
+  'workout.supersetRoundRest': 'Nghỉ giữa các vòng (giây)',
 } as const;

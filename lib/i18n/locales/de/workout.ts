@@ -174,4 +174,10 @@ export default {
   'workout.restBySetType': 'Pause nach Satztyp',
   'workout.warmupRest': 'Pause nach Aufwärmsatz (Sek.)',
   'workout.workingRest': 'Pause nach Arbeitssatz (Sek.)',
+  'workout.supersets': 'Supersätze',
+  'workout.supersetAdd': 'Supersatz hinzufügen',
+  'workout.supersetRemove': 'Supersatz entfernen',
+  'workout.supersetOrder': 'Wähle zwei Übungen in der gewünschten Reihenfolge.',
+  'workout.supersetMemberRest': 'Pause zwischen Übungen (Sek.)',
+  'workout.supersetRoundRest': 'Pause zwischen Runden (Sek.)',
 } as const;

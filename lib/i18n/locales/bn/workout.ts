@@ -165,4 +165,10 @@ export default {
   'workout.restBySetType': 'সেটের ধরন অনুযায়ী বিশ্রাম',
   'workout.warmupRest': 'ওয়ার্ম-আপের পর বিশ্রাম (সেকেন্ড)',
   'workout.workingRest': 'মূল সেটের পর বিশ্রাম (সেকেন্ড)',
+  'workout.supersets': 'সুপারসেট',
+  'workout.supersetAdd': 'সুপারসেট যোগ করুন',
+  'workout.supersetRemove': 'সুপারসেট সরান',
+  'workout.supersetOrder': 'যে ক্রমে করবেন, সেই ক্রমে দুটি ব্যায়াম বেছে নিন।',
+  'workout.supersetMemberRest': 'ব্যায়ামের মাঝে বিশ্রাম (সেকেন্ড)',
+  'workout.supersetRoundRest': 'রাউন্ডের মাঝে বিশ্রাম (সেকেন্ড)',
 } as const;

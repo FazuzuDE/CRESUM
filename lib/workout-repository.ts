@@ -18,6 +18,7 @@ import {
 import { validGroupSequence } from './exercise-groups';
 import { canonicalExerciseId } from './exercise-library';
 import { isCardioTimer } from './cardio-timer';
+import { validWorkoutSupersets } from './workout-supersets';
 
 // Stable on-device identifiers survive the CRESUM rebrand; renaming them
 // without a data migration would hide existing workouts and history.
@@ -255,6 +256,12 @@ function session(
     };
   });
   if (!validGroupSequence(exercises)) return invalid();
+  const supersets = value.supersets;
+  if (
+    supersets !== undefined &&
+    (kind !== 'active' || !validWorkoutSupersets(supersets, exercises))
+  )
+    return invalid();
   if (
     !legacy &&
     (!Number.isInteger(value.currentExerciseIndex) ||
@@ -288,6 +295,17 @@ function session(
       ? {}
       : { baseRestSeconds: value.baseRestSeconds }),
     restEndsAt: value.restEndsAt as number | undefined,
+    ...(supersets === undefined
+      ? {}
+      : {
+          supersets: supersets.map(
+            ({ exerciseIds, memberRestSeconds, roundRestSeconds }) => ({
+              exerciseIds,
+              memberRestSeconds,
+              roundRestSeconds,
+            }),
+          ),
+        }),
     ...(typeRest === undefined
       ? {}
       : {

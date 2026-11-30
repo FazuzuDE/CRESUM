@@ -172,4 +172,10 @@ export default {
   'workout.restBySetType': 'Pauza podle typu série',
   'workout.warmupRest': 'Pauza po zahřívací sérii (s)',
   'workout.workingRest': 'Pauza po pracovní sérii (s)',
+  'workout.supersets': 'Supersérie',
+  'workout.supersetAdd': 'Přidat supersérii',
+  'workout.supersetRemove': 'Odebrat supersérii',
+  'workout.supersetOrder': 'Vyberte dva cviky v pořadí provedení.',
+  'workout.supersetMemberRest': 'Pauza mezi cviky (s)',
+  'workout.supersetRoundRest': 'Pauza mezi koly (s)',
 } as const;

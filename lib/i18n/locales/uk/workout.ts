@@ -174,4 +174,10 @@ export default {
   'workout.restBySetType': 'Відпочинок за типом підходу',
   'workout.warmupRest': 'Відпочинок після розминки (с)',
   'workout.workingRest': 'Відпочинок після робочого підходу (с)',
+  'workout.supersets': 'Суперсети',
+  'workout.supersetAdd': 'Додати суперсет',
+  'workout.supersetRemove': 'Прибрати суперсет',
+  'workout.supersetOrder': 'Вибери дві вправи в порядку виконання.',
+  'workout.supersetMemberRest': 'Відпочинок між вправами (с)',
+  'workout.supersetRoundRest': 'Відпочинок між раундами (с)',
 } as const;

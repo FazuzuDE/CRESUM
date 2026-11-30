@@ -171,4 +171,11 @@ export default {
   'workout.restBySetType': 'Rust per settype',
   'workout.warmupRest': 'Rust na opwarmset (sec.)',
   'workout.workingRest': 'Rust na werkset (sec.)',
+  'workout.supersets': 'Supersets beheren',
+  'workout.supersetAdd': 'Superset toevoegen',
+  'workout.supersetRemove': 'Superset verwijderen',
+  'workout.supersetOrder':
+    'Kies twee oefeningen in de volgorde waarin je ze wilt doen.',
+  'workout.supersetMemberRest': 'Rust tussen oefeningen (sec.)',
+  'workout.supersetRoundRest': 'Rust tussen rondes (sec.)',
 } as const;

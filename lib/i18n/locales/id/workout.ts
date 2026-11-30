@@ -165,4 +165,10 @@ export default {
   'workout.restBySetType': 'Jeda menurut jenis set',
   'workout.warmupRest': 'Jeda setelah pemanasan (detik)',
   'workout.workingRest': 'Jeda setelah set kerja (detik)',
+  'workout.supersets': 'Superset',
+  'workout.supersetAdd': 'Tambah superset',
+  'workout.supersetRemove': 'Hapus superset',
+  'workout.supersetOrder': 'Pilih dua latihan sesuai urutan pelaksanaannya.',
+  'workout.supersetMemberRest': 'Jeda antarlatihan (detik)',
+  'workout.supersetRoundRest': 'Jeda antarputaran (detik)',
 } as const;

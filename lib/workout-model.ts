@@ -69,6 +69,12 @@ export type ProgramSlotContext = {
   slotIndex: number;
   date: string;
 };
+export type WorkoutSuperset = {
+  exerciseIds: [string, string];
+  memberRestSeconds: number;
+  roundRestSeconds: number;
+};
+
 export type WorkoutSession = {
   programSlot?: ProgramSlotContext;
   id: string;
@@ -82,6 +88,7 @@ export type WorkoutSession = {
   restOverrideSeconds?: number;
   restEndsAt?: number;
   setTypeRestSeconds?: SetTypeRestSeconds;
+  supersets?: WorkoutSuperset[];
   exercises: WorkoutExercise[];
 };
 

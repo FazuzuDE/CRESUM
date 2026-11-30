@@ -166,4 +166,11 @@ export default {
   'workout.restBySetType': 'Vila per typ av set',
   'workout.warmupRest': 'Vila efter uppvärmning (sek.)',
   'workout.workingRest': 'Vila efter arbetsset (sek.)',
+  'workout.supersets': 'Superset',
+  'workout.supersetAdd': 'Lägg till superset',
+  'workout.supersetRemove': 'Ta bort superset',
+  'workout.supersetOrder':
+    'Välj två övningar i den ordning du vill utföra dem.',
+  'workout.supersetMemberRest': 'Vila mellan övningar (sek.)',
+  'workout.supersetRoundRest': 'Vila mellan omgångar (sek.)',
 } as const;

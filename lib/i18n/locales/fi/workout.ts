@@ -168,4 +168,10 @@ export default {
   'workout.restBySetType': 'Tauko sarjatyypin mukaan',
   'workout.warmupRest': 'Tauko lämmittelysarjan jälkeen (s)',
   'workout.workingRest': 'Tauko työsarjan jälkeen (s)',
+  'workout.supersets': 'Supersarjat',
+  'workout.supersetAdd': 'Lisää supersarja',
+  'workout.supersetRemove': 'Poista supersarja',
+  'workout.supersetOrder': 'Valitse kaksi liikettä suoritusjärjestyksessä.',
+  'workout.supersetMemberRest': 'Tauko liikkeiden välissä (s)',
+  'workout.supersetRoundRest': 'Tauko kierrosten välissä (s)',
 } as const;
