@@ -1,5 +1,14 @@
 # CRESUM — Development Roadmap
 
+## Competitive follow-up — approved 2026-11-30
+
+P0: interaction continuity and upgrade durability extend P0.2/P0.1.
+P1: temporary exercise alternatives, gym profiles, deload, session effort,
+actual rest, HIIT and separate activity analytics extend existing workstreams.
+P2: native ongoing timer display and private progress photos.
+P3: voice set entry discovery. Preserve existing gates and approved queues.
+See [detailed specification](COMPETITIVE_ROADMAP.md#follow-up--approved-2026-11-30).
+
 ## P0.3 fast set entry — approved 2026-11-29
 
 Repeat and complete the focused set in two taps. The editor copies the previous
