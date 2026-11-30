@@ -191,6 +191,54 @@ it('requires explicit enable then merges distinct cloud/local history and surviv
   expect(x.server.rows.get('A')!.size).toBe(2);
   expect(next.getSnapshot().status).toBe('synced');
 });
+it('automatically retries queued classified history after the server upgrade without changing the mutation ID', async () => {
+  const typed: WorkoutSession = {
+    ...w('typed'),
+    exercises: [
+      {
+        id: 'e',
+        libraryId: 'barbell-bench-press',
+        name: 'Bench',
+        muscle: 'Chest',
+        sets: [
+          { id: 's', weight: '45', reps: '12', completedAt: 5, type: 'warmup' },
+        ],
+      },
+    ],
+  };
+  const x = await setup([typed, w('plain')]);
+  const server = x.server.api('A');
+  let supported = false;
+  const mutationIds: string[] = [];
+  const api = {
+    ...server,
+    supportsSetTypes: async () => supported,
+    publish: async (input: Parameters<typeof server.publish>[0]) => {
+      if (input.workoutId === 'typed') {
+        mutationIds.push(input.mutationId);
+        if (!supported) throw new HistoryProtocolError('unsupported');
+      }
+      return server.publish(input);
+    },
+  };
+  await x.engine.setAccount('A', api);
+  await x.engine.enable();
+  await x.engine.request();
+  expect(mutationIds).toHaveLength(1);
+  expect(x.server.rows.get('A')?.size).toBe(1);
+
+  x.engine.dispose();
+  const reopened = x.create();
+  supported = true;
+  await reopened.setAccount('A', api);
+  await reopened.request();
+  expect(mutationIds).toEqual([mutationIds[0], mutationIds[0]]);
+  expect(x.server.rows.get('A')?.size).toBe(2);
+  expect(
+    x.server.rows.get('A')?.get('typed')?.workout?.exercises[0].sets[0].type,
+  ).toBe('warmup');
+  expect(reopened.getSnapshot().status).toBe('synced');
+});
 it('never uploads known account A history to account B', async () => {
   const x = await setup();
   await x.engine.setAccount('A', x.server.api('A'));

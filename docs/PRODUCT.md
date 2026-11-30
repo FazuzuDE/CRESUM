@@ -23,8 +23,10 @@ The app retains the type in local history and full backups. Previous-value
 suggestions compare warm-up sets with warm-up sets and use working or
 unclassified sets for ordinary suggestions. Warm-ups count toward logged
 sets and volume. Estimated one-rep-max records use working and unclassified
-sets. Older records stay unclassified. Cloud upload of classified workouts
-waits for a server that advertises support for set types.
+sets. Older records stay unclassified. On a server with completed-history
+protocol v3, the app restores set types from the cloud and retries previously
+blocked uploads with their original operation IDs. Older clients can still
+sync unclassified history and must update when a response contains typed sets.
 
 ## Supersets in active workouts
 

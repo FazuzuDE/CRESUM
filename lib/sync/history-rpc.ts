@@ -96,9 +96,9 @@ function category(error: unknown): SyncErrorKind {
 }
 export class HistoryRpc {
   constructor(private readonly rpc: HistoryRpcCall) {}
-  private async equipmentSupport(
+  private async historyProtocol(
     payload: CloudHistoryWorkout | null = null,
-  ): Promise<boolean> {
+  ): Promise<1 | 2 | 3> {
     let capabilities: unknown;
     try {
       capabilities = await this.call('get_equipment_group_capabilities', {});
@@ -109,6 +109,8 @@ export class HistoryRpc {
       object(capabilities) &&
       capabilities.historyGroups === 1 &&
       capabilities.historyProtocol === 2;
+    const typed =
+      supported && object(capabilities) && capabilities.historySetTypes === 1;
     if (
       payload?.exercises.some((e) => e.exercise_group !== undefined) &&
       !supported
@@ -118,12 +120,13 @@ export class HistoryRpc {
       payload?.exercises.some((exercise) =>
         exercise.sets.some((set) => set.set_type !== undefined),
       ) &&
-      (!supported ||
-        !object(capabilities) ||
-        capabilities.historySetTypes !== 1)
+      !typed
     )
       throw new HistoryProtocolError('unsupported');
-    return supported;
+    return typed ? 3 : supported ? 2 : 1;
+  }
+  async supportsSetTypes(): Promise<boolean> {
+    return (await this.historyProtocol()) === 3;
   }
   private async call(
     name: string,
@@ -140,9 +143,11 @@ export class HistoryRpc {
   }
   async get(workoutId: string): Promise<HistoryRemote | null> {
     if (typeof workoutId !== 'string') return invalid();
-    const upgraded = await this.equipmentSupport();
+    const protocol = await this.historyProtocol();
     const value = await this.call(
-      upgraded ? 'get_completed_workout_v2' : 'get_completed_workout',
+      protocol === 1
+        ? 'get_completed_workout'
+        : `get_completed_workout_v${protocol}`,
       {
         p_workout_id: workoutId,
       },
@@ -175,9 +180,11 @@ export class HistoryRpc {
       }
       if (payload.workout_id !== input.workoutId) return invalid();
     }
-    const upgraded = await this.equipmentSupport(payload);
+    const protocol = await this.historyProtocol(payload);
     const value = await this.call(
-      upgraded ? 'resolve_completed_workout_v2' : 'resolve_completed_workout',
+      protocol === 1
+        ? 'resolve_completed_workout'
+        : `resolve_completed_workout_v${protocol}`,
       {
         p_workout_id: input.workoutId,
         p_mutation_id: input.mutationId,
@@ -227,9 +234,11 @@ export class HistoryRpc {
       return invalid();
     }
     if (payload && payload.workout_id !== input.workoutId) return invalid();
-    const upgraded = await this.equipmentSupport(payload);
+    const protocol = await this.historyProtocol(payload);
     const result = await this.call(
-      upgraded ? 'publish_completed_workout_v2' : 'publish_completed_workout',
+      protocol === 1
+        ? 'publish_completed_workout'
+        : `publish_completed_workout_v${protocol}`,
       {
         p_workout_id: input.workoutId,
         p_mutation_id: input.mutationId,
@@ -251,9 +260,11 @@ export class HistoryRpc {
   async pull(after = '0', limit = 50): Promise<HistoryPage> {
     if (!cursor(after) || !Number.isInteger(limit) || limit < 1 || limit > 100)
       return invalid();
-    const upgraded = await this.equipmentSupport();
+    const protocol = await this.historyProtocol();
     const result = await this.call(
-      upgraded ? 'pull_completed_workouts_v2' : 'pull_completed_workouts',
+      protocol === 1
+        ? 'pull_completed_workouts'
+        : `pull_completed_workouts_v${protocol}`,
       {
         p_after: after,
         p_limit: limit,
