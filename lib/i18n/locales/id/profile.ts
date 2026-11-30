@@ -12,7 +12,7 @@ export default {
   'gym.remove': 'Hapus gym',
   'profile.personalDetails': 'Data pribadi',
   'profile.trainingGoal': 'Tujuan latihan',
-  'profile.weightUnits': 'Satuan berat',
+  'profile.weightUnits': 'Sistem pengukuran',
   'profile.byRegion': 'Sesuai wilayah',
   'profile.pounds': 'Pon',
   'profile.savePersonalization': 'Simpan perubahan',
@@ -315,7 +315,7 @@ export default {
   'conflict.started': 'Sesi latihan: {{date}}',
   'conflict.finished': 'Selesai: {{date}}',
   'conflict.unknownEdit': 'Waktu pengeditan tidak diketahui',
-  'conflict.volume': 'Volume tercatat {{volume}} kg',
+  'conflict.volume': 'Volume tercatat {{volume}} {{weightUnit}}',
   'conflict.noVolume': 'Volume tidak tersedia',
   'conflict.partialVolume':
     '{{measured}} dari {{completed}} set selesai memiliki data volume',

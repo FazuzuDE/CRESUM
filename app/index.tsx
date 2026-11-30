@@ -3,18 +3,14 @@ import {
   type SessionEffortControls,
 } from '@/components/SessionEffortEditor';
 import { KeyboardControls } from '@/components/KeyboardControls';
-import { createTranslator } from '@/lib/i18n/engine';
+import { formatMass } from '@/lib/i18n/measurements';
 import { useLocales } from 'expo-localization';
 import { Personalization } from '@/components/Personalization';
 import {
   WeightUnitsProvider,
   useWeightUnits,
 } from '@/components/WeightUnitsProvider';
-import {
-  displayWeight,
-  displayWeightNumber,
-  resolveWeightUnit,
-} from '@/lib/weight-units';
+import { displayWeight, resolveWeightUnit } from '@/lib/weight-units';
 import { GlassDialog } from '@/components/GlassDialog';
 import { ContentScrollView } from '@/components/ContentScrollView';
 import { ScrollReturnTransparency } from '@/components/ScrollReturnButton';
@@ -180,7 +176,7 @@ function Stats({
 }) {
   const s = useStyles();
   const { t, locale } = useLocalization();
-  const { unit, number: weightNumber } = useWeightUnits();
+  const { unit, recordedWeight } = useWeightUnits();
   const { fontScale } = useWindowDimensions();
   const [period, setPeriod] = useState<ProgressPeriodId>(
     DEFAULT_PROGRESS_PERIOD,
@@ -337,7 +333,7 @@ function Stats({
                             </Text>
                             <Text style={s.sub}>
                               {t('progress.loggedSet', {
-                                weight: weightNumber(r.weight),
+                                ...recordedWeight(r.weight),
                                 reps: formatNumber(locale, r.reps),
                               })}
                             </Text>
@@ -348,12 +344,11 @@ function Stats({
                             )}
                             <Text style={s.value2}>
                               {t('progress.valueKg', {
-                                value: fixedEstimateNumber(
+                                ...formatMass(
                                   locale,
-                                  displayWeightNumber(
-                                    r.estimatedOneRepMax,
-                                    unit,
-                                  ),
+                                  r.estimatedOneRepMax,
+                                  unit,
+                                  (value) => fixedEstimateNumber(locale, value),
                                 ),
                               })}
                             </Text>
@@ -680,7 +675,7 @@ function AppContent({
     onboardingState.answers.weightPreference,
     region,
   );
-  const weightT = createTranslator(locale, undefined, weightUnit);
+  const displayMass = (kg: number) => formatMass(locale, kg, weightUnit);
   const [acceptingProgram, setAcceptingProgram] = useState(false);
   const onboardingWrites = useRef(Promise.resolve());
   const onboardingEpoch = useRef(0);
@@ -1562,12 +1557,7 @@ function AppContent({
                 {t('workout.exercisesDone', { count: recap.exercises })}
               </Text>
               <Text style={s.h3}>
-                {weightT('home.volume', {
-                  value: formatNumber(
-                    locale,
-                    displayWeightNumber(recap.totalVolume, weightUnit),
-                  ),
-                })}
+                {t('home.volume', displayMass(recap.totalVolume))}
               </Text>
             </View>
             <Text style={s.sub}>
@@ -1575,15 +1565,12 @@ function AppContent({
                 ? t('volume.noComparison')
                 : t('workout.vsSimilar', {
                     change: [
-                      formatNumber(
-                        locale,
-                        displayWeightNumber(recap.change, weightUnit),
-                        {
-                          style: 'unit',
-                          unit: weightUnit === 'kg' ? 'kilogram' : 'pound',
-                          signDisplay: 'exceptZero',
-                        },
-                      ),
+                      t('progress.valueKg', {
+                        ...displayMass(recap.change),
+                        value:
+                          (recap.change > 0 ? '+' : '') +
+                          displayMass(recap.change).value,
+                      }),
                       ...(recap.fraction !== undefined &&
                       Number.isFinite(recap.fraction)
                         ? [

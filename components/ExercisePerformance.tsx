@@ -44,7 +44,7 @@ export function ExercisePerformance({ history, period, now }: Props) {
   const colors = useAppColors();
   const s = useStyles();
   const { t, locale } = useLocalization();
-  const { number: weightNumber } = useWeightUnits();
+  const { recordedWeight } = useWeightUnits();
   const [identityKey, setIdentityKey] = useState<string>();
   const [selectorOpen, setSelectorOpen] = useState(false);
   const [setsOpen, setSetsOpen] = useState(false);
@@ -216,11 +216,11 @@ export function ExercisePerformance({ history, period, now }: Props) {
                         <Text style={s.set}>
                           {set.otherSideReps === undefined
                             ? t('progress.loggedSet', {
-                                weight: weightNumber(set.weight),
+                                ...recordedWeight(set.weight),
                                 reps: formatNumber(locale, set.reps),
                               })
                             : t('progress.loggedBilateral', {
-                                weight: weightNumber(set.weight),
+                                ...recordedWeight(set.weight),
                                 reps: formatNumber(locale, set.reps),
                                 other: formatNumber(locale, set.otherSideReps),
                               })}

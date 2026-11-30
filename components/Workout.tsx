@@ -171,7 +171,7 @@ export function Workout({
   const colors = useAppColors();
   const s = useWorkoutStyles();
   const { t, locale } = useLocalization();
-  const { entry: weightText, number: weightNumber } = useWeightUnits();
+  const { entry: weightText, mass } = useWeightUnits();
   const [now, setNow] = useState(Date.now());
   const [removal, setRemoval] = useState<{
     sessionId: string;
@@ -366,6 +366,7 @@ export function Workout({
   const rest = remainingRestSeconds(session, now);
   const completed = completedSetCount(session);
   const total = totalSetCount(session);
+  const displayedVolume = mass(volume(session));
   const previous =
     exercise &&
     previousExercise(history, exercise.libraryId, session)?.sets.filter(
@@ -693,7 +694,8 @@ export function Workout({
               {t('workout.summary', {
                 completed: formatNumber(locale, completed),
                 count: total,
-                volume: weightNumber(volume(session)),
+                volume: displayedVolume.value,
+                weightUnit: displayedVolume.weightUnit,
               })}
             </Text>
           </View>

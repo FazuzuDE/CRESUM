@@ -30,15 +30,6 @@ export function volumeNumber(locale: AppLocale, value: number): string {
     ? formatNumber(locale, value, { maximumFractionDigits: 0 })
     : numericText(locale, String(value));
 }
-// Training Volume presents metric tonnes, independent of set-weight preferences.
-export function trainingVolumeTonnes(locale: AppLocale, kg: number): string {
-  const options = { maximumFractionDigits: 3 } as const;
-  if (kg > 0 && kg < 0.5) return `<${formatNumber(locale, 0.001, options)}`;
-  return formatNumber(locale, kg / 1_000, {
-    ...options,
-    ...(kg >= 1e9 ? { notation: 'scientific' } : {}),
-  });
-}
 export const progressDate = (locale: AppLocale, epoch: number) =>
   formatDate(locale, epoch, {
     year: 'numeric',

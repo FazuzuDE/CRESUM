@@ -1,5 +1,6 @@
 import { createThemedStyles } from '@/components/AppThemeProvider';
 import { LocalizedText as Text } from '@/components/LayoutDirection';
+import { useWeightUnits } from './WeightUnitsProvider';
 import { useLocalization } from './LocalizationProvider';
 import { useEffect, useRef, useState } from 'react';
 import { View } from 'react-native';
@@ -44,6 +45,7 @@ function Version({
 }) {
   const s = useStyles();
   const { t, locale } = useLocalization();
+  const { mass } = useWeightUnits();
   const displaySet = (set: WorkoutSet) =>
     set.otherSideReps === undefined
       ? t('conflict.setValue', {
@@ -105,7 +107,8 @@ function Version({
         <Text style={s.copy}>
           {measured
             ? t('conflict.volume', {
-                volume: formatNumber(locale, volume(workout)),
+                volume: mass(volume(workout)).value,
+                weightUnit: mass(volume(workout)).weightUnit,
               })
             : t('conflict.noVolume')}
         </Text>

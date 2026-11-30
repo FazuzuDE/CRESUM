@@ -12,7 +12,7 @@ export default {
   'gym.remove': 'Supprimer la salle',
   'profile.personalDetails': 'Données personnelles',
   'profile.trainingGoal': 'Objectif d’entraînement',
-  'profile.weightUnits': 'Unités de poids',
+  'profile.weightUnits': 'Système de mesure',
   'profile.byRegion': 'Selon la région',
   'profile.pounds': 'Livres',
   'profile.savePersonalization': 'Enregistrer les modifications',
@@ -328,7 +328,7 @@ export default {
   'conflict.started': 'Entraînement : {{date}}',
   'conflict.finished': 'Terminé : {{date}}',
   'conflict.unknownEdit': 'Date de modification inconnue',
-  'conflict.volume': 'Volume enregistré : {{volume}} kg',
+  'conflict.volume': 'Volume enregistré : {{volume}} {{weightUnit}}',
   'conflict.noVolume': 'Volume indisponible',
   'conflict.partialVolume':
     'Les données de volume sont disponibles pour {{measured}} séries terminées sur {{completed}}',

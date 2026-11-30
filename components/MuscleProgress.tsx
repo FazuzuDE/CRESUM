@@ -63,7 +63,7 @@ export function MuscleProgress({
 }) {
   const s = useStyles();
   const { t, locale } = useLocalization();
-  const { entry: weightText } = useWeightUnits();
+  const { recordedWeight } = useWeightUnits();
   const [period, setPeriod] = useState<MusclePeriod>('7d');
   const [selected, setSelected] = useState<MuscleId>();
   const [showSets, setShowSets] = useState(false);
@@ -265,7 +265,7 @@ export function MuscleProgress({
                   </Text>
                   <Text style={s.body}>
                     {t('muscle.logged', {
-                      weight: weightText(set.weight || '—'),
+                      ...recordedWeight(set.weight || '—'),
                       reps:
                         set.otherSideReps !== undefined
                           ? t('progress.bilateral', {

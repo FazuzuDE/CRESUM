@@ -12,7 +12,7 @@ export default {
   'gym.remove': 'جم حذف کریں',
   'profile.personalDetails': 'ذاتی معلومات',
   'profile.trainingGoal': 'تربیت کا ہدف',
-  'profile.weightUnits': 'وزن کی اکائیاں',
+  'profile.weightUnits': 'نظامِ پیمائش',
   'profile.byRegion': 'علاقے کے مطابق',
   'profile.pounds': 'پاؤنڈ',
   'profile.savePersonalization': 'تبدیلیاں محفوظ کریں',
@@ -311,7 +311,7 @@ export default {
   'conflict.started': 'سیشن: {{date}}',
   'conflict.finished': 'اختتام: {{date}}',
   'conflict.unknownEdit': 'ترمیم کا وقت معلوم نہیں',
-  'conflict.volume': 'درج مجموعی وزن {{volume}} کلوگرام',
+  'conflict.volume': 'درج مجموعی وزن {{volume}} {{weightUnit}}',
   'conflict.noVolume': 'مجموعی وزن دستیاب نہیں',
   'conflict.partialVolume':
     '{{completed}} مکمل سیٹوں میں سے {{measured}} کا مجموعی وزن درج ہے',

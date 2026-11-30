@@ -1,6 +1,6 @@
 import { SegmentedControl } from './SegmentedControl';
 import { useWeightUnits } from './WeightUnitsProvider';
-import { displayWeightNumber } from '@/lib/weight-units';
+import { formatMass } from '@/lib/i18n/measurements';
 import { createThemedStyles } from '@/components/AppThemeProvider';
 import { LocalizedText as Text } from '@/components/LayoutDirection';
 import { ScreenModal } from './ScreenModal';
@@ -49,8 +49,8 @@ export function ExerciseStatistics({
   const s = useStyles();
   const { t, locale } = useLocalization();
   const { unit, label: unitLabel } = useWeightUnits();
-  const number = (v: number, estimate = false) =>
-    progressNumber(locale, displayWeightNumber(v, unit), estimate);
+  const mass = (v: number, estimate = false) =>
+    formatMass(locale, v, unit, (n) => progressNumber(locale, n, estimate));
   const date = (v: number) => progressDate(locale, v);
   const goblet =
     exerciseId === 'goblet-squat' || exerciseId === 'kettlebell-goblet-squat';
@@ -112,11 +112,25 @@ export function ExerciseStatistics({
         ? `${p.workoutName} · ${points.find((point) => point.workoutId === p.workoutId)?.equipment ?? ''}`
         : p.workoutName,
       date: date(p.finishedAt),
-      value: number(p.volume, metric === 'estimated1RM'),
+      ...mass(p.volume, metric === 'estimated1RM'),
     });
   const start =
     progressPeriodStart(period, now) ?? points[0]?.finishedAt ?? now;
   const comparison = result.comparison;
+  const current =
+    result.value === undefined
+      ? undefined
+      : mass(result.value, metric === 'estimated1RM');
+  const change =
+    comparison?.delta === undefined
+      ? undefined
+      : mass(Math.abs(comparison.delta), metric === 'estimated1RM');
+  const changeSign =
+    comparison?.kind === 'increase'
+      ? '↑ +'
+      : comparison?.kind === 'decrease'
+        ? '↓ −'
+        : '';
   return (
     <View style={s.content}>
       {goblet ? (
@@ -172,10 +186,8 @@ export function ExerciseStatistics({
         </Text>
         <View style={s.summary}>
           <Text style={s.value}>
-            {result.value === undefined
-              ? '—'
-              : number(result.value, metric === 'estimated1RM')}{' '}
-            <Text style={s.unit}>{unitLabel}</Text>
+            {current?.value ?? '—'}{' '}
+            <Text style={s.unit}>{current?.weightUnit ?? unitLabel}</Text>
           </Text>
           {comparison ? (
             <View style={s.comparison}>
@@ -194,7 +206,8 @@ export function ExerciseStatistics({
                     ? t('stats.comparisonUnavailable')
                     : t('stats.noPrevious')
                   : t('progress.valueKg', {
-                      value: `${comparison.kind === 'increase' ? '↑ +' : comparison.kind === 'decrease' ? '↓ −' : ''}${number(Math.abs(comparison.delta!), metric === 'estimated1RM')}`,
+                      value: changeSign + change!.value,
+                      weightUnit: change!.weightUnit,
                     })}
               </Text>
               {comparison.kind !== 'unavailable' ? (
@@ -278,7 +291,7 @@ export function ExerciseStatistics({
                 <Text style={s.note}>{date(p.finishedAt)}</Text>
                 <Text style={s.link}>
                   {t('progress.valueKg', {
-                    value: number(p.volume, metric === 'estimated1RM'),
+                    ...mass(p.volume, metric === 'estimated1RM'),
                   })}
                 </Text>
               </Pressable>
@@ -310,9 +323,9 @@ function LoggedExerciseSets({
 }) {
   const s = useStyles();
   const { t, locale } = useLocalization();
-  const { unit, number: weightNumber } = useWeightUnits();
-  const number = (v: number, estimate = false) =>
-    progressNumber(locale, displayWeightNumber(v, unit), estimate);
+  const { unit, recordedWeight } = useWeightUnits();
+  const mass = (v: number, estimate = false) =>
+    formatMass(locale, v, unit, (n) => progressNumber(locale, n, estimate));
   const date = (v: number) => progressDate(locale, v);
   return (
     <ScreenModal
@@ -340,7 +353,7 @@ function LoggedExerciseSets({
           </Text>
           <View style={s.card}>
             <Text style={s.countValue}>
-              {t('progress.valueKg', { value: number(point.volume) })}
+              {t('progress.valueKg', mass(point.volume))}
             </Text>
             <Text style={s.note}>
               {t('stats.trainingSets', { count: point.sets.length })}
@@ -370,7 +383,11 @@ function LoggedExerciseSets({
                     ? ` · ${catalogLabel(locale, 'equipment', set.exerciseId === 'kettlebell-goblet-squat' ? 'kettlebell' : 'dumbbell', set.exerciseId)}`
                     : ''}
                 </Text>
-                <Text style={s.cell}>{number(set.weight)}</Text>
+                <Text style={s.cell}>
+                  {mass(set.weight).weightUnit === mass(0).weightUnit
+                    ? mass(set.weight).value
+                    : t('progress.valueKg', mass(set.weight))}
+                </Text>
                 <Text style={s.cell}>
                   {set.otherSideReps === undefined
                     ? formatNumber(locale, set.reps)
@@ -387,12 +404,12 @@ function LoggedExerciseSets({
               <Text style={s.title}>{t('progress.estimated')}</Text>
               <Text style={s.countValue}>
                 {t('progress.valueKg', {
-                  value: number(point.estimated1RM, true),
+                  ...mass(point.estimated1RM, true),
                 })}
               </Text>
               <Text style={s.note}>
                 {t('stats.source', {
-                  weight: weightNumber(point.estimateSource!.weight),
+                  ...recordedWeight(point.estimateSource!.weight),
                   reps: formatNumber(locale, point.estimateSource!.reps),
                 })}
               </Text>

@@ -12,7 +12,7 @@ export default {
   'gym.remove': 'Удалить зал',
   'profile.personalDetails': 'Личные данные',
   'profile.trainingGoal': 'Цель тренировок',
-  'profile.weightUnits': 'Единицы веса',
+  'profile.weightUnits': 'Система мер',
   'profile.byRegion': 'По региону',
   'profile.pounds': 'Фунты',
   'profile.savePersonalization': 'Сохранить изменения',
@@ -321,7 +321,7 @@ export default {
   'conflict.started': 'Тренировка: {{date}}',
   'conflict.finished': 'Завершено: {{date}}',
   'conflict.unknownEdit': 'Время изменения неизвестно',
-  'conflict.volume': 'Записанный объём: {{volume}} кг',
+  'conflict.volume': 'Записанный объём: {{volume}} {{weightUnit}}',
   'conflict.noVolume': 'Объём недоступен',
   'conflict.partialVolume':
     'Данные объёма есть у {{measured}} из {{completed}} выполненных подходов',

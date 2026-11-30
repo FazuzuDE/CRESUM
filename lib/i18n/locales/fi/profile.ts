@@ -12,7 +12,7 @@ export default {
   'gym.remove': 'Poista kuntosali',
   'profile.personalDetails': 'Henkilötiedot',
   'profile.trainingGoal': 'Harjoittelun tavoite',
-  'profile.weightUnits': 'Painoyksiköt',
+  'profile.weightUnits': 'Mittajärjestelmä',
   'profile.byRegion': 'Alueen mukaan',
   'profile.pounds': 'Paunat',
   'profile.savePersonalization': 'Tallenna muutokset',
@@ -320,7 +320,7 @@ export default {
   'conflict.started': 'Treeni: {{date}}',
   'conflict.finished': 'Päättynyt: {{date}}',
   'conflict.unknownEdit': 'Muokkausajankohta ei ole tiedossa',
-  'conflict.volume': '{{volume}} kg kirjattua treenivolyymia',
+  'conflict.volume': '{{volume}} {{weightUnit}} kirjattua treenivolyymia',
   'conflict.noVolume': 'Treenivolyymi ei ole saatavilla',
   'conflict.partialVolume':
     '{{measured}} / {{completed}} tehdystä sarjasta sisältää volyymitiedot',

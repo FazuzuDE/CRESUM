@@ -643,13 +643,26 @@ it('scopes Progress by the selected period while keeping the full History archiv
       )
       .join(' ');
 
+  const showsTotalKg = (view: ReturnType<typeof create>, total: string) =>
+    view.root
+      .findByType(TrainingVolume)
+      .findAllByType(Text)
+      .some(
+        (node: any) =>
+          Array.isArray(node.props.children) &&
+          node.props.children[0] === total &&
+          node
+            .findAllByType(Text)
+            .some((label: any) => label.props.children === 'kg'),
+      );
+
   try {
     for (let pass = 0; pass < 2; pass += 1) {
       const view = await renderProgress();
       expect(periodButton(view, '1M')?.props.accessibilityState.selected).toBe(
         true,
       );
-      expect(metricCard(view, 0)).toContain('0.25');
+      expect(showsTotalKg(view, '250')).toBe(true);
       expect(view.root.findByType(TrainingVolume).props.totalVolume).toBe(250);
       expect(
         view.root
@@ -679,7 +692,7 @@ it('scopes Progress by the selected period while keeping the full History archiv
       ).toHaveLength(3);
 
       act(() => periodButton(view, '1W')?.props.onPress());
-      expect(metricCard(view, 0)).toContain('0');
+      expect(showsTotalKg(view, '0')).toBe(true);
       expect(metricCard(view, 1)).toContain('No estimated records');
       expect(
         view.root
@@ -697,7 +710,7 @@ it('scopes Progress by the selected period while keeping the full History archiv
       ).toHaveLength(3);
 
       act(() => periodButton(view, 'ALL')?.props.onPress());
-      expect(metricCard(view, 0)).toContain('0.75');
+      expect(showsTotalKg(view, '750')).toBe(true);
       expect(metricCard(view, 1)).toContain('older exercise');
       expect(metricCard(view, 1)).not.toContain('future exercise');
       await act(async () => view.unmount());

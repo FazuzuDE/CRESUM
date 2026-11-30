@@ -12,7 +12,7 @@ export default {
   'gym.remove': 'Sportschool verwijderen',
   'profile.personalDetails': 'Persoonlijke gegevens',
   'profile.trainingGoal': 'Trainingsdoel',
-  'profile.weightUnits': 'Gewichtseenheden',
+  'profile.weightUnits': 'Maatstelsel',
   'profile.byRegion': 'Volgens regio',
   'profile.pounds': 'Pond',
   'profile.savePersonalization': 'Wijzigingen opslaan',
@@ -324,7 +324,7 @@ export default {
   'conflict.started': 'Training: {{date}}',
   'conflict.finished': 'Voltooid: {{date}}',
   'conflict.unknownEdit': 'Bewerken tijd onbekend',
-  'conflict.volume': '{{volume}} kg geregistreerd volume',
+  'conflict.volume': '{{volume}} {{weightUnit}} geregistreerd volume',
   'conflict.noVolume': 'Volume niet beschikbaar',
   'conflict.partialVolume':
     '{{measured}} van {{completed}} ingevulde sets hebben volumegegevens',

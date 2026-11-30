@@ -12,7 +12,7 @@ export default {
   'gym.remove': 'Smazat posilovnu',
   'profile.personalDetails': 'Osobní údaje',
   'profile.trainingGoal': 'Tréninkový cíl',
-  'profile.weightUnits': 'Jednotky hmotnosti',
+  'profile.weightUnits': 'Soustava jednotek',
   'profile.byRegion': 'Podle oblasti',
   'profile.pounds': 'Libry',
   'profile.savePersonalization': 'Uložit změny',
@@ -316,7 +316,7 @@ export default {
   'conflict.started': 'Trénink: {{date}}',
   'conflict.finished': 'Dokončeno: {{date}}',
   'conflict.unknownEdit': 'Čas úpravy není známý',
-  'conflict.volume': 'Zaznamenaný objem: {{volume}} kg',
+  'conflict.volume': 'Zaznamenaný objem: {{volume}} {{weightUnit}}',
   'conflict.noVolume': 'Objem nedostupný',
   'conflict.partialVolume':
     'Údaje o objemu má {{measured}} z {{completed}} dokončených sérií',

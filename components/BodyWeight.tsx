@@ -44,7 +44,7 @@ export function BodyWeight({
   const colors = useAppColors();
   const s = useStyles();
   const { t, locale } = useLocalization();
-  const { unit, label: unitLabel, number: weightNumber } = useWeightUnits();
+  const { unit, label: unitLabel, mass } = useWeightUnits();
   const [adding, setAdding] = useState(false),
     [value, setValue] = useState(''),
     [problem, setProblem] = useState(''),
@@ -52,6 +52,10 @@ export function BodyWeight({
   const available = entries.filter((p) => p.recordedAt <= now),
     initial = available[0],
     latest = available.at(-1);
+  const firstMass = initial && mass(initial.kg);
+  const lastMass = latest && mass(latest.kg);
+  const delta = initial && latest ? latest.kg - initial.kg : 0;
+  const deltaMass = mass(delta);
   const start = progressPeriodStart(period, now) ?? initial?.recordedAt ?? now;
   const selected = available.filter((p) => p.recordedAt >= start);
   const min = Math.min(...selected.map((p) => p.kg)),
@@ -108,7 +112,9 @@ export function BodyWeight({
           />
         </View>
       </View>
-      <Text style={s.sub}>{t('body.recorded')}</Text>
+      <Text style={s.sub}>
+        {t('body.recorded', { weightUnit: lastMass?.weightUnit ?? unitLabel })}
+      </Text>
       {error ? (
         <>
           <Text style={s.error} accessibilityRole="alert">
@@ -128,21 +134,22 @@ export function BodyWeight({
             <View>
               <Text style={s.label}>{t('body.initial')}</Text>
               <Text style={s.value}>
-                {weightNumber(initial.kg)}{' '}
-                <Text style={s.unit}>{unitLabel}</Text>
+                {firstMass?.value}{' '}
+                <Text style={s.unit}>{firstMass?.weightUnit}</Text>
               </Text>
             </View>
             <View>
               <Text style={s.label}>{t('body.current')}</Text>
               <Text style={s.value}>
-                {weightNumber(latest.kg)}{' '}
-                <Text style={s.unit}>{unitLabel}</Text>
+                {lastMass?.value}{' '}
+                <Text style={s.unit}>{lastMass?.weightUnit}</Text>
               </Text>
             </View>
           </View>
           <Text style={s.sub}>
             {t('body.change', {
-              change: `${latest.kg - initial.kg >= 0 ? '+' : ''}${weightNumber(Number((latest.kg - initial.kg).toFixed(2)))}`,
+              change: (delta >= 0 ? '+' : '') + deltaMass.value,
+              weightUnit: deltaMass.weightUnit,
             })}
           </Text>
         </>
@@ -166,7 +173,7 @@ export function BodyWeight({
           formatPoint={(p) =>
             t('body.point', {
               date: formatDate(locale, p.finishedAt),
-              value: weightNumber(p.volume),
+              ...mass(p.volume),
             })
           }
           singlePointMessage={t('body.one')}

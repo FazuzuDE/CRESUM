@@ -12,7 +12,7 @@ export default {
   'gym.remove': 'حذف الصالة',
   'profile.personalDetails': 'البيانات الشخصية',
   'profile.trainingGoal': 'هدف التدريب',
-  'profile.weightUnits': 'وحدات الوزن',
+  'profile.weightUnits': 'نظام القياس',
   'profile.byRegion': 'حسب المنطقة',
   'profile.pounds': 'رطل',
   'profile.savePersonalization': 'حفظ التغييرات',
@@ -302,7 +302,7 @@ export default {
   'conflict.started': 'التمرين: ⁨{{date}}⁩',
   'conflict.finished': 'انتهى: ⁨{{date}}⁩',
   'conflict.unknownEdit': 'وقت التعديل غير معروف',
-  'conflict.volume': 'الحجم المسجل ⁨{{volume}}⁩ كجم',
+  'conflict.volume': 'الحجم المسجل ⁨{{volume}}⁩ {{weightUnit}}',
   'conflict.noVolume': 'الحجم غير متاح',
   'conflict.partialVolume':
     'لدى ⁨{{measured}}⁩ من ⁨{{completed}}⁩ مجموعة مكتملة بيانات حجم',
