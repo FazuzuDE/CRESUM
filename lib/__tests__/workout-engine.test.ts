@@ -27,8 +27,7 @@ import {
   updateSet,
   workoutIsComplete,
 } from '../workout-engine';
-import { volume } from '../workout-metrics';
-import { completedSetMetrics } from '../workout-metrics';
+import { completedSetMetrics, volume } from '../workout-metrics';
 import {
   WorkoutRepository,
   STATE_KEY,
