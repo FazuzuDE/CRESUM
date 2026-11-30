@@ -1,4 +1,12 @@
 export default {
+  'guide.machine-hip-thrust.scope': 'Hip thrust na stroji',
+  'guide.machine-hip-thrust.setup.0':
+    'Opři horní část zad o podložku a polož obě chodidla na plošinu. Umísti válec do ohybu kyčlí, ne na břicho. Uvolni pojistku podle pokynů na stroji.',
+  'guide.machine-hip-thrust.movement.0':
+    'Kontrolovaně spusť pánev. Zatlač oběma chodidly a narovnej kyčle, až jsou stehna a trup v jedné linii.',
+  'guide.machine-hip-thrust.checks.0':
+    'Horní část zad nech opřenou a kolena ve směru chodidel. Pomalu se vrať a před vystoupením zajisti pojistku.',
+  'guide.machine-hip-thrust.mistakes.0': 'Nevytlačuj žebra a neprohýbej bedra.',
   'guide.incline-barbell-bench-press.scope':
     'Bench press s velkou činkou na šikmé lavici',
   'guide.incline-barbell-bench-press.setup.0':

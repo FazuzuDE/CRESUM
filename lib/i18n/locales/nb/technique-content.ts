@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-hip-thrust.scope': 'Hip thrust i maskin',
+  'guide.machine-hip-thrust.setup.0':
+    'Støtt øvre rygg mot puten, og sett begge føttene på platen. Plasser rullen i hoftefolden, ikke over magen. Løsne sperren etter anvisningen på maskinen.',
+  'guide.machine-hip-thrust.movement.0':
+    'Senk hoftene kontrollert. Press med begge føttene og strekk hoftene til lårene og overkroppen er på linje.',
+  'guide.machine-hip-thrust.checks.0':
+    'Hold øvre rygg støttet og knærne i samme retning som føttene. Senk rolig og sett sperren på før du går ut av maskinen.',
+  'guide.machine-hip-thrust.mistakes.0':
+    'Hold ribbeina nede og unngå svai i korsryggen.',
   'guide.incline-barbell-bench-press.scope': 'Skrå benkpress med vektstang',
   'guide.incline-barbell-bench-press.setup.0':
     'Still ryggstøtten til omtrent 30°. Hold føttene flatt i gulvet og hodet, øvre rygg og setet mot benken. Ta et lukket overhåndsgrep litt bredere enn skuldrene.',

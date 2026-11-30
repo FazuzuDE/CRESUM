@@ -2,6 +2,14 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'machine-hip-thrust': [
+      '臀推機',
+      '器械髖推',
+      '臀推器械',
+      '機械式臀推',
+      '臀推訓練機',
+      '器械臀橋',
+    ],
     'incline-barbell-bench-press': [
       '上斜臥推槓鈴',
       '槓鈴上斜臥推',
@@ -128,6 +136,7 @@ export default {
     'lying-barbell-triceps-extension': ['躺姿槓鈴三頭伸展', '槓鈴碎顱者'],
   },
   equipment: {
+    'hip-thrust-machine': ['臀推機', '器械髖推', '臀推器械'],
     barbell: ['直槓', '奧林匹克槓'],
     dumbbell: ['手持啞鈴', '啞鈴組'],
     bench: ['重訓椅', '臥推椅'],

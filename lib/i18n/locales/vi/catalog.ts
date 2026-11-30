@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-hip-thrust': 'Đẩy hông bằng máy',
+  'catalog.equipment.hip-thrust-machine': 'Máy đẩy hông',
   'catalog.exercise.incline-barbell-bench-press': 'Đẩy tạ đòn trên ghế dốc lên',
 
   'catalog.exercise.standing-dual-cable-reverse-fly': 'Dang tay ngược với cáp',

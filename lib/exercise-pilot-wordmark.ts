@@ -1,6 +1,10 @@
 import type { AssetModel } from './exercise-variant-model';
+import machineHipThrustWordmark from '../assets/exercises/machine-hip-thrust/wordmark-placement.json';
+import hipThrustEquipmentWordmark from '../assets/equipment/hip-thrust-machine-wordmark.json';
 import inclineBarbellWordmark from '../assets/exercises/incline-barbell-bench-press/wordmark-placement.json';
 const artwork = {
+  'hip-thrust-machine': hipThrustEquipmentWordmark,
+  'machine-hip-thrust': machineHipThrustWordmark,
   'incline-barbell-bench-press': inclineBarbellWordmark,
   'cable-rope-pull-through': {
     male: {

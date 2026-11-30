@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-hip-thrust.scope': 'Hip thrust i maskin',
+  'guide.machine-hip-thrust.setup.0':
+    'Stöd övre ryggen mot dynan och sätt båda fötterna på plattan. Lägg rullen i höftvecket, inte över magen. Lossa spärren enligt maskinens instruktioner.',
+  'guide.machine-hip-thrust.movement.0':
+    'Sänk höfterna kontrollerat. Tryck med båda fötterna och sträck höfterna tills låren och bålen bildar en linje.',
+  'guide.machine-hip-thrust.checks.0':
+    'Behåll stödet för övre ryggen och för knäna i fötternas riktning. Sänk långsamt och lås spärren innan du kliver ur.',
+  'guide.machine-hip-thrust.mistakes.0':
+    'Håll revbenen nere och undvik att svanka.',
   'guide.incline-barbell-bench-press.scope': 'Lutande bänkpress med skivstång',
   'guide.incline-barbell-bench-press.setup.0':
     'Ställ ryggstödet på cirka 30°. Ha fötterna plant i golvet och huvudet, övre ryggen och sätet mot bänken. Greppa stången med slutet överhandsgrepp något bredare än axelbrett.',

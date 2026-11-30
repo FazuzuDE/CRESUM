@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-hip-thrust.scope': 'Hip thrust en máquina',
+  'guide.machine-hip-thrust.setup.0':
+    'Apoya la parte alta de la espalda en el respaldo y coloca ambos pies en la plataforma. Sitúa el rodillo en el pliegue de la cadera, no sobre el abdomen. Libera el seguro según las instrucciones.',
+  'guide.machine-hip-thrust.movement.0':
+    'Baja la cadera con control. Empuja con ambos pies y extiende la cadera hasta alinear los muslos con el tronco.',
+  'guide.machine-hip-thrust.checks.0':
+    'Mantén la espalda alta apoyada y las rodillas alineadas con los pies. Baja despacio y pon el seguro antes de salir.',
+  'guide.machine-hip-thrust.mistakes.0':
+    'Mantén las costillas bajas y no arquees la zona lumbar.',
   'guide.incline-barbell-bench-press.scope': 'Press inclinado con barra',
   'guide.incline-barbell-bench-press.setup.0':
     'Ajusta el respaldo a unos 30°. Apoya los pies por completo y mantén la cabeza, la parte alta de la espalda y la cadera sobre el banco. Sujeta la barra con agarre prono cerrado, algo más ancho que los hombros.',

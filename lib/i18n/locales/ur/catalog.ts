@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-hip-thrust': 'مشین پر ہپ تھرسٹ',
+  'catalog.equipment.hip-thrust-machine': 'ہپ تھرسٹ مشین',
   'catalog.exercise.incline-barbell-bench-press': 'ڈھلوان بینچ پر باربل پریس',
 
   'catalog.exercise.standing-dual-cable-reverse-fly': 'کیبل ریورس فلائی',

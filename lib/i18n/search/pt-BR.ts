@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'machine-hip-thrust': [
+      'hip thrust na máquina',
+      'elevações pélvicas na máquina',
+      'elevação de quadril na máquina',
+      'ponte de glúteos na máquina',
+      'máquina de elevação pélvica',
+    ],
     'incline-barbell-bench-press': [
       'supinos inclinados com barra',
       'supino com barra no banco inclinado',
@@ -152,6 +159,11 @@ export default {
     ],
   },
   equipment: {
+    'hip-thrust-machine': [
+      'hip thrust na máquina',
+      'elevações pélvicas na máquina',
+      'elevação de quadril na máquina',
+    ],
     barbell: ['barra', 'barra reta'],
     dumbbell: ['halteres', 'pesos de mão'],
     bench: ['banco', 'banquinho'],

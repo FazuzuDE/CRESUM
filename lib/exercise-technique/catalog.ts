@@ -1088,6 +1088,21 @@ export const techniqueCatalog = {
     ],
     sources: ['hss-posterior'],
   },
+  'machine-hip-thrust': {
+    revision: 1,
+    scope: 'Machine Hip Thrust',
+    setup: [
+      'Support your upper back on the pad and plant both feet on the platform. Position the roller across your hip crease, not your abdomen. Release the catch as instructed on the machine.',
+    ],
+    movement: [
+      'Lower your hips with control. Push through both feet and extend your hips until your thighs and torso line up.',
+    ],
+    checks: [
+      'Keep your upper back supported and your knees in line with your feet. Return slowly and engage the catch before getting out.',
+    ],
+    mistakes: ['Keep your ribs down and do not arch your lower back.'],
+    sources: ['panatta-fitevo-hip-thrust'],
+  },
   'barbell-hip-thrust': {
     revision: 1,
     scope: 'Bench-supported barbell hip extension.',

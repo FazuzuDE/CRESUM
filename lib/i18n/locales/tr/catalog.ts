@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-hip-thrust': 'Makinede Kalça İtişi',
+  'catalog.equipment.hip-thrust-machine': 'Hip thrust makinesi',
   'catalog.exercise.incline-barbell-bench-press':
     'Eğimli Sehpada Barbell Bench Press',
 

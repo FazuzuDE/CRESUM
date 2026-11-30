@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'machine-hip-thrust': [
+      'hip thrust maskin',
+      'hip thrusts i maskin',
+      'hofteløft i maskin',
+      'hofteløftmaskin',
+      'glute drive maskin',
+    ],
     'incline-barbell-bench-press': [
       'skråbenk med stang',
       'skrå brystpress med stang',
@@ -330,6 +337,11 @@ export default {
     ],
   },
   equipment: {
+    'hip-thrust-machine': [
+      'hip thrust maskin',
+      'hip thrusts i maskin',
+      'hofteløft i maskin',
+    ],
     barbell: ['treningsstang', 'rett vektstang'],
     dumbbell: ['hantel', 'håndvekt'],
     bench: ['vektbenk', 'treningsbenk'],

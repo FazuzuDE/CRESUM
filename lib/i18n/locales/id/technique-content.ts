@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-hip-thrust.scope': 'Hip Thrust dengan Mesin',
+  'guide.machine-hip-thrust.setup.0':
+    'Sandarkan punggung atas pada bantalan dan letakkan kedua kaki di pijakan. Tempatkan rol di lipatan pinggul, bukan di perut. Lepas pengunci sesuai petunjuk mesin.',
+  'guide.machine-hip-thrust.movement.0':
+    'Turunkan pinggul dengan terkendali. Dorong dengan kedua kaki dan luruskan pinggul hingga paha sejajar dengan badan.',
+  'guide.machine-hip-thrust.checks.0':
+    'Jaga punggung atas tetap bertumpu dan arah lutut mengikuti kaki. Turun perlahan dan pasang kembali pengunci sebelum keluar.',
+  'guide.machine-hip-thrust.mistakes.0':
+    'Jaga tulang rusuk tetap turun dan hindari melengkungkan punggung bawah.',
   'guide.incline-barbell-bench-press.scope':
     'Incline Bench Press dengan Barbel',
   'guide.incline-barbell-bench-press.setup.0':

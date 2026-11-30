@@ -58,12 +58,14 @@ const illustratedAttachments: ReadonlyMap<string, string> = new Map([
 export function defaultExerciseEquipment(exerciseId: string): string[] {
   const exercise = findExercise(exerciseId);
   if (!exercise) return [];
+  // The generic tag remains searchable; the illustrated machine is the default.
+  const equipment = exercise.equipment.includes('hip-thrust-machine')
+    ? exercise.equipment.filter((id) => id !== 'machine')
+    : exercise.equipment;
   const attachment =
     getCatalogVariant(exercise.id)?.attachmentType?.id ??
     illustratedAttachments.get(exercise.id);
-  return attachment
-    ? [...exercise.equipment, attachment]
-    : [...exercise.equipment];
+  return attachment ? [...equipment, attachment] : [...equipment];
 }
 
 export function parseExerciseEquipment(value: string | null): string[] | null {

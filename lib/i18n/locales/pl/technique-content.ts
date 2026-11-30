@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-hip-thrust.scope': 'Hip thrust na maszynie',
+  'guide.machine-hip-thrust.setup.0':
+    'Oprzyj górną część pleców o poduszkę i ustaw obie stopy na platformie. Umieść wałek w zgięciu bioder, nie na brzuchu. Zwolnij blokadę zgodnie z instrukcją maszyny.',
+  'guide.machine-hip-thrust.movement.0':
+    'Opuść biodra pod kontrolą. Odepchnij się obiema stopami i wyprostuj biodra, aż uda i tułów utworzą jedną linię.',
+  'guide.machine-hip-thrust.checks.0':
+    'Trzymaj górę pleców na poduszce, a kolana prowadź zgodnie z kierunkiem stóp. Wróć powoli i włącz blokadę przed zejściem.',
+  'guide.machine-hip-thrust.mistakes.0':
+    'Nie unoś żeber ani nie wyginaj lędźwi.',
   'guide.incline-barbell-bench-press.scope':
     'Wyciskanie sztangi na ławce skośnej dodatniej',
   'guide.incline-barbell-bench-press.setup.0':

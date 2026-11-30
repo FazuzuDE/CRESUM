@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-hip-thrust.scope': 'Lantionnosto laitteessa',
+  'guide.machine-hip-thrust.setup.0':
+    'Tue yläselkä pehmusteeseen ja aseta molemmat jalat levylle. Aseta rulla lonkkataipeeseen, ei vatsan päälle. Vapauta lukitus laitteen ohjeen mukaan.',
+  'guide.machine-hip-thrust.movement.0':
+    'Laske lantio hallitusti. Paina molemmilla jaloilla ja ojenna lonkat, kunnes reidet ja vartalo ovat samassa linjassa.',
+  'guide.machine-hip-thrust.checks.0':
+    'Pidä yläselkä tuettuna ja polvet jalkaterien suuntaisina. Laske hitaasti ja kytke lukitus ennen poistumista.',
+  'guide.machine-hip-thrust.mistakes.0':
+    'Pidä kylkiluut alhaalla, älä notkista alaselkää.',
   'guide.incline-barbell-bench-press.scope': 'Vinopenkkipunnerrus levytangolla',
   'guide.incline-barbell-bench-press.setup.0':
     'Säädä selkänoja noin 30 asteeseen. Pidä jalkapohjat maassa sekä pää, yläselkä ja pakarat penkillä. Tartu tankoon peukalot tangon ympäri, myötäotteella hieman hartioita leveämmältä.',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-hip-thrust': 'ฮิปทรัสต์ด้วยเครื่อง',
+  'catalog.equipment.hip-thrust-machine': 'เครื่องฮิปทรัสต์',
   'catalog.exercise.incline-barbell-bench-press': 'บาร์เบลเบนช์เพรสบนม้านั่งเอียง',
 
   'catalog.exercise.standing-dual-cable-reverse-fly': 'เคเบิลรีเวิร์สฟลาย',

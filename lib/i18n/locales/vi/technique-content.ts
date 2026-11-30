@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-hip-thrust.scope': 'Đẩy hông bằng máy',
+  'guide.machine-hip-thrust.setup.0':
+    'Tựa lưng trên vào đệm và đặt cả hai bàn chân lên bàn đạp. Đặt con lăn ở nếp gấp hông, không đặt lên bụng. Nhả chốt an toàn theo hướng dẫn của máy.',
+  'guide.machine-hip-thrust.movement.0':
+    'Hạ hông có kiểm soát. Dùng cả hai chân đẩy và duỗi hông đến khi đùi thẳng hàng với thân người.',
+  'guide.machine-hip-thrust.checks.0':
+    'Giữ lưng trên tựa vào đệm và hướng đầu gối theo bàn chân. Hạ chậm và gài chốt an toàn trước khi ra khỏi máy.',
+  'guide.machine-hip-thrust.mistakes.0':
+    'Giữ xương sườn hạ xuống, không ưỡn lưng dưới.',
   'guide.incline-barbell-bench-press.scope': 'Đẩy tạ đòn trên ghế dốc lên',
   'guide.incline-barbell-bench-press.setup.0':
     'Chỉnh tựa lưng khoảng 30°. Đặt cả bàn chân trên sàn, giữ đầu, lưng trên và mông áp vào ghế. Nắm thanh đòn sấp tay, ngón cái vòng quanh thanh, hai tay rộng hơn vai một chút.',

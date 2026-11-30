@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-hip-thrust': 'Hip thrust na maszynie',
+  'catalog.equipment.hip-thrust-machine': 'Maszyna do hip thrustów',
   'catalog.exercise.incline-barbell-bench-press':
     'Wyciskanie sztangi na ławce skośnej dodatniej',
 

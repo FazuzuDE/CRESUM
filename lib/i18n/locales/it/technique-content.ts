@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-hip-thrust.scope': 'Hip thrust alla macchina',
+  'guide.machine-hip-thrust.setup.0':
+    'Appoggia la parte alta della schiena al supporto e metti entrambi i piedi sulla pedana. Posiziona il rullo nella piega delle anche, non sull’addome. Sgancia il fermo come indicato sulla macchina.',
+  'guide.machine-hip-thrust.movement.0':
+    'Abbassa il bacino con controllo. Spingi con entrambi i piedi ed estendi le anche finché cosce e busto sono allineati.',
+  'guide.machine-hip-thrust.checks.0':
+    'Tieni la parte alta della schiena in appoggio e le ginocchia in linea con i piedi. Scendi lentamente e reinserisci il fermo prima di uscire.',
+  'guide.machine-hip-thrust.mistakes.0':
+    'Tieni basse le costole e non inarcare la zona lombare.',
   'guide.incline-barbell-bench-press.scope':
     'Distensioni su panca inclinata con bilanciere',
   'guide.incline-barbell-bench-press.setup.0':

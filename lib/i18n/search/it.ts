@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'machine-hip-thrust': [
+      'hip thrust macchina',
+      'hip thrust alla macchina',
+      'ponte glutei alla macchina',
+      'macchina per hip thrust',
+      'glute drive macchina',
+    ],
     'incline-barbell-bench-press': [
       'panca inclinata con bilanciere',
       'distensione con bilanciere su panca inclinata',
@@ -146,6 +153,11 @@ export default {
     ],
   },
   equipment: {
+    'hip-thrust-machine': [
+      'hip thrust macchina',
+      'hip thrust alla macchina',
+      'ponte glutei alla macchina',
+    ],
     barbell: ['bilanciere', 'barra dritta'],
     dumbbell: ['manubri', 'pesi a mano'],
     bench: ['panca', 'panca piana'],

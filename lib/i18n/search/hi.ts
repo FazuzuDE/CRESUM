@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search-only aliases. They never change exercise identities or stored names.
   exercise: {
+    'machine-hip-thrust': [
+      'हिप थ्रस्ट मशीन',
+      'मशीन हिप थ्रस्ट',
+      'मशीन पर ग्लूट ब्रिज',
+      'ग्लूट ड्राइव मशीन',
+      'हिप थ्रस्ट की मशीन',
+    ],
     'incline-barbell-bench-press': [
       'इंक्लाइन बेंच प्रेस बारबेल से',
       'बारबेल इंक्लाइन चेस्ट प्रेस',
@@ -278,6 +285,11 @@ export default {
   },
 
   equipment: {
+    'hip-thrust-machine': [
+      'हिप थ्रस्ट मशीन',
+      'मशीन हिप थ्रस्ट',
+      'मशीन पर ग्लूट ब्रिज',
+    ],
     barbell: ['बारबेल', 'सीधी रॉड'],
     dumbbell: ['डम्बल', 'हाथ के वज़न'],
     bench: ['वर्कआउट बेंच', 'समतल बेंच'],

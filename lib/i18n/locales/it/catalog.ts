@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-hip-thrust': 'Hip thrust alla macchina',
+  'catalog.equipment.hip-thrust-machine': 'Macchina per hip thrust',
   'catalog.exercise.incline-barbell-bench-press':
     'Distensioni su panca inclinata con bilanciere',
 

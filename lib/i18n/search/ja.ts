@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'machine-hip-thrust': [
+      'ヒップスラストマシン',
+      'マシンヒップスラスト',
+      'ヒップスラストのマシン',
+      'グルートドライブ',
+      'マシンでヒップスラスト',
+    ],
     'incline-barbell-bench-press': [
       'バーベルインクラインベンチプレス',
       'インクラインベンチプレス（バーベル）',
@@ -250,6 +257,11 @@ export default {
     ],
   },
   equipment: {
+    'hip-thrust-machine': [
+      'ヒップスラストマシン',
+      'マシンヒップスラスト',
+      'ヒップスラストのマシン',
+    ],
     barbell: ['バーベル', 'ストレートバー'],
     dumbbell: ['ダンベル', 'DB'],
     bench: ['トレーニングベンチ', 'フラットベンチ'],

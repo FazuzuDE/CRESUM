@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-hip-thrust.scope': 'Hip thrust i maskine',
+  'guide.machine-hip-thrust.setup.0':
+    'Støt den øvre ryg mod puden, og placer begge fødder på pladen. Læg rullen i hoftefolden, ikke over maven. Frigør låsen efter maskinens anvisning.',
+  'guide.machine-hip-thrust.movement.0':
+    'Sænk hofterne kontrolleret. Pres med begge fødder, og stræk hofterne, til lår og overkrop er på linje.',
+  'guide.machine-hip-thrust.checks.0':
+    'Hold den øvre ryg støttet og knæene i føddernes retning. Sænk langsomt, og sæt låsen i, før du stiger ud.',
+  'guide.machine-hip-thrust.mistakes.0':
+    'Hold ribbenene nede, og undgå at svaje i lænden.',
   'guide.incline-barbell-bench-press.scope': 'Skrå bænkpres med vægtstang',
   'guide.incline-barbell-bench-press.setup.0':
     'Indstil ryglænet til cirka 30°. Hold fødderne fladt i gulvet og hovedet, øvre ryg og balderne mod bænken. Tag et lukket overhåndsgreb lidt bredere end skuldrene.',

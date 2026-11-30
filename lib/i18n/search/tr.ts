@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'machine-hip-thrust': [
+      'makine hip thrust',
+      'hip thrust makinesi',
+      'makinede hip thrust',
+      'makinede kalça itişleri',
+      'kalça kaldırma makinesi',
+    ],
     'incline-barbell-bench-press': [
       'eğimli sehpada halter presi',
       'halterle eğimli göğüs presi',
@@ -156,6 +163,11 @@ export default {
     'lying-barbell-triceps-extension': ['alna triceps', 'yatarak French press'],
   },
   equipment: {
+    'hip-thrust-machine': [
+      'makine hip thrust',
+      'hip thrust makinesi',
+      'makinede hip thrust',
+    ],
     barbell: ['bar', 'halter barı'],
     dumbbell: ['dambıl', 'dumbell'],
     bench: ['sehpa', 'bench sehpası'],

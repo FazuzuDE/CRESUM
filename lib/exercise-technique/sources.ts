@@ -1,4 +1,10 @@
 export const techniqueSources = {
+  'panatta-fitevo-hip-thrust': {
+    publisher: 'Panatta',
+    title: 'FitEvo Hip Thrust',
+    url: 'https://www.panattasport.com/en/fit-evo/hip-thrust/',
+    checkedOn: '2026-11-30',
+  },
   'nasm-incline-barbell': {
     publisher: 'National Academy of Sports Medicine',
     title: 'Incline Barbell Bench Press',

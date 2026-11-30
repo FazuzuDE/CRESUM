@@ -27,6 +27,7 @@ export const equipmentTaxonomy = [
   { id: 'step-platform', label: 'Step Platform' },
   { id: 'cable', label: 'Cable' },
   { id: 'machine', label: 'Machine' },
+  { id: 'hip-thrust-machine', label: 'Hip Thrust Machine' },
   { id: 'smith-machine', label: 'Smith Machine' },
   { id: 'bodyweight', label: 'Bodyweight' },
   { id: 'kettlebell', label: 'Kettlebell' },

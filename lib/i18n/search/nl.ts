@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'machine-hip-thrust': [
+      'hip thrust machine',
+      'hip thrusts op de machine',
+      'heupstoot op de machine',
+      'glute drive machine',
+      'machine voor hip thrusts',
+    ],
     'incline-barbell-bench-press': [
       'incline bench press met halterstang',
       'schuine barbell bench press',
@@ -241,6 +248,11 @@ export default {
     ],
   },
   equipment: {
+    'hip-thrust-machine': [
+      'hip thrust machine',
+      'hip thrusts op de machine',
+      'heupstoot op de machine',
+    ],
     barbell: ['halterstang', 'barbell', 'lange halter', 'BB'],
     dumbbell: ['dumbbell', 'halter', 'losse halter', 'DB'],
     bench: ['trainingsbank', 'haltersbank', 'drukbank'],

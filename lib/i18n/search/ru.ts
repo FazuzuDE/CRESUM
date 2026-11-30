@@ -3,6 +3,15 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'machine-hip-thrust': [
+      'ягодичный мост в тренажере',
+      'ягодичные мосты в тренажёре',
+      'ягодичного моста в тренажёре',
+      'хип-траст в тренажёре',
+      'хип траст машина',
+      'глют драйв',
+      'тренажёр для ягодичного моста',
+    ],
     'incline-barbell-bench-press': [
       'наклонный жим штанги',
       'наклонный жим со штангой',
@@ -325,6 +334,11 @@ export default {
     ],
   },
   equipment: {
+    'hip-thrust-machine': [
+      'ягодичный мост в тренажере',
+      'ягодичные мосты в тренажёре',
+      'ягодичного моста в тренажёре',
+    ],
     barbell: ['штанга', 'прямой гриф'],
     dumbbell: ['гантели', 'гантельки'],
     bench: ['скамья', 'лавка'],

@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'machine-hip-thrust': [
+      'hip thrust na máquina',
+      'hip thrust máquina',
+      'elevações da anca na máquina',
+      'ponte de glúteos na máquina',
+      'máquina de hip thrust',
+    ],
     'incline-barbell-bench-press': [
       'press inclinado com barra',
       'supinos inclinados com barra',
@@ -206,6 +213,11 @@ export default {
     ],
   },
   equipment: {
+    'hip-thrust-machine': [
+      'hip thrust na máquina',
+      'hip thrust máquina',
+      'elevações da anca na máquina',
+    ],
     barbell: ['barra de musculação', 'barra olímpica'],
     dumbbell: ['haltere', 'pesos de mão'],
     bench: ['banco de musculação', 'banco de treino'],

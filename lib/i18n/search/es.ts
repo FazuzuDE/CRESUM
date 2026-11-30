@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'machine-hip-thrust': [
+      'hip thrust máquina',
+      'hip thrusts en máquina',
+      'puente de glúteos en máquina',
+      'empuje de cadera en máquina',
+      'máquina de hip thrust',
+    ],
     'incline-barbell-bench-press': [
       'press de banca inclinado con barra',
       'press con barra en banco inclinado',
@@ -159,6 +166,11 @@ export default {
     ],
   },
   equipment: {
+    'hip-thrust-machine': [
+      'hip thrust máquina',
+      'hip thrusts en máquina',
+      'puente de glúteos en máquina',
+    ],
     barbell: ['barra', 'barra recta'],
     dumbbell: ['mancuernas', 'pesas de mano'],
     bench: ['banco', 'banqueta'],

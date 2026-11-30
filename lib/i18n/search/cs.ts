@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'machine-hip-thrust': [
+      'hip thrust stroj',
+      'hip thrusty na stroji',
+      'zvedání pánve na stroji',
+      'hýžďový most na stroji',
+      'stroj na hip thrust',
+    ],
     'incline-barbell-bench-press': [
       'tlak s velkou činkou na šikmé lavici',
       'tlaky s velkou činkou na šikmé lavici',
@@ -203,6 +210,11 @@ export default {
     ],
   },
   equipment: {
+    'hip-thrust-machine': [
+      'hip thrust stroj',
+      'hip thrusty na stroji',
+      'zvedání pánve na stroji',
+    ],
     barbell: ['osa s kotouči', 'obouruční činka'],
     dumbbell: ['jednoručky', 'jednoruční činka'],
     bench: ['posilovací lavice', 'tréninková lavice'],

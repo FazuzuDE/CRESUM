@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'machine-hip-thrust': [
+      'hip thrust maszyna',
+      'hip thrusta na maszynie',
+      'wypychanie bioder na maszynie',
+      'most biodrowy na maszynie',
+      'maszyna do hip thrustów',
+    ],
     'incline-barbell-bench-press': [
       'wyciskanie sztangi na ławce skośnej',
       'wyciskanie na skosie sztangą',
@@ -165,6 +172,11 @@ export default {
     ],
   },
   equipment: {
+    'hip-thrust-machine': [
+      'hip thrust maszyna',
+      'hip thrusta na maszynie',
+      'wypychanie bioder na maszynie',
+    ],
     barbell: ['sztanga', 'gryf prosty'],
     dumbbell: ['hantle', 'sztangielki'],
     bench: ['ławka', 'ławeczka'],

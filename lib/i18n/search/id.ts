@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'machine-hip-thrust': [
+      'mesin hip thrust',
+      'hip thrust mesin',
+      'dorong pinggul dengan mesin',
+      'glute bridge mesin',
+      'mesin glute drive',
+    ],
     'incline-barbell-bench-press': [
       'incline barbell bench press',
       'incline press pakai barbel',
@@ -194,6 +201,11 @@ export default {
     ],
   },
   equipment: {
+    'hip-thrust-machine': [
+      'mesin hip thrust',
+      'hip thrust mesin',
+      'dorong pinggul dengan mesin',
+    ],
     barbell: ['barbel', 'batang beban', 'BB'],
     dumbbell: ['dumbel', 'beban genggam', 'DB'],
     bench: ['bangku beban', 'bangku datar'],

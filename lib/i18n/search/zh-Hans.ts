@@ -3,6 +3,14 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'machine-hip-thrust': [
+      '臀推机',
+      '器械髋推',
+      '臀推器械',
+      '机器臀推',
+      '臀推训练机',
+      '器械臀桥',
+    ],
     'incline-barbell-bench-press': [
       '上斜卧推杠铃',
       '杠铃上斜卧推',
@@ -120,6 +128,7 @@ export default {
     'lying-barbell-triceps-extension': ['杠铃碎颅者', '杠铃仰卧三头伸展'],
   },
   equipment: {
+    'hip-thrust-machine': ['臀推机', '器械髋推', '臀推器械'],
     barbell: ['直杠', '奥杆'],
     dumbbell: ['手铃', '哑铃器材'],
     bench: ['卧推凳', '平凳', '健身凳'],

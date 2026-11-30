@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-hip-thrust.scope': 'Elevação pélvica na máquina',
+  'guide.machine-hip-thrust.setup.0':
+    'Apoie a parte superior das costas no encosto e coloque os dois pés na plataforma. Posicione o rolo na dobra do quadril, não no abdômen. Solte a trava conforme as instruções do aparelho.',
+  'guide.machine-hip-thrust.movement.0':
+    'Abaixe o quadril com controle. Empurre com os dois pés e estenda o quadril até alinhar as coxas ao tronco.',
+  'guide.machine-hip-thrust.checks.0':
+    'Mantenha a parte superior das costas apoiada e os joelhos na direção dos pés. Desça devagar e encaixe a trava antes de sair.',
+  'guide.machine-hip-thrust.mistakes.0':
+    'Mantenha as costelas baixas e não arqueie a lombar.',
   'guide.incline-barbell-bench-press.scope': 'Supino inclinado com barra',
   'guide.incline-barbell-bench-press.setup.0':
     'Ajuste o encosto para cerca de 30°. Mantenha os pés apoiados por inteiro e a cabeça, a parte alta das costas e o quadril no banco. Segure a barra com pegada pronada fechada, um pouco mais aberta que os ombros.',

@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'machine-hip-thrust': [
+      '힙 쓰러스트 머신',
+      '힙쓰러스트 머신',
+      '머신 힙스러스트',
+      '글루트 드라이브 머신',
+      '머신 힙 브릿지',
+    ],
     'incline-barbell-bench-press': [
       '인클라인 바벨 벤치프레스',
       '바벨 인클라인 벤치 프레스',
@@ -155,6 +162,11 @@ export default {
     ],
   },
   equipment: {
+    'hip-thrust-machine': [
+      '힙 쓰러스트 머신',
+      '힙쓰러스트 머신',
+      '머신 힙스러스트',
+    ],
     barbell: ['바벨', '중량봉', 'BB'],
     dumbbell: ['덤벨', '아령', 'DB'],
     bench: ['웨이트 벤치', '평벤치'],

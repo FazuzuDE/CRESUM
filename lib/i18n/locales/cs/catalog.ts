@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-hip-thrust': 'Hip thrust na stroji',
+  'catalog.equipment.hip-thrust-machine': 'Stroj na hip thrust',
   'catalog.exercise.incline-barbell-bench-press':
     'Bench press s velkou činkou na šikmé lavici',
 

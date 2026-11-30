@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-hip-thrust.scope': 'Elevação da anca na máquina',
+  'guide.machine-hip-thrust.setup.0':
+    'Apoia a parte superior das costas na almofada e põe os dois pés na plataforma. Coloca o rolo na dobra da anca, não no abdómen. Desbloqueia a máquina segundo as instruções.',
+  'guide.machine-hip-thrust.movement.0':
+    'Baixa a anca com controlo. Empurra com os dois pés e estende a anca até as coxas ficarem alinhadas com o tronco.',
+  'guide.machine-hip-thrust.checks.0':
+    'Mantém a parte superior das costas apoiada e os joelhos na direção dos pés. Desce lentamente e volta a bloquear a máquina antes de sair.',
+  'guide.machine-hip-thrust.mistakes.0':
+    'Mantém as costelas baixas e evita arquear a lombar.',
   'guide.incline-barbell-bench-press.scope': 'Supino inclinado com barra',
   'guide.incline-barbell-bench-press.setup.0':
     'Regula o encosto para cerca de 30°. Mantém os pés bem assentes e a cabeça, a parte superior das costas e os glúteos apoiados no banco. Agarra a barra em pronação, com os polegares fechados, ligeiramente mais largo do que os ombros.',
