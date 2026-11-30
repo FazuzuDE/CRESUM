@@ -2,6 +2,7 @@ import { isPressable } from './pressable';
 import { Dimensions, FlatList, StyleSheet, Text, View } from 'react-native';
 import type { StyleProp, ViewStyle } from 'react-native';
 import App from '../../app/index';
+import { TrainingVolume } from '../../components/TrainingVolume';
 import { Dock } from '../../components/Dock';
 import { WorkoutHistory } from '../../components/WorkoutHistory';
 import AsyncStorage from '@react-native-async-storage/async-storage';
@@ -130,7 +131,7 @@ it('selects actual curve points without rounding tiny positive volume to zero', 
     expect(
       text(view).some(
         (item: string) =>
-          item.includes('tiny workout') && item.includes('1e-30 kg'),
+          item.includes('tiny workout') && item.includes('<0.001 t'),
       ),
     ).toBe(true);
     act(() =>
@@ -141,7 +142,7 @@ it('selects actual curve points without rounding tiny positive volume to zero', 
     expect(
       text(view).some(
         (item: string) =>
-          item.includes('latest workout') && item.includes('100 kg'),
+          item.includes('latest workout') && item.includes('0.1 t'),
       ),
     ).toBe(true);
   } finally {
@@ -158,7 +159,7 @@ it('shows source-derived volume change, updates the comparison with periods and 
     expect(
       view.root.findByProps({
         accessibilityLabel:
-          'Training volume increased by 300 kg vs previous period',
+          'Training volume increased by 0.3 t vs previous period',
       }),
     ).toBeDefined();
     press(view, 'Progress period 1W');
@@ -184,7 +185,7 @@ it('shows factual values beside dated bars, including fractional and zero volume
       points[0]
         .findAllByType(Text)
         .map((node: { props: { children: unknown } }) => node.props.children),
-    ).toContain('100.25');
+    ).toContain('0.1');
     expect(
       points[1]
         .findAllByType(Text)
@@ -196,7 +197,7 @@ it('shows factual values beside dated bars, including fractional and zero volume
   }
 });
 
-it('shows a zero-based kg scale without dropping any of the seven recent workouts', async () => {
+it('shows a zero-based tonne scale without dropping any of the seven recent workouts', async () => {
   const values = [5200, 6200, 5600, 7000, 6000, 7400, 6600];
   const view = await renderProgress(
     values.map((value, index) =>
@@ -215,14 +216,14 @@ it('shows a zero-based kg scale without dropping any of the seven recent workout
       .findAllByType(View)
       .filter(
         (node: { props: { accessibilityLabel?: string } }) =>
-          node.props.accessibilityLabel === 'Workout volume scale in kilograms',
+          node.props.accessibilityLabel === 'Workout volume chart t',
       );
     expect(axes).toHaveLength(1);
     expect(
       axes[0]
         .findAllByType(Text)
         .map((node: { props: { children: string } }) => node.props.children),
-    ).toEqual(['10,000', '7,500', '5,000', '2,500', '0']);
+    ).toEqual(['10 t', '7.5', '5', '2.5', '0']);
     expect(chartPoints(view)).toHaveLength(7);
     const bar = chartPoints(view)[0]
       .findAllByType(View)
@@ -261,7 +262,7 @@ it('repeats the same scale for large text without losing workouts or value label
       .findAllByType(View)
       .filter(
         (node: { props: { accessibilityLabel?: string } }) =>
-          node.props.accessibilityLabel === 'Workout volume scale in kilograms',
+          node.props.accessibilityLabel === 'Workout volume chart t',
       );
     expect(axes.length).toBeGreaterThan(1);
     const ticks = axes.map(
@@ -276,7 +277,7 @@ it('repeats the same scale for large text without losing workouts or value label
       ),
     ).toBe(true);
     expect(chartPoints(view)).toHaveLength(7);
-    expect(text(view)).toContain('5,800');
+    expect(text(view)).toContain('5.8');
   } finally {
     act(() => view.unmount());
   }
@@ -289,16 +290,16 @@ it('shows sparse same-day workouts as separate dated points and preserves full H
   const future = session('future', at(24), '200');
   const history = [future, evening, old, morning];
   const view = await renderProgress(history);
-  expect(text(view)).toContain('Last 30 days · kg');
+  expect(text(view)).toContain('Last 30 days · t');
   expect(chartPoints(view)).toHaveLength(2);
   const labels = chartPoints(view).map(
     (item: { props: { accessibilityLabel: string } }) =>
       item.props.accessibilityLabel,
   );
   expect(labels[0]).toContain('morning workout');
-  expect(labels[0]).toContain('100 kg');
+  expect(labels[0]).toContain('0.1 t');
   expect(labels[1]).toContain('evening workout');
-  expect(labels[1]).toContain('150 kg');
+  expect(labels[1]).toContain('0.15 t');
   expect(labels[0]).toContain(new Date(at(22, 9)).toLocaleString());
   expect(labels[1]).toContain(new Date(at(22, 19)).toLocaleString());
   expect(view.root.findByType(WorkoutHistory).props.history).toEqual(history);
@@ -317,10 +318,10 @@ it('shows sparse same-day workouts as separate dated points and preserves full H
         item.props.accessibilityLabel,
     );
   expect(fullLabels).toContain(
-    `evening workout, ${new Date(at(22, 19)).toLocaleString()}, 150 kg`,
+    `evening workout, ${new Date(at(22, 19)).toLocaleString()}, 0.15 t`,
   );
   expect(fullLabels).toContain(
-    `morning workout, ${new Date(at(22, 9)).toLocaleString()}, 100 kg`,
+    `morning workout, ${new Date(at(22, 9)).toLocaleString()}, 0.1 t`,
   );
   act(() => view.unmount());
 });
@@ -331,7 +332,7 @@ it('shows all ten individual workouts on the ALL curve and in details', async ()
   );
   const view = await renderProgress(history);
   press(view, 'Progress period ALL');
-  expect(text(view)).toContain('Volume by workout · kg');
+  expect(text(view)).toContain('Volume by workout · t');
   expect(chartPoints(view)).toHaveLength(10);
   press(view, 'View all 10 workout volumes in ALL');
   const all = view.root.findByType(FlatList).props.data;
@@ -346,7 +347,7 @@ it('shows a single zero-volume workout without a positive bar height', async () 
   press(view, 'Progress period 1W');
 
   expect(chartPoints(view)).toHaveLength(1);
-  expect(chartPoints(view)[0].props.accessibilityLabel).toContain('0 kg');
+  expect(chartPoints(view)[0].props.accessibilityLabel).toContain('0 t');
   const bar = chartPoints(view)[0]
     .findAllByType(View)
     .find(
@@ -361,18 +362,18 @@ it('does not label a small positive workout volume as zero', async () => {
   const view = await renderProgress([session('small', at(22), '0.0001')]);
   press(view, 'Progress period 1W');
 
-  expect(chartPoints(view)[0].props.accessibilityLabel).toContain('0.0001 kg');
+  expect(chartPoints(view)[0].props.accessibilityLabel).toContain('<0.001 t');
   expect(
     view.root
       .findAllByType(Text)
       .some((item: { props: { children: unknown } }) =>
         Array.isArray(item.props.children)
-          ? item.props.children[0] === '0.0001'
+          ? item.props.children[0] === '<0.001'
           : false,
       ),
   ).toBe(true);
   press(view, 'View all 1 workout volumes in 1W');
-  expect(text(view)).toContain('0.0001 kg');
+  expect(text(view)).toContain('<0.001 t');
   act(() => view.unmount());
 });
 
@@ -453,4 +454,28 @@ it('keeps every workout accessible in a long ALL curve and full details', async 
     ).size,
   ).toBe(40);
   act(() => view.unmount());
+});
+
+it('adds recorded values before rounding the period total to three tonne decimals', async () => {
+  const history = ['400', '910.9', '720.9', '560', '5990.9'].map(
+    (weight, index) => session(`screenshot-${index}`, at(19 + index), weight),
+  );
+  const view = await renderProgress(history);
+  try {
+    press(view, 'Progress period 1W');
+    const trainingVolume = view.root.findByType(TrainingVolume);
+    expect(trainingVolume.props.totalVolume).toBeCloseTo(8582.7);
+    expect(
+      trainingVolume
+        .findAllByType(Text)
+        .some(
+          (node: { props: { children: unknown } }) =>
+            Array.isArray(node.props.children) &&
+            node.props.children[0] === '8.583',
+        ),
+    ).toBe(true);
+    expect(view.root.findByType(WorkoutHistory).props.history).toEqual(history);
+  } finally {
+    act(() => view.unmount());
+  }
 });

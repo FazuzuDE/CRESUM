@@ -20,7 +20,7 @@ import {
   View,
 } from 'react-native';
 import { LocaleStore, type LocaleSnapshot } from '@/lib/i18n/preference-store';
-import { createTranslator } from '@/lib/i18n/engine';
+import { createTranslator, type METRIC_TONNE } from '@/lib/i18n/engine';
 import { formatLocaleTag } from '@/lib/i18n/format';
 import { spacing, typography } from '@/lib/theme';
 import { AppButton } from './AppButton';
@@ -38,8 +38,9 @@ const english: LocaleSnapshot = {
 };
 const noopSubscribe = () => () => {};
 const englishSnapshot = () => english;
-export function useLocalization() {
-  const unit = useContext(WeightUnits);
+export function useLocalization(weightUnitOverride?: typeof METRIC_TONNE) {
+  const preferredUnit = useContext(WeightUnits);
+  const unit = weightUnitOverride ?? preferredUnit;
   const store = useContext(Context);
   const snapshot = useSyncExternalStore(
     store?.subscribe ?? noopSubscribe,

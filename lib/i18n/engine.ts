@@ -19,13 +19,25 @@ function flatten(catalog: MessageCatalog): Record<string, string> {
     ),
   );
 }
+export const METRIC_TONNE = 't';
+export function metricTonneLabel(locale: AppLocale) {
+  // The existing localized template includes optional bidi isolates around the number.
+  return catalogs[locale]['home.tonnes']
+    .replace(/\{\{value\}\}|[\u2068\u2069]/g, '')
+    .trim();
+}
 export function createTranslator(
   locale: AppLocale,
   overrides?: MessageCatalog,
-  weightUnit: WeightUnit = 'kg',
+  weightUnit: WeightUnit | typeof METRIC_TONNE = 'kg',
 ): Translate {
   const cacheKey = locale + '-' + weightUnit;
-  const unit = weightUnit === 'kg' ? catalogs[locale]['progress.kg'] : 'lb';
+  const unit =
+    weightUnit === METRIC_TONNE
+      ? metricTonneLabel(locale)
+      : weightUnit === 'kg'
+        ? catalogs[locale]['progress.kg']
+        : 'lb';
   if (!overrides) {
     const cached = translators.get(cacheKey);
     if (cached) return cached;
