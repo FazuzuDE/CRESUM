@@ -15,6 +15,7 @@ import {
 import {
   GestureDetector,
   useNativeGesture,
+  type PanGesture,
 } from 'react-native-gesture-handler';
 import { SafeAreaView, type Edge } from 'react-native-safe-area-context';
 import { BackSwipeBoundary, useBackSwipeGesture } from './BackSwipe';
@@ -26,6 +27,7 @@ import Animated, { useAnimatedStyle } from 'react-native-reanimated';
 export type SafeAreaScrollProps = {
   safeAreaEdges?: readonly Edge[];
   fixedHeader?: ReactNode;
+  simultaneousVerticalPan?: PanGesture;
 };
 
 export const ContentScrollView = forwardRef<
@@ -44,6 +46,7 @@ export const ContentScrollView = forwardRef<
     contentContainerStyle,
     safeAreaEdges: requestedEdges,
     fixedHeader,
+    simultaneousVerticalPan,
     contentInsetAdjustmentBehavior,
     automaticallyAdjustContentInsets,
     horizontal,
@@ -78,6 +81,7 @@ export const ContentScrollView = forwardRef<
     <Scroll
       {...props}
       ref={ref}
+      {...(!horizontal && { simultaneousVerticalPan })}
       contentInsetAdjustmentBehavior={
         contentInsetAdjustmentBehavior ??
         (insetContent || fixedHeader ? 'never' : undefined)
@@ -183,13 +187,16 @@ function SlidingTabContent({
 
 export const BackSwipeScrollView = forwardRef<
   ComponentRef<typeof ScrollView>,
-  ScrollViewProps
->(function BackSwipeScrollView(props, ref) {
+  ScrollViewProps & { simultaneousVerticalPan?: PanGesture }
+>(function BackSwipeScrollView({ simultaneousVerticalPan, ...props }, ref) {
   const back = useBackSwipeGesture();
-  // The native scroll pan must coexist with Back until the direction is clear.
+  // Native scrolling coexists with these pans until their direction is clear.
+  const simultaneous = [back, simultaneousVerticalPan].filter(
+    (gesture): gesture is PanGesture => gesture !== undefined,
+  );
   const scroll = useNativeGesture({
-    enabled: Boolean(back) && props.scrollEnabled !== false,
-    simultaneousWith: back,
+    enabled: simultaneous.length > 0 && props.scrollEnabled !== false,
+    simultaneousWith: simultaneous,
     delaysChildPressedState: false,
   });
   const view = <ScrollView {...props} ref={ref} />;

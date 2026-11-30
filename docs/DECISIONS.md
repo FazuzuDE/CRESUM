@@ -4882,3 +4882,9 @@ choices protect entered sets, and a local backup preserves the original
 prescription for a return to the planned exercise. History and progress use
 the performed exercise ID. Hosted cloud history retains the performed ID and
 sets under the existing protocol.
+
+## 2026-11-30 — Swipe down from the Progress muscle map
+
+A downward swipe from the top of the map returns to Progress Overview via
+the same transition as header Back. A scroll that starts below the top stays
+on the map. The gesture is scoped to the map, not its nested screens.

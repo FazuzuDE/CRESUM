@@ -1,6 +1,7 @@
 import { Platform, TextInput, View } from 'react-native';
 import {
   GestureDetector,
+  GestureStateManager,
   PointerType,
   type PanGesture,
 } from 'react-native-gesture-handler';
@@ -375,14 +376,29 @@ it('returns from muscle results to selection and then to the map', () => {
   expect(view.root.findAllByType(MuscleMap)).toHaveLength(2);
   act(() => pickerMap().props.onSelect('chest'));
   press('Show exercises · 1');
-  swipe(gestures(view).find((gesture: PanGesture) => gesture.config.enabled));
+  swipe(
+    gestures(view).find(
+      (gesture: PanGesture) =>
+        gesture.config.enabled && gesture.config.activeOffsetXEnd === 24,
+    ),
+  );
   expect(pickerMap().props.muscles).toEqual([
     expect.objectContaining({ id: 'chest' }),
   ]);
-  swipe(gestures(view).find((gesture: PanGesture) => gesture.config.enabled));
+  swipe(
+    gestures(view).find(
+      (gesture: PanGesture) =>
+        gesture.config.enabled && gesture.config.activeOffsetXEnd === 24,
+    ),
+  );
   expect(view.root.findByType(MuscleMap)).toBeDefined();
   expect(onOverview).not.toHaveBeenCalled();
-  swipe(gestures(view).find((gesture: PanGesture) => gesture.config.enabled));
+  swipe(
+    gestures(view).find(
+      (gesture: PanGesture) =>
+        gesture.config.enabled && gesture.config.activeOffsetXEnd === 24,
+    ),
+  );
   expect(onOverview).toHaveBeenCalledTimes(1);
   act(() => view.unmount());
 });
@@ -422,3 +438,97 @@ it('closes the exercise card before leaving the library and preserves search', (
   expect(onClose).toHaveBeenCalledTimes(1);
   act(() => view.unmount());
 });
+
+it.each(['ios', 'android'] as const)(
+  'dismisses the muscle map only on a deliberate swipe down from the top on %s',
+  (platform) => {
+    jest.replaceProperty(Platform, 'OS', platform);
+    const onOverview = jest.fn();
+    const fail = jest
+      .spyOn(GestureStateManager, 'fail')
+      .mockImplementation(() => {});
+    let view!: ReturnType<typeof create>;
+    const map = (active = true) => (
+      <MuscleProgress
+        active={active}
+        history={[]}
+        now={0}
+        onOverview={onOverview}
+      />
+    );
+    act(() => {
+      view = create(map());
+    });
+    const swipeDown = () =>
+      gestures(view).find(
+        (gesture: PanGesture) => gesture.config.activeOffsetYEnd === 24,
+      )!;
+    const setScroll = (y: number) =>
+      act(() =>
+        view.root.findAllByType(AppScrollView)[0].props.onScroll({
+          nativeEvent: { contentOffset: { y } },
+        }),
+      );
+    const end = (gesture: PanGesture, props = {}) =>
+      act(() => {
+        const event = {
+          translationX: 3,
+          translationY: 100,
+          velocityY: 100,
+          canceled: false,
+          ...props,
+        } as never;
+        gesture.config.onDeactivate?.(event);
+        gesture.config.onFinalize?.(event);
+      });
+    let gesture = swipeDown();
+    const verticalScroll = view.root
+      .findByType(BackSwipeScrollView)
+      .findByType(GestureDetector).props.gesture;
+    expect(verticalScroll.gestureRelations.simultaneousHandlers).toContain(
+      gesture.handlerTag,
+    );
+    setScroll(120);
+    beginSwipe(gesture);
+    expect(fail).toHaveBeenCalledTimes(1);
+    setScroll(0);
+    end(gesture);
+
+    beginSwipe(gesture);
+    end(gesture, { translationY: 26, velocityY: 800 });
+    beginSwipe(gesture);
+    end(gesture, { translationY: -120 });
+    beginSwipe(gesture);
+    end(gesture, { translationX: 60 });
+    beginSwipe(gesture);
+    end(gesture, { canceled: true });
+    beginSwipe(gesture, PointerType.MOUSE);
+    end(gesture);
+    beginSwipe(gesture);
+    act(() => gesture.config.onTouchesDown?.({ numberOfTouches: 2 } as never));
+    end(gesture);
+    expect(onOverview).not.toHaveBeenCalled();
+
+    beginSwipe(gesture);
+    end(gesture);
+    end(gesture);
+    beginSwipe(gesture);
+    end(gesture, { translationY: 45, velocityY: 700 });
+    expect(onOverview).toHaveBeenCalledTimes(2);
+
+    beginSwipe(gesture);
+    act(() =>
+      view.root
+        .findAllByType(AppButton)
+        .find((node: any) => node.props.title === 'Find exercises')
+        .props.onPress(),
+    );
+    expect(swipeDown().config.enabled).toBe(false);
+    end(gesture);
+    expect(onOverview).toHaveBeenCalledTimes(2);
+    act(() => view.update(map(false)));
+    gesture = swipeDown();
+    expect(gesture.config.enabled).toBe(false);
+    act(() => view.unmount());
+  },
+);
