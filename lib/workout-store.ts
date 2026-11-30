@@ -1,3 +1,4 @@
+import { isDeloadWeek, type DeloadWeek } from './training-programs/deload';
 import {
   isGymProfiles,
   type GymProfile,
@@ -379,8 +380,12 @@ export class WorkoutStore {
       this.publish({ busy: false });
     }
   }
-  start(template: WorkoutTemplate, programSlot?: ProgramSlotContext) {
-    this.startSession(template, false, programSlot);
+  start(
+    template: WorkoutTemplate,
+    programSlot?: ProgramSlotContext,
+    deload?: DeloadWeek,
+  ) {
+    this.startSession(template, false, programSlot, deload);
   }
   startEmpty(name: string) {
     this.startSession({ id: 'ad-hoc', name, exerciseIds: [] }, true);
@@ -389,6 +394,7 @@ export class WorkoutStore {
     template: WorkoutTemplate,
     allowEmpty: boolean,
     programSlot?: ProgramSlotContext,
+    deload?: DeloadWeek,
   ) {
     const { data, ready, busy } = this.snapshot;
     if (!ready || busy) return;
@@ -415,8 +421,42 @@ export class WorkoutStore {
     );
     this.persist({
       ...data,
-      activeWorkout: gym ? { ...activeWorkout, gym } : activeWorkout,
+      activeWorkout: {
+        ...activeWorkout,
+        ...(gym ? { gym } : {}),
+        ...(deload ? { deload } : {}),
+      },
     });
+  }
+
+  async changeDeloadWeek(week: DeloadWeek) {
+    const { data, ready, busy } = this.snapshot;
+    if (
+      !ready ||
+      busy ||
+      this.pendingSetData ||
+      (week.sessions.length > 0 && !isDeloadWeek(week))
+    )
+      return false;
+    const deloadWeeks = (data.deloadWeeks ?? []).filter(
+      ({ assignmentId, weekIndex }) =>
+        assignmentId !== week.assignmentId || weekIndex !== week.weekIndex,
+    );
+    if (week.sessions.length) deloadWeeks.push(week);
+
+    ++this.revision;
+    this.publish({ busy: true });
+    try {
+      const result = await this.repository.saveVerified({
+        ...data,
+        deloadWeeks,
+      });
+      if (!result.data) return false;
+      this.publish({ data: result.data });
+      return true;
+    } finally {
+      this.publish({ busy: false });
+    }
   }
 
   async changeGyms(
@@ -652,9 +692,18 @@ export class WorkoutStore {
       const mergedHistory = history.map((workout) => {
         const local = localById.get(workout.id);
         if (!local || local === workout) return workout;
-        const withGym =
-          local.gym && !workout.gym ? { ...workout, gym: local.gym } : workout;
-        if (!local.exercises.some(({ cardio }) => cardio)) return withGym;
+        const gym = workout.gym ?? local.gym;
+        const deload = workout.deload ?? local.deload;
+        const withLocalContext =
+          gym !== workout.gym || deload !== workout.deload
+            ? {
+                ...workout,
+                ...(gym ? { gym } : {}),
+                ...(deload ? { deload } : {}),
+              }
+            : workout;
+        if (!local.exercises.some(({ cardio }) => cardio))
+          return withLocalContext;
         const localExercises = new Map(
           local.exercises.map((exercise) => [exercise.id, exercise]),
         );
@@ -669,8 +718,8 @@ export class WorkoutStore {
         return exercises.some(
           (exercise, index) => exercise !== workout.exercises[index],
         )
-          ? { ...withGym, exercises }
-          : withGym;
+          ? { ...withLocalContext, exercises }
+          : withLocalContext;
       });
       const result = await this.repository.saveVerified({
         ...data,

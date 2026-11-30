@@ -1,4 +1,16 @@
 export default {
+  'deload.title': 'أسبوع تخفيف الحمل',
+  'deload.reason': 'خفّف حجم التدريب مؤقتًا للتعافي.',
+  'deload.previous': 'الأسبوع السابق',
+  'deload.next': 'الأسبوع التالي',
+  'deload.sets': 'مجموعات العمل',
+  'deload.load': 'الوزن المخطط',
+  'deload.empty': 'لا توجد تمارين قادمة بأهداف قابلة للتعديل هذا الأسبوع.',
+  'deload.invalid': 'أدخل عددًا أقل من مجموعات العمل أو وزنًا مخططًا أخفّ.',
+  'deload.conflict': 'تغيّرت بعض الأهداف. ستُطبّق أهداف البرنامج الحالية عليها.',
+  'deload.remove': 'إزالة خطة تخفيف الحمل',
+  'deload.removeConfirm': 'انقر مجددًا على «إزالة خطة تخفيف الحمل» للتأكيد.',
+  'deload.ordinary': 'أهداف البرنامج المعتادة',
   'technique.image': '⁨{{name}}⁩: ⁨{{phase}}⁩',
   'templates.deleteTitle': 'حذف التمرين؟',
   'templates.deleteMessage':

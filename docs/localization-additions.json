@@ -1970,5 +1970,85 @@
     "context": "StringLiteral/PropertyAssignment:error/ObjectLiteralExpression/CallExpression/ExpressionStatement",
     "kind": "diagnostic",
     "reason": "Storage diagnostics use the existing localized workout error presentation."
+  },
+  {
+    "file": "app/index.tsx",
+    "line": 1447,
+    "text": "deload.ordinary",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Deload message key, standard weight unit or composition of translated labels and locale-formatted values."
+  },
+  {
+    "file": "app/index.tsx",
+    "line": 1447,
+    "text": "deload.title",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Deload message key, standard weight unit or composition of translated labels and locale-formatted values."
+  },
+  {
+    "file": "app/index.tsx",
+    "line": 1468,
+    "text": "`${formatEntryNumber(locale, displayWeight(value, weightUnit))} ${weightUnit === 'kg' ? t('progress.kg') : 'lb'}`",
+    "context": "TemplateExpression/ArrowFunction/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Deload message key, standard weight unit or composition of translated labels and locale-formatted values."
+  },
+  {
+    "file": "app/index.tsx",
+    "line": 1468,
+    "text": "lb",
+    "context": "StringLiteral/ConditionalExpression/TemplateSpan/TemplateExpression/ArrowFunction",
+    "kind": "internal",
+    "reason": "Deload message key, standard weight unit or composition of translated labels and locale-formatted values."
+  },
+  {
+    "file": "app/index.tsx",
+    "line": 1481,
+    "text": "` → ${number(sets)}`",
+    "context": "TemplateExpression/ConditionalExpression/JsxExpression/JsxElement/JsxElement",
+    "kind": "internal",
+    "reason": "Deload message key, standard weight unit or composition of translated labels and locale-formatted values."
+  },
+  {
+    "file": "app/index.tsx",
+    "line": 1486,
+    "text": "` → ${load(weight)}`",
+    "context": "TemplateExpression/ConditionalExpression/JsxExpression/JsxElement/ParenthesizedExpression",
+    "kind": "internal",
+    "reason": "Deload message key, standard weight unit or composition of translated labels and locale-formatted values."
+  },
+  {
+    "file": "components/DeloadWeekEditor.tsx",
+    "line": 240,
+    "text": "`${t('deload.load')} · ${label}`",
+    "context": "TemplateExpression/VariableDeclaration/VariableDeclarationList/FirstStatement/Block",
+    "kind": "internal",
+    "reason": "Deload message key, standard weight unit or composition of translated labels and locale-formatted values."
+  },
+  {
+    "file": "components/DeloadWeekEditor.tsx",
+    "line": 294,
+    "text": "`${exercise} · ${setsLabel}`",
+    "context": "TemplateExpression/JsxExpression/JsxAttribute:accessibilityLabel/JsxAttributes/JsxSelfClosingElement",
+    "kind": "internal",
+    "reason": "Deload message key, standard weight unit or composition of translated labels and locale-formatted values."
+  },
+  {
+    "file": "components/DeloadWeekEditor.tsx",
+    "line": 311,
+    "text": "`${exercise} · ${weightLabel}`",
+    "context": "TemplateExpression/JsxExpression/JsxAttribute:accessibilityLabel/JsxAttributes/JsxSelfClosingElement",
+    "kind": "internal",
+    "reason": "Deload message key, standard weight unit or composition of translated labels and locale-formatted values."
+  },
+  {
+    "file": "components/WorkoutHistory.tsx",
+    "line": 287,
+    "text": "` · ${t('deload.title')}`",
+    "context": "TemplateExpression/ConditionalExpression/JsxExpression/JsxElement/JsxElement",
+    "kind": "internal",
+    "reason": "Deload message key, standard weight unit or composition of translated labels and locale-formatted values."
   }
 ]

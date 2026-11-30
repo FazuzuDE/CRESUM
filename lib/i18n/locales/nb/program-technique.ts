@@ -1,4 +1,18 @@
 export default {
+  'deload.title': 'Avlastningsuke',
+  'deload.reason': 'Reduser treningsmengden midlertidig for å restituere.',
+  'deload.previous': 'Forrige uke',
+  'deload.next': 'Neste uke',
+  'deload.sets': 'Arbeidssett',
+  'deload.load': 'Planlagt vekt',
+  'deload.empty': 'Ingen kommende øvelser med justerbare mål denne uken.',
+  'deload.invalid': 'Angi færre arbeidssett eller en lavere planlagt vekt.',
+  'deload.conflict':
+    'Noen mål er endret. Programmets gjeldende mål brukes for dem.',
+  'deload.remove': 'Fjern avlastningsplanen',
+  'deload.removeConfirm':
+    'Trykk på «Fjern avlastningsplanen» igjen for å bekrefte.',
+  'deload.ordinary': 'Vanlige programmål',
   'technique.image': '{{name}}: {{phase}}',
   'templates.deleteTitle': 'Slette økta?',
   'templates.deleteMessage':

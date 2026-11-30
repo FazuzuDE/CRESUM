@@ -1,4 +1,20 @@
 export default {
+  'deload.title': 'Tydzień odciążenia',
+  'deload.reason':
+    'Tymczasowo zmniejsz objętość treningową, aby się zregenerować.',
+  'deload.previous': 'Poprzedni tydzień',
+  'deload.next': 'Następny tydzień',
+  'deload.sets': 'Serie robocze',
+  'deload.load': 'Planowane obciążenie',
+  'deload.empty':
+    'W tym tygodniu nie ma już ćwiczeń z celami, które można zmienić.',
+  'deload.invalid': 'Wprowadź mniej serii roboczych lub mniejsze obciążenie.',
+  'deload.conflict':
+    'Niektóre cele się zmieniły. Obowiązują aktualne cele programu.',
+  'deload.remove': 'Usuń plan odciążenia',
+  'deload.removeConfirm':
+    'Dotknij ponownie „Usuń plan odciążenia”, aby potwierdzić.',
+  'deload.ordinary': 'Zwykłe cele programu',
   'technique.image': '{{name}}: {{phase}}',
   'templates.deleteTitle': 'Usunąć trening?',
   'templates.deleteMessage':

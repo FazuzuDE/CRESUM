@@ -1,4 +1,20 @@
 export default {
+  'deload.title': 'Settimana di scarico',
+  'deload.reason':
+    'Riduci temporaneamente il volume di allenamento per recuperare.',
+  'deload.previous': 'Settimana precedente',
+  'deload.next': 'Settimana successiva',
+  'deload.sets': 'Serie di lavoro',
+  'deload.load': 'Carico previsto',
+  'deload.empty':
+    'Questa settimana non ci sono esercizi in programma con obiettivi modificabili.',
+  'deload.invalid': 'Inserisci meno serie di lavoro o un carico inferiore.',
+  'deload.conflict':
+    'Alcuni obiettivi sono cambiati. Si applicheranno quelli attuali del programma.',
+  'deload.remove': 'Rimuovi il piano di scarico',
+  'deload.removeConfirm':
+    'Tocca di nuovo «Rimuovi il piano di scarico» per confermare.',
+  'deload.ordinary': 'Obiettivi abituali del programma',
   'technique.image': '{{name}}: {{phase}}',
   'templates.deleteTitle': "Eliminare l'allenamento?",
   'templates.deleteMessage':

@@ -119,6 +119,9 @@ export function WorkoutHistory({
         </View>
         <GlassCard style={s.detailCard}>
           <Text style={s.detailTitle}>{selected.name}</Text>
+          {selected.deload ? (
+            <Text style={s.metadata}>{t('deload.title')}</Text>
+          ) : null}
           {selected.gym ? (
             <Text style={s.metadata}>{selected.gym.name}</Text>
           ) : null}
@@ -281,6 +284,7 @@ export function WorkoutHistory({
               </Text>
               <Text style={s.metadata}>
                 {workoutMetadata(workout, t, weightNumber)}
+                {workout.deload ? ` · ${t('deload.title')}` : ''}
               </Text>
             </GlassCard>
           </Pressable>

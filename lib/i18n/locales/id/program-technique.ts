@@ -1,4 +1,19 @@
 export default {
+  'deload.title': 'Pekan deload',
+  'deload.reason': 'Kurangi volume latihan sementara untuk pemulihan.',
+  'deload.previous': 'Pekan sebelumnya',
+  'deload.next': 'Pekan berikutnya',
+  'deload.sets': 'Set kerja',
+  'deload.load': 'Beban terencana',
+  'deload.empty':
+    'Pekan ini tidak ada latihan mendatang dengan target yang dapat diubah.',
+  'deload.invalid': 'Masukkan jumlah set kerja atau beban yang lebih rendah.',
+  'deload.conflict':
+    'Beberapa target berubah. Target program saat ini akan berlaku untuk latihan tersebut.',
+  'deload.remove': 'Hapus rencana deload',
+  'deload.removeConfirm':
+    'Ketuk lagi “Hapus rencana deload” untuk mengonfirmasi.',
+  'deload.ordinary': 'Target program reguler',
   'technique.image': '{{name}}: {{phase}}',
   'templates.deleteTitle': 'Hapus sesi latihan?',
   'templates.deleteMessage':

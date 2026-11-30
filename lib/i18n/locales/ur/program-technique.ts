@@ -1,4 +1,19 @@
 export default {
+  'deload.title': 'ٹریننگ کم کرنے کا ہفتہ',
+  'deload.reason': 'بحالی کے لیے عارضی طور پر ٹریننگ کا حجم کم کریں۔',
+  'deload.previous': 'پچھلا ہفتہ',
+  'deload.next': 'اگلا ہفتہ',
+  'deload.sets': 'ورکنگ سیٹس',
+  'deload.load': 'طے شدہ وزن',
+  'deload.empty':
+    'اس ہفتے ایسی کوئی آنے والی ورزش نہیں جس کے اہداف بدلے جا سکیں۔',
+  'deload.invalid': 'ورکنگ سیٹس کی تعداد یا طے شدہ وزن کم کریں۔',
+  'deload.conflict':
+    'کچھ اہداف بدل گئے ہیں۔ ان کے لیے پروگرام کے موجودہ اہداف لاگو ہوں گے۔',
+  'deload.remove': 'ٹریننگ کم کرنے کا منصوبہ ہٹائیں',
+  'deload.removeConfirm':
+    'تصدیق کے لیے دوبارہ «ٹریننگ کم کرنے کا منصوبہ ہٹائیں» دبائیں۔',
+  'deload.ordinary': 'پروگرام کے معمول کے اہداف',
   'technique.image': '{{name}}: {{phase}}',
   'templates.deleteTitle': 'سیشن حذف کریں؟',
   'templates.deleteMessage':

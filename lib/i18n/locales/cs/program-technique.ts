@@ -1,4 +1,19 @@
 export default {
+  'deload.title': 'Odlehčovací týden',
+  'deload.reason': 'Dočasně sniž objem tréninku kvůli regeneraci.',
+  'deload.previous': 'Předchozí týden',
+  'deload.next': 'Další týden',
+  'deload.sets': 'Pracovní série',
+  'deload.load': 'Plánovaná zátěž',
+  'deload.empty':
+    'Tento týden už nejsou naplánované cviky s upravitelnými cíli.',
+  'deload.invalid': 'Zadej méně pracovních sérií nebo nižší zátěž.',
+  'deload.conflict':
+    'Některé cíle se změnily. Použijí se aktuální cíle programu.',
+  'deload.remove': 'Odstranit plán odlehčení',
+  'deload.removeConfirm':
+    'Potvrď dalším klepnutím na „Odstranit plán odlehčení“.',
+  'deload.ordinary': 'Běžné cíle programu',
   'technique.image': '{{name}}: {{phase}}',
   'templates.deleteTitle': 'Smazat trénink?',
   'templates.deleteMessage':

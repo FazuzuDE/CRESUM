@@ -1,3 +1,4 @@
+import type { DeloadWeek } from './training-programs/deload';
 import type { RegionalMuscleRoles } from './exercise-muscle-roles';
 import type {
   EquipmentId,
@@ -85,6 +86,7 @@ export type WorkoutSuperset = {
 
 export type WorkoutSession = {
   gym?: GymProfile;
+  deload?: DeloadWeek;
   programSlot?: ProgramSlotContext;
   id: string;
   templateId: string;
@@ -135,6 +137,7 @@ export type LibraryExercise = {
 
 export type WorkoutState = {
   gyms?: GymProfiles;
+  deloadWeeks?: DeloadWeek[];
   schemaVersion: 1;
   programInstallations?: string[];
   exerciseRestSeconds?: Record<string, number>;

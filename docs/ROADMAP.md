@@ -9,7 +9,8 @@ P2: native ongoing timer display and private progress photos.
 P3: voice set entry discovery. Preserve existing gates and approved queues.
 See [detailed specification](COMPETITIVE_ROADMAP.md#follow-up--approved-2026-11-30).
 The [deload week specification](COMPETITIVE_ROADMAP.md#p1--deload) defines a
-proposed manual-first flow. Implementation and device acceptance are pending.
+manual flow in the assigned program schedule. Physical iOS and Android
+acceptance is pending.
 
 ## P0.3 fast set entry — approved 2026-11-29
 

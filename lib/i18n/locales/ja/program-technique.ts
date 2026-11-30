@@ -1,4 +1,18 @@
 export default {
+  'deload.title': '負荷を落とす週',
+  'deload.reason': '回復のためにトレーニング量を一時的に減らします。',
+  'deload.previous': '前の週',
+  'deload.next': '次の週',
+  'deload.sets': 'メインセット',
+  'deload.load': '予定重量',
+  'deload.empty': '今週は目標を調整できる種目の予定がありません。',
+  'deload.invalid': 'メインセット数または予定重量を減らしてください。',
+  'deload.conflict':
+    '一部の目標が変更されています。該当する種目には現在のプログラム目標が適用されます。',
+  'deload.remove': '負荷軽減プランを削除',
+  'deload.removeConfirm':
+    '確認するには「負荷軽減プランを削除」をもう一度タップしてください。',
+  'deload.ordinary': '通常のプログラム目標',
   'technique.image': '{{name}}：{{phase}}',
   'templates.deleteTitle': 'ワークアウトを削除しますか？',
   'templates.deleteMessage':

@@ -1,4 +1,19 @@
 export default {
+  'deload.title': 'Deloadweek',
+  'deload.reason': 'Verlaag tijdelijk het trainingsvolume om te herstellen.',
+  'deload.previous': 'Vorige week',
+  'deload.next': 'Volgende week',
+  'deload.sets': 'Werksets',
+  'deload.load': 'Gepland gewicht',
+  'deload.empty':
+    'Deze week staan er geen oefeningen met aanpasbare doelen meer gepland.',
+  'deload.invalid': 'Voer minder werksets of een lager gepland gewicht in.',
+  'deload.conflict':
+    'Sommige doelen zijn gewijzigd. De huidige programmadoelen gelden daarvoor.',
+  'deload.remove': 'Deloadplan verwijderen',
+  'deload.removeConfirm':
+    'Tik nogmaals op ‘Deloadplan verwijderen’ om te bevestigen.',
+  'deload.ordinary': 'Reguliere programmadoelen',
   'technique.image': '{{name}}: {{phase}}',
   'templates.deleteTitle': 'Trainingsplan verwijderen?',
   'templates.deleteMessage':

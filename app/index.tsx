@@ -6,7 +6,11 @@ import {
   WeightUnitsProvider,
   useWeightUnits,
 } from '@/components/WeightUnitsProvider';
-import { displayWeightNumber, resolveWeightUnit } from '@/lib/weight-units';
+import {
+  displayWeight,
+  displayWeightNumber,
+  resolveWeightUnit,
+} from '@/lib/weight-units';
 import { GlassDialog } from '@/components/GlassDialog';
 import { ContentScrollView } from '@/components/ContentScrollView';
 import { ScrollReturnTransparency } from '@/components/ScrollReturnButton';
@@ -45,8 +49,8 @@ import {
 } from '@/lib/local-backup';
 import { shareBackupFile } from '@/lib/backup-files';
 import { useLocalization } from '@/components/LocalizationProvider';
-import { workoutExerciseLabel } from '@/lib/i18n/catalog';
-import { formatNumber } from '@/lib/i18n/format';
+import { catalogLabel, workoutExerciseLabel } from '@/lib/i18n/catalog';
+import { formatEntryNumber, formatNumber } from '@/lib/i18n/format';
 import { presentAppError } from '@/lib/i18n/errors';
 import { AppError } from '@/lib/app-error';
 import {
@@ -136,6 +140,12 @@ import {
 } from '@/lib/training-programs/schedule';
 import { ScheduleWelcome } from '@/components/ScheduleWelcome';
 import type { ProgramAssignment } from '@/lib/training-programs/assignment';
+import {
+  deloadTargets,
+  deloadWeekFor,
+  projectDeload,
+  type DeloadWeek,
+} from '@/lib/training-programs/deload';
 import { resetLocalData } from '@/lib/local-data-reset';
 import { HiddenBuiltInsRepository } from '@/lib/hidden-builtins';
 import type { TemplateDraft } from '@/lib/workout-templates';
@@ -509,6 +519,15 @@ function AppContent({
     : '';
   const [scheduleWelcome, setScheduleWelcome] = useState<{ saved: boolean }>();
   const [assignment, setAssignment] = useState<ProgramAssignment | null>(null);
+  const [deloadReview, setDeloadReview] = useState<{
+    slot: ProjectedProgramSlot;
+    template: Template;
+    snapshot?: DeloadWeek;
+    plans?: DeloadWeek[];
+    conflict: boolean;
+    ordinary: boolean;
+    today: string;
+  }>();
   const [programError, setProgramError] = useState('');
   const programRecovered = useRef(false);
   const [programReady, setProgramReady] = useState(false);
@@ -981,13 +1000,19 @@ function AppContent({
       );
     }
   };
-  const startProgramSlot = (slot: ProjectedProgramSlot, template: Template) => {
-    if (data.activeWorkout) {
+  const beginProgramSlot = (
+    slot: ProjectedProgramSlot,
+    template: Template,
+    snapshot?: DeloadWeek,
+  ) => {
+    if (store.getSnapshot().data.activeWorkout) {
       setTab('workout');
       return;
     }
+    if (store.getSnapshot().busy) return;
     try {
-      store.start(template, slot.context);
+      if (snapshot) store.start(template, slot.context, snapshot);
+      else store.start(template, slot.context);
       setTab('workout');
     } catch (problem) {
       Alert.alert(
@@ -995,6 +1020,35 @@ function AppContent({
         presentAppError(t, problem, 'error.workoutOperation'),
       );
     }
+  };
+  const startProgramSlot = (slot: ProjectedProgramSlot, template: Template) => {
+    const { assignmentId, weekIndex } = slot.context;
+    const today = localDate();
+    const plans = store.getSnapshot().data.deloadWeeks;
+    const plan =
+      slot.date >= today
+        ? deloadWeekFor(plans, assignmentId, weekIndex)
+        : undefined;
+    const projected = projectDeload(template, slot.context, plan);
+    const ordinary =
+      !plan &&
+      weekIndex > 0 &&
+      Boolean(
+        deloadWeekFor(plans, assignmentId, weekIndex - 1) ||
+        data.history.some(
+          ({ deload }) =>
+            deload?.assignmentId === assignmentId &&
+            deload.weekIndex === weekIndex - 1,
+        ),
+      );
+    if (
+      !data.activeWorkout &&
+      (projected.snapshot || projected.conflict || ordinary)
+    ) {
+      setDeloadReview({ slot, plans, today, ordinary, ...projected });
+      return;
+    }
+    beginProgramSlot(slot, projected.template, projected.snapshot);
   };
   const updateHiddenBuiltIns = async (next: string[]): Promise<boolean> => {
     if (hiddenOperation.current || resetInProgress.current) return false;
@@ -1380,6 +1434,87 @@ function AppContent({
           setResetError(undefined);
         }}
       />
+      {deloadReview ? (
+        <GlassDialog
+          transparency={notificationGlass.value}
+          onClose={() => setDeloadReview(undefined)}
+        >
+          <ContentScrollView
+            style={s.notificationScroll}
+            contentContainerStyle={s.notificationContent}
+          >
+            <Text accessibilityRole="header" style={s.h3}>
+              {t(deloadReview.ordinary ? 'deload.ordinary' : 'deload.title')}
+            </Text>
+            {deloadReview.conflict ? (
+              <Text accessibilityRole="alert" style={s.sub}>
+                {t('deload.conflict')}
+              </Text>
+            ) : null}
+            {(
+              deloadReview.snapshot?.sessions[0].changes ??
+              deloadTargets(deloadReview.template)
+            ).map((target) => {
+              const sets =
+                'sets' in target && typeof target.sets === 'number'
+                  ? target.sets
+                  : undefined;
+              const weight =
+                'weight' in target && typeof target.weight === 'string'
+                  ? target.weight
+                  : undefined;
+              const number = (value: number) => formatNumber(locale, value);
+              const load = (value: string) =>
+                `${formatEntryNumber(locale, displayWeight(value, weightUnit))} ${weightUnit === 'kg' ? t('progress.kg') : 'lb'}`;
+              return (
+                <View key={target.exerciseId}>
+                  <Text style={s.h3}>
+                    {catalogLabel(
+                      locale,
+                      'exercise',
+                      target.exerciseId,
+                      target.exerciseId,
+                    )}
+                  </Text>
+                  <Text style={s.sub}>
+                    {t('deload.sets')} · {number(target.baselineSets)}
+                    {sets === undefined ? '' : ` → ${number(sets)}`}
+                  </Text>
+                  {target.baselineWeight === undefined ? null : (
+                    <Text style={s.sub}>
+                      {t('deload.load')} · {load(target.baselineWeight)}
+                      {weight === undefined ? '' : ` → ${load(weight)}`}
+                    </Text>
+                  )}
+                </View>
+              );
+            })}
+            <AppButton
+              title={t('templates.start')}
+              disabled={busy}
+              onPress={() => {
+                setDeloadReview(undefined);
+                if (
+                  store.getSnapshot().data.deloadWeeks !== deloadReview.plans ||
+                  assignment?.id !== deloadReview.slot.context.assignmentId ||
+                  localDate() !== deloadReview.today
+                )
+                  return;
+                beginProgramSlot(
+                  deloadReview.slot,
+                  deloadReview.template,
+                  deloadReview.snapshot,
+                );
+              }}
+            />
+            <AppButton
+              title={t('common.cancel')}
+              secondary
+              onPress={() => setDeloadReview(undefined)}
+            />
+          </ContentScrollView>
+        </GlassDialog>
+      ) : null}
       {tab === 'progress' && summary && recap ? (
         <GlassDialog
           transparency={notificationGlass.value}
@@ -1668,6 +1803,8 @@ function AppContent({
                   displayName={onboardingState.answers.displayName}
                   assignment={assignment}
                   startProgramSlot={startProgramSlot}
+                  deloadWeeks={data.deloadWeeks}
+                  saveDeloadWeek={(week) => store.changeDeloadWeek(week)}
                   history={data.history}
                   activeWorkout={data.activeWorkout}
                   onResume={() => setTab('workout')}

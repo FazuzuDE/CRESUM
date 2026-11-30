@@ -449,6 +449,7 @@ export function removeWorkoutExercises(
     {
       id: workoutFragmentId(session.id, historyId),
       ...(session.gym ? { gym: session.gym } : {}),
+      ...(session.deload ? { deload: session.deload } : {}),
       templateId: session.templateId,
       name: removed[0].name,
       startedAt: session.startedAt,

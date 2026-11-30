@@ -683,6 +683,9 @@ export function Workout({
                 </Text>
               </View>
             </View>
+            {session.deload ? (
+              <Text style={s.summary}>{t('deload.title')}</Text>
+            ) : null}
             {session.gym ? (
               <Text style={s.summary}>{session.gym.name}</Text>
             ) : null}

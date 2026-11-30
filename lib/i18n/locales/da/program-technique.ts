@@ -1,4 +1,19 @@
 export default {
+  'deload.title': 'Aflastningsuge',
+  'deload.reason': 'Sænk træningsmængden midlertidigt for at restituere.',
+  'deload.previous': 'Forrige uge',
+  'deload.next': 'Næste uge',
+  'deload.sets': 'Arbejdssæt',
+  'deload.load': 'Planlagt vægt',
+  'deload.empty':
+    'Der er ingen kommende øvelser med justerbare mål i denne uge.',
+  'deload.invalid': 'Angiv færre arbejdssæt eller en lavere planlagt vægt.',
+  'deload.conflict':
+    'Nogle mål er ændret. Programmets aktuelle mål gælder for dem.',
+  'deload.remove': 'Fjern aflastningsplan',
+  'deload.removeConfirm':
+    'Tryk på »Fjern aflastningsplan« igen for at bekræfte.',
+  'deload.ordinary': 'Almindelige programmål',
   'technique.image': '{{name}}: {{phase}}',
   'templates.deleteTitle': 'Slet træning?',
   'templates.deleteMessage':

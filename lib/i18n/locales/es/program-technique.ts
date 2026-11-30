@@ -1,4 +1,19 @@
 export default {
+  'deload.title': 'Semana de descarga',
+  'deload.reason':
+    'Reduce temporalmente el volumen de entrenamiento para recuperarte.',
+  'deload.previous': 'Semana anterior',
+  'deload.next': 'Semana siguiente',
+  'deload.sets': 'Series de trabajo',
+  'deload.load': 'Carga planificada',
+  'deload.empty': 'Esta semana no quedan ejercicios con objetivos ajustables.',
+  'deload.invalid': 'Introduce menos series de trabajo o una carga menor.',
+  'deload.conflict':
+    'Algunos objetivos han cambiado. Se aplicarán los objetivos actuales del programa.',
+  'deload.remove': 'Eliminar plan de descarga',
+  'deload.removeConfirm':
+    'Toca otra vez «Eliminar plan de descarga» para confirmar.',
+  'deload.ordinary': 'Objetivos habituales del programa',
   'technique.image': '{{name}}: {{phase}}',
   'templates.deleteTitle': '¿Borrar el entrenamiento?',
   'templates.deleteMessage':

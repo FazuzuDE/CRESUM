@@ -1,4 +1,17 @@
 export default {
+  'deload.title': 'Deload week',
+  'deload.reason': 'Temporarily lower training volume for recovery.',
+  'deload.previous': 'Previous week',
+  'deload.next': 'Next week',
+  'deload.sets': 'Working sets',
+  'deload.load': 'Planned load',
+  'deload.empty': 'No upcoming exercises with adjustable targets this week.',
+  'deload.invalid': 'Enter fewer working sets or a lower planned load.',
+  'deload.conflict':
+    'Some targets have changed. Their current program targets will apply.',
+  'deload.remove': 'Remove deload plan',
+  'deload.removeConfirm': 'Tap Remove deload plan again to confirm.',
+  'deload.ordinary': 'Regular program targets',
   'technique.image': '{{name}}: {{phase}}',
   'templates.deleteTitle': 'Delete workout?',
   'templates.deleteMessage':
