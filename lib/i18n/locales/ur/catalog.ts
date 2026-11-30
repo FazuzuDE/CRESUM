@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.incline-barbell-bench-press': 'ڈھلوان بینچ پر باربل پریس',
+
   'catalog.exercise.standing-dual-cable-reverse-fly': 'کیبل ریورس فلائی',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':
     'کیبل ووڈ چاپ اوپر سے نیچے',

@@ -1,4 +1,9 @@
 export default {
+  'catalog.muscle.pectoralis-major-clavicular':
+    'Büyük göğüs kasının köprücük kemiği bölümü',
+  'catalog.muscle.pectoralis-major-sternocostal':
+    'Büyük göğüs kasının göğüs kemiği ve kaburga bölümü',
+
   'catalog.muscle.gluteus-maximus': 'Büyük kalça kası',
   'catalog.muscle.external-obliques': 'Dış oblik karın kasları',
   'catalog.muscle.rhomboids': 'Romboid kaslar',

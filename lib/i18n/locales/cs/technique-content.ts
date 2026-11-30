@@ -1,4 +1,17 @@
 export default {
+  'guide.incline-barbell-bench-press.scope':
+    'Bench press s velkou činkou na šikmé lavici',
+  'guide.incline-barbell-bench-press.setup.0':
+    'Nastav opěradlo asi na 30°. Chodidla měj celou plochou na zemi, hlavu, horní část zad a hýždě na lavici. Uchop osu uzavřeným nadhmatem o něco šíře než ramena.',
+  'guide.incline-barbell-bench-press.movement.0':
+    'Spouštěj osu kontrolovaně k horní části hrudníku pod klíční kosti.',
+  'guide.incline-barbell-bench-press.movement.1':
+    'Vytlač činku nahoru a mírně dozadu, až budou paže natažené a osa nad rameny.',
+  'guide.incline-barbell-bench-press.checks.0':
+    'Použij bezpečnostní dorazy nebo dopomoc.',
+  'guide.incline-barbell-bench-press.mistakes.0':
+    'Drž zápěstí nad lokty a osu neodrážej od hrudníku.',
+
   'guide.cable-rope-pull-through.checks.0': 'Kontrolujte návrat.',
   'guide.cable-rope-pull-through.mistakes.0': 'Vyhněte se švihu.',
   'guide.standing-cable-wood-chop-high-to-low.checks.0': 'Kontrolujte návrat.',

@@ -1,4 +1,9 @@
 export default {
+  'catalog.muscle.pectoralis-major-clavicular':
+    'Część obojczykowa mięśnia piersiowego większego',
+  'catalog.muscle.pectoralis-major-sternocostal':
+    'Część mostkowo-żebrowa mięśnia piersiowego większego',
+
   'catalog.muscle.gluteus-maximus': 'Mięsień pośladkowy wielki',
   'catalog.muscle.external-obliques': 'Mięśnie skośne zewnętrzne brzucha',
   'catalog.muscle.rhomboids': 'Mięśnie równoległoboczne',

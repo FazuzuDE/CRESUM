@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'incline-barbell-bench-press': [
+      'похилий жим штанги',
+      'жими штанги на похилій лаві',
+      'жим штанги під кутом',
+      'жиму штанги на похилій лаві',
+    ],
     'standing-dual-cable-reverse-fly': [
       'зворотні розведення рук у кросовері',
       'зворотних розведень у кросовері',

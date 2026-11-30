@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.incline-barbell-bench-press': 'Đẩy tạ đòn trên ghế dốc lên',
+
   'catalog.exercise.standing-dual-cable-reverse-fly': 'Dang tay ngược với cáp',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':
     'Kéo cáp chéo từ cao xuống thấp',

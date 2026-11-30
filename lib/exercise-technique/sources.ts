@@ -1,4 +1,16 @@
 export const techniqueSources = {
+  'nasm-incline-barbell': {
+    publisher: 'National Academy of Sports Medicine',
+    title: 'Incline Barbell Bench Press',
+    url: 'https://www.nasm.org/resource-center/exercise-library/incline-barbell-bench-press',
+    checkedOn: '2026-11-30',
+  },
+  'rodriguez-ridao-incline-emg': {
+    publisher: 'Rodríguez-Ridao et al.',
+    title: 'Effect of Five Bench Inclinations on Electromyographic Activity',
+    url: 'https://doi.org/10.3390/ijerph17207339',
+    checkedOn: '2026-11-30',
+  },
   'pilot-fly-manual': {
     publisher: 'Life Fitness',
     title: 'Cable Motion Multi Jungle Owner’s Manual',

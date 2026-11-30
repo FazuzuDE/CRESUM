@@ -2058,5 +2058,221 @@
     "context": "StringLiteral/ArrayLiteralExpression/JsxExpression/JsxAttribute:edges/JsxAttributes",
     "kind": "internal",
     "reason": "Native safe area edge identifier, not user-facing copy."
+  },
+  {
+    "file": "components/MuscleFunction.tsx",
+    "line": 56,
+    "text": "chest",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/ConditionalExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable atlas, regional muscle, guide source or SVG projection identifier; never displayed as literal copy."
+  },
+  {
+    "file": "components/MuscleMap.tsx",
+    "line": 361,
+    "text": "`url(#${prefix}${patch.id})`",
+    "context": "TemplateExpression/ConditionalExpression/JsxExpression/JsxAttribute:clipPath/JsxAttributes",
+    "kind": "internal",
+    "reason": "Stable atlas, regional muscle, guide source or SVG projection identifier; never displayed as literal copy."
+  },
+  {
+    "file": "lib/anatomical-muscle-map.ts",
+    "line": 19,
+    "text": "pectoralis-major-clavicular-left",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:'pectoralis-major-clavicular'/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "Stable atlas, regional muscle, guide source or SVG projection identifier; never displayed as literal copy."
+  },
+  {
+    "file": "lib/anatomical-muscle-map.ts",
+    "line": 20,
+    "text": "pectoralis-major-clavicular-right",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:'pectoralis-major-clavicular'/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "Stable atlas, regional muscle, guide source or SVG projection identifier; never displayed as literal copy."
+  },
+  {
+    "file": "lib/anatomical-muscle-map.ts",
+    "line": 23,
+    "text": "pectoralis-major-sternocostal-left",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:'pectoralis-major-sternocostal'/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "Stable atlas, regional muscle, guide source or SVG projection identifier; never displayed as literal copy."
+  },
+  {
+    "file": "lib/anatomical-muscle-map.ts",
+    "line": 24,
+    "text": "pectoralis-major-sternocostal-right",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:'pectoralis-major-sternocostal'/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "Stable atlas, regional muscle, guide source or SVG projection identifier; never displayed as literal copy."
+  },
+  {
+    "file": "lib/anatomical-muscle-map.ts",
+    "line": 26,
+    "text": "deltoid-anterior-left",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:'front-delts'/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "Stable atlas, regional muscle, guide source or SVG projection identifier; never displayed as literal copy."
+  },
+  {
+    "file": "lib/anatomical-muscle-map.ts",
+    "line": 26,
+    "text": "deltoid-anterior-right",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:'front-delts'/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "Stable atlas, regional muscle, guide source or SVG projection identifier; never displayed as literal copy."
+  },
+  {
+    "file": "lib/anatomical-muscle-map.ts",
+    "line": 27,
+    "text": "triceps-left-approved",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:triceps/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "Stable atlas, regional muscle, guide source or SVG projection identifier; never displayed as literal copy."
+  },
+  {
+    "file": "lib/anatomical-muscle-map.ts",
+    "line": 27,
+    "text": "triceps-right-approved",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:triceps/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "Stable atlas, regional muscle, guide source or SVG projection identifier; never displayed as literal copy."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 56,
+    "text": "Incline Barbell Bench Press",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical exercise or technique source with translations for all existing locales."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 58,
+    "text": "pectoralis-major-clavicular",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:primary/ObjectLiteralExpression/PropertyAssignment:regionalMuscles",
+    "kind": "internal",
+    "reason": "Stable atlas, regional muscle, guide source or SVG projection identifier; never displayed as literal copy."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 59,
+    "text": "pectoralis-major-sternocostal",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:secondary/ObjectLiteralExpression/PropertyAssignment:regionalMuscles",
+    "kind": "internal",
+    "reason": "Stable atlas, regional muscle, guide source or SVG projection identifier; never displayed as literal copy."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 59,
+    "text": "front-delts",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:secondary/ObjectLiteralExpression/PropertyAssignment:regionalMuscles",
+    "kind": "internal",
+    "reason": "Stable atlas, regional muscle, guide source or SVG projection identifier; never displayed as literal copy."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 59,
+    "text": "triceps",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:secondary/ObjectLiteralExpression/PropertyAssignment:regionalMuscles",
+    "kind": "internal",
+    "reason": "Stable atlas, regional muscle, guide source or SVG projection identifier; never displayed as literal copy."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 6,
+    "text": "Incline Barbell Bench Press",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'incline-barbell-bench-press'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical exercise or technique source with translations for all existing locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 8,
+    "text": "Set the backrest to about 30°. Keep both feet flat, and your head, upper back and hips supported. Take a closed overhand grip slightly wider than shoulder width.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'incline-barbell-bench-press'",
+    "kind": "canonical",
+    "reason": "Canonical exercise or technique source with translations for all existing locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 11,
+    "text": "Lower the bar under control to your upper chest, below the collarbones.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'incline-barbell-bench-press'",
+    "kind": "canonical",
+    "reason": "Canonical exercise or technique source with translations for all existing locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 12,
+    "text": "Press up and slightly back until the bar is over your shoulders and your arms are extended.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'incline-barbell-bench-press'",
+    "kind": "canonical",
+    "reason": "Canonical exercise or technique source with translations for all existing locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 14,
+    "text": "Use safety arms or a spotter.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'incline-barbell-bench-press'",
+    "kind": "canonical",
+    "reason": "Canonical exercise or technique source with translations for all existing locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 15,
+    "text": "Keep your wrists over your elbows; don't bounce the bar.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'incline-barbell-bench-press'",
+    "kind": "canonical",
+    "reason": "Canonical exercise or technique source with translations for all existing locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 16,
+    "text": "nasm-incline-barbell",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'incline-barbell-bench-press'",
+    "kind": "internal",
+    "reason": "Stable atlas, regional muscle, guide source or SVG projection identifier; never displayed as literal copy."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 16,
+    "text": "rodriguez-ridao-incline-emg",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'incline-barbell-bench-press'",
+    "kind": "internal",
+    "reason": "Stable atlas, regional muscle, guide source or SVG projection identifier; never displayed as literal copy."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 3,
+    "text": "National Academy of Sports Medicine",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'nasm-incline-barbell'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original citation title or publisher."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 4,
+    "text": "Incline Barbell Bench Press",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'nasm-incline-barbell'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original citation title or publisher."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 9,
+    "text": "Rodríguez-Ridao et al.",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'rodriguez-ridao-incline-emg'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original citation title or publisher."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 10,
+    "text": "Effect of Five Bench Inclinations on Electromyographic Activity",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'rodriguez-ridao-incline-emg'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original citation title or publisher."
   }
 ]

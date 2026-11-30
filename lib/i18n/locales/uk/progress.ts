@@ -1,4 +1,9 @@
 export default {
+  'catalog.muscle.pectoralis-major-clavicular':
+    'Ключична частина великого грудного м’яза',
+  'catalog.muscle.pectoralis-major-sternocostal':
+    'Грудинно-реброва частина великого грудного м’яза',
+
   'catalog.muscle.gluteus-maximus': 'Великий сідничний м’яз',
   'catalog.muscle.external-obliques': 'Зовнішні косі м’язи живота',
   'catalog.muscle.rhomboids': 'Ромбоподібні м’язи',

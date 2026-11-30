@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.incline-barbell-bench-press':
+    'Développé incliné à la barre',
+
   'catalog.exercise.standing-dual-cable-reverse-fly': 'Oiseau à la poulie',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':
     'Woodchop à la poulie haute',

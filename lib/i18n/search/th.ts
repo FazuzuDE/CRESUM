@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'incline-barbell-bench-press': [
+      'อินไคลน์บาร์เบลเบนช์เพรส',
+      'เบนช์เพรสเอียงด้วยบาร์เบล',
+      'ดันอกบนด้วยบาร์เบลบนม้านั่งเอียง',
+      'บาร์เบลอินไคลน์เพรส',
+    ],
     'standing-dual-cable-reverse-fly': [
       'กางแขนย้อนด้วยเคเบิล',
       'เคเบิลฟลายไหล่ด้านหลัง',

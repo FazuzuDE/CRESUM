@@ -1,4 +1,15 @@
 export default {
+  'guide.incline-barbell-bench-press.scope': '上斜槓鈴臥推',
+  'guide.incline-barbell-bench-press.setup.0':
+    '將椅背調到約30°。雙腳踩穩地面，頭部、上背和臀部貼住椅面。雙手以略寬於肩的距離正握槓鈴，拇指環握。',
+  'guide.incline-barbell-bench-press.movement.0':
+    '有控制地把槓鈴下放到鎖骨下方的上胸部。',
+  'guide.incline-barbell-bench-press.movement.1':
+    '向上並略向後推，直到手臂伸直、槓鈴位於肩膀上方。',
+  'guide.incline-barbell-bench-press.checks.0': '使用安全架或請同伴保護。',
+  'guide.incline-barbell-bench-press.mistakes.0':
+    '手腕保持在手肘上方，不要讓槓鈴從胸口反彈。',
+
   'guide.cable-rope-pull-through.checks.0': '控制回程動作。',
   'guide.cable-rope-pull-through.mistakes.0': '避免借慣性猛拉。',
   'guide.standing-cable-wood-chop-high-to-low.checks.0': '控制回程動作。',

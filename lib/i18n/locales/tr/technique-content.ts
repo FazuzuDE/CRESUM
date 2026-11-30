@@ -1,4 +1,17 @@
 export default {
+  'guide.incline-barbell-bench-press.scope':
+    'Eğimli Sehpada Barbell Bench Press',
+  'guide.incline-barbell-bench-press.setup.0':
+    'Sırtlığı yaklaşık 30° ayarla. Ayak tabanlarını yere, başını, sırtının üst kısmını ve kalçanı sehpaya dayalı tut. Barı omuzlarından biraz geniş, başparmakların barı saracak şekilde üstten kavra.',
+  'guide.incline-barbell-bench-press.movement.0':
+    'Barı kontrollü biçimde köprücük kemiklerinin altındaki üst göğse indir.',
+  'guide.incline-barbell-bench-press.movement.1':
+    'Kolların uzayıp bar omuzlarının üzerine gelene kadar yukarı ve hafifçe geriye it.',
+  'guide.incline-barbell-bench-press.checks.0':
+    'Emniyet kolları kullan veya birinden yardım iste.',
+  'guide.incline-barbell-bench-press.mistakes.0':
+    'Bilekleri dirseklerin üzerinde tut ve barı göğüsten sektirme.',
+
   'guide.cable-rope-pull-through.checks.0': 'Başlangıca kontrollü dön.',
   'guide.cable-rope-pull-through.mistakes.0': 'Hız alarak hareket etme.',
   'guide.standing-cable-wood-chop-high-to-low.checks.0':

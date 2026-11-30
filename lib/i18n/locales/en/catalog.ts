@@ -3,6 +3,7 @@ export default {
   "catalog.exercise.upright-stationary-bike": "Upright stationary bike",
   "catalog.exercise.treadmill-walking": "Treadmill walking",
   "catalog.exercise.barbell-bench-press": "Barbell Bench Press",
+  "catalog.exercise.incline-barbell-bench-press": "Incline Barbell Bench Press",
   "catalog.exercise.incline-dumbbell-press": "Incline Dumbbell Press",
   "catalog.exercise.dumbbell-bench-press": "Dumbbell Bench Press",
   "catalog.exercise.machine-chest-press": "Machine Chest Press",

@@ -1,4 +1,9 @@
 export default {
+  'catalog.muscle.pectoralis-major-clavicular':
+    'Klíční část velkého prsního svalu',
+  'catalog.muscle.pectoralis-major-sternocostal':
+    'Hrudně-žeberní část velkého prsního svalu',
+
   'catalog.muscle.gluteus-maximus': 'Velký hýžďový sval',
   'catalog.muscle.external-obliques': 'Zevní šikmé břišní svaly',
   'catalog.muscle.rhomboids': 'Rombické svaly',

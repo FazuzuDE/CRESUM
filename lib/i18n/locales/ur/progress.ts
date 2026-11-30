@@ -1,4 +1,9 @@
 export default {
+  'catalog.muscle.pectoralis-major-clavicular':
+    'بڑے سینے کے عضلے کا ہنسلی والا حصہ',
+  'catalog.muscle.pectoralis-major-sternocostal':
+    'بڑے سینے کے عضلے کا سینے کی ہڈی اور پسلیوں والا حصہ',
+
   'catalog.muscle.gluteus-maximus': 'کولہے کا بڑا عضلہ',
   'catalog.muscle.external-obliques': 'پیٹ کے بیرونی ترچھے عضلات',
   'catalog.muscle.rhomboids': 'رومبوئیڈ عضلات',

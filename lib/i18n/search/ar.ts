@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'incline-barbell-bench-press': [
+      'بنش مائل بالبار',
+      'بنش برس مائل بالبار',
+      'ضغط صدر مائل بالبار',
+      'تمرين البار للصدر العلوي على بنش مائل',
+    ],
     'standing-dual-cable-reverse-fly': [
       'تفتيح عكسي بالكابل',
       'تمرين الكتف الخلفي بالكابلين',

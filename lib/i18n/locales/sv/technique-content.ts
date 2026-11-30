@@ -1,4 +1,16 @@
 export default {
+  'guide.incline-barbell-bench-press.scope': 'Lutande bänkpress med skivstång',
+  'guide.incline-barbell-bench-press.setup.0':
+    'Ställ ryggstödet på cirka 30°. Ha fötterna plant i golvet och huvudet, övre ryggen och sätet mot bänken. Greppa stången med slutet överhandsgrepp något bredare än axelbrett.',
+  'guide.incline-barbell-bench-press.movement.0':
+    'Sänk stången kontrollerat mot övre bröstet, nedanför nyckelbenen.',
+  'guide.incline-barbell-bench-press.movement.1':
+    'Pressa uppåt och något bakåt tills armarna är raka och stången är över axlarna.',
+  'guide.incline-barbell-bench-press.checks.0':
+    'Använd säkerhetsarmar eller en passare.',
+  'guide.incline-barbell-bench-press.mistakes.0':
+    'Håll handlederna över armbågarna och studsa inte stången mot bröstet.',
+
   'guide.cable-rope-pull-through.checks.0': 'Kontrollera återgången.',
   'guide.cable-rope-pull-through.mistakes.0': 'Undvik att ta sats.',
   'guide.standing-cable-wood-chop-high-to-low.checks.0':

@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'incline-barbell-bench-press': [
+      'wyciskanie sztangi na ławce skośnej',
+      'wyciskanie na skosie sztangą',
+      'wyciskania sztangi na skosie',
+      'wyciskanie sztangi na ławce ze skosem dodatnim',
+    ],
     'standing-dual-cable-reverse-fly': [
       'odwrotnych rozpiętek na wyciągu',
       'odwrotna rozpiętka na bramie',

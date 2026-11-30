@@ -1,4 +1,9 @@
 export default {
+  'catalog.muscle.pectoralis-major-clavicular':
+    'Clavicular fibers of the pectoralis major',
+  'catalog.muscle.pectoralis-major-sternocostal':
+    'Sternocostal fibers of the pectoralis major',
+
   'catalog.muscle.gluteus-maximus': 'Gluteus maximus',
   'catalog.muscle.external-obliques': 'External obliques',
   'catalog.muscle.rhomboids': 'Rhomboids',

@@ -1,4 +1,9 @@
 export default {
+  'catalog.muscle.pectoralis-major-clavicular':
+    'Nyckelbensdelen av stora bröstmuskeln',
+  'catalog.muscle.pectoralis-major-sternocostal':
+    'Bröstbens- och revbensdelen av stora bröstmuskeln',
+
   'catalog.muscle.gluteus-maximus': 'Stora sätesmuskeln',
   'catalog.muscle.external-obliques': 'Yttre sneda bukmusklerna',
   'catalog.muscle.rhomboids': 'Rombmusklerna',

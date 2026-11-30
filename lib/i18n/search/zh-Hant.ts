@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'incline-barbell-bench-press': [
+      '上斜臥推槓鈴',
+      '槓鈴上斜臥推',
+      '上斜槓鈴推胸',
+      '斜板槓鈴臥推',
+    ],
     'standing-dual-cable-reverse-fly': [
       '滑輪反飛鳥',
       '雙滑輪反向飛鳥',

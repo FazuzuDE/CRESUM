@@ -51,7 +51,10 @@ export function MuscleFunction({
       ? 'glutes'
       : id === 'external-obliques'
         ? 'abs'
-        : id;
+        : id === 'pectoralis-major-clavicular' ||
+            id === 'pectoralis-major-sternocostal'
+          ? 'chest'
+          : id;
   return (
     <GlassCard style={s.card}>
       <Text style={s.title} accessibilityRole="header">

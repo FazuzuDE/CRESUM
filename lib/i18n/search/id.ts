@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'incline-barbell-bench-press': [
+      'incline barbell bench press',
+      'incline press pakai barbel',
+      'bench press barbel di bangku miring',
+      'press dada atas dengan barbel di bangku miring',
+    ],
     'standing-dual-cable-reverse-fly': [
       'reverse fly di mesin kabel',
       'cable rear delt fly',

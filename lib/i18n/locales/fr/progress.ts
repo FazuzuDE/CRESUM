@@ -1,4 +1,9 @@
 export default {
+  'catalog.muscle.pectoralis-major-clavicular':
+    'Faisceau claviculaire du grand pectoral',
+  'catalog.muscle.pectoralis-major-sternocostal':
+    'Faisceau sternocostal du grand pectoral',
+
   'catalog.muscle.gluteus-maximus': 'Grand fessier',
   'catalog.muscle.external-obliques': 'Obliques externes de l’abdomen',
   'catalog.muscle.rhomboids': 'Rhomboïdes',

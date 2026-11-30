@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'incline-barbell-bench-press': [
+      'développé à la barre sur banc incliné',
+      'développés inclinés à la barre',
+      'développé incliné barre',
+      'DI barre',
+    ],
     'standing-dual-cable-reverse-fly': [
       'oiseau aux poulies',
       'écarté inversé à la poulie',

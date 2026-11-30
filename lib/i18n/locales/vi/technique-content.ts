@@ -1,4 +1,16 @@
 export default {
+  'guide.incline-barbell-bench-press.scope': 'Đẩy tạ đòn trên ghế dốc lên',
+  'guide.incline-barbell-bench-press.setup.0':
+    'Chỉnh tựa lưng khoảng 30°. Đặt cả bàn chân trên sàn, giữ đầu, lưng trên và mông áp vào ghế. Nắm thanh đòn sấp tay, ngón cái vòng quanh thanh, hai tay rộng hơn vai một chút.',
+  'guide.incline-barbell-bench-press.movement.0':
+    'Hạ thanh có kiểm soát về ngực trên, bên dưới xương đòn.',
+  'guide.incline-barbell-bench-press.movement.1':
+    'Đẩy thanh lên và hơi lùi đến khi tay duỗi, thanh ở trên vai.',
+  'guide.incline-barbell-bench-press.checks.0':
+    'Dùng thanh chặn an toàn hoặc nhờ người hỗ trợ.',
+  'guide.incline-barbell-bench-press.mistakes.0':
+    'Giữ cổ tay phía trên khuỷu tay và không nảy thanh khỏi ngực.',
+
   'guide.cable-rope-pull-through.checks.0': 'Kiểm soát chuyển động trở về.',
   'guide.cable-rope-pull-through.mistakes.0': 'Tránh giật mạnh.',
   'guide.standing-cable-wood-chop-high-to-low.checks.0':

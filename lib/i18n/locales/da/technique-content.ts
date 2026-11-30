@@ -1,4 +1,16 @@
 export default {
+  'guide.incline-barbell-bench-press.scope': 'Skrå bænkpres med vægtstang',
+  'guide.incline-barbell-bench-press.setup.0':
+    'Indstil ryglænet til cirka 30°. Hold fødderne fladt i gulvet og hovedet, øvre ryg og balderne mod bænken. Tag et lukket overhåndsgreb lidt bredere end skuldrene.',
+  'guide.incline-barbell-bench-press.movement.0':
+    'Sænk stangen kontrolleret mod den øvre del af brystet under kravebenene.',
+  'guide.incline-barbell-bench-press.movement.1':
+    'Pres op og lidt tilbage, til armene er strakte og stangen er over skuldrene.',
+  'guide.incline-barbell-bench-press.checks.0':
+    'Brug sikkerhedsarme eller få en makker til at hjælpe.',
+  'guide.incline-barbell-bench-press.mistakes.0':
+    'Hold håndleddene over albuerne, og lad ikke stangen hoppe på brystet.',
+
   'guide.cable-rope-pull-through.checks.0': 'Styr bevægelsen tilbage.',
   'guide.cable-rope-pull-through.mistakes.0': 'Undgå at bruge sving.',
   'guide.standing-cable-wood-chop-high-to-low.checks.0':

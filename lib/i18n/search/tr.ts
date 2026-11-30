@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'incline-barbell-bench-press': [
+      'eğimli sehpada halter presi',
+      'halterle eğimli göğüs presi',
+      'incline bench press barla',
+      'barla üst göğüs presi',
+    ],
     'standing-dual-cable-reverse-fly': [
       'ters kablo açışı',
       'kabloyla arka omuz açışı',

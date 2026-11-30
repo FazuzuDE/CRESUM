@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'incline-barbell-bench-press': [
+      '인클라인 바벨 벤치프레스',
+      '바벨 인클라인 벤치 프레스',
+      '바벨 인클라인 프레스',
+      '경사 벤치 바벨 프레스',
+    ],
     'standing-dual-cable-reverse-fly': [
       '케이블 리버스플라이',
       '케이블 리어 델트 플라이',

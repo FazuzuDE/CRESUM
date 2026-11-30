@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.incline-barbell-bench-press':
+    'Lutande bänkpress med skivstång',
+
   'catalog.exercise.standing-dual-cable-reverse-fly': 'Omvända flyes i kabel',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':
     'Woodchop i kabel uppifrån och ned',

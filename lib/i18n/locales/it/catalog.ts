@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.incline-barbell-bench-press':
+    'Distensioni su panca inclinata con bilanciere',
+
   'catalog.exercise.standing-dual-cable-reverse-fly': 'Croci inverse ai cavi',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':
     'Wood chop al cavo dall’alto in basso',

@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'incline-barbell-bench-press': [
+      '上斜卧推杠铃',
+      '杠铃上斜卧推',
+      '上斜杠铃推胸',
+      '斜板杠铃卧推',
+    ],
     'standing-dual-cable-reverse-fly': [
       '龙门架反向飞鸟',
       '双绳索反向飞鸟',

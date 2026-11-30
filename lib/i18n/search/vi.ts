@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'incline-barbell-bench-press': [
+      'đẩy ngực ghế dốc lên với tạ đòn',
+      'đẩy ngực trên bằng tạ đòn',
+      'bench press tạ đòn ghế dốc',
+      'incline bench press tạ đòn',
+    ],
     'standing-dual-cable-reverse-fly': [
       'reverse fly bằng cáp',
       'dang tay tập vai sau với cáp',

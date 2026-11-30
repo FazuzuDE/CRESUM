@@ -1,4 +1,9 @@
 export default {
+  'catalog.muscle.pectoralis-major-clavicular':
+    'Kragebeinsdelen av den store brystmuskelen',
+  'catalog.muscle.pectoralis-major-sternocostal':
+    'Brystbeins- og ribbeinsdelen av den store brystmuskelen',
+
   'catalog.muscle.gluteus-maximus': 'Den store setemuskelen',
   'catalog.muscle.external-obliques': 'De ytre skrå magemusklene',
   'catalog.muscle.rhomboids': 'Rombemusklene',

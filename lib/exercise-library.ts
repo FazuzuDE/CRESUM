@@ -52,6 +52,16 @@ export const exerciseLibrary = [
     movementPattern: 'horizontal-push',
   }),
   exercise({
+    id: 'incline-barbell-bench-press',
+    name: 'Incline Barbell Bench Press',
+    regionalMuscles: {
+      primary: ['pectoralis-major-clavicular'],
+      secondary: ['pectoralis-major-sternocostal', 'front-delts', 'triceps'],
+    },
+    equipment: ['barbell', 'bench'],
+    movementPattern: 'horizontal-push',
+  }),
+  exercise({
     id: 'incline-dumbbell-press',
     name: 'Incline Dumbbell Press',
     primaryMuscles: ['chest'],

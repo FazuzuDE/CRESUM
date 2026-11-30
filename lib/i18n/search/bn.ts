@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'incline-barbell-bench-press': [
+      'বারবেল দিয়ে ইনক্লাইন বেঞ্চ প্রেস',
+      'ইনক্লাইন বারবেল চেস্ট প্রেস',
+      'ঢালু বেঞ্চে বারবেল প্রেস',
+      'বারবেল ইনক্লাইন প্রেস',
+    ],
     'standing-dual-cable-reverse-fly': [
       'কেবল রিয়ার ডেল্ট ফ্লাই',
       'কেবলে কাঁধের পেছনের ফ্লাই',

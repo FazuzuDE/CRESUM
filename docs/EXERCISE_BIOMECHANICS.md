@@ -153,3 +153,15 @@ Checked 2026-10-11. These entries establish logging/movement boundaries; they ar
 | lying-barbell-triceps-extension    | Lie on a flat bench, feet supported, closed pronated grip and neutral wrists. Flex/extend elbows under control while keeping upper arms steady; retain clearance between bar and head. Do not substitute an overhead standing cable extension.                 | [ACE](https://www.acefitness.org/resources/everyone/exercise-library/36/lying-barbell-triceps-extensions/).                                                                             |
 
 Primary/Secondary metadata is conservative catalog classification, not a measured contribution model. Future images still require the existing exact-variant biomechanics/visual QA gate.
+
+## Free incline barbell bench press
+
+At an approximately 30° incline, the clavicular portion of pectoralis major
+is the highlighted primary region. The sternocostal fibers, anterior deltoid
+and triceps assist. This distinction is a qualitative coaching cue, not a
+claim that the other fibers are inactive or a numeric distribution. The
+atlas's existing left/right regional chest partitions, bilateral anterior
+deltoid and triceps are reused; the map stays full-body from front and back.
+Workout filters and set counts retain the broader chest, front-delts, and
+triceps groups. See [NASM](https://www.nasm.org/resource-center/exercise-library/incline-barbell-bench-press)
+and [Rodríguez-Ridao et al.](https://doi.org/10.3390/ijerph17207339).

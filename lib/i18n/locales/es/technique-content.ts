@@ -1,4 +1,16 @@
 export default {
+  'guide.incline-barbell-bench-press.scope': 'Press inclinado con barra',
+  'guide.incline-barbell-bench-press.setup.0':
+    'Ajusta el respaldo a unos 30°. Apoya los pies por completo y mantén la cabeza, la parte alta de la espalda y la cadera sobre el banco. Sujeta la barra con agarre prono cerrado, algo más ancho que los hombros.',
+  'guide.incline-barbell-bench-press.movement.0':
+    'Baja la barra con control hacia la parte alta del pecho, por debajo de las clavículas.',
+  'guide.incline-barbell-bench-press.movement.1':
+    'Empuja hacia arriba y un poco hacia atrás hasta extender los brazos con la barra sobre los hombros.',
+  'guide.incline-barbell-bench-press.checks.0':
+    'Usa soportes de seguridad o pide que te asistan.',
+  'guide.incline-barbell-bench-press.mistakes.0':
+    'Mantén las muñecas sobre los codos y no rebotes.',
+
   'guide.cable-rope-pull-through.checks.0': 'Controla el regreso.',
   'guide.cable-rope-pull-through.mistakes.0': 'Evita impulsarte.',
   'guide.standing-cable-wood-chop-high-to-low.checks.0': 'Controla el regreso.',

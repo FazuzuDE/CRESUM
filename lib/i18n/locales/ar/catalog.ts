@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.incline-barbell-bench-press':
+    'ضغط الصدر بالبار على مقعد مائل',
+
   'catalog.exercise.standing-dual-cable-reverse-fly': 'رفرفة خلفية بالكابل',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':
     'سحب قطري بالكابل من أعلى إلى أسفل',

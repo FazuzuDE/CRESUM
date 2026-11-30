@@ -1,4 +1,9 @@
 export default {
+  'catalog.muscle.pectoralis-major-clavicular':
+    'الجزء الترقوي من العضلة الصدرية الكبرى',
+  'catalog.muscle.pectoralis-major-sternocostal':
+    'الجزء القصّي الضلعي من العضلة الصدرية الكبرى',
+
   'catalog.muscle.gluteus-maximus': 'العضلة الألوية الكبرى',
   'catalog.muscle.external-obliques': 'العضلات المائلة الخارجية للبطن',
   'catalog.muscle.rhomboids': 'العضلات المعينية',

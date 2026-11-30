@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'incline-barbell-bench-press': [
+      'panca inclinata con bilanciere',
+      'distensione con bilanciere su panca inclinata',
+      'press inclinato con bilanciere',
+      'distensioni inclinate con bilanciere',
+    ],
     'standing-dual-cable-reverse-fly': [
       'croce inversa ai cavi',
       'aperture inverse ai cavi',

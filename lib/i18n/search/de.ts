@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'incline-barbell-bench-press': [
+      'Langhantel Schrägbankdrücken',
+      'Schrägbankdrücken Langhantel',
+      'Schraegbankdruecken mit Langhantel',
+      'LH Schrägbankdrücken',
+      'Schrägbank-Langhanteldrücken',
+    ],
     'standing-dual-cable-reverse-fly': [
       'Reverse Flys am Kabelzug',
       'Kabelzug-Reverse-Flys',

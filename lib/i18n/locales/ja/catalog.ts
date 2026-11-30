@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.incline-barbell-bench-press':
+    'インクラインバーベルベンチプレス',
+
   'catalog.exercise.standing-dual-cable-reverse-fly': 'ケーブルリバースフライ',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':
     'ケーブルウッドチョップ 上から下',

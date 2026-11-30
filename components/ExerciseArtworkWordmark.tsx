@@ -56,8 +56,10 @@ export function ExerciseArtworkWordmark({
             d={brandWordmarkPath}
             transform={`matrix(${pilot.matrixNormalized.join(' ')})`}
             fill="none"
-            stroke="#253239"
-            strokeWidth={3.7}
+            stroke={
+              imageKey === 'incline-barbell-bench-press' ? '#313941' : '#253239'
+            }
+            strokeWidth={imageKey === 'incline-barbell-bench-press' ? 3.4 : 3.7}
             strokeLinecap="round"
             strokeLinejoin="round"
           />

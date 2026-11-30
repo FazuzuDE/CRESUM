@@ -1,4 +1,16 @@
 export default {
+  'guide.incline-barbell-bench-press.scope': 'ڈھلوان بینچ پر باربل پریس',
+  'guide.incline-barbell-bench-press.setup.0':
+    'بینچ کی پشت تقریباً 30 درجے پر رکھیں۔ پاؤں پورے فرش پر، اور سر، کمر کا اوپری حصہ اور کولہے بینچ پر رکھیں۔ بار کو اوپر سے کندھوں سے قدرے چوڑا پکڑیں اور انگوٹھے بار کے گرد لپیٹیں۔',
+  'guide.incline-barbell-bench-press.movement.0':
+    'بار کو قابو سے ہنسلیوں کے نیچے سینے کے اوپری حصے تک لائیں۔',
+  'guide.incline-barbell-bench-press.movement.1':
+    'بار کو اوپر اور ذرا پیچھے دھکیلیں، یہاں تک کہ بازو سیدھے اور بار کندھوں کے اوپر ہو۔',
+  'guide.incline-barbell-bench-press.checks.0':
+    'حفاظتی بازو لگائیں یا کسی ساتھی سے مدد لیں۔',
+  'guide.incline-barbell-bench-press.mistakes.0':
+    'کلائیاں کہنیوں کے اوپر رہیں اور بار کو سینے سے نہ اچھالیں۔',
+
   'guide.cable-rope-pull-through.checks.0': 'واپسی کی حرکت قابو میں رکھیں۔',
   'guide.cable-rope-pull-through.mistakes.0': 'جھٹکے سے حرکت نہ کریں۔',
   'guide.standing-cable-wood-chop-high-to-low.checks.0':

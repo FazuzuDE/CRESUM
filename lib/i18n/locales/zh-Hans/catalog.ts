@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.incline-barbell-bench-press': '上斜杠铃卧推',
+
   'catalog.exercise.standing-dual-cable-reverse-fly': '绳索反向飞鸟',
   'catalog.exercise.standing-cable-wood-chop-high-to-low': '高位绳索伐木',
   'catalog.exercise.cable-rope-pull-through': '绳索胯下拉',

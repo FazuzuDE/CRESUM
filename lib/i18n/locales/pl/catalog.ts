@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.incline-barbell-bench-press':
+    'Wyciskanie sztangi na ławce skośnej dodatniej',
+
   'catalog.exercise.standing-dual-cable-reverse-fly':
     'Odwrotne rozpiętki na wyciągu',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':

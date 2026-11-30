@@ -251,6 +251,10 @@ const femalePairs: Readonly<
     start: require('../assets/exercises/dumbbell-bench-press/female/start.webp'),
     finish: require('../assets/exercises/dumbbell-bench-press/female/finish.webp'),
   },
+  'incline-barbell-bench-press': {
+    start: require('../assets/exercises/incline-barbell-bench-press/female/start.webp'),
+    finish: require('../assets/exercises/incline-barbell-bench-press/female/finish.webp'),
+  },
   'barbell-bench-press': {
     start: require('../assets/exercises/barbell-bench-press/female/start.webp'),
     finish: require('../assets/exercises/barbell-bench-press/female/finish.webp'),
@@ -529,6 +533,10 @@ const inclinePressPair = {
   start: require('../assets/exercises/incline-dumbbell-press/start.webp'),
   finish: require('../assets/exercises/incline-dumbbell-press/finish.webp'),
 };
+const inclineBarbellPair = {
+  start: require('../assets/exercises/incline-barbell-bench-press/start.webp'),
+  finish: require('../assets/exercises/incline-barbell-bench-press/finish.webp'),
+};
 const benchPressPair = {
   start: require('../assets/exercises/barbell-bench-press/start.webp'),
   finish: require('../assets/exercises/barbell-bench-press/finish.webp'),
@@ -703,6 +711,8 @@ export function resolveExerciseArtwork(
   if (variantId === 'machine-chest-press') return machineChestPair[phase];
   if (variantId === 'dumbbell-bench-press') return dumbbellBenchPair[phase];
   if (variantId === 'incline-dumbbell-press') return inclinePressPair[phase];
+  if (variantId === 'incline-barbell-bench-press')
+    return inclineBarbellPair[phase];
   if (variantId === 'barbell-bench-press') return benchPressPair[phase];
   if (variantId === 'assisted-dip-machine') return assistedDipPair[phase];
   if (variantId === 'lying-barbell-triceps-extension')

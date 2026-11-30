@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.incline-barbell-bench-press': 'Жим штанги на похилій лаві',
+
   'catalog.exercise.standing-dual-cable-reverse-fly':
     'Зворотне розведення рук у кросовері',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':

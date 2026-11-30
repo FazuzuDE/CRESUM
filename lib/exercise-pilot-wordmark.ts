@@ -1,5 +1,7 @@
 import type { AssetModel } from './exercise-variant-model';
+import inclineBarbellWordmark from '../assets/exercises/incline-barbell-bench-press/wordmark-placement.json';
 const artwork = {
+  'incline-barbell-bench-press': inclineBarbellWordmark,
   'cable-rope-pull-through': {
     male: {
       start: {

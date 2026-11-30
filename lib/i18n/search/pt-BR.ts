@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'incline-barbell-bench-press': [
+      'supinos inclinados com barra',
+      'supino com barra no banco inclinado',
+      'supino inclinado na barra',
+      'press inclinado com barra',
+    ],
     'standing-dual-cable-reverse-fly': [
       'crucifixos inversos na polia',
       'crucifixo invertido no crossover',

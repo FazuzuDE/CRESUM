@@ -1,4 +1,9 @@
 export default {
+  'catalog.muscle.pectoralis-major-clavicular':
+    'Ключичная часть большой грудной мышцы',
+  'catalog.muscle.pectoralis-major-sternocostal':
+    'Грудинно-рёберная часть большой грудной мышцы',
+
   'catalog.muscle.gluteus-maximus': 'Большая ягодичная мышца',
   'catalog.muscle.external-obliques': 'Наружные косые мышцы живота',
   'catalog.muscle.rhomboids': 'Ромбовидные мышцы',

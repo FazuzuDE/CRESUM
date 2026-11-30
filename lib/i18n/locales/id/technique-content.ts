@@ -1,4 +1,17 @@
 export default {
+  'guide.incline-barbell-bench-press.scope':
+    'Incline Bench Press dengan Barbel',
+  'guide.incline-barbell-bench-press.setup.0':
+    'Atur sandaran sekitar 30°. Telapak kaki menapak rata; kepala, punggung atas, dan pinggul menempel pada bangku. Genggam barbel dari atas sedikit lebih lebar daripada bahu, dengan ibu jari melingkari batang.',
+  'guide.incline-barbell-bench-press.movement.0':
+    'Turunkan barbel dengan terkendali ke dada bagian atas, di bawah tulang selangka.',
+  'guide.incline-barbell-bench-press.movement.1':
+    'Dorong ke atas dan sedikit ke belakang sampai lengan lurus dan barbel berada di atas bahu.',
+  'guide.incline-barbell-bench-press.checks.0':
+    'Gunakan penyangga pengaman atau minta bantuan spotter.',
+  'guide.incline-barbell-bench-press.mistakes.0':
+    'Pertahankan pergelangan tangan di atas siku dan jangan pantulkan barbel dari dada.',
+
   'guide.cable-rope-pull-through.checks.0': 'Kendalikan gerakan kembali.',
   'guide.cable-rope-pull-through.mistakes.0': 'Jangan menarik dengan hentakan.',
   'guide.standing-cable-wood-chop-high-to-low.checks.0':

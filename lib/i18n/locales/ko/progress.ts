@@ -1,4 +1,7 @@
 export default {
+  'catalog.muscle.pectoralis-major-clavicular': '대흉근 쇄골부',
+  'catalog.muscle.pectoralis-major-sternocostal': '대흉근 흉늑부',
+
   'catalog.muscle.gluteus-maximus': '대둔근',
   'catalog.muscle.external-obliques': '외복사근',
   'catalog.muscle.rhomboids': '능형근',

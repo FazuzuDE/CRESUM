@@ -1,4 +1,16 @@
 export default {
+  'guide.incline-barbell-bench-press.scope': 'சாய்வு பெஞ்சில் பார்பெல் பிரஸ்',
+  'guide.incline-barbell-bench-press.setup.0':
+    'பெஞ்சின் முதுகுத் தாங்கியை சுமார் 30° சாய்வில் அமைக்கவும். பாதங்களைத் தரையிலும், தலை, மேல் முதுகு, இடுப்பைப் பெஞ்சிலும் பதிக்கவும். தோள்களை விடச் சற்றே அகலமாக, பெருவிரலால் கம்பியைச் சுற்றி மேல்புறமாகப் பிடிக்கவும்.',
+  'guide.incline-barbell-bench-press.movement.0':
+    'கழுத்தெலும்புகளுக்குக் கீழே மேல் மார்பை நோக்கிக் கம்பியைக் கட்டுப்பாட்டுடன் இறக்கவும்.',
+  'guide.incline-barbell-bench-press.movement.1':
+    'கைகள் நீண்டு கம்பி தோள்களுக்கு மேல் வரும் வரை மேலேயும் சற்று பின்னேயும் தள்ளவும்.',
+  'guide.incline-barbell-bench-press.checks.0':
+    'பாதுகாப்புத் தாங்கிகளையோ துணை நபரையோ பயன்படுத்தவும்.',
+  'guide.incline-barbell-bench-press.mistakes.0':
+    'மணிக்கட்டுகள் முழங்கைகளுக்கு மேலே இருக்கட்டும். மார்பில் கம்பியைத் துள்ளவிட வேண்டாம்.',
+
   'guide.cable-rope-pull-through.checks.0': 'திரும்பும் இயக்கத்தைக் கட்டுப்படுத்துங்கள்.',
   'guide.cable-rope-pull-through.mistakes.0': 'திடீரென இழுக்காதீர்கள்.',
   'guide.standing-cable-wood-chop-high-to-low.checks.0':

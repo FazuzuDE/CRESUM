@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'incline-barbell-bench-press': [
+      'இன்க்லைன் பார்பெல் பெஞ்ச் பிரஸ்',
+      'பார்பெல் இன்க்லைன் பிரஸ்',
+      'சாய்வு பெஞ்ச் பார்பெல் செஸ்ட் பிரஸ்',
+      'பார்பெல்லுடன் சாய்வு பெஞ்ச் பிரஸ்',
+    ],
     'standing-dual-cable-reverse-fly': [
       'பின்தோளுக்கான கேபிள் ஃப்ளை',
       'ரியர் டெல்ட் கேபிள் ஃப்ளை',

@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.incline-barbell-bench-press':
+    'Bench press s velkou činkou na šikmé lavici',
+
   'catalog.exercise.standing-dual-cable-reverse-fly':
     'Obrácené rozpažování na kladkách',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':

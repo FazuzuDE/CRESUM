@@ -1,4 +1,7 @@
 export default {
+  'catalog.muscle.pectoralis-major-clavicular': '胸大肌鎖骨部',
+  'catalog.muscle.pectoralis-major-sternocostal': '胸大肌胸肋部',
+
   'catalog.muscle.gluteus-maximus': '臀大肌',
   'catalog.muscle.external-obliques': '腹外斜肌',
   'catalog.muscle.rhomboids': '菱形肌',

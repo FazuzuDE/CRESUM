@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.incline-barbell-bench-press': 'Skrå bænkpres med vægtstang',
+
   'catalog.exercise.standing-dual-cable-reverse-fly': 'Reverse fly i kabel',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':
     'Woodchop i kabel fra høj til lav',

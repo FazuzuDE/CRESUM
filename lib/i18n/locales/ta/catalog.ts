@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.incline-barbell-bench-press': 'சாய்வு பெஞ்சில் பார்பெல் பிரஸ்',
+
   'catalog.exercise.standing-dual-cable-reverse-fly': 'கேபிள் ரிவர்ஸ் ஃப்ளை',
   'catalog.exercise.standing-cable-wood-chop-high-to-low':
     'மேலிருந்து கீழாக கேபிள் வுட் சாப்',
