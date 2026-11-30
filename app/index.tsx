@@ -395,6 +395,7 @@ function Stats({
       <RetainedProgressPane active={musclesVisible}>
         <MuscleProgress
           active={musclesVisible}
+          navigationReset={overviewKey}
           history={history}
           activeWorkout={activeWorkout}
           now={now}

@@ -33,12 +33,14 @@ import { formatDate, formatEntryNumber } from '@/lib/i18n/format';
 
 export function MuscleProgress({
   active = true,
+  navigationReset = 0,
   history,
   activeWorkout,
   now,
   onOverview,
 }: {
   active?: boolean;
+  navigationReset?: number;
   history: WorkoutSession[];
   activeWorkout?: WorkoutSession;
   now: number;
@@ -54,7 +56,12 @@ export function MuscleProgress({
   const [catalogOpen, setCatalogOpen] = useState(false);
   const [area, setArea] = useState<MuscleArea>('upper');
   const [group, setGroup] = useState<string>();
-  const [discover, setDiscover] = useState<{ initialMuscle?: MuscleId }>();
+  const [discovery, setDiscovery] = useState<{
+    navigationReset: number;
+    initialMuscle?: MuscleId;
+  }>();
+  const discover =
+    discovery?.navigationReset === navigationReset ? discovery : undefined;
   const [example, setExample] = useState<LibraryExercise>();
   const [expandedHistory, setExpandedHistory] = useState<string>();
   const data = useMemo(
@@ -76,7 +83,9 @@ export function MuscleProgress({
             : 'muscle.latest',
         )
       : t(period === '7d' ? 'muscle.lastSeven' : 'muscle.lastFour');
-  const closeDiscovery = useCallback(() => setDiscover(undefined), []);
+  const closeDiscovery = useCallback(() => setDiscovery(undefined), []);
+  const openDiscovery = (initialMuscle?: MuscleId) =>
+    setDiscovery({ navigationReset, initialMuscle });
   function select(id?: MuscleId) {
     setSelected(id);
     setShowSets(false);
@@ -140,7 +149,7 @@ export function MuscleProgress({
           <Text style={s.body}>{t('muscle.noSets')}</Text>
           <AppButton
             title={t('muscle.discover')}
-            onPress={() => setDiscover({ initialMuscle: muscle.id })}
+            onPress={() => openDiscovery(muscle.id)}
           />
         </>
       ) : (
@@ -291,7 +300,7 @@ export function MuscleProgress({
           </GlassCard>
           <AppButton
             title={t('muscle.discover')}
-            onPress={() => setDiscover({})}
+            onPress={() => openDiscovery()}
           />
         </AppScrollView>
       </RetainedProgressPane>

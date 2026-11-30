@@ -1,6 +1,7 @@
 import { TabScene } from '../../components/TabContentMotion';
 import { ProgressScrollView } from '../../components/ProgressScrollView';
 import { MuscleProgress } from '../../components/MuscleProgress';
+import { MuscleExerciseDiscovery } from '../../components/MuscleExerciseDiscovery';
 import { Personalization } from '../../components/Personalization';
 import { StarterProgramSchedule } from '../../components/StarterProgramSchedule';
 import { AppPicker } from '../../components/AppPicker';
@@ -437,11 +438,21 @@ it('returns every reselected tab to its root while retaining the muscle map', as
     act(() => button(view, 'Muscles').props.onPress());
     const map = view.root.findByType(MuscleProgress);
     expect(map.props.active).toBe(true);
+    act(() => button(view, 'Find exercises').props.onPress());
+    const discovery = view.root.findByType(MuscleExerciseDiscovery);
+    press('workout');
+    expect(discovery.props.active).toBe(false);
+    press('progress');
+    expect(view.root.findByType(MuscleExerciseDiscovery)).toBe(discovery);
+    expect(discovery.props.active).toBe(true);
     const overview = view.root.findByType(ProgressScrollView);
     press('progress');
     expect(map.props.active).toBe(false);
     expect(view.root.findByType(ProgressScrollView)).not.toBe(overview);
     expect(view.root.findByType(MuscleProgress)).toBe(map);
+    act(() => button(view, 'Muscles').props.onPress());
+    expect(map.props.active).toBe(true);
+    expect(view.root.findAllByType(MuscleExerciseDiscovery)).toHaveLength(0);
   } finally {
     await act(async () => view.unmount());
   }
