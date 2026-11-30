@@ -162,4 +162,10 @@ export default {
   'workout.restBySetType': 'セットの種類別の休憩',
   'workout.warmupRest': 'ウォームアップ後の休憩（秒）',
   'workout.workingRest': 'メインセット後の休憩（秒）',
+  'workout.supersets': 'スーパーセット',
+  'workout.supersetAdd': 'スーパーセットを追加',
+  'workout.supersetRemove': 'スーパーセットを削除',
+  'workout.supersetOrder': '実施する順番に2つの種目を選択してください。',
+  'workout.supersetMemberRest': '種目間の休憩（秒）',
+  'workout.supersetRoundRest': 'ラウンド間の休憩（秒）',
 } as const;

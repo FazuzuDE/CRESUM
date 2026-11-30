@@ -175,4 +175,10 @@ export default {
   'workout.restBySetType': 'Отдых по типу подхода',
   'workout.warmupRest': 'Отдых после разминки (сек.)',
   'workout.workingRest': 'Отдых после рабочего подхода (сек.)',
+  'workout.supersets': 'Суперсеты',
+  'workout.supersetAdd': 'Добавить суперсет',
+  'workout.supersetRemove': 'Убрать суперсет',
+  'workout.supersetOrder': 'Выбери два упражнения в порядке выполнения.',
+  'workout.supersetMemberRest': 'Отдых между упражнениями (сек.)',
+  'workout.supersetRoundRest': 'Отдых между кругами (сек.)',
 } as const;

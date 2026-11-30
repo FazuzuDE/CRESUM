@@ -228,8 +228,9 @@ and test partial rounds, removed members, reordering and restart.
 
 The first delivery adds optional set types and per-type rest settings scoped
 to the current workout. The existing rest timer, restart and notification
-flow use the selected duration. Superset scheduling and server capability
-for syncing typed history are separate deliveries.
+flow use the selected duration. A follow-up adds ordered pairs of individual
+strength exercises in active workouts, with separate member and round rest.
+Server capability for syncing typed history remains a separate delivery.
 
 ### P1 — Muscle statistics granularity
 

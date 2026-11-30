@@ -167,4 +167,10 @@ export default {
   'workout.restBySetType': 'Pause per settype',
   'workout.warmupRest': 'Pause etter oppvarmingssett (sek.)',
   'workout.workingRest': 'Pause etter arbeidssett (sek.)',
+  'workout.supersets': 'Supersett',
+  'workout.supersetAdd': 'Legg til supersett',
+  'workout.supersetRemove': 'Fjern supersett',
+  'workout.supersetOrder': 'Velg to øvelser i rekkefølgen du vil utføre dem.',
+  'workout.supersetMemberRest': 'Pause mellom øvelsene (sek.)',
+  'workout.supersetRoundRest': 'Pause mellom rundene (sek.)',
 } as const;

@@ -156,4 +156,10 @@ export default {
   'workout.restBySetType': '依組類型設定休息',
   'workout.warmupRest': '熱身組後休息（秒）',
   'workout.workingRest': '正式組後休息（秒）',
+  'workout.supersets': '超級組',
+  'workout.supersetAdd': '新增超級組',
+  'workout.supersetRemove': '移除超級組',
+  'workout.supersetOrder': '依想要的訓練順序選擇兩個動作。',
+  'workout.supersetMemberRest': '動作之間休息（秒）',
+  'workout.supersetRoundRest': '輪次之間休息（秒）',
 } as const;

@@ -174,4 +174,10 @@ export default {
   'workout.restBySetType': 'Przerwa według typu serii',
   'workout.warmupRest': 'Przerwa po serii rozgrzewkowej (s)',
   'workout.workingRest': 'Przerwa po serii roboczej (s)',
+  'workout.supersets': 'Superserie',
+  'workout.supersetAdd': 'Dodaj superserię',
+  'workout.supersetRemove': 'Usuń superserię',
+  'workout.supersetOrder': 'Wybierz dwa ćwiczenia w kolejności wykonywania.',
+  'workout.supersetMemberRest': 'Przerwa między ćwiczeniami (s)',
+  'workout.supersetRoundRest': 'Przerwa między rundami (s)',
 } as const;

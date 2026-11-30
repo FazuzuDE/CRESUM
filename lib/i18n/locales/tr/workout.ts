@@ -170,4 +170,10 @@ export default {
   'workout.restBySetType': 'Set türüne göre dinlenme',
   'workout.warmupRest': 'Isınma seti sonrası dinlenme (sn)',
   'workout.workingRest': 'Çalışma seti sonrası dinlenme (sn)',
+  'workout.supersets': 'Süper setler',
+  'workout.supersetAdd': 'Süper set ekle',
+  'workout.supersetRemove': 'Süper seti kaldır',
+  'workout.supersetOrder': 'İki egzersizi yapmak istediğin sırayla seç.',
+  'workout.supersetMemberRest': 'Egzersizler arası dinlenme (sn)',
+  'workout.supersetRoundRest': 'Turlar arası dinlenme (sn)',
 } as const;

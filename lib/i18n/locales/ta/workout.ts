@@ -167,4 +167,11 @@ export default {
   'workout.restBySetType': 'செட் வகைப்படி ஓய்வு',
   'workout.warmupRest': 'வார்ம்-அப்பிற்குப் பின் ஓய்வு (விநாடிகள்)',
   'workout.workingRest': 'முதன்மை செட்டிற்குப் பின் ஓய்வு (விநாடிகள்)',
+  'workout.supersets': 'சூப்பர்செட்கள்',
+  'workout.supersetAdd': 'சூப்பர்செட்டைச் சேர்',
+  'workout.supersetRemove': 'சூப்பர்செட்டை நீக்கு',
+  'workout.supersetOrder':
+    'செய்ய விரும்பும் வரிசையில் இரண்டு பயிற்சிகளைத் தேர்ந்தெடுக்கவும்.',
+  'workout.supersetMemberRest': 'பயிற்சிகளுக்கு இடையே ஓய்வு (விநாடிகள்)',
+  'workout.supersetRoundRest': 'சுற்றுகளுக்கு இடையே ஓய்வு (விநாடிகள்)',
 } as const;

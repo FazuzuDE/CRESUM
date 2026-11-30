@@ -1,4 +1,5 @@
 import { workoutFragmentId } from './workout-fragment-id';
+import { nextSupersetSet } from './workout-supersets';
 import {
   isSetComplete,
   LibraryExercise,
@@ -290,7 +291,9 @@ export const toggleSet = (
   set.weight = set.weight.replace(',', '.').trim();
   set.reps = set.reps.trim();
   set.completedAt = now;
+  const supersetNext = nextSupersetSet(next, exerciseIndex, setIndex);
   const restSeconds =
+    supersetNext?.restSeconds ??
     (set.type && next.setTypeRestSeconds?.[set.type]) ??
     restSecondsForExercise(
       next,
@@ -303,16 +306,19 @@ export const toggleSet = (
 
   const exerciseComplete =
     next.exercises[exerciseIndex].sets.every(isSetComplete);
-  const followingIndex = exerciseComplete
-    ? nextIncompleteExerciseIndex(next, exerciseIndex)
-    : undefined;
+  const followingIndex =
+    supersetNext?.exerciseIndex ??
+    (exerciseComplete
+      ? nextIncompleteExerciseIndex(next, exerciseIndex)
+      : undefined);
   if (followingIndex !== undefined) next.currentExerciseIndex = followingIndex;
   if (workoutIsComplete(next)) next.restEndsAt = undefined;
 
   return {
     session: next,
     startedRest: next.restEndsAt !== undefined,
-    advancedExercise: followingIndex !== undefined,
+    advancedExercise:
+      followingIndex !== undefined && followingIndex !== exerciseIndex,
   };
 };
 
@@ -400,6 +406,13 @@ export function removeWorkoutExercises(
     restEndsAt:
       current && ids.includes(current.id) ? undefined : session.restEndsAt,
   };
+  if (active.supersets) {
+    const retained = active.supersets.filter(({ exerciseIds }) =>
+      exerciseIds.every((id) => !ids.includes(id)),
+    );
+    if (retained.length) active.supersets = retained;
+    else delete active.supersets;
+  }
   if (!save) return { active };
   const recordedExercises = removed.flatMap((exercise) => {
     if (exercise.cardio) {
@@ -626,6 +639,7 @@ export const finishWorkout = (
   const completed = { ...session };
   delete completed.baseRestSeconds;
   delete completed.setTypeRestSeconds;
+  delete completed.supersets;
   return {
     ...completed,
     ...(session.programSlot && completedSetCount(session) === 0

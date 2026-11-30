@@ -163,4 +163,10 @@ export default {
   'workout.restBySetType': 'సెట్ రకాన్ని బట్టి విశ్రాంతి',
   'workout.warmupRest': 'వార్మప్ తర్వాత విశ్రాంతి (సెకన్లు)',
   'workout.workingRest': 'వర్కింగ్ సెట్ తర్వాత విశ్రాంతి (సెకన్లు)',
+  'workout.supersets': 'సూపర్‌సెట్‌లు',
+  'workout.supersetAdd': 'సూపర్‌సెట్‌ను జోడించండి',
+  'workout.supersetRemove': 'సూపర్‌సెట్‌ను తీసివేయండి',
+  'workout.supersetOrder': 'చేయాలనుకున్న క్రమంలో రెండు వ్యాయామాలను ఎంచుకోండి.',
+  'workout.supersetMemberRest': 'వ్యాయామాల మధ్య విశ్రాంతి (సెకన్లు)',
+  'workout.supersetRoundRest': 'రౌండ్ల మధ్య విశ్రాంతి (సెకన్లు)',
 } as const;

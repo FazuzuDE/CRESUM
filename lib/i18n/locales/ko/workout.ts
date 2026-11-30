@@ -162,4 +162,10 @@ export default {
   'workout.restBySetType': '세트 유형별 휴식',
   'workout.warmupRest': '워밍업 후 휴식(초)',
   'workout.workingRest': '본 세트 후 휴식(초)',
+  'workout.supersets': '슈퍼세트',
+  'workout.supersetAdd': '슈퍼세트 추가',
+  'workout.supersetRemove': '슈퍼세트 삭제',
+  'workout.supersetOrder': '수행할 순서대로 운동 두 가지를 선택하세요.',
+  'workout.supersetMemberRest': '운동 사이 휴식(초)',
+  'workout.supersetRoundRest': '라운드 사이 휴식(초)',
 } as const;

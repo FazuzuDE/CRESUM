@@ -177,4 +177,11 @@ export default {
   'workout.restBySetType': 'Descanso por tipo de serie',
   'workout.warmupRest': 'Descanso tras el calentamiento (s)',
   'workout.workingRest': 'Descanso tras una serie de trabajo (s)',
+  'workout.supersets': 'Superseries',
+  'workout.supersetAdd': 'Añadir superserie',
+  'workout.supersetRemove': 'Eliminar superserie',
+  'workout.supersetOrder':
+    'Selecciona dos ejercicios en el orden en que quieras hacerlos.',
+  'workout.supersetMemberRest': 'Descanso entre ejercicios (s)',
+  'workout.supersetRoundRest': 'Descanso entre rondas (s)',
 } as const;

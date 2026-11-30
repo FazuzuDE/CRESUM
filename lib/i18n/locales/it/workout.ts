@@ -177,4 +177,11 @@ export default {
   'workout.restBySetType': 'Recupero per tipo di serie',
   'workout.warmupRest': 'Recupero dopo il riscaldamento (s)',
   'workout.workingRest': 'Recupero dopo una serie di lavoro (s)',
+  'workout.supersets': 'Superserie',
+  'workout.supersetAdd': 'Aggiungi superserie',
+  'workout.supersetRemove': 'Rimuovi superserie',
+  'workout.supersetOrder':
+    'Seleziona due esercizi nell’ordine in cui vuoi eseguirli.',
+  'workout.supersetMemberRest': 'Recupero tra gli esercizi (s)',
+  'workout.supersetRoundRest': 'Recupero tra i giri (s)',
 } as const;

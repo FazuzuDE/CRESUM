@@ -160,4 +160,10 @@ export default {
   'workout.restBySetType': 'सेट के प्रकार के अनुसार आराम',
   'workout.warmupRest': 'वार्म-अप के बाद आराम (सेकंड)',
   'workout.workingRest': 'वर्किंग सेट के बाद आराम (सेकंड)',
+  'workout.supersets': 'सुपरसेट',
+  'workout.supersetAdd': 'सुपरसेट जोड़ें',
+  'workout.supersetRemove': 'सुपरसेट हटाएँ',
+  'workout.supersetOrder': 'दो व्यायाम उसी क्रम में चुनें जिसमें आप उन्हें करेंगे।',
+  'workout.supersetMemberRest': 'व्यायामों के बीच आराम (सेकंड)',
+  'workout.supersetRoundRest': 'राउंड के बीच आराम (सेकंड)',
 } as const;

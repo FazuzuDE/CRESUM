@@ -51,6 +51,69 @@ function render(extra = {}) {
   });
   return v;
 }
+it('creates an ordered superset in Workout and advances without logging the next exercise', () => {
+  const seed = startWorkout(
+    {
+      id: 'pair',
+      name: 'Pair',
+      exerciseIds: ['barbell-bench-press', 'barbell-back-squat'],
+    },
+    exerciseLibrary,
+  );
+  for (const exercise of seed.exercises) exercise.sets[0].weight = '30';
+  function Harness() {
+    const [session, update] = useState(seed);
+    return (
+      <Workout
+        session={session}
+        history={[]}
+        update={update}
+        finish={() => {}}
+        busy={false}
+      />
+    );
+  }
+  let view: any;
+  act(() => {
+    view = create(<Harness />);
+  });
+  const session = () => view.root.findByType(Workout).props.session;
+  const pressTitle = (title: string) =>
+    act(() =>
+      view.root
+        .findAllByType(AppButton)
+        .find((node: any) => node.props.title === title)
+        .props.onPress(),
+    );
+  try {
+    pressTitle('Supersets');
+    pressTitle('Add superset');
+    pressTitle('Barbell Back Squat');
+    pressTitle('Barbell Bench Press');
+    act(() =>
+      field(view, 'Rest between rounds (seconds)').props.onChangeText('65'),
+    );
+    pressTitle('Done');
+    expect(session().currentExerciseIndex).toBe(1);
+    expect(session().supersets[0]).toEqual({
+      exerciseIds: [seed.exercises[1].id, seed.exercises[0].id],
+      memberRestSeconds: 0,
+      roundRestSeconds: 65,
+    });
+    act(() => button(view, 'Complete set 1').props.onPress());
+    expect(session().currentExerciseIndex).toBe(0);
+    expect(session().exercises[0].sets[0].completedAt).toBeUndefined();
+    expect(session().restEndsAt).toBeUndefined();
+    act(() => button(view, 'Complete set 1').props.onPress());
+    expect(session().currentExerciseIndex).toBe(1);
+    expect(
+      session().restEndsAt - session().exercises[0].sets[0].completedAt,
+    ).toBe(65_000);
+  } finally {
+    act(() => view.unmount());
+  }
+});
+
 it('preserves exact off-grid values through mode changes and cancels without committing', () => {
   const commit = jest.fn(),
     cancel = jest.fn(),

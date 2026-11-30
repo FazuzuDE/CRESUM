@@ -165,4 +165,11 @@ export default {
   'workout.restBySetType': 'Rest by set type',
   'workout.warmupRest': 'Rest after warm-up (seconds)',
   'workout.workingRest': 'Rest after working set (seconds)',
+  'workout.supersets': 'Supersets',
+  'workout.supersetAdd': 'Add superset',
+  'workout.supersetRemove': 'Remove superset',
+  'workout.supersetOrder':
+    'Select two exercises in the order you want to perform them.',
+  'workout.supersetMemberRest': 'Rest between exercises (seconds)',
+  'workout.supersetRoundRest': 'Rest between rounds (seconds)',
 } as const;

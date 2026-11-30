@@ -15,6 +15,7 @@ import {
 } from './ExerciseRestControls';
 import { ExerciseGroupComposer } from './ExerciseGroupComposer';
 import { SetTypeRestControls } from './SetTypeRestControls';
+import { WorkoutSupersetControls } from './WorkoutSupersetControls';
 import { equipmentPolicyFor } from '@/lib/exercise-equipment';
 import { projectExerciseGroups, setNumberInGroup } from '@/lib/exercise-groups';
 import { useLocalization } from './LocalizationProvider';
@@ -1098,6 +1099,12 @@ export function Workout({
             </View>
           )}
         </View>
+        <WorkoutSupersetControls
+          key={session.id}
+          session={session}
+          busy={busy || !!pendingSet}
+          update={update}
+        />
         <AppButton
           title={
             busy

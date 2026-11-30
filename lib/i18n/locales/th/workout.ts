@@ -151,4 +151,10 @@ export default {
   'workout.restBySetType': 'เวลาพักตามประเภทเซต',
   'workout.warmupRest': 'เวลาพักหลังวอร์มอัป (วินาที)',
   'workout.workingRest': 'เวลาพักหลังเซตทำงาน (วินาที)',
+  'workout.supersets': 'ซูเปอร์เซต',
+  'workout.supersetAdd': 'เพิ่มซูเปอร์เซต',
+  'workout.supersetRemove': 'ลบซูเปอร์เซต',
+  'workout.supersetOrder': 'เลือกสองท่าตามลำดับที่ต้องการฝึก',
+  'workout.supersetMemberRest': 'เวลาพักระหว่างท่า (วินาที)',
+  'workout.supersetRoundRest': 'เวลาพักระหว่างรอบ (วินาที)',
 } as const;

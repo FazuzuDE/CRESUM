@@ -178,4 +178,10 @@ export default {
   'workout.restBySetType': 'الراحة حسب نوع المجموعة',
   'workout.warmupRest': 'الراحة بعد الإحماء (ثانية)',
   'workout.workingRest': 'الراحة بعد مجموعة العمل (ثانية)',
+  'workout.supersets': 'السوبر سِت',
+  'workout.supersetAdd': 'إضافة سوبر سِت',
+  'workout.supersetRemove': 'إزالة السوبر سِت',
+  'workout.supersetOrder': 'اختر تمرينين حسب ترتيب أدائهما.',
+  'workout.supersetMemberRest': 'الراحة بين التمرينين (ثانية)',
+  'workout.supersetRoundRest': 'الراحة بين الجولات (ثانية)',
 } as const;

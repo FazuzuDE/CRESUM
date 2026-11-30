@@ -163,4 +163,10 @@ export default {
   'workout.restBySetType': 'सेटच्या प्रकारानुसार विश्रांती',
   'workout.warmupRest': 'वॉर्म-अपनंतर विश्रांती (सेकंद)',
   'workout.workingRest': 'मुख्य सेटनंतर विश्रांती (सेकंद)',
+  'workout.supersets': 'सुपरसेट',
+  'workout.supersetAdd': 'सुपरसेट जोडा',
+  'workout.supersetRemove': 'सुपरसेट काढा',
+  'workout.supersetOrder': 'ज्या क्रमाने करणार आहात त्या क्रमाने दोन व्यायाम निवडा.',
+  'workout.supersetMemberRest': 'व्यायामांमधील विश्रांती (सेकंद)',
+  'workout.supersetRoundRest': 'फेऱ्यांमधील विश्रांती (सेकंद)',
 } as const;

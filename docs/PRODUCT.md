@@ -26,6 +26,21 @@ sets and volume. Estimated one-rep-max records use working and unclassified
 sets. Older records stay unclassified. Cloud upload of classified workouts
 waits for a server that advertises support for set types.
 
+## Supersets in active workouts
+
+In Workout, choose two individual strength exercises in the order they should
+run. A workout can contain several pairs, with each exercise in at most one
+pair. Creating a pair opens its first unfinished exercise. Rest defaults to
+zero seconds between exercises and the workout's base rest between rounds.
+Each duration can be set from 0 to 3600 seconds, with blank using its default.
+
+Completing a working or unclassified set opens the next exercise with pending
+work in the earliest unfinished round. The user completes each set explicitly.
+Warm-ups stay outside the pairing logic and use their usual rest policy.
+Removing an exercise dissolves its pair and keeps the remaining log. Reordering
+the workout list preserves the chosen pair order. The active workout restores
+the pair and timer after reopening. Pair settings apply to the active workout.
+
 ## Fast set entry and Profile personalization — approved 2026-11-29
 
 Profile → Personalization is a single screen with inline identity, body and
