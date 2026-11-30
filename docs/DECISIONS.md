@@ -1,5 +1,13 @@
 # CRESUM Decision Log
 
+## 2026-11-30 — Cloud history for set types
+
+The owner approved syncing warm-up and working set types through the existing
+completed-history flow. Keep older records unclassified and reuse mutation
+receipts when the new client retries blocked uploads. Protect typed workouts
+from legacy readers and writers. The repository migration and hosted
+deployment have separate acceptance.
+
 ## 2026-11-30 — Competitive follow-up
 
 Owner approved twelve additional directions across P0–P3. Extend existing

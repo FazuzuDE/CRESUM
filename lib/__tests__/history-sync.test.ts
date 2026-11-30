@@ -76,6 +76,48 @@ it('preserves classified snapshots and queues them when the server cannot store 
   expect(rpc.mock.calls).toEqual([['get_equipment_group_capabilities', {}]]);
 });
 
+it('uses the typed protocol and retains classification on another client', async () => {
+  const value = workout();
+  value.exercises[0].sets[0].type = 'working';
+  const encoded = encodeHistoryWorkout(value);
+  const remote = {
+    workoutId: value.id,
+    revision: 1,
+    deletedAt: null,
+    workout: encoded,
+  };
+  const rpc = jest.fn(async (name: string) => ({
+    error: null,
+    data:
+      name === 'get_equipment_group_capabilities'
+        ? { historyGroups: 1, historyProtocol: 2, historySetTypes: 1 }
+        : name === 'publish_completed_workout_v3'
+          ? { revision: 1, changeSequence: '1' }
+          : name === 'pull_completed_workouts_v3'
+            ? {
+                cursor: '1',
+                hasMore: false,
+                changes: [{ ...remote, sequence: '1' }],
+              }
+            : remote,
+  }));
+  await new HistoryRpc(rpc).publish({ ...request(), workout: value });
+  expect(rpc).toHaveBeenCalledWith(
+    'publish_completed_workout_v3',
+    expect.objectContaining({ p_workout: encoded }),
+  );
+  const reader = new HistoryRpc(rpc);
+  expect((await reader.pull()).changes[0].workout).toEqual(value);
+  expect((await reader.get(value.id))?.workout).toEqual(value);
+  expect(rpc).toHaveBeenCalledWith(
+    'pull_completed_workouts_v3',
+    expect.anything(),
+  );
+  expect(rpc).toHaveBeenCalledWith('get_completed_workout_v3', {
+    p_workout_id: value.id,
+  });
+});
+
 it('round trips exact historical strings, order, duplicates, optional context and large rest durations', () => {
   const before = workout();
   const encoded = encodeHistoryWorkout(before);

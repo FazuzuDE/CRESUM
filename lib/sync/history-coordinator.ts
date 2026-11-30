@@ -35,7 +35,9 @@ export type HistorySyncSnapshot = {
     | 'error';
   kind: SyncErrorKind | null;
 };
-type Api = Pick<HistoryRpc, 'publish' | 'pull'> & ResolutionApi;
+type Api = Pick<HistoryRpc, 'publish' | 'pull'> &
+  Partial<Pick<HistoryRpc, 'supportsSetTypes'>> &
+  ResolutionApi;
 type Context = { userId: string; epoch: number; api: Api };
 export class HistoryCoordinator {
   private readonly ledger: HistoryLedger;
@@ -445,6 +447,7 @@ export class HistoryCoordinator {
   private async pushLocal(c: Context, manual: boolean): Promise<void> {
     const history = this.options.store.getSnapshot().data.history,
       deviceId = await this.queue.getDeviceId();
+    let setTypeSupport: Promise<boolean> | undefined;
     for (const workout of history) {
       if (!this.current(c)) return;
       const hash = await this.hash(workout),
@@ -514,8 +517,18 @@ export class HistoryCoordinator {
       }
       if (!intent || !this.current(c)) return;
       if (intent.state === 'blocked') {
-        if (!manual) continue;
+        if (!manual) {
+          const typed = workout.exercises.some((exercise) =>
+            exercise.sets.some((set) => set.type !== undefined),
+          );
+          if (intent.error !== 'unsupported' || !typed) continue;
+          setTypeSupport ??=
+            c.api.supportsSetTypes?.() ?? Promise.resolve(false);
+          if (!(await setTypeSupport)) continue;
+        }
+        if (!this.current(c)) return;
         await this.queue.retry(c.userId, workout.id, intent.token);
+        if (!this.current(c)) return;
       }
       try {
         const result = await c.api.publish({

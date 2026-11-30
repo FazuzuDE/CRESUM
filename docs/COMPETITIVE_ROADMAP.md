@@ -230,7 +230,9 @@ The first delivery adds optional set types and per-type rest settings scoped
 to the current workout. The existing rest timer, restart and notification
 flow use the selected duration. A follow-up adds ordered pairs of individual
 strength exercises in active workouts, with separate member and round rest.
-Server capability for syncing typed history remains a separate delivery.
+Completed-history protocol v3 persists set types and makes queued typed
+workouts eligible for automatic retry. Deployment and a two-device
+acceptance check remain separate from the migration and repository tests.
 
 ### P1 — Muscle statistics granularity
 
