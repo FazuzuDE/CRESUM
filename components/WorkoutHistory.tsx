@@ -1,3 +1,7 @@
+import {
+  SessionEffortEditor,
+  type SessionEffortControls,
+} from './SessionEffortEditor';
 import { gymSetting } from '@/lib/gym-profiles';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import {
@@ -65,10 +69,12 @@ export function WorkoutHistory({
   history,
   initialWorkoutId,
   onCloseDetails,
+  effortControls,
 }: {
   history: readonly WorkoutSession[];
   initialWorkoutId?: string;
   onCloseDetails?: () => void;
+  effortControls?: SessionEffortControls;
 }) {
   const s = useStyles();
   const { t, locale } = useLocalization();
@@ -138,6 +144,14 @@ export function WorkoutHistory({
           <Text style={s.metadata}>
             {workoutMetadata(selected, t, weightNumber)}
           </Text>
+          {effortControls ? (
+            <SessionEffortEditor
+              key={selected.id}
+              effort={selected.effort}
+              disabled={effortControls.disabled}
+              save={(effort) => effortControls.update(selected.id, effort)}
+            />
+          ) : null}
           {cardio && elapsed ? (
             <Text style={s.metadata}>
               {catalogLabel(locale, 'exercise', cardio.id, cardio.name)} ·{' '}

@@ -5,6 +5,7 @@ import App from '../../app/index';
 import { AppButton } from '../../components/AppButton';
 import { Confirmation } from '../../components/Confirmation';
 import { Dock } from '../../components/Dock';
+import { SessionEffortEditor } from '../../components/SessionEffortEditor';
 import { GlassCard } from '../../components/GlassCard';
 import { LocalizedTextInput } from '../../components/LayoutDirection';
 import { Workout } from '../../components/Workout';
@@ -104,6 +105,35 @@ it('connects the actual screen inputs, timer, confirmation and persisted history
     reps: '8',
   });
   expect(JSON.stringify(view.toJSON())).toContain('Workout saved');
+  expect(saved.history[0].effort).toBeUndefined();
+  const rating = view.root.findByType(SessionEffortEditor);
+  const choose = (score: string) =>
+    rating
+      .findAll(isPressable)
+      .find(
+        (node: {
+          props: { accessibilityRole?: string; accessibilityLabel?: string };
+        }) =>
+          node.props.accessibilityRole === 'radio' &&
+          node.props.accessibilityLabel === score,
+      );
+  await act(async () => choose('7').props.onPress());
+  expect(
+    JSON.parse((await AsyncStorage.getItem(STATE_KEY))!).history[0].effort,
+  ).toBeUndefined();
+  await act(async () =>
+    rating
+      .findAllByType(AppButton)
+      .find(
+        (node: { props: { title: string } }) =>
+          node.props.title === 'Save changes',
+      )
+      .props.onPress(),
+  );
+  expect(
+    JSON.parse((await AsyncStorage.getItem(STATE_KEY))!).history[0].effort,
+  ).toBe(7);
+
   await act(async () => {
     view.unmount();
   });

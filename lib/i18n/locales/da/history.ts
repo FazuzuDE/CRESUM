@@ -1,4 +1,8 @@
 export default {
+  'effort.title': 'Træningens sværhedsgrad',
+  'effort.scale': '{{low, number}} Let · {{high, number}} Meget hård',
+  'effort.edit': 'Rediger vurdering',
+  'effort.clear': 'Fjern vurdering',
   'history.title': 'Historik',
   'history.details': 'Træningsdetaljer',
   'history.back': 'Tilbage til historikken',

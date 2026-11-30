@@ -1,4 +1,8 @@
 export default {
+  'effort.title': 'वर्कआउट की कठिनाई',
+  'effort.scale': '{{low, number}} आसान · {{high, number}} बहुत कठिन',
+  'effort.edit': 'रेटिंग बदलें',
+  'effort.clear': 'रेटिंग हटाएँ',
   'history.title': 'इतिहास',
   'history.details': 'वर्कआउट की जानकारी',
   'history.back': 'इतिहास पर लौटें',

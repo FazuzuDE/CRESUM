@@ -1,4 +1,8 @@
 export default {
+  'effort.title': 'Dificuldade do treino',
+  'effort.scale': '{{low, number}} Fácil · {{high, number}} Muito difícil',
+  'effort.edit': 'Editar avaliação',
+  'effort.clear': 'Remover avaliação',
   'history.title': 'Histórico',
   'history.details': 'Detalhes do treino',
   'history.back': 'Voltar ao Histórico',

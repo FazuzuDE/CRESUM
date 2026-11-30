@@ -1,4 +1,8 @@
 export default {
+  'effort.title': 'Difficulté de la séance',
+  'effort.scale': '{{low, number}} Facile · {{high, number}} Très difficile',
+  'effort.edit': 'Modifier la note',
+  'effort.clear': 'Effacer la note',
   'history.title': 'Historique',
   'history.details': 'Détails de l’entraînement',
   'history.back': 'Retour à l’historique',

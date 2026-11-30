@@ -5,6 +5,7 @@ import type { ProgramSlotContext } from './workout-model';
 import { defaultTemplates } from './workout-catalog';
 import {
   isSetType,
+  isSessionEffort,
   WorkoutSession,
   WorkoutState,
   WorkoutTemplate,
@@ -159,6 +160,9 @@ function session(
     return invalid();
   const gym = value.gym;
   if (gym !== undefined && !isGymProfile(gym)) return invalid();
+  const effort = value.effort;
+  if (effort !== undefined && (kind !== 'history' || !isSessionEffort(effort)))
+    return invalid();
   const startedAt = value.startedAt;
   const typeRest = value.setTypeRestSeconds;
   if (
@@ -333,6 +337,7 @@ function session(
     templateId: string(value.templateId) ? value.templateId : 'legacy',
     startedAt,
     finishedAt,
+    ...(effort === undefined ? {} : { effort }),
     currentExerciseIndex: Math.max(0, Math.min(index, exercises.length - 1)),
     restDurationSeconds: number(value.restDurationSeconds)
       ? value.restDurationSeconds

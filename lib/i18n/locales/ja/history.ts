@@ -1,4 +1,8 @@
 export default {
+  'effort.title': 'ワークアウトのきつさ',
+  'effort.scale': '{{low, number}} 楽 · {{high, number}} とてもきつい',
+  'effort.edit': '評価を変更',
+  'effort.clear': '評価を消去',
   'history.title': '履歴',
   'history.details': 'ワークアウトの詳細',
   'history.back': '履歴に戻る',

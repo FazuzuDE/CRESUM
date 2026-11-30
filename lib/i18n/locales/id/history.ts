@@ -1,4 +1,8 @@
 export default {
+  'effort.title': 'Tingkat kesulitan latihan',
+  'effort.scale': '{{low, number}} Mudah · {{high, number}} Sangat sulit',
+  'effort.edit': 'Ubah penilaian',
+  'effort.clear': 'Hapus penilaian',
   'history.title': 'Riwayat',
   'history.details': 'Detail sesi latihan',
   'history.back': 'Kembali ke Riwayat',

@@ -1,4 +1,8 @@
 export default {
+  'effort.title': 'உடற்பயிற்சியின் கடினத்தன்மை',
+  'effort.scale': '{{low, number}} எளிது · {{high, number}} மிகவும் கடினம்',
+  'effort.edit': 'மதிப்பீட்டை மாற்று',
+  'effort.clear': 'மதிப்பீட்டை நீக்கு',
   'history.title': 'வரலாறு',
   'history.details': 'பயிற்சி விவரங்கள்',
   'history.back': 'வரலாற்றிற்கு திரும்பு',

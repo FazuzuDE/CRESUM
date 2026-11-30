@@ -1,4 +1,8 @@
 export default {
+  'effort.title': 'Antrenman zorluğu',
+  'effort.scale': '{{low, number}} Kolay · {{high, number}} Çok zor',
+  'effort.edit': 'Puanı düzenle',
+  'effort.clear': 'Puanı sil',
   'history.title': 'Tarihçe',
   'history.details': 'Egzersiz detayları',
   'history.back': 'Tarihe Dön',

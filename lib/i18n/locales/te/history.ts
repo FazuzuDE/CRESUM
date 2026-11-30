@@ -1,4 +1,8 @@
 export default {
+  'effort.title': 'వ్యాయామ తీవ్రత',
+  'effort.scale': '{{low, number}} సులభం · {{high, number}} చాలా కష్టం',
+  'effort.edit': 'రేటింగ్ మార్చండి',
+  'effort.clear': 'రేటింగ్ తొలగించండి',
   'history.title': 'చరిత్ర',
   'history.details': 'వర్కౌట్ వివరాలు',
   'history.back': 'చరిత్రకు తిరిగి వెళ్లండి',

@@ -1,4 +1,8 @@
 export default {
+  'effort.title': 'ความยากของการออกกำลังกาย',
+  'effort.scale': '{{low, number}} ง่าย · {{high, number}} ยากมาก',
+  'effort.edit': 'แก้ไขคะแนน',
+  'effort.clear': 'ลบคะแนน',
   'history.title': 'ประวัติ',
   'history.details': 'รายละเอียดการฝึก',
   'history.back': 'กลับไปประวัติ',

@@ -1,4 +1,8 @@
 export default {
+  'effort.title': '訓練難度',
+  'effort.scale': '{{low, number}} 輕鬆 · {{high, number}} 非常吃力',
+  'effort.edit': '修改評分',
+  'effort.clear': '清除評分',
   'history.title': '訓練紀錄',
   'history.details': '訓練詳細資訊',
   'history.back': '返回訓練紀錄',

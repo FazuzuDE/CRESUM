@@ -1,4 +1,8 @@
 export default {
+  'effort.title': 'व्यायामाची कठीणता',
+  'effort.scale': '{{low, number}} सोपा · {{high, number}} अतिशय कठीण',
+  'effort.edit': 'मूल्यांकन बदला',
+  'effort.clear': 'मूल्यांकन काढा',
   'history.title': 'इतिहास',
   'history.details': 'व्यायाम सत्राचे तपशील',
   'history.back': 'इतिहासावर परत जा',

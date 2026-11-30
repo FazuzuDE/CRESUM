@@ -66,6 +66,61 @@ const summary = (view: ReturnType<typeof create>, name: string) =>
     );
 
 describe('WorkoutHistory', () => {
+  it('corrects and clears a rating on the selected completed workout', async () => {
+    const workout = completed({ effort: 5 });
+    const update = jest.fn(async () => true);
+    const view = render(
+      <WorkoutHistory
+        history={[workout]}
+        initialWorkoutId={workout.id}
+        effortControls={{ disabled: false, update }}
+      />,
+    );
+    await act(async () => {});
+    const press = (title: string) =>
+      act(async () => {
+        view.root
+          .findAllByType(AppButton)
+          .find(
+            (node: { props: { title?: string } }) => node.props.title === title,
+          )
+          .props.onPress();
+      });
+    expect(serialized(view)).toContain('Workout difficulty');
+    await press('Edit difficulty');
+    const eight = view.root
+      .findAll(isPressable)
+      .find(
+        (node: {
+          props: { accessibilityRole?: string; accessibilityLabel?: string };
+        }) =>
+          node.props.accessibilityRole === 'radio' &&
+          node.props.accessibilityLabel === '8',
+      );
+    act(() => eight.props.onPress());
+    await press('Cancel');
+    expect(update).not.toHaveBeenCalled();
+    await press('Edit difficulty');
+    act(() =>
+      view.root
+        .findAll(isPressable)
+        .find(
+          (node: {
+            props: { accessibilityRole?: string; accessibilityLabel?: string };
+          }) =>
+            node.props.accessibilityRole === 'radio' &&
+            node.props.accessibilityLabel === '8',
+        )
+        .props.onPress(),
+    );
+    await press('Save changes');
+    expect(update).toHaveBeenLastCalledWith(workout.id, 8);
+    await press('Edit difficulty');
+    await press('Clear rating');
+    expect(update).toHaveBeenLastCalledWith(workout.id, undefined);
+    act(() => view.unmount());
+  });
+
   it('renders an intentional empty state', () => {
     const view = render(<WorkoutHistory history={[]} />);
 

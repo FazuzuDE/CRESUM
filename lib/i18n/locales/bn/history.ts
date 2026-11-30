@@ -1,4 +1,8 @@
 export default {
+  'effort.title': 'ওয়ার্কআউটের কঠিনতা',
+  'effort.scale': '{{low, number}} সহজ · {{high, number}} খুব কঠিন',
+  'effort.edit': 'রেটিং সম্পাদনা করুন',
+  'effort.clear': 'রেটিং মুছুন',
   'history.title': 'ইতিহাস',
   'history.details': 'ওয়ার্কআউটের বিবরণ',
   'history.back': 'ইতিহাসে ফিরুন',

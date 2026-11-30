@@ -1,3 +1,7 @@
+import {
+  SessionEffortEditor,
+  type SessionEffortControls,
+} from '@/components/SessionEffortEditor';
 import { KeyboardControls } from '@/components/KeyboardControls';
 import { createTranslator } from '@/lib/i18n/engine';
 import { useLocales } from 'expo-localization';
@@ -160,6 +164,7 @@ function Stats({
   history,
   activeWorkout,
   measurements,
+  effortControls,
 }: {
   active: boolean;
   visible: boolean;
@@ -169,6 +174,7 @@ function Stats({
   history: Session[];
   activeWorkout?: Session;
   measurements: BodyWeightProps & { updatedAt: number };
+  effortControls: SessionEffortControls;
 }) {
   const s = useStyles();
   const { t, locale } = useLocalization();
@@ -395,7 +401,10 @@ function Stats({
               label: t('history.title'),
               content: (
                 <>
-                  <WorkoutHistory history={history} />
+                  <WorkoutHistory
+                    history={history}
+                    effortControls={effortControls}
+                  />
                 </>
               ),
             },
@@ -1077,6 +1086,17 @@ function AppContent({
     (template) => !hiddenBuiltInIds.includes(template.id),
   );
   const cloud = useHistorySync(account, store);
+  const effortControls: SessionEffortControls = {
+    disabled: !ready || busy || !!pendingSet || !localDataAccess.ready,
+    update: (id, effort) =>
+      localDataAccess.isReady()
+        ? store.setSessionEffort(id, effort)
+        : Promise.resolve(false),
+  };
+  const recapWorkout = summary
+    ? data.history.find(({ id }) => id === summary.id)
+    : undefined;
+
   const finish = async () => {
     if (!data.activeWorkout || busy) return;
     const completed = await store.finish();
@@ -1584,6 +1604,17 @@ function AppContent({
                     ].join(' · '),
                   })}
             </Text>
+            {recapWorkout ? (
+              <SessionEffortEditor
+                key={recapWorkout.id}
+                effort={recapWorkout.effort}
+                disabled={effortControls.disabled}
+                initiallyOpen
+                save={(effort) =>
+                  effortControls.update(recapWorkout.id, effort)
+                }
+              />
+            ) : null}
             <AppButton
               title={t('common.done')}
               onPress={() => setSummary(null)}
@@ -1805,6 +1836,7 @@ function AppContent({
                   startProgramSlot={startProgramSlot}
                   deloadWeeks={data.deloadWeeks}
                   saveDeloadWeek={(week) => store.changeDeloadWeek(week)}
+                  effortControls={effortControls}
                   history={data.history}
                   activeWorkout={data.activeWorkout}
                   onResume={() => setTab('workout')}
@@ -1927,6 +1959,7 @@ function AppContent({
                   onSectionChange={setProgressSection}
                   history={data.history}
                   activeWorkout={data.activeWorkout ?? undefined}
+                  effortControls={effortControls}
                   measurements={{
                     entries: bodyWeights,
                     updatedAt: bodyWeightSnapshot.updatedAt,

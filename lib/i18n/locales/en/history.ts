@@ -1,4 +1,8 @@
 export default {
+  'effort.title': 'Workout difficulty',
+  'effort.scale': '{{low, number}} Easy · {{high, number}} Very hard',
+  'effort.edit': 'Edit difficulty',
+  'effort.clear': 'Clear rating',
   'history.title': 'History',
   'history.details': 'Workout details',
   'history.back': 'Back to History',
