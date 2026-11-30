@@ -1,4 +1,10 @@
 export default {
+  'workout.replaceExercise': 'ব্যায়াম বদলান',
+  'workout.originalExercise': 'মূল ব্যায়াম: {{name}}',
+  'workout.replaceExerciseWarning':
+    'বদলানোর আগে লেখা সেটগুলো ইতিহাসে সংরক্ষণ করুন অথবা মুছে ফেলুন।',
+  'workout.saveAndReplace': 'সংরক্ষণ করে বদলান',
+  'workout.discardAndReplace': 'মুছে ফেলে বদলান',
   'entry.copyPrevious': 'আগের সেট কপি করুন',
   'entry.applyIncomplete': 'অসম্পূর্ণ সেটে প্রয়োগ করুন',
   'entry.apply': 'প্রয়োগ করুন',

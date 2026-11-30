@@ -4857,3 +4857,13 @@ Tapping it dismisses the keyboard and preserves the current draft.
 The shared down arrow moves to the end of the current vertical page in one tap,
 regardless of length. Virtualized lists follow newly measured rows during the
 jump. Manual scrolling cancels that jump. Up-arrow behavior is unchanged.
+
+## 2026-11-30 — Temporary exercise alternatives in active program workouts
+
+The approved temporary-alternative direction uses an explicit Library choice
+in the active workout. Exact movement, primary role and repetition format
+drive the shortlist. The saved template stays independent. V7 save and discard
+choices protect entered sets, and a local backup preserves the original
+prescription for a return to the planned exercise. History and progress use
+the performed exercise ID. Hosted cloud history retains the performed ID and
+sets under the existing protocol.

@@ -353,14 +353,27 @@ OS, both builds and results.
 
 ### P1 — Temporary exercise alternatives
 
-Extend the existing active exercise editor, canonical library and plan
-snapshots. Allow a user-selected compatible alternative when equipment is
-unavailable, without rewriting the source template. Compare exact movement,
-muscle roles, equipment and user constraints; alternatives are suggestions,
-not medical equivalents. Keep original planned identity and actual performed
-identity distinct; do not copy working weights across incompatible variants.
-Preserve logged sets with existing V7 protection. Test cancel, revert, partial
-completion, repeated variants, backup and history analytics.
+The active template or program workout offers **Replace exercise** for
+repetition-based, ungrouped exercises that still have sets to complete.
+The existing offline Library search and equipment filters show exact variants
+with the same movement category, at least one shared primary muscle, and the
+same bilateral/per-side format. Exclude variants already in another row.
+An exact variant is an option for the current circumstances. The user chooses
+what is appropriate and can select the original exercise again in the picker.
+
+The active row keeps its position and planned identity. An alternative starts
+with the remaining slots, its own history, and no copied load or rest override.
+Returning to the original restores the saved prescription for those slots.
+V7 offers cancellation, saving entered sets under the performed exercise as a
+separate History entry, or discarding them. The replacement and any History
+entry are committed together. Unstarted supersets keep their order and rest
+settings. A replacement detaches an affected superset after either member has
+progress. Attachment groups and timed exercises use their existing flows.
+
+Local history, progress and backup track the performed exercise. Local history
+and backup retain the planned identity as context. Completed cloud history
+syncs the performed exercise and its sets using the current protocol. The
+original planned identity and active substitution remain device-local.
 
 ### P1 — Gym profiles
 

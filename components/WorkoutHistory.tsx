@@ -151,6 +151,9 @@ export function WorkoutHistory({
               ) : null;
             }
             const completedSets = exercise.sets.filter(isSetComplete);
+            const original = exercise.alternativeTo
+              ? findExercise(exercise.alternativeTo)
+              : undefined;
             return (
               <View key={exercise.id} style={s.exercise}>
                 {exercise.exerciseGroup &&
@@ -163,6 +166,18 @@ export function WorkoutHistory({
                 <Text style={s.exerciseName}>
                   {workoutExerciseLabel(locale, exercise)}
                 </Text>
+                {original ? (
+                  <Text style={s.metadata}>
+                    {t('workout.originalExercise', {
+                      name: catalogLabel(
+                        locale,
+                        'exercise',
+                        original.id,
+                        original.name,
+                      ),
+                    })}
+                  </Text>
+                ) : null}
                 {exercise.exerciseGroup ? (
                   <ExerciseEquipmentRow exerciseId={exercise.libraryId} />
                 ) : (

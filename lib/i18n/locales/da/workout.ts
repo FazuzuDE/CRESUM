@@ -1,4 +1,10 @@
 export default {
+  'workout.replaceExercise': 'Udskift øvelse',
+  'workout.originalExercise': 'Oprindelig øvelse: {{name}}',
+  'workout.replaceExerciseWarning':
+    'Gem de indtastede sæt i historikken, eller kassér dem, før du skifter øvelse.',
+  'workout.saveAndReplace': 'Gem og udskift',
+  'workout.discardAndReplace': 'Kassér og udskift',
   'entry.copyPrevious': 'Kopiér forrige sæt',
   'entry.applyIncomplete': 'Anvend på ufuldførte sæt',
   'entry.apply': 'Anvend',

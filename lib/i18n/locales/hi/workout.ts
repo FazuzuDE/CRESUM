@@ -1,4 +1,10 @@
 export default {
+  'workout.replaceExercise': 'व्यायाम बदलें',
+  'workout.originalExercise': 'मूल व्यायाम: {{name}}',
+  'workout.replaceExerciseWarning':
+    'बदलने से पहले दर्ज किए गए सेट इतिहास में सहेजें या हटा दें।',
+  'workout.saveAndReplace': 'सहेजें और बदलें',
+  'workout.discardAndReplace': 'हटाएँ और बदलें',
   'entry.copyPrevious': 'पिछला सेट कॉपी करें',
   'entry.applyIncomplete': 'अधूरे सेटों पर लागू करें',
   'entry.apply': 'लागू करें',

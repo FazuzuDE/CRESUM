@@ -1,4 +1,10 @@
 export default {
+  'workout.replaceExercise': 'Thay bài tập',
+  'workout.originalExercise': 'Bài tập ban đầu: {{name}}',
+  'workout.replaceExerciseWarning':
+    'Lưu các hiệp đã nhập vào lịch sử hoặc bỏ chúng trước khi đổi bài tập.',
+  'workout.saveAndReplace': 'Lưu và thay',
+  'workout.discardAndReplace': 'Bỏ và thay',
   'entry.copyPrevious': 'Sao chép hiệp trước',
   'entry.applyIncomplete': 'Áp dụng cho các hiệp chưa hoàn thành',
   'entry.apply': 'Áp dụng',

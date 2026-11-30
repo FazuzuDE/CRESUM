@@ -1,4 +1,10 @@
 export default {
+  'workout.replaceExercise': '種目を変更',
+  'workout.originalExercise': '元の種目：{{name}}',
+  'workout.replaceExerciseWarning':
+    '種目を変更する前に、入力したセットを履歴に保存するか破棄してください。',
+  'workout.saveAndReplace': '保存して変更',
+  'workout.discardAndReplace': '破棄して変更',
   'entry.copyPrevious': '前のセットをコピー',
   'entry.applyIncomplete': '未完了のセットに適用',
   'entry.apply': '適用',

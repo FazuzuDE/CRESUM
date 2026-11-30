@@ -1,4 +1,10 @@
 export default {
+  'workout.replaceExercise': 'వ్యాయామాన్ని మార్చండి',
+  'workout.originalExercise': 'అసలు వ్యాయామం: {{name}}',
+  'workout.replaceExerciseWarning':
+    'వ్యాయామాన్ని మార్చే ముందు నమోదు చేసిన సెట్\u200cలను చరిత్రలో సేవ్ చేయండి లేదా తొలగించండి.',
+  'workout.saveAndReplace': 'సేవ్ చేసి మార్చండి',
+  'workout.discardAndReplace': 'తొలగించి మార్చండి',
   'entry.copyPrevious': 'మునుపటి సెట్‌ను కాపీ చేయండి',
   'entry.applyIncomplete': 'పూర్తి కాని సెట్‌లకు వర్తింపజేయండి',
   'entry.apply': 'వర్తింపజేయండి',

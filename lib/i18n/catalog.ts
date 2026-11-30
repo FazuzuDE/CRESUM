@@ -46,15 +46,16 @@ export function workoutMuscleLabel(locale: AppLocale, name: string): string {
 export function searchLocalizedExercises(
   filters: ExerciseFilters,
   locale: AppLocale,
+  exactVariants = false,
 ): LibraryExercise[] {
   const query = prepareExerciseQuery(filters.query ?? '');
   // Both concrete identities persist normally; only the library listing is grouped.
   const visible = exerciseLibrary.filter(
-    (x) => x.id !== 'kettlebell-goblet-squat',
+    (x) => exactVariants || x.id !== 'kettlebell-goblet-squat',
   );
   return filterExercises(
     visible.map((x) =>
-      x.id === 'goblet-squat'
+      !exactVariants && x.id === 'goblet-squat'
         ? { ...x, equipment: ['dumbbell', 'kettlebell'] }
         : x,
     ),
@@ -68,7 +69,7 @@ export function searchLocalizedExercises(
       item,
       score: Math.max(
         exerciseSearchScore(item.id, query, locale),
-        item.id === 'goblet-squat'
+        !exactVariants && item.id === 'goblet-squat'
           ? exerciseSearchScore('kettlebell-goblet-squat', query, locale)
           : 0,
       ),

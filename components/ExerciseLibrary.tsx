@@ -54,6 +54,12 @@ type ExerciseLibraryProps = {
   onClose: () => void;
   onRemove?: (exercise: LibraryExercise) => void;
   actionDialog?: ReactNode;
+  inlineFeedback?: ReactNode;
+  alternatives?: {
+    ids: readonly string[];
+    busy: boolean;
+    onSelect: (exercise: LibraryExercise) => void;
+  };
   onAdd?: (exercise: LibraryExercise) => void;
   allowCardio?: boolean;
   selectedIds?: readonly string[];
@@ -72,6 +78,8 @@ export function ExerciseLibrary({
   allowCardio = false,
   onRemove,
   actionDialog,
+  inlineFeedback,
+  alternatives,
   selectedIds = [],
   onToggle,
   history,
@@ -183,12 +191,19 @@ export function ExerciseLibrary({
   const results = useMemo(
     () =>
       visible
-        ? searchLocalizedExercises({ query, muscle, equipment }, locale)
+        ? searchLocalizedExercises(
+            { query, muscle, equipment },
+            locale,
+            Boolean(alternatives),
+          ).filter(
+            (exercise) =>
+              !alternatives || alternatives.ids.includes(exercise.id),
+          )
         : [],
-    [visible, query, muscle, equipment, locale],
+    [visible, query, muscle, equipment, locale, alternatives],
   );
   const selectionMode = Boolean(onToggle);
-  const browsing = !selectionMode && !onAdd;
+  const browsing = !selectionMode && !onAdd && !alternatives;
   const CopyContainer = browsing ? Pressable : View;
   const canAdd = (exercise: LibraryExercise) =>
     isManualWorkoutExercise(exercise) ||
@@ -200,6 +215,19 @@ export function ExerciseLibrary({
     inGuide = false,
   ) => {
     if (browsing) return null;
+    if (alternatives)
+      return (
+        <ExerciseLibraryAction
+          selected={false}
+          toggle={false}
+          unavailable={
+            alternatives.busy || !alternatives.ids.includes(exercise.id)
+          }
+          label={t('library.select')}
+          accessibilityLabel={t('library.selectName', { name })}
+          onPress={() => alternatives.onSelect(exercise)}
+        />
+      );
     const selected = selectedIds.includes(exercise.id);
     const removable = selected && Boolean(onRemove);
     const unavailable = !removable && !canAdd(exercise);
@@ -271,13 +299,18 @@ export function ExerciseLibrary({
             <View style={s.listHeader}>
               <View style={s.header}>
                 <View style={s.headerCopy}>
-                  <Text style={s.title}>{t('library.title')}</Text>
+                  <Text style={s.title}>
+                    {alternatives
+                      ? t('workout.replaceExercise')
+                      : t('library.title')}
+                  </Text>
                   <Text style={s.subtitle}>
                     {t('library.count', { count: results.length })}
                   </Text>
                 </View>
               </View>
 
+              {inlineFeedback}
               <TextInput
                 accessibilityLabel={t('library.searchLabel')}
                 value={query}
@@ -319,7 +352,7 @@ export function ExerciseLibrary({
           ItemSeparatorComponent={LibraryRowSpacer}
           renderItem={({ item: listedExercise }) => {
             const exercise =
-              listedExercise.id === 'goblet-squat'
+              !alternatives && listedExercise.id === 'goblet-squat'
                 ? findExercise(
                     gobletId ??
                       selectedIds.find(
@@ -384,7 +417,7 @@ export function ExerciseLibrary({
                       </Text>
                     </Pressable>
                   ) : null}
-                  {listedExercise.id === 'goblet-squat' ? (
+                  {!alternatives && listedExercise.id === 'goblet-squat' ? (
                     <ExerciseEquipmentRow
                       exerciseId={exercise.id}
                       onPress={() => setGobletEquipmentOpen(true)}
@@ -463,8 +496,9 @@ export function ExerciseLibrary({
           actionDialog={actionDialog}
           renderAction={(exercise, name) => renderAction(exercise, name, true)}
           onEquipmentChange={
-            guide.id === 'goblet-squat' ||
-            guide.id === 'kettlebell-goblet-squat'
+            !alternatives &&
+            (guide.id === 'goblet-squat' ||
+              guide.id === 'kettlebell-goblet-squat')
               ? setGobletId
               : undefined
           }

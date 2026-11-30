@@ -11,6 +11,7 @@ import {
   appendExerciseGroup,
   finishWorkout,
   removeWorkoutExercises,
+  replaceWorkoutExercise,
   startWorkout,
 } from './workout-engine';
 import {
@@ -280,6 +281,56 @@ export class WorkoutStore {
       this.publish({ busy: false });
     }
   }
+  async replaceExercise(
+    sessionId: string,
+    exerciseId: string,
+    candidateId: string,
+    choice: Parameters<typeof replaceWorkoutExercise>[3],
+  ): Promise<boolean> {
+    const { data, ready, busy } = this.snapshot;
+    if (
+      !ready ||
+      busy ||
+      this.pendingSetData ||
+      data.activeWorkout?.id !== sessionId
+    )
+      return false;
+    ++this.revision;
+    this.publish({ busy: true, error: '' });
+    try {
+      const result = replaceWorkoutExercise(
+        data.activeWorkout,
+        exerciseId,
+        candidateId,
+        choice,
+        choice === 'save' ? createWorkoutSnapshotId() : '',
+        createWorkoutSnapshotId,
+      );
+      if (!result) return false;
+      const next = {
+        ...data,
+        activeWorkout: result.active,
+        history: result.recorded
+          ? [result.recorded, ...data.history]
+          : data.history,
+      };
+      await this.repository.waitForWrites();
+      const write = await this.repository.saveVerified(next);
+      if (!write.saved && write.data !== next)
+        throw new Error('Exercise replacement write failed.');
+      this.publish({ data: next });
+      return true;
+    } catch (problem) {
+      this.publish(
+        { error: 'Could not replace the exercise. The workout is still open.' },
+        problem instanceof AppError ? [problem] : 'workout_save_failed',
+      );
+      return false;
+    } finally {
+      this.publish({ busy: false });
+    }
+  }
+
   async appendEquipmentGroup(
     entries: readonly PlannedExercise[],
     expectedSessionId: string,

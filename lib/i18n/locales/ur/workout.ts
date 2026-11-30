@@ -1,4 +1,10 @@
 export default {
+  'workout.replaceExercise': 'ورزش بدلیں',
+  'workout.originalExercise': 'اصل ورزش: {{name}}',
+  'workout.replaceExerciseWarning':
+    'ورزش بدلنے سے پہلے درج کردہ سیٹس کو ہسٹری میں محفوظ کریں یا حذف کریں۔',
+  'workout.saveAndReplace': 'محفوظ کریں اور بدلیں',
+  'workout.discardAndReplace': 'حذف کریں اور بدلیں',
   'entry.copyPrevious': 'پچھلا سیٹ نقل کریں',
   'entry.applyIncomplete': 'نامکمل سیٹوں پر لاگو کریں',
   'entry.apply': 'لاگو کریں',

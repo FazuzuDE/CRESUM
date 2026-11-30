@@ -1954,5 +1954,21 @@
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
     "kind": "internal",
     "reason": "Ionicons glyph selected by the scroll position."
+  },
+  {
+    "file": "lib/workout-store.ts",
+    "line": 320,
+    "text": "Exercise replacement write failed.",
+    "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "Storage diagnostics use the existing localized workout error presentation."
+  },
+  {
+    "file": "lib/workout-store.ts",
+    "line": 325,
+    "text": "Could not replace the exercise. The workout is still open.",
+    "context": "StringLiteral/PropertyAssignment:error/ObjectLiteralExpression/CallExpression/ExpressionStatement",
+    "kind": "diagnostic",
+    "reason": "Storage diagnostics use the existing localized workout error presentation."
   }
 ]

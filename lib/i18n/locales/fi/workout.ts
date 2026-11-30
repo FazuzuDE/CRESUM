@@ -1,4 +1,10 @@
 export default {
+  'workout.replaceExercise': 'Vaihda liike',
+  'workout.originalExercise': 'Alkuperäinen liike: {{name}}',
+  'workout.replaceExerciseWarning':
+    'Tallenna syötetyt sarjat historiaan tai hylkää ne ennen liikkeen vaihtamista.',
+  'workout.saveAndReplace': 'Tallenna ja vaihda',
+  'workout.discardAndReplace': 'Hylkää ja vaihda',
   'entry.copyPrevious': 'Kopioi edellinen sarja',
   'entry.applyIncomplete': 'Käytä keskeneräisiin sarjoihin',
   'entry.apply': 'Käytä',

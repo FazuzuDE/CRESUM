@@ -1,4 +1,10 @@
 export default {
+  'workout.replaceExercise': 'Bytt øvelse',
+  'workout.originalExercise': 'Opprinnelig øvelse: {{name}}',
+  'workout.replaceExerciseWarning':
+    'Lagre de registrerte settene i historikken eller forkast dem før du bytter øvelse.',
+  'workout.saveAndReplace': 'Lagre og bytt',
+  'workout.discardAndReplace': 'Forkast og bytt',
   'entry.copyPrevious': 'Kopier forrige sett',
   'entry.applyIncomplete': 'Bruk for ufullførte sett',
   'entry.apply': 'Bruk',

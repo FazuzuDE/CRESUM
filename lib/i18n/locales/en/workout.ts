@@ -1,4 +1,10 @@
 export default {
+  'workout.replaceExercise': 'Replace exercise',
+  'workout.originalExercise': 'Original exercise: {{name}}',
+  'workout.replaceExerciseWarning':
+    'Save the entered sets to History or discard them before switching.',
+  'workout.saveAndReplace': 'Save and replace',
+  'workout.discardAndReplace': 'Discard and replace',
   'entry.copyPrevious': 'Copy previous set',
   'entry.applyIncomplete': 'Apply to incomplete sets',
   'entry.apply': 'Apply',

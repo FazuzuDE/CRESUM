@@ -28,6 +28,16 @@ protocol v3, the app restores set types from the cloud and retries previously
 blocked uploads with their original operation IDs. Older clients can still
 sync unclassified history and must update when a response contains typed sets.
 
+## Temporary exercise alternatives
+
+During a template or program workout, the user can temporarily replace an
+ungrouped strength exercise that has remaining sets with a compatible, exact
+Library variant. The saved program and its schedule are independent of this
+choice. Current and original exercise identities are distinct, and the user
+can return to the original from the same picker. Show V7 choices when the
+current exercise has logged work. History credits sets to the exercise under
+which they were performed. See [temporary exercise alternatives](COMPETITIVE_ROADMAP.md#p1--temporary-exercise-alternatives).
+
 ## Supersets in active workouts
 
 In Workout, choose two individual strength exercises in the order they should

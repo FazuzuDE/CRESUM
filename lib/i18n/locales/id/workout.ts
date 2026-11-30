@@ -1,4 +1,10 @@
 export default {
+  'workout.replaceExercise': 'Ganti latihan',
+  'workout.originalExercise': 'Latihan awal: {{name}}',
+  'workout.replaceExerciseWarning':
+    'Simpan set yang telah dimasukkan ke riwayat atau buang sebelum mengganti latihan.',
+  'workout.saveAndReplace': 'Simpan dan ganti',
+  'workout.discardAndReplace': 'Buang dan ganti',
   'entry.copyPrevious': 'Salin set sebelumnya',
   'entry.applyIncomplete': 'Terapkan ke set yang belum selesai',
   'entry.apply': 'Terapkan',

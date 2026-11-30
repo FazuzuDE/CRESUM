@@ -1744,6 +1744,21 @@ function AppContent({
                       ? store.saveExerciseRest(sessionId, exerciseId, seconds)
                       : Promise.resolve(false)
                   }
+                  replaceExercise={(
+                    sessionId,
+                    exerciseId,
+                    candidateId,
+                    choice,
+                  ) =>
+                    localDataAccess.isReady()
+                      ? store.replaceExercise(
+                          sessionId,
+                          exerciseId,
+                          candidateId,
+                          choice,
+                        )
+                      : Promise.resolve(false)
+                  }
                   removeExercises={(id, exerciseIds, save) =>
                     store.removeExercises(id, exerciseIds, save)
                   }

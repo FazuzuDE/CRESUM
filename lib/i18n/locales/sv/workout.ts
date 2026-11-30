@@ -1,4 +1,10 @@
 export default {
+  'workout.replaceExercise': 'Byt övning',
+  'workout.originalExercise': 'Ursprunglig övning: {{name}}',
+  'workout.replaceExerciseWarning':
+    'Spara de inmatade seten i historiken eller kasta dem innan du byter övning.',
+  'workout.saveAndReplace': 'Spara och byt',
+  'workout.discardAndReplace': 'Kasta och byt',
   'entry.copyPrevious': 'Kopiera föregående set',
   'entry.applyIncomplete': 'Använd för oavslutade set',
   'entry.apply': 'Använd',

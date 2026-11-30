@@ -1,4 +1,10 @@
 export default {
+  'workout.replaceExercise': 'استبدال التمرين',
+  'workout.originalExercise': 'التمرين الأصلي: {{name}}',
+  'workout.replaceExerciseWarning':
+    'احفظ المجموعات المدخلة في السجل أو تجاهلها قبل تبديل التمرين.',
+  'workout.saveAndReplace': 'حفظ واستبدال',
+  'workout.discardAndReplace': 'تجاهل واستبدال',
   'entry.copyPrevious': 'نسخ المجموعة السابقة',
   'entry.applyIncomplete': 'تطبيق على المجموعات غير المكتملة',
   'entry.apply': 'تطبيق',

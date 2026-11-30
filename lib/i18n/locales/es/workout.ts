@@ -1,4 +1,10 @@
 export default {
+  'workout.replaceExercise': 'Sustituir ejercicio',
+  'workout.originalExercise': 'Ejercicio original: {{name}}',
+  'workout.replaceExerciseWarning':
+    'Guarda las series introducidas en el historial o descártalas antes de cambiar de ejercicio.',
+  'workout.saveAndReplace': 'Guardar y sustituir',
+  'workout.discardAndReplace': 'Descartar y sustituir',
   'entry.copyPrevious': 'Copiar la serie anterior',
   'entry.applyIncomplete': 'Aplicar a las series pendientes',
   'entry.apply': 'Aplicar',
