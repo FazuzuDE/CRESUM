@@ -65,3 +65,27 @@ it('keeps GHD knee flexion distinct from back extensions and standing curls', ()
   expect(frames).not.toContain(null);
   expect(new Set(frames).size).toBe(4);
 });
+
+it.each([
+  'обратные скручивания',
+  'обратное скручивание',
+  'обратных скручиваний',
+  'обратные скручивания на GHD',
+  'обратное скручивание на ГХД',
+  'глют хэм рэйз',
+])('finds GHD by the Russian search-only phrase %s', (query) => {
+  expect(
+    searchLocalizedExercises({ query }, 'ru').map((item) => item.id),
+  ).toContain(id);
+  expect(findExercise(id)?.primaryMuscles).toEqual(['hamstrings']);
+});
+
+it('does not replace cable crunch or machine crunch in precise searches', () => {
+  expect(
+    searchLocalizedExercises({ query: 'скручивания на пресс сидя' }, 'ru')[0]
+      ?.id,
+  ).toBe('seated-abdominal-crunch');
+  expect(searchLocalizedExercises({ query: 'cable crunch' }, 'en')[0]?.id).toBe(
+    'cable-crunch',
+  );
+});
