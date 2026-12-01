@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'vertical-leg-press': ['ดันขาแนวตั้ง', 'นอนดันขาแนวตั้ง', 'vertical leg press'],
     'stair-climbing': [
       'เครื่องขึ้นบันได',
       'เครื่องบันไดหมุน',
@@ -339,6 +340,7 @@ export default {
     ],
   },
   equipment: {
+    'vertical-leg-press-machine': ['เครื่องดันขาแนวตั้ง', 'เครื่องเลกเพรสรางแนวตั้ง'],
     'stair-climber': ['เครื่องขึ้นบันได', 'เครื่องบันไดหมุน', 'สแตร์ไคลม์เบอร์'],
     'rowing-machine': ['เครื่องกรรเชียงบก', 'เครื่องพายเรือ', 'พายเรือในร่ม'],
     'treadmill-machine': ['ลู่วิ่งไฟฟ้า'],

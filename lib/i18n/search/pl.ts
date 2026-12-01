@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'vertical-leg-press': [
+      'pionowa suwnica na nogi',
+      'wyciskanie nogami na pionowej suwnicy',
+      'wyciskanie nogami pionowo',
+    ],
     'stair-climbing': [
       'schody treningowe',
       'schody na siłowni',
@@ -249,6 +254,10 @@ export default {
     ],
   },
   equipment: {
+    'vertical-leg-press-machine': [
+      'pionowa suwnica do nóg',
+      'maszyna leg press pionowa',
+    ],
     'stair-climber': [
       'schody treningowe',
       'schody na siłowni',

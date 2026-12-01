@@ -1,4 +1,13 @@
 export default {
+  'guide.vertical-leg-press.scope': 'Vertikal benpress',
+  'guide.vertical-leg-press.setup.0':
+    'Ställ in säkerhetsstoppen enligt maskinens instruktioner. Lägg dig under släden med stöd för rygg och bäcken, och placera båda fötterna plant på plattan.',
+  'guide.vertical-leg-press.movement.0':
+    'Ta upp belastningen innan du frigör släden. Böj knäna i tårnas riktning och sänk bara så långt att bäckenet ligger kvar mot stödet. Pressa upp med båda fötterna och lås släden innan du flyttar fötterna.',
+  'guide.vertical-leg-press.checks.0':
+    'Andas in när släden sänks och ut när du pressar upp.',
+  'guide.vertical-leg-press.mistakes.0':
+    'Lyft inte bäckenet, låt inte knäna falla inåt, räta inte ut dem ryckigt och flytta inte fötterna förrän släden är låst.',
   'guide.stair-climbing.scope': 'Trappträning i trappmaskin',
   'guide.stair-climbing.setup.0':
     'Håll i räckena när du kliver på. Hitta stoppknappen och börja i låg takt.',

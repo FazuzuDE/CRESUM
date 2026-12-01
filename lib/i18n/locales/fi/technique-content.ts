@@ -1,4 +1,13 @@
 export default {
+  'guide.vertical-leg-press.scope': 'Pystysuora jalkaprässi',
+  'guide.vertical-leg-press.setup.0':
+    'Säädä turvarajoittimet ohjeen mukaan. Asetu selinmakuulle kelkan alle, tue selkä ja lantio ja aseta molemmat jalat kokonaan levylle.',
+  'guide.vertical-leg-press.movement.0':
+    'Ota kuorma vastaan ennen kelkan vapauttamista. Koukista polvia varpaiden suuntaisesti ja laske vain niin alas, että lantio pysyy tukea vasten. Paina ylös molemmilla jaloilla ja lukitse kelkka ennen jalkojen irrottamista.',
+  'guide.vertical-leg-press.checks.0':
+    'Hengitä sisään kelkan laskiessa ja ulos työntäessäsi.',
+  'guide.vertical-leg-press.mistakes.0':
+    'Älä nosta lantiota, päästä polvia sisäänpäin, ojenna niitä nykäisten tai irrota jalkoja ennen kelkan lukitusta.',
   'guide.stair-climbing.scope': 'Porraskävely porraslaitteella',
   'guide.stair-climbing.setup.0':
     'Pidä kaiteista kiinni noustessasi laitteelle. Etsi pysäytyspainike ja aloita hitaasti.',

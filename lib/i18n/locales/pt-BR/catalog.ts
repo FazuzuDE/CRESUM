@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.vertical-leg-press': 'Leg press vertical',
+  'catalog.equipment.vertical-leg-press-machine':
+    'Máquina de leg press vertical',
   'catalog.exercise.stair-climbing': 'Subida na escada ergométrica',
   'catalog.equipment.stair-climber': 'Máquina de escada rolante',
   'catalog.exercise.indoor-rowing': 'Remo no ergômetro',

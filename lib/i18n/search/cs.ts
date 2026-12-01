@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'vertical-leg-press': [
+      'svislý leg press',
+      'vertikální tlak nohama',
+      'vertikální leg press vleže',
+    ],
     'stair-climbing': [
       'schodový trenažér',
       'schody na kardio',
@@ -287,6 +292,10 @@ export default {
     ],
   },
   equipment: {
+    'vertical-leg-press-machine': [
+      'svislý stroj pro tlak nohama',
+      'vertikální legpressový stroj',
+    ],
     'stair-climber': [
       'schodový trenažér',
       'schody na kardio',

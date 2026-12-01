@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.vertical-leg-press': 'Vertikal benpress',
+  'catalog.equipment.vertical-leg-press-machine': 'Vertikal benpressmaskin',
   'catalog.exercise.stair-climbing': 'Trappträning i trappmaskin',
   'catalog.equipment.stair-climber': 'Maskin med roterande trappa',
   'catalog.exercise.indoor-rowing': 'Rodd på roddmaskin',

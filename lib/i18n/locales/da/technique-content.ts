@@ -1,4 +1,13 @@
 export default {
+  'guide.vertical-leg-press.scope': 'Lodret benpres',
+  'guide.vertical-leg-press.setup.0':
+    'Indstil sikkerhedsstoppene efter maskinens vejledning. Læg dig under slæden med støtte til ryg og bækken, og sæt begge fødder fladt på pladen.',
+  'guide.vertical-leg-press.movement.0':
+    'Hold belastningen, før du låser slæden op. Bøj knæene i tæernes retning, og sænk kun så langt, at bækkenet bliver mod støtten. Pres op med begge fødder, og lås slæden, før du fjerner fødderne.',
+  'guide.vertical-leg-press.checks.0':
+    'Træk vejret ind på vej ned og pust ud, når du presser op.',
+  'guide.vertical-leg-press.mistakes.0':
+    'Løft ikke bækkenet, lad ikke knæene falde ind, stræk dem ikke med et ryk, og fjern ikke fødderne, før slæden er låst.',
   'guide.stair-climbing.scope': 'Trappetræning på maskine',
   'guide.stair-climbing.setup.0':
     'Hold i gelænderet, når du går på maskinen. Find stopknappen og start i lavt tempo.',

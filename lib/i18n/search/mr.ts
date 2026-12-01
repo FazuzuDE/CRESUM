@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'vertical-leg-press': [
+      'उभ्या दिशेतील लेग प्रेस',
+      'झोपून व्हर्टिकल लेग प्रेस',
+      'सरळ वर लेग प्रेस',
+    ],
     'stair-climbing': [
       'स्टेअर क्लाइंबर',
       'जिना मशीन',
@@ -361,6 +366,10 @@ export default {
     ],
   },
   equipment: {
+    'vertical-leg-press-machine': [
+      'उभ्या रेलचे लेग प्रेस यंत्र',
+      'व्हर्टिकल लेग प्रेस उपकरण',
+    ],
     'stair-climber': ['स्टेअर क्लाइंबर', 'जिना मशीन', 'स्टेअरमास्टर'],
     'rowing-machine': ['रोइंग मशीन', 'इनडोअर रोइंग', 'रोइंग एर्गोमीटर'],
     'treadmill-machine': ['ट्रेडमिल'],

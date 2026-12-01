@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'vertical-leg-press': [
+      'vertikal benpres',
+      'liggende lodret benpres',
+      'vertikal leg press',
+    ],
     'stair-climbing': [
       'trappemaskine',
       'trappetræner',
@@ -435,6 +440,10 @@ export default {
     ],
   },
   equipment: {
+    'vertical-leg-press-machine': [
+      'benpresmaskine med lodrette skinner',
+      'vertikal benpresmaskine',
+    ],
     'stair-climber': ['trappemaskine', 'trappetræner', 'stairmaster træning'],
     'rowing-machine': ['romaskine', 'romaskiner', 'indendørs roning'],
     'treadmill-machine': ['Løbebånd'],

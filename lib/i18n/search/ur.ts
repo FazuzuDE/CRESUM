@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'vertical-leg-press': [
+      'ورٹیکل لیگ پریس',
+      'لیٹ کر عمودی لیگ پریس',
+      'ٹانگوں کا عمودی پریس',
+    ],
     'stair-climbing': [
       'سیڑھی مشین',
       'اسٹیئر کلائمبر',
@@ -467,6 +472,10 @@ export default {
     ],
   },
   equipment: {
+    'vertical-leg-press-machine': [
+      'ورٹیکل لیگ پریس مشین',
+      'عمودی لیگ پریس کا آلہ',
+    ],
     'stair-climber': ['سیڑھی مشین', 'اسٹیئر کلائمبر', 'اسٹیئر ماسٹر'],
     'rowing-machine': ['روئنگ مشین', 'انڈور روئنگ', 'روئنگ ارگومیٹر'],
     'treadmill-machine': ['ٹریڈمل'],

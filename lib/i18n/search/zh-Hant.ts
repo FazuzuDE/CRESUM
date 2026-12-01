@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'vertical-leg-press': ['垂直腿舉', '仰臥垂直腿推', '直上直下腿推'],
     'stair-climbing': [
       '樓梯機',
       '登階機',
@@ -213,6 +214,7 @@ export default {
     'lying-barbell-triceps-extension': ['躺姿槓鈴三頭伸展', '槓鈴碎顱者'],
   },
   equipment: {
+    'vertical-leg-press-machine': ['垂直腿舉機', '直軌腿推機'],
     'stair-climber': ['樓梯機', '登階機', '健身房爬樓梯'],
     'rowing-machine': ['划船機', '室內划船', '划船測功儀'],
     'treadmill-machine': ['跑步機'],

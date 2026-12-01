@@ -1,4 +1,13 @@
 export default {
+  'guide.vertical-leg-press.scope': 'Vertikální leg press',
+  'guide.vertical-leg-press.setup.0':
+    'Nastav bezpečnostní dorazy podle návodu. Lehni si pod saně, opři záda i pánev a polož obě chodidla naplocho na desku.',
+  'guide.vertical-leg-press.movement.0':
+    'Převezmi zátěž a odjisti saně. Pokrčuj kolena ve směru špiček a spouštěj jen tak hluboko, aby pánev zůstala opřená. Zatlač oběma chodidly vzhůru a zajisti saně, než chodidla sundáš.',
+  'guide.vertical-leg-press.checks.0':
+    'Při návratu desky se nadechni, při vytlačování vydechni.',
+  'guide.vertical-leg-press.mistakes.0':
+    'Nezvedej pánev, nevtáčej kolena, nepropínej je prudce a nesundávej chodidla před zajištěním saní.',
   'guide.stair-climbing.scope': 'Výstup po schodech na trenažéru',
   'guide.stair-climbing.setup.0':
     'Při nastupování se drž madel. Najdi tlačítko zastavení a začni v pomalém tempu.',

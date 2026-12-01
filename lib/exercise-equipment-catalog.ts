@@ -64,6 +64,7 @@ export function defaultExerciseEquipment(exerciseId: string): string[] {
     exercise.equipment.includes('elliptical-cross-trainer') ||
     exercise.equipment.includes('treadmill-machine') ||
     exercise.equipment.includes('rowing-machine') ||
+    exercise.equipment.includes('vertical-leg-press-machine') ||
     exercise.equipment.includes('stair-climber') ||
     exercise.equipment.includes('lateral-raise-machine')
       ? exercise.equipment.filter((id) => id !== 'machine')

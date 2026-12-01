@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'vertical-leg-press': [
+      'leg press vertical',
+      'prensa vertical de pernas',
+      'prensa de pernas vertical deitado',
+    ],
     'stair-climbing': [
       'máquina de escadas',
       'escadas na máquina',
@@ -290,6 +295,10 @@ export default {
     ],
   },
   equipment: {
+    'vertical-leg-press-machine': [
+      'máquina de leg press vertical',
+      'prensa com guias verticais',
+    ],
     'stair-climber': [
       'máquina de escadas',
       'escadas na máquina',

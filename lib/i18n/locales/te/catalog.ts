@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.vertical-leg-press': 'వర్టికల్ లెగ్ ప్రెస్',
+  'catalog.equipment.vertical-leg-press-machine': 'వర్టికల్ లెగ్ ప్రెస్ యంత్రం',
   'catalog.exercise.stair-climbing': 'మెట్లు ఎక్కే యంత్రంపై వ్యాయామం',
   'catalog.equipment.stair-climber': 'తిరిగే మెట్ల యంత్రం',
   'catalog.exercise.indoor-rowing': 'రోయింగ్ మెషీన్ వ్యాయామం',

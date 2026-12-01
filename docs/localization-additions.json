@@ -3282,5 +3282,93 @@
     "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'stairmaster-owner-guide'/ObjectLiteralExpression",
     "kind": "bibliography",
     "reason": "Original citation title or publisher."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 30,
+    "text": "Vertical Leg Press",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical vertical leg-press catalog or technique text localized in all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 34,
+    "text": "vertical-leg-press-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "canonical",
+    "reason": "Canonical vertical leg-press catalog or technique text localized in all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 36,
+    "text": "Vertical leg press machine",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical vertical leg-press catalog or technique text localized in all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 128,
+    "text": "Vertical Leg Press",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'vertical-leg-press'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical vertical leg-press catalog or technique text localized in all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 130,
+    "text": "Set the safety stops as directed. Lie beneath the sled with your back and pelvis supported, and place both feet flat on the platform.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'vertical-leg-press'",
+    "kind": "canonical",
+    "reason": "Canonical vertical leg-press catalog or technique text localized in all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 133,
+    "text": "Support the sled before releasing its catches. Bend your knees in line with your toes and lower only while your pelvis stays supported. Press up through both feet and lock the sled before removing them.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'vertical-leg-press'",
+    "kind": "canonical",
+    "reason": "Canonical vertical leg-press catalog or technique text localized in all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 135,
+    "text": "Inhale as the sled comes down and exhale as you press it up.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'vertical-leg-press'",
+    "kind": "canonical",
+    "reason": "Canonical vertical leg-press catalog or technique text localized in all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 137,
+    "text": "Do not lift your pelvis, let your knees cave in, snap them straight, or remove your feet before the sled is locked.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'vertical-leg-press'",
+    "kind": "canonical",
+    "reason": "Canonical vertical leg-press catalog or technique text localized in all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 139,
+    "text": "titan-vertical-leg-press-manual",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'vertical-leg-press'",
+    "kind": "canonical",
+    "reason": "Canonical vertical leg-press catalog or technique text localized in all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 3,
+    "text": "Titan Fitness",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'titan-vertical-leg-press-manual'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Manufacturer reference for the vertical leg press."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 4,
+    "text": "Vertical Leg Press owner’s manual",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'titan-vertical-leg-press-manual'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Manufacturer reference for the vertical leg press."
   }
 ]

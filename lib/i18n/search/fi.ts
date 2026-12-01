@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'vertical-leg-press': [
+      'pystyjalkaprässi',
+      'jalkaprässi pystysuoraan',
+      'vertikaalinen jalkaprässi',
+    ],
     'stair-climbing': [
       'porraslaite',
       'porraskone',
@@ -429,6 +434,10 @@ export default {
     ],
   },
   equipment: {
+    'vertical-leg-press-machine': [
+      'pystyjalkaprässilaite',
+      'jalkaprässi pystykiskoilla',
+    ],
     'stair-climber': ['porraslaite', 'porraskone', 'stairmaster treeni'],
     'rowing-machine': ['soutulaite', 'ergometrisoutu', 'soutulaitetreeni'],
     'treadmill-machine': ['Juoksumatto'],

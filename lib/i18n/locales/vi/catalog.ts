@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.vertical-leg-press': 'Đạp đùi thẳng đứng',
+  'catalog.equipment.vertical-leg-press-machine': 'Máy đạp đùi thẳng đứng',
   'catalog.exercise.stair-climbing': 'Leo cầu thang bằng máy',
   'catalog.equipment.stair-climber': 'Máy cầu thang xoay',
   'catalog.exercise.indoor-rowing': 'Chèo trên máy chèo thuyền',

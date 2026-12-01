@@ -1,4 +1,13 @@
 export default {
+  'guide.vertical-leg-press.scope': 'Leg press vertikal',
+  'guide.vertical-leg-press.setup.0':
+    'Atur pembatas pengaman sesuai petunjuk. Berbaring di bawah kereta dengan punggung dan panggul disangga, lalu tempelkan kedua telapak kaki pada platform.',
+  'guide.vertical-leg-press.movement.0':
+    'Tahan beban sebelum melepas kunci. Tekuk lutut searah jari kaki dan turunkan platform hanya selama panggul tetap menempel pada bantalan. Dorong ke atas dengan kedua kaki dan kunci kembali kereta sebelum menarik kaki.',
+  'guide.vertical-leg-press.checks.0':
+    'Tarik napas saat platform turun, lalu hembuskan saat mendorongnya naik.',
+  'guide.vertical-leg-press.mistakes.0':
+    'Jangan angkat panggul, biarkan lutut masuk ke dalam, luruskan lutut mendadak, atau lepaskan kaki sebelum kereta terkunci.',
   'guide.stair-climbing.scope': 'Naik Tangga dengan Mesin Kardio',
   'guide.stair-climbing.setup.0':
     'Pegang rel saat naik. Temukan tombol berhenti dan mulai dengan laju rendah.',

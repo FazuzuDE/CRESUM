@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.vertical-leg-press': 'Leg press verticale',
+  'catalog.equipment.vertical-leg-press-machine':
+    'Macchina leg press verticale',
   'catalog.exercise.stair-climbing': 'Salita sulla macchina a scale',
   'catalog.equipment.stair-climber': 'Scala rotante da palestra',
   'catalog.exercise.indoor-rowing': 'Vogatore indoor',

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'vertical-leg-press': [
+      'pressa verticale per gambe',
+      'pressa per gambe verticale',
+      'leg press verticale da sdraiati',
+    ],
     'stair-climbing': [
       'macchina a scale',
       'salita su scala rotante',
@@ -230,6 +235,10 @@ export default {
     ],
   },
   equipment: {
+    'vertical-leg-press-machine': [
+      'pressa a guide verticali',
+      'attrezzo leg press verticale',
+    ],
     'stair-climber': [
       'macchina a scale',
       'salita su scala rotante',

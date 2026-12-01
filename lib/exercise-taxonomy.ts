@@ -33,6 +33,7 @@ export const equipmentTaxonomy = [
   { id: 'elliptical-cross-trainer', label: 'Elliptical Cross-Trainer' },
   { id: 'treadmill-machine', label: 'Treadmill' },
   { id: 'rowing-machine', label: 'Rowing Machine' },
+  { id: 'vertical-leg-press-machine', label: 'Vertical leg press machine' },
   { id: 'stair-climber', label: 'Revolving Stair Climber' },
   { id: 'pull-up-bar', label: 'Pull-Up Bar' },
   { id: 'preacher-curl-bench', label: 'Preacher Curl Bench' },

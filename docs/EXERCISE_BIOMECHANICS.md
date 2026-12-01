@@ -305,3 +305,18 @@ adjacent treads. The existing cardio timer records duration, not floors,
 steps, pace or height.
 
 Reference: [Core Health & Fitness: StairMaster 4G Owner’s Manual](https://corehandf.my.site.com/support/s/article/StairMaster-4G-Owner-s-Manual).
+
+## Vertical leg press (inverted sled)
+
+- Stable exercise ID: `vertical-leg-press`; equipment: `vertical-leg-press-machine`.
+- Distinct from the existing angled leg press: the sled moves in vertical
+  guides while the athlete lies underneath with back and pelvis supported.
+- Working groups: quadriceps and gluteals receive the primary roles; adductors
+  are secondary. No model-specific muscle-load percentages are inferred.
+- Technique: find the stops before loading, keep the full foot planted, keep
+  knees in line with toes and limit depth before the pelvis lifts. Engage the
+  stops before taking the feet off the sled.
+- Equipment reference: [Titan Fitness vertical leg press manual](https://support.titan.fitness/hc/en-us/articles/4906771278477-Vertical-Leg-Press).
+- Four reviewed phases come from native 1774 × 887 diptychs cropped to
+  887 × 887 without resampling. The CRESUM wordmark is a separate vector layer
+  on the fixed dark shroud. Physical iOS and Android acceptance are not implied.

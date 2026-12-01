@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.vertical-leg-press': 'व्हर्टिकल लेग प्रेस',
+  'catalog.equipment.vertical-leg-press-machine': 'व्हर्टिकल लेग प्रेस मशीन',
   'catalog.exercise.stair-climbing': 'जिना चढण्याच्या मशीनवर व्यायाम',
   'catalog.equipment.stair-climber': 'फिरत्या पायऱ्यांचे मशीन',
   'catalog.exercise.indoor-rowing': 'रोइंग मशीनवर व्यायाम',

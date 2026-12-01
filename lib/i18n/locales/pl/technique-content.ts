@@ -1,4 +1,13 @@
 export default {
+  'guide.vertical-leg-press.scope': 'Pionowe wyciskanie nogami',
+  'guide.vertical-leg-press.setup.0':
+    'Ustaw ograniczniki bezpieczeństwa zgodnie z instrukcją. Połóż się pod wózkiem, oprzyj plecy i miednicę, a całe stopy postaw na platformie.',
+  'guide.vertical-leg-press.movement.0':
+    'Przejmij obciążenie przed odblokowaniem wózka. Zginaj kolana w kierunku palców i opuszczaj platformę tylko tak nisko, jak pozwala na to stabilne podparcie miednicy. Wypchnij platformę obiema nogami i zablokuj wózek, zanim zdejmiesz stopy.',
+  'guide.vertical-leg-press.checks.0':
+    'Zrób wdech przy opuszczaniu platformy i wydech przy wypychaniu.',
+  'guide.vertical-leg-press.mistakes.0':
+    'Nie odrywaj miednicy, nie kieruj kolan do środka ani nie prostuj ich gwałtownie. Nie zdejmuj stóp przed zablokowaniem wózka.',
   'guide.stair-climbing.scope': 'Wchodzenie po schodach na maszynie',
   'guide.stair-climbing.setup.0':
     'Wchodząc, trzymaj poręcze. Znajdź przycisk zatrzymania i zacznij w wolnym tempie.',

@@ -1,4 +1,13 @@
 export default {
+  'guide.vertical-leg-press.scope': 'Prensa de pernas vertical',
+  'guide.vertical-leg-press.setup.0':
+    'Regula os batentes de segurança segundo o manual. Deita-te sob o carro com as costas e a bacia apoiadas e pousa ambos os pés por inteiro na plataforma.',
+  'guide.vertical-leg-press.movement.0':
+    'Suporta a carga antes de destrancar o carro. Flete os joelhos na direção dos dedos dos pés e desce só enquanto a bacia se mantém apoiada. Empurra com os dois pés e tranca o carro antes de retirar os pés.',
+  'guide.vertical-leg-press.checks.0':
+    'Inspira ao baixar a plataforma e expira ao empurrá-la.',
+  'guide.vertical-leg-press.mistakes.0':
+    'Não levantes a bacia, não deixes os joelhos cair para dentro nem os estendas de repente. Retira os pés só com o carro trancado.',
   'guide.stair-climbing.scope': 'Subida de escadas na máquina',
   'guide.stair-climbing.setup.0':
     'Segura os corrimãos ao subir. Localiza o botão de paragem e começa devagar.',

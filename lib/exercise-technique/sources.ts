@@ -1,4 +1,10 @@
 export const techniqueSources = {
+  'titan-vertical-leg-press-manual': {
+    publisher: 'Titan Fitness',
+    title: 'Vertical Leg Press owner’s manual',
+    url: 'https://support.titan.fitness/hc/en-us/articles/4906771278477-Vertical-Leg-Press',
+    checkedOn: '2026-12-01',
+  },
   'stairmaster-owner-guide': {
     publisher: 'Core Health & Fitness',
     title: 'StairMaster 4G Owner’s Manual',

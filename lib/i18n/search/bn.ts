@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'vertical-leg-press': [
+      'উল্লম্ব লেগ প্রেস',
+      'শুয়ে ভার্টিক্যাল লেগ প্রেস',
+      'খাড়া লেগ প্রেস',
+    ],
     'stair-climbing': [
       'স্টেয়ার ক্লাইম্বার',
       'সিঁড়ি মেশিন',
@@ -373,6 +378,10 @@ export default {
     ],
   },
   equipment: {
+    'vertical-leg-press-machine': [
+      'উল্লম্ব লেগ প্রেস যন্ত্র',
+      'উল্লম্ব রেলের লেগ প্রেস মেশিন',
+    ],
     'stair-climber': ['স্টেয়ার ক্লাইম্বার', 'সিঁড়ি মেশিন', 'স্টেয়ারমাস্টার'],
     'rowing-machine': ['রোয়িং মেশিন', 'ইনডোর রোয়িং', 'রোয়িং এরগোমিটার'],
     'treadmill-machine': ['ট্রেডমিল'],

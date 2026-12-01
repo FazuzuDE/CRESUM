@@ -1,4 +1,13 @@
 export default {
+  'guide.vertical-leg-press.scope': 'Prensa vertical de piernas',
+  'guide.vertical-leg-press.setup.0':
+    'Ajusta los topes de seguridad según el manual. Túmbate bajo el carro, con espalda y pelvis apoyadas, y apoya las plantas de ambos pies en la plataforma.',
+  'guide.vertical-leg-press.movement.0':
+    'Sostén la carga antes de desbloquear el carro. Flexiona las rodillas en la dirección de los pies y baja solo mientras la pelvis sigue apoyada. Empuja hacia arriba con ambos pies y bloquea el carro antes de retirarlos.',
+  'guide.vertical-leg-press.checks.0':
+    'Inhala al bajar la plataforma y exhala al empujar.',
+  'guide.vertical-leg-press.mistakes.0':
+    'No levantes la pelvis, no metas las rodillas hacia dentro ni las estires de golpe. No retires los pies antes de bloquear el carro.',
   'guide.stair-climbing.scope': 'Subida en máquina de escaleras',
   'guide.stair-climbing.setup.0':
     'Sujeta las barras al subir. Localiza el botón de parada y empieza a ritmo bajo.',

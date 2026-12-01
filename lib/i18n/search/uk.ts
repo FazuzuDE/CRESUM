@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'vertical-leg-press': [
+      'вертикальні жими ногами',
+      'жим ногами вертикально',
+      'жим ногами лежачи вгору',
+    ],
     'stair-climbing': [
       'сходи в залі',
       'тренажер сходи',
@@ -322,6 +327,10 @@ export default {
     ],
   },
   equipment: {
+    'vertical-leg-press-machine': [
+      'вертикальна платформа для жиму ногами',
+      'вертикальний тренажер для жиму ногами',
+    ],
     'stair-climber': [
       'сходи в залі',
       'тренажер сходи',

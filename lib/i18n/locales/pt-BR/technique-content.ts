@@ -1,4 +1,13 @@
 export default {
+  'guide.vertical-leg-press.scope': 'Leg press vertical',
+  'guide.vertical-leg-press.setup.0':
+    'Ajuste os batentes de segurança conforme o manual. Deite-se sob o carrinho com as costas e a pelve apoiadas e coloque ambos os pés inteiros na plataforma.',
+  'guide.vertical-leg-press.movement.0':
+    'Sustente a carga antes de destravar o carrinho. Flexione os joelhos na direção dos dedos dos pés e desça só enquanto a pelve continuar apoiada. Empurre com os dois pés e trave o carrinho antes de retirá-los.',
+  'guide.vertical-leg-press.checks.0':
+    'Inspire ao baixar a plataforma e expire ao empurrá-la.',
+  'guide.vertical-leg-press.mistakes.0':
+    'Não tire a pelve do apoio, não deixe os joelhos fecharem nem os estenda com um tranco. Só retire os pés com o carrinho travado.',
   'guide.stair-climbing.scope': 'Subida na escada ergométrica',
   'guide.stair-climbing.setup.0':
     'Segure os corrimãos ao subir. Localize o botão de parada e comece devagar.',

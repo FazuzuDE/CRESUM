@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.vertical-leg-press': 'เลกเพรสแนวตั้ง',
+  'catalog.equipment.vertical-leg-press-machine': 'เครื่องเลกเพรสแนวตั้ง',
   'catalog.exercise.stair-climbing': 'ออกกำลังบนเครื่องเดินขึ้นบันได',
   'catalog.equipment.stair-climber': 'เครื่องบันไดหมุนออกกำลัง',
   'catalog.exercise.indoor-rowing': 'พายเรือด้วยเครื่องกรรเชียง',

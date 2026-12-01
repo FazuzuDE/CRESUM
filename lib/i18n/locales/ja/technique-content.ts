@@ -1,4 +1,13 @@
 export default {
+  'guide.vertical-leg-press.scope': '縦型レッグプレス',
+  'guide.vertical-leg-press.setup.0':
+    '説明書に従って安全ストッパーを調整する。スレッドの下に仰向けになり、背中と骨盤を支え、両足裏全体をプレートに置く。',
+  'guide.vertical-leg-press.movement.0':
+    '荷重を受けてからスレッドのロックを外す。膝をつま先の方向に曲げ、骨盤が浮かない範囲で下ろす。両足で上に押し、足を外す前にスレッドをロックする。',
+  'guide.vertical-leg-press.checks.0':
+    '下ろすときに吸い、押し上げるときに吐く。',
+  'guide.vertical-leg-press.mistakes.0':
+    '骨盤を浮かせたり、膝を内側に入れたり、勢いよく膝を伸ばしたりしない。ロックを掛けるまで足を外さない。',
   'guide.stair-climbing.scope': 'ステアクライマーで階段昇り',
   'guide.stair-climbing.setup.0':
     '乗る際は手すりを持ちます。停止ボタンを確認し、低速で始めます。',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.vertical-leg-press': '垂直腿举',
+  'catalog.equipment.vertical-leg-press-machine': '垂直腿举机',
   'catalog.exercise.stair-climbing': '旋转楼梯机训练',
   'catalog.equipment.stair-climber': '旋转台阶训练机',
   'catalog.exercise.indoor-rowing': '划船机训练',

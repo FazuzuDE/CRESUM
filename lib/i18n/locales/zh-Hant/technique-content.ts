@@ -1,4 +1,12 @@
 export default {
+  'guide.vertical-leg-press.scope': '垂直腿推',
+  'guide.vertical-leg-press.setup.0':
+    '依器材說明調好安全限位。仰躺在滑架下方，背部和骨盆貼住靠墊，雙腳全腳掌踩穩踏板。',
+  'guide.vertical-leg-press.movement.0':
+    '先承托負荷再解除滑架鎖定。膝蓋朝腳尖方向彎曲，骨盆仍貼住靠墊時才繼續下降。雙腳向上推，移開腳前鎖好滑架。',
+  'guide.vertical-leg-press.checks.0': '踏板下降時吸氣，向上推時吐氣。',
+  'guide.vertical-leg-press.mistakes.0':
+    '不要抬起骨盆、讓膝蓋內夾或突然伸直膝蓋；滑架未鎖好前不要移開雙腳。',
   'guide.stair-climbing.scope': '旋轉樓梯機訓練',
   'guide.stair-climbing.setup.0': '上機時扶住扶手。找到停止按鈕，從低速開始。',
   'guide.stair-climbing.movement.0':

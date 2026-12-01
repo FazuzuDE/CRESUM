@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.vertical-leg-press': 'عمودی لیگ پریس',
+  'catalog.equipment.vertical-leg-press-machine': 'عمودی لیگ پریس مشین',
   'catalog.exercise.stair-climbing': 'سیڑھی چڑھنے والی مشین پر ورزش',
   'catalog.equipment.stair-climber': 'گھومتی سیڑھیوں کی مشین',
   'catalog.exercise.indoor-rowing': 'روئنگ مشین پر ورزش',

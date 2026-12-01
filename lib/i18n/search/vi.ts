@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'vertical-leg-press': [
+      'leg press thẳng đứng',
+      'đạp đùi dọc',
+      'nằm đạp đùi thẳng đứng',
+    ],
     'stair-climbing': [
       'máy leo cầu thang',
       'máy bước bậc thang',
@@ -403,6 +408,10 @@ export default {
     ],
   },
   equipment: {
+    'vertical-leg-press-machine': [
+      'máy leg press thẳng đứng',
+      'máy đạp đùi ray dọc',
+    ],
     'stair-climber': [
       'máy leo cầu thang',
       'máy bước bậc thang',

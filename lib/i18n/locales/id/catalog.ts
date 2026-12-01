@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.vertical-leg-press': 'Leg press vertikal',
+  'catalog.equipment.vertical-leg-press-machine': 'Mesin leg press vertikal',
   'catalog.exercise.stair-climbing': 'Naik Tangga dengan Mesin Kardio',
   'catalog.equipment.stair-climber': 'Mesin tangga berputar',
   'catalog.exercise.indoor-rowing': 'Mendayung dengan Mesin Kardio',

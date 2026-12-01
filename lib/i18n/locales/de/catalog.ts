@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.vertical-leg-press': 'Vertikale Beinpresse',
+  'catalog.equipment.vertical-leg-press-machine':
+    'Vertikale Beinpresse als Gerät',
   'catalog.exercise.stair-climbing': 'Training auf dem Treppensteiger',
   'catalog.equipment.stair-climber': 'Treppensteiger mit umlaufenden Stufen',
   'catalog.exercise.indoor-rowing': 'Rudern am Rudergerät',

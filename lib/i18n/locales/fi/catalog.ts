@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.vertical-leg-press': 'Pystysuora jalkaprässi',
+  'catalog.equipment.vertical-leg-press-machine': 'Pystysuora jalkaprässilaite',
   'catalog.exercise.stair-climbing': 'Porraskävely porraslaitteella',
   'catalog.equipment.stair-climber': 'Pyörivä porraslaite',
   'catalog.exercise.indoor-rowing': 'Soutu soutulaitteella',
