@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'treadmill-running': [
+      'correr na passadeira',
+      'corridas na passadeira',
+      'corrida em passadeira',
+      'treino de corrida na passadeira',
+      'trote na passadeira',
+    ],
     'elliptical-trainer': [
       'elíptica',
       'elípticas',
@@ -269,6 +276,7 @@ export default {
     ],
   },
   equipment: {
+    'treadmill-machine': ['Passadeira de corrida'],
     'elliptical-cross-trainer': ['elíptica', 'elípticas', 'bicicleta elíptica'],
     'pull-up-bar': ['Barra de elevações'],
     'preacher-curl-bench': [

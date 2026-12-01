@@ -105,7 +105,11 @@ it('restores rest after background suspension without replaying an old haptic', 
   }
 });
 
-it.each(['treadmill-walking', 'elliptical-trainer'] as const)(
+it.each([
+  'treadmill-walking',
+  'elliptical-trainer',
+  'treadmill-running',
+] as const)(
   'reads the %s countdown when remounted during a pending write',
   async (exerciseId) => {
     await AsyncStorage.removeItem(CARDIO_TIMERS_KEY);

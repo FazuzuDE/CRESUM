@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search-only aliases. They never change exercise identities or stored names.
   exercise: {
+    'treadmill-running': [
+      'ट्रेडमिल दौड़',
+      'ट्रेडमिल रनिंग',
+      'ट्रेडमिल जॉगिंग',
+      'ट्रेडमिल पर दौड़',
+      'ट्रेडमिल पर जॉग करना',
+    ],
     'elliptical-trainer': [
       'एलिप्टिकल मशीन',
       'एलिप्टिकल ट्रेनर',
@@ -341,6 +348,7 @@ export default {
   },
 
   equipment: {
+    'treadmill-machine': ['ट्रेडमिल'],
     'elliptical-cross-trainer': ['एलिप्टिकल मशीन', 'एलिप्टिकल ट्रेनर', 'क्रॉस ट्रेनर'],
     'pull-up-bar': ['पुल-अप बार'],
     'preacher-curl-bench': [

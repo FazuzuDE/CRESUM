@@ -1,4 +1,13 @@
 export default {
+  'guide.treadmill-running.scope': 'Lari di Treadmill',
+  'guide.treadmill-running.setup.0':
+    'Pasang klip pengaman pada pakaian sebelum mulai. Awali dengan berjalan dan tingkatkan kecepatan bertahap.',
+  'guide.treadmill-running.movement.0':
+    'Lari dekat bagian tengah sabuk sambil menghadap ke depan. Rilekskan siku dan langkahkan kaki secara alami tanpa memegang pegangan.',
+  'guide.treadmill-running.checks.0':
+    'Perlambat hingga berjalan, lalu hentikan sabuk sepenuhnya sebelum turun.',
+  'guide.treadmill-running.mistakes.0':
+    'Jangan melompat naik atau turun saat sabuk bergerak.',
   'guide.elliptical-trainer.scope': 'Latihan dengan Mesin Eliptikal',
   'guide.elliptical-trainer.setup.0':
     'Pegang gagang tetap saat naik ke pedal satu per satu. Pijakkan kedua kaki rata pada pedal.',

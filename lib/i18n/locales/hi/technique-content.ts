@@ -1,4 +1,12 @@
 export default {
+  'guide.treadmill-running.scope': 'ट्रेडमिल पर दौड़ना',
+  'guide.treadmill-running.setup.0':
+    'शुरू करने से पहले सेफ़्टी क्लिप कपड़ों पर लगाएँ। पहले पैदल चलें, फिर धीरे-धीरे रफ़्तार बढ़ाएँ।',
+  'guide.treadmill-running.movement.0':
+    'बेल्ट के बीच के पास आगे देखते हुए दौड़ें। कोहनियाँ ढीली रखें और रेल पकड़े बिना सहज कदम लें।',
+  'guide.treadmill-running.checks.0':
+    'रफ़्तार कम करके चलें, फिर उतरने से पहले बेल्ट पूरी रोकें।',
+  'guide.treadmill-running.mistakes.0': 'चलती बेल्ट पर या उससे न कूदें।',
   'guide.elliptical-trainer.scope': 'एलिप्टिकल मशीन पर कसरत',
   'guide.elliptical-trainer.setup.0':
     'स्थिर हैंडल पकड़कर एक-एक करके पैडल पर चढ़ें। दोनों पाँव पैडल पर पूरी तरह रखें।',

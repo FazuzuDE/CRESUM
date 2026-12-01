@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'treadmill-running': [
+      'springa på löpband',
+      'löpband löpning',
+      'jogga på löpband',
+      'löpbandspass löpning',
+      'löpningar på löpband',
+    ],
     'elliptical-trainer': [
       'crosstrainer',
       'crosstrainers',
@@ -338,6 +345,7 @@ export default {
     ],
   },
   equipment: {
+    'treadmill-machine': ['Löpband'],
     'elliptical-cross-trainer': [
       'crosstrainer',
       'crosstrainers',

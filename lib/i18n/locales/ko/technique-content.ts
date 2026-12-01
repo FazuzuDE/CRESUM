@@ -1,4 +1,13 @@
 export default {
+  'guide.treadmill-running.scope': '트레드밀 달리기',
+  'guide.treadmill-running.setup.0':
+    '시작하기 전에 안전 클립을 옷에 답니다. 걷기부터 시작하고 속도를 서서히 높입니다.',
+  'guide.treadmill-running.movement.0':
+    '벨트 중앙 부근에서 앞을 보고 달립니다. 팔꿈치 힘을 빼고 손잡이를 잡지 않은 채 자연스럽게 발을 디딥니다.',
+  'guide.treadmill-running.checks.0':
+    '걷는 속도로 줄이고 벨트를 완전히 멈춘 뒤 내립니다.',
+  'guide.treadmill-running.mistakes.0':
+    '움직이는 벨트에 뛰어오르거나 뛰어내리지 않습니다.',
   'guide.elliptical-trainer.scope': '일립티컬 운동',
   'guide.elliptical-trainer.setup.0':
     '고정 손잡이를 잡고 한 발씩 페달에 올라섭니다. 양 발바닥을 페달에 평평하게 댑니다.',

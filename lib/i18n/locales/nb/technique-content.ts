@@ -1,4 +1,13 @@
 export default {
+  'guide.treadmill-running.scope': 'Løping på tredemølle',
+  'guide.treadmill-running.setup.0':
+    'Fest sikkerhetsklemmen til klærne før du starter. Begynn å gå og øk farten gradvis.',
+  'guide.treadmill-running.movement.0':
+    'Løp nær midten av båndet med blikket framover. Hold albuene avslappet og steget naturlig uten å holde i håndtakene.',
+  'guide.treadmill-running.checks.0':
+    'Senk farten til gange og stans båndet før du går av.',
+  'guide.treadmill-running.mistakes.0':
+    'Ikke hopp av eller på mens båndet går.',
   'guide.elliptical-trainer.scope': 'Trening på ellipsemaskin',
   'guide.elliptical-trainer.setup.0':
     'Hold i de faste håndtakene når du trår opp på pedalene én av gangen. Legg begge føttene flatt på platene.',

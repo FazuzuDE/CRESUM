@@ -3026,5 +3026,85 @@
     "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'life-fitness-elliptical-safety'/ObjectLiteralExpression",
     "kind": "bibliography",
     "reason": "Original citation title or publisher."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 48,
+    "text": "Treadmill Running",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 52,
+    "text": "treadmill-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable equipment or source key, not shown as literal copy."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 61,
+    "text": "treadmill-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable equipment or source key, not shown as literal copy."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 34,
+    "text": "Treadmill",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 98,
+    "text": "Treadmill Running",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'treadmill-running'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 100,
+    "text": "Clip the safety tether to your clothing before starting. Begin with a walk and increase speed gradually.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'treadmill-running'",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 103,
+    "text": "Run near the middle of the belt, facing forward. Keep your elbows soft and use a natural stride without holding the rails.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'treadmill-running'",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 106,
+    "text": "Slow to a walk, then stop the belt completely before stepping off.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'treadmill-running'",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 108,
+    "text": "Do not jump on or off a moving belt.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'treadmill-running'",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 109,
+    "text": "horizon-treadmill-owner-guide",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'treadmill-running'",
+    "kind": "internal",
+    "reason": "Stable equipment or source key, not shown as literal copy."
   }
 ]

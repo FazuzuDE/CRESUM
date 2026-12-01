@@ -1,4 +1,13 @@
 export default {
+  'guide.treadmill-running.scope': 'Hardlopen op de loopband',
+  'guide.treadmill-running.setup.0':
+    'Bevestig de veiligheidsclip vóór het starten aan je kleding. Begin wandelend en voer de snelheid geleidelijk op.',
+  'guide.treadmill-running.movement.0':
+    'Ren rond het midden van de band met je gezicht naar voren. Houd je ellebogen los en je pas natuurlijk, zonder de steunen vast te pakken.',
+  'guide.treadmill-running.checks.0':
+    'Vertraag tot wandelen en zet de band helemaal stil voordat je afstapt.',
+  'guide.treadmill-running.mistakes.0':
+    'Spring niet op of van een bewegende band.',
   'guide.elliptical-trainer.scope': 'Trainen op de crosstrainer',
   'guide.elliptical-trainer.setup.0':
     'Houd de vaste grepen vast en stap één voor één op de pedalen. Zet beide voeten plat op de voetplaten.',

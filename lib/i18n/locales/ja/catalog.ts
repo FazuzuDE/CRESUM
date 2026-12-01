@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.treadmill-running': 'トレッドミルランニング',
+  'catalog.equipment.treadmill-machine': 'トレッドミル',
   'catalog.exercise.elliptical-trainer': 'エリプティカルトレーナー',
   'catalog.equipment.elliptical-cross-trainer':
     'エリプティカル・クロストレーナー',

@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'treadmill-running': [
+      '트레드밀 러닝',
+      '러닝머신 달리기',
+      '러닝머신 뛰기',
+      '트레드밀 조깅',
+      '런닝머신 달리기',
+    ],
     'elliptical-trainer': [
       '일립티컬',
       '일립티컬 머신',
@@ -218,6 +225,7 @@ export default {
     ],
   },
   equipment: {
+    'treadmill-machine': ['트레드밀'],
     'elliptical-cross-trainer': ['일립티컬', '일립티컬 머신', '엘립티컬'],
     'pull-up-bar': ['턱걸이 바'],
     'preacher-curl-bench': [

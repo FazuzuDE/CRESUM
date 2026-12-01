@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'treadmill-running': [
+      'courir sur tapis',
+      'course sur tapis roulant',
+      'footing sur tapis',
+      'jogging sur tapis',
+      'courses sur tapis',
+    ],
     'elliptical-trainer': [
       'elliptique',
       'vélos elliptiques',
@@ -220,6 +227,7 @@ export default {
     ],
   },
   equipment: {
+    'treadmill-machine': ['Tapis roulant'],
     'elliptical-cross-trainer': [
       'elliptique',
       'vélos elliptiques',

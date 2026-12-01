@@ -3,6 +3,14 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'treadmill-running': [
+      'correr en cinta',
+      'carreras en cinta',
+      'trote en cinta',
+      'correr en caminadora',
+      'correr en cinta de correr',
+      'correr en banda',
+    ],
     'elliptical-trainer': [
       'elíptica',
       'elípticas',
@@ -223,6 +231,7 @@ export default {
     ],
   },
   equipment: {
+    'treadmill-machine': ['Cinta de correr'],
     'elliptical-cross-trainer': ['elíptica', 'elípticas', 'bicicleta elíptica'],
     'pull-up-bar': ['Barra de dominadas'],
     'preacher-curl-bench': [

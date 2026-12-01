@@ -1,4 +1,13 @@
 export default {
+  'guide.treadmill-running.scope': 'Løb på løbebånd',
+  'guide.treadmill-running.setup.0':
+    'Sæt sikkerhedsklemmen i tøjet, før du starter. Begynd med gang og øg farten gradvist.',
+  'guide.treadmill-running.movement.0':
+    'Løb nær midten af båndet og se frem. Hold albuerne afslappede og skridtet naturligt uden at holde i håndtagene.',
+  'guide.treadmill-running.checks.0':
+    'Sænk til gang og stop båndet helt, før du stiger af.',
+  'guide.treadmill-running.mistakes.0':
+    'Hop ikke af eller på et bånd i bevægelse.',
   'guide.elliptical-trainer.scope': 'Træning på crosstrainer',
   'guide.elliptical-trainer.setup.0':
     'Hold de faste håndtag, og træd på pedalerne én ad gangen. Placér begge fødder fladt på pladerne.',

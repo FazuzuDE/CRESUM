@@ -1,4 +1,13 @@
 export default {
+  'guide.treadmill-running.scope': 'トレッドミルランニング',
+  'guide.treadmill-running.setup.0':
+    '始める前に安全クリップを服につけます。歩くことから始め、少しずつ速度を上げます。',
+  'guide.treadmill-running.movement.0':
+    'ベルトの中央付近で前を見て走ります。肘をリラックスさせ、手すりに頼らず自然な歩幅で走ります。',
+  'guide.treadmill-running.checks.0':
+    '歩く速さまで落とし、ベルトが完全に止まってから降ります。',
+  'guide.treadmill-running.mistakes.0':
+    '動いているベルトに飛び乗ったり飛び降りたりしません。',
   'guide.elliptical-trainer.scope': 'エリプティカルトレーナー',
   'guide.elliptical-trainer.setup.0':
     '固定ハンドルを握り、片足ずつペダルに乗ります。両足裏をプレートにしっかり置きます。',

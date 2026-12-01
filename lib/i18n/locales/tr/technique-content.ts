@@ -1,4 +1,13 @@
 export default {
+  'guide.treadmill-running.scope': 'Koşu Bandında Koşu',
+  'guide.treadmill-running.setup.0':
+    'Başlamadan önce güvenlik klipsini giysine tak. Yürüyüşle başla ve hızı yavaşça artır.',
+  'guide.treadmill-running.movement.0':
+    'Bandın ortasına yakın koş ve ileriye bak. Dirseklerin rahat, adımın doğal olsun; tutacaklara tutunma.',
+  'guide.treadmill-running.checks.0':
+    'Yürüyüşe yavaşla ve inmeden önce bandı tamamen durdur.',
+  'guide.treadmill-running.mistakes.0':
+    'Hareketli banda atlama veya üzerinden sıçrayarak inme.',
   'guide.elliptical-trainer.scope': 'Eliptik Bisiklet Antrenmanı',
   'guide.elliptical-trainer.setup.0':
     'Sabit tutacaklara tutunarak pedallara tek tek bas. Ayak tabanlarını platformlara tam yerleştir.',

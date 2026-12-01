@@ -2,6 +2,7 @@
 export default {
   "catalog.exercise.upright-stationary-bike": "Upright stationary bike",
   "catalog.exercise.elliptical-trainer": "Elliptical Trainer",
+  "catalog.exercise.treadmill-running": "Treadmill Running",
   "catalog.exercise.treadmill-walking": "Treadmill walking",
   "catalog.exercise.barbell-bench-press": "Barbell Bench Press",
   "catalog.exercise.incline-smith-machine-press": "Incline Smith Machine Press",
@@ -115,6 +116,7 @@ export default {
   "catalog.equipment.smith-machine": "Smith Machine",
   "catalog.equipment.bodyweight": "Bodyweight",
   "catalog.equipment.elliptical-cross-trainer": "Elliptical Cross-Trainer",
+  "catalog.equipment.treadmill-machine": "Treadmill",
   "catalog.equipment.pull-up-bar": "Pull-Up Bar",
   "catalog.equipment.preacher-curl-bench": "Preacher Curl Bench",
   "catalog.equipment.lateral-raise-machine": "Lateral Raise Machine",

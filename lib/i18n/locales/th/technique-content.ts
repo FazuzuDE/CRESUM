@@ -1,4 +1,12 @@
 export default {
+  'guide.treadmill-running.scope': 'วิ่งบนลู่วิ่งไฟฟ้า',
+  'guide.treadmill-running.setup.0':
+    'หนีบคลิปนิรภัยกับเสื้อผ้าก่อนเริ่ม เริ่มจากเดินแล้วค่อยเพิ่มความเร็ว',
+  'guide.treadmill-running.movement.0':
+    'วิ่งใกล้กึ่งกลางสายพานและมองไปข้างหน้า ผ่อนข้อศอกและก้าวตามธรรมชาติโดยไม่จับราว',
+  'guide.treadmill-running.checks.0':
+    'ลดความเร็วลงจนเดิน แล้วหยุดสายพานให้สนิทก่อนก้าวลง',
+  'guide.treadmill-running.mistakes.0': 'อย่ากระโดดขึ้นหรือลงขณะสายพานเคลื่อนที่',
   'guide.elliptical-trainer.scope': 'ออกกำลังบนเครื่องเดินวงรี',
   'guide.elliptical-trainer.setup.0':
     'จับมือจับที่อยู่กับที่แล้วก้าวขึ้นแป้นทีละข้าง วางฝ่าเท้าทั้งสองเต็มแป้น',

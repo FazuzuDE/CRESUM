@@ -1,4 +1,13 @@
 export default {
+  'guide.treadmill-running.scope': 'Bieg na bieżni',
+  'guide.treadmill-running.setup.0':
+    'Przed startem przypnij klips bezpieczeństwa do ubrania. Zacznij od marszu i stopniowo zwiększaj prędkość.',
+  'guide.treadmill-running.movement.0':
+    'Biegnij blisko środka pasa i patrz przed siebie. Rozluźnij łokcie i biegnij naturalnym krokiem bez trzymania poręczy.',
+  'guide.treadmill-running.checks.0':
+    'Zwolnij do marszu i całkowicie zatrzymaj pas, zanim zejdziesz.',
+  'guide.treadmill-running.mistakes.0':
+    'Nie wskakuj ani nie zeskakuj, gdy pas się porusza.',
   'guide.elliptical-trainer.scope': 'Trening na orbitreku',
   'guide.elliptical-trainer.setup.0':
     'Chwyć nieruchome uchwyty i wejdź kolejno na oba pedały. Oprzyj całe stopy na platformach.',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.treadmill-running': 'Bieg na bieżni',
+  'catalog.equipment.treadmill-machine': 'Bieżnia',
   'catalog.exercise.elliptical-trainer': 'Trening na orbitreku',
   'catalog.equipment.elliptical-cross-trainer': 'Orbitrek eliptyczny',
   'catalog.exercise.incline-push-up': 'Pompki z rękami na ławce',

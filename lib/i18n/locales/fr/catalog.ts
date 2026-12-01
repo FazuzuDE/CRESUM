@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.treadmill-running': 'Course sur tapis de course',
+  'catalog.equipment.treadmill-machine': 'Tapis roulant',
   'catalog.exercise.elliptical-trainer': 'Vélo elliptique',
   'catalog.equipment.elliptical-cross-trainer':
     'Vélo elliptique d’entraînement',

@@ -1,4 +1,13 @@
 export default {
+  'guide.treadmill-running.scope': 'ٹریڈمل پر دوڑ',
+  'guide.treadmill-running.setup.0':
+    'شروع کرنے سے پہلے حفاظتی کلپ کپڑے پر لگائیں۔ چہل قدمی سے آغاز کریں اور رفتار آہستہ بڑھائیں۔',
+  'guide.treadmill-running.movement.0':
+    'بیلٹ کے وسط کے قریب آگے دیکھتے ہوئے دوڑیں۔ کہنیاں ڈھیلی رکھیں اور ہینڈل پکڑے بغیر قدرتی قدم لیں۔',
+  'guide.treadmill-running.checks.0':
+    'رفتار کم کرکے چلیں، پھر اترنے سے پہلے بیلٹ مکمل روکیں۔',
+  'guide.treadmill-running.mistakes.0':
+    'چلتی بیلٹ پر یا اس سے چھلانگ نہ لگائیں۔',
   'guide.elliptical-trainer.scope': 'ایلیپٹیکل مشین پر ورزش',
   'guide.elliptical-trainer.setup.0':
     'مقررہ ہینڈل پکڑ کر ایک ایک کر کے پیڈل پر چڑھیں۔ دونوں پاؤں پوری طرح پیڈل پر رکھیں۔',

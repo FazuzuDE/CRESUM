@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'treadmill-running': [
+      'Laufband laufen',
+      'Laufen am Laufband',
+      'Joggen auf dem Laufband',
+      'Laufbandlauf',
+      'Läufe auf dem Laufband',
+    ],
     'elliptical-trainer': [
       'Crosstrainer',
       'Crosstrainer Training',
@@ -226,6 +233,7 @@ export default {
     'lying-barbell-triceps-extension': ['Stirndrücken', 'French Press liegend'],
   },
   equipment: {
+    'treadmill-machine': ['Laufband'],
     'elliptical-cross-trainer': [
       'Crosstrainer',
       'Crosstrainer Training',

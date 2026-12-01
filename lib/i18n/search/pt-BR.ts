@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'treadmill-running': [
+      'correr na esteira',
+      'corridas na esteira',
+      'trote na esteira',
+      'treino de corrida na esteira',
+      'corrida em esteira ergométrica',
+    ],
     'elliptical-trainer': [
       'elíptico',
       'elípticos',
@@ -215,6 +222,7 @@ export default {
     ],
   },
   equipment: {
+    'treadmill-machine': ['Esteira ergométrica'],
     'elliptical-cross-trainer': ['elíptico', 'elípticos', 'aparelho elíptico'],
     'pull-up-bar': ['Barra fixa para puxadas'],
     'preacher-curl-bench': [

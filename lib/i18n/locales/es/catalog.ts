@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.treadmill-running': 'Carrera en cinta',
+  'catalog.equipment.treadmill-machine': 'Cinta de correr',
   'catalog.exercise.elliptical-trainer': 'Entrenamiento en elíptica',
   'catalog.equipment.elliptical-cross-trainer': 'Máquina elíptica',
   'catalog.exercise.incline-push-up': 'Flexiones inclinadas con manos en banco',

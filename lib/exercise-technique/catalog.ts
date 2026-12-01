@@ -93,6 +93,21 @@ export const techniqueCatalog = {
     mistakes: ['Do not lean your weight on the handles.'],
     sources: ['life-fitness-elliptical-safety'],
   },
+  'treadmill-running': {
+    revision: 1,
+    scope: 'Treadmill Running',
+    setup: [
+      'Clip the safety tether to your clothing before starting. Begin with a walk and increase speed gradually.',
+    ],
+    movement: [
+      'Run near the middle of the belt, facing forward. Keep your elbows soft and use a natural stride without holding the rails.',
+    ],
+    checks: [
+      'Slow to a walk, then stop the belt completely before stepping off.',
+    ],
+    mistakes: ['Do not jump on or off a moving belt.'],
+    sources: ['horizon-treadmill-owner-guide'],
+  },
   'treadmill-walking': {
     revision: 1,
     scope: 'Walking on a motorized treadmill.',

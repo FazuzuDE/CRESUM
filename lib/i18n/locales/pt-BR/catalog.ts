@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.treadmill-running': 'Corrida na esteira',
+  'catalog.equipment.treadmill-machine': 'Esteira ergométrica',
   'catalog.exercise.elliptical-trainer': 'Treino no elíptico',
   'catalog.equipment.elliptical-cross-trainer': 'Aparelho elíptico',
   'catalog.exercise.incline-push-up': 'Flexão inclinada com as mãos no banco',

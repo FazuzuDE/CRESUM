@@ -1,4 +1,12 @@
 export default {
+  'guide.treadmill-running.scope': 'الجري على جهاز السير',
+  'guide.treadmill-running.setup.0':
+    'ثبّت مشبك الأمان في ملابسك قبل البدء. ابدأ بالمشي وزد السرعة تدريجيًا.',
+  'guide.treadmill-running.movement.0':
+    'اجر قرب منتصف الحزام وانظر إلى الأمام. أرخ المرفقين وخذ خطوات طبيعية من دون الإمساك بالمقابض.',
+  'guide.treadmill-running.checks.0':
+    'أبطئ إلى المشي وأوقف الحزام تمامًا قبل النزول.',
+  'guide.treadmill-running.mistakes.0': 'لا تقفز على الحزام المتحرك أو عنه.',
   'guide.elliptical-trainer.scope': 'تمرين على الجهاز البيضاوي',
   'guide.elliptical-trainer.setup.0':
     'أمسك المقابض الثابتة واصعد على الدواستين واحدة تلو الأخرى. ضع القدمين كاملتين على المنصتين.',

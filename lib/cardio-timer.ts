@@ -16,7 +16,8 @@ export function isCardioExerciseId(
   return (
     id === cardioExerciseIds.treadmill_walking ||
     id === cardioExerciseIds.stationary_bike ||
-    id === cardioExerciseIds.elliptical
+    id === cardioExerciseIds.elliptical ||
+    id === cardioExerciseIds.treadmill_running
   );
 }
 

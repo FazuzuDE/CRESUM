@@ -1,4 +1,13 @@
 export default {
+  'guide.treadmill-running.scope': 'Běh na běžeckém pásu',
+  'guide.treadmill-running.setup.0':
+    'Před spuštěním připni bezpečnostní klip k oblečení. Začni chůzí a rychlost přidávej postupně.',
+  'guide.treadmill-running.movement.0':
+    'Běž přibližně uprostřed pásu a dívej se dopředu. Uvolni lokty, drž přirozený krok a nedrž se madel.',
+  'guide.treadmill-running.checks.0':
+    'Zpomal do chůze a před sestoupením pás úplně zastav.',
+  'guide.treadmill-running.mistakes.0':
+    'Na pohybující se pás neskákej ani z něj neskákej dolů.',
   'guide.elliptical-trainer.scope': 'Trénink na eliptickém trenažéru',
   'guide.elliptical-trainer.setup.0':
     'Drž se pevných madel a nastup na pedály postupně. Celá chodidla polož na plošiny.',

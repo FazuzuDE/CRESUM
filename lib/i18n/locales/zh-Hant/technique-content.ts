@@ -1,4 +1,11 @@
 export default {
+  'guide.treadmill-running.scope': '跑步機跑步',
+  'guide.treadmill-running.setup.0':
+    '啟動前把安全夾夾在衣服上。先走，再逐步加速。',
+  'guide.treadmill-running.movement.0':
+    '靠近跑帶中央向前跑。手肘放鬆，保持自然步幅，不扶扶手。',
+  'guide.treadmill-running.checks.0': '減速至步行，等跑帶完全停止再下來。',
+  'guide.treadmill-running.mistakes.0': '不要跳上或跳下正在運轉的跑帶。',
   'guide.elliptical-trainer.scope': '橢圓機訓練',
   'guide.elliptical-trainer.setup.0':
     '握住固定把手，一隻腳一隻腳地踩上踏板。雙腳全腳掌貼住踏板。',

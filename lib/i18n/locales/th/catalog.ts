@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.treadmill-running': 'วิ่งบนลู่วิ่งไฟฟ้า',
+  'catalog.equipment.treadmill-machine': 'ลู่วิ่งไฟฟ้า',
   'catalog.exercise.elliptical-trainer': 'ออกกำลังบนเครื่องเดินวงรี',
   'catalog.equipment.elliptical-cross-trainer': 'เครื่องเดินวงรีสำหรับคาร์ดิโอ',
   'catalog.exercise.incline-push-up': 'วิดพื้นแบบมือวางบนม้านั่ง',

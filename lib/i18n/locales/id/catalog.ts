@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.treadmill-running': 'Lari di Treadmill',
+  'catalog.equipment.treadmill-machine': 'Treadmill lari',
   'catalog.exercise.elliptical-trainer': 'Latihan dengan Mesin Eliptikal',
   'catalog.equipment.elliptical-cross-trainer': 'Mesin cross trainer eliptikal',
   'catalog.exercise.incline-push-up': 'Push-Up Miring dengan Tangan di Bangku',

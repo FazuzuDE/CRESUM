@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'treadmill-running': [
+      'rennen op de loopband',
+      'loopband hardlopen',
+      'joggen op de loopband',
+      'loopbandtraining hardlopen',
+      'lopen op loopband hardlooptempo',
+    ],
     'elliptical-trainer': [
       'crosstrainer',
       'crosstrainers',
@@ -304,6 +311,7 @@ export default {
     ],
   },
   equipment: {
+    'treadmill-machine': ['Loopband'],
     'elliptical-cross-trainer': [
       'crosstrainer',
       'crosstrainers',

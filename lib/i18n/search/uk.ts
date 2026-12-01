@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'treadmill-running': [
+      'біг на доріжці',
+      'пробіжка на доріжці',
+      'бігу на біговій доріжці',
+      'побігати на доріжці',
+      'кардіобіг на доріжці',
+    ],
     'elliptical-trainer': [
       'еліпс',
       'на еліпсі',
@@ -300,6 +307,7 @@ export default {
     ],
   },
   equipment: {
+    'treadmill-machine': ['Бігова доріжка'],
     'elliptical-cross-trainer': ['еліпс', 'на еліпсі', 'орбітрек'],
     'pull-up-bar': ['Перекладина для підтягувань'],
     'preacher-curl-bench': [

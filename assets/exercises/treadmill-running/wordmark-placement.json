@@ -1,0 +1,70 @@
+{
+  "male": {
+    "start": {
+      "model": "male",
+      "phase": "start",
+      "artworkRevision": "treadmill-running-r1",
+      "placementRevision": "treadmill-running-wordmark-r1",
+      "sourceSha256": "1c4c8529cad91b86b0dccc081761ba67f05402a3f416198e6619d6da4731d511",
+      "diptychSha256": "00d8a7f5829d75d4f53f71e5a6c9fbc343d264315b20c3cd79dbd3fe74de44fb",
+      "matrixNormalized": [0.000824176, 0, 0, 0.000824176, 0.363, 0.903],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "dark-belt-frame-below-highlight",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "male",
+      "phase": "finish",
+      "artworkRevision": "treadmill-running-r1",
+      "placementRevision": "treadmill-running-wordmark-r1",
+      "sourceSha256": "2ca33c8dc26c8d79618bea770b331f559d19a5bb8f619e055c6c1a07892bae7c",
+      "diptychSha256": "00d8a7f5829d75d4f53f71e5a6c9fbc343d264315b20c3cd79dbd3fe74de44fb",
+      "matrixNormalized": [0.000824176, 0, 0, 0.000824176, 0.363, 0.903],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "dark-belt-frame-below-highlight",
+      "builtinWordmark": "cresum"
+    }
+  },
+  "female": {
+    "start": {
+      "model": "female",
+      "phase": "start",
+      "artworkRevision": "treadmill-running-r1",
+      "placementRevision": "treadmill-running-wordmark-r1",
+      "sourceSha256": "c1ca1f840e08dd51d2f69f9b6d28497eb02b02f8076c5157fd98b12be9814956",
+      "diptychSha256": "520d7774f12d566b4ff841783c53c500a1f7fdeb0c7710639ca769f7658a9308",
+      "matrixNormalized": [0.000824176, 0, 0, 0.000824176, 0.363, 0.903],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "dark-belt-frame-below-highlight",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "female",
+      "phase": "finish",
+      "artworkRevision": "treadmill-running-r1",
+      "placementRevision": "treadmill-running-wordmark-r1",
+      "sourceSha256": "90aeca7ae803e50a313b57acd8aaa823a08d3ea409756bac18bc60e97ba47aaf",
+      "diptychSha256": "520d7774f12d566b4ff841783c53c500a1f7fdeb0c7710639ca769f7658a9308",
+      "matrixNormalized": [0.000824176, 0, 0, 0.000824176, 0.363, 0.903],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "dark-belt-frame-below-highlight",
+      "builtinWordmark": "cresum"
+    }
+  }
+}

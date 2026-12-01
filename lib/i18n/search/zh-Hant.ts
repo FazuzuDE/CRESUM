@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'treadmill-running': [
+      '跑步機慢跑',
+      '在跑步機上跑',
+      '跑步機跑',
+      '室內跑步機跑步',
+      '跑步機跑步訓練',
+    ],
     'elliptical-trainer': [
       '橢圓機',
       '橢圓訓練機',
@@ -192,6 +199,7 @@ export default {
     'lying-barbell-triceps-extension': ['躺姿槓鈴三頭伸展', '槓鈴碎顱者'],
   },
   equipment: {
+    'treadmill-machine': ['跑步機'],
     'elliptical-cross-trainer': ['橢圓機', '橢圓訓練機', '滑步機'],
     'pull-up-bar': ['引體向上橫槓'],
     'preacher-curl-bench': [

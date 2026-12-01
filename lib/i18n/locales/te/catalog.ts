@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.treadmill-running': 'ట్రెడ్‌మిల్‌పై పరుగు',
+  'catalog.equipment.treadmill-machine': 'ట్రెడ్‌మిల్',
   'catalog.exercise.elliptical-trainer': 'ఎలిప్టికల్ యంత్రంపై వ్యాయామం',
   'catalog.equipment.elliptical-cross-trainer': 'ఎలిప్టికల్ క్రాస్ ట్రైనర్',
   'catalog.exercise.incline-push-up': 'బెంచ్‌పై చేతులతో ఇంక్లైన్ పుష్-అప్',

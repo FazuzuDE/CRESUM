@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.treadmill-running': 'Chạy trên máy chạy bộ',
+  'catalog.equipment.treadmill-machine': 'Máy chạy bộ',
   'catalog.exercise.elliptical-trainer': 'Tập với máy elliptical',
   'catalog.equipment.elliptical-cross-trainer': 'Máy elliptical tập cardio',
   'catalog.exercise.incline-push-up': 'Chống đẩy tay kê cao trên ghế',

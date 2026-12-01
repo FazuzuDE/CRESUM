@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.treadmill-running': 'ट्रेडमिलवर धावणे',
+  'catalog.equipment.treadmill-machine': 'ट्रेडमिल',
   'catalog.exercise.elliptical-trainer': 'एलिप्टिकल मशीनवर व्यायाम',
   'catalog.equipment.elliptical-cross-trainer': 'एलिप्टिकल क्रॉस ट्रेनर',
   'catalog.exercise.incline-push-up': 'बेंचवर हात ठेवून इन्क्लाइन पुश-अप',

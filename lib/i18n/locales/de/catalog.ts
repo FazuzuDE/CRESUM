@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.treadmill-running': 'Laufen auf dem Laufband',
+  'catalog.equipment.treadmill-machine': 'Laufband',
   'catalog.exercise.elliptical-trainer': 'Training auf dem Crosstrainer',
   'catalog.equipment.elliptical-cross-trainer': 'Ellipsen-Crosstrainer',
   'catalog.exercise.incline-push-up': 'Liegestütze mit erhöhten Händen',

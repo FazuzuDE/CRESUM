@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'treadmill-running': [
+      'bieganie na bieżni',
+      'biegi na bieżni',
+      'trucht na bieżni',
+      'biegu na bieżni',
+      'cardio bieg na bieżni',
+    ],
     'elliptical-trainer': [
       'orbitrek',
       'orbitreki',
@@ -228,6 +235,7 @@ export default {
     ],
   },
   equipment: {
+    'treadmill-machine': ['Bieżnia'],
     'elliptical-cross-trainer': [
       'orbitrek',
       'orbitreki',

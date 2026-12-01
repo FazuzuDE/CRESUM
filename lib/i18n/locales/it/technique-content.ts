@@ -1,4 +1,13 @@
 export default {
+  'guide.treadmill-running.scope': 'Corsa sul tapis roulant',
+  'guide.treadmill-running.setup.0':
+    'Prima di partire, aggancia la clip di sicurezza agli abiti. Inizia camminando e aumenta gradualmente la velocità.',
+  'guide.treadmill-running.movement.0':
+    'Corri vicino al centro del nastro guardando avanti. Tieni i gomiti rilassati e un passo naturale senza afferrare i corrimano.',
+  'guide.treadmill-running.checks.0':
+    'Rallenta fino a camminare, poi ferma del tutto il nastro prima di scendere.',
+  'guide.treadmill-running.mistakes.0':
+    'Non saltare su o giù dal nastro in movimento.',
   'guide.elliptical-trainer.scope': 'Allenamento sull’ellittica',
   'guide.elliptical-trainer.setup.0':
     'Afferra le maniglie fisse e sali sui pedali uno alla volta. Appoggia entrambi i piedi per intero.',

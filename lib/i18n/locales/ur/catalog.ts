@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.treadmill-running': 'ٹریڈمل پر دوڑ',
+  'catalog.equipment.treadmill-machine': 'ٹریڈمل',
   'catalog.exercise.elliptical-trainer': 'ایلیپٹیکل مشین پر ورزش',
   'catalog.equipment.elliptical-cross-trainer': 'ایلیپٹیکل کراس ٹرینر',
   'catalog.exercise.incline-push-up': 'بینچ پر ہاتھ رکھ کر انکلائن پُش اپ',

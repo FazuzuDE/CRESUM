@@ -1,4 +1,13 @@
 export default {
+  'guide.treadmill-running.scope': 'Juoksu juoksumatolla',
+  'guide.treadmill-running.setup.0':
+    'Kiinnitä turvaklipsi vaatteisiin ennen käynnistystä. Aloita kävelemällä ja lisää nopeutta asteittain.',
+  'guide.treadmill-running.movement.0':
+    'Juokse lähellä maton keskikohtaa katse eteenpäin. Pidä kyynärpäät rentoina ja askel luonnollisena, älä tartu kaiteisiin.',
+  'guide.treadmill-running.checks.0':
+    'Hidasta kävelyyn ja pysäytä matto kokonaan ennen poistumista.',
+  'guide.treadmill-running.mistakes.0':
+    'Älä hyppää liikkuvalle matolle tai siltä pois.',
   'guide.elliptical-trainer.scope': 'Crosstrainer-harjoitus',
   'guide.elliptical-trainer.setup.0':
     'Pidä kiinni kiinteistä kahvoista ja astu polkimille yksi jalka kerrallaan. Aseta koko jalkapohjat alustoille.',

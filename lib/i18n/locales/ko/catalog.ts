@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.treadmill-running': '트레드밀 달리기',
+  'catalog.equipment.treadmill-machine': '트레드밀',
   'catalog.exercise.elliptical-trainer': '일립티컬 운동',
   'catalog.equipment.elliptical-cross-trainer': '일립티컬 크로스 트레이너',
   'catalog.exercise.incline-push-up': '벤치에 손을 올린 인클라인 푸시업',
