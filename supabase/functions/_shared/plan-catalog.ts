@@ -66,6 +66,7 @@ export default {
   'overhead-cable-triceps-extension': 'overhead-cable-triceps-extension',
   'dumbbell-overhead-triceps-extension': 'dumbbell-overhead-triceps-extension',
   'close-grip-bench-press': 'close-grip-bench-press',
+  'parallel-bar-dip': 'parallel-bar-dip',
   'assisted-dip-machine': 'assisted-dip-machine',
   'barbell-back-squat': 'barbell-back-squat',
   'barbell-front-squat': 'barbell-front-squat',

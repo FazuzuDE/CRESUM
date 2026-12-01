@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search-only aliases. They never change exercise identities or stored names.
   exercise: {
+    'parallel-bar-dip': [
+      'पैरेलल बार डिप',
+      'समानांतर बार पर डिप्स',
+      'बिना सहायता के डिप्स',
+      'बॉडीवेट डिप्स',
+      'पैरेलल बार चेस्ट डिप्स',
+    ],
     'machine-hip-thrust': [
       'हिप थ्रस्ट मशीन',
       'मशीन हिप थ्रस्ट',
@@ -285,6 +292,11 @@ export default {
   },
 
   equipment: {
+    'parallel-dip-bars': [
+      'पैरेलल बार डिप',
+      'समानांतर बार पर डिप्स',
+      'बिना सहायता के डिप्स',
+    ],
     'hip-thrust-machine': [
       'हिप थ्रस्ट मशीन',
       'मशीन हिप थ्रस्ट',

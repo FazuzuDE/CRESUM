@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.parallel-bar-dip': 'సమాంతర బార్లపై డిప్స్',
+  'catalog.equipment.parallel-dip-bars': 'డిప్స్ కోసం సమాంతర బార్లు',
   'catalog.exercise.machine-hip-thrust': 'మెషీన్ హిప్ థ్రస్ట్',
   'catalog.equipment.hip-thrust-machine': 'హిప్ థ్రస్ట్ యంత్రం',
   'catalog.exercise.incline-barbell-bench-press': 'ఇంక్లైన్ బార్‌బెల్ బెంచ్ ప్రెస్',

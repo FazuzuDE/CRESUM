@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.parallel-bar-dip': 'Dip pada Palang Paralel',
+  'catalog.equipment.parallel-dip-bars': 'Palang paralel untuk dip',
   'catalog.exercise.machine-hip-thrust': 'Hip Thrust dengan Mesin',
   'catalog.equipment.hip-thrust-machine': 'Mesin hip thrust',
   'catalog.exercise.incline-barbell-bench-press':

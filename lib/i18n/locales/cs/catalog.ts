@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.parallel-bar-dip': 'Kliky na bradlech',
+  'catalog.equipment.parallel-dip-bars': 'Paralelní bradla na dipy',
   'catalog.exercise.machine-hip-thrust': 'Hip thrust na stroji',
   'catalog.equipment.hip-thrust-machine': 'Stroj na hip thrust',
   'catalog.exercise.incline-barbell-bench-press':

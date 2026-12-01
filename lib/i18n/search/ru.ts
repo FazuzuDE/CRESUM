@@ -3,6 +3,14 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'parallel-bar-dip': [
+      'отжимание на брусьях',
+      'отжиманий на брусьях',
+      'отжимания на брусьях без помощи',
+      'брусья на грудь',
+      'дипы на брусьях',
+      'дип на брусьях',
+    ],
     'machine-hip-thrust': [
       'ягодичный мост в тренажере',
       'ягодичные мосты в тренажёре',
@@ -334,6 +342,11 @@ export default {
     ],
   },
   equipment: {
+    'parallel-dip-bars': [
+      'отжимание на брусьях',
+      'отжиманий на брусьях',
+      'отжимания на брусьях без помощи',
+    ],
     'hip-thrust-machine': [
       'ягодичный мост в тренажере',
       'ягодичные мосты в тренажёре',

@@ -1,4 +1,13 @@
 export default {
+  'guide.parallel-bar-dip.scope': 'Fondos en barras paralelas',
+  'guide.parallel-bar-dip.setup.0':
+    'Agarra bien ambas barras. Sostente con los brazos rectos, los hombros alejados de las orejas y los pies en el aire.',
+  'guide.parallel-bar-dip.movement.0':
+    'Inclínate un poco hacia delante y flexiona los codos. Baja con control mientras puedas mantener los hombros estables, hasta unos 90° de flexión si resulta cómodo.',
+  'guide.parallel-bar-dip.checks.0':
+    'Empuja hasta volver a extender los brazos.',
+  'guide.parallel-bar-dip.mistakes.0':
+    'Mantén las piernas quietas y no te dejes caer al final de la bajada.',
   'guide.machine-hip-thrust.scope': 'Hip thrust en máquina',
   'guide.machine-hip-thrust.setup.0':
     'Apoya la parte alta de la espalda en el respaldo y coloca ambos pies en la plataforma. Sitúa el rodillo en el pliegue de la cadera, no sobre el abdomen. Libera el seguro según las instrucciones.',

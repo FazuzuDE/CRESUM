@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'parallel-bar-dip': [
+      'klik na bradlech',
+      'kliků na bradlech',
+      'dipy na bradlech',
+      'dipy bez dopomoci',
+      'kliky na bradlech s vlastní vahou',
+    ],
     'machine-hip-thrust': [
       'hip thrust stroj',
       'hip thrusty na stroji',
@@ -210,6 +217,11 @@ export default {
     ],
   },
   equipment: {
+    'parallel-dip-bars': [
+      'klik na bradlech',
+      'kliků na bradlech',
+      'dipy na bradlech',
+    ],
     'hip-thrust-machine': [
       'hip thrust stroj',
       'hip thrusty na stroji',

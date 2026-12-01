@@ -368,6 +368,14 @@ export const exerciseLibrary = [
     movementPattern: 'horizontal-push',
   }),
   exercise({
+    id: 'parallel-bar-dip',
+    name: 'Parallel Bar Dip',
+    primaryMuscles: ['chest', 'triceps'],
+    secondaryMuscles: ['front-delts'],
+    equipment: ['bodyweight', 'parallel-dip-bars'],
+    movementPattern: 'vertical-push',
+  }),
+  exercise({
     id: 'assisted-dip-machine',
     name: 'Assisted Dip Machine',
     primaryMuscles: ['triceps'],

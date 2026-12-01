@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'parallel-bar-dip': [
+      'parallel bar dips',
+      'bodyweight dips',
+      'unassisted dips',
+      'dips on bars',
+      'chest dips',
+    ],
     'machine-hip-thrust': [
       'hip thrust machine',
       'machine hip thrusts',
@@ -189,6 +196,11 @@ export default {
     ],
   },
   equipment: {
+    'parallel-dip-bars': [
+      'parallel bar dips',
+      'bodyweight dips',
+      'unassisted dips',
+    ],
     'hip-thrust-machine': [
       'hip thrust machine',
       'machine hip thrusts',

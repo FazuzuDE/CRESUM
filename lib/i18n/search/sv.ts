@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'parallel-bar-dip': [
+      'dips i räcke',
+      'dips utan assistans',
+      'kroppsviktsdips',
+      'bröstdips på räcke',
+      'dip på parallella räcken',
+    ],
     'machine-hip-thrust': [
       'hip thrust maskin',
       'hip thrusts i maskin',
@@ -282,6 +289,11 @@ export default {
     ],
   },
   equipment: {
+    'parallel-dip-bars': [
+      'dips i räcke',
+      'dips utan assistans',
+      'kroppsviktsdips',
+    ],
     'hip-thrust-machine': [
       'hip thrust maskin',
       'hip thrusts i maskin',

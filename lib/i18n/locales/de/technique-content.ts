@@ -1,5 +1,16 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'parallel-bar-dip': {
+    scope: 'Dips am Barren',
+    setup: [
+      'Umgreife beide Holme. Stütze dich mit gestreckten Armen ab, halte die Schultern von den Ohren weg und die Füße frei.',
+    ],
+    movement: [
+      'Lehne dich leicht nach vorn und beuge die Arme. Senk dich kontrolliert so weit, wie du die Schultern stabil hältst, bei gutem Gefühl bis etwa 90° im Ellbogen.',
+    ],
+    checks: ['Drück zurück in den gestreckten Stütz.'],
+    mistakes: ['Halte die Beine ruhig und lass dich unten nicht fallen.'],
+  },
   'machine-hip-thrust': {
     scope: 'Hip Thrust an der Maschine',
     setup: [

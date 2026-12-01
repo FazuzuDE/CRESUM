@@ -1,4 +1,13 @@
 export default {
+  'guide.parallel-bar-dip.scope': 'Fundos nas barras paralelas',
+  'guide.parallel-bar-dip.setup.0':
+    'Agarra bem as duas barras. Apoia-te nos braços estendidos, com os ombros afastados das orelhas e os pés sem tocar no chão.',
+  'guide.parallel-bar-dip.movement.0':
+    'Inclina-te ligeiramente para a frente e dobra os cotovelos. Desce com controlo enquanto os ombros estão estáveis, até cerca de 90° nos cotovelos se for confortável.',
+  'guide.parallel-bar-dip.checks.0':
+    'Empurra para voltares a estender os braços.',
+  'guide.parallel-bar-dip.mistakes.0':
+    'Mantém as pernas quietas e não te deixes cair na parte mais baixa.',
   'guide.machine-hip-thrust.scope': 'Elevação da anca na máquina',
   'guide.machine-hip-thrust.setup.0':
     'Apoia a parte superior das costas na almofada e põe os dois pés na plataforma. Coloca o rolo na dobra da anca, não no abdómen. Desbloqueia a máquina segundo as instruções.',

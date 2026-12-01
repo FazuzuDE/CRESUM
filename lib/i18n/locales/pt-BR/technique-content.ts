@@ -1,4 +1,12 @@
 export default {
+  'guide.parallel-bar-dip.scope': 'Mergulho nas barras paralelas',
+  'guide.parallel-bar-dip.setup.0':
+    'Segure firme as duas barras. Sustente-se com os braços estendidos, os ombros longe das orelhas e os pés fora do chão.',
+  'guide.parallel-bar-dip.movement.0':
+    'Incline-se um pouco para a frente e dobre os cotovelos. Desça com controle enquanto os ombros estiverem estáveis, até cerca de 90° nos cotovelos se for confortável.',
+  'guide.parallel-bar-dip.checks.0': 'Empurre até estender os braços de novo.',
+  'guide.parallel-bar-dip.mistakes.0':
+    'Mantenha as pernas paradas sem despencar na parte mais baixa.',
   'guide.machine-hip-thrust.scope': 'Elevação pélvica na máquina',
   'guide.machine-hip-thrust.setup.0':
     'Apoie a parte superior das costas no encosto e coloque os dois pés na plataforma. Posicione o rolo na dobra do quadril, não no abdômen. Solte a trava conforme as instruções do aparelho.',

@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'parallel-bar-dip': [
+      'సమాంతర బార్లపై డిప్',
+      'ప్యారలల్ బార్ డిప్స్',
+      'సహాయం లేని డిప్స్',
+      'శరీర బరువుతో డిప్స్',
+      'బార్లపై ఛాతీ డిప్స్',
+    ],
     'machine-hip-thrust': [
       'హిప్ థ్రస్ట్ మెషిన్',
       'యంత్రంతో హిప్ థ్రస్ట్',
@@ -375,6 +382,7 @@ export default {
     ],
   },
   equipment: {
+    'parallel-dip-bars': ['సమాంతర బార్లపై డిప్', 'ప్యారలల్ బార్ డిప్స్', 'సహాయం లేని డిప్స్'],
     'hip-thrust-machine': ['హిప్ థ్రస్ట్ మెషిన్', 'యంత్రంతో హిప్ థ్రస్ట్', 'మెషీన్ గ్లూట్ బ్రిడ్జ్'],
     barbell: ['బరువు రాడ్', 'baruvu rod'],
     dumbbell: ['చేతి బరువు', 'cheti baruvu'],

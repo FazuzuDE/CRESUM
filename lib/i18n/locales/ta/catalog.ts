@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.parallel-bar-dip': 'இணைக் கம்பிகளில் டிப்ஸ்',
+  'catalog.equipment.parallel-dip-bars': 'டிப்ஸுக்கான இணைக் கம்பிகள்',
   'catalog.exercise.machine-hip-thrust': 'இயந்திர ஹிப் த்ரஸ்ட்',
   'catalog.equipment.hip-thrust-machine': 'ஹிப் த்ரஸ்ட் இயந்திரம்',
   'catalog.exercise.incline-barbell-bench-press': 'சாய்வு பெஞ்சில் பார்பெல் பிரஸ்',

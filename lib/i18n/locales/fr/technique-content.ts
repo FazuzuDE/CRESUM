@@ -1,5 +1,16 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'parallel-bar-dip': {
+    scope: 'Dips aux barres parallèles',
+    setup: [
+      'Saisis les deux barres à pleine main. Garde les bras tendus, les épaules éloignées des oreilles et les pieds décollés.',
+    ],
+    movement: [
+      'Penche-toi légèrement en avant et fléchis les coudes. Descends avec contrôle tant que tu gardes les épaules stables, jusqu’à environ 90° aux coudes si tu es à l’aise.',
+    ],
+    checks: ['Repousse pour tendre les bras.'],
+    mistakes: ['Garde les jambes immobiles et ne te laisse pas tomber en bas.'],
+  },
   'machine-hip-thrust': {
     scope: 'Hip thrust à la machine',
     setup: [

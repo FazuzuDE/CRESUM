@@ -1,4 +1,11 @@
 export default {
+  'guide.parallel-bar-dip.scope': '双杠臂屈伸',
+  'guide.parallel-bar-dip.setup.0':
+    '双手握紧双杠。伸直手臂支撑身体，肩膀远离耳朵，双脚离地。',
+  'guide.parallel-bar-dip.movement.0':
+    '身体略向前倾并屈肘。在肩膀保持稳定的范围内缓慢下降，舒适时可让肘部弯曲约90°。',
+  'guide.parallel-bar-dip.checks.0': '向上推至双臂重新伸直。',
+  'guide.parallel-bar-dip.mistakes.0': '腿部保持不动，不要猛地落到最低点。',
   'guide.machine-hip-thrust.scope': '器械臀推',
   'guide.machine-hip-thrust.setup.0':
     '将上背部靠在软垫上，双脚踩稳踏板。把滚垫抵在髋部折痕处，不要压在腹部。按器械说明解除安全锁。',

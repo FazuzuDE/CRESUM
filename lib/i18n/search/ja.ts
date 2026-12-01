@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'parallel-bar-dip': [
+      'パラレルバーディップス',
+      '平行棒でディップ',
+      '自重ディップス',
+      '補助なしディップス',
+      '平行棒ディップ',
+    ],
     'machine-hip-thrust': [
       'ヒップスラストマシン',
       'マシンヒップスラスト',
@@ -257,6 +264,11 @@ export default {
     ],
   },
   equipment: {
+    'parallel-dip-bars': [
+      'パラレルバーディップス',
+      '平行棒でディップ',
+      '自重ディップス',
+    ],
     'hip-thrust-machine': [
       'ヒップスラストマシン',
       'マシンヒップスラスト',

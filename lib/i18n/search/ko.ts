@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'parallel-bar-dip': [
+      '평행봉 딥',
+      '평행봉에서 딥스',
+      '맨몸 딥스',
+      '보조 없는 딥스',
+      '패러럴 바 딥스',
+    ],
     'machine-hip-thrust': [
       '힙 쓰러스트 머신',
       '힙쓰러스트 머신',
@@ -162,6 +169,7 @@ export default {
     ],
   },
   equipment: {
+    'parallel-dip-bars': ['평행봉 딥', '평행봉에서 딥스', '맨몸 딥스'],
     'hip-thrust-machine': [
       '힙 쓰러스트 머신',
       '힙쓰러스트 머신',

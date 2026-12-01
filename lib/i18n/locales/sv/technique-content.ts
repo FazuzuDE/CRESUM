@@ -1,4 +1,12 @@
 export default {
+  'guide.parallel-bar-dip.scope': 'Dips på parallella räcken',
+  'guide.parallel-bar-dip.setup.0':
+    'Greppa båda räckena ordentligt. Stöd dig på raka armar med axlarna bort från öronen och fötterna ovanför golvet.',
+  'guide.parallel-bar-dip.movement.0':
+    'Luta dig lite framåt och böj armbågarna. Sänk dig kontrollerat medan axlarna är stabila, till ungefär 90° i armbågarna om det känns bra.',
+  'guide.parallel-bar-dip.checks.0': 'Pressa dig tillbaka till raka armar.',
+  'guide.parallel-bar-dip.mistakes.0':
+    'Håll benen stilla och låt dig inte falla ned i bottenläget.',
   'guide.machine-hip-thrust.scope': 'Hip thrust i maskin',
   'guide.machine-hip-thrust.setup.0':
     'Stöd övre ryggen mot dynan och sätt båda fötterna på plattan. Lägg rullen i höftvecket, inte över magen. Lossa spärren enligt maskinens instruktioner.',

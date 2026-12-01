@@ -39,6 +39,7 @@ describe('canonical exercise metadata', () => {
               'standing-dual-cable-reverse-fly',
               'hanging-straight-leg-raise',
               'incline-barbell-bench-press',
+              'parallel-bar-dip',
               'machine-hip-thrust',
             ].includes(id),
         )

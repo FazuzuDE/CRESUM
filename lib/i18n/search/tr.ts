@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'parallel-bar-dip': [
+      'paralel bar dips',
+      'paralel barda dip',
+      'desteksiz dips',
+      'vücut ağırlığıyla dips',
+      'paralel bar dips hareketi',
+    ],
     'machine-hip-thrust': [
       'makine hip thrust',
       'hip thrust makinesi',
@@ -163,6 +170,11 @@ export default {
     'lying-barbell-triceps-extension': ['alna triceps', 'yatarak French press'],
   },
   equipment: {
+    'parallel-dip-bars': [
+      'paralel bar dips',
+      'paralel barda dip',
+      'desteksiz dips',
+    ],
     'hip-thrust-machine': [
       'makine hip thrust',
       'hip thrust makinesi',

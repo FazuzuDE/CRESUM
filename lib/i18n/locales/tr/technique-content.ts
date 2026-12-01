@@ -1,4 +1,12 @@
 export default {
+  'guide.parallel-bar-dip.scope': 'Paralel Barda Dips',
+  'guide.parallel-bar-dip.setup.0':
+    'İki barı tam kavra. Kolların düz ve ayakların havadayken omuzlarını kulaklarından uzak tut.',
+  'guide.parallel-bar-dip.movement.0':
+    'Hafifçe öne eğil ve dirseklerini bük. Omuzların sabit kaldığı sürece kontrollü in, rahatsa dirseklerde yaklaşık 90° açıya gel.',
+  'guide.parallel-bar-dip.checks.0': 'İterek kolların düz olana kadar yüksel.',
+  'guide.parallel-bar-dip.mistakes.0':
+    'Bacaklarını sallama ve alt konuma kendini bırakma.',
   'guide.machine-hip-thrust.scope': 'Makinede Kalça İtişi',
   'guide.machine-hip-thrust.setup.0':
     'Sırtının üst kısmını pede daya ve iki ayağını platforma bas. Ruloyu karnına değil, kalça kıvrımına yerleştir. Kilidi makinenin talimatına göre aç.',

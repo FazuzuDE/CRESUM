@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.parallel-bar-dip': 'ดิปบนบาร์คู่',
+  'catalog.equipment.parallel-dip-bars': 'บาร์คู่สำหรับดิป',
   'catalog.exercise.machine-hip-thrust': 'ฮิปทรัสต์ด้วยเครื่อง',
   'catalog.equipment.hip-thrust-machine': 'เครื่องฮิปทรัสต์',
   'catalog.exercise.incline-barbell-bench-press': 'บาร์เบลเบนช์เพรสบนม้านั่งเอียง',

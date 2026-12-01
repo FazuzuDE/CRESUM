@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.parallel-bar-dip': 'Chống đẩy trên xà kép',
+  'catalog.equipment.parallel-dip-bars': 'Xà kép tập dip',
   'catalog.exercise.machine-hip-thrust': 'Đẩy hông bằng máy',
   'catalog.equipment.hip-thrust-machine': 'Máy đẩy hông',
   'catalog.exercise.incline-barbell-bench-press': 'Đẩy tạ đòn trên ghế dốc lên',

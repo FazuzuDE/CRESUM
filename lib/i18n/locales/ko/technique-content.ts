@@ -1,4 +1,12 @@
 export default {
+  'guide.parallel-bar-dip.scope': '평행봉 딥스',
+  'guide.parallel-bar-dip.setup.0':
+    '두 평행봉을 단단히 잡습니다. 팔을 펴서 몸을 지탱하고 어깨를 귀에서 멀리 두며 발을 바닥에서 뗍니다.',
+  'guide.parallel-bar-dip.movement.0':
+    '몸을 살짝 앞으로 기울이고 팔꿈치를 굽힙니다. 어깨가 안정적인 범위에서 천천히 내려가며, 편하면 팔꿈치를 약 90° 굽힙니다.',
+  'guide.parallel-bar-dip.checks.0': '밀어 올려 팔을 다시 폅니다.',
+  'guide.parallel-bar-dip.mistakes.0':
+    '다리를 흔들거나 아래로 갑자기 떨어지지 않습니다.',
   'guide.machine-hip-thrust.scope': '머신 힙 쓰러스트',
   'guide.machine-hip-thrust.setup.0':
     '등 위쪽을 패드에 대고 두 발을 발판에 올립니다. 롤러는 배가 아니라 고관절이 접히는 부분에 맞춥니다. 기구의 안내에 따라 잠금장치를 풉니다.',

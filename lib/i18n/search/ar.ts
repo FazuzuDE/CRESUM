@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'parallel-bar-dip': [
+      'غطس على المتوازي',
+      'تمرين المتوازي للصدر',
+      'ديبس على المتوازي',
+      'غطس بدون مساعدة',
+      'غطس بوزن الجسم',
+    ],
     'machine-hip-thrust': [
       'جهاز دفع الورك',
       'تمرين دفع الورك بالجهاز',
@@ -281,6 +288,11 @@ export default {
     ],
   },
   equipment: {
+    'parallel-dip-bars': [
+      'غطس على المتوازي',
+      'تمرين المتوازي للصدر',
+      'ديبس على المتوازي',
+    ],
     'hip-thrust-machine': [
       'جهاز دفع الورك',
       'تمرين دفع الورك بالجهاز',
