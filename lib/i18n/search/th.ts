@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'incline-push-up': [
+      'วิดพื้นมือสูง',
+      'วิดพื้นยกมือบนม้านั่ง',
+      'อินไคลน์พุชอัพมือสูง',
+      'วิดพื้นดันจากม้านั่ง',
+      'วิดพื้นมือบนเบนช์',
+    ],
     'chin-up': [
       'ชินอัพ',
       'ชินอัปจับหงาย',

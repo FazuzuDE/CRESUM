@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.incline-push-up': 'Punnerrus kädet penkillä',
   'catalog.exercise.chin-up': 'Leuanveto vastaotteella',
   'catalog.equipment.pull-up-bar': 'Leuanvetotanko',
   'catalog.exercise.incline-smith-machine-press':

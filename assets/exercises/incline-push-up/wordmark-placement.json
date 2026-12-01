@@ -1,0 +1,78 @@
+{
+  "male": {
+    "start": {
+      "model": "male",
+      "phase": "start",
+      "artworkRevision": "incline-push-up-r1",
+      "placementRevision": "incline-push-up-wordmark-r1",
+      "sourceSha256": "bea6f67138433d309303f2b179407c794e3b5da4bfbc70346e47b77451b01519",
+      "diptychSha256": "03e00ef03d0f2317c065698fbb94a92b8021a6f59b5cdf488dd2755891d554b8",
+      "matrixNormalized": [
+        0.000906593, 0.00024478, 0, 0.000906593, 0.149, 0.795
+      ],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "lower-rail-plaque-below-highlight",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "male",
+      "phase": "finish",
+      "artworkRevision": "incline-push-up-r1",
+      "placementRevision": "incline-push-up-wordmark-r1",
+      "sourceSha256": "163754add113c62bec792862ef2cbf1d7149cd07081da7ac3740c6602a36096e",
+      "diptychSha256": "03e00ef03d0f2317c065698fbb94a92b8021a6f59b5cdf488dd2755891d554b8",
+      "matrixNormalized": [
+        0.000906593, 0.00024478, 0, 0.000906593, 0.149, 0.795
+      ],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "lower-rail-plaque-below-highlight",
+      "builtinWordmark": "cresum"
+    }
+  },
+  "female": {
+    "start": {
+      "model": "female",
+      "phase": "start",
+      "artworkRevision": "incline-push-up-r1",
+      "placementRevision": "incline-push-up-wordmark-r1",
+      "sourceSha256": "a431121310f211d5473fd4b59c7c5db31808479d8a82db40f62c927aa8606993",
+      "diptychSha256": "2194836b467a94232b885c22e68f607927155fc947219514a32d1a036f4d0f7e",
+      "matrixNormalized": [
+        0.000906593, 0.000308242, 0, 0.000906593, 0.149, 0.791
+      ],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "lower-rail-plaque-below-highlight",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "female",
+      "phase": "finish",
+      "artworkRevision": "incline-push-up-r1",
+      "placementRevision": "incline-push-up-wordmark-r1",
+      "sourceSha256": "513bf756d0d1777024d844cad9ba8d446f52f8a78f7d4afe9f6736a32aa5983a",
+      "diptychSha256": "2194836b467a94232b885c22e68f607927155fc947219514a32d1a036f4d0f7e",
+      "matrixNormalized": [
+        0.000906593, 0.000308242, 0, 0.000906593, 0.149, 0.791
+      ],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "lower-rail-plaque-below-highlight",
+      "builtinWordmark": "cresum"
+    }
+  }
+}

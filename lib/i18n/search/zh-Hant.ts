@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'incline-push-up': [
+      '上斜伏地挺身',
+      '手抬高伏地挺身',
+      '雙手撐凳伏地挺身',
+      '手撐凳上斜伏地挺身',
+      '高位手撐伏地挺身',
+    ],
     'chin-up': [
       '反握引體向上',
       '反手引體',

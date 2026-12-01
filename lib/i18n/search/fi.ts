@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'incline-push-up': [
+      'punnerrukset kädet penkillä',
+      'punnerrus korotetuilla käsillä',
+      'vinopunnerrus kädet penkillä',
+      'incline push-up penkillä',
+      'punnerrus kädet korokkeella',
+    ],
     'chin-up': [
       'vastaoteleuanveto',
       'leuanvedot vastaotteella',

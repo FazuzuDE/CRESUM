@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.incline-push-up': 'Eller Sehpada Eğik Şınav',
   'catalog.exercise.chin-up': 'Ters Tutuş Barfiks',
   'catalog.equipment.pull-up-bar': 'Barfiks demiri',
   'catalog.exercise.incline-smith-machine-press':

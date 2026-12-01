@@ -1,4 +1,12 @@
 export default {
+  'guide.incline-push-up.scope': 'Push-ups med hendene på en benk',
+  'guide.incline-push-up.setup.0':
+    'Plasser hendene omtrent i skulderbredde på en stabil benk. Gå bakover på tærne og hold hode, hofter og hæler på linje.',
+  'guide.incline-push-up.movement.0':
+    'Bøy albuene bakover og litt ut til brystet nærmer seg benken. Hold kroppen strak.',
+  'guide.incline-push-up.checks.0': 'Press tilbake til strake armer.',
+  'guide.incline-push-up.mistakes.0':
+    'Hold hendene i ro og ikke la hoftene synke.',
   'guide.chin-up.scope': 'Chins med underhåndsgrep',
   'guide.chin-up.setup.0':
     'Grip stanga omtrent i skulderbredde med håndflatene mot deg. Heng med føttene fri og armene komfortabelt strake.',

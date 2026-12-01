@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.incline-push-up': 'Push-Up Miring dengan Tangan di Bangku',
   'catalog.exercise.chin-up': 'Chin-Up dengan Pegangan Bawah',
   'catalog.equipment.pull-up-bar': 'Palang pull-up',
   'catalog.exercise.incline-smith-machine-press':

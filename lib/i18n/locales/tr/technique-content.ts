@@ -1,4 +1,11 @@
 export default {
+  'guide.incline-push-up.scope': 'Eller Sehpada Eğik Şınav',
+  'guide.incline-push-up.setup.0':
+    'Avuçlarını sağlam sehpaya omuz genişliğinde koy. Ayak uçları üzerinde geriye adım at, başını, kalçanı ve topuklarını hizala.',
+  'guide.incline-push-up.movement.0':
+    'Göğsün sehpaya yaklaşana kadar dirseklerini geriye ve hafifçe dışa bük. Vücudunu düz tut.',
+  'guide.incline-push-up.checks.0': 'Kolların düz olana kadar it.',
+  'guide.incline-push-up.mistakes.0': 'Ellerini oynatma ve kalçanı düşürme.',
   'guide.chin-up.scope': 'Ters Tutuş Barfiks',
   'guide.chin-up.setup.0':
     'Barı omuz genişliğinde alttan ve avuçların kendine dönük tut. Ayakların havadayken kollarını rahatça uzat.',

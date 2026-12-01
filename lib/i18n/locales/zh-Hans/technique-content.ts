@@ -1,4 +1,11 @@
 export default {
+  'guide.incline-push-up.scope': '手撑高位上斜俯卧撑',
+  'guide.incline-push-up.setup.0':
+    '双手撑在稳固的长凳上，约与肩同宽。退后用脚尖撑地，让头、髋和脚跟成一条直线。',
+  'guide.incline-push-up.movement.0':
+    '向后并略向外弯肘，让胸靠近凳面。全程保持身体笔直。',
+  'guide.incline-push-up.checks.0': '推回到双臂伸直。',
+  'guide.incline-push-up.mistakes.0': '手掌不要移位，髋部不要下沉。',
   'guide.chin-up.scope': '反手引体向上',
   'guide.chin-up.setup.0':
     '从下方握住横杆，双手约与肩同宽，掌心朝向自己。双脚离地，手臂舒适地伸直。',

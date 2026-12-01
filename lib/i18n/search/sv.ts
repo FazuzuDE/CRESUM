@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'incline-push-up': [
+      'armhävning med händerna på bänk',
+      'armhävningar med händerna upphöjda',
+      'lutande armhävningar händer på bänk',
+      'incline push-ups på bänk',
+      'armhävningar med högt handstöd',
+    ],
     'chin-up': [
       'chin-up med underhandsgrepp',
       'chins underhand',

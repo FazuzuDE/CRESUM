@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'incline-push-up': [
+      'piegamento con mani rialzate',
+      'piegamenti con mani in appoggio alto',
+      'push-up con mani sulla panca',
+      'piegamenti su panca mani rialzate',
+      'push-up inclinati con mani rialzate',
+    ],
     'chin-up': [
       'trazione presa supina',
       'trazioni supine',

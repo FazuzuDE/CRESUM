@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'incline-push-up': [
+      'push-up med hendene på en benk',
+      'armhevinger med hendene hevet',
+      'skrå armhevinger med hendene på benk',
+      'incline push-ups på benk',
+      'armhevinger med hendene på en benk',
+    ],
     'chin-up': [
       'chin-ups underhånd',
       'chins underhåndsgrep',

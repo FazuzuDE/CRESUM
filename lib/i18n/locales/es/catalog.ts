@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.incline-push-up': 'Flexiones inclinadas con manos en banco',
   'catalog.exercise.chin-up': 'Dominadas con agarre supino',
   'catalog.equipment.pull-up-bar': 'Barra de dominadas',
   'catalog.exercise.incline-smith-machine-press':

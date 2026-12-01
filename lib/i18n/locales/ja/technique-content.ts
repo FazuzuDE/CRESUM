@@ -1,4 +1,11 @@
 export default {
+  'guide.incline-push-up.scope': '台に手を置くインクラインプッシュアップ',
+  'guide.incline-push-up.setup.0':
+    '安定したベンチに肩幅ほどの広さで手を置きます。足を後ろへ引き、つま先で支えて頭・腰・かかとを一直線にします。',
+  'guide.incline-push-up.movement.0':
+    '肘を後ろと少し外側へ曲げ、胸をベンチに近づけます。体はまっすぐに保ちます。',
+  'guide.incline-push-up.checks.0': '押し戻して腕を伸ばします。',
+  'guide.incline-push-up.mistakes.0': '手を動かしたり腰を落としたりしません。',
   'guide.chin-up.scope': '逆手懸垂（チンアップ）',
   'guide.chin-up.setup.0':
     '手のひらを自分に向けて肩幅くらいでバーを下から握ります。足を床から離し、腕を無理なく伸ばします。',

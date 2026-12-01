@@ -244,3 +244,13 @@ is a separate canonical variant from overhand pull-ups and assisted machines.
 The atlas shows lats primary and visible biceps and upper back assistance.
 
 Reference: [ACE Chin-ups](https://www.acefitness.org/resources/everyone/exercise-library/190/chin-ups/).
+
+## Hands-elevated incline push-up
+
+The hands are on a stable bench and toes on the floor, not the reverse.
+Keep the trunk aligned and lower the chest while the elbows travel back
+and slightly to the sides. Press without dropping the hips. Uses the
+existing chest primary and anterior deltoid, triceps and abdominal
+secondary load roles. This is separate from the floor push-up.
+
+Reference: [ACE Be a Chest Day Champion](https://www.acefitness.org/resources/pros/expert-articles/8972/be-a-chest-day-champion-an-evidence-based-approach-to-training-the-chest/).

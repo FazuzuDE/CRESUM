@@ -1,4 +1,12 @@
 export default {
+  'guide.incline-push-up.scope': 'Pompki z rękami na ławce',
+  'guide.incline-push-up.setup.0':
+    'Oprzyj dłonie o stabilną ławkę mniej więcej na szerokość barków. Cofnij stopy, oprzyj je na palcach i ustaw głowę, biodra i pięty w jednej linii.',
+  'guide.incline-push-up.movement.0':
+    'Zegnij łokcie do tyłu i lekko na boki, zbliżając klatkę do ławki. Nie zmieniaj linii ciała.',
+  'guide.incline-push-up.checks.0': 'Wypchnij się do prostych rąk.',
+  'guide.incline-push-up.mistakes.0':
+    'Nie przesuwaj dłoni ani nie opuszczaj bioder.',
   'guide.chin-up.scope': 'Podciąganie podchwytem',
   'guide.chin-up.setup.0':
     'Złap drążek podchwytem mniej więcej na szerokość barków. Zawiśnij ze stopami w powietrzu i wygodnie wyprostowanymi rękami.',

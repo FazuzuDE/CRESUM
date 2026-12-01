@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'incline-push-up': [
+      'push-up tangan di bangku',
+      'push-up tangan lebih tinggi',
+      'incline push up di bangku',
+      'pushup tangan terangkat',
+      'push-up miring tangan di atas bangku',
+    ],
     'chin-up': [
       'chin ups pegangan bawah',
       'chinup',

@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'incline-push-up': [
+      '손 높인 푸시업',
+      '벤치에 손 대고 하는 팔굽혀펴기',
+      '인클라인 푸쉬업 손 올리고',
+      '손 올린 벤치 푸시업',
+      '손 높인 팔굽혀펴기',
+    ],
     'chin-up': [
       '친 업',
       '친업 언더그립',

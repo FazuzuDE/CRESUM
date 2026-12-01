@@ -1,4 +1,12 @@
 export default {
+  'guide.incline-push-up.scope': 'Schuine push-up met handen op een bank',
+  'guide.incline-push-up.setup.0':
+    'Plaats je handen op schouderbreedte op een stabiele bank. Stap naar achteren op je tenen en houd hoofd, heupen en hielen op één lijn.',
+  'guide.incline-push-up.movement.0':
+    'Buig je ellebogen naar achteren en iets opzij tot je borst dicht bij de bank is. Houd je lichaam recht.',
+  'guide.incline-push-up.checks.0': 'Duw terug naar gestrekte armen.',
+  'guide.incline-push-up.mistakes.0':
+    'Laat je handen staan en zak niet door je heupen.',
   'guide.chin-up.scope': 'Chin-up met onderhandse greep',
   'guide.chin-up.setup.0':
     'Pak de stang onderhands op ongeveer schouderbreedte, handpalmen naar je toe. Hang met voeten vrij en armen comfortabel gestrekt.',

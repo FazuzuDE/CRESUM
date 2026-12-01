@@ -33,6 +33,7 @@ export default {
   'flat-dumbbell-fly': 'flat-dumbbell-fly',
   'cable-chest-fly': 'cable-chest-fly',
   'pec-deck-fly': 'pec-deck-fly',
+  'incline-push-up': 'incline-push-up',
   'push-up': 'push-up',
   'barbell-bent-over-row': 'barbell-bent-over-row',
   'cable-rope-face-pull': 'cable-rope-face-pull',

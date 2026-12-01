@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'incline-push-up': [
+      'Liegestütz mit erhöhten Händen',
+      'erhöhte Liegestütze an der Bank',
+      'Hände erhöht Liegestütz',
+      'Incline Push-ups',
+      'Liegestütze Hände auf der Bank',
+    ],
     'chin-up': [
       'Klimmzug im Untergriff',
       'Untergriff Klimmzüge',

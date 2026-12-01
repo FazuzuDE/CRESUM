@@ -1,4 +1,11 @@
 export default {
+  'guide.incline-push-up.scope': '手撐高位上斜伏地挺身',
+  'guide.incline-push-up.setup.0':
+    '雙手撐在穩固的長凳上，約與肩同寬。退後用腳尖撐地，讓頭、髖和腳跟成一直線。',
+  'guide.incline-push-up.movement.0':
+    '向後並略向外彎曲手肘，讓胸部靠近凳面。全程維持身體筆直。',
+  'guide.incline-push-up.checks.0': '推回到雙臂伸直。',
+  'guide.incline-push-up.mistakes.0': '手掌不要移位，髖部不要下沉。',
   'guide.chin-up.scope': '反手引體向上',
   'guide.chin-up.setup.0':
     '從下方握住橫槓，雙手約與肩同寬，掌心朝向自己。雙腳離地，手臂舒適地伸直。',

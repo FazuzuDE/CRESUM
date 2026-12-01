@@ -1,5 +1,16 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'incline-push-up': {
+    scope: 'Liegestütze mit erhöhten Händen',
+    setup: [
+      'Stütz dich etwa schulterbreit auf einer festen Bank ab. Geh zurück auf die Zehen und halte Kopf, Hüfte und Fersen in einer Linie.',
+    ],
+    movement: [
+      'Beuge die Ellenbogen nach hinten und etwas nach außen, bis die Brust nahe an der Bank ist. Halte den Körper dabei gerade.',
+    ],
+    checks: ['Drück zurück auf gestreckte Arme.'],
+    mistakes: ['Lass Hände und Hüfte in Position, ohne durchzuhängen.'],
+  },
   'chin-up': {
     scope: 'Klimmzüge im Untergriff',
     setup: [

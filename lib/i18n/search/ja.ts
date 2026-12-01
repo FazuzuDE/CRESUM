@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'incline-push-up': [
+      '手を高くした腕立て伏せ',
+      '台に手をつく腕立て伏せ',
+      'ベンチに手を置く腕立て伏せ',
+      '手を上げたインクラインプッシュアップ',
+      '手を台に置くプッシュアップ',
+    ],
     'chin-up': [
       'チンアップ',
       '逆手懸垂',

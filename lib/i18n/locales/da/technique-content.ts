@@ -1,4 +1,12 @@
 export default {
+  'guide.incline-push-up.scope': 'Armbøjninger med hænderne på en bænk',
+  'guide.incline-push-up.setup.0':
+    'Sæt hænderne cirka i skulderbredde på en stabil bænk. Træd tilbage på tæerne, og hold hoved, hofter og hæle på linje.',
+  'guide.incline-push-up.movement.0':
+    'Bøj albuerne bagud og lidt ud til siderne, til brystet er tæt på bænken. Hold kroppen lige.',
+  'guide.incline-push-up.checks.0': 'Pres tilbage til strakte arme.',
+  'guide.incline-push-up.mistakes.0':
+    'Hold hænderne i ro, og lad ikke hoften synke.',
   'guide.chin-up.scope': 'Chin-ups med underhåndsgreb',
   'guide.chin-up.setup.0':
     'Grib stangen med håndfladerne mod dig cirka i skulderbredde. Hæng med fødderne fri og armene behageligt strakte.',

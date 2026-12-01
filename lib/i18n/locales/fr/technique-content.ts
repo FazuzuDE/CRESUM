@@ -1,5 +1,16 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'incline-push-up': {
+    scope: 'Pompes inclinées mains sur banc',
+    setup: [
+      'Pose tes paumes sur un banc stable à largeur d’épaules. Recule sur la pointe des pieds et aligne tête, bassin et talons.',
+    ],
+    movement: [
+      'Fléchis les coudes vers l’arrière et légèrement sur les côtés jusqu’à approcher la poitrine du banc. Garde le corps droit.',
+    ],
+    checks: ['Repousse pour tendre les bras.'],
+    mistakes: ['Ne déplace pas les mains et ne laisse pas tomber le bassin.'],
+  },
   'chin-up': {
     scope: 'Tractions en supination',
     setup: [

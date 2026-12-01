@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'incline-push-up': [
+      'chống đẩy tay trên ghế',
+      'hít đất tay kê cao',
+      'chống đẩy dốc tay cao',
+      'incline push up kê tay trên ghế',
+      'chống đẩy kê tay cao',
+    ],
     'chin-up': [
       'hít xà tay ngửa',
       'chin up tay ngửa',

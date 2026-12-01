@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.incline-push-up': 'Armhävningar med händerna på bänk',
   'catalog.exercise.chin-up': 'Chins med underhandsgrepp',
   'catalog.equipment.pull-up-bar': 'Chinsstång',
   'catalog.exercise.incline-smith-machine-press':

@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'incline-push-up': [
+      'flexões inclinadas com mãos no banco',
+      'flexão com mãos elevadas',
+      'flexões com mãos no banco',
+      'flexão de braço com apoio alto',
+      'flexão de braço inclinada mãos elevadas',
+    ],
     'chin-up': [
       'barras fixas supinadas',
       'barra fixa supinada',

@@ -1,4 +1,12 @@
 export default {
+  'guide.incline-push-up.scope': 'Flexão inclinada com as mãos no banco',
+  'guide.incline-push-up.setup.0':
+    'Coloque as mãos em um banco estável na largura dos ombros. Recue sobre as pontas dos pés e alinhe cabeça, quadril e calcanhares.',
+  'guide.incline-push-up.movement.0':
+    'Dobre os cotovelos para trás e um pouco para os lados até o peito chegar perto do banco. Mantenha o corpo reto.',
+  'guide.incline-push-up.checks.0': 'Empurre até os braços estenderem.',
+  'guide.incline-push-up.mistakes.0':
+    'Não mova as mãos nem deixe o quadril cair.',
   'guide.chin-up.scope': 'Barra fixa com pegada supinada',
   'guide.chin-up.setup.0':
     'Segure a barra por baixo, aproximadamente na largura dos ombros e com as palmas voltadas para você. Fique suspenso com pés no ar e braços estendidos sem forçar.',

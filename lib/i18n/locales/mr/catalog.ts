@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.incline-push-up': 'बेंचवर हात ठेवून इन्क्लाइन पुश-अप',
   'catalog.exercise.chin-up': 'उलट पकडीचे चिन-अप',
   'catalog.equipment.pull-up-bar': 'पुल-अप बार',
   'catalog.exercise.incline-smith-machine-press': 'स्मिथ मशीनवर इन्क्लाइन प्रेस',

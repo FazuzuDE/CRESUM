@@ -1,4 +1,12 @@
 export default {
+  'guide.incline-push-up.scope': '벤치에 손을 올린 인클라인 푸시업',
+  'guide.incline-push-up.setup.0':
+    '안정된 벤치에 손바닥을 어깨너비로 댑니다. 발끝으로 뒤로 물러나 머리, 엉덩이, 발뒤꿈치를 일직선으로 둡니다.',
+  'guide.incline-push-up.movement.0':
+    '가슴이 벤치에 가까워질 때까지 팔꿈치를 뒤쪽과 약간 바깥으로 굽힙니다. 몸은 곧게 유지합니다.',
+  'guide.incline-push-up.checks.0': '밀어서 팔을 다시 폅니다.',
+  'guide.incline-push-up.mistakes.0':
+    '손을 옮기거나 엉덩이를 떨어뜨리지 않습니다.',
   'guide.chin-up.scope': '언더그립 친업',
   'guide.chin-up.setup.0':
     '손바닥을 자신에게 향하게 하고 어깨너비 정도로 바를 아래에서 잡습니다. 발을 바닥에서 떼고 팔을 편하게 폅니다.',

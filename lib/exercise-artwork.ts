@@ -113,6 +113,10 @@ const chinUpPair = {
   start: require('../assets/exercises/chin-up/start.webp'),
   finish: require('../assets/exercises/chin-up/finish.webp'),
 };
+const inclinePushUpPair = {
+  start: require('../assets/exercises/incline-push-up/start.webp'),
+  finish: require('../assets/exercises/incline-push-up/finish.webp'),
+};
 const hipThrustPair = {
   start: require('../assets/exercises/barbell-hip-thrust/start.webp'),
   finish: require('../assets/exercises/barbell-hip-thrust/finish.webp'),
@@ -463,6 +467,10 @@ const femalePairs: Readonly<
     start: require('../assets/exercises/chin-up/female/start.webp'),
     finish: require('../assets/exercises/chin-up/female/finish.webp'),
   },
+  'incline-push-up': {
+    start: require('../assets/exercises/incline-push-up/female/start.webp'),
+    finish: require('../assets/exercises/incline-push-up/female/finish.webp'),
+  },
   'barbell-hip-thrust': {
     start: require('../assets/exercises/barbell-hip-thrust/female/start.webp'),
     finish: require('../assets/exercises/barbell-hip-thrust/female/finish.webp'),
@@ -732,6 +740,7 @@ export function resolveExerciseArtwork(
   if (variantId === 'incline-smith-machine-press')
     return inclineSmithMachinePressPair[phase];
   if (variantId === 'chin-up') return chinUpPair[phase];
+  if (variantId === 'incline-push-up') return inclinePushUpPair[phase];
   if (variantId === 'barbell-hip-thrust') return hipThrustPair[phase];
   if (variantId === 'dumbbell-romanian-deadlift')
     return dumbbellRomanianDeadliftPair[phase];

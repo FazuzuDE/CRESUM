@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'incline-push-up': [
+      '上斜俯卧撑',
+      '手抬高俯卧撑',
+      '双手撑凳俯卧撑',
+      '手撑凳上斜俯卧撑',
+      '高位手撑俯卧撑',
+    ],
     'chin-up': [
       '反握引体向上',
       '反手引体',

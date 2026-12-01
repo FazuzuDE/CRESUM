@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'incline-push-up': [
+      'віджимання з руками на підвищенні',
+      'віджимань з руками на лаві',
+      'похилі віджимання від лави',
+      'відтискання від лави на груди',
+      'віджимання від лавки руками',
+    ],
     'chin-up': [
       'підтягування хватом знизу',
       'підтягувань зворотним хватом',

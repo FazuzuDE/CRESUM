@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.incline-push-up': 'تمرين الضغط المائل واليدان على المقعد',
   'catalog.exercise.chin-up': 'العقلة بقبضة سفلية',
   'catalog.equipment.pull-up-bar': 'قضيب العقلة',
   'catalog.exercise.incline-smith-machine-press':

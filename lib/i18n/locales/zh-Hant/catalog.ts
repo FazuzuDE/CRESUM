@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.incline-push-up': '手撐高位上斜伏地挺身',
   'catalog.exercise.chin-up': '反手引體向上',
   'catalog.equipment.pull-up-bar': '引體向上橫槓',
   'catalog.exercise.incline-smith-machine-press': '史密斯機上斜臥推',

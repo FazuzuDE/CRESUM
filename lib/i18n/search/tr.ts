@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'incline-push-up': [
+      'eller sehpada şınav',
+      'eller yüksekte şınav',
+      'eğimli şınav eller yukarıda',
+      'bench üzerinde ellerle şınav',
+      'incline push up eller sehpada',
+    ],
     'chin-up': [
       'ters tutuş barfiksler',
       'avuç içi kendine barfiks',

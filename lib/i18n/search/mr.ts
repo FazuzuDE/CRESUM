@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'incline-push-up': [
+      'इन्क्लाइन पुश अप्स',
+      'हात उंचावर ठेवून पुश अप',
+      'बेंचवर हात ठेवलेले पुश अप',
+      'बेंच इन्क्लाइन पुश अप',
+      'हात उंच पुश अप',
+    ],
     'chin-up': [
       'चिन अप्स',
       'अंडरहँड पुल अप',

@@ -1,4 +1,11 @@
 export default {
+  'guide.incline-push-up.scope': 'Kliky s rukama na lavičce',
+  'guide.incline-push-up.setup.0':
+    'Dej dlaně na pevnou lavičku přibližně na šířku ramen. Ustup na špičky a drž hlavu, pánev a paty v jedné linii.',
+  'guide.incline-push-up.movement.0':
+    'Pokrč lokty dozadu a mírně do stran, až se hrudník přiblíží k lavičce. Tělo drž rovně.',
+  'guide.incline-push-up.checks.0': 'Vytlač se zpět do rovných paží.',
+  'guide.incline-push-up.mistakes.0': 'Neposouvej dlaně a nespouštěj boky.',
   'guide.chin-up.scope': 'Shyby podhmatem',
   'guide.chin-up.setup.0':
     'Uchop hrazdu podhmatem přibližně na šířku ramen. Zavěs se s chodidly nad zemí a pohodlně nataženými pažemi.',
