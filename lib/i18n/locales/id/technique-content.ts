@@ -1,4 +1,13 @@
 export default {
+  'guide.elliptical-trainer.scope': 'Latihan dengan Mesin Eliptikal',
+  'guide.elliptical-trainer.setup.0':
+    'Pegang gagang tetap saat naik ke pedal satu per satu. Pijakkan kedua kaki rata pada pedal.',
+  'guide.elliptical-trainer.movement.0':
+    'Kayuh ke depan dengan halus. Jaga tubuh tegak dan arah lutut mengikuti jari kaki. Setelah posisi stabil, pegang gagang panjang yang bergerak dan ikuti irama langkah dengan gerakan halus.',
+  'guide.elliptical-trainer.checks.0':
+    'Perlahan sampai berhenti sepenuhnya sebelum turun.',
+  'guide.elliptical-trainer.mistakes.0':
+    'Jangan tumpukan berat badan pada gagang.',
   'guide.incline-push-up.scope': 'Push-Up Miring dengan Tangan di Bangku',
   'guide.incline-push-up.setup.0':
     'Letakkan telapak di bangku stabil sekitar selebar bahu. Mundur bertumpu pada ujung kaki hingga kepala, pinggul dan tumit segaris.',

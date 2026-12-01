@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.elliptical-trainer': 'Trainen op de crosstrainer',
+  'catalog.equipment.elliptical-cross-trainer': 'Elliptische crosstrainer',
   'catalog.exercise.incline-push-up': 'Schuine push-up met handen op een bank',
   'catalog.exercise.chin-up': 'Chin-up met onderhandse greep',
   'catalog.equipment.pull-up-bar': 'Optrekstang',

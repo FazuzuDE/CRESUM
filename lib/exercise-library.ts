@@ -35,6 +35,15 @@ export const exerciseLibrary = [
     movementPattern: 'cardio',
   }),
   exercise({
+    id: 'elliptical-trainer',
+    name: 'Elliptical Trainer',
+    measurement: 'duration',
+    primaryMuscles: ['quadriceps', 'glutes'],
+    secondaryMuscles: ['hamstrings', 'calves'],
+    equipment: ['machine', 'elliptical-cross-trainer'],
+    movementPattern: 'cardio',
+  }),
+  exercise({
     id: 'treadmill-walking',
     name: 'Treadmill walking',
     measurement: 'duration',
@@ -781,6 +790,7 @@ export const findExercise = (id: string): LibraryExercise | undefined => {
 export const cardioExerciseIds = {
   treadmill_walking: 'treadmill-walking',
   stationary_bike: 'upright-stationary-bike',
+  elliptical: 'elliptical-trainer',
 } as const;
 
 export function isManualWorkoutExercise({

@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'elliptical-trainer': [
+      'eliptik bisiklet',
+      'eliptik',
+      'eliptik antrenman',
+      'eliptik alet kardiyo',
+      'cross trainer eliptik',
+    ],
     'incline-push-up': [
       'eller sehpada şınav',
       'eller yüksekte şınav',
@@ -212,6 +219,11 @@ export default {
     'lying-barbell-triceps-extension': ['alna triceps', 'yatarak French press'],
   },
   equipment: {
+    'elliptical-cross-trainer': [
+      'eliptik bisiklet',
+      'eliptik',
+      'eliptik antrenman',
+    ],
     'pull-up-bar': ['Barfiks demiri'],
     'preacher-curl-bench': [
       'ez bar scott curl',

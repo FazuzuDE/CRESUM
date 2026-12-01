@@ -1,4 +1,12 @@
 export default {
+  'guide.elliptical-trainer.scope': 'Treino na elíptica',
+  'guide.elliptical-trainer.setup.0':
+    'Segura os apoios fixos e sobe para os pedais um de cada vez. Apoia toda a planta dos pés.',
+  'guide.elliptical-trainer.movement.0':
+    'Pedala para a frente com ritmo suave. Mantém o tronco direito e os joelhos na direção dos dedos dos pés. Quando estiveres estável, agarra os punhos móveis compridos e acompanha com eles o ritmo das passadas.',
+  'guide.elliptical-trainer.checks.0':
+    'Abranda até parar totalmente antes de descer.',
+  'guide.elliptical-trainer.mistakes.0': 'Não apoies o teu peso nas pegas.',
   'guide.incline-push-up.scope': 'Flexões com as mãos elevadas no banco',
   'guide.incline-push-up.setup.0':
     'Coloca as mãos num banco estável à largura dos ombros. Recua apoiado nas pontas dos pés e alinha cabeça, bacia e calcanhares.',

@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'elliptical-trainer': [
+      'ఎలిప్టికల్ మెషిన్',
+      'ఎలిప్టికల్ ట్రైనర్',
+      'క్రాస్ ట్రైనర్',
+      'ఎలిప్టికల్ కార్డియో',
+      'ఎలిప్టికల్ వర్కౌట్',
+    ],
     'incline-push-up': [
       'ఇంక్లైన్ పుష్ అప్స్',
       'బెంచ్ మీద చేతులతో పుష్ అప్',
@@ -424,6 +431,7 @@ export default {
     ],
   },
   equipment: {
+    'elliptical-cross-trainer': ['ఎలిప్టికల్ మెషిన్', 'ఎలిప్టికల్ ట్రైనర్', 'క్రాస్ ట్రైనర్'],
     'pull-up-bar': ['పుల్-అప్ బార్'],
     'preacher-curl-bench': [
       'ఈజెడ్ ప్రీచర్ కర్ల్',

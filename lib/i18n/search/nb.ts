@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'elliptical-trainer': [
+      'ellipsemaskin',
+      'ellipsemaskiner',
+      'crosstrainer',
+      'cardio på ellipsemaskin',
+      'trening på crosstrainer',
+    ],
     'incline-push-up': [
       'push-up med hendene på en benk',
       'armhevinger med hendene hevet',
@@ -386,6 +393,11 @@ export default {
     ],
   },
   equipment: {
+    'elliptical-cross-trainer': [
+      'ellipsemaskin',
+      'ellipsemaskiner',
+      'crosstrainer',
+    ],
     'pull-up-bar': ['Chinsstang'],
     'preacher-curl-bench': [
       'Scottcurler med EZ-stang',

@@ -1,4 +1,12 @@
 export default {
+  'guide.elliptical-trainer.scope': 'Træning på crosstrainer',
+  'guide.elliptical-trainer.setup.0':
+    'Hold de faste håndtag, og træd på pedalerne én ad gangen. Placér begge fødder fladt på pladerne.',
+  'guide.elliptical-trainer.movement.0':
+    'Træd jævnt fremad. Hold overkroppen oprejst og knæene i tæernes retning. Når du står stabilt, så tag fat i de lange bevægelige håndtag, og før dem roligt i takt med skridtene.',
+  'guide.elliptical-trainer.checks.0':
+    'Sænk tempoet til fuldt stop, før du stiger af.',
+  'guide.elliptical-trainer.mistakes.0': 'Læn ikke kropsvægten mod håndtagene.',
   'guide.incline-push-up.scope': 'Armbøjninger med hænderne på en bænk',
   'guide.incline-push-up.setup.0':
     'Sæt hænderne cirka i skulderbredde på en stabil bænk. Træd tilbage på tæerne, og hold hoved, hofter og hæle på linje.',

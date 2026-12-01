@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.elliptical-trainer': 'Träning på crosstrainer',
+  'catalog.equipment.elliptical-cross-trainer': 'Elliptisk crosstrainer',
   'catalog.exercise.incline-push-up': 'Armhävningar med händerna på bänk',
   'catalog.exercise.chin-up': 'Chins med underhandsgrepp',
   'catalog.equipment.pull-up-bar': 'Chinsstång',

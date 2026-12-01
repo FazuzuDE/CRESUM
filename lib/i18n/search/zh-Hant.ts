@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'elliptical-trainer': [
+      '橢圓機',
+      '橢圓訓練機',
+      '滑步機',
+      '交叉訓練機',
+      '橢圓機有氧',
+    ],
     'incline-push-up': [
       '上斜伏地挺身',
       '手抬高伏地挺身',
@@ -185,6 +192,7 @@ export default {
     'lying-barbell-triceps-extension': ['躺姿槓鈴三頭伸展', '槓鈴碎顱者'],
   },
   equipment: {
+    'elliptical-cross-trainer': ['橢圓機', '橢圓訓練機', '滑步機'],
     'pull-up-bar': ['引體向上橫槓'],
     'preacher-curl-bench': [
       '曲槓牧師凳彎舉',

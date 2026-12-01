@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.elliptical-trainer': 'Эллиптический тренажёр',
+  'catalog.equipment.elliptical-cross-trainer': 'Эллиптический кросс-тренажёр',
   'catalog.exercise.incline-push-up': 'Отжимания с руками на скамье',
   'catalog.exercise.chin-up': 'Подтягивания обратным хватом',
   'catalog.equipment.pull-up-bar': 'Перекладина для подтягиваний',

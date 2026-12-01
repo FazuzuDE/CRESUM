@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.elliptical-trainer': '일립티컬 운동',
+  'catalog.equipment.elliptical-cross-trainer': '일립티컬 크로스 트레이너',
   'catalog.exercise.incline-push-up': '벤치에 손을 올린 인클라인 푸시업',
   'catalog.exercise.chin-up': '언더그립 친업',
   'catalog.equipment.pull-up-bar': '턱걸이 바',

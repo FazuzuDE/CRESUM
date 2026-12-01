@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'elliptical-trainer': [
+      'crosstrainer',
+      'crosstrainers',
+      'elliptische trainer',
+      'elliptical training',
+      'cardio op crosstrainer',
+    ],
     'incline-push-up': [
       'schuine push-ups met handen op bank',
       'opdrukken met handen verhoogd',
@@ -297,6 +304,11 @@ export default {
     ],
   },
   equipment: {
+    'elliptical-cross-trainer': [
+      'crosstrainer',
+      'crosstrainers',
+      'elliptische trainer',
+    ],
     'pull-up-bar': ['Optrekstang'],
     'preacher-curl-bench': [
       'EZ preacher curls',

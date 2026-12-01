@@ -1,5 +1,16 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'elliptical-trainer': {
+    scope: 'Vélo elliptique',
+    setup: [
+      'Tiens les poignées fixes pour monter sur les pédales une à une. Pose les deux pieds à plat.',
+    ],
+    movement: [
+      'Pédale vers l’avant de façon régulière. Garde le buste droit et les genoux dans l’axe des pieds. Une fois stable, saisis les longues poignées mobiles et accompagne le mouvement de tes foulées.',
+    ],
+    checks: ['Ralentis jusqu’à l’arrêt complet avant de descendre.'],
+    mistakes: ['Ne mets pas ton poids sur les poignées.'],
+  },
   'incline-push-up': {
     scope: 'Pompes inclinées mains sur banc',
     setup: [

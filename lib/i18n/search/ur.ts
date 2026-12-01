@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'elliptical-trainer': [
+      'ایلیپٹیکل مشین',
+      'ایلیپٹیکل',
+      'کراس ٹرینر',
+      'ایلیپٹیکل کارڈیو',
+      'ایلیپٹیکل ٹرینر',
+    ],
     'incline-push-up': [
       'انکلائن پش اپس',
       'بینچ پر ہاتھ والے پش اپ',
@@ -439,6 +446,7 @@ export default {
     ],
   },
   equipment: {
+    'elliptical-cross-trainer': ['ایلیپٹیکل مشین', 'ایلیپٹیکل', 'کراس ٹرینر'],
     'pull-up-bar': ['پل اپ بار'],
     'preacher-curl-bench': [
       'ای زی بار اسکاٹ کرلز',

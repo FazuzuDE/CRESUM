@@ -1,4 +1,12 @@
 export default {
+  'guide.elliptical-trainer.scope': 'Treino no elíptico',
+  'guide.elliptical-trainer.setup.0':
+    'Segure as barras fixas e suba nos pedais um por vez. Apoie os dois pés por inteiro.',
+  'guide.elliptical-trainer.movement.0':
+    'Pedale para a frente de forma suave. Mantenha o tronco ereto e os joelhos na direção dos dedos dos pés. Quando estiver estável, segure as manoplas móveis longas e mova-as suavemente no ritmo das passadas.',
+  'guide.elliptical-trainer.checks.0':
+    'Desacelere até parar por completo antes de descer.',
+  'guide.elliptical-trainer.mistakes.0': 'Não apoie seu peso nas barras.',
   'guide.incline-push-up.scope': 'Flexão inclinada com as mãos no banco',
   'guide.incline-push-up.setup.0':
     'Coloque as mãos em um banco estável na largura dos ombros. Recue sobre as pontas dos pés e alinhe cabeça, quadril e calcanhares.',

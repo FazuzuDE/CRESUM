@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.elliptical-trainer': 'Tập với máy elliptical',
+  'catalog.equipment.elliptical-cross-trainer': 'Máy elliptical tập cardio',
   'catalog.exercise.incline-push-up': 'Chống đẩy tay kê cao trên ghế',
   'catalog.exercise.chin-up': 'Kéo xà đơn tay ngửa',
   'catalog.equipment.pull-up-bar': 'Xà đơn',

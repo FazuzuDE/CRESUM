@@ -1,4 +1,13 @@
 export default {
+  'guide.elliptical-trainer.scope': 'Trainen op de crosstrainer',
+  'guide.elliptical-trainer.setup.0':
+    'Houd de vaste grepen vast en stap één voor één op de pedalen. Zet beide voeten plat op de voetplaten.',
+  'guide.elliptical-trainer.movement.0':
+    'Trap soepel vooruit. Blijf rechtop en houd je knieën in de richting van je tenen. Pak de lange bewegende handgrepen vast zodra je stabiel staat en beweeg ze soepel mee met je passen.',
+  'guide.elliptical-trainer.checks.0':
+    'Rem af tot volledige stilstand voordat je afstapt.',
+  'guide.elliptical-trainer.mistakes.0':
+    'Leun niet met je gewicht op de handgrepen.',
   'guide.incline-push-up.scope': 'Schuine push-up met handen op een bank',
   'guide.incline-push-up.setup.0':
     'Plaats je handen op schouderbreedte op een stabiele bank. Stap naar achteren op je tenen en houd hoofd, heupen en hielen op één lijn.',

@@ -2,6 +2,7 @@ import {
   adjustCardioGoal,
   cardioElapsed,
   readCardioTimers,
+  isCardioExerciseId,
   type CardioTimer,
 } from '../cardio-timer';
 
@@ -36,4 +37,16 @@ it('preserves elapsed time when adjusting the goal and does not resume after exp
     goalSeconds: 75,
     startedAt: undefined,
   });
+});
+
+it('recognizes the elliptical without allowing strength ids to start cardio', () => {
+  expect(isCardioExerciseId('elliptical-trainer')).toBe(true);
+  expect(isCardioExerciseId('chin-up')).toBe(false);
+  expect(
+    readCardioTimers(
+      JSON.stringify({
+        elliptical: { ...timer, exerciseId: 'elliptical-trainer' },
+      }),
+    ).get('elliptical')?.exerciseId,
+  ).toBe('elliptical-trainer');
 });

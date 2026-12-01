@@ -1,4 +1,10 @@
 export const techniqueSources = {
+  'life-fitness-elliptical-safety': {
+    publisher: 'Life Fitness',
+    title: 'How to Mount and Dismount Your Atmos Elliptical Safely',
+    url: 'https://support.lifefitness.com/hc/en-us/articles/42861901438359-How-to-Mount-and-Dismount-Your-Atmos-Elliptical-Safely',
+    checkedOn: '2026-12-01',
+  },
   'ace-incline-push-up': {
     publisher: 'American Council on Exercise',
     title:

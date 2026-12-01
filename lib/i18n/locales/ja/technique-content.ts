@@ -1,4 +1,12 @@
 export default {
+  'guide.elliptical-trainer.scope': 'エリプティカルトレーナー',
+  'guide.elliptical-trainer.setup.0':
+    '固定ハンドルを握り、片足ずつペダルに乗ります。両足裏をプレートにしっかり置きます。',
+  'guide.elliptical-trainer.movement.0':
+    '前方向へなめらかに漕ぎます。体を起こし、膝をつま先の方向に向けます。 姿勢が安定したら長い可動ハンドルを握り、足の動きに合わせてなめらかに動かします。',
+  'guide.elliptical-trainer.checks.0':
+    'ゆっくり減速し、完全に止まってから降ります。',
+  'guide.elliptical-trainer.mistakes.0': 'ハンドルに体重を預けません。',
   'guide.incline-push-up.scope': '台に手を置くインクラインプッシュアップ',
   'guide.incline-push-up.setup.0':
     '安定したベンチに肩幅ほどの広さで手を置きます。足を後ろへ引き、つま先で支えて頭・腰・かかとを一直線にします。',

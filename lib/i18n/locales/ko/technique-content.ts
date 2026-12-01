@@ -1,4 +1,12 @@
 export default {
+  'guide.elliptical-trainer.scope': '일립티컬 운동',
+  'guide.elliptical-trainer.setup.0':
+    '고정 손잡이를 잡고 한 발씩 페달에 올라섭니다. 양 발바닥을 페달에 평평하게 댑니다.',
+  'guide.elliptical-trainer.movement.0':
+    '앞으로 부드럽게 페달을 밟습니다. 상체를 세우고 무릎을 발끝 방향으로 움직입니다. 자세가 안정되면 긴 움직이는 손잡이를 잡고 발걸음의 리듬에 맞춰 부드럽게 움직이세요.',
+  'guide.elliptical-trainer.checks.0':
+    '완전히 멈출 때까지 서서히 속도를 줄인 뒤 내립니다.',
+  'guide.elliptical-trainer.mistakes.0': '손잡이에 체중을 싣지 않습니다.',
   'guide.incline-push-up.scope': '벤치에 손을 올린 인클라인 푸시업',
   'guide.incline-push-up.setup.0':
     '안정된 벤치에 손바닥을 어깨너비로 댑니다. 발끝으로 뒤로 물러나 머리, 엉덩이, 발뒤꿈치를 일직선으로 둡니다.',

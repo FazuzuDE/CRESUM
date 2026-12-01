@@ -3,6 +3,14 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'elliptical-trainer': [
+      'ellipticals',
+      'elliptical workout',
+      'cross trainer',
+      'elliptical cross trainer',
+      'elliptical with fixed handles',
+      'elliptical with moving handles',
+    ],
     'incline-push-up': [
       'incline push ups',
       'incline pushups',
@@ -243,6 +251,11 @@ export default {
     ],
   },
   equipment: {
+    'elliptical-cross-trainer': [
+      'ellipticals',
+      'elliptical workout',
+      'cross trainer',
+    ],
     'pull-up-bar': ['Pull-Up Bar'],
     'preacher-curl-bench': [
       'EZ preacher curls',

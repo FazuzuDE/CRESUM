@@ -2,6 +2,14 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'elliptical-trainer': [
+      'เครื่องเดินวงรี',
+      'เครื่องเดินวงรีออกกำลัง',
+      'อิลิปติคอล',
+      'เครื่องเอลลิปติคอล',
+      'ครอสเทรนเนอร์',
+      'คาร์ดิโอเครื่องเดินวงรี',
+    ],
     'incline-push-up': [
       'วิดพื้นมือสูง',
       'วิดพื้นยกมือบนม้านั่ง',
@@ -309,6 +317,11 @@ export default {
     ],
   },
   equipment: {
+    'elliptical-cross-trainer': [
+      'เครื่องเดินวงรี',
+      'เครื่องเดินวงรีออกกำลัง',
+      'อิลิปติคอล',
+    ],
     'pull-up-bar': ['บาร์ดึงข้อ'],
     'preacher-curl-bench': [
       'พรีเชอร์เคิร์ลบาร์อีซี',

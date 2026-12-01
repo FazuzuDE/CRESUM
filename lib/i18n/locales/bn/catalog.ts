@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.elliptical-trainer': 'এলিপটিক্যাল মেশিনে ব্যায়াম',
+  'catalog.equipment.elliptical-cross-trainer': 'এলিপটিক্যাল ক্রস ট্রেনার',
   'catalog.exercise.incline-push-up': 'বেঞ্চে হাত রেখে ইনক্লাইন পুশ-আপ',
   'catalog.exercise.chin-up': 'উল্টো গ্রিপে চিন-আপ',
   'catalog.equipment.pull-up-bar': 'পুল-আপ বার',

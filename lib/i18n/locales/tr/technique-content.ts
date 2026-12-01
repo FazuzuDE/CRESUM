@@ -1,4 +1,12 @@
 export default {
+  'guide.elliptical-trainer.scope': 'Eliptik Bisiklet Antrenmanı',
+  'guide.elliptical-trainer.setup.0':
+    'Sabit tutacaklara tutunarak pedallara tek tek bas. Ayak tabanlarını platformlara tam yerleştir.',
+  'guide.elliptical-trainer.movement.0':
+    'Yumuşak bir ritimde ileri doğru pedal çevir. Dik dur ve dizlerini ayak uçlarının yönünde tut. Dengeni sağladıktan sonra uzun hareketli tutacakları kavra ve adımlarının ritmine uygun, akıcı biçimde hareket ettir.',
+  'guide.elliptical-trainer.checks.0':
+    'İnmeden önce tamamen durana kadar yavaşla.',
+  'guide.elliptical-trainer.mistakes.0': 'Ağırlığını tutacaklara verme.',
   'guide.incline-push-up.scope': 'Eller Sehpada Eğik Şınav',
   'guide.incline-push-up.setup.0':
     'Avuçlarını sağlam sehpaya omuz genişliğinde koy. Ayak uçları üzerinde geriye adım at, başını, kalçanı ve topuklarını hizala.',

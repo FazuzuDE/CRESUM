@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'elliptical-trainer': [
+      'এলিপটিক্যাল মেশিন',
+      'এলিপটিক্যাল ট্রেনার',
+      'ক্রস ট্রেনার',
+      'এলিপটিক্যাল কার্ডিও',
+      'এলিপটিক্যাল ওয়ার্কআউট',
+    ],
     'incline-push-up': [
       'ইনক্লাইন পুশ আপস',
       'হাত উঁচু পুশ আপ',
@@ -345,6 +352,11 @@ export default {
     ],
   },
   equipment: {
+    'elliptical-cross-trainer': [
+      'এলিপটিক্যাল মেশিন',
+      'এলিপটিক্যাল ট্রেনার',
+      'ক্রস ট্রেনার',
+    ],
     'pull-up-bar': ['পুল-আপ বার'],
     'preacher-curl-bench': [
       'ইজেড প্রিচার কার্ল',

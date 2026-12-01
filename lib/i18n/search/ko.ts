@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'elliptical-trainer': [
+      '일립티컬',
+      '일립티컬 머신',
+      '엘립티컬',
+      '크로스 트레이너',
+      '일립티컬 유산소',
+    ],
     'incline-push-up': [
       '손 높인 푸시업',
       '벤치에 손 대고 하는 팔굽혀펴기',
@@ -211,6 +218,7 @@ export default {
     ],
   },
   equipment: {
+    'elliptical-cross-trainer': ['일립티컬', '일립티컬 머신', '엘립티컬'],
     'pull-up-bar': ['턱걸이 바'],
     'preacher-curl-bench': [
       '이지바 프리쳐 컬',

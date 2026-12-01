@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.elliptical-trainer': 'エリプティカルトレーナー',
+  'catalog.equipment.elliptical-cross-trainer':
+    'エリプティカル・クロストレーナー',
   'catalog.exercise.incline-push-up': '台に手を置くインクラインプッシュアップ',
   'catalog.exercise.chin-up': '逆手懸垂（チンアップ）',
   'catalog.equipment.pull-up-bar': '懸垂バー',

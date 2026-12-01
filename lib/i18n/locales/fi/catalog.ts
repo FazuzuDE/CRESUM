@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.elliptical-trainer': 'Crosstrainer-harjoitus',
+  'catalog.equipment.elliptical-cross-trainer': 'Ellipsilaite',
   'catalog.exercise.incline-push-up': 'Punnerrus kädet penkillä',
   'catalog.exercise.chin-up': 'Leuanveto vastaotteella',
   'catalog.equipment.pull-up-bar': 'Leuanvetotanko',

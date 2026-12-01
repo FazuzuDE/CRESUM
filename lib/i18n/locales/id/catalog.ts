@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.elliptical-trainer': 'Latihan dengan Mesin Eliptikal',
+  'catalog.equipment.elliptical-cross-trainer': 'Mesin cross trainer eliptikal',
   'catalog.exercise.incline-push-up': 'Push-Up Miring dengan Tangan di Bangku',
   'catalog.exercise.chin-up': 'Chin-Up dengan Pegangan Bawah',
   'catalog.equipment.pull-up-bar': 'Palang pull-up',

@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.elliptical-trainer': 'Vélo elliptique',
+  'catalog.equipment.elliptical-cross-trainer':
+    'Vélo elliptique d’entraînement',
   'catalog.exercise.incline-push-up': 'Pompes inclinées mains sur banc',
   'catalog.exercise.chin-up': 'Tractions en supination',
   'catalog.equipment.pull-up-bar': 'Barre de traction',

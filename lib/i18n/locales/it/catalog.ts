@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.elliptical-trainer': 'Allenamento sull’ellittica',
+  'catalog.equipment.elliptical-cross-trainer': 'Trainer ellittico',
   'catalog.exercise.incline-push-up':
     'Piegamenti inclinati con mani sulla panca',
   'catalog.exercise.chin-up': 'Trazioni alla sbarra in supinazione',

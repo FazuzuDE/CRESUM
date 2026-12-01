@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.elliptical-trainer': '橢圓機訓練',
+  'catalog.equipment.elliptical-cross-trainer': '橢圓交叉訓練機',
   'catalog.exercise.incline-push-up': '手撐高位上斜伏地挺身',
   'catalog.exercise.chin-up': '反手引體向上',
   'catalog.equipment.pull-up-bar': '引體向上橫槓',
