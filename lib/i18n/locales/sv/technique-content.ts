@@ -1,4 +1,13 @@
 export default {
+  'guide.elliptical-trainer.scope': 'Träning på crosstrainer',
+  'guide.elliptical-trainer.setup.0':
+    'Håll i de fasta handtagen när du kliver upp på pedalerna en i taget. Sätt båda fötterna plant på plattorna.',
+  'guide.elliptical-trainer.movement.0':
+    'Trampa mjukt framåt. Håll dig upprätt och låt knäna följa tårnas riktning. När du står stadigt, ta tag i de långa rörliga handtagen och för dem mjukt i takt med stegen.',
+  'guide.elliptical-trainer.checks.0':
+    'Sakta in till helt stilla innan du kliver av.',
+  'guide.elliptical-trainer.mistakes.0':
+    'Luta inte kroppsvikten mot handtagen.',
   'guide.incline-push-up.scope': 'Armhävningar med händerna på bänk',
   'guide.incline-push-up.setup.0':
     'Sätt händerna ungefär axelbrett på en stadig bänk. Backa upp på tå och håll huvud, höfter och hälar i en linje.',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.elliptical-trainer': 'Trénink na eliptickém trenažéru',
+  'catalog.equipment.elliptical-cross-trainer': 'Eliptický trenažér',
   'catalog.exercise.incline-push-up': 'Kliky s rukama na lavičce',
   'catalog.exercise.chin-up': 'Shyby podhmatem',
   'catalog.equipment.pull-up-bar': 'Hrazda na shyby',

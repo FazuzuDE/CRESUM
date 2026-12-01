@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.elliptical-trainer': 'எலிப்டிக்கல் இயந்திரப் பயிற்சி',
+  'catalog.equipment.elliptical-cross-trainer': 'எலிப்டிக்கல் கிராஸ் டிரெய்னர்',
   'catalog.exercise.incline-push-up': 'பெஞ்சில் கைகளை வைத்து சாய்வு புஷ்-அப்',
   'catalog.exercise.chin-up': 'கீழ்ப்பிடி சின்-அப்',
   'catalog.equipment.pull-up-bar': 'புல்-அப் கம்பி',

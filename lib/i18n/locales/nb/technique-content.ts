@@ -1,4 +1,13 @@
 export default {
+  'guide.elliptical-trainer.scope': 'Trening på ellipsemaskin',
+  'guide.elliptical-trainer.setup.0':
+    'Hold i de faste håndtakene når du trår opp på pedalene én av gangen. Legg begge føttene flatt på platene.',
+  'guide.elliptical-trainer.movement.0':
+    'Tråkk jevnt framover. Hold kroppen oppreist og la knærne følge tærnes retning. Når du står stødig, tar du tak i de lange bevegelige håndtakene og fører dem jevnt i takt med stegene.',
+  'guide.elliptical-trainer.checks.0':
+    'Senk farten til alt står stille før du går av.',
+  'guide.elliptical-trainer.mistakes.0':
+    'Ikke legg kroppsvekten på håndtakene.',
   'guide.incline-push-up.scope': 'Push-ups med hendene på en benk',
   'guide.incline-push-up.setup.0':
     'Plasser hendene omtrent i skulderbredde på en stabil benk. Gå bakover på tærne og hold hode, hofter og hæler på linje.',

@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'elliptical-trainer': [
+      'جهاز بيضاوي',
+      'إليبتيكال',
+      'أوربتراك',
+      'كروس ترينر بيضاوي',
+      'كارديو على الجهاز البيضاوي',
+    ],
     'incline-push-up': [
       'ضغط مائل واليدان على المقعد',
       'ضغط مع رفع اليدين',
@@ -330,6 +337,7 @@ export default {
     ],
   },
   equipment: {
+    'elliptical-cross-trainer': ['جهاز بيضاوي', 'إليبتيكال', 'أوربتراك'],
     'pull-up-bar': ['قضيب العقلة'],
     'preacher-curl-bench': [
       'تمرين بايسبس سكوت ببار EZ',

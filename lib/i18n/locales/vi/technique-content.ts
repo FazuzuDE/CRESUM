@@ -1,4 +1,13 @@
 export default {
+  'guide.elliptical-trainer.scope': 'Tập với máy elliptical',
+  'guide.elliptical-trainer.setup.0':
+    'Giữ tay nắm cố định và bước lên từng bàn đạp. Đặt cả bàn chân trên mỗi bàn đạp.',
+  'guide.elliptical-trainer.movement.0':
+    'Đạp về phía trước đều và nhẹ. Giữ người thẳng, đầu gối hướng theo mũi chân. Khi đã đứng vững, nắm hai tay cầm dài di động và đưa chúng nhịp nhàng theo bước chân.',
+  'guide.elliptical-trainer.checks.0':
+    'Giảm tốc đến khi dừng hẳn rồi mới bước xuống.',
+  'guide.elliptical-trainer.mistakes.0':
+    'Không tì trọng lượng cơ thể lên tay nắm.',
   'guide.incline-push-up.scope': 'Chống đẩy tay kê cao trên ghế',
   'guide.incline-push-up.setup.0':
     'Đặt hai bàn tay rộng bằng vai trên ghế vững. Lùi lại chống bằng mũi chân, giữ đầu, hông và gót trên một đường thẳng.',

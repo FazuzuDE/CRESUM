@@ -1,0 +1,70 @@
+{
+  "male": {
+    "start": {
+      "model": "male",
+      "phase": "start",
+      "artworkRevision": "elliptical-cross-trainer-r6",
+      "placementRevision": "elliptical-cross-trainer-wordmark-r6",
+      "sourceSha256": "5d270f45366573f7ee467bacbb0f53f96ff9f1c132d93cad32a59cd980fc1519",
+      "diptychSha256": "aed29a8d42bee5ef9642600bd663a2de61f628fcd11383a8bdfabd1bc3d7b712",
+      "matrixNormalized": [0.0009, 0, 0, 0.0009, 0.161, 0.714],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "front-flywheel-cover-below-highlight",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "male",
+      "phase": "finish",
+      "artworkRevision": "elliptical-cross-trainer-r6",
+      "placementRevision": "elliptical-cross-trainer-wordmark-r6",
+      "sourceSha256": "5d270f45366573f7ee467bacbb0f53f96ff9f1c132d93cad32a59cd980fc1519",
+      "diptychSha256": "aed29a8d42bee5ef9642600bd663a2de61f628fcd11383a8bdfabd1bc3d7b712",
+      "matrixNormalized": [0.0009, 0, 0, 0.0009, 0.161, 0.714],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "front-flywheel-cover-below-highlight",
+      "builtinWordmark": "cresum"
+    }
+  },
+  "female": {
+    "start": {
+      "model": "female",
+      "phase": "start",
+      "artworkRevision": "elliptical-cross-trainer-r6",
+      "placementRevision": "elliptical-cross-trainer-wordmark-r6",
+      "sourceSha256": "5d270f45366573f7ee467bacbb0f53f96ff9f1c132d93cad32a59cd980fc1519",
+      "diptychSha256": "aed29a8d42bee5ef9642600bd663a2de61f628fcd11383a8bdfabd1bc3d7b712",
+      "matrixNormalized": [0.0009, 0, 0, 0.0009, 0.161, 0.714],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "front-flywheel-cover-below-highlight",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "female",
+      "phase": "finish",
+      "artworkRevision": "elliptical-cross-trainer-r6",
+      "placementRevision": "elliptical-cross-trainer-wordmark-r6",
+      "sourceSha256": "5d270f45366573f7ee467bacbb0f53f96ff9f1c132d93cad32a59cd980fc1519",
+      "diptychSha256": "aed29a8d42bee5ef9642600bd663a2de61f628fcd11383a8bdfabd1bc3d7b712",
+      "matrixNormalized": [0.0009, 0, 0, 0.0009, 0.161, 0.714],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "front-flywheel-cover-below-highlight",
+      "builtinWordmark": "cresum"
+    }
+  }
+}

@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'elliptical-trainer': [
+      'elíptica',
+      'elípticas',
+      'bicicleta elíptica',
+      'cardio na elíptica',
+      'cross trainer elíptico',
+    ],
     'incline-push-up': [
       'flexão com mãos elevadas',
       'flexões com mãos no banco',
@@ -262,6 +269,7 @@ export default {
     ],
   },
   equipment: {
+    'elliptical-cross-trainer': ['elíptica', 'elípticas', 'bicicleta elíptica'],
     'pull-up-bar': ['Barra de elevações'],
     'preacher-curl-bench': [
       'roscas Scott com barra EZ',

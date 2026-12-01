@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.elliptical-trainer': 'Trening na orbitreku',
+  'catalog.equipment.elliptical-cross-trainer': 'Orbitrek eliptyczny',
   'catalog.exercise.incline-push-up': 'Pompki z rękami na ławce',
   'catalog.exercise.chin-up': 'Podciąganie podchwytem',
   'catalog.equipment.pull-up-bar': 'Drążek do podciągania',

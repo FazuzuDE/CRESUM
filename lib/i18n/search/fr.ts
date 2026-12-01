@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'elliptical-trainer': [
+      'elliptique',
+      'vélos elliptiques',
+      'cardio elliptique',
+      'cross trainer elliptique',
+      'entraînement sur elliptique',
+    ],
     'incline-push-up': [
       'pompe inclinée mains sur banc',
       'pompes mains surélevées',
@@ -213,6 +220,11 @@ export default {
     ],
   },
   equipment: {
+    'elliptical-cross-trainer': [
+      'elliptique',
+      'vélos elliptiques',
+      'cardio elliptique',
+    ],
     'pull-up-bar': ['Barre de traction'],
     'preacher-curl-bench': [
       'curls au pupitre barre EZ',

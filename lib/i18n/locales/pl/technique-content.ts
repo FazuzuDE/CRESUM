@@ -1,4 +1,13 @@
 export default {
+  'guide.elliptical-trainer.scope': 'Trening na orbitreku',
+  'guide.elliptical-trainer.setup.0':
+    'Chwyć nieruchome uchwyty i wejdź kolejno na oba pedały. Oprzyj całe stopy na platformach.',
+  'guide.elliptical-trainer.movement.0':
+    'Pedałuj płynnie do przodu. Utrzymuj wyprostowaną pozycję i kieruj kolana zgodnie z kierunkiem stóp. Gdy stoisz stabilnie, chwyć długie ruchome uchwyty i prowadź je płynnie w rytmie kroków.',
+  'guide.elliptical-trainer.checks.0':
+    'Zwolnij do całkowitego zatrzymania przed zejściem.',
+  'guide.elliptical-trainer.mistakes.0':
+    'Nie opieraj ciężaru ciała na uchwytach.',
   'guide.incline-push-up.scope': 'Pompki z rękami na ławce',
   'guide.incline-push-up.setup.0':
     'Oprzyj dłonie o stabilną ławkę mniej więcej na szerokość barków. Cofnij stopy, oprzyj je na palcach i ustaw głowę, biodra i pięty w jednej linii.',

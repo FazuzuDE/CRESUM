@@ -1,4 +1,12 @@
 export default {
+  'guide.elliptical-trainer.scope': 'Crosstrainer-harjoitus',
+  'guide.elliptical-trainer.setup.0':
+    'Pidä kiinni kiinteistä kahvoista ja astu polkimille yksi jalka kerrallaan. Aseta koko jalkapohjat alustoille.',
+  'guide.elliptical-trainer.movement.0':
+    'Polje tasaisesti eteenpäin. Pysy pystyssä ja suuntaa polvet varpaiden suuntaisesti. Kun seisot vakaasti, tartu pitkiin liikkuviin kahvoihin ja liikuta niitä tasaisesti askelten tahdissa.',
+  'guide.elliptical-trainer.checks.0':
+    'Hidasta pysähdyksiin ennen kuin astut alas.',
+  'guide.elliptical-trainer.mistakes.0': 'Älä nojaa painollasi kahvoihin.',
   'guide.incline-push-up.scope': 'Punnerrus kädet penkillä',
   'guide.incline-push-up.setup.0':
     'Aseta kämmenet tukevalle penkille noin hartioiden leveydelle. Astu taakse varpaiden varaan, ja pidä pää, lantio ja kantapäät samassa linjassa.',

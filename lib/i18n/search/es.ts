@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'elliptical-trainer': [
+      'elíptica',
+      'elípticas',
+      'bicicleta elíptica',
+      'cardio en elíptica',
+      'cross trainer elíptico',
+    ],
     'incline-push-up': [
       'flexión inclinada con manos en banco',
       'flexiones con manos elevadas',
@@ -216,6 +223,7 @@ export default {
     ],
   },
   equipment: {
+    'elliptical-cross-trainer': ['elíptica', 'elípticas', 'bicicleta elíptica'],
     'pull-up-bar': ['Barra de dominadas'],
     'preacher-curl-bench': [
       'curls en banco Scott barra Z',

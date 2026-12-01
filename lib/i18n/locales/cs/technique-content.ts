@@ -1,4 +1,12 @@
 export default {
+  'guide.elliptical-trainer.scope': 'Trénink na eliptickém trenažéru',
+  'guide.elliptical-trainer.setup.0':
+    'Drž se pevných madel a nastup na pedály postupně. Celá chodidla polož na plošiny.',
+  'guide.elliptical-trainer.movement.0':
+    'Šlapej plynule vpřed. Stůj stále vzpřímeně a kolena směřuj stejně jako špičky. Jakmile stojíš stabilně, uchop dlouhá pohyblivá madla a veď je plynule v rytmu kroků.',
+  'guide.elliptical-trainer.checks.0':
+    'Před sestoupením zpomal do úplného zastavení.',
+  'guide.elliptical-trainer.mistakes.0': 'Nepřenášej váhu těla na madla.',
   'guide.incline-push-up.scope': 'Kliky s rukama na lavičce',
   'guide.incline-push-up.setup.0':
     'Dej dlaně na pevnou lavičku přibližně na šířku ramen. Ustup na špičky a drž hlavu, pánev a paty v jedné linii.',

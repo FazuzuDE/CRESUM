@@ -61,6 +61,7 @@ export function defaultExerciseEquipment(exerciseId: string): string[] {
   // The generic tag remains searchable; the illustrated machine is the default.
   const equipment =
     exercise.equipment.includes('hip-thrust-machine') ||
+    exercise.equipment.includes('elliptical-cross-trainer') ||
     exercise.equipment.includes('lateral-raise-machine')
       ? exercise.equipment.filter((id) => id !== 'machine')
       : exercise.equipment.includes('preacher-curl-bench')

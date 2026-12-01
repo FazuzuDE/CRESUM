@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'elliptical-trainer': [
+      'Crosstrainer',
+      'Crosstrainer Training',
+      'Ellipsentrainer',
+      'Ellipsen Trainer',
+      'Training am Ellipsentrainer',
+    ],
     'incline-push-up': [
       'Liegestütz mit erhöhten Händen',
       'erhöhte Liegestütze an der Bank',
@@ -219,6 +226,11 @@ export default {
     'lying-barbell-triceps-extension': ['Stirndrücken', 'French Press liegend'],
   },
   equipment: {
+    'elliptical-cross-trainer': [
+      'Crosstrainer',
+      'Crosstrainer Training',
+      'Ellipsentrainer',
+    ],
     'pull-up-bar': ['Klimmzugstange'],
     'preacher-curl-bench': [
       'Scottcurl SZ',

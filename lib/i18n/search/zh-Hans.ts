@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'elliptical-trainer': [
+      '椭圆机',
+      '椭圆仪',
+      '椭圆健身机',
+      '交叉训练机',
+      '椭圆机有氧',
+    ],
     'incline-push-up': [
       '上斜俯卧撑',
       '手抬高俯卧撑',
@@ -177,6 +184,7 @@ export default {
     'lying-barbell-triceps-extension': ['杠铃碎颅者', '杠铃仰卧三头伸展'],
   },
   equipment: {
+    'elliptical-cross-trainer': ['椭圆机', '椭圆仪', '椭圆健身机'],
     'pull-up-bar': ['引体向上横杆'],
     'preacher-curl-bench': [
       '曲杆牧师凳弯举',

@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'elliptical-trainer': [
+      'crosstrainer',
+      'crosstrainerit',
+      'ellipsilaite',
+      'ellipsilaiteharjoitus',
+      'crosstrainer treeni',
+    ],
     'incline-push-up': [
       'punnerrukset kädet penkillä',
       'punnerrus korotetuilla käsillä',
@@ -401,6 +408,11 @@ export default {
     ],
   },
   equipment: {
+    'elliptical-cross-trainer': [
+      'crosstrainer',
+      'crosstrainerit',
+      'ellipsilaite',
+    ],
     'pull-up-bar': ['Leuanvetotanko'],
     'preacher-curl-bench': [
       'Scott-käännöt EZ-tangolla',

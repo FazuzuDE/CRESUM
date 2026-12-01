@@ -3,6 +3,15 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'elliptical-trainer': [
+      'эллипс',
+      'эллипсы',
+      'на эллипсе',
+      'орбитрек',
+      'кросс-тренажёр',
+      'эллипсоид',
+      'эллиптического тренажера',
+    ],
     'incline-push-up': [
       'отжимание с руками на скамье',
       'отжиманий с руками на скамье',
@@ -390,6 +399,7 @@ export default {
     ],
   },
   equipment: {
+    'elliptical-cross-trainer': ['эллипс', 'эллипсы', 'на эллипсе'],
     'pull-up-bar': ['Перекладина для подтягиваний'],
     'preacher-curl-bench': [
       'сгибания рук с ез грифом на скамье скотта',

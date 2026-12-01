@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'elliptical-trainer': [
+      'எலிப்டிக்கல் இயந்திரம்',
+      'எலிப்டிக்கல் மெஷின்',
+      'கிராஸ் டிரெய்னர்',
+      'எலிப்டிக்கல் கார்டியோ',
+      'எலிப்டிக்கல் வொர்க்அவுட்',
+    ],
     'incline-push-up': [
       'இன்க்ளைன் புஷ் அப்ஸ்',
       'பெஞ்சில் கை வைத்து புஷ் அப்',
@@ -238,6 +245,11 @@ export default {
     ],
   },
   equipment: {
+    'elliptical-cross-trainer': [
+      'எலிப்டிக்கல் இயந்திரம்',
+      'எலிப்டிக்கல் மெஷின்',
+      'கிராஸ் டிரெய்னர்',
+    ],
     'pull-up-bar': ['புல்-அப் கம்பி'],
     'preacher-curl-bench': [
       'ஈஸி பார் பிரீச்சர் கர்ல்',

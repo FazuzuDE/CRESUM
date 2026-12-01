@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.elliptical-trainer': 'ออกกำลังบนเครื่องเดินวงรี',
+  'catalog.equipment.elliptical-cross-trainer': 'เครื่องเดินวงรีสำหรับคาร์ดิโอ',
   'catalog.exercise.incline-push-up': 'วิดพื้นแบบมือวางบนม้านั่ง',
   'catalog.exercise.chin-up': 'ชินอัพจับหงาย',
   'catalog.equipment.pull-up-bar': 'บาร์ดึงข้อ',

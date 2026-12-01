@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'elliptical-trainer': [
+      'ellittica',
+      'ellittiche',
+      'bici ellittica',
+      'cardio su ellittica',
+      'cross trainer ellittico',
+    ],
     'incline-push-up': [
       'piegamento con mani rialzate',
       'piegamenti con mani in appoggio alto',
@@ -202,6 +209,7 @@ export default {
     ],
   },
   equipment: {
+    'elliptical-cross-trainer': ['ellittica', 'ellittiche', 'bici ellittica'],
     'pull-up-bar': ['Sbarra per trazioni'],
     'preacher-curl-bench': [
       'curl su panca Scott con EZ',

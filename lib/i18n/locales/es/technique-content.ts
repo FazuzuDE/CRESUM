@@ -1,4 +1,13 @@
 export default {
+  'guide.elliptical-trainer.scope': 'Entrenamiento en elíptica',
+  'guide.elliptical-trainer.setup.0':
+    'Sujeta las empuñaduras fijas al subir a los pedales uno a uno. Apoya ambos pies por completo.',
+  'guide.elliptical-trainer.movement.0':
+    'Pedalea hacia delante con suavidad. Mantén el tronco erguido y orienta las rodillas hacia los dedos de los pies. Cuando estés estable, sujeta las empuñaduras móviles largas y acompaña con ellas el ritmo de tus zancadas.',
+  'guide.elliptical-trainer.checks.0':
+    'Reduce el ritmo hasta detenerte antes de bajar.',
+  'guide.elliptical-trainer.mistakes.0':
+    'No cargues tu peso en las empuñaduras.',
   'guide.incline-push-up.scope': 'Flexiones inclinadas con manos en banco',
   'guide.incline-push-up.setup.0':
     'Pon las palmas sobre un banco firme a la anchura de los hombros. Retrocede sobre las puntas de los pies y alinea cabeza, cadera y talones.',

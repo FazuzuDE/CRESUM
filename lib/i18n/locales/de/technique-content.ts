@@ -1,5 +1,16 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'elliptical-trainer': {
+    scope: 'Training auf dem Crosstrainer',
+    setup: [
+      'Halt dich an den festen Griffen fest und steig nacheinander auf die Pedale. Stell beide Füße ganz auf die Trittflächen.',
+    ],
+    movement: [
+      'Tritt gleichmäßig vorwärts. Bleib aufrecht und führe die Knie in Richtung der Zehen. Wenn du sicher stehst, greif die langen beweglichen Griffe und führe sie gleichmäßig im Rhythmus deiner Schritte.',
+    ],
+    checks: ['Werde vor dem Absteigen langsam und warte bis zum Stillstand.'],
+    mistakes: ['Stütz dein Körpergewicht nicht auf den Griffen ab.'],
+  },
   'incline-push-up': {
     scope: 'Liegestütze mit erhöhten Händen',
     setup: [

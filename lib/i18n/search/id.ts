@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'elliptical-trainer': [
+      'mesin eliptikal',
+      'mesin elliptical',
+      'cross trainer',
+      'latihan elliptical',
+      'kardio eliptikal',
+    ],
     'incline-push-up': [
       'push-up tangan di bangku',
       'push-up tangan lebih tinggi',
@@ -250,6 +257,11 @@ export default {
     ],
   },
   equipment: {
+    'elliptical-cross-trainer': [
+      'mesin eliptikal',
+      'mesin elliptical',
+      'cross trainer',
+    ],
     'pull-up-bar': ['Palang pull-up'],
     'preacher-curl-bench': [
       'curl preacher pakai EZ bar',

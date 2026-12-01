@@ -80,6 +80,19 @@ export const techniqueCatalog = {
     ],
     sources: ['horizon-upright-bike-owner-guide'],
   },
+  'elliptical-trainer': {
+    revision: 1,
+    scope: 'Elliptical Trainer',
+    setup: [
+      'Hold the fixed grips as you step onto the pedals one at a time. Rest both feet flat on their platforms.',
+    ],
+    movement: [
+      'Pedal forward in smooth cycles. Stay upright and let your knees follow the direction of your toes. Once steady, hold the long moving handles and guide them smoothly in time with your stride.',
+    ],
+    checks: ['Slow to a complete stop before stepping off.'],
+    mistakes: ['Do not lean your weight on the handles.'],
+    sources: ['life-fitness-elliptical-safety'],
+  },
   'treadmill-walking': {
     revision: 1,
     scope: 'Walking on a motorized treadmill.',

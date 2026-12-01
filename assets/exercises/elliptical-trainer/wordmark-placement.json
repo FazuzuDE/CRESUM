@@ -1,0 +1,70 @@
+{
+  "male": {
+    "start": {
+      "model": "male",
+      "phase": "start",
+      "artworkRevision": "elliptical-trainer-r6",
+      "placementRevision": "elliptical-trainer-wordmark-r1",
+      "sourceSha256": "12ad49e84d4952075e83afb61ef0f9afecad804eb57178042e020f0b13e42697",
+      "diptychSha256": "a551ea05a9ce7cee2a0ef941dcf249ce61108aaf97519075acae689b4aa419cb",
+      "matrixNormalized": [0.000967033, 0, 0, 0.000967033, 0.145, 0.76],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "lower-rail-plaque-below-highlight",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "male",
+      "phase": "finish",
+      "artworkRevision": "elliptical-trainer-r6",
+      "placementRevision": "elliptical-trainer-wordmark-r1",
+      "sourceSha256": "9bff6c8b436c76a7df107fa07b9cc0ebe9ed25674adc4171893cfd00afb5bd80",
+      "diptychSha256": "a551ea05a9ce7cee2a0ef941dcf249ce61108aaf97519075acae689b4aa419cb",
+      "matrixNormalized": [0.000967033, 0, 0, 0.000967033, 0.145, 0.76],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "lower-rail-plaque-below-highlight",
+      "builtinWordmark": "cresum"
+    }
+  },
+  "female": {
+    "start": {
+      "model": "female",
+      "phase": "start",
+      "artworkRevision": "elliptical-trainer-r6",
+      "placementRevision": "elliptical-trainer-wordmark-r1",
+      "sourceSha256": "bd9cf04e2199b279c80d54fba1540be393fcf6669afcc32ebd275b13d9f68ede",
+      "diptychSha256": "79aa1360a6566f505365f840f040240267da62ce5e3fb96dd1d31831bcd24c40",
+      "matrixNormalized": [0.000967033, 0, 0, 0.000967033, 0.145, 0.76],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "lower-rail-plaque-below-highlight",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "female",
+      "phase": "finish",
+      "artworkRevision": "elliptical-trainer-r6",
+      "placementRevision": "elliptical-trainer-wordmark-r1",
+      "sourceSha256": "4c84e926e12109203daaeebb0f1a0a8845b0ce6f7c8d8a3c19df8877afa4f2e5",
+      "diptychSha256": "79aa1360a6566f505365f840f040240267da62ce5e3fb96dd1d31831bcd24c40",
+      "matrixNormalized": [0.000967033, 0, 0, 0.000967033, 0.145, 0.76],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "lower-rail-plaque-below-highlight",
+      "builtinWordmark": "cresum"
+    }
+  }
+}

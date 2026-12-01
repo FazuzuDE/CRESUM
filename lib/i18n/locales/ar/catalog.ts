@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.elliptical-trainer': 'تمرين على الجهاز البيضاوي',
+  'catalog.equipment.elliptical-cross-trainer': 'جهاز التدريب البيضاوي',
   'catalog.exercise.incline-push-up': 'تمرين الضغط المائل واليدان على المقعد',
   'catalog.exercise.chin-up': 'العقلة بقبضة سفلية',
   'catalog.equipment.pull-up-bar': 'قضيب العقلة',

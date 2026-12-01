@@ -1,4 +1,11 @@
 export default {
+  'guide.elliptical-trainer.scope': '椭圆机训练',
+  'guide.elliptical-trainer.setup.0':
+    '握住固定把手，一只脚一只脚地踩上踏板。双脚全脚掌贴住踏板。',
+  'guide.elliptical-trainer.movement.0':
+    '平稳向前踏动。保持躯干直立，让膝盖与脚尖同向。 站稳后握住两侧的长活动把手，随步伐平稳地带动把手。',
+  'guide.elliptical-trainer.checks.0': '慢慢减速到完全停止再下来。',
+  'guide.elliptical-trainer.mistakes.0': '不要把体重压在把手上。',
   'guide.incline-push-up.scope': '手撑高位上斜俯卧撑',
   'guide.incline-push-up.setup.0':
     '双手撑在稳固的长凳上，约与肩同宽。退后用脚尖撑地，让头、髋和脚跟成一条直线。',

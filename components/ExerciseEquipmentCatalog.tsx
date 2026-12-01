@@ -27,6 +27,7 @@ import { ExerciseArtworkWordmark } from './ExerciseArtworkWordmark';
 import { useLocalization } from './LocalizationProvider';
 
 const catalogArtwork: Record<string, ImageSourcePropType | undefined> = {
+  'elliptical-cross-trainer': require('../assets/equipment/elliptical-cross-trainer.webp'),
   'pull-up-bar': require('../assets/equipment/pull-up-bar.webp'),
   'preacher-curl-bench': require('../assets/equipment/preacher-curl-bench.webp'),
   'lateral-raise-machine': require('../assets/equipment/lateral-raise-machine.webp'),
@@ -181,7 +182,8 @@ export function ExerciseEquipmentCatalog({
                           item.id === 'parallel-dip-bars' ||
                           item.id === 'lateral-raise-machine' ||
                           item.id === 'preacher-curl-bench' ||
-                          item.id === 'pull-up-bar') ? (
+                          item.id === 'pull-up-bar' ||
+                          item.id === 'elliptical-cross-trainer') ? (
                         <View style={s.image}>
                           <Image
                             source={source}

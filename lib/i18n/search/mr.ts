@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'elliptical-trainer': [
+      'एलिप्टिकल मशीन',
+      'एलिप्टिकल ट्रेनर',
+      'क्रॉस ट्रेनर',
+      'एलिप्टिकल कार्डिओ',
+      'एलिप्टिकल वर्कआउट',
+    ],
     'incline-push-up': [
       'इन्क्लाइन पुश अप्स',
       'हात उंचावर ठेवून पुश अप',
@@ -333,6 +340,7 @@ export default {
     ],
   },
   equipment: {
+    'elliptical-cross-trainer': ['एलिप्टिकल मशीन', 'एलिप्टिकल ट्रेनर', 'क्रॉस ट्रेनर'],
     'pull-up-bar': ['पुल-अप बार'],
     'preacher-curl-bench': [
       'ईझी बार प्रीचर कर्ल',

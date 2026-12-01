@@ -254,3 +254,19 @@ existing chest primary and anterior deltoid, triceps and abdominal
 secondary load roles. This is separate from the floor push-up.
 
 Reference: [ACE Be a Chest Day Champion](https://www.acefitness.org/resources/pros/expert-articles/8972/be-a-chest-day-champion-an-evidence-based-approach-to-training-the-chest/).
+
+## Elliptical trainer with moving handles
+
+The illustration shows the same two linked pedals and long moving levers
+in both pictures. Use the short, stationary grips to get on and off.
+Once stable with both feet supported, hold the long levers and follow
+the pedal rhythm without hanging on the grips. Keep the torso tall and
+the knees tracking the toes. Slow to a full stop before stepping off.
+
+The muscle map emphasizes quadriceps and glutes, with hamstrings and
+calves secondary. The hands guide rather than force the levers; arm
+effort varies with how much the user pushes and pulls. The countdown
+records time and saves it to the workout history, not strength sets,
+console data, cadence, distance or calories.
+
+Reference: [Life Fitness cross-trainer safety](https://support.lifefitness.com/hc/en-us/articles/42861901438359-How-to-Mount-and-Dismount-Your-Atmos-Elliptical-Safely).

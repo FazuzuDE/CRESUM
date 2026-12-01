@@ -105,62 +105,68 @@ it('restores rest after background suspension without replaying an old haptic', 
   }
 });
 
-it('reads the committed program countdown when remounted during a pending write', async () => {
-  await AsyncStorage.removeItem(CARDIO_TIMERS_KEY);
-  const realSetItem = jest
-    .mocked(AsyncStorage.setItem)
-    .getMockImplementation()!;
-  let release!: () => void;
-  const hold = new Promise<void>((resolve) => {
-    release = resolve;
-  });
-  const write = jest
-    .spyOn(AsyncStorage, 'setItem')
-    .mockImplementation(async (key, value) => {
-      if (key === CARDIO_TIMERS_KEY) await hold;
-      return realSetItem(key, value);
-    });
-  const screen = () => (
-    <CardioCountdown
-      sessionId="session"
-      exerciseId="treadmill-walking"
-      goalSeconds={60}
-      now={Date.now()}
-      history={history}
-    />
-  );
-  let view!: ReturnType<typeof create>;
-  const button = (title: string) =>
-    view.root
-      .findAllByType(AppButton)
-      .find((node: { props: { title: string } }) => node.props.title === title);
-  try {
-    await act(async () => {
-      view = create(screen());
-    });
-    await act(async () => {
-      void button('Start cardio')!.props.onPress();
-    });
-    expect(
-      write.mock.calls.filter(([key]) => key === CARDIO_TIMERS_KEY),
-    ).toHaveLength(1);
-    await act(async () => view.unmount());
-    await act(async () => {
-      view = create(screen());
-    });
-    await act(async () => {
-      release();
-      await waitForCardioWrites();
-    });
-    expect(Boolean(button('Pause'))).toBe(true);
-    expect(Boolean(button('Start cardio'))).toBe(false);
-  } finally {
-    await act(async () => {
-      release();
-      await waitForCardioWrites();
-      view?.unmount();
-    });
-    write.mockImplementation(realSetItem);
+it.each(['treadmill-walking', 'elliptical-trainer'] as const)(
+  'reads the %s countdown when remounted during a pending write',
+  async (exerciseId) => {
     await AsyncStorage.removeItem(CARDIO_TIMERS_KEY);
-  }
-});
+    const realSetItem = jest
+      .mocked(AsyncStorage.setItem)
+      .getMockImplementation()!;
+    let release!: () => void;
+    const hold = new Promise<void>((resolve) => {
+      release = resolve;
+    });
+    const write = jest
+      .spyOn(AsyncStorage, 'setItem')
+      .mockImplementation(async (key, value) => {
+        if (key === CARDIO_TIMERS_KEY) await hold;
+        return realSetItem(key, value);
+      });
+    write.mockClear();
+    const screen = () => (
+      <CardioCountdown
+        sessionId="session"
+        exerciseId={exerciseId}
+        goalSeconds={60}
+        now={Date.now()}
+        history={history}
+      />
+    );
+    let view!: ReturnType<typeof create>;
+    const button = (title: string) =>
+      view.root
+        .findAllByType(AppButton)
+        .find(
+          (node: { props: { title: string } }) => node.props.title === title,
+        );
+    try {
+      await act(async () => {
+        view = create(screen());
+      });
+      await act(async () => {
+        void button('Start cardio')!.props.onPress();
+      });
+      expect(
+        write.mock.calls.filter(([key]) => key === CARDIO_TIMERS_KEY),
+      ).toHaveLength(1);
+      await act(async () => view.unmount());
+      await act(async () => {
+        view = create(screen());
+      });
+      await act(async () => {
+        release();
+        await waitForCardioWrites();
+      });
+      expect(Boolean(button('Pause'))).toBe(true);
+      expect(Boolean(button('Start cardio'))).toBe(false);
+    } finally {
+      await act(async () => {
+        release();
+        await waitForCardioWrites();
+        view?.unmount();
+      });
+      write.mockImplementation(realSetItem);
+      await AsyncStorage.removeItem(CARDIO_TIMERS_KEY);
+    }
+  },
+);

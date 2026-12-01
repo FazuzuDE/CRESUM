@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.elliptical-trainer': 'Training auf dem Crosstrainer',
+  'catalog.equipment.elliptical-cross-trainer': 'Ellipsen-Crosstrainer',
   'catalog.exercise.incline-push-up': 'Liegestütze mit erhöhten Händen',
   'catalog.exercise.chin-up': 'Klimmzüge im Untergriff',
   'catalog.equipment.pull-up-bar': 'Klimmzugstange',

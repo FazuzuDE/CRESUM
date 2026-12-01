@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'elliptical-trainer': [
+      'orbitrek',
+      'orbitreki',
+      'trenażer eliptyczny',
+      'cardio na orbitreku',
+      'ćwiczenia na orbitreku',
+    ],
     'incline-push-up': [
       'pompka z rękami na ławce',
       'pompki z dłońmi na podwyższeniu',
@@ -221,6 +228,11 @@ export default {
     ],
   },
   equipment: {
+    'elliptical-cross-trainer': [
+      'orbitrek',
+      'orbitreki',
+      'trenażer eliptyczny',
+    ],
     'pull-up-bar': ['Drążek do podciągania'],
     'preacher-curl-bench': [
       'uginanie EZ na modlitewniku',

@@ -437,7 +437,7 @@ it('offers a read-only full library page with working search and Back', () => {
   }
 });
 
-it('lets the active workout add both cardio exercises', () => {
+it('lets the active workout add the available cardio exercises', () => {
   const onAdd = jest.fn();
   const view = renderLibrary(
     <ExerciseLibrary
@@ -460,6 +460,10 @@ it('lets the active workout add both cardio exercises', () => {
   expect(
     findPressable(view, 'Add Upright stationary bike')?.props.disabled,
   ).toBe(false);
+  expect(findPressable(view, 'Add Elliptical Trainer')?.props.disabled).toBe(
+    false,
+  );
+  expect(findPressable(view, 'Technique for Elliptical Trainer')).toBeDefined();
   expect(findPressable(view, 'Technique for Treadmill walking')).toBeDefined();
   expect(
     findPressable(view, 'Technique for Upright stationary bike'),
@@ -471,9 +475,11 @@ it('lets the active workout add both cardio exercises', () => {
   act(() =>
     findPressable(view, 'Add Upright stationary bike')?.props.onPress(),
   );
+  act(() => findPressable(view, 'Add Elliptical Trainer')?.props.onPress());
   expect(onAdd.mock.calls.map(([entry]) => entry.id)).toEqual([
     'treadmill-walking',
     'upright-stationary-bike',
+    'elliptical-trainer',
   ]);
   act(() => view.unmount());
 });

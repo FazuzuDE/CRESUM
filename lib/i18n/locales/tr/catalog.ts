@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.elliptical-trainer': 'Eliptik Bisiklet Antrenmanı',
+  'catalog.equipment.elliptical-cross-trainer': 'Eliptik kondisyon aleti',
   'catalog.exercise.incline-push-up': 'Eller Sehpada Eğik Şınav',
   'catalog.exercise.chin-up': 'Ters Tutuş Barfiks',
   'catalog.equipment.pull-up-bar': 'Barfiks demiri',

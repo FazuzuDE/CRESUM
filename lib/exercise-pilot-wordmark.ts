@@ -1,3 +1,5 @@
+import ellipticalTrainerWordmark from '../assets/exercises/elliptical-trainer/wordmark-placement.json';
+import ellipticalCrossTrainerWordmark from '../assets/equipment/elliptical-cross-trainer-wordmark.json';
 import inclinePushUpWordmark from '../assets/exercises/incline-push-up/wordmark-placement.json';
 import chinUpWordmark from '../assets/exercises/chin-up/wordmark-placement.json';
 import pullUpBarWordmark from '../assets/equipment/pull-up-bar-wordmark.json';
@@ -14,6 +16,8 @@ import machineHipThrustWordmark from '../assets/exercises/machine-hip-thrust/wor
 import hipThrustEquipmentWordmark from '../assets/equipment/hip-thrust-machine-wordmark.json';
 import inclineBarbellWordmark from '../assets/exercises/incline-barbell-bench-press/wordmark-placement.json';
 const artwork = {
+  'elliptical-trainer': ellipticalTrainerWordmark,
+  'elliptical-cross-trainer': ellipticalCrossTrainerWordmark,
   'incline-push-up': inclinePushUpWordmark,
   'chin-up': chinUpWordmark,
   'pull-up-bar': pullUpBarWordmark,

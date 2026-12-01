@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'elliptical-trainer': [
+      'eliptický trenažér',
+      'eliptické trenažéry',
+      'orbitrek',
+      'eliptical',
+      'crosstrainer eliptický',
+    ],
     'incline-push-up': [
       'klik s rukama na lavičce',
       'kliky s vyvýšenými dlaněmi',
@@ -259,6 +266,11 @@ export default {
     ],
   },
   equipment: {
+    'elliptical-cross-trainer': [
+      'eliptický trenažér',
+      'eliptické trenažéry',
+      'orbitrek',
+    ],
     'pull-up-bar': ['Hrazda na shyby'],
     'preacher-curl-bench': [
       'zdvihy EZ na Scottově lavici',

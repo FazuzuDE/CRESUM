@@ -1,4 +1,11 @@
 export default {
+  'guide.elliptical-trainer.scope': '橢圓機訓練',
+  'guide.elliptical-trainer.setup.0':
+    '握住固定把手，一隻腳一隻腳地踩上踏板。雙腳全腳掌貼住踏板。',
+  'guide.elliptical-trainer.movement.0':
+    '平穩向前踩踏。保持身體直立，讓膝蓋與腳尖同向。 站穩後握住兩側的長活動把手，隨步伐平穩地帶動把手。',
+  'guide.elliptical-trainer.checks.0': '慢慢減速到完全停止再下來。',
+  'guide.elliptical-trainer.mistakes.0': '不要把體重壓在把手上。',
   'guide.incline-push-up.scope': '手撐高位上斜伏地挺身',
   'guide.incline-push-up.setup.0':
     '雙手撐在穩固的長凳上，約與肩同寬。退後用腳尖撐地，讓頭、髖和腳跟成一直線。',

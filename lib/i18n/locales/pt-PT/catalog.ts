@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.elliptical-trainer': 'Treino na elíptica',
+  'catalog.equipment.elliptical-cross-trainer': 'Máquina elíptica de treino',
   'catalog.exercise.incline-push-up': 'Flexões com as mãos elevadas no banco',
   'catalog.exercise.chin-up': 'Elevações na barra com pega supinada',
   'catalog.equipment.pull-up-bar': 'Barra de elevações',

@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'elliptical-trainer': [
+      'エリプティカル',
+      'クロストレーナー',
+      'エリプティカルマシン',
+      'クロストレーナー運動',
+      'エリプティカル有酸素',
+    ],
     'incline-push-up': [
       '手を高くした腕立て伏せ',
       '台に手をつく腕立て伏せ',
@@ -306,6 +313,11 @@ export default {
     ],
   },
   equipment: {
+    'elliptical-cross-trainer': [
+      'エリプティカル',
+      'クロストレーナー',
+      'エリプティカルマシン',
+    ],
     'pull-up-bar': ['懸垂バー'],
     'preacher-curl-bench': [
       'EZバープリーチャーカール',

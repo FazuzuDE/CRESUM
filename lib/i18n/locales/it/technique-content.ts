@@ -1,4 +1,13 @@
 export default {
+  'guide.elliptical-trainer.scope': 'Allenamento sull’ellittica',
+  'guide.elliptical-trainer.setup.0':
+    'Afferra le maniglie fisse e sali sui pedali uno alla volta. Appoggia entrambi i piedi per intero.',
+  'guide.elliptical-trainer.movement.0':
+    'Pedala in avanti con un movimento fluido. Resta eretto e mantieni le ginocchia nella direzione delle dita dei piedi. Quando sei stabile, afferra le lunghe impugnature mobili e accompagnale con fluidità al ritmo dei passi.',
+  'guide.elliptical-trainer.checks.0':
+    'Rallenta fino a fermarti prima di scendere.',
+  'guide.elliptical-trainer.mistakes.0':
+    'Non scaricare il peso sulle maniglie.',
   'guide.incline-push-up.scope': 'Piegamenti inclinati con mani sulla panca',
   'guide.incline-push-up.setup.0':
     'Poggia le mani su una panca stabile circa alla larghezza delle spalle. Arretra sulle punte e allinea testa, bacino e talloni.',

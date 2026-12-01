@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'elliptical-trainer': [
+      'máy elliptical',
+      'máy đi bộ trên không',
+      'máy tập elip',
+      'máy cross trainer',
+      'tập cardio máy elip',
+    ],
     'incline-push-up': [
       'chống đẩy tay trên ghế',
       'hít đất tay kê cao',
@@ -375,6 +382,11 @@ export default {
     ],
   },
   equipment: {
+    'elliptical-cross-trainer': [
+      'máy elliptical',
+      'máy đi bộ trên không',
+      'máy tập elip',
+    ],
     'pull-up-bar': ['Xà đơn'],
     'preacher-curl-bench': [
       'cuốn tay ghế Scott thanh EZ',

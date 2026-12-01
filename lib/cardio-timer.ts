@@ -15,7 +15,8 @@ export function isCardioExerciseId(
 ): id is CardioTimer['exerciseId'] {
   return (
     id === cardioExerciseIds.treadmill_walking ||
-    id === cardioExerciseIds.stationary_bike
+    id === cardioExerciseIds.stationary_bike ||
+    id === cardioExerciseIds.elliptical
   );
 }
 
