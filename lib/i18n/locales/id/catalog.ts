@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.flat-dumbbell-fly': 'Dumbbell Fly di Bangku Datar',
   'catalog.exercise.parallel-bar-dip': 'Dip pada Palang Paralel',
   'catalog.equipment.parallel-dip-bars': 'Palang paralel untuk dip',
   'catalog.exercise.machine-hip-thrust': 'Hip Thrust dengan Mesin',

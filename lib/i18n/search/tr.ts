@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'flat-dumbbell-fly': [
+      'düz sehpa dambıl açış',
+      'dambılla göğüs açışı',
+      'düz sehpada dumbbell fly',
+      'düz sehpada dambıl açmaları',
+      'yatarak dambılla açış',
+    ],
     'parallel-bar-dip': [
       'paralel bar dips',
       'paralel barda dip',

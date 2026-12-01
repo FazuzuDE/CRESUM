@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'flat-dumbbell-fly': [
+      'fly tạ đơn ghế phẳng',
+      'banh ngực tạ đơn ghế phẳng',
+      'ép ngực tạ đơn ghế phẳng',
+      'nằm dang tay tạ đơn',
+      'dumbbell fly ghế phẳng',
+    ],
     'parallel-bar-dip': [
       'chống xà kép',
       'dip xà kép',

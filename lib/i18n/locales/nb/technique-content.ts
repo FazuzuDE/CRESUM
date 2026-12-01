@@ -1,4 +1,13 @@
 export default {
+  'guide.flat-dumbbell-fly.scope': 'Flyes med manualer på flat benk',
+  'guide.flat-dumbbell-fly.setup.0':
+    'Legg deg på en flat benk med føttene i gulvet og hodet, øvre rygg og setet støttet. Hold manualene over brystet med håndflatene mot hverandre og lett bøyde albuer.',
+  'guide.flat-dumbbell-fly.movement.0':
+    'Åpne armene i en bred bue til brysthøyde eller litt over. Hold albuevinkelen og håndleddene stabile.',
+  'guide.flat-dumbbell-fly.checks.0':
+    'Før armene sammen i samme bue over brystet.',
+  'guide.flat-dumbbell-fly.mistakes.0':
+    'Stopp ved en behagelig strekk; ikke gjør bevegelsen om til press.',
   'guide.parallel-bar-dip.scope': 'Dips på parallelle stenger',
   'guide.parallel-bar-dip.setup.0':
     'Grip godt rundt begge stengene. Hold deg oppe på strake armer med skuldrene bort fra ørene og føttene over gulvet.',

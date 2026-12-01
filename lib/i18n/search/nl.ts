@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'flat-dumbbell-fly': [
+      'dumbbell flyes op vlakke bank',
+      'dumbbell flies plat',
+      'liggende dumbbell fly',
+      'borstfly met dumbbells',
+      'dumbbell fly vlak',
+    ],
     'parallel-bar-dip': [
       'dip aan parallelle stangen',
       'dips zonder hulp',

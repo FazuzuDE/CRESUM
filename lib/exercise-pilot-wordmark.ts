@@ -1,3 +1,4 @@
+import flatDumbbellFlyWordmark from '../assets/exercises/flat-dumbbell-fly/wordmark-placement.json';
 import parallelBarDipWordmark from '../assets/exercises/parallel-bar-dip/wordmark-placement.json';
 import parallelDipBarsWordmark from '../assets/equipment/parallel-dip-bars-wordmark.json';
 import type { AssetModel } from './exercise-variant-model';
@@ -5,6 +6,7 @@ import machineHipThrustWordmark from '../assets/exercises/machine-hip-thrust/wor
 import hipThrustEquipmentWordmark from '../assets/equipment/hip-thrust-machine-wordmark.json';
 import inclineBarbellWordmark from '../assets/exercises/incline-barbell-bench-press/wordmark-placement.json';
 const artwork = {
+  'flat-dumbbell-fly': flatDumbbellFlyWordmark,
   'parallel-bar-dip': parallelBarDipWordmark,
   'parallel-dip-bars': parallelDipBarsWordmark,
   'hip-thrust-machine': hipThrustEquipmentWordmark,

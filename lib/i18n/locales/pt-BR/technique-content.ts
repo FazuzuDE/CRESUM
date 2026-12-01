@@ -1,4 +1,12 @@
 export default {
+  'guide.flat-dumbbell-fly.scope': 'Crucifixo reto com halteres',
+  'guide.flat-dumbbell-fly.setup.0':
+    'Deite no banco reto com os pés no chão e cabeça, parte superior das costas e glúteos apoiados. Segure os halteres acima do peito, palmas voltadas uma para a outra e cotovelos levemente flexionados.',
+  'guide.flat-dumbbell-fly.movement.0':
+    'Abra os braços em arco até a altura do peito ou pouco acima. Mantenha estáveis o ângulo dos cotovelos e os punhos.',
+  'guide.flat-dumbbell-fly.checks.0': 'Feche os braços pelo mesmo arco.',
+  'guide.flat-dumbbell-fly.mistakes.0':
+    'Não ultrapasse um alongamento confortável nem transforme o movimento em supino.',
   'guide.parallel-bar-dip.scope': 'Mergulho nas barras paralelas',
   'guide.parallel-bar-dip.setup.0':
     'Segure firme as duas barras. Sustente-se com os braços estendidos, os ombros longe das orelhas e os pés fora do chão.',

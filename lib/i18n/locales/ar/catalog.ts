@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.flat-dumbbell-fly': 'تفتيح الصدر بالدمبل على مقعد مسطح',
   'catalog.exercise.parallel-bar-dip': 'تمرين الغطس على المتوازي',
   'catalog.equipment.parallel-dip-bars': 'قضبان متوازية للغطس',
   'catalog.exercise.machine-hip-thrust': 'دفع الورك على الجهاز',

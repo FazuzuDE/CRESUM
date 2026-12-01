@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'flat-dumbbell-fly': [
+      'hantelfly på plan bänk',
+      'liggande hantelflyes',
+      'flyes med hantlar på plan bänk',
+      'bröstflyes med hantlar',
+      'hantelflyes liggande',
+    ],
     'parallel-bar-dip': [
       'dips i räcke',
       'dips utan assistans',

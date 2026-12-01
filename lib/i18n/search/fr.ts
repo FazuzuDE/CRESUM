@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'flat-dumbbell-fly': [
+      'écartés couchés haltères',
+      'écarté haltères banc plat',
+      'fly haltères sur banc plat',
+      'écartés à plat avec haltères',
+      'ouvertures avec haltères sur banc plat',
+    ],
     'parallel-bar-dip': [
       'dips barres parallèles',
       'dips sans assistance',

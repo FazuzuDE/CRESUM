@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'flat-dumbbell-fly': [
+      'تفتيح دمبل مسطح',
+      'تفتيح بالدمبل على بنش مسطح',
+      'فلاي دمبل على مقعد مسطح',
+      'تمرين فتح الصدر بالدمبل',
+      'تمرين تفتيح دمبل مستلقيا',
+    ],
     'parallel-bar-dip': [
       'غطس على المتوازي',
       'تمرين المتوازي للصدر',

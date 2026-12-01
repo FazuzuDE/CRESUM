@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.flat-dumbbell-fly':
+    'Rozpažování s jednoručkami na rovné lavici',
   'catalog.exercise.parallel-bar-dip': 'Kliky na bradlech',
   'catalog.equipment.parallel-dip-bars': 'Paralelní bradla na dipy',
   'catalog.exercise.machine-hip-thrust': 'Hip thrust na stroji',

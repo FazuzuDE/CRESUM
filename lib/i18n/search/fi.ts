@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'flat-dumbbell-fly': [
+      'vipunostot tasapenkillä',
+      'käsipainovipunosto maaten',
+      'ristiveto käsipainoilla tasapenkillä',
+      'dumbbell fly tasapenkillä',
+      'levitys käsipainoilla tasapenkillä',
+    ],
     'parallel-bar-dip': [
       'dipit nojapuilla',
       'nojapuudippi',

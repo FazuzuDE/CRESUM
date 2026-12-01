@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'flat-dumbbell-fly': [
+      'manualflyes på flat benk',
+      'liggende flyes med manualer',
+      'dumbbell flyes flat benk',
+      'brystflyes med manualer',
+      'flyes på flatbenk',
+    ],
     'parallel-bar-dip': [
       'dip på parallelle stenger',
       'dips i stativ',

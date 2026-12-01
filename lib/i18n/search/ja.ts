@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'flat-dumbbell-fly': [
+      'フラットダンベルフライ',
+      'ダンベルフライ平ベンチ',
+      'フラットベンチでダンベルフライ',
+      'ライイングダンベルフライ',
+      'ダンベルチェストフライ',
+    ],
     'parallel-bar-dip': [
       'パラレルバーディップス',
       '平行棒でディップ',

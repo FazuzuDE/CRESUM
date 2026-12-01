@@ -1,4 +1,12 @@
 export default {
+  'guide.flat-dumbbell-fly.scope': '플랫 벤치 덤벨 플라이',
+  'guide.flat-dumbbell-fly.setup.0':
+    '평평한 벤치에 누워 발을 바닥에, 머리와 등 위쪽 및 엉덩이를 벤치에 댑니다. 손바닥이 마주 보게 하고 팔꿈치를 조금 굽혀 가슴 위에 덤벨을 듭니다.',
+  'guide.flat-dumbbell-fly.movement.0':
+    '팔을 넓은 호를 그리듯 가슴 높이 또는 약간 위까지 벌립니다. 팔꿈치 각도와 손목을 안정적으로 유지합니다.',
+  'guide.flat-dumbbell-fly.checks.0': '같은 호를 따라 가슴 위로 팔을 모읍니다.',
+  'guide.flat-dumbbell-fly.mistakes.0':
+    '편한 범위 이상으로 내리거나 프레스 동작으로 바꾸지 않습니다.',
   'guide.parallel-bar-dip.scope': '평행봉 딥스',
   'guide.parallel-bar-dip.setup.0':
     '두 평행봉을 단단히 잡습니다. 팔을 펴서 몸을 지탱하고 어깨를 귀에서 멀리 두며 발을 바닥에서 뗍니다.',

@@ -1,4 +1,13 @@
 export default {
+  'guide.flat-dumbbell-fly.scope': 'Aperturas con mancuernas en banco plano',
+  'guide.flat-dumbbell-fly.setup.0':
+    'Túmbate en un banco plano, con los pies firmes y la cabeza, espalda alta y cadera apoyadas. Sostén las mancuernas sobre el pecho, con las palmas enfrentadas y los codos un poco flexionados.',
+  'guide.flat-dumbbell-fly.movement.0':
+    'Abre los brazos en un arco amplio hasta la altura del pecho o un poco más arriba. Mantén estables el ángulo del codo y las muñecas.',
+  'guide.flat-dumbbell-fly.checks.0':
+    'Cierra por el mismo arco sobre el pecho.',
+  'guide.flat-dumbbell-fly.mistakes.0':
+    'No bajes más allá de un estiramiento cómodo ni conviertas el movimiento en un press.',
   'guide.parallel-bar-dip.scope': 'Fondos en barras paralelas',
   'guide.parallel-bar-dip.setup.0':
     'Agarra bien ambas barras. Sostente con los brazos rectos, los hombros alejados de las orejas y los pies en el aire.',

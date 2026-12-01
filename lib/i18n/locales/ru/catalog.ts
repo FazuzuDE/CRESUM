@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.flat-dumbbell-fly':
+    'Разведение гантелей лёжа на горизонтальной скамье',
   'catalog.exercise.parallel-bar-dip': 'Отжимания на брусьях',
   'catalog.equipment.parallel-dip-bars': 'Параллельные брусья',
   'catalog.exercise.machine-hip-thrust': 'Ягодичный мост в тренажёре',

@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.flat-dumbbell-fly': '平板啞鈴飛鳥',
   'catalog.exercise.parallel-bar-dip': '雙槓臂屈伸',
   'catalog.equipment.parallel-dip-bars': '雙槓訓練架',
   'catalog.exercise.machine-hip-thrust': '器械臀推',

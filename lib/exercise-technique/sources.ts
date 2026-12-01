@@ -1,4 +1,10 @@
 export const techniqueSources = {
+  'ace-lying-chest-fly': {
+    publisher: 'American Council on Exercise',
+    title: 'Lying Chest Fly',
+    url: 'https://www.acefitness.org/resources/everyone/exercise-library/21/lying-chest-fly/',
+    checkedOn: '2026-11-30',
+  },
   'ace-parallel-dip': {
     publisher: 'American Council on Exercise',
     title: 'ACE-Sponsored Research: Top 3 Most Effective Chest Exercises',

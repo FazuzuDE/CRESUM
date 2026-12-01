@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.flat-dumbbell-fly': 'Crucifixo reto com halteres',
   'catalog.exercise.parallel-bar-dip': 'Mergulho nas barras paralelas',
   'catalog.equipment.parallel-dip-bars': 'Barras paralelas para mergulho',
   'catalog.exercise.machine-hip-thrust': 'Elevação pélvica na máquina',

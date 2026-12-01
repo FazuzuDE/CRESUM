@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search-only aliases. They never change exercise identities or stored names.
   exercise: {
+    'flat-dumbbell-fly': [
+      'फ्लैट डंबल फ्लाई',
+      'बेंच पर डंबल फ्लाई',
+      'डंबल चेस्ट फ्लाई',
+      'लेटकर डंबल फ्लाई',
+      'फ्लैट डंबल फ्लाइज',
+    ],
     'parallel-bar-dip': [
       'पैरेलल बार डिप',
       'समानांतर बार पर डिप्स',

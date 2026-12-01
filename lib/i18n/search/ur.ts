@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'flat-dumbbell-fly': [
+      'فلیٹ بینچ ڈمبل فلائی',
+      'ڈمبل چیسٹ فلائی',
+      'لیٹ کر ڈمبل فلائی',
+      'فلیٹ ڈمبل فلائیز',
+      'سینے کی ڈمبل فلائی',
+    ],
     'parallel-bar-dip': [
       'متوازی سلاخوں پر ڈپ',
       'بغیر مدد ڈپس',

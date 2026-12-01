@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.flat-dumbbell-fly': 'Croci con manubri su panca piana',
   'catalog.exercise.parallel-bar-dip': 'Dip alle parallele',
   'catalog.equipment.parallel-dip-bars': 'Parallele per dip',
   'catalog.exercise.machine-hip-thrust': 'Hip thrust alla macchina',

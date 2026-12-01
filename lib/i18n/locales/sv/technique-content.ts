@@ -1,4 +1,13 @@
 export default {
+  'guide.flat-dumbbell-fly.scope': 'Hantelflyes på plan bänk',
+  'guide.flat-dumbbell-fly.setup.0':
+    'Ligg på en plan bänk med fötterna stadigt i golvet och huvud, övre rygg och säte mot bänken. Håll hantlarna över bröstet med handflatorna mot varandra och armbågarna lätt böjda.',
+  'guide.flat-dumbbell-fly.movement.0':
+    'Öppna armarna i en vid båge till brösthöjd eller strax över. Håll armbågsvinkeln och handlederna stabila.',
+  'guide.flat-dumbbell-fly.checks.0':
+    'För ihop armarna i samma båge över bröstet.',
+  'guide.flat-dumbbell-fly.mistakes.0':
+    'Gå inte längre än en bekväm sträckning och gör inte övningen till en press.',
   'guide.parallel-bar-dip.scope': 'Dips på parallella räcken',
   'guide.parallel-bar-dip.setup.0':
     'Greppa båda räckena ordentligt. Stöd dig på raka armar med axlarna bort från öronen och fötterna ovanför golvet.',

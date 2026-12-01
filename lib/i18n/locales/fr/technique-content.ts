@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'flat-dumbbell-fly': {
+    scope: 'Écarté couché avec haltères',
+    setup: [
+      'Allonge-toi sur un banc plat, pieds au sol, tête, haut du dos et bassin en appui. Tiens les haltères au-dessus de la poitrine, paumes face à face et coudes légèrement fléchis.',
+    ],
+    movement: [
+      'Écarte les bras en arc jusqu’à hauteur de poitrine ou un peu au-dessus. Garde l’angle des coudes et les poignets stables.',
+    ],
+    checks: ['Resserre les bras sur le même arc.'],
+    mistakes: [
+      'Ne descends pas au-delà d’un étirement confortable et ne transforme pas le mouvement en développé.',
+    ],
+  },
   'parallel-bar-dip': {
     scope: 'Dips aux barres parallèles',
     setup: [

@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'flat-dumbbell-fly': [
+      'flat dumbbell flyes',
+      'flat dumbbell flies',
+      'dumbbell chest fly',
+      'lying dumbbell fly',
+      'DB fly on flat bench',
+    ],
     'parallel-bar-dip': [
       'parallel bar dips',
       'bodyweight dips',

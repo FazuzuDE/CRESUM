@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'flat-dumbbell-fly': [
+      'rozpiętka z hantlami na ławce płaskiej',
+      'rozpiętki na ławce płaskiej',
+      'rozpiętek z hantlami',
+      'rozpiętki hantlami leżąc',
+      'rozpiętki hantlami na klatkę',
+    ],
     'parallel-bar-dip': [
       'pompka na poręczach',
       'pompek na poręczach',

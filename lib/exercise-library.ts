@@ -86,6 +86,14 @@ export const exerciseLibrary = [
     movementPattern: 'horizontal-push',
   }),
   exercise({
+    id: 'flat-dumbbell-fly',
+    name: 'Flat Dumbbell Fly',
+    primaryMuscles: ['chest'],
+    secondaryMuscles: ['front-delts'],
+    equipment: ['dumbbell', 'bench'],
+    movementPattern: 'isolation',
+  }),
+  exercise({
     id: 'cable-chest-fly',
     name: 'Cable Chest Fly',
     primaryMuscles: ['chest'],

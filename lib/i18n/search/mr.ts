@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'flat-dumbbell-fly': [
+      'फ्लॅट बेंच डंबेल फ्लाय',
+      'डंबेल चेस्ट फ्लाय',
+      'झोपून डंबेल फ्लाय',
+      'फ्लॅट डंबेल फ्लाइज',
+      'सपाट बेंच डंबेल फ्लाय',
+    ],
     'parallel-bar-dip': [
       'समांतर बार डिप',
       'पॅरलल बार डिप्स',

@@ -3,6 +3,14 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'flat-dumbbell-fly': [
+      'разведения гантелей лежа',
+      'разведение гантелей на горизонтальной',
+      'разведения гантелей на скамье',
+      'разводка гантелей лёжа',
+      'разводка на грудь с гантелями',
+      'разведения гантелей лежа на горизонтальной скамье',
+    ],
     'parallel-bar-dip': [
       'отжимание на брусьях',
       'отжиманий на брусьях',

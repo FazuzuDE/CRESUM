@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.flat-dumbbell-fly': 'Flyes med håndvægte på flad bænk',
   'catalog.exercise.parallel-bar-dip': 'Dips på parallelle stænger',
   'catalog.equipment.parallel-dip-bars': 'Parallelle dipstænger',
   'catalog.exercise.machine-hip-thrust': 'Hip thrust i maskine',

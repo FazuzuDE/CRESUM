@@ -1,4 +1,13 @@
 export default {
+  'guide.flat-dumbbell-fly.scope': 'Vipunosto käsipainoilla tasapenkillä',
+  'guide.flat-dumbbell-fly.setup.0':
+    'Makaa tasapenkillä, jalat tukevasti lattiassa ja pää, yläselkä sekä pakarat penkillä. Pidä painot rinnan päällä kämmenet vastakkain ja kyynärpäät hieman koukussa.',
+  'guide.flat-dumbbell-fly.movement.0':
+    'Avaa kädet leveällä kaarella rinnan tasolle tai hieman ylemmäs. Pidä kyynärkulma ja ranteet vakaina.',
+  'guide.flat-dumbbell-fly.checks.0':
+    'Sulje liike samaa kaarta pitkin rinnan ylle.',
+  'guide.flat-dumbbell-fly.mistakes.0':
+    'Älä laske miellyttävää venytystä syvemmälle äläkä vaihda liikettä punnerrukseksi.',
   'guide.parallel-bar-dip.scope': 'Dippi nojapuilla',
   'guide.parallel-bar-dip.setup.0':
     'Ota tukeva ote molemmista tangoista. Kannattele itseäsi suorilla käsillä, hartiat irti korvista ja jalat ilmassa.',

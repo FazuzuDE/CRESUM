@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'flat-dumbbell-fly': [
+      'ఫ్లాట్ డంబెల్ ఫ్లై',
+      'డంబెల్ ఛాతీ ఫ్లై',
+      'పడి చేసే డంబెల్ ఫ్లై',
+      'ఫ్లాట్ బెంచ్ డంబెల్ ఫ్లైస్',
+      'బెంచ్‌పై డంబెల్ ఫ్లై',
+    ],
     'parallel-bar-dip': [
       'సమాంతర బార్లపై డిప్',
       'ప్యారలల్ బార్ డిప్స్',

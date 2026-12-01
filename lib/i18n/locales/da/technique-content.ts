@@ -1,4 +1,12 @@
 export default {
+  'guide.flat-dumbbell-fly.scope': 'Flyes med håndvægte på flad bænk',
+  'guide.flat-dumbbell-fly.setup.0':
+    'Læg dig på en flad bænk med fødderne i gulvet og hoved, øvre ryg og balder støttet. Hold håndvægtene over brystet med håndfladerne mod hinanden og let bøjede albuer.',
+  'guide.flat-dumbbell-fly.movement.0':
+    'Åbn armene i en bred bue til brysthøjde eller lidt højere. Hold vinklen i albuerne og håndleddene stabile.',
+  'guide.flat-dumbbell-fly.checks.0': 'Saml armene over brystet i samme bue.',
+  'guide.flat-dumbbell-fly.mistakes.0':
+    'Sænk ikke længere end et behageligt stræk, og gør det ikke til et pres.',
   'guide.parallel-bar-dip.scope': 'Dips på parallelle stænger',
   'guide.parallel-bar-dip.setup.0':
     'Tag et fast greb om begge stænger. Støt på strakte arme med skuldrene væk fra ørerne og fødderne fri af gulvet.',

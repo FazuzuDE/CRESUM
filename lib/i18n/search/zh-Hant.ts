@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'flat-dumbbell-fly': [
+      '平板啞鈴飛鳥練胸',
+      '平凳啞鈴飛鳥',
+      '仰臥啞鈴飛鳥',
+      '平板飛鳥',
+      '啞鈴夾胸平板',
+    ],
     'parallel-bar-dip': [
       '雙槓撐體',
       '雙槓臂屈伸無輔助',

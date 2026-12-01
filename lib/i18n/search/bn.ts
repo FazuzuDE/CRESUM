@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'flat-dumbbell-fly': [
+      'ফ্ল্যাট ডাম্বেল ফ্লাই',
+      'ডাম্বেল চেস্ট ফ্লাই',
+      'শুয়ে ডাম্বেল ফ্লাই',
+      'ফ্ল্যাট বেঞ্চ ডাম্বেল ফ্লাই',
+      'বেঞ্চে ডাম্বেল ফ্লাইজ',
+    ],
     'parallel-bar-dip': [
       'সমান্তরাল বারে ডিপ',
       'প্যারালাল বার ডিপস',

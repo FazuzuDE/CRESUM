@@ -1,4 +1,12 @@
 export default {
+  'guide.flat-dumbbell-fly.scope': 'フラットベンチ・ダンベルフライ',
+  'guide.flat-dumbbell-fly.setup.0':
+    'フラットベンチに仰向けになり、両足を床に、頭・背中の上部・お尻をベンチにつけます。手のひらを向かい合わせ、肘を軽く曲げて胸の上でダンベルを持ちます。',
+  'guide.flat-dumbbell-fly.movement.0':
+    '大きな弧を描き、胸の高さか少し上まで腕を開きます。肘の角度と手首を安定させます。',
+  'guide.flat-dumbbell-fly.checks.0': '同じ弧で胸の上に戻します。',
+  'guide.flat-dumbbell-fly.mistakes.0':
+    '無理に深く下ろしたり、プレスの動きに変えたりしません。',
   'guide.parallel-bar-dip.scope': '平行棒ディップス',
   'guide.parallel-bar-dip.setup.0':
     '両方のバーをしっかり握ります。腕を伸ばして体を支え、肩をすくめず、足を床から離します。',

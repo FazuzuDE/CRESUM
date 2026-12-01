@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'flat-dumbbell-fly': [
+      'abertura com halteres no banco plano',
+      'aberturas planas com halteres',
+      'crucifixo com halteres no banco plano',
+      'fly com halteres no banco plano',
+      'aberturas de peito com halteres',
+    ],
     'parallel-bar-dip': [
       'fundos em paralelas',
       'fundo nas paralelas',

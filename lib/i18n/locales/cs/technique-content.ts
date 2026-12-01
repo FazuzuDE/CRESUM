@@ -1,4 +1,12 @@
 export default {
+  'guide.flat-dumbbell-fly.scope': 'Rozpažování s jednoručkami na rovné lavici',
+  'guide.flat-dumbbell-fly.setup.0':
+    'Lehni si na rovnou lavici, chodidla polož na zem a opři hlavu, horní záda a hýždě. Činky drž nad hrudníkem dlaněmi k sobě a s mírně pokrčenými lokty.',
+  'guide.flat-dumbbell-fly.movement.0':
+    'Rozpaž širokým obloukem k úrovni hrudníku nebo mírně výš. Neměň úhel loktů a drž zápěstí pevná.',
+  'guide.flat-dumbbell-fly.checks.0': 'Vrať ruce stejným obloukem nad hrudník.',
+  'guide.flat-dumbbell-fly.mistakes.0':
+    'Nechoď za pohodlné protažení a neměň pohyb na tlak.',
   'guide.parallel-bar-dip.scope': 'Kliky na bradlech',
   'guide.parallel-bar-dip.setup.0':
     'Uchop obě bradla celým úchopem. Vzepři se na natažených pažích, ramena drž dál od uší a chodidla nad podlahou.',
