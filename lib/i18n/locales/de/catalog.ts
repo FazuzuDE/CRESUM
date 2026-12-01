@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.incline-push-up': 'Liegestütze mit erhöhten Händen',
   'catalog.exercise.chin-up': 'Klimmzüge im Untergriff',
   'catalog.equipment.pull-up-bar': 'Klimmzugstange',
   'catalog.exercise.incline-smith-machine-press':

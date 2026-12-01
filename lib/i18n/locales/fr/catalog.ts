@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.incline-push-up': 'Pompes inclinées mains sur banc',
   'catalog.exercise.chin-up': 'Tractions en supination',
   'catalog.equipment.pull-up-bar': 'Barre de traction',
   'catalog.exercise.incline-smith-machine-press':

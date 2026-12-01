@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.incline-push-up': 'Отжимания с руками на скамье',
   'catalog.exercise.chin-up': 'Подтягивания обратным хватом',
   'catalog.equipment.pull-up-bar': 'Перекладина для подтягиваний',
   'catalog.exercise.incline-smith-machine-press':

@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.incline-push-up': '벤치에 손을 올린 인클라인 푸시업',
   'catalog.exercise.chin-up': '언더그립 친업',
   'catalog.equipment.pull-up-bar': '턱걸이 바',
   'catalog.exercise.incline-smith-machine-press': '스미스 머신 인클라인 프레스',

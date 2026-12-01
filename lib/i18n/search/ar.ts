@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'incline-push-up': [
+      'ضغط مائل واليدان على المقعد',
+      'ضغط مع رفع اليدين',
+      'بوش أب مائل واليدان مرتفعتان',
+      'تمرين الضغط باليدين على البنش',
+      'ضغط مائل على مقعد',
+    ],
     'chin-up': [
       'عقلة قبضة معكوسة',
       'عقلة براحتين نحوك',

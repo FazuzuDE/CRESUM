@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'incline-push-up': [
+      'schuine push-ups met handen op bank',
+      'opdrukken met handen verhoogd',
+      'incline push-up op bank',
+      'push-ups met verhoogde handen',
+      'opdrukken met handen op een bank',
+    ],
     'chin-up': [
       'chin-ups onderhands',
       'onderhands optrekken',

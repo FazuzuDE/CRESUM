@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.incline-push-up': 'วิดพื้นแบบมือวางบนม้านั่ง',
   'catalog.exercise.chin-up': 'ชินอัพจับหงาย',
   'catalog.equipment.pull-up-bar': 'บาร์ดึงข้อ',
   'catalog.exercise.incline-smith-machine-press': 'เบนช์เพรสเอียงบนเครื่องสมิธ',

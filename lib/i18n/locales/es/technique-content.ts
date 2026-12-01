@@ -1,4 +1,12 @@
 export default {
+  'guide.incline-push-up.scope': 'Flexiones inclinadas con manos en banco',
+  'guide.incline-push-up.setup.0':
+    'Pon las palmas sobre un banco firme a la anchura de los hombros. Retrocede sobre las puntas de los pies y alinea cabeza, cadera y talones.',
+  'guide.incline-push-up.movement.0':
+    'Flexiona los codos hacia atrás y un poco hacia fuera hasta acercar el pecho al banco. Mantén el cuerpo recto.',
+  'guide.incline-push-up.checks.0': 'Empuja para volver a extender los brazos.',
+  'guide.incline-push-up.mistakes.0':
+    'No muevas las manos ni dejes caer la cadera.',
   'guide.chin-up.scope': 'Dominadas con agarre supino',
   'guide.chin-up.setup.0':
     'Agarra la barra por debajo a la anchura de los hombros y con las palmas hacia ti. Cuélgate con pies en el aire y brazos extendidos sin forzar.',

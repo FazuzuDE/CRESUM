@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'incline-push-up': [
+      'pompka z rękami na ławce',
+      'pompki z dłońmi na podwyższeniu',
+      'pompek z rękami na ławce',
+      'pompki w skosie w górę',
+      'pompki z rękami na podwyższeniu',
+    ],
     'chin-up': [
       'podciągania podchwytem',
       'podciąganie na drążku podchwytem',

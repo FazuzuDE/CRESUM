@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'incline-push-up': [
+      'ইনক্লাইন পুশ আপস',
+      'হাত উঁচু পুশ আপ',
+      'বেঞ্চে হাত পুশ আপ',
+      'বেঞ্চ ইনক্লাইন পুশ আপ',
+      'উঁচুতে হাতে ভর দিয়ে পুশ আপ',
+    ],
     'chin-up': [
       'চিন আপস',
       'চিনআপ',

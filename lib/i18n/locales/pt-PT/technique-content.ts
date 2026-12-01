@@ -1,4 +1,12 @@
 export default {
+  'guide.incline-push-up.scope': 'Flexões com as mãos elevadas no banco',
+  'guide.incline-push-up.setup.0':
+    'Coloca as mãos num banco estável à largura dos ombros. Recua apoiado nas pontas dos pés e alinha cabeça, bacia e calcanhares.',
+  'guide.incline-push-up.movement.0':
+    'Flete os cotovelos para trás e ligeiramente para os lados até o peito se aproximar do banco. Mantém o corpo alinhado.',
+  'guide.incline-push-up.checks.0': 'Empurra até estender os braços.',
+  'guide.incline-push-up.mistakes.0':
+    'Não desloques as mãos nem deixes descair a bacia.',
   'guide.chin-up.scope': 'Elevações na barra com pega supinada',
   'guide.chin-up.setup.0':
     'Pega na barra por baixo à largura dos ombros, com as palmas viradas para ti. Fica suspenso com os pés no ar e os braços estendidos sem forçar.',

@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.incline-push-up': 'Kliky s rukama na lavičce',
   'catalog.exercise.chin-up': 'Shyby podhmatem',
   'catalog.equipment.pull-up-bar': 'Hrazda na shyby',
   'catalog.exercise.incline-smith-machine-press':

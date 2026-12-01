@@ -1,4 +1,12 @@
 export default {
+  'guide.incline-push-up.scope': 'Armhävningar med händerna på bänk',
+  'guide.incline-push-up.setup.0':
+    'Sätt händerna ungefär axelbrett på en stadig bänk. Backa upp på tå och håll huvud, höfter och hälar i en linje.',
+  'guide.incline-push-up.movement.0':
+    'Böj armbågarna bakåt och lite utåt tills bröstet är nära bänken. Håll kroppen rak.',
+  'guide.incline-push-up.checks.0': 'Pressa tillbaka till raka armar.',
+  'guide.incline-push-up.mistakes.0':
+    'Låt händerna stå kvar och tappa inte höfterna.',
   'guide.chin-up.scope': 'Chins med underhandsgrepp',
   'guide.chin-up.setup.0':
     'Greppa stången underifrån ungefär axelbrett, handflatorna mot dig. Häng med fötterna fria och armarna bekvämt raka.',

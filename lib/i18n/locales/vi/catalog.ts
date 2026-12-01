@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.incline-push-up': 'Chống đẩy tay kê cao trên ghế',
   'catalog.exercise.chin-up': 'Kéo xà đơn tay ngửa',
   'catalog.equipment.pull-up-bar': 'Xà đơn',
   'catalog.exercise.incline-smith-machine-press':

@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'incline-push-up': [
+      'انکلائن پش اپس',
+      'بینچ پر ہاتھ والے پش اپ',
+      'ہاتھ اونچے پش اپس',
+      'بینچ انکلائن پش اپس',
+      'ہاتھ اوپر پش اپ',
+    ],
     'chin-up': [
       'چن اپ الٹی گرفت',
       'چن اپ ہتھیلیاں اپنی طرف',

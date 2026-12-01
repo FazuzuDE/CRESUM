@@ -1,4 +1,12 @@
 export default {
+  'guide.incline-push-up.scope': 'Piegamenti inclinati con mani sulla panca',
+  'guide.incline-push-up.setup.0':
+    'Poggia le mani su una panca stabile circa alla larghezza delle spalle. Arretra sulle punte e allinea testa, bacino e talloni.',
+  'guide.incline-push-up.movement.0':
+    'Piega i gomiti indietro e un po’ all’esterno finché il petto si avvicina alla panca. Mantieni il corpo allineato.',
+  'guide.incline-push-up.checks.0': 'Spingi per distendere le braccia.',
+  'guide.incline-push-up.mistakes.0':
+    'Non spostare le mani e non lasciare scendere il bacino.',
   'guide.chin-up.scope': 'Trazioni alla sbarra in supinazione',
   'guide.chin-up.setup.0':
     'Afferra la sbarra da sotto alla larghezza delle spalle, palmi verso di te. Parti appeso con i piedi sollevati e le braccia comodamente estese.',

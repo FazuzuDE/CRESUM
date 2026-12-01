@@ -1,4 +1,12 @@
 export default {
+  'guide.incline-push-up.scope': 'Punnerrus kädet penkillä',
+  'guide.incline-push-up.setup.0':
+    'Aseta kämmenet tukevalle penkille noin hartioiden leveydelle. Astu taakse varpaiden varaan, ja pidä pää, lantio ja kantapäät samassa linjassa.',
+  'guide.incline-push-up.movement.0':
+    'Koukista kyynärpäitä taakse ja hieman sivuille, kunnes rinta lähestyy penkkiä. Pidä vartalo suorana.',
+  'guide.incline-push-up.checks.0': 'Punnerra takaisin suorille käsille.',
+  'guide.incline-push-up.mistakes.0':
+    'Älä siirrä käsiä tai päästä lantiota notkolle.',
   'guide.chin-up.scope': 'Leuanveto vastaotteella',
   'guide.chin-up.setup.0':
     'Tartu tankoon hartioiden leveydeltä, kämmenet itseäsi kohti. Roiku jalat ilmassa ja kädet mukavasti suorina.',

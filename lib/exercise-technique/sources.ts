@@ -1,4 +1,11 @@
 export const techniqueSources = {
+  'ace-incline-push-up': {
+    publisher: 'American Council on Exercise',
+    title:
+      'Be a Chest Day Champion: An Evidence-based Approach to Training the Chest',
+    url: 'https://www.acefitness.org/resources/pros/expert-articles/8972/be-a-chest-day-champion-an-evidence-based-approach-to-training-the-chest/',
+    checkedOn: '2026-11-30',
+  },
   'ace-chin-ups': {
     publisher: 'American Council on Exercise',
     title: 'Chin-ups',

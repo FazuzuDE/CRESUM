@@ -120,6 +120,14 @@ export const exerciseLibrary = [
     movementPattern: 'isolation',
   }),
   exercise({
+    id: 'incline-push-up',
+    name: 'Incline Push-Up',
+    primaryMuscles: ['chest'],
+    secondaryMuscles: ['triceps', 'front-delts', 'abs'],
+    equipment: ['bodyweight', 'bench'],
+    movementPattern: 'horizontal-push',
+  }),
+  exercise({
     id: 'push-up',
     name: 'Push-Up',
     primaryMuscles: ['chest'],

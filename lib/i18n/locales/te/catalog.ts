@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.incline-push-up': 'బెంచ్‌పై చేతులతో ఇంక్లైన్ పుష్-అప్',
   'catalog.exercise.chin-up': 'అండర్‌హ్యాండ్ చిన్-అప్',
   'catalog.equipment.pull-up-bar': 'పుల్-అప్ బార్',
   'catalog.exercise.incline-smith-machine-press': 'స్మిత్ మెషీన్ ఇంక్లైన్ ప్రెస్',

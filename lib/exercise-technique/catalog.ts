@@ -253,6 +253,19 @@ export const techniqueCatalog = {
     adaptation:
       'Source shows a forearm-pad model; handle-based machines require their own setup.',
   },
+  'incline-push-up': {
+    revision: 1,
+    scope: 'Incline Push-Up',
+    setup: [
+      'Place your palms on a stable bench about shoulder-width apart. Step back onto your toes and align head, hips and heels.',
+    ],
+    movement: [
+      'Bend your elbows back and out slightly until your chest approaches the bench. Keep your body straight throughout.',
+    ],
+    checks: ['Push back to straight arms.'],
+    mistakes: ['Keep your hands fixed and do not let your hips sag.'],
+    sources: ['ace-incline-push-up'],
+  },
   'push-up': {
     revision: 1,
     scope: 'Floor push-up.',

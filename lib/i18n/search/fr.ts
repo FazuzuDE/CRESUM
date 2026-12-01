@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'incline-push-up': [
+      'pompe inclinée mains sur banc',
+      'pompes mains surélevées',
+      'pompes inclinées sur banc',
+      'pompes en appui haut',
+      'incline push-ups mains sur banc',
+    ],
     'chin-up': [
       'traction en supination',
       'tractions prise inversée',

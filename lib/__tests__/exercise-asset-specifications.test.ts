@@ -232,6 +232,7 @@ describe('exercise asset specifications', () => {
             'standing-dual-cable-reverse-fly',
             'hanging-straight-leg-raise',
             'incline-barbell-bench-press',
+            'incline-push-up',
             'chin-up',
             'incline-smith-machine-press',
             'ez-bar-preacher-curl',

@@ -11,6 +11,7 @@ export default {
   "catalog.exercise.flat-dumbbell-fly": "Flat Dumbbell Fly",
   "catalog.exercise.cable-chest-fly": "Cable Chest Fly",
   "catalog.exercise.pec-deck-fly": "Pec Deck Fly",
+  "catalog.exercise.incline-push-up": "Incline Push-Up",
   "catalog.exercise.push-up": "Push-Up",
   "catalog.exercise.barbell-bent-over-row": "Barbell Bent-Over Row",
   "catalog.exercise.cable-rope-face-pull": "Cable Rope Face Pull",

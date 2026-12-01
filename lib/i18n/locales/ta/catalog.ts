@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.incline-push-up': 'பெஞ்சில் கைகளை வைத்து சாய்வு புஷ்-அப்',
   'catalog.exercise.chin-up': 'கீழ்ப்பிடி சின்-அப்',
   'catalog.equipment.pull-up-bar': 'புல்-அப் கம்பி',
   'catalog.exercise.incline-smith-machine-press': 'ஸ்மித் இயந்திர சாய்வு பிரஸ்',

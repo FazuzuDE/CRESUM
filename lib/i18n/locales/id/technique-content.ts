@@ -1,4 +1,12 @@
 export default {
+  'guide.incline-push-up.scope': 'Push-Up Miring dengan Tangan di Bangku',
+  'guide.incline-push-up.setup.0':
+    'Letakkan telapak di bangku stabil sekitar selebar bahu. Mundur bertumpu pada ujung kaki hingga kepala, pinggul dan tumit segaris.',
+  'guide.incline-push-up.movement.0':
+    'Tekuk siku ke belakang dan sedikit ke luar sampai dada mendekati bangku. Jaga tubuh tetap lurus.',
+  'guide.incline-push-up.checks.0': 'Dorong kembali sampai lengan lurus.',
+  'guide.incline-push-up.mistakes.0':
+    'Jangan geser tangan atau biarkan pinggul turun.',
   'guide.chin-up.scope': 'Chin-Up dengan Pegangan Bawah',
   'guide.chin-up.setup.0':
     'Genggam palang dari bawah kira-kira selebar bahu, telapak menghadap ke arah tubuh. Bergantung dengan kaki terangkat dan lengan lurus senyaman mungkin.',

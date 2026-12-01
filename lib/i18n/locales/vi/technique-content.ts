@@ -1,4 +1,11 @@
 export default {
+  'guide.incline-push-up.scope': 'Chống đẩy tay kê cao trên ghế',
+  'guide.incline-push-up.setup.0':
+    'Đặt hai bàn tay rộng bằng vai trên ghế vững. Lùi lại chống bằng mũi chân, giữ đầu, hông và gót trên một đường thẳng.',
+  'guide.incline-push-up.movement.0':
+    'Gập khuỷu về sau và hơi ra bên đến khi ngực gần ghế. Giữ thân người thẳng.',
+  'guide.incline-push-up.checks.0': 'Đẩy trở lại tới khi tay thẳng.',
+  'guide.incline-push-up.mistakes.0': 'Không dịch tay hoặc để hông võng xuống.',
   'guide.chin-up.scope': 'Kéo xà đơn tay ngửa',
   'guide.chin-up.setup.0':
     'Nắm xà từ dưới rộng khoảng vai, lòng bàn tay hướng về mình. Treo người với chân rời sàn và tay duỗi thoải mái.',

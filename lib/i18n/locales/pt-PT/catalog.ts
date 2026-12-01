@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.incline-push-up': 'Flexões com as mãos elevadas no banco',
   'catalog.exercise.chin-up': 'Elevações na barra com pega supinada',
   'catalog.equipment.pull-up-bar': 'Barra de elevações',
   'catalog.exercise.incline-smith-machine-press':

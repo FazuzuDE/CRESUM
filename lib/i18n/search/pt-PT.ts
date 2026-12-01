@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'incline-push-up': [
+      'flexão com mãos elevadas',
+      'flexões com mãos no banco',
+      'flexões inclinadas com mãos no banco',
+      'flexões com apoio alto das mãos',
+      'flexões de braços com mãos elevadas',
+    ],
     'chin-up': [
       'elevação na barra pega supinada',
       'elevações com pega inversa',

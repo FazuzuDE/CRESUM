@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'incline-push-up': [
+      'klik s rukama na lavičce',
+      'kliky s vyvýšenými dlaněmi',
+      'kliků s rukama na lavičce',
+      'kliky o lavičku',
+      'šikmé kliky s rukama výš',
+    ],
     'chin-up': [
       'shyb podhmatem',
       'shyby s dlaněmi k sobě',

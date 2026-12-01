@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.incline-push-up':
+    'Piegamenti inclinati con mani sulla panca',
   'catalog.exercise.chin-up': 'Trazioni alla sbarra in supinazione',
   'catalog.equipment.pull-up-bar': 'Sbarra per trazioni',
   'catalog.exercise.incline-smith-machine-press':

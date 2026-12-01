@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.incline-push-up': 'Schuine push-up met handen op een bank',
   'catalog.exercise.chin-up': 'Chin-up met onderhandse greep',
   'catalog.equipment.pull-up-bar': 'Optrekstang',
   'catalog.exercise.incline-smith-machine-press':

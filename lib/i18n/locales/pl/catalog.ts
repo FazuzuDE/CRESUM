@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.incline-push-up': 'Pompki z rękami na ławce',
   'catalog.exercise.chin-up': 'Podciąganie podchwytem',
   'catalog.equipment.pull-up-bar': 'Drążek do podciągania',
   'catalog.exercise.incline-smith-machine-press':
