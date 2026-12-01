@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.ez-bar-preacher-curl': 'EZ Barla Scott Curl',
+  'catalog.equipment.preacher-curl-bench': 'Scott curl sehpası',
   'catalog.exercise.machine-lateral-raise': 'Oturarak Makinede Yana Açış',
   'catalog.equipment.lateral-raise-machine': 'Yana açış makinesi',
   'catalog.exercise.flat-dumbbell-fly': 'Düz Sehpada Dambılla Açış',

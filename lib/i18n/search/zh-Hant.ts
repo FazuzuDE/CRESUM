@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'ez-bar-preacher-curl': [
+      '曲槓牧師凳彎舉',
+      'EZ槓牧師椅彎舉',
+      '曲槓史考特彎舉',
+      '曲槓斜托彎舉',
+      'EZ曲槓托臂彎舉',
+    ],
     'machine-lateral-raise': [
       '器械側平舉',
       '坐姿側平舉機',
@@ -157,6 +164,11 @@ export default {
     'lying-barbell-triceps-extension': ['躺姿槓鈴三頭伸展', '槓鈴碎顱者'],
   },
   equipment: {
+    'preacher-curl-bench': [
+      '曲槓牧師凳彎舉',
+      'EZ槓牧師椅彎舉',
+      '曲槓史考特彎舉',
+    ],
     'lateral-raise-machine': ['器械側平舉', '坐姿側平舉機', '側平舉練肩器械'],
     'parallel-dip-bars': ['雙槓撐體', '雙槓臂屈伸無輔助', '自重雙槓臂屈伸'],
     'hip-thrust-machine': ['臀推機', '器械髖推', '臀推器械'],

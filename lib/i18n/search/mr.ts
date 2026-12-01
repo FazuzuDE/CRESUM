@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'ez-bar-preacher-curl': [
+      'ईझी बार प्रीचर कर्ल',
+      'ईझी बार स्कॉट कर्ल',
+      'प्रीचर बेंच ईझी कर्ल',
+      'वाकड्या बारने स्कॉट कर्ल',
+      'स्कॉट बेंचवर ईझी कर्ल्स',
+    ],
     'machine-lateral-raise': [
       'मशीन लॅटरल रेझ',
       'लॅटरल रेझ मशीन',
@@ -305,6 +312,11 @@ export default {
     ],
   },
   equipment: {
+    'preacher-curl-bench': [
+      'ईझी बार प्रीचर कर्ल',
+      'ईझी बार स्कॉट कर्ल',
+      'प्रीचर बेंच ईझी कर्ल',
+    ],
     'lateral-raise-machine': ['मशीन लॅटरल रेझ', 'लॅटरल रेझ मशीन', 'मशीनवर साइड रेझ'],
     'parallel-dip-bars': ['समांतर बार डिप', 'पॅरलल बार डिप्स', 'मदतीशिवाय डिप्स'],
     'hip-thrust-machine': ['हिप थ्रस्ट मशीन', 'मशीन हिप थ्रस्ट', 'मशीनवर ग्लूट ब्रिज'],

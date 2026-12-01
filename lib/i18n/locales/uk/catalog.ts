@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.ez-bar-preacher-curl':
+    'Згинання рук з EZ-грифом на лаві Скотта',
+  'catalog.equipment.preacher-curl-bench': 'Лава Скотта',
   'catalog.exercise.machine-lateral-raise':
     'Розведення рук убік сидячи в тренажері',
   'catalog.equipment.lateral-raise-machine': 'Тренажер для підйому рук убік',

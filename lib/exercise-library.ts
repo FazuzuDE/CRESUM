@@ -328,6 +328,14 @@ export const exerciseLibrary = [
     movementPattern: 'isolation',
   }),
   exercise({
+    id: 'ez-bar-preacher-curl',
+    name: 'Seated EZ-Bar Preacher Curl',
+    primaryMuscles: ['biceps'],
+    secondaryMuscles: ['forearms'],
+    equipment: ['ez-bar', 'bench', 'preacher-curl-bench'],
+    movementPattern: 'isolation',
+  }),
+  exercise({
     id: 'ez-bar-curl',
     name: 'EZ Bar Curl',
     primaryMuscles: ['biceps'],

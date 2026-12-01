@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'ez-bar-preacher-curl': [
+      'ez bar scott curl',
+      'ez barla preacher curl',
+      'scott sehpasında ez curl',
+      'z bar scott curl',
+      'scott sehpasında z bar biceps',
+    ],
     'machine-lateral-raise': [
       'makinede yana açış',
       'yana açış makinesi',
@@ -184,6 +191,11 @@ export default {
     'lying-barbell-triceps-extension': ['alna triceps', 'yatarak French press'],
   },
   equipment: {
+    'preacher-curl-bench': [
+      'ez bar scott curl',
+      'ez barla preacher curl',
+      'scott sehpasında ez curl',
+    ],
     'lateral-raise-machine': [
       'makinede yana açış',
       'yana açış makinesi',

@@ -1,4 +1,12 @@
 export default {
+  'guide.ez-bar-preacher-curl.scope': 'EZ-bar preacher curl op de Scottbank',
+  'guide.ez-bar-preacher-curl.setup.0':
+    'Stel de zitting zo in dat beide bovenarmen volledig op het kussen steunen. Pak de gelijke schuine delen van de EZ-stang onderhands en houd je polsen recht.',
+  'guide.ez-bar-preacher-curl.movement.0':
+    'Buig je ellebogen zonder je bovenarmen op te tillen of te schommelen. Stop voordat je schouders naar voren bewegen.',
+  'guide.ez-bar-preacher-curl.checks.0':
+    'Laat de stang beheerst zakken tot je ellebogen bijna recht zijn, zonder ze te forceren.',
+  'guide.ez-bar-preacher-curl.mistakes.0': 'Houd je polsen stabiel.',
   'guide.machine-lateral-raise.scope': 'Zittende lateral raise op de machine',
   'guide.machine-lateral-raise.setup.0':
     'Stel de zitting zo in dat je schouders op één lijn liggen met de draaipunten. Zit rechtop, zet je voeten neer en plaats de buitenkant van je onderarmen bij de ellebogen tegen de kussens.',

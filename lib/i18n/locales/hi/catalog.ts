@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.ez-bar-preacher-curl': 'स्कॉट बेंच पर ईज़ी बार कर्ल',
+  'catalog.equipment.preacher-curl-bench': 'स्कॉट प्रीचर बेंच',
   'catalog.exercise.machine-lateral-raise': 'बैठकर मशीन पर लैटरल रेज़',
   'catalog.equipment.lateral-raise-machine': 'लैटरल रेज़ मशीन',
   'catalog.exercise.flat-dumbbell-fly': 'फ्लैट बेंच डंबल फ्लाई',

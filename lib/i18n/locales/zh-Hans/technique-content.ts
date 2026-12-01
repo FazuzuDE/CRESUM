@@ -1,4 +1,12 @@
 export default {
+  'guide.ez-bar-preacher-curl.scope': '坐姿曲杆牧师凳弯举',
+  'guide.ez-bar-preacher-curl.setup.0':
+    '调整座椅，使双上臂完整贴在软垫上。反握曲杆上左右对称的斜段，手腕保持平直。',
+  'guide.ez-bar-preacher-curl.movement.0':
+    '平稳屈肘，不要抬起上臂或晃动躯干。在肩部向前移动前停住。',
+  'guide.ez-bar-preacher-curl.checks.0':
+    '缓慢下放至肘部接近伸直，不要强行伸直。',
+  'guide.ez-bar-preacher-curl.mistakes.0': '保持手腕稳定。',
   'guide.machine-lateral-raise.scope': '坐姿器械侧平举',
   'guide.machine-lateral-raise.setup.0':
     '调整座椅，使肩关节与器械转轴同高。坐直，双脚踩稳，把靠近肘部的前臂外侧抵在软垫上。',

@@ -101,6 +101,10 @@ const machineLateralRaisePair = {
   start: require('../assets/exercises/machine-lateral-raise/start.webp'),
   finish: require('../assets/exercises/machine-lateral-raise/finish.webp'),
 };
+const ezBarPreacherCurlPair = {
+  start: require('../assets/exercises/ez-bar-preacher-curl/start.webp'),
+  finish: require('../assets/exercises/ez-bar-preacher-curl/finish.webp'),
+};
 const hipThrustPair = {
   start: require('../assets/exercises/barbell-hip-thrust/start.webp'),
   finish: require('../assets/exercises/barbell-hip-thrust/finish.webp'),
@@ -439,6 +443,10 @@ const femalePairs: Readonly<
     start: require('../assets/exercises/machine-lateral-raise/female/start.webp'),
     finish: require('../assets/exercises/machine-lateral-raise/female/finish.webp'),
   },
+  'ez-bar-preacher-curl': {
+    start: require('../assets/exercises/ez-bar-preacher-curl/female/start.webp'),
+    finish: require('../assets/exercises/ez-bar-preacher-curl/female/finish.webp'),
+  },
   'barbell-hip-thrust': {
     start: require('../assets/exercises/barbell-hip-thrust/female/start.webp'),
     finish: require('../assets/exercises/barbell-hip-thrust/female/finish.webp'),
@@ -704,6 +712,7 @@ export function resolveExerciseArtwork(
   if (variantId === 'flat-dumbbell-fly') return flatDumbbellFlyPair[phase];
   if (variantId === 'machine-lateral-raise')
     return machineLateralRaisePair[phase];
+  if (variantId === 'ez-bar-preacher-curl') return ezBarPreacherCurlPair[phase];
   if (variantId === 'barbell-hip-thrust') return hipThrustPair[phase];
   if (variantId === 'dumbbell-romanian-deadlift')
     return dumbbellRomanianDeadliftPair[phase];

@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'ez-bar-preacher-curl': [
+      'EZ preacher curls',
+      'EZ-bar Scott curls',
+      'preacher curl met EZ-stang',
+      'Scott curl met EZ-bar',
+      'EZ curls op de preacherbank',
+    ],
     'machine-lateral-raise': [
       'lateral raise machine',
       'zittende lateral raises machine',
@@ -269,6 +276,11 @@ export default {
     ],
   },
   equipment: {
+    'preacher-curl-bench': [
+      'EZ preacher curls',
+      'EZ-bar Scott curls',
+      'preacher curl met EZ-stang',
+    ],
     'lateral-raise-machine': [
       'lateral raise machine',
       'zittende lateral raises machine',

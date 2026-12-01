@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'ez-bar-preacher-curl': [
+      'roscas Scott com barra EZ',
+      'curl Scott com barra Z',
+      'curl no banco Scott barra EZ',
+      'flexão de bíceps no banco Scott com barra EZ',
+      'curl pregador com barra EZ',
+    ],
     'machine-lateral-raise': [
       'elevação lateral na máquina',
       'elevações laterais na máquina',
@@ -234,6 +241,11 @@ export default {
     ],
   },
   equipment: {
+    'preacher-curl-bench': [
+      'roscas Scott com barra EZ',
+      'curl Scott com barra Z',
+      'curl no banco Scott barra EZ',
+    ],
     'lateral-raise-machine': [
       'elevação lateral na máquina',
       'elevações laterais na máquina',

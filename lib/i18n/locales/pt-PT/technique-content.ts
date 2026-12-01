@@ -1,4 +1,12 @@
 export default {
+  'guide.ez-bar-preacher-curl.scope': 'Curl no banco Scott com barra EZ',
+  'guide.ez-bar-preacher-curl.setup.0':
+    'Regula o assento para apoiar totalmente os dois braços na almofada. Pega por baixo nas partes inclinadas simétricas da barra EZ, com os pulsos direitos.',
+  'guide.ez-bar-preacher-curl.movement.0':
+    'Flete os cotovelos sem levantar os braços nem balançar o tronco. Para antes de os ombros avançarem.',
+  'guide.ez-bar-preacher-curl.checks.0':
+    'Baixa a barra com controlo até quase estender os cotovelos, sem forçar.',
+  'guide.ez-bar-preacher-curl.mistakes.0': 'Mantém os pulsos estáveis.',
   'guide.machine-lateral-raise.scope': 'Elevações laterais sentado na máquina',
   'guide.machine-lateral-raise.setup.0':
     'Regula o assento para alinhar os ombros com os eixos. Senta-te direito, com os pés apoiados e a parte externa dos antebraços nas almofadas perto dos cotovelos.',

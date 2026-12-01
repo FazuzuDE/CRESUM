@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.ez-bar-preacher-curl':
+    'Curl con bilanciere EZ su panca Scott',
+  'catalog.equipment.preacher-curl-bench': 'Panca Scott',
   'catalog.exercise.machine-lateral-raise':
     'Alzate laterali da seduto alla macchina',
   'catalog.equipment.lateral-raise-machine': 'Macchina per alzate laterali',

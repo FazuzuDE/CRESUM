@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.ez-bar-preacher-curl':
+    'Cuốn tay với thanh EZ trên ghế Scott',
+  'catalog.equipment.preacher-curl-bench': 'Ghế Scott tập tay trước',
   'catalog.exercise.machine-lateral-raise': 'Ngồi nâng tay sang ngang bằng máy',
   'catalog.equipment.lateral-raise-machine': 'Máy nâng tay sang ngang',
   'catalog.exercise.flat-dumbbell-fly': 'Dang tay với tạ đơn trên ghế phẳng',

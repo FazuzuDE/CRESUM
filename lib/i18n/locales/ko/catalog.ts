@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.ez-bar-preacher-curl': '이지바 프리처 컬',
+  'catalog.equipment.preacher-curl-bench': '프리처 컬 벤치',
   'catalog.exercise.machine-lateral-raise': '시티드 머신 레터럴 레이즈',
   'catalog.equipment.lateral-raise-machine': '레터럴 레이즈 머신',
   'catalog.exercise.flat-dumbbell-fly': '플랫 벤치 덤벨 플라이',

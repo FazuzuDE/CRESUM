@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'ez-bar-preacher-curl': [
+      'curls au pupitre barre EZ',
+      'curl Scott avec barre EZ',
+      'curl biceps au pupitre barre coudée',
+      'curl EZ sur pupitre',
+      'curl Larry Scott barre EZ',
+    ],
     'machine-lateral-raise': [
       'élévation latérale assise à la machine',
       'élévations latérales machine',
@@ -185,6 +192,11 @@ export default {
     ],
   },
   equipment: {
+    'preacher-curl-bench': [
+      'curls au pupitre barre EZ',
+      'curl Scott avec barre EZ',
+      'curl biceps au pupitre barre coudée',
+    ],
     'lateral-raise-machine': [
       'élévation latérale assise à la machine',
       'élévations latérales machine',

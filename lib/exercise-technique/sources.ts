@@ -1,4 +1,11 @@
 export const techniqueSources = {
+  'ace-preacher-curl': {
+    publisher: 'American Council on Exercise',
+    title:
+      'Building Better Biceps: Evidence-based Exercises for Strength and Function',
+    url: 'https://www.acefitness.org/resources/pros/expert-articles/9033/building-better-biceps-evidence-based-exercises-for-strength-and-function/',
+    checkedOn: '2026-11-30',
+  },
   'hammer-select-lateral-raise': {
     publisher: 'Life Fitness / Hammer Strength',
     title: 'Hammer Strength Select Lateral Raise',

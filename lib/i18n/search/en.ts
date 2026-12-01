@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'ez-bar-preacher-curl': [
+      'EZ preacher curls',
+      'EZ-bar Scott curls',
+      'preacher curl with EZ bar',
+      'EZ Scott curl',
+      'EZ curls on a preacher bench',
+    ],
     'machine-lateral-raise': [
       'machine lateral raises',
       'side raises on machine',
@@ -127,7 +134,12 @@ export default {
     'resistance-band-pull-apart': ['band pull apart', 'band reverse fly'],
     'dumbbell-biceps-curl': ['DB curl', 'dumbbell arm curl'],
     'barbell-curl': ['BB curl', 'barbell biceps curl'],
-    'ez-bar-curl': ['EZ curl', 'cambered bar curl'],
+    'ez-bar-curl': [
+      'EZ curl',
+      'cambered bar curl',
+      'EZ bar biceps curl',
+      'standing EZ bar curl',
+    ],
     'hammer-curl': ['hammers', 'hammer curls', 'neutral grip curl'],
     'cable-biceps-curl': ['cable curl', 'low pulley curl'],
     'cable-triceps-pushdown': ['tricep pushdown', 'triceps pressdown'],
@@ -210,6 +222,11 @@ export default {
     ],
   },
   equipment: {
+    'preacher-curl-bench': [
+      'EZ preacher curls',
+      'EZ-bar Scott curls',
+      'preacher curl with EZ bar',
+    ],
     'lateral-raise-machine': [
       'machine lateral raises',
       'side raises on machine',

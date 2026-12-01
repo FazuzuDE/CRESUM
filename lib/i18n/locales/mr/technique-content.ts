@@ -1,4 +1,12 @@
 export default {
+  'guide.ez-bar-preacher-curl.scope': 'स्कॉट बेंचवर ईझी बार कर्ल',
+  'guide.ez-bar-preacher-curl.setup.0':
+    'दोन्ही दंड पूर्णपणे पॅडवर टेकतील अशा उंचीवर सीट ठेवा. ईझी बारचे सारखे तिरपे भाग खालून पकडा, मनगटे सरळ ठेवा.',
+  'guide.ez-bar-preacher-curl.movement.0':
+    'दंड न उचलता किंवा धड न हलवता कोपरे वाका. खांदे पुढे जाण्याआधी थांबा.',
+  'guide.ez-bar-preacher-curl.checks.0':
+    'कोपरे जवळजवळ सरळ होईपर्यंत बार नियंत्रितपणे खाली आणा; जोर लावू नका.',
+  'guide.ez-bar-preacher-curl.mistakes.0': 'मनगटे स्थिर ठेवा.',
   'guide.machine-lateral-raise.scope': 'बसून मशीनवर लॅटरल रेझ',
   'guide.machine-lateral-raise.setup.0':
     'खांद्याचे सांधे मशीनच्या फिरण्याच्या अक्षांशी जुळतील अशा उंचीवर सीट ठेवा. ताठ बसा, पाय टेकवा आणि कोपरांजवळ दंडाखालच्या भागाच्या बाहेरची बाजू पॅडवर टेकवा.',

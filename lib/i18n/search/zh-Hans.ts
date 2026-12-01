@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'ez-bar-preacher-curl': [
+      '曲杆牧师凳弯举',
+      'EZ杠牧师椅弯举',
+      '曲杆斯科特弯举',
+      '曲杆斜托弯举',
+      'EZ曲杆托臂弯举',
+    ],
     'machine-lateral-raise': [
       '器械侧平举',
       '坐姿侧平举机',
@@ -149,6 +156,11 @@ export default {
     'lying-barbell-triceps-extension': ['杠铃碎颅者', '杠铃仰卧三头伸展'],
   },
   equipment: {
+    'preacher-curl-bench': [
+      '曲杆牧师凳弯举',
+      'EZ杠牧师椅弯举',
+      '曲杆斯科特弯举',
+    ],
     'lateral-raise-machine': ['器械侧平举', '坐姿侧平举机', '侧平举练肩器械'],
     'parallel-dip-bars': ['双杠撑体', '双杠臂屈伸无辅助', '自重双杠臂屈伸'],
     'hip-thrust-machine': ['臀推机', '器械髋推', '臀推器械'],

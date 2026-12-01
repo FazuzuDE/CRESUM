@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'ez-bar-preacher-curl': [
+      'Scott curls med EZ-stang',
+      'preacher curl med EZ-stang',
+      'biceps curl på Scottbænk med EZ',
+      'EZ curls på preacherbænk',
+      'Scott curl med curlstang',
+    ],
     'machine-lateral-raise': [
       'sideløft maskine',
       'løft til siden i maskine',
@@ -379,6 +386,11 @@ export default {
     ],
   },
   equipment: {
+    'preacher-curl-bench': [
+      'Scott curls med EZ-stang',
+      'preacher curl med EZ-stang',
+      'biceps curl på Scottbænk med EZ',
+    ],
     'lateral-raise-machine': [
       'sideløft maskine',
       'løft til siden i maskine',

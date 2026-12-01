@@ -1,4 +1,12 @@
 export default {
+  'guide.ez-bar-preacher-curl.scope': 'Scott-hauiskääntö EZ-tangolla',
+  'guide.ez-bar-preacher-curl.setup.0':
+    'Säädä istuin niin, että molemmat olkavarret ovat kokonaan pehmusteella. Tartu alakautta EZ-tangon vastaaviin vinoihin kohtiin ja pidä ranteet suorina.',
+  'guide.ez-bar-preacher-curl.movement.0':
+    'Koukista kyynärpäitä tasaisesti nostamatta olkavarsia tai heilauttamatta vartaloa. Pysähdy ennen kuin hartiat liikkuvat eteen.',
+  'guide.ez-bar-preacher-curl.checks.0':
+    'Laske tanko hallitusti lähes suorille käsille pakottamatta ojennusta.',
+  'guide.ez-bar-preacher-curl.mistakes.0': 'Pidä ranteet vakaina.',
   'guide.machine-lateral-raise.scope': 'Istuva sivuvipunosto laitteessa',
   'guide.machine-lateral-raise.setup.0':
     'Säädä istuin niin, että olkanivelet ovat laitteen nivelten korkeudella. Istu suorassa, pidä jalat tukevasti ja aseta kyynärvarsien ulkosyrjät pehmusteille lähelle kyynärpäitä.',

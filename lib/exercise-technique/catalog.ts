@@ -730,6 +730,21 @@ export const techniqueCatalog = {
     ],
     sources: ['ace-70'],
   },
+  'ez-bar-preacher-curl': {
+    revision: 1,
+    scope: 'Seated EZ-Bar Preacher Curl',
+    setup: [
+      'Adjust the seat so both upper arms rest fully on the pad. Grip matching angled sections of the EZ bar from underneath, with wrists straight.',
+    ],
+    movement: [
+      'Bend your elbows smoothly without lifting your upper arms or rocking your torso. Stop before your shoulders move forward.',
+    ],
+    checks: [
+      'Lower the bar under control to near-straight elbows without forcing them.',
+    ],
+    mistakes: ['Keep your wrists steady and reset before another rep.'],
+    sources: ['ace-preacher-curl'],
+  },
   'ez-bar-curl': {
     revision: 1,
     scope: 'Standing angled EZ-bar curl.',

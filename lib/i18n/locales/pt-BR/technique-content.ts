@@ -1,4 +1,12 @@
 export default {
+  'guide.ez-bar-preacher-curl.scope': 'Rosca Scott com barra W',
+  'guide.ez-bar-preacher-curl.setup.0':
+    'Ajuste o banco para apoiar os dois braços por inteiro na almofada. Segure por baixo as partes inclinadas simétricas da barra W, com os punhos firmes e retos.',
+  'guide.ez-bar-preacher-curl.movement.0':
+    'Flexione os cotovelos sem tirar os braços do apoio nem balançar o tronco. Pare antes de os ombros irem para a frente.',
+  'guide.ez-bar-preacher-curl.checks.0':
+    'Abaixe a barra com controle até quase estender os cotovelos, sem forçar.',
+  'guide.ez-bar-preacher-curl.mistakes.0': 'Mantenha os punhos estáveis.',
   'guide.machine-lateral-raise.scope': 'Elevação lateral sentado na máquina',
   'guide.machine-lateral-raise.setup.0':
     'Ajuste o banco para alinhar os ombros com os eixos. Sente-se ereto, apoie os pés e encoste a parte externa dos antebraços nas almofadas perto dos cotovelos.',

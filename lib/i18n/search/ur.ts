@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'ez-bar-preacher-curl': [
+      'ای زی بار اسکاٹ کرلز',
+      'ای زی بار پریچر کرل',
+      'پریچر بینچ ای زی کرل',
+      'اسکاٹ بینچ پر خم دار بار کرل',
+      'ای زی بار بائسپس اسکاٹ',
+    ],
     'machine-lateral-raise': [
       'مشین لیٹرل ریز',
       'لیٹرل ریز مشین',
@@ -411,6 +418,11 @@ export default {
     ],
   },
   equipment: {
+    'preacher-curl-bench': [
+      'ای زی بار اسکاٹ کرلز',
+      'ای زی بار پریچر کرل',
+      'پریچر بینچ ای زی کرل',
+    ],
     'lateral-raise-machine': [
       'مشین لیٹرل ریز',
       'لیٹرل ریز مشین',

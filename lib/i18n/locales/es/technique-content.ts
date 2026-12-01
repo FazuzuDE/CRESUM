@@ -1,4 +1,12 @@
 export default {
+  'guide.ez-bar-preacher-curl.scope': 'Curl en banco Scott con barra Z',
+  'guide.ez-bar-preacher-curl.setup.0':
+    'Ajusta el asiento para apoyar bien ambos brazos en la almohadilla. Agarra por debajo los tramos inclinados simétricos de la barra Z con las muñecas rectas.',
+  'guide.ez-bar-preacher-curl.movement.0':
+    'Flexiona los codos sin despegar los brazos ni balancear el tronco. Detente antes de que los hombros se vayan hacia delante.',
+  'guide.ez-bar-preacher-curl.checks.0':
+    'Baja la barra con control hasta casi extender los codos, sin forzarlos.',
+  'guide.ez-bar-preacher-curl.mistakes.0': 'Mantén estables las muñecas.',
   'guide.machine-lateral-raise.scope':
     'Elevaciones laterales sentado en máquina',
   'guide.machine-lateral-raise.setup.0':

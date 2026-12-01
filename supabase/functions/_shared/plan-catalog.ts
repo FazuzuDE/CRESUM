@@ -61,6 +61,7 @@ export default {
   'resistance-band-pull-apart': 'resistance-band-pull-apart',
   'dumbbell-biceps-curl': 'dumbbell-biceps-curl',
   'barbell-curl': 'barbell-curl',
+  'ez-bar-preacher-curl': 'ez-bar-preacher-curl',
   'ez-bar-curl': 'ez-bar-curl',
   'hammer-curl': 'hammer-curl',
   'cable-biceps-curl': 'cable-biceps-curl',

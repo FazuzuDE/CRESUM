@@ -30,6 +30,7 @@ export const equipmentTaxonomy = [
   { id: 'hip-thrust-machine', label: 'Hip Thrust Machine' },
   { id: 'smith-machine', label: 'Smith Machine' },
   { id: 'bodyweight', label: 'Bodyweight' },
+  { id: 'preacher-curl-bench', label: 'Preacher Curl Bench' },
   { id: 'lateral-raise-machine', label: 'Lateral Raise Machine' },
   { id: 'parallel-dip-bars', label: 'Parallel Dip Bars' },
   { id: 'kettlebell', label: 'Kettlebell' },

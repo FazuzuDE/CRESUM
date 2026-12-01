@@ -1,4 +1,12 @@
 export default {
+  'guide.ez-bar-preacher-curl.scope': '이지바 프리처 컬',
+  'guide.ez-bar-preacher-curl.setup.0':
+    '양 위팔이 패드에 완전히 닿도록 좌석을 맞춥니다. 바의 좌우 같은 경사진 부분을 아래에서 잡고 손목을 곧게 둡니다.',
+  'guide.ez-bar-preacher-curl.movement.0':
+    '위팔을 들거나 몸을 흔들지 않고 팔꿈치를 굽힙니다. 어깨가 앞으로 움직이기 전에 멈춥니다.',
+  'guide.ez-bar-preacher-curl.checks.0':
+    '팔꿈치가 거의 펴질 때까지 무리하지 않고 천천히 내립니다.',
+  'guide.ez-bar-preacher-curl.mistakes.0': '손목을 안정적으로 유지합니다.',
   'guide.machine-lateral-raise.scope': '시티드 머신 레터럴 레이즈',
   'guide.machine-lateral-raise.setup.0':
     '어깨 관절이 기구 회전축과 같은 높이가 되도록 좌석을 맞춥니다. 똑바로 앉아 발을 딛고 팔꿈치 가까운 아래팔 바깥쪽을 패드에 댑니다.',

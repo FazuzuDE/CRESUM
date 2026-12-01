@@ -1,4 +1,13 @@
 export default {
+  'guide.ez-bar-preacher-curl.scope':
+    'Uginanie ramion ze sztangą łamaną na modlitewniku',
+  'guide.ez-bar-preacher-curl.setup.0':
+    'Ustaw siedzisko tak, by ramiona opierały się w całości o poduszkę. Złap podchwytem symetryczne skośne fragmenty gryfu EZ i trzymaj nadgarstki prosto.',
+  'guide.ez-bar-preacher-curl.movement.0':
+    'Zegnij łokcie bez odrywania ramion i kołysania tułowiem. Przerwij, zanim barki wysuną się w przód.',
+  'guide.ez-bar-preacher-curl.checks.0':
+    'Opuść gryf pod kontrolą do prawie prostych łokci, bez wymuszania przeprostu.',
+  'guide.ez-bar-preacher-curl.mistakes.0': 'Trzymaj nadgarstki stabilnie.',
   'guide.machine-lateral-raise.scope':
     'Unoszenie ramion bokiem siedząc na maszynie',
   'guide.machine-lateral-raise.setup.0':

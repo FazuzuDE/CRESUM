@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'ez-bar-preacher-curl': [
+      'uginanie EZ na modlitewniku',
+      'uginania sztangą łamaną na modlitewniku',
+      'modlitewnik sztanga EZ',
+      'curl Scotta EZ',
+      'biceps z łamaną sztangą na modlitewniku',
+    ],
     'machine-lateral-raise': [
       'unoszenie bokiem na maszynie',
       'wznosy bokiem na maszynie',
@@ -193,6 +200,11 @@ export default {
     ],
   },
   equipment: {
+    'preacher-curl-bench': [
+      'uginanie EZ na modlitewniku',
+      'uginania sztangą łamaną na modlitewniku',
+      'modlitewnik sztanga EZ',
+    ],
     'lateral-raise-machine': [
       'unoszenie bokiem na maszynie',
       'wznosy bokiem na maszynie',

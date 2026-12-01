@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.ez-bar-preacher-curl':
+    'EZ-bar preacher curl op de Scottbank',
+  'catalog.equipment.preacher-curl-bench': 'Scottbank voor biceps',
   'catalog.exercise.machine-lateral-raise':
     'Zittende lateral raise op de machine',
   'catalog.equipment.lateral-raise-machine': 'Machine voor zijwaarts heffen',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.ez-bar-preacher-curl': 'EZバー・プリーチャーカール',
+  'catalog.equipment.preacher-curl-bench': 'プリーチャーカール台',
   'catalog.exercise.machine-lateral-raise': 'シーテッド・マシンラテラルレイズ',
   'catalog.equipment.lateral-raise-machine': 'ラテラルレイズマシン',
   'catalog.exercise.flat-dumbbell-fly': 'フラットベンチ・ダンベルフライ',

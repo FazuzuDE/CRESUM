@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search-only aliases. They never change exercise identities or stored names.
   exercise: {
+    'ez-bar-preacher-curl': [
+      'ईजी बार प्रीचर कर्ल',
+      'ईज़ी बार स्कॉट कर्ल',
+      'प्रीचर बेंच ईज़ी कर्ल',
+      'टेढ़ी बार स्कॉट कर्ल',
+      'ईज़ी बार स्कॉट कर्ल्स',
+    ],
     'machine-lateral-raise': [
       'मशीन लैटरल रेज़',
       'लैटरल रेज़ मशीन',
@@ -306,6 +313,11 @@ export default {
   },
 
   equipment: {
+    'preacher-curl-bench': [
+      'ईजी बार प्रीचर कर्ल',
+      'ईज़ी बार स्कॉट कर्ल',
+      'प्रीचर बेंच ईज़ी कर्ल',
+    ],
     'lateral-raise-machine': [
       'मशीन लैटरल रेज़',
       'लैटरल रेज़ मशीन',
