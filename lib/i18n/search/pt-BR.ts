@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'chin-up': [
+      'barras fixas supinadas',
+      'barra fixa supinada',
+      'chin up supinado',
+      'barra de bíceps com pegada supinada',
+      'barra fixa pegada invertida',
+    ],
     'incline-smith-machine-press': [
       'supinos inclinados no Smith',
       'supino inclinado na máquina Smith',
@@ -194,6 +201,7 @@ export default {
     ],
   },
   equipment: {
+    'pull-up-bar': ['Barra fixa para puxadas'],
     'preacher-curl-bench': [
       'roscas Scott barra W',
       'rosca Scott com barra EZ',

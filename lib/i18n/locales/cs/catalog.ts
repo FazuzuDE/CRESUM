@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.chin-up': 'Shyby podhmatem',
+  'catalog.equipment.pull-up-bar': 'Hrazda na shyby',
   'catalog.exercise.incline-smith-machine-press':
     'Tlaky na šikmé lavici v multipressu',
   'catalog.exercise.ez-bar-preacher-curl':

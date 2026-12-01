@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'chin-up': [
+      'podciągania podchwytem',
+      'podciąganie na drążku podchwytem',
+      'chin up podchwytem',
+      'podciąganie dłońmi do siebie',
+      'podciąganie chwytem odwrotnym',
+    ],
     'incline-smith-machine-press': [
       'wyciskania na skosie na suwnicy Smitha',
       'wyciskanie skośne na Smithie',
@@ -207,6 +214,7 @@ export default {
     ],
   },
   equipment: {
+    'pull-up-bar': ['Drążek do podciągania'],
     'preacher-curl-bench': [
       'uginanie EZ na modlitewniku',
       'uginania sztangą łamaną na modlitewniku',

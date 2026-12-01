@@ -1,4 +1,11 @@
 export default {
+  'guide.chin-up.scope': 'Chin-ups med underhåndsgreb',
+  'guide.chin-up.setup.0':
+    'Grib stangen med håndfladerne mod dig cirka i skulderbredde. Hæng med fødderne fri og armene behageligt strakte.',
+  'guide.chin-up.movement.0':
+    'Træk albuerne ned tæt ved kroppen, til hagen når stangen. Hold nakken neutral.',
+  'guide.chin-up.checks.0': 'Sænk dig kontrolleret til strakte arme.',
+  'guide.chin-up.mistakes.0': 'Sving ikke benene, og stræk ikke halsen frem.',
   'guide.incline-smith-machine-press.scope': 'Skrå bænkpres i Smith-maskine',
   'guide.incline-smith-machine-press.setup.0':
     'Centrér en bænk på cirka 30°. Indstil begge sikkerhedsstop i samme højde lige under bundpositionen. Hold fødderne i gulvet og hoved, øvre ryg og balder støttet.',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.chin-up': 'Podciąganie podchwytem',
+  'catalog.equipment.pull-up-bar': 'Drążek do podciągania',
   'catalog.exercise.incline-smith-machine-press':
     'Wyciskanie na ławce skośnej na maszynie Smitha',
   'catalog.exercise.ez-bar-preacher-curl':

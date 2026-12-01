@@ -1,4 +1,11 @@
 export default {
+  'guide.chin-up.scope': 'Chin-Up dengan Pegangan Bawah',
+  'guide.chin-up.setup.0':
+    'Genggam palang dari bawah kira-kira selebar bahu, telapak menghadap ke arah tubuh. Bergantung dengan kaki terangkat dan lengan lurus senyaman mungkin.',
+  'guide.chin-up.movement.0':
+    'Tarik siku ke bawah dekat sisi tubuh sampai dagu setinggi palang. Jaga leher netral.',
+  'guide.chin-up.checks.0': 'Turun dengan terkendali sampai lengan lurus.',
+  'guide.chin-up.mistakes.0': 'Jangan mengayun kaki atau menjulurkan leher.',
   'guide.incline-smith-machine-press.scope': 'Incline Press dengan Mesin Smith',
   'guide.incline-smith-machine-press.setup.0':
     'Letakkan bangku sekitar 30° di tengah. Pasang kedua pembatas pengaman pada tinggi yang sama, tepat di bawah posisi terbawah. Pijakkan kaki, topang kepala, punggung atas dan pinggul.',

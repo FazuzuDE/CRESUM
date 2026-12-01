@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.chin-up': 'Barra fixa com pegada supinada',
+  'catalog.equipment.pull-up-bar': 'Barra fixa para puxadas',
   'catalog.exercise.incline-smith-machine-press': 'Supino inclinado no Smith',
   'catalog.exercise.ez-bar-preacher-curl': 'Rosca Scott com barra W',
   'catalog.equipment.preacher-curl-bench': 'Banco Scott para bíceps',

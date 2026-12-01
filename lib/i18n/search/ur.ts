@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'chin-up': [
+      'چن اپ الٹی گرفت',
+      'چن اپ ہتھیلیاں اپنی طرف',
+      'انڈر ہینڈ پل اپ',
+      'چن اپس الٹی گرفت',
+      'بائسپس چن اپ',
+    ],
     'incline-smith-machine-press': [
       'سمتھ انکلائن بینچ پریس',
       'سمتھ مشین انکلائن پریس',
@@ -425,6 +432,7 @@ export default {
     ],
   },
   equipment: {
+    'pull-up-bar': ['پل اپ بار'],
     'preacher-curl-bench': [
       'ای زی بار اسکاٹ کرلز',
       'ای زی بار پریچر کرل',

@@ -218,6 +218,14 @@ export const exerciseLibrary = [
     movementPattern: 'vertical-pull',
   }),
   exercise({
+    id: 'chin-up',
+    name: 'Chin-Up',
+    primaryMuscles: ['lats'],
+    secondaryMuscles: ['biceps', 'upper-back'],
+    equipment: ['bodyweight', 'pull-up-bar'],
+    movementPattern: 'vertical-pull',
+  }),
+  exercise({
     id: 'pull-up',
     name: 'Pull-Up',
     primaryMuscles: ['lats'],

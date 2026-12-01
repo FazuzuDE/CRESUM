@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'chin-up': [
+      'shyb podhmatem',
+      'shyby s dlaněmi k sobě',
+      'shyby obráceným úchopem',
+      'chin up podhmatem',
+      'shyby na biceps podhmatem',
+    ],
     'incline-smith-machine-press': [
       'tlak na šikmé lavici v multipressu',
       'bench press na šikmé Smith',
@@ -245,6 +252,7 @@ export default {
     ],
   },
   equipment: {
+    'pull-up-bar': ['Hrazda na shyby'],
     'preacher-curl-bench': [
       'zdvihy EZ na Scottově lavici',
       'Scottovy zdvihy s EZ',

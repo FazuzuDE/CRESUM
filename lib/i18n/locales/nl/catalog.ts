@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.chin-up': 'Chin-up met onderhandse greep',
+  'catalog.equipment.pull-up-bar': 'Optrekstang',
   'catalog.exercise.incline-smith-machine-press':
     'Schuin bankdrukken op de Smithmachine',
   'catalog.exercise.ez-bar-preacher-curl':

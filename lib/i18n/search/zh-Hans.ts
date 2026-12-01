@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'chin-up': [
+      '反握引体向上',
+      '反手引体',
+      '掌心朝内引体向上',
+      '反手单杠引体',
+      '仰握引体向上',
+    ],
     'incline-smith-machine-press': [
       '上斜史密斯卧推',
       '史密斯上斜卧推',
@@ -163,6 +170,7 @@ export default {
     'lying-barbell-triceps-extension': ['杠铃碎颅者', '杠铃仰卧三头伸展'],
   },
   equipment: {
+    'pull-up-bar': ['引体向上横杆'],
     'preacher-curl-bench': [
       '曲杆牧师凳弯举',
       'EZ杠牧师椅弯举',

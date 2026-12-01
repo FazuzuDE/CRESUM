@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'chin-up': [
+      'ters tutuş barfiksler',
+      'avuç içi kendine barfiks',
+      'chin up ters tutuş',
+      'süpinasyon barfiks',
+      'alttan tutuş barfiks',
+    ],
     'incline-smith-machine-press': [
       'smith incline press',
       'smithte eğik bench press',
@@ -198,6 +205,7 @@ export default {
     'lying-barbell-triceps-extension': ['alna triceps', 'yatarak French press'],
   },
   equipment: {
+    'pull-up-bar': ['Barfiks demiri'],
     'preacher-curl-bench': [
       'ez bar scott curl',
       'ez barla preacher curl',

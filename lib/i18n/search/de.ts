@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'chin-up': [
+      'Klimmzug im Untergriff',
+      'Untergriff Klimmzüge',
+      'Unterhand Klimmzug',
+      'Chin-ups Untergriff',
+      'Klimmzüge mit Handflächen zum Körper',
+    ],
     'incline-smith-machine-press': [
       'Smith Schrägbankdrücken',
       'Schrägbankdrücken Multipresse',
@@ -205,6 +212,7 @@ export default {
     'lying-barbell-triceps-extension': ['Stirndrücken', 'French Press liegend'],
   },
   equipment: {
+    'pull-up-bar': ['Klimmzugstange'],
     'preacher-curl-bench': [
       'Scottcurl SZ',
       'SZ Scott-Curls',

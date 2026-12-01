@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.chin-up': 'العقلة بقبضة سفلية',
+  'catalog.equipment.pull-up-bar': 'قضيب العقلة',
   'catalog.exercise.incline-smith-machine-press':
     'ضغط الصدر المائل على جهاز سميث',
   'catalog.exercise.ez-bar-preacher-curl':

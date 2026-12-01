@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.chin-up': 'উল্টো গ্রিপে চিন-আপ',
+  'catalog.equipment.pull-up-bar': 'পুল-আপ বার',
   'catalog.exercise.incline-smith-machine-press': 'স্মিথ মেশিনে ইনক্লাইন প্রেস',
   'catalog.exercise.ez-bar-preacher-curl': 'স্কট বেঞ্চে ইজেড বার কার্ল',
   'catalog.equipment.preacher-curl-bench': 'স্কট প্রিচার বেঞ্চ',

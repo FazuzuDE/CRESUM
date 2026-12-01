@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'chin-up': [
+      'चिन अप्स',
+      'अंडरहँड पुल अप',
+      'तळहात स्वतःकडे चिन अप',
+      'रिव्हर्स ग्रिप पुल अप',
+      'उलट पकडीने चिन अप',
+    ],
     'incline-smith-machine-press': [
       'स्मिथ इन्क्लाइन बेंच प्रेस',
       'इन्क्लाइन स्मिथ प्रेस',
@@ -319,6 +326,7 @@ export default {
     ],
   },
   equipment: {
+    'pull-up-bar': ['पुल-अप बार'],
     'preacher-curl-bench': [
       'ईझी बार प्रीचर कर्ल',
       'ईझी बार स्कॉट कर्ल',

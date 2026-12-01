@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.chin-up': 'उलट पकडीचे चिन-अप',
+  'catalog.equipment.pull-up-bar': 'पुल-अप बार',
   'catalog.exercise.incline-smith-machine-press': 'स्मिथ मशीनवर इन्क्लाइन प्रेस',
   'catalog.exercise.ez-bar-preacher-curl': 'स्कॉट बेंचवर ईझी बार कर्ल',
   'catalog.equipment.preacher-curl-bench': 'स्कॉट प्रीचर बेंच',

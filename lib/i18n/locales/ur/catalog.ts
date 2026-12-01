@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.chin-up': 'الٹی گرفت سے چِن اپ',
+  'catalog.equipment.pull-up-bar': 'پل اپ بار',
   'catalog.exercise.incline-smith-machine-press': 'سمتھ مشین پر انکلائن پریس',
   'catalog.exercise.ez-bar-preacher-curl': 'اسکاٹ بینچ پر ای زی بار کرل',
   'catalog.equipment.preacher-curl-bench': 'اسکاٹ بائسپس بینچ',

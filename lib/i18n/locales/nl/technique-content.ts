@@ -1,4 +1,12 @@
 export default {
+  'guide.chin-up.scope': 'Chin-up met onderhandse greep',
+  'guide.chin-up.setup.0':
+    'Pak de stang onderhands op ongeveer schouderbreedte, handpalmen naar je toe. Hang met voeten vrij en armen comfortabel gestrekt.',
+  'guide.chin-up.movement.0':
+    'Trek je ellebogen langs je zij omlaag tot je kin bij de stang komt. Houd je nek neutraal.',
+  'guide.chin-up.checks.0': 'Laat je beheerst terugzakken tot gestrekte armen.',
+  'guide.chin-up.mistakes.0':
+    'Zwaai niet met je benen en strek je nek niet uit.',
   'guide.incline-smith-machine-press.scope':
     'Schuin bankdrukken op de Smithmachine',
   'guide.incline-smith-machine-press.setup.0':

@@ -1,4 +1,11 @@
 export default {
+  'guide.chin-up.scope': 'Barra fixa com pegada supinada',
+  'guide.chin-up.setup.0':
+    'Segure a barra por baixo, aproximadamente na largura dos ombros e com as palmas voltadas para você. Fique suspenso com pés no ar e braços estendidos sem forçar.',
+  'guide.chin-up.movement.0':
+    'Puxe os cotovelos para baixo junto ao corpo até o queixo chegar à barra. Deixe o pescoço neutro.',
+  'guide.chin-up.checks.0': 'Desça com controle até estender os braços.',
+  'guide.chin-up.mistakes.0': 'Não balance as pernas nem estique o pescoço.',
   'guide.incline-smith-machine-press.scope': 'Supino inclinado no Smith',
   'guide.incline-smith-machine-press.setup.0':
     'Centralize o banco a cerca de 30°. Coloque os dois limitadores na mesma altura, logo abaixo do ponto mais baixo. Firme os pés e apoie a cabeça, a parte superior das costas e os glúteos.',

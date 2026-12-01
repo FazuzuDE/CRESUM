@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'chin-up': [
+      '친 업',
+      '친업 언더그립',
+      '언더핸드 풀업',
+      '손바닥을 몸쪽으로 하는 턱걸이',
+      '역그립 턱걸이',
+    ],
     'incline-smith-machine-press': [
       '인클라인 스미스 프레스',
       '스미스 머신 인클라인 벤치프레스',
@@ -197,6 +204,7 @@ export default {
     ],
   },
   equipment: {
+    'pull-up-bar': ['턱걸이 바'],
     'preacher-curl-bench': [
       '이지바 프리쳐 컬',
       '이지바 스캇 컬',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.chin-up': 'Ters Tutuş Barfiks',
+  'catalog.equipment.pull-up-bar': 'Barfiks demiri',
   'catalog.exercise.incline-smith-machine-press':
     'Smith Makinesinde Eğik Sehpa Presi',
   'catalog.exercise.ez-bar-preacher-curl': 'EZ Barla Scott Curl',

@@ -1,4 +1,13 @@
 export default {
+  'guide.chin-up.scope': 'Trazioni alla sbarra in supinazione',
+  'guide.chin-up.setup.0':
+    'Afferra la sbarra da sotto alla larghezza delle spalle, palmi verso di te. Parti appeso con i piedi sollevati e le braccia comodamente estese.',
+  'guide.chin-up.movement.0':
+    'Porta i gomiti verso il basso vicino ai fianchi finché il mento arriva alla sbarra. Tieni il collo neutro.',
+  'guide.chin-up.checks.0':
+    'Scendi con controllo fino a distendere le braccia.',
+  'guide.chin-up.mistakes.0':
+    'Non oscillare con le gambe e non allungare il collo.',
   'guide.incline-smith-machine-press.scope':
     'Distensioni su panca inclinata al multipower',
   'guide.incline-smith-machine-press.setup.0':

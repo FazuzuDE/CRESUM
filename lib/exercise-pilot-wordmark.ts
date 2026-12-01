@@ -1,3 +1,5 @@
+import chinUpWordmark from '../assets/exercises/chin-up/wordmark-placement.json';
+import pullUpBarWordmark from '../assets/equipment/pull-up-bar-wordmark.json';
 import inclineSmithMachinePressWordmark from '../assets/exercises/incline-smith-machine-press/wordmark-placement.json';
 import ezBarPreacherCurlWordmark from '../assets/exercises/ez-bar-preacher-curl/wordmark-placement.json';
 import preacherCurlBenchWordmark from '../assets/equipment/preacher-curl-bench-wordmark.json';
@@ -11,6 +13,8 @@ import machineHipThrustWordmark from '../assets/exercises/machine-hip-thrust/wor
 import hipThrustEquipmentWordmark from '../assets/equipment/hip-thrust-machine-wordmark.json';
 import inclineBarbellWordmark from '../assets/exercises/incline-barbell-bench-press/wordmark-placement.json';
 const artwork = {
+  'chin-up': chinUpWordmark,
+  'pull-up-bar': pullUpBarWordmark,
   'incline-smith-machine-press': inclineSmithMachinePressWordmark,
   'ez-bar-preacher-curl': ezBarPreacherCurlWordmark,
   'preacher-curl-bench': preacherCurlBenchWordmark,

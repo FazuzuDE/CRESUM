@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'chin-up': [
+      'підтягування хватом знизу',
+      'підтягувань зворотним хватом',
+      'підтягування долонями до себе',
+      'чін ап',
+      'підтягування на біцепс зворотним хватом',
+    ],
     'incline-smith-machine-press': [
       'похилий жим у сміті',
       'жим у сміті під кутом',
@@ -278,6 +285,7 @@ export default {
     ],
   },
   equipment: {
+    'pull-up-bar': ['Перекладина для підтягувань'],
     'preacher-curl-bench': [
       'згинання з ез грифом на лаві скотта',
       'біцепс на лаві скотта ez',

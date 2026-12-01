@@ -1,5 +1,16 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'chin-up': {
+    scope: 'Tractions en supination',
+    setup: [
+      'Saisis la barre par-dessous à largeur d’épaules, paumes vers toi. Suspends-toi pieds décollés, bras confortablement tendus.',
+    ],
+    movement: [
+      'Tire les coudes vers le bas près du corps jusqu’à amener le menton à hauteur de barre. Garde la nuque neutre.',
+    ],
+    checks: ['Redescends avec contrôle jusqu’aux bras tendus.'],
+    mistakes: ['Ne balance pas les jambes et n’avance pas le cou.'],
+  },
   'incline-smith-machine-press': {
     scope: 'Développé incliné à la Smith machine',
     setup: [

@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'chin-up': [
+      'dominada supina',
+      'dominadas supinas',
+      'dominadas agarre inverso',
+      'dominadas con palmas hacia ti',
+      'chin ups supinas',
+    ],
     'incline-smith-machine-press': [
       'presses inclinados en Smith',
       'press inclinado en multipower',
@@ -202,6 +209,7 @@ export default {
     ],
   },
   equipment: {
+    'pull-up-bar': ['Barra de dominadas'],
     'preacher-curl-bench': [
       'curls en banco Scott barra Z',
       'curl predicador barra EZ',

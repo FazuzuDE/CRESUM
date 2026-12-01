@@ -1,4 +1,11 @@
 export default {
+  'guide.chin-up.scope': 'Kéo xà đơn tay ngửa',
+  'guide.chin-up.setup.0':
+    'Nắm xà từ dưới rộng khoảng vai, lòng bàn tay hướng về mình. Treo người với chân rời sàn và tay duỗi thoải mái.',
+  'guide.chin-up.movement.0':
+    'Kéo khuỷu xuống sát thân tới khi cằm ngang xà. Giữ cổ ở tư thế tự nhiên.',
+  'guide.chin-up.checks.0': 'Hạ có kiểm soát tới khi tay thẳng.',
+  'guide.chin-up.mistakes.0': 'Không vung chân hoặc rướn cổ.',
   'guide.incline-smith-machine-press.scope': 'Đẩy ngực ghế dốc trên máy Smith',
   'guide.incline-smith-machine-press.setup.0':
     'Đặt ghế khoảng 30° ở giữa máy. Chỉnh hai chốt chặn an toàn cùng độ cao ngay dưới điểm thấp nhất. Đặt chân chắc và tựa đầu, lưng trên, hông vào ghế.',

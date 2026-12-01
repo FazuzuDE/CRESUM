@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'chin-up': [
+      'చిన్ అప్స్',
+      'చినప్',
+      'అండర్‌హ్యాండ్ పుల్ అప్',
+      'అరచేతులు మీ వైపు చిన్ అప్',
+      'తిరుగు గ్రిప్ పుల్ అప్',
+    ],
     'incline-smith-machine-press': [
       'స్మిత్ ఇంక్లైన్ బెంచ్ ప్రెస్',
       'ఇంక్లైన్ స్మిత్ ప్రెస్',
@@ -410,6 +417,7 @@ export default {
     ],
   },
   equipment: {
+    'pull-up-bar': ['పుల్-అప్ బార్'],
     'preacher-curl-bench': [
       'ఈజెడ్ ప్రీచర్ కర్ల్',
       'స్కాట్ కర్ల్ ఈజెడ్ బార్',

@@ -1,4 +1,11 @@
 export default {
+  'guide.chin-up.scope': 'Chins med underhandsgrepp',
+  'guide.chin-up.setup.0':
+    'Greppa stången underifrån ungefär axelbrett, handflatorna mot dig. Häng med fötterna fria och armarna bekvämt raka.',
+  'guide.chin-up.movement.0':
+    'Dra armbågarna ned nära sidorna tills hakan kommer i höjd med stången. Håll nacken neutral.',
+  'guide.chin-up.checks.0': 'Sänk dig kontrollerat till raka armar.',
+  'guide.chin-up.mistakes.0': 'Svinga inte benen och sträck inte fram nacken.',
   'guide.incline-smith-machine-press.scope': 'Lutande bänkpress i Smithmaskin',
   'guide.incline-smith-machine-press.setup.0':
     'Centrera en bänk med cirka 30° lutning. Placera båda säkerhetsstoppen lika högt, strax under bottenläget. Håll fötter, huvud, övre rygg och säte stadigt.',

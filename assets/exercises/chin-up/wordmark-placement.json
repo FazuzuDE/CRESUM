@@ -1,0 +1,70 @@
+{
+  "male": {
+    "start": {
+      "model": "male",
+      "phase": "start",
+      "artworkRevision": "chin-up-r1",
+      "placementRevision": "chin-up-wordmark-r1",
+      "sourceSha256": "93330025c7990ff2954ddd403f9b13a4ecd29d1cf13587e3f15402fc8283cf31",
+      "diptychSha256": "b0e5879371ee3154e594bd0bef49f8a5ab18c8ab70ec7e63e58cab99810ee420",
+      "matrixNormalized": [0.000631868, 0, 0, 0.000631868, 0.443, 0.1115],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "fixed-bar-face-below-highlight",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "male",
+      "phase": "finish",
+      "artworkRevision": "chin-up-r1",
+      "placementRevision": "chin-up-wordmark-r1",
+      "sourceSha256": "12ac11f9ae2ebcfc4d5d0b4fcfbce26ddf870eb982efde20cc3f1e1966a3635c",
+      "diptychSha256": "b0e5879371ee3154e594bd0bef49f8a5ab18c8ab70ec7e63e58cab99810ee420",
+      "matrixNormalized": [0.000631868, 0, 0, 0.000631868, 0.443, 0.1115],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "fixed-bar-face-below-highlight",
+      "builtinWordmark": "cresum"
+    }
+  },
+  "female": {
+    "start": {
+      "model": "female",
+      "phase": "start",
+      "artworkRevision": "chin-up-r1",
+      "placementRevision": "chin-up-wordmark-r1",
+      "sourceSha256": "bbcdcd6a24fc9ac2c209b4126dcd92560fc63ad9da0d728793f1b17154f16d8b",
+      "diptychSha256": "abbf90b21beb4c33c6d254b692cab0c0fc1d426e383bd7a8927ab3ce12ff21ed",
+      "matrixNormalized": [0.000631868, 0, 0, 0.000631868, 0.443, 0.1035],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "fixed-bar-face-below-highlight",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "female",
+      "phase": "finish",
+      "artworkRevision": "chin-up-r1",
+      "placementRevision": "chin-up-wordmark-r1",
+      "sourceSha256": "c30bf608b5b7250b46691221bf6605221dd3189afaa748266e9aa3295ae3d7b3",
+      "diptychSha256": "abbf90b21beb4c33c6d254b692cab0c0fc1d426e383bd7a8927ab3ce12ff21ed",
+      "matrixNormalized": [0.000631868, 0, 0, 0.000631868, 0.443, 0.1035],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "fixed-bar-face-below-highlight",
+      "builtinWordmark": "cresum"
+    }
+  }
+}

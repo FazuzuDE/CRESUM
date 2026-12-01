@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.chin-up': '反手引体向上',
+  'catalog.equipment.pull-up-bar': '引体向上横杆',
   'catalog.exercise.incline-smith-machine-press': '史密斯机上斜卧推',
   'catalog.exercise.ez-bar-preacher-curl': '坐姿曲杆牧师凳弯举',
   'catalog.equipment.preacher-curl-bench': '牧师弯举凳',

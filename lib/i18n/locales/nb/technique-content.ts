@@ -1,4 +1,11 @@
 export default {
+  'guide.chin-up.scope': 'Chins med underhåndsgrep',
+  'guide.chin-up.setup.0':
+    'Grip stanga omtrent i skulderbredde med håndflatene mot deg. Heng med føttene fri og armene komfortabelt strake.',
+  'guide.chin-up.movement.0':
+    'Trekk albuene ned nær kroppen til haka når stanga. Hold nakken nøytral.',
+  'guide.chin-up.checks.0': 'Senk deg rolig til armene er strake.',
+  'guide.chin-up.mistakes.0': 'Ikke sving beina eller strekk halsen fram.',
   'guide.incline-smith-machine-press.scope': 'Skrå benkpress i Smith-maskin',
   'guide.incline-smith-machine-press.setup.0':
     'Sentrer en benk med omtrent 30° vinkel. Still begge sikkerhetsstoppene i samme høyde, like under bunnpunktet. Hold føttene på gulvet og hode, øvre rygg og sete støttet.',

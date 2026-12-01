@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.chin-up': 'Leuanveto vastaotteella',
+  'catalog.equipment.pull-up-bar': 'Leuanvetotanko',
   'catalog.exercise.incline-smith-machine-press':
     'Vinopenkkipunnerrus Smith-laitteessa',
   'catalog.exercise.ez-bar-preacher-curl': 'Scott-hauiskääntö EZ-tangolla',

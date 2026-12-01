@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'chin-up': [
+      'hít xà tay ngửa',
+      'chin up tay ngửa',
+      'kéo xà ngửa tay',
+      'kéo xà lòng bàn tay hướng vào người',
+      'hít xà tay trước cầm ngửa',
+    ],
     'incline-smith-machine-press': [
       'đẩy ngực dốc máy Smith',
       'incline Smith press',
@@ -361,6 +368,7 @@ export default {
     ],
   },
   equipment: {
+    'pull-up-bar': ['Xà đơn'],
     'preacher-curl-bench': [
       'cuốn tay ghế Scott thanh EZ',
       'curl ghế Scott với thanh EZ',
