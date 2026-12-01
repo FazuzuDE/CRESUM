@@ -1,4 +1,12 @@
 export default {
+  'guide.stair-climbing.scope': 'Subida en máquina de escaleras',
+  'guide.stair-climbing.setup.0':
+    'Sujeta las barras al subir. Localiza el botón de parada y empieza a ritmo bajo.',
+  'guide.stair-climbing.movement.0':
+    'Mantente erguido y apoya la mayor parte del pie en cada peldaño. Sube de uno en uno sin apoyarte en las barras.',
+  'guide.stair-climbing.checks.0':
+    'Pulsa parar y espera a que se detengan los peldaños.',
+  'guide.stair-climbing.mistakes.0': 'Sujeta las barras al bajar.',
   'guide.indoor-rowing.scope': 'Remo en ergómetro',
   'guide.indoor-rowing.setup.0':
     'Sujeta los pies con las correas. En la toma, extiende los brazos e inclínate un poco desde la cadera con las tibias casi verticales.',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.stair-climbing': 'ออกกำลังบนเครื่องเดินขึ้นบันได',
+  'catalog.equipment.stair-climber': 'เครื่องบันไดหมุนออกกำลัง',
   'catalog.exercise.indoor-rowing': 'พายเรือด้วยเครื่องกรรเชียง',
   'catalog.equipment.rowing-machine': 'เครื่องกรรเชียงบก',
   'catalog.exercise.treadmill-running': 'วิ่งบนลู่วิ่งไฟฟ้า',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.stair-climbing': 'Traplopen op de stairclimber',
+  'catalog.equipment.stair-climber': 'Machine met draaiende traptreden',
   'catalog.exercise.indoor-rowing': 'Roeien op een roeiergometer',
   'catalog.equipment.rowing-machine': 'Roeimachine',
   'catalog.exercise.treadmill-running': 'Hardlopen op de loopband',

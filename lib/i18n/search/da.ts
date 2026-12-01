@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'stair-climbing': [
+      'trappemaskine',
+      'trappetræner',
+      'stairmaster træning',
+      'stepmill træning',
+      'cardio på trappemaskine',
+    ],
     'indoor-rowing': [
       'romaskine',
       'romaskiner',
@@ -428,6 +435,7 @@ export default {
     ],
   },
   equipment: {
+    'stair-climber': ['trappemaskine', 'trappetræner', 'stairmaster træning'],
     'rowing-machine': ['romaskine', 'romaskiner', 'indendørs roning'],
     'treadmill-machine': ['Løbebånd'],
     'elliptical-cross-trainer': [

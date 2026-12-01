@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.stair-climbing': 'Merdiven Tırmanma Makinesi Antrenmanı',
+  'catalog.equipment.stair-climber': 'Döner basamaklı merdiven aleti',
   'catalog.exercise.indoor-rowing': 'Kürek Ergometresinde Antrenman',
   'catalog.equipment.rowing-machine': 'Kürek makinesi',
   'catalog.exercise.treadmill-running': 'Koşu Bandında Koşu',

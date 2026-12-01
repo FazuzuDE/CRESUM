@@ -1,4 +1,11 @@
 export default {
+  'guide.stair-climbing.scope': 'Leo cầu thang bằng máy',
+  'guide.stair-climbing.setup.0':
+    'Bám tay vịn khi bước lên. Tìm nút dừng và bắt đầu chậm.',
+  'guide.stair-climbing.movement.0':
+    'Giữ người thẳng, đặt bàn chân lên bậc nhiều nhất có thể. Bước từng bậc, không tì trọng lượng lên tay vịn.',
+  'guide.stair-climbing.checks.0': 'Bấm dừng rồi đợi bậc thang đứng yên.',
+  'guide.stair-climbing.mistakes.0': 'Bám tay vịn khi bước xuống.',
   'guide.indoor-rowing.scope': 'Chèo trên máy chèo thuyền',
   'guide.indoor-rowing.setup.0':
     'Cài dây giữ chân. Khi vào nhịp, duỗi tay, gập nhẹ từ hông và để cẳng chân gần thẳng đứng.',

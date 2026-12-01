@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'stair-climbing': {
+    scope: 'Montée sur escalier roulant de fitness',
+    setup: [
+      'Tiens les rampes pour monter. Repère le bouton d’arrêt et commence à faible cadence.',
+    ],
+    movement: [
+      'Garde le buste droit et pose le pied le plus complètement possible. Monte une marche à la fois sans t’appuyer sur les rampes.',
+    ],
+    checks: [
+      'Appuie sur arrêt et attends l’arrêt complet des marches avant de descendre.',
+    ],
+    mistakes: ['Tiens les rampes en descendant.'],
+  },
   'indoor-rowing': {
     scope: 'Rameur en salle',
     setup: [

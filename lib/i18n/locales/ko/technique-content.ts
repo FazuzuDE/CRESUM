@@ -1,4 +1,12 @@
 export default {
+  'guide.stair-climbing.scope': '회전 계단 머신 오르기',
+  'guide.stair-climbing.setup.0':
+    '올라설 때 손잡이를 잡습니다. 정지 버튼 위치를 확인하고 낮은 속도로 시작합니다.',
+  'guide.stair-climbing.movement.0':
+    '상체를 세우고 발바닥을 가능한 넓게 디딥니다. 손잡이에 기대지 않고 한 계단씩 오릅니다.',
+  'guide.stair-climbing.checks.0':
+    '정지 버튼을 누르고 계단이 멈출 때까지 기다립니다.',
+  'guide.stair-climbing.mistakes.0': '손잡이를 잡고 내려옵니다.',
   'guide.indoor-rowing.scope': '로잉 머신으로 젓기',
   'guide.indoor-rowing.setup.0':
     '스트랩으로 발을 고정합니다. 시작할 때 팔을 펴고 고관절에서 가볍게 앞으로 기울이며 정강이를 거의 수직으로 둡니다.',

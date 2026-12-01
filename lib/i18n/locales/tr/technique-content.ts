@@ -1,4 +1,12 @@
 export default {
+  'guide.stair-climbing.scope': 'Merdiven Tırmanma Makinesi Antrenmanı',
+  'guide.stair-climbing.setup.0':
+    'Binerken korkulukları tut. Durdurma düğmesini bul ve yavaş başla.',
+  'guide.stair-climbing.movement.0':
+    'Dik dur ve ayağının mümkün olduğunca büyük kısmını basamağa koy. Korkuluklara yaslanmadan tek tek bas.',
+  'guide.stair-climbing.checks.0':
+    'Durdurma düğmesine bas ve basamakların durmasını bekle.',
+  'guide.stair-climbing.mistakes.0': 'İnerken korkulukları tut.',
   'guide.indoor-rowing.scope': 'Kürek Ergometresinde Antrenman',
   'guide.indoor-rowing.setup.0':
     'Ayaklarını kayışla sabitle. Başlangıçta kollarını uzat, kalçadan hafif öne eğil ve kaval kemiklerini dike yakın tut.',

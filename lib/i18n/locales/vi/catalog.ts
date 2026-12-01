@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.stair-climbing': 'Leo cầu thang bằng máy',
+  'catalog.equipment.stair-climber': 'Máy cầu thang xoay',
   'catalog.exercise.indoor-rowing': 'Chèo trên máy chèo thuyền',
   'catalog.equipment.rowing-machine': 'Máy chèo thuyền',
   'catalog.exercise.treadmill-running': 'Chạy trên máy chạy bộ',

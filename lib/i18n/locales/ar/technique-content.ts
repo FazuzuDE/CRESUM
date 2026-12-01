@@ -1,4 +1,11 @@
 export default {
+  'guide.stair-climbing.scope': 'صعود الدرج على الجهاز',
+  'guide.stair-climbing.setup.0':
+    'أمسك الدرابزين عند الصعود. حدّد زر الإيقاف وابدأ ببطء.',
+  'guide.stair-climbing.movement.0':
+    'ابق منتصبًا وضع أكبر مساحة ممكنة من القدم على الدرجة. اصعد درجة تلو أخرى ولا تتكئ على الدرابزين.',
+  'guide.stair-climbing.checks.0': 'اضغط زر الإيقاف وانتظر حتى تتوقف الدرجات.',
+  'guide.stair-climbing.mistakes.0': 'أمسك الدرابزين عند النزول.',
   'guide.indoor-rowing.scope': 'التجديف على جهاز التمارين',
   'guide.indoor-rowing.setup.0':
     'ثبّت القدمين بالأحزمة. في بداية الضربة مد الذراعين ومل قليلًا من الوركين واجعل الساقين شبه عموديتين.',

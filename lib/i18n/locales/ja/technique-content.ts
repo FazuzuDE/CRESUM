@@ -1,4 +1,11 @@
 export default {
+  'guide.stair-climbing.scope': 'ステアクライマーで階段昇り',
+  'guide.stair-climbing.setup.0':
+    '乗る際は手すりを持ちます。停止ボタンを確認し、低速で始めます。',
+  'guide.stair-climbing.movement.0':
+    '体を起こし、足裏をなるべく広くステップに乗せます。手すりに体重を預けず、一段ずつ昇ります。',
+  'guide.stair-climbing.checks.0': '停止を押して段が止まるまで待ちます。',
+  'guide.stair-climbing.mistakes.0': '手すりを持って降ります。',
   'guide.indoor-rowing.scope': 'ローイングマシンで漕ぐ',
   'guide.indoor-rowing.setup.0':
     '足をストラップで固定します。漕ぎ始めは腕を伸ばし、股関節から軽く前傾して、すねをほぼ垂直にします。',

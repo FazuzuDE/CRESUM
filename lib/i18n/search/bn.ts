@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'stair-climbing': [
+      'স্টেয়ার ক্লাইম্বার',
+      'সিঁড়ি মেশিন',
+      'স্টেয়ারমাস্টার',
+      'স্টেপমিল',
+      'সিঁড়ি ওঠার কার্ডিও',
+    ],
     'indoor-rowing': [
       'রোয়িং মেশিন',
       'ইনডোর রোয়িং',
@@ -366,6 +373,7 @@ export default {
     ],
   },
   equipment: {
+    'stair-climber': ['স্টেয়ার ক্লাইম্বার', 'সিঁড়ি মেশিন', 'স্টেয়ারমাস্টার'],
     'rowing-machine': ['রোয়িং মেশিন', 'ইনডোর রোয়িং', 'রোয়িং এরগোমিটার'],
     'treadmill-machine': ['ট্রেডমিল'],
     'elliptical-cross-trainer': [

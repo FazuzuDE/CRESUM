@@ -1,4 +1,10 @@
 export default {
+  'guide.stair-climbing.scope': '旋轉樓梯機訓練',
+  'guide.stair-climbing.setup.0': '上機時扶住扶手。找到停止按鈕，從低速開始。',
+  'guide.stair-climbing.movement.0':
+    '身體保持直立，腳掌儘量全部踩在台階上。一次只上一階，不要把體重壓在扶手上。',
+  'guide.stair-climbing.checks.0': '按停止按鈕並等台階完全停下。',
+  'guide.stair-climbing.mistakes.0': '扶著扶手下機。',
   'guide.indoor-rowing.scope': '划船機訓練',
   'guide.indoor-rowing.setup.0':
     '用綁帶固定雙腳。入槳時伸直雙臂，從髖部略向前傾，小腿接近垂直。',

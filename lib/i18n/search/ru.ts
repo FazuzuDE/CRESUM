@@ -3,6 +3,15 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'stair-climbing': [
+      'лестница в зале',
+      'тренажёр лестница',
+      'подъём по лестнице в тренажёре',
+      'степмилл',
+      'стейрмастер',
+      'лестничного тренажёра',
+      'кардио на лестнице',
+    ],
     'indoor-rowing': [
       'гребной тренажёр',
       'гребля на гребном тренажёре',
@@ -415,6 +424,11 @@ export default {
     ],
   },
   equipment: {
+    'stair-climber': [
+      'лестница в зале',
+      'тренажёр лестница',
+      'подъём по лестнице в тренажёре',
+    ],
     'rowing-machine': [
       'гребной тренажёр',
       'гребля на гребном тренажёре',

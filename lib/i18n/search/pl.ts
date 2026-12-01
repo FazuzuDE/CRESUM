@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'stair-climbing': [
+      'schody treningowe',
+      'schody na siłowni',
+      'maszyna do wchodzenia po schodach',
+      'stairmaster cardio',
+      'stepmill trening',
+    ],
     'indoor-rowing': [
       'ergometr wioślarski',
       'wioślarz cardio',
@@ -242,6 +249,11 @@ export default {
     ],
   },
   equipment: {
+    'stair-climber': [
+      'schody treningowe',
+      'schody na siłowni',
+      'maszyna do wchodzenia po schodach',
+    ],
     'rowing-machine': [
       'ergometr wioślarski',
       'wioślarz cardio',

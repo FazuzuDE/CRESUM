@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.stair-climbing': 'सीढ़ी चढ़ने वाली मशीन पर व्यायाम',
+  'catalog.equipment.stair-climber': 'घूमती सीढ़ियों वाली मशीन',
   'catalog.exercise.indoor-rowing': 'रोइंग मशीन पर व्यायाम',
   'catalog.equipment.rowing-machine': 'रोइंग मशीन',
   'catalog.exercise.treadmill-running': 'ट्रेडमिल पर दौड़ना',

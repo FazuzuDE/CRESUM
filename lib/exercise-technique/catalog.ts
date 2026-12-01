@@ -123,6 +123,21 @@ export const techniqueCatalog = {
     mistakes: ['Return smoothly.'],
     sources: ['concept2-rowing-technique'],
   },
+  'stair-climbing': {
+    revision: 1,
+    scope: 'Stair Climbing Machine',
+    setup: [
+      'Use the rails when getting on. Locate Stop and begin at a low step rate.',
+    ],
+    movement: [
+      'Stay upright and put as much of each foot as possible on the next tread. Take one step at a time without leaning on the rails.',
+    ],
+    checks: [
+      'Use Stop and wait for the steps to come to rest before stepping off.',
+    ],
+    mistakes: ['Hold the rails as you dismount.'],
+    sources: ['stairmaster-owner-guide'],
+  },
   'treadmill-walking': {
     revision: 1,
     scope: 'Walking on a motorized treadmill.',

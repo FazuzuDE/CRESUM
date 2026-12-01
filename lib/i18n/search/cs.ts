@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'stair-climbing': [
+      'schodový trenažér',
+      'schody na kardio',
+      'schody v posilovně',
+      'stairmaster trénink',
+      'trénink na pohyblivých schodech',
+    ],
     'indoor-rowing': [
       'veslovací trenažér',
       'veslování na ergometru',
@@ -280,6 +287,11 @@ export default {
     ],
   },
   equipment: {
+    'stair-climber': [
+      'schodový trenažér',
+      'schody na kardio',
+      'schody v posilovně',
+    ],
     'rowing-machine': [
       'veslovací trenažér',
       'veslování na ergometru',

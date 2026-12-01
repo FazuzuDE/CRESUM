@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'stair-climbing': [
+      '楼梯机',
+      '爬楼机',
+      '健身房爬楼梯',
+      '旋转台阶机',
+      '楼梯机有氧',
+    ],
     'indoor-rowing': [
       '划船机',
       '室内划船',
@@ -198,6 +205,7 @@ export default {
     'lying-barbell-triceps-extension': ['杠铃碎颅者', '杠铃仰卧三头伸展'],
   },
   equipment: {
+    'stair-climber': ['楼梯机', '爬楼机', '健身房爬楼梯'],
     'rowing-machine': ['划船机', '室内划船', '划船测功仪'],
     'treadmill-machine': ['跑步机'],
     'elliptical-cross-trainer': ['椭圆机', '椭圆仪', '椭圆健身机'],

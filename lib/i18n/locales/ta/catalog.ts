@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.stair-climbing': 'படிக்கட்டு இயந்திரப் பயிற்சி',
+  'catalog.equipment.stair-climber': 'சுழலும் படிக்கட்டு இயந்திரம்',
   'catalog.exercise.indoor-rowing': 'ரோயிங் இயந்திரப் பயிற்சி',
   'catalog.equipment.rowing-machine': 'ரோயிங் இயந்திரம்',
   'catalog.exercise.treadmill-running': 'டிரெட்மில்லில் ஓட்டம்',

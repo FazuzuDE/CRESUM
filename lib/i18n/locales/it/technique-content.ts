@@ -1,4 +1,12 @@
 export default {
+  'guide.stair-climbing.scope': 'Salita sulla macchina a scale',
+  'guide.stair-climbing.setup.0':
+    'Tieni i corrimano mentre sali. Individua il pulsante di arresto e inizia a ritmo lento.',
+  'guide.stair-climbing.movement.0':
+    'Resta eretto e appoggia il piede il più possibile sul gradino. Sali un gradino alla volta senza appoggiarti ai corrimano.',
+  'guide.stair-climbing.checks.0':
+    'Premi Stop e attendi che i gradini siano fermi.',
+  'guide.stair-climbing.mistakes.0': 'Tieni i corrimano mentre scendi.',
   'guide.indoor-rowing.scope': 'Vogatore indoor',
   'guide.indoor-rowing.setup.0':
     'Fissa i piedi con le cinghie. All’inizio allunga le braccia, inclinati leggermente dalle anche e tieni le tibie quasi verticali.',

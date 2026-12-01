@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'stair-climbing': [
+      'máquina de escadas',
+      'escadas na máquina',
+      'subir escadas no ginásio',
+      'treino stairmaster',
+      'stepmill treino',
+    ],
     'indoor-rowing': [
       'remo no remoergómetro',
       'remo indoor',
@@ -283,6 +290,11 @@ export default {
     ],
   },
   equipment: {
+    'stair-climber': [
+      'máquina de escadas',
+      'escadas na máquina',
+      'subir escadas no ginásio',
+    ],
     'rowing-machine': [
       'remo no remoergómetro',
       'remo indoor',

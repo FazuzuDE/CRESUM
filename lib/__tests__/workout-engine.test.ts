@@ -192,6 +192,7 @@ it.each([
   'elliptical-trainer',
   'treadmill-running',
   'indoor-rowing',
+  'stair-climbing',
 ])(
   'persists %s without strength sets and records only elapsed cardio',
   async (exerciseId) => {

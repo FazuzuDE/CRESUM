@@ -1,0 +1,70 @@
+{
+  "male": {
+    "start": {
+      "model": "male",
+      "phase": "start",
+      "artworkRevision": "stair-climbing-r1",
+      "placementRevision": "stair-climbing-wordmark-r1",
+      "sourceSha256": "fa24732563b1038dd78dce2643b1f087cb753c670d863c8367606f91a0cb33c1",
+      "diptychSha256": "da149a50e21bc756edc0d3fe559f9666ab22e9f9383f194cb4a7db045258665d",
+      "matrixNormalized": [0.00082967, 0, 0, 0.00082967, 0.548, 0.762],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "dark-graphite-panel-under-rail",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "male",
+      "phase": "finish",
+      "artworkRevision": "stair-climbing-r1",
+      "placementRevision": "stair-climbing-wordmark-r1",
+      "sourceSha256": "fa24732563b1038dd78dce2643b1f087cb753c670d863c8367606f91a0cb33c1",
+      "diptychSha256": "da149a50e21bc756edc0d3fe559f9666ab22e9f9383f194cb4a7db045258665d",
+      "matrixNormalized": [0.00082967, 0, 0, 0.00082967, 0.548, 0.762],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "dark-graphite-panel-under-rail",
+      "builtinWordmark": "cresum"
+    }
+  },
+  "female": {
+    "start": {
+      "model": "female",
+      "phase": "start",
+      "artworkRevision": "stair-climbing-r1",
+      "placementRevision": "stair-climbing-wordmark-r1",
+      "sourceSha256": "fa24732563b1038dd78dce2643b1f087cb753c670d863c8367606f91a0cb33c1",
+      "diptychSha256": "da149a50e21bc756edc0d3fe559f9666ab22e9f9383f194cb4a7db045258665d",
+      "matrixNormalized": [0.00082967, 0, 0, 0.00082967, 0.548, 0.762],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "dark-graphite-panel-under-rail",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "female",
+      "phase": "finish",
+      "artworkRevision": "stair-climbing-r1",
+      "placementRevision": "stair-climbing-wordmark-r1",
+      "sourceSha256": "fa24732563b1038dd78dce2643b1f087cb753c670d863c8367606f91a0cb33c1",
+      "diptychSha256": "da149a50e21bc756edc0d3fe559f9666ab22e9f9383f194cb4a7db045258665d",
+      "matrixNormalized": [0.00082967, 0, 0, 0.00082967, 0.548, 0.762],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "dark-graphite-panel-under-rail",
+      "builtinWordmark": "cresum"
+    }
+  }
+}

@@ -1,4 +1,11 @@
 export default {
+  'guide.stair-climbing.scope': 'সিঁড়ি ওঠার মেশিনে ব্যায়াম',
+  'guide.stair-climbing.setup.0':
+    'ওঠার সময় রেল ধরুন। স্টপ বোতাম দেখে ধীরে শুরু করুন।',
+  'guide.stair-climbing.movement.0':
+    'সোজা থাকুন আর পায়ের যতটা সম্ভব অংশ ধাপে রাখুন। রেলে ভর না দিয়ে একটি করে ধাপ উঠুন।',
+  'guide.stair-climbing.checks.0': 'স্টপ চাপুন এবং ধাপ থামা পর্যন্ত অপেক্ষা করুন।',
+  'guide.stair-climbing.mistakes.0': 'নামার সময় রেল ধরুন।',
   'guide.indoor-rowing.scope': 'রোয়িং মেশিনে ব্যায়াম',
   'guide.indoor-rowing.setup.0':
     'ফিতায় পা আটকে নিন। শুরুতে বাহু সোজা রাখুন, হিপ থেকে সামান্য সামনে ঝুঁকুন এবং পায়ের নিচের অংশ প্রায় উল্লম্ব রাখুন।',

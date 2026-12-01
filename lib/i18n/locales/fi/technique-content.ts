@@ -1,4 +1,12 @@
 export default {
+  'guide.stair-climbing.scope': 'Porraskävely porraslaitteella',
+  'guide.stair-climbing.setup.0':
+    'Pidä kaiteista kiinni noustessasi laitteelle. Etsi pysäytyspainike ja aloita hitaasti.',
+  'guide.stair-climbing.movement.0':
+    'Pysy pystyssä ja aseta mahdollisimman suuri osa jalkapohjasta askelmalle. Nouse yksi askel kerrallaan nojaamatta kaiteisiin.',
+  'guide.stair-climbing.checks.0':
+    'Paina pysäytystä ja odota, että askelmat pysähtyvät.',
+  'guide.stair-climbing.mistakes.0': 'Pidä kiinni kaiteista poistuessasi.',
   'guide.indoor-rowing.scope': 'Soutu soutulaitteella',
   'guide.indoor-rowing.setup.0':
     'Kiinnitä jalat hihnoilla. Vedon alussa ojenna kädet, kallistu hieman lantiosta eteen ja pidä sääret lähes pystysuorina.',

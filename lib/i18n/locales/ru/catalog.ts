@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.stair-climbing': 'Лестничный тренажёр',
+  'catalog.equipment.stair-climber': 'Тренажёр с вращающейся лестницей',
   'catalog.exercise.indoor-rowing': 'Гребля на тренажёре',
   'catalog.equipment.rowing-machine': 'Гребной тренажёр',
   'catalog.exercise.treadmill-running': 'Бег на беговой дорожке',

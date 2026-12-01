@@ -1,4 +1,10 @@
 export default {
+  'guide.stair-climbing.scope': '旋转楼梯机训练',
+  'guide.stair-climbing.setup.0': '上机时握住扶手。找到停止按钮，从低速开始。',
+  'guide.stair-climbing.movement.0':
+    '躯干保持直立，脚掌尽量全部踩在台阶上。每次只上一阶，不要把身体压在扶手上。',
+  'guide.stair-climbing.checks.0': '按停止按钮并等台阶完全停下。',
+  'guide.stair-climbing.mistakes.0': '扶着扶手下机。',
   'guide.indoor-rowing.scope': '划船机训练',
   'guide.indoor-rowing.setup.0':
     '用绑带固定双脚。入桨时伸直双臂，从髋部略向前倾，小腿接近垂直。',

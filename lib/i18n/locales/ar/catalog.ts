@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.stair-climbing': 'صعود الدرج على الجهاز',
+  'catalog.equipment.stair-climber': 'جهاز الدرج الدوّار',
   'catalog.exercise.indoor-rowing': 'التجديف على جهاز التمارين',
   'catalog.equipment.rowing-machine': 'جهاز التجديف',
   'catalog.exercise.treadmill-running': 'الجري على جهاز السير',

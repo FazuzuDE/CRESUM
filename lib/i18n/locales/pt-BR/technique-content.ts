@@ -1,4 +1,12 @@
 export default {
+  'guide.stair-climbing.scope': 'Subida na escada ergométrica',
+  'guide.stair-climbing.setup.0':
+    'Segure os corrimãos ao subir. Localize o botão de parada e comece devagar.',
+  'guide.stair-climbing.movement.0':
+    'Mantenha o tronco ereto e coloque o máximo do pé no degrau. Suba um degrau por vez sem se apoiar nos corrimãos.',
+  'guide.stair-climbing.checks.0':
+    'Aperte o botão de parada e espere os degraus pararem.',
+  'guide.stair-climbing.mistakes.0': 'Segure os corrimãos ao descer.',
   'guide.indoor-rowing.scope': 'Remo no ergômetro',
   'guide.indoor-rowing.setup.0':
     'Prenda os pés nas tiras. No início, estenda os braços, incline o tronco pelos quadris e mantenha as canelas quase verticais.',

@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'stair-climbing': [
+      'porraslaite',
+      'porraskone',
+      'stairmaster treeni',
+      'stepmill harjoittelu',
+      'porrastreeni salilla',
+    ],
     'indoor-rowing': [
       'soutulaite',
       'ergometrisoutu',
@@ -422,6 +429,7 @@ export default {
     ],
   },
   equipment: {
+    'stair-climber': ['porraslaite', 'porraskone', 'stairmaster treeni'],
     'rowing-machine': ['soutulaite', 'ergometrisoutu', 'soutulaitetreeni'],
     'treadmill-machine': ['Juoksumatto'],
     'elliptical-cross-trainer': [

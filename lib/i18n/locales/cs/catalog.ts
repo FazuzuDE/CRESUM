@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.stair-climbing': 'Výstup po schodech na trenažéru',
+  'catalog.equipment.stair-climber': 'Trenažér s pohyblivými schody',
   'catalog.exercise.indoor-rowing': 'Veslování na trenažéru',
   'catalog.equipment.rowing-machine': 'Veslařský trenažér',
   'catalog.exercise.treadmill-running': 'Běh na běžeckém pásu',

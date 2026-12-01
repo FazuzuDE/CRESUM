@@ -1,4 +1,12 @@
 export default {
+  'guide.stair-climbing.scope': 'Traplopen op de stairclimber',
+  'guide.stair-climbing.setup.0':
+    'Gebruik de leuningen bij het opstappen. Zoek de stopknop en begin op een laag tempo.',
+  'guide.stair-climbing.movement.0':
+    'Blijf rechtop en zet zo veel mogelijk van je voet op de trede. Neem één trede per keer en leun niet op de leuningen.',
+  'guide.stair-climbing.checks.0':
+    'Druk op Stop en wacht tot de treden stilstaan.',
+  'guide.stair-climbing.mistakes.0': 'Houd je vast bij het afstappen.',
   'guide.indoor-rowing.scope': 'Roeien op een roeiergometer',
   'guide.indoor-rowing.setup.0':
     'Zet je voeten vast met de riemen. Bij de inzet strek je de armen, scharnier je iets vanuit je heupen en houd je schenen bijna verticaal.',

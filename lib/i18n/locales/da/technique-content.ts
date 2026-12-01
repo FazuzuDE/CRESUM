@@ -1,4 +1,12 @@
 export default {
+  'guide.stair-climbing.scope': 'Trappetræning på maskine',
+  'guide.stair-climbing.setup.0':
+    'Hold i gelænderet, når du går på maskinen. Find stopknappen og start i lavt tempo.',
+  'guide.stair-climbing.movement.0':
+    'Hold kroppen oprejst og sæt så meget af foden som muligt på trinnet. Tag ét trin ad gangen uden at læne dig mod gelænderet.',
+  'guide.stair-climbing.checks.0':
+    'Tryk stop og vent, til trinnene står stille.',
+  'guide.stair-climbing.mistakes.0': 'Hold i gelænderet, når du stiger af.',
   'guide.indoor-rowing.scope': 'Roning på romaskine',
   'guide.indoor-rowing.setup.0':
     'Spænd fødderne fast. Ræk frem med strakte arme, bøj let i hoften, og hold skinnebenene næsten lodrette.',

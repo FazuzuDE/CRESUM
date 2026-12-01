@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'stair-climbing': [
+      'escalier de fitness',
+      'escalier cardio',
+      'stair climber',
+      'stepmill',
+      'stairmaster entraînement',
+    ],
     'indoor-rowing': [
       'rameur',
       'aviron indoor',
@@ -234,6 +241,11 @@ export default {
     ],
   },
   equipment: {
+    'stair-climber': [
+      'escalier de fitness',
+      'escalier cardio',
+      'stair climber',
+    ],
     'rowing-machine': ['rameur', 'aviron indoor', 'rowing sur ergomètre'],
     'treadmill-machine': ['Tapis roulant'],
     'elliptical-cross-trainer': [

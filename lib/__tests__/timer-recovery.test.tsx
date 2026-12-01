@@ -110,6 +110,7 @@ it.each([
   'elliptical-trainer',
   'treadmill-running',
   'indoor-rowing',
+  'stair-climbing',
 ] as const)(
   'reads the %s countdown when remounted during a pending write',
   async (exerciseId) => {

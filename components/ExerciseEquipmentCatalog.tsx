@@ -27,6 +27,7 @@ import { ExerciseArtworkWordmark } from './ExerciseArtworkWordmark';
 import { useLocalization } from './LocalizationProvider';
 
 const catalogArtwork: Record<string, ImageSourcePropType | undefined> = {
+  'stair-climber': require('../assets/equipment/stair-climber.webp'),
   'rowing-machine': require('../assets/equipment/rowing-machine.webp'),
   'treadmill-machine': require('../assets/equipment/treadmill-machine.webp'),
   'elliptical-cross-trainer': require('../assets/equipment/elliptical-cross-trainer.webp'),
@@ -187,7 +188,8 @@ export function ExerciseEquipmentCatalog({
                           item.id === 'pull-up-bar' ||
                           item.id === 'elliptical-cross-trainer' ||
                           item.id === 'treadmill-machine' ||
-                          item.id === 'rowing-machine') ? (
+                          item.id === 'rowing-machine' ||
+                          item.id === 'stair-climber') ? (
                         <View style={s.image}>
                           <Image
                             source={source}

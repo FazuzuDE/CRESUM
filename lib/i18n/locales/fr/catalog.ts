@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.stair-climbing': 'Montée sur escalier roulant de fitness',
+  'catalog.equipment.stair-climber': 'Escalier rotatif de fitness',
   'catalog.exercise.indoor-rowing': 'Rameur en salle',
   'catalog.equipment.rowing-machine': 'Rameur d’intérieur',
   'catalog.exercise.treadmill-running': 'Course sur tapis de course',

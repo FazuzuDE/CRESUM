@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.stair-climbing': 'সিঁড়ি ওঠার মেশিনে ব্যায়াম',
+  'catalog.equipment.stair-climber': 'ঘূর্ণায়মান সিঁড়ির মেশিন',
   'catalog.exercise.indoor-rowing': 'রোয়িং মেশিনে ব্যায়াম',
   'catalog.equipment.rowing-machine': 'রোয়িং মেশিন',
   'catalog.exercise.treadmill-running': 'ট্রেডমিলে দৌড়',

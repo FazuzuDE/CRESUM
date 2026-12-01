@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'stair-climbing': [
+      'స్టెయిర్ క్లైంబర్',
+      'మెట్ల మెషిన్',
+      'స్టెయిర్‌మాస్టర్',
+      'స్టెప్‌మిల్',
+      'మెట్ల కార్డియో',
+    ],
     'indoor-rowing': [
       'రోయింగ్ మెషిన్',
       'ఇండోర్ రోయింగ్',
@@ -445,6 +452,7 @@ export default {
     ],
   },
   equipment: {
+    'stair-climber': ['స్టెయిర్ క్లైంబర్', 'మెట్ల మెషిన్', 'స్టెయిర్‌మాస్టర్'],
     'rowing-machine': ['రోయింగ్ మెషిన్', 'ఇండోర్ రోయింగ్', 'రోయింగ్ ఎర్గోమీటర్'],
     'treadmill-machine': ['ట్రెడ్‌మిల్'],
     'elliptical-cross-trainer': ['ఎలిప్టికల్ మెషిన్', 'ఎలిప్టికల్ ట్రైనర్', 'క్రాస్ ట్రైనర్'],
