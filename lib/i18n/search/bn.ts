@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'chin-up': [
+      'চিন আপস',
+      'চিনআপ',
+      'আন্ডারহ্যান্ড পুল আপ',
+      'তালু নিজের দিকে চিন আপ',
+      'রিভার্স গ্রিপ পুল আপ',
+    ],
     'incline-smith-machine-press': [
       'স্মিথ ইনক্লাইন বেঞ্চ প্রেস',
       'ইনক্লাইন স্মিথ প্রেস',
@@ -331,6 +338,7 @@ export default {
     ],
   },
   equipment: {
+    'pull-up-bar': ['পুল-আপ বার'],
     'preacher-curl-bench': [
       'ইজেড প্রিচার কার্ল',
       'স্কট কার্ল ইজেড বার',

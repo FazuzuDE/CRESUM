@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'chin-up': [
+      'vastaoteleuanveto',
+      'leuanvedot vastaotteella',
+      'leuanveto kämmenet itseä kohti',
+      'chin up vastaotteella',
+      'vastaoteleuat',
+    ],
     'incline-smith-machine-press': [
       'Smith-vinopenkki',
       'vinopenkkipunnerrukset Smith-laitteessa',
@@ -387,6 +394,7 @@ export default {
     ],
   },
   equipment: {
+    'pull-up-bar': ['Leuanvetotanko'],
     'preacher-curl-bench': [
       'Scott-käännöt EZ-tangolla',
       'EZ-preacher-kääntö',

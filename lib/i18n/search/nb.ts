@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'chin-up': [
+      'chin-ups underhånd',
+      'chins underhåndsgrep',
+      'underhånds kroppshevinger',
+      'opptrekk med underhåndsgrep',
+      'chins med håndflatene mot deg',
+    ],
     'incline-smith-machine-press': [
       'skrå Smithpress',
       'incline Smith press',
@@ -372,6 +379,7 @@ export default {
     ],
   },
   equipment: {
+    'pull-up-bar': ['Chinsstang'],
     'preacher-curl-bench': [
       'Scottcurler med EZ-stang',
       'preacher curl med EZ-stang',

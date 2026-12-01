@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.chin-up': 'Chin-Up dengan Pegangan Bawah',
+  'catalog.equipment.pull-up-bar': 'Palang pull-up',
   'catalog.exercise.incline-smith-machine-press':
     'Incline Press dengan Mesin Smith',
   'catalog.exercise.ez-bar-preacher-curl': 'Preacher Curl dengan EZ Bar',

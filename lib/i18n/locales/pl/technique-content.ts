@@ -1,4 +1,11 @@
 export default {
+  'guide.chin-up.scope': 'Podciąganie podchwytem',
+  'guide.chin-up.setup.0':
+    'Złap drążek podchwytem mniej więcej na szerokość barków. Zawiśnij ze stopami w powietrzu i wygodnie wyprostowanymi rękami.',
+  'guide.chin-up.movement.0':
+    'Prowadź łokcie w dół blisko tułowia, aż broda będzie na wysokości drążka. Trzymaj szyję neutralnie.',
+  'guide.chin-up.checks.0': 'Opuść się pod kontrolą do wyprostowanych rąk.',
+  'guide.chin-up.mistakes.0': 'Nie kołysz nogami i nie wyciągaj szyi.',
   'guide.incline-smith-machine-press.scope':
     'Wyciskanie na ławce skośnej na maszynie Smitha',
   'guide.incline-smith-machine-press.setup.0':

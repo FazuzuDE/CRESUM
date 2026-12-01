@@ -2778,5 +2778,93 @@
     "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'matrix-smith-safety'/ObjectLiteralExpression",
     "kind": "bibliography",
     "reason": "Original citation title or publisher."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 222,
+    "text": "Chin-Up",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 225,
+    "text": "pull-up-bar",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable equipment or source key, not shown as literal copy."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 33,
+    "text": "Pull-Up Bar",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 483,
+    "text": "Chin-Up",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'chin-up'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 485,
+    "text": "Grip a fixed bar from underneath about shoulder-width apart, palms facing you. Hang with feet clear and arms comfortably extended.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'chin-up'",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 488,
+    "text": "Pull your elbows down close to your sides until your chin reaches the bar. Keep your neck neutral.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'chin-up'",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 490,
+    "text": "Lower with control to straight arms.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'chin-up'",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 491,
+    "text": "Do not swing your legs or crane your neck.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'chin-up'",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 492,
+    "text": "ace-chin-ups",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'chin-up'",
+    "kind": "internal",
+    "reason": "Stable equipment or source key, not shown as literal copy."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 40,
+    "text": "American Council on Exercise",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'ace-chin-ups'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original citation title or publisher."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 4,
+    "text": "Chin-ups",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'ace-chin-ups'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original citation title or publisher."
   }
 ]

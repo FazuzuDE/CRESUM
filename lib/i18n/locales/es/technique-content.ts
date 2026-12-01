@@ -1,4 +1,11 @@
 export default {
+  'guide.chin-up.scope': 'Dominadas con agarre supino',
+  'guide.chin-up.setup.0':
+    'Agarra la barra por debajo a la anchura de los hombros y con las palmas hacia ti. Cuélgate con pies en el aire y brazos extendidos sin forzar.',
+  'guide.chin-up.movement.0':
+    'Lleva los codos hacia abajo cerca del cuerpo hasta que la barbilla llegue a la barra. Mantén el cuello neutro.',
+  'guide.chin-up.checks.0': 'Baja con control hasta extender los brazos.',
+  'guide.chin-up.mistakes.0': 'No balancees las piernas ni estires el cuello.',
   'guide.incline-smith-machine-press.scope': 'Press inclinado en máquina Smith',
   'guide.incline-smith-machine-press.setup.0':
     'Centra un banco a unos 30°. Coloca ambos topes de seguridad a la misma altura, justo por debajo del punto bajo. Apoya pies, cabeza, espalda alta y cadera.',

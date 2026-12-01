@@ -1,4 +1,10 @@
 export const techniqueSources = {
+  'ace-chin-ups': {
+    publisher: 'American Council on Exercise',
+    title: 'Chin-ups',
+    url: 'https://www.acefitness.org/resources/everyone/exercise-library/190/chin-ups/',
+    checkedOn: '2026-11-30',
+  },
   'matrix-smith-safety': {
     publisher: 'Matrix Fitness',
     title: 'Varsity Series Owner’s Guide — Smith Machine Safety',

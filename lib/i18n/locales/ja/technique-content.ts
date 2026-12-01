@@ -1,4 +1,11 @@
 export default {
+  'guide.chin-up.scope': '逆手懸垂（チンアップ）',
+  'guide.chin-up.setup.0':
+    '手のひらを自分に向けて肩幅くらいでバーを下から握ります。足を床から離し、腕を無理なく伸ばします。',
+  'guide.chin-up.movement.0':
+    '肘を体の近くで下へ引き、あごがバーの高さに来るまで上がります。首を自然な位置に保ちます。',
+  'guide.chin-up.checks.0': 'ゆっくり腕を伸ばして下ろします。',
+  'guide.chin-up.mistakes.0': '脚を振ったり首を伸ばしたりしません。',
   'guide.incline-smith-machine-press.scope': 'スミスマシン・インクラインプレス',
   'guide.incline-smith-machine-press.setup.0':
     '約30°のベンチを中央に置きます。安全ストッパーは最下点の少し下で左右同じ高さにします。両足を床に、頭・背中の上部・お尻をベンチにつけます。',

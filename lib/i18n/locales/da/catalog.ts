@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.chin-up': 'Chin-ups med underhåndsgreb',
+  'catalog.equipment.pull-up-bar': 'Stang til kropshævninger',
   'catalog.exercise.incline-smith-machine-press':
     'Skrå bænkpres i Smith-maskine',
   'catalog.exercise.ez-bar-preacher-curl': 'Scott curl med EZ-stang',

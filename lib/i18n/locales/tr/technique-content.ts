@@ -1,4 +1,11 @@
 export default {
+  'guide.chin-up.scope': 'Ters Tutuş Barfiks',
+  'guide.chin-up.setup.0':
+    'Barı omuz genişliğinde alttan ve avuçların kendine dönük tut. Ayakların havadayken kollarını rahatça uzat.',
+  'guide.chin-up.movement.0':
+    'Dirseklerini gövdene yakın aşağı çek, çenen bar seviyesine gelsin. Boynunu nötr tut.',
+  'guide.chin-up.checks.0': 'Kolların düz olana kadar kontrollü in.',
+  'guide.chin-up.mistakes.0': 'Bacaklarını sallama ve boynunu uzatma.',
   'guide.incline-smith-machine-press.scope':
     'Smith Makinesinde Eğik Sehpa Presi',
   'guide.incline-smith-machine-press.setup.0':

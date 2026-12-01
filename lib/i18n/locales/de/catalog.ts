@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.chin-up': 'Klimmzüge im Untergriff',
+  'catalog.equipment.pull-up-bar': 'Klimmzugstange',
   'catalog.exercise.incline-smith-machine-press':
     'Schrägbankdrücken an der Smith-Maschine',
   'catalog.exercise.ez-bar-preacher-curl': 'Scottcurls mit der SZ-Stange',

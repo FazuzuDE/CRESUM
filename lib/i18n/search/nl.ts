@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'chin-up': [
+      'chin-ups onderhands',
+      'onderhands optrekken',
+      'optrekken met onderhandse greep',
+      'optrekken met handpalmen naar je toe',
+      'onderhandse chin up',
+    ],
     'incline-smith-machine-press': [
       'incline Smith bench press',
       'schuin bankdrukken in de Smith',
@@ -283,6 +290,7 @@ export default {
     ],
   },
   equipment: {
+    'pull-up-bar': ['Optrekstang'],
     'preacher-curl-bench': [
       'EZ preacher curls',
       'EZ-bar Scott curls',

@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'chin-up': {
+    scope: 'Klimmzüge im Untergriff',
+    setup: [
+      'Greif etwa schulterbreit im Untergriff, mit den Handflächen zu dir. Häng mit freien Füßen und bequem gestreckten Armen.',
+    ],
+    movement: [
+      'Zieh die Ellenbogen dicht am Körper nach unten, bis dein Kinn die Stange erreicht. Halte den Nacken neutral.',
+    ],
+    checks: ['Senk dich kontrolliert auf gestreckte Arme.'],
+    mistakes: [
+      'Hol keinen Schwung mit den Beinen und streck den Hals nicht vor.',
+    ],
+  },
   'incline-smith-machine-press': {
     scope: 'Schrägbankdrücken an der Smith-Maschine',
     setup: [

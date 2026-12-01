@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.chin-up': 'Kéo xà đơn tay ngửa',
+  'catalog.equipment.pull-up-bar': 'Xà đơn',
   'catalog.exercise.incline-smith-machine-press':
     'Đẩy ngực ghế dốc trên máy Smith',
   'catalog.exercise.ez-bar-preacher-curl':

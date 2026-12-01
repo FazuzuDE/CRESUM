@@ -478,6 +478,19 @@ export const techniqueCatalog = {
     adaptation:
       'Grip variant supported by the ACSM author abstract; shared execution adapted from ACE, not a separately validated protocol.',
   },
+  'chin-up': {
+    revision: 1,
+    scope: 'Chin-Up',
+    setup: [
+      'Grip a fixed bar from underneath about shoulder-width apart, palms facing you. Hang with feet clear and arms comfortably extended.',
+    ],
+    movement: [
+      'Pull your elbows down close to your sides until your chin reaches the bar. Keep your neck neutral.',
+    ],
+    checks: ['Lower with control to straight arms.'],
+    mistakes: ['Do not swing your legs or crane your neck.'],
+    sources: ['ace-chin-ups'],
+  },
   'pull-up': {
     revision: 1,
     scope: 'Bodyweight pull-up; overhand grip.',

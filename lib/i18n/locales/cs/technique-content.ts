@@ -1,4 +1,11 @@
 export default {
+  'guide.chin-up.scope': 'Shyby podhmatem',
+  'guide.chin-up.setup.0':
+    'Uchop hrazdu podhmatem přibližně na šířku ramen. Zavěs se s chodidly nad zemí a pohodlně nataženými pažemi.',
+  'guide.chin-up.movement.0':
+    'Táhni lokty dolů blízko těla, až se brada dostane k hrazdě. Drž krk neutrálně.',
+  'guide.chin-up.checks.0': 'Klesej kontrolovaně do natažených paží.',
+  'guide.chin-up.mistakes.0': 'Nehoupej nohama a nevytahuj bradu krkem.',
   'guide.incline-smith-machine-press.scope':
     'Tlaky na šikmé lavici v multipressu',
   'guide.incline-smith-machine-press.setup.0':

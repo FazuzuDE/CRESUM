@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search-only aliases. They never change exercise identities or stored names.
   exercise: {
+    'chin-up': [
+      'चिन अप्स',
+      'अंडरहैंड पुल अप',
+      'हथेलियाँ अपनी ओर चिन अप',
+      'रिवर्स ग्रिप पुल अप',
+      'अंडरहैंड चिन अप',
+    ],
     'incline-smith-machine-press': [
       'स्मिथ इंक्लाइन बेंच प्रेस',
       'इंक्लाइन स्मिथ प्रेस',
@@ -320,6 +327,7 @@ export default {
   },
 
   equipment: {
+    'pull-up-bar': ['पुल-अप बार'],
     'preacher-curl-bench': [
       'ईजी बार प्रीचर कर्ल',
       'ईज़ी बार स्कॉट कर्ल',

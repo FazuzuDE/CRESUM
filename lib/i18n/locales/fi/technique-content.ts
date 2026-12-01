@@ -1,4 +1,11 @@
 export default {
+  'guide.chin-up.scope': 'Leuanveto vastaotteella',
+  'guide.chin-up.setup.0':
+    'Tartu tankoon hartioiden leveydeltä, kämmenet itseäsi kohti. Roiku jalat ilmassa ja kädet mukavasti suorina.',
+  'guide.chin-up.movement.0':
+    'Vedä kyynärpäät lähellä kylkiä alas, kunnes leuka saavuttaa tangon. Pidä niska neutraalina.',
+  'guide.chin-up.checks.0': 'Laskeudu hallitusti suorille käsille.',
+  'guide.chin-up.mistakes.0': 'Älä heiluta jalkoja tai kurota kaulalla.',
   'guide.incline-smith-machine-press.scope':
     'Vinopenkkipunnerrus Smith-laitteessa',
   'guide.incline-smith-machine-press.setup.0':

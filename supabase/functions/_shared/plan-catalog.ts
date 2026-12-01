@@ -47,6 +47,7 @@ export default {
   'lat-pulldown-reverse-grip': 'lat-pulldown-reverse-grip',
   'lat-pulldown-close-neutral-ergonomic-handle':
     'lat-pulldown-close-neutral-ergonomic-handle',
+  'chin-up': 'chin-up',
   'pull-up': 'pull-up',
   'assisted-pull-up': 'assisted-pull-up',
   'machine-high-row': 'machine-high-row',

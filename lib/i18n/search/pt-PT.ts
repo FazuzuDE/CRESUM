@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'chin-up': [
+      'elevação na barra pega supinada',
+      'elevações com pega inversa',
+      'chin ups com pega supinada',
+      'elevações com palmas viradas para ti',
+      'elevações de bíceps pega supinada',
+    ],
     'incline-smith-machine-press': [
       'supinos inclinados na Smith',
       'press inclinado na máquina Smith',
@@ -248,6 +255,7 @@ export default {
     ],
   },
   equipment: {
+    'pull-up-bar': ['Barra de elevações'],
     'preacher-curl-bench': [
       'roscas Scott com barra EZ',
       'curl Scott com barra Z',

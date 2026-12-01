@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'chin-up': [
+      '反握引體向上',
+      '反手引體',
+      '掌心朝內引體向上',
+      '反手單槓引體',
+      '反手拉單槓',
+    ],
     'incline-smith-machine-press': [
       '上斜史密斯臥推',
       '史密斯上斜臥推',
@@ -171,6 +178,7 @@ export default {
     'lying-barbell-triceps-extension': ['躺姿槓鈴三頭伸展', '槓鈴碎顱者'],
   },
   equipment: {
+    'pull-up-bar': ['引體向上橫槓'],
     'preacher-curl-bench': [
       '曲槓牧師凳彎舉',
       'EZ槓牧師椅彎舉',

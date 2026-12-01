@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.chin-up': 'கீழ்ப்பிடி சின்-அப்',
+  'catalog.equipment.pull-up-bar': 'புல்-அப் கம்பி',
   'catalog.exercise.incline-smith-machine-press': 'ஸ்மித் இயந்திர சாய்வு பிரஸ்',
   'catalog.exercise.ez-bar-preacher-curl': 'ஸ்காட் பெஞ்சில் ஈஸி பார் கர்ல்',
   'catalog.equipment.preacher-curl-bench': 'ஸ்காட் பிரீச்சர் பெஞ்ச்',

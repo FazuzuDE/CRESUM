@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'chin-up': [
+      'ชินอัพ',
+      'ชินอัปจับหงาย',
+      'ดึงข้อจับหงาย',
+      'ดึงข้อฝ่ามือเข้าหาตัว',
+      'ชินอัพกริปหงาย',
+    ],
     'incline-smith-machine-press': [
       'อินไคลน์สมิธเพรส',
       'สมิธเบนช์เอียง',
@@ -295,6 +302,7 @@ export default {
     ],
   },
   equipment: {
+    'pull-up-bar': ['บาร์ดึงข้อ'],
     'preacher-curl-bench': [
       'พรีเชอร์เคิร์ลบาร์อีซี',
       'สกอตต์เคิร์ลบาร์อีซี',

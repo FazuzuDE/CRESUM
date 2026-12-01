@@ -1,4 +1,11 @@
 export default {
+  'guide.chin-up.scope': 'Elevações na barra com pega supinada',
+  'guide.chin-up.setup.0':
+    'Pega na barra por baixo à largura dos ombros, com as palmas viradas para ti. Fica suspenso com os pés no ar e os braços estendidos sem forçar.',
+  'guide.chin-up.movement.0':
+    'Puxa os cotovelos para baixo junto ao tronco até o queixo chegar à barra. Mantém o pescoço neutro.',
+  'guide.chin-up.checks.0': 'Desce com controlo até estender os braços.',
+  'guide.chin-up.mistakes.0': 'Não balances as pernas nem estiques o pescoço.',
   'guide.incline-smith-machine-press.scope':
     'Supino inclinado na máquina Smith',
   'guide.incline-smith-machine-press.setup.0':

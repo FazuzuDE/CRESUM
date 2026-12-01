@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'chin-up': [
+      'chin ups pegangan bawah',
+      'chinup',
+      'pull up telapak menghadap badan',
+      'underhand pull up',
+      'chin up telapak ke dalam',
+    ],
     'incline-smith-machine-press': [
       'Smith incline bench press',
       'incline Smith press',
@@ -236,6 +243,7 @@ export default {
     ],
   },
   equipment: {
+    'pull-up-bar': ['Palang pull-up'],
     'preacher-curl-bench': [
       'curl preacher pakai EZ bar',
       'Scott curl dengan EZ bar',

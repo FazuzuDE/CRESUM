@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.chin-up': 'Tractions en supination',
+  'catalog.equipment.pull-up-bar': 'Barre de traction',
   'catalog.exercise.incline-smith-machine-press':
     'Développé incliné à la Smith machine',
   'catalog.exercise.ez-bar-preacher-curl': 'Curl au pupitre avec barre EZ',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.chin-up': '언더그립 친업',
+  'catalog.equipment.pull-up-bar': '턱걸이 바',
   'catalog.exercise.incline-smith-machine-press': '스미스 머신 인클라인 프레스',
   'catalog.exercise.ez-bar-preacher-curl': '이지바 프리처 컬',
   'catalog.equipment.preacher-curl-bench': '프리처 컬 벤치',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.chin-up': 'Підтягування зворотним хватом',
+  'catalog.equipment.pull-up-bar': 'Перекладина для підтягувань',
   'catalog.exercise.incline-smith-machine-press':
     'Жим у тренажері Сміта на похилій лаві',
   'catalog.exercise.ez-bar-preacher-curl':

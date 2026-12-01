@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'chin-up': [
+      'チンアップ',
+      '逆手懸垂',
+      '逆手の懸垂',
+      'アンダーグリップ懸垂',
+      '手のひらを手前に向ける懸垂',
+    ],
     'incline-smith-machine-press': [
       'スミスインクラインベンチプレス',
       'インクラインスミスプレス',
@@ -292,6 +299,7 @@ export default {
     ],
   },
   equipment: {
+    'pull-up-bar': ['懸垂バー'],
     'preacher-curl-bench': [
       'EZバープリーチャーカール',
       'EZバーのスコットカール',

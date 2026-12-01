@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.chin-up': 'Dominadas con agarre supino',
+  'catalog.equipment.pull-up-bar': 'Barra de dominadas',
   'catalog.exercise.incline-smith-machine-press':
     'Press inclinado en máquina Smith',
   'catalog.exercise.ez-bar-preacher-curl': 'Curl en banco Scott con barra Z',

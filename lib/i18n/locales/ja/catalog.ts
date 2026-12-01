@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.chin-up': '逆手懸垂（チンアップ）',
+  'catalog.equipment.pull-up-bar': '懸垂バー',
   'catalog.exercise.incline-smith-machine-press':
     'スミスマシン・インクラインプレス',
   'catalog.exercise.ez-bar-preacher-curl': 'EZバー・プリーチャーカール',

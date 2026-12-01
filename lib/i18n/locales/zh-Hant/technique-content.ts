@@ -1,4 +1,11 @@
 export default {
+  'guide.chin-up.scope': '反手引體向上',
+  'guide.chin-up.setup.0':
+    '從下方握住橫槓，雙手約與肩同寬，掌心朝向自己。雙腳離地，手臂舒適地伸直。',
+  'guide.chin-up.movement.0':
+    '手肘沿身體兩側向下拉，直到下巴與橫槓同高。頸部保持中立。',
+  'guide.chin-up.checks.0': '有控制地下放到雙臂伸直。',
+  'guide.chin-up.mistakes.0': '不要擺腿或伸脖子。',
   'guide.incline-smith-machine-press.scope': '史密斯機上斜臥推',
   'guide.incline-smith-machine-press.setup.0':
     '把約30°的上斜凳放在機器中央。將兩側安全擋塊調到相同高度，略低於最低點。雙腳踩地，頭部、上背和臀部貼凳。',

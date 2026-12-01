@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'chin-up': [
+      'عقلة قبضة معكوسة',
+      'عقلة براحتين نحوك',
+      'تمرين تشن أب',
+      'تشين اب قبضة سفلية',
+      'عقلة للبايسبس قبضة معكوسة',
+    ],
     'incline-smith-machine-press': [
       'ضغط سميث مائل',
       'بنش مائل جهاز سميث',
@@ -316,6 +323,7 @@ export default {
     ],
   },
   equipment: {
+    'pull-up-bar': ['قضيب العقلة'],
     'preacher-curl-bench': [
       'تمرين بايسبس سكوت ببار EZ',
       'كيرل سكوت ببار متعرج',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.chin-up': 'ชินอัพจับหงาย',
+  'catalog.equipment.pull-up-bar': 'บาร์ดึงข้อ',
   'catalog.exercise.incline-smith-machine-press': 'เบนช์เพรสเอียงบนเครื่องสมิธ',
   'catalog.exercise.ez-bar-preacher-curl': 'พรีเชอร์เคิร์ลด้วยบาร์อีซี',
   'catalog.equipment.preacher-curl-bench': 'ม้าสกอตต์สำหรับฝึกต้นแขน',

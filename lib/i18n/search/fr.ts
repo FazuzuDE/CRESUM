@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'chin-up': [
+      'traction en supination',
+      'tractions prise inversée',
+      'tractions paumes vers soi',
+      'chin-ups en supination',
+      'tractions prise supination',
+    ],
     'incline-smith-machine-press': [
       'développés inclinés Smith',
       'développé incliné barre guidée',
@@ -199,6 +206,7 @@ export default {
     ],
   },
   equipment: {
+    'pull-up-bar': ['Barre de traction'],
     'preacher-curl-bench': [
       'curls au pupitre barre EZ',
       'curl Scott avec barre EZ',

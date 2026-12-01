@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'chin-up': [
+      'trazione presa supina',
+      'trazioni supine',
+      'trazioni con presa inversa',
+      'chin-up presa supina',
+      'trazioni con palmi verso di sé',
+    ],
     'incline-smith-machine-press': [
       'distensione inclinata alla Smith machine',
       'press inclinato al multipower',
@@ -188,6 +195,7 @@ export default {
     ],
   },
   equipment: {
+    'pull-up-bar': ['Sbarra per trazioni'],
     'preacher-curl-bench': [
       'curl su panca Scott con EZ',
       'curl Scott bilanciere EZ',

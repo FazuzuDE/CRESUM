@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'chin-up': [
+      'சின் அப்ஸ்',
+      'சின்அப்',
+      'அண்டர்ஹேண்ட் புல் அப்',
+      'உள்ளங்கை உடலை நோக்கும் சின் அப்',
+      'ரிவர்ஸ் கிரிப் புல் அப்',
+    ],
     'incline-smith-machine-press': [
       'ஸ்மித் இன்க்ளைன் பெஞ்ச் பிரஸ்',
       'இன்க்ளைன் ஸ்மித் பிரஸ்',
@@ -224,6 +231,7 @@ export default {
     ],
   },
   equipment: {
+    'pull-up-bar': ['புல்-அப் கம்பி'],
     'preacher-curl-bench': [
       'ஈஸி பார் பிரீச்சர் கர்ல்',
       'ஸ்காட் கர்ல் ஈஸி பார்',

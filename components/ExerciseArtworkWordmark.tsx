@@ -58,7 +58,9 @@ export function ExerciseArtworkWordmark({
             fill="none"
             stroke={
               imageKey === 'machine-lateral-raise' ||
-              imageKey === 'lateral-raise-machine'
+              imageKey === 'lateral-raise-machine' ||
+              imageKey === 'chin-up' ||
+              imageKey === 'pull-up-bar'
                 ? '#d5d9dc'
                 : imageKey === 'incline-barbell-bench-press'
                   ? '#313941'

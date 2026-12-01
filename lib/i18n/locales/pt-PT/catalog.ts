@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.chin-up': 'Elevações na barra com pega supinada',
+  'catalog.equipment.pull-up-bar': 'Barra de elevações',
   'catalog.exercise.incline-smith-machine-press':
     'Supino inclinado na máquina Smith',
   'catalog.exercise.ez-bar-preacher-curl': 'Curl no banco Scott com barra EZ',

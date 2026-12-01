@@ -1,4 +1,11 @@
 export default {
+  'guide.chin-up.scope': '언더그립 친업',
+  'guide.chin-up.setup.0':
+    '손바닥을 자신에게 향하게 하고 어깨너비 정도로 바를 아래에서 잡습니다. 발을 바닥에서 떼고 팔을 편하게 폅니다.',
+  'guide.chin-up.movement.0':
+    '팔꿈치를 몸 가까이에서 아래로 끌어 턱이 바 높이에 올 때까지 올라갑니다. 목은 중립으로 둡니다.',
+  'guide.chin-up.checks.0': '팔이 펴질 때까지 천천히 내려옵니다.',
+  'guide.chin-up.mistakes.0': '다리를 흔들거나 목을 내밀지 않습니다.',
   'guide.incline-smith-machine-press.scope': '스미스 머신 인클라인 프레스',
   'guide.incline-smith-machine-press.setup.0':
     '약 30°의 벤치를 중앙에 놓습니다. 양쪽 안전 스토퍼를 최저점 바로 아래 같은 높이로 맞춥니다. 발은 바닥에, 머리와 등 위쪽 및 엉덩이는 벤치에 둡니다.',

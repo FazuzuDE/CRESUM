@@ -234,3 +234,13 @@ sternocostal pectoral area, anterior deltoid and triceps assistance. Do not
 reuse free-bar working weight to prefill a Smith variant.
 
 Hardware safety reference: [Matrix Varsity Series Owner’s Guide, Smith Machine safety](https://content.johnsonfit.com/inc/uploaded_media/be524e932aa19d90f998d193798afed0/owners_guide/e30cbe0e87e864b2f733195538e94c27.pdf).
+
+## Chin-up with a fixed bar and supinated grip
+
+Use a full, approximately shoulder-width underhand grip with palms toward
+the athlete. Pull the elbows down near the sides, without swinging or craning
+the neck, and lower smoothly until the arms are comfortably extended. This
+is a separate canonical variant from overhand pull-ups and assisted machines.
+The atlas shows lats primary and visible biceps and upper back assistance.
+
+Reference: [ACE Chin-ups](https://www.acefitness.org/resources/everyone/exercise-library/190/chin-ups/).
