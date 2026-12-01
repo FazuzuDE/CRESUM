@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'incline-smith-machine-press': [
+      'ஸ்மித் இன்க்ளைன் பெஞ்ச் பிரஸ்',
+      'இன்க்ளைன் ஸ்மித் பிரஸ்',
+      'ஸ்மித் மேல் மார்பு பிரஸ்',
+      'ஸ்மித் இயந்திர இன்க்ளைன் பிரஸ்',
+      'சாய்வு பெஞ்சில் ஸ்மித் பிரஸ்',
+    ],
     'ez-bar-preacher-curl': [
       'ஈஸி பார் பிரீச்சர் கர்ல்',
       'ஸ்காட் கர்ல் ஈஸி பார்',

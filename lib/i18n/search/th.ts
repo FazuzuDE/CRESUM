@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'incline-smith-machine-press': [
+      'อินไคลน์สมิธเพรส',
+      'สมิธเบนช์เอียง',
+      'ดันอกบนเครื่องสมิธม้าเอียง',
+      'อินไคลน์เบนช์เพรสสมิธ',
+      'สมิธแมชชีนอกบน',
+    ],
     'ez-bar-preacher-curl': [
       'พรีเชอร์เคิร์ลบาร์อีซี',
       'สกอตต์เคิร์ลบาร์อีซี',

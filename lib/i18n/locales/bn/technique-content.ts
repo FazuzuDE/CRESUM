@@ -1,4 +1,12 @@
 export default {
+  'guide.incline-smith-machine-press.scope': 'স্মিথ মেশিনে ইনক্লাইন প্রেস',
+  'guide.incline-smith-machine-press.setup.0':
+    'প্রায় ৩০° কোণে বেঞ্চটি মাঝখানে রাখুন। নিচের অবস্থানের ঠিক নিচে দুই সেফটি স্টপ একই উচ্চতায় বসান। পা মেঝেতে এবং মাথা, পিঠের ওপরের অংশ ও নিতম্ব বেঞ্চে রাখুন।',
+  'guide.incline-smith-machine-press.movement.0':
+    'কাঁধের চেয়ে একটু চওড়া ধরে বার খুলুন। কলারবোনের নিচে বুকের ওপরের দিকে নামান এবং রেল বরাবর ওপরে ঠেলুন।',
+  'guide.incline-smith-machine-press.checks.0': 'কবজি কনুইয়ের ওপর রাখুন।',
+  'guide.incline-smith-machine-press.mistakes.0':
+    'বার বাউন্স করাবেন না। ওঠার আগে দুই হুক আটকান।',
   'guide.ez-bar-preacher-curl.scope': 'স্কট বেঞ্চে ইজেড বার কার্ল',
   'guide.ez-bar-preacher-curl.setup.0':
     'সিট এমনভাবে ঠিক করুন যেন দুই বাহুর ওপরের অংশ প্যাডে পুরোপুরি থাকে। ইজেড বারের সমান তির্যক অংশ নিচ থেকে ধরুন, কবজি সোজা রাখুন।',

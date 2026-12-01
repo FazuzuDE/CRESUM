@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'incline-smith-machine-press': {
+    scope: 'Développé incliné à la Smith machine',
+    setup: [
+      'Centre un banc incliné à environ 30°. Place les deux butées de sécurité à la même hauteur, juste sous ton point bas. Pieds au sol, tête, haut du dos et bassin en appui.',
+    ],
+    movement: [
+      'Prends un peu plus large que les épaules. Décroche la barre, descends-la sous les clavicules vers le haut de la poitrine et repousse dans les rails.',
+    ],
+    checks: ['Garde les poignets au-dessus des coudes.'],
+    mistakes: [
+      'Ne fais pas rebondir la barre. Raccroche les deux crochets avant de te lever.',
+    ],
+  },
   'ez-bar-preacher-curl': {
     scope: 'Curl au pupitre avec barre EZ',
     setup: [

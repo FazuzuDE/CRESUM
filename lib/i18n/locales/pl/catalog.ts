@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.incline-smith-machine-press':
+    'Wyciskanie na ławce skośnej na maszynie Smitha',
   'catalog.exercise.ez-bar-preacher-curl':
     'Uginanie ramion ze sztangą łamaną na modlitewniku',
   'catalog.equipment.preacher-curl-bench': 'Modlitewnik do bicepsa',

@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'incline-smith-machine-press': [
+      '上斜史密斯臥推',
+      '史密斯上斜臥推',
+      '史密斯機斜板臥推',
+      '史密斯上胸臥推',
+      '導軌上斜臥推',
+    ],
     'ez-bar-preacher-curl': [
       '曲槓牧師凳彎舉',
       'EZ槓牧師椅彎舉',

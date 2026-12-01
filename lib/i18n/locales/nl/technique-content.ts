@@ -1,4 +1,14 @@
 export default {
+  'guide.incline-smith-machine-press.scope':
+    'Schuin bankdrukken op de Smithmachine',
+  'guide.incline-smith-machine-press.setup.0':
+    'Zet een bank van ongeveer 30° in het midden. Stel beide veiligheidsstops even hoog in, net onder je laagste punt. Voeten op de vloer, hoofd, bovenrug en billen ondersteund.',
+  'guide.incline-smith-machine-press.movement.0':
+    'Pak iets breder dan schouderbreedte. Haak de stang los, laat hem zakken tot bovenborst onder de sleutelbeenderen en druk langs de rails omhoog.',
+  'guide.incline-smith-machine-press.checks.0':
+    'Houd je polsen boven je ellebogen.',
+  'guide.incline-smith-machine-press.mistakes.0':
+    'Laat de stang niet stuiteren. Zet beide haken vast voordat je opstaat.',
   'guide.ez-bar-preacher-curl.scope': 'EZ-bar preacher curl op de Scottbank',
   'guide.ez-bar-preacher-curl.setup.0':
     'Stel de zitting zo in dat beide bovenarmen volledig op het kussen steunen. Pak de gelijke schuine delen van de EZ-stang onderhands en houd je polsen recht.',

@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.incline-smith-machine-press': '史密斯機上斜臥推',
   'catalog.exercise.ez-bar-preacher-curl': '坐姿曲槓牧師凳彎舉',
   'catalog.equipment.preacher-curl-bench': '牧師彎舉凳',
   'catalog.exercise.machine-lateral-raise': '坐姿器械側平舉',

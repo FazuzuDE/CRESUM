@@ -105,6 +105,10 @@ const ezBarPreacherCurlPair = {
   start: require('../assets/exercises/ez-bar-preacher-curl/start.webp'),
   finish: require('../assets/exercises/ez-bar-preacher-curl/finish.webp'),
 };
+const inclineSmithMachinePressPair = {
+  start: require('../assets/exercises/incline-smith-machine-press/start.webp'),
+  finish: require('../assets/exercises/incline-smith-machine-press/finish.webp'),
+};
 const hipThrustPair = {
   start: require('../assets/exercises/barbell-hip-thrust/start.webp'),
   finish: require('../assets/exercises/barbell-hip-thrust/finish.webp'),
@@ -447,6 +451,10 @@ const femalePairs: Readonly<
     start: require('../assets/exercises/ez-bar-preacher-curl/female/start.webp'),
     finish: require('../assets/exercises/ez-bar-preacher-curl/female/finish.webp'),
   },
+  'incline-smith-machine-press': {
+    start: require('../assets/exercises/incline-smith-machine-press/female/start.webp'),
+    finish: require('../assets/exercises/incline-smith-machine-press/female/finish.webp'),
+  },
   'barbell-hip-thrust': {
     start: require('../assets/exercises/barbell-hip-thrust/female/start.webp'),
     finish: require('../assets/exercises/barbell-hip-thrust/female/finish.webp'),
@@ -713,6 +721,8 @@ export function resolveExerciseArtwork(
   if (variantId === 'machine-lateral-raise')
     return machineLateralRaisePair[phase];
   if (variantId === 'ez-bar-preacher-curl') return ezBarPreacherCurlPair[phase];
+  if (variantId === 'incline-smith-machine-press')
+    return inclineSmithMachinePressPair[phase];
   if (variantId === 'barbell-hip-thrust') return hipThrustPair[phase];
   if (variantId === 'dumbbell-romanian-deadlift')
     return dumbbellRomanianDeadliftPair[phase];

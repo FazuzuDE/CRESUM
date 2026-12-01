@@ -1,4 +1,14 @@
 export default {
+  'guide.incline-smith-machine-press.scope':
+    'Vinopenkkipunnerrus Smith-laitteessa',
+  'guide.incline-smith-machine-press.setup.0':
+    'Keskitä noin 30° vinopenkki. Aseta molemmat turvarajoittimet samalle korkeudelle hieman alimman kohdan alle. Pidä jalat lattiassa ja pää, yläselkä sekä pakarat tuettuina.',
+  'guide.incline-smith-machine-press.movement.0':
+    'Ota hieman hartioita leveämpi ote. Irrota tanko, laske se ylärinnan kohdalle solisluiden alle ja työnnä ylös kiskoja pitkin.',
+  'guide.incline-smith-machine-press.checks.0':
+    'Pidä ranteet kyynärpäiden yläpuolella.',
+  'guide.incline-smith-machine-press.mistakes.0':
+    'Älä pomputa tankoa. Lukitse molemmat koukut ennen nousemista.',
   'guide.ez-bar-preacher-curl.scope': 'Scott-hauiskääntö EZ-tangolla',
   'guide.ez-bar-preacher-curl.setup.0':
     'Säädä istuin niin, että molemmat olkavarret ovat kokonaan pehmusteella. Tartu alakautta EZ-tangon vastaaviin vinoihin kohtiin ja pidä ranteet suorina.',

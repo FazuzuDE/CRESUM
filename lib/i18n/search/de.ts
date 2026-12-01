@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'incline-smith-machine-press': [
+      'Smith Schrägbankdrücken',
+      'Schrägbankdrücken Multipresse',
+      'Schrägdrücken an der Multipresse',
+      'schraegbankdruecken Smith',
+      'Smith-Maschine Schrägbankdrücken',
+    ],
     'ez-bar-preacher-curl': [
       'Scottcurl SZ',
       'SZ Scott-Curls',

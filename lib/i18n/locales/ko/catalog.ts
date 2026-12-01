@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.incline-smith-machine-press': '스미스 머신 인클라인 프레스',
   'catalog.exercise.ez-bar-preacher-curl': '이지바 프리처 컬',
   'catalog.equipment.preacher-curl-bench': '프리처 컬 벤치',
   'catalog.exercise.machine-lateral-raise': '시티드 머신 레터럴 레이즈',

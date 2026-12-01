@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'incline-smith-machine-press': [
+      'presses inclinados en Smith',
+      'press inclinado en multipower',
+      'press de banca inclinada en Smith',
+      'press inclinado en barra guiada',
+      'press inclinado en máquina de Smith',
+    ],
     'ez-bar-preacher-curl': [
       'curls en banco Scott barra Z',
       'curl predicador barra EZ',

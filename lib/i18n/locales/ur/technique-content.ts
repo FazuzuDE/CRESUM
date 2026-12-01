@@ -1,4 +1,12 @@
 export default {
+  'guide.incline-smith-machine-press.scope': 'سمتھ مشین پر انکلائن پریس',
+  'guide.incline-smith-machine-press.setup.0':
+    'بینچ تقریباً 30 درجے پر درمیان میں رکھیں۔ دونوں حفاظتی اسٹاپ نچلی پوزیشن سے ذرا نیچے ایک ہی اونچائی پر لگائیں۔ پاؤں جمائیں اور سر، اوپری کمر اور کولہے ٹکائیں۔',
+  'guide.incline-smith-machine-press.movement.0':
+    'کندھوں سے ذرا چوڑی گرفت رکھیں۔ بار کو ہکس سے نکالیں، ہنسلیوں کے نیچے اوپری سینے کی طرف نیچے لائیں اور ریلوں کے ساتھ اوپر دھکیلیں۔',
+  'guide.incline-smith-machine-press.checks.0': 'کلائیاں کہنیوں کے اوپر رکھیں۔',
+  'guide.incline-smith-machine-press.mistakes.0':
+    'بار اچھالیں نہیں۔ اٹھنے سے پہلے دونوں ہکس لگائیں۔',
   'guide.ez-bar-preacher-curl.scope': 'اسکاٹ بینچ پر ای زی بار کرل',
   'guide.ez-bar-preacher-curl.setup.0':
     'سیٹ اس طرح رکھیں کہ دونوں بازوؤں کے اوپری حصے پوری طرح پیڈ پر ہوں۔ ای زی بار کے دونوں یکساں ترچھے حصے نیچے سے پکڑیں اور کلائیاں سیدھی رکھیں۔',

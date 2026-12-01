@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'incline-smith-machine-press': [
+      'Smith-vinopenkki',
+      'vinopenkkipunnerrukset Smith-laitteessa',
+      'Smith-laitteen vinopenkki',
+      'vinopenkki smithissä',
+      'vino Smith-punnerrus',
+    ],
     'ez-bar-preacher-curl': [
       'Scott-käännöt EZ-tangolla',
       'EZ-preacher-kääntö',

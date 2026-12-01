@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.incline-smith-machine-press':
+    'Smith Makinesinde Eğik Sehpa Presi',
   'catalog.exercise.ez-bar-preacher-curl': 'EZ Barla Scott Curl',
   'catalog.equipment.preacher-curl-bench': 'Scott curl sehpası',
   'catalog.exercise.machine-lateral-raise': 'Oturarak Makinede Yana Açış',

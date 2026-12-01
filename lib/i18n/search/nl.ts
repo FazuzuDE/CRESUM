@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'incline-smith-machine-press': [
+      'incline Smith bench press',
+      'schuin bankdrukken in de Smith',
+      'Smithmachine incline press',
+      'incline press op de Smith',
+      'schuin drukken in Smithmachine',
+    ],
     'ez-bar-preacher-curl': [
       'EZ preacher curls',
       'EZ-bar Scott curls',

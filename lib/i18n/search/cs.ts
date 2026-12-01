@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'incline-smith-machine-press': [
+      'tlak na šikmé lavici v multipressu',
+      'bench press na šikmé Smith',
+      'šikmý bench v multipressu',
+      'tlaky na šikmé v multipressu',
+      'tlak na horní hrudník Smith',
+    ],
     'ez-bar-preacher-curl': [
       'zdvihy EZ na Scottově lavici',
       'Scottovy zdvihy s EZ',

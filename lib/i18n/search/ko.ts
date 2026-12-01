@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'incline-smith-machine-press': [
+      '인클라인 스미스 프레스',
+      '스미스 머신 인클라인 벤치프레스',
+      '스미스 인클라인 프레스',
+      '스미스 윗가슴 프레스',
+      '스미스 머신 경사 벤치 프레스',
+    ],
     'ez-bar-preacher-curl': [
       '이지바 프리쳐 컬',
       '이지바 스캇 컬',

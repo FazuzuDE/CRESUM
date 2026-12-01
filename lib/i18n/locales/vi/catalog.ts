@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.incline-smith-machine-press':
+    'Đẩy ngực ghế dốc trên máy Smith',
   'catalog.exercise.ez-bar-preacher-curl':
     'Cuốn tay với thanh EZ trên ghế Scott',
   'catalog.equipment.preacher-curl-bench': 'Ghế Scott tập tay trước',

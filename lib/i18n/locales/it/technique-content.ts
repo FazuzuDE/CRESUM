@@ -1,4 +1,13 @@
 export default {
+  'guide.incline-smith-machine-press.scope':
+    'Distensioni su panca inclinata al multipower',
+  'guide.incline-smith-machine-press.setup.0':
+    'Centra la panca a circa 30°. Metti entrambi i fermi di sicurezza alla stessa altezza, appena sotto il punto più basso. Piedi a terra, testa, parte alta della schiena e bacino sulla panca.',
+  'guide.incline-smith-machine-press.movement.0':
+    'Afferra poco più largo delle spalle. Sgancia la barra, abbassala verso il petto alto sotto le clavicole e spingi lungo le guide.',
+  'guide.incline-smith-machine-press.checks.0': 'Tieni i polsi sopra i gomiti.',
+  'guide.incline-smith-machine-press.mistakes.0':
+    'Non far rimbalzare la barra. Riaggancia entrambi i ganci prima di alzarti.',
   'guide.ez-bar-preacher-curl.scope': 'Curl con bilanciere EZ su panca Scott',
   'guide.ez-bar-preacher-curl.setup.0':
     'Regola il sedile in modo che entrambe le braccia poggino sul cuscino. Afferra da sotto i tratti inclinati simmetrici della barra EZ e tieni i polsi dritti.',

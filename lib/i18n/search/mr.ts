@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'incline-smith-machine-press': [
+      'स्मिथ इन्क्लाइन बेंच प्रेस',
+      'इन्क्लाइन स्मिथ प्रेस',
+      'स्मिथ मशीन इन्क्लाइन प्रेस',
+      'स्मिथवर वरच्या छातीचा प्रेस',
+      'स्मिथ इन्क्लाइन प्रेस',
+    ],
     'ez-bar-preacher-curl': [
       'ईझी बार प्रीचर कर्ल',
       'ईझी बार स्कॉट कर्ल',

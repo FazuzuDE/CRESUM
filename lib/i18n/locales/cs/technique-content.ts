@@ -1,4 +1,13 @@
 export default {
+  'guide.incline-smith-machine-press.scope':
+    'Tlaky na šikmé lavici v multipressu',
+  'guide.incline-smith-machine-press.setup.0':
+    'Vycentruj lavici se sklonem asi 30°. Nastav oba dorazy stejně vysoko těsně pod dolní polohou. Chodidla na zemi, hlava, horní záda a hýždě opřené.',
+  'guide.incline-smith-machine-press.movement.0':
+    'Uchop osu o něco šíře než ramena. Odjisti ji, spusť k hornímu hrudníku pod klíční kosti a vytlač po vodicích tyčích.',
+  'guide.incline-smith-machine-press.checks.0': 'Drž zápěstí nad lokty.',
+  'guide.incline-smith-machine-press.mistakes.0':
+    'Neodrážej osu od hrudníku. Před vstáváním zajisti oba háky.',
   'guide.ez-bar-preacher-curl.scope':
     'Bicepsový zdvih s EZ osou na Scottově lavici',
   'guide.ez-bar-preacher-curl.setup.0':

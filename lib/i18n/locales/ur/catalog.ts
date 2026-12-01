@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.incline-smith-machine-press': 'سمتھ مشین پر انکلائن پریس',
   'catalog.exercise.ez-bar-preacher-curl': 'اسکاٹ بینچ پر ای زی بار کرل',
   'catalog.equipment.preacher-curl-bench': 'اسکاٹ بائسپس بینچ',
   'catalog.exercise.machine-lateral-raise': 'بیٹھ کر مشین پر لیٹرل ریز',

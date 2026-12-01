@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.incline-smith-machine-press':
+    'Vinopenkkipunnerrus Smith-laitteessa',
   'catalog.exercise.ez-bar-preacher-curl': 'Scott-hauiskääntö EZ-tangolla',
   'catalog.equipment.preacher-curl-bench': 'Scott-penkki',
   'catalog.exercise.machine-lateral-raise': 'Istuva sivuvipunosto laitteessa',

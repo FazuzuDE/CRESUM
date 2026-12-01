@@ -1,4 +1,13 @@
 export default {
+  'guide.incline-smith-machine-press.scope': 'Press inclinado en máquina Smith',
+  'guide.incline-smith-machine-press.setup.0':
+    'Centra un banco a unos 30°. Coloca ambos topes de seguridad a la misma altura, justo por debajo del punto bajo. Apoya pies, cabeza, espalda alta y cadera.',
+  'guide.incline-smith-machine-press.movement.0':
+    'Agarra un poco más ancho que los hombros. Desengancha la barra, bájala hacia la parte alta del pecho bajo las clavículas y empuja por las guías.',
+  'guide.incline-smith-machine-press.checks.0':
+    'Mantén las muñecas sobre los codos.',
+  'guide.incline-smith-machine-press.mistakes.0':
+    'No rebotes. Asegura ambos ganchos antes de levantarte.',
   'guide.ez-bar-preacher-curl.scope': 'Curl en banco Scott con barra Z',
   'guide.ez-bar-preacher-curl.setup.0':
     'Ajusta el asiento para apoyar bien ambos brazos en la almohadilla. Agarra por debajo los tramos inclinados simétricos de la barra Z con las muñecas rectas.',

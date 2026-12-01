@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'incline-smith-machine-press': [
+      'স্মিথ ইনক্লাইন বেঞ্চ প্রেস',
+      'ইনক্লাইন স্মিথ প্রেস',
+      'স্মিথ মেশিন ইনক্লাইন প্রেস',
+      'স্মিথে ওপরের বুকের প্রেস',
+      'স্মিথ ইনক্লাইন প্রেস',
+    ],
     'ez-bar-preacher-curl': [
       'ইজেড প্রিচার কার্ল',
       'স্কট কার্ল ইজেড বার',

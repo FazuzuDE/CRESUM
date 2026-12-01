@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search-only aliases. They never change exercise identities or stored names.
   exercise: {
+    'incline-smith-machine-press': [
+      'स्मिथ इंक्लाइन बेंच प्रेस',
+      'इंक्लाइन स्मिथ प्रेस',
+      'स्मिथ मशीन इंक्लाइन प्रेस',
+      'स्मिथ मशीन अपर चेस्ट प्रेस',
+      'स्मिथ इंक्लाइन प्रेस',
+    ],
     'ez-bar-preacher-curl': [
       'ईजी बार प्रीचर कर्ल',
       'ईज़ी बार स्कॉट कर्ल',

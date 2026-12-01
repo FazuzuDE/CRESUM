@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.incline-smith-machine-press':
+    'Жим у тренажері Сміта на похилій лаві',
   'catalog.exercise.ez-bar-preacher-curl':
     'Згинання рук з EZ-грифом на лаві Скотта',
   'catalog.equipment.preacher-curl-bench': 'Лава Скотта',

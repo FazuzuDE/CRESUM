@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'incline-smith-machine-press': [
+      '上斜史密斯卧推',
+      '史密斯上斜卧推',
+      '史密斯机斜板卧推',
+      '史密斯上胸卧推',
+      '导轨上斜卧推',
+    ],
     'ez-bar-preacher-curl': [
       '曲杆牧师凳弯举',
       'EZ杠牧师椅弯举',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.incline-smith-machine-press':
+    'Schrägbankdrücken an der Smith-Maschine',
   'catalog.exercise.ez-bar-preacher-curl': 'Scottcurls mit der SZ-Stange',
   'catalog.equipment.preacher-curl-bench': 'Scottbank',
   'catalog.exercise.machine-lateral-raise': 'Seitheben sitzend an der Maschine',

@@ -1,6 +1,21 @@
 import type { ExerciseId } from '../exercise-library';
 import type { ExerciseTechnique } from './types';
 export const techniqueCatalog = {
+  'incline-smith-machine-press': {
+    revision: 1,
+    scope: 'Incline Smith Machine Press',
+    setup: [
+      'Center a bench at about 30° in the vertical Smith rack. Set both safety stops at equal height just below your intended bottom position. Plant your feet; keep your head, upper back and hips supported.',
+    ],
+    movement: [
+      'Grip slightly wider than shoulders. Unhook the bar, lower it toward your upper chest below the collarbones and press back up along the rails.',
+    ],
+    checks: ['Keep wrists aligned over elbows.'],
+    mistakes: [
+      'Do not bounce. Secure both bar hooks before getting off the bench.',
+    ],
+    sources: ['matrix-smith-safety'],
+  },
   'incline-barbell-bench-press': {
     revision: 1,
     scope: 'Incline Barbell Bench Press',

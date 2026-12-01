@@ -1,4 +1,12 @@
 export default {
+  'guide.incline-smith-machine-press.scope': 'स्मिथ मशीन पर इंक्लाइन प्रेस',
+  'guide.incline-smith-machine-press.setup.0':
+    'लगभग 30° की बेंच मशीन के बीच रखें। नीचे की स्थिति से थोड़ा नीचे दोनों सुरक्षा स्टॉप बराबर ऊँचाई पर लगाएँ। पैर टिकाएँ और सिर, ऊपरी पीठ, कूल्हों को सहारा दें।',
+  'guide.incline-smith-machine-press.movement.0':
+    'कंधों से थोड़ी चौड़ी पकड़ लें। बार खोलें, कॉलरबोन के नीचे छाती के ऊपरी भाग की ओर लाएँ और रेल के साथ ऊपर दबाएँ।',
+  'guide.incline-smith-machine-press.checks.0': 'कलाइयाँ कोहनियों के ऊपर रखें।',
+  'guide.incline-smith-machine-press.mistakes.0':
+    'बार न उछालें। उठने से पहले दोनों हुक लगाएँ।',
   'guide.ez-bar-preacher-curl.scope': 'स्कॉट बेंच पर ईज़ी बार कर्ल',
   'guide.ez-bar-preacher-curl.setup.0':
     'सीट ऐसी रखें कि दोनों ऊपरी बाँहें पैड पर पूरी तरह टिकी हों। ईज़ी बार के समान तिरछे हिस्से नीचे से पकड़ें और कलाइयाँ सीधी रखें।',

@@ -1,0 +1,78 @@
+{
+  "male": {
+    "start": {
+      "model": "male",
+      "phase": "start",
+      "artworkRevision": "incline-smith-machine-press-r1",
+      "placementRevision": "incline-smith-machine-press-wordmark-r1",
+      "sourceSha256": "c83a4506ecbfd289a869c07833381adddbb2583c78a94e8d03624d63f3bdfa21",
+      "diptychSha256": "c86ff477f963fdf831fc9f10ab941d33fe67572b77d7e55a18d6b48a3ec0993f",
+      "matrixNormalized": [
+        0.000346154, 1.8346e-5, 0, 0.000346154, 0.718, 0.826
+      ],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "lower-rail-plaque-below-highlight",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "male",
+      "phase": "finish",
+      "artworkRevision": "incline-smith-machine-press-r1",
+      "placementRevision": "incline-smith-machine-press-wordmark-r1",
+      "sourceSha256": "4237403f79fca48d2cb4ae226ff35fdc216acc891d0a4733f22275b9360e5b2b",
+      "diptychSha256": "c86ff477f963fdf831fc9f10ab941d33fe67572b77d7e55a18d6b48a3ec0993f",
+      "matrixNormalized": [
+        0.000346154, 1.8346e-5, 0, 0.000346154, 0.718, 0.826
+      ],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "lower-rail-plaque-below-highlight",
+      "builtinWordmark": "cresum"
+    }
+  },
+  "female": {
+    "start": {
+      "model": "female",
+      "phase": "start",
+      "artworkRevision": "incline-smith-machine-press-r1",
+      "placementRevision": "incline-smith-machine-press-wordmark-r1",
+      "sourceSha256": "29b00e46ae46f14c7250e9c7757f53782c2bd5984b16dc996afd5515a9253efc",
+      "diptychSha256": "3e2f0403876b6946cbd7b6a1648572add408d880f25c2254efaab694af291c91",
+      "matrixNormalized": [
+        0.000346154, 1.8346e-5, 0, 0.000346154, 0.718, 0.826
+      ],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "lower-rail-plaque-below-highlight",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "female",
+      "phase": "finish",
+      "artworkRevision": "incline-smith-machine-press-r1",
+      "placementRevision": "incline-smith-machine-press-wordmark-r1",
+      "sourceSha256": "222992046845ca3810d29368a3103b101bbbfd8e199a49ee37072eefbb732561",
+      "diptychSha256": "3e2f0403876b6946cbd7b6a1648572add408d880f25c2254efaab694af291c91",
+      "matrixNormalized": [
+        0.000346154, 1.8346e-5, 0, 0.000346154, 0.718, 0.826
+      ],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "lower-rail-plaque-below-highlight",
+      "builtinWordmark": "cresum"
+    }
+  }
+}

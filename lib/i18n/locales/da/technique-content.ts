@@ -1,4 +1,13 @@
 export default {
+  'guide.incline-smith-machine-press.scope': 'Skrå bænkpres i Smith-maskine',
+  'guide.incline-smith-machine-press.setup.0':
+    'Centrér en bænk på cirka 30°. Indstil begge sikkerhedsstop i samme højde lige under bundpositionen. Hold fødderne i gulvet og hoved, øvre ryg og balder støttet.',
+  'guide.incline-smith-machine-press.movement.0':
+    'Grib lidt bredere end skuldrene. Frigør stangen, sænk den mod den øvre del af brystet under kravebenene, og pres op langs skinnerne.',
+  'guide.incline-smith-machine-press.checks.0':
+    'Hold håndleddene over albuerne.',
+  'guide.incline-smith-machine-press.mistakes.0':
+    'Lad ikke stangen hoppe. Sæt begge kroge fast, før du rejser dig.',
   'guide.ez-bar-preacher-curl.scope': 'Scott curl med EZ-stang',
   'guide.ez-bar-preacher-curl.setup.0':
     'Justér sædet, så begge overarme hviler helt på puden. Tag underhåndsgreb om de tilsvarende skrå stykker på stangen og hold håndleddene lige.',

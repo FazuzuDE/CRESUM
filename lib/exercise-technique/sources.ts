@@ -1,4 +1,10 @@
 export const techniqueSources = {
+  'matrix-smith-safety': {
+    publisher: 'Matrix Fitness',
+    title: 'Varsity Series Owner’s Guide — Smith Machine Safety',
+    url: 'https://content.johnsonfit.com/inc/uploaded_media/be524e932aa19d90f998d193798afed0/owners_guide/e30cbe0e87e864b2f733195538e94c27.pdf',
+    checkedOn: '2026-11-30',
+  },
   'ace-preacher-curl': {
     publisher: 'American Council on Exercise',
     title:

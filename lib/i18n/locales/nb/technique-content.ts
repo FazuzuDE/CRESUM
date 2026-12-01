@@ -1,4 +1,13 @@
 export default {
+  'guide.incline-smith-machine-press.scope': 'Skrå benkpress i Smith-maskin',
+  'guide.incline-smith-machine-press.setup.0':
+    'Sentrer en benk med omtrent 30° vinkel. Still begge sikkerhetsstoppene i samme høyde, like under bunnpunktet. Hold føttene på gulvet og hode, øvre rygg og sete støttet.',
+  'guide.incline-smith-machine-press.movement.0':
+    'Grip litt bredere enn skuldrene. Hekt stanga av, senk mot øvre bryst under kragebeina og press opp langs skinnene.',
+  'guide.incline-smith-machine-press.checks.0':
+    'Hold håndleddene over albuene.',
+  'guide.incline-smith-machine-press.mistakes.0':
+    'Ikke sprett stanga. Fest begge krokene før du reiser deg.',
   'guide.ez-bar-preacher-curl.scope': 'Scottcurl med EZ-stang',
   'guide.ez-bar-preacher-curl.setup.0':
     'Still inn setet så begge overarmene ligger helt på puten. Ta underhåndsgrep om de tilsvarende skrå partiene på stanga med rette håndledd.',

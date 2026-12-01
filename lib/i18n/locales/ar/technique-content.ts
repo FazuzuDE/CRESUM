@@ -1,4 +1,12 @@
 export default {
+  'guide.incline-smith-machine-press.scope': 'ضغط الصدر المائل على جهاز سميث',
+  'guide.incline-smith-machine-press.setup.0':
+    'ضع مقعدًا مائلًا بنحو 30 درجة في وسط الجهاز. اضبط حاجزي الأمان على ارتفاع متساوٍ تحت أدنى نقطة بقليل. ثبّت القدمين وأسند الرأس وأعلى الظهر والحوض.',
+  'guide.incline-smith-machine-press.movement.0':
+    'أمسك القضيب أوسع قليلًا من الكتفين. حرره ثم اخفضه نحو أعلى الصدر أسفل الترقوتين وادفعه على طول المسارين.',
+  'guide.incline-smith-machine-press.checks.0': 'أبق الرسغين فوق المرفقين.',
+  'guide.incline-smith-machine-press.mistakes.0':
+    'لا تدع القضيب يرتد. ثبّت الخطافين قبل النهوض.',
   'guide.ez-bar-preacher-curl.scope': 'ثني المرفقين بقضيب EZ على مقعد سكوت',
   'guide.ez-bar-preacher-curl.setup.0':
     'اضبط المقعد لإسناد العضدين بالكامل إلى الوسادة. أمسك الجزأين المائلين المتماثلين من قضيب EZ من أسفل وأبق الرسغين مستقيمين.',

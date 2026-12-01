@@ -1,4 +1,13 @@
 export default {
+  'guide.incline-smith-machine-press.scope': 'Lutande bänkpress i Smithmaskin',
+  'guide.incline-smith-machine-press.setup.0':
+    'Centrera en bänk med cirka 30° lutning. Placera båda säkerhetsstoppen lika högt, strax under bottenläget. Håll fötter, huvud, övre rygg och säte stadigt.',
+  'guide.incline-smith-machine-press.movement.0':
+    'Greppa något bredare än axlarna. Haka loss stången, sänk den mot övre bröstet under nyckelbenen och pressa upp längs skenorna.',
+  'guide.incline-smith-machine-press.checks.0':
+    'Håll handlederna över armbågarna.',
+  'guide.incline-smith-machine-press.mistakes.0':
+    'Studsa inte stången. Haka fast båda krokarna innan du reser dig.',
   'guide.ez-bar-preacher-curl.scope': 'Scottcurl med EZ-stång',
   'guide.ez-bar-preacher-curl.setup.0':
     'Ställ sätet så att båda överarmarna vilar helt på dynan. Ta underhandsgrepp om stångens symmetriska vinklade partier och håll handlederna raka.',

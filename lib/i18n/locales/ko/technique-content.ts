@@ -1,4 +1,12 @@
 export default {
+  'guide.incline-smith-machine-press.scope': '스미스 머신 인클라인 프레스',
+  'guide.incline-smith-machine-press.setup.0':
+    '약 30°의 벤치를 중앙에 놓습니다. 양쪽 안전 스토퍼를 최저점 바로 아래 같은 높이로 맞춥니다. 발은 바닥에, 머리와 등 위쪽 및 엉덩이는 벤치에 둡니다.',
+  'guide.incline-smith-machine-press.movement.0':
+    '어깨보다 조금 넓게 잡습니다. 바의 고리를 풀어 쇄골 아래 윗가슴 쪽으로 내리고 레일을 따라 밀어 올립니다.',
+  'guide.incline-smith-machine-press.checks.0': '손목을 팔꿈치 위에 둡니다.',
+  'guide.incline-smith-machine-press.mistakes.0':
+    '바를 튕기지 않습니다. 일어나기 전에 양쪽 고리를 걸어 둡니다.',
   'guide.ez-bar-preacher-curl.scope': '이지바 프리처 컬',
   'guide.ez-bar-preacher-curl.setup.0':
     '양 위팔이 패드에 완전히 닿도록 좌석을 맞춥니다. 바의 좌우 같은 경사진 부분을 아래에서 잡고 손목을 곧게 둡니다.',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.incline-smith-machine-press':
+    'ضغط الصدر المائل على جهاز سميث',
   'catalog.exercise.ez-bar-preacher-curl':
     'ثني المرفقين بقضيب EZ على مقعد سكوت',
   'catalog.equipment.preacher-curl-bench': 'مقعد سكوت لتمرين الذراعين',
