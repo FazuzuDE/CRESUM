@@ -1,4 +1,12 @@
 export default {
+  'guide.seated-abdominal-crunch.scope': 'ครันช์หน้าท้องแบบนั่งบนเครื่อง',
+  'guide.seated-abdominal-crunch.setup.0':
+    'เลือกน้ำหนักเบาและปรับเบาะนั่ง ยันหน้าแข้งกับเบาะรองและจับมือจับด้านบน',
+  'guide.seated-abdominal-crunch.movement.0':
+    'ใช้กล้ามท้องม้วนลำตัวให้ซี่โครงเข้าใกล้เชิงกราน โดยไม่ยกก้นจากเบาะ กลับช้า ๆ ไม่ให้แผ่นน้ำหนักกระแทกกัน',
+  'guide.seated-abdominal-crunch.checks.0': 'หายใจออกขณะม้วนตัวและหายใจเข้าขณะกลับ',
+  'guide.seated-abdominal-crunch.mistakes.0':
+    'อย่ากระชากด้วยแขน เกร็งคอ หรือยกเชิงกรานจากเบาะ',
   'guide.glute-ham-raise.scope': 'กลูตแฮมเรสบนเครื่อง GHD',
   'guide.glute-ham-raise.setup.0':
     'ยันฝ่าเท้ากับแผ่นรองและล็อกเท้าไว้ระหว่างลูกกลิ้ง วางต้นขาส่วนล่างใกล้เข่าบนเบาะ',

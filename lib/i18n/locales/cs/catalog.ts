@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.seated-abdominal-crunch': 'Zkracovačky vsedě na stroji',
+  'catalog.equipment.abdominal-crunch-machine': 'Stroj na břišní zkracovačky',
   'catalog.exercise.glute-ham-raise': 'Zdvih trupu na GHD s pokrčením kolen',
   'catalog.equipment.glute-ham-developer': 'Lavice GHD',
   'catalog.exercise.standing-leg-curl': 'Zakopávání ve stoje',

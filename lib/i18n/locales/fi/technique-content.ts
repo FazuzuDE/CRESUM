@@ -1,4 +1,13 @@
 export default {
+  'guide.seated-abdominal-crunch.scope': 'Vatsarutistus istuen laitteessa',
+  'guide.seated-abdominal-crunch.setup.0':
+    'Valitse kevyt kuorma ja säädä istuin. Tue sääret pehmusteeseen ja tartu ylempiin kahvoihin.',
+  'guide.seated-abdominal-crunch.movement.0':
+    'Vedä vatsalihaksilla kylkiluita kohti lantiota. Pidä lantio istuimella ja palaa hitaasti niin, etteivät painolevyt kolahda.',
+  'guide.seated-abdominal-crunch.checks.0':
+    'Hengitä ulos rutistuksessa ja sisään palatessa.',
+  'guide.seated-abdominal-crunch.mistakes.0':
+    'Älä nykäise käsillä, pakota niskaa tai nosta lantiota irti istuimesta.',
   'guide.glute-ham-raise.scope': 'Takareisinousu GHD-laitteessa',
   'guide.glute-ham-raise.setup.0':
     'Paina jalat jalkalevyä vasten ja tue ne rullien väliin. Tue reisien alaosa pehmusteeseen polvien lähelle.',

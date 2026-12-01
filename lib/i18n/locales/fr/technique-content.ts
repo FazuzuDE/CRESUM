@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'seated-abdominal-crunch': {
+    scope: 'Crunch assis à la machine',
+    setup: [
+      'Choisis une charge légère et règle le siège. Appuie les tibias contre le coussin et saisis les poignées hautes.',
+    ],
+    movement: [
+      'Enroule le buste en rapprochant les côtes du bassin, qui reste sur le siège. Reviens lentement sans laisser retomber la pile de poids.',
+    ],
+    checks: ['Expire en t’enroulant, inspire au retour.'],
+    mistakes: [
+      'Ne tire pas d’un coup avec les bras, ne force pas sur la nuque et ne décolle pas le bassin.',
+    ],
+  },
   'glute-ham-raise': {
     scope: 'Glute-ham raise sur GHD',
     setup: [

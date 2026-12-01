@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.seated-abdominal-crunch': '坐姿器械捲腹',
+  'catalog.equipment.abdominal-crunch-machine': '捲腹訓練器',
   'catalog.exercise.glute-ham-raise': 'GHD 屈膝挺身',
   'catalog.equipment.glute-ham-developer': '臀腿訓練椅（GHD）',
   'catalog.exercise.standing-leg-curl': '站姿腿彎舉',

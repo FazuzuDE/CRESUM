@@ -1,4 +1,10 @@
 export const techniqueSources = {
+  'life-fitness-insignia-seated-abdominal-technique': {
+    publisher: 'Life Fitness',
+    title: 'Insignia Series Abdominal',
+    url: 'https://www.lifefitness.com/en-gb/catalog/strength-training/selectorized/insignia-series-abdominal',
+    checkedOn: '2026-12-01',
+  },
   'nsca-glute-ham-raise-technique': {
     publisher: 'National Strength and Conditioning Association',
     title: 'Glute Ham Raise',

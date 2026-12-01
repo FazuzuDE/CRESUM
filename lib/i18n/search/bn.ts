@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'seated-abdominal-crunch': [
+      'মেশিন ক্রাঞ্চ',
+      'সিটেড অ্যাব ক্রাঞ্চ',
+      'মেশিনে পেটের ক্রাঞ্চ',
+      'পেটের মেশিনে ধড় ভাঁজ',
+    ],
     'glute-ham-raise': [
       'গ্লুট হ্যাম রেইজ',
       'GHR',
@@ -389,6 +395,7 @@ export default {
     ],
   },
   equipment: {
+    'abdominal-crunch-machine': ['অ্যাব মেশিন', 'সিটেড ক্রাঞ্চ মেশিন'],
     'glute-ham-developer': ['GHD বেঞ্চ', 'গ্লুট হ্যাম মেশিন'],
     'standing-leg-curl-machine': [
       'স্ট্যান্ডিং লেগ কার্ল মেশিন',

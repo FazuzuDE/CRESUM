@@ -1,4 +1,13 @@
 export default {
+  'guide.seated-abdominal-crunch.scope': 'Crunch sentado en máquina',
+  'guide.seated-abdominal-crunch.setup.0':
+    'Elige un peso ligero y ajusta el asiento. Apoya las espinillas en la almohadilla y agarra las asas superiores.',
+  'guide.seated-abdominal-crunch.movement.0':
+    'Acerca las costillas a la pelvis contrayendo el abdomen, sin despegar la pelvis del asiento. Vuelve despacio sin dejar que las placas golpeen.',
+  'guide.seated-abdominal-crunch.checks.0':
+    'Espira al encogerte e inspira al volver.',
+  'guide.seated-abdominal-crunch.mistakes.0':
+    'No tires con un tirón de brazos, no fuerces el cuello ni despegues la pelvis.',
   'guide.glute-ham-raise.scope': 'Elevación glúteo-femoral en GHD',
   'guide.glute-ham-raise.setup.0':
     'Apoya los pies en la placa y fíjalos entre los rodillos. Apoya la parte baja de los muslos en el cojín, cerca de las rodillas.',

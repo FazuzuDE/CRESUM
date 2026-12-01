@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.seated-abdominal-crunch': 'Crunch da seduto alla macchina',
+  'catalog.equipment.abdominal-crunch-machine':
+    'Macchina per crunch addominali',
   'catalog.exercise.glute-ham-raise': 'Glute-ham raise alla GHD',
   'catalog.equipment.glute-ham-developer': 'Panca glute-ham developer (GHD)',
   'catalog.exercise.standing-leg-curl': 'Leg curl in piedi',

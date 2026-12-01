@@ -1,4 +1,13 @@
 export default {
+  'guide.seated-abdominal-crunch.scope': 'Abdominais sentado na máquina',
+  'guide.seated-abdominal-crunch.setup.0':
+    'Escolhe uma carga leve e ajusta o assento. Apoia as canelas no rolo e segura nas pegas superiores.',
+  'guide.seated-abdominal-crunch.movement.0':
+    'Com os abdominais, aproxima as costelas da bacia sem a levantar do assento. Regressa devagar sem deixar que as placas batam.',
+  'guide.seated-abdominal-crunch.checks.0':
+    'Expira ao fletir o tronco e inspira no regresso.',
+  'guide.seated-abdominal-crunch.mistakes.0':
+    'Não puxes com um solavanco dos braços, não forces o pescoço e não levantes a bacia.',
   'guide.glute-ham-raise.scope': 'Elevação de glúteos e isquiotibiais no GHD',
   'guide.glute-ham-raise.setup.0':
     'Apoia os pés na plataforma e fixa-os entre os rolos. Apoia a parte inferior das coxas na almofada, junto aos joelhos.',

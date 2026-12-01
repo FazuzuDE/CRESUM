@@ -1,4 +1,13 @@
 export default {
+  'guide.seated-abdominal-crunch.scope': 'بیٹھ کر مشین پر ایب کرنچ',
+  'guide.seated-abdominal-crunch.setup.0':
+    'ہلکا وزن چنیں اور سیٹ درست کریں۔ پنڈلیوں کے اگلے حصے گدی سے لگائیں اور اوپری ہینڈل پکڑیں۔',
+  'guide.seated-abdominal-crunch.movement.0':
+    'پیٹ کے پٹھوں سے پسلیاں کولہوں کی طرف لائیں، کولہے سیٹ پر رکھیں۔ آہستہ واپس جائیں تاکہ وزن کی پلیٹیں نہ ٹکرائیں۔',
+  'guide.seated-abdominal-crunch.checks.0':
+    'آگے جھکتے وقت سانس چھوڑیں، واپس آتے وقت سانس لیں۔',
+  'guide.seated-abdominal-crunch.mistakes.0':
+    'بازوؤں سے جھٹکا نہ دیں، گردن پر زور نہ ڈالیں اور کولہے سیٹ سے نہ اٹھائیں۔',
   'guide.glute-ham-raise.scope': 'GHD پر گھٹنے موڑ کر دھڑ اٹھانا',
   'guide.glute-ham-raise.setup.0':
     'پاؤں پلیٹ سے ٹکا کر رولروں کے بیچ جما لیں۔ رانوں کا نچلا حصہ گھٹنوں کے قریب گدی پر ٹکائیں۔',

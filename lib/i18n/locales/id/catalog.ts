@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.seated-abdominal-crunch': 'Crunch duduk dengan mesin',
+  'catalog.equipment.abdominal-crunch-machine': 'Mesin crunch perut',
   'catalog.exercise.glute-ham-raise': 'Glute-ham raise di GHD',
   'catalog.equipment.glute-ham-developer': 'Bangku glute-ham developer (GHD)',
   'catalog.exercise.standing-leg-curl': 'Leg curl berdiri',

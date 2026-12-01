@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'seated-abdominal-crunch': [
+      'Crunch addominale alla macchina',
+      'Crunch alla macchina',
+      'Addominali da seduto alla macchina',
+      'Flessione del busto alla macchina per addominali',
+    ],
     'glute-ham-raise': [
       'Curl dei femorali alla GHD',
       'Glute ham raise',
@@ -246,6 +252,10 @@ export default {
     ],
   },
   equipment: {
+    'abdominal-crunch-machine': [
+      'Macchina per addominali',
+      'Abdominal crunch machine',
+    ],
     'glute-ham-developer': ['Panca GHD', 'Panca per glutei e femorali'],
     'standing-leg-curl-machine': [
       'attrezzo leg curl in piedi',

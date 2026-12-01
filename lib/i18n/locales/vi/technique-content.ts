@@ -1,4 +1,13 @@
 export default {
+  'guide.seated-abdominal-crunch.scope': 'Gập bụng ngồi trên máy',
+  'guide.seated-abdominal-crunch.setup.0':
+    'Chọn mức tạ nhẹ và chỉnh ghế. Tì cẳng chân vào đệm và nắm tay cầm phía trên.',
+  'guide.seated-abdominal-crunch.movement.0':
+    'Dùng cơ bụng kéo xương sườn về phía xương chậu, giữ xương chậu trên ghế. Trở về từ từ, không để các bánh tạ đập vào nhau.',
+  'guide.seated-abdominal-crunch.checks.0':
+    'Thở ra khi gập và hít vào khi trở về.',
+  'guide.seated-abdominal-crunch.mistakes.0':
+    'Không giật tay, không gồng cổ và không nhấc xương chậu khỏi ghế.',
   'guide.glute-ham-raise.scope': 'Nâng thân gập gối trên ghế GHD',
   'guide.glute-ham-raise.setup.0':
     'Tì bàn chân vào bàn đạp và giữ chân giữa hai con lăn. Tựa phần dưới đùi sát đầu gối lên đệm.',

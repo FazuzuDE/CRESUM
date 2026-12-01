@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'seated-abdominal-crunch': [
+      'Скручування на прес сидячи',
+      'Скручування в тренажері',
+      'Кранчі в тренажері',
+      'Згинання тулуба в тренажері',
+    ],
     'glute-ham-raise': [
       'Підйом тулуба на GHD',
       'Згинання ніг у GHD',
@@ -338,6 +344,10 @@ export default {
     ],
   },
   equipment: {
+    'abdominal-crunch-machine': [
+      'Тренажер для преса сидячи',
+      'Абдомінальна машина',
+    ],
     'glute-ham-developer': [
       'Лава GHD',
       'Тренажер для сідниць і задньої поверхні стегна',

@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'seated-abdominal-crunch': [
+      'Crunch abdominal à la machine',
+      'Abdos à la machine assis',
+      'Flexion du buste à la machine',
+      'Crunch à la machine',
+    ],
     'glute-ham-raise': [
       'Flexion des genoux sur GHD',
       'Relevé de buste sur GHD',
@@ -257,6 +263,10 @@ export default {
     ],
   },
   equipment: {
+    'abdominal-crunch-machine': [
+      'Machine à abdominaux',
+      'Appareil à crunch assis',
+    ],
     'glute-ham-developer': ['Banc GHD', 'Banc glute-ham developer'],
     'standing-leg-curl-machine': [
       'appareil à leg curl debout',

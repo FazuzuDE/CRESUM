@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'seated-abdominal-crunch': [
+      'मशीन क्रंच',
+      'सीटेड ॲब क्रंच',
+      'मशीनवर पोटाचा क्रंच',
+      'पोटाच्या मशीनवर धड वाकवणे',
+    ],
     'glute-ham-raise': [
       'ग्लूट हॅम रेझ',
       'GHR',
@@ -377,6 +383,7 @@ export default {
     ],
   },
   equipment: {
+    'abdominal-crunch-machine': ['ॲब मशीन', 'सीटेड क्रंच मशीन'],
     'glute-ham-developer': ['GHD बेंच', 'ग्लूट हॅम मशीन'],
     'standing-leg-curl-machine': [
       'उभे राहून लेग कर्लचे यंत्र',

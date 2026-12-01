@@ -1,4 +1,13 @@
 export default {
+  'guide.seated-abdominal-crunch.scope': 'Makinede oturarak karın sıkıştırma',
+  'guide.seated-abdominal-crunch.setup.0':
+    'Hafif yük seç ve koltuğu ayarla. İnciklerini mindere daya ve üst tutacakları kavra.',
+  'guide.seated-abdominal-crunch.movement.0':
+    'Karın kaslarınla kaburgalarını leğen kemiğine yaklaştır. Leğen kemiğini koltuktan kaldırmadan, ağırlık plakalarını çarptırmayarak yavaşça geri dön.',
+  'guide.seated-abdominal-crunch.checks.0':
+    'Öne kapanırken nefes ver, dönerken nefes al.',
+  'guide.seated-abdominal-crunch.mistakes.0':
+    'Kollarınla aniden çekme, boynunu zorlama ve kalçanı koltuktan kaldırma.',
   'guide.glute-ham-raise.scope': 'GHD’de kalça ve arka bacak kaldırışı',
   'guide.glute-ham-raise.setup.0':
     'Ayaklarını plakaya daya ve silindirlerin arasına sabitle. Uyluklarının dize yakın alt kısmını mindere yerleştir.',

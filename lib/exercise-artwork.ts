@@ -141,6 +141,10 @@ const gluteHamRaisePair = {
   start: require('../assets/exercises/glute-ham-raise/start.webp'),
   finish: require('../assets/exercises/glute-ham-raise/finish.webp'),
 };
+const seatedAbdominalCrunchPair = {
+  start: require('../assets/exercises/seated-abdominal-crunch/start.webp'),
+  finish: require('../assets/exercises/seated-abdominal-crunch/finish.webp'),
+};
 const stairClimbingPair = {
   start: require('../assets/exercises/stair-climbing/start.webp'),
   finish: require('../assets/exercises/stair-climbing/finish.webp'),
@@ -523,6 +527,10 @@ const femalePairs: Readonly<
     start: require('../assets/exercises/glute-ham-raise/female/start.webp'),
     finish: require('../assets/exercises/glute-ham-raise/female/finish.webp'),
   },
+  'seated-abdominal-crunch': {
+    start: require('../assets/exercises/seated-abdominal-crunch/female/start.webp'),
+    finish: require('../assets/exercises/seated-abdominal-crunch/female/finish.webp'),
+  },
   'stair-climbing': {
     start: require('../assets/exercises/stair-climbing/female/start.webp'),
     finish: require('../assets/exercises/stair-climbing/female/finish.webp'),
@@ -803,6 +811,8 @@ export function resolveExerciseArtwork(
   if (variantId === 'vertical-leg-press') return verticalLegPressPair[phase];
   if (variantId === 'standing-leg-curl') return standingLegCurlPair[phase];
   if (variantId === 'glute-ham-raise') return gluteHamRaisePair[phase];
+  if (variantId === 'seated-abdominal-crunch')
+    return seatedAbdominalCrunchPair[phase];
   if (variantId === 'stair-climbing') return stairClimbingPair[phase];
   if (variantId === 'barbell-hip-thrust') return hipThrustPair[phase];
   if (variantId === 'dumbbell-romanian-deadlift')

@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'seated-abdominal-crunch': {
+    scope: 'Bauchcrunch am Gerät im Sitzen',
+    setup: [
+      'Wähle ein leichtes Gewicht und stelle den Sitz ein. Stütze die Unterschenkel am Polster ab und fasse die oberen Griffe.',
+    ],
+    movement: [
+      'Ziehe mit der Bauchmuskulatur die Rippen zum Becken; das Becken bleibt auf dem Sitz. Kehre langsam zurück, ohne den Gewichtsstapel aufschlagen zu lassen.',
+    ],
+    checks: ['Beim Einrollen ausatmen, bei der Rückkehr einatmen.'],
+    mistakes: [
+      'Ziehe nicht ruckartig mit den Armen, belaste nicht den Nacken und hebe das Becken nicht ab.',
+    ],
+  },
   'glute-ham-raise': {
     scope: 'Glute-Ham Raise am GHD',
     setup: [

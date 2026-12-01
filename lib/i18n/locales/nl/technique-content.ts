@@ -1,4 +1,13 @@
 export default {
+  'guide.seated-abdominal-crunch.scope': 'Zittende crunch op de machine',
+  'guide.seated-abdominal-crunch.setup.0':
+    'Kies licht gewicht en stel de zitting in. Steun met je schenen tegen het kussen en pak de bovenste handgrepen.',
+  'guide.seated-abdominal-crunch.movement.0':
+    'Trek je ribben met je buikspieren naar je bekken; houd je bekken op de zitting. Kom langzaam terug zonder de gewichtsplaten te laten slaan.',
+  'guide.seated-abdominal-crunch.checks.0':
+    'Adem uit tijdens het inrollen en in tijdens het terugkomen.',
+  'guide.seated-abdominal-crunch.mistakes.0':
+    'Trek niet schokkerig met de armen, forceer je nek niet en til je bekken niet op.',
   'guide.glute-ham-raise.scope': 'Glute-ham raise op de GHD',
   'guide.glute-ham-raise.setup.0':
     'Duw je voeten tegen de voetplaat en zet ze vast tussen de rollen. Laat de onderkant van je bovenbenen vlak bij de knieën op het kussen rusten.',

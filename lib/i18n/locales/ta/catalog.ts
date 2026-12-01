@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.seated-abdominal-crunch':
+    'அமர்ந்து கருவியில் வயிற்றுத் தசை கிரஞ்ச்',
+  'catalog.equipment.abdominal-crunch-machine': 'வயிற்றுத் தசை கிரஞ்ச் கருவி',
   'catalog.exercise.glute-ham-raise': 'GHD கருவியில் குளூட்-ஹாம் ரெய்ஸ்',
   'catalog.equipment.glute-ham-developer': 'குளூட்-ஹாம் டெவலப்பர் (GHD)',
   'catalog.exercise.standing-leg-curl': 'நின்று செய்யும் லெக் கர்ல்',

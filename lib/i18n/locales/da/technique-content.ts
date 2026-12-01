@@ -1,4 +1,13 @@
 export default {
+  'guide.seated-abdominal-crunch.scope': 'Siddende mavecrunch i maskine',
+  'guide.seated-abdominal-crunch.setup.0':
+    'Vælg en let vægt, og indstil sædet. Støt underbenene mod puden, og tag fat om de øverste håndtag.',
+  'guide.seated-abdominal-crunch.movement.0':
+    'Træk ribbenene mod bækkenet med mavemusklerne, mens bækkenet bliver på sædet. Vend langsomt tilbage uden at lade vægtpladerne slå sammen.',
+  'guide.seated-abdominal-crunch.checks.0':
+    'Pust ud, når du bøjer frem, og ind, når du vender tilbage.',
+  'guide.seated-abdominal-crunch.mistakes.0':
+    'Undgå at rykke med armene, belaste nakken eller løfte bækkenet fra sædet.',
   'guide.glute-ham-raise.scope': 'Glute-ham raise på GHD',
   'guide.glute-ham-raise.setup.0':
     'Pres fødderne mod fodpladen, og fastgør dem mellem rullerne. Støt den nederste del af lårene på puden tæt på knæene.',

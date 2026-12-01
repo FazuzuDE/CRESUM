@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'seated-abdominal-crunch': [
+      'கருவி கிரஞ்ச்',
+      'அமர்ந்த கிரஞ்ச்',
+      'கருவியில் வயிற்றுத் தசை மடிப்பு',
+      'அமர்ந்த வயிற்றுத் தசை கிரஞ்ச்',
+    ],
     'glute-ham-raise': [
       'குளூட் ஹாம் ரெய்ஸ்',
       'GHR',
@@ -282,6 +288,7 @@ export default {
     ],
   },
   equipment: {
+    'abdominal-crunch-machine': ['வயிற்றுத் தசை கருவி', 'அமர்ந்த கிரஞ்ச் கருவி'],
     'glute-ham-developer': ['GHD பெஞ்ச்', 'குளூட் ஹாம் கருவி'],
     'standing-leg-curl-machine': [
       'ஸ்டாண்டிங் லெக் கர்ல் இயந்திரம்',

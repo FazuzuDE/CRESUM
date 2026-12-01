@@ -1,4 +1,13 @@
 export default {
+  'guide.seated-abdominal-crunch.scope': 'Spięcia brzucha siedząc na maszynie',
+  'guide.seated-abdominal-crunch.setup.0':
+    'Wybierz niewielki ciężar i ustaw siedzisko. Oprzyj golenie o poduszkę i chwyć górne uchwyty.',
+  'guide.seated-abdominal-crunch.movement.0':
+    'Napnij mięśnie brzucha, zbliżając żebra do miednicy, która zostaje na siedzisku. Wróć powoli, nie dopuszczając do uderzenia stosu obciążeń.',
+  'guide.seated-abdominal-crunch.checks.0':
+    'Wydychaj podczas spięcia, wdychaj podczas powrotu.',
+  'guide.seated-abdominal-crunch.mistakes.0':
+    'Nie szarp rękami, nie przeciążaj szyi i nie odrywaj miednicy od siedziska.',
   'guide.glute-ham-raise.scope': 'Unoszenie tułowia na GHD z ugięciem kolan',
   'guide.glute-ham-raise.setup.0':
     'Oprzyj stopy o płytę i zablokuj je między rolkami. Oprzyj dolną część ud przy kolanach na poduszce.',

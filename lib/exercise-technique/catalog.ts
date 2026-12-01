@@ -168,6 +168,21 @@ export const techniqueCatalog = {
     ],
     sources: ['nsca-glute-ham-raise-technique'],
   },
+  'seated-abdominal-crunch': {
+    revision: 1,
+    scope: 'Seated machine crunch',
+    setup: [
+      'Select a light load and adjust the seat. Brace your lower legs against the pad and grasp the overhead handles.',
+    ],
+    movement: [
+      'Use your abs to curl your ribs toward your pelvis, keeping the pelvis on the seat. Return slowly without letting the weight stack slam.',
+    ],
+    checks: ['Exhale as you curl forward; inhale as you return.'],
+    mistakes: [
+      'Do not yank with the arms, pull on your neck, or lift your hips off the seat.',
+    ],
+    sources: ['life-fitness-insignia-seated-abdominal-technique'],
+  },
   'stair-climbing': {
     revision: 1,
     scope: 'Stair Climbing Machine',

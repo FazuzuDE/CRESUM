@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'seated-abdominal-crunch': [
+      'Bauchcrunch-Maschine im Sitzen',
+      'Sitzender Maschinencrunch',
+      'Bauchpresse am Gerät',
+      'Gerätecrunch',
+    ],
     'glute-ham-raise': [
       'GHD-Beinbeugen',
       'GHR',
@@ -263,6 +269,7 @@ export default {
     'lying-barbell-triceps-extension': ['Stirndrücken', 'French Press liegend'],
   },
   equipment: {
+    'abdominal-crunch-machine': ['Bauchmaschine', 'Bauchpressen-Gerät'],
     'glute-ham-developer': ['GHD-Bank', 'Glute-Ham-Bank'],
     'standing-leg-curl-machine': [
       'stehende Beinbeugermaschine',

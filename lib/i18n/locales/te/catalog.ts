@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.seated-abdominal-crunch': 'కూర్చుని యంత్రంపై అబ్ క్రంచ్',
+  'catalog.equipment.abdominal-crunch-machine': 'అబ్డామినల్ క్రంచ్ యంత్రం',
   'catalog.exercise.glute-ham-raise': 'GHDపై గ్లూట్-హామ్ రైజ్',
   'catalog.equipment.glute-ham-developer': 'గ్లూట్-హామ్ డెవలపర్ (GHD)',
   'catalog.exercise.standing-leg-curl': 'నిలబడి లెగ్ కర్ల్',

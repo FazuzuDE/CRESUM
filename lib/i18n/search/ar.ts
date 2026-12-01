@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'seated-abdominal-crunch': [
+      'كرنش على الجهاز',
+      'كرنش جلوسًا',
+      'ثني الجذع على جهاز البطن',
+      'كرنش المعدة على الجهاز',
+    ],
     'glute-ham-raise': [
       'رفع الغلوت هام',
       'ثني الركبتين على GHD',
@@ -374,6 +380,7 @@ export default {
     ],
   },
   equipment: {
+    'abdominal-crunch-machine': ['جهاز عضلات البطن', 'ماكينة كرنش جلوس'],
     'glute-ham-developer': ['مقعد GHD', 'جهاز غلوت هام'],
     'standing-leg-curl-machine': [
       'ماكينة ليغ كيرل واقف',

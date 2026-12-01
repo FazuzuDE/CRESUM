@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.seated-abdominal-crunch': 'ครันช์หน้าท้องแบบนั่งบนเครื่อง',
+  'catalog.equipment.abdominal-crunch-machine': 'เครื่องครันช์หน้าท้อง',
   'catalog.exercise.glute-ham-raise': 'กลูตแฮมเรสบนเครื่อง GHD',
   'catalog.equipment.glute-ham-developer': 'ม้านั่งฝึกก้นและต้นขาด้านหลัง GHD',
   'catalog.exercise.standing-leg-curl': 'เลกเคิร์ลท่ายืน',

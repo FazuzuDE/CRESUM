@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.seated-abdominal-crunch': 'Bauchcrunch am Gerät im Sitzen',
+  'catalog.equipment.abdominal-crunch-machine': 'Bauchcrunch-Maschine',
   'catalog.exercise.glute-ham-raise': 'Glute-Ham Raise am GHD',
   'catalog.equipment.glute-ham-developer': 'Glute-Ham-Developer (GHD)',
   'catalog.exercise.standing-leg-curl': 'Stehender Beinbeuger',

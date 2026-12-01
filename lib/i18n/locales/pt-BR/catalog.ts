@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.seated-abdominal-crunch': 'Abdominal na máquina sentado',
+  'catalog.equipment.abdominal-crunch-machine': 'Máquina de abdominal',
   'catalog.exercise.glute-ham-raise':
     'Elevação de glúteos e posteriores no GHD',
   'catalog.equipment.glute-ham-developer':

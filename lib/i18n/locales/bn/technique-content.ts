@@ -1,4 +1,13 @@
 export default {
+  'guide.seated-abdominal-crunch.scope': 'বসে মেশিনে অ্যাব ক্রাঞ্চ',
+  'guide.seated-abdominal-crunch.setup.0':
+    'হালকা ওজন বেছে সিট ঠিক করুন। পায়ের নিচের অংশের সামনের দিক প্যাডে ঠেকিয়ে ওপরের হাতল ধরুন।',
+  'guide.seated-abdominal-crunch.movement.0':
+    'পেটের পেশি দিয়ে পাঁজর শ্রোণির দিকে আনুন এবং শ্রোণি সিটে রাখুন। ধীরে ফিরুন, ওজনের প্লেটগুলোকে ধাক্কা খেতে দেবেন না।',
+  'guide.seated-abdominal-crunch.checks.0':
+    'সামনে ভাঁজ করার সময় শ্বাস ছাড়ুন এবং ফেরার সময় শ্বাস নিন।',
+  'guide.seated-abdominal-crunch.mistakes.0':
+    'হাত দিয়ে ঝটকা দেবেন না, ঘাড়ে চাপ দেবেন না এবং শ্রোণি সিট থেকে তুলবেন না।',
   'guide.glute-ham-raise.scope': 'GHD-তে গ্লুট-হ্যাম রেইজ',
   'guide.glute-ham-raise.setup.0':
     'পা প্লেটে ঠেকিয়ে রোলারগুলোর মধ্যে আটকে রাখুন। হাঁটুর কাছে উরুর নিচের অংশ প্যাডে রাখুন।',

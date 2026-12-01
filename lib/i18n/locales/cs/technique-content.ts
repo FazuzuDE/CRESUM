@@ -1,4 +1,13 @@
 export default {
+  'guide.seated-abdominal-crunch.scope': 'Zkracovačky vsedě na stroji',
+  'guide.seated-abdominal-crunch.setup.0':
+    'Zvol lehkou zátěž a nastav sedadlo. Zapři holeně o válec a uchop horní madla.',
+  'guide.seated-abdominal-crunch.movement.0':
+    'Břišními svaly přitáhni žebra k pánvi, která zůstává na sedadle. Vrať se pomalu a nenech závaží bouchnout.',
+  'guide.seated-abdominal-crunch.checks.0':
+    'Při pohybu vpřed vydechuj, při návratu se nadechuj.',
+  'guide.seated-abdominal-crunch.mistakes.0':
+    'Netrhej pažemi, nenamáhej krk a nezvedej pánev ze sedadla.',
   'guide.glute-ham-raise.scope': 'Zdvih trupu na GHD s pokrčením kolen',
   'guide.glute-ham-raise.setup.0':
     'Zapři chodidla o desku a zajisti je mezi válci. Opři spodní část stehen poblíž kolen o podložku.',

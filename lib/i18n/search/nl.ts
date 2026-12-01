@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'seated-abdominal-crunch': [
+      'Machinecrunch',
+      'Zittende buikcrunch',
+      'Buikspieroefening op de crunchmachine',
+      'Crunch op de buikspiermachine',
+    ],
     'glute-ham-raise': [
       'GHD-hamstringcurl',
       'Glute ham raise',
@@ -341,6 +347,7 @@ export default {
     ],
   },
   equipment: {
+    'abdominal-crunch-machine': ['Buikspiermachine', 'Ab-crunchmachine'],
     'glute-ham-developer': ['GHD-bank', 'Glute-ham-bank'],
     'standing-leg-curl-machine': [
       'staande hamstringcurlmachine',

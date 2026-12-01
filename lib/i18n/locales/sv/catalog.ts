@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.seated-abdominal-crunch': 'Sittande crunch i maskin',
+  'catalog.equipment.abdominal-crunch-machine': 'Magmaskin för crunch',
   'catalog.exercise.glute-ham-raise': 'Glute-ham raise på GHD',
   'catalog.equipment.glute-ham-developer': 'Glute-ham-bänk (GHD)',
   'catalog.exercise.standing-leg-curl': 'Stående lårcurl',

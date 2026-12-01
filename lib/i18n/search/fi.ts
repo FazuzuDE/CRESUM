@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'seated-abdominal-crunch': [
+      'Vatsarutistus laitteessa',
+      'Istuva vatsarutistus',
+      'Vatsapunnerrus laitteessa',
+      'Konevatsarutistus',
+    ],
     'glute-ham-raise': [
       'GHD-takareisikoukistus',
       'Glute ham raise',
@@ -445,6 +451,7 @@ export default {
     ],
   },
   equipment: {
+    'abdominal-crunch-machine': ['Vatsalihaslaite', 'Crunch-laite'],
     'glute-ham-developer': ['Glute ham developer', 'GHD-laite'],
     'standing-leg-curl-machine': [
       'seisova reidenkoukistuslaite',

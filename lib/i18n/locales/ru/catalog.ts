@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.seated-abdominal-crunch': 'Скручивания сидя в тренажёре',
+  'catalog.equipment.abdominal-crunch-machine':
+    'Тренажёр для скручиваний на пресс',
   'catalog.exercise.glute-ham-raise': 'Сгибание ног на GHD',
   'catalog.equipment.glute-ham-developer': 'Тренажёр GHD',
   'catalog.exercise.standing-leg-curl': 'Сгибание ноги стоя',

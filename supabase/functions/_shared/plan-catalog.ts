@@ -103,6 +103,7 @@ export default {
   'hanging-straight-leg-raise': 'hanging-straight-leg-raise',
   'hanging-knee-raise': 'hanging-knee-raise',
   'cable-crunch': 'cable-crunch',
+  'seated-abdominal-crunch': 'seated-abdominal-crunch',
   'back-extension': 'back-extension',
   'dumbbell-shrug': 'dumbbell-shrug',
   'standing-cable-anti-rotation-press': 'standing-cable-anti-rotation-press',

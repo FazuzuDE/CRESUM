@@ -1,4 +1,13 @@
 export default {
+  'guide.seated-abdominal-crunch.scope': 'Sittende magecrunch i apparat',
+  'guide.seated-abdominal-crunch.setup.0':
+    'Velg en lett vekt og still inn setet. Støtt leggene mot puten og grip de øvre håndtakene.',
+  'guide.seated-abdominal-crunch.movement.0':
+    'Bruk magemusklene til å trekke ribbeina mot bekkenet, som blir på setet. Gå rolig tilbake uten at vektplatene slår sammen.',
+  'guide.seated-abdominal-crunch.checks.0':
+    'Pust ut når du bøyer deg fram, og inn på vei tilbake.',
+  'guide.seated-abdominal-crunch.mistakes.0':
+    'Ikke rykk med armene, ikke belast nakken og ikke løft bekkenet fra setet.',
   'guide.glute-ham-raise.scope': 'Glute-ham raise på GHD',
   'guide.glute-ham-raise.setup.0':
     'Press føttene mot fotplaten og fest dem mellom rullene. Støtt nedre del av lårene mot puten nær knærne.',

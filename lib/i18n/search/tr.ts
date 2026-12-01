@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'seated-abdominal-crunch': [
+      'Makinede crunch',
+      'Oturarak crunch',
+      'Karın makinesinde mekik',
+      'Oturarak karın sıkıştırma hareketi',
+    ],
     'glute-ham-raise': [
       'Glute ham raise',
       'GHR',
@@ -256,6 +262,7 @@ export default {
     'lying-barbell-triceps-extension': ['alna triceps', 'yatarak French press'],
   },
   equipment: {
+    'abdominal-crunch-machine': ['Crunch makinesi', 'Karın kası makinesi'],
     'glute-ham-developer': ['Glute ham developer', 'GHD makinesi'],
     'standing-leg-curl-machine': [
       'ayakta leg curl makinesi',

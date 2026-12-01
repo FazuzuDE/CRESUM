@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'seated-abdominal-crunch': [
+      'Crunch mesin',
+      'Crunch perut duduk',
+      'Tekuk batang tubuh pada mesin perut',
+      'Seated crunch',
+    ],
     'glute-ham-raise': [
       'Glute ham raise',
       'GHR',
@@ -294,6 +300,7 @@ export default {
     ],
   },
   equipment: {
+    'abdominal-crunch-machine': ['Mesin otot perut', 'Alat crunch duduk'],
     'glute-ham-developer': ['Bangku GHD', 'Alat GHD'],
     'standing-leg-curl-machine': [
       'mesin standing leg curl',

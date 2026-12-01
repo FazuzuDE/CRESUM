@@ -1,4 +1,13 @@
 export default {
+  'guide.seated-abdominal-crunch.scope': 'बसून मशीनवर ॲब क्रंच',
+  'guide.seated-abdominal-crunch.setup.0':
+    'हलके वजन निवडा आणि आसन जुळवा. पिंडऱ्यांचा पुढचा भाग पॅडला टेकवून वरची हँडल पकडा.',
+  'guide.seated-abdominal-crunch.movement.0':
+    'पोटाच्या स्नायूंनी बरगड्या श्रोणीकडे आणा आणि श्रोणी आसनावर ठेवा. वजनाच्या प्लेट्स आपटू न देता हळू परत या.',
+  'guide.seated-abdominal-crunch.checks.0':
+    'पुढे वाकताना श्वास सोडा, परतताना श्वास घ्या.',
+  'guide.seated-abdominal-crunch.mistakes.0':
+    'हातांनी झटका देऊ नका, मानेवर ताण देऊ नका आणि श्रोणी आसनावरून उचलू नका.',
   'guide.glute-ham-raise.scope': 'GHD वर ग्लूट-हॅम रेझ',
   'guide.glute-ham-raise.setup.0':
     'पाय प्लेटवर टेकवा आणि रोलरच्या मध्ये अडकवा. गुडघ्यांजवळचा मांडीचा खालचा भाग पॅडवर टेकवा.',

@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.seated-abdominal-crunch':
+    'Makinede oturarak karın sıkıştırma',
+  'catalog.equipment.abdominal-crunch-machine': 'Karın sıkıştırma makinesi',
   'catalog.exercise.glute-ham-raise': 'GHD’de kalça ve arka bacak kaldırışı',
   'catalog.equipment.glute-ham-developer': 'GHD sehpası',
   'catalog.exercise.standing-leg-curl': 'Ayakta bacak bükme',
