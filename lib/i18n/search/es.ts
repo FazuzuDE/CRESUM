@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-leg-curl': [
+      'curl de piernas de pie',
+      'curl femoral unilateral de pie',
+      'flexión de rodilla de pie en máquina',
+    ],
     'vertical-leg-press': [
       'prensa de piernas vertical',
       'prensa vertical acostado',
@@ -250,6 +255,10 @@ export default {
     ],
   },
   equipment: {
+    'standing-leg-curl-machine': [
+      'máquina de flexión femoral de pie',
+      'aparato de curl de piernas de pie',
+    ],
     'vertical-leg-press-machine': [
       'aparato de prensa vertical de piernas',
       'prensa con guías verticales',

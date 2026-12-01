@@ -1,4 +1,13 @@
 export default {
+  'guide.standing-leg-curl.scope': 'Leg curl in piedi',
+  'guide.standing-leg-curl.setup.0':
+    'Allinea il ginocchio che lavora al perno della macchina. Posiziona il rullo dietro la parte inferiore della gamba, poco sopra la caviglia, appoggia la coscia e afferra le maniglie.',
+  'guide.standing-leg-curl.movement.0':
+    'Tieni fermo il bacino e piega il ginocchio portando il tallone verso i glutei. Torna lentamente senza lasciar cadere il peso, quindi ripeti con l’altra gamba.',
+  'guide.standing-leg-curl.checks.0':
+    'Espira durante la flessione e inspira nel ritorno.',
+  'guide.standing-leg-curl.mistakes.0':
+    'Non slanciare la gamba, non inarcare la zona lombare e non ruotare il bacino per sollevare il carico.',
   'guide.vertical-leg-press.scope': 'Leg press verticale',
   'guide.vertical-leg-press.setup.0':
     'Regola i fermi di sicurezza secondo il manuale. Sdraiati sotto il carrello con schiena e bacino appoggiati e tieni entrambi i piedi piatti sulla pedana.',

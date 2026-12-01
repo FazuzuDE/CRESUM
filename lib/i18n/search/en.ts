@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-leg-curl': [
+      'standing hamstring curl',
+      'standing single-leg machine curl',
+      'standing knee flexion machine',
+    ],
     'vertical-leg-press': [
       'vertical leg presses',
       'inverted leg press',
@@ -277,6 +282,10 @@ export default {
     ],
   },
   equipment: {
+    'standing-leg-curl-machine': [
+      'standing hamstring curl machine',
+      'standing leg curl station',
+    ],
     'vertical-leg-press-machine': [
       'upright-rail leg press',
       'vertical leg press station',

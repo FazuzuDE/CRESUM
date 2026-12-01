@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-leg-curl': 'Zakopávání ve stoje',
+  'catalog.equipment.standing-leg-curl-machine': 'Stroj na zakopávání ve stoje',
   'catalog.exercise.vertical-leg-press': 'Vertikální leg press',
   'catalog.equipment.vertical-leg-press-machine':
     'Stroj na vertikální leg press',

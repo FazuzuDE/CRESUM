@@ -320,3 +320,19 @@ Reference: [Core Health & Fitness: StairMaster 4G Owner’s Manual](https://core
 - Four reviewed phases come from native 1774 × 887 diptychs cropped to
   887 × 887 without resampling. The CRESUM wordmark is a separate vector layer
   on the fixed dark shroud. Physical iOS and Android acceptance are not implied.
+
+## Standing single-leg machine curl
+
+- Stable exercise ID: `standing-leg-curl`; equipment:
+  `standing-leg-curl-machine`. Keep the seated and lying curls unchanged.
+- The hamstrings are primary; the gastrocnemius can assist knee flexion
+  and is represented by the existing secondary calves group. The map is
+  categorical and does not infer a load percentage or soleus contribution.
+- Align the working knee with the lever axis. Set the roller behind the
+  lower leg just above the ankle, support the thigh and hold the grips.
+  Keep the pelvis still; flex the knee and lower the weight under control.
+  Repeat on the other side. Follow the actual machine's setup instructions.
+- Reference: [Body Masters S 110A, operator instructions](https://www.gympart.com/TSB/Body%20Master/Strength/Body_Master/D/instruction_manual.pdf#page=55).
+  Related designs may use different support-pad geometry.
+- Both characters use four approved native 887 × 887 crops total.
+  The CRESUM wordmark is a separate editable layer, not baked into the images.

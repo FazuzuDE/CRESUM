@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-leg-curl': [
+      'స్టాండింగ్ లెగ్ కర్ల్',
+      'నిలబడి ఒక కాలితో లెగ్ కర్ల్',
+      'మెషీన్‌పై నిలబడి మోకాలు మడవడం',
+    ],
     'vertical-leg-press': [
       'నిలువు లెగ్ ప్రెస్',
       'పడుకుని చేసే నిలువు లెగ్ ప్రెస్',
@@ -457,6 +462,10 @@ export default {
     ],
   },
   equipment: {
+    'standing-leg-curl-machine': [
+      'స్టాండింగ్ లెగ్ కర్ల్ మెషీన్',
+      'నిలబడి హామ్‌స్ట్రింగ్ కర్ల్ యంత్రం',
+    ],
     'vertical-leg-press-machine': [
       'నిలువు లెగ్ ప్రెస్ మెషీన్',
       'నిలువు పట్టాల లెగ్ ప్రెస్ యంత్రం',

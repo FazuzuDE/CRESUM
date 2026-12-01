@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-leg-curl': '스탠딩 레그 컬',
+  'catalog.equipment.standing-leg-curl-machine': '스탠딩 레그 컬 머신',
   'catalog.exercise.vertical-leg-press': '수직 레그 프레스',
   'catalog.equipment.vertical-leg-press-machine': '수직 레그 프레스 머신',
   'catalog.exercise.stair-climbing': '회전 계단 머신 오르기',

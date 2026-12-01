@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-leg-curl': 'నిలబడి లెగ్ కర్ల్',
+  'catalog.equipment.standing-leg-curl-machine': 'నిలబడి లెగ్ కర్ల్ చేసే యంత్రం',
   'catalog.exercise.vertical-leg-press': 'వర్టికల్ లెగ్ ప్రెస్',
   'catalog.equipment.vertical-leg-press-machine': 'వర్టికల్ లెగ్ ప్రెస్ యంత్రం',
   'catalog.exercise.stair-climbing': 'మెట్లు ఎక్కే యంత్రంపై వ్యాయామం',

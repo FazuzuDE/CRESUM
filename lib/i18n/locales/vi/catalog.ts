@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-leg-curl': 'Gập chân đứng trên máy',
+  'catalog.equipment.standing-leg-curl-machine': 'Máy gập chân đứng',
   'catalog.exercise.vertical-leg-press': 'Đạp đùi thẳng đứng',
   'catalog.equipment.vertical-leg-press-machine': 'Máy đạp đùi thẳng đứng',
   'catalog.exercise.stair-climbing': 'Leo cầu thang bằng máy',

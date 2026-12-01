@@ -1,4 +1,13 @@
 export default {
+  'guide.standing-leg-curl.scope': 'Ayakta bacak bükme',
+  'guide.standing-leg-curl.setup.0':
+    'Çalışan dizini makinenin dönme ekseniyle hizala. Silindir pedi ayak bileğinin hemen üstünde, alt bacağın arkasına yerleştir. Uyluğunu destekle ve tutacakları kavra.',
+  'guide.standing-leg-curl.movement.0':
+    'Leğen kemiğini sabit tutup dizini bükerek topuğunu kalçana yaklaştır. Ağırlığı düşürmeden yavaşça geri dön ve diğer bacakla tekrarla.',
+  'guide.standing-leg-curl.checks.0':
+    'Dizi bükerken nefes ver, dönerken nefes al.',
+  'guide.standing-leg-curl.mistakes.0':
+    'Yükü kaldırmak için bacağını sallama, belini çukurlaştırma veya kalçanı döndürme.',
   'guide.vertical-leg-press.scope': 'Dikey bacak presi',
   'guide.vertical-leg-press.setup.0':
     'Emniyet dayanaklarını talimata göre ayarla. Kızağın altına sırtın ve leğen kemiğin destekli biçimde uzan ve her iki ayağını platforma tamamen bas.',

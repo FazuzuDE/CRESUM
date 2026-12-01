@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-leg-curl': 'उभे राहून लेग कर्ल',
+  'catalog.equipment.standing-leg-curl-machine': 'स्टँडिंग लेग कर्ल मशीन',
   'catalog.exercise.vertical-leg-press': 'व्हर्टिकल लेग प्रेस',
   'catalog.equipment.vertical-leg-press-machine': 'व्हर्टिकल लेग प्रेस मशीन',
   'catalog.exercise.stair-climbing': 'जिना चढण्याच्या मशीनवर व्यायाम',

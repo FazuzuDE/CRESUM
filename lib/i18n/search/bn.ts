@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'standing-leg-curl': [
+      'স্ট্যান্ডিং লেগ কার্ল',
+      'দাঁড়িয়ে এক পায়ে লেগ কার্ল',
+      'মেশিনে দাঁড়িয়ে হাঁটু ভাঁজ',
+    ],
     'vertical-leg-press': [
       'উল্লম্ব লেগ প্রেস',
       'শুয়ে ভার্টিক্যাল লেগ প্রেস',
@@ -378,6 +383,10 @@ export default {
     ],
   },
   equipment: {
+    'standing-leg-curl-machine': [
+      'স্ট্যান্ডিং লেগ কার্ল মেশিন',
+      'দাঁড়িয়ে হ্যামস্ট্রিং কার্লের যন্ত্র',
+    ],
     'vertical-leg-press-machine': [
       'উল্লম্ব লেগ প্রেস যন্ত্র',
       'উল্লম্ব রেলের লেগ প্রেস মেশিন',

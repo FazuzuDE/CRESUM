@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-leg-curl': '站姿腿彎舉',
+  'catalog.equipment.standing-leg-curl-machine': '站姿腿彎舉機',
   'catalog.exercise.vertical-leg-press': '垂直腿推',
   'catalog.equipment.vertical-leg-press-machine': '垂直腿推機',
   'catalog.exercise.stair-climbing': '旋轉樓梯機訓練',

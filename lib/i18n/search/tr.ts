@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-leg-curl': [
+      'ayakta leg curl',
+      'ayakta tek bacak curl',
+      'makinede ayakta diz bükme',
+    ],
     'vertical-leg-press': [
       'dikey leg press',
       'yatarak dikey bacak presi',
@@ -245,6 +250,10 @@ export default {
     'lying-barbell-triceps-extension': ['alna triceps', 'yatarak French press'],
   },
   equipment: {
+    'standing-leg-curl-machine': [
+      'ayakta leg curl makinesi',
+      'ayakta arka bacak bükme makinesi',
+    ],
     'vertical-leg-press-machine': [
       'dikey leg press makinesi',
       'dikey raylı bacak presi',

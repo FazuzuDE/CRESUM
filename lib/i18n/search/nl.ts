@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-leg-curl': [
+      'staande hamstringcurl',
+      'staande eenbenige leg curl',
+      'kniebuiging staand op machine',
+    ],
     'vertical-leg-press': [
       'verticale legpress',
       'verticale beenpers',
@@ -330,6 +335,10 @@ export default {
     ],
   },
   equipment: {
+    'standing-leg-curl-machine': [
+      'staande hamstringcurlmachine',
+      'toestel voor staande leg curls',
+    ],
     'vertical-leg-press-machine': [
       'verticale beenpersmachine',
       'legpress met verticale geleiders',

@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.standing-leg-curl': 'Curl femoral de pie',
+  'catalog.equipment.standing-leg-curl-machine':
+    'Máquina de curl femoral de pie',
   'catalog.exercise.vertical-leg-press': 'Prensa vertical de piernas',
   'catalog.equipment.vertical-leg-press-machine':
     'Máquina de prensa vertical de piernas',

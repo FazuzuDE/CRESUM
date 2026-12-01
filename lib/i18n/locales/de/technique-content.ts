@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'standing-leg-curl': {
+    scope: 'Stehender Beinbeuger',
+    setup: [
+      'Richte das arbeitende Knie an der Maschinenachse aus. Stelle die Rolle hinten knapp oberhalb des Sprunggelenks ein, stütze den Oberschenkel ab und halte die Griffe.',
+    ],
+    movement: [
+      'Halte das Becken ruhig und beuge das Knie, bis sich die Ferse dem Gesäß nähert. Führe das Bein langsam zurück, ohne das Gewicht fallen zu lassen. Wiederhole mit dem anderen Bein.',
+    ],
+    checks: ['Beim Beugen ausatmen, bei der Rückbewegung einatmen.'],
+    mistakes: [
+      'Das Bein nicht schwingen und weder ins Hohlkreuz gehen noch das Becken verdrehen, um das Gewicht zu heben.',
+    ],
+  },
   'vertical-leg-press': {
     scope: 'Vertikale Beinpresse',
     setup: [

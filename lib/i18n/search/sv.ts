@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-leg-curl': [
+      'stående bencurl',
+      'enbenscurl stående',
+      'stående leg curl',
+    ],
     'vertical-leg-press': [
       'stående skenor benpress',
       'liggande vertikal benpress',
@@ -364,6 +369,10 @@ export default {
     ],
   },
   equipment: {
+    'standing-leg-curl-machine': [
+      'stående lårcurlsmaskin',
+      'stående bencurlsmaskin',
+    ],
     'vertical-leg-press-machine': [
       'benpressmaskin med lodräta skenor',
       'vertikal leg press-maskin',

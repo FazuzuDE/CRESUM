@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'standing-leg-curl': [
+      'standing leg curl',
+      'gập gối đứng một chân',
+      'cuốn đùi sau đứng',
+    ],
     'vertical-leg-press': [
       'leg press thẳng đứng',
       'đạp đùi dọc',
@@ -408,6 +413,7 @@ export default {
     ],
   },
   equipment: {
+    'standing-leg-curl-machine': ['máy leg curl đứng', 'máy cuốn đùi sau đứng'],
     'vertical-leg-press-machine': [
       'máy leg press thẳng đứng',
       'máy đạp đùi ray dọc',

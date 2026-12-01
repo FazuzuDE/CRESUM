@@ -133,6 +133,10 @@ const verticalLegPressPair = {
   start: require('../assets/exercises/vertical-leg-press/start.webp'),
   finish: require('../assets/exercises/vertical-leg-press/finish.webp'),
 };
+const standingLegCurlPair = {
+  start: require('../assets/exercises/standing-leg-curl/start.webp'),
+  finish: require('../assets/exercises/standing-leg-curl/finish.webp'),
+};
 const stairClimbingPair = {
   start: require('../assets/exercises/stair-climbing/start.webp'),
   finish: require('../assets/exercises/stair-climbing/finish.webp'),
@@ -507,6 +511,10 @@ const femalePairs: Readonly<
     start: require('../assets/exercises/vertical-leg-press/female/start.webp'),
     finish: require('../assets/exercises/vertical-leg-press/female/finish.webp'),
   },
+  'standing-leg-curl': {
+    start: require('../assets/exercises/standing-leg-curl/female/start.webp'),
+    finish: require('../assets/exercises/standing-leg-curl/female/finish.webp'),
+  },
   'stair-climbing': {
     start: require('../assets/exercises/stair-climbing/female/start.webp'),
     finish: require('../assets/exercises/stair-climbing/female/finish.webp'),
@@ -785,6 +793,7 @@ export function resolveExerciseArtwork(
   if (variantId === 'treadmill-running') return treadmillRunningPair[phase];
   if (variantId === 'indoor-rowing') return indoorRowingPair[phase];
   if (variantId === 'vertical-leg-press') return verticalLegPressPair[phase];
+  if (variantId === 'standing-leg-curl') return standingLegCurlPair[phase];
   if (variantId === 'stair-climbing') return stairClimbingPair[phase];
   if (variantId === 'barbell-hip-thrust') return hipThrustPair[phase];
   if (variantId === 'dumbbell-romanian-deadlift')

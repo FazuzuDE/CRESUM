@@ -1,4 +1,13 @@
 export default {
+  'guide.standing-leg-curl.scope': 'Seisten tehtävä reidenkoukistus',
+  'guide.standing-leg-curl.setup.0':
+    'Kohdista työskentelevä polvi laitteen nivelakseliin. Aseta rulla säären taakse hieman nilkan yläpuolelle, tue reisi pehmusteeseen ja tartu kahvoihin.',
+  'guide.standing-leg-curl.movement.0':
+    'Pidä lantio paikallaan, koukista polvea ja vie kantapäätä kohti pakaraa. Palaa hitaasti pudottamatta painoa ja tee liike toisella jalalla.',
+  'guide.standing-leg-curl.checks.0':
+    'Hengitä ulos koukistuksen aikana ja sisään palatessa.',
+  'guide.standing-leg-curl.mistakes.0':
+    'Älä heilauta jalkaa, notkista alaselkää tai kierrä lantiota nostaaksesi kuorman.',
   'guide.vertical-leg-press.scope': 'Pystysuora jalkaprässi',
   'guide.vertical-leg-press.setup.0':
     'Säädä turvarajoittimet ohjeen mukaan. Asetu selinmakuulle kelkan alle, tue selkä ja lantio ja aseta molemmat jalat kokonaan levylle.',

@@ -138,6 +138,21 @@ export const techniqueCatalog = {
     ],
     sources: ['titan-vertical-leg-press-manual'],
   },
+  'standing-leg-curl': {
+    revision: 1,
+    scope: 'Standing Leg Curl',
+    setup: [
+      'Align the working knee with the machine pivot. Set the roller behind the lower leg just above the ankle, support the thigh and hold the handles.',
+    ],
+    movement: [
+      'Keep your pelvis still and bend the working knee to bring your heel toward your glutes. Return slowly without dropping the weight, then repeat on the other side.',
+    ],
+    checks: ['Exhale as you curl and inhale on the return.'],
+    mistakes: [
+      'Do not swing your leg, arch your lower back or let your hips turn to lift the weight.',
+    ],
+    sources: ['body-masters-standing-leg-curl-manual'],
+  },
   'stair-climbing': {
     revision: 1,
     scope: 'Stair Climbing Machine',

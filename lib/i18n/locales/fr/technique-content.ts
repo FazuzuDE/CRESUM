@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'standing-leg-curl': {
+    scope: 'Leg curl debout',
+    setup: [
+      'Aligne le genou qui travaille sur l’axe de la machine. Place le rouleau à l’arrière de la jambe juste au-dessus de la cheville, cale la cuisse et tiens les poignées.',
+    ],
+    movement: [
+      'Garde le bassin fixe et plie le genou pour rapprocher le talon des fessiers. Reviens lentement sans laisser retomber la charge, puis répète de l’autre côté.',
+    ],
+    checks: ['Expire en pliant le genou et inspire au retour.'],
+    mistakes: [
+      'Ne lance pas la jambe, ne creuse pas le bas du dos et ne fais pas tourner le bassin pour soulever la charge.',
+    ],
+  },
   'vertical-leg-press': {
     scope: 'Presse à cuisses verticale',
     setup: [

@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-leg-curl': [
+      'zakopávání jednonož ve stoje',
+      'zakopávání ve stoje na stroji',
+      'leg curl ve stoje',
+    ],
     'vertical-leg-press': [
       'svislý leg press',
       'vertikální tlak nohama',
@@ -292,6 +297,10 @@ export default {
     ],
   },
   equipment: {
+    'standing-leg-curl-machine': [
+      'stoj na zakopávání',
+      'stojný leg curl stroj',
+    ],
     'vertical-leg-press-machine': [
       'svislý stroj pro tlak nohama',
       'vertikální legpressový stroj',

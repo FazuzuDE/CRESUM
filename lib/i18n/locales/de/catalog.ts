@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.standing-leg-curl': 'Stehender Beinbeuger',
+  'catalog.equipment.standing-leg-curl-machine':
+    'Beinbeugermaschine für stehende Ausführung',
   'catalog.exercise.vertical-leg-press': 'Vertikale Beinpresse',
   'catalog.equipment.vertical-leg-press-machine':
     'Vertikale Beinpresse als Gerät',

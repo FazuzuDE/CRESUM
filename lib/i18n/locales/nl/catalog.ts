@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-leg-curl': 'Staande leg curl',
+  'catalog.equipment.standing-leg-curl-machine': 'Staande legcurlmachine',
   'catalog.exercise.vertical-leg-press': 'Verticale leg press',
   'catalog.equipment.vertical-leg-press-machine': 'Verticale legpressmachine',
   'catalog.exercise.stair-climbing': 'Traplopen op de stairclimber',

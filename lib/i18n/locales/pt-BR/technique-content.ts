@@ -1,4 +1,12 @@
 export default {
+  'guide.standing-leg-curl.scope': 'Flexão de perna em pé',
+  'guide.standing-leg-curl.setup.0':
+    'Alinhe o joelho da perna que trabalha ao eixo da máquina. Posicione o rolo atrás da perna, logo acima do tornozelo, apoie a coxa e segure as alças.',
+  'guide.standing-leg-curl.movement.0':
+    'Mantenha a pelve parada, flexione o joelho e aproxime o calcanhar dos glúteos. Volte devagar, sem soltar a carga, e repita com a outra perna.',
+  'guide.standing-leg-curl.checks.0': 'Expire ao flexionar e inspire na volta.',
+  'guide.standing-leg-curl.mistakes.0':
+    'Não balance a perna, não arqueie a lombar nem gire a pelve para levantar a carga.',
   'guide.vertical-leg-press.scope': 'Leg press vertical',
   'guide.vertical-leg-press.setup.0':
     'Ajuste os batentes de segurança conforme o manual. Deite-se sob o carrinho com as costas e a pelve apoiadas e coloque ambos os pés inteiros na plataforma.',

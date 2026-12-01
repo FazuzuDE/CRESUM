@@ -577,6 +577,16 @@ export const exerciseLibrary = [
     movementPattern: 'isolation',
   }),
   exercise({
+    id: 'standing-leg-curl',
+    name: 'Standing Leg Curl',
+    measurement: 'repetitions',
+    primaryMuscles: ['hamstrings'],
+    secondaryMuscles: ['calves'],
+    equipment: ['machine', 'standing-leg-curl-machine'],
+    movementPattern: 'isolation',
+    perSide: true,
+  }),
+  exercise({
     id: 'barbell-romanian-deadlift',
     name: 'Barbell Romanian Deadlift',
     primaryMuscles: ['hamstrings', 'glutes'],

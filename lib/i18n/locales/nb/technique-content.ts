@@ -1,4 +1,13 @@
 export default {
+  'guide.standing-leg-curl.scope': 'Stående lårcurl',
+  'guide.standing-leg-curl.setup.0':
+    'Juster arbeidskneet mot apparatets dreieakse. Still rullen bak leggen like over ankelen, støtt låret og hold i håndtakene.',
+  'guide.standing-leg-curl.movement.0':
+    'Hold bekkenet i ro, bøy kneet og før hælen mot setet. Gå langsomt tilbake uten å slippe vekten, og gjenta med det andre beinet.',
+  'guide.standing-leg-curl.checks.0':
+    'Pust ut når du bøyer og inn når du går tilbake.',
+  'guide.standing-leg-curl.mistakes.0':
+    'Ikke sving beinet, overdriv svai i korsryggen eller vri bekkenet for å løfte vekten.',
   'guide.vertical-leg-press.scope': 'Vertikal beinpress',
   'guide.vertical-leg-press.setup.0':
     'Still sikkerhetsstoppene etter apparatets anvisning. Legg deg under sleden med støtte for rygg og bekken, og sett begge føttene flatt på platen.',

@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-leg-curl': [
+      'stående leg curl',
+      'stående etbenscurl',
+      'stående benbøjning i maskine',
+    ],
     'vertical-leg-press': [
       'vertikal benpres',
       'liggende lodret benpres',
@@ -440,6 +445,10 @@ export default {
     ],
   },
   equipment: {
+    'standing-leg-curl-machine': [
+      'stående leg curl-maskine',
+      'maskine til stående baglårscurl',
+    ],
     'vertical-leg-press-machine': [
       'benpresmaskine med lodrette skinner',
       'vertikal benpresmaskine',

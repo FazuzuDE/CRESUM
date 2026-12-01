@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-leg-curl': [
+      'flexion de jambe debout',
+      'leg curl unilatéral debout',
+      'flexion du genou debout à la machine',
+    ],
     'vertical-leg-press': [
       'presse verticale jambes',
       'presse à jambes verticale',
@@ -246,6 +251,10 @@ export default {
     ],
   },
   equipment: {
+    'standing-leg-curl-machine': [
+      'appareil à leg curl debout',
+      'machine à ischio-jambiers debout',
+    ],
     'vertical-leg-press-machine': [
       'appareil de presse verticale',
       'machine à cuisses à rails verticaux',

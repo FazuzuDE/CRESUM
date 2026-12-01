@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-leg-curl': 'Flexão de perna em pé',
+  'catalog.equipment.standing-leg-curl-machine': 'Flexora em pé',
   'catalog.exercise.vertical-leg-press': 'Leg press vertical',
   'catalog.equipment.vertical-leg-press-machine':
     'Máquina de leg press vertical',

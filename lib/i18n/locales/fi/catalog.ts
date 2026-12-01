@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.standing-leg-curl': 'Seisten tehtävä reidenkoukistus',
+  'catalog.equipment.standing-leg-curl-machine':
+    'Seisten tehtävän reidenkoukistuksen laite',
   'catalog.exercise.vertical-leg-press': 'Pystysuora jalkaprässi',
   'catalog.equipment.vertical-leg-press-machine': 'Pystysuora jalkaprässilaite',
   'catalog.exercise.stair-climbing': 'Porraskävely porraslaitteella',

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-leg-curl': [
+      'згинання ніг стоячи',
+      'згинання однієї ноги стоячи',
+      'згинання ноги стоячи в тренажері',
+    ],
     'vertical-leg-press': [
       'вертикальні жими ногами',
       'жим ногами вертикально',
@@ -327,6 +332,10 @@ export default {
     ],
   },
   equipment: {
+    'standing-leg-curl-machine': [
+      'тренажер для згинання ніг стоячи',
+      'станок для згинань стоячи',
+    ],
     'vertical-leg-press-machine': [
       'вертикальна платформа для жиму ногами',
       'вертикальний тренажер для жиму ногами',

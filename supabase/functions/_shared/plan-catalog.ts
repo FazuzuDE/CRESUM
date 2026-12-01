@@ -87,6 +87,7 @@ export default {
   'leg-extension': 'leg-extension',
   'lying-leg-curl': 'lying-leg-curl',
   'seated-leg-curl': 'seated-leg-curl',
+  'standing-leg-curl': 'standing-leg-curl',
   'barbell-romanian-deadlift': 'barbell-romanian-deadlift',
   'dumbbell-romanian-deadlift': 'dumbbell-romanian-deadlift',
   'machine-hip-thrust': 'machine-hip-thrust',

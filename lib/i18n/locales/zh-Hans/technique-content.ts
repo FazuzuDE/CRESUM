@@ -1,4 +1,12 @@
 export default {
+  'guide.standing-leg-curl.scope': '站姿腿弯举',
+  'guide.standing-leg-curl.setup.0':
+    '使训练侧膝关节与器械转轴对齐。将滚垫置于小腿后方、脚踝略上方，大腿靠稳垫子并握住把手。',
+  'guide.standing-leg-curl.movement.0':
+    '保持骨盆不动，弯曲膝盖，将脚跟拉向臀部。缓慢回到起始位，不让配重掉落，再换另一侧。',
+  'guide.standing-leg-curl.checks.0': '弯膝时呼气，还原时吸气。',
+  'guide.standing-leg-curl.mistakes.0':
+    '不要靠甩腿、拱腰或转动骨盆来抬起负荷。',
   'guide.vertical-leg-press.scope': '垂直腿举',
   'guide.vertical-leg-press.setup.0':
     '按器械说明调好安全限位。仰卧在滑台下方，让背部和骨盆贴住靠垫，双脚全脚掌踩稳踏板。',
