@@ -1,4 +1,12 @@
 export default {
+  'guide.machine-lateral-raise.scope': 'Elevações laterais sentado na máquina',
+  'guide.machine-lateral-raise.setup.0':
+    'Regula o assento para alinhar os ombros com os eixos. Senta-te direito, com os pés apoiados e a parte externa dos antebraços nas almofadas perto dos cotovelos.',
+  'guide.machine-lateral-raise.movement.0':
+    'Eleva ambos os cotovelos de lado até quase à altura dos ombros. Mantém a pega descontraída e não encolhas os ombros.',
+  'guide.machine-lateral-raise.checks.0': 'Baixa as almofadas devagar.',
+  'guide.machine-lateral-raise.mistakes.0':
+    'Não te inclines para trás nem deixes bater as placas.',
   'guide.flat-dumbbell-fly.scope': 'Aberturas com halteres no banco plano',
   'guide.flat-dumbbell-fly.setup.0':
     'Deita-te num banco plano com os pés no chão e a cabeça, parte superior das costas e bacia apoiadas. Segura os halteres sobre o peito, palmas frente a frente e cotovelos ligeiramente fletidos.',

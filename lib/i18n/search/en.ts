@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'machine-lateral-raise': [
+      'machine lateral raises',
+      'side raises on machine',
+      'seated machine lateral raises',
+      'selectorized lateral raise',
+      'side delt machine',
+    ],
     'flat-dumbbell-fly': [
       'flat dumbbell flyes',
       'flat dumbbell flies',
@@ -203,6 +210,11 @@ export default {
     ],
   },
   equipment: {
+    'lateral-raise-machine': [
+      'machine lateral raises',
+      'side raises on machine',
+      'seated machine lateral raises',
+    ],
     'parallel-dip-bars': [
       'parallel bar dips',
       'bodyweight dips',

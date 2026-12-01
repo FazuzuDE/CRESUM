@@ -1,4 +1,8 @@
 export default {
+  'catalog.exercise.machine-lateral-raise':
+    'Разведение рук в стороны сидя в тренажёре',
+  'catalog.equipment.lateral-raise-machine':
+    'Тренажёр для подъёма рук в стороны',
   'catalog.exercise.flat-dumbbell-fly':
     'Разведение гантелей лёжа на горизонтальной скамье',
   'catalog.exercise.parallel-bar-dip': 'Отжимания на брусьях',

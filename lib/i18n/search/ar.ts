@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'machine-lateral-raise': [
+      'رفرفة جانبية على الجهاز',
+      'جهاز الرفع الجانبي',
+      'جهاز الكتف الجانبي',
+      'رفع جانبي بالآلة',
+      'تمرين الرفع الجانبي جلوسًا',
+    ],
     'flat-dumbbell-fly': [
       'تفتيح دمبل مسطح',
       'تفتيح بالدمبل على بنش مسطح',
@@ -295,6 +302,11 @@ export default {
     ],
   },
   equipment: {
+    'lateral-raise-machine': [
+      'رفرفة جانبية على الجهاز',
+      'جهاز الرفع الجانبي',
+      'جهاز الكتف الجانبي',
+    ],
     'parallel-dip-bars': [
       'غطس على المتوازي',
       'تمرين المتوازي للصدر',

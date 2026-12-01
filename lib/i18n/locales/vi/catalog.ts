@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-lateral-raise': 'Ngồi nâng tay sang ngang bằng máy',
+  'catalog.equipment.lateral-raise-machine': 'Máy nâng tay sang ngang',
   'catalog.exercise.flat-dumbbell-fly': 'Dang tay với tạ đơn trên ghế phẳng',
   'catalog.exercise.parallel-bar-dip': 'Chống đẩy trên xà kép',
   'catalog.equipment.parallel-dip-bars': 'Xà kép tập dip',

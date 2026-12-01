@@ -1,4 +1,12 @@
 export default {
+  'guide.machine-lateral-raise.scope': 'Elevação lateral sentado na máquina',
+  'guide.machine-lateral-raise.setup.0':
+    'Ajuste o banco para alinhar os ombros com os eixos. Sente-se ereto, apoie os pés e encoste a parte externa dos antebraços nas almofadas perto dos cotovelos.',
+  'guide.machine-lateral-raise.movement.0':
+    'Eleve os dois cotovelos para os lados até quase a altura dos ombros. Segure sem apertar e não encolha os ombros.',
+  'guide.machine-lateral-raise.checks.0': 'Abaixe as almofadas devagar.',
+  'guide.machine-lateral-raise.mistakes.0':
+    'Não incline o tronco para trás nem deixe as placas baterem.',
   'guide.flat-dumbbell-fly.scope': 'Crucifixo reto com halteres',
   'guide.flat-dumbbell-fly.setup.0':
     'Deite no banco reto com os pés no chão e cabeça, parte superior das costas e glúteos apoiados. Segure os halteres acima do peito, palmas voltadas uma para a outra e cotovelos levemente flexionados.',

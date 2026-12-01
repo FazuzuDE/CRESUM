@@ -1,4 +1,11 @@
 export default {
+  'guide.machine-lateral-raise.scope': 'बैठकर मशीन पर लैटरल रेज़',
+  'guide.machine-lateral-raise.setup.0':
+    'सीट इस तरह सेट करें कि कंधे मशीन की धुरी के बराबर हों। सीधे बैठें, पैर टिकाएँ और कोहनियों के पास अग्रबाहु का बाहरी भाग पैड पर रखें।',
+  'guide.machine-lateral-raise.movement.0':
+    'दोनों कोहनियाँ बगल की ओर लगभग कंधों की ऊँचाई तक उठाएँ। पकड़ हल्की रखें और कंधे न उचकाएँ।',
+  'guide.machine-lateral-raise.checks.0': 'पैड धीरे से नीचे लाएँ।',
+  'guide.machine-lateral-raise.mistakes.0': 'पीछे न झुकें और वज़न की प्लेटें न टकराने दें।',
   'guide.flat-dumbbell-fly.scope': 'फ्लैट बेंच डंबल फ्लाई',
   'guide.flat-dumbbell-fly.setup.0':
     'फ्लैट बेंच पर लेटें, पैर ज़मीन पर और सिर, ऊपरी पीठ व कूल्हे बेंच पर रखें। हथेलियाँ आमने-सामने और कोहनियाँ थोड़ी मुड़ी हों, डंबल छाती के ऊपर रखें।',

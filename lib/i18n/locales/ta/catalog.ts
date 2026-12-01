@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-lateral-raise': 'அமர்ந்த நிலை மெஷின் லேட்டரல் ரேஸ்',
+  'catalog.equipment.lateral-raise-machine': 'லேட்டரல் ரேஸ் இயந்திரம்',
   'catalog.exercise.flat-dumbbell-fly': 'சம பெஞ்சில் டம்பல் ஃப்ளை',
   'catalog.exercise.parallel-bar-dip': 'இணைக் கம்பிகளில் டிப்ஸ்',
   'catalog.equipment.parallel-dip-bars': 'டிப்ஸுக்கான இணைக் கம்பிகள்',

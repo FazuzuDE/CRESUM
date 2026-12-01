@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.machine-lateral-raise':
+    'Zittende lateral raise op de machine',
+  'catalog.equipment.lateral-raise-machine': 'Machine voor zijwaarts heffen',
   'catalog.exercise.flat-dumbbell-fly': 'Dumbbell fly op een vlakke bank',
   'catalog.exercise.parallel-bar-dip': 'Dips aan parallelle stangen',
   'catalog.equipment.parallel-dip-bars': 'Parallelle dipstangen',

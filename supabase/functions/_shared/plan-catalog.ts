@@ -54,6 +54,7 @@ export default {
   'dumbbell-shoulder-press': 'dumbbell-shoulder-press',
   'barbell-overhead-press': 'barbell-overhead-press',
   'machine-shoulder-press': 'machine-shoulder-press',
+  'machine-lateral-raise': 'machine-lateral-raise',
   'dumbbell-lateral-raise': 'dumbbell-lateral-raise',
   'cable-lateral-raise': 'cable-lateral-raise',
   'reverse-pec-deck': 'reverse-pec-deck',

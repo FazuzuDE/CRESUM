@@ -1,4 +1,12 @@
 export default {
+  'guide.machine-lateral-raise.scope': 'Sittende sidehev i maskin',
+  'guide.machine-lateral-raise.setup.0':
+    'Still inn setet slik at skuldrene er på høyde med dreieaksene. Sitt oppreist med føttene i gulvet, og støtt utsiden av underarmene nær albuene mot putene.',
+  'guide.machine-lateral-raise.movement.0':
+    'Løft begge albuene ut til siden til nesten skulderhøyde. Hold et lett grep og ikke trekk skuldrene opp.',
+  'guide.machine-lateral-raise.checks.0': 'Senk putene rolig.',
+  'guide.machine-lateral-raise.mistakes.0':
+    'Ikke len deg bakover eller la vektene slå sammen.',
   'guide.flat-dumbbell-fly.scope': 'Flyes med manualer på flat benk',
   'guide.flat-dumbbell-fly.setup.0':
     'Legg deg på en flat benk med føttene i gulvet og hodet, øvre rygg og setet støttet. Hold manualene over brystet med håndflatene mot hverandre og lett bøyde albuer.',

@@ -1,4 +1,10 @@
 export const techniqueSources = {
+  'hammer-select-lateral-raise': {
+    publisher: 'Life Fitness / Hammer Strength',
+    title: 'Hammer Strength Select Lateral Raise',
+    url: 'https://www.lifefitness.com/en-us/catalog/strength-training/selectorized/hammer-strength-select-lateral-raise',
+    checkedOn: '2026-11-30',
+  },
   'ace-lying-chest-fly': {
     publisher: 'American Council on Exercise',
     title: 'Lying Chest Fly',

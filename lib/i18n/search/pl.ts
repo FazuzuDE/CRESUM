@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'machine-lateral-raise': [
+      'unoszenie bokiem na maszynie',
+      'wznosy bokiem na maszynie',
+      'maszyna na boczny akton barków',
+      'unoszenia ramion w bok na maszynie',
+      'maszynowe wznosy bokiem',
+    ],
     'flat-dumbbell-fly': [
       'rozpiętka z hantlami na ławce płaskiej',
       'rozpiętki na ławce płaskiej',
@@ -186,6 +193,11 @@ export default {
     ],
   },
   equipment: {
+    'lateral-raise-machine': [
+      'unoszenie bokiem na maszynie',
+      'wznosy bokiem na maszynie',
+      'maszyna na boczny akton barków',
+    ],
     'parallel-dip-bars': [
       'pompka na poręczach',
       'pompek na poręczach',

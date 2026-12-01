@@ -272,6 +272,14 @@ export const exerciseLibrary = [
     movementPattern: 'vertical-push',
   }),
   exercise({
+    id: 'machine-lateral-raise',
+    name: 'Seated Machine Lateral Raise',
+    primaryMuscles: ['side-delts'],
+    secondaryMuscles: ['front-delts'],
+    equipment: ['machine', 'lateral-raise-machine'],
+    movementPattern: 'isolation',
+  }),
+  exercise({
     id: 'dumbbell-lateral-raise',
     name: 'Dumbbell Lateral Raise',
     primaryMuscles: ['side-delts'],

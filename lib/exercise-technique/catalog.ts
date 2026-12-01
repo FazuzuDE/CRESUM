@@ -615,6 +615,19 @@ export const techniqueCatalog = {
     adaptation:
       "ACE demonstrates close handles; CRESUM's generic ID does not require that grip.",
   },
+  'machine-lateral-raise': {
+    revision: 1,
+    scope: 'Seated Machine Lateral Raise',
+    setup: [
+      'Set the seat so your shoulders line up with the machine pivots. Sit upright, plant your feet and rest your outer forearms against the pads near the elbows.',
+    ],
+    movement: [
+      'Lift both elbows out to the sides until the upper arms approach shoulder height. Keep a soft, steady grip and avoid shrugging.',
+    ],
+    checks: ['Lower the pads slowly to your sides.'],
+    mistakes: ['Do not lean back or bounce the weight stack.'],
+    sources: ['hammer-select-lateral-raise'],
+  },
   'dumbbell-lateral-raise': {
     revision: 1,
     scope: 'Standing dumbbell lateral raise.',

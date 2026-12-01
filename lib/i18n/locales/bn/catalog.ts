@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-lateral-raise': 'বসে মেশিনে ল্যাটারাল রেইজ',
+  'catalog.equipment.lateral-raise-machine': 'ল্যাটারাল রেইজ মেশিন',
   'catalog.exercise.flat-dumbbell-fly': 'ফ্ল্যাট বেঞ্চে ডাম্বেল ফ্লাই',
   'catalog.exercise.parallel-bar-dip': 'সমান্তরাল বারে ডিপস',
   'catalog.equipment.parallel-dip-bars': 'ডিপসের সমান্তরাল বার',

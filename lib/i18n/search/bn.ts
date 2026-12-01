@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'machine-lateral-raise': [
+      'মেশিন ল্যাটারাল রেইজ',
+      'ল্যাটারাল রেইজ মেশিন',
+      'বসে সাইড রেইজ',
+      'সাইড ডেল্ট মেশিন',
+      'মেশিনে কাঁধ পাশ দিয়ে তোলা',
+    ],
     'flat-dumbbell-fly': [
       'ফ্ল্যাট ডাম্বেল ফ্লাই',
       'ডাম্বেল চেস্ট ফ্লাই',
@@ -310,6 +317,11 @@ export default {
     ],
   },
   equipment: {
+    'lateral-raise-machine': [
+      'মেশিন ল্যাটারাল রেইজ',
+      'ল্যাটারাল রেইজ মেশিন',
+      'বসে সাইড রেইজ',
+    ],
     'parallel-dip-bars': [
       'সমান্তরাল বারে ডিপ',
       'প্যারালাল বার ডিপস',

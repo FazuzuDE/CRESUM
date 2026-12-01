@@ -1,4 +1,12 @@
 export default {
+  'guide.machine-lateral-raise.scope': 'Lateral Raise Duduk dengan Mesin',
+  'guide.machine-lateral-raise.setup.0':
+    'Atur kursi agar bahu sejajar dengan poros mesin. Duduk tegak, pijakkan kaki dan tempelkan sisi luar lengan bawah di dekat siku pada bantalan.',
+  'guide.machine-lateral-raise.movement.0':
+    'Angkat kedua siku ke samping hingga lengan atas hampir setinggi bahu. Genggam ringan dan jangan mengangkat bahu.',
+  'guide.machine-lateral-raise.checks.0': 'Turunkan bantalan perlahan.',
+  'guide.machine-lateral-raise.mistakes.0':
+    'Jangan bersandar ke belakang atau menjatuhkan pelat beban.',
   'guide.flat-dumbbell-fly.scope': 'Dumbbell Fly di Bangku Datar',
   'guide.flat-dumbbell-fly.setup.0':
     'Berbaring di bangku datar. Kaki di lantai; kepala, punggung atas dan pinggul bertumpu pada bangku. Tahan dumbbell di atas dada dengan telapak saling menghadap dan siku sedikit ditekuk.',

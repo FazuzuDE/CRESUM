@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'machine-lateral-raise': [
+      'मशीन लॅटरल रेझ',
+      'लॅटरल रेझ मशीन',
+      'मशीनवर साइड रेझ',
+      'साइड डेल्ट मशीन',
+      'बसून साइड रेझ',
+    ],
     'flat-dumbbell-fly': [
       'फ्लॅट बेंच डंबेल फ्लाय',
       'डंबेल चेस्ट फ्लाय',
@@ -298,6 +305,7 @@ export default {
     ],
   },
   equipment: {
+    'lateral-raise-machine': ['मशीन लॅटरल रेझ', 'लॅटरल रेझ मशीन', 'मशीनवर साइड रेझ'],
     'parallel-dip-bars': ['समांतर बार डिप', 'पॅरलल बार डिप्स', 'मदतीशिवाय डिप्स'],
     'hip-thrust-machine': ['हिप थ्रस्ट मशीन', 'मशीन हिप थ्रस्ट', 'मशीनवर ग्लूट ब्रिज'],
     barbell: ['बारबेल', 'सरळ दांडा'],

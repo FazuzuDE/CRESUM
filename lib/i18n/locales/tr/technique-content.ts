@@ -1,4 +1,12 @@
 export default {
+  'guide.machine-lateral-raise.scope': 'Oturarak Makinede Yana Açış',
+  'guide.machine-lateral-raise.setup.0':
+    'Koltuğu omuzların makinenin dönme eksenleriyle aynı hizada olacak şekilde ayarla. Dik otur, ayaklarını yere bas ve ön kollarının dışını dirseğe yakın pedlere daya.',
+  'guide.machine-lateral-raise.movement.0':
+    'İki dirseğini omuz hizasına yaklaşana kadar yana kaldır. Tutuşu hafif tut ve omuzlarını yukarı çekme.',
+  'guide.machine-lateral-raise.checks.0': 'Pedleri yavaşça indir.',
+  'guide.machine-lateral-raise.mistakes.0':
+    'Geriye yaslanma ve ağırlık plakalarını çarptırma.',
   'guide.flat-dumbbell-fly.scope': 'Düz Sehpada Dambılla Açış',
   'guide.flat-dumbbell-fly.setup.0':
     'Düz sehpaya yat. Ayaklarını yere, başını, üst sırtını ve kalçanı sehpaya koy. Dambılları göğsünün üstünde avuç içleri karşılıklı, dirsekler hafif bükülü tut.',

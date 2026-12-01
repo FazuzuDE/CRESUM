@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'machine-lateral-raise': [
+      'Seitheben Maschine',
+      'Maschinen-Seitheben',
+      'Seitheben am Gerät',
+      'seitliche Schultermaschine',
+      'Schulter Seitheben Gerät',
+    ],
     'flat-dumbbell-fly': [
       'Fliegende Kurzhantel Flachbank',
       'Kurzhantel-Flys flach',
@@ -184,6 +191,11 @@ export default {
     'lying-barbell-triceps-extension': ['Stirndrücken', 'French Press liegend'],
   },
   equipment: {
+    'lateral-raise-machine': [
+      'Seitheben Maschine',
+      'Maschinen-Seitheben',
+      'Seitheben am Gerät',
+    ],
     'parallel-dip-bars': [
       'Barren Dips',
       'Dips ohne Unterstützung',

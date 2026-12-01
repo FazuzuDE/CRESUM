@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-lateral-raise.scope':
+    'Unoszenie ramion bokiem siedząc na maszynie',
+  'guide.machine-lateral-raise.setup.0':
+    'Ustaw siedzisko tak, by stawy barkowe były na wysokości osi maszyny. Usiądź prosto, oprzyj stopy o podłoże i ułóż zewnętrzne strony przedramion na poduszkach przy łokciach.',
+  'guide.machine-lateral-raise.movement.0':
+    'Unieś oba łokcie na boki prawie do poziomu barków. Nie zaciskaj uchwytów ani nie unoś barków do uszu.',
+  'guide.machine-lateral-raise.checks.0': 'Powoli opuść poduszki.',
+  'guide.machine-lateral-raise.mistakes.0':
+    'Nie odchylaj się do tyłu i nie pozwalaj, by stos obciążeń uderzał.',
   'guide.flat-dumbbell-fly.scope': 'Rozpiętki z hantlami na ławce poziomej',
   'guide.flat-dumbbell-fly.setup.0':
     'Połóż się na płaskiej ławce. Stopy oprzyj o podłogę, a głowę, górę pleców i pośladki o ławkę. Uniesione hantle trzymaj nad klatką, wnętrzami dłoni do siebie i z lekko zgiętymi łokciami.',

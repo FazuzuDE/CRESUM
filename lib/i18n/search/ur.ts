@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'machine-lateral-raise': [
+      'مشین لیٹرل ریز',
+      'لیٹرل ریز مشین',
+      'بیٹھ کر سائیڈ ریز',
+      'سائیڈ ڈیلٹ مشین',
+      'مشین پر کندھوں کی سائیڈ ریز',
+    ],
     'flat-dumbbell-fly': [
       'فلیٹ بینچ ڈمبل فلائی',
       'ڈمبل چیسٹ فلائی',
@@ -404,6 +411,11 @@ export default {
     ],
   },
   equipment: {
+    'lateral-raise-machine': [
+      'مشین لیٹرل ریز',
+      'لیٹرل ریز مشین',
+      'بیٹھ کر سائیڈ ریز',
+    ],
     'parallel-dip-bars': [
       'متوازی سلاخوں پر ڈپ',
       'بغیر مدد ڈپس',

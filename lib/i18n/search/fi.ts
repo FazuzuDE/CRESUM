@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'machine-lateral-raise': [
+      'sivuvipunostot laitteessa',
+      'sivuviparit laitteella',
+      'sivuvipunostolaite',
+      'olkapäiden sivunostot laitteessa',
+      'istuen sivuvipunosto laitteessa',
+    ],
     'flat-dumbbell-fly': [
       'vipunostot tasapenkillä',
       'käsipainovipunosto maaten',
@@ -366,6 +373,11 @@ export default {
     ],
   },
   equipment: {
+    'lateral-raise-machine': [
+      'sivuvipunostot laitteessa',
+      'sivuviparit laitteella',
+      'sivuvipunostolaite',
+    ],
     'parallel-dip-bars': [
       'dipit nojapuilla',
       'nojapuudippi',

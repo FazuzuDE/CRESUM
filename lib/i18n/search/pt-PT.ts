@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'machine-lateral-raise': [
+      'elevação lateral na máquina',
+      'elevações laterais na máquina',
+      'máquina para deltóides laterais',
+      'elevações laterais guiadas',
+      'elevação de braços na máquina',
+    ],
     'flat-dumbbell-fly': [
       'abertura com halteres no banco plano',
       'aberturas planas com halteres',
@@ -227,6 +234,11 @@ export default {
     ],
   },
   equipment: {
+    'lateral-raise-machine': [
+      'elevação lateral na máquina',
+      'elevações laterais na máquina',
+      'máquina para deltóides laterais',
+    ],
     'parallel-dip-bars': [
       'fundos em paralelas',
       'fundo nas paralelas',

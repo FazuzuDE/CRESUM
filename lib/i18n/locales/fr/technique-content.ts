@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'machine-lateral-raise': {
+    scope: 'Élévations latérales assis à la machine',
+    setup: [
+      'Règle le siège pour aligner tes épaules sur les axes de la machine. Assieds-toi droit, pieds au sol, et place l’extérieur des avant-bras contre les coussins près des coudes.',
+    ],
+    movement: [
+      'Lève les deux coudes sur les côtés presque à hauteur d’épaules. Garde une prise souple sans hausser les épaules.',
+    ],
+    checks: ['Ramène lentement les coussins sur les côtés.'],
+    mistakes: [
+      'Ne te penche pas en arrière et ne laisse pas retomber les plaques.',
+    ],
+  },
   'flat-dumbbell-fly': {
     scope: 'Écarté couché avec haltères',
     setup: [

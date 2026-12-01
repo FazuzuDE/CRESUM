@@ -1,4 +1,12 @@
 export default {
+  'guide.machine-lateral-raise.scope': '坐姿器械側平舉',
+  'guide.machine-lateral-raise.setup.0':
+    '調整座椅，使肩關節與器械轉軸同高。坐直，雙腳踩穩，將靠近手肘的前臂外側抵在軟墊上。',
+  'guide.machine-lateral-raise.movement.0':
+    '雙肘向兩側抬起，直到上臂接近肩高。輕握把手，不要聳肩。',
+  'guide.machine-lateral-raise.checks.0': '慢慢放回軟墊。',
+  'guide.machine-lateral-raise.mistakes.0':
+    '身體不要後仰，也不要讓配重片碰撞。',
   'guide.flat-dumbbell-fly.scope': '平板啞鈴飛鳥',
   'guide.flat-dumbbell-fly.setup.0':
     '仰臥在平凳上，雙腳踩地，頭部、上背和臀部貼凳。雙手將啞鈴舉在胸上方，掌心相對，手肘略彎。',

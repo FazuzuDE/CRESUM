@@ -1,4 +1,12 @@
 export default {
+  'guide.machine-lateral-raise.scope': '시티드 머신 레터럴 레이즈',
+  'guide.machine-lateral-raise.setup.0':
+    '어깨 관절이 기구 회전축과 같은 높이가 되도록 좌석을 맞춥니다. 똑바로 앉아 발을 딛고 팔꿈치 가까운 아래팔 바깥쪽을 패드에 댑니다.',
+  'guide.machine-lateral-raise.movement.0':
+    '양 팔꿈치를 옆으로 들어 위팔이 거의 어깨 높이에 오게 합니다. 손잡이는 가볍게 쥐고 어깨를 으쓱하지 않습니다.',
+  'guide.machine-lateral-raise.checks.0': '패드를 천천히 내립니다.',
+  'guide.machine-lateral-raise.mistakes.0':
+    '몸을 뒤로 젖히거나 중량판이 부딪치게 하지 않습니다.',
   'guide.flat-dumbbell-fly.scope': '플랫 벤치 덤벨 플라이',
   'guide.flat-dumbbell-fly.setup.0':
     '평평한 벤치에 누워 발을 바닥에, 머리와 등 위쪽 및 엉덩이를 벤치에 댑니다. 손바닥이 마주 보게 하고 팔꿈치를 조금 굽혀 가슴 위에 덤벨을 듭니다.',

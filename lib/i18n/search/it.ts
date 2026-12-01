@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'machine-lateral-raise': [
+      'alzata laterale alla macchina',
+      'alzate laterali macchina',
+      'macchina deltoidi laterali',
+      'alzate laterali ai cuscinetti',
+      'alzate laterali guidate',
+    ],
     'flat-dumbbell-fly': [
       'croce con manubri su panca piana',
       'croci panca piana',
@@ -167,6 +174,11 @@ export default {
     ],
   },
   equipment: {
+    'lateral-raise-machine': [
+      'alzata laterale alla macchina',
+      'alzate laterali macchina',
+      'macchina deltoidi laterali',
+    ],
     'parallel-dip-bars': [
       'dips alle parallele',
       'dip a corpo libero',

@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.machine-lateral-raise':
+    'رفع الذراعين جانبًا على الجهاز جلوسًا',
+  'catalog.equipment.lateral-raise-machine': 'جهاز رفع الذراعين جانبًا',
   'catalog.exercise.flat-dumbbell-fly': 'تفتيح الصدر بالدمبل على مقعد مسطح',
   'catalog.exercise.parallel-bar-dip': 'تمرين الغطس على المتوازي',
   'catalog.equipment.parallel-dip-bars': 'قضبان متوازية للغطس',

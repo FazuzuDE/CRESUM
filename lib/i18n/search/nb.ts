@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'machine-lateral-raise': [
+      'sidehev maskin',
+      'sidehev på maskin',
+      'lateral raise maskin',
+      'maskin for ytre skuldre',
+      'sittende maskinsidehev',
+    ],
     'flat-dumbbell-fly': [
       'manualflyes på flat benk',
       'liggende flyes med manualer',
@@ -351,6 +358,11 @@ export default {
     ],
   },
   equipment: {
+    'lateral-raise-machine': [
+      'sidehev maskin',
+      'sidehev på maskin',
+      'lateral raise maskin',
+    ],
     'parallel-dip-bars': [
       'dip på parallelle stenger',
       'dips i stativ',

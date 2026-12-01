@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'machine-lateral-raise': [
+      'upažování na stroji',
+      'upažky na stroji',
+      'stroj na boční delty',
+      'upažování v sedě na stroji',
+      'strojové upažování',
+    ],
     'flat-dumbbell-fly': [
       'rozpažování jednoruček vleže',
       'rozpažky s jednoručkami',
@@ -224,6 +231,11 @@ export default {
     ],
   },
   equipment: {
+    'lateral-raise-machine': [
+      'upažování na stroji',
+      'upažky na stroji',
+      'stroj na boční delty',
+    ],
     'parallel-dip-bars': [
       'klik na bradlech',
       'kliků na bradlech',

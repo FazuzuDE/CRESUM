@@ -198,3 +198,15 @@ arc at chest level and reverse the arc before an uncomfortable stretch.
 The approved map uses chest as primary and anterior deltoids as secondary.
 
 Reference: [ACE Lying Chest Fly](https://www.acefitness.org/resources/everyone/exercise-library/21/lying-chest-fly/).
+
+## Seated selectorized lateral raise
+
+This version places both forearms against the arm pads at the elbows.
+Align shoulder level with the machine pivots by adjusting the seat. Move
+the elbows out symmetrically toward shoulder level, without shrugging or
+turning it into a press. Lower the pads under control while the feet and
+seat position stay fixed. Middle deltoids are primary. The existing map shows
+anterior deltoid assistance; it does not invent a separate deep rotator mask
+or portray the full trapezius as a primary mover.
+
+Equipment reference: [Hammer Strength Select Lateral Raise](https://www.lifefitness.com/en-us/catalog/strength-training/selectorized/hammer-strength-select-lateral-raise).

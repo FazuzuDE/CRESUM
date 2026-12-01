@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'machine-lateral-raise': [
+      'élévation latérale assise à la machine',
+      'élévations latérales machine',
+      'machine à deltoïdes latéraux',
+      'élévations latérales aux coussins',
+      'élévations latérales guidées',
+    ],
     'flat-dumbbell-fly': [
       'écartés couchés haltères',
       'écarté haltères banc plat',
@@ -178,6 +185,11 @@ export default {
     ],
   },
   equipment: {
+    'lateral-raise-machine': [
+      'élévation latérale assise à la machine',
+      'élévations latérales machine',
+      'machine à deltoïdes latéraux',
+    ],
     'parallel-dip-bars': [
       'dips barres parallèles',
       'dips sans assistance',

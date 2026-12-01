@@ -1,4 +1,12 @@
 export default {
+  'guide.machine-lateral-raise.scope': 'シーテッド・マシンラテラルレイズ',
+  'guide.machine-lateral-raise.setup.0':
+    '肩関節が機器の回転軸と同じ高さになるよう座面を調整します。背すじを伸ばして座り、両足を床に置き、肘近くの前腕の外側をパッドに当てます。',
+  'guide.machine-lateral-raise.movement.0':
+    '上腕が肩の高さに近づくまで両肘を横に上げます。グリップは軽く握り、肩をすくめません。',
+  'guide.machine-lateral-raise.checks.0': 'パッドをゆっくり下ろします。',
+  'guide.machine-lateral-raise.mistakes.0':
+    '体を後ろに反らしたり、ウェイトをぶつけたりしません。',
   'guide.flat-dumbbell-fly.scope': 'フラットベンチ・ダンベルフライ',
   'guide.flat-dumbbell-fly.setup.0':
     'フラットベンチに仰向けになり、両足を床に、頭・背中の上部・お尻をベンチにつけます。手のひらを向かい合わせ、肘を軽く曲げて胸の上でダンベルを持ちます。',

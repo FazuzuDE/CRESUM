@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-lateral-raise.scope': 'Zittende lateral raise op de machine',
+  'guide.machine-lateral-raise.setup.0':
+    'Stel de zitting zo in dat je schouders op één lijn liggen met de draaipunten. Zit rechtop, zet je voeten neer en plaats de buitenkant van je onderarmen bij de ellebogen tegen de kussens.',
+  'guide.machine-lateral-raise.movement.0':
+    'Hef beide ellebogen zijwaarts tot bijna schouderhoogte. Houd je grip ontspannen en trek je schouders niet op.',
+  'guide.machine-lateral-raise.checks.0':
+    'Laat de kussens langzaam terugzakken.',
+  'guide.machine-lateral-raise.mistakes.0':
+    'Leun niet achterover en laat de gewichten niet vallen.',
   'guide.flat-dumbbell-fly.scope': 'Dumbbell fly op een vlakke bank',
   'guide.flat-dumbbell-fly.setup.0':
     'Ga op een vlakke bank liggen met je voeten op de vloer en je hoofd, bovenrug en billen ondersteund. Houd de dumbbells boven je borst met je handpalmen naar elkaar en je ellebogen licht gebogen.',

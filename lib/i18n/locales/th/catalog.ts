@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-lateral-raise': 'ยกแขนด้านข้างด้วยเครื่องแบบนั่ง',
+  'catalog.equipment.lateral-raise-machine': 'เครื่องยกแขนด้านข้าง',
   'catalog.exercise.flat-dumbbell-fly': 'ดัมเบลฟลายบนม้านั่งราบ',
   'catalog.exercise.parallel-bar-dip': 'ดิปบนบาร์คู่',
   'catalog.equipment.parallel-dip-bars': 'บาร์คู่สำหรับดิป',

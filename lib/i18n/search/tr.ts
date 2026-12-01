@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'machine-lateral-raise': [
+      'makinede yana açış',
+      'yana açış makinesi',
+      'yan omuz makinesi',
+      'makinede yana kaldırış',
+      'makinede yan omuz açışları',
+    ],
     'flat-dumbbell-fly': [
       'düz sehpa dambıl açış',
       'dambılla göğüs açışı',
@@ -177,6 +184,11 @@ export default {
     'lying-barbell-triceps-extension': ['alna triceps', 'yatarak French press'],
   },
   equipment: {
+    'lateral-raise-machine': [
+      'makinede yana açış',
+      'yana açış makinesi',
+      'yan omuz makinesi',
+    ],
     'parallel-dip-bars': [
       'paralel bar dips',
       'paralel barda dip',

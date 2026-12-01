@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search-only aliases. They never change exercise identities or stored names.
   exercise: {
+    'machine-lateral-raise': [
+      'मशीन लैटरल रेज़',
+      'लैटरल रेज़ मशीन',
+      'मशीन पर साइड रेज़',
+      'साइड डेल्ट मशीन',
+      'बैठकर साइड रेज़ मशीन',
+    ],
     'flat-dumbbell-fly': [
       'फ्लैट डंबल फ्लाई',
       'बेंच पर डंबल फ्लाई',
@@ -299,6 +306,11 @@ export default {
   },
 
   equipment: {
+    'lateral-raise-machine': [
+      'मशीन लैटरल रेज़',
+      'लैटरल रेज़ मशीन',
+      'मशीन पर साइड रेज़',
+    ],
     'parallel-dip-bars': [
       'पैरेलल बार डिप',
       'समानांतर बार पर डिप्स',

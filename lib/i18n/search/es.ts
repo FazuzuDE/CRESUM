@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'machine-lateral-raise': [
+      'elevación lateral en máquina',
+      'laterales en máquina',
+      'máquina para deltoides laterales',
+      'elevaciones laterales con apoyos',
+      'elevaciones laterales guiadas',
+    ],
     'flat-dumbbell-fly': [
       'apertura con mancuernas en banco plano',
       'aperturas planas',
@@ -181,6 +188,11 @@ export default {
     ],
   },
   equipment: {
+    'lateral-raise-machine': [
+      'elevación lateral en máquina',
+      'laterales en máquina',
+      'máquina para deltoides laterales',
+    ],
     'parallel-dip-bars': [
       'fondo en paralelas',
       'fondos en paralelas',

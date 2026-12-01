@@ -1,4 +1,12 @@
 export default {
+  'guide.machine-lateral-raise.scope': 'Istuva sivuvipunosto laitteessa',
+  'guide.machine-lateral-raise.setup.0':
+    'Säädä istuin niin, että olkanivelet ovat laitteen nivelten korkeudella. Istu suorassa, pidä jalat tukevasti ja aseta kyynärvarsien ulkosyrjät pehmusteille lähelle kyynärpäitä.',
+  'guide.machine-lateral-raise.movement.0':
+    'Nosta molemmat kyynärpäät sivuille lähes hartioiden korkeudelle. Pidä ote kevyenä äläkä kohauta hartioita.',
+  'guide.machine-lateral-raise.checks.0': 'Laske pehmusteet hitaasti.',
+  'guide.machine-lateral-raise.mistakes.0':
+    'Älä nojaa taakse äläkä anna painopakan kolahtaa.',
   'guide.flat-dumbbell-fly.scope': 'Vipunosto käsipainoilla tasapenkillä',
   'guide.flat-dumbbell-fly.setup.0':
     'Makaa tasapenkillä, jalat tukevasti lattiassa ja pää, yläselkä sekä pakarat penkillä. Pidä painot rinnan päällä kämmenet vastakkain ja kyynärpäät hieman koukussa.',
