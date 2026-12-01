@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'machine-lateral-raise': [
+      'mesin lateral raise',
+      'lateral raise mesin',
+      'side raise duduk mesin',
+      'mesin deltoid samping',
+      'angkat lengan ke samping dengan mesin',
+    ],
     'flat-dumbbell-fly': [
       'dumbbell flyes bangku datar',
       'fly dada dengan dumbbell',
@@ -215,6 +222,11 @@ export default {
     ],
   },
   equipment: {
+    'lateral-raise-machine': [
+      'mesin lateral raise',
+      'lateral raise mesin',
+      'side raise duduk mesin',
+    ],
     'parallel-dip-bars': [
       'dips palang paralel',
       'dip tanpa bantuan',

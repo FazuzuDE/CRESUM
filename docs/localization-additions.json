@@ -2522,5 +2522,93 @@
     "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'ace-lying-chest-fly'/ObjectLiteralExpression",
     "kind": "bibliography",
     "reason": "Original citation title or publisher."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 276,
+    "text": "Seated Machine Lateral Raise",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 279,
+    "text": "lateral-raise-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable configuration key or vector color, never literal copy."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 33,
+    "text": "Lateral Raise Machine",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 620,
+    "text": "Seated Machine Lateral Raise",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'machine-lateral-raise'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 622,
+    "text": "Set the seat so your shoulders line up with the machine pivots. Sit upright, plant your feet and rest your outer forearms against the pads near the elbows.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'machine-lateral-raise'",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 625,
+    "text": "Lift both elbows out to the sides until the upper arms approach shoulder height. Keep a soft, steady grip and avoid shrugging.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'machine-lateral-raise'",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 627,
+    "text": "Lower the pads slowly to your sides.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'machine-lateral-raise'",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 628,
+    "text": "Do not lean back or bounce the weight stack.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'machine-lateral-raise'",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 629,
+    "text": "hammer-select-lateral-raise",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'machine-lateral-raise'",
+    "kind": "internal",
+    "reason": "Stable configuration key or vector color, never literal copy."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 21,
+    "text": "Life Fitness / Hammer Strength",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'hammer-select-lateral-raise'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original citation title or publisher."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 4,
+    "text": "Hammer Strength Select Lateral Raise",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'hammer-select-lateral-raise'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original citation title or publisher."
   }
 ]

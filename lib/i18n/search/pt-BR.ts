@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'machine-lateral-raise': [
+      'elevações laterais na máquina',
+      'elevação lateral aparelho',
+      'máquina de deltoide lateral',
+      'elevação lateral guiada',
+      'elevação de braços na máquina',
+    ],
     'flat-dumbbell-fly': [
       'crucifixos retos com halteres',
       'crucifixo reto',
@@ -173,6 +180,11 @@ export default {
     ],
   },
   equipment: {
+    'lateral-raise-machine': [
+      'elevações laterais na máquina',
+      'elevação lateral aparelho',
+      'máquina de deltoide lateral',
+    ],
     'parallel-dip-bars': [
       'mergulhos nas paralelas',
       'mergulho sem assistência',

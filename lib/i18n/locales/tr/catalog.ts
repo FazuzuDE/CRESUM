@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-lateral-raise': 'Oturarak Makinede Yana Açış',
+  'catalog.equipment.lateral-raise-machine': 'Yana açış makinesi',
   'catalog.exercise.flat-dumbbell-fly': 'Düz Sehpada Dambılla Açış',
   'catalog.exercise.parallel-bar-dip': 'Paralel Barda Dips',
   'catalog.equipment.parallel-dip-bars': 'Paralel dips barları',

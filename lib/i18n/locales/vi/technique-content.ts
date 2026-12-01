@@ -1,4 +1,12 @@
 export default {
+  'guide.machine-lateral-raise.scope': 'Ngồi nâng tay sang ngang bằng máy',
+  'guide.machine-lateral-raise.setup.0':
+    'Chỉnh ghế để khớp vai ngang trục xoay của máy. Ngồi thẳng, đặt chân chắc và tựa mặt ngoài cẳng tay gần khuỷu vào đệm.',
+  'guide.machine-lateral-raise.movement.0':
+    'Nâng hai khuỷu sang hai bên đến gần ngang vai. Cầm nhẹ và không nhún vai.',
+  'guide.machine-lateral-raise.checks.0': 'Hạ đệm từ từ về hai bên.',
+  'guide.machine-lateral-raise.mistakes.0':
+    'Không ngả người ra sau hoặc để các tấm tạ va mạnh.',
   'guide.flat-dumbbell-fly.scope': 'Dang tay với tạ đơn trên ghế phẳng',
   'guide.flat-dumbbell-fly.setup.0':
     'Nằm trên ghế phẳng, đặt chân vững trên sàn và để đầu, lưng trên, hông tựa ghế. Giữ tạ trên ngực, lòng bàn tay hướng vào nhau và khuỷu gập nhẹ.',

@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'machine-lateral-raise': [
+      'підйом рук убік у тренажері',
+      'розведення рук у тренажері для плечей',
+      'махи в боки у тренажері',
+      'махи на середню дельту у тренажері',
+      'тренажер для середньої дельти',
+    ],
     'flat-dumbbell-fly': [
       'розведення гантелей лежачи',
       'розведення гантелей на горизонтальній лаві',
@@ -257,6 +264,11 @@ export default {
     ],
   },
   equipment: {
+    'lateral-raise-machine': [
+      'підйом рук убік у тренажері',
+      'розведення рук у тренажері для плечей',
+      'махи в боки у тренажері',
+    ],
     'parallel-dip-bars': [
       'віджимання на брусах без допомоги',
       'віджимань на брусах',

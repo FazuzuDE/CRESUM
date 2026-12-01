@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-lateral-raise': '坐姿器械側平舉',
+  'catalog.equipment.lateral-raise-machine': '側平舉訓練機',
   'catalog.exercise.flat-dumbbell-fly': '平板啞鈴飛鳥',
   'catalog.exercise.parallel-bar-dip': '雙槓臂屈伸',
   'catalog.equipment.parallel-dip-bars': '雙槓訓練架',

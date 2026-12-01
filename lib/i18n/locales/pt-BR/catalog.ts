@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.machine-lateral-raise':
+    'Elevação lateral sentado na máquina',
+  'catalog.equipment.lateral-raise-machine': 'Máquina de elevação lateral',
   'catalog.exercise.flat-dumbbell-fly': 'Crucifixo reto com halteres',
   'catalog.exercise.parallel-bar-dip': 'Mergulho nas barras paralelas',
   'catalog.equipment.parallel-dip-bars': 'Barras paralelas para mergulho',

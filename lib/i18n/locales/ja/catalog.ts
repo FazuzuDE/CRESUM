@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-lateral-raise': 'シーテッド・マシンラテラルレイズ',
+  'catalog.equipment.lateral-raise-machine': 'ラテラルレイズマシン',
   'catalog.exercise.flat-dumbbell-fly': 'フラットベンチ・ダンベルフライ',
   'catalog.exercise.parallel-bar-dip': '平行棒ディップス',
   'catalog.equipment.parallel-dip-bars': 'ディップス用平行棒',

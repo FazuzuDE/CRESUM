@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'machine-lateral-raise': [
+      'లాటరల్ రైజ్ మెషిన్',
+      'మెషీన్ లేటరల్ రైజ్',
+      'మెషీన్ సైడ్ రైజ్',
+      'సైడ్ డెల్ట్ మెషిన్',
+      'కూర్చుని సైడ్ రైజ్',
+    ],
     'flat-dumbbell-fly': [
       'ఫ్లాట్ డంబెల్ ఫ్లై',
       'డంబెల్ ఛాతీ ఫ్లై',
@@ -389,6 +396,7 @@ export default {
     ],
   },
   equipment: {
+    'lateral-raise-machine': ['లాటరల్ రైజ్ మెషిన్', 'మెషీన్ లేటరల్ రైజ్', 'మెషీన్ సైడ్ రైజ్'],
     'parallel-dip-bars': ['సమాంతర బార్లపై డిప్', 'ప్యారలల్ బార్ డిప్స్', 'సహాయం లేని డిప్స్'],
     'hip-thrust-machine': ['హిప్ థ్రస్ట్ మెషిన్', 'యంత్రంతో హిప్ థ్రస్ట్', 'మెషీన్ గ్లూట్ బ్రిడ్జ్'],
     barbell: ['బరువు రాడ్', 'baruvu rod'],

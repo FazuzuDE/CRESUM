@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'machine-lateral-raise': [
+      'sidolyft maskin',
+      'sidolyft i maskinen',
+      'sittande lateral raise maskin',
+      'maskin för utsida axlar',
+      'axellyft åt sidan i maskin',
+    ],
     'flat-dumbbell-fly': [
       'hantelfly på plan bänk',
       'liggande hantelflyes',
@@ -296,6 +303,11 @@ export default {
     ],
   },
   equipment: {
+    'lateral-raise-machine': [
+      'sidolyft maskin',
+      'sidolyft i maskinen',
+      'sittande lateral raise maskin',
+    ],
     'parallel-dip-bars': [
       'dips i räcke',
       'dips utan assistans',

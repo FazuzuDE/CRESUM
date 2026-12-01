@@ -232,6 +232,7 @@ describe('exercise asset specifications', () => {
             'standing-dual-cable-reverse-fly',
             'hanging-straight-leg-raise',
             'incline-barbell-bench-press',
+            'machine-lateral-raise',
             'flat-dumbbell-fly',
             'parallel-bar-dip',
             'machine-hip-thrust',

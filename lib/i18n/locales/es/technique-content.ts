@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-lateral-raise.scope':
+    'Elevaciones laterales sentado en máquina',
+  'guide.machine-lateral-raise.setup.0':
+    'Ajusta el asiento para alinear los hombros con los ejes. Siéntate erguido, apoya los pies y coloca el exterior de los antebrazos contra las almohadillas cerca de los codos.',
+  'guide.machine-lateral-raise.movement.0':
+    'Eleva ambos codos hacia los lados hasta casi la altura de los hombros. Agarra sin tensión y no encojas los hombros.',
+  'guide.machine-lateral-raise.checks.0': 'Baja lentamente las almohadillas.',
+  'guide.machine-lateral-raise.mistakes.0':
+    'No te inclines hacia atrás ni dejes golpear las placas.',
   'guide.flat-dumbbell-fly.scope': 'Aperturas con mancuernas en banco plano',
   'guide.flat-dumbbell-fly.setup.0':
     'Túmbate en un banco plano, con los pies firmes y la cabeza, espalda alta y cadera apoyadas. Sostén las mancuernas sobre el pecho, con las palmas enfrentadas y los codos un poco flexionados.',

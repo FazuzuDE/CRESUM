@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'machine-lateral-raise': {
+    scope: 'Seitheben sitzend an der Maschine',
+    setup: [
+      'Stell die Sitzhöhe so ein, dass die Schultergelenke auf Höhe der Drehachsen liegen. Setz dich aufrecht hin, stell die Füße auf und leg die Außenseiten der Unterarme nahe den Ellenbogen an die Polster.',
+    ],
+    movement: [
+      'Heb beide Ellenbogen seitlich bis etwa auf Schulterhöhe. Greif locker und zieh die Schultern nicht nach oben.',
+    ],
+    checks: ['Führe die Polster langsam zurück.'],
+    mistakes: [
+      'Lehn dich nicht zurück und lass den Gewichtsblock nicht aufschlagen.',
+    ],
+  },
   'flat-dumbbell-fly': {
     scope: 'Fliegende mit Kurzhanteln auf der Flachbank',
     setup: [

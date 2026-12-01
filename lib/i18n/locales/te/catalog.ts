@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-lateral-raise': 'కూర్చుని మెషీన్ లాటరల్ రైజ్',
+  'catalog.equipment.lateral-raise-machine': 'లాటరల్ రైజ్ యంత్రం',
   'catalog.exercise.flat-dumbbell-fly': 'ఫ్లాట్ బెంచ్ డంబెల్ ఫ్లై',
   'catalog.exercise.parallel-bar-dip': 'సమాంతర బార్లపై డిప్స్',
   'catalog.equipment.parallel-dip-bars': 'డిప్స్ కోసం సమాంతర బార్లు',

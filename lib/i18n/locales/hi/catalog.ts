@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-lateral-raise': 'बैठकर मशीन पर लैटरल रेज़',
+  'catalog.equipment.lateral-raise-machine': 'लैटरल रेज़ मशीन',
   'catalog.exercise.flat-dumbbell-fly': 'फ्लैट बेंच डंबल फ्लाई',
   'catalog.exercise.parallel-bar-dip': 'पैरेलल बार डिप्स',
   'catalog.equipment.parallel-dip-bars': 'डिप्स के लिए पैरेलल बार',

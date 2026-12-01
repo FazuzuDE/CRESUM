@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-lateral-raise': '시티드 머신 레터럴 레이즈',
+  'catalog.equipment.lateral-raise-machine': '레터럴 레이즈 머신',
   'catalog.exercise.flat-dumbbell-fly': '플랫 벤치 덤벨 플라이',
   'catalog.exercise.parallel-bar-dip': '평행봉 딥스',
   'catalog.equipment.parallel-dip-bars': '딥스용 평행봉',

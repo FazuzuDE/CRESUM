@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'machine-lateral-raise': [
+      'lateral raise machine',
+      'zittende lateral raises machine',
+      'zijwaarts heffen op de machine',
+      'machine voor zijschouders',
+      'machine side raise zittend',
+    ],
     'flat-dumbbell-fly': [
       'dumbbell flyes op vlakke bank',
       'dumbbell flies plat',
@@ -262,6 +269,11 @@ export default {
     ],
   },
   equipment: {
+    'lateral-raise-machine': [
+      'lateral raise machine',
+      'zittende lateral raises machine',
+      'zijwaarts heffen op de machine',
+    ],
     'parallel-dip-bars': [
       'dip aan parallelle stangen',
       'dips zonder hulp',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-lateral-raise': 'بیٹھ کر مشین پر لیٹرل ریز',
+  'catalog.equipment.lateral-raise-machine': 'لیٹرل ریز کی مشین',
   'catalog.exercise.flat-dumbbell-fly': 'فلیٹ بینچ پر ڈمبل فلائی',
   'catalog.exercise.parallel-bar-dip': 'متوازی سلاخوں پر ڈپس',
   'catalog.equipment.parallel-dip-bars': 'متوازی ڈِپ سلاخیں',

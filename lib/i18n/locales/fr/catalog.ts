@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.machine-lateral-raise':
+    'Élévations latérales assis à la machine',
+  'catalog.equipment.lateral-raise-machine': 'Machine à élévations latérales',
   'catalog.exercise.flat-dumbbell-fly': 'Écarté couché avec haltères',
   'catalog.exercise.parallel-bar-dip': 'Dips aux barres parallèles',
   'catalog.equipment.parallel-dip-bars': 'Barres parallèles de dips',

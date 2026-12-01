@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-lateral-raise': 'Lateral Raise Duduk dengan Mesin',
+  'catalog.equipment.lateral-raise-machine': 'Mesin lateral raise',
   'catalog.exercise.flat-dumbbell-fly': 'Dumbbell Fly di Bangku Datar',
   'catalog.exercise.parallel-bar-dip': 'Dip pada Palang Paralel',
   'catalog.equipment.parallel-dip-bars': 'Palang paralel untuk dip',

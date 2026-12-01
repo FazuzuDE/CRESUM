@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'machine-lateral-raise': [
+      '器械側平舉',
+      '坐姿側平舉機',
+      '側平舉練肩器械',
+      '中束側平舉機',
+      '雙臂器械側平舉',
+    ],
     'flat-dumbbell-fly': [
       '平板啞鈴飛鳥練胸',
       '平凳啞鈴飛鳥',
@@ -150,6 +157,7 @@ export default {
     'lying-barbell-triceps-extension': ['躺姿槓鈴三頭伸展', '槓鈴碎顱者'],
   },
   equipment: {
+    'lateral-raise-machine': ['器械側平舉', '坐姿側平舉機', '側平舉練肩器械'],
     'parallel-dip-bars': ['雙槓撐體', '雙槓臂屈伸無輔助', '自重雙槓臂屈伸'],
     'hip-thrust-machine': ['臀推機', '器械髖推', '臀推器械'],
     barbell: ['直槓', '奧林匹克槓'],

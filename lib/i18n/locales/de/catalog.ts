@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-lateral-raise': 'Seitheben sitzend an der Maschine',
+  'catalog.equipment.lateral-raise-machine': 'Seithebemaschine',
   'catalog.exercise.flat-dumbbell-fly':
     'Fliegende mit Kurzhanteln auf der Flachbank',
   'catalog.exercise.parallel-bar-dip': 'Dips am Barren',

@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.machine-lateral-raise':
+    'Розведення рук убік сидячи в тренажері',
+  'catalog.equipment.lateral-raise-machine': 'Тренажер для підйому рук убік',
   'catalog.exercise.flat-dumbbell-fly':
     'Розведення гантелей лежачи на рівній лаві',
   'catalog.exercise.parallel-bar-dip': 'Віджимання на брусах',

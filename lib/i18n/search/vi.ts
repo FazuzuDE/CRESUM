@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'machine-lateral-raise': [
+      'máy lateral raise',
+      'ngồi nâng vai ngang bằng máy',
+      'tập vai giữa bằng máy',
+      'dang tay ngang bằng máy',
+      'lateral raise vai giữa bằng máy',
+    ],
     'flat-dumbbell-fly': [
       'fly tạ đơn ghế phẳng',
       'banh ngực tạ đơn ghế phẳng',
@@ -340,6 +347,11 @@ export default {
     ],
   },
   equipment: {
+    'lateral-raise-machine': [
+      'máy lateral raise',
+      'ngồi nâng vai ngang bằng máy',
+      'tập vai giữa bằng máy',
+    ],
     'parallel-dip-bars': ['chống xà kép', 'dip xà kép', 'dips xà kép'],
     'hip-thrust-machine': [
       'máy hip thrust',

@@ -1,4 +1,12 @@
 export default {
+  'guide.machine-lateral-raise.scope': 'Siddende sideløft i maskine',
+  'guide.machine-lateral-raise.setup.0':
+    'Indstil sædet, så skuldrene er på højde med maskinens drejepunkter. Sid oprejst med fødderne i gulvet og ydersiden af underarmene mod puderne tæt ved albuerne.',
+  'guide.machine-lateral-raise.movement.0':
+    'Løft begge albuer ud til siden til næsten skulderhøjde. Hold grebet afslappet, og træk ikke skuldrene op.',
+  'guide.machine-lateral-raise.checks.0': 'Sænk puderne langsomt.',
+  'guide.machine-lateral-raise.mistakes.0':
+    'Læn dig ikke bagud, og lad ikke vægtene slå sammen.',
   'guide.flat-dumbbell-fly.scope': 'Flyes med håndvægte på flad bænk',
   'guide.flat-dumbbell-fly.setup.0':
     'Læg dig på en flad bænk med fødderne i gulvet og hoved, øvre ryg og balder støttet. Hold håndvægtene over brystet med håndfladerne mod hinanden og let bøjede albuer.',

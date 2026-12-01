@@ -1,4 +1,12 @@
 export default {
+  'guide.machine-lateral-raise.scope': 'Sittande sidolyft i maskin',
+  'guide.machine-lateral-raise.setup.0':
+    'Ställ sätet så att axlarna är i höjd med maskinens ledaxlar. Sitt upprätt med fötterna stadigt och vila underarmarnas utsidor mot dynorna nära armbågarna.',
+  'guide.machine-lateral-raise.movement.0':
+    'Lyft båda armbågarna åt sidan till nästan axelhöjd. Håll greppet lätt och undvik att dra upp axlarna.',
+  'guide.machine-lateral-raise.checks.0': 'Sänk dynorna långsamt.',
+  'guide.machine-lateral-raise.mistakes.0':
+    'Luta dig inte bakåt och låt inte vikterna slå ihop.',
   'guide.flat-dumbbell-fly.scope': 'Hantelflyes på plan bänk',
   'guide.flat-dumbbell-fly.setup.0':
     'Ligg på en plan bänk med fötterna stadigt i golvet och huvud, övre rygg och säte mot bänken. Håll hantlarna över bröstet med handflatorna mot varandra och armbågarna lätt böjda.',

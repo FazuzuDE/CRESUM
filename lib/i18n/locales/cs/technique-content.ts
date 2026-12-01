@@ -1,4 +1,12 @@
 export default {
+  'guide.machine-lateral-raise.scope': 'Upažování vsedě na stroji',
+  'guide.machine-lateral-raise.setup.0':
+    'Nastav sedadlo tak, aby ramenní klouby byly v úrovni os stroje. Seď vzpřímeně, opři chodidla o zem a vnější stranu předloktí u loktů o podložky.',
+  'guide.machine-lateral-raise.movement.0':
+    'Zvedni oba lokty do stran skoro do úrovně ramen. Drž madla lehce a nekrč ramena.',
+  'guide.machine-lateral-raise.checks.0': 'Spouštěj podložky pomalu.',
+  'guide.machine-lateral-raise.mistakes.0':
+    'Nezakláněj se a nenechávej závaží narazit.',
   'guide.flat-dumbbell-fly.scope': 'Rozpažování s jednoručkami na rovné lavici',
   'guide.flat-dumbbell-fly.setup.0':
     'Lehni si na rovnou lavici, chodidla polož na zem a opři hlavu, horní záda a hýždě. Činky drž nad hrudníkem dlaněmi k sobě a s mírně pokrčenými lokty.',

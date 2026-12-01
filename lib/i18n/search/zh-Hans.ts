@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'machine-lateral-raise': [
+      '器械侧平举',
+      '坐姿侧平举机',
+      '侧平举练肩器械',
+      '中束侧平举机',
+      '双臂器械侧平举',
+    ],
     'flat-dumbbell-fly': [
       '平板哑铃飞鸟练胸',
       '平凳哑铃飞鸟',
@@ -142,6 +149,7 @@ export default {
     'lying-barbell-triceps-extension': ['杠铃碎颅者', '杠铃仰卧三头伸展'],
   },
   equipment: {
+    'lateral-raise-machine': ['器械侧平举', '坐姿侧平举机', '侧平举练肩器械'],
     'parallel-dip-bars': ['双杠撑体', '双杠臂屈伸无辅助', '自重双杠臂屈伸'],
     'hip-thrust-machine': ['臀推机', '器械髋推', '臀推器械'],
     barbell: ['直杠', '奥杆'],

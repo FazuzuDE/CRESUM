@@ -59,9 +59,11 @@ export function defaultExerciseEquipment(exerciseId: string): string[] {
   const exercise = findExercise(exerciseId);
   if (!exercise) return [];
   // The generic tag remains searchable; the illustrated machine is the default.
-  const equipment = exercise.equipment.includes('hip-thrust-machine')
-    ? exercise.equipment.filter((id) => id !== 'machine')
-    : exercise.equipment;
+  const equipment =
+    exercise.equipment.includes('hip-thrust-machine') ||
+    exercise.equipment.includes('lateral-raise-machine')
+      ? exercise.equipment.filter((id) => id !== 'machine')
+      : exercise.equipment;
   const attachment =
     getCatalogVariant(exercise.id)?.attachmentType?.id ??
     illustratedAttachments.get(exercise.id);

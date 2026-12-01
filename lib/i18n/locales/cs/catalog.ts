@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-lateral-raise': 'Upažování vsedě na stroji',
+  'catalog.equipment.lateral-raise-machine': 'Stroj na upažování',
   'catalog.exercise.flat-dumbbell-fly':
     'Rozpažování s jednoručkami na rovné lavici',
   'catalog.exercise.parallel-bar-dip': 'Kliky na bradlech',

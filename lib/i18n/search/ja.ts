@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'machine-lateral-raise': [
+      'ラテラルレイズマシン',
+      'マシンラテラルレイズ',
+      '座ってマシンサイドレイズ',
+      'サイドレイズマシン',
+      '三角筋中部マシン',
+    ],
     'flat-dumbbell-fly': [
       'フラットダンベルフライ',
       'ダンベルフライ平ベンチ',
@@ -271,6 +278,11 @@ export default {
     ],
   },
   equipment: {
+    'lateral-raise-machine': [
+      'ラテラルレイズマシン',
+      'マシンラテラルレイズ',
+      '座ってマシンサイドレイズ',
+    ],
     'parallel-dip-bars': [
       'パラレルバーディップス',
       '平行棒でディップ',

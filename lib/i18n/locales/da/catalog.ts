@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-lateral-raise': 'Siddende sideløft i maskine',
+  'catalog.equipment.lateral-raise-machine': 'Sideløftsmaskine',
   'catalog.exercise.flat-dumbbell-fly': 'Flyes med håndvægte på flad bænk',
   'catalog.exercise.parallel-bar-dip': 'Dips på parallelle stænger',
   'catalog.equipment.parallel-dip-bars': 'Parallelle dipstænger',

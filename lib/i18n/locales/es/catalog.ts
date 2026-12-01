@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.machine-lateral-raise':
+    'Elevaciones laterales sentado en máquina',
+  'catalog.equipment.lateral-raise-machine': 'Máquina de elevaciones laterales',
   'catalog.exercise.flat-dumbbell-fly':
     'Aperturas con mancuernas en banco plano',
   'catalog.exercise.parallel-bar-dip': 'Fondos en barras paralelas',

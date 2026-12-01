@@ -1,4 +1,8 @@
 export default {
+  'catalog.exercise.machine-lateral-raise':
+    'Unoszenie ramion bokiem siedząc na maszynie',
+  'catalog.equipment.lateral-raise-machine':
+    'Maszyna do unoszenia ramion bokiem',
   'catalog.exercise.flat-dumbbell-fly':
     'Rozpiętki z hantlami na ławce poziomej',
   'catalog.exercise.parallel-bar-dip': 'Pompki na poręczach',

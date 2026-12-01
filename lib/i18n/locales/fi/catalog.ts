@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-lateral-raise': 'Istuva sivuvipunosto laitteessa',
+  'catalog.equipment.lateral-raise-machine': 'Sivuvipunostolaite',
   'catalog.exercise.flat-dumbbell-fly': 'Vipunosto käsipainoilla tasapenkillä',
   'catalog.exercise.parallel-bar-dip': 'Dippi nojapuilla',
   'catalog.equipment.parallel-dip-bars': 'Dippinojapuut',

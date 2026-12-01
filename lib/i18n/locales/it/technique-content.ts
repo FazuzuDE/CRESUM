@@ -1,4 +1,14 @@
 export default {
+  'guide.machine-lateral-raise.scope':
+    'Alzate laterali da seduto alla macchina',
+  'guide.machine-lateral-raise.setup.0':
+    'Regola il sedile in modo che le spalle siano allineate agli assi. Siediti con il busto eretto e i piedi a terra, appoggiando il lato esterno degli avambracci vicino ai gomiti sui cuscinetti.',
+  'guide.machine-lateral-raise.movement.0':
+    'Solleva entrambi i gomiti ai lati fin quasi all’altezza delle spalle. Tieni la presa morbida e non alzare le spalle.',
+  'guide.machine-lateral-raise.checks.0':
+    'Riporta lentamente i cuscinetti ai lati.',
+  'guide.machine-lateral-raise.mistakes.0':
+    'Non inclinarti indietro e non lasciar ricadere il pacco pesi.',
   'guide.flat-dumbbell-fly.scope': 'Croci con manubri su panca piana',
   'guide.flat-dumbbell-fly.setup.0':
     'Sdraiati sulla panca piana. Piedi a terra, testa, parte alta della schiena e bacino in appoggio. Tieni i manubri sopra il petto, palmi uno di fronte all’altro e gomiti leggermente piegati.',
