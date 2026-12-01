@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'flat-dumbbell-fly': [
+      'rozpažování jednoruček vleže',
+      'rozpažky s jednoručkami',
+      'rozpažky na rovné',
+      'rozpažování s jednoručkami vleže',
+      'rozpažování na rovné lavici',
+    ],
     'parallel-bar-dip': [
       'klik na bradlech',
       'kliků na bradlech',

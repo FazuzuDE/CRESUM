@@ -1,5 +1,16 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'flat-dumbbell-fly': {
+    scope: 'Fliegende mit Kurzhanteln auf der Flachbank',
+    setup: [
+      'Leg dich auf die Flachbank. Stell die Füße fest auf; Kopf, oberer Rücken und Gesäß bleiben auf der Bank. Halte die Hanteln über der Brust, Handflächen zueinander und Ellenbogen leicht gebeugt.',
+    ],
+    movement: [
+      'Öffne die Arme in einem weiten Bogen bis etwa auf Brusthöhe. Halte den Ellenbogenwinkel und die Handgelenke stabil.',
+    ],
+    checks: ['Führe die Arme in demselben Bogen über der Brust zusammen.'],
+    mistakes: ['Senke nicht tiefer als angenehm und mach daraus kein Drücken.'],
+  },
   'parallel-bar-dip': {
     scope: 'Dips am Barren',
     setup: [

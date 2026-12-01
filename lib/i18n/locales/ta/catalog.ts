@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.flat-dumbbell-fly': 'சம பெஞ்சில் டம்பல் ஃப்ளை',
   'catalog.exercise.parallel-bar-dip': 'இணைக் கம்பிகளில் டிப்ஸ்',
   'catalog.equipment.parallel-dip-bars': 'டிப்ஸுக்கான இணைக் கம்பிகள்',
   'catalog.exercise.machine-hip-thrust': 'இயந்திர ஹிப் த்ரஸ்ட்',

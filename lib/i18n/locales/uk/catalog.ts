@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.flat-dumbbell-fly':
+    'Розведення гантелей лежачи на рівній лаві',
   'catalog.exercise.parallel-bar-dip': 'Віджимання на брусах',
   'catalog.equipment.parallel-dip-bars': 'Паралельні бруси',
   'catalog.exercise.machine-hip-thrust': 'Сідничний міст у тренажері',

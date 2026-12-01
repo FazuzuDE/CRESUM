@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.flat-dumbbell-fly': 'フラットベンチ・ダンベルフライ',
   'catalog.exercise.parallel-bar-dip': '平行棒ディップス',
   'catalog.equipment.parallel-dip-bars': 'ディップス用平行棒',
   'catalog.exercise.machine-hip-thrust': 'マシン・ヒップスラスト',

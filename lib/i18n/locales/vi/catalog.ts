@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.flat-dumbbell-fly': 'Dang tay với tạ đơn trên ghế phẳng',
   'catalog.exercise.parallel-bar-dip': 'Chống đẩy trên xà kép',
   'catalog.equipment.parallel-dip-bars': 'Xà kép tập dip',
   'catalog.exercise.machine-hip-thrust': 'Đẩy hông bằng máy',

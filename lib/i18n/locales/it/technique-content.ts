@@ -1,4 +1,12 @@
 export default {
+  'guide.flat-dumbbell-fly.scope': 'Croci con manubri su panca piana',
+  'guide.flat-dumbbell-fly.setup.0':
+    'Sdraiati sulla panca piana. Piedi a terra, testa, parte alta della schiena e bacino in appoggio. Tieni i manubri sopra il petto, palmi uno di fronte all’altro e gomiti leggermente piegati.',
+  'guide.flat-dumbbell-fly.movement.0':
+    'Apri le braccia con un arco ampio fino all’altezza del petto o poco più su. Mantieni fermi l’angolo dei gomiti e i polsi.',
+  'guide.flat-dumbbell-fly.checks.0': 'Richiudi seguendo lo stesso arco.',
+  'guide.flat-dumbbell-fly.mistakes.0':
+    'Non scendere oltre un allungamento comodo e non trasformare le croci in distensioni.',
   'guide.parallel-bar-dip.scope': 'Dip alle parallele',
   'guide.parallel-bar-dip.setup.0':
     'Afferra entrambe le barre con la presa chiusa. Sostieniti a braccia distese, con le spalle lontane dalle orecchie e i piedi sollevati.',

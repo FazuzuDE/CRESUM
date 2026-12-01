@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.flat-dumbbell-fly':
+    'Aperturas con mancuernas en banco plano',
   'catalog.exercise.parallel-bar-dip': 'Fondos en barras paralelas',
   'catalog.equipment.parallel-dip-bars': 'Barras paralelas para fondos',
   'catalog.exercise.machine-hip-thrust': 'Hip thrust en máquina',

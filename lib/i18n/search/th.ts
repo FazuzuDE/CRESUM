@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'flat-dumbbell-fly': [
+      'ดัมเบลฟลายม้าราบ',
+      'ดัมเบลฟลายอก',
+      'นอนกางแขนด้วยดัมเบล',
+      'ดัมเบลฟลายเบนช์ราบ',
+      'ดัมเบลฟลายบนเบนช์แบน',
+    ],
     'parallel-bar-dip': [
       'ดิปบาร์คู่',
       'ดิพบนบาร์คู่',

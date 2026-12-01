@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.flat-dumbbell-fly':
+    'Rozpiętki z hantlami na ławce poziomej',
   'catalog.exercise.parallel-bar-dip': 'Pompki na poręczach',
   'catalog.equipment.parallel-dip-bars': 'Poręcze równoległe do dipów',
   'catalog.exercise.machine-hip-thrust': 'Hip thrust na maszynie',

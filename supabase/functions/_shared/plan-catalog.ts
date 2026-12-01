@@ -29,6 +29,7 @@ export default {
   'incline-dumbbell-press': 'incline-dumbbell-press',
   'dumbbell-bench-press': 'dumbbell-bench-press',
   'machine-chest-press': 'machine-chest-press',
+  'flat-dumbbell-fly': 'flat-dumbbell-fly',
   'cable-chest-fly': 'cable-chest-fly',
   'pec-deck-fly': 'pec-deck-fly',
   'push-up': 'push-up',

@@ -1,4 +1,12 @@
 export default {
+  'guide.flat-dumbbell-fly.scope': '平板啞鈴飛鳥',
+  'guide.flat-dumbbell-fly.setup.0':
+    '仰臥在平凳上，雙腳踩地，頭部、上背和臀部貼凳。雙手將啞鈴舉在胸上方，掌心相對，手肘略彎。',
+  'guide.flat-dumbbell-fly.movement.0':
+    '沿大弧線打開手臂，直到胸部高度或稍高。維持手肘角度與手腕穩定。',
+  'guide.flat-dumbbell-fly.checks.0': '沿原來的弧線在胸上方合攏手臂。',
+  'guide.flat-dumbbell-fly.mistakes.0':
+    '不要低於舒適的伸展範圍，也不要變成臥推。',
   'guide.parallel-bar-dip.scope': '雙槓臂屈伸',
   'guide.parallel-bar-dip.setup.0':
     '雙手握緊雙槓。伸直手臂支撐身體，肩膀遠離耳朵，雙腳離地。',

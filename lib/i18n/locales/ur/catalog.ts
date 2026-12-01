@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.flat-dumbbell-fly': 'فلیٹ بینچ پر ڈمبل فلائی',
   'catalog.exercise.parallel-bar-dip': 'متوازی سلاخوں پر ڈپس',
   'catalog.equipment.parallel-dip-bars': 'متوازی ڈِپ سلاخیں',
   'catalog.exercise.machine-hip-thrust': 'مشین پر ہپ تھرسٹ',

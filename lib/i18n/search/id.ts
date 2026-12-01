@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'flat-dumbbell-fly': [
+      'dumbbell flyes bangku datar',
+      'fly dada dengan dumbbell',
+      'dumbbell fly tiduran',
+      'flat dumbbell fly bangku',
+      'dumbbell fly bangku rata',
+    ],
     'parallel-bar-dip': [
       'dips palang paralel',
       'dip tanpa bantuan',

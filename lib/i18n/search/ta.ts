@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'flat-dumbbell-fly': [
+      'ஃபிளாட் பெஞ்ச் டம்பல் ஃப்ளை',
+      'படுத்தபடி டம்பல் ஃப்ளை',
+      'டம்பல் செஸ்ட் ஃப்ளை',
+      'சம பெஞ்ச் டம்பல் ஃப்ளை',
+      'டம்பல் ஃபிளை சம பெஞ்சில்',
+    ],
     'parallel-bar-dip': [
       'இணைக் கம்பி டிப்',
       'பேரலல் பார் டிப்ஸ்',

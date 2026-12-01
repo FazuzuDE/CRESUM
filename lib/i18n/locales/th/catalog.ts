@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.flat-dumbbell-fly': 'ดัมเบลฟลายบนม้านั่งราบ',
   'catalog.exercise.parallel-bar-dip': 'ดิปบนบาร์คู่',
   'catalog.equipment.parallel-dip-bars': 'บาร์คู่สำหรับดิป',
   'catalog.exercise.machine-hip-thrust': 'ฮิปทรัสต์ด้วยเครื่อง',

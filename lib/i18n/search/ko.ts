@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'flat-dumbbell-fly': [
+      '플랫 덤벨 플라이',
+      '평벤치 덤벨 플라이',
+      '덤벨 체스트 플라이',
+      '누워서 덤벨 플라이',
+      '덤벨 플라이 평벤치',
+    ],
     'parallel-bar-dip': [
       '평행봉 딥',
       '평행봉에서 딥스',

@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.flat-dumbbell-fly': 'फ्लैट बेंच डंबल फ्लाई',
   'catalog.exercise.parallel-bar-dip': 'पैरेलल बार डिप्स',
   'catalog.equipment.parallel-dip-bars': 'डिप्स के लिए पैरेलल बार',
   'catalog.exercise.machine-hip-thrust': 'मशीन पर हिप थ्रस्ट',

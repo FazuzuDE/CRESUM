@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'flat-dumbbell-fly': [
+      'crucifixos retos com halteres',
+      'crucifixo reto',
+      'crucifixo com halteres no banco reto',
+      'abertura com halteres no banco reto',
+      'fly com halteres no banco reto',
+    ],
     'parallel-bar-dip': [
       'mergulhos nas paralelas',
       'mergulho sem assistência',

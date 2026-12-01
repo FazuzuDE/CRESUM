@@ -1,4 +1,13 @@
 export default {
+  'guide.flat-dumbbell-fly.scope': 'Rozpiętki z hantlami na ławce poziomej',
+  'guide.flat-dumbbell-fly.setup.0':
+    'Połóż się na płaskiej ławce. Stopy oprzyj o podłogę, a głowę, górę pleców i pośladki o ławkę. Uniesione hantle trzymaj nad klatką, wnętrzami dłoni do siebie i z lekko zgiętymi łokciami.',
+  'guide.flat-dumbbell-fly.movement.0':
+    'Rozłóż ręce szerokim łukiem do wysokości klatki lub nieco wyżej. Nie zmieniaj kąta w łokciach i utrzymuj nadgarstki stabilnie.',
+  'guide.flat-dumbbell-fly.checks.0':
+    'Zamknij ruch tym samym łukiem nad klatką.',
+  'guide.flat-dumbbell-fly.mistakes.0':
+    'Nie schodź niżej niż pozwala komfortowe rozciągnięcie i nie zamieniaj ruchu w wyciskanie.',
   'guide.parallel-bar-dip.scope': 'Pompki na poręczach',
   'guide.parallel-bar-dip.setup.0':
     'Chwyć obie poręcze pełnym chwytem. Podeprzyj się na prostych rękach z barkami z dala od uszu i stopami nad podłogą.',

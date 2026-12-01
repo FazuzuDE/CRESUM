@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'flat-dumbbell-fly': [
+      'apertura con mancuernas en banco plano',
+      'aperturas planas',
+      'aperturas de pecho con mancuernas',
+      'fly con mancuernas en banco plano',
+      'vuelos de pecho en banco plano',
+    ],
     'parallel-bar-dip': [
       'fondo en paralelas',
       'fondos en paralelas',

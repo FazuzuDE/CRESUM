@@ -188,3 +188,13 @@ frame. Chest and triceps drive the press, with anterior deltoid assistance.
 Treat roughly 90° elbow flexion as a reference, not a required depth.
 
 Reference: [ACE-supported chest exercise testing and dip instructions](https://www.acefitness.org/certifiednewsarticle/2884/ace-sponsored-research-top-3-most-effective-chest-exercises/).
+
+## Flat dumbbell fly
+
+This flat-bench fly is not a press, inclined fly, cable crossover or pec deck.
+Both feet are planted; head, upper back and hips remain supported. Use
+stable wrists and a slight constant elbow bend. Move the weights in a wide
+arc at chest level and reverse the arc before an uncomfortable stretch.
+The approved map uses chest as primary and anterior deltoids as secondary.
+
+Reference: [ACE Lying Chest Fly](https://www.acefitness.org/resources/everyone/exercise-library/21/lying-chest-fly/).

@@ -1,4 +1,13 @@
 export default {
+  'guide.flat-dumbbell-fly.scope': 'Dumbbell fly op een vlakke bank',
+  'guide.flat-dumbbell-fly.setup.0':
+    'Ga op een vlakke bank liggen met je voeten op de vloer en je hoofd, bovenrug en billen ondersteund. Houd de dumbbells boven je borst met je handpalmen naar elkaar en je ellebogen licht gebogen.',
+  'guide.flat-dumbbell-fly.movement.0':
+    'Open je armen in een wijde boog tot borsthoogte of iets daarboven. Houd je ellebooghoek en polsen stabiel.',
+  'guide.flat-dumbbell-fly.checks.0':
+    'Breng je armen in dezelfde boog terug boven je borst.',
+  'guide.flat-dumbbell-fly.mistakes.0':
+    'Zak niet verder dan comfortabel en maak er geen press van.',
   'guide.parallel-bar-dip.scope': 'Dips aan parallelle stangen',
   'guide.parallel-bar-dip.setup.0':
     'Pak beide stangen stevig vast. Steun op gestrekte armen, houd je schouders weg van je oren en je voeten boven de vloer.',

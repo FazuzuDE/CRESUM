@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'flat-dumbbell-fly': [
+      'Fliegende Kurzhantel Flachbank',
+      'Kurzhantel-Flys flach',
+      'Kurzhantelfliegende',
+      'Fliegende mit KH',
+      'Kurzhantel Fliegende liegend',
+    ],
     'parallel-bar-dip': [
       'Barren Dips',
       'Dips ohne Unterstützung',

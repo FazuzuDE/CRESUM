@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.flat-dumbbell-fly': 'Vipunosto käsipainoilla tasapenkillä',
   'catalog.exercise.parallel-bar-dip': 'Dippi nojapuilla',
   'catalog.equipment.parallel-dip-bars': 'Dippinojapuut',
   'catalog.exercise.machine-hip-thrust': 'Lantionnosto laitteessa',

@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'flat-dumbbell-fly': [
+      'croce con manubri su panca piana',
+      'croci panca piana',
+      'aperture con manubri su panca piana',
+      'croci per il petto con manubri',
+      'fly con manubri su panca piana',
+    ],
     'parallel-bar-dip': [
       'dips alle parallele',
       'dip a corpo libero',

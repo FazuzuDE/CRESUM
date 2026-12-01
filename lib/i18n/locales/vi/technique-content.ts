@@ -1,4 +1,12 @@
 export default {
+  'guide.flat-dumbbell-fly.scope': 'Dang tay với tạ đơn trên ghế phẳng',
+  'guide.flat-dumbbell-fly.setup.0':
+    'Nằm trên ghế phẳng, đặt chân vững trên sàn và để đầu, lưng trên, hông tựa ghế. Giữ tạ trên ngực, lòng bàn tay hướng vào nhau và khuỷu gập nhẹ.',
+  'guide.flat-dumbbell-fly.movement.0':
+    'Mở tay theo cung rộng tới ngang ngực hoặc cao hơn một chút. Giữ nguyên góc khuỷu và ổn định cổ tay.',
+  'guide.flat-dumbbell-fly.checks.0': 'Khép tay theo cung cũ trên ngực.',
+  'guide.flat-dumbbell-fly.mistakes.0':
+    'Không hạ quá mức căng thoải mái và không biến động tác thành đẩy tạ.',
   'guide.parallel-bar-dip.scope': 'Chống đẩy trên xà kép',
   'guide.parallel-bar-dip.setup.0':
     'Nắm chắc cả hai thanh xà. Chống người trên tay thẳng, giữ vai xa tai và chân không chạm sàn.',

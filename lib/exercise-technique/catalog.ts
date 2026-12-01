@@ -183,6 +183,21 @@ export const techniqueCatalog = {
     ],
     sources: ['ace-188'],
   },
+  'flat-dumbbell-fly': {
+    revision: 1,
+    scope: 'Flat Dumbbell Fly',
+    setup: [
+      'Lie on a flat bench with feet planted and head, upper back and hips supported. Hold the dumbbells above your chest with palms facing and elbows slightly bent.',
+    ],
+    movement: [
+      'Open your arms in a wide arc to chest level or just above it. Keep the elbow angle and wrists steady.',
+    ],
+    checks: ['Close the arc back above your chest.'],
+    mistakes: [
+      'Avoid dropping the weights below a comfortable stretch or turning the movement into a press.',
+    ],
+    sources: ['ace-lying-chest-fly'],
+  },
   'cable-chest-fly': {
     revision: 1,
     scope: 'Standing cable fly; pulley angle depends on the selected setup.',

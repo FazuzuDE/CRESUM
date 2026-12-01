@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.flat-dumbbell-fly': 'ఫ్లాట్ బెంచ్ డంబెల్ ఫ్లై',
   'catalog.exercise.parallel-bar-dip': 'సమాంతర బార్లపై డిప్స్',
   'catalog.equipment.parallel-dip-bars': 'డిప్స్ కోసం సమాంతర బార్లు',
   'catalog.exercise.machine-hip-thrust': 'మెషీన్ హిప్ థ్రస్ట్',

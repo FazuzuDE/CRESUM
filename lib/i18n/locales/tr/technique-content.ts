@@ -1,4 +1,13 @@
 export default {
+  'guide.flat-dumbbell-fly.scope': 'Düz Sehpada Dambılla Açış',
+  'guide.flat-dumbbell-fly.setup.0':
+    'Düz sehpaya yat. Ayaklarını yere, başını, üst sırtını ve kalçanı sehpaya koy. Dambılları göğsünün üstünde avuç içleri karşılıklı, dirsekler hafif bükülü tut.',
+  'guide.flat-dumbbell-fly.movement.0':
+    'Kollarını geniş bir yay çizerek göğüs hizasına veya biraz üstüne aç. Dirsek açın ve bileklerin sabit kalsın.',
+  'guide.flat-dumbbell-fly.checks.0':
+    'Kollarını aynı yayla göğsünün üstünde birleştir.',
+  'guide.flat-dumbbell-fly.mistakes.0':
+    'Rahat esneme sınırını aşma ve hareketi prese çevirme.',
   'guide.parallel-bar-dip.scope': 'Paralel Barda Dips',
   'guide.parallel-bar-dip.setup.0':
     'İki barı tam kavra. Kolların düz ve ayakların havadayken omuzlarını kulaklarından uzak tut.',

@@ -1,4 +1,12 @@
 export default {
+  'guide.flat-dumbbell-fly.scope': 'Dumbbell Fly di Bangku Datar',
+  'guide.flat-dumbbell-fly.setup.0':
+    'Berbaring di bangku datar. Kaki di lantai; kepala, punggung atas dan pinggul bertumpu pada bangku. Tahan dumbbell di atas dada dengan telapak saling menghadap dan siku sedikit ditekuk.',
+  'guide.flat-dumbbell-fly.movement.0':
+    'Buka lengan membentuk busur lebar sampai setinggi dada atau sedikit lebih tinggi. Jaga sudut siku dan pergelangan tetap stabil.',
+  'guide.flat-dumbbell-fly.checks.0': 'Rapatkan lengan lewat busur yang sama.',
+  'guide.flat-dumbbell-fly.mistakes.0':
+    'Jangan turun melewati regangan yang nyaman atau mengubah gerakan menjadi press.',
   'guide.parallel-bar-dip.scope': 'Dip pada Palang Paralel',
   'guide.parallel-bar-dip.setup.0':
     'Genggam kedua palang erat-erat. Topang tubuh dengan lengan lurus, bahu jauh dari telinga dan kaki tidak menyentuh lantai.',

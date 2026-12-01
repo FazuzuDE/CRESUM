@@ -1,0 +1,78 @@
+{
+  "male": {
+    "start": {
+      "model": "male",
+      "phase": "start",
+      "artworkRevision": "flat-dumbbell-fly-r1",
+      "placementRevision": "flat-dumbbell-fly-wordmark-r1",
+      "sourceSha256": "71bb0d501bd8c649b80a37973c58ca3b0a8e0f53a7eeb3db709e75882075a69e",
+      "diptychSha256": "1120f1403b289638e41ff26597c06bcec8820979870e2952323a8f27eae4315e",
+      "matrixNormalized": [
+        0.000631868, -0.000358901, 0, 0.000631868, 0.547, 0.615
+      ],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "lower-rail-plaque-below-highlight",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "male",
+      "phase": "finish",
+      "artworkRevision": "flat-dumbbell-fly-r1",
+      "placementRevision": "flat-dumbbell-fly-wordmark-r1",
+      "sourceSha256": "c56c9e52b1d0441c132fe9f244afff9c1bcaf0a4d0cbd95b74e189179429b4d4",
+      "diptychSha256": "1120f1403b289638e41ff26597c06bcec8820979870e2952323a8f27eae4315e",
+      "matrixNormalized": [
+        0.000631868, -0.000358901, 0, 0.000631868, 0.547, 0.615
+      ],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "lower-rail-plaque-below-highlight",
+      "builtinWordmark": "cresum"
+    }
+  },
+  "female": {
+    "start": {
+      "model": "female",
+      "phase": "start",
+      "artworkRevision": "flat-dumbbell-fly-r1",
+      "placementRevision": "flat-dumbbell-fly-wordmark-r1",
+      "sourceSha256": "27acf07141e95de7a87f289d845858d29411f56f1c836a39520856957f6032bb",
+      "diptychSha256": "1c1ff462f230074f8dd366ba7d8a2fe8ca37e6cdef0357d4a430e0fba7170f8f",
+      "matrixNormalized": [
+        0.000631868, -0.000358901, 0, 0.000631868, 0.569, 0.603
+      ],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "lower-rail-plaque-below-highlight",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "female",
+      "phase": "finish",
+      "artworkRevision": "flat-dumbbell-fly-r1",
+      "placementRevision": "flat-dumbbell-fly-wordmark-r1",
+      "sourceSha256": "fe6f2ba7a5c5d4d3d941640828c9afdd33f5c58c6423d03b5874d4988f3fe248",
+      "diptychSha256": "1c1ff462f230074f8dd366ba7d8a2fe8ca37e6cdef0357d4a430e0fba7170f8f",
+      "matrixNormalized": [
+        0.000631868, -0.000358901, 0, 0.000631868, 0.569, 0.603
+      ],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "lower-rail-plaque-below-highlight",
+      "builtinWordmark": "cresum"
+    }
+  }
+}

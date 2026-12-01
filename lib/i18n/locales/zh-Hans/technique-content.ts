@@ -1,4 +1,12 @@
 export default {
+  'guide.flat-dumbbell-fly.scope': '平板哑铃飞鸟',
+  'guide.flat-dumbbell-fly.setup.0':
+    '仰卧在平凳上，双脚踩地，头、上背和臀部贴凳。双手将哑铃举在胸上方，掌心相对，肘部略弯。',
+  'guide.flat-dumbbell-fly.movement.0':
+    '沿大弧线打开手臂，直到胸部高度或略高。保持肘部角度和手腕稳定。',
+  'guide.flat-dumbbell-fly.checks.0': '沿原来的弧线在胸上方收拢双臂。',
+  'guide.flat-dumbbell-fly.mistakes.0':
+    '不要低于舒适的拉伸范围，也不要变成卧推。',
   'guide.parallel-bar-dip.scope': '双杠臂屈伸',
   'guide.parallel-bar-dip.setup.0':
     '双手握紧双杠。伸直手臂支撑身体，肩膀远离耳朵，双脚离地。',

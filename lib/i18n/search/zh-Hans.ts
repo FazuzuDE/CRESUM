@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'flat-dumbbell-fly': [
+      '平板哑铃飞鸟练胸',
+      '平凳哑铃飞鸟',
+      '仰卧哑铃飞鸟',
+      '平板飞鸟',
+      '哑铃夹胸平板',
+    ],
     'parallel-bar-dip': [
       '双杠撑体',
       '双杠臂屈伸无辅助',

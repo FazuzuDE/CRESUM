@@ -1,4 +1,12 @@
 export default {
+  'guide.flat-dumbbell-fly.scope': 'Aberturas com halteres no banco plano',
+  'guide.flat-dumbbell-fly.setup.0':
+    'Deita-te num banco plano com os pés no chão e a cabeça, parte superior das costas e bacia apoiadas. Segura os halteres sobre o peito, palmas frente a frente e cotovelos ligeiramente fletidos.',
+  'guide.flat-dumbbell-fly.movement.0':
+    'Abre os braços num arco amplo até à altura do peito ou um pouco acima. Mantém estáveis o ângulo dos cotovelos e os pulsos.',
+  'guide.flat-dumbbell-fly.checks.0': 'Fecha os braços pelo mesmo arco.',
+  'guide.flat-dumbbell-fly.mistakes.0':
+    'Não desças além de um alongamento confortável e não transformes a abertura num supino.',
   'guide.parallel-bar-dip.scope': 'Fundos nas barras paralelas',
   'guide.parallel-bar-dip.setup.0':
     'Agarra bem as duas barras. Apoia-te nos braços estendidos, com os ombros afastados das orelhas e os pés sem tocar no chão.',
