@@ -2610,5 +2610,13 @@
     "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'hammer-select-lateral-raise'/ObjectLiteralExpression",
     "kind": "bibliography",
     "reason": "Original citation title or publisher."
+  },
+  {
+    "file": "components/ExerciseArtworkWordmark.tsx",
+    "line": 62,
+    "text": "#d5d9dc",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:stroke/JsxAttributes",
+    "kind": "internal",
+    "reason": "Stable configuration key or vector color, never literal copy."
   }
 ]
