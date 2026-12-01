@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.rotary-torso': 'Sittende rotasjon av overkroppen',
+  'catalog.equipment.rotary-torso-machine': 'Maskin for overkroppsrotasjon',
   'catalog.exercise.seated-abdominal-crunch': 'Sittende magecrunch i apparat',
   'catalog.equipment.abdominal-crunch-machine': 'Magecrunchapparat',
   'catalog.exercise.glute-ham-raise': 'Glute-ham raise på GHD',

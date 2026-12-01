@@ -145,6 +145,10 @@ const seatedAbdominalCrunchPair = {
   start: require('../assets/exercises/seated-abdominal-crunch/start.webp'),
   finish: require('../assets/exercises/seated-abdominal-crunch/finish.webp'),
 };
+const rotaryTorsoPair = {
+  start: require('../assets/exercises/rotary-torso/start.webp'),
+  finish: require('../assets/exercises/rotary-torso/finish.webp'),
+};
 const stairClimbingPair = {
   start: require('../assets/exercises/stair-climbing/start.webp'),
   finish: require('../assets/exercises/stair-climbing/finish.webp'),
@@ -531,6 +535,10 @@ const femalePairs: Readonly<
     start: require('../assets/exercises/seated-abdominal-crunch/female/start.webp'),
     finish: require('../assets/exercises/seated-abdominal-crunch/female/finish.webp'),
   },
+  'rotary-torso': {
+    start: require('../assets/exercises/rotary-torso/female/start.webp'),
+    finish: require('../assets/exercises/rotary-torso/female/finish.webp'),
+  },
   'stair-climbing': {
     start: require('../assets/exercises/stair-climbing/female/start.webp'),
     finish: require('../assets/exercises/stair-climbing/female/finish.webp'),
@@ -813,6 +821,7 @@ export function resolveExerciseArtwork(
   if (variantId === 'glute-ham-raise') return gluteHamRaisePair[phase];
   if (variantId === 'seated-abdominal-crunch')
     return seatedAbdominalCrunchPair[phase];
+  if (variantId === 'rotary-torso') return rotaryTorsoPair[phase];
   if (variantId === 'stair-climbing') return stairClimbingPair[phase];
   if (variantId === 'barbell-hip-thrust') return hipThrustPair[phase];
   if (variantId === 'dumbbell-romanian-deadlift')

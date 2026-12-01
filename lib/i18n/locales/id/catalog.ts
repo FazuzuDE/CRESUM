@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.rotary-torso': 'Rotasi tubuh bagian atas sambil duduk',
+  'catalog.equipment.rotary-torso-machine': 'Mesin rotasi torso',
   'catalog.exercise.seated-abdominal-crunch': 'Crunch duduk dengan mesin',
   'catalog.equipment.abdominal-crunch-machine': 'Mesin crunch perut',
   'catalog.exercise.glute-ham-raise': 'Glute-ham raise di GHD',

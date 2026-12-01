@@ -1,4 +1,13 @@
 export default {
+  'guide.rotary-torso.scope': 'Vartalon kierto istuen',
+  'guide.rotary-torso.setup.0':
+    'Istu selkä suorana, jalat tuilla ja polvet pehmusteita vasten. Tartu molempiin kahvoihin.',
+  'guide.rotary-torso.movement.0':
+    'Kierrä hartioita liikkuvien pehmusteiden mukana liikuttamatta lantiota. Palaa hitaasti ja harjoita molemmat puolet.',
+  'guide.rotary-torso.checks.0':
+    'Hengitä ulos kiertäessäsi ja sisään palatessasi.',
+  'guide.rotary-torso.mistakes.0':
+    'Vältä nykäisyä, käsillä vetämistä ja liikkeen pakottamista liian pitkälle.',
   'guide.seated-abdominal-crunch.scope': 'Vatsarutistus istuen laitteessa',
   'guide.seated-abdominal-crunch.setup.0':
     'Valitse kevyt kuorma ja säädä istuin. Tue sääret pehmusteeseen ja tartu ylempiin kahvoihin.',

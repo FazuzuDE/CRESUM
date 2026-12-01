@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'rotary-torso': [
+      'rotación de tronco sentado',
+      'giro de torso sentado',
+      'giros de cintura en máquina',
+      'rotación de oblicuos en máquina',
+      'rotary torso',
+    ],
     'seated-abdominal-crunch': [
       'Crunch abdominal en máquina',
       'Encogimiento abdominal en máquina',
@@ -267,6 +274,10 @@ export default {
     ],
   },
   equipment: {
+    'rotary-torso-machine': [
+      'máquina de rotación de tronco',
+      'máquina de giros de torso',
+    ],
     'abdominal-crunch-machine': [
       'Máquina de crunch',
       'Máquina de encogimientos abdominales',

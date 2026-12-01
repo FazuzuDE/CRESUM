@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'rotary-torso': [
+      '시티드 토르소 로테이션',
+      '머신 몸통 회전',
+      '앉아서 몸통 비틀기',
+      '로터리 토르소',
+      '앉아서 복사근 회전',
+    ],
     'seated-abdominal-crunch': [
       '머신 크런치',
       '앉아서 하는 크런치',
@@ -261,6 +268,7 @@ export default {
     ],
   },
   equipment: {
+    'rotary-torso-machine': ['토르소 로테이션 머신', '몸통 돌리기 기구'],
     'abdominal-crunch-machine': ['복근 머신', '복부 크런치 머신'],
     'glute-ham-developer': ['GHD 벤치', '글루트 햄 머신'],
     'standing-leg-curl-machine': [

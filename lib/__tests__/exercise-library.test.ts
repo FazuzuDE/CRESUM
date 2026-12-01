@@ -42,6 +42,7 @@ describe('canonical exercise metadata', () => {
               'standing-leg-curl',
               'glute-ham-raise',
               'seated-abdominal-crunch',
+              'rotary-torso',
               'vertical-leg-press',
               'stair-climbing',
               'indoor-rowing',

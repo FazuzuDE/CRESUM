@@ -1,4 +1,12 @@
 export default {
+  'guide.rotary-torso.scope': 'Makinede oturarak gövde döndürme',
+  'guide.rotary-torso.setup.0':
+    'Dik otur, ayaklarını desteklere yerleştir ve dizlerini pedlere daya. İki tutacağı da kavra.',
+  'guide.rotary-torso.movement.0':
+    'Leğen kemiğini sabit tutarak omuzlarını hareketli pedlerle birlikte döndür. Yavaşça geri dön ve iki tarafı da çalıştır.',
+  'guide.rotary-torso.checks.0': 'Dönerken nefes ver, geri gelirken nefes al.',
+  'guide.rotary-torso.mistakes.0':
+    'Ani hareket etme, kollarınla çekme ve hareket aralığını zorlama.',
   'guide.seated-abdominal-crunch.scope': 'Makinede oturarak karın sıkıştırma',
   'guide.seated-abdominal-crunch.setup.0':
     'Hafif yük seç ve koltuğu ayarla. İnciklerini mindere daya ve üst tutacakları kavra.',

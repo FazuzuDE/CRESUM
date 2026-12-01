@@ -1,0 +1,78 @@
+{
+  "male": {
+    "start": {
+      "model": "male",
+      "phase": "start",
+      "artworkRevision": "rotary-torso-machine-equipment-r1",
+      "placementRevision": "rotary-torso-machine-equipment-wordmark-r1",
+      "sourceSha256": "1746e5d1cdfec9da420da93826fc5587503f9f369da394e4e5928d48c57a5f68",
+      "diptychSha256": "883e8a75e3e8ac2c36ded8df3a68a2e52022059351612944dbad4de62c51080f",
+      "matrixNormalized": [
+        0.0009302326, 0, 0, 0.0009302326, 0.5453488372, 0.1103488372
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-dark-side-panel",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "male",
+      "phase": "finish",
+      "artworkRevision": "rotary-torso-machine-equipment-r1",
+      "placementRevision": "rotary-torso-machine-equipment-wordmark-r1",
+      "sourceSha256": "1746e5d1cdfec9da420da93826fc5587503f9f369da394e4e5928d48c57a5f68",
+      "diptychSha256": "883e8a75e3e8ac2c36ded8df3a68a2e52022059351612944dbad4de62c51080f",
+      "matrixNormalized": [
+        0.0009302326, 0, 0, 0.0009302326, 0.5453488372, 0.1103488372
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-dark-side-panel",
+      "builtinWordmark": "cresum"
+    }
+  },
+  "female": {
+    "start": {
+      "model": "female",
+      "phase": "start",
+      "artworkRevision": "rotary-torso-machine-equipment-r1",
+      "placementRevision": "rotary-torso-machine-equipment-wordmark-r1",
+      "sourceSha256": "1746e5d1cdfec9da420da93826fc5587503f9f369da394e4e5928d48c57a5f68",
+      "diptychSha256": "883e8a75e3e8ac2c36ded8df3a68a2e52022059351612944dbad4de62c51080f",
+      "matrixNormalized": [
+        0.0009302326, 0, 0, 0.0009302326, 0.5453488372, 0.1103488372
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-dark-side-panel",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "female",
+      "phase": "finish",
+      "artworkRevision": "rotary-torso-machine-equipment-r1",
+      "placementRevision": "rotary-torso-machine-equipment-wordmark-r1",
+      "sourceSha256": "1746e5d1cdfec9da420da93826fc5587503f9f369da394e4e5928d48c57a5f68",
+      "diptychSha256": "883e8a75e3e8ac2c36ded8df3a68a2e52022059351612944dbad4de62c51080f",
+      "matrixNormalized": [
+        0.0009302326, 0, 0, 0.0009302326, 0.5453488372, 0.1103488372
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-dark-side-panel",
+      "builtinWordmark": "cresum"
+    }
+  }
+}

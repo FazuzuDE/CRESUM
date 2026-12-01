@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.rotary-torso': 'Siddende kropsrotation',
+  'catalog.equipment.rotary-torso-machine': 'Maskine til kropsrotation',
   'catalog.exercise.seated-abdominal-crunch': 'Siddende mavecrunch i maskine',
   'catalog.equipment.abdominal-crunch-machine': 'Mavecrunchmaskine',
   'catalog.exercise.glute-ham-raise': 'Glute-ham raise på GHD',

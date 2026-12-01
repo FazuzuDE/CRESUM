@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.rotary-torso': 'Повороты корпуса в тренажёре',
+  'catalog.equipment.rotary-torso-machine': 'Тренажёр для поворотов корпуса',
   'catalog.exercise.seated-abdominal-crunch': 'Скручивания сидя в тренажёре',
   'catalog.equipment.abdominal-crunch-machine':
     'Тренажёр для скручиваний на пресс',

@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'rotary-torso': [
+      'machine torso rotation',
+      'seated trunk rotation',
+      'seated oblique twist',
+      'rotary torso',
+      'machine trunk twist',
+    ],
     'seated-abdominal-crunch': [
       'Machine crunch',
       'Seated abdominal crunch',
@@ -294,6 +301,10 @@ export default {
     ],
   },
   equipment: {
+    'rotary-torso-machine': [
+      'torso rotation machine',
+      'seated oblique machine',
+    ],
     'abdominal-crunch-machine': [
       'Ab crunch machine',
       'Seated abdominal machine',

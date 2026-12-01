@@ -104,6 +104,7 @@ export default {
   'hanging-knee-raise': 'hanging-knee-raise',
   'cable-crunch': 'cable-crunch',
   'seated-abdominal-crunch': 'seated-abdominal-crunch',
+  'rotary-torso': 'rotary-torso',
   'back-extension': 'back-extension',
   'dumbbell-shrug': 'dumbbell-shrug',
   'standing-cable-anti-rotation-press': 'standing-cable-anti-rotation-press',

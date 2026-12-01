@@ -1,4 +1,12 @@
 export default {
+  'guide.rotary-torso.scope': 'Rotação de tronco sentado',
+  'guide.rotary-torso.setup.0':
+    'Sente-se ereto, com os pés nos apoios e os joelhos contra as almofadas. Segure as duas alças.',
+  'guide.rotary-torso.movement.0':
+    'Gire os ombros junto com as almofadas móveis sem mexer a pelve. Volte devagar e treine os dois lados.',
+  'guide.rotary-torso.checks.0': 'Solte o ar ao girar e inspire na volta.',
+  'guide.rotary-torso.mistakes.0':
+    'Não dê trancos, não puxe com os braços e não force a amplitude.',
   'guide.seated-abdominal-crunch.scope': 'Abdominal na máquina sentado',
   'guide.seated-abdominal-crunch.setup.0':
     'Escolha uma carga leve e ajuste o assento. Apoie as canelas no rolo e segure as alças superiores.',

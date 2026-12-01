@@ -1,4 +1,13 @@
 export default {
+  'guide.rotary-torso.scope': 'Zittende romprotatie',
+  'guide.rotary-torso.setup.0':
+    'Ga rechtop zitten met je voeten op de steunen en je knieën tegen de kussens. Pak beide handgrepen vast.',
+  'guide.rotary-torso.movement.0':
+    'Draai je schouders mee met de bewegende kussens terwijl je bekken stil blijft. Ga langzaam terug en train beide kanten.',
+  'guide.rotary-torso.checks.0':
+    'Adem uit tijdens het draaien en in op de terugweg.',
+  'guide.rotary-torso.mistakes.0':
+    'Draai niet schokkerig, trek niet met je armen en forceer de draai niet.',
   'guide.seated-abdominal-crunch.scope': 'Zittende crunch op de machine',
   'guide.seated-abdominal-crunch.setup.0':
     'Kies licht gewicht en stel de zitting in. Steun met je schenen tegen het kussen en pak de bovenste handgrepen.',

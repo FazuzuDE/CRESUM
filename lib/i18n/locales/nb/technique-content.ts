@@ -1,4 +1,12 @@
 export default {
+  'guide.rotary-torso.scope': 'Sittende rotasjon av overkroppen',
+  'guide.rotary-torso.setup.0':
+    'Sitt oppreist med føttene på støttene og knærne mot putene. Grip begge håndtakene.',
+  'guide.rotary-torso.movement.0':
+    'Drei skuldrene med de bevegelige putene uten å flytte bekkenet. Gå langsomt tilbake og tren begge sider.',
+  'guide.rotary-torso.checks.0': 'Pust ut når du dreier og inn på vei tilbake.',
+  'guide.rotary-torso.mistakes.0':
+    'Unngå rykk, å dra med armene og å tvinge bevegelsen lenger.',
   'guide.seated-abdominal-crunch.scope': 'Sittende magecrunch i apparat',
   'guide.seated-abdominal-crunch.setup.0':
     'Velg en lett vekt og still inn setet. Støtt leggene mot puten og grip de øvre håndtakene.',

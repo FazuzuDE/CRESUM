@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'rotary-torso': [
+      '座位体幹回旋',
+      'マシントーソローテーション',
+      '座って体幹をひねる',
+      'ロータリートーソ',
+      '座位トランクローテーション',
+    ],
     'seated-abdominal-crunch': [
       'マシンクランチ',
       'シーテッドクランチ',
@@ -356,6 +363,7 @@ export default {
     ],
   },
   equipment: {
+    'rotary-torso-machine': ['体幹回旋マシン', 'ロータリートーソマシン'],
     'abdominal-crunch-machine': ['アブドミナルマシン', '腹筋クランチマシン'],
     'glute-ham-developer': ['GHDベンチ', 'グルートハムマシン'],
     'standing-leg-curl-machine': [

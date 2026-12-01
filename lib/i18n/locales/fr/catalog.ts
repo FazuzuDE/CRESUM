@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.rotary-torso': 'Rotation du buste assis',
+  'catalog.equipment.rotary-torso-machine': 'Machine de rotation du buste',
   'catalog.exercise.seated-abdominal-crunch': 'Crunch assis à la machine',
   'catalog.equipment.abdominal-crunch-machine': 'Machine à crunch abdominal',
   'catalog.exercise.glute-ham-raise': 'Glute-ham raise sur GHD',

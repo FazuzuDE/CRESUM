@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.rotary-torso': 'دوران الجذع جلوسًا',
+  'catalog.equipment.rotary-torso-machine': 'جهاز دوران الجذع',
   'catalog.exercise.seated-abdominal-crunch': 'كرنش البطن جلوسًا على الجهاز',
   'catalog.equipment.abdominal-crunch-machine': 'جهاز كرنش البطن',
   'catalog.exercise.glute-ham-raise': 'رفع الجذع بثني الركبتين على جهاز GHD',

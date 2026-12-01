@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.rotary-torso': 'Rotazione del busto da seduti',
+  'catalog.equipment.rotary-torso-machine':
+    'Macchina per la rotazione del busto',
   'catalog.exercise.seated-abdominal-crunch': 'Crunch da seduto alla macchina',
   'catalog.equipment.abdominal-crunch-machine':
     'Macchina per crunch addominali',

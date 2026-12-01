@@ -1,4 +1,12 @@
 export default {
+  'guide.rotary-torso.scope': '座位マシン・トーソローテーション',
+  'guide.rotary-torso.setup.0':
+    '背すじを伸ばして座り、足を台に置き、膝をパッドに当てます。左右のハンドルを握ります。',
+  'guide.rotary-torso.movement.0':
+    '骨盤を動かさず、動くパッドと一緒に肩を回します。ゆっくり戻し、左右とも行います。',
+  'guide.rotary-torso.checks.0': '回すときに息を吐き、戻すときに吸います。',
+  'guide.rotary-torso.mistakes.0':
+    '反動を使ったり腕で引いたりせず、可動域を無理に広げません。',
   'guide.seated-abdominal-crunch.scope': 'シーテッド・マシンクランチ',
   'guide.seated-abdominal-crunch.setup.0':
     '軽い負荷を選び、シートを調整します。すねをパッドに当て、上部のハンドルを握ります。',

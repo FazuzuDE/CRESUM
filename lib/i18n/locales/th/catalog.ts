@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.rotary-torso': 'หมุนลำตัวในท่านั่งด้วยเครื่อง',
+  'catalog.equipment.rotary-torso-machine': 'เครื่องหมุนลำตัว',
   'catalog.exercise.seated-abdominal-crunch': 'ครันช์หน้าท้องแบบนั่งบนเครื่อง',
   'catalog.equipment.abdominal-crunch-machine': 'เครื่องครันช์หน้าท้อง',
   'catalog.exercise.glute-ham-raise': 'กลูตแฮมเรสบนเครื่อง GHD',

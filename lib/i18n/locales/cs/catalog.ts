@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.rotary-torso': 'Rotace trupu vsedě',
+  'catalog.equipment.rotary-torso-machine': 'Stroj na rotaci trupu',
   'catalog.exercise.seated-abdominal-crunch': 'Zkracovačky vsedě na stroji',
   'catalog.equipment.abdominal-crunch-machine': 'Stroj na břišní zkracovačky',
   'catalog.exercise.glute-ham-raise': 'Zdvih trupu na GHD s pokrčením kolen',

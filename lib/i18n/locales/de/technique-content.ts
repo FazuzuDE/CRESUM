@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'rotary-torso': {
+    scope: 'Rumpfdrehen im Sitzen',
+    setup: [
+      'Setz dich aufrecht hin, stell die Füße auf die Auflagen und stütze die Knie an den Polstern ab. Greif beide Griffe.',
+    ],
+    movement: [
+      'Dreh die Schultern mit den beweglichen Polstern, ohne das Becken zu bewegen. Führ die Bewegung langsam zurück und trainiere beide Seiten.',
+    ],
+    checks: ['Atme beim Drehen aus und bei der Rückbewegung ein.'],
+    mistakes: [
+      'Vermeide Schwung, Ziehen mit den Armen und erzwungene Bewegungsweite.',
+    ],
+  },
   'seated-abdominal-crunch': {
     scope: 'Bauchcrunch am Gerät im Sitzen',
     setup: [

@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'rotary-torso': [
+      'rotace trupu na stroji',
+      'otáčení trupu vsedě',
+      'rotace v sedě',
+      'rotary torso',
+      'otáčení trupu na stroji',
+    ],
     'seated-abdominal-crunch': [
       'Zkracovačka na stroji',
       'Břišní zkracovačky na stroji',
@@ -309,6 +316,10 @@ export default {
     ],
   },
   equipment: {
+    'rotary-torso-machine': [
+      'posilovací stroj na rotaci',
+      'stroj na otáčení trupu',
+    ],
     'abdominal-crunch-machine': ['Stroj na břicho', 'Stroj na crunch'],
     'glute-ham-developer': ['Lavice glute ham developer', 'Stroj GHD'],
     'standing-leg-curl-machine': [

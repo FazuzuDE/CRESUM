@@ -1,4 +1,12 @@
 export default {
+  'guide.rotary-torso.scope': 'دوران الجذع جلوسًا',
+  'guide.rotary-torso.setup.0':
+    'اجلس مستقيمًا وضع قدميك على الدعامتين وركبتيك على الوسادتين. أمسك المقبضين.',
+  'guide.rotary-torso.movement.0':
+    'أدر كتفيك مع الوسادتين المتحركتين دون تحريك الحوض. عد ببطء ودرّب الجانبين.',
+  'guide.rotary-torso.checks.0': 'ازفر عند الدوران واستنشق عند العودة.',
+  'guide.rotary-torso.mistakes.0':
+    'تجنب النفض والسحب بذراعيك وإجبار الحركة على مدى أكبر.',
   'guide.seated-abdominal-crunch.scope': 'كرنش البطن جلوسًا على الجهاز',
   'guide.seated-abdominal-crunch.setup.0':
     'اختر وزنًا خفيفًا واضبط المقعد. أسند قصبتي الساقين إلى الوسادة وأمسك المقبضين العلويين.',

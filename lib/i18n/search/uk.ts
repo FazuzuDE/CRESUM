@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'rotary-torso': [
+      'поворот тулуба сидячи',
+      'повороти тулуба сидячи',
+      'обертання корпусу в тренажері',
+      'ротація тулуба',
+      'повороти на косі м’язи',
+    ],
     'seated-abdominal-crunch': [
       'Скручування на прес сидячи',
       'Скручування в тренажері',
@@ -344,6 +351,10 @@ export default {
     ],
   },
   equipment: {
+    'rotary-torso-machine': [
+      'тренажер для обертання тулуба',
+      'ротаційний тренажер',
+    ],
     'abdominal-crunch-machine': [
       'Тренажер для преса сидячи',
       'Абдомінальна машина',

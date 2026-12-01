@@ -1,4 +1,11 @@
 export default {
+  'guide.rotary-torso.scope': '坐姿器械躯干旋转',
+  'guide.rotary-torso.setup.0':
+    '坐直，双脚放在踏板上，双膝抵住护垫，握住两个把手。',
+  'guide.rotary-torso.movement.0':
+    '保持骨盆不动，肩部随活动护垫转动。慢慢回到起始位，两侧都要练习。',
+  'guide.rotary-torso.checks.0': '转动时呼气，回程时吸气。',
+  'guide.rotary-torso.mistakes.0': '不要猛转、用手臂拉动或强行扩大幅度。',
   'guide.seated-abdominal-crunch.scope': '坐姿器械卷腹',
   'guide.seated-abdominal-crunch.setup.0':
     '选择较轻的重量，调好座椅。将小腿抵住垫子，握住上方把手。',

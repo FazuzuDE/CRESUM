@@ -1,4 +1,13 @@
 export default {
+  'guide.rotary-torso.scope': 'Sittande bålrotation',
+  'guide.rotary-torso.setup.0':
+    'Sitt upprätt med fötterna på stöden och knäna mot dynorna. Håll i båda handtagen.',
+  'guide.rotary-torso.movement.0':
+    'Rotera axlarna med de rörliga dynorna utan att flytta bäckenet. Återgå långsamt och träna båda sidor.',
+  'guide.rotary-torso.checks.0':
+    'Andas ut när du roterar och in när du går tillbaka.',
+  'guide.rotary-torso.mistakes.0':
+    'Undvik ryck, att dra med armarna och att tvinga fram större rörelse.',
   'guide.seated-abdominal-crunch.scope': 'Sittande crunch i maskin',
   'guide.seated-abdominal-crunch.setup.0':
     'Välj en lätt vikt och ställ in sitsen. Stöd underbenen mot dynan och ta tag i de övre handtagen.',

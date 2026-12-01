@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'rotary-torso': [
+      'مشین پر دھڑ گھمانا',
+      'بیٹھ کر کمر گھمانا',
+      'سیٹڈ ٹورسو روٹیشن',
+      'روٹری ٹورسو',
+      'پیٹ کے ترچھے عضلات کی گھماؤ کی ورزش',
+    ],
     'seated-abdominal-crunch': [
       'مشین کرنچ',
       'بیٹھ کر ایب کرنچ',
@@ -489,6 +496,7 @@ export default {
     ],
   },
   equipment: {
+    'rotary-torso-machine': ['ٹورسو روٹیشن مشین', 'دھڑ کی گردش کا آلہ'],
     'abdominal-crunch-machine': ['پیٹ کی ورزش کی مشین', 'سیٹڈ کرنچ مشین'],
     'glute-ham-developer': ['GHD بینچ', 'گلوٹ ہیم مشین'],
     'standing-leg-curl-machine': [

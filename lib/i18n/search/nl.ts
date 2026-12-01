@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'rotary-torso': [
+      'rompdraaien op de machine',
+      'zittende draaibeweging',
+      'romprotatie op toestel',
+      'rotary torso',
+      'zittende rompdraai',
+    ],
     'seated-abdominal-crunch': [
       'Machinecrunch',
       'Zittende buikcrunch',
@@ -347,6 +354,10 @@ export default {
     ],
   },
   equipment: {
+    'rotary-torso-machine': [
+      'trainer voor romprotatie',
+      'toestel voor rompdraaien',
+    ],
     'abdominal-crunch-machine': ['Buikspiermachine', 'Ab-crunchmachine'],
     'glute-ham-developer': ['GHD-bank', 'Glute-ham-bank'],
     'standing-leg-curl-machine': [

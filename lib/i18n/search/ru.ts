@@ -3,6 +3,14 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'rotary-torso': [
+      'поворот корпуса сидя',
+      'повороты корпуса сидя',
+      'вращение корпуса в тренажере',
+      'ротация корпуса сидя',
+      'скручивания на косые сидя',
+      'тренажер на косые повороты',
+    ],
     'seated-abdominal-crunch': [
       'Скручивания на пресс сидя',
       'Скручивание в тренажёре',
@@ -456,6 +464,11 @@ export default {
     ],
   },
   equipment: {
+    'rotary-torso-machine': [
+      'роторный тренажёр для корпуса',
+      'тренажёр ротации туловища',
+      'машина для поворотов корпуса',
+    ],
     'abdominal-crunch-machine': [
       'Тренажёр на пресс сидя',
       'Абдоминальная машина',

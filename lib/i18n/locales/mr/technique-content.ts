@@ -1,4 +1,12 @@
 export default {
+  'guide.rotary-torso.scope': 'बसून धड फिरवणे',
+  'guide.rotary-torso.setup.0':
+    'ताठ बसा, पाय आधारावर ठेवा आणि गुडघे पॅडला टेकवा. दोन्ही हँडल धरा.',
+  'guide.rotary-torso.movement.0':
+    'श्रोणी स्थिर ठेवून हलत्या पॅडबरोबर खांदे फिरवा. हळू परत या आणि दोन्ही बाजूंनी सराव करा.',
+  'guide.rotary-torso.checks.0': 'फिरताना श्वास सोडा आणि परत येताना श्वास घ्या.',
+  'guide.rotary-torso.mistakes.0':
+    'झटका देऊ नका, हातांनी ओढू नका आणि जास्त फिरण्यासाठी जोर लावू नका.',
   'guide.seated-abdominal-crunch.scope': 'बसून मशीनवर ॲब क्रंच',
   'guide.seated-abdominal-crunch.setup.0':
     'हलके वजन निवडा आणि आसन जुळवा. पिंडऱ्यांचा पुढचा भाग पॅडला टेकवून वरची हँडल पकडा.',

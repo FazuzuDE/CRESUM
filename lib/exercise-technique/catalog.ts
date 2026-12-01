@@ -183,6 +183,19 @@ export const techniqueCatalog = {
     ],
     sources: ['life-fitness-insignia-seated-abdominal-technique'],
   },
+  'rotary-torso': {
+    revision: 1,
+    scope: 'Seated torso rotation',
+    setup: [
+      'Sit upright with your feet on the supports and knees against the pads. Hold both handles.',
+    ],
+    movement: [
+      'Turn your shoulders with the moving pads while keeping your pelvis still. Return slowly and train both sides.',
+    ],
+    checks: ['Exhale as you turn; inhale as you return.'],
+    mistakes: ['Do not jerk, pull with your arms or force the range.'],
+    sources: ['technogym-selection-rotary-torso', 'woodside-rotary-torso-demo'],
+  },
   'stair-climbing': {
     revision: 1,
     scope: 'Stair Climbing Machine',

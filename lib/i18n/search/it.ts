@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'rotary-torso': [
+      'rotazione del tronco alla macchina',
+      'torsione del busto da seduti',
+      'rotazioni del tronco da seduti',
+      'rotary torso',
+      'rotazione per gli obliqui',
+    ],
     'seated-abdominal-crunch': [
       'Crunch addominale alla macchina',
       'Crunch alla macchina',
@@ -252,6 +259,10 @@ export default {
     ],
   },
   equipment: {
+    'rotary-torso-machine': [
+      'macchina per la rotazione del tronco',
+      'macchina per obliqui da seduti',
+    ],
     'abdominal-crunch-machine': [
       'Macchina per addominali',
       'Abdominal crunch machine',

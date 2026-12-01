@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.rotary-torso': 'بیٹھ کر دھڑ گھمانا',
+  'catalog.equipment.rotary-torso-machine': 'دھڑ گھمانے کی مشین',
   'catalog.exercise.seated-abdominal-crunch': 'بیٹھ کر مشین پر ایب کرنچ',
   'catalog.equipment.abdominal-crunch-machine': 'پیٹ کی کرنچ مشین',
   'catalog.exercise.glute-ham-raise': 'GHD پر گھٹنے موڑ کر دھڑ اٹھانا',
