@@ -1,4 +1,12 @@
 export default {
+  'guide.indoor-rowing.scope': 'Remo en ergómetro',
+  'guide.indoor-rowing.setup.0':
+    'Sujeta los pies con las correas. En la toma, extiende los brazos e inclínate un poco desde la cadera con las tibias casi verticales.',
+  'guide.indoor-rowing.movement.0':
+    'Empuja primero con las piernas, abre la cadera y lleva la empuñadura justo debajo de las costillas. Mantén rectas las muñecas.',
+  'guide.indoor-rowing.checks.0':
+    'Extiende los brazos, inclínate hacia delante y dobla las rodillas al pasar la empuñadura.',
+  'guide.indoor-rowing.mistakes.0': 'Vuelve con suavidad.',
   'guide.treadmill-running.scope': 'Carrera en cinta',
   'guide.treadmill-running.setup.0':
     'Antes de empezar, sujeta el clip de seguridad a tu ropa. Empieza caminando y aumenta poco a poco la velocidad.',

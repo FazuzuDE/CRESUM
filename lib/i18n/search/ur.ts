@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'indoor-rowing': [
+      'روئنگ مشین',
+      'انڈور روئنگ',
+      'روئنگ ارگومیٹر',
+      'کارڈیو روئنگ',
+      'روئنگ مشین والی ورزش',
+    ],
     'treadmill-running': [
       'ٹریڈمل رننگ',
       'ٹریڈمل پر دوڑنا',
@@ -453,6 +460,7 @@ export default {
     ],
   },
   equipment: {
+    'rowing-machine': ['روئنگ مشین', 'انڈور روئنگ', 'روئنگ ارگومیٹر'],
     'treadmill-machine': ['ٹریڈمل'],
     'elliptical-cross-trainer': ['ایلیپٹیکل مشین', 'ایلیپٹیکل', 'کراس ٹرینر'],
     'pull-up-bar': ['پل اپ بار'],

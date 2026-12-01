@@ -1,3 +1,5 @@
+import indoorRowingWordmark from '../assets/exercises/indoor-rowing/wordmark-placement.json';
+import rowingMachineWordmark from '../assets/equipment/rowing-machine-wordmark.json';
 import treadmillRunningWordmark from '../assets/exercises/treadmill-running/wordmark-placement.json';
 import treadmillMachineWordmark from '../assets/equipment/treadmill-machine-wordmark.json';
 import ellipticalTrainerWordmark from '../assets/exercises/elliptical-trainer/wordmark-placement.json';
@@ -18,6 +20,8 @@ import machineHipThrustWordmark from '../assets/exercises/machine-hip-thrust/wor
 import hipThrustEquipmentWordmark from '../assets/equipment/hip-thrust-machine-wordmark.json';
 import inclineBarbellWordmark from '../assets/exercises/incline-barbell-bench-press/wordmark-placement.json';
 const artwork = {
+  'indoor-rowing': indoorRowingWordmark,
+  'rowing-machine': rowingMachineWordmark,
   'treadmill-running': treadmillRunningWordmark,
   'treadmill-machine': treadmillMachineWordmark,
   'elliptical-trainer': ellipticalTrainerWordmark,

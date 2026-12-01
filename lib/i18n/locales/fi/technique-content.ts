@@ -1,4 +1,12 @@
 export default {
+  'guide.indoor-rowing.scope': 'Soutu soutulaitteella',
+  'guide.indoor-rowing.setup.0':
+    'Kiinnitä jalat hihnoilla. Vedon alussa ojenna kädet, kallistu hieman lantiosta eteen ja pidä sääret lähes pystysuorina.',
+  'guide.indoor-rowing.movement.0':
+    'Työnnä ensin jaloilla, ojenna lonkat ja vedä kahva juuri kylkiluiden alle. Pidä ranteet suorina.',
+  'guide.indoor-rowing.checks.0':
+    'Ojenna kädet, kallistu eteen ja koukista polvet vasta kahvan ohitettua ne.',
+  'guide.indoor-rowing.mistakes.0': 'Palaa rauhallisesti.',
   'guide.treadmill-running.scope': 'Juoksu juoksumatolla',
   'guide.treadmill-running.setup.0':
     'Kiinnitä turvaklipsi vaatteisiin ennen käynnistystä. Aloita kävelemällä ja lisää nopeutta asteittain.',

@@ -1,4 +1,12 @@
 export default {
+  'guide.indoor-rowing.scope': 'Roning på romaskine',
+  'guide.indoor-rowing.setup.0':
+    'Spænd fødderne fast. Ræk frem med strakte arme, bøj let i hoften, og hold skinnebenene næsten lodrette.',
+  'guide.indoor-rowing.movement.0':
+    'Pres med benene først, stræk hofterne, og træk håndtaget ind lige under ribbenene. Hold håndleddene lige.',
+  'guide.indoor-rowing.checks.0':
+    'Stræk armene, læn frem, og bøj først knæene, når håndtaget er forbi dem.',
+  'guide.indoor-rowing.mistakes.0': 'Glid roligt tilbage.',
   'guide.treadmill-running.scope': 'Løb på løbebånd',
   'guide.treadmill-running.setup.0':
     'Sæt sikkerhedsklemmen i tøjet, før du starter. Begynd med gang og øg farten gradvist.',

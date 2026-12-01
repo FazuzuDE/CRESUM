@@ -1,4 +1,12 @@
 export default {
+  'guide.indoor-rowing.scope': '로잉 머신으로 젓기',
+  'guide.indoor-rowing.setup.0':
+    '스트랩으로 발을 고정합니다. 시작할 때 팔을 펴고 고관절에서 가볍게 앞으로 기울이며 정강이를 거의 수직으로 둡니다.',
+  'guide.indoor-rowing.movement.0':
+    '먼저 다리로 밀고 고관절을 편 뒤 손잡이를 갈비뼈 바로 아래로 당깁니다. 손목은 곧게 둡니다.',
+  'guide.indoor-rowing.checks.0':
+    '팔을 펴고 앞으로 기울인 뒤 손잡이가 무릎을 지나면 무릎을 굽힙니다.',
+  'guide.indoor-rowing.mistakes.0': '부드럽게 돌아옵니다.',
   'guide.treadmill-running.scope': '트레드밀 달리기',
   'guide.treadmill-running.setup.0':
     '시작하기 전에 안전 클립을 옷에 답니다. 걷기부터 시작하고 속도를 서서히 높입니다.',

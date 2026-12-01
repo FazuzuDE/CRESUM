@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'indoor-rowing': [
+      'kürek ergometresi',
+      'kürek makinesi',
+      'kürek çekme aleti',
+      'kürek kardiyo',
+      'salonda kürek çekme',
+    ],
     'treadmill-running': [
       'koşu bandında koşmak',
       'koşu bandı koşusu',
@@ -226,6 +233,11 @@ export default {
     'lying-barbell-triceps-extension': ['alna triceps', 'yatarak French press'],
   },
   equipment: {
+    'rowing-machine': [
+      'kürek ergometresi',
+      'kürek makinesi',
+      'kürek çekme aleti',
+    ],
     'treadmill-machine': ['Koşu bandı'],
     'elliptical-cross-trainer': [
       'eliptik bisiklet',

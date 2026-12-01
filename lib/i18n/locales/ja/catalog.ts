@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.indoor-rowing': 'ローイングマシンで漕ぐ',
+  'catalog.equipment.rowing-machine': 'ローイングマシン',
   'catalog.exercise.treadmill-running': 'トレッドミルランニング',
   'catalog.equipment.treadmill-machine': 'トレッドミル',
   'catalog.exercise.elliptical-trainer': 'エリプティカルトレーナー',

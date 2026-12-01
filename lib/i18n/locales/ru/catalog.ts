@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.indoor-rowing': 'Гребля на тренажёре',
+  'catalog.equipment.rowing-machine': 'Гребной тренажёр',
   'catalog.exercise.treadmill-running': 'Бег на беговой дорожке',
   'catalog.equipment.treadmill-machine': 'Беговая дорожка',
   'catalog.exercise.elliptical-trainer': 'Эллиптический тренажёр',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.indoor-rowing': 'Rameur en salle',
+  'catalog.equipment.rowing-machine': 'Rameur d’intérieur',
   'catalog.exercise.treadmill-running': 'Course sur tapis de course',
   'catalog.equipment.treadmill-machine': 'Tapis roulant',
   'catalog.exercise.elliptical-trainer': 'Vélo elliptique',

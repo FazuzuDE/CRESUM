@@ -1,4 +1,12 @@
 export default {
+  'guide.indoor-rowing.scope': 'Chèo trên máy chèo thuyền',
+  'guide.indoor-rowing.setup.0':
+    'Cài dây giữ chân. Khi vào nhịp, duỗi tay, gập nhẹ từ hông và để cẳng chân gần thẳng đứng.',
+  'guide.indoor-rowing.movement.0':
+    'Đẩy chân trước, mở hông rồi kéo tay cầm xuống ngay dưới xương sườn. Giữ cổ tay thẳng.',
+  'guide.indoor-rowing.checks.0':
+    'Duỗi tay và nghiêng người về trước, rồi mới gập gối sau khi tay cầm đã qua gối.',
+  'guide.indoor-rowing.mistakes.0': 'Trượt về nhẹ nhàng.',
   'guide.treadmill-running.scope': 'Chạy trên máy chạy bộ',
   'guide.treadmill-running.setup.0':
     'Kẹp dây an toàn vào quần áo trước khi bật máy. Bắt đầu bằng đi bộ và tăng tốc từ từ.',

@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'indoor-rowing': [
+      'جهاز التجديف',
+      'تجديف داخلي',
+      'تجديف على الإرغومتر',
+      'روينغ كارديو',
+      'تمرين جهاز التجديف المتحرك',
+    ],
     'treadmill-running': [
       'جري على المشاية',
       'ركض على جهاز السير',
@@ -344,6 +351,7 @@ export default {
     ],
   },
   equipment: {
+    'rowing-machine': ['جهاز التجديف', 'تجديف داخلي', 'تجديف على الإرغومتر'],
     'treadmill-machine': ['جهاز السير الكهربائي'],
     'elliptical-cross-trainer': ['جهاز بيضاوي', 'إليبتيكال', 'أوربتراك'],
     'pull-up-bar': ['قضيب العقلة'],

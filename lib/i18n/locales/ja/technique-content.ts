@@ -1,4 +1,12 @@
 export default {
+  'guide.indoor-rowing.scope': 'ローイングマシンで漕ぐ',
+  'guide.indoor-rowing.setup.0':
+    '足をストラップで固定します。漕ぎ始めは腕を伸ばし、股関節から軽く前傾して、すねをほぼ垂直にします。',
+  'guide.indoor-rowing.movement.0':
+    '脚で先に押し、股関節を伸ばしてから、ハンドルを肋骨のすぐ下に引きます。手首はまっすぐにします。',
+  'guide.indoor-rowing.checks.0':
+    '腕を伸ばして前傾し、ハンドルが膝を過ぎてから膝を曲げます。',
+  'guide.indoor-rowing.mistakes.0': 'なめらかに戻ります。',
   'guide.treadmill-running.scope': 'トレッドミルランニング',
   'guide.treadmill-running.setup.0':
     '始める前に安全クリップを服につけます。歩くことから始め、少しずつ速度を上げます。',

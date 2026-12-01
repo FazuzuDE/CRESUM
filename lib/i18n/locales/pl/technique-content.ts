@@ -1,4 +1,12 @@
 export default {
+  'guide.indoor-rowing.scope': 'Wiosłowanie na ergometrze',
+  'guide.indoor-rowing.setup.0':
+    'Zepnij stopy paskami. Na początku wyprostuj ręce i pochyl się lekko w biodrach, z goleniami prawie pionowo.',
+  'guide.indoor-rowing.movement.0':
+    'Odepchnij się najpierw nogami, następnie wyprostuj biodra i przyciągnij uchwyt tuż pod żebra. Trzymaj nadgarstki prosto.',
+  'guide.indoor-rowing.checks.0':
+    'Wyprostuj ręce, pochyl się i zegnij kolana dopiero, gdy uchwyt nad nimi przejdzie.',
+  'guide.indoor-rowing.mistakes.0': 'Wróć płynnie.',
   'guide.treadmill-running.scope': 'Bieg na bieżni',
   'guide.treadmill-running.setup.0':
     'Przed startem przypnij klips bezpieczeństwa do ubrania. Zacznij od marszu i stopniowo zwiększaj prędkość.',

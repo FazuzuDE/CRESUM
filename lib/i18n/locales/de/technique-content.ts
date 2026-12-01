@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'indoor-rowing': {
+    scope: 'Rudern am Rudergerät',
+    setup: [
+      'Fixiere die Füße mit den Riemen. In der Auslage bring die Arme nach vorn, beug die Hüfte leicht und halte die Schienbeine fast senkrecht.',
+    ],
+    movement: [
+      'Drück zuerst mit den Beinen, streck die Hüfte und zieh den Griff knapp unter die Rippen. Halte die Handgelenke gerade.',
+    ],
+    checks: [
+      'Streck die Arme, neige dich vor und beuge die Knie erst, wenn der Griff an ihnen vorbei ist.',
+    ],
+    mistakes: ['Gleite ruhig zurück.'],
+  },
   'treadmill-running': {
     scope: 'Laufen auf dem Laufband',
     setup: [

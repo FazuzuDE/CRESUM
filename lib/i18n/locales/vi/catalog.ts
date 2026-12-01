@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.indoor-rowing': 'Chèo trên máy chèo thuyền',
+  'catalog.equipment.rowing-machine': 'Máy chèo thuyền',
   'catalog.exercise.treadmill-running': 'Chạy trên máy chạy bộ',
   'catalog.equipment.treadmill-machine': 'Máy chạy bộ',
   'catalog.exercise.elliptical-trainer': 'Tập với máy elliptical',

@@ -125,6 +125,10 @@ const treadmillRunningPair = {
   start: require('../assets/exercises/treadmill-running/start.webp'),
   finish: require('../assets/exercises/treadmill-running/finish.webp'),
 };
+const indoorRowingPair = {
+  start: require('../assets/exercises/indoor-rowing/start.webp'),
+  finish: require('../assets/exercises/indoor-rowing/finish.webp'),
+};
 const hipThrustPair = {
   start: require('../assets/exercises/barbell-hip-thrust/start.webp'),
   finish: require('../assets/exercises/barbell-hip-thrust/finish.webp'),
@@ -487,6 +491,10 @@ const femalePairs: Readonly<
     start: require('../assets/exercises/treadmill-running/female/start.webp'),
     finish: require('../assets/exercises/treadmill-running/female/finish.webp'),
   },
+  'indoor-rowing': {
+    start: require('../assets/exercises/indoor-rowing/female/start.webp'),
+    finish: require('../assets/exercises/indoor-rowing/female/finish.webp'),
+  },
   'barbell-hip-thrust': {
     start: require('../assets/exercises/barbell-hip-thrust/female/start.webp'),
     finish: require('../assets/exercises/barbell-hip-thrust/female/finish.webp'),
@@ -759,6 +767,7 @@ export function resolveExerciseArtwork(
   if (variantId === 'incline-push-up') return inclinePushUpPair[phase];
   if (variantId === 'elliptical-trainer') return ellipticalTrainerPair[phase];
   if (variantId === 'treadmill-running') return treadmillRunningPair[phase];
+  if (variantId === 'indoor-rowing') return indoorRowingPair[phase];
   if (variantId === 'barbell-hip-thrust') return hipThrustPair[phase];
   if (variantId === 'dumbbell-romanian-deadlift')
     return dumbbellRomanianDeadliftPair[phase];

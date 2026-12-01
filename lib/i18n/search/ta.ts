@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'indoor-rowing': [
+      'ரோயிங் இயந்திரம்',
+      'ரோயிங் மெஷின்',
+      'உட்புற ரோயிங்',
+      'ரோயிங் எர்கோமீட்டர்',
+      'ரோயிங் கார்டியோ',
+    ],
     'treadmill-running': [
       'டிரெட்மில் ரன்னிங்',
       'டிரெட்மில் ஜாக்கிங்',
@@ -252,6 +259,7 @@ export default {
     ],
   },
   equipment: {
+    'rowing-machine': ['ரோயிங் இயந்திரம்', 'ரோயிங் மெஷின்', 'உட்புற ரோயிங்'],
     'treadmill-machine': ['டிரெட்மில்'],
     'elliptical-cross-trainer': [
       'எலிப்டிக்கல் இயந்திரம்',

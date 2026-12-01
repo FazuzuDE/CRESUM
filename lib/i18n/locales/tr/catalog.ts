@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.indoor-rowing': 'Kürek Ergometresinde Antrenman',
+  'catalog.equipment.rowing-machine': 'Kürek makinesi',
   'catalog.exercise.treadmill-running': 'Koşu Bandında Koşu',
   'catalog.equipment.treadmill-machine': 'Koşu bandı',
   'catalog.exercise.elliptical-trainer': 'Eliptik Bisiklet Antrenmanı',

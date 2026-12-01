@@ -1,4 +1,12 @@
 export default {
+  'guide.indoor-rowing.scope': 'Rodd på roddmaskin',
+  'guide.indoor-rowing.setup.0':
+    'Spänn fast fötterna. Vid taget, sträck armarna och fäll lite fram från höfterna med smalbenen nästan lodräta.',
+  'guide.indoor-rowing.movement.0':
+    'Tryck först med benen, öppna höfterna och dra handtaget strax under revbenen. Håll handlederna raka.',
+  'guide.indoor-rowing.checks.0':
+    'Sträck armarna, fäll fram och böj knäna när handtaget passerat dem.',
+  'guide.indoor-rowing.mistakes.0': 'Glid lugnt tillbaka.',
   'guide.treadmill-running.scope': 'Löpning på löpband',
   'guide.treadmill-running.setup.0':
     'Fäst säkerhetsklämman i kläderna innan du startar. Börja gå och öka hastigheten stegvis.',

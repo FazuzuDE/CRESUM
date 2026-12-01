@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'indoor-rowing': [
+      'veslovací trenažér',
+      'veslování na ergometru',
+      'trénink na vesle',
+      'veslování na kardio stroji',
+      'veslařský ergometr',
+    ],
     'treadmill-running': [
       'běh na pásu',
       'běhání na pásu',
@@ -273,6 +280,11 @@ export default {
     ],
   },
   equipment: {
+    'rowing-machine': [
+      'veslovací trenažér',
+      'veslování na ergometru',
+      'trénink na vesle',
+    ],
     'treadmill-machine': ['Běžecký pás'],
     'elliptical-cross-trainer': [
       'eliptický trenažér',

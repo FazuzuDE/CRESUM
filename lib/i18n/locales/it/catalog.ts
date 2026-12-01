@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.indoor-rowing': 'Vogatore indoor',
+  'catalog.equipment.rowing-machine': 'Vogatore',
   'catalog.exercise.treadmill-running': 'Corsa sul tapis roulant',
   'catalog.equipment.treadmill-machine': 'Tapis roulant',
   'catalog.exercise.elliptical-trainer': 'Allenamento sull’ellittica',

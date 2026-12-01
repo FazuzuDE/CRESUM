@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'indoor-rowing': [
+      'rameur',
+      'aviron indoor',
+      'rowing sur ergomètre',
+      'rameur cardio',
+      'aviron sur machine',
+    ],
     'treadmill-running': [
       'courir sur tapis',
       'course sur tapis roulant',
@@ -227,6 +234,7 @@ export default {
     ],
   },
   equipment: {
+    'rowing-machine': ['rameur', 'aviron indoor', 'rowing sur ergomètre'],
     'treadmill-machine': ['Tapis roulant'],
     'elliptical-cross-trainer': [
       'elliptique',

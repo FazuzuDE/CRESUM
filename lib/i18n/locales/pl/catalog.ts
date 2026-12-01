@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.indoor-rowing': 'Wiosłowanie na ergometrze',
+  'catalog.equipment.rowing-machine': 'Ergometr wioślarski',
   'catalog.exercise.treadmill-running': 'Bieg na bieżni',
   'catalog.equipment.treadmill-machine': 'Bieżnia',
   'catalog.exercise.elliptical-trainer': 'Trening na orbitreku',

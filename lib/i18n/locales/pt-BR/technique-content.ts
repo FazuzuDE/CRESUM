@@ -1,4 +1,12 @@
 export default {
+  'guide.indoor-rowing.scope': 'Remo no ergômetro',
+  'guide.indoor-rowing.setup.0':
+    'Prenda os pés nas tiras. No início, estenda os braços, incline o tronco pelos quadris e mantenha as canelas quase verticais.',
+  'guide.indoor-rowing.movement.0':
+    'Empurre primeiro com as pernas, estenda o quadril e puxe a alça para logo abaixo das costelas. Mantenha os punhos retos.',
+  'guide.indoor-rowing.checks.0':
+    'Estenda os braços, incline-se para a frente e dobre os joelhos quando a alça passar.',
+  'guide.indoor-rowing.mistakes.0': 'Volte suavemente.',
   'guide.treadmill-running.scope': 'Corrida na esteira',
   'guide.treadmill-running.setup.0':
     'Prenda o clipe de segurança na roupa antes de ligar. Comece andando e aumente a velocidade aos poucos.',

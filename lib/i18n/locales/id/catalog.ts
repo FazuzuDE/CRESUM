@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.indoor-rowing': 'Mendayung dengan Mesin Kardio',
+  'catalog.equipment.rowing-machine': 'Mesin dayung',
   'catalog.exercise.treadmill-running': 'Lari di Treadmill',
   'catalog.equipment.treadmill-machine': 'Treadmill lari',
   'catalog.exercise.elliptical-trainer': 'Latihan dengan Mesin Eliptikal',

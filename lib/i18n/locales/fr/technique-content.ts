@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'indoor-rowing': {
+    scope: 'Rameur en salle',
+    setup: [
+      'Fixe les pieds avec les sangles. À la prise d’eau, allonge les bras, penche-toi légèrement depuis les hanches et garde les tibias presque verticaux.',
+    ],
+    movement: [
+      'Pousse d’abord avec les jambes, ouvre les hanches puis tire la poignée juste sous les côtes. Garde les poignets droits.',
+    ],
+    checks: [
+      'Tends les bras, incline-toi en avant puis fléchis les genoux quand la poignée les a dépassés.',
+    ],
+    mistakes: ['Reviens en douceur.'],
+  },
   'treadmill-running': {
     scope: 'Course sur tapis de course',
     setup: [

@@ -1,4 +1,12 @@
 export default {
+  'guide.indoor-rowing.scope': 'Remo no ergómetro',
+  'guide.indoor-rowing.setup.0':
+    'Prende os pés com as correias. No início, estende os braços, inclina-te ligeiramente pela anca e mantém as canelas quase verticais.',
+  'guide.indoor-rowing.movement.0':
+    'Empurra primeiro com as pernas, estende a anca e puxa a pega para baixo das costelas. Mantém os pulsos direitos.',
+  'guide.indoor-rowing.checks.0':
+    'Estende os braços, inclina-te para a frente e dobra os joelhos depois de a pega passar.',
+  'guide.indoor-rowing.mistakes.0': 'Regressa com suavidade.',
   'guide.treadmill-running.scope': 'Corrida na passadeira',
   'guide.treadmill-running.setup.0':
     'Prende a mola de segurança à roupa antes de começar. Começa a andar e aumenta a velocidade gradualmente.',

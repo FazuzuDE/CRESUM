@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'indoor-rowing': [
+      'Rudern Rudergerät',
+      'Rudern am Ergometer',
+      'Ruderergometer',
+      'Indoor Rudern',
+      'Rudertraining am Gerät',
+    ],
     'treadmill-running': [
       'Laufband laufen',
       'Laufen am Laufband',
@@ -233,6 +240,11 @@ export default {
     'lying-barbell-triceps-extension': ['Stirndrücken', 'French Press liegend'],
   },
   equipment: {
+    'rowing-machine': [
+      'Rudern Rudergerät',
+      'Rudern am Ergometer',
+      'Ruderergometer',
+    ],
     'treadmill-machine': ['Laufband'],
     'elliptical-cross-trainer': [
       'Crosstrainer',

@@ -1,4 +1,12 @@
 export default {
+  'guide.indoor-rowing.scope': 'Veslování na trenažéru',
+  'guide.indoor-rowing.setup.0':
+    'Připevni chodidla pásky. Na začátku záběru natáhni paže, mírně se předkloň v kyčlích a holeně drž skoro svisle.',
+  'guide.indoor-rowing.movement.0':
+    'Nejdřív se odtlač nohama, narovnej kyčle a přitáhni madlo těsně pod žebra. Zápěstí drž rovně.',
+  'guide.indoor-rowing.checks.0':
+    'Natáhni paže, předkloň se a kolena pokrč až po přejetí madla přes ně.',
+  'guide.indoor-rowing.mistakes.0': 'Vrať se plynule.',
   'guide.treadmill-running.scope': 'Běh na běžeckém pásu',
   'guide.treadmill-running.setup.0':
     'Před spuštěním připni bezpečnostní klip k oblečení. Začni chůzí a rychlost přidávej postupně.',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.indoor-rowing': 'Roning på romaskine',
+  'catalog.equipment.rowing-machine': 'Romaskine',
   'catalog.exercise.treadmill-running': 'Løb på løbebånd',
   'catalog.equipment.treadmill-machine': 'Løbebånd',
   'catalog.exercise.elliptical-trainer': 'Træning på crosstrainer',

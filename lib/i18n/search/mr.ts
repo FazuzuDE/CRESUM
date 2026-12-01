@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'indoor-rowing': [
+      'रोइंग मशीन',
+      'इनडोअर रोइंग',
+      'रोइंग एर्गोमीटर',
+      'कार्डिओ रोइंग',
+      'मशीनवर रोइंग',
+    ],
     'treadmill-running': [
       'ट्रेडमिल रनिंग',
       'ट्रेडमिल धाव',
@@ -347,6 +354,7 @@ export default {
     ],
   },
   equipment: {
+    'rowing-machine': ['रोइंग मशीन', 'इनडोअर रोइंग', 'रोइंग एर्गोमीटर'],
     'treadmill-machine': ['ट्रेडमिल'],
     'elliptical-cross-trainer': ['एलिप्टिकल मशीन', 'एलिप्टिकल ट्रेनर', 'क्रॉस ट्रेनर'],
     'pull-up-bar': ['पुल-अप बार'],

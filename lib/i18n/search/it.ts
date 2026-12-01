@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'indoor-rowing': [
+      'vogatore',
+      'vogata al vogatore',
+      'vogate al vogatore',
+      'remoergometro',
+      'allenamento di voga indoor',
+    ],
     'treadmill-running': [
       'correre sul tapis roulant',
       'corse sul tapis roulant',
@@ -216,6 +223,7 @@ export default {
     ],
   },
   equipment: {
+    'rowing-machine': ['vogatore', 'vogata al vogatore', 'vogate al vogatore'],
     'treadmill-machine': ['Tapis roulant'],
     'elliptical-cross-trainer': ['ellittica', 'ellittiche', 'bici ellittica'],
     'pull-up-bar': ['Sbarra per trazioni'],

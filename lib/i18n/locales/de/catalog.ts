@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.indoor-rowing': 'Rudern am Rudergerät',
+  'catalog.equipment.rowing-machine': 'Rudergerät',
   'catalog.exercise.treadmill-running': 'Laufen auf dem Laufband',
   'catalog.equipment.treadmill-machine': 'Laufband',
   'catalog.exercise.elliptical-trainer': 'Training auf dem Crosstrainer',

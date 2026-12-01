@@ -39,6 +39,7 @@ describe('canonical exercise metadata', () => {
               'standing-dual-cable-reverse-fly',
               'hanging-straight-leg-raise',
               'incline-barbell-bench-press',
+              'indoor-rowing',
               'treadmill-running',
               'elliptical-trainer',
               'incline-push-up',

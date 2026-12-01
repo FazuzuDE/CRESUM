@@ -1,4 +1,12 @@
 export default {
+  'guide.indoor-rowing.scope': 'Roeien op een roeiergometer',
+  'guide.indoor-rowing.setup.0':
+    'Zet je voeten vast met de riemen. Bij de inzet strek je de armen, scharnier je iets vanuit je heupen en houd je schenen bijna verticaal.',
+  'guide.indoor-rowing.movement.0':
+    'Duw eerst met de benen, strek je heupen en trek de greep net onder je ribben. Houd je polsen recht.',
+  'guide.indoor-rowing.checks.0':
+    'Strek je armen, buig voorover en buig de knieën pas als de greep er voorbij is.',
+  'guide.indoor-rowing.mistakes.0': 'Glijd rustig terug.',
   'guide.treadmill-running.scope': 'Hardlopen op de loopband',
   'guide.treadmill-running.setup.0':
     'Bevestig de veiligheidsclip vóór het starten aan je kleding. Begin wandelend en voer de snelheid geleidelijk op.',

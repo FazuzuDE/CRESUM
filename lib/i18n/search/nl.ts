@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'indoor-rowing': [
+      'roeiergometer',
+      'roeitrainer',
+      'indoor roeien',
+      'cardio op roeimachine',
+      'roeien op ergometer',
+    ],
     'treadmill-running': [
       'rennen op de loopband',
       'loopband hardlopen',
@@ -311,6 +318,7 @@ export default {
     ],
   },
   equipment: {
+    'rowing-machine': ['roeiergometer', 'roeitrainer', 'indoor roeien'],
     'treadmill-machine': ['Loopband'],
     'elliptical-cross-trainer': [
       'crosstrainer',

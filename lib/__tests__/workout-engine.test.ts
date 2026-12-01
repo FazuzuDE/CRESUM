@@ -187,7 +187,12 @@ it('saves and clears canonical exercise defaults without touching a running coun
   ).toEqual({});
 });
 
-it.each(['treadmill-walking', 'elliptical-trainer', 'treadmill-running'])(
+it.each([
+  'treadmill-walking',
+  'elliptical-trainer',
+  'treadmill-running',
+  'indoor-rowing',
+])(
   'persists %s without strength sets and records only elapsed cardio',
   async (exerciseId) => {
     const storage = memoryStorage();
