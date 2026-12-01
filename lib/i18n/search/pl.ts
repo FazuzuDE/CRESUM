@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-leg-curl': [
+      'uginanie nóg na stojąco',
+      'jednonóż uginanie na stojąco',
+      'stojący leg curl',
+    ],
     'vertical-leg-press': [
       'pionowa suwnica na nogi',
       'wyciskanie nogami na pionowej suwnicy',
@@ -254,6 +259,10 @@ export default {
     ],
   },
   equipment: {
+    'standing-leg-curl-machine': [
+      'maszyna leg curl na stojąco',
+      'maszyna do uginania nogi w pozycji stojącej',
+    ],
     'vertical-leg-press-machine': [
       'pionowa suwnica do nóg',
       'maszyna leg press pionowa',

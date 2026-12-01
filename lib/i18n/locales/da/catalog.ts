@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-leg-curl': 'Stående lårcurl',
+  'catalog.equipment.standing-leg-curl-machine': 'Maskine til stående lårcurl',
   'catalog.exercise.vertical-leg-press': 'Lodret benpres',
   'catalog.equipment.vertical-leg-press-machine': 'Lodret benpresmaskine',
   'catalog.exercise.stair-climbing': 'Trappetræning på maskine',

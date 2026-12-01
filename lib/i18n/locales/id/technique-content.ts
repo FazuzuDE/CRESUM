@@ -1,4 +1,13 @@
 export default {
+  'guide.standing-leg-curl.scope': 'Leg curl berdiri',
+  'guide.standing-leg-curl.setup.0':
+    'Sejajarkan lutut kaki yang dilatih dengan poros mesin. Atur rol di belakang betis, tepat di atas pergelangan kaki, sandarkan paha, dan pegang gagang.',
+  'guide.standing-leg-curl.movement.0':
+    'Jaga panggul tetap diam, tekuk lutut, dan bawa tumit mendekati bokong. Kembali perlahan tanpa menjatuhkan beban, lalu ulangi dengan kaki satunya.',
+  'guide.standing-leg-curl.checks.0':
+    'Hembuskan napas saat menekuk lutut dan tarik napas saat kembali.',
+  'guide.standing-leg-curl.mistakes.0':
+    'Jangan mengayun kaki, melengkungkan punggung bawah, atau memutar panggul untuk mengangkat beban.',
   'guide.vertical-leg-press.scope': 'Leg press vertikal',
   'guide.vertical-leg-press.setup.0':
     'Atur pembatas pengaman sesuai petunjuk. Berbaring di bawah kereta dengan punggung dan panggul disangga, lalu tempelkan kedua telapak kaki pada platform.',

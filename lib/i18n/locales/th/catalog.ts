@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-leg-curl': 'เลกเคิร์ลท่ายืน',
+  'catalog.equipment.standing-leg-curl-machine': 'เครื่องเลกเคิร์ลท่ายืน',
   'catalog.exercise.vertical-leg-press': 'เลกเพรสแนวตั้ง',
   'catalog.equipment.vertical-leg-press-machine': 'เครื่องเลกเพรสแนวตั้ง',
   'catalog.exercise.stair-climbing': 'ออกกำลังบนเครื่องเดินขึ้นบันได',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-leg-curl': 'スタンディングレッグカール',
+  'catalog.equipment.standing-leg-curl-machine': '立位レッグカールマシン',
   'catalog.exercise.vertical-leg-press': '縦型レッグプレス',
   'catalog.equipment.vertical-leg-press-machine': '縦型レッグプレスマシン',
   'catalog.exercise.stair-climbing': 'ステアクライマーで階段昇り',

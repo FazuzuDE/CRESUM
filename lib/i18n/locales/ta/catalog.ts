@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-leg-curl': 'நின்று செய்யும் லெக் கர்ல்',
+  'catalog.equipment.standing-leg-curl-machine': 'நின்று செய்யும் லெக் கர்ல் இயந்திரம்',
   'catalog.exercise.vertical-leg-press': 'செங்குத்து லெக் பிரஸ்',
   'catalog.equipment.vertical-leg-press-machine': 'செங்குத்து லெக் பிரஸ் இயந்திரம்',
   'catalog.exercise.stair-climbing': 'படிக்கட்டு இயந்திரப் பயிற்சி',

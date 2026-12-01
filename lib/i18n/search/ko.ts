@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'standing-leg-curl': [
+      '서서 하는 레그 컬',
+      '스탠딩 원 레그 컬',
+      '스탠딩 레그컬',
+    ],
     'vertical-leg-press': [
       '버티컬 레그 프레스',
       '누워서 수직 레그 프레스',
@@ -244,6 +249,10 @@ export default {
     ],
   },
   equipment: {
+    'standing-leg-curl-machine': [
+      '스탠딩 레그컬 머신',
+      '서서 하는 햄스트링 컬 기구',
+    ],
     'vertical-leg-press-machine': [
       '버티컬 레그 프레스 머신',
       '수직 레일 레그 프레스 기구',

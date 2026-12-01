@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-leg-curl': [
+      'reidenkoukistus seisten',
+      'yksijalkainen reidenkoukistus seisten',
+      'seisten leg curl',
+    ],
     'vertical-leg-press': [
       'pystyjalkaprässi',
       'jalkaprässi pystysuoraan',
@@ -434,6 +439,10 @@ export default {
     ],
   },
   equipment: {
+    'standing-leg-curl-machine': [
+      'seisova reidenkoukistuslaite',
+      'seisten leg curl -laite',
+    ],
     'vertical-leg-press-machine': [
       'pystyjalkaprässilaite',
       'jalkaprässi pystykiskoilla',

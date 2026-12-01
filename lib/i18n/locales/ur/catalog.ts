@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-leg-curl': 'کھڑے ہو کر لیگ کرل',
+  'catalog.equipment.standing-leg-curl-machine': 'کھڑے ہو کر لیگ کرل کی مشین',
   'catalog.exercise.vertical-leg-press': 'عمودی لیگ پریس',
   'catalog.equipment.vertical-leg-press-machine': 'عمودی لیگ پریس مشین',
   'catalog.exercise.stair-climbing': 'سیڑھی چڑھنے والی مشین پر ورزش',

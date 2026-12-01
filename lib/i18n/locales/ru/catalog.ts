@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.standing-leg-curl': 'Сгибание ноги стоя',
+  'catalog.equipment.standing-leg-curl-machine':
+    'Тренажёр для сгибания ноги стоя',
   'catalog.exercise.vertical-leg-press': 'Вертикальный жим ногами',
   'catalog.equipment.vertical-leg-press-machine':
     'Тренажёр для вертикального жима ногами',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-leg-curl': 'দাঁড়িয়ে লেগ কার্ল',
+  'catalog.equipment.standing-leg-curl-machine': 'দাঁড়িয়ে লেগ কার্লের মেশিন',
   'catalog.exercise.vertical-leg-press': 'ভার্টিক্যাল লেগ প্রেস',
   'catalog.equipment.vertical-leg-press-machine': 'ভার্টিক্যাল লেগ প্রেস মেশিন',
   'catalog.exercise.stair-climbing': 'সিঁড়ি ওঠার মেশিনে ব্যায়াম',

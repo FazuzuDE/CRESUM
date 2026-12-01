@@ -1,4 +1,12 @@
 export default {
+  'guide.standing-leg-curl.scope': 'スタンディングレッグカール',
+  'guide.standing-leg-curl.setup.0':
+    '動かす脚の膝をマシンの回転軸に合わせる。ローラーを足首のすぐ上の脚の後ろに置き、太ももをパッドに当ててハンドルを握る。',
+  'guide.standing-leg-curl.movement.0':
+    '骨盤を動かさず膝を曲げ、かかとをお尻に近づける。重りを落とさずゆっくり戻し、反対側も行う。',
+  'guide.standing-leg-curl.checks.0': '膝を曲げるときに吐き、戻すときに吸う。',
+  'guide.standing-leg-curl.mistakes.0':
+    '重りを上げるために脚を振ったり、腰を反らせたり、骨盤をひねったりしない。',
   'guide.vertical-leg-press.scope': '縦型レッグプレス',
   'guide.vertical-leg-press.setup.0':
     '説明書に従って安全ストッパーを調整する。スレッドの下に仰向けになり、背中と骨盤を支え、両足裏全体をプレートに置く。',

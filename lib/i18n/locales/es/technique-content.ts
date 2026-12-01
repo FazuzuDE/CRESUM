@@ -1,4 +1,13 @@
 export default {
+  'guide.standing-leg-curl.scope': 'Curl femoral de pie',
+  'guide.standing-leg-curl.setup.0':
+    'Alinea la rodilla de trabajo con el eje de la máquina. Coloca el rodillo por detrás de la pierna justo por encima del tobillo, apoya el muslo y sujeta las asas.',
+  'guide.standing-leg-curl.movement.0':
+    'Sin mover la pelvis, flexiona la rodilla y lleva el talón hacia los glúteos. Vuelve despacio sin dejar caer la carga y repite con la otra pierna.',
+  'guide.standing-leg-curl.checks.0':
+    'Exhala al flexionar e inhala al regresar.',
+  'guide.standing-leg-curl.mistakes.0':
+    'No balancees la pierna, arquees la zona lumbar ni gires la pelvis para levantar el peso.',
   'guide.vertical-leg-press.scope': 'Prensa vertical de piernas',
   'guide.vertical-leg-press.setup.0':
     'Ajusta los topes de seguridad según el manual. Túmbate bajo el carro, con espalda y pelvis apoyadas, y apoya las plantas de ambos pies en la plataforma.',

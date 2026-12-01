@@ -1,4 +1,13 @@
 export default {
+  'guide.standing-leg-curl.scope': 'Staande leg curl',
+  'guide.standing-leg-curl.setup.0':
+    'Lijn je werkende knie uit met het draaipunt van het toestel. Stel de rol achter je onderbeen af, net boven je enkel, steun met je bovenbeen en pak de handgrepen vast.',
+  'guide.standing-leg-curl.movement.0':
+    'Houd je bekken stil, buig je knie en breng je hiel richting je bil. Keer langzaam terug zonder het gewicht te laten vallen en herhaal met het andere been.',
+  'guide.standing-leg-curl.checks.0':
+    'Adem uit tijdens het buigen en in tijdens het teruggaan.',
+  'guide.standing-leg-curl.mistakes.0':
+    'Zwaai niet met je been, trek je onderrug niet hol en draai je bekken niet om het gewicht op te tillen.',
   'guide.vertical-leg-press.scope': 'Verticale leg press',
   'guide.vertical-leg-press.setup.0':
     'Stel de veiligheidsstops volgens de handleiding in. Ga onder de slede liggen met je rug en bekken ondersteund en zet beide voeten plat op het platform.',

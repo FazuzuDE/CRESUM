@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-leg-curl': 'Leg curl debout',
+  'catalog.equipment.standing-leg-curl-machine': 'Machine de leg curl debout',
   'catalog.exercise.vertical-leg-press': 'Presse à cuisses verticale',
   'catalog.equipment.vertical-leg-press-machine':
     'Machine de presse à cuisses verticale',

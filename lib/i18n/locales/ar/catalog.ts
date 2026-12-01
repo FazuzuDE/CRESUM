@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-leg-curl': 'ثني الساق واقفًا',
+  'catalog.equipment.standing-leg-curl-machine': 'جهاز ثني الساق واقفًا',
   'catalog.exercise.vertical-leg-press': 'ضغط الساقين العمودي',
   'catalog.equipment.vertical-leg-press-machine': 'جهاز ضغط الساقين العمودي',
   'catalog.exercise.stair-climbing': 'صعود الدرج على الجهاز',

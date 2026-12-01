@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-leg-curl': [
+      'งอเข่าท่ายืนกับเครื่อง',
+      'เลกเคิร์ลขาเดียวท่ายืน',
+      'standing leg curl',
+    ],
     'vertical-leg-press': ['ดันขาแนวตั้ง', 'นอนดันขาแนวตั้ง', 'vertical leg press'],
     'stair-climbing': [
       'เครื่องขึ้นบันได',
@@ -340,6 +345,7 @@ export default {
     ],
   },
   equipment: {
+    'standing-leg-curl-machine': ['เครื่องงอขาท่ายืน', 'เครื่องฝึกต้นขาด้านหลังแบบยืน'],
     'vertical-leg-press-machine': ['เครื่องดันขาแนวตั้ง', 'เครื่องเลกเพรสรางแนวตั้ง'],
     'stair-climber': ['เครื่องขึ้นบันได', 'เครื่องบันไดหมุน', 'สแตร์ไคลม์เบอร์'],
     'rowing-machine': ['เครื่องกรรเชียงบก', 'เครื่องพายเรือ', 'พายเรือในร่ม'],

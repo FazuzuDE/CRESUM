@@ -1,4 +1,13 @@
 export default {
+  'guide.standing-leg-curl.scope': 'Stående lårcurl',
+  'guide.standing-leg-curl.setup.0':
+    'Få arbejdsknæet på linje med maskinens drejepunkt. Placér rullen bag underbenet lige over anklen, støt låret, og tag fat i håndtagene.',
+  'guide.standing-leg-curl.movement.0':
+    'Hold bækkenet i ro, bøj arbejdsknæet, og før hælen mod bagdelen. Før benet langsomt tilbage uden at lade vægten falde, og gentag med det andet ben.',
+  'guide.standing-leg-curl.checks.0':
+    'Pust ud, når du bøjer knæet, og træk vejret ind på vej tilbage.',
+  'guide.standing-leg-curl.mistakes.0':
+    'Sving ikke benet, svaj ikke i lænden, og drej ikke bækkenet for at løfte vægten.',
   'guide.vertical-leg-press.scope': 'Lodret benpres',
   'guide.vertical-leg-press.setup.0':
     'Indstil sikkerhedsstoppene efter maskinens vejledning. Læg dig under slæden med støtte til ryg og bækken, og sæt begge fødder fladt på pladen.',

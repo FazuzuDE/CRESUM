@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'standing-leg-curl': [
+      'ليغ كيرل واقف',
+      'ثني ركبة واحدة واقفًا',
+      'ثني الساق على الجهاز واقفًا',
+    ],
     'vertical-leg-press': [
       'دفع الأرجل العمودي',
       'ليغ برس عمودي',
@@ -363,6 +368,10 @@ export default {
     ],
   },
   equipment: {
+    'standing-leg-curl-machine': [
+      'ماكينة ليغ كيرل واقف',
+      'جهاز ثني الركبة في وضع الوقوف',
+    ],
     'vertical-leg-press-machine': [
       'ماكينة ليغ برس عمودية',
       'جهاز ضغط الأرجل بسكك عمودية',

@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-leg-curl': [
+      'اسٹینڈنگ لیگ کرل',
+      'کھڑے ہو کر ایک ٹانگ کا کرل',
+      'مشین پر کھڑے ہو کر گھٹنا موڑنا',
+    ],
     'vertical-leg-press': [
       'ورٹیکل لیگ پریس',
       'لیٹ کر عمودی لیگ پریس',
@@ -472,6 +477,10 @@ export default {
     ],
   },
   equipment: {
+    'standing-leg-curl-machine': [
+      'اسٹینڈنگ لیگ کرل مشین',
+      'کھڑے ہو کر لیگ کرل کا آلہ',
+    ],
     'vertical-leg-press-machine': [
       'ورٹیکل لیگ پریس مشین',
       'عمودی لیگ پریس کا آلہ',

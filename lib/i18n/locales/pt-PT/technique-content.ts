@@ -1,4 +1,12 @@
 export default {
+  'guide.standing-leg-curl.scope': 'Flexão de perna em pé',
+  'guide.standing-leg-curl.setup.0':
+    'Alinha o joelho de trabalho com o eixo da máquina. Coloca o rolo atrás da perna, logo acima do tornozelo, apoia a coxa e agarra as pegas.',
+  'guide.standing-leg-curl.movement.0':
+    'Mantém a bacia imóvel, flete o joelho e aproxima o calcanhar dos glúteos. Regressa devagar sem largar a carga e repete com a outra perna.',
+  'guide.standing-leg-curl.checks.0': 'Expira ao fletir e inspira no regresso.',
+  'guide.standing-leg-curl.mistakes.0':
+    'Não balances a perna, não arqueies a zona lombar nem rodes a bacia para levantar a carga.',
   'guide.vertical-leg-press.scope': 'Prensa de pernas vertical',
   'guide.vertical-leg-press.setup.0':
     'Regula os batentes de segurança segundo o manual. Deita-te sob o carro com as costas e a bacia apoiadas e pousa ambos os pés por inteiro na plataforma.',

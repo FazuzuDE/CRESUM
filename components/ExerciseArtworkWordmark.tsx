@@ -65,6 +65,8 @@ export function ExerciseArtworkWordmark({
               imageKey === 'treadmill-machine' ||
               imageKey === 'vertical-leg-press' ||
               imageKey === 'vertical-leg-press-machine' ||
+              imageKey === 'standing-leg-curl' ||
+              imageKey === 'standing-leg-curl-machine' ||
               imageKey === 'stair-climbing' ||
               imageKey === 'stair-climber'
                 ? '#d5d9dc'

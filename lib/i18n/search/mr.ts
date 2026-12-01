@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'standing-leg-curl': [
+      'स्टँडिंग लेग कर्ल',
+      'उभे राहून एक पायाचा लेग कर्ल',
+      'यंत्रावर उभे राहून गुडघा वाकवणे',
+    ],
     'vertical-leg-press': [
       'उभ्या दिशेतील लेग प्रेस',
       'झोपून व्हर्टिकल लेग प्रेस',
@@ -366,6 +371,10 @@ export default {
     ],
   },
   equipment: {
+    'standing-leg-curl-machine': [
+      'उभे राहून लेग कर्लचे यंत्र',
+      'स्टँडिंग हॅमस्ट्रिंग कर्ल मशीन',
+    ],
     'vertical-leg-press-machine': [
       'उभ्या रेलचे लेग प्रेस यंत्र',
       'व्हर्टिकल लेग प्रेस उपकरण',

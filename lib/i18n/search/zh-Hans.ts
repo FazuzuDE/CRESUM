@@ -3,6 +3,7 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-leg-curl': ['站姿单腿弯举', '站姿屈膝弯举', '站姿腿后侧弯举'],
     'vertical-leg-press': ['垂直腿推', '仰卧垂直腿举', '直上直下腿举'],
     'stair-climbing': [
       '楼梯机',
@@ -206,6 +207,7 @@ export default {
     'lying-barbell-triceps-extension': ['杠铃碎颅者', '杠铃仰卧三头伸展'],
   },
   equipment: {
+    'standing-leg-curl-machine': ['站姿腿弯举器械', '站姿屈腿机'],
     'vertical-leg-press-machine': ['垂直腿推机', '竖轨腿举机'],
     'stair-climber': ['楼梯机', '爬楼机', '健身房爬楼梯'],
     'rowing-machine': ['划船机', '室内划船', '划船测功仪'],

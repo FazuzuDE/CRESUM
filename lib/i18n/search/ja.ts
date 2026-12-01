@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'standing-leg-curl': [
+      '立位レッグカール',
+      '立って片脚レッグカール',
+      'スタンディング・レッグカール',
+    ],
     'vertical-leg-press': [
       '垂直レッグプレス',
       'バーティカルレッグプレス',
@@ -339,6 +344,10 @@ export default {
     ],
   },
   equipment: {
+    'standing-leg-curl-machine': [
+      'スタンディングレッグカールマシン',
+      '立位レッグカール台',
+    ],
     'vertical-leg-press-machine': [
       '垂直レッグプレスマシン',
       '縦型レッグプレス台',

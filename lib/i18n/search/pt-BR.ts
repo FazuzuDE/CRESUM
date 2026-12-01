@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-leg-curl': [
+      'leg curl em pé',
+      'flexão unilateral de perna em pé',
+      'flexora vertical unilateral',
+    ],
     'vertical-leg-press': [
       'prensa vertical de pernas',
       'leg press vertical deitado',
@@ -241,6 +246,10 @@ export default {
     ],
   },
   equipment: {
+    'standing-leg-curl-machine': [
+      'máquina flexora em pé',
+      'máquina de leg curl em pé',
+    ],
     'vertical-leg-press-machine': [
       'aparelho de leg press vertical',
       'prensa de pernas com guias verticais',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-leg-curl': 'Leg curl berdiri',
+  'catalog.equipment.standing-leg-curl-machine': 'Mesin leg curl berdiri',
   'catalog.exercise.vertical-leg-press': 'Leg press vertikal',
   'catalog.equipment.vertical-leg-press-machine': 'Mesin leg press vertikal',
   'catalog.exercise.stair-climbing': 'Naik Tangga dengan Mesin Kardio',

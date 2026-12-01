@@ -1,4 +1,12 @@
 export default {
+  'guide.standing-leg-curl.scope': 'Gập chân đứng trên máy',
+  'guide.standing-leg-curl.setup.0':
+    'Căn đầu gối bên tập với trục quay của máy. Đặt con lăn sau cẳng chân ngay trên mắt cá, tựa đùi vào đệm và nắm tay cầm.',
+  'guide.standing-leg-curl.movement.0':
+    'Giữ khung chậu yên rồi gập gối để đưa gót chân về phía mông. Từ từ trở về mà không thả tạ và lặp lại với chân kia.',
+  'guide.standing-leg-curl.checks.0': 'Thở ra khi gập và hít vào khi trở về.',
+  'guide.standing-leg-curl.mistakes.0':
+    'Không vung chân, ưỡn lưng dưới hoặc xoay khung chậu để nâng tạ.',
   'guide.vertical-leg-press.scope': 'Đạp đùi thẳng đứng',
   'guide.vertical-leg-press.setup.0':
     'Chỉnh chốt chặn theo hướng dẫn. Nằm dưới bàn đạp trượt, tựa lưng và giữ khung chậu trên đệm, rồi đặt cả hai bàn chân lên bàn đạp.',

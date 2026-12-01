@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'standing-leg-curl': [
+      'standing leg curl',
+      'leg curl satu kaki berdiri',
+      'tekuk lutut berdiri dengan mesin',
+    ],
     'vertical-leg-press': [
       'tekan kaki vertikal',
       'leg press vertikal telentang',
@@ -283,6 +288,10 @@ export default {
     ],
   },
   equipment: {
+    'standing-leg-curl-machine': [
+      'mesin standing leg curl',
+      'alat leg curl berdiri',
+    ],
     'vertical-leg-press-machine': [
       'alat leg press vertikal',
       'mesin leg press rel tegak',

@@ -1,4 +1,13 @@
 export default {
+  'guide.standing-leg-curl.scope': 'Zakopávání ve stoje',
+  'guide.standing-leg-curl.setup.0':
+    'Srovnej koleno cvičící nohy s osou stroje. Nastav válec za bérec těsně nad kotník, opři stehno o podložku a drž madla.',
+  'guide.standing-leg-curl.movement.0':
+    'Nech pánev bez pohybu, pokrč koleno a přitáhni patu k hýždím. Pomalu se vrať bez upuštění zátěže, potom opakuj druhou nohou.',
+  'guide.standing-leg-curl.checks.0':
+    'Při pokrčení vydechni a při návratu se nadechni.',
+  'guide.standing-leg-curl.mistakes.0':
+    'Nešvihej nohou, neprohýbej bedra a nevytáčej pánev, abys zvedl zátěž.',
   'guide.vertical-leg-press.scope': 'Vertikální leg press',
   'guide.vertical-leg-press.setup.0':
     'Nastav bezpečnostní dorazy podle návodu. Lehni si pod saně, opři záda i pánev a polož obě chodidla naplocho na desku.',

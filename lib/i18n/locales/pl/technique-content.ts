@@ -1,4 +1,13 @@
 export default {
+  'guide.standing-leg-curl.scope': 'Uginanie nogi stojąc',
+  'guide.standing-leg-curl.setup.0':
+    'Ustaw kolano pracującej nogi na wysokości osi maszyny. Umieść wałek z tyłu podudzia, tuż nad stawem skokowym, oprzyj udo i chwyć uchwyty.',
+  'guide.standing-leg-curl.movement.0':
+    'Nie ruszając miednicą, zegnij kolano i przybliż piętę do pośladków. Wróć powoli, nie upuszczając obciążenia, i powtórz drugą nogą.',
+  'guide.standing-leg-curl.checks.0':
+    'Zrób wydech podczas zginania i wdech w fazie powrotu.',
+  'guide.standing-leg-curl.mistakes.0':
+    'Nie zamachuj się nogą, nie wyginaj lędźwi i nie obracaj miednicy, aby unieść ciężar.',
   'guide.vertical-leg-press.scope': 'Pionowe wyciskanie nogami',
   'guide.vertical-leg-press.setup.0':
     'Ustaw ograniczniki bezpieczeństwa zgodnie z instrukcją. Połóż się pod wózkiem, oprzyj plecy i miednicę, a całe stopy postaw na platformie.',

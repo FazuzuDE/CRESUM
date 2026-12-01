@@ -1,4 +1,10 @@
 export const techniqueSources = {
+  'body-masters-standing-leg-curl-manual': {
+    publisher: 'Body Masters',
+    title: 'Standing Leg Curl (S 110A) operator instructions',
+    url: 'https://www.gympart.com/TSB/Body%20Master/Strength/Body_Master/D/instruction_manual.pdf#page=55',
+    checkedOn: '2026-12-01',
+  },
   'titan-vertical-leg-press-manual': {
     publisher: 'Titan Fitness',
     title: 'Vertical Leg Press owner’s manual',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-leg-curl': 'Ayakta bacak bükme',
+  'catalog.equipment.standing-leg-curl-machine': 'Ayakta bacak bükme makinesi',
   'catalog.exercise.vertical-leg-press': 'Dikey bacak presi',
   'catalog.equipment.vertical-leg-press-machine': 'Dikey bacak presi makinesi',
   'catalog.exercise.stair-climbing': 'Merdiven Tırmanma Makinesi Antrenmanı',

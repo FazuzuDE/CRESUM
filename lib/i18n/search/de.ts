@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-leg-curl': [
+      'Beincurl stehend',
+      'einbeiniger Beinbeuger im Stehen',
+      'stehender Leg Curl',
+    ],
     'vertical-leg-press': [
       'vertikales Beindrücken',
       'Beinpresse senkrecht',
@@ -252,6 +257,10 @@ export default {
     'lying-barbell-triceps-extension': ['Stirndrücken', 'French Press liegend'],
   },
   equipment: {
+    'standing-leg-curl-machine': [
+      'stehende Beinbeugermaschine',
+      'Standing-Leg-Curl-Maschine',
+    ],
     'vertical-leg-press-machine': [
       'senkrechte Beinpressmaschine',
       'vertikales Beinpressgerät',

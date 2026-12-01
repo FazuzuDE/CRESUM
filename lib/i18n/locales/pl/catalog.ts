@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.standing-leg-curl': 'Uginanie nogi stojąc',
+  'catalog.equipment.standing-leg-curl-machine':
+    'Maszyna do uginania nóg stojąc',
   'catalog.exercise.vertical-leg-press': 'Pionowe wyciskanie nogami',
   'catalog.equipment.vertical-leg-press-machine':
     'Maszyna do pionowego wyciskania nogami',

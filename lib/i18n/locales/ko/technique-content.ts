@@ -1,4 +1,12 @@
 export default {
+  'guide.standing-leg-curl.scope': '스탠딩 레그 컬',
+  'guide.standing-leg-curl.setup.0':
+    '운동하는 쪽 무릎을 기구 회전축에 맞춘다. 롤러를 발목 바로 위 종아리 뒤에 놓고 허벅지를 패드에 대고 손잡이를 잡는다.',
+  'guide.standing-leg-curl.movement.0':
+    '골반을 움직이지 않고 무릎을 굽혀 발뒤꿈치를 엉덩이 쪽으로 당긴다. 중량을 떨어뜨리지 않고 천천히 돌아온 뒤 반대쪽도 반복한다.',
+  'guide.standing-leg-curl.checks.0': '굽힐 때 내쉬고 돌아올 때 들이마신다.',
+  'guide.standing-leg-curl.mistakes.0':
+    '중량을 들어 올리려고 다리를 휘두르거나 허리를 과하게 젖히거나 골반을 돌리지 않는다.',
   'guide.vertical-leg-press.scope': '수직 레그 프레스',
   'guide.vertical-leg-press.setup.0':
     '기구 안내에 따라 안전 스토퍼를 조절한다. 썰매 아래에 누워 등과 골반을 받침에 붙이고 양발 전체를 발판에 놓는다.',

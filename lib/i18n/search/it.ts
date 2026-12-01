@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-leg-curl': [
+      'leg curl unilaterale in piedi',
+      'flessione della gamba in piedi',
+      'curl femorali in piedi',
+    ],
     'vertical-leg-press': [
       'pressa verticale per gambe',
       'pressa per gambe verticale',
@@ -235,6 +240,10 @@ export default {
     ],
   },
   equipment: {
+    'standing-leg-curl-machine': [
+      'attrezzo leg curl in piedi',
+      'macchina per flessioni delle gambe in piedi',
+    ],
     'vertical-leg-press-machine': [
       'pressa a guide verticali',
       'attrezzo leg press verticale',
