@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'parallel-bar-dip': [
+      '雙槓撐體',
+      '雙槓臂屈伸無輔助',
+      '自重雙槓臂屈伸',
+      '雙槓曲臂撐',
+      '雙槓練胸臂屈伸',
+    ],
     'machine-hip-thrust': [
       '臀推機',
       '器械髖推',
@@ -136,6 +143,7 @@ export default {
     'lying-barbell-triceps-extension': ['躺姿槓鈴三頭伸展', '槓鈴碎顱者'],
   },
   equipment: {
+    'parallel-dip-bars': ['雙槓撐體', '雙槓臂屈伸無輔助', '自重雙槓臂屈伸'],
     'hip-thrust-machine': ['臀推機', '器械髖推', '臀推器械'],
     barbell: ['直槓', '奧林匹克槓'],
     dumbbell: ['手持啞鈴', '啞鈴組'],

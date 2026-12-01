@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.parallel-bar-dip': 'تمرين الغطس على المتوازي',
+  'catalog.equipment.parallel-dip-bars': 'قضبان متوازية للغطس',
   'catalog.exercise.machine-hip-thrust': 'دفع الورك على الجهاز',
   'catalog.equipment.hip-thrust-machine': 'جهاز دفع الورك',
   'catalog.exercise.incline-barbell-bench-press':

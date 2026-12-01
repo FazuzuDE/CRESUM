@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.parallel-bar-dip': 'Fundos nas barras paralelas',
+  'catalog.equipment.parallel-dip-bars': 'Barras paralelas para fundos',
   'catalog.exercise.machine-hip-thrust': 'Elevação da anca na máquina',
   'catalog.equipment.hip-thrust-machine': 'Máquina de elevação da anca',
   'catalog.exercise.incline-barbell-bench-press': 'Supino inclinado com barra',

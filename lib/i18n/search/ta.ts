@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'parallel-bar-dip': [
+      'இணைக் கம்பி டிப்',
+      'பேரலல் பார் டிப்ஸ்',
+      'உதவியில்லா டிப்ஸ்',
+      'உடல் எடை டிப்ஸ்',
+      'கம்பிகளில் செஸ்ட் டிப்ஸ்',
+    ],
     'machine-hip-thrust': [
       'ஹிப் த்ரஸ்ட் மெஷின்',
       'ஹிப் த்ரஸ்ட் இயந்திரம்',
@@ -189,6 +196,7 @@ export default {
     ],
   },
   equipment: {
+    'parallel-dip-bars': ['இணைக் கம்பி டிப்', 'பேரலல் பார் டிப்ஸ்', 'உதவியில்லா டிப்ஸ்'],
     'hip-thrust-machine': [
       'ஹிப் த்ரஸ்ட் மெஷின்',
       'ஹிப் த்ரஸ்ட் இயந்திரம்',

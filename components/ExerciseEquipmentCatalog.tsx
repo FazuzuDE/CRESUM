@@ -27,6 +27,7 @@ import { ExerciseArtworkWordmark } from './ExerciseArtworkWordmark';
 import { useLocalization } from './LocalizationProvider';
 
 const catalogArtwork: Record<string, ImageSourcePropType | undefined> = {
+  'parallel-dip-bars': require('../assets/equipment/parallel-dip-bars.webp'),
   'hip-thrust-machine': require('../assets/equipment/hip-thrust-machine.webp'),
   'short-straight-bar': require('../assets/equipment/short-straight-bar.webp'),
   rope: require('../assets/equipment/triceps-rope.webp'),
@@ -172,14 +173,16 @@ export function ExerciseEquipmentCatalog({
                     >
                       {item.id === 'kettlebell' ? (
                         <KettlebellCatalogArtwork size={s.image.width} />
-                      ) : source && item.id === 'hip-thrust-machine' ? (
+                      ) : source &&
+                        (item.id === 'hip-thrust-machine' ||
+                          item.id === 'parallel-dip-bars') ? (
                         <View style={s.image}>
                           <Image
                             source={source}
                             resizeMode="contain"
                             style={s.image}
                           />
-                          <ExerciseArtworkWordmark imageKey="hip-thrust-machine" />
+                          <ExerciseArtworkWordmark imageKey={item.id} />
                         </View>
                       ) : source ? (
                         <Image

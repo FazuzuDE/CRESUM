@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'parallel-bar-dip': [
+      'віджимання на брусах без допомоги',
+      'віджимань на брусах',
+      'відтискання на брусах',
+      'діпи на брусах',
+    ],
     'machine-hip-thrust': [
       'сідничні мости в тренажері',
       'сідничного мосту у тренажері',
@@ -244,6 +250,11 @@ export default {
     ],
   },
   equipment: {
+    'parallel-dip-bars': [
+      'віджимання на брусах без допомоги',
+      'віджимань на брусах',
+      'відтискання на брусах',
+    ],
     'hip-thrust-machine': [
       'сідничні мости в тренажері',
       'сідничного мосту у тренажері',

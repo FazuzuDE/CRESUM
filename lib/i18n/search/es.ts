@@ -3,6 +3,14 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'parallel-bar-dip': [
+      'fondo en paralelas',
+      'fondos en paralelas',
+      'fondos libres',
+      'fondos sin asistencia',
+      'dips en paralelas',
+      'fondos con peso corporal',
+    ],
     'machine-hip-thrust': [
       'hip thrust máquina',
       'hip thrusts en máquina',
@@ -166,6 +174,11 @@ export default {
     ],
   },
   equipment: {
+    'parallel-dip-bars': [
+      'fondo en paralelas',
+      'fondos en paralelas',
+      'fondos libres',
+    ],
     'hip-thrust-machine': [
       'hip thrust máquina',
       'hip thrusts en máquina',

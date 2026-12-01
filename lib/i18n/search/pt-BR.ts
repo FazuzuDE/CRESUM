@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'parallel-bar-dip': [
+      'mergulhos nas paralelas',
+      'mergulho sem assistência',
+      'dips na paralela',
+      'fundos nas paralelas',
+      'mergulho com peso corporal',
+    ],
     'machine-hip-thrust': [
       'hip thrust na máquina',
       'elevações pélvicas na máquina',
@@ -159,6 +166,11 @@ export default {
     ],
   },
   equipment: {
+    'parallel-dip-bars': [
+      'mergulhos nas paralelas',
+      'mergulho sem assistência',
+      'dips na paralela',
+    ],
     'hip-thrust-machine': [
       'hip thrust na máquina',
       'elevações pélvicas na máquina',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.parallel-bar-dip': 'Pompki na poręczach',
+  'catalog.equipment.parallel-dip-bars': 'Poręcze równoległe do dipów',
   'catalog.exercise.machine-hip-thrust': 'Hip thrust na maszynie',
   'catalog.equipment.hip-thrust-machine': 'Maszyna do hip thrustów',
   'catalog.exercise.incline-barbell-bench-press':

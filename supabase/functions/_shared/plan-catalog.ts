@@ -82,6 +82,7 @@ export default {
   'barbell-romanian-deadlift': 'barbell-romanian-deadlift',
   'dumbbell-romanian-deadlift': 'dumbbell-romanian-deadlift',
   'machine-hip-thrust': 'machine-hip-thrust',
+  'parallel-bar-dip': 'parallel-bar-dip',
   'barbell-hip-thrust': 'barbell-hip-thrust',
   'cable-glute-kickback': 'cable-glute-kickback',
   'standing-calf-raise': 'standing-calf-raise',

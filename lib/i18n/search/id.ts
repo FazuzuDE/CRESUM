@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'parallel-bar-dip': [
+      'dips palang paralel',
+      'dip tanpa bantuan',
+      'dip dengan berat badan',
+      'dips di palang sejajar',
+      'dip dada di palang',
+    ],
     'machine-hip-thrust': [
       'mesin hip thrust',
       'hip thrust mesin',
@@ -201,6 +208,11 @@ export default {
     ],
   },
   equipment: {
+    'parallel-dip-bars': [
+      'dips palang paralel',
+      'dip tanpa bantuan',
+      'dip dengan berat badan',
+    ],
     'hip-thrust-machine': [
       'mesin hip thrust',
       'hip thrust mesin',

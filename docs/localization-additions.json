@@ -2362,5 +2362,93 @@
     "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'panatta-fitevo-hip-thrust'/ObjectLiteralExpression",
     "kind": "bibliography",
     "reason": "Original citation title or publisher."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 372,
+    "text": "Parallel Bar Dip",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical equipment, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 375,
+    "text": "parallel-dip-bars",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable equipment or source key, not shown as literal copy."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 33,
+    "text": "Parallel Dip Bars",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical equipment, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 826,
+    "text": "Parallel Bar Dip",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'parallel-bar-dip'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical equipment, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 828,
+    "text": "Take a full grip on both bars. Support yourself with your arms straight, shoulders away from your ears and feet clear of the floor.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'parallel-bar-dip'",
+    "kind": "canonical",
+    "reason": "Canonical equipment, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 831,
+    "text": "Lean slightly forward and bend your elbows. Lower under control only as far as you can keep your shoulders stable, around 90° at the elbows if comfortable.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'parallel-bar-dip'",
+    "kind": "canonical",
+    "reason": "Canonical equipment, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 833,
+    "text": "Press back to straight arms.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'parallel-bar-dip'",
+    "kind": "canonical",
+    "reason": "Canonical equipment, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 835,
+    "text": "Keep your legs still and avoid dropping into the bottom position.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'parallel-bar-dip'",
+    "kind": "canonical",
+    "reason": "Canonical equipment, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 837,
+    "text": "ace-parallel-dip",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'parallel-bar-dip'",
+    "kind": "internal",
+    "reason": "Stable equipment or source key, not shown as literal copy."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 9,
+    "text": "American Council on Exercise",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'ace-parallel-dip'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original citation title or publisher."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 4,
+    "text": "ACE-Sponsored Research: Top 3 Most Effective Chest Exercises",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'ace-parallel-dip'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original citation title or publisher."
   }
 ]

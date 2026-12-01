@@ -1,4 +1,10 @@
 export const techniqueSources = {
+  'ace-parallel-dip': {
+    publisher: 'American Council on Exercise',
+    title: 'ACE-Sponsored Research: Top 3 Most Effective Chest Exercises',
+    url: 'https://www.acefitness.org/certifiednewsarticle/2884/ace-sponsored-research-top-3-most-effective-chest-exercises/',
+    checkedOn: '2026-11-30',
+  },
   'panatta-fitevo-hip-thrust': {
     publisher: 'Panatta',
     title: 'FitEvo Hip Thrust',

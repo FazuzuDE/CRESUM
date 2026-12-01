@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'parallel-bar-dip': [
+      'pompka na poręczach',
+      'pompek na poręczach',
+      'dipy na poręczach',
+      'dipy bez asysty',
+      'dipy z masą ciała',
+    ],
     'machine-hip-thrust': [
       'hip thrust maszyna',
       'hip thrusta na maszynie',
@@ -172,6 +179,11 @@ export default {
     ],
   },
   equipment: {
+    'parallel-dip-bars': [
+      'pompka na poręczach',
+      'pompek na poręczach',
+      'dipy na poręczach',
+    ],
     'hip-thrust-machine': [
       'hip thrust maszyna',
       'hip thrusta na maszynie',

@@ -3,6 +3,14 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'parallel-bar-dip': [
+      'chống xà kép',
+      'dip xà kép',
+      'dips xà kép',
+      'nhúng xà kép',
+      'dip không trợ lực',
+      'dip ngực trên xà kép',
+    ],
     'machine-hip-thrust': [
       'máy hip thrust',
       'hip thrust bằng máy',
@@ -325,6 +333,7 @@ export default {
     ],
   },
   equipment: {
+    'parallel-dip-bars': ['chống xà kép', 'dip xà kép', 'dips xà kép'],
     'hip-thrust-machine': [
       'máy hip thrust',
       'hip thrust bằng máy',

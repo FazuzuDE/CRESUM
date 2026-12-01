@@ -1,4 +1,12 @@
 export default {
+  'guide.parallel-bar-dip.scope': 'Dip alle parallele',
+  'guide.parallel-bar-dip.setup.0':
+    'Afferra entrambe le barre con la presa chiusa. Sostieniti a braccia distese, con le spalle lontane dalle orecchie e i piedi sollevati.',
+  'guide.parallel-bar-dip.movement.0':
+    'Inclinati leggermente in avanti e piega i gomiti. Scendi con controllo finché le spalle restano stabili, fino a circa 90° ai gomiti se ti senti a tuo agio.',
+  'guide.parallel-bar-dip.checks.0': 'Spingi per tornare a braccia distese.',
+  'guide.parallel-bar-dip.mistakes.0':
+    'Tieni ferme le gambe e non lasciarti cadere in basso.',
   'guide.machine-hip-thrust.scope': 'Hip thrust alla macchina',
   'guide.machine-hip-thrust.setup.0':
     'Appoggia la parte alta della schiena al supporto e metti entrambi i piedi sulla pedana. Posiziona il rullo nella piega delle anche, non sull’addome. Sgancia il fermo come indicato sulla macchina.',

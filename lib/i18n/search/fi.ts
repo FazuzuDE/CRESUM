@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'parallel-bar-dip': [
+      'dipit nojapuilla',
+      'nojapuudippi',
+      'dipit ilman avustusta',
+      'kehonpainodippi',
+      'dippipunnerrus nojapuilla',
+    ],
     'machine-hip-thrust': [
       'lantionnostot laitteessa',
       'lantionnostolaite',
@@ -352,6 +359,11 @@ export default {
     ],
   },
   equipment: {
+    'parallel-dip-bars': [
+      'dipit nojapuilla',
+      'nojapuudippi',
+      'dipit ilman avustusta',
+    ],
     'hip-thrust-machine': [
       'lantionnostot laitteessa',
       'lantionnostolaite',

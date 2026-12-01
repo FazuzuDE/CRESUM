@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'parallel-bar-dip': [
+      '双杠撑体',
+      '双杠臂屈伸无辅助',
+      '自重双杠臂屈伸',
+      '双杠曲臂撑',
+      '双杠练胸臂屈伸',
+    ],
     'machine-hip-thrust': [
       '臀推机',
       '器械髋推',
@@ -128,6 +135,7 @@ export default {
     'lying-barbell-triceps-extension': ['杠铃碎颅者', '杠铃仰卧三头伸展'],
   },
   equipment: {
+    'parallel-dip-bars': ['双杠撑体', '双杠臂屈伸无辅助', '自重双杠臂屈伸'],
     'hip-thrust-machine': ['臀推机', '器械髋推', '臀推器械'],
     barbell: ['直杠', '奥杆'],
     dumbbell: ['手铃', '哑铃器材'],

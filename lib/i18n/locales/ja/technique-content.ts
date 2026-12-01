@@ -1,4 +1,12 @@
 export default {
+  'guide.parallel-bar-dip.scope': '平行棒ディップス',
+  'guide.parallel-bar-dip.setup.0':
+    '両方のバーをしっかり握ります。腕を伸ばして体を支え、肩をすくめず、足を床から離します。',
+  'guide.parallel-bar-dip.movement.0':
+    '軽く前傾して肘を曲げます。肩が安定する範囲でゆっくり下がり、無理がなければ肘を約90°まで曲げます。',
+  'guide.parallel-bar-dip.checks.0': '押し上げて腕を伸ばします。',
+  'guide.parallel-bar-dip.mistakes.0':
+    '脚を振らず、最下点へ急に落ち込まないようにします。',
   'guide.machine-hip-thrust.scope': 'マシン・ヒップスラスト',
   'guide.machine-hip-thrust.setup.0':
     '背中の上部をパッドに当て、両足をプレートに置きます。ローラーはお腹ではなく股関節の付け根に当て、機器の指示に従って安全ロックを解除します。',

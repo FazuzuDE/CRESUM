@@ -1,4 +1,12 @@
 export default {
+  'guide.parallel-bar-dip.scope': 'Dips på parallelle stenger',
+  'guide.parallel-bar-dip.setup.0':
+    'Grip godt rundt begge stengene. Hold deg oppe på strake armer med skuldrene bort fra ørene og føttene over gulvet.',
+  'guide.parallel-bar-dip.movement.0':
+    'Len deg litt fram og bøy albuene. Senk deg kontrollert så lenge skuldrene er stabile, gjerne til rundt 90° i albuene hvis det føles greit.',
+  'guide.parallel-bar-dip.checks.0': 'Press deg tilbake til strake armer.',
+  'guide.parallel-bar-dip.mistakes.0':
+    'Hold beina i ro og ikke fall ned i bunnposisjonen.',
   'guide.machine-hip-thrust.scope': 'Hip thrust i maskin',
   'guide.machine-hip-thrust.setup.0':
     'Støtt øvre rygg mot puten, og sett begge føttene på platen. Plasser rullen i hoftefolden, ikke over magen. Løsne sperren etter anvisningen på maskinen.',

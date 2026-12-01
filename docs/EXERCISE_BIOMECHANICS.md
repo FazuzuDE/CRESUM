@@ -177,3 +177,14 @@ gluteus maximus as primary and hamstrings as secondary, on both sides. It does
 not infer percentages or color inactive gluteal subdivisions.
 
 Manufacturer reference: [Panatta FitEvo Hip Thrust](https://www.panattasport.com/en/fit-evo/hip-thrust/).
+
+## Unassisted parallel-bar dip
+
+Use two fixed rails and a closed grip. Start in a stable upper support,
+lower with a slight forward lean only through a comfortable controlled range,
+then press back to straight arms. Neither a bench dip nor the counterweighted
+assisted variant; the feet do not touch the apparatus or floor in either
+frame. Chest and triceps drive the press, with anterior deltoid assistance.
+Treat roughly 90° elbow flexion as a reference, not a required depth.
+
+Reference: [ACE-supported chest exercise testing and dip instructions](https://www.acefitness.org/certifiednewsarticle/2884/ace-sponsored-research-top-3-most-effective-chest-exercises/).

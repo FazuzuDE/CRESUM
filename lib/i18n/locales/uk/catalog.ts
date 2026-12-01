@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.parallel-bar-dip': 'Віджимання на брусах',
+  'catalog.equipment.parallel-dip-bars': 'Паралельні бруси',
   'catalog.exercise.machine-hip-thrust': 'Сідничний міст у тренажері',
   'catalog.equipment.hip-thrust-machine': 'Тренажер для сідничного мосту',
   'catalog.exercise.incline-barbell-bench-press': 'Жим штанги на похилій лаві',

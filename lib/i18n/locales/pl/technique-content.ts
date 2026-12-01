@@ -1,4 +1,12 @@
 export default {
+  'guide.parallel-bar-dip.scope': 'Pompki na poręczach',
+  'guide.parallel-bar-dip.setup.0':
+    'Chwyć obie poręcze pełnym chwytem. Podeprzyj się na prostych rękach z barkami z dala od uszu i stopami nad podłogą.',
+  'guide.parallel-bar-dip.movement.0':
+    'Pochyl się lekko w przód i zegnij łokcie. Opuszczaj się kontrolowanie, dopóki barki są stabilne, przy dobrej tolerancji do około 90° w łokciach.',
+  'guide.parallel-bar-dip.checks.0': 'Odepchnij się do wyprostowanych rąk.',
+  'guide.parallel-bar-dip.mistakes.0':
+    'Nie kołysz nogami ani nie opadaj gwałtownie w dół.',
   'guide.machine-hip-thrust.scope': 'Hip thrust na maszynie',
   'guide.machine-hip-thrust.setup.0':
     'Oprzyj górną część pleców o poduszkę i ustaw obie stopy na platformie. Umieść wałek w zgięciu bioder, nie na brzuchu. Zwolnij blokadę zgodnie z instrukcją maszyny.',

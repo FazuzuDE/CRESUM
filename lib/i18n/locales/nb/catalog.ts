@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.parallel-bar-dip': 'Dips på parallelle stenger',
+  'catalog.equipment.parallel-dip-bars': 'Parallelle dipsstenger',
   'catalog.exercise.machine-hip-thrust': 'Hip thrust i maskin',
   'catalog.equipment.hip-thrust-machine': 'Hofteløftmaskin',
   'catalog.exercise.incline-barbell-bench-press':

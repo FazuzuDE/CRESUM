@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.parallel-bar-dip': 'সমান্তরাল বারে ডিপস',
+  'catalog.equipment.parallel-dip-bars': 'ডিপসের সমান্তরাল বার',
   'catalog.exercise.machine-hip-thrust': 'মেশিনে হিপ থ্রাস্ট',
   'catalog.equipment.hip-thrust-machine': 'হিপ থ্রাস্ট মেশিন',
   'catalog.exercise.incline-barbell-bench-press': 'ইনক্লাইন বারবেল বেঞ্চ প্রেস',

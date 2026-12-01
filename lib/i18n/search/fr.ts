@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'parallel-bar-dip': [
+      'dips barres parallèles',
+      'dips sans assistance',
+      'dips au poids du corps',
+      'répulsions aux barres parallèles',
+      'dips pour les pectoraux',
+    ],
     'machine-hip-thrust': [
       'hip thrust machine',
       'hip thrusts à la machine',
@@ -164,6 +171,11 @@ export default {
     ],
   },
   equipment: {
+    'parallel-dip-bars': [
+      'dips barres parallèles',
+      'dips sans assistance',
+      'dips au poids du corps',
+    ],
     'hip-thrust-machine': [
       'hip thrust machine',
       'hip thrusts à la machine',

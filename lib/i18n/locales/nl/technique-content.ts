@@ -1,4 +1,13 @@
 export default {
+  'guide.parallel-bar-dip.scope': 'Dips aan parallelle stangen',
+  'guide.parallel-bar-dip.setup.0':
+    'Pak beide stangen stevig vast. Steun op gestrekte armen, houd je schouders weg van je oren en je voeten boven de vloer.',
+  'guide.parallel-bar-dip.movement.0':
+    'Leun licht voorover en buig je ellebogen. Zak rustig zolang je schouders stabiel blijven, bij goed gevoel tot ongeveer 90° in je ellebogen.',
+  'guide.parallel-bar-dip.checks.0':
+    'Duw jezelf weer omhoog tot gestrekte armen.',
+  'guide.parallel-bar-dip.mistakes.0':
+    'Houd je benen stil en laat je onderin niet vallen.',
   'guide.machine-hip-thrust.scope': 'Hip thrust op de machine',
   'guide.machine-hip-thrust.setup.0':
     'Steun met je bovenrug op het kussen en zet beide voeten op het platform. Plaats de rol in de heupplooi, niet op je buik. Ontgrendel de machine volgens de instructies.',

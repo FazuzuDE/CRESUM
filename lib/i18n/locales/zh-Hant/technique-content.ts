@@ -1,4 +1,11 @@
 export default {
+  'guide.parallel-bar-dip.scope': '雙槓臂屈伸',
+  'guide.parallel-bar-dip.setup.0':
+    '雙手握緊雙槓。伸直手臂支撐身體，肩膀遠離耳朵，雙腳離地。',
+  'guide.parallel-bar-dip.movement.0':
+    '身體略向前傾並屈肘。在肩膀保持穩定的範圍內緩慢下降，舒適時可讓肘部彎曲約90°。',
+  'guide.parallel-bar-dip.checks.0': '向上推至雙臂重新伸直。',
+  'guide.parallel-bar-dip.mistakes.0': '腿部保持不動，不要突然掉到最低點。',
   'guide.machine-hip-thrust.scope': '器械臀推',
   'guide.machine-hip-thrust.setup.0':
     '將上背靠在軟墊上，雙腳踩穩踏板。把滾墊抵在髖部摺痕處，不要壓在腹部。依器材說明解除安全鎖。',

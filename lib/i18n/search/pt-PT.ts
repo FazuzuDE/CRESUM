@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'parallel-bar-dip': [
+      'fundos em paralelas',
+      'fundo nas paralelas',
+      'fundos sem assistência',
+      'dips nas paralelas',
+      'fundos com peso corporal',
+    ],
     'machine-hip-thrust': [
       'hip thrust na máquina',
       'hip thrust máquina',
@@ -213,6 +220,11 @@ export default {
     ],
   },
   equipment: {
+    'parallel-dip-bars': [
+      'fundos em paralelas',
+      'fundo nas paralelas',
+      'fundos sem assistência',
+    ],
     'hip-thrust-machine': [
       'hip thrust na máquina',
       'hip thrust máquina',

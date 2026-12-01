@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'parallel-bar-dip': [
+      'ดิปบาร์คู่',
+      'ดิพบนบาร์คู่',
+      'ดิปไม่ใช้ตัวช่วย',
+      'ดิปด้วยน้ำหนักตัว',
+      'ดิปอกบนบาร์คู่',
+    ],
     'machine-hip-thrust': [
       'เครื่องฮิปทรัสต์',
       'ฮิปทรัสต์เครื่อง',
@@ -260,6 +267,7 @@ export default {
     ],
   },
   equipment: {
+    'parallel-dip-bars': ['ดิปบาร์คู่', 'ดิพบนบาร์คู่', 'ดิปไม่ใช้ตัวช่วย'],
     'hip-thrust-machine': ['เครื่องฮิปทรัสต์', 'ฮิปทรัสต์เครื่อง', 'ฮิป ทรัสต์ เครื่อง'],
     barbell: ['บาร์ เบล', 'คานยกน้ำหนัก', 'barbell'],
     dumbbell: ['ดัม เบล', 'ตุ้มดัมเบล', 'dumbbell'],

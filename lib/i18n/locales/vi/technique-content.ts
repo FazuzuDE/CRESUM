@@ -1,4 +1,12 @@
 export default {
+  'guide.parallel-bar-dip.scope': 'Chống đẩy trên xà kép',
+  'guide.parallel-bar-dip.setup.0':
+    'Nắm chắc cả hai thanh xà. Chống người trên tay thẳng, giữ vai xa tai và chân không chạm sàn.',
+  'guide.parallel-bar-dip.movement.0':
+    'Hơi nghiêng người về trước và gập khuỷu tay. Hạ xuống có kiểm soát khi vai còn ổn định, tới khoảng 90° ở khuỷu tay nếu thấy thoải mái.',
+  'guide.parallel-bar-dip.checks.0': 'Đẩy người lên tới khi tay thẳng trở lại.',
+  'guide.parallel-bar-dip.mistakes.0':
+    'Giữ chân yên và không thả rơi người ở vị trí thấp.',
   'guide.machine-hip-thrust.scope': 'Đẩy hông bằng máy',
   'guide.machine-hip-thrust.setup.0':
     'Tựa lưng trên vào đệm và đặt cả hai bàn chân lên bàn đạp. Đặt con lăn ở nếp gấp hông, không đặt lên bụng. Nhả chốt an toàn theo hướng dẫn của máy.',

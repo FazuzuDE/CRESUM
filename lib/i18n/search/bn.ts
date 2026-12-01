@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'parallel-bar-dip': [
+      'সমান্তরাল বারে ডিপ',
+      'প্যারালাল বার ডিপস',
+      'বিনা সহায়তায় ডিপস',
+      'শরীরের ওজনে ডিপস',
+      'বারে চেস্ট ডিপস',
+    ],
     'machine-hip-thrust': [
       'হিপ থ্রাস্ট মেশিন',
       'মেশিন হিপ থ্রাস্ট',
@@ -296,6 +303,11 @@ export default {
     ],
   },
   equipment: {
+    'parallel-dip-bars': [
+      'সমান্তরাল বারে ডিপ',
+      'প্যারালাল বার ডিপস',
+      'বিনা সহায়তায় ডিপস',
+    ],
     'hip-thrust-machine': [
       'হিপ থ্রাস্ট মেশিন',
       'মেশিন হিপ থ্রাস্ট',

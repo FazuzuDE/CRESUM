@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.parallel-bar-dip': 'Mergulho nas barras paralelas',
+  'catalog.equipment.parallel-dip-bars': 'Barras paralelas para mergulho',
   'catalog.exercise.machine-hip-thrust': 'Elevação pélvica na máquina',
   'catalog.equipment.hip-thrust-machine': 'Máquina de elevação pélvica',
   'catalog.exercise.incline-barbell-bench-press': 'Supino inclinado com barra',

@@ -1,4 +1,12 @@
 export default {
+  'guide.parallel-bar-dip.scope': 'Dip pada Palang Paralel',
+  'guide.parallel-bar-dip.setup.0':
+    'Genggam kedua palang erat-erat. Topang tubuh dengan lengan lurus, bahu jauh dari telinga dan kaki tidak menyentuh lantai.',
+  'guide.parallel-bar-dip.movement.0':
+    'Condongkan badan sedikit ke depan dan tekuk siku. Turun dengan terkendali selama bahu tetap stabil, hingga siku sekitar 90° jika nyaman.',
+  'guide.parallel-bar-dip.checks.0': 'Dorong hingga lengan kembali lurus.',
+  'guide.parallel-bar-dip.mistakes.0':
+    'Jaga kaki tetap diam dan jangan jatuh ke posisi bawah.',
   'guide.machine-hip-thrust.scope': 'Hip Thrust dengan Mesin',
   'guide.machine-hip-thrust.setup.0':
     'Sandarkan punggung atas pada bantalan dan letakkan kedua kaki di pijakan. Tempatkan rol di lipatan pinggul, bukan di perut. Lepas pengunci sesuai petunjuk mesin.',

@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'parallel-bar-dip': [
+      'متوازی سلاخوں پر ڈپ',
+      'بغیر مدد ڈپس',
+      'جسمانی وزن سے ڈپس',
+      'پیرا لیل بار ڈپس',
+      'سینے کے ڈپس متوازی سلاخوں پر',
+    ],
     'machine-hip-thrust': [
       'ہپ تھرسٹ مشین',
       'مشین والے ہپ تھرسٹ',
@@ -390,6 +397,11 @@ export default {
     ],
   },
   equipment: {
+    'parallel-dip-bars': [
+      'متوازی سلاخوں پر ڈپ',
+      'بغیر مدد ڈپس',
+      'جسمانی وزن سے ڈپس',
+    ],
     'hip-thrust-machine': [
       'ہپ تھرسٹ مشین',
       'مشین والے ہپ تھرسٹ',

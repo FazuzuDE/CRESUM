@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'parallel-bar-dip': [
+      'Barren Dips',
+      'Dips ohne Unterstützung',
+      'Barrenstützbeugen',
+      'Dips mit Körpergewicht',
+      'Brust Dips am Barren',
+    ],
     'machine-hip-thrust': [
       'Hip Thrust Maschine',
       'Hip Thrusts an der Maschine',
@@ -170,6 +177,11 @@ export default {
     'lying-barbell-triceps-extension': ['Stirndrücken', 'French Press liegend'],
   },
   equipment: {
+    'parallel-dip-bars': [
+      'Barren Dips',
+      'Dips ohne Unterstützung',
+      'Barrenstützbeugen',
+    ],
     'hip-thrust-machine': [
       'Hip Thrust Maschine',
       'Hip Thrusts an der Maschine',

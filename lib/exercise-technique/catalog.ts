@@ -821,6 +821,21 @@ export const techniqueCatalog = {
     ],
     sources: ['ace-311'],
   },
+  'parallel-bar-dip': {
+    revision: 1,
+    scope: 'Parallel Bar Dip',
+    setup: [
+      'Take a full grip on both bars. Support yourself with your arms straight, shoulders away from your ears and feet clear of the floor.',
+    ],
+    movement: [
+      'Lean slightly forward and bend your elbows. Lower under control only as far as you can keep your shoulders stable, around 90° at the elbows if comfortable.',
+    ],
+    checks: ['Press back to straight arms.'],
+    mistakes: [
+      'Keep your legs still and avoid dropping into the bottom position.',
+    ],
+    sources: ['ace-parallel-dip'],
+  },
   'assisted-dip-machine': {
     revision: 1,
     scope: 'Counterweighted dip machine.',

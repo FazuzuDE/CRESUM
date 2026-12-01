@@ -1,4 +1,12 @@
 export default {
+  'guide.parallel-bar-dip.scope': 'Kliky na bradlech',
+  'guide.parallel-bar-dip.setup.0':
+    'Uchop obě bradla celým úchopem. Vzepři se na natažených pažích, ramena drž dál od uší a chodidla nad podlahou.',
+  'guide.parallel-bar-dip.movement.0':
+    'Mírně se nakloň vpřed a pokrč lokty. Spouštěj se pod kontrolou, dokud udržíš ramena stabilní, při pohodlném rozsahu zhruba do pravého úhlu v loktech.',
+  'guide.parallel-bar-dip.checks.0': 'Vytlač se zpět do natažených paží.',
+  'guide.parallel-bar-dip.mistakes.0':
+    'Nohy drž v klidu a dole se nenech propadnout.',
   'guide.machine-hip-thrust.scope': 'Hip thrust na stroji',
   'guide.machine-hip-thrust.setup.0':
     'Opři horní část zad o podložku a polož obě chodidla na plošinu. Umísti válec do ohybu kyčlí, ne na břicho. Uvolni pojistku podle pokynů na stroji.',

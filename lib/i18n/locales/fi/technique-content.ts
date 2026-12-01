@@ -1,4 +1,12 @@
 export default {
+  'guide.parallel-bar-dip.scope': 'Dippi nojapuilla',
+  'guide.parallel-bar-dip.setup.0':
+    'Ota tukeva ote molemmista tangoista. Kannattele itseäsi suorilla käsillä, hartiat irti korvista ja jalat ilmassa.',
+  'guide.parallel-bar-dip.movement.0':
+    'Nojaa hieman eteen ja koukista kyynärpäitä. Laskeudu hallitusti niin pitkälle kuin hartiat pysyvät vakaina, noin 90 asteeseen kyynärpäissä, jos se tuntuu hyvältä.',
+  'guide.parallel-bar-dip.checks.0': 'Punnerra takaisin suorille käsille.',
+  'guide.parallel-bar-dip.mistakes.0':
+    'Pidä jalat paikoillaan äläkä pudottaudu ala-asentoon.',
   'guide.machine-hip-thrust.scope': 'Lantionnosto laitteessa',
   'guide.machine-hip-thrust.setup.0':
     'Tue yläselkä pehmusteeseen ja aseta molemmat jalat levylle. Aseta rulla lonkkataipeeseen, ei vatsan päälle. Vapauta lukitus laitteen ohjeen mukaan.',

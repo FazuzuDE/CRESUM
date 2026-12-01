@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.parallel-bar-dip': 'Dips aux barres parallèles',
+  'catalog.equipment.parallel-dip-bars': 'Barres parallèles de dips',
   'catalog.exercise.machine-hip-thrust': 'Hip thrust à la machine',
   'catalog.equipment.hip-thrust-machine': 'Machine à hip thrust',
   'catalog.exercise.incline-barbell-bench-press':

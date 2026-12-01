@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.parallel-bar-dip': 'Dippi nojapuilla',
+  'catalog.equipment.parallel-dip-bars': 'Dippinojapuut',
   'catalog.exercise.machine-hip-thrust': 'Lantionnosto laitteessa',
   'catalog.equipment.hip-thrust-machine': 'Lantionnostolaite',
   'catalog.exercise.incline-barbell-bench-press':

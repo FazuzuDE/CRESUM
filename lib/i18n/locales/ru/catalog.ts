@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.parallel-bar-dip': 'Отжимания на брусьях',
+  'catalog.equipment.parallel-dip-bars': 'Параллельные брусья',
   'catalog.exercise.machine-hip-thrust': 'Ягодичный мост в тренажёре',
   'catalog.equipment.hip-thrust-machine': 'Тренажёр для ягодичного моста',
   'catalog.exercise.incline-barbell-bench-press':

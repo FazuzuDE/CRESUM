@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'parallel-bar-dip': [
+      'dip aan parallelle stangen',
+      'dips zonder hulp',
+      'dips met lichaamsgewicht',
+      'dips op brug',
+      'borstdips aan stangen',
+    ],
     'machine-hip-thrust': [
       'hip thrust machine',
       'hip thrusts op de machine',
@@ -248,6 +255,11 @@ export default {
     ],
   },
   equipment: {
+    'parallel-dip-bars': [
+      'dip aan parallelle stangen',
+      'dips zonder hulp',
+      'dips met lichaamsgewicht',
+    ],
     'hip-thrust-machine': [
       'hip thrust machine',
       'hip thrusts op de machine',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.parallel-bar-dip': 'متوازی سلاخوں پر ڈپس',
+  'catalog.equipment.parallel-dip-bars': 'متوازی ڈِپ سلاخیں',
   'catalog.exercise.machine-hip-thrust': 'مشین پر ہپ تھرسٹ',
   'catalog.equipment.hip-thrust-machine': 'ہپ تھرسٹ مشین',
   'catalog.exercise.incline-barbell-bench-press': 'ڈھلوان بینچ پر باربل پریس',
