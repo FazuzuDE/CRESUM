@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'incline-smith-machine-press': [
+      'supinos inclinados na Smith',
+      'press inclinado na máquina Smith',
+      'supino em banco inclinado na Smith',
+      'supino inclinado em barra guiada',
+      'supino inclinado Smith',
+    ],
     'ez-bar-preacher-curl': [
       'roscas Scott com barra EZ',
       'curl Scott com barra Z',

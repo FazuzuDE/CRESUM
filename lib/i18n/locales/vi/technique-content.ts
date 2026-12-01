@@ -1,4 +1,12 @@
 export default {
+  'guide.incline-smith-machine-press.scope': 'Đẩy ngực ghế dốc trên máy Smith',
+  'guide.incline-smith-machine-press.setup.0':
+    'Đặt ghế khoảng 30° ở giữa máy. Chỉnh hai chốt chặn an toàn cùng độ cao ngay dưới điểm thấp nhất. Đặt chân chắc và tựa đầu, lưng trên, hông vào ghế.',
+  'guide.incline-smith-machine-press.movement.0':
+    'Nắm rộng hơn vai một chút. Mở móc, hạ thanh về ngực trên dưới xương đòn rồi đẩy lên theo thanh dẫn.',
+  'guide.incline-smith-machine-press.checks.0': 'Giữ cổ tay phía trên khuỷu.',
+  'guide.incline-smith-machine-press.mistakes.0':
+    'Không bật thanh khỏi ngực. Gài lại cả hai móc trước khi đứng lên.',
   'guide.ez-bar-preacher-curl.scope': 'Cuốn tay với thanh EZ trên ghế Scott',
   'guide.ez-bar-preacher-curl.setup.0':
     'Chỉnh ghế để hai cánh tay trên tựa hết lên đệm. Nắm hai đoạn nghiêng đối xứng của thanh từ dưới, giữ cổ tay thẳng.',

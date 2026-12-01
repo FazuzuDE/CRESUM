@@ -1,4 +1,14 @@
 export default {
+  'guide.incline-smith-machine-press.scope':
+    'Smith Makinesinde Eğik Sehpa Presi',
+  'guide.incline-smith-machine-press.setup.0':
+    'Yaklaşık 30° eğimli sehpayı ortala. İki güvenlik durdurucusunu alt noktanın hemen altında aynı yüksekliğe ayarla. Ayaklarını yere, başını, üst sırtını ve kalçanı sehpaya daya.',
+  'guide.incline-smith-machine-press.movement.0':
+    'Omuzlarından biraz geniş tut. Barı kancalardan çıkar, köprücük kemiklerinin altındaki üst göğse indir ve raylar boyunca it.',
+  'guide.incline-smith-machine-press.checks.0':
+    'Bileklerini dirseklerin üzerinde tut.',
+  'guide.incline-smith-machine-press.mistakes.0':
+    'Barı sektirme. Kalkmadan önce iki kancayı da yerine tak.',
   'guide.ez-bar-preacher-curl.scope': 'EZ Barla Scott Curl',
   'guide.ez-bar-preacher-curl.setup.0':
     'Koltuğu iki üst kol da pede tam dayanacak şekilde ayarla. EZ barın karşılıklı eğimli bölümlerini alttan kavra, bileklerini düz tut.',

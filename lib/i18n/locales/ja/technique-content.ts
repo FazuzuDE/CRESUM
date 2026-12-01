@@ -1,4 +1,12 @@
 export default {
+  'guide.incline-smith-machine-press.scope': 'スミスマシン・インクラインプレス',
+  'guide.incline-smith-machine-press.setup.0':
+    '約30°のベンチを中央に置きます。安全ストッパーは最下点の少し下で左右同じ高さにします。両足を床に、頭・背中の上部・お尻をベンチにつけます。',
+  'guide.incline-smith-machine-press.movement.0':
+    '肩幅より少し広く握ります。バーのフックを外し、鎖骨の下の胸上部へ下ろしてレールに沿って押し上げます。',
+  'guide.incline-smith-machine-press.checks.0': '手首を肘の上に保ちます。',
+  'guide.incline-smith-machine-press.mistakes.0':
+    'バーを胸で弾ませません。立つ前に両側のフックを掛け直します。',
   'guide.ez-bar-preacher-curl.scope': 'EZバー・プリーチャーカール',
   'guide.ez-bar-preacher-curl.setup.0':
     '上腕全体がパッドに乗るよう座面を調整します。EZバーの左右同じ斜め部分を下から握り、手首をまっすぐにします。',

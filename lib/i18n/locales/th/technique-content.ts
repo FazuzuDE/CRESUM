@@ -1,4 +1,12 @@
 export default {
+  'guide.incline-smith-machine-press.scope': 'เบนช์เพรสเอียงบนเครื่องสมิธ',
+  'guide.incline-smith-machine-press.setup.0':
+    'จัดม้านั่งเอียงประมาณ 30° ไว้กึ่งกลาง ตั้งตัวหยุดนิรภัยทั้งสองข้างให้สูงเท่ากัน ต่ำกว่าจุดล่างสุดเล็กน้อย วางเท้าบนพื้นและให้ศีรษะ หลังส่วนบน และสะโพกแนบเบาะ',
+  'guide.incline-smith-machine-press.movement.0':
+    'จับกว้างกว่าหัวไหล่เล็กน้อย ปลดบาร์ ลดลงมาทางอกส่วนบนใต้ไหปลาร้า แล้วดันขึ้นตามราง',
+  'guide.incline-smith-machine-press.checks.0': 'ให้ข้อมืออยู่เหนือศอก',
+  'guide.incline-smith-machine-press.mistakes.0':
+    'อย่าให้บาร์เด้ง ล็อกตะขอทั้งสองก่อนลุกจากม้านั่ง',
   'guide.ez-bar-preacher-curl.scope': 'พรีเชอร์เคิร์ลด้วยบาร์อีซี',
   'guide.ez-bar-preacher-curl.setup.0':
     'ปรับเบาะให้ต้นแขนทั้งสองแนบแผ่นรองเต็มที่ จับส่วนเอียงที่เท่ากันของบาร์จากด้านล่างและให้ข้อมือตรง',

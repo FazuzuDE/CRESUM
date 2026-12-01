@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'incline-smith-machine-press': [
+      'smith incline press',
+      'smithte eğik bench press',
+      'smith makinesinde incline press',
+      'smith üst göğüs presi',
+      'smith makinesinde açılı bench press',
+    ],
     'ez-bar-preacher-curl': [
       'ez bar scott curl',
       'ez barla preacher curl',

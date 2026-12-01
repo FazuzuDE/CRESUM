@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'incline-smith-machine-press': {
+    scope: 'Schrägbankdrücken an der Smith-Maschine',
+    setup: [
+      'Stell eine Bank mit etwa 30° Neigung mittig in die Multipresse. Setze beide Sicherheitsanschläge gleich hoch, knapp unter deinem unteren Umkehrpunkt. Füße fest aufstellen; Kopf, oberen Rücken und Gesäß abstützen.',
+    ],
+    movement: [
+      'Greif etwas breiter als schulterbreit. Hake die Stange aus, senk sie zur oberen Brust unterhalb der Schlüsselbeine und drück sie entlang der Führungen hoch.',
+    ],
+    checks: ['Halte die Handgelenke über den Ellbogen.'],
+    mistakes: [
+      'Lass die Stange nicht abfedern. Hänge beide Haken ein, bevor du aufstehst.',
+    ],
+  },
   'ez-bar-preacher-curl': {
     scope: 'Scottcurls mit der SZ-Stange',
     setup: [

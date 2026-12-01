@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.incline-smith-machine-press':
+    'Incline Press dengan Mesin Smith',
   'catalog.exercise.ez-bar-preacher-curl': 'Preacher Curl dengan EZ Bar',
   'catalog.equipment.preacher-curl-bench': 'Bangku preacher curl',
   'catalog.exercise.machine-lateral-raise': 'Lateral Raise Duduk dengan Mesin',

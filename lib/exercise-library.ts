@@ -52,6 +52,16 @@ export const exerciseLibrary = [
     movementPattern: 'horizontal-push',
   }),
   exercise({
+    id: 'incline-smith-machine-press',
+    name: 'Incline Smith Machine Press',
+    regionalMuscles: {
+      primary: ['pectoralis-major-clavicular'],
+      secondary: ['pectoralis-major-sternocostal', 'front-delts', 'triceps'],
+    },
+    equipment: ['smith-machine', 'bench'],
+    movementPattern: 'horizontal-push',
+  }),
+  exercise({
     id: 'incline-barbell-bench-press',
     name: 'Incline Barbell Bench Press',
     regionalMuscles: {

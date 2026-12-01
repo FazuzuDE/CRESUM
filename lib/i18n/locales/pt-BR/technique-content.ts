@@ -1,4 +1,13 @@
 export default {
+  'guide.incline-smith-machine-press.scope': 'Supino inclinado no Smith',
+  'guide.incline-smith-machine-press.setup.0':
+    'Centralize o banco a cerca de 30°. Coloque os dois limitadores na mesma altura, logo abaixo do ponto mais baixo. Firme os pés e apoie a cabeça, a parte superior das costas e os glúteos.',
+  'guide.incline-smith-machine-press.movement.0':
+    'Segure um pouco além da largura dos ombros. Desencaixe a barra, desça até a parte superior do peito abaixo das clavículas e empurre pelas guias.',
+  'guide.incline-smith-machine-press.checks.0':
+    'Mantenha os punhos acima dos cotovelos.',
+  'guide.incline-smith-machine-press.mistakes.0':
+    'Não deixe a barra quicar. Prenda os dois ganchos antes de levantar.',
   'guide.ez-bar-preacher-curl.scope': 'Rosca Scott com barra W',
   'guide.ez-bar-preacher-curl.setup.0':
     'Ajuste o banco para apoiar os dois braços por inteiro na almofada. Segure por baixo as partes inclinadas simétricas da barra W, com os punhos firmes e retos.',

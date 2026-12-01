@@ -221,3 +221,16 @@ shows biceps as primary and visible forearm assistance; it does not draw
 an unvalidated deep brachialis partition.
 
 Reference: [ACE Building Better Biceps](https://www.acefitness.org/resources/pros/expert-articles/9033/building-better-biceps-evidence-based-exercises-for-strength-and-function/).
+
+## Incline Smith press
+
+This entry uses a vertically guided bar and bench around 30°, rather than
+a freestanding bar. Both fixed safety stops go at equal height below the
+intended bottom. They are distinct from the hooks rotated to rack the
+sliding bar. Move the bench so the guided path meets upper chest below the
+clavicles with supported head, upper back and hips. Set the hooks before
+leaving. The atlas reuses bilateral clavicular pectoral emphasis, with
+sternocostal pectoral area, anterior deltoid and triceps assistance. Do not
+reuse free-bar working weight to prefill a Smith variant.
+
+Hardware safety reference: [Matrix Varsity Series Owner’s Guide, Smith Machine safety](https://content.johnsonfit.com/inc/uploaded_media/be524e932aa19d90f998d193798afed0/owners_guide/e30cbe0e87e864b2f733195538e94c27.pdf).

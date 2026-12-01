@@ -3,6 +3,14 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'incline-smith-machine-press': [
+      'наклонный жим в смите',
+      'жимы в смите на наклонной',
+      'жима в смите на наклонной',
+      'жим под углом в смите',
+      'жим в машине смита на наклонке',
+      'жим на верх груди в смите',
+    ],
     'ez-bar-preacher-curl': [
       'сгибания рук с ез грифом на скамье скотта',
       'сгибание с изогнутым грифом на скамье скотта',

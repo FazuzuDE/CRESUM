@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'incline-smith-machine-press': [
+      'đẩy ngực dốc máy Smith',
+      'incline Smith press',
+      'đẩy ngực trên bằng Smith',
+      'đẩy ghế nghiêng máy Smith',
+      'đẩy ngực dốc với thanh dẫn hướng',
+    ],
     'ez-bar-preacher-curl': [
       'cuốn tay ghế Scott thanh EZ',
       'curl ghế Scott với thanh EZ',

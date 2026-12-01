@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.incline-smith-machine-press': 'ஸ்மித் இயந்திர சாய்வு பிரஸ்',
   'catalog.exercise.ez-bar-preacher-curl': 'ஸ்காட் பெஞ்சில் ஈஸி பார் கர்ல்',
   'catalog.equipment.preacher-curl-bench': 'ஸ்காட் பிரீச்சர் பெஞ்ச்',
   'catalog.exercise.machine-lateral-raise': 'அமர்ந்த நிலை மெஷின் லேட்டரல் ரேஸ்',

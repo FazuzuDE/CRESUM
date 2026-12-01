@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.incline-smith-machine-press':
+    'Développé incliné à la Smith machine',
   'catalog.exercise.ez-bar-preacher-curl': 'Curl au pupitre avec barre EZ',
   'catalog.equipment.preacher-curl-bench': 'Pupitre à biceps',
   'catalog.exercise.machine-lateral-raise':

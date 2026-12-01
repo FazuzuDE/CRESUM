@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.incline-smith-machine-press':
+    'Press inclinado en máquina Smith',
   'catalog.exercise.ez-bar-preacher-curl': 'Curl en banco Scott con barra Z',
   'catalog.equipment.preacher-curl-bench': 'Banco Scott para bíceps',
   'catalog.exercise.machine-lateral-raise':

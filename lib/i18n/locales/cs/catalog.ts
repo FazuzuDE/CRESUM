@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.incline-smith-machine-press':
+    'Tlaky na šikmé lavici v multipressu',
   'catalog.exercise.ez-bar-preacher-curl':
     'Bicepsový zdvih s EZ osou na Scottově lavici',
   'catalog.equipment.preacher-curl-bench': 'Scottova lavice',

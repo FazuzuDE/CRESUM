@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'incline-smith-machine-press': [
+      'スミスインクラインベンチプレス',
+      'インクラインスミスプレス',
+      'スミスマシンでインクラインプレス',
+      'スミスマシン上部胸プレス',
+      'スミスで斜めベンチプレス',
+    ],
     'ez-bar-preacher-curl': [
       'EZバープリーチャーカール',
       'EZバーのスコットカール',

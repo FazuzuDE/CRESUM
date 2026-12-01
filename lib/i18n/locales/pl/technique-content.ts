@@ -1,4 +1,14 @@
 export default {
+  'guide.incline-smith-machine-press.scope':
+    'Wyciskanie na ławce skośnej na maszynie Smitha',
+  'guide.incline-smith-machine-press.setup.0':
+    'Ustaw ławkę centralnie pod kątem około 30°. Dwa ograniczniki ustaw na tej samej wysokości tuż poniżej dolnego punktu. Oprzyj stopy, głowę, górę pleców i pośladki.',
+  'guide.incline-smith-machine-press.movement.0':
+    'Chwyć nieco szerzej niż barki. Odczep gryf, opuść do górnej klatki pod obojczykami i wyciśnij w górę po prowadnicach.',
+  'guide.incline-smith-machine-press.checks.0':
+    'Trzymaj nadgarstki nad łokciami.',
+  'guide.incline-smith-machine-press.mistakes.0':
+    'Nie odbijaj gryfu. Zaczep oba haki przed zejściem z ławki.',
   'guide.ez-bar-preacher-curl.scope':
     'Uginanie ramion ze sztangą łamaną na modlitewniku',
   'guide.ez-bar-preacher-curl.setup.0':

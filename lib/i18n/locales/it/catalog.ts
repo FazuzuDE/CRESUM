@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.incline-smith-machine-press':
+    'Distensioni su panca inclinata al multipower',
   'catalog.exercise.ez-bar-preacher-curl':
     'Curl con bilanciere EZ su panca Scott',
   'catalog.equipment.preacher-curl-bench': 'Panca Scott',

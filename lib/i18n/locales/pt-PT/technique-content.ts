@@ -1,4 +1,14 @@
 export default {
+  'guide.incline-smith-machine-press.scope':
+    'Supino inclinado na máquina Smith',
+  'guide.incline-smith-machine-press.setup.0':
+    'Centra um banco a cerca de 30°. Coloca os dois batentes à mesma altura, logo abaixo do ponto mais baixo. Apoia pés, cabeça, costas superiores e bacia.',
+  'guide.incline-smith-machine-press.movement.0':
+    'Agarra a barra um pouco mais largo do que os ombros. Solta-a dos ganchos, desce-a para a parte superior do peito abaixo das clavículas e empurra pelas guias.',
+  'guide.incline-smith-machine-press.checks.0':
+    'Mantém os pulsos por cima dos cotovelos.',
+  'guide.incline-smith-machine-press.mistakes.0':
+    'Não deixes a barra ressaltar. Prende ambos os ganchos antes de te levantares.',
   'guide.ez-bar-preacher-curl.scope': 'Curl no banco Scott com barra EZ',
   'guide.ez-bar-preacher-curl.setup.0':
     'Regula o assento para apoiar totalmente os dois braços na almofada. Pega por baixo nas partes inclinadas simétricas da barra EZ, com os pulsos direitos.',

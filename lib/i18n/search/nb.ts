@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'incline-smith-machine-press': [
+      'skrå Smithpress',
+      'incline Smith press',
+      'skråbenk i Smith-maskin',
+      'skrå brystpress i Smith',
+      'Smith-maskin skrå benkpress',
+    ],
     'ez-bar-preacher-curl': [
       'Scottcurler med EZ-stang',
       'preacher curl med EZ-stang',

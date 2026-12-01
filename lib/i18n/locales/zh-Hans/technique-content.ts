@@ -1,4 +1,12 @@
 export default {
+  'guide.incline-smith-machine-press.scope': '史密斯机上斜卧推',
+  'guide.incline-smith-machine-press.setup.0':
+    '把约30°的上斜凳放在机器中央。将两侧安全挡块调到相同高度，略低于最低点。双脚踩地，头、上背和臀部贴凳。',
+  'guide.incline-smith-machine-press.movement.0':
+    '双手握距略宽于肩。解开挂钩，将杆降向锁骨以下的上胸，再沿导轨推起。',
+  'guide.incline-smith-machine-press.checks.0': '保持手腕在肘部上方。',
+  'guide.incline-smith-machine-press.mistakes.0':
+    '不要让杠铃反弹。起身前锁好两侧挂钩。',
   'guide.ez-bar-preacher-curl.scope': '坐姿曲杆牧师凳弯举',
   'guide.ez-bar-preacher-curl.setup.0':
     '调整座椅，使双上臂完整贴在软垫上。反握曲杆上左右对称的斜段，手腕保持平直。',

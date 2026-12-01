@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'incline-smith-machine-press': [
+      'ضغط سميث مائل',
+      'بنش مائل جهاز سميث',
+      'تمرين صدر علوي سميث',
+      'ضغط مائل ببار سميث',
+      'بنش مائل على جهاز سميث',
+    ],
     'ez-bar-preacher-curl': [
       'تمرين بايسبس سكوت ببار EZ',
       'كيرل سكوت ببار متعرج',

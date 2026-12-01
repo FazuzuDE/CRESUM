@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'incline-smith-machine-press': [
+      'wyciskania na skosie na suwnicy Smitha',
+      'wyciskanie skośne na Smithie',
+      'wyciskanie na ławce skośnej Smith',
+      'ławka skośna na maszynie Smitha',
+      'wyciskanie górnej klatki na Smithie',
+    ],
     'ez-bar-preacher-curl': [
       'uginanie EZ na modlitewniku',
       'uginania sztangą łamaną na modlitewniku',

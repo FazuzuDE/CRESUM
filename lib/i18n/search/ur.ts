@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'incline-smith-machine-press': [
+      'سمتھ انکلائن بینچ پریس',
+      'سمتھ مشین انکلائن پریس',
+      'اوپری سینے کا سمتھ پریس',
+      'انکلائن سمتھ پریس',
+      'سمتھ پر ترچھا بینچ پریس',
+    ],
     'ez-bar-preacher-curl': [
       'ای زی بار اسکاٹ کرلز',
       'ای زی بار پریچر کرل',

@@ -1,4 +1,13 @@
 export default {
+  'guide.incline-smith-machine-press.scope': 'Incline Press dengan Mesin Smith',
+  'guide.incline-smith-machine-press.setup.0':
+    'Letakkan bangku sekitar 30° di tengah. Pasang kedua pembatas pengaman pada tinggi yang sama, tepat di bawah posisi terbawah. Pijakkan kaki, topang kepala, punggung atas dan pinggul.',
+  'guide.incline-smith-machine-press.movement.0':
+    'Genggam sedikit lebih lebar daripada bahu. Lepas kait bar, turunkan ke dada atas di bawah tulang selangka, lalu dorong mengikuti rel.',
+  'guide.incline-smith-machine-press.checks.0':
+    'Jaga pergelangan di atas siku.',
+  'guide.incline-smith-machine-press.mistakes.0':
+    'Jangan pantulkan bar. Kunci kedua kait sebelum bangkit.',
   'guide.ez-bar-preacher-curl.scope': 'Preacher Curl dengan EZ Bar',
   'guide.ez-bar-preacher-curl.setup.0':
     'Atur kursi agar kedua lengan atas bertumpu penuh pada bantalan. Genggam bagian miring yang setara dari bawah dan jaga pergelangan tetap lurus.',

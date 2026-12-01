@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.incline-smith-machine-press': 'Supino inclinado no Smith',
   'catalog.exercise.ez-bar-preacher-curl': 'Rosca Scott com barra W',
   'catalog.equipment.preacher-curl-bench': 'Banco Scott para bíceps',
   'catalog.exercise.machine-lateral-raise':

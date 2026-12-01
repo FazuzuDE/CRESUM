@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.incline-smith-machine-press':
+    'Schuin bankdrukken op de Smithmachine',
   'catalog.exercise.ez-bar-preacher-curl':
     'EZ-bar preacher curl op de Scottbank',
   'catalog.equipment.preacher-curl-bench': 'Scottbank voor biceps',

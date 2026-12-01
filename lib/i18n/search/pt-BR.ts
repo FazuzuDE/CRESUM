@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'incline-smith-machine-press': [
+      'supinos inclinados no Smith',
+      'supino inclinado na máquina Smith',
+      'supino inclinado na barra guiada',
+      'supino inclinado no aparelho Smith',
+      'supino na Smith inclinado',
+    ],
     'ez-bar-preacher-curl': [
       'roscas Scott barra W',
       'rosca Scott com barra EZ',

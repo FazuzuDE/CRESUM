@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.incline-smith-machine-press':
+    'Skrå benkpress i Smith-maskin',
   'catalog.exercise.ez-bar-preacher-curl': 'Scottcurl med EZ-stang',
   'catalog.equipment.preacher-curl-bench': 'Scottbenk',
   'catalog.exercise.machine-lateral-raise': 'Sittende sidehev i maskin',

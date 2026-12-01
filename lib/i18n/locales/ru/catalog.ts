@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.incline-smith-machine-press':
+    'Жим в Смите на наклонной скамье',
   'catalog.exercise.ez-bar-preacher-curl':
     'Сгибание рук с EZ-грифом на скамье Скотта',
   'catalog.equipment.preacher-curl-bench': 'Скамья Скотта',
