@@ -232,6 +232,7 @@ describe('exercise asset specifications', () => {
             'standing-dual-cable-reverse-fly',
             'hanging-straight-leg-raise',
             'incline-barbell-bench-press',
+            'machine-hip-thrust',
           ].includes(id),
       ),
     ).toHaveLength(58);
