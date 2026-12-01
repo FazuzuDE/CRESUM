@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'treadmill-running': [
+      'ٹریڈمل رننگ',
+      'ٹریڈمل پر دوڑنا',
+      'ٹریڈمل جاگنگ',
+      'ٹریڈمل پر جاگنگ',
+      'ٹریڈمل رنز',
+    ],
     'elliptical-trainer': [
       'ایلیپٹیکل مشین',
       'ایلیپٹیکل',
@@ -446,6 +453,7 @@ export default {
     ],
   },
   equipment: {
+    'treadmill-machine': ['ٹریڈمل'],
     'elliptical-cross-trainer': ['ایلیپٹیکل مشین', 'ایلیپٹیکل', 'کراس ٹرینر'],
     'pull-up-bar': ['پل اپ بار'],
     'preacher-curl-bench': [

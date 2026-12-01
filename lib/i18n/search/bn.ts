@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'treadmill-running': [
+      'ট্রেডমিল রানিং',
+      'ট্রেডমিলে দৌড়ানো',
+      'ট্রেডমিল জগিং',
+      'ট্রেডমিলে জগিং',
+      'ট্রেডমিল রান',
+    ],
     'elliptical-trainer': [
       'এলিপটিক্যাল মেশিন',
       'এলিপটিক্যাল ট্রেনার',
@@ -352,6 +359,7 @@ export default {
     ],
   },
   equipment: {
+    'treadmill-machine': ['ট্রেডমিল'],
     'elliptical-cross-trainer': [
       'এলিপটিক্যাল মেশিন',
       'এলিপটিক্যাল ট্রেনার',

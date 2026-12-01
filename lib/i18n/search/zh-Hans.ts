@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'treadmill-running': [
+      '跑步机慢跑',
+      '在跑步机上跑',
+      '跑步机跑',
+      '室内跑步机跑步',
+      '跑步机跑步训练',
+    ],
     'elliptical-trainer': [
       '椭圆机',
       '椭圆仪',
@@ -184,6 +191,7 @@ export default {
     'lying-barbell-triceps-extension': ['杠铃碎颅者', '杠铃仰卧三头伸展'],
   },
   equipment: {
+    'treadmill-machine': ['跑步机'],
     'elliptical-cross-trainer': ['椭圆机', '椭圆仪', '椭圆健身机'],
     'pull-up-bar': ['引体向上横杆'],
     'preacher-curl-bench': [

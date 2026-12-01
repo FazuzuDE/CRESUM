@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'treadmill-running': [
+      'วิ่งบนลู่',
+      'วิ่งลู่ไฟฟ้า',
+      'จ็อกกิ้งบนลู่',
+      'วิ่งออกกำลังบนลู่วิ่ง',
+      'วิ่งบนเทรดมิลล์',
+    ],
     'elliptical-trainer': [
       'เครื่องเดินวงรี',
       'เครื่องเดินวงรีออกกำลัง',
@@ -317,6 +324,7 @@ export default {
     ],
   },
   equipment: {
+    'treadmill-machine': ['ลู่วิ่งไฟฟ้า'],
     'elliptical-cross-trainer': [
       'เครื่องเดินวงรี',
       'เครื่องเดินวงรีออกกำลัง',

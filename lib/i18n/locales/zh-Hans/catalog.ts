@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.treadmill-running': '跑步机跑步',
+  'catalog.equipment.treadmill-machine': '跑步机',
   'catalog.exercise.elliptical-trainer': '椭圆机训练',
   'catalog.equipment.elliptical-cross-trainer': '椭圆交叉训练机',
   'catalog.exercise.incline-push-up': '手撑高位上斜俯卧撑',

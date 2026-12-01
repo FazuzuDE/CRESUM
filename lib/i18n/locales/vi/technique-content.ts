@@ -1,4 +1,13 @@
 export default {
+  'guide.treadmill-running.scope': 'Chạy trên máy chạy bộ',
+  'guide.treadmill-running.setup.0':
+    'Kẹp dây an toàn vào quần áo trước khi bật máy. Bắt đầu bằng đi bộ và tăng tốc từ từ.',
+  'guide.treadmill-running.movement.0':
+    'Chạy gần giữa băng và nhìn thẳng. Thả lỏng khuỷu, bước tự nhiên và không bám tay vịn.',
+  'guide.treadmill-running.checks.0':
+    'Giảm tốc về đi bộ và dừng hẳn băng trước khi xuống.',
+  'guide.treadmill-running.mistakes.0':
+    'Không nhảy lên hoặc xuống khi băng còn chạy.',
   'guide.elliptical-trainer.scope': 'Tập với máy elliptical',
   'guide.elliptical-trainer.setup.0':
     'Giữ tay nắm cố định và bước lên từng bàn đạp. Đặt cả bàn chân trên mỗi bàn đạp.',

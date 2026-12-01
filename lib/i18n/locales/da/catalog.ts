@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.treadmill-running': 'Løb på løbebånd',
+  'catalog.equipment.treadmill-machine': 'Løbebånd',
   'catalog.exercise.elliptical-trainer': 'Træning på crosstrainer',
   'catalog.equipment.elliptical-cross-trainer': 'Elliptisk crosstrainer',
   'catalog.exercise.incline-push-up': 'Armbøjninger med hænderne på en bænk',

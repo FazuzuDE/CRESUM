@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.treadmill-running': 'Біг на біговій доріжці',
+  'catalog.equipment.treadmill-machine': 'Бігова доріжка',
   'catalog.exercise.elliptical-trainer': 'Еліптичний тренажер',
   'catalog.equipment.elliptical-cross-trainer': 'Еліптичний крос-тренажер',
   'catalog.exercise.incline-push-up': 'Віджимання з руками на лаві',

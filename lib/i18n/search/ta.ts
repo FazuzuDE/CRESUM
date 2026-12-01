@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'treadmill-running': [
+      'டிரெட்மில் ரன்னிங்',
+      'டிரெட்மில் ஜாக்கிங்',
+      'டிரெட்மில்லில் ஓடுதல்',
+      'டிரெட்மில்லில் ஜாக்கிங்',
+      'ஓடும் இயந்திரத்தில் ஓட்டம்',
+    ],
     'elliptical-trainer': [
       'எலிப்டிக்கல் இயந்திரம்',
       'எலிப்டிக்கல் மெஷின்',
@@ -245,6 +252,7 @@ export default {
     ],
   },
   equipment: {
+    'treadmill-machine': ['டிரெட்மில்'],
     'elliptical-cross-trainer': [
       'எலிப்டிக்கல் இயந்திரம்',
       'எலிப்டிக்கல் மெஷின்',

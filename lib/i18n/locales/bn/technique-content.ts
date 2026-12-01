@@ -1,4 +1,12 @@
 export default {
+  'guide.treadmill-running.scope': 'ট্রেডমিলে দৌড়',
+  'guide.treadmill-running.setup.0':
+    'শুরু করার আগে সেফটি ক্লিপ কাপড়ে লাগান। প্রথমে হাঁটুন আর ধীরে ধীরে গতি বাড়ান।',
+  'guide.treadmill-running.movement.0':
+    'বেল্টের মাঝের কাছে সামনে তাকিয়ে দৌড়ান। কনুই শিথিল রাখুন এবং রেল না ধরে স্বাভাবিক পদক্ষেপ নিন।',
+  'guide.treadmill-running.checks.0':
+    'গতি কমিয়ে হাঁটুন, তারপর নামার আগে বেল্ট পুরো থামান।',
+  'guide.treadmill-running.mistakes.0': 'চলন্ত বেল্টে বা বেল্ট থেকে লাফ দেবেন না।',
   'guide.elliptical-trainer.scope': 'এলিপটিক্যাল মেশিনে ব্যায়াম',
   'guide.elliptical-trainer.setup.0':
     'স্থির হাতল ধরে এক এক করে প্যাডেলে উঠুন। দুই পা পুরোটা প্যাডেলে রাখুন।',

@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'treadmill-running': {
+    scope: 'Laufen auf dem Laufband',
+    setup: [
+      'Befestige vor dem Start den Sicherheitsclip an deiner Kleidung. Fang mit Gehen an und steigere die Geschwindigkeit langsam.',
+    ],
+    movement: [
+      'Lauf etwa in der Mitte des Bands mit Blick nach vorn. Halte die Ellenbogen locker, lauf mit natürlichem Schritt und halte dich nicht an den Griffen fest.',
+    ],
+    checks: [
+      'Werde zum Gehen langsamer und steig erst bei stillstehendem Band ab.',
+    ],
+    mistakes: ['Spring nicht auf ein laufendes Band oder davon herunter.'],
+  },
   'elliptical-trainer': {
     scope: 'Training auf dem Crosstrainer',
     setup: [

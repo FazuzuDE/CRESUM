@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.treadmill-running': 'Koşu Bandında Koşu',
+  'catalog.equipment.treadmill-machine': 'Koşu bandı',
   'catalog.exercise.elliptical-trainer': 'Eliptik Bisiklet Antrenmanı',
   'catalog.equipment.elliptical-cross-trainer': 'Eliptik kondisyon aleti',
   'catalog.exercise.incline-push-up': 'Eller Sehpada Eğik Şınav',

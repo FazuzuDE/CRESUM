@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.treadmill-running': 'டிரெட்மில்லில் ஓட்டம்',
+  'catalog.equipment.treadmill-machine': 'டிரெட்மில்',
   'catalog.exercise.elliptical-trainer': 'எலிப்டிக்கல் இயந்திரப் பயிற்சி',
   'catalog.equipment.elliptical-cross-trainer': 'எலிப்டிக்கல் கிராஸ் டிரெய்னர்',
   'catalog.exercise.incline-push-up': 'பெஞ்சில் கைகளை வைத்து சாய்வு புஷ்-அப்',

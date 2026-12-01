@@ -270,3 +270,15 @@ records time and saves it to the workout history, not strength sets,
 console data, cadence, distance or calories.
 
 Reference: [Life Fitness cross-trainer safety](https://support.lifefitness.com/hc/en-us/articles/42861901438359-How-to-Mount-and-Dismount-Your-Atmos-Elliptical-Safely).
+
+## Treadmill running
+
+This card shows two cadence phases of running, not walking and not a
+jump onto the belt. The tether is attached from the console to the
+waistband. Start slowly, increase speed gradually, run centered, and
+stop the belt before stepping off. The walking card keeps its existing
+ID and illustration and shares the treadmill equipment record. The
+running entry logs time through the existing cardio timer, not distance
+or speed from external equipment.
+
+Reference: [Horizon treadmill owner’s guide](https://support.horizonfitness.com/hc/en-us/article_attachments/29495377887629#page=27).

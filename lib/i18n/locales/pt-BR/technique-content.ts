@@ -1,4 +1,13 @@
 export default {
+  'guide.treadmill-running.scope': 'Corrida na esteira',
+  'guide.treadmill-running.setup.0':
+    'Prenda o clipe de segurança na roupa antes de ligar. Comece andando e aumente a velocidade aos poucos.',
+  'guide.treadmill-running.movement.0':
+    'Corra perto do meio da esteira, olhando para a frente. Mantenha os cotovelos soltos e uma passada natural, sem segurar os apoios.',
+  'guide.treadmill-running.checks.0':
+    'Reduza até caminhar e pare a esteira por completo antes de descer.',
+  'guide.treadmill-running.mistakes.0':
+    'Não pule para dentro ou para fora da esteira em movimento.',
   'guide.elliptical-trainer.scope': 'Treino no elíptico',
   'guide.elliptical-trainer.setup.0':
     'Segure as barras fixas e suba nos pedais um por vez. Apoie os dois pés por inteiro.',

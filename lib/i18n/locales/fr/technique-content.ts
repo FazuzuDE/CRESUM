@@ -1,5 +1,20 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'treadmill-running': {
+    scope: 'Course sur tapis de course',
+    setup: [
+      'Attache le clip de sécurité à tes vêtements avant de démarrer. Commence en marchant et accélère peu à peu.',
+    ],
+    movement: [
+      'Cours près du milieu du tapis, face à l’avant. Garde les coudes souples et une foulée naturelle sans tenir les poignées.',
+    ],
+    checks: [
+      'Ralentis pour marcher puis arrête complètement le tapis avant de descendre.',
+    ],
+    mistakes: [
+      'Ne saute pas sur une bande en mouvement, ni pour en descendre.',
+    ],
+  },
   'elliptical-trainer': {
     scope: 'Vélo elliptique',
     setup: [

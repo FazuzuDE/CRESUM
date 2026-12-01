@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.treadmill-running': 'Corrida na passadeira',
+  'catalog.equipment.treadmill-machine': 'Passadeira de corrida',
   'catalog.exercise.elliptical-trainer': 'Treino na elíptica',
   'catalog.equipment.elliptical-cross-trainer': 'Máquina elíptica de treino',
   'catalog.exercise.incline-push-up': 'Flexões com as mãos elevadas no banco',

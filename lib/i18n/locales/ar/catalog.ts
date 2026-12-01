@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.treadmill-running': 'الجري على جهاز السير',
+  'catalog.equipment.treadmill-machine': 'جهاز السير الكهربائي',
   'catalog.exercise.elliptical-trainer': 'تمرين على الجهاز البيضاوي',
   'catalog.equipment.elliptical-cross-trainer': 'جهاز التدريب البيضاوي',
   'catalog.exercise.incline-push-up': 'تمرين الضغط المائل واليدان على المقعد',

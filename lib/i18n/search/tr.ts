@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'treadmill-running': [
+      'koşu bandında koşmak',
+      'koşu bandı koşusu',
+      'koşu bandında jogging',
+      'koşu bandında hafif koşu',
+      'koşu bandında koşular',
+    ],
     'elliptical-trainer': [
       'eliptik bisiklet',
       'eliptik',
@@ -219,6 +226,7 @@ export default {
     'lying-barbell-triceps-extension': ['alna triceps', 'yatarak French press'],
   },
   equipment: {
+    'treadmill-machine': ['Koşu bandı'],
     'elliptical-cross-trainer': [
       'eliptik bisiklet',
       'eliptik',

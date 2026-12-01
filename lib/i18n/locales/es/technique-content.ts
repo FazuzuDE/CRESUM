@@ -1,4 +1,13 @@
 export default {
+  'guide.treadmill-running.scope': 'Carrera en cinta',
+  'guide.treadmill-running.setup.0':
+    'Antes de empezar, sujeta el clip de seguridad a tu ropa. Empieza caminando y aumenta poco a poco la velocidad.',
+  'guide.treadmill-running.movement.0':
+    'Corre cerca del centro de la cinta mirando al frente. Mantén los codos sueltos y una zancada natural sin agarrarte a las barras.',
+  'guide.treadmill-running.checks.0':
+    'Reduce el ritmo a marcha y detén la cinta antes de bajar.',
+  'guide.treadmill-running.mistakes.0':
+    'No saltes sobre la banda en movimiento ni saltes para bajarte.',
   'guide.elliptical-trainer.scope': 'Entrenamiento en elíptica',
   'guide.elliptical-trainer.setup.0':
     'Sujeta las empuñaduras fijas al subir a los pedales uno a uno. Apoya ambos pies por completo.',

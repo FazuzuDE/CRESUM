@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.treadmill-running': 'Běh na běžeckém pásu',
+  'catalog.equipment.treadmill-machine': 'Běžecký pás',
   'catalog.exercise.elliptical-trainer': 'Trénink na eliptickém trenažéru',
   'catalog.equipment.elliptical-cross-trainer': 'Eliptický trenažér',
   'catalog.exercise.incline-push-up': 'Kliky s rukama na lavičce',

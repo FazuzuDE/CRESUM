@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'treadmill-running': [
+      'جري على المشاية',
+      'ركض على جهاز السير',
+      'هرولة على جهاز السير',
+      'جري على التريدميل',
+      'الركض على جهاز المشي',
+    ],
     'elliptical-trainer': [
       'جهاز بيضاوي',
       'إليبتيكال',
@@ -337,6 +344,7 @@ export default {
     ],
   },
   equipment: {
+    'treadmill-machine': ['جهاز السير الكهربائي'],
     'elliptical-cross-trainer': ['جهاز بيضاوي', 'إليبتيكال', 'أوربتراك'],
     'pull-up-bar': ['قضيب العقلة'],
     'preacher-curl-bench': [

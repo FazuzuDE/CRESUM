@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'treadmill-running': [
+      'juosta juoksumatolla',
+      'juoksumattojuoksu',
+      'hölkkä juoksumatolla',
+      'juoksut juoksumatolla',
+      'juoksumattolenkki',
+    ],
     'elliptical-trainer': [
       'crosstrainer',
       'crosstrainerit',
@@ -408,6 +415,7 @@ export default {
     ],
   },
   equipment: {
+    'treadmill-machine': ['Juoksumatto'],
     'elliptical-cross-trainer': [
       'crosstrainer',
       'crosstrainerit',

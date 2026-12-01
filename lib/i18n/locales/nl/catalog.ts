@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.treadmill-running': 'Hardlopen op de loopband',
+  'catalog.equipment.treadmill-machine': 'Loopband',
   'catalog.exercise.elliptical-trainer': 'Trainen op de crosstrainer',
   'catalog.equipment.elliptical-cross-trainer': 'Elliptische crosstrainer',
   'catalog.exercise.incline-push-up': 'Schuine push-up met handen op een bank',

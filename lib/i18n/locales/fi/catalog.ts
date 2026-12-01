@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.treadmill-running': 'Juoksu juoksumatolla',
+  'catalog.equipment.treadmill-machine': 'Juoksumatto',
   'catalog.exercise.elliptical-trainer': 'Crosstrainer-harjoitus',
   'catalog.equipment.elliptical-cross-trainer': 'Ellipsilaite',
   'catalog.exercise.incline-push-up': 'Punnerrus kädet penkillä',

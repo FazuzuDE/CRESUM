@@ -44,12 +44,21 @@ export const exerciseLibrary = [
     movementPattern: 'cardio',
   }),
   exercise({
+    id: 'treadmill-running',
+    name: 'Treadmill Running',
+    measurement: 'duration',
+    primaryMuscles: ['quadriceps', 'calves', 'glutes'],
+    secondaryMuscles: ['hamstrings'],
+    equipment: ['machine', 'treadmill-machine'],
+    movementPattern: 'cardio',
+  }),
+  exercise({
     id: 'treadmill-walking',
     name: 'Treadmill walking',
     measurement: 'duration',
     primaryMuscles: ['quadriceps', 'calves', 'glutes'],
     secondaryMuscles: ['hamstrings'],
-    equipment: ['machine'],
+    equipment: ['machine', 'treadmill-machine'],
     movementPattern: 'cardio',
   }),
   exercise({
@@ -791,6 +800,7 @@ export const cardioExerciseIds = {
   treadmill_walking: 'treadmill-walking',
   stationary_bike: 'upright-stationary-bike',
   elliptical: 'elliptical-trainer',
+  treadmill_running: 'treadmill-running',
 } as const;
 
 export function isManualWorkoutExercise({

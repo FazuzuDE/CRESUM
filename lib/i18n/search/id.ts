@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'treadmill-running': [
+      'berlari di treadmill',
+      'joging di treadmill',
+      'lari treadmill',
+      'lari dengan treadmill',
+      'latihan lari treadmill',
+    ],
     'elliptical-trainer': [
       'mesin eliptikal',
       'mesin elliptical',
@@ -257,6 +264,7 @@ export default {
     ],
   },
   equipment: {
+    'treadmill-machine': ['Treadmill lari'],
     'elliptical-cross-trainer': [
       'mesin eliptikal',
       'mesin elliptical',

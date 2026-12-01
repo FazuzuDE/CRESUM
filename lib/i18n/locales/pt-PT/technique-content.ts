@@ -1,4 +1,13 @@
 export default {
+  'guide.treadmill-running.scope': 'Corrida na passadeira',
+  'guide.treadmill-running.setup.0':
+    'Prende a mola de segurança à roupa antes de começar. Começa a andar e aumenta a velocidade gradualmente.',
+  'guide.treadmill-running.movement.0':
+    'Corre perto do meio da passadeira, olhando em frente. Mantém os cotovelos relaxados e a passada natural, sem agarrar as pegas.',
+  'guide.treadmill-running.checks.0':
+    'Abranda até caminhar e para a passadeira antes de sair.',
+  'guide.treadmill-running.mistakes.0':
+    'Não saltes para cima nem para fora da passadeira em movimento.',
   'guide.elliptical-trainer.scope': 'Treino na elíptica',
   'guide.elliptical-trainer.setup.0':
     'Segura os apoios fixos e sobe para os pedais um de cada vez. Apoia toda a planta dos pés.',

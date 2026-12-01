@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'treadmill-running': [
+      'chạy máy',
+      'chạy treadmill',
+      'chạy bộ trên máy',
+      'chạy nhẹ trên máy chạy bộ',
+      'tập chạy trên máy',
+    ],
     'elliptical-trainer': [
       'máy elliptical',
       'máy đi bộ trên không',
@@ -382,6 +389,7 @@ export default {
     ],
   },
   equipment: {
+    'treadmill-machine': ['Máy chạy bộ'],
     'elliptical-cross-trainer': [
       'máy elliptical',
       'máy đi bộ trên không',
