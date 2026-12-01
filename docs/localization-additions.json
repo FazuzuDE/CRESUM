@@ -2274,5 +2274,93 @@
     "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'rodriguez-ridao-incline-emg'/ObjectLiteralExpression",
     "kind": "bibliography",
     "reason": "Original citation title or publisher."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 494,
+    "text": "Machine Hip Thrust",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 499,
+    "text": "hip-thrust-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable equipment or source key, not shown as literal copy."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 30,
+    "text": "Hip Thrust Machine",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1093,
+    "text": "Machine Hip Thrust",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'machine-hip-thrust'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1095,
+    "text": "Support your upper back on the pad and plant both feet on the platform. Position the roller across your hip crease, not your abdomen. Release the catch as instructed on the machine.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'machine-hip-thrust'",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1098,
+    "text": "Lower your hips with control. Push through both feet and extend your hips until your thighs and torso line up.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'machine-hip-thrust'",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1101,
+    "text": "Keep your upper back supported and your knees in line with your feet. Return slowly and engage the catch before getting out.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'machine-hip-thrust'",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1103,
+    "text": "Keep your ribs down and do not arch your lower back.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'machine-hip-thrust'",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1104,
+    "text": "panatta-fitevo-hip-thrust",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'machine-hip-thrust'",
+    "kind": "internal",
+    "reason": "Stable equipment or source key, not shown as literal copy."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 3,
+    "text": "Panatta",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'panatta-fitevo-hip-thrust'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original citation title or publisher."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 4,
+    "text": "FitEvo Hip Thrust",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'panatta-fitevo-hip-thrust'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original citation title or publisher."
   }
 ]

@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-hip-thrust.scope': 'マシン・ヒップスラスト',
+  'guide.machine-hip-thrust.setup.0':
+    '背中の上部をパッドに当て、両足をプレートに置きます。ローラーはお腹ではなく股関節の付け根に当て、機器の指示に従って安全ロックを解除します。',
+  'guide.machine-hip-thrust.movement.0':
+    '腰をゆっくり下ろします。両足でプレートを押して、太ももと胴体が一直線になるまで股関節を伸ばします。',
+  'guide.machine-hip-thrust.checks.0':
+    '背中の上部はパッドにつけたまま、膝を足先と同じ方向に向けます。ゆっくり戻り、降りる前にロックをかけます。',
+  'guide.machine-hip-thrust.mistakes.0':
+    '肋骨を浮かせず、腰を反らさないようにします。',
   'guide.incline-barbell-bench-press.scope': 'インクラインバーベルベンチプレス',
   'guide.incline-barbell-bench-press.setup.0':
     '背もたれを約30度に設定します。足裏を床につけ、頭と背中上部、お尻をベンチにつけます。肩幅よりやや広く、親指を回してバーを順手で握ります。',

@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'machine-hip-thrust': {
+    scope: 'Hip thrust à la machine',
+    setup: [
+      'Appuie le haut du dos sur le coussin et pose les deux pieds sur la plateforme. Place le rouleau dans le pli des hanches, pas sur le ventre. Déverrouille le mécanisme selon la notice.',
+    ],
+    movement: [
+      'Abaisse le bassin avec contrôle. Pousse avec les deux pieds et tends les hanches jusqu’à aligner les cuisses avec le tronc.',
+    ],
+    checks: [
+      'Garde le haut du dos en appui et les genoux dans l’axe des pieds. Redescends lentement et reverrouille avant de sortir.',
+    ],
+    mistakes: ['Garde les côtes basses, sans cambrer les lombaires.'],
+  },
   'incline-barbell-bench-press': {
     scope: 'Développé incliné à la barre',
     setup: [

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-hip-thrust': '器械臀推',
+  'catalog.equipment.hip-thrust-machine': '臀推机',
   'catalog.exercise.incline-barbell-bench-press': '上斜杠铃卧推',
 
   'catalog.exercise.standing-dual-cable-reverse-fly': '绳索反向飞鸟',

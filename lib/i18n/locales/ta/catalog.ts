@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-hip-thrust': 'இயந்திர ஹிப் த்ரஸ்ட்',
+  'catalog.equipment.hip-thrust-machine': 'ஹிப் த்ரஸ்ட் இயந்திரம்',
   'catalog.exercise.incline-barbell-bench-press': 'சாய்வு பெஞ்சில் பார்பெல் பிரஸ்',
 
   'catalog.exercise.standing-dual-cable-reverse-fly': 'கேபிள் ரிவர்ஸ் ஃப்ளை',

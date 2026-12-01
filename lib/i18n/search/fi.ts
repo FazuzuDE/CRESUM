@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'machine-hip-thrust': [
+      'lantionnostot laitteessa',
+      'lantionnostolaite',
+      'hip thrust laitteessa',
+      'hip thrust laite',
+      'laitelantionnosto',
+    ],
     'incline-barbell-bench-press': [
       'vinopenkki tangolla',
       'vinopenkkipunnerrukset tangolla',
@@ -345,6 +352,11 @@ export default {
     ],
   },
   equipment: {
+    'hip-thrust-machine': [
+      'lantionnostot laitteessa',
+      'lantionnostolaite',
+      'hip thrust laitteessa',
+    ],
     barbell: ['painonnostotanko', 'suora levytanko'],
     dumbbell: ['käsipainot', 'käsipainopari'],
     bench: ['punttipenkki', 'painopenkki'],

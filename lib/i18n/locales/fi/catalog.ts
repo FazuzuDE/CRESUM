@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-hip-thrust': 'Lantionnosto laitteessa',
+  'catalog.equipment.hip-thrust-machine': 'Lantionnostolaite',
   'catalog.exercise.incline-barbell-bench-press':
     'Vinopenkkipunnerrus levytangolla',
 

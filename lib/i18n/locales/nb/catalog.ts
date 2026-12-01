@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-hip-thrust': 'Hip thrust i maskin',
+  'catalog.equipment.hip-thrust-machine': 'Hofteløftmaskin',
   'catalog.exercise.incline-barbell-bench-press':
     'Skrå benkpress med vektstang',
 

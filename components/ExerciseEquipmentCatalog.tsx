@@ -23,9 +23,11 @@ import { catalogLabel } from '@/lib/i18n/catalog';
 import { radius, spacing, typography } from '@/lib/theme';
 import { AppScrollView } from './AppScrollView';
 import { KettlebellCatalogArtwork } from './KettlebellCatalogArtwork';
+import { ExerciseArtworkWordmark } from './ExerciseArtworkWordmark';
 import { useLocalization } from './LocalizationProvider';
 
 const catalogArtwork: Record<string, ImageSourcePropType | undefined> = {
+  'hip-thrust-machine': require('../assets/equipment/hip-thrust-machine.webp'),
   'short-straight-bar': require('../assets/equipment/short-straight-bar.webp'),
   rope: require('../assets/equipment/triceps-rope.webp'),
   'single-handle': require('../assets/equipment/single-d-handle.webp'),
@@ -170,6 +172,15 @@ export function ExerciseEquipmentCatalog({
                     >
                       {item.id === 'kettlebell' ? (
                         <KettlebellCatalogArtwork size={s.image.width} />
+                      ) : source && item.id === 'hip-thrust-machine' ? (
+                        <View style={s.image}>
+                          <Image
+                            source={source}
+                            resizeMode="contain"
+                            style={s.image}
+                          />
+                          <ExerciseArtworkWordmark imageKey="hip-thrust-machine" />
+                        </View>
                       ) : source ? (
                         <Image
                           source={source}

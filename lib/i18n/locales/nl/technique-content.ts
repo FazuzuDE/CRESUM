@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-hip-thrust.scope': 'Hip thrust op de machine',
+  'guide.machine-hip-thrust.setup.0':
+    'Steun met je bovenrug op het kussen en zet beide voeten op het platform. Plaats de rol in de heupplooi, niet op je buik. Ontgrendel de machine volgens de instructies.',
+  'guide.machine-hip-thrust.movement.0':
+    'Laat je heupen beheerst zakken. Duw met beide voeten en strek je heupen tot je bovenbenen en romp één lijn vormen.',
+  'guide.machine-hip-thrust.checks.0':
+    'Houd je bovenrug op het kussen en je knieën in lijn met je voeten. Zak langzaam en vergrendel de machine voordat je uitstapt.',
+  'guide.machine-hip-thrust.mistakes.0':
+    'Houd je ribben laag en trek je onderrug niet hol.',
   'guide.incline-barbell-bench-press.scope':
     'Schuin bankdrukken met halterstang',
   'guide.incline-barbell-bench-press.setup.0':

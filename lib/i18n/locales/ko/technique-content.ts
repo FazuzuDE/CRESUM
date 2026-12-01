@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-hip-thrust.scope': '머신 힙 쓰러스트',
+  'guide.machine-hip-thrust.setup.0':
+    '등 위쪽을 패드에 대고 두 발을 발판에 올립니다. 롤러는 배가 아니라 고관절이 접히는 부분에 맞춥니다. 기구의 안내에 따라 잠금장치를 풉니다.',
+  'guide.machine-hip-thrust.movement.0':
+    '엉덩이를 천천히 내립니다. 두 발로 밀어 허벅지와 몸통이 일직선이 될 때까지 고관절을 폅니다.',
+  'guide.machine-hip-thrust.checks.0':
+    '등 위쪽을 패드에 댄 채 무릎을 발끝과 같은 방향으로 유지합니다. 천천히 돌아오고 기구에서 내리기 전에 다시 잠급니다.',
+  'guide.machine-hip-thrust.mistakes.0':
+    '갈비뼈를 들거나 허리를 과하게 젖히지 않습니다.',
   'guide.incline-barbell-bench-press.scope': '인클라인 바벨 벤치 프레스',
   'guide.incline-barbell-bench-press.setup.0':
     '등받이를 약 30도로 맞춥니다. 양발을 바닥에 붙이고 머리, 등 위쪽, 엉덩이를 벤치에 댑니다. 어깨보다 조금 넓게, 엄지로 감싸 오버핸드 그립으로 바를 잡습니다.',

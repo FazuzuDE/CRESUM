@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-hip-thrust': 'Elevação da anca na máquina',
+  'catalog.equipment.hip-thrust-machine': 'Máquina de elevação da anca',
   'catalog.exercise.incline-barbell-bench-press': 'Supino inclinado com barra',
 
   'catalog.exercise.standing-dual-cable-reverse-fly':

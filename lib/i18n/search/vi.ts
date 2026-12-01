@@ -3,6 +3,14 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'machine-hip-thrust': [
+      'máy hip thrust',
+      'hip thrust bằng máy',
+      'hip thrust máy',
+      'đẩy hông trên máy',
+      'máy đẩy hông',
+      'máy nâng mông',
+    ],
     'incline-barbell-bench-press': [
       'đẩy ngực ghế dốc lên với tạ đòn',
       'đẩy ngực trên bằng tạ đòn',
@@ -317,6 +325,11 @@ export default {
     ],
   },
   equipment: {
+    'hip-thrust-machine': [
+      'máy hip thrust',
+      'hip thrust bằng máy',
+      'hip thrust máy',
+    ],
     barbell: ['tạ đòn', 'thanh tạ thẳng'],
     dumbbell: ['tạ tay', 'tạ đơn', 'DB'],
     bench: ['ghế tập tạ', 'ghế phẳng'],

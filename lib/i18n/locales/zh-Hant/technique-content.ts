@@ -1,4 +1,12 @@
 export default {
+  'guide.machine-hip-thrust.scope': '器械臀推',
+  'guide.machine-hip-thrust.setup.0':
+    '將上背靠在軟墊上，雙腳踩穩踏板。把滾墊抵在髖部摺痕處，不要壓在腹部。依器材說明解除安全鎖。',
+  'guide.machine-hip-thrust.movement.0':
+    '有控制地降低髖部。雙腳發力並伸髖，直到大腿與軀幹成一直線。',
+  'guide.machine-hip-thrust.checks.0':
+    '保持上背貼住軟墊，膝蓋與腳尖同向。慢慢回到起始位置，離開器材前鎖好安全扣。',
+  'guide.machine-hip-thrust.mistakes.0': '收住肋骨，不要過度反弓下背。',
   'guide.incline-barbell-bench-press.scope': '上斜槓鈴臥推',
   'guide.incline-barbell-bench-press.setup.0':
     '將椅背調到約30°。雙腳踩穩地面，頭部、上背和臀部貼住椅面。雙手以略寬於肩的距離正握槓鈴，拇指環握。',

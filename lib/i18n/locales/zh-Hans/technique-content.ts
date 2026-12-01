@@ -1,4 +1,12 @@
 export default {
+  'guide.machine-hip-thrust.scope': '器械臀推',
+  'guide.machine-hip-thrust.setup.0':
+    '将上背部靠在软垫上，双脚踩稳踏板。把滚垫抵在髋部折痕处，不要压在腹部。按器械说明解除安全锁。',
+  'guide.machine-hip-thrust.movement.0':
+    '有控制地降低髋部。双脚发力并伸髋，直到大腿与躯干成一直线。',
+  'guide.machine-hip-thrust.checks.0':
+    '保持上背部贴住软垫，膝盖与脚尖同向。缓慢回到起始位，离开器械前锁好安全扣。',
+  'guide.machine-hip-thrust.mistakes.0': '收住肋骨，不要过度反弓下背。',
   'guide.incline-barbell-bench-press.scope': '上斜杠铃卧推',
   'guide.incline-barbell-bench-press.setup.0':
     '将靠背调到约30°。双脚踩实地面，头部、上背和臀部贴住凳面。双手以略宽于肩的距离正握杠铃，拇指环握。',

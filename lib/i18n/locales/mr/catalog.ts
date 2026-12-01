@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-hip-thrust': 'मशीनवर हिप थ्रस्ट',
+  'catalog.equipment.hip-thrust-machine': 'हिप थ्रस्ट मशीन',
   'catalog.exercise.incline-barbell-bench-press': 'इन्क्लाइन बारबेल बेंच प्रेस',
 
   'catalog.exercise.standing-dual-cable-reverse-fly': 'केबल रिव्हर्स फ्लाय',

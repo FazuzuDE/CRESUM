@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'machine-hip-thrust': [
+      'hip thrust machine',
+      'hip thrusts à la machine',
+      'pont fessier à la machine',
+      'machine à hip thrust',
+      'glute drive machine',
+    ],
     'incline-barbell-bench-press': [
       'développé à la barre sur banc incliné',
       'développés inclinés à la barre',
@@ -157,6 +164,11 @@ export default {
     ],
   },
   equipment: {
+    'hip-thrust-machine': [
+      'hip thrust machine',
+      'hip thrusts à la machine',
+      'pont fessier à la machine',
+    ],
     barbell: ['barre', 'barre droite'],
     dumbbell: ['haltères', 'poids à main'],
     bench: ['banc musculation', 'banc plat'],

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-hip-thrust': 'Hip thrust i maskine',
+  'catalog.equipment.hip-thrust-machine': 'Hofteløftsmaskine',
   'catalog.exercise.incline-barbell-bench-press': 'Skrå bænkpres med vægtstang',
 
   'catalog.exercise.standing-dual-cable-reverse-fly': 'Reverse fly i kabel',

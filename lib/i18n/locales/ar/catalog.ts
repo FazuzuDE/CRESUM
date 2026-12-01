@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-hip-thrust': 'دفع الورك على الجهاز',
+  'catalog.equipment.hip-thrust-machine': 'جهاز دفع الورك',
   'catalog.exercise.incline-barbell-bench-press':
     'ضغط الصدر بالبار على مقعد مائل',
 

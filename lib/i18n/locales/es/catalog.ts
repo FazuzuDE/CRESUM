@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-hip-thrust': 'Hip thrust en máquina',
+  'catalog.equipment.hip-thrust-machine': 'Máquina de hip thrust',
   'catalog.exercise.incline-barbell-bench-press': 'Press inclinado con barra',
 
   'catalog.exercise.standing-dual-cable-reverse-fly':

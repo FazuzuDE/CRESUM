@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-hip-thrust.scope': 'Makinede Kalça İtişi',
+  'guide.machine-hip-thrust.setup.0':
+    'Sırtının üst kısmını pede daya ve iki ayağını platforma bas. Ruloyu karnına değil, kalça kıvrımına yerleştir. Kilidi makinenin talimatına göre aç.',
+  'guide.machine-hip-thrust.movement.0':
+    'Kalçanı kontrollü indir. İki ayağınla it ve uylukların gövdenle aynı hizaya gelene kadar kalçanı doğrult.',
+  'guide.machine-hip-thrust.checks.0':
+    'Üst sırtını destekten ayırma ve dizlerini ayaklarınla aynı yönde tut. Yavaşça in ve makineden çıkmadan önce kilidi tak.',
+  'guide.machine-hip-thrust.mistakes.0':
+    'Kaburgalarını kaldırma, belini çukurlaştırma.',
   'guide.incline-barbell-bench-press.scope':
     'Eğimli Sehpada Barbell Bench Press',
   'guide.incline-barbell-bench-press.setup.0':

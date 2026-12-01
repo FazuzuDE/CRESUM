@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'machine-hip-thrust': [
+      'เครื่องฮิปทรัสต์',
+      'ฮิปทรัสต์เครื่อง',
+      'ฮิป ทรัสต์ เครื่อง',
+      'เครื่องดันสะโพก',
+      'กลูตไดรฟ์',
+    ],
     'incline-barbell-bench-press': [
       'อินไคลน์บาร์เบลเบนช์เพรส',
       'เบนช์เพรสเอียงด้วยบาร์เบล',
@@ -253,6 +260,7 @@ export default {
     ],
   },
   equipment: {
+    'hip-thrust-machine': ['เครื่องฮิปทรัสต์', 'ฮิปทรัสต์เครื่อง', 'ฮิป ทรัสต์ เครื่อง'],
     barbell: ['บาร์ เบล', 'คานยกน้ำหนัก', 'barbell'],
     dumbbell: ['ดัม เบล', 'ตุ้มดัมเบล', 'dumbbell'],
     bench: ['ม้านั่งยกน้ำหนัก', 'ม้าออกกำลัง', 'bench'],

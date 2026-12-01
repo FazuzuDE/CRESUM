@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'machine-hip-thrust': [
+      'హిప్ థ్రస్ట్ మెషిన్',
+      'యంత్రంతో హిప్ థ్రస్ట్',
+      'మెషీన్ గ్లూట్ బ్రిడ్జ్',
+      'గ్లూట్ డ్రైవ్ మెషీన్',
+      'హిప్ థ్రస్ట్ యంత్రం',
+    ],
     'incline-barbell-bench-press': [
       'బార్‌బెల్‌తో ఇంక్లైన్ బెంచ్ ప్రెస్',
       'వాలు బెంచ్‌పై బార్‌బెల్ ప్రెస్',
@@ -368,6 +375,7 @@ export default {
     ],
   },
   equipment: {
+    'hip-thrust-machine': ['హిప్ థ్రస్ట్ మెషిన్', 'యంత్రంతో హిప్ థ్రస్ట్', 'మెషీన్ గ్లూట్ బ్రిడ్జ్'],
     barbell: ['బరువు రాడ్', 'baruvu rod'],
     dumbbell: ['చేతి బరువు', 'cheti baruvu'],
     bench: ['జిమ్ బెంచ్', 'gym bench'],

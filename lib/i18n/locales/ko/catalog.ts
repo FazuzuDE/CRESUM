@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-hip-thrust': '머신 힙 쓰러스트',
+  'catalog.equipment.hip-thrust-machine': '힙 쓰러스트 머신',
   'catalog.exercise.incline-barbell-bench-press': '인클라인 바벨 벤치 프레스',
 
   'catalog.exercise.standing-dual-cable-reverse-fly': '케이블 리버스 플라이',

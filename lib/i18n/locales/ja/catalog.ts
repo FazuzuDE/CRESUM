@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-hip-thrust': 'マシン・ヒップスラスト',
+  'catalog.equipment.hip-thrust-machine': 'ヒップスラストマシン',
   'catalog.exercise.incline-barbell-bench-press':
     'インクラインバーベルベンチプレス',
 

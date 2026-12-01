@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'machine-hip-thrust': [
+      'hip thrust machine',
+      'machine hip thrusts',
+      'glute drive machine',
+      'plate-loaded hip thrust',
+      'machine glute bridge',
+    ],
     'incline-barbell-bench-press': [
       'barbell incline press',
       'incline bench press with a barbell',
@@ -182,6 +189,11 @@ export default {
     ],
   },
   equipment: {
+    'hip-thrust-machine': [
+      'hip thrust machine',
+      'machine hip thrusts',
+      'glute drive machine',
+    ],
     barbell: ['BB', 'straight bar'],
     dumbbell: ['DB', 'hand weights'],
     bench: ['weight bench', 'flat bench'],

@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'machine-hip-thrust': {
+    scope: 'Hip Thrust an der Maschine',
+    setup: [
+      'Lehne den oberen Rücken am Polster an und setz beide Füße auf die Plattform. Positioniere die Rolle in der Hüftbeuge, nicht auf dem Bauch. Löse die Sicherung nach Geräteanleitung.',
+    ],
+    movement: [
+      'Senk die Hüfte kontrolliert. Drück mit beiden Füßen und streck die Hüfte, bis Rumpf und Oberschenkel eine Linie bilden.',
+    ],
+    checks: [
+      'Der obere Rücken bleibt gestützt, die Knie zeigen in Richtung der Füße. Senk dich langsam ab und raste die Sicherung vor dem Aussteigen ein.',
+    ],
+    mistakes: ['Halte die Rippen unten und vermeide ein Hohlkreuz.'],
+  },
   'incline-barbell-bench-press': {
     scope: 'Schrägbankdrücken mit der Langhantel',
     setup: [

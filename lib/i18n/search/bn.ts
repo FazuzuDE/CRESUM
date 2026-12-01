@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'machine-hip-thrust': [
+      'হিপ থ্রাস্ট মেশিন',
+      'মেশিন হিপ থ্রাস্ট',
+      'মেশিনে গ্লুট ব্রিজ',
+      'গ্লুট ড্রাইভ মেশিন',
+      'হিপ থ্রাস্টের মেশিন',
+    ],
     'incline-barbell-bench-press': [
       'বারবেল দিয়ে ইনক্লাইন বেঞ্চ প্রেস',
       'ইনক্লাইন বারবেল চেস্ট প্রেস',
@@ -289,6 +296,11 @@ export default {
     ],
   },
   equipment: {
+    'hip-thrust-machine': [
+      'হিপ থ্রাস্ট মেশিন',
+      'মেশিন হিপ থ্রাস্ট',
+      'মেশিনে গ্লুট ব্রিজ',
+    ],
     barbell: ['বারবেল রড', 'সোজা রড', 'barbel'],
     dumbbell: ['ডামবেল', 'হাতের ওজন', 'dumbel'],
     bench: ['ওজন তোলার বেঞ্চ', 'সমতল বেঞ্চ'],

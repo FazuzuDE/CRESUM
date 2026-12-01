@@ -85,6 +85,10 @@ const cableKickbackPair = {
   start: require('../assets/exercises/cable-glute-kickback/start.webp'),
   finish: require('../assets/exercises/cable-glute-kickback/finish.webp'),
 };
+const machineHipThrustPair = {
+  start: require('../assets/exercises/machine-hip-thrust/start.webp'),
+  finish: require('../assets/exercises/machine-hip-thrust/finish.webp'),
+};
 const hipThrustPair = {
   start: require('../assets/exercises/barbell-hip-thrust/start.webp'),
   finish: require('../assets/exercises/barbell-hip-thrust/finish.webp'),
@@ -407,6 +411,10 @@ const femalePairs: Readonly<
     start: require('../assets/exercises/cable-glute-kickback/female/start.webp'),
     finish: require('../assets/exercises/cable-glute-kickback/female/finish.webp'),
   },
+  'machine-hip-thrust': {
+    start: require('../assets/exercises/machine-hip-thrust/female/start.webp'),
+    finish: require('../assets/exercises/machine-hip-thrust/female/finish.webp'),
+  },
   'barbell-hip-thrust': {
     start: require('../assets/exercises/barbell-hip-thrust/female/start.webp'),
     finish: require('../assets/exercises/barbell-hip-thrust/female/finish.webp'),
@@ -667,6 +675,7 @@ export function resolveExerciseArtwork(
   if (variantId === 'seated-calf-raise') return seatedCalfPair[phase];
   if (variantId === 'standing-calf-raise') return standingCalfPair[phase];
   if (variantId === 'cable-glute-kickback') return cableKickbackPair[phase];
+  if (variantId === 'machine-hip-thrust') return machineHipThrustPair[phase];
   if (variantId === 'barbell-hip-thrust') return hipThrustPair[phase];
   if (variantId === 'dumbbell-romanian-deadlift')
     return dumbbellRomanianDeadliftPair[phase];

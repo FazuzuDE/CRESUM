@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'machine-hip-thrust': [
+      'Hip Thrust Maschine',
+      'Hip Thrusts an der Maschine',
+      'Glute Drive Maschine',
+      'Hüftheben an der Maschine',
+      'Hueftheben Geraet',
+    ],
     'incline-barbell-bench-press': [
       'Langhantel Schrägbankdrücken',
       'Schrägbankdrücken Langhantel',
@@ -163,6 +170,11 @@ export default {
     'lying-barbell-triceps-extension': ['Stirndrücken', 'French Press liegend'],
   },
   equipment: {
+    'hip-thrust-machine': [
+      'Hip Thrust Maschine',
+      'Hip Thrusts an der Maschine',
+      'Glute Drive Maschine',
+    ],
     barbell: ['Langhantel', 'Hantelstange'],
     dumbbell: ['Kurzhanteln', 'Hanteln'],
     bench: ['Hantelbank', 'Flachbank'],

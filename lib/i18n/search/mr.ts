@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'machine-hip-thrust': [
+      'हिप थ्रस्ट मशीन',
+      'मशीन हिप थ्रस्ट',
+      'मशीनवर ग्लूट ब्रिज',
+      'ग्लूट ड्राइव्ह मशीन',
+      'हिप थ्रस्टचे मशीन',
+    ],
     'incline-barbell-bench-press': [
       'बारबेलने इन्क्लाइन बेंच प्रेस',
       'कलत्या बाकावर बारबेल प्रेस',
@@ -277,6 +284,7 @@ export default {
     ],
   },
   equipment: {
+    'hip-thrust-machine': ['हिप थ्रस्ट मशीन', 'मशीन हिप थ्रस्ट', 'मशीनवर ग्लूट ब्रिज'],
     barbell: ['बारबेल', 'सरळ दांडा'],
     dumbbell: ['डम्बेल', 'हातातील वजन', 'DB'],
     bench: ['व्यायामाचा बाक', 'सपाट बाक'],

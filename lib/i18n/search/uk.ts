@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'machine-hip-thrust': [
+      'сідничні мости в тренажері',
+      'сідничного мосту у тренажері',
+      'хіп траст у тренажері',
+      'тренажер для сідничного мосту',
+    ],
     'incline-barbell-bench-press': [
       'похилий жим штанги',
       'жими штанги на похилій лаві',
@@ -238,6 +244,11 @@ export default {
     ],
   },
   equipment: {
+    'hip-thrust-machine': [
+      'сідничні мости в тренажері',
+      'сідничного мосту у тренажері',
+      'хіп траст у тренажері',
+    ],
     barbell: ['штанга', 'прямий гриф'],
     dumbbell: ['гантелі', 'гантельки'],
     bench: ['лава', 'лавка'],

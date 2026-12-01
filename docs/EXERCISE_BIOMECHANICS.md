@@ -165,3 +165,15 @@ deltoid and triceps are reused; the map stays full-body from front and back.
 Workout filters and set counts retain the broader chest, front-delts, and
 triceps groups. See [NASM](https://www.nasm.org/resource-center/exercise-library/incline-barbell-bench-press)
 and [Rodríguez-Ridao et al.](https://doi.org/10.3390/ijerph17207339).
+
+## Machine hip thrust with a roller
+
+CRESUM depicts a plate-loaded lever, padded roller at the hip crease, fixed
+foot platform and upper-back support. The setup is specific to this machine
+family, not a barbell, Smith or strap/belt variant. Follow machine-specific
+safety stops. The finish is hip extension, not lower-back hyperextension;
+check support, foot contact and knee tracking. The regional map assigns
+gluteus maximus as primary and hamstrings as secondary, on both sides. It does
+not infer percentages or color inactive gluteal subdivisions.
+
+Manufacturer reference: [Panatta FitEvo Hip Thrust](https://www.panattasport.com/en/fit-evo/hip-thrust/).

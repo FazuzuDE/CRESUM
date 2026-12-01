@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'machine-hip-thrust': [
+      'جهاز دفع الورك',
+      'تمرين دفع الورك بالجهاز',
+      'هيب ثرست على الجهاز',
+      'جسر الألوية على الجهاز',
+      'جهاز الهيب ثرست',
+    ],
     'incline-barbell-bench-press': [
       'بنش مائل بالبار',
       'بنش برس مائل بالبار',
@@ -274,6 +281,11 @@ export default {
     ],
   },
   equipment: {
+    'hip-thrust-machine': [
+      'جهاز دفع الورك',
+      'تمرين دفع الورك بالجهاز',
+      'هيب ثرست على الجهاز',
+    ],
     barbell: ['بار حديد', 'بار مستقيم'],
     dumbbell: ['دامبل', 'دنبل', 'أوزان يد'],
     bench: ['بنش', 'دكة تمرين'],

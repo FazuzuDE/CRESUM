@@ -490,6 +490,16 @@ export const exerciseLibrary = [
     movementPattern: 'hinge',
   }),
   exercise({
+    id: 'machine-hip-thrust',
+    name: 'Machine Hip Thrust',
+    regionalMuscles: {
+      primary: ['gluteus-maximus'],
+      secondary: ['hamstrings'],
+    },
+    equipment: ['machine', 'hip-thrust-machine'],
+    movementPattern: 'hinge',
+  }),
+  exercise({
     id: 'barbell-hip-thrust',
     name: 'Barbell Hip Thrust',
     primaryMuscles: ['glutes'],

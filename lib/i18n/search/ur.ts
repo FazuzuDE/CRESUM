@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'machine-hip-thrust': [
+      'ہپ تھرسٹ مشین',
+      'مشین والے ہپ تھرسٹ',
+      'مشین پر گلوٹ برج',
+      'گلوٹ ڈرائیو مشین',
+      'ہپ تھرسٹ کی مشین',
+    ],
     'incline-barbell-bench-press': [
       'انکلائن باربل بینچ پریس',
       'باربل سے انکلائن چیسٹ پریس',
@@ -383,6 +390,11 @@ export default {
     ],
   },
   equipment: {
+    'hip-thrust-machine': [
+      'ہپ تھرسٹ مشین',
+      'مشین والے ہپ تھرسٹ',
+      'مشین پر گلوٹ برج',
+    ],
     barbell: ['وزن والی بار', 'wazan wali rod'],
     dumbbell: ['ہاتھ کا وزن', 'dambal'],
     bench: ['ورزش کا بینچ', 'kasrat ka bench'],
