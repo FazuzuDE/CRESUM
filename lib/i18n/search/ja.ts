@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'indoor-rowing': [
+      'ローイングマシン',
+      '室内ローイング',
+      'ローイングエルゴメーター',
+      'エルゴで漕ぐ',
+      'ローイング有酸素',
+    ],
     'treadmill-running': [
       'ランニングマシンで走る',
       'トレッドミルでジョギング',
@@ -320,6 +327,11 @@ export default {
     ],
   },
   equipment: {
+    'rowing-machine': [
+      'ローイングマシン',
+      '室内ローイング',
+      'ローイングエルゴメーター',
+    ],
     'treadmill-machine': ['トレッドミル'],
     'elliptical-cross-trainer': [
       'エリプティカル',

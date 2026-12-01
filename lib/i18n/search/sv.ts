@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'indoor-rowing': [
+      'roddmaskin',
+      'roddmaskiner',
+      'rodd på ergometer',
+      'inomhusrodd',
+      'konditionsrodd',
+    ],
     'treadmill-running': [
       'springa på löpband',
       'löpband löpning',
@@ -345,6 +352,7 @@ export default {
     ],
   },
   equipment: {
+    'rowing-machine': ['roddmaskin', 'roddmaskiner', 'rodd på ergometer'],
     'treadmill-machine': ['Löpband'],
     'elliptical-cross-trainer': [
       'crosstrainer',

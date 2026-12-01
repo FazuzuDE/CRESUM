@@ -1,4 +1,12 @@
 export default {
+  'guide.indoor-rowing.scope': 'Kürek Ergometresinde Antrenman',
+  'guide.indoor-rowing.setup.0':
+    'Ayaklarını kayışla sabitle. Başlangıçta kollarını uzat, kalçadan hafif öne eğil ve kaval kemiklerini dike yakın tut.',
+  'guide.indoor-rowing.movement.0':
+    'Önce bacaklarınla it, sonra kalçanı aç ve tutacağı kaburgaların hemen altına çek. Bileklerini düz tut.',
+  'guide.indoor-rowing.checks.0':
+    'Kollarını uzat, öne eğil ve tutacak dizlerini geçince dizlerini bük.',
+  'guide.indoor-rowing.mistakes.0': 'Kontrollü dön.',
   'guide.treadmill-running.scope': 'Koşu Bandında Koşu',
   'guide.treadmill-running.setup.0':
     'Başlamadan önce güvenlik klipsini giysine tak. Yürüyüşle başla ve hızı yavaşça artır.',

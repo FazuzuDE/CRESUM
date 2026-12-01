@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.indoor-rowing': 'Roeien op een roeiergometer',
+  'catalog.equipment.rowing-machine': 'Roeimachine',
   'catalog.exercise.treadmill-running': 'Hardlopen op de loopband',
   'catalog.equipment.treadmill-machine': 'Loopband',
   'catalog.exercise.elliptical-trainer': 'Trainen op de crosstrainer',

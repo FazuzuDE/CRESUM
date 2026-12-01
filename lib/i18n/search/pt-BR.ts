@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'indoor-rowing': [
+      'remo ergométrico',
+      'remo indoor',
+      'remo na máquina de cardio',
+      'treino de remo indoor',
+      'remada no ergômetro',
+    ],
     'treadmill-running': [
       'correr na esteira',
       'corridas na esteira',
@@ -222,6 +229,11 @@ export default {
     ],
   },
   equipment: {
+    'rowing-machine': [
+      'remo ergométrico',
+      'remo indoor',
+      'remo na máquina de cardio',
+    ],
     'treadmill-machine': ['Esteira ergométrica'],
     'elliptical-cross-trainer': ['elíptico', 'elípticos', 'aparelho elíptico'],
     'pull-up-bar': ['Barra fixa para puxadas'],

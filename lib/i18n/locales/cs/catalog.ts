@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.indoor-rowing': 'Veslování na trenažéru',
+  'catalog.equipment.rowing-machine': 'Veslařský trenažér',
   'catalog.exercise.treadmill-running': 'Běh na běžeckém pásu',
   'catalog.equipment.treadmill-machine': 'Běžecký pás',
   'catalog.exercise.elliptical-trainer': 'Trénink na eliptickém trenažéru',

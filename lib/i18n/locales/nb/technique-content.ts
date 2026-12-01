@@ -1,4 +1,12 @@
 export default {
+  'guide.indoor-rowing.scope': 'Roing på romaskin',
+  'guide.indoor-rowing.setup.0':
+    'Fest føttene med stroppene. I taket strekker du armene og lener deg litt fram fra hoftene, med leggene nesten loddrette.',
+  'guide.indoor-rowing.movement.0':
+    'Press med beina først, åpne hoftene og trekk håndtaket inn like under ribbeina. Hold håndleddene rette.',
+  'guide.indoor-rowing.checks.0':
+    'Strekk armene, len deg fram og bøy knærne etter at håndtaket har passert.',
+  'guide.indoor-rowing.mistakes.0': 'Gli rolig tilbake.',
   'guide.treadmill-running.scope': 'Løping på tredemølle',
   'guide.treadmill-running.setup.0':
     'Fest sikkerhetsklemmen til klærne før du starter. Begynn å gå og øk farten gradvis.',

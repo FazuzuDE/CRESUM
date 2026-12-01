@@ -108,6 +108,21 @@ export const techniqueCatalog = {
     mistakes: ['Do not jump on or off a moving belt.'],
     sources: ['horizon-treadmill-owner-guide'],
   },
+  'indoor-rowing': {
+    revision: 1,
+    scope: 'Indoor Rowing',
+    setup: [
+      'Secure your feet under the straps. At the catch, reach with straight arms and hinge slightly forward with shins near vertical.',
+    ],
+    movement: [
+      'Drive with your legs first, then open your hips and pull the handle just below your ribs. Keep your wrists straight.',
+    ],
+    checks: [
+      'Send the hands away, hinge forward, then bend the knees after the handle clears them.',
+    ],
+    mistakes: ['Return smoothly.'],
+    sources: ['concept2-rowing-technique'],
+  },
   'treadmill-walking': {
     revision: 1,
     scope: 'Walking on a motorized treadmill.',

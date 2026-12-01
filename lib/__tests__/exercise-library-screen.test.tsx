@@ -468,6 +468,8 @@ it('lets the active workout add the available cardio exercises', () => {
     false,
   );
   expect(findPressable(view, 'Technique for Treadmill Running')).toBeDefined();
+  expect(findPressable(view, 'Add Indoor Rowing')?.props.disabled).toBe(false);
+  expect(findPressable(view, 'Technique for Indoor Rowing')).toBeDefined();
   expect(findPressable(view, 'Technique for Treadmill walking')).toBeDefined();
   expect(
     findPressable(view, 'Technique for Upright stationary bike'),
@@ -481,11 +483,13 @@ it('lets the active workout add the available cardio exercises', () => {
   );
   act(() => findPressable(view, 'Add Elliptical Trainer')?.props.onPress());
   act(() => findPressable(view, 'Add Treadmill Running')?.props.onPress());
+  act(() => findPressable(view, 'Add Indoor Rowing')?.props.onPress());
   expect(onAdd.mock.calls.map(([entry]) => entry.id)).toEqual([
     'treadmill-walking',
     'upright-stationary-bike',
     'elliptical-trainer',
     'treadmill-running',
+    'indoor-rowing',
   ]);
   act(() => view.unmount());
 });

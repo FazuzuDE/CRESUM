@@ -282,3 +282,15 @@ running entry logs time through the existing cardio timer, not distance
 or speed from external equipment.
 
 Reference: [Horizon treadmill owner’s guide](https://support.horizonfitness.com/hc/en-us/article_attachments/29495377887629#page=27).
+
+## Indoor rowing
+
+A sliding-seat rower with strapped feet and a single taut chain. At the
+catch, reach with straight arms and shins close to vertical. Legs initiate
+the drive; extend the hips then draw the handle below the ribs. During
+recovery, extend the arms, hinge from the hips and bend the knees only
+after the handle clears them. The stationary console itself does not move.
+The time-based activity is separate from resistance exercises such as
+seated cable row and does not infer pace, meters or stroke count.
+
+Reference: [Concept2 Indoor Rowing Technique](https://www.concept2.com/training/rowing-technique).

@@ -1,0 +1,70 @@
+{
+  "male": {
+    "start": {
+      "model": "male",
+      "phase": "start",
+      "artworkRevision": "indoor-rowing-r1",
+      "placementRevision": "indoor-rowing-wordmark-r1",
+      "sourceSha256": "04587d21a1c0940e8dd1321fe56dc6a197638f91f984211a4d16221c46987d18",
+      "diptychSha256": "3899bf849c762190f2c1227d981a2b4cd304f995fbc37013e3a4a7097b5a1b1a",
+      "matrixNormalized": [0.000813187, 0, 0, 0.000813187, 0.724, 0.626],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "lower-rail-plaque-below-highlight",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "male",
+      "phase": "finish",
+      "artworkRevision": "indoor-rowing-r1",
+      "placementRevision": "indoor-rowing-wordmark-r1",
+      "sourceSha256": "04587d21a1c0940e8dd1321fe56dc6a197638f91f984211a4d16221c46987d18",
+      "diptychSha256": "3899bf849c762190f2c1227d981a2b4cd304f995fbc37013e3a4a7097b5a1b1a",
+      "matrixNormalized": [0.000813187, 0, 0, 0.000813187, 0.724, 0.626],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "lower-rail-plaque-below-highlight",
+      "builtinWordmark": "cresum"
+    }
+  },
+  "female": {
+    "start": {
+      "model": "female",
+      "phase": "start",
+      "artworkRevision": "indoor-rowing-r1",
+      "placementRevision": "indoor-rowing-wordmark-r1",
+      "sourceSha256": "04587d21a1c0940e8dd1321fe56dc6a197638f91f984211a4d16221c46987d18",
+      "diptychSha256": "3899bf849c762190f2c1227d981a2b4cd304f995fbc37013e3a4a7097b5a1b1a",
+      "matrixNormalized": [0.000813187, 0, 0, 0.000813187, 0.724, 0.626],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "lower-rail-plaque-below-highlight",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "female",
+      "phase": "finish",
+      "artworkRevision": "indoor-rowing-r1",
+      "placementRevision": "indoor-rowing-wordmark-r1",
+      "sourceSha256": "04587d21a1c0940e8dd1321fe56dc6a197638f91f984211a4d16221c46987d18",
+      "diptychSha256": "3899bf849c762190f2c1227d981a2b4cd304f995fbc37013e3a4a7097b5a1b1a",
+      "matrixNormalized": [0.000813187, 0, 0, 0.000813187, 0.724, 0.626],
+      "allowedOffsets": {
+        "x": [-0.018, 0.018],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "lower-rail-plaque-below-highlight",
+      "builtinWordmark": "cresum"
+    }
+  }
+}

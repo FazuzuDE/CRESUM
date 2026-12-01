@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'indoor-rowing': [
+      'ergometr wioślarski',
+      'wioślarz cardio',
+      'wiosłowania na ergometrze',
+      'trening na wioślarzu',
+      'wiosłowanie na maszynie cardio',
+    ],
     'treadmill-running': [
       'bieganie na bieżni',
       'biegi na bieżni',
@@ -235,6 +242,11 @@ export default {
     ],
   },
   equipment: {
+    'rowing-machine': [
+      'ergometr wioślarski',
+      'wioślarz cardio',
+      'wiosłowania na ergometrze',
+    ],
     'treadmill-machine': ['Bieżnia'],
     'elliptical-cross-trainer': [
       'orbitrek',

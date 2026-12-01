@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.indoor-rowing': '划船機訓練',
+  'catalog.equipment.rowing-machine': '划船機',
   'catalog.exercise.treadmill-running': '跑步機跑步',
   'catalog.equipment.treadmill-machine': '跑步機',
   'catalog.exercise.elliptical-trainer': '橢圓機訓練',

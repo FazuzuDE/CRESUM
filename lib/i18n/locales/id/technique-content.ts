@@ -1,4 +1,12 @@
 export default {
+  'guide.indoor-rowing.scope': 'Mendayung dengan Mesin Kardio',
+  'guide.indoor-rowing.setup.0':
+    'Kencangkan tali kaki. Saat mulai, luruskan lengan, condong sedikit dari pinggul dan jaga tulang kering hampir tegak.',
+  'guide.indoor-rowing.movement.0':
+    'Dorong dengan kaki dulu, buka pinggul dan tarik gagang ke bawah tulang rusuk. Jaga pergelangan tetap lurus.',
+  'guide.indoor-rowing.checks.0':
+    'Luruskan lengan, condong ke depan dan tekuk lutut setelah gagang melewatinya.',
+  'guide.indoor-rowing.mistakes.0': 'Kembali dengan halus.',
   'guide.treadmill-running.scope': 'Lari di Treadmill',
   'guide.treadmill-running.setup.0':
     'Pasang klip pengaman pada pakaian sebelum mulai. Awali dengan berjalan dan tingkatkan kecepatan bertahap.',

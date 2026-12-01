@@ -1,4 +1,12 @@
 export default {
+  'guide.indoor-rowing.scope': 'रोइंग मशीनवर व्यायाम',
+  'guide.indoor-rowing.setup.0':
+    'पट्ट्यांनी पाय बांधा. सुरुवातीला हात सरळ करा, नितंबांपासून थोडे पुढे झुका आणि नडग्या जवळजवळ उभ्या ठेवा.',
+  'guide.indoor-rowing.movement.0':
+    'आधी पायांनी दाब द्या, मग नितंब सरळ करून हँडल बरगड्यांच्या खाली ओढा. मनगटे सरळ ठेवा.',
+  'guide.indoor-rowing.checks.0':
+    'हात सरळ करा, पुढे झुका आणि हँडल गुडघ्यांच्या पुढे गेल्यावर गुडघे वाका.',
+  'guide.indoor-rowing.mistakes.0': 'सहज परत या.',
   'guide.treadmill-running.scope': 'ट्रेडमिलवर धावणे',
   'guide.treadmill-running.setup.0':
     'सुरू करण्याआधी सेफ्टी क्लिप कपड्याला लावा. आधी चाला आणि मग वेग हळूहळू वाढवा.',

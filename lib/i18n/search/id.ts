@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'indoor-rowing': [
+      'mesin dayung',
+      'rowing machine',
+      'dayung indoor',
+      'rowing ergometer',
+      'kardio mendayung',
+    ],
     'treadmill-running': [
       'berlari di treadmill',
       'joging di treadmill',
@@ -264,6 +271,7 @@ export default {
     ],
   },
   equipment: {
+    'rowing-machine': ['mesin dayung', 'rowing machine', 'dayung indoor'],
     'treadmill-machine': ['Treadmill lari'],
     'elliptical-cross-trainer': [
       'mesin eliptikal',

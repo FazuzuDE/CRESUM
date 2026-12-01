@@ -1,4 +1,12 @@
 export default {
+  'guide.indoor-rowing.scope': 'التجديف على جهاز التمارين',
+  'guide.indoor-rowing.setup.0':
+    'ثبّت القدمين بالأحزمة. في بداية الضربة مد الذراعين ومل قليلًا من الوركين واجعل الساقين شبه عموديتين.',
+  'guide.indoor-rowing.movement.0':
+    'ادفع بالساقين أولًا ثم مد الوركين واسحب المقبض إلى أسفل الأضلاع. أبق الرسغين مستقيمين.',
+  'guide.indoor-rowing.checks.0':
+    'مد الذراعين ثم مل للأمام واثن الركبتين بعد أن يمر المقبض فوقهما.',
+  'guide.indoor-rowing.mistakes.0': 'عد بسلاسة.',
   'guide.treadmill-running.scope': 'الجري على جهاز السير',
   'guide.treadmill-running.setup.0':
     'ثبّت مشبك الأمان في ملابسك قبل البدء. ابدأ بالمشي وزد السرعة تدريجيًا.',

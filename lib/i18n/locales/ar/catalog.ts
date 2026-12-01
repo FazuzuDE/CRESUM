@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.indoor-rowing': 'التجديف على جهاز التمارين',
+  'catalog.equipment.rowing-machine': 'جهاز التجديف',
   'catalog.exercise.treadmill-running': 'الجري على جهاز السير',
   'catalog.equipment.treadmill-machine': 'جهاز السير الكهربائي',
   'catalog.exercise.elliptical-trainer': 'تمرين على الجهاز البيضاوي',

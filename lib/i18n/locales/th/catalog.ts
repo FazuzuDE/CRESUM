@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.indoor-rowing': 'พายเรือด้วยเครื่องกรรเชียง',
+  'catalog.equipment.rowing-machine': 'เครื่องกรรเชียงบก',
   'catalog.exercise.treadmill-running': 'วิ่งบนลู่วิ่งไฟฟ้า',
   'catalog.equipment.treadmill-machine': 'ลู่วิ่งไฟฟ้า',
   'catalog.exercise.elliptical-trainer': 'ออกกำลังบนเครื่องเดินวงรี',

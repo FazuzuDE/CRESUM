@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.indoor-rowing': 'ரோயிங் இயந்திரப் பயிற்சி',
+  'catalog.equipment.rowing-machine': 'ரோயிங் இயந்திரம்',
   'catalog.exercise.treadmill-running': 'டிரெட்மில்லில் ஓட்டம்',
   'catalog.equipment.treadmill-machine': 'டிரெட்மில்',
   'catalog.exercise.elliptical-trainer': 'எலிப்டிக்கல் இயந்திரப் பயிற்சி',

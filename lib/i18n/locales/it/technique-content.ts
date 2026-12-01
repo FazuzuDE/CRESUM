@@ -1,4 +1,12 @@
 export default {
+  'guide.indoor-rowing.scope': 'Vogatore indoor',
+  'guide.indoor-rowing.setup.0':
+    'Fissa i piedi con le cinghie. All’inizio allunga le braccia, inclinati leggermente dalle anche e tieni le tibie quasi verticali.',
+  'guide.indoor-rowing.movement.0':
+    'Spingi prima con le gambe, apri le anche e tira l’impugnatura appena sotto le costole. Tieni i polsi dritti.',
+  'guide.indoor-rowing.checks.0':
+    'Estendi le braccia, inclinati in avanti e piega le ginocchia dopo che l’impugnatura le ha superate.',
+  'guide.indoor-rowing.mistakes.0': 'Ritorna con calma.',
   'guide.treadmill-running.scope': 'Corsa sul tapis roulant',
   'guide.treadmill-running.setup.0':
     'Prima di partire, aggancia la clip di sicurezza agli abiti. Inizia camminando e aumenta gradualmente la velocità.',

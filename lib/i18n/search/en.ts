@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'indoor-rowing': [
+      'rowing machine',
+      'indoor rows',
+      'row erg',
+      'indoor rower',
+      'rowing ergometer',
+    ],
     'treadmill-running': [
       'run on a treadmill',
       'treadmill runs',
@@ -258,6 +265,7 @@ export default {
     ],
   },
   equipment: {
+    'rowing-machine': ['rowing machine', 'indoor rows', 'row erg'],
     'treadmill-machine': ['Treadmill'],
     'elliptical-cross-trainer': [
       'ellipticals',

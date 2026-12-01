@@ -1,4 +1,10 @@
 export const techniqueSources = {
+  'concept2-rowing-technique': {
+    publisher: 'Concept2',
+    title: 'Indoor Rowing Technique',
+    url: 'https://www.concept2.com/training/rowing-technique',
+    checkedOn: '2026-12-01',
+  },
   'life-fitness-elliptical-safety': {
     publisher: 'Life Fitness',
     title: 'How to Mount and Dismount Your Atmos Elliptical Safely',

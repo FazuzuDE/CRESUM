@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.indoor-rowing': 'Soutu soutulaitteella',
+  'catalog.equipment.rowing-machine': 'Soutulaite',
   'catalog.exercise.treadmill-running': 'Juoksu juoksumatolla',
   'catalog.equipment.treadmill-machine': 'Juoksumatto',
   'catalog.exercise.elliptical-trainer': 'Crosstrainer-harjoitus',

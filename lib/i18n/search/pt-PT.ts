@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'indoor-rowing': [
+      'remo no remoergómetro',
+      'remo indoor',
+      'remo na máquina de cardio',
+      'treino de remo indoor',
+      'remo no ergometro',
+    ],
     'treadmill-running': [
       'correr na passadeira',
       'corridas na passadeira',
@@ -276,6 +283,11 @@ export default {
     ],
   },
   equipment: {
+    'rowing-machine': [
+      'remo no remoergómetro',
+      'remo indoor',
+      'remo na máquina de cardio',
+    ],
     'treadmill-machine': ['Passadeira de corrida'],
     'elliptical-cross-trainer': ['elíptica', 'elípticas', 'bicicleta elíptica'],
     'pull-up-bar': ['Barra de elevações'],

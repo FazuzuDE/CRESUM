@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.indoor-rowing': 'Remo no ergómetro',
+  'catalog.equipment.rowing-machine': 'Máquina de remo',
   'catalog.exercise.treadmill-running': 'Corrida na passadeira',
   'catalog.equipment.treadmill-machine': 'Passadeira de corrida',
   'catalog.exercise.elliptical-trainer': 'Treino na elíptica',

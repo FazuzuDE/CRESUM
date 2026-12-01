@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'indoor-rowing': [
+      'soutulaite',
+      'ergometrisoutu',
+      'soutulaitetreeni',
+      'sisäsoutu',
+      'soutuharjoitus laitteella',
+    ],
     'treadmill-running': [
       'juosta juoksumatolla',
       'juoksumattojuoksu',
@@ -415,6 +422,7 @@ export default {
     ],
   },
   equipment: {
+    'rowing-machine': ['soutulaite', 'ergometrisoutu', 'soutulaitetreeni'],
     'treadmill-machine': ['Juoksumatto'],
     'elliptical-cross-trainer': [
       'crosstrainer',

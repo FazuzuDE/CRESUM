@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'indoor-rowing': [
+      'เครื่องกรรเชียงบก',
+      'เครื่องพายเรือ',
+      'พายเรือในร่ม',
+      'พายเรือคาร์ดิโอ',
+      'พายเครื่องโรว์อิง',
+    ],
     'treadmill-running': [
       'วิ่งบนลู่',
       'วิ่งลู่ไฟฟ้า',
@@ -324,6 +331,7 @@ export default {
     ],
   },
   equipment: {
+    'rowing-machine': ['เครื่องกรรเชียงบก', 'เครื่องพายเรือ', 'พายเรือในร่ม'],
     'treadmill-machine': ['ลู่วิ่งไฟฟ้า'],
     'elliptical-cross-trainer': [
       'เครื่องเดินวงรี',

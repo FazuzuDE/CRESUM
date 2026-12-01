@@ -1,4 +1,11 @@
 export default {
+  'guide.indoor-rowing.scope': '划船機訓練',
+  'guide.indoor-rowing.setup.0':
+    '用綁帶固定雙腳。入槳時伸直雙臂，從髖部略向前傾，小腿接近垂直。',
+  'guide.indoor-rowing.movement.0':
+    '先蹬腿，再伸髖，將把手拉到肋骨下方。手腕保持平直。',
+  'guide.indoor-rowing.checks.0': '先伸手，再向前傾；把手越過膝蓋後才屈膝。',
+  'guide.indoor-rowing.mistakes.0': '平穩回到起始位置。',
   'guide.treadmill-running.scope': '跑步機跑步',
   'guide.treadmill-running.setup.0':
     '啟動前把安全夾夾在衣服上。先走，再逐步加速。',

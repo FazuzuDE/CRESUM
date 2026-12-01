@@ -3,6 +3,14 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'indoor-rowing': [
+      'гребной тренажёр',
+      'гребля на гребном тренажёре',
+      'гребля на эргометре',
+      'гребные тренировки',
+      'гребля в зале',
+      'гребля на гребнике',
+    ],
     'treadmill-running': [
       'бег на дорожке',
       'побегать на дорожке',
@@ -407,6 +415,11 @@ export default {
     ],
   },
   equipment: {
+    'rowing-machine': [
+      'гребной тренажёр',
+      'гребля на гребном тренажёре',
+      'гребля на эргометре',
+    ],
     'treadmill-machine': ['Беговая дорожка'],
     'elliptical-cross-trainer': ['эллипс', 'эллипсы', 'на эллипсе'],
     'pull-up-bar': ['Перекладина для подтягиваний'],
