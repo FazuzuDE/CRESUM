@@ -21,7 +21,12 @@ it('finds localized and canonical names/aliases without changing the catalog or 
     ).map((x) => x.id),
   ).toContain('barbell-bench-press');
   expect(
-    searchLocalizedExercises({ query: 'bench', muscle: 'calves' }, 'ru'),
+    searchLocalizedExercises({ query: 'bench', muscle: 'calves' }, 'ru').map(
+      (x) => x.id,
+    ),
+  ).toEqual(['glute-ham-raise']);
+  expect(
+    searchLocalizedExercises({ query: 'Bench Press', muscle: 'calves' }, 'ru'),
   ).toEqual([]);
   expect(
     searchLocalizedExercises({ query: 'jalon al pecho' }, 'es').map(

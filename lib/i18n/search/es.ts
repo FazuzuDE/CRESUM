@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'glute-ham-raise': [
+      'Curl femoral en GHD',
+      'Glute ham raise',
+      'GHR',
+      'Flexión de rodillas en GHD',
+    ],
     'standing-leg-curl': [
       'curl de piernas de pie',
       'curl femoral unilateral de pie',
@@ -255,6 +261,7 @@ export default {
     ],
   },
   equipment: {
+    'glute-ham-developer': ['Banco GHD', 'Máquina de glúteos e isquiotibiales'],
     'standing-leg-curl-machine': [
       'máquina de flexión femoral de pie',
       'aparato de curl de piernas de pie',

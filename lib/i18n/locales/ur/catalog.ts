@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.glute-ham-raise': 'GHD پر گھٹنے موڑ کر دھڑ اٹھانا',
+  'catalog.equipment.glute-ham-developer': 'گلوٹ ہیم ڈیولپر (GHD)',
   'catalog.exercise.standing-leg-curl': 'کھڑے ہو کر لیگ کرل',
   'catalog.equipment.standing-leg-curl-machine': 'کھڑے ہو کر لیگ کرل کی مشین',
   'catalog.exercise.vertical-leg-press': 'عمودی لیگ پریس',

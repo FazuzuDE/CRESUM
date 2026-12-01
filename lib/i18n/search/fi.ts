@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'glute-ham-raise': [
+      'GHD-takareisikoukistus',
+      'Glute ham raise',
+      'GHR',
+      'Polven koukistus GHD:ssä',
+    ],
     'standing-leg-curl': [
       'reidenkoukistus seisten',
       'yksijalkainen reidenkoukistus seisten',
@@ -439,6 +445,7 @@ export default {
     ],
   },
   equipment: {
+    'glute-ham-developer': ['Glute ham developer', 'GHD-laite'],
     'standing-leg-curl-machine': [
       'seisova reidenkoukistuslaite',
       'seisten leg curl -laite',

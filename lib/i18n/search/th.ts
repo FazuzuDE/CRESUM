@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'glute-ham-raise': [
+      'กลูตแฮมเรส',
+      'GHR',
+      'งอเข่าบนเครื่อง GHD',
+      'แฮมสตริงเคิร์ลบน GHD',
+    ],
     'standing-leg-curl': [
       'งอเข่าท่ายืนกับเครื่อง',
       'เลกเคิร์ลขาเดียวท่ายืน',
@@ -345,6 +351,7 @@ export default {
     ],
   },
   equipment: {
+    'glute-ham-developer': ['ม้านั่ง GHD', 'เครื่อง GHD'],
     'standing-leg-curl-machine': ['เครื่องงอขาท่ายืน', 'เครื่องฝึกต้นขาด้านหลังแบบยืน'],
     'vertical-leg-press-machine': ['เครื่องดันขาแนวตั้ง', 'เครื่องเลกเพรสรางแนวตั้ง'],
     'stair-climber': ['เครื่องขึ้นบันได', 'เครื่องบันไดหมุน', 'สแตร์ไคลม์เบอร์'],

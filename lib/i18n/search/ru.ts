@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'glute-ham-raise': [
+      'Подъём корпуса на GHD',
+      'Сгибания ног на GHD',
+      'Глют-хэм рейз',
+      'GHR',
+    ],
     'standing-leg-curl': [
       'сгибания ног стоя',
       'сгибание одной ноги стоя',
@@ -436,6 +442,7 @@ export default {
     ],
   },
   equipment: {
+    'glute-ham-developer': ['Скамья GHD', 'Глют-хэм тренажёр'],
     'standing-leg-curl-machine': [
       'тренажёр для сгибаний стоя',
       'станок для сгибания ног стоя',

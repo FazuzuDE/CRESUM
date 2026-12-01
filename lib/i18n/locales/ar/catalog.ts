@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.glute-ham-raise': 'رفع الجذع بثني الركبتين على جهاز GHD',
+  'catalog.equipment.glute-ham-developer':
+    'مقعد تدريب الألوية وخلف الفخذ (GHD)',
   'catalog.exercise.standing-leg-curl': 'ثني الساق واقفًا',
   'catalog.equipment.standing-leg-curl-machine': 'جهاز ثني الساق واقفًا',
   'catalog.exercise.vertical-leg-press': 'ضغط الساقين العمودي',

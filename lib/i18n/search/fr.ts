@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'glute-ham-raise': [
+      'Flexion des genoux sur GHD',
+      'Relevé de buste sur GHD',
+      'Glute ham raise',
+      'GHR',
+    ],
     'standing-leg-curl': [
       'flexion de jambe debout',
       'leg curl unilatéral debout',
@@ -251,6 +257,7 @@ export default {
     ],
   },
   equipment: {
+    'glute-ham-developer': ['Banc GHD', 'Banc glute-ham developer'],
     'standing-leg-curl-machine': [
       'appareil à leg curl debout',
       'machine à ischio-jambiers debout',

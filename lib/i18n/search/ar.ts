@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'glute-ham-raise': [
+      'رفع الغلوت هام',
+      'ثني الركبتين على GHD',
+      'تمرين خلف الفخذ على GHD',
+      'GHR',
+    ],
     'standing-leg-curl': [
       'ليغ كيرل واقف',
       'ثني ركبة واحدة واقفًا',
@@ -368,6 +374,7 @@ export default {
     ],
   },
   equipment: {
+    'glute-ham-developer': ['مقعد GHD', 'جهاز غلوت هام'],
     'standing-leg-curl-machine': [
       'ماكينة ليغ كيرل واقف',
       'جهاز ثني الركبة في وضع الوقوف',

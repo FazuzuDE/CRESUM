@@ -1,4 +1,12 @@
 export default {
+  'guide.glute-ham-raise.scope': 'Glute-ham raise alla GHD',
+  'guide.glute-ham-raise.setup.0':
+    'Appoggia i piedi alla pedana e fissali tra i rulli. Appoggia la parte inferiore delle cosce al cuscino vicino alle ginocchia.',
+  'guide.glute-ham-raise.movement.0':
+    'Dalla posizione quasi orizzontale, spingi contro la pedana e piega le ginocchia per sollevare il busto. Mantieni le anche estese e scendi lentamente.',
+  'guide.glute-ham-raise.checks.0': 'Espira salendo, inspira scendendo.',
+  'guide.glute-ham-raise.mistakes.0':
+    'Evita lo slancio, la flessione delle anche per aiutarti e l’inarcamento lombare.',
   'guide.standing-leg-curl.scope': 'Leg curl in piedi',
   'guide.standing-leg-curl.setup.0':
     'Allinea il ginocchio che lavora al perno della macchina. Posiziona il rullo dietro la parte inferiore della gamba, poco sopra la caviglia, appoggia la coscia e afferra le maniglie.',

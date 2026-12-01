@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.glute-ham-raise': 'Zdvih trupu na GHD s pokrčením kolen',
+  'catalog.equipment.glute-ham-developer': 'Lavice GHD',
   'catalog.exercise.standing-leg-curl': 'Zakopávání ve stoje',
   'catalog.equipment.standing-leg-curl-machine': 'Stroj na zakopávání ve stoje',
   'catalog.exercise.vertical-leg-press': 'Vertikální leg press',

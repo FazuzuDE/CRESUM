@@ -35,6 +35,7 @@ export const equipmentTaxonomy = [
   { id: 'rowing-machine', label: 'Rowing Machine' },
   { id: 'vertical-leg-press-machine', label: 'Vertical leg press machine' },
   { id: 'standing-leg-curl-machine', label: 'Standing leg curl machine' },
+  { id: 'glute-ham-developer', label: 'Glute-ham developer (GHD)' },
   { id: 'stair-climber', label: 'Revolving Stair Climber' },
   { id: 'pull-up-bar', label: 'Pull-Up Bar' },
   { id: 'preacher-curl-bench', label: 'Preacher Curl Bench' },

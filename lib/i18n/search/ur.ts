@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'glute-ham-raise': [
+      'گلوٹ ہیم ریز',
+      'GHR',
+      'GHD پر ہیم اسٹرنگ کرل',
+      'GHD پر گھٹنے موڑنا',
+    ],
     'standing-leg-curl': [
       'اسٹینڈنگ لیگ کرل',
       'کھڑے ہو کر ایک ٹانگ کا کرل',
@@ -477,6 +483,7 @@ export default {
     ],
   },
   equipment: {
+    'glute-ham-developer': ['GHD بینچ', 'گلوٹ ہیم مشین'],
     'standing-leg-curl-machine': [
       'اسٹینڈنگ لیگ کرل مشین',
       'کھڑے ہو کر لیگ کرل کا آلہ',

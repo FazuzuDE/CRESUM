@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.glute-ham-raise': 'GHDグルートハムレイズ',
+  'catalog.equipment.glute-ham-developer': 'グルートハムデベロッパー（GHD）',
   'catalog.exercise.standing-leg-curl': 'スタンディングレッグカール',
   'catalog.equipment.standing-leg-curl-machine': '立位レッグカールマシン',
   'catalog.exercise.vertical-leg-press': '縦型レッグプレス',

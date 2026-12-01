@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'glute-ham-raise': [
+      'Curl dei femorali alla GHD',
+      'Glute ham raise',
+      'GHR',
+      'Flessione delle ginocchia alla GHD',
+    ],
     'standing-leg-curl': [
       'leg curl unilaterale in piedi',
       'flessione della gamba in piedi',
@@ -240,6 +246,7 @@ export default {
     ],
   },
   equipment: {
+    'glute-ham-developer': ['Panca GHD', 'Panca per glutei e femorali'],
     'standing-leg-curl-machine': [
       'attrezzo leg curl in piedi',
       'macchina per flessioni delle gambe in piedi',

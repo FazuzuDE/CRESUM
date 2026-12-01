@@ -1,0 +1,78 @@
+{
+  "male": {
+    "start": {
+      "model": "male",
+      "phase": "start",
+      "artworkRevision": "glute-ham-raise-887-r1",
+      "placementRevision": "glute-ham-raise-wordmark-r1",
+      "sourceSha256": "f78684ef2ca272130b5cb0f745f419c5244a94618c2f8cd1013f4b5cdf798142",
+      "diptychSha256": "328dbf50a0f7d467ce08a10de7637fe165f891408b720907625cc8d0c9415032",
+      "matrixNormalized": [
+        0.0011918605, 0.0, -0.0, 0.0011918605, 0.514874031, 0.839874031
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-dark-side-panel",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "male",
+      "phase": "finish",
+      "artworkRevision": "glute-ham-raise-887-r1",
+      "placementRevision": "glute-ham-raise-wordmark-r1",
+      "sourceSha256": "60b55ea6c5eb7c291c70dc3a9086bd026d069cf8434d235a8e0711b6664f2e04",
+      "diptychSha256": "328dbf50a0f7d467ce08a10de7637fe165f891408b720907625cc8d0c9415032",
+      "matrixNormalized": [
+        0.0011918605, 0.0, -0.0, 0.0011918605, 0.514874031, 0.839874031
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-dark-side-panel",
+      "builtinWordmark": "cresum"
+    }
+  },
+  "female": {
+    "start": {
+      "model": "female",
+      "phase": "start",
+      "artworkRevision": "glute-ham-raise-887-r1",
+      "placementRevision": "glute-ham-raise-wordmark-r1",
+      "sourceSha256": "d5cebd8a207d1c9c48baebf35219e25a6af0ad90f573891f1c288543ff40e7f0",
+      "diptychSha256": "bf72ccb4c25880efd4a3f52ea895ab024435726f251d6a94e5676a19f33c1802",
+      "matrixNormalized": [
+        0.0011918605, 0.0, -0.0, 0.0011918605, 0.514874031, 0.839874031
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-dark-side-panel",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "female",
+      "phase": "finish",
+      "artworkRevision": "glute-ham-raise-887-r1",
+      "placementRevision": "glute-ham-raise-wordmark-r1",
+      "sourceSha256": "7083656a7a580440ce8288a5738d4ac2d1da2aa3e51cbb82f0f236dfb8a52d68",
+      "diptychSha256": "bf72ccb4c25880efd4a3f52ea895ab024435726f251d6a94e5676a19f33c1802",
+      "matrixNormalized": [
+        0.0011918605, 0.0, -0.0, 0.0011918605, 0.514874031, 0.839874031
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-dark-side-panel",
+      "builtinWordmark": "cresum"
+    }
+  }
+}

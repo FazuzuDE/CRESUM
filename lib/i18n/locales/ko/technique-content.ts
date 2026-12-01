@@ -1,4 +1,12 @@
 export default {
+  'guide.glute-ham-raise.scope': 'GHD 글루트 햄 레이즈',
+  'guide.glute-ham-raise.setup.0':
+    '발판에 발을 대고 롤러 사이에 고정하세요. 무릎 가까이 허벅지 아래쪽을 패드에 받치세요.',
+  'guide.glute-ham-raise.movement.0':
+    '거의 수평인 자세에서 발판을 밀고 무릎을 굽혀 몸통을 들어 올리세요. 고관절을 편 상태로 천천히 내려오세요.',
+  'guide.glute-ham-raise.checks.0': '올라갈 때 내쉬고 내려올 때 들이마시세요.',
+  'guide.glute-ham-raise.mistakes.0':
+    '반동을 쓰거나 엉덩이를 접어 올리거나 허리를 과하게 젖히지 마세요.',
   'guide.standing-leg-curl.scope': '스탠딩 레그 컬',
   'guide.standing-leg-curl.setup.0':
     '운동하는 쪽 무릎을 기구 회전축에 맞춘다. 롤러를 발목 바로 위 종아리 뒤에 놓고 허벅지를 패드에 대고 손잡이를 잡는다.',

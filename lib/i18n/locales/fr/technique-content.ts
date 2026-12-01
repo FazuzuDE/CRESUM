@@ -1,5 +1,16 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'glute-ham-raise': {
+    scope: 'Glute-ham raise sur GHD',
+    setup: [
+      'Pousse les pieds contre la plaque et cale-les entre les rouleaux. Pose le bas des cuisses près des genoux sur le coussin.',
+    ],
+    movement: [
+      'Depuis une position presque horizontale, pousse sur la plaque et plie les genoux pour relever le buste. Garde les hanches en extension et redescends lentement.',
+    ],
+    checks: ['Expire en montant et inspire en descendant.'],
+    mistakes: ['Évite l’élan, la flexion des hanches et la cambrure lombaire.'],
+  },
   'standing-leg-curl': {
     scope: 'Leg curl debout',
     setup: [

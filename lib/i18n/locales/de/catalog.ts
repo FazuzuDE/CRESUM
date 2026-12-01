@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.glute-ham-raise': 'Glute-Ham Raise am GHD',
+  'catalog.equipment.glute-ham-developer': 'Glute-Ham-Developer (GHD)',
   'catalog.exercise.standing-leg-curl': 'Stehender Beinbeuger',
   'catalog.equipment.standing-leg-curl-machine':
     'Beinbeugermaschine für stehende Ausführung',

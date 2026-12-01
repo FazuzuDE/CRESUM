@@ -1,4 +1,13 @@
 export default {
+  'guide.glute-ham-raise.scope': 'Unoszenie tułowia na GHD z ugięciem kolan',
+  'guide.glute-ham-raise.setup.0':
+    'Oprzyj stopy o płytę i zablokuj je między rolkami. Oprzyj dolną część ud przy kolanach na poduszce.',
+  'guide.glute-ham-raise.movement.0':
+    'Z pozycji prawie poziomej naciskaj stopami na płytę i uginaj kolana, unosząc tułów. Utrzymuj wyprost bioder i opuść się powoli.',
+  'guide.glute-ham-raise.checks.0':
+    'Wydychaj powietrze podczas wznosu, wdychaj przy opuszczaniu.',
+  'guide.glute-ham-raise.mistakes.0':
+    'Nie używaj zamachu, nie zginaj bioder dla ułatwienia i nie wyginaj lędźwi.',
   'guide.standing-leg-curl.scope': 'Uginanie nogi stojąc',
   'guide.standing-leg-curl.setup.0':
     'Ustaw kolano pracującej nogi na wysokości osi maszyny. Umieść wałek z tyłu podudzia, tuż nad stawem skokowym, oprzyj udo i chwyć uchwyty.',

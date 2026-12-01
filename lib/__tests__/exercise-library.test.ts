@@ -40,6 +40,7 @@ describe('canonical exercise metadata', () => {
               'hanging-straight-leg-raise',
               'incline-barbell-bench-press',
               'standing-leg-curl',
+              'glute-ham-raise',
               'vertical-leg-press',
               'stair-climbing',
               'indoor-rowing',

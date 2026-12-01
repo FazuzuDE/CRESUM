@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'glute-ham-raise': [
+      'GHD-lårcurl',
+      'Glute ham raise',
+      'GHR',
+      'Knäböjning på GHD',
+    ],
     'standing-leg-curl': [
       'stående bencurl',
       'enbenscurl stående',
@@ -369,6 +375,7 @@ export default {
     ],
   },
   equipment: {
+    'glute-ham-developer': ['GHD-bänk', 'Glute ham developer'],
     'standing-leg-curl-machine': [
       'stående lårcurlsmaskin',
       'stående bencurlsmaskin',

@@ -1,4 +1,12 @@
 export default {
+  'guide.glute-ham-raise.scope': 'GHD’de kalça ve arka bacak kaldırışı',
+  'guide.glute-ham-raise.setup.0':
+    'Ayaklarını plakaya daya ve silindirlerin arasına sabitle. Uyluklarının dize yakın alt kısmını mindere yerleştir.',
+  'guide.glute-ham-raise.movement.0':
+    'Yataya yakın konumdan plakaya bastırıp dizlerini bükerek gövdeni kaldır. Kalçanı açık tut ve yavaşça in.',
+  'guide.glute-ham-raise.checks.0': 'Yükselirken nefes ver, inerken nefes al.',
+  'guide.glute-ham-raise.mistakes.0':
+    'Sallanma, hareketi kolaylaştırmak için kalçadan bükülme ve belini çukurlaştırma.',
   'guide.standing-leg-curl.scope': 'Ayakta bacak bükme',
   'guide.standing-leg-curl.setup.0':
     'Çalışan dizini makinenin dönme ekseniyle hizala. Silindir pedi ayak bileğinin hemen üstünde, alt bacağın arkasına yerleştir. Uyluğunu destekle ve tutacakları kavra.',

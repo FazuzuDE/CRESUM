@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'glute-ham-raise': [
+      'Glute ham raise',
+      'GHR',
+      'Uginanie nóg na GHD',
+      'Uginanie kolan na GHD',
+    ],
     'standing-leg-curl': [
       'uginanie nóg na stojąco',
       'jednonóż uginanie na stojąco',
@@ -259,6 +265,7 @@ export default {
     ],
   },
   equipment: {
+    'glute-ham-developer': ['Ławka glute ham developer', 'Maszyna GHD'],
     'standing-leg-curl-machine': [
       'maszyna leg curl na stojąco',
       'maszyna do uginania nogi w pozycji stojącej',

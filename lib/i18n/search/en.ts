@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'glute-ham-raise': [
+      'GHD hamstring raise',
+      'Glute ham raise',
+      'GHR',
+      'Glute-ham curl',
+    ],
     'standing-leg-curl': [
       'standing hamstring curl',
       'standing single-leg machine curl',
@@ -282,6 +288,7 @@ export default {
     ],
   },
   equipment: {
+    'glute-ham-developer': ['GHD bench', 'Glute ham developer bench'],
     'standing-leg-curl-machine': [
       'standing hamstring curl machine',
       'standing leg curl station',

@@ -587,6 +587,15 @@ export const exerciseLibrary = [
     perSide: true,
   }),
   exercise({
+    id: 'glute-ham-raise',
+    name: 'Glute-ham raise on a GHD',
+    measurement: 'repetitions',
+    primaryMuscles: ['hamstrings'],
+    secondaryMuscles: ['glutes', 'calves', 'lower-back'],
+    equipment: ['machine', 'bodyweight', 'glute-ham-developer'],
+    movementPattern: 'isolation',
+  }),
+  exercise({
     id: 'barbell-romanian-deadlift',
     name: 'Barbell Romanian Deadlift',
     primaryMuscles: ['hamstrings', 'glutes'],

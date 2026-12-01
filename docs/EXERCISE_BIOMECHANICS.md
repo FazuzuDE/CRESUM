@@ -336,3 +336,20 @@ Reference: [Core Health & Fitness: StairMaster 4G Owner’s Manual](https://core
   Related designs may use different support-pad geometry.
 - Both characters use four approved native 887 × 887 crops total.
   The CRESUM wordmark is a separate editable layer, not baked into the images.
+
+## Glute-ham raise on a GHD
+
+- Stable exercise ID: `glute-ham-raise`; default apparatus: `glute-ham-developer`.
+  This is the bodyweight repetition variant from near-horizontal to upright:
+  bend the knees while keeping the shoulders, hips and knees aligned. It is
+  not a hip/back extension, GHD sit-up or Nordic curl.
+- Place the feet against the footplate between the secured rollers and
+  support the lower thighs near the knees. Lower under control; do not
+  swing, hinge at the hips to start, or hyperextend the lower back.
+- Hamstrings are primary. Glutes and lower back stabilize; the
+  gastrocnemius can assist knee flexion and maps to the existing calves group.
+  No muscle-specific load percentages are inferred.
+- Technique: [NSCA, Glute Ham Raise](https://www.nsca.com/education/articles/kinetic-select/glute-ham-raise/).
+  Muscle activity reference: [McAllister et al.](https://pubmed.ncbi.nlm.nih.gov/24149748/?dopt=Abstract).
+- Four approved native 887 × 887 crops use a separate editable CRESUM
+  wordmark on the fixed dark side panel.

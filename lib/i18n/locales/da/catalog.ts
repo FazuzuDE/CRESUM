@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.glute-ham-raise': 'Glute-ham raise på GHD',
+  'catalog.equipment.glute-ham-developer': 'Glute-ham-bænk (GHD)',
   'catalog.exercise.standing-leg-curl': 'Stående lårcurl',
   'catalog.equipment.standing-leg-curl-machine': 'Maskine til stående lårcurl',
   'catalog.exercise.vertical-leg-press': 'Lodret benpres',

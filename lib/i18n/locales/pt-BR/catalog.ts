@@ -1,4 +1,8 @@
 export default {
+  'catalog.exercise.glute-ham-raise':
+    'Elevação de glúteos e posteriores no GHD',
+  'catalog.equipment.glute-ham-developer':
+    'Banco de glúteos e posteriores (GHD)',
   'catalog.exercise.standing-leg-curl': 'Flexão de perna em pé',
   'catalog.equipment.standing-leg-curl-machine': 'Flexora em pé',
   'catalog.exercise.vertical-leg-press': 'Leg press vertical',

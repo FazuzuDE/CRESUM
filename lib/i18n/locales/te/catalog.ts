@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.glute-ham-raise': 'GHDపై గ్లూట్-హామ్ రైజ్',
+  'catalog.equipment.glute-ham-developer': 'గ్లూట్-హామ్ డెవలపర్ (GHD)',
   'catalog.exercise.standing-leg-curl': 'నిలబడి లెగ్ కర్ల్',
   'catalog.equipment.standing-leg-curl-machine': 'నిలబడి లెగ్ కర్ల్ చేసే యంత్రం',
   'catalog.exercise.vertical-leg-press': 'వర్టికల్ లెగ్ ప్రెస్',

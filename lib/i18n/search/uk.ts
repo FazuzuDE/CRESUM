@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'glute-ham-raise': [
+      'Підйом тулуба на GHD',
+      'Згинання ніг у GHD',
+      'Глют-хем рейз',
+      'GHR',
+    ],
     'standing-leg-curl': [
       'згинання ніг стоячи',
       'згинання однієї ноги стоячи',
@@ -332,6 +338,10 @@ export default {
     ],
   },
   equipment: {
+    'glute-ham-developer': [
+      'Лава GHD',
+      'Тренажер для сідниць і задньої поверхні стегна',
+    ],
     'standing-leg-curl-machine': [
       'тренажер для згинання ніг стоячи',
       'станок для згинань стоячи',

@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'glute-ham-raise': [
+      '글루트 햄 레이즈',
+      'GHR',
+      'GHD 햄스트링 컬',
+      'GHD 무릎 굽히기',
+    ],
     'standing-leg-curl': [
       '서서 하는 레그 컬',
       '스탠딩 원 레그 컬',
@@ -249,6 +255,7 @@ export default {
     ],
   },
   equipment: {
+    'glute-ham-developer': ['GHD 벤치', '글루트 햄 머신'],
     'standing-leg-curl-machine': [
       '스탠딩 레그컬 머신',
       '서서 하는 햄스트링 컬 기구',

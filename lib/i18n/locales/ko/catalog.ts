@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.glute-ham-raise': 'GHD 글루트 햄 레이즈',
+  'catalog.equipment.glute-ham-developer': '글루트 햄 디벨로퍼(GHD)',
   'catalog.exercise.standing-leg-curl': '스탠딩 레그 컬',
   'catalog.equipment.standing-leg-curl-machine': '스탠딩 레그 컬 머신',
   'catalog.exercise.vertical-leg-press': '수직 레그 프레스',

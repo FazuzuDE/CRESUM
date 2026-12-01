@@ -1,4 +1,12 @@
 export default {
+  'guide.glute-ham-raise.scope': 'Elevación glúteo-femoral en GHD',
+  'guide.glute-ham-raise.setup.0':
+    'Apoya los pies en la placa y fíjalos entre los rodillos. Apoya la parte baja de los muslos en el cojín, cerca de las rodillas.',
+  'guide.glute-ham-raise.movement.0':
+    'Desde una posición casi horizontal, empuja la placa y flexiona las rodillas para elevar el tronco. Mantén las caderas extendidas y baja despacio.',
+  'guide.glute-ham-raise.checks.0': 'Espira al subir e inspira al bajar.',
+  'guide.glute-ham-raise.mistakes.0':
+    'Evita balancearte, flexionar las caderas para ayudarte o arquear la zona lumbar.',
   'guide.standing-leg-curl.scope': 'Curl femoral de pie',
   'guide.standing-leg-curl.setup.0':
     'Alinea la rodilla de trabajo con el eje de la máquina. Coloca el rodillo por detrás de la pierna justo por encima del tobillo, apoya el muslo y sujeta las asas.',

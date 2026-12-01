@@ -88,6 +88,7 @@ export default {
   'lying-leg-curl': 'lying-leg-curl',
   'seated-leg-curl': 'seated-leg-curl',
   'standing-leg-curl': 'standing-leg-curl',
+  'glute-ham-raise': 'glute-ham-raise',
   'barbell-romanian-deadlift': 'barbell-romanian-deadlift',
   'dumbbell-romanian-deadlift': 'dumbbell-romanian-deadlift',
   'machine-hip-thrust': 'machine-hip-thrust',

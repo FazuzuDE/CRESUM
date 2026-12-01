@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'glute-ham-raise': [
+      'Glute ham raise',
+      'GHR',
+      'Flexão de joelhos no GHD',
+      'Flexão de pernas no GHD',
+    ],
     'standing-leg-curl': [
       'leg curl em pé',
       'flexão unilateral da perna em pé',
@@ -300,6 +306,7 @@ export default {
     ],
   },
   equipment: {
+    'glute-ham-developer': ['Banco GHD', 'Máquina GHD'],
     'standing-leg-curl-machine': [
       'máquina de leg curl em pé',
       'aparelho de flexão de pernas em pé',
