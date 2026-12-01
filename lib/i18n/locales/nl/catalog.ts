@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.vertical-leg-press': 'Verticale leg press',
+  'catalog.equipment.vertical-leg-press-machine': 'Verticale legpressmachine',
   'catalog.exercise.stair-climbing': 'Traplopen op de stairclimber',
   'catalog.equipment.stair-climber': 'Machine met draaiende traptreden',
   'catalog.exercise.indoor-rowing': 'Roeien op een roeiergometer',

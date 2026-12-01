@@ -1,4 +1,13 @@
 export default {
+  'guide.vertical-leg-press.scope': 'Dikey bacak presi',
+  'guide.vertical-leg-press.setup.0':
+    'Emniyet dayanaklarını talimata göre ayarla. Kızağın altına sırtın ve leğen kemiğin destekli biçimde uzan ve her iki ayağını platforma tamamen bas.',
+  'guide.vertical-leg-press.movement.0':
+    'Kilidi açmadan önce yükü taşı. Dizlerini ayak parmakları yönünde bük ve yalnızca kalçan destekten ayrılmayana kadar indir. İki ayağınla yukarı it ve ayaklarını çekmeden önce kızağı kilitle.',
+  'guide.vertical-leg-press.checks.0':
+    'Kızak inerken nefes al, yukarı iterken nefes ver.',
+  'guide.vertical-leg-press.mistakes.0':
+    'Kalçanı kaldırma, dizlerini içeri kaçırma ya da aniden düzleştirme; kızak kilitlenmeden ayaklarını çekme.',
   'guide.stair-climbing.scope': 'Merdiven Tırmanma Makinesi Antrenmanı',
   'guide.stair-climbing.setup.0':
     'Binerken korkulukları tut. Durdurma düğmesini bul ve yavaş başla.',

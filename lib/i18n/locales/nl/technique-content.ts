@@ -1,4 +1,13 @@
 export default {
+  'guide.vertical-leg-press.scope': 'Verticale leg press',
+  'guide.vertical-leg-press.setup.0':
+    'Stel de veiligheidsstops volgens de handleiding in. Ga onder de slede liggen met je rug en bekken ondersteund en zet beide voeten plat op het platform.',
+  'guide.vertical-leg-press.movement.0':
+    'Neem het gewicht over voordat je de slede ontgrendelt. Buig je knieën in de richting van je tenen en laat alleen zakken zolang je bekken op de steun blijft. Duw met beide voeten omhoog en vergrendel de slede voor je je voeten weghaalt.',
+  'guide.vertical-leg-press.checks.0':
+    'Adem in tijdens het zakken en uit tijdens het omhoogduwen.',
+  'guide.vertical-leg-press.mistakes.0':
+    'Til je bekken niet op, laat je knieën niet naar binnen vallen en strek ze niet met een ruk. Haal je voeten pas weg als de slede vergrendeld is.',
   'guide.stair-climbing.scope': 'Traplopen op de stairclimber',
   'guide.stair-climbing.setup.0':
     'Gebruik de leuningen bij het opstappen. Zoek de stopknop en begin op een laag tempo.',

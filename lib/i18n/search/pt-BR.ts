@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'vertical-leg-press': [
+      'prensa vertical de pernas',
+      'leg press vertical deitado',
+      'pressão vertical de pernas',
+    ],
     'stair-climbing': [
       'escada ergométrica',
       'máquina de escada',
@@ -236,6 +241,10 @@ export default {
     ],
   },
   equipment: {
+    'vertical-leg-press-machine': [
+      'aparelho de leg press vertical',
+      'prensa de pernas com guias verticais',
+    ],
     'stair-climber': [
       'escada ergométrica',
       'máquina de escada',

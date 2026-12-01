@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.vertical-leg-press': 'Vertikální leg press',
+  'catalog.equipment.vertical-leg-press-machine':
+    'Stroj na vertikální leg press',
   'catalog.exercise.stair-climbing': 'Výstup po schodech na trenažéru',
   'catalog.equipment.stair-climber': 'Trenažér s pohyblivými schody',
   'catalog.exercise.indoor-rowing': 'Veslování na trenažéru',

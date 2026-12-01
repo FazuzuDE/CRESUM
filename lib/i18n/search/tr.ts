@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'vertical-leg-press': [
+      'dikey leg press',
+      'yatarak dikey bacak presi',
+      'dikey ayak presi',
+    ],
     'stair-climbing': [
       'merdiven aleti',
       'spor salonu merdiveni',
@@ -240,6 +245,10 @@ export default {
     'lying-barbell-triceps-extension': ['alna triceps', 'yatarak French press'],
   },
   equipment: {
+    'vertical-leg-press-machine': [
+      'dikey leg press makinesi',
+      'dikey raylı bacak presi',
+    ],
     'stair-climber': [
       'merdiven aleti',
       'spor salonu merdiveni',

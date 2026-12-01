@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.vertical-leg-press': 'Prensa vertical de piernas',
+  'catalog.equipment.vertical-leg-press-machine':
+    'Máquina de prensa vertical de piernas',
   'catalog.exercise.stair-climbing': 'Subida en máquina de escaleras',
   'catalog.equipment.stair-climber': 'Escaladora de peldaños giratorios',
   'catalog.exercise.indoor-rowing': 'Remo en ergómetro',

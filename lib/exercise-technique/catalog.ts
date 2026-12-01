@@ -123,6 +123,21 @@ export const techniqueCatalog = {
     mistakes: ['Return smoothly.'],
     sources: ['concept2-rowing-technique'],
   },
+  'vertical-leg-press': {
+    revision: 1,
+    scope: 'Vertical Leg Press',
+    setup: [
+      'Set the safety stops as directed. Lie beneath the sled with your back and pelvis supported, and place both feet flat on the platform.',
+    ],
+    movement: [
+      'Support the sled before releasing its catches. Bend your knees in line with your toes and lower only while your pelvis stays supported. Press up through both feet and lock the sled before removing them.',
+    ],
+    checks: ['Inhale as the sled comes down and exhale as you press it up.'],
+    mistakes: [
+      'Do not lift your pelvis, let your knees cave in, snap them straight, or remove your feet before the sled is locked.',
+    ],
+    sources: ['titan-vertical-leg-press-manual'],
+  },
   'stair-climbing': {
     revision: 1,
     scope: 'Stair Climbing Machine',

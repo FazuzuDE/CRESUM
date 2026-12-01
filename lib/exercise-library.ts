@@ -26,6 +26,15 @@ const exercise = (value: LibraryExerciseInput): LibraryExercise => {
 
 export const exerciseLibrary = [
   exercise({
+    id: 'vertical-leg-press',
+    name: 'Vertical Leg Press',
+    measurement: 'repetitions',
+    primaryMuscles: ['quadriceps', 'glutes'],
+    secondaryMuscles: ['adductors'],
+    equipment: ['machine', 'vertical-leg-press-machine'],
+    movementPattern: 'squat',
+  }),
+  exercise({
     id: 'upright-stationary-bike',
     name: 'Upright stationary bike',
     measurement: 'duration',

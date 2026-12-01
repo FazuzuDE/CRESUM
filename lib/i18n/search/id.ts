@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'vertical-leg-press': [
+      'tekan kaki vertikal',
+      'leg press vertikal telentang',
+      'dorong kaki vertikal',
+    ],
     'stair-climbing': [
       'mesin tangga',
       'stair climber',
@@ -278,6 +283,10 @@ export default {
     ],
   },
   equipment: {
+    'vertical-leg-press-machine': [
+      'alat leg press vertikal',
+      'mesin leg press rel tegak',
+    ],
     'stair-climber': ['mesin tangga', 'stair climber', 'stairmaster kardio'],
     'rowing-machine': ['mesin dayung', 'rowing machine', 'dayung indoor'],
     'treadmill-machine': ['Treadmill lari'],

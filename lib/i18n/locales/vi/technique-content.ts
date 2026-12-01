@@ -1,4 +1,13 @@
 export default {
+  'guide.vertical-leg-press.scope': 'Đạp đùi thẳng đứng',
+  'guide.vertical-leg-press.setup.0':
+    'Chỉnh chốt chặn theo hướng dẫn. Nằm dưới bàn đạp trượt, tựa lưng và giữ khung chậu trên đệm, rồi đặt cả hai bàn chân lên bàn đạp.',
+  'guide.vertical-leg-press.movement.0':
+    'Đỡ tải trước khi mở khóa. Gập gối cùng hướng mũi chân và chỉ hạ đến khi khung chậu vẫn tiếp xúc với đệm. Dùng cả hai chân đẩy lên và khóa bàn đạp trước khi rút chân.',
+  'guide.vertical-leg-press.checks.0':
+    'Hít vào khi hạ bàn đạp và thở ra khi đẩy lên.',
+  'guide.vertical-leg-press.mistakes.0':
+    'Không nhấc khung chậu, chụm gối vào trong, duỗi gối đột ngột hoặc rút chân khi bàn đạp chưa khóa.',
   'guide.stair-climbing.scope': 'Leo cầu thang bằng máy',
   'guide.stair-climbing.setup.0':
     'Bám tay vịn khi bước lên. Tìm nút dừng và bắt đầu chậm.',

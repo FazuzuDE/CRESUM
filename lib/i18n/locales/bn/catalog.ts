@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.vertical-leg-press': 'ভার্টিক্যাল লেগ প্রেস',
+  'catalog.equipment.vertical-leg-press-machine': 'ভার্টিক্যাল লেগ প্রেস মেশিন',
   'catalog.exercise.stair-climbing': 'সিঁড়ি ওঠার মেশিনে ব্যায়াম',
   'catalog.equipment.stair-climber': 'ঘূর্ণায়মান সিঁড়ির মেশিন',
   'catalog.exercise.indoor-rowing': 'রোয়িং মেশিনে ব্যায়াম',

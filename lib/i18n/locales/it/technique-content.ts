@@ -1,4 +1,13 @@
 export default {
+  'guide.vertical-leg-press.scope': 'Leg press verticale',
+  'guide.vertical-leg-press.setup.0':
+    'Regola i fermi di sicurezza secondo il manuale. Sdraiati sotto il carrello con schiena e bacino appoggiati e tieni entrambi i piedi piatti sulla pedana.',
+  'guide.vertical-leg-press.movement.0':
+    'Sostieni il carico prima di sbloccare il carrello. Piega le ginocchia in linea con le punte dei piedi e scendi solo finché il bacino resta appoggiato. Spingi verso l’alto con entrambi i piedi e blocca il carrello prima di toglierli.',
+  'guide.vertical-leg-press.checks.0':
+    'Inspira mentre la pedana scende ed espira mentre la spingi in alto.',
+  'guide.vertical-leg-press.mistakes.0':
+    'Non sollevare il bacino, non chiudere le ginocchia, non distenderle di scatto e non togliere i piedi prima di bloccare il carrello.',
   'guide.stair-climbing.scope': 'Salita sulla macchina a scale',
   'guide.stair-climbing.setup.0':
     'Tieni i corrimano mentre sali. Individua il pulsante di arresto e inizia a ritmo lento.',

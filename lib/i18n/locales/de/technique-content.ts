@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'vertical-leg-press': {
+    scope: 'Vertikale Beinpresse',
+    setup: [
+      'Stelle die Sicherheitsanschläge nach Anleitung ein. Lege dich unter den Schlitten, stütze Rücken und Becken ab und stelle beide Füße flach auf die Platte.',
+    ],
+    movement: [
+      'Übernimm die Last, bevor du den Schlitten entriegelst. Beuge die Knie in Richtung der Zehen und senke den Schlitten nur so weit, wie das Becken aufliegt. Drücke mit beiden Füßen nach oben und verriegle den Schlitten, bevor du die Füße wegnimmst.',
+    ],
+    checks: ['Beim Absenken einatmen und beim Hochdrücken ausatmen.'],
+    mistakes: [
+      'Hebe das Becken nicht an, lass die Knie nicht nach innen fallen, strecke sie nicht ruckartig und nimm die Füße erst nach dem Einrasten weg.',
+    ],
+  },
   'stair-climbing': {
     scope: 'Training auf dem Treppensteiger',
     setup: [

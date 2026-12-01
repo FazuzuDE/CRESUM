@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'vertical-leg-press': {
+    scope: 'Presse à cuisses verticale',
+    setup: [
+      'Règle les butées de sécurité selon la notice. Allonge-toi sous le chariot, dos et bassin en appui, puis pose les deux pieds à plat sur la plateforme.',
+    ],
+    movement: [
+      'Prends la charge avant de déverrouiller le chariot. Fléchis les genoux dans l’axe des orteils et descends seulement tant que le bassin reste en appui. Repousse avec les deux pieds et verrouille le chariot avant de retirer les pieds.',
+    ],
+    checks: ['Inspire à la descente et expire en poussant.'],
+    mistakes: [
+      'Ne soulève pas le bassin, ne rentre pas les genoux, ne tends pas les jambes d’un coup et ne retire pas les pieds avant le verrouillage.',
+    ],
+  },
   'stair-climbing': {
     scope: 'Montée sur escalier roulant de fitness',
     setup: [

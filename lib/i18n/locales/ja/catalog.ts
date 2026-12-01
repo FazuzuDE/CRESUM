@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.vertical-leg-press': '縦型レッグプレス',
+  'catalog.equipment.vertical-leg-press-machine': '縦型レッグプレスマシン',
   'catalog.exercise.stair-climbing': 'ステアクライマーで階段昇り',
   'catalog.equipment.stair-climber': '回転階段式トレーナー',
   'catalog.exercise.indoor-rowing': 'ローイングマシンで漕ぐ',

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'vertical-leg-press': [
+      '垂直レッグプレス',
+      'バーティカルレッグプレス',
+      '仰向け縦型レッグプレス',
+    ],
     'stair-climbing': [
       'ステアクライマー',
       '階段マシン',
@@ -334,6 +339,10 @@ export default {
     ],
   },
   equipment: {
+    'vertical-leg-press-machine': [
+      '垂直レッグプレスマシン',
+      '縦型レッグプレス台',
+    ],
     'stair-climber': ['ステアクライマー', '階段マシン', 'ステアマスター'],
     'rowing-machine': [
       'ローイングマシン',

@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.vertical-leg-press': 'Presse à cuisses verticale',
+  'catalog.equipment.vertical-leg-press-machine':
+    'Machine de presse à cuisses verticale',
   'catalog.exercise.stair-climbing': 'Montée sur escalier roulant de fitness',
   'catalog.equipment.stair-climber': 'Escalier rotatif de fitness',
   'catalog.exercise.indoor-rowing': 'Rameur en salle',

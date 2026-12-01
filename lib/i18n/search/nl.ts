@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'vertical-leg-press': [
+      'verticale legpress',
+      'verticale beenpers',
+      'liggende verticale leg press',
+    ],
     'stair-climbing': [
       'stairclimber',
       'traploopmachine',
@@ -325,6 +330,10 @@ export default {
     ],
   },
   equipment: {
+    'vertical-leg-press-machine': [
+      'verticale beenpersmachine',
+      'legpress met verticale geleiders',
+    ],
     'stair-climber': [
       'stairclimber',
       'traploopmachine',

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'vertical-leg-press': [
+      'vertikales Beindrücken',
+      'Beinpresse senkrecht',
+      'vertikale Beinpresse liegend',
+    ],
     'stair-climbing': [
       'Treppensteiger',
       'Treppentrainer',
@@ -247,6 +252,10 @@ export default {
     'lying-barbell-triceps-extension': ['Stirndrücken', 'French Press liegend'],
   },
   equipment: {
+    'vertical-leg-press-machine': [
+      'senkrechte Beinpressmaschine',
+      'vertikales Beinpressgerät',
+    ],
     'stair-climber': ['Treppensteiger', 'Treppentrainer', 'Stepper mit Treppe'],
     'rowing-machine': [
       'Rudern Rudergerät',

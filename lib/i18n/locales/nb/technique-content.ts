@@ -1,4 +1,13 @@
 export default {
+  'guide.vertical-leg-press.scope': 'Vertikal beinpress',
+  'guide.vertical-leg-press.setup.0':
+    'Still sikkerhetsstoppene etter apparatets anvisning. Legg deg under sleden med støtte for rygg og bekken, og sett begge føttene flatt på platen.',
+  'guide.vertical-leg-press.movement.0':
+    'Ta opp belastningen før du løsner sperren. Bøy knærne i tærnes retning og senk bare så langt bekkenet ligger mot støtten. Press opp med begge føttene og lås sleden før du flytter føttene.',
+  'guide.vertical-leg-press.checks.0':
+    'Pust inn når sleden senkes, og ut når du presser den opp.',
+  'guide.vertical-leg-press.mistakes.0':
+    'Ikke løft bekkenet, la knærne falle innover eller strekk dem brått. Flytt ikke føttene før sleden er låst.',
   'guide.stair-climbing.scope': 'Trappetrening på maskin',
   'guide.stair-climbing.setup.0':
     'Hold i rekkverket når du går på maskinen. Finn stoppknappen og start i rolig tempo.',

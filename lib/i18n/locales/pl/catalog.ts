@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.vertical-leg-press': 'Pionowe wyciskanie nogami',
+  'catalog.equipment.vertical-leg-press-machine':
+    'Maszyna do pionowego wyciskania nogami',
   'catalog.exercise.stair-climbing': 'Wchodzenie po schodach na maszynie',
   'catalog.equipment.stair-climber': 'Maszyna z obrotowymi schodami',
   'catalog.exercise.indoor-rowing': 'Wiosłowanie na ergometrze',

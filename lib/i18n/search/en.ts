@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'vertical-leg-press': [
+      'vertical leg presses',
+      'inverted leg press',
+      'supine vertical leg press',
+    ],
     'stair-climbing': [
       'stair climber',
       'stair climbing machine workout',
@@ -272,6 +277,10 @@ export default {
     ],
   },
   equipment: {
+    'vertical-leg-press-machine': [
+      'upright-rail leg press',
+      'vertical leg press station',
+    ],
     'stair-climber': [
       'stair climber',
       'stair climbing machine workout',

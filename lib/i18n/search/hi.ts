@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search-only aliases. They never change exercise identities or stored names.
   exercise: {
+    'vertical-leg-press': [
+      'ऊर्ध्वाधर लेग प्रेस',
+      'लेटकर वर्टिकल लेग प्रेस',
+      'सीधा ऊपर लेग प्रेस',
+    ],
     'stair-climbing': [
       'स्टेयर क्लाइंबर',
       'सीढ़ी मशीन',
@@ -362,6 +367,10 @@ export default {
   },
 
   equipment: {
+    'vertical-leg-press-machine': [
+      'वर्टिकल लेग प्रेस उपकरण',
+      'खड़ी रेल वाली लेग प्रेस मशीन',
+    ],
     'stair-climber': ['स्टेयर क्लाइंबर', 'सीढ़ी मशीन', 'स्टेयरमास्टर'],
     'rowing-machine': ['रोइंग मशीन', 'इंडोर रोइंग', 'रोइंग एर्गोमीटर'],
     'treadmill-machine': ['ट्रेडमिल'],

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.vertical-leg-press': 'செங்குத்து லெக் பிரஸ்',
+  'catalog.equipment.vertical-leg-press-machine': 'செங்குத்து லெக் பிரஸ் இயந்திரம்',
   'catalog.exercise.stair-climbing': 'படிக்கட்டு இயந்திரப் பயிற்சி',
   'catalog.equipment.stair-climber': 'சுழலும் படிக்கட்டு இயந்திரம்',
   'catalog.exercise.indoor-rowing': 'ரோயிங் இயந்திரப் பயிற்சி',

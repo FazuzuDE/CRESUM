@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'vertical-leg-press': [
+      'నిలువు లెగ్ ప్రెస్',
+      'పడుకుని చేసే నిలువు లెగ్ ప్రెస్',
+      'పైకి లెగ్ ప్రెస్',
+    ],
     'stair-climbing': [
       'స్టెయిర్ క్లైంబర్',
       'మెట్ల మెషిన్',
@@ -452,6 +457,10 @@ export default {
     ],
   },
   equipment: {
+    'vertical-leg-press-machine': [
+      'నిలువు లెగ్ ప్రెస్ మెషీన్',
+      'నిలువు పట్టాల లెగ్ ప్రెస్ యంత్రం',
+    ],
     'stair-climber': ['స్టెయిర్ క్లైంబర్', 'మెట్ల మెషిన్', 'స్టెయిర్‌మాస్టర్'],
     'rowing-machine': ['రోయింగ్ మెషిన్', 'ఇండోర్ రోయింగ్', 'రోయింగ్ ఎర్గోమీటర్'],
     'treadmill-machine': ['ట్రెడ్‌మిల్'],

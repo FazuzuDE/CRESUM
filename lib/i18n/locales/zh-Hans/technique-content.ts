@@ -1,4 +1,12 @@
 export default {
+  'guide.vertical-leg-press.scope': '垂直腿举',
+  'guide.vertical-leg-press.setup.0':
+    '按器械说明调好安全限位。仰卧在滑台下方，让背部和骨盆贴住靠垫，双脚全脚掌踩稳踏板。',
+  'guide.vertical-leg-press.movement.0':
+    '先承托负荷再解除滑台锁定。双膝朝向脚尖弯曲，仅下降到骨盆还能贴住靠垫的位置。双脚向上蹬，移开脚前锁好滑台。',
+  'guide.vertical-leg-press.checks.0': '踏板下降时吸气，向上蹬时呼气。',
+  'guide.vertical-leg-press.mistakes.0':
+    '不要抬起骨盆、让膝盖内扣或突然伸直膝盖；不要在滑台未锁好时把脚移开。',
   'guide.stair-climbing.scope': '旋转楼梯机训练',
   'guide.stair-climbing.setup.0': '上机时握住扶手。找到停止按钮，从低速开始。',
   'guide.stair-climbing.movement.0':

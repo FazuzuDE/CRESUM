@@ -1,4 +1,13 @@
 export default {
+  'guide.vertical-leg-press.scope': '수직 레그 프레스',
+  'guide.vertical-leg-press.setup.0':
+    '기구 안내에 따라 안전 스토퍼를 조절한다. 썰매 아래에 누워 등과 골반을 받침에 붙이고 양발 전체를 발판에 놓는다.',
+  'guide.vertical-leg-press.movement.0':
+    '하중을 지지한 뒤 잠금장치를 푼다. 무릎을 발끝 방향으로 굽히고 골반이 받침에 붙어 있는 범위까지만 내린다. 양발로 위로 밀고, 발을 떼기 전에 썰매를 잠근다.',
+  'guide.vertical-leg-press.checks.0':
+    '발판이 내려올 때 들이마시고 밀어 올릴 때 내쉰다.',
+  'guide.vertical-leg-press.mistakes.0':
+    '골반을 들거나 무릎이 안으로 무너지게 하거나 무릎을 갑자기 펴지 않는다. 썰매를 잠그기 전에 발을 떼지 않는다.',
   'guide.stair-climbing.scope': '회전 계단 머신 오르기',
   'guide.stair-climbing.setup.0':
     '올라설 때 손잡이를 잡습니다. 정지 버튼 위치를 확인하고 낮은 속도로 시작합니다.',

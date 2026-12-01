@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.vertical-leg-press': 'Вертикальний жим ногами',
+  'catalog.equipment.vertical-leg-press-machine':
+    'Тренажер для вертикального жиму ногами',
   'catalog.exercise.stair-climbing': 'Сходовий тренажер',
   'catalog.equipment.stair-climber': 'Тренажер з рухомими сходами',
   'catalog.exercise.indoor-rowing': 'Веслування на тренажері',

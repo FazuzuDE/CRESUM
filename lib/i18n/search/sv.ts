@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'vertical-leg-press': [
+      'stående skenor benpress',
+      'liggande vertikal benpress',
+      'vertikal leg press',
+    ],
     'stair-climbing': [
       'trappmaskin',
       'trappträning på maskin',
@@ -359,6 +364,10 @@ export default {
     ],
   },
   equipment: {
+    'vertical-leg-press-machine': [
+      'benpressmaskin med lodräta skenor',
+      'vertikal leg press-maskin',
+    ],
     'stair-climber': [
       'trappmaskin',
       'trappträning på maskin',

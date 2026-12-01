@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'vertical-leg-press': [
+      'دفع الأرجل العمودي',
+      'ليغ برس عمودي',
+      'ضغط الساقين العمودي مستلقيًا',
+    ],
     'stair-climbing': [
       'جهاز الدرج',
       'جهاز صعود السلالم',
@@ -358,6 +363,10 @@ export default {
     ],
   },
   equipment: {
+    'vertical-leg-press-machine': [
+      'ماكينة ليغ برس عمودية',
+      'جهاز ضغط الأرجل بسكك عمودية',
+    ],
     'stair-climber': ['جهاز الدرج', 'جهاز صعود السلالم', 'تمرين السلم الدوار'],
     'rowing-machine': ['جهاز التجديف', 'تجديف داخلي', 'تجديف على الإرغومتر'],
     'treadmill-machine': ['جهاز السير الكهربائي'],

@@ -24,6 +24,7 @@ export const planFamilyByVariant = {
   'dumbbell-romanian-deadlift': 'romanian-deadlift',
 } as const;
 export default {
+  'vertical-leg-press': 'vertical-leg-press',
   'barbell-bench-press': 'barbell-bench-press',
   'incline-smith-machine-press': 'incline-smith-machine-press',
   'incline-barbell-bench-press': 'incline-barbell-bench-press',

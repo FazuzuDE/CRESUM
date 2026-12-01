@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.vertical-leg-press': '수직 레그 프레스',
+  'catalog.equipment.vertical-leg-press-machine': '수직 레그 프레스 머신',
   'catalog.exercise.stair-climbing': '회전 계단 머신 오르기',
   'catalog.equipment.stair-climber': '회전 계단 운동 기구',
   'catalog.exercise.indoor-rowing': '로잉 머신으로 젓기',

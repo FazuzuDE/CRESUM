@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'vertical-leg-press': [
+      'presse verticale jambes',
+      'presse à jambes verticale',
+      'presse à cuisses verticale allongée',
+    ],
     'stair-climbing': [
       'escalier de fitness',
       'escalier cardio',
@@ -241,6 +246,10 @@ export default {
     ],
   },
   equipment: {
+    'vertical-leg-press-machine': [
+      'appareil de presse verticale',
+      'machine à cuisses à rails verticaux',
+    ],
     'stair-climber': [
       'escalier de fitness',
       'escalier cardio',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.vertical-leg-press': 'Dikey bacak presi',
+  'catalog.equipment.vertical-leg-press-machine': 'Dikey bacak presi makinesi',
   'catalog.exercise.stair-climbing': 'Merdiven Tırmanma Makinesi Antrenmanı',
   'catalog.equipment.stair-climber': 'Döner basamaklı merdiven aleti',
   'catalog.exercise.indoor-rowing': 'Kürek Ergometresinde Antrenman',
