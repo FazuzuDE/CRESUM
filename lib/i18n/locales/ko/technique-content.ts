@@ -1,4 +1,13 @@
 export default {
+  'guide.seated-abdominal-crunch.scope': '시티드 머신 크런치',
+  'guide.seated-abdominal-crunch.setup.0':
+    '가벼운 중량을 선택하고 좌석을 조절하세요. 정강이를 패드에 대고 위쪽 손잡이를 잡으세요.',
+  'guide.seated-abdominal-crunch.movement.0':
+    '복근으로 갈비뼈를 골반 쪽으로 끌어당기세요. 골반을 좌석에 둔 채 웨이트가 부딪치지 않게 천천히 돌아오세요.',
+  'guide.seated-abdominal-crunch.checks.0':
+    '상체를 말 때 내쉬고 돌아올 때 들이마시세요.',
+  'guide.seated-abdominal-crunch.mistakes.0':
+    '팔로 갑자기 당기거나 목에 힘을 주거나 골반을 좌석에서 들지 마세요.',
   'guide.glute-ham-raise.scope': 'GHD 글루트 햄 레이즈',
   'guide.glute-ham-raise.setup.0':
     '발판에 발을 대고 롤러 사이에 고정하세요. 무릎 가까이 허벅지 아래쪽을 패드에 받치세요.',

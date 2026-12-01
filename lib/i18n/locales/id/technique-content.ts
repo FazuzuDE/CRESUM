@@ -1,4 +1,13 @@
 export default {
+  'guide.seated-abdominal-crunch.scope': 'Crunch duduk dengan mesin',
+  'guide.seated-abdominal-crunch.setup.0':
+    'Pilih beban ringan dan atur kursi. Sandarkan tulang kering pada bantalan dan pegang gagang atas.',
+  'guide.seated-abdominal-crunch.movement.0':
+    'Gunakan otot perut untuk menarik tulang rusuk ke arah panggul. Jaga panggul tetap di kursi dan kembali perlahan tanpa membanting tumpukan beban.',
+  'guide.seated-abdominal-crunch.checks.0':
+    'Buang napas saat membungkuk dan tarik napas saat kembali.',
+  'guide.seated-abdominal-crunch.mistakes.0':
+    'Jangan menyentak dengan lengan, memaksa leher, atau mengangkat panggul dari kursi.',
   'guide.glute-ham-raise.scope': 'Glute-ham raise di GHD',
   'guide.glute-ham-raise.setup.0':
     'Tekan telapak kaki ke pelat dan jepit kaki di antara rol. Sangga bagian bawah paha dekat lutut pada bantalan.',

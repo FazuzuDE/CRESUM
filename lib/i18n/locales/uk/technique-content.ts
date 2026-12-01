@@ -1,4 +1,13 @@
 export default {
+  'guide.seated-abdominal-crunch.scope': 'Скручування сидячи в тренажері',
+  'guide.seated-abdominal-crunch.setup.0':
+    'Обери невелику вагу та відрегулюй сидіння. Упрись гомілками у валик і візьмися за верхні руків’я.',
+  'guide.seated-abdominal-crunch.movement.0':
+    'М’язами преса наблизь ребра до таза, не відриваючи його від сидіння. Повільно повернися, не допускаючи удару вантажів.',
+  'guide.seated-abdominal-crunch.checks.0':
+    'Видихай під час скручування, вдихай під час повернення.',
+  'guide.seated-abdominal-crunch.mistakes.0':
+    'Не смикай руками, не напружуй шию й не відривай таз від сидіння.',
   'guide.glute-ham-raise.scope': 'Згинання ніг на GHD',
   'guide.glute-ham-raise.setup.0':
     'Упрись стопами в платформу й зафіксуй їх між валиками. Обіпри нижню частину стегон на подушку біля колін.',

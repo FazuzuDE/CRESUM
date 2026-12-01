@@ -1,4 +1,13 @@
 export default {
+  'guide.seated-abdominal-crunch.scope': 'كرنش البطن جلوسًا على الجهاز',
+  'guide.seated-abdominal-crunch.setup.0':
+    'اختر وزنًا خفيفًا واضبط المقعد. أسند قصبتي الساقين إلى الوسادة وأمسك المقبضين العلويين.',
+  'guide.seated-abdominal-crunch.movement.0':
+    'قرّب الأضلاع نحو الحوض بعضلات البطن مع إبقاء الحوض على المقعد. عُد ببطء ولا تدع ألواح الثقل ترتطم.',
+  'guide.seated-abdominal-crunch.checks.0':
+    'ازفر عند ثني الجذع، واستنشق عند العودة.',
+  'guide.seated-abdominal-crunch.mistakes.0':
+    'لا تشد بذراعيك فجأة، ولا تُجهد رقبتك، ولا ترفع الحوض عن المقعد.',
   'guide.glute-ham-raise.scope': 'رفع الجذع بثني الركبتين على جهاز GHD',
   'guide.glute-ham-raise.setup.0':
     'اسند قدميك إلى اللوح وثبتهما بين البكرات. أرح الجزء السفلي من الفخذين على الوسادة قرب الركبتين.',

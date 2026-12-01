@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.seated-abdominal-crunch': 'बैठकर मशीन पर एब क्रंच',
+  'catalog.equipment.abdominal-crunch-machine': 'एब्डॉमिनल क्रंच मशीन',
   'catalog.exercise.glute-ham-raise': 'GHD पर ग्लूट-हैम रेज़',
   'catalog.equipment.glute-ham-developer': 'ग्लूट-हैम डेवलपर (GHD)',
   'catalog.exercise.standing-leg-curl': 'खड़े होकर लेग कर्ल',

@@ -723,6 +723,15 @@ export const exerciseLibrary = [
     movementPattern: 'core',
   }),
   exercise({
+    id: 'seated-abdominal-crunch',
+    name: 'Seated machine crunch',
+    measurement: 'repetitions',
+    primaryMuscles: ['abs'],
+    secondaryMuscles: [],
+    equipment: ['machine', 'abdominal-crunch-machine'],
+    movementPattern: 'core',
+  }),
+  exercise({
     id: 'back-extension',
     name: 'Back Extension',
     primaryMuscles: ['lower-back'],

@@ -4,6 +4,8 @@ import standingLegCurlWordmark from '../assets/exercises/standing-leg-curl/wordm
 import standingLegCurlEquipmentWordmark from '../assets/equipment/standing-leg-curl-machine-wordmark.json';
 import gluteHamRaiseWordmark from '../assets/exercises/glute-ham-raise/wordmark-placement.json';
 import gluteHamRaiseEquipmentWordmark from '../assets/equipment/glute-ham-developer-wordmark.json';
+import seatedAbdominalCrunchWordmark from '../assets/exercises/seated-abdominal-crunch/wordmark-placement.json';
+import seatedAbdominalCrunchEquipmentWordmark from '../assets/equipment/abdominal-crunch-machine-wordmark.json';
 import stairClimbingWordmark from '../assets/exercises/stair-climbing/wordmark-placement.json';
 import stairClimberWordmark from '../assets/equipment/stair-climber-wordmark.json';
 import indoorRowingWordmark from '../assets/exercises/indoor-rowing/wordmark-placement.json';
@@ -28,6 +30,8 @@ import machineHipThrustWordmark from '../assets/exercises/machine-hip-thrust/wor
 import hipThrustEquipmentWordmark from '../assets/equipment/hip-thrust-machine-wordmark.json';
 import inclineBarbellWordmark from '../assets/exercises/incline-barbell-bench-press/wordmark-placement.json';
 const artwork = {
+  'seated-abdominal-crunch': seatedAbdominalCrunchWordmark,
+  'abdominal-crunch-machine': seatedAbdominalCrunchEquipmentWordmark,
   'glute-ham-raise': gluteHamRaiseWordmark,
   'glute-ham-developer': gluteHamRaiseEquipmentWordmark,
   'standing-leg-curl': standingLegCurlWordmark,

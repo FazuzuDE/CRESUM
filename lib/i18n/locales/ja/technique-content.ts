@@ -1,4 +1,13 @@
 export default {
+  'guide.seated-abdominal-crunch.scope': 'シーテッド・マシンクランチ',
+  'guide.seated-abdominal-crunch.setup.0':
+    '軽い負荷を選び、シートを調整します。すねをパッドに当て、上部のハンドルを握ります。',
+  'guide.seated-abdominal-crunch.movement.0':
+    '腹筋を使って肋骨を骨盤に近づけます。骨盤をシートに置いたまま、重りをぶつけずゆっくり戻します。',
+  'guide.seated-abdominal-crunch.checks.0':
+    '丸めるときに吐き、戻すときに吸います。',
+  'guide.seated-abdominal-crunch.mistakes.0':
+    '腕で勢いよく引いたり、首に力を入れたり、骨盤をシートから浮かせたりしないでください。',
   'guide.glute-ham-raise.scope': 'GHDグルートハムレイズ',
   'guide.glute-ham-raise.setup.0':
     '足裏をプレートに当て、ローラーの間に足を固定します。膝に近い太ももの下部をパッドに載せます。',

@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.seated-abdominal-crunch':
+    'Spięcia brzucha siedząc na maszynie',
+  'catalog.equipment.abdominal-crunch-machine': 'Maszyna do spięć brzucha',
   'catalog.exercise.glute-ham-raise':
     'Unoszenie tułowia na GHD z ugięciem kolan',
   'catalog.equipment.glute-ham-developer': 'Ławka GHD',

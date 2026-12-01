@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'seated-abdominal-crunch': [
+      '坐姿卷腹',
+      '器械卷腹',
+      '坐姿腹肌训练器卷腹',
+      '腹肌机卷腹',
+    ],
     'glute-ham-raise': ['臀腿挺身', 'GHD 腿弯举', 'GHD 屈膝起身', 'GHR'],
     'standing-leg-curl': ['站姿单腿弯举', '站姿屈膝弯举', '站姿腿后侧弯举'],
     'vertical-leg-press': ['垂直腿推', '仰卧垂直腿举', '直上直下腿举'],
@@ -208,6 +214,7 @@ export default {
     'lying-barbell-triceps-extension': ['杠铃碎颅者', '杠铃仰卧三头伸展'],
   },
   equipment: {
+    'abdominal-crunch-machine': ['卷腹机', '坐姿腹肌训练器'],
     'glute-ham-developer': ['GHD 训练凳', '臀腿训练器'],
     'standing-leg-curl-machine': ['站姿腿弯举器械', '站姿屈腿机'],
     'vertical-leg-press-machine': ['垂直腿推机', '竖轨腿举机'],

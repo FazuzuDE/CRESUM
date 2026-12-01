@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'seated-abdominal-crunch': [
+      'マシンクランチ',
+      'シーテッドクランチ',
+      'アブドミナルクランチ',
+      'マシン腹筋',
+    ],
     'glute-ham-raise': [
       'グルートハムレイズ',
       'GHR',
@@ -350,6 +356,7 @@ export default {
     ],
   },
   equipment: {
+    'abdominal-crunch-machine': ['アブドミナルマシン', '腹筋クランチマシン'],
     'glute-ham-developer': ['GHDベンチ', 'グルートハムマシン'],
     'standing-leg-curl-machine': [
       'スタンディングレッグカールマシン',

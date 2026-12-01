@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.seated-abdominal-crunch': '시티드 머신 크런치',
+  'catalog.equipment.abdominal-crunch-machine': '복근 크런치 머신',
   'catalog.exercise.glute-ham-raise': 'GHD 글루트 햄 레이즈',
   'catalog.equipment.glute-ham-developer': '글루트 햄 디벨로퍼(GHD)',
   'catalog.exercise.standing-leg-curl': '스탠딩 레그 컬',

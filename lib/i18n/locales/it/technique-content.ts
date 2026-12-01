@@ -1,4 +1,13 @@
 export default {
+  'guide.seated-abdominal-crunch.scope': 'Crunch da seduto alla macchina',
+  'guide.seated-abdominal-crunch.setup.0':
+    'Scegli un carico leggero e regola il sedile. Appoggia le tibie al cuscino e afferra le maniglie superiori.',
+  'guide.seated-abdominal-crunch.movement.0':
+    'Con gli addominali avvicina le costole al bacino, senza sollevarlo dal sedile. Ritorna lentamente evitando che i pesi sbattano.',
+  'guide.seated-abdominal-crunch.checks.0':
+    'Espira durante il crunch, inspira al ritorno.',
+  'guide.seated-abdominal-crunch.mistakes.0':
+    'Non strattonare con le braccia, non forzare il collo e non sollevare il bacino.',
   'guide.glute-ham-raise.scope': 'Glute-ham raise alla GHD',
   'guide.glute-ham-raise.setup.0':
     'Appoggia i piedi alla pedana e fissali tra i rulli. Appoggia la parte inferiore delle cosce al cuscino vicino alle ginocchia.',

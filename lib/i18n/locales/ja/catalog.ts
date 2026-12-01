@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.seated-abdominal-crunch': 'シーテッド・マシンクランチ',
+  'catalog.equipment.abdominal-crunch-machine': 'アブドミナルクランチマシン',
   'catalog.exercise.glute-ham-raise': 'GHDグルートハムレイズ',
   'catalog.equipment.glute-ham-developer': 'グルートハムデベロッパー（GHD）',
   'catalog.exercise.standing-leg-curl': 'スタンディングレッグカール',

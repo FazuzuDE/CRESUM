@@ -1,0 +1,82 @@
+{
+  "male": {
+    "start": {
+      "model": "male",
+      "phase": "start",
+      "artworkRevision": "seated-abdominal-crunch-887-r7",
+      "placementRevision": "seated-abdominal-crunch-wordmark-r7",
+      "sourceSha256": "7ac092ce289f79aaab7b2e1dbd95e4ebab523655532d11cdfdae4f3d7a5a7dfe",
+      "diptychSha256": "e47b87dfbe5418df3883ecf4760867b8fa51da3fa1f8d0b3aa03dd180452f4ab",
+      "matrixNormalized": [
+        0.0008370818, 1.46113e-5, -1.46113e-5, 0.0008370818, 0.2488876476,
+        0.1427415345
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-dark-side-panel",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "male",
+      "phase": "finish",
+      "artworkRevision": "seated-abdominal-crunch-887-r7",
+      "placementRevision": "seated-abdominal-crunch-wordmark-r7",
+      "sourceSha256": "d384fbb10f8fddc2ac1456e5b36e1d4900a3956a946f3950af6e9c3a3e3dd801",
+      "diptychSha256": "e47b87dfbe5418df3883ecf4760867b8fa51da3fa1f8d0b3aa03dd180452f4ab",
+      "matrixNormalized": [
+        0.0008370818, 1.46113e-5, -1.46113e-5, 0.0008370818, 0.2218876476,
+        0.1427415345
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-dark-side-panel",
+      "builtinWordmark": "cresum"
+    }
+  },
+  "female": {
+    "start": {
+      "model": "female",
+      "phase": "start",
+      "artworkRevision": "seated-abdominal-crunch-887-r7",
+      "placementRevision": "seated-abdominal-crunch-wordmark-r7",
+      "sourceSha256": "1ee076bea5e2f55838c5bc729a3832908d37558ca938530dd56586551c1b5af8",
+      "diptychSha256": "da100269b72f2b62d097a728f360697d45d461a4ab49d4140bf61b9b2a4a187f",
+      "matrixNormalized": [
+        0.0008370818, 1.46113e-5, -1.46113e-5, 0.0008370818, 0.2488876476,
+        0.1427415345
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-dark-side-panel",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "female",
+      "phase": "finish",
+      "artworkRevision": "seated-abdominal-crunch-887-r7",
+      "placementRevision": "seated-abdominal-crunch-wordmark-r7",
+      "sourceSha256": "f06f0e33fc84d28879c8375b0df7c61305d7058b81dc688e52ce7abfce03544a",
+      "diptychSha256": "da100269b72f2b62d097a728f360697d45d461a4ab49d4140bf61b9b2a4a187f",
+      "matrixNormalized": [
+        0.0008370818, 1.46113e-5, -1.46113e-5, 0.0008370818, 0.2218876476,
+        0.1427415345
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-dark-side-panel",
+      "builtinWordmark": "cresum"
+    }
+  }
+}

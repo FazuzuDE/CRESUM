@@ -1,0 +1,78 @@
+{
+  "male": {
+    "start": {
+      "model": "male",
+      "phase": "start",
+      "artworkRevision": "abdominal-crunch-machine-equipment-r7",
+      "placementRevision": "abdominal-crunch-machine-equipment-wordmark-r1",
+      "sourceSha256": "dd1ab680eafac0b0277b9b044c4c790882e93d92bff2e12e61c4102225c31fd8",
+      "diptychSha256": "a8b62e683c0c39cba76772614efaf24d688e21995c256e311b6343d645c0077c",
+      "matrixNormalized": [
+        0.0008081395, 0, 0, 0.0008081395, 0.2309593023, 0.1399593023
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-dark-side-panel",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "male",
+      "phase": "finish",
+      "artworkRevision": "abdominal-crunch-machine-equipment-r7",
+      "placementRevision": "abdominal-crunch-machine-equipment-wordmark-r1",
+      "sourceSha256": "dd1ab680eafac0b0277b9b044c4c790882e93d92bff2e12e61c4102225c31fd8",
+      "diptychSha256": "a8b62e683c0c39cba76772614efaf24d688e21995c256e311b6343d645c0077c",
+      "matrixNormalized": [
+        0.0008081395, 0, 0, 0.0008081395, 0.2309593023, 0.1399593023
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-dark-side-panel",
+      "builtinWordmark": "cresum"
+    }
+  },
+  "female": {
+    "start": {
+      "model": "female",
+      "phase": "start",
+      "artworkRevision": "abdominal-crunch-machine-equipment-r7",
+      "placementRevision": "abdominal-crunch-machine-equipment-wordmark-r1",
+      "sourceSha256": "dd1ab680eafac0b0277b9b044c4c790882e93d92bff2e12e61c4102225c31fd8",
+      "diptychSha256": "a8b62e683c0c39cba76772614efaf24d688e21995c256e311b6343d645c0077c",
+      "matrixNormalized": [
+        0.0008081395, 0, 0, 0.0008081395, 0.2309593023, 0.1399593023
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-dark-side-panel",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "female",
+      "phase": "finish",
+      "artworkRevision": "abdominal-crunch-machine-equipment-r7",
+      "placementRevision": "abdominal-crunch-machine-equipment-wordmark-r1",
+      "sourceSha256": "dd1ab680eafac0b0277b9b044c4c790882e93d92bff2e12e61c4102225c31fd8",
+      "diptychSha256": "a8b62e683c0c39cba76772614efaf24d688e21995c256e311b6343d645c0077c",
+      "matrixNormalized": [
+        0.0008081395, 0, 0, 0.0008081395, 0.2309593023, 0.1399593023
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-dark-side-panel",
+      "builtinWordmark": "cresum"
+    }
+  }
+}

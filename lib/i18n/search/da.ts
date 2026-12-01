@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'seated-abdominal-crunch': [
+      'Maskincrunch',
+      'Siddende mavebøjning',
+      'Mavebøjning i maskine',
+      'Mavecrunch i maskine',
+    ],
     'glute-ham-raise': [
       'Baglårscurl på GHD',
       'Glute ham raise',
@@ -451,6 +457,7 @@ export default {
     ],
   },
   equipment: {
+    'abdominal-crunch-machine': ['Mavemaskine', 'Crunchmaskine'],
     'glute-ham-developer': ['GHD-bænk', 'Glute ham developer'],
     'standing-leg-curl-machine': [
       'stående leg curl-maskine',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.seated-abdominal-crunch': 'Gập bụng ngồi trên máy',
+  'catalog.equipment.abdominal-crunch-machine': 'Máy gập bụng',
   'catalog.exercise.glute-ham-raise': 'Nâng thân gập gối trên ghế GHD',
   'catalog.equipment.glute-ham-developer': 'Ghế tập GHD',
   'catalog.exercise.standing-leg-curl': 'Gập chân đứng trên máy',

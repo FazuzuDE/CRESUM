@@ -1,4 +1,12 @@
 export default {
+  'guide.seated-abdominal-crunch.scope': '坐姿器械捲腹',
+  'guide.seated-abdominal-crunch.setup.0':
+    '選擇較輕的重量，調好座椅。將小腿抵住墊子，握住上方把手。',
+  'guide.seated-abdominal-crunch.movement.0':
+    '用腹肌讓肋骨靠近骨盆，骨盆不要離開座椅。慢慢回到起始姿勢，避免配重片碰撞。',
+  'guide.seated-abdominal-crunch.checks.0': '捲起時吐氣，回位時吸氣。',
+  'guide.seated-abdominal-crunch.mistakes.0':
+    '不要用手猛拉、讓頸部用力或把骨盆抬離座椅。',
   'guide.glute-ham-raise.scope': 'GHD 屈膝挺身',
   'guide.glute-ham-raise.setup.0':
     '雙腳抵住踏板，固定在滾墊之間。讓靠近膝蓋的大腿下緣靠在墊上。',

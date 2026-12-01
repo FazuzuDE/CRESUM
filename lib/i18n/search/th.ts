@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'seated-abdominal-crunch': [
+      'ครันช์บนเครื่อง',
+      'ครันช์แบบนั่ง',
+      'งอลำตัวบนเครื่องบริหารหน้าท้อง',
+      'ครันช์หน้าท้องด้วยเครื่อง',
+    ],
     'glute-ham-raise': [
       'กลูตแฮมเรส',
       'GHR',
@@ -351,6 +357,7 @@ export default {
     ],
   },
   equipment: {
+    'abdominal-crunch-machine': ['เครื่องบริหารหน้าท้องแบบนั่ง', 'เครื่องแอบครันช์'],
     'glute-ham-developer': ['ม้านั่ง GHD', 'เครื่อง GHD'],
     'standing-leg-curl-machine': ['เครื่องงอขาท่ายืน', 'เครื่องฝึกต้นขาด้านหลังแบบยืน'],
     'vertical-leg-press-machine': ['เครื่องดันขาแนวตั้ง', 'เครื่องเลกเพรสรางแนวตั้ง'],

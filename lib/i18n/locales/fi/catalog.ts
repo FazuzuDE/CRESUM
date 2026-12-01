@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.seated-abdominal-crunch': 'Vatsarutistus istuen laitteessa',
+  'catalog.equipment.abdominal-crunch-machine': 'Vatsarutistuslaite',
   'catalog.exercise.glute-ham-raise': 'Takareisinousu GHD-laitteessa',
   'catalog.equipment.glute-ham-developer': 'GHD-penkki',
   'catalog.exercise.standing-leg-curl': 'Seisten tehtävä reidenkoukistus',

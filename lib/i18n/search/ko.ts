@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'seated-abdominal-crunch': [
+      '머신 크런치',
+      '앉아서 하는 크런치',
+      '시티드 크런치',
+      '복근 기구 크런치',
+    ],
     'glute-ham-raise': [
       '글루트 햄 레이즈',
       'GHR',
@@ -255,6 +261,7 @@ export default {
     ],
   },
   equipment: {
+    'abdominal-crunch-machine': ['복근 머신', '복부 크런치 머신'],
     'glute-ham-developer': ['GHD 벤치', '글루트 햄 머신'],
     'standing-leg-curl-machine': [
       '스탠딩 레그컬 머신',

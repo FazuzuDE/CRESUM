@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'seated-abdominal-crunch': [
+      'مشین کرنچ',
+      'بیٹھ کر ایب کرنچ',
+      'پیٹ کی مشین پر دھڑ موڑنا',
+      'سیٹڈ ایب کرنچ',
+    ],
     'glute-ham-raise': [
       'گلوٹ ہیم ریز',
       'GHR',
@@ -483,6 +489,7 @@ export default {
     ],
   },
   equipment: {
+    'abdominal-crunch-machine': ['پیٹ کی ورزش کی مشین', 'سیٹڈ کرنچ مشین'],
     'glute-ham-developer': ['GHD بینچ', 'گلوٹ ہیم مشین'],
     'standing-leg-curl-machine': [
       'اسٹینڈنگ لیگ کرل مشین',

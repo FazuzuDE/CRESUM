@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.seated-abdominal-crunch': 'Siddende mavecrunch i maskine',
+  'catalog.equipment.abdominal-crunch-machine': 'Mavecrunchmaskine',
   'catalog.exercise.glute-ham-raise': 'Glute-ham raise på GHD',
   'catalog.equipment.glute-ham-developer': 'Glute-ham-bænk (GHD)',
   'catalog.exercise.standing-leg-curl': 'Stående lårcurl',

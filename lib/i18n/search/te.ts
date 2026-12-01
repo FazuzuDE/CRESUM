@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'seated-abdominal-crunch': [
+      'మెషీన్ క్రంచ్',
+      'సీటెడ్ అబ్ క్రంచ్',
+      'యంత్రంపై పొట్ట క్రంచ్',
+      'అబ్ మెషీన్ క్రంచ్',
+    ],
     'glute-ham-raise': [
       'గ్లూట్ హామ్ రైజ్',
       'GHR',
@@ -468,6 +474,7 @@ export default {
     ],
   },
   equipment: {
+    'abdominal-crunch-machine': ['అబ్ యంత్రం', 'సీటెడ్ క్రంచ్ యంత్రం'],
     'glute-ham-developer': ['GHD బెంచ్', 'గ్లూట్ హామ్ యంత్రం'],
     'standing-leg-curl-machine': [
       'స్టాండింగ్ లెగ్ కర్ల్ మెషీన్',

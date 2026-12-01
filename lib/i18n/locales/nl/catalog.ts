@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.seated-abdominal-crunch': 'Zittende crunch op de machine',
+  'catalog.equipment.abdominal-crunch-machine':
+    'Buikspiermachine voor crunches',
   'catalog.exercise.glute-ham-raise': 'Glute-ham raise op de GHD',
   'catalog.equipment.glute-ham-developer': 'Glute-ham-developer (GHD)',
   'catalog.exercise.standing-leg-curl': 'Staande leg curl',

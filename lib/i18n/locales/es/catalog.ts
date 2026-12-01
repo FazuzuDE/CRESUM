@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.seated-abdominal-crunch': 'Crunch sentado en máquina',
+  'catalog.equipment.abdominal-crunch-machine': 'Máquina de abdominales',
   'catalog.exercise.glute-ham-raise': 'Elevación glúteo-femoral en GHD',
   'catalog.equipment.glute-ham-developer': 'Banco glúteo-femoral (GHD)',
   'catalog.exercise.standing-leg-curl': 'Curl femoral de pie',

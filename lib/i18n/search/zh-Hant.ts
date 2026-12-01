@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'seated-abdominal-crunch': [
+      '坐姿捲腹',
+      '器械捲腹',
+      '坐姿腹肌訓練器捲腹',
+      '腹肌機捲腹',
+    ],
     'glute-ham-raise': ['臀腿挺身', 'GHD 腿彎舉', 'GHD 屈膝起身', 'GHR'],
     'standing-leg-curl': ['站姿單腿彎舉', '站姿屈膝彎舉', '站姿腿後側彎舉'],
     'vertical-leg-press': ['垂直腿舉', '仰臥垂直腿推', '直上直下腿推'],
@@ -216,6 +222,7 @@ export default {
     'lying-barbell-triceps-extension': ['躺姿槓鈴三頭伸展', '槓鈴碎顱者'],
   },
   equipment: {
+    'abdominal-crunch-machine': ['捲腹機', '坐姿腹肌訓練器'],
     'glute-ham-developer': ['GHD 訓練椅', '臀腿訓練器'],
     'standing-leg-curl-machine': ['站姿腿彎舉器材', '站姿屈腿機'],
     'vertical-leg-press-machine': ['垂直腿舉機', '直軌腿推機'],

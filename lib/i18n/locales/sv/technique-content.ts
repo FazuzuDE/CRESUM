@@ -1,4 +1,13 @@
 export default {
+  'guide.seated-abdominal-crunch.scope': 'Sittande crunch i maskin',
+  'guide.seated-abdominal-crunch.setup.0':
+    'Välj en lätt vikt och ställ in sitsen. Stöd underbenen mot dynan och ta tag i de övre handtagen.',
+  'guide.seated-abdominal-crunch.movement.0':
+    'Använd magmusklerna för att dra revbenen mot bäckenet, som stannar på sitsen. Återgå långsamt utan att låta viktplattorna slå ihop.',
+  'guide.seated-abdominal-crunch.checks.0':
+    'Andas ut när du krummar framåt och in på vägen tillbaka.',
+  'guide.seated-abdominal-crunch.mistakes.0':
+    'Ryck inte med armarna, forcera inte nacken och lyft inte bäckenet från sitsen.',
   'guide.glute-ham-raise.scope': 'Glute-ham raise på GHD',
   'guide.glute-ham-raise.setup.0':
     'Pressa fötterna mot fotplattan och fixera dem mellan rullarna. Låt nedre delen av låren vila mot dynan nära knäna.',

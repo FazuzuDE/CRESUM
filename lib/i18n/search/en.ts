@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'seated-abdominal-crunch': [
+      'Machine crunch',
+      'Seated abdominal crunch',
+      'Ab machine crunch',
+      'Seated ab crunch',
+    ],
     'glute-ham-raise': [
       'GHD hamstring raise',
       'Glute ham raise',
@@ -288,6 +294,10 @@ export default {
     ],
   },
   equipment: {
+    'abdominal-crunch-machine': [
+      'Ab crunch machine',
+      'Seated abdominal machine',
+    ],
     'glute-ham-developer': ['GHD bench', 'Glute ham developer bench'],
     'standing-leg-curl-machine': [
       'standing hamstring curl machine',

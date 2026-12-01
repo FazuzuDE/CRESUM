@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'seated-abdominal-crunch': [
+      'Zkracovačka na stroji',
+      'Břišní zkracovačky na stroji',
+      'Crunch vsedě',
+      'Předklon trupu na stroji na břicho',
+    ],
     'glute-ham-raise': [
       'Glute ham raise',
       'GHR',
@@ -303,6 +309,7 @@ export default {
     ],
   },
   equipment: {
+    'abdominal-crunch-machine': ['Stroj na břicho', 'Stroj na crunch'],
     'glute-ham-developer': ['Lavice glute ham developer', 'Stroj GHD'],
     'standing-leg-curl-machine': [
       'stoj na zakopávání',

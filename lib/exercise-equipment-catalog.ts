@@ -58,6 +58,8 @@ const illustratedAttachments: ReadonlyMap<string, string> = new Map([
 export function defaultExerciseEquipment(exerciseId: string): string[] {
   const exercise = findExercise(exerciseId);
   if (!exercise) return [];
+  if (exercise.id === 'seated-abdominal-crunch')
+    return ['abdominal-crunch-machine'];
   if (exercise.id === 'glute-ham-raise') return ['glute-ham-developer'];
   // The generic tag remains searchable; the illustrated machine is the default.
   const equipment =

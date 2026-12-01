@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'seated-abdominal-crunch': [
+      'Crunch trên máy',
+      'Gập thân ngồi trên máy bụng',
+      'Gập bụng với máy',
+      'Crunch ngồi',
+    ],
     'glute-ham-raise': [
       'Glute ham raise',
       'GHR',
@@ -419,6 +425,7 @@ export default {
     ],
   },
   equipment: {
+    'abdominal-crunch-machine': ['Máy tập bụng ngồi', 'Máy abdominal crunch'],
     'glute-ham-developer': ['Ghế glute ham developer', 'Máy tập GHD'],
     'standing-leg-curl-machine': ['máy leg curl đứng', 'máy cuốn đùi sau đứng'],
     'vertical-leg-press-machine': [

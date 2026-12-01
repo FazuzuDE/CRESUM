@@ -1,4 +1,13 @@
 export default {
+  'guide.seated-abdominal-crunch.scope': 'Abdominal na máquina sentado',
+  'guide.seated-abdominal-crunch.setup.0':
+    'Escolha uma carga leve e ajuste o assento. Apoie as canelas no rolo e segure as alças superiores.',
+  'guide.seated-abdominal-crunch.movement.0':
+    'Contraia o abdômen para aproximar as costelas da pelve sem tirar o quadril do assento. Volte devagar, sem deixar as placas baterem.',
+  'guide.seated-abdominal-crunch.checks.0':
+    'Expire ao flexionar o tronco e inspire ao voltar.',
+  'guide.seated-abdominal-crunch.mistakes.0':
+    'Não puxe com trancos nos braços, não force o pescoço e não tire o quadril do assento.',
   'guide.glute-ham-raise.scope': 'Elevação de glúteos e posteriores no GHD',
   'guide.glute-ham-raise.setup.0':
     'Apoie os pés na plataforma e prenda-os entre os rolos. Apoie a parte inferior das coxas na almofada, perto dos joelhos.',
