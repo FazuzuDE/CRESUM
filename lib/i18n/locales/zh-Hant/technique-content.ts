@@ -1,4 +1,12 @@
 export default {
+  'guide.ez-bar-preacher-curl.scope': '坐姿曲槓牧師凳彎舉',
+  'guide.ez-bar-preacher-curl.setup.0':
+    '調整座椅，讓雙上臂完整貼住軟墊。反握曲槓上左右對稱的斜段，手腕保持平直。',
+  'guide.ez-bar-preacher-curl.movement.0':
+    '平穩屈肘，不要抬起上臂或晃動身體。在肩膀向前移動前停住。',
+  'guide.ez-bar-preacher-curl.checks.0':
+    '慢慢下放至手肘接近伸直，不要強行伸直。',
+  'guide.ez-bar-preacher-curl.mistakes.0': '保持手腕穩定。',
   'guide.machine-lateral-raise.scope': '坐姿器械側平舉',
   'guide.machine-lateral-raise.setup.0':
     '調整座椅，使肩關節與器械轉軸同高。坐直，雙腳踩穩，將靠近手肘的前臂外側抵在軟墊上。',

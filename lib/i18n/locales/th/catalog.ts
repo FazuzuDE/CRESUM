@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.ez-bar-preacher-curl': 'พรีเชอร์เคิร์ลด้วยบาร์อีซี',
+  'catalog.equipment.preacher-curl-bench': 'ม้าสกอตต์สำหรับฝึกต้นแขน',
   'catalog.exercise.machine-lateral-raise': 'ยกแขนด้านข้างด้วยเครื่องแบบนั่ง',
   'catalog.equipment.lateral-raise-machine': 'เครื่องยกแขนด้านข้าง',
   'catalog.exercise.flat-dumbbell-fly': 'ดัมเบลฟลายบนม้านั่งราบ',

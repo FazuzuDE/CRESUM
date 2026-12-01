@@ -1,4 +1,12 @@
 export default {
+  'guide.ez-bar-preacher-curl.scope': 'EZバー・プリーチャーカール',
+  'guide.ez-bar-preacher-curl.setup.0':
+    '上腕全体がパッドに乗るよう座面を調整します。EZバーの左右同じ斜め部分を下から握り、手首をまっすぐにします。',
+  'guide.ez-bar-preacher-curl.movement.0':
+    '上腕を浮かせたり体を揺らしたりせず、肘を曲げます。肩が前に出る前に止めます。',
+  'guide.ez-bar-preacher-curl.checks.0':
+    '肘がほぼ伸びるまで無理なくゆっくり下ろします。',
+  'guide.ez-bar-preacher-curl.mistakes.0': '手首を安定させます。',
   'guide.machine-lateral-raise.scope': 'シーテッド・マシンラテラルレイズ',
   'guide.machine-lateral-raise.setup.0':
     '肩関節が機器の回転軸と同じ高さになるよう座面を調整します。背すじを伸ばして座り、両足を床に置き、肘近くの前腕の外側をパッドに当てます。',

@@ -39,6 +39,7 @@ describe('canonical exercise metadata', () => {
               'standing-dual-cable-reverse-fly',
               'hanging-straight-leg-raise',
               'incline-barbell-bench-press',
+              'ez-bar-preacher-curl',
               'machine-lateral-raise',
               'flat-dumbbell-fly',
               'parallel-bar-dip',

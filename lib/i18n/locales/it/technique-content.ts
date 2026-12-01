@@ -1,4 +1,12 @@
 export default {
+  'guide.ez-bar-preacher-curl.scope': 'Curl con bilanciere EZ su panca Scott',
+  'guide.ez-bar-preacher-curl.setup.0':
+    'Regola il sedile in modo che entrambe le braccia poggino sul cuscino. Afferra da sotto i tratti inclinati simmetrici della barra EZ e tieni i polsi dritti.',
+  'guide.ez-bar-preacher-curl.movement.0':
+    'Piega i gomiti senza staccare le braccia o dondolare. Fermati prima che le spalle vadano avanti.',
+  'guide.ez-bar-preacher-curl.checks.0':
+    'Abbassa la barra con controllo quasi fino a distendere i gomiti, senza forzarli.',
+  'guide.ez-bar-preacher-curl.mistakes.0': 'Mantieni i polsi stabili.',
   'guide.machine-lateral-raise.scope':
     'Alzate laterali da seduto alla macchina',
   'guide.machine-lateral-raise.setup.0':

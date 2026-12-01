@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.ez-bar-preacher-curl': 'Scott curl med EZ-stang',
+  'catalog.equipment.preacher-curl-bench': 'Scottbænk',
   'catalog.exercise.machine-lateral-raise': 'Siddende sideløft i maskine',
   'catalog.equipment.lateral-raise-machine': 'Sideløftsmaskine',
   'catalog.exercise.flat-dumbbell-fly': 'Flyes med håndvægte på flad bænk',

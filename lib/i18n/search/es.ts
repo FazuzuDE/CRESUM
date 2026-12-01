@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'ez-bar-preacher-curl': [
+      'curls en banco Scott barra Z',
+      'curl predicador barra EZ',
+      'curl Scott con barra EZ',
+      'curl en banco predicador con barra Z',
+      'curl de bíceps Scott con barra curvada',
+    ],
     'machine-lateral-raise': [
       'elevación lateral en máquina',
       'laterales en máquina',
@@ -188,6 +195,11 @@ export default {
     ],
   },
   equipment: {
+    'preacher-curl-bench': [
+      'curls en banco Scott barra Z',
+      'curl predicador barra EZ',
+      'curl Scott con barra EZ',
+    ],
     'lateral-raise-machine': [
       'elevación lateral en máquina',
       'laterales en máquina',

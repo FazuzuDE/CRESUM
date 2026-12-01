@@ -1,4 +1,12 @@
 export default {
+  'guide.ez-bar-preacher-curl.scope': 'Scottcurl med EZ-stång',
+  'guide.ez-bar-preacher-curl.setup.0':
+    'Ställ sätet så att båda överarmarna vilar helt på dynan. Ta underhandsgrepp om stångens symmetriska vinklade partier och håll handlederna raka.',
+  'guide.ez-bar-preacher-curl.movement.0':
+    'Böj armbågarna lugnt utan att lyfta överarmarna eller gunga. Stanna innan axlarna rör sig framåt.',
+  'guide.ez-bar-preacher-curl.checks.0':
+    'Sänk kontrollerat tills armbågarna nästan är raka, utan att pressa längre.',
+  'guide.ez-bar-preacher-curl.mistakes.0': 'Håll handlederna stabila.',
   'guide.machine-lateral-raise.scope': 'Sittande sidolyft i maskin',
   'guide.machine-lateral-raise.setup.0':
     'Ställ sätet så att axlarna är i höjd med maskinens ledaxlar. Sitt upprätt med fötterna stadigt och vila underarmarnas utsidor mot dynorna nära armbågarna.',

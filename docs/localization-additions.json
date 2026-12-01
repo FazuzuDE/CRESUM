@@ -2618,5 +2618,93 @@
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:stroke/JsxAttributes",
     "kind": "internal",
     "reason": "Stable configuration key or vector color, never literal copy."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 332,
+    "text": "Seated EZ-Bar Preacher Curl",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 335,
+    "text": "preacher-curl-bench",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable equipment or source key, not shown as literal copy."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 33,
+    "text": "Preacher Curl Bench",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 735,
+    "text": "Seated EZ-Bar Preacher Curl",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'ez-bar-preacher-curl'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 737,
+    "text": "Adjust the seat so both upper arms rest fully on the pad. Grip matching angled sections of the EZ bar from underneath, with wrists straight.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'ez-bar-preacher-curl'",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 740,
+    "text": "Bend your elbows smoothly without lifting your upper arms or rocking your torso. Stop before your shoulders move forward.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'ez-bar-preacher-curl'",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 743,
+    "text": "Lower the bar under control to near-straight elbows without forcing them.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'ez-bar-preacher-curl'",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 745,
+    "text": "Keep your wrists steady and reset before another rep.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'ez-bar-preacher-curl'",
+    "kind": "canonical",
+    "reason": "Canonical machine, exercise or technique source with translations for all locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 746,
+    "text": "ace-preacher-curl",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'ez-bar-preacher-curl'",
+    "kind": "internal",
+    "reason": "Stable equipment or source key, not shown as literal copy."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 27,
+    "text": "American Council on Exercise",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'ace-preacher-curl'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original citation title or publisher."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 5,
+    "text": "Building Better Biceps: Evidence-based Exercises for Strength and Function",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'ace-preacher-curl'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original citation title or publisher."
   }
 ]

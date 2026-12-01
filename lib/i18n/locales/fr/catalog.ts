@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.ez-bar-preacher-curl': 'Curl au pupitre avec barre EZ',
+  'catalog.equipment.preacher-curl-bench': 'Pupitre à biceps',
   'catalog.exercise.machine-lateral-raise':
     'Élévations latérales assis à la machine',
   'catalog.equipment.lateral-raise-machine': 'Machine à élévations latérales',

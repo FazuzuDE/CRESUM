@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'ez-bar-preacher-curl': [
+      'Scottcurl SZ',
+      'SZ Scott-Curls',
+      'Preacher Curls SZ-Stange',
+      'Bizepscurls am Scottpult mit SZ-Stange',
+      'Scottcurls mit SZ Hantel',
+    ],
     'machine-lateral-raise': [
       'Seitheben Maschine',
       'Maschinen-Seitheben',
@@ -191,6 +198,11 @@ export default {
     'lying-barbell-triceps-extension': ['Stirndrücken', 'French Press liegend'],
   },
   equipment: {
+    'preacher-curl-bench': [
+      'Scottcurl SZ',
+      'SZ Scott-Curls',
+      'Preacher Curls SZ-Stange',
+    ],
     'lateral-raise-machine': [
       'Seitheben Maschine',
       'Maschinen-Seitheben',

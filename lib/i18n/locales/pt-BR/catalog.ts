@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.ez-bar-preacher-curl': 'Rosca Scott com barra W',
+  'catalog.equipment.preacher-curl-bench': 'Banco Scott para bíceps',
   'catalog.exercise.machine-lateral-raise':
     'Elevação lateral sentado na máquina',
   'catalog.equipment.lateral-raise-machine': 'Máquina de elevação lateral',

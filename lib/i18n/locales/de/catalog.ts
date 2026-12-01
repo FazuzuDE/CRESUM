@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.ez-bar-preacher-curl': 'Scottcurls mit der SZ-Stange',
+  'catalog.equipment.preacher-curl-bench': 'Scottbank',
   'catalog.exercise.machine-lateral-raise': 'Seitheben sitzend an der Maschine',
   'catalog.equipment.lateral-raise-machine': 'Seithebemaschine',
   'catalog.exercise.flat-dumbbell-fly':

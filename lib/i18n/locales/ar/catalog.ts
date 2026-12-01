@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.ez-bar-preacher-curl':
+    'ثني المرفقين بقضيب EZ على مقعد سكوت',
+  'catalog.equipment.preacher-curl-bench': 'مقعد سكوت لتمرين الذراعين',
   'catalog.exercise.machine-lateral-raise':
     'رفع الذراعين جانبًا على الجهاز جلوسًا',
   'catalog.equipment.lateral-raise-machine': 'جهاز رفع الذراعين جانبًا',

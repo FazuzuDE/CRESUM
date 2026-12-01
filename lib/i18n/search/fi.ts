@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'ez-bar-preacher-curl': [
+      'Scott-käännöt EZ-tangolla',
+      'EZ-preacher-kääntö',
+      'hauiskääntö Scott-penkillä EZ',
+      'mutkatangolla Scott-kääntö',
+      'Scott-hauiskäännöt mutkatangolla',
+    ],
     'machine-lateral-raise': [
       'sivuvipunostot laitteessa',
       'sivuviparit laitteella',
@@ -373,6 +380,11 @@ export default {
     ],
   },
   equipment: {
+    'preacher-curl-bench': [
+      'Scott-käännöt EZ-tangolla',
+      'EZ-preacher-kääntö',
+      'hauiskääntö Scott-penkillä EZ',
+    ],
     'lateral-raise-machine': [
       'sivuvipunostot laitteessa',
       'sivuviparit laitteella',

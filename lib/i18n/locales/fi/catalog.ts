@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.ez-bar-preacher-curl': 'Scott-hauiskääntö EZ-tangolla',
+  'catalog.equipment.preacher-curl-bench': 'Scott-penkki',
   'catalog.exercise.machine-lateral-raise': 'Istuva sivuvipunosto laitteessa',
   'catalog.equipment.lateral-raise-machine': 'Sivuvipunostolaite',
   'catalog.exercise.flat-dumbbell-fly': 'Vipunosto käsipainoilla tasapenkillä',

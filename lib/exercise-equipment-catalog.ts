@@ -63,7 +63,9 @@ export function defaultExerciseEquipment(exerciseId: string): string[] {
     exercise.equipment.includes('hip-thrust-machine') ||
     exercise.equipment.includes('lateral-raise-machine')
       ? exercise.equipment.filter((id) => id !== 'machine')
-      : exercise.equipment;
+      : exercise.equipment.includes('preacher-curl-bench')
+        ? exercise.equipment.filter((id) => id !== 'bench')
+        : exercise.equipment;
   const attachment =
     getCatalogVariant(exercise.id)?.attachmentType?.id ??
     illustratedAttachments.get(exercise.id);

@@ -1,4 +1,12 @@
 export default {
+  'guide.ez-bar-preacher-curl.scope': 'EZ Barla Scott Curl',
+  'guide.ez-bar-preacher-curl.setup.0':
+    'Koltuğu iki üst kol da pede tam dayanacak şekilde ayarla. EZ barın karşılıklı eğimli bölümlerini alttan kavra, bileklerini düz tut.',
+  'guide.ez-bar-preacher-curl.movement.0':
+    'Üst kolları pedden ayırmadan ve gövdeyi sallamadan dirseklerini bük. Omuzların öne gitmeden dur.',
+  'guide.ez-bar-preacher-curl.checks.0':
+    'Dirsekleri zorlamadan neredeyse düzleştirene kadar barı kontrollü indir.',
+  'guide.ez-bar-preacher-curl.mistakes.0': 'Bilekleri sabit tut.',
   'guide.machine-lateral-raise.scope': 'Oturarak Makinede Yana Açış',
   'guide.machine-lateral-raise.setup.0':
     'Koltuğu omuzların makinenin dönme eksenleriyle aynı hizada olacak şekilde ayarla. Dik otur, ayaklarını yere bas ve ön kollarının dışını dirseğe yakın pedlere daya.',

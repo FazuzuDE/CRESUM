@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.ez-bar-preacher-curl': 'اسکاٹ بینچ پر ای زی بار کرل',
+  'catalog.equipment.preacher-curl-bench': 'اسکاٹ بائسپس بینچ',
   'catalog.exercise.machine-lateral-raise': 'بیٹھ کر مشین پر لیٹرل ریز',
   'catalog.equipment.lateral-raise-machine': 'لیٹرل ریز کی مشین',
   'catalog.exercise.flat-dumbbell-fly': 'فلیٹ بینچ پر ڈمبل فلائی',

@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'ez-bar-preacher-curl': {
+    scope: 'Curl au pupitre avec barre EZ',
+    setup: [
+      'Règle le siège pour que les deux bras reposent sur le coussin. Saisis les parties obliques symétriques de la barre EZ par-dessous, poignets droits.',
+    ],
+    movement: [
+      'Fléchis les coudes sans décoller les bras ni balancer le buste. Arrête-toi avant que les épaules ne partent en avant.',
+    ],
+    checks: [
+      'Redescends avec contrôle, presque jusqu’à tendre les bras, sans forcer les coudes.',
+    ],
+    mistakes: ['Garde les poignets stables.'],
+  },
   'machine-lateral-raise': {
     scope: 'Élévations latérales assis à la machine',
     setup: [

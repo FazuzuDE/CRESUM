@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'ez-bar-preacher-curl': [
+      'згинання з ез грифом на лаві скотта',
+      'біцепс на лаві скотта ez',
+      'підйом ez грифа на біцепс на лаві скотта',
+      'згинань з ez грифом на лаві скотта',
+      'згинання з вигнутим грифом на лаві скотта',
+    ],
     'machine-lateral-raise': [
       'підйом рук убік у тренажері',
       'розведення рук у тренажері для плечей',
@@ -264,6 +271,11 @@ export default {
     ],
   },
   equipment: {
+    'preacher-curl-bench': [
+      'згинання з ез грифом на лаві скотта',
+      'біцепс на лаві скотта ez',
+      'підйом ez грифа на біцепс на лаві скотта',
+    ],
     'lateral-raise-machine': [
       'підйом рук убік у тренажері',
       'розведення рук у тренажері для плечей',

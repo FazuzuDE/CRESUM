@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.ez-bar-preacher-curl': 'Curl no banco Scott com barra EZ',
+  'catalog.equipment.preacher-curl-bench': 'Banco Scott',
   'catalog.exercise.machine-lateral-raise':
     'Elevações laterais sentado na máquina',
   'catalog.equipment.lateral-raise-machine': 'Máquina de elevações laterais',

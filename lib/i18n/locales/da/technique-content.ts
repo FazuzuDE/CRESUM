@@ -1,4 +1,12 @@
 export default {
+  'guide.ez-bar-preacher-curl.scope': 'Scott curl med EZ-stang',
+  'guide.ez-bar-preacher-curl.setup.0':
+    'Justér sædet, så begge overarme hviler helt på puden. Tag underhåndsgreb om de tilsvarende skrå stykker på stangen og hold håndleddene lige.',
+  'guide.ez-bar-preacher-curl.movement.0':
+    'Bøj albuerne jævnt uden at løfte overarmene eller gynge. Stop, før skuldrene bevæger sig frem.',
+  'guide.ez-bar-preacher-curl.checks.0':
+    'Sænk stangen kontrolleret til næsten strakte albuer uden at presse dem.',
+  'guide.ez-bar-preacher-curl.mistakes.0': 'Hold håndleddene stabile.',
   'guide.machine-lateral-raise.scope': 'Siddende sideløft i maskine',
   'guide.machine-lateral-raise.setup.0':
     'Indstil sædet, så skuldrene er på højde med maskinens drejepunkter. Sid oprejst med fødderne i gulvet og ydersiden af underarmene mod puderne tæt ved albuerne.',

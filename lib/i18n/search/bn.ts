@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'ez-bar-preacher-curl': [
+      'ইজেড প্রিচার কার্ল',
+      'স্কট কার্ল ইজেড বার',
+      'ইজেড বারে প্রিচার কার্ল',
+      'বাঁকা বার স্কট কার্ল',
+      'স্কট বেঞ্চে ইজেড বার কার্লস',
+    ],
     'machine-lateral-raise': [
       'মেশিন ল্যাটারাল রেইজ',
       'ল্যাটারাল রেইজ মেশিন',
@@ -317,6 +324,11 @@ export default {
     ],
   },
   equipment: {
+    'preacher-curl-bench': [
+      'ইজেড প্রিচার কার্ল',
+      'স্কট কার্ল ইজেড বার',
+      'ইজেড বারে প্রিচার কার্ল',
+    ],
     'lateral-raise-machine': [
       'মেশিন ল্যাটারাল রেইজ',
       'ল্যাটারাল রেইজ মেশিন',

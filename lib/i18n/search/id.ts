@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'ez-bar-preacher-curl': [
+      'curl preacher pakai EZ bar',
+      'Scott curl dengan EZ bar',
+      'curl bangku Scott EZ',
+      'preacher curls EZ bar',
+      'curl bar bengkok bangku Scott',
+    ],
     'machine-lateral-raise': [
       'mesin lateral raise',
       'lateral raise mesin',
@@ -222,6 +229,11 @@ export default {
     ],
   },
   equipment: {
+    'preacher-curl-bench': [
+      'curl preacher pakai EZ bar',
+      'Scott curl dengan EZ bar',
+      'curl bangku Scott EZ',
+    ],
     'lateral-raise-machine': [
       'mesin lateral raise',
       'lateral raise mesin',

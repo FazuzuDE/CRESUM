@@ -1,4 +1,12 @@
 export default {
+  'guide.ez-bar-preacher-curl.scope': 'Cuốn tay với thanh EZ trên ghế Scott',
+  'guide.ez-bar-preacher-curl.setup.0':
+    'Chỉnh ghế để hai cánh tay trên tựa hết lên đệm. Nắm hai đoạn nghiêng đối xứng của thanh từ dưới, giữ cổ tay thẳng.',
+  'guide.ez-bar-preacher-curl.movement.0':
+    'Gập khuỷu từ từ, không nhấc cánh tay khỏi đệm hay đung đưa người. Dừng trước khi vai nhô ra trước.',
+  'guide.ez-bar-preacher-curl.checks.0':
+    'Hạ thanh có kiểm soát tới khi khuỷu gần thẳng, không ép duỗi.',
+  'guide.ez-bar-preacher-curl.mistakes.0': 'Giữ cổ tay ổn định.',
   'guide.machine-lateral-raise.scope': 'Ngồi nâng tay sang ngang bằng máy',
   'guide.machine-lateral-raise.setup.0':
     'Chỉnh ghế để khớp vai ngang trục xoay của máy. Ngồi thẳng, đặt chân chắc và tựa mặt ngoài cẳng tay gần khuỷu vào đệm.',

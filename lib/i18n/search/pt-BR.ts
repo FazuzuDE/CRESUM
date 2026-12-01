@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'ez-bar-preacher-curl': [
+      'roscas Scott barra W',
+      'rosca Scott com barra EZ',
+      'rosca no banco Scott barra W',
+      'rosca biceps Scott barra curvada',
+      'rosca pregador com barra W',
+    ],
     'machine-lateral-raise': [
       'elevações laterais na máquina',
       'elevação lateral aparelho',
@@ -180,6 +187,11 @@ export default {
     ],
   },
   equipment: {
+    'preacher-curl-bench': [
+      'roscas Scott barra W',
+      'rosca Scott com barra EZ',
+      'rosca no banco Scott barra W',
+    ],
     'lateral-raise-machine': [
       'elevações laterais na máquina',
       'elevação lateral aparelho',

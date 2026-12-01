@@ -1,4 +1,12 @@
 export default {
+  'guide.ez-bar-preacher-curl.scope': 'Preacher Curl dengan EZ Bar',
+  'guide.ez-bar-preacher-curl.setup.0':
+    'Atur kursi agar kedua lengan atas bertumpu penuh pada bantalan. Genggam bagian miring yang setara dari bawah dan jaga pergelangan tetap lurus.',
+  'guide.ez-bar-preacher-curl.movement.0':
+    'Tekuk siku dengan halus tanpa mengangkat lengan atas atau mengayun. Berhenti sebelum bahu bergerak ke depan.',
+  'guide.ez-bar-preacher-curl.checks.0':
+    'Turunkan bar dengan terkendali sampai siku hampir lurus tanpa memaksanya.',
+  'guide.ez-bar-preacher-curl.mistakes.0': 'Jaga pergelangan tetap stabil.',
   'guide.machine-lateral-raise.scope': 'Lateral Raise Duduk dengan Mesin',
   'guide.machine-lateral-raise.setup.0':
     'Atur kursi agar bahu sejajar dengan poros mesin. Duduk tegak, pijakkan kaki dan tempelkan sisi luar lengan bawah di dekat siku pada bantalan.',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.ez-bar-preacher-curl': 'ஸ்காட் பெஞ்சில் ஈஸி பார் கர்ல்',
+  'catalog.equipment.preacher-curl-bench': 'ஸ்காட் பிரீச்சர் பெஞ்ச்',
   'catalog.exercise.machine-lateral-raise': 'அமர்ந்த நிலை மெஷின் லேட்டரல் ரேஸ்',
   'catalog.equipment.lateral-raise-machine': 'லேட்டரல் ரேஸ் இயந்திரம்',
   'catalog.exercise.flat-dumbbell-fly': 'சம பெஞ்சில் டம்பல் ஃப்ளை',

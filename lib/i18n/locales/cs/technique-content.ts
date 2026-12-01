@@ -1,4 +1,13 @@
 export default {
+  'guide.ez-bar-preacher-curl.scope':
+    'Bicepsový zdvih s EZ osou na Scottově lavici',
+  'guide.ez-bar-preacher-curl.setup.0':
+    'Nastav sedadlo tak, aby obě nadloktí celá ležela na podložce. Uchop zespodu stejné šikmé části činky EZ a drž zápěstí rovně.',
+  'guide.ez-bar-preacher-curl.movement.0':
+    'Plynule pokrč lokty bez odlepování nadloktí a houpání trupem. Zastav se, než se ramena posunou vpřed.',
+  'guide.ez-bar-preacher-curl.checks.0':
+    'Spusť osu pod kontrolou skoro do natažení loktů, bez přepínání.',
+  'guide.ez-bar-preacher-curl.mistakes.0': 'Drž zápěstí stabilní.',
   'guide.machine-lateral-raise.scope': 'Upažování vsedě na stroji',
   'guide.machine-lateral-raise.setup.0':
     'Nastav sedadlo tak, aby ramenní klouby byly v úrovni os stroje. Seď vzpřímeně, opři chodidla o zem a vnější stranu předloktí u loktů o podložky.',

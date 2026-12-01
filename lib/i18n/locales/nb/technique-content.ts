@@ -1,4 +1,12 @@
 export default {
+  'guide.ez-bar-preacher-curl.scope': 'Scottcurl med EZ-stang',
+  'guide.ez-bar-preacher-curl.setup.0':
+    'Still inn setet så begge overarmene ligger helt på puten. Ta underhåndsgrep om de tilsvarende skrå partiene på stanga med rette håndledd.',
+  'guide.ez-bar-preacher-curl.movement.0':
+    'Bøy albuene kontrollert uten å løfte overarmene eller svinge. Stopp før skuldrene trekkes frem.',
+  'guide.ez-bar-preacher-curl.checks.0':
+    'Senk stanga kontrollert til albuene nesten er rette, uten å presse dem.',
+  'guide.ez-bar-preacher-curl.mistakes.0': 'Hold håndleddene stabile.',
   'guide.machine-lateral-raise.scope': 'Sittende sidehev i maskin',
   'guide.machine-lateral-raise.setup.0':
     'Still inn setet slik at skuldrene er på høyde med dreieaksene. Sitt oppreist med føttene i gulvet, og støtt utsiden av underarmene nær albuene mot putene.',

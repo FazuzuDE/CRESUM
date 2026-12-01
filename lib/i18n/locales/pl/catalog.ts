@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.ez-bar-preacher-curl':
+    'Uginanie ramion ze sztangą łamaną na modlitewniku',
+  'catalog.equipment.preacher-curl-bench': 'Modlitewnik do bicepsa',
   'catalog.exercise.machine-lateral-raise':
     'Unoszenie ramion bokiem siedząc na maszynie',
   'catalog.equipment.lateral-raise-machine':

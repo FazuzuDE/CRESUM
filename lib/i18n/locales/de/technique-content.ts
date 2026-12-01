@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'ez-bar-preacher-curl': {
+    scope: 'Scottcurls mit der SZ-Stange',
+    setup: [
+      'Stell den Sitz so ein, dass beide Oberarme vollständig auf dem Polster liegen. Greif die passenden Schrägen der SZ-Stange im Untergriff und halte die Handgelenke gerade.',
+    ],
+    movement: [
+      'Beuge die Ellenbogen gleichmäßig, ohne die Oberarme abzuheben oder Schwung zu holen. Stoppe, bevor die Schultern nach vorn wandern.',
+    ],
+    checks: [
+      'Senk die Stange kontrolliert bis fast zur Streckung, ohne die Ellenbogen zu überstrecken.',
+    ],
+    mistakes: ['Halte die Handgelenke stabil.'],
+  },
   'machine-lateral-raise': {
     scope: 'Seitheben sitzend an der Maschine',
     setup: [

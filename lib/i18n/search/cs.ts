@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'ez-bar-preacher-curl': [
+      'zdvihy EZ na Scottově lavici',
+      'Scottovy zdvihy s EZ',
+      'preacher curl s EZ osou',
+      'biceps na Scottově lavici s EZ',
+      'Scott s lomenou osou',
+    ],
     'machine-lateral-raise': [
       'upažování na stroji',
       'upažky na stroji',
@@ -231,6 +238,11 @@ export default {
     ],
   },
   equipment: {
+    'preacher-curl-bench': [
+      'zdvihy EZ na Scottově lavici',
+      'Scottovy zdvihy s EZ',
+      'preacher curl s EZ osou',
+    ],
     'lateral-raise-machine': [
       'upažování na stroji',
       'upažky na stroji',

@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'ez-bar-preacher-curl': [
+      'تمرين بايسبس سكوت ببار EZ',
+      'كيرل سكوت ببار متعرج',
+      'بريشر كيرل ببار EZ',
+      'ثني الذراعين ببار متعرج على مقعد سكوت',
+      'تمرين سكوت بار زجزاج',
+    ],
     'machine-lateral-raise': [
       'رفرفة جانبية على الجهاز',
       'جهاز الرفع الجانبي',
@@ -302,6 +309,11 @@ export default {
     ],
   },
   equipment: {
+    'preacher-curl-bench': [
+      'تمرين بايسبس سكوت ببار EZ',
+      'كيرل سكوت ببار متعرج',
+      'بريشر كيرل ببار EZ',
+    ],
     'lateral-raise-machine': [
       'رفرفة جانبية على الجهاز',
       'جهاز الرفع الجانبي',

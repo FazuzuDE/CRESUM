@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.ez-bar-preacher-curl': 'స్కాట్ బెంచ్‌పై ఈజెడ్ బార్ కర్ల్',
+  'catalog.equipment.preacher-curl-bench': 'స్కాట్ ప్రీచర్ బెంచ్',
   'catalog.exercise.machine-lateral-raise': 'కూర్చుని మెషీన్ లాటరల్ రైజ్',
   'catalog.equipment.lateral-raise-machine': 'లాటరల్ రైజ్ యంత్రం',
   'catalog.exercise.flat-dumbbell-fly': 'ఫ్లాట్ బెంచ్ డంబెల్ ఫ్లై',

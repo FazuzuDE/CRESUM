@@ -210,3 +210,14 @@ anterior deltoid assistance; it does not invent a separate deep rotator mask
 or portray the full trapezius as a primary mover.
 
 Equipment reference: [Hammer Strength Select Lateral Raise](https://www.lifefitness.com/en-us/catalog/strength-training/selectorized/hammer-strength-select-lateral-raise).
+
+## Seated EZ-bar preacher curl
+
+Forearms move while both upper arms stay supported by the angled pad.
+Use matching grips on the cambered bar, steady wrists and a controlled
+lowering path. Do not force elbow hyperextension or lift the upper arms.
+The exercise is distinct from the standing EZ-bar curl. The existing map
+shows biceps as primary and visible forearm assistance; it does not draw
+an unvalidated deep brachialis partition.
+
+Reference: [ACE Building Better Biceps](https://www.acefitness.org/resources/pros/expert-articles/9033/building-better-biceps-evidence-based-exercises-for-strength-and-function/).

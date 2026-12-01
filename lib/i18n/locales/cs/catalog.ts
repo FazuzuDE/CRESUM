@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.ez-bar-preacher-curl':
+    'Bicepsový zdvih s EZ osou na Scottově lavici',
+  'catalog.equipment.preacher-curl-bench': 'Scottova lavice',
   'catalog.exercise.machine-lateral-raise': 'Upažování vsedě na stroji',
   'catalog.equipment.lateral-raise-machine': 'Stroj na upažování',
   'catalog.exercise.flat-dumbbell-fly':

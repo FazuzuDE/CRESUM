@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'ez-bar-preacher-curl': [
+      '이지바 프리쳐 컬',
+      '이지바 스캇 컬',
+      'EZ바 프리처 컬',
+      '프리처 벤치 이지바 컬',
+      '이지바 스콧 컬',
+    ],
     'machine-lateral-raise': [
       '머신 래터럴 레이즈',
       '레터럴 레이즈 머신',
@@ -183,6 +190,11 @@ export default {
     ],
   },
   equipment: {
+    'preacher-curl-bench': [
+      '이지바 프리쳐 컬',
+      '이지바 스캇 컬',
+      'EZ바 프리처 컬',
+    ],
     'lateral-raise-machine': [
       '머신 래터럴 레이즈',
       '레터럴 레이즈 머신',

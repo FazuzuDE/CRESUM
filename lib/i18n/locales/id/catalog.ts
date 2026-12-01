@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.ez-bar-preacher-curl': 'Preacher Curl dengan EZ Bar',
+  'catalog.equipment.preacher-curl-bench': 'Bangku preacher curl',
   'catalog.exercise.machine-lateral-raise': 'Lateral Raise Duduk dengan Mesin',
   'catalog.equipment.lateral-raise-machine': 'Mesin lateral raise',
   'catalog.exercise.flat-dumbbell-fly': 'Dumbbell Fly di Bangku Datar',

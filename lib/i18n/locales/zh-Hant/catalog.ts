@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.ez-bar-preacher-curl': '坐姿曲槓牧師凳彎舉',
+  'catalog.equipment.preacher-curl-bench': '牧師彎舉凳',
   'catalog.exercise.machine-lateral-raise': '坐姿器械側平舉',
   'catalog.equipment.lateral-raise-machine': '側平舉訓練機',
   'catalog.exercise.flat-dumbbell-fly': '平板啞鈴飛鳥',

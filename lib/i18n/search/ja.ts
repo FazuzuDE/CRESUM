@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'ez-bar-preacher-curl': [
+      'EZバープリーチャーカール',
+      'EZバーのスコットカール',
+      'プリーチャーベンチEZバーカール',
+      'EZバーでプリーチャーカール',
+      '曲がったバーのスコットカール',
+    ],
     'machine-lateral-raise': [
       'ラテラルレイズマシン',
       'マシンラテラルレイズ',
@@ -278,6 +285,11 @@ export default {
     ],
   },
   equipment: {
+    'preacher-curl-bench': [
+      'EZバープリーチャーカール',
+      'EZバーのスコットカール',
+      'プリーチャーベンチEZバーカール',
+    ],
     'lateral-raise-machine': [
       'ラテラルレイズマシン',
       'マシンラテラルレイズ',

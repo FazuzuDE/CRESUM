@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'ez-bar-preacher-curl': [
+      'cuốn tay ghế Scott thanh EZ',
+      'curl ghế Scott với thanh EZ',
+      'preacher curl thanh EZ',
+      'cuốn tạ đòn EZ ghế Scott',
+      'cuốn tay ghế Scott thanh đòn cong',
+    ],
     'machine-lateral-raise': [
       'máy lateral raise',
       'ngồi nâng vai ngang bằng máy',
@@ -347,6 +354,11 @@ export default {
     ],
   },
   equipment: {
+    'preacher-curl-bench': [
+      'cuốn tay ghế Scott thanh EZ',
+      'curl ghế Scott với thanh EZ',
+      'preacher curl thanh EZ',
+    ],
     'lateral-raise-machine': [
       'máy lateral raise',
       'ngồi nâng vai ngang bằng máy',
