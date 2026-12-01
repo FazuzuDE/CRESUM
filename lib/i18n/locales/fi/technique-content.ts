@@ -1,4 +1,13 @@
 export default {
+  'guide.glute-ham-raise.scope': 'Takareisinousu GHD-laitteessa',
+  'guide.glute-ham-raise.setup.0':
+    'Paina jalat jalkalevyä vasten ja tue ne rullien väliin. Tue reisien alaosa pehmusteeseen polvien lähelle.',
+  'guide.glute-ham-raise.movement.0':
+    'Paina lähes vaaka-asennosta jalkalevyä vasten ja koukista polvia, jotta vartalo nousee. Pidä lonkat ojennettuina ja laskeudu hitaasti.',
+  'guide.glute-ham-raise.checks.0':
+    'Hengitä ulos noustessa ja sisään laskeutuessa.',
+  'guide.glute-ham-raise.mistakes.0':
+    'Älä heilauta vartaloa, taita lonkkia tai notkista alaselkää.',
   'guide.standing-leg-curl.scope': 'Seisten tehtävä reidenkoukistus',
   'guide.standing-leg-curl.setup.0':
     'Kohdista työskentelevä polvi laitteen nivelakseliin. Aseta rulla säären taakse hieman nilkan yläpuolelle, tue reisi pehmusteeseen ja tartu kahvoihin.',

@@ -1,4 +1,12 @@
 export default {
+  'guide.glute-ham-raise.scope': 'GHD 屈膝挺身',
+  'guide.glute-ham-raise.setup.0':
+    '双脚抵住脚板，固定在滚垫之间。将靠近膝盖的大腿下部放在垫上。',
+  'guide.glute-ham-raise.movement.0':
+    '从身体近乎水平的位置开始，踩稳脚板并屈膝抬起躯干。保持髋部伸展，缓慢回落。',
+  'guide.glute-ham-raise.checks.0': '起身时呼气，回落时吸气。',
+  'guide.glute-ham-raise.mistakes.0':
+    '不要借摆动发力、折髋代偿或过度反弓下背。',
   'guide.standing-leg-curl.scope': '站姿腿弯举',
   'guide.standing-leg-curl.setup.0':
     '使训练侧膝关节与器械转轴对齐。将滚垫置于小腿后方、脚踝略上方，大腿靠稳垫子并握住把手。',

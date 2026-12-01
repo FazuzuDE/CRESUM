@@ -153,6 +153,21 @@ export const techniqueCatalog = {
     ],
     sources: ['body-masters-standing-leg-curl-manual'],
   },
+  'glute-ham-raise': {
+    revision: 1,
+    scope: 'Glute-ham raise on a GHD',
+    setup: [
+      'Brace your feet against the footplate and secure them between the rollers. Support your lower thighs on the pad near the knees.',
+    ],
+    movement: [
+      'From nearly horizontal, press into the footplate and bend your knees to raise your torso. Keep your hips extended and lower slowly.',
+    ],
+    checks: ['Exhale as you rise; inhale as you lower.'],
+    mistakes: [
+      'Do not swing, bend at the hips to cheat, or arch your lower back.',
+    ],
+    sources: ['nsca-glute-ham-raise-technique'],
+  },
   'stair-climbing': {
     revision: 1,
     scope: 'Stair Climbing Machine',

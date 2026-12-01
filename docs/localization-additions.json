@@ -3458,5 +3458,101 @@
     "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'body-masters-standing-leg-curl-manual'/ObjectLiteralExpression",
     "kind": "bibliography",
     "reason": "Original manufacturer citation title or publisher."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 591,
+    "text": "Glute-ham raise on a GHD",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 595,
+    "text": "glute-ham-developer",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable exercise, equipment, artwork or source identifier."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 38,
+    "text": "Glute-ham developer (GHD)",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 158,
+    "text": "Glute-ham raise on a GHD",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'glute-ham-raise'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 160,
+    "text": "Brace your feet against the footplate and secure them between the rollers. Support your lower thighs on the pad near the knees.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'glute-ham-raise'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 163,
+    "text": "From nearly horizontal, press into the footplate and bend your knees to raise your torso. Keep your hips extended and lower slowly.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'glute-ham-raise'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 165,
+    "text": "Exhale as you rise; inhale as you lower.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'glute-ham-raise'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 167,
+    "text": "Do not swing, bend at the hips to cheat, or arch your lower back.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'glute-ham-raise'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 169,
+    "text": "nsca-glute-ham-raise-technique",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'glute-ham-raise'",
+    "kind": "internal",
+    "reason": "Stable exercise, equipment, artwork or source identifier."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 3,
+    "text": "National Strength and Conditioning Association",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'nsca-glute-ham-raise-technique'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original professional-source title or publisher."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 4,
+    "text": "Glute Ham Raise",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'nsca-glute-ham-raise-technique'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original professional-source title or publisher."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 61,
+    "text": "glute-ham-developer",
+    "context": "StringLiteral/ArrayLiteralExpression/ReturnStatement/IfStatement/Block",
+    "kind": "internal",
+    "reason": "Stable exercise, equipment, artwork or source identifier."
   }
 ]

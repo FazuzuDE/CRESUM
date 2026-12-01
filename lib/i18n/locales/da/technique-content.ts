@@ -1,4 +1,12 @@
 export default {
+  'guide.glute-ham-raise.scope': 'Glute-ham raise på GHD',
+  'guide.glute-ham-raise.setup.0':
+    'Pres fødderne mod fodpladen, og fastgør dem mellem rullerne. Støt den nederste del af lårene på puden tæt på knæene.',
+  'guide.glute-ham-raise.movement.0':
+    'Fra næsten vandret position presses fødderne mod pladen, mens knæene bøjes, så overkroppen løftes. Hold hofterne strakte, og sænk dig langsomt.',
+  'guide.glute-ham-raise.checks.0': 'Pust ud på vej op og ind på vej ned.',
+  'guide.glute-ham-raise.mistakes.0':
+    'Undgå at svinge, knække sammen i hoften eller svaje i lænden.',
   'guide.standing-leg-curl.scope': 'Stående lårcurl',
   'guide.standing-leg-curl.setup.0':
     'Få arbejdsknæet på linje med maskinens drejepunkt. Placér rullen bag underbenet lige over anklen, støt låret, og tag fat i håndtagene.',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.glute-ham-raise': 'Takareisinousu GHD-laitteessa',
+  'catalog.equipment.glute-ham-developer': 'GHD-penkki',
   'catalog.exercise.standing-leg-curl': 'Seisten tehtävä reidenkoukistus',
   'catalog.equipment.standing-leg-curl-machine':
     'Seisten tehtävän reidenkoukistuksen laite',

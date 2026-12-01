@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'glute-ham-raise': [
+      'グルートハムレイズ',
+      'GHR',
+      'GHDハムストリングカール',
+      'GHD膝曲げ',
+    ],
     'standing-leg-curl': [
       '立位レッグカール',
       '立って片脚レッグカール',
@@ -344,6 +350,7 @@ export default {
     ],
   },
   equipment: {
+    'glute-ham-developer': ['GHDベンチ', 'グルートハムマシン'],
     'standing-leg-curl-machine': [
       'スタンディングレッグカールマシン',
       '立位レッグカール台',

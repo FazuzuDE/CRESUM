@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.glute-ham-raise': 'GHD’de kalça ve arka bacak kaldırışı',
+  'catalog.equipment.glute-ham-developer': 'GHD sehpası',
   'catalog.exercise.standing-leg-curl': 'Ayakta bacak bükme',
   'catalog.equipment.standing-leg-curl-machine': 'Ayakta bacak bükme makinesi',
   'catalog.exercise.vertical-leg-press': 'Dikey bacak presi',

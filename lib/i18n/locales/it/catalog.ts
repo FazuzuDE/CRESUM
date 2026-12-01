@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.glute-ham-raise': 'Glute-ham raise alla GHD',
+  'catalog.equipment.glute-ham-developer': 'Panca glute-ham developer (GHD)',
   'catalog.exercise.standing-leg-curl': 'Leg curl in piedi',
   'catalog.equipment.standing-leg-curl-machine': 'Macchina leg curl in piedi',
   'catalog.exercise.vertical-leg-press': 'Leg press verticale',

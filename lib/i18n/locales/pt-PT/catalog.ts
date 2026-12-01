@@ -1,4 +1,8 @@
 export default {
+  'catalog.exercise.glute-ham-raise':
+    'Elevação de glúteos e isquiotibiais no GHD',
+  'catalog.equipment.glute-ham-developer':
+    'Banco de glúteos e isquiotibiais (GHD)',
   'catalog.exercise.standing-leg-curl': 'Flexão de perna em pé',
   'catalog.equipment.standing-leg-curl-machine':
     'Máquina de flexão de perna em pé',

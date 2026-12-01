@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.glute-ham-raise': 'Nâng thân gập gối trên ghế GHD',
+  'catalog.equipment.glute-ham-developer': 'Ghế tập GHD',
   'catalog.exercise.standing-leg-curl': 'Gập chân đứng trên máy',
   'catalog.equipment.standing-leg-curl-machine': 'Máy gập chân đứng',
   'catalog.exercise.vertical-leg-press': 'Đạp đùi thẳng đứng',

@@ -1,4 +1,12 @@
 export default {
+  'guide.glute-ham-raise.scope': 'Elevação de glúteos e isquiotibiais no GHD',
+  'guide.glute-ham-raise.setup.0':
+    'Apoia os pés na plataforma e fixa-os entre os rolos. Apoia a parte inferior das coxas na almofada, junto aos joelhos.',
+  'guide.glute-ham-raise.movement.0':
+    'Da posição quase horizontal, pressiona a plataforma e flete os joelhos para erguer o tronco. Mantém as ancas em extensão e baixa lentamente.',
+  'guide.glute-ham-raise.checks.0': 'Expira na subida e inspira na descida.',
+  'guide.glute-ham-raise.mistakes.0':
+    'Não uses balanço, não fletas as ancas para te ajudar e não arqueies a zona lombar.',
   'guide.standing-leg-curl.scope': 'Flexão de perna em pé',
   'guide.standing-leg-curl.setup.0':
     'Alinha o joelho de trabalho com o eixo da máquina. Coloca o rolo atrás da perna, logo acima do tornozelo, apoia a coxa e agarra as pegas.',

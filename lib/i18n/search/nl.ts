@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'glute-ham-raise': [
+      'GHD-hamstringcurl',
+      'Glute ham raise',
+      'GHR',
+      'Kniebuiging op GHD',
+    ],
     'standing-leg-curl': [
       'staande hamstringcurl',
       'staande eenbenige leg curl',
@@ -335,6 +341,7 @@ export default {
     ],
   },
   equipment: {
+    'glute-ham-developer': ['GHD-bank', 'Glute-ham-bank'],
     'standing-leg-curl-machine': [
       'staande hamstringcurlmachine',
       'toestel voor staande leg curls',

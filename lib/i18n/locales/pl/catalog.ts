@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.glute-ham-raise':
+    'Unoszenie tułowia na GHD z ugięciem kolan',
+  'catalog.equipment.glute-ham-developer': 'Ławka GHD',
   'catalog.exercise.standing-leg-curl': 'Uginanie nogi stojąc',
   'catalog.equipment.standing-leg-curl-machine':
     'Maszyna do uginania nóg stojąc',

@@ -1,4 +1,13 @@
 export default {
+  'guide.glute-ham-raise.scope': 'Glute-ham raise di GHD',
+  'guide.glute-ham-raise.setup.0':
+    'Tekan telapak kaki ke pelat dan jepit kaki di antara rol. Sangga bagian bawah paha dekat lutut pada bantalan.',
+  'guide.glute-ham-raise.movement.0':
+    'Dari posisi hampir mendatar, tekan pelat dan tekuk lutut untuk mengangkat badan. Pertahankan ekstensi pinggul dan turun perlahan.',
+  'guide.glute-ham-raise.checks.0':
+    'Buang napas saat naik dan tarik napas saat turun.',
+  'guide.glute-ham-raise.mistakes.0':
+    'Jangan mengayun, menekuk pinggul untuk membantu, atau melengkungkan punggung bawah.',
   'guide.standing-leg-curl.scope': 'Leg curl berdiri',
   'guide.standing-leg-curl.setup.0':
     'Sejajarkan lutut kaki yang dilatih dengan poros mesin. Atur rol di belakang betis, tepat di atas pergelangan kaki, sandarkan paha, dan pegang gagang.',

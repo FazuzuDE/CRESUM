@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.glute-ham-raise': 'GHD पर ग्लूट-हैम रेज़',
+  'catalog.equipment.glute-ham-developer': 'ग्लूट-हैम डेवलपर (GHD)',
   'catalog.exercise.standing-leg-curl': 'खड़े होकर लेग कर्ल',
   'catalog.equipment.standing-leg-curl-machine': 'स्टैंडिंग लेग कर्ल मशीन',
   'catalog.exercise.vertical-leg-press': 'वर्टिकल लेग प्रेस',

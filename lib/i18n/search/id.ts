@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'glute-ham-raise': [
+      'Glute ham raise',
+      'GHR',
+      'Tekuk lutut di GHD',
+      'Hamstring curl di GHD',
+    ],
     'standing-leg-curl': [
       'standing leg curl',
       'leg curl satu kaki berdiri',
@@ -288,6 +294,7 @@ export default {
     ],
   },
   equipment: {
+    'glute-ham-developer': ['Bangku GHD', 'Alat GHD'],
     'standing-leg-curl-machine': [
       'mesin standing leg curl',
       'alat leg curl berdiri',

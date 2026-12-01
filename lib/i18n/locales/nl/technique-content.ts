@@ -1,4 +1,13 @@
 export default {
+  'guide.glute-ham-raise.scope': 'Glute-ham raise op de GHD',
+  'guide.glute-ham-raise.setup.0':
+    'Duw je voeten tegen de voetplaat en zet ze vast tussen de rollen. Laat de onderkant van je bovenbenen vlak bij de knieën op het kussen rusten.',
+  'guide.glute-ham-raise.movement.0':
+    'Duw vanuit bijna horizontaal tegen de voetplaat en buig de knieën om je romp op te tillen. Houd je heupen gestrekt en zak langzaam terug.',
+  'guide.glute-ham-raise.checks.0':
+    'Adem uit tijdens het opkomen en in tijdens het zakken.',
+  'guide.glute-ham-raise.mistakes.0':
+    'Gebruik geen zwaai, buig je heupen niet om vaart te maken en trek je onderrug niet hol.',
   'guide.standing-leg-curl.scope': 'Staande leg curl',
   'guide.standing-leg-curl.setup.0':
     'Lijn je werkende knie uit met het draaipunt van het toestel. Stel de rol achter je onderbeen af, net boven je enkel, steun met je bovenbeen en pak de handgrepen vast.',

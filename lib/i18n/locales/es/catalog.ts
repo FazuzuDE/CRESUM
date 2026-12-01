@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.glute-ham-raise': 'Elevación glúteo-femoral en GHD',
+  'catalog.equipment.glute-ham-developer': 'Banco glúteo-femoral (GHD)',
   'catalog.exercise.standing-leg-curl': 'Curl femoral de pie',
   'catalog.equipment.standing-leg-curl-machine':
     'Máquina de curl femoral de pie',

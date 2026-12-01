@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'glute-ham-raise': [
+      'குளூட் ஹாம் ரெய்ஸ்',
+      'GHR',
+      'GHD ஹாம்ஸ்ட்ரிங் கர்ல்',
+      'GHD முழங்கால் மடக்குதல்',
+    ],
     'standing-leg-curl': [
       'ஸ்டாண்டிங் லெக் கர்ல்',
       'நின்று ஒற்றைக் கால் கர்ல்',
@@ -276,6 +282,7 @@ export default {
     ],
   },
   equipment: {
+    'glute-ham-developer': ['GHD பெஞ்ச்', 'குளூட் ஹாம் கருவி'],
     'standing-leg-curl-machine': [
       'ஸ்டாண்டிங் லெக் கர்ல் இயந்திரம்',
       'நின்று ஹாம்ஸ்ட்ரிங் கர்ல் கருவி',

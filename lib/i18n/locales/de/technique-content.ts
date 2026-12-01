@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'glute-ham-raise': {
+    scope: 'Glute-Ham Raise am GHD',
+    setup: [
+      'Drücke die Füße gegen die Platte und fixiere sie zwischen den Polstern. Stütze die unteren Oberschenkel nahe den Knien auf dem Polster ab.',
+    ],
+    movement: [
+      'Drücke aus der fast waagerechten Position in die Platte und beuge die Knie, um den Oberkörper anzuheben. Halte die Hüfte gestreckt und senke dich langsam ab.',
+    ],
+    checks: ['Beim Hochkommen ausatmen, beim Absenken einatmen.'],
+    mistakes: [
+      'Vermeide Schwung, ein Einknicken in der Hüfte und ein Hohlkreuz.',
+    ],
+  },
   'standing-leg-curl': {
     scope: 'Stehender Beinbeuger',
     setup: [

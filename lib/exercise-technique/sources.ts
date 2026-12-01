@@ -1,4 +1,10 @@
 export const techniqueSources = {
+  'nsca-glute-ham-raise-technique': {
+    publisher: 'National Strength and Conditioning Association',
+    title: 'Glute Ham Raise',
+    url: 'https://www.nsca.com/education/articles/kinetic-select/glute-ham-raise/',
+    checkedOn: '2026-12-01',
+  },
   'body-masters-standing-leg-curl-manual': {
     publisher: 'Body Masters',
     title: 'Standing Leg Curl (S 110A) operator instructions',

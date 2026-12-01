@@ -1,4 +1,12 @@
 export default {
+  'guide.glute-ham-raise.scope': 'GHD 屈膝挺身',
+  'guide.glute-ham-raise.setup.0':
+    '雙腳抵住踏板，固定在滾墊之間。讓靠近膝蓋的大腿下緣靠在墊上。',
+  'guide.glute-ham-raise.movement.0':
+    '從身體接近水平的位置開始，踩穩踏板，屈膝抬起軀幹。維持髖部伸展，慢慢回落。',
+  'guide.glute-ham-raise.checks.0': '起身時吐氣，回落時吸氣。',
+  'guide.glute-ham-raise.mistakes.0':
+    '不要靠擺動借力、折髖代償或讓下背過度反弓。',
   'guide.standing-leg-curl.scope': '站姿腿彎舉',
   'guide.standing-leg-curl.setup.0':
     '將訓練側膝關節對準器材轉軸。把滾墊置於小腿後方、腳踝稍上方，大腿靠穩墊子並握住把手。',

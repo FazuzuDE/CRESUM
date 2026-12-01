@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.glute-ham-raise': 'Згинання ніг на GHD',
+  'catalog.equipment.glute-ham-developer': 'Тренажер GHD',
   'catalog.exercise.standing-leg-curl': 'Згинання ноги стоячи',
   'catalog.equipment.standing-leg-curl-machine':
     'Тренажер для згинання ноги стоячи',

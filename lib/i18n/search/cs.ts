@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'glute-ham-raise': [
+      'Glute ham raise',
+      'GHR',
+      'Zakopávání na GHD',
+      'Zdvih na GHD',
+    ],
     'standing-leg-curl': [
       'zakopávání jednonož ve stoje',
       'zakopávání ve stoje na stroji',
@@ -297,6 +303,7 @@ export default {
     ],
   },
   equipment: {
+    'glute-ham-developer': ['Lavice glute ham developer', 'Stroj GHD'],
     'standing-leg-curl-machine': [
       'stoj na zakopávání',
       'stojný leg curl stroj',

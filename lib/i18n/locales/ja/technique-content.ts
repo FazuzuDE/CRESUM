@@ -1,4 +1,12 @@
 export default {
+  'guide.glute-ham-raise.scope': 'GHDグルートハムレイズ',
+  'guide.glute-ham-raise.setup.0':
+    '足裏をプレートに当て、ローラーの間に足を固定します。膝に近い太ももの下部をパッドに載せます。',
+  'guide.glute-ham-raise.movement.0':
+    '体がほぼ水平の位置から、プレートを押して膝を曲げ、上体を起こします。股関節を伸ばしたままゆっくり戻します。',
+  'guide.glute-ham-raise.checks.0': '起こすときに吐き、下ろすときに吸います。',
+  'guide.glute-ham-raise.mistakes.0':
+    '反動を使ったり、股関節を曲げて勢いをつけたり、腰を反らしたりしないでください。',
   'guide.standing-leg-curl.scope': 'スタンディングレッグカール',
   'guide.standing-leg-curl.setup.0':
     '動かす脚の膝をマシンの回転軸に合わせる。ローラーを足首のすぐ上の脚の後ろに置き、太ももをパッドに当ててハンドルを握る。',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.glute-ham-raise': 'Glute-ham raise sur GHD',
+  'catalog.equipment.glute-ham-developer': 'Banc à ischio-jambiers (GHD)',
   'catalog.exercise.standing-leg-curl': 'Leg curl debout',
   'catalog.equipment.standing-leg-curl-machine': 'Machine de leg curl debout',
   'catalog.exercise.vertical-leg-press': 'Presse à cuisses verticale',

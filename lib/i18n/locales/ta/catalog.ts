@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.glute-ham-raise': 'GHD கருவியில் குளூட்-ஹாம் ரெய்ஸ்',
+  'catalog.equipment.glute-ham-developer': 'குளூட்-ஹாம் டெவலப்பர் (GHD)',
   'catalog.exercise.standing-leg-curl': 'நின்று செய்யும் லெக் கர்ல்',
   'catalog.equipment.standing-leg-curl-machine': 'நின்று செய்யும் லெக் கர்ல் இயந்திரம்',
   'catalog.exercise.vertical-leg-press': 'செங்குத்து லெக் பிரஸ்',

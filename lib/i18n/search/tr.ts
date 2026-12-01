@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'glute-ham-raise': [
+      'Glute ham raise',
+      'GHR',
+      'GHD diz bükme',
+      'GHD arka bacak kaldırışı',
+    ],
     'standing-leg-curl': [
       'ayakta leg curl',
       'ayakta tek bacak curl',
@@ -250,6 +256,7 @@ export default {
     'lying-barbell-triceps-extension': ['alna triceps', 'yatarak French press'],
   },
   equipment: {
+    'glute-ham-developer': ['Glute ham developer', 'GHD makinesi'],
     'standing-leg-curl-machine': [
       'ayakta leg curl makinesi',
       'ayakta arka bacak bükme makinesi',

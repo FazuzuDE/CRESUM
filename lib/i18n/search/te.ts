@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'glute-ham-raise': [
+      'గ్లూట్ హామ్ రైజ్',
+      'GHR',
+      'GHD హామ్‌స్ట్రింగ్ కర్ల్',
+      'GHDపై మోకాళ్లు వంచడం',
+    ],
     'standing-leg-curl': [
       'స్టాండింగ్ లెగ్ కర్ల్',
       'నిలబడి ఒక కాలితో లెగ్ కర్ల్',
@@ -462,6 +468,7 @@ export default {
     ],
   },
   equipment: {
+    'glute-ham-developer': ['GHD బెంచ్', 'గ్లూట్ హామ్ యంత్రం'],
     'standing-leg-curl-machine': [
       'స్టాండింగ్ లెగ్ కర్ల్ మెషీన్',
       'నిలబడి హామ్‌స్ట్రింగ్ కర్ల్ యంత్రం',

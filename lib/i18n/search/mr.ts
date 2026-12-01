@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'glute-ham-raise': [
+      'ग्लूट हॅम रेझ',
+      'GHR',
+      'GHD हॅमस्ट्रिंग कर्ल',
+      'GHD वर गुडघे वाकवणे',
+    ],
     'standing-leg-curl': [
       'स्टँडिंग लेग कर्ल',
       'उभे राहून एक पायाचा लेग कर्ल',
@@ -371,6 +377,7 @@ export default {
     ],
   },
   equipment: {
+    'glute-ham-developer': ['GHD बेंच', 'ग्लूट हॅम मशीन'],
     'standing-leg-curl-machine': [
       'उभे राहून लेग कर्लचे यंत्र',
       'स्टँडिंग हॅमस्ट्रिंग कर्ल मशीन',

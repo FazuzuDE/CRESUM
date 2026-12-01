@@ -1,4 +1,13 @@
 export default {
+  'guide.glute-ham-raise.scope': 'Zdvih trupu na GHD s pokrčením kolen',
+  'guide.glute-ham-raise.setup.0':
+    'Zapři chodidla o desku a zajisti je mezi válci. Opři spodní část stehen poblíž kolen o podložku.',
+  'guide.glute-ham-raise.movement.0':
+    'Z téměř vodorovné polohy zatlač do desky a pokrč kolena, aby se trup zvedl. Udržuj kyčle natažené a pomalu se spusť.',
+  'guide.glute-ham-raise.checks.0':
+    'Při zdvihu vydechuj, při spouštění se nadechuj.',
+  'guide.glute-ham-raise.mistakes.0':
+    'Nepomáhej si švihem, ohybem v kyčlích ani prohnutím beder.',
   'guide.standing-leg-curl.scope': 'Zakopávání ve stoje',
   'guide.standing-leg-curl.setup.0':
     'Srovnej koleno cvičící nohy s osou stroje. Nastav válec za bérec těsně nad kotník, opři stehno o podložku a drž madla.',

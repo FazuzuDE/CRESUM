@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'glute-ham-raise': [
+      'গ্লুট হ্যাম রেইজ',
+      'GHR',
+      'GHD হ্যামস্ট্রিং কার্ল',
+      'GHD-তে হাঁটু ভাঁজ',
+    ],
     'standing-leg-curl': [
       'স্ট্যান্ডিং লেগ কার্ল',
       'দাঁড়িয়ে এক পায়ে লেগ কার্ল',
@@ -383,6 +389,7 @@ export default {
     ],
   },
   equipment: {
+    'glute-ham-developer': ['GHD বেঞ্চ', 'গ্লুট হ্যাম মেশিন'],
     'standing-leg-curl-machine': [
       'স্ট্যান্ডিং লেগ কার্ল মেশিন',
       'দাঁড়িয়ে হ্যামস্ট্রিং কার্লের যন্ত্র',

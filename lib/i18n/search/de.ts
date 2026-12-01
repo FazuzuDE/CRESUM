@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'glute-ham-raise': [
+      'GHD-Beinbeugen',
+      'GHR',
+      'Glute Ham Raise',
+      'Beinbeugen am GHD',
+    ],
     'standing-leg-curl': [
       'Beincurl stehend',
       'einbeiniger Beinbeuger im Stehen',
@@ -257,6 +263,7 @@ export default {
     'lying-barbell-triceps-extension': ['Stirndrücken', 'French Press liegend'],
   },
   equipment: {
+    'glute-ham-developer': ['GHD-Bank', 'Glute-Ham-Bank'],
     'standing-leg-curl-machine': [
       'stehende Beinbeugermaschine',
       'Standing-Leg-Curl-Maschine',

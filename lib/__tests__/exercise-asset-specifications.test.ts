@@ -234,6 +234,7 @@ describe('exercise asset specifications', () => {
             'incline-barbell-bench-press',
             'vertical-leg-press',
             'standing-leg-curl',
+            'glute-ham-raise',
             'stair-climbing',
             'indoor-rowing',
             'treadmill-running',

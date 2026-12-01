@@ -1,4 +1,13 @@
 export default {
+  'guide.glute-ham-raise.scope': 'Glute-ham raise på GHD',
+  'guide.glute-ham-raise.setup.0':
+    'Pressa fötterna mot fotplattan och fixera dem mellan rullarna. Låt nedre delen av låren vila mot dynan nära knäna.',
+  'guide.glute-ham-raise.movement.0':
+    'Tryck mot fotplattan från nästan horisontellt läge och böj knäna för att lyfta bålen. Håll höfterna sträckta och sänk dig långsamt.',
+  'guide.glute-ham-raise.checks.0':
+    'Andas ut på vägen upp och in på vägen ned.',
+  'guide.glute-ham-raise.mistakes.0':
+    'Undvik sving, att vika dig i höfterna och att svanka.',
   'guide.standing-leg-curl.scope': 'Stående lårcurl',
   'guide.standing-leg-curl.setup.0':
     'Rikta det arbetande knät mot maskinens led. Ställ valsen bakom underbenet strax ovanför fotleden, stöd låret och håll i handtagen.',

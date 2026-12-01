@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.glute-ham-raise': 'GHD 屈膝挺身',
+  'catalog.equipment.glute-ham-developer': '臀腿訓練椅（GHD）',
   'catalog.exercise.standing-leg-curl': '站姿腿彎舉',
   'catalog.equipment.standing-leg-curl-machine': '站姿腿彎舉機',
   'catalog.exercise.vertical-leg-press': '垂直腿推',

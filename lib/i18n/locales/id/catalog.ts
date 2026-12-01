@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.glute-ham-raise': 'Glute-ham raise di GHD',
+  'catalog.equipment.glute-ham-developer': 'Bangku glute-ham developer (GHD)',
   'catalog.exercise.standing-leg-curl': 'Leg curl berdiri',
   'catalog.equipment.standing-leg-curl-machine': 'Mesin leg curl berdiri',
   'catalog.exercise.vertical-leg-press': 'Leg press vertikal',

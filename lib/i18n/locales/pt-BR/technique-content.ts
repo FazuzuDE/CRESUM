@@ -1,4 +1,12 @@
 export default {
+  'guide.glute-ham-raise.scope': 'Elevação de glúteos e posteriores no GHD',
+  'guide.glute-ham-raise.setup.0':
+    'Apoie os pés na plataforma e prenda-os entre os rolos. Apoie a parte inferior das coxas na almofada, perto dos joelhos.',
+  'guide.glute-ham-raise.movement.0':
+    'Da posição quase horizontal, pressione a plataforma e flexione os joelhos para erguer o tronco. Mantenha os quadris estendidos e desça devagar.',
+  'guide.glute-ham-raise.checks.0': 'Expire na subida e inspire na descida.',
+  'guide.glute-ham-raise.mistakes.0':
+    'Não use impulso, não dobre o quadril para ajudar e não arqueie a lombar.',
   'guide.standing-leg-curl.scope': 'Flexão de perna em pé',
   'guide.standing-leg-curl.setup.0':
     'Alinhe o joelho da perna que trabalha ao eixo da máquina. Posicione o rolo atrás da perna, logo acima do tornozelo, apoie a coxa e segure as alças.',

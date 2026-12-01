@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.glute-ham-raise': 'กลูตแฮมเรสบนเครื่อง GHD',
+  'catalog.equipment.glute-ham-developer': 'ม้านั่งฝึกก้นและต้นขาด้านหลัง GHD',
   'catalog.exercise.standing-leg-curl': 'เลกเคิร์ลท่ายืน',
   'catalog.equipment.standing-leg-curl-machine': 'เครื่องเลกเคิร์ลท่ายืน',
   'catalog.exercise.vertical-leg-press': 'เลกเพรสแนวตั้ง',

@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'glute-ham-raise': [
+      'Glute ham raise',
+      'GHR',
+      'Gập gối trên ghế GHD',
+      'Gập đùi sau trên ghế GHD',
+    ],
     'standing-leg-curl': [
       'standing leg curl',
       'gập gối đứng một chân',
@@ -413,6 +419,7 @@ export default {
     ],
   },
   equipment: {
+    'glute-ham-developer': ['Ghế glute ham developer', 'Máy tập GHD'],
     'standing-leg-curl-machine': ['máy leg curl đứng', 'máy cuốn đùi sau đứng'],
     'vertical-leg-press-machine': [
       'máy leg press thẳng đứng',

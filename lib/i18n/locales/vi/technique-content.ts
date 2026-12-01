@@ -1,4 +1,12 @@
 export default {
+  'guide.glute-ham-raise.scope': 'Nâng thân gập gối trên ghế GHD',
+  'guide.glute-ham-raise.setup.0':
+    'Tì bàn chân vào bàn đạp và giữ chân giữa hai con lăn. Tựa phần dưới đùi sát đầu gối lên đệm.',
+  'guide.glute-ham-raise.movement.0':
+    'Từ tư thế gần nằm ngang, đạp vào bàn đạp rồi gập gối để nâng thân. Giữ hông duỗi và hạ người từ từ.',
+  'guide.glute-ham-raise.checks.0': 'Thở ra khi nâng, hít vào khi hạ.',
+  'guide.glute-ham-raise.mistakes.0':
+    'Không vung người, gập hông để lấy đà hoặc ưỡn lưng dưới.',
   'guide.standing-leg-curl.scope': 'Gập chân đứng trên máy',
   'guide.standing-leg-curl.setup.0':
     'Căn đầu gối bên tập với trục quay của máy. Đặt con lăn sau cẳng chân ngay trên mắt cá, tựa đùi vào đệm và nắm tay cầm.',
