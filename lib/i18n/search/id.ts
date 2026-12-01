@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'stair-climbing': [
+      'mesin tangga',
+      'stair climber',
+      'stairmaster kardio',
+      'stepmill latihan',
+      'kardio naik tangga mesin',
+    ],
     'indoor-rowing': [
       'mesin dayung',
       'rowing machine',
@@ -271,6 +278,7 @@ export default {
     ],
   },
   equipment: {
+    'stair-climber': ['mesin tangga', 'stair climber', 'stairmaster kardio'],
     'rowing-machine': ['mesin dayung', 'rowing machine', 'dayung indoor'],
     'treadmill-machine': ['Treadmill lari'],
     'elliptical-cross-trainer': [

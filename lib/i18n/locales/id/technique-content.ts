@@ -1,4 +1,12 @@
 export default {
+  'guide.stair-climbing.scope': 'Naik Tangga dengan Mesin Kardio',
+  'guide.stair-climbing.setup.0':
+    'Pegang rel saat naik. Temukan tombol berhenti dan mulai dengan laju rendah.',
+  'guide.stair-climbing.movement.0':
+    'Jaga tubuh tegak dan letakkan sebanyak mungkin telapak pada anak tangga. Naiki satu per satu tanpa bertumpu pada rel.',
+  'guide.stair-climbing.checks.0':
+    'Tekan berhenti dan tunggu sampai anak tangga berhenti bergerak.',
+  'guide.stair-climbing.mistakes.0': 'Pegang rel saat turun.',
   'guide.indoor-rowing.scope': 'Mendayung dengan Mesin Kardio',
   'guide.indoor-rowing.setup.0':
     'Kencangkan tali kaki. Saat mulai, luruskan lengan, condong sedikit dari pinggul dan jaga tulang kering hampir tegak.',

@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'stair-climbing': [
+      'Treppensteiger',
+      'Treppentrainer',
+      'Stepper mit Treppe',
+      'Stairmaster Training',
+      'Training auf der Rolltreppe Fitness',
+    ],
     'indoor-rowing': [
       'Rudern Rudergerät',
       'Rudern am Ergometer',
@@ -240,6 +247,7 @@ export default {
     'lying-barbell-triceps-extension': ['Stirndrücken', 'French Press liegend'],
   },
   equipment: {
+    'stair-climber': ['Treppensteiger', 'Treppentrainer', 'Stepper mit Treppe'],
     'rowing-machine': [
       'Rudern Rudergerät',
       'Rudern am Ergometer',

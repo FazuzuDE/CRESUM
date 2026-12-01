@@ -1,5 +1,16 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'stair-climbing': {
+    scope: 'Training auf dem Treppensteiger',
+    setup: [
+      'Benutz beim Aufsteigen die Handläufe. Such die Stopptaste und starte mit niedriger Stufenfrequenz.',
+    ],
+    movement: [
+      'Bleib aufrecht und setz die Füße möglichst vollständig auf. Nimm eine Stufe nach der anderen, ohne dich auf die Handläufe zu lehnen.',
+    ],
+    checks: ['Drück Stopp und warte, bis die Stufen stillstehen.'],
+    mistakes: ['Halt dich beim Absteigen fest.'],
+  },
   'indoor-rowing': {
     scope: 'Rudern am Rudergerät',
     setup: [

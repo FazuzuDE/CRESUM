@@ -1,4 +1,12 @@
 export default {
+  'guide.stair-climbing.scope': 'Trappetrening på maskin',
+  'guide.stair-climbing.setup.0':
+    'Hold i rekkverket når du går på maskinen. Finn stoppknappen og start i rolig tempo.',
+  'guide.stair-climbing.movement.0':
+    'Hold kroppen oppreist og plasser mest mulig av foten på trinnet. Ta ett trinn om gangen uten å lene deg på rekkverket.',
+  'guide.stair-climbing.checks.0':
+    'Trykk stopp og vent til trinnene står stille.',
+  'guide.stair-climbing.mistakes.0': 'Hold i rekkverket når du går av.',
   'guide.indoor-rowing.scope': 'Roing på romaskin',
   'guide.indoor-rowing.setup.0':
     'Fest føttene med stroppene. I taket strekker du armene og lener deg litt fram fra hoftene, med leggene nesten loddrette.',

@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'stair-climbing': [
+      'ステアクライマー',
+      '階段マシン',
+      'ステアマスター',
+      'ステップミル',
+      '階段マシン有酸素',
+    ],
     'indoor-rowing': [
       'ローイングマシン',
       '室内ローイング',
@@ -327,6 +334,7 @@ export default {
     ],
   },
   equipment: {
+    'stair-climber': ['ステアクライマー', '階段マシン', 'ステアマスター'],
     'rowing-machine': [
       'ローイングマシン',
       '室内ローイング',

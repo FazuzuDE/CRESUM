@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.stair-climbing': '旋转楼梯机训练',
+  'catalog.equipment.stair-climber': '旋转台阶训练机',
   'catalog.exercise.indoor-rowing': '划船机训练',
   'catalog.equipment.rowing-machine': '划船机',
   'catalog.exercise.treadmill-running': '跑步机跑步',

@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'stair-climbing': [
+      'جهاز الدرج',
+      'جهاز صعود السلالم',
+      'تمرين السلم الدوار',
+      'ستير ماستر',
+      'كارديو الدرج',
+    ],
     'indoor-rowing': [
       'جهاز التجديف',
       'تجديف داخلي',
@@ -351,6 +358,7 @@ export default {
     ],
   },
   equipment: {
+    'stair-climber': ['جهاز الدرج', 'جهاز صعود السلالم', 'تمرين السلم الدوار'],
     'rowing-machine': ['جهاز التجديف', 'تجديف داخلي', 'تجديف على الإرغومتر'],
     'treadmill-machine': ['جهاز السير الكهربائي'],
     'elliptical-cross-trainer': ['جهاز بيضاوي', 'إليبتيكال', 'أوربتراك'],

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.stair-climbing': 'మెట్లు ఎక్కే యంత్రంపై వ్యాయామం',
+  'catalog.equipment.stair-climber': 'తిరిగే మెట్ల యంత్రం',
   'catalog.exercise.indoor-rowing': 'రోయింగ్ మెషీన్ వ్యాయామం',
   'catalog.equipment.rowing-machine': 'రోయింగ్ మెషీన్',
   'catalog.exercise.treadmill-running': 'ట్రెడ్‌మిల్‌పై పరుగు',

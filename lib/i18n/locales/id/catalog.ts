@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.stair-climbing': 'Naik Tangga dengan Mesin Kardio',
+  'catalog.equipment.stair-climber': 'Mesin tangga berputar',
   'catalog.exercise.indoor-rowing': 'Mendayung dengan Mesin Kardio',
   'catalog.equipment.rowing-machine': 'Mesin dayung',
   'catalog.exercise.treadmill-running': 'Lari di Treadmill',

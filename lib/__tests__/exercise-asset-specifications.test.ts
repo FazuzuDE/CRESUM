@@ -232,6 +232,7 @@ describe('exercise asset specifications', () => {
             'standing-dual-cable-reverse-fly',
             'hanging-straight-leg-raise',
             'incline-barbell-bench-press',
+            'stair-climbing',
             'indoor-rowing',
             'treadmill-running',
             'elliptical-trainer',

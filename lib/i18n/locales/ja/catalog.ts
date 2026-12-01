@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.stair-climbing': 'ステアクライマーで階段昇り',
+  'catalog.equipment.stair-climber': '回転階段式トレーナー',
   'catalog.exercise.indoor-rowing': 'ローイングマシンで漕ぐ',
   'catalog.equipment.rowing-machine': 'ローイングマシン',
   'catalog.exercise.treadmill-running': 'トレッドミルランニング',

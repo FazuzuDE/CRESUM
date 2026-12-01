@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.stair-climbing': 'Trappträning i trappmaskin',
+  'catalog.equipment.stair-climber': 'Maskin med roterande trappa',
   'catalog.exercise.indoor-rowing': 'Rodd på roddmaskin',
   'catalog.equipment.rowing-machine': 'Roddmaskin',
   'catalog.exercise.treadmill-running': 'Löpning på löpband',

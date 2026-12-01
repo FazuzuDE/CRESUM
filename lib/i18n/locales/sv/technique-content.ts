@@ -1,4 +1,12 @@
 export default {
+  'guide.stair-climbing.scope': 'Trappträning i trappmaskin',
+  'guide.stair-climbing.setup.0':
+    'Håll i räckena när du kliver på. Hitta stoppknappen och börja i låg takt.',
+  'guide.stair-climbing.movement.0':
+    'Håll kroppen upprätt och sätt så mycket som möjligt av foten på steget. Ta ett steg i taget utan att luta dig på räckena.',
+  'guide.stair-climbing.checks.0':
+    'Tryck på stopp och vänta tills stegen står still.',
+  'guide.stair-climbing.mistakes.0': 'Håll i räckena när du kliver av.',
   'guide.indoor-rowing.scope': 'Rodd på roddmaskin',
   'guide.indoor-rowing.setup.0':
     'Spänn fast fötterna. Vid taget, sträck armarna och fäll lite fram från höfterna med smalbenen nästan lodräta.',

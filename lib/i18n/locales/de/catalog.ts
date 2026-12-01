@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.stair-climbing': 'Training auf dem Treppensteiger',
+  'catalog.equipment.stair-climber': 'Treppensteiger mit umlaufenden Stufen',
   'catalog.exercise.indoor-rowing': 'Rudern am Rudergerät',
   'catalog.equipment.rowing-machine': 'Rudergerät',
   'catalog.exercise.treadmill-running': 'Laufen auf dem Laufband',

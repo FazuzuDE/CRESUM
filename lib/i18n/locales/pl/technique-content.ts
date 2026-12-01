@@ -1,4 +1,11 @@
 export default {
+  'guide.stair-climbing.scope': 'Wchodzenie po schodach na maszynie',
+  'guide.stair-climbing.setup.0':
+    'Wchodząc, trzymaj poręcze. Znajdź przycisk zatrzymania i zacznij w wolnym tempie.',
+  'guide.stair-climbing.movement.0':
+    'Trzymaj prostą postawę i stawiaj stopę możliwie w całości. Wchodź po jednym stopniu i nie opieraj ciężaru na poręczach.',
+  'guide.stair-climbing.checks.0': 'Wciśnij Stop i zaczekaj, aż stopnie staną.',
+  'guide.stair-climbing.mistakes.0': 'Schodząc, trzymaj poręcze.',
   'guide.indoor-rowing.scope': 'Wiosłowanie na ergometrze',
   'guide.indoor-rowing.setup.0':
     'Zepnij stopy paskami. Na początku wyprostuj ręce i pochyl się lekko w biodrach, z goleniami prawie pionowo.',

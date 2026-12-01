@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.stair-climbing': 'Porraskävely porraslaitteella',
+  'catalog.equipment.stair-climber': 'Pyörivä porraslaite',
   'catalog.exercise.indoor-rowing': 'Soutu soutulaitteella',
   'catalog.equipment.rowing-machine': 'Soutulaite',
   'catalog.exercise.treadmill-running': 'Juoksu juoksumatolla',

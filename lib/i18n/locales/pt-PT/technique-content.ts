@@ -1,4 +1,12 @@
 export default {
+  'guide.stair-climbing.scope': 'Subida de escadas na máquina',
+  'guide.stair-climbing.setup.0':
+    'Segura os corrimãos ao subir. Localiza o botão de paragem e começa devagar.',
+  'guide.stair-climbing.movement.0':
+    'Mantém o tronco direito e apoia o pé tanto quanto possível no degrau. Sobe um degrau de cada vez sem te apoiares nos corrimãos.',
+  'guide.stair-climbing.checks.0':
+    'Carrega no botão de paragem e espera que os degraus parem.',
+  'guide.stair-climbing.mistakes.0': 'Segura os corrimãos ao descer.',
   'guide.indoor-rowing.scope': 'Remo no ergómetro',
   'guide.indoor-rowing.setup.0':
     'Prende os pés com as correias. No início, estende os braços, inclina-te ligeiramente pela anca e mantém as canelas quase verticais.',

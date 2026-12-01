@@ -1,4 +1,11 @@
 export default {
+  'guide.stair-climbing.scope': 'जिना चढण्याच्या मशीनवर व्यायाम',
+  'guide.stair-climbing.setup.0':
+    'चढताना रेलिंग धरा. थांबवण्याचे बटण शोधा आणि कमी वेगाने सुरू करा.',
+  'guide.stair-climbing.movement.0':
+    'ताठ राहा आणि शक्य तितका पाय पायरीवर ठेवा. रेलिंगवर न झुकता एकावेळी एक पायरी चढा.',
+  'guide.stair-climbing.checks.0': 'स्टॉप दाबा आणि पायऱ्या थांबण्याची वाट पाहा.',
+  'guide.stair-climbing.mistakes.0': 'उतरताना रेलिंग धरा.',
   'guide.indoor-rowing.scope': 'रोइंग मशीनवर व्यायाम',
   'guide.indoor-rowing.setup.0':
     'पट्ट्यांनी पाय बांधा. सुरुवातीला हात सरळ करा, नितंबांपासून थोडे पुढे झुका आणि नडग्या जवळजवळ उभ्या ठेवा.',

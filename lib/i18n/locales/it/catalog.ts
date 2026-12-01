@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.stair-climbing': 'Salita sulla macchina a scale',
+  'catalog.equipment.stair-climber': 'Scala rotante da palestra',
   'catalog.exercise.indoor-rowing': 'Vogatore indoor',
   'catalog.equipment.rowing-machine': 'Vogatore',
   'catalog.exercise.treadmill-running': 'Corsa sul tapis roulant',

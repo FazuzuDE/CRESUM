@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'stair-climbing': [
+      '樓梯機',
+      '登階機',
+      '健身房爬樓梯',
+      '旋轉台階機',
+      '樓梯機有氧',
+    ],
     'indoor-rowing': [
       '划船機',
       '室內划船',
@@ -206,6 +213,7 @@ export default {
     'lying-barbell-triceps-extension': ['躺姿槓鈴三頭伸展', '槓鈴碎顱者'],
   },
   equipment: {
+    'stair-climber': ['樓梯機', '登階機', '健身房爬樓梯'],
     'rowing-machine': ['划船機', '室內划船', '划船測功儀'],
     'treadmill-machine': ['跑步機'],
     'elliptical-cross-trainer': ['橢圓機', '橢圓訓練機', '滑步機'],

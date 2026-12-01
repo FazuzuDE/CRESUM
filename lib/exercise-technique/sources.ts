@@ -1,4 +1,10 @@
 export const techniqueSources = {
+  'stairmaster-owner-guide': {
+    publisher: 'Core Health & Fitness',
+    title: 'StairMaster 4G Owner’s Manual',
+    url: 'https://corehandf.my.site.com/support/s/article/StairMaster-4G-Owner-s-Manual',
+    checkedOn: '2026-12-01',
+  },
   'concept2-rowing-technique': {
     publisher: 'Concept2',
     title: 'Indoor Rowing Technique',

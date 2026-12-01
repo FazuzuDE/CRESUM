@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.stair-climbing': 'Сходовий тренажер',
+  'catalog.equipment.stair-climber': 'Тренажер з рухомими сходами',
   'catalog.exercise.indoor-rowing': 'Веслування на тренажері',
   'catalog.equipment.rowing-machine': 'Гребний тренажер',
   'catalog.exercise.treadmill-running': 'Біг на біговій доріжці',

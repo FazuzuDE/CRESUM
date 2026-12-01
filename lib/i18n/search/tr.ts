@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'stair-climbing': [
+      'merdiven aleti',
+      'spor salonu merdiveni',
+      'merdiven tırmanma makinesi',
+      'stairmaster antrenmanı',
+      'stepmill kardiyo',
+    ],
     'indoor-rowing': [
       'kürek ergometresi',
       'kürek makinesi',
@@ -233,6 +240,11 @@ export default {
     'lying-barbell-triceps-extension': ['alna triceps', 'yatarak French press'],
   },
   equipment: {
+    'stair-climber': [
+      'merdiven aleti',
+      'spor salonu merdiveni',
+      'merdiven tırmanma makinesi',
+    ],
     'rowing-machine': [
       'kürek ergometresi',
       'kürek makinesi',

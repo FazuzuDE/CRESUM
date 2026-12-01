@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'stair-climbing': [
+      'máy leo cầu thang',
+      'máy bước bậc thang',
+      'stair climber',
+      'stairmaster cardio',
+      'tập cầu thang trên máy',
+    ],
     'indoor-rowing': [
       'máy chèo thuyền',
       'chèo máy',
@@ -396,6 +403,11 @@ export default {
     ],
   },
   equipment: {
+    'stair-climber': [
+      'máy leo cầu thang',
+      'máy bước bậc thang',
+      'stair climber',
+    ],
     'rowing-machine': ['máy chèo thuyền', 'chèo máy', 'rowing máy'],
     'treadmill-machine': ['Máy chạy bộ'],
     'elliptical-cross-trainer': [

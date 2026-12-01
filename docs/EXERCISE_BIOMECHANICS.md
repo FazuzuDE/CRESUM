@@ -294,3 +294,14 @@ The time-based activity is separate from resistance exercises such as
 seated cable row and does not infer pace, meters or stroke count.
 
 Reference: [Concept2 Indoor Rowing Technique](https://www.concept2.com/training/rowing-technique).
+
+## Revolving stairs
+
+This card depicts an actual revolving staircase, not a paired-pedal stepper.
+Use the rails to get on and off, locate the Stop control, keep a steady
+upright posture and use one tread at a time. Stop the steps completely
+before dismounting. The two stills show weight transfer and swing from
+adjacent treads. The existing cardio timer records duration, not floors,
+steps, pace or height.
+
+Reference: [Core Health & Fitness: StairMaster 4G Owner’s Manual](https://corehandf.my.site.com/support/s/article/StairMaster-4G-Owner-s-Manual).

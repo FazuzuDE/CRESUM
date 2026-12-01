@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.stair-climbing': 'Subida en máquina de escaleras',
+  'catalog.equipment.stair-climber': 'Escaladora de peldaños giratorios',
   'catalog.exercise.indoor-rowing': 'Remo en ergómetro',
   'catalog.equipment.rowing-machine': 'Ergómetro de remo',
   'catalog.exercise.treadmill-running': 'Carrera en cinta',

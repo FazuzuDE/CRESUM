@@ -1,4 +1,11 @@
 export default {
+  'guide.stair-climbing.scope': 'Výstup po schodech na trenažéru',
+  'guide.stair-climbing.setup.0':
+    'Při nastupování se drž madel. Najdi tlačítko zastavení a začni v pomalém tempu.',
+  'guide.stair-climbing.movement.0':
+    'Stůj vzpřímeně a pokládej co největší část chodidla. Stoupej po jednom schodu a neopírej se o madla.',
+  'guide.stair-climbing.checks.0': 'Stiskni Stop a počkej, až schody zastaví.',
+  'guide.stair-climbing.mistakes.0': 'Při sestupování se drž madel.',
   'guide.indoor-rowing.scope': 'Veslování na trenažéru',
   'guide.indoor-rowing.setup.0':
     'Připevni chodidla pásky. Na začátku záběru natáhni paže, mírně se předkloň v kyčlích a holeně drž skoro svisle.',

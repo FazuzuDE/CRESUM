@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'stair-climbing': [
+      'stairclimber',
+      'traploopmachine',
+      'traplopen op de stairmaster',
+      'stepmill training',
+      'cardio op trapmachine',
+    ],
     'indoor-rowing': [
       'roeiergometer',
       'roeitrainer',
@@ -318,6 +325,11 @@ export default {
     ],
   },
   equipment: {
+    'stair-climber': [
+      'stairclimber',
+      'traploopmachine',
+      'traplopen op de stairmaster',
+    ],
     'rowing-machine': ['roeiergometer', 'roeitrainer', 'indoor roeien'],
     'treadmill-machine': ['Loopband'],
     'elliptical-cross-trainer': [

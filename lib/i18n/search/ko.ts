@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'stair-climbing': [
+      '계단 오르기 머신',
+      '천국의 계단',
+      '스테어 클라이머',
+      '스텝밀',
+      '스테어마스터 운동',
+    ],
     'indoor-rowing': [
       '로잉 머신',
       '실내 로잉',
@@ -232,6 +239,7 @@ export default {
     ],
   },
   equipment: {
+    'stair-climber': ['계단 오르기 머신', '천국의 계단', '스테어 클라이머'],
     'rowing-machine': ['로잉 머신', '실내 로잉', '로잉 에르고미터'],
     'treadmill-machine': ['트레드밀'],
     'elliptical-cross-trainer': ['일립티컬', '일립티컬 머신', '엘립티컬'],

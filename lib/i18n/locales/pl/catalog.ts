@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.stair-climbing': 'Wchodzenie po schodach na maszynie',
+  'catalog.equipment.stair-climber': 'Maszyna z obrotowymi schodami',
   'catalog.exercise.indoor-rowing': 'Wiosłowanie na ergometrze',
   'catalog.equipment.rowing-machine': 'Ergometr wioślarski',
   'catalog.exercise.treadmill-running': 'Bieg na bieżni',

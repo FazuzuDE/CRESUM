@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'stair-climbing': [
+      'máquina de escaleras',
+      'escaladora de peldaños',
+      'subir escalones en máquina',
+      'stairmaster cardio',
+      'entrenamiento en escaladora',
+    ],
     'indoor-rowing': [
       'remo en máquina de cardio',
       'remo indoor',
@@ -238,6 +245,11 @@ export default {
     ],
   },
   equipment: {
+    'stair-climber': [
+      'máquina de escaleras',
+      'escaladora de peldaños',
+      'subir escalones en máquina',
+    ],
     'rowing-machine': [
       'remo en máquina de cardio',
       'remo indoor',
