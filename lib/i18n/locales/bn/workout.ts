@@ -1,4 +1,7 @@
 export default {
+  'workout.startSetAfterRest': 'সেট শুরু করুন',
+  'workout.observedRest': 'পরিকল্পিত বিশ্রাম {{planned}} · বাস্তব {{actual}}',
+  'workout.unknownRest': 'অজানা',
   'workout.replaceExercise': 'ব্যায়াম বদলান',
   'workout.originalExercise': 'মূল ব্যায়াম: {{name}}',
   'workout.replaceExerciseWarning':

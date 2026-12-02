@@ -1,4 +1,8 @@
 export default {
+  'workout.startSetAfterRest': 'Aloita sarja',
+  'workout.observedRest':
+    'Suunniteltu lepo {{planned}} · toteutunut {{actual}}',
+  'workout.unknownRest': 'Tuntematon',
   'workout.replaceExercise': 'Vaihda liike',
   'workout.originalExercise': 'Alkuperäinen liike: {{name}}',
   'workout.replaceExerciseWarning':

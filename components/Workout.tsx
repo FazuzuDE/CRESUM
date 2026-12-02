@@ -92,6 +92,7 @@ import {
   setCurrentExercise,
   setWorkoutSetType,
   skipRest,
+  startSetAfterRest,
   toggleSet,
   totalSetCount,
   workoutIsComplete,
@@ -1235,6 +1236,13 @@ export function Workout({
                 />
               </View>
             </View>
+            {session.restTrackingSetId !== undefined ? (
+              <AppButton
+                title={t('workout.startSetAfterRest')}
+                disabled={busy}
+                onPress={() => update(startSetAfterRest)}
+              />
+            ) : null}
             {rest > 0 && enableRestNotifications ? (
               <AppButton
                 title={t('workout.enableRestNotifications')}

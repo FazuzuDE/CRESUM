@@ -248,6 +248,20 @@ export function WorkoutHistory({
                             reps: formatEntryNumber(locale, set.reps),
                             other: formatEntryNumber(locale, set.otherSideReps),
                           })}
+                      {set.plannedRestAfterSeconds === undefined ? null : (
+                        <>
+                          {'\n'}
+                          {t('workout.observedRest', {
+                            planned: duration(
+                              set.plannedRestAfterSeconds * 1000,
+                            ),
+                            actual:
+                              set.observedRestAfterMs === undefined
+                                ? t('workout.unknownRest')
+                                : duration(set.observedRestAfterMs),
+                          })}
+                        </>
+                      )}
                     </Text>
                   ))
                 ) : (

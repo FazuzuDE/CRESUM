@@ -1,4 +1,8 @@
 export default {
+  'workout.startSetAfterRest': 'Start de set',
+  'workout.observedRest':
+    'Geplande rust {{planned}} · werkelijke rust {{actual}}',
+  'workout.unknownRest': 'Onbekend',
   'workout.replaceExercise': 'Oefening vervangen',
   'workout.originalExercise': 'Oorspronkelijke oefening: {{name}}',
   'workout.replaceExerciseWarning':

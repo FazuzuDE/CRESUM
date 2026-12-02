@@ -21,6 +21,7 @@ import {
   setWorkoutSetType,
   skipRest,
   startWorkout,
+  startSetAfterRest,
   toggleSet,
   toggleTargetRest,
   totalSetCount,
@@ -949,4 +950,56 @@ it('prefers a rep target on both sides and retains explicit or manual side value
       old,
     ),
   ).toEqual({ weight: '55', reps: '7', otherSideReps: '6' });
+});
+
+it('records rest through countdown expiry and active-workout recovery', async () => {
+  const repository = new WorkoutRepository(memoryStorage());
+  const session = logSet();
+  await repository.save({
+    schemaVersion: 1,
+    activeWorkout: session,
+    history: [],
+    templates: defaultTemplates,
+  });
+  const restored = (await repository.load()).activeWorkout!;
+  const started = startSetAfterRest(extendRest(restored, 15, 32_000), 114_000);
+  expect(started.exercises[0].sets[0]).toMatchObject({
+    plannedRestAfterSeconds: 90,
+    observedRestAfterMs: 112_000,
+  });
+  expect(started.exercises[0].sets[1].completedAt).toBeUndefined();
+  expect(started.restEndsAt).toBeUndefined();
+  expect(startSetAfterRest(started, 120_000)).toBe(started);
+  const completed = finishWorkout(started, 120_000);
+  await repository.save({
+    schemaVersion: 1,
+    activeWorkout: null,
+    history: [completed],
+    templates: defaultTemplates,
+  });
+  expect(
+    (await repository.load()).history[0].exercises[0].sets[0]
+      .observedRestAfterMs,
+  ).toBe(112_000);
+});
+
+it('leaves actual rest unknown when skipped, restarted, switched, or ended before the start time', () => {
+  const session = logSet();
+  for (const abandoned of [
+    skipRest(session),
+    restartRest(session, 32_000),
+    setCurrentExercise(session, 1),
+  ]) {
+    expect(
+      startSetAfterRest(abandoned, 60_000).exercises[0].sets[0]
+        .observedRestAfterMs,
+    ).toBeUndefined();
+  }
+  expect(
+    startSetAfterRest(session, 1_000).exercises[0].sets[0].observedRestAfterMs,
+  ).toBeUndefined();
+  expect(
+    toggleSet(session, 0, 0).session.exercises[0].sets[0]
+      .plannedRestAfterSeconds,
+  ).toBeUndefined();
 });

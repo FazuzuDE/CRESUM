@@ -38,6 +38,8 @@ export type WorkoutSet = {
   weight: string;
   reps: string;
   completedAt?: number;
+  plannedRestAfterSeconds?: number;
+  observedRestAfterMs?: number;
   entered?: true;
   plannedWeight?: true;
   plannedReps?: true;
@@ -105,6 +107,7 @@ export type WorkoutSession = {
   baseRestSeconds?: number;
   restOverrideSeconds?: number;
   restEndsAt?: number;
+  restTrackingSetId?: string;
   setTypeRestSeconds?: SetTypeRestSeconds;
   supersets?: WorkoutSuperset[];
   exercises: WorkoutExercise[];

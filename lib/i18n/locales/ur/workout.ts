@@ -1,4 +1,7 @@
 export default {
+  'workout.startSetAfterRest': 'سیٹ شروع کریں',
+  'workout.observedRest': 'طے شدہ آرام {{planned}} · اصل {{actual}}',
+  'workout.unknownRest': 'نامعلوم',
   'workout.replaceExercise': 'ورزش بدلیں',
   'workout.originalExercise': 'اصل ورزش: {{name}}',
   'workout.replaceExerciseWarning':

@@ -1,4 +1,7 @@
 export default {
+  'workout.startSetAfterRest': 'เริ่มเซ็ต',
+  'workout.observedRest': 'เวลาพักตามแผน {{planned}} · เวลาพักจริง {{actual}}',
+  'workout.unknownRest': 'ไม่ทราบ',
   'workout.replaceExercise': 'เปลี่ยนท่าออกกำลังกาย',
   'workout.originalExercise': 'ท่าเดิม: {{name}}',
   'workout.replaceExerciseWarning': 'บันทึกเซตที่กรอกไว้ในประวัติหรือลบทิ้งก่อนเปลี่ยนท่า',

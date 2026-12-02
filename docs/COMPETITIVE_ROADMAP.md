@@ -485,13 +485,20 @@ Test skip, retry, duplicates, old history and accessibility.
 
 ### P1 — Actual rest duration
 
-Extend the existing rest deadline/override engine, not a separate timer.
-WorkoutSet currently records completedAt, not a verified next-set start.
-Define explicit observed rest start/end events; do not label elapsed time
-between set completions as actual rest. Keep planned duration, observed
-duration and unknown distinct. Record pause, skip, restart and exercise
-switch semantics; handle clock changes and recovery. Compare only valid
-comparable samples. Never fabricate measurements for legacy history.
+Start measuring when a completed set starts the existing rest timer. End the
+measurement when the user explicitly selects **Start set**. Countdown expiry
+and adjustments to the remaining time leave the measurement open and preserve
+the original planned duration. Skip, restart, manual exercise changes and
+completion without an explicit start leave actual rest unknown. Rest after a
+superset member uses the existing between-member or between-round target.
+A zero-second target follows the existing no-timer path.
+
+Keep the in-progress measurement with the active workout so it survives app
+recovery. An end timestamp earlier than the start leaves the result unknown.
+Forward device-clock changes can affect a recovered measurement. History shows
+planned and actual values on the preceding set, and older sets retain their
+existing display. Full local backup includes rest measurements. Cloud history
+continues to sync sets, and a matching cloud update preserves local rest data.
 
 ### P1 — HIIT
 

@@ -269,9 +269,12 @@ export const toggleSet = (
 ): CompleteSetResult => {
   const next = clone(session);
   const set = next.exercises[exerciseIndex].sets[setIndex];
+  delete next.restTrackingSetId;
 
   if (isSetComplete(set)) {
     delete set.completedAt;
+    delete set.plannedRestAfterSeconds;
+    delete set.observedRestAfterMs;
     next.restEndsAt = undefined;
     next.currentExerciseIndex = exerciseIndex;
     return { session: next, startedRest: false, advancedExercise: false };
@@ -313,6 +316,10 @@ export const toggleSet = (
       : undefined);
   if (followingIndex !== undefined) next.currentExerciseIndex = followingIndex;
   if (workoutIsComplete(next)) next.restEndsAt = undefined;
+  if (next.restEndsAt !== undefined) {
+    set.plannedRestAfterSeconds = restSeconds;
+    next.restTrackingSetId = set.id;
+  }
 
   return {
     session: next,
@@ -357,6 +364,8 @@ export const removeSet = (
   const next = clone(session);
   if (next.exercises[exerciseIndex].sets.length <= 1) return next;
   const exercise = next.exercises[exerciseIndex];
+  if (next.restTrackingSetId === exercise.sets[setIndex]?.id)
+    delete next.restTrackingSetId;
   exercise.sets.splice(setIndex, 1);
   exercise.originalPrescription?.sets.splice(setIndex, 1);
   return next;
@@ -402,6 +411,7 @@ export function removeWorkoutExercises(
     .filter((exercise) => !ids.includes(exercise.id)).length;
   const active = {
     ...session,
+    restTrackingSetId: undefined,
     exercises,
     currentExerciseIndex: Math.max(
       0,
@@ -589,7 +599,7 @@ export function replaceWorkoutExercise(
   }
   const exercises = [...session.exercises];
   exercises[index] = replacement;
-  const active = { ...session, exercises };
+  const active = { ...session, exercises, restTrackingSetId: undefined };
   if (session.supersets) {
     // Once a round has started, detaching the old member avoids mixing
     // completed rounds from one exercise with the new exercise's first round.
@@ -689,6 +699,9 @@ export const setCurrentExercise = (
   index: number,
 ): WorkoutSession => ({
   ...session,
+  ...(index !== session.currentExerciseIndex
+    ? { restTrackingSetId: undefined }
+    : {}),
   currentExerciseIndex: Math.max(
     0,
     Math.min(index, session.exercises.length - 1),
@@ -728,6 +741,7 @@ export const restartRest = (
 ): WorkoutSession => ({
   ...session,
   restEndsAt: now + session.restDurationSeconds * 1000,
+  restTrackingSetId: undefined,
 });
 
 export const extendRest = (
@@ -745,7 +759,32 @@ export const extendRest = (
 export const skipRest = (session: WorkoutSession): WorkoutSession => ({
   ...session,
   restEndsAt: undefined,
+  restTrackingSetId: undefined,
 });
+
+export function startSetAfterRest(
+  session: WorkoutSession,
+  now = Date.now(),
+): WorkoutSession {
+  if (
+    session.restTrackingSetId === undefined ||
+    session.restEndsAt === undefined
+  )
+    return session;
+  const next = skipRest(clone(session));
+  const source = next.exercises
+    .flatMap(({ sets }) => sets)
+    .find(({ id }) => id === session.restTrackingSetId);
+  if (
+    source?.completedAt !== undefined &&
+    source.plannedRestAfterSeconds !== undefined
+  ) {
+    const elapsed = now - source.completedAt;
+    if (Number.isSafeInteger(elapsed) && elapsed >= 0)
+      source.observedRestAfterMs = elapsed;
+  }
+  return next;
+}
 
 export const remainingRestSeconds = (
   session: WorkoutSession,
@@ -802,6 +841,7 @@ export const finishWorkout = (
   const completed = { ...session };
   delete completed.baseRestSeconds;
   delete completed.setTypeRestSeconds;
+  delete completed.restTrackingSetId;
   delete completed.supersets;
   return {
     ...completed,

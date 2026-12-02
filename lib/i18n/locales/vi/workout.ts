@@ -1,4 +1,7 @@
 export default {
+  'workout.startSetAfterRest': 'Bắt đầu hiệp',
+  'workout.observedRest': 'Nghỉ theo kế hoạch {{planned}} · thực tế {{actual}}',
+  'workout.unknownRest': 'Không rõ',
   'workout.replaceExercise': 'Thay bài tập',
   'workout.originalExercise': 'Bài tập ban đầu: {{name}}',
   'workout.replaceExerciseWarning':

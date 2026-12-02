@@ -1,4 +1,7 @@
 export default {
+  'workout.startSetAfterRest': 'செட்டைத் தொடங்கு',
+  'workout.observedRest': 'திட்டமிட்ட ஓய்வு {{planned}} · உண்மையான ஓய்வு {{actual}}',
+  'workout.unknownRest': 'தெரியவில்லை',
   'workout.replaceExercise': 'பயிற்சியை மாற்று',
   'workout.originalExercise': 'அசல் பயிற்சி: {{name}}',
   'workout.replaceExerciseWarning':

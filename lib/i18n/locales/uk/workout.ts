@@ -1,4 +1,8 @@
 export default {
+  'workout.startSetAfterRest': 'Почати підхід',
+  'workout.observedRest':
+    'Відпочинок за планом {{planned}} · фактично {{actual}}',
+  'workout.unknownRest': 'невідомо',
   'workout.replaceExercise': 'Замінити вправу',
   'workout.originalExercise': 'Початкова вправа: {{name}}',
   'workout.replaceExerciseWarning':

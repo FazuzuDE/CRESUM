@@ -1,4 +1,7 @@
 export default {
+  'workout.startSetAfterRest': '세트 시작',
+  'workout.observedRest': '계획 휴식 {{planned}} · 실제 {{actual}}',
+  'workout.unknownRest': '알 수 없음',
   'workout.replaceExercise': '운동 바꾸기',
   'workout.originalExercise': '원래 운동: {{name}}',
   'workout.replaceExerciseWarning':

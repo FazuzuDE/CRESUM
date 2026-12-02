@@ -1,4 +1,7 @@
 export default {
+  'workout.startSetAfterRest': 'Mulai set',
+  'workout.observedRest': 'Istirahat terencana {{planned}} · aktual {{actual}}',
+  'workout.unknownRest': 'Tidak diketahui',
   'workout.replaceExercise': 'Ganti latihan',
   'workout.originalExercise': 'Latihan awal: {{name}}',
   'workout.replaceExerciseWarning':

@@ -1,4 +1,7 @@
 export default {
+  'workout.startSetAfterRest': '開始一組',
+  'workout.observedRest': '計畫休息 {{planned}} · 實際 {{actual}}',
+  'workout.unknownRest': '未知',
   'workout.replaceExercise': '替換動作',
   'workout.originalExercise': '原計畫動作：{{name}}',
   'workout.replaceExerciseWarning':

@@ -1,4 +1,7 @@
 export default {
+  'workout.startSetAfterRest': 'Start set',
+  'workout.observedRest': 'Planned rest {{planned}} · actual {{actual}}',
+  'workout.unknownRest': 'Unknown',
   'workout.replaceExercise': 'Replace exercise',
   'workout.originalExercise': 'Original exercise: {{name}}',
   'workout.replaceExerciseWarning':

@@ -1,4 +1,7 @@
 export default {
+  'workout.startSetAfterRest': 'Start sæt',
+  'workout.observedRest': 'Planlagt pause {{planned}} · faktisk {{actual}}',
+  'workout.unknownRest': 'Ukendt',
   'workout.replaceExercise': 'Udskift øvelse',
   'workout.originalExercise': 'Oprindelig øvelse: {{name}}',
   'workout.replaceExerciseWarning':

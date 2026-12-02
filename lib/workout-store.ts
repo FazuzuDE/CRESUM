@@ -743,17 +743,42 @@ export class WorkoutStore {
                 ...(effort === undefined ? {} : { effort }),
               }
             : workout;
-        if (!local.exercises.some(({ cardio }) => cardio))
-          return withLocalContext;
         const localExercises = new Map(
           local.exercises.map((exercise) => [exercise.id, exercise]),
         );
         const exercises = workout.exercises.map((exercise) => {
           const previous = localExercises.get(exercise.id);
-          return !exercise.cardio &&
-            exercise.sets.length === 0 &&
-            previous?.cardio?.exerciseId === exercise.libraryId
-            ? { ...exercise, cardio: previous.cardio }
+          if (previous?.libraryId !== exercise.libraryId) return exercise;
+          if (
+            !exercise.cardio &&
+            !exercise.sets.length &&
+            previous.cardio?.exerciseId === exercise.libraryId
+          )
+            return { ...exercise, cardio: previous.cardio };
+          const observed = new Map(
+            previous.sets.flatMap((set) =>
+              set.plannedRestAfterSeconds === undefined
+                ? []
+                : [[set.id, set] as const],
+            ),
+          );
+          if (!observed.size) return exercise;
+          const sets = exercise.sets.map((set) => {
+            const prior = observed.get(set.id);
+            return prior && prior.completedAt === set.completedAt
+              ? {
+                  ...set,
+                  plannedRestAfterSeconds: prior.plannedRestAfterSeconds,
+                  ...(prior.observedRestAfterMs === undefined
+                    ? {}
+                    : {
+                        observedRestAfterMs: prior.observedRestAfterMs,
+                      }),
+                }
+              : set;
+          });
+          return sets.some((set, index) => set !== exercise.sets[index])
+            ? { ...exercise, sets }
             : exercise;
         });
         return exercises.some(
