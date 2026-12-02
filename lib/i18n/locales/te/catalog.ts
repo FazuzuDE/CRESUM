@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-ski-erg': 'నిలబడి స్కీ ఎర్గ్',
+  'catalog.equipment.ski-erg-machine': 'స్కీ ఎర్గోమీటర్',
   'catalog.exercise.recumbent-bike': 'వీపు ఆధారమున్న స్థిర వ్యాయామ సైకిల్',
   'catalog.equipment.recumbent-bike-machine': 'వీపు ఆధారమున్న స్థిర వ్యాయామ సైకిల్',
   'catalog.exercise.seated-triceps-press': 'కూర్చుని చేసే ట్రైసెప్స్ మెషిన్ ప్రెస్',

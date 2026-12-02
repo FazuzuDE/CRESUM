@@ -1,4 +1,13 @@
 export default {
+  'guide.standing-ski-erg.scope': 'SkiErg em pé',
+  'guide.standing-ski-erg.setup.0':
+    'Fica de frente para a máquina, com os pés à largura das ancas e os joelhos ligeiramente fletidos. Segura as duas pegas logo acima dos olhos.',
+  'guide.standing-ski-erg.movement.0':
+    'Inclina-te a partir das ancas e puxa as pegas em conjunto até aos lados das coxas. Endireita-te quando as pegas subirem.',
+  'guide.standing-ski-erg.checks.0':
+    'Controla o regresso e mantém os dois pés apoiados.',
+  'guide.standing-ski-erg.mistakes.0':
+    'Não faças um agachamento profundo nem deixes os cabos recolher de repente.',
   'guide.recumbent-bike.scope': 'Bicicleta estática reclinada',
   'guide.recumbent-bike.setup.0':
     'Trava o banco de modo a manter o joelho ligeiramente fletido quando o pedal estiver mais longe. Encosta as costas e aperta as correias.',

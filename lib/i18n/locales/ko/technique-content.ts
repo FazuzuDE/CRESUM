@@ -1,4 +1,12 @@
 export default {
+  'guide.standing-ski-erg.scope': '서서 스키에르그',
+  'guide.standing-ski-erg.setup.0':
+    '기계를 보고 발을 골반 너비로 벌린 채 무릎을 살짝 굽히세요. 양쪽 손잡이는 눈높이보다 약간 위에서 잡으세요.',
+  'guide.standing-ski-erg.movement.0':
+    '엉덩관절에서 상체를 숙이며 손잡이 두 개를 동시에 허벅지 옆으로 당기세요. 손잡이가 올라갈 때 몸을 펴세요.',
+  'guide.standing-ski-erg.checks.0': '천천히 돌아오며 두 발을 바닥에 붙이세요.',
+  'guide.standing-ski-erg.mistakes.0':
+    '깊게 쪼그려 앉거나 줄을 놓아 튕겨 올라가게 하지 마세요.',
   'guide.recumbent-bike.scope': '좌식 실내 자전거',
   'guide.recumbent-bike.setup.0':
     '페달이 가장 멀 때 무릎이 약간 굽혀지도록 좌석을 고정하세요. 등받이에 등을 대고 페달 끈을 채우세요.',

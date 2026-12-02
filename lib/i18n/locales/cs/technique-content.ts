@@ -1,4 +1,13 @@
 export default {
+  'guide.standing-ski-erg.scope': 'SkiErg ve stoje',
+  'guide.standing-ski-erg.setup.0':
+    'Postav se čelem ke stroji s chodidly na šířku boků a lehce pokrčenými koleny. Drž obě rukojeti těsně nad úrovní očí.',
+  'guide.standing-ski-erg.movement.0':
+    'Předkloň se v kyčlích a obě rukojeti stáhni současně po stranách ke stehnům. Narovnej se, když se rukojeti vracejí nahoru.',
+  'guide.standing-ski-erg.checks.0':
+    'Vracej rukojeti plynule a obě chodidla nech na podložce.',
+  'guide.standing-ski-erg.mistakes.0':
+    'Nedělej hluboký dřep a nepouštěj šňůry prudce zpět.',
   'guide.recumbent-bike.scope': 'Horizontální rotoped',
   'guide.recumbent-bike.setup.0':
     'Zajisti sedadlo tak, aby koleno zůstalo mírně pokrčené, když je pedál nejdál. Opři záda a zapni řemínky na pedálech.',

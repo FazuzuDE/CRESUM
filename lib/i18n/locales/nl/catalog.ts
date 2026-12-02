@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-ski-erg': 'Staande SkiErg',
+  'catalog.equipment.ski-erg-machine': 'ski-ergometer',
   'catalog.exercise.recumbent-bike': 'Liggende hometrainer met rugleuning',
   'catalog.equipment.recumbent-bike-machine':
     'Liggende hometrainer met rugleuning',

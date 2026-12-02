@@ -1,4 +1,13 @@
 export default {
+  'guide.standing-ski-erg.scope': 'SkiErg stående',
+  'guide.standing-ski-erg.setup.0':
+    'Stå vänd mot maskinen med fötterna höftbrett och knäna lätt böjda. Håll båda handtagen strax ovanför ögonen.',
+  'guide.standing-ski-erg.movement.0':
+    'Fäll i höften och dra båda handtagen samtidigt ner längs låren. Räta upp dig när handtagen går upp igen.',
+  'guide.standing-ski-erg.checks.0':
+    'Kontrollera återgången och håll båda fötterna i golvet.',
+  'guide.standing-ski-erg.mistakes.0':
+    'Gör ingen djup knäböj och låt inte linorna snärta tillbaka.',
   'guide.recumbent-bike.scope': 'Motionscykel med ryggstöd',
   'guide.recumbent-bike.setup.0':
     'Lås sitsen så att knäet är lätt böjt när pedalen är längst bort. Luta ryggen mot stödet och spänn pedalremmarna.',

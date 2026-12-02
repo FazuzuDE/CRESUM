@@ -76,7 +76,9 @@ export function ExerciseArtworkWordmark({
               imageKey === 'machine-seated-back-extension' ||
               imageKey === 'seated-back-extension-machine' ||
               imageKey === 'stair-climbing' ||
-              imageKey === 'stair-climber'
+              imageKey === 'stair-climber' ||
+              imageKey === 'standing-ski-erg' ||
+              imageKey === 'ski-erg-machine'
                 ? '#d5d9dc'
                 : imageKey === 'incline-barbell-bench-press'
                   ? '#313941'

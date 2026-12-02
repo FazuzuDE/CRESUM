@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-ski-erg': [
+      'เครื่องสกีเอิร์ก',
+      'เครื่องออกกำลังกายสกี',
+      'สกีเอิร์ก',
+      'ท่าดึงสกีสองแขน',
+    ],
     'recumbent-bike': ['จักรยานเอนปั่น', 'จักรยานนั่งปั่นมีพนักพิง', 'ปั่นจักรยานแบบเอนหลัง'],
     'seated-triceps-press': [
       'ไตรเซปส์เพรสแบบนั่ง',
@@ -377,6 +383,7 @@ export default {
     ],
   },
   equipment: {
+    'ski-erg-machine': ['เครื่องออกกำลังกายสกี', 'สกีเอิร์ก'],
     'recumbent-bike-machine': ['จักรยานเอนปั่น', 'จักรยานนั่งปั่นมีพนักพิง'],
     'seated-triceps-press-machine': ['ไตรเซปส์เพรสแบบนั่ง', 'เครื่องกดหลังแขน'],
     'seated-back-extension-machine': ['เครื่องยืดหลัง', 'เครื่องฝึกหลังส่วนล่าง'],

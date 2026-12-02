@@ -4154,5 +4154,125 @@
     "context": "StringLiteral/CallExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
     "kind": "internal",
     "reason": "ActivityKit layout identifier for the CRESUM rest countdown."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 201,
+    "text": "Standing SkiErg",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'standing-ski-erg'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 203,
+    "text": "Stand facing the machine with feet hip-width apart and knees soft. Hold both grips just above eye level.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'standing-ski-erg'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 206,
+    "text": "Hinge at the hips and pull both grips together down alongside your thighs. Stand tall as the grips rise.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'standing-ski-erg'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 209,
+    "text": "Keep the return smooth and both feet planted.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'standing-ski-erg'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 212,
+    "text": "Do not turn the pull into a deep squat or let the cords snap back.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'standing-ski-erg'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 214,
+    "text": "concept2-skierg-double-pole-technique",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'standing-ski-erg'",
+    "kind": "internal",
+    "reason": "Stable exercise, equipment, artwork or source identifier."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 214,
+    "text": "concept2-skierg-double-pole-demo",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'standing-ski-erg'",
+    "kind": "internal",
+    "reason": "Stable exercise, equipment, artwork or source identifier."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 3,
+    "text": "Concept2",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'concept2-skierg-double-pole-technique'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original professional-source title or publisher."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 4,
+    "text": "SkiErg Technique",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'concept2-skierg-double-pole-technique'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original professional-source title or publisher."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 9,
+    "text": "Concept2",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'concept2-skierg-double-pole-demo'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original professional-source title or publisher."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 10,
+    "text": "SkiErg Technique Video",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'concept2-skierg-double-pole-demo'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original professional-source title or publisher."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 745,
+    "text": "Standing SkiErg",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 749,
+    "text": "ski-erg-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable exercise, equipment, artwork or source identifier."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 43,
+    "text": "Ski Ergometer",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 62,
+    "text": "ski-erg-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/ReturnStatement/IfStatement/Block",
+    "kind": "internal",
+    "reason": "Stable exercise, equipment, artwork or source identifier."
   }
 ]

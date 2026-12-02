@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-ski-erg': '立位スキーエルゴ',
+  'catalog.equipment.ski-erg-machine': 'スキーエルゴメーター',
   'catalog.exercise.recumbent-bike': 'リカンベントバイク',
   'catalog.equipment.recumbent-bike-machine': 'リカンベントバイク',
   'catalog.exercise.seated-triceps-press':

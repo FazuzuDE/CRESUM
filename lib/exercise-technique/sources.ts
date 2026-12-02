@@ -1,4 +1,16 @@
 export const techniqueSources = {
+  'concept2-skierg-double-pole-technique': {
+    publisher: 'Concept2',
+    title: 'SkiErg Technique',
+    url: 'https://www.concept2.com/training/skierg-technique',
+    checkedOn: '2026-12-02',
+  },
+  'concept2-skierg-double-pole-demo': {
+    publisher: 'Concept2',
+    title: 'SkiErg Technique Video',
+    url: 'https://www.youtube.com/watch?v=B0lIgT5PHc8',
+    checkedOn: '2026-12-02',
+  },
   'life-fitness-atmos-recumbent-setup': {
     publisher: 'Life Fitness',
     title: 'How to Adjust the Seat on Your Life Fitness Atmos Recumbent Bike',

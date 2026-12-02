@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-ski-erg': [
+      'ergómetro de esqui',
+      'máquina de esqui nórdico',
+      'ski erg',
+      'puxada dupla no SkiErg',
+    ],
     'recumbent-bike': [
       'bicicleta estática horizontal',
       'bicicleta de exercício com encosto',
@@ -336,6 +342,7 @@ export default {
     ],
   },
   equipment: {
+    'ski-erg-machine': ['máquina de esqui nórdico', 'ski erg'],
     'recumbent-bike-machine': [
       'bicicleta estática horizontal',
       'bicicleta de exercício com encosto',

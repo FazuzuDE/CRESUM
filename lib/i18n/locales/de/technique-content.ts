@@ -1,5 +1,20 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'standing-ski-erg': {
+    scope: 'SkiErg im Stehen',
+    setup: [
+      'Stell dich hüftbreit vor das Gerät und beuge die Knie leicht. Halte beide Griffe knapp über Augenhöhe.',
+    ],
+    movement: [
+      'Beuge dich aus der Hüfte nach vorn und zieh beide Griffe gleichzeitig seitlich an die Oberschenkel. Richte dich beim Rückführen wieder auf.',
+    ],
+    checks: [
+      'Führe die Griffe kontrolliert zurück und lass beide Füße stehen.',
+    ],
+    mistakes: [
+      'Mach keine tiefe Kniebeuge und lass die Seile nicht zurückschnellen.',
+    ],
+  },
   'recumbent-bike': {
     scope: 'Liegeergometer',
     setup: [

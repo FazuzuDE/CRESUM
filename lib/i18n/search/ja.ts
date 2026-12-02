@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'standing-ski-erg': [
+      'スキーエルゴメーター',
+      'スキーエルゴ',
+      'スキーエルグ',
+      'スキーエルゴのダブルポーリング',
+    ],
     'recumbent-bike': [
       'リカンベントエアロバイク',
       '背もたれ付きエアロバイク',
@@ -380,6 +386,7 @@ export default {
     ],
   },
   equipment: {
+    'ski-erg-machine': ['スキーエルゴ', 'スキーエルグ'],
     'recumbent-bike-machine': [
       'リカンベントエアロバイク',
       '背もたれ付きエアロバイク',

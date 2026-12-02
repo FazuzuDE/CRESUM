@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-ski-erg': [
+      'ஸ்கீ எர்கோமீட்டர்',
+      'ஸ்கீ பயிற்சி இயந்திரம்',
+      'ஸ்கீ எர்க்',
+      'இரு கைகளால் ஸ்கீ இழுப்பு',
+    ],
     'recumbent-bike': [
       'ரிகம்பன்ட் பைக்',
       'முதுகுத் தாங்கியுள்ள உடற்பயிற்சி சைக்கிள்',
@@ -312,6 +318,7 @@ export default {
     ],
   },
   equipment: {
+    'ski-erg-machine': ['ஸ்கீ பயிற்சி இயந்திரம்', 'ஸ்கீ எர்க்'],
     'recumbent-bike-machine': [
       'ரிகம்பன்ட் பைக்',
       'முதுகுத் தாங்கியுள்ள உடற்பயிற்சி சைக்கிள்',

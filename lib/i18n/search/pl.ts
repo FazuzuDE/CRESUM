@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-ski-erg': [
+      'ergometr narciarski',
+      'trenażer narciarski',
+      'ski erg',
+      'pociągnięcie oburącz na SkiErgu',
+    ],
     'recumbent-bike': [
       'rower poziomy treningowy',
       'rower stacjonarny z oparciem',
@@ -296,6 +302,7 @@ export default {
     ],
   },
   equipment: {
+    'ski-erg-machine': ['trenażer narciarski', 'ski erg'],
     'recumbent-bike-machine': [
       'rower poziomy treningowy',
       'rower stacjonarny z oparciem',

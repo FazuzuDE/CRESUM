@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'standing-ski-erg': [
+      'جهاز محاكاة التزلج',
+      'جهاز التزلج الإرجومتري',
+      'سكي إيرغ',
+      'سحب بالذراعين على جهاز التزلج',
+    ],
     'recumbent-bike': [
       'دراجة ثابتة بمسند ظهر',
       'دراجة رياضية بمقعد مائل',
@@ -404,6 +410,7 @@ export default {
     ],
   },
   equipment: {
+    'ski-erg-machine': ['جهاز التزلج الإرجومتري', 'سكي إيرغ'],
     'recumbent-bike-machine': [
       'دراجة ثابتة بمسند ظهر',
       'دراجة رياضية بمقعد مائل',

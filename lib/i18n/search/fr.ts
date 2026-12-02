@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-ski-erg': [
+      'ergomètre de ski',
+      'ski erg',
+      'double poussée sur SkiErg',
+      'machine de ski nordique',
+    ],
     'recumbent-bike': [
       'vélo semi-allongé',
       'vélo d’appartement avec dossier',
@@ -288,6 +294,7 @@ export default {
     ],
   },
   equipment: {
+    'ski-erg-machine': ['ski erg', 'double poussée sur SkiErg'],
     'recumbent-bike-machine': [
       'vélo semi-allongé',
       'vélo d’appartement avec dossier',

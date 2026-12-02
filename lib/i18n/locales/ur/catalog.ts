@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-ski-erg': 'کھڑے ہو کر اسکی ارگ',
+  'catalog.equipment.ski-erg-machine': 'اسکی ارگومیٹر',
   'catalog.exercise.recumbent-bike': 'کمر کے سہارے والی ساکن ورزش سائیکل',
   'catalog.equipment.recumbent-bike-machine':
     'کمر کے سہارے والی ساکن ورزش سائیکل',
