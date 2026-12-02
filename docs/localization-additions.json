@@ -4458,5 +4458,13 @@
     "context": "StringLiteral/NewExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
     "kind": "internal",
     "reason": "Portable attachment or archive filename rather than UI copy."
+  },
+  {
+    "file": "lib/workout-time.ts",
+    "line": 76,
+    "text": "`${String(year).padStart(4, '0')}-${String(month + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`",
+    "context": "TemplateExpression/ReturnStatement/Block/FunctionDeclaration",
+    "kind": "internal",
+    "reason": "Calendar day key used for sorting and matching workout dates."
   }
 ]
