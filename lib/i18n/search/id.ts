@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'seated-triceps-press': [
+      'triceps press duduk',
+      'mesin press trisep',
+      'dip duduk dengan mesin',
+    ],
     'machine-seated-back-extension': [
       'ekstensi punggung di mesin',
       'ekstensi punggung bawah duduk',
@@ -314,6 +319,10 @@ export default {
     ],
   },
   equipment: {
+    'seated-triceps-press-machine': [
+      'triceps press duduk',
+      'mesin press trisep',
+    ],
     'seated-back-extension-machine': [
       'mesin ekstensi lumbar',
       'alat ekstensi punggung',

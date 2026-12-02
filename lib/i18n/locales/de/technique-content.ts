@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'seated-triceps-press': {
+    scope: 'Trizepsdrücken sitzend am Gerät',
+    setup: [
+      'Stelle den Sitz so ein, dass du beide Griffe mit gebeugten Ellbogen erreichst und dein Rücken an der Lehne bleibt. Stelle die Füße flach auf.',
+    ],
+    movement: [
+      'Atme aus und drücke die Griffe gleichmäßig nach unten, indem du die Ellbogen streckst. Atme ein und führe die Griffe kontrolliert zurück.',
+    ],
+    checks: ['Halte die Handgelenke gerade.'],
+    mistakes: [
+      'Ziehe die Schultern nicht hoch, beuge dich nicht vor und lass die Gewichte nicht fallen.',
+    ],
+  },
   'machine-seated-back-extension': {
     scope: 'Rückenstrecken im Sitzen',
     setup: [

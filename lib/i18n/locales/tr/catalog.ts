@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.seated-triceps-press': 'Oturarak makinede triseps press',
+  'catalog.equipment.seated-triceps-press-machine':
+    'Oturarak triseps press makinesi',
   'catalog.exercise.machine-seated-back-extension':
     'Makinede oturarak sırt ekstansiyonu',
   'catalog.equipment.seated-back-extension-machine':

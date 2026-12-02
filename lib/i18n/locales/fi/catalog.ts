@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.seated-triceps-press':
+    'Istuen tehtävä ojentajapunnerrus laitteessa',
+  'catalog.equipment.seated-triceps-press-machine': 'Ojentajapunnerruslaite',
   'catalog.exercise.machine-seated-back-extension': 'Selän ojennus istuen',
   'catalog.equipment.seated-back-extension-machine':
     'Istuen käytettävä selänojennuslaite',

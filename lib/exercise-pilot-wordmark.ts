@@ -8,6 +8,8 @@ import seatedAbdominalCrunchWordmark from '../assets/exercises/seated-abdominal-
 import seatedAbdominalCrunchEquipmentWordmark from '../assets/equipment/abdominal-crunch-machine-wordmark.json';
 import rotaryTorsoWordmark from '../assets/exercises/rotary-torso/wordmark-placement.json';
 import rotaryTorsoEquipmentWordmark from '../assets/equipment/rotary-torso-machine-wordmark.json';
+import seatedTricepsPressWordmark from '../assets/exercises/seated-triceps-press/wordmark-placement.json';
+import seatedTricepsPressEquipmentWordmark from '../assets/equipment/seated-triceps-press-machine-wordmark.json';
 import seatedBackExtensionWordmark from '../assets/exercises/machine-seated-back-extension/wordmark-placement.json';
 import seatedBackExtensionEquipmentWordmark from '../assets/equipment/seated-back-extension-machine-wordmark.json';
 import stairClimbingWordmark from '../assets/exercises/stair-climbing/wordmark-placement.json';
@@ -34,6 +36,8 @@ import machineHipThrustWordmark from '../assets/exercises/machine-hip-thrust/wor
 import hipThrustEquipmentWordmark from '../assets/equipment/hip-thrust-machine-wordmark.json';
 import inclineBarbellWordmark from '../assets/exercises/incline-barbell-bench-press/wordmark-placement.json';
 const artwork = {
+  'seated-triceps-press': seatedTricepsPressWordmark,
+  'seated-triceps-press-machine': seatedTricepsPressEquipmentWordmark,
   'machine-seated-back-extension': seatedBackExtensionWordmark,
   'seated-back-extension-machine': seatedBackExtensionEquipmentWordmark,
   'rotary-torso': rotaryTorsoWordmark,

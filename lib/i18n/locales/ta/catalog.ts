@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.seated-triceps-press': 'அமர்ந்த ட்ரைசெப்ஸ் மெஷின் பிரஸ்',
+  'catalog.equipment.seated-triceps-press-machine':
+    'அமர்ந்த ட்ரைசெப்ஸ் பிரஸ் இயந்திரம்',
   'catalog.exercise.machine-seated-back-extension': 'அமர்ந்து முதுகை நிமிர்த்துதல்',
   'catalog.equipment.seated-back-extension-machine':
     'அமர்ந்து முதுகை நிமிர்த்தும் இயந்திரம்',

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'seated-triceps-press': [
+      'সিটেড ট্রাইসেপস প্রেস',
+      'ট্রাইসেপস প্রেস মেশিন',
+      'বসে মেশিন ডিপ',
+    ],
     'machine-seated-back-extension': [
       'সিটেড ব্যাক এক্সটেনশন',
       'যন্ত্রে পিঠ সোজা করা',
@@ -409,6 +414,10 @@ export default {
     ],
   },
   equipment: {
+    'seated-triceps-press-machine': [
+      'সিটেড ট্রাইসেপস প্রেস',
+      'ট্রাইসেপস প্রেস মেশিন',
+    ],
     'seated-back-extension-machine': [
       'ব্যাক এক্সটেনশন মেশিন',
       'কোমর সোজা করার যন্ত্র',

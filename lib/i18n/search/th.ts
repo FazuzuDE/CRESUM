@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'seated-triceps-press': [
+      'ไตรเซปส์เพรสแบบนั่ง',
+      'เครื่องกดหลังแขน',
+      'ดิพด้วยเครื่องแบบนั่ง',
+    ],
     'machine-seated-back-extension': [
       'นั่งเหยียดหลัง',
       'เหยียดหลังด้วยเครื่อง',
@@ -371,6 +376,7 @@ export default {
     ],
   },
   equipment: {
+    'seated-triceps-press-machine': ['ไตรเซปส์เพรสแบบนั่ง', 'เครื่องกดหลังแขน'],
     'seated-back-extension-machine': ['เครื่องยืดหลัง', 'เครื่องฝึกหลังส่วนล่าง'],
     'rotary-torso-machine': ['เครื่องบิดลำตัว', 'เครื่องออกกำลังกายหมุนเอว'],
     'abdominal-crunch-machine': ['เครื่องบริหารหน้าท้องแบบนั่ง', 'เครื่องแอบครันช์'],

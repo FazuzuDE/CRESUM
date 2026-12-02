@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'seated-triceps-press': [
+      'सीटेड ट्रायसेप्स प्रेस',
+      'ट्रायसेप्स प्रेस मशीन',
+      'बसून मशीन डिप',
+    ],
     'machine-seated-back-extension': [
       'सीटेड बॅक एक्स्टेन्शन',
       'मशीनवर पाठ सरळ करणे',
@@ -397,6 +402,7 @@ export default {
     ],
   },
   equipment: {
+    'seated-triceps-press-machine': ['सीटेड ट्रायसेप्स प्रेस', 'ट्रायसेप्स प्रेस मशीन'],
     'seated-back-extension-machine': ['बॅक एक्स्टेन्शन मशीन', 'कंबर सरळ करण्याचे यंत्र'],
     'rotary-torso-machine': ['टॉर्सो रोटेशन मशीन', 'धड फिरवण्याची मशीन'],
     'abdominal-crunch-machine': ['ॲब मशीन', 'सीटेड क्रंच मशीन'],

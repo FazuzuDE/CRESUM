@@ -1,4 +1,8 @@
 export default {
+  'catalog.exercise.seated-triceps-press':
+    'シーテッド・マシントライセプスプレス',
+  'catalog.equipment.seated-triceps-press-machine':
+    'シーテッドトライセプスプレスマシン',
   'catalog.exercise.machine-seated-back-extension':
     '座位マシン・バックエクステンション',
   'catalog.equipment.seated-back-extension-machine':

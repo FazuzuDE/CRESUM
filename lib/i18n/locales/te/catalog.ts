@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.seated-triceps-press': 'కూర్చుని చేసే ట్రైసెప్స్ మెషిన్ ప్రెస్',
+  'catalog.equipment.seated-triceps-press-machine': 'కూర్చుని చేసే ట్రైసెప్స్ ప్రెస్ యంత్రం',
   'catalog.exercise.machine-seated-back-extension': 'కూర్చుని వీపును నిటారుగా చేయడం',
   'catalog.equipment.seated-back-extension-machine':
     'కూర్చుని వీపును నిటారుగా చేసే యంత్రం',

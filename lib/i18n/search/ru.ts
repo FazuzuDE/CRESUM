@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'seated-triceps-press': [
+      'жим на трицепс сидя',
+      'жимы на трицепс сидя',
+      'жим на трицепс в тренажере',
+      'отжимания сидя в тренажёре',
+      'отжимания сидя в тренажере',
+    ],
     'machine-seated-back-extension': [
       'разгибания спины сидя',
       'разгибание спины в тренажере сидя',
@@ -471,6 +478,10 @@ export default {
     ],
   },
   equipment: {
+    'seated-triceps-press-machine': [
+      'тренажёр для жима на трицепс',
+      'машина для отжиманий сидя',
+    ],
     'seated-back-extension-machine': [
       'тренажёр для разгибаний спины',
       'тренажер для разгибания поясницы',

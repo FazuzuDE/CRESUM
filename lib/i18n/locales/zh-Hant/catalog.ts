@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.seated-triceps-press': '坐姿器械三頭肌下壓',
+  'catalog.equipment.seated-triceps-press-machine': '坐姿三頭肌下壓機',
   'catalog.exercise.machine-seated-back-extension': '坐姿器械背伸',
   'catalog.equipment.seated-back-extension-machine': '坐姿背伸訓練機',
   'catalog.exercise.rotary-torso': '坐姿器械軀幹旋轉',

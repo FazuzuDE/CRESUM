@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'seated-triceps-press': [
+      'ضغط الترايسبس جلوسا',
+      'جهاز ضغط الترايسبس',
+      'تمرين الديبس جلوسا على الجهاز',
+    ],
     'machine-seated-back-extension': [
       'تمديد الظهر على الجهاز',
       'تمديد أسفل الظهر جلوسا',
@@ -394,6 +399,10 @@ export default {
     ],
   },
   equipment: {
+    'seated-triceps-press-machine': [
+      'ضغط الترايسبس جلوسا',
+      'جهاز ضغط الترايسبس',
+    ],
     'seated-back-extension-machine': ['جهاز بسط الظهر', 'آلة تمديد أسفل الظهر'],
     'rotary-torso-machine': ['آلة دوران الجذع', 'جهاز لف الجذع'],
     'abdominal-crunch-machine': ['جهاز عضلات البطن', 'ماكينة كرنش جلوس'],

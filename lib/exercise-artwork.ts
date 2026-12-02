@@ -149,6 +149,10 @@ const rotaryTorsoPair = {
   start: require('../assets/exercises/rotary-torso/start.webp'),
   finish: require('../assets/exercises/rotary-torso/finish.webp'),
 };
+const seatedTricepsPressPair = {
+  start: require('../assets/exercises/seated-triceps-press/start.webp'),
+  finish: require('../assets/exercises/seated-triceps-press/finish.webp'),
+};
 const seatedBackExtensionPair = {
   start: require('../assets/exercises/machine-seated-back-extension/start.webp'),
   finish: require('../assets/exercises/machine-seated-back-extension/finish.webp'),
@@ -543,6 +547,10 @@ const femalePairs: Readonly<
     start: require('../assets/exercises/rotary-torso/female/start.webp'),
     finish: require('../assets/exercises/rotary-torso/female/finish.webp'),
   },
+  'seated-triceps-press': {
+    start: require('../assets/exercises/seated-triceps-press/female/start.webp'),
+    finish: require('../assets/exercises/seated-triceps-press/female/finish.webp'),
+  },
   'machine-seated-back-extension': {
     start: require('../assets/exercises/machine-seated-back-extension/female/start.webp'),
     finish: require('../assets/exercises/machine-seated-back-extension/female/finish.webp'),
@@ -830,6 +838,8 @@ export function resolveExerciseArtwork(
   if (variantId === 'seated-abdominal-crunch')
     return seatedAbdominalCrunchPair[phase];
   if (variantId === 'rotary-torso') return rotaryTorsoPair[phase];
+  if (variantId === 'seated-triceps-press')
+    return seatedTricepsPressPair[phase];
   if (variantId === 'machine-seated-back-extension')
     return seatedBackExtensionPair[phase];
   if (variantId === 'stair-climbing') return stairClimbingPair[phase];

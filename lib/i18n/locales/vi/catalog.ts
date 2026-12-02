@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.seated-triceps-press': 'Đẩy tay sau ngồi trên máy',
+  'catalog.equipment.seated-triceps-press-machine': 'Máy đẩy tay sau ngồi',
   'catalog.exercise.machine-seated-back-extension': 'Duỗi lưng khi ngồi',
   'catalog.equipment.seated-back-extension-machine': 'Máy duỗi lưng ngồi',
   'catalog.exercise.rotary-torso': 'Xoay thân người trên máy khi ngồi',

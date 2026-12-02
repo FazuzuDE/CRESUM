@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.seated-triceps-press': 'Tlak na triceps vsedě na stroji',
+  'catalog.equipment.seated-triceps-press-machine':
+    'Stroj na tlak na triceps vsedě',
   'catalog.exercise.machine-seated-back-extension': 'Extenze zad vsedě',
   'catalog.equipment.seated-back-extension-machine':
     'Stroj na extenzi zad vsedě',

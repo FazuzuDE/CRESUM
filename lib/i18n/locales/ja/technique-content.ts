@@ -1,4 +1,12 @@
 export default {
+  'guide.seated-triceps-press.scope': 'シーテッド・マシントライセプスプレス',
+  'guide.seated-triceps-press.setup.0':
+    '肘を曲げてグリップを握れる高さに座面を調整し、背中を背もたれにつけて足裏を床に置きます。',
+  'guide.seated-triceps-press.movement.0':
+    '息を吐きながら肘を伸ばし、両方のグリップを滑らかに押し下げます。息を吸いながらゆっくり戻します。',
+  'guide.seated-triceps-press.checks.0': '手首をまっすぐに保ちます。',
+  'guide.seated-triceps-press.mistakes.0':
+    '肩をすくめたり上体を前に倒したりせず、重りを勢いよく落とさないでください。',
   'guide.machine-seated-back-extension.scope':
     '座位マシン・バックエクステンション',
   'guide.machine-seated-back-extension.setup.0':

@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.seated-triceps-press': 'Siddende tricepspres i maskine',
+  'catalog.equipment.seated-triceps-press-machine':
+    'Maskine til siddende tricepspres',
   'catalog.exercise.machine-seated-back-extension': 'Siddende rygstræk',
   'catalog.equipment.seated-back-extension-machine':
     'Maskine til siddende rygstræk',

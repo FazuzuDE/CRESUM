@@ -1,4 +1,12 @@
 export default {
+  'guide.seated-triceps-press.scope': 'बैठकर मशीन पर ट्राइसेप्स प्रेस',
+  'guide.seated-triceps-press.setup.0':
+    'सीट को ऐसे समायोजित करें कि कोहनियाँ मोड़कर हैंडल पकड़ सकें। पीठ को सहारे पर और पैरों को फर्श पर रखें।',
+  'guide.seated-triceps-press.movement.0':
+    'साँस छोड़ते हुए कोहनियाँ धीरे से सीधी करें और हैंडल नीचे दबाएँ। साँस लेते हुए हैंडल को नियंत्रण से ऊपर लौटाएँ।',
+  'guide.seated-triceps-press.checks.0': 'कलाइयाँ सीधी रखें।',
+  'guide.seated-triceps-press.mistakes.0':
+    'कंधे न उचकाएँ, आगे न झुकें और वज़न को गिरने न दें।',
   'guide.machine-seated-back-extension.scope': 'बैठकर पीठ सीधी करना',
   'guide.machine-seated-back-extension.setup.0':
     'हल्का वज़न चुनें, दोनों पैर प्लेटफ़ॉर्म पर रखें और ऊपरी पीठ को रोलर से टिकाएँ।',
