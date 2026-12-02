@@ -1,5 +1,15 @@
 # CRESUM — Product Definition
 
+## Competitive follow-up — approved 2026-12-02
+
+Eight additional directions extend the existing product: original workout
+time zone, opt-in diagnostics and feedback, additional set types, remaining
+duration estimates, Home density and module customization, immediate personal
+record feedback, Strava interoperability and external AI assistant discovery.
+Reuse existing Home layout, timer, set-type and analytics contracts. No
+automatic external sharing or new vendor is approved. See
+[competitive specification](COMPETITIVE_ROADMAP.md#follow-up--approved-2026-12-02).
+
 ## Competitive follow-up — approved 2026-11-30
 
 The owner approved twelve additions covering interaction continuity, upgrade
