@@ -1,4 +1,7 @@
 export default {
+  'workout.startSetAfterRest': 'Commencer la série',
+  'workout.observedRest': 'Repos prévu {{planned}} · réel {{actual}}',
+  'workout.unknownRest': 'Inconnu',
   'workout.replaceExercise': 'Remplacer l’exercice',
   'workout.originalExercise': 'Exercice d’origine : {{name}}',
   'workout.replaceExerciseWarning':

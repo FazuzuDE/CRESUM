@@ -160,6 +160,8 @@ function session(
     return invalid();
   const gym = value.gym;
   if (gym !== undefined && !isGymProfile(gym)) return invalid();
+  const tracking = value.restTrackingSetId;
+  if (tracking !== undefined && !string(tracking)) return invalid();
   const effort = value.effort;
   if (effort !== undefined && (kind !== 'history' || !isSessionEffort(effort)))
     return invalid();
@@ -272,6 +274,13 @@ function session(
           !string(set.reps) ||
           (set.otherSideReps !== undefined && !string(set.otherSideReps)) ||
           !optionalNumber(set.completedAt) ||
+          (set.plannedRestAfterSeconds !== undefined &&
+            (!validRestSeconds(set.plannedRestAfterSeconds) ||
+              set.completedAt === undefined)) ||
+          (set.observedRestAfterMs !== undefined &&
+            (set.plannedRestAfterSeconds === undefined ||
+              !Number.isSafeInteger(set.observedRestAfterMs) ||
+              !optionalNumber(set.observedRestAfterMs))) ||
           (set.type !== undefined && !isSetType(set.type)) ||
           (set.entered !== undefined && set.entered !== true) ||
           (set.plannedWeight !== undefined && set.plannedWeight !== true) ||
@@ -283,6 +292,12 @@ function session(
           return invalid();
         return {
           id: set.id,
+          ...(set.plannedRestAfterSeconds === undefined
+            ? {}
+            : { plannedRestAfterSeconds: set.plannedRestAfterSeconds }),
+          ...(set.observedRestAfterMs === undefined
+            ? {}
+            : { observedRestAfterMs: set.observedRestAfterMs }),
           weight: legacy ? set.weight.replace(',', '.') : set.weight,
           reps: set.reps,
           ...(set.type === undefined ? {} : { type: set.type }),
@@ -346,6 +361,17 @@ function session(
       ? {}
       : { baseRestSeconds: value.baseRestSeconds }),
     restEndsAt: value.restEndsAt as number | undefined,
+    ...(kind === 'active' &&
+    value.restEndsAt !== undefined &&
+    tracking !== undefined &&
+    exercises.some(({ sets }) =>
+      sets.some(
+        (set) =>
+          set.id === tracking && set.plannedRestAfterSeconds !== undefined,
+      ),
+    )
+      ? { restTrackingSetId: tracking }
+      : {}),
     ...(supersets === undefined
       ? {}
       : {

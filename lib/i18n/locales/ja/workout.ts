@@ -1,4 +1,7 @@
 export default {
+  'workout.startSetAfterRest': 'セット開始',
+  'workout.observedRest': '予定休憩 {{planned}} · 実際 {{actual}}',
+  'workout.unknownRest': '不明',
   'workout.replaceExercise': '種目を変更',
   'workout.originalExercise': '元の種目：{{name}}',
   'workout.replaceExerciseWarning':

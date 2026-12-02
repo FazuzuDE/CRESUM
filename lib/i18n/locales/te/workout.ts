@@ -1,4 +1,7 @@
 export default {
+  'workout.startSetAfterRest': 'సెట్ ప్రారంభించండి',
+  'workout.observedRest': 'ప్రణాళిక విశ్రాంతి {{planned}} · వాస్తవం {{actual}}',
+  'workout.unknownRest': 'తెలియదు',
   'workout.replaceExercise': 'వ్యాయామాన్ని మార్చండి',
   'workout.originalExercise': 'అసలు వ్యాయామం: {{name}}',
   'workout.replaceExerciseWarning':

@@ -1,4 +1,7 @@
 export default {
+  'workout.startSetAfterRest': 'ابدأ المجموعة',
+  'workout.observedRest': 'الراحة المخططة {{planned}} · الفعلية {{actual}}',
+  'workout.unknownRest': 'غير معروف',
   'workout.replaceExercise': 'استبدال التمرين',
   'workout.originalExercise': 'التمرين الأصلي: {{name}}',
   'workout.replaceExerciseWarning':

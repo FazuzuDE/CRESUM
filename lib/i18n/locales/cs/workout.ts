@@ -1,4 +1,8 @@
 export default {
+  'workout.startSetAfterRest': 'Začít sérii',
+  'workout.observedRest':
+    'Plánovaný odpočinek {{planned}} · skutečný {{actual}}',
+  'workout.unknownRest': 'Neznámý',
   'workout.replaceExercise': 'Nahradit cvik',
   'workout.originalExercise': 'Původní cvik: {{name}}',
   'workout.replaceExerciseWarning':

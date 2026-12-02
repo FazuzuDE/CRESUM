@@ -1,6 +1,7 @@
 import { defaultTemplates, exerciseLibrary } from '../workout-catalog';
 import {
   appendExercise,
+  finishWorkout,
   moveWorkoutExercise,
   startWorkout,
   toggleSet,
@@ -103,12 +104,7 @@ it('automatic progression follows the reordered program', () => {
 
 it('recovers the reordered active workout after reopening without modifying templates or history', async () => {
   const before = fixture();
-  const previous = {
-    ...before,
-    id: 'history-id',
-    finishedAt: 5000,
-    restEndsAt: undefined,
-  };
+  const previous = { ...finishWorkout(before, 5000), id: 'history-id' };
   const initial = {
     ...emptyWorkoutState(),
     activeWorkout: before,
@@ -133,6 +129,7 @@ it('recovers the reordered active workout after reopening without modifying temp
   expect(data.activeWorkout?.exercises[3]).toEqual(before.exercises[0]);
   expect(data.activeWorkout?.currentExerciseIndex).toBe(3);
   expect(data.activeWorkout?.restEndsAt).toBe(before.restEndsAt);
+  expect(data.activeWorkout?.restTrackingSetId).toBe(before.restTrackingSetId);
   expect(data.templates).toEqual(initial.templates);
   expect(data.history).toEqual(initial.history);
   expect(data.schemaVersion).toBe(1);

@@ -1,4 +1,7 @@
 export default {
+  'workout.startSetAfterRest': 'सेट शुरू करें',
+  'workout.observedRest': 'तय आराम {{planned}} · वास्तविक {{actual}}',
+  'workout.unknownRest': 'अज्ञात',
   'workout.replaceExercise': 'व्यायाम बदलें',
   'workout.originalExercise': 'मूल व्यायाम: {{name}}',
   'workout.replaceExerciseWarning':

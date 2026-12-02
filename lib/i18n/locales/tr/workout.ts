@@ -1,4 +1,7 @@
 export default {
+  'workout.startSetAfterRest': 'Seti başlat',
+  'workout.observedRest': 'Planlanan dinlenme {{planned}} · gerçek {{actual}}',
+  'workout.unknownRest': 'Bilinmiyor',
   'workout.replaceExercise': 'Egzersizi değiştir',
   'workout.originalExercise': 'Orijinal egzersiz: {{name}}',
   'workout.replaceExerciseWarning':

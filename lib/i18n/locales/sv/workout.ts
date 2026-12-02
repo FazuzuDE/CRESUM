@@ -1,4 +1,7 @@
 export default {
+  'workout.startSetAfterRest': 'Starta set',
+  'workout.observedRest': 'Planerad vila {{planned}} · faktisk {{actual}}',
+  'workout.unknownRest': 'Okänd',
   'workout.replaceExercise': 'Byt övning',
   'workout.originalExercise': 'Ursprunglig övning: {{name}}',
   'workout.replaceExerciseWarning':
