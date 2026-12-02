@@ -91,7 +91,12 @@ export function useRestNotifications(
             deadline,
             title: displayTitle,
             nextExercise: exercise
-              ? `${nextExerciseLabel} · ${Array.from(workoutExerciseLabel(locale, exercise)).slice(0, 120).join('')}`
+              ? [
+                  nextExerciseLabel,
+                  Array.from(workoutExerciseLabel(locale, exercise))
+                    .slice(0, 120)
+                    .join(''),
+                ].join(' · ')
               : undefined,
           }
         : null,

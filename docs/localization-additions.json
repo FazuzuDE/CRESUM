@@ -4010,5 +4010,29 @@
     "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'life-fitness-insignia-triceps-press'/ObjectLiteralExpression",
     "kind": "bibliography",
     "reason": "Original professional-source title or publisher."
+  },
+  {
+    "file": "lib/rest-display-native.android.ts",
+    "line": 11,
+    "text": "CresumRestDisplay",
+    "context": "StringLiteral/CallExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Expo Modules lookup name for the Android rest countdown."
+  },
+  {
+    "file": "lib/rest-display-native.ios.ts",
+    "line": 5,
+    "text": "ExpoWidgets",
+    "context": "StringLiteral/CallExpression/PrefixUnaryExpression/IfStatement/Block",
+    "kind": "internal",
+    "reason": "Expo Modules lookup name used to detect Live Activity support."
+  },
+  {
+    "file": "lib/rest-live-activity.tsx",
+    "line": 15,
+    "text": "CresumRest",
+    "context": "StringLiteral/CallExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "ActivityKit layout identifier for the CRESUM rest countdown."
   }
 ]
