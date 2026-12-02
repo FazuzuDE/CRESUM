@@ -1,4 +1,9 @@
 export default {
+  'feedback.title': 'Feedback',
+  'feedback.prompt': 'Describe a problem or suggest an improvement',
+  'feedback.details': 'Include technical details',
+  'feedback.share': 'Share message',
+  'feedback.error': 'Could not open sharing. Try again.',
   'gym.title': 'Gyms',
   'gym.next': 'Gym for the next workout',
   'gym.none': 'No gym',

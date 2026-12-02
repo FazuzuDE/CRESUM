@@ -1,4 +1,9 @@
 export default {
+  'feedback.title': 'Palaute',
+  'feedback.prompt': 'Kuvaile ongelmaa tai ehdota parannusta',
+  'feedback.details': 'Liitä tekniset tiedot',
+  'feedback.share': 'Jaa viesti',
+  'feedback.error': 'Jakovalikkoa ei voitu avata. Yritä uudelleen.',
   'gym.title': 'Kuntosalit',
   'gym.next': 'Seuraavan treenin kuntosali',
   'gym.none': 'Ei kuntosalia',

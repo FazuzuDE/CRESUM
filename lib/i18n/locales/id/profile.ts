@@ -1,4 +1,9 @@
 export default {
+  'feedback.title': 'Masukan',
+  'feedback.prompt': 'Jelaskan masalah atau sarankan perbaikan',
+  'feedback.details': 'Sertakan informasi teknis',
+  'feedback.share': 'Bagikan pesan',
+  'feedback.error': 'Menu berbagi tidak dapat dibuka. Coba lagi.',
   'gym.title': 'Gym',
   'gym.next': 'Gym untuk latihan berikutnya',
   'gym.none': 'Tanpa gym',

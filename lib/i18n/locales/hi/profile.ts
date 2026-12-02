@@ -1,4 +1,9 @@
 export default {
+  'feedback.title': 'प्रतिक्रिया',
+  'feedback.prompt': 'समस्या बताएँ या सुधार का सुझाव दें',
+  'feedback.details': 'तकनीकी जानकारी शामिल करें',
+  'feedback.share': 'संदेश साझा करें',
+  'feedback.error': 'साझा करने का मेन्यू नहीं खुल सका। फिर कोशिश करें।',
   'gym.title': 'जिम',
   'gym.next': 'अगली कसरत के लिए जिम',
   'gym.none': 'कोई जिम नहीं',

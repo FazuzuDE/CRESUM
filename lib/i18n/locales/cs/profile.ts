@@ -1,4 +1,9 @@
 export default {
+  'feedback.title': 'Zpětná vazba',
+  'feedback.prompt': 'Popište problém nebo navrhněte zlepšení',
+  'feedback.details': 'Připojit technické údaje',
+  'feedback.share': 'Sdílet zprávu',
+  'feedback.error': 'Nabídku sdílení se nepodařilo otevřít. Zkuste to znovu.',
   'gym.title': 'Posilovny',
   'gym.next': 'Posilovna pro příští trénink',
   'gym.none': 'Bez posilovny',

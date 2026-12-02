@@ -1,4 +1,9 @@
 export default {
+  'feedback.title': 'Góp ý',
+  'feedback.prompt': 'Mô tả sự cố hoặc đề xuất cải tiến',
+  'feedback.details': 'Đính kèm thông tin kỹ thuật',
+  'feedback.share': 'Chia sẻ tin nhắn',
+  'feedback.error': 'Không mở được trình đơn chia sẻ. Vui lòng thử lại.',
   'gym.title': 'Phòng tập',
   'gym.next': 'Phòng tập cho buổi tập tiếp theo',
   'gym.none': 'Không chọn phòng tập',

@@ -1,4 +1,9 @@
 export default {
+  'feedback.title': 'رائے اور تجاویز',
+  'feedback.prompt': 'مسئلہ بیان کریں یا بہتری تجویز کریں',
+  'feedback.details': 'تکنیکی تفصیلات شامل کریں',
+  'feedback.share': 'پیغام شیئر کریں',
+  'feedback.error': 'شیئرنگ مینو نہیں کھل سکا۔ دوبارہ کوشش کریں۔',
   'gym.title': 'جم',
   'gym.next': 'اگلی ورزش کے لیے جم',
   'gym.none': 'کوئی جم نہیں',

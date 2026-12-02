@@ -1,4 +1,9 @@
 export default {
+  'feedback.title': 'Geri bildirim',
+  'feedback.prompt': 'Bir sorunu açıklayın veya bir iyileştirme önerin',
+  'feedback.details': 'Teknik bilgileri ekle',
+  'feedback.share': 'Mesajı paylaş',
+  'feedback.error': 'Paylaşım menüsü açılamadı. Tekrar deneyin.',
   'gym.title': 'Spor salonları',
   'gym.next': 'Sonraki antrenman için salon',
   'gym.none': 'Salon yok',

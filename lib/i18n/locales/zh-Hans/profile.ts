@@ -1,4 +1,9 @@
 export default {
+  'feedback.title': '意见反馈',
+  'feedback.prompt': '请描述问题或提出改进建议',
+  'feedback.details': '附加技术信息',
+  'feedback.share': '分享消息',
+  'feedback.error': '无法打开分享菜单，请重试。',
   'gym.title': '健身房',
   'gym.next': '下次训练使用的健身房',
   'gym.none': '不选健身房',

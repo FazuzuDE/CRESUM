@@ -1,4 +1,10 @@
 export default {
+  'feedback.title': 'Feedback',
+  'feedback.prompt': 'Descreva um problema ou sugira uma melhoria',
+  'feedback.details': 'Incluir detalhes técnicos',
+  'feedback.share': 'Compartilhar mensagem',
+  'feedback.error':
+    'Não foi possível abrir o menu de compartilhamento. Tente novamente.',
   'gym.title': 'Academias',
   'gym.next': 'Academia do próximo treino',
   'gym.none': 'Sem academia',

@@ -1,4 +1,9 @@
 export default {
+  'feedback.title': 'अभिप्राय',
+  'feedback.prompt': 'समस्या सांगा किंवा सुधारणा सुचवा',
+  'feedback.details': 'तांत्रिक माहिती जोडा',
+  'feedback.share': 'संदेश शेअर करा',
+  'feedback.error': 'शेअर करण्याचा मेनू उघडला नाही. पुन्हा प्रयत्न करा.',
   'gym.title': 'व्यायामशाळा',
   'gym.next': 'पुढील व्यायामासाठी व्यायामशाळा',
   'gym.none': 'व्यायामशाळा नाही',

@@ -7,7 +7,7 @@ import { WorkoutTemplates } from '../../components/WorkoutTemplates';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { completeOnboardingForTest } from './onboarding-fixture';
 import { defaultTemplates } from '../workout-catalog';
-import { ScrollView, Text } from 'react-native';
+import { ScrollView, Share, Text, TextInput } from 'react-native';
 import { BrandHeader } from '../../components/BrandHeader';
 
 const { act, create } = jest.requireActual('react-test-renderer');
@@ -131,4 +131,59 @@ it('keeps the Profile tab and navigation to Home functional', async () => {
     view.root.findAllByProps({ testID: 'home-drag-primary' }).length,
   ).toBeGreaterThan(0);
   await act(async () => view.unmount());
+});
+
+it('shares only the displayed feedback and preserves the draft on failure or dismissal', async () => {
+  const share = jest
+    .spyOn(Share, 'share')
+    .mockRejectedValueOnce(new Error())
+    .mockResolvedValue({
+      action: Share.dismissedAction,
+      activityType: undefined,
+    });
+  let view!: ReturnType<typeof create>;
+  try {
+    await act(async () => {
+      view = create(
+        <ProfileSettings
+          templates={[]}
+          busy={false}
+          version="0.4.3"
+          createTemplate={jest.fn()}
+          updateTemplate={jest.fn()}
+          deleteTemplate={jest.fn()}
+        />,
+      );
+    });
+    const button = (title: string) =>
+      view.root
+        .findAllByType(AppButton)
+        .find((b: { props: { title: string } }) => b.props.title === title);
+    act(() => button('Feedback').props.onPress());
+    expect(button('Share message').props.disabled).toBe(true);
+    act(() => view.root.findByType(TextInput).props.onChangeText('Test draft'));
+    expect(share).not.toHaveBeenCalled();
+    await act(async () => button('Share message').props.onPress());
+    expect(share).toHaveBeenLastCalledWith({ message: 'Test draft' });
+    expect(
+      view.root.findAllByProps({ accessibilityRole: 'alert' }).length,
+    ).toBeGreaterThan(0);
+    act(() => button('Include technical details').props.onPress());
+    const preview = view.root
+      .findAllByType(Text)
+      .map((n: { props: { children: unknown } }) => n.props.children)
+      .find(
+        (s: unknown) =>
+          typeof s === 'string' && s.startsWith('CRESUM 0.4.03 · '),
+      );
+    expect(preview).toBeDefined();
+    await act(async () => button('Share message').props.onPress());
+    expect(share).toHaveBeenLastCalledWith({
+      message: 'Test draft\n\n' + preview,
+    });
+    expect(view.root.findByType(TextInput).props.value).toBe('Test draft');
+  } finally {
+    share.mockRestore();
+    act(() => view?.unmount());
+  }
 });

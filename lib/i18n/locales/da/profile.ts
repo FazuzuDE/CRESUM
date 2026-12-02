@@ -1,4 +1,9 @@
 export default {
+  'feedback.title': 'Giv feedback',
+  'feedback.prompt': 'Beskriv et problem, eller foreslå en forbedring',
+  'feedback.details': 'Medtag tekniske oplysninger',
+  'feedback.share': 'Del besked',
+  'feedback.error': 'Delingsmenuen kunne ikke åbnes. Prøv igen.',
   'gym.title': 'Træningscentre',
   'gym.next': 'Center til næste træning',
   'gym.none': 'Intet center',

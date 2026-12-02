@@ -1,4 +1,9 @@
 export default {
+  'feedback.title': 'ملاحظات واقتراحات',
+  'feedback.prompt': 'صِف مشكلة أو اقترح تحسينًا',
+  'feedback.details': 'إرفاق التفاصيل التقنية',
+  'feedback.share': 'مشاركة الرسالة',
+  'feedback.error': 'تعذّر فتح قائمة المشاركة. حاول مرة أخرى.',
   'gym.title': 'الصالات الرياضية',
   'gym.next': 'الصالة للتمرين القادم',
   'gym.none': 'بدون صالة',

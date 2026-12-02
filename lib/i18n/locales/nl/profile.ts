@@ -1,4 +1,10 @@
 export default {
+  'feedback.title': 'Feedback geven',
+  'feedback.prompt': 'Beschrijf een probleem of stel een verbetering voor',
+  'feedback.details': 'Technische gegevens toevoegen',
+  'feedback.share': 'Bericht delen',
+  'feedback.error':
+    'Het deelmenu kon niet worden geopend. Probeer het opnieuw.',
   'gym.title': 'Sportscholen',
   'gym.next': 'Sportschool voor de volgende training',
   'gym.none': 'Geen sportschool',
