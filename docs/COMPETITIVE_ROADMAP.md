@@ -570,3 +570,104 @@ All twelve directions are approved. Merge overlapping requirements into
 their owning workstreams, preserve prior decisions and recheck source before
 implementation. All new app-controlled text requires every registry locale.
 Native acceptance and detailed UX/algorithm choices remain separate.
+
+## Follow-up — approved 2026-12-02
+
+Baseline: develop 0.4.19; PR #419 merged, photo prototype #420 open.
+Targeted audit of workout-model, engine, repository, history, analytics,
+Home layout and product contracts. Eight approved directions extend existing
+workstreams. Acceptance rules below are proposed, not implementation claims.
+
+### P0 — Original workout time zone
+
+Extend P0.1 and History/calendar contracts. WorkoutSession currently records
+epoch timestamps without an original zone. Capture the IANA zone at session
+start and completion context where available, including offset/local date
+when needed for durable display. Preserve absolute instants and define one
+consistent original completion-day policy for History and calendar; do not
+silently change rolling elapsed-time analytics. Legacy/imported records with
+unknown zone remain unknown, using the existing display fallback explicitly.
+Review backup, sharing, cloud capability and fragment identity compatibility.
+Test midnight, travel, DST gaps/folds, unavailable zone, older snapshots and
+offline upgrades. Do not infer location or request GPS.
+
+### P0 — Diagnostics and feedback
+
+Reuse existing error/retry and sync status flows. Provide a Profile feedback
+entry for bug reports and improvement suggestions. Reuse the planned missing
+exercise suggestion transport where appropriate. Optional diagnostic preview
+may include app/build version, OS, device model and bounded sanitized error
+codes; exclude workout contents, identity, tokens, file paths and secrets
+by default. Explicit consent before sharing, no background telemetry added
+by this approval. Define local draft, offline failure, deletion/retention,
+rate limiting and delivery success semantics. No provider or backend selected.
+
+### P1 — Additional set types
+
+Extend the existing warmup/working SetType, per-type rest, set editor and
+superset support. Add explicit drop-set sequences with actual load/reps for
+each segment and an optional independent performed-to-failure marker; failure
+is not necessarily a mutually exclusive set type or an inferred RIR value.
+Rest-pause and Myo-reps remain later discovery. Define rest, volume, record
+eligibility and progression rules, stable segment identity, undo/removal,
+backup/import and cloud capability before enabling. Do not reinterpret legacy
+sets or duplicate volume; unsupported sync must preserve local logs.
+
+### P1 — Remaining workout duration estimate
+
+Extend existing workout/rest/cardio and observed-rest data, not another timer.
+Estimate unfinished planned work, remaining current rest, superset transitions,
+cardio and exercise changes using comparable measured history where available.
+Clearly label estimates, use a range or honest insufficient-data state,
+and distinguish actual elapsed time from predicted completion. Recompute
+after user edits, pause, skip or substitution; no fabricated measured set
+duration. Test zero remaining work, incomplete history, supersets, HIIT,
+clock changes and mixed activities. No fixed duration defaults approved.
+
+### P1 — Home customization and compact mode
+
+Reuse lib/home-layout.ts and its version-1 HomeLayoutRepository, which already
+preserve order/visibility of week, primary, summary, latest and templates.
+Primary start/resume cannot be hidden. Extend existing editor with optional
+compact density and additional approved analytics modules only where absent.
+Keep the current default layout, glass, branding, accessibility touch targets,
+and user's saved ordering. Provide reset and safe migration of preferences.
+Test long-press/reorder, hidden modules, narrow screens, large text, RTL,
+offline persistence and existing installations. No second layout repository.
+
+### P1 — Immediate personal record feedback
+
+Extend P1.3 and the existing shared estimated-1RM projection. Compare an
+eligible durably saved working set with comparable prior lifetime records
+for the exact exercise variant and metric. Distinguish weight, repetitions
+and estimated 1RM; never compare incompatible variants or label an estimate
+as measured strength. Nonblocking notification after successful persistence,
+not on draft edits; no duplicate alerts after retry, restart, import or sync.
+Define first-record, ties, undo and warm-up eligibility. Preserve current
+set/rest flow and accessibility; visual design needs focused review.
+
+### P2 — Strava interoperability
+
+Feasibility after Core gates. Verify current official API scopes, partner
+terms, supported activity fields and whether structured strength sets are
+actually writable; do not promise unavailable endpoints. Start with explicit
+opt-in export of supported completed activities, stable external IDs,
+idempotent retries and no duplicate HealthKit/Health Connect uploads.
+Keep unsupported fields local, show truthful partial export, allow disconnect
+and revoke access. No background publication, token exposure or vendor
+contract approved. Native and end-to-end account testing are separate.
+
+### P3 — External AI assistants
+
+Discovery only, alongside P3.1 AI coach. Evaluate an optional read-only,
+least-privilege interface for user-selected statistics with scoped consent,
+revocation, expiration and data minimization. Keep offline logging independent.
+Do not expose raw credentials, private photos or unrelated history. Treat
+external content as untrusted; no automatic program edits, set writes or
+medical advice. Any future write access needs separate approval and explicit
+user confirmation. Review privacy, provider terms, security and cost before
+choosing a protocol or vendor.
+
+All eight directions are approved. Recheck live source before each focused
+PR, preserve existing work and all registry locales, and keep physical-device
+acceptance separate from automated checks.
