@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search-only aliases. They never change exercise identities or stored names.
   exercise: {
+    'rotary-torso': [
+      'मशीन पर धड़ घुमाना',
+      'बैठकर कमर घुमाना',
+      'सीटेड टॉर्सो रोटेशन',
+      'रोटरी टॉर्सो',
+      'ओब्लिक ट्विस्ट मशीन',
+    ],
     'seated-abdominal-crunch': [
       'मशीन क्रंच',
       'सीटेड एब क्रंच',
@@ -384,6 +391,7 @@ export default {
   },
 
   equipment: {
+    'rotary-torso-machine': ['टॉर्सो रोटेशन मशीन', 'धड़ घुमाने का उपकरण'],
     'abdominal-crunch-machine': ['एब मशीन', 'सीटेड क्रंच मशीन'],
     'glute-ham-developer': ['GHD बेंच', 'ग्लूट हैम मशीन'],
     'standing-leg-curl-machine': [

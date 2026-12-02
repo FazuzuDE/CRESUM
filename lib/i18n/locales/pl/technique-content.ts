@@ -1,4 +1,13 @@
 export default {
+  'guide.rotary-torso.scope': 'Skręty tułowia w siadzie',
+  'guide.rotary-torso.setup.0':
+    'Usiądź prosto, oprzyj stopy na podstawkach i kolana o podpórki. Chwyć oba uchwyty.',
+  'guide.rotary-torso.movement.0':
+    'Obracaj barki razem z ruchomymi podpórkami bez poruszania miednicą. Powoli wróć i ćwicz na obie strony.',
+  'guide.rotary-torso.checks.0':
+    'Zrób wydech podczas skrętu, a wdech podczas powrotu.',
+  'guide.rotary-torso.mistakes.0':
+    'Nie szarp, nie ciągnij rękami i nie wymuszaj zakresu ruchu.',
   'guide.seated-abdominal-crunch.scope': 'Spięcia brzucha siedząc na maszynie',
   'guide.seated-abdominal-crunch.setup.0':
     'Wybierz niewielki ciężar i ustaw siedzisko. Oprzyj golenie o poduszkę i chwyć górne uchwyty.',

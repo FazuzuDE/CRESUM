@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'rotary-torso': [
+      'मशीनवर धड फिरवणे',
+      'बसून कंबर फिरवणे',
+      'सीटेड टॉर्सो रोटेशन',
+      'रोटरी टॉर्सो',
+      'ओब्लिक ट्विस्ट',
+    ],
     'seated-abdominal-crunch': [
       'मशीन क्रंच',
       'सीटेड ॲब क्रंच',
@@ -383,6 +390,7 @@ export default {
     ],
   },
   equipment: {
+    'rotary-torso-machine': ['टॉर्सो रोटेशन मशीन', 'धड फिरवण्याची मशीन'],
     'abdominal-crunch-machine': ['ॲब मशीन', 'सीटेड क्रंच मशीन'],
     'glute-ham-developer': ['GHD बेंच', 'ग्लूट हॅम मशीन'],
     'standing-leg-curl-machine': [

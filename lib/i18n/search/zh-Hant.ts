@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'rotary-torso': [
+      '坐姿轉體',
+      '器械轉體',
+      '坐姿軀幹旋轉',
+      '坐姿側腹旋轉',
+      '坐姿轉體機',
+    ],
     'seated-abdominal-crunch': [
       '坐姿捲腹',
       '器械捲腹',
@@ -222,6 +229,7 @@ export default {
     'lying-barbell-triceps-extension': ['躺姿槓鈴三頭伸展', '槓鈴碎顱者'],
   },
   equipment: {
+    'rotary-torso-machine': ['轉體訓練器', '坐姿軀幹旋轉機'],
     'abdominal-crunch-machine': ['捲腹機', '坐姿腹肌訓練器'],
     'glute-ham-developer': ['GHD 訓練椅', '臀腿訓練器'],
     'standing-leg-curl-machine': ['站姿腿彎舉器材', '站姿屈腿機'],

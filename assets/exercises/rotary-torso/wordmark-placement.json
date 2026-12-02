@@ -1,0 +1,82 @@
+{
+  "male": {
+    "start": {
+      "model": "male",
+      "phase": "start",
+      "artworkRevision": "rotary-torso-887-r1",
+      "placementRevision": "rotary-torso-wordmark-owner-r1",
+      "sourceSha256": "4abb701d28a9540f867a72df1b275d77079a8a556f14d817cf3081342119b73c",
+      "diptychSha256": "aaa45b6c1525ed1c741bbbdf83b562a25f49334da2d22ef163c08ae24c4a412c",
+      "matrixNormalized": [
+        0.0009296659, -3.24646e-5, 3.24646e-5, 0.0009296659, 0.5591893473,
+        0.1035139938
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-dark-side-panel",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "male",
+      "phase": "finish",
+      "artworkRevision": "rotary-torso-887-r1",
+      "placementRevision": "rotary-torso-wordmark-owner-r1",
+      "sourceSha256": "08118e8696bae8396c1156c3a27f6b96c086e2d2b640e6be4a6d36b977e76daa",
+      "diptychSha256": "aaa45b6c1525ed1c741bbbdf83b562a25f49334da2d22ef163c08ae24c4a412c",
+      "matrixNormalized": [
+        0.0009296659, -3.24646e-5, 3.24646e-5, 0.0009296659, 0.5591893473,
+        0.1035139938
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-dark-side-panel",
+      "builtinWordmark": "cresum"
+    }
+  },
+  "female": {
+    "start": {
+      "model": "female",
+      "phase": "start",
+      "artworkRevision": "rotary-torso-887-r1",
+      "placementRevision": "rotary-torso-wordmark-owner-r1",
+      "sourceSha256": "f33a95b9236205c0590ffbd657d6b008b5d25bc4c3540893a0b02b4a2303c571",
+      "diptychSha256": "8da747e2eee4a78908d7594c3bb1e51ceb4eda039c248039ae5384a800a0d580",
+      "matrixNormalized": [
+        0.0009296659, -3.24646e-5, 3.24646e-5, 0.0009296659, 0.5591893473,
+        0.1035139938
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-dark-side-panel",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "female",
+      "phase": "finish",
+      "artworkRevision": "rotary-torso-887-r1",
+      "placementRevision": "rotary-torso-wordmark-owner-r1",
+      "sourceSha256": "6668af5819b3f5c7b5f154658cd7786bca54a9a9fd3a1d91d1c8f9b20b4adcbc",
+      "diptychSha256": "8da747e2eee4a78908d7594c3bb1e51ceb4eda039c248039ae5384a800a0d580",
+      "matrixNormalized": [
+        0.0009296659, -3.24646e-5, 3.24646e-5, 0.0009296659, 0.5591893473,
+        0.1035139938
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-dark-side-panel",
+      "builtinWordmark": "cresum"
+    }
+  }
+}

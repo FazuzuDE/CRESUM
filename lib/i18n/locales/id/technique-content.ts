@@ -1,4 +1,13 @@
 export default {
+  'guide.rotary-torso.scope': 'Rotasi tubuh bagian atas sambil duduk',
+  'guide.rotary-torso.setup.0':
+    'Duduk tegak dengan kaki pada pijakan dan lutut menempel pada bantalan. Pegang kedua pegangan.',
+  'guide.rotary-torso.movement.0':
+    'Putar bahu mengikuti bantalan yang bergerak tanpa menggeser panggul. Kembali perlahan dan latih kedua sisi.',
+  'guide.rotary-torso.checks.0':
+    'Buang napas saat memutar dan tarik napas saat kembali.',
+  'guide.rotary-torso.mistakes.0':
+    'Jangan menghentak, menarik dengan lengan, atau memaksakan jangkauan gerak.',
   'guide.seated-abdominal-crunch.scope': 'Crunch duduk dengan mesin',
   'guide.seated-abdominal-crunch.setup.0':
     'Pilih beban ringan dan atur kursi. Sandarkan tulang kering pada bantalan dan pegang gagang atas.',

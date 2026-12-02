@@ -1,4 +1,12 @@
 export default {
+  'guide.rotary-torso.scope': 'বসে ধড় ঘোরানো',
+  'guide.rotary-torso.setup.0':
+    'সোজা হয়ে বসুন। পা রাখুন পাদানিতে, হাঁটু ঠেকান প্যাডে এবং দুই হাতল ধরুন।',
+  'guide.rotary-torso.movement.0':
+    'শ্রোণি স্থির রেখে সচল প্যাডের সঙ্গে কাঁধ ঘোরান। ধীরে ফিরুন এবং দুই দিকেই অনুশীলন করুন।',
+  'guide.rotary-torso.checks.0': 'ঘোরার সময় শ্বাস ছাড়ুন, ফেরার সময় শ্বাস নিন।',
+  'guide.rotary-torso.mistakes.0':
+    'ঝাঁকুনি দেবেন না, হাত দিয়ে টানবেন না বা জোর করে বেশি ঘুরবেন না।',
   'guide.seated-abdominal-crunch.scope': 'বসে মেশিনে অ্যাব ক্রাঞ্চ',
   'guide.seated-abdominal-crunch.setup.0':
     'হালকা ওজন বেছে সিট ঠিক করুন। পায়ের নিচের অংশের সামনের দিক প্যাডে ঠেকিয়ে ওপরের হাতল ধরুন।',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.rotary-torso': 'बैठकर धड़ घुमाना',
+  'catalog.equipment.rotary-torso-machine': 'धड़ घुमाने की मशीन',
   'catalog.exercise.seated-abdominal-crunch': 'बैठकर मशीन पर एब क्रंच',
   'catalog.equipment.abdominal-crunch-machine': 'एब्डॉमिनल क्रंच मशीन',
   'catalog.exercise.glute-ham-raise': 'GHD पर ग्लूट-हैम रेज़',

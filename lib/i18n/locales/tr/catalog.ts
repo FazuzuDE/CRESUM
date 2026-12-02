@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.rotary-torso': 'Makinede oturarak gövde döndürme',
+  'catalog.equipment.rotary-torso-machine': 'Gövde döndürme makinesi',
   'catalog.exercise.seated-abdominal-crunch':
     'Makinede oturarak karın sıkıştırma',
   'catalog.equipment.abdominal-crunch-machine': 'Karın sıkıştırma makinesi',

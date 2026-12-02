@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.rotary-torso': '坐姿器械軀幹旋轉',
+  'catalog.equipment.rotary-torso-machine': '軀幹旋轉訓練機',
   'catalog.exercise.seated-abdominal-crunch': '坐姿器械捲腹',
   'catalog.equipment.abdominal-crunch-machine': '捲腹訓練器',
   'catalog.exercise.glute-ham-raise': 'GHD 屈膝挺身',

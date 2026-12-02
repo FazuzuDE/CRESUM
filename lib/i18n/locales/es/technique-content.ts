@@ -1,4 +1,12 @@
 export default {
+  'guide.rotary-torso.scope': 'Rotación de torso en máquina',
+  'guide.rotary-torso.setup.0':
+    'Siéntate erguido, con los pies en los apoyos y las rodillas contra las almohadillas. Sujeta ambas empuñaduras.',
+  'guide.rotary-torso.movement.0':
+    'Gira los hombros junto con las almohadillas móviles sin mover la pelvis. Regresa despacio y trabaja ambos lados.',
+  'guide.rotary-torso.checks.0': 'Exhala al girar e inhala al regresar.',
+  'guide.rotary-torso.mistakes.0':
+    'Evita los tirones, no tires con los brazos ni fuerces el recorrido.',
   'guide.seated-abdominal-crunch.scope': 'Crunch sentado en máquina',
   'guide.seated-abdominal-crunch.setup.0':
     'Elige un peso ligero y ajusta el asiento. Apoya las espinillas en la almohadilla y agarra las asas superiores.',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.rotary-torso': 'বসে ধড় ঘোরানো',
+  'catalog.equipment.rotary-torso-machine': 'ধড় ঘোরানোর মেশিন',
   'catalog.exercise.seated-abdominal-crunch': 'বসে মেশিনে অ্যাব ক্রাঞ্চ',
   'catalog.equipment.abdominal-crunch-machine': 'অ্যাবডোমিনাল ক্রাঞ্চ মেশিন',
   'catalog.exercise.glute-ham-raise': 'GHD-তে গ্লুট-হ্যাম রেইজ',

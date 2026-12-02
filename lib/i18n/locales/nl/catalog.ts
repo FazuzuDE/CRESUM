@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.rotary-torso': 'Zittende romprotatie',
+  'catalog.equipment.rotary-torso-machine': 'Romprotatiemachine',
   'catalog.exercise.seated-abdominal-crunch': 'Zittende crunch op de machine',
   'catalog.equipment.abdominal-crunch-machine':
     'Buikspiermachine voor crunches',

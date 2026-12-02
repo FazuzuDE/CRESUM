@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'rotary-torso': [
+      'యంత్రంపై మొండెం తిప్పడం',
+      'కూర్చుని నడుము తిప్పడం',
+      'సీటెడ్ టోర్సో రొటేషన్',
+      'రోటరీ టోర్సో',
+      'పక్క పొత్తికడుపు ట్విస్ట్',
+    ],
     'seated-abdominal-crunch': [
       'మెషీన్ క్రంచ్',
       'సీటెడ్ అబ్ క్రంచ్',
@@ -474,6 +481,7 @@ export default {
     ],
   },
   equipment: {
+    'rotary-torso-machine': ['టోర్సో రొటేషన్ మెషిన్', 'మొండెం తిప్పే పరికరం'],
     'abdominal-crunch-machine': ['అబ్ యంత్రం', 'సీటెడ్ క్రంచ్ యంత్రం'],
     'glute-ham-developer': ['GHD బెంచ్', 'గ్లూట్ హామ్ యంత్రం'],
     'standing-leg-curl-machine': [

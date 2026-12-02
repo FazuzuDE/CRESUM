@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'rotary-torso': [
+      'sittende trunkrotasjon',
+      'rotasjon av overkroppen i maskin',
+      'overkroppsvridning sittende',
+      'rotary torso',
+      'rotasjon for skrå magemuskler',
+    ],
     'seated-abdominal-crunch': [
       'Maskincrunch',
       'Sittende magebøy',
@@ -436,6 +443,10 @@ export default {
     ],
   },
   equipment: {
+    'rotary-torso-machine': [
+      'rotasjonsmaskin for overkroppen',
+      'torsorotasjonsmaskin',
+    ],
     'abdominal-crunch-machine': ['Mageapparat', 'Crunchmaskin'],
     'glute-ham-developer': ['GHD-benk', 'Glute ham developer'],
     'standing-leg-curl-machine': [

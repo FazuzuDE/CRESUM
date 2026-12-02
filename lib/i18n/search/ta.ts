@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'rotary-torso': [
+      'இயந்திரத்தில் உடல் சுழற்சி',
+      'அமர்ந்த உடற்பகுதி திருப்பம்',
+      'உடலை அமர்ந்து திருப்புதல்',
+      'ரோட்டரி டார்சோ',
+      'அமர்ந்த பக்கவாட்டு வயிற்றுப் பயிற்சி',
+    ],
     'seated-abdominal-crunch': [
       'கருவி கிரஞ்ச்',
       'அமர்ந்த கிரஞ்ச்',
@@ -288,6 +295,7 @@ export default {
     ],
   },
   equipment: {
+    'rotary-torso-machine': ['டார்சோ சுழற்சி இயந்திரம்', 'உடலைத் திருப்பும் கருவி'],
     'abdominal-crunch-machine': ['வயிற்றுத் தசை கருவி', 'அமர்ந்த கிரஞ்ச் கருவி'],
     'glute-ham-developer': ['GHD பெஞ்ச்', 'குளூட் ஹாம் கருவி'],
     'standing-leg-curl-machine': [

@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'rotary-torso': [
+      'دوران الجذع على الجهاز',
+      'لف الجذع جلوسا',
+      'لف الخصر على الجهاز',
+      'دوران العضلات المائلة',
+      'روتاري تورسو',
+    ],
     'seated-abdominal-crunch': [
       'كرنش على الجهاز',
       'كرنش جلوسًا',
@@ -380,6 +387,7 @@ export default {
     ],
   },
   equipment: {
+    'rotary-torso-machine': ['آلة دوران الجذع', 'جهاز لف الجذع'],
     'abdominal-crunch-machine': ['جهاز عضلات البطن', 'ماكينة كرنش جلوس'],
     'glute-ham-developer': ['مقعد GHD', 'جهاز غلوت هام'],
     'standing-leg-curl-machine': [

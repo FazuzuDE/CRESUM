@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'rotary-torso': [
+      'bålrotation i maskin',
+      'sittande bålvridning',
+      'bålvridning i maskin',
+      'rotary torso',
+      'rotation för sneda magmuskler',
+    ],
     'seated-abdominal-crunch': [
       'Maskincrunch',
       'Sittande magcrunch',
@@ -381,6 +388,10 @@ export default {
     ],
   },
   equipment: {
+    'rotary-torso-machine': [
+      'maskin för bålrotation',
+      'maskin för bålvridning',
+    ],
     'abdominal-crunch-machine': ['Magmaskin', 'Crunchmaskin'],
     'glute-ham-developer': ['GHD-bänk', 'Glute ham developer'],
     'standing-leg-curl-machine': [

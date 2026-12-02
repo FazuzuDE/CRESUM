@@ -1,4 +1,12 @@
 export default {
+  'guide.rotary-torso.scope': 'Xoay thân người trên máy khi ngồi',
+  'guide.rotary-torso.setup.0':
+    'Ngồi thẳng, đặt bàn chân lên giá đỡ và tựa đầu gối vào đệm. Nắm hai tay cầm.',
+  'guide.rotary-torso.movement.0':
+    'Xoay vai cùng đệm di động, giữ xương chậu cố định. Từ từ trở về và tập cả hai bên.',
+  'guide.rotary-torso.checks.0': 'Thở ra khi xoay, hít vào khi trở về.',
+  'guide.rotary-torso.mistakes.0':
+    'Không giật, không kéo bằng tay và không ép biên độ.',
   'guide.seated-abdominal-crunch.scope': 'Gập bụng ngồi trên máy',
   'guide.seated-abdominal-crunch.setup.0':
     'Chọn mức tạ nhẹ và chỉnh ghế. Tì cẳng chân vào đệm và nắm tay cầm phía trên.',

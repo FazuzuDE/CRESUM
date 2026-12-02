@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'rotary-torso': [
+      'vartalon kierto laitteessa',
+      'istuen tehtävä vartalonkierto',
+      'vartalonkierto istuen',
+      'rotary torso',
+      'vinojen vatsalihasten kierto',
+    ],
     'seated-abdominal-crunch': [
       'Vatsarutistus laitteessa',
       'Istuva vatsarutistus',
@@ -451,6 +458,7 @@ export default {
     ],
   },
   equipment: {
+    'rotary-torso-machine': ['kiertolaite vartalolle', 'vartalon kiertolaite'],
     'abdominal-crunch-machine': ['Vatsalihaslaite', 'Crunch-laite'],
     'glute-ham-developer': ['Glute ham developer', 'GHD-laite'],
     'standing-leg-curl-machine': [

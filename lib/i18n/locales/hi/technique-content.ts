@@ -1,4 +1,12 @@
 export default {
+  'guide.rotary-torso.scope': 'बैठकर धड़ घुमाना',
+  'guide.rotary-torso.setup.0':
+    'सीधे बैठें, पैर टेक पर रखें और घुटने पैड से टिकाएँ। दोनों हैंडल पकड़ें।',
+  'guide.rotary-torso.movement.0':
+    'श्रोणि को स्थिर रखकर कंधों को चलते पैड के साथ घुमाएँ। धीरे लौटें और दोनों तरफ करें।',
+  'guide.rotary-torso.checks.0': 'घुमाते समय साँस छोड़ें और लौटते समय लें।',
+  'guide.rotary-torso.mistakes.0':
+    'झटका न दें, बाँहों से न खींचें और गति की सीमा पर ज़ोर न डालें।',
   'guide.seated-abdominal-crunch.scope': 'बैठकर मशीन पर एब क्रंच',
   'guide.seated-abdominal-crunch.setup.0':
     'हल्का वज़न चुनें और सीट ठीक करें। पिंडलियों के सामने का हिस्सा पैड से टिकाएँ और ऊपर के हैंडल पकड़ें।',

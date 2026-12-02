@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'rotary-torso': [
+      'xoay thân khi ngồi',
+      'xoay thân trên máy',
+      'ngồi vặn thân trên máy',
+      'rotary torso',
+      'xoay cơ bụng chéo khi ngồi',
+    ],
     'seated-abdominal-crunch': [
       'Crunch trên máy',
       'Gập thân ngồi trên máy bụng',
@@ -425,6 +432,7 @@ export default {
     ],
   },
   equipment: {
+    'rotary-torso-machine': ['máy xoay thân', 'máy xoay người ngồi'],
     'abdominal-crunch-machine': ['Máy tập bụng ngồi', 'Máy abdominal crunch'],
     'glute-ham-developer': ['Ghế glute ham developer', 'Máy tập GHD'],
     'standing-leg-curl-machine': ['máy leg curl đứng', 'máy cuốn đùi sau đứng'],

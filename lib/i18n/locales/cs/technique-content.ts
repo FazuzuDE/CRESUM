@@ -1,4 +1,13 @@
 export default {
+  'guide.rotary-torso.scope': 'Rotace trupu vsedě',
+  'guide.rotary-torso.setup.0':
+    'Sedněte si vzpřímeně, opřete chodidla o podložky a kolena o polstrování. Uchopte obě madla.',
+  'guide.rotary-torso.movement.0':
+    'Otáčejte rameny spolu s pohyblivými opěrkami a nepohybujte pánví. Pomalu se vraťte a procvičte obě strany.',
+  'guide.rotary-torso.checks.0':
+    'Při rotaci vydechujte a při návratu se nadechujte.',
+  'guide.rotary-torso.mistakes.0':
+    'Necukejte, netahejte pažemi a nevynucujte rozsah pohybu.',
   'guide.seated-abdominal-crunch.scope': 'Zkracovačky vsedě na stroji',
   'guide.seated-abdominal-crunch.setup.0':
     'Zvol lehkou zátěž a nastav sedadlo. Zapři holeně o válec a uchop horní madla.',

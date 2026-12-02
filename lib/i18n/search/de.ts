@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'rotary-torso': [
+      'Rumpfrotation am Gerät',
+      'Oberkörperrotation im Sitzen',
+      'Rumpfdrehung sitzend',
+      'Rotary Torso',
+      'Rumpfdrehen am Gerät',
+    ],
     'seated-abdominal-crunch': [
       'Bauchcrunch-Maschine im Sitzen',
       'Sitzender Maschinencrunch',
@@ -269,6 +276,10 @@ export default {
     'lying-barbell-triceps-extension': ['Stirndrücken', 'French Press liegend'],
   },
   equipment: {
+    'rotary-torso-machine': [
+      'Torso-Rotationsmaschine',
+      'Gerät für Rumpfrotation',
+    ],
     'abdominal-crunch-machine': ['Bauchmaschine', 'Bauchpressen-Gerät'],
     'glute-ham-developer': ['GHD-Bank', 'Glute-Ham-Bank'],
     'standing-leg-curl-machine': [

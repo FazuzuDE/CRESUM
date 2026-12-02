@@ -1,4 +1,13 @@
 export default {
+  'guide.rotary-torso.scope': 'Siddende kropsrotation',
+  'guide.rotary-torso.setup.0':
+    'Sid oprejst, placer fødderne på støtterne og knæene mod puderne. Tag fat i begge håndtag.',
+  'guide.rotary-torso.movement.0':
+    'Drej skuldrene med de bevægelige puder uden at flytte bækkenet. Vend langsomt tilbage, og træn begge sider.',
+  'guide.rotary-torso.checks.0':
+    'Pust ud under drejet, og træk vejret ind på vej tilbage.',
+  'guide.rotary-torso.mistakes.0':
+    'Undgå at rykke, trække med armene eller tvinge bevægelsen længere.',
   'guide.seated-abdominal-crunch.scope': 'Siddende mavecrunch i maskine',
   'guide.seated-abdominal-crunch.setup.0':
     'Vælg en let vægt, og indstil sædet. Støt underbenene mod puden, og tag fat om de øverste håndtag.',

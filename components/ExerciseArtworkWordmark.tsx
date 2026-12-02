@@ -71,6 +71,8 @@ export function ExerciseArtworkWordmark({
               imageKey === 'glute-ham-developer' ||
               imageKey === 'seated-abdominal-crunch' ||
               imageKey === 'abdominal-crunch-machine' ||
+              imageKey === 'rotary-torso' ||
+              imageKey === 'rotary-torso-machine' ||
               imageKey === 'stair-climbing' ||
               imageKey === 'stair-climber'
                 ? '#d5d9dc'

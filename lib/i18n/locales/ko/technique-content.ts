@@ -1,4 +1,12 @@
 export default {
+  'guide.rotary-torso.scope': '앉아서 몸통 회전',
+  'guide.rotary-torso.setup.0':
+    '몸을 세워 앉아 발을 받침에 두고 무릎을 패드에 댑니다. 양쪽 손잡이를 잡습니다.',
+  'guide.rotary-torso.movement.0':
+    '골반을 고정한 채 움직이는 패드와 함께 어깨를 돌립니다. 천천히 돌아오고 양쪽을 모두 운동합니다.',
+  'guide.rotary-torso.checks.0': '돌릴 때 내쉬고 돌아올 때 들이마십니다.',
+  'guide.rotary-torso.mistakes.0':
+    '반동을 주거나 팔로 당기거나 가동 범위를 무리하게 늘리지 않습니다.',
   'guide.seated-abdominal-crunch.scope': '시티드 머신 크런치',
   'guide.seated-abdominal-crunch.setup.0':
     '가벼운 중량을 선택하고 좌석을 조절하세요. 정강이를 패드에 대고 위쪽 손잡이를 잡으세요.',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.rotary-torso': '座位マシン・トーソローテーション',
+  'catalog.equipment.rotary-torso-machine': 'トーソローテーションマシン',
   'catalog.exercise.seated-abdominal-crunch': 'シーテッド・マシンクランチ',
   'catalog.equipment.abdominal-crunch-machine': 'アブドミナルクランチマシン',
   'catalog.exercise.glute-ham-raise': 'GHDグルートハムレイズ',

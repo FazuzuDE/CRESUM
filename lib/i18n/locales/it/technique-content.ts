@@ -1,4 +1,13 @@
 export default {
+  'guide.rotary-torso.scope': 'Rotazione del busto da seduti',
+  'guide.rotary-torso.setup.0':
+    'Siediti con il busto eretto, i piedi sugli appoggi e le ginocchia contro i cuscinetti. Afferra entrambe le maniglie.',
+  'guide.rotary-torso.movement.0':
+    'Ruota le spalle insieme ai cuscinetti mobili senza muovere il bacino. Torna lentamente e allenati da entrambi i lati.',
+  'guide.rotary-torso.checks.0':
+    'Espira durante la rotazione e inspira al ritorno.',
+  'guide.rotary-torso.mistakes.0':
+    'Evita gli strappi, non tirare con le braccia e non forzare l’ampiezza.',
   'guide.seated-abdominal-crunch.scope': 'Crunch da seduto alla macchina',
   'guide.seated-abdominal-crunch.setup.0':
     'Scegli un carico leggero e regola il sedile. Appoggia le tibie al cuscino e afferra le maniglie superiori.',

@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'rotary-torso': [
+      'skręt tułowia na maszynie',
+      'rotacja tułowia w siadzie',
+      'skręty tułowia na maszynie',
+      'rotary torso',
+      'skręty na mięśnie skośne',
+    ],
     'seated-abdominal-crunch': [
       'Spięcia brzucha na maszynie',
       'Brzuszki siedząc na maszynie',
@@ -271,6 +278,10 @@ export default {
     ],
   },
   equipment: {
+    'rotary-torso-machine': [
+      'maszyna do rotacji tułowia',
+      'przyrząd do skrętów tułowia',
+    ],
     'abdominal-crunch-machine': [
       'Maszyna do brzucha',
       'Maszyna abdominal crunch',

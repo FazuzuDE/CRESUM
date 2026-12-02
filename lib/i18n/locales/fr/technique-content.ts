@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'rotary-torso': {
+    scope: 'Rotation du buste assis',
+    setup: [
+      'Asseyez-vous droit, les pieds sur les repose-pieds et les genoux contre les coussins. Tenez les deux poignées.',
+    ],
+    movement: [
+      'Tournez les épaules avec les coussins mobiles sans bouger le bassin. Revenez lentement et travaillez des deux côtés.',
+    ],
+    checks: ['Expirez en tournant et inspirez au retour.'],
+    mistakes: [
+      'Évitez les à-coups, la traction des bras et les rotations forcées.',
+    ],
+  },
   'seated-abdominal-crunch': {
     scope: 'Crunch assis à la machine',
     setup: [

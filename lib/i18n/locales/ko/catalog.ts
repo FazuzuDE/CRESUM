@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.rotary-torso': '앉아서 몸통 회전',
+  'catalog.equipment.rotary-torso-machine': '몸통 회전 머신',
   'catalog.exercise.seated-abdominal-crunch': '시티드 머신 크런치',
   'catalog.equipment.abdominal-crunch-machine': '복근 크런치 머신',
   'catalog.exercise.glute-ham-raise': 'GHD 글루트 햄 레이즈',

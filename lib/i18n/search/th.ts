@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'rotary-torso': [
+      'นั่งหมุนลำตัว',
+      'บิดลำตัวด้วยเครื่อง',
+      'นั่งบิดเอว',
+      'โรตารีทอร์โซ',
+      'หมุนลำตัวฝึกกล้ามท้องด้านข้าง',
+    ],
     'seated-abdominal-crunch': [
       'ครันช์บนเครื่อง',
       'ครันช์แบบนั่ง',
@@ -357,6 +364,7 @@ export default {
     ],
   },
   equipment: {
+    'rotary-torso-machine': ['เครื่องบิดลำตัว', 'เครื่องออกกำลังกายหมุนเอว'],
     'abdominal-crunch-machine': ['เครื่องบริหารหน้าท้องแบบนั่ง', 'เครื่องแอบครันช์'],
     'glute-ham-developer': ['ม้านั่ง GHD', 'เครื่อง GHD'],
     'standing-leg-curl-machine': ['เครื่องงอขาท่ายืน', 'เครื่องฝึกต้นขาด้านหลังแบบยืน'],

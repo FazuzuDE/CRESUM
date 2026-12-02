@@ -1,4 +1,16 @@
 export const techniqueSources = {
+  'woodside-rotary-torso-demo': {
+    publisher: 'Woodside Health Club',
+    title: 'Technogym Selectorised Selection 900 | Rotary Torso',
+    url: 'https://www.youtube.com/watch?v=j8_rXXZqQKc',
+    checkedOn: '2026-12-01',
+  },
+  'technogym-selection-rotary-torso': {
+    publisher: 'Technogym',
+    title: 'Selection 900 Rotary Torso',
+    url: 'https://www.technogym.com/en-INT/product/selection-900-rotary-torso_MNYP.html',
+    checkedOn: '2026-12-01',
+  },
   'life-fitness-insignia-seated-abdominal-technique': {
     publisher: 'Life Fitness',
     title: 'Insignia Series Abdominal',

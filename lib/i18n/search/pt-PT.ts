@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'rotary-torso': [
+      'rotação do tronco na máquina',
+      'rotação de tronco sentado',
+      'torção do tronco sentado',
+      'rotary torso',
+      'rotação de oblíquos',
+    ],
     'seated-abdominal-crunch': [
       'Crunch na máquina',
       'Flexão do tronco na máquina',
@@ -312,6 +319,10 @@ export default {
     ],
   },
   equipment: {
+    'rotary-torso-machine': [
+      'aparelho de rotação do tronco',
+      'máquina para rotações de tronco',
+    ],
     'abdominal-crunch-machine': ['Máquina de crunch', 'Aparelho de abdominais'],
     'glute-ham-developer': ['Banco GHD', 'Máquina GHD'],
     'standing-leg-curl-machine': [

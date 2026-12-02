@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.rotary-torso': 'Rumpfdrehen im Sitzen',
+  'catalog.equipment.rotary-torso-machine': 'Rumpfdrehmaschine',
   'catalog.exercise.seated-abdominal-crunch': 'Bauchcrunch am Gerät im Sitzen',
   'catalog.equipment.abdominal-crunch-machine': 'Bauchcrunch-Maschine',
   'catalog.exercise.glute-ham-raise': 'Glute-Ham Raise am GHD',

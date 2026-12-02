@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.rotary-torso': 'Vartalon kierto istuen',
+  'catalog.equipment.rotary-torso-machine': 'Vartalonkiertolaite',
   'catalog.exercise.seated-abdominal-crunch': 'Vatsarutistus istuen laitteessa',
   'catalog.equipment.abdominal-crunch-machine': 'Vatsarutistuslaite',
   'catalog.exercise.glute-ham-raise': 'Takareisinousu GHD-laitteessa',

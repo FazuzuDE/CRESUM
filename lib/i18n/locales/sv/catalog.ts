@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.rotary-torso': 'Sittande bålrotation',
+  'catalog.equipment.rotary-torso-machine': 'Bålrotationsmaskin',
   'catalog.exercise.seated-abdominal-crunch': 'Sittande crunch i maskin',
   'catalog.equipment.abdominal-crunch-machine': 'Magmaskin för crunch',
   'catalog.exercise.glute-ham-raise': 'Glute-ham raise på GHD',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.rotary-torso': 'அமர்ந்து உடற்பகுதியைச் சுழற்றுதல்',
+  'catalog.equipment.rotary-torso-machine': 'உடற்பகுதி சுழற்சி இயந்திரம்',
   'catalog.exercise.seated-abdominal-crunch':
     'அமர்ந்து கருவியில் வயிற்றுத் தசை கிரஞ்ச்',
   'catalog.equipment.abdominal-crunch-machine': 'வயிற்றுத் தசை கிரஞ்ச் கருவி',

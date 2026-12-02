@@ -236,6 +236,7 @@ describe('exercise asset specifications', () => {
             'standing-leg-curl',
             'glute-ham-raise',
             'seated-abdominal-crunch',
+            'rotary-torso',
             'stair-climbing',
             'indoor-rowing',
             'treadmill-running',

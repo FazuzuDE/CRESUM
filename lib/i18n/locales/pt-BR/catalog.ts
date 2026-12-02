@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.rotary-torso': 'Rotação de tronco sentado',
+  'catalog.equipment.rotary-torso-machine': 'Máquina de rotação de tronco',
   'catalog.exercise.seated-abdominal-crunch': 'Abdominal na máquina sentado',
   'catalog.equipment.abdominal-crunch-machine': 'Máquina de abdominal',
   'catalog.exercise.glute-ham-raise':

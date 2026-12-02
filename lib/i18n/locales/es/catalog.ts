@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.rotary-torso': 'Rotación de torso en máquina',
+  'catalog.equipment.rotary-torso-machine': 'Máquina de rotación de torso',
   'catalog.exercise.seated-abdominal-crunch': 'Crunch sentado en máquina',
   'catalog.equipment.abdominal-crunch-machine': 'Máquina de abdominales',
   'catalog.exercise.glute-ham-raise': 'Elevación glúteo-femoral en GHD',

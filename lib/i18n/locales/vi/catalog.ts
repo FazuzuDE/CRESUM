@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.rotary-torso': 'Xoay thân người trên máy khi ngồi',
+  'catalog.equipment.rotary-torso-machine': 'Máy xoay thân người',
   'catalog.exercise.seated-abdominal-crunch': 'Gập bụng ngồi trên máy',
   'catalog.equipment.abdominal-crunch-machine': 'Máy gập bụng',
   'catalog.exercise.glute-ham-raise': 'Nâng thân gập gối trên ghế GHD',

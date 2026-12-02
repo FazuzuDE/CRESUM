@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.rotary-torso': 'Skręty tułowia w siadzie',
+  'catalog.equipment.rotary-torso-machine': 'Maszyna do skrętów tułowia',
   'catalog.exercise.seated-abdominal-crunch':
     'Spięcia brzucha siedząc na maszynie',
   'catalog.equipment.abdominal-crunch-machine': 'Maszyna do spięć brzucha',
