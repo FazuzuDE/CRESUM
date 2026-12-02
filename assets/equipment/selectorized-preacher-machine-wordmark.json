@@ -8,27 +8,14 @@
       "sourceSha256": "b8d6fbe11321773d335dc9504b5dd0bd0b9ed333af35b79f9360c18debf3f9a8",
       "diptychSha256": "03a2fb639b1d378a97cd9913720f27c51931a9d27d51272c01209ee4ffb097b4",
       "matrixNormalized": [
-        0.0009867755,
-        -0.0001211608,
-        0.0001211608,
-        0.0009867755,
-        0.5587494968,
+        0.0009867755, -0.0001211608, 0.0001211608, 0.0009867755, 0.5587494968,
         0.1111843265
       ],
       "allowedOffsets": {
-        "x": [
-          -0.006,
-          0.006
-        ],
-        "y": [
-          -0.008,
-          0.008
-        ]
+        "x": [-0.006, 0.006],
+        "y": [-0.008, 0.008]
       },
-      "allowedScale": [
-        0.65,
-        1.0
-      ],
+      "allowedScale": [0.65, 1.0],
       "surface": "dark-upper-cover-below-highlight",
       "builtinWordmark": "cresum"
     },
@@ -40,27 +27,14 @@
       "sourceSha256": "b8d6fbe11321773d335dc9504b5dd0bd0b9ed333af35b79f9360c18debf3f9a8",
       "diptychSha256": "03a2fb639b1d378a97cd9913720f27c51931a9d27d51272c01209ee4ffb097b4",
       "matrixNormalized": [
-        0.0009867755,
-        -0.0001211608,
-        0.0001211608,
-        0.0009867755,
-        0.5587494968,
+        0.0009867755, -0.0001211608, 0.0001211608, 0.0009867755, 0.5587494968,
         0.1111843265
       ],
       "allowedOffsets": {
-        "x": [
-          -0.006,
-          0.006
-        ],
-        "y": [
-          -0.008,
-          0.008
-        ]
+        "x": [-0.006, 0.006],
+        "y": [-0.008, 0.008]
       },
-      "allowedScale": [
-        0.65,
-        1.0
-      ],
+      "allowedScale": [0.65, 1.0],
       "surface": "dark-upper-cover-below-highlight",
       "builtinWordmark": "cresum"
     }
@@ -74,27 +48,14 @@
       "sourceSha256": "b8d6fbe11321773d335dc9504b5dd0bd0b9ed333af35b79f9360c18debf3f9a8",
       "diptychSha256": "03a2fb639b1d378a97cd9913720f27c51931a9d27d51272c01209ee4ffb097b4",
       "matrixNormalized": [
-        0.0009867755,
-        -0.0001211608,
-        0.0001211608,
-        0.0009867755,
-        0.5587494968,
+        0.0009867755, -0.0001211608, 0.0001211608, 0.0009867755, 0.5587494968,
         0.1111843265
       ],
       "allowedOffsets": {
-        "x": [
-          -0.006,
-          0.006
-        ],
-        "y": [
-          -0.008,
-          0.008
-        ]
+        "x": [-0.006, 0.006],
+        "y": [-0.008, 0.008]
       },
-      "allowedScale": [
-        0.65,
-        1.0
-      ],
+      "allowedScale": [0.65, 1.0],
       "surface": "dark-upper-cover-below-highlight",
       "builtinWordmark": "cresum"
     },
@@ -106,27 +67,14 @@
       "sourceSha256": "b8d6fbe11321773d335dc9504b5dd0bd0b9ed333af35b79f9360c18debf3f9a8",
       "diptychSha256": "03a2fb639b1d378a97cd9913720f27c51931a9d27d51272c01209ee4ffb097b4",
       "matrixNormalized": [
-        0.0009867755,
-        -0.0001211608,
-        0.0001211608,
-        0.0009867755,
-        0.5587494968,
+        0.0009867755, -0.0001211608, 0.0001211608, 0.0009867755, 0.5587494968,
         0.1111843265
       ],
       "allowedOffsets": {
-        "x": [
-          -0.006,
-          0.006
-        ],
-        "y": [
-          -0.008,
-          0.008
-        ]
+        "x": [-0.006, 0.006],
+        "y": [-0.008, 0.008]
       },
-      "allowedScale": [
-        0.65,
-        1.0
-      ],
+      "allowedScale": [0.65, 1.0],
       "surface": "dark-upper-cover-below-highlight",
       "builtinWordmark": "cresum"
     }
