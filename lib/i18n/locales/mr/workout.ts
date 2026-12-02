@@ -1,4 +1,11 @@
 export default {
+  'workout.hiit': 'HIIT अंतराल',
+  'workout.hiitWork': 'व्यायाम',
+  'workout.hiitRest': 'विश्रांती',
+  'workout.hiitRounds': 'फेऱ्या',
+  'workout.hiitProgress': 'पूर्ण फेऱ्या {{completed, number}} / {{total, number}}',
+  'workout.hiitCues': 'टप्पा बदलल्यावर कंपन',
+  'workout.hiitSeconds': '{{phase}} (सेकंद)',
   'workout.startSetAfterRest': 'सेट सुरू करा',
   'workout.observedRest': 'नियोजित विश्रांती {{planned}} · प्रत्यक्ष {{actual}}',
   'workout.unknownRest': 'अज्ञात',

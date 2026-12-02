@@ -1,4 +1,12 @@
 export default {
+  'workout.hiit': 'HIIT-intervallit',
+  'workout.hiitWork': 'Työ',
+  'workout.hiitRest': 'Lepo',
+  'workout.hiitRounds': 'Kierrokset',
+  'workout.hiitProgress':
+    'Valmiit kierrokset {{completed, number}} / {{total, number}}',
+  'workout.hiitCues': 'Värinä vaiheen vaihtuessa',
+  'workout.hiitSeconds': '{{phase}} (sekuntia)',
   'workout.startSetAfterRest': 'Aloita sarja',
   'workout.observedRest':
     'Suunniteltu lepo {{planned}} · toteutunut {{actual}}',

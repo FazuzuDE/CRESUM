@@ -1,4 +1,12 @@
 export default {
+  'workout.hiit': 'HIIT intervals',
+  'workout.hiitWork': 'Work',
+  'workout.hiitRest': 'Rest',
+  'workout.hiitRounds': 'Rounds',
+  'workout.hiitProgress':
+    'Completed rounds {{completed, number}} of {{total, number}}',
+  'workout.hiitCues': 'Vibrate at phase changes',
+  'workout.hiitSeconds': '{{phase}} (seconds)',
   'workout.startSetAfterRest': 'Start set',
   'workout.observedRest': 'Planned rest {{planned}} · actual {{actual}}',
   'workout.unknownRest': 'Unknown',

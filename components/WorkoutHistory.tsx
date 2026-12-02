@@ -6,6 +6,7 @@ import { gymSetting } from '@/lib/gym-profiles';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import {
   cardioElapsed,
+  cardioIntervalProgress,
   loadCardioTimers,
   type CardioTimer,
 } from '@/lib/cardio-timer';
@@ -115,6 +116,18 @@ export function WorkoutHistory({
     const timer = cardioHistory?.get(selected.id);
     const cardio = timer && findExercise(timer.exerciseId);
     const elapsed = timer && cardioElapsed(timer, completedAt(selected));
+    const intervalSummary = (cardioTimer: CardioTimer) => {
+      const completed = cardioIntervalProgress(
+        cardioTimer,
+        completedAt(selected),
+      )?.completed;
+      return cardioTimer.intervals && completed !== undefined
+        ? t('workout.hiitProgress', {
+            completed,
+            total: cardioTimer.intervals.rounds,
+          })
+        : undefined;
+    };
     return (
       <View style={s.section}>
         <View style={s.detailHeader}>
@@ -157,6 +170,7 @@ export function WorkoutHistory({
             <Text style={s.metadata}>
               {catalogLabel(locale, 'exercise', cardio.id, cardio.name)} ·{' '}
               {duration(elapsed)}
+              {timer?.intervals ? <> · {intervalSummary(timer)}</> : null}
             </Text>
           ) : null}
           {selected.exercises.map((exercise, exerciseIndex) => {
@@ -169,6 +183,9 @@ export function WorkoutHistory({
                   </Text>
                   <Text style={s.setValue}>
                     {duration(exercise.cardio.elapsedMs)}
+                    {exercise.cardio.intervals ? (
+                      <> · {intervalSummary(exercise.cardio)}</>
+                    ) : null}
                   </Text>
                   {setting ? (
                     <Text style={s.metadata}>

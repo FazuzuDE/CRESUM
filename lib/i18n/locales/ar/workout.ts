@@ -1,4 +1,12 @@
 export default {
+  'workout.hiit': 'تمرين HIIT',
+  'workout.hiitWork': 'الجهد',
+  'workout.hiitRest': 'الراحة',
+  'workout.hiitRounds': 'الجولات',
+  'workout.hiitProgress':
+    'الجولات المكتملة {{completed, number}} من {{total, number}}',
+  'workout.hiitCues': 'اهتزاز عند تبدّل المرحلة',
+  'workout.hiitSeconds': '{{phase}} (ثوانٍ)',
   'workout.startSetAfterRest': 'ابدأ المجموعة',
   'workout.observedRest': 'الراحة المخططة {{planned}} · الفعلية {{actual}}',
   'workout.unknownRest': 'غير معروف',

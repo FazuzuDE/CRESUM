@@ -1,4 +1,12 @@
 export default {
+  'workout.hiit': 'Interval HIIT',
+  'workout.hiitWork': 'Kerja',
+  'workout.hiitRest': 'Istirahat',
+  'workout.hiitRounds': 'Putaran',
+  'workout.hiitProgress':
+    'Putaran selesai {{completed, number}} dari {{total, number}}',
+  'workout.hiitCues': 'Getar saat fase berubah',
+  'workout.hiitSeconds': '{{phase}} (detik)',
   'workout.startSetAfterRest': 'Mulai set',
   'workout.observedRest': 'Istirahat terencana {{planned}} · aktual {{actual}}',
   'workout.unknownRest': 'Tidak diketahui',

@@ -1,4 +1,11 @@
 export default {
+  'workout.hiit': 'HIIT 間歇訓練',
+  'workout.hiitWork': '運動',
+  'workout.hiitRest': '休息',
+  'workout.hiitRounds': '輪數',
+  'workout.hiitProgress': '已完成 {{completed, number}} / {{total, number}} 輪',
+  'workout.hiitCues': '階段切換時震動',
+  'workout.hiitSeconds': '{{phase}}（秒）',
   'workout.startSetAfterRest': '開始一組',
   'workout.observedRest': '計畫休息 {{planned}} · 實際 {{actual}}',
   'workout.unknownRest': '未知',

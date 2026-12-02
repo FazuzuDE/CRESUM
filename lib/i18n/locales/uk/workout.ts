@@ -1,4 +1,12 @@
 export default {
+  'workout.hiit': 'Інтервали HIIT',
+  'workout.hiitWork': 'Навантаження',
+  'workout.hiitRest': 'Відпочинок',
+  'workout.hiitRounds': 'Раунди',
+  'workout.hiitProgress':
+    'Виконано раундів {{completed, number}} із {{total, number}}',
+  'workout.hiitCues': 'Вібрація при зміні фази',
+  'workout.hiitSeconds': '{{phase}} (секунди)',
   'workout.startSetAfterRest': 'Почати підхід',
   'workout.observedRest':
     'Відпочинок за планом {{planned}} · фактично {{actual}}',

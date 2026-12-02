@@ -1,4 +1,12 @@
 export default {
+  'workout.hiit': 'HIIT విరామాలు',
+  'workout.hiitWork': 'వ్యాయామం',
+  'workout.hiitRest': 'విశ్రాంతి',
+  'workout.hiitRounds': 'రౌండ్లు',
+  'workout.hiitProgress':
+    'పూర్తయిన రౌండ్లు {{completed, number}} / {{total, number}}',
+  'workout.hiitCues': 'దశ మారినప్పుడు వైబ్రేషన్',
+  'workout.hiitSeconds': '{{phase}} (సెకన్లు)',
   'workout.startSetAfterRest': 'సెట్ ప్రారంభించండి',
   'workout.observedRest': 'ప్రణాళిక విశ్రాంతి {{planned}} · వాస్తవం {{actual}}',
   'workout.unknownRest': 'తెలియదు',

@@ -1,4 +1,12 @@
 export default {
+  'workout.hiit': 'HIIT இடைவெளிப் பயிற்சி',
+  'workout.hiitWork': 'பயிற்சி',
+  'workout.hiitRest': 'ஓய்வு',
+  'workout.hiitRounds': 'சுற்றுகள்',
+  'workout.hiitProgress':
+    'முடித்த சுற்றுகள் {{completed, number}} / {{total, number}}',
+  'workout.hiitCues': 'கட்டம் மாறும்போது அதிர்வு',
+  'workout.hiitSeconds': '{{phase}} (விநாடிகள்)',
   'workout.startSetAfterRest': 'செட்டைத் தொடங்கு',
   'workout.observedRest': 'திட்டமிட்ட ஓய்வு {{planned}} · உண்மையான ஓய்வு {{actual}}',
   'workout.unknownRest': 'தெரியவில்லை',

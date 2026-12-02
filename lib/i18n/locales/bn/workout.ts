@@ -1,4 +1,12 @@
 export default {
+  'workout.hiit': 'HIIT ওয়ার্কআউট',
+  'workout.hiitWork': 'কাজ',
+  'workout.hiitRest': 'বিশ্রাম',
+  'workout.hiitRounds': 'রাউন্ড',
+  'workout.hiitProgress':
+    'সম্পন্ন রাউন্ড {{completed, number}} / {{total, number}}',
+  'workout.hiitCues': 'ধাপ বদলালে কম্পন',
+  'workout.hiitSeconds': '{{phase}} (সেকেন্ড)',
   'workout.startSetAfterRest': 'সেট শুরু করুন',
   'workout.observedRest': 'পরিকল্পিত বিশ্রাম {{planned}} · বাস্তব {{actual}}',
   'workout.unknownRest': 'অজানা',

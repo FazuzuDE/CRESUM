@@ -1,4 +1,12 @@
 export default {
+  'workout.hiit': 'Intervaly HIIT',
+  'workout.hiitWork': 'Zátěž',
+  'workout.hiitRest': 'Odpočinek',
+  'workout.hiitRounds': 'Počet kol',
+  'workout.hiitProgress':
+    'Dokončená kola {{completed, number}} z {{total, number}}',
+  'workout.hiitCues': 'Vibrace při změně fáze',
+  'workout.hiitSeconds': '{{phase}} (sekundy)',
   'workout.startSetAfterRest': 'Začít sérii',
   'workout.observedRest':
     'Plánovaný odpočinek {{planned}} · skutečný {{actual}}',

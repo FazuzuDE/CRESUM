@@ -1,4 +1,11 @@
 export default {
+  'workout.hiit': 'HIIT इंटरवल',
+  'workout.hiitWork': 'मेहनत',
+  'workout.hiitRest': 'आराम',
+  'workout.hiitRounds': 'राउंड',
+  'workout.hiitProgress': 'पूरे राउंड {{completed, number}} / {{total, number}}',
+  'workout.hiitCues': 'चरण बदलने पर कंपन',
+  'workout.hiitSeconds': '{{phase}} (सेकंड)',
   'workout.startSetAfterRest': 'सेट शुरू करें',
   'workout.observedRest': 'तय आराम {{planned}} · वास्तविक {{actual}}',
   'workout.unknownRest': 'अज्ञात',

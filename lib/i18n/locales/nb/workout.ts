@@ -1,4 +1,12 @@
 export default {
+  'workout.hiit': 'HIIT-intervaller',
+  'workout.hiitWork': 'Arbeid',
+  'workout.hiitRest': 'Pause',
+  'workout.hiitRounds': 'Runder',
+  'workout.hiitProgress':
+    'Fullførte runder {{completed, number}} av {{total, number}}',
+  'workout.hiitCues': 'Vibrer ved fasebytte',
+  'workout.hiitSeconds': '{{phase}} (sekunder)',
   'workout.startSetAfterRest': 'Start sett',
   'workout.observedRest': 'Planlagt pause {{planned}} · faktisk {{actual}}',
   'workout.unknownRest': 'Ukjent',

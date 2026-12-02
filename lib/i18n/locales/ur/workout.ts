@@ -1,4 +1,12 @@
 export default {
+  'workout.hiit': 'HIIT وقفے',
+  'workout.hiitWork': 'محنت',
+  'workout.hiitRest': 'آرام',
+  'workout.hiitRounds': 'راؤنڈز',
+  'workout.hiitProgress':
+    'مکمل راؤنڈز {{completed, number}} / {{total, number}}',
+  'workout.hiitCues': 'مرحلہ بدلنے پر وائبریشن',
+  'workout.hiitSeconds': '{{phase}} (سیکنڈ)',
   'workout.startSetAfterRest': 'سیٹ شروع کریں',
   'workout.observedRest': 'طے شدہ آرام {{planned}} · اصل {{actual}}',
   'workout.unknownRest': 'نامعلوم',
