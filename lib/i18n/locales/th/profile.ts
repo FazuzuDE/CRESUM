@@ -1,4 +1,9 @@
 export default {
+  'feedback.title': 'ความคิดเห็น',
+  'feedback.prompt': 'อธิบายปัญหาหรือเสนอแนวทางปรับปรุง',
+  'feedback.details': 'แนบข้อมูลทางเทคนิค',
+  'feedback.share': 'แชร์ข้อความ',
+  'feedback.error': 'เปิดเมนูแชร์ไม่ได้ โปรดลองอีกครั้ง',
   'gym.title': 'ยิม',
   'gym.next': 'ยิมสำหรับการฝึกครั้งถัดไป',
   'gym.none': 'ไม่เลือกยิม',

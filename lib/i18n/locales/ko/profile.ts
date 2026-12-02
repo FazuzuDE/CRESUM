@@ -1,4 +1,9 @@
 export default {
+  'feedback.title': '의견 보내기',
+  'feedback.prompt': '문제를 설명하거나 개선 사항을 제안해 주세요',
+  'feedback.details': '기술 정보 포함',
+  'feedback.share': '메시지 공유',
+  'feedback.error': '공유 메뉴를 열 수 없습니다. 다시 시도해 주세요.',
   'gym.title': '헬스장',
   'gym.next': '다음 운동에 사용할 헬스장',
   'gym.none': '헬스장 없음',

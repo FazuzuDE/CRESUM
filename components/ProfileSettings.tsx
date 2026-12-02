@@ -11,6 +11,7 @@ import { formatNumber } from '@/lib/i18n/format';
 import { useLocalization } from './LocalizationProvider';
 import { displayAppVersion } from '@/lib/app-version';
 import { GymProfilePage, type GymProfileControls } from './GymProfilePage';
+import { FeedbackPage } from './FeedbackPage';
 import { AccountPage } from './AccountPage';
 import type { AccountSectionProps } from './AccountSection';
 
@@ -115,7 +116,7 @@ export function ProfileSettings({
   const { model } = useExerciseCharacter();
   const dockSpace = useContext(DockSpace);
   const [detail, setDetail] = useState<
-    'appearance' | 'character' | 'data' | null
+    'appearance' | 'character' | 'data' | 'feedback' | null
   >(null);
   const [gymsOpen, setGymsOpen] = useState(false);
   const [accountOpen, setAccountOpen] = useState(false);
@@ -224,6 +225,8 @@ export function ProfileSettings({
         ) : null}
       </AppScrollView>
     );
+  if (detail === 'feedback')
+    return <FeedbackPage version={version} onBack={() => setDetail(null)} />;
   if (detail === 'character') {
     return (
       <BackSwipeBoundary
@@ -427,6 +430,12 @@ export function ProfileSettings({
           onPress={() => setDetail('data')}
         />
       </ProfileGroup>
+      <AppButton
+        title={t('feedback.title')}
+        icon="chatbubble-outline"
+        presentation="settings"
+        onPress={() => setDetail('feedback')}
+      />
       <View style={s.about}>
         <Text style={s.aboutTitle}>CRESUM</Text>
         <Text style={s.sub}>{t('profile.about')}</Text>

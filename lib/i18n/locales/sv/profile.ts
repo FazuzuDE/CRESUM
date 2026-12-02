@@ -1,4 +1,9 @@
 export default {
+  'feedback.title': 'Synpunkter',
+  'feedback.prompt': 'Beskriv ett problem eller föreslå en förbättring',
+  'feedback.details': 'Ta med tekniska uppgifter',
+  'feedback.share': 'Dela meddelande',
+  'feedback.error': 'Det gick inte att öppna delningsmenyn. Försök igen.',
   'gym.title': 'Gym',
   'gym.next': 'Gym för nästa träningspass',
   'gym.none': 'Inget gym',

@@ -602,6 +602,14 @@ by default. Explicit consent before sharing, no background telemetry added
 by this approval. Define local draft, offline failure, deletion/retention,
 rate limiting and delivery success semantics. No provider or backend selected.
 
+The first mobile Profile feedback screen keeps a bounded draft in memory while
+the screen is open. Leaving the screen discards it. A user can share their text
+through the OS share sheet and choose a destination. Optional technical details
+show the app version and platform (iOS system version or Android API level)
+before sharing. Cancellation and handoff preserve the draft. A failed handoff
+offers a retry with the same text. CRESUM cannot confirm delivery through the
+selected app. Direct support intake and server-side retention remain open.
+
 ### P1 — Additional set types
 
 Extend the existing warmup/working SetType, per-type rest, set editor and

@@ -1,4 +1,10 @@
 export default {
+  'feedback.title': 'Uwagi',
+  'feedback.prompt': 'Opisz problem lub zaproponuj ulepszenie',
+  'feedback.details': 'Dołącz dane techniczne',
+  'feedback.share': 'Udostępnij wiadomość',
+  'feedback.error':
+    'Nie udało się otworzyć menu udostępniania. Spróbuj ponownie.',
   'gym.title': 'Siłownie',
   'gym.next': 'Siłownia na następny trening',
   'gym.none': 'Bez siłowni',

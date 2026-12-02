@@ -1,4 +1,9 @@
 export default {
+  'feedback.title': 'মতামত',
+  'feedback.prompt': 'সমস্যা বর্ণনা করুন বা উন্নতির পরামর্শ দিন',
+  'feedback.details': 'কারিগরি তথ্য যোগ করুন',
+  'feedback.share': 'বার্তা শেয়ার করুন',
+  'feedback.error': 'শেয়ার করার মেনু খোলা যায়নি। আবার চেষ্টা করুন।',
   'gym.title': 'জিম',
   'gym.next': 'পরবর্তী ওয়ার্কআউটের জিম',
   'gym.none': 'জিম ছাড়া',

@@ -1,4 +1,11 @@
 export default {
+  'feedback.title': 'Feedback',
+  'feedback.prompt':
+    'Beschreibe ein Problem oder schlage eine Verbesserung vor',
+  'feedback.details': 'Technische Angaben hinzufügen',
+  'feedback.share': 'Nachricht teilen',
+  'feedback.error':
+    'Das Teilen konnte nicht geöffnet werden. Versuche es erneut.',
   'gym.title': 'Fitnessstudios',
   'gym.next': 'Studio für das nächste Training',
   'gym.none': 'Kein Studio',

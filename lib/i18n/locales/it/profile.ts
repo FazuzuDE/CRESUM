@@ -1,4 +1,9 @@
 export default {
+  'feedback.title': 'Feedback',
+  'feedback.prompt': 'Descrivi un problema o suggerisci un miglioramento',
+  'feedback.details': 'Includi i dettagli tecnici',
+  'feedback.share': 'Condividi messaggio',
+  'feedback.error': 'Impossibile aprire il menu di condivisione. Riprova.',
   'gym.title': 'Palestre',
   'gym.next': 'Palestra per il prossimo allenamento',
   'gym.none': 'Nessuna palestra',

@@ -1,4 +1,9 @@
 export default {
+  'feedback.title': 'Votre avis',
+  'feedback.prompt': 'Décrivez un problème ou proposez une amélioration',
+  'feedback.details': 'Inclure les informations techniques',
+  'feedback.share': 'Partager le message',
+  'feedback.error': 'Impossible d’ouvrir le menu de partage. Réessayez.',
   'gym.title': 'Salles de sport',
   'gym.next': 'Salle pour la prochaine séance',
   'gym.none': 'Aucune salle',

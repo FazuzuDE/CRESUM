@@ -1,4 +1,10 @@
 export default {
+  'feedback.title': 'Comentarios',
+  'feedback.prompt': 'Describe un problema o sugiere una mejora',
+  'feedback.details': 'Incluir datos técnicos',
+  'feedback.share': 'Compartir mensaje',
+  'feedback.error':
+    'No se pudo abrir el menú para compartir. Inténtalo de nuevo.',
   'gym.title': 'Gimnasios',
   'gym.next': 'Gimnasio para el próximo entrenamiento',
   'gym.none': 'Sin gimnasio',

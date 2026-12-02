@@ -1,4 +1,9 @@
 export default {
+  'feedback.title': 'フィードバック',
+  'feedback.prompt': '問題の内容や改善案を入力してください',
+  'feedback.details': '技術情報を含める',
+  'feedback.share': 'メッセージを共有',
+  'feedback.error': '共有メニューを開けませんでした。もう一度お試しください。',
   'gym.title': 'ジム',
   'gym.next': '次回のワークアウトで使うジム',
   'gym.none': 'ジムなし',
