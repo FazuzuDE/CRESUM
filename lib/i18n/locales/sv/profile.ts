@@ -4,6 +4,14 @@ export default {
   'feedback.details': 'Ta med tekniska uppgifter',
   'feedback.share': 'Dela meddelande',
   'feedback.error': 'Det gick inte att öppna delningsmenyn. Försök igen.',
+  'feedback.addMedia': 'Lägg till foton eller videor',
+  'feedback.attachmentHint':
+    'Högst 5 filer, totalt 20 MB. Meddelandet och bilagorna samlas i en ZIP-fil.',
+  'feedback.removeMedia': 'Ta bort',
+  'feedback.removeMediaNamed': 'Ta bort {{name}}',
+  'feedback.shareWithMedia': 'Dela med bilagor',
+  'feedback.attachmentError':
+    'Det gick inte att lägga till filerna. Kontrollera gränserna och försök igen.',
   'gym.title': 'Gym',
   'gym.next': 'Gym för nästa träningspass',
   'gym.none': 'Inget gym',

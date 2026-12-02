@@ -4,6 +4,14 @@ export default {
   'feedback.details': 'Ta med tekniske opplysninger',
   'feedback.share': 'Del melding',
   'feedback.error': 'Kunne ikke åpne delingsmenyen. Prøv igjen.',
+  'feedback.addMedia': 'Legg til bilder eller videoer',
+  'feedback.attachmentHint':
+    'Opptil 5 filer, totalt 20 MB. Meldingen og vedleggene samles i én ZIP-fil.',
+  'feedback.removeMedia': 'Fjern',
+  'feedback.removeMediaNamed': 'Fjern {{name}}',
+  'feedback.shareWithMedia': 'Del med vedlegg',
+  'feedback.attachmentError':
+    'Kunne ikke legge til filene. Sjekk grensene og prøv igjen.',
   'gym.title': 'Treningssentre',
   'gym.next': 'Senter for neste økt',
   'gym.none': 'Ingen senter',

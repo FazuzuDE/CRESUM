@@ -5,6 +5,14 @@ export default {
   'feedback.share': 'Udostępnij wiadomość',
   'feedback.error':
     'Nie udało się otworzyć menu udostępniania. Spróbuj ponownie.',
+  'feedback.addMedia': 'Dodaj zdjęcia lub filmy',
+  'feedback.attachmentHint':
+    'Do 5 plików, łącznie do 20 MB. Wiadomość i załączniki trafią do jednego pliku ZIP.',
+  'feedback.removeMedia': 'Usuń',
+  'feedback.removeMediaNamed': 'Usuń {{name}}',
+  'feedback.shareWithMedia': 'Udostępnij z załącznikami',
+  'feedback.attachmentError':
+    'Nie udało się dodać plików. Sprawdź limity i spróbuj ponownie.',
   'gym.title': 'Siłownie',
   'gym.next': 'Siłownia na następny trening',
   'gym.none': 'Bez siłowni',

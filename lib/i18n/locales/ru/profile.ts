@@ -4,6 +4,14 @@ export default {
   'feedback.details': 'Добавить технические сведения',
   'feedback.share': 'Поделиться сообщением',
   'feedback.error': 'Не удалось открыть меню отправки. Попробуйте ещё раз.',
+  'feedback.addMedia': 'Добавить фото или видео',
+  'feedback.attachmentHint':
+    'До 5 файлов, всего до 20 МБ. Сообщение и вложения будут в одном ZIP-архиве.',
+  'feedback.removeMedia': 'Убрать',
+  'feedback.removeMediaNamed': 'Убрать {{name}}',
+  'feedback.shareWithMedia': 'Поделиться с вложениями',
+  'feedback.attachmentError':
+    'Не удалось добавить файлы. Проверьте ограничения и попробуйте ещё раз.',
   'gym.title': 'Спортивные залы',
   'gym.next': 'Зал для следующей тренировки',
   'gym.none': 'Без зала',

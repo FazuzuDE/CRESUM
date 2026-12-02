@@ -4,6 +4,14 @@ export default {
   'feedback.details': 'Đính kèm thông tin kỹ thuật',
   'feedback.share': 'Chia sẻ tin nhắn',
   'feedback.error': 'Không mở được trình đơn chia sẻ. Vui lòng thử lại.',
+  'feedback.addMedia': 'Thêm ảnh hoặc video',
+  'feedback.attachmentHint':
+    'Tối đa 5 tệp, tổng cộng 20 MB. Tin nhắn và tệp đính kèm được gộp vào một tệp ZIP.',
+  'feedback.removeMedia': 'Gỡ',
+  'feedback.removeMediaNamed': 'Gỡ {{name}}',
+  'feedback.shareWithMedia': 'Chia sẻ kèm tệp đính kèm',
+  'feedback.attachmentError':
+    'Không thể thêm tệp. Hãy kiểm tra giới hạn và thử lại.',
   'gym.title': 'Phòng tập',
   'gym.next': 'Phòng tập cho buổi tập tiếp theo',
   'gym.none': 'Không chọn phòng tập',

@@ -4,6 +4,14 @@ export default {
   'feedback.details': 'Teknik bilgileri ekle',
   'feedback.share': 'Mesajı paylaş',
   'feedback.error': 'Paylaşım menüsü açılamadı. Tekrar deneyin.',
+  'feedback.addMedia': 'Fotoğraf veya video ekle',
+  'feedback.attachmentHint':
+    'Toplam 20 MB olmak üzere en fazla 5 dosya. Mesaj ve ekler tek bir ZIP dosyasında birleştirilir.',
+  'feedback.removeMedia': 'Kaldır',
+  'feedback.removeMediaNamed': '{{name}} dosyasını kaldır',
+  'feedback.shareWithMedia': 'Eklerle paylaş',
+  'feedback.attachmentError':
+    'Dosyalar eklenemedi. Sınırları kontrol edip tekrar dene.',
   'gym.title': 'Spor salonları',
   'gym.next': 'Sonraki antrenman için salon',
   'gym.none': 'Salon yok',

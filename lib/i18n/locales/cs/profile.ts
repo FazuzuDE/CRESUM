@@ -4,6 +4,14 @@ export default {
   'feedback.details': 'Připojit technické údaje',
   'feedback.share': 'Sdílet zprávu',
   'feedback.error': 'Nabídku sdílení se nepodařilo otevřít. Zkuste to znovu.',
+  'feedback.addMedia': 'Přidat fotky nebo videa',
+  'feedback.attachmentHint':
+    'Až 5 souborů, celkem nejvýše 20 MB. Zpráva a přílohy budou v jednom souboru ZIP.',
+  'feedback.removeMedia': 'Odebrat',
+  'feedback.removeMediaNamed': 'Odebrat {{name}}',
+  'feedback.shareWithMedia': 'Sdílet s přílohami',
+  'feedback.attachmentError':
+    'Soubory se nepodařilo přidat. Zkontrolujte limity a zkuste to znovu.',
   'gym.title': 'Posilovny',
   'gym.next': 'Posilovna pro příští trénink',
   'gym.none': 'Bez posilovny',

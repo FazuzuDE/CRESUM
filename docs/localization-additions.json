@@ -4370,5 +4370,93 @@
     "context": "StringLiteral/ArrayLiteralExpression/ReturnStatement/IfStatement/Block",
     "kind": "internal",
     "reason": "Stable exercise, equipment, artwork or source identifier."
+  },
+  {
+    "file": "components/FeedbackPage.tsx",
+    "line": 62,
+    "text": "images",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mediaTypes/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "System picker media type or localized feedback message key."
+  },
+  {
+    "file": "components/FeedbackPage.tsx",
+    "line": 62,
+    "text": "videos",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mediaTypes/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "System picker media type or localized feedback message key."
+  },
+  {
+    "file": "components/FeedbackPage.tsx",
+    "line": 183,
+    "text": "feedback.shareWithMedia",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:title",
+    "kind": "internal",
+    "reason": "System picker media type or localized feedback message key."
+  },
+  {
+    "file": "components/FeedbackPage.tsx",
+    "line": 183,
+    "text": "feedback.share",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:title",
+    "kind": "internal",
+    "reason": "System picker media type or localized feedback message key."
+  },
+  {
+    "file": "lib/feedback-attachments.ts",
+    "line": 16,
+    "text": "video",
+    "context": "StringLiteral/ConditionalExpression/ParenthesizedExpression/BinaryExpression/ReturnStatement",
+    "kind": "internal",
+    "reason": "Portable attachment or archive filename rather than UI copy."
+  },
+  {
+    "file": "lib/feedback-attachments.ts",
+    "line": 16,
+    "text": "photo",
+    "context": "StringLiteral/ConditionalExpression/ParenthesizedExpression/BinaryExpression/ReturnStatement",
+    "kind": "internal",
+    "reason": "Portable attachment or archive filename rather than UI copy."
+  },
+  {
+    "file": "lib/feedback-attachments.ts",
+    "line": 27,
+    "text": "Invalid feedback attachments",
+    "context": "StringLiteral/NewExpression/ThrowStatement/Block/IfStatement",
+    "kind": "diagnostic",
+    "reason": "Internal attachment error caught by the feedback screen and replaced by localized copy."
+  },
+  {
+    "file": "lib/feedback-attachments.ts",
+    "line": 42,
+    "text": "Sharing unavailable",
+    "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "Internal attachment error caught by the feedback screen and replaced by localized copy."
+  },
+  {
+    "file": "lib/feedback-attachments.ts",
+    "line": 51,
+    "text": "Invalid feedback media",
+    "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "Internal attachment error caught by the feedback screen and replaced by localized copy."
+  },
+  {
+    "file": "lib/feedback-attachments.ts",
+    "line": 57,
+    "text": "`${index + 1}-${name.slice(-120)}`",
+    "context": "TemplateExpression/ElementAccessExpression/BinaryExpression/ExpressionStatement/Block",
+    "kind": "internal",
+    "reason": "Portable attachment or archive filename rather than UI copy."
+  },
+  {
+    "file": "lib/feedback-attachments.ts",
+    "line": 77,
+    "text": "CRESUM-feedback.zip",
+    "context": "StringLiteral/NewExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Portable attachment or archive filename rather than UI copy."
   }
 ]

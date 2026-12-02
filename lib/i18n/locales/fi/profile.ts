@@ -4,6 +4,14 @@ export default {
   'feedback.details': 'Liitä tekniset tiedot',
   'feedback.share': 'Jaa viesti',
   'feedback.error': 'Jakovalikkoa ei voitu avata. Yritä uudelleen.',
+  'feedback.addMedia': 'Lisää kuvia tai videoita',
+  'feedback.attachmentHint':
+    'Enintään 5 tiedostoa ja yhteensä 20 Mt. Viesti ja liitteet pakataan yhteen ZIP-tiedostoon.',
+  'feedback.removeMedia': 'Poista',
+  'feedback.removeMediaNamed': 'Poista {{name}}',
+  'feedback.shareWithMedia': 'Jaa liitteineen',
+  'feedback.attachmentError':
+    'Tiedostojen lisääminen epäonnistui. Tarkista rajat ja yritä uudelleen.',
   'gym.title': 'Kuntosalit',
   'gym.next': 'Seuraavan treenin kuntosali',
   'gym.none': 'Ei kuntosalia',

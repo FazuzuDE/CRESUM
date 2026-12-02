@@ -2,13 +2,20 @@
   "expo": {
     "name": "CRESUM",
     "slug": "cresum",
-    "version": "0.4.24",
+    "version": "0.4.25",
     "orientation": "portrait",
     "scheme": ["cresum", "fitflow"],
     "userInterfaceStyle": "automatic",
     "plugins": [
       "expo-router",
       "expo-localization",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": false,
+          "microphonePermission": false
+        }
+      ],
       [
         "expo-camera",
         {

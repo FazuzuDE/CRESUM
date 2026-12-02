@@ -4,6 +4,13 @@ export default {
   'feedback.details': 'तकनीकी जानकारी शामिल करें',
   'feedback.share': 'संदेश साझा करें',
   'feedback.error': 'साझा करने का मेन्यू नहीं खुल सका। फिर कोशिश करें।',
+  'feedback.addMedia': 'फ़ोटो या वीडियो जोड़ें',
+  'feedback.attachmentHint':
+    'कुल 20 MB तक की 5 फ़ाइलें जोड़ सकते हैं। संदेश और संलग्न फ़ाइलें एक ZIP फ़ाइल में होंगी।',
+  'feedback.removeMedia': 'हटाएँ',
+  'feedback.removeMediaNamed': '{{name}} हटाएँ',
+  'feedback.shareWithMedia': 'संलग्न फ़ाइलों के साथ शेयर करें',
+  'feedback.attachmentError': 'फ़ाइलें नहीं जोड़ी जा सकीं। सीमाएँ देखें और फिर कोशिश करें।',
   'gym.title': 'जिम',
   'gym.next': 'अगली कसरत के लिए जिम',
   'gym.none': 'कोई जिम नहीं',

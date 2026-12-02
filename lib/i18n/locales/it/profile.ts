@@ -4,6 +4,14 @@ export default {
   'feedback.details': 'Includi i dettagli tecnici',
   'feedback.share': 'Condividi messaggio',
   'feedback.error': 'Impossibile aprire il menu di condivisione. Riprova.',
+  'feedback.addMedia': 'Aggiungi foto o video',
+  'feedback.attachmentHint':
+    'Fino a 5 file, 20 MB in totale. Il messaggio e gli allegati vengono raccolti in un unico file ZIP.',
+  'feedback.removeMedia': 'Rimuovi',
+  'feedback.removeMediaNamed': 'Rimuovi {{name}}',
+  'feedback.shareWithMedia': 'Condividi con allegati',
+  'feedback.attachmentError':
+    'Impossibile aggiungere i file. Controlla i limiti e riprova.',
   'gym.title': 'Palestre',
   'gym.next': 'Palestra per il prossimo allenamento',
   'gym.none': 'Nessuna palestra',

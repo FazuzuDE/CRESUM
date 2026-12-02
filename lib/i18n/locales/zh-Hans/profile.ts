@@ -4,6 +4,13 @@ export default {
   'feedback.details': '附加技术信息',
   'feedback.share': '分享消息',
   'feedback.error': '无法打开分享菜单，请重试。',
+  'feedback.addMedia': '添加照片或视频',
+  'feedback.attachmentHint':
+    '最多添加 5 个文件，总计不超过 20 MB。消息与附件将打包成一个 ZIP 文件。',
+  'feedback.removeMedia': '移除',
+  'feedback.removeMediaNamed': '移除 {{name}}',
+  'feedback.shareWithMedia': '分享消息和附件',
+  'feedback.attachmentError': '无法添加文件。请检查限制后重试。',
   'gym.title': '健身房',
   'gym.next': '下次训练使用的健身房',
   'gym.none': '不选健身房',

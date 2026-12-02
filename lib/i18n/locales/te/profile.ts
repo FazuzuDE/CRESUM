@@ -4,6 +4,13 @@ export default {
   'feedback.details': 'సాంకేతిక వివరాలు చేర్చండి',
   'feedback.share': 'సందేశాన్ని పంచుకోండి',
   'feedback.error': 'షేరింగ్ మెనూ తెరవలేకపోయాము. మళ్లీ ప్రయత్నించండి.',
+  'feedback.addMedia': 'ఫోటోలు లేదా వీడియోలను జోడించండి',
+  'feedback.attachmentHint':
+    'మొత్తం 20 MB వరకు, గరిష్ఠంగా 5 ఫైళ్లు. సందేశం, జోడింపులు ఒకే ZIP ఫైల్‌లో ఉంటాయి.',
+  'feedback.removeMedia': 'తొలగించండి',
+  'feedback.removeMediaNamed': '{{name}} తొలగించండి',
+  'feedback.shareWithMedia': 'జోడింపులతో షేర్ చేయండి',
+  'feedback.attachmentError': 'ఫైళ్లను జోడించలేకపోయాము. పరిమితులను చూసి మళ్లీ ప్రయత్నించండి.',
   'gym.title': 'జిమ్‌లు',
   'gym.next': 'తదుపరి వ్యాయామం కోసం జిమ్',
   'gym.none': 'జిమ్ లేదు',

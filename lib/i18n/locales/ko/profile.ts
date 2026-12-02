@@ -4,6 +4,14 @@ export default {
   'feedback.details': '기술 정보 포함',
   'feedback.share': '메시지 공유',
   'feedback.error': '공유 메뉴를 열 수 없습니다. 다시 시도해 주세요.',
+  'feedback.addMedia': '사진 또는 동영상 추가',
+  'feedback.attachmentHint':
+    '최대 5개 파일을 총 20 MB까지 추가할 수 있습니다. 메시지와 첨부 파일은 하나의 ZIP 파일로 묶입니다.',
+  'feedback.removeMedia': '제거',
+  'feedback.removeMediaNamed': '{{name}} 제거',
+  'feedback.shareWithMedia': '첨부 파일과 함께 공유',
+  'feedback.attachmentError':
+    '파일을 추가하지 못했습니다. 제한을 확인하고 다시 시도해 주세요.',
   'gym.title': '헬스장',
   'gym.next': '다음 운동에 사용할 헬스장',
   'gym.none': '헬스장 없음',

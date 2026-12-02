@@ -5,6 +5,14 @@ export default {
   'feedback.share': 'Bericht delen',
   'feedback.error':
     'Het deelmenu kon niet worden geopend. Probeer het opnieuw.',
+  'feedback.addMedia': 'Foto’s of video’s toevoegen',
+  'feedback.attachmentHint':
+    'Maximaal 5 bestanden, samen maximaal 20 MB. Het bericht en de bijlagen komen in één ZIP-bestand.',
+  'feedback.removeMedia': 'Verwijderen',
+  'feedback.removeMediaNamed': '{{name}} verwijderen',
+  'feedback.shareWithMedia': 'Delen met bijlagen',
+  'feedback.attachmentError':
+    'De bestanden konden niet worden toegevoegd. Controleer de limieten en probeer het opnieuw.',
   'gym.title': 'Sportscholen',
   'gym.next': 'Sportschool voor de volgende training',
   'gym.none': 'Geen sportschool',
