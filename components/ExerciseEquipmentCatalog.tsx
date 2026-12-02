@@ -32,6 +32,7 @@ const catalogArtwork: Record<string, ImageSourcePropType | undefined> = {
   'glute-ham-developer': require('../assets/equipment/glute-ham-developer.webp'),
   'abdominal-crunch-machine': require('../assets/equipment/abdominal-crunch-machine.webp'),
   'rotary-torso-machine': require('../assets/equipment/rotary-torso-machine.webp'),
+  'seated-back-extension-machine': require('../assets/equipment/seated-back-extension-machine.webp'),
   'stair-climber': require('../assets/equipment/stair-climber.webp'),
   'rowing-machine': require('../assets/equipment/rowing-machine.webp'),
   'treadmill-machine': require('../assets/equipment/treadmill-machine.webp'),
@@ -199,6 +200,7 @@ export function ExerciseEquipmentCatalog({
                           item.id === 'glute-ham-developer' ||
                           item.id === 'abdominal-crunch-machine' ||
                           item.id === 'rotary-torso-machine' ||
+                          item.id === 'seated-back-extension-machine' ||
                           item.id === 'stair-climber') ? (
                         <View style={s.image}>
                           <Image

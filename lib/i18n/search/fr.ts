@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'machine-seated-back-extension': [
+      'extension lombaire assis',
+      'extension du dos à la machine',
+      'extension du buste assis',
+      'extension lombaire à la machine',
+      'extension assise du dos',
+    ],
     'rotary-torso': [
       'rotation du tronc assis',
       'rotation du buste à la machine',
@@ -270,6 +277,10 @@ export default {
     ],
   },
   equipment: {
+    'seated-back-extension-machine': [
+      'machine à lombaires',
+      'appareil d’extension lombaire',
+    ],
     'rotary-torso-machine': [
       'appareil de rotation du tronc',
       'machine à obliques assise',

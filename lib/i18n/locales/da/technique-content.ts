@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-seated-back-extension.scope': 'Siddende rygstræk',
+  'guide.machine-seated-back-extension.setup.0':
+    'Vælg en let vægt, sæt begge fødder på fodpladen, og læn øvre ryg mod rullen.',
+  'guide.machine-seated-back-extension.movement.0':
+    'Skub mod rullen, til overkroppen er oprejst. Hold bækkenet på sædet, og vend langsomt tilbage.',
+  'guide.machine-seated-back-extension.checks.0':
+    'Pust ud, når du strækker, og træk vejret ind på vej tilbage.',
+  'guide.machine-seated-back-extension.mistakes.0':
+    'Undgå at rykke, løfte bækkenet eller strække længere end neutral stilling.',
   'guide.rotary-torso.scope': 'Siddende kropsrotation',
   'guide.rotary-torso.setup.0':
     'Sid oprejst, placer fødderne på støtterne og knæene mod puderne. Tag fat i begge håndtag.',

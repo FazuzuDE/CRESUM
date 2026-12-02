@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.machine-seated-back-extension': 'Zittende rugextensie',
+  'catalog.equipment.seated-back-extension-machine':
+    'Machine voor zittende rugextensie',
   'catalog.exercise.rotary-torso': 'Zittende romprotatie',
   'catalog.equipment.rotary-torso-machine': 'Romprotatiemachine',
   'catalog.exercise.seated-abdominal-crunch': 'Zittende crunch op de machine',

@@ -1,4 +1,14 @@
 export default {
+  'guide.machine-seated-back-extension.scope':
+    'Makinede oturarak sırt ekstansiyonu',
+  'guide.machine-seated-back-extension.setup.0':
+    'Hafif bir ağırlık seç, iki ayağını platforma yerleştir ve sırtının üst bölümünü ruloya daya.',
+  'guide.machine-seated-back-extension.movement.0':
+    'Gövden dik konuma gelene kadar ruloya bastır. Kalçanı koltukta tut ve yavaşça dön.',
+  'guide.machine-seated-back-extension.checks.0':
+    'Dikleşirken nefes ver, dönerken nefes al.',
+  'guide.machine-seated-back-extension.mistakes.0':
+    'Sıçrama, kalçanı kaldırma ve nötr pozisyonu aşacak şekilde geriye yaylanma.',
   'guide.rotary-torso.scope': 'Makinede oturarak gövde döndürme',
   'guide.rotary-torso.setup.0':
     'Dik otur, ayaklarını desteklere yerleştir ve dizlerini pedlere daya. İki tutacağı da kavra.',

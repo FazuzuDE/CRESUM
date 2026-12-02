@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.machine-seated-back-extension': 'அமர்ந்து முதுகை நிமிர்த்துதல்',
+  'catalog.equipment.seated-back-extension-machine':
+    'அமர்ந்து முதுகை நிமிர்த்தும் இயந்திரம்',
   'catalog.exercise.rotary-torso': 'அமர்ந்து உடற்பகுதியைச் சுழற்றுதல்',
   'catalog.equipment.rotary-torso-machine': 'உடற்பகுதி சுழற்சி இயந்திரம்',
   'catalog.exercise.seated-abdominal-crunch':

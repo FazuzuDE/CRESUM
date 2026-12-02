@@ -196,6 +196,19 @@ export const techniqueCatalog = {
     mistakes: ['Do not jerk, pull with your arms or force the range.'],
     sources: ['technogym-selection-rotary-torso', 'woodside-rotary-torso-demo'],
   },
+  'machine-seated-back-extension': {
+    revision: 1,
+    scope: 'Seated Back Extension',
+    setup: [
+      'Choose a light load, plant both feet on the footplate and rest your upper back against the roller.',
+    ],
+    movement: [
+      'Press into the roller until your torso is upright. Keep your hips seated and return slowly.',
+    ],
+    checks: ['Exhale as you extend and inhale as you return.'],
+    mistakes: ['Do not bounce, lift your hips or arch past neutral.'],
+    sources: ['precor-resolute-back-extension', 'bft-back-extension-demo'],
+  },
   'stair-climbing': {
     revision: 1,
     scope: 'Stair Climbing Machine',

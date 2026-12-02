@@ -1,4 +1,8 @@
 export default {
+  'catalog.exercise.machine-seated-back-extension':
+    'Estensione della schiena da seduti',
+  'catalog.equipment.seated-back-extension-machine':
+    'Macchina per l’estensione della schiena da seduti',
   'catalog.exercise.rotary-torso': 'Rotazione del busto da seduti',
   'catalog.equipment.rotary-torso-machine':
     'Macchina per la rotazione del busto',

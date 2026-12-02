@@ -1,4 +1,14 @@
 export default {
+  'guide.machine-seated-back-extension.scope':
+    '座位マシン・バックエクステンション',
+  'guide.machine-seated-back-extension.setup.0':
+    '軽い負荷を選び、両足をフットプレートに乗せ、背中の上部をローラーに当てます。',
+  'guide.machine-seated-back-extension.movement.0':
+    'ローラーを押して上体を起こします。骨盤を座面につけたまま、ゆっくり戻します。',
+  'guide.machine-seated-back-extension.checks.0':
+    '上体を起こすときに吐き、戻すときに吸います。',
+  'guide.machine-seated-back-extension.mistakes.0':
+    '反動を使わず、腰を浮かせたり中立位置を越えて反らせたりしないでください。',
   'guide.rotary-torso.scope': '座位マシン・トーソローテーション',
   'guide.rotary-torso.setup.0':
     '背すじを伸ばして座り、足を台に置き、膝をパッドに当てます。左右のハンドルを握ります。',

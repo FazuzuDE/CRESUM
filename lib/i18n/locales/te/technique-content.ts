@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-seated-back-extension.scope': 'కూర్చుని వీపును నిటారుగా చేయడం',
+  'guide.machine-seated-back-extension.setup.0':
+    'తక్కువ బరువును ఎంచుకోండి. రెండు పాదాలను ప్లాట్‌ఫారమ్‌పై ఉంచి, వీపు పైభాగాన్ని రోలర్‌కు ఆనించండి.',
+  'guide.machine-seated-back-extension.movement.0':
+    'మొండెం నిటారుగా అయ్యేవరకు రోలర్‌ను నొక్కండి. తుంటిని సీటుపై ఉంచి నెమ్మదిగా వెనక్కి రండి.',
+  'guide.machine-seated-back-extension.checks.0':
+    'నిటారయ్యేటప్పుడు ఊపిరి వదలండి, తిరిగేటప్పుడు పీల్చండి.',
+  'guide.machine-seated-back-extension.mistakes.0':
+    'కుదుపులు ఇవ్వకండి, తుంటిని ఎత్తకండి, నిటారు స్థితి దాటి వీపును వంచకండి.',
   'guide.rotary-torso.scope': 'కూర్చుని మొండెం తిప్పడం',
   'guide.rotary-torso.setup.0':
     'నిటారుగా కూర్చోండి. పాదాలను ఆధారాలపై ఉంచి మోకాళ్లను ప్యాడ్లకు ఆనించండి. రెండు హ్యాండిళ్లను పట్టుకోండి.',

@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.machine-seated-back-extension': 'Extension du dos assis',
+  'catalog.equipment.seated-back-extension-machine':
+    'Machine d’extension du dos assis',
   'catalog.exercise.rotary-torso': 'Rotation du buste assis',
   'catalog.equipment.rotary-torso-machine': 'Machine de rotation du buste',
   'catalog.exercise.seated-abdominal-crunch': 'Crunch assis à la machine',

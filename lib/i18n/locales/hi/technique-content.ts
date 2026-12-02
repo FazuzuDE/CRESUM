@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-seated-back-extension.scope': 'बैठकर पीठ सीधी करना',
+  'guide.machine-seated-back-extension.setup.0':
+    'हल्का वज़न चुनें, दोनों पैर प्लेटफ़ॉर्म पर रखें और ऊपरी पीठ को रोलर से टिकाएँ।',
+  'guide.machine-seated-back-extension.movement.0':
+    'धड़ सीधा होने तक रोलर पर दबाव दें। कूल्हे सीट पर रखें और धीरे वापस आएँ।',
+  'guide.machine-seated-back-extension.checks.0':
+    'सीधा होते समय साँस छोड़ें और लौटते समय लें।',
+  'guide.machine-seated-back-extension.mistakes.0':
+    'झटका न दें, कूल्हे न उठाएँ और तटस्थ स्थिति से आगे पीठ न मोड़ें।',
   'guide.rotary-torso.scope': 'बैठकर धड़ घुमाना',
   'guide.rotary-torso.setup.0':
     'सीधे बैठें, पैर टेक पर रखें और घुटने पैड से टिकाएँ। दोनों हैंडल पकड़ें।',

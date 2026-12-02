@@ -1,4 +1,8 @@
 export default {
+  'catalog.exercise.machine-seated-back-extension':
+    'Extensão das costas sentado',
+  'catalog.equipment.seated-back-extension-machine':
+    'Máquina de extensão das costas sentado',
   'catalog.exercise.rotary-torso': 'Rotação do tronco sentado',
   'catalog.equipment.rotary-torso-machine': 'Máquina de rotação do tronco',
   'catalog.exercise.seated-abdominal-crunch': 'Abdominais sentado na máquina',

@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'machine-seated-back-extension': [
+      'estensione lombare da seduti',
+      'estensioni lombari alla macchina',
+      'estensione del busto da seduti',
+      'estensione schiena alla macchina',
+      'iperestensione da seduti',
+    ],
     'rotary-torso': [
       'rotazione del tronco alla macchina',
       'torsione del busto da seduti',
@@ -259,6 +266,10 @@ export default {
     ],
   },
   equipment: {
+    'seated-back-extension-machine': [
+      'macchina per estensioni lombari',
+      'macchinario per estensione della schiena',
+    ],
     'rotary-torso-machine': [
       'macchina per la rotazione del tronco',
       'macchina per obliqui da seduti',

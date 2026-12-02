@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'machine-seated-back-extension': [
+      'सीटेड बॅक एक्स्टेन्शन',
+      'मशीनवर पाठ सरळ करणे',
+      'बसून कंबर सरळ करणे',
+      'मशीन बॅक एक्स्टेन्शन',
+      'सीटेड लंबर एक्स्टेन्शन',
+    ],
     'rotary-torso': [
       'मशीनवर धड फिरवणे',
       'बसून कंबर फिरवणे',
@@ -390,6 +397,7 @@ export default {
     ],
   },
   equipment: {
+    'seated-back-extension-machine': ['बॅक एक्स्टेन्शन मशीन', 'कंबर सरळ करण्याचे यंत्र'],
     'rotary-torso-machine': ['टॉर्सो रोटेशन मशीन', 'धड फिरवण्याची मशीन'],
     'abdominal-crunch-machine': ['ॲब मशीन', 'सीटेड क्रंच मशीन'],
     'glute-ham-developer': ['GHD बेंच', 'ग्लूट हॅम मशीन'],

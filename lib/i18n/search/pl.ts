@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'machine-seated-back-extension': [
+      'prostowanie pleców w siadzie',
+      'wyprost grzbietu na maszynie',
+      'wyprost tułowia w siadzie',
+      'prostowanie odcinka lędźwiowego w siadzie',
+      'wyprosty pleców na siedząco',
+    ],
     'rotary-torso': [
       'skręt tułowia na maszynie',
       'rotacja tułowia w siadzie',
@@ -278,6 +285,10 @@ export default {
     ],
   },
   equipment: {
+    'seated-back-extension-machine': [
+      'maszyna do prostowania pleców',
+      'przyrząd do wyprostu grzbietu',
+    ],
     'rotary-torso-machine': [
       'maszyna do rotacji tułowia',
       'przyrząd do skrętów tułowia',

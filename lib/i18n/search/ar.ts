@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'machine-seated-back-extension': [
+      'تمديد الظهر على الجهاز',
+      'تمديد أسفل الظهر جلوسا',
+      'بسط الظهر على الجهاز',
+      'بسط الجذع جلوسا',
+      'تمديد الظهر من الجلوس',
+    ],
     'rotary-torso': [
       'دوران الجذع على الجهاز',
       'لف الجذع جلوسا',
@@ -387,6 +394,7 @@ export default {
     ],
   },
   equipment: {
+    'seated-back-extension-machine': ['جهاز بسط الظهر', 'آلة تمديد أسفل الظهر'],
     'rotary-torso-machine': ['آلة دوران الجذع', 'جهاز لف الجذع'],
     'abdominal-crunch-machine': ['جهاز عضلات البطن', 'ماكينة كرنش جلوس'],
     'glute-ham-developer': ['مقعد GHD', 'جهاز غلوت هام'],

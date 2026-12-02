@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-seated-back-extension': 'Duỗi lưng khi ngồi',
+  'catalog.equipment.seated-back-extension-machine': 'Máy duỗi lưng ngồi',
   'catalog.exercise.rotary-torso': 'Xoay thân người trên máy khi ngồi',
   'catalog.equipment.rotary-torso-machine': 'Máy xoay thân người',
   'catalog.exercise.seated-abdominal-crunch': 'Gập bụng ngồi trên máy',

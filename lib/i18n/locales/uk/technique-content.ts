@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-seated-back-extension.scope': 'Розгинання спини сидячи',
+  'guide.machine-seated-back-extension.setup.0':
+    'Оберіть легку вагу, поставте обидві стопи на платформу й упріться верхньою частиною спини у валик.',
+  'guide.machine-seated-back-extension.movement.0':
+    'Натискайте спиною на валик до вертикального положення тулуба. Не відривайте таз і повільно поверніться.',
+  'guide.machine-seated-back-extension.checks.0':
+    'Видихайте під час розгинання, вдихайте при поверненні.',
+  'guide.machine-seated-back-extension.mistakes.0':
+    'Не розгойдуйтеся, не піднімайте таз і не перегинайтеся назад.',
   'guide.rotary-torso.scope': 'Повороти корпусу в тренажері',
   'guide.rotary-torso.setup.0':
     'Сядьте рівно, поставте стопи на опори, притисніть коліна до подушок і візьміться за обидві ручки.',

@@ -1,4 +1,8 @@
 export default {
+  'catalog.exercise.machine-seated-back-extension':
+    'Makinede oturarak sırt ekstansiyonu',
+  'catalog.equipment.seated-back-extension-machine':
+    'Oturarak sırt ekstansiyonu makinesi',
   'catalog.exercise.rotary-torso': 'Makinede oturarak gövde döndürme',
   'catalog.equipment.rotary-torso-machine': 'Gövde döndürme makinesi',
   'catalog.exercise.seated-abdominal-crunch':

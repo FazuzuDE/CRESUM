@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-seated-back-extension.scope': 'Zittende rugextensie',
+  'guide.machine-seated-back-extension.setup.0':
+    'Kies een licht gewicht, plaats beide voeten op de voetplaat en laat je bovenrug tegen de rol rusten.',
+  'guide.machine-seated-back-extension.movement.0':
+    'Duw de rol naar achteren tot je romp rechtop is. Houd je bekken op de zitting en keer langzaam terug.',
+  'guide.machine-seated-back-extension.checks.0':
+    'Adem uit tijdens het strekken en in op de terugweg.',
+  'guide.machine-seated-back-extension.mistakes.0':
+    'Gebruik geen vaart, til je bekken niet op en strek niet verder dan neutraal.',
   'guide.rotary-torso.scope': 'Zittende romprotatie',
   'guide.rotary-torso.setup.0':
     'Ga rechtop zitten met je voeten op de steunen en je knieën tegen de kussens. Pak beide handgrepen vast.',

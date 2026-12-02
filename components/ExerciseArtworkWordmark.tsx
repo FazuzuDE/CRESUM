@@ -73,6 +73,8 @@ export function ExerciseArtworkWordmark({
               imageKey === 'abdominal-crunch-machine' ||
               imageKey === 'rotary-torso' ||
               imageKey === 'rotary-torso-machine' ||
+              imageKey === 'machine-seated-back-extension' ||
+              imageKey === 'seated-back-extension-machine' ||
               imageKey === 'stair-climbing' ||
               imageKey === 'stair-climber'
                 ? '#d5d9dc'

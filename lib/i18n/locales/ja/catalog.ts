@@ -1,4 +1,8 @@
 export default {
+  'catalog.exercise.machine-seated-back-extension':
+    '座位マシン・バックエクステンション',
+  'catalog.equipment.seated-back-extension-machine':
+    '座位バックエクステンションマシン',
   'catalog.exercise.rotary-torso': '座位マシン・トーソローテーション',
   'catalog.equipment.rotary-torso-machine': 'トーソローテーションマシン',
   'catalog.exercise.seated-abdominal-crunch': 'シーテッド・マシンクランチ',

@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'machine-seated-back-extension': [
+      'সিটেড ব্যাক এক্সটেনশন',
+      'যন্ত্রে পিঠ সোজা করা',
+      'বসে কোমর সোজা করা',
+      'ব্যাক এক্সটেনশন বসে',
+      'মেশিন ব্যাক এক্সটেনশন',
+    ],
     'rotary-torso': [
       'বসে শরীর ঘোরানো',
       'মেশিনে ধড় ঘোরানো',
@@ -402,6 +409,10 @@ export default {
     ],
   },
   equipment: {
+    'seated-back-extension-machine': [
+      'ব্যাক এক্সটেনশন মেশিন',
+      'কোমর সোজা করার যন্ত্র',
+    ],
     'rotary-torso-machine': ['টরসো রোটেশন মেশিন', 'ধড় ঘোরানোর যন্ত্র'],
     'abdominal-crunch-machine': ['অ্যাব মেশিন', 'সিটেড ক্রাঞ্চ মেশিন'],
     'glute-ham-developer': ['GHD বেঞ্চ', 'গ্লুট হ্যাম মেশিন'],

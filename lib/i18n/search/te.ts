@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'machine-seated-back-extension': [
+      'సీటెడ్ బ్యాక్ ఎక్స్‌టెన్షన్',
+      'యంత్రంతో వీపు నిటారుగా చేయడం',
+      'కూర్చుని నడుము నిటారుగా చేయడం',
+      'మెషిన్ బ్యాక్ ఎక్స్‌టెన్షన్',
+      'సీటెడ్ లంబార్ ఎక్స్‌టెన్షన్',
+    ],
     'rotary-torso': [
       'యంత్రంపై మొండెం తిప్పడం',
       'కూర్చుని నడుము తిప్పడం',
@@ -481,6 +488,10 @@ export default {
     ],
   },
   equipment: {
+    'seated-back-extension-machine': [
+      'బ్యాక్ ఎక్స్‌టెన్షన్ మెషిన్',
+      'నడుమును నిటారు చేసే యంత్రం',
+    ],
     'rotary-torso-machine': ['టోర్సో రొటేషన్ మెషిన్', 'మొండెం తిప్పే పరికరం'],
     'abdominal-crunch-machine': ['అబ్ యంత్రం', 'సీటెడ్ క్రంచ్ యంత్రం'],
     'glute-ham-developer': ['GHD బెంచ్', 'గ్లూట్ హామ్ యంత్రం'],

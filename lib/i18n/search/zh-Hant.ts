@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'machine-seated-back-extension': [
+      '坐姿背部伸展',
+      '器械背伸',
+      '坐姿腰背伸展',
+      '坐姿挺背',
+      '坐姿軀幹伸展',
+    ],
     'rotary-torso': [
       '坐姿轉體',
       '器械轉體',
@@ -229,6 +236,7 @@ export default {
     'lying-barbell-triceps-extension': ['躺姿槓鈴三頭伸展', '槓鈴碎顱者'],
   },
   equipment: {
+    'seated-back-extension-machine': ['背部伸展機', '腰背伸展訓練器'],
     'rotary-torso-machine': ['轉體訓練器', '坐姿軀幹旋轉機'],
     'abdominal-crunch-machine': ['捲腹機', '坐姿腹肌訓練器'],
     'glute-ham-developer': ['GHD 訓練椅', '臀腿訓練器'],

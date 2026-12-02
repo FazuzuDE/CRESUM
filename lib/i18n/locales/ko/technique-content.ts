@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-seated-back-extension.scope': '앉아서 하는 머신 백 익스텐션',
+  'guide.machine-seated-back-extension.setup.0':
+    '가벼운 무게를 선택하고 두 발을 발판에 올린 뒤 등 위쪽을 롤러에 댑니다.',
+  'guide.machine-seated-back-extension.movement.0':
+    '몸통이 곧게 설 때까지 롤러를 밉니다. 엉덩이를 좌석에 붙인 채 천천히 돌아옵니다.',
+  'guide.machine-seated-back-extension.checks.0':
+    '몸을 펼 때 숨을 내쉬고 돌아올 때 들이마십니다.',
+  'guide.machine-seated-back-extension.mistakes.0':
+    '반동을 쓰거나 엉덩이를 들거나 중립을 넘어 허리를 꺾지 않습니다.',
   'guide.rotary-torso.scope': '앉아서 몸통 회전',
   'guide.rotary-torso.setup.0':
     '몸을 세워 앉아 발을 받침에 두고 무릎을 패드에 댑니다. 양쪽 손잡이를 잡습니다.',

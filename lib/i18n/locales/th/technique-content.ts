@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-seated-back-extension.scope': 'เหยียดหลังในท่านั่งด้วยเครื่อง',
+  'guide.machine-seated-back-extension.setup.0':
+    'เลือกน้ำหนักเบา วางเท้าทั้งสองบนแผ่นรอง แล้วพิงหลังส่วนบนกับลูกกลิ้ง',
+  'guide.machine-seated-back-extension.movement.0':
+    'ดันลูกกลิ้งจนลำตัวตั้งตรง ให้สะโพกอยู่บนเบาะแล้วค่อย ๆ กลับ',
+  'guide.machine-seated-back-extension.checks.0':
+    'หายใจออกตอนเหยียดตัวและหายใจเข้าตอนกลับ',
+  'guide.machine-seated-back-extension.mistakes.0':
+    'อย่าเด้ง ยกสะโพก หรือแอ่นหลังเกินแนวกลาง',
   'guide.rotary-torso.scope': 'หมุนลำตัวในท่านั่งด้วยเครื่อง',
   'guide.rotary-torso.setup.0':
     'นั่งตัวตรง วางเท้าบนที่รองและให้เข่าชิดแผ่นรอง จับด้ามจับทั้งสองข้าง',
