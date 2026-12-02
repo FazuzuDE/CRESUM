@@ -1,5 +1,14 @@
 # CRESUM Design System v1.0
 
+## Competitive follow-up interactions — approved 2026-12-02
+
+Reuse the Home layout editor and preserve its default appearance and required
+start/resume action. Compact density must remain optional and accessible.
+Label predicted duration and original-zone dates clearly. Keep record feedback
+nonblocking and show only after durable save. Diagnostics and external sharing
+require preview and explicit consent. Detailed layouts remain subject to
+focused review. See [competitive specification](COMPETITIVE_ROADMAP.md).
+
 ## Gym profiles
 
 Place Gyms in Profile’s Workouts group. Show the choice for the next workout
