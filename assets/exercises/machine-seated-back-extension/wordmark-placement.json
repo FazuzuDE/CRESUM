@@ -1,0 +1,82 @@
+{
+  "male": {
+    "start": {
+      "model": "male",
+      "phase": "start",
+      "artworkRevision": "machine-seated-back-extension-887-r1",
+      "placementRevision": "machine-seated-back-extension-wordmark-owner-r1",
+      "sourceSha256": "34b439252082a86610f2bf968ab6fe8edefd55d558e95a219fdf024d69b3d624",
+      "diptychSha256": "e3d0e6c11210c14ee33959a516a12d412f3202246f9ef430412904c732310a70",
+      "matrixNormalized": [
+        0.0009232987, -0.0001133668, 0.0001133668, 0.0009232987, 0.6368166721,
+        0.1159503404
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-dark-side-panel",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "male",
+      "phase": "finish",
+      "artworkRevision": "machine-seated-back-extension-887-r1",
+      "placementRevision": "machine-seated-back-extension-wordmark-owner-r1",
+      "sourceSha256": "d187b9712439ed522c72f5e69dbab69c0d6a7e1aa3cbe63555f4f1e838c7b8f7",
+      "diptychSha256": "e3d0e6c11210c14ee33959a516a12d412f3202246f9ef430412904c732310a70",
+      "matrixNormalized": [
+        0.0009232987, -0.0001133668, 0.0001133668, 0.0009232987, 0.6368166721,
+        0.1159503404
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-dark-side-panel",
+      "builtinWordmark": "cresum"
+    }
+  },
+  "female": {
+    "start": {
+      "model": "female",
+      "phase": "start",
+      "artworkRevision": "machine-seated-back-extension-887-r1",
+      "placementRevision": "machine-seated-back-extension-wordmark-owner-r1",
+      "sourceSha256": "757910b945e8a45ccea8324f040e33381b31c134666de321741519c0fa30867a",
+      "diptychSha256": "6ef41861ee79af95e72b5464ec5ffc85c521fa05472aac8ae770a999d3cef148",
+      "matrixNormalized": [
+        0.0009232987, -0.0001133668, 0.0001133668, 0.0009232987, 0.6368166721,
+        0.1159503404
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-dark-side-panel",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "female",
+      "phase": "finish",
+      "artworkRevision": "machine-seated-back-extension-887-r1",
+      "placementRevision": "machine-seated-back-extension-wordmark-owner-r1",
+      "sourceSha256": "55bd2453229ffdfe30f663f5063dc1e5b170bf527ef6ea8bd5f8a7175ffd638e",
+      "diptychSha256": "6ef41861ee79af95e72b5464ec5ffc85c521fa05472aac8ae770a999d3cef148",
+      "matrixNormalized": [
+        0.0009232987, -0.0001133668, 0.0001133668, 0.0009232987, 0.6368166721,
+        0.1159503404
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-dark-side-panel",
+      "builtinWordmark": "cresum"
+    }
+  }
+}

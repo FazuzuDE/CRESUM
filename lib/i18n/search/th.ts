@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'machine-seated-back-extension': [
+      'นั่งเหยียดหลัง',
+      'เหยียดหลังด้วยเครื่อง',
+      'เหยียดเอวแบบนั่ง',
+      'ซีตเต็ดแบ็กเอ็กซ์เทนชัน',
+      'แบ็กเอ็กซ์เทนชันแบบนั่ง',
+    ],
     'rotary-torso': [
       'นั่งหมุนลำตัว',
       'บิดลำตัวด้วยเครื่อง',
@@ -364,6 +371,7 @@ export default {
     ],
   },
   equipment: {
+    'seated-back-extension-machine': ['เครื่องยืดหลัง', 'เครื่องฝึกหลังส่วนล่าง'],
     'rotary-torso-machine': ['เครื่องบิดลำตัว', 'เครื่องออกกำลังกายหมุนเอว'],
     'abdominal-crunch-machine': ['เครื่องบริหารหน้าท้องแบบนั่ง', 'เครื่องแอบครันช์'],
     'glute-ham-developer': ['ม้านั่ง GHD', 'เครื่อง GHD'],

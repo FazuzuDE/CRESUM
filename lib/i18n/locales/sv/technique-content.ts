@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-seated-back-extension.scope': 'Sittande ryggsträckning',
+  'guide.machine-seated-back-extension.setup.0':
+    'Välj en lätt belastning, sätt båda fötterna på plattan och vila övre delen av ryggen mot rullen.',
+  'guide.machine-seated-back-extension.movement.0':
+    'Pressa mot rullen tills bålen är upprätt. Håll bäckenet kvar på sitsen och återgå långsamt.',
+  'guide.machine-seated-back-extension.checks.0':
+    'Andas ut när du sträcker och in när du återgår.',
+  'guide.machine-seated-back-extension.mistakes.0':
+    'Undvik ryck, att lyfta höften och att sträcka förbi neutralläget.',
   'guide.rotary-torso.scope': 'Sittande bålrotation',
   'guide.rotary-torso.setup.0':
     'Sitt upprätt med fötterna på stöden och knäna mot dynorna. Håll i båda handtagen.',

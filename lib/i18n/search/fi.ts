@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'machine-seated-back-extension': [
+      'selänojennus istuen',
+      'selän ojennus laitteessa',
+      'alaselän ojennus istuen',
+      'istuen tehtävä selänojennus',
+      'istuva selkäojennus',
+    ],
     'rotary-torso': [
       'vartalon kierto laitteessa',
       'istuen tehtävä vartalonkierto',
@@ -458,6 +465,10 @@ export default {
     ],
   },
   equipment: {
+    'seated-back-extension-machine': [
+      'laite selän ojennukseen',
+      'alaselän ojennuslaite',
+    ],
     'rotary-torso-machine': ['kiertolaite vartalolle', 'vartalon kiertolaite'],
     'abdominal-crunch-machine': ['Vatsalihaslaite', 'Crunch-laite'],
     'glute-ham-developer': ['Glute ham developer', 'GHD-laite'],

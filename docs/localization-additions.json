@@ -3770,5 +3770,125 @@
     "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'technogym-selection-rotary-torso'/ObjectLiteralExpression",
     "kind": "bibliography",
     "reason": "Original professional-source title or publisher."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 62,
+    "text": "seated-back-extension-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/ReturnStatement/IfStatement/Block",
+    "kind": "internal",
+    "reason": "Stable exercise, equipment, artwork or source identifier."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 745,
+    "text": "Seated Back Extension",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 749,
+    "text": "seated-back-extension-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable exercise, equipment, artwork or source identifier."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 43,
+    "text": "Seated Back Extension Machine",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 201,
+    "text": "Seated Back Extension",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'machine-seated-back-extension'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 203,
+    "text": "Choose a light load, plant both feet on the footplate and rest your upper back against the roller.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'machine-seated-back-extension'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 206,
+    "text": "Press into the roller until your torso is upright. Keep your hips seated and return slowly.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'machine-seated-back-extension'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 208,
+    "text": "Exhale as you extend and inhale as you return.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'machine-seated-back-extension'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 209,
+    "text": "Do not bounce, lift your hips or arch past neutral.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'machine-seated-back-extension'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 210,
+    "text": "precor-resolute-back-extension",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'machine-seated-back-extension'",
+    "kind": "internal",
+    "reason": "Stable exercise, equipment, artwork or source identifier."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 210,
+    "text": "bft-back-extension-demo",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'machine-seated-back-extension'",
+    "kind": "internal",
+    "reason": "Stable exercise, equipment, artwork or source identifier."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 3,
+    "text": "BFT Fitness",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'bft-back-extension-demo'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original professional-source title or publisher."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 4,
+    "text": "Back Extension Machine Exercise Video",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'bft-back-extension-demo'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original professional-source title or publisher."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 9,
+    "text": "Precor",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'precor-resolute-back-extension'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original professional-source title or publisher."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 10,
+    "text": "Resolute Selectorized Back Extension RSL0313",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'precor-resolute-back-extension'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original professional-source title or publisher."
   }
 ]

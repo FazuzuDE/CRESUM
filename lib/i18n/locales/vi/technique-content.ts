@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-seated-back-extension.scope': 'Duỗi lưng khi ngồi',
+  'guide.machine-seated-back-extension.setup.0':
+    'Chọn tạ nhẹ, đặt hai bàn chân lên bàn đạp và tựa phần lưng trên vào con lăn.',
+  'guide.machine-seated-back-extension.movement.0':
+    'Đẩy con lăn đến khi thân người thẳng đứng. Giữ hông trên ghế và từ từ trở về.',
+  'guide.machine-seated-back-extension.checks.0':
+    'Thở ra khi duỗi, hít vào khi trở về.',
+  'guide.machine-seated-back-extension.mistakes.0':
+    'Không bật nảy, nhấc hông hoặc ưỡn lưng quá vị trí trung tính.',
   'guide.rotary-torso.scope': 'Xoay thân người trên máy khi ngồi',
   'guide.rotary-torso.setup.0':
     'Ngồi thẳng, đặt bàn chân lên giá đỡ và tựa đầu gối vào đệm. Nắm hai tay cầm.',

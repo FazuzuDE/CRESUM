@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.machine-seated-back-extension': 'కూర్చుని వీపును నిటారుగా చేయడం',
+  'catalog.equipment.seated-back-extension-machine':
+    'కూర్చుని వీపును నిటారుగా చేసే యంత్రం',
   'catalog.exercise.rotary-torso': 'కూర్చుని మొండెం తిప్పడం',
   'catalog.equipment.rotary-torso-machine': 'మొండెం తిప్పే యంత్రం',
   'catalog.exercise.seated-abdominal-crunch': 'కూర్చుని యంత్రంపై అబ్ క్రంచ్',

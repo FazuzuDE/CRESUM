@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.machine-seated-back-extension': 'Sittende ryggstrekk',
+  'catalog.equipment.seated-back-extension-machine':
+    'Maskin for sittende ryggstrekk',
   'catalog.exercise.rotary-torso': 'Sittende rotasjon av overkroppen',
   'catalog.equipment.rotary-torso-machine': 'Maskin for overkroppsrotasjon',
   'catalog.exercise.seated-abdominal-crunch': 'Sittende magecrunch i apparat',

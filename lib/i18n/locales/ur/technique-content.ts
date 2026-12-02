@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-seated-back-extension.scope': 'بیٹھ کر کمر سیدھی کرنا',
+  'guide.machine-seated-back-extension.setup.0':
+    'ہلکا وزن چنیں، دونوں پاؤں پلیٹ پر رکھیں اور اوپری کمر رولر سے ٹکائیں۔',
+  'guide.machine-seated-back-extension.movement.0':
+    'رولر کے خلاف دباؤ دیں یہاں تک کہ دھڑ سیدھا ہو جائے۔ کولہے سیٹ پر رکھیں اور آہستہ واپس آئیں۔',
+  'guide.machine-seated-back-extension.checks.0':
+    'سیدھے ہوتے ہوئے سانس چھوڑیں اور واپسی پر سانس لیں۔',
+  'guide.machine-seated-back-extension.mistakes.0':
+    'جھٹکا نہ دیں، کولہے نہ اٹھائیں اور معمول کی سیدھی حالت سے زیادہ پیچھے نہ جھکیں۔',
   'guide.rotary-torso.scope': 'بیٹھ کر دھڑ گھمانا',
   'guide.rotary-torso.setup.0':
     'سیدھے بیٹھیں، پاؤں سہاروں پر اور گھٹنے پیڈوں سے ٹکا کر رکھیں۔ دونوں ہینڈل پکڑیں۔',

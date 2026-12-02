@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'machine-seated-back-extension': [
+      '坐姿背部伸展',
+      '器械背伸',
+      '坐姿腰背伸展',
+      '坐姿挺背',
+      '坐姿躯干伸展',
+    ],
     'rotary-torso': [
       '坐姿转体',
       '器械转体',
@@ -221,6 +228,7 @@ export default {
     'lying-barbell-triceps-extension': ['杠铃碎颅者', '杠铃仰卧三头伸展'],
   },
   equipment: {
+    'seated-back-extension-machine': ['背部伸展机', '腰背伸展训练器'],
     'rotary-torso-machine': ['转体训练器', '坐姿躯干旋转机'],
     'abdominal-crunch-machine': ['卷腹机', '坐姿腹肌训练器'],
     'glute-ham-developer': ['GHD 训练凳', '臀腿训练器'],

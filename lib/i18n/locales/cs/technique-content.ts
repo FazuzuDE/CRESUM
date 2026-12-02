@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-seated-back-extension.scope': 'Extenze zad vsedě',
+  'guide.machine-seated-back-extension.setup.0':
+    'Zvolte lehkou zátěž, položte obě chodidla na plošinu a horní část zad opřete o válec.',
+  'guide.machine-seated-back-extension.movement.0':
+    'Tlačte zády do válce, dokud není trup vzpřímený. Pánev nechte na sedadle a vracejte se pomalu.',
+  'guide.machine-seated-back-extension.checks.0':
+    'Při narovnání vydechněte a při návratu se nadechněte.',
+  'guide.machine-seated-back-extension.mistakes.0':
+    'Nepoužívejte švih, nezvedejte pánev a nezaklánějte se za neutrální polohu.',
   'guide.rotary-torso.scope': 'Rotace trupu vsedě',
   'guide.rotary-torso.setup.0':
     'Sedněte si vzpřímeně, opřete chodidla o podložky a kolena o polstrování. Uchopte obě madla.',

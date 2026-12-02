@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.machine-seated-back-extension': 'Selän ojennus istuen',
+  'catalog.equipment.seated-back-extension-machine':
+    'Istuen käytettävä selänojennuslaite',
   'catalog.exercise.rotary-torso': 'Vartalon kierto istuen',
   'catalog.equipment.rotary-torso-machine': 'Vartalonkiertolaite',
   'catalog.exercise.seated-abdominal-crunch': 'Vatsarutistus istuen laitteessa',

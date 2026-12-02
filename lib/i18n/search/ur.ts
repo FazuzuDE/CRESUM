@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'machine-seated-back-extension': [
+      'سیٹڈ بیک ایکسٹینشن',
+      'مشین پر کمر سیدھی کرنا',
+      'بیٹھے ہوئے کمر کی ورزش',
+      'مشین بیک ایکسٹینشن',
+      'سیٹڈ لمبر ایکسٹینشن',
+    ],
     'rotary-torso': [
       'مشین پر دھڑ گھمانا',
       'بیٹھ کر کمر گھمانا',
@@ -496,6 +503,10 @@ export default {
     ],
   },
   equipment: {
+    'seated-back-extension-machine': [
+      'بیک ایکسٹینشن مشین',
+      'کمر سیدھی کرنے کا آلہ',
+    ],
     'rotary-torso-machine': ['ٹورسو روٹیشن مشین', 'دھڑ کی گردش کا آلہ'],
     'abdominal-crunch-machine': ['پیٹ کی ورزش کی مشین', 'سیٹڈ کرنچ مشین'],
     'glute-ham-developer': ['GHD بینچ', 'گلوٹ ہیم مشین'],

@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-seated-back-extension.scope': 'Extensão de costas sentado',
+  'guide.machine-seated-back-extension.setup.0':
+    'Escolha uma carga leve, apoie os dois pés na plataforma e encoste a parte superior das costas no rolo.',
+  'guide.machine-seated-back-extension.movement.0':
+    'Pressione o rolo até deixar o tronco ereto. Mantenha o quadril no assento e volte devagar.',
+  'guide.machine-seated-back-extension.checks.0':
+    'Expire ao estender e inspire na volta.',
+  'guide.machine-seated-back-extension.mistakes.0':
+    'Não dê trancos, não levante o quadril e não arqueie além da posição neutra.',
   'guide.rotary-torso.scope': 'Rotação de tronco sentado',
   'guide.rotary-torso.setup.0':
     'Sente-se ereto, com os pés nos apoios e os joelhos contra as almofadas. Segure as duas alças.',

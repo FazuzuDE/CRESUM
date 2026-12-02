@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-seated-back-extension.scope': 'बसून पाठ सरळ करणे',
+  'guide.machine-seated-back-extension.setup.0':
+    'हलके वजन निवडा, दोन्ही पाय फळीवर ठेवा आणि पाठीचा वरचा भाग रोलरला टेकवा.',
+  'guide.machine-seated-back-extension.movement.0':
+    'धड ताठ होईपर्यंत रोलरवर दाब द्या. नितंब आसनावर ठेवून हळू परत या.',
+  'guide.machine-seated-back-extension.checks.0':
+    'सरळ होताना श्वास सोडा आणि परतताना घ्या.',
+  'guide.machine-seated-back-extension.mistakes.0':
+    'झटका देऊ नका, नितंब उचलू नका आणि नैसर्गिक स्थितीच्या पलीकडे पाठ वाकवू नका.',
   'guide.rotary-torso.scope': 'बसून धड फिरवणे',
   'guide.rotary-torso.setup.0':
     'ताठ बसा, पाय आधारावर ठेवा आणि गुडघे पॅडला टेकवा. दोन्ही हँडल धरा.',

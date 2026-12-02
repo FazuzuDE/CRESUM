@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.machine-seated-back-extension': 'Разгибание спины сидя',
+  'catalog.equipment.seated-back-extension-machine':
+    'Тренажёр для разгибания спины сидя',
   'catalog.exercise.rotary-torso': 'Повороты корпуса в тренажёре',
   'catalog.equipment.rotary-torso-machine': 'Тренажёр для поворотов корпуса',
   'catalog.exercise.seated-abdominal-crunch': 'Скручивания сидя в тренажёре',

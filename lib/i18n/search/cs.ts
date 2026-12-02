@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'machine-seated-back-extension': [
+      'záklon vsedě na stroji',
+      'extenze zad na stroji',
+      'bederní extenze vsedě',
+      'natažení trupu vsedě',
+      'extenze trupu v sedě',
+    ],
     'rotary-torso': [
       'rotace trupu na stroji',
       'otáčení trupu vsedě',
@@ -316,6 +323,10 @@ export default {
     ],
   },
   equipment: {
+    'seated-back-extension-machine': [
+      'stroj na extenzi zad',
+      'stroj na procvičení beder',
+    ],
     'rotary-torso-machine': [
       'posilovací stroj na rotaci',
       'stroj na otáčení trupu',

@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.machine-seated-back-extension': 'بیٹھ کر کمر سیدھی کرنا',
+  'catalog.equipment.seated-back-extension-machine':
+    'بیٹھ کر کمر سیدھی کرنے کی مشین',
   'catalog.exercise.rotary-torso': 'بیٹھ کر دھڑ گھمانا',
   'catalog.equipment.rotary-torso-machine': 'دھڑ گھمانے کی مشین',
   'catalog.exercise.seated-abdominal-crunch': 'بیٹھ کر مشین پر ایب کرنچ',

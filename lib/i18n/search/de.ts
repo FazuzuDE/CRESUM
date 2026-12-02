@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'machine-seated-back-extension': [
+      'Rückenstrecken am Gerät',
+      'Rückenstrecker sitzend',
+      'sitzende Rückenextension',
+      'Lendenstrecken im Sitzen',
+      'Rumpfstrecken sitzend',
+    ],
     'rotary-torso': [
       'Rumpfrotation am Gerät',
       'Oberkörperrotation im Sitzen',
@@ -276,6 +283,10 @@ export default {
     'lying-barbell-triceps-extension': ['Stirndrücken', 'French Press liegend'],
   },
   equipment: {
+    'seated-back-extension-machine': [
+      'Rückenstreckgerät',
+      'Maschine für Rückenextension',
+    ],
     'rotary-torso-machine': [
       'Torso-Rotationsmaschine',
       'Gerät für Rumpfrotation',

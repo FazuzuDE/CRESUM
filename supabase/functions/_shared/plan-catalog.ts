@@ -105,6 +105,7 @@ export default {
   'cable-crunch': 'cable-crunch',
   'seated-abdominal-crunch': 'seated-abdominal-crunch',
   'rotary-torso': 'rotary-torso',
+  'machine-seated-back-extension': 'machine-seated-back-extension',
   'back-extension': 'back-extension',
   'dumbbell-shrug': 'dumbbell-shrug',
   'standing-cable-anti-rotation-press': 'standing-cable-anti-rotation-press',

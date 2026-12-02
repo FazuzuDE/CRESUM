@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-seated-back-extension': '坐姿器械背伸',
+  'catalog.equipment.seated-back-extension-machine': '坐姿背伸训练器',
   'catalog.exercise.rotary-torso': '坐姿器械躯干旋转',
   'catalog.equipment.rotary-torso-machine': '躯干旋转训练器',
   'catalog.exercise.seated-abdominal-crunch': '坐姿器械卷腹',

@@ -38,6 +38,10 @@ export const equipmentTaxonomy = [
   { id: 'glute-ham-developer', label: 'Glute-ham developer (GHD)' },
   { id: 'abdominal-crunch-machine', label: 'Abdominal crunch machine' },
   { id: 'rotary-torso-machine', label: 'Rotary torso machine' },
+  {
+    id: 'seated-back-extension-machine',
+    label: 'Seated Back Extension Machine',
+  },
   { id: 'stair-climber', label: 'Revolving Stair Climber' },
   { id: 'pull-up-bar', label: 'Pull-Up Bar' },
   { id: 'preacher-curl-bench', label: 'Preacher Curl Bench' },

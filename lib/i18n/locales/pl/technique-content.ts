@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-seated-back-extension.scope': 'Wyprost pleców w siadzie',
+  'guide.machine-seated-back-extension.setup.0':
+    'Wybierz lekkie obciążenie, oprzyj obie stopy na platformie i górną część pleców o wałek.',
+  'guide.machine-seated-back-extension.movement.0':
+    'Naciśnij plecami na wałek, aż tułów będzie pionowo. Nie odrywaj miednicy od siedziska i wróć powoli.',
+  'guide.machine-seated-back-extension.checks.0':
+    'Zrób wydech podczas wyprostu, a wdech podczas powrotu.',
+  'guide.machine-seated-back-extension.mistakes.0':
+    'Nie odbijaj się, nie unoś bioder i nie wyginaj się poza pozycję neutralną.',
   'guide.rotary-torso.scope': 'Skręty tułowia w siadzie',
   'guide.rotary-torso.setup.0':
     'Usiądź prosto, oprzyj stopy na podstawkach i kolana o podpórki. Chwyć oba uchwyty.',
