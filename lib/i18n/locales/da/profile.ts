@@ -4,6 +4,14 @@ export default {
   'feedback.details': 'Medtag tekniske oplysninger',
   'feedback.share': 'Del besked',
   'feedback.error': 'Delingsmenuen kunne ikke åbnes. Prøv igen.',
+  'feedback.addMedia': 'Tilføj billeder eller videoer',
+  'feedback.attachmentHint':
+    'Op til 5 filer, i alt 20 MB. Beskeden og bilagene samles i én ZIP-fil.',
+  'feedback.removeMedia': 'Fjern',
+  'feedback.removeMediaNamed': 'Fjern {{name}}',
+  'feedback.shareWithMedia': 'Del med bilag',
+  'feedback.attachmentError':
+    'Filerne kunne ikke tilføjes. Kontrollér grænserne, og prøv igen.',
   'gym.title': 'Træningscentre',
   'gym.next': 'Center til næste træning',
   'gym.none': 'Intet center',

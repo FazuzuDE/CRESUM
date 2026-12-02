@@ -4,6 +4,14 @@ export default {
   'feedback.details': 'تکنیکی تفصیلات شامل کریں',
   'feedback.share': 'پیغام شیئر کریں',
   'feedback.error': 'شیئرنگ مینو نہیں کھل سکا۔ دوبارہ کوشش کریں۔',
+  'feedback.addMedia': 'تصاویر یا ویڈیوز شامل کریں',
+  'feedback.attachmentHint':
+    'زیادہ سے زیادہ 5 فائلیں، مجموعی حجم 20 MB تک۔ پیغام اور منسلکات ایک ZIP فائل میں شامل ہوں گے۔',
+  'feedback.removeMedia': 'ہٹائیں',
+  'feedback.removeMediaNamed': '{{name}} ہٹائیں',
+  'feedback.shareWithMedia': 'منسلکات کے ساتھ شیئر کریں',
+  'feedback.attachmentError':
+    'فائلیں شامل نہیں ہو سکیں۔ حد چیک کر کے دوبارہ کوشش کریں۔',
   'gym.title': 'جم',
   'gym.next': 'اگلی ورزش کے لیے جم',
   'gym.none': 'کوئی جم نہیں',

@@ -4,6 +4,13 @@ export default {
   'feedback.details': 'แนบข้อมูลทางเทคนิค',
   'feedback.share': 'แชร์ข้อความ',
   'feedback.error': 'เปิดเมนูแชร์ไม่ได้ โปรดลองอีกครั้ง',
+  'feedback.addMedia': 'เพิ่มรูปภาพหรือวิดีโอ',
+  'feedback.attachmentHint':
+    'เพิ่มได้สูงสุด 5 ไฟล์ รวมไม่เกิน 20 MB ข้อความและไฟล์แนบจะรวมอยู่ในไฟล์ ZIP เดียว',
+  'feedback.removeMedia': 'นำออก',
+  'feedback.removeMediaNamed': 'นำ {{name}} ออก',
+  'feedback.shareWithMedia': 'แชร์พร้อมไฟล์แนบ',
+  'feedback.attachmentError': 'เพิ่มไฟล์ไม่ได้ ตรวจสอบข้อจำกัดแล้วลองอีกครั้ง',
   'gym.title': 'ยิม',
   'gym.next': 'ยิมสำหรับการฝึกครั้งถัดไป',
   'gym.none': 'ไม่เลือกยิม',

@@ -610,6 +610,13 @@ before sharing. Cancellation and handoff preserve the draft. A failed handoff
 offers a retry with the same text. CRESUM cannot confirm delivery through the
 selected app. Direct support intake and server-side retention remain open.
 
+On iOS and Android, the user can choose existing photos, screenshots or videos
+with the system gallery picker and remove them before sharing. Up to five files
+and 20 MB total fit in a single ZIP with the message and any opted-in details.
+The share sheet lets the user choose the receiving app and recipient. Exports
+use the app cache and older exports are pruned on the next export after 24
+hours. A failed or dismissed share leaves the draft and selection available.
+
 ### P1 — Additional set types
 
 Extend the existing warmup/working SetType, per-type rest, set editor and

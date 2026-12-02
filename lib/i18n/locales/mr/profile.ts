@@ -4,6 +4,14 @@ export default {
   'feedback.details': 'तांत्रिक माहिती जोडा',
   'feedback.share': 'संदेश शेअर करा',
   'feedback.error': 'शेअर करण्याचा मेनू उघडला नाही. पुन्हा प्रयत्न करा.',
+  'feedback.addMedia': 'फोटो किंवा व्हिडिओ जोडा',
+  'feedback.attachmentHint':
+    'एकूण 20 MB पर्यंतच्या 5 फाइल जोडता येतात. संदेश आणि संलग्न फाइल एकाच ZIP फाइलमध्ये असतील.',
+  'feedback.removeMedia': 'काढा',
+  'feedback.removeMediaNamed': '{{name}} काढा',
+  'feedback.shareWithMedia': 'संलग्न फाइलसह शेअर करा',
+  'feedback.attachmentError':
+    'फाइल जोडता आल्या नाहीत. मर्यादा तपासून पुन्हा प्रयत्न करा.',
   'gym.title': 'व्यायामशाळा',
   'gym.next': 'पुढील व्यायामासाठी व्यायामशाळा',
   'gym.none': 'व्यायामशाळा नाही',

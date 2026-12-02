@@ -4,6 +4,14 @@ export default {
   'feedback.details': '技術情報を含める',
   'feedback.share': 'メッセージを共有',
   'feedback.error': '共有メニューを開けませんでした。もう一度お試しください。',
+  'feedback.addMedia': '写真や動画を追加',
+  'feedback.attachmentHint':
+    '最大5ファイル、合計20 MBまで。メッセージと添付ファイルは1つのZIPファイルにまとめられます。',
+  'feedback.removeMedia': '削除',
+  'feedback.removeMediaNamed': '{{name}}を削除',
+  'feedback.shareWithMedia': '添付ファイルと共有',
+  'feedback.attachmentError':
+    'ファイルを追加できませんでした。上限を確認して、もう一度お試しください。',
   'gym.title': 'ジム',
   'gym.next': '次回のワークアウトで使うジム',
   'gym.none': 'ジムなし',

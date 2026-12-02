@@ -4,6 +4,14 @@ export default {
   'feedback.details': 'Include technical details',
   'feedback.share': 'Share message',
   'feedback.error': 'Could not open sharing. Try again.',
+  'feedback.addMedia': 'Add photos or videos',
+  'feedback.attachmentHint':
+    'Up to 5 files, 20 MB total. The message and media go in one ZIP file.',
+  'feedback.removeMedia': 'Remove',
+  'feedback.removeMediaNamed': 'Remove {{name}}',
+  'feedback.shareWithMedia': 'Share with attachments',
+  'feedback.attachmentError':
+    'Could not add the files. Check the limits and try again.',
   'gym.title': 'Gyms',
   'gym.next': 'Gym for the next workout',
   'gym.none': 'No gym',

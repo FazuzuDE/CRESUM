@@ -4,6 +4,14 @@ export default {
   'feedback.details': 'Sertakan informasi teknis',
   'feedback.share': 'Bagikan pesan',
   'feedback.error': 'Menu berbagi tidak dapat dibuka. Coba lagi.',
+  'feedback.addMedia': 'Tambahkan foto atau video',
+  'feedback.attachmentHint':
+    'Maksimal 5 file dengan ukuran total 20 MB. Pesan dan lampiran digabungkan dalam satu file ZIP.',
+  'feedback.removeMedia': 'Hapus',
+  'feedback.removeMediaNamed': 'Hapus {{name}}',
+  'feedback.shareWithMedia': 'Bagikan dengan lampiran',
+  'feedback.attachmentError':
+    'File tidak dapat ditambahkan. Periksa batasnya, lalu coba lagi.',
   'gym.title': 'Gym',
   'gym.next': 'Gym untuk latihan berikutnya',
   'gym.none': 'Tanpa gym',

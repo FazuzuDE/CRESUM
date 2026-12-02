@@ -4,6 +4,13 @@ export default {
   'feedback.details': 'কারিগরি তথ্য যোগ করুন',
   'feedback.share': 'বার্তা শেয়ার করুন',
   'feedback.error': 'শেয়ার করার মেনু খোলা যায়নি। আবার চেষ্টা করুন।',
+  'feedback.addMedia': 'ছবি বা ভিডিও যোগ করুন',
+  'feedback.attachmentHint':
+    'মোট 20 MB পর্যন্ত সর্বোচ্চ 5টি ফাইল যোগ করা যাবে। বার্তা ও সংযুক্তি একটি ZIP ফাইলে থাকবে।',
+  'feedback.removeMedia': 'সরান',
+  'feedback.removeMediaNamed': '{{name}} সরান',
+  'feedback.shareWithMedia': 'সংযুক্তিসহ শেয়ার করুন',
+  'feedback.attachmentError': 'ফাইল যোগ করা যায়নি। সীমা দেখে আবার চেষ্টা করুন।',
   'gym.title': 'জিম',
   'gym.next': 'পরবর্তী ওয়ার্কআউটের জিম',
   'gym.none': 'জিম ছাড়া',

@@ -5,6 +5,14 @@ export default {
   'feedback.share': 'Compartir mensaje',
   'feedback.error':
     'No se pudo abrir el menú para compartir. Inténtalo de nuevo.',
+  'feedback.addMedia': 'Añadir fotos o vídeos',
+  'feedback.attachmentHint':
+    'Hasta 5 archivos y 20 MB en total. El mensaje y los adjuntos se agrupan en un solo archivo ZIP.',
+  'feedback.removeMedia': 'Quitar',
+  'feedback.removeMediaNamed': 'Quitar {{name}}',
+  'feedback.shareWithMedia': 'Compartir con archivos adjuntos',
+  'feedback.attachmentError':
+    'No se pudieron añadir los archivos. Comprueba los límites y vuelve a intentarlo.',
   'gym.title': 'Gimnasios',
   'gym.next': 'Gimnasio para el próximo entrenamiento',
   'gym.none': 'Sin gimnasio',

@@ -5,6 +5,14 @@ export default {
   'feedback.share': 'Compartilhar mensagem',
   'feedback.error':
     'Não foi possível abrir o menu de compartilhamento. Tente novamente.',
+  'feedback.addMedia': 'Adicionar fotos ou vídeos',
+  'feedback.attachmentHint':
+    'Até 5 arquivos, com um total de até 20 MB. A mensagem e os anexos ficam em um único arquivo ZIP.',
+  'feedback.removeMedia': 'Remover',
+  'feedback.removeMediaNamed': 'Remover {{name}}',
+  'feedback.shareWithMedia': 'Compartilhar com anexos',
+  'feedback.attachmentError':
+    'Não foi possível adicionar os arquivos. Confira os limites e tente novamente.',
   'gym.title': 'Academias',
   'gym.next': 'Academia do próximo treino',
   'gym.none': 'Sem academia',

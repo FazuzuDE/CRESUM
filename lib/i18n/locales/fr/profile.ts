@@ -4,6 +4,14 @@ export default {
   'feedback.details': 'Inclure les informations techniques',
   'feedback.share': 'Partager le message',
   'feedback.error': 'Impossible d’ouvrir le menu de partage. Réessayez.',
+  'feedback.addMedia': 'Ajouter des photos ou des vidéos',
+  'feedback.attachmentHint':
+    'Jusqu’à 5 fichiers, 20 Mo au total. Le message et les pièces jointes sont réunis dans un fichier ZIP.',
+  'feedback.removeMedia': 'Retirer',
+  'feedback.removeMediaNamed': 'Retirer {{name}}',
+  'feedback.shareWithMedia': 'Partager avec les pièces jointes',
+  'feedback.attachmentError':
+    'Impossible d’ajouter les fichiers. Vérifiez les limites et réessayez.',
   'gym.title': 'Salles de sport',
   'gym.next': 'Salle pour la prochaine séance',
   'gym.none': 'Aucune salle',

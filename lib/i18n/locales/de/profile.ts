@@ -6,6 +6,14 @@ export default {
   'feedback.share': 'Nachricht teilen',
   'feedback.error':
     'Das Teilen konnte nicht geöffnet werden. Versuche es erneut.',
+  'feedback.addMedia': 'Fotos oder Videos hinzufügen',
+  'feedback.attachmentHint':
+    'Bis zu 5 Dateien mit insgesamt 20 MB. Nachricht und Anhänge kommen in eine ZIP-Datei.',
+  'feedback.removeMedia': 'Entfernen',
+  'feedback.removeMediaNamed': '{{name}} entfernen',
+  'feedback.shareWithMedia': 'Mit Anhängen teilen',
+  'feedback.attachmentError':
+    'Die Dateien konnten nicht hinzugefügt werden. Prüfe die Limits und versuche es erneut.',
   'gym.title': 'Fitnessstudios',
   'gym.next': 'Studio für das nächste Training',
   'gym.none': 'Kein Studio',

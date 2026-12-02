@@ -4,6 +4,13 @@ export default {
   'feedback.details': '附加技術資訊',
   'feedback.share': '分享訊息',
   'feedback.error': '無法開啟分享選單，請再試一次。',
+  'feedback.addMedia': '新增照片或影片',
+  'feedback.attachmentHint':
+    '最多加入 5 個檔案，總計不超過 20 MB。訊息與附件會打包成一個 ZIP 檔。',
+  'feedback.removeMedia': '移除',
+  'feedback.removeMediaNamed': '移除 {{name}}',
+  'feedback.shareWithMedia': '分享訊息和附件',
+  'feedback.attachmentError': '無法加入檔案。請確認限制後再試一次。',
   'gym.title': '健身房',
   'gym.next': '下次訓練使用的健身房',
   'gym.none': '不選健身房',

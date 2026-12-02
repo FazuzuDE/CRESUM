@@ -4,6 +4,14 @@ export default {
   'feedback.details': 'தொழில்நுட்ப விவரங்களைச் சேர்',
   'feedback.share': 'செய்தியைப் பகிர்',
   'feedback.error': 'பகிர்வு மெனுவைத் திறக்க முடியவில்லை. மீண்டும் முயலவும்.',
+  'feedback.addMedia': 'படங்கள் அல்லது வீடியோக்களைச் சேர்க்கவும்',
+  'feedback.attachmentHint':
+    'மொத்தம் 20 MB வரை, அதிகபட்சம் 5 கோப்புகள். செய்தியும் இணைப்புகளும் ஒரே ZIP கோப்பில் இருக்கும்.',
+  'feedback.removeMedia': 'அகற்று',
+  'feedback.removeMediaNamed': '{{name}} கோப்பை அகற்று',
+  'feedback.shareWithMedia': 'இணைப்புகளுடன் பகிர்',
+  'feedback.attachmentError':
+    'கோப்புகளைச் சேர்க்க முடியவில்லை. வரம்புகளைச் சரிபார்த்து மீண்டும் முயலவும்.',
   'gym.title': 'உடற்பயிற்சிக் கூடங்கள்',
   'gym.next': 'அடுத்த பயிற்சிக்கான கூடம்',
   'gym.none': 'கூடம் இல்லை',

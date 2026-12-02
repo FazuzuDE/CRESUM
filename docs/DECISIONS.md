@@ -4912,3 +4912,11 @@ existing region/manual preference controls both formatting families;
 imperial uses pounds, feet and miles. Keep source values and entry rules
 independent from presentation, and sum before formatting. See
 [Product](PRODUCT.md#progress).
+
+## Profile feedback attachments — 2026-12-02
+
+Approved for implementation. Allow attaching existing photos, screenshots and
+videos from the system picker in mobile Profile feedback. The user can remove
+each file and chooses the destination through the system share sheet. A ZIP
+keeps the message and files together. A direct support inbox still requires a
+designated destination.

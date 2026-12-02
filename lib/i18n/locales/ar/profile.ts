@@ -4,6 +4,14 @@ export default {
   'feedback.details': 'إرفاق التفاصيل التقنية',
   'feedback.share': 'مشاركة الرسالة',
   'feedback.error': 'تعذّر فتح قائمة المشاركة. حاول مرة أخرى.',
+  'feedback.addMedia': 'إضافة صور أو مقاطع فيديو',
+  'feedback.attachmentHint':
+    'يمكن إضافة 5 ملفات بحد أقصى وبحجم إجمالي يصل إلى 20 ميغابايت. تُجمع الرسالة والمرفقات في ملف ZIP واحد.',
+  'feedback.removeMedia': 'إزالة',
+  'feedback.removeMediaNamed': 'إزالة {{name}}',
+  'feedback.shareWithMedia': 'المشاركة مع المرفقات',
+  'feedback.attachmentError':
+    'تعذّرت إضافة الملفات. تحقّق من الحدود وحاول مرة أخرى.',
   'gym.title': 'الصالات الرياضية',
   'gym.next': 'الصالة للتمرين القادم',
   'gym.none': 'بدون صالة',
