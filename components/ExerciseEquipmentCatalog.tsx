@@ -32,6 +32,7 @@ const catalogArtwork: Record<string, ImageSourcePropType | undefined> = {
   'glute-ham-developer': require('../assets/equipment/glute-ham-developer.webp'),
   'abdominal-crunch-machine': require('../assets/equipment/abdominal-crunch-machine.webp'),
   'rotary-torso-machine': require('../assets/equipment/rotary-torso-machine.webp'),
+  'ski-erg-machine': require('../assets/equipment/ski-erg-machine.webp'),
   'recumbent-bike-machine': require('../assets/equipment/recumbent-bike-machine.webp'),
   'seated-triceps-press-machine': require('../assets/equipment/seated-triceps-press-machine.webp'),
   'seated-back-extension-machine': require('../assets/equipment/seated-back-extension-machine.webp'),
@@ -202,6 +203,7 @@ export function ExerciseEquipmentCatalog({
                           item.id === 'glute-ham-developer' ||
                           item.id === 'abdominal-crunch-machine' ||
                           item.id === 'rotary-torso-machine' ||
+                          item.id === 'ski-erg-machine' ||
                           item.id === 'recumbent-bike-machine' ||
                           item.id === 'seated-triceps-press-machine' ||
                           item.id === 'seated-back-extension-machine' ||

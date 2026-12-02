@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'standing-ski-erg': {
+    scope: 'SkiErg debout',
+    setup: [
+      'Placez-vous face à la machine, pieds à la largeur des hanches et genoux légèrement fléchis. Tenez les deux poignées juste au-dessus des yeux.',
+    ],
+    movement: [
+      'Inclinez le buste à partir des hanches et tirez les deux poignées ensemble jusqu’aux côtés des cuisses. Redressez-vous quand les poignées remontent.',
+    ],
+    checks: ['Contrôlez le retour et gardez les deux pieds au sol.'],
+    mistakes: [
+      'Ne faites pas de squat profond et ne laissez pas les cordons remonter brusquement.',
+    ],
+  },
   'recumbent-bike': {
     scope: 'Vélo d’appartement semi-allongé',
     setup: [

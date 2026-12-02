@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-ski-erg': [
+      'Skiergometer',
+      'Ski-Ergometer',
+      'SkiErg Doppelstock',
+      'Doppelstockzug am Skiergometer',
+    ],
     'recumbent-bike': [
       'Liegeheimtrainer',
       'Liegefahrrad-Ergometer',
@@ -295,6 +301,7 @@ export default {
     'lying-barbell-triceps-extension': ['Stirndrücken', 'French Press liegend'],
   },
   equipment: {
+    'ski-erg-machine': ['Ski-Ergometer', 'SkiErg Doppelstock'],
     'recumbent-bike-machine': ['Liegeheimtrainer', 'Liegefahrrad-Ergometer'],
     'seated-triceps-press-machine': [
       'Trizepsdrücken sitzend',

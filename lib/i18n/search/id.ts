@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'standing-ski-erg': [
+      'ergometer ski',
+      'mesin ski',
+      'ski erg',
+      'tarikan dua tangan SkiErg',
+    ],
     'recumbent-bike': [
       'sepeda recumbent',
       'bersepeda dengan sandaran',
@@ -324,6 +330,7 @@ export default {
     ],
   },
   equipment: {
+    'ski-erg-machine': ['mesin ski', 'ski erg'],
     'recumbent-bike-machine': ['sepeda recumbent', 'bersepeda dengan sandaran'],
     'seated-triceps-press-machine': [
       'triceps press duduk',

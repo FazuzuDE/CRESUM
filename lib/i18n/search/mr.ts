@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'standing-ski-erg': [
+      'स्की एर्गोमीटर',
+      'स्की मशीन',
+      'स्कीएर्ग',
+      'दोन्ही हातांनी स्की पुल',
+    ],
     'recumbent-bike': [
       'रिकम्बेंट बाइक',
       'रिकम्बेंट व्यायाम सायकल',
@@ -407,6 +413,7 @@ export default {
     ],
   },
   equipment: {
+    'ski-erg-machine': ['स्की मशीन', 'स्कीएर्ग'],
     'recumbent-bike-machine': ['रिकम्बेंट बाइक', 'रिकम्बेंट व्यायाम सायकल'],
     'seated-triceps-press-machine': ['सीटेड ट्रायसेप्स प्रेस', 'ट्रायसेप्स प्रेस मशीन'],
     'seated-back-extension-machine': ['बॅक एक्स्टेन्शन मशीन', 'कंबर सरळ करण्याचे यंत्र'],

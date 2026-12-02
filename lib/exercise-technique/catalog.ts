@@ -196,6 +196,24 @@ export const techniqueCatalog = {
     mistakes: ['Do not jerk, pull with your arms or force the range.'],
     sources: ['technogym-selection-rotary-torso', 'woodside-rotary-torso-demo'],
   },
+  'standing-ski-erg': {
+    revision: 1,
+    scope: 'Standing SkiErg',
+    setup: [
+      'Stand facing the machine with feet hip-width apart and knees soft. Hold both grips just above eye level.',
+    ],
+    movement: [
+      'Hinge at the hips and pull both grips together down alongside your thighs. Stand tall as the grips rise.',
+    ],
+    checks: ['Keep the return smooth and both feet planted.'],
+    mistakes: [
+      'Do not turn the pull into a deep squat or let the cords snap back.',
+    ],
+    sources: [
+      'concept2-skierg-double-pole-technique',
+      'concept2-skierg-double-pole-demo',
+    ],
+  },
   'recumbent-bike': {
     revision: 1,
     scope: 'Recumbent Stationary Bike',

@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-ski-erg': ['స్కీ ఎర్గోమీటర్', 'స్కీ మెషిన్', 'స్కీఎర్గ్', 'రెండు చేతులతో స్కీ పుల్'],
     'recumbent-bike': [
       'రికంబెంట్ బైక్',
       'వీపు ఆనుకునే ఎక్సర్‌సైజ్ సైకిల్',
@@ -494,6 +495,7 @@ export default {
     ],
   },
   equipment: {
+    'ski-erg-machine': ['స్కీ మెషిన్', 'స్కీఎర్గ్'],
     'recumbent-bike-machine': ['రికంబెంట్ బైక్', 'వీపు ఆనుకునే ఎక్సర్‌సైజ్ సైకిల్'],
     'seated-triceps-press-machine': ['ట్రైసెప్స్ మెషిన్ ప్రెస్', 'సీటెడ్ ట్రైసెప్స్ ప్రెస్'],
     'seated-back-extension-machine': [

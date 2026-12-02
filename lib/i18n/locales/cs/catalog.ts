@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-ski-erg': 'SkiErg ve stoje',
+  'catalog.equipment.ski-erg-machine': 'lyžařský trenažér',
   'catalog.exercise.recumbent-bike': 'Horizontální rotoped',
   'catalog.equipment.recumbent-bike-machine': 'Horizontální rotoped',
   'catalog.exercise.seated-triceps-press': 'Tlak na triceps vsedě na stroji',

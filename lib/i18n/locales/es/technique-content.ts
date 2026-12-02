@@ -1,4 +1,13 @@
 export default {
+  'guide.standing-ski-erg.scope': 'SkiErg de pie',
+  'guide.standing-ski-erg.setup.0':
+    'Colócate frente a la máquina con los pies a la anchura de las caderas y las rodillas ligeramente flexionadas. Sujeta ambas empuñaduras justo por encima de los ojos.',
+  'guide.standing-ski-erg.movement.0':
+    'Flexiona la cadera y tira de ambas empuñaduras hasta los lados de los muslos. Enderézate al subir las empuñaduras.',
+  'guide.standing-ski-erg.checks.0':
+    'Controla la vuelta y mantén ambos pies apoyados.',
+  'guide.standing-ski-erg.mistakes.0':
+    'No hagas una sentadilla profunda ni dejes que los cables se recojan de golpe.',
   'guide.recumbent-bike.scope': 'Bicicleta estática reclinada',
   'guide.recumbent-bike.setup.0':
     'Bloquea el asiento de modo que la rodilla quede ligeramente flexionada cuando el pedal esté más lejos. Apoya la espalda y abrocha las correas.',

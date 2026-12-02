@@ -1,4 +1,13 @@
 export default {
+  'guide.standing-ski-erg.scope': 'SkiErg w pozycji stojącej',
+  'guide.standing-ski-erg.setup.0':
+    'Stań twarzą do maszyny, ze stopami na szerokość bioder i lekko ugiętymi kolanami. Trzymaj oba uchwyty tuż powyżej oczu.',
+  'guide.standing-ski-erg.movement.0':
+    'Zegnij biodra i pociągnij oba uchwyty jednocześnie do boków ud. Wyprostuj się, gdy uchwyty wracają w górę.',
+  'guide.standing-ski-erg.checks.0':
+    'Kontroluj powrót i trzymaj obie stopy na podłożu.',
+  'guide.standing-ski-erg.mistakes.0':
+    'Nie rób głębokiego przysiadu i nie pozwalaj linkom gwałtownie się zwijać.',
   'guide.recumbent-bike.scope': 'Poziomy rower stacjonarny',
   'guide.recumbent-bike.setup.0':
     'Zablokuj siedzisko tak, by kolano pozostało lekko ugięte, gdy pedał jest najdalej. Oprzyj plecy i zapnij paski pedałów.',

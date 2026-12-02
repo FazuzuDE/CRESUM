@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-ski-erg': 'สกีเอิร์กท่ายืน',
+  'catalog.equipment.ski-erg-machine': 'เครื่องสกีเอิร์ก',
   'catalog.exercise.recumbent-bike': 'จักรยานออกกำลังกายแบบมีพนักพิง',
   'catalog.equipment.recumbent-bike-machine': 'จักรยานออกกำลังกายแบบมีพนักพิง',
   'catalog.exercise.seated-triceps-press': 'กดไตรเซปส์ด้วยเครื่องแบบนั่ง',

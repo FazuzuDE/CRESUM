@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-ski-erg': 'SkiErg em pé',
+  'catalog.equipment.ski-erg-machine': 'ergômetro de esqui',
   'catalog.exercise.recumbent-bike': 'Bicicleta ergométrica horizontal',
   'catalog.equipment.recumbent-bike-machine':
     'Bicicleta ergométrica horizontal',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-ski-erg': 'Stående SkiErg',
+  'catalog.equipment.ski-erg-machine': 'skiergometer',
   'catalog.exercise.recumbent-bike': 'Siddende motionscykel med ryglæn',
   'catalog.equipment.recumbent-bike-machine':
     'Siddende motionscykel med ryglæn',

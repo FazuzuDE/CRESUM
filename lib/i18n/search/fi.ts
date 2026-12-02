@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-ski-erg': [
+      'hiihtoergometri',
+      'hiihtolaite',
+      'ski erg',
+      'tasatyöntö hiihtolaitteella',
+    ],
     'recumbent-bike': [
       'nojakuntopyörä',
       'makaava kuntopyörä',
@@ -475,6 +481,7 @@ export default {
     ],
   },
   equipment: {
+    'ski-erg-machine': ['hiihtolaite', 'ski erg'],
     'recumbent-bike-machine': ['nojakuntopyörä', 'makaava kuntopyörä'],
     'seated-triceps-press-machine': [
       'istuva ojentajapunnerrus',

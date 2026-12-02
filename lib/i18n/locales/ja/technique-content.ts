@@ -1,4 +1,13 @@
 export default {
+  'guide.standing-ski-erg.scope': '立位スキーエルゴ',
+  'guide.standing-ski-erg.setup.0':
+    'マシンに向かって足を腰幅に開き、膝を軽く曲げます。両方のグリップを目線より少し上で持ちます。',
+  'guide.standing-ski-erg.movement.0':
+    '股関節から前傾し、両グリップを同時に太ももの横まで引き下ろします。グリップが上がるにつれて体を起こします。',
+  'guide.standing-ski-erg.checks.0':
+    'ゆっくり戻し、両足を床につけたままにします。',
+  'guide.standing-ski-erg.mistakes.0':
+    '深くしゃがまず、コードが勢いよく巻き戻らないようにします。',
   'guide.recumbent-bike.scope': 'リカンベントバイク',
   'guide.recumbent-bike.setup.0':
     'ペダルが最も遠い位置でも膝が少し曲がるように座席を固定します。背もたれに寄りかかり、ペダルのストラップを締めます。',

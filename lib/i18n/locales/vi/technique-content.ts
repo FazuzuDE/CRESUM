@@ -1,4 +1,13 @@
 export default {
+  'guide.standing-ski-erg.scope': 'SkiErg đứng',
+  'guide.standing-ski-erg.setup.0':
+    'Đứng hướng về máy, hai chân rộng bằng hông và gối hơi chùng. Giữ hai tay cầm cao hơn tầm mắt một chút.',
+  'guide.standing-ski-erg.movement.0':
+    'Gập ở khớp hông và kéo đồng thời hai tay cầm xuống hai bên đùi. Đứng thẳng khi tay cầm đi lên.',
+  'guide.standing-ski-erg.checks.0':
+    'Đưa tay cầm về có kiểm soát và giữ hai chân trên sàn.',
+  'guide.standing-ski-erg.mistakes.0':
+    'Không ngồi xổm sâu hoặc để dây giật ngược.',
   'guide.recumbent-bike.scope': 'Xe đạp tập có tựa lưng',
   'guide.recumbent-bike.setup.0':
     'Khóa ghế sao cho gối vẫn hơi gập khi bàn đạp ở xa nhất. Tựa lưng và cài quai bàn đạp.',

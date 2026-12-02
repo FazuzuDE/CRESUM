@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-ski-erg': 'SkiErg in piedi',
+  'catalog.equipment.ski-erg-machine': 'ergometro da sci',
   'catalog.exercise.recumbent-bike': 'Cyclette reclinata',
   'catalog.equipment.recumbent-bike-machine': 'Cyclette reclinata',
   'catalog.exercise.seated-triceps-press':

@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-ski-erg': [
+      'lyžařský trenažér',
+      'lyžařský ergometr',
+      'ski erg',
+      'soupaž na trenažéru',
+    ],
     'recumbent-bike': [
       'ležatý rotoped',
       'recumbent rotoped',
@@ -333,6 +339,7 @@ export default {
     ],
   },
   equipment: {
+    'ski-erg-machine': ['lyžařský ergometr', 'ski erg'],
     'recumbent-bike-machine': ['ležatý rotoped', 'recumbent rotoped'],
     'seated-triceps-press-machine': [
       'tlak na triceps vsedě',

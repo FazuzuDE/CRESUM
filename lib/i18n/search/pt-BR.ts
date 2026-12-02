@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-ski-erg': [
+      'ergômetro de esqui',
+      'máquina de esqui',
+      'ski erg',
+      'puxada dupla no SkiErg',
+    ],
     'recumbent-bike': [
       'bike ergométrica horizontal',
       'bicicleta reclinada',
@@ -283,6 +289,7 @@ export default {
     ],
   },
   equipment: {
+    'ski-erg-machine': ['máquina de esqui', 'ski erg'],
     'recumbent-bike-machine': [
       'bike ergométrica horizontal',
       'bicicleta reclinada',

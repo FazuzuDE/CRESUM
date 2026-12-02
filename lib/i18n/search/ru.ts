@@ -3,6 +3,14 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-ski-erg': [
+      'лыжный тренажер',
+      'лыжный эргометр',
+      'скиэрг',
+      'ски эрг',
+      'скиерг',
+      'даблполинг на тренажёре',
+    ],
     'recumbent-bike': [
       'горизонтальный велотренажер',
       'велотренажёр с горизонтальной посадкой',
@@ -486,6 +494,7 @@ export default {
     ],
   },
   equipment: {
+    'ski-erg-machine': ['лыжный эргометр', 'скиэрг'],
     'recumbent-bike-machine': [
       'велотренажёр с горизонтальной посадкой',
       'велотренажер со спинкой',

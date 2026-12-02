@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-ski-erg': 'تمرين سكي إيرغ واقفًا',
+  'catalog.equipment.ski-erg-machine': 'جهاز محاكاة التزلج',
   'catalog.exercise.recumbent-bike': 'دراجة التمرين الأفقية',
   'catalog.equipment.recumbent-bike-machine': 'دراجة التمرين الأفقية',
   'catalog.exercise.seated-triceps-press':

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-ski-erg': 'SkiErg berdiri',
+  'catalog.equipment.ski-erg-machine': 'ergometer ski',
   'catalog.exercise.recumbent-bike': 'Sepeda statis dengan sandaran',
   'catalog.equipment.recumbent-bike-machine': 'Sepeda statis dengan sandaran',
   'catalog.exercise.seated-triceps-press': 'Triceps press duduk dengan mesin',

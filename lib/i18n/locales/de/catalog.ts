@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-ski-erg': 'SkiErg im Stehen',
+  'catalog.equipment.ski-erg-machine': 'Skiergometer',
   'catalog.exercise.recumbent-bike': 'Liegeergometer',
   'catalog.equipment.recumbent-bike-machine': 'Liegeergometer',
   'catalog.exercise.seated-triceps-press': 'Trizepsdrücken sitzend am Gerät',

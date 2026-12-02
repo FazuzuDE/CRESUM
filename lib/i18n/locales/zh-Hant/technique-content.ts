@@ -1,4 +1,11 @@
 export default {
+  'guide.standing-ski-erg.scope': '站姿滑雪機',
+  'guide.standing-ski-erg.setup.0':
+    '面向機器站立，雙腳與髖同寬，膝蓋微彎。握住略高於視線的兩個握把。',
+  'guide.standing-ski-erg.movement.0':
+    '從髖部向前折疊，同時將兩個握把拉到大腿兩側。握把回升時站直。',
+  'guide.standing-ski-erg.checks.0': '平穩回程，雙腳保持踩穩。',
+  'guide.standing-ski-erg.mistakes.0': '不要深蹲，也不要讓拉繩突然彈回。',
   'guide.recumbent-bike.scope': '臥式健身車',
   'guide.recumbent-bike.setup.0':
     '固定座椅，讓踏板在最遠處時膝蓋仍微彎。背部靠住椅背，扣好踏板束帶。',

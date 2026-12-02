@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-ski-erg': '서서 스키에르그',
+  'catalog.equipment.ski-erg-machine': '스키 에르고미터',
   'catalog.exercise.recumbent-bike': '좌식 실내 자전거',
   'catalog.equipment.recumbent-bike-machine': '좌식 실내 자전거',
   'catalog.exercise.seated-triceps-press': '시티드 머신 트라이셉스 프레스',

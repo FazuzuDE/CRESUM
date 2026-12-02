@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-ski-erg': 'Ayakta SkiErg',
+  'catalog.equipment.ski-erg-machine': 'kayak ergometresi',
   'catalog.exercise.recumbent-bike': 'Yatay kondisyon bisikleti',
   'catalog.equipment.recumbent-bike-machine': 'Yatay kondisyon bisikleti',
   'catalog.exercise.seated-triceps-press': 'Oturarak makinede triseps press',

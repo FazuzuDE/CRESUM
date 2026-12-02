@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-ski-erg': [
+      'ergometro da sci',
+      'ski erg',
+      'simulatore di sci di fondo',
+      'doppia spinta su SkiErg',
+    ],
     'recumbent-bike': [
       'cyclette orizzontale',
       'bicicletta da camera con schienale',
@@ -276,6 +282,7 @@ export default {
     ],
   },
   equipment: {
+    'ski-erg-machine': ['ski erg', 'simulatore di sci di fondo'],
     'recumbent-bike-machine': [
       'cyclette orizzontale',
       'bicicletta da camera con schienale',

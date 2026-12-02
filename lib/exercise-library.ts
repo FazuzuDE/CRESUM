@@ -741,6 +741,15 @@ export const exerciseLibrary = [
     movementPattern: 'core',
   }),
   exercise({
+    id: 'standing-ski-erg',
+    name: 'Standing SkiErg',
+    measurement: 'duration',
+    primaryMuscles: ['lats', 'abs'],
+    secondaryMuscles: ['triceps', 'glutes', 'quadriceps'],
+    equipment: ['machine', 'ski-erg-machine'],
+    movementPattern: 'cardio',
+  }),
+  exercise({
     id: 'recumbent-bike',
     name: 'Recumbent Stationary Bike',
     measurement: 'duration',
@@ -891,6 +900,7 @@ export const cardioExerciseIds = {
   treadmill_walking: 'treadmill-walking',
   stationary_bike: 'upright-stationary-bike',
   recumbent_bike: 'recumbent-bike',
+  ski_erg: 'standing-ski-erg',
   elliptical: 'elliptical-trainer',
   treadmill_running: 'treadmill-running',
   indoor_rowing: 'indoor-rowing',
