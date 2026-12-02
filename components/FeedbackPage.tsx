@@ -1,4 +1,5 @@
 import { useRef, useState } from 'react';
+import manifest from '../app.json';
 import { Platform, Share } from 'react-native';
 import { createThemedStyles, useAppColors } from './AppThemeProvider';
 import { LocalizedText as Text, LocalizedTextInput } from './LayoutDirection';
@@ -26,8 +27,8 @@ export function FeedbackPage({
   const pending = useRef(false);
   const app =
     version && /^\d+\.\d+\.\d+$/.test(version)
-      ? 'CRESUM ' + displayAppVersion(version)
-      : 'CRESUM';
+      ? manifest.expo.name + ' ' + displayAppVersion(version)
+      : manifest.expo.name;
   const diagnostics =
     app +
     ' · ' +

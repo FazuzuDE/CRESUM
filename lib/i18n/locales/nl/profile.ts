@@ -1,5 +1,5 @@
 export default {
-  'feedback.title': 'Feedback',
+  'feedback.title': 'Feedback geven',
   'feedback.prompt': 'Beschrijf een probleem of stel een verbetering voor',
   'feedback.details': 'Technische gegevens toevoegen',
   'feedback.share': 'Bericht delen',
