@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.selectorized-preacher-curl':
+    'Preacher curl duduk dengan mesin',
+  'catalog.equipment.selectorized-preacher-machine': 'Mesin preacher curl',
   'catalog.exercise.standing-ski-erg': 'SkiErg berdiri',
   'catalog.equipment.ski-erg-machine': 'ergometer ski',
   'catalog.exercise.recumbent-bike': 'Sepeda statis dengan sandaran',

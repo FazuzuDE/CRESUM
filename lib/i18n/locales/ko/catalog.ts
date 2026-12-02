@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.selectorized-preacher-curl': '머신 프리처 컬',
+  'catalog.equipment.selectorized-preacher-machine': '프리처 컬 머신',
   'catalog.exercise.standing-ski-erg': '서서 스키에르그',
   'catalog.equipment.ski-erg-machine': '스키 에르고미터',
   'catalog.exercise.recumbent-bike': '좌식 실내 자전거',

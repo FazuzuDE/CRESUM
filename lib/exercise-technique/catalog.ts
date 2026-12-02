@@ -196,6 +196,23 @@ export const techniqueCatalog = {
     mistakes: ['Do not jerk, pull with your arms or force the range.'],
     sources: ['technogym-selection-rotary-torso', 'woodside-rotary-torso-demo'],
   },
+  'selectorized-preacher-curl': {
+    revision: 1,
+    scope: 'Seated Machine Preacher Curl',
+    setup: [
+      'Adjust the seat so your upper arms rest on the pad and your elbows line up with the pivot. Grip the handle from underneath, with your feet flat.',
+    ],
+    movement: [
+      'Curl the handle toward you, then lower it slowly to a comfortable extension.',
+    ],
+    checks: [
+      'Keep your upper arms on the pad and your wrists in line with your forearms.',
+    ],
+    mistakes: [
+      "Don't shrug, lift your elbows off the pad or let the stack slam.",
+    ],
+    sources: ['life-fitness-hs-bc-biceps-curl'],
+  },
   'standing-ski-erg': {
     revision: 1,
     scope: 'Standing SkiErg',

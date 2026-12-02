@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'selectorized-preacher-curl': [
+      'curl Scott alla macchina',
+      'curl preacher guidato',
+      'curl bicipiti alla macchina Scott',
+      'flessioni per bicipiti alla macchina Scott',
+    ],
     'standing-ski-erg': [
       'ergometro da sci',
       'ski erg',
@@ -282,6 +288,10 @@ export default {
     ],
   },
   equipment: {
+    'selectorized-preacher-machine': [
+      'macchina per bicipiti Scott',
+      'macchina preacher curl',
+    ],
     'ski-erg-machine': ['ski erg', 'simulatore di sci di fondo'],
     'recumbent-bike-machine': [
       'cyclette orizzontale',

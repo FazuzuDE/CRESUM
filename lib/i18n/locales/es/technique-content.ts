@@ -1,4 +1,13 @@
 export default {
+  'guide.selectorized-preacher-curl.scope': 'Curl Scott en máquina',
+  'guide.selectorized-preacher-curl.setup.0':
+    'Ajusta el asiento para apoyar los brazos y alinear los codos con el eje. Con los pies planos, agarra la empuñadura con las palmas hacia arriba.',
+  'guide.selectorized-preacher-curl.movement.0':
+    'Flexiona los codos para acercar la empuñadura y bájala despacio hasta extender los brazos sin molestias.',
+  'guide.selectorized-preacher-curl.checks.0':
+    'Mantén los brazos en la almohadilla y las muñecas alineadas con los antebrazos.',
+  'guide.selectorized-preacher-curl.mistakes.0':
+    'No eleves los hombros ni separes los codos de la almohadilla. No dejes caer el bloque de pesas.',
   'guide.standing-ski-erg.scope': 'SkiErg de pie',
   'guide.standing-ski-erg.setup.0':
     'Colócate frente a la máquina con los pies a la anchura de las caderas y las rodillas ligeramente flexionadas. Sujeta ambas empuñaduras justo por encima de los ojos.',

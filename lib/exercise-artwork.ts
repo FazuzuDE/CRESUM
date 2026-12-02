@@ -149,6 +149,10 @@ const rotaryTorsoPair = {
   start: require('../assets/exercises/rotary-torso/start.webp'),
   finish: require('../assets/exercises/rotary-torso/finish.webp'),
 };
+const selectorizedPreacherCurlPair = {
+  start: require('../assets/exercises/selectorized-preacher-curl/start.webp'),
+  finish: require('../assets/exercises/selectorized-preacher-curl/finish.webp'),
+};
 const standingSkiErgPair = {
   start: require('../assets/exercises/standing-ski-erg/start.webp'),
   finish: require('../assets/exercises/standing-ski-erg/finish.webp'),
@@ -555,6 +559,10 @@ const femalePairs: Readonly<
     start: require('../assets/exercises/rotary-torso/female/start.webp'),
     finish: require('../assets/exercises/rotary-torso/female/finish.webp'),
   },
+  'selectorized-preacher-curl': {
+    start: require('../assets/exercises/selectorized-preacher-curl/female/start.webp'),
+    finish: require('../assets/exercises/selectorized-preacher-curl/female/finish.webp'),
+  },
   'standing-ski-erg': {
     start: require('../assets/exercises/standing-ski-erg/female/start.webp'),
     finish: require('../assets/exercises/standing-ski-erg/female/finish.webp'),
@@ -854,6 +862,8 @@ export function resolveExerciseArtwork(
   if (variantId === 'seated-abdominal-crunch')
     return seatedAbdominalCrunchPair[phase];
   if (variantId === 'rotary-torso') return rotaryTorsoPair[phase];
+  if (variantId === 'selectorized-preacher-curl')
+    return selectorizedPreacherCurlPair[phase];
   if (variantId === 'standing-ski-erg') return standingSkiErgPair[phase];
   if (variantId === 'recumbent-bike') return recumbentBikePair[phase];
   if (variantId === 'seated-triceps-press')

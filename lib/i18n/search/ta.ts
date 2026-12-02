@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'selectorized-preacher-curl': [
+      'மெஷின் பிரீச்சர் கர்ல்',
+      'ஸ்காட் கர்ல் மெஷின்',
+      'மெஷினில் பிரீச்சர் பைசெப்ஸ் கர்ல்',
+      'அமர்ந்து பிரீச்சர் கர்ல்கள்',
+    ],
     'standing-ski-erg': [
       'ஸ்கீ எர்கோமீட்டர்',
       'ஸ்கீ பயிற்சி இயந்திரம்',
@@ -318,6 +324,10 @@ export default {
     ],
   },
   equipment: {
+    'selectorized-preacher-machine': [
+      'ஸ்காட் பைசெப்ஸ் இயந்திரம்',
+      'கை ஆதரவுடன் பைசெப்ஸ் மெஷின்',
+    ],
     'ski-erg-machine': ['ஸ்கீ பயிற்சி இயந்திரம்', 'ஸ்கீ எர்க்'],
     'recumbent-bike-machine': [
       'ரிகம்பன்ட் பைக்',

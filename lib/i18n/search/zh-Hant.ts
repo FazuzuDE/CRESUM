@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'selectorized-preacher-curl': [
+      '器械牧師椅彎舉',
+      '固定器械牧師椅彎舉',
+      '牧師椅彎舉機',
+      '器械史考特彎舉',
+    ],
     'standing-ski-erg': [
       '滑雪測功儀',
       '滑雪訓練機',
@@ -249,6 +255,7 @@ export default {
     'lying-barbell-triceps-extension': ['躺姿槓鈴三頭伸展', '槓鈴碎顱者'],
   },
   equipment: {
+    'selectorized-preacher-machine': ['史考特彎舉機', '有手臂墊的二頭彎舉機'],
     'ski-erg-machine': ['滑雪訓練機', '雙杖滑雪機'],
     'recumbent-bike-machine': ['臥式健身腳踏車', '有靠背的健身車'],
     'seated-triceps-press-machine': ['坐姿三頭肌下壓', '三頭肌下壓機'],

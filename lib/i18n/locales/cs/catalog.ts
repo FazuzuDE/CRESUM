@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.selectorized-preacher-curl':
+    'Bicepsový zdvih na Scottově stroji',
+  'catalog.equipment.selectorized-preacher-machine': 'Scottův bicepsový stroj',
   'catalog.exercise.standing-ski-erg': 'SkiErg ve stoje',
   'catalog.equipment.ski-erg-machine': 'lyžařský trenažér',
   'catalog.exercise.recumbent-bike': 'Horizontální rotoped',

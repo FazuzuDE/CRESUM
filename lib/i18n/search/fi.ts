@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'selectorized-preacher-curl': [
+      'hauiskääntö Scott-laitteessa',
+      'Scott-käännöt laitteessa',
+      'preacher curl laitteessa',
+      'Scott-hauiskääntö koneessa',
+    ],
     'standing-ski-erg': [
       'hiihtoergometri',
       'hiihtolaite',
@@ -481,6 +487,7 @@ export default {
     ],
   },
   equipment: {
+    'selectorized-preacher-machine': ['Scott-laite', 'preacher curl -laite'],
     'ski-erg-machine': ['hiihtolaite', 'ski erg'],
     'recumbent-bike-machine': ['nojakuntopyörä', 'makaava kuntopyörä'],
     'seated-triceps-press-machine': [

@@ -1,4 +1,10 @@
 export const techniqueSources = {
+  'life-fitness-hs-bc-biceps-curl': {
+    publisher: 'Life Fitness',
+    title: 'Hammer Strength Select Biceps Curl',
+    url: 'https://www.lifefitness.com/en-us/catalog/strength-training/selectorized/hammer-strength-select-biceps-curl',
+    checkedOn: '2026-12-02',
+  },
   'concept2-skierg-double-pole-technique': {
     publisher: 'Concept2',
     title: 'SkiErg Technique',

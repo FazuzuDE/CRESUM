@@ -1,4 +1,13 @@
 export default {
+  'guide.selectorized-preacher-curl.scope': 'Preacher curl op de machine',
+  'guide.selectorized-preacher-curl.setup.0':
+    'Stel de zitting zo af dat je bovenarmen op het kussen liggen en je ellebogen op hoogte van het draaipunt zijn. Zet je voeten plat neer en pak de greep onderhands vast.',
+  'guide.selectorized-preacher-curl.movement.0':
+    'Buig je ellebogen en trek de greep naar je toe. Laat hem rustig zakken tot je armen comfortabel gestrekt zijn.',
+  'guide.selectorized-preacher-curl.checks.0':
+    'Houd je bovenarmen op het kussen en je polsen recht.',
+  'guide.selectorized-preacher-curl.mistakes.0':
+    'Trek je schouders niet op, til je ellebogen niet op en laat de gewichten niet neerkomen met een klap.',
   'guide.standing-ski-erg.scope': 'Staande SkiErg',
   'guide.standing-ski-erg.setup.0':
     'Ga voor het apparaat staan met je voeten op heupbreedte en je knieën licht gebogen. Houd beide grepen net boven ooghoogte.',

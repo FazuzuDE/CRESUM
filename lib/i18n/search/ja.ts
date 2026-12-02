@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'selectorized-preacher-curl': [
+      'プリーチャーカールマシン',
+      'マシンでプリーチャーカール',
+      'スコットカールマシン',
+      '座位マシンアームカール',
+    ],
     'standing-ski-erg': [
       'スキーエルゴメーター',
       'スキーエルゴ',
@@ -386,6 +392,10 @@ export default {
     ],
   },
   equipment: {
+    'selectorized-preacher-machine': [
+      'スコットカールマシン',
+      '肘パッド付きアームカールマシン',
+    ],
     'ski-erg-machine': ['スキーエルゴ', 'スキーエルグ'],
     'recumbent-bike-machine': [
       'リカンベントエアロバイク',

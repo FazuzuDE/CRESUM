@@ -1,4 +1,14 @@
 export default {
+  'guide.selectorized-preacher-curl.scope':
+    'Uginanie ramion na maszynie Scotta',
+  'guide.selectorized-preacher-curl.setup.0':
+    'Ustaw siedzisko tak, by ramiona leżały na poduszce, a łokcie pokrywały się z osią obrotu. Oprzyj stopy i chwyć uchwyt podchwytem.',
+  'guide.selectorized-preacher-curl.movement.0':
+    'Ugnij łokcie i przyciągnij uchwyt do siebie. Powoli opuść go do wygodnego wyprostu.',
+  'guide.selectorized-preacher-curl.checks.0':
+    'Utrzymuj ramiona na poduszce, a nadgarstki w linii przedramion.',
+  'guide.selectorized-preacher-curl.mistakes.0':
+    'Nie unoś barków ani łokci i nie pozwalaj, by stos obciążeń uderzał.',
   'guide.standing-ski-erg.scope': 'SkiErg w pozycji stojącej',
   'guide.standing-ski-erg.setup.0':
     'Stań twarzą do maszyny, ze stopami na szerokość bioder i lekko ugiętymi kolanami. Trzymaj oba uchwyty tuż powyżej oczu.',

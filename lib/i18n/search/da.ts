@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'selectorized-preacher-curl': [
+      'Scott curls i maskine',
+      'preacher curl i maskine',
+      'bicepscurl i Scottmaskine',
+      'Scott curl maskine',
+    ],
     'standing-ski-erg': [
       'skiergometer',
       'ski erg',
@@ -487,6 +493,10 @@ export default {
     ],
   },
   equipment: {
+    'selectorized-preacher-machine': [
+      'preacher curl-maskine',
+      'bicepsmaskine med armpude',
+    ],
     'ski-erg-machine': ['ski erg', 'skimaskine'],
     'recumbent-bike-machine': ['liggecykel', 'recumbent bike'],
     'seated-triceps-press-machine': [

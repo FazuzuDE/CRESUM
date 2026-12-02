@@ -1,4 +1,13 @@
 export default {
+  'guide.selectorized-preacher-curl.scope': 'Cuốn tay trước trên máy Scott',
+  'guide.selectorized-preacher-curl.setup.0':
+    'Chỉnh ghế để cánh tay trên tựa vào đệm và khuỷu tay ngang trục xoay. Đặt chắc hai bàn chân và nắm tay cầm với lòng bàn tay hướng lên.',
+  'guide.selectorized-preacher-curl.movement.0':
+    'Gập khuỷu tay kéo tay cầm về phía mình, sau đó hạ chậm đến khi tay duỗi thoải mái.',
+  'guide.selectorized-preacher-curl.checks.0':
+    'Giữ cánh tay trên áp vào đệm và cổ tay thẳng với cẳng tay.',
+  'guide.selectorized-preacher-curl.mistakes.0':
+    'Không nhún vai, nhấc khuỷu tay hay để chồng tạ va mạnh.',
   'guide.standing-ski-erg.scope': 'SkiErg đứng',
   'guide.standing-ski-erg.setup.0':
     'Đứng hướng về máy, hai chân rộng bằng hông và gối hơi chùng. Giữ hai tay cầm cao hơn tầm mắt một chút.',

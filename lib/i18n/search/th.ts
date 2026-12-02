@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'selectorized-preacher-curl': [
+      'พรีเชอร์เคิร์ลเครื่อง',
+      'เครื่องสก็อตเคิร์ล',
+      'ไบเซปส์เคิร์ลที่เครื่องพรีเชอร์',
+      'งอแขนกับเครื่องสก็อต',
+    ],
     'standing-ski-erg': [
       'เครื่องสกีเอิร์ก',
       'เครื่องออกกำลังกายสกี',
@@ -383,6 +389,10 @@ export default {
     ],
   },
   equipment: {
+    'selectorized-preacher-machine': [
+      'เครื่องสก็อตเคิร์ล',
+      'เครื่องไบเซปส์ที่มีแผ่นรองแขน',
+    ],
     'ski-erg-machine': ['เครื่องออกกำลังกายสกี', 'สกีเอิร์ก'],
     'recumbent-bike-machine': ['จักรยานเอนปั่น', 'จักรยานนั่งปั่นมีพนักพิง'],
     'seated-triceps-press-machine': ['ไตรเซปส์เพรสแบบนั่ง', 'เครื่องกดหลังแขน'],

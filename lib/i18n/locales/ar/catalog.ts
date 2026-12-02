@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.selectorized-preacher-curl': 'ثني الذراعين على جهاز سكوت',
+  'catalog.equipment.selectorized-preacher-machine': 'جهاز تمرين سكوت للذراعين',
   'catalog.exercise.standing-ski-erg': 'تمرين سكي إيرغ واقفًا',
   'catalog.equipment.ski-erg-machine': 'جهاز محاكاة التزلج',
   'catalog.exercise.recumbent-bike': 'دراجة التمرين الأفقية',

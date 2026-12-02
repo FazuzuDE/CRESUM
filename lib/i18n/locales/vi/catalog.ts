@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.selectorized-preacher-curl':
+    'Cuốn tay trước trên máy Scott',
+  'catalog.equipment.selectorized-preacher-machine': 'Máy cuốn tay trước Scott',
   'catalog.exercise.standing-ski-erg': 'SkiErg đứng',
   'catalog.equipment.ski-erg-machine': 'máy trượt tuyết',
   'catalog.exercise.recumbent-bike': 'Xe đạp tập có tựa lưng',

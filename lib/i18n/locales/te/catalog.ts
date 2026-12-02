@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.selectorized-preacher-curl': 'మెషీన్‌పై కూర్చుని ప్రీచర్ కర్ల్',
+  'catalog.equipment.selectorized-preacher-machine': 'ప్రీచర్ కర్ల్ మెషీన్',
   'catalog.exercise.standing-ski-erg': 'నిలబడి స్కీ ఎర్గ్',
   'catalog.equipment.ski-erg-machine': 'స్కీ ఎర్గోమీటర్',
   'catalog.exercise.recumbent-bike': 'వీపు ఆధారమున్న స్థిర వ్యాయామ సైకిల్',

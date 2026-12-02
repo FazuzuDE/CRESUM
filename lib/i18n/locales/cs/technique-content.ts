@@ -1,4 +1,14 @@
 export default {
+  'guide.selectorized-preacher-curl.scope':
+    'Bicepsový zdvih na Scottově stroji',
+  'guide.selectorized-preacher-curl.setup.0':
+    'Nastav sedadlo tak, aby paže spočívaly na opěrce a lokty byly v úrovni osy. Opři chodidla a uchop madlo podhmatem.',
+  'guide.selectorized-preacher-curl.movement.0':
+    'Ohnutím loktů přitáhni madlo k sobě a pomalu je spusť, až se paže pohodlně natáhnou.',
+  'guide.selectorized-preacher-curl.checks.0':
+    'Paže nech na opěrce a zápěstí drž rovně.',
+  'guide.selectorized-preacher-curl.mistakes.0':
+    'Nezvedej ramena ani lokty a nenechávej závaží dopadat.',
   'guide.standing-ski-erg.scope': 'SkiErg ve stoje',
   'guide.standing-ski-erg.setup.0':
     'Postav se čelem ke stroji s chodidly na šířku boků a lehce pokrčenými koleny. Drž obě rukojeti těsně nad úrovní očí.',

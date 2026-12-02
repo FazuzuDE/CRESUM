@@ -1,4 +1,13 @@
 export default {
+  'guide.selectorized-preacher-curl.scope': 'Scottcurl i maskine',
+  'guide.selectorized-preacher-curl.setup.0':
+    'Indstil sædet, så overarmene hviler på puden, og albuerne flugter med drejepunktet. Sæt fødderne fladt, og tag fat med håndfladerne opad.',
+  'guide.selectorized-preacher-curl.movement.0':
+    'Bøj albuerne og træk håndtaget mod dig. Sænk det langsomt til en behagelig strækning.',
+  'guide.selectorized-preacher-curl.checks.0':
+    'Hold overarmene på puden og håndleddene lige.',
+  'guide.selectorized-preacher-curl.mistakes.0':
+    'Løft ikke skuldrene eller albuerne, og lad ikke vægtstakken slå ned.',
   'guide.standing-ski-erg.scope': 'Stående SkiErg',
   'guide.standing-ski-erg.setup.0':
     'Stå med front mod maskinen, fødderne i hoftebredde og let bøjede knæ. Hold begge håndtag lige over øjenhøjde.',

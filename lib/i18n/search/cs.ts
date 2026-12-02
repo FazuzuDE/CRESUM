@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'selectorized-preacher-curl': [
+      'Scottovy zdvihy na stroji',
+      'biceps na Scottově stroji',
+      'Scottův zdvih na stroji',
+      'preacher curl na stroji',
+    ],
     'standing-ski-erg': [
       'lyžařský trenažér',
       'lyžařský ergometr',
@@ -339,6 +345,10 @@ export default {
     ],
   },
   equipment: {
+    'selectorized-preacher-machine': [
+      'stroj na Scottovy zdvihy',
+      'preacher curl stroj',
+    ],
     'ski-erg-machine': ['lyžařský ergometr', 'ski erg'],
     'recumbent-bike-machine': ['ležatý rotoped', 'recumbent rotoped'],
     'seated-triceps-press-machine': [

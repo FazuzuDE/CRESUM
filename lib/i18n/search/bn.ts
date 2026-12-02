@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'selectorized-preacher-curl': [
+      'মেশিন প্রিচার কার্ল',
+      'স্কট কার্ল মেশিন',
+      'মেশিনে প্রিচার বাইসেপ কার্ল',
+      'বসে মেশিন প্রিচার কার্লস',
+    ],
     'standing-ski-erg': [
       'স্কি আর্গোমিটার',
       'স্কি মেশিন',
@@ -425,6 +431,10 @@ export default {
     ],
   },
   equipment: {
+    'selectorized-preacher-machine': [
+      'স্কট বাইসেপ মেশিন',
+      'বাহু রাখার প্যাডসহ বাইসেপ মেশিন',
+    ],
     'ski-erg-machine': ['স্কি মেশিন', 'স্কিআর্গ'],
     'recumbent-bike-machine': ['রিকাম্বেন্ট বাইক', 'রিকাম্বেন্ট এক্সারসাইজ বাইক'],
     'seated-triceps-press-machine': [

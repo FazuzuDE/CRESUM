@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.selectorized-preacher-curl': 'Preacher curl op de machine',
+  'catalog.equipment.selectorized-preacher-machine': 'Scottcurlmachine',
   'catalog.exercise.standing-ski-erg': 'Staande SkiErg',
   'catalog.equipment.ski-erg-machine': 'ski-ergometer',
   'catalog.exercise.recumbent-bike': 'Liggende hometrainer met rugleuning',

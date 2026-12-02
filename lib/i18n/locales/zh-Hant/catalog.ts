@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.selectorized-preacher-curl': '坐姿器械牧師椅彎舉',
+  'catalog.equipment.selectorized-preacher-machine': '牧師椅彎舉機',
   'catalog.exercise.standing-ski-erg': '站姿滑雪機',
   'catalog.equipment.ski-erg-machine': '滑雪測功儀',
   'catalog.exercise.recumbent-bike': '臥式健身車',

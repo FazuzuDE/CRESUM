@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.selectorized-preacher-curl': 'Makinede Scott curl',
+  'catalog.equipment.selectorized-preacher-machine': 'Scott curl makinesi',
   'catalog.exercise.standing-ski-erg': 'Ayakta SkiErg',
   'catalog.equipment.ski-erg-machine': 'kayak ergometresi',
   'catalog.exercise.recumbent-bike': 'Yatay kondisyon bisikleti',

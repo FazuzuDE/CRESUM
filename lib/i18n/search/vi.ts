@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'selectorized-preacher-curl': [
+      'cuốn tạ tay trước trên máy Scott',
+      'preacher curl bằng máy',
+      'gập tay máy Scott',
+      'cuốn bắp tay trên máy Scott',
+    ],
     'standing-ski-erg': [
       'máy trượt tuyết',
       'máy SkiErg',
@@ -455,6 +461,10 @@ export default {
     ],
   },
   equipment: {
+    'selectorized-preacher-machine': [
+      'máy tập bắp tay Scott',
+      'máy preacher curl',
+    ],
     'ski-erg-machine': ['máy SkiErg', 'ski erg'],
     'recumbent-bike-machine': [
       'xe đạp tập nằm ngang',

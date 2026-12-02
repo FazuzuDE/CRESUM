@@ -1,4 +1,13 @@
 export default {
+  'guide.selectorized-preacher-curl.scope': 'Scott-hauiskääntö laitteessa',
+  'guide.selectorized-preacher-curl.setup.0':
+    'Säädä istuin niin, että olkavarret lepäävät pehmusteella ja kyynärpäät ovat nivelen kohdalla. Pidä jalat tukevasti alustalla ja ota kahvasta vastaote.',
+  'guide.selectorized-preacher-curl.movement.0':
+    'Koukista kyynärpäät ja vedä kahva itseäsi kohti. Laske hitaasti, kunnes kädet ojentuvat mukavasti.',
+  'guide.selectorized-preacher-curl.checks.0':
+    'Pidä olkavarret pehmusteella ja ranteet suorina.',
+  'guide.selectorized-preacher-curl.mistakes.0':
+    'Älä kohauta hartioita, nosta kyynärpäitä tai anna painopakan kolahtaa.',
   'guide.standing-ski-erg.scope': 'SkiErg seisten',
   'guide.standing-ski-erg.setup.0':
     'Seiso laitetta kohti jalat lantion leveydellä ja polvet hieman koukussa. Pidä kahvat juuri silmien tason yläpuolella.',

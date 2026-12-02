@@ -1,4 +1,13 @@
 export default {
+  'guide.selectorized-preacher-curl.scope': 'मशीन पर बैठकर प्रीचर कर्ल',
+  'guide.selectorized-preacher-curl.setup.0':
+    'सीट इस तरह समायोजित करें कि ऊपरी बाँहें पैड पर रहें और कोहनियाँ मशीन की धुरी के बराबर हों। पैर टिकाएँ और हथेलियाँ ऊपर रखकर हैंडल पकड़ें।',
+  'guide.selectorized-preacher-curl.movement.0':
+    'कोहनियाँ मोड़कर हैंडल अपनी ओर खींचें। फिर धीरे नीचे करें, जब तक बाँहें आराम से सीधी हों।',
+  'guide.selectorized-preacher-curl.checks.0':
+    'ऊपरी बाँहें पैड पर रखें और कलाइयाँ सीधी रखें।',
+  'guide.selectorized-preacher-curl.mistakes.0':
+    'कंधे न उचकाएँ, कोहनियाँ न उठाएँ और वज़न को पटकने न दें।',
   'guide.standing-ski-erg.scope': 'खड़े होकर स्की एर्ग',
   'guide.standing-ski-erg.setup.0':
     'मशीन की ओर मुँह करके पैर कूल्हों की चौड़ाई पर रखें और घुटने हल्के मोड़ें। दोनों हैंडल आँखों से थोड़ा ऊपर पकड़ें।',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.selectorized-preacher-curl': 'Scottcurl i maskin',
+  'catalog.equipment.selectorized-preacher-machine': 'Scottcurlmaskin',
   'catalog.exercise.standing-ski-erg': 'SkiErg stående',
   'catalog.equipment.ski-erg-machine': 'stakmaskin',
   'catalog.exercise.recumbent-bike': 'Motionscykel med ryggstöd',

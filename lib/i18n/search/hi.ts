@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search-only aliases. They never change exercise identities or stored names.
   exercise: {
+    'selectorized-preacher-curl': [
+      'मशीन प्रीचर कर्ल',
+      'स्कॉट कर्ल मशीन',
+      'प्रीचर बाइसेप्स कर्ल मशीन',
+      'बैठकर मशीन प्रीचर कर्ल्स',
+    ],
     'standing-ski-erg': [
       'स्की अर्गोमीटर',
       'स्की मशीन',
@@ -414,6 +420,10 @@ export default {
   },
 
   equipment: {
+    'selectorized-preacher-machine': [
+      'स्कॉट बाइसेप्स मशीन',
+      'बाँह के पैड वाली बाइसेप्स मशीन',
+    ],
     'ski-erg-machine': ['स्की मशीन', 'स्कीएर्ग'],
     'recumbent-bike-machine': ['रिकम्बेंट बाइक', 'रिकम्बेंट एक्सरसाइज़ बाइक'],
     'seated-triceps-press-machine': ['सीटेड ट्राइसेप्स प्रेस', 'ट्राइसेप्स प्रेस मशीन'],

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.selectorized-preacher-curl': 'マシン・プリーチャーカール',
+  'catalog.equipment.selectorized-preacher-machine': 'プリーチャーカールマシン',
   'catalog.exercise.standing-ski-erg': '立位スキーエルゴ',
   'catalog.equipment.ski-erg-machine': 'スキーエルゴメーター',
   'catalog.exercise.recumbent-bike': 'リカンベントバイク',

@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.selectorized-preacher-curl':
+    'Сгибание рук на скамье Скотта в тренажёре',
+  'catalog.equipment.selectorized-preacher-machine': 'Тренажёр Скотта',
   'catalog.exercise.standing-ski-erg': 'Лыжный тренажёр SkiErg стоя',
   'catalog.equipment.ski-erg-machine': 'лыжный тренажер',
   'catalog.exercise.recumbent-bike': 'Горизонтальный велотренажёр',

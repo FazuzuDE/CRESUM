@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'selectorized-preacher-curl': [
+      'curl de bíceps na máquina Scott',
+      'flexões Scott na máquina',
+      'rosca Scott na máquina',
+      'curl Scott guiado',
+    ],
     'standing-ski-erg': [
       'ergómetro de esqui',
       'máquina de esqui nórdico',
@@ -342,6 +348,10 @@ export default {
     ],
   },
   equipment: {
+    'selectorized-preacher-machine': [
+      'máquina Scott para bíceps',
+      'aparelho de curl Scott',
+    ],
     'ski-erg-machine': ['máquina de esqui nórdico', 'ski erg'],
     'recumbent-bike-machine': [
       'bicicleta estática horizontal',

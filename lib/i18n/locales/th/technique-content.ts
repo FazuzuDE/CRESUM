@@ -1,4 +1,13 @@
 export default {
+  'guide.selectorized-preacher-curl.scope': 'พรีเชอร์เคิร์ลแบบนั่งด้วยเครื่อง',
+  'guide.selectorized-preacher-curl.setup.0':
+    'ปรับเบาะให้ต้นแขนวางบนแผ่นรองและข้อศอกอยู่ระดับเดียวกับแกนหมุน วางเท้าให้มั่นคงแล้วจับด้ามโดยหงายฝ่ามือ',
+  'guide.selectorized-preacher-curl.movement.0':
+    'งอข้อศอกดึงด้ามเข้าหาตัว แล้วลดด้ามลงช้า ๆ จนแขนเหยียดได้สบาย',
+  'guide.selectorized-preacher-curl.checks.0':
+    'ให้ต้นแขนแนบแผ่นรองและข้อมืออยู่ในแนวเดียวกับปลายแขน',
+  'guide.selectorized-preacher-curl.mistakes.0':
+    'อย่ายักไหล่ ยกข้อศอกออกจากแผ่นรอง หรือปล่อยให้แผ่นน้ำหนักกระแทก',
   'guide.standing-ski-erg.scope': 'สกีเอิร์กท่ายืน',
   'guide.standing-ski-erg.setup.0':
     'ยืนหันหน้าเข้าหาเครื่อง วางเท้ากว้างเท่าสะโพกและงอเข่าเล็กน้อย จับด้ามทั้งสองเหนือระดับสายตาเล็กน้อย',

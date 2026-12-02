@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'selectorized-preacher-curl': [
+      'roscas Scott na máquina',
+      'rosca Scott guiada',
+      'rosca de bíceps na máquina Scott',
+      'rosca no aparelho Scott',
+    ],
     'standing-ski-erg': [
       'ergômetro de esqui',
       'máquina de esqui',
@@ -289,6 +295,10 @@ export default {
     ],
   },
   equipment: {
+    'selectorized-preacher-machine': [
+      'aparelho de rosca Scott',
+      'máquina de bíceps Scott',
+    ],
     'ski-erg-machine': ['máquina de esqui', 'ski erg'],
     'recumbent-bike-machine': [
       'bike ergométrica horizontal',

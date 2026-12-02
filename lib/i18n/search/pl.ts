@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'selectorized-preacher-curl': [
+      'uginania na maszynie Scotta',
+      'biceps na maszynie Scotta',
+      'modlitewnik na maszynie',
+      'preacher curl na maszynie',
+    ],
     'standing-ski-erg': [
       'ergometr narciarski',
       'trenażer narciarski',
@@ -302,6 +308,10 @@ export default {
     ],
   },
   equipment: {
+    'selectorized-preacher-machine': [
+      'maszyna do uginania na modlitewniku',
+      'maszyna do ćwiczeń na biceps z podpórką',
+    ],
     'ski-erg-machine': ['trenażer narciarski', 'ski erg'],
     'recumbent-bike-machine': [
       'rower poziomy treningowy',

@@ -1,4 +1,13 @@
 export default {
+  'guide.selectorized-preacher-curl.scope': 'Curl Scott na máquina',
+  'guide.selectorized-preacher-curl.setup.0':
+    'Ajusta o banco para apoiar os braços e alinhar os cotovelos com o eixo. Mantém os pés apoiados e segura a pega com as palmas para cima.',
+  'guide.selectorized-preacher-curl.movement.0':
+    'Flete os cotovelos e aproxima a pega. Baixa-a devagar até uma extensão confortável.',
+  'guide.selectorized-preacher-curl.checks.0':
+    'Mantém os braços no apoio e os pulsos alinhados com os antebraços.',
+  'guide.selectorized-preacher-curl.mistakes.0':
+    'Não encolhas os ombros nem tires os cotovelos do apoio. Não deixes os pesos bater.',
   'guide.standing-ski-erg.scope': 'SkiErg em pé',
   'guide.standing-ski-erg.setup.0':
     'Fica de frente para a máquina, com os pés à largura das ancas e os joelhos ligeiramente fletidos. Segura as duas pegas logo acima dos olhos.',
