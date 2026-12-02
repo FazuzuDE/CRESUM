@@ -118,6 +118,54 @@ it('uses the typed protocol and retains classification on another client', async
   });
 });
 
+it('uses v4 to preserve the original workout time and never sends it to an older server', async () => {
+  const before = {
+    ...workout(),
+    startTimeContext: { timeZone: 'Europe/Berlin', utcOffsetMinutes: 60 },
+    finishTimeContext: { utcOffsetMinutes: 345 },
+  };
+  const payload = encodeHistoryWorkout(before);
+  expect(decodeHistoryWorkout(payload)).toEqual(before);
+  const legacyRpc = jest.fn(async () => ({
+    data: { historyGroups: 1, historyProtocol: 2, historySetTypes: 1 },
+    error: null,
+  }));
+  const request = {
+    workoutId: before.id,
+    expectedRevision: null,
+    mutationId: 'timed',
+    deviceId: 'device',
+    workout: before,
+  };
+  await expect(
+    new HistoryRpc(legacyRpc).publish(request),
+  ).rejects.toMatchObject({ kind: 'unsupported' });
+  expect(legacyRpc.mock.calls).toEqual([
+    ['get_equipment_group_capabilities', {}],
+  ]);
+
+  const v4Rpc = jest.fn(async (name: string) => ({
+    data:
+      name === 'get_equipment_group_capabilities'
+        ? {
+            historyGroups: 1,
+            historyProtocol: 2,
+            historySetTypes: 1,
+            historyTimeContext: 1,
+          }
+        : { revision: 1, changeSequence: '1' },
+    error: null,
+  }));
+  await expect(new HistoryRpc(v4Rpc).publish(request)).resolves.toEqual({
+    revision: 1,
+    changeSequence: '1',
+  });
+  expect(v4Rpc).toHaveBeenLastCalledWith(
+    'publish_completed_workout_v4',
+    expect.objectContaining({ p_workout: payload }),
+  );
+});
+
 it('round trips exact historical strings, order, duplicates, optional context and large rest durations', () => {
   const before = workout();
   const encoded = encodeHistoryWorkout(before);

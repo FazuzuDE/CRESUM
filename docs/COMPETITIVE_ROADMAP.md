@@ -591,6 +591,15 @@ Review backup, sharing, cloud capability and fragment identity compatibility.
 Test midnight, travel, DST gaps/folds, unavailable zone, older snapshots and
 offline upgrades. Do not infer location or request GPS.
 
+Implementation captures and persists the original offsets and available zone
+IDs for started and finished sessions. History and both Home calendars use the saved
+completion day, with device-local display for older records missing context.
+Backups preserve both values without a file-format change. History sync v4
+preserves the fields through publish, pull and conflict resolution. A device
+with a history server below v4 queues time-context workouts locally until the
+capability is available. Older clients need an app update to sync records
+carrying this context.
+
 ### P0 — Diagnostics and feedback
 
 Reuse existing error/retry and sync status flows. Provide a Profile feedback

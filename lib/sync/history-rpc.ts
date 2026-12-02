@@ -113,13 +113,19 @@ const historyEndpoints = {
     publish: 'publish_completed_workout_v3',
     pull: 'pull_completed_workouts_v3',
   },
+  4: {
+    get: 'get_completed_workout_v4',
+    resolve: 'resolve_completed_workout_v4',
+    publish: 'publish_completed_workout_v4',
+    pull: 'pull_completed_workouts_v4',
+  },
 } as const;
 
 export class HistoryRpc {
   constructor(private readonly rpc: HistoryRpcCall) {}
   private async historyProtocol(
     payload: CloudHistoryWorkout | null = null,
-  ): Promise<1 | 2 | 3> {
+  ): Promise<keyof typeof historyEndpoints> {
     let capabilities: unknown;
     try {
       capabilities = await this.call('get_equipment_group_capabilities', {});
@@ -132,6 +138,10 @@ export class HistoryRpc {
       capabilities.historyProtocol === 2;
     const typed =
       supported && object(capabilities) && capabilities.historySetTypes === 1;
+    const timed =
+      typed && object(capabilities) && capabilities.historyTimeContext === 1;
+    if ((payload?.start_time_context || payload?.finish_time_context) && !timed)
+      throw new HistoryProtocolError('unsupported');
     if (
       payload?.exercises.some((e) => e.exercise_group !== undefined) &&
       !supported
@@ -144,10 +154,13 @@ export class HistoryRpc {
       !typed
     )
       throw new HistoryProtocolError('unsupported');
-    return typed ? 3 : supported ? 2 : 1;
+    return timed ? 4 : typed ? 3 : supported ? 2 : 1;
   }
   async supportsSetTypes(): Promise<boolean> {
-    return (await this.historyProtocol()) === 3;
+    return (await this.historyProtocol()) >= 3;
+  }
+  async supportsTimeContext(): Promise<boolean> {
+    return (await this.historyProtocol()) === 4;
   }
   private async call(
     name: string,

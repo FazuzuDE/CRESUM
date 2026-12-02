@@ -1,3 +1,4 @@
+import { workoutCompletionDay } from '@/lib/workout-time';
 import type { DeloadWeek } from '@/lib/training-programs/deload';
 import type { SessionEffortControls } from './SessionEffortEditor';
 import { useWeightUnits } from './WeightUnitsProvider';
@@ -69,7 +70,11 @@ import {
 import type { WorkoutSession, WorkoutTemplate } from '@/lib/workout-model';
 import { radius, routeColors, spacing, typography } from '@/lib/theme';
 import { useLocalization } from './LocalizationProvider';
-import { formatDate, formatNumber } from '@/lib/i18n/format';
+import {
+  formatWorkoutCompletion,
+  formatDate,
+  formatNumber,
+} from '@/lib/i18n/format';
 import { catalogLabel, workoutExerciseLabel } from '@/lib/i18n/catalog';
 import {
   programDayLabel,
@@ -419,7 +424,7 @@ function LatestWorkoutWidget({
       <Text style={s.cardLabel}>{t('home.last')}</Text>
       <Text style={s.recentName}>{latest.session.name}</Text>
       <Text style={s.sub}>
-        {formatDate(locale, latest.session.finishedAt!, {
+        {formatWorkoutCompletion(locale, latest.session, {
           dateStyle: 'medium',
         })}
       </Text>
@@ -679,7 +684,7 @@ export function HomeDashboard({
 
   const latestToday =
     data.latestWorkout &&
-    localDate(new Date(data.latestWorkout.session.finishedAt!)) ===
+    workoutCompletionDay(data.latestWorkout.session) ===
       localDate(new Date(now))
       ? data.latestWorkout
       : null;

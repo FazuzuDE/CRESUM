@@ -35,7 +35,7 @@ import { isSetComplete, type WorkoutSession } from '@/lib/workout-model';
 import { spacing, typography } from '@/lib/theme';
 import { useLocalization } from './LocalizationProvider';
 import { useWeightUnits } from './WeightUnitsProvider';
-import { formatDate, formatEntryNumber } from '@/lib/i18n/format';
+import { formatWorkoutCompletion, formatEntryNumber } from '@/lib/i18n/format';
 import { localizedHistoryFilterLabel } from '@/lib/i18n/history';
 import type { WeightDisplay } from '@/lib/i18n/measurements';
 import type { Translate } from '@/lib/i18n/messages';
@@ -148,7 +148,7 @@ export function WorkoutHistory({
             <Text style={s.metadata}>{selected.gym.name}</Text>
           ) : null}
           <Text style={s.metadata}>
-            {formatDate(locale, completedAt(selected), {
+            {formatWorkoutCompletion(locale, selected, {
               year: 'numeric',
               month: 'numeric',
               day: 'numeric',
@@ -319,7 +319,7 @@ export function WorkoutHistory({
                 {workout.name}
               </Text>
               <Text style={s.metadata}>
-                {formatDate(locale, completedAt(workout), {
+                {formatWorkoutCompletion(locale, workout, {
                   year: 'numeric',
                   month: 'numeric',
                   day: 'numeric',

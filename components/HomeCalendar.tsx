@@ -12,7 +12,8 @@ import { volume } from '@/lib/workout-metrics';
 import type { WorkoutSession } from '@/lib/workout-model';
 import { spacing, typography } from '@/lib/theme';
 import { useLocalization } from './LocalizationProvider';
-import { formatDate } from '@/lib/i18n/format';
+import { formatDate, formatWorkoutCompletion } from '@/lib/i18n/format';
+import { localCalendarDay, workoutCompletionDay } from '@/lib/workout-time';
 
 export function HomeCalendar({
   history,
@@ -40,16 +41,13 @@ export function HomeCalendar({
     (s) => Number.isFinite(s.finishedAt) && s.finishedAt! <= now,
   );
   const counts: Record<number, number> = {};
-  const localDay = (time: number) => {
-    const d = new Date(time);
-    return calendarTime(d.getFullYear(), d.getMonth(), d.getDate());
-  };
   saved.forEach((s) => {
-    const day = localDay(s.finishedAt!);
+    const [year, month, date] = workoutCompletionDay(s).split('-').map(Number);
+    const day = calendarTime(year, month - 1, date);
     counts[day] = (counts[day] ?? 0) + 1;
   });
   const sessions = saved
-    .filter((s) => localDay(s.finishedAt!) === selected)
+    .filter((s) => workoutCompletionDay(s) === localCalendarDay(selected))
     .sort((a, b) => a.finishedAt! - b.finishedAt!);
   return (
     <ScreenModal
@@ -91,7 +89,7 @@ export function HomeCalendar({
                 <Text style={s.name}>{session.name}</Text>
                 <Text style={s.context}>
                   {t('calendar.session', {
-                    time: formatDate(locale, session.finishedAt!, {
+                    time: formatWorkoutCompletion(locale, session, {
                       hour: '2-digit',
                       minute: '2-digit',
                     }),

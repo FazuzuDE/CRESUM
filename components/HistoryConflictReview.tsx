@@ -21,7 +21,11 @@ import { GlassCard } from './GlassCard';
 import { spacing, typography } from '@/lib/theme';
 import type { MessageKey } from '@/lib/i18n/messages';
 import { workoutExerciseLabel } from '@/lib/i18n/catalog';
-import { formatDate, formatNumber, formatEntryNumber } from '@/lib/i18n/format';
+import {
+  formatWorkoutTime,
+  formatNumber,
+  formatEntryNumber,
+} from '@/lib/i18n/format';
 
 const setValue = (set: WorkoutSet) =>
   JSON.stringify([
@@ -83,19 +87,29 @@ function Version({
       <Text style={s.heading}>{workout.name}</Text>
       <Text style={s.copy}>
         {t('conflict.started', {
-          date: formatDate(locale, workout.startedAt, {
-            dateStyle: 'medium',
-            timeStyle: 'short',
-          }),
+          date: formatWorkoutTime(
+            locale,
+            workout.startedAt,
+            workout.startTimeContext,
+            {
+              dateStyle: 'medium',
+              timeStyle: 'short',
+            },
+          ),
         })}
       </Text>
       {workout.finishedAt !== undefined ? (
         <Text style={s.copy}>
           {t('conflict.finished', {
-            date: formatDate(locale, workout.finishedAt, {
-              dateStyle: 'medium',
-              timeStyle: 'short',
-            }),
+            date: formatWorkoutTime(
+              locale,
+              workout.finishedAt,
+              workout.finishTimeContext,
+              {
+                dateStyle: 'medium',
+                timeStyle: 'short',
+              },
+            ),
           })}
         </Text>
       ) : null}

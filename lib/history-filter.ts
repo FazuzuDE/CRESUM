@@ -1,4 +1,5 @@
 import { newestFirstHistory } from './workout-history';
+import { localCalendarDay, workoutCompletionDay } from './workout-time';
 import type { WorkoutSession } from './workout-model';
 
 export type HistoryFilter = {
@@ -31,12 +32,11 @@ export const filterHistory = (
       ? ordered
       : ordered.slice(0, Math.max(1, Math.floor(filter.count)));
   if (!validHistoryRange(filter)) return [];
-  const from = localDay(filter.from);
-  const end = new Date(localDay(filter.to));
-  end.setDate(end.getDate() + 1);
+  const from = localCalendarDay(filter.from);
+  const to = localCalendarDay(filter.to);
   return ordered.filter((workout) => {
-    const completed = workout.finishedAt ?? workout.startedAt;
-    return completed >= from && completed < end.getTime();
+    const day = workoutCompletionDay(workout);
+    return day >= from && day <= to;
   });
 };
 export const historyFilterLabel = (filter: HistoryFilter): string =>

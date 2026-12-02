@@ -239,6 +239,46 @@ it('automatically retries queued classified history after the server upgrade wit
   ).toBe('warmup');
   expect(reopened.getSnapshot().status).toBe('synced');
 });
+it('retries a workout with saved zones after the server adds time context support', async () => {
+  const timed = {
+    ...w('timed'),
+    startTimeContext: { utcOffsetMinutes: 120, timeZone: 'Europe/Berlin' },
+    finishTimeContext: { utcOffsetMinutes: 60, timeZone: 'Europe/Berlin' },
+  };
+  const x = await setup([timed, w('plain')]);
+  const server = x.server.api('A');
+  let supported = false;
+  const mutationIds: string[] = [];
+  const api = {
+    ...server,
+    supportsSetTypes: async () => true,
+    supportsTimeContext: async () => supported,
+    publish: async (input: Parameters<typeof server.publish>[0]) => {
+      if (input.workoutId === timed.id) {
+        mutationIds.push(input.mutationId);
+        if (!supported) throw new HistoryProtocolError('unsupported');
+      }
+      return server.publish(input);
+    },
+  };
+  await x.engine.setAccount('A', api);
+  await x.engine.enable();
+  await x.engine.request();
+  expect(mutationIds).toHaveLength(1);
+  expect(x.server.rows.get('A')?.has('plain')).toBe(true);
+
+  x.engine.dispose();
+  const reopened = x.create();
+  supported = true;
+  await reopened.setAccount('A', api);
+  await reopened.request();
+  expect(mutationIds).toEqual([mutationIds[0], mutationIds[0]]);
+  expect(x.server.rows.get('A')?.get(timed.id)?.workout).toMatchObject({
+    startTimeContext: timed.startTimeContext,
+    finishTimeContext: timed.finishTimeContext,
+  });
+  expect(reopened.getSnapshot().status).toBe('synced');
+});
 it('never uploads known account A history to account B', async () => {
   const x = await setup();
   await x.engine.setAccount('A', x.server.api('A'));

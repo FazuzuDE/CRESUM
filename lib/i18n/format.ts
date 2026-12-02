@@ -1,4 +1,11 @@
 import type { AppLocale } from './registry';
+import type { WorkoutSession } from '../workout-model';
+import {
+  workoutCompletionAt,
+  workoutCompletionContext,
+  workoutWallTime,
+  type WorkoutTimeContext,
+} from '../workout-time';
 export function displayNumberingSystem(locale: AppLocale) {
   if (locale === 'ar') return 'arab';
   if (locale === 'ur') return 'arabext';
@@ -51,6 +58,31 @@ export function formatDate(
     ...(locale === 'th' ? { calendar: 'gregory' } : {}),
     ...options,
   }).format(new Date(epochMs));
+}
+export function formatWorkoutTime(
+  locale: AppLocale,
+  epochMs: number,
+  time: WorkoutTimeContext | undefined,
+  options: Intl.DateTimeFormatOptions,
+): string {
+  return time
+    ? formatDate(locale, workoutWallTime(epochMs, time), {
+        ...options,
+        timeZone: 'UTC',
+      })
+    : formatDate(locale, epochMs, options);
+}
+export function formatWorkoutCompletion(
+  locale: AppLocale,
+  session: WorkoutSession,
+  options: Intl.DateTimeFormatOptions,
+): string {
+  return formatWorkoutTime(
+    locale,
+    workoutCompletionAt(session),
+    workoutCompletionContext(session),
+    options,
+  );
 }
 export function normalizeDecimalInput(raw: string): string | null {
   const value = normalizeInputDigits(raw).trim();

@@ -20,7 +20,49 @@ import { SyncRepository } from '../sync/repository';
 import { SYNC_DEVICE_KEY, SYNC_METADATA_KEY } from '../sync/storage';
 import { LANGUAGE_PREFERENCE_KEY } from '../i18n/preference-store';
 import { duplicateTemplate } from '../workout-templates';
+import { importBackupHistory } from '../history-import';
 const now = 100000;
+
+it('preserves both recorded time zones through backup restore and history import', async () => {
+  const active = startWorkout(defaultTemplates[0], exerciseLibrary, now);
+  Object.assign(active.exercises[0].sets[0], {
+    weight: '40',
+    reps: '10',
+    completedAt: now + 30_000,
+  });
+  const completed = {
+    ...finishWorkout(active, now + 60_000),
+    startTimeContext: { utcOffsetMinutes: -300, timeZone: 'America/New_York' },
+    finishTimeContext: { utcOffsetMinutes: 345 },
+  };
+  const legacy = {
+    ...completed,
+    id: 'legacy',
+    startTimeContext: undefined,
+    finishTimeContext: undefined,
+  };
+  const source = storage();
+  await new WorkoutRepository(source).save({
+    ...emptyWorkoutState(),
+    history: [completed, legacy],
+  });
+  const backup = await parseLocalBackup(await createLocalBackup(source, now));
+  const restored = storage();
+  await restoreLocalBackup(restored, backup);
+  const imported = storage();
+  expect(await importBackupHistory(imported, backup)).toBe(2);
+  for (const target of [restored, imported]) {
+    const [saved, older] = (await new WorkoutRepository(target).load()).history;
+    expect(saved).toMatchObject({
+      startedAt: completed.startedAt,
+      finishedAt: completed.finishedAt,
+      startTimeContext: completed.startTimeContext,
+      finishTimeContext: completed.finishTimeContext,
+    });
+    expect(older).not.toHaveProperty('startTimeContext');
+    expect(older).not.toHaveProperty('finishTimeContext');
+  }
+});
 
 it('round trips exercise and plan rest preferences in a full local backup', async () => {
   const source = storage();

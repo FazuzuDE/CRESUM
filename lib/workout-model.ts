@@ -1,3 +1,4 @@
+import type { WorkoutTimeContext } from './workout-time';
 import type { DeloadWeek } from './training-programs/deload';
 import type { RegionalMuscleRoles } from './exercise-muscle-roles';
 import type {
@@ -100,7 +101,9 @@ export type WorkoutSession = {
   templateId: string;
   name: string;
   startedAt: number;
+  startTimeContext?: WorkoutTimeContext;
   finishedAt?: number;
+  finishTimeContext?: WorkoutTimeContext;
   effort?: number;
   currentExerciseIndex: number;
   restDurationSeconds: number;
