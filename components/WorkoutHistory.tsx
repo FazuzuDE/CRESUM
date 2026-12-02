@@ -7,7 +7,6 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import {
   cardioElapsed,
   cardioIntervalProgress,
-  type CardioTimer,
   loadCardioTimers,
   type CardioTimer,
 } from '@/lib/cardio-timer';
