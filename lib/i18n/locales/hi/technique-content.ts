@@ -4,6 +4,7 @@ export default {
     'सीट को ऐसे समायोजित करें कि कोहनियाँ मोड़कर हैंडल पकड़ सकें। पीठ को सहारे पर और पैरों को फर्श पर रखें।',
   'guide.seated-triceps-press.movement.0':
     'साँस छोड़ते हुए कोहनियाँ धीरे से सीधी करें और हैंडल नीचे दबाएँ। साँस लेते हुए हैंडल को नियंत्रण से ऊपर लौटाएँ।',
+  'guide.seated-triceps-press.checks.0': 'कलाइयाँ सीधी रखें।',
   'guide.seated-triceps-press.mistakes.0':
     'कंधे न उचकाएँ, आगे न झुकें और वज़न को गिरने न दें।',
   'guide.machine-seated-back-extension.scope': 'बैठकर पीठ सीधी करना',

@@ -4,6 +4,7 @@ export default {
     'Juster setet slik at du når håndtakene med bøyde albuer. Hold ryggen mot støtten og føttene flatt på gulvet.',
   'guide.seated-triceps-press.movement.0':
     'Pust ut og press håndtakene rolig ned ved å strekke albuene uten rykk. Pust inn mens du fører håndtakene kontrollert tilbake.',
+  'guide.seated-triceps-press.checks.0': 'Hold håndleddene rette.',
   'guide.seated-triceps-press.mistakes.0':
     'Unngå å heve skuldrene, lene deg fremover eller la vektmagasinet falle.',
   'guide.machine-seated-back-extension.scope': 'Sittende ryggstrekk',

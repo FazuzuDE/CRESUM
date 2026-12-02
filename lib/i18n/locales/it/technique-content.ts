@@ -5,6 +5,7 @@ export default {
     'Regola il sedile per afferrare le maniglie a gomiti piegati, con la schiena sullo schienale e i piedi appoggiati a terra.',
   'guide.seated-triceps-press.movement.0':
     'Espira e spingi le maniglie verso il basso estendendo i gomiti senza scatti. Inspira mentre riporti le maniglie in alto con controllo.',
+  'guide.seated-triceps-press.checks.0': 'Mantieni i polsi dritti.',
   'guide.seated-triceps-press.mistakes.0':
     'Non sollevare le spalle, non inclinarti in avanti e non lasciare cadere i pesi.',
   'guide.machine-seated-back-extension.scope':

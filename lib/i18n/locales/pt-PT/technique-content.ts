@@ -4,6 +4,7 @@ export default {
     'Ajusta o banco para alcançares as pegas com os cotovelos fletidos. Encosta as costas ao apoio e assenta os pés no chão.',
   'guide.seated-triceps-press.movement.0':
     'Expira ao empurrar as pegas para baixo, estendendo os cotovelos sem brusquidão. Inspira no regresso controlado.',
+  'guide.seated-triceps-press.checks.0': 'Mantém os pulsos direitos.',
   'guide.seated-triceps-press.mistakes.0':
     'Não encolhas os ombros, não te inclines para a frente e não deixes cair a carga.',
   'guide.machine-seated-back-extension.scope': 'Extensão das costas sentado',

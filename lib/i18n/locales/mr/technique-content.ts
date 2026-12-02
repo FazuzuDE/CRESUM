@@ -4,6 +4,7 @@ export default {
     'कोपरे वाकवून हँडल पकडता येतील अशी सीट समायोजित करा. पाठ आधाराला लावा आणि पाय जमिनीवर ठेवा.',
   'guide.seated-triceps-press.movement.0':
     'श्वास सोडताना कोपरे हळूच सरळ करून हँडल खाली दाबा. श्वास घेताना हँडल नियंत्रितपणे परत आणा.',
+  'guide.seated-triceps-press.checks.0': 'मनगटे सरळ ठेवा.',
   'guide.seated-triceps-press.mistakes.0':
     'खांदे उचलू नका, पुढे झुकू नका आणि वजन अचानक पडू देऊ नका.',
   'guide.machine-seated-back-extension.scope': 'बसून पाठ सरळ करणे',

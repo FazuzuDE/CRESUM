@@ -74,6 +74,7 @@ export default {
   "guide.seated-triceps-press.scope": "Seated Machine Triceps Press",
   "guide.seated-triceps-press.setup.0": "Adjust the seat so you can reach both grips with bent elbows and your back supported. Plant your feet flat on the floor.",
   "guide.seated-triceps-press.movement.0": "Exhale and press both handles smoothly down by extending your elbows. Inhale as you let the handles rise back under control.",
+  "guide.seated-triceps-press.checks.0": "Keep your wrists straight.",
   "guide.seated-triceps-press.mistakes.0": "Do not shrug, lean forward, snap the elbows straight or let the stack drop.",
   "guide.machine-seated-back-extension.scope": "Seated Back Extension",
   "guide.machine-seated-back-extension.setup.0": "Choose a light load, plant both feet on the footplate and rest your upper back against the roller.",

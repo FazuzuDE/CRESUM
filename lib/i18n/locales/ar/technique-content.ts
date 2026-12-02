@@ -5,6 +5,7 @@ export default {
     'اضبط المقعد لتصل إلى المقبضين والمرفقان مثنيان. أبق ظهرك على المسند وقدميك على الأرض.',
   'guide.seated-triceps-press.movement.0':
     'ازفر واضغط المقبضين إلى الأسفل بسلاسة بمد المرفقين. استنشق وأعد المقبضين إلى موضع البداية بتحكم.',
+  'guide.seated-triceps-press.checks.0': 'أبقِ معصميك مستقيمين.',
   'guide.seated-triceps-press.mistakes.0':
     'لا ترفع الكتفين ولا تمل للأمام ولا تدع كتل الأوزان تسقط.',
   'guide.machine-seated-back-extension.scope': 'تمديد الظهر جلوسًا',

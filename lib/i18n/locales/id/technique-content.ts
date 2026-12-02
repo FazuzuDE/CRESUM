@@ -4,6 +4,7 @@ export default {
     'Atur tempat duduk agar pegangan dapat diraih dengan siku tertekuk. Sandarkan punggung dan letakkan telapak kaki di lantai.',
   'guide.seated-triceps-press.movement.0':
     'Buang napas dan dorong kedua pegangan ke bawah dengan meluruskan siku perlahan. Tarik napas saat mengembalikannya dengan terkendali.',
+  'guide.seated-triceps-press.checks.0': 'Jaga pergelangan tangan tetap lurus.',
   'guide.seated-triceps-press.mistakes.0':
     'Jangan mengangkat bahu, membungkuk ke depan, atau membiarkan beban jatuh.',
   'guide.machine-seated-back-extension.scope': 'Ekstensi Punggung Duduk',

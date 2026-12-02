@@ -4,6 +4,7 @@ export default {
     'Ajuste o banco para alcançar as alças com os cotovelos flexionados. Mantenha as costas no encosto e os pés apoiados no chão.',
   'guide.seated-triceps-press.movement.0':
     'Solte o ar ao pressionar as alças para baixo, estendendo os cotovelos suavemente. Inspire ao retornar de forma controlada.',
+  'guide.seated-triceps-press.checks.0': 'Mantenha os punhos retos.',
   'guide.seated-triceps-press.mistakes.0':
     'Não eleve os ombros, não incline o tronco para a frente e não deixe o peso cair.',
   'guide.machine-seated-back-extension.scope': 'Extensão de costas sentado',

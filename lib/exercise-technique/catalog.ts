@@ -205,7 +205,7 @@ export const techniqueCatalog = {
     movement: [
       'Exhale and press both handles smoothly down by extending your elbows. Inhale as you let the handles rise back under control.',
     ],
-    checks: [],
+    checks: ['Keep your wrists straight.'],
     mistakes: [
       'Do not shrug, lean forward, snap the elbows straight or let the stack drop.',
     ],

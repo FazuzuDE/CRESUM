@@ -4,6 +4,7 @@ export default {
     'Indstil sædet, så du når håndtagene med bøjede albuer. Hold ryggen mod ryglænet og fødderne fladt i gulvet.',
   'guide.seated-triceps-press.movement.0':
     'Pust ud, og pres håndtagene roligt ned ved at strække albuerne uden ryk. Træk vejret ind på den kontrollerede vej tilbage.',
+  'guide.seated-triceps-press.checks.0': 'Hold håndleddene lige.',
   'guide.seated-triceps-press.mistakes.0':
     'Undgå at løfte skuldrene, læne dig frem eller lade vægtene falde.',
   'guide.machine-seated-back-extension.scope': 'Siddende rygstræk',

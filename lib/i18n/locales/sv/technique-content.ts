@@ -4,6 +4,7 @@ export default {
     'Ställ in sitsen så att du når handtagen med böjda armbågar. Håll ryggen mot ryggstödet och fötterna plant i golvet.',
   'guide.seated-triceps-press.movement.0':
     'Andas ut och pressa ned handtagen mjukt genom att sträcka armbågarna. Andas in och för tillbaka handtagen kontrollerat.',
+  'guide.seated-triceps-press.checks.0': 'Håll handlederna raka.',
   'guide.seated-triceps-press.mistakes.0':
     'Dra inte upp axlarna, luta dig inte framåt och låt inte viktmagasinet falla.',
   'guide.machine-seated-back-extension.scope': 'Sittande ryggsträckning',

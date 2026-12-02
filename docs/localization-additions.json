@@ -3949,6 +3949,14 @@
   },
   {
     "file": "lib/exercise-technique/catalog.ts",
+    "line": 208,
+    "text": "Keep your wrists straight.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'seated-triceps-press'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
     "line": 210,
     "text": "Do not shrug, lean forward, snap the elbows straight or let the stack drop.",
     "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'seated-triceps-press'",

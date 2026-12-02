@@ -5,6 +5,7 @@ export default {
     'Ustaw siedzisko tak, by sięgać uchwytów z ugiętymi łokciami. Oprzyj plecy o oparcie, a stopy postaw płasko na podłodze.',
   'guide.seated-triceps-press.movement.0':
     'Z wydechem płynnie naciśnij uchwyty w dół, prostując łokcie. Z wdechem wróć bez puszczania uchwytów.',
+  'guide.seated-triceps-press.checks.0': 'Trzymaj nadgarstki prosto.',
   'guide.seated-triceps-press.mistakes.0':
     'Nie unoś barków, nie pochylaj się do przodu i nie pozwalaj ciężarom gwałtownie opaść.',
   'guide.machine-seated-back-extension.scope': 'Wyprost pleców w siadzie',

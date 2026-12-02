@@ -4,6 +4,7 @@ export default {
     'Chỉnh ghế để có thể nắm tay cầm khi khuỷu tay đang gập. Tựa lưng và đặt bàn chân chắc trên sàn.',
   'guide.seated-triceps-press.movement.0':
     'Thở ra khi duỗi khuỷu tay để đẩy hai tay cầm xuống đều. Hít vào và từ từ đưa tay cầm về vị trí đầu.',
+  'guide.seated-triceps-press.checks.0': 'Giữ cổ tay thẳng.',
   'guide.seated-triceps-press.mistakes.0':
     'Không nhún vai, nghiêng người về trước hay để chồng tạ rơi mạnh.',
   'guide.machine-seated-back-extension.scope': 'Duỗi lưng khi ngồi',

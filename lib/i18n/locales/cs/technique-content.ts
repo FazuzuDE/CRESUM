@@ -4,6 +4,7 @@ export default {
     'Nastavte sedadlo tak, abyste dosáhli na madla s pokrčenými lokty. Opřete záda a položte chodidla na zem.',
   'guide.seated-triceps-press.movement.0':
     'S výdechem tlačte madla plynule dolů a propínejte lokty bez trhnutí. S nádechem madla kontrolovaně vraťte.',
+  'guide.seated-triceps-press.checks.0': 'Udržuj zápěstí rovně.',
   'guide.seated-triceps-press.mistakes.0':
     'Nezvedejte ramena, nenaklánějte se vpřed a nenechte závaží spadnout.',
   'guide.machine-seated-back-extension.scope': 'Extenze zad vsedě',

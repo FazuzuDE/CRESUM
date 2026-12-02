@@ -4,6 +4,7 @@ export default {
     'ปรับเบาะให้จับมือจับได้โดยงอข้อศอก พิงหลังกับพนักและวางเท้าราบกับพื้น',
   'guide.seated-triceps-press.movement.0':
     'หายใจออกขณะเหยียดข้อศอกเพื่อกดมือจับลงอย่างนุ่มนวล หายใจเข้าและค่อย ๆ ผ่อนมือจับกลับ',
+  'guide.seated-triceps-press.checks.0': 'รักษาข้อมือให้ตรง',
   'guide.seated-triceps-press.mistakes.0':
     'อย่ายกไหล่ โน้มตัวไปข้างหน้า หรือปล่อยให้แผ่นน้ำหนักตกกระแทก',
   'guide.machine-seated-back-extension.scope': 'เหยียดหลังในท่านั่งด้วยเครื่อง',

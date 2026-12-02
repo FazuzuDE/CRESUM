@@ -4,6 +4,7 @@ export default {
     'Ajusta el asiento para alcanzar las empuñaduras con los codos flexionados. Apoya la espalda en el respaldo y los pies en el suelo.',
   'guide.seated-triceps-press.movement.0':
     'Exhala y empuja las empuñaduras hacia abajo extendiendo los codos sin tirones. Inhala al volver de forma controlada.',
+  'guide.seated-triceps-press.checks.0': 'Mantén las muñecas rectas.',
   'guide.seated-triceps-press.mistakes.0':
     'No eleves los hombros, no inclines el torso hacia delante y no dejes caer la carga.',
   'guide.machine-seated-back-extension.scope': 'Extensión de espalda sentado',

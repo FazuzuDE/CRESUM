@@ -4,6 +4,7 @@ export default {
     'সিট এমনভাবে ঠিক করুন যেন কনুই ভাঁজ করে হাতল ধরা যায়। পিঠ ঠেসে রাখুন ও পা মেঝেতে রাখুন।',
   'guide.seated-triceps-press.movement.0':
     'শ্বাস ছাড়তে ছাড়তে কনুই মসৃণভাবে সোজা করে হাতল নিচে চাপুন। শ্বাস নিতে নিতে নিয়ন্ত্রণ রেখে হাতল ফেরান।',
+  'guide.seated-triceps-press.checks.0': 'কবজি সোজা রাখুন।',
   'guide.seated-triceps-press.mistakes.0':
     'কাঁধ তুলবেন না, সামনে ঝুঁকবেন না এবং ওজন হঠাৎ পড়তে দেবেন না।',
   'guide.machine-seated-back-extension.scope': 'বসে পিঠ সোজা করা',

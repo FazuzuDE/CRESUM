@@ -8,7 +8,7 @@ export default flattenTechniqueText({
     movement: [
       'Atme aus und drücke die Griffe gleichmäßig nach unten, indem du die Ellbogen streckst. Atme ein und führe die Griffe kontrolliert zurück.',
     ],
-    checks: [],
+    checks: ['Halte die Handgelenke gerade.'],
     mistakes: [
       'Ziehe die Schultern nicht hoch, beuge dich nicht vor und lass die Gewichte nicht fallen.',
     ],

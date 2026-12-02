@@ -4,6 +4,7 @@ export default {
     'Koltuğu, dirseklerin bükülüyken tutacaklara ulaşacak şekilde ayarla. Sırtını dayanağa yasla ve ayaklarını yere bas.',
   'guide.seated-triceps-press.movement.0':
     'Nefes verirken dirseklerini kontrollü biçimde açarak tutacakları aşağı it. Nefes alırken tutacakları yavaşça geri getir.',
+  'guide.seated-triceps-press.checks.0': 'Bileklerini düz tut.',
   'guide.seated-triceps-press.mistakes.0':
     'Omuzlarını kaldırma, öne eğilme ve ağırlıkların düşmesine izin verme.',
   'guide.machine-seated-back-extension.scope':
