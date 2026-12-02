@@ -1,4 +1,12 @@
 export default {
+  'workout.hiit': 'HIITインターバル',
+  'workout.hiitWork': '運動',
+  'workout.hiitRest': '休憩',
+  'workout.hiitRounds': 'ラウンド数',
+  'workout.hiitProgress':
+    '完了したラウンド {{completed, number}} / {{total, number}}',
+  'workout.hiitCues': 'フェーズ切り替え時に振動',
+  'workout.hiitSeconds': '{{phase}}（秒）',
   'workout.startSetAfterRest': 'セット開始',
   'workout.observedRest': '予定休憩 {{planned}} · 実際 {{actual}}',
   'workout.unknownRest': '不明',

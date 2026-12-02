@@ -1,4 +1,12 @@
 export default {
+  'workout.hiit': 'HIIT aralıkları',
+  'workout.hiitWork': 'Çalışma',
+  'workout.hiitRest': 'Dinlenme',
+  'workout.hiitRounds': 'Tur sayısı',
+  'workout.hiitProgress':
+    'Tamamlanan tur {{completed, number}} / {{total, number}}',
+  'workout.hiitCues': 'Aşama değişince titreşim',
+  'workout.hiitSeconds': '{{phase}} (saniye)',
   'workout.startSetAfterRest': 'Seti başlat',
   'workout.observedRest': 'Planlanan dinlenme {{planned}} · gerçek {{actual}}',
   'workout.unknownRest': 'Bilinmiyor',

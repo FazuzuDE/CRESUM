@@ -1,4 +1,12 @@
 export default {
+  'workout.hiit': 'Các khoảng HIIT',
+  'workout.hiitWork': 'Tập',
+  'workout.hiitRest': 'Nghỉ',
+  'workout.hiitRounds': 'Số vòng',
+  'workout.hiitProgress':
+    'Đã hoàn thành {{completed, number}} trên {{total, number}} vòng',
+  'workout.hiitCues': 'Rung khi đổi giai đoạn',
+  'workout.hiitSeconds': '{{phase}} (giây)',
   'workout.startSetAfterRest': 'Bắt đầu hiệp',
   'workout.observedRest': 'Nghỉ theo kế hoạch {{planned}} · thực tế {{actual}}',
   'workout.unknownRest': 'Không rõ',

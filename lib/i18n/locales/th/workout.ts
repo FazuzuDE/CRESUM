@@ -1,4 +1,12 @@
 export default {
+  'workout.hiit': 'ช่วงฝึก HIIT',
+  'workout.hiitWork': 'ออกแรง',
+  'workout.hiitRest': 'พัก',
+  'workout.hiitRounds': 'จำนวนรอบ',
+  'workout.hiitProgress':
+    'ทำครบ {{completed, number}} จาก {{total, number}} รอบ',
+  'workout.hiitCues': 'สั่นเมื่อเปลี่ยนช่วง',
+  'workout.hiitSeconds': '{{phase}} (วินาที)',
   'workout.startSetAfterRest': 'เริ่มเซ็ต',
   'workout.observedRest': 'เวลาพักตามแผน {{planned}} · เวลาพักจริง {{actual}}',
   'workout.unknownRest': 'ไม่ทราบ',

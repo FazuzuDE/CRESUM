@@ -502,12 +502,16 @@ continues to sync sets, and a matching cloud update preserves local rest data.
 
 ### P1 — HIIT
 
-Extend cardio-timer.ts and CardioCountdown rather than duplicate timer state.
-Support editable work/rest durations and round count, explicit start/pause,
-phase transitions and optional audible/haptic cues. Define final-rest behavior
-and distinguish planned versus completed intervals. Persist phase/deadline,
-handle background/lock/reboot and cancel stale notifications using existing
-P0.4 reconciliation. No duplicate completion or automatic strength-set logging.
+Cardio Countdown offers an HIIT setup before cardio starts. Set work and
+rest durations in seconds and choose a round count. The timer alternates work
+and rest and ends after the final work phase. Zero rest runs work phases
+consecutively. Optional haptic cues play in the foreground.
+
+The existing timer saves its start and accumulated time. Phase, deadline
+and elapsed work intervals are derived on reopen or after device reboot.
+Pause holds the current phase. History shows elapsed work intervals against
+the plan, including partial sessions. Timer completion leaves saving to the
+existing workout controls. The HIIT timer schedules no background reminders.
 
 ### P1 — Separate activity analytics
 

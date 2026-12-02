@@ -1,4 +1,12 @@
 export default {
+  'workout.hiit': 'HIIT-intervallen',
+  'workout.hiitWork': 'Inspanning',
+  'workout.hiitRest': 'Rust',
+  'workout.hiitRounds': 'Rondes',
+  'workout.hiitProgress':
+    'Voltooide rondes {{completed, number}} van {{total, number}}',
+  'workout.hiitCues': 'Trillen bij fasewissels',
+  'workout.hiitSeconds': '{{phase}} (seconden)',
   'workout.startSetAfterRest': 'Start de set',
   'workout.observedRest':
     'Geplande rust {{planned}} · werkelijke rust {{actual}}',

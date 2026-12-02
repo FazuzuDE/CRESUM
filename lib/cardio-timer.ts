@@ -1,11 +1,19 @@
 import { cardioExerciseIds } from './exercise-library';
 export { cardioExerciseIds } from './exercise-library';
 
+export type CardioIntervals = {
+  workSeconds: number;
+  restSeconds: number;
+  rounds: number;
+  cues: boolean;
+};
+
 export type CardioTimer = {
   exerciseId: (typeof cardioExerciseIds)[keyof typeof cardioExerciseIds];
   goalSeconds: number;
   elapsedMs: number;
   startedAt?: number;
+  intervals?: CardioIntervals;
 };
 
 export const CARDIO_TIMERS_KEY = 'cresum.cardio-timers.v1';
@@ -23,6 +31,77 @@ export function isCardioExerciseId(
   );
 }
 
+const intervalSeconds = ({
+  workSeconds,
+  restSeconds,
+  rounds,
+}: CardioIntervals) => workSeconds * rounds + restSeconds * (rounds - 1);
+
+export function isCardioIntervals(value: unknown): value is CardioIntervals {
+  if (!value || typeof value !== 'object') return false;
+  const config = value as CardioIntervals;
+  const { workSeconds, restSeconds, rounds, cues } = config;
+  return (
+    Number.isSafeInteger(workSeconds) &&
+    workSeconds >= 1 &&
+    workSeconds <= 7200 &&
+    Number.isSafeInteger(restSeconds) &&
+    restSeconds >= 0 &&
+    restSeconds <= 7200 &&
+    Number.isSafeInteger(rounds) &&
+    rounds >= 1 &&
+    rounds <= 99 &&
+    typeof cues === 'boolean' &&
+    intervalSeconds(config) >= 15 &&
+    intervalSeconds(config) <= 7200
+  );
+}
+
+export function startCardioIntervals(
+  timer: CardioTimer,
+  intervals: CardioIntervals,
+  now: number,
+): CardioTimer {
+  if (
+    timer.startedAt !== undefined ||
+    timer.elapsedMs !== 0 ||
+    !isCardioIntervals(intervals) ||
+    !Number.isSafeInteger(now) ||
+    now < 0
+  )
+    return timer;
+  return {
+    ...timer,
+    goalSeconds: intervalSeconds(intervals),
+    intervals,
+    startedAt: now,
+  };
+}
+
+export function cardioIntervalProgress(timer: CardioTimer, now: number) {
+  const config = timer.intervals;
+  if (!config) return undefined;
+  const elapsed = cardioElapsed(timer, now);
+  const work = config.workSeconds * 1000;
+  const cycle = work + config.restSeconds * 1000;
+  if (elapsed >= timer.goalSeconds * 1000)
+    return {
+      phase: 'done' as const,
+      remaining: 0,
+      completed: config.rounds,
+      round: config.rounds,
+    };
+  const index = Math.floor(elapsed / cycle);
+  const offset = elapsed % cycle;
+  const working = offset < work;
+  return {
+    phase: working ? ('work' as const) : ('rest' as const),
+    remaining: Math.ceil(((working ? work : cycle) - offset) / 1000),
+    completed: index + (working ? 0 : 1),
+    round: index + 1,
+  };
+}
+
 export function isCardioTimer(value: unknown): value is CardioTimer {
   if (!value || typeof value !== 'object') return false;
   const timer = value as CardioTimer;
@@ -31,6 +110,9 @@ export function isCardioTimer(value: unknown): value is CardioTimer {
     Number.isSafeInteger(timer.goalSeconds) &&
     timer.goalSeconds >= 15 &&
     timer.goalSeconds <= 7200 &&
+    (timer.intervals === undefined ||
+      (isCardioIntervals(timer.intervals) &&
+        intervalSeconds(timer.intervals) === timer.goalSeconds)) &&
     Number.isSafeInteger(timer.elapsedMs) &&
     timer.elapsedMs >= 0 &&
     timer.elapsedMs <= timer.goalSeconds * 1000 &&
@@ -64,6 +146,7 @@ export function adjustCardioGoal(
   difference: number,
   now: number,
 ): CardioTimer {
+  if (timer.intervals) return timer;
   const elapsedMs = cardioElapsed(timer, now);
   const goalSeconds = Math.min(
     7200,

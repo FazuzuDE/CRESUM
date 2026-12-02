@@ -1,4 +1,12 @@
 export default {
+  'workout.hiit': 'Intervalos HIIT',
+  'workout.hiitWork': 'Esforço',
+  'workout.hiitRest': 'Descanso',
+  'workout.hiitRounds': 'Rondas',
+  'workout.hiitProgress':
+    'Rondas concluídas {{completed, number}} de {{total, number}}',
+  'workout.hiitCues': 'Vibrar na mudança de fase',
+  'workout.hiitSeconds': '{{phase}} (segundos)',
   'workout.startSetAfterRest': 'Iniciar série',
   'workout.observedRest': 'Descanso planeado {{planned}} · real {{actual}}',
   'workout.unknownRest': 'Desconhecido',

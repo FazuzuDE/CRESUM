@@ -1,4 +1,12 @@
 export default {
+  'workout.hiit': 'HIIT 인터벌',
+  'workout.hiitWork': '운동',
+  'workout.hiitRest': '휴식',
+  'workout.hiitRounds': '라운드 수',
+  'workout.hiitProgress':
+    '완료 라운드 {{completed, number}} / {{total, number}}',
+  'workout.hiitCues': '단계가 바뀔 때 진동',
+  'workout.hiitSeconds': '{{phase}}(초)',
   'workout.startSetAfterRest': '세트 시작',
   'workout.observedRest': '계획 휴식 {{planned}} · 실제 {{actual}}',
   'workout.unknownRest': '알 수 없음',

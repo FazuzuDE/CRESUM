@@ -1,4 +1,12 @@
 export default {
+  'workout.hiit': 'Интервалы HIIT',
+  'workout.hiitWork': 'Нагрузка',
+  'workout.hiitRest': 'Отдых',
+  'workout.hiitRounds': 'Раунды',
+  'workout.hiitProgress':
+    'Выполнено раундов {{completed, number}} из {{total, number}}',
+  'workout.hiitCues': 'Вибрация при смене фазы',
+  'workout.hiitSeconds': '{{phase}} (секунды)',
   'workout.startSetAfterRest': 'Начать подход',
   'workout.observedRest': 'Отдых по плану {{planned}} · фактически {{actual}}',
   'workout.unknownRest': 'неизвестно',

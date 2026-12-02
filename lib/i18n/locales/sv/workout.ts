@@ -1,4 +1,12 @@
 export default {
+  'workout.hiit': 'HIIT-intervaller',
+  'workout.hiitWork': 'Arbete',
+  'workout.hiitRest': 'Vila',
+  'workout.hiitRounds': 'Rundor',
+  'workout.hiitProgress':
+    'Slutförda rundor {{completed, number}} av {{total, number}}',
+  'workout.hiitCues': 'Vibrera vid fasbyte',
+  'workout.hiitSeconds': '{{phase}} (sekunder)',
   'workout.startSetAfterRest': 'Starta set',
   'workout.observedRest': 'Planerad vila {{planned}} · faktisk {{actual}}',
   'workout.unknownRest': 'Okänd',
