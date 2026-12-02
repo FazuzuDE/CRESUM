@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'recumbent-bike': [
+      '좌식 사이클',
+      '리컴번트 바이크',
+      '등받이 실내 자전거',
+      '좌식 사이클링',
+    ],
     'seated-triceps-press': [
       '시티드 트라이셉스 프레스',
       '삼두 프레스 머신',
@@ -280,6 +286,7 @@ export default {
     ],
   },
   equipment: {
+    'recumbent-bike-machine': ['좌식 사이클', '리컴번트 바이크'],
     'seated-triceps-press-machine': [
       '시티드 트라이셉스 프레스',
       '삼두 프레스 머신',

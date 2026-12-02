@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.recumbent-bike': 'Poziomy rower stacjonarny',
+  'catalog.equipment.recumbent-bike-machine': 'Poziomy rower stacjonarny',
   'catalog.exercise.seated-triceps-press':
     'Wyciskanie na triceps siedząc na maszynie',
   'catalog.equipment.seated-triceps-press-machine':

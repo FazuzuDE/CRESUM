@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.recumbent-bike': 'Horizontální rotoped',
+  'catalog.equipment.recumbent-bike-machine': 'Horizontální rotoped',
   'catalog.exercise.seated-triceps-press': 'Tlak na triceps vsedě na stroji',
   'catalog.equipment.seated-triceps-press-machine':
     'Stroj na tlak na triceps vsedě',

@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'recumbent-bike': {
+    scope: 'Liegeergometer',
+    setup: [
+      'Raste den Sitz so ein, dass das Knie am entferntesten Pedal leicht gebeugt bleibt. Lehne den Rücken an und schließe die Pedalriemen.',
+    ],
+    movement: [
+      'Beginne mit leichtem Widerstand und tritt gleichmäßig in die Pedale.',
+    ],
+    checks: ['Halte den Rücken an der Lehne und das Becken ruhig.'],
+    mistakes: [
+      'Strecke die Knie nicht ganz durch und verstelle den Sitz nicht beim Treten. Halte vor dem Absteigen an.',
+    ],
+  },
   'seated-triceps-press': {
     scope: 'Trizepsdrücken sitzend am Gerät',
     setup: [

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.recumbent-bike': 'Cyclette reclinata',
+  'catalog.equipment.recumbent-bike-machine': 'Cyclette reclinata',
   'catalog.exercise.seated-triceps-press':
     'Spinta per tricipiti da seduti alla macchina',
   'catalog.equipment.seated-triceps-press-machine':

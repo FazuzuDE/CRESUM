@@ -1,4 +1,13 @@
 export default {
+  'guide.recumbent-bike.scope': 'Bicicleta estática reclinada',
+  'guide.recumbent-bike.setup.0':
+    'Trava o banco de modo a manter o joelho ligeiramente fletido quando o pedal estiver mais longe. Encosta as costas e aperta as correias.',
+  'guide.recumbent-bike.movement.0':
+    'Começa com pouca resistência e pedala de forma suave e regular.',
+  'guide.recumbent-bike.checks.0':
+    'Mantém as costas apoiadas e a bacia estável.',
+  'guide.recumbent-bike.mistakes.0':
+    'Não estiques totalmente os joelhos nem ajustes o banco enquanto pedalas. Para antes de sair.',
   'guide.seated-triceps-press.scope': 'Press de tríceps sentado na máquina',
   'guide.seated-triceps-press.setup.0':
     'Ajusta o banco para alcançares as pegas com os cotovelos fletidos. Encosta as costas ao apoio e assenta os pés no chão.',

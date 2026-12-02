@@ -1,4 +1,12 @@
 export default {
+  'guide.recumbent-bike.scope': 'دراجة التمرين الأفقية',
+  'guide.recumbent-bike.setup.0':
+    'ثبّت المقعد بحيث تبقى الركبة مثنية قليلاً عندما تكون الدواسة في أبعد نقطة. أسند ظهرك واربط أحزمة الدواسات.',
+  'guide.recumbent-bike.movement.0':
+    'ابدأ بمقاومة خفيفة وأدر الدواسات بسلاسة وانتظام.',
+  'guide.recumbent-bike.checks.0': 'أبقِ ظهرك مسنوداً وحوضك ثابتاً.',
+  'guide.recumbent-bike.mistakes.0':
+    'لا تفرد ركبتيك تماماً ولا تضبط المقعد أثناء التبديل. أوقف الدواسات قبل النزول.',
   'guide.seated-triceps-press.scope':
     'ضغط العضلة ثلاثية الرؤوس على الجهاز جلوسًا',
   'guide.seated-triceps-press.setup.0':

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.recumbent-bike': '좌식 실내 자전거',
+  'catalog.equipment.recumbent-bike-machine': '좌식 실내 자전거',
   'catalog.exercise.seated-triceps-press': '시티드 머신 트라이셉스 프레스',
   'catalog.equipment.seated-triceps-press-machine':
     '시티드 트라이셉스 프레스 머신',

@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'recumbent-bike': [
+      'recumbent bike',
+      'recumbent exercise bike',
+      'recumbent cycle',
+      'recumbent ergometer',
+      'recumbent bikes',
+    ],
     'seated-triceps-press': [
       'seated triceps press',
       'seated tricep press',
@@ -315,6 +322,7 @@ export default {
     ],
   },
   equipment: {
+    'recumbent-bike-machine': ['recumbent bike machine', 'recumbent ergometer'],
     'seated-triceps-press-machine': [
       'triceps press machine',
       'seated dip station',

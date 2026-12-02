@@ -1,4 +1,13 @@
 export default {
+  'guide.recumbent-bike.scope': 'Cyclette reclinata',
+  'guide.recumbent-bike.setup.0':
+    'Blocca il sedile in modo che il ginocchio resti leggermente piegato quando il pedale è più lontano. Appoggia la schiena e allaccia le cinghie.',
+  'guide.recumbent-bike.movement.0':
+    'Inizia con poca resistenza e pedala in modo fluido e regolare.',
+  'guide.recumbent-bike.checks.0':
+    'Tieni la schiena appoggiata e il bacino fermo.',
+  'guide.recumbent-bike.mistakes.0':
+    'Non bloccare le ginocchia e non regolare il sedile mentre pedali. Fermati prima di scendere.',
   'guide.seated-triceps-press.scope':
     'Spinta per tricipiti da seduti alla macchina',
   'guide.seated-triceps-press.setup.0':

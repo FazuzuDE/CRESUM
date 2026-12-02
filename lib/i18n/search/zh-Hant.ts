@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'recumbent-bike': [
+      '臥式健身腳踏車',
+      '有靠背的健身車',
+      '臥式腳踏車',
+      '臥式固定式自行車',
+    ],
     'seated-triceps-press': ['坐姿三頭肌下壓', '三頭肌下壓機', '坐姿臂屈伸機'],
     'machine-seated-back-extension': [
       '坐姿背部伸展',
@@ -237,6 +243,7 @@ export default {
     'lying-barbell-triceps-extension': ['躺姿槓鈴三頭伸展', '槓鈴碎顱者'],
   },
   equipment: {
+    'recumbent-bike-machine': ['臥式健身腳踏車', '有靠背的健身車'],
     'seated-triceps-press-machine': ['坐姿三頭肌下壓', '三頭肌下壓機'],
     'seated-back-extension-machine': ['背部伸展機', '腰背伸展訓練器'],
     'rotary-torso-machine': ['轉體訓練器', '坐姿軀幹旋轉機'],

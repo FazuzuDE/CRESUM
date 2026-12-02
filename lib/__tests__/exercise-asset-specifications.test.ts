@@ -237,6 +237,7 @@ describe('exercise asset specifications', () => {
             'glute-ham-raise',
             'seated-abdominal-crunch',
             'rotary-torso',
+            'recumbent-bike',
             'seated-triceps-press',
             'machine-seated-back-extension',
             'stair-climbing',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.recumbent-bike': 'リカンベントバイク',
+  'catalog.equipment.recumbent-bike-machine': 'リカンベントバイク',
   'catalog.exercise.seated-triceps-press':
     'シーテッド・マシントライセプスプレス',
   'catalog.equipment.seated-triceps-press-machine':

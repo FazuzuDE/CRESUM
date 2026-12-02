@@ -1,0 +1,82 @@
+{
+  "male": {
+    "start": {
+      "model": "male",
+      "phase": "start",
+      "artworkRevision": "recumbent-bike-machine-equipment-r1",
+      "placementRevision": "recumbent-bike-machine-wordmark-r1",
+      "sourceSha256": "2a3ea93d247edb3089bd82dd599d81de7e8ae273e2fc79a8dd9ca5a05172f1de",
+      "diptychSha256": "09ebf91cedeeaa1f59f4a008b3530e7003963ceb41c83bb111904e96dc751562",
+      "matrixNormalized": [
+        0.0009859645, 6.89454e-5, -6.89454e-5, 0.0009859645, 0.2852070557,
+        0.8120706997
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-silver-lower-crossbar",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "male",
+      "phase": "finish",
+      "artworkRevision": "recumbent-bike-machine-equipment-r1",
+      "placementRevision": "recumbent-bike-machine-wordmark-r1",
+      "sourceSha256": "2a3ea93d247edb3089bd82dd599d81de7e8ae273e2fc79a8dd9ca5a05172f1de",
+      "diptychSha256": "09ebf91cedeeaa1f59f4a008b3530e7003963ceb41c83bb111904e96dc751562",
+      "matrixNormalized": [
+        0.0009859645, 6.89454e-5, -6.89454e-5, 0.0009859645, 0.2852070557,
+        0.8120706997
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-silver-lower-crossbar",
+      "builtinWordmark": "cresum"
+    }
+  },
+  "female": {
+    "start": {
+      "model": "female",
+      "phase": "start",
+      "artworkRevision": "recumbent-bike-machine-equipment-r1",
+      "placementRevision": "recumbent-bike-machine-wordmark-r1",
+      "sourceSha256": "2a3ea93d247edb3089bd82dd599d81de7e8ae273e2fc79a8dd9ca5a05172f1de",
+      "diptychSha256": "09ebf91cedeeaa1f59f4a008b3530e7003963ceb41c83bb111904e96dc751562",
+      "matrixNormalized": [
+        0.0009859645, 6.89454e-5, -6.89454e-5, 0.0009859645, 0.2852070557,
+        0.8120706997
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-silver-lower-crossbar",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "female",
+      "phase": "finish",
+      "artworkRevision": "recumbent-bike-machine-equipment-r1",
+      "placementRevision": "recumbent-bike-machine-wordmark-r1",
+      "sourceSha256": "2a3ea93d247edb3089bd82dd599d81de7e8ae273e2fc79a8dd9ca5a05172f1de",
+      "diptychSha256": "09ebf91cedeeaa1f59f4a008b3530e7003963ceb41c83bb111904e96dc751562",
+      "matrixNormalized": [
+        0.0009859645, 6.89454e-5, -6.89454e-5, 0.0009859645, 0.2852070557,
+        0.8120706997
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-silver-lower-crossbar",
+      "builtinWordmark": "cresum"
+    }
+  }
+}

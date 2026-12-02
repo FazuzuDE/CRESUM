@@ -1,4 +1,16 @@
 export const techniqueSources = {
+  'life-fitness-atmos-recumbent-setup': {
+    publisher: 'Life Fitness',
+    title: 'How to Adjust the Seat on Your Life Fitness Atmos Recumbent Bike',
+    url: 'https://support.lifefitness.com/hc/en-us/articles/42862239184279-How-to-Adjust-the-Seat-on-Your-Life-Fitness-Atmos-Recumbent-Bike',
+    checkedOn: '2026-12-02',
+  },
+  'life-fitness-atmos-recumbent-demo': {
+    publisher: 'Life Fitness',
+    title: 'Life Fitness Atmos Recumbent Bike',
+    url: 'https://www.youtube.com/watch?v=ogHox0rSvu8',
+    checkedOn: '2026-12-02',
+  },
   'life-fitness-insignia-triceps-press': {
     publisher: 'Life Fitness',
     title: 'Insignia Series Triceps Press',

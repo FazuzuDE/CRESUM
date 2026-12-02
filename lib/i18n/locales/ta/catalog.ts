@@ -1,4 +1,8 @@
 export default {
+  'catalog.exercise.recumbent-bike':
+    'முதுகுத் தாங்கியுடன் கூடிய நிலையான உடற்பயிற்சி மிதிவண்டி',
+  'catalog.equipment.recumbent-bike-machine':
+    'முதுகுத் தாங்கியுடன் கூடிய நிலையான உடற்பயிற்சி மிதிவண்டி',
   'catalog.exercise.seated-triceps-press': 'அமர்ந்த ட்ரைசெப்ஸ் மெஷின் பிரஸ்',
   'catalog.equipment.seated-triceps-press-machine':
     'அமர்ந்த ட்ரைசெப்ஸ் பிரஸ் இயந்திரம்',

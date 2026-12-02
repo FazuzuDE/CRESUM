@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.recumbent-bike': 'Selkänojallinen kuntopyörä',
+  'catalog.equipment.recumbent-bike-machine': 'Selkänojallinen kuntopyörä',
   'catalog.exercise.seated-triceps-press':
     'Istuen tehtävä ojentajapunnerrus laitteessa',
   'catalog.equipment.seated-triceps-press-machine': 'Ojentajapunnerruslaite',

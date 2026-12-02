@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'recumbent-bike': [
+      'liggcykel för träning',
+      'sittcykel med ryggstöd',
+      'liggande motionscykel',
+    ],
     'seated-triceps-press': [
       'tricepspress i maskin',
       'sittande tricepspress',
@@ -400,6 +405,10 @@ export default {
     ],
   },
   equipment: {
+    'recumbent-bike-machine': [
+      'liggcykel för träning',
+      'sittcykel med ryggstöd',
+    ],
     'seated-triceps-press-machine': [
       'tricepspress i maskin',
       'sittande tricepspress',

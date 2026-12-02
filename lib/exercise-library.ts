@@ -741,6 +741,15 @@ export const exerciseLibrary = [
     movementPattern: 'core',
   }),
   exercise({
+    id: 'recumbent-bike',
+    name: 'Recumbent Stationary Bike',
+    measurement: 'duration',
+    primaryMuscles: ['quadriceps'],
+    secondaryMuscles: ['hamstrings', 'calves'],
+    equipment: ['machine', 'recumbent-bike-machine'],
+    movementPattern: 'cardio',
+  }),
+  exercise({
     id: 'seated-triceps-press',
     name: 'Seated Machine Triceps Press',
     measurement: 'repetitions',
@@ -881,6 +890,7 @@ export const findExercise = (id: string): LibraryExercise | undefined => {
 export const cardioExerciseIds = {
   treadmill_walking: 'treadmill-walking',
   stationary_bike: 'upright-stationary-bike',
+  recumbent_bike: 'recumbent-bike',
   elliptical: 'elliptical-trainer',
   treadmill_running: 'treadmill-running',
   indoor_rowing: 'indoor-rowing',

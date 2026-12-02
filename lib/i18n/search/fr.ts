@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'recumbent-bike': [
+      'vélo semi-allongé',
+      'vélo d’appartement avec dossier',
+      'vélo stationnaire couché',
+      'vélos semi-allongés',
+    ],
     'seated-triceps-press': [
       'presse triceps assise',
       'dips assis à la machine',
@@ -282,6 +288,10 @@ export default {
     ],
   },
   equipment: {
+    'recumbent-bike-machine': [
+      'vélo semi-allongé',
+      'vélo d’appartement avec dossier',
+    ],
     'seated-triceps-press-machine': [
       'presse triceps assise',
       'dips assis à la machine',

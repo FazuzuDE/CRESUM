@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.recumbent-bike': 'पीठ के सहारे वाली स्थिर व्यायाम साइकिल',
+  'catalog.equipment.recumbent-bike-machine':
+    'पीठ के सहारे वाली स्थिर व्यायाम साइकिल',
   'catalog.exercise.seated-triceps-press': 'बैठकर मशीन पर ट्राइसेप्स प्रेस',
   'catalog.equipment.seated-triceps-press-machine': 'बैठकर ट्राइसेप्स प्रेस की मशीन',
   'catalog.exercise.machine-seated-back-extension': 'बैठकर पीठ सीधी करना',

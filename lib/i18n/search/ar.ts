@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'recumbent-bike': [
+      'دراجة ثابتة بمسند ظهر',
+      'دراجة رياضية بمقعد مائل',
+      'تمرين الدراجة الأفقية',
+    ],
     'seated-triceps-press': [
       'ضغط الترايسبس جلوسا',
       'جهاز ضغط الترايسبس',
@@ -399,6 +404,10 @@ export default {
     ],
   },
   equipment: {
+    'recumbent-bike-machine': [
+      'دراجة ثابتة بمسند ظهر',
+      'دراجة رياضية بمقعد مائل',
+    ],
     'seated-triceps-press-machine': [
       'ضغط الترايسبس جلوسا',
       'جهاز ضغط الترايسبس',

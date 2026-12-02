@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'recumbent-bike': [
+      'велотренажер зі спинкою',
+      'велотренажер з горизонтальною посадкою',
+      'горизонтальний велоергометр',
+      'на горизонтальному велотренажері',
+    ],
     'seated-triceps-press': [
       'жим на трицепс сидячи',
       'жими на трицепс сидячи',
@@ -363,6 +369,10 @@ export default {
     ],
   },
   equipment: {
+    'recumbent-bike-machine': [
+      'велотренажер зі спинкою',
+      'велотренажер з горизонтальною посадкою',
+    ],
     'seated-triceps-press-machine': [
       'жим на трицепс сидячи',
       'жими на трицепс сидячи',

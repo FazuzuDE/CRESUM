@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'recumbent-bike': ['จักรยานเอนปั่น', 'จักรยานนั่งปั่นมีพนักพิง', 'ปั่นจักรยานแบบเอนหลัง'],
     'seated-triceps-press': [
       'ไตรเซปส์เพรสแบบนั่ง',
       'เครื่องกดหลังแขน',
@@ -376,6 +377,7 @@ export default {
     ],
   },
   equipment: {
+    'recumbent-bike-machine': ['จักรยานเอนปั่น', 'จักรยานนั่งปั่นมีพนักพิง'],
     'seated-triceps-press-machine': ['ไตรเซปส์เพรสแบบนั่ง', 'เครื่องกดหลังแขน'],
     'seated-back-extension-machine': ['เครื่องยืดหลัง', 'เครื่องฝึกหลังส่วนล่าง'],
     'rotary-torso-machine': ['เครื่องบิดลำตัว', 'เครื่องออกกำลังกายหมุนเอว'],

@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'recumbent-bike': [
+      'ریکمبنٹ بائیک',
+      'ٹیک والی ورزش سائیکل',
+      'کمر ٹکا کر سائیکل چلانا',
+    ],
     'seated-triceps-press': [
       'سیٹڈ ٹرائی سیپس پریس',
       'ٹرائی سیپس پریس مشین',
@@ -508,6 +513,7 @@ export default {
     ],
   },
   equipment: {
+    'recumbent-bike-machine': ['ریکمبنٹ بائیک', 'ٹیک والی ورزش سائیکل'],
     'seated-triceps-press-machine': [
       'سیٹڈ ٹرائی سیپس پریس',
       'ٹرائی سیپس پریس مشین',

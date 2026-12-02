@@ -1,0 +1,82 @@
+{
+  "male": {
+    "start": {
+      "model": "male",
+      "phase": "start",
+      "artworkRevision": "recumbent-bike-887-r1",
+      "placementRevision": "recumbent-bike-wordmark-owner-r1",
+      "sourceSha256": "3fa444397023eb18c51e667a9385b65d1c3b07eef455b85335e42a36df727acc",
+      "diptychSha256": "054436b7e93dfc2b3322a2b783224b70439ea10e17aa048a5a4018dc9e391abd",
+      "matrixNormalized": [
+        0.0010207632, 7.13787e-5, -7.13787e-5, 0.0010207632, 0.3002143636,
+        0.8228614303
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-silver-lower-crossbar",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "male",
+      "phase": "finish",
+      "artworkRevision": "recumbent-bike-887-r1",
+      "placementRevision": "recumbent-bike-wordmark-owner-r1",
+      "sourceSha256": "461e7225e5fdb080a4d4d15db99983936e130c68dab3f2caaf5c4245cd82ad94",
+      "diptychSha256": "054436b7e93dfc2b3322a2b783224b70439ea10e17aa048a5a4018dc9e391abd",
+      "matrixNormalized": [
+        0.0010207632, 7.13787e-5, -7.13787e-5, 0.0010207632, 0.3002143636,
+        0.8228614303
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-silver-lower-crossbar",
+      "builtinWordmark": "cresum"
+    }
+  },
+  "female": {
+    "start": {
+      "model": "female",
+      "phase": "start",
+      "artworkRevision": "recumbent-bike-887-r1",
+      "placementRevision": "recumbent-bike-wordmark-owner-r1",
+      "sourceSha256": "c52be9d393786cd3ddd8390cf120ca3dab5c455c8314780498c907c5807393a1",
+      "diptychSha256": "59f9136f5f79c67590ba178892eb6d54e86f023c9f793b2a71c563109f172511",
+      "matrixNormalized": [
+        0.0010207632, 7.13787e-5, -7.13787e-5, 0.0010207632, 0.3002143636,
+        0.8228614303
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-silver-lower-crossbar",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "female",
+      "phase": "finish",
+      "artworkRevision": "recumbent-bike-887-r1",
+      "placementRevision": "recumbent-bike-wordmark-owner-r1",
+      "sourceSha256": "aae8da25029d05b1f17dfd26b5c285f544600ed924ba74382619d1ca354fc75c",
+      "diptychSha256": "59f9136f5f79c67590ba178892eb6d54e86f023c9f793b2a71c563109f172511",
+      "matrixNormalized": [
+        0.0010207632, 7.13787e-5, -7.13787e-5, 0.0010207632, 0.3002143636,
+        0.8228614303
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-silver-lower-crossbar",
+      "builtinWordmark": "cresum"
+    }
+  }
+}
