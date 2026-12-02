@@ -73,11 +73,14 @@ export function CardioCountdown({
   const round = intervals?.round;
   const startedAt = timer?.startedAt;
   const cueEnabled = timer?.intervals?.cues;
-  const previousPhase = useRef<{
-    phase: typeof phase;
-    round: typeof round;
-    startedAt: typeof startedAt;
-  } | undefined>(undefined);
+  const previousPhase = useRef<
+    | {
+        phase: typeof phase;
+        round: typeof round;
+        startedAt: typeof startedAt;
+      }
+    | undefined
+  >(undefined);
   useEffect(() => {
     const previous = previousPhase.current;
     previousPhase.current = { phase, round, startedAt };
