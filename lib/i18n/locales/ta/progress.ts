@@ -1,4 +1,9 @@
 export default {
+  'activity.title': 'வகை வாரியான செயல்பாடு',
+  'activity.strength': 'வலிமைப் பயிற்சி',
+  'activity.cardio': 'இதயத் தாங்குதிறன் பயிற்சி',
+  'activity.duration': 'பதிவான நேரம் {{time}}',
+  'activity.unknown': 'வகைப்படுத்தப்படாத செட்கள் {{count, number}}',
   'catalog.muscle.pectoralis-major-clavicular':
     'பெரிய மார்புத் தசையின் கழுத்தெலும்புப் பகுதி',
   'catalog.muscle.pectoralis-major-sternocostal':

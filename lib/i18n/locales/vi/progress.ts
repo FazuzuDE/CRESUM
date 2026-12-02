@@ -1,4 +1,9 @@
 export default {
+  'activity.title': 'Hoạt động theo loại',
+  'activity.strength': 'Tập sức mạnh',
+  'activity.cardio': 'Tập cardio',
+  'activity.duration': 'Thời gian đã ghi {{time}}',
+  'activity.unknown': 'Hiệp chưa phân loại {{count, number}}',
   'catalog.muscle.pectoralis-major-clavicular': 'Phần đòn của cơ ngực lớn',
   'catalog.muscle.pectoralis-major-sternocostal':
     'Phần ức-sườn của cơ ngực lớn',

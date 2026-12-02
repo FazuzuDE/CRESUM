@@ -1,4 +1,9 @@
 export default {
+  'activity.title': 'ধরন অনুযায়ী কার্যকলাপ',
+  'activity.strength': 'শক্তি প্রশিক্ষণ',
+  'activity.cardio': 'কার্ডিও',
+  'activity.duration': 'রেকর্ড করা সময় {{time}}',
+  'activity.unknown': 'শ্রেণিবিহীন সেট {{count, number}}',
   'catalog.muscle.pectoralis-major-clavicular': 'বড় বক্ষপেশির কলারবোন-সংলগ্ন অংশ',
   'catalog.muscle.pectoralis-major-sternocostal':
     'বড় বক্ষপেশির বুকের হাড় ও পাঁজর-সংলগ্ন অংশ',

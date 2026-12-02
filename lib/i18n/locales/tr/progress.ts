@@ -1,4 +1,9 @@
 export default {
+  'activity.title': 'Türe göre aktivite',
+  'activity.strength': 'Kuvvet antrenmanı',
+  'activity.cardio': 'Kardiyo antrenmanı',
+  'activity.duration': 'Kaydedilen süre {{time}}',
+  'activity.unknown': 'Sınıflandırılmamış setler {{count, number}}',
   'catalog.muscle.pectoralis-major-clavicular':
     'Büyük göğüs kasının köprücük kemiği bölümü',
   'catalog.muscle.pectoralis-major-sternocostal':

@@ -1,4 +1,9 @@
 export default {
+  'activity.title': 'Actividad por tipo',
+  'activity.strength': 'Entrenamiento de fuerza',
+  'activity.cardio': 'Entrenamiento cardiovascular',
+  'activity.duration': 'Tiempo registrado {{time}}',
+  'activity.unknown': 'Series sin clasificar {{count, number}}',
   'catalog.muscle.pectoralis-major-clavicular':
     'Porción clavicular del pectoral mayor',
   'catalog.muscle.pectoralis-major-sternocostal':

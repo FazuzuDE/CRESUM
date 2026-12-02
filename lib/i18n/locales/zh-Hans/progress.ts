@@ -1,4 +1,9 @@
 export default {
+  'activity.title': '按类型查看活动',
+  'activity.strength': '力量训练',
+  'activity.cardio': '有氧训练',
+  'activity.duration': '已记录时长 {{time}}',
+  'activity.unknown': '未分类组数 {{count, number}}',
   'catalog.muscle.pectoralis-major-clavicular': '胸大肌锁骨部',
   'catalog.muscle.pectoralis-major-sternocostal': '胸大肌胸肋部',
 

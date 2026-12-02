@@ -1,4 +1,9 @@
 export default {
+  'activity.title': 'Aktivität nach Typ',
+  'activity.strength': 'Krafttraining',
+  'activity.cardio': 'Ausdauertraining',
+  'activity.duration': 'Erfasste Zeit {{time}}',
+  'activity.unknown': 'Nicht zugeordnete Sätze {{count, number}}',
   'catalog.muscle.pectoralis-major-clavicular':
     'Schlüsselbeinanteil des großen Brustmuskels',
   'catalog.muscle.pectoralis-major-sternocostal':

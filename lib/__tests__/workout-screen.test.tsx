@@ -624,7 +624,9 @@ it('scopes Progress by the selected period while keeping the full History archiv
     await act(async () => {
       view = create(<App />);
     });
-    act(() => view.root.findByType(Dock).props.onChange('progress'));
+    await act(async () => {
+      view.root.findByType(Dock).props.onChange('progress');
+    });
     return view;
   };
   const periodButton = (view: ReturnType<typeof create>, period: string) =>
@@ -634,10 +636,18 @@ it('scopes Progress by the selected period while keeping the full History archiv
         (node: { props: { accessibilityLabel?: string } }) =>
           node.props.accessibilityLabel === `Progress period ${period}`,
       );
-  const metricCard = (view: ReturnType<typeof create>, index: number) =>
+  const recordsCard = (view: ReturnType<typeof create>) =>
     view.root
       .findAllByType(GlassCard)
-      [index].findAllByType(Text)
+      .find((card: ReturnType<typeof create>['root']) =>
+        card
+          .findAllByType(Text)
+          .some(
+            (node: { props: { children?: unknown } }) =>
+              node.props.children === 'Estimated 1RM',
+          ),
+      )!
+      .findAllByType(Text)
       .map((node: { props: { children?: unknown } }) =>
         String(node.props.children),
       )
@@ -671,8 +681,8 @@ it('scopes Progress by the selected period while keeping the full History archiv
             (workout: { workoutId: string }) => workout.workoutId,
           ),
       ).toEqual(['recent']);
-      expect(metricCard(view, 1)).toContain('recent exercise');
-      expect(metricCard(view, 1)).not.toContain('older exercise');
+      expect(recordsCard(view)).toContain('recent exercise');
+      expect(recordsCard(view)).not.toContain('older exercise');
       for (const label of ['1W', '1M', '3M', '6M', '1Y', 'ALL']) {
         const button = periodButton(view, label);
         expect(button?.props.accessibilityRole).toBe('button');
@@ -693,7 +703,7 @@ it('scopes Progress by the selected period while keeping the full History archiv
 
       act(() => periodButton(view, '1W')?.props.onPress());
       expect(showsTotalKg(view, '0')).toBe(true);
-      expect(metricCard(view, 1)).toContain('No estimated records');
+      expect(recordsCard(view)).toContain('No estimated records');
       expect(
         view.root
           .findAllByType(View)
@@ -711,8 +721,8 @@ it('scopes Progress by the selected period while keeping the full History archiv
 
       act(() => periodButton(view, 'ALL')?.props.onPress());
       expect(showsTotalKg(view, '750')).toBe(true);
-      expect(metricCard(view, 1)).toContain('older exercise');
-      expect(metricCard(view, 1)).not.toContain('future exercise');
+      expect(recordsCard(view)).toContain('older exercise');
+      expect(recordsCard(view)).not.toContain('future exercise');
       await act(async () => view.unmount());
     }
   } finally {

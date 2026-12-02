@@ -1,4 +1,9 @@
 export default {
+  'activity.title': 'Activité par type',
+  'activity.strength': 'Musculation',
+  'activity.cardio': 'Entraînement cardio',
+  'activity.duration': 'Durée enregistrée {{time}}',
+  'activity.unknown': 'Séries non classées {{count, number}}',
   'catalog.muscle.pectoralis-major-clavicular':
     'Faisceau claviculaire du grand pectoral',
   'catalog.muscle.pectoralis-major-sternocostal':

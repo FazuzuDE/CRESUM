@@ -1,4 +1,9 @@
 export default {
+  'activity.title': 'प्रकारानुसार क्रियाकलाप',
+  'activity.strength': 'शक्ती प्रशिक्षण',
+  'activity.cardio': 'कार्डिओ प्रशिक्षण',
+  'activity.duration': 'नोंदवलेला वेळ {{time}}',
+  'activity.unknown': 'वर्गीकृत न केलेले सेट {{count, number}}',
   'catalog.muscle.pectoralis-major-clavicular':
     'मोठ्या छातीच्या स्नायूचा हंसलीकडील भाग',
   'catalog.muscle.pectoralis-major-sternocostal':

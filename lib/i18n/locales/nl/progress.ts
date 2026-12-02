@@ -1,4 +1,9 @@
 export default {
+  'activity.title': 'Activiteit per type',
+  'activity.strength': 'Krachttraining',
+  'activity.cardio': 'Cardiotraining',
+  'activity.duration': 'Geregistreerde tijd {{time}}',
+  'activity.unknown': 'Ongeclassificeerde sets {{count, number}}',
   'catalog.muscle.pectoralis-major-clavicular':
     'Sleutelbeendeel van de grote borstspier',
   'catalog.muscle.pectoralis-major-sternocostal':
