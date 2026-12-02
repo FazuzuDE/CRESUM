@@ -1,5 +1,14 @@
 # CRESUM — Development Roadmap
 
+## Competitive follow-up — approved 2026-12-02
+
+P0: original workout time zone and diagnostics/feedback.
+P1: additional set types, remaining-duration estimates, existing Home
+customization expansion/compact mode and immediate record feedback.
+P2: Strava interoperability feasibility. P3: external AI assistant discovery.
+Extend existing workstreams rather than duplicate implemented functionality.
+See [detailed specification](COMPETITIVE_ROADMAP.md#follow-up--approved-2026-12-02).
+
 ## Competitive follow-up — approved 2026-11-30
 
 P0: interaction continuity and upgrade durability extend P0.2/P0.1.
