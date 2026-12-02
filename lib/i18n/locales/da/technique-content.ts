@@ -1,4 +1,12 @@
 export default {
+  'guide.recumbent-bike.scope': 'Siddende motionscykel med ryglæn',
+  'guide.recumbent-bike.setup.0':
+    'Lås sædet, så knæet stadig er let bøjet, når pedalen er længst væk. Støt ryggen mod ryglænet, og spænd pedalremmene.',
+  'guide.recumbent-bike.movement.0':
+    'Start med lav modstand, og træd jævnt rundt.',
+  'guide.recumbent-bike.checks.0': 'Hold ryggen mod ryglænet og bækkenet i ro.',
+  'guide.recumbent-bike.mistakes.0':
+    'Overstræk ikke knæene, og justér ikke sædet, mens du træder. Stop, inden du stiger af.',
   'guide.seated-triceps-press.scope': 'Siddende tricepspres i maskine',
   'guide.seated-triceps-press.setup.0':
     'Indstil sædet, så du når håndtagene med bøjede albuer. Hold ryggen mod ryglænet og fødderne fladt i gulvet.',

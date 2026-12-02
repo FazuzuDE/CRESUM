@@ -1,4 +1,12 @@
 export default {
+  'guide.recumbent-bike.scope': 'Selkänojallinen kuntopyörä',
+  'guide.recumbent-bike.setup.0':
+    'Lukitse istuin niin, että polvi jää hieman koukkuun polkimen ollessa kauimpana. Nojaa selkänojaan ja kiinnitä poljinhihnat.',
+  'guide.recumbent-bike.movement.0':
+    'Aloita kevyellä vastuksella ja polje tasaisesti.',
+  'guide.recumbent-bike.checks.0': 'Pidä selkä tuettuna ja lantio paikallaan.',
+  'guide.recumbent-bike.mistakes.0':
+    'Älä lukitse polvia tai säädä istuinta polkiessasi. Lopeta polkeminen ennen kuin nouset pois.',
   'guide.seated-triceps-press.scope':
     'Istuen tehtävä ojentajapunnerrus laitteessa',
   'guide.seated-triceps-press.setup.0':

@@ -21,13 +21,8 @@ export const CARDIO_TIMERS_KEY = 'cresum.cardio-timers.v1';
 export function isCardioExerciseId(
   id: string,
 ): id is CardioTimer['exerciseId'] {
-  return (
-    id === cardioExerciseIds.treadmill_walking ||
-    id === cardioExerciseIds.stationary_bike ||
-    id === cardioExerciseIds.elliptical ||
-    id === cardioExerciseIds.treadmill_running ||
-    id === cardioExerciseIds.indoor_rowing ||
-    id === cardioExerciseIds.stair_climbing
+  return Object.values(cardioExerciseIds).some(
+    (exerciseId) => exerciseId === id,
   );
 }
 

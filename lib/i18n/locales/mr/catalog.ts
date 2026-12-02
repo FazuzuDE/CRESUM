@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.recumbent-bike': 'पाठीला आधार असलेली स्थिर व्यायाम सायकल',
+  'catalog.equipment.recumbent-bike-machine':
+    'पाठीला आधार असलेली स्थिर व्यायाम सायकल',
   'catalog.exercise.seated-triceps-press': 'बसून मशीनवर ट्रायसेप्स प्रेस',
   'catalog.equipment.seated-triceps-press-machine':
     'बसून ट्रायसेप्स प्रेस करण्याचे मशीन',

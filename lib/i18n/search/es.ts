@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'recumbent-bike': [
+      'bicicleta estática reclinable',
+      'bici reclinada de gimnasio',
+      'ciclismo en bicicleta reclinada',
+      'bicicletas estáticas reclinadas',
+    ],
     'seated-triceps-press': [
       'press de tríceps en máquina sentado',
       'fondos sentados en máquina',
@@ -286,6 +292,10 @@ export default {
     ],
   },
   equipment: {
+    'recumbent-bike-machine': [
+      'bicicleta estática reclinable',
+      'bici reclinada de gimnasio',
+    ],
     'seated-triceps-press-machine': [
       'press de tríceps en máquina sentado',
       'fondos sentados en máquina',

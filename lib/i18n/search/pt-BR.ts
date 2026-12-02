@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'recumbent-bike': [
+      'bike ergométrica horizontal',
+      'bicicleta reclinada',
+      'pedalada na bicicleta horizontal',
+      'bicicletas ergométricas horizontais',
+    ],
     'seated-triceps-press': [
       'tríceps sentado na máquina',
       'mergulho sentado na máquina',
@@ -277,6 +283,10 @@ export default {
     ],
   },
   equipment: {
+    'recumbent-bike-machine': [
+      'bike ergométrica horizontal',
+      'bicicleta reclinada',
+    ],
     'seated-triceps-press-machine': [
       'tríceps sentado na máquina',
       'mergulho sentado na máquina',

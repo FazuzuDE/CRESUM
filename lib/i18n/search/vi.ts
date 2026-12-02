@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'recumbent-bike': [
+      'xe đạp tập nằm ngang',
+      'xe đạp tập dạng ngả lưng',
+      'đạp xe tập có tựa lưng',
+    ],
     'seated-triceps-press': [
       'đẩy tay sau với máy',
       'máy đẩy tay sau',
@@ -444,6 +449,10 @@ export default {
     ],
   },
   equipment: {
+    'recumbent-bike-machine': [
+      'xe đạp tập nằm ngang',
+      'xe đạp tập dạng ngả lưng',
+    ],
     'seated-triceps-press-machine': ['đẩy tay sau với máy', 'máy đẩy tay sau'],
     'seated-back-extension-machine': [
       'máy duỗi thắt lưng',

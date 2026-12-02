@@ -1,4 +1,12 @@
 export default {
+  'guide.recumbent-bike.scope': 'Sittesykkel med ryggstøtte',
+  'guide.recumbent-bike.setup.0':
+    'Lås setet slik at kneet er lett bøyd når pedalen er lengst unna. Len ryggen mot støtten og fest pedalstroppene.',
+  'guide.recumbent-bike.movement.0':
+    'Start med lett motstand og tråkk jevnt og rolig.',
+  'guide.recumbent-bike.checks.0': 'Hold ryggen støttet og bekkenet i ro.',
+  'guide.recumbent-bike.mistakes.0':
+    'Ikke lås knærne eller juster setet mens du tråkker. Stopp før du går av.',
   'guide.seated-triceps-press.scope': 'Sittende tricepspress i apparat',
   'guide.seated-triceps-press.setup.0':
     'Juster setet slik at du når håndtakene med bøyde albuer. Hold ryggen mot støtten og føttene flatt på gulvet.',

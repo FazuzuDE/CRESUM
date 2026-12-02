@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'recumbent-bike': [
+      'liggende hometrainer',
+      'ligfiets hometrainer',
+      'ligfietstrainer',
+      'fietsen op een ligfiets',
+    ],
     'seated-triceps-press': [
       'zittende tricepspress',
       'tricepspressmachine',
@@ -366,6 +372,7 @@ export default {
     ],
   },
   equipment: {
+    'recumbent-bike-machine': ['liggende hometrainer', 'ligfiets hometrainer'],
     'seated-triceps-press-machine': [
       'zittende tricepspress',
       'tricepspressmachine',

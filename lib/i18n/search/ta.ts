@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'recumbent-bike': [
+      'ரிகம்பன்ட் பைக்',
+      'முதுகுத் தாங்கியுள்ள உடற்பயிற்சி சைக்கிள்',
+      'சாய்ந்து அமர்ந்து மிதித்தல்',
+    ],
     'seated-triceps-press': [
       'அமர்ந்த ட்ரைசெப்ஸ் பிரஸ்',
       'ட்ரைசெப்ஸ் மெஷின் பிரஸ்',
@@ -307,6 +312,10 @@ export default {
     ],
   },
   equipment: {
+    'recumbent-bike-machine': [
+      'ரிகம்பன்ட் பைக்',
+      'முதுகுத் தாங்கியுள்ள உடற்பயிற்சி சைக்கிள்',
+    ],
     'seated-triceps-press-machine': [
       'அமர்ந்த ட்ரைசெப்ஸ் பிரஸ்',
       'ட்ரைசெப்ஸ் மெஷின் பிரஸ்',

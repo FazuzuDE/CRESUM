@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'recumbent-bike': [
+      'రికంబెంట్ బైక్',
+      'వీపు ఆనుకునే ఎక్సర్‌సైజ్ సైకిల్',
+      'వీపు ఆనించి సైకిల్ తొక్కడం',
+    ],
     'seated-triceps-press': ['ట్రైసెప్స్ మెషిన్ ప్రెస్', 'సీటెడ్ ట్రైసెప్స్ ప్రెస్', 'మెషిన్ సీటెడ్ డిప్'],
     'machine-seated-back-extension': [
       'సీటెడ్ బ్యాక్ ఎక్స్‌టెన్షన్',
@@ -489,6 +494,7 @@ export default {
     ],
   },
   equipment: {
+    'recumbent-bike-machine': ['రికంబెంట్ బైక్', 'వీపు ఆనుకునే ఎక్సర్‌సైజ్ సైకిల్'],
     'seated-triceps-press-machine': ['ట్రైసెప్స్ మెషిన్ ప్రెస్', 'సీటెడ్ ట్రైసెప్స్ ప్రెస్'],
     'seated-back-extension-machine': [
       'బ్యాక్ ఎక్స్‌టెన్షన్ మెషిన్',

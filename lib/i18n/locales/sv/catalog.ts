@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.recumbent-bike': 'Motionscykel med ryggstöd',
+  'catalog.equipment.recumbent-bike-machine': 'Motionscykel med ryggstöd',
   'catalog.exercise.seated-triceps-press': 'Sittande tricepspress i maskin',
   'catalog.equipment.seated-triceps-press-machine':
     'Maskin för sittande tricepspress',

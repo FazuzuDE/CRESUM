@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.recumbent-bike': 'จักรยานออกกำลังกายแบบมีพนักพิง',
+  'catalog.equipment.recumbent-bike-machine': 'จักรยานออกกำลังกายแบบมีพนักพิง',
   'catalog.exercise.seated-triceps-press': 'กดไตรเซปส์ด้วยเครื่องแบบนั่ง',
   'catalog.equipment.seated-triceps-press-machine': 'เครื่องกดไตรเซปส์แบบนั่ง',
   'catalog.exercise.machine-seated-back-extension': 'เหยียดหลังในท่านั่งด้วยเครื่อง',

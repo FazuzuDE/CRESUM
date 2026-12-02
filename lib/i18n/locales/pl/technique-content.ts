@@ -1,4 +1,13 @@
 export default {
+  'guide.recumbent-bike.scope': 'Poziomy rower stacjonarny',
+  'guide.recumbent-bike.setup.0':
+    'Zablokuj siedzisko tak, by kolano pozostało lekko ugięte, gdy pedał jest najdalej. Oprzyj plecy i zapnij paski pedałów.',
+  'guide.recumbent-bike.movement.0':
+    'Zacznij z małym oporem i pedałuj płynnie.',
+  'guide.recumbent-bike.checks.0':
+    'Trzymaj plecy oparte, a miednicę nieruchomo.',
+  'guide.recumbent-bike.mistakes.0':
+    'Nie blokuj kolan i nie przesuwaj siedziska podczas pedałowania. Zatrzymaj się przed zejściem.',
   'guide.seated-triceps-press.scope':
     'Wyciskanie na triceps siedząc na maszynie',
   'guide.seated-triceps-press.setup.0':

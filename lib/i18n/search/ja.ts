@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'recumbent-bike': [
+      'リカンベントエアロバイク',
+      '背もたれ付きエアロバイク',
+      'リカンベントサイクリング',
+    ],
     'seated-triceps-press': [
       'シーテッドトライセプスプレス',
       'トライセプスプレスマシン',
@@ -375,6 +380,10 @@ export default {
     ],
   },
   equipment: {
+    'recumbent-bike-machine': [
+      'リカンベントエアロバイク',
+      '背もたれ付きエアロバイク',
+    ],
     'seated-triceps-press-machine': [
       'シーテッドトライセプスプレス',
       'トライセプスプレスマシン',

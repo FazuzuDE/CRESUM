@@ -1,4 +1,12 @@
 export default {
+  'guide.recumbent-bike.scope': 'Yatay kondisyon bisikleti',
+  'guide.recumbent-bike.setup.0':
+    'Pedal en uzaktayken dizin hafif bükülü kalacak biçimde koltuğu kilitle. Sırtını dayayıp pedal kayışlarını bağla.',
+  'guide.recumbent-bike.movement.0':
+    'Düşük dirençle başla ve pedalları akıcı, düzenli şekilde çevir.',
+  'guide.recumbent-bike.checks.0': 'Sırtını dayalı tut ve kalçanı oynatma.',
+  'guide.recumbent-bike.mistakes.0':
+    'Dizlerini kilitleme, pedal çevirirken koltuğu ayarlama. İnmeden önce dur.',
   'guide.seated-triceps-press.scope': 'Oturarak makinede triseps press',
   'guide.seated-triceps-press.setup.0':
     'Koltuğu, dirseklerin bükülüyken tutacaklara ulaşacak şekilde ayarla. Sırtını dayanağa yasla ve ayaklarını yere bas.',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.recumbent-bike': 'Bicicleta estática reclinada',
+  'catalog.equipment.recumbent-bike-machine': 'Bicicleta estática reclinada',
   'catalog.exercise.seated-triceps-press':
     'Press de tríceps sentado en máquina',
   'catalog.equipment.seated-triceps-press-machine':

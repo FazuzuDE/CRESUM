@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.recumbent-bike': 'Vélo d’appartement semi-allongé',
+  'catalog.equipment.recumbent-bike-machine': 'Vélo d’appartement semi-allongé',
   'catalog.exercise.seated-triceps-press': 'Presse à triceps assise',
   'catalog.equipment.seated-triceps-press-machine':
     'Machine de presse à triceps assise',

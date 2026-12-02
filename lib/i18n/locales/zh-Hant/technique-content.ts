@@ -1,4 +1,11 @@
 export default {
+  'guide.recumbent-bike.scope': '臥式健身車',
+  'guide.recumbent-bike.setup.0':
+    '固定座椅，讓踏板在最遠處時膝蓋仍微彎。背部靠住椅背，扣好踏板束帶。',
+  'guide.recumbent-bike.movement.0': '以低阻力開始，平順而均勻地踩踏。',
+  'guide.recumbent-bike.checks.0': '維持背部貼住椅背，骨盆保持穩定。',
+  'guide.recumbent-bike.mistakes.0':
+    '不要把膝蓋伸直到鎖死，也不要在踩踏時調整座椅。下車前先停止踩踏。',
   'guide.seated-triceps-press.scope': '坐姿器械三頭肌下壓',
   'guide.seated-triceps-press.setup.0':
     '調整座椅，使手肘彎曲時能握住握把。背部貼住靠墊，雙腳踩穩地面。',

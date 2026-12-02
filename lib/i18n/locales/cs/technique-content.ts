@@ -1,4 +1,11 @@
 export default {
+  'guide.recumbent-bike.scope': 'Horizontální rotoped',
+  'guide.recumbent-bike.setup.0':
+    'Zajisti sedadlo tak, aby koleno zůstalo mírně pokrčené, když je pedál nejdál. Opři záda a zapni řemínky na pedálech.',
+  'guide.recumbent-bike.movement.0': 'Začni s lehkým odporem a šlapej plynule.',
+  'guide.recumbent-bike.checks.0': 'Nech záda opřená a pánev v klidu.',
+  'guide.recumbent-bike.mistakes.0':
+    'Nepropínej kolena a neposouvej sedadlo za jízdy. Před sesednutím přestaň šlapat.',
   'guide.seated-triceps-press.scope': 'Tlak na triceps vsedě na stroji',
   'guide.seated-triceps-press.setup.0':
     'Nastavte sedadlo tak, abyste dosáhli na madla s pokrčenými lokty. Opřete záda a položte chodidla na zem.',

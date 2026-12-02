@@ -1,4 +1,13 @@
 export default {
+  'guide.recumbent-bike.scope': 'Bicicleta ergométrica horizontal',
+  'guide.recumbent-bike.setup.0':
+    'Trave o banco de modo que o joelho fique levemente dobrado quando o pedal estiver mais longe. Apoie as costas e prenda as tiras dos pedais.',
+  'guide.recumbent-bike.movement.0':
+    'Comece com baixa resistência e pedale de maneira suave e regular.',
+  'guide.recumbent-bike.checks.0':
+    'Mantenha as costas apoiadas e o quadril estável.',
+  'guide.recumbent-bike.mistakes.0':
+    'Não trave os joelhos nem ajuste o banco enquanto pedala. Pare de pedalar antes de descer.',
   'guide.seated-triceps-press.scope': 'Press de tríceps sentado na máquina',
   'guide.seated-triceps-press.setup.0':
     'Ajuste o banco para alcançar as alças com os cotovelos flexionados. Mantenha as costas no encosto e os pés apoiados no chão.',

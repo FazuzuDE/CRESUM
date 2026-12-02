@@ -1,4 +1,13 @@
 export default {
+  'guide.recumbent-bike.scope': 'Bicicleta estática reclinada',
+  'guide.recumbent-bike.setup.0':
+    'Bloquea el asiento de modo que la rodilla quede ligeramente flexionada cuando el pedal esté más lejos. Apoya la espalda y abrocha las correas.',
+  'guide.recumbent-bike.movement.0':
+    'Empieza con poca resistencia y pedalea de manera fluida y regular.',
+  'guide.recumbent-bike.checks.0':
+    'Mantén la espalda apoyada y la pelvis quieta.',
+  'guide.recumbent-bike.mistakes.0':
+    'No bloquees las rodillas ni ajustes el asiento al pedalear. Para antes de bajarte.',
   'guide.seated-triceps-press.scope': 'Press de tríceps sentado en máquina',
   'guide.seated-triceps-press.setup.0':
     'Ajusta el asiento para alcanzar las empuñaduras con los codos flexionados. Apoya la espalda en el respaldo y los pies en el suelo.',

@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'recumbent-bike': {
+    scope: 'Vélo d’appartement semi-allongé',
+    setup: [
+      'Bloquez le siège de sorte que le genou reste légèrement fléchi lorsque la pédale est au plus loin. Appuyez le dos au dossier et attachez les sangles.',
+    ],
+    movement: [
+      'Commencez avec une faible résistance et pédalez régulièrement.',
+    ],
+    checks: ['Gardez le dos appuyé et le bassin immobile.'],
+    mistakes: [
+      'Ne verrouillez pas les genoux et ne réglez pas le siège en pédalant. Arrêtez de pédaler avant de descendre.',
+    ],
+  },
   'seated-triceps-press': {
     scope: 'Presse à triceps assise',
     setup: [

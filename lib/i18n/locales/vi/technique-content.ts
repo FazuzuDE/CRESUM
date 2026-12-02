@@ -1,4 +1,12 @@
 export default {
+  'guide.recumbent-bike.scope': 'Xe đạp tập có tựa lưng',
+  'guide.recumbent-bike.setup.0':
+    'Khóa ghế sao cho gối vẫn hơi gập khi bàn đạp ở xa nhất. Tựa lưng và cài quai bàn đạp.',
+  'guide.recumbent-bike.movement.0':
+    'Bắt đầu với lực cản nhẹ, đạp tròn đều và nhịp nhàng.',
+  'guide.recumbent-bike.checks.0': 'Giữ lưng tựa vào đệm và hông ổn định.',
+  'guide.recumbent-bike.mistakes.0':
+    'Không khóa cứng gối hoặc chỉnh ghế trong khi đạp. Dừng đạp trước khi bước xuống.',
   'guide.seated-triceps-press.scope': 'Đẩy tay sau ngồi trên máy',
   'guide.seated-triceps-press.setup.0':
     'Chỉnh ghế để có thể nắm tay cầm khi khuỷu tay đang gập. Tựa lưng và đặt bàn chân chắc trên sàn.',

@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'recumbent-bike': [
+      '卧式健身自行车',
+      '靠背健身车',
+      '卧式单车',
+      '卧式固定自行车',
+    ],
     'seated-triceps-press': [
       '坐姿三头肌下压',
       '三头肌下压机',
@@ -233,6 +239,7 @@ export default {
     'lying-barbell-triceps-extension': ['杠铃碎颅者', '杠铃仰卧三头伸展'],
   },
   equipment: {
+    'recumbent-bike-machine': ['卧式健身自行车', '靠背健身车'],
     'seated-triceps-press-machine': ['坐姿三头肌下压', '三头肌下压机'],
     'seated-back-extension-machine': ['背部伸展机', '腰背伸展训练器'],
     'rotary-torso-machine': ['转体训练器', '坐姿躯干旋转机'],

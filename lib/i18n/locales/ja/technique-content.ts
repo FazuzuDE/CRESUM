@@ -1,4 +1,13 @@
 export default {
+  'guide.recumbent-bike.scope': 'リカンベントバイク',
+  'guide.recumbent-bike.setup.0':
+    'ペダルが最も遠い位置でも膝が少し曲がるように座席を固定します。背もたれに寄りかかり、ペダルのストラップを締めます。',
+  'guide.recumbent-bike.movement.0':
+    '軽い負荷から始め、滑らかに一定のリズムでこぎます。',
+  'guide.recumbent-bike.checks.0':
+    '背中を背もたれにつけたまま、骨盤を安定させます。',
+  'guide.recumbent-bike.mistakes.0':
+    '膝を伸ばし切らず、こいでいる間は座席を調整しません。降りる前にペダルを止めます。',
   'guide.seated-triceps-press.scope': 'シーテッド・マシントライセプスプレス',
   'guide.seated-triceps-press.setup.0':
     '肘を曲げてグリップを握れる高さに座面を調整し、背中を背もたれにつけて足裏を床に置きます。',

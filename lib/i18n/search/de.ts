@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'recumbent-bike': [
+      'Liegeheimtrainer',
+      'Liegefahrrad-Ergometer',
+      'Sitzergometer mit Rückenlehne',
+      'Training auf dem Liegeergometer',
+    ],
     'seated-triceps-press': [
       'Trizepsdrücken sitzend',
       'sitzende Trizepspresse',
@@ -289,6 +295,7 @@ export default {
     'lying-barbell-triceps-extension': ['Stirndrücken', 'French Press liegend'],
   },
   equipment: {
+    'recumbent-bike-machine': ['Liegeheimtrainer', 'Liegefahrrad-Ergometer'],
     'seated-triceps-press-machine': [
       'Trizepsdrücken sitzend',
       'Trizeps-Drückmaschine',

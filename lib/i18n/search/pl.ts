@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'recumbent-bike': [
+      'rower poziomy treningowy',
+      'rower stacjonarny z oparciem',
+      'jazda na rowerze poziomym',
+      'poziome rowery stacjonarne',
+    ],
     'seated-triceps-press': [
       'wyciskanie na triceps na maszynie',
       'wyciskanie na tricepsy w siadzie',
@@ -290,6 +296,10 @@ export default {
     ],
   },
   equipment: {
+    'recumbent-bike-machine': [
+      'rower poziomy treningowy',
+      'rower stacjonarny z oparciem',
+    ],
     'seated-triceps-press-machine': [
       'wyciskanie na triceps na maszynie',
       'wyciskanie na tricepsy w siadzie',
