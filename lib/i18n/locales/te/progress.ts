@@ -1,4 +1,9 @@
 export default {
+  'activity.title': 'రకం వారీగా కార్యకలాపం',
+  'activity.strength': 'బల శిక్షణ',
+  'activity.cardio': 'కార్డియో శిక్షణ',
+  'activity.duration': 'నమోదైన సమయం {{time}}',
+  'activity.unknown': 'వర్గీకరించని సెట్లు {{count, number}}',
   'catalog.muscle.pectoralis-major-clavicular': 'పెద్ద ఛాతీ కండరంలో కాలర్‌బోన్ భాగం',
   'catalog.muscle.pectoralis-major-sternocostal':
     'పెద్ద ఛాతీ కండరంలో రొమ్మెముక, పక్కటెముకల భాగం',

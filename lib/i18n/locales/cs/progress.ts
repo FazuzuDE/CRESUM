@@ -1,4 +1,9 @@
 export default {
+  'activity.title': 'Aktivita podle typu',
+  'activity.strength': 'Silový trénink',
+  'activity.cardio': 'Kardio',
+  'activity.duration': 'Zaznamenaný čas {{time}}',
+  'activity.unknown': 'Nezařazené série {{count, number}}',
   'catalog.muscle.pectoralis-major-clavicular':
     'Klíční část velkého prsního svalu',
   'catalog.muscle.pectoralis-major-sternocostal':

@@ -1,4 +1,9 @@
 export default {
+  'activity.title': '유형별 활동',
+  'activity.strength': '근력 운동',
+  'activity.cardio': '유산소 운동',
+  'activity.duration': '기록된 시간 {{time}}',
+  'activity.unknown': '분류되지 않은 세트 {{count, number}}',
   'catalog.muscle.pectoralis-major-clavicular': '대흉근 쇄골부',
   'catalog.muscle.pectoralis-major-sternocostal': '대흉근 흉늑부',
 

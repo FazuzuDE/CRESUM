@@ -1,4 +1,9 @@
 export default {
+  'activity.title': 'Активность по типам',
+  'activity.strength': 'Силовая тренировка',
+  'activity.cardio': 'Кардиотренировка',
+  'activity.duration': 'Записанное время {{time}}',
+  'activity.unknown': 'Подходы без категории {{count, number}}',
   'catalog.muscle.pectoralis-major-clavicular':
     'Ключичная часть большой грудной мышцы',
   'catalog.muscle.pectoralis-major-sternocostal':

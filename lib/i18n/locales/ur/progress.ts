@@ -1,4 +1,9 @@
 export default {
+  'activity.title': 'قسم کے لحاظ سے سرگرمی',
+  'activity.strength': 'طاقت کی تربیت',
+  'activity.cardio': 'کارڈیو تربیت',
+  'activity.duration': 'ریکارڈ شدہ وقت {{time}}',
+  'activity.unknown': 'غیر درجہ بند سیٹس {{count, number}}',
   'catalog.muscle.pectoralis-major-clavicular':
     'بڑے سینے کے عضلے کا ہنسلی والا حصہ',
   'catalog.muscle.pectoralis-major-sternocostal':

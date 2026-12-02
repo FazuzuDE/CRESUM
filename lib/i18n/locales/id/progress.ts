@@ -1,4 +1,9 @@
 export default {
+  'activity.title': 'Aktivitas menurut jenis',
+  'activity.strength': 'Latihan kekuatan',
+  'activity.cardio': 'Latihan kardio',
+  'activity.duration': 'Waktu tercatat {{time}}',
+  'activity.unknown': 'Set tanpa kategori {{count, number}}',
   'catalog.muscle.pectoralis-major-clavicular':
     'Bagian klavikula otot dada besar',
   'catalog.muscle.pectoralis-major-sternocostal':

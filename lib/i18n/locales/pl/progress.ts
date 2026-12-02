@@ -1,4 +1,9 @@
 export default {
+  'activity.title': 'Aktywność według rodzaju',
+  'activity.strength': 'Trening siłowy',
+  'activity.cardio': 'Trening cardio',
+  'activity.duration': 'Zarejestrowany czas {{time}}',
+  'activity.unknown': 'Niesklasyfikowane serie {{count, number}}',
   'catalog.muscle.pectoralis-major-clavicular':
     'Część obojczykowa mięśnia piersiowego większego',
   'catalog.muscle.pectoralis-major-sternocostal':

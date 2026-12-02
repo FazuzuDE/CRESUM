@@ -1,4 +1,9 @@
 export default {
+  'activity.title': '種類別の活動',
+  'activity.strength': '筋力トレーニング',
+  'activity.cardio': '有酸素運動',
+  'activity.duration': '記録時間 {{time}}',
+  'activity.unknown': '未分類のセット {{count, number}}',
   'catalog.muscle.pectoralis-major-clavicular': '大胸筋鎖骨部',
   'catalog.muscle.pectoralis-major-sternocostal': '大胸筋胸肋部',
 

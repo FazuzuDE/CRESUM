@@ -1,4 +1,9 @@
 export default {
+  'activity.title': 'Aktiivisuus tyypeittäin',
+  'activity.strength': 'Voimaharjoittelu',
+  'activity.cardio': 'Kestävyysharjoittelu',
+  'activity.duration': 'Tallennettu aika {{time}}',
+  'activity.unknown': 'Luokittelemattomat sarjat {{count, number}}',
   'catalog.muscle.pectoralis-major-clavicular':
     'Ison rintalihaksen solisluuosa',
   'catalog.muscle.pectoralis-major-sternocostal':

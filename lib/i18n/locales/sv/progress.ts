@@ -1,4 +1,9 @@
 export default {
+  'activity.title': 'Aktivitet per typ',
+  'activity.strength': 'Styrketräning',
+  'activity.cardio': 'Konditionsträning',
+  'activity.duration': 'Registrerad tid {{time}}',
+  'activity.unknown': 'Oklassificerade set {{count, number}}',
   'catalog.muscle.pectoralis-major-clavicular':
     'Nyckelbensdelen av stora bröstmuskeln',
   'catalog.muscle.pectoralis-major-sternocostal':

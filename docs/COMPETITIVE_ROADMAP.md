@@ -515,11 +515,14 @@ existing workout controls. The HIIT timer schedules no background reminders.
 
 ### P1 — Separate activity analytics
 
-Extend P1.6 and existing Progress/History projections. Distinguish strength,
-cardio, stretching and ordinary activity; allow mixed sessions while attributing
-only eligible performed work to each metric. Keep strength volume separate
-from distance/time, avoid counting imported duplicates, and preserve unknown
-legacy types. Test mixed sessions, fragments, imports and period boundaries.
+The Progress period includes a separate strength and cardio breakdown. It counts
+known repetition-based strength sets and their volume, timed cardio and HIIT
+elapsed time, and completed sets without a supported classification. Mixed
+sessions can contribute to both totals. Embedded timer data takes priority
+over the scheduled cardio sidecar for the same workout and activity.
+Deduplication uses stable workout, exercise snapshot and set identifiers.
+Stretching, ordinary activity and distance need recorded sources before
+they can be reported separately.
 
 ### P2 — Live Activities and Android ongoing display
 

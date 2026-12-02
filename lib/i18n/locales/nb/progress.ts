@@ -1,4 +1,9 @@
 export default {
+  'activity.title': 'Aktivitet etter type',
+  'activity.strength': 'Styrketrening',
+  'activity.cardio': 'Kondisjonstrening',
+  'activity.duration': 'Registrert tid {{time}}',
+  'activity.unknown': 'Uklassifiserte sett {{count, number}}',
   'catalog.muscle.pectoralis-major-clavicular':
     'Kragebeinsdelen av den store brystmuskelen',
   'catalog.muscle.pectoralis-major-sternocostal':

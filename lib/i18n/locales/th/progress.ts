@@ -1,4 +1,9 @@
 export default {
+  'activity.title': 'กิจกรรมตามประเภท',
+  'activity.strength': 'การฝึกความแข็งแรง',
+  'activity.cardio': 'การฝึกคาร์ดิโอ',
+  'activity.duration': 'เวลาที่บันทึก {{time}}',
+  'activity.unknown': 'เซ็ตที่ไม่ได้จัดประเภท {{count, number}}',
   'catalog.muscle.pectoralis-major-clavicular': 'กล้ามเนื้ออกใหญ่ส่วนไหปลาร้า',
   'catalog.muscle.pectoralis-major-sternocostal':
     'กล้ามเนื้ออกใหญ่ส่วนกระดูกอกและซี่โครง',

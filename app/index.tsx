@@ -1,3 +1,4 @@
+import { projectActivityBreakdown } from '@/lib/activity-breakdown';
 import {
   SessionEffortEditor,
   type SessionEffortControls,
@@ -14,7 +15,11 @@ import { displayWeight, resolveWeightUnit } from '@/lib/weight-units';
 import { GlassDialog } from '@/components/GlassDialog';
 import { ContentScrollView } from '@/components/ContentScrollView';
 import { ScrollReturnTransparency } from '@/components/ScrollReturnButton';
-import { waitForCardioWrites } from '@/lib/cardio-timer';
+import {
+  loadCardioTimers,
+  waitForCardioWrites,
+  type CardioTimer,
+} from '@/lib/cardio-timer';
 import {
   createThemedStyles,
   useAppColors,
@@ -206,6 +211,31 @@ function Stats({
     () => projectPeriodAnalytics(history, period, now),
     [history, period, now],
   );
+  const [storedCardio, setStoredCardio] = useState<{
+    history: Session[];
+    timers?: ReadonlyMap<string, CardioTimer>;
+  }>();
+  useEffect(() => {
+    if (!active) return;
+    let current = true;
+    void loadCardioTimers(AsyncStorage).then(
+      (timers) => {
+        if (current) setStoredCardio({ history, timers });
+      },
+      () => {
+        if (current) setStoredCardio({ history });
+      },
+    );
+    return () => {
+      current = false;
+    };
+  }, [active, history]);
+  const cardioCurrent = storedCardio?.history === history;
+  const cardioTimers = cardioCurrent ? storedCardio?.timers : undefined;
+  const activity = useMemo(
+    () => projectActivityBreakdown(analytics.workouts, cardioTimers),
+    [analytics.workouts, cardioTimers],
+  );
   const records = analytics.estimatedOneRepMaxRecords;
   const comparison = useMemo(
     () => projectVolumeComparison(history, period, now),
@@ -292,6 +322,42 @@ function Stats({
                     now={now}
                   />
                 </>
+              ),
+            },
+            {
+              id: 'activity',
+              label: t('activity.title'),
+              content: (
+                <GlassCard style={s.progressCard}>
+                  <Text style={s.progressCardTitle} accessibilityRole="header">
+                    {t('activity.title')}
+                  </Text>
+                  <Text style={s.recordName}>{t('activity.strength')}</Text>
+                  <Text style={s.sub}>
+                    {t('common.setCount', { count: activity.strengthSets })} ·{' '}
+                    {t(
+                      'progress.valueKg',
+                      formatMass(locale, activity.strengthVolume, unit),
+                    )}
+                  </Text>
+                  <Text style={s.recordName}>{t('activity.cardio')}</Text>
+                  <Text style={s.sub}>
+                    {cardioTimers
+                      ? t('activity.duration', {
+                          time: duration(activity.cardioMs),
+                        })
+                      : cardioCurrent
+                        ? t('error.workoutOperation')
+                        : t('common.loading')}
+                  </Text>
+                  {activity.unclassifiedSets > 0 ? (
+                    <Text style={s.sub}>
+                      {t('activity.unknown', {
+                        count: activity.unclassifiedSets,
+                      })}
+                    </Text>
+                  ) : null}
+                </GlassCard>
               ),
             },
             {

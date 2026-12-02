@@ -1,4 +1,9 @@
 export default {
+  'activity.title': 'Activity by type',
+  'activity.strength': 'Strength training',
+  'activity.cardio': 'Cardio training',
+  'activity.duration': 'Recorded time {{time}}',
+  'activity.unknown': 'Unclassified sets {{count, number}}',
   'catalog.muscle.pectoralis-major-clavicular':
     'Clavicular fibers of the pectoralis major',
   'catalog.muscle.pectoralis-major-sternocostal':

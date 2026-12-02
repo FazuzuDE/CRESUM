@@ -1,4 +1,9 @@
 export default {
+  'activity.title': 'النشاط حسب النوع',
+  'activity.strength': 'تمارين القوة',
+  'activity.cardio': 'تمارين القلب',
+  'activity.duration': 'الوقت المسجل {{time}}',
+  'activity.unknown': 'مجموعات غير مصنفة {{count, number}}',
   'catalog.muscle.pectoralis-major-clavicular':
     'الجزء الترقوي من العضلة الصدرية الكبرى',
   'catalog.muscle.pectoralis-major-sternocostal':
