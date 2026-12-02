@@ -551,6 +551,8 @@ function AppContent({
   const restNotifications = useRestNotifications(
     t('workout.restDone'),
     t('workout.restActive'),
+    t('workout.nextExercise'),
+    locale,
   );
   const localBackups = useBackupArchive();
   const [store] = useState(

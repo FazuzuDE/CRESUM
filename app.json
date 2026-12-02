@@ -29,6 +29,14 @@
         {
           "enableRemoteNotifications": false
         }
+      ],
+      [
+        "expo-widgets",
+        {
+          "bundleIdentifier": "com.fitflow.app.ExpoWidgetsTarget",
+          "groupIdentifier": "group.com.fitflow.app",
+          "enablePushNotifications": false
+        }
       ]
     ],
     "ios": {

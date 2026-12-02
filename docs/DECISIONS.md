@@ -1,5 +1,12 @@
 # CRESUM Decision Log
 
+## 2026-12-02 — Native rest countdown prototype
+
+The owner approved a [native preview](COMPETITIVE_ROADMAP.md#p2--live-activities-and-android-ongoing-display)
+for the current workout rest timer. Use its saved deadline with iOS Live
+Activities and an Android ongoing notification. Physical-device acceptance
+is pending.
+
 ## 2026-11-30 — Manual deload week
 
 The owner approved implementing the [deload specification](COMPETITIVE_ROADMAP.md#p1--deload).
