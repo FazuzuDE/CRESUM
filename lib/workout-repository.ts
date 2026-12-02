@@ -161,11 +161,7 @@ function session(
   const gym = value.gym;
   if (gym !== undefined && !isGymProfile(gym)) return invalid();
   const tracking = value.restTrackingSetId;
-  if (
-    tracking !== undefined &&
-    (kind !== 'active' || !string(tracking) || value.restEndsAt === undefined)
-  )
-    return invalid();
+  if (tracking !== undefined && !string(tracking)) return invalid();
   const effort = value.effort;
   if (effort !== undefined && (kind !== 'history' || !isSessionEffort(effort)))
     return invalid();
@@ -365,7 +361,9 @@ function session(
       ? {}
       : { baseRestSeconds: value.baseRestSeconds }),
     restEndsAt: value.restEndsAt as number | undefined,
-    ...(tracking !== undefined &&
+    ...(kind === 'active' &&
+    value.restEndsAt !== undefined &&
+    tracking !== undefined &&
     exercises.some(({ sets }) =>
       sets.some(
         (set) =>

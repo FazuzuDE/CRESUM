@@ -82,7 +82,10 @@ it('does not let an earlier draft write clear the clock error', async () => {
   await expect(finishing).resolves.toBeUndefined();
   await store.waitForPendingWrites();
   expect(store.getSnapshot().error).toMatch(/device time/i);
-  expect((await repository.load()).activeWorkout).not.toBeNull();
+  const restored = (await repository.load()).activeWorkout;
+  expect(restored).not.toBeNull();
+  expect(restored?.restTrackingSetId).toBeUndefined();
+  expect(restored?.exercises[0].sets[0].plannedRestAfterSeconds).toBe(90);
 });
 
 it.each(['before', 'after'] as const)(
