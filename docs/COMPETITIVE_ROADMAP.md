@@ -526,14 +526,24 @@ they can be reported separately.
 
 ### P2 — Live Activities and Android ongoing display
 
-Extend P0.4, which already has opt-in local OS rest notifications through
-expo-notifications and startup reconciliation. Do not recreate that system.
-Evaluate ActivityKit/Live Activities and Android supported ongoing notification
-surfaces in native builds. Show current rest countdown and next exercise where
-supported; derive from durable session state. Handle skip, finish, reset,
-permission denial, expiry, background and reboot. No exact-delivery guarantee;
-phone-only foreground timer remains usable. Native dependencies and platform
-entitlements require separate feasibility review.
+Use the persisted P0.4 rest deadline for an optional native display. Keep the
+existing opt-in completion alert and use the same permission to enable the
+countdown. Show the current rest and the next exercise when one is known.
+Changes to the deadline replace the displayed countdown. Skipping rest,
+finishing or discarding a workout, and resetting local workout data remove it.
+
+- iOS uses a local Live Activity on the Lock Screen and Dynamic Island where
+  available. iOS controls whether Live Activities appear. When CRESUM is
+  suspended, the countdown reaches zero and the activity may stay visible until
+  CRESUM reopens. The prototype uses no APNs updates.
+- Android 8 and later use a silent ongoing notification with a native
+  countdown and system expiry. Notification and Lock Screen settings determine
+  visibility. Older Android versions keep the completion alert.
+- Expo Go keeps the existing timer flow. Use a new native preview build for
+  physical-device acceptance. Verify Lock Screen, Dynamic Island, and Android
+  notification shade behavior, including extending and skipping rest, finishing
+  or discarding a workout, relaunch during and after rest, reboot and permission
+  changes. An active deadline is restored after reopening the app.
 
 ### P2 — Private progress photo diary
 

@@ -1,13 +1,25 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { AppState, Platform } from 'react-native';
+import { workoutExerciseLabel } from '@/lib/i18n/catalog';
+import type { AppLocale } from '@/lib/i18n/registry';
+import { RestDisplay } from '@/lib/rest-display';
+import { renderRestDisplay } from '@/lib/rest-display-native';
 import {
   REST_NOTIFICATION_PREFIX,
   RestNotifications,
   type RestDeadline,
 } from '@/lib/rest-notifications';
+import {
+  isSetComplete,
+  type WorkoutExercise,
+  type WorkoutSession,
+} from '@/lib/workout-model';
 
 const channel = 'workout-rest';
 type Notifications = typeof import('expo-notifications');
+type ActiveRest = RestDeadline & {
+  exercise?: Pick<WorkoutExercise, 'libraryId' | 'name'>;
+};
 let loading: Promise<Notifications> | undefined;
 let scheduler: RestNotifications | undefined;
 
@@ -47,21 +59,49 @@ function getNativeNotifications() {
   return loading;
 }
 
-export function useRestNotifications(title: string, channelName: string) {
+export function useRestNotifications(
+  title: string,
+  displayTitle: string,
+  nextExerciseLabel: string,
+  locale: AppLocale,
+) {
   const supported = Platform.OS === 'ios' || Platform.OS === 'android';
   const [canEnable, setCanEnable] = useState(false);
+  const [display] = useState(() => new RestDisplay(renderRestDisplay));
   const state = useRef({
-    rest: undefined as RestDeadline | null | undefined,
+    rest: undefined as ActiveRest | null | undefined,
     title,
-    channelName,
+    displayTitle,
+    nextExerciseLabel,
+    locale,
     granted: undefined as boolean | undefined,
     querying: false,
   });
   const sync = useCallback(() => {
-    const { rest, title, granted } = state.current;
-    if (rest !== undefined && granted !== undefined)
-      void scheduler?.reconcile(rest, title, granted);
-  }, []);
+    const { rest, title, displayTitle, granted, nextExerciseLabel, locale } =
+      state.current;
+    if (rest === undefined || granted === undefined) return;
+    void scheduler?.reconcile(rest, title, granted);
+
+    const deadline = rest?.restEndsAt;
+    const exercise = rest?.exercise;
+    void display.reconcile(
+      granted && deadline !== undefined
+        ? {
+            deadline,
+            title: displayTitle,
+            nextExercise: exercise
+              ? [
+                  nextExerciseLabel,
+                  Array.from(workoutExerciseLabel(locale, exercise))
+                    .slice(0, 120)
+                    .join(''),
+                ].join(' · ')
+              : undefined,
+          }
+        : null,
+    );
+  }, [display]);
   const refresh = useCallback(
     async (request = false) => {
       if (!supported || state.current.querying) return;
@@ -70,7 +110,7 @@ export function useRestNotifications(title: string, channelName: string) {
         const api = await getNativeNotifications();
         if (Platform.OS === 'android')
           await api.setNotificationChannelAsync(channel, {
-            name: state.current.channelName,
+            name: state.current.title,
             importance: api.AndroidImportance.DEFAULT,
             sound: 'default',
           });
@@ -106,9 +146,11 @@ export function useRestNotifications(title: string, channelName: string) {
 
   useEffect(() => {
     state.current.title = title;
-    state.current.channelName = channelName;
+    state.current.displayTitle = displayTitle;
+    state.current.nextExerciseLabel = nextExerciseLabel;
+    state.current.locale = locale;
     if (state.current.granted !== undefined) updatePermission();
-  }, [title, channelName, updatePermission]);
+  }, [title, displayTitle, nextExerciseLabel, locale, updatePermission]);
 
   useEffect(() => {
     if (!supported) return;
@@ -116,20 +158,29 @@ export function useRestNotifications(title: string, channelName: string) {
     const subscription = AppState.addEventListener('change', (next) => {
       if (next === 'active') updatePermission();
     });
-    return () => subscription.remove();
-  }, [updatePermission, supported]);
+    return () => {
+      subscription.remove();
+      display.dispose();
+    };
+  }, [updatePermission, supported, display]);
 
   const onCommitted = useCallback(
-    (session: RestDeadline | null) => {
+    (session: WorkoutSession | null) => {
       const previous = state.current.rest;
+      const current = session?.exercises[session.currentExerciseIndex];
+      const exercise = current?.sets.some((set) => !isSetComplete(set))
+        ? current
+        : undefined;
       const rest =
         session?.restEndsAt === undefined
           ? null
-          : { id: session.id, restEndsAt: session.restEndsAt };
+          : { id: session.id, restEndsAt: session.restEndsAt, exercise };
       if (
         previous !== undefined &&
         previous?.id === rest?.id &&
-        previous?.restEndsAt === rest?.restEndsAt
+        previous?.restEndsAt === rest?.restEndsAt &&
+        previous?.exercise?.libraryId === rest?.exercise?.libraryId &&
+        previous?.exercise?.name === rest?.exercise?.name
       )
         return;
       state.current.rest = rest;
