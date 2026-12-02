@@ -8,6 +8,7 @@ export default flattenTechniqueText({
     movement: [
       'Expirez en poussant les poignées vers le bas par extension des coudes, sans à-coup. Inspirez en revenant de façon contrôlée.',
     ],
+    checks: [],
     mistakes: [
       'Ne haussez pas les épaules, ne vous penchez pas en avant et ne laissez pas retomber la charge.',
     ],
