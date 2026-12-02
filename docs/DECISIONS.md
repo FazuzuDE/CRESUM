@@ -1,5 +1,13 @@
 # CRESUM Decision Log
 
+## 2026-12-02 — Competitive follow-up
+
+Owner approved eight additional P0–P3 directions. Extend existing Home
+customization, timers, set types and analytics instead of duplicating them.
+See [competitive specification](COMPETITIVE_ROADMAP.md#follow-up--approved-2026-12-02).
+Approval does not establish implementation, native acceptance, third-party
+API availability or provider selection.
+
 ## 2026-12-02 — Native rest countdown prototype
 
 The owner approved a [native preview](COMPETITIVE_ROADMAP.md#p2--live-activities-and-android-ongoing-display)
