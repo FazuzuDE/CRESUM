@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.seated-triceps-press': 'Trizepsdrücken sitzend am Gerät',
+  'catalog.equipment.seated-triceps-press-machine': 'Sitzende Trizepspresse',
   'catalog.exercise.machine-seated-back-extension': 'Rückenstrecken im Sitzen',
   'catalog.equipment.seated-back-extension-machine':
     'Rückenstreckmaschine im Sitzen',

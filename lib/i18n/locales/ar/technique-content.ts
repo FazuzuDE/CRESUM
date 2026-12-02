@@ -1,4 +1,12 @@
 export default {
+  'guide.seated-triceps-press.scope':
+    'ضغط العضلة ثلاثية الرؤوس على الجهاز جلوسًا',
+  'guide.seated-triceps-press.setup.0':
+    'اضبط المقعد لتصل إلى المقبضين والمرفقان مثنيان. أبق ظهرك على المسند وقدميك على الأرض.',
+  'guide.seated-triceps-press.movement.0':
+    'ازفر واضغط المقبضين إلى الأسفل بسلاسة بمد المرفقين. استنشق وأعد المقبضين إلى موضع البداية بتحكم.',
+  'guide.seated-triceps-press.mistakes.0':
+    'لا ترفع الكتفين ولا تمل للأمام ولا تدع كتل الأوزان تسقط.',
   'guide.machine-seated-back-extension.scope': 'تمديد الظهر جلوسًا',
   'guide.machine-seated-back-extension.setup.0':
     'اختر حملًا خفيفًا وضع قدميك على المنصة وأسنِد أعلى ظهرك إلى الأسطوانة.',

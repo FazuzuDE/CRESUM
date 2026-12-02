@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'seated-triceps-press': [
+      'press per tricipiti da seduti',
+      'spinte per tricipiti alla macchina',
+      'dip da seduti alla macchina',
+    ],
     'machine-seated-back-extension': [
       'estensione lombare da seduti',
       'estensioni lombari alla macchina',
@@ -266,6 +271,10 @@ export default {
     ],
   },
   equipment: {
+    'seated-triceps-press-machine': [
+      'press per tricipiti da seduti',
+      'spinte per tricipiti alla macchina',
+    ],
     'seated-back-extension-machine': [
       'macchina per estensioni lombari',
       'macchinario per estensione della schiena',

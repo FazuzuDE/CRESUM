@@ -1,4 +1,11 @@
 export default {
+  'guide.seated-triceps-press.scope': 'Oturarak makinede triseps press',
+  'guide.seated-triceps-press.setup.0':
+    'Koltuğu, dirseklerin bükülüyken tutacaklara ulaşacak şekilde ayarla. Sırtını dayanağa yasla ve ayaklarını yere bas.',
+  'guide.seated-triceps-press.movement.0':
+    'Nefes verirken dirseklerini kontrollü biçimde açarak tutacakları aşağı it. Nefes alırken tutacakları yavaşça geri getir.',
+  'guide.seated-triceps-press.mistakes.0':
+    'Omuzlarını kaldırma, öne eğilme ve ağırlıkların düşmesine izin verme.',
   'guide.machine-seated-back-extension.scope':
     'Makinede oturarak sırt ekstansiyonu',
   'guide.machine-seated-back-extension.setup.0':

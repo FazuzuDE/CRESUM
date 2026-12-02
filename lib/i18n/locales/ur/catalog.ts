@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.seated-triceps-press': 'بیٹھ کر مشین پر ٹرائی سیپس پریس',
+  'catalog.equipment.seated-triceps-press-machine':
+    'بیٹھ کر ٹرائی سیپس پریس کی مشین',
   'catalog.exercise.machine-seated-back-extension': 'بیٹھ کر کمر سیدھی کرنا',
   'catalog.equipment.seated-back-extension-machine':
     'بیٹھ کر کمر سیدھی کرنے کی مشین',

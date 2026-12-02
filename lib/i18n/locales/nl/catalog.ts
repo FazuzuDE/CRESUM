@@ -1,4 +1,8 @@
 export default {
+  'catalog.exercise.seated-triceps-press':
+    'Zittende tricepspress op een toestel',
+  'catalog.equipment.seated-triceps-press-machine':
+    'Toestel voor zittende tricepspress',
   'catalog.exercise.machine-seated-back-extension': 'Zittende rugextensie',
   'catalog.equipment.seated-back-extension-machine':
     'Machine voor zittende rugextensie',

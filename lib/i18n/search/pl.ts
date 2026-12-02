@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'seated-triceps-press': [
+      'wyciskanie na triceps na maszynie',
+      'wyciskanie na tricepsy w siadzie',
+      'dipy siedząc na maszynie',
+    ],
     'machine-seated-back-extension': [
       'prostowanie pleców w siadzie',
       'wyprost grzbietu na maszynie',
@@ -285,6 +290,10 @@ export default {
     ],
   },
   equipment: {
+    'seated-triceps-press-machine': [
+      'wyciskanie na triceps na maszynie',
+      'wyciskanie na tricepsy w siadzie',
+    ],
     'seated-back-extension-machine': [
       'maszyna do prostowania pleców',
       'przyrząd do wyprostu grzbietu',

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'seated-triceps-press': [
+      '시티드 트라이셉스 프레스',
+      '삼두 프레스 머신',
+      '시티드 딥 머신',
+    ],
     'machine-seated-back-extension': [
       '시티드 백 익스텐션',
       '머신 백 익스텐션',
@@ -275,6 +280,10 @@ export default {
     ],
   },
   equipment: {
+    'seated-triceps-press-machine': [
+      '시티드 트라이셉스 프레스',
+      '삼두 프레스 머신',
+    ],
     'seated-back-extension-machine': ['백 익스텐션 기구', '허리 신전 머신'],
     'rotary-torso-machine': ['토르소 로테이션 머신', '몸통 돌리기 기구'],
     'abdominal-crunch-machine': ['복근 머신', '복부 크런치 머신'],

@@ -196,6 +196,24 @@ export const techniqueCatalog = {
     mistakes: ['Do not jerk, pull with your arms or force the range.'],
     sources: ['technogym-selection-rotary-torso', 'woodside-rotary-torso-demo'],
   },
+  'seated-triceps-press': {
+    revision: 1,
+    scope: 'Seated Machine Triceps Press',
+    setup: [
+      'Adjust the seat so you can reach both grips with bent elbows and your back supported. Plant your feet flat on the floor.',
+    ],
+    movement: [
+      'Exhale and press both handles smoothly down by extending your elbows. Inhale as you let the handles rise back under control.',
+    ],
+    checks: [],
+    mistakes: [
+      'Do not shrug, lean forward, snap the elbows straight or let the stack drop.',
+    ],
+    sources: [
+      'life-fitness-insignia-triceps-press',
+      'life-fitness-triceps-press-demo',
+    ],
+  },
   'machine-seated-back-extension': {
     revision: 1,
     scope: 'Seated Back Extension',

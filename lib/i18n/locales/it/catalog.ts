@@ -1,4 +1,8 @@
 export default {
+  'catalog.exercise.seated-triceps-press':
+    'Spinta per tricipiti da seduti alla macchina',
+  'catalog.equipment.seated-triceps-press-machine':
+    'Macchina per la spinta dei tricipiti da seduti',
   'catalog.exercise.machine-seated-back-extension':
     'Estensione della schiena da seduti',
   'catalog.equipment.seated-back-extension-machine':

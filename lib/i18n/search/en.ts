@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'seated-triceps-press': [
+      'seated triceps press',
+      'seated tricep press',
+      'seated machine dip',
+      'selectorized triceps press',
+      'seated triceps dips',
+    ],
     'machine-seated-back-extension': [
       'machine back extension',
       'seated lumbar extension',
@@ -308,6 +315,10 @@ export default {
     ],
   },
   equipment: {
+    'seated-triceps-press-machine': [
+      'triceps press machine',
+      'seated dip station',
+    ],
     'seated-back-extension-machine': [
       'back extension machine',
       'lumbar extension machine',

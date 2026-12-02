@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'seated-triceps-press': [
+      'press de tríceps na máquina',
+      'fundos sentados na máquina',
+      'máquina de press de tríceps',
+    ],
     'machine-seated-back-extension': [
       'extensão lombar sentado',
       'extensão das costas na máquina',
@@ -326,6 +331,10 @@ export default {
     ],
   },
   equipment: {
+    'seated-triceps-press-machine': [
+      'press de tríceps na máquina',
+      'fundos sentados na máquina',
+    ],
     'seated-back-extension-machine': [
       'máquina de extensão lombar',
       'aparelho de extensão das costas',

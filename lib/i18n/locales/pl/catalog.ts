@@ -1,4 +1,8 @@
 export default {
+  'catalog.exercise.seated-triceps-press':
+    'Wyciskanie na triceps siedząc na maszynie',
+  'catalog.equipment.seated-triceps-press-machine':
+    'Maszyna do wyciskania na triceps w siadzie',
   'catalog.exercise.machine-seated-back-extension': 'Wyprost pleców w siadzie',
   'catalog.equipment.seated-back-extension-machine':
     'Maszyna do wyprostu pleców w siadzie',

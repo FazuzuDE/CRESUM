@@ -1,4 +1,11 @@
 export default {
+  'guide.seated-triceps-press.scope': 'Siddende tricepspres i maskine',
+  'guide.seated-triceps-press.setup.0':
+    'Indstil sædet, så du når håndtagene med bøjede albuer. Hold ryggen mod ryglænet og fødderne fladt i gulvet.',
+  'guide.seated-triceps-press.movement.0':
+    'Pust ud, og pres håndtagene roligt ned ved at strække albuerne uden ryk. Træk vejret ind på den kontrollerede vej tilbage.',
+  'guide.seated-triceps-press.mistakes.0':
+    'Undgå at løfte skuldrene, læne dig frem eller lade vægtene falde.',
   'guide.machine-seated-back-extension.scope': 'Siddende rygstræk',
   'guide.machine-seated-back-extension.setup.0':
     'Vælg en let vægt, sæt begge fødder på fodpladen, og læn øvre ryg mod rullen.',

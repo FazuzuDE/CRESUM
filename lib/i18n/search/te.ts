@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'seated-triceps-press': ['ట్రైసెప్స్ మెషిన్ ప్రెస్', 'సీటెడ్ ట్రైసెప్స్ ప్రెస్', 'మెషిన్ సీటెడ్ డిప్'],
     'machine-seated-back-extension': [
       'సీటెడ్ బ్యాక్ ఎక్స్‌టెన్షన్',
       'యంత్రంతో వీపు నిటారుగా చేయడం',
@@ -488,6 +489,7 @@ export default {
     ],
   },
   equipment: {
+    'seated-triceps-press-machine': ['ట్రైసెప్స్ మెషిన్ ప్రెస్', 'సీటెడ్ ట్రైసెప్స్ ప్రెస్'],
     'seated-back-extension-machine': [
       'బ్యాక్ ఎక్స్‌టెన్షన్ మెషిన్',
       'నడుమును నిటారు చేసే యంత్రం',

@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'seated-triceps-press': [
+      'அமர்ந்த ட்ரைசெப்ஸ் பிரஸ்',
+      'ட்ரைசெப்ஸ் மெஷின் பிரஸ்',
+      'அமர்ந்த மெஷின் டிப்',
+    ],
     'machine-seated-back-extension': [
       'அமர்ந்த முதுகு நீட்டிப்பு',
       'இயந்திர முதுகு நீட்டிப்பு',
@@ -302,6 +307,10 @@ export default {
     ],
   },
   equipment: {
+    'seated-triceps-press-machine': [
+      'அமர்ந்த ட்ரைசெப்ஸ் பிரஸ்',
+      'ட்ரைசெப்ஸ் மெஷின் பிரஸ்',
+    ],
     'seated-back-extension-machine': [
       'முதுகு நீட்டிப்பு இயந்திரம்',
       'கீழ்முதுகு நிமிர்த்தும் கருவி',

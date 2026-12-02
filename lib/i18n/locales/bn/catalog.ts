@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.seated-triceps-press': 'বসে মেশিনে ট্রাইসেপস প্রেস',
+  'catalog.equipment.seated-triceps-press-machine': 'বসে ট্রাইসেপস প্রেসের মেশিন',
   'catalog.exercise.machine-seated-back-extension': 'বসে পিঠ সোজা করা',
   'catalog.equipment.seated-back-extension-machine': 'বসে পিঠ সোজা করার মেশিন',
   'catalog.exercise.rotary-torso': 'বসে ধড় ঘোরানো',

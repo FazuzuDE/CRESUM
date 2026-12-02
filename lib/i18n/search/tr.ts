@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'seated-triceps-press': [
+      'oturarak triceps press',
+      'triseps pres makinesi',
+      'oturarak makinede dip',
+    ],
     'machine-seated-back-extension': [
       'oturarak bel ekstansiyonu',
       'makinede sırt ekstansiyonu',
@@ -276,6 +281,10 @@ export default {
     'lying-barbell-triceps-extension': ['alna triceps', 'yatarak French press'],
   },
   equipment: {
+    'seated-triceps-press-machine': [
+      'oturarak triceps press',
+      'triseps pres makinesi',
+    ],
     'seated-back-extension-machine': [
       'sırt ekstansiyon makinesi',
       'bel ekstansiyon makinesi',

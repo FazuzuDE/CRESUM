@@ -741,6 +741,15 @@ export const exerciseLibrary = [
     movementPattern: 'core',
   }),
   exercise({
+    id: 'seated-triceps-press',
+    name: 'Seated Machine Triceps Press',
+    measurement: 'repetitions',
+    primaryMuscles: ['triceps'],
+    secondaryMuscles: [],
+    equipment: ['machine', 'seated-triceps-press-machine'],
+    movementPattern: 'isolation',
+  }),
+  exercise({
     id: 'machine-seated-back-extension',
     name: 'Seated Back Extension',
     measurement: 'repetitions',

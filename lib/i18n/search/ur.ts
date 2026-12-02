@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'seated-triceps-press': [
+      'سیٹڈ ٹرائی سیپس پریس',
+      'ٹرائی سیپس پریس مشین',
+      'بیٹھ کر ڈِپ مشین',
+    ],
     'machine-seated-back-extension': [
       'سیٹڈ بیک ایکسٹینشن',
       'مشین پر کمر سیدھی کرنا',
@@ -503,6 +508,10 @@ export default {
     ],
   },
   equipment: {
+    'seated-triceps-press-machine': [
+      'سیٹڈ ٹرائی سیپس پریس',
+      'ٹرائی سیپس پریس مشین',
+    ],
     'seated-back-extension-machine': [
       'بیک ایکسٹینشن مشین',
       'کمر سیدھی کرنے کا آلہ',

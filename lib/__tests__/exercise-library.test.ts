@@ -43,6 +43,7 @@ describe('canonical exercise metadata', () => {
               'glute-ham-raise',
               'seated-abdominal-crunch',
               'rotary-torso',
+              'seated-triceps-press',
               'machine-seated-back-extension',
               'vertical-leg-press',
               'stair-climbing',

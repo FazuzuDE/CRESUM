@@ -1,4 +1,11 @@
 export default {
+  'guide.seated-triceps-press.scope': 'Triceps press duduk dengan mesin',
+  'guide.seated-triceps-press.setup.0':
+    'Atur tempat duduk agar pegangan dapat diraih dengan siku tertekuk. Sandarkan punggung dan letakkan telapak kaki di lantai.',
+  'guide.seated-triceps-press.movement.0':
+    'Buang napas dan dorong kedua pegangan ke bawah dengan meluruskan siku perlahan. Tarik napas saat mengembalikannya dengan terkendali.',
+  'guide.seated-triceps-press.mistakes.0':
+    'Jangan mengangkat bahu, membungkuk ke depan, atau membiarkan beban jatuh.',
   'guide.machine-seated-back-extension.scope': 'Ekstensi Punggung Duduk',
   'guide.machine-seated-back-extension.setup.0':
     'Pilih beban ringan, letakkan kedua kaki pada pelat kaki, lalu sandarkan punggung atas ke rol.',

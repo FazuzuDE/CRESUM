@@ -1,4 +1,11 @@
 export default {
+  'guide.seated-triceps-press.scope': '시티드 머신 트라이셉스 프레스',
+  'guide.seated-triceps-press.setup.0':
+    '팔꿈치를 굽혀 손잡이를 잡을 수 있도록 좌석을 조절하세요. 등은 등받이에 대고 발바닥은 바닥에 붙이세요.',
+  'guide.seated-triceps-press.movement.0':
+    '숨을 내쉬면서 팔꿈치를 펴 손잡이를 부드럽게 아래로 누르세요. 숨을 들이마시면서 천천히 시작 위치로 돌아오세요.',
+  'guide.seated-triceps-press.mistakes.0':
+    '어깨를 으쓱하거나 몸을 앞으로 숙이지 말고, 웨이트가 떨어지지 않게 하세요.',
   'guide.machine-seated-back-extension.scope': '앉아서 하는 머신 백 익스텐션',
   'guide.machine-seated-back-extension.setup.0':
     '가벼운 무게를 선택하고 두 발을 발판에 올린 뒤 등 위쪽을 롤러에 댑니다.',

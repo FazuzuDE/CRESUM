@@ -1,4 +1,11 @@
 export default {
+  'guide.seated-triceps-press.scope': '坐姿器械肱三头肌下压',
+  'guide.seated-triceps-press.setup.0':
+    '调整座椅，使双肘弯曲时能握住手柄。背部贴住靠垫，双脚踩稳地面。',
+  'guide.seated-triceps-press.movement.0':
+    '呼气时伸直肘部，平稳地向下推手柄。吸气时控制手柄回到起始位置。',
+  'guide.seated-triceps-press.mistakes.0':
+    '不要耸肩、身体前倾或让配重片猛然落下。',
   'guide.machine-seated-back-extension.scope': '坐姿器械背伸',
   'guide.machine-seated-back-extension.setup.0':
     '选择较轻的重量，双脚踩稳踏板，上背部靠在滚垫上。',

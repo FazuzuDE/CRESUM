@@ -1,4 +1,11 @@
 export default {
+  'guide.seated-triceps-press.scope': 'বসে মেশিনে ট্রাইসেপস প্রেস',
+  'guide.seated-triceps-press.setup.0':
+    'সিট এমনভাবে ঠিক করুন যেন কনুই ভাঁজ করে হাতল ধরা যায়। পিঠ ঠেসে রাখুন ও পা মেঝেতে রাখুন।',
+  'guide.seated-triceps-press.movement.0':
+    'শ্বাস ছাড়তে ছাড়তে কনুই মসৃণভাবে সোজা করে হাতল নিচে চাপুন। শ্বাস নিতে নিতে নিয়ন্ত্রণ রেখে হাতল ফেরান।',
+  'guide.seated-triceps-press.mistakes.0':
+    'কাঁধ তুলবেন না, সামনে ঝুঁকবেন না এবং ওজন হঠাৎ পড়তে দেবেন না।',
   'guide.machine-seated-back-extension.scope': 'বসে পিঠ সোজা করা',
   'guide.machine-seated-back-extension.setup.0':
     'হালকা ওজন বেছে নিন, দুই পা প্ল্যাটফর্মে রাখুন এবং পিঠের ওপরের অংশ রোলারে ঠেকান।',

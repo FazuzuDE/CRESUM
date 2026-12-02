@@ -1,4 +1,12 @@
 export default {
+  'guide.seated-triceps-press.scope':
+    'Spinta per tricipiti da seduti alla macchina',
+  'guide.seated-triceps-press.setup.0':
+    'Regola il sedile per afferrare le maniglie a gomiti piegati, con la schiena sullo schienale e i piedi appoggiati a terra.',
+  'guide.seated-triceps-press.movement.0':
+    'Espira e spingi le maniglie verso il basso estendendo i gomiti senza scatti. Inspira mentre riporti le maniglie in alto con controllo.',
+  'guide.seated-triceps-press.mistakes.0':
+    'Non sollevare le spalle, non inclinarti in avanti e non lasciare cadere i pesi.',
   'guide.machine-seated-back-extension.scope':
     'Estensione della schiena da seduti',
   'guide.machine-seated-back-extension.setup.0':

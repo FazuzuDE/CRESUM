@@ -1,4 +1,11 @@
 export default {
+  'guide.seated-triceps-press.scope': 'กดไตรเซปส์ด้วยเครื่องแบบนั่ง',
+  'guide.seated-triceps-press.setup.0':
+    'ปรับเบาะให้จับมือจับได้โดยงอข้อศอก พิงหลังกับพนักและวางเท้าราบกับพื้น',
+  'guide.seated-triceps-press.movement.0':
+    'หายใจออกขณะเหยียดข้อศอกเพื่อกดมือจับลงอย่างนุ่มนวล หายใจเข้าและค่อย ๆ ผ่อนมือจับกลับ',
+  'guide.seated-triceps-press.mistakes.0':
+    'อย่ายกไหล่ โน้มตัวไปข้างหน้า หรือปล่อยให้แผ่นน้ำหนักตกกระแทก',
   'guide.machine-seated-back-extension.scope': 'เหยียดหลังในท่านั่งด้วยเครื่อง',
   'guide.machine-seated-back-extension.setup.0':
     'เลือกน้ำหนักเบา วางเท้าทั้งสองบนแผ่นรอง แล้วพิงหลังส่วนบนกับลูกกลิ้ง',

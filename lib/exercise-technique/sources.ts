@@ -1,4 +1,16 @@
 export const techniqueSources = {
+  'life-fitness-insignia-triceps-press': {
+    publisher: 'Life Fitness',
+    title: 'Insignia Series Triceps Press',
+    url: 'https://www.lifefitness.com/en-us/catalog/strength-training/selectorized/insignia-series-triceps-press',
+    checkedOn: '2026-12-02',
+  },
+  'life-fitness-triceps-press-demo': {
+    publisher: 'Life Fitness',
+    title: 'Life Fitness Signature Series Triceps Press Instructions',
+    url: 'https://www.youtube.com/watch?v=h7WU1pYdu98',
+    checkedOn: '2026-12-02',
+  },
   'bft-back-extension-demo': {
     publisher: 'BFT Fitness',
     title: 'Back Extension Machine Exercise Video',

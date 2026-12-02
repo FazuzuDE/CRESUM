@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'seated-triceps-press': [
+      'đẩy tay sau với máy',
+      'máy đẩy tay sau',
+      'dip ngồi trên máy',
+    ],
     'machine-seated-back-extension': [
       'duỗi lưng trên máy',
       'ngồi duỗi thắt lưng',
@@ -439,6 +444,7 @@ export default {
     ],
   },
   equipment: {
+    'seated-triceps-press-machine': ['đẩy tay sau với máy', 'máy đẩy tay sau'],
     'seated-back-extension-machine': [
       'máy duỗi thắt lưng',
       'thiết bị tập duỗi lưng',

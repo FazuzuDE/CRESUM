@@ -1,4 +1,11 @@
 export default {
+  'guide.seated-triceps-press.scope': 'Đẩy tay sau ngồi trên máy',
+  'guide.seated-triceps-press.setup.0':
+    'Chỉnh ghế để có thể nắm tay cầm khi khuỷu tay đang gập. Tựa lưng và đặt bàn chân chắc trên sàn.',
+  'guide.seated-triceps-press.movement.0':
+    'Thở ra khi duỗi khuỷu tay để đẩy hai tay cầm xuống đều. Hít vào và từ từ đưa tay cầm về vị trí đầu.',
+  'guide.seated-triceps-press.mistakes.0':
+    'Không nhún vai, nghiêng người về trước hay để chồng tạ rơi mạnh.',
   'guide.machine-seated-back-extension.scope': 'Duỗi lưng khi ngồi',
   'guide.machine-seated-back-extension.setup.0':
     'Chọn tạ nhẹ, đặt hai bàn chân lên bàn đạp và tựa phần lưng trên vào con lăn.',

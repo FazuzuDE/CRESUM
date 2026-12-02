@@ -1,5 +1,17 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'seated-triceps-press': {
+    scope: 'Presse à triceps assise',
+    setup: [
+      'Réglez le siège pour atteindre les poignées, coudes fléchis. Gardez le dos contre le dossier et les pieds à plat au sol.',
+    ],
+    movement: [
+      'Expirez en poussant les poignées vers le bas par extension des coudes, sans à-coup. Inspirez en revenant de façon contrôlée.',
+    ],
+    mistakes: [
+      'Ne haussez pas les épaules, ne vous penchez pas en avant et ne laissez pas retomber la charge.',
+    ],
+  },
   'machine-seated-back-extension': {
     scope: 'Extension du dos assis',
     setup: [

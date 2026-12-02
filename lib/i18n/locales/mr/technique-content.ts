@@ -1,4 +1,11 @@
 export default {
+  'guide.seated-triceps-press.scope': 'बसून मशीनवर ट्रायसेप्स प्रेस',
+  'guide.seated-triceps-press.setup.0':
+    'कोपरे वाकवून हँडल पकडता येतील अशी सीट समायोजित करा. पाठ आधाराला लावा आणि पाय जमिनीवर ठेवा.',
+  'guide.seated-triceps-press.movement.0':
+    'श्वास सोडताना कोपरे हळूच सरळ करून हँडल खाली दाबा. श्वास घेताना हँडल नियंत्रितपणे परत आणा.',
+  'guide.seated-triceps-press.mistakes.0':
+    'खांदे उचलू नका, पुढे झुकू नका आणि वजन अचानक पडू देऊ नका.',
   'guide.machine-seated-back-extension.scope': 'बसून पाठ सरळ करणे',
   'guide.machine-seated-back-extension.setup.0':
     'हलके वजन निवडा, दोन्ही पाय फळीवर ठेवा आणि पाठीचा वरचा भाग रोलरला टेकवा.',

@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'seated-triceps-press': ['坐姿三頭肌下壓', '三頭肌下壓機', '坐姿臂屈伸機'],
     'machine-seated-back-extension': [
       '坐姿背部伸展',
       '器械背伸',
@@ -236,6 +237,7 @@ export default {
     'lying-barbell-triceps-extension': ['躺姿槓鈴三頭伸展', '槓鈴碎顱者'],
   },
   equipment: {
+    'seated-triceps-press-machine': ['坐姿三頭肌下壓', '三頭肌下壓機'],
     'seated-back-extension-machine': ['背部伸展機', '腰背伸展訓練器'],
     'rotary-torso-machine': ['轉體訓練器', '坐姿軀幹旋轉機'],
     'abdominal-crunch-machine': ['捲腹機', '坐姿腹肌訓練器'],
