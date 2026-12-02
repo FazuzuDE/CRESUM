@@ -94,8 +94,15 @@ final class ImportTests: XCTestCase {
         XCTAssertNil(output[kCGImagePropertyIPTCDictionary])
         XCTAssertNil(reopened.jpeg.range(of: Data("2001:02:03 04:05:06".utf8)))
         XCTAssertNil(reopened.jpeg.range(of: Data("CRESUM_SYNTHETIC_XMP".utf8)))
-        let sanitized = try XCTUnwrap(CGImageSourceCreateWithData(reopened.jpeg as CFData, nil))
-        XCTAssertNil(CGImageSourceCreateThumbnailAtIndex(sanitized, 0, nil))
+        // Image I/O may synthesize a thumbnail even without an embedded one.
+        // Look in the encoded bytes for EXIF/JFXX containers and nested JPEGs.
+        for signature in ["Exif\0\0", "JFXX\0", "http://ns.adobe.com/xap/1.0/"] {
+            XCTAssertNil(reopened.jpeg.range(of: Data(signature.utf8)))
+        }
+        XCTAssertNil(reopened.jpeg.dropFirst(2).range(of: Data([0xff, 0xd8])))
+        if let jfif = reopened.jpeg.range(of: Data("JFIF\0".utf8)) {
+            XCTAssertEqual(Array(reopened.jpeg.dropFirst(jfif.upperBound + 7).prefix(2)), [0, 0])
+        }
         XCTAssertNil(reopened.jpeg.range(of: Data("CRESUM_SYNTHETIC_AUTHOR".utf8)))
         XCTAssertNil(reopened.jpeg.range(of: Data("CRESUM_SYNTHETIC_CAPTION".utf8)))
         let stored = try Data(contentsOf: record(id))

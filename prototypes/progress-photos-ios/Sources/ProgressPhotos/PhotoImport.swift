@@ -60,6 +60,36 @@ enum PhotoImport {
         ] as CFDictionary)
         guard CGImageDestinationFinalize(output) else { throw DiaryError.invalidPhoto }
         guard data.length <= maxJPEG else { throw DiaryError.tooLarge }
-        return data as Data
+        return try sanitizedHeader(of: data as Data)
+    }
+
+    // Work only on Image I/O's freshly encoded, single-image JPEG. Retain its
+    // pixel data and colour profile. Drop optional metadata and thumbnail carriers.
+    private static func sanitizedHeader(of jpeg: Data) throws -> Data {
+        guard jpeg.starts(with: [0xff, 0xd8]) else { throw DiaryError.invalidPhoto }
+        var result = Data(jpeg.prefix(2))
+        var offset = 2
+        while offset + 4 <= jpeg.count {
+            guard jpeg[offset] == 0xff else { throw DiaryError.invalidPhoto }
+            let marker = jpeg[offset + 1]
+            let length = Int(jpeg[offset + 2]) * 256 + Int(jpeg[offset + 3])
+            let end = offset + 2 + length
+            guard length >= 2, end <= jpeg.count else { throw DiaryError.invalidPhoto }
+            if marker == 0xda { // Start of scan in the encoder's baseline JPEG.
+                result.append(jpeg[offset...])
+                return result
+            }
+            let payload = jpeg[(offset + 4)..<end]
+            let isApplicationMarker = (0xe0...0xef).contains(marker)
+            let isICC = marker == 0xe2 && payload.starts(with: "ICC_PROFILE\0".utf8)
+            let isAdobeColor = marker == 0xee && payload.count == 12 && payload.starts(with: "Adobe".utf8)
+            let isEmptyJFIF = marker == 0xe0 && payload.count == 14 &&
+                payload.starts(with: "JFIF\0".utf8) && payload.suffix(2).elementsEqual([0, 0])
+            if (!isApplicationMarker && marker != 0xfe) || isICC || isAdobeColor || isEmptyJFIF {
+                result.append(jpeg[offset..<end])
+            }
+            offset = end
+        }
+        throw DiaryError.invalidPhoto
     }
 }
