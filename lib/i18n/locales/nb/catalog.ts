@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-ski-erg': 'Stående SkiErg',
+  'catalog.equipment.ski-erg-machine': 'stakemaskin',
   'catalog.exercise.recumbent-bike': 'Sittesykkel med ryggstøtte',
   'catalog.equipment.recumbent-bike-machine': 'Sittesykkel med ryggstøtte',
   'catalog.exercise.seated-triceps-press': 'Sittende tricepspress i apparat',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-ski-erg': 'SkiErg debout',
+  'catalog.equipment.ski-erg-machine': 'ergomètre de ski',
   'catalog.exercise.recumbent-bike': 'Vélo d’appartement semi-allongé',
   'catalog.equipment.recumbent-bike-machine': 'Vélo d’appartement semi-allongé',
   'catalog.exercise.seated-triceps-press': 'Presse à triceps assise',

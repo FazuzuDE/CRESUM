@@ -1,4 +1,13 @@
 export default {
+  'guide.standing-ski-erg.scope': 'SkiErg in piedi',
+  'guide.standing-ski-erg.setup.0':
+    'Mettiti di fronte alla macchina con i piedi alla larghezza delle anche e le ginocchia morbide. Tieni entrambe le impugnature poco sopra gli occhi.',
+  'guide.standing-ski-erg.movement.0':
+    'Piegati dalle anche e tira insieme le impugnature fino ai lati delle cosce. Raddrizzati mentre risalgono.',
+  'guide.standing-ski-erg.checks.0':
+    'Controlla il ritorno e mantieni entrambi i piedi appoggiati.',
+  'guide.standing-ski-erg.mistakes.0':
+    'Non fare uno squat profondo e non lasciare che i cavi scattino indietro.',
   'guide.recumbent-bike.scope': 'Cyclette reclinata',
   'guide.recumbent-bike.setup.0':
     'Blocca il sedile in modo che il ginocchio resti leggermente piegato quando il pedale è più lontano. Appoggia la schiena e allaccia le cinghie.',

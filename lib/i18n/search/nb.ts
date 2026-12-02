@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-ski-erg': [
+      'stakemaskin',
+      'skiergometer',
+      'ski erg',
+      'dobbelttak på stakemaskin',
+    ],
     'recumbent-bike': [
       'liggende ergometersykkel',
       'sittende ergometersykkel',
@@ -461,6 +467,7 @@ export default {
     ],
   },
   equipment: {
+    'ski-erg-machine': ['skiergometer', 'ski erg'],
     'recumbent-bike-machine': [
       'liggende ergometersykkel',
       'sittende ergometersykkel',

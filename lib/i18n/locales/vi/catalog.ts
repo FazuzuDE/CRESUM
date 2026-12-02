@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-ski-erg': 'SkiErg đứng',
+  'catalog.equipment.ski-erg-machine': 'máy trượt tuyết',
   'catalog.exercise.recumbent-bike': 'Xe đạp tập có tựa lưng',
   'catalog.equipment.recumbent-bike-machine': 'Xe đạp tập có tựa lưng',
   'catalog.exercise.seated-triceps-press': 'Đẩy tay sau ngồi trên máy',

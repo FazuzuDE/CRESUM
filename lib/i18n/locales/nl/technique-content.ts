@@ -1,4 +1,13 @@
 export default {
+  'guide.standing-ski-erg.scope': 'Staande SkiErg',
+  'guide.standing-ski-erg.setup.0':
+    'Ga voor het apparaat staan met je voeten op heupbreedte en je knieën licht gebogen. Houd beide grepen net boven ooghoogte.',
+  'guide.standing-ski-erg.movement.0':
+    'Buig vanuit je heupen en trek beide grepen tegelijk langs je bovenbenen omlaag. Kom weer rechtop terwijl de grepen omhooggaan.',
+  'guide.standing-ski-erg.checks.0':
+    'Laat de grepen beheerst terugkomen en houd beide voeten op de grond.',
+  'guide.standing-ski-erg.mistakes.0':
+    'Maak geen diepe squat en laat de koorden niet terugschieten.',
   'guide.recumbent-bike.scope': 'Liggende hometrainer met rugleuning',
   'guide.recumbent-bike.setup.0':
     'Zet het zitje vast met de knie licht gebogen als het pedaal het verst weg staat. Steun met je rug tegen de leuning en maak de pedaalriempjes vast.',

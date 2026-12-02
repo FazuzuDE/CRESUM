@@ -1,4 +1,13 @@
 export default {
+  'guide.standing-ski-erg.scope': 'SkiErg seisten',
+  'guide.standing-ski-erg.setup.0':
+    'Seiso laitetta kohti jalat lantion leveydellä ja polvet hieman koukussa. Pidä kahvat juuri silmien tason yläpuolella.',
+  'guide.standing-ski-erg.movement.0':
+    'Taivuta lonkista ja vedä molemmat kahvat yhtä aikaa reisien sivuille. Suorista vartalo kahvojen noustessa.',
+  'guide.standing-ski-erg.checks.0':
+    'Palauta kahvat hallitusti ja pidä molemmat jalat alustalla.',
+  'guide.standing-ski-erg.mistakes.0':
+    'Älä tee syvää kyykkyä äläkä päästä naruja kelautumaan äkisti.',
   'guide.recumbent-bike.scope': 'Selkänojallinen kuntopyörä',
   'guide.recumbent-bike.setup.0':
     'Lukitse istuin niin, että polvi jää hieman koukkuun polkimen ollessa kauimpana. Nojaa selkänojaan ja kiinnitä poljinhihnat.',

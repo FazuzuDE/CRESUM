@@ -1,4 +1,13 @@
 export default {
+  'guide.standing-ski-erg.scope': 'SkiErg em pé',
+  'guide.standing-ski-erg.setup.0':
+    'Fique de frente para a máquina, com os pés na largura do quadril e joelhos levemente flexionados. Segure as duas alças pouco acima dos olhos.',
+  'guide.standing-ski-erg.movement.0':
+    'Incline-se pelo quadril e puxe as alças juntas até as laterais das coxas. Volte à posição ereta quando as alças subirem.',
+  'guide.standing-ski-erg.checks.0':
+    'Controle a volta e mantenha os dois pés apoiados.',
+  'guide.standing-ski-erg.mistakes.0':
+    'Não transforme a puxada em um agachamento profundo nem solte os cabos de uma vez.',
   'guide.recumbent-bike.scope': 'Bicicleta ergométrica horizontal',
   'guide.recumbent-bike.setup.0':
     'Trave o banco de modo que o joelho fique levemente dobrado quando o pedal estiver mais longe. Apoie as costas e prenda as tiras dos pedais.',

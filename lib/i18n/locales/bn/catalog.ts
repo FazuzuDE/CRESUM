@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-ski-erg': 'দাঁড়িয়ে স্কি আর্গ',
+  'catalog.equipment.ski-erg-machine': 'স্কি আর্গোমিটার',
   'catalog.exercise.recumbent-bike': 'পিঠের ঠেসযুক্ত স্থির ব্যায়ামের সাইকেল',
   'catalog.equipment.recumbent-bike-machine':
     'পিঠের ঠেসযুক্ত স্থির ব্যায়ামের সাইকেল',

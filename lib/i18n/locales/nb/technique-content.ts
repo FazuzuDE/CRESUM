@@ -1,4 +1,13 @@
 export default {
+  'guide.standing-ski-erg.scope': 'Stående SkiErg',
+  'guide.standing-ski-erg.setup.0':
+    'Stå vendt mot apparatet med føttene i hoftebredde og lett bøyde knær. Hold begge håndtakene like over øyehøyde.',
+  'guide.standing-ski-erg.movement.0':
+    'Bøy i hoftene og trekk håndtakene samtidig ned langs lårene. Rett deg opp når håndtakene går opp igjen.',
+  'guide.standing-ski-erg.checks.0':
+    'Kontroller returen og hold begge føttene i gulvet.',
+  'guide.standing-ski-erg.mistakes.0':
+    'Ikke gjør en dyp knebøy, og ikke la snorene smelle tilbake.',
   'guide.recumbent-bike.scope': 'Sittesykkel med ryggstøtte',
   'guide.recumbent-bike.setup.0':
     'Lås setet slik at kneet er lett bøyd når pedalen er lengst unna. Len ryggen mot støtten og fest pedalstroppene.',

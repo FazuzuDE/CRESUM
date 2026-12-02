@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-ski-erg': '站姿滑雪機',
+  'catalog.equipment.ski-erg-machine': '滑雪測功儀',
   'catalog.exercise.recumbent-bike': '臥式健身車',
   'catalog.equipment.recumbent-bike-machine': '臥式健身車',
   'catalog.exercise.seated-triceps-press': '坐姿器械三頭肌下壓',

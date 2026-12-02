@@ -1,0 +1,82 @@
+{
+  "male": {
+    "start": {
+      "model": "male",
+      "phase": "start",
+      "artworkRevision": "ski-erg-machine-v-frame-r1",
+      "placementRevision": "ski-erg-v-frame-wordmark-r1",
+      "sourceSha256": "eacee29c100020378105c8d66ad987a57eb4a4babe043b22b28ed46c26596454",
+      "diptychSha256": "17ca9b7104b30f2e74b5c847faf0b87a49434be0917ed908fafe7b0cb8065b26",
+      "matrixNormalized": [
+        8.99431e-5, -0.0008557514, 0.0008557514, 8.99431e-5, 0.6065461615,
+        0.4067940601
+      ],
+      "allowedOffsets": {
+        "x": [-0.006, 0.006],
+        "y": [-0.008, 0.008]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "dark-near-upright",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "male",
+      "phase": "finish",
+      "artworkRevision": "ski-erg-machine-v-frame-r1",
+      "placementRevision": "ski-erg-v-frame-wordmark-r1",
+      "sourceSha256": "eacee29c100020378105c8d66ad987a57eb4a4babe043b22b28ed46c26596454",
+      "diptychSha256": "17ca9b7104b30f2e74b5c847faf0b87a49434be0917ed908fafe7b0cb8065b26",
+      "matrixNormalized": [
+        8.99431e-5, -0.0008557514, 0.0008557514, 8.99431e-5, 0.6065461615,
+        0.4067940601
+      ],
+      "allowedOffsets": {
+        "x": [-0.006, 0.006],
+        "y": [-0.008, 0.008]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "dark-near-upright",
+      "builtinWordmark": "cresum"
+    }
+  },
+  "female": {
+    "start": {
+      "model": "female",
+      "phase": "start",
+      "artworkRevision": "ski-erg-machine-v-frame-r1",
+      "placementRevision": "ski-erg-v-frame-wordmark-r1",
+      "sourceSha256": "eacee29c100020378105c8d66ad987a57eb4a4babe043b22b28ed46c26596454",
+      "diptychSha256": "17ca9b7104b30f2e74b5c847faf0b87a49434be0917ed908fafe7b0cb8065b26",
+      "matrixNormalized": [
+        8.99431e-5, -0.0008557514, 0.0008557514, 8.99431e-5, 0.6065461615,
+        0.4067940601
+      ],
+      "allowedOffsets": {
+        "x": [-0.006, 0.006],
+        "y": [-0.008, 0.008]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "dark-near-upright",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "female",
+      "phase": "finish",
+      "artworkRevision": "ski-erg-machine-v-frame-r1",
+      "placementRevision": "ski-erg-v-frame-wordmark-r1",
+      "sourceSha256": "eacee29c100020378105c8d66ad987a57eb4a4babe043b22b28ed46c26596454",
+      "diptychSha256": "17ca9b7104b30f2e74b5c847faf0b87a49434be0917ed908fafe7b0cb8065b26",
+      "matrixNormalized": [
+        8.99431e-5, -0.0008557514, 0.0008557514, 8.99431e-5, 0.6065461615,
+        0.4067940601
+      ],
+      "allowedOffsets": {
+        "x": [-0.006, 0.006],
+        "y": [-0.008, 0.008]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "dark-near-upright",
+      "builtinWordmark": "cresum"
+    }
+  }
+}

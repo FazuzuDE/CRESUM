@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-ski-erg': 'SkiErg seisten',
+  'catalog.equipment.ski-erg-machine': 'hiihtoergometri',
   'catalog.exercise.recumbent-bike': 'Selkänojallinen kuntopyörä',
   'catalog.equipment.recumbent-bike-machine': 'Selkänojallinen kuntopyörä',
   'catalog.exercise.seated-triceps-press':

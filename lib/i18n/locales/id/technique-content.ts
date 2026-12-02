@@ -1,4 +1,13 @@
 export default {
+  'guide.standing-ski-erg.scope': 'SkiErg berdiri',
+  'guide.standing-ski-erg.setup.0':
+    'Berdiri menghadap alat dengan kaki selebar pinggul dan lutut sedikit menekuk. Pegang kedua pegangan sedikit di atas mata.',
+  'guide.standing-ski-erg.movement.0':
+    'Tekuk dari pinggul dan tarik kedua pegangan bersamaan ke sisi paha. Tegakkan badan saat pegangan naik kembali.',
+  'guide.standing-ski-erg.checks.0':
+    'Kendalikan gerakan kembali dan jaga kedua kaki tetap menapak.',
+  'guide.standing-ski-erg.mistakes.0':
+    'Jangan jongkok terlalu dalam atau membiarkan tali tersentak kembali.',
   'guide.recumbent-bike.scope': 'Sepeda statis dengan sandaran',
   'guide.recumbent-bike.setup.0':
     'Kunci posisi kursi agar lutut masih sedikit tertekuk saat pedal berada paling jauh. Sandarkan punggung dan kencangkan tali pedal.',

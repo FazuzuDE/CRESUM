@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-ski-erg': 'Лыжный тренажёр SkiErg стоя',
+  'catalog.equipment.ski-erg-machine': 'лыжный тренажер',
   'catalog.exercise.recumbent-bike': 'Горизонтальный велотренажёр',
   'catalog.equipment.recumbent-bike-machine': 'Горизонтальный велотренажёр',
   'catalog.exercise.seated-triceps-press': 'Жим на трицепс сидя в тренажёре',

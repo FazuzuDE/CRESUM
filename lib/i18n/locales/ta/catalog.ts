@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-ski-erg': 'நின்று செய்யும் ஸ்கீ எர்க்',
+  'catalog.equipment.ski-erg-machine': 'ஸ்கீ எர்கோமீட்டர்',
   'catalog.exercise.recumbent-bike':
     'முதுகுத் தாங்கியுடன் கூடிய நிலையான உடற்பயிற்சி மிதிவண்டி',
   'catalog.equipment.recumbent-bike-machine':

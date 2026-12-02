@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-ski-erg': [
+      '滑雪測功儀',
+      '滑雪訓練機',
+      '雙杖滑雪機',
+      '滑雪機雙臂下拉',
+    ],
     'recumbent-bike': [
       '臥式健身腳踏車',
       '有靠背的健身車',
@@ -243,6 +249,7 @@ export default {
     'lying-barbell-triceps-extension': ['躺姿槓鈴三頭伸展', '槓鈴碎顱者'],
   },
   equipment: {
+    'ski-erg-machine': ['滑雪訓練機', '雙杖滑雪機'],
     'recumbent-bike-machine': ['臥式健身腳踏車', '有靠背的健身車'],
     'seated-triceps-press-machine': ['坐姿三頭肌下壓', '三頭肌下壓機'],
     'seated-back-extension-machine': ['背部伸展機', '腰背伸展訓練器'],

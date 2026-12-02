@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'standing-ski-erg': [
+      'máy trượt tuyết',
+      'máy SkiErg',
+      'ski erg',
+      'kéo SkiErg bằng hai tay',
+    ],
     'recumbent-bike': [
       'xe đạp tập nằm ngang',
       'xe đạp tập dạng ngả lưng',
@@ -449,6 +455,7 @@ export default {
     ],
   },
   equipment: {
+    'ski-erg-machine': ['máy SkiErg', 'ski erg'],
     'recumbent-bike-machine': [
       'xe đạp tập nằm ngang',
       'xe đạp tập dạng ngả lưng',

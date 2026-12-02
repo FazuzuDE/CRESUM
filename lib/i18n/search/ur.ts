@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-ski-erg': [
+      'اسکی ارگومیٹر',
+      'اسکی مشین',
+      'سکی ارگ',
+      'دونوں ہاتھوں سے اسکی کھینچنا',
+    ],
     'recumbent-bike': [
       'ریکمبنٹ بائیک',
       'ٹیک والی ورزش سائیکل',
@@ -513,6 +519,7 @@ export default {
     ],
   },
   equipment: {
+    'ski-erg-machine': ['اسکی مشین', 'سکی ارگ'],
     'recumbent-bike-machine': ['ریکمبنٹ بائیک', 'ٹیک والی ورزش سائیکل'],
     'seated-triceps-press-machine': [
       'سیٹڈ ٹرائی سیپس پریس',

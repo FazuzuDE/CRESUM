@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-ski-erg': [
+      'kayak ergometresi',
+      'kayak makinesi',
+      'ski erg',
+      'SkiErg çift kol çekişi',
+    ],
     'recumbent-bike': [
       'yatay egzersiz bisikleti',
       'sırt destekli kondisyon bisikleti',
@@ -286,6 +292,7 @@ export default {
     'lying-barbell-triceps-extension': ['alna triceps', 'yatarak French press'],
   },
   equipment: {
+    'ski-erg-machine': ['kayak makinesi', 'ski erg'],
     'recumbent-bike-machine': [
       'yatay egzersiz bisikleti',
       'sırt destekli kondisyon bisikleti',

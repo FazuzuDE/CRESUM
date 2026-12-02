@@ -1,4 +1,13 @@
 export default {
+  'guide.standing-ski-erg.scope': 'Ayakta SkiErg',
+  'guide.standing-ski-erg.setup.0':
+    'Ayakların kalça genişliğinde, dizlerin hafif bükülü olacak şekilde makineye dön. İki tutacağı göz hizasının biraz üzerinde tut.',
+  'guide.standing-ski-erg.movement.0':
+    'Kalçadan öne eğil ve iki tutacağı aynı anda uyluklarının yanına çek. Tutacaklar yükselirken doğrul.',
+  'guide.standing-ski-erg.checks.0':
+    'Dönüşü kontrol et ve iki ayağını yerde tut.',
+  'guide.standing-ski-erg.mistakes.0':
+    'Derin çömelme yapma ve iplerin hızla geri kaçmasına izin verme.',
   'guide.recumbent-bike.scope': 'Yatay kondisyon bisikleti',
   'guide.recumbent-bike.setup.0':
     'Pedal en uzaktayken dizin hafif bükülü kalacak biçimde koltuğu kilitle. Sırtını dayayıp pedal kayışlarını bağla.',

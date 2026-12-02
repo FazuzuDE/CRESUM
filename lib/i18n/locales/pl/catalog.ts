@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.standing-ski-erg': 'SkiErg w pozycji stojącej',
+  'catalog.equipment.ski-erg-machine': 'ergometr narciarski',
   'catalog.exercise.recumbent-bike': 'Poziomy rower stacjonarny',
   'catalog.equipment.recumbent-bike-machine': 'Poziomy rower stacjonarny',
   'catalog.exercise.seated-triceps-press':
