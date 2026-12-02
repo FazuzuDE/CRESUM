@@ -554,6 +554,8 @@ OS backup exclusions, encryption/access protection, metadata stripping and
 retention before implementation. No automatic cloud upload, sharing or
 inclusion in coach reports. Test permissions, interrupted imports, storage
 limits, reset, deletion and backup policy. No image vendor selected.
+The [engineering specification](PRIVATE_PROGRESS_PHOTOS.md) defines the
+native storage boundary and the device evidence required before exposure.
 
 ### P3 — Voice set entry
 
