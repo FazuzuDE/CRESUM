@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'recumbent-bike': [
+      'bicicleta estática horizontal',
+      'bicicleta de exercício com encosto',
+      'pedalar na bicicleta reclinada',
+    ],
     'seated-triceps-press': [
       'press de tríceps na máquina',
       'fundos sentados na máquina',
@@ -331,6 +336,10 @@ export default {
     ],
   },
   equipment: {
+    'recumbent-bike-machine': [
+      'bicicleta estática horizontal',
+      'bicicleta de exercício com encosto',
+    ],
     'seated-triceps-press-machine': [
       'press de tríceps na máquina',
       'fundos sentados na máquina',

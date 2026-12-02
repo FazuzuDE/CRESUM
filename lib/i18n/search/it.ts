@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'recumbent-bike': [
+      'cyclette orizzontale',
+      'bicicletta da camera con schienale',
+      'pedalata su cyclette reclinata',
+    ],
     'seated-triceps-press': [
       'press per tricipiti da seduti',
       'spinte per tricipiti alla macchina',
@@ -271,6 +276,10 @@ export default {
     ],
   },
   equipment: {
+    'recumbent-bike-machine': [
+      'cyclette orizzontale',
+      'bicicletta da camera con schienale',
+    ],
     'seated-triceps-press-machine': [
       'press per tricipiti da seduti',
       'spinte per tricipiti alla macchina',

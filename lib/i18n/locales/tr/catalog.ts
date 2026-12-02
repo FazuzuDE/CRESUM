@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.recumbent-bike': 'Yatay kondisyon bisikleti',
+  'catalog.equipment.recumbent-bike-machine': 'Yatay kondisyon bisikleti',
   'catalog.exercise.seated-triceps-press': 'Oturarak makinede triseps press',
   'catalog.equipment.seated-triceps-press-machine':
     'Oturarak triseps press makinesi',

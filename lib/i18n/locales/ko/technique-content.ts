@@ -1,4 +1,13 @@
 export default {
+  'guide.recumbent-bike.scope': '좌식 실내 자전거',
+  'guide.recumbent-bike.setup.0':
+    '페달이 가장 멀 때 무릎이 약간 굽혀지도록 좌석을 고정하세요. 등받이에 등을 대고 페달 끈을 채우세요.',
+  'guide.recumbent-bike.movement.0':
+    '낮은 저항에서 시작해 페달을 부드럽고 일정하게 돌리세요.',
+  'guide.recumbent-bike.checks.0':
+    '등은 등받이에 대고 골반은 움직이지 않게 하세요.',
+  'guide.recumbent-bike.mistakes.0':
+    '무릎을 완전히 펴거나 페달을 밟으면서 좌석을 조절하지 마세요. 내리기 전에 페달을 멈추세요.',
   'guide.seated-triceps-press.scope': '시티드 머신 트라이셉스 프레스',
   'guide.seated-triceps-press.setup.0':
     '팔꿈치를 굽혀 손잡이를 잡을 수 있도록 좌석을 조절하세요. 등은 등받이에 대고 발바닥은 바닥에 붙이세요.',

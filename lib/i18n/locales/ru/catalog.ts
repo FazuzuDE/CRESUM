@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.recumbent-bike': 'Горизонтальный велотренажёр',
+  'catalog.equipment.recumbent-bike-machine': 'Горизонтальный велотренажёр',
   'catalog.exercise.seated-triceps-press': 'Жим на трицепс сидя в тренажёре',
   'catalog.equipment.seated-triceps-press-machine':
     'Тренажёр для жима на трицепс сидя',

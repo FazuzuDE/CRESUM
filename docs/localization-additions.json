@@ -4012,6 +4012,126 @@
     "reason": "Original professional-source title or publisher."
   },
   {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 201,
+    "text": "Recumbent Stationary Bike",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'recumbent-bike'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 203,
+    "text": "Lock the seat with a slight knee bend at the farthest pedal position. Support your back and fasten the pedal straps.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'recumbent-bike'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 205,
+    "text": "Start with light resistance and pedal smoothly and evenly.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'recumbent-bike'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 206,
+    "text": "Keep your back against the pad and your pelvis still.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'recumbent-bike'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 208,
+    "text": "Do not lock your knees or adjust the seat while pedaling. Stop pedaling before getting off.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'recumbent-bike'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 211,
+    "text": "life-fitness-atmos-recumbent-setup",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'recumbent-bike'",
+    "kind": "internal",
+    "reason": "Stable exercise, equipment, artwork or source identifier."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 212,
+    "text": "life-fitness-atmos-recumbent-demo",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'recumbent-bike'",
+    "kind": "internal",
+    "reason": "Stable exercise, equipment, artwork or source identifier."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 3,
+    "text": "Life Fitness",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'life-fitness-atmos-recumbent-setup'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original professional-source title or publisher."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 4,
+    "text": "How to Adjust the Seat on Your Life Fitness Atmos Recumbent Bike",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'life-fitness-atmos-recumbent-setup'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original professional-source title or publisher."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 9,
+    "text": "Life Fitness",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'life-fitness-atmos-recumbent-demo'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original professional-source title or publisher."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 10,
+    "text": "Life Fitness Atmos Recumbent Bike",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'life-fitness-atmos-recumbent-demo'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original professional-source title or publisher."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 745,
+    "text": "Recumbent Stationary Bike",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 749,
+    "text": "recumbent-bike-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable exercise, equipment, artwork or source identifier."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 43,
+    "text": "Recumbent Exercise Bike",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 61,
+    "text": "recumbent-bike-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/ReturnStatement/IfStatement/Block",
+    "kind": "internal",
+    "reason": "Stable exercise, equipment, artwork or source identifier."
+  },
+  {
     "file": "lib/rest-display-native.android.ts",
     "line": 11,
     "text": "CresumRestDisplay",

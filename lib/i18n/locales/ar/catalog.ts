@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.recumbent-bike': 'دراجة التمرين الأفقية',
+  'catalog.equipment.recumbent-bike-machine': 'دراجة التمرين الأفقية',
   'catalog.exercise.seated-triceps-press':
     'ضغط العضلة ثلاثية الرؤوس على الجهاز جلوسًا',
   'catalog.equipment.seated-triceps-press-machine': 'جهاز ضغط الترايسبس جلوسًا',

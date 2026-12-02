@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'recumbent-bike': [
+      'sepeda recumbent',
+      'bersepeda dengan sandaran',
+      'sepeda statis model rebah',
+    ],
     'seated-triceps-press': [
       'triceps press duduk',
       'mesin press trisep',
@@ -319,6 +324,7 @@ export default {
     ],
   },
   equipment: {
+    'recumbent-bike-machine': ['sepeda recumbent', 'bersepeda dengan sandaran'],
     'seated-triceps-press-machine': [
       'triceps press duduk',
       'mesin press trisep',

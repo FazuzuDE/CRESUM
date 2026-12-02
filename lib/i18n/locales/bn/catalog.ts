@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.recumbent-bike': 'পিঠের ঠেসযুক্ত স্থির ব্যায়ামের সাইকেল',
+  'catalog.equipment.recumbent-bike-machine':
+    'পিঠের ঠেসযুক্ত স্থির ব্যায়ামের সাইকেল',
   'catalog.exercise.seated-triceps-press': 'বসে মেশিনে ট্রাইসেপস প্রেস',
   'catalog.equipment.seated-triceps-press-machine': 'বসে ট্রাইসেপস প্রেসের মেশিন',
   'catalog.exercise.machine-seated-back-extension': 'বসে পিঠ সোজা করা',

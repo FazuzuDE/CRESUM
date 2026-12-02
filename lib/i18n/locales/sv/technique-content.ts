@@ -1,4 +1,13 @@
 export default {
+  'guide.recumbent-bike.scope': 'Motionscykel med ryggstöd',
+  'guide.recumbent-bike.setup.0':
+    'Lås sitsen så att knäet är lätt böjt när pedalen är längst bort. Luta ryggen mot stödet och spänn pedalremmarna.',
+  'guide.recumbent-bike.movement.0':
+    'Börja med lågt motstånd och trampa mjukt och jämnt.',
+  'guide.recumbent-bike.checks.0':
+    'Håll ryggen mot stödet och bäckenet stilla.',
+  'guide.recumbent-bike.mistakes.0':
+    'Lås inte knäna och justera inte sitsen medan du trampar. Stanna innan du kliver av.',
   'guide.seated-triceps-press.scope': 'Sittande tricepspress i maskin',
   'guide.seated-triceps-press.setup.0':
     'Ställ in sitsen så att du når handtagen med böjda armbågar. Håll ryggen mot ryggstödet och fötterna plant i golvet.',

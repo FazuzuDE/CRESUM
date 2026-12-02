@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.recumbent-bike': 'Bicicleta ergométrica horizontal',
+  'catalog.equipment.recumbent-bike-machine':
+    'Bicicleta ergométrica horizontal',
   'catalog.exercise.seated-triceps-press':
     'Press de tríceps sentado na máquina',
   'catalog.equipment.seated-triceps-press-machine':

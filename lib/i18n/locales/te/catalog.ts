@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.recumbent-bike': 'వీపు ఆధారమున్న స్థిర వ్యాయామ సైకిల్',
+  'catalog.equipment.recumbent-bike-machine': 'వీపు ఆధారమున్న స్థిర వ్యాయామ సైకిల్',
   'catalog.exercise.seated-triceps-press': 'కూర్చుని చేసే ట్రైసెప్స్ మెషిన్ ప్రెస్',
   'catalog.equipment.seated-triceps-press-machine': 'కూర్చుని చేసే ట్రైసెప్స్ ప్రెస్ యంత్రం',
   'catalog.exercise.machine-seated-back-extension': 'కూర్చుని వీపును నిటారుగా చేయడం',

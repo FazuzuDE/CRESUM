@@ -1,4 +1,13 @@
 export default {
+  'guide.recumbent-bike.scope': 'Sepeda statis dengan sandaran',
+  'guide.recumbent-bike.setup.0':
+    'Kunci posisi kursi agar lutut masih sedikit tertekuk saat pedal berada paling jauh. Sandarkan punggung dan kencangkan tali pedal.',
+  'guide.recumbent-bike.movement.0':
+    'Mulai dengan hambatan ringan dan kayuh dengan halus serta teratur.',
+  'guide.recumbent-bike.checks.0':
+    'Jaga punggung tetap bersandar dan panggul tidak bergeser.',
+  'guide.recumbent-bike.mistakes.0':
+    'Jangan mengunci lutut atau menggeser kursi saat mengayuh. Berhenti mengayuh sebelum turun.',
   'guide.seated-triceps-press.scope': 'Triceps press duduk dengan mesin',
   'guide.seated-triceps-press.setup.0':
     'Atur tempat duduk agar pegangan dapat diraih dengan siku tertekuk. Sandarkan punggung dan letakkan telapak kaki di lantai.',

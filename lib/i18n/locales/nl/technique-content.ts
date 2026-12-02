@@ -1,4 +1,13 @@
 export default {
+  'guide.recumbent-bike.scope': 'Liggende hometrainer met rugleuning',
+  'guide.recumbent-bike.setup.0':
+    'Zet het zitje vast met de knie licht gebogen als het pedaal het verst weg staat. Steun met je rug tegen de leuning en maak de pedaalriempjes vast.',
+  'guide.recumbent-bike.movement.0':
+    'Begin met weinig weerstand en trap soepel en gelijkmatig.',
+  'guide.recumbent-bike.checks.0':
+    'Houd je rug tegen de leuning en je bekken stil.',
+  'guide.recumbent-bike.mistakes.0':
+    'Strek je knieën niet volledig en verstel het zitje niet tijdens het trappen. Stop voordat je afstapt.',
   'guide.seated-triceps-press.scope': 'Zittende tricepspress op een toestel',
   'guide.seated-triceps-press.setup.0':
     'Stel de zitting zo af dat je de handgrepen met gebogen ellebogen bereikt. Houd je rug tegen de leuning en je voeten plat op de vloer.',

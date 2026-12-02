@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'recumbent-bike': [
+      'ležatý rotoped',
+      'recumbent rotoped',
+      'jízda na horizontálním rotopedu',
+    ],
     'seated-triceps-press': [
       'tlak na triceps vsedě',
       'tricepsový tlak na stroji',
@@ -328,6 +333,7 @@ export default {
     ],
   },
   equipment: {
+    'recumbent-bike-machine': ['ležatý rotoped', 'recumbent rotoped'],
     'seated-triceps-press-machine': [
       'tlak na triceps vsedě',
       'tricepsový tlak na stroji',

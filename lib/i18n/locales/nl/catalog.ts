@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.recumbent-bike': 'Liggende hometrainer met rugleuning',
+  'catalog.equipment.recumbent-bike-machine':
+    'Liggende hometrainer met rugleuning',
   'catalog.exercise.seated-triceps-press':
     'Zittende tricepspress op een toestel',
   'catalog.equipment.seated-triceps-press-machine':

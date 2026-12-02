@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'recumbent-bike': [
+      'yatay egzersiz bisikleti',
+      'sırt destekli kondisyon bisikleti',
+      'yatay bisiklette pedal çevirme',
+    ],
     'seated-triceps-press': [
       'oturarak triceps press',
       'triseps pres makinesi',
@@ -281,6 +286,10 @@ export default {
     'lying-barbell-triceps-extension': ['alna triceps', 'yatarak French press'],
   },
   equipment: {
+    'recumbent-bike-machine': [
+      'yatay egzersiz bisikleti',
+      'sırt destekli kondisyon bisikleti',
+    ],
     'seated-triceps-press-machine': [
       'oturarak triceps press',
       'triseps pres makinesi',

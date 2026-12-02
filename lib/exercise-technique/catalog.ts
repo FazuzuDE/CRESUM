@@ -196,6 +196,22 @@ export const techniqueCatalog = {
     mistakes: ['Do not jerk, pull with your arms or force the range.'],
     sources: ['technogym-selection-rotary-torso', 'woodside-rotary-torso-demo'],
   },
+  'recumbent-bike': {
+    revision: 1,
+    scope: 'Recumbent Stationary Bike',
+    setup: [
+      'Lock the seat with a slight knee bend at the farthest pedal position. Support your back and fasten the pedal straps.',
+    ],
+    movement: ['Start with light resistance and pedal smoothly and evenly.'],
+    checks: ['Keep your back against the pad and your pelvis still.'],
+    mistakes: [
+      'Do not lock your knees or adjust the seat while pedaling. Stop pedaling before getting off.',
+    ],
+    sources: [
+      'life-fitness-atmos-recumbent-setup',
+      'life-fitness-atmos-recumbent-demo',
+    ],
+  },
   'seated-triceps-press': {
     revision: 1,
     scope: 'Seated Machine Triceps Press',

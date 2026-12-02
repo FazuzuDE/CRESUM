@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'recumbent-bike': [
+      'liggende ergometersykkel',
+      'sittende ergometersykkel',
+      'trimsykkel med ryggstøtte',
+      'liggeergometer',
+    ],
     'seated-triceps-press': [
       'tricepspress i maskin',
       'sittende tricepspress',
@@ -455,6 +461,10 @@ export default {
     ],
   },
   equipment: {
+    'recumbent-bike-machine': [
+      'liggende ergometersykkel',
+      'sittende ergometersykkel',
+    ],
     'seated-triceps-press-machine': [
       'tricepspress i maskin',
       'sittende tricepspress',

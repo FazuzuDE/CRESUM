@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.recumbent-bike': 'کمر کے سہارے والی ساکن ورزش سائیکل',
+  'catalog.equipment.recumbent-bike-machine':
+    'کمر کے سہارے والی ساکن ورزش سائیکل',
   'catalog.exercise.seated-triceps-press': 'بیٹھ کر مشین پر ٹرائی سیپس پریس',
   'catalog.equipment.seated-triceps-press-machine':
     'بیٹھ کر ٹرائی سیپس پریس کی مشین',

@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'recumbent-bike': [
+      'nojakuntopyörä',
+      'makaava kuntopyörä',
+      'polkeminen nojakuntopyörällä',
+    ],
     'seated-triceps-press': [
       'istuva ojentajapunnerrus',
       'ojentajapunnerrus laitteessa',
@@ -470,6 +475,7 @@ export default {
     ],
   },
   equipment: {
+    'recumbent-bike-machine': ['nojakuntopyörä', 'makaava kuntopyörä'],
     'seated-triceps-press-machine': [
       'istuva ojentajapunnerrus',
       'ojentajapunnerrus laitteessa',

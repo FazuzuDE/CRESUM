@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.recumbent-bike': '卧式健身车',
+  'catalog.equipment.recumbent-bike-machine': '卧式健身车',
   'catalog.exercise.seated-triceps-press': '坐姿器械肱三头肌下压',
   'catalog.equipment.seated-triceps-press-machine': '坐姿肱三头肌下压机',
   'catalog.exercise.machine-seated-back-extension': '坐姿器械背伸',

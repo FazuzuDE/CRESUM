@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'recumbent-bike': [
+      'রিকাম্বেন্ট বাইক',
+      'রিকাম্বেন্ট এক্সারসাইজ বাইক',
+      'পিঠে ঠেস দিয়ে সাইক্লিং',
+    ],
     'seated-triceps-press': [
       'সিটেড ট্রাইসেপস প্রেস',
       'ট্রাইসেপস প্রেস মেশিন',
@@ -414,6 +419,7 @@ export default {
     ],
   },
   equipment: {
+    'recumbent-bike-machine': ['রিকাম্বেন্ট বাইক', 'রিকাম্বেন্ট এক্সারসাইজ বাইক'],
     'seated-triceps-press-machine': [
       'সিটেড ট্রাইসেপস প্রেস',
       'ট্রাইসেপস প্রেস মেশিন',
