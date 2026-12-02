@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'machine-seated-back-extension': [
+      '시티드 백 익스텐션',
+      '머신 백 익스텐션',
+      '앉아서 허리 펴기',
+      '앉아서 몸통 펴기',
+      '머신 허리 신전',
+    ],
     'rotary-torso': [
       '시티드 토르소 로테이션',
       '머신 몸통 회전',
@@ -268,6 +275,7 @@ export default {
     ],
   },
   equipment: {
+    'seated-back-extension-machine': ['백 익스텐션 기구', '허리 신전 머신'],
     'rotary-torso-machine': ['토르소 로테이션 머신', '몸통 돌리기 기구'],
     'abdominal-crunch-machine': ['복근 머신', '복부 크런치 머신'],
     'glute-ham-developer': ['GHD 벤치', '글루트 햄 머신'],

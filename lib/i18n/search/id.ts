@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'machine-seated-back-extension': [
+      'ekstensi punggung di mesin',
+      'ekstensi punggung bawah duduk',
+      'seated back extension',
+      'meluruskan punggung sambil duduk',
+      'ekstensi lumbar duduk',
+    ],
     'rotary-torso': [
       'rotasi torso duduk',
       'putar badan duduk di mesin',
@@ -307,6 +314,10 @@ export default {
     ],
   },
   equipment: {
+    'seated-back-extension-machine': [
+      'mesin ekstensi lumbar',
+      'alat ekstensi punggung',
+    ],
     'rotary-torso-machine': ['mesin putar badan', 'alat rotasi batang tubuh'],
     'abdominal-crunch-machine': ['Mesin otot perut', 'Alat crunch duduk'],
     'glute-ham-developer': ['Bangku GHD', 'Alat GHD'],

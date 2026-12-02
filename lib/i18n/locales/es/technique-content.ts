@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-seated-back-extension.scope': 'Extensión de espalda sentado',
+  'guide.machine-seated-back-extension.setup.0':
+    'Elige una carga ligera, apoya ambos pies en la plataforma y coloca la parte alta de la espalda contra el rodillo.',
+  'guide.machine-seated-back-extension.movement.0':
+    'Empuja el rodillo hasta quedar erguido. Mantén la pelvis en el asiento y vuelve lentamente.',
+  'guide.machine-seated-back-extension.checks.0':
+    'Exhala al extenderte e inhala al regresar.',
+  'guide.machine-seated-back-extension.mistakes.0':
+    'No rebotes, no levantes la pelvis ni arquees la espalda más allá de la posición neutra.',
   'guide.rotary-torso.scope': 'Rotación de torso en máquina',
   'guide.rotary-torso.setup.0':
     'Siéntate erguido, con los pies en los apoyos y las rodillas contra las almohadillas. Sujeta ambas empuñaduras.',

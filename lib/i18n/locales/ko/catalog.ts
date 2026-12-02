@@ -1,4 +1,8 @@
 export default {
+  'catalog.exercise.machine-seated-back-extension':
+    '앉아서 하는 머신 백 익스텐션',
+  'catalog.equipment.seated-back-extension-machine':
+    '앉아서 쓰는 백 익스텐션 머신',
   'catalog.exercise.rotary-torso': '앉아서 몸통 회전',
   'catalog.equipment.rotary-torso-machine': '몸통 회전 머신',
   'catalog.exercise.seated-abdominal-crunch': '시티드 머신 크런치',

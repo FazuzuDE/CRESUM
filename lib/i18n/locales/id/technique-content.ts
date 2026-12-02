@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-seated-back-extension.scope': 'Ekstensi Punggung Duduk',
+  'guide.machine-seated-back-extension.setup.0':
+    'Pilih beban ringan, letakkan kedua kaki pada pelat kaki, lalu sandarkan punggung atas ke rol.',
+  'guide.machine-seated-back-extension.movement.0':
+    'Tekan rol hingga tubuh tegak. Jaga panggul tetap di kursi dan kembali perlahan.',
+  'guide.machine-seated-back-extension.checks.0':
+    'Buang napas saat meluruskan punggung dan tarik napas saat kembali.',
+  'guide.machine-seated-back-extension.mistakes.0':
+    'Jangan menghentak, mengangkat panggul, atau melengkung melewati posisi netral.',
   'guide.rotary-torso.scope': 'Rotasi tubuh bagian atas sambil duduk',
   'guide.rotary-torso.setup.0':
     'Duduk tegak dengan kaki pada pijakan dan lutut menempel pada bantalan. Pegang kedua pegangan.',

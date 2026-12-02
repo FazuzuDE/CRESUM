@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'machine-seated-back-extension': [
+      'oturarak bel ekstansiyonu',
+      'makinede sırt ekstansiyonu',
+      'oturarak gövde ekstansiyonu',
+      'oturarak sırt açma',
+      'makinede oturarak bel açma',
+    ],
     'rotary-torso': [
       'oturarak gövde rotasyonu',
       'makinede gövde rotasyonu',
@@ -269,6 +276,10 @@ export default {
     'lying-barbell-triceps-extension': ['alna triceps', 'yatarak French press'],
   },
   equipment: {
+    'seated-back-extension-machine': [
+      'sırt ekstansiyon makinesi',
+      'bel ekstansiyon makinesi',
+    ],
     'rotary-torso-machine': ['gövde rotasyon aleti', 'gövde çevirme makinesi'],
     'abdominal-crunch-machine': ['Crunch makinesi', 'Karın kası makinesi'],
     'glute-ham-developer': ['Glute ham developer', 'GHD makinesi'],

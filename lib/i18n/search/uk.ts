@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'machine-seated-back-extension': [
+      'розгинання спини в тренажері',
+      'розгинання попереку сидячи',
+      'сидяче розгинання спини',
+      'гіперекстензія сидячи',
+      'розгинання тулуба сидячи',
+    ],
     'rotary-torso': [
       'поворот тулуба сидячи',
       'повороти тулуба сидячи',
@@ -351,6 +358,10 @@ export default {
     ],
   },
   equipment: {
+    'seated-back-extension-machine': [
+      'тренажер для розгинання попереку',
+      'машина для розгинання спини',
+    ],
     'rotary-torso-machine': [
       'тренажер для обертання тулуба',
       'ротаційний тренажер',

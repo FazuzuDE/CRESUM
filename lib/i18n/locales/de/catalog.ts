@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.machine-seated-back-extension': 'Rückenstrecken im Sitzen',
+  'catalog.equipment.seated-back-extension-machine':
+    'Rückenstreckmaschine im Sitzen',
   'catalog.exercise.rotary-torso': 'Rumpfdrehen im Sitzen',
   'catalog.equipment.rotary-torso-machine': 'Rumpfdrehmaschine',
   'catalog.exercise.seated-abdominal-crunch': 'Bauchcrunch am Gerät im Sitzen',

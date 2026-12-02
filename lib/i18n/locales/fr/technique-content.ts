@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'machine-seated-back-extension': {
+    scope: 'Extension du dos assis',
+    setup: [
+      'Choisissez une charge légère, placez les deux pieds sur la plateforme et appuyez le haut du dos contre le rouleau.',
+    ],
+    movement: [
+      'Poussez le rouleau jusqu’à redresser le buste. Gardez le bassin sur le siège puis revenez lentement.',
+    ],
+    checks: ['Expirez en vous redressant et inspirez au retour.'],
+    mistakes: [
+      'Évitez les à-coups, ne soulevez pas le bassin et ne dépassez pas la position neutre.',
+    ],
+  },
   'rotary-torso': {
     scope: 'Rotation du buste assis',
     setup: [

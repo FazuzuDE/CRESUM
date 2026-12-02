@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.machine-seated-back-extension': 'Siddende rygstræk',
+  'catalog.equipment.seated-back-extension-machine':
+    'Maskine til siddende rygstræk',
   'catalog.exercise.rotary-torso': 'Siddende kropsrotation',
   'catalog.equipment.rotary-torso-machine': 'Maskine til kropsrotation',
   'catalog.exercise.seated-abdominal-crunch': 'Siddende mavecrunch i maskine',

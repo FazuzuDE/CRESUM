@@ -1,4 +1,16 @@
 export const techniqueSources = {
+  'bft-back-extension-demo': {
+    publisher: 'BFT Fitness',
+    title: 'Back Extension Machine Exercise Video',
+    url: 'https://www.bftfitness.com/Fitness_Video/Back-Extension-Machine-3017.html',
+    checkedOn: '2026-12-02',
+  },
+  'precor-resolute-back-extension': {
+    publisher: 'Precor',
+    title: 'Resolute Selectorized Back Extension RSL0313',
+    url: 'https://www.precor.com/en-US/products/RSL0313',
+    checkedOn: '2026-12-02',
+  },
   'woodside-rotary-torso-demo': {
     publisher: 'Woodside Health Club',
     title: 'Technogym Selectorised Selection 900 | Rotary Torso',

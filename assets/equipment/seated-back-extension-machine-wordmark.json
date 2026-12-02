@@ -1,0 +1,82 @@
+{
+  "male": {
+    "start": {
+      "model": "male",
+      "phase": "start",
+      "artworkRevision": "seated-back-extension-machine-equipment-r1",
+      "placementRevision": "seated-back-extension-machine-equipment-wordmark-r1",
+      "sourceSha256": "15e49c9adb93dc3ebed0017770f78dec339aac3106d5478b4441214d563fbad2",
+      "diptychSha256": "3eac0cb54008129a0ee14c2266638d892320a7e158940ac1268c1039f7885feb",
+      "matrixNormalized": [
+        0.0009232987, -0.0001133668, 0.0001133668, 0.0009232987, 0.6598166721,
+        0.1309503404
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-dark-side-panel",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "male",
+      "phase": "finish",
+      "artworkRevision": "seated-back-extension-machine-equipment-r1",
+      "placementRevision": "seated-back-extension-machine-equipment-wordmark-r1",
+      "sourceSha256": "15e49c9adb93dc3ebed0017770f78dec339aac3106d5478b4441214d563fbad2",
+      "diptychSha256": "3eac0cb54008129a0ee14c2266638d892320a7e158940ac1268c1039f7885feb",
+      "matrixNormalized": [
+        0.0009232987, -0.0001133668, 0.0001133668, 0.0009232987, 0.6598166721,
+        0.1309503404
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-dark-side-panel",
+      "builtinWordmark": "cresum"
+    }
+  },
+  "female": {
+    "start": {
+      "model": "female",
+      "phase": "start",
+      "artworkRevision": "seated-back-extension-machine-equipment-r1",
+      "placementRevision": "seated-back-extension-machine-equipment-wordmark-r1",
+      "sourceSha256": "15e49c9adb93dc3ebed0017770f78dec339aac3106d5478b4441214d563fbad2",
+      "diptychSha256": "3eac0cb54008129a0ee14c2266638d892320a7e158940ac1268c1039f7885feb",
+      "matrixNormalized": [
+        0.0009232987, -0.0001133668, 0.0001133668, 0.0009232987, 0.6598166721,
+        0.1309503404
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-dark-side-panel",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "female",
+      "phase": "finish",
+      "artworkRevision": "seated-back-extension-machine-equipment-r1",
+      "placementRevision": "seated-back-extension-machine-equipment-wordmark-r1",
+      "sourceSha256": "15e49c9adb93dc3ebed0017770f78dec339aac3106d5478b4441214d563fbad2",
+      "diptychSha256": "3eac0cb54008129a0ee14c2266638d892320a7e158940ac1268c1039f7885feb",
+      "matrixNormalized": [
+        0.0009232987, -0.0001133668, 0.0001133668, 0.0009232987, 0.6598166721,
+        0.1309503404
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-dark-side-panel",
+      "builtinWordmark": "cresum"
+    }
+  }
+}

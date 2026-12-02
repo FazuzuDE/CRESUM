@@ -1,4 +1,14 @@
 export default {
+  'guide.machine-seated-back-extension.scope':
+    'Estensione della schiena da seduti',
+  'guide.machine-seated-back-extension.setup.0':
+    'Scegli un carico leggero, appoggia entrambi i piedi alla pedana e la parte alta della schiena al rullo.',
+  'guide.machine-seated-back-extension.movement.0':
+    'Spingi il rullo fino a portare il busto verticale. Tieni il bacino sulla seduta e torna lentamente.',
+  'guide.machine-seated-back-extension.checks.0':
+    'Espira durante l’estensione e inspira al ritorno.',
+  'guide.machine-seated-back-extension.mistakes.0':
+    'Non usare lo slancio, non sollevare il bacino e non inarcare oltre la posizione neutra.',
   'guide.rotary-torso.scope': 'Rotazione del busto da seduti',
   'guide.rotary-torso.setup.0':
     'Siediti con il busto eretto, i piedi sugli appoggi e le ginocchia contro i cuscinetti. Afferra entrambe le maniglie.',

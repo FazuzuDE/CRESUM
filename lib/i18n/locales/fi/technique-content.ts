@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-seated-back-extension.scope': 'Selän ojennus istuen',
+  'guide.machine-seated-back-extension.setup.0':
+    'Valitse kevyt kuorma, aseta molemmat jalat levylle ja nojaa yläselällä rullaan.',
+  'guide.machine-seated-back-extension.movement.0':
+    'Paina rullaa, kunnes vartalo on pystyssä. Pidä lantio istuimella ja palaa hitaasti.',
+  'guide.machine-seated-back-extension.checks.0':
+    'Hengitä ulos ojennuksessa ja sisään palatessa.',
+  'guide.machine-seated-back-extension.mistakes.0':
+    'Vältä nykäisyä, lantion nousemista ja yliojentamista.',
   'guide.rotary-torso.scope': 'Vartalon kierto istuen',
   'guide.rotary-torso.setup.0':
     'Istu selkä suorana, jalat tuilla ja polvet pehmusteita vasten. Tartu molempiin kahvoihin.',

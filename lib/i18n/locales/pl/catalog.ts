@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.machine-seated-back-extension': 'Wyprost pleców w siadzie',
+  'catalog.equipment.seated-back-extension-machine':
+    'Maszyna do wyprostu pleców w siadzie',
   'catalog.exercise.rotary-torso': 'Skręty tułowia w siadzie',
   'catalog.equipment.rotary-torso-machine': 'Maszyna do skrętów tułowia',
   'catalog.exercise.seated-abdominal-crunch':

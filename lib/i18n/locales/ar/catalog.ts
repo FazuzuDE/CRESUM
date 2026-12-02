@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-seated-back-extension': 'تمديد الظهر جلوسًا',
+  'catalog.equipment.seated-back-extension-machine': 'جهاز تمديد الظهر جلوسًا',
   'catalog.exercise.rotary-torso': 'دوران الجذع جلوسًا',
   'catalog.equipment.rotary-torso-machine': 'جهاز دوران الجذع',
   'catalog.exercise.seated-abdominal-crunch': 'كرنش البطن جلوسًا على الجهاز',

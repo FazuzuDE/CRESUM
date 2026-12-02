@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-seated-back-extension': 'বসে পিঠ সোজা করা',
+  'catalog.equipment.seated-back-extension-machine': 'বসে পিঠ সোজা করার মেশিন',
   'catalog.exercise.rotary-torso': 'বসে ধড় ঘোরানো',
   'catalog.equipment.rotary-torso-machine': 'ধড় ঘোরানোর মেশিন',
   'catalog.exercise.seated-abdominal-crunch': 'বসে মেশিনে অ্যাব ক্রাঞ্চ',

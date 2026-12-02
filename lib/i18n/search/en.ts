@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'machine-seated-back-extension': [
+      'machine back extension',
+      'seated lumbar extension',
+      'seated back raise',
+      'selectorized back extension',
+      'back extension seated',
+    ],
     'rotary-torso': [
       'machine torso rotation',
       'seated trunk rotation',
@@ -301,6 +308,10 @@ export default {
     ],
   },
   equipment: {
+    'seated-back-extension-machine': [
+      'back extension machine',
+      'lumbar extension machine',
+    ],
     'rotary-torso-machine': [
       'torso rotation machine',
       'seated oblique machine',

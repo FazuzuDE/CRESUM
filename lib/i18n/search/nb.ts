@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'machine-seated-back-extension': [
+      'sittende ryggekstensjon',
+      'ryggstrekk i maskin',
+      'sittende korsryggstrekk i maskin',
+      'ryggekstensjon i maskin',
+      'ryggstrekk sittende',
+    ],
     'rotary-torso': [
       'sittende trunkrotasjon',
       'rotasjon av overkroppen i maskin',
@@ -443,6 +450,10 @@ export default {
     ],
   },
   equipment: {
+    'seated-back-extension-machine': [
+      'ryggstrekkmaskin',
+      'maskin for ryggekstensjon',
+    ],
     'rotary-torso-machine': [
       'rotasjonsmaskin for overkroppen',
       'torsorotasjonsmaskin',

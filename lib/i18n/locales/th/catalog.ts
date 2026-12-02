@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-seated-back-extension': 'เหยียดหลังในท่านั่งด้วยเครื่อง',
+  'catalog.equipment.seated-back-extension-machine': 'เครื่องเหยียดหลังแบบนั่ง',
   'catalog.exercise.rotary-torso': 'หมุนลำตัวในท่านั่งด้วยเครื่อง',
   'catalog.equipment.rotary-torso-machine': 'เครื่องหมุนลำตัว',
   'catalog.exercise.seated-abdominal-crunch': 'ครันช์หน้าท้องแบบนั่งบนเครื่อง',

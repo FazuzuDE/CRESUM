@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-seated-back-extension.scope': 'বসে পিঠ সোজা করা',
+  'guide.machine-seated-back-extension.setup.0':
+    'হালকা ওজন বেছে নিন, দুই পা প্ল্যাটফর্মে রাখুন এবং পিঠের ওপরের অংশ রোলারে ঠেকান।',
+  'guide.machine-seated-back-extension.movement.0':
+    'ধড় সোজা হওয়া পর্যন্ত রোলারে চাপ দিন। নিতম্ব আসনে রেখে ধীরে ফিরুন।',
+  'guide.machine-seated-back-extension.checks.0':
+    'সোজা হওয়ার সময় শ্বাস ছাড়ুন, ফেরার সময় নিন।',
+  'guide.machine-seated-back-extension.mistakes.0':
+    'ঝাঁকুনি দেবেন না, নিতম্ব তুলবেন না বা স্বাভাবিক অবস্থার বেশি পিঠ বাঁকাবেন না।',
   'guide.rotary-torso.scope': 'বসে ধড় ঘোরানো',
   'guide.rotary-torso.setup.0':
     'সোজা হয়ে বসুন। পা রাখুন পাদানিতে, হাঁটু ঠেকান প্যাডে এবং দুই হাতল ধরুন।',

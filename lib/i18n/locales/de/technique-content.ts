@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'machine-seated-back-extension': {
+    scope: 'Rückenstrecken im Sitzen',
+    setup: [
+      'Wähle ein leichtes Gewicht, stell beide Füße auf die Fußplatte und lehne den oberen Rücken an die Rolle.',
+    ],
+    movement: [
+      'Drück gegen die Rolle, bis der Oberkörper aufrecht ist. Lass das Becken auf dem Sitz und kehre langsam zurück.',
+    ],
+    checks: ['Atme beim Strecken aus und beim Zurückgehen ein.'],
+    mistakes: [
+      'Vermeide Schwung, ein Abheben des Beckens und eine Überstreckung.',
+    ],
+  },
   'rotary-torso': {
     scope: 'Rumpfdrehen im Sitzen',
     setup: [

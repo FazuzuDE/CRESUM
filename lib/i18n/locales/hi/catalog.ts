@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.machine-seated-back-extension': 'बैठकर पीठ सीधी करना',
+  'catalog.equipment.seated-back-extension-machine':
+    'बैठकर पीठ सीधी करने की मशीन',
   'catalog.exercise.rotary-torso': 'बैठकर धड़ घुमाना',
   'catalog.equipment.rotary-torso-machine': 'धड़ घुमाने की मशीन',
   'catalog.exercise.seated-abdominal-crunch': 'बैठकर मशीन पर एब क्रंच',

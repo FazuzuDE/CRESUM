@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.machine-seated-back-extension': 'Sittande ryggsträckning',
+  'catalog.equipment.seated-back-extension-machine':
+    'Maskin för sittande ryggsträckning',
   'catalog.exercise.rotary-torso': 'Sittande bålrotation',
   'catalog.equipment.rotary-torso-machine': 'Bålrotationsmaskin',
   'catalog.exercise.seated-abdominal-crunch': 'Sittande crunch i maskin',

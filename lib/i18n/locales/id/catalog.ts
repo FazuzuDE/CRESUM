@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.machine-seated-back-extension': 'Ekstensi Punggung Duduk',
+  'catalog.equipment.seated-back-extension-machine':
+    'Mesin Ekstensi Punggung Duduk',
   'catalog.exercise.rotary-torso': 'Rotasi tubuh bagian atas sambil duduk',
   'catalog.equipment.rotary-torso-machine': 'Mesin rotasi torso',
   'catalog.exercise.seated-abdominal-crunch': 'Crunch duduk dengan mesin',

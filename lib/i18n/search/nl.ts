@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'machine-seated-back-extension': [
+      'rugstrekken zittend',
+      'rugextensie op de machine',
+      'zittende onderrugextensie',
+      'rugstrekken op toestel',
+      'zittende back extension',
+    ],
     'rotary-torso': [
       'rompdraaien op de machine',
       'zittende draaibeweging',
@@ -354,6 +361,10 @@ export default {
     ],
   },
   equipment: {
+    'seated-back-extension-machine': [
+      'rugextensiemachine',
+      'toestel voor rugstrekken',
+    ],
     'rotary-torso-machine': [
       'trainer voor romprotatie',
       'toestel voor rompdraaien',

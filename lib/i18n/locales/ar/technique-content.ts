@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-seated-back-extension.scope': 'تمديد الظهر جلوسًا',
+  'guide.machine-seated-back-extension.setup.0':
+    'اختر حملًا خفيفًا وضع قدميك على المنصة وأسنِد أعلى ظهرك إلى الأسطوانة.',
+  'guide.machine-seated-back-extension.movement.0':
+    'اضغط بظهرك على الأسطوانة حتى يصبح جذعك قائمًا. أبقِ حوضك على المقعد وعد ببطء.',
+  'guide.machine-seated-back-extension.checks.0':
+    'ازفر عند التمديد واستنشق عند العودة.',
+  'guide.machine-seated-back-extension.mistakes.0':
+    'لا تستخدم الاندفاع ولا ترفع حوضك ولا تتجاوز الوضع المحايد.',
   'guide.rotary-torso.scope': 'دوران الجذع جلوسًا',
   'guide.rotary-torso.setup.0':
     'اجلس مستقيمًا وضع قدميك على الدعامتين وركبتيك على الوسادتين. أمسك المقبضين.',

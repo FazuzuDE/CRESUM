@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-seated-back-extension.scope': 'Sittende ryggstrekk',
+  'guide.machine-seated-back-extension.setup.0':
+    'Velg en lett belastning, sett begge føttene på fotplaten og støtt øvre rygg mot rullen.',
+  'guide.machine-seated-back-extension.movement.0':
+    'Press mot rullen til overkroppen er oppreist. Hold bekkenet på setet og gå rolig tilbake.',
+  'guide.machine-seated-back-extension.checks.0':
+    'Pust ut når du strekker og inn på returen.',
+  'guide.machine-seated-back-extension.mistakes.0':
+    'Unngå rykk, å løfte bekkenet og å gå forbi nøytral stilling.',
   'guide.rotary-torso.scope': 'Sittende rotasjon av overkroppen',
   'guide.rotary-torso.setup.0':
     'Sitt oppreist med føttene på støttene og knærne mot putene. Grip begge håndtakene.',

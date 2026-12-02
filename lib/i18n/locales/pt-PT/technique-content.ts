@@ -1,4 +1,13 @@
 export default {
+  'guide.machine-seated-back-extension.scope': 'Extensão das costas sentado',
+  'guide.machine-seated-back-extension.setup.0':
+    'Escolhe uma carga leve, apoia ambos os pés na plataforma e encosta a parte superior das costas ao rolo.',
+  'guide.machine-seated-back-extension.movement.0':
+    'Pressiona o rolo até o tronco ficar direito. Mantém a bacia no assento e regressa devagar.',
+  'guide.machine-seated-back-extension.checks.0':
+    'Expira ao estender e inspira no regresso.',
+  'guide.machine-seated-back-extension.mistakes.0':
+    'Não uses balanço, não levantes a bacia nem arqueies para lá da posição neutra.',
   'guide.rotary-torso.scope': 'Rotação do tronco sentado',
   'guide.rotary-torso.setup.0':
     'Senta-te direito, com os pés nos apoios e os joelhos encostados às almofadas. Segura ambas as pegas.',

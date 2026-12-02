@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.machine-seated-back-extension': 'Extenze zad vsedě',
+  'catalog.equipment.seated-back-extension-machine':
+    'Stroj na extenzi zad vsedě',
   'catalog.exercise.rotary-torso': 'Rotace trupu vsedě',
   'catalog.equipment.rotary-torso-machine': 'Stroj na rotaci trupu',
   'catalog.exercise.seated-abdominal-crunch': 'Zkracovačky vsedě na stroji',

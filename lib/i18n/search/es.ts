@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'machine-seated-back-extension': [
+      'extensión lumbar sentado',
+      'extensión de espalda en máquina',
+      'extensiones lumbares sentadas',
+      'extensión de tronco sentado',
+      'hiperextensión en máquina sentado',
+    ],
     'rotary-torso': [
       'rotación de tronco sentado',
       'giro de torso sentado',
@@ -274,6 +281,10 @@ export default {
     ],
   },
   equipment: {
+    'seated-back-extension-machine': [
+      'máquina de extensión lumbar',
+      'máquina de extensiones de espalda',
+    ],
     'rotary-torso-machine': [
       'máquina de rotación de tronco',
       'máquina de giros de torso',

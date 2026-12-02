@@ -1,4 +1,12 @@
 export default {
+  'guide.machine-seated-back-extension.scope': '坐姿器械背伸',
+  'guide.machine-seated-back-extension.setup.0':
+    '选择较轻的重量，双脚踩稳踏板，上背部靠在滚垫上。',
+  'guide.machine-seated-back-extension.movement.0':
+    '向后推滚垫直到躯干直立。臀部不要离开座椅，缓慢回到起始位。',
+  'guide.machine-seated-back-extension.checks.0': '伸直时呼气，回程时吸气。',
+  'guide.machine-seated-back-extension.mistakes.0':
+    '不要借力弹起、抬臀或超过中立位置。',
   'guide.rotary-torso.scope': '坐姿器械躯干旋转',
   'guide.rotary-torso.setup.0':
     '坐直，双脚放在踏板上，双膝抵住护垫，握住两个把手。',

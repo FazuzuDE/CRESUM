@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.machine-seated-back-extension': 'बसून पाठ सरळ करणे',
+  'catalog.equipment.seated-back-extension-machine': 'बसून पाठ सरळ करण्याचे यंत्र',
   'catalog.exercise.rotary-torso': 'बसून धड फिरवणे',
   'catalog.equipment.rotary-torso-machine': 'धड फिरवण्याचे यंत्र',
   'catalog.exercise.seated-abdominal-crunch': 'बसून मशीनवर ॲब क्रंच',
