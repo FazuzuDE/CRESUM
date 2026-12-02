@@ -137,7 +137,10 @@ it('shares only the displayed feedback and preserves the draft on failure or dis
   const share = jest
     .spyOn(Share, 'share')
     .mockRejectedValueOnce(new Error())
-    .mockResolvedValue({ action: Share.dismissedAction });
+    .mockResolvedValue({
+      action: Share.dismissedAction,
+      activityType: undefined,
+    });
   let view!: ReturnType<typeof create>;
   try {
     await act(async () => {
