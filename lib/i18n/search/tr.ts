@@ -6,7 +6,7 @@ export default {
     'selectorized-preacher-curl': [
       'Scott makinesinde biceps curl',
       'makinede preacher curl',
-      'Scott sehpası biceps makinesi',
+      'ağırlık istifli Scott biceps makinesi',
       'oturarak Scott makinesinde kol bükme',
     ],
     'standing-ski-erg': [

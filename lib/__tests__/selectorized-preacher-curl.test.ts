@@ -18,15 +18,15 @@ it.each(Object.keys(localeRegistry) as AppLocale[])(
     expect(name).not.toBe('');
     expect(machine).not.toBe('');
     expect(aliases.length).toBeGreaterThanOrEqual(2);
-    expect(
-      searchAliases[locale].equipment[equipment].length,
-    ).toBeGreaterThanOrEqual(2);
-    for (const query of new Set([name, ...aliases])) {
-      expect(
-        searchLocalizedExercises({ query }, locale).some(
-          (item) => item.id === id,
-        ),
-      ).toBe(true);
+    const equipmentAliases = searchAliases[locale].equipment[equipment];
+    expect(equipmentAliases.length).toBeGreaterThanOrEqual(2);
+    for (const query of new Set([
+      name,
+      machine,
+      ...aliases,
+      ...equipmentAliases,
+    ])) {
+      expect(searchLocalizedExercises({ query }, locale)[0]?.id).toBe(id);
     }
   },
 );
