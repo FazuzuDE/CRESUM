@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.selectorized-preacher-curl': 'Curl au pupitre à la machine',
+  'catalog.equipment.selectorized-preacher-machine': 'Machine à curl Scott',
   'catalog.exercise.standing-ski-erg': 'SkiErg debout',
   'catalog.equipment.ski-erg-machine': 'ergomètre de ski',
   'catalog.exercise.recumbent-bike': 'Vélo d’appartement semi-allongé',

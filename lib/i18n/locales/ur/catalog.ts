@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.selectorized-preacher-curl': 'بیٹھ کر مشین پر پریچر کرل',
+  'catalog.equipment.selectorized-preacher-machine': 'پریچر کرل مشین',
   'catalog.exercise.standing-ski-erg': 'کھڑے ہو کر اسکی ارگ',
   'catalog.equipment.ski-erg-machine': 'اسکی ارگومیٹر',
   'catalog.exercise.recumbent-bike': 'کمر کے سہارے والی ساکن ورزش سائیکل',

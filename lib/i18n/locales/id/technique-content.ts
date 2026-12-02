@@ -1,4 +1,13 @@
 export default {
+  'guide.selectorized-preacher-curl.scope': 'Preacher curl duduk dengan mesin',
+  'guide.selectorized-preacher-curl.setup.0':
+    'Sesuaikan kursi agar lengan atas bertumpu pada bantalan dan siku sejajar dengan poros. Pijakkan kedua kaki dan genggam pegangan dengan telapak menghadap ke atas.',
+  'guide.selectorized-preacher-curl.movement.0':
+    'Tekuk siku untuk menarik pegangan ke arah tubuh, lalu turunkan perlahan hingga lengan terentang dengan nyaman.',
+  'guide.selectorized-preacher-curl.checks.0':
+    'Jaga lengan atas menempel pada bantalan dan pergelangan tetap lurus.',
+  'guide.selectorized-preacher-curl.mistakes.0':
+    'Jangan angkat bahu atau siku, dan jangan biarkan tumpukan beban membentur.',
   'guide.standing-ski-erg.scope': 'SkiErg berdiri',
   'guide.standing-ski-erg.setup.0':
     'Berdiri menghadap alat dengan kaki selebar pinggul dan lutut sedikit menekuk. Pegang kedua pegangan sedikit di atas mata.',

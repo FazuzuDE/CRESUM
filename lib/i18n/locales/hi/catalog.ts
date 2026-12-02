@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.selectorized-preacher-curl': 'मशीन पर बैठकर प्रीचर कर्ल',
+  'catalog.equipment.selectorized-preacher-machine': 'प्रीचर कर्ल मशीन',
   'catalog.exercise.standing-ski-erg': 'खड़े होकर स्की एर्ग',
   'catalog.equipment.ski-erg-machine': 'स्की अर्गोमीटर',
   'catalog.exercise.recumbent-bike': 'पीठ के सहारे वाली स्थिर व्यायाम साइकिल',

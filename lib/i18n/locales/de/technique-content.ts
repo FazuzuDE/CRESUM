@@ -1,5 +1,20 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'selectorized-preacher-curl': {
+    scope: 'Scott-Curl an der Maschine',
+    setup: [
+      'Stell den Sitz so ein, dass die Oberarme auf dem Polster liegen und die Ellenbogen auf Höhe der Drehachse sind. Greif von unten und stell die Füße flach auf.',
+    ],
+    movement: [
+      'Zieh den Griff zu dir und senk ihn langsam ab, bis die Arme bequem gestreckt sind.',
+    ],
+    checks: [
+      'Lass die Oberarme auf dem Polster und halte die Handgelenke gerade.',
+    ],
+    mistakes: [
+      'Zieh die Schultern nicht hoch, heb die Ellenbogen nicht an und lass den Gewichtsblock nicht aufschlagen.',
+    ],
+  },
   'standing-ski-erg': {
     scope: 'SkiErg im Stehen',
     setup: [

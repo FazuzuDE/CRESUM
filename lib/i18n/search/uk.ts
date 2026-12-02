@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'selectorized-preacher-curl': [
+      'згинання рук у тренажері Скотта',
+      'біцепс у тренажері Скотта',
+      'згинання на біцепс у машині Скотта',
+      'Скотт керл у тренажері',
+    ],
     'standing-ski-erg': [
       'лижний ергометр',
       'лижний тренажер',
@@ -376,6 +382,10 @@ export default {
     ],
   },
   equipment: {
+    'selectorized-preacher-machine': [
+      'машина Скотта',
+      'тренажер для біцепса з опорою',
+    ],
     'ski-erg-machine': ['лижний тренажер', 'скіерг'],
     'recumbent-bike-machine': [
       'велотренажер зі спинкою',

@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.selectorized-preacher-curl':
+    'Curl alla panca Scott alla macchina',
+  'catalog.equipment.selectorized-preacher-machine': 'Macchina per curl Scott',
   'catalog.exercise.standing-ski-erg': 'SkiErg in piedi',
   'catalog.equipment.ski-erg-machine': 'ergometro da sci',
   'catalog.exercise.recumbent-bike': 'Cyclette reclinata',

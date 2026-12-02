@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'selectorized-preacher-curl': [
+      'Scott makinesinde biceps curl',
+      'makinede preacher curl',
+      'ağırlık istifli Scott biceps makinesi',
+      'oturarak Scott makinesinde kol bükme',
+    ],
     'standing-ski-erg': [
       'kayak ergometresi',
       'kayak makinesi',
@@ -292,6 +298,10 @@ export default {
     'lying-barbell-triceps-extension': ['alna triceps', 'yatarak French press'],
   },
   equipment: {
+    'selectorized-preacher-machine': [
+      'preacher curl makinesi',
+      'Scott biceps makinesi',
+    ],
     'ski-erg-machine': ['kayak makinesi', 'ski erg'],
     'recumbent-bike-machine': [
       'yatay egzersiz bisikleti',

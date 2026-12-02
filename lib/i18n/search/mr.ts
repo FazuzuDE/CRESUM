@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'selectorized-preacher-curl': [
+      'मशीन प्रीचर कर्ल',
+      'स्कॉट कर्ल मशीन',
+      'प्रीचर बायसेप्स कर्ल मशीन',
+      'बसून मशीन प्रीचर कर्ल्स',
+    ],
     'standing-ski-erg': [
       'स्की एर्गोमीटर',
       'स्की मशीन',
@@ -413,6 +419,10 @@ export default {
     ],
   },
   equipment: {
+    'selectorized-preacher-machine': [
+      'स्कॉट बायसेप्स मशीन',
+      'दंड टेकवण्याचे पॅड असलेली बायसेप्स मशीन',
+    ],
     'ski-erg-machine': ['स्की मशीन', 'स्कीएर्ग'],
     'recumbent-bike-machine': ['रिकम्बेंट बाइक', 'रिकम्बेंट व्यायाम सायकल'],
     'seated-triceps-press-machine': ['सीटेड ट्रायसेप्स प्रेस', 'ट्रायसेप्स प्रेस मशीन'],

@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'selectorized-preacher-curl': [
+      'preacher curl mesin',
+      'curls preacher di mesin',
+      'Scott curl dengan mesin',
+      'latihan bisep di mesin Scott',
+    ],
     'standing-ski-erg': [
       'ergometer ski',
       'mesin ski',
@@ -330,6 +336,10 @@ export default {
     ],
   },
   equipment: {
+    'selectorized-preacher-machine': [
+      'mesin Scott curl',
+      'mesin bisep dengan bantalan lengan',
+    ],
     'ski-erg-machine': ['mesin ski', 'ski erg'],
     'recumbent-bike-machine': ['sepeda recumbent', 'bersepeda dengan sandaran'],
     'seated-triceps-press-machine': [

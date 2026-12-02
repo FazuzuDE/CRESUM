@@ -1,4 +1,13 @@
 export default {
+  'guide.selectorized-preacher-curl.scope': 'Rosca Scott na máquina',
+  'guide.selectorized-preacher-curl.setup.0':
+    'Ajuste o banco para apoiar os braços e alinhar os cotovelos ao eixo. Mantenha os pés apoiados e segure a alça com as palmas para cima.',
+  'guide.selectorized-preacher-curl.movement.0':
+    'Flexione os cotovelos para puxar a alça na sua direção. Abaixe-a devagar até uma extensão confortável.',
+  'guide.selectorized-preacher-curl.checks.0':
+    'Mantenha os braços no apoio e os punhos alinhados aos antebraços.',
+  'guide.selectorized-preacher-curl.mistakes.0':
+    'Não eleve os ombros, não tire os cotovelos do apoio nem deixe a pilha de pesos bater.',
   'guide.standing-ski-erg.scope': 'SkiErg em pé',
   'guide.standing-ski-erg.setup.0':
     'Fique de frente para a máquina, com os pés na largura do quadril e joelhos levemente flexionados. Segure as duas alças pouco acima dos olhos.',

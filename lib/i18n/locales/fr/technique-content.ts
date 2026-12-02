@@ -1,5 +1,20 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'selectorized-preacher-curl': {
+    scope: 'Curl au pupitre à la machine',
+    setup: [
+      'Réglez le siège pour poser le haut des bras sur le pupitre et aligner les coudes avec l’axe. Pieds à plat, prenez la poignée paumes vers le haut.',
+    ],
+    movement: [
+      'Ramenez la poignée vers vous, puis redescendez lentement jusqu’à une extension confortable.',
+    ],
+    checks: [
+      'Gardez les bras contre le pupitre et les poignets dans l’axe des avant-bras.',
+    ],
+    mistakes: [
+      'Ne haussez pas les épaules, ne décollez pas les coudes et ne laissez pas retomber la pile de poids.',
+    ],
+  },
   'standing-ski-erg': {
     scope: 'SkiErg debout',
     setup: [

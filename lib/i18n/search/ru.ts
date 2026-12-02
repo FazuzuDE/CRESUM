@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'selectorized-preacher-curl': [
+      'сгибания рук в тренажёре Скотта',
+      'бицепс в тренажёре Скотта',
+      'сгибание Скотта на блочном тренажёре',
+      'сгибание на бицепс сидя в машине',
+      'скотт керл в тренажере',
+    ],
     'standing-ski-erg': [
       'лыжный тренажер',
       'лыжный эргометр',
@@ -494,6 +501,10 @@ export default {
     ],
   },
   equipment: {
+    'selectorized-preacher-machine': [
+      'машина Скотта',
+      'тренажер для сгибаний на бицепс с упором',
+    ],
     'ski-erg-machine': ['лыжный эргометр', 'скиэрг'],
     'recumbent-bike-machine': [
       'велотренажёр с горизонтальной посадкой',

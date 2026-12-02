@@ -1,4 +1,13 @@
 export default {
+  'guide.selectorized-preacher-curl.scope': 'ثني الذراعين على جهاز سكوت',
+  'guide.selectorized-preacher-curl.setup.0':
+    'اضبط المقعد بحيث يستند الجزء العلوي من الذراعين إلى الوسادة ويحاذي المرفقان محور الدوران. ثبّت قدميك وأمسك المقبض وراحتا اليدين إلى أعلى.',
+  'guide.selectorized-preacher-curl.movement.0':
+    'اثنِ المرفقين واسحب المقبض نحوك، ثم اخفضه ببطء حتى تمتد الذراعان بشكل مريح.',
+  'guide.selectorized-preacher-curl.checks.0':
+    'أبقِ أعلى الذراعين على الوسادة والرسغين على استقامة الساعدين.',
+  'guide.selectorized-preacher-curl.mistakes.0':
+    'لا ترفع الكتفين أو المرفقين ولا تترك الأوزان تهبط بقوة.',
   'guide.standing-ski-erg.scope': 'تمرين سكي إيرغ واقفًا',
   'guide.standing-ski-erg.setup.0':
     'قف مواجهًا للجهاز، وقدماك بعرض الوركين وركبتاك مثنيتان قليلاً. أمسك المقبضين أعلى مستوى العينين بقليل.',

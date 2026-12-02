@@ -1,4 +1,13 @@
 export default {
+  'guide.selectorized-preacher-curl.scope': 'マシン・プリーチャーカール',
+  'guide.selectorized-preacher-curl.setup.0':
+    '上腕がパッドに乗り、肘が回転軸とそろうように座面を調整します。両足を安定させ、手のひらを上にしてグリップを握ります。',
+  'guide.selectorized-preacher-curl.movement.0':
+    '肘を曲げてグリップを手前に引き、腕が無理なく伸びる位置までゆっくり戻します。',
+  'guide.selectorized-preacher-curl.checks.0':
+    '上腕をパッドにつけたまま、手首を前腕と一直線に保ちます。',
+  'guide.selectorized-preacher-curl.mistakes.0':
+    '肩をすくめたり肘をパッドから浮かせたりせず、ウェイトを勢いよく落とさないでください。',
   'guide.standing-ski-erg.scope': '立位スキーエルゴ',
   'guide.standing-ski-erg.setup.0':
     'マシンに向かって足を腰幅に開き、膝を軽く曲げます。両方のグリップを目線より少し上で持ちます。',

@@ -741,6 +741,14 @@ export const exerciseLibrary = [
     movementPattern: 'core',
   }),
   exercise({
+    id: 'selectorized-preacher-curl',
+    name: 'Seated Machine Preacher Curl',
+    primaryMuscles: ['biceps'],
+    secondaryMuscles: ['forearms'],
+    equipment: ['machine', 'selectorized-preacher-machine'],
+    movementPattern: 'isolation',
+  }),
+  exercise({
     id: 'standing-ski-erg',
     name: 'Standing SkiErg',
     measurement: 'duration',

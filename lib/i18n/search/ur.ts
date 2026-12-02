@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'selectorized-preacher-curl': [
+      'مشین پریچر کرل',
+      'اسکاٹ کرل مشین',
+      'مشین پر پریچر بائسپس کرل',
+      'بیٹھ کر پریچر کرلز',
+    ],
     'standing-ski-erg': [
       'اسکی ارگومیٹر',
       'اسکی مشین',
@@ -519,6 +525,10 @@ export default {
     ],
   },
   equipment: {
+    'selectorized-preacher-machine': [
+      'اسکاٹ بائسپس مشین',
+      'بازو کے پیڈ والی بائسپس مشین',
+    ],
     'ski-erg-machine': ['اسکی مشین', 'سکی ارگ'],
     'recumbent-bike-machine': ['ریکمبنٹ بائیک', 'ٹیک والی ورزش سائیکل'],
     'seated-triceps-press-machine': [

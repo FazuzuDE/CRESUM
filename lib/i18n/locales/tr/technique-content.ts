@@ -1,4 +1,13 @@
 export default {
+  'guide.selectorized-preacher-curl.scope': 'Makinede Scott curl',
+  'guide.selectorized-preacher-curl.setup.0':
+    'Oturma yerini, üst kollar pedde ve dirsekler dönüş ekseniyle aynı hizada olacak şekilde ayarla. Ayaklarını yere bas ve tutacağı avuçların yukarı bakacak şekilde kavra.',
+  'guide.selectorized-preacher-curl.movement.0':
+    'Dirseklerini bükerek tutacağı kendine çek. Kolların rahatça uzayana kadar yavaşça indir.',
+  'guide.selectorized-preacher-curl.checks.0':
+    'Üst kollarını pedde, bileklerini ön kollarınla aynı hizada tut.',
+  'guide.selectorized-preacher-curl.mistakes.0':
+    'Omuzlarını silkme, dirseklerini pedden kaldırma ve ağırlıkları sertçe bırakma.',
   'guide.standing-ski-erg.scope': 'Ayakta SkiErg',
   'guide.standing-ski-erg.setup.0':
     'Ayakların kalça genişliğinde, dizlerin hafif bükülü olacak şekilde makineye dön. İki tutacağı göz hizasının biraz üzerinde tut.',

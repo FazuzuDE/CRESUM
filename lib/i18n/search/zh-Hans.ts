@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'selectorized-preacher-curl': [
+      '器械牧师凳弯举',
+      '固定器械牧师凳弯举',
+      '牧师椅弯举机',
+      '器械斯科特弯举',
+    ],
     'standing-ski-erg': [
       '滑雪测功仪',
       '滑雪训练机',
@@ -245,6 +251,7 @@ export default {
     'lying-barbell-triceps-extension': ['杠铃碎颅者', '杠铃仰卧三头伸展'],
   },
   equipment: {
+    'selectorized-preacher-machine': ['斯科特弯举机', '有臂垫的二头弯举机'],
     'ski-erg-machine': ['滑雪训练机', '双杖滑雪机'],
     'recumbent-bike-machine': ['卧式健身自行车', '靠背健身车'],
     'seated-triceps-press-machine': ['坐姿三头肌下压', '三头肌下压机'],

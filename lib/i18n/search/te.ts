@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'selectorized-preacher-curl': [
+      'మెషీన్ ప్రీచర్ కర్ల్',
+      'స్కాట్ కర్ల్ మెషీన్',
+      'మెషీన్‌పై ప్రీచర్ బైసెప్స్ కర్ల్',
+      'కూర్చుని ప్రీచర్ కర్ల్స్',
+    ],
     'standing-ski-erg': ['స్కీ ఎర్గోమీటర్', 'స్కీ మెషిన్', 'స్కీఎర్గ్', 'రెండు చేతులతో స్కీ పుల్'],
     'recumbent-bike': [
       'రికంబెంట్ బైక్',
@@ -495,6 +501,7 @@ export default {
     ],
   },
   equipment: {
+    'selectorized-preacher-machine': ['స్కాట్ బైసెప్స్ మెషీన్', 'చేతుల ప్యాడ్ ఉన్న బైసెప్స్ మెషీన్'],
     'ski-erg-machine': ['స్కీ మెషిన్', 'స్కీఎర్గ్'],
     'recumbent-bike-machine': ['రికంబెంట్ బైక్', 'వీపు ఆనుకునే ఎక్సర్‌సైజ్ సైకిల్'],
     'seated-triceps-press-machine': ['ట్రైసెప్స్ మెషిన్ ప్రెస్', 'సీటెడ్ ట్రైసెప్స్ ప్రెస్'],

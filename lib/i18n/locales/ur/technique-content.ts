@@ -1,4 +1,13 @@
 export default {
+  'guide.selectorized-preacher-curl.scope': 'بیٹھ کر مشین پر پریچر کرل',
+  'guide.selectorized-preacher-curl.setup.0':
+    'نشست اس طرح سیٹ کریں کہ بازوؤں کے اوپری حصے پیڈ پر ہوں اور کہنیاں محور کے برابر ہوں۔ پاؤں ٹکا کر ہتھیلیاں اوپر رکھتے ہوئے ہینڈل پکڑیں۔',
+  'guide.selectorized-preacher-curl.movement.0':
+    'کہنیاں موڑ کر ہینڈل اپنی طرف کھینچیں، پھر بازو آرام سے سیدھے ہونے تک اسے آہستہ نیچے لائیں۔',
+  'guide.selectorized-preacher-curl.checks.0':
+    'بازوؤں کے اوپری حصے پیڈ پر اور کلائیاں سیدھی رکھیں۔',
+  'guide.selectorized-preacher-curl.mistakes.0':
+    'کندھے نہ اچکائیں، کہنیاں پیڈ سے نہ اٹھائیں اور وزن کو پٹخنے نہ دیں۔',
   'guide.standing-ski-erg.scope': 'کھڑے ہو کر اسکی ارگ',
   'guide.standing-ski-erg.setup.0':
     'مشین کی طرف منہ کر کے پاؤں کولہوں کی چوڑائی پر رکھیں اور گھٹنے ہلکے سے موڑیں۔ دونوں ہینڈل آنکھوں سے ذرا اوپر پکڑیں۔',

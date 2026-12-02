@@ -1,4 +1,13 @@
 export default {
+  'guide.selectorized-preacher-curl.scope': '머신 프리처 컬',
+  'guide.selectorized-preacher-curl.setup.0':
+    '위팔이 패드에 닿고 팔꿈치가 회전축과 맞도록 좌석을 조절하세요. 두 발을 단단히 딛고 손바닥이 위를 향하게 손잡이를 잡으세요.',
+  'guide.selectorized-preacher-curl.movement.0':
+    '팔꿈치를 굽혀 손잡이를 몸 쪽으로 당기고, 팔이 편하게 펴질 때까지 천천히 내리세요.',
+  'guide.selectorized-preacher-curl.checks.0':
+    '위팔을 패드에 붙이고 손목은 아래팔과 일직선으로 유지하세요.',
+  'guide.selectorized-preacher-curl.mistakes.0':
+    '어깨를 으쓱하거나 팔꿈치를 들지 말고, 웨이트가 세게 부딪치지 않게 하세요.',
   'guide.standing-ski-erg.scope': '서서 스키에르그',
   'guide.standing-ski-erg.setup.0':
     '기계를 보고 발을 골반 너비로 벌린 채 무릎을 살짝 굽히세요. 양쪽 손잡이는 눈높이보다 약간 위에서 잡으세요.',

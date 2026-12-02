@@ -1,4 +1,14 @@
 export default {
+  'guide.selectorized-preacher-curl.scope':
+    'Curl alla panca Scott alla macchina',
+  'guide.selectorized-preacher-curl.setup.0':
+    'Regola il sedile per appoggiare le braccia e allineare i gomiti al perno. Tieni i piedi ben appoggiati e afferra l’impugnatura dal basso.',
+  'guide.selectorized-preacher-curl.movement.0':
+    'Porta l’impugnatura verso di te flettendo i gomiti, poi abbassala lentamente fino a un’estensione comoda.',
+  'guide.selectorized-preacher-curl.checks.0':
+    'Lascia le braccia sul cuscino e mantieni i polsi in linea con gli avambracci.',
+  'guide.selectorized-preacher-curl.mistakes.0':
+    'Non sollevare le spalle o i gomiti e non lasciare sbattere il pacco pesi.',
   'guide.standing-ski-erg.scope': 'SkiErg in piedi',
   'guide.standing-ski-erg.setup.0':
     'Mettiti di fronte alla macchina con i piedi alla larghezza delle anche e le ginocchia morbide. Tieni entrambe le impugnature poco sopra gli occhi.',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.selectorized-preacher-curl': 'அமர்ந்து மெஷினில் பிரீச்சர் கர்ல்',
+  'catalog.equipment.selectorized-preacher-machine': 'பிரீச்சர் கர்ல் இயந்திரம்',
   'catalog.exercise.standing-ski-erg': 'நின்று செய்யும் ஸ்கீ எர்க்',
   'catalog.equipment.ski-erg-machine': 'ஸ்கீ எர்கோமீட்டர்',
   'catalog.exercise.recumbent-bike':

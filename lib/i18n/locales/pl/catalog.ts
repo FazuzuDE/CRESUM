@@ -1,4 +1,8 @@
 export default {
+  'catalog.exercise.selectorized-preacher-curl':
+    'Uginanie ramion na maszynie Scotta',
+  'catalog.equipment.selectorized-preacher-machine':
+    'Maszyna Scotta do bicepsa',
   'catalog.exercise.standing-ski-erg': 'SkiErg w pozycji stojącej',
   'catalog.equipment.ski-erg-machine': 'ergometr narciarski',
   'catalog.exercise.recumbent-bike': 'Poziomy rower stacjonarny',

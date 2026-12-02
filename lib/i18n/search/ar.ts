@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'selectorized-preacher-curl': [
+      'تمرين بايسبس سكوت على الجهاز',
+      'تمارين ثني الذراعين بجهاز سكوت',
+      'جهاز بريتشر كيرل',
+      'سكوت كيرل على الجهاز',
+    ],
     'standing-ski-erg': [
       'جهاز محاكاة التزلج',
       'جهاز التزلج الإرجومتري',
@@ -410,6 +416,7 @@ export default {
     ],
   },
   equipment: {
+    'selectorized-preacher-machine': ['جهاز سكوت للبايسبس', 'آلة بريتشر كيرل'],
     'ski-erg-machine': ['جهاز التزلج الإرجومتري', 'سكي إيرغ'],
     'recumbent-bike-machine': [
       'دراجة ثابتة بمسند ظهر',

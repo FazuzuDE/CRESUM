@@ -1,4 +1,13 @@
 export default {
+  'guide.selectorized-preacher-curl.scope': 'Scottcurl i maskin',
+  'guide.selectorized-preacher-curl.setup.0':
+    'Ställ in sitsen så att överarmarna vilar på dynan och armbågarna är i höjd med vridpunkten. Håll fötterna plant och greppa handtaget med handflatorna uppåt.',
+  'guide.selectorized-preacher-curl.movement.0':
+    'Böj armbågarna och dra handtaget mot dig. Sänk det långsamt tills armarna är bekvämt utsträckta.',
+  'guide.selectorized-preacher-curl.checks.0':
+    'Håll överarmarna mot dynan och handlederna raka.',
+  'guide.selectorized-preacher-curl.mistakes.0':
+    'Dra inte upp axlarna, lyft inte armbågarna och låt inte vikterna slå i.',
   'guide.standing-ski-erg.scope': 'SkiErg stående',
   'guide.standing-ski-erg.setup.0':
     'Stå vänd mot maskinen med fötterna höftbrett och knäna lätt böjda. Håll båda handtagen strax ovanför ögonen.',

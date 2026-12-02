@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'selectorized-preacher-curl': [
+      'Scott curl op de machine',
+      'machine preacher curls',
+      'Scott curl apparaat',
+      'bicepscurl op Scott-machine',
+    ],
     'standing-ski-erg': [
       'ski-ergometer',
       'ski erg',
@@ -378,6 +384,10 @@ export default {
     ],
   },
   equipment: {
+    'selectorized-preacher-machine': [
+      'preacher curl apparaat',
+      'bicepsmachine met armsteun',
+    ],
     'ski-erg-machine': ['ski erg', 'skimachine'],
     'recumbent-bike-machine': ['liggende hometrainer', 'ligfiets hometrainer'],
     'seated-triceps-press-machine': [

@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'selectorized-preacher-curl': [
+      'machine preacher curls',
+      'selectorized preacher curl',
+      'seated machine biceps curl',
+      'preacher curl machine',
+    ],
     'standing-ski-erg': [
       'ski erg',
       'ski ergometer',
@@ -329,6 +335,10 @@ export default {
     ],
   },
   equipment: {
+    'selectorized-preacher-machine': [
+      'Scott curl machine',
+      'biceps preacher machine',
+    ],
     'ski-erg-machine': ['ski erg', 'ski machine'],
     'recumbent-bike-machine': ['recumbent bike machine', 'recumbent ergometer'],
     'seated-triceps-press-machine': [

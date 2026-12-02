@@ -1,4 +1,13 @@
 export default {
+  'guide.selectorized-preacher-curl.scope': 'মেশিনে বসে প্রিচার কার্ল',
+  'guide.selectorized-preacher-curl.setup.0':
+    'সিট এমনভাবে ঠিক করুন যাতে বাহুর ওপরের অংশ প্যাডে থাকে এবং কনুই ঘোরার অক্ষের সমান উচ্চতায় থাকে। পা সমতলে রাখুন এবং তালু ওপরে রেখে হাতল ধরুন।',
+  'guide.selectorized-preacher-curl.movement.0':
+    'কনুই ভাঁজ করে হাতল নিজের দিকে টানুন। হাত স্বচ্ছন্দে সোজা হওয়া পর্যন্ত ধীরে নামান।',
+  'guide.selectorized-preacher-curl.checks.0':
+    'বাহুর ওপরের অংশ প্যাডে রাখুন এবং কবজি সোজা রাখুন।',
+  'guide.selectorized-preacher-curl.mistakes.0':
+    'কাঁধ উঁচু করবেন না, কনুই তুলবেন না এবং ওজন ধাক্কা দিয়ে নামতে দেবেন না।',
   'guide.standing-ski-erg.scope': 'দাঁড়িয়ে স্কি আর্গ',
   'guide.standing-ski-erg.setup.0':
     'যন্ত্রের দিকে মুখ করে নিতম্বের প্রস্থে পা রেখে হাঁটু একটু বাঁকান। দুই হাতল চোখের চেয়ে সামান্য উঁচুতে ধরুন।',

@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'selectorized-preacher-curl': [
+      'curls au pupitre guidés',
+      'curl Scott à la machine',
+      'flexion des bras au pupitre guidé',
+      'machine à biceps au pupitre',
+    ],
     'standing-ski-erg': [
       'ergomètre de ski',
       'ski erg',
@@ -294,6 +300,10 @@ export default {
     ],
   },
   equipment: {
+    'selectorized-preacher-machine': [
+      'machine à biceps au pupitre',
+      'appareil curl Scott',
+    ],
     'ski-erg-machine': ['ski erg', 'double poussée sur SkiErg'],
     'recumbent-bike-machine': [
       'vélo semi-allongé',

@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'selectorized-preacher-curl': [
+      '프리처 컬 머신',
+      '머신 스콧 컬',
+      '프리쳐 컬 머신',
+      '머신 프리처 이두 컬',
+    ],
     'standing-ski-erg': [
       '스키 에르고미터',
       '스키 머신',
@@ -292,6 +298,10 @@ export default {
     ],
   },
   equipment: {
+    'selectorized-preacher-machine': [
+      '스콧 컬 머신',
+      '팔 패드가 있는 이두 컬 머신',
+    ],
     'ski-erg-machine': ['스키 머신', '스키에르그'],
     'recumbent-bike-machine': ['좌식 사이클', '리컴번트 바이크'],
     'seated-triceps-press-machine': [

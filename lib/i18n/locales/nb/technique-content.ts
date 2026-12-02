@@ -1,4 +1,13 @@
 export default {
+  'guide.selectorized-preacher-curl.scope': 'Scottcurl i maskin',
+  'guide.selectorized-preacher-curl.setup.0':
+    'Juster setet slik at overarmene hviler på puten og albuene er på høyde med dreiepunktet. Sett føttene flatt og grip håndtaket med håndflatene opp.',
+  'guide.selectorized-preacher-curl.movement.0':
+    'Bøy albuene og trekk håndtaket mot deg. Senk det rolig til armene er komfortabelt strukket ut.',
+  'guide.selectorized-preacher-curl.checks.0':
+    'Hold overarmene på puten og håndleddene rette.',
+  'guide.selectorized-preacher-curl.mistakes.0':
+    'Ikke trekk opp skuldrene, løft albuene eller la vektene slå ned.',
   'guide.standing-ski-erg.scope': 'Stående SkiErg',
   'guide.standing-ski-erg.setup.0':
     'Stå vendt mot apparatet med føttene i hoftebredde og lett bøyde knær. Hold begge håndtakene like over øyehøyde.',

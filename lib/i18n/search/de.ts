@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'selectorized-preacher-curl': [
+      'Scottcurls an der Maschine',
+      'Scottcurl Maschine',
+      'Scott-Curls sitzend',
+      'Bizepscurl am Scottgerät',
+    ],
     'standing-ski-erg': [
       'Skiergometer',
       'Ski-Ergometer',
@@ -301,6 +307,10 @@ export default {
     'lying-barbell-triceps-extension': ['Stirndrücken', 'French Press liegend'],
   },
   equipment: {
+    'selectorized-preacher-machine': [
+      'Scottcurlgerät',
+      'Bizepsmaschine mit Scottpolster',
+    ],
     'ski-erg-machine': ['Ski-Ergometer', 'SkiErg Doppelstock'],
     'recumbent-bike-machine': ['Liegeheimtrainer', 'Liegefahrrad-Ergometer'],
     'seated-triceps-press-machine': [

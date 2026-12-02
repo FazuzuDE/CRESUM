@@ -1,0 +1,82 @@
+{
+  "male": {
+    "start": {
+      "model": "male",
+      "phase": "start",
+      "artworkRevision": "selectorized-preacher-887-approved-r1",
+      "placementRevision": "preacher-upper-cover-wordmark-r1",
+      "sourceSha256": "344dddce801bba62b53ddee71637fcbb6274907346fdb49f8118f4ff136b1dd3",
+      "diptychSha256": "59acb34fbb857b9fe7d809c3064dd15fdd9eae97ceca1d2dde57fe978864ee47",
+      "matrixNormalized": [
+        0.0009482651, -9.96667e-5, 9.96667e-5, 0.0009482651, 0.5635118792,
+        0.1016904866
+      ],
+      "allowedOffsets": {
+        "x": [-0.006, 0.006],
+        "y": [-0.008, 0.008]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "dark-upper-cover-below-highlight",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "male",
+      "phase": "finish",
+      "artworkRevision": "selectorized-preacher-887-approved-r1",
+      "placementRevision": "preacher-upper-cover-wordmark-r1",
+      "sourceSha256": "7ff489266798e2e8c4ba1ce9cc7088e3106061e2ebe504eaab8b9190af82fe16",
+      "diptychSha256": "59acb34fbb857b9fe7d809c3064dd15fdd9eae97ceca1d2dde57fe978864ee47",
+      "matrixNormalized": [
+        0.0009482651, -9.96667e-5, 9.96667e-5, 0.0009482651, 0.5635118792,
+        0.1016904866
+      ],
+      "allowedOffsets": {
+        "x": [-0.006, 0.006],
+        "y": [-0.008, 0.008]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "dark-upper-cover-below-highlight",
+      "builtinWordmark": "cresum"
+    }
+  },
+  "female": {
+    "start": {
+      "model": "female",
+      "phase": "start",
+      "artworkRevision": "selectorized-preacher-887-approved-r1",
+      "placementRevision": "preacher-upper-cover-wordmark-r1",
+      "sourceSha256": "623c69fda76153090d568a561dcfe3a8c93a724905e6be7330dcfeb85ce73547",
+      "diptychSha256": "b2825c8e770d67d7664707d12a2a78fa3e4c9dedf36db965b175ffe3d8a9f009",
+      "matrixNormalized": [
+        0.0009482651, -9.96667e-5, 9.96667e-5, 0.0009482651, 0.5635118792,
+        0.1016904866
+      ],
+      "allowedOffsets": {
+        "x": [-0.006, 0.006],
+        "y": [-0.008, 0.008]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "dark-upper-cover-below-highlight",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "female",
+      "phase": "finish",
+      "artworkRevision": "selectorized-preacher-887-approved-r1",
+      "placementRevision": "preacher-upper-cover-wordmark-r1",
+      "sourceSha256": "315336c1ac6478414ff30e91b6b510f098eedc51b86ce1a0cf251ecea33686f8",
+      "diptychSha256": "b2825c8e770d67d7664707d12a2a78fa3e4c9dedf36db965b175ffe3d8a9f009",
+      "matrixNormalized": [
+        0.0009482651, -9.96667e-5, 9.96667e-5, 0.0009482651, 0.5635118792,
+        0.1016904866
+      ],
+      "allowedOffsets": {
+        "x": [-0.006, 0.006],
+        "y": [-0.008, 0.008]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "dark-upper-cover-below-highlight",
+      "builtinWordmark": "cresum"
+    }
+  }
+}

@@ -1,4 +1,13 @@
 export default {
+  'guide.selectorized-preacher-curl.scope': '坐姿器械牧師椅彎舉',
+  'guide.selectorized-preacher-curl.setup.0':
+    '調整座椅，讓上臂靠在軟墊上，手肘與轉軸對齊。雙腳踩穩，掌心朝上握住把手。',
+  'guide.selectorized-preacher-curl.movement.0':
+    '彎曲手肘將把手拉向身體，再慢慢放下，直到手臂自然伸展。',
+  'guide.selectorized-preacher-curl.checks.0':
+    '上臂全程貼住軟墊，手腕和前臂維持一直線。',
+  'guide.selectorized-preacher-curl.mistakes.0':
+    '不要聳肩或抬起手肘，也不要讓配重片猛然落下。',
   'guide.standing-ski-erg.scope': '站姿滑雪機',
   'guide.standing-ski-erg.setup.0':
     '面向機器站立，雙腳與髖同寬，膝蓋微彎。握住略高於視線的兩個握把。',

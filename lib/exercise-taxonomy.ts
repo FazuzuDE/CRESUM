@@ -39,6 +39,10 @@ export const equipmentTaxonomy = [
   { id: 'abdominal-crunch-machine', label: 'Abdominal crunch machine' },
   { id: 'rotary-torso-machine', label: 'Rotary torso machine' },
   {
+    id: 'selectorized-preacher-machine',
+    label: 'Preacher Curl Machine',
+  },
+  {
     id: 'ski-erg-machine',
     label: 'Ski Ergometer',
   },

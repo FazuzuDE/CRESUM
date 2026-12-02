@@ -8,6 +8,8 @@ import seatedAbdominalCrunchWordmark from '../assets/exercises/seated-abdominal-
 import seatedAbdominalCrunchEquipmentWordmark from '../assets/equipment/abdominal-crunch-machine-wordmark.json';
 import rotaryTorsoWordmark from '../assets/exercises/rotary-torso/wordmark-placement.json';
 import rotaryTorsoEquipmentWordmark from '../assets/equipment/rotary-torso-machine-wordmark.json';
+import selectorizedPreacherWordmark from '../assets/exercises/selectorized-preacher-curl/wordmark-placement.json';
+import selectorizedPreacherMachineWordmark from '../assets/equipment/selectorized-preacher-machine-wordmark.json';
 import standingSkiErgWordmark from '../assets/exercises/standing-ski-erg/wordmark-placement.json';
 import skiErgEquipmentWordmark from '../assets/equipment/ski-erg-machine-wordmark.json';
 import recumbentBikeWordmark from '../assets/exercises/recumbent-bike/wordmark-placement.json';
@@ -40,6 +42,8 @@ import machineHipThrustWordmark from '../assets/exercises/machine-hip-thrust/wor
 import hipThrustEquipmentWordmark from '../assets/equipment/hip-thrust-machine-wordmark.json';
 import inclineBarbellWordmark from '../assets/exercises/incline-barbell-bench-press/wordmark-placement.json';
 const artwork = {
+  'selectorized-preacher-curl': selectorizedPreacherWordmark,
+  'selectorized-preacher-machine': selectorizedPreacherMachineWordmark,
   'standing-ski-erg': standingSkiErgWordmark,
   'ski-erg-machine': skiErgEquipmentWordmark,
   'recumbent-bike': recumbentBikeWordmark,

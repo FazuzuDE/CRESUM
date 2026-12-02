@@ -1,4 +1,12 @@
 export default {
+  'guide.selectorized-preacher-curl.scope': 'मशीनवर बसून प्रीचर कर्ल',
+  'guide.selectorized-preacher-curl.setup.0':
+    'दंड पॅडवर आणि कोपर मशीनच्या फिरण्याच्या अक्षाशी जुळतील अशी सीट लावा. पाय टेकवा आणि तळहात वर ठेवून हँडल धरा.',
+  'guide.selectorized-preacher-curl.movement.0':
+    'कोपर वाकवून हँडल स्वतःकडे ओढा. हात आरामात सरळ होईपर्यंत ते हळू खाली सोडा.',
+  'guide.selectorized-preacher-curl.checks.0': 'दंड पॅडवर आणि मनगटे सरळ ठेवा.',
+  'guide.selectorized-preacher-curl.mistakes.0':
+    'खांदे उचलू नका, कोपर पॅडवरून उचलू नका आणि वजन आपटू देऊ नका.',
   'guide.standing-ski-erg.scope': 'उभे राहून स्की एर्ग',
   'guide.standing-ski-erg.setup.0':
     'यंत्रासमोर नितंबांच्या रुंदीएवढे पाय ठेवून उभे राहा, गुडघे किंचित वाकवा. दोन्ही हँडल डोळ्यांच्या थोडे वर धरा.',

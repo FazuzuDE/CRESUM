@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.selectorized-preacher-curl': 'พรีเชอร์เคิร์ลแบบนั่งด้วยเครื่อง',
+  'catalog.equipment.selectorized-preacher-machine': 'เครื่องพรีเชอร์เคิร์ล',
   'catalog.exercise.standing-ski-erg': 'สกีเอิร์กท่ายืน',
   'catalog.equipment.ski-erg-machine': 'เครื่องสกีเอิร์ก',
   'catalog.exercise.recumbent-bike': 'จักรยานออกกำลังกายแบบมีพนักพิง',
