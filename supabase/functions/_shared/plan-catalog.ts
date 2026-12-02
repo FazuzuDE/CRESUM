@@ -105,7 +105,6 @@ export default {
   'cable-crunch': 'cable-crunch',
   'seated-abdominal-crunch': 'seated-abdominal-crunch',
   'rotary-torso': 'rotary-torso',
-  'recumbent-bike': 'recumbent-bike',
   'seated-triceps-press': 'seated-triceps-press',
   'machine-seated-back-extension': 'machine-seated-back-extension',
   'back-extension': 'back-extension',
