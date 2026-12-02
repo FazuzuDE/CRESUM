@@ -26,13 +26,21 @@ final class ImportTests: XCTestCase {
         let dest = try XCTUnwrap(CGImageDestinationCreateWithData(output, UTType.jpeg.identifier as CFString, 1, nil))
         let tags: [CFString: Any] = [
             kCGImagePropertyOrientation: 6,
+            kCGImageDestinationEmbedThumbnail: true,
+            kCGImagePropertyExifDictionary: [kCGImagePropertyExifDateTimeOriginal: "2001:02:03 04:05:06"],
             kCGImagePropertyGPSDictionary: [kCGImagePropertyGPSLatitude: 52.0, kCGImagePropertyGPSLatitudeRef: "N"],
             kCGImagePropertyTIFFDictionary: [kCGImagePropertyTIFFArtist: "CRESUM_SYNTHETIC_AUTHOR"],
             kCGImagePropertyIPTCDictionary: [kCGImagePropertyIPTCCaptionAbstract: "CRESUM_SYNTHETIC_CAPTION"]
         ]
         CGImageDestinationAddImage(dest, try XCTUnwrap(context.makeImage()), tags as CFDictionary)
         XCTAssertTrue(CGImageDestinationFinalize(dest))
-        return output as Data
+        // Include an independent XMP packet as well as the Image I/O-generated tags.
+        let xmp = Data(("http://ns.adobe.com/xap/1.0/\0" +
+            #"<x:xmpmeta xmlns:x="adobe:ns:meta/"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><rdf:Description xmlns:xmp="http://ns.adobe.com/xap/1.0/" xmp:Label="CRESUM_SYNTHETIC_XMP"/></rdf:RDF></x:xmpmeta>"#).utf8)
+        let length = xmp.count + 2
+        let image = output as Data
+        return Data(image.prefix(2)) + Data([0xff, 0xe1, UInt8(length >> 8), UInt8(length & 255)]) +
+            xmp + Data(image.dropFirst(2))
     }
 
     private func properties(_ bytes: Data) throws -> [CFString: Any] {
@@ -40,8 +48,17 @@ final class ImportTests: XCTestCase {
         return try XCTUnwrap(CGImageSourceCopyPropertiesAtIndex(image, 0, nil) as? [CFString: Any])
     }
 
+    private func testProtection(_ url: URL) throws -> String? {
+        #if targetEnvironment(simulator)
+        // The simulator has no device Data Protection keybag.
+        return FileProtectionType.complete.rawValue
+        #else
+        return try PhotoDiary.fileProtection(url)
+        #endif
+    }
+
     private func store(key: SymmetricKey, quota: Int = 128 * 1024 * 1024) -> PhotoDiary {
-        PhotoDiary(root: root, owner: owner, quota: quota) { _, _ in key }
+        PhotoDiary(root: root, owner: owner, quota: quota, readProtection: testProtection) { _, _ in key }
     }
 
     private func record(_ id: UUID) -> URL {
@@ -53,6 +70,8 @@ final class ImportTests: XCTestCase {
         let input = try properties(raw)
         XCTAssertNotNil(input[kCGImagePropertyGPSDictionary])
         XCTAssertEqual(input[kCGImagePropertyOrientation] as? Int, 6)
+        XCTAssertNotNil(raw.range(of: Data("2001:02:03 04:05:06".utf8)))
+        XCTAssertNotNil(raw.range(of: Data("CRESUM_SYNTHETIC_XMP".utf8)))
         let source = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString + ".jpg")
         try raw.write(to: source)
         defer { try? FileManager.default.removeItem(at: source) }
@@ -73,6 +92,10 @@ final class ImportTests: XCTestCase {
         XCTAssertEqual(output[kCGImagePropertyPixelHeight] as? Int, 64)
         XCTAssertNil(output[kCGImagePropertyGPSDictionary])
         XCTAssertNil(output[kCGImagePropertyIPTCDictionary])
+        XCTAssertNil(reopened.jpeg.range(of: Data("2001:02:03 04:05:06".utf8)))
+        XCTAssertNil(reopened.jpeg.range(of: Data("CRESUM_SYNTHETIC_XMP".utf8)))
+        let sanitized = try XCTUnwrap(CGImageSourceCreateWithData(reopened.jpeg as CFData, nil))
+        XCTAssertNil(CGImageSourceCreateThumbnailAtIndex(sanitized, 0, nil))
         XCTAssertNil(reopened.jpeg.range(of: Data("CRESUM_SYNTHETIC_AUTHOR".utf8)))
         XCTAssertNil(reopened.jpeg.range(of: Data("CRESUM_SYNTHETIC_CAPTION".utf8)))
         let stored = try Data(contentsOf: record(id))
@@ -93,6 +116,18 @@ final class ImportTests: XCTestCase {
         do { _ = try await diary.read(id); XCTFail("Accepted damaged ciphertext") } catch { }
     }
 
+    func testUnverifiedFileProtectionPreventsPublishingPhoto() async throws {
+        let key = SymmetricKey(size: .bits256)
+        let diary = PhotoDiary(root: root, owner: owner, quota: 10000, readProtection: { url in
+            // Inject a failed readback after writing the ciphertext to staging.
+            return url.pathExtension == "partial" ? nil : FileProtectionType.complete.rawValue
+        }) { _, _ in key }
+        do { _ = try await diary.importPhoto(fixture(), day: day); XCTFail("Published without protection") }
+        catch DiaryError.protection { }
+        let files = try FileManager.default.contentsOfDirectory(atPath: root.appendingPathComponent(owner.uuidString).path)
+        XCTAssertTrue(files.isEmpty)
+    }
+
     func testMissingKeyQuotaAndRecoveryPreserveCommittedPhoto() async throws {
         let raw = try fixture()
         let key = SymmetricKey(size: .bits256)
@@ -101,7 +136,7 @@ final class ImportTests: XCTestCase {
         let saved = try Data(contentsOf: record(id))
         let partial = record(id).deletingPathExtension().appendingPathExtension("partial")
         try saved.write(to: partial)
-        let missing = PhotoDiary(root: root, owner: owner, quota: 10000) { _, canCreate in
+        let missing = PhotoDiary(root: root, owner: owner, quota: 10000, readProtection: testProtection) { _, canCreate in
             XCTAssertFalse(canCreate)
             throw DiaryError.unavailableKey
         }

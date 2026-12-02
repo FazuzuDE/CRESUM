@@ -20,6 +20,7 @@ public final class PhotoDiary {
     private let directory: URL
     private let quota: Int
     private let key: (UUID, Bool) throws -> SymmetricKey
+    private let readProtection: (URL) throws -> String?
     private let fm = FileManager.default
     private static let version: UInt8 = 1
 
@@ -30,10 +31,13 @@ public final class PhotoDiary {
                   quota: 128 * 1024 * 1024, key: DiaryKey.load)
     }
 
-    init(root: URL, owner: UUID, quota: Int, key: @escaping (UUID, Bool) throws -> SymmetricKey) {
+    init(root: URL, owner: UUID, quota: Int,
+         readProtection: @escaping (URL) throws -> String? = PhotoDiary.fileProtection,
+         key: @escaping (UUID, Bool) throws -> SymmetricKey) {
         self.owner = owner
         self.directory = root.appendingPathComponent(owner.uuidString, isDirectory: true)
         self.quota = quota
+        self.readProtection = readProtection
         self.key = key
     }
 
@@ -126,11 +130,14 @@ public final class PhotoDiary {
         flags.isExcludedFromBackup = true
         try url.setResourceValues(flags)
         let checked = URL(fileURLWithPath: url.path)
-        let value = try fm.attributesOfItem(atPath: url.path)[.protectionKey]
-        let protection = (value as? FileProtectionType)?.rawValue ?? (value as? String)
         guard try checked.resourceValues(forKeys: [.isExcludedFromBackupKey]).isExcludedFromBackup == true,
-              protection == FileProtectionType.complete.rawValue
+              try readProtection(checked) == FileProtectionType.complete.rawValue
         else { throw DiaryError.protection }
+    }
+
+    static func fileProtection(_ url: URL) throws -> String? {
+        let value = try FileManager.default.attributesOfItem(atPath: url.path)[.protectionKey]
+        return (value as? FileProtectionType)?.rawValue ?? (value as? String)
     }
 
     private func recordURL(_ id: UUID) -> URL {

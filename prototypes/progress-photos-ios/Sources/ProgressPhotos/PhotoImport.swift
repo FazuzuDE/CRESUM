@@ -33,7 +33,7 @@ enum PhotoImport {
               let width = props[kCGImagePropertyPixelWidth] as? Int,
               let height = props[kCGImagePropertyPixelHeight] as? Int,
               width > 0, height > 0, width <= 32768, height <= 32768,
-              width <= 48_000_000 / height
+              width <= 64_000_000 / height
         else { throw DiaryError.invalidPhoto }
         let thumbnail: [CFString: Any] = [
             kCGImageSourceCreateThumbnailFromImageAlways: true,

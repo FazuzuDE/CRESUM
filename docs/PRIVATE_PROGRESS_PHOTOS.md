@@ -5,10 +5,13 @@ Engineering specification for the approved
 The [iOS import prototype](../prototypes/progress-photos-ios) exercises the
 system item-provider callback, Image I/O normalization, authenticated storage,
 and recovery using synthetic images. The Swift package is isolated from the
-production app.
+production app. The prototype accepts single-image JPEG, PNG and HEIC input
+up to 24 MiB, 64 million pixels and 32,768 pixels per side.
 
 Run `xcodebuild test -scheme ProgressPhotos -destination 'platform=iOS Simulator,name=<installed iPhone>'`
 from the package directory on a Mac. The tests use CryptoKit with a test key.
+Simulator tests substitute the hardware protection-class readback and cover
+failed readback at staging. They apply and read back the backup exclusion flag.
 The live initializer uses Keychain. Verify Keychain access across lock/unlock,
 file protection on physical hardware, OS backup/restore and device transfer
 in a signed build. Android implementation and product UI are pending.
