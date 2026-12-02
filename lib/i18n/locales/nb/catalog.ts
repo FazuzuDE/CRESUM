@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.seated-triceps-press': 'Sittende tricepspress i apparat',
+  'catalog.equipment.seated-triceps-press-machine':
+    'Apparat for sittende tricepspress',
   'catalog.exercise.machine-seated-back-extension': 'Sittende ryggstrekk',
   'catalog.equipment.seated-back-extension-machine':
     'Maskin for sittende ryggstrekk',

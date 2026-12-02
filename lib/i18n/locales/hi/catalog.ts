@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.seated-triceps-press': 'बैठकर मशीन पर ट्राइसेप्स प्रेस',
+  'catalog.equipment.seated-triceps-press-machine': 'बैठकर ट्राइसेप्स प्रेस की मशीन',
   'catalog.exercise.machine-seated-back-extension': 'बैठकर पीठ सीधी करना',
   'catalog.equipment.seated-back-extension-machine':
     'बैठकर पीठ सीधी करने की मशीन',

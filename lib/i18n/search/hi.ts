@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search-only aliases. They never change exercise identities or stored names.
   exercise: {
+    'seated-triceps-press': [
+      'सीटेड ट्राइसेप्स प्रेस',
+      'ट्राइसेप्स प्रेस मशीन',
+      'बैठकर मशीन डिप',
+    ],
     'machine-seated-back-extension': [
       'सीटेड बैक एक्सटेंशन',
       'मशीन पर पीठ सीधी करना',
@@ -398,6 +403,7 @@ export default {
   },
 
   equipment: {
+    'seated-triceps-press-machine': ['सीटेड ट्राइसेप्स प्रेस', 'ट्राइसेप्स प्रेस मशीन'],
     'seated-back-extension-machine': ['बैक एक्सटेंशन मशीन', 'कमर सीधी करने की मशीन'],
     'rotary-torso-machine': ['टॉर्सो रोटेशन मशीन', 'धड़ घुमाने का उपकरण'],
     'abdominal-crunch-machine': ['एब मशीन', 'सीटेड क्रंच मशीन'],

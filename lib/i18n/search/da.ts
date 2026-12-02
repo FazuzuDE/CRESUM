@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'seated-triceps-press': [
+      'tricepspres i maskine',
+      'siddende tricepspres',
+      'siddende dips i maskine',
+    ],
     'machine-seated-back-extension': [
       'siddende rygekstension',
       'rygstræk i maskine',
@@ -471,6 +476,10 @@ export default {
     ],
   },
   equipment: {
+    'seated-triceps-press-machine': [
+      'tricepspres i maskine',
+      'siddende tricepspres',
+    ],
     'seated-back-extension-machine': [
       'rygstrækmaskine',
       'maskine til rygekstension',

@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'seated-triceps-press': [
+      'tlak na triceps vsedě',
+      'tricepsový tlak na stroji',
+      'dipy vsedě na stroji',
+    ],
     'machine-seated-back-extension': [
       'záklon vsedě na stroji',
       'extenze zad na stroji',
@@ -323,6 +328,10 @@ export default {
     ],
   },
   equipment: {
+    'seated-triceps-press-machine': [
+      'tlak na triceps vsedě',
+      'tricepsový tlak na stroji',
+    ],
     'seated-back-extension-machine': [
       'stroj na extenzi zad',
       'stroj na procvičení beder',

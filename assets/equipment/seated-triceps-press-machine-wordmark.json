@@ -1,0 +1,82 @@
+{
+  "male": {
+    "start": {
+      "model": "male",
+      "phase": "start",
+      "artworkRevision": "seated-triceps-press-machine-equipment-r1",
+      "placementRevision": "seated-triceps-press-machine-wordmark-r1",
+      "sourceSha256": "c5285b0bcde884802679c862295a9f327c8684ed34a03086d5be660f5545f65b",
+      "diptychSha256": "cf6178dad42a6fce53fb469423b26867dafe67be42747c7cf9d59e1cc0f11838",
+      "matrixNormalized": [
+        0.0009859645, 6.89454e-5, -6.89454e-5, 0.0009859645, 0.191104578,
+        0.8428943987
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-silver-lower-crossbar",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "male",
+      "phase": "finish",
+      "artworkRevision": "seated-triceps-press-machine-equipment-r1",
+      "placementRevision": "seated-triceps-press-machine-wordmark-r1",
+      "sourceSha256": "c5285b0bcde884802679c862295a9f327c8684ed34a03086d5be660f5545f65b",
+      "diptychSha256": "cf6178dad42a6fce53fb469423b26867dafe67be42747c7cf9d59e1cc0f11838",
+      "matrixNormalized": [
+        0.0009859645, 6.89454e-5, -6.89454e-5, 0.0009859645, 0.191104578,
+        0.8428943987
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-silver-lower-crossbar",
+      "builtinWordmark": "cresum"
+    }
+  },
+  "female": {
+    "start": {
+      "model": "female",
+      "phase": "start",
+      "artworkRevision": "seated-triceps-press-machine-equipment-r1",
+      "placementRevision": "seated-triceps-press-machine-wordmark-r1",
+      "sourceSha256": "c5285b0bcde884802679c862295a9f327c8684ed34a03086d5be660f5545f65b",
+      "diptychSha256": "cf6178dad42a6fce53fb469423b26867dafe67be42747c7cf9d59e1cc0f11838",
+      "matrixNormalized": [
+        0.0009859645, 6.89454e-5, -6.89454e-5, 0.0009859645, 0.191104578,
+        0.8428943987
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-silver-lower-crossbar",
+      "builtinWordmark": "cresum"
+    },
+    "finish": {
+      "model": "female",
+      "phase": "finish",
+      "artworkRevision": "seated-triceps-press-machine-equipment-r1",
+      "placementRevision": "seated-triceps-press-machine-wordmark-r1",
+      "sourceSha256": "c5285b0bcde884802679c862295a9f327c8684ed34a03086d5be660f5545f65b",
+      "diptychSha256": "cf6178dad42a6fce53fb469423b26867dafe67be42747c7cf9d59e1cc0f11838",
+      "matrixNormalized": [
+        0.0009859645, 6.89454e-5, -6.89454e-5, 0.0009859645, 0.191104578,
+        0.8428943987
+      ],
+      "allowedOffsets": {
+        "x": [-0.01, 0.01],
+        "y": [-0.005, 0.005]
+      },
+      "allowedScale": [0.65, 1.0],
+      "surface": "flat-silver-lower-crossbar",
+      "builtinWordmark": "cresum"
+    }
+  }
+}

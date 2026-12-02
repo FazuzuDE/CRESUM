@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'seated-triceps-press': [
+      'Trizepsdrücken sitzend',
+      'sitzende Trizepspresse',
+      'Trizeps-Drückmaschine',
+      'Dip-Maschine im Sitzen',
+    ],
     'machine-seated-back-extension': [
       'Rückenstrecken am Gerät',
       'Rückenstrecker sitzend',
@@ -283,6 +289,10 @@ export default {
     'lying-barbell-triceps-extension': ['Stirndrücken', 'French Press liegend'],
   },
   equipment: {
+    'seated-triceps-press-machine': [
+      'Trizepsdrücken sitzend',
+      'Trizeps-Drückmaschine',
+    ],
     'seated-back-extension-machine': [
       'Rückenstreckgerät',
       'Maschine für Rückenextension',

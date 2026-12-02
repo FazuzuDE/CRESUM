@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.seated-triceps-press': 'Presse à triceps assise',
+  'catalog.equipment.seated-triceps-press-machine':
+    'Machine de presse à triceps assise',
   'catalog.exercise.machine-seated-back-extension': 'Extension du dos assis',
   'catalog.equipment.seated-back-extension-machine':
     'Machine d’extension du dos assis',

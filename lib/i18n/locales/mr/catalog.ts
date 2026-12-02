@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.seated-triceps-press': 'बसून मशीनवर ट्रायसेप्स प्रेस',
+  'catalog.equipment.seated-triceps-press-machine':
+    'बसून ट्रायसेप्स प्रेस करण्याचे मशीन',
   'catalog.exercise.machine-seated-back-extension': 'बसून पाठ सरळ करणे',
   'catalog.equipment.seated-back-extension-machine': 'बसून पाठ सरळ करण्याचे यंत्र',
   'catalog.exercise.rotary-torso': 'बसून धड फिरवणे',

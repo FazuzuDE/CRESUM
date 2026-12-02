@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.seated-triceps-press': 'Жим на трицепс сидя в тренажёре',
+  'catalog.equipment.seated-triceps-press-machine':
+    'Тренажёр для жима на трицепс сидя',
   'catalog.exercise.machine-seated-back-extension': 'Разгибание спины сидя',
   'catalog.equipment.seated-back-extension-machine':
     'Тренажёр для разгибания спины сидя',

@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'seated-triceps-press': [
+      'zittende tricepspress',
+      'tricepspressmachine',
+      'zittende dip op een toestel',
+    ],
     'machine-seated-back-extension': [
       'rugstrekken zittend',
       'rugextensie op de machine',
@@ -361,6 +366,10 @@ export default {
     ],
   },
   equipment: {
+    'seated-triceps-press-machine': [
+      'zittende tricepspress',
+      'tricepspressmachine',
+    ],
     'seated-back-extension-machine': [
       'rugextensiemachine',
       'toestel voor rugstrekken',

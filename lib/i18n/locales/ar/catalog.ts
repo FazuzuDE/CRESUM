@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.seated-triceps-press':
+    'ضغط العضلة ثلاثية الرؤوس على الجهاز جلوسًا',
+  'catalog.equipment.seated-triceps-press-machine': 'جهاز ضغط الترايسبس جلوسًا',
   'catalog.exercise.machine-seated-back-extension': 'تمديد الظهر جلوسًا',
   'catalog.equipment.seated-back-extension-machine': 'جهاز تمديد الظهر جلوسًا',
   'catalog.exercise.rotary-torso': 'دوران الجذع جلوسًا',

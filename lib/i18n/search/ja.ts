@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'seated-triceps-press': [
+      'シーテッドトライセプスプレス',
+      'トライセプスプレスマシン',
+      'シーテッドディップマシン',
+    ],
     'machine-seated-back-extension': [
       '座位バックエクステンション',
       'マシンバックエクステンション',
@@ -370,6 +375,10 @@ export default {
     ],
   },
   equipment: {
+    'seated-triceps-press-machine': [
+      'シーテッドトライセプスプレス',
+      'トライセプスプレスマシン',
+    ],
     'seated-back-extension-machine': [
       'バックエクステンションマシン',
       '腰部伸展マシン',

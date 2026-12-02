@@ -1,4 +1,12 @@
 export default {
+  'guide.seated-triceps-press.scope': 'Press de tríceps sentado na máquina',
+  'guide.seated-triceps-press.setup.0':
+    'Ajusta o banco para alcançares as pegas com os cotovelos fletidos. Encosta as costas ao apoio e assenta os pés no chão.',
+  'guide.seated-triceps-press.movement.0':
+    'Expira ao empurrar as pegas para baixo, estendendo os cotovelos sem brusquidão. Inspira no regresso controlado.',
+  'guide.seated-triceps-press.checks.0': 'Mantém os pulsos direitos.',
+  'guide.seated-triceps-press.mistakes.0':
+    'Não encolhas os ombros, não te inclines para a frente e não deixes cair a carga.',
   'guide.machine-seated-back-extension.scope': 'Extensão das costas sentado',
   'guide.machine-seated-back-extension.setup.0':
     'Escolhe uma carga leve, apoia ambos os pés na plataforma e encosta a parte superior das costas ao rolo.',

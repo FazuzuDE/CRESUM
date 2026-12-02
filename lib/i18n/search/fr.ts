@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'seated-triceps-press': [
+      'presse triceps assise',
+      'dips assis à la machine',
+      'développé triceps assis à la machine',
+    ],
     'machine-seated-back-extension': [
       'extension lombaire assis',
       'extension du dos à la machine',
@@ -277,6 +282,10 @@ export default {
     ],
   },
   equipment: {
+    'seated-triceps-press-machine': [
+      'presse triceps assise',
+      'dips assis à la machine',
+    ],
     'seated-back-extension-machine': [
       'machine à lombaires',
       'appareil d’extension lombaire',

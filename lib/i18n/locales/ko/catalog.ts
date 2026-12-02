@@ -1,4 +1,7 @@
 export default {
+  'catalog.exercise.seated-triceps-press': '시티드 머신 트라이셉스 프레스',
+  'catalog.equipment.seated-triceps-press-machine':
+    '시티드 트라이셉스 프레스 머신',
   'catalog.exercise.machine-seated-back-extension':
     '앉아서 하는 머신 백 익스텐션',
   'catalog.equipment.seated-back-extension-machine':

@@ -1,4 +1,12 @@
 export default {
+  'guide.seated-triceps-press.scope': 'Zittende tricepspress op een toestel',
+  'guide.seated-triceps-press.setup.0':
+    'Stel de zitting zo af dat je de handgrepen met gebogen ellebogen bereikt. Houd je rug tegen de leuning en je voeten plat op de vloer.',
+  'guide.seated-triceps-press.movement.0':
+    'Adem uit en duw de handgrepen soepel omlaag door je ellebogen te strekken. Adem in terwijl je de handgrepen beheerst terug laat komen.',
+  'guide.seated-triceps-press.checks.0': 'Houd je polsen recht.',
+  'guide.seated-triceps-press.mistakes.0':
+    'Trek je schouders niet op, buig niet naar voren en laat het gewicht niet vallen.',
   'guide.machine-seated-back-extension.scope': 'Zittende rugextensie',
   'guide.machine-seated-back-extension.setup.0':
     'Kies een licht gewicht, plaats beide voeten op de voetplaat en laat je bovenrug tegen de rol rusten.',

@@ -1,4 +1,8 @@
 export default {
+  'catalog.exercise.seated-triceps-press':
+    'Press de tríceps sentado na máquina',
+  'catalog.equipment.seated-triceps-press-machine':
+    'Máquina de press de tríceps sentado',
   'catalog.exercise.machine-seated-back-extension':
     'Extensão das costas sentado',
   'catalog.equipment.seated-back-extension-machine':

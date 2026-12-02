@@ -1,4 +1,12 @@
 export default {
+  'guide.seated-triceps-press.scope': 'بیٹھ کر مشین پر ٹرائی سیپس پریس',
+  'guide.seated-triceps-press.setup.0':
+    'نشست کو اس طرح ترتیب دیں کہ کہنیاں موڑ کر دستے پکڑ سکیں۔ کمر کو پشت سے لگائیں اور پاؤں فرش پر رکھیں۔',
+  'guide.seated-triceps-press.movement.0':
+    'سانس باہر نکالتے ہوئے کہنیوں کو نرمی سے سیدھا کریں اور دستے نیچے دبائیں۔ سانس لیتے ہوئے دستوں کو قابو سے واپس آنے دیں۔',
+  'guide.seated-triceps-press.checks.0': 'کلائیوں کو سیدھا رکھیں۔',
+  'guide.seated-triceps-press.mistakes.0':
+    'کندھے نہ اچکائیں، آگے نہ جھکیں اور وزن کو یک دم نہ گرنے دیں۔',
   'guide.machine-seated-back-extension.scope': 'بیٹھ کر کمر سیدھی کرنا',
   'guide.machine-seated-back-extension.setup.0':
     'ہلکا وزن چنیں، دونوں پاؤں پلیٹ پر رکھیں اور اوپری کمر رولر سے ٹکائیں۔',

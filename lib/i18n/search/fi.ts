@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'seated-triceps-press': [
+      'istuva ojentajapunnerrus',
+      'ojentajapunnerrus laitteessa',
+      'istuen tehtävä dippi laitteessa',
+    ],
     'machine-seated-back-extension': [
       'selänojennus istuen',
       'selän ojennus laitteessa',
@@ -465,6 +470,10 @@ export default {
     ],
   },
   equipment: {
+    'seated-triceps-press-machine': [
+      'istuva ojentajapunnerrus',
+      'ojentajapunnerrus laitteessa',
+    ],
     'seated-back-extension-machine': [
       'laite selän ojennukseen',
       'alaselän ojennuslaite',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.seated-triceps-press': 'Triceps press duduk dengan mesin',
+  'catalog.equipment.seated-triceps-press-machine': 'Mesin triceps press duduk',
   'catalog.exercise.machine-seated-back-extension': 'Ekstensi Punggung Duduk',
   'catalog.equipment.seated-back-extension-machine':
     'Mesin Ekstensi Punggung Duduk',

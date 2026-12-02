@@ -1,4 +1,13 @@
 export default {
+  'guide.seated-triceps-press.scope':
+    'Istuen tehtävä ojentajapunnerrus laitteessa',
+  'guide.seated-triceps-press.setup.0':
+    'Säädä istuin niin, että yllät kahvoihin kyynärpäät koukussa. Pidä selkä tukea vasten ja jalkapohjat lattiassa.',
+  'guide.seated-triceps-press.movement.0':
+    'Hengitä ulos ja työnnä kahvat tasaisesti alas ojentamalla kyynärpäät ilman nykäisyä. Palauta kahvat hallitusti sisäänhengityksen aikana.',
+  'guide.seated-triceps-press.checks.0': 'Pidä ranteet suorina.',
+  'guide.seated-triceps-press.mistakes.0':
+    'Älä kohauta hartioita, nojaa eteen tai päästä painopakkaa putoamaan.',
   'guide.machine-seated-back-extension.scope': 'Selän ojennus istuen',
   'guide.machine-seated-back-extension.setup.0':
     'Valitse kevyt kuorma, aseta molemmat jalat levylle ja nojaa yläselällä rullaan.',
