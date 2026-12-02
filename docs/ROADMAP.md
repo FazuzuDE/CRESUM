@@ -11,6 +11,8 @@ See [detailed specification](COMPETITIVE_ROADMAP.md#follow-up--approved-2026-11-
 The [deload week specification](COMPETITIVE_ROADMAP.md#p1--deload) defines a
 manual flow in the assigned program schedule. Physical iOS and Android
 acceptance is pending.
+The [private photo diary specification](PRIVATE_PROGRESS_PHOTOS.md) prepares
+native storage, backup exclusion, and reset verification before implementation.
 
 ## P0.3 fast set entry — approved 2026-11-29
 
