@@ -637,6 +637,10 @@ eligibility and progression rules, stable segment identity, undo/removal,
 backup/import and cloud capability before enabling. Do not reinterpret legacy
 sets or duplicate volume; unsupported sync must preserve local logs.
 
+See [Additional workout set logging](WORKOUT_SET_EXTENSIONS.md) for the first
+implementation contract and its verification cases. App implementation and
+device acceptance are pending.
+
 ### P1 — Remaining workout duration estimate
 
 Extend existing workout/rest/cardio and observed-rest data, not another timer.
