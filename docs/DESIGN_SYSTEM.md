@@ -1422,6 +1422,14 @@ Future Profile → **Account & Sync** is separate from Data. Signed out, explain
 
 ## 9. Workout UI
 
+### Barbell plate calculator
+
+Open a page inside the existing set editor. Group the target and bar weight
+above the result, with per-side plates grouped by weight. Label a reachable
+lower total explicitly. Keep inventory editable beneath the result and the
+weight action below the scroll area. Use the existing surface, typography and
+action tokens. Returning to set entry preserves the other draft fields.
+
 ### Guided Workout Builder
 
 Use one obvious primary action per focused step: Workout Name → Exercise Library single selection → planned sets/optional starting weight → ordered composition → Save Workout. Keep Back and Cancel distinct; Back retains the local draft, and Cancel confirms before discarding meaningful changes. Use existing type, color, spacing, radius and card tokens. Exact manual weight entry remains available; no inferred or recommended weight is shown here. Planned values must be labeled as editable starting values, not performed sets.

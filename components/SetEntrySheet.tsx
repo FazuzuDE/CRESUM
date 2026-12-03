@@ -23,7 +23,9 @@ import * as Haptics from 'expo-haptics';
 import { AppPicker } from './AppPicker';
 import { AppButton } from './AppButton';
 import { SegmentedControl } from './SegmentedControl';
+import { PlateCalculator } from './PlateCalculator';
 import { useWeightUnits } from './WeightUnitsProvider';
+import type { PlateSetup } from '@/lib/plate-calculator';
 import { displayWeight, storedWeight } from '@/lib/weight-units';
 import { useLocalization } from './LocalizationProvider';
 import { formatEntryNumber, formatNumber } from '@/lib/i18n/format';
@@ -61,6 +63,8 @@ export function SetEntrySheet({
   onSave,
   incomplete = [],
   onApply,
+  plateSetup,
+  onPlateSetup,
 }: {
   set: WorkoutSet;
   setNumber: number;
@@ -75,6 +79,8 @@ export function SetEntrySheet({
   ) => void;
   incomplete?: readonly { id: string; index: number }[];
   onApply?: (ids: readonly string[], values: SetValues) => void;
+  plateSetup?: PlateSetup;
+  onPlateSetup?: (setup: PlateSetup) => void;
 }) {
   const colors = useAppColors();
   const s = useStyles();
@@ -99,6 +105,7 @@ export function SetEntrySheet({
   );
   const [failure, setFailure] = useState(set.performedToFailure === true);
   const [mode, setMode] = useState<'wheel' | 'keypad'>('wheel');
+  const [calculatorOpen, setCalculatorOpen] = useState(false);
   const [confirmation, setConfirmation] = useState<{
     sets: typeof incomplete;
     values: SetValues;
@@ -150,6 +157,8 @@ export function SetEntrySheet({
     ) !== undefined;
   const canSave = valid && extensionsValid;
   const bilateral = draft.otherSideReps !== undefined;
+  const showCalculator =
+    repetitions && !bilateral && exercise?.equipment.includes('barbell');
   const canCopy =
     previous &&
     entryIsValid(previous, libraryId) &&
@@ -265,21 +274,42 @@ export function SetEntrySheet({
     }
   };
   const summary = entrySummary(values);
+  const closeCalculator = () => {
+    Keyboard.dismiss();
+    setCalculatorOpen(false);
+  };
+  const closePage = calculatorOpen
+    ? closeCalculator
+    : confirmation
+      ? () => setConfirmation(undefined)
+      : onCancel;
   return (
     <Modal
       visible
       animationType="slide"
       presentationStyle="pageSheet"
-      allowSwipeDismissal
-      onRequestClose={
-        confirmation ? () => setConfirmation(undefined) : onCancel
-      }
-      swipeBack={{
-        onPress: confirmation ? () => setConfirmation(undefined) : onCancel,
-      }}
+      allowSwipeDismissal={!calculatorOpen}
+      onRequestClose={closePage}
+      swipeBack={{ onPress: closePage }}
     >
       <SafeAreaView style={s.root}>
-        {confirmation ? (
+        {calculatorOpen ? (
+          <PlateCalculator
+            key={unit}
+            targetWeight={draft.weight}
+            initialSetup={plateSetup}
+            disabled={busy}
+            onCancel={closeCalculator}
+            onApply={(weight, setup) => {
+              if (busy) return;
+              retainWheelValues({ weight });
+              change('weight', weight);
+              setError(false);
+              onPlateSetup?.(setup);
+              closeCalculator();
+            }}
+          />
+        ) : confirmation ? (
           <ScrollView contentContainerStyle={s.confirmation}>
             <Text style={s.title} accessibilityRole="header">
               {t('entry.applyIncomplete')}
@@ -459,6 +489,17 @@ export function SetEntrySheet({
               contentContainerStyle={s.footerContent}
               keyboardShouldPersistTaps="handled"
             >
+              {showCalculator ? (
+                <AppButton
+                  title={t('plates.title')}
+                  secondary
+                  disabled={locked}
+                  onPress={() => {
+                    Keyboard.dismiss();
+                    setCalculatorOpen(true);
+                  }}
+                />
+              ) : null}
               <View style={s.adjusters}>
                 {keys.map((k) => (
                   <View key={k} style={s.adjuster}>

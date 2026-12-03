@@ -1,5 +1,12 @@
 # CRESUM Decision Log
 
+## 2026-12-03 — Barbell plate calculator
+
+The owner selected the plate calculator as the next P1 delivery. Calculate
+symmetrical barbell loading with the selected workout unit and editable
+plate-pair stock. Applying a result updates only the draft weight. See
+[the product behavior](PRODUCT.md#barbell-plate-calculator).
+
 ## 2026-12-03 — Immediate record feedback
 
 Show a brief Workout banner after a working set improves a comparable record

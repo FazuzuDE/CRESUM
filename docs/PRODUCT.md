@@ -117,6 +117,15 @@ draft. Apply to incomplete sets previews the targets and values, then saves the
 approved weight and repetitions, including both sides where relevant. Completed
 sets and existing rest deadlines keep their values.
 
+### Barbell plate calculator
+
+Open the calculator while editing an unfinished barbell set. Start with the
+draft weight and the selected unit, then adjust the total, bar weight and
+available plate pairs. Show the load for each side and the achievable total
+at or below the target. Using a result fills the weight draft. Saving the set
+still requires the usual explicit action. The Workout screen reuses applied
+calculator settings in the same unit while it remains mounted.
+
 ## Optional Home design — approved 2026-11-28
 
 **Profile → Appearance → Home design** offers **Original** (default) and **bca**. The choice is an offline device appearance preference and does not change saved workouts, templates, history, program, global color mode or the Original widget order. bca serves the same Start/Resume, calendar and saved-workout actions with a route-inspired layout. Plan targets and actual previous values are distinct.
