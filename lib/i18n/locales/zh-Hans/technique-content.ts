@@ -1,4 +1,13 @@
 export default {
+  'guide.dead-bug.scope': '死虫式',
+  'guide.dead-bug.setup.0':
+    '仰卧，双臂垂直向上伸直，屈髋和屈膝约90°，膝盖位于髋部正上方。',
+  'guide.dead-bug.movement.0':
+    '一侧手臂向头顶后方伸出，同时将对侧腿朝地面伸直。缓慢回到起始姿势，再换边。',
+  'guide.dead-bug.checks.0':
+    '另一侧手臂保持垂直，另一侧膝盖留在髋部正上方。伸腿再收回算该侧一次。',
+  'guide.dead-bug.mistakes.0':
+    '不要拱起腰部或倾斜骨盆。若无法保持控制，缩小动作幅度。',
   'guide.bird-dog.scope': '鸟狗式',
   'guide.bird-dog.setup.0': '双手和双膝撑地，手腕在肩正下方，膝盖在髋正下方。',
   'guide.bird-dog.movement.0':

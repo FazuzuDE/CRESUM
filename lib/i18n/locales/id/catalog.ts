@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.dead-bug': 'Dead bug telentang',
   'catalog.exercise.bird-dog': 'Bird dog posisi merangkak',
   'catalog.exercise.selectorized-preacher-curl':
     'Preacher curl duduk dengan mesin',

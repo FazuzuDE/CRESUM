@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'dead-bug': [
+      'dead bugs',
+      'deadbug',
+      'bài tập con bọ chết',
+      'nằm ngửa duỗi tay chân đối bên',
+    ],
     'bird-dog': [
       'bird-dog',
       'tập bird dog',

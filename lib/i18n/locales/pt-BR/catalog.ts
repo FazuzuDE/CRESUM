@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.dead-bug': 'Dead bug no solo',
   'catalog.exercise.bird-dog': 'Bird dog em quatro apoios',
   'catalog.exercise.selectorized-preacher-curl': 'Rosca Scott na máquina',
   'catalog.equipment.selectorized-preacher-machine': 'Máquina Scott',

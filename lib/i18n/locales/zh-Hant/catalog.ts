@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.dead-bug': '死蟲式',
   'catalog.exercise.bird-dog': '鳥狗式',
   'catalog.exercise.selectorized-preacher-curl': '坐姿器械牧師椅彎舉',
   'catalog.equipment.selectorized-preacher-machine': '牧師椅彎舉機',

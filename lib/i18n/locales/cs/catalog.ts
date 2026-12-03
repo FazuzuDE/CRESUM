@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.dead-bug': 'Mrtvý brouk',
   'catalog.exercise.bird-dog': 'Bird dog ve vzporu klečmo',
   'catalog.exercise.selectorized-preacher-curl':
     'Bicepsový zdvih na Scottově stroji',

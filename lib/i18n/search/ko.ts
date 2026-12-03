@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'dead-bug': [
+      '데드 버그',
+      '데드버그 운동',
+      'dead bug',
+      '누워서 반대쪽 팔 다리 뻗기',
+    ],
     'bird-dog': [
       '버드 독',
       '버드독 운동',

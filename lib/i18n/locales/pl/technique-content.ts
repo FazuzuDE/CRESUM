@@ -1,4 +1,13 @@
 export default {
+  'guide.dead-bug.scope': 'Martwy robak',
+  'guide.dead-bug.setup.0':
+    'Połóż się na plecach. Unieś ręce pionowo i zegnij biodra oraz kolana do około 90°. Kolana ustaw nad biodrami.',
+  'guide.dead-bug.movement.0':
+    'Przenieś jedną rękę za głowę i wyprostuj przeciwną nogę w stronę podłogi. Powoli wróć i zmień stronę.',
+  'guide.dead-bug.checks.0':
+    'Drugą rękę trzymaj pionowo, a drugie kolano nad biodrem. Wyprost nogi i powrót liczą się jako jedno powtórzenie.',
+  'guide.dead-bug.mistakes.0':
+    'Nie wyginaj lędźwi ani nie przechylaj miednicy. Zmniejsz zakres, jeśli tracisz kontrolę.',
   'guide.bird-dog.scope': 'Bird dog w klęku podpartym',
   'guide.bird-dog.setup.0':
     'Ustaw się w klęku podpartym: nadgarstki pod barkami, kolana pod biodrami.',

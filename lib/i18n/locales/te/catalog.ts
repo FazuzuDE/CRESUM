@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.dead-bug': 'డెడ్ బగ్',
   'catalog.exercise.bird-dog': 'బర్డ్ డాగ్',
   'catalog.exercise.selectorized-preacher-curl': 'మెషీన్‌పై కూర్చుని ప్రీచర్ కర్ల్',
   'catalog.equipment.selectorized-preacher-machine': 'ప్రీచర్ కర్ల్ మెషీన్',

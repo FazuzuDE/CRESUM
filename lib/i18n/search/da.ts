@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'dead-bug': [
+      'dead bugs',
+      'deadbug',
+      'død bille',
+      'diagonalt arm- og benstræk på ryggen',
+    ],
     'bird-dog': [
       'bird dogs',
       'diagonalløft på alle fire',

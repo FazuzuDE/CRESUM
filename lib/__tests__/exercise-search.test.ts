@@ -828,3 +828,18 @@ it('finds Bird Dog by every localized title and alias without stealing plank', (
     );
   }
 });
+
+it('finds dead bug by every localized title and alias without stealing bird dog', () => {
+  for (const locale of Object.keys(localeRegistry) as AppLocale[]) {
+    const title = catalogs[locale]['catalog.exercise.dead-bug'];
+    for (const query of [
+      title,
+      ...searchAliases[locale].exercise['dead-bug'],
+    ]) {
+      expect(ids(query, locale)[0]).toBe('dead-bug');
+    }
+    expect(ids(catalogs[locale]['catalog.exercise.bird-dog'], locale)[0]).toBe(
+      'bird-dog',
+    );
+  }
+});

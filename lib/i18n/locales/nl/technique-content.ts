@@ -1,4 +1,13 @@
 export default {
+  'guide.dead-bug.scope': 'Dead bug in ruglig',
+  'guide.dead-bug.setup.0':
+    'Ga op je rug liggen. Strek beide armen omhoog en buig heupen en knieën ongeveer 90°, met je knieën boven je heupen.',
+  'guide.dead-bug.movement.0':
+    'Breng één arm voorbij je hoofd en strek het tegenovergestelde been naar de vloer. Keer langzaam terug en wissel van kant.',
+  'guide.dead-bug.checks.0':
+    'Houd je andere arm verticaal en je andere knie boven je heup. Het strekken en terugbrengen van het been telt als één herhaling.',
+  'guide.dead-bug.mistakes.0':
+    'Trek je onderrug niet hol en kantel je bekken niet. Maak de beweging kleiner als je de controle verliest.',
   'guide.bird-dog.scope': 'Bird dog op handen en knieën',
   'guide.bird-dog.setup.0':
     'Ga op handen en knieën zitten, met je polsen onder je schouders en je knieën onder je heupen.',

@@ -1,4 +1,13 @@
 export default {
+  'guide.dead-bug.scope': 'Dead bug på rygg',
+  'guide.dead-bug.setup.0':
+    'Ligg på rygg. Sträck båda armarna uppåt och böj höfter och knän cirka 90°, med knäna över höfterna.',
+  'guide.dead-bug.movement.0':
+    'För ena armen över huvudet och sträck motsatt ben mot golvet. Återgå långsamt och byt sida.',
+  'guide.dead-bug.checks.0':
+    'Håll andra armen lodrät och andra knät över höften. Att sträcka ut och föra tillbaka benet räknas som en repetition.',
+  'guide.dead-bug.mistakes.0':
+    'Undvik att svanka eller tippa bäckenet. Korta rörelsen om du tappar kontrollen.',
   'guide.bird-dog.scope': 'Bird dog på alla fyra',
   'guide.bird-dog.setup.0':
     'Stå på alla fyra med handlederna under axlarna och knäna under höfterna.',

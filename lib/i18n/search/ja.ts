@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'dead-bug': [
+      'デッド・バグ',
+      'デッドバグ運動',
+      'dead bug',
+      '仰向けで対角の手足を伸ばす',
+    ],
     'bird-dog': [
       'バード・ドッグ',
       '四つんばい対角手足伸ばし',

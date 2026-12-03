@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'dead-bug': [
+      'ڈیڈبگ',
+      'ڈیڈ بگ ورزش',
+      'dead bug',
+      'پیٹھ کے بل مخالف بازو اور ٹانگ سیدھی کرنا',
+    ],
     'bird-dog': [
       'برڈ ڈوگ',
       'برڈ ڈاگ ورزش',
