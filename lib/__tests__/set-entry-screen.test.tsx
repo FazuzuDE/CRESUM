@@ -9,6 +9,9 @@ import { startWorkout } from '../workout-engine';
 import { defaultTemplates, exerciseLibrary } from '../workout-catalog';
 const { act, create } = jest.requireActual('react-test-renderer');
 jest.mock('expo', () => ({ requireOptionalNativeModule: () => null }));
+jest.mock('../workout-snapshot-id', () => ({
+  createWorkoutSnapshotId: () => jest.requireActual('node:crypto').randomUUID(),
+}));
 jest.mock('expo-haptics', () => ({
   selectionAsync: jest.fn(async () => {}),
   notificationAsync: jest.fn(async () => {}),
