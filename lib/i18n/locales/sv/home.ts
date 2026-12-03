@@ -1,6 +1,6 @@
 export default {
   'home.density': 'Avstånd mellan kort',
-  'home.densityRegular': 'Standard',
+  'home.densityRegular': 'Normal',
   'home.densityCompact': 'Kompakt',
   'home.today': 'I dag',
   'home.noAvailable': 'Inga mallar med tillgängliga övningar',

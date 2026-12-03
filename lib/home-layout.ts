@@ -55,12 +55,9 @@ export function parseHomeLayout(value: unknown): HomeLayout {
     if (!widgets.some((item) => item.id === id))
       widgets.push({ id, visible: true });
   }
-  return {
-    version: 1,
-    density:
-      'density' in value && value.density === 'compact' ? 'compact' : 'regular',
-    widgets,
-  };
+  const density =
+    'density' in value && value.density === 'compact' ? value.density : null;
+  return { version: 1, density: density ?? 'regular', widgets };
 }
 
 type Storage = {
