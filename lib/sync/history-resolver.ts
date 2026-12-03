@@ -1,4 +1,5 @@
 import type { WorkoutSession } from '../workout-model';
+import { workoutHasSetExtensions } from '../workout-set-extensions';
 import type { WorkoutStore } from '../workout-store';
 import {
   HistoryProtocolError,
@@ -43,7 +44,9 @@ type Options = {
     allowed: () => boolean,
   ) => Promise<boolean>;
 };
-const fail = (kind: 'retryable' | 'auth' | 'conflict' | 'invalid'): never => {
+const fail = (
+  kind: 'retryable' | 'auth' | 'conflict' | 'invalid' | 'unsupported',
+): never => {
   throw new HistoryProtocolError(kind);
 };
 export class HistoryResolver {
@@ -105,6 +108,7 @@ export class HistoryResolver {
     if (data.activeWorkout?.id === workoutId)
       return { ...base, blocked: 'active' };
     if (!local) return { ...base, blocked: 'missing' };
+    if (workoutHasSetExtensions(local)) return fail('unsupported');
     if (!this.o.api.get) return fail('invalid');
     const remote = await this.o.api.get(workoutId);
     this.guard();

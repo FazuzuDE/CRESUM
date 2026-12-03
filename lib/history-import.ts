@@ -7,6 +7,7 @@ import {
 } from './local-backup';
 import { STATE_KEY } from './workout-repository';
 import type { WorkoutState } from './workout-model';
+import { withWorkoutSetSchema } from './workout-set-extensions';
 export function previewHistoryImport(
   current: WorkoutState,
   backup: PreparedBackup,
@@ -39,7 +40,12 @@ export async function importBackupHistory(
     JSON.parse(incoming.values[STATE_KEY]!) as WorkoutState
   ).history.filter((w) => !ids.has(w.id));
   if (!history.length) return 0;
-  state.history = [...state.history, ...history];
+  const mergedState = withWorkoutSetSchema({
+    ...state,
+    history: [...state.history, ...history],
+  });
+  current.data.workouts = mergedState;
+  if (mergedState.schemaVersion === 2) current.version = 4;
   const merged = await parseLocalBackup(JSON.stringify(current));
   await restoreLocalBackup(storage, merged);
   return history.length;

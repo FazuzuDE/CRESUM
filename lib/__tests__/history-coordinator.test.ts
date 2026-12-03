@@ -97,17 +97,7 @@ class Server {
   }
 }
 async function setup(history: WorkoutSession[] = [w('local')]) {
-  const values = new Map([
-    [
-      STATE_KEY,
-      JSON.stringify({
-        schemaVersion: 1,
-        activeWorkout: null,
-        history,
-        templates: [],
-      }),
-    ],
-  ]);
+  const values = new Map<string, string>();
   const storage = {
     getItem: async (k: string) => values.get(k) ?? null,
     setItem: async (k: string, v: string) => {
@@ -117,7 +107,14 @@ async function setup(history: WorkoutSession[] = [w('local')]) {
       values.delete(k);
     },
   };
-  const store = new WorkoutStore(new WorkoutRepository(storage));
+  const repository = new WorkoutRepository(storage);
+  await repository.save({
+    schemaVersion: 1,
+    activeWorkout: null,
+    history,
+    templates: [],
+  });
+  const store = new WorkoutStore(repository);
   await store.load();
   let n = 0;
   const makeId = () => `uuid-${++n}`;
@@ -279,6 +276,56 @@ it('retries a workout with saved zones after the server adds time context suppor
   });
   expect(reopened.getSnapshot().status).toBe('synced');
 });
+it('retains a set extension locally without blocking ordinary history or retrying against v4', async () => {
+  const extended: WorkoutSession = {
+    ...w('extended'),
+    finishTimeContext: { utcOffsetMinutes: 60 },
+    exercises: [
+      {
+        id: 'exercise',
+        libraryId: 'barbell-bench-press',
+        name: 'Bench',
+        muscle: 'Chest',
+        sets: [
+          {
+            id: 'set',
+            weight: '60',
+            reps: '8',
+            completedAt: 5,
+            performedToFailure: true,
+          },
+        ],
+      },
+    ],
+  };
+  const x = await setup([extended, w('plain')]);
+  const server = x.server.api('A');
+  const publish = jest.fn(
+    async (input: Parameters<typeof server.publish>[0]) => {
+      if (input.workoutId === extended.id)
+        throw new HistoryProtocolError('unsupported');
+      return server.publish(input);
+    },
+  );
+  await x.engine.setAccount('A', {
+    ...server,
+    publish,
+    supportsTimeContext: async () => true,
+  });
+  await x.engine.enable();
+  await x.engine.request();
+  expect(
+    publish.mock.calls.filter(([input]) => input.workoutId === extended.id),
+  ).toHaveLength(1);
+  expect(x.server.rows.get('A')?.has('plain')).toBe(true);
+  expect(x.server.rows.get('A')?.has(extended.id)).toBe(false);
+  expect(
+    x.store.getSnapshot().data.history.find(({ id }) => id === extended.id)
+      ?.exercises[0].sets[0].performedToFailure,
+  ).toBe(true);
+  expect(x.engine.getSnapshot().kind).toBe('unsupported');
+});
+
 it('never uploads known account A history to account B', async () => {
   const x = await setup();
   await x.engine.setAccount('A', x.server.api('A'));

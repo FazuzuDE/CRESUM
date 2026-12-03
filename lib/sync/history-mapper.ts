@@ -4,6 +4,7 @@ import type {
   WorkoutSession,
   ExerciseGroupSnapshot,
   SetType,
+  DropSetSegment,
 } from '../workout-model';
 import { readCompletedWorkout } from '../workout-repository';
 import type { WorkoutTimeContext } from '../workout-time';
@@ -36,6 +37,8 @@ export type CloudHistoryWorkout = {
       other_side_reps: string | null;
       completed_at_ms: number | null;
       set_type?: SetType;
+      drop_segments?: DropSetSegment[];
+      performed_to_failure?: true;
     }[];
   }[];
 };
@@ -84,6 +87,12 @@ export function encodeHistoryWorkout(
         other_side_reps: s.otherSideReps ?? null,
         completed_at_ms: s.completedAt ?? null,
         ...(s.type === undefined ? {} : { set_type: s.type }),
+        ...(s.dropSegments === undefined
+          ? {}
+          : { drop_segments: s.dropSegments }),
+        ...(s.performedToFailure === undefined
+          ? {}
+          : { performed_to_failure: s.performedToFailure }),
       })),
     })),
   };
@@ -128,6 +137,12 @@ export function decodeHistoryWorkout(value: unknown): WorkoutSession {
             weight: s.weight,
             reps: s.reps,
             ...(s.set_type == null ? {} : { type: s.set_type }),
+            ...(s.drop_segments === undefined
+              ? {}
+              : { dropSegments: s.drop_segments }),
+            ...(s.performed_to_failure === undefined
+              ? {}
+              : { performedToFailure: s.performed_to_failure }),
             ...(s.other_side_reps == null
               ? {}
               : { otherSideReps: s.other_side_reps }),

@@ -34,19 +34,30 @@ export type SetTypeRestSeconds = Partial<Record<SetType, number>>;
 export const isSetType = (value: unknown): value is SetType =>
   value === 'warmup' || value === 'working';
 
-export type WorkoutSet = {
-  id: string;
+export type WorkoutSetEntry = {
   weight: string;
   reps: string;
-  completedAt?: number;
-  plannedRestAfterSeconds?: number;
-  observedRestAfterMs?: number;
-  entered?: true;
-  plannedWeight?: true;
-  plannedReps?: true;
   otherSideReps?: string;
-  type?: SetType;
 };
+
+export type DropSetSegment = WorkoutSetEntry & { id: string };
+
+export type WorkoutSetExtensions = {
+  dropSegments?: DropSetSegment[];
+  performedToFailure?: true;
+};
+
+export type WorkoutSet = WorkoutSetEntry &
+  WorkoutSetExtensions & {
+    id: string;
+    completedAt?: number;
+    plannedRestAfterSeconds?: number;
+    observedRestAfterMs?: number;
+    entered?: true;
+    plannedWeight?: true;
+    plannedReps?: true;
+    type?: SetType;
+  };
 
 export type ExerciseGroupSnapshot = {
   id: string;
@@ -151,7 +162,7 @@ export type LibraryExercise = {
 export type WorkoutState = {
   gyms?: GymProfiles;
   deloadWeeks?: DeloadWeek[];
-  schemaVersion: 1;
+  schemaVersion: 1 | 2;
   programInstallations?: string[];
   exerciseRestSeconds?: Record<string, number>;
   activeWorkout: WorkoutSession | null;

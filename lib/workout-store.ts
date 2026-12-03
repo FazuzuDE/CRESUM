@@ -29,6 +29,7 @@ import {
   PlannedExercise,
 } from './workout-model';
 import { emptyWorkoutState, WorkoutRepository } from './workout-repository';
+import { withWorkoutSetSchema } from './workout-set-extensions';
 import { AppError, type AppErrorCode } from './app-error';
 import {
   createTemplate as createTemplateInList,
@@ -102,7 +103,8 @@ export class WorkoutStore {
       this.publish({ busy: false });
     }
   }
-  private persist(data: WorkoutState) {
+  private persist(next: WorkoutState) {
+    const data = withWorkoutSetSchema(next);
     const revision = ++this.revision;
     this.publish({ data });
     return this.repository.save(data).then(
@@ -209,7 +211,8 @@ export class WorkoutStore {
     return next ? this.writeSet(next, marker) : false;
   }
 
-  private async writeSet(data: WorkoutState, marker: SetWriteMarker) {
+  private async writeSet(next: WorkoutState, marker: SetWriteMarker) {
+    const data = withWorkoutSetSchema(next);
     ++this.revision;
     this.pendingSetData = data;
     // Keep the previous progress visible until the queued write succeeds.
@@ -787,14 +790,16 @@ export class WorkoutStore {
           ? { ...withLocalContext, exercises }
           : withLocalContext;
       });
-      const result = await this.repository.saveVerified({
-        ...data,
-        history: mergedHistory.some(
-          (workout, index) => workout !== history[index],
-        )
-          ? mergedHistory
-          : history,
-      });
+      const result = await this.repository.saveVerified(
+        withWorkoutSetSchema({
+          ...data,
+          history: mergedHistory.some(
+            (workout, index) => workout !== history[index],
+          )
+            ? mergedHistory
+            : history,
+        }),
+      );
       if (result.data)
         this.publish(
           {
