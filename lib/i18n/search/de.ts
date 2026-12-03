@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bird-dog': [
+      'Bird Dogs',
+      'diagonales Arm- und Beinheben',
+      'Vierfüßlerstand diagonal',
+      'Diagonalstrecken im Vierfüßlerstand',
+    ],
     'selectorized-preacher-curl': [
       'Scottcurls an der Maschine',
       'Scottcurl Maschine',

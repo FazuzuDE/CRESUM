@@ -1,4 +1,14 @@
 export default {
+  'guide.bird-dog.scope':
+    'Ristikkäinen käden ja jalan ojennus konttausasennossa',
+  'guide.bird-dog.setup.0':
+    'Asetu konttausasentoon: ranteet hartioiden alla ja polvet lantion alla.',
+  'guide.bird-dog.movement.0':
+    'Ojenna toinen käsi eteen ja vastakkainen jalka taakse. Laske molemmat rauhallisesti ja vaihda puolta.',
+  'guide.bird-dog.checks.0':
+    'Pidä selkä ja niska neutraalissa asennossa ja lantio vaakatasossa.',
+  'guide.bird-dog.mistakes.0':
+    'Älä nosta jalkaa niin korkealle, että alaselkä notkistuu tai lantio kiertyy.',
   'guide.selectorized-preacher-curl.scope': 'Scott-hauiskääntö laitteessa',
   'guide.selectorized-preacher-curl.setup.0':
     'Säädä istuin niin, että olkavarret lepäävät pehmusteella ja kyynärpäät ovat nivelen kohdalla. Pidä jalat tukevasti alustalla ja ota kahvasta vastaote.',

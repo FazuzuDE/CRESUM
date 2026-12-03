@@ -1,4 +1,12 @@
 export default {
+  'guide.bird-dog.scope': 'Bird dog på alla fyra',
+  'guide.bird-dog.setup.0':
+    'Stå på alla fyra med handlederna under axlarna och knäna under höfterna.',
+  'guide.bird-dog.movement.0':
+    'Sträck en arm framåt och motsatt ben bakåt. Sänk båda lugnt och byt sida.',
+  'guide.bird-dog.checks.0': 'Håll rygg och nacke neutrala och bäckenet i våg.',
+  'guide.bird-dog.mistakes.0':
+    'Lyft inte benet så högt att ländryggen svankar eller bäckenet vrids.',
   'guide.selectorized-preacher-curl.scope': 'Scottcurl i maskin',
   'guide.selectorized-preacher-curl.setup.0':
     'Ställ in sitsen så att överarmarna vilar på dynan och armbågarna är i höjd med vridpunkten. Håll fötterna plant och greppa handtaget med handflatorna uppåt.',

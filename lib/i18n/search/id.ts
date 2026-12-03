@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'bird-dog': [
+      'bird dogs',
+      'latihan bird dog',
+      'mengangkat lengan dan kaki berlawanan',
+      'ekstensi tangan dan kaki berlawanan',
+    ],
     'selectorized-preacher-curl': [
       'preacher curl mesin',
       'curls preacher di mesin',

@@ -1,4 +1,13 @@
 export default {
+  'guide.bird-dog.scope': 'Bird dog tư thế bốn điểm',
+  'guide.bird-dog.setup.0':
+    'Chống hai tay và hai gối, cổ tay dưới vai và đầu gối dưới hông.',
+  'guide.bird-dog.movement.0':
+    'Duỗi một tay ra trước và chân đối bên ra sau. Từ từ hạ cả hai rồi đổi bên.',
+  'guide.bird-dog.checks.0':
+    'Giữ lưng và cổ ở vị trí trung tính, khung chậu cân bằng.',
+  'guide.bird-dog.mistakes.0':
+    'Không nâng chân cao đến mức ưỡn lưng dưới hoặc xoay khung chậu.',
   'guide.selectorized-preacher-curl.scope': 'Cuốn tay trước trên máy Scott',
   'guide.selectorized-preacher-curl.setup.0':
     'Chỉnh ghế để cánh tay trên tựa vào đệm và khuỷu tay ngang trục xoay. Đặt chắc hai bàn chân và nắm tay cầm với lòng bàn tay hướng lên.',

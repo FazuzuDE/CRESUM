@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bird-dog': 'Bird dog in quadrupedia',
   'catalog.exercise.selectorized-preacher-curl':
     'Curl alla panca Scott alla macchina',
   'catalog.equipment.selectorized-preacher-machine': 'Macchina per curl Scott',

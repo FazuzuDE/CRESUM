@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bird-dog': 'เบิร์ดด็อก',
   'catalog.exercise.selectorized-preacher-curl': 'พรีเชอร์เคิร์ลแบบนั่งด้วยเครื่อง',
   'catalog.equipment.selectorized-preacher-machine': 'เครื่องพรีเชอร์เคิร์ล',
   'catalog.exercise.standing-ski-erg': 'สกีเอิร์กท่ายืน',

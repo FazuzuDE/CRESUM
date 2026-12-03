@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'bird-dog': [
+      'bird-dog',
+      'tập bird dog',
+      'duỗi tay chân đối bên ở tư thế bốn điểm',
+    ],
     'selectorized-preacher-curl': [
       'cuốn tạ tay trước trên máy Scott',
       'preacher curl bằng máy',

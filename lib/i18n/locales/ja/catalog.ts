@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bird-dog': 'バードドッグ',
   'catalog.exercise.selectorized-preacher-curl': 'マシン・プリーチャーカール',
   'catalog.equipment.selectorized-preacher-machine': 'プリーチャーカールマシン',
   'catalog.exercise.standing-ski-erg': '立位スキーエルゴ',

@@ -1,4 +1,10 @@
 export default {
+  'guide.bird-dog.scope': '鳥狗式',
+  'guide.bird-dog.setup.0': '雙手和雙膝撐地，手腕在肩正下方，膝蓋在髖正下方。',
+  'guide.bird-dog.movement.0':
+    '一側手臂向前伸，對側腿向後伸。緩慢放回，再換邊。',
+  'guide.bird-dog.checks.0': '保持背部與頸部處於中立位，骨盆保持水平。',
+  'guide.bird-dog.mistakes.0': '不要將腿抬得過高，以免下背過度拱起或骨盆旋轉。',
   'guide.selectorized-preacher-curl.scope': '坐姿器械牧師椅彎舉',
   'guide.selectorized-preacher-curl.setup.0':
     '調整座椅，讓上臂靠在軟墊上，手肘與轉軸對齊。雙腳踩穩，掌心朝上握住把手。',

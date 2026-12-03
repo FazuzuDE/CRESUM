@@ -1,4 +1,12 @@
 export default {
+  'guide.bird-dog.scope': 'Dört ayak pozisyonunda bird dog',
+  'guide.bird-dog.setup.0':
+    'Eller ve dizler üzerinde başlayın: bilekler omuzların, dizler kalçaların altında olsun.',
+  'guide.bird-dog.movement.0':
+    'Bir kolu öne, karşı bacağı arkaya uzatın. İkisini yavaşça indirin ve taraf değiştirin.',
+  'guide.bird-dog.checks.0': 'Sırt ve boynu nötr, pelvisi yere paralel tutun.',
+  'guide.bird-dog.mistakes.0':
+    'Bacağınızı beliniz çukurlaşacak veya pelvisiniz dönecek kadar yukarı kaldırmayın.',
   'guide.selectorized-preacher-curl.scope': 'Makinede Scott curl',
   'guide.selectorized-preacher-curl.setup.0':
     'Oturma yerini, üst kollar pedde ve dirsekler dönüş ekseniyle aynı hizada olacak şekilde ayarla. Ayaklarını yere bas ve tutacağı avuçların yukarı bakacak şekilde kavra.',

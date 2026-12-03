@@ -1,4 +1,13 @@
 export default {
+  'guide.bird-dog.scope': 'Bird dog w klęku podpartym',
+  'guide.bird-dog.setup.0':
+    'Ustaw się w klęku podpartym: nadgarstki pod barkami, kolana pod biodrami.',
+  'guide.bird-dog.movement.0':
+    'Wyciągnij jedną rękę w przód, a przeciwną nogę w tył. Powoli opuść obie i zmień stronę.',
+  'guide.bird-dog.checks.0':
+    'Utrzymuj neutralne ustawienie pleców i szyi oraz miednicę w poziomie.',
+  'guide.bird-dog.mistakes.0':
+    'Nie unoś nogi tak wysoko, by pogłębić wygięcie lędźwi lub skręcić miednicę.',
   'guide.selectorized-preacher-curl.scope':
     'Uginanie ramion na maszynie Scotta',
   'guide.selectorized-preacher-curl.setup.0':

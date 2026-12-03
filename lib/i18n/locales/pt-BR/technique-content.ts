@@ -1,4 +1,13 @@
 export default {
+  'guide.bird-dog.scope': 'Bird dog em quatro apoios',
+  'guide.bird-dog.setup.0':
+    'Fique em quatro apoios, com os punhos sob os ombros e os joelhos sob os quadris.',
+  'guide.bird-dog.movement.0':
+    'Estenda um braço à frente e a perna oposta para trás. Abaixe os dois devagar e troque de lado.',
+  'guide.bird-dog.checks.0':
+    'Mantenha a coluna e o pescoço neutros e a pelve nivelada.',
+  'guide.bird-dog.mistakes.0':
+    'Não eleve a perna a ponto de arquear a lombar ou girar a pelve.',
   'guide.selectorized-preacher-curl.scope': 'Rosca Scott na máquina',
   'guide.selectorized-preacher-curl.setup.0':
     'Ajuste o banco para apoiar os braços e alinhar os cotovelos ao eixo. Mantenha os pés apoiados e segure a alça com as palmas para cima.',

@@ -1,4 +1,10 @@
 export const techniqueSources = {
+  'ace-bird-dog': {
+    publisher: 'American Council on Exercise',
+    title: 'Bird Dog',
+    url: 'https://www.acefitness.org/resources/everyone/exercise-library/14/bird-dog/',
+    checkedOn: '2026-12-03',
+  },
   'life-fitness-hs-bc-biceps-curl': {
     publisher: 'Life Fitness',
     title: 'Hammer Strength Select Biceps Curl',

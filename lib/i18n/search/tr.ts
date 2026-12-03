@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bird-dog': [
+      'bird dogs',
+      'karşı kol ve bacak uzatma',
+      'dört ayakta çapraz kol bacak kaldırma',
+    ],
     'selectorized-preacher-curl': [
       'Scott makinesinde biceps curl',
       'makinede preacher curl',

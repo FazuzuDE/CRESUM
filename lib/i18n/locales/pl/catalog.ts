@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bird-dog': 'Bird dog w klęku podpartym',
   'catalog.exercise.selectorized-preacher-curl':
     'Uginanie ramion na maszynie Scotta',
   'catalog.equipment.selectorized-preacher-machine':

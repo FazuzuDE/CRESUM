@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bird-dog': [
+      'bird dogs',
+      'estensione alternata braccio gamba opposti',
+      'estensioni incrociate in quadrupedia',
+    ],
     'selectorized-preacher-curl': [
       'curl Scott alla macchina',
       'curl preacher guidato',

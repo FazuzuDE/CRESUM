@@ -1546,6 +1546,21 @@ export const techniqueCatalog = {
     ],
     sources: ['ace-swing'],
   },
+  'bird-dog': {
+    revision: 1,
+    scope: 'Bird Dog',
+    setup: [
+      'Start on hands and knees, wrists under shoulders and knees under hips.',
+    ],
+    movement: [
+      'Reach one arm forward and the opposite leg back. Lower both slowly and switch sides.',
+    ],
+    checks: ['Keep your back and neck neutral and your hips level.'],
+    mistakes: [
+      'Do not raise the leg so high that your lower back arches or your hips rotate.',
+    ],
+    sources: ['ace-bird-dog'],
+  },
   plank: {
     revision: 1,
     scope: 'Forearm plank; timed hold / duration.',

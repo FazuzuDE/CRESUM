@@ -1,4 +1,13 @@
 export default {
+  'guide.bird-dog.scope': 'Bird dog em quadrupedia',
+  'guide.bird-dog.setup.0':
+    'Coloca-te em quatro apoios, com os pulsos por baixo dos ombros e os joelhos por baixo das ancas.',
+  'guide.bird-dog.movement.0':
+    'Estende um braço para a frente e a perna oposta para trás. Baixa ambos devagar e muda de lado.',
+  'guide.bird-dog.checks.0':
+    'Mantém as costas e o pescoço numa posição neutra e a bacia nivelada.',
+  'guide.bird-dog.mistakes.0':
+    'Não levantes a perna ao ponto de arquear a região lombar ou rodar a bacia.',
   'guide.selectorized-preacher-curl.scope': 'Curl Scott na máquina',
   'guide.selectorized-preacher-curl.setup.0':
     'Ajusta o banco para apoiar os braços e alinhar os cotovelos com o eixo. Mantém os pés apoiados e segura a pega com as palmas para cima.',

@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'bird-dog': [
+      'بيرد دوغ',
+      'بيرد دوج',
+      'مد الذراع والساق المتعاكستين على أربع',
+      'برد دوغ',
+    ],
     'selectorized-preacher-curl': [
       'تمرين بايسبس سكوت على الجهاز',
       'تمارين ثني الذراعين بجهاز سكوت',

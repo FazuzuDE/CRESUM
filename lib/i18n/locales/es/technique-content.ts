@@ -1,4 +1,13 @@
 export default {
+  'guide.bird-dog.scope': 'Perro de muestra',
+  'guide.bird-dog.setup.0':
+    'Ponte a cuatro patas, con las muñecas bajo los hombros y las rodillas bajo las caderas.',
+  'guide.bird-dog.movement.0':
+    'Extiende un brazo hacia delante y la pierna contraria hacia atrás. Bájalos despacio y cambia de lado.',
+  'guide.bird-dog.checks.0':
+    'Mantén la espalda y el cuello en posición neutra y la pelvis nivelada.',
+  'guide.bird-dog.mistakes.0':
+    'No eleves tanto la pierna que arquees la zona lumbar o gires la pelvis.',
   'guide.selectorized-preacher-curl.scope': 'Curl Scott en máquina',
   'guide.selectorized-preacher-curl.setup.0':
     'Ajusta el asiento para apoyar los brazos y alinear los codos con el eje. Con los pies planos, agarra la empuñadura con las palmas hacia arriba.',

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'bird-dog': [
+      'バード・ドッグ',
+      '四つんばい対角手足伸ばし',
+      '四つ這いで対角の手足を伸ばす',
+    ],
     'selectorized-preacher-curl': [
       'プリーチャーカールマシン',
       'マシンでプリーチャーカール',

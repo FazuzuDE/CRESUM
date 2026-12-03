@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'bird-dog': [
+      'বার্ড-ডগ',
+      'বার্ড ডগ ব্যায়াম',
+      'বিপরীত হাত ও পা বাড়ানো',
+      'চার হাত-পায়ে বিপরীত হাত-পা তোলা',
+    ],
     'selectorized-preacher-curl': [
       'মেশিন প্রিচার কার্ল',
       'স্কট কার্ল মেশিন',

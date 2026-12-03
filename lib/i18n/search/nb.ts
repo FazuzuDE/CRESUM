@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bird-dog': [
+      'bird dogs',
+      'diagonalløft på alle fire',
+      'motsatt arm- og beinløft',
+    ],
     'selectorized-preacher-curl': [
       'Scottcurl maskin',
       'preacher curl i maskin',

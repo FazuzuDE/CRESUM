@@ -3,6 +3,14 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bird-dog': [
+      'птица собака',
+      'птицы-собаки',
+      'бёрд-дог',
+      'берд дог',
+      'разноимённые рука и нога на четвереньках',
+      'диагональные разгибания на четвереньках',
+    ],
     'selectorized-preacher-curl': [
       'сгибания рук в тренажёре Скотта',
       'бицепс в тренажёре Скотта',

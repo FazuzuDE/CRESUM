@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search-only aliases. They never change exercise identities or stored names.
   exercise: {
+    'bird-dog': [
+      'बर्ड-डॉग',
+      'बर्ड डॉग एक्सरसाइज़',
+      'विपरीत हाथ और पैर उठाना',
+      'चारों पर विपरीत हाथ-पैर फैलाना',
+    ],
     'selectorized-preacher-curl': [
       'मशीन प्रीचर कर्ल',
       'स्कॉट कर्ल मशीन',
