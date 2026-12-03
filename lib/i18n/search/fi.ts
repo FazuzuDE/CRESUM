@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bird-dog': [
+      'bird dog',
+      'bird dogs',
+      'ristikkäisojennus konttausasennossa',
+      'vastakkaisen käden ja jalan nosto',
+    ],
     'selectorized-preacher-curl': [
       'hauiskääntö Scott-laitteessa',
       'Scott-käännöt laitteessa',

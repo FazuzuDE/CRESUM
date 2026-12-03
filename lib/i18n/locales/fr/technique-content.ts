@@ -1,5 +1,20 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'bird-dog': {
+    scope: 'Bird dog à quatre pattes',
+    setup: [
+      'Mettez-vous à quatre pattes, poignets sous les épaules et genoux sous les hanches.',
+    ],
+    movement: [
+      'Tendez un bras vers l’avant et la jambe opposée vers l’arrière. Ramenez-les lentement et changez de côté.',
+    ],
+    checks: [
+      'Gardez le dos et la nuque dans une position neutre, le bassin à l’horizontale.',
+    ],
+    mistakes: [
+      'Ne levez pas la jambe au point de creuser le bas du dos ou de tourner le bassin.',
+    ],
+  },
   'selectorized-preacher-curl': {
     scope: 'Curl au pupitre à la machine',
     setup: [

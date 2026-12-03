@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bird-dog': ['鳥狗', '鳥狗動作', '四足跪姿對側伸展', '跪姿對側手腳伸展'],
     'selectorized-preacher-curl': [
       '器械牧師椅彎舉',
       '固定器械牧師椅彎舉',

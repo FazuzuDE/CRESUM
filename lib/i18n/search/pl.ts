@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bird-dog': [
+      'bird dogs',
+      'naprzemienne unoszenie ręki i nogi',
+      'wyprost przeciwległej ręki i nogi',
+    ],
     'selectorized-preacher-curl': [
       'uginania na maszynie Scotta',
       'biceps na maszynie Scotta',

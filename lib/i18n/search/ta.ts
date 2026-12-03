@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bird-dog': ['பர்ட் டாக்', 'பேர்ட் டாக் பயிற்சி', 'எதிரெதிர் கை மற்றும் கால் நீட்டிப்பு'],
     'selectorized-preacher-curl': [
       'மெஷின் பிரீச்சர் கர்ல்',
       'ஸ்காட் கர்ல் மெஷின்',

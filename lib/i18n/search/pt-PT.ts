@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bird-dog': [
+      'bird dogs',
+      'extensão contralateral em quadrupedia',
+      'extensões alternadas de braço e perna',
+    ],
     'selectorized-preacher-curl': [
       'curl de bíceps na máquina Scott',
       'flexões Scott na máquina',

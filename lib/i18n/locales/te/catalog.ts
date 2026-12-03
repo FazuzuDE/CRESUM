@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bird-dog': 'బర్డ్ డాగ్',
   'catalog.exercise.selectorized-preacher-curl': 'మెషీన్‌పై కూర్చుని ప్రీచర్ కర్ల్',
   'catalog.equipment.selectorized-preacher-machine': 'ప్రీచర్ కర్ల్ మెషీన్',
   'catalog.exercise.standing-ski-erg': 'నిలబడి స్కీ ఎర్గ్',

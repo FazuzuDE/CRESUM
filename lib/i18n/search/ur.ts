@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bird-dog': [
+      'برڈ ڈوگ',
+      'برڈ ڈاگ ورزش',
+      'چاروں پر مخالف بازو اور ٹانگ پھیلانا',
+    ],
     'selectorized-preacher-curl': [
       'مشین پریچر کرل',
       'اسکاٹ کرل مشین',

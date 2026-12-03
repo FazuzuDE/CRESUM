@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'bird-dog': {
+    scope: 'Bird Dog im Vierfüßlerstand',
+    setup: [
+      'Komm in den Vierfüßlerstand: Handgelenke unter den Schultern, Knie unter der Hüfte.',
+    ],
+    movement: [
+      'Streck einen Arm nach vorne und das gegenüberliegende Bein nach hinten. Senk beide langsam ab und wechsel die Seite.',
+    ],
+    checks: ['Halte Rücken und Nacken neutral und das Becken waagerecht.'],
+    mistakes: [
+      'Heb das Bein nicht so hoch, dass du ins Hohlkreuz gehst oder das Becken aufdrehst.',
+    ],
+  },
   'selectorized-preacher-curl': {
     scope: 'Scott-Curl an der Maschine',
     setup: [

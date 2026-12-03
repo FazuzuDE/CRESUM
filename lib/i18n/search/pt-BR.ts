@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bird-dog': [
+      'bird dogs',
+      'perdigueiro',
+      'extensão contralateral em quatro apoios',
+      'extensão alternada de braço e perna',
+    ],
     'selectorized-preacher-curl': [
       'roscas Scott na máquina',
       'rosca Scott guiada',

@@ -682,6 +682,14 @@ export const exerciseLibrary = [
     movementPattern: 'hinge',
   }),
   exercise({
+    id: 'bird-dog',
+    name: 'Bird Dog',
+    primaryMuscles: ['abs', 'lower-back'],
+    secondaryMuscles: ['glutes', 'front-delts'],
+    equipment: ['bodyweight'],
+    movementPattern: 'core',
+  }),
+  exercise({
     id: 'plank',
     measurement: 'duration',
     name: 'Plank',

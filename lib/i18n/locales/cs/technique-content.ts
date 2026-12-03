@@ -1,4 +1,13 @@
 export default {
+  'guide.bird-dog.scope': 'Bird dog ve vzporu klečmo',
+  'guide.bird-dog.setup.0':
+    'Klekněte si na všechny čtyři: zápěstí pod ramena, kolena pod kyčle.',
+  'guide.bird-dog.movement.0':
+    'Natáhněte jednu paži vpřed a protilehlou nohu vzad. Pomalu je vraťte a vystřídejte strany.',
+  'guide.bird-dog.checks.0':
+    'Udržujte záda a krk v neutrální poloze a pánev vodorovně.',
+  'guide.bird-dog.mistakes.0':
+    'Nezvedejte nohu tak vysoko, aby se prohýbala bedra nebo otáčela pánev.',
   'guide.selectorized-preacher-curl.scope':
     'Bicepsový zdvih na Scottově stroji',
   'guide.selectorized-preacher-curl.setup.0':

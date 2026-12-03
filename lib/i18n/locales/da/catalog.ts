@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bird-dog': 'Bird dog på alle fire',
   'catalog.exercise.selectorized-preacher-curl': 'Scottcurl i maskine',
   'catalog.equipment.selectorized-preacher-machine': 'Scottcurlmaskine',
   'catalog.exercise.standing-ski-erg': 'Stående SkiErg',

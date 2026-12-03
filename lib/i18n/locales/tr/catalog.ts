@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bird-dog': 'Dört ayak pozisyonunda bird dog',
   'catalog.exercise.selectorized-preacher-curl': 'Makinede Scott curl',
   'catalog.equipment.selectorized-preacher-machine': 'Scott curl makinesi',
   'catalog.exercise.standing-ski-erg': 'Ayakta SkiErg',

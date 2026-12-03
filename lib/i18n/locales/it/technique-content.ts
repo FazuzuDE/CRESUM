@@ -1,4 +1,13 @@
 export default {
+  'guide.bird-dog.scope': 'Bird dog in quadrupedia',
+  'guide.bird-dog.setup.0':
+    'Mettiti a quattro appoggi, con i polsi sotto le spalle e le ginocchia sotto le anche.',
+  'guide.bird-dog.movement.0':
+    'Allunga un braccio in avanti e la gamba opposta indietro. Abbassali lentamente e cambia lato.',
+  'guide.bird-dog.checks.0':
+    'Mantieni la schiena e il collo in posizione neutra e il bacino orizzontale.',
+  'guide.bird-dog.mistakes.0':
+    'Non sollevare la gamba al punto da inarcare la zona lombare o ruotare il bacino.',
   'guide.selectorized-preacher-curl.scope':
     'Curl alla panca Scott alla macchina',
   'guide.selectorized-preacher-curl.setup.0':

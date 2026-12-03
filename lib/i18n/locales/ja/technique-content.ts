@@ -1,4 +1,12 @@
 export default {
+  'guide.bird-dog.scope': 'バードドッグ',
+  'guide.bird-dog.setup.0':
+    '四つんばいになり、手首を肩の真下、膝を股関節の真下に置きます。',
+  'guide.bird-dog.movement.0':
+    '片腕を前へ、反対側の脚を後ろへ伸ばします。ゆっくり下ろして反対側も行います。',
+  'guide.bird-dog.checks.0': '背中と首を自然な位置に保ち、骨盤を水平にします。',
+  'guide.bird-dog.mistakes.0':
+    '腰が反ったり骨盤が回ったりするほど脚を高く上げないでください。',
   'guide.selectorized-preacher-curl.scope': 'マシン・プリーチャーカール',
   'guide.selectorized-preacher-curl.setup.0':
     '上腕がパッドに乗り、肘が回転軸とそろうように座面を調整します。両足を安定させ、手のひらを上にしてグリップを握ります。',

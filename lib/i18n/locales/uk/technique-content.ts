@@ -1,4 +1,13 @@
 export default {
+  'guide.bird-dog.scope': 'Птах-собака',
+  'guide.bird-dog.setup.0':
+    'Станьте навкарачки: зап’ястки під плечима, коліна під кульшовими суглобами.',
+  'guide.bird-dog.movement.0':
+    'Витягніть одну руку вперед, а протилежну ногу назад. Повільно опустіть їх і змініть бік.',
+  'guide.bird-dog.checks.0':
+    'Тримайте спину й шию в нейтральному положенні, а таз рівно.',
+  'guide.bird-dog.mistakes.0':
+    'Не піднімайте ногу так високо, щоб прогинався поперек або розвертався таз.',
   'guide.selectorized-preacher-curl.scope':
     'Згинання рук на лаві Скотта в тренажері',
   'guide.selectorized-preacher-curl.setup.0':

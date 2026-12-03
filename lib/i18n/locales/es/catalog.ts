@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bird-dog': 'Perro de muestra',
   'catalog.exercise.selectorized-preacher-curl': 'Curl Scott en máquina',
   'catalog.equipment.selectorized-preacher-machine': 'Máquina de curl Scott',
   'catalog.exercise.standing-ski-erg': 'SkiErg de pie',

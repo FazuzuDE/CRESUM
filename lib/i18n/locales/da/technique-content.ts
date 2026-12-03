@@ -1,4 +1,13 @@
 export default {
+  'guide.bird-dog.scope': 'Bird dog på alle fire',
+  'guide.bird-dog.setup.0':
+    'Stå på alle fire med håndleddene under skuldrene og knæene under hofterne.',
+  'guide.bird-dog.movement.0':
+    'Stræk den ene arm frem og det modsatte ben tilbage. Sænk begge roligt, og skift side.',
+  'guide.bird-dog.checks.0':
+    'Hold ryg og nakke i neutral stilling og bækkenet vandret.',
+  'guide.bird-dog.mistakes.0':
+    'Løft ikke benet så højt, at du svajer i lænden eller drejer bækkenet.',
   'guide.selectorized-preacher-curl.scope': 'Scottcurl i maskine',
   'guide.selectorized-preacher-curl.setup.0':
     'Indstil sædet, så overarmene hviler på puden, og albuerne flugter med drejepunktet. Sæt fødderne fladt, og tag fat med håndfladerne opad.',

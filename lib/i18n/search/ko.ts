@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'bird-dog': [
+      '버드 독',
+      '버드독 운동',
+      '네발 자세 반대 팔 다리 뻗기',
+      '교차 팔다리 들기',
+    ],
     'selectorized-preacher-curl': [
       '프리처 컬 머신',
       '머신 스콧 컬',
