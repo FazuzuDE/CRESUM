@@ -84,11 +84,22 @@ TypeScript, ESLint, проверки формата, локализации и E
 содержит статически скомпилированный Linux-бинарник x86-64.
 См. [запрос на поддержку Linux ARM64 в Hermes](https://github.com/facebook/hermes/issues/2194).
 
-До успешного прогона с генерацией Hermes bytecode действующий CI сохраняет
-GitHub-hosted Runner. [PR №445](https://github.com/FazuzuDE/CRESUM/pull/445)
-готовит повторный пилот с QEMU в пользовательском режиме. Временная копия
-QEMU из подписанного архива Ubuntu запускает тот же `hermesc` из lockfile под
-`cresum-ci` и удаляется после шага.
+[PR №445](https://github.com/FazuzuDE/CRESUM/pull/445) добавил QEMU в
+пользовательском режиме. Временная копия QEMU из подписанного архива Ubuntu
+запускает тот же `hermesc` из lockfile под `cresum-ci` и удаляется после
+шага.
+
+[Второй прогон на Oracle](https://github.com/FazuzuDE/CRESUM/actions/runs/47210812240)
+успешно завершился примерно за 19 мин 41 с. Прошли `npm ci`, все 2 795
+тестов в 206 наборах и полный Expo-экспорт. Job подтвердил наличие непустых
+файлов Hermes bytecode для iOS и Android. Имена обоих файлов совпали с
+выводом GitHub-hosted экспорта на том же коммите. Сопоставимый GitHub-hosted
+job занял около 8 мин 35 с. Это один успешный полный прогон на каждой
+платформе. Фактические пики CPU/RAM и стабильность Expo Preview во время CI
+ещё не измерены.
+
+Действующий CI продолжает работать на GitHub-hosted Runner. Перед переносом
+нужны повторные прогоны и замеры нагрузки на Oracle и Expo Preview.
 
 ## План переноса Quality checks
 
