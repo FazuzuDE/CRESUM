@@ -36,7 +36,7 @@ export type HistorySyncSnapshot = {
   kind: SyncErrorKind | null;
 };
 type Api = Pick<HistoryRpc, 'publish' | 'pull'> &
-  Partial<Pick<HistoryRpc, 'supportsSetTypes'>> &
+  Partial<Pick<HistoryRpc, 'supportsSetTypes' | 'supportsTimeContext'>> &
   ResolutionApi;
 type Context = { userId: string; epoch: number; api: Api };
 export class HistoryCoordinator {
@@ -448,6 +448,7 @@ export class HistoryCoordinator {
     const history = this.options.store.getSnapshot().data.history,
       deviceId = await this.queue.getDeviceId();
     let setTypeSupport: Promise<boolean> | undefined;
+    let timeContextSupport: Promise<boolean> | undefined;
     for (const workout of history) {
       if (!this.current(c)) return;
       const hash = await this.hash(workout),
@@ -518,13 +519,20 @@ export class HistoryCoordinator {
       if (!intent || !this.current(c)) return;
       if (intent.state === 'blocked') {
         if (!manual) {
-          const typed = workout.exercises.some((exercise) =>
-            exercise.sets.some((set) => set.type !== undefined),
-          );
-          if (intent.error !== 'unsupported' || !typed) continue;
-          setTypeSupport ??=
-            c.api.supportsSetTypes?.() ?? Promise.resolve(false);
-          if (!(await setTypeSupport)) continue;
+          if (intent.error !== 'unsupported') continue;
+          if (workout.startTimeContext || workout.finishTimeContext) {
+            timeContextSupport ??=
+              c.api.supportsTimeContext?.() ?? Promise.resolve(false);
+            if (!(await timeContextSupport)) continue;
+          } else {
+            const typed = workout.exercises.some((exercise) =>
+              exercise.sets.some((set) => set.type !== undefined),
+            );
+            if (!typed) continue;
+            setTypeSupport ??=
+              c.api.supportsSetTypes?.() ?? Promise.resolve(false);
+            if (!(await setTypeSupport)) continue;
+          }
         }
         if (!this.current(c)) return;
         await this.queue.retry(c.userId, workout.id, intent.token);

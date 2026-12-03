@@ -6,6 +6,7 @@ import type {
   SetType,
 } from '../workout-model';
 import { readCompletedWorkout } from '../workout-repository';
+import type { WorkoutTimeContext } from '../workout-time';
 
 export type CloudHistoryWorkout = {
   workout_id: string;
@@ -13,6 +14,8 @@ export type CloudHistoryWorkout = {
   name: string;
   started_at_ms: number;
   finished_at_ms: number;
+  start_time_context?: WorkoutTimeContext;
+  finish_time_context?: WorkoutTimeContext;
   current_exercise_index: number;
   rest_duration_seconds: number;
   rest_override_seconds: number | null;
@@ -55,6 +58,12 @@ export function encodeHistoryWorkout(
     name: w.name,
     started_at_ms: w.startedAt,
     finished_at_ms: w.finishedAt!,
+    ...(w.startTimeContext === undefined
+      ? {}
+      : { start_time_context: w.startTimeContext }),
+    ...(w.finishTimeContext === undefined
+      ? {}
+      : { finish_time_context: w.finishTimeContext }),
     current_exercise_index: w.currentExerciseIndex,
     rest_duration_seconds: w.restDurationSeconds,
     rest_override_seconds: w.restOverrideSeconds ?? null,
@@ -87,6 +96,12 @@ export function decodeHistoryWorkout(value: unknown): WorkoutSession {
     name: w.name,
     startedAt: w.started_at_ms,
     finishedAt: w.finished_at_ms,
+    ...(w.start_time_context === undefined
+      ? {}
+      : { startTimeContext: w.start_time_context }),
+    ...(w.finish_time_context === undefined
+      ? {}
+      : { finishTimeContext: w.finish_time_context }),
     currentExerciseIndex: w.current_exercise_index,
     restDurationSeconds: w.rest_duration_seconds,
     ...(w.rest_override_seconds == null

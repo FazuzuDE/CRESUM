@@ -4920,3 +4920,12 @@ videos from the system picker in mobile Profile feedback. The user can remove
 each file and chooses the destination through the system share sheet. A ZIP
 keeps the message and files together. A direct support inbox still requires a
 designated destination.
+
+## Original workout time zone — 2026-12-02
+
+Approved for P0 implementation. Save the original device offset and IANA zone
+when available at workout start and at completion. Use the original completion
+day in History and Home calendars. Preserve absolute instants, leave older
+workouts' context unknown and preserve the device-local fallback for them.
+Backup retains the optional context in the existing format. History sync v4
+guards the stored context from older history clients.

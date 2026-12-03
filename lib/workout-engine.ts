@@ -1,3 +1,4 @@
+import { captureWorkoutTime } from './workout-time';
 import { workoutFragmentId } from './workout-fragment-id';
 import { nextSupersetSet } from './workout-supersets';
 import {
@@ -117,6 +118,7 @@ export const startWorkout = (
   templateId: template.id,
   name: template.name,
   startedAt: now,
+  startTimeContext: captureWorkoutTime(now),
   currentExerciseIndex: 0,
   restDurationSeconds: DEFAULT_REST_SECONDS,
   baseRestSeconds: DEFAULT_REST_SECONDS,
@@ -463,6 +465,7 @@ export function removeWorkoutExercises(
       templateId: session.templateId,
       name: removed[0].name,
       startedAt: session.startedAt,
+      startTimeContext: session.startTimeContext,
       currentExerciseIndex: 0,
       restDurationSeconds: session.restDurationSeconds,
       exercises: recordedExercises,
@@ -849,6 +852,7 @@ export const finishWorkout = (
       ? { programSlot: undefined }
       : {}),
     finishedAt: now,
+    finishTimeContext: captureWorkoutTime(now),
     restEndsAt: undefined,
     ...(session.gym
       ? {

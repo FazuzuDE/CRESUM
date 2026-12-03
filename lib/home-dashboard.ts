@@ -1,5 +1,6 @@
 import { findExercise } from './exercise-library';
 import { volume } from './workout-metrics';
+import { localCalendarDay, workoutCompletionDay } from './workout-time';
 import { filterProgressWorkouts } from './progress-periods';
 import { exerciseIdsMatch } from './workout-engine';
 import type { ProgramAssignment } from './training-programs/assignment';
@@ -126,20 +127,20 @@ export function projectHomeDashboard(
   monday.setHours(0, 0, 0, 0);
   monday.setDate(monday.getDate() - ((monday.getDay() + 6) % 7));
   const today = new Date(now);
+  const completionsByDay = new Map<string, number>();
+  for (const session of completed) {
+    const day = workoutCompletionDay(session);
+    completionsByDay.set(day, (completionsByDay.get(day) ?? 0) + 1);
+  }
   const days = Array.from({ length: 7 }, (_, index) => {
     const date = new Date(monday);
     date.setDate(monday.getDate() + index);
-    const end = new Date(date);
-    end.setDate(end.getDate() + 1);
     return {
       timestamp: date.getTime(),
       dayOfMonth: date.getDate(),
       isToday: date.toDateString() === today.toDateString(),
-      completedCount: completed.filter(
-        (session) =>
-          session.finishedAt! >= date.getTime() &&
-          session.finishedAt! < end.getTime(),
-      ).length,
+      completedCount:
+        completionsByDay.get(localCalendarDay(date.getTime())) ?? 0,
     };
   });
   const detailedTemplates = templates.map(templateDetails);

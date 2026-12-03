@@ -23,6 +23,7 @@ import { canonicalExerciseId } from './exercise-library';
 import { isCardioTimer } from './cardio-timer';
 import { isGymProfile, isGymProfiles } from './gym-profiles';
 import { validWorkoutSupersets } from './workout-supersets';
+import { readWorkoutTime } from './workout-time';
 
 // Stable on-device identifiers survive the CRESUM rebrand; renaming them
 // without a data migration would hide existing workouts and history.
@@ -177,6 +178,16 @@ function session(
   )
     return invalid();
   const finishedAt = value.finishedAt as number | undefined;
+  const startTimeContext = readWorkoutTime(value.startTimeContext, startedAt);
+  const finishTimeContext =
+    finishedAt === undefined
+      ? undefined
+      : readWorkoutTime(value.finishTimeContext, finishedAt);
+  if (
+    (value.startTimeContext !== undefined && !startTimeContext) ||
+    (value.finishTimeContext !== undefined && !finishTimeContext)
+  )
+    return invalid();
   if (
     (kind === 'active' && finishedAt !== undefined) ||
     (kind === 'history' &&
@@ -351,7 +362,9 @@ function session(
     name: value.name,
     templateId: string(value.templateId) ? value.templateId : 'legacy',
     startedAt,
+    ...(startTimeContext ? { startTimeContext } : {}),
     finishedAt,
+    ...(finishTimeContext ? { finishTimeContext } : {}),
     ...(effort === undefined ? {} : { effort }),
     currentExerciseIndex: Math.max(0, Math.min(index, exercises.length - 1)),
     restDurationSeconds: number(value.restDurationSeconds)

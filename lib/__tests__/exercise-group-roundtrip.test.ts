@@ -90,6 +90,7 @@ it('uses V2 for grouped presets and excludes every weight when sharing without w
 
 it('never sends a grouped workout to a backend that does not advertise support', async () => {
   const workout = startWorkout(template(), exerciseLibrary, 100);
+  delete workout.startTimeContext;
   workout.finishedAt = 200;
   const calls: string[] = [];
   const rpc = new HistoryRpc(async (name) => {
@@ -176,6 +177,7 @@ it('uses a new backup envelope for grouped data so an old reader cannot silently
 
 it('negotiates versioned history reads/writes and keeps legacy RPCs on an old server', async () => {
   const w = startWorkout(template(), exerciseLibrary, 100);
+  delete w.startTimeContext;
   w.finishedAt = 200;
   w.exercises.forEach((e) => e.sets.forEach((s) => (s.completedAt = 150)));
   const calls: string[] = [];

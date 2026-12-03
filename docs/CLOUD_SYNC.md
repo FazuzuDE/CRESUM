@@ -1,5 +1,19 @@
 # Cloud Sync Foundation and History Integration
 
+## Completed workout time context (History protocol v4)
+
+`20261202223000_history_time_context.sql` adds optional start and finish UTC
+offsets and available IANA identifiers to completed History snapshots. The v4
+publish, pull, get and conflict resolution endpoints carry those fields. They
+use the existing owner scope, revision checks and mutation receipts.
+
+The app detects `historyTimeContext: 1` through the existing capability RPC.
+Until the migration is applied, workouts with time context stay on the device
+in the sync queue and retry when capability becomes available. Older app
+versions must update when they encounter a timed workout in cloud History.
+Deploy the migration through the existing Supabase migration workflow after
+integration. Local backup and import continue to include the saved context.
+
 The original foundation stage below follows merged #52. It prepares storage contracts; it does **not**
 upload/download workouts, run a sync scheduler or show a Synced state. Email
 SMTP/domain setup is deliberately deferred. Account connection and Core remain

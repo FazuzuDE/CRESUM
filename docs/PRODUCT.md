@@ -859,6 +859,13 @@ Returning from workout details retains the applied filter. Filters are transient
 presentation state and independent of the Progress period; saved snapshots,
 completed sets and storage remain unchanged.
 
+New workouts save the device's UTC offset and available IANA time zone at
+start and at completion. History and both Home calendars use the original
+completion day and clock time, including after travel or a time-zone setting
+change. Duration, ordering, timers and elapsed-time analytics still use
+absolute timestamps. Older records with no completion context use the device's
+current local zone. Backup and History import keep the recorded context.
+
 ### Progress
 
 Profile → Personalization → Measurement system applies to mass and distance.
