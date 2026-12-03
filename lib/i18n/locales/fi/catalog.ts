@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.bird-dog':
+    'Ristikkäinen käden ja jalan ojennus konttausasennossa',
   'catalog.exercise.selectorized-preacher-curl': 'Scott-hauiskääntö laitteessa',
   'catalog.equipment.selectorized-preacher-machine': 'Scott-hauiskääntölaite',
   'catalog.exercise.standing-ski-erg': 'SkiErg seisten',

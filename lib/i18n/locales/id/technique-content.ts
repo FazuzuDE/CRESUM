@@ -1,4 +1,13 @@
 export default {
+  'guide.bird-dog.scope': 'Bird dog posisi merangkak',
+  'guide.bird-dog.setup.0':
+    'Mulai dalam posisi merangkak, pergelangan tangan di bawah bahu dan lutut di bawah pinggul.',
+  'guide.bird-dog.movement.0':
+    'Rentangkan satu lengan ke depan dan kaki yang berlawanan ke belakang. Turunkan keduanya perlahan, lalu ganti sisi.',
+  'guide.bird-dog.checks.0':
+    'Jaga punggung dan leher tetap netral serta panggul sejajar dengan lantai.',
+  'guide.bird-dog.mistakes.0':
+    'Jangan mengangkat kaki sampai punggung bawah melengkung berlebihan atau panggul berputar.',
   'guide.selectorized-preacher-curl.scope': 'Preacher curl duduk dengan mesin',
   'guide.selectorized-preacher-curl.setup.0':
     'Sesuaikan kursi agar lengan atas bertumpu pada bantalan dan siku sejajar dengan poros. Pijakkan kedua kaki dan genggam pegangan dengan telapak menghadap ke atas.',

@@ -813,3 +813,18 @@ it('keeps a generic rope query shared between cable exercises', () => {
     ),
   ).toBeLessThan(1000);
 });
+
+it('finds Bird Dog by every localized title and alias without stealing plank', () => {
+  for (const locale of Object.keys(localeRegistry) as AppLocale[]) {
+    const title = catalogs[locale]['catalog.exercise.bird-dog'];
+    for (const query of [
+      title,
+      ...searchAliases[locale].exercise['bird-dog'],
+    ]) {
+      expect(ids(query, locale)[0]).toBe('bird-dog');
+    }
+    expect(ids(catalogs[locale]['catalog.exercise.plank'], locale)[0]).toBe(
+      'plank',
+    );
+  }
+});

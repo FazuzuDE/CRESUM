@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bird-dog': 'Bird dog tư thế bốn điểm',
   'catalog.exercise.selectorized-preacher-curl':
     'Cuốn tay trước trên máy Scott',
   'catalog.equipment.selectorized-preacher-machine': 'Máy cuốn tay trước Scott',

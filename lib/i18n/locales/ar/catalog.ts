@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bird-dog': 'تمرين بيرد دوغ',
   'catalog.exercise.selectorized-preacher-curl': 'ثني الذراعين على جهاز سكوت',
   'catalog.equipment.selectorized-preacher-machine': 'جهاز تمرين سكوت للذراعين',
   'catalog.exercise.standing-ski-erg': 'تمرين سكي إيرغ واقفًا',

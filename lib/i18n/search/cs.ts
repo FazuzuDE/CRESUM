@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bird-dog': [
+      'bird dogs',
+      'zvedání protilehlé paže a nohy',
+      'diagonální zanožení a vzpažení v kleku',
+    ],
     'selectorized-preacher-curl': [
       'Scottovy zdvihy na stroji',
       'biceps na Scottově stroji',

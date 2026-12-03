@@ -79,6 +79,7 @@ export default {
   "catalog.exercise.machine-hip-abduction": "Seated Hip Abduction (Machine)",
   "catalog.exercise.machine-hip-adduction": "Machine Hip Adduction",
   "catalog.exercise.kettlebell-swing": "Kettlebell Swing",
+  "catalog.exercise.bird-dog": "Bird Dog",
   "catalog.exercise.plank": "Plank",
   "catalog.exercise.captains-chair-knee-raise": "Captain’s Chair Knee Raise",
   "catalog.exercise.hanging-straight-leg-raise": "Hanging Straight Leg Raise",

@@ -3,6 +3,7 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bird-dog': ['鸟狗', '鸟狗动作', '四点跪姿对侧伸展', '跪姿对侧手脚伸展'],
     'selectorized-preacher-curl': [
       '器械牧师凳弯举',
       '固定器械牧师凳弯举',

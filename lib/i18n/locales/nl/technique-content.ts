@@ -1,4 +1,13 @@
 export default {
+  'guide.bird-dog.scope': 'Bird dog op handen en knieën',
+  'guide.bird-dog.setup.0':
+    'Ga op handen en knieën zitten, met je polsen onder je schouders en je knieën onder je heupen.',
+  'guide.bird-dog.movement.0':
+    'Strek één arm naar voren en het tegenovergestelde been naar achteren. Laat beide rustig zakken en wissel van kant.',
+  'guide.bird-dog.checks.0':
+    'Houd je rug en nek neutraal en je bekken horizontaal.',
+  'guide.bird-dog.mistakes.0':
+    'Til je been niet zo hoog dat je onderrug hol trekt of je bekken draait.',
   'guide.selectorized-preacher-curl.scope': 'Preacher curl op de machine',
   'guide.selectorized-preacher-curl.setup.0':
     'Stel de zitting zo af dat je bovenarmen op het kussen liggen en je ellebogen op hoogte van het draaipunt zijn. Zet je voeten plat neer en pak de greep onderhands vast.',

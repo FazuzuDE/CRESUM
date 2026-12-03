@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bird-dog': [
+      'เบิร์ดด็อกเอ็กเซอร์ไซส์',
+      'เบิร์ดด็อกท่าสี่ขา',
+      'เหยียดแขนขาสลับข้างในท่าสี่ขา',
+    ],
     'selectorized-preacher-curl': [
       'พรีเชอร์เคิร์ลเครื่อง',
       'เครื่องสก็อตเคิร์ล',

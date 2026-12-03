@@ -1,4 +1,13 @@
 export default {
+  'guide.bird-dog.scope': '버드독',
+  'guide.bird-dog.setup.0':
+    '네발 자세에서 손목은 어깨 아래, 무릎은 엉덩관절 아래에 둡니다.',
+  'guide.bird-dog.movement.0':
+    '한쪽 팔을 앞으로, 반대쪽 다리를 뒤로 뻗습니다. 두 팔다리를 천천히 내린 뒤 반대쪽을 합니다.',
+  'guide.bird-dog.checks.0':
+    '등과 목은 중립으로 유지하고 골반은 수평으로 둡니다.',
+  'guide.bird-dog.mistakes.0':
+    '허리가 과하게 꺾이거나 골반이 돌아갈 만큼 다리를 높이 들지 마세요.',
   'guide.selectorized-preacher-curl.scope': '머신 프리처 컬',
   'guide.selectorized-preacher-curl.setup.0':
     '위팔이 패드에 닿고 팔꿈치가 회전축과 맞도록 좌석을 조절하세요. 두 발을 단단히 딛고 손바닥이 위를 향하게 손잡이를 잡으세요.',

@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'bird-dog': [
+      'बर्ड-डॉग',
+      'बर्ड डॉग व्यायाम',
+      'विरुद्ध हात आणि पाय उचलणे',
+      'चार आधारांवर विरुद्ध हात-पाय ताणणे',
+    ],
     'selectorized-preacher-curl': [
       'मशीन प्रीचर कर्ल',
       'स्कॉट कर्ल मशीन',
