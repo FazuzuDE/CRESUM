@@ -1,4 +1,10 @@
 export default {
+  'workout.addDrop': 'Legg til vektreduksjon',
+  'workout.dropStage': 'Reduksjon {{index}}',
+  'workout.removeDrop': 'Fjern reduksjon {{index}}',
+  'workout.invalidDrop':
+    'Senk vekten i hvert trinn, og angi et helt antall repetisjoner.',
+  'workout.toFailure': 'Til muskulær utmattelse',
   'workout.hiit': 'HIIT-intervaller',
   'workout.hiitWork': 'Arbeid',
   'workout.hiitRest': 'Pause',

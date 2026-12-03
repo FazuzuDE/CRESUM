@@ -1,4 +1,10 @@
 export default {
+  'workout.addDrop': 'Ajouter une baisse',
+  'workout.dropStage': 'Baisse {{index}}',
+  'workout.removeDrop': 'Retirer la baisse {{index}}',
+  'workout.invalidDrop':
+    'Réduisez la charge à chaque baisse et saisissez des répétitions entières.',
+  'workout.toFailure': 'Jusqu’à l’échec',
   'workout.hiit': 'Intervalles HIIT',
   'workout.hiitWork': 'Effort',
   'workout.hiitRest': 'Repos',

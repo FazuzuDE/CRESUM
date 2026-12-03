@@ -1,4 +1,10 @@
 export default {
+  'workout.addDrop': 'وزن کم کرنے کا مرحلہ شامل کریں',
+  'workout.dropStage': 'کمی {{index}}',
+  'workout.removeDrop': 'کمی {{index}} ہٹائیں',
+  'workout.invalidDrop':
+    'ہر مرحلے میں وزن کم کریں اور تکرار کی پوری تعداد درج کریں۔',
+  'workout.toFailure': 'عضلاتی ناکامی تک',
   'workout.hiit': 'HIIT وقفے',
   'workout.hiitWork': 'محنت',
   'workout.hiitRest': 'آرام',

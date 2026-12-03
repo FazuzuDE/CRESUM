@@ -1,4 +1,9 @@
 export default {
+  'workout.addDrop': 'เพิ่มช่วงลดน้ำหนัก',
+  'workout.dropStage': 'ช่วงลด {{index}}',
+  'workout.removeDrop': 'ลบช่วงลด {{index}}',
+  'workout.invalidDrop': 'ลดน้ำหนักในแต่ละช่วงและกรอกจำนวนครั้งเป็นเลขจำนวนเต็ม',
+  'workout.toFailure': 'จนทำต่อไม่ไหว',
   'workout.hiit': 'ช่วงฝึก HIIT',
   'workout.hiitWork': 'ออกแรง',
   'workout.hiitRest': 'พัก',

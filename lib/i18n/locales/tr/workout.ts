@@ -1,4 +1,10 @@
 export default {
+  'workout.addDrop': 'Ağırlık düşüşü ekle',
+  'workout.dropStage': 'Düşüş {{index}}',
+  'workout.removeDrop': '{{index}}. düşüşü kaldır',
+  'workout.invalidDrop':
+    'Her aşamada ağırlığı azalt ve tam sayı olarak tekrar gir.',
+  'workout.toFailure': 'Kas tükenişine kadar',
   'workout.hiit': 'HIIT aralıkları',
   'workout.hiitWork': 'Çalışma',
   'workout.hiitRest': 'Dinlenme',

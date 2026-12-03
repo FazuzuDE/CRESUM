@@ -186,7 +186,9 @@ export const updateSet = (
   session: WorkoutSession,
   exerciseIndex: number,
   setIndex: number,
-  values: Partial<WorkoutSetEntry & WorkoutSetExtensions>,
+  values: Partial<
+    WorkoutSetEntry & WorkoutSetExtensions & Pick<WorkoutSet, 'type'>
+  >,
   markEntered = true,
 ): WorkoutSession => {
   const next = clone(session);

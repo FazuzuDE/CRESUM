@@ -17,7 +17,7 @@ import { LocalizedText as Text } from '@/components/LayoutDirection';
 import { ExerciseEquipmentCatalog } from './ExerciseEquipmentCatalog';
 import { ExerciseEquipmentRow } from './ExerciseEquipmentRow';
 import { setNumberInGroup } from '@/lib/exercise-groups';
-import { useEffect, useMemo, useState } from 'react';
+import { Fragment, useEffect, useMemo, useState } from 'react';
 import { Pressable, View } from 'react-native';
 import { HistoryFilterModal } from './HistoryFilterModal';
 import {
@@ -35,7 +35,11 @@ import { isSetComplete, type WorkoutSession } from '@/lib/workout-model';
 import { spacing, typography } from '@/lib/theme';
 import { useLocalization } from './LocalizationProvider';
 import { useWeightUnits } from './WeightUnitsProvider';
-import { formatWorkoutCompletion, formatEntryNumber } from '@/lib/i18n/format';
+import {
+  formatWorkoutCompletion,
+  formatEntryNumber,
+  formatNumber,
+} from '@/lib/i18n/format';
 import { localizedHistoryFilterLabel } from '@/lib/i18n/history';
 import type { WeightDisplay } from '@/lib/i18n/measurements';
 import type { Translate } from '@/lib/i18n/messages';
@@ -82,7 +86,7 @@ export function WorkoutHistory({
 }) {
   const s = useStyles();
   const { t, locale } = useLocalization();
-  const { mass, recordedWeight } = useWeightUnits();
+  const { mass, recordedWeight, entry: weightText } = useWeightUnits();
   const [selectedId, setSelectedId] = useState(initialWorkoutId);
   const [cardioHistory, setCardioHistory] =
     useState<ReadonlyMap<string, CardioTimer>>();
@@ -234,7 +238,7 @@ export function WorkoutHistory({
                   <ExerciseEquipmentCatalog exerciseId={exercise.libraryId} />
                 )}
                 {completedSets.length ? (
-                  completedSets.map((set, index) => (
+                  completedSets.map((set) => (
                     <Text key={set.id} style={s.setValue}>
                       {set.type
                         ? (set.type === 'warmup'
@@ -265,6 +269,34 @@ export function WorkoutHistory({
                             reps: formatEntryNumber(locale, set.reps),
                             other: formatEntryNumber(locale, set.otherSideReps),
                           })}
+                      {set.dropSegments?.map((segment, index) => (
+                        <Fragment key={segment.id}>
+                          {'\n'}
+                          {t('workout.dropStage', {
+                            index: formatNumber(locale, index + 1),
+                          })}
+                          {' · '}
+                          {segment.otherSideReps === undefined
+                            ? t('entry.singleSummary', {
+                                weight: weightText(segment.weight),
+                                reps: formatEntryNumber(locale, segment.reps),
+                              })
+                            : t('entry.bilateralSummary', {
+                                weight: weightText(segment.weight),
+                                reps: formatEntryNumber(locale, segment.reps),
+                                other: formatEntryNumber(
+                                  locale,
+                                  segment.otherSideReps,
+                                ),
+                              })}
+                        </Fragment>
+                      ))}
+                      {set.performedToFailure ? (
+                        <>
+                          {'\n'}
+                          {t('workout.toFailure')}
+                        </>
+                      ) : null}
                       {set.plannedRestAfterSeconds === undefined ? null : (
                         <>
                           {'\n'}

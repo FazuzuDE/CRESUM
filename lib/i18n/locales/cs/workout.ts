@@ -1,4 +1,10 @@
 export default {
+  'workout.addDrop': 'Přidat snížení váhy',
+  'workout.dropStage': 'Snížení {{index}}',
+  'workout.removeDrop': 'Odebrat snížení {{index}}',
+  'workout.invalidDrop':
+    'V každém kroku snižte váhu a zadejte celý počet opakování.',
+  'workout.toFailure': 'Do svalového selhání',
   'workout.hiit': 'Intervaly HIIT',
   'workout.hiitWork': 'Zátěž',
   'workout.hiitRest': 'Odpočinek',

@@ -1,4 +1,10 @@
 export default {
+  'workout.addDrop': 'Gewichtsverlaging toevoegen',
+  'workout.dropStage': 'Verlaging {{index}}',
+  'workout.removeDrop': 'Verlaging {{index}} verwijderen',
+  'workout.invalidDrop':
+    'Verlaag het gewicht bij elke stap en voer een heel aantal herhalingen in.',
+  'workout.toFailure': 'Tot spierfalen',
   'workout.hiit': 'HIIT-intervallen',
   'workout.hiitWork': 'Inspanning',
   'workout.hiitRest': 'Rust',

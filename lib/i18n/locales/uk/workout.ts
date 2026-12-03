@@ -1,4 +1,10 @@
 export default {
+  'workout.addDrop': 'Додати ступінь',
+  'workout.dropStage': 'Ступінь {{index}}',
+  'workout.removeDrop': 'Видалити ступінь {{index}}',
+  'workout.invalidDrop':
+    'Для кожного ступеня вкажіть меншу вагу й цілу кількість повторень.',
+  'workout.toFailure': 'До відмови',
   'workout.hiit': 'Інтервали HIIT',
   'workout.hiitWork': 'Навантаження',
   'workout.hiitRest': 'Відпочинок',

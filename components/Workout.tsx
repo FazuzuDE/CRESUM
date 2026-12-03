@@ -57,6 +57,7 @@ import {
   previousExercise,
   suggestSetValues,
   saveSetEntry,
+  type SetEntryDetails,
   type SetValues,
 } from '@/lib/set-entry';
 import {
@@ -424,14 +425,27 @@ export function Workout({
           reps: formatEntryNumber(locale, repeat.reps),
           other: formatEntryNumber(locale, repeat.otherSideReps),
         }));
-  const toggle = (setIndex: number, child = index, values?: SetValues) => {
+  const toggle = (
+    setIndex: number,
+    child = index,
+    values?: SetValues,
+    details?: SetEntryDetails,
+  ) => {
     const set = session.exercises[child].sets[setIndex];
     const transform = (current: WorkoutSession) => {
       const target = current.exercises[child];
       if (current.id !== session.id || target?.sets[setIndex]?.id !== set.id)
         return current;
       const entered = values
-        ? saveSetEntry(current, session.id, target.id, set.id, values, false)
+        ? saveSetEntry(
+            current,
+            session.id,
+            target.id,
+            set.id,
+            values,
+            false,
+            details,
+          )
         : current;
       return toggleSet(
         setCurrentExercise(entered, child),
@@ -964,7 +978,7 @@ export function Workout({
                                       })}
                                     </Text>
                                   </Pressable>
-                                  {repeat ? (
+                                  {repeat && !set.dropSegments ? (
                                     <AppButton
                                       title={t('entry.repeat', {
                                         summary: priorSummary!,
@@ -1001,6 +1015,11 @@ export function Workout({
                                 {set.type === 'warmup'
                                   ? t('workout.setWarmup')
                                   : t('workout.setWorking')}
+                              </Text>
+                            ) : null}
+                            {set.performedToFailure ? (
+                              <Text style={s.previous}>
+                                {t('workout.toFailure')}
                               </Text>
                             ) : null}
                             <View style={s.setRow}>
@@ -1415,7 +1434,7 @@ export function Workout({
               : undefined)
           }
           incomplete={editedExercise.sets.flatMap((set, index) =>
-            isSetComplete(set)
+            isSetComplete(set) || set.dropSegments || set.performedToFailure
               ? []
               : [
                   {
@@ -1444,8 +1463,14 @@ export function Workout({
           }}
           busy={busy}
           onCancel={() => setEditing(null)}
-          onSave={(values, type) => {
+          onSave={(values, type, extensions) => {
             if (busy || pendingSet) return;
+            if (extensions) {
+              const child = session.exercises.indexOf(editedExercise);
+              toggle(editedIndex, child, values, { ...extensions, type });
+              setEditing(null);
+              return;
+            }
             const plan = normalizedEntry(
               suggestSetValues(editedExercise, editedSet),
             );

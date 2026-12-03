@@ -1,4 +1,9 @@
 export default {
+  'workout.addDrop': 'Thêm lượt giảm tạ',
+  'workout.dropStage': 'Lượt giảm {{index}}',
+  'workout.removeDrop': 'Xóa lượt giảm {{index}}',
+  'workout.invalidDrop': 'Giảm mức tạ ở mỗi lượt và nhập số lần lặp nguyên.',
+  'workout.toFailure': 'Đến khi không thể lặp thêm',
   'workout.hiit': 'Các khoảng HIIT',
   'workout.hiitWork': 'Tập',
   'workout.hiitRest': 'Nghỉ',

@@ -1,4 +1,10 @@
 export default {
+  'workout.addDrop': 'బరువు తగ్గింపు దశను జోడించండి',
+  'workout.dropStage': 'తగ్గింపు {{index}}',
+  'workout.removeDrop': 'తగ్గింపు {{index}} తొలగించండి',
+  'workout.invalidDrop':
+    'ప్రతి దశలో బరువు తగ్గించి, పునరావృతాల సంఖ్యను పూర్ణసంఖ్యగా నమోదు చేయండి.',
+  'workout.toFailure': 'కండరంతో మరోసారి చేయలేని వరకు',
   'workout.hiit': 'HIIT విరామాలు',
   'workout.hiitWork': 'వ్యాయామం',
   'workout.hiitRest': 'విశ్రాంతి',

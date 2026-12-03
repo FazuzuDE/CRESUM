@@ -638,9 +638,9 @@ backup/import and cloud capability before enabling. Do not reinterpret legacy
 sets or duplicate volume; unsupported sync must preserve local logs.
 
 See [Additional workout set logging](WORKOUT_SET_EXTENSIONS.md) for the first
-implementation contract and its verification cases. Core persistence, shared
-volume and backup are implemented. The editor, History presentation, cloud
-protocol and device acceptance are pending.
+implementation contract and its verification cases. The editor and History
+display use the implemented Core persistence, shared volume and backup. A
+compatible cloud protocol and device acceptance are pending.
 
 ### P1 — Remaining workout duration estimate
 

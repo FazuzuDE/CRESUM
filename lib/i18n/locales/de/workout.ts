@@ -1,4 +1,10 @@
 export default {
+  'workout.addDrop': 'Gewichtsstufe hinzufügen',
+  'workout.dropStage': 'Gewichtsstufe {{index}}',
+  'workout.removeDrop': 'Gewichtsstufe {{index}} entfernen',
+  'workout.invalidDrop':
+    'Verringere pro Stufe das Gewicht und gib ganze Wiederholungen ein.',
+  'workout.toFailure': 'Bis zum Muskelversagen',
   'workout.hiit': 'HIIT-Intervalle',
   'workout.hiitWork': 'Belastung',
   'workout.hiitRest': 'Pause',

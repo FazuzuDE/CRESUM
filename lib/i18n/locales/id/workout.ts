@@ -1,4 +1,10 @@
 export default {
+  'workout.addDrop': 'Tambah penurunan beban',
+  'workout.dropStage': 'Penurunan {{index}}',
+  'workout.removeDrop': 'Hapus penurunan {{index}}',
+  'workout.invalidDrop':
+    'Turunkan beban di setiap tahap dan masukkan jumlah repetisi bulat.',
+  'workout.toFailure': 'Sampai gagal otot',
   'workout.hiit': 'Interval HIIT',
   'workout.hiitWork': 'Kerja',
   'workout.hiitRest': 'Istirahat',

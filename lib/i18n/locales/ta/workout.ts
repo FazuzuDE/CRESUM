@@ -1,4 +1,10 @@
 export default {
+  'workout.addDrop': 'எடைக் குறைப்பைச் சேர்க்கவும்',
+  'workout.dropStage': 'குறைப்பு {{index}}',
+  'workout.removeDrop': 'குறைப்பு {{index}} ஐ நீக்கவும்',
+  'workout.invalidDrop':
+    'ஒவ்வொரு கட்டத்திலும் எடையைக் குறைத்து, மறுமுறைகளின் எண்ணிக்கையை முழு எண்ணாக உள்ளிடவும்.',
+  'workout.toFailure': 'தசையால் தொடர்ந்து செய்ய முடியும்வரை',
   'workout.hiit': 'HIIT இடைவெளிப் பயிற்சி',
   'workout.hiitWork': 'பயிற்சி',
   'workout.hiitRest': 'ஓய்வு',

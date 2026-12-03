@@ -1,4 +1,9 @@
 export default {
+  'workout.addDrop': 'वज़न घटाने का चरण जोड़ें',
+  'workout.dropStage': 'घटाव {{index}}',
+  'workout.removeDrop': 'घटाव {{index}} हटाएँ',
+  'workout.invalidDrop': 'हर चरण में वज़न घटाएँ और दोहराव की पूरी संख्या दर्ज करें।',
+  'workout.toFailure': 'मांसपेशियों की विफलता तक',
   'workout.hiit': 'HIIT इंटरवल',
   'workout.hiitWork': 'मेहनत',
   'workout.hiitRest': 'आराम',

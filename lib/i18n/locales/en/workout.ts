@@ -1,4 +1,10 @@
 export default {
+  'workout.addDrop': 'Add drop',
+  'workout.dropStage': 'Drop {{index}}',
+  'workout.removeDrop': 'Remove drop {{index}}',
+  'workout.invalidDrop':
+    'Use a lower weight and enter whole reps for each drop.',
+  'workout.toFailure': 'To failure',
   'workout.hiit': 'HIIT intervals',
   'workout.hiitWork': 'Work',
   'workout.hiitRest': 'Rest',
