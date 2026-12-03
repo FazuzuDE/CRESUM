@@ -450,6 +450,7 @@ export class HistoryCoordinator {
       deviceId = await this.queue.getDeviceId();
     let setTypeSupport: Promise<boolean> | undefined;
     let timeContextSupport: Promise<boolean> | undefined;
+    let setExtensionSupport: Promise<boolean> | undefined;
     for (const workout of history) {
       if (!this.current(c)) return;
       const hash = await this.hash(workout),
@@ -520,12 +521,12 @@ export class HistoryCoordinator {
       if (!intent || !this.current(c)) return;
       if (intent.state === 'blocked') {
         if (!manual) {
-          if (
-            intent.error !== 'unsupported' ||
-            workoutHasSetExtensions(workout)
-          )
-            continue;
-          if (workout.startTimeContext || workout.finishTimeContext) {
+          if (intent.error !== 'unsupported') continue;
+          if (workoutHasSetExtensions(workout)) {
+            setExtensionSupport ??=
+              c.api.supportsSetExtensions?.() ?? Promise.resolve(false);
+            if (!(await setExtensionSupport)) continue;
+          } else if (workout.startTimeContext || workout.finishTimeContext) {
             timeContextSupport ??=
               c.api.supportsTimeContext?.() ?? Promise.resolve(false);
             if (!(await timeContextSupport)) continue;

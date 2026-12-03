@@ -243,7 +243,7 @@ it('round trips extended History through backup v4, including existing cardio an
   ).rejects.toThrow();
 });
 
-it('keeps extended values in history comparisons and refuses to publish through the current RPCs', async () => {
+it('keeps extended values in comparisons and refuses to publish to a server without v5', async () => {
   const workout = finishWorkout(recordDropSet(), 5000);
   expect(
     decodeHistoryWorkout(encodeHistoryWorkout(workout)).exercises[0].sets[0],
@@ -263,7 +263,10 @@ it('keeps extended values in history comparisons and refuses to publish through 
   await expect(
     rpc.resolve({ ...input, choice: 'both', copyId: 'copy' }),
   ).rejects.toMatchObject({ kind: 'unsupported' });
-  expect(call).not.toHaveBeenCalled();
+  expect(call.mock.calls).toEqual([
+    ['get_equipment_group_capabilities', {}],
+    ['get_equipment_group_capabilities', {}],
+  ]);
 
   const timed = {
     ...workout,
@@ -272,4 +275,47 @@ it('keeps extended values in history comparisons and refuses to publish through 
     ],
   };
   expect(() => readCompletedWorkout(timed)).toThrow();
+});
+
+it('publishes the full set and reads the same data through History v5', async () => {
+  const workout = finishWorkout(recordDropSet(), 5000);
+  const payload = encodeHistoryWorkout(workout);
+  const remote = {
+    workoutId: workout.id,
+    revision: 1,
+    deletedAt: null,
+    workout: payload,
+  };
+  const call = jest.fn(async (name: string) => ({
+    error: null,
+    data:
+      name === 'get_equipment_group_capabilities'
+        ? {
+            historyGroups: 1,
+            historyProtocol: 2,
+            historySetTypes: 1,
+            historyTimeContext: 1,
+            historySetExtensions: 1,
+          }
+        : name === 'get_completed_workout_v5'
+          ? remote
+          : { revision: 1, changeSequence: '1' },
+  }));
+  const rpc = new HistoryRpc(call);
+  expect(await rpc.supportsTimeContext()).toBe(true);
+  expect(await rpc.supportsSetExtensions()).toBe(true);
+  await rpc.publish({
+    workoutId: workout.id,
+    workout,
+    mutationId: 'v5-mutation',
+    deviceId: 'device',
+    expectedRevision: null,
+  });
+  expect(call).toHaveBeenCalledWith(
+    'publish_completed_workout_v5',
+    expect.objectContaining({ p_workout: payload }),
+  );
+  expect(
+    (await rpc.get(workout.id))?.workout?.exercises[0].sets[0],
+  ).toMatchObject(extension);
 });

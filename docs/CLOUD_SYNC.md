@@ -1,5 +1,19 @@
 # Cloud Sync Foundation and History Integration
 
+## Completed workout set details (History protocol v5)
+
+`20261203103255_history_set_extensions.sql` preserves ordered drop segments and
+the explicit failure marker in publish, pull, get and conflict resolution. v5
+uses the existing owner scope, revision checks and mutation receipts. Older
+endpoints continue to accept ordinary history and reject extended snapshots so
+that a client cannot flatten them.
+
+The app waits for `historySetExtensions: 1` before publishing extended workouts.
+While waiting, it retains the pending mutation and can still sync compatible
+workouts. After upgrade, automatic sync retries with the same mutation ID.
+Deployment follows the existing Supabase migration workflow. Device acceptance
+includes offline capture, server upgrade, a second device and conflict copies.
+
 ## Completed workout time context (History protocol v4)
 
 `20261202223000_history_time_context.sql` adds optional start and finish UTC

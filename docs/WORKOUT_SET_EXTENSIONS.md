@@ -7,11 +7,10 @@ the set editor, supersets and workout history provide the integration points.
 
 The Core implementation now covers the set write, validation, volume,
 recovery and backup. Extended sets use workout document schema 2 and backup
-envelope 4. History sync retains these workouts locally and marks them
-unsupported on the current protocol. The set editor records reductions and the
-failure marker with the same durable completion. History lists reductions under
-the saved set. A compatible cloud protocol and physical-device acceptance remain
-separate deliveries.
+envelope 4. The set editor records reductions and the failure marker with the
+same durable completion. History and conflict review list reductions under
+the saved set. History v5 carries the details once the server migration is
+applied. Physical-device acceptance remains a separate delivery.
 
 Reuse [the workout engine](../lib/workout-engine.ts),
 [the durable set write](../lib/workout-store.ts),
@@ -112,8 +111,8 @@ workout recap, Home and Progress to keep those totals consistent.
   An older build must reject the new envelope before restoring. Existing
   duplicate-ID behavior in additive import continues to apply to the entire
   workout. Envelope 4 also preserves any saved cardio timers.
-- History v4 carries workout time context, set types and exercise groups.
-  Add explicit capability negotiation for set extensions before sending them.
+- History v5 extends the existing time context, set types and exercise groups.
+  The client checks the server's set extension capability before sending them.
   Carry the optional fields through publish, pull, get, conflict resolution
   and conflict copies. Older cloud protocols must reject a write that would
   lose extensions. Until a compatible server is available, retain the
