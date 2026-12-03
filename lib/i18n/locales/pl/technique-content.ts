@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-squat.scope': 'Przysiad z masą ciała',
+  'guide.bodyweight-squat.setup.0':
+    'Stań w rozkroku na szerokość barków i lekko skieruj palce stóp na zewnątrz.',
+  'guide.bodyweight-squat.movement.0':
+    'Zegnij biodra i kolana jednocześnie, a potem odepchnij się obiema stopami i wstań.',
+  'guide.bodyweight-squat.checks.0':
+    'Nie odrywaj pięt od podłoża i prowadź kolana w kierunku palców stóp.',
+  'guide.bodyweight-squat.mistakes.0':
+    'Nie pozwól, by kolana zapadały się do środka, ani nie wymuszaj głębszego przysiadu.',
   'guide.dead-bug.scope': 'Martwy robak',
   'guide.dead-bug.setup.0':
     'Połóż się na plecach. Unieś ręce pionowo i zegnij biodra oraz kolana do około 90°. Kolana ustaw nad biodrami.',

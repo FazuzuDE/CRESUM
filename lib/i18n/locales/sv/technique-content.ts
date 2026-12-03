@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-squat.scope': 'Knäböj med kroppsvikt',
+  'guide.bodyweight-squat.setup.0':
+    'Stå med fötterna ungefär axelbrett och tårna lätt utåt.',
+  'guide.bodyweight-squat.movement.0':
+    'Böj höfter och knän samtidigt och pressa sedan genom båda fötterna för att resa dig.',
+  'guide.bodyweight-squat.checks.0':
+    'Håll hälarna i golvet och låt knäna följa tårnas riktning.',
+  'guide.bodyweight-squat.mistakes.0':
+    'Låt inte knäna falla inåt och tvinga inte fram ett djupare knäböj.',
   'guide.dead-bug.scope': 'Dead bug på rygg',
   'guide.dead-bug.setup.0':
     'Ligg på rygg. Sträck båda armarna uppåt och böj höfter och knän cirka 90°, med knäna över höfterna.',

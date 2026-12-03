@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-squat': [
+      'agachamentos com o peso corporal',
+      'agachamento sem pesos',
+      'agachamentos sem carga',
+      'air squat',
+    ],
     'dead-bug': [
       'dead bugs',
       'deadbug',

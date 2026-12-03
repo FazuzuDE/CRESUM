@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-squat.scope': '맨몸 스쿼트',
+  'guide.bodyweight-squat.setup.0':
+    '발을 어깨너비 정도로 벌리고 발끝을 약간 바깥쪽으로 향하게 합니다.',
+  'guide.bodyweight-squat.movement.0':
+    '엉덩관절과 무릎을 함께 굽힌 뒤 양발로 바닥을 밀어 일어섭니다.',
+  'guide.bodyweight-squat.checks.0':
+    '뒤꿈치를 바닥에 붙인 채 무릎이 발끝과 같은 방향으로 움직이게 합니다.',
+  'guide.bodyweight-squat.mistakes.0':
+    '무릎이 안으로 무너지지 않도록 하고 억지로 더 깊이 내려가지 않습니다.',
   'guide.dead-bug.scope': '데드버그',
   'guide.dead-bug.setup.0':
     '등을 대고 눕습니다. 두 팔을 위로 뻗고 엉덩관절과 무릎을 약 90도로 굽혀 무릎이 엉덩관절 위에 오게 합니다.',

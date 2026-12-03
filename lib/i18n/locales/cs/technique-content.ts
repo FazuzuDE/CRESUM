@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-squat.scope': 'Dřep s vlastní vahou',
+  'guide.bodyweight-squat.setup.0':
+    'Postavte se zhruba na šířku ramen a špičky chodidel natočte mírně ven.',
+  'guide.bodyweight-squat.movement.0':
+    'Pokrčte současně kyčle a kolena, pak se oběma chodidly odtlačte od země a vstaňte.',
+  'guide.bodyweight-squat.checks.0':
+    'Paty držte na zemi a kolena ve směru špiček.',
+  'guide.bodyweight-squat.mistakes.0':
+    'Nenechte kolena padat dovnitř a nenuťte se do větší hloubky.',
   'guide.dead-bug.scope': 'Mrtvý brouk',
   'guide.dead-bug.setup.0':
     'Lehněte si na záda. Zvedněte obě paže svisle a pokrčte kyčle a kolena asi do 90°, kolena nad kyčlemi.',

@@ -521,6 +521,14 @@ export const exerciseLibrary = [
     movementPattern: 'squat',
   }),
   exercise({
+    id: 'bodyweight-squat',
+    name: 'Bodyweight Squat',
+    primaryMuscles: ['quadriceps', 'glutes'],
+    secondaryMuscles: ['adductors', 'calves', 'abs'],
+    equipment: ['bodyweight'],
+    movementPattern: 'squat',
+  }),
+  exercise({
     id: 'goblet-squat',
     name: 'Goblet Squat',
     primaryMuscles: ['quadriceps', 'glutes'],

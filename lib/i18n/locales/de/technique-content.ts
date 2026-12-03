@@ -1,5 +1,20 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'bodyweight-squat': {
+    scope: 'Kniebeuge ohne Gewicht',
+    setup: [
+      'Stell die Füße etwa schulterbreit auf und dreh die Zehen leicht nach außen.',
+    ],
+    movement: [
+      'Beuge Hüfte und Knie gleichzeitig und drück dich über beide Füße wieder hoch.',
+    ],
+    checks: [
+      'Lass die Fersen am Boden und führ die Knie in Richtung der Zehen.',
+    ],
+    mistakes: [
+      'Lass die Knie nicht nach innen fallen und erzwinge keine größere Tiefe.',
+    ],
+  },
   'dead-bug': {
     scope: 'Dead Bug in Rückenlage',
     setup: [

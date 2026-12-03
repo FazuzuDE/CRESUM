@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-squat': [
+      'kehonpainokyykyt',
+      'kyykky ilman painoja',
+      'kyykky omalla painolla',
+      'air squat',
+    ],
     'dead-bug': [
       'kuolleen ötökän',
       'kuolleet ötökät',

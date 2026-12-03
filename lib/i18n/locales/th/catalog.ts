@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bodyweight-squat': 'สควอตด้วยน้ำหนักตัว',
   'catalog.exercise.dead-bug': 'เดดบั๊ก',
   'catalog.exercise.bird-dog': 'เบิร์ดด็อก',
   'catalog.exercise.selectorized-preacher-curl': 'พรีเชอร์เคิร์ลแบบนั่งด้วยเครื่อง',

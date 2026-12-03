@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-squat.scope': 'Agachamento com peso corporal',
+  'guide.bodyweight-squat.setup.0':
+    'Posicione os pés mais ou menos na largura dos ombros, com as pontas levemente para fora.',
+  'guide.bodyweight-squat.movement.0':
+    'Flexione o quadril e os joelhos juntos e empurre o chão com os dois pés para se levantar.',
+  'guide.bodyweight-squat.checks.0':
+    'Mantenha os calcanhares no chão e os joelhos na direção dos dedos dos pés.',
+  'guide.bodyweight-squat.mistakes.0':
+    'Não deixe os joelhos caírem para dentro nem force a profundidade.',
   'guide.dead-bug.scope': 'Dead bug no solo',
   'guide.dead-bug.setup.0':
     'Deite-se de costas. Estenda os dois braços para cima e flexione quadris e joelhos a cerca de 90°, com os joelhos acima dos quadris.',

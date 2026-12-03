@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-squat': [
+      '自體重量深蹲',
+      '無負重深蹲',
+      '無器材深蹲',
+      '空氣深蹲',
+    ],
     'dead-bug': [
       '死蟲',
       '死蟲動作',

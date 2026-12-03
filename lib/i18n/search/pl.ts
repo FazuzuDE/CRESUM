@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-squat': [
+      'przysiady z masą ciała',
+      'przysiad bez ciężaru',
+      'przysiady bez obciążenia',
+      'przysiady z własnym ciężarem',
+    ],
     'dead-bug': [
       'martwego robaka',
       'martwe robaki',

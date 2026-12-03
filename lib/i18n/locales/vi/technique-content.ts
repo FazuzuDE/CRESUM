@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-squat.scope': 'Squat không tạ',
+  'guide.bodyweight-squat.setup.0':
+    'Đứng hai chân rộng khoảng bằng vai, mũi chân hơi hướng ra ngoài.',
+  'guide.bodyweight-squat.movement.0':
+    'Gập hông và gối cùng lúc, sau đó đạp đều hai chân xuống sàn để đứng lên.',
+  'guide.bodyweight-squat.checks.0':
+    'Giữ gót chân chạm sàn và để đầu gối hướng theo mũi chân.',
+  'guide.bodyweight-squat.mistakes.0':
+    'Không để gối đổ vào trong hoặc cố hạ thấp quá mức.',
   'guide.dead-bug.scope': 'Dead bug nằm ngửa',
   'guide.dead-bug.setup.0':
     'Nằm ngửa. Duỗi thẳng hai tay lên trên, gập hông và gối khoảng 90°, giữ gối ngay trên hông.',

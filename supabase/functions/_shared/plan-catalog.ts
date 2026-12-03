@@ -80,6 +80,7 @@ export default {
   'machine-hack-squat': 'machine-hack-squat',
   'leg-press': 'leg-press',
   'smith-machine-squat': 'smith-machine-squat',
+  'bodyweight-squat': 'bodyweight-squat',
   'goblet-squat': 'goblet-squat',
   'kettlebell-goblet-squat': 'kettlebell-goblet-squat',
   'dumbbell-reverse-lunge': 'dumbbell-reverse-lunge',

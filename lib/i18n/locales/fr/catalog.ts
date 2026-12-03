@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bodyweight-squat': 'Squat au poids du corps',
   'catalog.exercise.dead-bug': 'Dead bug au sol',
   'catalog.exercise.bird-dog': 'Bird dog à quatre pattes',
   'catalog.exercise.selectorized-preacher-curl': 'Curl au pupitre à la machine',

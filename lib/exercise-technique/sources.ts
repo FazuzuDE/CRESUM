@@ -1,4 +1,16 @@
 export const techniqueSources = {
+  'ace-bodyweight-squat': {
+    publisher: 'American Council on Exercise',
+    title: 'Bodyweight Squat',
+    url: 'https://www.acefitness.org/resources/everyone/exercise-library/135/bodyweight-squat/',
+    checkedOn: '2026-12-03',
+  },
+  'usms-bodyweight-squat': {
+    publisher: 'United States Marshals Service',
+    title: 'FIT Readiness Program: Air Squat',
+    url: 'https://prod.usmarshals.gov/sites/default/files/media/document/FIT-readiness-program.pdf#page=106',
+    checkedOn: '2026-12-03',
+  },
   'ucsf-dead-bug': {
     publisher: 'UCSF Sports Rehabilitation',
     title: 'Core Strengthening Intermediate Protocol',

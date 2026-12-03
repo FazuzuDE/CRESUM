@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-squat': [
+      'knäböj utan vikter',
+      'knäböj utan belastning',
+      'kroppsviktsknäböj',
+      'air squat',
+    ],
     'dead-bug': [
       'dead bugs',
       'deadbug',

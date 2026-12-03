@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'bodyweight-squat': [
+      '체중 스쿼트',
+      '무게 없이 스쿼트',
+      '기구 없는 스쿼트',
+      '에어 스쿼트',
+    ],
     'dead-bug': [
       '데드 버그',
       '데드버그 운동',

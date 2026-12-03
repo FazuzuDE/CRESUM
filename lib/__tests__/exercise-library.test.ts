@@ -43,6 +43,7 @@ describe('canonical exercise metadata', () => {
               'glute-ham-raise',
               'seated-abdominal-crunch',
               'rotary-torso',
+              'bodyweight-squat',
               'dead-bug',
               'bird-dog',
               'selectorized-preacher-curl',

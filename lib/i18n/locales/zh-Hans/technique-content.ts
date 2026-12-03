@@ -1,4 +1,9 @@
 export default {
+  'guide.bodyweight-squat.scope': '徒手深蹲',
+  'guide.bodyweight-squat.setup.0': '双脚约与肩同宽，脚尖略向外。',
+  'guide.bodyweight-squat.movement.0': '同时屈髋屈膝下蹲，再用双脚蹬地站起。',
+  'guide.bodyweight-squat.checks.0': '脚跟始终贴地，膝盖朝脚尖方向移动。',
+  'guide.bodyweight-squat.mistakes.0': '不要让膝盖内扣，也不要勉强蹲得更深。',
   'guide.dead-bug.scope': '死虫式',
   'guide.dead-bug.setup.0':
     '仰卧，双臂垂直向上伸直，屈髋和屈膝约90°，膝盖位于髋部正上方。',

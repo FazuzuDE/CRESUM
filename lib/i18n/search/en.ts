@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-squat': [
+      'air squat',
+      'air squats',
+      'unweighted squat',
+      'squat without weights',
+      'bodyweight squats',
+    ],
     'dead-bug': [
       'dead bugs',
       'deadbug',

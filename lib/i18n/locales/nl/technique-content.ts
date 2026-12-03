@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-squat.scope': 'Squat met lichaamsgewicht',
+  'guide.bodyweight-squat.setup.0':
+    'Zet je voeten ongeveer op schouderbreedte met de tenen iets naar buiten.',
+  'guide.bodyweight-squat.movement.0':
+    'Buig je heupen en knieën tegelijk en duw jezelf met beide voeten weer omhoog.',
+  'guide.bodyweight-squat.checks.0':
+    'Houd je hielen op de vloer en laat je knieën in de richting van je tenen bewegen.',
+  'guide.bodyweight-squat.mistakes.0':
+    'Laat je knieën niet naar binnen zakken en ga niet dieper dan je kunt beheersen.',
   'guide.dead-bug.scope': 'Dead bug in ruglig',
   'guide.dead-bug.setup.0':
     'Ga op je rug liggen. Strek beide armen omhoog en buig heupen en knieën ongeveer 90°, met je knieën boven je heupen.',

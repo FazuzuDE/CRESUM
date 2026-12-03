@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-squat': [
+      'بغیر وزن کے اسکواٹ',
+      'اپنے وزن سے اسکواٹ',
+      'بغیر اضافی وزن کے اسکواٹس',
+      'ایئر اسکواٹ',
+    ],
     'dead-bug': [
       'ڈیڈبگ',
       'ڈیڈ بگ ورزش',

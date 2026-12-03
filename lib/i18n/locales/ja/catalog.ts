@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bodyweight-squat': '自重スクワット',
   'catalog.exercise.dead-bug': 'デッドバグ',
   'catalog.exercise.bird-dog': 'バードドッグ',
   'catalog.exercise.selectorized-preacher-curl': 'マシン・プリーチャーカール',

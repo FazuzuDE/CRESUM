@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bodyweight-squat': 'Squat a corpo libero',
   'catalog.exercise.dead-bug': 'Dead bug da sdraiati',
   'catalog.exercise.bird-dog': 'Bird dog in quadrupedia',
   'catalog.exercise.selectorized-preacher-curl':

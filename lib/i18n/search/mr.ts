@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'bodyweight-squat': [
+      'वजनाशिवाय स्क्वॅट',
+      'बॉडीवेट स्क्वॅट',
+      'वजनाशिवाय बैठका',
+      'एअर स्क्वॅट',
+    ],
     'dead-bug': [
       'डेडबग',
       'डेड बग व्यायाम',
