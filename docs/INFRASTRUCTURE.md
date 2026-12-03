@@ -29,21 +29,61 @@ Account & Cloud Sync. Целевая архитектура этого напр�
 - `feature/<task-id>-<description>` — отдельная задача, pull request в `develop`.
 - Релизный pull request: `develop` → `main`.
 
-Workflow `.github/workflows/ci.yml` проверяет push и pull request в `main` и
-`develop`. Job `Quality checks` устанавливает зависимости из lockfile, выполняет
-проверки TypeScript, ESLint, форматирования, тесты, проверку конфигурации и
-совместимости зависимостей Expo, затем собирает JS bundles для iOS и Android.
-Экспорт JS не заменяет нативную сборку или проверку на устройстве.
+Репозиторий приватный. Ветка по умолчанию в GitHub — `main`, рабочая ветка —
+`develop`. Workflow `ci.yml` в `develop` запускает `Quality checks` на
+GitHub-hosted Linux. Проверка выполняет `npm ci`, `npm run check` и экспорт
+бандлов Expo для iOS и Android. `Database contracts` использует контейнер
+PostgreSQL на GitHub-hosted Linux. Проверка iOS-фотодневника использует
+отдельный workflow с macOS и Xcode. Экспорт Expo проверяет JS-бандлы.
 
-В GitHub для `main` и `develop` настроены pull request и обязательная проверка
-`Quality checks` с требованием актуальной базовой ветки. Force push и удаление
-веток запрещены. Одобрение второго участника не требуется; владелец-администратор
-может обойти ограничения. Требуется разрешить открытые обсуждения перед merge.
-Сам YAML не включает защиту веток — настройки применены отдельно через GitHub API.
+Проверка настроек 03.12.2026 показала, что запуск workflows из fork PR выключен.
+В интерфейсе GitHub отсутствовали активные branch rulesets и классические
+правила защиты веток. Проверки CI служат критерием интеграции проекта.
+Их принудительное применение GitHub зависит от настроек защиты репозитория.
 
-CI имеет только `contents: read` и не получает доступ к Oracle. Deployment
-workflow появится после backend и проверки сервера; зелёный CI сейчас ничего
-не публикует на сервере.
+## Пилот Oracle ARM64
+
+Runner `cresum-oracle-arm64` зарегистрирован для `FazuzuDE/CRESUM` с метками
+`self-hosted`, `Linux`, `ARM64`, `cresum-ci`. В GitHub 03.12.2026 подтверждены
+архитектура и статус `Idle`. Перед checkout пилот проверяет, что job получил
+именно этот Runner, процесс запущен от `cresum-ci` и его эффективные лимиты
+cgroup v2 не превышают 150% CPU и 6 ГиБ RAM. Он также проверяет отсутствие
+привилегированных групп, записи в системный Docker socket и неинтерактивного
+sudo. Проверки читают состояние. Runner, сервер и лимиты остаются под
+управлением владельца.
+
+GitHub регистрирует `workflow_dispatch` из ветки по умолчанию. Файл
+`.github/workflows/oracle-runner-smoke.yml` регистрируется через
+[PR №443 в `main`](https://github.com/FazuzuDE/CRESUM/pull/443). Workflow
+принимает ручной запуск владельца из `main` и проверяет
+фиксированный коммит `develop` `4ef5cf965847497667c7e665101bb0c890a35de8`.
+Это состояние после PR №442, которое прошло
+[GitHub-hosted CI](https://github.com/FazuzuDE/CRESUM/actions/runs/47177377429).
+Два используемых Actions закреплены по SHA. Job использует `contents: read`,
+отдельный временный npm-кэш, обходит общий кэш Actions и очищает свой кэш
+после прогона. Checkout не оставляет токен в каталоге проекта.
+
+Перед запуском проверьте, что права создавать и менять workflows и запускать
+их есть только у доверенных пользователей и приложений. Настройки доступа к
+репозиторию требуют подтверждения владельца в GitHub. Метки Runner выбирают
+машину для job. Они не ограничивают, какие другие workflows репозитория могут
+её выбрать. При наличии недоверенных авторов используйте изоляцию с внешним
+ограничением по workflow и ref, например runner group организации с разрешением
+на выбранный workflow, или отдельный приватный репозиторий CI с доверенными
+авторами. См. [рекомендации GitHub для self-hosted runners](https://docs.github.com/en/actions/reference/security/secure-use#hardening-for-self-hosted-runners).
+
+После регистрации workflow в `main` откройте Actions → **Oracle ARM64 CI
+pilot** → **Run workflow** и выберите `main`. В отчёте зафиксируйте ссылку
+на прогон, фактические Node/npm, лимиты, результаты `npm ci`, TypeScript,
+ESLint, Jest и Expo export для обеих платформ, а также длительность job.
+Подготовка пилота и его статическая проверка не заменяют запуск на Oracle.
+
+Только после успешного прогона и проверки доступа подготовьте отдельный PR
+в `develop` для Oracle-прогонов `Quality checks` на доверенном интегрированном
+коде. PR-проверки, которые анализируют ещё не интегрированные изменения,
+выполняются на GitHub-hosted Runner. `Database contracts` и macOS/Xcode
+сохраняют свои текущие Runner. Для отката верните `Quality checks` на
+`ubuntu-latest`.
 
 ## Что нужно для подключения
 
