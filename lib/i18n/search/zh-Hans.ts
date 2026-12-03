@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-glute-bridge': [
+      '徒手臀桥',
+      '地面臀桥',
+      '无负重臀桥',
+      '仰卧抬臀',
+      '双脚自重臀桥',
+    ],
     'bodyweight-squat': ['自重深蹲', '无负重深蹲', '无器械深蹲', '空气深蹲'],
     'dead-bug': [
       '死虫',

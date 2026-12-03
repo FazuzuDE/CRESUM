@@ -1561,6 +1561,21 @@ export const techniqueCatalog = {
     mistakes: ['Do not let your knees cave in or force a deeper squat.'],
     sources: ['ace-bodyweight-squat', 'usms-bodyweight-squat'],
   },
+  'bodyweight-glute-bridge': {
+    revision: 1,
+    scope: 'Bodyweight Glute Bridge',
+    setup: [
+      'Lie on your back with knees bent, feet flat and hip-width apart, and arms by your sides.',
+    ],
+    movement: [
+      'Press through both feet and squeeze your glutes to lift your hips until your shoulders, hips and knees form a line. Lower slowly.',
+    ],
+    checks: [
+      'Keep your head and shoulders down, and knees in line with your toes.',
+    ],
+    mistakes: ['Do not arch your lower back or let your knees fall inward.'],
+    sources: ['ace-bodyweight-glute-bridge', 'brock-glute-bridge'],
+  },
   'dead-bug': {
     revision: 1,
     scope: 'Dead Bug',

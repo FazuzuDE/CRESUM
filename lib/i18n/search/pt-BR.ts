@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-glute-bridge': [
+      'ponte de glúteos no chão',
+      'ponte de glúteos sem peso',
+      'elevação pélvica no chão',
+      'elevação de quadril sem carga',
+      'pontes de glúteos sem peso',
+    ],
     'bodyweight-squat': [
       'agachamentos sem peso',
       'agachamento sem carga',

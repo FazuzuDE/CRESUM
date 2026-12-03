@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'bodyweight-glute-bridge': [
+      'glute bridge tanpa beban',
+      'angkat panggul telentang',
+      'jembatan bokong di lantai',
+      'angkat pinggul tanpa beban',
+      'glute bridge di lantai',
+    ],
     'bodyweight-squat': [
       'squat tanpa beban',
       'squat berat badan',

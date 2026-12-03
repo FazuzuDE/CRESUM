@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-glute-bridge': [
+      'ponte glutei a terra',
+      'ponte glutei senza pesi',
+      'sollevamento del bacino da sdraiati',
+      'glute bridge senza peso',
+      'ponti per i glutei a corpo libero',
+    ],
     'bodyweight-squat': [
       'squat senza peso',
       'squat senza carico',

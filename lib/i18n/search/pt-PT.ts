@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-glute-bridge': [
+      'ponte de glúteos no chão',
+      'ponte de glúteos sem carga',
+      'elevação da bacia deitado',
+      'pontes de glúteos sem peso',
+      'ponte de anca sem peso',
+    ],
     'bodyweight-squat': [
       'agachamentos com o peso corporal',
       'agachamento sem pesos',

@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-glute-bridge.scope': 'নিজের ওজনের গ্লুট ব্রিজ',
+  'guide.bodyweight-glute-bridge.setup.0':
+    'চিৎ হয়ে শুয়ে হাঁটু ভাঁজ করুন। নিতম্বের সমান ফাঁক রেখে দুই পা মেঝেতে সমান করে রাখুন এবং হাত দুটো শরীরের পাশে রাখুন।',
+  'guide.bodyweight-glute-bridge.movement.0':
+    'দুই পা দিয়ে মেঝেতে চাপ দিন এবং নিতম্বের পেশি টানটান করুন। কাঁধ, নিতম্ব ও হাঁটু এক রেখায় আসা পর্যন্ত নিতম্ব তুলুন, তারপর ধীরে নামান।',
+  'guide.bodyweight-glute-bridge.checks.0':
+    'মাথা ও কাঁধ মেঝেতে রাখুন এবং হাঁটু পায়ের আঙুলের দিকে রাখুন।',
+  'guide.bodyweight-glute-bridge.mistakes.0':
+    'কোমরের নিচের অংশ বেশি বাঁকাবেন না এবং হাঁটু ভেতরের দিকে যেতে দেবেন না।',
   'guide.bodyweight-squat.scope': 'নিজের ওজনে স্কোয়াট',
   'guide.bodyweight-squat.setup.0':
     'পা মোটামুটি কাঁধের সমান ফাঁক করে দাঁড়ান, পায়ের আঙুল সামান্য বাইরের দিকে রাখুন।',

@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-glute-bridge': [
+      'mostek pośladkowy',
+      'unoszenie bioder w leżeniu',
+      'mostki biodrowe bez obciążenia',
+      'mostek pośladkowy na podłodze',
+      'glute bridge bez obciążenia',
+    ],
     'bodyweight-squat': [
       'przysiady z masą ciała',
       'przysiad bez ciężaru',

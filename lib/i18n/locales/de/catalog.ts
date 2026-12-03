@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bodyweight-glute-bridge': 'Glute Bridge ohne Zusatzgewicht',
   'catalog.exercise.bodyweight-squat': 'Kniebeuge ohne Gewicht',
   'catalog.exercise.dead-bug': 'Dead Bug in Rückenlage',
   'catalog.exercise.bird-dog': 'Bird Dog im Vierfüßlerstand',

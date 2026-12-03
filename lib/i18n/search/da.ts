@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-glute-bridge': [
+      'bækkenløft på gulv',
+      'hofteløft uden vægt',
+      'glute bridge uden vægt',
+      'hoftebro på gulv',
+      'hoftebro uden vægt',
+    ],
     'bodyweight-squat': [
       'squats med kropsvægt',
       'squat uden vægt',

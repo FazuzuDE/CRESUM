@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-glute-bridge.scope': 'Сідничний місток без ваги',
+  'guide.bodyweight-glute-bridge.setup.0':
+    'Ляжте на спину, зігніть коліна, поставте стопи на підлогу на ширині таза. Руки вздовж тіла.',
+  'guide.bodyweight-glute-bridge.movement.0':
+    'Натисніть обома стопами на підлогу й напружте сідниці. Підніміть таз до однієї лінії з плечима й колінами, потім повільно опустіть.',
+  'guide.bodyweight-glute-bridge.checks.0':
+    'Не відривайте голову й плечі від підлоги. Спрямовуйте коліна в бік носків.',
+  'guide.bodyweight-glute-bridge.mistakes.0':
+    'Не прогинайте поперек і не зводьте коліна всередину.',
   'guide.bodyweight-squat.scope': 'Присідання без ваги',
   'guide.bodyweight-squat.setup.0':
     'Поставте стопи приблизно на ширині плечей, носки трохи розверніть назовні.',

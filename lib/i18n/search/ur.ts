@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-glute-bridge': [
+      'بغیر وزن گلوٹ برج',
+      'فرش پر گلوٹ برج',
+      'لیٹ کر کولہے اٹھانا',
+      'بغیر وزن ہپ برج',
+      'باڈی ویٹ گلوٹ برج',
+    ],
     'bodyweight-squat': [
       'بغیر وزن کے اسکواٹ',
       'اپنے وزن سے اسکواٹ',

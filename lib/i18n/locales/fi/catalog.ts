@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bodyweight-glute-bridge': 'Lantionnosto omalla painolla',
   'catalog.exercise.bodyweight-squat': 'Kehonpainokyykky',
   'catalog.exercise.dead-bug': 'Kuollut ötökkä',
   'catalog.exercise.bird-dog':

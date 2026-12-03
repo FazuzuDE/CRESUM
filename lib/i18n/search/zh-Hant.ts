@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-glute-bridge': [
+      '徒手臀橋',
+      '地板臀橋',
+      '無負重臀橋',
+      '仰臥抬臀',
+      '雙腳自重臀橋',
+    ],
     'bodyweight-squat': [
       '自體重量深蹲',
       '無負重深蹲',

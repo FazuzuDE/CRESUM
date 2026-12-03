@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-glute-bridge.scope': 'Hýžďový most s vlastní vahou',
+  'guide.bodyweight-glute-bridge.setup.0':
+    'Lehněte si na záda, pokrčte kolena a položte chodidla naplocho na šířku boků. Paže nechte podél těla.',
+  'guide.bodyweight-glute-bridge.movement.0':
+    'Zatlačte oběma chodidly do země a zapojte hýždě. Zvedněte pánev, až ramena, boky a kolena vytvoří přímku, poté ji pomalu spusťte.',
+  'guide.bodyweight-glute-bridge.checks.0':
+    'Hlavu a ramena nechte na zemi, kolena směřují stejně jako špičky chodidel.',
+  'guide.bodyweight-glute-bridge.mistakes.0':
+    'Neprohýbejte bedra a nenechte kolena padat dovnitř.',
   'guide.bodyweight-squat.scope': 'Dřep s vlastní vahou',
   'guide.bodyweight-squat.setup.0':
     'Postavte se zhruba na šířku ramen a špičky chodidel natočte mírně ven.',

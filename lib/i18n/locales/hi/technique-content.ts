@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-glute-bridge.scope': 'बॉडीवेट ग्लूट ब्रिज',
+  'guide.bodyweight-glute-bridge.setup.0':
+    'पीठ के बल लेटें, घुटने मोड़ें और पैरों को कूल्हों की चौड़ाई पर ज़मीन पर सपाट रखें। बाँहें शरीर के बगल में रखें।',
+  'guide.bodyweight-glute-bridge.movement.0':
+    'दोनों पैरों से ज़मीन को दबाएँ और नितंबों की मांसपेशियाँ कसें। कूल्हे उठाएँ जब तक कंधे, कूल्हे और घुटने एक सीध में न हों, फिर धीरे नीचे आएँ।',
+  'guide.bodyweight-glute-bridge.checks.0':
+    'सिर और कंधे ज़मीन पर रखें और घुटनों को पैर की उँगलियों की दिशा में रखें।',
+  'guide.bodyweight-glute-bridge.mistakes.0':
+    'कमर के निचले हिस्से को ज़्यादा न मोड़ें और घुटनों को अंदर न गिरने दें।',
   'guide.bodyweight-squat.scope': 'शरीर के वजन से स्क्वाट',
   'guide.bodyweight-squat.setup.0':
     'पैरों को लगभग कंधों जितना खोलें और पंजों को थोड़ा बाहर की ओर रखें।',

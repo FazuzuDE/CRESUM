@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'bodyweight-glute-bridge': [
+      'جسر الأرداف على الأرض',
+      'جسر الورك دون أوزان',
+      'رفع الحوض من الاستلقاء',
+      'جسر المؤخرة بدون وزن',
+      'تمرين الجسر للأرداف',
+    ],
     'bodyweight-squat': [
       'سكوات بوزن الجسم',
       'سكوات بدون أوزان',

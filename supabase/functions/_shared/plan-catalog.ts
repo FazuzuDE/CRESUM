@@ -115,6 +115,7 @@ export default {
   'dumbbell-shrug': 'dumbbell-shrug',
   'standing-cable-anti-rotation-press': 'standing-cable-anti-rotation-press',
   'bodyweight-step-up': 'bodyweight-step-up',
+  'bodyweight-glute-bridge': 'bodyweight-glute-bridge',
   'dumbbell-floor-glute-bridge': 'dumbbell-floor-glute-bridge',
   'lying-barbell-triceps-extension': 'lying-barbell-triceps-extension',
   'standing-dual-cable-reverse-fly': 'standing-dual-cable-reverse-fly',

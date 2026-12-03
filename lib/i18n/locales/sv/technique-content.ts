@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-glute-bridge.scope': 'Höftlyft med kroppsvikt',
+  'guide.bodyweight-glute-bridge.setup.0':
+    'Ligg på rygg med böjda knän, fötterna plant i höftbredd och armarna längs sidorna.',
+  'guide.bodyweight-glute-bridge.movement.0':
+    'Pressa båda fötterna mot golvet och spänn sätet. Lyft höfterna tills axlar, höfter och knän är i linje. Sänk långsamt.',
+  'guide.bodyweight-glute-bridge.checks.0':
+    'Håll huvudet och axlarna i golvet och låt knäna peka i samma riktning som tårna.',
+  'guide.bodyweight-glute-bridge.mistakes.0':
+    'Undvik att svanka eller låta knäna falla inåt.',
   'guide.bodyweight-squat.scope': 'Knäböj med kroppsvikt',
   'guide.bodyweight-squat.setup.0':
     'Stå med fötterna ungefär axelbrett och tårna lätt utåt.',

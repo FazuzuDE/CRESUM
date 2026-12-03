@@ -853,6 +853,14 @@ export const exerciseLibrary = [
     perSide: true,
   }),
   exercise({
+    id: 'bodyweight-glute-bridge',
+    name: 'Bodyweight Glute Bridge',
+    primaryMuscles: ['glutes'],
+    secondaryMuscles: ['hamstrings', 'abs'],
+    equipment: ['bodyweight'],
+    movementPattern: 'hinge',
+  }),
+  exercise({
     id: 'dumbbell-floor-glute-bridge',
     name: 'Dumbbell Floor Glute Bridge',
     primaryMuscles: ['glutes'],

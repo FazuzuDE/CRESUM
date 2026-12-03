@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.bodyweight-glute-bridge':
+    'Ponte per i glutei a corpo libero',
   'catalog.exercise.bodyweight-squat': 'Squat a corpo libero',
   'catalog.exercise.dead-bug': 'Dead bug da sdraiati',
   'catalog.exercise.bird-dog': 'Bird dog in quadrupedia',

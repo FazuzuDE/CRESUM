@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-glute-bridge': [
+      'எடையில்லா குளூட் பிரிட்ஜ்',
+      'தரையில் குளூட் பிரிட்ஜ்',
+      'படுத்தபடி இடுப்பை உயர்த்துதல்',
+      'பாடிவெயிட் ஹிப் பிரிட்ஜ்',
+      'எடையில்லா ஹிப் பிரிட்ஜ்',
+    ],
     'bodyweight-squat': [
       'எடையில்லா ஸ்குவாட்',
       'எடை இல்லாத குந்துகை',

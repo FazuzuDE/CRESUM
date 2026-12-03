@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-glute-bridge.scope': 'Ponte de glúteos com o peso do corpo',
+  'guide.bodyweight-glute-bridge.setup.0':
+    'Deita-te de costas, dobra os joelhos e apoia os pés no chão à largura da bacia. Deixa os braços junto ao corpo.',
+  'guide.bodyweight-glute-bridge.movement.0':
+    'Pressiona o chão com ambos os pés e contrai os glúteos. Eleva a bacia até alinhar ombros, ancas e joelhos e baixa devagar.',
+  'guide.bodyweight-glute-bridge.checks.0':
+    'Mantém a cabeça e os ombros apoiados e os joelhos na direção dos dedos dos pés.',
+  'guide.bodyweight-glute-bridge.mistakes.0':
+    'Não arqueies a zona lombar nem deixes os joelhos cair para dentro.',
   'guide.bodyweight-squat.scope': 'Agachamento com o peso do corpo',
   'guide.bodyweight-squat.setup.0':
     'Coloca os pés aproximadamente à largura dos ombros, com as pontas ligeiramente para fora.',

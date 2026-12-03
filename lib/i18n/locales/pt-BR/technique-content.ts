@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-glute-bridge.scope': 'Ponte de glúteos com peso corporal',
+  'guide.bodyweight-glute-bridge.setup.0':
+    'Deite de costas, dobre os joelhos e apoie os pés no chão na largura do quadril. Mantenha os braços ao lado do corpo.',
+  'guide.bodyweight-glute-bridge.movement.0':
+    'Pressione os dois pés contra o chão e contraia os glúteos para elevar o quadril até alinhar ombros, quadris e joelhos. Desça devagar.',
+  'guide.bodyweight-glute-bridge.checks.0':
+    'Mantenha a cabeça e os ombros apoiados e os joelhos alinhados com os dedos dos pés.',
+  'guide.bodyweight-glute-bridge.mistakes.0':
+    'Não arqueie a lombar nem deixe os joelhos caírem para dentro.',
   'guide.bodyweight-squat.scope': 'Agachamento com peso corporal',
   'guide.bodyweight-squat.setup.0':
     'Posicione os pés mais ou menos na largura dos ombros, com as pontas levemente para fora.',

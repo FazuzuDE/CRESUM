@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-glute-bridge': [
+      'сідничний місток на підлозі',
+      'підйом таза лежачи',
+      'сідничні містки без ваги',
+      'місток із власною вагою',
+    ],
     'bodyweight-squat': [
       'присід без ваги',
       'присідання з власною вагою',

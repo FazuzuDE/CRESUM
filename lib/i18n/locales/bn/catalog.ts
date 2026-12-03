@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bodyweight-glute-bridge': 'নিজের ওজনের গ্লুট ব্রিজ',
   'catalog.exercise.bodyweight-squat': 'নিজের ওজনে স্কোয়াট',
   'catalog.exercise.dead-bug': 'ডেড বাগ',
   'catalog.exercise.bird-dog': 'বার্ড ডগ',
