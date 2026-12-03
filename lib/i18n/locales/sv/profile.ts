@@ -1,4 +1,5 @@
 export default {
+  'profile.liveWorkout': 'Träning på låsskärmen',
   'feedback.title': 'Synpunkter',
   'feedback.prompt': 'Beskriv ett problem eller föreslå en förbättring',
   'feedback.details': 'Ta med tekniska uppgifter',

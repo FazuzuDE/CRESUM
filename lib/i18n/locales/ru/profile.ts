@@ -1,4 +1,5 @@
 export default {
+  'profile.liveWorkout': 'Тренировка на экране блокировки',
   'feedback.title': 'Обратная связь',
   'feedback.prompt': 'Опишите ошибку или предложите улучшение',
   'feedback.details': 'Добавить технические сведения',

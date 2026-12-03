@@ -1,4 +1,5 @@
 export default {
+  'profile.liveWorkout': 'Buổi tập trên màn hình khóa',
   'feedback.title': 'Góp ý',
   'feedback.prompt': 'Mô tả sự cố hoặc đề xuất cải tiến',
   'feedback.details': 'Đính kèm thông tin kỹ thuật',

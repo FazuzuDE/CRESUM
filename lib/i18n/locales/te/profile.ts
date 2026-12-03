@@ -1,4 +1,5 @@
 export default {
+  'profile.liveWorkout': 'లాక్ స్క్రీన్‌పై వర్కౌట్',
   'feedback.title': 'అభిప్రాయం',
   'feedback.prompt': 'సమస్యను వివరించండి లేదా మెరుగుదల సూచించండి',
   'feedback.details': 'సాంకేతిక వివరాలు చేర్చండి',

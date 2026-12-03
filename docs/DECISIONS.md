@@ -1,5 +1,13 @@
 # CRESUM Decision Log
 
+## 2026-12-03 — Active workout on system surfaces
+
+The owner scheduled the full workout display after the barbell calculator and
+raised it from P2 to P1 in [issue #440](https://github.com/FazuzuDE/CRESUM/issues/440).
+Use the committed active workout and its rest deadline. Open Workout from the
+system display and apply rest commands through the existing workout store.
+[Product behavior](PRODUCT.md#workout-on-the-lock-screen-and-dynamic-island).
+
 ## 2026-12-03 — Barbell plate calculator
 
 The owner selected the plate calculator as the next P1 delivery. Calculate
@@ -24,7 +32,7 @@ API availability or provider selection.
 
 ## 2026-12-02 — Native rest countdown prototype
 
-The owner approved a [native preview](COMPETITIVE_ROADMAP.md#p2--live-activities-and-android-ongoing-display)
+The owner approved a [native preview](COMPETITIVE_ROADMAP.md#p1--workout-live-activity-and-android-ongoing-display)
 for the current workout rest timer. Use its saved deadline with iOS Live
 Activities and an Android ongoing notification. Physical-device acceptance
 is pending.

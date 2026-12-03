@@ -1,4 +1,5 @@
 export default {
+  'workout.liveExtendRest': '30秒追加',
   'plates.title': 'プレート計算',
   'plates.target': '目標重量（{{weightUnit}}）',
   'plates.bar': 'バーの重量（{{weightUnit}}）',

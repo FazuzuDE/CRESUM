@@ -4898,5 +4898,77 @@
     "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
     "kind": "internal",
     "reason": "Plate calculator translation key resolved by the locale catalog."
+  },
+  {
+    "file": "components/useRestNotifications.ts",
+    "line": 24,
+    "text": "cresum.workoutDisplay",
+    "context": "StringLiteral/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Native display, app route or system formatting value."
+  },
+  {
+    "file": "components/useRestNotifications.ts",
+    "line": 238,
+    "text": "on",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/AwaitExpression/ExpressionStatement",
+    "kind": "internal",
+    "reason": "Native display, app route or system formatting value."
+  },
+  {
+    "file": "components/useRestNotifications.ts",
+    "line": 238,
+    "text": "off",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/AwaitExpression/ExpressionStatement",
+    "kind": "internal",
+    "reason": "Native display, app route or system formatting value."
+  },
+  {
+    "file": "lib/rest-display-native.ios.ts",
+    "line": 5,
+    "text": "ExpoWidgets",
+    "context": "StringLiteral/CallExpression/PrefixUnaryExpression/PrefixUnaryExpression/ArrowFunction",
+    "kind": "internal",
+    "reason": "Native display, app route or system formatting value."
+  },
+  {
+    "file": "lib/rest-live-activity.tsx",
+    "line": 74,
+    "text": "timer",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:systemName/JsxAttributes",
+    "kind": "internal",
+    "reason": "Native display, app route or system formatting value."
+  },
+  {
+    "file": "lib/rest-live-activity.tsx",
+    "line": 74,
+    "text": "dumbbell",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:systemName/JsxAttributes",
+    "kind": "internal",
+    "reason": "Native display, app route or system formatting value."
+  },
+  {
+    "file": "lib/workout-display-links.ts",
+    "line": 3,
+    "text": "cresum:///?workoutActivity=",
+    "context": "StringLiteral/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Native display, app route or system formatting value."
+  },
+  {
+    "file": "lib/workout-display-links.ts",
+    "line": 40,
+    "text": "extend",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:action/ObjectLiteralExpression/ReturnStatement",
+    "kind": "internal",
+    "reason": "Native display, app route or system formatting value."
+  },
+  {
+    "file": "lib/workout-display-links.ts",
+    "line": 40,
+    "text": "skip",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:action/ObjectLiteralExpression/ReturnStatement",
+    "kind": "internal",
+    "reason": "Native display, app route or system formatting value."
   }
 ]

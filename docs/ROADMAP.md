@@ -1,5 +1,12 @@
 # CRESUM — Development Roadmap
 
+## P1 workout display — approved 2026-12-03
+
+After the barbell plate calculator, extend the native rest preview to cover the
+active workout. Promote the work from P2 to P1. Use the same workout and rest
+clocks for Dynamic Island, the iPhone Lock Screen and Android's ongoing
+notification. [Scope and device acceptance](COMPETITIVE_ROADMAP.md#p1--workout-live-activity-and-android-ongoing-display).
+
 ## Competitive follow-up — approved 2026-12-02
 
 P0: original workout time zone and diagnostics/feedback.

@@ -1,4 +1,5 @@
 export default {
+  'profile.liveWorkout': 'பூட்டுத் திரையில் உடற்பயிற்சி',
   'feedback.title': 'கருத்து',
   'feedback.prompt': 'சிக்கலை விவரிக்கவும் அல்லது மேம்பாட்டைப் பரிந்துரைக்கவும்',
   'feedback.details': 'தொழில்நுட்ப விவரங்களைச் சேர்',

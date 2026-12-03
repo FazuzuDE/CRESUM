@@ -1,4 +1,5 @@
 export default {
+  'workout.liveExtendRest': 'Lisää 30 s',
   'plates.title': 'Levypainolaskuri',
   'plates.target': 'Tavoitepaino ({{weightUnit}})',
   'plates.bar': 'Tangon paino ({{weightUnit}})',

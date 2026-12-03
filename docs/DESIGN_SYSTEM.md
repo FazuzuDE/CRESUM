@@ -1422,6 +1422,14 @@ Future Profile → **Account & Sync** is separate from Data. Signed out, explain
 
 ## 9. Workout UI
 
+### System workout display
+
+Use a timer or dumbbell symbol beside the compact timer. The expanded activity
+and Lock Screen group the timer with the exercise and set details. Keep timer
+digits monospaced and expose exercise details as privacy-sensitive. The Android
+notification uses native timing and a public version with the timer and generic
+title. Show the two rest actions only during a current rest.
+
 ### Barbell plate calculator
 
 Open a page inside the existing set editor. Group the target and bar weight

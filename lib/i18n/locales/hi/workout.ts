@@ -1,4 +1,5 @@
 export default {
+  'workout.liveExtendRest': '30 सेकंड जोड़ें',
   'plates.title': 'वेट प्लेट कैलकुलेटर',
   'plates.target': 'लक्ष्य वजन ({{weightUnit}})',
   'plates.bar': 'बार का वजन ({{weightUnit}})',

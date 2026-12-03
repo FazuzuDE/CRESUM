@@ -1,4 +1,5 @@
 export default {
+  'workout.liveExtendRest': '௩௦ விநாடிகள் சேர்',
   'plates.title': 'எடைத் தட்டு கணிப்பான்',
   'plates.target': 'இலக்கு எடை ({{weightUnit}})',
   'plates.bar': 'கம்பியின் எடை ({{weightUnit}})',

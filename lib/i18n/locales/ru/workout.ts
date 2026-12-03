@@ -1,4 +1,5 @@
 export default {
+  'workout.liveExtendRest': 'Добавить 30 сек',
   'plates.title': 'Калькулятор блинов',
   'plates.target': 'Желаемый вес ({{weightUnit}})',
   'plates.bar': 'Вес грифа ({{weightUnit}})',

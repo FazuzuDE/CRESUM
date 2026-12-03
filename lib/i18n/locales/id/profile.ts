@@ -1,4 +1,5 @@
 export default {
+  'profile.liveWorkout': 'Latihan di layar kunci',
   'feedback.title': 'Masukan',
   'feedback.prompt': 'Jelaskan masalah atau sarankan perbaikan',
   'feedback.details': 'Sertakan informasi teknis',

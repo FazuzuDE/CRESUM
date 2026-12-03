@@ -1,4 +1,5 @@
 export default {
+  'profile.liveWorkout': 'লক স্ক্রিনে ওয়ার্কআউট',
   'feedback.title': 'মতামত',
   'feedback.prompt': 'সমস্যা বর্ণনা করুন বা উন্নতির পরামর্শ দিন',
   'feedback.details': 'কারিগরি তথ্য যোগ করুন',

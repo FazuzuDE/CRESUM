@@ -1,4 +1,5 @@
 export default {
+  'profile.liveWorkout': 'Entraînement sur l’écran verrouillé',
   'feedback.title': 'Votre avis',
   'feedback.prompt': 'Décrivez un problème ou proposez une amélioration',
   'feedback.details': 'Inclure les informations techniques',

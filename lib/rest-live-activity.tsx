@@ -1,4 +1,4 @@
-import { HStack, Image, Spacer, Text, VStack } from '@expo/ui/swift-ui';
+import { HStack, Image, Link, Spacer, Text, VStack } from '@expo/ui/swift-ui';
 import {
   fixedSize,
   font,
@@ -9,27 +9,43 @@ import {
 } from '@expo/ui/swift-ui/modifiers';
 import { createLiveActivity } from 'expo-widgets';
 import { AppState } from 'react-native';
-import type { RestDisplayContent } from './rest-display';
+import type { WorkoutDisplayContent } from './rest-display';
+import { openWorkoutDisplayUrl } from './workout-display-links';
 
-const activity = createLiveActivity<RestDisplayContent>(
+const activity = createLiveActivity<WorkoutDisplayContent>(
   'CresumRest',
-  ({ deadline, title, nextExercise }) => {
+  ({ startedAt, title, exercise, set, rest }, { isStale }) => {
     'widget';
-    const countdown = (size: number) => (
-      <Text
-        timerInterval={{
-          lower: new Date(Math.min(Date.now(), deadline)),
-          upper: new Date(deadline),
-        }}
-        countsDown
-        modifiers={[
-          font({ size, weight: 'semibold' }),
-          monospacedDigit(),
-          fixedSize(),
-        ]}
-      />
-    );
-    const exercise = nextExercise ? (
+    if (!Number.isFinite(startedAt)) return { banner: null };
+    const now = Date.now();
+    const currentRest =
+      !isStale && rest && rest.deadline > now ? rest : undefined;
+    const activeTitle = currentRest?.title ?? title;
+    const activeExercise = currentRest?.nextExercise ?? exercise;
+    const timer = (size: number) => {
+      const modifiers = [
+        font({ size, weight: 'semibold' }),
+        monospacedDigit(),
+        fixedSize(),
+      ];
+      return currentRest ? (
+        <Text
+          timerInterval={{
+            lower: new Date(now),
+            upper: new Date(currentRest.deadline),
+          }}
+          countsDown
+          modifiers={modifiers}
+        />
+      ) : (
+        <Text
+          date={new Date(Math.min(startedAt, now))}
+          dateStyle="timer"
+          modifiers={modifiers}
+        />
+      );
+    };
+    const detail = (line: string) => (
       <Text
         modifiers={[
           font({ textStyle: 'caption' }),
@@ -37,48 +53,92 @@ const activity = createLiveActivity<RestDisplayContent>(
           privacySensitive(),
         ]}
       >
-        {nextExercise}
+        {line}
       </Text>
+    );
+    const details = (
+      <VStack alignment="leading" spacing={4}>
+        {activeExercise ? detail(activeExercise) : null}
+        {set ? detail(set) : null}
+      </VStack>
+    );
+    const actions = currentRest ? (
+      <HStack spacing={16}>
+        <Link
+          destination={currentRest.extendUrl}
+          label={currentRest.extendLabel}
+        />
+        <Link destination={currentRest.skipUrl} label={currentRest.skipLabel} />
+      </HStack>
     ) : null;
-    const icon = <Image systemName="timer" />;
+    const icon = <Image systemName={currentRest ? 'timer' : 'dumbbell'} />;
     return {
       banner: (
-        <HStack spacing={12} modifiers={[padding({ all: 16 })]}>
-          {icon}
-          <VStack alignment="leading" spacing={4}>
+        <VStack
+          alignment="leading"
+          spacing={8}
+          modifiers={[padding({ all: 16 })]}
+        >
+          <HStack spacing={8}>
+            {icon}
             <Text modifiers={[font({ textStyle: 'headline' }), lineLimit(1)]}>
-              {title}
+              {activeTitle}
             </Text>
-            {exercise}
-          </VStack>
-          <Spacer />
-          {countdown(26)}
-        </HStack>
+            <Spacer />
+            {timer(26)}
+          </HStack>
+          {details}
+          {actions}
+        </VStack>
       ),
       compactLeading: icon,
-      compactTrailing: countdown(14),
+      compactTrailing: timer(14),
       minimal: icon,
-      expandedLeading: <Text modifiers={[lineLimit(1)]}>{title}</Text>,
-      expandedTrailing: countdown(20),
-      expandedBottom: exercise,
+      expandedLeading: <Text modifiers={[lineLimit(1)]}>{activeTitle}</Text>,
+      expandedTrailing: timer(20),
+      expandedBottom: (
+        <VStack alignment="leading" spacing={8}>
+          {details}
+          {actions}
+        </VStack>
+      ),
     };
   },
 );
 
-export async function renderLiveActivity(content: RestDisplayContent | null) {
+let bound: { activityId: string; sessionId: string } | undefined;
+
+export async function renderLiveActivity(
+  content: WorkoutDisplayContent | null,
+) {
   const instances = activity.getInstances();
-  if (!content || content.deadline <= Date.now()) {
-    await Promise.all(instances.map((instance) => instance.end('immediate')));
+  if (!content) {
+    bound = undefined;
+    await Promise.allSettled(
+      instances.map((instance) => instance.end('immediate')),
+    );
     return;
   }
-  const [current, ...duplicates] = instances;
-  const deadline = new Date(content.deadline);
+  const current =
+    bound?.sessionId === content.sessionId
+      ? instances.find((instance) => instance.getId() === bound?.activityId)
+      : undefined;
+  const deadline = content.rest ? new Date(content.rest.deadline) : undefined;
   if (current) {
     await Promise.all([
       current.update(content, deadline),
-      ...duplicates.map((instance) => instance.end('immediate')),
+      Promise.allSettled(
+        instances
+          .filter((instance) => instance !== current)
+          .map((instance) => instance.end('immediate')),
+      ),
     ]);
   } else if (AppState.currentState === 'active') {
-    activity.start(content, undefined, deadline);
+    // The URL is immutable. Rebind restored or legacy activities to this app process.
+    await Promise.allSettled(
+      instances.map((instance) => instance.end('immediate')),
+    );
+    const created = activity.start(content, openWorkoutDisplayUrl, deadline);
+    bound = { activityId: created.getId(), sessionId: content.sessionId };
   }
 }

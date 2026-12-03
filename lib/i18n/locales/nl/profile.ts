@@ -1,4 +1,5 @@
 export default {
+  'profile.liveWorkout': 'Training op het vergrendelscherm',
   'feedback.title': 'Feedback geven',
   'feedback.prompt': 'Beschrijf een probleem of stel een verbetering voor',
   'feedback.details': 'Technische gegevens toevoegen',

@@ -1,4 +1,5 @@
 export default {
+  'profile.liveWorkout': 'लॉक स्क्रीनवर वर्कआउट',
   'feedback.title': 'अभिप्राय',
   'feedback.prompt': 'समस्या सांगा किंवा सुधारणा सुचवा',
   'feedback.details': 'तांत्रिक माहिती जोडा',

@@ -1,4 +1,5 @@
 export default {
+  'profile.liveWorkout': 'Trénink na zamčené obrazovce',
   'feedback.title': 'Zpětná vazba',
   'feedback.prompt': 'Popište problém nebo navrhněte zlepšení',
   'feedback.details': 'Připojit technické údaje',

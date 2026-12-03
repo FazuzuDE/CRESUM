@@ -1,4 +1,5 @@
 export default {
+  'profile.liveWorkout': 'Harjoitus lukitusnäytöllä',
   'feedback.title': 'Palaute',
   'feedback.prompt': 'Kuvaile ongelmaa tai ehdota parannusta',
   'feedback.details': 'Liitä tekniset tiedot',

@@ -30,7 +30,7 @@ import {
 } from './BrandHeader';
 import { DockSpace } from './DockSpace';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { StyleSheet, View } from 'react-native';
+import { Pressable, StyleSheet, Switch, View } from 'react-native';
 import { GlassCard } from './GlassCard';
 import { AppButton } from './AppButton';
 import { ExerciseLibrary } from './ExerciseLibrary';
@@ -44,6 +44,12 @@ import { catalogLabel, searchLocalizedExercises } from '@/lib/i18n/catalog';
 
 export type ProfileSettingsProps = {
   homeDesign?: ReturnType<typeof useHomeDesign>;
+  workoutDisplay?: {
+    enabled?: boolean;
+    saving: boolean;
+    error: boolean;
+    select: (next: boolean) => Promise<void>;
+  };
   dockTransparency?: number;
   notificationTransparency?: {
     value: number;
@@ -82,6 +88,7 @@ export type ProfileSettingsProps = {
 
 export function ProfileSettings({
   homeDesign,
+  workoutDisplay,
   dockTransparency,
   notificationTransparency,
   headerOpacity,
@@ -389,6 +396,46 @@ export function ProfileSettings({
           />
         ) : null}
         <LanguageSettings settingsRow />
+        {workoutDisplay ? (
+          <View>
+            <Pressable
+              accessibilityRole="switch"
+              accessibilityLabel={t('profile.liveWorkout')}
+              accessibilityState={{
+                checked: !!workoutDisplay.enabled,
+                disabled:
+                  workoutDisplay.saving || workoutDisplay.enabled === undefined,
+              }}
+              disabled={
+                workoutDisplay.saving || workoutDisplay.enabled === undefined
+              }
+              onPress={() =>
+                void workoutDisplay.select(!workoutDisplay.enabled)
+              }
+              style={s.displaySetting}
+            >
+              <Text style={s.percentLabel}>{t('profile.liveWorkout')}</Text>
+              <View
+                pointerEvents="none"
+                accessibilityElementsHidden
+                importantForAccessibility="no-hide-descendants"
+              >
+                <Switch
+                  value={!!workoutDisplay.enabled}
+                  disabled={
+                    workoutDisplay.saving ||
+                    workoutDisplay.enabled === undefined
+                  }
+                />
+              </View>
+            </Pressable>
+            {workoutDisplay.error ? (
+              <Text style={[s.error, s.displayError]} accessibilityRole="alert">
+                {t('error.workoutOperation')}
+              </Text>
+            ) : null}
+          </View>
+        ) : null}
         <AppButton
           title={t('character.title')}
           icon="body-outline"
@@ -543,6 +590,15 @@ function ProfileGroup({
 }
 
 const useStyles = createThemedStyles((colors) => ({
+  displaySetting: {
+    minHeight: 52,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: spacing.sm,
+    paddingHorizontal: spacing.md,
+    paddingVertical: spacing.xs,
+  },
+  displayError: { paddingHorizontal: spacing.md, paddingBottom: spacing.sm },
   percentHeading: {
     flexDirection: 'row',
     alignItems: 'baseline',

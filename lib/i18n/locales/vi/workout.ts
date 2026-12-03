@@ -1,4 +1,5 @@
 export default {
+  'workout.liveExtendRest': 'Thêm 30 giây',
   'plates.title': 'Tính đĩa tạ',
   'plates.target': 'Mức tạ mục tiêu ({{weightUnit}})',
   'plates.bar': 'Khối lượng thanh đòn ({{weightUnit}})',

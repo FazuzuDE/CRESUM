@@ -1,4 +1,5 @@
 export default {
+  'profile.liveWorkout': 'Trening na ekranie blokady',
   'feedback.title': 'Uwagi',
   'feedback.prompt': 'Opisz problem lub zaproponuj ulepszenie',
   'feedback.details': 'Dołącz dane techniczne',

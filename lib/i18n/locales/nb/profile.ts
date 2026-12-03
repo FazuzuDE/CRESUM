@@ -1,4 +1,5 @@
 export default {
+  'profile.liveWorkout': 'Trening på låseskjermen',
   'feedback.title': 'Tilbakemelding',
   'feedback.prompt': 'Beskriv et problem eller foreslå en forbedring',
   'feedback.details': 'Ta med tekniske opplysninger',

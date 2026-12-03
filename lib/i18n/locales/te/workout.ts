@@ -1,4 +1,5 @@
 export default {
+  'workout.liveExtendRest': '౩౦ సెకన్లు జోడించండి',
   'plates.title': 'వెయిట్ ప్లేట్ కాలిక్యులేటర్',
   'plates.target': 'లక్ష్య బరువు ({{weightUnit}})',
   'plates.bar': 'బార్ బరువు ({{weightUnit}})',

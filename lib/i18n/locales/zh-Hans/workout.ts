@@ -1,4 +1,5 @@
 export default {
+  'workout.liveExtendRest': '增加 30 秒',
   'plates.title': '杠铃片计算器',
   'plates.target': '目标重量（{{weightUnit}}）',
   'plates.bar': '杠铃杆重量（{{weightUnit}}）',

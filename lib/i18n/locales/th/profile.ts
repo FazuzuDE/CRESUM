@@ -1,4 +1,5 @@
 export default {
+  'profile.liveWorkout': 'การออกกำลังกายบนหน้าจอล็อก',
   'feedback.title': 'ความคิดเห็น',
   'feedback.prompt': 'อธิบายปัญหาหรือเสนอแนวทางปรับปรุง',
   'feedback.details': 'แนบข้อมูลทางเทคนิค',

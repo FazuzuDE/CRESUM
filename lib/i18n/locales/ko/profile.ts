@@ -1,4 +1,5 @@
 export default {
+  'profile.liveWorkout': '잠금 화면에 운동 표시',
   'feedback.title': '의견 보내기',
   'feedback.prompt': '문제를 설명하거나 개선 사항을 제안해 주세요',
   'feedback.details': '기술 정보 포함',

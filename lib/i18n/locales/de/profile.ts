@@ -1,4 +1,5 @@
 export default {
+  'profile.liveWorkout': 'Training auf dem Sperrbildschirm',
   'feedback.title': 'Feedback',
   'feedback.prompt':
     'Beschreibe ein Problem oder schlage eine Verbesserung vor',

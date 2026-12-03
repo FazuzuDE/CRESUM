@@ -1,4 +1,5 @@
 export default {
+  'profile.liveWorkout': 'ロック画面にワークアウトを表示',
   'feedback.title': 'フィードバック',
   'feedback.prompt': '問題の内容や改善案を入力してください',
   'feedback.details': '技術情報を含める',
