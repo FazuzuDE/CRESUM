@@ -99,6 +99,7 @@ export default {
   'machine-hip-abduction': 'machine-hip-abduction',
   'machine-hip-adduction': 'machine-hip-adduction',
   'kettlebell-swing': 'kettlebell-swing',
+  'dead-bug': 'dead-bug',
   'bird-dog': 'bird-dog',
   'captains-chair-knee-raise': 'captains-chair-knee-raise',
   'hanging-straight-leg-raise': 'hanging-straight-leg-raise',

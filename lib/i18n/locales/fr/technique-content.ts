@@ -1,5 +1,20 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'dead-bug': {
+    scope: 'Dead bug au sol',
+    setup: [
+      'Allongez-vous sur le dos. Levez les bras à la verticale, hanches et genoux fléchis à environ 90°, genoux au-dessus des hanches.',
+    ],
+    movement: [
+      'Passez un bras au-dessus de la tête et tendez la jambe opposée vers le sol. Revenez lentement, puis changez de côté.',
+    ],
+    checks: [
+      'Gardez l’autre bras vertical et l’autre genou au-dessus de la hanche. Comptez une répétition pour la jambe qui s’étend puis revient.',
+    ],
+    mistakes: [
+      'Ne creusez pas le bas du dos et ne basculez pas le bassin. Réduisez l’amplitude si vous perdez le contrôle.',
+    ],
+  },
   'bird-dog': {
     scope: 'Bird dog à quatre pattes',
     setup: [

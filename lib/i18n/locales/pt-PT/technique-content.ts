@@ -1,4 +1,13 @@
 export default {
+  'guide.dead-bug.scope': 'Dead bug no chão',
+  'guide.dead-bug.setup.0':
+    'Deite-se de costas. Estenda os braços para cima e flicta as ancas e os joelhos a cerca de 90°, com os joelhos por cima das ancas.',
+  'guide.dead-bug.movement.0':
+    'Leve um braço para trás da cabeça e estenda a perna oposta na direção do chão. Regresse devagar e alterne o lado.',
+  'guide.dead-bug.checks.0':
+    'Mantenha o outro braço na vertical e o outro joelho por cima da anca. Estender e recolher a perna conta como uma repetição desse lado.',
+  'guide.dead-bug.mistakes.0':
+    'Não arqueie a zona lombar nem incline a bacia. Reduza a amplitude se perder o controlo.',
   'guide.bird-dog.scope': 'Bird dog em quadrupedia',
   'guide.bird-dog.setup.0':
     'Coloca-te em quatro apoios, com os pulsos por baixo dos ombros e os joelhos por baixo das ancas.',

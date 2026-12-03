@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'dead-bug': [
+      'mrtvého brouka',
+      'mrtví brouci',
+      'dead bug',
+      'deadbug',
+      'diagonální natažení paže a nohy vleže na zádech',
+    ],
     'bird-dog': [
       'bird dogs',
       'zvedání protilehlé paže a nohy',

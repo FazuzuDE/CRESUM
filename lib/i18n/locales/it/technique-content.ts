@@ -1,4 +1,13 @@
 export default {
+  'guide.dead-bug.scope': 'Dead bug da sdraiati',
+  'guide.dead-bug.setup.0':
+    'Sdraiati sulla schiena. Porta entrambe le braccia in verticale e piega anche e ginocchia a circa 90°, con le ginocchia sopra le anche.',
+  'guide.dead-bug.movement.0':
+    'Porta un braccio oltre la testa ed estendi la gamba opposta verso il pavimento. Torna lentamente e cambia lato.',
+  'guide.dead-bug.checks.0':
+    'Mantieni l’altro braccio verticale e l’altro ginocchio sopra l’anca. L’estensione e il ritorno della gamba valgono una ripetizione.',
+  'guide.dead-bug.mistakes.0':
+    'Non inarcare la zona lombare né inclinare il bacino. Riduci l’ampiezza se perdi il controllo.',
   'guide.bird-dog.scope': 'Bird dog in quadrupedia',
   'guide.bird-dog.setup.0':
     'Mettiti a quattro appoggi, con i polsi sotto le spalle e le ginocchia sotto le anche.',

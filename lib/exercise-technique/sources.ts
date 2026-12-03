@@ -1,4 +1,16 @@
 export const techniqueSources = {
+  'ucsf-dead-bug': {
+    publisher: 'UCSF Sports Rehabilitation',
+    title: 'Core Strengthening Intermediate Protocol',
+    url: 'https://sportsrehab.ucsf.edu/sites/g/files/tkssra10961/files/doc/Core_Strengthening_Intermediate_Protocol_Nov2025.pdf#page=1',
+    checkedOn: '2026-12-03',
+  },
+  'middlebury-dead-bug': {
+    publisher: 'Middlebury Sports Medicine',
+    title: 'Lumbar Core Strengthening',
+    url: 'https://www.middlebury.edu/sites/default/files/2021-01/Lumbar%20Core%20Strengthening.pdf#page=5',
+    checkedOn: '2026-12-03',
+  },
   'ace-bird-dog': {
     publisher: 'American Council on Exercise',
     title: 'Bird Dog',

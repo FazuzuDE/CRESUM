@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'dead-bug': [
+      'डेडबग',
+      'डेड बग व्यायाम',
+      'dead bug',
+      'पाठीवर झोपून विरुद्ध हात आणि पाय लांब करणे',
+    ],
     'bird-dog': [
       'बर्ड-डॉग',
       'बर्ड डॉग व्यायाम',

@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'dead-bug': [
+      'dead bugs',
+      'deadbug',
+      'inseto morto',
+      'extensão alternada de braço e perna deitado de costas',
+    ],
     'bird-dog': [
       'bird dogs',
       'extensão contralateral em quadrupedia',

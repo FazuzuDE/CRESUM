@@ -1,4 +1,13 @@
 export default {
+  'guide.dead-bug.scope': '데드버그',
+  'guide.dead-bug.setup.0':
+    '등을 대고 눕습니다. 두 팔을 위로 뻗고 엉덩관절과 무릎을 약 90도로 굽혀 무릎이 엉덩관절 위에 오게 합니다.',
+  'guide.dead-bug.movement.0':
+    '한 팔을 머리 너머로 뻗고 반대쪽 다리를 바닥 쪽으로 폅니다. 천천히 돌아온 뒤 반대쪽을 실시합니다.',
+  'guide.dead-bug.checks.0':
+    '다른 팔은 수직으로, 다른 무릎은 엉덩관절 위에 둡니다. 다리를 폈다 돌아오면 1회로 셉니다.',
+  'guide.dead-bug.mistakes.0':
+    '허리를 과하게 띄우거나 골반을 기울이지 않습니다. 자세가 흐트러지면 동작 범위를 줄입니다.',
   'guide.bird-dog.scope': '버드독',
   'guide.bird-dog.setup.0':
     '네발 자세에서 손목은 어깨 아래, 무릎은 엉덩관절 아래에 둡니다.',

@@ -1,4 +1,13 @@
 export default {
+  'guide.dead-bug.scope': 'デッドバグ',
+  'guide.dead-bug.setup.0':
+    '仰向けになり、両腕を真上に伸ばします。股関節と膝を約90度曲げ、膝を股関節の真上に置きます。',
+  'guide.dead-bug.movement.0':
+    '片腕を頭の先へ伸ばし、反対側の脚を床に向けて伸ばします。ゆっくり戻して反対側も行います。',
+  'guide.dead-bug.checks.0':
+    '動かさない腕は垂直に、膝は股関節の真上に保ちます。脚を伸ばして戻す動作で1回と数えます。',
+  'guide.dead-bug.mistakes.0':
+    '腰を反らしたり骨盤を傾けたりしないでください。姿勢を保てない場合は動きを小さくします。',
   'guide.bird-dog.scope': 'バードドッグ',
   'guide.bird-dog.setup.0':
     '四つんばいになり、手首を肩の真下、膝を股関節の真下に置きます。',

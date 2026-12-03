@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'dead-bug': [
+      '死蟲',
+      '死蟲動作',
+      '死蟲訓練',
+      'dead bug',
+      '仰臥對側手腳伸展',
+    ],
     'bird-dog': ['鳥狗', '鳥狗動作', '四足跪姿對側伸展', '跪姿對側手腳伸展'],
     'selectorized-preacher-curl': [
       '器械牧師椅彎舉',

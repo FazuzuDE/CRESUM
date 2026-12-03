@@ -1,4 +1,13 @@
 export default {
+  'guide.dead-bug.scope': 'Kuollut ötökkä',
+  'guide.dead-bug.setup.0':
+    'Makaa selälläsi. Ojenna kädet ylös ja taivuta lonkat ja polvet noin 90 asteeseen. Pidä polvet lonkkien yläpuolella.',
+  'guide.dead-bug.movement.0':
+    'Vie toinen käsi pään yli ja ojenna vastakkainen jalka kohti lattiaa. Palauta hitaasti ja vaihda puolta.',
+  'guide.dead-bug.checks.0':
+    'Pidä toinen käsi pystysuorassa ja toinen polvi lonkan yllä. Jalan ojennus ja palautus lasketaan yhdeksi toistoksi.',
+  'guide.dead-bug.mistakes.0':
+    'Älä notkista alaselkää tai kallista lantiota. Lyhennä liikettä, jos hallinta katoaa.',
   'guide.bird-dog.scope':
     'Ristikkäinen käden ja jalan ojennus konttausasennossa',
   'guide.bird-dog.setup.0':

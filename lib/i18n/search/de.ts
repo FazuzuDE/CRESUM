@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'dead-bug': [
+      'Dead Bugs',
+      'Deadbug',
+      'Toter Käfer',
+      'toten Käfer',
+      'diagonales Arm- und Beinstrecken in Rückenlage',
+    ],
     'bird-dog': [
       'Bird Dogs',
       'diagonales Arm- und Beinheben',

@@ -1546,6 +1546,23 @@ export const techniqueCatalog = {
     ],
     sources: ['ace-swing'],
   },
+  'dead-bug': {
+    revision: 1,
+    scope: 'Dead Bug',
+    setup: [
+      'Lie on your back. Reach both arms straight up and bend your hips and knees to about 90°, knees over hips.',
+    ],
+    movement: [
+      'Reach one arm overhead and extend the opposite leg toward the floor. Return slowly, then switch sides.',
+    ],
+    checks: [
+      'Keep the other arm upright and the other knee over your hip. Count one rep for the leg that extends and returns.',
+    ],
+    mistakes: [
+      'Do not arch your lower back or tilt your pelvis. Shorten the reach if you lose control.',
+    ],
+    sources: ['ucsf-dead-bug', 'middlebury-dead-bug'],
+  },
   'bird-dog': {
     revision: 1,
     scope: 'Bird Dog',

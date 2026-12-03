@@ -1,4 +1,13 @@
 export default {
+  'guide.dead-bug.scope': 'Bicho muerto',
+  'guide.dead-bug.setup.0':
+    'Túmbate boca arriba. Eleva los dos brazos y flexiona caderas y rodillas unos 90°, con las rodillas sobre las caderas.',
+  'guide.dead-bug.movement.0':
+    'Lleva un brazo por encima de la cabeza y extiende la pierna contraria hacia el suelo. Vuelve despacio y cambia de lado.',
+  'guide.dead-bug.checks.0':
+    'Mantén el otro brazo vertical y la otra rodilla sobre su cadera. Extender y recoger la pierna cuenta como una repetición.',
+  'guide.dead-bug.mistakes.0':
+    'No arquees la zona lumbar ni inclines la pelvis. Acorta el movimiento si pierdes el control.',
   'guide.bird-dog.scope': 'Perro de muestra',
   'guide.bird-dog.setup.0':
     'Ponte a cuatro patas, con las muñecas bajo los hombros y las rodillas bajo las caderas.',

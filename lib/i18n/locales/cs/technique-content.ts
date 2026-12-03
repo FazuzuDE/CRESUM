@@ -1,4 +1,13 @@
 export default {
+  'guide.dead-bug.scope': 'Mrtvý brouk',
+  'guide.dead-bug.setup.0':
+    'Lehněte si na záda. Zvedněte obě paže svisle a pokrčte kyčle a kolena asi do 90°, kolena nad kyčlemi.',
+  'guide.dead-bug.movement.0':
+    'Spusťte jednu paži za hlavu a natáhněte opačnou nohu směrem k podlaze. Pomalu se vraťte a vystřídejte strany.',
+  'guide.dead-bug.checks.0':
+    'Druhou paži držte svisle a druhé koleno nad kyčlí. Natažení a návrat nohy počítejte jako jedno opakování.',
+  'guide.dead-bug.mistakes.0':
+    'Neprohýbejte bedra ani nenaklánějte pánev. Při ztrátě kontroly zkraťte rozsah pohybu.',
   'guide.bird-dog.scope': 'Bird dog ve vzporu klečmo',
   'guide.bird-dog.setup.0':
     'Klekněte si na všechny čtyři: zápěstí pod ramena, kolena pod kyčle.',
