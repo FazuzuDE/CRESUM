@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'dead-bug': [
+      'kuolleen ötökän',
+      'kuolleet ötökät',
+      'dead bug',
+      'deadbug',
+      'ristikkäinen käden ja jalan ojennus selinmakuulla',
+    ],
     'bird-dog': [
       'bird dog',
       'bird dogs',

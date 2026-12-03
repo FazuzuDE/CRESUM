@@ -1,4 +1,13 @@
 export default {
+  'guide.dead-bug.scope': 'Dead bug no solo',
+  'guide.dead-bug.setup.0':
+    'Deite-se de costas. Estenda os dois braços para cima e flexione quadris e joelhos a cerca de 90°, com os joelhos acima dos quadris.',
+  'guide.dead-bug.movement.0':
+    'Leve um braço para trás da cabeça e estenda a perna oposta em direção ao chão. Volte devagar e troque de lado.',
+  'guide.dead-bug.checks.0':
+    'Mantenha o outro braço vertical e o outro joelho acima do quadril. Estender e retornar a perna conta como uma repetição desse lado.',
+  'guide.dead-bug.mistakes.0':
+    'Não arqueie a lombar nem incline a pelve. Reduza a amplitude se perder o controle.',
   'guide.bird-dog.scope': 'Bird dog em quatro apoios',
   'guide.bird-dog.setup.0':
     'Fique em quatro apoios, com os punhos sob os ombros e os joelhos sob os quadris.',

@@ -1,4 +1,13 @@
 export default {
+  'guide.dead-bug.scope': 'Dead bug i rygliggende',
+  'guide.dead-bug.setup.0':
+    'Læg dig på ryggen. Stræk begge arme op, og bøj hofter og knæ cirka 90°, med knæene over hofterne.',
+  'guide.dead-bug.movement.0':
+    'Før den ene arm over hovedet, og stræk det modsatte ben mod gulvet. Vend langsomt tilbage, og skift side.',
+  'guide.dead-bug.checks.0':
+    'Hold den anden arm lodret og det andet knæ over hoften. At strække og føre benet tilbage tæller som én gentagelse.',
+  'guide.dead-bug.mistakes.0':
+    'Undgå at svaje i lænden eller vippe bækkenet. Gør bevægelsen mindre, hvis du mister kontrollen.',
   'guide.bird-dog.scope': 'Bird dog på alle fire',
   'guide.bird-dog.setup.0':
     'Stå på alle fire med håndleddene under skuldrene og knæene under hofterne.',

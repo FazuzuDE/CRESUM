@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'dead-bug': [
+      'டெட்பக்',
+      'டெட் பக் பயிற்சி',
+      'dead bug',
+      'முதுகில் படுத்து எதிரெதிர் கை கால் நீட்டுதல்',
+    ],
     'bird-dog': ['பர்ட் டாக்', 'பேர்ட் டாக் பயிற்சி', 'எதிரெதிர் கை மற்றும் கால் நீட்டிப்பு'],
     'selectorized-preacher-curl': [
       'மெஷின் பிரீச்சர் கர்ல்',

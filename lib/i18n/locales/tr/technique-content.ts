@@ -1,4 +1,13 @@
 export default {
+  'guide.dead-bug.scope': 'Sırtüstü dead bug',
+  'guide.dead-bug.setup.0':
+    'Sırtüstü yat. İki kolunu yukarı uzat; kalçalarını ve dizlerini yaklaşık 90° bük, dizlerin kalçalarının üstünde olsun.',
+  'guide.dead-bug.movement.0':
+    'Bir kolunu başının arkasına, karşı bacağını yere doğru uzat. Yavaşça geri dön ve taraf değiştir.',
+  'guide.dead-bug.checks.0':
+    'Diğer kolun dik, diğer dizin kalçanın üzerinde kalsın. Bacağın uzanıp geri dönmesi bir tekrar sayılır.',
+  'guide.dead-bug.mistakes.0':
+    'Belini çukurlaştırma veya leğen kemiğini eğme. Kontrolü kaybedersen hareket açıklığını azalt.',
   'guide.bird-dog.scope': 'Dört ayak pozisyonunda bird dog',
   'guide.bird-dog.setup.0':
     'Eller ve dizler üzerinde başlayın: bilekler omuzların, dizler kalçaların altında olsun.',

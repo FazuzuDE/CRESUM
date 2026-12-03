@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.dead-bug': 'Dead Bug in Rückenlage',
   'catalog.exercise.bird-dog': 'Bird Dog im Vierfüßlerstand',
   'catalog.exercise.selectorized-preacher-curl': 'Scott-Curl an der Maschine',
   'catalog.equipment.selectorized-preacher-machine': 'Scottcurl-Maschine',

@@ -1,5 +1,20 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'dead-bug': {
+    scope: 'Dead Bug in Rückenlage',
+    setup: [
+      'Lege dich auf den Rücken. Strecke beide Arme nach oben und beuge Hüfte und Knie etwa 90°, die Knie über der Hüfte.',
+    ],
+    movement: [
+      'Führe einen Arm über den Kopf und strecke das gegenüberliegende Bein Richtung Boden. Kehre langsam zurück und wechsle die Seite.',
+    ],
+    checks: [
+      'Halte den anderen Arm senkrecht und das andere Knie über der Hüfte. Strecken und Zurückführen des Beins zählt als eine Wiederholung.',
+    ],
+    mistakes: [
+      'Vermeide ein Hohlkreuz und halte das Becken ruhig. Verkürze die Bewegung, wenn du die Kontrolle verlierst.',
+    ],
+  },
   'bird-dog': {
     scope: 'Bird Dog im Vierfüßlerstand',
     setup: [

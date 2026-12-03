@@ -1,4 +1,13 @@
 export default {
+  'guide.dead-bug.scope': 'Dead bug nằm ngửa',
+  'guide.dead-bug.setup.0':
+    'Nằm ngửa. Duỗi thẳng hai tay lên trên, gập hông và gối khoảng 90°, giữ gối ngay trên hông.',
+  'guide.dead-bug.movement.0':
+    'Vươn một tay qua đầu và duỗi chân đối diện về phía sàn. Từ từ trở về rồi đổi bên.',
+  'guide.dead-bug.checks.0':
+    'Giữ tay còn lại thẳng đứng và gối còn lại ngay trên hông. Duỗi rồi thu chân về tính là một lần.',
+  'guide.dead-bug.mistakes.0':
+    'Không ưỡn lưng dưới hoặc nghiêng xương chậu. Giảm biên độ nếu không giữ được kiểm soát.',
   'guide.bird-dog.scope': 'Bird dog tư thế bốn điểm',
   'guide.bird-dog.setup.0':
     'Chống hai tay và hai gối, cổ tay dưới vai và đầu gối dưới hông.',

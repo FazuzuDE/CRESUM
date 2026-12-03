@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'dead-bug': [
+      'الحشرة الميتة',
+      'ديد باغ',
+      'ديد باج',
+      'dead bug',
+      'مد الذراع والساق المتعاكستين على الظهر',
+    ],
     'bird-dog': [
       'بيرد دوغ',
       'بيرد دوج',

@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'dead-bug': ['เดดบัก', 'ท่าเดดบั๊ก', 'dead bug', 'นอนหงายเหยียดแขนและขาตรงข้าม'],
     'bird-dog': [
       'เบิร์ดด็อกเอ็กเซอร์ไซส์',
       'เบิร์ดด็อกท่าสี่ขา',

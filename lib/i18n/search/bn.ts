@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'dead-bug': [
+      'ডেডবাগ',
+      'ডেড বাগ ব্যায়াম',
+      'dead bug',
+      'চিত হয়ে বিপরীত হাত ও পা প্রসারণ',
+    ],
     'bird-dog': [
       'বার্ড-ডগ',
       'বার্ড ডগ ব্যায়াম',

@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'dead-bug': [
+      'martwego robaka',
+      'martwe robaki',
+      'dead bug',
+      'deadbug',
+      'naprzemienny wyprost ręki i nogi w leżeniu tyłem',
+    ],
     'bird-dog': [
       'bird dogs',
       'naprzemienne unoszenie ręki i nogi',

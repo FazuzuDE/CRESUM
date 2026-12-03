@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.dead-bug': 'Dead bug på rygg',
   'catalog.exercise.bird-dog': 'Bird dog på alla fyra',
   'catalog.exercise.selectorized-preacher-curl': 'Scottcurl i maskin',
   'catalog.equipment.selectorized-preacher-machine': 'Scottcurlmaskin',

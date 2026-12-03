@@ -1,4 +1,13 @@
 export default {
+  'guide.dead-bug.scope': 'Dead bug i ryggleie',
+  'guide.dead-bug.setup.0':
+    'Ligg på ryggen. Strekk armene rett opp og bøy hofter og knær omtrent 90°, med knærne over hoftene.',
+  'guide.dead-bug.movement.0':
+    'Før én arm over hodet og strekk motsatt bein mot gulvet. Før dem rolig tilbake og bytt side.',
+  'guide.dead-bug.checks.0':
+    'Hold den andre armen loddrett og det andre kneet over hoften. Å strekke ut og føre beinet tilbake teller som én repetisjon.',
+  'guide.dead-bug.mistakes.0':
+    'Ikke svai i korsryggen eller vipp bekkenet. Gjør bevegelsen mindre hvis du mister kontrollen.',
   'guide.bird-dog.scope': 'Bird dog på alle fire',
   'guide.bird-dog.setup.0':
     'Stå på alle fire med håndleddene under skuldrene og knærne under hoftene.',

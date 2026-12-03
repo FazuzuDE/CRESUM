@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'dead-bug': [
+      '死虫',
+      '死虫动作',
+      '死虫训练',
+      'dead bug',
+      '仰卧对侧手脚伸展',
+    ],
     'bird-dog': ['鸟狗', '鸟狗动作', '四点跪姿对侧伸展', '跪姿对侧手脚伸展'],
     'selectorized-preacher-curl': [
       '器械牧师凳弯举',

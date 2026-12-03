@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.dead-bug': 'Мертвий жук',
   'catalog.exercise.bird-dog': 'Птах-собака',
   'catalog.exercise.selectorized-preacher-curl':
     'Згинання рук на лаві Скотта в тренажері',

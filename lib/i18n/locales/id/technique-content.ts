@@ -1,4 +1,13 @@
 export default {
+  'guide.dead-bug.scope': 'Dead bug telentang',
+  'guide.dead-bug.setup.0':
+    'Berbaring telentang. Luruskan kedua lengan ke atas dan tekuk pinggul serta lutut sekitar 90°, dengan lutut di atas pinggul.',
+  'guide.dead-bug.movement.0':
+    'Arahkan satu lengan ke belakang kepala dan luruskan kaki sisi sebaliknya ke arah lantai. Kembali perlahan lalu berganti sisi.',
+  'guide.dead-bug.checks.0':
+    'Pertahankan lengan lainnya tegak dan lutut lainnya di atas pinggul. Meluruskan dan mengembalikan kaki dihitung satu repetisi.',
+  'guide.dead-bug.mistakes.0':
+    'Jangan lengkungkan punggung bawah atau miringkan panggul. Kurangi rentang gerak jika tidak dapat mengontrolnya.',
   'guide.bird-dog.scope': 'Bird dog posisi merangkak',
   'guide.bird-dog.setup.0':
     'Mulai dalam posisi merangkak, pergelangan tangan di bawah bahu dan lutut di bawah pinggul.',

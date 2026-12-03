@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.dead-bug': 'Kuollut ötökkä',
   'catalog.exercise.bird-dog':
     'Ristikkäinen käden ja jalan ojennus konttausasennossa',
   'catalog.exercise.selectorized-preacher-curl': 'Scott-hauiskääntö laitteessa',
