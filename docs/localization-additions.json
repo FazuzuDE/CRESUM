@@ -4826,5 +4826,77 @@
     "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'brock-glute-bridge'/ObjectLiteralExpression",
     "kind": "bibliography",
     "reason": "Original professional-source title or publisher."
+  },
+  {
+    "file": "components/PlateCalculator.tsx",
+    "line": 50,
+    "text": "`${formatNumber(locale, weight)} ${label}`",
+    "context": "TemplateExpression/ArrowFunction/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Plate calculation, numeric display or platform formatting expression."
+  },
+  {
+    "file": "components/PlateCalculator.tsx",
+    "line": 54,
+    "text": "padding",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:behavior/JsxAttributes",
+    "kind": "internal",
+    "reason": "Plate calculation, numeric display or platform formatting expression."
+  },
+  {
+    "file": "components/PlateCalculator.tsx",
+    "line": 54,
+    "text": "height",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:behavior/JsxAttributes",
+    "kind": "internal",
+    "reason": "Plate calculation, numeric display or platform formatting expression."
+  },
+  {
+    "file": "components/PlateCalculator.tsx",
+    "line": 102,
+    "text": "plates.total",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Plate calculator translation key resolved by the locale catalog."
+  },
+  {
+    "file": "components/PlateCalculator.tsx",
+    "line": 102,
+    "text": "plates.closest",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Plate calculator translation key resolved by the locale catalog."
+  },
+  {
+    "file": "components/PlateCalculator.tsx",
+    "line": 105,
+    "text": "`${formatEntryNumber(locale, load.totalWeight)} ${label}`",
+    "context": "TemplateExpression/JsxExpression/JsxElement/JsxFragment/ParenthesizedExpression",
+    "kind": "internal",
+    "reason": "Plate calculation, numeric display or platform formatting expression."
+  },
+  {
+    "file": "components/PlateCalculator.tsx",
+    "line": 113,
+    "text": "`${formatNumber(locale, count)} × ${plateLabel(weight)}`",
+    "context": "TemplateExpression/JsxExpression/JsxElement/ParenthesizedExpression/ArrowFunction",
+    "kind": "internal",
+    "reason": "Plate calculation, numeric display or platform formatting expression."
+  },
+  {
+    "file": "components/PlateCalculator.tsx",
+    "line": 126,
+    "text": "plates.belowBar",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Plate calculator translation key resolved by the locale catalog."
+  },
+  {
+    "file": "components/PlateCalculator.tsx",
+    "line": 127,
+    "text": "plates.invalid",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Plate calculator translation key resolved by the locale catalog."
   }
 ]

@@ -1,4 +1,16 @@
 export default {
+  'plates.title': 'ویٹ پلیٹ کیلکولیٹر',
+  'plates.target': 'مطلوبہ وزن (⁨{{weightUnit}}⁩)',
+  'plates.bar': 'بار کا وزن (⁨{{weightUnit}}⁩)',
+  'plates.total': 'کل وزن',
+  'plates.closest': 'مطلوبہ وزن سے کم قریب ترین وزن',
+  'plates.perSide': 'ہر طرف کی پلیٹیں',
+  'plates.barOnly': 'خالی بار',
+  'plates.belowBar': 'مطلوبہ وزن بار کے وزن سے کم ہے۔',
+  'plates.invalid': 'وزن اور پلیٹوں کے جوڑوں کی تعداد درست درج کریں۔',
+  'plates.inventory': 'پلیٹوں کے دستیاب جوڑے',
+  'plates.pairsFor': '⁨{{weight}}⁩ کی پلیٹوں کے دستیاب جوڑے',
+  'plates.useWeight': 'یہ وزن استعمال کریں',
   'workout.personalRecord': 'نیا ذاتی ریکارڈ',
   'workout.remainingEstimate': 'تقریباً {{range}} منٹ باقی ہیں',
   'workout.remainingUnknown':

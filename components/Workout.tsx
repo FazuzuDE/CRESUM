@@ -55,6 +55,8 @@ import type {
   ProgramHold,
 } from '@/lib/training-programs/model';
 import { useWeightUnits } from './WeightUnitsProvider';
+import type { WeightUnit } from '@/lib/weight-units';
+import type { PlateSetup } from '@/lib/plate-calculator';
 import { SetEntrySheet } from './SetEntrySheet';
 import {
   applySetEntry,
@@ -182,7 +184,10 @@ export function Workout({
   const colors = useAppColors();
   const s = useWorkoutStyles();
   const { t, locale } = useLocalization();
-  const { entry: weightText, mass } = useWeightUnits();
+  const { entry: weightText, mass, unit } = useWeightUnits();
+  const [plateSetups, setPlateSetups] = useState<
+    Partial<Record<WeightUnit, PlateSetup>>
+  >({});
   const [now, setNow] = useState(Date.now());
   const startedAt = session?.startedAt;
   const estimateSamples = useMemo(
@@ -1470,6 +1475,10 @@ export function Workout({
             editedIndex,
           )}
           libraryId={editedExercise.libraryId}
+          plateSetup={plateSetups[unit]}
+          onPlateSetup={(setup) =>
+            setPlateSetups((current) => ({ ...current, [unit]: setup }))
+          }
           previous={
             lastCompleted(editedExercise, editedIndex) ??
             (editedHistoricalSet && comparable(editedHistoricalSet, editedSet)

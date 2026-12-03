@@ -125,6 +125,12 @@ Warm-up suggestions are optional, editable, conservative and marked separately
 from working sets; no automatic completion. Test odd increments, kg/lb,
 insufficient inventory and targets below bar mass.
 
+The plate calculator opens from the barbell set editor and uses the selected
+workout unit. It prefers fewer plates for a given total and lists the closest
+achievable total at or below the target. Enter the available pairs for each
+listed denomination and adjust the bar weight. Using the result changes the
+weight draft. Warm-up suggestions remain a separate slice.
+
 ### P1.6 Cardio and endurance
 
 The [cardio screen](../components/CardioCountdown.tsx) already offers an
