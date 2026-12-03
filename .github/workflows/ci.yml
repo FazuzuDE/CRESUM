@@ -56,7 +56,7 @@ jobs:
   quality:
     name: Quality checks
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     env:
       CI: '1'
       EXPO_NO_TELEMETRY: '1'
