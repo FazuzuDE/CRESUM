@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'bodyweight-glute-bridge': [
+      '自重ヒップリフト',
+      '床でのヒップリフト',
+      '重りなしのグルートブリッジ',
+      '自重ヒップブリッジ',
+      '仰向けでお尻を上げる',
+    ],
     'bodyweight-squat': [
       'エアスクワット',
       'ウェイトなしスクワット',

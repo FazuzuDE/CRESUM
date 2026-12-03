@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'bodyweight-glute-bridge': [
+      'cầu mông không tạ',
+      'nâng mông trên sàn',
+      'glute bridge không tạ',
+      'nâng hông bằng trọng lượng cơ thể',
+      'nằm ngửa nâng mông',
+    ],
     'bodyweight-squat': [
       'squat với trọng lượng cơ thể',
       'squat trọng lượng cơ thể',

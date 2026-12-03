@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.bodyweight-glute-bridge':
+    'Ponte de glúteos com peso corporal',
   'catalog.exercise.bodyweight-squat': 'Agachamento com peso corporal',
   'catalog.exercise.dead-bug': 'Dead bug no solo',
   'catalog.exercise.bird-dog': 'Bird dog em quatro apoios',

@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-glute-bridge.scope': 'Puente de glúteos con peso corporal',
+  'guide.bodyweight-glute-bridge.setup.0':
+    'Túmbate boca arriba con las rodillas flexionadas, los pies planos al ancho de la cadera y los brazos a los lados.',
+  'guide.bodyweight-glute-bridge.movement.0':
+    'Presiona con ambos pies y contrae los glúteos para elevar la cadera hasta alinear hombros, caderas y rodillas. Baja despacio.',
+  'guide.bodyweight-glute-bridge.checks.0':
+    'Mantén la cabeza y los hombros apoyados y las rodillas alineadas con los dedos de los pies.',
+  'guide.bodyweight-glute-bridge.mistakes.0':
+    'No arquees la zona lumbar ni dejes que las rodillas se junten.',
   'guide.bodyweight-squat.scope': 'Sentadilla con peso corporal',
   'guide.bodyweight-squat.setup.0':
     'Coloca los pies más o menos al ancho de los hombros y orienta las puntas un poco hacia fuera.',

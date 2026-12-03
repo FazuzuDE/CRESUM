@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-glute-bridge.scope': 'Lantionnosto omalla painolla',
+  'guide.bodyweight-glute-bridge.setup.0':
+    'Makaa selälläsi, polvet koukussa, jalkapohjat lattialla lantion leveydellä ja kädet sivuilla.',
+  'guide.bodyweight-glute-bridge.movement.0':
+    'Paina molempia jalkoja lattiaan ja jännitä pakarat. Nosta lantio, kunnes hartiat, lantio ja polvet ovat samassa linjassa. Laske hitaasti.',
+  'guide.bodyweight-glute-bridge.checks.0':
+    'Pidä pää ja hartiat lattiassa ja suuntaa polvet varpaiden suuntaan.',
+  'guide.bodyweight-glute-bridge.mistakes.0':
+    'Älä notkista alaselkää tai päästä polvia painumaan sisään.',
   'guide.bodyweight-squat.scope': 'Kehonpainokyykky',
   'guide.bodyweight-squat.setup.0':
     'Aseta jalat suunnilleen hartioiden leveydelle, varpaat hieman ulospäin.',

@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bodyweight-glute-bridge': 'உடல் எடையுடன் குளூட் பிரிட்ஜ்',
   'catalog.exercise.bodyweight-squat': 'உடல் எடை ஸ்குவாட்',
   'catalog.exercise.dead-bug': 'டெட் பக்',
   'catalog.exercise.bird-dog': 'பேர்ட் டாக்',

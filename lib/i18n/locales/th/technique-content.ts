@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-glute-bridge.scope': 'กลูตบริดจ์ด้วยน้ำหนักตัว',
+  'guide.bodyweight-glute-bridge.setup.0':
+    'นอนหงาย งอเข่า วางเท้าราบกับพื้นห่างเท่าความกว้างสะโพก และวางแขนข้างลำตัว',
+  'guide.bodyweight-glute-bridge.movement.0':
+    'กดเท้าทั้งสองลงกับพื้นและเกร็งก้น ยกสะโพกจนไหล่ สะโพก และเข่าอยู่ในแนวเดียวกัน แล้วค่อย ๆ ลดลง',
+  'guide.bodyweight-glute-bridge.checks.0':
+    'ให้ศีรษะและไหล่แตะพื้น และให้เข่าชี้ไปทางเดียวกับปลายเท้า',
+  'guide.bodyweight-glute-bridge.mistakes.0':
+    'อย่าแอ่นหลังส่วนล่างหรือปล่อยให้เข่าบิดเข้าด้านใน',
   'guide.bodyweight-squat.scope': 'สควอตด้วยน้ำหนักตัว',
   'guide.bodyweight-squat.setup.0':
     'ยืนแยกเท้าประมาณความกว้างไหล่ ปลายเท้าชี้ออกเล็กน้อย',

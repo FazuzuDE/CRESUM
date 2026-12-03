@@ -99,6 +99,7 @@ export default {
   "catalog.exercise.farmers-carry": "Farmer's Carry",
   "catalog.exercise.standing-cable-anti-rotation-press": "Standing Cable Anti-rotation Press",
   "catalog.exercise.bodyweight-step-up": "Bodyweight Step-up",
+  "catalog.exercise.bodyweight-glute-bridge": "Bodyweight Glute Bridge",
   "catalog.exercise.dumbbell-floor-glute-bridge": "Dumbbell Floor Glute Bridge",
   "catalog.exercise.lying-barbell-triceps-extension": "Lying Barbell Triceps Extension",
   "catalog.exercise.standing-dual-cable-reverse-fly": "Standing Dual-Cable Reverse Fly",

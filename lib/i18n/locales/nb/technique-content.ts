@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-glute-bridge.scope': 'Seteløft med kroppsvekt',
+  'guide.bodyweight-glute-bridge.setup.0':
+    'Ligg på ryggen med bøyde knær, føttene flatt i hoftebredde og armene langs siden.',
+  'guide.bodyweight-glute-bridge.movement.0':
+    'Press begge føttene ned og stram setet. Løft hoftene til skuldre, hofter og knær danner en linje. Senk rolig.',
+  'guide.bodyweight-glute-bridge.checks.0':
+    'Hold hodet og skuldrene på gulvet, og la knærne peke samme vei som tærne.',
+  'guide.bodyweight-glute-bridge.mistakes.0':
+    'Ikke svai i korsryggen eller la knærne falle innover.',
   'guide.bodyweight-squat.scope': 'Knebøy med egen kroppsvekt',
   'guide.bodyweight-squat.setup.0':
     'Stå med føttene omtrent i skulderbredde og tærne litt utover.',

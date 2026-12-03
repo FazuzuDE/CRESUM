@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-glute-bridge.scope': 'Nâng hông nằm ngửa không tạ',
+  'guide.bodyweight-glute-bridge.setup.0':
+    'Nằm ngửa, gập gối, đặt hai bàn chân phẳng trên sàn rộng bằng hông và hai tay dọc thân.',
+  'guide.bodyweight-glute-bridge.movement.0':
+    'Ấn cả hai bàn chân xuống sàn và siết mông. Nâng hông đến khi vai, hông và gối thẳng hàng, rồi từ từ hạ xuống.',
+  'guide.bodyweight-glute-bridge.checks.0':
+    'Giữ đầu và vai trên sàn, đầu gối hướng cùng chiều với các ngón chân.',
+  'guide.bodyweight-glute-bridge.mistakes.0':
+    'Không ưỡn lưng dưới hoặc để hai gối đổ vào trong.',
   'guide.bodyweight-squat.scope': 'Squat không tạ',
   'guide.bodyweight-squat.setup.0':
     'Đứng hai chân rộng khoảng bằng vai, mũi chân hơi hướng ra ngoài.',

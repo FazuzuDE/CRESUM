@@ -4730,5 +4730,101 @@
     "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'usms-bodyweight-squat'/ObjectLiteralExpression",
     "kind": "bibliography",
     "reason": "Original professional-source title or publisher."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 857,
+    "text": "Bodyweight Glute Bridge",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1566,
+    "text": "Bodyweight Glute Bridge",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'bodyweight-glute-bridge'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1568,
+    "text": "Lie on your back with knees bent, feet flat and hip-width apart, and arms by your sides.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'bodyweight-glute-bridge'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1571,
+    "text": "Press through both feet and squeeze your glutes to lift your hips until your shoulders, hips and knees form a line. Lower slowly.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'bodyweight-glute-bridge'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1574,
+    "text": "Keep your head and shoulders down, and knees in line with your toes.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'bodyweight-glute-bridge'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1576,
+    "text": "Do not arch your lower back or let your knees fall inward.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'bodyweight-glute-bridge'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1577,
+    "text": "ace-bodyweight-glute-bridge",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'bodyweight-glute-bridge'",
+    "kind": "internal",
+    "reason": "Stable exercise, artwork or source identifier."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1577,
+    "text": "brock-glute-bridge",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'bodyweight-glute-bridge'",
+    "kind": "internal",
+    "reason": "Stable exercise, artwork or source identifier."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 15,
+    "text": "American Council on Exercise",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'ace-bodyweight-glute-bridge'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original professional-source title or publisher."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 16,
+    "text": "Bodyweight Glute Bridge",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'ace-bodyweight-glute-bridge'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original professional-source title or publisher."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 21,
+    "text": "Brock University",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'brock-glute-bridge'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original professional-source title or publisher."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 22,
+    "text": "Home Workout: Glute Bridges",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'brock-glute-bridge'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original professional-source title or publisher."
   }
 ]

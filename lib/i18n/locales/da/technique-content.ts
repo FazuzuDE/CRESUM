@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-glute-bridge.scope': 'Hofteløft med kropsvægt',
+  'guide.bodyweight-glute-bridge.setup.0':
+    'Læg dig på ryggen med bøjede knæ, fødderne fladt i hoftebredde og armene langs siden.',
+  'guide.bodyweight-glute-bridge.movement.0':
+    'Pres begge fødder ned og spænd ballerne. Løft hofterne, til skuldre, hofter og knæ danner en linje. Sænk langsomt.',
+  'guide.bodyweight-glute-bridge.checks.0':
+    'Hold hoved og skuldre i gulvet, og lad knæene pege i samme retning som tæerne.',
+  'guide.bodyweight-glute-bridge.mistakes.0':
+    'Undgå at svaje i lænden eller lade knæene falde indad.',
   'guide.bodyweight-squat.scope': 'Squat med kropsvægt',
   'guide.bodyweight-squat.setup.0':
     'Stå med fødderne cirka i skulderbredde og tæerne let udad.',

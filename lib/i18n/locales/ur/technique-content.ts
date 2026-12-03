@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-glute-bridge.scope': 'جسمانی وزن سے گلوٹ برج',
+  'guide.bodyweight-glute-bridge.setup.0':
+    'پیٹھ کے بل لیٹیں، گھٹنے موڑیں اور دونوں پاؤں کولہوں کی چوڑائی پر فرش پر ہموار رکھیں۔ بازو جسم کے ساتھ رکھیں۔',
+  'guide.bodyweight-glute-bridge.movement.0':
+    'دونوں پاؤں سے فرش پر دباؤ دیں اور سرین کے پٹھے سکیڑیں۔ کولہے اتنے اٹھائیں کہ کندھے، کولہے اور گھٹنے ایک سیدھ میں ہوں، پھر آہستہ نیچے لائیں۔',
+  'guide.bodyweight-glute-bridge.checks.0':
+    'سر اور کندھے فرش پر رکھیں۔ گھٹنوں کا رخ پاؤں کی انگلیوں کی طرف رہے۔',
+  'guide.bodyweight-glute-bridge.mistakes.0':
+    'کمر کے نچلے حصے کو زیادہ نہ موڑیں اور گھٹنوں کو اندر کی طرف نہ گرنے دیں۔',
   'guide.bodyweight-squat.scope': 'جسمانی وزن سے اسکواٹ',
   'guide.bodyweight-squat.setup.0':
     'پاؤں تقریباً کندھوں کی چوڑائی پر رکھیں اور پنجے ذرا باہر کی طرف کریں۔',

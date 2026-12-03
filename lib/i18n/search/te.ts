@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-glute-bridge': [
+      'బరువు లేకుండా గ్లూట్ బ్రిడ్జ్',
+      'నేలపై గ్లూట్ బ్రిడ్జ్',
+      'పడుకుని తుంటిని పైకి ఎత్తడం',
+      'బాడీవెయిట్ హిప్ బ్రిడ్జ్',
+      'బరువు లేకుండా హిప్ బ్రిడ్జ్',
+    ],
     'bodyweight-squat': [
       'బరువు లేకుండా స్క్వాట్',
       'బాడీవెయిట్ స్క్వాట్',

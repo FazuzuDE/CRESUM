@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.bodyweight-glute-bridge':
+    'Glute bridge met lichaamsgewicht',
   'catalog.exercise.bodyweight-squat': 'Squat met lichaamsgewicht',
   'catalog.exercise.dead-bug': 'Dead bug in ruglig',
   'catalog.exercise.bird-dog': 'Bird dog op handen en knieën',

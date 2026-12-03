@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-glute-bridge.scope': '맨몸 글루트 브리지',
+  'guide.bodyweight-glute-bridge.setup.0':
+    '등을 대고 누워 무릎을 굽히고 두 발을 골반 너비로 벌려 바닥에 붙입니다. 팔은 몸 옆에 둡니다.',
+  'guide.bodyweight-glute-bridge.movement.0':
+    '두 발로 바닥을 누르며 엉덩이에 힘을 줍니다. 어깨, 골반, 무릎이 일직선이 될 때까지 골반을 들고 천천히 내립니다.',
+  'guide.bodyweight-glute-bridge.checks.0':
+    '머리와 어깨는 바닥에 두고 무릎은 발끝 방향을 향하게 합니다.',
+  'guide.bodyweight-glute-bridge.mistakes.0':
+    '허리를 과하게 젖히거나 무릎이 안으로 모이지 않게 합니다.',
   'guide.bodyweight-squat.scope': '맨몸 스쿼트',
   'guide.bodyweight-squat.setup.0':
     '발을 어깨너비 정도로 벌리고 발끝을 약간 바깥쪽으로 향하게 합니다.',

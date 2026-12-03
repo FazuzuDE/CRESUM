@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'bodyweight-glute-bridge': [
+      'ওজন ছাড়া গ্লুট ব্রিজ',
+      'মেঝেতে গ্লুট ব্রিজ',
+      'শুয়ে নিতম্ব তোলা',
+      'বডিওয়েট হিপ ব্রিজ',
+      'ওজন ছাড়া হিপ ব্রিজ',
+    ],
     'bodyweight-squat': [
       'ওজন ছাড়া স্কোয়াট',
       'বডিওয়েট স্কোয়াট',
