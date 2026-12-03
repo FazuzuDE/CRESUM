@@ -1,4 +1,5 @@
 export default {
+  'workout.personalRecord': '自己ベスト更新',
   'workout.remainingEstimate': '残り約{{range}}分',
   'workout.remainingUnknown': '時間を見積もるためのデータが不足しています',
   'workout.addDrop': '重量を下げる段階を追加',

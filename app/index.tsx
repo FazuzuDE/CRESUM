@@ -561,10 +561,8 @@ function AppContent({
         new WorkoutRepository(AsyncStorage, restNotifications.onCommitted),
       ),
   );
-  const { data, ready, busy, error, pendingSet } = useSyncExternalStore(
-    store.subscribe,
-    store.getSnapshot,
-  );
+  const { data, ready, busy, error, pendingSet, personalRecord } =
+    useSyncExternalStore(store.subscribe, store.getSnapshot);
   const errorProblems = store.getErrorProblems();
   const workoutWriteError = errorProblems.some(
     (problem) =>
@@ -1954,6 +1952,7 @@ function AppContent({
                     store.recordSet(transform, marker)
                   }
                   pendingSet={pendingSet}
+                  personalRecord={personalRecord}
                   exerciseRestSeconds={data.exerciseRestSeconds}
                   enableRestNotifications={restNotifications.enable}
                   saveExerciseRest={(sessionId, exerciseId, seconds) =>

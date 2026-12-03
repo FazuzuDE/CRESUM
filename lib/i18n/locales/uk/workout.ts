@@ -1,4 +1,5 @@
 export default {
+  'workout.personalRecord': 'Новий особистий рекорд',
   'workout.remainingEstimate': 'Залишилося ≈ {{range}} хв',
   'workout.remainingUnknown': 'Поки недостатньо даних для прогнозу',
   'workout.addDrop': 'Додати ступінь',

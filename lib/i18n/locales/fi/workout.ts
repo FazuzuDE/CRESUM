@@ -1,4 +1,5 @@
 export default {
+  'workout.personalRecord': 'Uusi henkilökohtainen ennätys',
   'workout.remainingEstimate': 'Jäljellä noin {{range}} min',
   'workout.remainingUnknown': 'Ajan arviointiin ei ole riittävästi tietoja',
   'workout.addDrop': 'Lisää painonpudotus',

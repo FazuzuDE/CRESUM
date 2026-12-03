@@ -1,4 +1,5 @@
 export default {
+  'workout.personalRecord': 'Ny personlig rekord',
   'workout.remainingEstimate': 'Ca. {{range}} min. tilbage',
   'workout.remainingUnknown': 'For få data til at anslå tiden',
   'workout.addDrop': 'Tilføj vægtreduktion',

@@ -1,4 +1,5 @@
 export default {
+  'workout.personalRecord': 'Kỷ lục cá nhân mới',
   'workout.remainingEstimate': 'Còn khoảng {{range}} phút',
   'workout.remainingUnknown': 'Chưa đủ dữ liệu để ước tính thời gian',
   'workout.addDrop': 'Thêm lượt giảm tạ',

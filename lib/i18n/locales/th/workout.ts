@@ -1,4 +1,5 @@
 export default {
+  'workout.personalRecord': 'สถิติส่วนตัวใหม่',
   'workout.remainingEstimate': 'เหลือประมาณ {{range}} นาที',
   'workout.remainingUnknown': 'ข้อมูลยังไม่เพียงพอสำหรับประมาณเวลา',
   'workout.addDrop': 'เพิ่มช่วงลดน้ำหนัก',

@@ -1,4 +1,5 @@
 export default {
+  'workout.personalRecord': 'కొత్త వ్యక్తిగత రికార్డు',
   'workout.remainingEstimate': 'ఇంకా సుమారు {{range}} నిమిషాలు',
   'workout.remainingUnknown': 'సమయం అంచనా వేయడానికి తగినంత సమాచారం లేదు',
   'workout.addDrop': 'బరువు తగ్గింపు దశను జోడించండి',
