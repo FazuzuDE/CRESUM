@@ -639,8 +639,9 @@ sets or duplicate volume; unsupported sync must preserve local logs.
 
 See [Additional workout set logging](WORKOUT_SET_EXTENSIONS.md) for the first
 implementation contract and its verification cases. The editor and History
-display use the implemented Core persistence, shared volume and backup. A
-compatible cloud protocol and device acceptance are pending.
+display use the implemented Core persistence, shared volume and backup.
+History v5 carries the extended data. Database deployment and device
+acceptance are pending.
 
 ### P1 — Remaining workout duration estimate
 

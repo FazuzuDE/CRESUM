@@ -300,9 +300,10 @@ it('retains a set extension locally without blocking ordinary history or retryin
   };
   const x = await setup([extended, w('plain')]);
   const server = x.server.api('A');
+  let upgraded = false;
   const publish = jest.fn(
     async (input: Parameters<typeof server.publish>[0]) => {
-      if (input.workoutId === extended.id)
+      if (input.workoutId === extended.id && !upgraded)
         throw new HistoryProtocolError('unsupported');
       return server.publish(input);
     },
@@ -311,6 +312,7 @@ it('retains a set extension locally without blocking ordinary history or retryin
     ...server,
     publish,
     supportsTimeContext: async () => true,
+    supportsSetExtensions: async () => upgraded,
   });
   await x.engine.enable();
   await x.engine.request();
@@ -324,6 +326,17 @@ it('retains a set extension locally without blocking ordinary history or retryin
       ?.exercises[0].sets[0].performedToFailure,
   ).toBe(true);
   expect(x.engine.getSnapshot().kind).toBe('unsupported');
+  upgraded = true;
+  await x.engine.request();
+  const attempts = publish.mock.calls.filter(
+    ([input]) => input.workoutId === extended.id,
+  );
+  expect(attempts.map(([input]) => input.mutationId)).toEqual([
+    attempts[0][0].mutationId,
+    attempts[0][0].mutationId,
+  ]);
+  expect(x.server.rows.get('A')?.get(extended.id)?.workout).toEqual(extended);
+  expect(x.engine.getSnapshot().status).toBe('synced');
 });
 
 it('never uploads known account A history to account B', async () => {

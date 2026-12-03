@@ -28,7 +28,9 @@ export type HistoryComparison = {
   remoteHash: string | null;
   blocked: 'other-account' | 'active' | 'missing' | 'same' | null;
 };
-export type ResolutionApi = Partial<Pick<HistoryRpc, 'get' | 'resolve'>>;
+export type ResolutionApi = Partial<
+  Pick<HistoryRpc, 'get' | 'resolve' | 'supportsSetExtensions'>
+>;
 type Options = {
   userId: string;
   api: ResolutionApi;
@@ -108,7 +110,12 @@ export class HistoryResolver {
     if (data.activeWorkout?.id === workoutId)
       return { ...base, blocked: 'active' };
     if (!local) return { ...base, blocked: 'missing' };
-    if (workoutHasSetExtensions(local)) return fail('unsupported');
+    if (
+      workoutHasSetExtensions(local) &&
+      !(await this.o.api.supportsSetExtensions?.())
+    )
+      return fail('unsupported');
+    this.guard();
     if (!this.o.api.get) return fail('invalid');
     const remote = await this.o.api.get(workoutId);
     this.guard();

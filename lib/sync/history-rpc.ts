@@ -119,6 +119,12 @@ const historyEndpoints = {
     publish: 'publish_completed_workout_v4',
     pull: 'pull_completed_workouts_v4',
   },
+  5: {
+    get: 'get_completed_workout_v5',
+    resolve: 'resolve_completed_workout_v5',
+    publish: 'publish_completed_workout_v5',
+    pull: 'pull_completed_workouts_v5',
+  },
 } as const;
 
 export class HistoryRpc {
@@ -126,16 +132,6 @@ export class HistoryRpc {
   private async historyProtocol(
     payload: CloudHistoryWorkout | null = null,
   ): Promise<keyof typeof historyEndpoints> {
-    if (
-      payload?.exercises.some(({ sets }) =>
-        sets.some(
-          (set) =>
-            set.drop_segments !== undefined ||
-            set.performed_to_failure !== undefined,
-        ),
-      )
-    )
-      throw new HistoryProtocolError('unsupported');
     let capabilities: unknown;
     try {
       capabilities = await this.call('get_equipment_group_capabilities', {});
@@ -150,6 +146,19 @@ export class HistoryRpc {
       supported && object(capabilities) && capabilities.historySetTypes === 1;
     const timed =
       typed && object(capabilities) && capabilities.historyTimeContext === 1;
+    const extended =
+      timed && object(capabilities) && capabilities.historySetExtensions === 1;
+    if (
+      !extended &&
+      payload?.exercises.some(({ sets }) =>
+        sets.some(
+          (set) =>
+            set.drop_segments !== undefined ||
+            set.performed_to_failure !== undefined,
+        ),
+      )
+    )
+      throw new HistoryProtocolError('unsupported');
     if ((payload?.start_time_context || payload?.finish_time_context) && !timed)
       throw new HistoryProtocolError('unsupported');
     if (
@@ -164,13 +173,17 @@ export class HistoryRpc {
       !typed
     )
       throw new HistoryProtocolError('unsupported');
+    if (extended) return 5;
     return timed ? 4 : typed ? 3 : supported ? 2 : 1;
   }
   async supportsSetTypes(): Promise<boolean> {
     return (await this.historyProtocol()) >= 3;
   }
   async supportsTimeContext(): Promise<boolean> {
-    return (await this.historyProtocol()) === 4;
+    return (await this.historyProtocol()) >= 4;
+  }
+  async supportsSetExtensions(): Promise<boolean> {
+    return (await this.historyProtocol()) === 5;
   }
   private async call(
     name: string,

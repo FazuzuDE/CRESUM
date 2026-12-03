@@ -33,6 +33,8 @@ const setValue = (set: WorkoutSet) =>
     set.reps || '—',
     set.otherSideReps,
     set.completedAt !== undefined,
+    set.dropSegments,
+    set.performedToFailure,
   ]);
 function Version({
   label,
@@ -49,7 +51,7 @@ function Version({
 }) {
   const s = useStyles();
   const { t, locale } = useLocalization();
-  const { mass } = useWeightUnits();
+  const { mass, entry: weightText } = useWeightUnits();
   const displaySet = (set: WorkoutSet) =>
     set.otherSideReps === undefined
       ? t('conflict.setValue', {
@@ -175,6 +177,32 @@ function Version({
                 {t('conflict.set', { number: formatNumber(locale, j + 1) })}
               </Text>
               <Text style={s.value}>{displaySet(set)}</Text>
+              {set.dropSegments?.map((segment, index) => {
+                const values = {
+                  weight: weightText(segment.weight),
+                  reps: formatEntryNumber(locale, segment.reps),
+                };
+                return (
+                  <Text key={segment.id} style={s.value}>
+                    {t('workout.dropStage', {
+                      index: formatNumber(locale, index + 1),
+                    })}
+                    {' · '}
+                    {segment.otherSideReps === undefined
+                      ? t('entry.singleSummary', values)
+                      : t('entry.bilateralSummary', {
+                          ...values,
+                          other: formatEntryNumber(
+                            locale,
+                            segment.otherSideReps,
+                          ),
+                        })}
+                  </Text>
+                );
+              })}
+              {set.performedToFailure ? (
+                <Text style={s.value}>{t('workout.toFailure')}</Text>
+              ) : null}
             </View>
           ))}
           {!exercise.sets.length ? (
