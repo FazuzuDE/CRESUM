@@ -1,4 +1,5 @@
 export default {
+  'workout.personalRecord': '刷新個人紀錄',
   'workout.remainingEstimate': '預計剩餘 {{range}} 分鐘',
   'workout.remainingUnknown': '資料不足，暫時無法估算時間',
   'workout.addDrop': '新增降重',

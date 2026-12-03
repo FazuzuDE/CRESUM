@@ -625,6 +625,11 @@ CRESUM is a mobile gym workout tracker for quickly recording training and unders
 Core loop:
 Start workout → choose exercise → log weight/reps → complete set → rest → continue → finish → History → Progress.
 
+A completed working set can earn an immediate personal record after its local
+write succeeds. Compare exact exercise variants from History and earlier
+sets in the current workout. Show weight, repetitions at the same load, and
+estimated 1RM as distinct metrics. See [eligibility](COMPETITIVE_ROADMAP.md#p1--immediate-personal-record-feedback).
+
 ## Core user value
 
 CRESUM should answer:

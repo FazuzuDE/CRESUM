@@ -9,6 +9,11 @@ nonblocking and show only after durable save. Diagnostics and external sharing
 require preview and explicit consent. Detailed layouts remain subject to
 focused review. See [competitive specification](COMPETITIVE_ROADMAP.md).
 
+During an active workout, a glass banner names the exercise and the improved
+metrics. The banner expires automatically and allows touches to pass through.
+Use the chosen weight unit and locale. Keep estimated 1RM explicitly labeled
+and announce the banner to screen readers.
+
 ## Gym profiles
 
 Place Gyms in Profile’s Workouts group. Show the choice for the next workout

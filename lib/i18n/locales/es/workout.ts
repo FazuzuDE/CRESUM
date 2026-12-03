@@ -1,4 +1,5 @@
 export default {
+  'workout.personalRecord': 'Nuevo récord personal',
   'workout.remainingEstimate': 'Quedan unos {{range}} min',
   'workout.remainingUnknown': 'Datos insuficientes para estimar el tiempo',
   'workout.addDrop': 'Añadir reducción',

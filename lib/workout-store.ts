@@ -29,6 +29,10 @@ import {
   PlannedExercise,
 } from './workout-model';
 import { emptyWorkoutState, WorkoutRepository } from './workout-repository';
+import {
+  personalRecordForSet,
+  type PersonalRecordNotice,
+} from './personal-record';
 import { withWorkoutSetSchema } from './workout-set-extensions';
 import { AppError, type AppErrorCode } from './app-error';
 import {
@@ -44,9 +48,11 @@ export type TemplateMutationResult =
   | { ok: true; template?: WorkoutTemplate }
   | { ok: false; error: string; code?: 'template_missing' };
 
-export type SetWriteMarker = { id: string; index: number };
+export type SetWriteMarker = { id: string; index: number; exerciseId?: string };
 
 export class WorkoutStore {
+  private recordSessionId?: string;
+  private reportedSets = new Set<string>();
   private pendingSetData: WorkoutState | null = null;
   private listeners = new Set<() => void>();
   private revision = 0;
@@ -60,6 +66,7 @@ export class WorkoutStore {
     busy: false,
     error: '',
     pendingSet: null as SetWriteMarker | null,
+    personalRecord: null as PersonalRecordNotice | null,
   };
   constructor(private readonly repository: WorkoutRepository) {}
   getSnapshot = () => this.snapshot;
@@ -87,7 +94,12 @@ export class WorkoutStore {
     this.finishValidationError = '';
     this.finishValidationProblem = null;
     this.pendingSetData = null;
-    this.publish({ busy: true, error: '', pendingSet: null });
+    this.publish({
+      busy: true,
+      error: '',
+      pendingSet: null,
+      personalRecord: null,
+    });
     try {
       const data = await this.repository.load();
       this.publish({ data, ready: true });
@@ -213,6 +225,20 @@ export class WorkoutStore {
 
   private async writeSet(next: WorkoutState, marker: SetWriteMarker) {
     const data = withWorkoutSetSchema(next);
+    const previous = this.snapshot.data.activeWorkout;
+    const active = data.activeWorkout;
+    const target = marker.exerciseId
+      ? { exerciseId: marker.exerciseId, setId: marker.id }
+      : undefined;
+    if (this.recordSessionId !== active?.id) {
+      this.recordSessionId = active?.id;
+      this.reportedSets.clear();
+    }
+    const key = target && JSON.stringify([target.exerciseId, target.setId]);
+    const record =
+      key && target && active && previous && !this.reportedSets.has(key)
+        ? personalRecordForSet(previous, active, data.history, target)
+        : undefined;
     ++this.revision;
     this.pendingSetData = data;
     // Keep the previous progress visible until the queued write succeeds.
@@ -222,7 +248,23 @@ export class WorkoutStore {
       this.pendingSetData = null;
       this.finishValidationError = '';
       this.finishValidationProblem = null;
-      this.publish({ data, pendingSet: null, error: '' });
+      if (key && record) this.reportedSets.add(key);
+      const currentNotice = this.snapshot.personalRecord;
+      const undo =
+        currentNotice?.sessionId === active?.id &&
+        currentNotice?.exerciseId === target?.exerciseId &&
+        currentNotice?.setId === target?.setId &&
+        !record;
+      this.publish({
+        data,
+        pendingSet: null,
+        error: '',
+        personalRecord: record
+          ? { ...record, expiresAt: Date.now() + 6000 }
+          : undo
+            ? null
+            : currentNotice,
+      });
       return true;
     } catch {
       this.publish(

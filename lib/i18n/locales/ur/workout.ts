@@ -1,4 +1,5 @@
 export default {
+  'workout.personalRecord': 'نیا ذاتی ریکارڈ',
   'workout.remainingEstimate': 'تقریباً {{range}} منٹ باقی ہیں',
   'workout.remainingUnknown':
     'وقت کا اندازہ لگانے کے لیے کافی معلومات نہیں ہیں',

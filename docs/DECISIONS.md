@@ -1,5 +1,12 @@
 # CRESUM Decision Log
 
+## 2026-12-03 — Immediate record feedback
+
+Show a brief Workout banner after a working set improves a comparable record
+and its local write succeeds. Weight, repetitions at the same load, and
+estimated 1RM remain distinct. See
+[the competitive specification](COMPETITIVE_ROADMAP.md#p1--immediate-personal-record-feedback).
+
 ## 2026-12-02 — Competitive follow-up
 
 Owner approved eight additional P0–P3 directions. Extend existing Home
