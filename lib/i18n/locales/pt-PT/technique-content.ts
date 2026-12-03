@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-squat.scope': 'Agachamento com o peso do corpo',
+  'guide.bodyweight-squat.setup.0':
+    'Coloca os pés aproximadamente à largura dos ombros, com as pontas ligeiramente para fora.',
+  'guide.bodyweight-squat.movement.0':
+    'Dobra a anca e os joelhos ao mesmo tempo e empurra o chão com os dois pés para subir.',
+  'guide.bodyweight-squat.checks.0':
+    'Mantém os calcanhares no chão e os joelhos na direção das pontas dos pés.',
+  'guide.bodyweight-squat.mistakes.0':
+    'Não deixes os joelhos cair para dentro e não forces a profundidade.',
   'guide.dead-bug.scope': 'Dead bug no chão',
   'guide.dead-bug.setup.0':
     'Deite-se de costas. Estenda os braços para cima e flicta as ancas e os joelhos a cerca de 90°, com os joelhos por cima das ancas.',

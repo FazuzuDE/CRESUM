@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bodyweight-squat': 'القرفصاء بوزن الجسم',
   'catalog.exercise.dead-bug': 'تمرين الحشرة الميتة',
   'catalog.exercise.bird-dog': 'تمرين بيرد دوغ',
   'catalog.exercise.selectorized-preacher-curl': 'ثني الذراعين على جهاز سكوت',

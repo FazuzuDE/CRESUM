@@ -1546,6 +1546,21 @@ export const techniqueCatalog = {
     ],
     sources: ['ace-swing'],
   },
+  'bodyweight-squat': {
+    revision: 1,
+    scope: 'Bodyweight Squat',
+    setup: [
+      'Stand with your feet about shoulder-width apart and your toes slightly turned out.',
+    ],
+    movement: [
+      'Bend your hips and knees together, then press through both feet to stand back up.',
+    ],
+    checks: [
+      'Keep your heels down and your knees tracking in the direction of your toes.',
+    ],
+    mistakes: ['Do not let your knees cave in or force a deeper squat.'],
+    sources: ['ace-bodyweight-squat', 'usms-bodyweight-squat'],
+  },
   'dead-bug': {
     revision: 1,
     scope: 'Dead Bug',

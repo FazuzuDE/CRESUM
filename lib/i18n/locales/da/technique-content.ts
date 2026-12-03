@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-squat.scope': 'Squat med kropsvægt',
+  'guide.bodyweight-squat.setup.0':
+    'Stå med fødderne cirka i skulderbredde og tæerne let udad.',
+  'guide.bodyweight-squat.movement.0':
+    'Bøj hofter og knæ samtidig, og pres med begge fødder for at rejse dig igen.',
+  'guide.bodyweight-squat.checks.0':
+    'Hold hælene i gulvet, og lad knæene følge tæernes retning.',
+  'guide.bodyweight-squat.mistakes.0':
+    'Lad ikke knæene falde indad, og tving dig ikke dybere ned.',
   'guide.dead-bug.scope': 'Dead bug i rygliggende',
   'guide.dead-bug.setup.0':
     'Læg dig på ryggen. Stræk begge arme op, og bøj hofter og knæ cirka 90°, med knæene over hofterne.',

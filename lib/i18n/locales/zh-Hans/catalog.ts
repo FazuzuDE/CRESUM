@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bodyweight-squat': '徒手深蹲',
   'catalog.exercise.dead-bug': '死虫式',
   'catalog.exercise.bird-dog': '鸟狗式',
   'catalog.exercise.selectorized-preacher-curl': '坐姿器械牧师凳弯举',

@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-squat.scope': 'Squat a corpo libero',
+  'guide.bodyweight-squat.setup.0':
+    'Metti i piedi circa alla larghezza delle spalle con le punte leggermente rivolte all’esterno.',
+  'guide.bodyweight-squat.movement.0':
+    'Piega insieme anche e ginocchia, poi spingi con entrambi i piedi per risalire.',
+  'guide.bodyweight-squat.checks.0':
+    'Tieni i talloni a terra e allinea le ginocchia alle punte dei piedi.',
+  'guide.bodyweight-squat.mistakes.0':
+    'Non lasciare cadere le ginocchia verso l’interno e non forzare la profondità.',
   'guide.dead-bug.scope': 'Dead bug da sdraiati',
   'guide.dead-bug.setup.0':
     'Sdraiati sulla schiena. Porta entrambe le braccia in verticale e piega anche e ginocchia a circa 90°, con le ginocchia sopra le anche.',

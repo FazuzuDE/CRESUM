@@ -843,3 +843,21 @@ it('finds dead bug by every localized title and alias without stealing bird dog'
     );
   }
 });
+
+it('finds bodyweight squat by localized aliases without stealing other variants', () => {
+  for (const locale of Object.keys(localeRegistry) as AppLocale[]) {
+    const title = catalogs[locale]['catalog.exercise.bodyweight-squat'];
+    for (const query of [
+      title,
+      ...searchAliases[locale].exercise['bodyweight-squat'],
+    ]) {
+      expect(ids(query, locale)[0]).toBe('bodyweight-squat');
+    }
+    expect(ids(catalogs[locale]['catalog.exercise.dead-bug'], locale)[0]).toBe(
+      'dead-bug',
+    );
+  }
+  expect(ids('присед без веса', 'ru')[0]).toBe('bodyweight-squat');
+  expect(ids('штанга на спине', 'ru')[0]).toBe('barbell-back-squat');
+  expect(ids('присед с гантелью', 'ru')[0]).toBe('goblet-squat');
+});

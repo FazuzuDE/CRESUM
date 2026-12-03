@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bodyweight-squat': 'Присед без веса',
   'catalog.exercise.dead-bug': 'Мёртвый жук',
   'catalog.exercise.bird-dog': 'Птица-собака',
   'catalog.exercise.selectorized-preacher-curl':

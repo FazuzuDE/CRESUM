@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-squat': [
+      'எடையில்லா ஸ்குவாட்',
+      'எடை இல்லாத குந்துகை',
+      'உடல் எடையில் குந்துகை',
+      'ஏர் ஸ்குவாட்',
+    ],
     'dead-bug': [
       'டெட்பக்',
       'டெட் பக் பயிற்சி',

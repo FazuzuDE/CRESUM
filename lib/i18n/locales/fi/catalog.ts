@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bodyweight-squat': 'Kehonpainokyykky',
   'catalog.exercise.dead-bug': 'Kuollut ötökkä',
   'catalog.exercise.bird-dog':
     'Ristikkäinen käden ja jalan ojennus konttausasennossa',

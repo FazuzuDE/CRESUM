@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'bodyweight-squat': {
+    scope: 'Squat au poids du corps',
+    setup: [
+      'Placez les pieds à peu près à la largeur des épaules, les pointes légèrement vers l’extérieur.',
+    ],
+    movement: [
+      'Fléchissez les hanches et les genoux ensemble, puis poussez sur les deux pieds pour remonter.',
+    ],
+    checks: ['Gardez les talons au sol et les genoux dans l’axe des orteils.'],
+    mistakes: [
+      'Ne laissez pas les genoux rentrer et ne forcez pas la profondeur.',
+    ],
+  },
   'dead-bug': {
     scope: 'Dead bug au sol',
     setup: [

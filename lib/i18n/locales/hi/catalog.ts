@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bodyweight-squat': 'शरीर के वजन से स्क्वाट',
   'catalog.exercise.dead-bug': 'डेड बग',
   'catalog.exercise.bird-dog': 'बर्ड डॉग',
   'catalog.exercise.selectorized-preacher-curl': 'मशीन पर बैठकर प्रीचर कर्ल',

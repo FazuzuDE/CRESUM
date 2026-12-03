@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'bodyweight-squat': [
+      'squat với trọng lượng cơ thể',
+      'squat trọng lượng cơ thể',
+      'đứng lên ngồi xuống không tạ',
+      'air squat',
+    ],
     'dead-bug': [
       'dead bugs',
       'deadbug',

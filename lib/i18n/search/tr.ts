@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-squat': [
+      'vücut ağırlığıyla çömelme',
+      'ağırlıksız squat',
+      'ağırlıksız çömelme',
+      'air squat',
+    ],
     'dead-bug': [
       'deadbug',
       'dead bug egzersizi',

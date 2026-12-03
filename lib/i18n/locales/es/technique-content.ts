@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-squat.scope': 'Sentadilla con peso corporal',
+  'guide.bodyweight-squat.setup.0':
+    'Coloca los pies más o menos al ancho de los hombros y orienta las puntas un poco hacia fuera.',
+  'guide.bodyweight-squat.movement.0':
+    'Flexiona caderas y rodillas a la vez y empuja con ambos pies para volver a levantarte.',
+  'guide.bodyweight-squat.checks.0':
+    'Mantén los talones apoyados y las rodillas en la dirección de las puntas de los pies.',
+  'guide.bodyweight-squat.mistakes.0':
+    'No dejes que las rodillas se junten ni fuerces la profundidad.',
   'guide.dead-bug.scope': 'Bicho muerto',
   'guide.dead-bug.setup.0':
     'Túmbate boca arriba. Eleva los dos brazos y flexiona caderas y rodillas unos 90°, con las rodillas sobre las caderas.',

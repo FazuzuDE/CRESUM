@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'bodyweight-squat': [
+      'ওজন ছাড়া স্কোয়াট',
+      'বডিওয়েট স্কোয়াট',
+      'অতিরিক্ত ওজন ছাড়া স্কোয়াট',
+      'এয়ার স্কোয়াট',
+    ],
     'dead-bug': [
       'ডেডবাগ',
       'ডেড বাগ ব্যায়াম',

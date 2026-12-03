@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bodyweight-squat': 'உடல் எடை ஸ்குவாட்',
   'catalog.exercise.dead-bug': 'டெட் பக்',
   'catalog.exercise.bird-dog': 'பேர்ட் டாக்',
   'catalog.exercise.selectorized-preacher-curl': 'அமர்ந்து மெஷினில் பிரீச்சர் கர்ல்',

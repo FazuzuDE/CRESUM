@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bodyweight-squat': 'Knebøy med egen kroppsvekt',
   'catalog.exercise.dead-bug': 'Dead bug i ryggleie',
   'catalog.exercise.bird-dog': 'Bird dog på alle fire',
   'catalog.exercise.selectorized-preacher-curl': 'Scottcurl i maskin',

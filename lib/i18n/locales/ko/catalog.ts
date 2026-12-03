@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bodyweight-squat': '맨몸 스쿼트',
   'catalog.exercise.dead-bug': '데드버그',
   'catalog.exercise.bird-dog': '버드독',
   'catalog.exercise.selectorized-preacher-curl': '머신 프리처 컬',

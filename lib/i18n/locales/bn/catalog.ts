@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bodyweight-squat': 'নিজের ওজনে স্কোয়াট',
   'catalog.exercise.dead-bug': 'ডেড বাগ',
   'catalog.exercise.bird-dog': 'বার্ড ডগ',
   'catalog.exercise.selectorized-preacher-curl': 'মেশিনে বসে প্রিচার কার্ল',

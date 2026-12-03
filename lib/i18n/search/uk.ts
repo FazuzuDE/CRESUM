@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-squat': [
+      'присід без ваги',
+      'присідання з власною вагою',
+      'присідання без обтяження',
+      'повітряні присідання',
+    ],
     'dead-bug': [
       'мертвого жука',
       'мертві жуки',

@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'bodyweight-squat': [
+      'سكوات بوزن الجسم',
+      'سكوات بدون أوزان',
+      'قرفصاء بدون وزن',
+      'القرفصاء من دون أوزان',
+    ],
     'dead-bug': [
       'الحشرة الميتة',
       'ديد باغ',

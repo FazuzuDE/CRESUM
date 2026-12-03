@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'bodyweight-squat': [
+      'エアスクワット',
+      'ウェイトなしスクワット',
+      '重りなしスクワット',
+      '器具なしスクワット',
+    ],
     'dead-bug': [
       'デッド・バグ',
       'デッドバグ運動',

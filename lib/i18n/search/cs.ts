@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-squat': [
+      'dřepy s vlastní vahou',
+      'dřep bez zátěže',
+      'dřepy bez závaží',
+      'air squat',
+    ],
     'dead-bug': [
       'mrtvého brouka',
       'mrtví brouci',

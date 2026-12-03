@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bodyweight-squat': 'Sentadilla con peso corporal',
   'catalog.exercise.dead-bug': 'Bicho muerto',
   'catalog.exercise.bird-dog': 'Perro de muestra',
   'catalog.exercise.selectorized-preacher-curl': 'Curl Scott en máquina',

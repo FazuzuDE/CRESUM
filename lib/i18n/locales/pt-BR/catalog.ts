@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bodyweight-squat': 'Agachamento com peso corporal',
   'catalog.exercise.dead-bug': 'Dead bug no solo',
   'catalog.exercise.bird-dog': 'Bird dog em quatro apoios',
   'catalog.exercise.selectorized-preacher-curl': 'Rosca Scott na máquina',

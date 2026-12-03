@@ -49,6 +49,10 @@ const captainChairPair = {
   start: require('../assets/exercises/captains-chair-knee-raise/start.webp'),
   finish: require('../assets/exercises/captains-chair-knee-raise/finish.webp'),
 };
+const bodyweightSquatPair = {
+  start: require('../assets/exercises/bodyweight-squat/start.webp'),
+  finish: require('../assets/exercises/bodyweight-squat/finish.webp'),
+};
 const deadBugPair = {
   start: require('../assets/exercises/dead-bug/start.webp'),
   finish: require('../assets/exercises/dead-bug/finish.webp'),
@@ -467,6 +471,10 @@ const femalePairs: Readonly<
     start: require('../assets/exercises/captains-chair-knee-raise/female/start.webp'),
     finish: require('../assets/exercises/captains-chair-knee-raise/female/finish.webp'),
   },
+  'bodyweight-squat': {
+    start: require('../assets/exercises/bodyweight-squat/female/start.webp'),
+    finish: require('../assets/exercises/bodyweight-squat/female/finish.webp'),
+  },
   'dead-bug': {
     start: require('../assets/exercises/dead-bug/female/start.webp'),
     finish: require('../assets/exercises/dead-bug/female/finish.webp'),
@@ -835,6 +843,7 @@ export function resolveExerciseArtwork(
   if (variantId === 'hanging-straight-leg-raise')
     return straightLegRaisePair[phase];
   if (variantId === 'captains-chair-knee-raise') return captainChairPair[phase];
+  if (variantId === 'bodyweight-squat') return bodyweightSquatPair[phase];
   if (variantId === 'dead-bug') return deadBugPair[phase];
   if (variantId === 'bird-dog') return birdDogPair[phase];
   if (variantId === 'plank') return plankPair[phase];

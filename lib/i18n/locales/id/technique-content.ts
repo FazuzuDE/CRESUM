@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-squat.scope': 'Squat dengan berat badan',
+  'guide.bodyweight-squat.setup.0':
+    'Buka kaki kira-kira selebar bahu dan arahkan ujung kaki sedikit ke luar.',
+  'guide.bodyweight-squat.movement.0':
+    'Tekuk pinggul dan lutut bersamaan, lalu dorong lantai dengan kedua kaki untuk berdiri kembali.',
+  'guide.bodyweight-squat.checks.0':
+    'Jaga tumit tetap menapak dan arahkan lutut searah ujung kaki.',
+  'guide.bodyweight-squat.mistakes.0':
+    'Jangan biarkan lutut masuk ke dalam atau memaksakan jongkok lebih dalam.',
   'guide.dead-bug.scope': 'Dead bug telentang',
   'guide.dead-bug.setup.0':
     'Berbaring telentang. Luruskan kedua lengan ke atas dan tekuk pinggul serta lutut sekitar 90°, dengan lutut di atas pinggul.',

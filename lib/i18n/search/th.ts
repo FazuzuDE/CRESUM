@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-squat': [
+      'สควอตไม่ใช้น้ำหนัก',
+      'สควอทน้ำหนักตัว',
+      'สควอตไม่ใช้เวท',
+      'แอร์สควอต',
+    ],
     'dead-bug': ['เดดบัก', 'ท่าเดดบั๊ก', 'dead bug', 'นอนหงายเหยียดแขนและขาตรงข้าม'],
     'bird-dog': [
       'เบิร์ดด็อกเอ็กเซอร์ไซส์',

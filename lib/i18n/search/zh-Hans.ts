@@ -3,6 +3,7 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-squat': ['自重深蹲', '无负重深蹲', '无器械深蹲', '空气深蹲'],
     'dead-bug': [
       '死虫',
       '死虫动作',

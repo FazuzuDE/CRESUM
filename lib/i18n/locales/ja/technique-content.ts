@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-squat.scope': '自重スクワット',
+  'guide.bodyweight-squat.setup.0':
+    '足を肩幅くらいに開き、つま先を少し外へ向けます。',
+  'guide.bodyweight-squat.movement.0':
+    '股関節と膝を同時に曲げ、両足で床を押して立ち上がります。',
+  'guide.bodyweight-squat.checks.0':
+    'かかとを床につけたまま、膝をつま先と同じ方向に動かします。',
+  'guide.bodyweight-squat.mistakes.0':
+    '膝を内側に入れず、無理に深くしゃがまないようにします。',
   'guide.dead-bug.scope': 'デッドバグ',
   'guide.dead-bug.setup.0':
     '仰向けになり、両腕を真上に伸ばします。股関節と膝を約90度曲げ、膝を股関節の真上に置きます。',

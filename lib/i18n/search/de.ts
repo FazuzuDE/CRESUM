@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-squat': [
+      'Kniebeugen ohne Gewicht',
+      'Kniebeugen mit Eigengewicht',
+      'Kniebeuge ohne Zusatzgewicht',
+      'Air Squat',
+    ],
     'dead-bug': [
       'Dead Bugs',
       'Deadbug',

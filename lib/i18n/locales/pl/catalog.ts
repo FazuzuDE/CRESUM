@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bodyweight-squat': 'Przysiad z masą ciała',
   'catalog.exercise.dead-bug': 'Martwy robak',
   'catalog.exercise.bird-dog': 'Bird dog w klęku podpartym',
   'catalog.exercise.selectorized-preacher-curl':

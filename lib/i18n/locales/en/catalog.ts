@@ -60,6 +60,7 @@ export default {
   "catalog.exercise.machine-hack-squat": "45° Hack Squat (Machine)",
   "catalog.exercise.leg-press": "Leg Press",
   "catalog.exercise.smith-machine-squat": "Smith Machine Squat",
+  "catalog.exercise.bodyweight-squat": "Bodyweight Squat",
   "catalog.exercise.goblet-squat": "Goblet Squat",
   "catalog.exercise.kettlebell-goblet-squat": "Goblet Squat",
   "catalog.exercise.dumbbell-reverse-lunge": "Dumbbell Reverse Lunge",

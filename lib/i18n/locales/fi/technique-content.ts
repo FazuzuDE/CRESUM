@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-squat.scope': 'Kehonpainokyykky',
+  'guide.bodyweight-squat.setup.0':
+    'Aseta jalat suunnilleen hartioiden leveydelle, varpaat hieman ulospäin.',
+  'guide.bodyweight-squat.movement.0':
+    'Koukista lonkkia ja polvia yhtä aikaa ja nouse sitten painamalla molemmilla jaloilla lattiaa.',
+  'guide.bodyweight-squat.checks.0':
+    'Pidä kantapäät lattiassa ja suuntaa polvet varpaiden suuntaisesti.',
+  'guide.bodyweight-squat.mistakes.0':
+    'Älä anna polvien painua sisään äläkä pakota kyykkyä syvemmäksi.',
   'guide.dead-bug.scope': 'Kuollut ötökkä',
   'guide.dead-bug.setup.0':
     'Makaa selälläsi. Ojenna kädet ylös ja taivuta lonkat ja polvet noin 90 asteeseen. Pidä polvet lonkkien yläpuolella.',

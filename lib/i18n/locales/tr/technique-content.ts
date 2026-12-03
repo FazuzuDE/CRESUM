@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-squat.scope': 'Vücut ağırlığıyla squat',
+  'guide.bodyweight-squat.setup.0':
+    'Ayaklarını yaklaşık omuz genişliğinde aç ve ayak uçlarını hafifçe dışa çevir.',
+  'guide.bodyweight-squat.movement.0':
+    'Kalça ve dizlerini birlikte bük, sonra iki ayağınla zemini iterek ayağa kalk.',
+  'guide.bodyweight-squat.checks.0':
+    'Topuklarını yerde tut ve dizlerinin ayak uçlarıyla aynı yöne gitmesini sağla.',
+  'guide.bodyweight-squat.mistakes.0':
+    'Dizlerinin içe çökmesine izin verme ve daha derine inmeye zorlama.',
   'guide.dead-bug.scope': 'Sırtüstü dead bug',
   'guide.dead-bug.setup.0':
     'Sırtüstü yat. İki kolunu yukarı uzat; kalçalarını ve dizlerini yaklaşık 90° bük, dizlerin kalçalarının üstünde olsun.',
