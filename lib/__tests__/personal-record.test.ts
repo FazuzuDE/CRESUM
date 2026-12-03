@@ -30,9 +30,9 @@ const session = (
 });
 const target = { exerciseId: 'exercise-1', setId: 'set-1' };
 const past = (earlier: WorkoutSet, libraryId?: string): WorkoutSession => ({
-  ...session([earlier], libraryId),
+  ...session([{ ...earlier, completedAt: 150 }], libraryId),
   id: 'history-1',
-  finishedAt: 300,
+  finishedAt: 175,
 });
 
 it('requires a prior result per metric for the exact exercise variant', () => {
@@ -55,6 +55,23 @@ it('requires a prior result per metric for the exact exercise variant', () => {
     reps: undefined,
     estimatedOneRepMax: expect.any(Number),
   });
+});
+
+it('ignores future-dated history when looking for a record baseline', () => {
+  const before = session([set('100', '8', { completedAt: undefined })]);
+  const after = session([set('100', '8')]);
+  const future = { ...past(set('100', '5')), finishedAt: 250 };
+  expect(personalRecordForSet(before, after, [future], target)).toBeUndefined();
+
+  const earlier = { ...past(set('100', '5')), finishedAt: 200 };
+  const futureBest = {
+    ...past(set('100', '12')),
+    id: 'history-2',
+    finishedAt: 250,
+  };
+  expect(
+    personalRecordForSet(before, after, [futureBest, earlier], target),
+  ).toMatchObject({ reps: 8, estimatedOneRepMax: expect.any(Number) });
 });
 
 it('uses earlier completed sets and excludes warm-up, drop and paired-side work', () => {

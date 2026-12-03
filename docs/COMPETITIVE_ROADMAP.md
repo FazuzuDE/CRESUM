@@ -690,7 +690,8 @@ Define first-record, ties, undo and warm-up eligibility. Preserve current
 set/rest flow and accessibility; visual design needs focused review.
 
 The live notification celebrates strict improvements over a prior comparable
-set in completed History or the active workout. Weight and estimated 1RM
+set in completed History or the active workout. History workouts with a finish
+time after the newly recorded set are excluded. Weight and estimated 1RM
 compare positive loads. Repetitions compare the same load, including bodyweight.
 Assisted machine variants compare repetitions at the same assistance.
 The first comparable entry establishes the baseline. Ties, warm-ups, paired-side

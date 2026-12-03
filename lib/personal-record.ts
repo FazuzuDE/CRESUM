@@ -19,12 +19,11 @@ export type PersonalRecord = RecordSet & {
 
 export type PersonalRecordNotice = PersonalRecord & { expiresAt: number };
 
-function comparableMetrics(set: WorkoutSet, finishedAt: number) {
+function comparableMetrics(set: WorkoutSet) {
   if (
     set.type === 'warmup' ||
     set.otherSideReps !== undefined ||
-    set.dropSegments?.length ||
-    completedSetTimestamp(set, finishedAt) === undefined
+    set.dropSegments?.length
   )
     return;
   return completedSetMetrics(set);
@@ -51,8 +50,9 @@ export function personalRecordForSet(
   );
   const set = findSet(exercise, target.setId);
   if (!exercise || exercise.cardio || !set) return;
-  const current = comparableMetrics(set, active.startedAt);
-  if (!current) return;
+  const recordedAt = completedSetTimestamp(set, active.startedAt);
+  const current = comparableMetrics(set);
+  if (recordedAt === undefined || !current) return;
 
   const { identityKey, exerciseId } = stableExerciseIdentity(active, exercise);
   // More assistance reduces the load the athlete lifts on these machines.
@@ -64,7 +64,12 @@ export function personalRecordForSet(
   for (const session of [previous, ...history]) {
     const finishedAt =
       session === previous ? session.startedAt : session.finishedAt;
-    if (finishedAt === undefined || !Number.isFinite(finishedAt)) continue;
+    if (
+      finishedAt === undefined ||
+      !Number.isFinite(finishedAt) ||
+      (session !== previous && finishedAt > recordedAt)
+    )
+      continue;
     for (const candidate of session.exercises) {
       if (
         candidate.cardio ||
@@ -72,7 +77,9 @@ export function personalRecordForSet(
       )
         continue;
       for (const earlierSet of candidate.sets) {
-        const earlier = comparableMetrics(earlierSet, finishedAt);
+        if (completedSetTimestamp(earlierSet, finishedAt) === undefined)
+          continue;
+        const earlier = comparableMetrics(earlierSet);
         if (!earlier) continue;
         bestWeight = Math.max(bestWeight, earlier.weight);
         if (earlier.weight === current.weight)
