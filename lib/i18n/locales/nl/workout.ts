@@ -1,4 +1,5 @@
 export default {
+  'workout.liveExtendRest': '30 sec. toevoegen',
   'plates.title': 'Halterschijvencalculator',
   'plates.target': 'Doelgewicht ({{weightUnit}})',
   'plates.bar': 'Gewicht van de stang ({{weightUnit}})',

@@ -1,4 +1,5 @@
 export default {
+  'profile.liveWorkout': 'Workout on Lock Screen',
   'feedback.title': 'Feedback',
   'feedback.prompt': 'Describe a problem or suggest an improvement',
   'feedback.details': 'Include technical details',

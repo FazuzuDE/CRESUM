@@ -1,4 +1,5 @@
 export default {
+  'workout.liveExtendRest': '30 sn ekle',
   'plates.title': 'Plaka hesaplayıcı',
   'plates.target': 'Hedef ağırlık ({{weightUnit}})',
   'plates.bar': 'Bar ağırlığı ({{weightUnit}})',

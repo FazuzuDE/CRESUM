@@ -1,4 +1,5 @@
 export default {
+  'workout.liveExtendRest': 'Aggiungi 30 s',
   'plates.title': 'Calcolatore dei dischi',
   'plates.target': 'Carico desiderato ({{weightUnit}})',
   'plates.bar': 'Peso del bilanciere ({{weightUnit}})',

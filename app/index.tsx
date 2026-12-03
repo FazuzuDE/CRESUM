@@ -121,7 +121,7 @@ import {
   type ProgressPeriodId,
   projectPeriodAnalytics,
 } from '@/lib/progress-periods';
-import { workoutIsComplete } from '@/lib/workout-engine';
+import { extendRest, skipRest, workoutIsComplete } from '@/lib/workout-engine';
 import { projectVolumeComparison } from '@/lib/progress-volume-comparison';
 import {
   WorkoutSession as Session,
@@ -129,6 +129,11 @@ import {
 } from '@/lib/workout-model';
 import { WorkoutRepository } from '@/lib/workout-repository';
 import { useRestNotifications } from '@/components/useRestNotifications';
+import {
+  isCurrentRestCommand,
+  parseWorkoutDisplayLink,
+  type WorkoutDisplayLink,
+} from '@/lib/workout-display-links';
 import { WorkoutStore } from '@/lib/workout-store';
 import {
   hasMeaningfulWorkoutData,
@@ -494,18 +499,31 @@ export default function App() {
     if (incoming) setPendingSharingToken(incoming);
   }
   const configuration = useMemo(() => sharingConfig(), []);
+  const [workoutDisplayLink, setWorkoutDisplayLink] =
+    useState<WorkoutDisplayLink>();
   useEffect(() => {
-    if (!configuration) return;
     let alive = true;
+    let receivedLink = false;
     const open = (url: string | null) => {
       if (!alive || !url) return;
-      const parsed = parsePlanLink(url, configuration.host);
-      if (parsed) setPendingSharingToken(parsed.token);
+      const workout = parseWorkoutDisplayLink(url);
+      if (workout) {
+        setWorkoutDisplayLink(workout);
+      } else if (configuration) {
+        const parsed = parsePlanLink(url, configuration.host);
+        if (parsed) setPendingSharingToken(parsed.token);
+      }
     };
-    void Linking.getInitialURL().then(open, () => {});
-    const subscription = Linking.addEventListener('url', ({ url }) =>
-      open(url),
+    void Linking.getInitialURL().then(
+      (url) => {
+        if (!receivedLink) open(url);
+      },
+      () => {},
     );
+    const subscription = Linking.addEventListener('url', ({ url }) => {
+      receivedLink = true;
+      open(url);
+    });
     return () => {
       alive = false;
       subscription.remove();
@@ -517,6 +535,7 @@ export default function App() {
         <AppContent
           account={account}
           incomingSharingToken={pendingSharingToken}
+          workoutDisplayLink={workoutDisplayLink}
           consumeSharingToken={() => setPendingSharingToken(undefined)}
           localDataAccess={access}
           runDataOperation={run}
@@ -533,6 +552,7 @@ function AppContent({
   notice,
   initialTab,
   incomingSharingToken,
+  workoutDisplayLink,
   consumeSharingToken,
   localDataAccess,
 }: {
@@ -541,6 +561,7 @@ function AppContent({
   notice: string;
   initialTab: DockTab;
   incomingSharingToken?: string;
+  workoutDisplayLink?: WorkoutDisplayLink;
   consumeSharingToken: () => void;
   localDataAccess: { ready: boolean; isReady: () => boolean };
 }) {
@@ -548,12 +569,15 @@ function AppContent({
   const s = useStyles();
   const localization = useLocalization();
   const { t, locale } = localization;
-  const restNotifications = useRestNotifications(
-    t('workout.restDone'),
-    t('workout.restActive'),
-    t('workout.nextExercise'),
-    locale,
+  const [onboardingState, setOnboardingState] = useState<OnboardingState>(
+    initialOnboardingState,
   );
+  const region = useLocales()?.[0]?.regionCode;
+  const weightUnit = resolveWeightUnit(
+    onboardingState.answers.weightPreference,
+    region,
+  );
+  const restNotifications = useRestNotifications(locale, weightUnit);
   const localBackups = useBackupArchive();
   const [store] = useState(
     () =>
@@ -704,9 +728,6 @@ function AppContent({
   const hiddenWrites = useRef(Promise.resolve());
   const hiddenOperation = useRef(false);
   const hiddenEpoch = useRef(0);
-  const [onboardingState, setOnboardingState] = useState<OnboardingState>(
-    initialOnboardingState,
-  );
   const [onboardingReady, setOnboardingReady] = useState(false);
   const [characterSaving, setCharacterSaving] = useState(false);
   const [characterError, setCharacterError] = useState(false);
@@ -736,11 +757,6 @@ function AppContent({
   const [editingPersonalization, setEditingPersonalization] = useState(false);
   const [savingPersonalization, setSavingPersonalization] = useState(false);
   const personalizationOperation = useRef(false);
-  const region = useLocales()?.[0]?.regionCode;
-  const weightUnit = resolveWeightUnit(
-    onboardingState.answers.weightPreference,
-    region,
-  );
   const displayMass = (kg: number) => formatMass(locale, kg, weightUnit);
   const [acceptingProgram, setAcceptingProgram] = useState(false);
   const onboardingWrites = useRef(Promise.resolve());
@@ -1398,6 +1414,43 @@ function AppContent({
     hiddenReady &&
     !showOnboarding &&
     !acceptingProgram;
+  const handledDisplayLink = useRef<WorkoutDisplayLink | undefined>(undefined);
+  useEffect(() => {
+    if (
+      !workoutDisplayLink ||
+      workoutDisplayLink === handledDisplayLink.current ||
+      !showDock ||
+      busy ||
+      pendingSet ||
+      !localDataAccess.isReady()
+    )
+      return;
+    const current = store.getSnapshot();
+    if (current.busy || current.pendingSet) return;
+    handledDisplayLink.current = workoutDisplayLink;
+    const active = current.data.activeWorkout;
+    if (!active) return;
+    const now = Date.now();
+    if (
+      workoutDisplayLink.action !== 'open' &&
+      isCurrentRestCommand(workoutDisplayLink, active, now)
+    ) {
+      store.updateWorkout((session) =>
+        workoutDisplayLink.action === 'extend'
+          ? extendRest(session, 30, now)
+          : skipRest(session),
+      );
+    }
+    setTab('workout');
+  }, [
+    busy,
+    localDataAccess,
+    pendingSet,
+    setTab,
+    showDock,
+    store,
+    workoutDisplayLink,
+  ]);
   const showOnboardingPage =
     ready &&
     onboardingReady &&
@@ -2076,6 +2129,7 @@ function AppContent({
               ) : (
                 <ProfileSettings
                   homeDesign={homeDesign}
+                  workoutDisplay={restNotifications.display}
                   dockTransparency={dockGlass.value}
                   notificationTransparency={notificationGlass}
                   headerOpacity={100 - headerGlass.value}

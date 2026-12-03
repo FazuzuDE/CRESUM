@@ -1,4 +1,5 @@
 export default {
+  'profile.liveWorkout': '在鎖定畫面顯示訓練',
   'feedback.title': '意見回饋',
   'feedback.prompt': '請描述問題或提出改善建議',
   'feedback.details': '附加技術資訊',

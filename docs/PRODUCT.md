@@ -1,5 +1,15 @@
 # CRESUM — Product Definition
 
+## Workout on the Lock Screen and Dynamic Island
+
+With system display enabled in Profile and notifications permitted, a saved
+active workout can show an elapsed timer on the Lock Screen and Dynamic Island
+on supported iPhones. Android uses its ongoing notification. During rest, the
+display shows the countdown. Exercise, set, weight and reps are shown where
+there is space and when available. Tap the display to open Workout. The rest
+actions open Workout and add 30 seconds or skip when the displayed rest still
+matches the active one. Finishing, discarding and resetting end the display.
+
 ## Competitive follow-up — approved 2026-12-02
 
 Eight additional directions extend the existing product: original workout

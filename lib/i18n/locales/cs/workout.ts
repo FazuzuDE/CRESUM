@@ -1,4 +1,5 @@
 export default {
+  'workout.liveExtendRest': 'Přidat 30 s',
   'plates.title': 'Kalkulačka kotoučů',
   'plates.target': 'Cílová hmotnost ({{weightUnit}})',
   'plates.bar': 'Hmotnost osy ({{weightUnit}})',

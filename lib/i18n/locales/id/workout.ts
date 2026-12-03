@@ -1,4 +1,5 @@
 export default {
+  'workout.liveExtendRest': 'Tambah 30 detik',
   'plates.title': 'Kalkulator pelat beban',
   'plates.target': 'Berat target ({{weightUnit}})',
   'plates.bar': 'Berat batang ({{weightUnit}})',

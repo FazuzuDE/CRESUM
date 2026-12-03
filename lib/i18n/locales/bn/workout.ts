@@ -1,4 +1,5 @@
 export default {
+  'workout.liveExtendRest': '৩০ সেকেন্ড বাড়ান',
   'plates.title': 'ওজনের প্লেট ক্যালকুলেটর',
   'plates.target': 'লক্ষ্য ওজন ({{weightUnit}})',
   'plates.bar': 'বারের ওজন ({{weightUnit}})',

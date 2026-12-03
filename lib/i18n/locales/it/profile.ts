@@ -1,4 +1,5 @@
 export default {
+  'profile.liveWorkout': 'Allenamento sulla schermata di blocco',
   'feedback.title': 'Feedback',
   'feedback.prompt': 'Descrivi un problema o suggerisci un miglioramento',
   'feedback.details': 'Includi i dettagli tecnici',

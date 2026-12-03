@@ -1,4 +1,5 @@
 export default {
+  'profile.liveWorkout': '在锁定屏幕显示训练',
   'feedback.title': '意见反馈',
   'feedback.prompt': '请描述问题或提出改进建议',
   'feedback.details': '附加技术信息',

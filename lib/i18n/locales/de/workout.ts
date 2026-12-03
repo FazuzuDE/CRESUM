@@ -1,4 +1,5 @@
 export default {
+  'workout.liveExtendRest': '30 Sek. hinzufügen',
   'plates.title': 'Hantelscheiben-Rechner',
   'plates.target': 'Zielgewicht ({{weightUnit}})',
   'plates.bar': 'Stangengewicht ({{weightUnit}})',

@@ -1,10 +1,23 @@
-export type RestDisplayContent = {
-  deadline: number;
+export type WorkoutDisplayContent = {
+  sessionId: string;
+  startedAt: number;
   title: string;
-  nextExercise?: string;
+  exercise?: string;
+  set?: string;
+  rest?: {
+    deadline: number;
+    title: string;
+    nextExercise?: string;
+    extendLabel: string;
+    skipLabel: string;
+    extendUrl: string;
+    skipUrl: string;
+  };
 };
 
-type RenderRestDisplay = (content: RestDisplayContent | null) => Promise<void>;
+type RenderRestDisplay = (
+  content: WorkoutDisplayContent | null,
+) => Promise<void>;
 
 export class RestDisplay {
   private timer?: ReturnType<typeof setTimeout>;
@@ -13,10 +26,10 @@ export class RestDisplay {
 
   constructor(private readonly render: RenderRestDisplay) {}
 
-  reconcile(content: RestDisplayContent | null): Promise<void> {
+  reconcile(content: WorkoutDisplayContent | null): Promise<void> {
     const revision = ++this.revision;
     clearTimeout(this.timer);
-    const remaining = content ? content.deadline - Date.now() : 0;
+    const remaining = content?.rest ? content.rest.deadline - Date.now() : 0;
     if (remaining > 0) {
       this.timer = setTimeout(
         () => void this.reconcile(content),
@@ -27,7 +40,9 @@ export class RestDisplay {
       .then(async () => {
         if (revision !== this.revision) return;
         const active =
-          content && content.deadline > Date.now() ? content : null;
+          content?.rest && content.rest.deadline <= Date.now()
+            ? { ...content, rest: undefined }
+            : content;
         await this.render(active);
       })
       // System surfaces are optional and cannot fail a workout write.

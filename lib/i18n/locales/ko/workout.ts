@@ -1,4 +1,5 @@
 export default {
+  'workout.liveExtendRest': '30초 추가',
   'plates.title': '원판 계산기',
   'plates.target': '목표 중량 ({{weightUnit}})',
   'plates.bar': '바 중량 ({{weightUnit}})',

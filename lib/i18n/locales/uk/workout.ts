@@ -1,4 +1,5 @@
 export default {
+  'workout.liveExtendRest': 'Додати 30 с',
   'plates.title': 'Калькулятор дисків',
   'plates.target': 'Бажана вага ({{weightUnit}})',
   'plates.bar': 'Вага грифа ({{weightUnit}})',

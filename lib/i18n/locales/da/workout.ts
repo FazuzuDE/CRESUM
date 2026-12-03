@@ -1,4 +1,5 @@
 export default {
+  'workout.liveExtendRest': 'Tilføj 30 sek.',
   'plates.title': 'Vægtskiveberegner',
   'plates.target': 'Målvægt ({{weightUnit}})',
   'plates.bar': 'Stangvægt ({{weightUnit}})',

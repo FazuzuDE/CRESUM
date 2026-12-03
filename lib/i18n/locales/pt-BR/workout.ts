@@ -1,4 +1,5 @@
 export default {
+  'workout.liveExtendRest': 'Adicionar 30 segundos',
   'plates.title': 'Calculadora de anilhas',
   'plates.target': 'Carga desejada ({{weightUnit}})',
   'plates.bar': 'Peso da barra ({{weightUnit}})',

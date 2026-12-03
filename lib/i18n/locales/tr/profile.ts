@@ -1,4 +1,5 @@
 export default {
+  'profile.liveWorkout': 'Kilit ekranında antrenman',
   'feedback.title': 'Geri bildirim',
   'feedback.prompt': 'Bir sorunu açıklayın veya bir iyileştirme önerin',
   'feedback.details': 'Teknik bilgileri ekle',

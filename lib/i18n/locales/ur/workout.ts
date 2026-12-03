@@ -1,4 +1,5 @@
 export default {
+  'workout.liveExtendRest': '۳۰ سیکنڈ بڑھائیں',
   'plates.title': 'ویٹ پلیٹ کیلکولیٹر',
   'plates.target': 'مطلوبہ وزن (⁨{{weightUnit}}⁩)',
   'plates.bar': 'بار کا وزن (⁨{{weightUnit}}⁩)',

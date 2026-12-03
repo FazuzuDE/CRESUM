@@ -1,4 +1,5 @@
 export default {
+  'profile.liveWorkout': 'لاک اسکرین پر ورزش',
   'feedback.title': 'رائے اور تجاویز',
   'feedback.prompt': 'مسئلہ بیان کریں یا بہتری تجویز کریں',
   'feedback.details': 'تکنیکی تفصیلات شامل کریں',

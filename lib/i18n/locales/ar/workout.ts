@@ -1,4 +1,5 @@
 export default {
+  'workout.liveExtendRest': 'أضف ٣٠ ثانية',
   'plates.title': 'حاسبة أقراص الأوزان',
   'plates.target': 'الوزن المستهدف (⁨{{weightUnit}}⁩)',
   'plates.bar': 'وزن القضيب (⁨{{weightUnit}}⁩)',

@@ -530,26 +530,31 @@ Deduplication uses stable workout, exercise snapshot and set identifiers.
 Stretching, ordinary activity and distance need recorded sources before
 they can be reported separately.
 
-### P2 — Live Activities and Android ongoing display
+### P1 — Workout Live Activity and Android ongoing display
 
-Use the persisted P0.4 rest deadline for an optional native display. Keep the
-existing opt-in completion alert and use the same permission to enable the
-countdown. Show the current rest and the next exercise when one is known.
-Changes to the deadline replace the displayed countdown. Skipping rest,
-finishing or discarding a workout, and resetting local workout data remove it.
+Promoted from the P2 rest preview on 2026-12-03. Reuse the committed workout
+start and persisted P0.4 deadline. Show elapsed workout time between rests,
+and the countdown and next exercise during rest. Expanded views show the
+focused set and available weight and reps. Profile controls the persistent
+display preference. Existing completion alerts retain their permission and
+lifecycle. Finish, discard and local reset clear the active display.
 
-- iOS uses a local Live Activity on the Lock Screen and Dynamic Island where
-  available. iOS controls whether Live Activities appear. When CRESUM is
-  suspended, the countdown reaches zero and the activity may stay visible until
-  CRESUM reopens. The prototype uses no APNs updates.
-- Android 8 and later use a silent ongoing notification with a native
-  countdown and system expiry. Notification and Lock Screen settings determine
-  visibility. Older Android versions keep the completion alert.
-- Expo Go keeps the existing timer flow. Use a new native preview build for
-  physical-device acceptance. Verify Lock Screen, Dynamic Island, and Android
-  notification shade behavior, including extending and skipping rest, finishing
-  or discarding a workout, relaunch during and after rest, reboot and permission
-  changes. An active deadline is restored after reopening the app.
+- On iOS, a local Live Activity supplies Lock Screen and Dynamic Island UI.
+  The widget uses the rest deadline as its stale date so it can return to
+  elapsed workout time when ActivityKit refreshes the stale view while the
+  app is suspended. iOS controls visibility and refresh timing.
+- On Android 8 and later, an ongoing notification shows the native stopwatch
+  or countdown. An expired countdown can disappear while the app is suspended
+  and is reconciled when CRESUM resumes. Older native clients keep the rest
+  display and older Android versions retain the completion alert.
+- Tap the display to open Workout. The expanded **Add 30 seconds** and
+  **Skip rest** actions open Workout and apply against the same active workout
+  and unexpired deadline. Repeated and stale actions cannot change a different
+  rest. The workflow is offline.
+- Expo Go keeps the in-app timer. Use signed native preview builds to accept
+  tap and long press, lock-screen privacy, rest expiry while suspended,
+  extension and skip, relaunch during and after rest, finish/discard/reset,
+  permission changes, preference restoration and notification shade behavior.
 
 ### P2 — Private progress photo diary
 

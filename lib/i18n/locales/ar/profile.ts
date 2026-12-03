@@ -1,4 +1,5 @@
 export default {
+  'profile.liveWorkout': 'عرض التمرين على شاشة القفل',
   'feedback.title': 'ملاحظات واقتراحات',
   'feedback.prompt': 'صِف مشكلة أو اقترح تحسينًا',
   'feedback.details': 'إرفاق التفاصيل التقنية',
