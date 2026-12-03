@@ -31,8 +31,8 @@ Account & Cloud Sync. Целевая архитектура этого напр�
 
 Репозиторий приватный. Ветка по умолчанию в GitHub — `main`, рабочая ветка —
 `develop`. Workflow `ci.yml` в `develop` запускает `Quality checks` на
-GitHub-hosted Linux. Проверка выполняет `npm ci`, `npm run check` и экспорт
-бандлов Expo для iOS и Android. `Database contracts` использует контейнер
+GitHub-hosted Linux до слияния PR переноса. Проверка выполняет `npm ci`,
+`npm run check` и экспорт бандлов Expo для iOS и Android. `Database contracts` использует контейнер
 PostgreSQL на GitHub-hosted Linux. Проверка iOS-фотодневника использует
 отдельный workflow с macOS и Xcode. Экспорт Expo проверяет JS-бандлы.
 
@@ -53,7 +53,7 @@ sudo. Проверки читают состояние. Runner, сервер и 
 управлением владельца.
 
 GitHub регистрирует `workflow_dispatch` из ветки по умолчанию. Файл
-`.github/workflows/oracle-runner-smoke.yml` регистрируется через
+`.github/workflows/oracle-runner-smoke.yml` зарегистрирован через
 [PR №443 в `main`](https://github.com/FazuzuDE/CRESUM/pull/443). Workflow
 принимает ручной запуск владельца из `main` и проверяет
 фиксированный коммит `develop` `4ef5cf965847497667c7e665101bb0c890a35de8`.
@@ -63,27 +63,48 @@ GitHub регистрирует `workflow_dispatch` из ветки по умо�
 отдельный временный npm-кэш, обходит общий кэш Actions и очищает свой кэш
 после прогона. Checkout не оставляет токен в каталоге проекта.
 
-Перед запуском проверьте, что права создавать и менять workflows и запускать
-их есть только у доверенных пользователей и приложений. Настройки доступа к
-репозиторию требуют подтверждения владельца в GitHub. Метки Runner выбирают
+Владелец подтвердил, что права записи в репозиторий есть только у доверенных
+пользователей и приложений. При изменении доступа заново проверьте, кто может
+создавать, менять и запускать workflows. Метки Runner выбирают
 машину для job. Они не ограничивают, какие другие workflows репозитория могут
 её выбрать. При наличии недоверенных авторов используйте изоляцию с внешним
 ограничением по workflow и ref, например runner group организации с разрешением
 на выбранный workflow, или отдельный приватный репозиторий CI с доверенными
 авторами. См. [рекомендации GitHub для self-hosted runners](https://docs.github.com/en/actions/reference/security/secure-use#hardening-for-self-hosted-runners).
 
-После регистрации workflow в `main` откройте Actions → **Oracle ARM64 CI
-pilot** → **Run workflow** и выберите `main`. В отчёте зафиксируйте ссылку
-на прогон, фактические Node/npm, лимиты, результаты `npm ci`, TypeScript,
-ESLint, Jest и Expo export для обеих платформ, а также длительность job.
-Подготовка пилота и его статическая проверка не заменяют запуск на Oracle.
+Для повтора пилота откройте Actions → **Oracle ARM64 CI
+pilot** → **Run workflow** и выберите `main`.
 
-Только после успешного прогона и проверки доступа подготовьте отдельный PR
-в `develop` для Oracle-прогонов `Quality checks` на доверенном интегрированном
-коде. PR-проверки, которые анализируют ещё не интегрированные изменения,
-выполняются на GitHub-hosted Runner. `Database contracts` и macOS/Xcode
-сохраняют свои текущие Runner. Для отката верните `Quality checks` на
-`ubuntu-latest`.
+[Первый прогон на Oracle](https://github.com/FazuzuDE/CRESUM/actions/runs/47205683213)
+длился 19 мин 42 с. Подтверждены лимиты 150% CPU и 6 ГиБ RAM, Node.js
+22.16.0 ARM64 и npm 10.9.2. Прошли `npm ci` и `npm run check`, включая
+TypeScript, ESLint, проверки формата, локализации и Expo-конфигурации,
+а также 2 795 тестов Jest в 206 наборах. Expo-экспорт обеих платформ
+остановился при запуске `hermesc`. Пакет `hermes-compiler@260318099.0.5`
+содержит статически скомпилированный Linux-бинарник x86-64.
+См. [запрос на поддержку Linux ARM64 в Hermes](https://github.com/facebook/hermes/issues/2194).
+
+До успешного прогона с генерацией Hermes bytecode действующий CI сохраняет
+GitHub-hosted Runner. [PR №445](https://github.com/FazuzuDE/CRESUM/pull/445)
+готовит повторный пилот с QEMU в пользовательском режиме. Временная копия
+QEMU из подписанного архива Ubuntu запускает тот же `hermesc` из lockfile под
+`cresum-ci` и удаляется после шага.
+
+## План переноса Quality checks
+
+После слияния PR переноса Oracle принимает `Quality checks` только по событию
+`push` в `refs/heads/develop` приватного `FazuzuDE/CRESUM`, когда исходный
+запуск и повторный запуск выполняет владелец. Oracle проверяет SHA этого
+события. Перед установкой зависимостей job проверяет Runner, лимиты и Node/npm.
+PR, ручные запуски обычного CI, остальные ветки и события обслуживает
+GitHub-hosted Runner. Имя и ID job, команды проверки, `Database contracts`
+и отдельный workflow macOS/Xcode сохраняются.
+
+После слияния откройте `Quality checks` первого запуска от владельца в
+`develop` и проверьте имя Runner, шаги проверки лимитов и итог экспорта.
+Для отката верните `runs-on: ubuntu-latest` в `jobs.quality` файла
+`.github/workflows/ci.yml`. Если уже создан Oracle job, отмените его
+в Actions и проверьте новый прогон с коммита отката.
 
 ## Что нужно для подключения
 
@@ -126,19 +147,14 @@ PostgreSQL в интернет и не использовать `StrictHostKeyCh
 DB credentials, signing keys и SSH private keys хранятся на сервере или в
 предназначенных для них секретах CI, а не в мобильном приложении.
 
-## Ограничения стартовой версии
+## Исторические ограничения стартовой версии
 
-Проект пока остаётся на Expo SDK 53. Проверка `npm audit` после установки
-совместимых зависимостей обнаружила 18 затронутых пакетов (7 high, 11 moderate).
-Предлагаемые npm исправления включают major upgrade Expo/React Native; их нужно
-проводить отдельной задачей с проверкой на устройствах перед публичным релизом.
-Успешный CI не означает, что audit уже чистый. Несколько затронутых пакетов могут
-относиться к одной цепочке зависимостей.
+Стартовая версия использовала Expo SDK 53. Проверка `npm audit` того
+дерева зависимостей обнаружила 18 затронутых пакетов (7 high, 11 moderate).
+Предложенные тогда исправления включали major upgrade Expo/React Native.
 
-`query-string@7` объявлен явно: код Expo Router 5.1.11 импортирует его, но не
-объявляет в собственных dependencies. Экспорт обнаружил эту проблему после
-установки текущего дерева React Navigation. Lockfile и export check фиксируют
-воспроизводимый вариант до обновления SDK.
+В стартовой версии `query-string@7` объявили явно из-за импорта в Expo Router
+5.1.11. Проблему выявил экспорт после установки тогдашней версии React Navigation.
 
 ## Источники
 
