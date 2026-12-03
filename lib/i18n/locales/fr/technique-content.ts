@@ -1,5 +1,20 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'bodyweight-glute-bridge': {
+    scope: 'Pont fessier au poids du corps',
+    setup: [
+      'Allongez-vous sur le dos, genoux fléchis, pieds à plat à la largeur du bassin, bras le long du corps.',
+    ],
+    movement: [
+      'Poussez sur les deux pieds et contractez les fessiers pour soulever le bassin jusqu’à aligner épaules, hanches et genoux. Redescendez lentement.',
+    ],
+    checks: [
+      'Gardez la tête et les épaules au sol et les genoux dans l’axe des orteils.',
+    ],
+    mistakes: [
+      'Ne cambrez pas le bas du dos et ne laissez pas les genoux rentrer.',
+    ],
+  },
   'bodyweight-squat': {
     scope: 'Squat au poids du corps',
     setup: [

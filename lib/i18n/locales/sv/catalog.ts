@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bodyweight-glute-bridge': 'Höftlyft med kroppsvikt',
   'catalog.exercise.bodyweight-squat': 'Knäböj med kroppsvikt',
   'catalog.exercise.dead-bug': 'Dead bug på rygg',
   'catalog.exercise.bird-dog': 'Bird dog på alla fyra',

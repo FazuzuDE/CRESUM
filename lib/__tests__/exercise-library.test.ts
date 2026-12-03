@@ -44,6 +44,7 @@ describe('canonical exercise metadata', () => {
               'seated-abdominal-crunch',
               'rotary-torso',
               'bodyweight-squat',
+              'bodyweight-glute-bridge',
               'dead-bug',
               'bird-dog',
               'selectorized-preacher-curl',

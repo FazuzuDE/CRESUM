@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bodyweight-glute-bridge': '自重グルートブリッジ',
   'catalog.exercise.bodyweight-squat': '自重スクワット',
   'catalog.exercise.dead-bug': 'デッドバグ',
   'catalog.exercise.bird-dog': 'バードドッグ',

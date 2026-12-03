@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-glute-bridge': [
+      'pont fessier au sol',
+      'pont fessier sans charge',
+      'ponts fessiers sans poids',
+      'relevé de bassin au sol',
+      'glute bridge sans charge',
+    ],
     'bodyweight-squat': [
       'squats au poids du corps',
       'squat sans charge',

@@ -11,6 +11,18 @@ export const techniqueSources = {
     url: 'https://prod.usmarshals.gov/sites/default/files/media/document/FIT-readiness-program.pdf#page=106',
     checkedOn: '2026-12-03',
   },
+  'ace-bodyweight-glute-bridge': {
+    publisher: 'American Council on Exercise',
+    title: 'Bodyweight Glute Bridge',
+    url: 'https://www.acefitness.org/resources/everyone/exercise-library/49/glute-bridge/',
+    checkedOn: '2026-12-03',
+  },
+  'brock-glute-bridge': {
+    publisher: 'Brock University',
+    title: 'Home Workout: Glute Bridges',
+    url: 'https://brocku.ca/health-well-being/wp-content/uploads/sites/196/core-final.pdf#page=3',
+    checkedOn: '2026-12-03',
+  },
   'ucsf-dead-bug': {
     publisher: 'UCSF Sports Rehabilitation',
     title: 'Core Strengthening Intermediate Protocol',

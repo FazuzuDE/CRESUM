@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-glute-bridge': [
+      'puente de glúteos en el suelo',
+      'puente de glúteos sin peso',
+      'puentes de glúteos sin carga',
+      'elevación de pelvis tumbado',
+      'puente de cadera sin peso',
+    ],
     'bodyweight-squat': [
       'sentadillas con peso corporal',
       'sentadilla sin peso',

@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'bodyweight-glute-bridge': [
+      'वजनाशिवाय ग्लूट ब्रिज',
+      'जमिनीवरील ग्लूट ब्रिज',
+      'झोपून कंबर उचलणे',
+      'बॉडीवेट हिप ब्रिज',
+      'वजन न घेता हिप ब्रिज',
+    ],
     'bodyweight-squat': [
       'वजनाशिवाय स्क्वॅट',
       'बॉडीवेट स्क्वॅट',

@@ -3,6 +3,15 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-glute-bridge': [
+      'ягодичный мостик на полу',
+      'ягодичный мост без веса',
+      'ягодичные мостики без веса',
+      'подъём таза лёжа',
+      'подъем таза лежа',
+      'мостик с собственным весом',
+      'мостик для ягодиц без веса',
+    ],
     'bodyweight-squat': [
       'приседания без веса',
       'приседание без веса',

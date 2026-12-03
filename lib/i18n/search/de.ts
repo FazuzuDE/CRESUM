@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-glute-bridge': [
+      'Gesäßbrücke',
+      'Beckenheben ohne Gewicht',
+      'Beckenheben am Boden',
+      'Glute Bridges mit Eigengewicht',
+      'Hüftbrücke ohne Gewicht',
+    ],
     'bodyweight-squat': [
       'Kniebeugen ohne Gewicht',
       'Kniebeugen mit Eigengewicht',

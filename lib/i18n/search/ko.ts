@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'bodyweight-glute-bridge': [
+      '맨몸 힙 브릿지',
+      '바닥 힙 브리지',
+      '중량 없는 글루트 브릿지',
+      '누워서 엉덩이 들기',
+      '맨몸 힙 리프트',
+    ],
     'bodyweight-squat': [
       '체중 스쿼트',
       '무게 없이 스쿼트',

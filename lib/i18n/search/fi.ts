@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-glute-bridge': [
+      'lantionnosto lattialla',
+      'lantionnosto ilman painoja',
+      'pakarasilta',
+      'lantiokohotus selinmakuulla',
+      'glute bridge ilman painoja',
+    ],
     'bodyweight-squat': [
       'kehonpainokyykyt',
       'kyykky ilman painoja',

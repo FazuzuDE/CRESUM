@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bodyweight-glute-bridge': 'Hýžďový most s vlastní vahou',
   'catalog.exercise.bodyweight-squat': 'Dřep s vlastní vahou',
   'catalog.exercise.dead-bug': 'Mrtvý brouk',
   'catalog.exercise.bird-dog': 'Bird dog ve vzporu klečmo',

@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-glute-bridge': [
+      'hýžďový most na zemi',
+      'most bez závaží',
+      'zvedání pánve vleže',
+      'hýžďové mosty bez zátěže',
+      'glute bridge bez zátěže',
+    ],
     'bodyweight-squat': [
       'dřepy s vlastní vahou',
       'dřep bez zátěže',

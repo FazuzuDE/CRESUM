@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-glute-bridge.scope': 'Glute Bridge dengan Berat Badan',
+  'guide.bodyweight-glute-bridge.setup.0':
+    'Berbaring telentang, tekuk lutut dan letakkan telapak kaki rata selebar pinggul. Letakkan lengan di sisi tubuh.',
+  'guide.bodyweight-glute-bridge.movement.0':
+    'Tekan lantai dengan kedua kaki dan kencangkan otot bokong. Angkat pinggul hingga bahu, pinggul, dan lutut segaris, lalu turunkan perlahan.',
+  'guide.bodyweight-glute-bridge.checks.0':
+    'Jaga kepala dan bahu tetap di lantai dan arahkan lutut searah jari kaki.',
+  'guide.bodyweight-glute-bridge.mistakes.0':
+    'Jangan melengkungkan punggung bawah atau membiarkan lutut jatuh ke dalam.',
   'guide.bodyweight-squat.scope': 'Squat dengan berat badan',
   'guide.bodyweight-squat.setup.0':
     'Buka kaki kira-kira selebar bahu dan arahkan ujung kaki sedikit ke luar.',

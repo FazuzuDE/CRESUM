@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-glute-bridge.scope': 'Glute bridge met lichaamsgewicht',
+  'guide.bodyweight-glute-bridge.setup.0':
+    'Ga op je rug liggen met gebogen knieën, voeten plat op heupbreedte en armen langs je lichaam.',
+  'guide.bodyweight-glute-bridge.movement.0':
+    'Duw met beide voeten in de vloer en span je bilspieren aan. Til je heupen op tot schouders, heupen en knieën op één lijn liggen. Zak langzaam.',
+  'guide.bodyweight-glute-bridge.checks.0':
+    'Houd je hoofd en schouders op de grond en je knieën in lijn met je tenen.',
+  'guide.bodyweight-glute-bridge.mistakes.0':
+    'Trek je onderrug niet hol en laat je knieën niet naar binnen vallen.',
   'guide.bodyweight-squat.scope': 'Squat met lichaamsgewicht',
   'guide.bodyweight-squat.setup.0':
     'Zet je voeten ongeveer op schouderbreedte met de tenen iets naar buiten.',

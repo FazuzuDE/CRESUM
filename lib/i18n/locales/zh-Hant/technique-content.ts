@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-glute-bridge.scope': '自重臀橋',
+  'guide.bodyweight-glute-bridge.setup.0':
+    '仰臥屈膝，雙腳與髖同寬、腳掌貼地，雙臂放在身體兩側。',
+  'guide.bodyweight-glute-bridge.movement.0':
+    '雙腳踩地，收緊臀部，抬起骨盆至肩、髖、膝大致成一直線，再緩慢放下。',
+  'guide.bodyweight-glute-bridge.checks.0':
+    '頭和肩保持貼地，膝蓋與腳尖方向一致。',
+  'guide.bodyweight-glute-bridge.mistakes.0':
+    '不要讓下背過度拱起，也不要讓膝蓋向內夾。',
   'guide.bodyweight-squat.scope': '徒手深蹲',
   'guide.bodyweight-squat.setup.0': '雙腳約與肩同寬，腳尖略向外。',
   'guide.bodyweight-squat.movement.0':

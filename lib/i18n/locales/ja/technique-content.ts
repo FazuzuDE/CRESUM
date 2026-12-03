@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-glute-bridge.scope': '自重グルートブリッジ',
+  'guide.bodyweight-glute-bridge.setup.0':
+    '仰向けになり、膝を曲げて足を腰幅に開き、足裏を床につけます。腕は体の横に置きます。',
+  'guide.bodyweight-glute-bridge.movement.0':
+    '両足で床を押し、お尻を締めながら、肩・腰・膝が一直線になるまで腰を上げます。ゆっくり下ろします。',
+  'guide.bodyweight-glute-bridge.checks.0':
+    '頭と肩は床につけたまま、膝をつま先と同じ方向に向けます。',
+  'guide.bodyweight-glute-bridge.mistakes.0':
+    '腰を反らせたり、膝を内側に入れたりしないようにします。',
   'guide.bodyweight-squat.scope': '自重スクワット',
   'guide.bodyweight-squat.setup.0':
     '足を肩幅くらいに開き、つま先を少し外へ向けます。',

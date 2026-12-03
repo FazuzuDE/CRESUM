@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-glute-bridge.scope': 'Vücut ağırlığıyla kalça köprüsü',
+  'guide.bodyweight-glute-bridge.setup.0':
+    'Dizlerinizi büküp ayaklarınızı kalça genişliğinde yere basarak sırtüstü yatın. Kollarınız yanlarda olsun.',
+  'guide.bodyweight-glute-bridge.movement.0':
+    'İki ayağınızla yere basıp kalça kaslarınızı sıkın. Omuzlar, kalçalar ve dizler aynı hizaya gelene kadar kalçayı kaldırın, sonra yavaşça indirin.',
+  'guide.bodyweight-glute-bridge.checks.0':
+    'Baş ve omuzlar yerde kalsın. Dizler ayak parmaklarıyla aynı yöne baksın.',
+  'guide.bodyweight-glute-bridge.mistakes.0':
+    'Belinizi çukurlaştırmayın ve dizlerin içeri düşmesine izin vermeyin.',
   'guide.bodyweight-squat.scope': 'Vücut ağırlığıyla squat',
   'guide.bodyweight-squat.setup.0':
     'Ayaklarını yaklaşık omuz genişliğinde aç ve ayak uçlarını hafifçe dışa çevir.',

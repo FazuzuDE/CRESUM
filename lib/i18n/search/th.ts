@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-glute-bridge': [
+      'สะพานก้นไม่ใช้เวท',
+      'นอนยกสะโพกบนพื้น',
+      'ยกสะโพกไม่ใช้น้ำหนัก',
+      'กลูตบริดจ์ไม่ใช้เวท',
+      'ท่าสะพานก้น',
+    ],
     'bodyweight-squat': [
       'สควอตไม่ใช้น้ำหนัก',
       'สควอทน้ำหนักตัว',

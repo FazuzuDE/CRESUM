@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-glute-bridge.scope': 'Ponte per i glutei a corpo libero',
+  'guide.bodyweight-glute-bridge.setup.0':
+    'Sdraiati sulla schiena con le ginocchia piegate, i piedi appoggiati alla larghezza delle anche e le braccia lungo i fianchi.',
+  'guide.bodyweight-glute-bridge.movement.0':
+    'Premi con entrambi i piedi e contrai i glutei per sollevare il bacino fino ad allineare spalle, anche e ginocchia. Scendi lentamente.',
+  'guide.bodyweight-glute-bridge.checks.0':
+    'Tieni testa e spalle a terra e le ginocchia in linea con le punte dei piedi.',
+  'guide.bodyweight-glute-bridge.mistakes.0':
+    'Non inarcare la zona lombare e non far cedere le ginocchia verso l’interno.',
   'guide.bodyweight-squat.scope': 'Squat a corpo libero',
   'guide.bodyweight-squat.setup.0':
     'Metti i piedi circa alla larghezza delle spalle con le punte leggermente rivolte all’esterno.',

@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bodyweight-glute-bridge': 'Vücut ağırlığıyla kalça köprüsü',
   'catalog.exercise.bodyweight-squat': 'Vücut ağırlığıyla squat',
   'catalog.exercise.dead-bug': 'Sırtüstü dead bug',
   'catalog.exercise.bird-dog': 'Dört ayak pozisyonunda bird dog',

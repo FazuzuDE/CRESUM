@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bodyweight-glute-bridge': '自重臀橋',
   'catalog.exercise.bodyweight-squat': '徒手深蹲',
   'catalog.exercise.dead-bug': '死蟲式',
   'catalog.exercise.bird-dog': '鳥狗式',

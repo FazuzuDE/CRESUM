@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-glute-bridge': [
+      'yerde ağırlıksız kalça köprüsü',
+      'ağırlıksız kalça köprüsü',
+      'sırtüstü kalça kaldırma',
+      'ek ağırlıksız glute bridge',
+      'kalça köprüsü hareketi',
+    ],
     'bodyweight-squat': [
       'vücut ağırlığıyla çömelme',
       'ağırlıksız squat',

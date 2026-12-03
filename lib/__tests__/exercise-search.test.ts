@@ -861,3 +861,22 @@ it('finds bodyweight squat by localized aliases without stealing other variants'
   expect(ids('штанга на спине', 'ru')[0]).toBe('barbell-back-squat');
   expect(ids('присед с гантелью', 'ru')[0]).toBe('goblet-squat');
 });
+
+it('finds the floor bodyweight bridge without stealing loaded hip exercises', () => {
+  for (const locale of Object.keys(localeRegistry) as AppLocale[]) {
+    const title = catalogs[locale]['catalog.exercise.bodyweight-glute-bridge'];
+    for (const query of [
+      title,
+      ...searchAliases[locale].exercise['bodyweight-glute-bridge'],
+    ]) {
+      expect(ids(query, locale)[0]).toBe('bodyweight-glute-bridge');
+    }
+  }
+  expect(ids('ягодичный мостик без веса', 'ru')[0]).toBe(
+    'bodyweight-glute-bridge',
+  );
+  expect(ids('Dumbbell Floor Glute Bridge', 'en')[0]).toBe(
+    'dumbbell-floor-glute-bridge',
+  );
+  expect(ids('Barbell Hip Thrust', 'en')[0]).toBe('barbell-hip-thrust');
+});

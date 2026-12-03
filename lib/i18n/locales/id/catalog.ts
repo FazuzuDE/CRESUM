@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bodyweight-glute-bridge': 'Glute Bridge dengan Berat Badan',
   'catalog.exercise.bodyweight-squat': 'Squat dengan berat badan',
   'catalog.exercise.dead-bug': 'Dead bug telentang',
   'catalog.exercise.bird-dog': 'Bird dog posisi merangkak',

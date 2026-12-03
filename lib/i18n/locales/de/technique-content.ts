@@ -1,5 +1,20 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'bodyweight-glute-bridge': {
+    scope: 'Glute Bridge ohne Zusatzgewicht',
+    setup: [
+      'Leg dich auf den Rücken, beuge die Knie und stell die Füße hüftbreit flach auf. Die Arme liegen seitlich.',
+    ],
+    movement: [
+      'Drück beide Füße in den Boden und spann das Gesäß an. Heb das Becken, bis Schultern, Hüfte und Knie eine Linie bilden, und senk es langsam ab.',
+    ],
+    checks: [
+      'Kopf und Schultern bleiben am Boden, die Knie zeigen in Richtung der Zehen.',
+    ],
+    mistakes: [
+      'Vermeide ein Hohlkreuz und lass die Knie nicht nach innen fallen.',
+    ],
+  },
   'bodyweight-squat': {
     scope: 'Kniebeuge ohne Gewicht',
     setup: [

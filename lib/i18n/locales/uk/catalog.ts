@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bodyweight-glute-bridge': 'Сідничний місток без ваги',
   'catalog.exercise.bodyweight-squat': 'Присідання без ваги',
   'catalog.exercise.dead-bug': 'Мертвий жук',
   'catalog.exercise.bird-dog': 'Птах-собака',

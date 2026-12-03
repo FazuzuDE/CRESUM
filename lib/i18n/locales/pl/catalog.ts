@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bodyweight-glute-bridge': 'Mostek biodrowy bez obciążenia',
   'catalog.exercise.bodyweight-squat': 'Przysiad z masą ciała',
   'catalog.exercise.dead-bug': 'Martwy robak',
   'catalog.exercise.bird-dog': 'Bird dog w klęku podpartym',

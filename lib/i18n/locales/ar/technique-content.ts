@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-glute-bridge.scope': 'جسر الألوية بوزن الجسم',
+  'guide.bodyweight-glute-bridge.setup.0':
+    'استلقِ على ظهرك واثنِ ركبتيك وضع قدميك مسطحتين على الأرض بعرض الوركين. أرح ذراعيك بجانب جسمك.',
+  'guide.bodyweight-glute-bridge.movement.0':
+    'اضغط بكلتا القدمين على الأرض وشد عضلات الألوية. ارفع الوركين حتى تصطف الكتفان والوركان والركبتان، ثم انزل ببطء.',
+  'guide.bodyweight-glute-bridge.checks.0':
+    'أبقِ الرأس والكتفين على الأرض والركبتين في اتجاه أصابع القدمين.',
+  'guide.bodyweight-glute-bridge.mistakes.0':
+    'لا تفرط في تقويس أسفل الظهر ولا تدع الركبتين تميلان إلى الداخل.',
   'guide.bodyweight-squat.scope': 'القرفصاء بوزن الجسم',
   'guide.bodyweight-squat.setup.0':
     'قف والقدمان بعرض الكتفين تقريباً، ووجّه أصابع القدمين قليلاً إلى الخارج.',

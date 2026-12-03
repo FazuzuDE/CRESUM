@@ -1,4 +1,13 @@
 export default {
+  'guide.bodyweight-glute-bridge.scope': 'Mostek biodrowy bez obciążenia',
+  'guide.bodyweight-glute-bridge.setup.0':
+    'Połóż się na plecach, ugnij kolana i ustaw stopy płasko na szerokość bioder. Ręce połóż wzdłuż tułowia.',
+  'guide.bodyweight-glute-bridge.movement.0':
+    'Dociśnij obie stopy i napnij pośladki. Unieś biodra, aż barki, biodra i kolana utworzą linię, a potem powoli opuść.',
+  'guide.bodyweight-glute-bridge.checks.0':
+    'Trzymaj głowę i barki na podłodze. Prowadź kolana w kierunku palców stóp.',
+  'guide.bodyweight-glute-bridge.mistakes.0':
+    'Nie wyginaj odcinka lędźwiowego i nie pozwalaj kolanom schodzić do środka.',
   'guide.bodyweight-squat.scope': 'Przysiad z masą ciała',
   'guide.bodyweight-squat.setup.0':
     'Stań w rozkroku na szerokość barków i lekko skieruj palce stóp na zewnątrz.',

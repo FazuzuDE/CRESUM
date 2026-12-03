@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.bodyweight-glute-bridge': 'बॉडीवेट ग्लूट ब्रिज',
   'catalog.exercise.bodyweight-squat': 'शरीर के वजन से स्क्वाट',
   'catalog.exercise.dead-bug': 'डेड बग',
   'catalog.exercise.bird-dog': 'बर्ड डॉग',
