@@ -658,6 +658,9 @@ The Workout header shows a rounded minute range when the remaining strength
 work has observations from at least two comparable workouts. The estimate
 uses the recorded start after rest and the next completion as a proxy for
 logging a set. Missing observations show the insufficient-data state.
+The history scan considers up to 20 distinct workouts without cardio.
+Cardio-only and mixed sessions do not use up those slots because the saved
+timers cannot reliably separate intervening cardio from strength-set time.
 The existing timers supply remaining rest and cardio. Comparable exercise
 changes can add the recorded time beyond the programmed rest. Unobserved
 setup, future pauses and interruptions are outside the estimate. The current
