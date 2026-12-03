@@ -1,4 +1,7 @@
 export default {
+  'home.density': 'ระยะห่างระหว่างการ์ด',
+  'home.densityRegular': 'ปกติ',
+  'home.densityCompact': 'กระชับ',
   'home.today': 'วันนี้',
   'home.noAvailable': 'ไม่มีเทมเพลตที่มีท่าใช้งานได้',
   'home.noTemplates': 'ไม่มีเทมเพลตการฝึก',

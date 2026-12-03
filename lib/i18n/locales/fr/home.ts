@@ -1,4 +1,7 @@
 export default {
+  'home.density': 'Espacement des cartes',
+  'home.densityRegular': 'Standard',
+  'home.densityCompact': 'Compact',
   'home.today': 'Aujourd’hui',
   'home.noAvailable': 'Aucun modèle avec des exercices disponibles',
   'home.noTemplates': 'Aucun modèle d’entraînement disponible',

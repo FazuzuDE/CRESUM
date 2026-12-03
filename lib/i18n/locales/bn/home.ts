@@ -1,4 +1,7 @@
 export default {
+  'home.density': 'কার্ডের ব্যবধান',
+  'home.densityRegular': 'স্বাভাবিক',
+  'home.densityCompact': 'সংকুচিত',
   'home.today': 'আজ',
   'home.noAvailable': 'উপলব্ধ ব্যায়ামসহ কোনো টেমপ্লেট নেই',
   'home.noTemplates': 'কোনো ওয়ার্কআউট টেমপ্লেট পাওয়া যাচ্ছে না',

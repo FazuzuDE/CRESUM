@@ -1,4 +1,7 @@
 export default {
+  'home.density': 'कार्डांमधील अंतर',
+  'home.densityRegular': 'सामान्य',
+  'home.densityCompact': 'कमी',
   'home.today': 'आज',
   'home.noAvailable': 'उपलब्ध व्यायाम असलेले नमुने नाहीत',
   'home.noTemplates': 'व्यायाम सत्रांचे नमुने उपलब्ध नाहीत',

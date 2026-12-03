@@ -1,4 +1,7 @@
 export default {
+  'home.density': 'Kart aralığı',
+  'home.densityRegular': 'Standart',
+  'home.densityCompact': 'Sık',
   'home.today': 'Bugün',
   'home.noAvailable': 'Mevcut egzersizlerle şablon yok',
   'home.noTemplates': 'Antrenman şablonları yok',

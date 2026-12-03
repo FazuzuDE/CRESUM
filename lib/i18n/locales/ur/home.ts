@@ -1,4 +1,7 @@
 export default {
+  'home.density': 'کارڈز کے درمیان فاصلہ',
+  'home.densityRegular': 'معمول کے مطابق',
+  'home.densityCompact': 'کم',
   'home.today': 'آج',
   'home.noAvailable': 'دستیاب ورزشوں والا کوئی ٹیمپلیٹ نہیں',
   'home.noTemplates': 'کوئی ورزش ٹیمپلیٹ دستیاب نہیں',

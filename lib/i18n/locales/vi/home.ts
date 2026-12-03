@@ -1,4 +1,7 @@
 export default {
+  'home.density': 'Khoảng cách giữa các thẻ',
+  'home.densityRegular': 'Chuẩn',
+  'home.densityCompact': 'Thu gọn',
   'home.today': 'Hôm nay',
   'home.noAvailable': 'Không có mẫu nào chứa bài tập khả dụng',
   'home.noTemplates': 'Không có mẫu buổi tập',

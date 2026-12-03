@@ -1,4 +1,7 @@
 export default {
+  'home.density': 'Korttien välistys',
+  'home.densityRegular': 'Tavallinen',
+  'home.densityCompact': 'Tiivis',
   'home.today': 'Tänään',
   'home.noAvailable': 'Ei malleja, joissa olisi saatavilla olevia liikkeitä',
   'home.noTemplates': 'Treenimalleja ei ole saatavilla',

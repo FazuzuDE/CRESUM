@@ -1,4 +1,7 @@
 export default {
+  'home.density': 'కార్డుల మధ్య అంతరం',
+  'home.densityRegular': 'సాధారణం',
+  'home.densityCompact': 'తక్కువ',
   'home.today': 'ఈ రోజు',
   'home.noAvailable': 'అందుబాటులో ఉన్న వ్యాయామాలతో టెంప్లేట్లు లేవు',
   'home.noTemplates': 'వర్కౌట్ టెంప్లేట్లు అందుబాటులో లేవు',

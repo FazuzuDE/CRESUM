@@ -1,4 +1,7 @@
 export default {
+  'home.density': 'Odstępy między kartami',
+  'home.densityRegular': 'Standardowe',
+  'home.densityCompact': 'Małe',
   'home.today': 'Dzisiaj',
   'home.noAvailable': 'Brak szablonów z dostępnymi ćwiczeniami',
   'home.noTemplates': 'Brak szablonów treningowych',

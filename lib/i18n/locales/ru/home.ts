@@ -1,4 +1,7 @@
 export default {
+  'home.density': 'Интервалы между карточками',
+  'home.densityRegular': 'Обычный',
+  'home.densityCompact': 'Компактный',
   'home.today': 'Сегодня',
   'home.noAvailable': 'Нет шаблонов с доступными упражнениями',
   'home.noTemplates': 'Нет шаблонов тренировок',

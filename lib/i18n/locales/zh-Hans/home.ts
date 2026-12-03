@@ -1,4 +1,7 @@
 export default {
+  'home.density': '卡片间距',
+  'home.densityRegular': '标准',
+  'home.densityCompact': '紧凑',
   'home.today': '今天',
   'home.noAvailable': '没有包含可用动作的模板',
   'home.noTemplates': '暂无训练模板',

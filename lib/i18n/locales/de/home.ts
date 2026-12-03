@@ -1,4 +1,7 @@
 export default {
+  'home.density': 'Kartenabstand',
+  'home.densityRegular': 'Standard',
+  'home.densityCompact': 'Kompakt',
   'home.today': 'Heute',
   'home.noAvailable': 'Keine Vorlagen mit verfügbaren Übungen',
   'home.noTemplates': 'Keine Trainingsvorlagen verfügbar',

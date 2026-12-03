@@ -1,4 +1,7 @@
 export default {
+  'home.density': 'Kaartafstand',
+  'home.densityRegular': 'Standaard',
+  'home.densityCompact': 'Compact',
   'home.today': 'Vandaag',
   'home.noAvailable': 'Geen sjablonen met beschikbare oefeningen',
   'home.noTemplates': 'Geen trainingssjablonen beschikbaar',

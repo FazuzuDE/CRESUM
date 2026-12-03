@@ -12,11 +12,13 @@ export type DashboardGridItem = {
 
 export function DashboardGrid({
   items,
+  gap = spacing.lg,
   onLayout,
   onRowLayout,
   activeItemId,
 }: {
   items: DashboardGridItem[];
+  gap?: number;
   onLayout?: ViewProps['onLayout'];
   onRowLayout?: (id: string, y: number) => void;
   activeItemId?: string;
@@ -36,13 +38,14 @@ export function DashboardGrid({
   }
 
   return (
-    <View style={styles.grid} onLayout={onLayout}>
+    <View style={{ gap }} onLayout={onLayout}>
       {rows.map((row) => (
         <View
           key={row[0].id}
           testID="dashboard-grid-row"
           style={[
             styles.row,
+            { gap },
             { zIndex: row.some((item) => item.id === activeItemId) ? 1 : 0 },
           ]}
           onLayout={(event) =>
@@ -64,7 +67,6 @@ export function DashboardGrid({
 }
 
 const styles = StyleSheet.create({
-  grid: { gap: spacing.lg },
-  row: { flexDirection: 'row', gap: spacing.lg, alignItems: 'stretch' },
+  row: { flexDirection: 'row', alignItems: 'stretch' },
   cell: { flex: 1, minWidth: 0 },
 });

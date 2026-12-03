@@ -7,13 +7,7 @@ import {
   useState,
   type ReactNode,
 } from 'react';
-import {
-  AccessibilityInfo,
-  Animated,
-  AppState,
-  StyleSheet,
-  View,
-} from 'react-native';
+import { AccessibilityInfo, Animated, AppState, View } from 'react-native';
 import { Gesture, GestureDetector } from 'react-native-gesture-handler';
 import * as Haptics from 'expo-haptics';
 import { DashboardGrid, type DashboardGridItem } from './DashboardGrid';
@@ -40,6 +34,7 @@ const feedback = () => {
 // Presentation-only dragging. The parent owns the draft and durable Save/Cancel.
 export function HomeDragGrid({
   items,
+  gap = spacing.lg,
   editing,
   disabled,
   scroll,
@@ -49,6 +44,7 @@ export function HomeDragGrid({
   onRowLayout,
 }: {
   items: DashboardGridItem[];
+  gap?: number;
   editing: boolean;
   disabled: boolean;
   scroll: ProgramScroll;
@@ -246,19 +242,21 @@ export function HomeDragGrid({
   );
   return (
     <DashboardGrid
+      gap={gap}
       activeItemId={position?.id}
       items={items.map((item, index) => {
         let shift = 0;
         if (position && position.id !== item.id) {
           if (index > position.from && index <= position.target)
-            shift = -(position.height + spacing.lg);
+            shift = -(position.height + gap);
           if (index < position.from && index >= position.target)
-            shift = position.height + spacing.lg;
+            shift = position.height + gap;
         }
         return {
           ...item,
           content: (
             <DragCard
+              gap={gap}
               id={item.id as HomeWidgetId}
               index={index}
               count={items.length}
@@ -301,6 +299,7 @@ export function HomeDragGrid({
 }
 
 type CardProps = {
+  gap: number;
   id: HomeWidgetId;
   index: number;
   count: number;
@@ -319,6 +318,7 @@ type CardProps = {
   onAccessibleMove: (direction: number) => void;
 };
 function DragCard({
+  gap,
   id,
   index,
   count,
@@ -440,7 +440,7 @@ function DragCard({
             pointerEvents={editing ? 'none' : 'auto'}
             importantForAccessibility={editing ? 'no-hide-descendants' : 'auto'}
             accessibilityElementsHidden={editing}
-            style={s.content}
+            style={{ gap }}
           >
             {children}
           </View>
@@ -449,4 +449,3 @@ function DragCard({
     </Animated.View>
   );
 }
-const s = StyleSheet.create({ content: { gap: spacing.lg } });

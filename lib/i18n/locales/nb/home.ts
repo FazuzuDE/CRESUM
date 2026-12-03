@@ -1,4 +1,7 @@
 export default {
+  'home.density': 'Avstand mellom kort',
+  'home.densityRegular': 'Standard',
+  'home.densityCompact': 'Kompakt',
   'home.today': 'I dag',
   'home.noAvailable': 'Ingen maler med tilgjengelige øvelser',
   'home.noTemplates': 'Ingen øktmaler tilgjengelig',

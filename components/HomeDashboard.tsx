@@ -592,7 +592,7 @@ export function HomeDashboard({
     if (from < 0 || to < 0 || from === to) return;
     const widgets = [...current.widgets];
     widgets.splice(to, 0, widgets.splice(from, 1)[0]);
-    const next = { version: 1 as const, widgets };
+    const next = { ...current, widgets };
     draftRef.current = next;
     setDraft(next);
   }
@@ -905,9 +905,9 @@ export function HomeDashboard({
         />
       ) : null,
   };
-  const items: DashboardGridItem[] = (
-    draft ?? homeLayout.layout
-  ).widgets.flatMap((layout) => {
+  const layout = draft ?? homeLayout.layout;
+  const compact = layout.density === 'compact';
+  const items: DashboardGridItem[] = layout.widgets.flatMap((layout) => {
     const definition = HOME_WIDGET_LAYOUT.find(({ id }) => id === layout.id)!;
     const widget = layout.visible ? content[layout.id] : null;
     return widget
@@ -930,7 +930,7 @@ export function HomeDashboard({
           .filter(([id]) => items.some((item) => item.id === id))
           .map(([id, y]) => ({ id, label: id, y: gridTop + y }))}
       >
-        <View style={s.header}>
+        <View style={[s.header, compact && s.compactHeader]}>
           <View style={s.greetingRow}>
             <View style={s.greetingCopy}>
               <Text style={s.date}>
@@ -1062,6 +1062,7 @@ export function HomeDashboard({
               </GlassCard>
             ) : null}
             <HomeDragGrid
+              gap={compact ? spacing.sm : spacing.lg}
               items={items}
               editing={Boolean(draft)}
               disabled={
@@ -1376,6 +1377,7 @@ const useStyles = createThemedStyles((colors) => ({
     paddingBottom: spacing.lg,
   },
   header: { gap: spacing.xl, paddingVertical: spacing.sm },
+  compactHeader: { gap: spacing.sm, paddingVertical: spacing.xxs },
   greetingRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
   greetingCopy: { flex: 1, gap: spacing.xs },
   avatar: {

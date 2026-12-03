@@ -1,4 +1,7 @@
 export default {
+  'home.density': 'Rozestupy karet',
+  'home.densityRegular': 'Běžné',
+  'home.densityCompact': 'Kompaktní',
   'home.today': 'Dnes',
   'home.noAvailable': 'Žádná šablona s dostupnými cviky',
   'home.noTemplates': 'Žádné šablony tréninku',
