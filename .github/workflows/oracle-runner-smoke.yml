@@ -2,6 +2,11 @@ name: Oracle ARM64 CI pilot
 
 on:
   workflow_dispatch:
+    inputs:
+      benchmark:
+        description: Run three comparisons per runner and sample load and Expo Preview health
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -12,7 +17,7 @@ concurrency:
 
 jobs:
   quality:
-    name: Oracle ARM64 pilot
+    name: ${{ inputs.benchmark && format('{0} benchmark {1}', matrix.platform, matrix.replicate) || 'Oracle ARM64 pilot' }}
     # The default branch hosts only the launcher. Checkout is fixed to a
     # reviewed develop commit; dispatchers cannot supply a ref or a command.
     if: >-
@@ -22,13 +27,19 @@ jobs:
       github.ref == 'refs/heads/main' &&
       github.actor == github.repository_owner &&
       github.triggering_actor == github.repository_owner
-    runs-on: [self-hosted, Linux, ARM64, cresum-ci]
+    strategy:
+      fail-fast: false
+      matrix:
+        platform: ${{ fromJSON(inputs.benchmark && '["hosted", "oracle"]' || '["oracle"]') }}
+        replicate: ${{ fromJSON(inputs.benchmark && '[1, 2, 3]' || '[1]') }}
+    runs-on: ${{ fromJSON(matrix.platform == 'oracle' && '["self-hosted", "Linux", "ARM64", "cresum-ci"]' || '["ubuntu-24.04"]') }}
     timeout-minutes: 45
     env:
       CI: "1"
       EXPO_NO_TELEMETRY: "1"
     steps:
       - name: Check runner identity and resource limits
+        if: matrix.platform == 'oracle'
         shell: bash
         run: |
           test "$RUNNER_NAME" = 'cresum-oracle-arm64'
@@ -95,17 +106,122 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version-file: .nvmrc
-          architecture: arm64
+          architecture: ${{ matrix.platform == 'oracle' && 'arm64' || 'x64' }}
 
       - name: Verify the Node and npm toolchain
+        env:
+          CRESUM_EXPECTED_NODE_ARCH: ${{ matrix.platform == 'oracle' && 'arm64' || 'x64' }}
         shell: bash
         run: |
           test "$(git rev-parse HEAD)" = '4ef5cf965847497667c7e665101bb0c890a35de8'
-          test "$(node -p 'process.arch')" = 'arm64'
+          test "$(node -p 'process.arch')" = "$CRESUM_EXPECTED_NODE_ARCH"
           test "$(node -p 'process.versions.node')" = "$(cat .nvmrc)"
           test "$(npm --version)" = "$(node -p "require('./package.json').packageManager.replace(/^npm@/, '')")"
           printf 'Source: %s\nNode: %s\nnpm: %s\n' "$(git rev-parse HEAD)" "$(node --version)" "$(npm --version)"
-          printf 'npm_config_cache=%s\n' "$(mktemp -d -- "$RUNNER_TEMP/cresum-oracle-npm.XXXXXXXX")" >> "$GITHUB_ENV"
+          printf 'npm_config_cache=%s\n' "$(mktemp -d -- "$RUNNER_TEMP/cresum-benchmark-npm.XXXXXXXX")" >> "$GITHUB_ENV"
+
+      - name: Start resource and Preview sampling
+        if: inputs.benchmark
+        env:
+          CRESUM_BENCHMARK_PLATFORM: ${{ matrix.platform }}
+        shell: bash
+        run: |
+          samples="$(mktemp -d -- "$RUNNER_TEMP/cresum-ci-samples.XXXXXXXX")"
+          printf 'CRESUM_CI_SAMPLES=%s\n' "$samples" >> "$GITHUB_ENV"
+          python3 -u - "$samples" "$CRESUM_BENCHMARK_PLATFORM" > "$samples/log" 2>&1 <<'PYTHON' &
+          import sys
+          import time
+          from pathlib import Path
+          from urllib.error import URLError
+          from urllib.request import ProxyHandler, build_opener
+
+          directory = Path(sys.argv[1])
+          oracle = sys.argv[2] == 'oracle'
+          opener = build_opener(ProxyHandler({}))
+          if oracle:
+              relative = next(
+                  line[3:] for line in Path('/proc/self/cgroup').read_text().splitlines()
+                  if line.startswith('0::')
+              )
+              cgroup = Path('/sys/fs/cgroup') / relative.lstrip('/')
+
+          def host_cpu():
+              fields = [int(value) for value in Path('/proc/stat').read_text().splitlines()[0].split()[1:9]]
+              total = sum(fields)
+              return total, total - fields[3] - fields[4]
+
+          def host_ram():
+              mem = {
+                  line.split(':', 1)[0]: int(line.split()[1])
+                  for line in Path('/proc/meminfo').read_text().splitlines()
+                  if line.startswith(('MemTotal:', 'MemAvailable:'))
+              }
+              return (mem['MemTotal'] - mem['MemAvailable']) * 1024
+
+          def runner_cpu():
+              for line in (cgroup / 'cpu.stat').read_text().splitlines():
+                  if line.startswith('usage_usec '):
+                      return int(line.split()[1])
+              raise RuntimeError('cgroup cpu.stat lacks usage_usec')
+
+          total, busy = host_cpu()
+          previous = time.monotonic()
+          runner_usage = runner_cpu() if oracle else 0
+          host_cpu_peak, host_ram_peak = 0.0, host_ram()
+          runner_cpu_peak, runner_ram_peak = 0.0, 0
+          samples, failed_probes, probe_peak = 0, 0, 0.0
+          (directory / 'ready').touch()
+          while True:
+              if oracle:
+                  started = time.monotonic()
+                  try:
+                      with opener.open('http://127.0.0.1:8081/status', timeout=2) as response:
+                          healthy = response.read(64).strip() == b'packager-status:running'
+                  except (URLError, OSError):
+                      healthy = False
+                  failed_probes += int(not healthy)
+                  probe_peak = max(probe_peak, time.monotonic() - started)
+              samples += 1
+              now_total, now_busy = host_cpu()
+              now = time.monotonic()
+              if samples > 1 and now_total > total:
+                  cpu_percent = 100 * (now_busy - busy) / (now_total - total)
+                  host_cpu_peak = max(host_cpu_peak, cpu_percent)
+              host_ram_peak = max(host_ram_peak, host_ram())
+              if oracle:
+                  now_usage = runner_cpu()
+                  cpu_percent = (now_usage - runner_usage) / (10_000 * (now - previous))
+                  if samples > 1:
+                      runner_cpu_peak = max(runner_cpu_peak, cpu_percent)
+                  runner_ram_peak = max(runner_ram_peak, int((cgroup / 'memory.current').read_text()))
+                  runner_usage = now_usage
+              if (directory / 'stop').exists():
+                  break
+              total, busy, previous = now_total, now_busy, now
+              time.sleep(5)
+
+          lines = [
+              f'Samples: {samples} (every ~5 s)',
+              f'Host peak CPU: {host_cpu_peak:.1f}% of host capacity',
+              f'Host peak RAM in use: {host_ram_peak / 2**30:.2f} GiB',
+          ]
+          if oracle:
+              lines += [
+                  f'Runner cgroup peak CPU: {runner_cpu_peak:.1f}% of one core',
+                  f'Runner cgroup peak RAM: {runner_ram_peak / 2**30:.2f} GiB',
+                  f'Expo Preview health probes: {samples - failed_probes}/{samples} passed (localhost)',
+                  f'Slowest Expo Preview probe: {probe_peak * 1000:.0f} ms',
+              ]
+          report = directory / 'report.tmp'
+          report.write_text('\n'.join(lines) + '\n')
+          report.replace(directory / 'report')
+          PYTHON
+          for _ in {1..10}; do
+            if [[ -f "$samples/ready" ]]; then exit 0; fi
+            sleep 1
+          done
+          cat "$samples/log" >&2
+          exit 1
 
       - name: Install locked dependencies
         run: npm ci
@@ -113,7 +229,12 @@ jobs:
       - name: Run Quality checks
         run: npm run check
 
-      - name: Export Expo bundles and verify Hermes bytecode for both platforms
+      - name: Export Expo bundles on GitHub-hosted Linux
+        if: matrix.platform == 'hosted'
+        run: npm run export:check
+
+      - name: Export Expo bundles on Oracle ARM64 using QEMU
+        if: matrix.platform == 'oracle'
         shell: bash
         run: |
           work="$(mktemp -d -- "$RUNNER_TEMP/cresum-oracle-hermes.XXXXXXXX")"
@@ -168,16 +289,39 @@ jobs:
           "$work/build/bin/hermesc" -version
           npm run export:check
 
+      - name: Verify and fingerprint Hermes bytecode for both platforms
+        shell: bash
+        run: |
           for platform in ios android; do
             bundles=(dist/_expo/static/js/"$platform"/*.hbc)
             test -s "${bundles[0]}"
             printf 'Verified %s Hermes bytecode output: %s\n' "$platform" "${bundles[0]}"
+            sha256sum -- "${bundles[@]}"
           done
+
+      - name: Report sampled resource usage and Expo Preview health
+        if: always() && env.CRESUM_CI_SAMPLES != ''
+        shell: bash
+        run: |
+          samples="$CRESUM_CI_SAMPLES"
+          trap 'rm -rf -- "$samples"' EXIT
+          touch "$samples/stop"
+          for _ in {1..12}; do
+            if [[ -f "$samples/report" ]]; then
+              cat "$samples/report"
+              printf '\n### Benchmark observations\n\n' >> "$GITHUB_STEP_SUMMARY"
+              sed 's/^/- /' "$samples/report" >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 1
+          done
+          cat "$samples/log" >&2
+          exit 1
 
       - name: Remove the job npm cache
         if: always()
         shell: bash
         run: |
           case "${npm_config_cache:-}" in
-            "$RUNNER_TEMP"/cresum-oracle-npm.*) rm -rf -- "$npm_config_cache" ;;
+            "$RUNNER_TEMP"/cresum-benchmark-npm.*) rm -rf -- "$npm_config_cache" ;;
           esac
