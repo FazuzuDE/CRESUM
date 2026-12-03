@@ -1,4 +1,6 @@
 export default {
+  'workout.remainingEstimate': '약 {{range}}분 남음',
+  'workout.remainingUnknown': '시간을 추정하기에 데이터가 부족합니다',
   'workout.addDrop': '중량 감소 단계 추가',
   'workout.dropStage': '감소 단계 {{index}}',
   'workout.removeDrop': '감소 단계 {{index}} 삭제',

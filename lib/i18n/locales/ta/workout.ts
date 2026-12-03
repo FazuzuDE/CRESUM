@@ -1,4 +1,6 @@
 export default {
+  'workout.remainingEstimate': 'இன்னும் சுமார் {{range}} நிமிடங்கள்',
+  'workout.remainingUnknown': 'நேரத்தை மதிப்பிட போதிய தரவு இல்லை',
   'workout.addDrop': 'எடைக் குறைப்பைச் சேர்க்கவும்',
   'workout.dropStage': 'குறைப்பு {{index}}',
   'workout.removeDrop': 'குறைப்பு {{index}} ஐ நீக்கவும்',

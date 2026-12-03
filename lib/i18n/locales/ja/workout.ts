@@ -1,4 +1,6 @@
 export default {
+  'workout.remainingEstimate': '残り約{{range}}分',
+  'workout.remainingUnknown': '時間を見積もるためのデータが不足しています',
   'workout.addDrop': '重量を下げる段階を追加',
   'workout.dropStage': '減量 {{index}}',
   'workout.removeDrop': '減量 {{index}} を削除',

@@ -1,4 +1,6 @@
 export default {
+  'workout.remainingEstimate': 'Zbývá asi {{range}} min',
+  'workout.remainingUnknown': 'Pro odhad času zatím chybí údaje',
   'workout.addDrop': 'Přidat snížení váhy',
   'workout.dropStage': 'Snížení {{index}}',
   'workout.removeDrop': 'Odebrat snížení {{index}}',

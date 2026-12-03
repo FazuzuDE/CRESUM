@@ -1,4 +1,7 @@
 export default {
+  'workout.remainingEstimate': 'تقریباً {{range}} منٹ باقی ہیں',
+  'workout.remainingUnknown':
+    'وقت کا اندازہ لگانے کے لیے کافی معلومات نہیں ہیں',
   'workout.addDrop': 'وزن کم کرنے کا مرحلہ شامل کریں',
   'workout.dropStage': 'کمی {{index}}',
   'workout.removeDrop': 'کمی {{index}} ہٹائیں',

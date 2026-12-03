@@ -1,4 +1,6 @@
 export default {
+  'workout.remainingEstimate': 'Залишилося ≈ {{range}} хв',
+  'workout.remainingUnknown': 'Поки недостатньо даних для прогнозу',
   'workout.addDrop': 'Додати ступінь',
   'workout.dropStage': 'Ступінь {{index}}',
   'workout.removeDrop': 'Видалити ступінь {{index}}',

@@ -1,4 +1,6 @@
 export default {
+  'workout.remainingEstimate': 'Ca. {{range}} min. tilbage',
+  'workout.remainingUnknown': 'For få data til at anslå tiden',
   'workout.addDrop': 'Tilføj vægtreduktion',
   'workout.dropStage': 'Reduktion {{index}}',
   'workout.removeDrop': 'Fjern reduktion {{index}}',

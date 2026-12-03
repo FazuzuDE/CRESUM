@@ -1,4 +1,6 @@
 export default {
+  'workout.remainingEstimate': '预计剩余 {{range}} 分钟',
+  'workout.remainingUnknown': '数据不足，暂时无法估算时间',
   'workout.addDrop': '添加降重',
   'workout.dropStage': '降重 {{index}}',
   'workout.removeDrop': '移除降重 {{index}}',

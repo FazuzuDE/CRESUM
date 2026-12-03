@@ -24,7 +24,12 @@ import { catalogLabel, workoutExerciseLabel } from '@/lib/i18n/catalog';
 import { formatEntryNumber, formatNumber } from '@/lib/i18n/format';
 import { presentAppError } from '@/lib/i18n/errors';
 import { AppScrollView } from './AppScrollView';
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
+import {
+  remainingWorkoutEstimate,
+  workoutEstimatePlan,
+  workoutEstimateSamples,
+} from '@/lib/workout-estimate';
 import {
   AppState,
   KeyboardAvoidingView,
@@ -175,6 +180,21 @@ export function Workout({
   const { t, locale } = useLocalization();
   const { entry: weightText, mass } = useWeightUnits();
   const [now, setNow] = useState(Date.now());
+  const startedAt = session?.startedAt;
+  const estimateSamples = useMemo(
+    () =>
+      startedAt === undefined
+        ? null
+        : workoutEstimateSamples(history, startedAt),
+    [history, startedAt],
+  );
+  const estimatePlan = useMemo(
+    () =>
+      session && estimateSamples
+        ? workoutEstimatePlan(session, estimateSamples, exerciseRestSeconds)
+        : null,
+    [session, estimateSamples, exerciseRestSeconds],
+  );
   const [removal, setRemoval] = useState<{
     sessionId: string;
     ids: string[];
@@ -366,6 +386,21 @@ export function Workout({
     : undefined;
   const nextStation = (station?.indices.at(-1) ?? index) + 1;
   const rest = remainingRestSeconds(session, now);
+  const estimate =
+    estimatePlan && remainingWorkoutEstimate(session, estimatePlan, now);
+  const estimateCaption =
+    estimate?.kind === 'range'
+      ? t('workout.remainingEstimate', {
+          range: (estimate.lowMinutes === estimate.highMinutes
+            ? [estimate.highMinutes]
+            : [estimate.lowMinutes, estimate.highMinutes]
+          )
+            .map((minutes) => formatNumber(locale, minutes))
+            .join('–'),
+        })
+      : estimate?.kind === 'unknown'
+        ? t('workout.remainingUnknown')
+        : null;
   const completed = completedSetCount(session);
   const total = totalSetCount(session);
   const displayedVolume = mass(volume(session));
@@ -699,6 +734,9 @@ export function Workout({
                 </Text>
               </View>
             </View>
+            {estimateCaption ? (
+              <Text style={s.summary}>{estimateCaption}</Text>
+            ) : null}
             {session.deload ? (
               <Text style={s.summary}>{t('deload.title')}</Text>
             ) : null}

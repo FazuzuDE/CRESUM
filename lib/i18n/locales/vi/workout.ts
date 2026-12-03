@@ -1,4 +1,6 @@
 export default {
+  'workout.remainingEstimate': 'Còn khoảng {{range}} phút',
+  'workout.remainingUnknown': 'Chưa đủ dữ liệu để ước tính thời gian',
   'workout.addDrop': 'Thêm lượt giảm tạ',
   'workout.dropStage': 'Lượt giảm {{index}}',
   'workout.removeDrop': 'Xóa lượt giảm {{index}}',

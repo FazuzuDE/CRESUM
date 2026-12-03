@@ -1,4 +1,6 @@
 export default {
+  'workout.remainingEstimate': 'Cirka {{range}} min kvar',
+  'workout.remainingUnknown': 'För lite data för att uppskatta tiden',
   'workout.addDrop': 'Lägg till viktsänkning',
   'workout.dropStage': 'Sänkning {{index}}',
   'workout.removeDrop': 'Ta bort sänkning {{index}}',

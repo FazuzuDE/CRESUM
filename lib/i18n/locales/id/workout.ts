@@ -1,4 +1,6 @@
 export default {
+  'workout.remainingEstimate': 'Tersisa sekitar {{range}} mnt',
+  'workout.remainingUnknown': 'Data belum cukup untuk memperkirakan waktu',
   'workout.addDrop': 'Tambah penurunan beban',
   'workout.dropStage': 'Penurunan {{index}}',
   'workout.removeDrop': 'Hapus penurunan {{index}}',

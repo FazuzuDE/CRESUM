@@ -1,4 +1,6 @@
 export default {
+  'workout.remainingEstimate': 'Yaklaşık {{range}} dk kaldı',
+  'workout.remainingUnknown': 'Süre tahmini için yeterli veri yok',
   'workout.addDrop': 'Ağırlık düşüşü ekle',
   'workout.dropStage': 'Düşüş {{index}}',
   'workout.removeDrop': '{{index}}. düşüşü kaldır',

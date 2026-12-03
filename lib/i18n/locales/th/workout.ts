@@ -1,4 +1,6 @@
 export default {
+  'workout.remainingEstimate': 'เหลือประมาณ {{range}} นาที',
+  'workout.remainingUnknown': 'ข้อมูลยังไม่เพียงพอสำหรับประมาณเวลา',
   'workout.addDrop': 'เพิ่มช่วงลดน้ำหนัก',
   'workout.dropStage': 'ช่วงลด {{index}}',
   'workout.removeDrop': 'ลบช่วงลด {{index}}',
