@@ -71,15 +71,15 @@ export function workoutEstimateSamples(
         workout.finishedAt! > workout.startedAt &&
         workout.finishedAt! <= startedAt,
     )
-    .sort((a, b) => b.finishedAt! - a.finishedAt!)
-    .slice(0, 20);
+    .sort((a, b) => b.finishedAt! - a.finishedAt!);
   const seen = new Set<string>();
   for (const workout of previous) {
-    if (seen.has(workout.id)) continue;
+    if (seen.size === 20) break;
+    // Cardio can inflate an inferred set duration. Skip these workouts before
+    // counting them toward the strength history limit.
+    if (seen.has(workout.id) || workout.exercises.some(({ cardio }) => cardio))
+      continue;
     seen.add(workout.id);
-    // Paused cardio history lacks absolute start/end times for each interval.
-    // Exclude it from inference so intervening cardio cannot inflate a set.
-    if (workout.exercises.some(({ cardio }) => cardio)) continue;
     const timeline = workout.exercises
       .flatMap((exercise) =>
         exercise.sets

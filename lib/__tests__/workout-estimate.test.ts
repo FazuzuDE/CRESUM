@@ -96,6 +96,36 @@ it('requires observed starts in two comparable workouts and preserves the active
   expect(active).toEqual(snapshot);
 });
 
+it('keeps strength observations when more recent workouts contain cardio', () => {
+  const ride: WorkoutExercise = {
+    ...bench([], 'ride'),
+    libraryId: 'upright-stationary-bike',
+    cardio: {
+      exerciseId: 'upright-stationary-bike',
+      goalSeconds: 90,
+      elapsedMs: 90_000,
+    },
+  };
+  const cardioHistory = Array.from({ length: 20 }, (_, index) =>
+    session([ride], {
+      id: `ride-${index}`,
+      startedAt: 500_000 + index * 10_000,
+      finishedAt: 600_000 + index * 10_000,
+    }),
+  );
+  const mixed = past('mixed', 60_000);
+  mixed.exercises.push(ride);
+  mixed.finishedAt = 900_000;
+  const active = session([bench([pending('1')])]);
+
+  expect(
+    workoutEstimatePlan(
+      active,
+      workoutEstimateSamples([...recent, ...cardioHistory, mixed], start),
+    ),
+  ).toMatchObject({ strength: { lowMs: 20_000, highMs: 30_000 } });
+});
+
 it('uses superset round/member rest and adds observed transition time only once', () => {
   const active = session(
     [bench([pending('1'), pending('2')]), squat([pending('3'), pending('4')])],
