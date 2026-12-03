@@ -1,4 +1,7 @@
 export default {
+  'home.density': 'कार्ड के बीच की दूरी',
+  'home.densityRegular': 'सामान्य',
+  'home.densityCompact': 'सघन',
   'home.today': 'आज',
   'home.noAvailable': 'उपलब्ध अभ्यासों वाला कोई टेम्पलेट नहीं है',
   'home.noTemplates': 'कोई वर्कआउट टेम्पलेट उपलब्ध नहीं है',

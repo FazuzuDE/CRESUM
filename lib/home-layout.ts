@@ -4,6 +4,7 @@ export const HOME_LAYOUT_KEY = 'cresum_home_layout_v1';
 export type HomeWidgetId = (typeof HOME_WIDGET_LAYOUT)[number]['id'];
 export type HomeLayout = {
   version: 1;
+  density: 'regular' | 'compact';
   widgets: { id: HomeWidgetId; visible: boolean }[];
 };
 export const HOME_WIDGET_LABELS: Record<HomeWidgetId, string> = {
@@ -17,6 +18,7 @@ export const HOME_WIDGET_LABELS: Record<HomeWidgetId, string> = {
 export function defaultHomeLayout(): HomeLayout {
   return {
     version: 1,
+    density: 'regular',
     widgets: HOME_WIDGET_LAYOUT.map(({ id }) => ({ id, visible: true })),
   };
 }
@@ -53,7 +55,9 @@ export function parseHomeLayout(value: unknown): HomeLayout {
     if (!widgets.some((item) => item.id === id))
       widgets.push({ id, visible: true });
   }
-  return { version: 1, widgets };
+  const density =
+    'density' in value && value.density === 'compact' ? value.density : null;
+  return { version: 1, density: density ?? 'regular', widgets };
 }
 
 type Storage = {

@@ -6,6 +6,7 @@ import {
   LocalizedText as Text,
   DirectionalIcon as Ionicons,
 } from '@/components/LayoutDirection';
+import { SegmentedControl } from './SegmentedControl';
 import { ScreenModal } from './ScreenModal';
 import { useState } from 'react';
 import { Pressable, Switch, View } from 'react-native';
@@ -41,7 +42,7 @@ export function HomeLayoutEditor({
       widgets[index + delta],
       widgets[index],
     ];
-    setDraft({ version: 1, widgets });
+    setDraft({ ...draft, widgets });
   }
   const close = () => {
     if (!saving) onClose();
@@ -66,70 +67,91 @@ export function HomeLayoutEditor({
             {t('home.customize')}
           </Text>
           <Text style={s.copy}>{t('home.editorIntro')}</Text>
-          {draft.widgets.map((widget, index) => {
-            const label = t(`home.widget.${widget.id}`);
-            return (
-              <GlassCard key={widget.id} style={s.card}>
-                <Text style={s.label}>{label}</Text>
-                <View style={s.controls}>
-                  {([-1, 1] as const).map((delta) => {
-                    const disabled =
-                      saving ||
-                      index + delta < 0 ||
-                      index + delta >= draft.widgets.length;
-                    return (
-                      <Pressable
-                        key={delta}
-                        accessibilityRole="button"
-                        accessibilityLabel={t(
-                          delta === -1 ? 'home.moveUp' : 'home.moveDown',
-                          { label },
-                        )}
-                        accessibilityState={{ disabled }}
-                        disabled={disabled}
-                        onPress={() => move(index, delta)}
-                        style={({ pressed }) => [
-                          s.move,
-                          (disabled || pressed) && s.dim,
-                        ]}
-                      >
-                        <Ionicons
-                          name={delta === -1 ? 'arrow-up' : 'arrow-down'}
-                          size={22}
-                          color={colors.primary}
+          <GlassCard style={s.card}>
+            <Text style={s.label}>{t('home.density')}</Text>
+            <SegmentedControl<HomeLayout['density']>
+              accessibilityLabel={t('home.density')}
+              options={[
+                { value: 'regular', label: t('home.densityRegular') },
+                { value: 'compact', label: t('home.densityCompact') },
+              ]}
+              value={draft.density}
+              disabled={saving}
+              onChange={(density) =>
+                setDraft((current) => ({ ...current, density }))
+              }
+            />
+          </GlassCard>
+          <View
+            style={{
+              gap: draft.density === 'compact' ? spacing.sm : spacing.md,
+            }}
+          >
+            {draft.widgets.map((widget, index) => {
+              const label = t(`home.widget.${widget.id}`);
+              return (
+                <GlassCard key={widget.id} style={s.card}>
+                  <Text style={s.label}>{label}</Text>
+                  <View style={s.controls}>
+                    {([-1, 1] as const).map((delta) => {
+                      const disabled =
+                        saving ||
+                        index + delta < 0 ||
+                        index + delta >= draft.widgets.length;
+                      return (
+                        <Pressable
+                          key={delta}
+                          accessibilityRole="button"
+                          accessibilityLabel={t(
+                            delta === -1 ? 'home.moveUp' : 'home.moveDown',
+                            { label },
+                          )}
+                          accessibilityState={{ disabled }}
+                          disabled={disabled}
+                          onPress={() => move(index, delta)}
+                          style={({ pressed }) => [
+                            s.move,
+                            (disabled || pressed) && s.dim,
+                          ]}
+                        >
+                          <Ionicons
+                            name={delta === -1 ? 'arrow-up' : 'arrow-down'}
+                            size={22}
+                            color={colors.primary}
+                          />
+                        </Pressable>
+                      );
+                    })}
+                    {widget.id === 'primary' ? (
+                      <Text style={s.copy}>{t('home.always')}</Text>
+                    ) : (
+                      <>
+                        <Text style={s.copy}>
+                          {widget.visible ? t('home.shown') : t('home.hidden')}
+                        </Text>
+                        <Switch
+                          accessibilityLabel={t('home.show', { label })}
+                          disabled={saving}
+                          value={widget.visible}
+                          onValueChange={(visible) =>
+                            setDraft({
+                              ...draft,
+                              widgets: draft.widgets.map((item) =>
+                                item.id === widget.id
+                                  ? { ...item, visible }
+                                  : item,
+                              ),
+                            })
+                          }
+                          trackColor={{ true: colors.primary }}
                         />
-                      </Pressable>
-                    );
-                  })}
-                  {widget.id === 'primary' ? (
-                    <Text style={s.copy}>{t('home.always')}</Text>
-                  ) : (
-                    <>
-                      <Text style={s.copy}>
-                        {widget.visible ? t('home.shown') : t('home.hidden')}
-                      </Text>
-                      <Switch
-                        accessibilityLabel={t('home.show', { label })}
-                        disabled={saving}
-                        value={widget.visible}
-                        onValueChange={(visible) =>
-                          setDraft({
-                            version: 1,
-                            widgets: draft.widgets.map((item) =>
-                              item.id === widget.id
-                                ? { ...item, visible }
-                                : item,
-                            ),
-                          })
-                        }
-                        trackColor={{ true: colors.primary }}
-                      />
-                    </>
-                  )}
-                </View>
-              </GlassCard>
-            );
-          })}
+                      </>
+                    )}
+                  </View>
+                </GlassCard>
+              );
+            })}
+          </View>
           <Text style={s.copy}>{t('home.storage')}</Text>
           {error ? (
             <Text accessibilityRole="alert" style={s.error}>

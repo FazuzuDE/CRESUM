@@ -1,4 +1,7 @@
 export default {
+  'home.density': 'カードの間隔',
+  'home.densityRegular': '標準',
+  'home.densityCompact': 'コンパクト',
   'home.today': '今日',
   'home.noAvailable': '利用できる種目を含むテンプレートがありません',
   'home.noTemplates': '利用できるワークアウトテンプレートがありません',

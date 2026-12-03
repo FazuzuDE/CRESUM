@@ -1,4 +1,7 @@
 export default {
+  'home.density': 'Card spacing',
+  'home.densityRegular': 'Standard',
+  'home.densityCompact': 'Compact',
   'home.today': 'Today',
   'home.noAvailable': 'No templates with available exercises',
   'home.noTemplates': 'No workout templates available',

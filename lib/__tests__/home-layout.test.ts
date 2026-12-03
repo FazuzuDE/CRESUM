@@ -44,6 +44,7 @@ it('keeps saved order and hidden blocks while repairing missing, duplicate and r
       { id: 'latest', visible: true },
     ],
   });
+  expect(layout.density).toBe('regular');
   expect(layout.widgets).toEqual([
     { id: 'latest', visible: false },
     { id: 'primary', visible: true },
@@ -79,6 +80,7 @@ it('persists only layout preferences and restores them with a fresh repository',
   const layout = defaultHomeLayout();
   layout.widgets.reverse();
   layout.widgets.find((w) => w.id === 'summary')!.visible = false;
+  layout.density = 'compact';
   await repo.save(layout);
   expect(await new HomeLayoutRepository(storage).load()).toEqual(layout);
   expect(values.get('workouts')).toBe('untouched');

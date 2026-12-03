@@ -1,4 +1,7 @@
 export default {
+  'home.density': 'Spaziatura delle schede',
+  'home.densityRegular': 'Standard',
+  'home.densityCompact': 'Compatta',
   'home.today': 'Oggi',
   'home.noAvailable': 'Nessun template con esercizi disponibili',
   'home.noTemplates': 'Nessun modello di allenamento disponibile',

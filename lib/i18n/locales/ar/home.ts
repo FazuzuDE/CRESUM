@@ -1,4 +1,7 @@
 export default {
+  'home.density': 'تباعد البطاقات',
+  'home.densityRegular': 'عادي',
+  'home.densityCompact': 'مضغوط',
   'home.today': 'اليوم',
   'home.noAvailable': 'لا توجد قوالب بتمارين متاحة',
   'home.noTemplates': 'لا توجد قوالب تمرين متاحة',

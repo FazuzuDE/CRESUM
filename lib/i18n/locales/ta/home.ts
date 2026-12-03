@@ -1,4 +1,7 @@
 export default {
+  'home.density': 'அட்டைகளுக்கு இடையிலான இடைவெளி',
+  'home.densityRegular': 'இயல்பு',
+  'home.densityCompact': 'நெருக்கம்',
   'home.today': 'இன்று',
   'home.noAvailable': 'பயிற்சிகள் உள்ள வார்ப்புருக்கள் இல்லை',
   'home.noTemplates': 'பயிற்சி வார்ப்புருக்கள் இல்லை',

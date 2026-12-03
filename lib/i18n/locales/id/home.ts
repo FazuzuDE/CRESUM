@@ -1,4 +1,7 @@
 export default {
+  'home.density': 'Jarak antarkartu',
+  'home.densityRegular': 'Standar',
+  'home.densityCompact': 'Rapat',
   'home.today': 'Hari ini',
   'home.noAvailable': 'Tidak ada templat dengan latihan yang tersedia',
   'home.noTemplates': 'Tidak ada templat sesi latihan',

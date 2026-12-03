@@ -1,4 +1,7 @@
 export default {
+  'home.density': 'Espaçamento dos cartões',
+  'home.densityRegular': 'Padrão',
+  'home.densityCompact': 'Compacto',
   'home.today': 'Hoje',
   'home.noAvailable': 'Sem modelos com exercícios disponíveis',
   'home.noTemplates': 'Não há modelos de treino disponíveis',

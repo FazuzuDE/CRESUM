@@ -2,6 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { StrictMode } from 'react';
 import { Modal, Switch } from 'react-native';
 import { HomeDashboard } from '../../components/HomeDashboard';
+import { spacing } from '../theme';
 import { DashboardGrid } from '../../components/DashboardGrid';
 import { AppButton } from '../../components/AppButton';
 import { defaultHomeLayout, HOME_LAYOUT_KEY } from '../home-layout';
@@ -186,6 +187,7 @@ it('keeps the sheet open and disables duplicate writes and dismissal until savin
 it('edits transactionally, cancels without writes, then saves and restores order/visibility after remount', async () => {
   let view = await render();
   await open(view);
+  await move(view, 'Compact');
   await move(view, 'Move Latest workout up');
   await hideSummary(view);
   expect(ids(view)).toEqual([
@@ -198,6 +200,7 @@ it('edits transactionally, cancels without writes, then saves and restores order
   await act(async () => button(view, 'Cancel').props.onPress());
   expect(await AsyncStorage.getItem(HOME_LAYOUT_KEY)).toBeNull();
   await open(view);
+  await move(view, 'Compact');
   await move(view, 'Move Latest workout up');
   await hideSummary(view);
   await act(async () => button(view, 'Save layout').props.onPress());
@@ -205,6 +208,7 @@ it('edits transactionally, cancels without writes, then saves and restores order
   await act(async () => view.unmount());
   view = await render();
   expect(ids(view)).toEqual(['week', 'primary', 'latest', 'templates']);
+  expect(view.root.findByType(DashboardGrid).props.gap).toBe(spacing.sm);
   await open(view);
   expect(
     view.root
@@ -220,6 +224,7 @@ it('edits transactionally, cancels without writes, then saves and restores order
   await open(view);
   await act(async () => button(view, 'Restore default order').props.onPress());
   await act(async () => button(view, 'Save layout').props.onPress());
+  expect(view.root.findByType(DashboardGrid).props.gap).toBe(spacing.lg);
   expect(ids(view)).toEqual(defaultHomeLayout().widgets.map((w) => w.id));
   await act(async () => view.unmount());
 });

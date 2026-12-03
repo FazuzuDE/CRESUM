@@ -674,6 +674,10 @@ and user's saved ordering. Provide reset and safe migration of preferences.
 Test long-press/reorder, hidden modules, narrow screens, large text, RTL,
 offline persistence and existing installations. No second layout repository.
 
+The layout editor previews regular or compact spacing between its widget rows.
+Save applies the density to Home and stores it with the existing layout.
+Older layouts open at regular density. Reset restores the default layout and density.
+
 ### P1 — Immediate personal record feedback
 
 Extend P1.3 and the existing shared estimated-1RM projection. Compare an
