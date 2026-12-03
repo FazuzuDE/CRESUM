@@ -1,4 +1,5 @@
 export default {
+  'workout.personalRecord': 'Rekor pribadi baru',
   'workout.remainingEstimate': 'Tersisa sekitar {{range}} mnt',
   'workout.remainingUnknown': 'Data belum cukup untuk memperkirakan waktu',
   'workout.addDrop': 'Tambah penurunan beban',

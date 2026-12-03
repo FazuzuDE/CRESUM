@@ -1,4 +1,5 @@
 export default {
+  'workout.personalRecord': '새 개인 최고 기록',
   'workout.remainingEstimate': '약 {{range}}분 남음',
   'workout.remainingUnknown': '시간을 추정하기에 데이터가 부족합니다',
   'workout.addDrop': '중량 감소 단계 추가',

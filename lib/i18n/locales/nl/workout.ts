@@ -1,4 +1,5 @@
 export default {
+  'workout.personalRecord': 'Nieuw persoonlijk record',
   'workout.remainingEstimate': 'Nog ongeveer {{range}} min',
   'workout.remainingUnknown': 'Te weinig gegevens voor een tijdschatting',
   'workout.addDrop': 'Gewichtsverlaging toevoegen',

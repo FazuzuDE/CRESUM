@@ -1,4 +1,5 @@
 export default {
+  'workout.personalRecord': 'புதிய தனிப்பட்ட சாதனை',
   'workout.remainingEstimate': 'இன்னும் சுமார் {{range}} நிமிடங்கள்',
   'workout.remainingUnknown': 'நேரத்தை மதிப்பிட போதிய தரவு இல்லை',
   'workout.addDrop': 'எடைக் குறைப்பைச் சேர்க்கவும்',

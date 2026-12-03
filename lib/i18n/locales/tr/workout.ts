@@ -1,4 +1,5 @@
 export default {
+  'workout.personalRecord': 'Yeni kişisel rekor',
   'workout.remainingEstimate': 'Yaklaşık {{range}} dk kaldı',
   'workout.remainingUnknown': 'Süre tahmini için yeterli veri yok',
   'workout.addDrop': 'Ağırlık düşüşü ekle',

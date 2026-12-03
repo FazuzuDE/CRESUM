@@ -1,4 +1,5 @@
 export default {
+  'workout.personalRecord': 'رقم شخصي جديد',
   'workout.remainingEstimate': 'متبقٍ نحو {{range}} د',
   'workout.remainingUnknown': 'البيانات غير كافية لتقدير الوقت',
   'workout.addDrop': 'أضف خفضًا للوزن',

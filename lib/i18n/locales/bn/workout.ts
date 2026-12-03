@@ -1,4 +1,5 @@
 export default {
+  'workout.personalRecord': 'নতুন ব্যক্তিগত রেকর্ড',
   'workout.remainingEstimate': 'প্রায় {{range}} মিনিট বাকি',
   'workout.remainingUnknown': 'সময় অনুমান করার জন্য যথেষ্ট তথ্য নেই',
   'workout.addDrop': 'ওজন কমানোর ধাপ যোগ করুন',

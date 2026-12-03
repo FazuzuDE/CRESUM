@@ -1,4 +1,6 @@
 import { gymSetting } from '@/lib/gym-profiles';
+import { PersonalRecordBanner } from './PersonalRecordBanner';
+import type { PersonalRecordNotice } from '@/lib/personal-record';
 import type { SetWriteMarker } from '@/lib/workout-store';
 import { CardioCountdown } from './CardioCountdown';
 import { cardioExerciseIds, isCardioExerciseId } from '@/lib/cardio-timer';
@@ -125,6 +127,7 @@ export function Workout({
   update,
   recordSet,
   pendingSet,
+  personalRecord,
   exerciseRestSeconds,
   saveExerciseRest,
   enableRestNotifications,
@@ -149,6 +152,7 @@ export function Workout({
     marker: SetWriteMarker,
   ) => Promise<boolean>;
   pendingSet?: SetWriteMarker | null;
+  personalRecord?: PersonalRecordNotice | null;
   exerciseRestSeconds?: Readonly<Record<string, number>>;
   saveExerciseRest?: SaveExerciseRest;
   enableRestNotifications?: () => void;
@@ -499,6 +503,7 @@ export function Workout({
       if (recordSet) {
         void recordSet(transform, {
           id: set.id,
+          exerciseId: session.exercises[child].id,
           index: setNumberInGroup(session, child, setIndex),
         }).then((recorded) => {
           if (recorded) notify();
@@ -1538,6 +1543,22 @@ export function Workout({
             setEditing(null);
             setInputError(null);
           }}
+        />
+      ) : null}
+      {personalRecord?.sessionId === session.id &&
+      session.exercises.some(
+        (item) =>
+          item.id === personalRecord.exerciseId &&
+          item.sets.some(
+            (set) => set.id === personalRecord.setId && isSetComplete(set),
+          ),
+      ) ? (
+        <PersonalRecordBanner
+          key={JSON.stringify([
+            personalRecord.exerciseId,
+            personalRecord.setId,
+          ])}
+          record={personalRecord}
         />
       ) : null}
     </KeyboardAvoidingView>

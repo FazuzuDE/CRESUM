@@ -1,4 +1,5 @@
 export default {
+  'workout.personalRecord': 'नवीन वैयक्तिक विक्रम',
   'workout.remainingEstimate': 'अंदाजे {{range}} मिनिटे बाकी',
   'workout.remainingUnknown': 'वेळेचा अंदाज लावण्यासाठी पुरेशी माहिती नाही',
   'workout.addDrop': 'वजन कमी करण्याचा टप्पा जोडा',

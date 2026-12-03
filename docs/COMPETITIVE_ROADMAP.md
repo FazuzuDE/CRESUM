@@ -689,6 +689,14 @@ not on draft edits; no duplicate alerts after retry, restart, import or sync.
 Define first-record, ties, undo and warm-up eligibility. Preserve current
 set/rest flow and accessibility; visual design needs focused review.
 
+The live notification celebrates strict improvements over a prior comparable
+set in completed History or the active workout. Weight and estimated 1RM
+compare positive loads. Repetitions compare the same load, including bodyweight.
+Assisted machine variants compare repetitions at the same assistance.
+The first comparable entry establishes the baseline. Ties, warm-ups, paired-side
+sets, drop sets and cardio do not trigger this notification. Undo clears the
+notice. Re-completing the same set during the active app session does not repeat it.
+
 ### P2 — Strava interoperability
 
 Feasibility after Core gates. Verify current official API scopes, partner
