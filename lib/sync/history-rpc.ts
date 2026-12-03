@@ -126,6 +126,16 @@ export class HistoryRpc {
   private async historyProtocol(
     payload: CloudHistoryWorkout | null = null,
   ): Promise<keyof typeof historyEndpoints> {
+    if (
+      payload?.exercises.some(({ sets }) =>
+        sets.some(
+          (set) =>
+            set.drop_segments !== undefined ||
+            set.performed_to_failure !== undefined,
+        ),
+      )
+    )
+      throw new HistoryProtocolError('unsupported');
     let capabilities: unknown;
     try {
       capabilities = await this.call('get_equipment_group_capabilities', {});

@@ -1,4 +1,5 @@
-import type { SetType } from './workout-model';
+import type { DropSetSegment, SetType } from './workout-model';
+import { readDropSet, readSetNumbers } from './workout-set-extensions';
 
 type VolumeSession = {
   exercises: {
@@ -9,6 +10,7 @@ type VolumeSession = {
       completedAt?: number;
       done?: boolean;
       type?: SetType;
+      dropSegments?: DropSetSegment[];
     }[];
   }[];
 };
@@ -40,45 +42,24 @@ export type CompletedSetMetrics = {
   otherSideReps?: number;
 };
 
-const decimalWeight = /^\d+(\.\d+)?$/;
-const wholeRepetitions = /^\d+$/;
-
 export const completedSetMetrics = (
   set: AnalyticsSet,
 ): CompletedSetMetrics | undefined => {
   if (typeof set.completedAt !== 'number' && set.done !== true) return;
 
-  const normalizedWeight = set.weight.replace(',', '.').trim();
-  const normalizedReps = set.reps.trim();
-  if (
-    !decimalWeight.test(normalizedWeight) ||
-    !wholeRepetitions.test(normalizedReps)
-  )
-    return;
-
-  const weight = Number(normalizedWeight);
-  const reps = Number(normalizedReps);
-  if (
-    !Number.isFinite(weight) ||
-    weight < 0 ||
-    !Number.isFinite(reps) ||
-    !Number.isInteger(reps) ||
-    reps <= 0
-  )
-    return;
-
-  const otherSideReps =
-    set.otherSideReps === undefined ? undefined : Number(set.otherSideReps);
-  if (
-    set.otherSideReps !== undefined &&
-    (!wholeRepetitions.test(set.otherSideReps.trim()) ||
-      !Number.isSafeInteger(otherSideReps) ||
-      otherSideReps! <= 0)
-  )
-    return;
-  const setVolume = weight * (reps + (otherSideReps ?? 0));
+  const numbers = readSetNumbers(set);
+  if (!numbers) return;
+  const { weight, reps, otherSideReps } = numbers;
+  const setVolume =
+    set.dropSegments === undefined
+      ? weight * (reps + (otherSideReps ?? 0))
+      : readDropSet(set.dropSegments, numbers, set.type)?.volume;
   const estimatedOneRepMax = epley(weight, reps);
-  if (!Number.isFinite(setVolume) || !Number.isFinite(estimatedOneRepMax))
+  if (
+    setVolume === undefined ||
+    !Number.isFinite(setVolume) ||
+    !Number.isFinite(estimatedOneRepMax)
+  )
     return;
 
   return {

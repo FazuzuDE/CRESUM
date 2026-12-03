@@ -19,7 +19,11 @@ import {
   validRestSeconds,
 } from './planned-exercise';
 import { validGroupSequence } from './exercise-groups';
-import { canonicalExerciseId } from './exercise-library';
+import { canonicalExerciseId, findExercise } from './exercise-library';
+import {
+  readSetExtensions,
+  withWorkoutSetSchema,
+} from './workout-set-extensions';
 import { isCardioTimer } from './cardio-timer';
 import { isGymProfile, isGymProfiles } from './gym-profiles';
 import { validWorkoutSupersets } from './workout-supersets';
@@ -214,6 +218,10 @@ function session(
     )
       return invalid();
     const { alternativeTo, originalPrescription, cardio } = exercise;
+    const libraryId = string(exercise.libraryId)
+      ? exercise.libraryId
+      : exercise.id.split('-')[0];
+    const catalogExercise = findExercise(libraryId);
     if (
       alternativeTo !== undefined &&
       (!string(alternativeTo) ||
@@ -252,9 +260,7 @@ function session(
     return {
       id: exercise.id,
       ...(cardio === undefined ? {} : { cardio: { ...cardio } }),
-      libraryId: string(exercise.libraryId)
-        ? exercise.libraryId
-        : exercise.id.split('-')[0],
+      libraryId,
       name: exercise.name,
       muscle: exercise.muscle,
       ...(alternativeTo === undefined ? {} : { alternativeTo }),
@@ -301,8 +307,15 @@ function session(
             : set.done !== undefined)
         )
           return invalid();
+        const extension = readSetExtensions(
+          set,
+          catalogExercise,
+          Boolean(cardio),
+        );
+        if (!extension) return invalid();
         return {
           id: set.id,
+          ...extension,
           ...(set.plannedRestAfterSeconds === undefined
             ? {}
             : { plannedRestAfterSeconds: set.plannedRestAfterSeconds }),
@@ -424,7 +437,7 @@ export const emptyWorkoutState = (): WorkoutState => ({
 function normalize(value: unknown, legacy = false): WorkoutState {
   if (
     !object(value) ||
-    value.schemaVersion !== 1 ||
+    (value.schemaVersion !== 1 && value.schemaVersion !== 2) ||
     (value.programInstallations !== undefined &&
       (!Array.isArray(value.programInstallations) ||
         !value.programInstallations.every(string))) ||
@@ -466,8 +479,8 @@ function normalize(value: unknown, legacy = false): WorkoutState {
   if (!legacy && active && historyIds.has(active.id)) return invalid();
   // A duplicated active/history session can only be recovered while importing
   // the pre-v1 multi-key format, where an interrupted finish was non-atomic.
-  return {
-    schemaVersion: 1,
+  const state: WorkoutState = {
+    schemaVersion: value.schemaVersion,
     ...(gyms === undefined ? {} : { gyms }),
     ...(deloadWeeks === undefined ? {} : { deloadWeeks }),
     ...(value.programInstallations === undefined
@@ -484,6 +497,8 @@ function normalize(value: unknown, legacy = false): WorkoutState {
     activeWorkout: active && !historyIds.has(active.id) ? active : null,
     templates: value.templates.map(template),
   };
+  if (withWorkoutSetSchema(state) !== state) return invalid();
+  return state;
 }
 
 export class WorkoutRepository {
@@ -518,7 +533,7 @@ export class WorkoutRepository {
   }
 
   save(state: WorkoutState): Promise<void> {
-    const payload = JSON.stringify(state);
+    const payload = JSON.stringify(withWorkoutSetSchema(state));
     const write = this.pending
       .catch(() => {})
       .then(async () => {
@@ -532,7 +547,7 @@ export class WorkoutRepository {
   saveVerified(
     state: WorkoutState,
   ): Promise<{ saved: boolean; data: WorkoutState | null }> {
-    const payload = JSON.stringify(state);
+    const payload = JSON.stringify(withWorkoutSetSchema(state));
     const write = this.pending
       .catch(() => {})
       .then(async () => {

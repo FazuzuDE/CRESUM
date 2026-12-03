@@ -1,4 +1,5 @@
 import type { WorkoutSession } from '../workout-model';
+import { workoutHasSetExtensions } from '../workout-set-extensions';
 import type { WorkoutStore } from '../workout-store';
 import {
   HistoryProtocolError,
@@ -519,7 +520,11 @@ export class HistoryCoordinator {
       if (!intent || !this.current(c)) return;
       if (intent.state === 'blocked') {
         if (!manual) {
-          if (intent.error !== 'unsupported') continue;
+          if (
+            intent.error !== 'unsupported' ||
+            workoutHasSetExtensions(workout)
+          )
+            continue;
           if (workout.startTimeContext || workout.finishTimeContext) {
             timeContextSupport ??=
               c.api.supportsTimeContext?.() ?? Promise.resolve(false);

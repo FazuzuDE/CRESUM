@@ -11,7 +11,10 @@ import {
   WorkoutSet,
   WorkoutTemplate,
   type SetType,
+  type WorkoutSetEntry,
+  type WorkoutSetExtensions,
 } from './workout-model';
+import { readSetExtensions, readSetNumbers } from './workout-set-extensions';
 import { canonicalExerciseId, findExercise } from './exercise-library';
 import {
   cardioElapsed,
@@ -183,38 +186,40 @@ export const updateSet = (
   session: WorkoutSession,
   exerciseIndex: number,
   setIndex: number,
-  values: Partial<Pick<WorkoutSet, 'weight' | 'reps' | 'otherSideReps'>>,
+  values: Partial<WorkoutSetEntry & WorkoutSetExtensions>,
   markEntered = true,
 ): WorkoutSession => {
   const next = clone(session);
-  if (isSetComplete(next.exercises[exerciseIndex].sets[setIndex]))
-    return session;
-  Object.assign(
-    next.exercises[exerciseIndex].sets[setIndex],
-    values,
-    markEntered ? { entered: true } : {},
+  const exercise = next.exercises[exerciseIndex];
+  const set = exercise.sets[setIndex];
+  if (isSetComplete(set)) return session;
+  Object.assign(set, values, markEntered ? { entered: true } : {});
+  const extension = readSetExtensions(
+    set,
+    findExercise(exercise.libraryId),
+    Boolean(exercise.cardio),
   );
+  if (!extension)
+    throw new AppError('invalid_set_values', 'Invalid set values.');
+  Object.assign(set, extension);
   return next;
 };
 
-export const setInputIsValid = (set: WorkoutSet): boolean => {
-  const normalizedWeight = set.weight.replace(',', '.').trim();
-  const weight = Number(normalizedWeight);
-  const reps = Number(set.reps.trim());
-  return (
-    normalizedWeight.length > 0 &&
-    /^\d+(\.\d+)?$/.test(normalizedWeight) &&
-    /^\d+$/.test(set.reps.trim()) &&
-    Number.isFinite(weight) &&
-    weight >= 0 &&
-    Number.isInteger(reps) &&
-    reps > 0 &&
-    (set.otherSideReps === undefined ||
-      (/^\d+$/.test(set.otherSideReps.trim()) &&
-        Number.isSafeInteger(Number(set.otherSideReps)) &&
-        Number(set.otherSideReps) > 0))
-  );
-};
+export const setInputIsValid = (set: WorkoutSet): boolean =>
+  readSetNumbers(set) !== undefined;
+
+const setIsValidForExercise = (
+  set: WorkoutSet,
+  exercise: WorkoutExercise,
+): boolean =>
+  setInputIsValid(set) &&
+  (exercise.libraryId !== 'bodyweight-step-up' ||
+    Number(set.weight.replace(',', '.')) === 0) &&
+  readSetExtensions(
+    set,
+    findExercise(exercise.libraryId),
+    Boolean(exercise.cardio),
+  ) !== undefined;
 
 export function setWorkoutSetType(
   session: WorkoutSession,
@@ -229,7 +234,13 @@ export function setWorkoutSetType(
   const s =
     session.exercises[e]?.sets.findIndex((item) => item.id === setId) ?? -1;
   const set = session.exercises[e]?.sets[s];
-  if (!set || isSetComplete(set) || set.type === type) return session;
+  if (
+    !set ||
+    isSetComplete(set) ||
+    set.type === type ||
+    (set.dropSegments && type !== 'working')
+  )
+    return session;
   const next = clone(session);
   if (type === undefined) delete next.exercises[e].sets[s].type;
   else next.exercises[e].sets[s].type = type;
@@ -282,11 +293,7 @@ export const toggleSet = (
     return { session: next, startedRest: false, advancedExercise: false };
   }
 
-  if (
-    !setInputIsValid(set) ||
-    (next.exercises[exerciseIndex].libraryId === 'bodyweight-step-up' &&
-      Number(set.weight.replace(',', '.')) !== 0)
-  ) {
+  if (!setIsValidForExercise(set, next.exercises[exerciseIndex])) {
     throw new AppError(
       'invalid_set_values',
       'Enter a valid weight and a whole number of reps.',
@@ -438,11 +445,7 @@ export function removeWorkoutExercises(
     const sets = exercise.sets.flatMap((set) => {
       if (isSetComplete(set)) return [set];
       if (!set.entered) return [];
-      if (
-        !setInputIsValid(set) ||
-        (exercise.libraryId === 'bodyweight-step-up' &&
-          Number(set.weight.replace(',', '.')) !== 0)
-      )
+      if (!setIsValidForExercise(set, exercise))
         throw new AppError('invalid_set_values', 'Invalid set values.');
       return [
         {

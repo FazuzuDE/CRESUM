@@ -106,7 +106,8 @@ export async function parseLocalBackup(text: string): Promise<PreparedBackup> {
       envelope.format !== 'cresum-local-backup' ||
       (envelope.version !== 1 &&
         envelope.version !== 2 &&
-        envelope.version !== 3) ||
+        envelope.version !== 3 &&
+        envelope.version !== 4) ||
       typeof envelope.createdAt !== 'number' ||
       !Number.isFinite(envelope.createdAt) ||
       envelope.createdAt < 0 ||
@@ -115,9 +116,12 @@ export async function parseLocalBackup(text: string): Promise<PreparedBackup> {
     )
       throw invalid();
     const data = envelope.data;
+    const hasCardio = Object.hasOwn(data, 'cardio');
     if (
       Object.keys(data).length !==
-        Object.keys(documents).length + (envelope.version === 3 ? 1 : 0) ||
+        Object.keys(documents).length + (hasCardio ? 1 : 0) ||
+      (envelope.version < 3 && hasCardio) ||
+      (envelope.version === 3 && !hasCardio) ||
       !object(data.workouts)
     )
       throw invalid();
@@ -132,11 +136,13 @@ export async function parseLocalBackup(text: string): Promise<PreparedBackup> {
         throw invalid();
       values[key] = data[name] === null ? null : JSON.stringify(data[name]);
     }
-    if (envelope.version === 3) {
+    if (hasCardio) {
       if (!object(data.cardio)) throw invalid();
       values[CARDIO_TIMERS_KEY] = JSON.stringify(data.cardio);
     }
     const { workouts, measurements } = await validate(values);
+    if ((envelope.version === 4) !== (workouts.schemaVersion === 2))
+      throw invalid();
     return {
       text,
       values,
@@ -177,16 +183,21 @@ export async function createLocalBackup(
   if (cardio.size) data.cardio = Object.fromEntries(cardio);
   const text = JSON.stringify({
     format: 'cresum-local-backup',
-    version: cardio.size
-      ? 3
-      : workouts.templates.some((t) =>
-            t.plannedExercises?.some((e) => e.exerciseGroup || e.plannedSets),
-          ) ||
-          [workouts.activeWorkout, ...workouts.history].some((w) =>
-            w?.exercises.some((e) => e.exerciseGroup),
-          )
-        ? 2
-        : 1,
+    version:
+      workouts.schemaVersion === 2
+        ? 4
+        : cardio.size
+          ? 3
+          : workouts.templates.some((t) =>
+                t.plannedExercises?.some(
+                  (e) => e.exerciseGroup || e.plannedSets,
+                ),
+              ) ||
+              [workouts.activeWorkout, ...workouts.history].some((w) =>
+                w?.exercises.some((e) => e.exerciseGroup),
+              )
+            ? 2
+            : 1,
     createdAt: now,
     data,
   });

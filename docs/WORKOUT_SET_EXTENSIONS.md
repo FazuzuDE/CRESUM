@@ -5,6 +5,12 @@ performed-to-failure marker to repetition-based exercises. This document
 specifies the first implementation. Existing warm-up and working set types,
 the set editor, supersets and workout history provide the integration points.
 
+The Core implementation now covers the set write, validation, volume,
+recovery and backup. Extended sets use workout document schema 2 and backup
+envelope 4. History sync retains these workouts locally and marks them
+unsupported on the current protocol. The editor, History presentation and
+compatible cloud protocol are subsequent deliveries.
+
 Reuse [the workout engine](../lib/workout-engine.ts),
 [the durable set write](../lib/workout-store.ts),
 [the workout reader](../lib/workout-repository.ts) and
@@ -95,12 +101,13 @@ workout recap, Home and Progress to keep those totals consistent.
   when extensions are first persisted and carry it through updates and active
   workout recovery. A pre-extension build must reject such a document before
   any overwrite. The new reader opens schema 1 without adding extensions.
+  Use the same storage key so the pre-extension reader rejects schema 2.
 - Use a new backup envelope when extensions are present. Keep the existing
   versions readable and preserve the current cardio and Core whitelist.
   Verify full restore and additive History import with the same validator.
   An older build must reject the new envelope before restoring. Existing
   duplicate-ID behavior in additive import continues to apply to the entire
-  workout.
+  workout. Envelope 4 also preserves any saved cardio timers.
 - History v4 carries workout time context, set types and exercise groups.
   Add explicit capability negotiation for set extensions before sending them.
   Carry the optional fields through publish, pull, get, conflict resolution
