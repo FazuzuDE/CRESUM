@@ -5,11 +5,14 @@ import { normalizeDecimalInput, normalizeInputDigits } from './i18n/format';
 import { exerciseIdsMatch, setInputIsValid, updateSet } from './workout-engine';
 import {
   isSetComplete,
+  type SetType,
   type WorkoutExercise,
   type WorkoutSession,
   type WorkoutSet,
+  type WorkoutSetExtensions,
 } from './workout-model';
 export type SetValues = Pick<WorkoutSet, 'weight' | 'reps' | 'otherSideReps'>;
+export type SetEntryDetails = WorkoutSetExtensions & { type?: SetType };
 export function entryStep(id: string, unit: 'kg' | 'lb' = 'kg'): number {
   const equipment = findExercise(id)?.equipment ?? [];
   if (equipment.includes('barbell')) return unit === 'lb' ? 5 : 2.5;
@@ -126,6 +129,7 @@ export function saveSetEntry(
   setId: string,
   values: SetValues,
   markEntered: boolean | 'always' = true,
+  details?: SetEntryDetails,
 ): WorkoutSession {
   if (session.id !== sessionId || session.finishedAt !== undefined)
     return session;
@@ -146,13 +150,27 @@ export function saveSetEntry(
     );
   const saved = normalizedEntry(original);
   if (
+    !details &&
     saved.weight === draft.weight &&
     saved.reps === draft.reps &&
     saved.otherSideReps === draft.otherSideReps &&
     (markEntered !== 'always' || original.entered)
   )
     return session;
-  return updateSet(session, e, s, draft, Boolean(markEntered));
+  return updateSet(
+    session,
+    e,
+    s,
+    details
+      ? {
+          ...draft,
+          type: details.type,
+          dropSegments: details.dropSegments,
+          performedToFailure: details.performedToFailure,
+        }
+      : draft,
+    Boolean(markEntered),
+  );
 }
 export function applySetEntry(
   session: WorkoutSession,

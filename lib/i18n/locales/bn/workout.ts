@@ -1,4 +1,9 @@
 export default {
+  'workout.addDrop': 'ওজন কমানোর ধাপ যোগ করুন',
+  'workout.dropStage': 'ধাপ {{index}}',
+  'workout.removeDrop': 'ধাপ {{index}} সরান',
+  'workout.invalidDrop': 'প্রতি ধাপে ওজন কমান এবং পুনরাবৃত্তির পূর্ণসংখ্যা লিখুন।',
+  'workout.toFailure': 'পেশি আর চালাতে না পারা পর্যন্ত',
   'workout.hiit': 'HIIT ওয়ার্কআউট',
   'workout.hiitWork': 'কাজ',
   'workout.hiitRest': 'বিশ্রাম',

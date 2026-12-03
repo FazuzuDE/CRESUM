@@ -1,4 +1,9 @@
 export default {
+  'workout.addDrop': '重量を下げる段階を追加',
+  'workout.dropStage': '減量 {{index}}',
+  'workout.removeDrop': '減量 {{index}} を削除',
+  'workout.invalidDrop': '各段階で重量を下げ、回数を整数で入力してください。',
+  'workout.toFailure': '限界まで',
   'workout.hiit': 'HIITインターバル',
   'workout.hiitWork': '運動',
   'workout.hiitRest': '休憩',

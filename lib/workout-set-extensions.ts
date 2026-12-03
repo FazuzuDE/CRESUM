@@ -60,7 +60,7 @@ export function readSetNumbers(value: unknown): SetNumbers | undefined {
   return entry && setNumbers(entry);
 }
 
-const maxDropSegments = 5;
+export const maxDropSegments = 5;
 
 export function readDropSet(
   value: unknown,

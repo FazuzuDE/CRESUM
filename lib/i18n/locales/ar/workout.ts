@@ -1,4 +1,9 @@
 export default {
+  'workout.addDrop': 'أضف خفضًا للوزن',
+  'workout.dropStage': 'الخفض {{index}}',
+  'workout.removeDrop': 'أزل الخفض {{index}}',
+  'workout.invalidDrop': 'خفّض الوزن في كل مرحلة وأدخل عددًا صحيحًا للتكرارات.',
+  'workout.toFailure': 'حتى الفشل العضلي',
   'workout.hiit': 'تمرين HIIT',
   'workout.hiitWork': 'الجهد',
   'workout.hiitRest': 'الراحة',

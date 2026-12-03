@@ -8,8 +8,10 @@ the set editor, supersets and workout history provide the integration points.
 The Core implementation now covers the set write, validation, volume,
 recovery and backup. Extended sets use workout document schema 2 and backup
 envelope 4. History sync retains these workouts locally and marks them
-unsupported on the current protocol. The editor, History presentation and
-compatible cloud protocol are subsequent deliveries.
+unsupported on the current protocol. The set editor records reductions and the
+failure marker with the same durable completion. History lists reductions under
+the saved set. A compatible cloud protocol and physical-device acceptance remain
+separate deliveries.
 
 Reuse [the workout engine](../lib/workout-engine.ts),
 [the durable set write](../lib/workout-store.ts),
@@ -32,6 +34,8 @@ and keep the failure marker visible when present. Completed history shows
 actual values in the current display units. Localization, screen-reader
 labels, compact-width layout and right-to-left order follow the set editor's
 existing conventions.
+The starting effort keeps the existing Wheel and Keypad options. The reduction
+rows use numeric input and the same weight unit and per-side rules.
 
 Drop logging is available for a working set on a repetition-based exercise.
 Every reduction must have a finite, nonnegative load below the preceding

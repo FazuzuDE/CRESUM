@@ -1,4 +1,10 @@
 export default {
+  'workout.addDrop': 'वजन कमी करण्याचा टप्पा जोडा',
+  'workout.dropStage': 'टप्पा {{index}}',
+  'workout.removeDrop': 'टप्पा {{index}} काढा',
+  'workout.invalidDrop':
+    'प्रत्येक टप्प्यात वजन कमी करा आणि पुनरावृत्तींची पूर्ण संख्या नोंदवा.',
+  'workout.toFailure': 'स्नायू थकेपर्यंत',
   'workout.hiit': 'HIIT अंतराल',
   'workout.hiitWork': 'व्यायाम',
   'workout.hiitRest': 'विश्रांती',

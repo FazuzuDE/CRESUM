@@ -1,4 +1,10 @@
 export default {
+  'workout.addDrop': 'Dodaj redukcję',
+  'workout.dropStage': 'Redukcja {{index}}',
+  'workout.removeDrop': 'Usuń redukcję {{index}}',
+  'workout.invalidDrop':
+    'W każdym etapie zmniejsz ciężar i wpisz całkowitą liczbę powtórzeń.',
+  'workout.toFailure': 'Do upadku mięśniowego',
   'workout.hiit': 'Interwały HIIT',
   'workout.hiitWork': 'Wysiłek',
   'workout.hiitRest': 'Odpoczynek',

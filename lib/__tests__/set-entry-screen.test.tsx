@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Modal, TextInput } from 'react-native';
+import { Modal, Switch, TextInput } from 'react-native';
 import { SetEntrySheet } from '../../components/SetEntrySheet';
 import { AppPicker } from '../../components/AppPicker';
 import { AppButton } from '../../components/AppButton';
@@ -51,6 +51,62 @@ function render(extra = {}) {
   });
   return v;
 }
+it('records a drop and the failure marker together when saving the workout editor', () => {
+  const seed = startWorkout(
+    { id: 'bench', name: 'Bench', exerciseIds: ['barbell-bench-press'] },
+    exerciseLibrary,
+  );
+  Object.assign(seed.exercises[0].sets[0], {
+    type: 'working',
+    weight: '60',
+    reps: '8',
+  });
+  function Harness() {
+    const [session, update] = useState(seed);
+    return (
+      <Workout
+        session={session}
+        history={[]}
+        update={update}
+        finish={() => {}}
+        busy={false}
+      />
+    );
+  }
+  let view: any;
+  act(() => {
+    view = create(<Harness />);
+  });
+  const addDrop = () =>
+    view.root
+      .findAllByType(AppButton)
+      .find((node: any) => node.props.title === 'Add drop');
+  try {
+    act(() => button(view, 'Edit set 1 weight').props.onPress());
+    act(() => addDrop().props.onPress());
+    expect(save(view).props.disabled).toBe(true);
+    const sheet = view.root.findByType(SetEntrySheet);
+    const inputs = sheet.findAllByType(TextInput);
+    act(() => {
+      inputs.at(-2).props.onChangeText('45');
+      inputs.at(-1).props.onChangeText('6');
+      sheet.findByType(Switch).props.onValueChange(true);
+    });
+    expect(save(view).props.disabled).toBe(false);
+    act(() => save(view).props.onPress());
+    const { session } = view.root.findByType(Workout).props;
+    expect(session.exercises[0].sets[0]).toMatchObject({
+      type: 'working',
+      completedAt: expect.any(Number),
+      performedToFailure: true,
+      dropSegments: [{ id: expect.any(String), weight: '45', reps: '6' }],
+    });
+    expect(session.exercises[0].sets[1].completedAt).toBeUndefined();
+  } finally {
+    act(() => view.unmount());
+  }
+});
+
 it('creates an ordered superset in Workout and advances without logging the next exercise', () => {
   const seed = startWorkout(
     {

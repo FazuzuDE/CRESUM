@@ -1,4 +1,10 @@
 export default {
+  'workout.addDrop': 'Lisää painonpudotus',
+  'workout.dropStage': 'Pudotus {{index}}',
+  'workout.removeDrop': 'Poista pudotus {{index}}',
+  'workout.invalidDrop':
+    'Pienennä painoa joka vaiheessa ja syötä toistot kokonaislukuna.',
+  'workout.toFailure': 'Lihasuupumukseen asti',
   'workout.hiit': 'HIIT-intervallit',
   'workout.hiitWork': 'Työ',
   'workout.hiitRest': 'Lepo',

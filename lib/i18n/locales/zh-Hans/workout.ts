@@ -1,4 +1,9 @@
 export default {
+  'workout.addDrop': '添加降重',
+  'workout.dropStage': '降重 {{index}}',
+  'workout.removeDrop': '移除降重 {{index}}',
+  'workout.invalidDrop': '每个阶段都要降低重量并输入整数次数。',
+  'workout.toFailure': '做到力竭',
   'workout.hiit': 'HIIT 间歇训练',
   'workout.hiitWork': '运动',
   'workout.hiitRest': '休息',

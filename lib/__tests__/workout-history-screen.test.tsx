@@ -66,6 +66,25 @@ const summary = (view: ReturnType<typeof create>, name: string) =>
     );
 
 describe('WorkoutHistory', () => {
+  it('shows saved drop stages and the failure marker under a single completed set', () => {
+    const workout = completed();
+    Object.assign(workout.exercises[0].sets[0], {
+      type: 'working',
+      dropSegments: [{ id: 'drop-1', weight: '35', reps: '7' }],
+      performedToFailure: true,
+    });
+    const view = render(
+      <WorkoutHistory history={[workout]} initialWorkoutId={workout.id} />,
+    );
+    const detail = serialized(view);
+    expect(detail).toContain('Drop 1');
+    expect(detail).toContain('35 kg × 7');
+    expect(detail).toContain('To failure');
+    expect(detail).toContain('1 completed set');
+    expect(detail).toContain('745 kg');
+    act(() => view.unmount());
+  });
+
   it('corrects and clears a rating on the selected completed workout', async () => {
     const workout = completed({ effort: 5 });
     const update = jest.fn(async () => true);

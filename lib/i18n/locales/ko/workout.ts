@@ -1,4 +1,10 @@
 export default {
+  'workout.addDrop': '중량 감소 단계 추가',
+  'workout.dropStage': '감소 단계 {{index}}',
+  'workout.removeDrop': '감소 단계 {{index}} 삭제',
+  'workout.invalidDrop':
+    '각 단계에서 중량을 낮추고 반복 횟수를 정수로 입력하세요.',
+  'workout.toFailure': '근육이 한계에 이를 때까지',
   'workout.hiit': 'HIIT 인터벌',
   'workout.hiitWork': '운동',
   'workout.hiitRest': '휴식',

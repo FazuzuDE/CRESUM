@@ -14,6 +14,7 @@ import {
   Platform,
   Pressable,
   ScrollView,
+  Switch,
   View,
   useWindowDimensions,
 } from 'react-native';
@@ -35,7 +36,18 @@ import {
   weightOptions,
   type SetValues,
 } from '@/lib/set-entry';
-import type { SetType, WorkoutSet } from '@/lib/workout-model';
+import type {
+  DropSetSegment,
+  SetType,
+  WorkoutSet,
+  WorkoutSetExtensions,
+} from '@/lib/workout-model';
+import { findExercise } from '@/lib/exercise-library';
+import { createWorkoutSnapshotId } from '@/lib/workout-snapshot-id';
+import {
+  maxDropSegments,
+  readSetExtensions,
+} from '@/lib/workout-set-extensions';
 import { radius, spacing, typography } from '@/lib/theme';
 
 /** Mounted per snapshot; drafts never reach storage before Save. */
@@ -56,7 +68,11 @@ export function SetEntrySheet({
   previous?: WorkoutSet;
   busy?: boolean;
   onCancel: () => void;
-  onSave: (values: SetValues, type?: SetType) => void;
+  onSave: (
+    values: SetValues,
+    type?: SetType,
+    extensions?: WorkoutSetExtensions,
+  ) => void;
   incomplete?: readonly { id: string; index: number }[];
   onApply?: (ids: readonly string[], values: SetValues) => void;
 }) {
@@ -75,6 +91,13 @@ export function SetEntrySheet({
       ? {}
       : { otherSideReps: set.otherSideReps }),
   }));
+  const [drops, setDrops] = useState(() =>
+    (set.dropSegments ?? []).map((segment) => ({
+      ...segment,
+      weight: displayWeight(segment.weight, unit),
+    })),
+  );
+  const [failure, setFailure] = useState(set.performedToFailure === true);
   const [mode, setMode] = useState<'wheel' | 'keypad'>('wheel');
   const [confirmation, setConfirmation] = useState<{
     sets: typeof incomplete;
@@ -83,18 +106,49 @@ export function SetEntrySheet({
   }>();
   const [error, setError] = useState(false);
   const step = entryStep(libraryId, unit);
-  const canonical = (draft: SetValues) =>
+  const canonical = (draft: SetValues, originalWeight: string) =>
     normalizedEntry({
       ...draft,
       weight:
         normalizedEntry(draft).weight ===
-        normalizedEntry({ ...draft, weight: displayWeight(sourceWeight, unit) })
-          .weight
-          ? sourceWeight
+        normalizedEntry({
+          ...draft,
+          weight: displayWeight(originalWeight, unit),
+        }).weight
+          ? originalWeight
           : storedWeight(draft.weight, unit),
     });
-  const values = canonical(draft);
+  const values = canonical(draft, sourceWeight);
   const valid = entryIsValid(values, libraryId);
+  const exercise = findExercise(libraryId);
+  const repetitions =
+    (exercise?.measurement ?? 'repetitions') === 'repetitions';
+  const originallyExtended = !!(set.dropSegments || set.performedToFailure);
+  const hasExtensions = drops.length > 0 || failure;
+  const extended = originallyExtended || hasExtensions;
+  const extensions: WorkoutSetExtensions = {
+    ...(drops.length
+      ? {
+          dropSegments: drops.map(({ id, ...entry }): DropSetSegment => ({
+            ...canonical(
+              entry,
+              set.dropSegments?.find((segment) => segment.id === id)?.weight ??
+                '',
+            ),
+            id,
+          })),
+        }
+      : {}),
+    ...(failure ? { performedToFailure: true } : {}),
+  };
+  const extensionsValid =
+    !hasExtensions ||
+    readSetExtensions(
+      { ...values, ...extensions, type: setType },
+      exercise,
+      false,
+    ) !== undefined;
+  const canSave = valid && extensionsValid;
   const bilateral = draft.otherSideReps !== undefined;
   const canCopy =
     previous &&
@@ -311,7 +365,7 @@ export function SetEntrySheet({
                   { value: 'working', label: t('workout.setWorking') },
                 ]}
                 value={setType}
-                disabled={locked}
+                disabled={locked || drops.length > 0}
                 onChange={setSetType}
               />
               <SegmentedControl
@@ -457,6 +511,100 @@ export function SetEntrySheet({
                   </View>
                 ))}
               </View>
+              {repetitions ? (
+                <View style={s.extendedFields}>
+                  {drops.map((segment, index) => {
+                    const title = t('workout.dropStage', {
+                      index: formatNumber(locale, index + 1),
+                    });
+                    return (
+                      <View
+                        key={segment.id}
+                        style={s.extendedFields}
+                        accessibilityLabel={title}
+                      >
+                        <Text style={s.previous}>{title}</Text>
+                        <View style={s.inputs}>
+                          {keys.map((key, field) => (
+                            <View key={key} style={s.dropField}>
+                              <Text style={s.previous}>{labels[field]}</Text>
+                              <TextInput
+                                accessibilityLabel={
+                                  title + ' · ' + labels[field]
+                                }
+                                editable={!locked}
+                                keyboardType={
+                                  key === 'weight'
+                                    ? 'decimal-pad'
+                                    : 'number-pad'
+                                }
+                                onChangeText={(value) =>
+                                  setDrops((previous) =>
+                                    previous.map((item) =>
+                                      item.id === segment.id
+                                        ? { ...item, [key]: value }
+                                        : item,
+                                    ),
+                                  )
+                                }
+                                style={[s.input, s.dropInput]}
+                                value={segment[key]}
+                              />
+                            </View>
+                          ))}
+                        </View>
+                        <AppButton
+                          title={t('workout.removeDrop', {
+                            index: formatNumber(locale, index + 1),
+                          })}
+                          secondary
+                          disabled={locked}
+                          onPress={() =>
+                            setDrops((previous) =>
+                              previous.filter(({ id }) => id !== segment.id),
+                            )
+                          }
+                        />
+                      </View>
+                    );
+                  })}
+                  {setType === 'working' &&
+                  Number(values.weight) > 0 &&
+                  drops.length < maxDropSegments ? (
+                    <AppButton
+                      title={t('workout.addDrop')}
+                      secondary
+                      disabled={locked}
+                      onPress={() => {
+                        const id = createWorkoutSnapshotId();
+                        setDrops((previous) => [
+                          ...previous,
+                          {
+                            id,
+                            weight: '',
+                            reps: '',
+                            ...(bilateral ? { otherSideReps: '' } : {}),
+                          },
+                        ]);
+                      }}
+                    />
+                  ) : null}
+                  {drops.length > 0 && valid && !extensionsValid ? (
+                    <Text accessibilityRole="alert" style={s.error}>
+                      {t('workout.invalidDrop')}
+                    </Text>
+                  ) : null}
+                  <View style={s.failureRow}>
+                    <Text style={s.previous}>{t('workout.toFailure')}</Text>
+                    <Switch
+                      accessibilityLabel={t('workout.toFailure')}
+                      disabled={locked}
+                      value={failure}
+                      onValueChange={setFailure}
+                    />
+                  </View>
+                </View>
+              ) : null}
               {error || (!valid && keys.every((key) => draft[key]?.trim())) ? (
                 <Text accessibilityRole="alert" style={s.error}>
                   {libraryId === 'bodyweight-step-up'
@@ -465,7 +613,7 @@ export function SetEntrySheet({
                 </Text>
               ) : null}
             </ScrollView>
-            {onApply && incomplete.length > 1 ? (
+            {onApply && incomplete.length > 1 && !extended ? (
               <AppButton
                 title={t('entry.applyIncomplete')}
                 secondary
@@ -479,12 +627,20 @@ export function SetEntrySheet({
             <AppButton
               accessibilityLabel={t('entry.saveValues')}
               title={
-                valid ? t('entry.saveSummary', { summary }) : t('entry.saveSet')
+                canSave && !extended
+                  ? t('entry.saveSummary', { summary })
+                  : t('entry.saveSet')
               }
-              disabled={locked || !valid}
+              disabled={locked || !canSave}
               onPress={() => {
-                if (locked || !valid) return;
-                if (setType === 'unclassified') onSave(values);
+                if (locked || !canSave) return;
+                if (extended)
+                  onSave(
+                    values,
+                    setType === 'unclassified' ? undefined : setType,
+                    extensions,
+                  );
+                else if (setType === 'unclassified') onSave(values);
                 else onSave(values, setType);
               }}
             />
@@ -565,4 +721,14 @@ const useStyles = createThemedStyles((colors) => ({
     textAlign: 'center',
   },
   error: { ...typography.footnote, color: colors.danger },
+  extendedFields: { gap: spacing.sm },
+  dropField: { flex: 1, minWidth: 0, gap: spacing.xs },
+  dropInput: { flex: 0 },
+  failureRow: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: spacing.sm,
+    alignItems: 'center',
+    justifyContent: 'space-between',
+  },
 }));

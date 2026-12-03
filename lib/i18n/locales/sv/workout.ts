@@ -1,4 +1,10 @@
 export default {
+  'workout.addDrop': 'Lägg till viktsänkning',
+  'workout.dropStage': 'Sänkning {{index}}',
+  'workout.removeDrop': 'Ta bort sänkning {{index}}',
+  'workout.invalidDrop':
+    'Sänk vikten i varje steg och ange antalet repetitioner som ett heltal.',
+  'workout.toFailure': 'Till muskulär utmattning',
   'workout.hiit': 'HIIT-intervaller',
   'workout.hiitWork': 'Arbete',
   'workout.hiitRest': 'Vila',
