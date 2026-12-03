@@ -1,4 +1,6 @@
 export default {
+  'workout.remainingEstimate': 'अंदाजे {{range}} मिनिटे बाकी',
+  'workout.remainingUnknown': 'वेळेचा अंदाज लावण्यासाठी पुरेशी माहिती नाही',
   'workout.addDrop': 'वजन कमी करण्याचा टप्पा जोडा',
   'workout.dropStage': 'टप्पा {{index}}',
   'workout.removeDrop': 'टप्पा {{index}} काढा',

@@ -1,4 +1,6 @@
 export default {
+  'workout.remainingEstimate': 'Jäljellä noin {{range}} min',
+  'workout.remainingUnknown': 'Ajan arviointiin ei ole riittävästi tietoja',
   'workout.addDrop': 'Lisää painonpudotus',
   'workout.dropStage': 'Pudotus {{index}}',
   'workout.removeDrop': 'Poista pudotus {{index}}',

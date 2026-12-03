@@ -1,4 +1,6 @@
 export default {
+  'workout.remainingEstimate': 'Noch etwa {{range}} Min.',
+  'workout.remainingUnknown': 'Zu wenig Daten für eine Zeitschätzung',
   'workout.addDrop': 'Gewichtsstufe hinzufügen',
   'workout.dropStage': 'Gewichtsstufe {{index}}',
   'workout.removeDrop': 'Gewichtsstufe {{index}} entfernen',

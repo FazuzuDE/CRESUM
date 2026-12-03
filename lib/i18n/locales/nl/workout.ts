@@ -1,4 +1,6 @@
 export default {
+  'workout.remainingEstimate': 'Nog ongeveer {{range}} min',
+  'workout.remainingUnknown': 'Te weinig gegevens voor een tijdschatting',
   'workout.addDrop': 'Gewichtsverlaging toevoegen',
   'workout.dropStage': 'Verlaging {{index}}',
   'workout.removeDrop': 'Verlaging {{index}} verwijderen',

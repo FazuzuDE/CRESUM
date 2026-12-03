@@ -1,4 +1,6 @@
 export default {
+  'workout.remainingEstimate': 'लगभग {{range}} मिनट बाकी',
+  'workout.remainingUnknown': 'समय का अनुमान लगाने के लिए पर्याप्त डेटा नहीं है',
   'workout.addDrop': 'वज़न घटाने का चरण जोड़ें',
   'workout.dropStage': 'घटाव {{index}}',
   'workout.removeDrop': 'घटाव {{index}} हटाएँ',

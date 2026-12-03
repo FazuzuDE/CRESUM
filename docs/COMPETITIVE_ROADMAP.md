@@ -654,6 +654,15 @@ after user edits, pause, skip or substitution; no fabricated measured set
 duration. Test zero remaining work, incomplete history, supersets, HIIT,
 clock changes and mixed activities. No fixed duration defaults approved.
 
+The Workout header shows a rounded minute range when the remaining strength
+work has observations from at least two comparable workouts. The estimate
+uses the recorded start after rest and the next completion as a proxy for
+logging a set. Missing observations show the insufficient-data state.
+The existing timers supply remaining rest and cardio. Comparable exercise
+changes can add the recorded time beyond the programmed rest. Unobserved
+setup, future pauses and interruptions are outside the estimate. The current
+workout is projected offline without writing new timing data.
+
 ### P1 — Home customization and compact mode
 
 Reuse lib/home-layout.ts and its version-1 HomeLayoutRepository, which already

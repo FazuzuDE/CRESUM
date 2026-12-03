@@ -1,4 +1,6 @@
 export default {
+  'workout.remainingEstimate': 'متبقٍ نحو {{range}} د',
+  'workout.remainingUnknown': 'البيانات غير كافية لتقدير الوقت',
   'workout.addDrop': 'أضف خفضًا للوزن',
   'workout.dropStage': 'الخفض {{index}}',
   'workout.removeDrop': 'أزل الخفض {{index}}',

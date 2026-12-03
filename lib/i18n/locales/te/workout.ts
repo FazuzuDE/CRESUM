@@ -1,4 +1,6 @@
 export default {
+  'workout.remainingEstimate': 'ఇంకా సుమారు {{range}} నిమిషాలు',
+  'workout.remainingUnknown': 'సమయం అంచనా వేయడానికి తగినంత సమాచారం లేదు',
   'workout.addDrop': 'బరువు తగ్గింపు దశను జోడించండి',
   'workout.dropStage': 'తగ్గింపు {{index}}',
   'workout.removeDrop': 'తగ్గింపు {{index}} తొలగించండి',

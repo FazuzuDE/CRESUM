@@ -1,4 +1,6 @@
 export default {
+  'workout.remainingEstimate': 'Осталось ≈ {{range}} мин',
+  'workout.remainingUnknown': 'Пока недостаточно данных для прогноза',
   'workout.addDrop': 'Добавить ступень',
   'workout.dropStage': 'Ступень {{index}}',
   'workout.removeDrop': 'Удалить ступень {{index}}',

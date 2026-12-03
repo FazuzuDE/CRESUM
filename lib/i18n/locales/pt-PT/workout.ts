@@ -1,4 +1,6 @@
 export default {
+  'workout.remainingEstimate': 'Faltam cerca de {{range}} min',
+  'workout.remainingUnknown': 'Dados insuficientes para estimar o tempo',
   'workout.addDrop': 'Adicionar redução',
   'workout.dropStage': 'Redução {{index}}',
   'workout.removeDrop': 'Remover redução {{index}}',
