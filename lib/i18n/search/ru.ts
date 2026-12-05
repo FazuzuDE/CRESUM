@@ -3,6 +3,15 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-reverse-lunge': [
+      'выпад назад без веса',
+      'обратные выпады без веса',
+      'выпады назад без отягощения',
+      'выпад назад с собственным весом',
+      'выпады назад без гантелей',
+      'выпады назад с собственным весом',
+      'обратный выпад с собственным весом',
+    ],
     'bodyweight-glute-bridge': [
       'ягодичный мостик на полу',
       'ягодичный мост без веса',

@@ -931,6 +931,19 @@ export default {
     '上体が崩れる：軽い重さにします。',
   'guide.kettlebell-goblet-squat.adaptation':
     'ACEのケトルベルの説明を要約しています。無理なく制御できる深さを選び、足全体の支持を保ってください。',
+  'guide.bodyweight-reverse-lunge.scope': '自重リバースランジ',
+  'guide.bodyweight-reverse-lunge.setup.0':
+    '足を腰幅に開いて立ち、腕は体の横に下ろします。',
+  'guide.bodyweight-reverse-lunge.movement.0':
+    '片足を後ろに引いて足先で着地し、両ひざを曲げます。前足で床を押して立ち上がり、開始姿勢に戻ります。左右とも行います。',
+  'guide.bodyweight-reverse-lunge.checks.0':
+    '前足の裏全体を床につけ、前ひざをつま先と同じ方向に動かします。後ろのひざを床に打ちつけないように下ろします。',
+  'guide.bodyweight-reverse-lunge.mistakes.0':
+    '綱渡りのように足幅が狭い：左右の間隔を広げます。',
+  'guide.bodyweight-reverse-lunge.mistakes.1':
+    '落下するように下がる：踏み込みを制御します。',
+  'guide.bodyweight-reverse-lunge.mistakes.2':
+    '膝が内側に入る：可動域を狭めます。',
   'guide.dumbbell-reverse-lunge.scope':
     '両手にダンベルを持ち、後ろへ踏み出します。',
   'guide.dumbbell-reverse-lunge.setup.0':

@@ -975,6 +975,19 @@ export default {
     'Корпус втрачає стабільність. Візьміть легшу гирю.',
   'guide.kettlebell-goblet-squat.adaptation':
     'Скорочено за інструкціями ACE для вправ із гирею. Присідайте на комфортну глибину, контролюйте рух і спирайтеся на всю стопу.',
+  'guide.bodyweight-reverse-lunge.scope': 'Випади назад без ваги',
+  'guide.bodyweight-reverse-lunge.setup.0':
+    'Станьте прямо, стопи на ширині таза, руки вздовж тулуба.',
+  'guide.bodyweight-reverse-lunge.movement.0':
+    'Зробіть крок назад на носок і зігніть обидва коліна. Відштовхніться передньою стопою, випряміться й поверніться у вихідне положення. Повторіть на обидва боки.',
+  'guide.bodyweight-reverse-lunge.checks.0':
+    'Не відривайте передню стопу від підлоги й спрямовуйте переднє коліно в бік пальців. Опускайте заднє коліно, не вдаряючи ним об підлогу.',
+  'guide.bodyweight-reverse-lunge.mistakes.0':
+    'Стопи на одній лінії. Поставте їх трохи ширше.',
+  'guide.bodyweight-reverse-lunge.mistakes.1':
+    'Різке опускання. Контролюйте рух під час кроку.',
+  'guide.bodyweight-reverse-lunge.mistakes.2':
+    'Коліно завалюється всередину. Зменште амплітуду.',
   'guide.dumbbell-reverse-lunge.scope':
     'Випад із кроком назад і гантелями з боків.',
   'guide.dumbbell-reverse-lunge.setup.0':

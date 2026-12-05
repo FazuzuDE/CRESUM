@@ -103,6 +103,7 @@ export default {
   'catalog.exercise.smith-machine-squat': 'สควอตด้วยเครื่องสมิธ',
   'catalog.exercise.goblet-squat': 'ก็อบเล็ตสควอตด้วยดัมเบล',
   'catalog.exercise.kettlebell-goblet-squat': 'ก็อบเล็ตสควอตด้วยเคตเทิลเบล',
+  'catalog.exercise.bodyweight-reverse-lunge': 'รีเวิร์สลันจ์ด้วยน้ำหนักตัว',
   'catalog.exercise.dumbbell-reverse-lunge': 'ลันจ์ถอยหลังด้วยดัมเบล',
   'catalog.exercise.bulgarian-split-squat': 'บัลแกเรียนสปลิตสควอตด้วยดัมเบล',
   'catalog.exercise.leg-extension': 'เหยียดเข่าด้วยเครื่อง',

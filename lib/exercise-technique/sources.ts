@@ -554,6 +554,12 @@ export const techniqueSources = {
     url: 'https://www.mayoclinic.org/healthy-lifestyle/fitness/multimedia/seated-hamstring-curl/vid-20084685',
     checkedOn: '2026-10-12',
   },
+  'tcr-bodyweight-reverse-lunge': {
+    publisher: 'TotalCardiology Rehabilitation',
+    title: 'Progressing Your Strength and Resistance Training: Lunge',
+    url: 'https://tcrehab.totalcardiology.ca/wp-content/uploads/2022/10/Progressing-Your-Resistance-Training-2022.pdf#page=9',
+    checkedOn: '2026-12-05',
+  },
   'hss-posterior': {
     publisher: 'Hospital for Special Surgery',
     title: 'Posterior chain: dumbbell RDL, floor bridge and reverse lunge',

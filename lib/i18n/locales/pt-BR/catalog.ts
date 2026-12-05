@@ -121,6 +121,7 @@ export default {
   'catalog.exercise.goblet-squat': 'Agachamento goblet com halter',
   'catalog.exercise.kettlebell-goblet-squat':
     'Agachamento goblet com kettlebell',
+  'catalog.exercise.bodyweight-reverse-lunge': 'Afundo reverso sem peso',
   'catalog.exercise.dumbbell-reverse-lunge': 'Afundo para trás com halteres',
   'catalog.exercise.bulgarian-split-squat': 'Agachamento búlgaro',
   'catalog.exercise.leg-extension': 'Cadeira extensora',

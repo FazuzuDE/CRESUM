@@ -880,3 +880,20 @@ it('finds the floor bodyweight bridge without stealing loaded hip exercises', ()
   );
   expect(ids('Barbell Hip Thrust', 'en')[0]).toBe('barbell-hip-thrust');
 });
+
+it('finds unloaded reverse lunges by their localized labels and qualified queries', () => {
+  for (const locale of Object.keys(localeRegistry) as AppLocale[]) {
+    const title = catalogs[locale]['catalog.exercise.bodyweight-reverse-lunge'];
+    for (const query of [
+      title,
+      ...searchAliases[locale].exercise['bodyweight-reverse-lunge'],
+    ]) {
+      expect(ids(query, locale)[0]).toBe('bodyweight-reverse-lunge');
+    }
+  }
+  expect(ids('выпады назад', 'ru')[0]).toBe('dumbbell-reverse-lunge');
+  expect(ids('обратные выпады с гантелями', 'ru')[0]).toBe(
+    'dumbbell-reverse-lunge',
+  );
+  expect(ids('DB reverse lunge', 'en')[0]).toBe('dumbbell-reverse-lunge');
+});

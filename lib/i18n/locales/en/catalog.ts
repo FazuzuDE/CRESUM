@@ -63,6 +63,7 @@ export default {
   "catalog.exercise.bodyweight-squat": "Bodyweight Squat",
   "catalog.exercise.goblet-squat": "Goblet Squat",
   "catalog.exercise.kettlebell-goblet-squat": "Goblet Squat",
+  "catalog.exercise.bodyweight-reverse-lunge": "Bodyweight Reverse Lunge",
   "catalog.exercise.dumbbell-reverse-lunge": "Dumbbell Reverse Lunge",
   "catalog.exercise.bulgarian-split-squat": "Bulgarian Split Squat",
   "catalog.exercise.leg-extension": "Leg Extension",

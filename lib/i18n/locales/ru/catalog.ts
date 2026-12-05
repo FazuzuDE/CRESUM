@@ -124,6 +124,7 @@ export default {
   'catalog.exercise.leg-press': 'Жим ногами',
   'catalog.exercise.smith-machine-squat': 'Приседания в тренажёре Смита',
   'catalog.exercise.goblet-squat': 'Гоблет-приседания',
+  'catalog.exercise.bodyweight-reverse-lunge': 'Выпады назад без веса',
   'catalog.exercise.dumbbell-reverse-lunge': 'Обратные выпады с гантелями',
   'catalog.exercise.bulgarian-split-squat': 'Болгарские сплит-приседания',
   'catalog.exercise.leg-extension': 'Разгибание ног в тренажёре',

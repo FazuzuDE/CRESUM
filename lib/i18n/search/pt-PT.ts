@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-reverse-lunge': [
+      'afundos atrás sem peso',
+      'afundo inverso com peso corporal',
+      'lunge atrás sem halteres',
+    ],
     'bodyweight-glute-bridge': [
       'ponte de glúteos no chão',
       'ponte de glúteos sem carga',

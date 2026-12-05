@@ -107,6 +107,7 @@ export default {
   'catalog.exercise.smith-machine-squat': 'स्मिथ मशीन स्क्वॅट',
   'catalog.exercise.goblet-squat': 'गॉब्लेट स्क्वॅट',
   'catalog.exercise.kettlebell-goblet-squat': 'गॉब्लेट स्क्वॅट',
+  'catalog.exercise.bodyweight-reverse-lunge': 'बॉडीवेट रिव्हर्स लंज',
   'catalog.exercise.dumbbell-reverse-lunge': 'डंबेल रिव्हर्स लंज',
   'catalog.exercise.bulgarian-split-squat': 'बल्गेरियन स्प्लिट स्क्वॅट',
   'catalog.exercise.leg-extension': 'लेग एक्स्टेन्शन',

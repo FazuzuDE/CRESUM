@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'bodyweight-reverse-lunge': [
+      'ওজন ছাড়া রিভার্স লাঞ্জ',
+      'ডাম্বেল ছাড়া পেছনের লাঞ্জ',
+      'বডিওয়েট ব্যাক লাঞ্জ',
+    ],
     'bodyweight-glute-bridge': [
       'ওজন ছাড়া গ্লুট ব্রিজ',
       'মেঝেতে গ্লুট ব্রিজ',

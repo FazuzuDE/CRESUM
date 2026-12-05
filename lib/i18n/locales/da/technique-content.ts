@@ -963,6 +963,19 @@ export default {
     'Hvis overkroppen falder sammen, så brug en lettere vægt.',
   'guide.kettlebell-goblet-squat.adaptation':
     "Forkortet udgave af ACE's vejledning. Vælg en behagelig dybde, du kan styre, og hold hele foden i gulvet.",
+  'guide.bodyweight-reverse-lunge.scope': 'Baglæns udfald uden vægt',
+  'guide.bodyweight-reverse-lunge.setup.0':
+    'Stå med fødderne i hoftebredde og armene ned langs siden.',
+  'guide.bodyweight-reverse-lunge.movement.0':
+    'Træd tilbage på forfoden og bøj begge knæ. Pres gennem forreste fod for at vende tilbage til stående. Gentag til begge sider.',
+  'guide.bodyweight-reverse-lunge.checks.0':
+    'Hold forreste fod fladt i gulvet, og lad knæet følge tæernes retning. Sænk bageste knæ uden at slå det i gulvet.',
+  'guide.bodyweight-reverse-lunge.mistakes.0':
+    'Hvis du træder tilbage på samme linje, så øg afstanden mellem fødderne.',
+  'guide.bodyweight-reverse-lunge.mistakes.1':
+    'Styr trinnet, så du ikke falder ned i udfaldet.',
+  'guide.bodyweight-reverse-lunge.mistakes.2':
+    'Hvis knæet falder indad, så afkort bevægelsen.',
   'guide.dumbbell-reverse-lunge.scope':
     'Baglæns udfald med håndvægte langs siderne.',
   'guide.dumbbell-reverse-lunge.setup.0':

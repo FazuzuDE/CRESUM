@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-reverse-lunge': [
+      'taaksepäin askelkyykky kehonpainolla',
+      'askelkyykyt taakse ilman painoja',
+      'reverse lunge ilman käsipainoja',
+    ],
     'bodyweight-glute-bridge': [
       'lantionnosto lattialla',
       'lantionnosto ilman painoja',

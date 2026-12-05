@@ -758,6 +758,16 @@ export default {
   'guide.kettlebell-goblet-squat.mistakes.2': '躯干塌陷：减轻重量。',
   'guide.kettlebell-goblet-squat.adaptation':
     '根据 ACE 壶铃指导精简；采用舒适且受控的深度，整个脚掌保持支撑。',
+  'guide.bodyweight-reverse-lunge.scope': '自重反向弓步',
+  'guide.bodyweight-reverse-lunge.setup.0':
+    '双脚与髋同宽站立，双臂自然垂在身体两侧。',
+  'guide.bodyweight-reverse-lunge.movement.0':
+    '一脚向后迈步，前脚掌着地，同时屈双膝。用前侧脚蹬地起身并回到起始姿势。两侧都做。',
+  'guide.bodyweight-reverse-lunge.checks.0':
+    '前侧脚掌始终平贴地面，前膝与脚趾方向一致。后膝下沉时不要撞地。',
+  'guide.bodyweight-reverse-lunge.mistakes.0': '如走钢丝般站得过窄：加宽间距。',
+  'guide.bodyweight-reverse-lunge.mistakes.1': '骤然下落：控制迈步动作。',
+  'guide.bodyweight-reverse-lunge.mistakes.2': '膝盖内扣：缩小幅度。',
   'guide.dumbbell-reverse-lunge.scope': '双手体侧持哑铃；向后迈步。',
   'guide.dumbbell-reverse-lunge.setup.0': '稳固站立，哑铃置于大腿两侧。',
   'guide.dumbbell-reverse-lunge.movement.0':

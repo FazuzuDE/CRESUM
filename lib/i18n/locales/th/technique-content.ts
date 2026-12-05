@@ -771,6 +771,17 @@ export default {
   'guide.kettlebell-goblet-squat.mistakes.2': 'ถ้าลำตัวพับ ให้ใช้ลูกที่เบาลง',
   'guide.kettlebell-goblet-squat.adaptation':
     'สรุปจากคำแนะนำเคตเทิลเบลของ ACE ใช้ความลึกที่สบายและควบคุมได้ ให้เท้าแนบพื้นเต็มฝ่าเท้า',
+  'guide.bodyweight-reverse-lunge.scope': 'รีเวิร์สลันจ์ด้วยน้ำหนักตัว',
+  'guide.bodyweight-reverse-lunge.setup.0':
+    'ยืนให้เท้าห่างกันเท่าความกว้างสะโพกและปล่อยแขนข้างลำตัว',
+  'guide.bodyweight-reverse-lunge.movement.0':
+    'ก้าวเท้าข้างหนึ่งไปด้านหลัง ลงน้ำหนักที่หน้าเท้าและงอเข่าทั้งสองข้าง กดเท้าหน้าลงพื้นเพื่อกลับมายืน ทำทั้งสองข้าง',
+  'guide.bodyweight-reverse-lunge.checks.0':
+    'วางเท้าหน้าให้เต็มพื้นและให้เข่าหน้าเคลื่อนไปในแนวเดียวกับปลายเท้า ลดเข่าหลังลงโดยไม่กระแทกพื้น',
+  'guide.bodyweight-reverse-lunge.mistakes.0':
+    'ถ้าเท้าอยู่บนเส้นเดียวกัน ให้เว้นระยะด้านข้างเพิ่ม',
+  'guide.bodyweight-reverse-lunge.mistakes.1': 'ถ้าตัวตกลง ให้คุมการก้าวและการย่อ',
+  'guide.bodyweight-reverse-lunge.mistakes.2': 'ถ้าเข่าล้มเข้าด้านใน ให้ลดช่วง',
   'guide.dumbbell-reverse-lunge.scope': 'ก้าวถอยหลังโดยถือดัมเบลข้างตัว',
   'guide.dumbbell-reverse-lunge.setup.0': 'ยืนมั่นคง ถือดัมเบลข้างต้นขา',
   'guide.dumbbell-reverse-lunge.movement.0':

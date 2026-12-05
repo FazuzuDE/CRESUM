@@ -926,6 +926,19 @@ export default {
     '몸통이 무너짐: 더 가벼운 중량을 사용하세요.',
   'guide.kettlebell-goblet-squat.adaptation':
     'ACE 케틀벨 지침을 요약했습니다. 편안하고 조절 가능한 깊이로 움직이며 발바닥 전체를 지지하세요.',
+  'guide.bodyweight-reverse-lunge.scope': '맨몸 리버스 런지',
+  'guide.bodyweight-reverse-lunge.setup.0':
+    '발을 골반 너비로 벌려 서고 팔은 몸 옆에 둡니다.',
+  'guide.bodyweight-reverse-lunge.movement.0':
+    '한쪽 발을 뒤로 내디뎌 앞꿈치로 착지하고 두 무릎을 굽힙니다. 앞발로 바닥을 밀어 일어나 시작 자세로 돌아옵니다. 양쪽 모두 반복합니다.',
+  'guide.bodyweight-reverse-lunge.checks.0':
+    '앞발 전체를 바닥에 두고 앞쪽 무릎은 발가락 방향으로 움직입니다. 뒤쪽 무릎이 바닥에 부딪히지 않게 내립니다.',
+  'guide.bodyweight-reverse-lunge.mistakes.0':
+    '줄타기처럼 발 간격이 너무 좁음: 간격을 넓히세요.',
+  'guide.bodyweight-reverse-lunge.mistakes.1':
+    '몸을 떨어뜨림: 내딛는 동작을 조절하세요.',
+  'guide.bodyweight-reverse-lunge.mistakes.2':
+    '무릎이 안으로 무너짐: 가동 범위를 줄이세요.',
   'guide.dumbbell-reverse-lunge.scope':
     '덤벨을 몸 옆에 들고 뒤로 내딛는 운동입니다.',
   'guide.dumbbell-reverse-lunge.setup.0':

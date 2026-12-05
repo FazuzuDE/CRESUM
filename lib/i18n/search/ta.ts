@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-reverse-lunge': [
+      'எடையில்லா ரிவர்ஸ் லஞ்ச்',
+      'டம்பெல் இல்லாமல் பின்னோக்கி லஞ்ச்',
+      'பாடிவெயிட் ரிவர்ஸ் லஞ்ச்',
+    ],
     'bodyweight-glute-bridge': [
       'எடையில்லா குளூட் பிரிட்ஜ்',
       'தரையில் குளூட் பிரிட்ஜ்',

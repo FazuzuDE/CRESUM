@@ -962,6 +962,19 @@ export default {
     'Jos vartalo painuu kasaan, käytä kevyempää painoa.',
   'guide.kettlebell-goblet-squat.adaptation':
     'ACE:n kahvakuulaohje on tiivistetty. Valitse luonteva syvyys ja pidä koko jalkapohja alustassa.',
+  'guide.bodyweight-reverse-lunge.scope': 'Askelkyykky taakse ilman painoja',
+  'guide.bodyweight-reverse-lunge.setup.0':
+    'Seiso jalat lantion leveydellä ja kädet sivuilla.',
+  'guide.bodyweight-reverse-lunge.movement.0':
+    'Astu toisella jalalla taakse päkiälle ja koukista molemmat polvet. Ponnista etujalalla takaisin seisomaan. Toista molemmille puolille.',
+  'guide.bodyweight-reverse-lunge.checks.0':
+    'Pidä etujalkaterä kokonaan lattiassa ja suuntaa etupolvi varpaiden suuntaisesti. Laske takapolvea kolauttamatta sitä lattiaan.',
+  'guide.bodyweight-reverse-lunge.mistakes.0':
+    'Jos jalat ovat samalla kapealla linjalla, levennä asentoa.',
+  'guide.bodyweight-reverse-lunge.mistakes.1':
+    'Jos putoat alas, hallitse askelta.',
+  'guide.bodyweight-reverse-lunge.mistakes.2':
+    'Jos polvi painuu sisään, lyhennä liikettä.',
   'guide.dumbbell-reverse-lunge.scope': 'Käsipainot sivuilla ja askel taakse.',
   'guide.dumbbell-reverse-lunge.setup.0':
     'Seiso tukevasti käsipainot reisien sivuilla.',

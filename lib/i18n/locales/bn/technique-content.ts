@@ -854,6 +854,18 @@ export default {
   'guide.kettlebell-goblet-squat.mistakes.2': 'ধড় ভেঙে পড়া: হালকা ওজন নিন।',
   'guide.kettlebell-goblet-squat.adaptation':
     'ACE কেটলবেল নির্দেশনার সংক্ষেপ; আরামদায়ক নিয়ন্ত্রিত গভীরতা ও পুরো পায়ের সাপোর্ট রাখুন।',
+  'guide.bodyweight-reverse-lunge.scope': 'বডিওয়েট রিভার্স লাঞ্জ',
+  'guide.bodyweight-reverse-lunge.setup.0':
+    'পা নিতম্বের সমান ফাঁক রেখে দাঁড়ান, হাত শরীরের পাশে রাখুন।',
+  'guide.bodyweight-reverse-lunge.movement.0':
+    'এক পা পিছিয়ে পায়ের সামনের অংশে ভর দিন ও দুই হাঁটু ভাঁজ করুন। সামনের পা দিয়ে মেঝেতে চাপ দিয়ে আবার দাঁড়ান। দুই দিকে করুন।',
+  'guide.bodyweight-reverse-lunge.checks.0':
+    'সামনের পা পুরোটা মেঝেতে রাখুন এবং হাঁটু পায়ের আঙুলের দিকে রাখুন। পিছনের হাঁটু নামান, তবে মেঝেতে ঠুকে দেবেন না।',
+  'guide.bodyweight-reverse-lunge.mistakes.0':
+    'দড়ির ওপরের মতো সরু অবস্থান: দূরত্ব বাড়ান।',
+  'guide.bodyweight-reverse-lunge.mistakes.1':
+    'নিচে পড়ে যাওয়া: পা ফেলা নিয়ন্ত্রণ করুন।',
+  'guide.bodyweight-reverse-lunge.mistakes.2': 'হাঁটু ভেতরে পড়া: পরিসর কমান।',
   'guide.dumbbell-reverse-lunge.scope': 'পাশে ডাম্বেল; পেছনে পা ফেলা।',
   'guide.dumbbell-reverse-lunge.setup.0': 'উরুর পাশে ডাম্বেল ধরে স্থির দাঁড়ান।',
   'guide.dumbbell-reverse-lunge.movement.0':

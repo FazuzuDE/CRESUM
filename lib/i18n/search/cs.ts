@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-reverse-lunge': [
+      'výpady vzad bez závaží',
+      'výpady dozadu s vlastní vahou',
+      'zpětný výpad bez činek',
+    ],
     'bodyweight-glute-bridge': [
       'hýžďový most na zemi',
       'most bez závaží',

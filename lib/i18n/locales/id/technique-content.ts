@@ -952,6 +952,19 @@ export default {
     'Batang tubuh ambruk: gunakan beban lebih ringan.',
   'guide.kettlebell-goblet-squat.adaptation':
     'Petunjuk kettlebell ACE diringkas; gunakan kedalaman nyaman yang terkendali dan jaga seluruh telapak kaki bertumpu.',
+  'guide.bodyweight-reverse-lunge.scope': 'Reverse lunge dengan berat badan',
+  'guide.bodyweight-reverse-lunge.setup.0':
+    'Berdiri dengan kaki selebar pinggul dan lengan di sisi tubuh.',
+  'guide.bodyweight-reverse-lunge.movement.0':
+    'Langkahkan satu kaki ke belakang, tumpukan bagian depan telapak kaki, lalu tekuk kedua lutut. Dorong lantai dengan kaki depan untuk kembali berdiri. Ulangi di kedua sisi.',
+  'guide.bodyweight-reverse-lunge.checks.0':
+    'Jaga telapak kaki depan tetap menapak penuh dan lutut depan bergerak searah jari kaki. Turunkan lutut belakang tanpa membenturkannya ke lantai.',
+  'guide.bodyweight-reverse-lunge.mistakes.0':
+    'Posisi kaki terlalu sempit seperti di atas tali: lebarkan jarak.',
+  'guide.bodyweight-reverse-lunge.mistakes.1':
+    'Menjatuhkan tubuh: kendalikan langkah.',
+  'guide.bodyweight-reverse-lunge.mistakes.2':
+    'Lutut masuk ke dalam: kurangi jangkauan.',
   'guide.dumbbell-reverse-lunge.scope':
     'Dumbel di samping tubuh; melangkah mundur.',
   'guide.dumbbell-reverse-lunge.setup.0':

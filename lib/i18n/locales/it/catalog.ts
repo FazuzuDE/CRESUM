@@ -121,6 +121,8 @@ export default {
   'catalog.exercise.smith-machine-squat': 'Squat al multipower',
   'catalog.exercise.goblet-squat': 'Goblet squat con manubrio',
   'catalog.exercise.kettlebell-goblet-squat': 'Goblet squat con kettlebell',
+  'catalog.exercise.bodyweight-reverse-lunge':
+    'Affondo indietro a corpo libero',
   'catalog.exercise.dumbbell-reverse-lunge': 'Affondi indietro con manubri',
   'catalog.exercise.bulgarian-split-squat': 'Squat bulgaro',
   'catalog.exercise.leg-extension': 'Leg extension',

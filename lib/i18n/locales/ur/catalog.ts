@@ -111,6 +111,7 @@ export default {
   'catalog.exercise.smith-machine-squat': 'اسمتھ مشین اسکواٹ',
   'catalog.exercise.goblet-squat': 'ڈمبل گوبلٹ اسکواٹ',
   'catalog.exercise.kettlebell-goblet-squat': 'کیٹل بیل گوبلٹ اسکواٹ',
+  'catalog.exercise.bodyweight-reverse-lunge': 'جسمانی وزن سے ریورس لنج',
   'catalog.exercise.dumbbell-reverse-lunge': 'ڈمبل کے ساتھ پیچھے کا لنج',
   'catalog.exercise.bulgarian-split-squat': 'بلغارین اسپلٹ اسکواٹ',
   'catalog.exercise.leg-extension': 'لیگ ایکسٹینشن',

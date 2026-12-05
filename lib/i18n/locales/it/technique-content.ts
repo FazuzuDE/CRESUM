@@ -961,6 +961,19 @@ export default {
     'Trappola che collassa: usa un peso più leggero.',
   'guide.kettlebell-goblet-squat.adaptation':
     "ACE kettlebell istruzioni condensate; utilizzare una comoda profondità controllata e mantenere l'intero piede supportato.",
+  'guide.bodyweight-reverse-lunge.scope': 'Affondo indietro a corpo libero',
+  'guide.bodyweight-reverse-lunge.setup.0':
+    'Stai in piedi con i piedi alla larghezza del bacino e le braccia lungo i fianchi.',
+  'guide.bodyweight-reverse-lunge.movement.0':
+    'Fai un passo indietro appoggiando l’avampiede e piega entrambe le ginocchia. Spingi sul piede anteriore per tornare in piedi. Ripeti su entrambi i lati.',
+  'guide.bodyweight-reverse-lunge.checks.0':
+    'Tieni il piede anteriore ben appoggiato e il ginocchio in linea con le dita del piede. Abbassa il ginocchio posteriore senza urtare il pavimento.',
+  'guide.bodyweight-reverse-lunge.mistakes.0':
+    'Stretta posizione del filo: allargare la spaziatura.',
+  'guide.bodyweight-reverse-lunge.mistakes.1':
+    'Abbattere: controllare il passo.',
+  'guide.bodyweight-reverse-lunge.mistakes.2':
+    'Collasso del ginocchio: ridurre la portata.',
   'guide.dumbbell-reverse-lunge.scope':
     'Affondo all’indietro con manubri lungo i fianchi.',
   'guide.dumbbell-reverse-lunge.setup.0':

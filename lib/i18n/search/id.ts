@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'bodyweight-reverse-lunge': [
+      'reverse lunge tanpa beban',
+      'lunge mundur tanpa dumbel',
+      'bodyweight reverse lunge',
+    ],
     'bodyweight-glute-bridge': [
       'glute bridge tanpa beban',
       'angkat panggul telentang',

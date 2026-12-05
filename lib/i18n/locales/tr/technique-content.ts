@@ -911,6 +911,16 @@ export default {
     'Gövde çökmesi: daha hafif bir ağırlık kullanın.',
   'guide.kettlebell-goblet-squat.adaptation':
     'ACE kettlebell talimatları yoğunlaştırılmıştır; rahat bir kontrollü derinlik kullanın ve tüm ayağı destekleyin.',
+  'guide.bodyweight-reverse-lunge.scope': 'Vücut ağırlığıyla geriye hamle',
+  'guide.bodyweight-reverse-lunge.setup.0':
+    'Ayakların kalça genişliğinde, kolların iki yanında olacak şekilde ayakta dur.',
+  'guide.bodyweight-reverse-lunge.movement.0':
+    'Bir ayağını geriye atıp ön kısmına bas ve iki dizini bük. Öndeki ayağınla zemini iterek başlangıca dön. Her iki taraf için tekrarla.',
+  'guide.bodyweight-reverse-lunge.checks.0':
+    'Öndeki ayağın tamamını yerde tut ve öndeki dizini ayak parmaklarınla aynı yöne getir. Arkadaki dizini yere çarpmadan indir.',
+  'guide.bodyweight-reverse-lunge.mistakes.0': 'Dar tayt duruşu: geniş aralık.',
+  'guide.bodyweight-reverse-lunge.mistakes.1': 'Düşüş: Adımı kontrol edin.',
+  'guide.bodyweight-reverse-lunge.mistakes.2': 'Diz çökmesi: aralığı azaltın.',
   'guide.dumbbell-reverse-lunge.scope': 'Dambıllar yanlardayken geriye hamle.',
   'guide.dumbbell-reverse-lunge.setup.0':
     'Kalçaların yanında dambılları sabit bir şekilde tutun.',

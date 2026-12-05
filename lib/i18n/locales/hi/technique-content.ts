@@ -827,6 +827,19 @@ export default {
   'guide.kettlebell-goblet-squat.mistakes.2': 'धड़ झुककर ढहना: हल्का वजन लें।',
   'guide.kettlebell-goblet-squat.adaptation':
     'ACE के केटलबेल निर्देश संक्षेपित हैं। आरामदायक नियंत्रित गहराई रखें और पूरा पैर टिकाए रखें।',
+  'guide.bodyweight-reverse-lunge.scope': 'बॉडीवेट रिवर्स लंज',
+  'guide.bodyweight-reverse-lunge.setup.0':
+    'पैरों को कूल्हों की चौड़ाई पर रखें और हाथ बगल में छोड़कर खड़े हों।',
+  'guide.bodyweight-reverse-lunge.movement.0':
+    'एक पैर पीछे ले जाकर उसके अगले हिस्से पर टिकें और दोनों घुटने मोड़ें। सामने वाले पैर से ज़मीन को धकेलकर फिर खड़े हों। दोनों ओर दोहराएँ।',
+  'guide.bodyweight-reverse-lunge.checks.0':
+    'सामने वाले पैर का तलवा ज़मीन पर रखें और घुटने को पैर की उँगलियों की दिशा में ले जाएँ। पीछे का घुटना नीचे लाएँ, लेकिन उसे ज़मीन पर न पटकें।',
+  'guide.bodyweight-reverse-lunge.mistakes.0':
+    'रस्सी पर चलने जैसी संकरी स्थिति: दूरी बढ़ाएँ।',
+  'guide.bodyweight-reverse-lunge.mistakes.1':
+    'गिरते हुए नीचे जाना: कदम नियंत्रित करें।',
+  'guide.bodyweight-reverse-lunge.mistakes.2':
+    'घुटना अंदर गिरना: गति की सीमा घटाएँ।',
   'guide.dumbbell-reverse-lunge.scope': 'डंबल बगल में; पीछे कदम।',
   'guide.dumbbell-reverse-lunge.setup.0': 'डंबल जाँघों के पास पकड़कर स्थिर खड़े हों।',
   'guide.dumbbell-reverse-lunge.movement.0':

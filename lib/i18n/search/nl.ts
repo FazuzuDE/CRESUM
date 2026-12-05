@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-reverse-lunge': [
+      'achterwaartse uitvalspassen zonder gewicht',
+      'reverse lunge met lichaamsgewicht',
+      'lunges achteruit zonder dumbbells',
+    ],
     'bodyweight-glute-bridge': [
       'bilbrug op de vloer',
       'bilbrug zonder gewicht',

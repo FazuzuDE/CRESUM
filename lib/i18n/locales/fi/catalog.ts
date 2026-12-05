@@ -113,6 +113,8 @@ export default {
   'catalog.exercise.smith-machine-squat': 'Kyykky Smith-laitteessa',
   'catalog.exercise.goblet-squat': 'Maljakyykky',
   'catalog.exercise.kettlebell-goblet-squat': 'Maljakyykky',
+  'catalog.exercise.bodyweight-reverse-lunge':
+    'Askelkyykky taakse ilman painoja',
   'catalog.exercise.dumbbell-reverse-lunge': 'Taakseaskelkyykky käsipainoilla',
   'catalog.exercise.bulgarian-split-squat': 'Bulgarialainen askelkyykky',
   'catalog.exercise.leg-extension': 'Polven ojennus laitteessa',

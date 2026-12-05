@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-reverse-lunge': [
+      'afundos reversos sem peso',
+      'afundo para trás com peso corporal',
+      'passada para trás sem halteres',
+    ],
     'bodyweight-glute-bridge': [
       'ponte de glúteos no chão',
       'ponte de glúteos sem peso',

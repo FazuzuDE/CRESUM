@@ -115,6 +115,7 @@ export default {
   'catalog.exercise.smith-machine-squat': 'スミスマシンスクワット',
   'catalog.exercise.goblet-squat': 'ゴブレットスクワット',
   'catalog.exercise.kettlebell-goblet-squat': 'ゴブレットスクワット',
+  'catalog.exercise.bodyweight-reverse-lunge': '自重リバースランジ',
   'catalog.exercise.dumbbell-reverse-lunge': 'ダンベルリバースランジ',
   'catalog.exercise.bulgarian-split-squat': 'ブルガリアンスクワット',
   'catalog.exercise.leg-extension': 'レッグエクステンション',

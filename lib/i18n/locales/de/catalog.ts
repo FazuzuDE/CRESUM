@@ -117,6 +117,8 @@ export default {
   'catalog.exercise.leg-press': 'Beinpresse',
   'catalog.exercise.smith-machine-squat': 'Kniebeugen an der Multipresse',
   'catalog.exercise.goblet-squat': 'Goblet-Kniebeugen',
+  'catalog.exercise.bodyweight-reverse-lunge':
+    'Rückwärts-Ausfallschritt ohne Gewicht',
   'catalog.exercise.dumbbell-reverse-lunge':
     'Rückwärts-Ausfallschritte mit Kurzhanteln',
   'catalog.exercise.bulgarian-split-squat': 'Bulgarische Kniebeugen',

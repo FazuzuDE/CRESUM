@@ -109,6 +109,7 @@ export default {
   'catalog.exercise.smith-machine-squat': 'Squat với máy Smith',
   'catalog.exercise.goblet-squat': 'Goblet squat',
   'catalog.exercise.kettlebell-goblet-squat': 'Goblet squat',
+  'catalog.exercise.bodyweight-reverse-lunge': 'Chùng chân lùi không tạ',
   'catalog.exercise.dumbbell-reverse-lunge': 'Chùng chân lùi với tạ đơn',
   'catalog.exercise.bulgarian-split-squat': 'Squat tách chân kiểu Bulgaria',
   'catalog.exercise.leg-extension': 'Duỗi đùi',

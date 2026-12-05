@@ -3,6 +3,14 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-reverse-lunge': [
+      'bodyweight reverse lunges',
+      'reverse lunges without weights',
+      'unweighted reverse lunge',
+      'bodyweight step-back lunges',
+      'no equipment reverse lunge',
+      'body weight reverse lunges',
+    ],
     'bodyweight-glute-bridge': [
       'floor glute bridge',
       'glute bridge without weights',

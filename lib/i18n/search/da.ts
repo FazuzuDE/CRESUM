@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-reverse-lunge': [
+      'baglæns udfald med kropsvægt',
+      'udfald bagud uden vægte',
+      'reverse lunge uden håndvægte',
+    ],
     'bodyweight-glute-bridge': [
       'bækkenløft på gulv',
       'hofteløft uden vægt',

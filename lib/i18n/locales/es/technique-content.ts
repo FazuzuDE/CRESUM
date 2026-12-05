@@ -951,6 +951,18 @@ export default {
     'El tronco colapsa: usa un peso más ligero.',
   'guide.kettlebell-goblet-squat.adaptation':
     'Las instrucciones de ACE kettlebell se condensan; utilice una profundidad controlada cómoda y mantenga todo el pie apoyado.',
+  'guide.bodyweight-reverse-lunge.scope': 'Zancada hacia atrás sin peso',
+  'guide.bodyweight-reverse-lunge.setup.0':
+    'Ponte de pie con los pies a la anchura de las caderas y los brazos a los lados.',
+  'guide.bodyweight-reverse-lunge.movement.0':
+    'Da un paso atrás apoyando la parte delantera del pie y flexiona ambas rodillas. Empuja con el pie delantero para volver a la posición inicial. Repite a ambos lados.',
+  'guide.bodyweight-reverse-lunge.checks.0':
+    'Mantén el pie delantero bien apoyado y orienta la rodilla delantera en la dirección de los dedos. Baja la rodilla trasera sin golpear el suelo.',
+  'guide.bodyweight-reverse-lunge.mistakes.0':
+    'Colocar ambos pies en la misma línea: sepáralos un poco hacia los lados.',
+  'guide.bodyweight-reverse-lunge.mistakes.1': 'Bajar: controlar el escalón.',
+  'guide.bodyweight-reverse-lunge.mistakes.2':
+    'Caída de la rodilla: reducir el rango.',
   'guide.dumbbell-reverse-lunge.scope':
     'Zancada hacia atrás con mancuernas a los lados.',
   'guide.dumbbell-reverse-lunge.setup.0':

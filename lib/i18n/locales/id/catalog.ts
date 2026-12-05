@@ -111,6 +111,8 @@ export default {
   'catalog.exercise.smith-machine-squat': 'Squat Mesin Smith',
   'catalog.exercise.goblet-squat': 'Goblet Squat',
   'catalog.exercise.kettlebell-goblet-squat': 'Goblet Squat',
+  'catalog.exercise.bodyweight-reverse-lunge':
+    'Reverse lunge dengan berat badan',
   'catalog.exercise.dumbbell-reverse-lunge': 'Lunge Mundur dengan Dumbel',
   'catalog.exercise.bulgarian-split-squat': 'Bulgarian Split Squat',
   'catalog.exercise.leg-extension': 'Ekstensi Tungkai',

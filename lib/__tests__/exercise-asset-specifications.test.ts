@@ -239,6 +239,7 @@ describe('exercise asset specifications', () => {
             'rotary-torso',
             'bodyweight-squat',
             'bodyweight-glute-bridge',
+            'bodyweight-reverse-lunge',
             'dead-bug',
             'bird-dog',
             'selectorized-preacher-curl',

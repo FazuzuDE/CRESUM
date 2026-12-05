@@ -4970,5 +4970,93 @@
     "context": "StringLiteral/ConditionalExpression/PropertyAssignment:action/ObjectLiteralExpression/ReturnStatement",
     "kind": "internal",
     "reason": "Native display, app route or system formatting value."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 549,
+    "text": "Bodyweight Reverse Lunge",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1290,
+    "text": "Bodyweight Reverse Lunge",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'bodyweight-reverse-lunge'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1292,
+    "text": "Stand with your feet hip-width apart and your arms at your sides.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'bodyweight-reverse-lunge'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1295,
+    "text": "Step back onto the ball of one foot and bend both knees. Press through the front foot to stand and return to the start. Repeat on both sides.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'bodyweight-reverse-lunge'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1298,
+    "text": "Keep the front foot flat and the front knee tracking in the direction of your toes. Lower the rear knee without striking the floor.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'bodyweight-reverse-lunge'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1301,
+    "text": "Avoid placing both feet on a single line.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'bodyweight-reverse-lunge'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1302,
+    "text": "Lower smoothly instead of dropping into the lunge.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'bodyweight-reverse-lunge'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1303,
+    "text": "If the front knee falls inward, shorten the range.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'bodyweight-reverse-lunge'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1305,
+    "text": "tcr-bodyweight-reverse-lunge",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'bodyweight-reverse-lunge'",
+    "kind": "internal",
+    "reason": "Stable technique source identifier."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 558,
+    "text": "TotalCardiology Rehabilitation",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'tcr-bodyweight-reverse-lunge'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original rehabilitation reference title or publisher."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 559,
+    "text": "Progressing Your Strength and Resistance Training: Lunge",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'tcr-bodyweight-reverse-lunge'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original rehabilitation reference title or publisher."
   }
 ]

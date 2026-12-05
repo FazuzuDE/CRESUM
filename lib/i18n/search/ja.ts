@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'bodyweight-reverse-lunge': [
+      'リバースランジ 自重',
+      'バックランジ 自重',
+      'ダンベルなしのバックランジ',
+    ],
     'bodyweight-glute-bridge': [
       '自重ヒップリフト',
       '床でのヒップリフト',

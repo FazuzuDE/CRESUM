@@ -83,6 +83,7 @@ export default {
   'bodyweight-squat': 'bodyweight-squat',
   'goblet-squat': 'goblet-squat',
   'kettlebell-goblet-squat': 'kettlebell-goblet-squat',
+  'bodyweight-reverse-lunge': 'bodyweight-reverse-lunge',
   'dumbbell-reverse-lunge': 'dumbbell-reverse-lunge',
   'bulgarian-split-squat': 'bulgarian-split-squat',
   'leg-extension': 'leg-extension',

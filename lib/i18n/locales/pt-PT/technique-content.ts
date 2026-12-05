@@ -965,6 +965,19 @@ export default {
     'Deixar o tronco ceder: use menos peso.',
   'guide.kettlebell-goblet-squat.adaptation':
     'Instruções da ACE para kettlebell, resumidas. Use uma profundidade cómoda e controlada e mantenha toda a planta do pé apoiada.',
+  'guide.bodyweight-reverse-lunge.scope': 'Afundo atrás sem peso',
+  'guide.bodyweight-reverse-lunge.setup.0':
+    'Fica de pé com os pés à largura das ancas e os braços ao lado do corpo.',
+  'guide.bodyweight-reverse-lunge.movement.0':
+    'Dá um passo atrás, apoia o antepé e dobra ambos os joelhos. Faz força com o pé da frente para regressar à posição inicial. Repete dos dois lados.',
+  'guide.bodyweight-reverse-lunge.checks.0':
+    'Mantém o pé da frente todo apoiado e orienta o joelho na direção dos dedos. Baixa o joelho de trás sem bater no chão.',
+  'guide.bodyweight-reverse-lunge.mistakes.0':
+    'Pés na mesma linha estreita: aumente o afastamento lateral.',
+  'guide.bodyweight-reverse-lunge.mistakes.1':
+    'Deixar-se cair: controle o passo.',
+  'guide.bodyweight-reverse-lunge.mistakes.2':
+    'Deixar o joelho cair para dentro: reduza a amplitude.',
   'guide.dumbbell-reverse-lunge.scope':
     'Passo atrás com halteres de ambos os lados do corpo.',
   'guide.dumbbell-reverse-lunge.setup.0':
