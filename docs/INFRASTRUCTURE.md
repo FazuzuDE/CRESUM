@@ -31,9 +31,8 @@ Account & Cloud Sync. Целевая архитектура этого напр�
 
 Репозиторий приватный. Ветка по умолчанию в GitHub — `main`, рабочая ветка —
 `develop`. Workflow `ci.yml` выполняет `npm ci`, `npm run check` и
-полный экспорт бандлов Expo для iOS и Android. PostgreSQL-контракты пока
-используют контейнер на GitHub-hosted Linux. Проверка iOS-фотодневника
-использует отдельный workflow с macOS и Xcode.
+полный экспорт бандлов Expo для iOS и Android и проверяет контракты PostgreSQL.
+Проверка iOS-фотодневника использует отдельный workflow с macOS и Xcode.
 
 Проверка настроек 03.12.2026 показала, что запуск workflows из fork PR выключен.
 В интерфейсе GitHub отсутствовали активные branch rulesets и классические
@@ -104,8 +103,8 @@ Oracle принимает `Quality checks` только по событию
 запуск и повторный запуск выполняет владелец. Oracle проверяет SHA этого
 события. Перед установкой зависимостей job проверяет Runner, лимиты и Node/npm.
 PR, ручные запуски обычного CI, остальные ветки и события обслуживает
-GitHub-hosted Runner. Имя и ID job, команды проверки, `Database contracts`
-и отдельный workflow macOS/Xcode сохраняются. Таймаут push в `develop`
+GitHub-hosted Runner. Имя и ID `Quality checks`, команды проверки и
+отдельный workflow macOS/Xcode сохраняются. Таймаут push в `develop`
 составляет 45 минут, на остальных событиях действует 25 минут.
 
 `scripts/ci-oracle-expo-export.sh` использует проверенный на Oracle rootless
@@ -118,18 +117,24 @@ QEMU из подписанного архива Ubuntu. Скрипт выпол�
 Runner. Проверка покрывает локальный Metro на сервере. Доступ с телефона
 зависит также от сети и устройства.
 
-После слияния откройте `Quality checks` первого запуска от владельца в
-`develop` и проверьте имя Runner, лимиты, итог экспорта и сводку Expo Preview.
-Для отката верните `runs-on: ubuntu-latest` в `jobs.quality` файла
-`.github/workflows/ci.yml`. Если уже создан Oracle job, отмените его
-в Actions и проверьте новый прогон с коммита отката.
+Первый [запуск в `develop` после PR №447](https://github.com/FazuzuDE/CRESUM/actions/runs/47568641903)
+показывает имя Runner, лимиты, итог экспорта и сводку Expo Preview.
+Для временного возврата обоих jobs на GitHub-hosted замените выражение выбора
+в `jobs.quality.runs-on` на `runs-on: &trusted-oracle-or-hosted ubuntu-latest`.
+Для возврата только PostgreSQL укажите `runs-on: ubuntu-latest` в
+`jobs.database`. После отката отмените оставшиеся Oracle jobs и проверьте
+новый прогон в Actions.
 
 ## Database contracts
 
-Перенос PostgreSQL 17 проверяется отдельным PR после успешного прогона
-`Quality checks` в `develop`. Для запуска Oracle используется временный
-кластер от пользователя `cresum-ci` с приватным Unix-сокетом. Доступ к
-системному Docker, дополнительные привилегии и увеличение квот не требуются.
+`Database contracts` использует то же правило выбора Runner. В обоих
+окружениях `scripts/ci-database-contracts.sh` распаковывает пакеты PostgreSQL
+17 из подписанных репозиториев PostgreSQL и Ubuntu в каталог текущего job.
+В job Oracle кластер запускает `cresum-ci` в пределах действующих лимитов.
+PostgreSQL принимает подключения через приватный Unix-сокет с peer-аутентификацией.
+Скрипт загружает прежние миграции и SQL-проверки с `ON_ERROR_STOP`, затем
+останавливает кластер и очищает временные файлы. Сводка Oracle включает пробы
+Expo Preview во время этого job. Системный Docker в CI PostgreSQL не используется.
 
 ## Что нужно для подключения
 

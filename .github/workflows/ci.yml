@@ -15,48 +15,10 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  database:
-    name: Database contracts
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    services:
-      postgres:
-        image: postgres:17
-        env:
-          POSTGRES_PASSWORD: isolated-ci-only
-        options: >-
-          --health-cmd pg_isready
-          --health-interval 5s
-          --health-timeout 5s
-          --health-retries 10
-    steps:
-      - uses: actions/checkout@v4
-      - name: Verify schema and owner isolation
-        env:
-          POSTGRES_CONTAINER: ${{ job.services.postgres.id }}
-        run: |
-          {
-            cat supabase/tests/bootstrap.sql
-            for migration in supabase/migrations/*.sql; do
-              cat "$migration"
-              case "$migration" in
-                *_cloud_sync_foundation.sql) cat supabase/tests/cloud-foundation.sql ;;
-                *_history_sync_protocol.sql) cat supabase/tests/history-sync.sql ;;
-                *_history_conflict_resolution.sql) cat supabase/tests/history-conflicts.sql ;;
-              esac
-            done
-            cat supabase/tests/workout-sharing.sql
-            cat supabase/tests/exercise-attachment-groups.sql
-            cat supabase/tests/exercise-group-protocol.sql
-            cat supabase/tests/history-set-types.sql
-            cat supabase/tests/history-time-context.sql
-            cat supabase/tests/history-set-extensions.sql
-            cat supabase/tests/account-deletion.sql
-          } | docker exec -i "$POSTGRES_CONTAINER" psql -U postgres -d postgres --set ON_ERROR_STOP=on
   quality:
     name: Quality checks
     # Keep pre-merge and other CI runs on GitHub-hosted Linux.
-    runs-on: >-
+    runs-on: &trusted-oracle-or-hosted >-
       ${{ github.event_name == 'push' &&
       github.ref == 'refs/heads/develop' &&
       github.repository == 'FazuzuDE/CRESUM' &&
@@ -69,7 +31,8 @@ jobs:
       CI: '1'
       EXPO_NO_TELEMETRY: '1'
     steps:
-      - name: Check runner identity and resource limits
+      - &verify-oracle
+        name: Check runner identity and resource limits
         if: runner.environment == 'self-hosted'
         shell: bash
         run: |
@@ -128,7 +91,8 @@ jobs:
               raise SystemExit('Runner limits exceed the approved envelope.')
           PYTHON
 
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - &checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           persist-credentials: false
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
@@ -148,7 +112,8 @@ jobs:
           printf 'Source: %s\nNode: %s\nnpm: %s\n' "$(git rev-parse HEAD)" "$(node --version)" "$(npm --version)"
           printf 'npm_config_cache=%s\n' "$(mktemp -d -- "$RUNNER_TEMP/cresum-oracle-npm.XXXXXXXX")" >> "$GITHUB_ENV"
 
-      - name: Start Expo Preview monitoring
+      - &start-preview-monitor
+        name: Start Expo Preview monitoring
         if: runner.environment == 'self-hosted'
         shell: bash
         run: |
@@ -173,7 +138,8 @@ jobs:
         if: runner.environment == 'self-hosted'
         run: bash scripts/ci-oracle-expo-export.sh
 
-      - name: Report Expo Preview health
+      - &report-preview-health
+        name: Report Expo Preview health
         if: always() && runner.environment == 'self-hosted' && env.CRESUM_PREVIEW_MONITOR != ''
         shell: bash
         run: |
@@ -203,3 +169,17 @@ jobs:
           case "${npm_config_cache:-}" in
             "$RUNNER_TEMP"/cresum-oracle-npm.*) rm -rf -- "$npm_config_cache" ;;
           esac
+
+  database:
+    name: Database contracts
+    runs-on: *trusted-oracle-or-hosted
+    timeout-minutes: 5
+    steps:
+      - *verify-oracle
+      - *checkout
+      - *start-preview-monitor
+      - name: Verify schema and owner isolation
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          bash scripts/ci-database-contracts.sh
+      - *report-preview-health
