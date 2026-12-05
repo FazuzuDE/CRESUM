@@ -1,5 +1,13 @@
 # CRESUM Decision Log
 
+## 2026-12-05 — Oracle CI rollout
+
+Move post-merge Quality checks and Hermes export to the existing Oracle ARM64
+runner, then validate PostgreSQL 17 contracts in a separate stage. Preserve the
+150% CPU and 6 GiB RAM caps, the unprivileged runner account, hosted pull request
+checks, and the separate macOS/Xcode workflow. Observe Expo Preview during
+rollout. See [infrastructure](INFRASTRUCTURE.md#перенос-quality-checks).
+
 ## 2026-12-03 — Active workout on system surfaces
 
 The owner scheduled the full workout display after the barbell calculator and
