@@ -15,48 +15,10 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  database:
-    name: Database contracts
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    services:
-      postgres:
-        image: postgres:17
-        env:
-          POSTGRES_PASSWORD: isolated-ci-only
-        options: >-
-          --health-cmd pg_isready
-          --health-interval 5s
-          --health-timeout 5s
-          --health-retries 10
-    steps:
-      - uses: actions/checkout@v4
-      - name: Verify schema and owner isolation
-        env:
-          POSTGRES_CONTAINER: ${{ job.services.postgres.id }}
-        run: |
-          {
-            cat supabase/tests/bootstrap.sql
-            for migration in supabase/migrations/*.sql; do
-              cat "$migration"
-              case "$migration" in
-                *_cloud_sync_foundation.sql) cat supabase/tests/cloud-foundation.sql ;;
-                *_history_sync_protocol.sql) cat supabase/tests/history-sync.sql ;;
-                *_history_conflict_resolution.sql) cat supabase/tests/history-conflicts.sql ;;
-              esac
-            done
-            cat supabase/tests/workout-sharing.sql
-            cat supabase/tests/exercise-attachment-groups.sql
-            cat supabase/tests/exercise-group-protocol.sql
-            cat supabase/tests/history-set-types.sql
-            cat supabase/tests/history-time-context.sql
-            cat supabase/tests/history-set-extensions.sql
-            cat supabase/tests/account-deletion.sql
-          } | docker exec -i "$POSTGRES_CONTAINER" psql -U postgres -d postgres --set ON_ERROR_STOP=on
   quality:
     name: Quality checks
     # Keep pre-merge and other CI runs on GitHub-hosted Linux.
-    runs-on: >-
+    runs-on: &trusted-oracle-or-hosted >-
       ${{ github.event_name == 'push' &&
       github.ref == 'refs/heads/develop' &&
       github.repository == 'FazuzuDE/CRESUM' &&
@@ -69,7 +31,8 @@ jobs:
       CI: '1'
       EXPO_NO_TELEMETRY: '1'
     steps:
-      - name: Check runner identity and resource limits
+      - &verify-oracle
+        name: Check runner identity and resource limits
         if: runner.environment == 'self-hosted'
         shell: bash
         run: |
@@ -102,33 +65,47 @@ jobs:
           root = Path('/sys/fs/cgroup')
           group = next(line[3:] for line in Path('/proc/self/cgroup').read_text().splitlines() if line.startswith('0::'))
           directory = root / group.lstrip('/')
-          cpu_limits, memory_limits = [], []
-          for ancestor in (directory, *directory.parents):
-              if ancestor != root and root not in ancestor.parents:
-                  break
-              cpu_file = ancestor / 'cpu.max'
-              if cpu_file.is_file():
-                  quota, period = cpu_file.read_text().split()
-                  if quota != 'max':
-                      cpu_limits.append(Fraction(int(quota), int(period)))
-              memory_file = ancestor / 'memory.max'
-              if memory_file.is_file():
-                  limit = memory_file.read_text().strip()
-                  if limit != 'max':
-                      memory_limits.append(int(limit))
+          ancestors = [path for path in (directory, *directory.parents) if path == root or root in path.parents]
+          service = next((path for path in ancestors if path.name.endswith('.service')), None)
+          if service is None:
+              raise SystemExit('Could not identify the Runner service cgroup.')
 
-          if not cpu_limits or not memory_limits:
-              raise SystemExit('Could not verify both inherited cgroup v2 limits.')
-          cpu, memory = min(cpu_limits), min(memory_limits)
-          report = f'Effective cap: {float(cpu) * 100:g}% CPU, {memory / 2**30:g} GiB RAM'
+          def limit_at(path, control):
+              file = path / control
+              if not file.is_file():
+                  return None
+              values = file.read_text().split()
+              if values[0] == 'max':
+                  return None
+              if control == 'cpu.max':
+                  return Fraction(int(values[0]), int(values[1]))
+              return int(values[0])
+
+          controls = ('cpu.max', 'memory.high', 'memory.max')
+          configured = tuple(limit_at(service, control) for control in controls)
+          effective = tuple(
+              min((limit for path in ancestors if (limit := limit_at(path, control)) is not None), default=None)
+              for control in controls
+          )
+          weight = limit_at(service, 'cpu.weight')
+          if None in (*configured, *effective, weight):
+              raise SystemExit('Could not verify the Runner resource profile in cgroup v2.')
+
+          cpu, high, memory = effective
+          report = (
+              f'Runner resource profile: CPUQuota={float(cpu) * 100:g}%, '
+              f'MemoryHigh={high / 2**30:g} GiB, MemoryMax={memory / 2**30:g} GiB, CPUWeight={weight}'
+          )
           print(report)
           with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as summary:
               summary.write(report + '\n')
-          if cpu <= 0 or cpu > Fraction(3, 2) or memory <= 0 or memory > 6 * 2**30:
-              raise SystemExit('Runner limits exceed the approved envelope.')
+          expected = (Fraction(2), 8 * 2**30, 9 * 2**30)
+          if configured != expected or effective != expected or weight != 50:
+              raise SystemExit('Runner service or effective limits differ from the approved resource profile.')
           PYTHON
 
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - &checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           persist-credentials: false
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
@@ -148,7 +125,8 @@ jobs:
           printf 'Source: %s\nNode: %s\nnpm: %s\n' "$(git rev-parse HEAD)" "$(node --version)" "$(npm --version)"
           printf 'npm_config_cache=%s\n' "$(mktemp -d -- "$RUNNER_TEMP/cresum-oracle-npm.XXXXXXXX")" >> "$GITHUB_ENV"
 
-      - name: Start Expo Preview monitoring
+      - &start-preview-monitor
+        name: Start Expo Preview monitoring
         if: runner.environment == 'self-hosted'
         shell: bash
         run: |
@@ -173,7 +151,8 @@ jobs:
         if: runner.environment == 'self-hosted'
         run: bash scripts/ci-oracle-expo-export.sh
 
-      - name: Report Expo Preview health
+      - &report-preview-health
+        name: Report Expo Preview health
         if: always() && runner.environment == 'self-hosted' && env.CRESUM_PREVIEW_MONITOR != ''
         shell: bash
         run: |
@@ -203,3 +182,17 @@ jobs:
           case "${npm_config_cache:-}" in
             "$RUNNER_TEMP"/cresum-oracle-npm.*) rm -rf -- "$npm_config_cache" ;;
           esac
+
+  database:
+    name: Database contracts
+    runs-on: *trusted-oracle-or-hosted
+    timeout-minutes: 5
+    steps:
+      - *verify-oracle
+      - *checkout
+      - *start-preview-monitor
+      - name: Verify schema and owner isolation
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          bash scripts/ci-database-contracts.sh
+      - *report-preview-health

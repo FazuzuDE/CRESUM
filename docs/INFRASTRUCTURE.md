@@ -31,9 +31,8 @@ Account & Cloud Sync. Целевая архитектура этого напр�
 
 Репозиторий приватный. Ветка по умолчанию в GitHub — `main`, рабочая ветка —
 `develop`. Workflow `ci.yml` выполняет `npm ci`, `npm run check` и
-полный экспорт бандлов Expo для iOS и Android. PostgreSQL-контракты пока
-используют контейнер на GitHub-hosted Linux. Проверка iOS-фотодневника
-использует отдельный workflow с macOS и Xcode.
+полный экспорт бандлов Expo для iOS и Android и проверяет контракты PostgreSQL.
+Проверка iOS-фотодневника использует отдельный workflow с macOS и Xcode.
 
 Проверка настроек 03.12.2026 показала, что запуск workflows из fork PR выключен.
 В интерфейсе GitHub отсутствовали активные branch rulesets и классические
@@ -44,12 +43,24 @@ Account & Cloud Sync. Целевая архитектура этого напр�
 
 Runner `cresum-oracle-arm64` зарегистрирован для `FazuzuDE/CRESUM` с метками
 `self-hosted`, `Linux`, `ARM64`, `cresum-ci`. В GitHub 03.12.2026 подтверждены
-архитектура и статус `Idle`. Перед checkout пилот проверяет, что job получил
-именно этот Runner, процесс запущен от `cresum-ci` и его эффективные лимиты
-cgroup v2 не превышают 150% CPU и 6 ГиБ RAM. Он также проверяет отсутствие
-привилегированных групп, записи в системный Docker socket и неинтерактивного
-sudo. Проверки читают состояние. Runner, сервер и лимиты остаются под
-управлением владельца.
+архитектура и статус `Idle`. Перед checkout задания Oracle проверяют имя
+Runner, пользователя `cresum-ci`, привилегированные группы, запись в системный
+Docker socket и неинтерактивный sudo. Проверки читают состояние. Runner,
+сервер и лимиты остаются под управлением владельца.
+
+Действующий профиль cgroup v2 подтверждён владельцем 05.12.2026.
+
+| Параметр systemd | Значение | Контроль cgroup v2 |
+| ---------------- | -------- | ------------------ |
+| `CPUQuota`       | `200%`   | `cpu.max`          |
+| `MemoryHigh`     | `8G`     | `memory.high`      |
+| `MemoryMax`      | `9G`     | `memory.max`       |
+| `CPUWeight`      | `50`     | `cpu.weight`       |
+
+CI сверяет значения сервиса и эффективные унаследованные лимиты CPU и RAM.
+Вес CPU читается из cgroup сервиса. `MemoryHigh` задаёт порог вытеснения
+памяти, `MemoryMax` задаёт жёсткий предел. Пилот от 03.12.2026 проверял
+предыдущий профиль с 150% CPU и 6 ГиБ RAM.
 
 GitHub регистрирует `workflow_dispatch` из ветки по умолчанию. Файл
 `.github/workflows/oracle-runner-smoke.yml` зарегистрирован через
@@ -71,8 +82,8 @@ GitHub регистрирует `workflow_dispatch` из ветки по умо�
 на выбранный workflow, или отдельный приватный репозиторий CI с доверенными
 авторами. См. [рекомендации GitHub для self-hosted runners](https://docs.github.com/en/actions/reference/security/secure-use#hardening-for-self-hosted-runners).
 
-Для повтора пилота откройте Actions → **Oracle ARM64 CI
-pilot** → **Run workflow** и выберите `main`.
+Ручной workflow в `main` фиксирует условия исходного пилота.
+Новый профиль проверяют задания обычного CI на доверенных push в `develop`.
 
 [Первый прогон на Oracle](https://github.com/FazuzuDE/CRESUM/actions/runs/47205683213)
 длился 19 мин 42 с. Подтверждены лимиты 150% CPU и 6 ГиБ RAM, Node.js
@@ -104,8 +115,8 @@ Oracle принимает `Quality checks` только по событию
 запуск и повторный запуск выполняет владелец. Oracle проверяет SHA этого
 события. Перед установкой зависимостей job проверяет Runner, лимиты и Node/npm.
 PR, ручные запуски обычного CI, остальные ветки и события обслуживает
-GitHub-hosted Runner. Имя и ID job, команды проверки, `Database contracts`
-и отдельный workflow macOS/Xcode сохраняются. Таймаут push в `develop`
+GitHub-hosted Runner. Имя и ID `Quality checks`, команды проверки и
+отдельный workflow macOS/Xcode сохраняются. Таймаут push в `develop`
 составляет 45 минут, на остальных событиях действует 25 минут.
 
 `scripts/ci-oracle-expo-export.sh` использует проверенный на Oracle rootless
@@ -118,18 +129,24 @@ QEMU из подписанного архива Ubuntu. Скрипт выпол�
 Runner. Проверка покрывает локальный Metro на сервере. Доступ с телефона
 зависит также от сети и устройства.
 
-После слияния откройте `Quality checks` первого запуска от владельца в
-`develop` и проверьте имя Runner, лимиты, итог экспорта и сводку Expo Preview.
-Для отката верните `runs-on: ubuntu-latest` в `jobs.quality` файла
-`.github/workflows/ci.yml`. Если уже создан Oracle job, отмените его
-в Actions и проверьте новый прогон с коммита отката.
+Первый [запуск в `develop` после PR №447](https://github.com/FazuzuDE/CRESUM/actions/runs/47568641903)
+показывает имя Runner, лимиты, итог экспорта и сводку Expo Preview.
+Для временного возврата обоих jobs на GitHub-hosted замените выражение выбора
+в `jobs.quality.runs-on` на `runs-on: &trusted-oracle-or-hosted ubuntu-latest`.
+Для возврата только PostgreSQL укажите `runs-on: ubuntu-latest` в
+`jobs.database`. После отката отмените оставшиеся Oracle jobs и проверьте
+новый прогон в Actions.
 
 ## Database contracts
 
-Перенос PostgreSQL 17 проверяется отдельным PR после успешного прогона
-`Quality checks` в `develop`. Для запуска Oracle используется временный
-кластер от пользователя `cresum-ci` с приватным Unix-сокетом. Доступ к
-системному Docker, дополнительные привилегии и увеличение квот не требуются.
+`Database contracts` использует то же правило выбора Runner. В обоих
+окружениях `scripts/ci-database-contracts.sh` распаковывает пакеты PostgreSQL
+17 из подписанных репозиториев PostgreSQL и Ubuntu в каталог текущего job.
+В job Oracle кластер запускает `cresum-ci` в пределах действующих лимитов.
+PostgreSQL принимает подключения через приватный Unix-сокет с peer-аутентификацией.
+Скрипт загружает прежние миграции и SQL-проверки с `ON_ERROR_STOP`, затем
+останавливает кластер и очищает временные файлы. Сводка Oracle включает пробы
+Expo Preview во время этого job. Системный Docker в CI PostgreSQL не используется.
 
 ## Что нужно для подключения
 
