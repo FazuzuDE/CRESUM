@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-inverted-row': [
+      'இன்வெர்டெட் ரோ',
+      'ஆஸ்திரேலியன் புல் அப்',
+      'பாரின் கீழ் உடல் எடை ரோ',
+      'ஓவர்ஹேண்ட் இன்வெர்டெட் ரோ',
+    ],
     'bodyweight-reverse-lunge': [
       'எடையில்லா ரிவர்ஸ் லஞ்ச்',
       'டம்பெல் இல்லாமல் பின்னோக்கி லஞ்ச்',

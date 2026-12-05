@@ -833,6 +833,15 @@ export default {
   'guide.kettlebell-goblet-squat.mistakes.2': 'धड कोसळणे: हलके वजन वापरा.',
   'guide.kettlebell-goblet-squat.adaptation':
     'ACE च्या केटलबेल सूचनांचा सारांश; आरामदायक नियंत्रित खोली आणि पूर्ण पायाचा आधार ठेवा.',
+  'guide.bodyweight-inverted-row.scope': 'बॉडीवेट इन्व्हर्टेड रो',
+  'guide.bodyweight-inverted-row.setup.0':
+    'खालचा बार दोन्ही बाजूंनी समान उंचीवर लॉक करा. खांद्यांपेक्षा थोडी रुंद वरून पकड घ्या आणि टाचा जमिनीवर ठेवा.',
+  'guide.bodyweight-inverted-row.movement.0':
+    'कोपरे मागे नेत छाती बारकडे खेचा. हात सरळ होईपर्यंत हळूहळू खाली या.',
+  'guide.bodyweight-inverted-row.checks.0':
+    'डोके, धड आणि पाय एका रेषेत ठेवा आणि टाचा हलवू नका.',
+  'guide.bodyweight-inverted-row.mistakes.0':
+    'शरीर हलवू नका, कंबर खाली सोडू नका आणि हनुवटी पुढे नेऊ नका.',
   'guide.bodyweight-reverse-lunge.scope': 'बॉडीवेट रिव्हर्स लंज',
   'guide.bodyweight-reverse-lunge.setup.0':
     'पाय नितंबांच्या रुंदीएवढे अंतर ठेवून उभे राहा आणि हात शरीराच्या बाजूला ठेवा.',

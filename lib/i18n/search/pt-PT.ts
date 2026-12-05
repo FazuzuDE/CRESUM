@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-inverted-row': [
+      'remada australiana',
+      'elevações australianas',
+      'remadas invertidas',
+      'remada invertida em pronação',
+    ],
     'bodyweight-reverse-lunge': [
       'afundos atrás sem peso',
       'afundo inverso com peso corporal',

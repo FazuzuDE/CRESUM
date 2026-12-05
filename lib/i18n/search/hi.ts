@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search-only aliases. They never change exercise identities or stored names.
   exercise: {
+    'bodyweight-inverted-row': [
+      'इनवर्टेड रो',
+      'ऑस्ट्रेलियन पुल अप',
+      'बार के नीचे बॉडीवेट रो',
+      'ओवरहैंड इनवर्टेड रो',
+    ],
     'bodyweight-reverse-lunge': [
       'बिना वजन रिवर्स लंज',
       'बिना डंबल पीछे की ओर लंज',

@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-inverted-row': [
+      'انورٹڈ رو',
+      'آسٹریلین پل اپ',
+      'بار کے نیچے باڈی ویٹ رو',
+      'اوور ہینڈ انورٹڈ رو',
+    ],
     'bodyweight-reverse-lunge': [
       'بغیر وزن ریورس لنج',
       'ڈمبل کے بغیر پیچھے کی طرف لنج',

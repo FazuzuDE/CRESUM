@@ -120,6 +120,8 @@ export default {
   'catalog.exercise.smith-machine-squat': 'Sentadilla en máquina Smith',
   'catalog.exercise.goblet-squat': 'Sentadilla goblet',
   'catalog.exercise.kettlebell-goblet-squat': 'Sentadilla goblet con pesa rusa',
+  'catalog.exercise.bodyweight-inverted-row':
+    'Remo invertido con peso corporal',
   'catalog.exercise.bodyweight-reverse-lunge': 'Zancada hacia atrás sin peso',
   'catalog.exercise.dumbbell-reverse-lunge':
     'Zancada hacia atrás con mancuernas',

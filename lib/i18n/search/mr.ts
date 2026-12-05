@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'bodyweight-inverted-row': [
+      'इन्व्हर्टेड रो',
+      'ऑस्ट्रेलियन पुल अप',
+      'बारखाली बॉडीवेट रो',
+      'ओव्हरहँड इन्व्हर्टेड रो',
+    ],
     'bodyweight-reverse-lunge': [
       'वजनाशिवाय रिव्हर्स लंज',
       'डंबेलशिवाय मागे लंज',

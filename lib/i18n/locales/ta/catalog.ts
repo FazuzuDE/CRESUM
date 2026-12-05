@@ -109,6 +109,7 @@ export default {
   'catalog.exercise.smith-machine-squat': 'ஸ்மித் இயந்திர ஸ்குவாட்',
   'catalog.exercise.goblet-squat': 'கோப்லெட் ஸ்குவாட்',
   'catalog.exercise.kettlebell-goblet-squat': 'கோப்லெட் ஸ்குவாட்',
+  'catalog.exercise.bodyweight-inverted-row': 'உடல் எடை இன்வெர்டெட் ரோ',
   'catalog.exercise.bodyweight-reverse-lunge': 'உடல் எடையுடன் ரிவர்ஸ் லஞ்ச்',
   'catalog.exercise.dumbbell-reverse-lunge': 'டம்பெல் ரிவர்ஸ் லஞ்ச்',
   'catalog.exercise.bulgarian-split-squat': 'பல்கேரியன் ஸ்பிளிட் ஸ்குவாட்',

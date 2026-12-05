@@ -928,6 +928,15 @@ export default {
     'Propadání trupu: použijte lehčí zátěž.',
   'guide.kettlebell-goblet-squat.adaptation':
     'Zkrácené pokyny ACE pro kettlebell. Dřep provádějte v pohodlné a kontrolované hloubce s celými chodidly na zemi.',
+  'guide.bodyweight-inverted-row.scope': 'Přítahy pod hrazdou nadhmatem',
+  'guide.bodyweight-inverted-row.setup.0':
+    'Zajisti nízkou hrazdu na obou stranách ve stejné výšce. Uchop ji nadhmatem o něco šíře než na šířku ramen a opři paty o zem.',
+  'guide.bodyweight-inverted-row.movement.0':
+    'Přitáhni hrudník k hrazdě a veď lokty dozadu. Plynule se spouštěj, dokud nejsou paže natažené.',
+  'guide.bodyweight-inverted-row.checks.0':
+    'Drž hlavu, trup a nohy v jedné linii a nehýbej patami.',
+  'guide.bodyweight-inverted-row.mistakes.0':
+    'Nehoupej se, nenech klesnout pánev a nevysunuj bradu.',
   'guide.bodyweight-reverse-lunge.scope': 'Výpad vzad bez závaží',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Postav se s chodidly na šířku boků a pažemi podél těla.',

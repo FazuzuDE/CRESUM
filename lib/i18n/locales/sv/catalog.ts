@@ -108,6 +108,7 @@ export default {
   'catalog.exercise.smith-machine-squat': 'Knäböj i Smithmaskin',
   'catalog.exercise.goblet-squat': 'Goblet squat med hantel',
   'catalog.exercise.kettlebell-goblet-squat': 'Goblet squat med kettlebell',
+  'catalog.exercise.bodyweight-inverted-row': 'Omvänd rodd med kroppsvikt',
   'catalog.exercise.bodyweight-reverse-lunge': 'Bakåtutfall utan vikt',
   'catalog.exercise.dumbbell-reverse-lunge': 'Bakåtutfall med hantlar',
   'catalog.exercise.bulgarian-split-squat': 'Bulgariska utfall med hantlar',

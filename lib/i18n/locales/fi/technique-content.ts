@@ -962,6 +962,15 @@ export default {
     'Jos vartalo painuu kasaan, käytä kevyempää painoa.',
   'guide.kettlebell-goblet-squat.adaptation':
     'ACE:n kahvakuulaohje on tiivistetty. Valitse luonteva syvyys ja pidä koko jalkapohja alustassa.',
+  'guide.bodyweight-inverted-row.scope': 'Kehonpainosoutu tangon alla',
+  'guide.bodyweight-inverted-row.setup.0':
+    'Lukitse matala tanko molemmilta puolilta samalle korkeudelle. Ota hieman hartioita leveämpi myötäote ja aseta kantapäät lattialle.',
+  'guide.bodyweight-inverted-row.movement.0':
+    'Vedä rintakehä kohti tankoa ja kyynärpäät taakse. Laskeudu hallitusti, kunnes kädet ovat suorina.',
+  'guide.bodyweight-inverted-row.checks.0':
+    'Pidä pää, vartalo ja jalat samassa linjassa ja kantapäät paikoillaan.',
+  'guide.bodyweight-inverted-row.mistakes.0':
+    'Älä heijaa, päästä lantiota notkahtamaan tai työnnä leukaa eteen.',
   'guide.bodyweight-reverse-lunge.scope': 'Askelkyykky taakse ilman painoja',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Seiso jalat lantion leveydellä ja kädet sivuilla.',

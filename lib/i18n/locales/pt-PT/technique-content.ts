@@ -965,6 +965,15 @@ export default {
     'Deixar o tronco ceder: use menos peso.',
   'guide.kettlebell-goblet-squat.adaptation':
     'Instruções da ACE para kettlebell, resumidas. Use uma profundidade cómoda e controlada e mantenha toda a planta do pé apoiada.',
+  'guide.bodyweight-inverted-row.scope': 'Remada invertida com peso corporal',
+  'guide.bodyweight-inverted-row.setup.0':
+    'Fixa uma barra baixa à mesma altura de ambos os lados. Segura-a em pronação, com as mãos ligeiramente mais afastadas do que os ombros, e apoia os calcanhares.',
+  'guide.bodyweight-inverted-row.movement.0':
+    'Puxa o peito em direcção à barra, levando os cotovelos para trás. Desce de forma controlada até estenderes os braços.',
+  'guide.bodyweight-inverted-row.checks.0':
+    'Mantém a cabeça, o tronco e as pernas alinhados, sem mexer os calcanhares.',
+  'guide.bodyweight-inverted-row.mistakes.0':
+    'Evita balançar, deixar cair a bacia ou avançar o queixo.',
   'guide.bodyweight-reverse-lunge.scope': 'Afundo atrás sem peso',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Fica de pé com os pés à largura das ancas e os braços ao lado do corpo.',

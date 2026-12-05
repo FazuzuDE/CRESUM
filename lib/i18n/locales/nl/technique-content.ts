@@ -986,6 +986,15 @@ export default {
     'Je romp laten inzakken: gebruik minder gewicht.',
   'guide.kettlebell-goblet-squat.adaptation':
     'Samengevat uit de kettlebellinstructies van ACE. Kies een comfortabele diepte die je beheerst en houd je hele voet op de grond.',
+  'guide.bodyweight-inverted-row.scope': 'Omgekeerd roeien met lichaamsgewicht',
+  'guide.bodyweight-inverted-row.setup.0':
+    'Zet een lage stang aan beide kanten op gelijke hoogte vast. Pak haar bovenhands iets breder dan je schouders en zet je hielen op de vloer.',
+  'guide.bodyweight-inverted-row.movement.0':
+    'Trek je borst naar de stang en beweeg je ellebogen naar achteren. Laat je beheerst zakken tot je armen gestrekt zijn.',
+  'guide.bodyweight-inverted-row.checks.0':
+    'Houd je hoofd, romp en benen in één lijn en laat je hielen op hun plek.',
+  'guide.bodyweight-inverted-row.mistakes.0':
+    'Zwaai niet, laat je heupen niet zakken en steek je kin niet uit.',
   'guide.bodyweight-reverse-lunge.scope':
     'Achterwaartse uitvalspas zonder gewicht',
   'guide.bodyweight-reverse-lunge.setup.0':

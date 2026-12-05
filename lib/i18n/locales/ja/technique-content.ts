@@ -931,6 +931,15 @@ export default {
     '上体が崩れる：軽い重さにします。',
   'guide.kettlebell-goblet-squat.adaptation':
     'ACEのケトルベルの説明を要約しています。無理なく制御できる深さを選び、足全体の支持を保ってください。',
+  'guide.bodyweight-inverted-row.scope': '自重の斜め懸垂',
+  'guide.bodyweight-inverted-row.setup.0':
+    '低いバーを両側とも同じ高さで固定します。肩幅より少し広い順手で握り、かかとを床につけます。',
+  'guide.bodyweight-inverted-row.movement.0':
+    '肘を後ろへ引き、胸をバーに近づけます。腕が伸びるまでゆっくり体を下ろします。',
+  'guide.bodyweight-inverted-row.checks.0':
+    '頭から脚まで一直線を保ち、かかとを動かしません。',
+  'guide.bodyweight-inverted-row.mistakes.0':
+    '体を振ったり、腰を落としたり、あごを突き出したりしないでください。',
   'guide.bodyweight-reverse-lunge.scope': '自重リバースランジ',
   'guide.bodyweight-reverse-lunge.setup.0':
     '足を腰幅に開いて立ち、腕は体の横に下ろします。',

@@ -931,6 +931,15 @@ export default {
     'دھڑ جھک کر سمٹے تو ہلکا وزن لیں۔',
   'guide.kettlebell-goblet-squat.adaptation':
     'ACE کی کیٹل بیل ہدایات کا خلاصہ ہے۔ آرام دہ اور قابو والی گہرائی رکھیں اور پورا پاؤں ٹکائیں۔',
+  'guide.bodyweight-inverted-row.scope': 'جسمانی وزن سے انورٹڈ رو',
+  'guide.bodyweight-inverted-row.setup.0':
+    'نیچی بار کو دونوں طرف ایک ہی اونچائی پر بند کریں۔ کندھوں سے ذرا چوڑی اوپر کی گرفت لیں اور ایڑیاں فرش پر رکھیں۔',
+  'guide.bodyweight-inverted-row.movement.0':
+    'کہنیاں پیچھے لے جاتے ہوئے سینہ بار کی طرف کھینچیں۔ بازو سیدھے ہونے تک آہستہ نیچے آئیں۔',
+  'guide.bodyweight-inverted-row.checks.0':
+    'سر، دھڑ اور ٹانگیں ایک سیدھ میں رکھیں اور ایڑیاں نہ ہلائیں۔',
+  'guide.bodyweight-inverted-row.mistakes.0':
+    'جھولیں نہیں، کولہے نیچے نہ گرنے دیں اور ٹھوڑی آگے نہ نکالیں۔',
   'guide.bodyweight-reverse-lunge.scope': 'جسمانی وزن سے ریورس لنج',
   'guide.bodyweight-reverse-lunge.setup.0':
     'پاؤں کولہوں کی چوڑائی پر رکھ کر کھڑے ہوں اور بازو پہلوؤں میں رکھیں۔',

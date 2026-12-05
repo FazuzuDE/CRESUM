@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-inverted-row': [
+      'podciąganie australijskie',
+      'wiosłowanie odwrócone pod sztangą',
+      'podciąganie poziome nachwytem',
+    ],
     'bodyweight-reverse-lunge': [
       'zakroki bez obciążenia',
       'wykroki w tył bez hantli',

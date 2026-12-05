@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-inverted-row': [
+      'inverted rows',
+      'australische pull-up',
+      'australische pull-ups',
+      'omgekeerde row met bovenhandse greep',
+    ],
     'bodyweight-reverse-lunge': [
       'achterwaartse uitvalspassen zonder gewicht',
       'reverse lunge met lichaamsgewicht',

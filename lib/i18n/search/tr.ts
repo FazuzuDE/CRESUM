@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-inverted-row': [
+      'australian pull-up',
+      'ters kürek çekiş',
+      'bar altında yatay çekiş',
+      'üstten tutuşla ters row',
+    ],
     'bodyweight-reverse-lunge': [
       'ağırlıksız geriye hamle',
       'dambılsız geri lunge',

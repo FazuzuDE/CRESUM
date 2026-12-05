@@ -2,6 +2,13 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-inverted-row': [
+      '反向划船',
+      '澳式引體向上',
+      '澳洲引體向上',
+      '低槓水平引體',
+      '正握反向划船',
+    ],
     'bodyweight-reverse-lunge': [
       '徒手反向弓步',
       '徒手後跨弓步',

@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-inverted-row': [
+      'australské přítahy',
+      'australské shyby',
+      'obrácené přítahy pod hrazdou',
+      'horizontální přítahy s vlastní vahou',
+    ],
     'bodyweight-reverse-lunge': [
       'výpady vzad bez závaží',
       'výpady dozadu s vlastní vahou',

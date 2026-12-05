@@ -1242,6 +1242,21 @@ export default flattenTechniqueText({
     adaptation:
       'Une profondeur confortable et contrôlée prime sur l’exemple sous le niveau des genoux de la source.',
   },
+  'bodyweight-inverted-row': {
+    scope: 'Tirage horizontal au poids du corps sous la barre',
+    setup: [
+      'Verrouille une barre basse à la même hauteur des deux côtés. Saisis-la en pronation, un peu plus large que les épaules, et pose les talons au sol.',
+    ],
+    movement: [
+      'Tire la poitrine vers la barre en ramenant les coudes en arrière. Redescends lentement jusqu’à tendre les bras.',
+    ],
+    checks: [
+      'Garde la tête, le tronc et les jambes alignés sans déplacer les talons.',
+    ],
+    mistakes: [
+      'Évite de te balancer, de laisser tomber le bassin ou d’avancer le menton.',
+    ],
+  },
   'bodyweight-reverse-lunge': {
     scope: 'Fente arrière au poids du corps',
     setup: [

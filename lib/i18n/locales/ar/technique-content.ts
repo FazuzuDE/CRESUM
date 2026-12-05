@@ -835,6 +835,15 @@ export default {
   'guide.kettlebell-goblet-squat.mistakes.2': 'انهيار الجذع: استخدم وزنًا أخف.',
   'guide.kettlebell-goblet-squat.adaptation':
     'إرشادات ACE للكيتل بيل مختصرة؛ استخدم عمقًا مريحًا متحكمًا فيه وأسند كامل القدم.',
+  'guide.bodyweight-inverted-row.scope': 'التجديف المعكوس بوزن الجسم',
+  'guide.bodyweight-inverted-row.setup.0':
+    'ثبّت القضيب المنخفض على الارتفاع نفسه من الجانبين. أمسكه بقبضة علوية أوسع قليلاً من الكتفين وضع كعبيك على الأرض.',
+  'guide.bodyweight-inverted-row.movement.0':
+    'اسحب صدرك نحو القضيب مع توجيه المرفقين إلى الخلف. انزل بتحكّم حتى تستقيم الذراعان.',
+  'guide.bodyweight-inverted-row.checks.0':
+    'أبقِ الرأس والجذع والساقين على خط واحد والكعبين ثابتين.',
+  'guide.bodyweight-inverted-row.mistakes.0':
+    'لا تتأرجح ولا تدع الحوض يهبط ولا تمد ذقنك إلى الأمام.',
   'guide.bodyweight-reverse-lunge.scope': 'اندفاع خلفي بوزن الجسم',
   'guide.bodyweight-reverse-lunge.setup.0':
     'قف والقدمان بعرض الوركين والذراعان إلى جانبي الجسم.',

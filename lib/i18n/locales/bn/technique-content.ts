@@ -854,6 +854,15 @@ export default {
   'guide.kettlebell-goblet-squat.mistakes.2': 'ধড় ভেঙে পড়া: হালকা ওজন নিন।',
   'guide.kettlebell-goblet-squat.adaptation':
     'ACE কেটলবেল নির্দেশনার সংক্ষেপ; আরামদায়ক নিয়ন্ত্রিত গভীরতা ও পুরো পায়ের সাপোর্ট রাখুন।',
+  'guide.bodyweight-inverted-row.scope': 'বডিওয়েট ইনভার্টেড রো',
+  'guide.bodyweight-inverted-row.setup.0':
+    'নিচু বারটি দুই পাশে সমান উচ্চতায় আটকে দিন। কাঁধের চেয়ে একটু চওড়া করে ওপর থেকে ধরুন এবং গোড়ালি মেঝেতে রাখুন।',
+  'guide.bodyweight-inverted-row.movement.0':
+    'কনুই পেছনে নিয়ে বুক বারের দিকে টানুন। বাহু সোজা হওয়া পর্যন্ত নিয়ন্ত্রণ রেখে নামুন।',
+  'guide.bodyweight-inverted-row.checks.0':
+    'মাথা, ধড় ও পা একই রেখায় রাখুন এবং গোড়ালি সরাবেন না।',
+  'guide.bodyweight-inverted-row.mistakes.0':
+    'দুলবেন না, নিতম্ব নামতে দেবেন না বা চিবুক সামনে বাড়াবেন না।',
   'guide.bodyweight-reverse-lunge.scope': 'বডিওয়েট রিভার্স লাঞ্জ',
   'guide.bodyweight-reverse-lunge.setup.0':
     'পা নিতম্বের সমান ফাঁক রেখে দাঁড়ান, হাত শরীরের পাশে রাখুন।',

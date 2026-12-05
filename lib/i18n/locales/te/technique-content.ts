@@ -840,6 +840,15 @@ export default {
   'guide.kettlebell-goblet-squat.mistakes.2': 'మొండెం కుంగితే తక్కువ బరువు వాడండి.',
   'guide.kettlebell-goblet-squat.adaptation':
     'ఇవి ACE కెటిల్‌బెల్ సూచనల సారాంశం. సౌకర్యమైన లోతు వాడి పాదం మొత్తాన్ని ఆనించి ఉంచండి.',
+  'guide.bodyweight-inverted-row.scope': 'శరీర బరువుతో ఇన్వర్టెడ్ రో',
+  'guide.bodyweight-inverted-row.setup.0':
+    'తక్కువ ఎత్తులోని బార్‌ను రెండు వైపులా ఒకే ఎత్తులో బిగించండి. భుజాల కంటే కొద్దిగా వెడల్పుగా పై నుంచి పట్టుకుని మడమలను నేలపై ఉంచండి.',
+  'guide.bodyweight-inverted-row.movement.0':
+    'మోచేతులను వెనక్కి తీసుకెళ్తూ ఛాతీని బార్ వైపు లాగండి. చేతులు నిటారుగా అయ్యే వరకు నియంత్రణతో కిందకు దిగండి.',
+  'guide.bodyweight-inverted-row.checks.0':
+    'తల, మొండెం, కాళ్లను ఒకే రేఖలో ఉంచి మడమలను కదపవద్దు.',
+  'guide.bodyweight-inverted-row.mistakes.0':
+    'ఊగవద్దు, నడుమును కిందకు వదలవద్దు, గడ్డాన్ని ముందుకు చాచవద్దు.',
   'guide.bodyweight-reverse-lunge.scope': 'శరీర బరువుతో రివర్స్ లంజ్',
   'guide.bodyweight-reverse-lunge.setup.0':
     'పాదాలను నడుము వెడల్పులో ఉంచి, చేతులను పక్కలకు వదిలి నిటారుగా నిలబడండి.',

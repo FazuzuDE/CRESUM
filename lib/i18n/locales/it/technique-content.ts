@@ -961,6 +961,15 @@ export default {
     'Trappola che collassa: usa un peso più leggero.',
   'guide.kettlebell-goblet-squat.adaptation':
     "ACE kettlebell istruzioni condensate; utilizzare una comoda profondità controllata e mantenere l'intero piede supportato.",
+  'guide.bodyweight-inverted-row.scope': 'Rematore inverso a corpo libero',
+  'guide.bodyweight-inverted-row.setup.0':
+    'Blocca una sbarra bassa alla stessa altezza sui due lati. Afferrala in pronazione poco oltre la larghezza delle spalle e appoggia i talloni.',
+  'guide.bodyweight-inverted-row.movement.0':
+    'Tira il petto verso la sbarra portando indietro i gomiti. Scendi con controllo fino a distendere le braccia.',
+  'guide.bodyweight-inverted-row.checks.0':
+    'Mantieni testa, busto e gambe allineati e i talloni fermi.',
+  'guide.bodyweight-inverted-row.mistakes.0':
+    'Non oscillare, non abbassare il bacino e non sporgere il mento.',
   'guide.bodyweight-reverse-lunge.scope': 'Affondo indietro a corpo libero',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stai in piedi con i piedi alla larghezza del bacino e le braccia lungo i fianchi.',

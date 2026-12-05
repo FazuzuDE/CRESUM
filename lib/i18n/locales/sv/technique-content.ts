@@ -951,6 +951,15 @@ export default {
     'Bålen faller ihop: använd en lättare vikt.',
   'guide.kettlebell-goblet-squat.adaptation':
     'Sammanfattning av ACE:s kettlebellinstruktioner. Välj ett bekvämt djup du kan kontrollera och ha hela foten i golvet.',
+  'guide.bodyweight-inverted-row.scope': 'Omvänd rodd med kroppsvikt',
+  'guide.bodyweight-inverted-row.setup.0':
+    'Lås en låg stång på samma höjd på båda sidor. Ta ett överhandsgrepp något bredare än axlarna och sätt hälarna i golvet.',
+  'guide.bodyweight-inverted-row.movement.0':
+    'Dra bröstet mot stången och för armbågarna bakåt. Sänk dig kontrollerat tills armarna är raka.',
+  'guide.bodyweight-inverted-row.checks.0':
+    'Håll huvud, bål och ben i linje och hälarna stilla.',
+  'guide.bodyweight-inverted-row.mistakes.0':
+    'Undvik att gunga, tappa höften eller skjuta fram hakan.',
   'guide.bodyweight-reverse-lunge.scope': 'Bakåtutfall utan vikt',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stå med fötterna höftbrett isär och armarna längs sidorna.',

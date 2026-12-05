@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'bodyweight-inverted-row': [
+      '인버티드 로우',
+      '호주식 풀업',
+      '오스트레일리안 풀업',
+      '오버핸드 인버티드 로우',
+    ],
     'bodyweight-reverse-lunge': [
       '맨몸 백 런지',
       '덤벨 없는 리버스 런지',

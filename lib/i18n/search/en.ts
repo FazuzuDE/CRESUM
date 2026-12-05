@@ -3,6 +3,16 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-inverted-row': [
+      'inverted rows',
+      'bodyweight rows under a bar',
+      'Australian pull-up',
+      'Australian pull-ups',
+      'overhand inverted row',
+      'inverted row',
+      'Smith machine inverted row',
+      'Australian row',
+    ],
     'bodyweight-reverse-lunge': [
       'bodyweight reverse lunges',
       'reverse lunges without weights',

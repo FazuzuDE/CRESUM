@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'bodyweight-inverted-row': [
+      '斜め懸垂',
+      'インバーテッドロー',
+      'オーストラリアンプルアップ',
+      '順手の斜め懸垂',
+    ],
     'bodyweight-reverse-lunge': [
       'リバースランジ 自重',
       'バックランジ 自重',

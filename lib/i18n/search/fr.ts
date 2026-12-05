@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-inverted-row': [
+      'rowing inversé',
+      'tractions australiennes',
+      'traction australienne',
+      'tirage inversé à la barre en pronation',
+    ],
     'bodyweight-reverse-lunge': [
       'fentes arrière sans poids',
       'fente arrière sans haltères',

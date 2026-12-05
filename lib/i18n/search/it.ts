@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-inverted-row': [
+      'rematore invertito alla sbarra',
+      'trazioni australiane',
+      'trazione australiana',
+      'inverted row presa prona',
+    ],
     'bodyweight-reverse-lunge': [
       'affondi indietro a corpo libero',
       'affondo inverso senza pesi',

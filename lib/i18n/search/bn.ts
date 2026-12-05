@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'bodyweight-inverted-row': [
+      'ইনভার্টেড রো',
+      'অস্ট্রেলিয়ান পুল আপ',
+      'বারের নিচে বডিওয়েট রো',
+      'ওভারহ্যান্ড ইনভার্টেড রো',
+    ],
     'bodyweight-reverse-lunge': [
       'ওজন ছাড়া রিভার্স লাঞ্জ',
       'ডাম্বেল ছাড়া পেছনের লাঞ্জ',

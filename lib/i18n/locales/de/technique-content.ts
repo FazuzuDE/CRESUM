@@ -1229,6 +1229,21 @@ export default flattenTechniqueText({
     adaptation:
       'Kontrollierte angenehme Tiefe hat Vorrang vor dem Beispiel unterhalb der Kniehöhe aus der Quelle.',
   },
+  'bodyweight-inverted-row': {
+    scope: 'Umgekehrtes Rudern mit Körpergewicht',
+    setup: [
+      'Fixiere eine tiefe Stange auf beiden Seiten auf gleicher Höhe. Greife sie im Obergriff etwas weiter als schulterbreit und setze die Fersen auf.',
+    ],
+    movement: [
+      'Ziehe die Brust zur Stange und führe die Ellenbogen nach hinten. Senke dich kontrolliert ab, bis die Arme gestreckt sind.',
+    ],
+    checks: [
+      'Halte Kopf, Rumpf und Beine in einer Linie und die Fersen ruhig.',
+    ],
+    mistakes: [
+      'Vermeide Schwung, ein Absinken der Hüfte und ein Vorstrecken des Kinns.',
+    ],
+  },
   'bodyweight-reverse-lunge': {
     scope: 'Rückwärts-Ausfallschritt ohne Gewicht',
     setup: ['Stehe hüftbreit, die Arme locker neben dem Körper.'],

@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'bodyweight-inverted-row': [
+      'australian pull-up',
+      'australian pull up',
+      'bodyweight row di bawah palang',
+      'inverted row genggaman pronasi',
+    ],
     'bodyweight-reverse-lunge': [
       'reverse lunge tanpa beban',
       'lunge mundur tanpa dumbel',

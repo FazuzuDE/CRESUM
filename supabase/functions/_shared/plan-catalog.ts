@@ -36,6 +36,7 @@ export default {
   'pec-deck-fly': 'pec-deck-fly',
   'incline-push-up': 'incline-push-up',
   'push-up': 'push-up',
+  'bodyweight-inverted-row': 'bodyweight-inverted-row',
   'barbell-bent-over-row': 'barbell-bent-over-row',
   'cable-rope-face-pull': 'cable-rope-face-pull',
   'seated-cable-row': 'seated-cable-row',

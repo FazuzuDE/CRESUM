@@ -964,6 +964,15 @@ export default {
     'Hvis overkroppen faller sammen, velg en lettere vekt.',
   'guide.kettlebell-goblet-squat.adaptation':
     'ACEs instruksjoner med kettlebell er forkortet. Velg en behagelig dybde du kontrollerer, og behold hele foten i gulvet.',
+  'guide.bodyweight-inverted-row.scope': 'Omvendt roing med kroppsvekt',
+  'guide.bodyweight-inverted-row.setup.0':
+    'Lås en lav stang i samme høyde på begge sider. Ta et overhåndsgrep litt bredere enn skuldrene og sett hælene i gulvet.',
+  'guide.bodyweight-inverted-row.movement.0':
+    'Trekk brystet mot stangen og før albuene bakover. Senk deg rolig til armene er strake.',
+  'guide.bodyweight-inverted-row.checks.0':
+    'Hold hodet, overkroppen og beina på linje, og la hælene ligge i ro.',
+  'guide.bodyweight-inverted-row.mistakes.0':
+    'Ikke sving, senk hoftene eller skyv haken frem.',
   'guide.bodyweight-reverse-lunge.scope': 'Bakoverutfall uten vekter',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stå med føttene i hoftebredde og armene langs siden.',
