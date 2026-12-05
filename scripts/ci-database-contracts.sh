@@ -33,6 +33,7 @@ esac
 # Download authenticated packages and extract them to the job directory.
 # Package install scripts and system PostgreSQL services are never run.
 mkdir -p "$work"/{apt-conf.d,lists,cache,pg,socket}
+: > "$work/status"
 curl --fail --silent --show-error --location --max-time 30 \
   https://www.postgresql.org/media/keys/ACCC4CF8.asc --output "$work/pgdg.asc"
 printf '%s  %s\n' 0144068502a1eddd2a0280ede10ef607d1ec592ce819940991203941564e8e76 "$work/pgdg.asc" |
@@ -43,6 +44,7 @@ Dir::Etc::parts "$work/apt-conf.d";
 Dir::Etc::sourcelist "$work/sources.list";
 Dir::Etc::sourceparts "$work/apt-conf.d";
 Dir::State::lists "$work/lists";
+Dir::State::status "$work/status";
 Dir::Cache "$work/cache";
 Acquire::Languages "none";
 APT::Update::Error-Mode "any";
