@@ -121,6 +121,8 @@ export default {
   'catalog.exercise.smith-machine-squat': 'Squat op de Smith-machine',
   'catalog.exercise.goblet-squat': 'Goblet squat met dumbbell',
   'catalog.exercise.kettlebell-goblet-squat': 'Goblet squat met kettlebell',
+  'catalog.exercise.bodyweight-reverse-lunge':
+    'Achterwaartse uitvalspas zonder gewicht',
   'catalog.exercise.dumbbell-reverse-lunge':
     'Achterwaartse uitvalspas met dumbbells',
   'catalog.exercise.bulgarian-split-squat': 'Bulgaarse split squat',

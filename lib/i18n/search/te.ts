@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-reverse-lunge': [
+      'బరువులు లేకుండా రివర్స్ లంజ్',
+      'డంబెల్స్ లేకుండా వెనుకకు లంజ్',
+      'బాడీవెయిట్ రివర్స్ లంజ్',
+    ],
     'bodyweight-glute-bridge': [
       'బరువు లేకుండా గ్లూట్ బ్రిడ్జ్',
       'నేలపై గ్లూట్ బ్రిడ్జ్',

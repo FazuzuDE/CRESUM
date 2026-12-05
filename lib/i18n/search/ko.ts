@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'bodyweight-reverse-lunge': [
+      '맨몸 백 런지',
+      '덤벨 없는 리버스 런지',
+      '무게 없이 하는 백런지',
+    ],
     'bodyweight-glute-bridge': [
       '맨몸 힙 브릿지',
       '바닥 힙 브리지',

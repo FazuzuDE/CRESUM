@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-reverse-lunge': [
+      'випад назад без ваги',
+      'зворотні випади без обтяження',
+      'випади назад із власною вагою',
+      'випади назад без гантелей',
+    ],
     'bodyweight-glute-bridge': [
       'сідничний місток на підлозі',
       'підйом таза лежачи',

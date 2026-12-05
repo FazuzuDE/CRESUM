@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-reverse-lunge': [
+      'Rückwärts-Ausfallschritte ohne Gewicht',
+      'Ausfallschritte nach hinten ohne Gewichte',
+      'Ausfallschritt rückwärts mit Körpergewicht',
+      'Reverse Lunge ohne Hanteln',
+    ],
     'bodyweight-glute-bridge': [
       'Gesäßbrücke',
       'Beckenheben ohne Gewicht',

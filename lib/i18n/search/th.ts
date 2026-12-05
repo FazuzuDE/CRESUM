@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-reverse-lunge': [
+      'ลันจ์ถอยหลังไม่ใช้เวท',
+      'รีเวิร์สลันจ์ไม่ใช้ดัมเบล',
+      'ลันจ์ถอยหลังด้วยน้ำหนักตัว',
+    ],
     'bodyweight-glute-bridge': [
       'สะพานก้นไม่ใช้เวท',
       'นอนยกสะโพกบนพื้น',

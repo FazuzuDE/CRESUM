@@ -1285,6 +1285,25 @@ export const techniqueCatalog = {
     adaptation:
       'ACE kettlebell instructions condensed; use a comfortable controlled depth and keep the whole foot supported.',
   },
+  'bodyweight-reverse-lunge': {
+    revision: 1,
+    scope: 'Bodyweight Reverse Lunge',
+    setup: [
+      'Stand with your feet hip-width apart and your arms at your sides.',
+    ],
+    movement: [
+      'Step back onto the ball of one foot and bend both knees. Press through the front foot to stand and return to the start. Repeat on both sides.',
+    ],
+    checks: [
+      'Keep the front foot flat and the front knee tracking in the direction of your toes. Lower the rear knee without striking the floor.',
+    ],
+    mistakes: [
+      'Avoid placing both feet on a single line.',
+      'Lower smoothly instead of dropping into the lunge.',
+      'If the front knee falls inward, shorten the range.',
+    ],
+    sources: ['tcr-bodyweight-reverse-lunge'],
+  },
   'dumbbell-reverse-lunge': {
     revision: 1,
     scope: 'Dumbbells at sides; backward step.',

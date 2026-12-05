@@ -545,6 +545,16 @@ export const exerciseLibrary = [
     movementPattern: 'squat',
   }),
   exercise({
+    id: 'bodyweight-reverse-lunge',
+    name: 'Bodyweight Reverse Lunge',
+    measurement: 'repetitions',
+    primaryMuscles: ['quadriceps', 'glutes'],
+    secondaryMuscles: ['hamstrings', 'adductors'],
+    equipment: ['bodyweight'],
+    movementPattern: 'lunge',
+    perSide: true,
+  }),
+  exercise({
     id: 'dumbbell-reverse-lunge',
     name: 'Dumbbell Reverse Lunge',
     primaryMuscles: ['quadriceps', 'glutes'],

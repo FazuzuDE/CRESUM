@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-reverse-lunge': [
+      'ağırlıksız geriye hamle',
+      'dambılsız geri lunge',
+      'ağırlıksız ters lunge',
+    ],
     'bodyweight-glute-bridge': [
       'yerde ağırlıksız kalça köprüsü',
       'ağırlıksız kalça köprüsü',

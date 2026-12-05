@@ -951,6 +951,19 @@ export default {
     'Bålen faller ihop: använd en lättare vikt.',
   'guide.kettlebell-goblet-squat.adaptation':
     'Sammanfattning av ACE:s kettlebellinstruktioner. Välj ett bekvämt djup du kan kontrollera och ha hela foten i golvet.',
+  'guide.bodyweight-reverse-lunge.scope': 'Bakåtutfall utan vikt',
+  'guide.bodyweight-reverse-lunge.setup.0':
+    'Stå med fötterna höftbrett isär och armarna längs sidorna.',
+  'guide.bodyweight-reverse-lunge.movement.0':
+    'Ta ett steg bakåt, sätt ner framfoten och böj båda knäna. Tryck ifrån med främre foten och återgå till stående. Upprepa på båda sidor.',
+  'guide.bodyweight-reverse-lunge.checks.0':
+    'Håll främre foten plant i golvet och låt främre knät följa tårnas riktning. Sänk bakre knät utan att slå det i golvet.',
+  'guide.bodyweight-reverse-lunge.mistakes.0':
+    'Fötterna hamnar på samma linje: öka avståndet i sidled.',
+  'guide.bodyweight-reverse-lunge.mistakes.1':
+    'Du faller ner i utfallet: kontrollera steget och sänkningen.',
+  'guide.bodyweight-reverse-lunge.mistakes.2':
+    'Knät faller inåt: minska rörelseomfånget.',
   'guide.dumbbell-reverse-lunge.scope': 'Utfall bakåt med hantlar vid sidorna.',
   'guide.dumbbell-reverse-lunge.setup.0':
     'Stå stadigt med hantlarna vid låren.',

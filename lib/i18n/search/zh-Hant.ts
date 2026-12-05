@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-reverse-lunge': [
+      '徒手反向弓步',
+      '徒手後跨弓步',
+      '無負重後撤弓步蹲',
+      '不用啞鈴的後撤弓步',
+    ],
     'bodyweight-glute-bridge': [
       '徒手臀橋',
       '地板臀橋',

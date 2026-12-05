@@ -934,6 +934,18 @@ export default {
     'Trunk colapso: use um peso mais leve.',
   'guide.kettlebell-goblet-squat.adaptation':
     'Instruções condensadas ACE kettlebell; use uma profundidade controlada confortável e mantenha todo o pé apoiado.',
+  'guide.bodyweight-reverse-lunge.scope': 'Afundo reverso sem peso',
+  'guide.bodyweight-reverse-lunge.setup.0':
+    'Fique em pé com os pés na largura do quadril e os braços ao lado do corpo.',
+  'guide.bodyweight-reverse-lunge.movement.0':
+    'Dê um passo para trás apoiando a parte da frente do pé e dobre os dois joelhos. Empurre o chão com o pé da frente para voltar à posição inicial. Repita dos dois lados.',
+  'guide.bodyweight-reverse-lunge.checks.0':
+    'Mantenha o pé da frente todo apoiado e o joelho alinhado com os dedos. Abaixe o joelho de trás sem bater no chão.',
+  'guide.bodyweight-reverse-lunge.mistakes.0':
+    'Posição estreita da corda bamba: espaçamento alargado.',
+  'guide.bodyweight-reverse-lunge.mistakes.1': 'Descendo: controle o passo.',
+  'guide.bodyweight-reverse-lunge.mistakes.2':
+    'Colapso do joelho: reduzir o alcance.',
   'guide.dumbbell-reverse-lunge.scope':
     'Afundo para trás com halteres nas laterais do corpo.',
   'guide.dumbbell-reverse-lunge.setup.0':

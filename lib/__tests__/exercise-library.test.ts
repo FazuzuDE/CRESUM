@@ -45,6 +45,7 @@ describe('canonical exercise metadata', () => {
               'rotary-torso',
               'bodyweight-squat',
               'bodyweight-glute-bridge',
+              'bodyweight-reverse-lunge',
               'dead-bug',
               'bird-dog',
               'selectorized-preacher-curl',

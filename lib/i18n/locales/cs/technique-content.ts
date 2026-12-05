@@ -928,6 +928,19 @@ export default {
     'Propadání trupu: použijte lehčí zátěž.',
   'guide.kettlebell-goblet-squat.adaptation':
     'Zkrácené pokyny ACE pro kettlebell. Dřep provádějte v pohodlné a kontrolované hloubce s celými chodidly na zemi.',
+  'guide.bodyweight-reverse-lunge.scope': 'Výpad vzad bez závaží',
+  'guide.bodyweight-reverse-lunge.setup.0':
+    'Postav se s chodidly na šířku boků a pažemi podél těla.',
+  'guide.bodyweight-reverse-lunge.movement.0':
+    'Kroč jednou nohou vzad na přední část chodidla a pokrč obě kolena. Zatlač předním chodidlem do podlahy a vrať se do stoje. Opakuj na obě strany.',
+  'guide.bodyweight-reverse-lunge.checks.0':
+    'Přední chodidlo nech celé na zemi a přední koleno veď stejným směrem jako prsty. Zadní koleno spouštěj bez nárazu do podlahy.',
+  'guide.bodyweight-reverse-lunge.mistakes.0':
+    'Chodidla v jedné úzké linii: zvětšete boční odstup.',
+  'guide.bodyweight-reverse-lunge.mistakes.1':
+    'Prudké klesnutí: veďte krok pod kontrolou.',
+  'guide.bodyweight-reverse-lunge.mistakes.2':
+    'Padání kolena dovnitř: zkraťte rozsah.',
   'guide.dumbbell-reverse-lunge.scope': 'Krok vzad s jednoručkami po stranách.',
   'guide.dumbbell-reverse-lunge.setup.0':
     'Postavte se stabilně s jednoručkami vedle stehen.',

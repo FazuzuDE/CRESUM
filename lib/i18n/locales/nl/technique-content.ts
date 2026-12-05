@@ -986,6 +986,20 @@ export default {
     'Je romp laten inzakken: gebruik minder gewicht.',
   'guide.kettlebell-goblet-squat.adaptation':
     'Samengevat uit de kettlebellinstructies van ACE. Kies een comfortabele diepte die je beheerst en houd je hele voet op de grond.',
+  'guide.bodyweight-reverse-lunge.scope':
+    'Achterwaartse uitvalspas zonder gewicht',
+  'guide.bodyweight-reverse-lunge.setup.0':
+    'Ga staan met je voeten op heupbreedte en je armen langs je lichaam.',
+  'guide.bodyweight-reverse-lunge.movement.0':
+    'Stap met één voet achteruit, land op de voorvoet en buig beide knieën. Duw met je voorste voet af en kom terug tot stand. Herhaal aan beide kanten.',
+  'guide.bodyweight-reverse-lunge.checks.0':
+    'Houd je voorste voet plat en laat je voorste knie in de richting van je tenen bewegen. Laat de achterste knie niet op de grond vallen.',
+  'guide.bodyweight-reverse-lunge.mistakes.0':
+    'Je voeten op één lijn zetten: houd meer zijwaartse afstand tussen je voeten.',
+  'guide.bodyweight-reverse-lunge.mistakes.1':
+    'Te snel naar beneden zakken: houd de stap onder controle.',
+  'guide.bodyweight-reverse-lunge.mistakes.2':
+    'Je knie naar binnen laten vallen: maak de beweging kleiner.',
   'guide.dumbbell-reverse-lunge.scope':
     'Uitvalspas naar achteren met dumbbells naast je lichaam.',
   'guide.dumbbell-reverse-lunge.setup.0':

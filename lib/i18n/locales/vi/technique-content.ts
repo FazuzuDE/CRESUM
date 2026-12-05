@@ -867,6 +867,18 @@ export default {
     'Thân sụp xuống: dùng tạ nhẹ hơn.',
   'guide.kettlebell-goblet-squat.adaptation':
     'Tóm lược hướng dẫn tạ ấm của ACE; dùng độ sâu thoải mái có kiểm soát và đỡ toàn bộ bàn chân.',
+  'guide.bodyweight-reverse-lunge.scope': 'Chùng chân lùi không tạ',
+  'guide.bodyweight-reverse-lunge.setup.0':
+    'Đứng hai chân rộng bằng hông, hai tay thả dọc thân người.',
+  'guide.bodyweight-reverse-lunge.movement.0':
+    'Bước một chân ra sau, tiếp đất bằng phần trước bàn chân rồi gập cả hai gối. Đạp qua bàn chân trước để đứng lên và trở về tư thế ban đầu. Lặp lại hai bên.',
+  'guide.bodyweight-reverse-lunge.checks.0':
+    'Giữ cả bàn chân trước trên sàn và để gối trước hướng theo các ngón chân. Hạ gối sau mà không để gối đập xuống sàn.',
+  'guide.bodyweight-reverse-lunge.mistakes.0':
+    'Đặt chân hẹp như đi dây: tăng khoảng cách ngang.',
+  'guide.bodyweight-reverse-lunge.mistakes.1': 'Thả người rơi: kiểm soát bước.',
+  'guide.bodyweight-reverse-lunge.mistakes.2':
+    'Gối sụp vào trong: giảm biên độ.',
   'guide.dumbbell-reverse-lunge.scope': 'Tạ đơn ở hai bên; bước lùi.',
   'guide.dumbbell-reverse-lunge.setup.0': 'Đứng vững, giữ tạ đơn cạnh đùi.',
   'guide.dumbbell-reverse-lunge.movement.0':

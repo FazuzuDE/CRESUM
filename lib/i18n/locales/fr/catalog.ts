@@ -122,6 +122,8 @@ export default {
   'catalog.exercise.leg-press': 'Presse à cuisses',
   'catalog.exercise.smith-machine-squat': 'Squat à la machine Smith',
   'catalog.exercise.goblet-squat': 'Goblet squat',
+  'catalog.exercise.bodyweight-reverse-lunge':
+    'Fente arrière au poids du corps',
   'catalog.exercise.dumbbell-reverse-lunge': 'Fentes arrière aux haltères',
   'catalog.exercise.bulgarian-split-squat': 'Squat bulgare',
   'catalog.exercise.leg-extension': 'Extension des jambes à la machine',

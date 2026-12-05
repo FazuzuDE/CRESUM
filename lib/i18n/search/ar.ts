@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'bodyweight-reverse-lunge': [
+      'تمرين الاندفاع للخلف بدون أوزان',
+      'اندفاع عكسي بدون دمبل',
+      'اندفاع خلفي دون أثقال',
+    ],
     'bodyweight-glute-bridge': [
       'جسر الأرداف على الأرض',
       'جسر الورك دون أوزان',

@@ -840,6 +840,19 @@ export default {
   'guide.kettlebell-goblet-squat.mistakes.2': 'మొండెం కుంగితే తక్కువ బరువు వాడండి.',
   'guide.kettlebell-goblet-squat.adaptation':
     'ఇవి ACE కెటిల్‌బెల్ సూచనల సారాంశం. సౌకర్యమైన లోతు వాడి పాదం మొత్తాన్ని ఆనించి ఉంచండి.',
+  'guide.bodyweight-reverse-lunge.scope': 'శరీర బరువుతో రివర్స్ లంజ్',
+  'guide.bodyweight-reverse-lunge.setup.0':
+    'పాదాలను నడుము వెడల్పులో ఉంచి, చేతులను పక్కలకు వదిలి నిటారుగా నిలబడండి.',
+  'guide.bodyweight-reverse-lunge.movement.0':
+    'ఒక పాదాన్ని వెనక్కి వేసి, దాని ముందుభాగంపై ఆనించి రెండు మోకాళ్లను వంచండి. ముందు పాదంతో నేలను నెట్టి మొదటి స్థితికి రండి. రెండు వైపులా చేయండి.',
+  'guide.bodyweight-reverse-lunge.checks.0':
+    'ముందు పాదం మొత్తం నేలపై ఉండాలి; ముందు మోకాలు కాలి వేళ్ల దిశలో కదలాలి. వెనుక మోకాలిని నేలకు తగలకుండా దించండి.',
+  'guide.bodyweight-reverse-lunge.mistakes.0':
+    'పాదాలు ఒకే సన్నని రేఖపై ఉంటే దూరం పెంచండి.',
+  'guide.bodyweight-reverse-lunge.mistakes.1':
+    'ఒక్కసారిగా పడకుండా అడుగును అదుపు చేయండి.',
+  'guide.bodyweight-reverse-lunge.mistakes.2':
+    'మోకాలు లోపలికి వస్తే కదలిక పరిధి తగ్గించండి.',
   'guide.dumbbell-reverse-lunge.scope': 'పక్కన డంబెల్లతో వెనక్కి అడుగు.',
   'guide.dumbbell-reverse-lunge.setup.0':
     'డంబెల్లను తొడల పక్కన పట్టుకుని స్థిరంగా నిలబడండి.',

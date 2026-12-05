@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-reverse-lunge': [
+      'بغیر وزن ریورس لنج',
+      'ڈمبل کے بغیر پیچھے کی طرف لنج',
+      'باڈی ویٹ ریورس لنج',
+    ],
     'bodyweight-glute-bridge': [
       'بغیر وزن گلوٹ برج',
       'فرش پر گلوٹ برج',

@@ -107,6 +107,7 @@ export default {
   'catalog.exercise.smith-machine-squat': '스미스 머신 스쿼트',
   'catalog.exercise.goblet-squat': '고블릿 스쿼트',
   'catalog.exercise.kettlebell-goblet-squat': '고블릿 스쿼트',
+  'catalog.exercise.bodyweight-reverse-lunge': '맨몸 리버스 런지',
   'catalog.exercise.dumbbell-reverse-lunge': '덤벨 리버스 런지',
   'catalog.exercise.bulgarian-split-squat': '불가리안 스플릿 스쿼트',
   'catalog.exercise.leg-extension': '레그 익스텐션',

@@ -964,6 +964,19 @@ export default {
     'Hvis overkroppen faller sammen, velg en lettere vekt.',
   'guide.kettlebell-goblet-squat.adaptation':
     'ACEs instruksjoner med kettlebell er forkortet. Velg en behagelig dybde du kontrollerer, og behold hele foten i gulvet.',
+  'guide.bodyweight-reverse-lunge.scope': 'Bakoverutfall uten vekter',
+  'guide.bodyweight-reverse-lunge.setup.0':
+    'Stå med føttene i hoftebredde og armene langs siden.',
+  'guide.bodyweight-reverse-lunge.movement.0':
+    'Ta et steg bakover, land på fremre del av den bakre foten og bøy begge knærne. Press gjennom fremre fot for å komme tilbake til stående. Gjenta på begge sider.',
+  'guide.bodyweight-reverse-lunge.checks.0':
+    'Hold fremre fot flatt i gulvet og la fremre kne følge tåretningen. Senk bakre kne uten å slå det i gulvet.',
+  'guide.bodyweight-reverse-lunge.mistakes.0':
+    'Hvis føttene står på samme smale linje, øk avstanden sideveis.',
+  'guide.bodyweight-reverse-lunge.mistakes.1':
+    'Hvis du faller ned i utfallet, styr steget.',
+  'guide.bodyweight-reverse-lunge.mistakes.2':
+    'Hvis kneet faller innover, kort ned bevegelsen.',
   'guide.dumbbell-reverse-lunge.scope':
     'Utfall bakover med manualer langs sidene.',
   'guide.dumbbell-reverse-lunge.setup.0':

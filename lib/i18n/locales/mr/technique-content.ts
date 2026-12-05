@@ -833,6 +833,18 @@ export default {
   'guide.kettlebell-goblet-squat.mistakes.2': 'धड कोसळणे: हलके वजन वापरा.',
   'guide.kettlebell-goblet-squat.adaptation':
     'ACE च्या केटलबेल सूचनांचा सारांश; आरामदायक नियंत्रित खोली आणि पूर्ण पायाचा आधार ठेवा.',
+  'guide.bodyweight-reverse-lunge.scope': 'बॉडीवेट रिव्हर्स लंज',
+  'guide.bodyweight-reverse-lunge.setup.0':
+    'पाय नितंबांच्या रुंदीएवढे अंतर ठेवून उभे राहा आणि हात शरीराच्या बाजूला ठेवा.',
+  'guide.bodyweight-reverse-lunge.movement.0':
+    'एक पाऊल मागे टाका, त्या पायाच्या पुढच्या भागावर भार घ्या आणि दोन्ही गुडघे वाका. पुढच्या पायाने जमीन ढकलून पुन्हा उभे राहा. दोन्ही बाजूंनी करा.',
+  'guide.bodyweight-reverse-lunge.checks.0':
+    'पुढचा पाय पूर्णपणे जमिनीवर ठेवा आणि गुडघा पायाच्या बोटांच्या दिशेने न्या. मागचा गुडघा जमिनीवर आपटू न देता खाली घ्या.',
+  'guide.bodyweight-reverse-lunge.mistakes.0':
+    'दोरीवर चालल्यासारखी अरुंद मांडणी: अंतर वाढवा.',
+  'guide.bodyweight-reverse-lunge.mistakes.1':
+    'खाली पडल्यासारखे जाणे: पाऊल नियंत्रित करा.',
+  'guide.bodyweight-reverse-lunge.mistakes.2': 'गुडघा आत जाणे: मर्यादा कमी करा.',
   'guide.dumbbell-reverse-lunge.scope': 'डंबेल बाजूंना; मागे पाऊल.',
   'guide.dumbbell-reverse-lunge.setup.0': 'डंबेल मांड्यांजवळ धरून स्थिर उभे राहा.',
   'guide.dumbbell-reverse-lunge.movement.0':

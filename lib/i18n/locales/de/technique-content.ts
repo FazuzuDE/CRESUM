@@ -1229,6 +1229,21 @@ export default flattenTechniqueText({
     adaptation:
       'Kontrollierte angenehme Tiefe hat Vorrang vor dem Beispiel unterhalb der Kniehöhe aus der Quelle.',
   },
+  'bodyweight-reverse-lunge': {
+    scope: 'Rückwärts-Ausfallschritt ohne Gewicht',
+    setup: ['Stehe hüftbreit, die Arme locker neben dem Körper.'],
+    movement: [
+      'Setze einen Fuß nach hinten auf den Ballen und beuge beide Knie. Drücke dich über den vorderen Fuß hoch und kehre in den Stand zurück. Wiederhole auf beiden Seiten.',
+    ],
+    checks: [
+      'Lass den vorderen Fuß ganz auf dem Boden und führe das vordere Knie in Richtung der Zehen. Setze das hintere Knie nicht hart auf.',
+    ],
+    mistakes: [
+      'Zu enger Seiltänzerstand: Abstand verbreitern.',
+      'Fallenlassen nach unten: Schritt kontrollieren.',
+      'Einknickendes Knie: Umfang verringern.',
+    ],
+  },
   'dumbbell-reverse-lunge': {
     scope: 'Kurzhanteln seitlich; Schritt nach hinten.',
     setup: ['Stehe stabil mit Hanteln neben den Oberschenkeln.'],

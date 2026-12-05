@@ -835,6 +835,18 @@ export default {
   'guide.kettlebell-goblet-squat.mistakes.2': 'انهيار الجذع: استخدم وزنًا أخف.',
   'guide.kettlebell-goblet-squat.adaptation':
     'إرشادات ACE للكيتل بيل مختصرة؛ استخدم عمقًا مريحًا متحكمًا فيه وأسند كامل القدم.',
+  'guide.bodyweight-reverse-lunge.scope': 'اندفاع خلفي بوزن الجسم',
+  'guide.bodyweight-reverse-lunge.setup.0':
+    'قف والقدمان بعرض الوركين والذراعان إلى جانبي الجسم.',
+  'guide.bodyweight-reverse-lunge.movement.0':
+    'ارجع بإحدى القدمين وارتكز على مقدمتها مع ثني الركبتين. ادفع بالقدم الأمامية للعودة إلى الوقوف. كرر على الجانبين.',
+  'guide.bodyweight-reverse-lunge.checks.0':
+    'أبق القدم الأمامية مستوية على الأرض ووجّه ركبتها في اتجاه أصابع القدم. اخفض الركبة الخلفية من دون أن تصطدم بالأرض.',
+  'guide.bodyweight-reverse-lunge.mistakes.0':
+    'وقفة ضيقة كالمشي على حبل: وسّع المسافة.',
+  'guide.bodyweight-reverse-lunge.mistakes.1': 'السقوط للأسفل: تحكم في الخطوة.',
+  'guide.bodyweight-reverse-lunge.mistakes.2':
+    'انهيار الركبة للداخل: قلّل المدى.',
   'guide.dumbbell-reverse-lunge.scope': 'دمبلان بجانب الجسم؛ خطوة للخلف.',
   'guide.dumbbell-reverse-lunge.setup.0': 'قف بثبات والدمبلان بجانب الفخذين.',
   'guide.dumbbell-reverse-lunge.movement.0':

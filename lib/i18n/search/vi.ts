@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'bodyweight-reverse-lunge': [
+      'lunge ngược không tạ',
+      'chùng chân bước lùi với trọng lượng cơ thể',
+      'reverse lunge không tạ tay',
+    ],
     'bodyweight-glute-bridge': [
       'cầu mông không tạ',
       'nâng mông trên sàn',

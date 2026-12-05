@@ -959,6 +959,18 @@ export default {
     'Zapadanie się bagażnika: użyj lżejszego ciężaru.',
   'guide.kettlebell-goblet-squat.adaptation':
     'Instrukcje ACE kettlebell skondensowane; korzystać z wygodnej kontrolowanej głębokości i utrzymać całą stopę podparcie.',
+  'guide.bodyweight-reverse-lunge.scope': 'Zakrok bez obciążenia',
+  'guide.bodyweight-reverse-lunge.setup.0':
+    'Stań ze stopami na szerokość bioder i ramionami wzdłuż tułowia.',
+  'guide.bodyweight-reverse-lunge.movement.0':
+    'Zrób krok w tył i oprzyj tylną stopę na przodostopiu. Ugnij oba kolana, po czym odepchnij się przednią stopą do pozycji stojącej. Powtórz na obie strony.',
+  'guide.bodyweight-reverse-lunge.checks.0':
+    'Trzymaj całą przednią stopę na podłodze i prowadź kolano w kierunku palców. Opuszczaj tylne kolano bez uderzania nim o podłogę.',
+  'guide.bodyweight-reverse-lunge.mistakes.0':
+    'Wąska pozycja napinacza: szersze odstępy.',
+  'guide.bodyweight-reverse-lunge.mistakes.1': 'Upadek: kontrolować stopień.',
+  'guide.bodyweight-reverse-lunge.mistakes.2':
+    'Upadek kolana: zmniejszyć zasięg.',
   'guide.dumbbell-reverse-lunge.scope': 'Zakrok z hantlami po bokach ciała.',
   'guide.dumbbell-reverse-lunge.setup.0':
     'Stań nieruchomo trzymając hantle obok ud.',

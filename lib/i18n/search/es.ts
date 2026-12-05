@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-reverse-lunge': [
+      'zancadas hacia atrás sin peso',
+      'zancada inversa con peso corporal',
+      'zancadas inversas sin mancuernas',
+    ],
     'bodyweight-glute-bridge': [
       'puente de glúteos en el suelo',
       'puente de glúteos sin peso',

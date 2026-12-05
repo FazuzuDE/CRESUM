@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-reverse-lunge': [
+      'zakroki bez obciążenia',
+      'wykroki w tył bez hantli',
+      'zakroki z masą własnego ciała',
+    ],
     'bodyweight-glute-bridge': [
       'mostek pośladkowy',
       'unoszenie bioder w leżeniu',

@@ -931,6 +931,19 @@ export default {
     'دھڑ جھک کر سمٹے تو ہلکا وزن لیں۔',
   'guide.kettlebell-goblet-squat.adaptation':
     'ACE کی کیٹل بیل ہدایات کا خلاصہ ہے۔ آرام دہ اور قابو والی گہرائی رکھیں اور پورا پاؤں ٹکائیں۔',
+  'guide.bodyweight-reverse-lunge.scope': 'جسمانی وزن سے ریورس لنج',
+  'guide.bodyweight-reverse-lunge.setup.0':
+    'پاؤں کولہوں کی چوڑائی پر رکھ کر کھڑے ہوں اور بازو پہلوؤں میں رکھیں۔',
+  'guide.bodyweight-reverse-lunge.movement.0':
+    'ایک پاؤں پیچھے لے جا کر اس کے اگلے حصے پر ٹکیں اور دونوں گھٹنے موڑیں۔ اگلے پاؤں سے زمین کو دھکیل کر واپس کھڑے ہوں۔ دونوں طرف دہرائیں۔',
+  'guide.bodyweight-reverse-lunge.checks.0':
+    'اگلا پاؤں پورا زمین پر رکھیں اور گھٹنے کو پاؤں کی انگلیوں کی سمت میں لے جائیں۔ پچھلا گھٹنا نیچے لائیں مگر اسے زمین سے نہ ٹکرائیں۔',
+  'guide.bodyweight-reverse-lunge.mistakes.0':
+    'پاؤں ایک باریک لکیر پر ہوں تو فاصلہ بڑھائیں۔',
+  'guide.bodyweight-reverse-lunge.mistakes.1':
+    'اچانک نیچے جانے کے بجائے قدم قابو سے رکھیں۔',
+  'guide.bodyweight-reverse-lunge.mistakes.2':
+    'گھٹنا اندر آئے تو حرکت مختصر کریں۔',
   'guide.dumbbell-reverse-lunge.scope': 'دونوں طرف ڈمبل رکھ کر پیچھے قدم لینا۔',
   'guide.dumbbell-reverse-lunge.setup.0':
     'رانوں کے پاس ڈمبل پکڑ کر مستحکم کھڑے ہوں۔',

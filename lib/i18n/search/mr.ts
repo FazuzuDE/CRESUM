@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'bodyweight-reverse-lunge': [
+      'वजनाशिवाय रिव्हर्स लंज',
+      'डंबेलशिवाय मागे लंज',
+      'बॉडीवेट बॅक लंज',
+    ],
     'bodyweight-glute-bridge': [
       'वजनाशिवाय ग्लूट ब्रिज',
       'जमिनीवरील ग्लूट ब्रिज',

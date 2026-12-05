@@ -1242,6 +1242,23 @@ export default flattenTechniqueText({
     adaptation:
       'Une profondeur confortable et contrôlée prime sur l’exemple sous le niveau des genoux de la source.',
   },
+  'bodyweight-reverse-lunge': {
+    scope: 'Fente arrière au poids du corps',
+    setup: [
+      'Tenez-vous debout, pieds à la largeur du bassin et bras le long du corps.',
+    ],
+    movement: [
+      'Reculez un pied en prenant appui sur l’avant-pied et fléchissez les deux genoux. Poussez sur le pied avant pour revenir debout. Répétez des deux côtés.',
+    ],
+    checks: [
+      'Gardez le pied avant à plat et le genou avant dans l’axe des orteils. Descendez le genou arrière sans heurter le sol.',
+    ],
+    mistakes: [
+      'Position trop étroite sur une ligne : élargis l’écartement.',
+      'Chute vers le bas : contrôle le pas.',
+      'Genou qui rentre : réduis l’amplitude.',
+    ],
+  },
   'dumbbell-reverse-lunge': {
     scope: 'Haltères le long du corps ; pas vers l’arrière.',
     setup: ['Tiens-toi stable avec les haltères près des cuisses.'],

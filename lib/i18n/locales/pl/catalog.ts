@@ -131,6 +131,7 @@ export default {
   'catalog.exercise.smith-machine-squat': 'Przysiad na maszynie Smitha',
   'catalog.exercise.goblet-squat': 'Przysiad goblet z hantlem',
   'catalog.exercise.kettlebell-goblet-squat': 'Przysiad goblet z kettlebellem',
+  'catalog.exercise.bodyweight-reverse-lunge': 'Zakrok bez obciążenia',
   'catalog.exercise.dumbbell-reverse-lunge': 'Zakroki z hantlami',
   'catalog.exercise.bulgarian-split-squat': 'Przysiad bułgarski',
   'catalog.exercise.leg-extension': 'Prostowanie nóg na maszynie',
