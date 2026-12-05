@@ -121,6 +121,8 @@ export default {
   'catalog.exercise.goblet-squat': 'Agachamento goblet com halter',
   'catalog.exercise.kettlebell-goblet-squat':
     'Agachamento goblet com kettlebell',
+  'catalog.exercise.bodyweight-inverted-row':
+    'Remada invertida com peso corporal',
   'catalog.exercise.bodyweight-reverse-lunge': 'Afundo reverso sem peso',
   'catalog.exercise.dumbbell-reverse-lunge': 'Afundo para trás com halteres',
   'catalog.exercise.bulgarian-split-squat': 'Agachamento búlgaro',

@@ -827,6 +827,15 @@ export default {
   'guide.kettlebell-goblet-squat.mistakes.2': 'धड़ झुककर ढहना: हल्का वजन लें।',
   'guide.kettlebell-goblet-squat.adaptation':
     'ACE के केटलबेल निर्देश संक्षेपित हैं। आरामदायक नियंत्रित गहराई रखें और पूरा पैर टिकाए रखें।',
+  'guide.bodyweight-inverted-row.scope': 'बॉडीवेट इनवर्टेड रो',
+  'guide.bodyweight-inverted-row.setup.0':
+    'नीची बार को दोनों तरफ़ समान ऊँचाई पर लॉक करें। कंधों से थोड़ी चौड़ी ओवरहैंड पकड़ लें और एड़ियाँ फ़र्श पर रखें।',
+  'guide.bodyweight-inverted-row.movement.0':
+    'कोहनियाँ पीछे ले जाते हुए छाती को बार की ओर खींचें। बाँहें सीधी होने तक धीरे नीचे आएँ।',
+  'guide.bodyweight-inverted-row.checks.0':
+    'सिर, धड़ और पैरों को एक सीध में रखें और एड़ियाँ न खिसकाएँ।',
+  'guide.bodyweight-inverted-row.mistakes.0':
+    'शरीर को न झुलाएँ, कूल्हों को न गिरने दें और ठुड्डी आगे न बढ़ाएँ।',
   'guide.bodyweight-reverse-lunge.scope': 'बॉडीवेट रिवर्स लंज',
   'guide.bodyweight-reverse-lunge.setup.0':
     'पैरों को कूल्हों की चौड़ाई पर रखें और हाथ बगल में छोड़कर खड़े हों।',

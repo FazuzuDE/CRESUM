@@ -113,6 +113,7 @@ export default {
   'catalog.exercise.smith-machine-squat': 'قرفصاء بجهاز سميث',
   'catalog.exercise.goblet-squat': 'قرفصاء الكأس',
   'catalog.exercise.kettlebell-goblet-squat': 'قرفصاء الكأس',
+  'catalog.exercise.bodyweight-inverted-row': 'التجديف المعكوس بوزن الجسم',
   'catalog.exercise.bodyweight-reverse-lunge': 'اندفاع خلفي بوزن الجسم',
   'catalog.exercise.dumbbell-reverse-lunge': 'اندفاع خلفي بالدمبل',
   'catalog.exercise.bulgarian-split-squat': 'قرفصاء بلغارية',

@@ -934,6 +934,15 @@ export default {
     'Trunk colapso: use um peso mais leve.',
   'guide.kettlebell-goblet-squat.adaptation':
     'Instruções condensadas ACE kettlebell; use uma profundidade controlada confortável e mantenha todo o pé apoiado.',
+  'guide.bodyweight-inverted-row.scope': 'Remada invertida com peso corporal',
+  'guide.bodyweight-inverted-row.setup.0':
+    'Trave uma barra baixa na mesma altura dos dois lados. Segure em pronação um pouco além da largura dos ombros e apoie os calcanhares.',
+  'guide.bodyweight-inverted-row.movement.0':
+    'Puxe o peito em direção à barra, levando os cotovelos para trás. Desça com controle até estender os braços.',
+  'guide.bodyweight-inverted-row.checks.0':
+    'Mantenha cabeça, tronco e pernas alinhados e os calcanhares no lugar.',
+  'guide.bodyweight-inverted-row.mistakes.0':
+    'Não balance, deixe o quadril cair ou projete o queixo.',
   'guide.bodyweight-reverse-lunge.scope': 'Afundo reverso sem peso',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Fique em pé com os pés na largura do quadril e os braços ao lado do corpo.',

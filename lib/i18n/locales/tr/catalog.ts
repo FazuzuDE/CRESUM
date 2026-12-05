@@ -111,6 +111,7 @@ export default {
   'catalog.exercise.smith-machine-squat': 'Smith makinesinde squat',
   'catalog.exercise.goblet-squat': 'Dambılla goblet squat',
   'catalog.exercise.kettlebell-goblet-squat': 'Kettlebell ile goblet squat',
+  'catalog.exercise.bodyweight-inverted-row': 'Vücut ağırlığıyla ters row',
   'catalog.exercise.bodyweight-reverse-lunge': 'Vücut ağırlığıyla geriye hamle',
   'catalog.exercise.dumbbell-reverse-lunge': 'Dambılla geri hamle',
   'catalog.exercise.bulgarian-split-squat': 'Bulgar squat',

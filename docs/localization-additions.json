@@ -5058,5 +5058,77 @@
     "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'tcr-bodyweight-reverse-lunge'/ObjectLiteralExpression",
     "kind": "bibliography",
     "reason": "Original rehabilitation reference title or publisher."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 185,
+    "text": "Bodyweight Inverted Row",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1289,
+    "text": "Bodyweight Inverted Row",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'bodyweight-inverted-row'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1291,
+    "text": "Lock a low bar at the same height on both sides. Take an overhand grip just wider than your shoulders and plant your heels.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'bodyweight-inverted-row'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1294,
+    "text": "Pull your chest toward the bar with your elbows moving back. Lower smoothly until your arms are straight.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'bodyweight-inverted-row'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1296,
+    "text": "Keep your head, torso and legs aligned and your heels still.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'bodyweight-inverted-row'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1297,
+    "text": "Do not swing, drop your hips or reach with your chin.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'bodyweight-inverted-row'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1299,
+    "text": "nsca-smith-inverted-row",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'bodyweight-inverted-row'",
+    "kind": "internal",
+    "reason": "Stable technique source identifier."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 564,
+    "text": "NSCA Strength and Conditioning Journal",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'nsca-smith-inverted-row'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original reference title or publisher."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 566,
+    "text": "Bodyweight Training: A Return to Basics (Fig. 1: Smith-machine inverted row)",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'nsca-smith-inverted-row'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original reference title or publisher."
   }
 ]

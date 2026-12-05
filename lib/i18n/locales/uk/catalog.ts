@@ -121,6 +121,8 @@ export default {
   'catalog.exercise.smith-machine-squat': 'Присідання в тренажері Сміта',
   'catalog.exercise.goblet-squat': 'Кубкові присідання',
   'catalog.exercise.kettlebell-goblet-squat': 'Кубкові присідання',
+  'catalog.exercise.bodyweight-inverted-row':
+    'Австралійські підтягування прямим хватом',
   'catalog.exercise.bodyweight-reverse-lunge': 'Випади назад без ваги',
   'catalog.exercise.dumbbell-reverse-lunge': 'Зворотні випади з гантелями',
   'catalog.exercise.bulgarian-split-squat': 'Болгарські спліт-присідання',

@@ -109,6 +109,7 @@ export default {
   'catalog.exercise.smith-machine-squat': 'Knebøy i Smith-apparat',
   'catalog.exercise.goblet-squat': 'Goblet-knebøy',
   'catalog.exercise.kettlebell-goblet-squat': 'Goblet-knebøy',
+  'catalog.exercise.bodyweight-inverted-row': 'Omvendt roing med kroppsvekt',
   'catalog.exercise.bodyweight-reverse-lunge': 'Bakoverutfall uten vekter',
   'catalog.exercise.dumbbell-reverse-lunge': 'Utfall bakover med manualer',
   'catalog.exercise.bulgarian-split-squat': 'Bulgarsk splittknebøy',

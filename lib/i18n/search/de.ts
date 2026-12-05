@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-inverted-row': [
+      'invertiertes Rudern',
+      'Rudern mit Körpergewicht unter der Stange',
+      'australische Klimmzüge',
+      'inverted rows im Obergriff',
+    ],
     'bodyweight-reverse-lunge': [
       'Rückwärts-Ausfallschritte ohne Gewicht',
       'Ausfallschritte nach hinten ohne Gewichte',

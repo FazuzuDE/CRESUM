@@ -952,6 +952,15 @@ export default {
     'Batang tubuh ambruk: gunakan beban lebih ringan.',
   'guide.kettlebell-goblet-squat.adaptation':
     'Petunjuk kettlebell ACE diringkas; gunakan kedalaman nyaman yang terkendali dan jaga seluruh telapak kaki bertumpu.',
+  'guide.bodyweight-inverted-row.scope': 'Inverted row dengan berat badan',
+  'guide.bodyweight-inverted-row.setup.0':
+    'Kunci palang rendah pada ketinggian yang sama di kedua sisi. Genggam dari atas sedikit lebih lebar dari bahu dan tumpukan tumit di lantai.',
+  'guide.bodyweight-inverted-row.movement.0':
+    'Tarik dada ke arah palang sambil mengarahkan siku ke belakang. Turunkan tubuh perlahan hingga lengan lurus.',
+  'guide.bodyweight-inverted-row.checks.0':
+    'Jaga kepala, badan, dan kaki segaris serta pertahankan posisi tumit.',
+  'guide.bodyweight-inverted-row.mistakes.0':
+    'Jangan mengayun, menjatuhkan pinggul, atau menjulurkan dagu.',
   'guide.bodyweight-reverse-lunge.scope': 'Reverse lunge dengan berat badan',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Berdiri dengan kaki selebar pinggul dan lengan di sisi tubuh.',

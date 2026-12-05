@@ -112,6 +112,7 @@ export default {
   'catalog.exercise.smith-machine-squat': 'Squat i Smith-maskine',
   'catalog.exercise.goblet-squat': 'Goblet squat med håndvægt',
   'catalog.exercise.kettlebell-goblet-squat': 'Goblet squat med kettlebell',
+  'catalog.exercise.bodyweight-inverted-row': 'Omvendt roning med kropsvægt',
   'catalog.exercise.bodyweight-reverse-lunge': 'Baglæns udfald uden vægt',
   'catalog.exercise.dumbbell-reverse-lunge': 'Baglæns udfald med håndvægte',
   'catalog.exercise.bulgarian-split-squat': 'Bulgarsk split squat',

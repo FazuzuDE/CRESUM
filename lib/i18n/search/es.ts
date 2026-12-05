@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-inverted-row': [
+      'remos invertidos',
+      'dominadas australianas',
+      'dominada australiana',
+      'remo australiano',
+      'remo invertido pronado',
+    ],
     'bodyweight-reverse-lunge': [
       'zancadas hacia atrás sin peso',
       'zancada inversa con peso corporal',

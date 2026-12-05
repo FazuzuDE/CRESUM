@@ -926,6 +926,15 @@ export default {
     '몸통이 무너짐: 더 가벼운 중량을 사용하세요.',
   'guide.kettlebell-goblet-squat.adaptation':
     'ACE 케틀벨 지침을 요약했습니다. 편안하고 조절 가능한 깊이로 움직이며 발바닥 전체를 지지하세요.',
+  'guide.bodyweight-inverted-row.scope': '맨몸 인버티드 로우',
+  'guide.bodyweight-inverted-row.setup.0':
+    '낮은 바를 양쪽에서 같은 높이로 고정하세요. 어깨보다 조금 넓게 오버핸드로 잡고 뒤꿈치를 바닥에 댑니다.',
+  'guide.bodyweight-inverted-row.movement.0':
+    '팔꿈치를 뒤로 보내며 가슴을 바 쪽으로 당깁니다. 팔이 펴질 때까지 천천히 내려갑니다.',
+  'guide.bodyweight-inverted-row.checks.0':
+    '머리, 몸통, 다리를 일직선으로 유지하고 뒤꿈치를 움직이지 않습니다.',
+  'guide.bodyweight-inverted-row.mistakes.0':
+    '몸을 흔들거나 엉덩이를 떨어뜨리거나 턱을 내밀지 마세요.',
   'guide.bodyweight-reverse-lunge.scope': '맨몸 리버스 런지',
   'guide.bodyweight-reverse-lunge.setup.0':
     '발을 골반 너비로 벌려 서고 팔은 몸 옆에 둡니다.',

@@ -240,6 +240,7 @@ describe('exercise asset specifications', () => {
             'bodyweight-squat',
             'bodyweight-glute-bridge',
             'bodyweight-reverse-lunge',
+            'bodyweight-inverted-row',
             'dead-bug',
             'bird-dog',
             'selectorized-preacher-curl',

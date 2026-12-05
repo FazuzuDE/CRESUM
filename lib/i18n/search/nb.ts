@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-inverted-row': [
+      'invertert roing',
+      'australske pullups',
+      'liggende roing under stang',
+      'omvendt roing med overhåndsgrep',
+    ],
     'bodyweight-reverse-lunge': [
       'utfall bakover med kroppsvekt',
       'bakoverutfall uten manualer',

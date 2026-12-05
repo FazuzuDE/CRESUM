@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-inverted-row': [
+      'австралійське підтягування',
+      'австралійські підтягування',
+      'горизонтальні підтягування',
+      'підтягування лежачи під перекладиною',
+    ],
     'bodyweight-reverse-lunge': [
       'випад назад без ваги',
       'зворотні випади без обтяження',

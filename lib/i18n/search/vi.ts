@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'bodyweight-inverted-row': [
+      'hít xà kiểu Úc',
+      'hít xà ngang',
+      'kéo người ngang dưới xà thấp',
+      'inverted row tay sấp',
+    ],
     'bodyweight-reverse-lunge': [
       'lunge ngược không tạ',
       'chùng chân bước lùi với trọng lượng cơ thể',

@@ -1285,6 +1285,19 @@ export const techniqueCatalog = {
     adaptation:
       'ACE kettlebell instructions condensed; use a comfortable controlled depth and keep the whole foot supported.',
   },
+  'bodyweight-inverted-row': {
+    scope: 'Bodyweight Inverted Row',
+    setup: [
+      'Lock a low bar at the same height on both sides. Take an overhand grip just wider than your shoulders and plant your heels.',
+    ],
+    movement: [
+      'Pull your chest toward the bar with your elbows moving back. Lower smoothly until your arms are straight.',
+    ],
+    checks: ['Keep your head, torso and legs aligned and your heels still.'],
+    mistakes: ['Do not swing, drop your hips or reach with your chin.'],
+    revision: 1,
+    sources: ['nsca-smith-inverted-row'],
+  },
   'bodyweight-reverse-lunge': {
     revision: 1,
     scope: 'Bodyweight Reverse Lunge',

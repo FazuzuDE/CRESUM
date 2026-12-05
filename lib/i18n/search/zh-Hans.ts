@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-inverted-row': [
+      '反向划船',
+      '澳式引体向上',
+      '澳大利亚引体向上',
+      '低杠水平引体',
+      '正握反向划船',
+    ],
     'bodyweight-reverse-lunge': [
       '徒手反向弓步',
       '自重后撤弓步',

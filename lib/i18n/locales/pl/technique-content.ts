@@ -959,6 +959,15 @@ export default {
     'Zapadanie się bagażnika: użyj lżejszego ciężaru.',
   'guide.kettlebell-goblet-squat.adaptation':
     'Instrukcje ACE kettlebell skondensowane; korzystać z wygodnej kontrolowanej głębokości i utrzymać całą stopę podparcie.',
+  'guide.bodyweight-inverted-row.scope': 'Wiosłowanie australijskie nachwytem',
+  'guide.bodyweight-inverted-row.setup.0':
+    'Zablokuj nisko ustawiony drążek na tej samej wysokości z obu stron. Chwyć go nachwytem nieco szerzej niż barki i oprzyj pięty o podłogę.',
+  'guide.bodyweight-inverted-row.movement.0':
+    'Przyciągnij klatkę piersiową do drążka, kierując łokcie do tyłu. Opuść się płynnie do wyprostu ramion.',
+  'guide.bodyweight-inverted-row.checks.0':
+    'Utrzymuj głowę, tułów i nogi w jednej linii, a pięty w miejscu.',
+  'guide.bodyweight-inverted-row.mistakes.0':
+    'Nie kołysz się, nie opuszczaj bioder i nie wysuwaj brody.',
   'guide.bodyweight-reverse-lunge.scope': 'Zakrok bez obciążenia',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stań ze stopami na szerokość bioder i ramionami wzdłuż tułowia.',

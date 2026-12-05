@@ -771,6 +771,15 @@ export default {
   'guide.kettlebell-goblet-squat.mistakes.2': 'ถ้าลำตัวพับ ให้ใช้ลูกที่เบาลง',
   'guide.kettlebell-goblet-squat.adaptation':
     'สรุปจากคำแนะนำเคตเทิลเบลของ ACE ใช้ความลึกที่สบายและควบคุมได้ ให้เท้าแนบพื้นเต็มฝ่าเท้า',
+  'guide.bodyweight-inverted-row.scope': 'อินเวิร์ตเต็ดโรว์ด้วยน้ำหนักตัว',
+  'guide.bodyweight-inverted-row.setup.0':
+    'ล็อกบาร์ระดับต่ำทั้งสองด้านให้สูงเท่ากัน จับคว่ำมือกว้างกว่าไหล่เล็กน้อยและวางส้นเท้าบนพื้น',
+  'guide.bodyweight-inverted-row.movement.0':
+    'ดึงหน้าอกเข้าหาบาร์โดยพาข้อศอกไปด้านหลัง แล้วค่อย ๆ ลดตัวจนแขนเหยียดตรง',
+  'guide.bodyweight-inverted-row.checks.0':
+    'รักษาศีรษะ ลำตัว และขาให้อยู่ในแนวเดียวกัน โดยไม่ขยับส้นเท้า',
+  'guide.bodyweight-inverted-row.mistakes.0':
+    'อย่าเหวี่ยงตัว ปล่อยสะโพกตก หรือยื่นคางไปข้างหน้า',
   'guide.bodyweight-reverse-lunge.scope': 'รีเวิร์สลันจ์ด้วยน้ำหนักตัว',
   'guide.bodyweight-reverse-lunge.setup.0':
     'ยืนให้เท้าห่างกันเท่าความกว้างสะโพกและปล่อยแขนข้างลำตัว',

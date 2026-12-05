@@ -100,6 +100,7 @@ export default {
   'catalog.exercise.smith-machine-squat': '史密斯機深蹲',
   'catalog.exercise.goblet-squat': '高腳杯深蹲',
   'catalog.exercise.kettlebell-goblet-squat': '高腳杯深蹲',
+  'catalog.exercise.bodyweight-inverted-row': '自體重量反向划船',
   'catalog.exercise.bodyweight-reverse-lunge': '自體重量反向弓步',
   'catalog.exercise.dumbbell-reverse-lunge': '啞鈴後跨弓箭步',
   'catalog.exercise.bulgarian-split-squat': '保加利亞分腿蹲',

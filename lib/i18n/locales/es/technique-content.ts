@@ -951,6 +951,15 @@ export default {
     'El tronco colapsa: usa un peso más ligero.',
   'guide.kettlebell-goblet-squat.adaptation':
     'Las instrucciones de ACE kettlebell se condensan; utilice una profundidad controlada cómoda y mantenga todo el pie apoyado.',
+  'guide.bodyweight-inverted-row.scope': 'Remo invertido con peso corporal',
+  'guide.bodyweight-inverted-row.setup.0':
+    'Fija una barra baja a la misma altura en ambos lados. Sujétala en pronación, algo más ancho que los hombros, y apoya los talones.',
+  'guide.bodyweight-inverted-row.movement.0':
+    'Acerca el pecho a la barra llevando los codos hacia atrás. Desciende con control hasta extender los brazos.',
+  'guide.bodyweight-inverted-row.checks.0':
+    'Mantén cabeza, tronco y piernas alineados y los talones inmóviles.',
+  'guide.bodyweight-inverted-row.mistakes.0':
+    'Evita balancearte, dejar caer la cadera o adelantar la barbilla.',
   'guide.bodyweight-reverse-lunge.scope': 'Zancada hacia atrás sin peso',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Ponte de pie con los pies a la anchura de las caderas y los brazos a los lados.',

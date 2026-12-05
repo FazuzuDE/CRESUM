@@ -117,6 +117,8 @@ export default {
   'catalog.exercise.leg-press': 'Beinpresse',
   'catalog.exercise.smith-machine-squat': 'Kniebeugen an der Multipresse',
   'catalog.exercise.goblet-squat': 'Goblet-Kniebeugen',
+  'catalog.exercise.bodyweight-inverted-row':
+    'Umgekehrtes Rudern mit Körpergewicht',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Rückwärts-Ausfallschritt ohne Gewicht',
   'catalog.exercise.dumbbell-reverse-lunge':

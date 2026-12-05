@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-inverted-row': [
+      'australialainen leuanveto',
+      'vaakasoutu kehonpainolla',
+      'käänteinen soutu',
+      'kehonpainosoutu myötäotteella',
+    ],
     'bodyweight-reverse-lunge': [
       'taaksepäin askelkyykky kehonpainolla',
       'askelkyykyt taakse ilman painoja',

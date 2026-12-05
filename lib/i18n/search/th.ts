@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-inverted-row': [
+      'อินเวิร์ตเต็ดโรว์',
+      'ออสเตรเลียนพูลอัป',
+      'ดึงตัวแนวนอนใต้บาร์',
+      'ดึงตัวใต้บาร์แบบคว่ำมือ',
+    ],
     'bodyweight-reverse-lunge': [
       'ลันจ์ถอยหลังไม่ใช้เวท',
       'รีเวิร์สลันจ์ไม่ใช้ดัมเบล',

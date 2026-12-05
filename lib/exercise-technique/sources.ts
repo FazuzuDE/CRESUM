@@ -560,6 +560,13 @@ export const techniqueSources = {
     url: 'https://tcrehab.totalcardiology.ca/wp-content/uploads/2022/10/Progressing-Your-Resistance-Training-2022.pdf#page=9',
     checkedOn: '2026-12-05',
   },
+  'nsca-smith-inverted-row': {
+    publisher: 'NSCA Strength and Conditioning Journal',
+    title:
+      'Bodyweight Training: A Return to Basics (Fig. 1: Smith-machine inverted row)',
+    url: 'https://static1.squarespace.com/static/542e007be4b08e60716458a7/t/5a97bd119140b739cc273b8d/1519893781508/Bodyweight%2BTraining%3A%2BA%2BReturn%2BTo%2BBasics.pdf#page=2',
+    checkedOn: '2026-12-05',
+  },
   'hss-posterior': {
     publisher: 'Hospital for Special Surgery',
     title: 'Posterior chain: dumbbell RDL, floor bridge and reverse lunge',

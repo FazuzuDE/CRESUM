@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-inverted-row': [
+      'ఇన్వర్టెడ్ రో',
+      'ఆస్ట్రేలియన్ పుల్ అప్',
+      'బార్ కింద బాడీవెయిట్ రో',
+      'ఓవర్‌హ్యాండ్ ఇన్వర్టెడ్ రో',
+    ],
     'bodyweight-reverse-lunge': [
       'బరువులు లేకుండా రివర్స్ లంజ్',
       'డంబెల్స్ లేకుండా వెనుకకు లంజ్',

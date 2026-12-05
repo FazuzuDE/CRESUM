@@ -897,3 +897,17 @@ it('finds unloaded reverse lunges by their localized labels and qualified querie
   );
   expect(ids('DB reverse lunge', 'en')[0]).toBe('dumbbell-reverse-lunge');
 });
+
+it('finds overhand inverted rows by localized labels and aliases', () => {
+  for (const locale of Object.keys(localeRegistry) as AppLocale[]) {
+    const title = catalogs[locale]['catalog.exercise.bodyweight-inverted-row'];
+    for (const query of [
+      title,
+      ...searchAliases[locale].exercise['bodyweight-inverted-row'],
+    ]) {
+      expect(ids(query, locale)[0]).toBe('bodyweight-inverted-row');
+    }
+  }
+  expect(ids('barbell bent-over row', 'en')[0]).toBe('barbell-bent-over-row');
+  expect(ids('pull-up', 'en')[0]).toBe('pull-up');
+});

@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-inverted-row': [
+      'inverterad rodd',
+      'australiska chins',
+      'liggande rodd under stång',
+      'omvänd rodd med överhandsgrepp',
+    ],
     'bodyweight-reverse-lunge': [
       'bakåtutfall med kroppsvikt',
       'utfallssteg bakåt utan vikter',

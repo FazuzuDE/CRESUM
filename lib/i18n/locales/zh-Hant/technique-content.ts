@@ -770,6 +770,15 @@ export default {
   'guide.kettlebell-goblet-squat.mistakes.2': '軀幹塌陷：減輕重量。',
   'guide.kettlebell-goblet-squat.adaptation':
     '根據 ACE 壺鈴指導精簡；採用舒適且受控的深度，整個腳掌保持支撐。',
+  'guide.bodyweight-inverted-row.scope': '自體重量反向划船',
+  'guide.bodyweight-inverted-row.setup.0':
+    '將低位橫桿的兩端鎖定在同一高度。以略寬於肩的正握握住橫桿，腳跟著地。',
+  'guide.bodyweight-inverted-row.movement.0':
+    '手肘向後帶動胸口靠近橫桿，再緩慢下降至手臂伸直。',
+  'guide.bodyweight-inverted-row.checks.0':
+    '保持頭部、軀幹和雙腿成一直線，腳跟不要移動。',
+  'guide.bodyweight-inverted-row.mistakes.0':
+    '不要借力擺動、讓髖部下沉或向前伸下巴。',
   'guide.bodyweight-reverse-lunge.scope': '自體重量反向弓步',
   'guide.bodyweight-reverse-lunge.setup.0':
     '雙腳與髖同寬站立，雙臂自然垂在身體兩側。',

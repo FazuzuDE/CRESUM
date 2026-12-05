@@ -123,6 +123,7 @@ export default {
   'catalog.exercise.smith-machine-squat': 'Dřep na Smithově stroji',
   'catalog.exercise.goblet-squat': 'Goblet dřep s jednoručkou',
   'catalog.exercise.kettlebell-goblet-squat': 'Goblet dřep s kettlebellem',
+  'catalog.exercise.bodyweight-inverted-row': 'Přítahy pod hrazdou nadhmatem',
   'catalog.exercise.bodyweight-reverse-lunge': 'Výpad vzad bez závaží',
   'catalog.exercise.dumbbell-reverse-lunge': 'Výpady vzad s jednoručkami',
   'catalog.exercise.bulgarian-split-squat': 'Bulharský dřep',

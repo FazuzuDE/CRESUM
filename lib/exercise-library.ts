@@ -181,6 +181,15 @@ export const exerciseLibrary = [
     movementPattern: 'horizontal-push',
   }),
   exercise({
+    id: 'bodyweight-inverted-row',
+    name: 'Bodyweight Inverted Row',
+    measurement: 'repetitions',
+    primaryMuscles: ['upper-back', 'lats'],
+    secondaryMuscles: ['rear-delts', 'biceps'],
+    equipment: ['smith-machine'],
+    movementPattern: 'horizontal-pull',
+  }),
+  exercise({
     id: 'barbell-bent-over-row',
     name: 'Barbell Bent-Over Row',
     primaryMuscles: ['upper-back', 'lats'],

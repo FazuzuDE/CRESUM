@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'bodyweight-inverted-row': [
+      'السحب الأسترالي',
+      'سحب أفقي تحت البار',
+      'تمرين التجديف المقلوب',
+      'تجديف معكوس بقبضة علوية',
+    ],
     'bodyweight-reverse-lunge': [
       'تمرين الاندفاع للخلف بدون أوزان',
       'اندفاع عكسي بدون دمبل',

@@ -911,6 +911,15 @@ export default {
     'Gövde çökmesi: daha hafif bir ağırlık kullanın.',
   'guide.kettlebell-goblet-squat.adaptation':
     'ACE kettlebell talimatları yoğunlaştırılmıştır; rahat bir kontrollü derinlik kullanın ve tüm ayağı destekleyin.',
+  'guide.bodyweight-inverted-row.scope': 'Vücut ağırlığıyla ters row',
+  'guide.bodyweight-inverted-row.setup.0':
+    'Alçak barı iki tarafta aynı yükseklikte kilitle. Omuzlarından biraz daha geniş üst tutuşla kavra ve topuklarını yere koy.',
+  'guide.bodyweight-inverted-row.movement.0':
+    'Dirseklerini geriye götürerek göğsünü bara çek. Kolların düzleşene kadar kontrollü biçimde alçal.',
+  'guide.bodyweight-inverted-row.checks.0':
+    'Başını, gövdeni ve bacaklarını aynı hizada, topuklarını sabit tut.',
+  'guide.bodyweight-inverted-row.mistakes.0':
+    'Sallanma, kalçanı düşürme ve çeneni ileri uzatma.',
   'guide.bodyweight-reverse-lunge.scope': 'Vücut ağırlığıyla geriye hamle',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Ayakların kalça genişliğinde, kolların iki yanında olacak şekilde ayakta dur.',
