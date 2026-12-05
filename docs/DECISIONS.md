@@ -3,9 +3,11 @@
 ## 2026-12-05 — Oracle CI rollout
 
 Move post-merge Quality checks and Hermes export to the existing Oracle ARM64
-runner, then validate PostgreSQL 17 contracts in a separate stage. Preserve the
-150% CPU and 6 GiB RAM caps, the unprivileged runner account, hosted pull request
-checks, and the separate macOS/Xcode workflow. Observe Expo Preview during
+runner, then validate PostgreSQL 17 contracts in a separate stage. The first
+rollout used the pilot profile of 150% CPU and 6 GiB RAM. The owner subsequently
+confirmed CPUQuota=200%, MemoryHigh=8G, MemoryMax=9G and CPUWeight=50. Verify
+that profile in both Oracle jobs. Keep the unprivileged account, hosted pull
+request checks, and separate macOS/Xcode workflow. Observe Expo Preview during
 rollout. See [infrastructure](INFRASTRUCTURE.md#перенос-quality-checks).
 
 ## 2026-12-03 — Active workout on system surfaces

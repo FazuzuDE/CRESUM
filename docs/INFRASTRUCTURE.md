@@ -43,12 +43,24 @@ Account & Cloud Sync. Целевая архитектура этого напр�
 
 Runner `cresum-oracle-arm64` зарегистрирован для `FazuzuDE/CRESUM` с метками
 `self-hosted`, `Linux`, `ARM64`, `cresum-ci`. В GitHub 03.12.2026 подтверждены
-архитектура и статус `Idle`. Перед checkout пилот проверяет, что job получил
-именно этот Runner, процесс запущен от `cresum-ci` и его эффективные лимиты
-cgroup v2 не превышают 150% CPU и 6 ГиБ RAM. Он также проверяет отсутствие
-привилегированных групп, записи в системный Docker socket и неинтерактивного
-sudo. Проверки читают состояние. Runner, сервер и лимиты остаются под
-управлением владельца.
+архитектура и статус `Idle`. Перед checkout задания Oracle проверяют имя
+Runner, пользователя `cresum-ci`, привилегированные группы, запись в системный
+Docker socket и неинтерактивный sudo. Проверки читают состояние. Runner,
+сервер и лимиты остаются под управлением владельца.
+
+Действующий профиль cgroup v2 подтверждён владельцем 05.12.2026.
+
+| Параметр systemd | Значение | Контроль cgroup v2 |
+| ---------------- | -------- | ------------------ |
+| `CPUQuota`       | `200%`   | `cpu.max`          |
+| `MemoryHigh`     | `8G`     | `memory.high`      |
+| `MemoryMax`      | `9G`     | `memory.max`       |
+| `CPUWeight`      | `50`     | `cpu.weight`       |
+
+CI сверяет значения сервиса и эффективные унаследованные лимиты CPU и RAM.
+Вес CPU читается из cgroup сервиса. `MemoryHigh` задаёт порог вытеснения
+памяти, `MemoryMax` задаёт жёсткий предел. Пилот от 03.12.2026 проверял
+предыдущий профиль с 150% CPU и 6 ГиБ RAM.
 
 GitHub регистрирует `workflow_dispatch` из ветки по умолчанию. Файл
 `.github/workflows/oracle-runner-smoke.yml` зарегистрирован через
@@ -70,8 +82,8 @@ GitHub регистрирует `workflow_dispatch` из ветки по умо�
 на выбранный workflow, или отдельный приватный репозиторий CI с доверенными
 авторами. См. [рекомендации GitHub для self-hosted runners](https://docs.github.com/en/actions/reference/security/secure-use#hardening-for-self-hosted-runners).
 
-Для повтора пилота откройте Actions → **Oracle ARM64 CI
-pilot** → **Run workflow** и выберите `main`.
+Ручной workflow в `main` фиксирует условия исходного пилота.
+Новый профиль проверяют задания обычного CI на доверенных push в `develop`.
 
 [Первый прогон на Oracle](https://github.com/FazuzuDE/CRESUM/actions/runs/47205683213)
 длился 19 мин 42 с. Подтверждены лимиты 150% CPU и 6 ГиБ RAM, Node.js

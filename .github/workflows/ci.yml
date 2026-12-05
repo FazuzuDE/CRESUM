@@ -65,30 +65,43 @@ jobs:
           root = Path('/sys/fs/cgroup')
           group = next(line[3:] for line in Path('/proc/self/cgroup').read_text().splitlines() if line.startswith('0::'))
           directory = root / group.lstrip('/')
-          cpu_limits, memory_limits = [], []
-          for ancestor in (directory, *directory.parents):
-              if ancestor != root and root not in ancestor.parents:
-                  break
-              cpu_file = ancestor / 'cpu.max'
-              if cpu_file.is_file():
-                  quota, period = cpu_file.read_text().split()
-                  if quota != 'max':
-                      cpu_limits.append(Fraction(int(quota), int(period)))
-              memory_file = ancestor / 'memory.max'
-              if memory_file.is_file():
-                  limit = memory_file.read_text().strip()
-                  if limit != 'max':
-                      memory_limits.append(int(limit))
+          ancestors = [path for path in (directory, *directory.parents) if path == root or root in path.parents]
+          service = next((path for path in ancestors if path.name.endswith('.service')), None)
+          if service is None:
+              raise SystemExit('Could not identify the Runner service cgroup.')
 
-          if not cpu_limits or not memory_limits:
-              raise SystemExit('Could not verify both inherited cgroup v2 limits.')
-          cpu, memory = min(cpu_limits), min(memory_limits)
-          report = f'Effective cap: {float(cpu) * 100:g}% CPU, {memory / 2**30:g} GiB RAM'
+          def limit_at(path, control):
+              file = path / control
+              if not file.is_file():
+                  return None
+              values = file.read_text().split()
+              if values[0] == 'max':
+                  return None
+              if control == 'cpu.max':
+                  return Fraction(int(values[0]), int(values[1]))
+              return int(values[0])
+
+          controls = ('cpu.max', 'memory.high', 'memory.max')
+          configured = tuple(limit_at(service, control) for control in controls)
+          effective = tuple(
+              min((limit for path in ancestors if (limit := limit_at(path, control)) is not None), default=None)
+              for control in controls
+          )
+          weight = limit_at(service, 'cpu.weight')
+          if None in (*configured, *effective, weight):
+              raise SystemExit('Could not verify the Runner resource profile in cgroup v2.')
+
+          cpu, high, memory = effective
+          report = (
+              f'Runner resource profile: CPUQuota={float(cpu) * 100:g}%, '
+              f'MemoryHigh={high / 2**30:g} GiB, MemoryMax={memory / 2**30:g} GiB, CPUWeight={weight}'
+          )
           print(report)
           with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as summary:
               summary.write(report + '\n')
-          if cpu <= 0 or cpu > Fraction(3, 2) or memory <= 0 or memory > 6 * 2**30:
-              raise SystemExit('Runner limits exceed the approved envelope.')
+          expected = (Fraction(2), 8 * 2**30, 9 * 2**30)
+          if configured != expected or effective != expected or weight != 50:
+              raise SystemExit('Runner service or effective limits differ from the approved resource profile.')
           PYTHON
 
       - &checkout
