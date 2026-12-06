@@ -3,6 +3,7 @@ import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
+import { makeAndroidHistoryFixture } from '../../scripts/qa/android-history-fixture';
 import { createAndroidWorkoutStorage } from '../android-workout-storage';
 import {
   createLocalBackup,
@@ -12,13 +13,6 @@ import {
   RESTORE_JOURNAL_KEY,
 } from '../local-backup';
 import { LOCAL_DATA_KEYS, resetLocalData } from '../local-data-reset';
-import {
-  finishWorkout,
-  startWorkout,
-  toggleSet,
-  updateSet,
-} from '../workout-engine';
-import { defaultTemplates, exerciseLibrary } from '../workout-catalog';
 import { STATE_KEY, WorkoutRepository } from '../workout-repository';
 import { WorkoutStore } from '../workout-store';
 
@@ -120,36 +114,7 @@ it('keeps an unreadable legacy workout document in place', async () => {
 
 it('restores a 10,000-workout archive and a large rollback journal, then finishes a workout across SQLite reopen', async () => {
   const legacy = limitedStorage();
-  const template = defaultTemplates[0];
-  const now = Date.UTC(2025, 0, 5);
-  const active = toggleSet(
-    updateSet(startWorkout(template, exerciseLibrary, now - 60_000), 0, 0, {
-      weight: '60',
-      reps: '10',
-    }),
-    0,
-    0,
-    now - 30_000,
-  ).session;
-  const completed = finishWorkout(active, now);
-  const history = Array.from({ length: 10_000 }, (_, index) => ({
-    ...completed,
-    id: 'archive-' + index,
-    exercises: completed.exercises.slice(0, 2).map((exercise) => ({
-      id: exercise.id,
-      libraryId: exercise.libraryId,
-      name: exercise.name,
-      muscle: exercise.muscle,
-      sets: exercise.sets.slice(0, 3),
-    })),
-  }));
-  const empty = {
-    schemaVersion: 1,
-    templates: [],
-    activeWorkout: null,
-    history: [],
-  };
-  const document = { ...empty, history };
+  const { active, document, empty, now } = makeAndroidHistoryFixture();
   await expect(
     legacy.setItem(STATE_KEY, JSON.stringify(document)),
   ).rejects.toThrow('Legacy database is full.');

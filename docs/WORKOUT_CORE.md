@@ -72,6 +72,12 @@ fonts, safe areas, 44-point workout controls and keyboard avoidance are retained
   Interrupt another restore and verify the journal returns the previous
   history. The SQLite integration tests use a desktop SQLite file alongside
   a simulated AsyncStorage cap. Android device acceptance remains pending.
+- The Android workout storage workflow runs the same large fixture on Android
+  API 35 in Expo Go on a GitHub-hosted runner. The three launches exercise
+  migration of a small legacy history, restore, rollback after an interrupted
+  restore, Finish, and verification after another process restart. The runner
+  uses a temporary test entry in place of the app UI. A standalone physical
+  build and the system document picker are covered by device acceptance.
 
 Timer timestamps recover when returning to the app; this iteration does not
 schedule operating-system notifications while the app is suspended.
