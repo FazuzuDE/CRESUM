@@ -151,6 +151,7 @@ import {
   type ProjectedProgramSlot,
 } from '@/lib/training-programs/schedule';
 import { ScheduleWelcome } from '@/components/ScheduleWelcome';
+import type { ProgramPhase } from '@/lib/training-programs/model';
 import type { ProgramAssignment } from '@/lib/training-programs/assignment';
 import {
   deloadTargets,
@@ -927,6 +928,22 @@ function AppContent({
       ),
   );
   /* eslint-enable react-hooks/refs */
+  const saveProgramPhases = async (
+    expected: ProgramAssignment,
+    phases: ProgramPhase[],
+  ) => {
+    if (resetInProgress.current || !localDataAccess.isReady()) return false;
+    const epoch = onboardingEpoch.current;
+    const result = await programAcceptance.changePhases(expected, phases);
+    if (
+      !result.assignment ||
+      resetInProgress.current ||
+      onboardingEpoch.current !== epoch
+    )
+      return false;
+    setAssignment(result.assignment);
+    return true;
+  };
   const recoverProgram = async () => {
     const epoch = onboardingEpoch.current;
     const result = await programAcceptance.recover();
@@ -1935,6 +1952,7 @@ function AppContent({
                   startProgramSlot={startProgramSlot}
                   deloadWeeks={data.deloadWeeks}
                   saveDeloadWeek={(week) => store.changeDeloadWeek(week)}
+                  savePhases={saveProgramPhases}
                   effortControls={effortControls}
                   history={data.history}
                   activeWorkout={data.activeWorkout}

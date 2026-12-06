@@ -1,4 +1,15 @@
 export default {
+  'phase.title': 'مراحل البرنامج',
+  'phase.add': 'إضافة مرحلة',
+  'phase.name': 'اسم المرحلة',
+  'phase.firstWeek': 'الأسبوع الأول',
+  'phase.lastWeek': 'الأسبوع الأخير',
+  'phase.instructions': 'التعليمات',
+  'phase.repMin': 'الحد الأدنى للتكرارات',
+  'phase.repMax': 'الحد الأقصى للتكرارات',
+  'phase.invalid':
+    'تحقق من الاسم والأسابيع والأهداف. لا يمكن أن تتداخل المراحل.',
+  'phase.saveError': 'تعذر حفظ المراحل. حاول مرة أخرى.',
   'deload.title': 'أسبوع تخفيف الحمل',
   'deload.reason': 'خفّف حجم التدريب مؤقتًا للتعافي.',
   'deload.previous': 'الأسبوع السابق',

@@ -1,4 +1,15 @@
 export default {
+  'phase.title': 'پروگرام کے مراحل',
+  'phase.add': 'مرحلہ شامل کریں',
+  'phase.name': 'مرحلے کا نام',
+  'phase.firstWeek': 'پہلا ہفتہ',
+  'phase.lastWeek': 'آخری ہفتہ',
+  'phase.instructions': 'ہدایات',
+  'phase.repMin': 'کم از کم تکرار',
+  'phase.repMax': 'زیادہ سے زیادہ تکرار',
+  'phase.invalid':
+    'نام، ہفتے اور اہداف دیکھیں۔ مراحل ایک دوسرے سے متجاوز نہیں ہو سکتے۔',
+  'phase.saveError': 'مراحل محفوظ نہیں ہو سکے۔ دوبارہ کوشش کریں۔',
   'deload.title': 'ٹریننگ کم کرنے کا ہفتہ',
   'deload.reason': 'بحالی کے لیے عارضی طور پر ٹریننگ کا حجم کم کریں۔',
   'deload.previous': 'پچھلا ہفتہ',

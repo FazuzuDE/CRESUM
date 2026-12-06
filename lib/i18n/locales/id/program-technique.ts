@@ -1,4 +1,15 @@
 export default {
+  'phase.title': 'Fase program',
+  'phase.add': 'Tambah fase',
+  'phase.name': 'Nama fase',
+  'phase.firstWeek': 'Minggu pertama',
+  'phase.lastWeek': 'Minggu terakhir',
+  'phase.instructions': 'Petunjuk',
+  'phase.repMin': 'Repetisi minimum',
+  'phase.repMax': 'Repetisi maksimum',
+  'phase.invalid':
+    'Periksa nama, minggu, dan target. Fase tidak boleh bertumpang tindih.',
+  'phase.saveError': 'Fase tidak dapat disimpan. Coba lagi.',
   'deload.title': 'Pekan deload',
   'deload.reason': 'Kurangi volume latihan sementara untuk pemulihan.',
   'deload.previous': 'Pekan sebelumnya',

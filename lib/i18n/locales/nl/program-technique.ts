@@ -1,4 +1,16 @@
 export default {
+  'phase.title': 'Programmafasen',
+  'phase.add': 'Fase toevoegen',
+  'phase.name': 'Naam van de fase',
+  'phase.firstWeek': 'Eerste week',
+  'phase.lastWeek': 'Laatste week',
+  'phase.instructions': 'Instructies',
+  'phase.repMin': 'Minimale herhalingen',
+  'phase.repMax': 'Maximale herhalingen',
+  'phase.invalid':
+    'Controleer de naam, weken en doelen. Fasen mogen niet overlappen.',
+  'phase.saveError':
+    'Fasen konden niet worden opgeslagen. Probeer het opnieuw.',
   'deload.title': 'Deloadweek',
   'deload.reason': 'Verlaag tijdelijk het trainingsvolume om te herstellen.',
   'deload.previous': 'Vorige week',

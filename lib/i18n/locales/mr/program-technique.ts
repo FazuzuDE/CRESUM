@@ -1,4 +1,15 @@
 export default {
+  'phase.title': 'कार्यक्रमाचे टप्पे',
+  'phase.add': 'टप्पा जोडा',
+  'phase.name': 'टप्प्याचे नाव',
+  'phase.firstWeek': 'पहिला आठवडा',
+  'phase.lastWeek': 'शेवटचा आठवडा',
+  'phase.instructions': 'सूचना',
+  'phase.repMin': 'किमान पुनरावृत्ती',
+  'phase.repMax': 'कमाल पुनरावृत्ती',
+  'phase.invalid':
+    'नाव, आठवडे आणि लक्ष्ये तपासा. एका आठवड्यात दोन टप्पे असू शकत नाहीत.',
+  'phase.saveError': 'टप्पे जतन करता आले नाहीत. पुन्हा प्रयत्न करा.',
   'deload.title': 'हलका प्रशिक्षण आठवडा',
   'deload.reason': 'पुनर्प्राप्तीसाठी प्रशिक्षणाचे प्रमाण तात्पुरते कमी करा.',
   'deload.previous': 'मागील आठवडा',
