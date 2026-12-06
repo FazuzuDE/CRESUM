@@ -5,6 +5,7 @@ import { exerciseLibrary } from '../exercise-library';
 import type { LibraryExercise } from '../workout-model';
 import { makeAssignment, type ProgramAssignment } from './assignment';
 import { ProgramRepository, type ProgramDocument } from './repository';
+import type { ProgramPhase } from './model';
 import { projectProgramReadiness } from './readiness';
 export type AcceptanceResult = {
   status: 'accepted' | 'pending' | 'conflict' | 'blocked' | 'empty';
@@ -134,6 +135,38 @@ export class ProgramAcceptance {
         this.current(epoch);
       }
       return this.finish(next, epoch);
+    });
+  }
+  changePhases(expected: ProgramAssignment, phases: ProgramPhase[]) {
+    return this.run(async (epoch) => {
+      const document = await this.repository.load();
+      this.current(epoch);
+      const current = document.assignment;
+      if (
+        !current ||
+        document.pending ||
+        JSON.stringify(current) !== JSON.stringify(expected)
+      )
+        return { status: 'conflict' };
+      const assignment = makeAssignment(
+        { ...current.program, phases },
+        current.id,
+        current.startDate,
+        current.reducedFirstSession,
+        current.scheduleSkipped,
+      );
+      const next = { ...document, assignment };
+      try {
+        await this.repository.save(next);
+      } catch (error) {
+        this.current(epoch);
+        if (
+          JSON.stringify(await this.repository.load()) !== JSON.stringify(next)
+        )
+          throw error;
+      }
+      this.current(epoch);
+      return { status: 'accepted', assignment };
     });
   }
   recover(): Promise<AcceptanceResult> {

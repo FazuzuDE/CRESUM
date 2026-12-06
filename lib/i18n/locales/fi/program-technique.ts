@@ -1,4 +1,15 @@
 export default {
+  'phase.title': 'Ohjelman vaiheet',
+  'phase.add': 'Lisää vaihe',
+  'phase.name': 'Vaiheen nimi',
+  'phase.firstWeek': 'Ensimmäinen viikko',
+  'phase.lastWeek': 'Viimeinen viikko',
+  'phase.instructions': 'Ohjeet',
+  'phase.repMin': 'Toistoja vähintään',
+  'phase.repMax': 'Toistoja enintään',
+  'phase.invalid':
+    'Tarkista nimi, viikot ja tavoitteet. Vaiheet eivät saa olla päällekkäisiä.',
+  'phase.saveError': 'Vaiheiden tallennus epäonnistui. Yritä uudelleen.',
   'deload.title': 'Kevennysviikko',
   'deload.reason': 'Vähennä harjoitusmäärää tilapäisesti palautumista varten.',
   'deload.previous': 'Edellinen viikko',

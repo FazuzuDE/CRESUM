@@ -1,4 +1,15 @@
 export default {
+  'phase.title': 'プログラムのフェーズ',
+  'phase.add': 'フェーズを追加',
+  'phase.name': 'フェーズ名',
+  'phase.firstWeek': '開始週',
+  'phase.lastWeek': '終了週',
+  'phase.instructions': '指示',
+  'phase.repMin': '最小回数',
+  'phase.repMax': '最大回数',
+  'phase.invalid':
+    '名前、週の範囲、目標を確認してください。フェーズは重複できません。',
+  'phase.saveError': 'フェーズを保存できませんでした。もう一度お試しください。',
   'deload.title': '負荷を落とす週',
   'deload.reason': '回復のためにトレーニング量を一時的に減らします。',
   'deload.previous': '前の週',

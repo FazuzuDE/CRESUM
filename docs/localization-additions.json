@@ -5898,5 +5898,21 @@
     "context": "StringLiteral/ArrayLiteralExpression/CallExpression/ArrowFunction/VariableDeclaration",
     "kind": "internal",
     "reason": "Persisted training goal code. User-visible labels use the localized goal catalog."
+  },
+  {
+    "file": "components/ProgramPhaseEditor.tsx",
+    "line": 218,
+    "text": "number-pad",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:keyboardType/JsxAttributes",
+    "kind": "internal",
+    "reason": "React Native keyboard type identifier."
+  },
+  {
+    "file": "components/ProgramPhaseEditor.tsx",
+    "line": 218,
+    "text": "default",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:keyboardType/JsxAttributes",
+    "kind": "internal",
+    "reason": "React Native keyboard type identifier."
   }
 ]

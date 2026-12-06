@@ -1,4 +1,15 @@
 export default {
+  'phase.title': 'Fazy programu',
+  'phase.add': 'Dodaj fazę',
+  'phase.name': 'Nazwa fazy',
+  'phase.firstWeek': 'Pierwszy tydzień',
+  'phase.lastWeek': 'Ostatni tydzień',
+  'phase.instructions': 'Instrukcje',
+  'phase.repMin': 'Minimum powtórzeń',
+  'phase.repMax': 'Maksimum powtórzeń',
+  'phase.invalid':
+    'Sprawdź nazwę, tygodnie i cele. Fazy nie mogą na siebie nachodzić.',
+  'phase.saveError': 'Nie udało się zapisać faz. Spróbuj ponownie.',
   'deload.title': 'Tydzień odciążenia',
   'deload.reason':
     'Tymczasowo zmniejsz objętość treningową, aby się zregenerować.',

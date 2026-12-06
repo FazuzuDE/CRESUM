@@ -1,3 +1,5 @@
+import { ProgramPhaseEditor } from './ProgramPhaseEditor';
+import type { ProgramPhase } from '@/lib/training-programs/model';
 import { DeloadWeekEditor } from './DeloadWeekEditor';
 import { deloadWeekFor, type DeloadWeek } from '@/lib/training-programs/deload';
 import { createThemedStyles } from '@/components/AppThemeProvider';
@@ -33,6 +35,10 @@ type Props = {
     busy: boolean;
     save: (week: DeloadWeek) => Promise<boolean>;
   };
+  savePhases?: (
+    assignment: ProgramAssignment,
+    phases: ProgramPhase[],
+  ) => Promise<boolean>;
   onStartUnscheduled?: (template: WorkoutTemplate) => void;
 };
 export function TrainingProgramWeek({
@@ -45,6 +51,7 @@ export function TrainingProgramWeek({
   allowFutureStart = true,
   onManage,
   onStartUnscheduled,
+  savePhases,
   deload,
 }: Props) {
   const s = useStyles();
@@ -196,6 +203,14 @@ export function TrainingProgramWeek({
         />
       ) : null}
       {active ? <Text style={s.meta}>{t('plan.resume')}</Text> : null}
+      {savePhases ? (
+        <ProgramPhaseEditor
+          key={assignment.id}
+          assignment={assignment}
+          nextWeek={week.weekIndex + 1}
+          save={savePhases}
+        />
+      ) : null}
       {deload ? (
         <DeloadWeekEditor
           key={assignment.id}

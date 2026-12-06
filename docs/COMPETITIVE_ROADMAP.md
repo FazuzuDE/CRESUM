@@ -41,8 +41,9 @@ session reduction and manual deload use the phase-adjusted targets.
 
 The schedule displays the current phase. A started workout captures its
 phase details alongside the applied exercise targets. The history view reads
-that snapshot. The app still needs an editor to create and change phases from
-the schedule.
+that snapshot. The weekly schedule lets users add, edit and delete phases. The editor
+uses inclusive week numbers and supports individual set and repetition
+targets for the existing exercises on each training day.
 
 ### P1 — Fast text entry for sets
 

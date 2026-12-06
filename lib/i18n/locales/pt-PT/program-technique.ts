@@ -1,4 +1,15 @@
 export default {
+  'phase.title': 'Fases do programa',
+  'phase.add': 'Adicionar fase',
+  'phase.name': 'Nome da fase',
+  'phase.firstWeek': 'Primeira semana',
+  'phase.lastWeek': 'Última semana',
+  'phase.instructions': 'Instruções',
+  'phase.repMin': 'Mínimo de repetições',
+  'phase.repMax': 'Máximo de repetições',
+  'phase.invalid':
+    'Verifica o nome, as semanas e os objetivos. As fases não se podem sobrepor.',
+  'phase.saveError': 'Não foi possível guardar as fases. Tenta novamente.',
   'deload.title': 'Semana de descarga',
   'deload.reason': 'Reduz temporariamente o volume de treino para recuperar.',
   'deload.previous': 'Semana anterior',

@@ -1,4 +1,15 @@
 export default {
+  'phase.title': 'Các giai đoạn của chương trình',
+  'phase.add': 'Thêm giai đoạn',
+  'phase.name': 'Tên giai đoạn',
+  'phase.firstWeek': 'Tuần đầu',
+  'phase.lastWeek': 'Tuần cuối',
+  'phase.instructions': 'Hướng dẫn',
+  'phase.repMin': 'Số lần lặp tối thiểu',
+  'phase.repMax': 'Số lần lặp tối đa',
+  'phase.invalid':
+    'Kiểm tra tên, tuần và mục tiêu. Các giai đoạn không được trùng nhau.',
+  'phase.saveError': 'Không thể lưu các giai đoạn. Hãy thử lại.',
   'deload.title': 'Tuần giảm tải',
   'deload.reason': 'Tạm giảm khối lượng tập để phục hồi.',
   'deload.previous': 'Tuần trước',

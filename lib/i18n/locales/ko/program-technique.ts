@@ -1,4 +1,15 @@
 export default {
+  'phase.title': '프로그램 단계',
+  'phase.add': '단계 추가',
+  'phase.name': '단계 이름',
+  'phase.firstWeek': '시작 주',
+  'phase.lastWeek': '마지막 주',
+  'phase.instructions': '안내',
+  'phase.repMin': '최소 반복 횟수',
+  'phase.repMax': '최대 반복 횟수',
+  'phase.invalid':
+    '이름, 주차, 목표를 확인하세요. 단계가 서로 겹칠 수 없습니다.',
+  'phase.saveError': '단계를 저장하지 못했습니다. 다시 시도하세요.',
   'deload.title': '디로드 주간',
   'deload.reason': '회복을 위해 운동량을 일시적으로 줄입니다.',
   'deload.previous': '이전 주',
