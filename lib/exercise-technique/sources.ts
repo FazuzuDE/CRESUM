@@ -610,6 +610,12 @@ export const techniqueSources = {
     url: 'https://journal.iusca.org/index.php/Journal/article/view/396',
     checkedOn: '2026-12-06',
   },
+  'puregym-arnold-press': {
+    publisher: 'PureGym',
+    title: 'How To Do An Arnold Press',
+    url: 'https://www.puregym.com/exercises/arms-and-shoulders/shoulder-press/arnold-press/',
+    checkedOn: '2026-12-06',
+  },
   'hss-posterior': {
     publisher: 'Hospital for Special Surgery',
     title: 'Posterior chain: dumbbell RDL, floor bridge and reverse lunge',

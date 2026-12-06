@@ -124,6 +124,8 @@ export default {
   'catalog.exercise.lying-dumbbell-triceps-extension':
     'Liggende tricepsekstensjon med manualer',
   'catalog.exercise.barbell-sumo-deadlift': 'Sumomarkløft med vektstang',
+  'catalog.exercise.seated-dumbbell-arnold-press':
+    'Sittende Arnoldpress med manualer',
   'catalog.exercise.bodyweight-reverse-lunge': 'Bakoverutfall uten vekter',
   'catalog.exercise.dumbbell-reverse-lunge': 'Utfall bakover med manualer',
   'catalog.exercise.bulgarian-split-squat': 'Bulgarsk splittknebøy',

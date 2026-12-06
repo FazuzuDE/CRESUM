@@ -3,6 +3,14 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'seated-dumbbell-arnold-press': [
+      'жим Арнольда',
+      'жимы Арнольда',
+      'жим гантелей Арнольда',
+      'жим Арнольда сидя',
+      'жим Арнольда с поворотом',
+      'арнольд пресс',
+    ],
     'barbell-sumo-deadlift': [
       'становая тяга сумо',
       'тяга сумо',

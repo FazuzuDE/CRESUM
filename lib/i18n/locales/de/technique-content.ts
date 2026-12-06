@@ -1360,6 +1360,21 @@ export default flattenTechniqueText({
       'Reiße nicht an der Stange, lass die Hüfte nicht vor den Schultern hochschießen und lehne dich oben nicht zurück.',
     ],
   },
+  'seated-dumbbell-arnold-press': {
+    scope: 'Arnold-Drücken sitzend mit Kurzhanteln',
+    setup: [
+      'Setze dich mit dem Rücken an die Lehne und stelle die Füße auf. Halte die Hanteln vor den Schultern, Handflächen zu dir.',
+    ],
+    movement: [
+      'Drücke nach oben, öffne die Ellbogen nach außen und drehe die Handflächen nach vorn. Führe die Bewegung beim Absenken rückwärts aus.',
+    ],
+    checks: [
+      'Lass den Rücken an der Lehne und halte die Handgelenke in Linie mit den Unterarmen.',
+    ],
+    mistakes: [
+      'Geh nicht ins Hohlkreuz und schlage die Hanteln nicht zusammen.',
+    ],
+  },
   'bodyweight-reverse-lunge': {
     scope: 'Rückwärts-Ausfallschritt ohne Gewicht',
     setup: ['Stehe hüftbreit, die Arme locker neben dem Körper.'],

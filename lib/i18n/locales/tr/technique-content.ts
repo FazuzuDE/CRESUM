@@ -995,6 +995,15 @@ export default {
     'Dizlerin ayak parmaklarınla aynı yönü izlesin, sırt ve boynun nötr kalsın. Sonraki tekrardan önce yerde pozisyonunu yeniden kur.',
   'guide.barbell-sumo-deadlift.mistakes.0':
     'Barı silkme, kalçanın omuzlarından önce yükselmesine izin verme ve tepede geriye yaslanma.',
+  'guide.seated-dumbbell-arnold-press.scope': 'Oturarak dambılla Arnold press',
+  'guide.seated-dumbbell-arnold-press.setup.0':
+    'Sırtını dayayıp ayaklarını yere koy. Dambılları omuzlarının önünde, avuçların sana dönük tut.',
+  'guide.seated-dumbbell-arnold-press.movement.0':
+    'Dirseklerini açıp avuçlarını öne çevirirken dambılları başının üstüne it. İndirirken hareketi tersine yap.',
+  'guide.seated-dumbbell-arnold-press.checks.0':
+    'Sırtını destekli, bileklerini ön kollarınla aynı hizada tut.',
+  'guide.seated-dumbbell-arnold-press.mistakes.0':
+    'Belini çukurlaştırma ve dambılları birbirine vurma.',
   'guide.bodyweight-reverse-lunge.scope': 'Vücut ağırlığıyla geriye hamle',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Ayakların kalça genişliğinde, kolların iki yanında olacak şekilde ayakta dur.',

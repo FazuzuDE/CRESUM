@@ -119,6 +119,7 @@ export default {
   'catalog.exercise.lying-dumbbell-triceps-extension':
     'শুয়ে ডাম্বেল ট্রাইসেপস এক্সটেনশন',
   'catalog.exercise.barbell-sumo-deadlift': 'বারবেল সুমো ডেডলিফট',
+  'catalog.exercise.seated-dumbbell-arnold-press': 'বসে ডাম্বেল আর্নল্ড প্রেস',
   'catalog.exercise.bodyweight-reverse-lunge': 'বডিওয়েট রিভার্স লাঞ্জ',
   'catalog.exercise.dumbbell-reverse-lunge': 'ডাম্বেল রিভার্স লাঞ্জ',
   'catalog.exercise.bulgarian-split-squat': 'বুলগেরিয়ান স্প্লিট স্কোয়াট',

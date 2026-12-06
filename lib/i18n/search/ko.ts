@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'seated-dumbbell-arnold-press': [
+      '아놀드 프레스',
+      '덤벨 아놀드프레스',
+      '시티드 아놀드 프레스',
+    ],
     'barbell-sumo-deadlift': [
       '스모 데드리프트',
       '스모데드리프트',

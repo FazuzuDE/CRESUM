@@ -1041,3 +1041,19 @@ it('finds barbell sumo deadlifts by localized labels and aliases', () => {
   expect(ids('deadlift', 'en')[0]).toBe('barbell-deadlift');
   expect(ids('RDL', 'en')[0]).toBe('barbell-romanian-deadlift');
 });
+
+it('finds the seated Arnold press by localized labels and aliases', () => {
+  for (const locale of Object.keys(localeRegistry) as AppLocale[]) {
+    const title =
+      catalogs[locale]['catalog.exercise.seated-dumbbell-arnold-press'];
+    for (const query of [
+      title,
+      ...searchAliases[locale].exercise['seated-dumbbell-arnold-press'],
+    ]) {
+      expect(ids(query, locale)[0]).toBe('seated-dumbbell-arnold-press');
+    }
+  }
+  expect(ids('Dumbbell Shoulder Press', 'en')[0]).toBe(
+    'dumbbell-shoulder-press',
+  );
+});

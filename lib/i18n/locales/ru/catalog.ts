@@ -141,6 +141,8 @@ export default {
   'catalog.exercise.lying-dumbbell-triceps-extension':
     'Разгибание рук с гантелями лёжа',
   'catalog.exercise.barbell-sumo-deadlift': 'Становая тяга сумо со штангой',
+  'catalog.exercise.seated-dumbbell-arnold-press':
+    'Жим Арнольда с гантелями сидя',
   'catalog.exercise.bodyweight-reverse-lunge': 'Выпады назад без веса',
   'catalog.exercise.dumbbell-reverse-lunge': 'Обратные выпады с гантелями',
   'catalog.exercise.bulgarian-split-squat': 'Болгарские сплит-приседания',

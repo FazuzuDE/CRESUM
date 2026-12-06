@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'seated-dumbbell-arnold-press': [
+      '阿诺德推举',
+      '阿诺德哑铃推举',
+      '坐姿阿诺德肩推',
+    ],
     'barbell-sumo-deadlift': [
       '相扑硬拉',
       '相扑式硬拉',

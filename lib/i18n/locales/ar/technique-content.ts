@@ -917,6 +917,15 @@ export default {
     'وجّه الركبتين مع أصابع القدمين وأبقِ الظهر والرقبة في وضع محايد. أعد ضبط وضعك بعد ملامسة الأرض.',
   'guide.barbell-sumo-deadlift.mistakes.0':
     'لا تنتزع البار فجأة ولا ترفع الوركين قبل الكتفين ولا تمل للخلف في الأعلى.',
+  'guide.seated-dumbbell-arnold-press.scope': 'ضغط أرنولد بالدمبل جلوسًا',
+  'guide.seated-dumbbell-arnold-press.setup.0':
+    'اجلس وظهرك على المسند وقدماك على الأرض. أمسك دمبلًا في كل يد أمام الكتفين وراحتاك نحوك.',
+  'guide.seated-dumbbell-arnold-press.movement.0':
+    'ادفع الدمبلين فوق الرأس مع فتح المرفقين وتدوير الراحتين للأمام. اعكس الحركة عند النزول.',
+  'guide.seated-dumbbell-arnold-press.checks.0':
+    'أبقِ ظهرك مسنودًا ورسغيك على استقامة الساعدين.',
+  'guide.seated-dumbbell-arnold-press.mistakes.0':
+    'لا تقوّس أسفل الظهر ولا تصدم الدمبلين ببعضهما.',
   'guide.bodyweight-reverse-lunge.scope': 'اندفاع خلفي بوزن الجسم',
   'guide.bodyweight-reverse-lunge.setup.0':
     'قف والقدمان بعرض الوركين والذراعان إلى جانبي الجسم.',

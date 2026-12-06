@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'seated-dumbbell-arnold-press': [
+      'Arnold-Drücken',
+      'Arnold Press sitzend',
+      'Arnold-Schulterdrücken',
+      'Kurzhantel Arnold Press',
+    ],
     'barbell-sumo-deadlift': [
       'Sumo Kreuzheben',
       'Kreuzheben im Sumo-Stil',

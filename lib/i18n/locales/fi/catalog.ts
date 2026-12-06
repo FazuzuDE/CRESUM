@@ -129,6 +129,8 @@ export default {
   'catalog.exercise.lying-dumbbell-triceps-extension':
     'Makaava ojentajapunnerrus käsipainoilla',
   'catalog.exercise.barbell-sumo-deadlift': 'Sumomaastaveto levytangolla',
+  'catalog.exercise.seated-dumbbell-arnold-press':
+    'Arnold-punnerrus käsipainoilla istuen',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Askelkyykky taakse ilman painoja',
   'catalog.exercise.dumbbell-reverse-lunge': 'Taakseaskelkyykky käsipainoilla',

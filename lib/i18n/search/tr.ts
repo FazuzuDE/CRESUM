@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'seated-dumbbell-arnold-press': [
+      'Arnold press',
+      'Arnold dambıl presi',
+      'oturarak Arnold omuz presi',
+    ],
     'barbell-sumo-deadlift': [
       'sumo deadlift',
       'sumo deadlift hareketi',

@@ -914,6 +914,15 @@ export default {
     'गुडघे पायांच्या बोटांच्या दिशेने ठेवा आणि पाठ व मान तटस्थ ठेवा. पुढील पुनरावृत्तीपूर्वी जमिनीवर बार ठेवून स्थिती पुन्हा घ्या.',
   'guide.barbell-sumo-deadlift.mistakes.0':
     'बारला झटका देऊ नका, खांद्यांआधी नितंब उचलू नका आणि वर मागे झुकू नका.',
+  'guide.seated-dumbbell-arnold-press.scope': 'बसून डंबेल आर्नोल्ड प्रेस',
+  'guide.seated-dumbbell-arnold-press.setup.0':
+    'पाठ टेकवून बसा व पाय जमिनीवर ठेवा. तळहात स्वतःकडे ठेवून डंबेल खांद्यांसमोर धरा.',
+  'guide.seated-dumbbell-arnold-press.movement.0':
+    'कोपरे बाजूला उघडत व तळहात पुढे वळवत डंबेल डोक्यावर दाबा. खाली आणताना उलट क्रम करा.',
+  'guide.seated-dumbbell-arnold-press.checks.0':
+    'पाठ आधाराला टेकलेली आणि मनगटे हातांच्या रेषेत ठेवा.',
+  'guide.seated-dumbbell-arnold-press.mistakes.0':
+    'कंबर जास्त वाकवू नका किंवा डंबेल एकमेकांवर आपटू नका.',
   'guide.bodyweight-reverse-lunge.scope': 'बॉडीवेट रिव्हर्स लंज',
   'guide.bodyweight-reverse-lunge.setup.0':
     'पाय नितंबांच्या रुंदीएवढे अंतर ठेवून उभे राहा आणि हात शरीराच्या बाजूला ठेवा.',

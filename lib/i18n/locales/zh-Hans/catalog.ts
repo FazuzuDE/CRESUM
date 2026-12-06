@@ -110,6 +110,7 @@ export default {
   'catalog.exercise.bodyweight-floor-reverse-crunch': '地面反向卷腹',
   'catalog.exercise.lying-dumbbell-triceps-extension': '仰卧哑铃臂屈伸',
   'catalog.exercise.barbell-sumo-deadlift': '杠铃相扑硬拉',
+  'catalog.exercise.seated-dumbbell-arnold-press': '坐姿哑铃阿诺德推举',
   'catalog.exercise.bodyweight-reverse-lunge': '自重反向弓步',
   'catalog.exercise.dumbbell-reverse-lunge': '哑铃后撤箭步蹲',
   'catalog.exercise.bulgarian-split-squat': '保加利亚分腿蹲',

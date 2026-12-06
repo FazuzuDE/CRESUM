@@ -851,6 +851,15 @@ export default {
     'ให้เข่าเคลื่อนไปทางเดียวกับปลายเท้า และรักษาแนวหลังและคอให้เป็นธรรมชาติ จัดท่าใหม่เมื่อบาร์ถึงพื้นก่อนเริ่มครั้งถัดไป',
   'guide.barbell-sumo-deadlift.mistakes.0':
     'อย่ากระชากบาร์ อย่าให้สะโพกยกก่อนหัวไหล่ และอย่าเอนหลังเมื่อยืนสุด',
+  'guide.seated-dumbbell-arnold-press.scope': 'อาร์โนลด์เพรสด้วยดัมเบลท่านั่ง',
+  'guide.seated-dumbbell-arnold-press.setup.0':
+    'นั่งพิงพนักและวางเท้าราบกับพื้น ถือดัมเบลไว้หน้าไหล่โดยหันฝ่ามือเข้าหาตัว',
+  'guide.seated-dumbbell-arnold-press.movement.0':
+    'ดันขึ้นเหนือศีรษะพร้อมเปิดศอกออกและหมุนฝ่ามือไปด้านหน้า ย้อนการเคลื่อนไหวเมื่อลดลง',
+  'guide.seated-dumbbell-arnold-press.checks.0':
+    'ให้หลังพิงพนักและข้อมืออยู่แนวเดียวกับปลายแขน',
+  'guide.seated-dumbbell-arnold-press.mistakes.0':
+    'อย่าแอ่นเอวหรือกระแทกดัมเบลเข้าหากัน',
   'guide.bodyweight-reverse-lunge.scope': 'รีเวิร์สลันจ์ด้วยน้ำหนักตัว',
   'guide.bodyweight-reverse-lunge.setup.0':
     'ยืนให้เท้าห่างกันเท่าความกว้างสะโพกและปล่อยแขนข้างลำตัว',

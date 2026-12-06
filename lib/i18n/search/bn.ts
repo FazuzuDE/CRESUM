@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'seated-dumbbell-arnold-press': [
+      'আর্নল্ড প্রেস',
+      'ডাম্বেল আর্নল্ড প্রেস',
+      'বসে আর্নল্ড শোল্ডার প্রেস',
+    ],
     'barbell-sumo-deadlift': [
       'সুমো ডেডলিফট',
       'সুমো ডেডলিফ্ট',

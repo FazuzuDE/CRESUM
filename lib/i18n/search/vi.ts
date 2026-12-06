@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'seated-dumbbell-arnold-press': [
+      'Arnold press',
+      'đẩy vai Arnold',
+      'ngồi đẩy tạ kiểu Arnold',
+    ],
     'barbell-sumo-deadlift': [
       'deadlift sumo',
       'sumo deadlift',

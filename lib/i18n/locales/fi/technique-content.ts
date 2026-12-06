@@ -1047,6 +1047,16 @@ export default {
     'Pidä polvet varpaiden suuntaisina sekä selkä ja niska neutraaleina. Asetu uudelleen jokaisen toiston välissä.',
   'guide.barbell-sumo-deadlift.mistakes.0':
     'Älä nykäise tankoa, nosta lantiota ennen hartioita tai nojaa taakse yläasennossa.',
+  'guide.seated-dumbbell-arnold-press.scope':
+    'Arnold-punnerrus käsipainoilla istuen',
+  'guide.seated-dumbbell-arnold-press.setup.0':
+    'Istu selkä selkänojassa ja jalat maassa. Pidä painot hartioiden edessä kämmenet itseesi päin.',
+  'guide.seated-dumbbell-arnold-press.movement.0':
+    'Punnerra ylös, avaa kyynärpäät sivuille ja käännä kämmenet eteen. Palauta painot samaa reittiä.',
+  'guide.seated-dumbbell-arnold-press.checks.0':
+    'Pidä selkä tuettuna ja ranteet kyynärvarsien linjassa.',
+  'guide.seated-dumbbell-arnold-press.mistakes.0':
+    'Älä notkista alaselkää tai kolauta painoja yhteen.',
   'guide.bodyweight-reverse-lunge.scope': 'Askelkyykky taakse ilman painoja',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Seiso jalat lantion leveydellä ja kädet sivuilla.',

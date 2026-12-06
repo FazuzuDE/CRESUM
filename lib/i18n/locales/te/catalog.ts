@@ -116,6 +116,7 @@ export default {
   'catalog.exercise.lying-dumbbell-triceps-extension':
     'పడుకుని డంబెల్ ట్రైసెప్స్ ఎక్స్‌టెన్షన్',
   'catalog.exercise.barbell-sumo-deadlift': 'బార్‌బెల్ సుమో డెడ్‌లిఫ్ట్',
+  'catalog.exercise.seated-dumbbell-arnold-press': 'కూర్చుని డంబెల్ ఆర్నాల్డ్ ప్రెస్',
   'catalog.exercise.bodyweight-reverse-lunge': 'శరీర బరువుతో రివర్స్ లంజ్',
   'catalog.exercise.dumbbell-reverse-lunge': 'డంబెల్ రివర్స్ లంజ్',
   'catalog.exercise.bulgarian-split-squat': 'బల్గేరియన్ స్ప్లిట్ స్క్వాట్',

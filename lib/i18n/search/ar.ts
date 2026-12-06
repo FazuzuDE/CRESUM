@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'seated-dumbbell-arnold-press': [
+      'ضغط أرنولد',
+      'تمرين أرنولد للكتف بالدمبل',
+      'ضغط كتف أرنولد جالسًا',
+    ],
     'barbell-sumo-deadlift': [
       'الرفعة الميتة بطريقة السومو',
       'ديدليفت سومو',

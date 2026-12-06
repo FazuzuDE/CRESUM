@@ -138,6 +138,8 @@ export default {
   'catalog.exercise.lying-dumbbell-triceps-extension':
     'Liggende tricepsextensie met dumbbells',
   'catalog.exercise.barbell-sumo-deadlift': 'Sumo deadlift met halterstang',
+  'catalog.exercise.seated-dumbbell-arnold-press':
+    'Zittende Arnold press met dumbbells',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Achterwaartse uitvalspas zonder gewicht',
   'catalog.exercise.dumbbell-reverse-lunge':

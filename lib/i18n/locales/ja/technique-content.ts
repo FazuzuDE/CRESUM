@@ -1013,6 +1013,16 @@ export default {
     '膝はつま先と同じ方向に動かし、背中と首は自然な姿勢を保ちます。次の反復の前に床で構え直します。',
   'guide.barbell-sumo-deadlift.mistakes.0':
     'バーを急に引いたり、肩より先にお尻を上げたり、立ち上がってから体を反らしたりしないでください。',
+  'guide.seated-dumbbell-arnold-press.scope':
+    'シーテッド・ダンベル・アーノルドプレス',
+  'guide.seated-dumbbell-arnold-press.setup.0':
+    '背もたれに背をつけ、足を床に置きます。手のひらを自分に向けて肩の前でダンベルを持ちます。',
+  'guide.seated-dumbbell-arnold-press.movement.0':
+    '肘を外に開き、手のひらを前に返しながら頭上へ押します。下ろすときは逆の動きで戻します。',
+  'guide.seated-dumbbell-arnold-press.checks.0':
+    '背中を支えたまま、手首と前腕の向きをそろえます。',
+  'guide.seated-dumbbell-arnold-press.mistakes.0':
+    '腰を反らしたり、ダンベル同士をぶつけたりしないでください。',
   'guide.bodyweight-reverse-lunge.scope': '自重リバースランジ',
   'guide.bodyweight-reverse-lunge.setup.0':
     '足を腰幅に開いて立ち、腕は体の横に下ろします。',

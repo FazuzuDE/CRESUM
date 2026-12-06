@@ -1061,6 +1061,15 @@ export default {
     'Коліна рухаються в напрямку носків, спина й шия нейтральні. Перед наступним повтором відновіть положення на підлозі.',
   'guide.barbell-sumo-deadlift.mistakes.0':
     'Не смикайте гриф, не піднімайте таз раніше за плечі й не відхиляйтеся назад угорі.',
+  'guide.seated-dumbbell-arnold-press.scope': 'Жим Арнольда з гантелями сидячи',
+  'guide.seated-dumbbell-arnold-press.setup.0':
+    'Сядьте з опорою для спини та поставте стопи на підлогу. Тримайте гантелі перед плечима долонями до себе.',
+  'guide.seated-dumbbell-arnold-press.movement.0':
+    'Вичавіть над головою, розводячи лікті й повертаючи долоні вперед. Опускайте у зворотному порядку.',
+  'guide.seated-dumbbell-arnold-press.checks.0':
+    'Спирайтеся спиною та тримайте зап’ястки на одній лінії з передпліччями.',
+  'guide.seated-dumbbell-arnold-press.mistakes.0':
+    'Не прогинайте поперек і не вдаряйте гантелі одна об одну.',
   'guide.bodyweight-reverse-lunge.scope': 'Випади назад без ваги',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Станьте прямо, стопи на ширині таза, руки вздовж тулуба.',

@@ -139,6 +139,8 @@ export default {
   'catalog.exercise.lying-dumbbell-triceps-extension':
     'Extensão de tríceps deitado com halteres',
   'catalog.exercise.barbell-sumo-deadlift': 'Peso morto sumo com barra',
+  'catalog.exercise.seated-dumbbell-arnold-press':
+    'Press Arnold sentado com halteres',
   'catalog.exercise.bodyweight-reverse-lunge': 'Afundo atrás sem peso',
   'catalog.exercise.dumbbell-reverse-lunge': 'Afundo atrás com halteres',
   'catalog.exercise.bulgarian-split-squat': 'Agachamento búlgaro',

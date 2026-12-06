@@ -1559,3 +1559,24 @@ it.each([
     }
   },
 );
+
+it('offers a video only for the Arnold press and returns to the selected still', () => {
+  const v = render();
+  try {
+    openTechnique(v, 'Technique for Seated Dumbbell Arnold Press');
+    expect(button(v, 'Show START')).toBeDefined();
+    expect(button(v, 'Show FINISH')).toBeDefined();
+    expect(button(v, 'Video')?.props.accessibilityState.selected).toBe(false);
+    act(() => button(v, 'Video')!.props.onPress());
+    expect(button(v, 'Video')?.props.accessibilityState.selected).toBe(true);
+    act(() => button(v, 'Show FINISH')!.props.onPress());
+    expect(button(v, 'Show FINISH')?.props.accessibilityState.selected).toBe(
+      true,
+    );
+    act(() => button(v, 'Close technique')!.props.onPress());
+    openTechnique(v, 'Technique for Dumbbell Shoulder Press');
+    expect(button(v, 'Video')).toBeUndefined();
+  } finally {
+    act(() => v.unmount());
+  }
+});

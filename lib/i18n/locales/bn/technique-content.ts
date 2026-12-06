@@ -936,6 +936,15 @@ export default {
     'হাঁটু পায়ের আঙুলের দিকে রাখুন এবং পিঠ ও ঘাড় স্বাভাবিক অবস্থায় রাখুন। পরের বার তোলার আগে মেঝেতে অবস্থান ঠিক করুন।',
   'guide.barbell-sumo-deadlift.mistakes.0':
     'বারে ঝাঁকুনি দেবেন না, কাঁধের আগে নিতম্ব তুলবেন না, ওপরে গিয়ে পেছনে ঝুঁকবেন না।',
+  'guide.seated-dumbbell-arnold-press.scope': 'বসে ডাম্বেল আর্নল্ড প্রেস',
+  'guide.seated-dumbbell-arnold-press.setup.0':
+    'পিঠ ঠেকিয়ে বসুন ও পা মেঝেতে রাখুন। কাঁধের সামনে দুই হাতে ডাম্বেল ধরুন, তালু নিজের দিকে।',
+  'guide.seated-dumbbell-arnold-press.movement.0':
+    'কনুই পাশের দিকে খুলে তালু সামনে ঘোরাতে ঘোরাতে ডাম্বেল মাথার ওপর তুলুন। নামানোর সময় উল্টো পথে ফিরুন।',
+  'guide.seated-dumbbell-arnold-press.checks.0':
+    'পিঠ ঠেকিয়ে রাখুন এবং কবজি ও বাহুর নিচের অংশ একই রেখায় রাখুন।',
+  'guide.seated-dumbbell-arnold-press.mistakes.0':
+    'কোমর বাঁকাবেন না বা ডাম্বেল দুটো ঠোকাবেন না।',
   'guide.bodyweight-reverse-lunge.scope': 'বডিওয়েট রিভার্স লাঞ্জ',
   'guide.bodyweight-reverse-lunge.setup.0':
     'পা নিতম্বের সমান ফাঁক রেখে দাঁড়ান, হাত শরীরের পাশে রাখুন।',

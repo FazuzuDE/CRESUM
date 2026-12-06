@@ -1046,6 +1046,16 @@ export default {
     'Prowadź kolana w kierunku palców i utrzymuj neutralne plecy oraz szyję. Ustaw się ponownie przed następnym powtórzeniem.',
   'guide.barbell-sumo-deadlift.mistakes.0':
     'Nie szarp gryfu, nie unoś bioder przed barkami i nie odchylaj się do tyłu na górze.',
+  'guide.seated-dumbbell-arnold-press.scope':
+    'Wyciskanie Arnolda hantlami siedząc',
+  'guide.seated-dumbbell-arnold-press.setup.0':
+    'Usiądź z plecami opartymi i stopami na podłodze. Trzymaj hantle przed barkami, dłonie skierowane do siebie.',
+  'guide.seated-dumbbell-arnold-press.movement.0':
+    'Wyciskaj nad głowę, rozchylając łokcie i obracając dłonie do przodu. Przy opuszczaniu odwróć ruch.',
+  'guide.seated-dumbbell-arnold-press.checks.0':
+    'Trzymaj plecy oparte, a nadgarstki w linii przedramion.',
+  'guide.seated-dumbbell-arnold-press.mistakes.0':
+    'Nie wyginaj lędźwi i nie zderzaj hantli ze sobą.',
   'guide.bodyweight-reverse-lunge.scope': 'Zakrok bez obciążenia',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stań ze stopami na szerokość bioder i ramionami wzdłuż tułowia.',

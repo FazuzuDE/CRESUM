@@ -138,6 +138,8 @@ export default {
     'Estensioni per tricipiti da sdraiati con manubri',
   'catalog.exercise.barbell-sumo-deadlift':
     'Stacco da terra sumo con bilanciere',
+  'catalog.exercise.seated-dumbbell-arnold-press':
+    'Arnold press da seduti con manubri',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Affondo indietro a corpo libero',
   'catalog.exercise.dumbbell-reverse-lunge': 'Affondi indietro con manubri',

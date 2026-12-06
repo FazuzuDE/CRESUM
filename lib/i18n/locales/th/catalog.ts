@@ -114,6 +114,7 @@ export default {
   'catalog.exercise.bodyweight-floor-reverse-crunch': 'รีเวิร์สครันช์บนพื้น',
   'catalog.exercise.lying-dumbbell-triceps-extension': 'นอนเหยียดแขนหลังด้วยดัมเบล',
   'catalog.exercise.barbell-sumo-deadlift': 'ซูโม่เดดลิฟต์ด้วยบาร์เบล',
+  'catalog.exercise.seated-dumbbell-arnold-press': 'อาร์โนลด์เพรสด้วยดัมเบลท่านั่ง',
   'catalog.exercise.bodyweight-reverse-lunge': 'รีเวิร์สลันจ์ด้วยน้ำหนักตัว',
   'catalog.exercise.dumbbell-reverse-lunge': 'ลันจ์ถอยหลังด้วยดัมเบล',
   'catalog.exercise.bulgarian-split-squat': 'บัลแกเรียนสปลิตสควอตด้วยดัมเบล',

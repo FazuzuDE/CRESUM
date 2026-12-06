@@ -1013,6 +1013,15 @@ export default {
     'گھٹنوں کو پنجوں کی سمت چلائیں اور کمر اور گردن کو قدرتی حالت میں رکھیں۔ اگلی تکرار سے پہلے فرش پر ابتدائی حالت دوبارہ بنائیں۔',
   'guide.barbell-sumo-deadlift.mistakes.0':
     'بار کو جھٹکا نہ دیں، کولھے کندھوں سے پہلے نہ اٹھائیں اور اوپر جا کر پیچھے نہ جھکیں۔',
+  'guide.seated-dumbbell-arnold-press.scope': 'بیٹھ کر ڈمبل آرنلڈ پریس',
+  'guide.seated-dumbbell-arnold-press.setup.0':
+    'پیٹھ کو ٹیک لگا کر بیٹھیں اور پاؤں فرش پر رکھیں۔ ڈمبل کندھوں کے سامنے پکڑیں، ہتھیلیاں اپنی طرف ہوں۔',
+  'guide.seated-dumbbell-arnold-press.movement.0':
+    'کہنیاں باہر کھولتے اور ہتھیلیاں آگے گھماتے ہوئے ڈمبل سر کے اوپر دھکیلیں۔ نیچے لاتے وقت حرکت الٹ دیں۔',
+  'guide.seated-dumbbell-arnold-press.checks.0':
+    'پیٹھ ٹکی رہے اور کلائیاں ساعد کے ساتھ سیدھ میں ہوں۔',
+  'guide.seated-dumbbell-arnold-press.mistakes.0':
+    'کمر کو زیادہ نہ موڑیں اور ڈمبل آپس میں نہ ٹکرائیں۔',
   'guide.bodyweight-reverse-lunge.scope': 'جسمانی وزن سے ریورس لنج',
   'guide.bodyweight-reverse-lunge.setup.0':
     'پاؤں کولہوں کی چوڑائی پر رکھ کر کھڑے ہوں اور بازو پہلوؤں میں رکھیں۔',
