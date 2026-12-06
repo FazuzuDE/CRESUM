@@ -1108,7 +1108,9 @@ export function HomeDashboard({
             <AppScrollView
               branded
               back={{ onPress: () => setScheduleOpen(false) }}
-              contentContainerStyle={s.content}
+              style={s.scheduleBackground}
+              contentContainerStyle={[s.content, s.homeContent]}
+              keyboardShouldPersistTaps="handled"
             >
               <TrainingProgramWeek
                 assignment={assignment}
@@ -1121,7 +1123,15 @@ export function HomeDashboard({
                   setScheduleOpen(false);
                   startProgramSlot(slot, routine);
                 }}
-                onStartUnscheduled={guardedStart}
+                onResume={() => {
+                  setScheduleOpen(false);
+                  guardedResume();
+                }}
+                onStartUnscheduled={(routine) => {
+                  if (busy) return;
+                  setScheduleOpen(false);
+                  guardedStart(routine);
+                }}
                 onManage={() => {
                   setScheduleOpen(false);
                   guardedProfile?.();
@@ -1357,6 +1367,7 @@ export function HomeDashboard({
 
 const useStyles = createThemedStyles((colors) => ({
   routeBackground: { backgroundColor: routeColors.background },
+  scheduleBackground: { backgroundColor: colors.background },
   routeComparison: {
     borderRadius: radius.xl,
     gap: spacing.xs,
