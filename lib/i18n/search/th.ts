@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'barbell-sumo-deadlift': ['ซูโม่เดดลิฟต์', 'ซูโม่เดดลิฟท์', 'เดดลิฟต์ท่าซูโม่'],
     'lying-dumbbell-triceps-extension': [
       'ดัมเบลสกัลครัชเชอร์',
       'ดัมเบลสกัลครัชเชอร์บนม้านั่งราบ',

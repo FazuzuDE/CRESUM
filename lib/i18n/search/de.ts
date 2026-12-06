@@ -3,6 +3,14 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'barbell-sumo-deadlift': [
+      'Sumo Kreuzheben',
+      'Kreuzheben im Sumo-Stil',
+      'Sumo Deadlift',
+      'Kreuzheben mit breitem Stand',
+      'Sumo Kreuzheben mit der Langhantel',
+      'Sumo-Langhantelheben',
+    ],
     'lying-dumbbell-triceps-extension': [
       'Trizepsstrecken im Liegen mit Kurzhanteln',
       'Kurzhantel Skull Crusher',

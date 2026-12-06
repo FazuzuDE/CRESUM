@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'barbell-sumo-deadlift': [
+      'スモウデッドリフト',
+      'スモーデッドリフト',
+      'ワイドスタンスデッドリフト',
+      '相撲デッドリフト',
+    ],
     'lying-dumbbell-triceps-extension': [
       'ダンベルスカルクラッシャー',
       '寝ながらダンベルトライセプスエクステンション',

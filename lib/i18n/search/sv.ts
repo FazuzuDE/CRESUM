@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'barbell-sumo-deadlift': [
+      'sumomarklyft',
+      'sumo-marklyft',
+      'sumo deadlift',
+      'marklyft med bred fotställning',
+    ],
     'lying-dumbbell-triceps-extension': [
       'liggande tricepsextensioner med hantlar',
       'skull crushers med hantlar',

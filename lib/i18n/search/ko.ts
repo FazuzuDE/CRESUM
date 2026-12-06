@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'barbell-sumo-deadlift': [
+      '스모 데드리프트',
+      '스모데드리프트',
+      '수모 데드리프트',
+      '와이드 스탠스 데드리프트',
+    ],
     'lying-dumbbell-triceps-extension': [
       '덤벨 스컬 크러셔',
       '누워서 덤벨 삼두 익스텐션',

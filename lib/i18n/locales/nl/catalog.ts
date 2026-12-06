@@ -137,6 +137,7 @@ export default {
     'Omgekeerde crunch op de vloer',
   'catalog.exercise.lying-dumbbell-triceps-extension':
     'Liggende tricepsextensie met dumbbells',
+  'catalog.exercise.barbell-sumo-deadlift': 'Sumo deadlift met halterstang',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Achterwaartse uitvalspas zonder gewicht',
   'catalog.exercise.dumbbell-reverse-lunge':

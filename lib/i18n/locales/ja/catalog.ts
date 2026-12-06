@@ -128,6 +128,7 @@ export default {
     '床で行うリバースクランチ',
   'catalog.exercise.lying-dumbbell-triceps-extension':
     'ライイングダンベルトライセプスエクステンション',
+  'catalog.exercise.barbell-sumo-deadlift': 'バーベルスモウデッドリフト',
   'catalog.exercise.bodyweight-reverse-lunge': '自重リバースランジ',
   'catalog.exercise.dumbbell-reverse-lunge': 'ダンベルリバースランジ',
   'catalog.exercise.bulgarian-split-squat': 'ブルガリアンスクワット',

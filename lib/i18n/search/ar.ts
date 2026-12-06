@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'barbell-sumo-deadlift': [
+      'الرفعة الميتة بطريقة السومو',
+      'ديدليفت سومو',
+      'رفعة سومو بالبار',
+    ],
     'lying-dumbbell-triceps-extension': [
       'تمديد الترايسبس بالدمبل على بنش مسطح',
       'تمرين ترايسبس بالدامبل استلقاء',

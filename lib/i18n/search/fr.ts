@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'barbell-sumo-deadlift': [
+      'soulevé de terre sumo',
+      'soulevés de terre sumo',
+      'deadlift sumo',
+      'SDT sumo',
+    ],
     'lying-dumbbell-triceps-extension': [
       'extensions des triceps couché aux haltères',
       'barre au front avec haltères',

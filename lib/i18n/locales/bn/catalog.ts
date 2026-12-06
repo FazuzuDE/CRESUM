@@ -118,6 +118,7 @@ export default {
   'catalog.exercise.bodyweight-floor-reverse-crunch': 'মেঝেতে রিভার্স ক্রাঞ্চ',
   'catalog.exercise.lying-dumbbell-triceps-extension':
     'শুয়ে ডাম্বেল ট্রাইসেপস এক্সটেনশন',
+  'catalog.exercise.barbell-sumo-deadlift': 'বারবেল সুমো ডেডলিফট',
   'catalog.exercise.bodyweight-reverse-lunge': 'বডিওয়েট রিভার্স লাঞ্জ',
   'catalog.exercise.dumbbell-reverse-lunge': 'ডাম্বেল রিভার্স লাঞ্জ',
   'catalog.exercise.bulgarian-split-squat': 'বুলগেরিয়ান স্প্লিট স্কোয়াট',

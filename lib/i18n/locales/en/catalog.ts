@@ -37,6 +37,7 @@ export default {
   "catalog.exercise.assisted-pull-up": "Assisted Pull-Up",
   "catalog.exercise.machine-high-row": "Machine High Row",
   "catalog.exercise.cable-straight-arm-pulldown": "Cable Straight-Arm Pulldown",
+  "catalog.exercise.barbell-sumo-deadlift": "Barbell Sumo Deadlift",
   "catalog.exercise.barbell-deadlift": "Barbell Deadlift",
   "catalog.exercise.dumbbell-shoulder-press": "Dumbbell Shoulder Press",
   "catalog.exercise.barbell-overhead-press": "Barbell Overhead Press",

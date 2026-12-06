@@ -1026,3 +1026,18 @@ it('finds lying dumbbell triceps extensions by localized labels and aliases', ()
     'dumbbell-overhead-triceps-extension',
   );
 });
+
+it('finds barbell sumo deadlifts by localized labels and aliases', () => {
+  for (const locale of Object.keys(localeRegistry) as AppLocale[]) {
+    const title = catalogs[locale]['catalog.exercise.barbell-sumo-deadlift'];
+    for (const query of [
+      title,
+      ...searchAliases[locale].exercise['barbell-sumo-deadlift'],
+    ]) {
+      expect(ids(query, locale)[0]).toBe('barbell-sumo-deadlift');
+    }
+  }
+  expect(ids('становая тяга', 'ru')[0]).toBe('barbell-deadlift');
+  expect(ids('deadlift', 'en')[0]).toBe('barbell-deadlift');
+  expect(ids('RDL', 'en')[0]).toBe('barbell-romanian-deadlift');
+});

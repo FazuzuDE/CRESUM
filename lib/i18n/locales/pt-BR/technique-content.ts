@@ -1008,6 +1008,15 @@ export default {
     'Mantenha a cabeça no banco, os punhos alinhados e a parte superior dos braços firme.',
   'guide.lying-dumbbell-triceps-extension.mistakes.0':
     'Não abra os cotovelos nem use os ombros para empurrar os pesos.',
+  'guide.barbell-sumo-deadlift.scope': 'Levantamento terra sumô com barra',
+  'guide.barbell-sumo-deadlift.setup.0':
+    'Fique com os pés mais abertos que os ombros e as pontas voltadas para fora, com a barra sobre o meio dos pés. Flexione quadris e joelhos, segure a barra entre as pernas com os braços estendidos e firme o tronco.',
+  'guide.barbell-sumo-deadlift.movement.0':
+    'Empurre o chão com todo o pé e estenda joelhos e quadris juntos, com a barra próxima às pernas. Fique ereto, depois leve os quadris para trás e flexione os joelhos para baixar as anilhas com controle.',
+  'guide.barbell-sumo-deadlift.checks.0':
+    'Alinhe os joelhos com as pontas dos pés e mantenha costas e pescoço neutros. Reajuste a posição no chão antes da próxima repetição.',
+  'guide.barbell-sumo-deadlift.mistakes.0':
+    'Não dê trancos, não levante os quadris antes dos ombros e não se incline para trás no alto.',
   'guide.bodyweight-reverse-lunge.scope': 'Afundo reverso sem peso',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Fique em pé com os pés na largura do quadril e os braços ao lado do corpo.',

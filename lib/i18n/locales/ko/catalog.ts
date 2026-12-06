@@ -118,6 +118,7 @@ export default {
   'catalog.exercise.bodyweight-floor-reverse-crunch': '바닥 리버스 크런치',
   'catalog.exercise.lying-dumbbell-triceps-extension':
     '라잉 덤벨 트라이셉스 익스텐션',
+  'catalog.exercise.barbell-sumo-deadlift': '바벨 스모 데드리프트',
   'catalog.exercise.bodyweight-reverse-lunge': '맨몸 리버스 런지',
   'catalog.exercise.dumbbell-reverse-lunge': '덤벨 리버스 런지',
   'catalog.exercise.bulgarian-split-squat': '불가리안 스플릿 스쿼트',

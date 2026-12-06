@@ -829,6 +829,15 @@ export default {
     '头部贴住凳面，手腕保持平直，上臂保持稳定。',
   'guide.lying-dumbbell-triceps-extension.mistakes.0':
     '不要将肘部向外张开，也不要借助肩部动作把哑铃推起。',
+  'guide.barbell-sumo-deadlift.scope': '杠铃相扑硬拉',
+  'guide.barbell-sumo-deadlift.setup.0':
+    '双脚站距宽于肩，脚尖外转，杠铃位于脚掌中部上方。屈髋屈膝，双臂伸直从两腿之间握杠，收紧躯干。',
+  'guide.barbell-sumo-deadlift.movement.0':
+    '用全脚掌蹬地，同时伸髋伸膝，杠铃贴近双腿。站直后将臀部向后推，再屈膝有控制地放下杠铃片。',
+  'guide.barbell-sumo-deadlift.checks.0':
+    '膝盖沿脚尖方向移动，背部和颈部保持中立。杠铃落地后重新调整起始姿势再做下一次。',
+  'guide.barbell-sumo-deadlift.mistakes.0':
+    '不要猛拉杠铃，不要先于肩部抬起臀部，也不要在顶端后仰。',
   'guide.bodyweight-reverse-lunge.scope': '自重反向弓步',
   'guide.bodyweight-reverse-lunge.setup.0':
     '双脚与髋同宽站立，双臂自然垂在身体两侧。',

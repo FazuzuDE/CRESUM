@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'barbell-sumo-deadlift': [
+      'سومو ڈیڈ لفٹ',
+      'سومو ڈیڈلفٹ',
+      'بار بیل سے سومو ڈیڈ لفٹ',
+    ],
     'lying-dumbbell-triceps-extension': [
       'ڈمبل اسکل کرشر',
       'فلیٹ بینچ پر ڈمبل ٹرائی سیپ ایکسٹینشن',

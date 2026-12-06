@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'barbell-sumo-deadlift': [
+      'sumo mrtvý tah',
+      'sumo tah',
+      'mrtvé tahy sumo',
+      'sumo deadlift',
+    ],
     'lying-dumbbell-triceps-extension': [
       'francouzské tlaky s jednoručkami',
       'extenze tricepsů s jednoručkami na rovné lavici',

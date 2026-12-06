@@ -85,6 +85,10 @@ const lyingDumbbellTricepsExtensionPair = {
   start: require('../assets/exercises/lying-dumbbell-triceps-extension/start.webp'),
   finish: require('../assets/exercises/lying-dumbbell-triceps-extension/finish.webp'),
 } as const;
+const barbellSumoDeadliftPair = {
+  start: require('../assets/exercises/barbell-sumo-deadlift/start.webp'),
+  finish: require('../assets/exercises/barbell-sumo-deadlift/finish.webp'),
+} as const;
 const bodyweightReverseLungePair = {
   start: require('../assets/exercises/bodyweight-reverse-lunge/start.webp'),
   finish: require('../assets/exercises/bodyweight-reverse-lunge/finish.webp'),
@@ -547,6 +551,10 @@ const femalePairs: Readonly<
     start: require('../assets/exercises/lying-dumbbell-triceps-extension/female/start.webp'),
     finish: require('../assets/exercises/lying-dumbbell-triceps-extension/female/finish.webp'),
   },
+  'barbell-sumo-deadlift': {
+    start: require('../assets/exercises/barbell-sumo-deadlift/female/start.webp'),
+    finish: require('../assets/exercises/barbell-sumo-deadlift/female/finish.webp'),
+  },
   'bodyweight-reverse-lunge': {
     start: require('../assets/exercises/bodyweight-reverse-lunge/female/start.webp'),
     finish: require('../assets/exercises/bodyweight-reverse-lunge/female/finish.webp'),
@@ -940,6 +948,8 @@ export function resolveExerciseArtwork(
     return bodyweightFloorReverseCrunchPair[phase];
   if (variantId === 'lying-dumbbell-triceps-extension')
     return lyingDumbbellTricepsExtensionPair[phase];
+  if (variantId === 'barbell-sumo-deadlift')
+    return barbellSumoDeadliftPair[phase];
   if (variantId === 'bodyweight-reverse-lunge')
     return bodyweightReverseLungePair[phase];
   if (variantId === 'bodyweight-glute-bridge')

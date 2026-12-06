@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'barbell-sumo-deadlift': [
+      '相撲硬舉',
+      '相撲式硬舉',
+      '寬站距槓鈴硬舉',
+      '相撲拉',
+    ],
     'lying-dumbbell-triceps-extension': [
       '平板椅啞鈴臂屈伸',
       '仰臥啞鈴三頭肌伸展',

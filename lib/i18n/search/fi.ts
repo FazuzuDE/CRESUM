@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'barbell-sumo-deadlift': [
+      'sumomaastaveto',
+      'sumo-maastaveto',
+      'sumomaastavedot',
+      'sumo deadlift',
+    ],
     'lying-dumbbell-triceps-extension': [
       'ojentajapunnerrus käsipainoilla makuulla',
       'ranskalainen punnerrus käsipainoilla',

@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'barbell-sumo-deadlift': [
+      'terra sumô',
+      'levantamento terra sumo',
+      'sumo deadlift',
+      'levantamentos terra sumô',
+    ],
     'lying-dumbbell-triceps-extension': [
       'extensão de tríceps deitado com halteres',
       'tríceps testa com halteres no banco reto',

@@ -1358,6 +1358,21 @@ export default flattenTechniqueText({
       'N’écartez pas les coudes et ne poussez pas les haltères avec les épaules.',
     ],
   },
+  'barbell-sumo-deadlift': {
+    scope: 'Soulevé de terre sumo à la barre',
+    setup: [
+      'Placez les pieds plus larges que les épaules, pointes vers l’extérieur et barre au-dessus du milieu des pieds. Fléchissez hanches et genoux, saisissez la barre entre les jambes bras tendus et gainez le tronc.',
+    ],
+    movement: [
+      'Poussez avec tout le pied et tendez les genoux et les hanches ensemble, barre près des jambes. Redressez-vous, puis reculez les hanches et pliez les genoux pour poser les disques avec contrôle.',
+    ],
+    checks: [
+      'Gardez les genoux dans l’axe des pieds, le dos et la nuque neutres. Reprenez votre position au sol avant la répétition suivante.',
+    ],
+    mistakes: [
+      'N’arrachez pas la barre, ne levez pas les hanches avant les épaules et ne vous penchez pas en arrière en haut.',
+    ],
+  },
   'bodyweight-reverse-lunge': {
     scope: 'Fente arrière au poids du corps',
     setup: [

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'barbell-sumo-deadlift': [
+      'sumo deadlift',
+      'deadlift sumo',
+      'sumo deadlift dengan barbell',
+    ],
     'lying-dumbbell-triceps-extension': [
       'dumbbell skull crusher',
       'ekstensi trisep telentang dengan dumbel',

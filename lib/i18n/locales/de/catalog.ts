@@ -132,6 +132,7 @@ export default {
   'catalog.exercise.bodyweight-floor-reverse-crunch': 'Reverse Crunch am Boden',
   'catalog.exercise.lying-dumbbell-triceps-extension':
     'Liegendes Trizepsstrecken mit Kurzhanteln',
+  'catalog.exercise.barbell-sumo-deadlift': 'Sumo-Kreuzheben mit Langhantel',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Rückwärts-Ausfallschritt ohne Gewicht',
   'catalog.exercise.dumbbell-reverse-lunge':

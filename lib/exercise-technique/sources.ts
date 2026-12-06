@@ -603,6 +603,13 @@ export const techniqueSources = {
     url: 'https://www.fitour.com/sites/default/files/PersonalTrainerPrimary.pdf#page=69',
     checkedOn: '2026-12-06',
   },
+  'fletcher-sumo-deadlift': {
+    publisher: 'International Journal of Strength and Conditioning',
+    title:
+      'Differences in Muscle Activation and Joint Kinematics Between Deadlift Styles When Performed at High-Intensity Training Loads',
+    url: 'https://journal.iusca.org/index.php/Journal/article/view/396',
+    checkedOn: '2026-12-06',
+  },
   'hss-posterior': {
     publisher: 'Hospital for Special Surgery',
     title: 'Posterior chain: dumbbell RDL, floor bridge and reverse lunge',

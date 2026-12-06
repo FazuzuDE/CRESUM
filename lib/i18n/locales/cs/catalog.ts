@@ -139,6 +139,7 @@ export default {
     'Obrácené zkracovačky na zemi',
   'catalog.exercise.lying-dumbbell-triceps-extension':
     'Francouzský tlak s jednoručkami vleže',
+  'catalog.exercise.barbell-sumo-deadlift': 'Mrtvý tah sumo s velkou činkou',
   'catalog.exercise.bodyweight-reverse-lunge': 'Výpad vzad bez závaží',
   'catalog.exercise.dumbbell-reverse-lunge': 'Výpady vzad s jednoručkami',
   'catalog.exercise.bulgarian-split-squat': 'Bulharský dřep',

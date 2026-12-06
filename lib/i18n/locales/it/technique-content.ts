@@ -1037,6 +1037,15 @@ export default {
     'Tieni la testa appoggiata, i polsi dritti e la parte superiore delle braccia ferma.',
   'guide.lying-dumbbell-triceps-extension.mistakes.0':
     'Non allargare i gomiti e non spingere i manubri muovendo le spalle.',
+  'guide.barbell-sumo-deadlift.scope': 'Stacco da terra sumo con bilanciere',
+  'guide.barbell-sumo-deadlift.setup.0':
+    'Mettiti con i piedi più larghi delle spalle, punte all’esterno e bilanciere sopra il centro dei piedi. Piega anche e ginocchia, afferra la barra fra le gambe a braccia tese e contrai il tronco.',
+  'guide.barbell-sumo-deadlift.movement.0':
+    'Spingi con tutta la pianta ed estendi insieme ginocchia e anche, tenendo la barra vicina alle gambe. Arriva eretto, poi porta indietro il bacino e piega le ginocchia per posare i dischi con controllo.',
+  'guide.barbell-sumo-deadlift.checks.0':
+    'Tieni le ginocchia in linea con le punte e schiena e collo neutri. Riprendi la posizione a terra prima di ripetere.',
+  'guide.barbell-sumo-deadlift.mistakes.0':
+    'Non strattonare la barra, non alzare il bacino prima delle spalle e non inclinarti all’indietro in alto.',
   'guide.bodyweight-reverse-lunge.scope': 'Affondo indietro a corpo libero',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stai in piedi con i piedi alla larghezza del bacino e le braccia lungo i fianchi.',

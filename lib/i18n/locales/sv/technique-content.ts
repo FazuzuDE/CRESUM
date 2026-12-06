@@ -1024,6 +1024,15 @@ export default {
     'Håll huvudet mot bänken, handlederna raka och överarmarna stilla.',
   'guide.lying-dumbbell-triceps-extension.mistakes.0':
     'Låt inte armbågarna spreta och pressa inte hantlarna uppåt med axlarna.',
+  'guide.barbell-sumo-deadlift.scope': 'Sumomarklyft med skivstång',
+  'guide.barbell-sumo-deadlift.setup.0':
+    'Stå bredare än axelbrett med tårna utåt och stången över mitten av fötterna. Böj höfter och knän, greppa stången mellan benen med raka armar och spänn bålen.',
+  'guide.barbell-sumo-deadlift.movement.0':
+    'Tryck genom hela foten och sträck höfter och knän samtidigt, med stången nära benen. Stå upprätt, för sedan höfterna bakåt och böj knäna så att skivorna sätts ned kontrollerat.',
+  'guide.barbell-sumo-deadlift.checks.0':
+    'Låt knäna följa tårna och håll ryggen och nacken neutrala. Hitta startpositionen på nytt före nästa repetition.',
+  'guide.barbell-sumo-deadlift.mistakes.0':
+    'Ryck inte i stången, lyft inte höfterna före axlarna och luta dig inte bakåt i toppläget.',
   'guide.bodyweight-reverse-lunge.scope': 'Bakåtutfall utan vikt',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stå med fötterna höftbrett isär och armarna längs sidorna.',

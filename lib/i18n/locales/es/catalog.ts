@@ -137,6 +137,7 @@ export default {
     'Crunch inverso en el suelo',
   'catalog.exercise.lying-dumbbell-triceps-extension':
     'Extensión de tríceps tumbado con mancuernas',
+  'catalog.exercise.barbell-sumo-deadlift': 'Peso muerto sumo con barra',
   'catalog.exercise.bodyweight-reverse-lunge': 'Zancada hacia atrás sin peso',
   'catalog.exercise.dumbbell-reverse-lunge':
     'Zancada hacia atrás con mancuernas',

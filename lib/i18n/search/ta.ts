@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'barbell-sumo-deadlift': [
+      'சுமோ டெட்லிஃப்ட்',
+      'சுமோ டெட்லிப்ட்',
+      'அகலமான கால் நிலையில் டெட்லிஃப்ட்',
+    ],
     'lying-dumbbell-triceps-extension': [
       'டம்பல் ஸ்கல் கிரஷர்',
       'சமதள பெஞ்சில் டம்பல் ட்ரைசெப்ஸ் எக்ஸ்டென்ஷன்',

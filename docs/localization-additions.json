@@ -5642,5 +5642,77 @@
     "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'fitour-lying-dumbbell-triceps'/ObjectLiteralExpression",
     "kind": "bibliography",
     "reason": "Original reference title or publisher."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 341,
+    "text": "Barbell Sumo Deadlift",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1415,
+    "text": "Barbell Sumo Deadlift",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'barbell-sumo-deadlift'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1417,
+    "text": "Stand wider than shoulder width with toes turned out and the bar over midfoot. Bend at the hips and knees, grip inside your legs with straight arms and brace your trunk.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'barbell-sumo-deadlift'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1420,
+    "text": "Push through your whole foot and extend your knees and hips together while keeping the bar close. Stand tall, then send your hips back and bend your knees to lower the plates under control.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'barbell-sumo-deadlift'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1423,
+    "text": "Keep your knees tracking with your toes and your back and neck neutral. Reset on the floor before the next rep.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'barbell-sumo-deadlift'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1426,
+    "text": "Do not yank the bar, let your hips shoot up ahead of your shoulders, or lean back at the top.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'barbell-sumo-deadlift'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1429,
+    "text": "fletcher-sumo-deadlift",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'barbell-sumo-deadlift'",
+    "kind": "internal",
+    "reason": "Stable exercise, equipment, artwork or source identifier."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 607,
+    "text": "International Journal of Strength and Conditioning",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'fletcher-sumo-deadlift'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original reference title or publisher."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 609,
+    "text": "Differences in Muscle Activation and Joint Kinematics Between Deadlift Styles When Performed at High-Intensity Training Loads",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'fletcher-sumo-deadlift'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original reference title or publisher."
   }
 ]

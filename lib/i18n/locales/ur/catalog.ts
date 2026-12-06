@@ -124,6 +124,7 @@ export default {
   'catalog.exercise.bodyweight-floor-reverse-crunch': 'فرش پر ریورس کرنچ',
   'catalog.exercise.lying-dumbbell-triceps-extension':
     'لیٹ کر ڈمبل ٹرائی سیپس ایکسٹینشن',
+  'catalog.exercise.barbell-sumo-deadlift': 'باربل سومو ڈیڈ لفٹ',
   'catalog.exercise.bodyweight-reverse-lunge': 'جسمانی وزن سے ریورس لنج',
   'catalog.exercise.dumbbell-reverse-lunge': 'ڈمبل کے ساتھ پیچھے کا لنج',
   'catalog.exercise.bulgarian-split-squat': 'بلغارین اسپلٹ اسکواٹ',

@@ -1037,6 +1037,15 @@ export default {
     'Hold hovedet på bænken, håndleddene lige og overarmene i ro.',
   'guide.lying-dumbbell-triceps-extension.mistakes.0':
     'Undgå at lade albuerne pege ud til siderne eller at presse vægtene op med skuldrene.',
+  'guide.barbell-sumo-deadlift.scope': 'Sumo-dødløft med vægtstang',
+  'guide.barbell-sumo-deadlift.setup.0':
+    'Stå bredere end skulderbredde med tæerne udad og stangen over midtfoden. Bøj i hofter og knæ, grib stangen mellem benene med strakte arme, og spænd maven.',
+  'guide.barbell-sumo-deadlift.movement.0':
+    'Pres gennem hele foden, og stræk hofter og knæ samtidig med stangen tæt på benene. Stå rank, skub så hoften tilbage, og bøj knæene for at sænke skiverne kontrolleret.',
+  'guide.barbell-sumo-deadlift.checks.0':
+    'Lad knæene følge tæerne, og hold ryg og nakke neutrale. Find startstillingen igen på gulvet før næste gentagelse.',
+  'guide.barbell-sumo-deadlift.mistakes.0':
+    'Ryk ikke stangen op, lad ikke hoften skyde op før skuldrene, og læn dig ikke bagud i toppen.',
   'guide.bodyweight-reverse-lunge.scope': 'Baglæns udfald uden vægt',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stå med fødderne i hoftebredde og armene ned langs siden.',

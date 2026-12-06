@@ -986,6 +986,15 @@ export default {
     'Başını sehpada, bileklerini düz ve üst kollarını sabit tut.',
   'guide.lying-dumbbell-triceps-extension.mistakes.0':
     'Dirseklerini yana açma, dambılları omuzlarınla itme.',
+  'guide.barbell-sumo-deadlift.scope': 'Barbell sumo deadlift',
+  'guide.barbell-sumo-deadlift.setup.0':
+    'Ayaklarını omuz genişliğinden daha açık ve parmakların dışarı bakacak şekilde yerleştir. Bar ayak ortasının üzerinde olsun. Kalçanı ve dizlerini bük, kolların düzken barı bacaklarının arasından kavra ve gövdeni sık.',
+  'guide.barbell-sumo-deadlift.movement.0':
+    'Tüm ayağınla yere bas, barı bacaklarına yakın tutarak kalça ve dizlerini birlikte düzleştir. Dik dur, ardından kalçanı geriye ver ve dizlerini bükerek plakaları kontrollü indir.',
+  'guide.barbell-sumo-deadlift.checks.0':
+    'Dizlerin ayak parmaklarınla aynı yönü izlesin, sırt ve boynun nötr kalsın. Sonraki tekrardan önce yerde pozisyonunu yeniden kur.',
+  'guide.barbell-sumo-deadlift.mistakes.0':
+    'Barı silkme, kalçanın omuzlarından önce yükselmesine izin verme ve tepede geriye yaslanma.',
   'guide.bodyweight-reverse-lunge.scope': 'Vücut ağırlığıyla geriye hamle',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Ayakların kalça genişliğinde, kolların iki yanında olacak şekilde ayakta dur.',

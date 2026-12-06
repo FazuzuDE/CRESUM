@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'barbell-sumo-deadlift': [
+      'peso muerto sumo',
+      'pesos muertos sumo',
+      'deadlift sumo',
+      'peso muerto con postura sumo',
+    ],
     'lying-dumbbell-triceps-extension': [
       'extensiones de tríceps acostado con mancuernas',
       'press francés con mancuernas en banco plano',
