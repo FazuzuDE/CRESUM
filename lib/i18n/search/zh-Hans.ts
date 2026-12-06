@@ -3,6 +3,7 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-floor-crunch': ['地面卷腹', '徒手卷腹', '无负重卷腹'],
     'chest-supported-t-bar-row': [
       '胸部支撑T杠划船',
       '俯卧T杠划船',

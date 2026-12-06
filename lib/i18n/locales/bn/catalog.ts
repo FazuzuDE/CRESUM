@@ -109,6 +109,7 @@ export default {
   'catalog.exercise.kettlebell-goblet-squat': 'গবলেট স্কোয়াট',
   'catalog.exercise.bodyweight-inverted-row': 'বডিওয়েট ইনভার্টেড রো',
   'catalog.exercise.chest-supported-t-bar-row': 'বুকের সাপোর্টসহ টি-বার রো',
+  'catalog.exercise.bodyweight-floor-crunch': 'মেঝেতে অ্যাব ক্রাঞ্চ',
   'catalog.exercise.bodyweight-reverse-lunge': 'বডিওয়েট রিভার্স লাঞ্জ',
   'catalog.exercise.dumbbell-reverse-lunge': 'ডাম্বেল রিভার্স লাঞ্জ',
   'catalog.exercise.bulgarian-split-squat': 'বুলগেরিয়ান স্প্লিট স্কোয়াট',

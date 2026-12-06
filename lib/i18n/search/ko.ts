@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'bodyweight-floor-crunch': [
+      '바닥 크런치',
+      '맨몸 복근 크런치',
+      '중량 없는 크런치',
+    ],
     'chest-supported-t-bar-row': ['가슴 지지 티바 로우', '가슴 받침 T바 로우'],
     'bodyweight-inverted-row': [
       '인버티드 로우',

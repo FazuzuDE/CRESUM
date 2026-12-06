@@ -3,6 +3,22 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-floor-crunch': [
+      'скручивание лёжа',
+      'скручивания на полу',
+      'скручивания без веса',
+      'кранч на полу',
+      'кранчи без веса',
+      'скручивания на пресс лёжа',
+      'скручивание на полу',
+      'кранчи на полу',
+      'скручивание лёжа на пресс',
+      'скручивания на полу без веса',
+      'скручиваний на полу',
+      'кранч без веса',
+      'кранч лёжа',
+      'кранчи лёжа',
+    ],
     'chest-supported-t-bar-row': [
       'тяга т грифа с упором грудью',
       'тяга т образного грифа с упором грудью',

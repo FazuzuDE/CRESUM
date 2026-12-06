@@ -1311,6 +1311,21 @@ export const techniqueCatalog = {
     revision: 1,
     sources: ['atlantis-incline-t-bar-row'],
   },
+  'bodyweight-floor-crunch': {
+    scope: 'Bodyweight Floor Crunch',
+    setup: [
+      'Lie on your back with knees bent and feet flat. Rest your fingertips behind your head and keep your elbows open.',
+    ],
+    movement: [
+      'Breathe out as you curl your ribs toward your pelvis and lift your shoulder blades. Breathe in as you lower slowly.',
+    ],
+    checks: [
+      'Keep your lower back, pelvis and feet on the floor, with your neck relaxed.',
+    ],
+    mistakes: ['Do not pull on your head or rise into a full sit-up.'],
+    revision: 1,
+    sources: ['ace-floor-crunch'],
+  },
   'bodyweight-reverse-lunge': {
     revision: 1,
     scope: 'Bodyweight Reverse Lunge',

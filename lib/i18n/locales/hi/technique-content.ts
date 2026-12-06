@@ -845,6 +845,15 @@ export default {
     'पैर प्लेटफ़ॉर्म पर और छाती पैड से लगी रखें।',
   'guide.chest-supported-t-bar-row.mistakes.0':
     'लीवर को झटके से न खींचें और कंधे न उचकाएँ।',
+  'guide.bodyweight-floor-crunch.scope': 'फर्श पर एब क्रंच',
+  'guide.bodyweight-floor-crunch.setup.0':
+    'पीठ के बल लेटें, घुटने मोड़ें और तलवे फर्श पर रखें। उँगलियों के सिरे सिर के पीछे रखें और कोहनियाँ खुली रखें।',
+  'guide.bodyweight-floor-crunch.movement.0':
+    'साँस छोड़ते हुए पसलियों को श्रोणि की ओर लाएँ और कंधों की हड्डियाँ उठाएँ। साँस लेते हुए धीरे से नीचे आएँ।',
+  'guide.bodyweight-floor-crunch.checks.0':
+    'कमर का निचला हिस्सा, श्रोणि और पैर फर्श पर रखें। गर्दन ढीली रखें।',
+  'guide.bodyweight-floor-crunch.mistakes.0':
+    'हाथों से सिर न खींचें और पूरी तरह उठकर न बैठें।',
   'guide.bodyweight-reverse-lunge.scope': 'बॉडीवेट रिवर्स लंज',
   'guide.bodyweight-reverse-lunge.setup.0':
     'पैरों को कूल्हों की चौड़ाई पर रखें और हाथ बगल में छोड़कर खड़े हों।',

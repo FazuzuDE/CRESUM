@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-floor-crunch': [
+      'vatsarutistukset lattialla',
+      'vatsarutistus ilman painoa',
+    ],
     'chest-supported-t-bar-row': [
       'rintatuettu T-tankosoutu',
       'T-bar-soutu rintatuella',

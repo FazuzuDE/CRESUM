@@ -240,6 +240,7 @@ describe('exercise asset specifications', () => {
             'bodyweight-squat',
             'bodyweight-glute-bridge',
             'bodyweight-reverse-lunge',
+            'bodyweight-floor-crunch',
             'chest-supported-t-bar-row',
             'bodyweight-inverted-row',
             'dead-bug',

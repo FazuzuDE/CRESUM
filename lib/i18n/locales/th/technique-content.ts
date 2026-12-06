@@ -788,6 +788,15 @@ export default {
   'guide.chest-supported-t-bar-row.checks.0':
     'ให้เท้าอยู่บนแผ่นเหยียบและอกแนบเบาะตลอดการเคลื่อนไหว',
   'guide.chest-supported-t-bar-row.mistakes.0': 'อย่ากระชากคานหรือยักไหล่',
+  'guide.bodyweight-floor-crunch.scope': 'ครันช์หน้าท้องบนพื้น',
+  'guide.bodyweight-floor-crunch.setup.0':
+    'นอนหงาย งอเข่าและวางเท้าราบกับพื้น แตะปลายนิ้วที่ท้ายทอยเบา ๆ และกางศอกออกด้านข้าง',
+  'guide.bodyweight-floor-crunch.movement.0':
+    'หายใจออกขณะขดลำตัวให้ซี่โครงเข้าใกล้เชิงกรานและยกสะบักขึ้น หายใจเข้าขณะลดตัวลงช้า ๆ',
+  'guide.bodyweight-floor-crunch.checks.0':
+    'ให้หลังส่วนล่าง เชิงกราน และเท้าอยู่บนพื้นตลอด ผ่อนคลายคอ',
+  'guide.bodyweight-floor-crunch.mistakes.0':
+    'อย่าใช้มือดึงศีรษะหรือยกลำตัวขึ้นจนเป็นท่านั่ง',
   'guide.bodyweight-reverse-lunge.scope': 'รีเวิร์สลันจ์ด้วยน้ำหนักตัว',
   'guide.bodyweight-reverse-lunge.setup.0':
     'ยืนให้เท้าห่างกันเท่าความกว้างสะโพกและปล่อยแขนข้างลำตัว',

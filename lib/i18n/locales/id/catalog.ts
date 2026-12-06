@@ -116,6 +116,7 @@ export default {
   'catalog.exercise.bodyweight-inverted-row': 'Inverted row dengan berat badan',
   'catalog.exercise.chest-supported-t-bar-row':
     'T-bar row dengan penyangga dada',
+  'catalog.exercise.bodyweight-floor-crunch': 'Crunch perut di lantai',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Reverse lunge dengan berat badan',
   'catalog.exercise.dumbbell-reverse-lunge': 'Lunge Mundur dengan Dumbel',

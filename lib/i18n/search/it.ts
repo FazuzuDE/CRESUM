@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-floor-crunch': [
+      'crunch a terra',
+      'crunch senza pesi',
+      'crunch addominali a corpo libero',
+    ],
     'chest-supported-t-bar-row': [
       'rematore T-bar con supporto al petto',
       'rematore alla macchina a T con appoggio toracico',

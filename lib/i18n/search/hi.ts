@@ -3,6 +3,7 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search-only aliases. They never change exercise identities or stored names.
   exercise: {
+    'bodyweight-floor-crunch': ['फर्श पर क्रंचेज़', 'बिना वजन क्रंच', 'बॉडीवेट क्रंच'],
     'chest-supported-t-bar-row': [
       'छाती के सहारे टी बार रो',
       'चेस्ट सपोर्ट टी बार रो मशीन',

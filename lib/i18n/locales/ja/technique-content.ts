@@ -949,6 +949,15 @@ export default {
     '足をプレートから離さず、胸をパッドにつけたまま動きます。',
   'guide.chest-supported-t-bar-row.mistakes.0':
     'レバーを勢いで引かず、肩をすくめないでください。',
+  'guide.bodyweight-floor-crunch.scope': '床で行う自重クランチ',
+  'guide.bodyweight-floor-crunch.setup.0':
+    '仰向けで膝を曲げ、足裏を床につけます。指先を後頭部にそっと添え、肘を外に開きます。',
+  'guide.bodyweight-floor-crunch.movement.0':
+    '息を吐きながら肋骨を骨盤に近づけるように背中を丸め、肩甲骨を浮かせます。息を吸いながらゆっくり戻します。',
+  'guide.bodyweight-floor-crunch.checks.0':
+    '腰、骨盤、足裏は床につけたままにし、首の力を抜きます。',
+  'guide.bodyweight-floor-crunch.mistakes.0':
+    '手で頭を引っ張ったり、座るところまで起き上がったりしないでください。',
   'guide.bodyweight-reverse-lunge.scope': '自重リバースランジ',
   'guide.bodyweight-reverse-lunge.setup.0':
     '足を腰幅に開いて立ち、腕は体の横に下ろします。',

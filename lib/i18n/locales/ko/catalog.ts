@@ -111,6 +111,7 @@ export default {
   'catalog.exercise.kettlebell-goblet-squat': '고블릿 스쿼트',
   'catalog.exercise.bodyweight-inverted-row': '맨몸 인버티드 로우',
   'catalog.exercise.chest-supported-t-bar-row': '체스트 서포티드 티바 로우',
+  'catalog.exercise.bodyweight-floor-crunch': '바닥 맨몸 크런치',
   'catalog.exercise.bodyweight-reverse-lunge': '맨몸 리버스 런지',
   'catalog.exercise.dumbbell-reverse-lunge': '덤벨 리버스 런지',
   'catalog.exercise.bulgarian-split-squat': '불가리안 스플릿 스쿼트',

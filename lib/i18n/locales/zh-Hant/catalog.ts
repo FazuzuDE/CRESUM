@@ -103,6 +103,7 @@ export default {
   'catalog.exercise.kettlebell-goblet-squat': '高腳杯深蹲',
   'catalog.exercise.bodyweight-inverted-row': '自體重量反向划船',
   'catalog.exercise.chest-supported-t-bar-row': '胸托T槓划船',
+  'catalog.exercise.bodyweight-floor-crunch': '地面自體重量捲腹',
   'catalog.exercise.bodyweight-reverse-lunge': '自體重量反向弓步',
   'catalog.exercise.dumbbell-reverse-lunge': '啞鈴後跨弓箭步',
   'catalog.exercise.bulgarian-split-squat': '保加利亞分腿蹲',

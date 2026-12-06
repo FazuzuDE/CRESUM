@@ -137,6 +137,7 @@ export default {
     'Wiosłowanie australijskie nachwytem',
   'catalog.exercise.chest-supported-t-bar-row':
     'Wiosłowanie na maszynie T-bar z podparciem klatki',
+  'catalog.exercise.bodyweight-floor-crunch': 'Spięcia brzucha na podłodze',
   'catalog.exercise.bodyweight-reverse-lunge': 'Zakrok bez obciążenia',
   'catalog.exercise.dumbbell-reverse-lunge': 'Zakroki z hantlami',
   'catalog.exercise.bulgarian-split-squat': 'Przysiad bułgarski',

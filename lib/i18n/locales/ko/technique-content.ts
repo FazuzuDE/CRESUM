@@ -944,6 +944,15 @@ export default {
     '발을 발판에, 가슴을 패드에 붙인 상태를 유지합니다.',
   'guide.chest-supported-t-bar-row.mistakes.0':
     '레버를 갑자기 당기거나 어깨를 으쓱하지 마세요.',
+  'guide.bodyweight-floor-crunch.scope': '바닥 맨몸 크런치',
+  'guide.bodyweight-floor-crunch.setup.0':
+    '등을 대고 누워 무릎을 굽히고 발바닥을 바닥에 댑니다. 손끝을 뒤통수에 가볍게 대고 팔꿈치를 벌립니다.',
+  'guide.bodyweight-floor-crunch.movement.0':
+    '숨을 내쉬면서 갈비뼈를 골반 쪽으로 당기고 견갑골을 들어 올립니다. 숨을 들이마시며 천천히 내려옵니다.',
+  'guide.bodyweight-floor-crunch.checks.0':
+    '허리 아래쪽과 골반, 발을 바닥에 두고 목의 힘을 뺍니다.',
+  'guide.bodyweight-floor-crunch.mistakes.0':
+    '손으로 머리를 잡아당기거나 앉을 때까지 상체를 들지 마세요.',
   'guide.bodyweight-reverse-lunge.scope': '맨몸 리버스 런지',
   'guide.bodyweight-reverse-lunge.setup.0':
     '발을 골반 너비로 벌려 서고 팔은 몸 옆에 둡니다.',

@@ -3,6 +3,7 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'bodyweight-floor-crunch': ['মেঝেতে ক্রাঞ্চ', 'ওজন ছাড়া ক্রাঞ্চ'],
     'chest-supported-t-bar-row': [
       'চেস্ট সাপোর্টেড টি বার রো',
       'বুক ঠেকিয়ে টি বার রো',

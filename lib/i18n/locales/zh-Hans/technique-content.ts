@@ -775,6 +775,15 @@ export default {
   'guide.chest-supported-t-bar-row.checks.0':
     '全程保持双脚踩稳，胸部不离开靠垫。',
   'guide.chest-supported-t-bar-row.mistakes.0': '不要猛拉杠杆或耸肩。',
+  'guide.bodyweight-floor-crunch.scope': '地面自重卷腹',
+  'guide.bodyweight-floor-crunch.setup.0':
+    '仰卧，屈膝，双脚平放在地上。指尖轻触后脑勺，双肘向两侧打开。',
+  'guide.bodyweight-floor-crunch.movement.0':
+    '呼气时卷起上背，让肋骨靠近骨盆，抬起肩胛骨。吸气时慢慢放下。',
+  'guide.bodyweight-floor-crunch.checks.0':
+    '下背、骨盆和双脚保持贴地，颈部放松。',
+  'guide.bodyweight-floor-crunch.mistakes.0':
+    '不要用手拉头，也不要起身到坐姿。',
   'guide.bodyweight-reverse-lunge.scope': '自重反向弓步',
   'guide.bodyweight-reverse-lunge.setup.0':
     '双脚与髋同宽站立，双臂自然垂在身体两侧。',

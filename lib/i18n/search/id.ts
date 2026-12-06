@@ -3,6 +3,7 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'bodyweight-floor-crunch': ['crunch lantai', 'crunch tanpa beban'],
     'chest-supported-t-bar-row': [
       'T bar row dengan sandaran dada',
       'row mesin T-bar bertumpu dada',

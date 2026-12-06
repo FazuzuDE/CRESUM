@@ -929,6 +929,15 @@ export default {
     'Ayaklarını platformda ve göğsünü pedde tut.',
   'guide.chest-supported-t-bar-row.mistakes.0':
     'Kolu sarsma ve omuzlarını yukarı çekme.',
+  'guide.bodyweight-floor-crunch.scope': 'Yerde crunch',
+  'guide.bodyweight-floor-crunch.setup.0':
+    'Sırt üstü yat, dizlerini bük ve ayak tabanlarını yere koy. Parmak uçlarını başının arkasına hafifçe yerleştir, dirseklerini açık tut.',
+  'guide.bodyweight-floor-crunch.movement.0':
+    'Nefes verirken kaburgalarını leğen kemiğine yaklaştır ve kürek kemiklerini kaldır. Nefes alırken yavaşça geri in.',
+  'guide.bodyweight-floor-crunch.checks.0':
+    'Belini, leğen kemiğini ve ayaklarını yerde tut. Boynunu gevşek bırak.',
+  'guide.bodyweight-floor-crunch.mistakes.0':
+    'Başını ellerinle çekme ve tam oturur konuma kadar kalkma.',
   'guide.bodyweight-reverse-lunge.scope': 'Vücut ağırlığıyla geriye hamle',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Ayakların kalça genişliğinde, kolların iki yanında olacak şekilde ayakta dur.',

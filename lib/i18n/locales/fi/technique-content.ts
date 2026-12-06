@@ -980,6 +980,15 @@ export default {
     'Pidä jalat levyillä ja rinta pehmustetta vasten.',
   'guide.chest-supported-t-bar-row.mistakes.0':
     'Älä nykäise vipua tai nosta hartioita.',
+  'guide.bodyweight-floor-crunch.scope': 'Vatsarutistus lattialla',
+  'guide.bodyweight-floor-crunch.setup.0':
+    'Asetu selinmakuulle, koukista polvet ja pidä jalkapohjat lattiassa. Aseta sormenpäät takaraivolle ja pidä kyynärpäät sivuilla.',
+  'guide.bodyweight-floor-crunch.movement.0':
+    'Hengitä ulos, lähennä kylkiluita lantioon ja nosta lapaluut lattiasta. Hengitä sisään, kun laskeudut hitaasti.',
+  'guide.bodyweight-floor-crunch.checks.0':
+    'Pidä alaselkä, lantio ja jalkapohjat lattiassa. Rentouta niska.',
+  'guide.bodyweight-floor-crunch.mistakes.0':
+    'Älä vedä päästä käsillä äläkä nouse istumaan asti.',
   'guide.bodyweight-reverse-lunge.scope': 'Askelkyykky taakse ilman painoja',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Seiso jalat lantion leveydellä ja kädet sivuilla.',

@@ -767,6 +767,15 @@ export const exerciseLibrary = [
     movementPattern: 'core',
   }),
   exercise({
+    id: 'bodyweight-floor-crunch',
+    name: 'Bodyweight Floor Crunch',
+    measurement: 'repetitions',
+    primaryMuscles: ['abs'],
+    secondaryMuscles: [],
+    equipment: ['bodyweight'],
+    movementPattern: 'core',
+  }),
+  exercise({
     id: 'cable-crunch',
     name: 'Cable Crunch',
     primaryMuscles: ['abs'],

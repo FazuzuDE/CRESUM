@@ -853,6 +853,15 @@ export default {
     'أبقِ قدميك على الدواستين وصدرك ملاصقاً للوسادة.',
   'guide.chest-supported-t-bar-row.mistakes.0':
     'لا تسحب الذراع بحركة مفاجئة ولا ترفع كتفيك.',
+  'guide.bodyweight-floor-crunch.scope': 'تمرين الكرنش على الأرض',
+  'guide.bodyweight-floor-crunch.setup.0':
+    'استلقِ على ظهرك واثنِ ركبتيك وضع قدميك بالكامل على الأرض. ضع أطراف أصابعك خلف رأسك وأبقِ مرفقيك متباعدين.',
+  'guide.bodyweight-floor-crunch.movement.0':
+    'ازفر وقرّب أضلاعك من حوضك مع رفع لوحي الكتف عن الأرض. خذ شهيقًا وأنت تنزل ببطء.',
+  'guide.bodyweight-floor-crunch.checks.0':
+    'أبقِ أسفل الظهر والحوض والقدمين على الأرض، وأرخِ رقبتك.',
+  'guide.bodyweight-floor-crunch.mistakes.0':
+    'لا تسحب رأسك بيديك ولا ترتفع حتى وضع الجلوس.',
   'guide.bodyweight-reverse-lunge.scope': 'اندفاع خلفي بوزن الجسم',
   'guide.bodyweight-reverse-lunge.setup.0':
     'قف والقدمان بعرض الوركين والذراعان إلى جانبي الجسم.',

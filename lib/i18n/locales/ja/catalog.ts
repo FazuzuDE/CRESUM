@@ -119,6 +119,7 @@ export default {
   'catalog.exercise.kettlebell-goblet-squat': 'ゴブレットスクワット',
   'catalog.exercise.bodyweight-inverted-row': '自重の斜め懸垂',
   'catalog.exercise.chest-supported-t-bar-row': 'チェストサポート付きTバーロー',
+  'catalog.exercise.bodyweight-floor-crunch': '床で行う自重クランチ',
   'catalog.exercise.bodyweight-reverse-lunge': '自重リバースランジ',
   'catalog.exercise.dumbbell-reverse-lunge': 'ダンベルリバースランジ',
   'catalog.exercise.bulgarian-split-squat': 'ブルガリアンスクワット',

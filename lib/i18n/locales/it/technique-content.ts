@@ -979,6 +979,15 @@ export default {
     'Mantieni i piedi sulle pedane e il petto contro il cuscino.',
   'guide.chest-supported-t-bar-row.mistakes.0':
     'Evita gli strappi e non sollevare le spalle.',
+  'guide.bodyweight-floor-crunch.scope': 'Crunch addominale a terra',
+  'guide.bodyweight-floor-crunch.setup.0':
+    'Sdraiati supino con le ginocchia piegate e i piedi a terra. Appoggia le dita dietro la testa e tieni i gomiti aperti.',
+  'guide.bodyweight-floor-crunch.movement.0':
+    'Espira avvicinando le costole al bacino e sollevando le scapole. Inspira mentre scendi lentamente.',
+  'guide.bodyweight-floor-crunch.checks.0':
+    'Mantieni la zona lombare, il bacino e i piedi a terra. Rilassa il collo.',
+  'guide.bodyweight-floor-crunch.mistakes.0':
+    'Non tirare la testa con le mani e non salire fino a sederti.',
   'guide.bodyweight-reverse-lunge.scope': 'Affondo indietro a corpo libero',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stai in piedi con i piedi alla larghezza del bacino e le braccia lungo i fianchi.',

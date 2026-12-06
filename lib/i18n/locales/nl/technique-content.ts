@@ -1004,6 +1004,15 @@ export default {
     'Houd je voeten op de platen en je borst tegen het kussen.',
   'guide.chest-supported-t-bar-row.mistakes.0':
     'Trek niet met een ruk en trek je schouders niet op.',
+  'guide.bodyweight-floor-crunch.scope': 'Crunch op de vloer',
+  'guide.bodyweight-floor-crunch.setup.0':
+    'Ga op je rug liggen met gebogen knieën en de voeten plat op de vloer. Plaats je vingertoppen achter je hoofd en houd je ellebogen opzij.',
+  'guide.bodyweight-floor-crunch.movement.0':
+    'Adem uit terwijl je je ribben naar je bekken brengt en je schouderbladen optilt. Adem in terwijl je langzaam terugzakt.',
+  'guide.bodyweight-floor-crunch.checks.0':
+    'Houd je onderrug, bekken en voeten op de vloer. Ontspan je nek.',
+  'guide.bodyweight-floor-crunch.mistakes.0':
+    'Trek niet aan je hoofd en kom niet helemaal overeind tot zithouding.',
   'guide.bodyweight-reverse-lunge.scope':
     'Achterwaartse uitvalspas zonder gewicht',
   'guide.bodyweight-reverse-lunge.setup.0':
