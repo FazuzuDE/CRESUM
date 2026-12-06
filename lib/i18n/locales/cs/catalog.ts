@@ -5,6 +5,8 @@ export default {
   'catalog.exercise.bird-dog': 'Bird dog ve vzporu klečmo',
   'catalog.exercise.selectorized-preacher-curl':
     'Bicepsový zdvih na Scottově stroji',
+  'catalog.equipment.chest-supported-t-bar-row-machine':
+    'Stroj na přítahy T-osy s oporou hrudníku',
   'catalog.equipment.selectorized-preacher-machine': 'Scottův bicepsový stroj',
   'catalog.exercise.standing-ski-erg': 'SkiErg ve stoje',
   'catalog.equipment.ski-erg-machine': 'lyžařský trenažér',
@@ -124,6 +126,8 @@ export default {
   'catalog.exercise.goblet-squat': 'Goblet dřep s jednoručkou',
   'catalog.exercise.kettlebell-goblet-squat': 'Goblet dřep s kettlebellem',
   'catalog.exercise.bodyweight-inverted-row': 'Přítahy pod hrazdou nadhmatem',
+  'catalog.exercise.chest-supported-t-bar-row':
+    'Přítahy T-osy s oporou hrudníku',
   'catalog.exercise.bodyweight-reverse-lunge': 'Výpad vzad bez závaží',
   'catalog.exercise.dumbbell-reverse-lunge': 'Výpady vzad s jednoručkami',
   'catalog.exercise.bulgarian-split-squat': 'Bulharský dřep',

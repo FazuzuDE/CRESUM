@@ -4,6 +4,8 @@ export default {
   'catalog.exercise.dead-bug': 'Dead bug på rygg',
   'catalog.exercise.bird-dog': 'Bird dog på alla fyra',
   'catalog.exercise.selectorized-preacher-curl': 'Scottcurl i maskin',
+  'catalog.equipment.chest-supported-t-bar-row-machine':
+    'T-stångsroddmaskin med bröststöd',
   'catalog.equipment.selectorized-preacher-machine': 'Scottcurlmaskin',
   'catalog.exercise.standing-ski-erg': 'SkiErg stående',
   'catalog.equipment.ski-erg-machine': 'stakmaskin',
@@ -109,6 +111,7 @@ export default {
   'catalog.exercise.goblet-squat': 'Goblet squat med hantel',
   'catalog.exercise.kettlebell-goblet-squat': 'Goblet squat med kettlebell',
   'catalog.exercise.bodyweight-inverted-row': 'Omvänd rodd med kroppsvikt',
+  'catalog.exercise.chest-supported-t-bar-row': 'T-stångsrodd med bröststöd',
   'catalog.exercise.bodyweight-reverse-lunge': 'Bakåtutfall utan vikt',
   'catalog.exercise.dumbbell-reverse-lunge': 'Bakåtutfall med hantlar',
   'catalog.exercise.bulgarian-split-squat': 'Bulgariska utfall med hantlar',

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'chest-supported-t-bar-row': [
+      'тяга т грифа з упором грудьми',
+      'тяга т-подібного грифа з опорою грудьми',
+      'тяга т-грифа лежачи',
+    ],
     'bodyweight-inverted-row': [
       'австралійське підтягування',
       'австралійські підтягування',
@@ -419,6 +424,11 @@ export default {
     ],
   },
   equipment: {
+    'chest-supported-t-bar-row-machine': [
+      'Тяга Т-грифа з упором грудьми',
+      'тяга т грифа з упором грудьми',
+      'тяга т-подібного грифа з опорою грудьми',
+    ],
     'selectorized-preacher-machine': [
       'машина Скотта',
       'тренажер для біцепса з опорою',

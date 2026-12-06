@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'chest-supported-t-bar-row': [
+      'rintatuettu T-tankosoutu',
+      'T-bar-soutu rintatuella',
+    ],
     'bodyweight-inverted-row': [
       'australialainen leuanveto',
       'vaakasoutu kehonpainolla',
@@ -524,6 +528,11 @@ export default {
     ],
   },
   equipment: {
+    'chest-supported-t-bar-row-machine': [
+      'T-tankosoutu rintatuella',
+      'rintatuettu T-tankosoutu',
+      'T-bar-soutu rintatuella',
+    ],
     'selectorized-preacher-machine': ['Scott-laite', 'preacher curl -laite'],
     'ski-erg-machine': ['hiihtolaite', 'ski erg'],
     'recumbent-bike-machine': ['nojakuntopyörä', 'makaava kuntopyörä'],

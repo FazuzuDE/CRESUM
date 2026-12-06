@@ -960,6 +960,15 @@ export default {
     'Håll huvud, bål och ben i linje och hälarna stilla.',
   'guide.bodyweight-inverted-row.mistakes.0':
     'Undvik att gunga, tappa höften eller skjuta fram hakan.',
+  'guide.chest-supported-t-bar-row.scope': 'T-stångsrodd med bröststöd',
+  'guide.chest-supported-t-bar-row.setup.0':
+    'Sätt båda fötterna på fotplattorna, luta bröstet mot dynan och ta tag i båda handtagen.',
+  'guide.chest-supported-t-bar-row.movement.0':
+    'Dra handtagen mot bålen och för armbågarna bakåt. Sänk hävarmen tills armarna är raka.',
+  'guide.chest-supported-t-bar-row.checks.0':
+    'Håll fötterna på plattorna och bröstet mot dynan.',
+  'guide.chest-supported-t-bar-row.mistakes.0':
+    'Undvik ryck och dra inte upp axlarna.',
   'guide.bodyweight-reverse-lunge.scope': 'Bakåtutfall utan vikt',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stå med fötterna höftbrett isär och armarna längs sidorna.',

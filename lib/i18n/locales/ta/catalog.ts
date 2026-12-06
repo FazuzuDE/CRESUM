@@ -4,6 +4,8 @@ export default {
   'catalog.exercise.dead-bug': 'டெட் பக்',
   'catalog.exercise.bird-dog': 'பேர்ட் டாக்',
   'catalog.exercise.selectorized-preacher-curl': 'அமர்ந்து மெஷினில் பிரீச்சர் கர்ல்',
+  'catalog.equipment.chest-supported-t-bar-row-machine':
+    'மார்பு ஆதரவுடன் கூடிய டி-பார் ரோ இயந்திரம்',
   'catalog.equipment.selectorized-preacher-machine': 'பிரீச்சர் கர்ல் இயந்திரம்',
   'catalog.exercise.standing-ski-erg': 'நின்று செய்யும் ஸ்கீ எர்க்',
   'catalog.equipment.ski-erg-machine': 'ஸ்கீ எர்கோமீட்டர்',
@@ -110,6 +112,7 @@ export default {
   'catalog.exercise.goblet-squat': 'கோப்லெட் ஸ்குவாட்',
   'catalog.exercise.kettlebell-goblet-squat': 'கோப்லெட் ஸ்குவாட்',
   'catalog.exercise.bodyweight-inverted-row': 'உடல் எடை இன்வெர்டெட் ரோ',
+  'catalog.exercise.chest-supported-t-bar-row': 'மார்பு ஆதரவுடன் டி-பார் ரோ',
   'catalog.exercise.bodyweight-reverse-lunge': 'உடல் எடையுடன் ரிவர்ஸ் லஞ்ச்',
   'catalog.exercise.dumbbell-reverse-lunge': 'டம்பெல் ரிவர்ஸ் லஞ்ச்',
   'catalog.exercise.bulgarian-split-squat': 'பல்கேரியன் ஸ்பிளிட் ஸ்குவாட்',

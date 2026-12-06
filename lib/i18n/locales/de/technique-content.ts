@@ -1244,6 +1244,19 @@ export default flattenTechniqueText({
       'Vermeide Schwung, ein Absinken der Hüfte und ein Vorstrecken des Kinns.',
     ],
   },
+  'chest-supported-t-bar-row': {
+    scope: 'T-Bar-Rudern mit Brustauflage',
+    setup: [
+      'Stelle beide Füße auf die Plattform, lehne die Brust an das Polster und greife beide Griffe.',
+    ],
+    movement: [
+      'Ziehe die Griffe zum Rumpf und führe die Ellenbogen nach hinten. Senke den Hebel, bis die Arme gestreckt sind.',
+    ],
+    checks: ['Halte die Füße auf der Plattform und die Brust am Polster.'],
+    mistakes: [
+      'Ziehe den Hebel nicht ruckartig und hebe die Schultern nicht an.',
+    ],
+  },
   'bodyweight-reverse-lunge': {
     scope: 'Rückwärts-Ausfallschritt ohne Gewicht',
     setup: ['Stehe hüftbreit, die Arme locker neben dem Körper.'],

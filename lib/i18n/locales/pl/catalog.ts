@@ -5,6 +5,8 @@ export default {
   'catalog.exercise.bird-dog': 'Bird dog w klęku podpartym',
   'catalog.exercise.selectorized-preacher-curl':
     'Uginanie ramion na maszynie Scotta',
+  'catalog.equipment.chest-supported-t-bar-row-machine':
+    'Maszyna do wiosłowania T-bar z podparciem klatki',
   'catalog.equipment.selectorized-preacher-machine':
     'Maszyna Scotta do bicepsa',
   'catalog.exercise.standing-ski-erg': 'SkiErg w pozycji stojącej',
@@ -133,6 +135,8 @@ export default {
   'catalog.exercise.kettlebell-goblet-squat': 'Przysiad goblet z kettlebellem',
   'catalog.exercise.bodyweight-inverted-row':
     'Wiosłowanie australijskie nachwytem',
+  'catalog.exercise.chest-supported-t-bar-row':
+    'Wiosłowanie na maszynie T-bar z podparciem klatki',
   'catalog.exercise.bodyweight-reverse-lunge': 'Zakrok bez obciążenia',
   'catalog.exercise.dumbbell-reverse-lunge': 'Zakroki z hantlami',
   'catalog.exercise.bulgarian-split-squat': 'Przysiad bułgarski',

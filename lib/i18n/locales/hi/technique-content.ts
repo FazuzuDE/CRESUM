@@ -836,6 +836,15 @@ export default {
     'सिर, धड़ और पैरों को एक सीध में रखें और एड़ियाँ न खिसकाएँ।',
   'guide.bodyweight-inverted-row.mistakes.0':
     'शरीर को न झुलाएँ, कूल्हों को न गिरने दें और ठुड्डी आगे न बढ़ाएँ।',
+  'guide.chest-supported-t-bar-row.scope': 'चेस्ट सपोर्टेड टी-बार रो',
+  'guide.chest-supported-t-bar-row.setup.0':
+    'दोनों पैर प्लेटफ़ॉर्म पर रखें, छाती पैड से टिकाएँ और दोनों हैंडल पकड़ें।',
+  'guide.chest-supported-t-bar-row.movement.0':
+    'कोहनियाँ पीछे ले जाते हुए हैंडल धड़ की ओर खींचें। बाँहें सीधी होने तक लीवर नीचे करें।',
+  'guide.chest-supported-t-bar-row.checks.0':
+    'पैर प्लेटफ़ॉर्म पर और छाती पैड से लगी रखें।',
+  'guide.chest-supported-t-bar-row.mistakes.0':
+    'लीवर को झटके से न खींचें और कंधे न उचकाएँ।',
   'guide.bodyweight-reverse-lunge.scope': 'बॉडीवेट रिवर्स लंज',
   'guide.bodyweight-reverse-lunge.setup.0':
     'पैरों को कूल्हों की चौड़ाई पर रखें और हाथ बगल में छोड़कर खड़े हों।',

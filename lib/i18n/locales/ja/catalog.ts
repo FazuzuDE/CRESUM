@@ -4,6 +4,8 @@ export default {
   'catalog.exercise.dead-bug': 'デッドバグ',
   'catalog.exercise.bird-dog': 'バードドッグ',
   'catalog.exercise.selectorized-preacher-curl': 'マシン・プリーチャーカール',
+  'catalog.equipment.chest-supported-t-bar-row-machine':
+    'チェストサポート付きTバーローマシン',
   'catalog.equipment.selectorized-preacher-machine': 'プリーチャーカールマシン',
   'catalog.exercise.standing-ski-erg': '立位スキーエルゴ',
   'catalog.equipment.ski-erg-machine': 'スキーエルゴメーター',
@@ -116,6 +118,7 @@ export default {
   'catalog.exercise.goblet-squat': 'ゴブレットスクワット',
   'catalog.exercise.kettlebell-goblet-squat': 'ゴブレットスクワット',
   'catalog.exercise.bodyweight-inverted-row': '自重の斜め懸垂',
+  'catalog.exercise.chest-supported-t-bar-row': 'チェストサポート付きTバーロー',
   'catalog.exercise.bodyweight-reverse-lunge': '自重リバースランジ',
   'catalog.exercise.dumbbell-reverse-lunge': 'ダンベルリバースランジ',
   'catalog.exercise.bulgarian-split-squat': 'ブルガリアンスクワット',

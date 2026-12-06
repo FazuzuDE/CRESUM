@@ -960,6 +960,15 @@ export default {
     'Mantén cabeza, tronco y piernas alineados y los talones inmóviles.',
   'guide.bodyweight-inverted-row.mistakes.0':
     'Evita balancearte, dejar caer la cadera o adelantar la barbilla.',
+  'guide.chest-supported-t-bar-row.scope': 'Remo en barra T con apoyo de pecho',
+  'guide.chest-supported-t-bar-row.setup.0':
+    'Pon ambos pies en las plataformas, apoya el pecho en la almohadilla y agarra ambas empuñaduras.',
+  'guide.chest-supported-t-bar-row.movement.0':
+    'Lleva las empuñaduras al torso y los codos hacia atrás. Baja la palanca hasta extender los brazos.',
+  'guide.chest-supported-t-bar-row.checks.0':
+    'Mantén los pies apoyados y el pecho en contacto con la almohadilla.',
+  'guide.chest-supported-t-bar-row.mistakes.0':
+    'No tires de golpe ni eleves los hombros.',
   'guide.bodyweight-reverse-lunge.scope': 'Zancada hacia atrás sin peso',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Ponte de pie con los pies a la anchura de las caderas y los brazos a los lados.',

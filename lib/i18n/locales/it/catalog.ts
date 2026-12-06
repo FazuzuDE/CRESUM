@@ -6,6 +6,8 @@ export default {
   'catalog.exercise.bird-dog': 'Bird dog in quadrupedia',
   'catalog.exercise.selectorized-preacher-curl':
     'Curl alla panca Scott alla macchina',
+  'catalog.equipment.chest-supported-t-bar-row-machine':
+    'Macchina per rematore a T con appoggio toracico',
   'catalog.equipment.selectorized-preacher-machine': 'Macchina per curl Scott',
   'catalog.exercise.standing-ski-erg': 'SkiErg in piedi',
   'catalog.equipment.ski-erg-machine': 'ergometro da sci',
@@ -122,6 +124,8 @@ export default {
   'catalog.exercise.goblet-squat': 'Goblet squat con manubrio',
   'catalog.exercise.kettlebell-goblet-squat': 'Goblet squat con kettlebell',
   'catalog.exercise.bodyweight-inverted-row': 'Rematore inverso a corpo libero',
+  'catalog.exercise.chest-supported-t-bar-row':
+    'Rematore a T con appoggio al petto',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Affondo indietro a corpo libero',
   'catalog.exercise.dumbbell-reverse-lunge': 'Affondi indietro con manubri',

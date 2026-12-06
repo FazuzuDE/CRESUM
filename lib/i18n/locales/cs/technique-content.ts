@@ -937,6 +937,15 @@ export default {
     'Drž hlavu, trup a nohy v jedné linii a nehýbej patami.',
   'guide.bodyweight-inverted-row.mistakes.0':
     'Nehoupej se, nenech klesnout pánev a nevysunuj bradu.',
+  'guide.chest-supported-t-bar-row.scope': 'Přítahy T-osy s oporou hrudníku',
+  'guide.chest-supported-t-bar-row.setup.0':
+    'Stoupni oběma chodidly na nášlapy, opři hrudník o polstrování a uchop obě madla.',
+  'guide.chest-supported-t-bar-row.movement.0':
+    'Přitáhni madla k trupu a veď lokty dozadu. Spouštěj páku do natažení paží.',
+  'guide.chest-supported-t-bar-row.checks.0':
+    'Nech chodidla na nášlapech a hrudník na opěrce.',
+  'guide.chest-supported-t-bar-row.mistakes.0':
+    'Netrhej pákou a nezvedej ramena k uším.',
   'guide.bodyweight-reverse-lunge.scope': 'Výpad vzad bez závaží',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Postav se s chodidly na šířku boků a pažemi podél těla.',

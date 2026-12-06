@@ -4,6 +4,8 @@ export default {
   'catalog.exercise.dead-bug': 'ڈیڈ بگ',
   'catalog.exercise.bird-dog': 'برڈ ڈاگ',
   'catalog.exercise.selectorized-preacher-curl': 'بیٹھ کر مشین پر پریچر کرل',
+  'catalog.equipment.chest-supported-t-bar-row-machine':
+    'سینے کے سہارے والی ٹی بار رو مشین',
   'catalog.equipment.selectorized-preacher-machine': 'پریچر کرل مشین',
   'catalog.exercise.standing-ski-erg': 'کھڑے ہو کر اسکی ارگ',
   'catalog.equipment.ski-erg-machine': 'اسکی ارگومیٹر',
@@ -112,6 +114,7 @@ export default {
   'catalog.exercise.goblet-squat': 'ڈمبل گوبلٹ اسکواٹ',
   'catalog.exercise.kettlebell-goblet-squat': 'کیٹل بیل گوبلٹ اسکواٹ',
   'catalog.exercise.bodyweight-inverted-row': 'جسمانی وزن سے انورٹڈ رو',
+  'catalog.exercise.chest-supported-t-bar-row': 'سینے کے سہارے ٹی بار رو',
   'catalog.exercise.bodyweight-reverse-lunge': 'جسمانی وزن سے ریورس لنج',
   'catalog.exercise.dumbbell-reverse-lunge': 'ڈمبل کے ساتھ پیچھے کا لنج',
   'catalog.exercise.bulgarian-split-squat': 'بلغارین اسپلٹ اسکواٹ',

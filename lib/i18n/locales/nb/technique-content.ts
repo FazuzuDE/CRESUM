@@ -973,6 +973,15 @@ export default {
     'Hold hodet, overkroppen og beina på linje, og la hælene ligge i ro.',
   'guide.bodyweight-inverted-row.mistakes.0':
     'Ikke sving, senk hoftene eller skyv haken frem.',
+  'guide.chest-supported-t-bar-row.scope': 'T-stangroing med bryststøtte',
+  'guide.chest-supported-t-bar-row.setup.0':
+    'Sett begge føttene på fotplatene, støtt brystet mot puten og grip begge håndtakene.',
+  'guide.chest-supported-t-bar-row.movement.0':
+    'Trekk håndtakene mot overkroppen og før albuene bakover. Senk vektarmen til armene er strake.',
+  'guide.chest-supported-t-bar-row.checks.0':
+    'Hold føttene på platene og brystet mot puten.',
+  'guide.chest-supported-t-bar-row.mistakes.0':
+    'Ikke rykk eller trekk skuldrene opp.',
   'guide.bodyweight-reverse-lunge.scope': 'Bakoverutfall uten vekter',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stå med føttene i hoftebredde og armene langs siden.',

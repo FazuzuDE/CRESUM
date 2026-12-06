@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'chest-supported-t-bar-row': [
+      'T Bar Rudern mit Bruststütze',
+      'brustgestütztes T-Bar-Rudern',
+      'T-Bar-Rudern an der Maschine mit Brustpolster',
+    ],
     'bodyweight-inverted-row': [
       'invertiertes Rudern',
       'Rudern mit Körpergewicht unter der Stange',
@@ -345,6 +350,11 @@ export default {
     'lying-barbell-triceps-extension': ['Stirndrücken', 'French Press liegend'],
   },
   equipment: {
+    'chest-supported-t-bar-row-machine': [
+      'T-Bar-Rudern mit Brustauflage',
+      'T Bar Rudern mit Bruststütze',
+      'brustgestütztes T-Bar-Rudern',
+    ],
     'selectorized-preacher-machine': [
       'Scottcurlgerät',
       'Bizepsmaschine mit Scottpolster',

@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'chest-supported-t-bar-row': [
+      'bryststøttet T-bar row',
+      'T-stangsroning med brystpude',
+    ],
     'bodyweight-inverted-row': [
       'inverteret roning',
       'australske pull-ups',
@@ -528,6 +532,11 @@ export default {
     ],
   },
   equipment: {
+    'chest-supported-t-bar-row-machine': [
+      'T-bar-roning med bryststøtte',
+      'bryststøttet T-bar row',
+      'T-stangsroning med brystpude',
+    ],
     'selectorized-preacher-machine': [
       'preacher curl-maskine',
       'bicepsmaskine med armpude',

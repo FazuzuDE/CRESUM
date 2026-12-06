@@ -4,6 +4,8 @@ export default {
   'catalog.exercise.dead-bug': '데드버그',
   'catalog.exercise.bird-dog': '버드독',
   'catalog.exercise.selectorized-preacher-curl': '머신 프리처 컬',
+  'catalog.equipment.chest-supported-t-bar-row-machine':
+    '가슴 지지형 T바 로우 머신',
   'catalog.equipment.selectorized-preacher-machine': '프리처 컬 머신',
   'catalog.exercise.standing-ski-erg': '서서 스키에르그',
   'catalog.equipment.ski-erg-machine': '스키 에르고미터',
@@ -108,6 +110,7 @@ export default {
   'catalog.exercise.goblet-squat': '고블릿 스쿼트',
   'catalog.exercise.kettlebell-goblet-squat': '고블릿 스쿼트',
   'catalog.exercise.bodyweight-inverted-row': '맨몸 인버티드 로우',
+  'catalog.exercise.chest-supported-t-bar-row': '체스트 서포티드 티바 로우',
   'catalog.exercise.bodyweight-reverse-lunge': '맨몸 리버스 런지',
   'catalog.exercise.dumbbell-reverse-lunge': '덤벨 리버스 런지',
   'catalog.exercise.bulgarian-split-squat': '불가리안 스플릿 스쿼트',

@@ -863,6 +863,15 @@ export default {
     'মাথা, ধড় ও পা একই রেখায় রাখুন এবং গোড়ালি সরাবেন না।',
   'guide.bodyweight-inverted-row.mistakes.0':
     'দুলবেন না, নিতম্ব নামতে দেবেন না বা চিবুক সামনে বাড়াবেন না।',
+  'guide.chest-supported-t-bar-row.scope': 'বুকের সাপোর্টসহ টি-বার রো',
+  'guide.chest-supported-t-bar-row.setup.0':
+    'দুই পা পাদানিতে রাখুন, বুক প্যাডে ঠেকান এবং দুই হাতল ধরুন।',
+  'guide.chest-supported-t-bar-row.movement.0':
+    'কনুই পেছনে নিয়ে হাতল ধড়ের দিকে টানুন। বাহু সোজা হওয়া পর্যন্ত লিভার নামান।',
+  'guide.chest-supported-t-bar-row.checks.0':
+    'পা পাদানিতে রাখুন এবং বুক প্যাড থেকে সরাবেন না।',
+  'guide.chest-supported-t-bar-row.mistakes.0':
+    'লিভারে ঝাঁকুনি দেবেন না, কাঁধও উঁচু করবেন না।',
   'guide.bodyweight-reverse-lunge.scope': 'বডিওয়েট রিভার্স লাঞ্জ',
   'guide.bodyweight-reverse-lunge.setup.0':
     'পা নিতম্বের সমান ফাঁক রেখে দাঁড়ান, হাত শরীরের পাশে রাখুন।',

@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'chest-supported-t-bar-row': [
+      'T bar row dengan sandaran dada',
+      'row mesin T-bar bertumpu dada',
+    ],
     'bodyweight-inverted-row': [
       'australian pull-up',
       'australian pull up',
@@ -372,6 +376,11 @@ export default {
     ],
   },
   equipment: {
+    'chest-supported-t-bar-row-machine': [
+      'T-bar row dengan penyangga dada',
+      'T bar row dengan sandaran dada',
+      'row mesin T-bar bertumpu dada',
+    ],
     'selectorized-preacher-machine': [
       'mesin Scott curl',
       'mesin bisep dengan bantalan lengan',

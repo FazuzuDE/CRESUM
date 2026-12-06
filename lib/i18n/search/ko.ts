@@ -3,6 +3,7 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'chest-supported-t-bar-row': ['가슴 지지 티바 로우', '가슴 받침 T바 로우'],
     'bodyweight-inverted-row': [
       '인버티드 로우',
       '호주식 풀업',
@@ -334,6 +335,11 @@ export default {
     ],
   },
   equipment: {
+    'chest-supported-t-bar-row-machine': [
+      '체스트 서포티드 티바 로우',
+      '가슴 지지 티바 로우',
+      '가슴 받침 T바 로우',
+    ],
     'selectorized-preacher-machine': [
       '스콧 컬 머신',
       '팔 패드가 있는 이두 컬 머신',

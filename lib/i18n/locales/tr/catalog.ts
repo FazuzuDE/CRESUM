@@ -4,6 +4,8 @@ export default {
   'catalog.exercise.dead-bug': 'Sırtüstü dead bug',
   'catalog.exercise.bird-dog': 'Dört ayak pozisyonunda bird dog',
   'catalog.exercise.selectorized-preacher-curl': 'Makinede Scott curl',
+  'catalog.equipment.chest-supported-t-bar-row-machine':
+    'Göğüs destekli T-bar row makinesi',
   'catalog.equipment.selectorized-preacher-machine': 'Scott curl makinesi',
   'catalog.exercise.standing-ski-erg': 'Ayakta SkiErg',
   'catalog.equipment.ski-erg-machine': 'kayak ergometresi',
@@ -112,6 +114,7 @@ export default {
   'catalog.exercise.goblet-squat': 'Dambılla goblet squat',
   'catalog.exercise.kettlebell-goblet-squat': 'Kettlebell ile goblet squat',
   'catalog.exercise.bodyweight-inverted-row': 'Vücut ağırlığıyla ters row',
+  'catalog.exercise.chest-supported-t-bar-row': 'Göğüs destekli T-bar row',
   'catalog.exercise.bodyweight-reverse-lunge': 'Vücut ağırlığıyla geriye hamle',
   'catalog.exercise.dumbbell-reverse-lunge': 'Dambılla geri hamle',
   'catalog.exercise.bulgarian-split-squat': 'Bulgar squat',

@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'chest-supported-t-bar-row': [
+      'rematore T-bar con supporto al petto',
+      'rematore alla macchina a T con appoggio toracico',
+    ],
     'bodyweight-inverted-row': [
       'rematore invertito alla sbarra',
       'trazioni australiane',
@@ -323,6 +327,11 @@ export default {
     ],
   },
   equipment: {
+    'chest-supported-t-bar-row-machine': [
+      'Rematore a T con appoggio al petto',
+      'rematore T-bar con supporto al petto',
+      'rematore alla macchina a T con appoggio toracico',
+    ],
     'selectorized-preacher-machine': [
       'macchina per bicipiti Scott',
       'macchina preacher curl',

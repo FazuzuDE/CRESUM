@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'chest-supported-t-bar-row': [
+      'চেস্ট সাপোর্টেড টি বার রো',
+      'বুক ঠেকিয়ে টি বার রো',
+    ],
     'bodyweight-inverted-row': [
       'ইনভার্টেড রো',
       'অস্ট্রেলিয়ান পুল আপ',
@@ -467,6 +471,11 @@ export default {
     ],
   },
   equipment: {
+    'chest-supported-t-bar-row-machine': [
+      'বুকের সাপোর্টসহ টি-বার রো',
+      'চেস্ট সাপোর্টেড টি বার রো',
+      'বুক ঠেকিয়ে টি বার রো',
+    ],
     'selectorized-preacher-machine': [
       'স্কট বাইসেপ মেশিন',
       'বাহু রাখার প্যাডসহ বাইসেপ মেশিন',

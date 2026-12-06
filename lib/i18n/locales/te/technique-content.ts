@@ -849,6 +849,15 @@ export default {
     'తల, మొండెం, కాళ్లను ఒకే రేఖలో ఉంచి మడమలను కదపవద్దు.',
   'guide.bodyweight-inverted-row.mistakes.0':
     'ఊగవద్దు, నడుమును కిందకు వదలవద్దు, గడ్డాన్ని ముందుకు చాచవద్దు.',
+  'guide.chest-supported-t-bar-row.scope': 'ఛాతీ ఆధారంతో టీ-బార్ రో',
+  'guide.chest-supported-t-bar-row.setup.0':
+    'రెండు పాదాలను ప్లాట్‌ఫారమ్‌లపై ఉంచి, ఛాతీని ప్యాడ్‌కు ఆనించి, రెండు హ్యాండిళ్లను పట్టుకోండి.',
+  'guide.chest-supported-t-bar-row.movement.0':
+    'మోచేతులను వెనక్కి తీసుకెళ్తూ హ్యాండిళ్లను మొండెం వైపు లాగండి. చేతులు నిటారుగా అయ్యే వరకు లీవర్‌ను కిందకు దించండి.',
+  'guide.chest-supported-t-bar-row.checks.0':
+    'పాదాలను ప్లాట్‌ఫారమ్‌లపై, ఛాతీని ప్యాడ్‌పై ఉంచండి.',
+  'guide.chest-supported-t-bar-row.mistakes.0':
+    'లీవర్‌ను ఒక్కసారిగా లాగవద్దు, భుజాలను పైకి లేపవద్దు.',
   'guide.bodyweight-reverse-lunge.scope': 'శరీర బరువుతో రివర్స్ లంజ్',
   'guide.bodyweight-reverse-lunge.setup.0':
     'పాదాలను నడుము వెడల్పులో ఉంచి, చేతులను పక్కలకు వదిలి నిటారుగా నిలబడండి.',

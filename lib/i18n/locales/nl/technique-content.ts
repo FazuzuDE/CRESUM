@@ -995,6 +995,15 @@ export default {
     'Houd je hoofd, romp en benen in één lijn en laat je hielen op hun plek.',
   'guide.bodyweight-inverted-row.mistakes.0':
     'Zwaai niet, laat je heupen niet zakken en steek je kin niet uit.',
+  'guide.chest-supported-t-bar-row.scope': 'T-bar row met borststeun',
+  'guide.chest-supported-t-bar-row.setup.0':
+    'Zet beide voeten op de voetplaten, steun met je borst op het kussen en pak beide handgrepen.',
+  'guide.chest-supported-t-bar-row.movement.0':
+    'Trek de handgrepen naar je romp en beweeg je ellebogen naar achteren. Laat de hefboom zakken tot je armen gestrekt zijn.',
+  'guide.chest-supported-t-bar-row.checks.0':
+    'Houd je voeten op de platen en je borst tegen het kussen.',
+  'guide.chest-supported-t-bar-row.mistakes.0':
+    'Trek niet met een ruk en trek je schouders niet op.',
   'guide.bodyweight-reverse-lunge.scope':
     'Achterwaartse uitvalspas zonder gewicht',
   'guide.bodyweight-reverse-lunge.setup.0':

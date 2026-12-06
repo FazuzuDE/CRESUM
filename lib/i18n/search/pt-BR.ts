@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'chest-supported-t-bar-row': [
+      'remada cavalinho com apoio no peito',
+      'remada na máquina em T com apoio peitoral',
+    ],
     'bodyweight-inverted-row': [
       'barra australiana',
       'remada australiana',
@@ -331,6 +335,11 @@ export default {
     ],
   },
   equipment: {
+    'chest-supported-t-bar-row-machine': [
+      'Remada T com apoio no peito',
+      'remada cavalinho com apoio no peito',
+      'remada na máquina em T com apoio peitoral',
+    ],
     'selectorized-preacher-machine': [
       'aparelho de rosca Scott',
       'máquina de bíceps Scott',

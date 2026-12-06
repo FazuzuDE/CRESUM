@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'chest-supported-t-bar-row': [
+      'remada T com apoio peitoral',
+      'remada na máquina T com peito apoiado',
+    ],
     'bodyweight-inverted-row': [
       'remada australiana',
       'elevações australianas',
@@ -383,6 +387,11 @@ export default {
     ],
   },
   equipment: {
+    'chest-supported-t-bar-row-machine': [
+      'Remada com barra em T e apoio no peito',
+      'remada T com apoio peitoral',
+      'remada na máquina T com peito apoiado',
+    ],
     'selectorized-preacher-machine': [
       'máquina Scott para bíceps',
       'aparelho de curl Scott',

@@ -842,6 +842,15 @@ export default {
     'डोके, धड आणि पाय एका रेषेत ठेवा आणि टाचा हलवू नका.',
   'guide.bodyweight-inverted-row.mistakes.0':
     'शरीर हलवू नका, कंबर खाली सोडू नका आणि हनुवटी पुढे नेऊ नका.',
+  'guide.chest-supported-t-bar-row.scope': 'छातीला आधार देऊन टी-बार रो',
+  'guide.chest-supported-t-bar-row.setup.0':
+    'दोन्ही पाय पादफलकांवर ठेवा, छाती पॅडला टेकवा आणि दोन्ही हँडल पकडा.',
+  'guide.chest-supported-t-bar-row.movement.0':
+    'कोपरे मागे नेत हँडल धडाकडे खेचा. हात सरळ होईपर्यंत लीव्हर खाली आणा.',
+  'guide.chest-supported-t-bar-row.checks.0':
+    'पाय पादफलकांवर आणि छाती पॅडवरच ठेवा.',
+  'guide.chest-supported-t-bar-row.mistakes.0':
+    'लीव्हरला झटका देऊ नका आणि खांदे उचलू नका.',
   'guide.bodyweight-reverse-lunge.scope': 'बॉडीवेट रिव्हर्स लंज',
   'guide.bodyweight-reverse-lunge.setup.0':
     'पाय नितंबांच्या रुंदीएवढे अंतर ठेवून उभे राहा आणि हात शरीराच्या बाजूला ठेवा.',

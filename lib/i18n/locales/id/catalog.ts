@@ -5,6 +5,8 @@ export default {
   'catalog.exercise.bird-dog': 'Bird dog posisi merangkak',
   'catalog.exercise.selectorized-preacher-curl':
     'Preacher curl duduk dengan mesin',
+  'catalog.equipment.chest-supported-t-bar-row-machine':
+    'Mesin T-bar row dengan penopang dada',
   'catalog.equipment.selectorized-preacher-machine': 'Mesin preacher curl',
   'catalog.exercise.standing-ski-erg': 'SkiErg berdiri',
   'catalog.equipment.ski-erg-machine': 'ergometer ski',
@@ -112,6 +114,8 @@ export default {
   'catalog.exercise.goblet-squat': 'Goblet Squat',
   'catalog.exercise.kettlebell-goblet-squat': 'Goblet Squat',
   'catalog.exercise.bodyweight-inverted-row': 'Inverted row dengan berat badan',
+  'catalog.exercise.chest-supported-t-bar-row':
+    'T-bar row dengan penyangga dada',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Reverse lunge dengan berat badan',
   'catalog.exercise.dumbbell-reverse-lunge': 'Lunge Mundur dengan Dumbel',

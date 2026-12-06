@@ -911,3 +911,20 @@ it('finds overhand inverted rows by localized labels and aliases', () => {
   expect(ids('barbell bent-over row', 'en')[0]).toBe('barbell-bent-over-row');
   expect(ids('pull-up', 'en')[0]).toBe('pull-up');
 });
+
+it('finds chest-supported T-bar rows by localized labels and aliases', () => {
+  for (const locale of Object.keys(localeRegistry) as AppLocale[]) {
+    const title =
+      catalogs[locale]['catalog.exercise.chest-supported-t-bar-row'];
+    for (const query of [
+      title,
+      ...searchAliases[locale].exercise['chest-supported-t-bar-row'],
+      catalogs[locale]['catalog.equipment.chest-supported-t-bar-row-machine'],
+      ...searchAliases[locale].equipment['chest-supported-t-bar-row-machine'],
+    ]) {
+      expect(ids(query, locale)[0]).toBe('chest-supported-t-bar-row');
+    }
+  }
+  expect(ids('barbell bent-over row', 'en')[0]).toBe('barbell-bent-over-row');
+  expect(ids('seated cable row', 'en')[0]).toBe('seated-cable-row');
+});

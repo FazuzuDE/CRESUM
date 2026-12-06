@@ -943,6 +943,15 @@ export default {
     'Mantenha cabeça, tronco e pernas alinhados e os calcanhares no lugar.',
   'guide.bodyweight-inverted-row.mistakes.0':
     'Não balance, deixe o quadril cair ou projete o queixo.',
+  'guide.chest-supported-t-bar-row.scope': 'Remada T com apoio no peito',
+  'guide.chest-supported-t-bar-row.setup.0':
+    'Coloque os pés nas plataformas, encoste o peito na almofada e segure as duas manoplas.',
+  'guide.chest-supported-t-bar-row.movement.0':
+    'Puxe as manoplas em direção ao tronco, levando os cotovelos para trás. Baixe a alavanca até estender os braços.',
+  'guide.chest-supported-t-bar-row.checks.0':
+    'Mantenha os pés nas plataformas e o peito apoiado.',
+  'guide.chest-supported-t-bar-row.mistakes.0':
+    'Não dê trancos nem encolha os ombros.',
   'guide.bodyweight-reverse-lunge.scope': 'Afundo reverso sem peso',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Fique em pé com os pés na largura do quadril e os braços ao lado do corpo.',

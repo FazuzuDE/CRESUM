@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'chest-supported-t-bar-row': [
+      'přítahy T tyče s oporou prsou',
+      'přítahy T-osy na stroji s oporou hrudi',
+    ],
     'bodyweight-inverted-row': [
       'australské přítahy',
       'australské shyby',
@@ -381,6 +385,11 @@ export default {
     ],
   },
   equipment: {
+    'chest-supported-t-bar-row-machine': [
+      'Přítahy T-osy s oporou hrudníku',
+      'přítahy T tyče s oporou prsou',
+      'přítahy T-osy na stroji s oporou hrudi',
+    ],
     'selectorized-preacher-machine': [
       'stroj na Scottovy zdvihy',
       'preacher curl stroj',

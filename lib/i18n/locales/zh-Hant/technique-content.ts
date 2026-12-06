@@ -779,6 +779,14 @@ export default {
     '保持頭部、軀幹和雙腿成一直線，腳跟不要移動。',
   'guide.bodyweight-inverted-row.mistakes.0':
     '不要借力擺動、讓髖部下沉或向前伸下巴。',
+  'guide.chest-supported-t-bar-row.scope': '胸托T槓划船',
+  'guide.chest-supported-t-bar-row.setup.0':
+    '雙腳踩在踏板上，胸部貼住靠墊，握住兩側把手。',
+  'guide.chest-supported-t-bar-row.movement.0':
+    '手肘向後，將把手拉向軀幹，再放下槓桿至手臂伸直。',
+  'guide.chest-supported-t-bar-row.checks.0':
+    '全程維持雙腳踩穩，胸部不離開靠墊。',
+  'guide.chest-supported-t-bar-row.mistakes.0': '不要猛拉槓桿或聳肩。',
   'guide.bodyweight-reverse-lunge.scope': '自體重量反向弓步',
   'guide.bodyweight-reverse-lunge.setup.0':
     '雙腳與髖同寬站立，雙臂自然垂在身體兩側。',

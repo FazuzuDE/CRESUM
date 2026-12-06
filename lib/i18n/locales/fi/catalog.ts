@@ -5,6 +5,8 @@ export default {
   'catalog.exercise.bird-dog':
     'Ristikkäinen käden ja jalan ojennus konttausasennossa',
   'catalog.exercise.selectorized-preacher-curl': 'Scott-hauiskääntö laitteessa',
+  'catalog.equipment.chest-supported-t-bar-row-machine':
+    'Rintatuellinen T-tankosoutulaite',
   'catalog.equipment.selectorized-preacher-machine': 'Scott-hauiskääntölaite',
   'catalog.exercise.standing-ski-erg': 'SkiErg seisten',
   'catalog.equipment.ski-erg-machine': 'hiihtoergometri',
@@ -114,6 +116,7 @@ export default {
   'catalog.exercise.goblet-squat': 'Maljakyykky',
   'catalog.exercise.kettlebell-goblet-squat': 'Maljakyykky',
   'catalog.exercise.bodyweight-inverted-row': 'Kehonpainosoutu tangon alla',
+  'catalog.exercise.chest-supported-t-bar-row': 'T-tankosoutu rintatuella',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Askelkyykky taakse ilman painoja',
   'catalog.exercise.dumbbell-reverse-lunge': 'Taakseaskelkyykky käsipainoilla',

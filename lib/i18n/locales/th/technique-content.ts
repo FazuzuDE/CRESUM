@@ -780,6 +780,14 @@ export default {
     'รักษาศีรษะ ลำตัว และขาให้อยู่ในแนวเดียวกัน โดยไม่ขยับส้นเท้า',
   'guide.bodyweight-inverted-row.mistakes.0':
     'อย่าเหวี่ยงตัว ปล่อยสะโพกตก หรือยื่นคางไปข้างหน้า',
+  'guide.chest-supported-t-bar-row.scope': 'ทีบาร์โรว์แบบมีที่รองอก',
+  'guide.chest-supported-t-bar-row.setup.0':
+    'วางเท้าทั้งสองบนแผ่นเหยียบ พิงอกกับเบาะรองและจับด้ามทั้งสองข้าง',
+  'guide.chest-supported-t-bar-row.movement.0':
+    'ดึงด้ามเข้าหาลำตัวโดยพาข้อศอกไปด้านหลัง แล้วลดคานจนแขนเหยียดตรง',
+  'guide.chest-supported-t-bar-row.checks.0':
+    'ให้เท้าอยู่บนแผ่นเหยียบและอกแนบเบาะตลอดการเคลื่อนไหว',
+  'guide.chest-supported-t-bar-row.mistakes.0': 'อย่ากระชากคานหรือยักไหล่',
   'guide.bodyweight-reverse-lunge.scope': 'รีเวิร์สลันจ์ด้วยน้ำหนักตัว',
   'guide.bodyweight-reverse-lunge.setup.0':
     'ยืนให้เท้าห่างกันเท่าความกว้างสะโพกและปล่อยแขนข้างลำตัว',

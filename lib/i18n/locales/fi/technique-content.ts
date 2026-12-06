@@ -971,6 +971,15 @@ export default {
     'Pidä pää, vartalo ja jalat samassa linjassa ja kantapäät paikoillaan.',
   'guide.bodyweight-inverted-row.mistakes.0':
     'Älä heijaa, päästä lantiota notkahtamaan tai työnnä leukaa eteen.',
+  'guide.chest-supported-t-bar-row.scope': 'T-tankosoutu rintatuella',
+  'guide.chest-supported-t-bar-row.setup.0':
+    'Aseta molemmat jalat jalkalevyille, tue rinta pehmusteeseen ja tartu molempiin kahvoihin.',
+  'guide.chest-supported-t-bar-row.movement.0':
+    'Vedä kahvat kohti vartaloa ja kyynärpäät taakse. Laske vipu, kunnes kädet ovat suorina.',
+  'guide.chest-supported-t-bar-row.checks.0':
+    'Pidä jalat levyillä ja rinta pehmustetta vasten.',
+  'guide.chest-supported-t-bar-row.mistakes.0':
+    'Älä nykäise vipua tai nosta hartioita.',
   'guide.bodyweight-reverse-lunge.scope': 'Askelkyykky taakse ilman painoja',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Seiso jalat lantion leveydellä ja kädet sivuilla.',

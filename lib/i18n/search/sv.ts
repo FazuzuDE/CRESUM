@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'chest-supported-t-bar-row': [
+      'bröststödd t-bar-rodd',
+      'lutande t-stångsrodd med bröststöd',
+    ],
     'bodyweight-inverted-row': [
       'inverterad rodd',
       'australiska chins',
@@ -452,6 +456,11 @@ export default {
     ],
   },
   equipment: {
+    'chest-supported-t-bar-row-machine': [
+      'T-stångsrodd med bröststöd',
+      'bröststödd t-bar-rodd',
+      'lutande t-stångsrodd med bröststöd',
+    ],
     'selectorized-preacher-machine': [
       'bicepsmaskin med armstöd',
       'preacher curl-maskin',

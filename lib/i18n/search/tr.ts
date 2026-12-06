@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'chest-supported-t-bar-row': [
+      'göğüs destekli T bar çekiş',
+      'göğüs dayamalı T bar row',
+    ],
     'bodyweight-inverted-row': [
       'australian pull-up',
       'ters kürek çekiş',
@@ -334,6 +338,11 @@ export default {
     'lying-barbell-triceps-extension': ['alna triceps', 'yatarak French press'],
   },
   equipment: {
+    'chest-supported-t-bar-row-machine': [
+      'Göğüs destekli T-bar row',
+      'göğüs destekli T bar çekiş',
+      'göğüs dayamalı T bar row',
+    ],
     'selectorized-preacher-machine': [
       'preacher curl makinesi',
       'Scott biceps makinesi',

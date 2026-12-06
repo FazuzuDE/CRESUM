@@ -5,6 +5,8 @@ export default {
   'catalog.exercise.dead-bug': 'Dead bug in ruglig',
   'catalog.exercise.bird-dog': 'Bird dog op handen en knieën',
   'catalog.exercise.selectorized-preacher-curl': 'Preacher curl op de machine',
+  'catalog.equipment.chest-supported-t-bar-row-machine':
+    'T-bar-roeimachine met borststeun',
   'catalog.equipment.selectorized-preacher-machine': 'Scottcurlmachine',
   'catalog.exercise.standing-ski-erg': 'Staande SkiErg',
   'catalog.equipment.ski-erg-machine': 'ski-ergometer',
@@ -123,6 +125,7 @@ export default {
   'catalog.exercise.kettlebell-goblet-squat': 'Goblet squat met kettlebell',
   'catalog.exercise.bodyweight-inverted-row':
     'Omgekeerd roeien met lichaamsgewicht',
+  'catalog.exercise.chest-supported-t-bar-row': 'T-bar row met borststeun',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Achterwaartse uitvalspas zonder gewicht',
   'catalog.exercise.dumbbell-reverse-lunge':

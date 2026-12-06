@@ -972,6 +972,15 @@ export default {
     'Hold hoved, overkrop og ben på linje, og lad hælene blive på stedet.',
   'guide.bodyweight-inverted-row.mistakes.0':
     'Undgå at gynge, lade hoften synke eller skyde hagen frem.',
+  'guide.chest-supported-t-bar-row.scope': 'T-bar-roning med bryststøtte',
+  'guide.chest-supported-t-bar-row.setup.0':
+    'Placér begge fødder på fodpladerne, støt brystet mod puden, og tag fat i begge håndtag.',
+  'guide.chest-supported-t-bar-row.movement.0':
+    'Træk håndtagene mod overkroppen, og før albuerne bagud. Sænk vægtarmen, til armene er strakte.',
+  'guide.chest-supported-t-bar-row.checks.0':
+    'Hold fødderne på pladerne og brystet mod puden.',
+  'guide.chest-supported-t-bar-row.mistakes.0':
+    'Undgå ryk, og løft ikke skuldrene.',
   'guide.bodyweight-reverse-lunge.scope': 'Baglæns udfald uden vægt',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stå med fødderne i hoftebredde og armene ned langs siden.',

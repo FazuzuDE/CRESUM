@@ -844,6 +844,15 @@ export default {
     'أبقِ الرأس والجذع والساقين على خط واحد والكعبين ثابتين.',
   'guide.bodyweight-inverted-row.mistakes.0':
     'لا تتأرجح ولا تدع الحوض يهبط ولا تمد ذقنك إلى الأمام.',
+  'guide.chest-supported-t-bar-row.scope': 'تجديف تي بار مع دعم الصدر',
+  'guide.chest-supported-t-bar-row.setup.0':
+    'ضع قدميك على الدواستين وأسنِد صدرك إلى الوسادة وأمسك المقبضين.',
+  'guide.chest-supported-t-bar-row.movement.0':
+    'اسحب المقبضين نحو جذعك ووجّه المرفقين إلى الخلف. اخفض الذراع المتحركة حتى تستقيم ذراعاك.',
+  'guide.chest-supported-t-bar-row.checks.0':
+    'أبقِ قدميك على الدواستين وصدرك ملاصقاً للوسادة.',
+  'guide.chest-supported-t-bar-row.mistakes.0':
+    'لا تسحب الذراع بحركة مفاجئة ولا ترفع كتفيك.',
   'guide.bodyweight-reverse-lunge.scope': 'اندفاع خلفي بوزن الجسم',
   'guide.bodyweight-reverse-lunge.setup.0':
     'قف والقدمان بعرض الوركين والذراعان إلى جانبي الجسم.',

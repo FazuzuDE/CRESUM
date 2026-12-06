@@ -5,6 +5,8 @@ export default {
   'catalog.exercise.bird-dog': 'Птица-собака',
   'catalog.exercise.selectorized-preacher-curl':
     'Сгибание рук на скамье Скотта в тренажёре',
+  'catalog.equipment.chest-supported-t-bar-row-machine':
+    'Тренажёр для тяги Т-грифа с упором грудью',
   'catalog.equipment.selectorized-preacher-machine': 'Тренажёр Скотта',
   'catalog.exercise.standing-ski-erg': 'Лыжный тренажёр SkiErg стоя',
   'catalog.equipment.ski-erg-machine': 'лыжный тренажер',
@@ -126,6 +128,7 @@ export default {
   'catalog.exercise.goblet-squat': 'Гоблет-приседания',
   'catalog.exercise.bodyweight-inverted-row':
     'Австралийские подтягивания прямым хватом',
+  'catalog.exercise.chest-supported-t-bar-row': 'Тяга Т-грифа с упором грудью',
   'catalog.exercise.bodyweight-reverse-lunge': 'Выпады назад без веса',
   'catalog.exercise.dumbbell-reverse-lunge': 'Обратные выпады с гантелями',
   'catalog.exercise.bulgarian-split-squat': 'Болгарские сплит-приседания',
