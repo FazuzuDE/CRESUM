@@ -114,6 +114,12 @@ export function LocalizedModal({
 export function DirectionalIcon(props: ComponentProps<typeof NativeIonicons>) {
   const direction = useLayoutDirection();
   return (
-    <NativeIonicons {...props} name={logicalIcon(props.name, direction)} />
+    <NativeIonicons
+      {...props}
+      name={logicalIcon(props.name, direction)}
+      aria-hidden={
+        props['aria-hidden'] ?? (props.accessible === false ? true : undefined)
+      }
+    />
   );
 }

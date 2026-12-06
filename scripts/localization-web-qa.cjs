@@ -141,11 +141,15 @@ function assertQaMatrix(expected, results) {
 
 function completedExercises(exercises) {
   const saved = structuredClone(exercises);
-  for (const exercise of saved)
+  for (const exercise of saved) {
+    delete exercise.originalPrescription;
+    delete exercise.plannedRestSeconds;
+    delete exercise.restOverrideSeconds;
     for (const set of exercise.sets) {
       delete set.plannedWeight;
       delete set.plannedReps;
     }
+  }
   return saved;
 }
 
@@ -1549,10 +1553,10 @@ async function main() {
           const expectedSet = text('history.set', {
             index: 1,
             weight: formatEntryNumber(locale, String(manualWeight)),
-            reps: String(manualReps),
-            entered: true,
+            weightUnit: text('progress.kg'),
+            reps: formatEntryNumber(locale, String(manualReps)),
           });
-          await page.getByText(expectedSet, { exact: true }).waitFor();
+          await page.getByText(contains(expectedSet)).waitFor();
           await capture('history-detail');
           if (offlineWorkout) {
             assert.equal(await page.evaluate(() => navigator.onLine), false);
@@ -1572,7 +1576,7 @@ async function main() {
             .click();
           await openHistory.click();
           await button('history.back').waitFor();
-          await page.getByText(expectedSet, { exact: true }).waitFor();
+          await page.getByText(contains(expectedSet)).waitFor();
           assert.deepEqual(
             await state(),
             finished,
@@ -1782,6 +1786,20 @@ async function main() {
               const active = (await state()).activeWorkout;
               const logged = active.exercises[index].sets[setIndex];
               assert.equal(typeof logged.completedAt, 'number');
+              if (completedSets < plannedSetCount) {
+                const expectedRest =
+                  exercise.restOverrideSeconds ??
+                  plannedSession.restOverrideSeconds ??
+                  exercise.plannedRestSeconds ??
+                  exercise.target?.restMin ??
+                  plannedSession.baseRestSeconds ??
+                  plannedSession.restDurationSeconds;
+                assert.equal(
+                  active.restEndsAt,
+                  logged.completedAt + expectedRest * 1000,
+                );
+                set.plannedRestAfterSeconds = expectedRest;
+              }
               Object.assign(set, {
                 weight: String(weight),
                 reps: '10',
@@ -1845,15 +1863,26 @@ async function main() {
           );
           assert.deepEqual(plannedFinished.templates, discarded.templates);
           await button('common.done').click();
-          const formatInteger = (value) =>
-            numberLocale(value).replace(/\s/g, ' ');
+          const mass = (kg) => ({
+            value:
+              kg >= 1000
+                ? formatNumber(locale, kg / 1000, {
+                    minimumFractionDigits: 3,
+                    maximumFractionDigits: 3,
+                  })
+                : numberLocale(kg),
+            weightUnit:
+              kg >= 1000
+                ? text('home.tonnes', { value: '' })
+                    .replace(/[\u2068\u2069]/g, '')
+                    .trim()
+                : text('progress.kg'),
+          });
+          const combinedMass = mass(workoutVolumeKg + manualVolumeKg);
           await page
-            .getByText(
-              `${formatInteger(workoutVolumeKg + manualVolumeKg)} ${text('progress.kg')}`,
-              {
-                exact: false,
-              },
-            )
+            .getByText(`${combinedMass.value} ${combinedMass.weightUnit}`, {
+              exact: false,
+            })
             .first()
             .waitFor();
           await capture('program-progress-total');
@@ -1865,12 +1894,9 @@ async function main() {
             .click();
           await button('volume.close').waitFor();
           await page
-            .getByText(
-              text('progress.valueKg', {
-                value: formatInteger(workoutVolumeKg),
-              }),
-              { exact: true },
-            )
+            .getByText(text('progress.valueKg', mass(workoutVolumeKg)), {
+              exact: true,
+            })
             .waitFor();
           await capture('program-workout-volume');
           await button('volume.close').click();
@@ -1881,12 +1907,14 @@ async function main() {
           await button('history.back').waitFor();
           await page
             .getByText(
-              text('history.set', {
-                index: 1,
-                weight: formatEntryNumber(locale, '12.5'),
-                reps: '10',
-              }),
-              { exact: true },
+              contains(
+                text('history.set', {
+                  index: 1,
+                  weight: formatEntryNumber(locale, '12.5'),
+                  weightUnit: text('progress.kg'),
+                  reps: formatEntryNumber(locale, '10'),
+                }),
+              ),
             )
             .first()
             .waitFor();
@@ -1897,13 +1925,15 @@ async function main() {
           )
             await page
               .getByText(
-                text('history.bilateralSet', {
-                  index: 1,
-                  weight: formatEntryNumber(locale, '12.5'),
-                  reps: '10',
-                  other: '10',
-                }),
-                { exact: true },
+                contains(
+                  text('history.bilateralSet', {
+                    index: 1,
+                    weight: formatEntryNumber(locale, '12.5'),
+                    weightUnit: text('progress.kg'),
+                    reps: formatEntryNumber(locale, '10'),
+                    other: formatEntryNumber(locale, '10'),
+                  }),
+                ),
               )
               .waitFor();
           await capture('program-completed-history');
@@ -1914,7 +1944,7 @@ async function main() {
           const firstSlot = page.getByRole('radio').nth(0);
           await firstSlot.waitFor();
           assert.ok(
-            (await firstSlot.innerText()).includes('✓'),
+            (await firstSlot.innerText()).includes(text('plan.completed')),
             'Finished program slot is marked completed',
           );
           await firstSlot.click();
@@ -1980,7 +2010,9 @@ async function main() {
           );
           await button('onboarding.weeklySchedule').click();
           assert.ok(
-            (await page.getByRole('radio').nth(0).innerText()).includes('✓'),
+            (await page.getByRole('radio').nth(0).innerText()).includes(
+              text('plan.completed'),
+            ),
           );
           assert.deepEqual(
             (await readProgramState()).program,
