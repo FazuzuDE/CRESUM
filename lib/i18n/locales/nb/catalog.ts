@@ -116,6 +116,8 @@ export default {
   'catalog.exercise.bodyweight-floor-crunch': 'Crunch på gulvet',
   'catalog.exercise.bent-over-resistance-band-row':
     'Fremoverbøyd roing med strikk',
+  'catalog.exercise.bodyweight-standing-calf-raise':
+    'Stående tåhev uten vekter',
   'catalog.exercise.bodyweight-reverse-lunge': 'Bakoverutfall uten vekter',
   'catalog.exercise.dumbbell-reverse-lunge': 'Utfall bakover med manualer',
   'catalog.exercise.bulgarian-split-squat': 'Bulgarsk splittknebøy',

@@ -131,6 +131,8 @@ export default {
   'catalog.exercise.bodyweight-floor-crunch': 'Zkracovačky na zemi',
   'catalog.exercise.bent-over-resistance-band-row':
     'Přítahy odporové gumy v předklonu',
+  'catalog.exercise.bodyweight-standing-calf-raise':
+    'Výpony ve stoji bez závaží',
   'catalog.exercise.bodyweight-reverse-lunge': 'Výpad vzad bez závaží',
   'catalog.exercise.dumbbell-reverse-lunge': 'Výpady vzad s jednoručkami',
   'catalog.exercise.bulgarian-split-squat': 'Bulharský dřep',

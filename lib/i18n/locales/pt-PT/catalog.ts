@@ -131,6 +131,8 @@ export default {
   'catalog.exercise.bodyweight-floor-crunch': 'Crunch abdominal no chão',
   'catalog.exercise.bent-over-resistance-band-row':
     'Remada inclinada com elástico',
+  'catalog.exercise.bodyweight-standing-calf-raise':
+    'Elevação de gémeos em pé sem peso',
   'catalog.exercise.bodyweight-reverse-lunge': 'Afundo atrás sem peso',
   'catalog.exercise.dumbbell-reverse-lunge': 'Afundo atrás com halteres',
   'catalog.exercise.bulgarian-split-squat': 'Agachamento búlgaro',

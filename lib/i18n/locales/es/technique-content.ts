@@ -988,6 +988,16 @@ export default {
     'Comprueba que la banda no tenga desgarros, sujétala bajo la parte media de las dos plantas y mantén el tronco quieto.',
   'guide.bent-over-resistance-band-row.mistakes.0':
     'No tires a sacudidas, no encojas los hombros y no endereces el cuerpo al tirar.',
+  'guide.bodyweight-standing-calf-raise.scope':
+    'Elevaciones de talones de pie sin peso',
+  'guide.bodyweight-standing-calf-raise.setup.0':
+    'Ponte erguido con el antepié de ambos pies sobre el borde antideslizante de un escalón bajo y estable. Deja los talones libres y las rodillas casi rectas.',
+  'guide.bodyweight-standing-calf-raise.movement.0':
+    'Eleva ambos talones de forma suave y bájalos despacio dentro de un recorrido cómodo.',
+  'guide.bodyweight-standing-calf-raise.checks.0':
+    'Reparte la presión entre ambos antepiés. Sujétate ligeramente a un apoyo firme si necesitas equilibrio.',
+  'guide.bodyweight-standing-calf-raise.mistakes.0':
+    'No rebotes, no cargues el borde exterior de los pies y no te impulses con las rodillas.',
   'guide.bodyweight-reverse-lunge.scope': 'Zancada hacia atrás sin peso',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Ponte de pie con los pies a la anchura de las caderas y los brazos a los lados.',

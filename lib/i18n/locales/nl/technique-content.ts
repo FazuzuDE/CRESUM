@@ -1023,6 +1023,16 @@ export default {
     'Controleer de band op scheurtjes, klem hem onder het midden van beide voetzolen en houd je romp stil.',
   'guide.bent-over-resistance-band-row.mistakes.0':
     'Trek niet met een ruk, haal je schouders niet op en kom niet rechtop tijdens het trekken.',
+  'guide.bodyweight-standing-calf-raise.scope':
+    'Staande kuitheffing zonder gewicht',
+  'guide.bodyweight-standing-calf-raise.setup.0':
+    'Sta rechtop met de bal van beide voeten op de stroeve rand van een lage, stabiele opstap. Laat je hielen vrij en houd je knieën bijna gestrekt.',
+  'guide.bodyweight-standing-calf-raise.movement.0':
+    'Til beide hielen rustig op en laat ze langzaam zakken binnen een comfortabele bewegingsuitslag.',
+  'guide.bodyweight-standing-calf-raise.checks.0':
+    'Verdeel de druk gelijkmatig over beide voorvoeten. Houd je indien nodig licht vast aan een stevige steun voor je evenwicht.',
+  'guide.bodyweight-standing-calf-raise.mistakes.0':
+    'Veer niet, rol niet op de buitenranden van je voeten en zet niet af met je knieën.',
   'guide.bodyweight-reverse-lunge.scope':
     'Achterwaartse uitvalspas zonder gewicht',
   'guide.bodyweight-reverse-lunge.setup.0':

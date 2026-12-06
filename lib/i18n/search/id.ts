@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'bodyweight-standing-calf-raise': [
+      'calf raise berdiri dengan berat badan',
+      'jinjit tanpa beban',
+    ],
     'bent-over-resistance-band-row': [
       'row membungkuk dengan karet resistansi',
       'row dengan band di bawah kedua kaki',

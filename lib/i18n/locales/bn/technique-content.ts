@@ -890,6 +890,15 @@ export default {
     'ব্যান্ডে ছেঁড়া আছে কি না দেখুন। দুই পায়ের পাতার মাঝ বরাবর ব্যান্ড চেপে ধরুন এবং ধড় স্থির রাখুন।',
   'guide.bent-over-resistance-band-row.mistakes.0':
     'ঝাঁকুনি দিয়ে টানবেন না, কাঁধ তুলবেন না, টানার সময় সোজা হয়ে দাঁড়াবেন না।',
+  'guide.bodyweight-standing-calf-raise.scope': 'ওজন ছাড়া দাঁড়িয়ে কাফ রেইজ',
+  'guide.bodyweight-standing-calf-raise.setup.0':
+    'নিচু, মজবুত ধাপের পিছল নয় এমন কিনারায় দুই পায়ের সামনের অংশ রেখে সোজা হয়ে দাঁড়ান। গোড়ালি ঝুলিয়ে রাখুন এবং হাঁটু প্রায় সোজা রাখুন।',
+  'guide.bodyweight-standing-calf-raise.movement.0':
+    'দুই গোড়ালি মসৃণভাবে তুলুন, তারপর আরামদায়ক সীমার মধ্যে ধীরে নামান।',
+  'guide.bodyweight-standing-calf-raise.checks.0':
+    'দুই পায়ের সামনের অংশে সমান চাপ দিন। ভারসাম্যের জন্য প্রয়োজনে হালকা করে মজবুত কিছু ধরুন।',
+  'guide.bodyweight-standing-calf-raise.mistakes.0':
+    'লাফাবেন না, পায়ের বাইরের দিকে ভর সরাবেন না, হাঁটু দিয়ে ধাক্কা দেবেন না।',
   'guide.bodyweight-reverse-lunge.scope': 'বডিওয়েট রিভার্স লাঞ্জ',
   'guide.bodyweight-reverse-lunge.setup.0':
     'পা নিতম্বের সমান ফাঁক রেখে দাঁড়ান, হাত শরীরের পাশে রাখুন।',

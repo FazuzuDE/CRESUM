@@ -1285,6 +1285,21 @@ export default flattenTechniqueText({
       'Ziehe nicht ruckartig, ziehe die Schultern nicht hoch und richte dich beim Rudern nicht auf.',
     ],
   },
+  'bodyweight-standing-calf-raise': {
+    scope: 'Wadenheben im Stehen ohne Gewicht',
+    setup: [
+      'Stelle dich aufrecht mit beiden Fußballen auf die rutschfeste Kante einer niedrigen, stabilen Stufe. Die Fersen bleiben frei, die Knie fast gestreckt.',
+    ],
+    movement: [
+      'Hebe beide Fersen gleichmäßig an und senke sie langsam im angenehmen Bewegungsbereich.',
+    ],
+    checks: [
+      'Verteile den Druck gleichmäßig auf beide Vorfüße. Halte dich bei Bedarf leicht an einer festen Stütze fest.',
+    ],
+    mistakes: [
+      'Nicht wippen, nicht auf die Fußaußenkanten rollen und nicht aus den Knien abdrücken.',
+    ],
+  },
   'bodyweight-reverse-lunge': {
     scope: 'Rückwärts-Ausfallschritt ohne Gewicht',
     setup: ['Stehe hüftbreit, die Arme locker neben dem Körper.'],

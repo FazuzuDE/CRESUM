@@ -129,6 +129,8 @@ export default {
   'catalog.exercise.bodyweight-floor-crunch': 'Crunch op de vloer',
   'catalog.exercise.bent-over-resistance-band-row':
     'Voorovergebogen roeien met weerstandsband',
+  'catalog.exercise.bodyweight-standing-calf-raise':
+    'Staande kuitheffing zonder gewicht',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Achterwaartse uitvalspas zonder gewicht',
   'catalog.exercise.dumbbell-reverse-lunge':

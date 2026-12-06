@@ -125,6 +125,8 @@ export default {
   'catalog.exercise.bodyweight-floor-crunch': 'Crunches am Boden',
   'catalog.exercise.bent-over-resistance-band-row':
     'Vorgebeugtes Rudern mit Widerstandsband',
+  'catalog.exercise.bodyweight-standing-calf-raise':
+    'Wadenheben im Stehen ohne Gewicht',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Rückwärts-Ausfallschritt ohne Gewicht',
   'catalog.exercise.dumbbell-reverse-lunge':

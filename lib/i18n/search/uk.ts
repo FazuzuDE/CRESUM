@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-standing-calf-raise': [
+      'підйом на носки без ваги',
+      'підйоми на носки з власною вагою',
+    ],
     'bent-over-resistance-band-row': [
       'тяга еспандера в нахилі',
       'тяга резинки до поясу',

@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-standing-calf-raise': [
+      'elevações de calcanhares sem carga',
+      'gémeos em pé com peso corporal',
+    ],
     'bent-over-resistance-band-row': [
       'remada com banda elástica sob os pés',
       'remada curvada com elástico',

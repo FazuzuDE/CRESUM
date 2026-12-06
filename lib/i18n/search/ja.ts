@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'bodyweight-standing-calf-raise': [
+      '自重スタンディングカーフレイズ',
+      '重りなしのかかと上げ',
+    ],
     'bent-over-resistance-band-row': [
       'ゴムバンドベントオーバーロウ',
       'チューブ前傾ローイング',

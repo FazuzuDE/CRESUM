@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-standing-calf-raise': ['徒手站姿提踵', '站姿無負重提踵'],
     'bent-over-resistance-band-row': [
       '阻力帶俯身划船',
       '踩彈力帶划船',

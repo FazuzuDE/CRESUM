@@ -129,6 +129,8 @@ export default {
   'catalog.exercise.bodyweight-floor-crunch': 'Скручування лежачи на підлозі',
   'catalog.exercise.bent-over-resistance-band-row':
     'Тяга резинки до пояса в нахилі',
+  'catalog.exercise.bodyweight-standing-calf-raise':
+    'Підйоми на носки стоячи без ваги',
   'catalog.exercise.bodyweight-reverse-lunge': 'Випади назад без ваги',
   'catalog.exercise.dumbbell-reverse-lunge': 'Зворотні випади з гантелями',
   'catalog.exercise.bulgarian-split-squat': 'Болгарські спліт-присідання',

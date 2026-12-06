@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-standing-calf-raise': [
+      'výpony s vlastní vahou',
+      'výpon na špičky bez závaží',
+    ],
     'bent-over-resistance-band-row': [
       'veslování s gumou v předklonu',
       'přítahy expandéru v předklonu',

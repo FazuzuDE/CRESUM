@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-standing-calf-raise': [
+      'tåhävningar med kroppsvikt',
+      'stående tåhävningar utan vikter',
+    ],
     'bent-over-resistance-band-row': [
       'framåtböjd rodd med träningsband',
       'rodd med gummiband under fötterna',

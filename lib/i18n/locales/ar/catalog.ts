@@ -120,6 +120,8 @@ export default {
   'catalog.exercise.bodyweight-floor-crunch': 'تمرين الكرنش على الأرض',
   'catalog.exercise.bent-over-resistance-band-row':
     'تجديف منحني بشريط المقاومة',
+  'catalog.exercise.bodyweight-standing-calf-raise':
+    'رفع الكعبين واقفًا بوزن الجسم',
   'catalog.exercise.bodyweight-reverse-lunge': 'اندفاع خلفي بوزن الجسم',
   'catalog.exercise.dumbbell-reverse-lunge': 'اندفاع خلفي بالدمبل',
   'catalog.exercise.bulgarian-split-squat': 'قرفصاء بلغارية',

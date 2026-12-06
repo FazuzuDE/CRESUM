@@ -871,6 +871,15 @@ export default {
     'تأكد من خلو الشريط من التمزقات وثبّته تحت منتصف باطن كل قدم وأبقِ جذعك ثابتًا.',
   'guide.bent-over-resistance-band-row.mistakes.0':
     'لا تشدّ الشريط فجأة، ولا ترفع كتفيك أو تنتصب أثناء السحب.',
+  'guide.bodyweight-standing-calf-raise.scope': 'رفع الكعبين واقفًا بوزن الجسم',
+  'guide.bodyweight-standing-calf-raise.setup.0':
+    'قف مستقيمًا مع وضع مقدمة كل قدم على الحافة غير الزلقة لدرجة منخفضة وثابتة. اترك الكعبين خارج الحافة وأبقِ الركبتين شبه مستقيمتين.',
+  'guide.bodyweight-standing-calf-raise.movement.0':
+    'ارفع الكعبين بسلاسة ثم أنزلهما ببطء ضمن مدى مريح.',
+  'guide.bodyweight-standing-calf-raise.checks.0':
+    'وزّع الضغط بالتساوي على مقدمتي القدمين. أمسك بدعامة ثابتة برفق عند الحاجة إلى التوازن.',
+  'guide.bodyweight-standing-calf-raise.mistakes.0':
+    'لا ترتدّ أو تمل على الحواف الخارجية للقدمين أو تدفع بركبتيك.',
   'guide.bodyweight-reverse-lunge.scope': 'اندفاع خلفي بوزن الجسم',
   'guide.bodyweight-reverse-lunge.setup.0':
     'قف والقدمان بعرض الوركين والذراعان إلى جانبي الجسم.',

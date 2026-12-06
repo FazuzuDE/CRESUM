@@ -970,6 +970,16 @@ export default {
     'Verifique se o elástico não está rasgado, prenda-o sob o meio das duas plantas dos pés e mantenha o tronco parado.',
   'guide.bent-over-resistance-band-row.mistakes.0':
     'Não dê trancos, não encolha os ombros e não endireite o tronco ao puxar.',
+  'guide.bodyweight-standing-calf-raise.scope':
+    'Elevação de panturrilha em pé sem peso',
+  'guide.bodyweight-standing-calf-raise.setup.0':
+    'Fique em pé com a parte da frente dos dois pés na borda antiderrapante de um degrau baixo e estável. Deixe os calcanhares livres e os joelhos quase estendidos.',
+  'guide.bodyweight-standing-calf-raise.movement.0':
+    'Eleve os dois calcanhares sem trancos e depois desça devagar em uma amplitude confortável.',
+  'guide.bodyweight-standing-calf-raise.checks.0':
+    'Distribua a pressão entre as partes da frente dos dois pés. Se precisar de equilíbrio, segure-se de leve em um apoio firme.',
+  'guide.bodyweight-standing-calf-raise.mistakes.0':
+    'Não faça movimentos de mola, não tombe para as bordas externas dos pés e não use os joelhos para ganhar impulso.',
   'guide.bodyweight-reverse-lunge.scope': 'Afundo reverso sem peso',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Fique em pé com os pés na largura do quadril e os braços ao lado do corpo.',

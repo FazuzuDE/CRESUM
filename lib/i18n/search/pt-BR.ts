@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-standing-calf-raise': [
+      'elevações de panturrilha sem carga',
+      'panturrilha em pé com peso corporal',
+    ],
     'bent-over-resistance-band-row': [
       'remada com elástico em pé inclinado',
       'remada curvada com faixa elástica',

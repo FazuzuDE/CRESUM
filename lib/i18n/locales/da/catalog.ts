@@ -119,6 +119,8 @@ export default {
   'catalog.exercise.bodyweight-floor-crunch': 'Crunch på gulvet',
   'catalog.exercise.bent-over-resistance-band-row':
     'Foroverbøjet roning med elastik',
+  'catalog.exercise.bodyweight-standing-calf-raise':
+    'Stående tåhævning uden vægt',
   'catalog.exercise.bodyweight-reverse-lunge': 'Baglæns udfald uden vægt',
   'catalog.exercise.dumbbell-reverse-lunge': 'Baglæns udfald med håndvægte',
   'catalog.exercise.bulgarian-split-squat': 'Bulgarsk split squat',

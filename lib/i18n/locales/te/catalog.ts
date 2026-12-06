@@ -110,6 +110,7 @@ export default {
   'catalog.exercise.chest-supported-t-bar-row': 'ఛాతీ ఆధారంతో టీ-బార్ రో',
   'catalog.exercise.bodyweight-floor-crunch': 'నేలపై అబ్ క్రంచ్',
   'catalog.exercise.bent-over-resistance-band-row': 'రెసిస్టెన్స్ బ్యాండ్ బెంట్-ఓవర్ రో',
+  'catalog.exercise.bodyweight-standing-calf-raise': 'బరువు లేకుండా నిలబడి కాఫ్ రైజ్',
   'catalog.exercise.bodyweight-reverse-lunge': 'శరీర బరువుతో రివర్స్ లంజ్',
   'catalog.exercise.dumbbell-reverse-lunge': 'డంబెల్ రివర్స్ లంజ్',
   'catalog.exercise.bulgarian-split-squat': 'బల్గేరియన్ స్ప్లిట్ స్క్వాట్',

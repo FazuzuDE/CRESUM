@@ -1000,6 +1000,15 @@ export default {
     'Se etter rifter, klem strikken fast under midten av begge fotsålene og hold overkroppen i ro.',
   'guide.bent-over-resistance-band-row.mistakes.0':
     'Ikke rykk i strikken, trekk skuldrene opp eller rett deg opp mens du trekker.',
+  'guide.bodyweight-standing-calf-raise.scope': 'Stående tåhev uten vekter',
+  'guide.bodyweight-standing-calf-raise.setup.0':
+    'Stå oppreist med begge forføttene på den sklisikre kanten av et lavt, stabilt trinn. La hælene henge fritt, og hold knærne nesten strake.',
+  'guide.bodyweight-standing-calf-raise.movement.0':
+    'Løft begge hælene jevnt og senk dem rolig innenfor et behagelig bevegelsesutslag.',
+  'guide.bodyweight-standing-calf-raise.checks.0':
+    'Fordel trykket jevnt på begge forføttene. Hold lett i en fast støtte ved behov for balanse.',
+  'guide.bodyweight-standing-calf-raise.mistakes.0':
+    'Ikke sprett, rull ut på ytterkantene av føttene eller skyv fra med knærne.',
   'guide.bodyweight-reverse-lunge.scope': 'Bakoverutfall uten vekter',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stå med føttene i hoftebredde og armene langs siden.',

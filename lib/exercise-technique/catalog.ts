@@ -1343,6 +1343,23 @@ export const techniqueCatalog = {
     revision: 1,
     sources: ['st-georges-band-row'],
   },
+  'bodyweight-standing-calf-raise': {
+    scope: 'Bodyweight Standing Calf Raise',
+    setup: [
+      'Stand tall with the balls of both feet on the nonslip edge of a low, stable step. Keep your heels free and your knees almost straight.',
+    ],
+    movement: [
+      'Raise both heels smoothly, then lower slowly within a comfortable range.',
+    ],
+    checks: [
+      'Keep pressure even across both forefeet. Lightly hold a stable support if needed for balance.',
+    ],
+    mistakes: [
+      'Do not bounce, roll onto the outer edges of your feet, or push off with your knees.',
+    ],
+    revision: 1,
+    sources: ['crisis-step-calf-raise'],
+  },
   'bodyweight-reverse-lunge': {
     revision: 1,
     scope: 'Bodyweight Reverse Lunge',

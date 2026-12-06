@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'bodyweight-standing-calf-raise': [
+      'बॉडीवेट स्टँडिंग काफ रेझ',
+      'वजनाशिवाय टाचा उचलणे',
+    ],
     'bent-over-resistance-band-row': ['बँडसह बेंट ओव्हर रो', 'पायाखाली बँड ठेवून रो'],
     'bodyweight-floor-crunch': ['जमिनीवर क्रंच', 'वजनाशिवाय क्रंच'],
     'chest-supported-t-bar-row': [

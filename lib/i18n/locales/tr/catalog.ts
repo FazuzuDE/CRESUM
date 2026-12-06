@@ -118,6 +118,8 @@ export default {
   'catalog.exercise.bodyweight-floor-crunch': 'Yerde crunch',
   'catalog.exercise.bent-over-resistance-band-row':
     'Direnç bandıyla eğilerek row',
+  'catalog.exercise.bodyweight-standing-calf-raise':
+    'Ağırlıksız ayakta baldır kaldırışı',
   'catalog.exercise.bodyweight-reverse-lunge': 'Vücut ağırlığıyla geriye hamle',
   'catalog.exercise.dumbbell-reverse-lunge': 'Dambılla geri hamle',
   'catalog.exercise.bulgarian-split-squat': 'Bulgar squat',

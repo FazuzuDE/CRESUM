@@ -585,6 +585,12 @@ export const techniqueSources = {
     url: 'https://www.stgeorges.nhs.uk/wp-content/uploads/2020/05/ESCAPE-Back-exercise-booklet.pdf#page=6',
     checkedOn: '2026-12-06',
   },
+  'crisis-step-calf-raise': {
+    publisher: 'Crisis',
+    title: 'Exercises to do at home: Calf Raise',
+    url: 'https://www.crisis.org.uk/media/242164/exercises-to-do-at-home-4.pdf#page=9',
+    checkedOn: '2026-12-06',
+  },
   'hss-posterior': {
     publisher: 'Hospital for Special Surgery',
     title: 'Posterior chain: dumbbell RDL, floor bridge and reverse lunge',

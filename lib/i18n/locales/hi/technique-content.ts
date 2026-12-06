@@ -863,6 +863,15 @@ export default {
     'देखें कि बैंड कहीं से फटा न हो। उसे दोनों तलवों के बीच वाले हिस्से से दबाएँ और धड़ स्थिर रखें।',
   'guide.bent-over-resistance-band-row.mistakes.0':
     'बैंड को झटका न दें, कंधे न उचकाएँ और खींचते समय सीधे खड़े न हों।',
+  'guide.bodyweight-standing-calf-raise.scope': 'बिना वजन खड़े होकर काफ़ रेज़',
+  'guide.bodyweight-standing-calf-raise.setup.0':
+    'दोनों पैरों के अगले हिस्से को एक नीची, स्थिर और फिसलन-रहित सीढ़ी के किनारे रखकर सीधे खड़े हों। एड़ियाँ हवा में और घुटने लगभग सीधे रखें।',
+  'guide.bodyweight-standing-calf-raise.movement.0':
+    'दोनों एड़ियाँ सहज गति से ऊपर उठाएँ, फिर आरामदायक सीमा में धीरे-धीरे नीचे लाएँ।',
+  'guide.bodyweight-standing-calf-raise.checks.0':
+    'दोनों पैरों के अगले हिस्सों पर बराबर दबाव रखें। संतुलन के लिए ज़रूरत पड़ने पर किसी मज़बूत सहारे को हल्के से पकड़ें।',
+  'guide.bodyweight-standing-calf-raise.mistakes.0':
+    'उछलें नहीं, पैरों के बाहरी किनारों पर भार न डालें और घुटनों से धक्का न दें।',
   'guide.bodyweight-reverse-lunge.scope': 'बॉडीवेट रिवर्स लंज',
   'guide.bodyweight-reverse-lunge.setup.0':
     'पैरों को कूल्हों की चौड़ाई पर रखें और हाथ बगल में छोड़कर खड़े हों।',

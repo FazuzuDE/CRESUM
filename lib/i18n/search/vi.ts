@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'bodyweight-standing-calf-raise': [
+      'đứng nâng gót với trọng lượng cơ thể',
+      'nhón gót đứng không tạ',
+    ],
     'bent-over-resistance-band-row': [
       'kéo dây về eo khi cúi người',
       'bent-over row với dây kháng lực',

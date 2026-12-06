@@ -998,6 +998,16 @@ export default {
     'Tarkista, ettei nauhassa ole repeämiä. Kiinnitä se molempien jalkapohjien keskiosan alle ja pidä ylävartalo paikallaan.',
   'guide.bent-over-resistance-band-row.mistakes.0':
     'Älä nykäise nauhaa, kohauta hartioita tai suorista vartaloa vedon aikana.',
+  'guide.bodyweight-standing-calf-raise.scope':
+    'Seisten pohjenousu ilman painoja',
+  'guide.bodyweight-standing-calf-raise.setup.0':
+    'Seiso ryhdikkäästi molemmat päkiät matalan tukevan askelman pitävällä reunalla. Jätä kantapäät vapaiksi ja pidä polvet lähes suorina.',
+  'guide.bodyweight-standing-calf-raise.movement.0':
+    'Nosta molemmat kantapäät tasaisesti ja laske ne sitten hitaasti mukavalla liikeradalla.',
+  'guide.bodyweight-standing-calf-raise.checks.0':
+    'Jaa paine tasaisesti molemmille päkiöille. Ota tarvittaessa kevyesti tukea vakaasta tuesta.',
+  'guide.bodyweight-standing-calf-raise.mistakes.0':
+    'Älä jousta, kallistu jalkaterien ulkosyrjille tai ponnista polvilla.',
   'guide.bodyweight-reverse-lunge.scope': 'Askelkyykky taakse ilman painoja',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Seiso jalat lantion leveydellä ja kädet sivuilla.',

@@ -5370,5 +5370,77 @@
     "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'st-georges-band-row'/ObjectLiteralExpression",
     "kind": "bibliography",
     "reason": "Original reference title or publisher."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 694,
+    "text": "Bodyweight Standing Calf Raise",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1346,
+    "text": "Bodyweight Standing Calf Raise",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'bodyweight-standing-calf-raise'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1346,
+    "text": "Stand tall with the balls of both feet on the nonslip edge of a low, stable step. Keep your heels free and your knees almost straight.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'bodyweight-standing-calf-raise'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1346,
+    "text": "Raise both heels smoothly, then lower slowly within a comfortable range.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'bodyweight-standing-calf-raise'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1346,
+    "text": "Keep pressure even across both forefeet. Lightly hold a stable support if needed for balance.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'bodyweight-standing-calf-raise'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1346,
+    "text": "Do not bounce, roll onto the outer edges of your feet, or push off with your knees.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'bodyweight-standing-calf-raise'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1346,
+    "text": "crisis-step-calf-raise",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'bodyweight-standing-calf-raise'",
+    "kind": "internal",
+    "reason": "Stable exercise, equipment, artwork or source identifier."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 589,
+    "text": "Crisis",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'crisis-step-calf-raise'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original reference title or publisher."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 590,
+    "text": "Exercises to do at home: Calf Raise",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'crisis-step-calf-raise'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original reference title or publisher."
   }
 ]

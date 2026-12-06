@@ -965,6 +965,15 @@ export default {
     'Zkontrolujte, že guma není natržená, přidržte ji pod středem obou chodidel a nehýbejte trupem.',
   'guide.bent-over-resistance-band-row.mistakes.0':
     'Netrhejte gumou, nezvedejte ramena a při přítahu se nenarovnávejte.',
+  'guide.bodyweight-standing-calf-raise.scope': 'Výpony ve stoji bez závaží',
+  'guide.bodyweight-standing-calf-raise.setup.0':
+    'Postavte se vzpřímeně přední částí obou chodidel na neklouzavý okraj nízkého pevného schodu. Paty nechte volné, kolena téměř propnutá.',
+  'guide.bodyweight-standing-calf-raise.movement.0':
+    'Plynule zvedněte obě paty a pak je pomalu spusťte v pohodlném rozsahu.',
+  'guide.bodyweight-standing-calf-raise.checks.0':
+    'Zatěžujte rovnoměrně přední části obou chodidel. Pro rovnováhu se podle potřeby lehce přidržte pevné opory.',
+  'guide.bodyweight-standing-calf-raise.mistakes.0':
+    'Nepružte, nepřeklápějte se na vnější hrany chodidel a neodrážejte se koleny.',
   'guide.bodyweight-reverse-lunge.scope': 'Výpad vzad bez závaží',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Postav se s chodidly na šířku boků a pažemi podél těla.',

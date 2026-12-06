@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-standing-calf-raise': [
+      'ยืนยกส้นเท้าไม่ใช้เวท',
+      'คาล์ฟเรสแบบไม่ใช้น้ำหนัก',
+    ],
     'bent-over-resistance-band-row': [
       'ก้มตัวดึงยางยืดเข้าหาเอว',
       'ยืนเหยียบยางยืดแล้วโรว์',

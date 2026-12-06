@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-standing-calf-raise': [
+      'calf raise senza pesi',
+      'sollevamento dei talloni a corpo libero',
+    ],
     'bent-over-resistance-band-row': [
       'rematore con elastico sotto i piedi',
       'rematore piegato con banda elastica',

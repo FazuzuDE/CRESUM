@@ -997,6 +997,16 @@ export default {
     'Sprawdź, czy guma nie jest naderwana. Przytrzymaj ją pod środkową częścią obu stóp i utrzymuj tułów nieruchomo.',
   'guide.bent-over-resistance-band-row.mistakes.0':
     'Nie szarp gumy, nie unoś barków i nie prostuj tułowia w trakcie przyciągania.',
+  'guide.bodyweight-standing-calf-raise.scope':
+    'Wspięcia na palce stojąc bez obciążenia',
+  'guide.bodyweight-standing-calf-raise.setup.0':
+    'Stań prosto, opierając przodostopie obu stóp na antypoślizgowej krawędzi niskiego, stabilnego stopnia. Pięty zostaw swobodne, a kolana prawie wyprostowane.',
+  'guide.bodyweight-standing-calf-raise.movement.0':
+    'Płynnie unieś obie pięty, a następnie opuść je powoli w komfortowym zakresie.',
+  'guide.bodyweight-standing-calf-raise.checks.0':
+    'Rozłóż nacisk równo na przodostopie obu stóp. W razie potrzeby lekko przytrzymaj się stabilnej podpory dla równowagi.',
+  'guide.bodyweight-standing-calf-raise.mistakes.0':
+    'Nie odbijaj się, nie przenoś ciężaru na zewnętrzne krawędzie stóp ani nie wybijaj się z kolan.',
   'guide.bodyweight-reverse-lunge.scope': 'Zakrok bez obciążenia',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stań ze stopami na szerokość bioder i ramionami wzdłuż tułowia.',

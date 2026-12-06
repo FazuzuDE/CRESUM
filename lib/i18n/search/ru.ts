@@ -3,6 +3,18 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-standing-calf-raise': [
+      'подъём на носки без веса',
+      'подъёмы на носки с собственным весом',
+      'подъёмы на икры без тренажёра',
+      'подъём на носки стоя без веса',
+      'подъёмы на носки без веса',
+      'подъемы на носки без тренажера',
+      'подъём на носки с весом тела',
+      'поднимание на носки без веса',
+      'подъемы на носки без отягощения',
+      'икры стоя без веса',
+    ],
     'bent-over-resistance-band-row': [
       'тяга резинки к поясу',
       'тяга с резинкой в наклоне',

@@ -998,6 +998,16 @@ export default {
     'Controlla che l’elastico non sia lacerato, bloccalo sotto il centro di entrambe le piante e mantieni fermo il busto.',
   'guide.bent-over-resistance-band-row.mistakes.0':
     'Non dare strappi, non sollevare le spalle e non raddrizzarti durante la tirata.',
+  'guide.bodyweight-standing-calf-raise.scope':
+    'Sollevamenti sui polpacci in piedi a corpo libero',
+  'guide.bodyweight-standing-calf-raise.setup.0':
+    'Stai in piedi con entrambi gli avampiedi sul bordo antiscivolo di un gradino basso e stabile. Lascia liberi i talloni e mantieni le ginocchia quasi distese.',
+  'guide.bodyweight-standing-calf-raise.movement.0':
+    'Solleva entrambi i talloni senza scatti e poi abbassali lentamente entro un’ampiezza comoda.',
+  'guide.bodyweight-standing-calf-raise.checks.0':
+    'Distribuisci la pressione su entrambi gli avampiedi. Se serve, tieniti leggermente a un sostegno stabile per l’equilibrio.',
+  'guide.bodyweight-standing-calf-raise.mistakes.0':
+    'Non rimbalzare, non spostare il peso sul bordo esterno dei piedi e non darti slancio con le ginocchia.',
   'guide.bodyweight-reverse-lunge.scope': 'Affondo indietro a corpo libero',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stai in piedi con i piedi alla larghezza del bacino e le braccia lungo i fianchi.',

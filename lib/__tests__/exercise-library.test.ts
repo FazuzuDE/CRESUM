@@ -46,6 +46,7 @@ describe('canonical exercise metadata', () => {
               'bodyweight-squat',
               'bodyweight-glute-bridge',
               'bodyweight-reverse-lunge',
+              'bodyweight-standing-calf-raise',
               'bent-over-resistance-band-row',
               'bodyweight-floor-crunch',
               'chest-supported-t-bar-row',

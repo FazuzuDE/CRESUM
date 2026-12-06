@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-standing-calf-raise': [
+      'tåhævninger med kropsvægt',
+      'tåhævninger uden vægte',
+    ],
     'bent-over-resistance-band-row': [
       'foroverbøjet row med træningselastik',
       'roning med elastik under fødderne',

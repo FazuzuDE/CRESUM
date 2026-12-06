@@ -100,6 +100,7 @@ export default {
   'barbell-hip-thrust': 'barbell-hip-thrust',
   'cable-glute-kickback': 'cable-glute-kickback',
   'standing-calf-raise': 'standing-calf-raise',
+  'bodyweight-standing-calf-raise': 'bodyweight-standing-calf-raise',
   'seated-calf-raise': 'seated-calf-raise',
   'machine-hip-abduction': 'machine-hip-abduction',
   'machine-hip-adduction': 'machine-hip-adduction',
