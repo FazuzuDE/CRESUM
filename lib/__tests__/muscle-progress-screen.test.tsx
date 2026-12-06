@@ -98,6 +98,39 @@ it('opens muscle details, shows source sets and closes stale details on period c
   act(() => view.unmount());
 });
 
+it('limits the selected muscle detail to its own recorded regional roles', () => {
+  const saved = {
+    ...history[0],
+    exercises: [
+      { ...history[0].exercises[0], libraryId: 'machine-hip-abduction' },
+      {
+        ...history[0].exercises[0],
+        id: 'incline',
+        libraryId: 'incline-barbell-bench-press',
+      },
+    ],
+  };
+  let view!: ReturnType<typeof create>;
+  act(() => {
+    view = create(
+      <MuscleProgress history={[saved]} now={now} onOverview={() => {}} />,
+    );
+  });
+  const map = view.root.findByType(MuscleMap);
+  act(() => map.props.onSelect('glutes'));
+  expect(map.props.regional.primary).toContain('pectoralis-major-clavicular');
+  expect(view.root.findAllByType(MuscleMap)[1].props.regional).toEqual({
+    primary: ['gluteus-medius', 'gluteus-minimus'],
+    secondary: ['gluteus-maximus-upper'],
+  });
+  act(() => map.props.onSelect('chest'));
+  expect(view.root.findAllByType(MuscleMap)[1].props.regional).toEqual({
+    primary: ['pectoralis-major-clavicular'],
+    secondary: ['pectoralis-major-sternocostal'],
+  });
+  act(() => view.unmount());
+});
+
 it('keeps zero-history muscles selectable without inventing data', () => {
   let view!: ReturnType<typeof create>;
   act(() => {

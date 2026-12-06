@@ -157,7 +157,7 @@ history.exercises.forEach((e) =>
                   version: 1,
                   status: 'completed',
                   step: 'complete',
-                  answers: {},
+                  answers: { weightPreference: 'kg' },
                 }),
               );
               localStorage.setItem('fitflow_state_v1', JSON.stringify(state));
@@ -238,9 +238,7 @@ history.exercises.forEach((e) =>
           await capture('set-entry');
           await btn('entry.cancelLabel').click();
           await tab('nav.profile').click();
-          await page
-            .getByRole('button', { name: new RegExp(t('profile.workouts')) })
-            .click();
+          await btn('profile.myWorkouts').click();
           await btn('sharing.manage').click();
           await btn('templates.more', { name: template.name }).click();
           await btn('templates.edit').click();
@@ -313,7 +311,7 @@ history.exercises.forEach((e) =>
           });
           await tab('nav.profile').click();
           await page
-            .getByRole('button', { name: new RegExp(t('profile.library')) })
+            .getByRole('button', { name: new RegExp(t('library.title')) })
             .click();
           for (const exerciseId of [
             'bodyweight-step-up',

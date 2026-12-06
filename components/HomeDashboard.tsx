@@ -381,7 +381,12 @@ function TrainingWeekWidget({
               completed: t('home.completed', { count: day.completedCount }),
             })}
           >
-            <Text style={s.dayLabel}>
+            <Text
+              style={[s.dayLabel, diameter < 36 && s.compactDayLabel]}
+              numberOfLines={1}
+              adjustsFontSizeToFit
+              minimumFontScale={0.8}
+            >
               {formatDate(locale, day.timestamp, { weekday: 'short' })}
             </Text>
             <View
@@ -1460,7 +1465,13 @@ const useStyles = createThemedStyles((colors) => ({
     justifyContent: 'flex-end',
     gap: spacing.sm,
   },
-  dayLabel: { ...typography.caption, color: colors.textSecondary },
+  dayLabel: {
+    ...typography.caption,
+    color: colors.textSecondary,
+    maxWidth: '100%',
+    textAlign: 'center',
+  },
+  compactDayLabel: { fontSize: 11 },
   dayMarker: {
     borderRadius: radius.pill,
     backgroundColor: colors.surface,

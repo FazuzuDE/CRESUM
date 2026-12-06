@@ -177,6 +177,47 @@ it('opens the chest parent from an accepted region and preserves role precedence
   act(() => view.unmount());
 });
 
+it('selects only the recorded regions unless a group-level set is also present', () => {
+  const exercise = findExercise('standing-cable-wood-chop-high-to-low')!;
+  const onSelect = jest.fn();
+  let view!: ReturnType<typeof create>;
+  act(() => {
+    view = create(
+      <MuscleMap
+        muscles={neutral}
+        regional={exercise.regionalMuscles}
+        selected="abs"
+        onSelect={onSelect}
+      />,
+    );
+  });
+  const highlight = () =>
+    view.root.findByProps({
+      testID: 'anatomical-region-external-oblique-left',
+    });
+  const absGroup = () =>
+    view.root.findByProps({
+      testID: 'anatomical-group-front-abs',
+    });
+  expect(highlight().props.fill).toBe(colors.musclePrimaryShade);
+  expect(absGroup().props.opacity).toBe(1);
+  act(() => highlight().props.onPress());
+  expect(onSelect).toHaveBeenCalledWith('abs');
+  act(() => {
+    view.update(
+      <MuscleMap
+        muscles={neutral.map((row) =>
+          row.id === 'abs' ? { ...row, primary: 1 } : row,
+        )}
+        regional={exercise.regionalMuscles}
+        selected="abs"
+      />,
+    );
+  });
+  expect(absGroup().props.opacity).toBe(muscleMapPresentation.selectedOpacity);
+  act(() => view.unmount());
+});
+
 it('retains secondary role, paints the selected shoulder regions, and scopes mask IDs per map instance', () => {
   const muscles = neutral.map((m) => ({ ...m, secondary: 1 }));
   let view!: ReturnType<typeof create>;
