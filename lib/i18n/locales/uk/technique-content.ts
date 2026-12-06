@@ -1003,6 +1003,15 @@ export default {
     'Поперек, таз і стопи залишаються на підлозі. Тримайте шию розслабленою.',
   'guide.bodyweight-floor-crunch.mistakes.0':
     'Не тягніть голову руками й не піднімайтеся до положення сидячи.',
+  'guide.bent-over-resistance-band-row.scope': 'Тяга резинки до пояса в нахилі',
+  'guide.bent-over-resistance-band-row.setup.0':
+    'Станьте обома стопами на довгу гумку-петлю. Злегка зігніть коліна, відведіть таз назад і опустіть руки, щоб гумка трохи натягнулася.',
+  'guide.bent-over-resistance-band-row.movement.0':
+    'Ведіть лікті назад, підтягуючи кисті до пояса. Потім повільно випряміть руки.',
+  'guide.bent-over-resistance-band-row.checks.0':
+    'Перевірте, чи немає надривів. Притисніть гумку серединою обох підошов і тримайте тулуб нерухомо.',
+  'guide.bent-over-resistance-band-row.mistakes.0':
+    'Не смикайте гумку, не піднімайте плечі й не випрямляйте тулуб під час тяги.',
   'guide.bodyweight-reverse-lunge.scope': 'Випади назад без ваги',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Станьте прямо, стопи на ширині таза, руки вздовж тулуба.',

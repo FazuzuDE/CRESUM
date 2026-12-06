@@ -895,6 +895,15 @@ export default {
     'Giữ thắt lưng, xương chậu và bàn chân trên sàn. Thả lỏng cổ.',
   'guide.bodyweight-floor-crunch.mistakes.0':
     'Không dùng tay kéo đầu hoặc gập người đến tư thế ngồi.',
+  'guide.bent-over-resistance-band-row.scope': 'Kéo dây kháng lực cúi người',
+  'guide.bent-over-resistance-band-row.setup.0':
+    'Đứng giẫm cả hai chân lên dây kháng lực dạng vòng dài. Hơi gập gối, đẩy hông ra sau và thả tay xuống sao cho dây căng nhẹ.',
+  'guide.bent-over-resistance-band-row.movement.0':
+    'Đưa khuỷu tay về sau để kéo bàn tay về eo. Sau đó từ từ duỗi tay trở lại.',
+  'guide.bent-over-resistance-band-row.checks.0':
+    'Kiểm tra dây không bị rách, giữ dây dưới giữa lòng cả hai bàn chân và giữ thân người cố định.',
+  'guide.bent-over-resistance-band-row.mistakes.0':
+    'Không giật dây, nhún vai hoặc đứng thẳng lên khi kéo.',
   'guide.bodyweight-reverse-lunge.scope': 'Chùng chân lùi không tạ',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Đứng hai chân rộng bằng hông, hai tay thả dọc thân người.',

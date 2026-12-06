@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bent-over-resistance-band-row': [
+      '阻力帶俯身划船',
+      '踩彈力帶划船',
+      '站姿彈力帶俯身划船',
+    ],
     'bodyweight-floor-crunch': ['地面捲腹', '徒手捲腹', '無負重捲腹'],
     'chest-supported-t-bar-row': [
       '胸部支撐T槓划船',

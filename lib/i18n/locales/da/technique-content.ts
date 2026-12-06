@@ -990,6 +990,16 @@ export default {
     'Hold lænd, bækken og fødder i gulvet, og slap af i nakken.',
   'guide.bodyweight-floor-crunch.mistakes.0':
     'Træk ikke i hovedet, og sæt dig ikke helt op.',
+  'guide.bent-over-resistance-band-row.scope':
+    'Foroverbøjet roning med elastik',
+  'guide.bent-over-resistance-band-row.setup.0':
+    'Stå med begge fødder på en lang træningselastik med løkke. Bøj knæene let, skub hoften bagud, og lad armene hænge med let spænding i elastikken.',
+  'guide.bent-over-resistance-band-row.movement.0':
+    'Før albuerne bagud, og træk hænderne mod taljen. Stræk derefter armene langsomt igen.',
+  'guide.bent-over-resistance-band-row.checks.0':
+    'Se efter revner i elastikken, klem den fast under midten af begge fødder, og hold overkroppen stille.',
+  'guide.bent-over-resistance-band-row.mistakes.0':
+    'Træk ikke i ryk, løft ikke skuldrene, og ret dig ikke op under trækket.',
   'guide.bodyweight-reverse-lunge.scope': 'Baglæns udfald uden vægt',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stå med fødderne i hoftebredde og armene ned langs siden.',

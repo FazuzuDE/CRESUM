@@ -127,6 +127,8 @@ export default {
   'catalog.exercise.chest-supported-t-bar-row':
     'Remo en barra T con apoyo de pecho',
   'catalog.exercise.bodyweight-floor-crunch': 'Crunch abdominal en el suelo',
+  'catalog.exercise.bent-over-resistance-band-row':
+    'Remo inclinado con banda elástica',
   'catalog.exercise.bodyweight-reverse-lunge': 'Zancada hacia atrás sin peso',
   'catalog.exercise.dumbbell-reverse-lunge':
     'Zancada hacia atrás con mancuernas',

@@ -938,6 +938,15 @@ export default {
     'Belini, leğen kemiğini ve ayaklarını yerde tut. Boynunu gevşek bırak.',
   'guide.bodyweight-floor-crunch.mistakes.0':
     'Başını ellerinle çekme ve tam oturur konuma kadar kalkma.',
+  'guide.bent-over-resistance-band-row.scope': 'Direnç bandıyla eğilerek row',
+  'guide.bent-over-resistance-band-row.setup.0':
+    'Uzun halka bandın üstüne iki ayağınla bas. Dizlerini hafifçe bük, kalçanı geriye ver ve bant hafif gerginken kollarını aşağı bırak.',
+  'guide.bent-over-resistance-band-row.movement.0':
+    'Dirseklerini geriye götürüp ellerini beline çek. Ardından kollarını yavaşça tekrar düzleştir.',
+  'guide.bent-over-resistance-band-row.checks.0':
+    'Bandı yırtık açısından kontrol et, her iki tabanın orta kısmının altında sabitle ve gövdeni sabit tut.',
+  'guide.bent-over-resistance-band-row.mistakes.0':
+    'Bandı aniden çekme, omuzlarını kaldırma ve çekerken doğrulma.',
   'guide.bodyweight-reverse-lunge.scope': 'Vücut ağırlığıyla geriye hamle',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Ayakların kalça genişliğinde, kolların iki yanında olacak şekilde ayakta dur.',

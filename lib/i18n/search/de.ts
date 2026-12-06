@@ -3,6 +3,14 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bent-over-resistance-band-row': [
+      'Rudern vorgebeugt mit Gummiband',
+      'vorgebeugtes Rudern mit Fitnessband',
+      'Bandrudern im Stehen',
+      'Bandrudern vorgebeugt',
+      'Rudern mit Widerstandsband in Vorbeuge',
+      'Rudern mit Fitnessband unter den Füßen',
+    ],
     'bodyweight-floor-crunch': [
       'Bodencrunch',
       'Bodencrunches',

@@ -953,6 +953,15 @@ export default {
     '허리 아래쪽과 골반, 발을 바닥에 두고 목의 힘을 뺍니다.',
   'guide.bodyweight-floor-crunch.mistakes.0':
     '손으로 머리를 잡아당기거나 앉을 때까지 상체를 들지 마세요.',
+  'guide.bent-over-resistance-band-row.scope': '밴드 벤트오버 로우',
+  'guide.bent-over-resistance-band-row.setup.0':
+    '긴 고리형 밴드를 두 발로 밟습니다. 무릎을 살짝 굽히고 엉덩이를 뒤로 빼면서 밴드에 약간의 장력이 느껴지도록 팔을 아래로 내립니다.',
+  'guide.bent-over-resistance-band-row.movement.0':
+    '팔꿈치를 뒤로 보내며 손을 허리 쪽으로 당깁니다. 그런 다음 팔을 천천히 폅니다.',
+  'guide.bent-over-resistance-band-row.checks.0':
+    '밴드가 찢어지지 않았는지 확인하고 양쪽 발바닥 가운데로 밴드를 눌러 고정합니다. 몸통은 움직이지 않습니다.',
+  'guide.bent-over-resistance-band-row.mistakes.0':
+    '밴드를 확 잡아당기거나 어깨를 으쓱하거나 당길 때 몸을 일으키지 마세요.',
   'guide.bodyweight-reverse-lunge.scope': '맨몸 리버스 런지',
   'guide.bodyweight-reverse-lunge.setup.0':
     '발을 골반 너비로 벌려 서고 팔은 몸 옆에 둡니다.',

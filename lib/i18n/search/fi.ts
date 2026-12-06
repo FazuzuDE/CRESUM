@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bent-over-resistance-band-row': [
+      'kulmasoutu kuminauhalla',
+      'seisten kulmasoutu vastusnauhalla',
+    ],
     'bodyweight-floor-crunch': [
       'vatsarutistukset lattialla',
       'vatsarutistus ilman painoa',

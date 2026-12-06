@@ -1013,6 +1013,16 @@ export default {
     'Houd je onderrug, bekken en voeten op de vloer. Ontspan je nek.',
   'guide.bodyweight-floor-crunch.mistakes.0':
     'Trek niet aan je hoofd en kom niet helemaal overeind tot zithouding.',
+  'guide.bent-over-resistance-band-row.scope':
+    'Voorovergebogen roeien met weerstandsband',
+  'guide.bent-over-resistance-band-row.setup.0':
+    'Ga met beide voeten op een lange lusband staan. Buig je knieën licht, duw je heupen naar achteren en laat je armen hangen met lichte spanning op de band.',
+  'guide.bent-over-resistance-band-row.movement.0':
+    'Beweeg je ellebogen naar achteren en trek je handen naar je middel. Strek daarna je armen langzaam.',
+  'guide.bent-over-resistance-band-row.checks.0':
+    'Controleer de band op scheurtjes, klem hem onder het midden van beide voetzolen en houd je romp stil.',
+  'guide.bent-over-resistance-band-row.mistakes.0':
+    'Trek niet met een ruk, haal je schouders niet op en kom niet rechtop tijdens het trekken.',
   'guide.bodyweight-reverse-lunge.scope':
     'Achterwaartse uitvalspas zonder gewicht',
   'guide.bodyweight-reverse-lunge.setup.0':

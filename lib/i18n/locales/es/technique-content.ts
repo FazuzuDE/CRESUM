@@ -978,6 +978,16 @@ export default {
     'Mantén la zona lumbar, la pelvis y los pies en el suelo y el cuello relajado.',
   'guide.bodyweight-floor-crunch.mistakes.0':
     'No tires de la cabeza con las manos ni te incorpores hasta sentarte.',
+  'guide.bent-over-resistance-band-row.scope':
+    'Remo inclinado con banda elástica',
+  'guide.bent-over-resistance-band-row.setup.0':
+    'Pisa una banda elástica larga y cerrada con ambos pies. Flexiona un poco las rodillas, lleva la cadera hacia atrás y deja los brazos colgando con una tensión leve.',
+  'guide.bent-over-resistance-band-row.movement.0':
+    'Lleva los codos hacia atrás y acerca las manos a la cintura. Luego estira los brazos despacio.',
+  'guide.bent-over-resistance-band-row.checks.0':
+    'Comprueba que la banda no tenga desgarros, sujétala bajo la parte media de las dos plantas y mantén el tronco quieto.',
+  'guide.bent-over-resistance-band-row.mistakes.0':
+    'No tires a sacudidas, no encojas los hombros y no endereces el cuerpo al tirar.',
   'guide.bodyweight-reverse-lunge.scope': 'Zancada hacia atrás sin peso',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Ponte de pie con los pies a la anchura de las caderas y los brazos a los lados.',

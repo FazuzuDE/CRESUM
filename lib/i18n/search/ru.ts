@@ -3,6 +3,20 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bent-over-resistance-band-row': [
+      'тяга резинки к поясу',
+      'тяга с резинкой в наклоне',
+      'тяга эспандера к поясу',
+      'тяга резины в наклоне',
+      'тяга фитнес-резинки стоя',
+      'тяга резинки в наклоне',
+      'тяга жгута на спину в наклоне',
+      'тягу резинки к поясу',
+      'тяги резинки к поясу',
+      'тяга эспандера в наклоне',
+      'тяга резины к поясу',
+      'тяга фитнес резинки к поясу',
+    ],
     'bodyweight-floor-crunch': [
       'скручивание лёжа',
       'скручивания на полу',

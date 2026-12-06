@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'bent-over-resistance-band-row': [
+      '저항 밴드 벤트오버 로우',
+      '발로 밴드를 밟고 하는 로우',
+    ],
     'bodyweight-floor-crunch': [
       '바닥 크런치',
       '맨몸 복근 크런치',

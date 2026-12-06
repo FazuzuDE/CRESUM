@@ -1326,6 +1326,23 @@ export const techniqueCatalog = {
     revision: 1,
     sources: ['ace-floor-crunch'],
   },
+  'bent-over-resistance-band-row': {
+    scope: 'Bent-Over Resistance Band Row',
+    setup: [
+      'Stand on a long loop band with both feet. Soften your knees, hinge at your hips and let your arms hang with light tension.',
+    ],
+    movement: [
+      'Drive your elbows back to bring your hands to your waist. Slowly straighten your arms again.',
+    ],
+    checks: [
+      'Check the band for tears, pin it under the middle of both soles and keep your torso still.',
+    ],
+    mistakes: [
+      'Do not yank the band, shrug your shoulders or stand up as you pull.',
+    ],
+    revision: 1,
+    sources: ['st-georges-band-row'],
+  },
   'bodyweight-reverse-lunge': {
     revision: 1,
     scope: 'Bodyweight Reverse Lunge',

@@ -796,6 +796,15 @@ export default {
     '下背、骨盆和雙腳保持貼地，頸部放鬆。',
   'guide.bodyweight-floor-crunch.mistakes.0':
     '不要用手拉頭，也不要起身到坐姿。',
+  'guide.bent-over-resistance-band-row.scope': '彈力帶俯身划船',
+  'guide.bent-over-resistance-band-row.setup.0':
+    '雙腳踩住長環形彈力帶。膝蓋微彎，臀部向後移，雙臂下垂，讓彈力帶保持微微繃緊。',
+  'guide.bent-over-resistance-band-row.movement.0':
+    '手肘向後帶動雙手拉向腰部，接著慢慢伸直手臂。',
+  'guide.bent-over-resistance-band-row.checks.0':
+    '檢查彈力帶有沒有破損，以兩腳腳掌中段踩牢彈力帶，保持軀幹不動。',
+  'guide.bent-over-resistance-band-row.mistakes.0':
+    '不要猛拉彈力帶、聳肩，或在拉動時直起身體。',
   'guide.bodyweight-reverse-lunge.scope': '自體重量反向弓步',
   'guide.bodyweight-reverse-lunge.setup.0':
     '雙腳與髖同寬站立，雙臂自然垂在身體兩側。',

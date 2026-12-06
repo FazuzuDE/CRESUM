@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'bent-over-resistance-band-row': [
+      'تمرين سحب المطاط في الانحناء',
+      'تجديف بشريط المقاومة تحت القدمين',
+    ],
     'bodyweight-floor-crunch': ['كرنش أرضي', 'تمرين كرنش للبطن بدون أوزان'],
     'chest-supported-t-bar-row': [
       'سحب تي بار مع مسند الصدر',

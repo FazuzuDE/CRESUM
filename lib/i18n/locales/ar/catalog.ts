@@ -118,6 +118,8 @@ export default {
   'catalog.exercise.bodyweight-inverted-row': 'التجديف المعكوس بوزن الجسم',
   'catalog.exercise.chest-supported-t-bar-row': 'تجديف تي بار مع دعم الصدر',
   'catalog.exercise.bodyweight-floor-crunch': 'تمرين الكرنش على الأرض',
+  'catalog.exercise.bent-over-resistance-band-row':
+    'تجديف منحني بشريط المقاومة',
   'catalog.exercise.bodyweight-reverse-lunge': 'اندفاع خلفي بوزن الجسم',
   'catalog.exercise.dumbbell-reverse-lunge': 'اندفاع خلفي بالدمبل',
   'catalog.exercise.bulgarian-split-squat': 'قرفصاء بلغارية',

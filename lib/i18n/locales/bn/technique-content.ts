@@ -881,6 +881,15 @@ export default {
     'কোমরের নিচের অংশ, শ্রোণি ও পা মেঝেতে রাখুন। ঘাড় শিথিল রাখুন।',
   'guide.bodyweight-floor-crunch.mistakes.0':
     'হাত দিয়ে মাথা টানবেন না, পুরোপুরি উঠে বসবেন না।',
+  'guide.bent-over-resistance-band-row.scope': 'রেজিস্ট্যান্স ব্যান্ড বেন্ট-ওভার রো',
+  'guide.bent-over-resistance-band-row.setup.0':
+    'দুই পা একটি লম্বা লুপ ব্যান্ডের ওপর রাখুন। হাঁটু সামান্য ভাঁজ করে নিতম্ব পেছনে নিন এবং ব্যান্ডে হালকা টান রেখে হাত ঝুলতে দিন।',
+  'guide.bent-over-resistance-band-row.movement.0':
+    'কনুই পেছনে নিয়ে হাত কোমরের দিকে টানুন। তারপর ধীরে হাত সোজা করুন।',
+  'guide.bent-over-resistance-band-row.checks.0':
+    'ব্যান্ডে ছেঁড়া আছে কি না দেখুন। দুই পায়ের পাতার মাঝ বরাবর ব্যান্ড চেপে ধরুন এবং ধড় স্থির রাখুন।',
+  'guide.bent-over-resistance-band-row.mistakes.0':
+    'ঝাঁকুনি দিয়ে টানবেন না, কাঁধ তুলবেন না, টানার সময় সোজা হয়ে দাঁড়াবেন না।',
   'guide.bodyweight-reverse-lunge.scope': 'বডিওয়েট রিভার্স লাঞ্জ',
   'guide.bodyweight-reverse-lunge.setup.0':
     'পা নিতম্বের সমান ফাঁক রেখে দাঁড়ান, হাত শরীরের পাশে রাখুন।',

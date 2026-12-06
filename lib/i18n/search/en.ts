@@ -3,6 +3,15 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bent-over-resistance-band-row': [
+      'bent over band row',
+      'standing bent-over band rows',
+      'band rows with feet anchored',
+      'bent-over band rows',
+      'resistance band bent over row',
+      'standing band row bent over',
+      'bent-over loop band row',
+    ],
     'bodyweight-floor-crunch': [
       'floor crunches',
       'bodyweight crunches',

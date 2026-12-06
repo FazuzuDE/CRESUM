@@ -860,6 +860,15 @@ export default {
     'कंबरेचा खालचा भाग, श्रोणी आणि तळपाय जमिनीवर ठेवा. मान सैल ठेवा.',
   'guide.bodyweight-floor-crunch.mistakes.0':
     'हातांनी डोके ओढू नका किंवा पूर्णपणे उठून बसू नका.',
+  'guide.bent-over-resistance-band-row.scope': 'रेझिस्टन्स बँड बेंट-ओव्हर रो',
+  'guide.bent-over-resistance-band-row.setup.0':
+    'लांब लूप बँडवर दोन्ही पाय ठेवा. गुडघे किंचित वाका, नितंब मागे न्या आणि बँडवर हलका ताण राहील असे हात खाली सोडा.',
+  'guide.bent-over-resistance-band-row.movement.0':
+    'कोपरे मागे नेत हात कमरेच्या दिशेने ओढा. नंतर हात सावकाश सरळ करा.',
+  'guide.bent-over-resistance-band-row.checks.0':
+    'बँड फाटलेला नाही याची खात्री करा. तो दोन्ही तळपायांच्या मधल्या भागाखाली दाबा आणि धड स्थिर ठेवा.',
+  'guide.bent-over-resistance-band-row.mistakes.0':
+    'बँडला झटका देऊ नका, खांदे उचलू नका आणि ओढताना ताठ उभे राहू नका.',
   'guide.bodyweight-reverse-lunge.scope': 'बॉडीवेट रिव्हर्स लंज',
   'guide.bodyweight-reverse-lunge.setup.0':
     'पाय नितंबांच्या रुंदीएवढे अंतर ठेवून उभे राहा आणि हात शरीराच्या बाजूला ठेवा.',

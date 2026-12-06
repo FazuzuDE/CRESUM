@@ -579,6 +579,12 @@ export const techniqueSources = {
     url: 'https://www.acefitness.org/resources/everyone/exercise-library/52/crunch/',
     checkedOn: '2026-12-06',
   },
+  'st-georges-band-row': {
+    publisher: 'St George’s University Hospitals NHS Foundation Trust',
+    title: 'Back Class: Patient Exercise Booklet (Row)',
+    url: 'https://www.stgeorges.nhs.uk/wp-content/uploads/2020/05/ESCAPE-Back-exercise-booklet.pdf#page=6',
+    checkedOn: '2026-12-06',
+  },
   'hss-posterior': {
     publisher: 'Hospital for Special Surgery',
     title: 'Posterior chain: dumbbell RDL, floor bridge and reverse lunge',

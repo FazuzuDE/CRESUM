@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bent-over-resistance-band-row': [
+      'bent-over row met elastiek',
+      'roeien voorover met een weerstandsband',
+    ],
     'bodyweight-floor-crunch': [
       'crunches op de vloer',
       'buikcrunch zonder gewicht',

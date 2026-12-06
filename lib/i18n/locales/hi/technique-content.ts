@@ -854,6 +854,15 @@ export default {
     'कमर का निचला हिस्सा, श्रोणि और पैर फर्श पर रखें। गर्दन ढीली रखें।',
   'guide.bodyweight-floor-crunch.mistakes.0':
     'हाथों से सिर न खींचें और पूरी तरह उठकर न बैठें।',
+  'guide.bent-over-resistance-band-row.scope': 'रेज़िस्टेंस बैंड बेंट-ओवर रो',
+  'guide.bent-over-resistance-band-row.setup.0':
+    'दोनों पैर लंबे लूप बैंड पर रखें। घुटने थोड़ा मोड़ें, कूल्हे पीछे ले जाएँ और बाहें नीचे लटकाएँ ताकि बैंड में हल्का तनाव रहे।',
+  'guide.bent-over-resistance-band-row.movement.0':
+    'कोहनियाँ पीछे ले जाकर हाथों को कमर की ओर खींचें। फिर बाहें धीरे-धीरे सीधी करें।',
+  'guide.bent-over-resistance-band-row.checks.0':
+    'देखें कि बैंड कहीं से फटा न हो। उसे दोनों तलवों के बीच वाले हिस्से से दबाएँ और धड़ स्थिर रखें।',
+  'guide.bent-over-resistance-band-row.mistakes.0':
+    'बैंड को झटका न दें, कंधे न उचकाएँ और खींचते समय सीधे खड़े न हों।',
   'guide.bodyweight-reverse-lunge.scope': 'बॉडीवेट रिवर्स लंज',
   'guide.bodyweight-reverse-lunge.setup.0':
     'पैरों को कूल्हों की चौड़ाई पर रखें और हाथ बगल में छोड़कर खड़े हों।',

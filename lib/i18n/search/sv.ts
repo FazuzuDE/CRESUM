@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bent-over-resistance-band-row': [
+      'framåtböjd rodd med träningsband',
+      'rodd med gummiband under fötterna',
+    ],
     'bodyweight-floor-crunch': ['crunches på golvet', 'magcrunch utan vikter'],
     'chest-supported-t-bar-row': [
       'bröststödd t-bar-rodd',

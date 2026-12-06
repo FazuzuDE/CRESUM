@@ -784,6 +784,15 @@ export default {
     '下背、骨盆和双脚保持贴地，颈部放松。',
   'guide.bodyweight-floor-crunch.mistakes.0':
     '不要用手拉头，也不要起身到坐姿。',
+  'guide.bent-over-resistance-band-row.scope': '弹力带俯身划船',
+  'guide.bent-over-resistance-band-row.setup.0':
+    '双脚踩住长环形弹力带。微屈膝，臀部向后移，双臂下垂，保持弹力带略微绷紧。',
+  'guide.bent-over-resistance-band-row.movement.0':
+    '肘部向后带动双手拉向腰部，然后缓慢伸直双臂。',
+  'guide.bent-over-resistance-band-row.checks.0':
+    '检查弹力带是否破损，用双脚脚掌中部踩牢弹力带，保持躯干不动。',
+  'guide.bent-over-resistance-band-row.mistakes.0':
+    '不要猛拉弹力带、耸肩或在拉动时站直。',
   'guide.bodyweight-reverse-lunge.scope': '自重反向弓步',
   'guide.bodyweight-reverse-lunge.setup.0':
     '双脚与髋同宽站立，双臂自然垂在身体两侧。',

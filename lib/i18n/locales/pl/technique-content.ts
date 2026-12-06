@@ -987,6 +987,16 @@ export default {
     'Dolna część pleców, miednica i stopy pozostają na podłodze. Rozluźnij szyję.',
   'guide.bodyweight-floor-crunch.mistakes.0':
     'Nie ciągnij głowy rękami i nie unoś tułowia aż do siadu.',
+  'guide.bent-over-resistance-band-row.scope':
+    'Wiosłowanie gumą w opadzie tułowia',
+  'guide.bent-over-resistance-band-row.setup.0':
+    'Stań obiema stopami na długiej gumie w kształcie pętli. Lekko ugnij kolana, cofnij biodra i opuść ręce tak, aby guma była lekko napięta.',
+  'guide.bent-over-resistance-band-row.movement.0':
+    'Poprowadź łokcie do tyłu, przyciągając dłonie do pasa. Następnie powoli wyprostuj ręce.',
+  'guide.bent-over-resistance-band-row.checks.0':
+    'Sprawdź, czy guma nie jest naderwana. Przytrzymaj ją pod środkową częścią obu stóp i utrzymuj tułów nieruchomo.',
+  'guide.bent-over-resistance-band-row.mistakes.0':
+    'Nie szarp gumy, nie unoś barków i nie prostuj tułowia w trakcie przyciągania.',
   'guide.bodyweight-reverse-lunge.scope': 'Zakrok bez obciążenia',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stań ze stopami na szerokość bioder i ramionami wzdłuż tułowia.',

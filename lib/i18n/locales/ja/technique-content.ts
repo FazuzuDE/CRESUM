@@ -958,6 +958,15 @@ export default {
     '腰、骨盤、足裏は床につけたままにし、首の力を抜きます。',
   'guide.bodyweight-floor-crunch.mistakes.0':
     '手で頭を引っ張ったり、座るところまで起き上がったりしないでください。',
+  'guide.bent-over-resistance-band-row.scope': 'チューブベントオーバーロー',
+  'guide.bent-over-resistance-band-row.setup.0':
+    '両足で長いループ状のバンドを踏みます。膝を軽く曲げ、股関節から上体を倒し、バンドが軽く張る位置で腕を下に伸ばします。',
+  'guide.bent-over-resistance-band-row.movement.0':
+    '肘を後ろへ引き、手を腰に近づけます。その後、ゆっくり腕を伸ばします。',
+  'guide.bent-over-resistance-band-row.checks.0':
+    'バンドに裂け目がないか確認し、両足裏の中央で踏んで固定します。上体は動かしません。',
+  'guide.bent-over-resistance-band-row.mistakes.0':
+    'バンドを急に引いたり、肩をすくめたり、引くときに上体を起こしたりしないでください。',
   'guide.bodyweight-reverse-lunge.scope': '自重リバースランジ',
   'guide.bodyweight-reverse-lunge.setup.0':
     '足を腰幅に開いて立ち、腕は体の横に下ろします。',

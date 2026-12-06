@@ -988,6 +988,16 @@ export default {
     'Mantieni la zona lombare, il bacino e i piedi a terra. Rilassa il collo.',
   'guide.bodyweight-floor-crunch.mistakes.0':
     'Non tirare la testa con le mani e non salire fino a sederti.',
+  'guide.bent-over-resistance-band-row.scope':
+    'Rematore in piedi a busto inclinato con elastico',
+  'guide.bent-over-resistance-band-row.setup.0':
+    'Sali con entrambi i piedi su un elastico lungo ad anello. Piega leggermente le ginocchia, sposta le anche indietro e lascia pendere le braccia con l’elastico appena in tensione.',
+  'guide.bent-over-resistance-band-row.movement.0':
+    'Porta indietro i gomiti e tira le mani verso la vita. Poi distendi di nuovo le braccia lentamente.',
+  'guide.bent-over-resistance-band-row.checks.0':
+    'Controlla che l’elastico non sia lacerato, bloccalo sotto il centro di entrambe le piante e mantieni fermo il busto.',
+  'guide.bent-over-resistance-band-row.mistakes.0':
+    'Non dare strappi, non sollevare le spalle e non raddrizzarti durante la tirata.',
   'guide.bodyweight-reverse-lunge.scope': 'Affondo indietro a corpo libero',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stai in piedi con i piedi alla larghezza del bacino e le braccia lungo i fianchi.',

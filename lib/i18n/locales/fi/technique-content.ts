@@ -989,6 +989,15 @@ export default {
     'Pidä alaselkä, lantio ja jalkapohjat lattiassa. Rentouta niska.',
   'guide.bodyweight-floor-crunch.mistakes.0':
     'Älä vedä päästä käsillä äläkä nouse istumaan asti.',
+  'guide.bent-over-resistance-band-row.scope': 'Kulmasoutu vastuskuminauhalla',
+  'guide.bent-over-resistance-band-row.setup.0':
+    'Astu molemmilla jaloilla pitkän lenkkikuminauhan päälle. Koukista hieman polvia, vie lantio taakse ja anna käsien roikkua niin, että nauha on kevyesti kireällä.',
+  'guide.bent-over-resistance-band-row.movement.0':
+    'Vie kyynärpäät taakse ja vedä kädet kohti vyötäröä. Ojenna käsivarret sitten hitaasti.',
+  'guide.bent-over-resistance-band-row.checks.0':
+    'Tarkista, ettei nauhassa ole repeämiä. Kiinnitä se molempien jalkapohjien keskiosan alle ja pidä ylävartalo paikallaan.',
+  'guide.bent-over-resistance-band-row.mistakes.0':
+    'Älä nykäise nauhaa, kohauta hartioita tai suorista vartaloa vedon aikana.',
   'guide.bodyweight-reverse-lunge.scope': 'Askelkyykky taakse ilman painoja',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Seiso jalat lantion leveydellä ja kädet sivuilla.',

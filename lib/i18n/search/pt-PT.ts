@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bent-over-resistance-band-row': [
+      'remada com banda elástica sob os pés',
+      'remada curvada com elástico',
+    ],
     'bodyweight-floor-crunch': [
       'abdominais no chão sem peso',
       'crunches no chão',

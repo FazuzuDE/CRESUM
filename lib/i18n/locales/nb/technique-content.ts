@@ -991,6 +991,15 @@ export default {
     'Hold korsryggen, bekkenet og føttene mot gulvet. Slapp av i nakken.',
   'guide.bodyweight-floor-crunch.mistakes.0':
     'Ikke trekk i hodet med hendene eller reis deg helt opp til sittende.',
+  'guide.bent-over-resistance-band-row.scope': 'Fremoverbøyd roing med strikk',
+  'guide.bent-over-resistance-band-row.setup.0':
+    'Stå med begge føttene på en lang løkkestrikk. Bøy knærne litt, skyv hoftene bakover og la armene henge slik at strikken er lett spent.',
+  'guide.bent-over-resistance-band-row.movement.0':
+    'Før albuene bakover og trekk hendene mot livet. Strekk så armene rolig ut igjen.',
+  'guide.bent-over-resistance-band-row.checks.0':
+    'Se etter rifter, klem strikken fast under midten av begge fotsålene og hold overkroppen i ro.',
+  'guide.bent-over-resistance-band-row.mistakes.0':
+    'Ikke rykk i strikken, trekk skuldrene opp eller rett deg opp mens du trekker.',
   'guide.bodyweight-reverse-lunge.scope': 'Bakoverutfall uten vekter',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stå med føttene i hoftebredde og armene langs siden.',

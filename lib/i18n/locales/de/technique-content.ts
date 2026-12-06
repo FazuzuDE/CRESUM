@@ -1270,6 +1270,21 @@ export default flattenTechniqueText({
     ],
     mistakes: ['Ziehe nicht am Kopf und richte dich nicht bis zum Sitzen auf.'],
   },
+  'bent-over-resistance-band-row': {
+    scope: 'Vorgebeugtes Rudern mit Widerstandsband',
+    setup: [
+      'Stelle dich mit beiden Füßen auf ein langes Schlaufenband. Beuge die Knie leicht, schiebe die Hüfte zurück und lass die Arme bei leichter Bandspannung hängen.',
+    ],
+    movement: [
+      'Führe die Ellbogen nach hinten und ziehe die Hände zur Taille. Strecke die Arme danach langsam wieder.',
+    ],
+    checks: [
+      'Prüfe das Band auf Risse, fixiere es mittig unter beiden Fußsohlen und halte den Oberkörper ruhig.',
+    ],
+    mistakes: [
+      'Ziehe nicht ruckartig, ziehe die Schultern nicht hoch und richte dich beim Rudern nicht auf.',
+    ],
+  },
   'bodyweight-reverse-lunge': {
     scope: 'Rückwärts-Ausfallschritt ohne Gewicht',
     setup: ['Stehe hüftbreit, die Arme locker neben dem Körper.'],

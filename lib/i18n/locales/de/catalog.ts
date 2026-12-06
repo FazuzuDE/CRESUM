@@ -123,6 +123,8 @@ export default {
     'Umgekehrtes Rudern mit Körpergewicht',
   'catalog.exercise.chest-supported-t-bar-row': 'T-Bar-Rudern mit Brustauflage',
   'catalog.exercise.bodyweight-floor-crunch': 'Crunches am Boden',
+  'catalog.exercise.bent-over-resistance-band-row':
+    'Vorgebeugtes Rudern mit Widerstandsband',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Rückwärts-Ausfallschritt ohne Gewicht',
   'catalog.exercise.dumbbell-reverse-lunge':
