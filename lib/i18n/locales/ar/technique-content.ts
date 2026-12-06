@@ -898,6 +898,16 @@ export default {
     'أبقِ الرأس ولوحي الكتف على الأرض والركبتين مثنيتين طوال الحركة.',
   'guide.bodyweight-floor-reverse-crunch.mistakes.0':
     'لا تؤرجح ساقيك ولا تفرد ركبتيك لزيادة الارتفاع.',
+  'guide.lying-dumbbell-triceps-extension.scope':
+    'مد العضلة ثلاثية الرؤوس بالدمبل أثناء الاستلقاء',
+  'guide.lying-dumbbell-triceps-extension.setup.0':
+    'استلقِ على مقعد مسطّح وثبّت قدميك على الأرض وأمسك دمبلًا في كل يد. ابدأ بذراعين ممدودتين تقريبًا فوق كتفيك، وراحَتَا اليدين متقابلتان.',
+  'guide.lying-dumbbell-triceps-extension.movement.0':
+    'اثنِ المرفقين لإنزال الدمبلين إلى جانبي الرأس، ثم مدّ المرفقين للعودة.',
+  'guide.lying-dumbbell-triceps-extension.checks.0':
+    'أبقِ رأسك على المقعد، ومعصميك مستقيمين والجزء العلوي من ذراعيك ثابتًا.',
+  'guide.lying-dumbbell-triceps-extension.mistakes.0':
+    'لا تدع المرفقين يتباعدان ولا تدفع الدمبلين بتحريك الكتفين.',
   'guide.bodyweight-reverse-lunge.scope': 'اندفاع خلفي بوزن الجسم',
   'guide.bodyweight-reverse-lunge.setup.0':
     'قف والقدمان بعرض الوركين والذراعان إلى جانبي الجسم.',

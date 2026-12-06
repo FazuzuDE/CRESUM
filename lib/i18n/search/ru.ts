@@ -3,6 +3,17 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'lying-dumbbell-triceps-extension': [
+      'разгибания рук с гантелями лежа',
+      'французский жим с гантелями лёжа',
+      'французские жимы с гантелями',
+      'разгибание на трицепс с гантелями на скамье',
+      'скаллкрашер с гантелями',
+      'французский жим с двумя гантелями лёжа',
+      'французский жим с гантелями',
+      'разгибания на трицепс с гантелями лёжа',
+      'скаллкрашеры с гантелями',
+    ],
     'bodyweight-floor-reverse-crunch': [
       'обратное скручивание на полу',
       'обратные скручивания без веса',

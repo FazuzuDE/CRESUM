@@ -116,6 +116,8 @@ export default {
   'catalog.exercise.bodyweight-standing-calf-raise': 'वजनाशिवाय उभे राहून काफ रेझ',
   'catalog.exercise.dumbbell-standing-calf-raise': 'डंबेलसह उभे राहून काफ रेझ',
   'catalog.exercise.bodyweight-floor-reverse-crunch': 'जमिनीवर रिव्हर्स क्रंच',
+  'catalog.exercise.lying-dumbbell-triceps-extension':
+    'झोपून डंबेल ट्रायसेप्स एक्स्टेन्शन',
   'catalog.exercise.bodyweight-reverse-lunge': 'बॉडीवेट रिव्हर्स लंज',
   'catalog.exercise.dumbbell-reverse-lunge': 'डंबेल रिव्हर्स लंज',
   'catalog.exercise.bulgarian-split-squat': 'बल्गेरियन स्प्लिट स्क्वॅट',

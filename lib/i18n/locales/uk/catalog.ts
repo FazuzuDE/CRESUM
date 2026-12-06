@@ -135,6 +135,8 @@ export default {
     'Підйоми на носки стоячи з гантелями',
   'catalog.exercise.bodyweight-floor-reverse-crunch':
     'Зворотні скручування лежачи на підлозі',
+  'catalog.exercise.lying-dumbbell-triceps-extension':
+    'Розгинання рук із гантелями лежачи',
   'catalog.exercise.bodyweight-reverse-lunge': 'Випади назад без ваги',
   'catalog.exercise.dumbbell-reverse-lunge': 'Зворотні випади з гантелями',
   'catalog.exercise.bulgarian-split-squat': 'Болгарські спліт-присідання',

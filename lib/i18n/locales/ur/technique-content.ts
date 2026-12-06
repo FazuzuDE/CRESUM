@@ -994,6 +994,16 @@ export default {
     'سر اور کندھوں کی پچھلی ہڈیاں فرش پر رکھیں اور گھٹنے مڑے رہنے دیں۔',
   'guide.bodyweight-floor-reverse-crunch.mistakes.0':
     'زیادہ اوپر جانے کے لیے ٹانگوں کو جھٹکا نہ دیں اور گھٹنے سیدھے نہ کریں۔',
+  'guide.lying-dumbbell-triceps-extension.scope':
+    'لیٹ کر ڈمبل ٹرائی سیپس ایکسٹینشن',
+  'guide.lying-dumbbell-triceps-extension.setup.0':
+    'سیدھے بینچ پر لیٹیں، پاؤں فرش پر رکھیں اور ہر ہاتھ میں ایک ڈمبل پکڑیں۔ بازو کندھوں کے اوپر تقریباً سیدھے رکھیں اور ہتھیلیاں ایک دوسرے کی طرف ہوں۔',
+  'guide.lying-dumbbell-triceps-extension.movement.0':
+    'کہنیاں موڑ کر ڈمبل سر کے دونوں طرف نیچے لائیں۔ واپس آنے کے لیے کہنیاں سیدھی کریں۔',
+  'guide.lying-dumbbell-triceps-extension.checks.0':
+    'سر بینچ پر، کلائیاں سیدھی اور بازوؤں کے اوپری حصے کو ساکن رکھیں۔',
+  'guide.lying-dumbbell-triceps-extension.mistakes.0':
+    'کہنیاں باہر کی طرف نہ پھیلائیں اور کندھے ہلا کر ڈمبل اوپر نہ دھکیلیں۔',
   'guide.bodyweight-reverse-lunge.scope': 'جسمانی وزن سے ریورس لنج',
   'guide.bodyweight-reverse-lunge.setup.0':
     'پاؤں کولہوں کی چوڑائی پر رکھ کر کھڑے ہوں اور بازو پہلوؤں میں رکھیں۔',

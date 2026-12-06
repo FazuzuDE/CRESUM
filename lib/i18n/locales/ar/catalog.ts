@@ -124,6 +124,8 @@ export default {
     'رفع الكعبين واقفًا بوزن الجسم',
   'catalog.exercise.dumbbell-standing-calf-raise': 'رفع الكعبين واقفًا بالدمبل',
   'catalog.exercise.bodyweight-floor-reverse-crunch': 'كرنش عكسي على الأرض',
+  'catalog.exercise.lying-dumbbell-triceps-extension':
+    'مد العضلة ثلاثية الرؤوس بالدمبل أثناء الاستلقاء',
   'catalog.exercise.bodyweight-reverse-lunge': 'اندفاع خلفي بوزن الجسم',
   'catalog.exercise.dumbbell-reverse-lunge': 'اندفاع خلفي بالدمبل',
   'catalog.exercise.bulgarian-split-squat': 'قرفصاء بلغارية',

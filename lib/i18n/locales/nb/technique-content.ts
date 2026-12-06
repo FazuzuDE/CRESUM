@@ -1027,6 +1027,16 @@ export default {
     'Hold hodet og skulderbladene på gulvet og knærne bøyd hele veien.',
   'guide.bodyweight-floor-reverse-crunch.mistakes.0':
     'Ikke sving beina eller strekk knærne for å komme høyere.',
+  'guide.lying-dumbbell-triceps-extension.scope':
+    'Liggende tricepsekstensjon med manualer',
+  'guide.lying-dumbbell-triceps-extension.setup.0':
+    'Ligg på en flat benk med føttene i gulvet og én manual i hver hånd. Hold armene nesten strake over skuldrene, med håndflatene mot hverandre.',
+  'guide.lying-dumbbell-triceps-extension.movement.0':
+    'Bøy albuene og senk manualene ved siden av hodet. Strekk albuene for å gå tilbake.',
+  'guide.lying-dumbbell-triceps-extension.checks.0':
+    'Hold hodet på benken, håndleddene rette og overarmene i ro.',
+  'guide.lying-dumbbell-triceps-extension.mistakes.0':
+    'Ikke la albuene sprike, og ikke skyv manualene opp med skuldrene.',
   'guide.bodyweight-reverse-lunge.scope': 'Bakoverutfall uten vekter',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stå med føttene i hoftebredde og armene langs siden.',

@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'lying-dumbbell-triceps-extension': [
+      '平板凳哑铃臂屈伸',
+      '仰卧哑铃肱三头肌伸展',
+      '哑铃碎颅者',
+      '平板仰卧哑铃三头伸展',
+    ],
     'bodyweight-floor-reverse-crunch': ['仰卧反向卷腹', '地面反向卷腹无负重'],
     'dumbbell-standing-calf-raise': ['站姿哑铃提踵', '手持哑铃提踵'],
     'bodyweight-standing-calf-raise': ['徒手站姿提踵', '站姿无负重提踵'],

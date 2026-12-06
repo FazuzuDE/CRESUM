@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'lying-dumbbell-triceps-extension': [
+      'extensões de tríceps deitado com halteres',
+      'tríceps testa com halteres',
+      'extensão de tríceps com halteres no banco plano',
+      'skull crusher com halteres',
+    ],
     'bodyweight-floor-reverse-crunch': [
       'abdominal invertido no chão',
       'crunches inversos sem carga',

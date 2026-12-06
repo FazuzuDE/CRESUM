@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'lying-dumbbell-triceps-extension': [
+      'wyprosty przedramion z hantlami w leżeniu',
+      'wyciskanie francuskie hantli na ławce płaskiej',
+      'francuskie wyciskanie hantlami leżąc',
+      'skull crusher z hantlami',
+    ],
     'bodyweight-floor-reverse-crunch': [
       'odwrotne brzuszki na podłodze',
       'odwrotne spięcie brzucha bez obciążenia',

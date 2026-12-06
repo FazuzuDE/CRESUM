@@ -1014,6 +1014,16 @@ export default {
     'Håll huvudet och skulderbladen mot golvet och knäna böjda hela tiden.',
   'guide.bodyweight-floor-reverse-crunch.mistakes.0':
     'Svinga inte benen och räta inte ut knäna för att komma högre.',
+  'guide.lying-dumbbell-triceps-extension.scope':
+    'Liggande tricepsextension med hantlar',
+  'guide.lying-dumbbell-triceps-extension.setup.0':
+    'Ligg på en plan bänk med fötterna i golvet och en hantel i varje hand. Håll armarna nästan raka ovanför axlarna med handflatorna mot varandra.',
+  'guide.lying-dumbbell-triceps-extension.movement.0':
+    'Böj armbågarna så att hantlarna sänks bredvid huvudet. Sträck sedan armbågarna för att återgå.',
+  'guide.lying-dumbbell-triceps-extension.checks.0':
+    'Håll huvudet mot bänken, handlederna raka och överarmarna stilla.',
+  'guide.lying-dumbbell-triceps-extension.mistakes.0':
+    'Låt inte armbågarna spreta och pressa inte hantlarna uppåt med axlarna.',
   'guide.bodyweight-reverse-lunge.scope': 'Bakåtutfall utan vikt',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stå med fötterna höftbrett isär och armarna längs sidorna.',

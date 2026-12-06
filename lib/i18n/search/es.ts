@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'lying-dumbbell-triceps-extension': [
+      'extensiones de tríceps acostado con mancuernas',
+      'press francés con mancuernas en banco plano',
+      'rompecráneos con mancuernas',
+      'extensión de tríceps con mancuernas en banco plano',
+    ],
     'bodyweight-floor-reverse-crunch': [
       'encogimiento inverso en el suelo',
       'crunches inversos en el suelo',

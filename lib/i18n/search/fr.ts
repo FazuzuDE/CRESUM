@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'lying-dumbbell-triceps-extension': [
+      'extensions des triceps couché aux haltères',
+      'barre au front avec haltères',
+      'skull crushers aux haltères',
+      'extension triceps haltères sur banc plat',
+    ],
     'bodyweight-floor-reverse-crunch': [
       'crunchs inversés au sol',
       'enroulement du bassin au sol',

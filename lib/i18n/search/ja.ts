@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'lying-dumbbell-triceps-extension': [
+      'ダンベルスカルクラッシャー',
+      '寝ながらダンベルトライセプスエクステンション',
+      'フラットベンチダンベルスカルクラッシャー',
+      'ライイングダンベルフレンチプレス',
+    ],
     'bodyweight-floor-reverse-crunch': [
       '自重リバースクランチ',
       '床の逆クランチ',

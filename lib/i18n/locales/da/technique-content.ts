@@ -1027,6 +1027,16 @@ export default {
     'Hold hoved og skulderblade i gulvet og knæene bøjede hele vejen.',
   'guide.bodyweight-floor-reverse-crunch.mistakes.0':
     'Sving ikke benene, og stræk ikke knæene for at komme højere op.',
+  'guide.lying-dumbbell-triceps-extension.scope':
+    'Liggende tricepsekstension med håndvægte',
+  'guide.lying-dumbbell-triceps-extension.setup.0':
+    'Læg dig på en flad bænk med fødderne i gulvet og en håndvægt i hver hånd. Hold armene næsten strakte over skuldrene med håndfladerne mod hinanden.',
+  'guide.lying-dumbbell-triceps-extension.movement.0':
+    'Bøj albuerne, og sænk håndvægtene ned på hver side af hovedet. Stræk albuerne for at vende tilbage.',
+  'guide.lying-dumbbell-triceps-extension.checks.0':
+    'Hold hovedet på bænken, håndleddene lige og overarmene i ro.',
+  'guide.lying-dumbbell-triceps-extension.mistakes.0':
+    'Undgå at lade albuerne pege ud til siderne eller at presse vægtene op med skuldrene.',
   'guide.bodyweight-reverse-lunge.scope': 'Baglæns udfald uden vægt',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stå med fødderne i hoftebredde og armene ned langs siden.',

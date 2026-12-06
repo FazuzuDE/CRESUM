@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'lying-dumbbell-triceps-extension': [
+      'تمديد الترايسبس بالدمبل على بنش مسطح',
+      'تمرين ترايسبس بالدامبل استلقاء',
+      'سكول كراشر بالدمبل',
+      'تمديد الذراعين بالدمبل على المقعد',
+    ],
     'bodyweight-floor-reverse-crunch': [
       'تمرين الكرنش العكسي على الأرض',
       'كرنش عكسي دون أوزان',

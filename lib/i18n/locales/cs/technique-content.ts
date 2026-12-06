@@ -992,6 +992,16 @@ export default {
     'Hlava a lopatky zůstávají na podlaze, kolena stále pokrčená.',
   'guide.bodyweight-floor-reverse-crunch.mistakes.0':
     'Nešvihejte nohama ani nenapínejte kolena, abyste se dostali výš.',
+  'guide.lying-dumbbell-triceps-extension.scope':
+    'Francouzský tlak s jednoručkami vleže',
+  'guide.lying-dumbbell-triceps-extension.setup.0':
+    'Lehněte si na rovnou lavici, chodidla položte na zem a do každé ruky vezměte jednoručku. Paže držte téměř natažené nad rameny, dlaně proti sobě.',
+  'guide.lying-dumbbell-triceps-extension.movement.0':
+    'Ohněte lokty a spusťte činky po stranách hlavy. Narovnáním loktů se vraťte do výchozí polohy.',
+  'guide.lying-dumbbell-triceps-extension.checks.0':
+    'Hlavu nechte na lavici, zápěstí držte rovně a nadloktí nechte v klidu.',
+  'guide.lying-dumbbell-triceps-extension.mistakes.0':
+    'Nerozevírejte lokty do stran ani nepoužívejte ramena k vytlačení činek.',
   'guide.bodyweight-reverse-lunge.scope': 'Výpad vzad bez závaží',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Postav se s chodidly na šířku boků a pažemi podél těla.',

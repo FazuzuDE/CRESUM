@@ -896,6 +896,15 @@ export default {
     'डोके आणि खांद्यांची पाती जमिनीवर ठेवा आणि गुडघे वाकलेले ठेवा.',
   'guide.bodyweight-floor-reverse-crunch.mistakes.0':
     'जास्त उंच जाण्यासाठी पाय झोके देऊ नका किंवा गुडघे सरळ करू नका.',
+  'guide.lying-dumbbell-triceps-extension.scope': 'झोपून डंबेल ट्रायसेप्स एक्स्टेन्शन',
+  'guide.lying-dumbbell-triceps-extension.setup.0':
+    'सपाट बेंचवर झोपा, पाय जमिनीवर ठेवा आणि प्रत्येक हातात एक डंबेल धरा. हात खांद्यांच्या वर जवळजवळ सरळ ठेवा, तळहात एकमेकांकडे असू द्या.',
+  'guide.lying-dumbbell-triceps-extension.movement.0':
+    'कोपरे वाकवून डंबेल डोक्याच्या दोन्ही बाजूंना खाली आणा. सुरुवातीच्या स्थितीत जाण्यासाठी कोपरे सरळ करा.',
+  'guide.lying-dumbbell-triceps-extension.checks.0':
+    'डोके बेंचवर, मनगटे सरळ आणि दंड स्थिर ठेवा.',
+  'guide.lying-dumbbell-triceps-extension.mistakes.0':
+    'कोपरे बाहेर पसरू देऊ नका आणि खांदे हलवून डंबेल वर ढकलू नका.',
   'guide.bodyweight-reverse-lunge.scope': 'बॉडीवेट रिव्हर्स लंज',
   'guide.bodyweight-reverse-lunge.setup.0':
     'पाय नितंबांच्या रुंदीएवढे अंतर ठेवून उभे राहा आणि हात शरीराच्या बाजूला ठेवा.',

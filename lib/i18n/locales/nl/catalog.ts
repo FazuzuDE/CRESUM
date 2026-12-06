@@ -135,6 +135,8 @@ export default {
     'Staande kuitheffing met dumbbells',
   'catalog.exercise.bodyweight-floor-reverse-crunch':
     'Omgekeerde crunch op de vloer',
+  'catalog.exercise.lying-dumbbell-triceps-extension':
+    'Liggende tricepsextensie met dumbbells',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Achterwaartse uitvalspas zonder gewicht',
   'catalog.exercise.dumbbell-reverse-lunge':

@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'lying-dumbbell-triceps-extension': [
+      'ojentajapunnerrus käsipainoilla makuulla',
+      'ranskalainen punnerrus käsipainoilla',
+      'skull crusher käsipainoilla',
+      'ojentajien ojennus käsipainoilla tasapenkillä',
+    ],
     'bodyweight-floor-reverse-crunch': [
       'käänteiset vatsarutistukset lattialla',
       'reverse crunch ilman painoja',

@@ -109,6 +109,7 @@ export default {
   "catalog.exercise.bodyweight-step-up": "Bodyweight Step-up",
   "catalog.exercise.bodyweight-glute-bridge": "Bodyweight Glute Bridge",
   "catalog.exercise.dumbbell-floor-glute-bridge": "Dumbbell Floor Glute Bridge",
+  "catalog.exercise.lying-dumbbell-triceps-extension": "Lying Dumbbell Triceps Extension",
   "catalog.exercise.lying-barbell-triceps-extension": "Lying Barbell Triceps Extension",
   "catalog.exercise.standing-dual-cable-reverse-fly": "Standing Dual-Cable Reverse Fly",
   "catalog.exercise.standing-cable-wood-chop-high-to-low": "Standing High-to-Low Cable Wood Chop",

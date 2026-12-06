@@ -1027,6 +1027,16 @@ export default {
     'Tieni la testa e le scapole a terra e le ginocchia piegate per tutto il movimento.',
   'guide.bodyweight-floor-reverse-crunch.mistakes.0':
     'Non slanciare le gambe e non distendere le ginocchia per salire di più.',
+  'guide.lying-dumbbell-triceps-extension.scope':
+    'Estensioni per tricipiti da sdraiati con manubri',
+  'guide.lying-dumbbell-triceps-extension.setup.0':
+    'Sdraiati su una panca piana con i piedi a terra e un manubrio per mano. Tieni le braccia quasi distese sopra le spalle, con i palmi rivolti l’uno verso l’altro.',
+  'guide.lying-dumbbell-triceps-extension.movement.0':
+    'Piega i gomiti per abbassare i manubri ai lati della testa, poi distendi i gomiti per tornare.',
+  'guide.lying-dumbbell-triceps-extension.checks.0':
+    'Tieni la testa appoggiata, i polsi dritti e la parte superiore delle braccia ferma.',
+  'guide.lying-dumbbell-triceps-extension.mistakes.0':
+    'Non allargare i gomiti e non spingere i manubri muovendo le spalle.',
   'guide.bodyweight-reverse-lunge.scope': 'Affondo indietro a corpo libero',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stai in piedi con i piedi alla larghezza del bacino e le braccia lungo i fianchi.',

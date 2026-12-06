@@ -125,6 +125,8 @@ export default {
     'Stående tåhævning med håndvægte',
   'catalog.exercise.bodyweight-floor-reverse-crunch':
     'Omvendt crunch på gulvet',
+  'catalog.exercise.lying-dumbbell-triceps-extension':
+    'Liggende tricepsekstension med håndvægte',
   'catalog.exercise.bodyweight-reverse-lunge': 'Baglæns udfald uden vægt',
   'catalog.exercise.dumbbell-reverse-lunge': 'Baglæns udfald med håndvægte',
   'catalog.exercise.bulgarian-split-squat': 'Bulgarsk split squat',

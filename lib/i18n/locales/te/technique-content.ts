@@ -903,6 +903,15 @@ export default {
     'తల, భుజపు ఎముకలు నేలపై ఉండాలి. మోకాళ్లను వంచే ఉంచండి.',
   'guide.bodyweight-floor-reverse-crunch.mistakes.0':
     'ఎక్కువ ఎత్తుకు వెళ్లడానికి కాళ్లను ఊపకండి లేదా మోకాళ్లను నిటారుగా చేయకండి.',
+  'guide.lying-dumbbell-triceps-extension.scope': 'పడుకుని డంబెల్ ట్రైసెప్స్ ఎక్స్‌టెన్షన్',
+  'guide.lying-dumbbell-triceps-extension.setup.0':
+    'సమతల బెంచ్‌పై వెల్లకిలా పడుకుని, పాదాలను నేలపై ఉంచి, ప్రతి చేతిలో ఒక డంబెల్ పట్టుకోండి. అరచేతులు ఎదురెదురుగా ఉండేలా చేతులను భుజాల పైన దాదాపు నిటారుగా ఉంచండి.',
+  'guide.lying-dumbbell-triceps-extension.movement.0':
+    'మోచేతులను వంచి డంబెల్స్‌ను తలకు ఇరువైపులా దించండి. తిరిగి ప్రారంభానికి రావడానికి మోచేతులను చాపండి.',
+  'guide.lying-dumbbell-triceps-extension.checks.0':
+    'తలను బెంచ్‌పై, మణికట్టులను నిటారుగా, పైచేతులను స్థిరంగా ఉంచండి.',
+  'guide.lying-dumbbell-triceps-extension.mistakes.0':
+    'మోచేతులను పక్కలకు విప్పవద్దు, భుజాలను కదిలించి బరువులను తోసవద్దు.',
   'guide.bodyweight-reverse-lunge.scope': 'శరీర బరువుతో రివర్స్ లంజ్',
   'guide.bodyweight-reverse-lunge.setup.0':
     'పాదాలను నడుము వెడల్పులో ఉంచి, చేతులను పక్కలకు వదిలి నిటారుగా నిలబడండి.',

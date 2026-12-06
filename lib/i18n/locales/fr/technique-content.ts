@@ -1343,6 +1343,21 @@ export default flattenTechniqueText({
       'Ne balancez pas les jambes et ne tendez pas les genoux pour monter plus haut.',
     ],
   },
+  'lying-dumbbell-triceps-extension': {
+    scope: 'Extension des triceps allongé avec haltères',
+    setup: [
+      'Allongez-vous sur un banc plat, pieds au sol et un haltère dans chaque main. Placez les bras presque tendus au-dessus des épaules, paumes face à face.',
+    ],
+    movement: [
+      'Pliez les coudes pour descendre les haltères de part et d’autre de la tête, puis tendez-les pour revenir.',
+    ],
+    checks: [
+      'Gardez la tête sur le banc, les poignets dans l’axe et le haut des bras stable.',
+    ],
+    mistakes: [
+      'N’écartez pas les coudes et ne poussez pas les haltères avec les épaules.',
+    ],
+  },
   'bodyweight-reverse-lunge': {
     scope: 'Fente arrière au poids du corps',
     setup: [

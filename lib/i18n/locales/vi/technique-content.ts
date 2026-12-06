@@ -931,6 +931,16 @@ export default {
     'Giữ đầu và bả vai trên sàn, đầu gối luôn gập.',
   'guide.bodyweight-floor-reverse-crunch.mistakes.0':
     'Không vung chân hoặc duỗi gối để nâng cao hơn.',
+  'guide.lying-dumbbell-triceps-extension.scope':
+    'Duỗi tay sau với tạ đơn trên ghế phẳng',
+  'guide.lying-dumbbell-triceps-extension.setup.0':
+    'Nằm ngửa trên ghế phẳng, đặt chân vững trên sàn và cầm mỗi tay một quả tạ đơn. Giữ tay gần duỗi thẳng phía trên vai, hai lòng bàn tay hướng vào nhau.',
+  'guide.lying-dumbbell-triceps-extension.movement.0':
+    'Gập khuỷu tay để hạ tạ xuống hai bên đầu, rồi duỗi khuỷu tay để trở lại vị trí ban đầu.',
+  'guide.lying-dumbbell-triceps-extension.checks.0':
+    'Giữ đầu trên ghế, cổ tay thẳng và bắp tay trên cố định.',
+  'guide.lying-dumbbell-triceps-extension.mistakes.0':
+    'Không để khuỷu tay xoè sang hai bên hoặc dùng vai đẩy tạ lên.',
   'guide.bodyweight-reverse-lunge.scope': 'Chùng chân lùi không tạ',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Đứng hai chân rộng bằng hông, hai tay thả dọc thân người.',

@@ -120,6 +120,8 @@ export default {
   'catalog.exercise.dumbbell-standing-calf-raise':
     'Stående tåhävning med hantlar',
   'catalog.exercise.bodyweight-floor-reverse-crunch': 'Omvänd crunch på golvet',
+  'catalog.exercise.lying-dumbbell-triceps-extension':
+    'Liggande tricepsextension med hantlar',
   'catalog.exercise.bodyweight-reverse-lunge': 'Bakåtutfall utan vikt',
   'catalog.exercise.dumbbell-reverse-lunge': 'Bakåtutfall med hantlar',
   'catalog.exercise.bulgarian-split-squat': 'Bulgariska utfall med hantlar',

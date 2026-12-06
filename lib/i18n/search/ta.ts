@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'lying-dumbbell-triceps-extension': [
+      'டம்பல் ஸ்கல் கிரஷர்',
+      'சமதள பெஞ்சில் டம்பல் ட்ரைசெப்ஸ் எக்ஸ்டென்ஷன்',
+      'படுத்த நிலையில் டம்பெல் ட்ரைசெப்ஸ் நீட்டிப்பு',
+    ],
     'bodyweight-floor-reverse-crunch': [
       'எடையில்லா ரிவர்ஸ் கிரஞ்ச்',
       'தரையில் தலைகீழ் கிரஞ்ச்',

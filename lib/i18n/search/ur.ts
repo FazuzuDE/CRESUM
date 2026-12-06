@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'lying-dumbbell-triceps-extension': [
+      'ڈمبل اسکل کرشر',
+      'فلیٹ بینچ پر ڈمبل ٹرائی سیپ ایکسٹینشن',
+      'لیٹ کر ڈمبل ٹرائی سیپ ایکسٹینشن',
+      'ڈمبل اسکَل کرشر',
+    ],
     'bodyweight-floor-reverse-crunch': [
       'فرش پر الٹا کرنچ',
       'بغیر وزن ریورس کرنچ',

@@ -121,6 +121,8 @@ export default {
   'catalog.exercise.dumbbell-standing-calf-raise': 'Stående tåhev med manualer',
   'catalog.exercise.bodyweight-floor-reverse-crunch':
     'Omvendt crunch på gulvet',
+  'catalog.exercise.lying-dumbbell-triceps-extension':
+    'Liggende tricepsekstensjon med manualer',
   'catalog.exercise.bodyweight-reverse-lunge': 'Bakoverutfall uten vekter',
   'catalog.exercise.dumbbell-reverse-lunge': 'Utfall bakover med manualer',
   'catalog.exercise.bulgarian-split-squat': 'Bulgarsk splittknebøy',

@@ -1027,6 +1027,16 @@ export default {
     'Trzymaj głowę i łopatki na podłodze, a kolana cały czas ugięte.',
   'guide.bodyweight-floor-reverse-crunch.mistakes.0':
     'Nie wymachuj nogami ani nie prostuj kolan, żeby unieść się wyżej.',
+  'guide.lying-dumbbell-triceps-extension.scope':
+    'Wyprost przedramion z hantlami w leżeniu',
+  'guide.lying-dumbbell-triceps-extension.setup.0':
+    'Połóż się na płaskiej ławce, oprzyj stopy o podłoże i weź po jednym hantlu do każdej ręki. Ręce trzymaj prawie wyprostowane nad barkami, dłońmi do siebie.',
+  'guide.lying-dumbbell-triceps-extension.movement.0':
+    'Zegnij łokcie i opuść hantle po obu stronach głowy. Wyprostuj łokcie, aby wrócić do pozycji wyjściowej.',
+  'guide.lying-dumbbell-triceps-extension.checks.0':
+    'Trzymaj głowę na ławce, nadgarstki prosto, a ramiona nieruchomo.',
+  'guide.lying-dumbbell-triceps-extension.mistakes.0':
+    'Nie rozstawiaj łokci na boki ani nie wypychaj hantli ruchem barków.',
   'guide.bodyweight-reverse-lunge.scope': 'Zakrok bez obciążenia',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stań ze stopami na szerokość bioder i ramionami wzdłuż tułowia.',

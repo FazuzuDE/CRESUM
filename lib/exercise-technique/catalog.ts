@@ -1394,6 +1394,23 @@ export const techniqueCatalog = {
     revision: 1,
     sources: ['ace-floor-reverse-crunch'],
   },
+  'lying-dumbbell-triceps-extension': {
+    scope: 'Lying Dumbbell Triceps Extension',
+    setup: [
+      'Lie on a flat bench with feet planted and one dumbbell in each hand. Start with arms almost straight above your shoulders and palms facing each other.',
+    ],
+    movement: [
+      'Bend your elbows to lower the dumbbells beside your head, then straighten your elbows to return.',
+    ],
+    checks: [
+      'Keep your head on the bench, wrists straight and upper arms steady.',
+    ],
+    mistakes: [
+      'Avoid flaring the elbows or moving the shoulders to press the weights.',
+    ],
+    revision: 1,
+    sources: ['fitour-lying-dumbbell-triceps'],
+  },
   'bodyweight-reverse-lunge': {
     revision: 1,
     scope: 'Bodyweight Reverse Lunge',

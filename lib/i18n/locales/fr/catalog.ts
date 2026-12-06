@@ -136,6 +136,8 @@ export default {
   'catalog.exercise.dumbbell-standing-calf-raise':
     'Extensions de mollets debout avec haltères',
   'catalog.exercise.bodyweight-floor-reverse-crunch': 'Crunch inversé au sol',
+  'catalog.exercise.lying-dumbbell-triceps-extension':
+    'Extension des triceps allongé avec haltères',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Fente arrière au poids du corps',
   'catalog.exercise.dumbbell-reverse-lunge': 'Fentes arrière aux haltères',

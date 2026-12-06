@@ -1031,6 +1031,16 @@ export default {
     'Mantenha a cabeça e as omoplatas no chão e os joelhos fletidos.',
   'guide.bodyweight-floor-reverse-crunch.mistakes.0':
     'Não balance as pernas nem estique os joelhos para subir mais.',
+  'guide.lying-dumbbell-triceps-extension.scope':
+    'Extensão de tríceps deitado com halteres',
+  'guide.lying-dumbbell-triceps-extension.setup.0':
+    'Deita-te num banco plano com os pés apoiados e um haltere em cada mão. Coloca os braços quase estendidos por cima dos ombros, com as palmas voltadas uma para a outra.',
+  'guide.lying-dumbbell-triceps-extension.movement.0':
+    'Flete os cotovelos para descer os halteres de ambos os lados da cabeça, depois estende os cotovelos para regressar.',
+  'guide.lying-dumbbell-triceps-extension.checks.0':
+    'Mantém a cabeça no banco, os pulsos alinhados e a parte superior dos braços estável.',
+  'guide.lying-dumbbell-triceps-extension.mistakes.0':
+    'Não abras os cotovelos nem empurres os halteres com os ombros.',
   'guide.bodyweight-reverse-lunge.scope': 'Afundo atrás sem peso',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Fica de pé com os pés à largura das ancas e os braços ao lado do corpo.',

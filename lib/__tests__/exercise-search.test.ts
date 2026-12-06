@@ -1006,3 +1006,23 @@ it('finds floor reverse crunches by localized labels and aliases', () => {
   expect(ids('обратные скручивания', 'ru')[0]).toBe('glute-ham-raise');
   expect(ids('скручивание лёжа', 'ru')[0]).toBe('bodyweight-floor-crunch');
 });
+
+it('finds lying dumbbell triceps extensions by localized labels and aliases', () => {
+  for (const locale of Object.keys(localeRegistry) as AppLocale[]) {
+    const title =
+      catalogs[locale]['catalog.exercise.lying-dumbbell-triceps-extension'];
+    for (const query of [
+      title,
+      ...searchAliases[locale].exercise['lying-dumbbell-triceps-extension'],
+    ]) {
+      expect(ids(query, locale)[0]).toBe('lying-dumbbell-triceps-extension');
+    }
+  }
+  expect(ids('французский жим лёжа', 'ru')[0]).toBe(
+    'lying-barbell-triceps-extension',
+  );
+  expect(ids('skullcrusher', 'en')[0]).toBe('lying-barbell-triceps-extension');
+  expect(ids('Dumbbell Overhead Triceps Extension', 'en')[0]).toBe(
+    'dumbbell-overhead-triceps-extension',
+  );
+});

@@ -3,6 +3,16 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'lying-dumbbell-triceps-extension': [
+      'dumbbell skull crusher',
+      'dumbbell skull crushers',
+      'DB skullcrusher',
+      'flat bench dumbbell triceps extensions',
+      'lying DB tricep extension',
+      'lying dumbbell tricep extensions',
+      'dumbbell skullcrusher',
+      'dumbbell skullcrushers',
+    ],
     'bodyweight-floor-reverse-crunch': [
       'floor reverse crunches',
       'bodyweight reverse crunch',

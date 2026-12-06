@@ -81,6 +81,10 @@ const bodyweightFloorReverseCrunchPair = {
   start: require('../assets/exercises/bodyweight-floor-reverse-crunch/start.webp'),
   finish: require('../assets/exercises/bodyweight-floor-reverse-crunch/finish.webp'),
 } as const;
+const lyingDumbbellTricepsExtensionPair = {
+  start: require('../assets/exercises/lying-dumbbell-triceps-extension/start.webp'),
+  finish: require('../assets/exercises/lying-dumbbell-triceps-extension/finish.webp'),
+} as const;
 const bodyweightReverseLungePair = {
   start: require('../assets/exercises/bodyweight-reverse-lunge/start.webp'),
   finish: require('../assets/exercises/bodyweight-reverse-lunge/finish.webp'),
@@ -539,6 +543,10 @@ const femalePairs: Readonly<
     start: require('../assets/exercises/bodyweight-floor-reverse-crunch/female/start.webp'),
     finish: require('../assets/exercises/bodyweight-floor-reverse-crunch/female/finish.webp'),
   },
+  'lying-dumbbell-triceps-extension': {
+    start: require('../assets/exercises/lying-dumbbell-triceps-extension/female/start.webp'),
+    finish: require('../assets/exercises/lying-dumbbell-triceps-extension/female/finish.webp'),
+  },
   'bodyweight-reverse-lunge': {
     start: require('../assets/exercises/bodyweight-reverse-lunge/female/start.webp'),
     finish: require('../assets/exercises/bodyweight-reverse-lunge/female/finish.webp'),
@@ -930,6 +938,8 @@ export function resolveExerciseArtwork(
     return dumbbellStandingCalfRaisePair[phase];
   if (variantId === 'bodyweight-floor-reverse-crunch')
     return bodyweightFloorReverseCrunchPair[phase];
+  if (variantId === 'lying-dumbbell-triceps-extension')
+    return lyingDumbbellTricepsExtensionPair[phase];
   if (variantId === 'bodyweight-reverse-lunge')
     return bodyweightReverseLungePair[phase];
   if (variantId === 'bodyweight-glute-bridge')

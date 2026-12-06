@@ -119,6 +119,8 @@ export default {
     'எடையின்றி நின்று கால்ஃப் ரெய்ஸ்',
   'catalog.exercise.dumbbell-standing-calf-raise': 'டம்பெலுடன் நின்று கால்ஃப் ரெய்ஸ்',
   'catalog.exercise.bodyweight-floor-reverse-crunch': 'தரையில் ரிவர்ஸ் கிரஞ்ச்',
+  'catalog.exercise.lying-dumbbell-triceps-extension':
+    'படுத்தபடி டம்பல் ட்ரைசெப்ஸ் எக்ஸ்டென்ஷன்',
   'catalog.exercise.bodyweight-reverse-lunge': 'உடல் எடையுடன் ரிவர்ஸ் லஞ்ச்',
   'catalog.exercise.dumbbell-reverse-lunge': 'டம்பெல் ரிவர்ஸ் லஞ்ச்',
   'catalog.exercise.bulgarian-split-squat': 'பல்கேரியன் ஸ்பிளிட் ஸ்குவாட்',

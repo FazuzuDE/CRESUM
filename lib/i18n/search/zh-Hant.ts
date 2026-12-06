@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'lying-dumbbell-triceps-extension': [
+      '平板椅啞鈴臂屈伸',
+      '仰臥啞鈴三頭肌伸展',
+      '啞鈴碎顱者',
+      '平板仰臥啞鈴三頭伸展',
+    ],
     'bodyweight-floor-reverse-crunch': ['仰臥反向捲腹', '徒手反向捲腹'],
     'dumbbell-standing-calf-raise': ['站姿啞鈴提踵', '手持啞鈴提踵'],
     'bodyweight-standing-calf-raise': ['徒手站姿提踵', '站姿無負重提踵'],

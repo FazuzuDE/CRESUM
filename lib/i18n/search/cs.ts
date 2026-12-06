@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'lying-dumbbell-triceps-extension': [
+      'francouzské tlaky s jednoručkami',
+      'extenze tricepsů s jednoručkami na rovné lavici',
+      'skull crusher s jednoručkami',
+      'tricepsové extenze s jednoručkami vleže',
+    ],
     'bodyweight-floor-reverse-crunch': [
       'obrácená zkracovačka na podlaze',
       'reverzní zkracovačky bez závaží',

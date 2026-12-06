@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'lying-dumbbell-triceps-extension': [
+      '덤벨 스컬 크러셔',
+      '누워서 덤벨 삼두 익스텐션',
+      '플랫 벤치 덤벨 스컬크러셔',
+      '라잉 덤벨 트라이셉 익스텐션',
+    ],
     'bodyweight-floor-reverse-crunch': [
       '맨몸 리버스 크런치',
       '바닥에서 하는 역 크런치',

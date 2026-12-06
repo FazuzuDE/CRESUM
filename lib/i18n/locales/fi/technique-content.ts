@@ -1028,6 +1028,16 @@ export default {
     'Pidä pää ja lapaluut alustalla sekä polvet koukussa koko liikkeen ajan.',
   'guide.bodyweight-floor-reverse-crunch.mistakes.0':
     'Älä heilauta jalkoja tai suorista polvia päästäksesi korkeammalle.',
+  'guide.lying-dumbbell-triceps-extension.scope':
+    'Makaava ojentajapunnerrus käsipainoilla',
+  'guide.lying-dumbbell-triceps-extension.setup.0':
+    'Asetu selinmakuulle tasapenkille, jalat tukevasti lattiassa ja käsipaino kummassakin kädessä. Pidä kädet lähes suorina hartioiden yläpuolella, kämmenet vastakkain.',
+  'guide.lying-dumbbell-triceps-extension.movement.0':
+    'Koukista kyynärpäitä ja laske käsipainot pään sivuille. Ojenna kyynärpäät ja palaa alkuasentoon.',
+  'guide.lying-dumbbell-triceps-extension.checks.0':
+    'Pidä pää penkillä, ranteet suorina ja olkavarret paikallaan.',
+  'guide.lying-dumbbell-triceps-extension.mistakes.0':
+    'Älä levitä kyynärpäitä sivuille tai työnnä painoja hartioilla.',
   'guide.bodyweight-reverse-lunge.scope': 'Askelkyykky taakse ilman painoja',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Seiso jalat lantion leveydellä ja kädet sivuilla.',
