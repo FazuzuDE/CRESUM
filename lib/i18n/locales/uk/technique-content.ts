@@ -1012,6 +1012,16 @@ export default {
     'Перевірте, чи немає надривів. Притисніть гумку серединою обох підошов і тримайте тулуб нерухомо.',
   'guide.bent-over-resistance-band-row.mistakes.0':
     'Не смикайте гумку, не піднімайте плечі й не випрямляйте тулуб під час тяги.',
+  'guide.bodyweight-standing-calf-raise.scope':
+    'Підйоми на носки стоячи без ваги',
+  'guide.bodyweight-standing-calf-raise.setup.0':
+    'Станьте прямо передньою частиною обох стоп на неслизький край низької стійкої сходинки. П’яти залиште вільними, коліна майже прямі.',
+  'guide.bodyweight-standing-calf-raise.movement.0':
+    'Плавно підніміть обидві п’яти, потім повільно опустіть їх у комфортній амплітуді.',
+  'guide.bodyweight-standing-calf-raise.checks.0':
+    'Рівномірно спирайтеся на передню частину обох стоп. За потреби злегка тримайтеся за стійку опору.',
+  'guide.bodyweight-standing-calf-raise.mistakes.0':
+    'Не пружиньте, не перекочуйтеся на зовнішні краї стоп і не відштовхуйтеся колінами.',
   'guide.bodyweight-reverse-lunge.scope': 'Випади назад без ваги',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Станьте прямо, стопи на ширині таза, руки вздовж тулуба.',

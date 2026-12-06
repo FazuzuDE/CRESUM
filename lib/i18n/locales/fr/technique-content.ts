@@ -1298,6 +1298,21 @@ export default flattenTechniqueText({
       'Ne tirez pas par à-coups, ne haussez pas les épaules et ne vous redressez pas pendant le tirage.',
     ],
   },
+  'bodyweight-standing-calf-raise': {
+    scope: 'Extensions de mollets debout au poids du corps',
+    setup: [
+      'Placez l’avant des deux pieds sur le bord antidérapant d’une marche basse et stable. Tenez-vous droit, les talons dans le vide et les genoux presque tendus.',
+    ],
+    movement: [
+      'Montez les deux talons sans à-coup, puis redescendez lentement dans une amplitude confortable.',
+    ],
+    checks: [
+      'Répartissez la pression sur les deux avant-pieds. Tenez-vous légèrement à un appui stable si nécessaire pour l’équilibre.',
+    ],
+    mistakes: [
+      'Ne rebondissez pas, ne roulez pas sur l’extérieur des pieds et ne prenez pas d’élan avec les genoux.',
+    ],
+  },
   'bodyweight-reverse-lunge': {
     scope: 'Fente arrière au poids du corps',
     setup: [

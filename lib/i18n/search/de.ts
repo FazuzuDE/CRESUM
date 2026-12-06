@@ -3,6 +3,14 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-standing-calf-raise': [
+      'stehendes Wadenheben ohne Gewichte',
+      'Wadenheben mit Körpergewicht',
+      'Wadenheben ohne Gewichte',
+      'Fersenheben ohne Gewicht',
+      'Wadenheben ohne Gerät',
+      'Wadenheben mit Eigengewicht',
+    ],
     'bent-over-resistance-band-row': [
       'Rudern vorgebeugt mit Gummiband',
       'vorgebeugtes Rudern mit Fitnessband',

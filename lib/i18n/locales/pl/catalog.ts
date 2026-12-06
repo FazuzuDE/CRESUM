@@ -140,6 +140,8 @@ export default {
   'catalog.exercise.bodyweight-floor-crunch': 'Spięcia brzucha na podłodze',
   'catalog.exercise.bent-over-resistance-band-row':
     'Wiosłowanie gumą w opadzie tułowia',
+  'catalog.exercise.bodyweight-standing-calf-raise':
+    'Wspięcia na palce stojąc bez obciążenia',
   'catalog.exercise.bodyweight-reverse-lunge': 'Zakrok bez obciążenia',
   'catalog.exercise.dumbbell-reverse-lunge': 'Zakroki z hantlami',
   'catalog.exercise.bulgarian-split-squat': 'Przysiad bułgarski',

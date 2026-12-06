@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-standing-calf-raise': [
+      'pohjenousut kehonpainolla',
+      'kantapäännosto ilman painoja',
+    ],
     'bent-over-resistance-band-row': [
       'kulmasoutu kuminauhalla',
       'seisten kulmasoutu vastusnauhalla',

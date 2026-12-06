@@ -3,6 +3,15 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-standing-calf-raise': [
+      'bodyweight calf raises',
+      'standing calf raises without weights',
+      'unweighted calf raises',
+      'bodyweight standing calf raises',
+      'standing calf raise no weight',
+      'bodyweight heel raises',
+      'bodyweight calf raise on step',
+    ],
     'bent-over-resistance-band-row': [
       'bent over band row',
       'standing bent-over band rows',

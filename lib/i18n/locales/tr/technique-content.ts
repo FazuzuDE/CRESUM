@@ -947,6 +947,16 @@ export default {
     'Bandı yırtık açısından kontrol et, her iki tabanın orta kısmının altında sabitle ve gövdeni sabit tut.',
   'guide.bent-over-resistance-band-row.mistakes.0':
     'Bandı aniden çekme, omuzlarını kaldırma ve çekerken doğrulma.',
+  'guide.bodyweight-standing-calf-raise.scope':
+    'Ağırlıksız ayakta baldır kaldırışı',
+  'guide.bodyweight-standing-calf-raise.setup.0':
+    'Alçak ve sağlam bir basamağın kaymaz kenarında her iki ayağının ön kısmıyla dik dur. Topukların boşta, dizlerin neredeyse düz olsun.',
+  'guide.bodyweight-standing-calf-raise.movement.0':
+    'İki topuğunu da yumuşakça kaldır, sonra rahat bir hareket aralığında yavaşça indir.',
+  'guide.bodyweight-standing-calf-raise.checks.0':
+    'Basıncı ayaklarının ön kısımlarına eşit dağıt. Denge gerekirse sağlam bir desteğe hafifçe tutun.',
+  'guide.bodyweight-standing-calf-raise.mistakes.0':
+    'Zıplama, ayaklarının dış kenarlarına yüklenme ve dizlerinden güç alarak yükselme.',
   'guide.bodyweight-reverse-lunge.scope': 'Vücut ağırlığıyla geriye hamle',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Ayakların kalça genişliğinde, kolların iki yanında olacak şekilde ayakta dur.',

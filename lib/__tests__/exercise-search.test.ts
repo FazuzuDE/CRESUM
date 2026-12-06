@@ -957,3 +957,18 @@ it('finds bent-over resistance band rows by localized labels and aliases', () =>
   expect(ids('barbell bent-over row', 'en')[0]).toBe('barbell-bent-over-row');
   expect(ids('seated cable row', 'en')[0]).toBe('seated-cable-row');
 });
+
+it('finds unweighted standing calf raises by localized labels and aliases', () => {
+  for (const locale of Object.keys(localeRegistry) as AppLocale[]) {
+    const title =
+      catalogs[locale]['catalog.exercise.bodyweight-standing-calf-raise'];
+    for (const query of [
+      title,
+      ...searchAliases[locale].exercise['bodyweight-standing-calf-raise'],
+    ]) {
+      expect(ids(query, locale)[0]).toBe('bodyweight-standing-calf-raise');
+    }
+  }
+  expect(ids('standing calf raise', 'en')[0]).toBe('standing-calf-raise');
+  expect(ids('seated calf raise', 'en')[0]).toBe('seated-calf-raise');
+});

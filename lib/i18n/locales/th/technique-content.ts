@@ -806,6 +806,15 @@ export default {
     'ตรวจว่ายางไม่ฉีก ใช้กลางฝ่าเท้าทั้งสองข้างเหยียบยางให้มั่น และให้ลำตัวอยู่นิ่ง',
   'guide.bent-over-resistance-band-row.mistakes.0':
     'อย่ากระชากยาง ยักไหล่ หรือยืดตัวตรงขณะดึง',
+  'guide.bodyweight-standing-calf-raise.scope': 'ยืนเขย่งปลายเท้าด้วยน้ำหนักตัว',
+  'guide.bodyweight-standing-calf-raise.setup.0':
+    'ยืนตัวตรงโดยวางส่วนหน้าของเท้าทั้งสองข้างบนขอบขั้นเตี้ยที่มั่นคงและไม่ลื่น ให้ส้นเท้าพ้นขอบและเข่าเกือบเหยียดตรง',
+  'guide.bodyweight-standing-calf-raise.movement.0':
+    'ยกส้นเท้าทั้งสองขึ้นอย่างนุ่มนวล แล้วค่อย ๆ ลดลงในช่วงที่สบาย',
+  'guide.bodyweight-standing-calf-raise.checks.0':
+    'ลงน้ำหนักที่ส่วนหน้าของเท้าทั้งสองให้เท่ากัน จับที่ยึดมั่นคงเบา ๆ หากต้องการทรงตัว',
+  'guide.bodyweight-standing-calf-raise.mistakes.0':
+    'อย่าเด้ง อย่าทิ้งน้ำหนักไปที่ขอบเท้าด้านนอก และอย่าใช้เข่าช่วยส่งแรง',
   'guide.bodyweight-reverse-lunge.scope': 'รีเวิร์สลันจ์ด้วยน้ำหนักตัว',
   'guide.bodyweight-reverse-lunge.setup.0':
     'ยืนให้เท้าห่างกันเท่าความกว้างสะโพกและปล่อยแขนข้างลำตัว',

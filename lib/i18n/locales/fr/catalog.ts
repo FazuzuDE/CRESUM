@@ -131,6 +131,8 @@ export default {
   'catalog.exercise.bodyweight-floor-crunch': 'Crunch au sol au poids du corps',
   'catalog.exercise.bent-over-resistance-band-row':
     'Rowing penché avec élastique',
+  'catalog.exercise.bodyweight-standing-calf-raise':
+    'Extensions de mollets debout au poids du corps',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Fente arrière au poids du corps',
   'catalog.exercise.dumbbell-reverse-lunge': 'Fentes arrière aux haltères',

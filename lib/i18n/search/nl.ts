@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-standing-calf-raise': [
+      'staande calf raises met lichaamsgewicht',
+      'staande hielheffingen zonder gewicht',
+    ],
     'bent-over-resistance-band-row': [
       'bent-over row met elastiek',
       'roeien voorover met een weerstandsband',

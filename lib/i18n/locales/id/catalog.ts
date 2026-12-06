@@ -119,6 +119,8 @@ export default {
   'catalog.exercise.bodyweight-floor-crunch': 'Crunch perut di lantai',
   'catalog.exercise.bent-over-resistance-band-row':
     'Bent-over row dengan resistance band',
+  'catalog.exercise.bodyweight-standing-calf-raise':
+    'Standing calf raise tanpa beban',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Reverse lunge dengan berat badan',
   'catalog.exercise.dumbbell-reverse-lunge': 'Lunge Mundur dengan Dumbel',

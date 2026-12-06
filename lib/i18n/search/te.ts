@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-standing-calf-raise': [
+      'బాడీవెయిట్ కాఫ్ రైజ్',
+      'బరువు లేకుండా మడమలు పైకెత్తడం',
+    ],
     'bent-over-resistance-band-row': [
       'బ్యాండ్‌తో ముందుకు వంగి రో',
       'కాళ్ల కింద బ్యాండ్‌తో రో',

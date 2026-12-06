@@ -120,6 +120,8 @@ export default {
   'catalog.exercise.bodyweight-floor-crunch': 'Vatsarutistus lattialla',
   'catalog.exercise.bent-over-resistance-band-row':
     'Kulmasoutu vastuskuminauhalla',
+  'catalog.exercise.bodyweight-standing-calf-raise':
+    'Seisten pohjenousu ilman painoja',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Askelkyykky taakse ilman painoja',
   'catalog.exercise.dumbbell-reverse-lunge': 'Taakseaskelkyykky käsipainoilla',

@@ -793,6 +793,15 @@ export default {
     '检查弹力带是否破损，用双脚脚掌中部踩牢弹力带，保持躯干不动。',
   'guide.bent-over-resistance-band-row.mistakes.0':
     '不要猛拉弹力带、耸肩或在拉动时站直。',
+  'guide.bodyweight-standing-calf-raise.scope': '自重站姿提踵',
+  'guide.bodyweight-standing-calf-raise.setup.0':
+    '站直，将双脚前脚掌放在稳固低台阶的防滑边缘。脚跟悬空，膝盖接近伸直。',
+  'guide.bodyweight-standing-calf-raise.movement.0':
+    '平稳抬起双脚脚跟，再在舒适范围内慢慢放低。',
+  'guide.bodyweight-standing-calf-raise.checks.0':
+    '让双脚前脚掌均匀受力。需要保持平衡时，可轻扶稳固的支撑物。',
+  'guide.bodyweight-standing-calf-raise.mistakes.0':
+    '不要弹跳、将重心滚向双脚外侧，或借膝盖发力。',
   'guide.bodyweight-reverse-lunge.scope': '自重反向弓步',
   'guide.bodyweight-reverse-lunge.setup.0':
     '双脚与髋同宽站立，双臂自然垂在身体两侧。',

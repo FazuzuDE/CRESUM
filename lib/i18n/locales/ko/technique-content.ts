@@ -962,6 +962,15 @@ export default {
     '밴드가 찢어지지 않았는지 확인하고 양쪽 발바닥 가운데로 밴드를 눌러 고정합니다. 몸통은 움직이지 않습니다.',
   'guide.bent-over-resistance-band-row.mistakes.0':
     '밴드를 확 잡아당기거나 어깨를 으쓱하거나 당길 때 몸을 일으키지 마세요.',
+  'guide.bodyweight-standing-calf-raise.scope': '맨몸 스탠딩 카프 레이즈',
+  'guide.bodyweight-standing-calf-raise.setup.0':
+    '낮고 안정적인 발판의 미끄럽지 않은 가장자리에 양쪽 앞발을 올리고 똑바로 섭니다. 뒤꿈치는 발판 밖에 두고 무릎은 거의 편 상태로 둡니다.',
+  'guide.bodyweight-standing-calf-raise.movement.0':
+    '두 뒤꿈치를 부드럽게 들어 올린 뒤 편안한 범위에서 천천히 내립니다.',
+  'guide.bodyweight-standing-calf-raise.checks.0':
+    '양쪽 앞발에 힘을 고르게 싣습니다. 균형이 필요하면 안정적인 지지대를 가볍게 잡으세요.',
+  'guide.bodyweight-standing-calf-raise.mistakes.0':
+    '반동을 쓰거나 발 바깥쪽에 체중을 싣거나 무릎으로 밀어 올리지 마세요.',
   'guide.bodyweight-reverse-lunge.scope': '맨몸 리버스 런지',
   'guide.bodyweight-reverse-lunge.setup.0':
     '발을 골반 너비로 벌려 서고 팔은 몸 옆에 둡니다.',

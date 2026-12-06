@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-standing-calf-raise': [
+      'باڈی ویٹ اسٹینڈنگ کاف ریز',
+      'بغیر وزن ایڑیاں اٹھانا',
+    ],
     'bent-over-resistance-band-row': [
       'بینٹ اوور بینڈ رو',
       'پاؤں کے نیچے بینڈ رکھ کر رو',

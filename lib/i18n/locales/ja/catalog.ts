@@ -122,6 +122,7 @@ export default {
   'catalog.exercise.bodyweight-floor-crunch': '床で行う自重クランチ',
   'catalog.exercise.bent-over-resistance-band-row':
     'チューブベントオーバーロー',
+  'catalog.exercise.bodyweight-standing-calf-raise': '立位の自重カーフレイズ',
   'catalog.exercise.bodyweight-reverse-lunge': '自重リバースランジ',
   'catalog.exercise.dumbbell-reverse-lunge': 'ダンベルリバースランジ',
   'catalog.exercise.bulgarian-split-squat': 'ブルガリアンスクワット',

@@ -967,6 +967,15 @@ export default {
     'دیکھیں کہ بینڈ کہیں پھٹا نہ ہو۔ اسے دونوں تلوؤں کے درمیانی حصے کے نیچے دبائیں اور دھڑ کو ساکن رکھیں۔',
   'guide.bent-over-resistance-band-row.mistakes.0':
     'بینڈ کو جھٹکا نہ دیں، کندھے نہ اچکائیں اور کھینچتے وقت سیدھے کھڑے نہ ہوں۔',
+  'guide.bodyweight-standing-calf-raise.scope': 'بغیر وزن کھڑے ہو کر کاف ریز',
+  'guide.bodyweight-standing-calf-raise.setup.0':
+    'کسی نیچی، مضبوط اور غیر پھسلواں سیڑھی کے کنارے پر دونوں پاؤں کے اگلے حصے رکھ کر سیدھے کھڑے ہوں۔ ایڑیاں کنارے سے باہر رکھیں اور گھٹنے تقریباً سیدھے رہنے دیں۔',
+  'guide.bodyweight-standing-calf-raise.movement.0':
+    'دونوں ایڑیاں نرمی سے اٹھائیں، پھر آرام دہ حد تک آہستہ سے نیچے لائیں۔',
+  'guide.bodyweight-standing-calf-raise.checks.0':
+    'دونوں پاؤں کے اگلے حصوں پر برابر دباؤ رکھیں۔ توازن کے لیے ضرورت ہو تو مضبوط سہارا ہلکے سے پکڑیں۔',
+  'guide.bodyweight-standing-calf-raise.mistakes.0':
+    'اچھلیں نہیں، وزن پاؤں کے بیرونی کناروں پر نہ ڈالیں اور گھٹنوں سے دھکا نہ دیں۔',
   'guide.bodyweight-reverse-lunge.scope': 'جسمانی وزن سے ریورس لنج',
   'guide.bodyweight-reverse-lunge.setup.0':
     'پاؤں کولہوں کی چوڑائی پر رکھ کر کھڑے ہوں اور بازو پہلوؤں میں رکھیں۔',

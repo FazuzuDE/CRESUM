@@ -129,6 +129,8 @@ export default {
   'catalog.exercise.bodyweight-floor-crunch': 'Crunch addominale a terra',
   'catalog.exercise.bent-over-resistance-band-row':
     'Rematore in piedi a busto inclinato con elastico',
+  'catalog.exercise.bodyweight-standing-calf-raise':
+    'Sollevamenti sui polpacci in piedi a corpo libero',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Affondo indietro a corpo libero',
   'catalog.exercise.dumbbell-reverse-lunge': 'Affondi indietro con manubri',

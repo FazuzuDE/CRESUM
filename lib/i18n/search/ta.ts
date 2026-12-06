@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-standing-calf-raise': [
+      'உடல் எடை கால்ஃப் ரெய்ஸ்',
+      'எடை இல்லாமல் குதிகால் உயர்த்தல்',
+    ],
     'bent-over-resistance-band-row': [
       'பேண்டுடன் குனிந்து ரோ',
       'காலடியில் பேண்ட் வைத்து ரோ',

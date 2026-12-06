@@ -904,6 +904,15 @@ export default {
     'Kiểm tra dây không bị rách, giữ dây dưới giữa lòng cả hai bàn chân và giữ thân người cố định.',
   'guide.bent-over-resistance-band-row.mistakes.0':
     'Không giật dây, nhún vai hoặc đứng thẳng lên khi kéo.',
+  'guide.bodyweight-standing-calf-raise.scope': 'Đứng nhón gót không tạ',
+  'guide.bodyweight-standing-calf-raise.setup.0':
+    'Đứng thẳng, đặt phần trước của cả hai bàn chân trên mép chống trượt của bậc thấp chắc chắn. Để gót tự do và giữ đầu gối gần như thẳng.',
+  'guide.bodyweight-standing-calf-raise.movement.0':
+    'Nâng cả hai gót lên êm, rồi hạ chậm trong biên độ thoải mái.',
+  'guide.bodyweight-standing-calf-raise.checks.0':
+    'Chia đều áp lực lên phần trước của hai bàn chân. Nếu cần giữ thăng bằng, hãy vịn nhẹ vào điểm tựa chắc chắn.',
+  'guide.bodyweight-standing-calf-raise.mistakes.0':
+    'Không nhún bật, dồn lực ra mép ngoài bàn chân hoặc dùng đầu gối để lấy đà.',
   'guide.bodyweight-reverse-lunge.scope': 'Chùng chân lùi không tạ',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Đứng hai chân rộng bằng hông, hai tay thả dọc thân người.',

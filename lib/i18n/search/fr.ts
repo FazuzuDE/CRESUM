@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-standing-calf-raise': [
+      'élévations des talons sans charge',
+      'mollets debout sans poids',
+    ],
     'bent-over-resistance-band-row': [
       'tirage buste penché avec élastique',
       'rowing avec bande de résistance sous les pieds',

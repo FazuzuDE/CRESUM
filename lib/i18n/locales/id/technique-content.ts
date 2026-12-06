@@ -989,6 +989,16 @@ export default {
     'Periksa apakah karet sobek, jepit di bawah bagian tengah kedua telapak kaki, dan jaga badan tetap diam.',
   'guide.bent-over-resistance-band-row.mistakes.0':
     'Jangan menyentak karet, mengangkat bahu, atau menegakkan badan saat menarik.',
+  'guide.bodyweight-standing-calf-raise.scope':
+    'Standing calf raise tanpa beban',
+  'guide.bodyweight-standing-calf-raise.setup.0':
+    'Berdiri tegak dengan bagian depan kedua telapak kaki di tepi anak tangga rendah yang kukuh dan tidak licin. Biarkan tumit menggantung dan lutut hampir lurus.',
+  'guide.bodyweight-standing-calf-raise.movement.0':
+    'Angkat kedua tumit dengan halus, lalu turunkan perlahan dalam rentang yang nyaman.',
+  'guide.bodyweight-standing-calf-raise.checks.0':
+    'Bagi tekanan secara merata pada kedua bagian depan kaki. Pegang penopang yang kukuh dengan ringan jika perlu untuk menjaga keseimbangan.',
+  'guide.bodyweight-standing-calf-raise.mistakes.0':
+    'Jangan memantul, menumpu pada sisi luar kaki, atau mendorong dengan lutut.',
   'guide.bodyweight-reverse-lunge.scope': 'Reverse lunge dengan berat badan',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Berdiri dengan kaki selebar pinggul dan lengan di sisi tubuh.',

@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-standing-calf-raise': [
+      'elevación de talones sin peso',
+      'gemelos de pie con peso corporal',
+    ],
     'bent-over-resistance-band-row': [
       'remo con banda en inclinación',
       'remos inclinados con banda',

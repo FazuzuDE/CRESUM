@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'bodyweight-standing-calf-raise': [
+      'বডিওয়েট স্ট্যান্ডিং কাফ রেইজ',
+      'ওজন ছাড়া গোড়ালি তোলা',
+    ],
     'bent-over-resistance-band-row': [
       'ব্যান্ড দিয়ে বেন্ট ওভার রো',
       'পায়ের নিচে ব্যান্ড রেখে রো',

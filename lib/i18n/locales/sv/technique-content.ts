@@ -987,6 +987,15 @@ export default {
     'Kontrollera att bandet inte har revor, håll fast det under mitten av båda fotsulorna och håll överkroppen stilla.',
   'guide.bent-over-resistance-band-row.mistakes.0':
     'Ryck inte i bandet, dra inte upp axlarna och räta inte upp kroppen under draget.',
+  'guide.bodyweight-standing-calf-raise.scope': 'Stående tåhävning utan vikt',
+  'guide.bodyweight-standing-calf-raise.setup.0':
+    'Stå upprätt med båda framfötterna på den halksäkra kanten av ett lågt, stadigt steg. Låt hälarna hänga fritt och håll knäna nästan raka.',
+  'guide.bodyweight-standing-calf-raise.movement.0':
+    'Lyft båda hälarna mjukt och sänk dem sedan långsamt inom en bekväm rörelsebana.',
+  'guide.bodyweight-standing-calf-raise.checks.0':
+    'Fördela trycket jämnt över båda framfötterna. Håll lätt i ett stadigt stöd om det behövs för balansen.',
+  'guide.bodyweight-standing-calf-raise.mistakes.0':
+    'Studsa inte, rulla inte ut på fötternas utsidor och skjut inte ifrån med knäna.',
   'guide.bodyweight-reverse-lunge.scope': 'Bakåtutfall utan vikt',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stå med fötterna höftbrett isär och armarna längs sidorna.',

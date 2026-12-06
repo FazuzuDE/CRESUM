@@ -129,6 +129,8 @@ export default {
   'catalog.exercise.bodyweight-floor-crunch': 'Crunch abdominal en el suelo',
   'catalog.exercise.bent-over-resistance-band-row':
     'Remo inclinado con banda elástica',
+  'catalog.exercise.bodyweight-standing-calf-raise':
+    'Elevaciones de talones de pie sin peso',
   'catalog.exercise.bodyweight-reverse-lunge': 'Zancada hacia atrás sin peso',
   'catalog.exercise.dumbbell-reverse-lunge':
     'Zancada hacia atrás con mancuernas',

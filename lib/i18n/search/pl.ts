@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-standing-calf-raise': [
+      'wspięcia na palce z masą własnego ciała',
+      'wspięcie na palce bez ciężaru',
+    ],
     'bent-over-resistance-band-row': [
       'wiosłowanie z gumą w pochyleniu',
       'wiosłowanie z gumą pod stopami',
