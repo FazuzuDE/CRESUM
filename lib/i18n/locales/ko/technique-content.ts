@@ -980,6 +980,15 @@ export default {
     '팔을 움직이지 말고 양쪽 앞발에 힘을 고르게 싣습니다.',
   'guide.dumbbell-standing-calf-raise.mistakes.0':
     '반동을 쓰거나 발 바깥쪽에 체중을 싣거나 무릎으로 밀어 올리지 마세요.',
+  'guide.bodyweight-floor-reverse-crunch.scope': '바닥 리버스 크런치',
+  'guide.bodyweight-floor-reverse-crunch.setup.0':
+    '등을 대고 누워 양옆 바닥에 손바닥을 댑니다. 어깨를 바닥에 둔 채 무릎을 굽혀 발을 들어 올립니다.',
+  'guide.bodyweight-floor-reverse-crunch.movement.0':
+    '숨을 내쉬면서 골반을 갈비뼈 쪽으로 말아 꼬리뼈를 살짝 띄웁니다. 골반을 천천히 시작 위치로 내립니다.',
+  'guide.bodyweight-floor-reverse-crunch.checks.0':
+    '머리와 날개뼈는 바닥에 두고 무릎은 계속 굽힌 상태를 유지합니다.',
+  'guide.bodyweight-floor-reverse-crunch.mistakes.0':
+    '높이 올리려고 다리를 휘두르거나 무릎을 펴지 않습니다.',
   'guide.bodyweight-reverse-lunge.scope': '맨몸 리버스 런지',
   'guide.bodyweight-reverse-lunge.setup.0':
     '발을 골반 너비로 벌려 서고 팔은 몸 옆에 둡니다.',

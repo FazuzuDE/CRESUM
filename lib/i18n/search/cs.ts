@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-floor-reverse-crunch': [
+      'obrácená zkracovačka na podlaze',
+      'reverzní zkracovačky bez závaží',
+    ],
     'dumbbell-standing-calf-raise': [
       'výpony na špičky s činkami',
       'výpon s jednoručkami',

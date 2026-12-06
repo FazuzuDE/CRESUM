@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'bodyweight-floor-reverse-crunch': [
+      'মেঝেতে উল্টো ক্রাঞ্চ',
+      'ওজন ছাড়া রিভার্স ক্রাঞ্চ',
+    ],
     'dumbbell-standing-calf-raise': [
       'স্ট্যান্ডিং ডাম্বেল কাফ রেইজ',
       'ডাম্বেল নিয়ে গোড়ালি তোলা',

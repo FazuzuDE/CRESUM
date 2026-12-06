@@ -1008,6 +1008,15 @@ export default {
     'Mantén los brazos quietos y reparte la presión entre ambos antepiés.',
   'guide.dumbbell-standing-calf-raise.mistakes.0':
     'No rebotes, no cargues el borde exterior de los pies y no te impulses con las rodillas.',
+  'guide.bodyweight-floor-reverse-crunch.scope': 'Crunch inverso en el suelo',
+  'guide.bodyweight-floor-reverse-crunch.setup.0':
+    'Túmbate boca arriba con las palmas en el suelo a los lados, los hombros apoyados y los pies levantados con las rodillas flexionadas.',
+  'guide.bodyweight-floor-reverse-crunch.movement.0':
+    'Exhala y enrolla la pelvis hacia las costillas hasta levantar ligeramente el cóccix. Baja la pelvis despacio a la posición inicial.',
+  'guide.bodyweight-floor-reverse-crunch.checks.0':
+    'Mantén la cabeza y los omóplatos apoyados y las rodillas flexionadas durante todo el movimiento.',
+  'guide.bodyweight-floor-reverse-crunch.mistakes.0':
+    'No balancees las piernas ni estires las rodillas para ganar altura.',
   'guide.bodyweight-reverse-lunge.scope': 'Zancada hacia atrás sin peso',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Ponte de pie con los pies a la anchura de las caderas y los brazos a los lados.',

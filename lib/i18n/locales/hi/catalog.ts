@@ -113,6 +113,7 @@ export default {
   'catalog.exercise.bent-over-resistance-band-row': 'रेज़िस्टेंस बैंड बेंट-ओवर रो',
   'catalog.exercise.bodyweight-standing-calf-raise': 'बिना वजन खड़े होकर काफ़ रेज़',
   'catalog.exercise.dumbbell-standing-calf-raise': 'डंबल के साथ खड़े होकर काफ़ रेज़',
+  'catalog.exercise.bodyweight-floor-reverse-crunch': 'फर्श पर रिवर्स क्रंच',
   'catalog.exercise.bodyweight-reverse-lunge': 'बॉडीवेट रिवर्स लंज',
   'catalog.exercise.dumbbell-reverse-lunge': 'डंबल रिवर्स लंज',
   'catalog.exercise.bulgarian-split-squat': 'बल्गेरियन स्प्लिट स्क्वाट',

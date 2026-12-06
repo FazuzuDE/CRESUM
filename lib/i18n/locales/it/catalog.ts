@@ -133,6 +133,7 @@ export default {
     'Sollevamenti sui polpacci in piedi a corpo libero',
   'catalog.exercise.dumbbell-standing-calf-raise':
     'Sollevamenti sui polpacci in piedi con manubri',
+  'catalog.exercise.bodyweight-floor-reverse-crunch': 'Crunch inverso a terra',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Affondo indietro a corpo libero',
   'catalog.exercise.dumbbell-reverse-lunge': 'Affondi indietro con manubri',

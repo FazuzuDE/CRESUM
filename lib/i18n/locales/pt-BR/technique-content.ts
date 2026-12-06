@@ -990,6 +990,15 @@ export default {
     'Mantenha os braços parados e distribua a pressão entre as partes da frente dos dois pés.',
   'guide.dumbbell-standing-calf-raise.mistakes.0':
     'Não faça movimentos de mola, não tombe para as bordas externas dos pés e não use os joelhos para ganhar impulso.',
+  'guide.bodyweight-floor-reverse-crunch.scope': 'Abdominal reverso no chão',
+  'guide.bodyweight-floor-reverse-crunch.setup.0':
+    'Deite de costas com as palmas no chão ao lado do corpo. Mantenha os ombros apoiados e levante os pés com os joelhos flexionados.',
+  'guide.bodyweight-floor-reverse-crunch.movement.0':
+    'Solte o ar e enrole a pelve em direção às costelas até levantar levemente o cóccix. Baixe a pelve devagar à posição inicial.',
+  'guide.bodyweight-floor-reverse-crunch.checks.0':
+    'Mantenha a cabeça e as escápulas apoiadas e os joelhos flexionados.',
+  'guide.bodyweight-floor-reverse-crunch.mistakes.0':
+    'Não balance as pernas nem estenda os joelhos para subir mais.',
   'guide.bodyweight-reverse-lunge.scope': 'Afundo reverso sem peso',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Fique em pé com os pés na largura do quadril e os braços ao lado do corpo.',

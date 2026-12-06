@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-floor-reverse-crunch': [
+      'abdominal invertido no chão',
+      'crunches inversos sem carga',
+    ],
     'dumbbell-standing-calf-raise': [
       'elevações de gémeos com halteres',
       'elevação de calcanhares com halteres',

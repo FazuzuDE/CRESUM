@@ -123,6 +123,8 @@ export default {
     'Stående tåhævning uden vægt',
   'catalog.exercise.dumbbell-standing-calf-raise':
     'Stående tåhævning med håndvægte',
+  'catalog.exercise.bodyweight-floor-reverse-crunch':
+    'Omvendt crunch på gulvet',
   'catalog.exercise.bodyweight-reverse-lunge': 'Baglæns udfald uden vægt',
   'catalog.exercise.dumbbell-reverse-lunge': 'Baglæns udfald med håndvægte',
   'catalog.exercise.bulgarian-split-squat': 'Bulgarsk split squat',

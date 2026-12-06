@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'bodyweight-floor-reverse-crunch': [
+      '맨몸 리버스 크런치',
+      '바닥에서 하는 역 크런치',
+    ],
     'dumbbell-standing-calf-raise': [
       '서서 덤벨 카프 레이즈',
       '덤벨 들고 뒤꿈치 들기',

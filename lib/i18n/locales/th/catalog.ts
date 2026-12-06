@@ -111,6 +111,7 @@ export default {
   'catalog.exercise.bent-over-resistance-band-row': 'เบนต์โอเวอร์โรว์ด้วยยางยืด',
   'catalog.exercise.bodyweight-standing-calf-raise': 'ยืนเขย่งปลายเท้าด้วยน้ำหนักตัว',
   'catalog.exercise.dumbbell-standing-calf-raise': 'ยืนเขย่งปลายเท้าพร้อมดัมเบล',
+  'catalog.exercise.bodyweight-floor-reverse-crunch': 'รีเวิร์สครันช์บนพื้น',
   'catalog.exercise.bodyweight-reverse-lunge': 'รีเวิร์สลันจ์ด้วยน้ำหนักตัว',
   'catalog.exercise.dumbbell-reverse-lunge': 'ลันจ์ถอยหลังด้วยดัมเบล',
   'catalog.exercise.bulgarian-split-squat': 'บัลแกเรียนสปลิตสควอตด้วยดัมเบล',

@@ -123,6 +123,7 @@ export default {
   'catalog.exercise.bodyweight-standing-calf-raise':
     'رفع الكعبين واقفًا بوزن الجسم',
   'catalog.exercise.dumbbell-standing-calf-raise': 'رفع الكعبين واقفًا بالدمبل',
+  'catalog.exercise.bodyweight-floor-reverse-crunch': 'كرنش عكسي على الأرض',
   'catalog.exercise.bodyweight-reverse-lunge': 'اندفاع خلفي بوزن الجسم',
   'catalog.exercise.dumbbell-reverse-lunge': 'اندفاع خلفي بالدمبل',
   'catalog.exercise.bulgarian-split-squat': 'قرفصاء بلغارية',

@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'bodyweight-floor-reverse-crunch': [
+      '自重リバースクランチ',
+      '床の逆クランチ',
+    ],
     'dumbbell-standing-calf-raise': [
       'ダンベルスタンディングカーフレイズ',
       'ダンベルでかかと上げ',

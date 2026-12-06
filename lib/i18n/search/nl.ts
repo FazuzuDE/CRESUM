@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-floor-reverse-crunch': [
+      'reverse crunch op de vloer',
+      'omgekeerde crunches op de vloer',
+    ],
     'dumbbell-standing-calf-raise': [
       'dumbbell calf raises staand',
       'staande hielheffingen met dumbbells',

@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-floor-reverse-crunch': [
+      'omvända crunches på golvet',
+      'reverse crunch på golvet',
+    ],
     'dumbbell-standing-calf-raise': [
       'tåhävningar med hantlar',
       'stående vadpress med hantlar',

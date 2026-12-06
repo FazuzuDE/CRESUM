@@ -1017,6 +1017,16 @@ export default {
     'Utrzymuj ręce nieruchomo i rozłóż nacisk równo na przodostopie obu stóp.',
   'guide.dumbbell-standing-calf-raise.mistakes.0':
     'Nie odbijaj się, nie przenoś ciężaru na zewnętrzne krawędzie stóp ani nie wybijaj się z kolan.',
+  'guide.bodyweight-floor-reverse-crunch.scope':
+    'Odwrotne spięcia brzucha na podłodze',
+  'guide.bodyweight-floor-reverse-crunch.setup.0':
+    'Połóż się na plecach i oprzyj dłonie po bokach o podłogę. Zostaw barki na podłożu i unieś stopy przy ugiętych kolanach.',
+  'guide.bodyweight-floor-reverse-crunch.movement.0':
+    'Z wydechem podwiń miednicę w stronę żeber, aż kość ogonowa lekko się uniesie. Powoli opuść miednicę do pozycji wyjściowej.',
+  'guide.bodyweight-floor-reverse-crunch.checks.0':
+    'Trzymaj głowę i łopatki na podłodze, a kolana cały czas ugięte.',
+  'guide.bodyweight-floor-reverse-crunch.mistakes.0':
+    'Nie wymachuj nogami ani nie prostuj kolan, żeby unieść się wyżej.',
   'guide.bodyweight-reverse-lunge.scope': 'Zakrok bez obciążenia',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stań ze stopami na szerokość bioder i ramionami wzdłuż tułowia.',

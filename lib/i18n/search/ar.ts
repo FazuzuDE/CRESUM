@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'bodyweight-floor-reverse-crunch': [
+      'تمرين الكرنش العكسي على الأرض',
+      'كرنش عكسي دون أوزان',
+    ],
     'dumbbell-standing-calf-raise': [
       'رفع الكعبين بالدامبل',
       'تمرين السمانة واقفًا بالدمبل',

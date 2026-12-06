@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-floor-reverse-crunch': [
+      'Reverse Crunches am Boden',
+      'umgekehrte Crunches am Boden',
+      'Beckenheben für den Bauch am Boden',
+      'Reverse Crunch im Liegen',
+      'Reverse Crunch ohne Zusatzgewicht',
+    ],
     'dumbbell-standing-calf-raise': [
       'stehendes Kurzhantel-Wadenheben',
       'Fersenheben mit Kurzhanteln',

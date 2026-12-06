@@ -1018,6 +1018,15 @@ export default {
     'Mantieni ferme le braccia e distribuisci la pressione su entrambi gli avampiedi.',
   'guide.dumbbell-standing-calf-raise.mistakes.0':
     'Non rimbalzare, non spostare il peso sul bordo esterno dei piedi e non darti slancio con le ginocchia.',
+  'guide.bodyweight-floor-reverse-crunch.scope': 'Crunch inverso a terra',
+  'guide.bodyweight-floor-reverse-crunch.setup.0':
+    'Sdraiati supino con i palmi a terra ai lati, le spalle appoggiate, le ginocchia piegate e i piedi sollevati.',
+  'guide.bodyweight-floor-reverse-crunch.movement.0':
+    'Espira e avvolgi il bacino verso le costole, sollevando appena il coccige. Riporta lentamente il bacino alla posizione iniziale.',
+  'guide.bodyweight-floor-reverse-crunch.checks.0':
+    'Tieni la testa e le scapole a terra e le ginocchia piegate per tutto il movimento.',
+  'guide.bodyweight-floor-reverse-crunch.mistakes.0':
+    'Non slanciare le gambe e non distendere le ginocchia per salire di più.',
   'guide.bodyweight-reverse-lunge.scope': 'Affondo indietro a corpo libero',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stai in piedi con i piedi alla larghezza del bacino e le braccia lungo i fianchi.',

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-floor-reverse-crunch': [
+      'encogimiento inverso en el suelo',
+      'crunches inversos en el suelo',
+      'abdominal inverso en el suelo',
+    ],
     'dumbbell-standing-calf-raise': [
       'elevación de talones con mancuernas',
       'gemelos con mancuernas de pie',

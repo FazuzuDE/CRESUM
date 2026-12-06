@@ -122,6 +122,7 @@ export default {
     'Ağırlıksız ayakta baldır kaldırışı',
   'catalog.exercise.dumbbell-standing-calf-raise':
     'Dambılla ayakta baldır kaldırışı',
+  'catalog.exercise.bodyweight-floor-reverse-crunch': 'Yerde ters crunch',
   'catalog.exercise.bodyweight-reverse-lunge': 'Vücut ağırlığıyla geriye hamle',
   'catalog.exercise.dumbbell-reverse-lunge': 'Dambılla geri hamle',
   'catalog.exercise.bulgarian-split-squat': 'Bulgar squat',

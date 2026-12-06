@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'bodyweight-floor-reverse-crunch': [
+      'crunch terbalik di lantai',
+      'reverse crunch tanpa beban',
+    ],
     'dumbbell-standing-calf-raise': [
       'calf raise berdiri dengan dumbbell',
       'angkat tumit dengan dumbel',

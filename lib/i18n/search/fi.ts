@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-floor-reverse-crunch': [
+      'käänteiset vatsarutistukset lattialla',
+      'reverse crunch ilman painoja',
+    ],
     'dumbbell-standing-calf-raise': [
       'pohjenousut käsipainoilla',
       'kantapäännosto käsipainoilla',

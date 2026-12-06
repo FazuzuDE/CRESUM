@@ -967,6 +967,15 @@ export default {
     'Kollarını sabit tut ve basıncı iki ayağının ön kısımlarına eşit dağıt.',
   'guide.dumbbell-standing-calf-raise.mistakes.0':
     'Zıplama, ayaklarının dış kenarlarına yüklenme ve dizlerinden güç alarak yükselme.',
+  'guide.bodyweight-floor-reverse-crunch.scope': 'Yerde ters crunch',
+  'guide.bodyweight-floor-reverse-crunch.setup.0':
+    'Sırt üstü yat, avuçlarını yanlarda yere koy. Omuzların yerdeyken dizlerini büküp ayaklarını kaldır.',
+  'guide.bodyweight-floor-reverse-crunch.movement.0':
+    'Nefes verirken pelvisini kaburgalarına doğru kıvır, kuyruk sokumunu hafifçe kaldır. Pelvisini yavaşça başlangıç pozisyonuna indir.',
+  'guide.bodyweight-floor-reverse-crunch.checks.0':
+    'Başını ve kürek kemiklerini yerde, dizlerini bükülü tut.',
+  'guide.bodyweight-floor-reverse-crunch.mistakes.0':
+    'Daha yükseğe çıkmak için bacaklarını savurma veya dizlerini düzleştirme.',
   'guide.bodyweight-reverse-lunge.scope': 'Vücut ağırlığıyla geriye hamle',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Ayakların kalça genişliğinde, kolların iki yanında olacak şekilde ayakta dur.',

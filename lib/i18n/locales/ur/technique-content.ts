@@ -985,6 +985,15 @@ export default {
     'بازو ساکن رکھیں اور پاؤں کے اگلے حصوں پر برابر دباؤ رکھیں۔',
   'guide.dumbbell-standing-calf-raise.mistakes.0':
     'اچھلیں نہیں، وزن پاؤں کے بیرونی کناروں پر نہ ڈالیں اور گھٹنوں سے دھکا نہ دیں۔',
+  'guide.bodyweight-floor-reverse-crunch.scope': 'فرش پر ریورس کرنچ',
+  'guide.bodyweight-floor-reverse-crunch.setup.0':
+    'پیٹھ کے بل لیٹیں، ہتھیلیاں جسم کے دونوں طرف فرش پر رکھیں۔ کندھے فرش پر رہنے دیں اور گھٹنے موڑ کر پاؤں اٹھائیں۔',
+  'guide.bodyweight-floor-reverse-crunch.movement.0':
+    'سانس چھوڑتے ہوئے کولہوں کو پسلیوں کی طرف سمیٹیں تاکہ ریڑھ کی آخری ہڈی ذرا سی اٹھ جائے۔ کولہوں کو آہستہ سے ابتدائی حالت میں واپس لائیں۔',
+  'guide.bodyweight-floor-reverse-crunch.checks.0':
+    'سر اور کندھوں کی پچھلی ہڈیاں فرش پر رکھیں اور گھٹنے مڑے رہنے دیں۔',
+  'guide.bodyweight-floor-reverse-crunch.mistakes.0':
+    'زیادہ اوپر جانے کے لیے ٹانگوں کو جھٹکا نہ دیں اور گھٹنے سیدھے نہ کریں۔',
   'guide.bodyweight-reverse-lunge.scope': 'جسمانی وزن سے ریورس لنج',
   'guide.bodyweight-reverse-lunge.setup.0':
     'پاؤں کولہوں کی چوڑائی پر رکھ کر کھڑے ہوں اور بازو پہلوؤں میں رکھیں۔',

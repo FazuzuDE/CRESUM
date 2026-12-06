@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-floor-reverse-crunch': [
+      'నేలపై రివర్స్ క్రంచెస్',
+      'బరువు లేకుండా రివర్స్ క్రంచ్',
+    ],
     'dumbbell-standing-calf-raise': [
       'స్టాండింగ్ డంబెల్ కాఫ్ రైజ్',
       'డంబెల్స్‌తో మడమలు పైకెత్తడం',

@@ -908,6 +908,15 @@ export default {
     'হাত স্থির রেখে দুই পায়ের সামনের অংশে সমান চাপ দিন।',
   'guide.dumbbell-standing-calf-raise.mistakes.0':
     'লাফাবেন না, পায়ের বাইরের দিকে ভর সরাবেন না, হাঁটু দিয়ে ধাক্কা দেবেন না।',
+  'guide.bodyweight-floor-reverse-crunch.scope': 'মেঝেতে রিভার্স ক্রাঞ্চ',
+  'guide.bodyweight-floor-reverse-crunch.setup.0':
+    'চিত হয়ে শুয়ে শরীরের পাশে হাতের তালু মেঝেতে রাখুন। কাঁধ মেঝেতে রেখে হাঁটু ভাঁজ করে পা তুলুন।',
+  'guide.bodyweight-floor-reverse-crunch.movement.0':
+    'শ্বাস ছেড়ে শ্রোণি পাঁজরের দিকে গুটিয়ে লেজের হাড় সামান্য তুলুন। ধীরে শ্রোণি নামিয়ে শুরুর অবস্থায় ফিরুন।',
+  'guide.bodyweight-floor-reverse-crunch.checks.0':
+    'মাথা ও কাঁধের পাতা মেঝেতে রাখুন এবং হাঁটু ভাঁজ করে রাখুন।',
+  'guide.bodyweight-floor-reverse-crunch.mistakes.0':
+    'বেশি ওপরে ওঠার জন্য পা দোলাবেন না বা হাঁটু সোজা করবেন না।',
   'guide.bodyweight-reverse-lunge.scope': 'বডিওয়েট রিভার্স লাঞ্জ',
   'guide.bodyweight-reverse-lunge.setup.0':
     'পা নিতম্বের সমান ফাঁক রেখে দাঁড়ান, হাত শরীরের পাশে রাখুন।',

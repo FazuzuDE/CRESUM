@@ -3,6 +3,18 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-floor-reverse-crunch': [
+      'обратное скручивание на полу',
+      'обратные скручивания без веса',
+      'обратный кранч на полу',
+      'обратные кранчи лёжа',
+      'подкручивание таза лёжа',
+      'обратные скручивания на полу',
+      'обратные скручивания лёжа',
+      'обратных скручиваний на полу',
+      'обратный кранч лёжа',
+      'подкручивание таза на полу',
+    ],
     'dumbbell-standing-calf-raise': [
       'подъём на носки с гантелями',
       'подъёмы на икры с гантелями',

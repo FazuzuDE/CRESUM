@@ -123,6 +123,8 @@ export default {
     'Standing calf raise tanpa beban',
   'catalog.exercise.dumbbell-standing-calf-raise':
     'Standing calf raise dengan dumbel',
+  'catalog.exercise.bodyweight-floor-reverse-crunch':
+    'Reverse crunch di lantai',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Reverse lunge dengan berat badan',
   'catalog.exercise.dumbbell-reverse-lunge': 'Lunge Mundur dengan Dumbel',

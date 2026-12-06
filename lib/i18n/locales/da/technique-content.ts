@@ -1018,6 +1018,15 @@ export default {
     'Hold armene stille, og fordel trykket jævnt på begge forfødder.',
   'guide.dumbbell-standing-calf-raise.mistakes.0':
     'Undgå at fjedre, rulle ud på ydersiden af fødderne eller sætte af med knæene.',
+  'guide.bodyweight-floor-reverse-crunch.scope': 'Omvendt crunch på gulvet',
+  'guide.bodyweight-floor-reverse-crunch.setup.0':
+    'Læg dig på ryggen med håndfladerne mod gulvet langs kroppen. Lad skuldrene hvile, og løft fødderne med bøjede knæ.',
+  'guide.bodyweight-floor-reverse-crunch.movement.0':
+    'Pust ud, og rul bækkenet mod ribbenene, så halebenet løftes lidt. Sænk langsomt bækkenet til startpositionen.',
+  'guide.bodyweight-floor-reverse-crunch.checks.0':
+    'Hold hoved og skulderblade i gulvet og knæene bøjede hele vejen.',
+  'guide.bodyweight-floor-reverse-crunch.mistakes.0':
+    'Sving ikke benene, og stræk ikke knæene for at komme højere op.',
   'guide.bodyweight-reverse-lunge.scope': 'Baglæns udfald uden vægt',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stå med fødderne i hoftebredde og armene ned langs siden.',

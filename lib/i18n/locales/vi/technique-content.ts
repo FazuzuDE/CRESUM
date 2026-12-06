@@ -922,6 +922,15 @@ export default {
     'Giữ tay cố định và chia đều áp lực lên phần trước của hai bàn chân.',
   'guide.dumbbell-standing-calf-raise.mistakes.0':
     'Không nhún bật, dồn lực ra mép ngoài bàn chân hoặc dùng đầu gối để lấy đà.',
+  'guide.bodyweight-floor-reverse-crunch.scope': 'Gập bụng ngược trên sàn',
+  'guide.bodyweight-floor-reverse-crunch.setup.0':
+    'Nằm ngửa, đặt lòng bàn tay úp xuống sàn hai bên thân. Giữ vai trên sàn, gập gối và nhấc bàn chân lên.',
+  'guide.bodyweight-floor-reverse-crunch.movement.0':
+    'Thở ra và cuộn xương chậu về phía xương sườn để xương cụt nhấc nhẹ khỏi sàn. Từ từ hạ xương chậu về vị trí ban đầu.',
+  'guide.bodyweight-floor-reverse-crunch.checks.0':
+    'Giữ đầu và bả vai trên sàn, đầu gối luôn gập.',
+  'guide.bodyweight-floor-reverse-crunch.mistakes.0':
+    'Không vung chân hoặc duỗi gối để nâng cao hơn.',
   'guide.bodyweight-reverse-lunge.scope': 'Chùng chân lùi không tạ',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Đứng hai chân rộng bằng hông, hai tay thả dọc thân người.',

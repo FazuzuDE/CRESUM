@@ -133,6 +133,8 @@ export default {
     'Elevação de panturrilha em pé sem peso',
   'catalog.exercise.dumbbell-standing-calf-raise':
     'Elevação de panturrilha em pé com halteres',
+  'catalog.exercise.bodyweight-floor-reverse-crunch':
+    'Abdominal reverso no chão',
   'catalog.exercise.bodyweight-reverse-lunge': 'Afundo reverso sem peso',
   'catalog.exercise.dumbbell-reverse-lunge': 'Afundo para trás com halteres',
   'catalog.exercise.bulgarian-split-squat': 'Agachamento búlgaro',

@@ -889,6 +889,15 @@ export default {
     'أبقِ ذراعيك ثابتتين ووزّع الضغط بالتساوي على مقدمتي القدمين.',
   'guide.dumbbell-standing-calf-raise.mistakes.0':
     'لا ترتدّ أو تمل على الحواف الخارجية للقدمين أو تدفع بركبتيك.',
+  'guide.bodyweight-floor-reverse-crunch.scope': 'كرنش عكسي على الأرض',
+  'guide.bodyweight-floor-reverse-crunch.setup.0':
+    'استلقِ على ظهرك وراحتا يديك على الأرض بجانبك. أبقِ كتفيك على الأرض واثنِ ركبتيك وارفع قدميك.',
+  'guide.bodyweight-floor-reverse-crunch.movement.0':
+    'ازفر ولفّ الحوض نحو الأضلاع حتى يرتفع العصعص قليلًا، ثم أنزل الحوض ببطء إلى وضع البداية.',
+  'guide.bodyweight-floor-reverse-crunch.checks.0':
+    'أبقِ الرأس ولوحي الكتف على الأرض والركبتين مثنيتين طوال الحركة.',
+  'guide.bodyweight-floor-reverse-crunch.mistakes.0':
+    'لا تؤرجح ساقيك ولا تفرد ركبتيك لزيادة الارتفاع.',
   'guide.bodyweight-reverse-lunge.scope': 'اندفاع خلفي بوزن الجسم',
   'guide.bodyweight-reverse-lunge.setup.0':
     'قف والقدمان بعرض الوركين والذراعان إلى جانبي الجسم.',

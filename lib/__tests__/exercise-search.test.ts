@@ -990,3 +990,19 @@ it('finds standing dumbbell calf raises by localized labels and aliases', () => 
   );
   expect(ids('seated calf raise', 'en')[0]).toBe('seated-calf-raise');
 });
+
+it('finds floor reverse crunches by localized labels and aliases', () => {
+  for (const locale of Object.keys(localeRegistry) as AppLocale[]) {
+    const title =
+      catalogs[locale]['catalog.exercise.bodyweight-floor-reverse-crunch'];
+    for (const query of [
+      title,
+      ...searchAliases[locale].exercise['bodyweight-floor-reverse-crunch'],
+    ]) {
+      expect(ids(query, locale)[0]).toBe('bodyweight-floor-reverse-crunch');
+    }
+  }
+  expect(ids('обратные скручивания на GHD', 'ru')[0]).toBe('glute-ham-raise');
+  expect(ids('обратные скручивания', 'ru')[0]).toBe('glute-ham-raise');
+  expect(ids('скручивание лёжа', 'ru')[0]).toBe('bodyweight-floor-crunch');
+});

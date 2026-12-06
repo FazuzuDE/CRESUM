@@ -3,6 +3,14 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-floor-reverse-crunch': [
+      'floor reverse crunches',
+      'bodyweight reverse crunch',
+      'reverse ab crunch on floor',
+      'floor reverse ab crunch',
+      'reverse crunch lying on floor',
+      'unweighted reverse crunch',
+    ],
     'dumbbell-standing-calf-raise': [
       'standing dumbbell calf raises',
       'dumbbell heel raises',
