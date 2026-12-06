@@ -17,7 +17,7 @@ declare
  w jsonb := '{"workout_id":"legacy","template_id":"old","name":"Saved","started_at_ms":0,"finished_at_ms":1000.5,"current_exercise_index":0,"rest_duration_seconds":1e20,"rest_override_seconds":0,"program_slot":null,"exercises":[{"exercise_index":0,"exercise_id":"same","library_id":"variant","name":"Original","muscle":"Back","target":null,"sets":[{"set_index":0,"set_id":"same","weight":"0","reps":"10","other_side_reps":"8","completed_at_ms":0.25},{"set_index":1,"set_id":"same","weight":"","reps":"","other_side_reps":null,"completed_at_ms":null}]},{"exercise_index":1,"exercise_id":"same","library_id":"variant","name":"Second","muscle":"Back","target":null,"sets":[]}]}';
  r jsonb; first_result jsonb; updated jsonb; page jsonb; first_cursor text; second_cursor text;
 begin
- w := jsonb_set(w,'{program_slot}','{"assignmentId":"saved","weekIndex":0,"slotIndex":1,"date":"2026-10-15"}');
+ w := jsonb_set(w,'{program_slot}','{"assignmentId":"saved","weekIndex":0,"slotIndex":1,"date":"2026-10-15","phase":{"id":"practice","name":"Practice","goal":"get_stronger","instructions":"Leave two reps in reserve."}}');
  w := jsonb_set(w,'{exercises,0,target}','{"repMin":8,"repMax":12,"restMin":60,"restMax":90,"programId":"old","revision":1,"sourceRefs":["ref"],"perSide":true}');
  begin
   perform public.publish_completed_workout('legacy','m1','bad-year-device',null,

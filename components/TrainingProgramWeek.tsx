@@ -17,7 +17,7 @@ import type { WorkoutSession, WorkoutTemplate } from '@/lib/workout-model';
 import { spacing, typography } from '@/lib/theme';
 import { useLocalization } from './LocalizationProvider';
 import { formatDate } from '@/lib/i18n/format';
-import { programDayLabel, programTitle } from '@/lib/i18n/program';
+import { goalMessage, programDayLabel, programTitle } from '@/lib/i18n/program';
 type Props = {
   assignment: ProgramAssignment;
   history: readonly WorkoutSession[];
@@ -110,6 +110,15 @@ export function TrainingProgramWeek({
           workouts: t('plan.workouts', { count: week.slots.length }),
         })}
       </Text>
+      {week.phase ? (
+        <View style={s.guidance}>
+          <Text style={s.name}>{week.phase.name}</Text>
+          <Text style={s.meta}>{t(goalMessage[week.phase.goal])}</Text>
+          {week.phase.instructions ? (
+            <Text style={s.meta}>{week.phase.instructions}</Text>
+          ) : null}
+        </View>
+      ) : null}
       {week.slots.map((slot) => {
         const day = assignment.program.days.find((d) => d.key === slot.dayKey)!;
         return (

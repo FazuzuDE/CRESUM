@@ -2,6 +2,7 @@ import { HomeDashboard } from '../../components/HomeDashboard';
 import { WorkoutHistory } from '../../components/WorkoutHistory';
 import type { WorkoutSession } from '../workout-model';
 import { AppButton } from '../../components/AppButton';
+import { TrainingProgramWeek } from '../../components/TrainingProgramWeek';
 import { makeAssignment } from '../training-programs/assignment';
 import { selectProgram } from '../training-programs/selectors';
 import { startWorkout } from '../workout-engine';
@@ -31,6 +32,7 @@ const render = async (
   active = false,
   templates = a.templates,
   history: WorkoutSession[] = [],
+  assignment = a,
 ) => {
   let view!: ReturnType<typeof create>;
   const start = jest.fn();
@@ -47,7 +49,7 @@ const render = async (
         onResume={resume}
         startTemplate={() => {}}
         templates={templates}
-        assignment={a}
+        assignment={assignment}
         startProgramSlot={start}
         onOpenProfile={() => {}}
       />,
@@ -67,6 +69,63 @@ it('shows accepted weeks separately from actual statistics and starts only a cho
   act(() => button.props.onPress());
   expect(start.mock.calls[0][0].context.assignmentId).toBe(a.id);
   expect(start.mock.calls[0][1].id).toMatch(/^program-home-1-/);
+  act(() => view.unmount());
+});
+
+it('shows the current phase and starts the chosen workout with its prescribed targets', async () => {
+  const phase = {
+    id: 'phase-1',
+    name: 'Volume block',
+    goal: 'build_muscle' as const,
+    instructions: 'Leave two repetitions in reserve.',
+    startWeekIndex: 0,
+    weekCount: 1,
+    targets: [
+      {
+        dayKey: 'A',
+        exerciseId: 'goblet-squat',
+        sets: 4,
+        repMin: 9,
+        repMax: 12,
+      },
+    ],
+  };
+  const assignment = makeAssignment(
+    { ...a.program, phases: [phase] },
+    a.id,
+    a.startDate,
+  );
+  const { view, start } = await render(
+    false,
+    assignment.templates,
+    [],
+    assignment,
+  );
+  const schedule = view.root
+    .findAllByType(AppButton)
+    .find(
+      (item: { props: { title: string } }) =>
+        item.props.title === 'Weekly schedule',
+    );
+  await act(async () => schedule.props.onPress());
+  const text = JSON.stringify(view.toJSON());
+  expect(text).toContain(phase.name);
+  expect(text).toContain(phase.instructions);
+  const button = view.root
+    .findByType(TrainingProgramWeek)
+    .findAllByType(AppButton)
+    .find((item: { props: { title: string } }) =>
+      item.props.title.startsWith('Start '),
+    );
+  act(() => button.props.onPress());
+  expect(start.mock.calls[0][0].context.phase).toMatchObject({
+    name: phase.name,
+    goal: phase.goal,
+  });
+  expect(start.mock.calls[0][1].plannedExercises[0]).toMatchObject({
+    sets: 4,
+    target: { repMin: 9, repMax: 12 },
+  });
   act(() => view.unmount());
 });
 it('keeps Resume primary when a workout is active', async () => {
@@ -124,6 +183,12 @@ it('opens the saved workout itself after completing today’s scheduled session'
     weekIndex: 0,
     slotIndex: 0,
     date: '2026-10-11',
+    phase: {
+      id: 'archive',
+      name: 'Saved phase',
+      goal: 'get_stronger',
+      instructions: 'Saved phase instructions',
+    },
   };
   workout.finishedAt = Date.now();
   const set = workout.exercises[0].sets[0];
@@ -143,6 +208,7 @@ it('opens the saved workout itself after completing today’s scheduled session'
   expect(view.root.findByType(WorkoutHistory).props.initialWorkoutId).toBe(
     workout.id,
   );
+  expect(JSON.stringify(view.toJSON())).toContain('Saved phase instructions');
   expect(start).not.toHaveBeenCalled();
   act(() => view.unmount());
 });

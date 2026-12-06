@@ -2,6 +2,7 @@ import { cardioExerciseIds } from '../exercise-library';
 import type { LibraryExercise } from '../workout-model';
 import type { ProgramDefinition } from './model';
 import { programSources } from './sources';
+import { isProgramGoal, validProgramPhases } from './phases';
 export const projectProgramReadiness = (
   program: ProgramDefinition,
   library: readonly LibraryExercise[],
@@ -9,13 +10,7 @@ export const projectProgramReadiness = (
   if (
     !program ||
     ![1, 2].includes(program.revision) ||
-    ![
-      'build_muscle',
-      'get_stronger',
-      'general_fitness',
-      'lose_weight',
-      'universal',
-    ].includes(program.goal) ||
+    !isProgramGoal(program.goal) ||
     !['beginner', 'some', 'experienced'].includes(program.experience) ||
     program.environment !== 'gym' ||
     typeof program.id !== 'string' ||
@@ -114,6 +109,8 @@ export const projectProgramReadiness = (
     )
   )
     return { ready: false, blockers: ['Invalid schedule'] };
+  if (!validProgramPhases(program))
+    return { ready: false, blockers: ['Invalid program'] };
   const blockers = [
     ...new Set([
       ...program.cardio.flatMap(({ activity }) => {

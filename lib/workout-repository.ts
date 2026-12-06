@@ -1,4 +1,5 @@
 import { isDeloadWeek } from './training-programs/deload';
+import { isProgramPhaseSnapshot } from './training-programs/phases';
 import { validPlanOrigin } from './workout-sharing/import';
 import { validLocalDate } from './training-programs/assignment';
 import type { ProgramSlotContext } from './workout-model';
@@ -153,7 +154,8 @@ function session(
       !Number.isSafeInteger(slot.slotIndex) ||
       Number(slot.slotIndex) < 0 ||
       !string(slot.date) ||
-      !validLocalDate(slot.date)
+      !validLocalDate(slot.date) ||
+      (slot.phase !== undefined && !isProgramPhaseSnapshot(slot.phase))
     )
       return invalid();
   }
@@ -365,13 +367,17 @@ function session(
   const index = Number.isInteger(value.currentExerciseIndex)
     ? Number(value.currentExerciseIndex)
     : 0;
+  const slot = value.programSlot as ProgramSlotContext | undefined;
   return {
     id: value.id,
     ...(gym === undefined ? {} : { gym }),
     ...(deload === undefined ? {} : { deload }),
-    ...(value.programSlot === undefined
-      ? {}
-      : { programSlot: { ...(value.programSlot as ProgramSlotContext) } }),
+    ...(slot && {
+      programSlot: {
+        ...slot,
+        ...(slot.phase && { phase: { ...slot.phase } }),
+      },
+    }),
     name: value.name,
     templateId: string(value.templateId) ? value.templateId : 'legacy',
     startedAt,
