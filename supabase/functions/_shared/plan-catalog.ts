@@ -57,6 +57,7 @@ export default {
   'assisted-pull-up': 'assisted-pull-up',
   'machine-high-row': 'machine-high-row',
   'cable-straight-arm-pulldown': 'cable-straight-arm-pulldown',
+  'barbell-sumo-deadlift': 'barbell-sumo-deadlift',
   'barbell-deadlift': 'barbell-deadlift',
   'dumbbell-shoulder-press': 'dumbbell-shoulder-press',
   'barbell-overhead-press': 'barbell-overhead-press',

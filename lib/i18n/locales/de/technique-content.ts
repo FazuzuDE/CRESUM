@@ -1345,6 +1345,21 @@ export default flattenTechniqueText({
       'Spreize die Ellenbogen nicht ab und drück die Hanteln nicht aus den Schultern nach oben.',
     ],
   },
+  'barbell-sumo-deadlift': {
+    scope: 'Sumo-Kreuzheben mit Langhantel',
+    setup: [
+      'Stehe breiter als schulterbreit, Zehen nach außen und die Stange über der Fußmitte. Beuge Hüfte und Knie, greife die Stange mit gestreckten Armen zwischen den Beinen und spanne den Rumpf an.',
+    ],
+    movement: [
+      'Drücke mit dem ganzen Fuß in den Boden und strecke Knie und Hüfte gleichzeitig. Führe die Stange nah an den Beinen. Stehe aufrecht, schiebe die Hüfte dann zurück und beuge die Knie, um die Scheiben kontrolliert abzusetzen.',
+    ],
+    checks: [
+      'Führe die Knie in Richtung der Zehen und halte Rücken und Nacken neutral. Richte dich am Boden vor jeder Wiederholung neu ein.',
+    ],
+    mistakes: [
+      'Reiße nicht an der Stange, lass die Hüfte nicht vor den Schultern hochschießen und lehne dich oben nicht zurück.',
+    ],
+  },
   'bodyweight-reverse-lunge': {
     scope: 'Rückwärts-Ausfallschritt ohne Gewicht',
     setup: ['Stehe hüftbreit, die Arme locker neben dem Körper.'],

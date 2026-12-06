@@ -127,6 +127,7 @@ export default {
     'Omvendt crunch på gulvet',
   'catalog.exercise.lying-dumbbell-triceps-extension':
     'Liggende tricepsekstension med håndvægte',
+  'catalog.exercise.barbell-sumo-deadlift': 'Sumo-dødløft med vægtstang',
   'catalog.exercise.bodyweight-reverse-lunge': 'Baglæns udfald uden vægt',
   'catalog.exercise.dumbbell-reverse-lunge': 'Baglæns udfald med håndvægte',
   'catalog.exercise.bulgarian-split-squat': 'Bulgarsk split squat',

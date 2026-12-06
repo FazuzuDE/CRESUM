@@ -127,6 +127,7 @@ export default {
     'Reverse crunch di lantai',
   'catalog.exercise.lying-dumbbell-triceps-extension':
     'Lying triceps extension dengan dumbel',
+  'catalog.exercise.barbell-sumo-deadlift': 'Sumo deadlift dengan barbel',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Reverse lunge dengan berat badan',
   'catalog.exercise.dumbbell-reverse-lunge': 'Lunge Mundur dengan Dumbel',

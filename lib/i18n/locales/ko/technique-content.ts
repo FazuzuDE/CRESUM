@@ -999,6 +999,15 @@ export default {
     '머리는 벤치에 두고 손목은 곧게, 위팔은 움직이지 않게 유지합니다.',
   'guide.lying-dumbbell-triceps-extension.mistakes.0':
     '팔꿈치가 옆으로 벌어지거나 어깨를 움직여 덤벨을 밀어 올리지 않도록 합니다.',
+  'guide.barbell-sumo-deadlift.scope': '바벨 스모 데드리프트',
+  'guide.barbell-sumo-deadlift.setup.0':
+    '어깨 너비보다 넓게 서서 발끝을 바깥으로 돌리고 바를 발 중앙 위에 둡니다. 엉덩관절과 무릎을 굽혀 두 다리 사이에서 팔을 편 채 바를 잡고 몸통에 힘을 줍니다.',
+  'guide.barbell-sumo-deadlift.movement.0':
+    '발바닥 전체로 밀며 바를 다리 가까이 두고 무릎과 엉덩관절을 함께 폅니다. 똑바로 선 뒤 엉덩이를 뒤로 보내고 무릎을 굽혀 원판을 천천히 내립니다.',
+  'guide.barbell-sumo-deadlift.checks.0':
+    '무릎을 발끝과 같은 방향으로 움직이고 등과 목은 중립으로 둡니다. 다음 반복 전에 바닥에서 자세를 다시 잡습니다.',
+  'guide.barbell-sumo-deadlift.mistakes.0':
+    '바를 급하게 당기거나 엉덩이가 어깨보다 먼저 올라가게 하지 말고, 끝에서 뒤로 젖히지 않습니다.',
   'guide.bodyweight-reverse-lunge.scope': '맨몸 리버스 런지',
   'guide.bodyweight-reverse-lunge.setup.0':
     '발을 골반 너비로 벌려 서고 팔은 몸 옆에 둡니다.',

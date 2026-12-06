@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'barbell-sumo-deadlift': [
+      'peso morto sumo',
+      'pesos mortos sumo',
+      'levantamento terra sumo',
+      'sumo deadlift',
+    ],
     'lying-dumbbell-triceps-extension': [
       'extensões de tríceps deitado com halteres',
       'tríceps testa com halteres',

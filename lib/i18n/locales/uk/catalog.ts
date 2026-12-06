@@ -137,6 +137,7 @@ export default {
     'Зворотні скручування лежачи на підлозі',
   'catalog.exercise.lying-dumbbell-triceps-extension':
     'Розгинання рук із гантелями лежачи',
+  'catalog.exercise.barbell-sumo-deadlift': 'Станова тяга сумо зі штангою',
   'catalog.exercise.bodyweight-reverse-lunge': 'Випади назад без ваги',
   'catalog.exercise.dumbbell-reverse-lunge': 'Зворотні випади з гантелями',
   'catalog.exercise.bulgarian-split-squat': 'Болгарські спліт-присідання',

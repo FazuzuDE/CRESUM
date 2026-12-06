@@ -841,6 +841,15 @@ export default {
     '頭部貼住椅面，手腕保持平直，上臂保持穩定。',
   'guide.lying-dumbbell-triceps-extension.mistakes.0':
     '不要讓手肘向外張開，也不要借助肩膀動作推起啞鈴。',
+  'guide.barbell-sumo-deadlift.scope': '槓鈴相撲硬舉',
+  'guide.barbell-sumo-deadlift.setup.0':
+    '雙腳站距比肩寬，腳尖朝外，槓鈴位於腳掌中段上方。彎曲髖部和膝蓋，雙手伸直在兩腿之間握槓，收緊軀幹。',
+  'guide.barbell-sumo-deadlift.movement.0':
+    '以全腳掌推地，同時伸直髖部和膝蓋，讓槓鈴靠近雙腿。站直後把臀部往後推，再彎膝控制槓片落地。',
+  'guide.barbell-sumo-deadlift.checks.0':
+    '膝蓋朝腳尖方向移動，背部和頸部保持中立。槓鈴落地後重新調整起始姿勢再做下一次。',
+  'guide.barbell-sumo-deadlift.mistakes.0':
+    '不要猛拉槓鈴，不要讓臀部比肩膀更早上升，也不要在最高點後仰。',
   'guide.bodyweight-reverse-lunge.scope': '自體重量反向弓步',
   'guide.bodyweight-reverse-lunge.setup.0':
     '雙腳與髖同寬站立，雙臂自然垂在身體兩側。',

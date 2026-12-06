@@ -116,6 +116,7 @@ export default {
   'catalog.exercise.bodyweight-floor-reverse-crunch': 'फर्श पर रिवर्स क्रंच',
   'catalog.exercise.lying-dumbbell-triceps-extension':
     'लेटकर डम्बल ट्राइसेप्स एक्सटेंशन',
+  'catalog.exercise.barbell-sumo-deadlift': 'बारबेल सूमो डेडलिफ्ट',
   'catalog.exercise.bodyweight-reverse-lunge': 'बॉडीवेट रिवर्स लंज',
   'catalog.exercise.dumbbell-reverse-lunge': 'डंबल रिवर्स लंज',
   'catalog.exercise.bulgarian-split-squat': 'बल्गेरियन स्प्लिट स्क्वाट',

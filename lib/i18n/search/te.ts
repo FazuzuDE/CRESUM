@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'barbell-sumo-deadlift': ['సుమో డెడ్‌లిఫ్ట్', 'సుమో డెడ్ లిఫ్ట్', 'వెడల్పైన స్టాన్స్ డెడ్‌లిఫ్ట్'],
     'lying-dumbbell-triceps-extension': [
       'డంబెల్ స్కల్ క్రషర్',
       'ఫ్లాట్ బెంచ్‌పై డంబెల్ ట్రైసెప్స్ ఎక్స్‌టెన్షన్',

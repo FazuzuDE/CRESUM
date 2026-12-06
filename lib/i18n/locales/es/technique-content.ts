@@ -1027,6 +1027,15 @@ export default {
     'Mantén la cabeza en el banco, las muñecas rectas y la parte superior de los brazos estable.',
   'guide.lying-dumbbell-triceps-extension.mistakes.0':
     'Evita abrir los codos o empujar las mancuernas moviendo los hombros.',
+  'guide.barbell-sumo-deadlift.scope': 'Peso muerto sumo con barra',
+  'guide.barbell-sumo-deadlift.setup.0':
+    'Colócate con los pies más separados que los hombros, las puntas hacia fuera y la barra sobre el mediopié. Flexiona caderas y rodillas, agarra la barra entre las piernas con los brazos rectos y tensa el tronco.',
+  'guide.barbell-sumo-deadlift.movement.0':
+    'Empuja con todo el pie y extiende caderas y rodillas a la vez, con la barra cerca de las piernas. Ponte erguido, luego lleva la cadera atrás y flexiona las rodillas para bajar los discos con control.',
+  'guide.barbell-sumo-deadlift.checks.0':
+    'Mantén las rodillas en la dirección de los pies y la espalda y el cuello en posición neutra. Recolócate con la barra en el suelo antes de repetir.',
+  'guide.barbell-sumo-deadlift.mistakes.0':
+    'No des un tirón, no eleves la cadera antes que los hombros ni te inclines hacia atrás arriba.',
   'guide.bodyweight-reverse-lunge.scope': 'Zancada hacia atrás sin peso',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Ponte de pie con los pies a la anchura de las caderas y los brazos a los lados.',

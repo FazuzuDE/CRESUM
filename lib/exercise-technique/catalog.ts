@@ -1411,6 +1411,23 @@ export const techniqueCatalog = {
     revision: 1,
     sources: ['fitour-lying-dumbbell-triceps'],
   },
+  'barbell-sumo-deadlift': {
+    scope: 'Barbell Sumo Deadlift',
+    setup: [
+      'Stand wider than shoulder width with toes turned out and the bar over midfoot. Bend at the hips and knees, grip inside your legs with straight arms and brace your trunk.',
+    ],
+    movement: [
+      'Push through your whole foot and extend your knees and hips together while keeping the bar close. Stand tall, then send your hips back and bend your knees to lower the plates under control.',
+    ],
+    checks: [
+      'Keep your knees tracking with your toes and your back and neck neutral. Reset on the floor before the next rep.',
+    ],
+    mistakes: [
+      'Do not yank the bar, let your hips shoot up ahead of your shoulders, or lean back at the top.',
+    ],
+    revision: 1,
+    sources: ['fletcher-sumo-deadlift'],
+  },
   'bodyweight-reverse-lunge': {
     revision: 1,
     scope: 'Bodyweight Reverse Lunge',

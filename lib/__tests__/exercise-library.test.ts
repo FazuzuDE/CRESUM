@@ -46,6 +46,7 @@ describe('canonical exercise metadata', () => {
               'bodyweight-squat',
               'bodyweight-glute-bridge',
               'bodyweight-reverse-lunge',
+              'barbell-sumo-deadlift',
               'lying-dumbbell-triceps-extension',
               'bodyweight-floor-reverse-crunch',
               'dumbbell-standing-calf-raise',

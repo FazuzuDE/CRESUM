@@ -1038,6 +1038,15 @@ export default {
     'Pidä pää penkillä, ranteet suorina ja olkavarret paikallaan.',
   'guide.lying-dumbbell-triceps-extension.mistakes.0':
     'Älä levitä kyynärpäitä sivuille tai työnnä painoja hartioilla.',
+  'guide.barbell-sumo-deadlift.scope': 'Sumomaastaveto levytangolla',
+  'guide.barbell-sumo-deadlift.setup.0':
+    'Asetu hartioita leveämpään asentoon varpaat ulospäin ja tanko jalkaterien keskikohdan päällä. Koukista lonkkia ja polvia, ota tangosta kiinni jalkojen välistä suorin käsin ja jännitä keskivartalo.',
+  'guide.barbell-sumo-deadlift.movement.0':
+    'Paina alustaa koko jalkapohjalla ja ojenna polvet ja lonkat yhtä aikaa tanko lähellä jalkoja. Nouse pystyyn, vie lantio sitten taakse ja koukista polvia levyjen laskemiseksi hallitusti.',
+  'guide.barbell-sumo-deadlift.checks.0':
+    'Pidä polvet varpaiden suuntaisina sekä selkä ja niska neutraaleina. Asetu uudelleen jokaisen toiston välissä.',
+  'guide.barbell-sumo-deadlift.mistakes.0':
+    'Älä nykäise tankoa, nosta lantiota ennen hartioita tai nojaa taakse yläasennossa.',
   'guide.bodyweight-reverse-lunge.scope': 'Askelkyykky taakse ilman painoja',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Seiso jalat lantion leveydellä ja kädet sivuilla.',

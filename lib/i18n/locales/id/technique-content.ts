@@ -1028,6 +1028,15 @@ export default {
     'Jaga kepala tetap di bangku, pergelangan tangan lurus, dan lengan atas tidak bergerak.',
   'guide.lying-dumbbell-triceps-extension.mistakes.0':
     'Jangan membuka siku ke samping atau mendorong dumbel dengan menggerakkan bahu.',
+  'guide.barbell-sumo-deadlift.scope': 'Sumo deadlift dengan barbel',
+  'guide.barbell-sumo-deadlift.setup.0':
+    'Berdiri lebih lebar dari bahu, jari kaki mengarah keluar dan bar di atas tengah telapak kaki. Tekuk pinggul dan lutut, genggam bar di antara kaki dengan lengan lurus, lalu kencangkan badan.',
+  'guide.barbell-sumo-deadlift.movement.0':
+    'Dorong lantai dengan seluruh telapak dan luruskan pinggul serta lutut bersamaan, dengan bar dekat kaki. Berdiri tegak, lalu dorong pinggul ke belakang dan tekuk lutut untuk menurunkan pelat secara terkendali.',
+  'guide.barbell-sumo-deadlift.checks.0':
+    'Arahkan lutut sejalan dengan jari kaki dan pertahankan posisi netral punggung dan leher. Atur kembali posisi di lantai sebelum repetisi berikutnya.',
+  'guide.barbell-sumo-deadlift.mistakes.0':
+    'Jangan menyentak bar, membiarkan pinggul terangkat lebih dulu daripada bahu, atau bersandar ke belakang di atas.',
   'guide.bodyweight-reverse-lunge.scope': 'Reverse lunge dengan berat badan',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Berdiri dengan kaki selebar pinggul dan lengan di sisi tubuh.',

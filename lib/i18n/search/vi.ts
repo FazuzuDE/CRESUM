@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'barbell-sumo-deadlift': [
+      'deadlift sumo',
+      'sumo deadlift',
+      'kéo tạ đòn kiểu sumo',
+    ],
     'lying-dumbbell-triceps-extension': [
       'nằm duỗi tay sau với hai tạ đơn',
       'skull crusher với tạ đơn',

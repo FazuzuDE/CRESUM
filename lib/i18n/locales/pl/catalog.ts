@@ -148,6 +148,7 @@ export default {
     'Odwrotne spięcia brzucha na podłodze',
   'catalog.exercise.lying-dumbbell-triceps-extension':
     'Wyprost przedramion z hantlami w leżeniu',
+  'catalog.exercise.barbell-sumo-deadlift': 'Martwy ciąg sumo ze sztangą',
   'catalog.exercise.bodyweight-reverse-lunge': 'Zakrok bez obciążenia',
   'catalog.exercise.dumbbell-reverse-lunge': 'Zakroki z hantlami',
   'catalog.exercise.bulgarian-split-squat': 'Przysiad bułgarski',

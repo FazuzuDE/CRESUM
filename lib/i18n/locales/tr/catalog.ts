@@ -125,6 +125,7 @@ export default {
   'catalog.exercise.bodyweight-floor-reverse-crunch': 'Yerde ters crunch',
   'catalog.exercise.lying-dumbbell-triceps-extension':
     'Yatarak dambılla triseps açışı',
+  'catalog.exercise.barbell-sumo-deadlift': 'Barbell sumo deadlift',
   'catalog.exercise.bodyweight-reverse-lunge': 'Vücut ağırlığıyla geriye hamle',
   'catalog.exercise.dumbbell-reverse-lunge': 'Dambılla geri hamle',
   'catalog.exercise.bulgarian-split-squat': 'Bulgar squat',

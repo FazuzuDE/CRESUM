@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'barbell-sumo-deadlift': [
+      'stacco sumo',
+      'stacchi sumo',
+      'sumo deadlift',
+      'stacco con gambe larghe',
+    ],
     'lying-dumbbell-triceps-extension': [
       'estensione tricipiti su panca piana con manubri',
       'french press con manubri su panca piana',

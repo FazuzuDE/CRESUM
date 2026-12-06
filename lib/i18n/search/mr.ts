@@ -3,6 +3,7 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'barbell-sumo-deadlift': ['सुमो डेडलिफ्ट', 'सूमो डेडलिफ्ट', 'रुंद स्टान्सचा डेडलिफ्ट'],
     'lying-dumbbell-triceps-extension': [
       'डंबेल स्कल क्रशर',
       'फ्लॅट बेंचवर डंबेल ट्रायसेप्स एक्स्टेन्शन',

@@ -1063,6 +1063,15 @@ export default {
     'Houd je hoofd op de bank, je polsen recht en je bovenarmen stil.',
   'guide.lying-dumbbell-triceps-extension.mistakes.0':
     'Laat je ellebogen niet naar buiten wijken en duw niet vanuit je schouders.',
+  'guide.barbell-sumo-deadlift.scope': 'Sumo deadlift met halterstang',
+  'guide.barbell-sumo-deadlift.setup.0':
+    'Ga breder dan schouderbreedte staan met je tenen naar buiten en de stang boven het midden van je voeten. Buig heupen en knieën, pak de stang tussen je benen met rechte armen en span je romp aan.',
+  'guide.barbell-sumo-deadlift.movement.0':
+    'Duw met je hele voet, strek heupen en knieën tegelijk en houd de stang dicht bij je benen. Ga rechtop staan, duw je heupen dan naar achteren en buig de knieën om de schijven beheerst te laten zakken.',
+  'guide.barbell-sumo-deadlift.checks.0':
+    'Laat je knieën de tenen volgen en houd rug en nek neutraal. Neem voor de volgende herhaling opnieuw je startpositie in.',
+  'guide.barbell-sumo-deadlift.mistakes.0':
+    'Trek niet met een ruk, laat je heupen niet vóór je schouders omhoogschieten en leun bovenaan niet achterover.',
   'guide.bodyweight-reverse-lunge.scope':
     'Achterwaartse uitvalspas zonder gewicht',
   'guide.bodyweight-reverse-lunge.setup.0':

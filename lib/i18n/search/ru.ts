@@ -3,6 +3,19 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'barbell-sumo-deadlift': [
+      'становая тяга сумо',
+      'тяга сумо',
+      'становая сумо',
+      'становые тяги сумо',
+      'становой тяги сумо',
+      'сумо-тяга',
+      'становая тяга широкой постановкой ног',
+      'сумо дедлифт',
+      'тяги сумо со штангой',
+      'становые тяги сумо со штангой',
+      'становая в стиле сумо',
+    ],
     'lying-dumbbell-triceps-extension': [
       'разгибания рук с гантелями лежа',
       'французский жим с гантелями лёжа',

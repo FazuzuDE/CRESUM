@@ -1041,6 +1041,15 @@ export default {
     'Mantém a cabeça no banco, os pulsos alinhados e a parte superior dos braços estável.',
   'guide.lying-dumbbell-triceps-extension.mistakes.0':
     'Não abras os cotovelos nem empurres os halteres com os ombros.',
+  'guide.barbell-sumo-deadlift.scope': 'Peso morto sumo com barra',
+  'guide.barbell-sumo-deadlift.setup.0':
+    'Coloque os pés mais afastados do que os ombros, com as pontas para fora e a barra a meio dos pés. Flicta as ancas e os joelhos, agarre a barra entre as pernas com os braços estendidos e contraia o tronco.',
+  'guide.barbell-sumo-deadlift.movement.0':
+    'Empurre o chão com todo o pé e estenda os joelhos e as ancas em simultâneo, mantendo a barra junto às pernas. Fique direito, depois leve as ancas para trás e flicta os joelhos para pousar os discos com controlo.',
+  'guide.barbell-sumo-deadlift.checks.0':
+    'Mantenha os joelhos na direção dos pés e as costas e o pescoço neutros. Reajuste a posição no chão antes da próxima repetição.',
+  'guide.barbell-sumo-deadlift.mistakes.0':
+    'Não puxe a barra aos solavancos, não eleve as ancas antes dos ombros nem se incline para trás no topo.',
   'guide.bodyweight-reverse-lunge.scope': 'Afundo atrás sem peso',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Fica de pé com os pés à largura das ancas e os braços ao lado do corpo.',

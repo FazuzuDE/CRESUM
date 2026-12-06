@@ -138,6 +138,7 @@ export default {
   'catalog.exercise.bodyweight-floor-reverse-crunch': 'Crunch inversé au sol',
   'catalog.exercise.lying-dumbbell-triceps-extension':
     'Extension des triceps allongé avec haltères',
+  'catalog.exercise.barbell-sumo-deadlift': 'Soulevé de terre sumo à la barre',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Fente arrière au poids du corps',
   'catalog.exercise.dumbbell-reverse-lunge': 'Fentes arrière aux haltères',

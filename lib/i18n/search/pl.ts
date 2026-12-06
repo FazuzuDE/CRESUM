@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'barbell-sumo-deadlift': [
+      'martwy ciąg sumo',
+      'martwe ciągi sumo',
+      'sumo deadlift',
+      'ciąg sumo',
+    ],
     'lying-dumbbell-triceps-extension': [
       'wyprosty przedramion z hantlami w leżeniu',
       'wyciskanie francuskie hantli na ławce płaskiej',

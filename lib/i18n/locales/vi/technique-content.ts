@@ -941,6 +941,15 @@ export default {
     'Giữ đầu trên ghế, cổ tay thẳng và bắp tay trên cố định.',
   'guide.lying-dumbbell-triceps-extension.mistakes.0':
     'Không để khuỷu tay xoè sang hai bên hoặc dùng vai đẩy tạ lên.',
+  'guide.barbell-sumo-deadlift.scope': 'Deadlift sumo với thanh đòn',
+  'guide.barbell-sumo-deadlift.setup.0':
+    'Đứng rộng hơn vai, mũi chân xoay ra ngoài và thanh đòn ở trên giữa bàn chân. Gập hông và gối, nắm thanh giữa hai chân với tay thẳng rồi siết thân người.',
+  'guide.barbell-sumo-deadlift.movement.0':
+    'Đạp sàn bằng cả bàn chân và duỗi hông, gối cùng lúc, giữ thanh sát chân. Đứng thẳng, sau đó đẩy hông ra sau và gập gối để hạ đĩa tạ có kiểm soát.',
+  'guide.barbell-sumo-deadlift.checks.0':
+    'Giữ đầu gối hướng theo mũi chân, lưng và cổ ở vị trí trung tính. Chỉnh lại tư thế với tạ trên sàn trước lần tiếp theo.',
+  'guide.barbell-sumo-deadlift.mistakes.0':
+    'Không giật thanh đòn, không để hông lên trước vai và không ngả ra sau ở điểm cao nhất.',
   'guide.bodyweight-reverse-lunge.scope': 'Chùng chân lùi không tạ',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Đứng hai chân rộng bằng hông, hai tay thả dọc thân người.',

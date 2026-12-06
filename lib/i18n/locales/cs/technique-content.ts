@@ -1002,6 +1002,15 @@ export default {
     'Hlavu nechte na lavici, zápěstí držte rovně a nadloktí nechte v klidu.',
   'guide.lying-dumbbell-triceps-extension.mistakes.0':
     'Nerozevírejte lokty do stran ani nepoužívejte ramena k vytlačení činek.',
+  'guide.barbell-sumo-deadlift.scope': 'Mrtvý tah sumo s velkou činkou',
+  'guide.barbell-sumo-deadlift.setup.0':
+    'Postavte se šíře než na ramena, špičky vytočte ven a osu mějte nad středem chodidel. Pokrčte kyčle a kolena, chyťte osu mezi nohama nataženými pažemi a zpevněte trup.',
+  'guide.barbell-sumo-deadlift.movement.0':
+    'Zatlačte celými chodidly a současně narovnejte kolena a kyčle. Osu veďte blízko nohou. Narovnejte se, potom pošlete boky dozadu a pokrčením kolen kontrolovaně spusťte kotouče.',
+  'guide.barbell-sumo-deadlift.checks.0':
+    'Veďte kolena ve směru špiček, záda a krk držte neutrálně. Před dalším opakováním se znovu nastavte na zemi.',
+  'guide.barbell-sumo-deadlift.mistakes.0':
+    'Netrhejte osou, nezvedejte boky dříve než ramena a v horní poloze se nezaklánějte.',
   'guide.bodyweight-reverse-lunge.scope': 'Výpad vzad bez závaží',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Postav se s chodidly na šířku boků a pažemi podél těla.',

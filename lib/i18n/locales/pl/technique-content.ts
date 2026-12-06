@@ -1037,6 +1037,15 @@ export default {
     'Trzymaj głowę na ławce, nadgarstki prosto, a ramiona nieruchomo.',
   'guide.lying-dumbbell-triceps-extension.mistakes.0':
     'Nie rozstawiaj łokci na boki ani nie wypychaj hantli ruchem barków.',
+  'guide.barbell-sumo-deadlift.scope': 'Martwy ciąg sumo ze sztangą',
+  'guide.barbell-sumo-deadlift.setup.0':
+    'Stań szerzej niż barki, palce skieruj na zewnątrz, a sztangę ustaw nad środkiem stóp. Ugnij biodra i kolana, złap gryf między nogami z wyprostowanymi rękami i napnij tułów.',
+  'guide.barbell-sumo-deadlift.movement.0':
+    'Odepchnij się całą stopą i wyprostuj jednocześnie biodra i kolana, prowadząc gryf blisko nóg. Stań prosto, po czym cofnij biodra i ugnij kolana, aby spokojnie odłożyć talerze.',
+  'guide.barbell-sumo-deadlift.checks.0':
+    'Prowadź kolana w kierunku palców i utrzymuj neutralne plecy oraz szyję. Ustaw się ponownie przed następnym powtórzeniem.',
+  'guide.barbell-sumo-deadlift.mistakes.0':
+    'Nie szarp gryfu, nie unoś bioder przed barkami i nie odchylaj się do tyłu na górze.',
   'guide.bodyweight-reverse-lunge.scope': 'Zakrok bez obciążenia',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stań ze stopami na szerokość bioder i ramionami wzdłuż tułowia.',

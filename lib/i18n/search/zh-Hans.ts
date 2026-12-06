@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'barbell-sumo-deadlift': [
+      '相扑硬拉',
+      '相扑式硬拉',
+      '宽站距杠铃硬拉',
+      '相扑拉',
+    ],
     'lying-dumbbell-triceps-extension': [
       '平板凳哑铃臂屈伸',
       '仰卧哑铃肱三头肌伸展',

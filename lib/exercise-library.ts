@@ -337,6 +337,14 @@ export const exerciseLibrary = [
     movementPattern: 'isolation',
   }),
   exercise({
+    id: 'barbell-sumo-deadlift',
+    name: 'Barbell Sumo Deadlift',
+    primaryMuscles: ['glutes', 'quadriceps'],
+    secondaryMuscles: ['adductors', 'hamstrings', 'lower-back', 'abs'],
+    equipment: ['barbell'],
+    movementPattern: 'hinge',
+  }),
+  exercise({
     id: 'barbell-deadlift',
     name: 'Barbell Deadlift',
     primaryMuscles: ['glutes', 'hamstrings', 'lower-back'],

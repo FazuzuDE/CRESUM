@@ -137,6 +137,7 @@ export default {
     'Abdominal reverso no chão',
   'catalog.exercise.lying-dumbbell-triceps-extension':
     'Tríceps testa com halteres',
+  'catalog.exercise.barbell-sumo-deadlift': 'Levantamento terra sumô com barra',
   'catalog.exercise.bodyweight-reverse-lunge': 'Afundo reverso sem peso',
   'catalog.exercise.dumbbell-reverse-lunge': 'Afundo para trás com halteres',
   'catalog.exercise.bulgarian-split-squat': 'Agachamento búlgaro',
