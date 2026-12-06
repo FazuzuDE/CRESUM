@@ -22,6 +22,9 @@ does not change existing records, including after relaunch. Capture a baseline
 before setting or updating device-specific performance budgets. No real user data
 is needed.
 
+The [automated baseline and device checklist](P0.2_PERFORMANCE.md#multi-year-workout-history)
+cover the three approved archive sizes.
+
 ### P1 — Multi-phase programs
 
 Extend the existing program/schedule model and deload flow. Let a plan vary its

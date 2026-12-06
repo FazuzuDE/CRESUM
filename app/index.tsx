@@ -81,6 +81,7 @@ import {
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import workoutStorage from '@/lib/workout-storage';
 import Constants from 'expo-constants';
 import { GlassCard } from '@/components/GlassCard';
 import {
@@ -583,7 +584,7 @@ function AppContent({
   const [store] = useState(
     () =>
       new WorkoutStore(
-        new WorkoutRepository(AsyncStorage, restNotifications.onCommitted),
+        new WorkoutRepository(workoutStorage, restNotifications.onCommitted),
       ),
   );
   const { data, ready, busy, error, pendingSet, personalRecord } =
@@ -1248,7 +1249,7 @@ function AppContent({
             )
               return '';
             const saved = await localBackups.archive.save(
-              await createLocalBackup(AsyncStorage),
+              await createLocalBackup(workoutStorage),
             );
             localBackups.setCopy(saved);
             return '';
@@ -1266,15 +1267,15 @@ function AppContent({
           if (backup) {
             allowReloadAfterRecovery();
             if (mode === 'import') {
-              const count = await importBackupHistory(AsyncStorage, backup);
+              const count = await importBackupHistory(workoutStorage, backup);
               importedCount = count;
               return `${count} workouts imported. Existing history was kept.`;
             }
-            await restoreLocalBackup(AsyncStorage, backup);
+            await restoreLocalBackup(workoutStorage, backup);
             return 'Backup restored. Local data was replaced with your selected copy.';
           }
           await shareBackupFile(
-            await createLocalBackup(AsyncStorage),
+            await createLocalBackup(workoutStorage),
             t('backup.shareTitle'),
           );
           return 'Backup sharing finished. A copy is kept only if you chose a save destination.';
@@ -1370,7 +1371,7 @@ function AppContent({
     let releaseCloud: (() => void) | undefined;
     try {
       releaseCloud = await cloud.quiesce(true);
-      await resetLocalData(AsyncStorage, async () => {
+      await resetLocalData(workoutStorage, async () => {
         await localization.store?.waitForPendingWrites();
         await programAcceptance.waitForPendingWrites();
         await localBackups.repository.waitForPendingWrites();
