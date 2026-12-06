@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'dumbbell-standing-calf-raise': [
+      'calf raise berdiri dengan dumbbell',
+      'angkat tumit dengan dumbel',
+    ],
     'bodyweight-standing-calf-raise': [
       'calf raise berdiri dengan berat badan',
       'jinjit tanpa beban',

@@ -3,6 +3,7 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search-only aliases. They never change exercise identities or stored names.
   exercise: {
+    'dumbbell-standing-calf-raise': ['स्टैंडिंग डंबल काफ़ रेज़', 'डंबल के साथ एड़ी उठाना'],
     'bodyweight-standing-calf-raise': [
       'बॉडीवेट स्टैंडिंग काफ़ रेज़',
       'बिना डंबल एड़ी उठाना',

@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'dumbbell-standing-calf-raise': [
+      'élévations de mollets avec haltères',
+      'élévations des talons avec haltères',
+    ],
     'bodyweight-standing-calf-raise': [
       'élévations des talons sans charge',
       'mollets debout sans poids',

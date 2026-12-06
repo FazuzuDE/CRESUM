@@ -131,6 +131,8 @@ export default {
     'Remada curvada com elástico',
   'catalog.exercise.bodyweight-standing-calf-raise':
     'Elevação de panturrilha em pé sem peso',
+  'catalog.exercise.dumbbell-standing-calf-raise':
+    'Elevação de panturrilha em pé com halteres',
   'catalog.exercise.bodyweight-reverse-lunge': 'Afundo reverso sem peso',
   'catalog.exercise.dumbbell-reverse-lunge': 'Afundo para trás com halteres',
   'catalog.exercise.bulgarian-split-squat': 'Agachamento búlgaro',

@@ -971,6 +971,15 @@ export default {
     '양쪽 앞발에 힘을 고르게 싣습니다. 균형이 필요하면 안정적인 지지대를 가볍게 잡으세요.',
   'guide.bodyweight-standing-calf-raise.mistakes.0':
     '반동을 쓰거나 발 바깥쪽에 체중을 싣거나 무릎으로 밀어 올리지 마세요.',
+  'guide.dumbbell-standing-calf-raise.scope': '덤벨 스탠딩 카프 레이즈',
+  'guide.dumbbell-standing-calf-raise.setup.0':
+    '낮고 안정적인 발판의 미끄럽지 않은 가장자리에 양쪽 앞발을 올리고 똑바로 섭니다. 뒤꿈치는 발판 밖에 두고 무릎은 거의 편 상태로 둡니다. 양손에 덤벨을 하나씩 들고 팔을 몸 옆으로 늘어뜨립니다.',
+  'guide.dumbbell-standing-calf-raise.movement.0':
+    '두 뒤꿈치를 부드럽게 들어 올린 뒤 편안한 범위에서 천천히 내립니다.',
+  'guide.dumbbell-standing-calf-raise.checks.0':
+    '팔을 움직이지 말고 양쪽 앞발에 힘을 고르게 싣습니다.',
+  'guide.dumbbell-standing-calf-raise.mistakes.0':
+    '반동을 쓰거나 발 바깥쪽에 체중을 싣거나 무릎으로 밀어 올리지 마세요.',
   'guide.bodyweight-reverse-lunge.scope': '맨몸 리버스 런지',
   'guide.bodyweight-reverse-lunge.setup.0':
     '발을 골반 너비로 벌려 서고 팔은 몸 옆에 둡니다.',

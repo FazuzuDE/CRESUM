@@ -127,6 +127,8 @@ export default {
     'Vorgebeugtes Rudern mit Widerstandsband',
   'catalog.exercise.bodyweight-standing-calf-raise':
     'Wadenheben im Stehen ohne Gewicht',
+  'catalog.exercise.dumbbell-standing-calf-raise':
+    'Wadenheben im Stehen mit Kurzhanteln',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Rückwärts-Ausfallschritt ohne Gewicht',
   'catalog.exercise.dumbbell-reverse-lunge':

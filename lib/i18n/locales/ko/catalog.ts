@@ -114,6 +114,7 @@ export default {
   'catalog.exercise.bodyweight-floor-crunch': '바닥 맨몸 크런치',
   'catalog.exercise.bent-over-resistance-band-row': '밴드 벤트오버 로우',
   'catalog.exercise.bodyweight-standing-calf-raise': '맨몸 스탠딩 카프 레이즈',
+  'catalog.exercise.dumbbell-standing-calf-raise': '덤벨 스탠딩 카프 레이즈',
   'catalog.exercise.bodyweight-reverse-lunge': '맨몸 리버스 런지',
   'catalog.exercise.dumbbell-reverse-lunge': '덤벨 리버스 런지',
   'catalog.exercise.bulgarian-split-squat': '불가리안 스플릿 스쿼트',

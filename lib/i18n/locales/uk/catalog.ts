@@ -131,6 +131,8 @@ export default {
     'Тяга резинки до пояса в нахилі',
   'catalog.exercise.bodyweight-standing-calf-raise':
     'Підйоми на носки стоячи без ваги',
+  'catalog.exercise.dumbbell-standing-calf-raise':
+    'Підйоми на носки стоячи з гантелями',
   'catalog.exercise.bodyweight-reverse-lunge': 'Випади назад без ваги',
   'catalog.exercise.dumbbell-reverse-lunge': 'Зворотні випади з гантелями',
   'catalog.exercise.bulgarian-split-squat': 'Болгарські спліт-присідання',

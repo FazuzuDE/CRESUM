@@ -1008,6 +1008,16 @@ export default {
     'Distribuisci la pressione su entrambi gli avampiedi. Se serve, tieniti leggermente a un sostegno stabile per l’equilibrio.',
   'guide.bodyweight-standing-calf-raise.mistakes.0':
     'Non rimbalzare, non spostare il peso sul bordo esterno dei piedi e non darti slancio con le ginocchia.',
+  'guide.dumbbell-standing-calf-raise.scope':
+    'Sollevamenti sui polpacci in piedi con manubri',
+  'guide.dumbbell-standing-calf-raise.setup.0':
+    'Stai in piedi con entrambi gli avampiedi sul bordo antiscivolo di un gradino basso e stabile. Lascia liberi i talloni e mantieni le ginocchia quasi distese. Tieni un manubrio per mano con le braccia distese lungo i fianchi.',
+  'guide.dumbbell-standing-calf-raise.movement.0':
+    'Solleva entrambi i talloni senza scatti e poi abbassali lentamente entro un’ampiezza comoda.',
+  'guide.dumbbell-standing-calf-raise.checks.0':
+    'Mantieni ferme le braccia e distribuisci la pressione su entrambi gli avampiedi.',
+  'guide.dumbbell-standing-calf-raise.mistakes.0':
+    'Non rimbalzare, non spostare il peso sul bordo esterno dei piedi e non darti slancio con le ginocchia.',
   'guide.bodyweight-reverse-lunge.scope': 'Affondo indietro a corpo libero',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stai in piedi con i piedi alla larghezza del bacino e le braccia lungo i fianchi.',

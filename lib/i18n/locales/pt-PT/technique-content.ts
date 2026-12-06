@@ -1012,6 +1012,16 @@ export default {
     'Distribui a pressão de forma uniforme na parte da frente dos dois pés. Se precisares, segura-te de leve a um apoio firme.',
   'guide.bodyweight-standing-calf-raise.mistakes.0':
     'Não ressaltes, não passes o peso para as bordas externas dos pés nem uses os joelhos para ganhar balanço.',
+  'guide.dumbbell-standing-calf-raise.scope':
+    'Elevação de gémeos em pé com halteres',
+  'guide.dumbbell-standing-calf-raise.setup.0':
+    'Fica de pé com a parte da frente dos dois pés sobre a borda antiderrapante de um degrau baixo e estável. Deixa os calcanhares livres e os joelhos quase estendidos. Segura um haltere em cada mão, com os braços estendidos ao lado do corpo.',
+  'guide.dumbbell-standing-calf-raise.movement.0':
+    'Eleva suavemente os dois calcanhares e baixa-os devagar, numa amplitude confortável.',
+  'guide.dumbbell-standing-calf-raise.checks.0':
+    'Mantém os braços imóveis e distribui a pressão de forma uniforme na parte da frente dos dois pés.',
+  'guide.dumbbell-standing-calf-raise.mistakes.0':
+    'Não ressaltes, não passes o peso para as bordas externas dos pés nem uses os joelhos para ganhar balanço.',
   'guide.bodyweight-reverse-lunge.scope': 'Afundo atrás sem peso',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Fica de pé com os pés à largura das ancas e os braços ao lado do corpo.',

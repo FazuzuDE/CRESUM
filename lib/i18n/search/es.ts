@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'dumbbell-standing-calf-raise': [
+      'elevación de talones con mancuernas',
+      'gemelos con mancuernas de pie',
+    ],
     'bodyweight-standing-calf-raise': [
       'elevación de talones sin peso',
       'gemelos de pie con peso corporal',

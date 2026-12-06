@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'dumbbell-standing-calf-raise': [
+      '서서 덤벨 카프 레이즈',
+      '덤벨 들고 뒤꿈치 들기',
+    ],
     'bodyweight-standing-calf-raise': [
       '맨몸 종아리 들기',
       '중량 없는 스탠딩 카프 레이즈',

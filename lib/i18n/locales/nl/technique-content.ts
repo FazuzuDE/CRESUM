@@ -1033,6 +1033,16 @@ export default {
     'Verdeel de druk gelijkmatig over beide voorvoeten. Houd je indien nodig licht vast aan een stevige steun voor je evenwicht.',
   'guide.bodyweight-standing-calf-raise.mistakes.0':
     'Veer niet, rol niet op de buitenranden van je voeten en zet niet af met je knieën.',
+  'guide.dumbbell-standing-calf-raise.scope':
+    'Staande kuitheffing met dumbbells',
+  'guide.dumbbell-standing-calf-raise.setup.0':
+    'Sta rechtop met de bal van beide voeten op de stroeve rand van een lage, stabiele opstap. Laat je hielen vrij en houd je knieën bijna gestrekt. Houd in elke hand een dumbbell met je armen gestrekt langs je lichaam.',
+  'guide.dumbbell-standing-calf-raise.movement.0':
+    'Til beide hielen rustig op en laat ze langzaam zakken binnen een comfortabele bewegingsuitslag.',
+  'guide.dumbbell-standing-calf-raise.checks.0':
+    'Houd je armen stil en verdeel de druk gelijkmatig over beide voorvoeten.',
+  'guide.dumbbell-standing-calf-raise.mistakes.0':
+    'Veer niet, rol niet op de buitenranden van je voeten en zet niet af met je knieën.',
   'guide.bodyweight-reverse-lunge.scope':
     'Achterwaartse uitvalspas zonder gewicht',
   'guide.bodyweight-reverse-lunge.setup.0':

@@ -974,6 +974,15 @@ export default {
     'Zatěžujte rovnoměrně přední části obou chodidel. Pro rovnováhu se podle potřeby lehce přidržte pevné opory.',
   'guide.bodyweight-standing-calf-raise.mistakes.0':
     'Nepružte, nepřeklápějte se na vnější hrany chodidel a neodrážejte se koleny.',
+  'guide.dumbbell-standing-calf-raise.scope': 'Výpony ve stoji s jednoručkami',
+  'guide.dumbbell-standing-calf-raise.setup.0':
+    'Postavte se vzpřímeně přední částí obou chodidel na neklouzavý okraj nízkého pevného schodu. Paty nechte volné, kolena téměř propnutá. V každé ruce držte jednu jednoručku a nechte paže volně podél těla.',
+  'guide.dumbbell-standing-calf-raise.movement.0':
+    'Plynule zvedněte obě paty a pak je pomalu spusťte v pohodlném rozsahu.',
+  'guide.dumbbell-standing-calf-raise.checks.0':
+    'Nehýbejte pažemi a zatěžujte rovnoměrně přední části obou chodidel.',
+  'guide.dumbbell-standing-calf-raise.mistakes.0':
+    'Nepružte, nepřeklápějte se na vnější hrany chodidel a neodrážejte se koleny.',
   'guide.bodyweight-reverse-lunge.scope': 'Výpad vzad bez závaží',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Postav se s chodidly na šířku boků a pažemi podél těla.',

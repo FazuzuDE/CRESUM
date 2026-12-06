@@ -113,6 +113,8 @@ export default {
   'catalog.exercise.bent-over-resistance-band-row':
     'রেজিস্ট্যান্স ব্যান্ড বেন্ট-ওভার রো',
   'catalog.exercise.bodyweight-standing-calf-raise': 'ওজন ছাড়া দাঁড়িয়ে কাফ রেইজ',
+  'catalog.exercise.dumbbell-standing-calf-raise':
+    'ডাম্বেল নিয়ে দাঁড়িয়ে কাফ রেইজ',
   'catalog.exercise.bodyweight-reverse-lunge': 'বডিওয়েট রিভার্স লাঞ্জ',
   'catalog.exercise.dumbbell-reverse-lunge': 'ডাম্বেল রিভার্স লাঞ্জ',
   'catalog.exercise.bulgarian-split-squat': 'বুলগেরিয়ান স্প্লিট স্কোয়াট',

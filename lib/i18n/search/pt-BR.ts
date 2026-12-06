@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'dumbbell-standing-calf-raise': [
+      'panturrilha em pé com halteres',
+      'elevações de calcanhar com halteres',
+    ],
     'bodyweight-standing-calf-raise': [
       'elevações de panturrilha sem carga',
       'panturrilha em pé com peso corporal',

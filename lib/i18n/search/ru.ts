@@ -3,6 +3,17 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'dumbbell-standing-calf-raise': [
+      'подъём на носки с гантелями',
+      'подъёмы на икры с гантелями',
+      'икры стоя с гантелями',
+      'подъёмы на носки с гантелями',
+      'подъём на носки стоя с гантелями',
+      'поднимание на носки с гантелями',
+      'подъем на икры с гантелями',
+      'подъёмы на носки на ступени с гантелями',
+      'подъём пяток с гантелями',
+    ],
     'bodyweight-standing-calf-raise': [
       'подъём на носки без веса',
       'подъёмы на носки с собственным весом',

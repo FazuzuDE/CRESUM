@@ -996,6 +996,15 @@ export default {
     'Fördela trycket jämnt över båda framfötterna. Håll lätt i ett stadigt stöd om det behövs för balansen.',
   'guide.bodyweight-standing-calf-raise.mistakes.0':
     'Studsa inte, rulla inte ut på fötternas utsidor och skjut inte ifrån med knäna.',
+  'guide.dumbbell-standing-calf-raise.scope': 'Stående tåhävning med hantlar',
+  'guide.dumbbell-standing-calf-raise.setup.0':
+    'Stå upprätt med båda framfötterna på den halksäkra kanten av ett lågt, stadigt steg. Låt hälarna hänga fritt och håll knäna nästan raka. Håll en hantel i varje hand med armarna hängande rakt längs sidorna.',
+  'guide.dumbbell-standing-calf-raise.movement.0':
+    'Lyft båda hälarna mjukt och sänk dem sedan långsamt inom en bekväm rörelsebana.',
+  'guide.dumbbell-standing-calf-raise.checks.0':
+    'Håll armarna stilla och fördela trycket jämnt över båda framfötterna.',
+  'guide.dumbbell-standing-calf-raise.mistakes.0':
+    'Studsa inte, rulla inte ut på fötternas utsidor och skjut inte ifrån med knäna.',
   'guide.bodyweight-reverse-lunge.scope': 'Bakåtutfall utan vikt',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stå med fötterna höftbrett isär och armarna längs sidorna.',

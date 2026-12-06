@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'dumbbell-standing-calf-raise': ['ยืนยกส้นเท้าถือดัมเบล', 'ดัมเบลคาล์ฟเรส'],
     'bodyweight-standing-calf-raise': [
       'ยืนยกส้นเท้าไม่ใช้เวท',
       'คาล์ฟเรสแบบไม่ใช้น้ำหนัก',

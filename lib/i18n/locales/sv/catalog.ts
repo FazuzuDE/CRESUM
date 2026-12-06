@@ -117,6 +117,8 @@ export default {
     'Framåtlutad rodd med gummiband',
   'catalog.exercise.bodyweight-standing-calf-raise':
     'Stående tåhävning utan vikt',
+  'catalog.exercise.dumbbell-standing-calf-raise':
+    'Stående tåhävning med hantlar',
   'catalog.exercise.bodyweight-reverse-lunge': 'Bakåtutfall utan vikt',
   'catalog.exercise.dumbbell-reverse-lunge': 'Bakåtutfall med hantlar',
   'catalog.exercise.bulgarian-split-squat': 'Bulgariska utfall med hantlar',

@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'dumbbell-standing-calf-raise': [
+      'ダンベルスタンディングカーフレイズ',
+      'ダンベルでかかと上げ',
+    ],
     'bodyweight-standing-calf-raise': [
       '自重スタンディングカーフレイズ',
       '重りなしのかかと上げ',

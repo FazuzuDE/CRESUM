@@ -1360,6 +1360,23 @@ export const techniqueCatalog = {
     revision: 1,
     sources: ['crisis-step-calf-raise'],
   },
+  'dumbbell-standing-calf-raise': {
+    scope: 'Standing Dumbbell Calf Raise',
+    setup: [
+      'Stand tall with the balls of both feet on the nonslip edge of a low, stable step. Keep your heels free and your knees almost straight. Hold a dumbbell at each side with your arms hanging straight.',
+    ],
+    movement: [
+      'Raise both heels smoothly, then lower slowly within a comfortable range.',
+    ],
+    checks: [
+      'Keep your arms still and distribute pressure evenly across both forefeet.',
+    ],
+    mistakes: [
+      'Do not bounce, roll onto the outer edges of your feet, or push off with your knees.',
+    ],
+    revision: 1,
+    sources: ['crisis-step-calf-raise'],
+  },
   'bodyweight-reverse-lunge': {
     revision: 1,
     scope: 'Bodyweight Reverse Lunge',

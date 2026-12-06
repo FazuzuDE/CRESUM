@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'dumbbell-standing-calf-raise': [
+      'tåhev med manualer',
+      'stående legghev med hantler',
+    ],
     'bodyweight-standing-calf-raise': [
       'tåhev med kroppsvekt',
       'stående tåhev uten belastning',

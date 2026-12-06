@@ -999,6 +999,16 @@ export default {
     'Bagi tekanan secara merata pada kedua bagian depan kaki. Pegang penopang yang kukuh dengan ringan jika perlu untuk menjaga keseimbangan.',
   'guide.bodyweight-standing-calf-raise.mistakes.0':
     'Jangan memantul, menumpu pada sisi luar kaki, atau mendorong dengan lutut.',
+  'guide.dumbbell-standing-calf-raise.scope':
+    'Standing calf raise dengan dumbel',
+  'guide.dumbbell-standing-calf-raise.setup.0':
+    'Berdiri tegak dengan bagian depan kedua telapak kaki di tepi anak tangga rendah yang kukuh dan tidak licin. Biarkan tumit menggantung dan lutut hampir lurus. Pegang satu dumbel di setiap tangan dan biarkan lengan lurus di sisi tubuh.',
+  'guide.dumbbell-standing-calf-raise.movement.0':
+    'Angkat kedua tumit dengan halus, lalu turunkan perlahan dalam rentang yang nyaman.',
+  'guide.dumbbell-standing-calf-raise.checks.0':
+    'Jaga lengan tetap diam dan bagi tekanan secara merata pada kedua bagian depan kaki.',
+  'guide.dumbbell-standing-calf-raise.mistakes.0':
+    'Jangan memantul, menumpu pada sisi luar kaki, atau mendorong dengan lutut.',
   'guide.bodyweight-reverse-lunge.scope': 'Reverse lunge dengan berat badan',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Berdiri dengan kaki selebar pinggul dan lengan di sisi tubuh.',

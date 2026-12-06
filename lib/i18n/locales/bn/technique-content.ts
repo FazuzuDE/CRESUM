@@ -899,6 +899,15 @@ export default {
     'দুই পায়ের সামনের অংশে সমান চাপ দিন। ভারসাম্যের জন্য প্রয়োজনে হালকা করে মজবুত কিছু ধরুন।',
   'guide.bodyweight-standing-calf-raise.mistakes.0':
     'লাফাবেন না, পায়ের বাইরের দিকে ভর সরাবেন না, হাঁটু দিয়ে ধাক্কা দেবেন না।',
+  'guide.dumbbell-standing-calf-raise.scope': 'ডাম্বেল নিয়ে দাঁড়িয়ে কাফ রেইজ',
+  'guide.dumbbell-standing-calf-raise.setup.0':
+    'নিচু, মজবুত ধাপের পিছল নয় এমন কিনারায় দুই পায়ের সামনের অংশ রেখে সোজা হয়ে দাঁড়ান। গোড়ালি ঝুলিয়ে রাখুন এবং হাঁটু প্রায় সোজা রাখুন। দুই হাতে একটি করে ডাম্বেল নিন এবং হাত দুপাশে সোজা ঝুলিয়ে রাখুন।',
+  'guide.dumbbell-standing-calf-raise.movement.0':
+    'দুই গোড়ালি মসৃণভাবে তুলুন, তারপর আরামদায়ক সীমার মধ্যে ধীরে নামান।',
+  'guide.dumbbell-standing-calf-raise.checks.0':
+    'হাত স্থির রেখে দুই পায়ের সামনের অংশে সমান চাপ দিন।',
+  'guide.dumbbell-standing-calf-raise.mistakes.0':
+    'লাফাবেন না, পায়ের বাইরের দিকে ভর সরাবেন না, হাঁটু দিয়ে ধাক্কা দেবেন না।',
   'guide.bodyweight-reverse-lunge.scope': 'বডিওয়েট রিভার্স লাঞ্জ',
   'guide.bodyweight-reverse-lunge.setup.0':
     'পা নিতম্বের সমান ফাঁক রেখে দাঁড়ান, হাত শরীরের পাশে রাখুন।',

@@ -980,6 +980,16 @@ export default {
     'Distribua a pressão entre as partes da frente dos dois pés. Se precisar de equilíbrio, segure-se de leve em um apoio firme.',
   'guide.bodyweight-standing-calf-raise.mistakes.0':
     'Não faça movimentos de mola, não tombe para as bordas externas dos pés e não use os joelhos para ganhar impulso.',
+  'guide.dumbbell-standing-calf-raise.scope':
+    'Elevação de panturrilha em pé com halteres',
+  'guide.dumbbell-standing-calf-raise.setup.0':
+    'Fique em pé com a parte da frente dos dois pés na borda antiderrapante de um degrau baixo e estável. Deixe os calcanhares livres e os joelhos quase estendidos. Segure um halter em cada mão, com os braços estendidos ao lado do corpo.',
+  'guide.dumbbell-standing-calf-raise.movement.0':
+    'Eleve os dois calcanhares sem trancos e depois desça devagar em uma amplitude confortável.',
+  'guide.dumbbell-standing-calf-raise.checks.0':
+    'Mantenha os braços parados e distribua a pressão entre as partes da frente dos dois pés.',
+  'guide.dumbbell-standing-calf-raise.mistakes.0':
+    'Não faça movimentos de mola, não tombe para as bordas externas dos pés e não use os joelhos para ganhar impulso.',
   'guide.bodyweight-reverse-lunge.scope': 'Afundo reverso sem peso',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Fique em pé com os pés na largura do quadril e os braços ao lado do corpo.',

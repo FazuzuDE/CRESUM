@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'dumbbell-standing-calf-raise': [
+      'ஸ்டாண்டிங் டம்பெல் கால்ஃப் ரெய்ஸ்',
+      'டம்பெலுடன் குதிகால் உயர்த்தல்',
+    ],
     'bodyweight-standing-calf-raise': [
       'உடல் எடை கால்ஃப் ரெய்ஸ்',
       'எடை இல்லாமல் குதிகால் உயர்த்தல்',

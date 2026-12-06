@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'dumbbell-standing-calf-raise': [
+      'رفع الكعبين بالدامبل',
+      'تمرين السمانة واقفًا بالدمبل',
+    ],
     'bodyweight-standing-calf-raise': [
       'رفع الكعب بدون أوزان',
       'تمرين السمانة واقفًا بدون أثقال',

@@ -3,6 +3,7 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'dumbbell-standing-calf-raise': ['स्टँडिंग डंबेल काफ रेझ', 'डंबेलसह टाचा उचलणे'],
     'bodyweight-standing-calf-raise': [
       'बॉडीवेट स्टँडिंग काफ रेझ',
       'वजनाशिवाय टाचा उचलणे',

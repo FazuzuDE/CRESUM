@@ -1009,6 +1009,15 @@ export default {
     'Fordel trykket jævnt på begge forfødder. Hold eventuelt let ved en fast støtte for balancen.',
   'guide.bodyweight-standing-calf-raise.mistakes.0':
     'Undgå at fjedre, rulle ud på ydersiden af fødderne eller sætte af med knæene.',
+  'guide.dumbbell-standing-calf-raise.scope': 'Stående tåhævning med håndvægte',
+  'guide.dumbbell-standing-calf-raise.setup.0':
+    'Stå oprejst med forfoden på begge fødder på den skridsikre kant af et lavt, stabilt trin. Lad hælene være fri, og hold knæene næsten strakte. Hold en håndvægt i hver hånd med armene strakt ned langs siden.',
+  'guide.dumbbell-standing-calf-raise.movement.0':
+    'Løft begge hæle jævnt, og sænk dem derefter langsomt inden for et behageligt bevægelsesudslag.',
+  'guide.dumbbell-standing-calf-raise.checks.0':
+    'Hold armene stille, og fordel trykket jævnt på begge forfødder.',
+  'guide.dumbbell-standing-calf-raise.mistakes.0':
+    'Undgå at fjedre, rulle ud på ydersiden af fødderne eller sætte af med knæene.',
   'guide.bodyweight-reverse-lunge.scope': 'Baglæns udfald uden vægt',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stå med fødderne i hoftebredde og armene ned langs siden.',
