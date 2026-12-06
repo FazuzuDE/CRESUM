@@ -5930,5 +5930,37 @@
     "context": "StringLiteral/ConditionalExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
     "kind": "internal",
     "reason": "Accepted weight unit token in the quick set input grammar."
+  },
+  {
+    "file": "components/TrainingProgramWeek.tsx",
+    "line": 189,
+    "text": "radio-button-on",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Icon identifier for the selected or unselected workout."
+  },
+  {
+    "file": "components/TrainingProgramWeek.tsx",
+    "line": 189,
+    "text": "radio-button-off",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Icon identifier for the selected or unselected workout."
+  },
+  {
+    "file": "components/TrainingProgramWeek.tsx",
+    "line": 256,
+    "text": "`phases:${assignment.id}`",
+    "context": "TemplateExpression/JsxExpression/JsxAttribute:key/JsxAttributes/JsxSelfClosingElement",
+    "kind": "internal",
+    "reason": "Unique React editor key scoped to its program assignment."
+  },
+  {
+    "file": "components/TrainingProgramWeek.tsx",
+    "line": 264,
+    "text": "`deload:${assignment.id}`",
+    "context": "TemplateExpression/JsxExpression/JsxAttribute:key/JsxAttributes/JsxSelfClosingElement",
+    "kind": "internal",
+    "reason": "Unique React editor key scoped to its program assignment."
   }
 ]

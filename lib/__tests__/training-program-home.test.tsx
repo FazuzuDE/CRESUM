@@ -33,6 +33,7 @@ const render = async (
   templates = a.templates,
   history: WorkoutSession[] = [],
   assignment = a,
+  includeEditors = false,
 ) => {
   let view!: ReturnType<typeof create>;
   const start = jest.fn();
@@ -52,6 +53,8 @@ const render = async (
         assignment={assignment}
         startProgramSlot={start}
         onOpenProfile={() => {}}
+        savePhases={includeEditors ? async () => true : undefined}
+        saveDeloadWeek={includeEditors ? async () => true : undefined}
       />,
     );
   });
@@ -128,6 +131,42 @@ it('shows the current phase and starts the chosen workout with its prescribed ta
   });
   act(() => view.unmount());
 });
+it('renders both plan editors without duplicate keys and resumes from the schedule', async () => {
+  const consoleError = jest.spyOn(console, 'error');
+  const { view, resume, start } = await render(true, a.templates, [], a, true);
+  try {
+    const schedule = view.root
+      .findAllByType(AppButton)
+      .find(
+        (button: { props: { title: string } }) =>
+          button.props.title === 'Weekly schedule',
+      );
+    await act(async () => schedule.props.onPress());
+    const plan = view.root.findByType(TrainingProgramWeek);
+    const buttons = plan.findAllByType(AppButton);
+    const titles = buttons.map(
+      (button: { props: { title: string } }) => button.props.title,
+    );
+    expect(titles).toEqual(
+      expect.arrayContaining(['Program phases', 'Deload week']),
+    );
+    expect(consoleError.mock.calls.flat().join(' ')).not.toMatch(
+      /two children with the same key/i,
+    );
+    const resumeButton = buttons.find(
+      (button: { props: { title: string } }) =>
+        button.props.title === 'Resume active workout',
+    );
+    act(() => resumeButton.props.onPress());
+    expect(resume).toHaveBeenCalledTimes(1);
+    expect(start).not.toHaveBeenCalled();
+    expect(view.root.findAllByType(TrainingProgramWeek)).toHaveLength(0);
+  } finally {
+    act(() => view.unmount());
+    consoleError.mockRestore();
+  }
+});
+
 it('keeps Resume primary when a workout is active', async () => {
   const { view, resume, start } = await render(true);
   const button = view.root

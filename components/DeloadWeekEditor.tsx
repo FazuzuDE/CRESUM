@@ -49,6 +49,8 @@ export function DeloadWeekEditor(props: Props) {
       <AppButton
         title={t('deload.title')}
         secondary
+        presentation="settings"
+        icon="fitness-outline"
         onPress={() => setDate(props.today)}
       />
     );

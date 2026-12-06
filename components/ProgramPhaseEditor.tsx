@@ -46,6 +46,8 @@ export function ProgramPhaseEditor({ assignment, nextWeek, save }: Props) {
       <AppButton
         title={t('phase.title')}
         secondary
+        presentation="settings"
+        icon="layers-outline"
         onPress={() => setOpen(true)}
       />
     );

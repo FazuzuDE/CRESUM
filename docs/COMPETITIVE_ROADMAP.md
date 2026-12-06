@@ -44,6 +44,9 @@ phase details alongside the applied exercise targets. The history view reads
 that snapshot. The weekly schedule lets users add, edit and delete phases. The editor
 uses inclusive week numbers and supports individual set and repetition
 targets for the existing exercises on each training day.
+The plan screen uses the current theme and groups training days separately from
+program settings. During an active workout, the plan offers a direct Resume
+action.
 
 ### P1 — Fast text entry for sets
 
