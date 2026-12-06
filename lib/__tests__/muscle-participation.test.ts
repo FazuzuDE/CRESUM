@@ -202,3 +202,34 @@ it('projects legacy abduction sets into regional highlights and only one parent 
   expect(mixed.mapMuscles.find(({ id }) => id === 'glutes')?.primary).toBe(1);
   expect(mixed.regional).toEqual(result.regional);
 });
+
+it('keeps the completion date of an active set when the map is opened after midnight', () => {
+  const midnight = new Date(2026, 9, 17).getTime();
+  const active = workout('overnight', 'bench', midnight);
+  delete active.finishedAt;
+  const result = projectMuscleParticipation(
+    [],
+    active,
+    'workout',
+    midnight + 100,
+  );
+  expect(result.muscles.find(({ id }) => id === 'chest')?.sets[0].date).toBe(
+    midnight - 100,
+  );
+});
+
+it('carries the same original finish time zone as workout history', () => {
+  const saved = workout();
+  saved.startTimeContext = { utcOffsetMinutes: 60, timeZone: 'Europe/Berlin' };
+  saved.finishTimeContext = {
+    utcOffsetMinutes: 120,
+    timeZone: 'Europe/Athens',
+  };
+  const result = projectMuscleParticipation([saved], undefined, '7d', now);
+  expect(
+    result.muscles.find(({ id }) => id === 'chest')?.sets[0],
+  ).toMatchObject({
+    date: saved.finishedAt,
+    time: saved.finishTimeContext,
+  });
+});

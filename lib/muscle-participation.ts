@@ -4,12 +4,17 @@ import { muscleTaxonomy } from './exercise-taxonomy';
 import { filterProgressWorkouts } from './progress-periods';
 import { completedSetTimestamp } from './workout-metrics';
 import type { WorkoutSession } from './workout-model';
+import {
+  workoutCompletionContext,
+  type WorkoutTimeContext,
+} from './workout-time';
 
 export type MusclePeriod = 'workout' | '7d' | '4w';
 export type ParticipationSet = {
   workoutId: string;
   workoutName: string;
   date: number;
+  time?: WorkoutTimeContext;
   exerciseId: string;
   libraryId: string;
   exerciseName: string;
@@ -93,7 +98,8 @@ export function projectMuscleParticipation(
           muscle.sets.push({
             workoutId: session.id,
             workoutName: session.name,
-            date: session.finishedAt ?? now,
+            date: session.finishedAt ?? timestamp,
+            time: workoutCompletionContext(session),
             exerciseId: exercise.id,
             libraryId: catalog.id,
             exerciseName: exercise.name,

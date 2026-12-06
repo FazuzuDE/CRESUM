@@ -34,6 +34,7 @@ import {
   type MusclePeriod,
   type ParticipationSet,
 } from '@/lib/muscle-participation';
+import { regionalRolesForGroup } from '@/lib/exercise-muscle-roles';
 import type { MuscleId } from '@/lib/exercise-taxonomy';
 import type { LibraryExercise, WorkoutSession } from '@/lib/workout-model';
 import { spacing, typography } from '@/lib/theme';
@@ -44,7 +45,7 @@ import {
   type MuscleArea,
 } from '@/lib/muscle-exercise-discovery';
 import { workoutExerciseLabel } from '@/lib/i18n/catalog';
-import { formatDate, formatEntryNumber } from '@/lib/i18n/format';
+import { formatEntryNumber, formatWorkoutTime } from '@/lib/i18n/format';
 
 export function MuscleProgress({
   active = true,
@@ -192,7 +193,7 @@ export function MuscleProgress({
       <View style={s.detailAtlas}>
         <MuscleMap
           muscles={data.mapMuscles.filter(({ id }) => id === muscle.id)}
-          regional={muscle.id === 'glutes' ? data.regional : undefined}
+          regional={regionalRolesForGroup(data.regional, muscle.id)}
           selected={muscle.id}
           fullWidth
         />
@@ -251,7 +252,8 @@ export function MuscleProgress({
                 <View style={s.card}>
                   <Text style={s.heading}>{exerciseLabel(set)}</Text>
                   <Text style={s.body}>
-                    {set.workoutName} · {formatDate(locale, set.date)}
+                    {set.workoutName} ·{' '}
+                    {formatWorkoutTime(locale, set.date, set.time, {})}
                   </Text>
                   <Text style={s.body}>
                     {t('muscle.setRole', {

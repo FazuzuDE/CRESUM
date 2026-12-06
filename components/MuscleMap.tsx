@@ -141,11 +141,27 @@ function MuscleMapCanvas({
       opacity: muscleMapPresentation.selectedOpacity,
     },
   ] as const;
+  const regionalPatches = [
+    ...(regional?.secondary.map((id) => ({ id, level: 1 as const })) ?? []),
+    ...(regional?.primary.map((id) => ({ id, level: 2 as const })) ?? []),
+  ].flatMap(({ id, level }) =>
+    regionalAnatomicalPatches[id].map((patchId) => {
+      const patch = regionsById.get(patchId)!;
+      const parent = patch.groupId;
+      return {
+        patch,
+        parent,
+        level: parent && selected === parent ? (3 as const) : level,
+      };
+    }),
+  );
   const role = (id: MuscleId) => {
     const value = muscles.find((m) => m.id === id);
     if (
       selected === id &&
-      (id !== 'glutes' || !regional || value?.primary || value?.secondary)
+      (value?.primary ||
+        value?.secondary ||
+        !regionalPatches.some(({ parent }) => parent === id))
     )
       return 3;
     return value?.primary ? 2 : value?.secondary ? 1 : 0;
@@ -169,22 +185,9 @@ function MuscleMapCanvas({
           ...anatomicalGroups.filter((g) => g.id === 'upper-back'),
         ]
       : anatomicalGroups;
-  const regionalHighlights = [
-    ...(regional?.secondary.map((id) => ({ id, level: 1 as const })) ?? []),
-    ...(regional?.primary.map((id) => ({ id, level: 2 as const })) ?? []),
-  ]
-    .flatMap(({ id, level }) =>
-      regionalAnatomicalPatches[id].map((patchId) => {
-        const patch = regionsById.get(patchId)!;
-        const parent = patch.groupId;
-        return {
-          patch,
-          parent,
-          level: parent && selected === parent ? (3 as const) : level,
-        };
-      }),
-    )
-    .filter(({ parent, level }) => !parent || level > role(parent));
+  const regionalHighlights = regionalPatches.filter(
+    ({ parent, level }) => !parent || level > role(parent),
+  );
   const overridden = new Set(regionalHighlights.map(({ patch }) => patch.id));
   const prefix = `anatomy${instance}`;
   const regionalClips =

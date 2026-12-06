@@ -29,6 +29,20 @@ export type MuscleRoles<Id extends string> = {
 
 export type RegionalMuscleRoles = MuscleRoles<AnatomicalMuscleId>;
 
+export function regionalRolesForGroup(
+  roles: RegionalMuscleRoles | undefined,
+  group: MuscleId,
+): RegionalMuscleRoles | undefined {
+  if (!roles) return;
+  const primary = roles.primary.filter(
+    (id) => exerciseMuscleGroups[id] === group,
+  );
+  const secondary = roles.secondary.filter(
+    (id) => exerciseMuscleGroups[id] === group,
+  );
+  if (primary.length || secondary.length) return { primary, secondary };
+}
+
 export function parentMuscleRoles({
   primary,
   secondary,

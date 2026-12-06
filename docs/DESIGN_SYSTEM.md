@@ -2098,7 +2098,10 @@ map expands an illustrated bench-press example inline. Sets by muscle expands
 inline with the picker’s body areas, groups and two counts per muscle.
 Selecting a muscle fills its accepted regions with stronger red on the main
 map and in its inline preview, including when the period contains zero sets.
-Keep the role colors on other muscles. In expanded muscle details, use the
+When the period has only regional highlights for that group, selection
+emphasizes those visible regions. The inline preview shows only the selected
+group's highlights. Keep the role colors on other muscles on the main map.
+In expanded muscle details, use the
 available width between symmetric insets that match the function card's text
 padding. Keep the atlas proportions and apply these defaults to every muscle
 detail. Use the function copy for every catalog exercise and equipment variant.

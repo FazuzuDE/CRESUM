@@ -4,6 +4,9 @@ import {
   parseQuickSets,
   quickSetValues,
 } from '../quick-set-entry';
+import { formatEntryNumber } from '../i18n/format';
+import { catalogs } from '../i18n/messages';
+import type { AppLocale } from '../i18n/registry';
 import { startWorkout } from '../workout-engine';
 
 const exercise = {
@@ -28,6 +31,26 @@ it('previews localized exercise names, units, decimal weights and numerals', () 
     quickSetValues({ weight: '100', reps: '8' }, 'lb', exercise.libraryId),
   ).toEqual({ weight: '45.359237', reps: '8' });
 });
+
+it.each(Object.keys(catalogs) as AppLocale[])(
+  'parses the displayed quick-entry example in %s',
+  (locale) => {
+    const kg = catalogs[locale]['progress.kg'];
+    const line = [
+      formatEntryNumber(locale, '60'),
+      kg,
+      formatEntryNumber(locale, '10'),
+      formatEntryNumber(locale, '8'),
+    ].join(' ');
+    expect(parseQuickSets(line, exercise, locale, kg, 2)).toEqual({
+      unit: 'kg',
+      sets: [
+        { weight: '60', reps: '10' },
+        { weight: '60', reps: '8' },
+      ],
+    });
+  },
+);
 
 it.each([
   'Присед 60 кг 10',

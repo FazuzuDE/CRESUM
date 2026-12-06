@@ -80,9 +80,11 @@ function qaModuleLoader(root) {
   const ts = require('typescript');
   const vm = require('node:vm');
   const cache = new Map();
+  const i18n = path.join(root, 'lib/i18n') + path.sep;
+  const workoutTime = path.join(root, 'lib/workout-time.ts');
   const load = (file) => {
-    if (!file.startsWith(path.join(root, 'lib/i18n') + path.sep))
-      throw Error('QA catalog import outside i18n');
+    if (!file.startsWith(i18n) && file !== workoutTime)
+      throw Error('QA catalog import outside approved modules');
     if (cache.has(file)) return cache.get(file);
     const text = fs.readFileSync(file, 'utf8');
     const compiled = ts.transpileModule(text, {
