@@ -65,12 +65,11 @@ async function run() {
         'node_modules/expo/bin/cli',
         'start',
         '--go',
-        '--offline',
         '--localhost',
         '--port',
         '8081',
       ],
-      { stdio: 'inherit' },
+      { stdio: 'inherit', env: { ...process.env, EXPO_OFFLINE: '1' } },
     );
     await waitForMetro(metro);
     await adb('reverse', 'tcp:8081', 'tcp:8081');
@@ -93,7 +92,7 @@ async function run() {
       );
       if (/\bError\b/.test(stdout)) throw Error(stdout);
       for (let second = 0; !report && second < 180; second++) await delay(1000);
-      if (!report?.ok)
+      if (report?.ok !== true)
         throw Error(step + ': ' + (report?.error ?? 'no result from Expo Go'));
       console.log(step + ': ' + JSON.stringify(report));
     }
