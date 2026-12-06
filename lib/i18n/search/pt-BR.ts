@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'lying-dumbbell-triceps-extension': [
+      'extensão de tríceps deitado com halteres',
+      'tríceps testa com halteres no banco reto',
+      'extensões de tríceps com halteres no banco',
+      'skull crusher com halteres',
+    ],
     'bodyweight-floor-reverse-crunch': [
       'abdominais reversos no chão',
       'crunch inverso no chão',

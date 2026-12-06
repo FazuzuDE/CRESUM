@@ -976,6 +976,16 @@ export default {
     'Başını ve kürek kemiklerini yerde, dizlerini bükülü tut.',
   'guide.bodyweight-floor-reverse-crunch.mistakes.0':
     'Daha yükseğe çıkmak için bacaklarını savurma veya dizlerini düzleştirme.',
+  'guide.lying-dumbbell-triceps-extension.scope':
+    'Yatarak dambılla triseps açışı',
+  'guide.lying-dumbbell-triceps-extension.setup.0':
+    'Düz sehpaya sırtüstü yat, ayaklarını yere bas ve her eline bir dambıl al. Avuç içleri birbirine bakacak şekilde kollarını omuzlarının üzerinde neredeyse düz tut.',
+  'guide.lying-dumbbell-triceps-extension.movement.0':
+    'Dambılları başının iki yanına indirmek için dirseklerini bük. Başlangıca dönmek için dirseklerini aç.',
+  'guide.lying-dumbbell-triceps-extension.checks.0':
+    'Başını sehpada, bileklerini düz ve üst kollarını sabit tut.',
+  'guide.lying-dumbbell-triceps-extension.mistakes.0':
+    'Dirseklerini yana açma, dambılları omuzlarınla itme.',
   'guide.bodyweight-reverse-lunge.scope': 'Vücut ağırlığıyla geriye hamle',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Ayakların kalça genişliğinde, kolların iki yanında olacak şekilde ayakta dur.',

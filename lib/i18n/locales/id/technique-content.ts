@@ -1018,6 +1018,16 @@ export default {
     'Pertahankan kepala dan tulang belikat di lantai dan lutut tetap tertekuk.',
   'guide.bodyweight-floor-reverse-crunch.mistakes.0':
     'Jangan mengayun kaki atau meluruskan lutut untuk mengangkat panggul lebih tinggi.',
+  'guide.lying-dumbbell-triceps-extension.scope':
+    'Lying triceps extension dengan dumbel',
+  'guide.lying-dumbbell-triceps-extension.setup.0':
+    'Berbaring telentang di bangku datar, telapak kaki menapak di lantai, dan pegang satu dumbel di setiap tangan. Mulai dengan lengan hampir lurus di atas bahu dan telapak tangan saling menghadap.',
+  'guide.lying-dumbbell-triceps-extension.movement.0':
+    'Tekuk siku untuk menurunkan dumbel di kedua sisi kepala, lalu luruskan siku untuk kembali.',
+  'guide.lying-dumbbell-triceps-extension.checks.0':
+    'Jaga kepala tetap di bangku, pergelangan tangan lurus, dan lengan atas tidak bergerak.',
+  'guide.lying-dumbbell-triceps-extension.mistakes.0':
+    'Jangan membuka siku ke samping atau mendorong dumbel dengan menggerakkan bahu.',
   'guide.bodyweight-reverse-lunge.scope': 'Reverse lunge dengan berat badan',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Berdiri dengan kaki selebar pinggul dan lengan di sisi tubuh.',

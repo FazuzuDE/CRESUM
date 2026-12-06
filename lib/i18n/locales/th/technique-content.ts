@@ -833,6 +833,15 @@ export default {
     'ให้ศีรษะและสะบักแนบพื้น และงอเข่าไว้ตลอดการเคลื่อนไหว',
   'guide.bodyweight-floor-reverse-crunch.mistakes.0':
     'อย่าเหวี่ยงขาหรือเหยียดเข่าเพื่อให้ยกได้สูงขึ้น',
+  'guide.lying-dumbbell-triceps-extension.scope': 'นอนเหยียดแขนหลังด้วยดัมเบล',
+  'guide.lying-dumbbell-triceps-extension.setup.0':
+    'นอนหงายบนม้านั่งราบ วางเท้าบนพื้นและถือดัมเบลข้างละหนึ่งอัน เหยียดแขนเกือบตรงเหนือไหล่โดยให้ฝ่ามือหันเข้าหากัน',
+  'guide.lying-dumbbell-triceps-extension.movement.0':
+    'งอข้อศอกเพื่อลดดัมเบลลงข้างศีรษะทั้งสองด้าน แล้วเหยียดข้อศอกเพื่อกลับสู่ท่าเริ่ม',
+  'guide.lying-dumbbell-triceps-extension.checks.0':
+    'ให้ศีรษะติดม้านั่ง ข้อมือตรง และต้นแขนอยู่นิ่ง',
+  'guide.lying-dumbbell-triceps-extension.mistakes.0':
+    'อย่ากางข้อศอกออกด้านข้างหรือใช้ไหล่ดันดัมเบลขึ้น',
   'guide.bodyweight-reverse-lunge.scope': 'รีเวิร์สลันจ์ด้วยน้ำหนักตัว',
   'guide.bodyweight-reverse-lunge.setup.0':
     'ยืนให้เท้าห่างกันเท่าความกว้างสะโพกและปล่อยแขนข้างลำตัว',

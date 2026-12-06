@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search-only aliases. They never change exercise identities or stored names.
   exercise: {
+    'lying-dumbbell-triceps-extension': [
+      'डम्बल स्कल क्रशर',
+      'लेटकर डंबल ट्राइसेप एक्सटेंशन',
+      'फ्लैट बेंच डम्बल ट्राइसेप्स एक्सटेंशन',
+      'डंबल स्कल क्रशर्स',
+    ],
     'bodyweight-floor-reverse-crunch': [
       'फर्श पर रिवर्स क्रंचेज़',
       'बिना वजन रिवर्स क्रंच',

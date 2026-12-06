@@ -240,6 +240,7 @@ describe('exercise asset specifications', () => {
             'bodyweight-squat',
             'bodyweight-glute-bridge',
             'bodyweight-reverse-lunge',
+            'lying-dumbbell-triceps-extension',
             'bodyweight-floor-reverse-crunch',
             'dumbbell-standing-calf-raise',
             'bodyweight-standing-calf-raise',

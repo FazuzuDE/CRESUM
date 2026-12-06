@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'lying-dumbbell-triceps-extension': [
+      'liggende tricepsextensies met halters',
+      'dumbbell skull crushers',
+      'triceps strekken met dumbbells op een vlakke bank',
+      'liggende dumbbell triceps extensions',
+    ],
     'bodyweight-floor-reverse-crunch': [
       'reverse crunch op de vloer',
       'omgekeerde crunches op de vloer',

@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'lying-dumbbell-triceps-extension': [
+      'డంబెల్ స్కల్ క్రషర్',
+      'ఫ్లాట్ బెంచ్‌పై డంబెల్ ట్రైసెప్స్ ఎక్స్‌టెన్షన్',
+      'పడుకుని డంబెల్స్‌తో ట్రైసెప్స్ ఎక్స్‌టెన్షన్',
+    ],
     'bodyweight-floor-reverse-crunch': [
       'నేలపై రివర్స్ క్రంచెస్',
       'బరువు లేకుండా రివర్స్ క్రంచ్',

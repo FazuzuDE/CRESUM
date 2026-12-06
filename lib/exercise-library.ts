@@ -941,6 +941,14 @@ export const exerciseLibrary = [
     movementPattern: 'hinge',
   }),
   exercise({
+    id: 'lying-dumbbell-triceps-extension',
+    name: 'Lying Dumbbell Triceps Extension',
+    primaryMuscles: ['triceps'],
+    secondaryMuscles: [],
+    equipment: ['dumbbell', 'bench'],
+    movementPattern: 'isolation',
+  }),
+  exercise({
     id: 'lying-barbell-triceps-extension',
     name: 'Lying Barbell Triceps Extension',
     primaryMuscles: ['triceps'],

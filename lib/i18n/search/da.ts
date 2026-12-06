@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'lying-dumbbell-triceps-extension': [
+      'liggende tricepsekstensioner med håndvægte',
+      'skull crushers med håndvægte',
+      'liggende fransk pres med håndvægte',
+      'triceps med håndvægte på flad bænk',
+    ],
     'bodyweight-floor-reverse-crunch': [
       'omvendte crunches på gulvet',
       'reverse crunch uden vægt',

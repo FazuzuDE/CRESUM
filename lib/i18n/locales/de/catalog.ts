@@ -130,6 +130,8 @@ export default {
   'catalog.exercise.dumbbell-standing-calf-raise':
     'Wadenheben im Stehen mit Kurzhanteln',
   'catalog.exercise.bodyweight-floor-reverse-crunch': 'Reverse Crunch am Boden',
+  'catalog.exercise.lying-dumbbell-triceps-extension':
+    'Liegendes Trizepsstrecken mit Kurzhanteln',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Rückwärts-Ausfallschritt ohne Gewicht',
   'catalog.exercise.dumbbell-reverse-lunge':

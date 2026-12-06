@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'lying-dumbbell-triceps-extension': [
+      'розгинання рук з гантелями лежачи',
+      'французький жим гантелей лежачи',
+      'розгинання на трицепс із гантелями на лаві',
+      'французький жим з гантелями на горизонтальній лаві',
+    ],
     'bodyweight-floor-reverse-crunch': [
       'зворотне скручування на підлозі',
       'зворотні скручування без ваги',

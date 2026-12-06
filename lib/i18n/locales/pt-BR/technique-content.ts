@@ -999,6 +999,15 @@ export default {
     'Mantenha a cabeça e as escápulas apoiadas e os joelhos flexionados.',
   'guide.bodyweight-floor-reverse-crunch.mistakes.0':
     'Não balance as pernas nem estenda os joelhos para subir mais.',
+  'guide.lying-dumbbell-triceps-extension.scope': 'Tríceps testa com halteres',
+  'guide.lying-dumbbell-triceps-extension.setup.0':
+    'Deite-se em um banco reto, com os pés apoiados e um halter em cada mão. Posicione os braços quase estendidos acima dos ombros, com as palmas voltadas uma para a outra.',
+  'guide.lying-dumbbell-triceps-extension.movement.0':
+    'Dobre os cotovelos para descer os halteres ao lado da cabeça e estenda-os para voltar.',
+  'guide.lying-dumbbell-triceps-extension.checks.0':
+    'Mantenha a cabeça no banco, os punhos alinhados e a parte superior dos braços firme.',
+  'guide.lying-dumbbell-triceps-extension.mistakes.0':
+    'Não abra os cotovelos nem use os ombros para empurrar os pesos.',
   'guide.bodyweight-reverse-lunge.scope': 'Afundo reverso sem peso',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Fique em pé com os pés na largura do quadril e os braços ao lado do corpo.',

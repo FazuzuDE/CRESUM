@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'lying-dumbbell-triceps-extension': [
+      'dumbbell skull crusher',
+      'ekstensi trisep telentang dengan dumbel',
+      'skull crusher dengan dumbel di bangku datar',
+      'ekstensi trisep dengan dumbbell sambil berbaring',
+    ],
     'bodyweight-floor-reverse-crunch': [
       'crunch terbalik di lantai',
       'reverse crunch tanpa beban',

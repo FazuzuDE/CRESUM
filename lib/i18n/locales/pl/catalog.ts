@@ -146,6 +146,8 @@ export default {
     'Wspięcia na palce stojąc z hantlami',
   'catalog.exercise.bodyweight-floor-reverse-crunch':
     'Odwrotne spięcia brzucha na podłodze',
+  'catalog.exercise.lying-dumbbell-triceps-extension':
+    'Wyprost przedramion z hantlami w leżeniu',
   'catalog.exercise.bodyweight-reverse-lunge': 'Zakrok bez obciążenia',
   'catalog.exercise.dumbbell-reverse-lunge': 'Zakroki z hantlami',
   'catalog.exercise.bulgarian-split-squat': 'Przysiad bułgarski',

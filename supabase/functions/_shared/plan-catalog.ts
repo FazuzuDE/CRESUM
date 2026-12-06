@@ -125,6 +125,7 @@ export default {
   'bodyweight-step-up': 'bodyweight-step-up',
   'bodyweight-glute-bridge': 'bodyweight-glute-bridge',
   'dumbbell-floor-glute-bridge': 'dumbbell-floor-glute-bridge',
+  'lying-dumbbell-triceps-extension': 'lying-dumbbell-triceps-extension',
   'lying-barbell-triceps-extension': 'lying-barbell-triceps-extension',
   'standing-dual-cable-reverse-fly': 'standing-dual-cable-reverse-fly',
   'standing-cable-wood-chop-high-to-low':

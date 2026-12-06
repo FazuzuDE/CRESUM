@@ -994,6 +994,16 @@ export default {
     '頭と肩甲骨は床につけ、膝を曲げたまま動きます。',
   'guide.bodyweight-floor-reverse-crunch.mistakes.0':
     '高く上げようとして脚を振ったり、膝を伸ばしたりしないでください。',
+  'guide.lying-dumbbell-triceps-extension.scope':
+    'ライイングダンベルトライセプスエクステンション',
+  'guide.lying-dumbbell-triceps-extension.setup.0':
+    'フラットベンチにあお向けになり、足を床につけて両手にダンベルを持ちます。手のひらを向かい合わせ、肩の真上で腕をほぼ伸ばします。',
+  'guide.lying-dumbbell-triceps-extension.movement.0':
+    '肘を曲げてダンベルを頭の両脇に下ろし、肘を伸ばして元の位置に戻します。',
+  'guide.lying-dumbbell-triceps-extension.checks.0':
+    '頭はベンチにつけ、手首をまっすぐにして上腕を動かさないようにします。',
+  'guide.lying-dumbbell-triceps-extension.mistakes.0':
+    '肘を外に開いたり、肩を動かしてダンベルを押し上げたりしないでください。',
   'guide.bodyweight-reverse-lunge.scope': '自重リバースランジ',
   'guide.bodyweight-reverse-lunge.setup.0':
     '足を腰幅に開いて立ち、腕は体の横に下ろします。',

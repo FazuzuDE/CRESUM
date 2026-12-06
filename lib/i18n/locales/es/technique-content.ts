@@ -1017,6 +1017,16 @@ export default {
     'Mantén la cabeza y los omóplatos apoyados y las rodillas flexionadas durante todo el movimiento.',
   'guide.bodyweight-floor-reverse-crunch.mistakes.0':
     'No balancees las piernas ni estires las rodillas para ganar altura.',
+  'guide.lying-dumbbell-triceps-extension.scope':
+    'Extensión de tríceps tumbado con mancuernas',
+  'guide.lying-dumbbell-triceps-extension.setup.0':
+    'Túmbate en un banco plano, con los pies apoyados y una mancuerna en cada mano. Coloca los brazos casi estirados sobre los hombros y las palmas enfrentadas.',
+  'guide.lying-dumbbell-triceps-extension.movement.0':
+    'Flexiona los codos para bajar las mancuernas a ambos lados de la cabeza y luego extiende los codos para volver.',
+  'guide.lying-dumbbell-triceps-extension.checks.0':
+    'Mantén la cabeza en el banco, las muñecas rectas y la parte superior de los brazos estable.',
+  'guide.lying-dumbbell-triceps-extension.mistakes.0':
+    'Evita abrir los codos o empujar las mancuernas moviendo los hombros.',
   'guide.bodyweight-reverse-lunge.scope': 'Zancada hacia atrás sin peso',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Ponte de pie con los pies a la anchura de las caderas y los brazos a los lados.',

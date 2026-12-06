@@ -120,6 +120,8 @@ export default {
   'catalog.exercise.bodyweight-standing-calf-raise': 'Đứng nhón gót không tạ',
   'catalog.exercise.dumbbell-standing-calf-raise': 'Đứng nhón gót với tạ tay',
   'catalog.exercise.bodyweight-floor-reverse-crunch': 'Gập bụng ngược trên sàn',
+  'catalog.exercise.lying-dumbbell-triceps-extension':
+    'Duỗi tay sau với tạ đơn trên ghế phẳng',
   'catalog.exercise.bodyweight-reverse-lunge': 'Chùng chân lùi không tạ',
   'catalog.exercise.dumbbell-reverse-lunge': 'Chùng chân lùi với tạ đơn',
   'catalog.exercise.bulgarian-split-squat': 'Squat tách chân kiểu Bulgaria',

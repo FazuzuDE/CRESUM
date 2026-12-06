@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'lying-dumbbell-triceps-extension': [
+      'Trizepsstrecken im Liegen mit Kurzhanteln',
+      'Kurzhantel Skull Crusher',
+      'Skullcrusher mit Kurzhanteln',
+      'French Press liegend mit Kurzhanteln',
+      'Trizepsstrecken mit Kurzhanteln auf der Flachbank',
+    ],
     'bodyweight-floor-reverse-crunch': [
       'Reverse Crunches am Boden',
       'umgekehrte Crunches am Boden',

@@ -820,6 +820,15 @@ export default {
     '全程让头部和肩胛骨贴地，膝盖保持弯曲。',
   'guide.bodyweight-floor-reverse-crunch.mistakes.0':
     '不要靠摆腿或伸直膝盖来抬得更高。',
+  'guide.lying-dumbbell-triceps-extension.scope': '仰卧哑铃臂屈伸',
+  'guide.lying-dumbbell-triceps-extension.setup.0':
+    '仰卧在平板凳上，双脚踩实地面，双手各握一只哑铃。手臂在肩部正上方接近伸直，掌心相对。',
+  'guide.lying-dumbbell-triceps-extension.movement.0':
+    '弯曲肘部，将哑铃降至头部两侧，再伸肘回到起始位置。',
+  'guide.lying-dumbbell-triceps-extension.checks.0':
+    '头部贴住凳面，手腕保持平直，上臂保持稳定。',
+  'guide.lying-dumbbell-triceps-extension.mistakes.0':
+    '不要将肘部向外张开，也不要借助肩部动作把哑铃推起。',
   'guide.bodyweight-reverse-lunge.scope': '自重反向弓步',
   'guide.bodyweight-reverse-lunge.setup.0':
     '双脚与髋同宽站立，双臂自然垂在身体两侧。',

@@ -917,6 +917,16 @@ export default {
     'মাথা ও কাঁধের পাতা মেঝেতে রাখুন এবং হাঁটু ভাঁজ করে রাখুন।',
   'guide.bodyweight-floor-reverse-crunch.mistakes.0':
     'বেশি ওপরে ওঠার জন্য পা দোলাবেন না বা হাঁটু সোজা করবেন না।',
+  'guide.lying-dumbbell-triceps-extension.scope':
+    'শুয়ে ডাম্বেল ট্রাইসেপস এক্সটেনশন',
+  'guide.lying-dumbbell-triceps-extension.setup.0':
+    'সমতল বেঞ্চে শুয়ে পা মেঝেতে রাখুন এবং প্রতি হাতে একটি ডাম্বেল ধরুন। হাত কাঁধের ওপরে প্রায় সোজা রাখুন, তালু দুটো পরস্পরের মুখোমুখি।',
+  'guide.lying-dumbbell-triceps-extension.movement.0':
+    'কনুই ভাঁজ করে ডাম্বেল দুটো মাথার দুই পাশে নামান। কনুই সোজা করে শুরুর অবস্থায় ফিরুন।',
+  'guide.lying-dumbbell-triceps-extension.checks.0':
+    'মাথা বেঞ্চে, কবজি সোজা এবং বাহুর ওপরের অংশ স্থির রাখুন।',
+  'guide.lying-dumbbell-triceps-extension.mistakes.0':
+    'কনুই দুপাশে ছড়াবেন না এবং কাঁধ নাড়িয়ে ডাম্বেল ঠেলবেন না।',
   'guide.bodyweight-reverse-lunge.scope': 'বডিওয়েট রিভার্স লাঞ্জ',
   'guide.bodyweight-reverse-lunge.setup.0':
     'পা নিতম্বের সমান ফাঁক রেখে দাঁড়ান, হাত শরীরের পাশে রাখুন।',

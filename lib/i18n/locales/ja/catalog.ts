@@ -126,6 +126,8 @@ export default {
   'catalog.exercise.dumbbell-standing-calf-raise': '立位のダンベルカーフレイズ',
   'catalog.exercise.bodyweight-floor-reverse-crunch':
     '床で行うリバースクランチ',
+  'catalog.exercise.lying-dumbbell-triceps-extension':
+    'ライイングダンベルトライセプスエクステンション',
   'catalog.exercise.bodyweight-reverse-lunge': '自重リバースランジ',
   'catalog.exercise.dumbbell-reverse-lunge': 'ダンベルリバースランジ',
   'catalog.exercise.bulgarian-split-squat': 'ブルガリアンスクワット',

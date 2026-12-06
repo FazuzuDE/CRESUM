@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'lying-dumbbell-triceps-extension': [
+      'estensione tricipiti su panca piana con manubri',
+      'french press con manubri su panca piana',
+      'skull crusher con manubri',
+      'french press da sdraiati con manubri',
+    ],
     'bodyweight-floor-reverse-crunch': [
       'crunch inversi a terra',
       'crunch inverso a corpo libero',

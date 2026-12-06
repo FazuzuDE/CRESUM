@@ -989,6 +989,16 @@ export default {
     '머리와 날개뼈는 바닥에 두고 무릎은 계속 굽힌 상태를 유지합니다.',
   'guide.bodyweight-floor-reverse-crunch.mistakes.0':
     '높이 올리려고 다리를 휘두르거나 무릎을 펴지 않습니다.',
+  'guide.lying-dumbbell-triceps-extension.scope':
+    '라잉 덤벨 트라이셉스 익스텐션',
+  'guide.lying-dumbbell-triceps-extension.setup.0':
+    '평평한 벤치에 등을 대고 누워 발을 바닥에 짚고 양손에 덤벨을 하나씩 듭니다. 손바닥이 서로 마주 보게 하고 팔을 어깨 위로 거의 곧게 폅니다.',
+  'guide.lying-dumbbell-triceps-extension.movement.0':
+    '팔꿈치를 굽혀 덤벨을 머리 양옆으로 내린 뒤 팔꿈치를 펴서 시작 자세로 돌아옵니다.',
+  'guide.lying-dumbbell-triceps-extension.checks.0':
+    '머리는 벤치에 두고 손목은 곧게, 위팔은 움직이지 않게 유지합니다.',
+  'guide.lying-dumbbell-triceps-extension.mistakes.0':
+    '팔꿈치가 옆으로 벌어지거나 어깨를 움직여 덤벨을 밀어 올리지 않도록 합니다.',
   'guide.bodyweight-reverse-lunge.scope': '맨몸 리버스 런지',
   'guide.bodyweight-reverse-lunge.setup.0':
     '발을 골반 너비로 벌려 서고 팔은 몸 옆에 둡니다.',

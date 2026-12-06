@@ -126,6 +126,8 @@ export default {
     'Seisten pohjenousu käsipainoilla',
   'catalog.exercise.bodyweight-floor-reverse-crunch':
     'Käänteinen vatsarutistus lattialla',
+  'catalog.exercise.lying-dumbbell-triceps-extension':
+    'Makaava ojentajapunnerrus käsipainoilla',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Askelkyykky taakse ilman painoja',
   'catalog.exercise.dumbbell-reverse-lunge': 'Taakseaskelkyykky käsipainoilla',

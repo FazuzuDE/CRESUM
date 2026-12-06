@@ -1330,6 +1330,21 @@ export default flattenTechniqueText({
       'Hole keinen Schwung mit den Beinen und strecke die Knie nicht, um höher zu kommen.',
     ],
   },
+  'lying-dumbbell-triceps-extension': {
+    scope: 'Liegendes Trizepsstrecken mit Kurzhanteln',
+    setup: [
+      'Leg dich auf eine Flachbank, stell die Füße fest auf und nimm eine Kurzhantel in jede Hand. Halte die Arme fast gestreckt über den Schultern; die Handflächen zeigen zueinander.',
+    ],
+    movement: [
+      'Beuge die Ellenbogen und senk die Hanteln seitlich neben den Kopf. Streck die Ellenbogen wieder, um zurückzukehren.',
+    ],
+    checks: [
+      'Lass den Kopf auf der Bank, halte die Handgelenke gerade und die Oberarme ruhig.',
+    ],
+    mistakes: [
+      'Spreize die Ellenbogen nicht ab und drück die Hanteln nicht aus den Schultern nach oben.',
+    ],
+  },
   'bodyweight-reverse-lunge': {
     scope: 'Rückwärts-Ausfallschritt ohne Gewicht',
     setup: ['Stehe hüftbreit, die Arme locker neben dem Körper.'],

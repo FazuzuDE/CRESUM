@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'lying-dumbbell-triceps-extension': [
+      'ডাম্বেল স্কাল ক্রাশার',
+      'ফ্ল্যাট বেঞ্চে ডাম্বেল ট্রাইসেপ এক্সটেনশন',
+      'শুয়ে ডাম্বেল দিয়ে ট্রাইসেপস এক্সটেনশন',
+      'ডাম্বেল স্কালক্রাশার',
+    ],
     'bodyweight-floor-reverse-crunch': [
       'মেঝেতে উল্টো ক্রাঞ্চ',
       'ওজন ছাড়া রিভার্স ক্রাঞ্চ',

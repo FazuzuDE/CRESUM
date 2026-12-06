@@ -1053,6 +1053,16 @@ export default {
     'Houd je hoofd en schouderbladen op de vloer en je knieën gebogen.',
   'guide.bodyweight-floor-reverse-crunch.mistakes.0':
     'Zwaai niet met je benen en strek je knieën niet om hoger te komen.',
+  'guide.lying-dumbbell-triceps-extension.scope':
+    'Liggende tricepsextensie met dumbbells',
+  'guide.lying-dumbbell-triceps-extension.setup.0':
+    'Ga op een vlakke bank liggen met je voeten op de grond en in elke hand een dumbbell. Houd je armen bijna gestrekt boven je schouders, met de handpalmen naar elkaar.',
+  'guide.lying-dumbbell-triceps-extension.movement.0':
+    'Buig je ellebogen en laat de dumbbells naast je hoofd zakken. Strek je ellebogen om terug te komen.',
+  'guide.lying-dumbbell-triceps-extension.checks.0':
+    'Houd je hoofd op de bank, je polsen recht en je bovenarmen stil.',
+  'guide.lying-dumbbell-triceps-extension.mistakes.0':
+    'Laat je ellebogen niet naar buiten wijken en duw niet vanuit je schouders.',
   'guide.bodyweight-reverse-lunge.scope':
     'Achterwaartse uitvalspas zonder gewicht',
   'guide.bodyweight-reverse-lunge.setup.0':

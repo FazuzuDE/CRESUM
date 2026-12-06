@@ -890,6 +890,15 @@ export default {
     'सिर और कंधों की हड्डियाँ ज़मीन पर रखें और घुटने मुड़े रहने दें।',
   'guide.bodyweight-floor-reverse-crunch.mistakes.0':
     'ऊपर जाने के लिए पैरों को झटका न दें और घुटने सीधे न करें।',
+  'guide.lying-dumbbell-triceps-extension.scope': 'लेटकर डम्बल ट्राइसेप्स एक्सटेंशन',
+  'guide.lying-dumbbell-triceps-extension.setup.0':
+    'फ्लैट बेंच पर लेटें, पैर ज़मीन पर टिकाएँ और हर हाथ में एक डम्बल पकड़ें। बाँहें कंधों के ऊपर लगभग सीधी रखें, हथेलियाँ एक-दूसरे की ओर हों।',
+  'guide.lying-dumbbell-triceps-extension.movement.0':
+    'कोहनियाँ मोड़कर डम्बल सिर के दोनों तरफ नीचे लाएँ। वापस आने के लिए कोहनियाँ सीधी करें।',
+  'guide.lying-dumbbell-triceps-extension.checks.0':
+    'सिर बेंच पर, कलाइयाँ सीधी और ऊपरी बाँहें स्थिर रखें।',
+  'guide.lying-dumbbell-triceps-extension.mistakes.0':
+    'कोहनियाँ बाहर न फैलाएँ और वज़न उठाने के लिए कंधों को न हिलाएँ।',
   'guide.bodyweight-reverse-lunge.scope': 'बॉडीवेट रिवर्स लंज',
   'guide.bodyweight-reverse-lunge.setup.0':
     'पैरों को कूल्हों की चौड़ाई पर रखें और हाथ बगल में छोड़कर खड़े हों।',

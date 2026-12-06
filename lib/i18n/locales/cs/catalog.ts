@@ -137,6 +137,8 @@ export default {
     'Výpony ve stoji s jednoručkami',
   'catalog.exercise.bodyweight-floor-reverse-crunch':
     'Obrácené zkracovačky na zemi',
+  'catalog.exercise.lying-dumbbell-triceps-extension':
+    'Francouzský tlak s jednoručkami vleže',
   'catalog.exercise.bodyweight-reverse-lunge': 'Výpad vzad bez závaží',
   'catalog.exercise.dumbbell-reverse-lunge': 'Výpady vzad s jednoručkami',
   'catalog.exercise.bulgarian-split-squat': 'Bulharský dřep',

@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'lying-dumbbell-triceps-extension': [
+      'डंबेल स्कल क्रशर',
+      'फ्लॅट बेंचवर डंबेल ट्रायसेप्स एक्स्टेन्शन',
+      'झोपून डंबेलने ट्रायसेप्स एक्स्टेन्शन',
+      'डंबेल स्कलक्रशर',
+    ],
     'bodyweight-floor-reverse-crunch': [
       'जमिनीवर उलटा क्रंच',
       'वजनाशिवाय रिव्हर्स क्रंच',

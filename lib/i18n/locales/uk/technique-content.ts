@@ -1042,6 +1042,16 @@ export default {
     'Тримайте голову й лопатки на підлозі, а коліна зігнутими протягом руху.',
   'guide.bodyweight-floor-reverse-crunch.mistakes.0':
     'Не розгойдуйте ноги й не випрямляйте коліна, щоб піднятися вище.',
+  'guide.lying-dumbbell-triceps-extension.scope':
+    'Розгинання рук із гантелями лежачи',
+  'guide.lying-dumbbell-triceps-extension.setup.0':
+    'Ляжте на горизонтальну лаву, поставте стопи на підлогу й візьміть по гантелі в кожну руку. Руки майже прямі над плечима, долоні повернуті одна до одної.',
+  'guide.lying-dumbbell-triceps-extension.movement.0':
+    'Зігніть лікті й опустіть гантелі по обидва боки голови. Розігніть лікті, щоб повернутися у вихідне положення.',
+  'guide.lying-dumbbell-triceps-extension.checks.0':
+    'Не відривайте голову від лави, тримайте зап’ястки рівно, а верхню частину рук нерухомо.',
+  'guide.lying-dumbbell-triceps-extension.mistakes.0':
+    'Не розводьте лікті вбік і не виштовхуйте гантелі рухом плечей.',
   'guide.bodyweight-reverse-lunge.scope': 'Випади назад без ваги',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Станьте прямо, стопи на ширині таза, руки вздовж тулуба.',

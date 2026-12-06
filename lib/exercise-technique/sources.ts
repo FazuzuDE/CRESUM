@@ -597,6 +597,12 @@ export const techniqueSources = {
     url: 'https://www.acefitness.org/resources/everyone/exercise-library/76/reverse-crunch/',
     checkedOn: '2026-12-06',
   },
+  'fitour-lying-dumbbell-triceps': {
+    publisher: 'FiTOUR',
+    title: 'Primary Personal Trainer Certification',
+    url: 'https://www.fitour.com/sites/default/files/PersonalTrainerPrimary.pdf#page=69',
+    checkedOn: '2026-12-06',
+  },
   'hss-posterior': {
     publisher: 'Hospital for Special Surgery',
     title: 'Posterior chain: dumbbell RDL, floor bridge and reverse lunge',

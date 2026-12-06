@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'lying-dumbbell-triceps-extension': [
+      'nằm duỗi tay sau với hai tạ đơn',
+      'skull crusher với tạ đơn',
+      'tập tay sau nằm ghế ngang với tạ đơn',
+      'duỗi cơ tam đầu với tạ đơn khi nằm',
+    ],
     'bodyweight-floor-reverse-crunch': [
       'reverse crunch trên sàn',
       'gập bụng ngược không tạ',

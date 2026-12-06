@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'lying-dumbbell-triceps-extension': [
+      'yatarak dambıl triceps extension',
+      'dambılla skull crusher',
+      'düz sehpada dambılla triseps açışı',
+      'dambılla yatarak Fransız press',
+    ],
     'bodyweight-floor-reverse-crunch': [
       'yerde reverse crunch',
       'ağırlıksız ters mekik',
