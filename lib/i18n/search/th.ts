@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'chest-supported-t-bar-row': ['ทีบาร์โรว์พิงอก', 'ทีบาร์โรว์แบบประคองหน้าอก'],
     'bodyweight-inverted-row': [
       'อินเวิร์ตเต็ดโรว์',
       'ออสเตรเลียนพูลอัป',
@@ -419,6 +420,11 @@ export default {
     ],
   },
   equipment: {
+    'chest-supported-t-bar-row-machine': [
+      'ทีบาร์โรว์แบบมีที่รองอก',
+      'ทีบาร์โรว์พิงอก',
+      'ทีบาร์โรว์แบบประคองหน้าอก',
+    ],
     'selectorized-preacher-machine': [
       'เครื่องสก็อตเคิร์ล',
       'เครื่องไบเซปส์ที่มีแผ่นรองแขน',

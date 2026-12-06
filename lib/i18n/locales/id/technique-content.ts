@@ -961,6 +961,15 @@ export default {
     'Jaga kepala, badan, dan kaki segaris serta pertahankan posisi tumit.',
   'guide.bodyweight-inverted-row.mistakes.0':
     'Jangan mengayun, menjatuhkan pinggul, atau menjulurkan dagu.',
+  'guide.chest-supported-t-bar-row.scope': 'T-bar row dengan penyangga dada',
+  'guide.chest-supported-t-bar-row.setup.0':
+    'Letakkan kedua kaki di pijakan, sandarkan dada pada bantalan, lalu genggam kedua pegangan.',
+  'guide.chest-supported-t-bar-row.movement.0':
+    'Tarik pegangan ke arah badan sambil mengarahkan siku ke belakang. Turunkan tuas sampai lengan lurus.',
+  'guide.chest-supported-t-bar-row.checks.0':
+    'Jaga kaki tetap di pijakan dan dada menempel pada bantalan.',
+  'guide.chest-supported-t-bar-row.mistakes.0':
+    'Jangan menyentak tuas atau mengangkat bahu.',
   'guide.bodyweight-reverse-lunge.scope': 'Reverse lunge dengan berat badan',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Berdiri dengan kaki selebar pinggul dan lengan di sisi tubuh.',

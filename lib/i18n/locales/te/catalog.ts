@@ -4,6 +4,8 @@ export default {
   'catalog.exercise.dead-bug': 'డెడ్ బగ్',
   'catalog.exercise.bird-dog': 'బర్డ్ డాగ్',
   'catalog.exercise.selectorized-preacher-curl': 'మెషీన్‌పై కూర్చుని ప్రీచర్ కర్ల్',
+  'catalog.equipment.chest-supported-t-bar-row-machine':
+    'ఛాతీ ఆధారంతో టీ-బార్ రో యంత్రం',
   'catalog.equipment.selectorized-preacher-machine': 'ప్రీచర్ కర్ల్ మెషీన్',
   'catalog.exercise.standing-ski-erg': 'నిలబడి స్కీ ఎర్గ్',
   'catalog.equipment.ski-erg-machine': 'స్కీ ఎర్గోమీటర్',
@@ -105,6 +107,7 @@ export default {
   'catalog.exercise.goblet-squat': 'డంబెల్ గాబ్లెట్ స్క్వాట్',
   'catalog.exercise.kettlebell-goblet-squat': 'కెటిల్‌బెల్ గాబ్లెట్ స్క్వాట్',
   'catalog.exercise.bodyweight-inverted-row': 'శరీర బరువుతో ఇన్వర్టెడ్ రో',
+  'catalog.exercise.chest-supported-t-bar-row': 'ఛాతీ ఆధారంతో టీ-బార్ రో',
   'catalog.exercise.bodyweight-reverse-lunge': 'శరీర బరువుతో రివర్స్ లంజ్',
   'catalog.exercise.dumbbell-reverse-lunge': 'డంబెల్ రివర్స్ లంజ్',
   'catalog.exercise.bulgarian-split-squat': 'బల్గేరియన్ స్ప్లిట్ స్క్వాట్',

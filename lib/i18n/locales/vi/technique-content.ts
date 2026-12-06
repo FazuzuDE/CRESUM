@@ -877,6 +877,15 @@ export default {
     'Giữ đầu, thân và chân thẳng hàng, không dịch chuyển gót chân.',
   'guide.bodyweight-inverted-row.mistakes.0':
     'Không đung đưa, để hông võng hoặc rướn cằm.',
+  'guide.chest-supported-t-bar-row.scope': 'Kéo tạ chữ T có tựa ngực',
+  'guide.chest-supported-t-bar-row.setup.0':
+    'Đặt hai chân lên bàn đạp, tì ngực vào đệm và nắm cả hai tay cầm.',
+  'guide.chest-supported-t-bar-row.movement.0':
+    'Kéo tay cầm về thân người và đưa khuỷu tay ra sau. Hạ cần tạ đến khi tay duỗi thẳng.',
+  'guide.chest-supported-t-bar-row.checks.0':
+    'Giữ chân trên bàn đạp và ngực áp vào đệm.',
+  'guide.chest-supported-t-bar-row.mistakes.0':
+    'Không giật cần tạ hoặc nhún vai.',
   'guide.bodyweight-reverse-lunge.scope': 'Chùng chân lùi không tạ',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Đứng hai chân rộng bằng hông, hai tay thả dọc thân người.',

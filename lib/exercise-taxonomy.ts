@@ -28,6 +28,10 @@ export const equipmentTaxonomy = [
   { id: 'cable', label: 'Cable' },
   { id: 'machine', label: 'Machine' },
   { id: 'hip-thrust-machine', label: 'Hip Thrust Machine' },
+  {
+    id: 'chest-supported-t-bar-row-machine',
+    label: 'Chest-Supported T-Bar Row Machine',
+  },
   { id: 'smith-machine', label: 'Smith Machine' },
   { id: 'bodyweight', label: 'Bodyweight' },
   { id: 'elliptical-cross-trainer', label: 'Elliptical Cross-Trainer' },

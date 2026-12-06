@@ -970,6 +970,15 @@ export default {
     'Mantieni testa, busto e gambe allineati e i talloni fermi.',
   'guide.bodyweight-inverted-row.mistakes.0':
     'Non oscillare, non abbassare il bacino e non sporgere il mento.',
+  'guide.chest-supported-t-bar-row.scope': 'Rematore a T con appoggio al petto',
+  'guide.chest-supported-t-bar-row.setup.0':
+    'Appoggia entrambi i piedi sulle pedane, premi il petto contro il cuscino e afferra le due impugnature.',
+  'guide.chest-supported-t-bar-row.movement.0':
+    'Tira le impugnature verso il busto portando indietro i gomiti. Abbassa la leva fino a distendere le braccia.',
+  'guide.chest-supported-t-bar-row.checks.0':
+    'Mantieni i piedi sulle pedane e il petto contro il cuscino.',
+  'guide.chest-supported-t-bar-row.mistakes.0':
+    'Evita gli strappi e non sollevare le spalle.',
   'guide.bodyweight-reverse-lunge.scope': 'Affondo indietro a corpo libero',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stai in piedi con i piedi alla larghezza del bacino e le braccia lungo i fianchi.',

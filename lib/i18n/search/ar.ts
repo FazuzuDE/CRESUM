@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'chest-supported-t-bar-row': [
+      'سحب تي بار مع مسند الصدر',
+      'تجديف ببار T مع إسناد الصدر',
+    ],
     'bodyweight-inverted-row': [
       'السحب الأسترالي',
       'سحب أفقي تحت البار',
@@ -453,6 +457,11 @@ export default {
     ],
   },
   equipment: {
+    'chest-supported-t-bar-row-machine': [
+      'تجديف تي بار مع دعم الصدر',
+      'سحب تي بار مع مسند الصدر',
+      'تجديف ببار T مع إسناد الصدر',
+    ],
     'selectorized-preacher-machine': ['جهاز سكوت للبايسبس', 'آلة بريتشر كيرل'],
     'ski-erg-machine': ['جهاز التزلج الإرجومتري', 'سكي إيرغ'],
     'recumbent-bike-machine': [

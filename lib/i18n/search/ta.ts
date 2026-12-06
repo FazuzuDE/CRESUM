@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'chest-supported-t-bar-row': [
+      'செஸ்ட் சப்போர்டெட் டி பார் ரோ',
+      'மார்பு ஆதரவு டி பார் ரோ',
+    ],
     'bodyweight-inverted-row': [
       'இன்வெர்டெட் ரோ',
       'ஆஸ்திரேலியன் புல் அப்',
@@ -355,6 +359,11 @@ export default {
     ],
   },
   equipment: {
+    'chest-supported-t-bar-row-machine': [
+      'மார்பு ஆதரவுடன் டி-பார் ரோ',
+      'செஸ்ட் சப்போர்டெட் டி பார் ரோ',
+      'மார்பு ஆதரவு டி பார் ரோ',
+    ],
     'selectorized-preacher-machine': [
       'ஸ்காட் பைசெப்ஸ் இயந்திரம்',
       'கை ஆதரவுடன் பைசெப்ஸ் மெஷின்',

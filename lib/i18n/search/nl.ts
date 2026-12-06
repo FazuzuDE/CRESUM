@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'chest-supported-t-bar-row': [
+      't-bar roeien met borststeun',
+      'hellende t-bar row met borststeun',
+    ],
     'bodyweight-inverted-row': [
       'inverted rows',
       'australische pull-up',
@@ -420,6 +424,11 @@ export default {
     ],
   },
   equipment: {
+    'chest-supported-t-bar-row-machine': [
+      'T-bar row met borststeun',
+      't-bar roeien met borststeun',
+      'hellende t-bar row met borststeun',
+    ],
     'selectorized-preacher-machine': [
       'preacher curl apparaat',
       'bicepsmachine met armsteun',

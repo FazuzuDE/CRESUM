@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search-only aliases. They never change exercise identities or stored names.
   exercise: {
+    'chest-supported-t-bar-row': [
+      'छाती के सहारे टी बार रो',
+      'चेस्ट सपोर्ट टी बार रो मशीन',
+    ],
     'bodyweight-inverted-row': [
       'इनवर्टेड रो',
       'ऑस्ट्रेलियन पुल अप',
@@ -456,6 +460,11 @@ export default {
   },
 
   equipment: {
+    'chest-supported-t-bar-row-machine': [
+      'चेस्ट सपोर्टेड टी-बार रो',
+      'छाती के सहारे टी बार रो',
+      'चेस्ट सपोर्ट टी बार रो मशीन',
+    ],
     'selectorized-preacher-machine': [
       'स्कॉट बाइसेप्स मशीन',
       'बाँह के पैड वाली बाइसेप्स मशीन',

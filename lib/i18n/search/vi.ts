@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'chest-supported-t-bar-row': [
+      'kéo máy T-bar có đệm ngực',
+      'T-bar row tựa ngực',
+    ],
     'bodyweight-inverted-row': [
       'hít xà kiểu Úc',
       'hít xà ngang',
@@ -496,6 +500,11 @@ export default {
     ],
   },
   equipment: {
+    'chest-supported-t-bar-row-machine': [
+      'Kéo tạ chữ T có tựa ngực',
+      'kéo máy T-bar có đệm ngực',
+      'T-bar row tựa ngực',
+    ],
     'selectorized-preacher-machine': [
       'máy tập bắp tay Scott',
       'máy preacher curl',

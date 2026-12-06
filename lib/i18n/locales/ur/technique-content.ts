@@ -940,6 +940,15 @@ export default {
     'سر، دھڑ اور ٹانگیں ایک سیدھ میں رکھیں اور ایڑیاں نہ ہلائیں۔',
   'guide.bodyweight-inverted-row.mistakes.0':
     'جھولیں نہیں، کولہے نیچے نہ گرنے دیں اور ٹھوڑی آگے نہ نکالیں۔',
+  'guide.chest-supported-t-bar-row.scope': 'سینے کے سہارے ٹی بار رو',
+  'guide.chest-supported-t-bar-row.setup.0':
+    'دونوں پاؤں پلیٹ فارم پر رکھیں، سینہ پیڈ سے لگائیں اور دونوں دستے پکڑیں۔',
+  'guide.chest-supported-t-bar-row.movement.0':
+    'کہنیاں پیچھے لے جاتے ہوئے دستے دھڑ کی طرف کھینچیں۔ بازو سیدھے ہونے تک لیور نیچے کریں۔',
+  'guide.chest-supported-t-bar-row.checks.0':
+    'پاؤں پلیٹ فارم پر اور سینہ پیڈ سے لگا رہنے دیں۔',
+  'guide.chest-supported-t-bar-row.mistakes.0':
+    'لیور کو جھٹکے سے نہ کھینچیں اور کندھے نہ اٹھائیں۔',
   'guide.bodyweight-reverse-lunge.scope': 'جسمانی وزن سے ریورس لنج',
   'guide.bodyweight-reverse-lunge.setup.0':
     'پاؤں کولہوں کی چوڑائی پر رکھ کر کھڑے ہوں اور بازو پہلوؤں میں رکھیں۔',

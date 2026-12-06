@@ -940,6 +940,15 @@ export default {
     '頭から脚まで一直線を保ち、かかとを動かしません。',
   'guide.bodyweight-inverted-row.mistakes.0':
     '体を振ったり、腰を落としたり、あごを突き出したりしないでください。',
+  'guide.chest-supported-t-bar-row.scope': 'チェストサポート付きTバーロー',
+  'guide.chest-supported-t-bar-row.setup.0':
+    '両足をフットプレートに置き、胸をパッドに当てて、両方のハンドルを握ります。',
+  'guide.chest-supported-t-bar-row.movement.0':
+    '肘を後ろへ引きながら、ハンドルを体に引き寄せます。腕が伸びるまでレバーを下ろします。',
+  'guide.chest-supported-t-bar-row.checks.0':
+    '足をプレートから離さず、胸をパッドにつけたまま動きます。',
+  'guide.chest-supported-t-bar-row.mistakes.0':
+    'レバーを勢いで引かず、肩をすくめないでください。',
   'guide.bodyweight-reverse-lunge.scope': '自重リバースランジ',
   'guide.bodyweight-reverse-lunge.setup.0':
     '足を腰幅に開いて立ち、腕は体の横に下ろします。',

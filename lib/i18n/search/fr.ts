@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'chest-supported-t-bar-row': [
+      'rowing T-bar avec support poitrine',
+      'tirage à la barre en T avec appui pectoral',
+      'rowing incliné à la barre en T avec appui',
+    ],
     'bodyweight-inverted-row': [
       'rowing inversé',
       'tractions australiennes',
@@ -335,6 +340,11 @@ export default {
     ],
   },
   equipment: {
+    'chest-supported-t-bar-row-machine': [
+      'Rowing à la barre en T avec appui thoracique',
+      'rowing T-bar avec support poitrine',
+      'tirage à la barre en T avec appui pectoral',
+    ],
     'selectorized-preacher-machine': [
       'machine à biceps au pupitre',
       'appareil curl Scott',

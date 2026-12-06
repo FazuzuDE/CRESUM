@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'chest-supported-t-bar-row': [
+      'チェストサポーテッドTバーロウ',
+      '胸当て付きTバーロー',
+    ],
     'bodyweight-inverted-row': [
       '斜め懸垂',
       'インバーテッドロー',
@@ -427,6 +431,11 @@ export default {
     ],
   },
   equipment: {
+    'chest-supported-t-bar-row-machine': [
+      'チェストサポート付きTバーロー',
+      'チェストサポーテッドTバーロウ',
+      '胸当て付きTバーロー',
+    ],
     'selectorized-preacher-machine': [
       'スコットカールマシン',
       '肘パッド付きアームカールマシン',

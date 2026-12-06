@@ -58,6 +58,8 @@ const illustratedAttachments: ReadonlyMap<string, string> = new Map([
 export function defaultExerciseEquipment(exerciseId: string): string[] {
   const exercise = findExercise(exerciseId);
   if (!exercise) return [];
+  if (exercise.id === 'chest-supported-t-bar-row')
+    return ['chest-supported-t-bar-row-machine'];
   if (exercise.id === 'selectorized-preacher-curl')
     return ['selectorized-preacher-machine'];
   if (exercise.id === 'standing-ski-erg') return ['ski-erg-machine'];

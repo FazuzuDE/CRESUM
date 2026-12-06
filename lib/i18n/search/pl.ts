@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'chest-supported-t-bar-row': [
+      'wiosłowanie sztangą T z podparciem klatki',
+      'wiosłowanie półsztangą z oparciem klatki',
+    ],
     'bodyweight-inverted-row': [
       'podciąganie australijskie',
       'wiosłowanie odwrócone pod sztangą',
@@ -343,6 +347,11 @@ export default {
     ],
   },
   equipment: {
+    'chest-supported-t-bar-row-machine': [
+      'Wiosłowanie na maszynie T-bar z podparciem klatki',
+      'wiosłowanie sztangą T z podparciem klatki',
+      'wiosłowanie półsztangą z oparciem klatki',
+    ],
     'selectorized-preacher-machine': [
       'maszyna do uginania na modlitewniku',
       'maszyna do ćwiczeń na biceps z podpórką',

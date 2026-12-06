@@ -4,6 +4,8 @@ export default {
   'catalog.exercise.dead-bug': 'ডেড বাগ',
   'catalog.exercise.bird-dog': 'বার্ড ডগ',
   'catalog.exercise.selectorized-preacher-curl': 'মেশিনে বসে প্রিচার কার্ল',
+  'catalog.equipment.chest-supported-t-bar-row-machine':
+    'বুকের সাপোর্টসহ টি-বার রো মেশিন',
   'catalog.equipment.selectorized-preacher-machine': 'প্রিচার কার্ল মেশিন',
   'catalog.exercise.standing-ski-erg': 'দাঁড়িয়ে স্কি আর্গ',
   'catalog.equipment.ski-erg-machine': 'স্কি আর্গোমিটার',
@@ -106,6 +108,7 @@ export default {
   'catalog.exercise.goblet-squat': 'গবলেট স্কোয়াট',
   'catalog.exercise.kettlebell-goblet-squat': 'গবলেট স্কোয়াট',
   'catalog.exercise.bodyweight-inverted-row': 'বডিওয়েট ইনভার্টেড রো',
+  'catalog.exercise.chest-supported-t-bar-row': 'বুকের সাপোর্টসহ টি-বার রো',
   'catalog.exercise.bodyweight-reverse-lunge': 'বডিওয়েট রিভার্স লাঞ্জ',
   'catalog.exercise.dumbbell-reverse-lunge': 'ডাম্বেল রিভার্স লাঞ্জ',
   'catalog.exercise.bulgarian-split-squat': 'বুলগেরিয়ান স্প্লিট স্কোয়াট',

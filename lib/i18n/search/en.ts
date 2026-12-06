@@ -3,6 +3,14 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'chest-supported-t-bar-row': [
+      'chest supported t bar rows',
+      'incline t-bar row',
+      'plate loaded chest supported t bar row',
+      'lever lying t bar row',
+      'plate loaded t bar row with chest support',
+      't-bar row with chest pad',
+    ],
     'bodyweight-inverted-row': [
       'inverted rows',
       'bodyweight rows under a bar',
@@ -380,6 +388,11 @@ export default {
     ],
   },
   equipment: {
+    'chest-supported-t-bar-row-machine': [
+      'Chest-Supported T-Bar Row',
+      'chest supported t bar rows',
+      'incline t-bar row',
+    ],
     'selectorized-preacher-machine': [
       'Scott curl machine',
       'biceps preacher machine',

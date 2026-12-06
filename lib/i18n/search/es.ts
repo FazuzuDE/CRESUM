@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'chest-supported-t-bar-row': [
+      'remo T con pecho apoyado',
+      'remo en máquina T con soporte pectoral',
+      'remos en barra T con apoyo',
+    ],
     'bodyweight-inverted-row': [
       'remos invertidos',
       'dominadas australianas',
@@ -341,6 +346,11 @@ export default {
     ],
   },
   equipment: {
+    'chest-supported-t-bar-row-machine': [
+      'Remo en barra T con apoyo de pecho',
+      'remo T con pecho apoyado',
+      'remo en máquina T con soporte pectoral',
+    ],
     'selectorized-preacher-machine': [
       'máquina de curl predicador',
       'máquina de bíceps con apoyo',

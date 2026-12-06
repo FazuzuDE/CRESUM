@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'chest-supported-t-bar-row': [
+      'چیسٹ سپورٹڈ ٹی بار رو',
+      'سینے کی ٹیک کے ساتھ ٹی بار رو',
+    ],
     'bodyweight-inverted-row': [
       'انورٹڈ رو',
       'آسٹریلین پل اپ',
@@ -560,6 +564,11 @@ export default {
     ],
   },
   equipment: {
+    'chest-supported-t-bar-row-machine': [
+      'سینے کے سہارے ٹی بار رو',
+      'چیسٹ سپورٹڈ ٹی بار رو',
+      'سینے کی ٹیک کے ساتھ ٹی بار رو',
+    ],
     'selectorized-preacher-machine': [
       'اسکاٹ بائسپس مشین',
       'بازو کے پیڈ والی بائسپس مشین',

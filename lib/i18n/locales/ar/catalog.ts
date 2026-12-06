@@ -4,6 +4,8 @@ export default {
   'catalog.exercise.dead-bug': 'تمرين الحشرة الميتة',
   'catalog.exercise.bird-dog': 'تمرين بيرد دوغ',
   'catalog.exercise.selectorized-preacher-curl': 'ثني الذراعين على جهاز سكوت',
+  'catalog.equipment.chest-supported-t-bar-row-machine':
+    'جهاز تجديف بقضيب تي مع مسند للصدر',
   'catalog.equipment.selectorized-preacher-machine': 'جهاز تمرين سكوت للذراعين',
   'catalog.exercise.standing-ski-erg': 'تمرين سكي إيرغ واقفًا',
   'catalog.equipment.ski-erg-machine': 'جهاز محاكاة التزلج',
@@ -114,6 +116,7 @@ export default {
   'catalog.exercise.goblet-squat': 'قرفصاء الكأس',
   'catalog.exercise.kettlebell-goblet-squat': 'قرفصاء الكأس',
   'catalog.exercise.bodyweight-inverted-row': 'التجديف المعكوس بوزن الجسم',
+  'catalog.exercise.chest-supported-t-bar-row': 'تجديف تي بار مع دعم الصدر',
   'catalog.exercise.bodyweight-reverse-lunge': 'اندفاع خلفي بوزن الجسم',
   'catalog.exercise.dumbbell-reverse-lunge': 'اندفاع خلفي بالدمبل',
   'catalog.exercise.bulgarian-split-squat': 'قرفصاء بلغارية',

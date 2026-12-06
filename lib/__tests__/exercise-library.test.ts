@@ -46,6 +46,7 @@ describe('canonical exercise metadata', () => {
               'bodyweight-squat',
               'bodyweight-glute-bridge',
               'bodyweight-reverse-lunge',
+              'chest-supported-t-bar-row',
               'bodyweight-inverted-row',
               'dead-bug',
               'bird-dog',

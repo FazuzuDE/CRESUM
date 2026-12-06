@@ -1257,6 +1257,17 @@ export default flattenTechniqueText({
       'Évite de te balancer, de laisser tomber le bassin ou d’avancer le menton.',
     ],
   },
+  'chest-supported-t-bar-row': {
+    scope: 'Rowing à la barre en T avec appui thoracique',
+    setup: [
+      'Place les deux pieds sur les repose-pieds, appuie la poitrine contre le coussin et saisis les deux poignées.',
+    ],
+    movement: [
+      'Tire les poignées vers le buste en ramenant les coudes en arrière. Abaisse le levier jusqu’à tendre les bras.',
+    ],
+    checks: ['Garde les pieds en place et la poitrine contre le coussin.'],
+    mistakes: ['Évite les à-coups et ne hausse pas les épaules.'],
+  },
   'bodyweight-reverse-lunge': {
     scope: 'Fente arrière au poids du corps',
     setup: [

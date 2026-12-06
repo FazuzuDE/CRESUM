@@ -4,6 +4,8 @@ export default {
   'catalog.exercise.dead-bug': 'Dead bug au sol',
   'catalog.exercise.bird-dog': 'Bird dog à quatre pattes',
   'catalog.exercise.selectorized-preacher-curl': 'Curl au pupitre à la machine',
+  'catalog.equipment.chest-supported-t-bar-row-machine':
+    'Machine de rowing à la barre en T avec appui thoracique',
   'catalog.equipment.selectorized-preacher-machine': 'Machine à curl Scott',
   'catalog.exercise.standing-ski-erg': 'SkiErg debout',
   'catalog.equipment.ski-erg-machine': 'ergomètre de ski',
@@ -124,6 +126,8 @@ export default {
   'catalog.exercise.goblet-squat': 'Goblet squat',
   'catalog.exercise.bodyweight-inverted-row':
     'Tirage horizontal au poids du corps sous la barre',
+  'catalog.exercise.chest-supported-t-bar-row':
+    'Rowing à la barre en T avec appui thoracique',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Fente arrière au poids du corps',
   'catalog.exercise.dumbbell-reverse-lunge': 'Fentes arrière aux haltères',

@@ -935,6 +935,15 @@ export default {
     '머리, 몸통, 다리를 일직선으로 유지하고 뒤꿈치를 움직이지 않습니다.',
   'guide.bodyweight-inverted-row.mistakes.0':
     '몸을 흔들거나 엉덩이를 떨어뜨리거나 턱을 내밀지 마세요.',
+  'guide.chest-supported-t-bar-row.scope': '체스트 서포티드 티바 로우',
+  'guide.chest-supported-t-bar-row.setup.0':
+    '두 발을 발판에 놓고 가슴을 패드에 댄 뒤 양쪽 손잡이를 잡습니다.',
+  'guide.chest-supported-t-bar-row.movement.0':
+    '팔꿈치를 뒤로 보내며 손잡이를 몸통 쪽으로 당깁니다. 팔이 펴질 때까지 레버를 내립니다.',
+  'guide.chest-supported-t-bar-row.checks.0':
+    '발을 발판에, 가슴을 패드에 붙인 상태를 유지합니다.',
+  'guide.chest-supported-t-bar-row.mistakes.0':
+    '레버를 갑자기 당기거나 어깨를 으쓱하지 마세요.',
   'guide.bodyweight-reverse-lunge.scope': '맨몸 리버스 런지',
   'guide.bodyweight-reverse-lunge.setup.0':
     '발을 골반 너비로 벌려 서고 팔은 몸 옆에 둡니다.',

@@ -1298,6 +1298,19 @@ export const techniqueCatalog = {
     revision: 1,
     sources: ['nsca-smith-inverted-row'],
   },
+  'chest-supported-t-bar-row': {
+    scope: 'Chest-Supported T-Bar Row',
+    setup: [
+      'Stand on both footplates, rest your chest against the pad and grasp both handles.',
+    ],
+    movement: [
+      'Pull the handles toward your torso, driving your elbows back. Lower the lever until your arms straighten.',
+    ],
+    checks: ['Keep both feet planted and your chest on the pad throughout.'],
+    mistakes: ['Do not jerk the lever or shrug your shoulders.'],
+    revision: 1,
+    sources: ['atlantis-incline-t-bar-row'],
+  },
   'bodyweight-reverse-lunge': {
     revision: 1,
     scope: 'Bodyweight Reverse Lunge',

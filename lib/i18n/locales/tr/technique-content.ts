@@ -920,6 +920,15 @@ export default {
     'Başını, gövdeni ve bacaklarını aynı hizada, topuklarını sabit tut.',
   'guide.bodyweight-inverted-row.mistakes.0':
     'Sallanma, kalçanı düşürme ve çeneni ileri uzatma.',
+  'guide.chest-supported-t-bar-row.scope': 'Göğüs destekli T-bar row',
+  'guide.chest-supported-t-bar-row.setup.0':
+    'İki ayağını platformlara koy, göğsünü pede daya ve iki tutamağı kavra.',
+  'guide.chest-supported-t-bar-row.movement.0':
+    'Dirseklerini geriye götürerek tutamakları gövdene çek. Kolların düzleşene kadar kolu indir.',
+  'guide.chest-supported-t-bar-row.checks.0':
+    'Ayaklarını platformda ve göğsünü pedde tut.',
+  'guide.chest-supported-t-bar-row.mistakes.0':
+    'Kolu sarsma ve omuzlarını yukarı çekme.',
   'guide.bodyweight-reverse-lunge.scope': 'Vücut ağırlığıyla geriye hamle',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Ayakların kalça genişliğinde, kolların iki yanında olacak şekilde ayakta dur.',

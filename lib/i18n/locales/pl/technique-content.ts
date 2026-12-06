@@ -968,6 +968,16 @@ export default {
     'Utrzymuj głowę, tułów i nogi w jednej linii, a pięty w miejscu.',
   'guide.bodyweight-inverted-row.mistakes.0':
     'Nie kołysz się, nie opuszczaj bioder i nie wysuwaj brody.',
+  'guide.chest-supported-t-bar-row.scope':
+    'Wiosłowanie na maszynie T-bar z podparciem klatki',
+  'guide.chest-supported-t-bar-row.setup.0':
+    'Stań obiema stopami na platformach, oprzyj klatkę o poduszkę i chwyć oba uchwyty.',
+  'guide.chest-supported-t-bar-row.movement.0':
+    'Przyciągnij uchwyty do tułowia, prowadząc łokcie do tyłu. Opuść dźwignię do wyprostu ramion.',
+  'guide.chest-supported-t-bar-row.checks.0':
+    'Utrzymuj stopy na platformach, a klatkę przy poduszce.',
+  'guide.chest-supported-t-bar-row.mistakes.0':
+    'Nie szarp dźwignią i nie unoś barków.',
   'guide.bodyweight-reverse-lunge.scope': 'Zakrok bez obciążenia',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stań ze stopami na szerokość bioder i ramionami wzdłuż tułowia.',

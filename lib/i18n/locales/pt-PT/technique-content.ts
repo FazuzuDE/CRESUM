@@ -974,6 +974,16 @@ export default {
     'Mantém a cabeça, o tronco e as pernas alinhados, sem mexer os calcanhares.',
   'guide.bodyweight-inverted-row.mistakes.0':
     'Evita balançar, deixar cair a bacia ou avançar o queixo.',
+  'guide.chest-supported-t-bar-row.scope':
+    'Remada com barra em T e apoio no peito',
+  'guide.chest-supported-t-bar-row.setup.0':
+    'Coloca os dois pés nas plataformas, apoia o peito na almofada e agarra as duas pegas.',
+  'guide.chest-supported-t-bar-row.movement.0':
+    'Puxa as pegas em direcção ao tronco, levando os cotovelos para trás. Baixa a alavanca até estenderes os braços.',
+  'guide.chest-supported-t-bar-row.checks.0':
+    'Mantém os pés nas plataformas e o peito apoiado.',
+  'guide.chest-supported-t-bar-row.mistakes.0':
+    'Evita puxões bruscos e não encolhas os ombros.',
   'guide.bodyweight-reverse-lunge.scope': 'Afundo atrás sem peso',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Fica de pé com os pés à largura das ancas e os braços ao lado do corpo.',

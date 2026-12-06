@@ -567,6 +567,12 @@ export const techniqueSources = {
     url: 'https://static1.squarespace.com/static/542e007be4b08e60716458a7/t/5a97bd119140b739cc273b8d/1519893781508/Bodyweight%2BTraining%3A%2BA%2BReturn%2BTo%2BBasics.pdf#page=2',
     checkedOn: '2026-12-05',
   },
+  'atlantis-incline-t-bar-row': {
+    publisher: 'Atlantis Strength',
+    title: 'Incline T-Bar Row (PW625)',
+    url: 'https://atlantisstrength.com/gym-equipment/pw625',
+    checkedOn: '2026-12-05',
+  },
   'hss-posterior': {
     publisher: 'Hospital for Special Surgery',
     title: 'Posterior chain: dumbbell RDL, floor bridge and reverse lunge',

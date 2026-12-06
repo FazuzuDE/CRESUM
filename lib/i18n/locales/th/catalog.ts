@@ -4,6 +4,8 @@ export default {
   'catalog.exercise.dead-bug': 'เดดบั๊ก',
   'catalog.exercise.bird-dog': 'เบิร์ดด็อก',
   'catalog.exercise.selectorized-preacher-curl': 'พรีเชอร์เคิร์ลแบบนั่งด้วยเครื่อง',
+  'catalog.equipment.chest-supported-t-bar-row-machine':
+    'เครื่องทีบาร์โรว์แบบมีแผ่นรองอก',
   'catalog.equipment.selectorized-preacher-machine': 'เครื่องพรีเชอร์เคิร์ล',
   'catalog.exercise.standing-ski-erg': 'สกีเอิร์กท่ายืน',
   'catalog.equipment.ski-erg-machine': 'เครื่องสกีเอิร์ก',
@@ -104,6 +106,7 @@ export default {
   'catalog.exercise.goblet-squat': 'ก็อบเล็ตสควอตด้วยดัมเบล',
   'catalog.exercise.kettlebell-goblet-squat': 'ก็อบเล็ตสควอตด้วยเคตเทิลเบล',
   'catalog.exercise.bodyweight-inverted-row': 'อินเวิร์ตเต็ดโรว์ด้วยน้ำหนักตัว',
+  'catalog.exercise.chest-supported-t-bar-row': 'ทีบาร์โรว์แบบมีที่รองอก',
   'catalog.exercise.bodyweight-reverse-lunge': 'รีเวิร์สลันจ์ด้วยน้ำหนักตัว',
   'catalog.exercise.dumbbell-reverse-lunge': 'ลันจ์ถอยหลังด้วยดัมเบล',
   'catalog.exercise.bulgarian-split-squat': 'บัลแกเรียนสปลิตสควอตด้วยดัมเบล',

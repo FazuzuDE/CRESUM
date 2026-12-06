@@ -985,6 +985,15 @@ export default {
     'Тримай голову, тулуб і ноги на одній лінії та не зміщуй п’яти.',
   'guide.bodyweight-inverted-row.mistakes.0':
     'Не розгойдуйся, не опускай таз і не тягнися підборіддям.',
+  'guide.chest-supported-t-bar-row.scope': 'Тяга Т-грифа з упором грудьми',
+  'guide.chest-supported-t-bar-row.setup.0':
+    'Стань обома стопами на платформу, притисни груди до подушки та візьмися за обидві рукоятки.',
+  'guide.chest-supported-t-bar-row.movement.0':
+    'Потягни рукоятки до тулуба, відводячи лікті назад. Плавно опусти важіль до випрямлення рук.',
+  'guide.chest-supported-t-bar-row.checks.0':
+    'Тримай стопи на платформі, а груди біля подушки протягом усього руху.',
+  'guide.chest-supported-t-bar-row.mistakes.0':
+    'Не смикай важіль і не піднімай плечі до вух.',
   'guide.bodyweight-reverse-lunge.scope': 'Випади назад без ваги',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Станьте прямо, стопи на ширині таза, руки вздовж тулуба.',

@@ -190,6 +190,14 @@ export const exerciseLibrary = [
     movementPattern: 'horizontal-pull',
   }),
   exercise({
+    id: 'chest-supported-t-bar-row',
+    name: 'Chest-Supported T-Bar Row',
+    primaryMuscles: ['upper-back', 'lats'],
+    secondaryMuscles: ['rear-delts', 'biceps'],
+    equipment: ['machine', 'chest-supported-t-bar-row-machine'],
+    movementPattern: 'horizontal-pull',
+  }),
+  exercise({
     id: 'barbell-bent-over-row',
     name: 'Barbell Bent-Over Row',
     primaryMuscles: ['upper-back', 'lats'],

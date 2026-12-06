@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'chest-supported-t-bar-row': [
+      '胸部支撐T槓划船',
+      '俯臥T槓划船',
+      '胸靠T槓划船',
+    ],
     'bodyweight-inverted-row': [
       '反向划船',
       '澳式引體向上',
@@ -289,6 +294,11 @@ export default {
     'lying-barbell-triceps-extension': ['躺姿槓鈴三頭伸展', '槓鈴碎顱者'],
   },
   equipment: {
+    'chest-supported-t-bar-row-machine': [
+      '胸托T槓划船',
+      '胸部支撐T槓划船',
+      '俯臥T槓划船',
+    ],
     'selectorized-preacher-machine': ['史考特彎舉機', '有手臂墊的二頭彎舉機'],
     'ski-erg-machine': ['滑雪訓練機', '雙杖滑雪機'],
     'recumbent-bike-machine': ['臥式健身腳踏車', '有靠背的健身車'],

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'chest-supported-t-bar-row': [
+      '胸部支撑T杠划船',
+      '俯卧T杠划船',
+      '胸托T杆划船',
+    ],
     'bodyweight-inverted-row': [
       '反向划船',
       '澳式引体向上',
@@ -280,6 +285,11 @@ export default {
     'lying-barbell-triceps-extension': ['杠铃碎颅者', '杠铃仰卧三头伸展'],
   },
   equipment: {
+    'chest-supported-t-bar-row-machine': [
+      '胸托T杠划船',
+      '胸部支撑T杠划船',
+      '俯卧T杠划船',
+    ],
     'selectorized-preacher-machine': ['斯科特弯举机', '有臂垫的二头弯举机'],
     'ski-erg-machine': ['滑雪训练机', '双杖滑雪机'],
     'recumbent-bike-machine': ['卧式健身自行车', '靠背健身车'],

@@ -4,6 +4,8 @@ export default {
   'catalog.exercise.dead-bug': 'Dead Bug in Rückenlage',
   'catalog.exercise.bird-dog': 'Bird Dog im Vierfüßlerstand',
   'catalog.exercise.selectorized-preacher-curl': 'Scott-Curl an der Maschine',
+  'catalog.equipment.chest-supported-t-bar-row-machine':
+    'T-Bar-Rudermaschine mit Brustauflage',
   'catalog.equipment.selectorized-preacher-machine': 'Scottcurl-Maschine',
   'catalog.exercise.standing-ski-erg': 'SkiErg im Stehen',
   'catalog.equipment.ski-erg-machine': 'Skiergometer',
@@ -119,6 +121,7 @@ export default {
   'catalog.exercise.goblet-squat': 'Goblet-Kniebeugen',
   'catalog.exercise.bodyweight-inverted-row':
     'Umgekehrtes Rudern mit Körpergewicht',
+  'catalog.exercise.chest-supported-t-bar-row': 'T-Bar-Rudern mit Brustauflage',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Rückwärts-Ausfallschritt ohne Gewicht',
   'catalog.exercise.dumbbell-reverse-lunge':

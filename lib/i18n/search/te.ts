@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'chest-supported-t-bar-row': ['చెస్ట్ సపోర్టెడ్ టీ బార్ రో', 'ఛాతీ సపోర్ట్ టీ బార్ రో'],
     'bodyweight-inverted-row': [
       'ఇన్వర్టెడ్ రో',
       'ఆస్ట్రేలియన్ పుల్ అప్',
@@ -532,6 +533,11 @@ export default {
     ],
   },
   equipment: {
+    'chest-supported-t-bar-row-machine': [
+      'ఛాతీ ఆధారంతో టీ-బార్ రో',
+      'చెస్ట్ సపోర్టెడ్ టీ బార్ రో',
+      'ఛాతీ సపోర్ట్ టీ బార్ రో',
+    ],
     'selectorized-preacher-machine': ['స్కాట్ బైసెప్స్ మెషీన్', 'చేతుల ప్యాడ్ ఉన్న బైసెప్స్ మెషీన్'],
     'ski-erg-machine': ['స్కీ మెషిన్', 'స్కీఎర్గ్'],
     'recumbent-bike-machine': ['రికంబెంట్ బైక్', 'వీపు ఆనుకునే ఎక్సర్‌సైజ్ సైకిల్'],

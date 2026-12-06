@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'chest-supported-t-bar-row': [
+      'चेस्ट सपोर्टेड टी बार रो',
+      'छातीच्या आधारासह टी बार रो',
+    ],
     'bodyweight-inverted-row': [
       'इन्व्हर्टेड रो',
       'ऑस्ट्रेलियन पुल अप',
@@ -455,6 +459,11 @@ export default {
     ],
   },
   equipment: {
+    'chest-supported-t-bar-row-machine': [
+      'छातीला आधार देऊन टी-बार रो',
+      'चेस्ट सपोर्टेड टी बार रो',
+      'छातीच्या आधारासह टी बार रो',
+    ],
     'selectorized-preacher-machine': [
       'स्कॉट बायसेप्स मशीन',
       'दंड टेकवण्याचे पॅड असलेली बायसेप्स मशीन',

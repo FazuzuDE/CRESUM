@@ -5,6 +5,8 @@ export default {
   'catalog.exercise.bird-dog': 'Bird dog tư thế bốn điểm',
   'catalog.exercise.selectorized-preacher-curl':
     'Cuốn tay trước trên máy Scott',
+  'catalog.equipment.chest-supported-t-bar-row-machine':
+    'Máy kéo tạ chữ T có tựa ngực',
   'catalog.equipment.selectorized-preacher-machine': 'Máy cuốn tay trước Scott',
   'catalog.exercise.standing-ski-erg': 'SkiErg đứng',
   'catalog.equipment.ski-erg-machine': 'máy trượt tuyết',
@@ -111,6 +113,7 @@ export default {
   'catalog.exercise.kettlebell-goblet-squat': 'Goblet squat',
   'catalog.exercise.bodyweight-inverted-row':
     'Kéo người ngang dưới xà bằng trọng lượng cơ thể',
+  'catalog.exercise.chest-supported-t-bar-row': 'Kéo tạ chữ T có tựa ngực',
   'catalog.exercise.bodyweight-reverse-lunge': 'Chùng chân lùi không tạ',
   'catalog.exercise.dumbbell-reverse-lunge': 'Chùng chân lùi với tạ đơn',
   'catalog.exercise.bulgarian-split-squat': 'Squat tách chân kiểu Bulgaria',

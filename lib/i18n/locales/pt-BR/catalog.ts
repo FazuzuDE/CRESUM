@@ -5,6 +5,8 @@ export default {
   'catalog.exercise.dead-bug': 'Dead bug no solo',
   'catalog.exercise.bird-dog': 'Bird dog em quatro apoios',
   'catalog.exercise.selectorized-preacher-curl': 'Rosca Scott na máquina',
+  'catalog.equipment.chest-supported-t-bar-row-machine':
+    'Máquina de remada em T com apoio para o peito',
   'catalog.equipment.selectorized-preacher-machine': 'Máquina Scott',
   'catalog.exercise.standing-ski-erg': 'SkiErg em pé',
   'catalog.equipment.ski-erg-machine': 'ergômetro de esqui',
@@ -123,6 +125,7 @@ export default {
     'Agachamento goblet com kettlebell',
   'catalog.exercise.bodyweight-inverted-row':
     'Remada invertida com peso corporal',
+  'catalog.exercise.chest-supported-t-bar-row': 'Remada T com apoio no peito',
   'catalog.exercise.bodyweight-reverse-lunge': 'Afundo reverso sem peso',
   'catalog.exercise.dumbbell-reverse-lunge': 'Afundo para trás com halteres',
   'catalog.exercise.bulgarian-split-squat': 'Agachamento búlgaro',
