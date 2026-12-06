@@ -1,5 +1,23 @@
 # CRESUM — Development Roadmap
 
+## Competitive follow-up — approved 2026-12-06
+
+These are approved requirements, not shipped features. Extend the existing
+workstreams instead of introducing parallel systems.
+
+| Priority | Deliverable                                          | Existing workstream to extend              |
+| -------- | ---------------------------------------------------- | ------------------------------------------ |
+| P0       | Exercise history at 1,000, 5,000 and 10,000 workouts | P0.2 performance and P0.1 durable recovery |
+| P1       | Multi-phase training programs                        | Programs and manual deload                 |
+| P1       | Fast text entry for sets, with editable review       | Existing workout set entry                 |
+| P1       | Completed-program report                             | Progress analytics and program completion  |
+| P1       | Program equipment checklist                          | Programs and the equipment catalog         |
+| P2       | CRESUM Wrapped annual report                         | Local History and Progress analytics       |
+
+Start with the P0 history baseline before expanding analytics. P1 work does not
+replace existing release acceptance gates. See the
+[scope and acceptance criteria](COMPETITIVE_ROADMAP.md#follow-up--approved-2026-12-06).
+
 ## P1 workout display — approved 2026-12-03
 
 After the barbell plate calculator, extend the native rest preview to cover the
