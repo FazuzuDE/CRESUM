@@ -374,6 +374,13 @@ async function main() {
             exact,
           });
         const capture = async (screen) => {
+          await page.waitForFunction(() =>
+            Array.from(
+              document.querySelectorAll(
+                '[data-testid^="tab-scene-"][aria-hidden="true"]',
+              ),
+            ).every((scene) => getComputedStyle(scene).visibility === 'hidden'),
+          );
           const overflow = await page.evaluate(() => {
             const failures = [];
             if (document.body.scrollWidth > innerWidth + 1)
@@ -1496,9 +1503,29 @@ async function main() {
           assert.equal(savedWorkout.id, session.id);
           assert.equal(typeof savedWorkout.finishedAt, 'number');
           assert.ok(savedWorkout.finishedAt >= session.startedAt);
-          const { finishedAt, ...savedSession } = savedWorkout;
-          // Finish clears rest state and active-only plan provenance.
-          const { restEndsAt, ...expectedSession } = resting.activeWorkout;
+          const { finishedAt, finishTimeContext, ...savedSession } =
+            savedWorkout;
+          assert.deepEqual(
+            finishTimeContext,
+            await page.evaluate(
+              (at) => ({
+                utcOffsetMinutes: -new Date(at).getTimezoneOffset(),
+                timeZone: Intl.DateTimeFormat().resolvedOptions().timeZone,
+              }),
+              finishedAt,
+            ),
+            'Finish captures the device time zone',
+          );
+          const expectedSession = structuredClone(resting.activeWorkout);
+          // Finish clears active-only timers, rest preferences and supersets.
+          for (const key of [
+            'restEndsAt',
+            'baseRestSeconds',
+            'setTypeRestSeconds',
+            'restTrackingSetId',
+            'supersets',
+          ])
+            delete expectedSession[key];
           assert.deepEqual(
             savedSession,
             {

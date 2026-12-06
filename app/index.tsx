@@ -82,7 +82,7 @@ import {
 import { SafeAreaView } from 'react-native-safe-area-context';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import workoutStorage from '@/lib/workout-storage';
-import Constants from 'expo-constants';
+import manifest from '../app.json';
 import { GlassCard } from '@/components/GlassCard';
 import {
   DEFAULT_DOCK_TRANSPARENCY,
@@ -2189,7 +2189,7 @@ function AppContent({
                         : Promise.resolve(false),
                   }}
                   busy={busy || hiddenBusy || characterSaving}
-                  version={Constants.expoConfig?.version}
+                  version={manifest.expo.version}
                   createTemplate={(draft) => store.createTemplate(draft)}
                   updateTemplate={(templateId, draft) =>
                     store.updateTemplate(templateId, draft)
