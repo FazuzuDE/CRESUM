@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'seated-dumbbell-arnold-press': [
+      'آرنلڈ پریس',
+      'ڈمبل آرنلڈ پریس',
+      'بیٹھ کر آرنلڈ شولڈر پریس',
+    ],
     'barbell-sumo-deadlift': [
       'سومو ڈیڈ لفٹ',
       'سومو ڈیڈلفٹ',

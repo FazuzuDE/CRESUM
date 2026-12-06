@@ -128,6 +128,8 @@ export default {
   'catalog.exercise.lying-dumbbell-triceps-extension':
     'Liggende tricepsekstension med håndvægte',
   'catalog.exercise.barbell-sumo-deadlift': 'Sumo-dødløft med vægtstang',
+  'catalog.exercise.seated-dumbbell-arnold-press':
+    'Arnoldpres med håndvægte siddende',
   'catalog.exercise.bodyweight-reverse-lunge': 'Baglæns udfald uden vægt',
   'catalog.exercise.dumbbell-reverse-lunge': 'Baglæns udfald med håndvægte',
   'catalog.exercise.bulgarian-split-squat': 'Bulgarsk split squat',

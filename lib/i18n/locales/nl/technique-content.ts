@@ -1072,6 +1072,16 @@ export default {
     'Laat je knieën de tenen volgen en houd rug en nek neutraal. Neem voor de volgende herhaling opnieuw je startpositie in.',
   'guide.barbell-sumo-deadlift.mistakes.0':
     'Trek niet met een ruk, laat je heupen niet vóór je schouders omhoogschieten en leun bovenaan niet achterover.',
+  'guide.seated-dumbbell-arnold-press.scope':
+    'Zittende Arnold press met dumbbells',
+  'guide.seated-dumbbell-arnold-press.setup.0':
+    'Zit tegen de rugleuning met je voeten op de vloer. Houd de dumbbells voor je schouders met je handpalmen naar je toe.',
+  'guide.seated-dumbbell-arnold-press.movement.0':
+    'Duw boven je hoofd terwijl je ellebogen naar buiten gaan en je handpalmen naar voren draaien. Keer de beweging om bij het zakken.',
+  'guide.seated-dumbbell-arnold-press.checks.0':
+    'Houd je rug gesteund en je polsen in lijn met je onderarmen.',
+  'guide.seated-dumbbell-arnold-press.mistakes.0':
+    'Trek je onderrug niet hol en laat de gewichten niet botsen.',
   'guide.bodyweight-reverse-lunge.scope':
     'Achterwaartse uitvalspas zonder gewicht',
   'guide.bodyweight-reverse-lunge.setup.0':

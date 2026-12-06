@@ -950,6 +950,16 @@ export default {
     'Giữ đầu gối hướng theo mũi chân, lưng và cổ ở vị trí trung tính. Chỉnh lại tư thế với tạ trên sàn trước lần tiếp theo.',
   'guide.barbell-sumo-deadlift.mistakes.0':
     'Không giật thanh đòn, không để hông lên trước vai và không ngả ra sau ở điểm cao nhất.',
+  'guide.seated-dumbbell-arnold-press.scope':
+    'Đẩy vai Arnold với tạ đơn khi ngồi',
+  'guide.seated-dumbbell-arnold-press.setup.0':
+    'Ngồi tựa lưng, đặt chân trên sàn. Giữ tạ trước vai, lòng bàn tay hướng vào mình.',
+  'guide.seated-dumbbell-arnold-press.movement.0':
+    'Đẩy tạ qua đầu, mở khuỷu tay và xoay lòng bàn tay ra trước. Đảo ngược động tác khi hạ tạ.',
+  'guide.seated-dumbbell-arnold-press.checks.0':
+    'Giữ lưng tựa ghế và cổ tay thẳng hàng với cẳng tay.',
+  'guide.seated-dumbbell-arnold-press.mistakes.0':
+    'Không ưỡn thắt lưng hoặc đập hai quả tạ vào nhau.',
   'guide.bodyweight-reverse-lunge.scope': 'Chùng chân lùi không tạ',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Đứng hai chân rộng bằng hông, hai tay thả dọc thân người.',

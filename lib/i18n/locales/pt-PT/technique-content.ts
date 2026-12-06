@@ -1050,6 +1050,16 @@ export default {
     'Mantenha os joelhos na direção dos pés e as costas e o pescoço neutros. Reajuste a posição no chão antes da próxima repetição.',
   'guide.barbell-sumo-deadlift.mistakes.0':
     'Não puxe a barra aos solavancos, não eleve as ancas antes dos ombros nem se incline para trás no topo.',
+  'guide.seated-dumbbell-arnold-press.scope':
+    'Press Arnold sentado com halteres',
+  'guide.seated-dumbbell-arnold-press.setup.0':
+    'Sente-se com as costas apoiadas e os pés no chão. Segure os halteres à frente dos ombros com as palmas voltadas para si.',
+  'guide.seated-dumbbell-arnold-press.movement.0':
+    'Empurre acima da cabeça, abrindo os cotovelos e rodando as palmas para a frente. Inverta o movimento na descida.',
+  'guide.seated-dumbbell-arnold-press.checks.0':
+    'Mantenha as costas apoiadas e os pulsos alinhados com os antebraços.',
+  'guide.seated-dumbbell-arnold-press.mistakes.0':
+    'Não arqueie a zona lombar nem bata com os halteres um no outro.',
   'guide.bodyweight-reverse-lunge.scope': 'Afundo atrás sem peso',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Fica de pé com os pés à largura das ancas e os braços ao lado do corpo.',

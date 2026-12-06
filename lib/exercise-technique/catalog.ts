@@ -1428,6 +1428,19 @@ export const techniqueCatalog = {
     revision: 1,
     sources: ['fletcher-sumo-deadlift'],
   },
+  'seated-dumbbell-arnold-press': {
+    scope: 'Seated Dumbbell Arnold Press',
+    setup: [
+      'Sit against the backrest with feet flat. Hold one dumbbell in each hand in front of your shoulders, palms facing you.',
+    ],
+    movement: [
+      'Press overhead while opening your elbows and rotating your palms forward. Reverse the motion on the way down.',
+    ],
+    checks: ['Keep your back supported and wrists in line with your forearms.'],
+    mistakes: ['Do not arch your lower back or bang the dumbbells together.'],
+    revision: 1,
+    sources: ['puregym-arnold-press'],
+  },
   'bodyweight-reverse-lunge': {
     revision: 1,
     scope: 'Bodyweight Reverse Lunge',

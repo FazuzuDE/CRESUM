@@ -850,6 +850,15 @@ export default {
     '膝蓋朝腳尖方向移動，背部和頸部保持中立。槓鈴落地後重新調整起始姿勢再做下一次。',
   'guide.barbell-sumo-deadlift.mistakes.0':
     '不要猛拉槓鈴，不要讓臀部比肩膀更早上升，也不要在最高點後仰。',
+  'guide.seated-dumbbell-arnold-press.scope': '坐姿啞鈴阿諾肩推',
+  'guide.seated-dumbbell-arnold-press.setup.0':
+    '坐穩靠住椅背，雙腳踩地。將啞鈴舉在肩前，掌心朝向自己。',
+  'guide.seated-dumbbell-arnold-press.movement.0':
+    '往頭頂推起，同時打開手肘並將掌心轉向前方。下放時反向操作。',
+  'guide.seated-dumbbell-arnold-press.checks.0':
+    '背部靠穩，手腕與前臂保持一直線。',
+  'guide.seated-dumbbell-arnold-press.mistakes.0':
+    '不要過度拱腰，也不要讓兩顆啞鈴相撞。',
   'guide.bodyweight-reverse-lunge.scope': '自體重量反向弓步',
   'guide.bodyweight-reverse-lunge.setup.0':
     '雙腳與髖同寬站立，雙臂自然垂在身體兩側。',

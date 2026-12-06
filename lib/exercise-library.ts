@@ -361,6 +361,14 @@ export const exerciseLibrary = [
     movementPattern: 'vertical-push',
   }),
   exercise({
+    id: 'seated-dumbbell-arnold-press',
+    name: 'Seated Dumbbell Arnold Press',
+    primaryMuscles: ['front-delts', 'side-delts'],
+    secondaryMuscles: ['triceps'],
+    equipment: ['dumbbell', 'bench'],
+    movementPattern: 'vertical-push',
+  }),
+  exercise({
     id: 'barbell-overhead-press',
     name: 'Barbell Overhead Press',
     primaryMuscles: ['front-delts', 'side-delts'],

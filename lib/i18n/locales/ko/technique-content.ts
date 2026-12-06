@@ -1008,6 +1008,15 @@ export default {
     '무릎을 발끝과 같은 방향으로 움직이고 등과 목은 중립으로 둡니다. 다음 반복 전에 바닥에서 자세를 다시 잡습니다.',
   'guide.barbell-sumo-deadlift.mistakes.0':
     '바를 급하게 당기거나 엉덩이가 어깨보다 먼저 올라가게 하지 말고, 끝에서 뒤로 젖히지 않습니다.',
+  'guide.seated-dumbbell-arnold-press.scope': '앉아서 덤벨 아놀드 프레스',
+  'guide.seated-dumbbell-arnold-press.setup.0':
+    '등을 등받이에 대고 발을 바닥에 둡니다. 손바닥이 몸을 향하게 덤벨을 어깨 앞에 듭니다.',
+  'guide.seated-dumbbell-arnold-press.movement.0':
+    '팔꿈치를 벌리고 손바닥을 앞으로 돌리면서 머리 위로 밉니다. 내릴 때 동작을 반대로 합니다.',
+  'guide.seated-dumbbell-arnold-press.checks.0':
+    '등을 받치고 손목과 아래팔을 일직선으로 유지합니다.',
+  'guide.seated-dumbbell-arnold-press.mistakes.0':
+    '허리를 꺾거나 덤벨끼리 부딪치지 않습니다.',
   'guide.bodyweight-reverse-lunge.scope': '맨몸 리버스 런지',
   'guide.bodyweight-reverse-lunge.setup.0':
     '발을 골반 너비로 벌려 서고 팔은 몸 옆에 둡니다.',

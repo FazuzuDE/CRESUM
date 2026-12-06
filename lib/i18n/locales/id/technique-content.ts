@@ -1037,6 +1037,16 @@ export default {
     'Arahkan lutut sejalan dengan jari kaki dan pertahankan posisi netral punggung dan leher. Atur kembali posisi di lantai sebelum repetisi berikutnya.',
   'guide.barbell-sumo-deadlift.mistakes.0':
     'Jangan menyentak bar, membiarkan pinggul terangkat lebih dulu daripada bahu, atau bersandar ke belakang di atas.',
+  'guide.seated-dumbbell-arnold-press.scope':
+    'Arnold press duduk dengan dumbel',
+  'guide.seated-dumbbell-arnold-press.setup.0':
+    'Duduk bersandar dengan telapak kaki di lantai. Pegang dumbel di depan bahu dengan telapak tangan menghadap tubuh.',
+  'guide.seated-dumbbell-arnold-press.movement.0':
+    'Dorong ke atas kepala sambil membuka siku dan memutar telapak tangan ke depan. Balik gerakannya saat turun.',
+  'guide.seated-dumbbell-arnold-press.checks.0':
+    'Punggung tetap bersandar, pergelangan tangan sejajar dengan lengan bawah.',
+  'guide.seated-dumbbell-arnold-press.mistakes.0':
+    'Jangan melengkungkan pinggang atau membenturkan dumbel.',
   'guide.bodyweight-reverse-lunge.scope': 'Reverse lunge dengan berat badan',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Berdiri dengan kaki selebar pinggul dan lengan di sisi tubuh.',

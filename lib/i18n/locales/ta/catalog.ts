@@ -122,6 +122,7 @@ export default {
   'catalog.exercise.lying-dumbbell-triceps-extension':
     'படுத்தபடி டம்பல் ட்ரைசெப்ஸ் எக்ஸ்டென்ஷன்',
   'catalog.exercise.barbell-sumo-deadlift': 'பார்பெல் சுமோ டெட்லிஃப்ட்',
+  'catalog.exercise.seated-dumbbell-arnold-press': 'அமர்ந்து டம்பெல் ஆர்னால்ட் பிரஸ்',
   'catalog.exercise.bodyweight-reverse-lunge': 'உடல் எடையுடன் ரிவர்ஸ் லஞ்ச்',
   'catalog.exercise.dumbbell-reverse-lunge': 'டம்பெல் ரிவர்ஸ் லஞ்ச்',
   'catalog.exercise.bulgarian-split-squat': 'பல்கேரியன் ஸ்பிளிட் ஸ்குவாட்',

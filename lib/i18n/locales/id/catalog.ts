@@ -128,6 +128,8 @@ export default {
   'catalog.exercise.lying-dumbbell-triceps-extension':
     'Lying triceps extension dengan dumbel',
   'catalog.exercise.barbell-sumo-deadlift': 'Sumo deadlift dengan barbel',
+  'catalog.exercise.seated-dumbbell-arnold-press':
+    'Arnold press duduk dengan dumbel',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Reverse lunge dengan berat badan',
   'catalog.exercise.dumbbell-reverse-lunge': 'Lunge Mundur dengan Dumbel',

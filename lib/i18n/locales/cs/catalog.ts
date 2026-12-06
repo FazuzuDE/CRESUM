@@ -140,6 +140,8 @@ export default {
   'catalog.exercise.lying-dumbbell-triceps-extension':
     'Francouzský tlak s jednoručkami vleže',
   'catalog.exercise.barbell-sumo-deadlift': 'Mrtvý tah sumo s velkou činkou',
+  'catalog.exercise.seated-dumbbell-arnold-press':
+    'Arnoldovy tlaky s jednoručkami vsedě',
   'catalog.exercise.bodyweight-reverse-lunge': 'Výpad vzad bez závaží',
   'catalog.exercise.dumbbell-reverse-lunge': 'Výpady vzad s jednoručkami',
   'catalog.exercise.bulgarian-split-squat': 'Bulharský dřep',

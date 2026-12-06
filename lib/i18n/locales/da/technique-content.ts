@@ -1046,6 +1046,16 @@ export default {
     'Lad knæene følge tæerne, og hold ryg og nakke neutrale. Find startstillingen igen på gulvet før næste gentagelse.',
   'guide.barbell-sumo-deadlift.mistakes.0':
     'Ryk ikke stangen op, lad ikke hoften skyde op før skuldrene, og læn dig ikke bagud i toppen.',
+  'guide.seated-dumbbell-arnold-press.scope':
+    'Arnoldpres med håndvægte siddende',
+  'guide.seated-dumbbell-arnold-press.setup.0':
+    'Sid med ryggen mod ryglænet og fødderne i gulvet. Hold håndvægtene foran skuldrene med håndfladerne mod dig.',
+  'guide.seated-dumbbell-arnold-press.movement.0':
+    'Pres op over hovedet, mens albuerne åbnes, og håndfladerne drejes fremad. Gør det omvendte på vej ned.',
+  'guide.seated-dumbbell-arnold-press.checks.0':
+    'Hold ryggen støttet og håndleddene på linje med underarmene.',
+  'guide.seated-dumbbell-arnold-press.mistakes.0':
+    'Svaj ikke i lænden, og slå ikke vægtene sammen.',
   'guide.bodyweight-reverse-lunge.scope': 'Baglæns udfald uden vægt',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stå med fødderne i hoftebredde og armene ned langs siden.',

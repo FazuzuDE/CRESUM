@@ -1036,6 +1036,16 @@ export default {
     'Mantén las rodillas en la dirección de los pies y la espalda y el cuello en posición neutra. Recolócate con la barra en el suelo antes de repetir.',
   'guide.barbell-sumo-deadlift.mistakes.0':
     'No des un tirón, no eleves la cadera antes que los hombros ni te inclines hacia atrás arriba.',
+  'guide.seated-dumbbell-arnold-press.scope':
+    'Press Arnold sentado con mancuernas',
+  'guide.seated-dumbbell-arnold-press.setup.0':
+    'Siéntate contra el respaldo con los pies apoyados. Sostén las mancuernas delante de los hombros con las palmas hacia ti.',
+  'guide.seated-dumbbell-arnold-press.movement.0':
+    'Empuja por encima de la cabeza, abriendo los codos y girando las palmas al frente. Invierte el movimiento al bajar.',
+  'guide.seated-dumbbell-arnold-press.checks.0':
+    'Mantén la espalda apoyada y las muñecas alineadas con los antebrazos.',
+  'guide.seated-dumbbell-arnold-press.mistakes.0':
+    'No arquees la zona lumbar ni choques las mancuernas.',
   'guide.bodyweight-reverse-lunge.scope': 'Zancada hacia atrás sin peso',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Ponte de pie con los pies a la anchura de las caderas y los brazos a los lados.',

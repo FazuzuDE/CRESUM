@@ -908,6 +908,15 @@ export default {
     'घुटने पंजों की दिशा में रखें और पीठ व गर्दन तटस्थ रखें। अगली बार उठाने से पहले ज़मीन पर स्थिति फिर बनाएँ।',
   'guide.barbell-sumo-deadlift.mistakes.0':
     'बार को झटका न दें, कूल्हों को कंधों से पहले न उठाएँ और ऊपर पीछे न झुकें।',
+  'guide.seated-dumbbell-arnold-press.scope': 'बैठकर डंबल आर्नोल्ड प्रेस',
+  'guide.seated-dumbbell-arnold-press.setup.0':
+    'पीठ को सहारे पर और पैर फर्श पर रखें। डंबल कंधों के आगे पकड़ें, हथेलियाँ अपनी ओर हों।',
+  'guide.seated-dumbbell-arnold-press.movement.0':
+    'कोहनियाँ बाहर खोलते और हथेलियाँ सामने घुमाते हुए डंबल सिर के ऊपर धकेलें। नीचे आते समय क्रम उलटें।',
+  'guide.seated-dumbbell-arnold-press.checks.0':
+    'पीठ टिकाए रखें और कलाइयाँ अग्रबाहुओं की सीध में रखें।',
+  'guide.seated-dumbbell-arnold-press.mistakes.0':
+    'कमर को न मोड़ें और डंबल आपस में न टकराएँ।',
   'guide.bodyweight-reverse-lunge.scope': 'बॉडीवेट रिवर्स लंज',
   'guide.bodyweight-reverse-lunge.setup.0':
     'पैरों को कूल्हों की चौड़ाई पर रखें और हाथ बगल में छोड़कर खड़े हों।',

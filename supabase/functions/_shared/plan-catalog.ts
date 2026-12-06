@@ -60,6 +60,7 @@ export default {
   'barbell-sumo-deadlift': 'barbell-sumo-deadlift',
   'barbell-deadlift': 'barbell-deadlift',
   'dumbbell-shoulder-press': 'dumbbell-shoulder-press',
+  'seated-dumbbell-arnold-press': 'seated-dumbbell-arnold-press',
   'barbell-overhead-press': 'barbell-overhead-press',
   'machine-shoulder-press': 'machine-shoulder-press',
   'machine-lateral-raise': 'machine-lateral-raise',

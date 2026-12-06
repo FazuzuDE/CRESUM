@@ -13,6 +13,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { useBackSwipeAction } from './BackSwipe';
 import { AppScrollView } from './AppScrollView';
 import { TechniqueArtwork } from './TechniqueArtwork';
+import { TechniqueVideo } from './TechniqueVideo';
 import { TechniquePhaseControl } from './TechniquePhaseControl';
 import type { TechniquePhase } from '@/lib/exercise-technique';
 import { spacing, typography } from '@/lib/theme';
@@ -22,12 +23,14 @@ export function TechniqueViewer({
   imageKey,
   phase,
   onPhase,
+  video,
   onClose,
 }: {
   name: string;
   imageKey: string;
   phase: TechniquePhase;
   onPhase: (phase: TechniquePhase) => void;
+  video?: { source: number; selected: boolean; onSelect: () => void };
   onClose: () => void;
 }) {
   return (
@@ -42,6 +45,7 @@ export function TechniqueViewer({
         imageKey={imageKey}
         phase={phase}
         onPhase={onPhase}
+        video={video}
         onClose={onClose}
       />
     </ScreenModal>
@@ -52,6 +56,7 @@ function TechniqueViewerContent({
   imageKey,
   phase,
   onPhase,
+  video,
   onClose,
 }: Parameters<typeof TechniqueViewer>[0]) {
   const colors = useAppColors();
@@ -72,15 +77,27 @@ function TechniqueViewerContent({
         <Text accessibilityRole="header" style={s.title}>
           {name}
         </Text>
-        <Text style={s.context}>{phase === 'START' ? '1 / 2' : '2 / 2'}</Text>
+        <Text style={s.context}>
+          {video?.selected ? 3 : phase === 'START' ? 1 : 2} / {video ? 3 : 2}
+        </Text>
       </View>
       <AppScrollView
         safeAreaEdges={['bottom']}
         contentContainerStyle={s.content}
       >
-        <TechniqueArtwork imageKey={imageKey} phase={phase} expanded />
-        <TechniquePhaseControl phase={phase} onChange={onPhase} />
-        <Text style={s.context}>{t('technique.viewerNote')}</Text>
+        {video?.selected ? (
+          <TechniqueVideo
+            key={video.source}
+            source={video.source}
+            onBackToStart={() => onPhase('START')}
+          />
+        ) : (
+          <TechniqueArtwork imageKey={imageKey} phase={phase} expanded />
+        )}
+        <TechniquePhaseControl phase={phase} onChange={onPhase} video={video} />
+        {!video?.selected ? (
+          <Text style={s.context}>{t('technique.viewerNote')}</Text>
+        ) : null}
       </AppScrollView>
     </SafeAreaView>
   );

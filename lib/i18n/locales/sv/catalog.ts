@@ -123,6 +123,8 @@ export default {
   'catalog.exercise.lying-dumbbell-triceps-extension':
     'Liggande tricepsextension med hantlar',
   'catalog.exercise.barbell-sumo-deadlift': 'Sumomarklyft med skivstång',
+  'catalog.exercise.seated-dumbbell-arnold-press':
+    'Sittande Arnoldpress med hantlar',
   'catalog.exercise.bodyweight-reverse-lunge': 'Bakåtutfall utan vikt',
   'catalog.exercise.dumbbell-reverse-lunge': 'Bakåtutfall med hantlar',
   'catalog.exercise.bulgarian-split-squat': 'Bulgariska utfall med hantlar',

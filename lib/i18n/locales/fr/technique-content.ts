@@ -1373,6 +1373,17 @@ export default flattenTechniqueText({
       'N’arrachez pas la barre, ne levez pas les hanches avant les épaules et ne vous penchez pas en arrière en haut.',
     ],
   },
+  'seated-dumbbell-arnold-press': {
+    scope: 'Développé Arnold assis avec haltères',
+    setup: [
+      'Asseyez-vous contre le dossier, pieds au sol. Tenez les haltères devant les épaules, paumes vers vous.',
+    ],
+    movement: [
+      'Poussez au-dessus de la tête en ouvrant les coudes et en tournant les paumes vers l’avant. Inversez le mouvement à la descente.',
+    ],
+    checks: ['Gardez le dos appuyé et les poignets dans l’axe des avant-bras.'],
+    mistakes: ['Ne cambrez pas les lombaires et ne cognez pas les haltères.'],
+  },
   'bodyweight-reverse-lunge': {
     scope: 'Fente arrière au poids du corps',
     setup: [

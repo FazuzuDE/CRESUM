@@ -21,6 +21,9 @@ import { AppScrollView } from './AppScrollView';
 import { TechniqueArtwork } from './TechniqueArtwork';
 import { TechniquePhaseControl } from './TechniquePhaseControl';
 import { TechniqueViewer } from './TechniqueViewer';
+import { TechniqueVideo } from './TechniqueVideo';
+import { useExerciseCharacter } from './ExerciseCharacterProvider';
+import { resolveTechniqueVideo } from '@/lib/exercise-technique-video';
 import { ExerciseEquipmentRow } from './ExerciseEquipmentRow';
 import { ExerciseEquipmentSheet } from './ExerciseEquipmentSheet';
 import { equipmentPolicyFor } from '@/lib/exercise-equipment';
@@ -73,10 +76,25 @@ export function ExerciseTechnique({
   const [tab, setTab] = useState(initialTab);
   const guide = localizedTechnique(locale, exercise.id);
   const [phase, setPhase] = useState<TechniquePhase>('START'),
+    [videoSelected, setVideoSelected] = useState(false),
     [viewer, setViewer] = useState(false),
     [mistakes, setMistakes] = useState(false),
     [sources, setSources] = useState(false),
     [linkError, setLinkError] = useState(false);
+  const { model } = useExerciseCharacter();
+  const videoSource = resolveTechniqueVideo(exercise.id, model);
+  const video =
+    videoSource === undefined
+      ? undefined
+      : {
+          source: videoSource,
+          selected: videoSelected,
+          onSelect: () => setVideoSelected(true),
+        };
+  const changePhase = (value: TechniquePhase) => {
+    setVideoSelected(false);
+    setPhase(value);
+  };
   return (
     <ScreenModal
       visible
@@ -197,22 +215,40 @@ export function ExerciseTechnique({
                 tab === 'Statistics' && { display: 'none' },
               ]}
             >
-              <Pressable
-                accessibilityRole="button"
-                accessibilityLabel={t('technique.expand')}
-                onPress={() => setViewer(true)}
-                style={s.artwork}
-              >
-                <TechniqueArtwork imageKey={exercise.imageKey} phase={phase} />
-                <View style={s.expand}>
-                  <Ionicons
-                    name="expand-outline"
-                    size={20}
-                    color={colors.textPrimary}
+              {video?.selected &&
+              tab === 'Technique' &&
+              !viewer &&
+              !equipmentOpen ? (
+                <TechniqueVideo
+                  key={video.source}
+                  source={video.source}
+                  onBackToStart={() => changePhase('START')}
+                />
+              ) : (
+                <Pressable
+                  accessibilityRole="button"
+                  accessibilityLabel={t('technique.expand')}
+                  onPress={() => setViewer(true)}
+                  style={s.artwork}
+                >
+                  <TechniqueArtwork
+                    imageKey={exercise.imageKey}
+                    phase={phase}
                   />
-                </View>
-              </Pressable>
-              <TechniquePhaseControl phase={phase} onChange={setPhase} />
+                  <View style={s.expand}>
+                    <Ionicons
+                      name="expand-outline"
+                      size={20}
+                      color={colors.textPrimary}
+                    />
+                  </View>
+                </Pressable>
+              )}
+              <TechniquePhaseControl
+                phase={phase}
+                onChange={changePhase}
+                video={video}
+              />
               <ExerciseMuscles key={exercise.id} exercise={exercise} />
               <ExerciseEquipmentRow
                 exerciseId={exercise.id}
@@ -312,6 +348,7 @@ export function ExerciseTechnique({
             policy={equipmentPolicy}
             selectedVariantId={exercise.id}
             onSelect={(id) => {
+              setVideoSelected(false);
               setViewedId(id);
               onEquipmentChange?.(id);
             }}
@@ -324,7 +361,8 @@ export function ExerciseTechnique({
             name={exerciseName}
             imageKey={exercise.imageKey}
             phase={phase}
-            onPhase={setPhase}
+            onPhase={changePhase}
+            video={video}
             onClose={() => setViewer(false)}
           />
         ) : null}

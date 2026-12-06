@@ -117,6 +117,7 @@ export default {
   'catalog.exercise.lying-dumbbell-triceps-extension':
     'लेटकर डम्बल ट्राइसेप्स एक्सटेंशन',
   'catalog.exercise.barbell-sumo-deadlift': 'बारबेल सूमो डेडलिफ्ट',
+  'catalog.exercise.seated-dumbbell-arnold-press': 'बैठकर डंबल आर्नोल्ड प्रेस',
   'catalog.exercise.bodyweight-reverse-lunge': 'बॉडीवेट रिवर्स लंज',
   'catalog.exercise.dumbbell-reverse-lunge': 'डंबल रिवर्स लंज',
   'catalog.exercise.bulgarian-split-squat': 'बल्गेरियन स्प्लिट स्क्वाट',

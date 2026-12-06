@@ -1033,6 +1033,16 @@ export default {
     'Låt knäna följa tårna och håll ryggen och nacken neutrala. Hitta startpositionen på nytt före nästa repetition.',
   'guide.barbell-sumo-deadlift.mistakes.0':
     'Ryck inte i stången, lyft inte höfterna före axlarna och luta dig inte bakåt i toppläget.',
+  'guide.seated-dumbbell-arnold-press.scope':
+    'Sittande Arnoldpress med hantlar',
+  'guide.seated-dumbbell-arnold-press.setup.0':
+    'Sitt med ryggen mot stödet och fötterna i golvet. Håll hantlarna framför axlarna med handflatorna mot dig.',
+  'guide.seated-dumbbell-arnold-press.movement.0':
+    'Pressa över huvudet medan armbågarna förs ut och handflatorna vrids framåt. Gör rörelsen omvänt på vägen ner.',
+  'guide.seated-dumbbell-arnold-press.checks.0':
+    'Håll ryggen stödd och handlederna i linje med underarmarna.',
+  'guide.seated-dumbbell-arnold-press.mistakes.0':
+    'Svanka inte och slå inte ihop hantlarna.',
   'guide.bodyweight-reverse-lunge.scope': 'Bakåtutfall utan vikt',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stå med fötterna höftbrett isär och armarna längs sidorna.',

@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'seated-dumbbell-arnold-press': [
+      'ఆర్నాల్డ్ ప్రెస్',
+      'డంబెల్ ఆర్నాల్డ్ ప్రెస్',
+      'ఆర్నాల్డ్ షోల్డర్ ప్రెస్',
+    ],
     'barbell-sumo-deadlift': ['సుమో డెడ్‌లిఫ్ట్', 'సుమో డెడ్ లిఫ్ట్', 'వెడల్పైన స్టాన్స్ డెడ్‌లిఫ్ట్'],
     'lying-dumbbell-triceps-extension': [
       'డంబెల్ స్కల్ క్రషర్',

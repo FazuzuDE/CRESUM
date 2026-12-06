@@ -1011,6 +1011,16 @@ export default {
     'Veďte kolena ve směru špiček, záda a krk držte neutrálně. Před dalším opakováním se znovu nastavte na zemi.',
   'guide.barbell-sumo-deadlift.mistakes.0':
     'Netrhejte osou, nezvedejte boky dříve než ramena a v horní poloze se nezaklánějte.',
+  'guide.seated-dumbbell-arnold-press.scope':
+    'Arnoldovy tlaky s jednoručkami vsedě',
+  'guide.seated-dumbbell-arnold-press.setup.0':
+    'Sedněte si s opřenými zády a chodidly na zemi. Činky držte před rameny dlaněmi směrem k tělu.',
+  'guide.seated-dumbbell-arnold-press.movement.0':
+    'Tlačte nad hlavu, lokty otevírejte do stran a dlaně otáčejte dopředu. Při spouštění postup obraťte.',
+  'guide.seated-dumbbell-arnold-press.checks.0':
+    'Záda mějte opřená a zápěstí v ose předloktí.',
+  'guide.seated-dumbbell-arnold-press.mistakes.0':
+    'Neprohýbejte bedra a nesrážejte činky k sobě.',
   'guide.bodyweight-reverse-lunge.scope': 'Výpad vzad bez závaží',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Postav se s chodidly na šířku boků a pažemi podél těla.',

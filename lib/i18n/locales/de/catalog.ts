@@ -133,6 +133,8 @@ export default {
   'catalog.exercise.lying-dumbbell-triceps-extension':
     'Liegendes Trizepsstrecken mit Kurzhanteln',
   'catalog.exercise.barbell-sumo-deadlift': 'Sumo-Kreuzheben mit Langhantel',
+  'catalog.exercise.seated-dumbbell-arnold-press':
+    'Arnold-Drücken sitzend mit Kurzhanteln',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Rückwärts-Ausfallschritt ohne Gewicht',
   'catalog.exercise.dumbbell-reverse-lunge':

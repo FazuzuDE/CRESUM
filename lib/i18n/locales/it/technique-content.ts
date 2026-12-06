@@ -1046,6 +1046,16 @@ export default {
     'Tieni le ginocchia in linea con le punte e schiena e collo neutri. Riprendi la posizione a terra prima di ripetere.',
   'guide.barbell-sumo-deadlift.mistakes.0':
     'Non strattonare la barra, non alzare il bacino prima delle spalle e non inclinarti all’indietro in alto.',
+  'guide.seated-dumbbell-arnold-press.scope':
+    'Arnold press da seduti con manubri',
+  'guide.seated-dumbbell-arnold-press.setup.0':
+    'Siediti contro lo schienale con i piedi a terra. Tieni i manubri davanti alle spalle con i palmi verso di te.',
+  'guide.seated-dumbbell-arnold-press.movement.0':
+    'Spingi sopra la testa aprendo i gomiti e ruotando i palmi in avanti. Inverti il movimento durante la discesa.',
+  'guide.seated-dumbbell-arnold-press.checks.0':
+    'Mantieni la schiena appoggiata e i polsi in linea con gli avambracci.',
+  'guide.seated-dumbbell-arnold-press.mistakes.0':
+    'Non inarcare la zona lombare e non urtare i manubri tra loro.',
   'guide.bodyweight-reverse-lunge.scope': 'Affondo indietro a corpo libero',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stai in piedi con i piedi alla larghezza del bacino e le braccia lungo i fianchi.',

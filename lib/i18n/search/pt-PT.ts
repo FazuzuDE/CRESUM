@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'seated-dumbbell-arnold-press': [
+      'press Arnold',
+      'press de Arnold',
+      'elevação Arnold sentado',
+    ],
     'barbell-sumo-deadlift': [
       'peso morto sumo',
       'pesos mortos sumo',

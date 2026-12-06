@@ -139,6 +139,8 @@ export default {
   'catalog.exercise.lying-dumbbell-triceps-extension':
     'Extension des triceps allongé avec haltères',
   'catalog.exercise.barbell-sumo-deadlift': 'Soulevé de terre sumo à la barre',
+  'catalog.exercise.seated-dumbbell-arnold-press':
+    'Développé Arnold assis avec haltères',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Fente arrière au poids du corps',
   'catalog.exercise.dumbbell-reverse-lunge': 'Fentes arrière aux haltères',

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'seated-dumbbell-arnold-press': [
+      'आर्नोल्ड प्रेस',
+      'अर्नोल्ड प्रेस',
+      'बसून आर्नोल्ड शोल्डर प्रेस',
+    ],
     'barbell-sumo-deadlift': ['सुमो डेडलिफ्ट', 'सूमो डेडलिफ्ट', 'रुंद स्टान्सचा डेडलिफ्ट'],
     'lying-dumbbell-triceps-extension': [
       'डंबेल स्कल क्रशर',

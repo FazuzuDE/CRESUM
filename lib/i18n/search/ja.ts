@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'seated-dumbbell-arnold-press': [
+      'アーノルドプレス',
+      'ダンベルアーノルドプレス',
+      '座位アーノルドプレス',
+    ],
     'barbell-sumo-deadlift': [
       'スモウデッドリフト',
       'スモーデッドリフト',

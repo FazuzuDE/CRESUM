@@ -129,6 +129,8 @@ export default {
   'catalog.exercise.lying-dumbbell-triceps-extension':
     'ライイングダンベルトライセプスエクステンション',
   'catalog.exercise.barbell-sumo-deadlift': 'バーベルスモウデッドリフト',
+  'catalog.exercise.seated-dumbbell-arnold-press':
+    'シーテッド・ダンベル・アーノルドプレス',
   'catalog.exercise.bodyweight-reverse-lunge': '自重リバースランジ',
   'catalog.exercise.dumbbell-reverse-lunge': 'ダンベルリバースランジ',
   'catalog.exercise.bulgarian-split-squat': 'ブルガリアンスクワット',

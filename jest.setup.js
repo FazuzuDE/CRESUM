@@ -129,3 +129,12 @@ jest.mock('expo-localization', () => ({
   ...jest.requireActual('expo-localization'),
   useLocales: jest.fn(() => [{ regionCode: null }]),
 }));
+
+// Renderer tests do not initialize a native video player.
+jest.mock('expo-video', () => ({
+  VideoView: jest.requireActual('react-native').View,
+  useVideoPlayer: jest.fn(() => ({
+    status: 'readyToPlay',
+    addListener: () => ({ remove: () => {} }),
+  })),
+}));

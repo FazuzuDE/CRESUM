@@ -127,6 +127,7 @@ export default {
   'catalog.exercise.lying-dumbbell-triceps-extension':
     'مد العضلة ثلاثية الرؤوس بالدمبل أثناء الاستلقاء',
   'catalog.exercise.barbell-sumo-deadlift': 'الرفعة الميتة سومو بالبار',
+  'catalog.exercise.seated-dumbbell-arnold-press': 'ضغط أرنولد بالدمبل جلوسًا',
   'catalog.exercise.bodyweight-reverse-lunge': 'اندفاع خلفي بوزن الجسم',
   'catalog.exercise.dumbbell-reverse-lunge': 'اندفاع خلفي بالدمبل',
   'catalog.exercise.bulgarian-split-squat': 'قرفصاء بلغارية',

@@ -1,10 +1,16 @@
 import { Pressable, View } from 'react-native';
+import type { ReactNode } from 'react';
 import { radius, spacing, typography } from '@/lib/theme';
 import { createThemedStyles, useAppColors } from './AppThemeProvider';
 import { LocalizedText as Text, useLayoutDirection } from './LayoutDirection';
 import { SlidingSelection } from './SlidingSelection';
 
-type Option<T> = { value: T; label: string; accessibilityLabel?: string };
+type Option<T> = {
+  value: T;
+  label: string;
+  accessibilityLabel?: string;
+  icon?: ReactNode;
+};
 
 export function SegmentedControl<T extends string>({
   options,
@@ -43,8 +49,9 @@ export function SegmentedControl<T extends string>({
             aria-pressed={item.value === value}
             disabled={disabled}
             onPress={() => onChange(item.value)}
-            style={s.option}
+            style={[s.option, item.icon ? s.withIcon : undefined]}
           >
+            {item.icon}
             <Text
               style={[
                 s.label,
@@ -75,6 +82,7 @@ const useStyles = createThemedStyles((colors) => ({
     justifyContent: 'center',
     paddingHorizontal: spacing.xxs,
   },
+  withIcon: { flexDirection: 'row', gap: spacing.xxs },
   label: {
     ...typography.footnote,
     color: colors.textSecondary,

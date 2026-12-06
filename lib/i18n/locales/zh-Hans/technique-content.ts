@@ -838,6 +838,15 @@ export default {
     '膝盖沿脚尖方向移动，背部和颈部保持中立。杠铃落地后重新调整起始姿势再做下一次。',
   'guide.barbell-sumo-deadlift.mistakes.0':
     '不要猛拉杠铃，不要先于肩部抬起臀部，也不要在顶端后仰。',
+  'guide.seated-dumbbell-arnold-press.scope': '坐姿哑铃阿诺德推举',
+  'guide.seated-dumbbell-arnold-press.setup.0':
+    '坐稳并靠住椅背，双脚踩地。将哑铃举在肩前，掌心朝向自己。',
+  'guide.seated-dumbbell-arnold-press.movement.0':
+    '向头顶推举，同时打开肘部并将掌心转向前方。放下时按相反顺序返回。',
+  'guide.seated-dumbbell-arnold-press.checks.0':
+    '保持背部有支撑，手腕与前臂成一直线。',
+  'guide.seated-dumbbell-arnold-press.mistakes.0':
+    '不要过度拱起腰部，也不要让两只哑铃相撞。',
   'guide.bodyweight-reverse-lunge.scope': '自重反向弓步',
   'guide.bodyweight-reverse-lunge.setup.0':
     '双脚与髋同宽站立，双臂自然垂在身体两侧。',
