@@ -1,0 +1,63 @@
+name: Android workout storage
+
+on:
+  pull_request:
+    branches: [develop]
+    paths:
+      - '.github/workflows/android-workout-storage.yml'
+      - 'scripts/qa/android-history-fixture.ts'
+      - 'scripts/qa/android-workout-storage-probe.tsx'
+      - 'scripts/qa/run-android-workout-storage.cjs'
+      - 'lib/android-workout-storage.ts'
+      - 'lib/workout-storage.android.ts'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: android-workout-storage-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  storage:
+    name: Expo Go storage on Android API 35
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    env:
+      CI: '1'
+      EXPO_NO_TELEMETRY: '1'
+      EXPO_NO_DOTENV: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Download Expo Go for SDK 58
+        run: |
+          curl --fail --location --retry 3 --max-time 120 \
+            --output "$RUNNER_TEMP/expo-go.apk" \
+            https://github.com/expo/expo-go-releases/releases/download/Expo-Go-58.0.6/Expo-Go-58.0.6.apk
+          printf '%s  %s\n' \
+            d15a4e02fc97ac4d86b8bfa4bde9dad377359fa26a42f40ff84a1f718bd70fb8 \
+            "$RUNNER_TEMP/expo-go.apk" | sha256sum --check
+      - name: Enable KVM access
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | \
+            sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Run restore, recovery and Finish across cold launches
+        uses: reactivecircus/android-emulator-runner@b530d96654c385303d652368551fb075bc2f0b6b # v2.35.0
+        with:
+          api-level: 35
+          target: google_apis
+          arch: x86_64
+          disable-animations: true
+          script: |
+            adb install "$RUNNER_TEMP/expo-go.apk"
+            node scripts/qa/run-android-workout-storage.cjs

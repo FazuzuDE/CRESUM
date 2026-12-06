@@ -22,9 +22,25 @@ are adapted from the existing implementation. No backend is required.
 
 ## Storage
 
-Schema version 1 stores active workout, history and templates in one AsyncStorage
-value, `fitflow_state_v1`. Writes are serialized, including pending draft writes
-before Finish. Finish disables edits and duplicate submission while saving.
+The workout repository stores the active workout, history and templates in one
+versioned document under `fitflow_state_v1`. Writes are serialized, including
+pending draft writes before Finish. Finish disables edits and duplicate
+submission while saving.
+
+Android uses the Expo SDK SQLite key-value store for the workout document and
+the backup restore journal. These two values can exceed the AsyncStorage 2.2
+Android database and row limits. iOS and web use AsyncStorage. Other Android
+settings still use AsyncStorage. Exported backups keep the same format.
+
+An Android install reads each existing value from AsyncStorage until its first
+successful SQLite write. The SQLite copy takes precedence. Legacy cleanup runs
+after the commit and retries on a later write if needed. Explicit deletion
+removes the old copy before deleting the SQLite entry so reopening cannot
+resurrect stale data. If Android already rejects a legacy row as oversized,
+the app keeps the row and surfaces the existing load error. A previously
+exported backup can be restored from a test or fresh install. An older binary
+expects AsyncStorage, so export a backup before downgrading an Android build
+that has used SQLite.
 
 The three original `fitflow_*` keys are migrated on first load; original values
 are retained as backup. Legacy `done` fields become completion timestamps.
@@ -51,6 +67,17 @@ fonts, safe areas, 44-point workout controls and keyboard avoidance are retained
 - Native device smoke remains required before release: software keyboard,
   safe-area insets, haptics and background/force-close behavior on iOS/Android.
   Bundling and a phone-sized browser are not native device tests.
+- Android large-history acceptance covers upgrading with an existing workout,
+  restoring a 10,000-workout file, finishing a new workout and reopening the app.
+  Interrupt another restore and verify the journal returns the previous
+  history. The SQLite integration tests use a desktop SQLite file alongside
+  a simulated AsyncStorage cap. Android device acceptance remains pending.
+- The Android workout storage workflow runs the same large fixture on Android
+  API 35 in Expo Go on a GitHub-hosted runner. The three launches exercise
+  migration of a small legacy history, restore, rollback after an interrupted
+  restore, Finish, and verification after another process restart. The runner
+  uses a temporary test entry in place of the app UI. A standalone physical
+  build and the system document picker are covered by device acceptance.
 
 Timer timestamps recover when returning to the app; this iteration does not
 schedule operating-system notifications while the app is suspended.

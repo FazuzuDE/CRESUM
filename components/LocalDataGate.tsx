@@ -3,7 +3,7 @@ import { LocalizedText as Text } from '@/components/LayoutDirection';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { ActivityIndicator, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import AsyncStorage from '@react-native-async-storage/async-storage';
+import workoutStorage from '@/lib/workout-storage';
 import { recoverLocalRestore } from '@/lib/local-backup';
 import { spacing, typography } from '@/lib/theme';
 import { AppButton } from './AppButton';
@@ -53,7 +53,7 @@ export function LocalDataGate({
     if (running.current) return;
     running.current = true;
     try {
-      await recoverLocalRestore(AsyncStorage);
+      await recoverLocalRestore(workoutStorage);
       if (reloadAfterRecovery.current) {
         setGeneration((v) => v + 1);
         reloadAfterRecovery.current = false;
@@ -70,7 +70,7 @@ export function LocalDataGate({
   useEffect(() => {
     let mounted = true;
     running.current = true;
-    void recoverLocalRestore(AsyncStorage)
+    void recoverLocalRestore(workoutStorage)
       .then(
         () => {
           if (mounted) {
@@ -113,7 +113,7 @@ export function LocalDataGate({
         setProblem({ error: problem });
         setProfile(true);
         try {
-          await recoverLocalRestore(AsyncStorage);
+          await recoverLocalRestore(workoutStorage);
           if (reloadAfterRecovery.current) {
             setGeneration((v) => v + 1);
             reloadAfterRecovery.current = false;
