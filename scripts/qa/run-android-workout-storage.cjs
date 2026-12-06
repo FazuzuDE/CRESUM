@@ -5,7 +5,8 @@ const { setTimeout: delay } = require('node:timers/promises');
 const { promisify } = require('node:util');
 
 const execute = promisify(execFile);
-const adb = (...args) => execute('adb', args, { timeout: 30_000 });
+const adb = (...args) =>
+  execute('adb', args, { timeout: 30_000, maxBuffer: 8 * 1024 ** 2 });
 const expoPackage = 'host.exp.exponent';
 const phases = ['restore', 'recover', 'verify'];
 
@@ -25,15 +26,39 @@ async function waitForMetro(process) {
   throw Error('Metro did not start.');
 }
 
+async function launchExpoGo(phase) {
+  await adb('shell', 'am', 'force-stop', expoPackage);
+  await delay(1000);
+  const { stdout } = await adb(
+    'shell',
+    'am',
+    'start',
+    '-W',
+    '-a',
+    'android.intent.action.VIEW',
+    '-f',
+    '0x10008000',
+    '-d',
+    'exp://127.0.0.1:8081',
+    '-p',
+    expoPackage,
+  );
+  console.log(phase + ' launch:\n' + stdout.trim());
+  if (!/^Status: ok\s*$/m.test(stdout)) throw Error('Expo Go launch failed.');
+}
+
 async function run() {
   const packageText = await readFile('package.json', 'utf8');
   const manifest = JSON.parse(packageText);
   manifest.main = 'scripts/qa/android-workout-storage-probe.tsx';
   let phase;
+  let started;
   let report;
   let metro;
   const server = createServer(async (request, response) => {
     if (request.method === 'GET' && request.url === '/phase' && phase) {
+      if (!started) console.log(phase + ' JavaScript started.');
+      started = true;
       response.end(phase);
       return;
     }
@@ -47,8 +72,10 @@ async function run() {
         raw += chunk.toString();
         if (raw.length > 8192) throw Error('Oversized report.');
       }
-      report = JSON.parse(raw);
-      response.writeHead(204).end();
+      const received = JSON.parse(raw);
+      response.writeHead(204).end(() => {
+        report = received;
+      });
     } catch {
       response.writeHead(400).end();
     }
@@ -75,30 +102,30 @@ async function run() {
     await adb('reverse', 'tcp:8081', 'tcp:8081');
     await adb('reverse', 'tcp:8765', 'tcp:8765');
     for (const step of phases) {
-      await adb('shell', 'am', 'force-stop', expoPackage);
       phase = step;
+      started = false;
       report = undefined;
-      const { stdout } = await adb(
-        'shell',
-        'am',
-        'start',
-        '-W',
-        '-a',
-        'android.intent.action.VIEW',
-        '-d',
-        'exp://127.0.0.1:8081',
-        '-p',
-        expoPackage,
-      );
-      if (/\bError\b/.test(stdout)) throw Error(stdout);
-      for (let second = 0; !report && second < 180; second++) await delay(1000);
+      await launchExpoGo(step);
+      for (let second = 0; !report && second < 180; second++) {
+        if (second === 45 && !started) await launchExpoGo(step);
+        await delay(1000);
+      }
       if (report?.ok !== true)
         throw Error(step + ': ' + (report?.error ?? 'no result from Expo Go'));
       console.log(step + ': ' + JSON.stringify(report));
     }
   } catch (error) {
-    const logs = await adb('logcat', '-d', '-t', '200').catch(() => undefined);
-    if (logs) console.error(logs.stdout);
+    const logs = await adb('logcat', '-d').catch(() => undefined);
+    if (logs)
+      console.error(
+        logs.stdout
+          .split('\n')
+          .filter((line) =>
+            /host\.exp\.exponent|ReactNative|AndroidRuntime|expo/i.test(line),
+          )
+          .slice(-240)
+          .join('\n'),
+      );
     throw error;
   } finally {
     metro?.kill('SIGTERM');
