@@ -23,6 +23,8 @@ import * as Haptics from 'expo-haptics';
 import { AppPicker } from './AppPicker';
 import { AppButton } from './AppButton';
 import { SegmentedControl } from './SegmentedControl';
+import { QuickSetEditor } from './QuickSetEditor';
+import type { QuickSetChange } from '@/lib/quick-set-entry';
 import { PlateCalculator } from './PlateCalculator';
 import { useWeightUnits } from './WeightUnitsProvider';
 import type { PlateSetup } from '@/lib/plate-calculator';
@@ -63,6 +65,8 @@ export function SetEntrySheet({
   onSave,
   incomplete = [],
   onApply,
+  quickExerciseName,
+  onQuickApply,
   plateSetup,
   onPlateSetup,
 }: {
@@ -79,6 +83,8 @@ export function SetEntrySheet({
   ) => void;
   incomplete?: readonly { id: string; index: number }[];
   onApply?: (ids: readonly string[], values: SetValues) => void;
+  quickExerciseName?: string;
+  onQuickApply?: (changes: QuickSetChange[]) => void;
   plateSetup?: PlateSetup;
   onPlateSetup?: (setup: PlateSetup) => void;
 }) {
@@ -106,6 +112,7 @@ export function SetEntrySheet({
   const [failure, setFailure] = useState(set.performedToFailure === true);
   const [mode, setMode] = useState<'wheel' | 'keypad'>('wheel');
   const [calculatorOpen, setCalculatorOpen] = useState(false);
+  const [quickTargets, setQuickTargets] = useState<typeof incomplete>();
   const [confirmation, setConfirmation] = useState<{
     sets: typeof incomplete;
     values: SetValues;
@@ -278,11 +285,17 @@ export function SetEntrySheet({
     Keyboard.dismiss();
     setCalculatorOpen(false);
   };
-  const closePage = calculatorOpen
-    ? closeCalculator
-    : confirmation
-      ? () => setConfirmation(undefined)
-      : onCancel;
+  const closeQuick = () => {
+    Keyboard.dismiss();
+    setQuickTargets(undefined);
+  };
+  const closePage = quickTargets
+    ? closeQuick
+    : calculatorOpen
+      ? closeCalculator
+      : confirmation
+        ? () => setConfirmation(undefined)
+        : onCancel;
   return (
     <Modal
       visible
@@ -308,6 +321,14 @@ export function SetEntrySheet({
               onPlateSetup?.(setup);
               closeCalculator();
             }}
+          />
+        ) : quickTargets && quickExerciseName && onQuickApply ? (
+          <QuickSetEditor
+            exercise={{ libraryId, name: quickExerciseName }}
+            targets={quickTargets}
+            busy={busy}
+            onApply={onQuickApply}
+            close={closeQuick}
           />
         ) : confirmation ? (
           <ScrollView contentContainerStyle={s.confirmation}>
@@ -654,6 +675,26 @@ export function SetEntrySheet({
                 </Text>
               ) : null}
             </ScrollView>
+            {onQuickApply &&
+            quickExerciseName &&
+            repetitions &&
+            !bilateral &&
+            !extended &&
+            incomplete.some(({ id }) => id === set.id) ? (
+              <AppButton
+                title={t('quick.title')}
+                secondary
+                disabled={locked}
+                onPress={() => {
+                  Keyboard.dismiss();
+                  setQuickTargets(
+                    incomplete.slice(
+                      incomplete.findIndex(({ id }) => id === set.id),
+                    ),
+                  );
+                }}
+              />
+            ) : null}
             {onApply && incomplete.length > 1 && !extended ? (
               <AppButton
                 title={t('entry.applyIncomplete')}

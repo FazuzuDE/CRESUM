@@ -1,4 +1,8 @@
 export default {
+  'quick.title': 'Hurtig tekstindtastning',
+  'quick.hint': 'Indtast vægt, enhed og gentagelser. Eksempel {{example}}',
+  'quick.error':
+    'Kontrollér øvelse, vægt, enhed og gentagelser. Brug kun resterende sæt.',
   'editor.restSeconds': 'Pause i dette program (sekunder)',
   'error.editorEmpty': 'Vælg mindst én øvelse.',
   'error.editorUnavailable':

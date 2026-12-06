@@ -1,4 +1,8 @@
 export default {
+  'quick.title': 'فوری متنی اندراج',
+  'quick.hint': 'وزن، اکائی اور تکرار درج کریں۔ مثال {{example}}',
+  'quick.error':
+    'ورزش، وزن، اکائی اور تکرار دیکھیں۔ صرف باقی سیٹس استعمال کریں۔',
   'editor.restSeconds': 'اس پلان میں آرام کا دورانیہ (سیکنڈ)',
   'error.editorEmpty': 'کم از کم ایک ورزش منتخب کریں۔',
   'error.editorUnavailable':

@@ -1,4 +1,8 @@
 export default {
+  'quick.title': 'Szybkie wpisywanie tekstem',
+  'quick.hint': 'Podaj ciężar, jednostkę i powtórzenia. Przykład {{example}}',
+  'quick.error':
+    'Sprawdź ćwiczenie, ciężar, jednostkę i powtórzenia. Użyj tylko pozostałych serii.',
   'editor.restSeconds': 'Przerwa w tym planie (sekundy)',
   'error.editorEmpty': 'Wybierz co najmniej jedno ćwiczenie.',
   'error.editorUnavailable':

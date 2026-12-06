@@ -1,4 +1,8 @@
 export default {
+  'quick.title': 'Быстрый ввод строкой',
+  'quick.hint': 'Введите вес, единицу и повторы. Пример {{example}}',
+  'quick.error':
+    'Проверьте упражнение, вес, единицу и повторы. Используйте только оставшиеся подходы.',
   'editor.restSeconds': 'Отдых в этой программе (сек.)',
   'error.editorEmpty': 'Выберите хотя бы одно упражнение.',
   'error.editorUnavailable':

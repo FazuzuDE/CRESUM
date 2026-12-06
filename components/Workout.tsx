@@ -57,6 +57,7 @@ import type {
 import { useWeightUnits } from './WeightUnitsProvider';
 import type { WeightUnit } from '@/lib/weight-units';
 import type { PlateSetup } from '@/lib/plate-calculator';
+import { applyQuickSets } from '@/lib/quick-set-entry';
 import { SetEntrySheet } from './SetEntrySheet';
 import {
   applySetEntry,
@@ -1499,6 +1500,20 @@ export function Workout({
                   },
                 ],
           )}
+          quickExerciseName={workoutExerciseLabel(locale, editedExercise)}
+          onQuickApply={(changes) => {
+            if (busy || pendingSet) return;
+            update((current) =>
+              applyQuickSets(
+                current,
+                editing.sessionId,
+                editing.exerciseId,
+                changes,
+              ),
+            );
+            setEditing(null);
+            setInputError(null);
+          }}
           onApply={(ids, values) => {
             if (busy) return;
             update((current) =>
