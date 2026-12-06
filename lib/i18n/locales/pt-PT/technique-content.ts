@@ -993,6 +993,15 @@ export default {
     'Mantém a zona lombar, a bacia e os pés no chão. Relaxa o pescoço.',
   'guide.bodyweight-floor-crunch.mistakes.0':
     'Não puxes a cabeça com as mãos nem te levantes até à posição sentada.',
+  'guide.bent-over-resistance-band-row.scope': 'Remada inclinada com elástico',
+  'guide.bent-over-resistance-band-row.setup.0':
+    'Coloca os dois pés sobre um elástico comprido em laço. Flete ligeiramente os joelhos, leva a anca para trás e deixa os braços pender com o elástico ligeiramente tenso.',
+  'guide.bent-over-resistance-band-row.movement.0':
+    'Leva os cotovelos para trás e puxa as mãos na direção da cintura. Volta a estender lentamente os braços.',
+  'guide.bent-over-resistance-band-row.checks.0':
+    'Verifica se o elástico tem rasgões, prende-o sob o meio das plantas dos pés e mantém o tronco imóvel.',
+  'guide.bent-over-resistance-band-row.mistakes.0':
+    'Não puxes aos solavancos, não encolhas os ombros e não te endireites durante a puxada.',
   'guide.bodyweight-reverse-lunge.scope': 'Afundo atrás sem peso',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Fica de pé com os pés à largura das ancas e os braços ao lado do corpo.',

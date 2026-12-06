@@ -5298,5 +5298,77 @@
     "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'ace-floor-crunch'/ObjectLiteralExpression",
     "kind": "bibliography",
     "reason": "Original reference title or publisher."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 202,
+    "text": "Bent-Over Resistance Band Row",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1329,
+    "text": "Bent-Over Resistance Band Row",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'bent-over-resistance-band-row'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1329,
+    "text": "Stand on a long loop band with both feet. Soften your knees, hinge at your hips and let your arms hang with light tension.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'bent-over-resistance-band-row'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1329,
+    "text": "Drive your elbows back to bring your hands to your waist. Slowly straighten your arms again.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'bent-over-resistance-band-row'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1329,
+    "text": "Check the band for tears, pin it under the middle of both soles and keep your torso still.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'bent-over-resistance-band-row'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1329,
+    "text": "Do not yank the band, shrug your shoulders or stand up as you pull.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'bent-over-resistance-band-row'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1329,
+    "text": "st-georges-band-row",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'bent-over-resistance-band-row'",
+    "kind": "internal",
+    "reason": "Stable exercise, equipment, artwork or source identifier."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 583,
+    "text": "St George’s University Hospitals NHS Foundation Trust",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'st-georges-band-row'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original reference title or publisher."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 584,
+    "text": "Back Class: Patient Exercise Booklet (Row)",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'st-georges-band-row'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original reference title or publisher."
   }
 ]

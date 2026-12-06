@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bent-over-resistance-band-row': [
+      'foroverbøjet row med træningselastik',
+      'roning med elastik under fødderne',
+    ],
     'bodyweight-floor-crunch': ['mavebøjning på gulvet', 'crunches uden vægt'],
     'chest-supported-t-bar-row': [
       'bryststøttet T-bar row',

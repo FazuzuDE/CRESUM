@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bent-over-resistance-band-row': [
+      'rematore con elastico sotto i piedi',
+      'rematore piegato con banda elastica',
+    ],
     'bodyweight-floor-crunch': [
       'crunch a terra',
       'crunch senza pesi',

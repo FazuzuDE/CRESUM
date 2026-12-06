@@ -114,6 +114,7 @@ export default {
   'catalog.exercise.bodyweight-inverted-row': 'உடல் எடை இன்வெர்டெட் ரோ',
   'catalog.exercise.chest-supported-t-bar-row': 'மார்பு ஆதரவுடன் டி-பார் ரோ',
   'catalog.exercise.bodyweight-floor-crunch': 'தரையில் அப்டாமினல் கிரஞ்ச்',
+  'catalog.exercise.bent-over-resistance-band-row': 'ரெசிஸ்டன்ஸ் பேண்ட் பென்ட்-ஓவர் ரோ',
   'catalog.exercise.bodyweight-reverse-lunge': 'உடல் எடையுடன் ரிவர்ஸ் லஞ்ச்',
   'catalog.exercise.dumbbell-reverse-lunge': 'டம்பெல் ரிவர்ஸ் லஞ்ச்',
   'catalog.exercise.bulgarian-split-squat': 'பல்கேரியன் ஸ்பிளிட் ஸ்குவாட்',

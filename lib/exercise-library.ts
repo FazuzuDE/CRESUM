@@ -198,6 +198,15 @@ export const exerciseLibrary = [
     movementPattern: 'horizontal-pull',
   }),
   exercise({
+    id: 'bent-over-resistance-band-row',
+    name: 'Bent-Over Resistance Band Row',
+    measurement: 'repetitions',
+    primaryMuscles: ['upper-back', 'lats'],
+    secondaryMuscles: ['rear-delts', 'biceps', 'lower-back'],
+    equipment: ['resistance-band'],
+    movementPattern: 'horizontal-pull',
+  }),
+  exercise({
     id: 'barbell-bent-over-row',
     name: 'Barbell Bent-Over Row',
     primaryMuscles: ['upper-back', 'lats'],

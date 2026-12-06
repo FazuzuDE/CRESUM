@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bent-over-resistance-band-row': [
+      'tirage buste penché avec élastique',
+      'rowing avec bande de résistance sous les pieds',
+    ],
     'bodyweight-floor-crunch': [
       'crunchs au sol',
       'crunch abdominal au sol',

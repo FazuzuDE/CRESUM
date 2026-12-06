@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search-only aliases. They never change exercise identities or stored names.
   exercise: {
+    'bent-over-resistance-band-row': [
+      'बैंड के साथ बेंट ओवर रो',
+      'पैरों के नीचे बैंड रखकर रो',
+    ],
     'bodyweight-floor-crunch': ['फर्श पर क्रंचेज़', 'बिना वजन क्रंच', 'बॉडीवेट क्रंच'],
     'chest-supported-t-bar-row': [
       'छाती के सहारे टी बार रो',

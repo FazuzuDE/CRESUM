@@ -130,6 +130,8 @@ export default {
     'Австралийские подтягивания прямым хватом',
   'catalog.exercise.chest-supported-t-bar-row': 'Тяга Т-грифа с упором грудью',
   'catalog.exercise.bodyweight-floor-crunch': 'Скручивания лёжа на полу',
+  'catalog.exercise.bent-over-resistance-band-row':
+    'Тяга резинки к поясу в наклоне',
   'catalog.exercise.bodyweight-reverse-lunge': 'Выпады назад без веса',
   'catalog.exercise.dumbbell-reverse-lunge': 'Обратные выпады с гантелями',
   'catalog.exercise.bulgarian-split-squat': 'Болгарские сплит-приседания',

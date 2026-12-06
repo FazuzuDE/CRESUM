@@ -112,6 +112,7 @@ export default {
   'catalog.exercise.bodyweight-inverted-row': 'बॉडीवेट इन्व्हर्टेड रो',
   'catalog.exercise.chest-supported-t-bar-row': 'छातीला आधार देऊन टी-बार रो',
   'catalog.exercise.bodyweight-floor-crunch': 'जमिनीवर ॲब क्रंच',
+  'catalog.exercise.bent-over-resistance-band-row': 'रेझिस्टन्स बँड बेंट-ओव्हर रो',
   'catalog.exercise.bodyweight-reverse-lunge': 'बॉडीवेट रिव्हर्स लंज',
   'catalog.exercise.dumbbell-reverse-lunge': 'डंबेल रिव्हर्स लंज',
   'catalog.exercise.bulgarian-split-squat': 'बल्गेरियन स्प्लिट स्क्वॅट',

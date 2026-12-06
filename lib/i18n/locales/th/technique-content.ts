@@ -797,6 +797,15 @@ export default {
     'ให้หลังส่วนล่าง เชิงกราน และเท้าอยู่บนพื้นตลอด ผ่อนคลายคอ',
   'guide.bodyweight-floor-crunch.mistakes.0':
     'อย่าใช้มือดึงศีรษะหรือยกลำตัวขึ้นจนเป็นท่านั่ง',
+  'guide.bent-over-resistance-band-row.scope': 'เบนต์โอเวอร์โรว์ด้วยยางยืด',
+  'guide.bent-over-resistance-band-row.setup.0':
+    'ยืนเหยียบยางยืดแบบห่วงยาวด้วยเท้าทั้งสองข้าง งอเข่าเล็กน้อย ดันสะโพกไปด้านหลัง แล้วปล่อยแขนลงให้ยางตึงเล็กน้อย',
+  'guide.bent-over-resistance-band-row.movement.0':
+    'ดึงศอกไปด้านหลังให้มือเข้าหาเอว จากนั้นค่อย ๆ เหยียดแขนกลับลงไป',
+  'guide.bent-over-resistance-band-row.checks.0':
+    'ตรวจว่ายางไม่ฉีก ใช้กลางฝ่าเท้าทั้งสองข้างเหยียบยางให้มั่น และให้ลำตัวอยู่นิ่ง',
+  'guide.bent-over-resistance-band-row.mistakes.0':
+    'อย่ากระชากยาง ยักไหล่ หรือยืดตัวตรงขณะดึง',
   'guide.bodyweight-reverse-lunge.scope': 'รีเวิร์สลันจ์ด้วยน้ำหนักตัว',
   'guide.bodyweight-reverse-lunge.setup.0':
     'ยืนให้เท้าห่างกันเท่าความกว้างสะโพกและปล่อยแขนข้างลำตัว',

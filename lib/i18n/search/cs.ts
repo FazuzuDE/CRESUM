@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bent-over-resistance-band-row': [
+      'veslování s gumou v předklonu',
+      'přítahy expandéru v předklonu',
+    ],
     'bodyweight-floor-crunch': [
       'zkracovačka na podlaze',
       'zkracovačky bez závaží',

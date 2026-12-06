@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bent-over-resistance-band-row': [
+      'remada com elástico em pé inclinado',
+      'remada curvada com faixa elástica',
+    ],
     'bodyweight-floor-crunch': [
       'abdominais curtos no chão',
       'crunch no chão',

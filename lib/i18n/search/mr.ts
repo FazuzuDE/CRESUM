@@ -3,6 +3,7 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'bent-over-resistance-band-row': ['बँडसह बेंट ओव्हर रो', 'पायाखाली बँड ठेवून रो'],
     'bodyweight-floor-crunch': ['जमिनीवर क्रंच', 'वजनाशिवाय क्रंच'],
     'chest-supported-t-bar-row': [
       'चेस्ट सपोर्टेड टी बार रो',

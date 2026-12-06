@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bent-over-resistance-band-row': [
+      'тяга еспандера в нахилі',
+      'тяга резинки до поясу',
+      'тяга гумки в нахилі',
+    ],
     'bodyweight-floor-crunch': [
       'скручування на підлозі',
       'скручування без ваги',

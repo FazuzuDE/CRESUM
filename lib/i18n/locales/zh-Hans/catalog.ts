@@ -104,6 +104,7 @@ export default {
   'catalog.exercise.bodyweight-inverted-row': '自重反向划船',
   'catalog.exercise.chest-supported-t-bar-row': '胸托T杠划船',
   'catalog.exercise.bodyweight-floor-crunch': '地面自重卷腹',
+  'catalog.exercise.bent-over-resistance-band-row': '弹力带俯身划船',
   'catalog.exercise.bodyweight-reverse-lunge': '自重反向弓步',
   'catalog.exercise.dumbbell-reverse-lunge': '哑铃后撤箭步蹲',
   'catalog.exercise.bulgarian-split-squat': '保加利亚分腿蹲',

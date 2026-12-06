@@ -1283,6 +1283,21 @@ export default flattenTechniqueText({
       'Ne tirez pas sur la tête et ne remontez pas jusqu’à la position assise.',
     ],
   },
+  'bent-over-resistance-band-row': {
+    scope: 'Rowing penché avec élastique',
+    setup: [
+      'Placez les deux pieds sur un long élastique en boucle. Fléchissez légèrement les genoux, poussez les hanches en arrière et laissez pendre les bras avec une légère tension.',
+    ],
+    movement: [
+      'Ramenez les coudes en arrière pour tirer les mains vers la taille. Tendez de nouveau les bras lentement.',
+    ],
+    checks: [
+      'Vérifiez que l’élastique n’est pas déchiré, coincez-le sous le milieu des deux pieds et gardez le buste fixe.',
+    ],
+    mistakes: [
+      'Ne tirez pas par à-coups, ne haussez pas les épaules et ne vous redressez pas pendant le tirage.',
+    ],
+  },
   'bodyweight-reverse-lunge': {
     scope: 'Fente arrière au poids du corps',
     setup: [

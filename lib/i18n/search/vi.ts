@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'bent-over-resistance-band-row': [
+      'kéo dây về eo khi cúi người',
+      'bent-over row với dây kháng lực',
+    ],
     'bodyweight-floor-crunch': ['gập bụng không tạ', 'crunch trên sàn'],
     'chest-supported-t-bar-row': [
       'kéo máy T-bar có đệm ngực',

@@ -127,6 +127,8 @@ export default {
     'Omgekeerd roeien met lichaamsgewicht',
   'catalog.exercise.chest-supported-t-bar-row': 'T-bar row met borststeun',
   'catalog.exercise.bodyweight-floor-crunch': 'Crunch op de vloer',
+  'catalog.exercise.bent-over-resistance-band-row':
+    'Voorovergebogen roeien met weerstandsband',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Achterwaartse uitvalspas zonder gewicht',
   'catalog.exercise.dumbbell-reverse-lunge':

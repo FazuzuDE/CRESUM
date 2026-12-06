@@ -110,6 +110,8 @@ export default {
   'catalog.exercise.bodyweight-inverted-row': 'বডিওয়েট ইনভার্টেড রো',
   'catalog.exercise.chest-supported-t-bar-row': 'বুকের সাপোর্টসহ টি-বার রো',
   'catalog.exercise.bodyweight-floor-crunch': 'মেঝেতে অ্যাব ক্রাঞ্চ',
+  'catalog.exercise.bent-over-resistance-band-row':
+    'রেজিস্ট্যান্স ব্যান্ড বেন্ট-ওভার রো',
   'catalog.exercise.bodyweight-reverse-lunge': 'বডিওয়েট রিভার্স লাঞ্জ',
   'catalog.exercise.dumbbell-reverse-lunge': 'ডাম্বেল রিভার্স লাঞ্জ',
   'catalog.exercise.bulgarian-split-squat': 'বুলগেরিয়ান স্প্লিট স্কোয়াট',

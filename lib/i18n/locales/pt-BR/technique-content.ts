@@ -961,6 +961,15 @@ export default {
     'Mantenha a lombar, a pelve e os pés no chão e relaxe o pescoço.',
   'guide.bodyweight-floor-crunch.mistakes.0':
     'Não puxe a cabeça com as mãos nem suba até ficar sentado.',
+  'guide.bent-over-resistance-band-row.scope': 'Remada curvada com elástico',
+  'guide.bent-over-resistance-band-row.setup.0':
+    'Pise com os dois pés em um elástico longo em forma de alça. Flexione um pouco os joelhos, leve o quadril para trás e deixe os braços pendentes com leve tensão.',
+  'guide.bent-over-resistance-band-row.movement.0':
+    'Leve os cotovelos para trás e puxe as mãos em direção à cintura. Depois estenda os braços devagar.',
+  'guide.bent-over-resistance-band-row.checks.0':
+    'Verifique se o elástico não está rasgado, prenda-o sob o meio das duas plantas dos pés e mantenha o tronco parado.',
+  'guide.bent-over-resistance-band-row.mistakes.0':
+    'Não dê trancos, não encolha os ombros e não endireite o tronco ao puxar.',
   'guide.bodyweight-reverse-lunge.scope': 'Afundo reverso sem peso',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Fique em pé com os pés na largura do quadril e os braços ao lado do corpo.',

@@ -20,6 +20,7 @@ export default {
   "catalog.exercise.push-up": "Push-Up",
   "catalog.exercise.bodyweight-inverted-row": "Bodyweight Inverted Row",
   "catalog.exercise.chest-supported-t-bar-row": "Chest-Supported T-Bar Row",
+  "catalog.exercise.bent-over-resistance-band-row": "Bent-Over Resistance Band Row",
   "catalog.exercise.barbell-bent-over-row": "Barbell Bent-Over Row",
   "catalog.exercise.cable-rope-face-pull": "Cable Rope Face Pull",
   "catalog.exercise.seated-cable-row": "Seated Cable Row",

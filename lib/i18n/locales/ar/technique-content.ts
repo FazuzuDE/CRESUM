@@ -862,6 +862,15 @@ export default {
     'أبقِ أسفل الظهر والحوض والقدمين على الأرض، وأرخِ رقبتك.',
   'guide.bodyweight-floor-crunch.mistakes.0':
     'لا تسحب رأسك بيديك ولا ترتفع حتى وضع الجلوس.',
+  'guide.bent-over-resistance-band-row.scope': 'تجديف منحني بشريط المقاومة',
+  'guide.bent-over-resistance-band-row.setup.0':
+    'قف بكلتا قدميك على شريط مقاومة حلقي طويل. اثنِ ركبتيك قليلًا، وادفع وركيك إلى الخلف واترك ذراعيك تتدليان مع شدّ خفيف في الشريط.',
+  'guide.bent-over-resistance-band-row.movement.0':
+    'حرّك مرفقيك إلى الخلف واسحب يديك نحو خصرك. ثم مدّ ذراعيك ببطء.',
+  'guide.bent-over-resistance-band-row.checks.0':
+    'تأكد من خلو الشريط من التمزقات وثبّته تحت منتصف باطن كل قدم وأبقِ جذعك ثابتًا.',
+  'guide.bent-over-resistance-band-row.mistakes.0':
+    'لا تشدّ الشريط فجأة، ولا ترفع كتفيك أو تنتصب أثناء السحب.',
   'guide.bodyweight-reverse-lunge.scope': 'اندفاع خلفي بوزن الجسم',
   'guide.bodyweight-reverse-lunge.setup.0':
     'قف والقدمان بعرض الوركين والذراعان إلى جانبي الجسم.',

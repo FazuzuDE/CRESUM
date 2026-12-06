@@ -118,6 +118,8 @@ export default {
   'catalog.exercise.bodyweight-inverted-row': 'Kehonpainosoutu tangon alla',
   'catalog.exercise.chest-supported-t-bar-row': 'T-tankosoutu rintatuella',
   'catalog.exercise.bodyweight-floor-crunch': 'Vatsarutistus lattialla',
+  'catalog.exercise.bent-over-resistance-band-row':
+    'Kulmasoutu vastuskuminauhalla',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Askelkyykky taakse ilman painoja',
   'catalog.exercise.dumbbell-reverse-lunge': 'Taakseaskelkyykky käsipainoilla',

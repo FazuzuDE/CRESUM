@@ -117,6 +117,8 @@ export default {
   'catalog.exercise.chest-supported-t-bar-row':
     'T-bar row dengan penyangga dada',
   'catalog.exercise.bodyweight-floor-crunch': 'Crunch perut di lantai',
+  'catalog.exercise.bent-over-resistance-band-row':
+    'Bent-over row dengan resistance band',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Reverse lunge dengan berat badan',
   'catalog.exercise.dumbbell-reverse-lunge': 'Lunge Mundur dengan Dumbel',

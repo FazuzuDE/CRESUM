@@ -114,6 +114,8 @@ export default {
   'catalog.exercise.bodyweight-inverted-row': 'Omvendt roing med kroppsvekt',
   'catalog.exercise.chest-supported-t-bar-row': 'T-stangroing med bryststøtte',
   'catalog.exercise.bodyweight-floor-crunch': 'Crunch på gulvet',
+  'catalog.exercise.bent-over-resistance-band-row':
+    'Fremoverbøyd roing med strikk',
   'catalog.exercise.bodyweight-reverse-lunge': 'Bakoverutfall uten vekter',
   'catalog.exercise.dumbbell-reverse-lunge': 'Utfall bakover med manualer',
   'catalog.exercise.bulgarian-split-squat': 'Bulgarsk splittknebøy',

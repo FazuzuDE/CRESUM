@@ -116,6 +116,7 @@ export default {
   'catalog.exercise.bodyweight-inverted-row': 'جسمانی وزن سے انورٹڈ رو',
   'catalog.exercise.chest-supported-t-bar-row': 'سینے کے سہارے ٹی بار رو',
   'catalog.exercise.bodyweight-floor-crunch': 'فرش پر ایب کرنچ',
+  'catalog.exercise.bent-over-resistance-band-row': 'ریزسٹنس بینڈ سے جھک کر رو',
   'catalog.exercise.bodyweight-reverse-lunge': 'جسمانی وزن سے ریورس لنج',
   'catalog.exercise.dumbbell-reverse-lunge': 'ڈمبل کے ساتھ پیچھے کا لنج',
   'catalog.exercise.bulgarian-split-squat': 'بلغارین اسپلٹ اسکواٹ',

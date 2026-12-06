@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bent-over-resistance-band-row': [
+      'remo con banda en inclinación',
+      'remos inclinados con banda',
+      'remo pisando la banda',
+    ],
     'bodyweight-floor-crunch': [
       'crunches en el suelo',
       'encogimientos abdominales en el suelo',

@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bent-over-resistance-band-row': [
+      'பேண்டுடன் குனிந்து ரோ',
+      'காலடியில் பேண்ட் வைத்து ரோ',
+    ],
     'bodyweight-floor-crunch': ['தரையில் கிரஞ்ச்', 'எடை இல்லாத கிரஞ்ச்'],
     'chest-supported-t-bar-row': [
       'செஸ்ட் சப்போர்டெட் டி பார் ரோ',

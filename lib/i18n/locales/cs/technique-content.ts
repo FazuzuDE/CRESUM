@@ -955,6 +955,16 @@ export default {
     'Bedra, pánev a chodidla nechte na zemi a krk uvolněný.',
   'guide.bodyweight-floor-crunch.mistakes.0':
     'Netahejte rukama za hlavu a nezvedejte se až do sedu.',
+  'guide.bent-over-resistance-band-row.scope':
+    'Přítahy odporové gumy v předklonu',
+  'guide.bent-over-resistance-band-row.setup.0':
+    'Stoupněte oběma chodidly na dlouhou odporovou smyčku. Lehce pokrčte kolena, posuňte boky dozadu a nechte paže viset s mírným napětím gumy.',
+  'guide.bent-over-resistance-band-row.movement.0':
+    'Veďte lokty dozadu a přitáhněte ruce k pasu. Potom pomalu narovnejte paže.',
+  'guide.bent-over-resistance-band-row.checks.0':
+    'Zkontrolujte, že guma není natržená, přidržte ji pod středem obou chodidel a nehýbejte trupem.',
+  'guide.bent-over-resistance-band-row.mistakes.0':
+    'Netrhejte gumou, nezvedejte ramena a při přítahu se nenarovnávejte.',
   'guide.bodyweight-reverse-lunge.scope': 'Výpad vzad bez závaží',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Postav se s chodidly na šířku boků a pažemi podél těla.',

@@ -958,6 +958,15 @@ export default {
     'کمر کا نچلا حصہ، پیڑو اور پاؤں فرش پر رکھیں۔ گردن ڈھیلی رکھیں۔',
   'guide.bodyweight-floor-crunch.mistakes.0':
     'ہاتھوں سے سر نہ کھینچیں اور اٹھ کر مکمل طور پر نہ بیٹھیں۔',
+  'guide.bent-over-resistance-band-row.scope': 'ریزسٹنس بینڈ سے جھک کر رو',
+  'guide.bent-over-resistance-band-row.setup.0':
+    'دونوں پاؤں لمبے حلقہ نما بینڈ پر رکھیں۔ گھٹنے ذرا موڑیں، کولہے پیچھے لے جائیں اور بازو نیچے لٹکائیں تاکہ بینڈ میں ہلکا تناؤ رہے۔',
+  'guide.bent-over-resistance-band-row.movement.0':
+    'کہنیاں پیچھے لے جاتے ہوئے ہاتھ کمر کی طرف کھینچیں۔ پھر بازو آہستہ سے سیدھے کریں۔',
+  'guide.bent-over-resistance-band-row.checks.0':
+    'دیکھیں کہ بینڈ کہیں پھٹا نہ ہو۔ اسے دونوں تلوؤں کے درمیانی حصے کے نیچے دبائیں اور دھڑ کو ساکن رکھیں۔',
+  'guide.bent-over-resistance-band-row.mistakes.0':
+    'بینڈ کو جھٹکا نہ دیں، کندھے نہ اچکائیں اور کھینچتے وقت سیدھے کھڑے نہ ہوں۔',
   'guide.bodyweight-reverse-lunge.scope': 'جسمانی وزن سے ریورس لنج',
   'guide.bodyweight-reverse-lunge.setup.0':
     'پاؤں کولہوں کی چوڑائی پر رکھ کر کھڑے ہوں اور بازو پہلوؤں میں رکھیں۔',

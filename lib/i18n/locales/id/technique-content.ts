@@ -979,6 +979,16 @@ export default {
     'Jaga punggung bawah, panggul, dan kaki tetap di lantai. Rilekskan leher.',
   'guide.bodyweight-floor-crunch.mistakes.0':
     'Jangan menarik kepala dengan tangan atau bangkit hingga duduk.',
+  'guide.bent-over-resistance-band-row.scope':
+    'Bent-over row dengan resistance band',
+  'guide.bent-over-resistance-band-row.setup.0':
+    'Injak karet resistansi berbentuk lingkaran yang panjang dengan kedua kaki. Tekuk sedikit lutut, dorong pinggul ke belakang, dan biarkan lengan menggantung dengan sedikit tegangan pada karet.',
+  'guide.bent-over-resistance-band-row.movement.0':
+    'Arahkan siku ke belakang dan tarik tangan ke pinggang. Setelah itu, luruskan lengan perlahan.',
+  'guide.bent-over-resistance-band-row.checks.0':
+    'Periksa apakah karet sobek, jepit di bawah bagian tengah kedua telapak kaki, dan jaga badan tetap diam.',
+  'guide.bent-over-resistance-band-row.mistakes.0':
+    'Jangan menyentak karet, mengangkat bahu, atau menegakkan badan saat menarik.',
   'guide.bodyweight-reverse-lunge.scope': 'Reverse lunge dengan berat badan',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Berdiri dengan kaki selebar pinggul dan lengan di sisi tubuh.',

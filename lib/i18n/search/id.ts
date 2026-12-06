@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'bent-over-resistance-band-row': [
+      'row membungkuk dengan karet resistansi',
+      'row dengan band di bawah kedua kaki',
+    ],
     'bodyweight-floor-crunch': ['crunch lantai', 'crunch tanpa beban'],
     'chest-supported-t-bar-row': [
       'T bar row dengan sandaran dada',

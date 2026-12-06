@@ -978,6 +978,15 @@ export default {
     'Håll ländrygg, bäcken och fötter mot golvet och slappna av i nacken.',
   'guide.bodyweight-floor-crunch.mistakes.0':
     'Dra inte i huvudet och res dig inte hela vägen till sittande.',
+  'guide.bent-over-resistance-band-row.scope': 'Framåtlutad rodd med gummiband',
+  'guide.bent-over-resistance-band-row.setup.0':
+    'Stå med båda fötterna på ett långt ögleband. Böj knäna något, skjut höfterna bakåt och låt armarna hänga med lätt spänning i bandet.',
+  'guide.bent-over-resistance-band-row.movement.0':
+    'För armbågarna bakåt och dra händerna mot midjan. Sträck sedan armarna långsamt igen.',
+  'guide.bent-over-resistance-band-row.checks.0':
+    'Kontrollera att bandet inte har revor, håll fast det under mitten av båda fotsulorna och håll överkroppen stilla.',
+  'guide.bent-over-resistance-band-row.mistakes.0':
+    'Ryck inte i bandet, dra inte upp axlarna och räta inte upp kroppen under draget.',
   'guide.bodyweight-reverse-lunge.scope': 'Bakåtutfall utan vikt',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stå med fötterna höftbrett isär och armarna längs sidorna.',

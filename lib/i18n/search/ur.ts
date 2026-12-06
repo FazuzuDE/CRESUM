@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bent-over-resistance-band-row': [
+      'بینٹ اوور بینڈ رو',
+      'پاؤں کے نیچے بینڈ رکھ کر رو',
+    ],
     'bodyweight-floor-crunch': ['فرش پر کرنچ', 'بغیر وزن کرنچ'],
     'chest-supported-t-bar-row': [
       'چیسٹ سپورٹڈ ٹی بار رو',

@@ -942,3 +942,18 @@ it('finds bodyweight floor crunches by localized labels and aliases', () => {
   expect(ids('cable crunch', 'en')[0]).toBe('cable-crunch');
   expect(ids('seated machine crunch', 'en')[0]).toBe('seated-abdominal-crunch');
 });
+
+it('finds bent-over resistance band rows by localized labels and aliases', () => {
+  for (const locale of Object.keys(localeRegistry) as AppLocale[]) {
+    const title =
+      catalogs[locale]['catalog.exercise.bent-over-resistance-band-row'];
+    for (const query of [
+      title,
+      ...searchAliases[locale].exercise['bent-over-resistance-band-row'],
+    ]) {
+      expect(ids(query, locale)[0]).toBe('bent-over-resistance-band-row');
+    }
+  }
+  expect(ids('barbell bent-over row', 'en')[0]).toBe('barbell-bent-over-row');
+  expect(ids('seated cable row', 'en')[0]).toBe('seated-cable-row');
+});

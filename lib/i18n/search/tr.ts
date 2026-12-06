@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bent-over-resistance-band-row': [
+      'eğilerek lastikle sırt çekiş',
+      'direnç bandıyla bent over row',
+    ],
     'bodyweight-floor-crunch': [
       'yerde abdominal crunch',
       'ağırlıksız crunch',

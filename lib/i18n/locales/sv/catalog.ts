@@ -113,6 +113,8 @@ export default {
   'catalog.exercise.bodyweight-inverted-row': 'Omvänd rodd med kroppsvikt',
   'catalog.exercise.chest-supported-t-bar-row': 'T-stångsrodd med bröststöd',
   'catalog.exercise.bodyweight-floor-crunch': 'Crunch på golvet',
+  'catalog.exercise.bent-over-resistance-band-row':
+    'Framåtlutad rodd med gummiband',
   'catalog.exercise.bodyweight-reverse-lunge': 'Bakåtutfall utan vikt',
   'catalog.exercise.dumbbell-reverse-lunge': 'Bakåtutfall med hantlar',
   'catalog.exercise.bulgarian-split-squat': 'Bulgariska utfall med hantlar',

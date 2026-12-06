@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bent-over-resistance-band-row': [
+      'బ్యాండ్‌తో ముందుకు వంగి రో',
+      'కాళ్ల కింద బ్యాండ్‌తో రో',
+    ],
     'bodyweight-floor-crunch': ['నేలపై క్రంచెస్', 'బరువు లేకుండా క్రంచ్'],
     'chest-supported-t-bar-row': ['చెస్ట్ సపోర్టెడ్ టీ బార్ రో', 'ఛాతీ సపోర్ట్ టీ బార్ రో'],
     'bodyweight-inverted-row': [
