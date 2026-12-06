@@ -5914,5 +5914,21 @@
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:keyboardType/JsxAttributes",
     "kind": "internal",
     "reason": "React Native keyboard type identifier."
+  },
+  {
+    "file": "lib/quick-set-entry.ts",
+    "line": 35,
+    "text": "kg",
+    "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Accepted weight unit token in the quick set input grammar."
+  },
+  {
+    "file": "lib/quick-set-entry.ts",
+    "line": 37,
+    "text": "lb",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Accepted weight unit token in the quick set input grammar."
   }
 ]

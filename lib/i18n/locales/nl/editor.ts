@@ -1,4 +1,9 @@
 export default {
+  'quick.title': 'Snelle tekstinvoer',
+  'quick.hint':
+    'Voer gewicht, eenheid en herhalingen in. Voorbeeld {{example}}',
+  'quick.error':
+    'Controleer oefening, gewicht, eenheid en herhalingen. Gebruik alleen resterende sets.',
   'editor.restSeconds': 'Rust in dit schema (seconden)',
   'error.editorEmpty': 'Kies ten minste één oefening.',
   'error.editorUnavailable':

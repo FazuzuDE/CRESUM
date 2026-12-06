@@ -1,4 +1,8 @@
 export default {
+  'quick.title': 'Inserimento rapido da testo',
+  'quick.hint': 'Inserisci peso, unità e ripetizioni. Esempio {{example}}',
+  'quick.error':
+    'Controlla esercizio, peso, unità e ripetizioni. Usa solo le serie rimanenti.',
   'editor.restSeconds': 'Recupero in questo programma (secondi)',
   'error.editorEmpty': 'Scegli almeno un esercizio.',
   'error.editorUnavailable':

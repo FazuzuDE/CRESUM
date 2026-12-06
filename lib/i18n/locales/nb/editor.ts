@@ -1,4 +1,8 @@
 export default {
+  'quick.title': 'Rask tekstinntasting',
+  'quick.hint': 'Skriv inn vekt, enhet og repetisjoner. Eksempel {{example}}',
+  'quick.error':
+    'Kontroller øvelse, vekt, enhet og repetisjoner. Bruk bare gjenstående sett.',
   'editor.restSeconds': 'Pause i dette programmet (sekunder)',
   'error.editorEmpty': 'Velg minst én øvelse.',
   'error.editorUnavailable':

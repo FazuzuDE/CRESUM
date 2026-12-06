@@ -1,4 +1,9 @@
 export default {
+  'quick.title': 'Saisie rapide par texte',
+  'quick.hint':
+    'Entrez le poids, l’unité et les répétitions. Exemple {{example}}',
+  'quick.error':
+    'Vérifiez l’exercice, le poids, l’unité et les répétitions. Utilisez les séries restantes.',
   'editor.restSeconds': 'Repos dans ce programme (secondes)',
   'error.editorEmpty': 'Choisis au moins un exercice.',
   'error.editorUnavailable':

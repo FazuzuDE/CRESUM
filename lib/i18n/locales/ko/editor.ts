@@ -1,4 +1,8 @@
 export default {
+  'quick.title': '빠른 텍스트 입력',
+  'quick.hint': '중량, 단위, 반복 횟수를 입력하세요. 예 {{example}}',
+  'quick.error':
+    '운동, 중량, 단위, 반복 횟수를 확인하세요. 남은 세트만 입력할 수 있습니다.',
   'editor.restSeconds': '이 계획의 휴식 시간(초)',
   'error.editorEmpty': '운동을 하나 이상 선택하세요.',
   'error.editorUnavailable':

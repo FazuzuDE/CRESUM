@@ -1,4 +1,8 @@
 export default {
+  'quick.title': 'テキストで簡単入力',
+  'quick.hint': '重量、単位、回数を入力します。例 {{example}}',
+  'quick.error':
+    '種目、重量、単位、回数を確認してください。残りのセットのみ入力できます。',
   'editor.restSeconds': 'このプランでの休憩時間（秒）',
   'error.editorEmpty': 'エクササイズを1つ以上選んでください。',
   'error.editorUnavailable':

@@ -1,4 +1,8 @@
 export default {
+  'quick.title': 'Entri teks cepat',
+  'quick.hint': 'Masukkan beban, satuan, dan repetisi. Contoh {{example}}',
+  'quick.error':
+    'Periksa latihan, beban, satuan, dan repetisi. Gunakan hanya set yang tersisa.',
   'editor.restSeconds': 'Jeda dalam program ini (detik)',
   'error.editorEmpty': 'Pilih setidaknya satu latihan.',
   'error.editorUnavailable':

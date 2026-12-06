@@ -1,4 +1,8 @@
 export default {
+  'quick.title': 'Nhập nhanh bằng văn bản',
+  'quick.hint': 'Nhập mức tạ, đơn vị và số lần lặp. Ví dụ {{example}}',
+  'quick.error':
+    'Kiểm tra bài tập, mức tạ, đơn vị và số lần lặp. Chỉ dùng các hiệp còn lại.',
   'editor.restSeconds': 'Thời gian nghỉ trong lịch tập này (giây)',
   'error.editorEmpty': 'Chọn ít nhất một bài tập.',
   'error.editorUnavailable':

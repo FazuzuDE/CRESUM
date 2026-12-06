@@ -1,4 +1,8 @@
 export default {
+  'quick.title': 'Nopea tekstisyöttö',
+  'quick.hint': 'Anna paino, yksikkö ja toistot. Esimerkki {{example}}',
+  'quick.error':
+    'Tarkista liike, paino, yksikkö ja toistot. Käytä vain jäljellä olevia sarjoja.',
   'editor.restSeconds': 'Tauko tässä ohjelmassa (sekuntia)',
   'error.editorEmpty': 'Valitse vähintään yksi liike.',
   'error.editorUnavailable':

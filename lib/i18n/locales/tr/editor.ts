@@ -1,4 +1,8 @@
 export default {
+  'quick.title': 'Hızlı metin girişi',
+  'quick.hint': 'Ağırlığı, birimi ve tekrarları gir. Örnek {{example}}',
+  'quick.error':
+    'Hareketi, ağırlığı, birimi ve tekrarları kontrol et. Yalnızca kalan setleri kullan.',
   'editor.restSeconds': 'Bu plandaki dinlenme süresi (saniye)',
   'error.editorEmpty': 'En az bir egzersiz seçin.',
   'error.editorUnavailable':

@@ -1,4 +1,9 @@
 export default {
+  'quick.title': 'Texteingabe für Sätze',
+  'quick.hint':
+    'Gib Gewicht, Einheit und Wiederholungen ein. Beispiel {{example}}',
+  'quick.error':
+    'Prüfe Übung, Gewicht, Einheit und Wiederholungen. Verwende nur offene Sätze.',
   'editor.restSeconds': 'Pause in diesem Plan (Sekunden)',
   'error.editorEmpty': 'Wähle mindestens eine Übung.',
   'error.editorUnavailable':

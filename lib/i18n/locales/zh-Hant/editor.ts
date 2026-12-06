@@ -1,4 +1,7 @@
 export default {
+  'quick.title': '文字快速輸入',
+  'quick.hint': '輸入重量、單位和次數。範例 {{example}}',
+  'quick.error': '檢查動作、重量、單位和次數。只能填寫剩餘組數。',
   'editor.restSeconds': '此計畫中的休息時間（秒）',
   'error.editorEmpty': '請至少選擇一個動作。',
   'error.editorUnavailable': '儲存前請移除或替換無法使用的動作。',

@@ -1,4 +1,8 @@
 export default {
+  'quick.title': 'Quick text entry',
+  'quick.hint': 'Enter weight, unit and repetitions. Example {{example}}',
+  'quick.error':
+    'Check the exercise, weight, unit and repetitions. Use only remaining sets.',
   'editor.restSeconds': 'Rest in this plan (seconds)',
   'error.editorEmpty': 'Choose at least one exercise.',
   'error.editorUnavailable':

@@ -1,4 +1,8 @@
 export default {
+  'quick.title': 'Snabb textinmatning',
+  'quick.hint': 'Ange vikt, enhet och repetitioner. Exempel {{example}}',
+  'quick.error':
+    'Kontrollera övning, vikt, enhet och repetitioner. Använd bara återstående set.',
   'editor.restSeconds': 'Vila i det här programmet (sekunder)',
   'error.editorEmpty': 'Välj minst en övning.',
   'error.editorUnavailable':

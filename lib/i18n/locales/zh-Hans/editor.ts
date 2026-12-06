@@ -1,4 +1,7 @@
 export default {
+  'quick.title': '文本快速输入',
+  'quick.hint': '输入重量、单位和次数。示例 {{example}}',
+  'quick.error': '检查动作、重量、单位和次数。只能填写剩余组数。',
   'editor.restSeconds': '此计划中的休息时间（秒）',
   'error.editorEmpty': '请至少选择一个动作。',
   'error.editorUnavailable': '保存前请移除或替换不可用的动作。',

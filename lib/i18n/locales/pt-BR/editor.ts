@@ -1,4 +1,8 @@
 export default {
+  'quick.title': 'Entrada rápida por texto',
+  'quick.hint': 'Informe peso, unidade e repetições. Exemplo {{example}}',
+  'quick.error':
+    'Confira exercício, peso, unidade e repetições. Use apenas as séries restantes.',
   'editor.restSeconds': 'Descanso neste plano (segundos)',
   'error.editorEmpty': 'Escolha pelo menos um exercício.',
   'error.editorUnavailable':

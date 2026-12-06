@@ -55,6 +55,12 @@ dropping them. Preview editable sets before user confirmation. Cancellation
 leaves the workout untouched; confirmation applies the reviewed draft once
 through the existing logging path. No AI or network connection is required.
 
+The set editor accepts a line for the exercise already selected in Workout.
+An optional exercise name is checked against that selection using localized
+search. The preview assigns values to remaining ordinary sets from the selected
+set forward. Confirming saves their inputs together. Set completion uses the
+existing action in Workout.
+
 ### P1 — Completed-program report
 
 Extend Progress analytics to compare actual program results at the beginning

@@ -1,4 +1,8 @@
 export default {
+  'quick.title': 'Rychlý textový vstup',
+  'quick.hint': 'Zadejte váhu, jednotku a opakování. Příklad {{example}}',
+  'quick.error':
+    'Zkontrolujte cvik, váhu, jednotku a opakování. Použijte jen zbývající série.',
   'editor.restSeconds': 'Pauza v tomto plánu (sekundy)',
   'error.editorEmpty': 'Vyberte alespoň jeden cvik.',
   'error.editorUnavailable':
