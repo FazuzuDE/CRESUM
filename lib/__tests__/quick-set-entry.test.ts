@@ -46,12 +46,10 @@ it('applies different repetitions with one transform and rejects a stale target 
     exerciseLibrary,
   );
   const target = workout.exercises[0];
-  const changes = target.sets
-    .slice(0, 2)
-    .map((set, index) => ({
-      id: set.id,
-      values: { weight: '60', reps: index === 0 ? '10' : '8' },
-    }));
+  const changes = target.sets.slice(0, 2).map((set, index) => ({
+    id: set.id,
+    values: { weight: '60', reps: index === 0 ? '10' : '8' },
+  }));
   const saved = applyQuickSets(workout, workout.id, target.id, changes);
   expect(saved.exercises[0].sets.slice(0, 2)).toMatchObject([
     { weight: '60', reps: '10', entered: true },
