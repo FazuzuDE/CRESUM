@@ -1,4 +1,15 @@
 export default {
+  'phase.title': 'Phases du programme',
+  'phase.add': 'Ajouter une phase',
+  'phase.name': 'Nom de la phase',
+  'phase.firstWeek': 'Première semaine',
+  'phase.lastWeek': 'Dernière semaine',
+  'phase.instructions': 'Consignes',
+  'phase.repMin': 'Répétitions minimales',
+  'phase.repMax': 'Répétitions maximales',
+  'phase.invalid':
+    'Vérifiez le nom, les semaines et les objectifs. Les phases ne peuvent pas se chevaucher.',
+  'phase.saveError': 'Impossible d’enregistrer les phases. Réessayez.',
   'deload.title': 'Semaine de décharge',
   'deload.reason':
     'Réduisez temporairement le volume d’entraînement pour récupérer.',

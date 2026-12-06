@@ -22,6 +22,9 @@ does not change existing records, including after relaunch. Capture a baseline
 before setting or updating device-specific performance budgets. No real user data
 is needed.
 
+The [automated baseline and device checklist](P0.2_PERFORMANCE.md#multi-year-workout-history)
+cover the three approved archive sizes.
+
 ### P1 — Multi-phase programs
 
 Extend the existing program/schedule model and deload flow. Let a plan vary its
@@ -29,6 +32,18 @@ goal, sets, reps and instructions by week or phase. A phase transition or plan
 edit must not rewrite completed workouts or their historical context. Verify a
 multi-week plan with a deload, including transitions, edits and recovery after
 relaunch. Existing single-phase programs keep their current behavior.
+
+The schedule can read phase definitions stored with an assignment. A phase
+covers one or more weeks and provides a goal, instructions and set or repetition
+targets for existing exercises. The existing weekday rotation continues through
+phase boundaries. A week outside the phase ranges uses the base plan. First
+session reduction and manual deload use the phase-adjusted targets.
+
+The schedule displays the current phase. A started workout captures its
+phase details alongside the applied exercise targets. The history view reads
+that snapshot. The weekly schedule lets users add, edit and delete phases. The editor
+uses inclusive week numbers and supports individual set and repetition
+targets for the existing exercises on each training day.
 
 ### P1 — Fast text entry for sets
 

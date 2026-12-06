@@ -1,3 +1,5 @@
+import { ProgramPhaseEditor } from './ProgramPhaseEditor';
+import type { ProgramPhase } from '@/lib/training-programs/model';
 import { DeloadWeekEditor } from './DeloadWeekEditor';
 import { deloadWeekFor, type DeloadWeek } from '@/lib/training-programs/deload';
 import { createThemedStyles } from '@/components/AppThemeProvider';
@@ -17,7 +19,7 @@ import type { WorkoutSession, WorkoutTemplate } from '@/lib/workout-model';
 import { spacing, typography } from '@/lib/theme';
 import { useLocalization } from './LocalizationProvider';
 import { formatDate } from '@/lib/i18n/format';
-import { programDayLabel, programTitle } from '@/lib/i18n/program';
+import { goalMessage, programDayLabel, programTitle } from '@/lib/i18n/program';
 type Props = {
   assignment: ProgramAssignment;
   history: readonly WorkoutSession[];
@@ -33,6 +35,10 @@ type Props = {
     busy: boolean;
     save: (week: DeloadWeek) => Promise<boolean>;
   };
+  savePhases?: (
+    assignment: ProgramAssignment,
+    phases: ProgramPhase[],
+  ) => Promise<boolean>;
   onStartUnscheduled?: (template: WorkoutTemplate) => void;
 };
 export function TrainingProgramWeek({
@@ -45,6 +51,7 @@ export function TrainingProgramWeek({
   allowFutureStart = true,
   onManage,
   onStartUnscheduled,
+  savePhases,
   deload,
 }: Props) {
   const s = useStyles();
@@ -110,6 +117,15 @@ export function TrainingProgramWeek({
           workouts: t('plan.workouts', { count: week.slots.length }),
         })}
       </Text>
+      {week.phase ? (
+        <View style={s.guidance}>
+          <Text style={s.name}>{week.phase.name}</Text>
+          <Text style={s.meta}>{t(goalMessage[week.phase.goal])}</Text>
+          {week.phase.instructions ? (
+            <Text style={s.meta}>{week.phase.instructions}</Text>
+          ) : null}
+        </View>
+      ) : null}
       {week.slots.map((slot) => {
         const day = assignment.program.days.find((d) => d.key === slot.dayKey)!;
         return (
@@ -187,6 +203,14 @@ export function TrainingProgramWeek({
         />
       ) : null}
       {active ? <Text style={s.meta}>{t('plan.resume')}</Text> : null}
+      {savePhases ? (
+        <ProgramPhaseEditor
+          key={assignment.id}
+          assignment={assignment}
+          nextWeek={week.weekIndex + 1}
+          save={savePhases}
+        />
+      ) : null}
       {deload ? (
         <DeloadWeekEditor
           key={assignment.id}

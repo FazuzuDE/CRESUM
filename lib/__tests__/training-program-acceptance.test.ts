@@ -249,3 +249,29 @@ it('blocks recovery of an ineligible pending adult program while keeping saved w
   expect(JSON.stringify(s.store.getSnapshot().data)).toBe(before);
   expect((await s.repo.load()).pending).not.toBeNull();
 });
+
+it('saves phases once across stale edits and recognizes an interrupted write that committed', async () => {
+  const { controller, store, repo, fail } = await setup();
+  const original = assignment();
+  await controller.accept(original, complete);
+  const before = store.getSnapshot().data;
+  const phase = {
+    id: 'phase',
+    name: 'Strength block',
+    goal: 'get_stronger' as const,
+    startWeekIndex: 1,
+    weekCount: 2,
+    targets: [],
+  };
+  fail(1);
+  const saved = await controller.changePhases(original, [phase]);
+  expect(saved.status).toBe('accepted');
+  expect((await repo.load()).assignment?.program.phases).toEqual([phase]);
+  expect((await controller.changePhases(original, [])).status).toBe('conflict');
+  expect(store.getSnapshot().data).toEqual(before);
+  fail(0);
+  expect((await controller.changePhases(saved.assignment!, [])).status).toBe(
+    'accepted',
+  );
+  expect((await repo.load()).assignment?.program.phases).toEqual([]);
+});

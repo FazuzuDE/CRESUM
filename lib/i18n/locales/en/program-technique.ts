@@ -1,4 +1,15 @@
 export default {
+  'phase.title': 'Program phases',
+  'phase.add': 'Add phase',
+  'phase.name': 'Phase name',
+  'phase.firstWeek': 'First week',
+  'phase.lastWeek': 'Last week',
+  'phase.instructions': 'Instructions',
+  'phase.repMin': 'Minimum reps',
+  'phase.repMax': 'Maximum reps',
+  'phase.invalid':
+    'Check the phase name, week range and targets. Phases cannot overlap.',
+  'phase.saveError': 'Could not save the phases. Try again.',
   'deload.title': 'Deload week',
   'deload.reason': 'Temporarily lower training volume for recovery.',
   'deload.previous': 'Previous week',

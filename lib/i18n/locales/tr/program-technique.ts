@@ -1,4 +1,15 @@
 export default {
+  'phase.title': 'Program aşamaları',
+  'phase.add': 'Aşama ekle',
+  'phase.name': 'Aşama adı',
+  'phase.firstWeek': 'İlk hafta',
+  'phase.lastWeek': 'Son hafta',
+  'phase.instructions': 'Talimatlar',
+  'phase.repMin': 'En az tekrar',
+  'phase.repMax': 'En çok tekrar',
+  'phase.invalid':
+    'Adı, haftaları ve hedefleri kontrol et. Aşamalar çakışamaz.',
+  'phase.saveError': 'Aşamalar kaydedilemedi. Tekrar dene.',
   'deload.title': 'Hafifletme haftası',
   'deload.reason': 'Toparlanmak için antrenman hacmini geçici olarak azalt.',
   'deload.previous': 'Önceki hafta',

@@ -30,6 +30,22 @@ export type CardioGuidance = {
   intensity: 'moderate';
   activity?: keyof typeof cardioExerciseIds;
 };
+export type ProgramPhaseSnapshot = {
+  id: string;
+  name: string;
+  goal: TrainingGoal;
+  instructions?: string;
+};
+export type ProgramPhase = ProgramPhaseSnapshot & {
+  startWeekIndex: number;
+  weekCount: number;
+  targets: (Pick<
+    ProgramMovement,
+    'exerciseId' | 'sets' | 'repMin' | 'repMax'
+  > & {
+    dayKey: string;
+  })[];
+};
 export type ProgramDefinition = {
   id: string;
   revision: 1 | 2;
@@ -41,4 +57,5 @@ export type ProgramDefinition = {
   schedule: ProgramSlot[][];
   cardio: CardioGuidance[];
   firstSessionSetCap?: number;
+  phases?: ProgramPhase[];
 };

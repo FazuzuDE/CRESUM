@@ -81,6 +81,7 @@ import {
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import workoutStorage from '@/lib/workout-storage';
 import Constants from 'expo-constants';
 import { GlassCard } from '@/components/GlassCard';
 import {
@@ -151,6 +152,7 @@ import {
   type ProjectedProgramSlot,
 } from '@/lib/training-programs/schedule';
 import { ScheduleWelcome } from '@/components/ScheduleWelcome';
+import type { ProgramPhase } from '@/lib/training-programs/model';
 import type { ProgramAssignment } from '@/lib/training-programs/assignment';
 import {
   deloadTargets,
@@ -582,7 +584,7 @@ function AppContent({
   const [store] = useState(
     () =>
       new WorkoutStore(
-        new WorkoutRepository(AsyncStorage, restNotifications.onCommitted),
+        new WorkoutRepository(workoutStorage, restNotifications.onCommitted),
       ),
   );
   const { data, ready, busy, error, pendingSet, personalRecord } =
@@ -927,6 +929,22 @@ function AppContent({
       ),
   );
   /* eslint-enable react-hooks/refs */
+  const saveProgramPhases = async (
+    expected: ProgramAssignment,
+    phases: ProgramPhase[],
+  ) => {
+    if (resetInProgress.current || !localDataAccess.isReady()) return false;
+    const epoch = onboardingEpoch.current;
+    const result = await programAcceptance.changePhases(expected, phases);
+    if (
+      !result.assignment ||
+      resetInProgress.current ||
+      onboardingEpoch.current !== epoch
+    )
+      return false;
+    setAssignment(result.assignment);
+    return true;
+  };
   const recoverProgram = async () => {
     const epoch = onboardingEpoch.current;
     const result = await programAcceptance.recover();
@@ -1231,7 +1249,7 @@ function AppContent({
             )
               return '';
             const saved = await localBackups.archive.save(
-              await createLocalBackup(AsyncStorage),
+              await createLocalBackup(workoutStorage),
             );
             localBackups.setCopy(saved);
             return '';
@@ -1249,15 +1267,15 @@ function AppContent({
           if (backup) {
             allowReloadAfterRecovery();
             if (mode === 'import') {
-              const count = await importBackupHistory(AsyncStorage, backup);
+              const count = await importBackupHistory(workoutStorage, backup);
               importedCount = count;
               return `${count} workouts imported. Existing history was kept.`;
             }
-            await restoreLocalBackup(AsyncStorage, backup);
+            await restoreLocalBackup(workoutStorage, backup);
             return 'Backup restored. Local data was replaced with your selected copy.';
           }
           await shareBackupFile(
-            await createLocalBackup(AsyncStorage),
+            await createLocalBackup(workoutStorage),
             t('backup.shareTitle'),
           );
           return 'Backup sharing finished. A copy is kept only if you chose a save destination.';
@@ -1353,7 +1371,7 @@ function AppContent({
     let releaseCloud: (() => void) | undefined;
     try {
       releaseCloud = await cloud.quiesce(true);
-      await resetLocalData(AsyncStorage, async () => {
+      await resetLocalData(workoutStorage, async () => {
         await localization.store?.waitForPendingWrites();
         await programAcceptance.waitForPendingWrites();
         await localBackups.repository.waitForPendingWrites();
@@ -1935,6 +1953,7 @@ function AppContent({
                   startProgramSlot={startProgramSlot}
                   deloadWeeks={data.deloadWeeks}
                   saveDeloadWeek={(week) => store.changeDeloadWeek(week)}
+                  savePhases={saveProgramPhases}
                   effortControls={effortControls}
                   history={data.history}
                   activeWorkout={data.activeWorkout}

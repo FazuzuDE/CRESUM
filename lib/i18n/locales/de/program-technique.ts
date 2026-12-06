@@ -1,4 +1,16 @@
 export default {
+  'phase.title': 'Trainingsphasen',
+  'phase.add': 'Phase hinzufügen',
+  'phase.name': 'Phasenname',
+  'phase.firstWeek': 'Erste Woche',
+  'phase.lastWeek': 'Letzte Woche',
+  'phase.instructions': 'Anweisungen',
+  'phase.repMin': 'Minimale Wiederholungen',
+  'phase.repMax': 'Maximale Wiederholungen',
+  'phase.invalid':
+    'Prüfe Name, Wochen und Vorgaben. Phasen dürfen sich nicht überschneiden.',
+  'phase.saveError':
+    'Die Phasen konnten nicht gespeichert werden. Versuche es erneut.',
   'deload.title': 'Entlastungswoche',
   'deload.reason': 'Reduziere den Trainingsumfang vorübergehend zur Erholung.',
   'deload.previous': 'Vorherige Woche',

@@ -1,4 +1,15 @@
 export default {
+  'phase.title': 'Programfaser',
+  'phase.add': 'Lägg till fas',
+  'phase.name': 'Fasens namn',
+  'phase.firstWeek': 'Första veckan',
+  'phase.lastWeek': 'Sista veckan',
+  'phase.instructions': 'Instruktioner',
+  'phase.repMin': 'Minsta antal repetitioner',
+  'phase.repMax': 'Största antal repetitioner',
+  'phase.invalid':
+    'Kontrollera namn, veckor och mål. Faser får inte överlappa.',
+  'phase.saveError': 'Det gick inte att spara faserna. Försök igen.',
   'deload.title': 'Avlastningsvecka',
   'deload.reason': 'Minska träningsvolymen tillfälligt för att återhämta dig.',
   'deload.previous': 'Föregående vecka',

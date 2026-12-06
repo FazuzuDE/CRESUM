@@ -1,5 +1,6 @@
 import { validLocalDate, type ProgramAssignment } from './assignment';
-import type { ProgramDefinition } from './model';
+import type { ProgramDefinition, ProgramPhaseSnapshot } from './model';
+import { phaseForProgramWeek } from './phases';
 import type {
   ProgramSlotContext,
   WorkoutSession,
@@ -85,6 +86,19 @@ export const projectProgramWeek = (
   const schedule = a.scheduleSkipped
     ? []
     : a.program.schedule[weekIndex % a.program.schedule.length];
+  const phase = a.scheduleSkipped
+    ? undefined
+    : phaseForProgramWeek(a.program, weekIndex);
+  const phaseSnapshot: ProgramPhaseSnapshot | undefined = phase
+    ? {
+        id: phase.id,
+        name: phase.name,
+        goal: phase.goal,
+        ...(phase.instructions === undefined
+          ? {}
+          : { instructions: phase.instructions }),
+      }
+    : undefined;
   const slots: ProjectedProgramSlot[] = schedule.map((s, slotIndex) => {
     const scheduledDate = addCalendarDays(start, s.offset);
     const context = {
@@ -92,6 +106,7 @@ export const projectProgramWeek = (
       weekIndex,
       slotIndex,
       date: scheduledDate,
+      ...(phaseSnapshot ? { phase: { ...phaseSnapshot } } : {}),
     };
     const completedWorkoutIds = history
       .filter(
@@ -124,6 +139,7 @@ export const projectProgramWeek = (
   }));
   return {
     weekIndex,
+    ...(phaseSnapshot ? { phase: phaseSnapshot } : {}),
     slots,
     days,
     nextSlot: slots.find(
@@ -138,7 +154,8 @@ export const templateForProgramSlot = (
   templates: readonly WorkoutTemplate[],
   slot: ProjectedProgramSlot,
 ): WorkoutTemplate => {
-  const expected = a.templates.find((t) => t.id === slot.templateId);
+  const dayIndex = a.templates.findIndex((t) => t.id === slot.templateId);
+  const expected = a.templates[dayIndex];
   const matches = templates.filter((t) => t.id === slot.templateId);
   if (
     !expected ||
@@ -150,6 +167,27 @@ export const templateForProgramSlot = (
       'This program routine was edited, deleted or is unavailable. Review workouts in Profile; manual workouts remain available.',
     );
   const template: WorkoutTemplate = JSON.parse(JSON.stringify(matches[0]));
+  const phase = phaseForProgramWeek(a.program, slot.context.weekIndex);
+  if (phase && template.plannedExercises) {
+    const targets = phase.targets.filter(
+      ({ dayKey }) => dayKey === a.program.days[dayIndex].key,
+    );
+    template.plannedExercises = template.plannedExercises.map((movement) => {
+      const target = targets.find(
+        ({ exerciseId }) => exerciseId === movement.exerciseId,
+      );
+      if (!target || !movement.target) return movement;
+      return {
+        ...movement,
+        sets: target.sets,
+        target: {
+          ...movement.target,
+          repMin: target.repMin,
+          repMax: target.repMax,
+        },
+      };
+    });
+  }
   if (
     a.reducedFirstSession &&
     a.program.firstSessionSetCap &&

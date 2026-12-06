@@ -43,6 +43,7 @@ import { completedSetCount } from '@/lib/workout-engine';
 import { isPriorWorkout } from '@/lib/set-entry';
 import { volume } from '@/lib/workout-metrics';
 import { localDate } from '@/lib/training-programs/schedule';
+import type { ProgramPhase } from '@/lib/training-programs/model';
 import type { ProgramAssignment } from '@/lib/training-programs/assignment';
 import type { ProjectedProgramSlot } from '@/lib/training-programs/schedule';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -131,6 +132,10 @@ type HomeProps = {
   displayName?: string;
   assignment?: ProgramAssignment | null;
   deloadWeeks?: readonly DeloadWeek[];
+  savePhases?: (
+    assignment: ProgramAssignment,
+    phases: ProgramPhase[],
+  ) => Promise<boolean>;
   saveDeloadWeek?: (week: DeloadWeek) => Promise<boolean>;
   startProgramSlot?: (
     slot: ProjectedProgramSlot,
@@ -534,6 +539,7 @@ export function HomeDashboard({
   assignment,
   deloadWeeks,
   saveDeloadWeek,
+  savePhases,
   startProgramSlot,
 }: HomeProps) {
   const colors = useAppColors();
@@ -1121,6 +1127,7 @@ export function HomeDashboard({
                   guardedProfile?.();
                 }}
                 allowFutureStart={false}
+                savePhases={savePhases}
                 deload={
                   saveDeloadWeek
                     ? {
