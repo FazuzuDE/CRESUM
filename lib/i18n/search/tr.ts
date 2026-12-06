@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'dumbbell-standing-calf-raise': [
+      'dambıllı calf raise',
+      'dambılla parmak ucuna yükselme',
+    ],
     'bodyweight-standing-calf-raise': [
       'vücut ağırlığıyla calf raise',
       'ağırlıksız parmak ucuna yükselme',

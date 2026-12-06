@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'dumbbell-standing-calf-raise': [
+      'calf raise con manubri',
+      'sollevamenti dei talloni con manubri',
+    ],
     'bodyweight-standing-calf-raise': [
       'calf raise senza pesi',
       'sollevamento dei talloni a corpo libero',

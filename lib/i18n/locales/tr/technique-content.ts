@@ -957,6 +957,16 @@ export default {
     'Basıncı ayaklarının ön kısımlarına eşit dağıt. Denge gerekirse sağlam bir desteğe hafifçe tutun.',
   'guide.bodyweight-standing-calf-raise.mistakes.0':
     'Zıplama, ayaklarının dış kenarlarına yüklenme ve dizlerinden güç alarak yükselme.',
+  'guide.dumbbell-standing-calf-raise.scope':
+    'Dambılla ayakta baldır kaldırışı',
+  'guide.dumbbell-standing-calf-raise.setup.0':
+    'Alçak ve sağlam bir basamağın kaymaz kenarında her iki ayağının ön kısmıyla dik dur. Topukların boşta, dizlerin neredeyse düz olsun. Her elinde bir dambıl tut ve kollarını vücudunun iki yanında aşağı doğru uzat.',
+  'guide.dumbbell-standing-calf-raise.movement.0':
+    'İki topuğunu da yumuşakça kaldır, sonra rahat bir hareket aralığında yavaşça indir.',
+  'guide.dumbbell-standing-calf-raise.checks.0':
+    'Kollarını sabit tut ve basıncı iki ayağının ön kısımlarına eşit dağıt.',
+  'guide.dumbbell-standing-calf-raise.mistakes.0':
+    'Zıplama, ayaklarının dış kenarlarına yüklenme ve dizlerinden güç alarak yükselme.',
   'guide.bodyweight-reverse-lunge.scope': 'Vücut ağırlığıyla geriye hamle',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Ayakların kalça genişliğinde, kolların iki yanında olacak şekilde ayakta dur.',

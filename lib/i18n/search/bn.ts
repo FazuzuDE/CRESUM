@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'dumbbell-standing-calf-raise': [
+      'স্ট্যান্ডিং ডাম্বেল কাফ রেইজ',
+      'ডাম্বেল নিয়ে গোড়ালি তোলা',
+    ],
     'bodyweight-standing-calf-raise': [
       'বডিওয়েট স্ট্যান্ডিং কাফ রেইজ',
       'ওজন ছাড়া গোড়ালি তোলা',

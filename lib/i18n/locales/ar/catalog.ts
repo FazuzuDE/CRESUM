@@ -122,6 +122,7 @@ export default {
     'تجديف منحني بشريط المقاومة',
   'catalog.exercise.bodyweight-standing-calf-raise':
     'رفع الكعبين واقفًا بوزن الجسم',
+  'catalog.exercise.dumbbell-standing-calf-raise': 'رفع الكعبين واقفًا بالدمبل',
   'catalog.exercise.bodyweight-reverse-lunge': 'اندفاع خلفي بوزن الجسم',
   'catalog.exercise.dumbbell-reverse-lunge': 'اندفاع خلفي بالدمبل',
   'catalog.exercise.bulgarian-split-squat': 'قرفصاء بلغارية',

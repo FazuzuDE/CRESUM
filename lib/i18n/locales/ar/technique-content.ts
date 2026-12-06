@@ -880,6 +880,15 @@ export default {
     'وزّع الضغط بالتساوي على مقدمتي القدمين. أمسك بدعامة ثابتة برفق عند الحاجة إلى التوازن.',
   'guide.bodyweight-standing-calf-raise.mistakes.0':
     'لا ترتدّ أو تمل على الحواف الخارجية للقدمين أو تدفع بركبتيك.',
+  'guide.dumbbell-standing-calf-raise.scope': 'رفع الكعبين واقفًا بالدمبل',
+  'guide.dumbbell-standing-calf-raise.setup.0':
+    'قف مستقيمًا مع وضع مقدمة كل قدم على الحافة غير الزلقة لدرجة منخفضة وثابتة. اترك الكعبين خارج الحافة وأبقِ الركبتين شبه مستقيمتين. أمسك دمبلًا في كل يد على جانبي الجسم واترك ذراعيك ممدودتين إلى الأسفل.',
+  'guide.dumbbell-standing-calf-raise.movement.0':
+    'ارفع الكعبين بسلاسة ثم أنزلهما ببطء ضمن مدى مريح.',
+  'guide.dumbbell-standing-calf-raise.checks.0':
+    'أبقِ ذراعيك ثابتتين ووزّع الضغط بالتساوي على مقدمتي القدمين.',
+  'guide.dumbbell-standing-calf-raise.mistakes.0':
+    'لا ترتدّ أو تمل على الحواف الخارجية للقدمين أو تدفع بركبتيك.',
   'guide.bodyweight-reverse-lunge.scope': 'اندفاع خلفي بوزن الجسم',
   'guide.bodyweight-reverse-lunge.setup.0':
     'قف والقدمان بعرض الوركين والذراعان إلى جانبي الجسم.',

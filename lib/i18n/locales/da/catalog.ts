@@ -121,6 +121,8 @@ export default {
     'Foroverbøjet roning med elastik',
   'catalog.exercise.bodyweight-standing-calf-raise':
     'Stående tåhævning uden vægt',
+  'catalog.exercise.dumbbell-standing-calf-raise':
+    'Stående tåhævning med håndvægte',
   'catalog.exercise.bodyweight-reverse-lunge': 'Baglæns udfald uden vægt',
   'catalog.exercise.dumbbell-reverse-lunge': 'Baglæns udfald med håndvægte',
   'catalog.exercise.bulgarian-split-squat': 'Bulgarsk split squat',

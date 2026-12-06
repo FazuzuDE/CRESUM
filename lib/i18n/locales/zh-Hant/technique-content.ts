@@ -814,6 +814,15 @@ export default {
     '讓雙腳前腳掌均勻受力。需要保持平衡時，可以輕扶穩固的支撐物。',
   'guide.bodyweight-standing-calf-raise.mistakes.0':
     '不要彈跳、將重心移到雙腳外側，或借膝蓋出力。',
+  'guide.dumbbell-standing-calf-raise.scope': '啞鈴站姿提踵',
+  'guide.dumbbell-standing-calf-raise.setup.0':
+    '站直，將雙腳前腳掌放在穩固低台階的止滑邊緣。腳跟懸空，膝蓋接近伸直。雙手各握一支啞鈴，雙臂自然伸直，垂在身體兩側。',
+  'guide.dumbbell-standing-calf-raise.movement.0':
+    '平穩抬起雙腳腳跟，再於舒適範圍內慢慢放低。',
+  'guide.dumbbell-standing-calf-raise.checks.0':
+    '保持雙臂不動，讓雙腳前腳掌均勻受力。',
+  'guide.dumbbell-standing-calf-raise.mistakes.0':
+    '不要彈跳、將重心移到雙腳外側，或借膝蓋出力。',
   'guide.bodyweight-reverse-lunge.scope': '自體重量反向弓步',
   'guide.bodyweight-reverse-lunge.setup.0':
     '雙腳與髖同寬站立，雙臂自然垂在身體兩側。',

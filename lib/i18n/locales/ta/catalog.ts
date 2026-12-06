@@ -117,6 +117,7 @@ export default {
   'catalog.exercise.bent-over-resistance-band-row': 'ரெசிஸ்டன்ஸ் பேண்ட் பென்ட்-ஓவர் ரோ',
   'catalog.exercise.bodyweight-standing-calf-raise':
     'எடையின்றி நின்று கால்ஃப் ரெய்ஸ்',
+  'catalog.exercise.dumbbell-standing-calf-raise': 'டம்பெலுடன் நின்று கால்ஃப் ரெய்ஸ்',
   'catalog.exercise.bodyweight-reverse-lunge': 'உடல் எடையுடன் ரிவர்ஸ் லஞ்ச்',
   'catalog.exercise.dumbbell-reverse-lunge': 'டம்பெல் ரிவர்ஸ் லஞ்ச்',
   'catalog.exercise.bulgarian-split-squat': 'பல்கேரியன் ஸ்பிளிட் ஸ்குவாட்',

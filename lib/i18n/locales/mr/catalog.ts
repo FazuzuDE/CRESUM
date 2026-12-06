@@ -114,6 +114,7 @@ export default {
   'catalog.exercise.bodyweight-floor-crunch': 'जमिनीवर ॲब क्रंच',
   'catalog.exercise.bent-over-resistance-band-row': 'रेझिस्टन्स बँड बेंट-ओव्हर रो',
   'catalog.exercise.bodyweight-standing-calf-raise': 'वजनाशिवाय उभे राहून काफ रेझ',
+  'catalog.exercise.dumbbell-standing-calf-raise': 'डंबेलसह उभे राहून काफ रेझ',
   'catalog.exercise.bodyweight-reverse-lunge': 'बॉडीवेट रिव्हर्स लंज',
   'catalog.exercise.dumbbell-reverse-lunge': 'डंबेल रिव्हर्स लंज',
   'catalog.exercise.bulgarian-split-squat': 'बल्गेरियन स्प्लिट स्क्वॅट',

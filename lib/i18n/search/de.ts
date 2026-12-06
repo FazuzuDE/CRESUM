@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'dumbbell-standing-calf-raise': [
+      'stehendes Kurzhantel-Wadenheben',
+      'Fersenheben mit Kurzhanteln',
+      'Wadenheben mit Kurzhanteln',
+      'Wadenheben mit Hanteln im Stehen',
+      'Wadenheben mit Kurzhanteln auf einer Stufe',
+    ],
     'bodyweight-standing-calf-raise': [
       'stehendes Wadenheben ohne Gewichte',
       'Wadenheben mit Körpergewicht',

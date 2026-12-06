@@ -1007,6 +1007,16 @@ export default {
     'Rozłóż nacisk równo na przodostopie obu stóp. W razie potrzeby lekko przytrzymaj się stabilnej podpory dla równowagi.',
   'guide.bodyweight-standing-calf-raise.mistakes.0':
     'Nie odbijaj się, nie przenoś ciężaru na zewnętrzne krawędzie stóp ani nie wybijaj się z kolan.',
+  'guide.dumbbell-standing-calf-raise.scope':
+    'Wspięcia na palce stojąc z hantlami',
+  'guide.dumbbell-standing-calf-raise.setup.0':
+    'Stań prosto, opierając przodostopie obu stóp na antypoślizgowej krawędzi niskiego, stabilnego stopnia. Pięty zostaw swobodne, a kolana prawie wyprostowane. Trzymaj po jednym hantlu w każdej dłoni, z wyprostowanymi rękami wzdłuż ciała.',
+  'guide.dumbbell-standing-calf-raise.movement.0':
+    'Płynnie unieś obie pięty, a następnie opuść je powoli w komfortowym zakresie.',
+  'guide.dumbbell-standing-calf-raise.checks.0':
+    'Utrzymuj ręce nieruchomo i rozłóż nacisk równo na przodostopie obu stóp.',
+  'guide.dumbbell-standing-calf-raise.mistakes.0':
+    'Nie odbijaj się, nie przenoś ciężaru na zewnętrzne krawędzie stóp ani nie wybijaj się z kolan.',
   'guide.bodyweight-reverse-lunge.scope': 'Zakrok bez obciążenia',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stań ze stopami na szerokość bioder i ramionami wzdłuż tułowia.',

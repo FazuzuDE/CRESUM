@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'dumbbell-standing-calf-raise': [
+      'స్టాండింగ్ డంబెల్ కాఫ్ రైజ్',
+      'డంబెల్స్‌తో మడమలు పైకెత్తడం',
+    ],
     'bodyweight-standing-calf-raise': [
       'బాడీవెయిట్ కాఫ్ రైజ్',
       'బరువు లేకుండా మడమలు పైకెత్తడం',

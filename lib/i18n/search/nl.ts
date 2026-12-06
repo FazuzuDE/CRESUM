@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'dumbbell-standing-calf-raise': [
+      'dumbbell calf raises staand',
+      'staande hielheffingen met dumbbells',
+    ],
     'bodyweight-standing-calf-raise': [
       'staande calf raises met lichaamsgewicht',
       'staande hielheffingen zonder gewicht',

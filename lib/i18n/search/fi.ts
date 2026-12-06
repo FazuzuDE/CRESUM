@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'dumbbell-standing-calf-raise': [
+      'pohjenousut käsipainoilla',
+      'kantapäännosto käsipainoilla',
+    ],
     'bodyweight-standing-calf-raise': [
       'pohjenousut kehonpainolla',
       'kantapäännosto ilman painoja',

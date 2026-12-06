@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'dumbbell-standing-calf-raise': [
+      'اسٹینڈنگ ڈمبل کاف ریز',
+      'ڈمبل کے ساتھ ایڑیاں اٹھانا',
+    ],
     'bodyweight-standing-calf-raise': [
       'باڈی ویٹ اسٹینڈنگ کاف ریز',
       'بغیر وزن ایڑیاں اٹھانا',

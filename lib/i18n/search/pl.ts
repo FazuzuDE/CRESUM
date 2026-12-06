@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'dumbbell-standing-calf-raise': [
+      'wspięcie na palce z hantlami',
+      'wspięcia na łydki z hantlami',
+    ],
     'bodyweight-standing-calf-raise': [
       'wspięcia na palce z masą własnego ciała',
       'wspięcie na palce bez ciężaru',

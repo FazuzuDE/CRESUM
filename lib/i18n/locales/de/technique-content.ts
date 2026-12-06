@@ -1300,6 +1300,21 @@ export default flattenTechniqueText({
       'Nicht wippen, nicht auf die Fußaußenkanten rollen und nicht aus den Knien abdrücken.',
     ],
   },
+  'dumbbell-standing-calf-raise': {
+    scope: 'Wadenheben im Stehen mit Kurzhanteln',
+    setup: [
+      'Stelle dich aufrecht mit beiden Fußballen auf die rutschfeste Kante einer niedrigen, stabilen Stufe. Die Fersen bleiben frei, die Knie fast gestreckt. Halte in jeder Hand eine Kurzhantel seitlich am Körper und lass die Arme gerade hängen.',
+    ],
+    movement: [
+      'Hebe beide Fersen gleichmäßig an und senke sie langsam im angenehmen Bewegungsbereich.',
+    ],
+    checks: [
+      'Halte die Arme ruhig und verteile den Druck gleichmäßig auf beide Vorfüße.',
+    ],
+    mistakes: [
+      'Nicht wippen, nicht auf die Fußaußenkanten rollen und nicht aus den Knien abdrücken.',
+    ],
+  },
   'bodyweight-reverse-lunge': {
     scope: 'Rückwärts-Ausfallschritt ohne Gewicht',
     setup: ['Stehe hüftbreit, die Arme locker neben dem Körper.'],

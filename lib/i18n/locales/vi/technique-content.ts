@@ -913,6 +913,15 @@ export default {
     'Chia đều áp lực lên phần trước của hai bàn chân. Nếu cần giữ thăng bằng, hãy vịn nhẹ vào điểm tựa chắc chắn.',
   'guide.bodyweight-standing-calf-raise.mistakes.0':
     'Không nhún bật, dồn lực ra mép ngoài bàn chân hoặc dùng đầu gối để lấy đà.',
+  'guide.dumbbell-standing-calf-raise.scope': 'Đứng nhón gót với tạ tay',
+  'guide.dumbbell-standing-calf-raise.setup.0':
+    'Đứng thẳng, đặt phần trước của cả hai bàn chân trên mép chống trượt của bậc thấp chắc chắn. Để gót tự do và giữ đầu gối gần như thẳng. Mỗi tay cầm một quả tạ, duỗi tay dọc theo hai bên thân người.',
+  'guide.dumbbell-standing-calf-raise.movement.0':
+    'Nâng cả hai gót lên êm, rồi hạ chậm trong biên độ thoải mái.',
+  'guide.dumbbell-standing-calf-raise.checks.0':
+    'Giữ tay cố định và chia đều áp lực lên phần trước của hai bàn chân.',
+  'guide.dumbbell-standing-calf-raise.mistakes.0':
+    'Không nhún bật, dồn lực ra mép ngoài bàn chân hoặc dùng đầu gối để lấy đà.',
   'guide.bodyweight-reverse-lunge.scope': 'Chùng chân lùi không tạ',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Đứng hai chân rộng bằng hông, hai tay thả dọc thân người.',

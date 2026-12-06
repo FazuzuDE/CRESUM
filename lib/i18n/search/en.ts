@@ -3,6 +3,15 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'dumbbell-standing-calf-raise': [
+      'standing dumbbell calf raises',
+      'dumbbell heel raises',
+      'dumbbell standing calf raise',
+      'calf raises with dumbbells',
+      'standing calf raise with dumbbells',
+      'dumbbell calf raises on a step',
+      'dumbbell standing heel raise',
+    ],
     'bodyweight-standing-calf-raise': [
       'bodyweight calf raises',
       'standing calf raises without weights',

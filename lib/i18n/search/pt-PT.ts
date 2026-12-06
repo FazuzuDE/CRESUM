@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'dumbbell-standing-calf-raise': [
+      'elevações de gémeos com halteres',
+      'elevação de calcanhares com halteres',
+    ],
     'bodyweight-standing-calf-raise': [
       'elevações de calcanhares sem carga',
       'gémeos em pé com peso corporal',

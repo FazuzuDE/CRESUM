@@ -976,6 +976,15 @@ export default {
     '両足の前側に均等に体重をかけます。バランスが取りにくければ安定した支えに軽く手を添えます。',
   'guide.bodyweight-standing-calf-raise.mistakes.0':
     '反動をつけたり、足の外側に体重をかけたり、膝で勢いをつけたりしないでください。',
+  'guide.dumbbell-standing-calf-raise.scope': '立位のダンベルカーフレイズ',
+  'guide.dumbbell-standing-calf-raise.setup.0':
+    '低く安定した滑りにくい段差の縁に、両足の前側を乗せて立ちます。かかとを縁から出し、膝をほぼ伸ばします。両手にダンベルを一つずつ持ち、腕を体の横に伸ばします。',
+  'guide.dumbbell-standing-calf-raise.movement.0':
+    '両方のかかとを滑らかに上げ、無理のない範囲でゆっくり下ろします。',
+  'guide.dumbbell-standing-calf-raise.checks.0':
+    '腕を動かさず、両足の前側に均等に体重をかけます。',
+  'guide.dumbbell-standing-calf-raise.mistakes.0':
+    '反動をつけたり、足の外側に体重をかけたり、膝で勢いをつけたりしないでください。',
   'guide.bodyweight-reverse-lunge.scope': '自重リバースランジ',
   'guide.bodyweight-reverse-lunge.setup.0':
     '足を腰幅に開いて立ち、腕は体の横に下ろします。',

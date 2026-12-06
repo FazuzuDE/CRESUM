@@ -1313,6 +1313,21 @@ export default flattenTechniqueText({
       'Ne rebondissez pas, ne roulez pas sur l’extérieur des pieds et ne prenez pas d’élan avec les genoux.',
     ],
   },
+  'dumbbell-standing-calf-raise': {
+    scope: 'Extensions de mollets debout avec haltères',
+    setup: [
+      'Placez l’avant des deux pieds sur le bord antidérapant d’une marche basse et stable. Tenez-vous droit, les talons dans le vide et les genoux presque tendus. Tenez un haltère dans chaque main, les bras tendus le long du corps.',
+    ],
+    movement: [
+      'Montez les deux talons sans à-coup, puis redescendez lentement dans une amplitude confortable.',
+    ],
+    checks: [
+      'Gardez les bras immobiles et répartissez la pression sur les deux avant-pieds.',
+    ],
+    mistakes: [
+      'Ne rebondissez pas, ne roulez pas sur l’extérieur des pieds et ne prenez pas d’élan avec les genoux.',
+    ],
+  },
   'bodyweight-reverse-lunge': {
     scope: 'Fente arrière au poids du corps',
     setup: [

@@ -131,6 +131,8 @@ export default {
     'Voorovergebogen roeien met weerstandsband',
   'catalog.exercise.bodyweight-standing-calf-raise':
     'Staande kuitheffing zonder gewicht',
+  'catalog.exercise.dumbbell-standing-calf-raise':
+    'Staande kuitheffing met dumbbells',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Achterwaartse uitvalspas zonder gewicht',
   'catalog.exercise.dumbbell-reverse-lunge':

@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'dumbbell-standing-calf-raise': [
+      'výpony na špičky s činkami',
+      'výpon s jednoručkami',
+    ],
     'bodyweight-standing-calf-raise': [
       'výpony s vlastní vahou',
       'výpon na špičky bez závaží',
