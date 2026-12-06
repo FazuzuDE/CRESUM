@@ -5732,14 +5732,6 @@
     "reason": "Internal mode or stable catalog/source identifier, not user-facing copy."
   },
   {
-    "file": "components/ExerciseTechnique.tsx",
-    "line": 351,
-    "text": "START",
-    "context": "StringLiteral/CallExpression/ExpressionStatement/Block/ArrowFunction",
-    "kind": "internal",
-    "reason": "Internal mode or stable catalog/source identifier, not user-facing copy."
-  },
-  {
     "file": "components/TechniquePhaseControl.tsx",
     "line": 21,
     "text": "VIDEO",

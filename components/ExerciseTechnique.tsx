@@ -348,7 +348,7 @@ export function ExerciseTechnique({
             policy={equipmentPolicy}
             selectedVariantId={exercise.id}
             onSelect={(id) => {
-              changePhase('START');
+              setVideoSelected(false);
               setViewedId(id);
               onEquipmentChange?.(id);
             }}
