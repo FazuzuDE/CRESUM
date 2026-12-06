@@ -5,6 +5,66 @@ The owner approved these priorities. Existing behavior was audited against
 The targets below guide future implementation. Physical-device acceptance
 remains pending. Preserve approved interactions and all registry locales.
 
+## Follow-up — approved 2026-12-06
+
+The six requirements below are approved for future delivery. Current program,
+history and set-entry behavior remains unchanged by this specification.
+
+### P0 — Multi-year history performance
+
+Extend P0.2 and P0.1 with deterministic synthetic histories containing 1,000,
+5,000 and 10,000 completed workouts spread over multiple years. Cover cold and
+warm launch, calendar navigation, chart loading, history search and saving a new
+workout. Measure wall time and peak memory in repeatable runs; record device, OS,
+build, dataset and results separately for iOS and Android. Check that results,
+dates and chart totals are correct, and that saving adds exactly one record and
+does not change existing records, including after relaunch. Capture a baseline
+before setting or updating device-specific performance budgets. No real user data
+is needed.
+
+### P1 — Multi-phase programs
+
+Extend the existing program/schedule model and deload flow. Let a plan vary its
+goal, sets, reps and instructions by week or phase. A phase transition or plan
+edit must not rewrite completed workouts or their historical context. Verify a
+multi-week plan with a deload, including transitions, edits and recovery after
+relaunch. Existing single-phase programs keep their current behavior.
+
+### P1 — Fast text entry for sets
+
+Add an optional offline path into the existing set editor. For example,
+`Жим 60 кг 10 10 8` drafts three sets at 60 kg with 10, 10 and 8 reps. Reuse
+localized exercise search, units and numeric parsing. Ask the user to resolve
+ambiguous exercise names and flag unrecognized tokens instead of silently
+dropping them. Preview editable sets before user confirmation. Cancellation
+leaves the workout untouched; confirmation applies the reviewed draft once
+through the existing logging path. No AI or network connection is required.
+
+### P1 — Completed-program report
+
+Extend Progress analytics to compare actual program results at the beginning
+and end: comparable strength, completed volume, training regularity and planned
+versus completed sessions. Exclude unfinished sets from performed metrics.
+Distinguish no data from zero; do not imply a strength change when the same
+exercise or a comparable measure is unavailable. Verify partial adherence,
+deload weeks and missing comparison data without changing workout history.
+
+### P1 — Program equipment checklist
+
+Add an optional, editable program checklist and a pre-workout reminder for
+items such as a lifting belt, straps, wraps and resistance bands. Reuse catalog
+references when available and support personal items without changing global
+catalog entries. Skip/dismiss must not prevent starting a workout. Checklist
+or reminder state must not change set history.
+
+### P2 — CRESUM Wrapped
+
+Build a private annual summary from local completed workouts with workout count,
+duration, training volume, records, most frequent exercises and a map of the
+most-trained muscle groups. Reuse existing unit, time-zone, record and muscle
+mapping rules. Verify year boundaries, empty or partial history, unit changes
+and offline use. Do not send or share the report automatically.
+
 ## P0 — release reliability
 
 ### P0.1 Durable workout recovery

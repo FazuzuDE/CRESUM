@@ -1,5 +1,16 @@
 # CRESUM Decision Log
 
+## 2026-12-06 — Competitive roadmap follow-up
+
+The owner approved six additions: P0 multi-year history performance at 1,000,
+5,000 and 10,000 workouts; P1 multi-phase programs, fast text entry for sets,
+completed-program reporting and a program equipment checklist; P2 CRESUM
+Wrapped. Extend current behavior rather than duplicate programs, deload, set
+entry or analytics. This decision approves scope and priority, not feature
+implementation or release. See the
+[roadmap](ROADMAP.md#competitive-follow-up--approved-2026-12-06) and
+[acceptance criteria](COMPETITIVE_ROADMAP.md#follow-up--approved-2026-12-06).
+
 ## 2026-12-05 — Oracle CI rollout
 
 Move post-merge Quality checks and Hermes export to the existing Oracle ARM64

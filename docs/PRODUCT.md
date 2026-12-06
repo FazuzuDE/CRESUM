@@ -1,5 +1,18 @@
 # CRESUM — Product Definition
 
+## Competitive follow-up — approved 2026-12-06
+
+CRESUM should keep a multi-year workout history usable without losing or
+duplicating saved workouts. Plans should support different goals, sets, reps and
+instructions by week or phase, including deloads, without changing past workouts.
+Users should be able to draft sets from a line of text, review and edit the result
+and confirm before logging, without depending on AI. Completed programs should
+show actual results and adherence, and plans may include an editable equipment
+checklist and reminder. CRESUM Wrapped should summarize a person's annual
+training from their local history. These are approved product requirements,
+not a statement of current availability. See
+[scope and acceptance criteria](COMPETITIVE_ROADMAP.md#follow-up--approved-2026-12-06).
+
 ## Workout on the Lock Screen and Dynamic Island
 
 With system display enabled in Profile and notifications permitted, a saved
