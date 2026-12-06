@@ -1,17 +1,6 @@
 import { validPlannedSets } from '../planned-exercise';
-import type { TrainingGoal } from '../onboarding';
+import { isTrainingGoal } from '../onboarding';
 import type { ProgramDefinition, ProgramPhaseSnapshot } from './model';
-
-const goals: readonly TrainingGoal[] = [
-  'build_muscle',
-  'get_stronger',
-  'general_fitness',
-  'lose_weight',
-  'universal',
-];
-
-export const isProgramGoal = (value: unknown): value is TrainingGoal =>
-  goals.includes(value as TrainingGoal);
 
 export function isProgramPhaseSnapshot(
   value: unknown,
@@ -23,7 +12,7 @@ export function isProgramPhaseSnapshot(
     /^[a-zA-Z0-9-]+$/.test(phase.id) &&
     typeof phase.name === 'string' &&
     Boolean(phase.name.trim()) &&
-    isProgramGoal(phase.goal) &&
+    isTrainingGoal(phase.goal) &&
     (phase.instructions === undefined ||
       (typeof phase.instructions === 'string' &&
         Boolean(phase.instructions.trim())))

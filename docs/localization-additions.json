@@ -5858,5 +5858,45 @@
     "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
     "kind": "internal",
     "reason": "Internal mode or stable catalog/source identifier, not user-facing copy."
+  },
+  {
+    "file": "lib/onboarding.ts",
+    "line": 67,
+    "text": "universal",
+    "context": "StringLiteral/ArrayLiteralExpression/CallExpression/ArrowFunction/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Persisted training goal code. User-visible labels use the localized goal catalog."
+  },
+  {
+    "file": "lib/onboarding.ts",
+    "line": 68,
+    "text": "build_muscle",
+    "context": "StringLiteral/ArrayLiteralExpression/CallExpression/ArrowFunction/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Persisted training goal code. User-visible labels use the localized goal catalog."
+  },
+  {
+    "file": "lib/onboarding.ts",
+    "line": 69,
+    "text": "get_stronger",
+    "context": "StringLiteral/ArrayLiteralExpression/CallExpression/ArrowFunction/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Persisted training goal code. User-visible labels use the localized goal catalog."
+  },
+  {
+    "file": "lib/onboarding.ts",
+    "line": 70,
+    "text": "lose_weight",
+    "context": "StringLiteral/ArrayLiteralExpression/CallExpression/ArrowFunction/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Persisted training goal code. User-visible labels use the localized goal catalog."
+  },
+  {
+    "file": "lib/onboarding.ts",
+    "line": 71,
+    "text": "general_fitness",
+    "context": "StringLiteral/ArrayLiteralExpression/CallExpression/ArrowFunction/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Persisted training goal code. User-visible labels use the localized goal catalog."
   }
 ]

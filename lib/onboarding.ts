@@ -62,6 +62,15 @@ const oneOf = <T extends string>(
   options: readonly T[],
 ): value is T => options.includes(value as T);
 
+export const isTrainingGoal = (value: unknown): value is TrainingGoal =>
+  oneOf(value, [
+    'universal',
+    'build_muscle',
+    'get_stronger',
+    'lose_weight',
+    'general_fitness',
+  ]);
+
 export function parseOnboardingState(value: unknown): OnboardingState {
   const invalid = () =>
     new Error('Saved onboarding is unavailable. Your workouts are safe.');
@@ -89,14 +98,7 @@ export function parseOnboardingState(value: unknown): OnboardingState {
       !oneOf(answers.weightPreference, ['region', 'kg', 'lb'])) ||
     (answers.artworkModel !== undefined &&
       !oneOf(answers.artworkModel, ['male', 'female'])) ||
-    (answers.goal !== undefined &&
-      !oneOf(answers.goal, [
-        'universal',
-        'build_muscle',
-        'get_stronger',
-        'lose_weight',
-        'general_fitness',
-      ])) ||
+    (answers.goal !== undefined && !isTrainingGoal(answers.goal)) ||
     (answers.experience !== undefined &&
       !oneOf(answers.experience, ['beginner', 'some', 'experienced'])) ||
     (answers.environment !== undefined &&

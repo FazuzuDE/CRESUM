@@ -1,8 +1,9 @@
 import { cardioExerciseIds } from '../exercise-library';
+import { isTrainingGoal } from '../onboarding';
 import type { LibraryExercise } from '../workout-model';
 import type { ProgramDefinition } from './model';
 import { programSources } from './sources';
-import { isProgramGoal, validProgramPhases } from './phases';
+import { validProgramPhases } from './phases';
 export const projectProgramReadiness = (
   program: ProgramDefinition,
   library: readonly LibraryExercise[],
@@ -10,7 +11,7 @@ export const projectProgramReadiness = (
   if (
     !program ||
     ![1, 2].includes(program.revision) ||
-    !isProgramGoal(program.goal) ||
+    !isTrainingGoal(program.goal) ||
     !['beginner', 'some', 'experienced'].includes(program.experience) ||
     program.environment !== 'gym' ||
     typeof program.id !== 'string' ||
