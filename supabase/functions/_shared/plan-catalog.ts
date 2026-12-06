@@ -112,6 +112,7 @@ export default {
   'hanging-straight-leg-raise': 'hanging-straight-leg-raise',
   'hanging-knee-raise': 'hanging-knee-raise',
   'bodyweight-floor-crunch': 'bodyweight-floor-crunch',
+  'bodyweight-floor-reverse-crunch': 'bodyweight-floor-reverse-crunch',
   'cable-crunch': 'cable-crunch',
   'seated-abdominal-crunch': 'seated-abdominal-crunch',
   'rotary-torso': 'rotary-torso',

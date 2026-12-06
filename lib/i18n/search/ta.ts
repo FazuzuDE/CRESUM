@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-floor-reverse-crunch': [
+      'எடையில்லா ரிவர்ஸ் கிரஞ்ச்',
+      'தரையில் தலைகீழ் கிரஞ்ச்',
+    ],
     'dumbbell-standing-calf-raise': [
       'ஸ்டாண்டிங் டம்பெல் கால்ஃப் ரெய்ஸ்',
       'டம்பெலுடன் குதிகால் உயர்த்தல்',

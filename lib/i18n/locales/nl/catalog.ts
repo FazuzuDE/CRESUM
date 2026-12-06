@@ -133,6 +133,8 @@ export default {
     'Staande kuitheffing zonder gewicht',
   'catalog.exercise.dumbbell-standing-calf-raise':
     'Staande kuitheffing met dumbbells',
+  'catalog.exercise.bodyweight-floor-reverse-crunch':
+    'Omgekeerde crunch op de vloer',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Achterwaartse uitvalspas zonder gewicht',
   'catalog.exercise.dumbbell-reverse-lunge':

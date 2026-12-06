@@ -1018,6 +1018,16 @@ export default {
     'Pidä kädet paikallaan ja jaa paine tasaisesti molemmille päkiöille.',
   'guide.dumbbell-standing-calf-raise.mistakes.0':
     'Älä jousta, kallistu jalkaterien ulkosyrjille tai ponnista polvilla.',
+  'guide.bodyweight-floor-reverse-crunch.scope':
+    'Käänteinen vatsarutistus lattialla',
+  'guide.bodyweight-floor-reverse-crunch.setup.0':
+    'Asetu selinmakuulle kämmenet maassa vartalon sivuilla. Pidä hartiat maassa ja nosta jalat polvet koukussa.',
+  'guide.bodyweight-floor-reverse-crunch.movement.0':
+    'Hengitä ulos ja kierrä lantiota kylkiluita kohti, kunnes häntäluu hieman nousee. Laske lantio hitaasti aloitusasentoon.',
+  'guide.bodyweight-floor-reverse-crunch.checks.0':
+    'Pidä pää ja lapaluut alustalla sekä polvet koukussa koko liikkeen ajan.',
+  'guide.bodyweight-floor-reverse-crunch.mistakes.0':
+    'Älä heilauta jalkoja tai suorista polvia päästäksesi korkeammalle.',
   'guide.bodyweight-reverse-lunge.scope': 'Askelkyykky taakse ilman painoja',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Seiso jalat lantion leveydellä ja kädet sivuilla.',

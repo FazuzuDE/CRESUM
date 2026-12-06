@@ -133,6 +133,8 @@ export default {
     'Elevaciones de talones de pie sin peso',
   'catalog.exercise.dumbbell-standing-calf-raise':
     'Elevaciones de talones de pie con mancuernas',
+  'catalog.exercise.bodyweight-floor-reverse-crunch':
+    'Crunch inverso en el suelo',
   'catalog.exercise.bodyweight-reverse-lunge': 'Zancada hacia atrás sin peso',
   'catalog.exercise.dumbbell-reverse-lunge':
     'Zancada hacia atrás con mancuernas',

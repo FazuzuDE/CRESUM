@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-floor-reverse-crunch': [
+      'зворотне скручування на підлозі',
+      'зворотні скручування без ваги',
+      'зворотні кранчі лежачи',
+    ],
     'dumbbell-standing-calf-raise': [
       'підйом на носки з гантелями',
       'підйоми на литки з гантелями',

@@ -115,6 +115,7 @@ export default {
   'catalog.exercise.bodyweight-standing-calf-raise': 'ওজন ছাড়া দাঁড়িয়ে কাফ রেইজ',
   'catalog.exercise.dumbbell-standing-calf-raise':
     'ডাম্বেল নিয়ে দাঁড়িয়ে কাফ রেইজ',
+  'catalog.exercise.bodyweight-floor-reverse-crunch': 'মেঝেতে রিভার্স ক্রাঞ্চ',
   'catalog.exercise.bodyweight-reverse-lunge': 'বডিওয়েট রিভার্স লাঞ্জ',
   'catalog.exercise.dumbbell-reverse-lunge': 'ডাম্বেল রিভার্স লাঞ্জ',
   'catalog.exercise.bulgarian-split-squat': 'বুলগেরিয়ান স্প্লিট স্কোয়াট',

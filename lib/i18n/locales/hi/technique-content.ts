@@ -881,6 +881,15 @@ export default {
     'बाहें स्थिर रखें और दोनों पैरों के अगले हिस्सों पर बराबर दबाव दें।',
   'guide.dumbbell-standing-calf-raise.mistakes.0':
     'उछलें नहीं, पैरों के बाहरी किनारों पर भार न डालें और घुटनों से धक्का न दें।',
+  'guide.bodyweight-floor-reverse-crunch.scope': 'फर्श पर रिवर्स क्रंच',
+  'guide.bodyweight-floor-reverse-crunch.setup.0':
+    'पीठ के बल लेटें, हथेलियाँ शरीर के बगल में ज़मीन पर रखें। कंधे टिकाए रखें और घुटने मोड़कर पैर उठाएँ।',
+  'guide.bodyweight-floor-reverse-crunch.movement.0':
+    'साँस छोड़ते हुए श्रोणि को पसलियों की ओर मोड़ें, ताकि रीढ़ का निचला सिरा थोड़ा उठे। श्रोणि को धीरे से शुरुआती स्थिति में लौटाएँ।',
+  'guide.bodyweight-floor-reverse-crunch.checks.0':
+    'सिर और कंधों की हड्डियाँ ज़मीन पर रखें और घुटने मुड़े रहने दें।',
+  'guide.bodyweight-floor-reverse-crunch.mistakes.0':
+    'ऊपर जाने के लिए पैरों को झटका न दें और घुटने सीधे न करें।',
   'guide.bodyweight-reverse-lunge.scope': 'बॉडीवेट रिवर्स लंज',
   'guide.bodyweight-reverse-lunge.setup.0':
     'पैरों को कूल्हों की चौड़ाई पर रखें और हाथ बगल में छोड़कर खड़े हों।',

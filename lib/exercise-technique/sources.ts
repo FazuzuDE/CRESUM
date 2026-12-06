@@ -591,6 +591,12 @@ export const techniqueSources = {
     url: 'https://www.crisis.org.uk/media/242164/exercises-to-do-at-home-4.pdf#page=9',
     checkedOn: '2026-12-06',
   },
+  'ace-floor-reverse-crunch': {
+    publisher: 'American Council on Exercise',
+    title: 'Reverse Ab Crunch',
+    url: 'https://www.acefitness.org/resources/everyone/exercise-library/76/reverse-crunch/',
+    checkedOn: '2026-12-06',
+  },
   'hss-posterior': {
     publisher: 'Hospital for Special Surgery',
     title: 'Posterior chain: dumbbell RDL, floor bridge and reverse lunge',

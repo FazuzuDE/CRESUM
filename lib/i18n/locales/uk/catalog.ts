@@ -133,6 +133,8 @@ export default {
     'Підйоми на носки стоячи без ваги',
   'catalog.exercise.dumbbell-standing-calf-raise':
     'Підйоми на носки стоячи з гантелями',
+  'catalog.exercise.bodyweight-floor-reverse-crunch':
+    'Зворотні скручування лежачи на підлозі',
   'catalog.exercise.bodyweight-reverse-lunge': 'Випади назад без ваги',
   'catalog.exercise.dumbbell-reverse-lunge': 'Зворотні випади з гантелями',
   'catalog.exercise.bulgarian-split-squat': 'Болгарські спліт-присідання',

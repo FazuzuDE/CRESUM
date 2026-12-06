@@ -824,6 +824,15 @@ export default {
     'ให้แขนอยู่นิ่งและลงน้ำหนักที่ส่วนหน้าของเท้าทั้งสองข้างให้เท่ากัน',
   'guide.dumbbell-standing-calf-raise.mistakes.0':
     'อย่าเด้ง อย่าทิ้งน้ำหนักไปที่ขอบเท้าด้านนอก และอย่าใช้เข่าช่วยส่งแรง',
+  'guide.bodyweight-floor-reverse-crunch.scope': 'รีเวิร์สครันช์บนพื้น',
+  'guide.bodyweight-floor-reverse-crunch.setup.0':
+    'นอนหงาย วางฝ่ามือคว่ำข้างลำตัว ให้ไหล่แนบพื้น งอเข่าแล้วยกเท้าขึ้น',
+  'guide.bodyweight-floor-reverse-crunch.movement.0':
+    'หายใจออกและม้วนเชิงกรานเข้าหาซี่โครงให้ก้นกบยกขึ้นเล็กน้อย จากนั้นลดเชิงกรานกลับสู่ท่าเริ่มช้า ๆ',
+  'guide.bodyweight-floor-reverse-crunch.checks.0':
+    'ให้ศีรษะและสะบักแนบพื้น และงอเข่าไว้ตลอดการเคลื่อนไหว',
+  'guide.bodyweight-floor-reverse-crunch.mistakes.0':
+    'อย่าเหวี่ยงขาหรือเหยียดเข่าเพื่อให้ยกได้สูงขึ้น',
   'guide.bodyweight-reverse-lunge.scope': 'รีเวิร์สลันจ์ด้วยน้ำหนักตัว',
   'guide.bodyweight-reverse-lunge.setup.0':
     'ยืนให้เท้าห่างกันเท่าความกว้างสะโพกและปล่อยแขนข้างลำตัว',

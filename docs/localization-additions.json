@@ -5498,5 +5498,77 @@
     "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'dumbbell-standing-calf-raise'",
     "kind": "internal",
     "reason": "Stable exercise, equipment, artwork or source identifier."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 807,
+    "text": "Floor Reverse Crunch",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1381,
+    "text": "Floor Reverse Crunch",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'bodyweight-floor-reverse-crunch'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1383,
+    "text": "Lie on your back with palms down at your sides, shoulders resting on the floor, knees bent and feet lifted.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'bodyweight-floor-reverse-crunch'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1386,
+    "text": "Exhale and curl your pelvis toward your ribs until your tailbone lifts slightly. Lower the pelvis slowly to the starting position.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'bodyweight-floor-reverse-crunch'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1389,
+    "text": "Keep your head and shoulder blades down and your knees bent throughout.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'bodyweight-floor-reverse-crunch'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1392,
+    "text": "Do not swing your legs or straighten your knees to gain height.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'bodyweight-floor-reverse-crunch'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1395,
+    "text": "ace-floor-reverse-crunch",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'bodyweight-floor-reverse-crunch'",
+    "kind": "internal",
+    "reason": "Stable exercise, equipment, artwork or source identifier."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 3,
+    "text": "American Council on Exercise",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'ace-floor-reverse-crunch'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original reference title or publisher."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 596,
+    "text": "Reverse Ab Crunch",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'ace-floor-reverse-crunch'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original reference title or publisher."
   }
 ]

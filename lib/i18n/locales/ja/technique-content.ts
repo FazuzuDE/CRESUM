@@ -985,6 +985,15 @@ export default {
     '腕を動かさず、両足の前側に均等に体重をかけます。',
   'guide.dumbbell-standing-calf-raise.mistakes.0':
     '反動をつけたり、足の外側に体重をかけたり、膝で勢いをつけたりしないでください。',
+  'guide.bodyweight-floor-reverse-crunch.scope': '床で行うリバースクランチ',
+  'guide.bodyweight-floor-reverse-crunch.setup.0':
+    '仰向けになり、体の横で手のひらを床につけます。肩を床につけたまま、膝を曲げて足を浮かせます。',
+  'guide.bodyweight-floor-reverse-crunch.movement.0':
+    '息を吐きながら骨盤を肋骨へ向けて丸め、尾骨を少し浮かせます。骨盤をゆっくり開始位置に戻します。',
+  'guide.bodyweight-floor-reverse-crunch.checks.0':
+    '頭と肩甲骨は床につけ、膝を曲げたまま動きます。',
+  'guide.bodyweight-floor-reverse-crunch.mistakes.0':
+    '高く上げようとして脚を振ったり、膝を伸ばしたりしないでください。',
   'guide.bodyweight-reverse-lunge.scope': '自重リバースランジ',
   'guide.bodyweight-reverse-lunge.setup.0':
     '足を腰幅に開いて立ち、腕は体の横に下ろします。',

@@ -1043,6 +1043,16 @@ export default {
     'Houd je armen stil en verdeel de druk gelijkmatig over beide voorvoeten.',
   'guide.dumbbell-standing-calf-raise.mistakes.0':
     'Veer niet, rol niet op de buitenranden van je voeten en zet niet af met je knieën.',
+  'guide.bodyweight-floor-reverse-crunch.scope':
+    'Omgekeerde crunch op de vloer',
+  'guide.bodyweight-floor-reverse-crunch.setup.0':
+    'Ga op je rug liggen met je handpalmen naast je op de vloer. Houd je schouders op de grond en til je voeten op met gebogen knieën.',
+  'guide.bodyweight-floor-reverse-crunch.movement.0':
+    'Adem uit en rol je bekken naar je ribben tot je stuitje een klein stukje omhoogkomt. Laat je bekken langzaam terugzakken.',
+  'guide.bodyweight-floor-reverse-crunch.checks.0':
+    'Houd je hoofd en schouderbladen op de vloer en je knieën gebogen.',
+  'guide.bodyweight-floor-reverse-crunch.mistakes.0':
+    'Zwaai niet met je benen en strek je knieën niet om hoger te komen.',
   'guide.bodyweight-reverse-lunge.scope':
     'Achterwaartse uitvalspas zonder gewicht',
   'guide.bodyweight-reverse-lunge.setup.0':

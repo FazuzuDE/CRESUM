@@ -1377,6 +1377,23 @@ export const techniqueCatalog = {
     revision: 1,
     sources: ['crisis-step-calf-raise'],
   },
+  'bodyweight-floor-reverse-crunch': {
+    scope: 'Floor Reverse Crunch',
+    setup: [
+      'Lie on your back with palms down at your sides, shoulders resting on the floor, knees bent and feet lifted.',
+    ],
+    movement: [
+      'Exhale and curl your pelvis toward your ribs until your tailbone lifts slightly. Lower the pelvis slowly to the starting position.',
+    ],
+    checks: [
+      'Keep your head and shoulder blades down and your knees bent throughout.',
+    ],
+    mistakes: [
+      'Do not swing your legs or straighten your knees to gain height.',
+    ],
+    revision: 1,
+    sources: ['ace-floor-reverse-crunch'],
+  },
   'bodyweight-reverse-lunge': {
     revision: 1,
     scope: 'Bodyweight Reverse Lunge',

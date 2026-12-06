@@ -107,6 +107,7 @@ export default {
   'catalog.exercise.bent-over-resistance-band-row': '弹力带俯身划船',
   'catalog.exercise.bodyweight-standing-calf-raise': '自重站姿提踵',
   'catalog.exercise.dumbbell-standing-calf-raise': '哑铃站姿提踵',
+  'catalog.exercise.bodyweight-floor-reverse-crunch': '地面反向卷腹',
   'catalog.exercise.bodyweight-reverse-lunge': '自重反向弓步',
   'catalog.exercise.dumbbell-reverse-lunge': '哑铃后撤箭步蹲',
   'catalog.exercise.bulgarian-split-squat': '保加利亚分腿蹲',

@@ -1009,6 +1009,15 @@ export default {
     'Jaga lengan tetap diam dan bagi tekanan secara merata pada kedua bagian depan kaki.',
   'guide.dumbbell-standing-calf-raise.mistakes.0':
     'Jangan memantul, menumpu pada sisi luar kaki, atau mendorong dengan lutut.',
+  'guide.bodyweight-floor-reverse-crunch.scope': 'Reverse crunch di lantai',
+  'guide.bodyweight-floor-reverse-crunch.setup.0':
+    'Berbaring telentang dengan telapak tangan di lantai di sisi tubuh. Biarkan bahu menempel, tekuk lutut, dan angkat kaki.',
+  'guide.bodyweight-floor-reverse-crunch.movement.0':
+    'Embuskan napas dan gulung panggul ke arah tulang rusuk hingga tulang ekor sedikit terangkat. Turunkan panggul perlahan ke posisi awal.',
+  'guide.bodyweight-floor-reverse-crunch.checks.0':
+    'Pertahankan kepala dan tulang belikat di lantai dan lutut tetap tertekuk.',
+  'guide.bodyweight-floor-reverse-crunch.mistakes.0':
+    'Jangan mengayun kaki atau meluruskan lutut untuk mengangkat panggul lebih tinggi.',
   'guide.bodyweight-reverse-lunge.scope': 'Reverse lunge dengan berat badan',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Berdiri dengan kaki selebar pinggul dan lengan di sisi tubuh.',

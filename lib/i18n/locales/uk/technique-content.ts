@@ -1032,6 +1032,16 @@ export default {
     'Тримайте руки нерухомо й рівномірно спирайтеся на передню частину обох стоп.',
   'guide.dumbbell-standing-calf-raise.mistakes.0':
     'Не пружиньте, не перекочуйтеся на зовнішні краї стоп і не відштовхуйтеся колінами.',
+  'guide.bodyweight-floor-reverse-crunch.scope':
+    'Зворотні скручування лежачи на підлозі',
+  'guide.bodyweight-floor-reverse-crunch.setup.0':
+    'Ляжте на спину й покладіть долоні на підлогу обабіч тіла. Плечі залиште на підлозі, зігніть коліна й підніміть стопи.',
+  'guide.bodyweight-floor-reverse-crunch.movement.0':
+    'На видиху підкрутіть таз до ребер, злегка піднявши куприк. Повільно опустіть таз у початкове положення.',
+  'guide.bodyweight-floor-reverse-crunch.checks.0':
+    'Тримайте голову й лопатки на підлозі, а коліна зігнутими протягом руху.',
+  'guide.bodyweight-floor-reverse-crunch.mistakes.0':
+    'Не розгойдуйте ноги й не випрямляйте коліна, щоб піднятися вище.',
   'guide.bodyweight-reverse-lunge.scope': 'Випади назад без ваги',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Станьте прямо, стопи на ширині таза, руки вздовж тулуба.',

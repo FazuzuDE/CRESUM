@@ -1022,6 +1022,15 @@ export default {
     'Mantém os braços imóveis e distribui a pressão de forma uniforme na parte da frente dos dois pés.',
   'guide.dumbbell-standing-calf-raise.mistakes.0':
     'Não ressaltes, não passes o peso para as bordas externas dos pés nem uses os joelhos para ganhar balanço.',
+  'guide.bodyweight-floor-reverse-crunch.scope': 'Crunch inverso no chão',
+  'guide.bodyweight-floor-reverse-crunch.setup.0':
+    'Deite-se de costas com as palmas no chão ao lado do corpo. Mantenha os ombros apoiados e eleve os pés com os joelhos fletidos.',
+  'guide.bodyweight-floor-reverse-crunch.movement.0':
+    'Expire e enrole a bacia em direção às costelas até levantar ligeiramente o cóccix. Baixe a bacia devagar até à posição inicial.',
+  'guide.bodyweight-floor-reverse-crunch.checks.0':
+    'Mantenha a cabeça e as omoplatas no chão e os joelhos fletidos.',
+  'guide.bodyweight-floor-reverse-crunch.mistakes.0':
+    'Não balance as pernas nem estique os joelhos para subir mais.',
   'guide.bodyweight-reverse-lunge.scope': 'Afundo atrás sem peso',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Fica de pé com os pés à largura das ancas e os braços ao lado do corpo.',

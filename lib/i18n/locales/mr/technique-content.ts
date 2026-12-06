@@ -887,6 +887,15 @@ export default {
     'हात स्थिर ठेवा आणि दोन्ही पायांच्या पुढील भागांवर सारखा दाब द्या.',
   'guide.dumbbell-standing-calf-raise.mistakes.0':
     'उसळी घेऊ नका, पायांच्या बाहेरील कडांवर भार देऊ नका आणि गुडघ्यांनी जोर लावू नका.',
+  'guide.bodyweight-floor-reverse-crunch.scope': 'जमिनीवर रिव्हर्स क्रंच',
+  'guide.bodyweight-floor-reverse-crunch.setup.0':
+    'पाठीवर झोपा आणि तळहात शरीराच्या बाजूला जमिनीवर ठेवा. खांदे जमिनीवर ठेवून गुडघे वाकवा आणि पाय उचला.',
+  'guide.bodyweight-floor-reverse-crunch.movement.0':
+    'श्वास सोडताना श्रोणी बरगड्यांकडे वळवा, जेणेकरून माकडहाड थोडे वर येईल. श्रोणी हळूच सुरुवातीच्या स्थितीत आणा.',
+  'guide.bodyweight-floor-reverse-crunch.checks.0':
+    'डोके आणि खांद्यांची पाती जमिनीवर ठेवा आणि गुडघे वाकलेले ठेवा.',
+  'guide.bodyweight-floor-reverse-crunch.mistakes.0':
+    'जास्त उंच जाण्यासाठी पाय झोके देऊ नका किंवा गुडघे सरळ करू नका.',
   'guide.bodyweight-reverse-lunge.scope': 'बॉडीवेट रिव्हर्स लंज',
   'guide.bodyweight-reverse-lunge.setup.0':
     'पाय नितंबांच्या रुंदीएवढे अंतर ठेवून उभे राहा आणि हात शरीराच्या बाजूला ठेवा.',

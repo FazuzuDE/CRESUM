@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'bodyweight-floor-reverse-crunch': [
+      'reverse crunch trên sàn',
+      'gập bụng ngược không tạ',
+    ],
     'dumbbell-standing-calf-raise': [
       'đứng nâng gót cầm tạ đơn',
       'nhón gót đứng với tạ tay',

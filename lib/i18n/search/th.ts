@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-floor-reverse-crunch': ['ครันช์ย้อนกลับบนพื้น', 'รีเวิร์สครันช์ไม่ใช้น้ำหนัก'],
     'dumbbell-standing-calf-raise': ['ยืนยกส้นเท้าถือดัมเบล', 'ดัมเบลคาล์ฟเรส'],
     'bodyweight-standing-calf-raise': [
       'ยืนยกส้นเท้าไม่ใช้เวท',

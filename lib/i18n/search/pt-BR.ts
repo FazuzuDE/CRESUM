@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-floor-reverse-crunch': [
+      'abdominais reversos no chão',
+      'crunch inverso no chão',
+    ],
     'dumbbell-standing-calf-raise': [
       'panturrilha em pé com halteres',
       'elevações de calcanhar com halteres',

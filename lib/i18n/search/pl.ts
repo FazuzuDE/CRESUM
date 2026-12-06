@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-floor-reverse-crunch': [
+      'odwrotne brzuszki na podłodze',
+      'odwrotne spięcie brzucha bez obciążenia',
+    ],
     'dumbbell-standing-calf-raise': [
       'wspięcie na palce z hantlami',
       'wspięcia na łydki z hantlami',

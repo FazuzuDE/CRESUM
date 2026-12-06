@@ -1328,6 +1328,21 @@ export default flattenTechniqueText({
       'Ne rebondissez pas, ne roulez pas sur l’extérieur des pieds et ne prenez pas d’élan avec les genoux.',
     ],
   },
+  'bodyweight-floor-reverse-crunch': {
+    scope: 'Crunch inversé au sol',
+    setup: [
+      'Allongez-vous sur le dos, paumes au sol de chaque côté, épaules posées. Soulevez les pieds en gardant les genoux fléchis.',
+    ],
+    movement: [
+      'Expirez et enroulez le bassin vers les côtes pour décoller légèrement le coccyx. Ramenez lentement le bassin au sol.',
+    ],
+    checks: [
+      'Gardez la tête et les omoplates au sol et les genoux fléchis tout au long du mouvement.',
+    ],
+    mistakes: [
+      'Ne balancez pas les jambes et ne tendez pas les genoux pour monter plus haut.',
+    ],
+  },
   'bodyweight-reverse-lunge': {
     scope: 'Fente arrière au poids du corps',
     setup: [

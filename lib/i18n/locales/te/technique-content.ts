@@ -894,6 +894,15 @@ export default {
     'చేతులను కదపకుండా రెండు పాదాల ముందుభాగాలపై ఒత్తిడిని సమంగా ఉంచండి.',
   'guide.dumbbell-standing-calf-raise.mistakes.0':
     'ఎగరవద్దు, పాదాల బయటి అంచులపైకి బరువు మార్చవద్దు, మోకాళ్లతో నెట్టవద్దు.',
+  'guide.bodyweight-floor-reverse-crunch.scope': 'నేలపై రివర్స్ క్రంచ్',
+  'guide.bodyweight-floor-reverse-crunch.setup.0':
+    'వీపుపై పడుకొని చేతి అరలను శరీరానికి రెండు వైపులా నేలపై ఉంచండి. భుజాలను నేలపైనే ఉంచి మోకాళ్లు వంచి పాదాలను ఎత్తండి.',
+  'guide.bodyweight-floor-reverse-crunch.movement.0':
+    'శ్వాస వదులుతూ కటిని పక్కటెముకల వైపు ముడిచి తోకెముకను కొద్దిగా పైకి ఎత్తండి. కటిని నెమ్మదిగా ప్రారంభ స్థితికి దించండి.',
+  'guide.bodyweight-floor-reverse-crunch.checks.0':
+    'తల, భుజపు ఎముకలు నేలపై ఉండాలి. మోకాళ్లను వంచే ఉంచండి.',
+  'guide.bodyweight-floor-reverse-crunch.mistakes.0':
+    'ఎక్కువ ఎత్తుకు వెళ్లడానికి కాళ్లను ఊపకండి లేదా మోకాళ్లను నిటారుగా చేయకండి.',
   'guide.bodyweight-reverse-lunge.scope': 'శరీర బరువుతో రివర్స్ లంజ్',
   'guide.bodyweight-reverse-lunge.setup.0':
     'పాదాలను నడుము వెడల్పులో ఉంచి, చేతులను పక్కలకు వదిలి నిటారుగా నిలబడండి.',

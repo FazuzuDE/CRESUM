@@ -983,6 +983,15 @@ export default {
     'Nehýbejte pažemi a zatěžujte rovnoměrně přední části obou chodidel.',
   'guide.dumbbell-standing-calf-raise.mistakes.0':
     'Nepružte, nepřeklápějte se na vnější hrany chodidel a neodrážejte se koleny.',
+  'guide.bodyweight-floor-reverse-crunch.scope': 'Obrácené zkracovačky na zemi',
+  'guide.bodyweight-floor-reverse-crunch.setup.0':
+    'Lehněte si na záda, dlaně položte vedle těla na zem, ramena nechte na podlaze a zvedněte chodidla s pokrčenými koleny.',
+  'guide.bodyweight-floor-reverse-crunch.movement.0':
+    'S výdechem přitáhněte pánev k žebrům, až se kostrč mírně zvedne. Pánev pomalu vraťte na zem.',
+  'guide.bodyweight-floor-reverse-crunch.checks.0':
+    'Hlava a lopatky zůstávají na podlaze, kolena stále pokrčená.',
+  'guide.bodyweight-floor-reverse-crunch.mistakes.0':
+    'Nešvihejte nohama ani nenapínejte kolena, abyste se dostali výš.',
   'guide.bodyweight-reverse-lunge.scope': 'Výpad vzad bez závaží',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Postav se s chodidly na šířku boků a pažemi podél těla.',

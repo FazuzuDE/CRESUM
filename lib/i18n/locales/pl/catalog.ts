@@ -144,6 +144,8 @@ export default {
     'Wspięcia na palce stojąc bez obciążenia',
   'catalog.exercise.dumbbell-standing-calf-raise':
     'Wspięcia na palce stojąc z hantlami',
+  'catalog.exercise.bodyweight-floor-reverse-crunch':
+    'Odwrotne spięcia brzucha na podłodze',
   'catalog.exercise.bodyweight-reverse-lunge': 'Zakrok bez obciążenia',
   'catalog.exercise.dumbbell-reverse-lunge': 'Zakroki z hantlami',
   'catalog.exercise.bulgarian-split-squat': 'Przysiad bułgarski',

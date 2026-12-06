@@ -1315,6 +1315,21 @@ export default flattenTechniqueText({
       'Nicht wippen, nicht auf die Fußaußenkanten rollen und nicht aus den Knien abdrücken.',
     ],
   },
+  'bodyweight-floor-reverse-crunch': {
+    scope: 'Reverse Crunch am Boden',
+    setup: [
+      'Lege dich auf den Rücken, die Handflächen seitlich auf den Boden. Lass die Schultern liegen und hebe die Füße mit gebeugten Knien an.',
+    ],
+    movement: [
+      'Atme aus und rolle das Becken zu den Rippen, bis sich das Steißbein leicht hebt. Senke das Becken langsam zurück in die Ausgangsposition.',
+    ],
+    checks: [
+      'Kopf und Schulterblätter bleiben am Boden, die Knie bleiben gebeugt.',
+    ],
+    mistakes: [
+      'Hole keinen Schwung mit den Beinen und strecke die Knie nicht, um höher zu kommen.',
+    ],
+  },
   'bodyweight-reverse-lunge': {
     scope: 'Rückwärts-Ausfallschritt ohne Gewicht',
     setup: ['Stehe hüftbreit, die Arme locker neben dem Körper.'],

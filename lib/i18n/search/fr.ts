@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-floor-reverse-crunch': [
+      'crunchs inversés au sol',
+      'enroulement du bassin au sol',
+      'crunch inversé sans charge',
+    ],
     'dumbbell-standing-calf-raise': [
       'élévations de mollets avec haltères',
       'élévations des talons avec haltères',

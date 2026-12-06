@@ -129,6 +129,7 @@ export default {
     'Wadenheben im Stehen ohne Gewicht',
   'catalog.exercise.dumbbell-standing-calf-raise':
     'Wadenheben im Stehen mit Kurzhanteln',
+  'catalog.exercise.bodyweight-floor-reverse-crunch': 'Reverse Crunch am Boden',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Rückwärts-Ausfallschritt ohne Gewicht',
   'catalog.exercise.dumbbell-reverse-lunge':

@@ -811,6 +811,15 @@ export default {
     '保持双臂不动，让双脚前脚掌均匀受力。',
   'guide.dumbbell-standing-calf-raise.mistakes.0':
     '不要弹跳、将重心滚向双脚外侧，或借膝盖发力。',
+  'guide.bodyweight-floor-reverse-crunch.scope': '地面反向卷腹',
+  'guide.bodyweight-floor-reverse-crunch.setup.0':
+    '仰卧，双手放在身体两侧，掌心贴地。双肩不离地，屈膝抬脚。',
+  'guide.bodyweight-floor-reverse-crunch.movement.0':
+    '呼气时将骨盆向肋骨方向卷起，让尾骨稍稍离地，再缓慢将骨盆放回起始位置。',
+  'guide.bodyweight-floor-reverse-crunch.checks.0':
+    '全程让头部和肩胛骨贴地，膝盖保持弯曲。',
+  'guide.bodyweight-floor-reverse-crunch.mistakes.0':
+    '不要靠摆腿或伸直膝盖来抬得更高。',
   'guide.bodyweight-reverse-lunge.scope': '自重反向弓步',
   'guide.bodyweight-reverse-lunge.setup.0':
     '双脚与髋同宽站立，双臂自然垂在身体两侧。',

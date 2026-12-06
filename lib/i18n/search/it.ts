@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-floor-reverse-crunch': [
+      'crunch inversi a terra',
+      'crunch inverso a corpo libero',
+    ],
     'dumbbell-standing-calf-raise': [
       'calf raise con manubri',
       'sollevamenti dei talloni con manubri',
