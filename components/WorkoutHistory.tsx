@@ -41,6 +41,7 @@ import {
   formatNumber,
 } from '@/lib/i18n/format';
 import { localizedHistoryFilterLabel } from '@/lib/i18n/history';
+import { goalMessage } from '@/lib/i18n/program';
 import type { WeightDisplay } from '@/lib/i18n/measurements';
 import type { Translate } from '@/lib/i18n/messages';
 
@@ -117,6 +118,7 @@ export function WorkoutHistory({
   }, [selectedId]);
 
   if (selected) {
+    const phase = selected.programSlot?.phase;
     const timer = cardioHistory?.get(selected.id);
     const cardio = timer && findExercise(timer.exerciseId);
     const elapsed = timer && cardioElapsed(timer, completedAt(selected));
@@ -145,6 +147,15 @@ export function WorkoutHistory({
         </View>
         <GlassCard style={s.detailCard}>
           <Text style={s.detailTitle}>{selected.name}</Text>
+          {phase ? (
+            <>
+              <Text style={s.exerciseName}>{phase.name}</Text>
+              <Text style={s.metadata}>{t(goalMessage[phase.goal])}</Text>
+              {phase.instructions ? (
+                <Text style={s.metadata}>{phase.instructions}</Text>
+              ) : null}
+            </>
+          ) : null}
           {selected.deload ? (
             <Text style={s.metadata}>{t('deload.title')}</Text>
           ) : null}

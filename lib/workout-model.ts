@@ -1,5 +1,6 @@
 import type { WorkoutTimeContext } from './workout-time';
 import type { DeloadWeek } from './training-programs/deload';
+import type { ProgramPhaseSnapshot } from './training-programs/model';
 import type { RegionalMuscleRoles } from './exercise-muscle-roles';
 import type {
   EquipmentId,
@@ -91,6 +92,7 @@ export type ProgramSlotContext = {
   weekIndex: number;
   slotIndex: number;
   date: string;
+  phase?: ProgramPhaseSnapshot;
 };
 export type WorkoutSuperset = {
   exerciseIds: [string, string];

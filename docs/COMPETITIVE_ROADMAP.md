@@ -33,6 +33,17 @@ edit must not rewrite completed workouts or their historical context. Verify a
 multi-week plan with a deload, including transitions, edits and recovery after
 relaunch. Existing single-phase programs keep their current behavior.
 
+The schedule can read phase definitions stored with an assignment. A phase
+covers one or more weeks and provides a goal, instructions and set or repetition
+targets for existing exercises. The existing weekday rotation continues through
+phase boundaries. A week outside the phase ranges uses the base plan. First
+session reduction and manual deload use the phase-adjusted targets.
+
+The schedule displays the current phase. A started workout captures its
+phase details alongside the applied exercise targets. The history view reads
+that snapshot. The app still needs an editor to create and change phases from
+the schedule.
+
 ### P1 — Fast text entry for sets
 
 Add an optional offline path into the existing set editor. For example,
