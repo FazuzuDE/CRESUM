@@ -3,6 +3,16 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-floor-crunch': [
+      'floor crunches',
+      'bodyweight crunches',
+      'ab crunch on floor',
+      'crunches without weights',
+      'floor crunch',
+      'bodyweight crunch',
+      'lying abdominal crunch',
+      'abdominal crunches on the floor',
+    ],
     'chest-supported-t-bar-row': [
       'chest supported t bar rows',
       'incline t-bar row',

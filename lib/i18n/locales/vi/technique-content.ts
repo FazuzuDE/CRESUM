@@ -886,6 +886,15 @@ export default {
     'Giữ chân trên bàn đạp và ngực áp vào đệm.',
   'guide.chest-supported-t-bar-row.mistakes.0':
     'Không giật cần tạ hoặc nhún vai.',
+  'guide.bodyweight-floor-crunch.scope': 'Gập bụng trên sàn',
+  'guide.bodyweight-floor-crunch.setup.0':
+    'Nằm ngửa, gập gối và đặt lòng bàn chân trên sàn. Đặt nhẹ đầu ngón tay sau đầu và mở khuỷu tay sang hai bên.',
+  'guide.bodyweight-floor-crunch.movement.0':
+    'Thở ra khi cuộn người đưa xương sườn về phía xương chậu và nhấc bả vai khỏi sàn. Hít vào khi hạ xuống chậm.',
+  'guide.bodyweight-floor-crunch.checks.0':
+    'Giữ thắt lưng, xương chậu và bàn chân trên sàn. Thả lỏng cổ.',
+  'guide.bodyweight-floor-crunch.mistakes.0':
+    'Không dùng tay kéo đầu hoặc gập người đến tư thế ngồi.',
   'guide.bodyweight-reverse-lunge.scope': 'Chùng chân lùi không tạ',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Đứng hai chân rộng bằng hông, hai tay thả dọc thân người.',

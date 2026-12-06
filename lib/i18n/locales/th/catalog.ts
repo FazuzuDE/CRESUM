@@ -107,6 +107,7 @@ export default {
   'catalog.exercise.kettlebell-goblet-squat': 'ก็อบเล็ตสควอตด้วยเคตเทิลเบล',
   'catalog.exercise.bodyweight-inverted-row': 'อินเวิร์ตเต็ดโรว์ด้วยน้ำหนักตัว',
   'catalog.exercise.chest-supported-t-bar-row': 'ทีบาร์โรว์แบบมีที่รองอก',
+  'catalog.exercise.bodyweight-floor-crunch': 'ครันช์หน้าท้องบนพื้น',
   'catalog.exercise.bodyweight-reverse-lunge': 'รีเวิร์สลันจ์ด้วยน้ำหนักตัว',
   'catalog.exercise.dumbbell-reverse-lunge': 'ลันจ์ถอยหลังด้วยดัมเบล',
   'catalog.exercise.bulgarian-split-squat': 'บัลแกเรียนสปลิตสควอตด้วยดัมเบล',

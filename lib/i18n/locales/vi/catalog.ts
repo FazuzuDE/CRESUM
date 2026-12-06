@@ -114,6 +114,7 @@ export default {
   'catalog.exercise.bodyweight-inverted-row':
     'Kéo người ngang dưới xà bằng trọng lượng cơ thể',
   'catalog.exercise.chest-supported-t-bar-row': 'Kéo tạ chữ T có tựa ngực',
+  'catalog.exercise.bodyweight-floor-crunch': 'Gập bụng trên sàn',
   'catalog.exercise.bodyweight-reverse-lunge': 'Chùng chân lùi không tạ',
   'catalog.exercise.dumbbell-reverse-lunge': 'Chùng chân lùi với tạ đơn',
   'catalog.exercise.bulgarian-split-squat': 'Squat tách chân kiểu Bulgaria',

@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-floor-crunch': ['地面捲腹', '徒手捲腹', '無負重捲腹'],
     'chest-supported-t-bar-row': [
       '胸部支撐T槓划船',
       '俯臥T槓划船',

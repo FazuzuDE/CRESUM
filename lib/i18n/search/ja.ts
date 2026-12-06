@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'bodyweight-floor-crunch': [
+      'フロアクランチ',
+      '自重クランチ',
+      '重りなしクランチ',
+    ],
     'chest-supported-t-bar-row': [
       'チェストサポーテッドTバーロウ',
       '胸当て付きTバーロー',

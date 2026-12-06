@@ -115,6 +115,7 @@ export default {
   'catalog.exercise.kettlebell-goblet-squat': 'Kettlebell ile goblet squat',
   'catalog.exercise.bodyweight-inverted-row': 'Vücut ağırlığıyla ters row',
   'catalog.exercise.chest-supported-t-bar-row': 'Göğüs destekli T-bar row',
+  'catalog.exercise.bodyweight-floor-crunch': 'Yerde crunch',
   'catalog.exercise.bodyweight-reverse-lunge': 'Vücut ağırlığıyla geriye hamle',
   'catalog.exercise.dumbbell-reverse-lunge': 'Dambılla geri hamle',
   'catalog.exercise.bulgarian-split-squat': 'Bulgar squat',

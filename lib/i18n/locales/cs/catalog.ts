@@ -128,6 +128,7 @@ export default {
   'catalog.exercise.bodyweight-inverted-row': 'Přítahy pod hrazdou nadhmatem',
   'catalog.exercise.chest-supported-t-bar-row':
     'Přítahy T-osy s oporou hrudníku',
+  'catalog.exercise.bodyweight-floor-crunch': 'Zkracovačky na zemi',
   'catalog.exercise.bodyweight-reverse-lunge': 'Výpad vzad bez závaží',
   'catalog.exercise.dumbbell-reverse-lunge': 'Výpady vzad s jednoručkami',
   'catalog.exercise.bulgarian-split-squat': 'Bulharský dřep',

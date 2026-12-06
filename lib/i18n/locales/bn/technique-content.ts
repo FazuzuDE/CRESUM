@@ -872,6 +872,15 @@ export default {
     'পা পাদানিতে রাখুন এবং বুক প্যাড থেকে সরাবেন না।',
   'guide.chest-supported-t-bar-row.mistakes.0':
     'লিভারে ঝাঁকুনি দেবেন না, কাঁধও উঁচু করবেন না।',
+  'guide.bodyweight-floor-crunch.scope': 'মেঝেতে অ্যাব ক্রাঞ্চ',
+  'guide.bodyweight-floor-crunch.setup.0':
+    'চিত হয়ে শুয়ে হাঁটু ভাঁজ করুন এবং পায়ের পাতা মেঝেতে রাখুন। আঙুলের ডগা মাথার পেছনে রাখুন, কনুই দুপাশে খোলা রাখুন।',
+  'guide.bodyweight-floor-crunch.movement.0':
+    'শ্বাস ছেড়ে পাঁজর শ্রোণির দিকে আনুন এবং কাঁধের পাতা মেঝে থেকে তুলুন। শ্বাস নিতে নিতে ধীরে নামুন।',
+  'guide.bodyweight-floor-crunch.checks.0':
+    'কোমরের নিচের অংশ, শ্রোণি ও পা মেঝেতে রাখুন। ঘাড় শিথিল রাখুন।',
+  'guide.bodyweight-floor-crunch.mistakes.0':
+    'হাত দিয়ে মাথা টানবেন না, পুরোপুরি উঠে বসবেন না।',
   'guide.bodyweight-reverse-lunge.scope': 'বডিওয়েট রিভার্স লাঞ্জ',
   'guide.bodyweight-reverse-lunge.setup.0':
     'পা নিতম্বের সমান ফাঁক রেখে দাঁড়ান, হাত শরীরের পাশে রাখুন।',

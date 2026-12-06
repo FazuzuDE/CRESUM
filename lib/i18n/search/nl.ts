@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-floor-crunch': [
+      'crunches op de vloer',
+      'buikcrunch zonder gewicht',
+      'crunch met lichaamsgewicht',
+    ],
     'chest-supported-t-bar-row': [
       't-bar roeien met borststeun',
       'hellende t-bar row met borststeun',

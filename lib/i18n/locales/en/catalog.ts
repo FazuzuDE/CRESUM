@@ -89,6 +89,7 @@ export default {
   "catalog.exercise.captains-chair-knee-raise": "Captain’s Chair Knee Raise",
   "catalog.exercise.hanging-straight-leg-raise": "Hanging Straight Leg Raise",
   "catalog.exercise.hanging-knee-raise": "Hanging Knee Raise",
+  "catalog.exercise.bodyweight-floor-crunch": "Bodyweight Floor Crunch",
   "catalog.exercise.cable-crunch": "Cable Crunch",
   "catalog.exercise.seated-abdominal-crunch": "Seated machine crunch",
   "catalog.exercise.rotary-torso": "Seated torso rotation",

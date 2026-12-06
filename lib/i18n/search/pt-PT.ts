@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-floor-crunch': [
+      'abdominais no chão sem peso',
+      'crunches no chão',
+      'crunch abdominal sem carga',
+    ],
     'chest-supported-t-bar-row': [
       'remada T com apoio peitoral',
       'remada na máquina T com peito apoiado',

@@ -3,6 +3,7 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'bodyweight-floor-crunch': ['كرنش أرضي', 'تمرين كرنش للبطن بدون أوزان'],
     'chest-supported-t-bar-row': [
       'سحب تي بار مع مسند الصدر',
       'تجديف ببار T مع إسناد الصدر',

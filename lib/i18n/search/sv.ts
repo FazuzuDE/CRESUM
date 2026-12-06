@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-floor-crunch': ['crunches på golvet', 'magcrunch utan vikter'],
     'chest-supported-t-bar-row': [
       'bröststödd t-bar-rodd',
       'lutande t-stångsrodd med bröststöd',

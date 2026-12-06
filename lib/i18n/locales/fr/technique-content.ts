@@ -1268,6 +1268,21 @@ export default flattenTechniqueText({
     checks: ['Garde les pieds en place et la poitrine contre le coussin.'],
     mistakes: ['Évite les à-coups et ne hausse pas les épaules.'],
   },
+  'bodyweight-floor-crunch': {
+    scope: 'Crunch au sol au poids du corps',
+    setup: [
+      'Allongez-vous sur le dos, genoux fléchis et pieds à plat. Posez le bout des doigts derrière la tête et gardez les coudes ouverts.',
+    ],
+    movement: [
+      'Expirez en rapprochant les côtes du bassin et en décollant les omoplates. Inspirez en redescendant lentement.',
+    ],
+    checks: [
+      'Gardez les lombaires, le bassin et les pieds au sol, la nuque détendue.',
+    ],
+    mistakes: [
+      'Ne tirez pas sur la tête et ne remontez pas jusqu’à la position assise.',
+    ],
+  },
   'bodyweight-reverse-lunge': {
     scope: 'Fente arrière au poids du corps',
     setup: [

@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-floor-crunch': ['నేలపై క్రంచెస్', 'బరువు లేకుండా క్రంచ్'],
     'chest-supported-t-bar-row': ['చెస్ట్ సపోర్టెడ్ టీ బార్ రో', 'ఛాతీ సపోర్ట్ టీ బార్ రో'],
     'bodyweight-inverted-row': [
       'ఇన్వర్టెడ్ రో',

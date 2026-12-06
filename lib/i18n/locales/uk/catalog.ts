@@ -126,6 +126,7 @@ export default {
   'catalog.exercise.bodyweight-inverted-row':
     'Австралійські підтягування прямим хватом',
   'catalog.exercise.chest-supported-t-bar-row': 'Тяга Т-грифа з упором грудьми',
+  'catalog.exercise.bodyweight-floor-crunch': 'Скручування лежачи на підлозі',
   'catalog.exercise.bodyweight-reverse-lunge': 'Випади назад без ваги',
   'catalog.exercise.dumbbell-reverse-lunge': 'Зворотні випади з гантелями',
   'catalog.exercise.bulgarian-split-squat': 'Болгарські спліт-присідання',

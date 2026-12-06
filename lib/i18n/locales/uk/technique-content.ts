@@ -994,6 +994,15 @@ export default {
     'Тримай стопи на платформі, а груди біля подушки протягом усього руху.',
   'guide.chest-supported-t-bar-row.mistakes.0':
     'Не смикай важіль і не піднімай плечі до вух.',
+  'guide.bodyweight-floor-crunch.scope': 'Скручування лежачи на підлозі',
+  'guide.bodyweight-floor-crunch.setup.0':
+    'Ляжте на спину, зігніть коліна й поставте стопи на підлогу. Злегка підтримуйте потилицю кінчиками пальців, лікті розведіть.',
+  'guide.bodyweight-floor-crunch.movement.0':
+    'На видиху наблизьте ребра до таза й підніміть лопатки. На вдиху повільно опустіться.',
+  'guide.bodyweight-floor-crunch.checks.0':
+    'Поперек, таз і стопи залишаються на підлозі. Тримайте шию розслабленою.',
+  'guide.bodyweight-floor-crunch.mistakes.0':
+    'Не тягніть голову руками й не піднімайтеся до положення сидячи.',
   'guide.bodyweight-reverse-lunge.scope': 'Випади назад без ваги',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Станьте прямо, стопи на ширині таза, руки вздовж тулуба.',

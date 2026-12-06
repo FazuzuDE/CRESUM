@@ -3,6 +3,16 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-floor-crunch': [
+      'Bodencrunch',
+      'Bodencrunches',
+      'Bauchcrunches am Boden',
+      'Crunches ohne Gewicht',
+      'Bauchcrunch am Boden',
+      'Boden-Crunch',
+      'Crunch am Boden',
+      'Crunch ohne Gewicht',
+    ],
     'chest-supported-t-bar-row': [
       'T Bar Rudern mit Bruststütze',
       'brustgestütztes T-Bar-Rudern',

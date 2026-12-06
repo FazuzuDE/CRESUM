@@ -573,6 +573,12 @@ export const techniqueSources = {
     url: 'https://atlantisstrength.com/gym-equipment/pw625',
     checkedOn: '2026-12-05',
   },
+  'ace-floor-crunch': {
+    publisher: 'American Council on Exercise',
+    title: 'Crunch',
+    url: 'https://www.acefitness.org/resources/everyone/exercise-library/52/crunch/',
+    checkedOn: '2026-12-06',
+  },
   'hss-posterior': {
     publisher: 'Hospital for Special Surgery',
     title: 'Posterior chain: dumbbell RDL, floor bridge and reverse lunge',

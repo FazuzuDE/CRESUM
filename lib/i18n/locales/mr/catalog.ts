@@ -111,6 +111,7 @@ export default {
   'catalog.exercise.kettlebell-goblet-squat': 'गॉब्लेट स्क्वॅट',
   'catalog.exercise.bodyweight-inverted-row': 'बॉडीवेट इन्व्हर्टेड रो',
   'catalog.exercise.chest-supported-t-bar-row': 'छातीला आधार देऊन टी-बार रो',
+  'catalog.exercise.bodyweight-floor-crunch': 'जमिनीवर ॲब क्रंच',
   'catalog.exercise.bodyweight-reverse-lunge': 'बॉडीवेट रिव्हर्स लंज',
   'catalog.exercise.dumbbell-reverse-lunge': 'डंबेल रिव्हर्स लंज',
   'catalog.exercise.bulgarian-split-squat': 'बल्गेरियन स्प्लिट स्क्वॅट',

@@ -108,6 +108,7 @@ export default {
   'captains-chair-knee-raise': 'captains-chair-knee-raise',
   'hanging-straight-leg-raise': 'hanging-straight-leg-raise',
   'hanging-knee-raise': 'hanging-knee-raise',
+  'bodyweight-floor-crunch': 'bodyweight-floor-crunch',
   'cable-crunch': 'cable-crunch',
   'seated-abdominal-crunch': 'seated-abdominal-crunch',
   'rotary-torso': 'rotary-torso',

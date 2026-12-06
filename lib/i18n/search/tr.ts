@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-floor-crunch': [
+      'yerde abdominal crunch',
+      'ağırlıksız crunch',
+      'vücut ağırlığıyla crunch',
+    ],
     'chest-supported-t-bar-row': [
       'göğüs destekli T bar çekiş',
       'göğüs dayamalı T bar row',

@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-floor-crunch': [
+      'spięcie brzucha na podłodze',
+      'spięcia brzucha bez obciążenia',
+    ],
     'chest-supported-t-bar-row': [
       'wiosłowanie sztangą T z podparciem klatki',
       'wiosłowanie półsztangą z oparciem klatki',

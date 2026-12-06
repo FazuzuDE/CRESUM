@@ -851,6 +851,15 @@ export default {
     'पाय पादफलकांवर आणि छाती पॅडवरच ठेवा.',
   'guide.chest-supported-t-bar-row.mistakes.0':
     'लीव्हरला झटका देऊ नका आणि खांदे उचलू नका.',
+  'guide.bodyweight-floor-crunch.scope': 'जमिनीवर ॲब क्रंच',
+  'guide.bodyweight-floor-crunch.setup.0':
+    'पाठीवर झोपा, गुडघे वाका आणि तळपाय जमिनीवर ठेवा. बोटांची टोके डोक्याच्या मागे हलके ठेवा आणि कोपरे बाजूला उघडे ठेवा.',
+  'guide.bodyweight-floor-crunch.movement.0':
+    'श्वास सोडत बरगड्या श्रोणीकडे आणा आणि खांद्यांची पाती वर उचला. श्वास घेत हळूहळू खाली या.',
+  'guide.bodyweight-floor-crunch.checks.0':
+    'कंबरेचा खालचा भाग, श्रोणी आणि तळपाय जमिनीवर ठेवा. मान सैल ठेवा.',
+  'guide.bodyweight-floor-crunch.mistakes.0':
+    'हातांनी डोके ओढू नका किंवा पूर्णपणे उठून बसू नका.',
   'guide.bodyweight-reverse-lunge.scope': 'बॉडीवेट रिव्हर्स लंज',
   'guide.bodyweight-reverse-lunge.setup.0':
     'पाय नितंबांच्या रुंदीएवढे अंतर ठेवून उभे राहा आणि हात शरीराच्या बाजूला ठेवा.',

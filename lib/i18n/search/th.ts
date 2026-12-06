@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-floor-crunch': ['แอบครันช์บนพื้น', 'ครันช์ไม่ใช้น้ำหนัก'],
     'chest-supported-t-bar-row': ['ทีบาร์โรว์พิงอก', 'ทีบาร์โรว์แบบประคองหน้าอก'],
     'bodyweight-inverted-row': [
       'อินเวิร์ตเต็ดโรว์',

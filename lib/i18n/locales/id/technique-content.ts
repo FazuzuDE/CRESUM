@@ -970,6 +970,15 @@ export default {
     'Jaga kaki tetap di pijakan dan dada menempel pada bantalan.',
   'guide.chest-supported-t-bar-row.mistakes.0':
     'Jangan menyentak tuas atau mengangkat bahu.',
+  'guide.bodyweight-floor-crunch.scope': 'Crunch perut di lantai',
+  'guide.bodyweight-floor-crunch.setup.0':
+    'Berbaring telentang dengan lutut ditekuk dan telapak kaki menapak di lantai. Letakkan ujung jari di belakang kepala dan buka siku ke samping.',
+  'guide.bodyweight-floor-crunch.movement.0':
+    'Buang napas saat mendekatkan tulang rusuk ke panggul dan mengangkat tulang belikat. Tarik napas saat turun perlahan.',
+  'guide.bodyweight-floor-crunch.checks.0':
+    'Jaga punggung bawah, panggul, dan kaki tetap di lantai. Rilekskan leher.',
+  'guide.bodyweight-floor-crunch.mistakes.0':
+    'Jangan menarik kepala dengan tangan atau bangkit hingga duduk.',
   'guide.bodyweight-reverse-lunge.scope': 'Reverse lunge dengan berat badan',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Berdiri dengan kaki selebar pinggul dan lengan di sisi tubuh.',

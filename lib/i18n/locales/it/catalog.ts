@@ -126,6 +126,7 @@ export default {
   'catalog.exercise.bodyweight-inverted-row': 'Rematore inverso a corpo libero',
   'catalog.exercise.chest-supported-t-bar-row':
     'Rematore a T con appoggio al petto',
+  'catalog.exercise.bodyweight-floor-crunch': 'Crunch addominale a terra',
   'catalog.exercise.bodyweight-reverse-lunge':
     'Affondo indietro a corpo libero',
   'catalog.exercise.dumbbell-reverse-lunge': 'Affondi indietro con manubri',

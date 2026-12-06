@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-floor-crunch': [
+      'zkracovačka na podlaze',
+      'zkracovačky bez závaží',
+    ],
     'chest-supported-t-bar-row': [
       'přítahy T tyče s oporou prsou',
       'přítahy T-osy na stroji s oporou hrudi',

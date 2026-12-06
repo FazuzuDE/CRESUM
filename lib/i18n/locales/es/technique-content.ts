@@ -969,6 +969,15 @@ export default {
     'Mantén los pies apoyados y el pecho en contacto con la almohadilla.',
   'guide.chest-supported-t-bar-row.mistakes.0':
     'No tires de golpe ni eleves los hombros.',
+  'guide.bodyweight-floor-crunch.scope': 'Crunch abdominal en el suelo',
+  'guide.bodyweight-floor-crunch.setup.0':
+    'Túmbate boca arriba con las rodillas flexionadas y los pies apoyados. Coloca las yemas de los dedos detrás de la cabeza y mantén los codos abiertos.',
+  'guide.bodyweight-floor-crunch.movement.0':
+    'Suelta el aire mientras acercas las costillas a la pelvis y elevas los omóplatos. Toma aire al bajar despacio.',
+  'guide.bodyweight-floor-crunch.checks.0':
+    'Mantén la zona lumbar, la pelvis y los pies en el suelo y el cuello relajado.',
+  'guide.bodyweight-floor-crunch.mistakes.0':
+    'No tires de la cabeza con las manos ni te incorpores hasta sentarte.',
   'guide.bodyweight-reverse-lunge.scope': 'Zancada hacia atrás sin peso',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Ponte de pie con los pies a la anchura de las caderas y los brazos a los lados.',

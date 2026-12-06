@@ -1257,6 +1257,19 @@ export default flattenTechniqueText({
       'Ziehe den Hebel nicht ruckartig und hebe die Schultern nicht an.',
     ],
   },
+  'bodyweight-floor-crunch': {
+    scope: 'Crunches am Boden',
+    setup: [
+      'Lege dich auf den Rücken, beuge die Knie und stelle die Füße flach auf. Lege die Fingerspitzen an den Hinterkopf und halte die Ellbogen seitlich.',
+    ],
+    movement: [
+      'Atme aus, führe die Rippen zum Becken und hebe die Schulterblätter an. Senke dich beim Einatmen langsam ab.',
+    ],
+    checks: [
+      'Unterer Rücken, Becken und Füße bleiben am Boden. Lass den Nacken locker.',
+    ],
+    mistakes: ['Ziehe nicht am Kopf und richte dich nicht bis zum Sitzen auf.'],
+  },
   'bodyweight-reverse-lunge': {
     scope: 'Rückwärts-Ausfallschritt ohne Gewicht',
     setup: ['Stehe hüftbreit, die Arme locker neben dem Körper.'],

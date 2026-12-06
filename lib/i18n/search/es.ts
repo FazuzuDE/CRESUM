@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'bodyweight-floor-crunch': [
+      'crunches en el suelo',
+      'encogimientos abdominales en el suelo',
+      'crunch abdominal sin peso',
+    ],
     'chest-supported-t-bar-row': [
       'remo T con pecho apoyado',
       'remo en máquina T con soporte pectoral',

@@ -982,6 +982,15 @@ export default {
     'Hold føttene på platene og brystet mot puten.',
   'guide.chest-supported-t-bar-row.mistakes.0':
     'Ikke rykk eller trekk skuldrene opp.',
+  'guide.bodyweight-floor-crunch.scope': 'Crunch på gulvet',
+  'guide.bodyweight-floor-crunch.setup.0':
+    'Ligg på ryggen med bøyde knær og føttene flatt i gulvet. Legg fingertuppene bak hodet og hold albuene ut til siden.',
+  'guide.bodyweight-floor-crunch.movement.0':
+    'Pust ut mens du fører ribbeina mot bekkenet og løfter skulderbladene. Pust inn mens du senker deg rolig.',
+  'guide.bodyweight-floor-crunch.checks.0':
+    'Hold korsryggen, bekkenet og føttene mot gulvet. Slapp av i nakken.',
+  'guide.bodyweight-floor-crunch.mistakes.0':
+    'Ikke trekk i hodet med hendene eller reis deg helt opp til sittende.',
   'guide.bodyweight-reverse-lunge.scope': 'Bakoverutfall uten vekter',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stå med føttene i hoftebredde og armene langs siden.',

@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'bodyweight-floor-crunch': ['فرش پر کرنچ', 'بغیر وزن کرنچ'],
     'chest-supported-t-bar-row': [
       'چیسٹ سپورٹڈ ٹی بار رو',
       'سینے کی ٹیک کے ساتھ ٹی بار رو',

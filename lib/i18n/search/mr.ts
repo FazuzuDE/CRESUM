@@ -3,6 +3,7 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'bodyweight-floor-crunch': ['जमिनीवर क्रंच', 'वजनाशिवाय क्रंच'],
     'chest-supported-t-bar-row': [
       'चेस्ट सपोर्टेड टी बार रो',
       'छातीच्या आधारासह टी बार रो',

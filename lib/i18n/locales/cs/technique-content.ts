@@ -946,6 +946,15 @@ export default {
     'Nech chodidla na nášlapech a hrudník na opěrce.',
   'guide.chest-supported-t-bar-row.mistakes.0':
     'Netrhej pákou a nezvedej ramena k uším.',
+  'guide.bodyweight-floor-crunch.scope': 'Zkracovačky na zemi',
+  'guide.bodyweight-floor-crunch.setup.0':
+    'Lehněte si na záda, pokrčte kolena a položte chodidla celou plochou na zem. Konečky prstů dejte za hlavu a lokty nechte od sebe.',
+  'guide.bodyweight-floor-crunch.movement.0':
+    'S výdechem přibližte žebra k pánvi a zvedněte lopatky. S nádechem se pomalu vraťte dolů.',
+  'guide.bodyweight-floor-crunch.checks.0':
+    'Bedra, pánev a chodidla nechte na zemi a krk uvolněný.',
+  'guide.bodyweight-floor-crunch.mistakes.0':
+    'Netahejte rukama za hlavu a nezvedejte se až do sedu.',
   'guide.bodyweight-reverse-lunge.scope': 'Výpad vzad bez závaží',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Postav se s chodidly na šířku boků a pažemi podél těla.',

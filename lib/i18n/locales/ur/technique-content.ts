@@ -949,6 +949,15 @@ export default {
     'پاؤں پلیٹ فارم پر اور سینہ پیڈ سے لگا رہنے دیں۔',
   'guide.chest-supported-t-bar-row.mistakes.0':
     'لیور کو جھٹکے سے نہ کھینچیں اور کندھے نہ اٹھائیں۔',
+  'guide.bodyweight-floor-crunch.scope': 'فرش پر ایب کرنچ',
+  'guide.bodyweight-floor-crunch.setup.0':
+    'کمر کے بل لیٹیں، گھٹنے موڑیں اور پاؤں فرش پر جما دیں۔ انگلیوں کے سرے ہلکے سے سر کے پیچھے رکھیں اور کہنیاں کھلی رکھیں۔',
+  'guide.bodyweight-floor-crunch.movement.0':
+    'سانس چھوڑتے ہوئے پسلیاں پیڑو کی طرف لائیں اور کندھوں کی پچھلی ہڈیاں اٹھائیں۔ سانس لیتے ہوئے آہستہ نیچے آئیں۔',
+  'guide.bodyweight-floor-crunch.checks.0':
+    'کمر کا نچلا حصہ، پیڑو اور پاؤں فرش پر رکھیں۔ گردن ڈھیلی رکھیں۔',
+  'guide.bodyweight-floor-crunch.mistakes.0':
+    'ہاتھوں سے سر نہ کھینچیں اور اٹھ کر مکمل طور پر نہ بیٹھیں۔',
   'guide.bodyweight-reverse-lunge.scope': 'جسمانی وزن سے ریورس لنج',
   'guide.bodyweight-reverse-lunge.setup.0':
     'پاؤں کولہوں کی چوڑائی پر رکھ کر کھڑے ہوں اور بازو پہلوؤں میں رکھیں۔',

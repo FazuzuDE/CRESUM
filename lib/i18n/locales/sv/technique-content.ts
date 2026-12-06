@@ -969,6 +969,15 @@ export default {
     'Håll fötterna på plattorna och bröstet mot dynan.',
   'guide.chest-supported-t-bar-row.mistakes.0':
     'Undvik ryck och dra inte upp axlarna.',
+  'guide.bodyweight-floor-crunch.scope': 'Crunch på golvet',
+  'guide.bodyweight-floor-crunch.setup.0':
+    'Ligg på rygg med böjda knän och fötterna plant mot golvet. Lägg fingertopparna bakom huvudet och håll armbågarna åt sidorna.',
+  'guide.bodyweight-floor-crunch.movement.0':
+    'Andas ut när du för revbenen mot bäckenet och lyfter skulderbladen. Andas in på väg långsamt ned.',
+  'guide.bodyweight-floor-crunch.checks.0':
+    'Håll ländrygg, bäcken och fötter mot golvet och slappna av i nacken.',
+  'guide.bodyweight-floor-crunch.mistakes.0':
+    'Dra inte i huvudet och res dig inte hela vägen till sittande.',
   'guide.bodyweight-reverse-lunge.scope': 'Bakåtutfall utan vikt',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stå med fötterna höftbrett isär och armarna längs sidorna.',

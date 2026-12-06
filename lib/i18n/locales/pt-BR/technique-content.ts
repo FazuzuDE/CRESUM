@@ -952,6 +952,15 @@ export default {
     'Mantenha os pés nas plataformas e o peito apoiado.',
   'guide.chest-supported-t-bar-row.mistakes.0':
     'Não dê trancos nem encolha os ombros.',
+  'guide.bodyweight-floor-crunch.scope': 'Abdominal curto no chão',
+  'guide.bodyweight-floor-crunch.setup.0':
+    'Deite de costas com os joelhos flexionados e as plantas dos pés no chão. Encoste as pontas dos dedos atrás da cabeça e mantenha os cotovelos abertos.',
+  'guide.bodyweight-floor-crunch.movement.0':
+    'Solte o ar ao aproximar as costelas da pelve e tirar as escápulas do chão. Inspire ao descer devagar.',
+  'guide.bodyweight-floor-crunch.checks.0':
+    'Mantenha a lombar, a pelve e os pés no chão e relaxe o pescoço.',
+  'guide.bodyweight-floor-crunch.mistakes.0':
+    'Não puxe a cabeça com as mãos nem suba até ficar sentado.',
   'guide.bodyweight-reverse-lunge.scope': 'Afundo reverso sem peso',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Fique em pé com os pés na largura do quadril e os braços ao lado do corpo.',

@@ -858,6 +858,15 @@ export default {
     'పాదాలను ప్లాట్‌ఫారమ్‌లపై, ఛాతీని ప్యాడ్‌పై ఉంచండి.',
   'guide.chest-supported-t-bar-row.mistakes.0':
     'లీవర్‌ను ఒక్కసారిగా లాగవద్దు, భుజాలను పైకి లేపవద్దు.',
+  'guide.bodyweight-floor-crunch.scope': 'నేలపై అబ్ క్రంచ్',
+  'guide.bodyweight-floor-crunch.setup.0':
+    'వీపుపై పడుకుని మోకాళ్లు వంచి, అరికాళ్లను నేలపై ఉంచండి. వేళ్ల చివరలను తల వెనుక తేలికగా ఉంచి మోచేతులను పక్కలకు తెరిచి ఉంచండి.',
+  'guide.bodyweight-floor-crunch.movement.0':
+    'శ్వాస వదులుతూ పక్కటెముకలను కటి వైపు తీసుకొచ్చి భుజపు ఎముకలను పైకెత్తండి. శ్వాస తీసుకుంటూ నెమ్మదిగా కిందికి రండి.',
+  'guide.bodyweight-floor-crunch.checks.0':
+    'నడుము కింది భాగం, కటి, పాదాలు నేలపైనే ఉంచండి. మెడను సడలించండి.',
+  'guide.bodyweight-floor-crunch.mistakes.0':
+    'చేతులతో తలను లాగకండి. పూర్తిగా పైకి లేచి కూర్చోకండి.',
   'guide.bodyweight-reverse-lunge.scope': 'శరీర బరువుతో రివర్స్ లంజ్',
   'guide.bodyweight-reverse-lunge.setup.0':
     'పాదాలను నడుము వెడల్పులో ఉంచి, చేతులను పక్కలకు వదిలి నిటారుగా నిలబడండి.',

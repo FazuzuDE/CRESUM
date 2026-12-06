@@ -61,6 +61,10 @@ const chestSupportedTBarRowPair = {
   start: require('../assets/exercises/chest-supported-t-bar-row/start.webp'),
   finish: require('../assets/exercises/chest-supported-t-bar-row/finish.webp'),
 } as const;
+const bodyweightFloorCrunchPair = {
+  start: require('../assets/exercises/bodyweight-floor-crunch/start.webp'),
+  finish: require('../assets/exercises/bodyweight-floor-crunch/finish.webp'),
+} as const;
 const bodyweightReverseLungePair = {
   start: require('../assets/exercises/bodyweight-reverse-lunge/start.webp'),
   finish: require('../assets/exercises/bodyweight-reverse-lunge/finish.webp'),
@@ -499,6 +503,10 @@ const femalePairs: Readonly<
     start: require('../assets/exercises/chest-supported-t-bar-row/female/start.webp'),
     finish: require('../assets/exercises/chest-supported-t-bar-row/female/finish.webp'),
   },
+  'bodyweight-floor-crunch': {
+    start: require('../assets/exercises/bodyweight-floor-crunch/female/start.webp'),
+    finish: require('../assets/exercises/bodyweight-floor-crunch/female/finish.webp'),
+  },
   'bodyweight-reverse-lunge': {
     start: require('../assets/exercises/bodyweight-reverse-lunge/female/start.webp'),
     finish: require('../assets/exercises/bodyweight-reverse-lunge/female/finish.webp'),
@@ -880,6 +888,8 @@ export function resolveExerciseArtwork(
     return bodyweightInvertedRowPair[phase];
   if (variantId === 'chest-supported-t-bar-row')
     return chestSupportedTBarRowPair[phase];
+  if (variantId === 'bodyweight-floor-crunch')
+    return bodyweightFloorCrunchPair[phase];
   if (variantId === 'bodyweight-reverse-lunge')
     return bodyweightReverseLungePair[phase];
   if (variantId === 'bodyweight-glute-bridge')

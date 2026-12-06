@@ -978,6 +978,15 @@ export default {
     'Utrzymuj stopy na platformach, a klatkę przy poduszce.',
   'guide.chest-supported-t-bar-row.mistakes.0':
     'Nie szarp dźwignią i nie unoś barków.',
+  'guide.bodyweight-floor-crunch.scope': 'Spięcia brzucha na podłodze',
+  'guide.bodyweight-floor-crunch.setup.0':
+    'Połóż się na plecach, ugnij kolana i oprzyj całe stopy o podłoże. Oprzyj opuszki palców o tył głowy i rozstaw łokcie.',
+  'guide.bodyweight-floor-crunch.movement.0':
+    'Z wydechem zbliż żebra do miednicy i unieś łopatki. Z wdechem powoli się opuść.',
+  'guide.bodyweight-floor-crunch.checks.0':
+    'Dolna część pleców, miednica i stopy pozostają na podłodze. Rozluźnij szyję.',
+  'guide.bodyweight-floor-crunch.mistakes.0':
+    'Nie ciągnij głowy rękami i nie unoś tułowia aż do siadu.',
   'guide.bodyweight-reverse-lunge.scope': 'Zakrok bez obciążenia',
   'guide.bodyweight-reverse-lunge.setup.0':
     'Stań ze stopami na szerokość bioder i ramionami wzdłuż tułowia.',

@@ -3,6 +3,7 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'bodyweight-floor-crunch': ['gập bụng không tạ', 'crunch trên sàn'],
     'chest-supported-t-bar-row': [
       'kéo máy T-bar có đệm ngực',
       'T-bar row tựa ngực',
