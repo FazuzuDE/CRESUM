@@ -179,6 +179,19 @@ export default flattenTechniqueText({
     ],
     mistakes: ['Federe unten nicht. Sichere den Hebel, bevor du aussteigst.'],
   },
+  'sissy-squat-machine': {
+    scope: 'Sissy-Kniebeuge am Gerät',
+    setup: [
+      'Lege die Waden an das hintere Polster und fixiere die Füße unter der vorderen Rolle.',
+    ],
+    movement: [
+      'Verschränke die Arme, beuge die Knie kontrolliert und richte dich wieder auf.',
+    ],
+    checks: [
+      'Lass beide Füße auf der Plattform und die Unterschenkel am Polster.',
+    ],
+    mistakes: ['Federe unten nicht und lass die Knie nicht nach innen fallen.'],
+  },
   'single-leg-dumbbell-rdl': {
     scope: 'Einbeiniges rumänisches Kreuzheben mit Kurzhanteln',
     setup: [

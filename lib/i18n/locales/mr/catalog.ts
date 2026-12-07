@@ -18,6 +18,7 @@ export default {
   'catalog.exercise.plate-loaded-incline-chest-press':
     'प्लेट लावलेल्या यंत्रावर इनक्लाइन चेस्ट प्रेस',
   'catalog.exercise.plate-loaded-v-squat': 'प्लेट लावलेल्या यंत्रावर व्ही स्क्वॅट',
+  'catalog.exercise.sissy-squat-machine': 'यंत्रावर सिसी स्क्वॅट',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'डंबेलसह एका पायावर रोमानियन डेडलिफ्ट',
   'catalog.exercise.bodyweight-glute-bridge': 'शरीराच्या वजनाने ग्लूट ब्रिज',

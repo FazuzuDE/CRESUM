@@ -121,6 +121,15 @@ export default {
     'পায়ের পাতা সমানভাবে ঠেকিয়ে হাঁটু আঙুলের দিকে রাখুন।',
   'guide.plate-loaded-v-squat.mistakes.0':
     'নিচ থেকে ঝটকা দিয়ে উঠবেন না। নামার আগে লিভার লক করুন।',
+  'guide.sissy-squat-machine.scope': 'মেশিনে সিসি স্কোয়াট',
+  'guide.sissy-squat-machine.setup.0':
+    'পিণ্ডলি পেছনের প্যাডে ঠেকিয়ে পা সামনের রোলারের নিচে রাখুন।',
+  'guide.sissy-squat-machine.movement.0':
+    'হাত বুকের ওপর ভাঁজ করুন, হাঁটু ভাঁজ করে ধীরে নামুন, তারপর দাঁড়ান।',
+  'guide.sissy-squat-machine.checks.0':
+    'দুই পা বেদিতে এবং পায়ের পেছন প্যাডে ঠেকিয়ে রাখুন।',
+  'guide.sissy-squat-machine.mistakes.0':
+    'নিচে ঝটকা দেবেন না বা হাঁটু ভেতরে ঢুকতে দেবেন না।',
   'guide.single-leg-dumbbell-rdl.scope':
     'ডাম্বেল দিয়ে এক পায়ে রোমানিয়ান ডেডলিফট',
   'guide.single-leg-dumbbell-rdl.setup.0':

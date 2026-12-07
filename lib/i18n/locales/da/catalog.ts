@@ -19,6 +19,7 @@ export default {
   'catalog.exercise.plate-loaded-incline-chest-press':
     'Skrå brystpres i skivebelastet maskine',
   'catalog.exercise.plate-loaded-v-squat': 'V-squat i skivebelastet maskine',
+  'catalog.exercise.sissy-squat-machine': 'Sissy squat i maskine',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Rumænsk dødløft på ét ben med håndvægte',
   'catalog.exercise.bodyweight-glute-bridge': 'Hofteløft med kropsvægt',

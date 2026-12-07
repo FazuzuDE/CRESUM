@@ -124,6 +124,15 @@ export default {
     'Giữ bàn chân áp bệ và cho gối hướng theo mũi chân.',
   'guide.plate-loaded-v-squat.mistakes.0':
     'Không nảy ở đáy. Khóa cần đòn trước khi bước ra.',
+  'guide.sissy-squat-machine.scope': 'Sissy squat với máy',
+  'guide.sissy-squat-machine.setup.0':
+    'Tựa bắp chân vào đệm sau và giữ bàn chân dưới con lăn trước.',
+  'guide.sissy-squat-machine.movement.0':
+    'Khoanh tay, gập gối để hạ người có kiểm soát rồi đứng lên.',
+  'guide.sissy-squat-machine.checks.0':
+    'Giữ hai bàn chân trên bệ và bắp chân áp vào đệm.',
+  'guide.sissy-squat-machine.mistakes.0':
+    'Không nảy ở đáy hoặc để đầu gối đổ vào trong.',
   'guide.single-leg-dumbbell-rdl.scope': 'Deadlift Romania một chân với tạ đơn',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'Cầm một quả tạ mỗi tay. Đứng trên một chân, hơi gập gối chân trụ.',

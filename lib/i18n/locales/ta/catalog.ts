@@ -21,6 +21,7 @@ export default {
   'catalog.exercise.plate-loaded-incline-chest-press':
     'எடைத் தகடு இயந்திரத்தில் சாய்வு மார்பு அழுத்தம்',
   'catalog.exercise.plate-loaded-v-squat': 'எடைத் தகடு இயந்திரத்தில் V ஸ்குவாட்',
+  'catalog.exercise.sissy-squat-machine': 'இயந்திரத்தில் சிசி ஸ்குவாட்',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'டம்பல்களுடன் ஒரு கால் ருமேனிய டெட்லிஃப்ட்',
   'catalog.exercise.bodyweight-glute-bridge': 'உடல் எடையுடன் குளூட் பிரிட்ஜ்',

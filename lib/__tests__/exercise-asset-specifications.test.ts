@@ -255,6 +255,7 @@ describe('exercise asset specifications', () => {
             'kneeling-ab-wheel-rollout',
             'plate-loaded-incline-chest-press',
             'plate-loaded-v-squat',
+            'sissy-squat-machine',
             'single-leg-dumbbell-rdl',
             'lying-dumbbell-triceps-extension',
             'bodyweight-floor-reverse-crunch',

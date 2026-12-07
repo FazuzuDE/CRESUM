@@ -78,6 +78,12 @@ export const techniqueSources = {
     url: 'https://www.lifefitness.com/en-gb/catalog/strength-training/plate-loaded/plate-loaded-v-squat',
     checkedOn: '2026-12-07',
   },
+  'legend-fitness-sissy-squat': {
+    publisher: 'Legend Fitness',
+    title: 'Sissy Squat Machine',
+    url: 'https://www.legendfitness.com/product/sissy-squat/',
+    checkedOn: '2026-12-07',
+  },
   'ace-bodyweight-squat': {
     publisher: 'American Council on Exercise',
     title: 'Bodyweight Squat',

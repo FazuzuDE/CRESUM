@@ -1774,6 +1774,23 @@ export const techniqueCatalog = {
     ],
     sources: ['hammer-strength-v-squat'],
   },
+  'sissy-squat-machine': {
+    revision: 1,
+    scope: 'Sissy Squat Machine',
+    setup: [
+      'Set your calves against the rear pad and secure your feet under the front roller.',
+    ],
+    movement: [
+      'Cross your arms, bend your knees to lower under control, then stand back up.',
+    ],
+    checks: [
+      'Keep both feet supported and your lower legs in contact with the pad.',
+    ],
+    mistakes: [
+      'Avoid bouncing at the bottom or letting your knees collapse inward.',
+    ],
+    sources: ['legend-fitness-sissy-squat'],
+  },
   'single-leg-dumbbell-rdl': {
     revision: 1,
     scope: 'Single-Leg Dumbbell Romanian Deadlift',

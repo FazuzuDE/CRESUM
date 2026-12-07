@@ -3,6 +3,14 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'sissy-squat-machine': [
+      'сисси присед',
+      'сисси приседания',
+      'сисси приседы',
+      'сиси присед',
+      'скамья сисси',
+      'тренажёр сисси скват',
+    ],
     'plate-loaded-v-squat': [
       'v присед',
       'присед в v тренажёре',

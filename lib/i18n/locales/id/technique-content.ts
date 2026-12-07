@@ -124,6 +124,15 @@ export default {
     'Jaga telapak kaki tetap rata dan arah lutut mengikuti jari kaki.',
   'guide.plate-loaded-v-squat.mistakes.0':
     'Jangan memantul di bawah. Kunci lagi tuas sebelum keluar.',
+  'guide.sissy-squat-machine.scope': 'Sissy Squat dengan Mesin',
+  'guide.sissy-squat-machine.setup.0':
+    'Sandarkan betis pada bantalan belakang dan selipkan kaki di bawah rol depan.',
+  'guide.sissy-squat-machine.movement.0':
+    'Silangkan lengan, tekuk lutut untuk turun perlahan, lalu kembali berdiri.',
+  'guide.sissy-squat-machine.checks.0':
+    'Jaga kedua kaki tetap bertumpu dan betis menyentuh bantalan.',
+  'guide.sissy-squat-machine.mistakes.0':
+    'Jangan memantul di bawah atau membiarkan lutut masuk ke dalam.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Deadlift Rumania satu kaki dengan dumbel',
   'guide.single-leg-dumbbell-rdl.setup.0':

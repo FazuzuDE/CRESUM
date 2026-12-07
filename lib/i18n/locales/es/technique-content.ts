@@ -126,6 +126,15 @@ export default {
     'Mantén los pies planos y orienta las rodillas en la dirección de los dedos.',
   'guide.plate-loaded-v-squat.mistakes.0':
     'No rebotes abajo. Vuelve a bloquear la palanca antes de salir.',
+  'guide.sissy-squat-machine.scope': 'Sentadilla sissy en máquina',
+  'guide.sissy-squat-machine.setup.0':
+    'Apoya las pantorrillas en la almohadilla trasera y asegura los pies bajo el rodillo delantero.',
+  'guide.sissy-squat-machine.movement.0':
+    'Cruza los brazos, flexiona las rodillas para bajar con control y vuelve a levantarte.',
+  'guide.sissy-squat-machine.checks.0':
+    'Mantén ambos pies apoyados y las pantorrillas en contacto con la almohadilla.',
+  'guide.sissy-squat-machine.mistakes.0':
+    'No rebotes abajo ni dejes que las rodillas se junten.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Peso muerto rumano a una pierna con mancuernas',
   'guide.single-leg-dumbbell-rdl.setup.0':

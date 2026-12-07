@@ -124,6 +124,15 @@ export default {
     'Chodidla nech celá opřená a kolena veď ve směru špiček.',
   'guide.plate-loaded-v-squat.mistakes.0':
     'Dole se neodrážej. Než vystoupíš, vrať páku do zarážky.',
+  'guide.sissy-squat-machine.scope': 'Sissy dřep na stroji',
+  'guide.sissy-squat-machine.setup.0':
+    'Opři lýtka o zadní podložku a zasuň chodidla pod přední válec.',
+  'guide.sissy-squat-machine.movement.0':
+    'Zkřiž ruce, pokrč kolena a pomalu se spusť, pak se vrať do stoje.',
+  'guide.sissy-squat-machine.checks.0':
+    'Nech chodidla na plošině a lýtka v kontaktu s podložkou.',
+  'guide.sissy-squat-machine.mistakes.0':
+    'Dole se neodrážej a nenech kolena padat dovnitř.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumunský mrtvý tah na jedné noze s jednoručkami',
   'guide.single-leg-dumbbell-rdl.setup.0':

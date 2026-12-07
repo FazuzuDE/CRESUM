@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'sissy-squat-machine': [
+      'sissy squat maskin',
+      'sissy squat bänk',
+      'sissy knäböj maskin',
+    ],
     'plate-loaded-v-squat': [
       'v knäböj med viktskivor',
       'v squat maskin',

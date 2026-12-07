@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'sissy-squat-machine': [
+      'sentadilla sissy máquina',
+      'sentadilla sissy en banco',
+      'banco sissy squat',
+    ],
     'plate-loaded-v-squat': [
       'sentadilla en v con discos',
       'sentadilla v en máquina',

@@ -123,6 +123,15 @@ export default {
     'Hold føttene flatt og før knærne i tærnes retning.',
   'guide.plate-loaded-v-squat.mistakes.0':
     'Ikke sprett i bunnen. Lås armen før du går ut av apparatet.',
+  'guide.sissy-squat-machine.scope': 'Sissy squat i apparat',
+  'guide.sissy-squat-machine.setup.0':
+    'Sett leggene mot bakputen og føttene under den fremre rullen.',
+  'guide.sissy-squat-machine.movement.0':
+    'Kryss armene, bøy knærne for å senke deg kontrollert og reis deg igjen.',
+  'guide.sissy-squat-machine.checks.0':
+    'Hold begge føttene støttet og leggene mot puten.',
+  'guide.sissy-squat-machine.mistakes.0':
+    'Ikke sprett i bunnen eller la knærne falle innover.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Ettbeins rumensk markløft med manualer',
   'guide.single-leg-dumbbell-rdl.setup.0':

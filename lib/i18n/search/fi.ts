@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'sissy-squat-machine': [
+      'sissy kyykky laitteessa',
+      'sissy squat laite',
+      'sissy kyykkypenkki',
+    ],
     'plate-loaded-v-squat': [
       'v kyykky levypainoilla',
       'v kyykkylaite',

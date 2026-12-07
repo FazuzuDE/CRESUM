@@ -1,0 +1,41 @@
+{
+  "exerciseId": "sissy-squat-machine",
+  "revision": 1,
+  "approvalDate": "2026-12-07",
+  "sourceStatus": "Owner-approved CRESUM frames. The rear calf pad, front roller and platform remain fixed. The exercise uses bodyweight alone. The manufacturer source is a comparable machine, not a confirmed identity.",
+  "techniqueReference": "https://www.legendfitness.com/product/sissy-squat/",
+  "export": {
+    "width": 887,
+    "height": 887,
+    "format": "webp",
+    "quality": 92,
+    "effort": 6,
+    "resized": false
+  },
+  "frames": [
+    {
+      "original": "male-start.png",
+      "originalSha256": "a1e52eac389ddb9957e08168864eae12350ce54a4f49eb27c57ae5d3b80a43df",
+      "asset": "assets/exercises/sissy-squat-machine/start.webp",
+      "assetSha256": "fb8cd8ba06536c656b436104054262e4bb76c43970ce0c288bf1263dbaedbf0a"
+    },
+    {
+      "original": "male-finish.png",
+      "originalSha256": "c45f762c2423a2858d63ced1598b22724060dca16054ac92ba8689aa17a307cb",
+      "asset": "assets/exercises/sissy-squat-machine/finish.webp",
+      "assetSha256": "aa1c71059f8a3d9448300ff0f476b12057b880a53da39c0265a05194b1798944"
+    },
+    {
+      "original": "female-start.png",
+      "originalSha256": "f91246706618d79750df5987f8db3c80b638e6109e1898c3b4a66cd4b9c92a10",
+      "asset": "assets/exercises/sissy-squat-machine/female/start.webp",
+      "assetSha256": "09047b5fe8c303c49099765fb01f3b7b457506c2cff0314cbc9b70d65698b05f"
+    },
+    {
+      "original": "female-finish.png",
+      "originalSha256": "5faf731d177c68eafce1bb804f7f7398bc68211a51f8a76e6809075d230594e8",
+      "asset": "assets/exercises/sissy-squat-machine/female/finish.webp",
+      "assetSha256": "a8a2b65561ebc157e4e08735e13baf5b8376807e1adaa7672dbbef18913b05d7"
+    }
+  ]
+}

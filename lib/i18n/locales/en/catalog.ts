@@ -69,6 +69,7 @@ export default {
   "catalog.exercise.barbell-front-squat": "Barbell Front Squat",
   "catalog.exercise.lever-belt-squat": "Lever Belt Squat",
   "catalog.exercise.plate-loaded-v-squat": "Plate-Loaded V-Squat",
+  "catalog.exercise.sissy-squat-machine": "Sissy Squat Machine",
   "catalog.exercise.machine-hack-squat": "45° Hack Squat (Machine)",
   "catalog.exercise.leg-press": "Leg Press",
   "catalog.exercise.smith-machine-squat": "Smith Machine Squat",

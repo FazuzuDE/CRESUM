@@ -121,6 +121,15 @@ export default {
     'पायांचे तळवे टेकवून ठेवा आणि गुडघे पायांच्या बोटांच्या दिशेने न्या.',
   'guide.plate-loaded-v-squat.mistakes.0':
     'खाली उसळी घेऊ नका. बाहेर पडण्यापूर्वी लीव्हर लॉक करा.',
+  'guide.sissy-squat-machine.scope': 'यंत्रावर सिसी स्क्वॅट',
+  'guide.sissy-squat-machine.setup.0':
+    'पोटऱ्या मागील पॅडला टेकवा आणि पाय पुढच्या रोलरखाली ठेवा.',
+  'guide.sissy-squat-machine.movement.0':
+    'हात छातीवर घडी घालून गुडघे वाकवत हळू खाली या आणि परत उभे राहा.',
+  'guide.sissy-squat-machine.checks.0':
+    'दोन्ही पाय आधारावर आणि पोटऱ्या पॅडला लागून ठेवा.',
+  'guide.sissy-squat-machine.mistakes.0':
+    'खाली उसळी घेऊ नका आणि गुडघे आत वळू देऊ नका.',
   'guide.single-leg-dumbbell-rdl.scope': 'डंबेलसह एका पायावर रोमानियन डेडलिफ्ट',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'प्रत्येक हातात एक डंबेल धरा. एका पायावर उभे राहा आणि त्या पायाचा गुडघा थोडा वाकवा.',

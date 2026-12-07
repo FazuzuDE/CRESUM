@@ -24,6 +24,7 @@ export default {
     'Press inclinado de pecho en máquina de discos',
   'catalog.exercise.plate-loaded-v-squat':
     'Sentadilla en V en máquina de discos',
+  'catalog.exercise.sissy-squat-machine': 'Sentadilla sissy en máquina',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Peso muerto rumano a una pierna con mancuernas',
   'catalog.exercise.bodyweight-glute-bridge':

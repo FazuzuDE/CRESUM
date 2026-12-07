@@ -122,6 +122,15 @@ export default {
     '발바닥을 발판에 붙이고 무릎은 발끝 방향으로 움직입니다.',
   'guide.plate-loaded-v-squat.mistakes.0':
     '바닥 구간에서 반동을 쓰지 말고 나오기 전에 레버를 잠급니다.',
+  'guide.sissy-squat-machine.scope': '머신 시시 스쿼트',
+  'guide.sissy-squat-machine.setup.0':
+    '종아리를 뒤 패드에 대고 앞 롤러 아래에 발을 고정합니다.',
+  'guide.sissy-squat-machine.movement.0':
+    '팔을 교차하고 무릎을 굽혀 천천히 내려갔다가 다시 일어납니다.',
+  'guide.sissy-squat-machine.checks.0':
+    '양발은 발판에 놓고 종아리는 패드에 댑니다.',
+  'guide.sissy-squat-machine.mistakes.0':
+    '아래에서 반동을 쓰거나 무릎을 안쪽으로 모으지 않습니다.',
   'guide.single-leg-dumbbell-rdl.scope': '덤벨 싱글 레그 루마니안 데드리프트',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '양손에 덤벨을 하나씩 들고 한 발로 섭니다. 지지하는 다리의 무릎을 살짝 굽힙니다.',

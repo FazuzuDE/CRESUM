@@ -126,6 +126,15 @@ export default {
     'Тримайте стопи повністю на платформі, а коліна ведіть у напрямку носків.',
   'guide.plate-loaded-v-squat.mistakes.0':
     'Не пружиньте внизу. Перед виходом зафіксуйте важіль.',
+  'guide.sissy-squat-machine.scope': 'Сісі-присідання в тренажері',
+  'guide.sissy-squat-machine.setup.0':
+    'Упріться литками в задню подушку та зафіксуйте стопи під переднім валиком.',
+  'guide.sissy-squat-machine.movement.0':
+    'Схрестіть руки, плавно зігніть коліна, опустіться й поверніться у стійку.',
+  'guide.sissy-squat-machine.checks.0':
+    'Тримайте обидві стопи на опорі, а литки біля подушки.',
+  'guide.sissy-squat-machine.mistakes.0':
+    'Не пружиньте внизу й не зводьте коліна досередини.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Румунська тяга на одній нозі з гантелями',
   'guide.single-leg-dumbbell-rdl.setup.0':

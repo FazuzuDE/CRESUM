@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'sissy-squat-machine': [
+      'máy sissy squat',
+      'ghế sissy squat',
+      'sissy squat có máy',
+    ],
     'plate-loaded-v-squat': [
       'máy v squat lắp đĩa',
       'squat chữ v máy bánh tạ',

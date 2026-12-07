@@ -111,6 +111,12 @@ export default {
     '腳掌全程貼住踏板，膝蓋與腳尖方向一致。',
   'guide.plate-loaded-v-squat.mistakes.0':
     '底部不要借反彈。離開前重新鎖住槓桿。',
+  'guide.sissy-squat-machine.scope': '器械西西深蹲',
+  'guide.sissy-squat-machine.setup.0': '小腿貼住後墊，雙腳固定在前滾輪下。',
+  'guide.sissy-squat-machine.movement.0':
+    '雙臂交叉，屈膝緩慢下蹲，再站回原位。',
+  'guide.sissy-squat-machine.checks.0': '雙腳保持支撐，小腿不離開後墊。',
+  'guide.sissy-squat-machine.mistakes.0': '底部不借反彈，不讓膝蓋向內扣。',
   'guide.single-leg-dumbbell-rdl.scope': '啞鈴單腿羅馬尼亞硬舉',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '雙手各握一支啞鈴，單腳站立，支撐腿膝蓋微彎。',

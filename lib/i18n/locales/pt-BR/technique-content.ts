@@ -127,6 +127,15 @@ export default {
     'Mantenha os pés planos e os joelhos na direção dos dedos.',
   'guide.plate-loaded-v-squat.mistakes.0':
     'Não quique embaixo. Trave a alavanca antes de sair.',
+  'guide.sissy-squat-machine.scope': 'Agachamento sissy na máquina',
+  'guide.sissy-squat-machine.setup.0':
+    'Encoste as panturrilhas na almofada traseira e prenda os pés sob o rolo dianteiro.',
+  'guide.sissy-squat-machine.movement.0':
+    'Cruze os braços, dobre os joelhos para descer com controle e volte a ficar de pé.',
+  'guide.sissy-squat-machine.checks.0':
+    'Mantenha os pés apoiados e as pernas em contato com a almofada.',
+  'guide.sissy-squat-machine.mistakes.0':
+    'Não quique embaixo nem deixe os joelhos caírem para dentro.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Levantamento terra romeno unilateral com halteres',
   'guide.single-leg-dumbbell-rdl.setup.0':

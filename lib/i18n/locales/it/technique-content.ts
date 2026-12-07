@@ -124,6 +124,15 @@ export default {
     'Tieni i piedi piatti e le ginocchia in linea con le punte.',
   'guide.plate-loaded-v-squat.mistakes.0':
     'Non rimbalzare in basso. Blocca la leva prima di uscire.',
+  'guide.sissy-squat-machine.scope': 'Sissy squat alla macchina',
+  'guide.sissy-squat-machine.setup.0':
+    'Appoggia i polpacci al cuscino posteriore e blocca i piedi sotto il rullo anteriore.',
+  'guide.sissy-squat-machine.movement.0':
+    'Incrocia le braccia, piega le ginocchia per scendere con controllo, poi rialzati.',
+  'guide.sissy-squat-machine.checks.0':
+    'Tieni i piedi appoggiati e i polpacci a contatto con il cuscino.',
+  'guide.sissy-squat-machine.mistakes.0':
+    'Non rimbalzare in basso e non lasciare cedere le ginocchia verso l’interno.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Stacco rumeno su una gamba con manubri',
   'guide.single-leg-dumbbell-rdl.setup.0':

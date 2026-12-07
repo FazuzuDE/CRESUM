@@ -23,6 +23,7 @@ export default {
     'Schuine borstdruk met schijven op een toestel',
   'catalog.exercise.plate-loaded-v-squat':
     'V-squat op een toestel met gewichtsschijven',
+  'catalog.exercise.sissy-squat-machine': 'Sissy squat op een toestel',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Eenbenige Roemeense deadlift met dumbbells',
   'catalog.exercise.bodyweight-glute-bridge':

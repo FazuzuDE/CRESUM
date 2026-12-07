@@ -123,6 +123,15 @@ export default {
     '足裏全体を足台につけ、膝をつま先と同じ方向に動かします。',
   'guide.plate-loaded-v-squat.mistakes.0':
     '一番下で反動を使わず、降りる前にレバーを固定します。',
+  'guide.sissy-squat-machine.scope': 'マシン・シシースクワット',
+  'guide.sissy-squat-machine.setup.0':
+    'ふくらはぎを後ろのパッドに当て、足を前側のローラーの下に入れます。',
+  'guide.sissy-squat-machine.movement.0':
+    '腕を組み、膝を曲げてゆっくり下がり、立ち上がります。',
+  'guide.sissy-squat-machine.checks.0':
+    '両足を足台につけ、ふくらはぎをパッドにつけたまま動きます。',
+  'guide.sissy-squat-machine.mistakes.0':
+    '一番下で反動を使わず、膝を内側に入れません。',
   'guide.single-leg-dumbbell-rdl.scope':
     'ダンベル・片脚ルーマニアンデッドリフト',
   'guide.single-leg-dumbbell-rdl.setup.0':
