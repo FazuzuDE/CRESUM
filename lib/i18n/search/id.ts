@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'single-arm-plate-loaded-shoulder-press': [
+      'single arm plate loaded shoulder press',
+      'shoulder press satu tangan mesin pelat',
+      'press bahu unilateral mesin piringan',
+    ],
     'single-leg-seated-leg-curl': [
       'seated leg curl sebelah kaki',
       'leg curl satu kaki duduk',

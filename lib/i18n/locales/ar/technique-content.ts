@@ -76,6 +76,16 @@ export default {
     'أبقِ الفخذ تحت الوسادة والحوض والظهر على المقعد. سجّل التكرارات للساق التي تحرّك الأسطوانة.',
   'guide.single-leg-seated-leg-curl.mistakes.0':
     'لا ترفع الحوض ولا تؤرجح الأسطوانة ولا تفرد الركبة فجأة.',
+  'guide.single-arm-plate-loaded-shoulder-press.scope':
+    'ضغط الكتف بذراع واحدة على جهاز الأوزان القرصية',
+  'guide.single-arm-plate-loaded-shoulder-press.setup.0':
+    'اضبط المقعد بحيث يكون المقبض قريباً من مستوى الكتف. ثبّت القدمين على الأرض وأسند الظهر وضع اليد الحرة على الفخذ.',
+  'guide.single-arm-plate-loaded-shoulder-press.movement.0':
+    'ادفع المقبض العامل للأعلى مع مسار الذراع الآلية دون لف الجذع، ثم اخفضه ببطء حتى مستوى الكتف.',
+  'guide.single-arm-plate-loaded-shoulder-press.checks.0':
+    'حافظ على استقامة المعصم مع الساعد وثبات الجذع. سجّل التكرارات للذراع التي تحرّك الرافعة.',
+  'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
+    'لا تساعد باليد الحرة ولا تقوّس أسفل الظهر ولا تدع الرافعة تسقط.',
   'guide.single-leg-dumbbell-rdl.scope':
     'الرفعة الميتة الرومانية بساق واحدة بالدمبل',
   'guide.single-leg-dumbbell-rdl.setup.0':

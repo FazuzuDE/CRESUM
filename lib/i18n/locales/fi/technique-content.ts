@@ -76,6 +76,16 @@ export default {
     'Pidä reisi tuen alla ja lantio ja selkä vasten istuinta. Kirjaa toistot rullaa liikuttavalle jalalle.',
   'guide.single-leg-seated-leg-curl.mistakes.0':
     'Älä nosta lantiota, heilauta rullaa tai ojenna polvea nykäisten.',
+  'guide.single-arm-plate-loaded-shoulder-press.scope':
+    'Yhden käden pystypunnerrus levypainolaitteessa',
+  'guide.single-arm-plate-loaded-shoulder-press.setup.0':
+    'Säädä istuin niin, että kahva on lähellä hartiakorkeutta. Pidä jalat lattiassa, selkä tuessa ja vapaa käsi reidellä.',
+  'guide.single-arm-plate-loaded-shoulder-press.movement.0':
+    'Punnerra työskentelevä kahva ylös vipuvarren liikerataa pitkin vartaloa kiertämättä. Laske hitaasti hartiatasolle.',
+  'guide.single-arm-plate-loaded-shoulder-press.checks.0':
+    'Pidä ranne kyynärvarren jatkeena ja vartalo paikallaan. Kirjaa toistot vipua liikuttavalle kädelle.',
+  'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
+    'Älä auta vapaalla kädellä, notkista alaselkää tai anna vivun pudota.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Yhden jalan romanialainen maastaveto käsipainoilla',
   'guide.single-leg-dumbbell-rdl.setup.0':

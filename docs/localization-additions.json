@@ -6650,5 +6650,77 @@
     "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'mayo-leg-curl'/ObjectLiteralExpression",
     "kind": "internal",
     "reason": "Stable single-leg seated curl technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 410,
+    "text": "Single-Arm Plate-Loaded Shoulder Press",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1708,
+    "text": "Single-Arm Plate-Loaded Shoulder Press",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'single-arm-plate-loaded-shoulder-press'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1710,
+    "text": "Adjust the seat so the handle is near shoulder height. Keep both feet planted, your back supported, and your free hand on your thigh.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'single-arm-plate-loaded-shoulder-press'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1713,
+    "text": "Press the working handle up along the lever path without twisting, then lower it slowly to shoulder height.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'single-arm-plate-loaded-shoulder-press'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1716,
+    "text": "Keep your wrist over your forearm and your torso steady. Log reps for the arm moving the lever.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'single-arm-plate-loaded-shoulder-press'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1719,
+    "text": "Do not push with your free hand, arch your lower back, or let the lever drop.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'single-arm-plate-loaded-shoulder-press'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1721,
+    "text": "hammer-strength-il-shoulder-press",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'single-arm-plate-loaded-shoulder-press'",
+    "kind": "internal",
+    "reason": "Stable single-arm plate-loaded shoulder press technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 45,
+    "text": "Hammer Strength",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'hammer-strength-il-shoulder-press'/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Stable single-arm plate-loaded shoulder press technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 46,
+    "text": "Plate-Loaded Iso-Lateral Shoulder Press",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'hammer-strength-il-shoulder-press'/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Stable single-arm plate-loaded shoulder press technique reference or approved artwork binding."
   }
 ]

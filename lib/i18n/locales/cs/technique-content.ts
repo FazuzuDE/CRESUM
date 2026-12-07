@@ -75,6 +75,16 @@ export default {
     'Stehno držte pod opěrkou a pánev i záda u sedáku. Opakování zapisujte pro nohu, která pohybuje válcem.',
   'guide.single-leg-seated-leg-curl.mistakes.0':
     'Nezvedejte pánev, nerozhoupávejte válec a nepropínejte koleno trhnutím.',
+  'guide.single-arm-plate-loaded-shoulder-press.scope':
+    'Tlaky na ramena jednou rukou na kotoučovém stroji',
+  'guide.single-arm-plate-loaded-shoulder-press.setup.0':
+    'Nastavte sedadlo tak, aby madlo bylo zhruba ve výšce ramene. Nechte chodidla na zemi, záda na opěradle a volnou ruku na stehně.',
+  'guide.single-arm-plate-loaded-shoulder-press.movement.0':
+    'Tlačte pracovní madlo nahoru po dráze páky bez otáčení trupu. Pomalu spusťte do úrovně ramene.',
+  'guide.single-arm-plate-loaded-shoulder-press.checks.0':
+    'Držte zápěstí v ose předloktí a trup v klidu. Opakování zapisujte pro ruku, která hýbe pákou.',
+  'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
+    'Nepomáhejte volnou rukou, neprohýbejte bedra a nenechte páku spadnout.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumunský mrtvý tah na jedné noze s jednoručkami',
   'guide.single-leg-dumbbell-rdl.setup.0':

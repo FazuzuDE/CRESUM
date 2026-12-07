@@ -74,6 +74,16 @@ export default {
     'উরু প্যাডের নিচে এবং নিতম্ব ও পিঠ সিটে রাখুন। যে পা রোলার নাড়ায়, তার পুনরাবৃত্তি লিখুন।',
   'guide.single-leg-seated-leg-curl.mistakes.0':
     'নিতম্ব তুলবেন না, রোলার দোলাবেন না এবং হাঁটু ঝটকা দিয়ে সোজা করবেন না।',
+  'guide.single-arm-plate-loaded-shoulder-press.scope':
+    'ওজনের প্লেট লাগানো মেশিনে এক হাতে শোল্ডার প্রেস',
+  'guide.single-arm-plate-loaded-shoulder-press.setup.0':
+    'হাতল কাঁধের কাছাকাছি উচ্চতায় রেখে সিট ঠিক করুন। দুই পা মেঝেতে, পিঠ ঠেকিয়ে এবং খালি হাত উরুতে রাখুন।',
+  'guide.single-arm-plate-loaded-shoulder-press.movement.0':
+    'ধড় না ঘুরিয়ে কাজের হাতল লিভারের পথে ওপরে ঠেলুন। ধীরে কাঁধের উচ্চতায় নামান।',
+  'guide.single-arm-plate-loaded-shoulder-press.checks.0':
+    'কবজি বাহুর নিচের অংশের সঙ্গে সোজা ও ধড় স্থির রাখুন। যে হাত লিভার নাড়ায়, তার পুনরাবৃত্তি লিখুন।',
+  'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
+    'খালি হাত দিয়ে সাহায্য করবেন না, কোমর বেশি বাঁকাবেন না বা লিভার পড়তে দেবেন না।',
   'guide.single-leg-dumbbell-rdl.scope':
     'ডাম্বেল দিয়ে এক পায়ে রোমানিয়ান ডেডলিফট',
   'guide.single-leg-dumbbell-rdl.setup.0':

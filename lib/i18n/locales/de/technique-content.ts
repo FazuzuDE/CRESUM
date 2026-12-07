@@ -112,6 +112,21 @@ export default flattenTechniqueText({
       'Heb das Becken nicht an, hol keinen Schwung und streck das Knie nicht ruckartig durch.',
     ],
   },
+  'single-arm-plate-loaded-shoulder-press': {
+    scope: 'Einarmiges Schulterdrücken an der scheibenbeladenen Maschine',
+    setup: [
+      'Stell den Sitz so ein, dass der Griff etwa auf Schulterhöhe liegt. Stell beide Füße auf und leg den Rücken an die Lehne sowie die freie Hand auf den Oberschenkel.',
+    ],
+    movement: [
+      'Drück den Arbeitsgriff entlang des Hebelwegs nach oben, ohne den Oberkörper zu verdrehen. Senk ihn langsam bis auf Schulterhöhe.',
+    ],
+    checks: [
+      'Halte das Handgelenk in Verlängerung des Unterarms und den Oberkörper ruhig. Zähle für den Arm, der den Hebel bewegt.',
+    ],
+    mistakes: [
+      'Hilf nicht mit der freien Hand, geh nicht ins Hohlkreuz und lass den Hebel nicht fallen.',
+    ],
+  },
   'single-leg-dumbbell-rdl': {
     scope: 'Einbeiniges rumänisches Kreuzheben mit Kurzhanteln',
     setup: [

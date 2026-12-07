@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-arm-plate-loaded-shoulder-press': [
+      'سنگل آرم پلیٹ لوڈڈ شولڈر پریس',
+      'ایک ہاتھ شولڈر پریس وزنی پلیٹیں',
+      'ایک بازو ڈسک مشین شولڈر پریس',
+    ],
     'single-leg-seated-leg-curl': [
       'سنگل لیگ سیٹڈ لیگ کرل',
       'بیٹھ کر ایک ٹانگ لیگ کرل',

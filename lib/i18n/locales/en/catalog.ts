@@ -45,6 +45,7 @@ export default {
   "catalog.exercise.dumbbell-shoulder-press": "Dumbbell Shoulder Press",
   "catalog.exercise.seated-dumbbell-arnold-press": "Seated Dumbbell Arnold Press",
   "catalog.exercise.barbell-overhead-press": "Barbell Overhead Press",
+  "catalog.exercise.single-arm-plate-loaded-shoulder-press": "Single-Arm Plate-Loaded Shoulder Press",
   "catalog.exercise.machine-shoulder-press": "Machine Shoulder Press",
   "catalog.exercise.machine-lateral-raise": "Seated Machine Lateral Raise",
   "catalog.exercise.dumbbell-lateral-raise": "Dumbbell Lateral Raise",

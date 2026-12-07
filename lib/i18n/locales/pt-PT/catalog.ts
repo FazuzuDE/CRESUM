@@ -14,6 +14,8 @@ export default {
     'Pontapé para glúteos de joelhos na máquina',
   'catalog.exercise.single-leg-seated-leg-curl':
     'Flexão de perna unilateral na máquina sentada',
+  'catalog.exercise.single-arm-plate-loaded-shoulder-press':
+    'Press de ombro a um braço na máquina de discos',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Peso morto romeno unilateral com halteres',
   'catalog.exercise.bodyweight-glute-bridge':

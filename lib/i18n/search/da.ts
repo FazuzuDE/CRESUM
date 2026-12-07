@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-arm-plate-loaded-shoulder-press': [
+      'enarms skulderpres vægtskiver',
+      'enarmet skulderpres plate loaded',
+      'skulderpres en arm skivemaskine',
+    ],
     'single-leg-seated-leg-curl': [
       'siddende leg curl et ben',
       'etbens siddende leg curl',

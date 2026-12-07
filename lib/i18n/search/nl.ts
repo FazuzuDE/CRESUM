@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-arm-plate-loaded-shoulder-press': [
+      'eenarmige shoulder press plate loaded',
+      'schouderdruk een arm met schijven',
+      'unilaterale schouderpress schijvenmachine',
+    ],
     'single-leg-seated-leg-curl': [
       'zittende leg curl een been',
       'unilaterale zittende leg curl',

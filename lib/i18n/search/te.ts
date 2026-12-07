@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-arm-plate-loaded-shoulder-press': [
+      'సింగిల్ ఆర్మ్ ప్లేట్ లోడెడ్ షోల్డర్ ప్రెస్',
+      'ప్లేట్ మెషిన్ ఒక చేతి షోల్డర్ ప్రెస్',
+      'ఒక చేతితో ప్లేట్ భుజం ప్రెస్',
+    ],
     'single-leg-seated-leg-curl': [
       'సింగిల్ లెగ్ సీటెడ్ లెగ్ కర్ల్',
       'కూర్చుని ఒంటి కాలి కర్ల్',

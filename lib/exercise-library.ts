@@ -406,6 +406,16 @@ export const exerciseLibrary = [
     movementPattern: 'vertical-push',
   }),
   exercise({
+    id: 'single-arm-plate-loaded-shoulder-press',
+    name: 'Single-Arm Plate-Loaded Shoulder Press',
+    measurement: 'repetitions',
+    primaryMuscles: ['front-delts', 'side-delts'],
+    secondaryMuscles: ['triceps'],
+    perSide: true,
+    equipment: ['machine'],
+    movementPattern: 'vertical-push',
+  }),
+  exercise({
     id: 'machine-shoulder-press',
     name: 'Machine Shoulder Press',
     primaryMuscles: ['front-delts', 'side-delts'],

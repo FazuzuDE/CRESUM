@@ -78,6 +78,16 @@ export default {
     'Mantenha a coxa sob a almofada e o quadril e as costas nos apoios. Registre repetições da perna que move o rolo.',
   'guide.single-leg-seated-leg-curl.mistakes.0':
     'Não levante o quadril, não balance o rolo e não estenda o joelho de uma vez.',
+  'guide.single-arm-plate-loaded-shoulder-press.scope':
+    'Desenvolvimento unilateral na máquina de anilhas',
+  'guide.single-arm-plate-loaded-shoulder-press.setup.0':
+    'Ajuste o banco para deixar a alça perto da altura do ombro. Apoie os dois pés no chão, as costas no encosto e a mão livre na coxa.',
+  'guide.single-arm-plate-loaded-shoulder-press.movement.0':
+    'Empurre a alça ativa para cima na trajetória da alavanca, sem girar o tronco. Abaixe devagar até a altura do ombro.',
+  'guide.single-arm-plate-loaded-shoulder-press.checks.0':
+    'Deixe o punho alinhado ao antebraço e o tronco firme. Registre repetições para o braço que move a alavanca.',
+  'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
+    'Não ajude com a mão livre, não arqueie a lombar e não solte a alavanca.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Levantamento terra romeno unilateral com halteres',
   'guide.single-leg-dumbbell-rdl.setup.0':

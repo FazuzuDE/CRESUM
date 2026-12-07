@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'single-arm-plate-loaded-shoulder-press': [
+      'жим одной рукой от плеч в тренажере',
+      'односторонний жим вверх с дисками',
+      'жим плеч одной рукой в рычажном тренажере',
+      'жим на плечи одной рукой с блинами',
+      'хаммер жим плеч одной рукой',
+    ],
     'single-leg-seated-leg-curl': [
       'сгибания одной ноги сидя',
       'сгибание ноги сидя по одной',

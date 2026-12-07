@@ -78,6 +78,16 @@ export default {
     'Mantém a coxa por baixo da almofada e a bacia e as costas no assento. Regista as repetições da perna que move o rolo.',
   'guide.single-leg-seated-leg-curl.mistakes.0':
     'Não levantes a bacia, não ganhes balanço no rolo nem estendas o joelho de repente.',
+  'guide.single-arm-plate-loaded-shoulder-press.scope':
+    'Press de ombro a um braço na máquina de discos',
+  'guide.single-arm-plate-loaded-shoulder-press.setup.0':
+    'Ajusta o banco para o punho ficar perto da altura do ombro. Mantém ambos os pés no chão, as costas no encosto e a mão livre na coxa.',
+  'guide.single-arm-plate-loaded-shoulder-press.movement.0':
+    'Empurra o punho ativo para cima na trajetória da alavanca, sem rodar o tronco. Baixa devagar até à altura do ombro.',
+  'guide.single-arm-plate-loaded-shoulder-press.checks.0':
+    'Mantém o pulso alinhado com o antebraço e o tronco quieto. Regista as repetições do braço que move a alavanca.',
+  'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
+    'Não ajudes com a mão livre, não arqueies a zona lombar nem deixes cair a alavanca.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Peso morto romeno unilateral com halteres',
   'guide.single-leg-dumbbell-rdl.setup.0':

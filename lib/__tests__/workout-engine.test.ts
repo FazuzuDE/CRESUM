@@ -1091,3 +1091,47 @@ it('records and restores separate knee-flexion reps for single-leg seated curls'
     });
   }
 });
+
+it('records and restores separate shoulder-press arm reps for the plate-loaded machine', async () => {
+  const entry = findExercise('single-arm-plate-loaded-shoulder-press');
+  expect(entry?.perSide).toBe(true);
+  const added = appendExercise(start(), entry!);
+  const ei = added.exercises.length - 1;
+  const logged = toggleSet(
+    updateSet(added, ei, 0, { weight: '20', reps: '8', otherSideReps: '6' }),
+    ei,
+    0,
+    2000,
+  ).session;
+  const storage = memoryStorage();
+  await new WorkoutRepository(storage).save({
+    schemaVersion: 1,
+    activeWorkout: logged,
+    history: [],
+    templates: [],
+  });
+  const active = (await new WorkoutRepository(storage).load()).activeWorkout!;
+  await new WorkoutRepository(storage).save({
+    schemaVersion: 1,
+    activeWorkout: null,
+    history: [finishWorkout(active, 6000)],
+    templates: [],
+  });
+  const history = (await new WorkoutRepository(storage).load()).history[0];
+  for (const workout of [active, history]) {
+    const exercise = workout.exercises.find(
+      (candidate) => candidate.libraryId === entry!.id,
+    );
+    expect(exercise?.sets[0]).toMatchObject({
+      weight: '20',
+      reps: '8',
+      otherSideReps: '6',
+    });
+    expect(completedSetMetrics(exercise!.sets[0])).toEqual({
+      weight: 20,
+      reps: 8,
+      otherSideReps: 6,
+      volume: 280,
+    });
+  }
+});

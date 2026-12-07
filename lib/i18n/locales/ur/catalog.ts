@@ -11,6 +11,8 @@ export default {
   'catalog.exercise.kneeling-glute-kickback-machine':
     'گھٹنے کے بل مشین پر گلوٹ کک بیک',
   'catalog.exercise.single-leg-seated-leg-curl': 'بیٹھ کر ایک ٹانگ کا لیگ کرل',
+  'catalog.exercise.single-arm-plate-loaded-shoulder-press':
+    'وزنی پلیٹوں والی مشین پر ایک بازو کا شولڈر پریس',
   'catalog.exercise.single-leg-dumbbell-rdl': 'ایک ٹانگ پر ڈمبل رومانی ڈیڈ لفٹ',
   'catalog.exercise.bodyweight-glute-bridge': 'جسمانی وزن سے گلوٹ برج',
   'catalog.exercise.bodyweight-squat': 'جسمانی وزن سے اسکواٹ',

@@ -116,6 +116,21 @@ export default flattenTechniqueText({
       'Ne soulevez pas le bassin, ne donnez pas d’élan au rouleau et ne tendez pas le genou d’un coup.',
     ],
   },
+  'single-arm-plate-loaded-shoulder-press': {
+    scope: 'Développé épaules à un bras à la machine à disques',
+    setup: [
+      'Réglez le siège pour placer la poignée près de l’épaule. Gardez les deux pieds au sol, le dos contre le dossier et la main libre sur la cuisse.',
+    ],
+    movement: [
+      'Poussez la poignée active vers le haut selon la trajectoire du levier, sans tourner le buste. Redescendez lentement à hauteur d’épaule.',
+    ],
+    checks: [
+      'Gardez le poignet dans l’axe de l’avant-bras et le buste stable. Comptez les répétitions pour le bras qui fait bouger le levier.',
+    ],
+    mistakes: [
+      'N’aidez pas avec la main libre, ne cambrez pas les lombaires et ne laissez pas retomber le levier.',
+    ],
+  },
   'single-leg-dumbbell-rdl': {
     scope: 'Soulevé de terre roumain sur une jambe avec haltères',
     setup: [

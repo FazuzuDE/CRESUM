@@ -1703,6 +1703,23 @@ export const techniqueCatalog = {
     ],
     sources: ['mayo-leg-curl'],
   },
+  'single-arm-plate-loaded-shoulder-press': {
+    revision: 1,
+    scope: 'Single-Arm Plate-Loaded Shoulder Press',
+    setup: [
+      'Adjust the seat so the handle is near shoulder height. Keep both feet planted, your back supported, and your free hand on your thigh.',
+    ],
+    movement: [
+      'Press the working handle up along the lever path without twisting, then lower it slowly to shoulder height.',
+    ],
+    checks: [
+      'Keep your wrist over your forearm and your torso steady. Log reps for the arm moving the lever.',
+    ],
+    mistakes: [
+      'Do not push with your free hand, arch your lower back, or let the lever drop.',
+    ],
+    sources: ['hammer-strength-il-shoulder-press'],
+  },
   'single-leg-dumbbell-rdl': {
     revision: 1,
     scope: 'Single-Leg Dumbbell Romanian Deadlift',

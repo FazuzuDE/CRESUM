@@ -41,6 +41,12 @@ export const techniqueSources = {
     url: 'https://www.precor.com/en-US/strength/glutebuilder/pendulum-kickback',
     checkedOn: '2026-12-07',
   },
+  'hammer-strength-il-shoulder-press': {
+    publisher: 'Hammer Strength',
+    title: 'Plate-Loaded Iso-Lateral Shoulder Press',
+    url: 'https://www.lifefitness.com/en-us/catalog/strength-training/plate-loaded/plate-loaded-iso-lateral-shoulder-press',
+    checkedOn: '2026-12-07',
+  },
   'ace-bodyweight-squat': {
     publisher: 'American Council on Exercise',
     title: 'Bodyweight Squat',

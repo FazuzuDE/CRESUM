@@ -12,6 +12,8 @@ export default {
     'Polviseisonnassa tehtävä pakarapotku laitteessa',
   'catalog.exercise.single-leg-seated-leg-curl':
     'Yhden jalan koukistus istuen laitteessa',
+  'catalog.exercise.single-arm-plate-loaded-shoulder-press':
+    'Yhden käden pystypunnerrus levypainolaitteessa',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Yhden jalan romanialainen maastaveto käsipainoilla',
   'catalog.exercise.bodyweight-glute-bridge': 'Lantionnosto omalla painolla',

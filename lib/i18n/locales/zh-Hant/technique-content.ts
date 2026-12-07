@@ -68,6 +68,15 @@ export default {
     '大腿留在壓墊下，臀部及背部貼住座椅。為移動滾墊的那條腿記錄次數。',
   'guide.single-leg-seated-leg-curl.mistakes.0':
     '不要抬起臀部、借慣性擺動滾墊或突然伸直膝蓋。',
+  'guide.single-arm-plate-loaded-shoulder-press.scope': '掛片器械單臂肩推',
+  'guide.single-arm-plate-loaded-shoulder-press.setup.0':
+    '調整座椅，使握把接近肩高。雙腳踩地、背部貼住椅背，空閒手放在大腿上。',
+  'guide.single-arm-plate-loaded-shoulder-press.movement.0':
+    '沿槓桿軌跡向上推起訓練側握把，不轉動軀幹，再慢慢降至肩高。',
+  'guide.single-arm-plate-loaded-shoulder-press.checks.0':
+    '手腕與前臂保持一直線，軀幹穩定。為移動槓桿的手臂記錄次數。',
+  'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
+    '不要用空閒手助力，不要過度反弓下背，也不要讓槓桿掉下。',
   'guide.single-leg-dumbbell-rdl.scope': '啞鈴單腿羅馬尼亞硬舉',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '雙手各握一支啞鈴，單腳站立，支撐腿膝蓋微彎。',

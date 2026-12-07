@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-arm-plate-loaded-shoulder-press': [
+      'tlak na rameno jednou rukou na kotoučích',
+      'jednoruční tlaky na ramena kotoučový stroj',
+      'jednoruční shoulder press s kotouči',
+    ],
     'single-leg-seated-leg-curl': [
       'jednonožní zakopávání vsedě',
       'zakopávání vsedě jednou nohou',

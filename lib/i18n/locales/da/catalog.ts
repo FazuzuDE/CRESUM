@@ -11,6 +11,8 @@ export default {
   'catalog.exercise.kneeling-glute-kickback-machine':
     'Knælende glute kickback i maskine',
   'catalog.exercise.single-leg-seated-leg-curl': 'Siddende leg curl med ét ben',
+  'catalog.exercise.single-arm-plate-loaded-shoulder-press':
+    'Enarms skulderpres i maskine med vægtskiver',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Rumænsk dødløft på ét ben med håndvægte',
   'catalog.exercise.bodyweight-glute-bridge': 'Hofteløft med kropsvægt',

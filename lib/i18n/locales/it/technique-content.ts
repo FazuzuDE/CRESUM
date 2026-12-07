@@ -75,6 +75,16 @@ export default {
     'Mantieni la coscia sotto il cuscinetto e il bacino e la schiena a contatto con il sedile. Registra le ripetizioni per la gamba che muove il rullo.',
   'guide.single-leg-seated-leg-curl.mistakes.0':
     'Non alzare il bacino, non oscillare con il rullo e non distendere il ginocchio di scatto.',
+  'guide.single-arm-plate-loaded-shoulder-press.scope':
+    'Shoulder press a un braccio alla macchina a dischi',
+  'guide.single-arm-plate-loaded-shoulder-press.setup.0':
+    'Regola il sedile con la maniglia vicino all’altezza della spalla. Appoggia entrambi i piedi, tieni la schiena sullo schienale e la mano libera sulla coscia.',
+  'guide.single-arm-plate-loaded-shoulder-press.movement.0':
+    'Spingi la maniglia attiva verso l’alto seguendo la leva, senza ruotare il busto. Abbassala lentamente fino alla spalla.',
+  'guide.single-arm-plate-loaded-shoulder-press.checks.0':
+    'Tieni il polso in linea con l’avambraccio e il busto fermo. Registra le ripetizioni del braccio che muove la leva.',
+  'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
+    'Non aiutarti con la mano libera, non inarcare la zona lombare e non lasciar cadere la leva.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Stacco rumeno su una gamba con manubri',
   'guide.single-leg-dumbbell-rdl.setup.0':

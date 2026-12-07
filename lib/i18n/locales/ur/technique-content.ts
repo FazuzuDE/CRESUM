@@ -75,6 +75,16 @@ export default {
     'ران پیڈ کے نیچے اور کمر اور کولہے سیٹ کے ساتھ رکھیں۔ تکراریں اسی ٹانگ کے لیے درج کریں جو رولر ہلاتی ہے۔',
   'guide.single-leg-seated-leg-curl.mistakes.0':
     'کولہے نہ اٹھائیں، رولر کو جھولا نہ دیں اور گھٹنا جھٹکے سے سیدھا نہ کریں۔',
+  'guide.single-arm-plate-loaded-shoulder-press.scope':
+    'وزنی پلیٹوں والی مشین پر ایک بازو کا شولڈر پریس',
+  'guide.single-arm-plate-loaded-shoulder-press.setup.0':
+    'سیٹ اس طرح رکھیں کہ دستہ کندھے کے قریب ہو۔ دونوں پاؤں زمین پر، کمر پشت کے سہارے پر اور خالی ہاتھ ران پر رکھیں۔',
+  'guide.single-arm-plate-loaded-shoulder-press.movement.0':
+    'دھڑ گھمائے بغیر کام کرنے والا دستہ لیور کے راستے پر اوپر دبائیں۔ اسے آہستہ کندھے کی سطح تک نیچے لائیں۔',
+  'guide.single-arm-plate-loaded-shoulder-press.checks.0':
+    'کلائی ساعد کی سیدھ میں اور دھڑ ساکن رکھیں۔ تکراریں اسی بازو کے لیے درج کریں جو لیور ہلاتا ہے۔',
+  'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
+    'خالی ہاتھ سے مدد نہ دیں، کمر کو زیادہ نہ موڑیں اور لیور گرنے نہ دیں۔',
   'guide.single-leg-dumbbell-rdl.scope': 'ایک ٹانگ پر ڈمبل رومانی ڈیڈ لفٹ',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'ہر ہاتھ میں ایک ڈمبل لیں۔ ایک پاؤں پر کھڑے ہوں اور سہارا دینے والا گھٹنا ذرا موڑیں۔',

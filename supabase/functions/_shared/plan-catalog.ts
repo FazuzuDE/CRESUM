@@ -66,6 +66,8 @@ export default {
   'dumbbell-shoulder-press': 'dumbbell-shoulder-press',
   'seated-dumbbell-arnold-press': 'seated-dumbbell-arnold-press',
   'barbell-overhead-press': 'barbell-overhead-press',
+  'single-arm-plate-loaded-shoulder-press':
+    'single-arm-plate-loaded-shoulder-press',
   'machine-shoulder-press': 'machine-shoulder-press',
   'machine-lateral-raise': 'machine-lateral-raise',
   'dumbbell-lateral-raise': 'dumbbell-lateral-raise',

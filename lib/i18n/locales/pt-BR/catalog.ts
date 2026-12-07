@@ -14,6 +14,8 @@ export default {
     'Coice para glúteos ajoelhado na máquina',
   'catalog.exercise.single-leg-seated-leg-curl':
     'Flexão unilateral de pernas na cadeira flexora',
+  'catalog.exercise.single-arm-plate-loaded-shoulder-press':
+    'Desenvolvimento unilateral na máquina de anilhas',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Levantamento terra romeno unilateral com halteres',
   'catalog.exercise.bodyweight-glute-bridge':

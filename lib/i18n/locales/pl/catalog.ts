@@ -14,6 +14,8 @@ export default {
     'Wykop w tył w klęku na maszynie',
   'catalog.exercise.single-leg-seated-leg-curl':
     'Uginanie jednej nogi siedząc na maszynie',
+  'catalog.exercise.single-arm-plate-loaded-shoulder-press':
+    'Wyciskanie na barki jedną ręką na maszynie na talerze',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Martwy ciąg rumuński na jednej nodze z hantlami',
   'catalog.exercise.bodyweight-glute-bridge': 'Mostek biodrowy bez obciążenia',

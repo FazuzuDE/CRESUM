@@ -77,6 +77,16 @@ export default {
     'Тримайте стегно під подушкою, а таз і спину на опорах. Записуйте повторення для ноги, яка рухає валик.',
   'guide.single-leg-seated-leg-curl.mistakes.0':
     'Не відривайте таз, не розгойдуйте валик і не випрямляйте коліно ривком.',
+  'guide.single-arm-plate-loaded-shoulder-press.scope':
+    'Жим від плеча однією рукою в тренажері з дисками',
+  'guide.single-arm-plate-loaded-shoulder-press.setup.0':
+    'Відрегулюйте сидіння, щоб руків’я було приблизно на рівні плеча. Поставте обидві стопи на підлогу, притисніть спину до спинки й покладіть вільну руку на стегно.',
+  'guide.single-arm-plate-loaded-shoulder-press.movement.0':
+    'Вичавіть робоче руків’я вгору за траєкторією важеля, не повертаючи корпус. Повільно опустіть до рівня плеча.',
+  'guide.single-arm-plate-loaded-shoulder-press.checks.0':
+    'Тримайте зап’ясток на одній лінії з передпліччям, корпус нерухомий. Записуйте повторення для руки, яка рухає важіль.',
+  'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
+    'Не допомагайте вільною рукою, не прогинайте поперек і не кидайте важіль.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Румунська тяга на одній нозі з гантелями',
   'guide.single-leg-dumbbell-rdl.setup.0':

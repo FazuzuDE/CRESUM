@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-arm-plate-loaded-shoulder-press': [
+      'சிங்கிள் ஆர்ம் பிளேட் லோடட் ஷோல்டர் பிரஸ்',
+      'எடைத் தட்டு இயந்திரம் ஒருகை தோள் பிரஸ்',
+      'ஒற்றைக்கை பிளேட் தோள் அழுத்தம்',
+    ],
     'single-leg-seated-leg-curl': [
       'சிங்கிள் லெக் சீட்டட் லெக் கர்ல்',
       'அமர்ந்த ஒற்றைக்கால் கர்ல்',
