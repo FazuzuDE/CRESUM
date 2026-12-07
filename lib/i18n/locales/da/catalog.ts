@@ -2,6 +2,7 @@ export default {
   'catalog.exercise.seated-plate-loaded-pullover':
     'Siddende pullover i skivebelastet maskine',
   'catalog.exercise.lever-belt-squat': 'Bælteknæbøjning i vægtstangsmaskine',
+  'catalog.exercise.pendulum-squat-machine': 'Pendelknæbøjning i maskine',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Rumænsk dødløft på ét ben med håndvægte',
   'catalog.exercise.bodyweight-glute-bridge': 'Hofteløft med kropsvægt',

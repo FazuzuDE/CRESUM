@@ -15,6 +15,14 @@ export default {
   'guide.lever-belt-squat.checks.0': '腳跟不離開平台，膝蓋朝腳尖方向。',
   'guide.lever-belt-squat.mistakes.0':
     '不要靠扶手將身體拉起。解開腰帶前重新鎖住槓桿。',
+  'guide.pendulum-squat-machine.scope': '擺錘式器械深蹲',
+  'guide.pendulum-squat-machine.setup.0':
+    '雙腳踩在平台上，背部及肩部貼住墊子。依器材指示解鎖。',
+  'guide.pendulum-squat-machine.movement.0':
+    '彎曲髖關節和膝蓋，沿弧線下蹲。用雙腳蹬伸，控制起身。',
+  'guide.pendulum-squat-machine.checks.0': '腳跟不離開平台，膝蓋朝腳尖方向。',
+  'guide.pendulum-squat-machine.mistakes.0':
+    '不要在最低點反彈。離開前重新鎖住器材。',
   'guide.single-leg-dumbbell-rdl.scope': '啞鈴單腿羅馬尼亞硬舉',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '雙手各握一支啞鈴，單腳站立，支撐腿膝蓋微彎。',

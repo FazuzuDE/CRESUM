@@ -3,6 +3,7 @@ export default {
     'Sitzender Überzug an der scheibenbeladenen Maschine',
   'catalog.exercise.lever-belt-squat':
     'Kniebeuge mit Hüftgurt an der Hebelmaschine',
+  'catalog.exercise.pendulum-squat-machine': 'Pendelkniebeuge an der Maschine',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Einbeiniges rumänisches Kreuzheben mit Kurzhanteln',
   'catalog.exercise.bodyweight-glute-bridge': 'Glute Bridge ohne Zusatzgewicht',

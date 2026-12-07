@@ -18,6 +18,15 @@ export default {
     'かかとを台につけ、膝をつま先と同じ方向に向けます。',
   'guide.lever-belt-squat.mistakes.0':
     '手すりで体を引き上げないでください。ベルトを外す前にストッパーを掛け直します。',
+  'guide.pendulum-squat-machine.scope': 'ペンデュラムスクワットマシン',
+  'guide.pendulum-squat-machine.setup.0':
+    '両足を台に置き、背中と肩をパッドにつけます。機器の指示に従いストッパーを外します。',
+  'guide.pendulum-squat-machine.movement.0':
+    '股関節と膝を曲げ、弧に沿って下がります。両足で台を押して、動きを制御しながら立ち上がります。',
+  'guide.pendulum-squat-machine.checks.0':
+    'かかとを台につけ、膝をつま先と同じ方向に向けます。',
+  'guide.pendulum-squat-machine.mistakes.0':
+    '下で反動を使わないでください。台から降りる前にストッパーを掛け直します。',
   'guide.single-leg-dumbbell-rdl.scope':
     'ダンベル・片脚ルーマニアンデッドリフト',
   'guide.single-leg-dumbbell-rdl.setup.0':

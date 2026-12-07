@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'pendulum-squat-machine': [
+      'heilurikyykky',
+      'pendulum squat',
+      'pendelikyykky',
+    ],
     'lever-belt-squat': ['vyökyykky', 'belt squat', 'vyökyykky levypainoilla'],
     'seated-plate-loaded-pullover': [
       'istuva pullover laitteessa',

@@ -28,6 +28,7 @@ export default {
   "catalog.exercise.one-arm-dumbbell-row": "One-Arm Dumbbell Row",
   "catalog.exercise.chest-supported-dumbbell-row": "Chest-Supported Dumbbell Row",
   "catalog.exercise.seated-plate-loaded-pullover": "Seated Plate-Loaded Pullover",
+  "catalog.exercise.pendulum-squat-machine": "Pendulum Squat Machine",
   "catalog.exercise.lat-pulldown": "Lat Pulldown",
   "catalog.exercise.lat-pulldown-wide-pronated-bar": "Wide Pronated Bar Lat Pulldown",
   "catalog.exercise.lat-pulldown-close-neutral-v-handle": "Close Neutral V-Handle Lat Pulldown",

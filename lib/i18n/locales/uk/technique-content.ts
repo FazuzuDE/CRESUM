@@ -18,6 +18,15 @@ export default {
     'Тримайте п’яти на платформі, а коліна спрямовуйте за носками.',
   'guide.lever-belt-squat.mistakes.0':
     'Не підтягуйтеся за поручні. Поверніть фіксатор, перш ніж відстебнути пояс.',
+  'guide.pendulum-squat-machine.scope': 'Маятникові присідання в тренажері',
+  'guide.pendulum-squat-machine.setup.0':
+    'Поставте обидві стопи на платформу й притисніть спину та плечі до подушок. Зніміть фіксатор за інструкцією.',
+  'guide.pendulum-squat-machine.movement.0':
+    'Згинайте коліна та кульшові суглоби й опускайтеся по дузі. Відштовхніться обома стопами та підніміться контрольовано.',
+  'guide.pendulum-squat-machine.checks.0':
+    'Тримайте п’яти на платформі, а коліна спрямовуйте за носками.',
+  'guide.pendulum-squat-machine.mistakes.0':
+    'Не пружиньте внизу. Поверніть фіксатор перед виходом.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Румунська тяга на одній нозі з гантелями',
   'guide.single-leg-dumbbell-rdl.setup.0':

@@ -249,6 +249,10 @@ const leverBeltSquatPair = {
   start: require('../assets/exercises/lever-belt-squat/start.webp'),
   finish: require('../assets/exercises/lever-belt-squat/finish.webp'),
 };
+const pendulumSquatMachinePair = {
+  start: require('../assets/exercises/pendulum-squat-machine/start.webp'),
+  finish: require('../assets/exercises/pendulum-squat-machine/finish.webp'),
+};
 const singleLegDumbbellRdlPair = {
   start: require('../assets/exercises/single-leg-dumbbell-rdl/start.webp'),
   finish: require('../assets/exercises/single-leg-dumbbell-rdl/finish.webp'),
@@ -735,6 +739,10 @@ const femalePairs: Readonly<
     start: require('../assets/exercises/lever-belt-squat/female/start.webp'),
     finish: require('../assets/exercises/lever-belt-squat/female/finish.webp'),
   },
+  'pendulum-squat-machine': {
+    start: require('../assets/exercises/pendulum-squat-machine/female/start.webp'),
+    finish: require('../assets/exercises/pendulum-squat-machine/female/finish.webp'),
+  },
   'single-leg-dumbbell-rdl': {
     start: require('../assets/exercises/single-leg-dumbbell-rdl/female/start.webp'),
     finish: require('../assets/exercises/single-leg-dumbbell-rdl/female/finish.webp'),
@@ -1046,6 +1054,8 @@ export function resolveExerciseArtwork(
   if (variantId === 'seated-plate-loaded-pullover')
     return seatedPlateLoadedPulloverPair[phase];
   if (variantId === 'lever-belt-squat') return leverBeltSquatPair[phase];
+  if (variantId === 'pendulum-squat-machine')
+    return pendulumSquatMachinePair[phase];
   if (variantId === 'single-leg-dumbbell-rdl')
     return singleLegDumbbellRdlPair[phase];
   if (variantId === 'dumbbell-romanian-deadlift')

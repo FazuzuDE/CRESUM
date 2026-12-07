@@ -1,0 +1,41 @@
+{
+  "exerciseId": "pendulum-squat-machine",
+  "revision": 1,
+  "approvalDate": "2026-12-07",
+  "sourceStatus": "Owner-approved CRESUM frames. Owner-approved upright START and bottom FINISH depict the descent. The rear load disc and front counterweight move oppositely on the pendulum. The manufacturer source is a comparable machine, not a confirmed identity.",
+  "techniqueReference": "https://www.panattasport.com/en/freeweight-one/pendulum-squat/",
+  "export": {
+    "width": 887,
+    "height": 887,
+    "format": "webp",
+    "quality": 92,
+    "effort": 6,
+    "resized": false
+  },
+  "frames": [
+    {
+      "original": "Pendulum-squat-male-start.png",
+      "originalSha256": "860f2e8a7092134a339308d6dc8344c5133961a326aee6fa48d5c6a6cab2095f",
+      "asset": "assets/exercises/pendulum-squat-machine/start.webp",
+      "assetSha256": "e6c47dfe4321afd27f4d59870a4e05cd7b0dec7d46673e964b579bb78a034ab6"
+    },
+    {
+      "original": "Pendulum-squat-male-finish.png",
+      "originalSha256": "5295c70aef4d10c63d46eba8df0e686f09e8d109b860002a22df144ff4940ed0",
+      "asset": "assets/exercises/pendulum-squat-machine/finish.webp",
+      "assetSha256": "df1f4da66919f79195c00fc33dbad3afb649f82d7604be5aace2ff0e27d56594"
+    },
+    {
+      "original": "Pendulum-squat-female-start.png",
+      "originalSha256": "b5e2f3945274031d1111cf1df0676407603f820e4886b2d777d306b4a7693f08",
+      "asset": "assets/exercises/pendulum-squat-machine/female/start.webp",
+      "assetSha256": "24b2ce8cfa4f382c7902e72d308483b6b1057d8e096be1ba00be4616c9b67231"
+    },
+    {
+      "original": "Pendulum-squat-female-finish.png",
+      "originalSha256": "5441ce1b87ede8f77d9a95a46113a2cc0baad72b0787b9a45fe416ec82297ad1",
+      "asset": "assets/exercises/pendulum-squat-machine/female/finish.webp",
+      "assetSha256": "b41769184db132f10dd4c1fa66ffba7bbfb40d996718d2775ed93d922a67f1fd"
+    }
+  ]
+}

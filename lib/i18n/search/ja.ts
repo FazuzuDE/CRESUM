@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'pendulum-squat-machine': [
+      'ペンデュラムスクワット',
+      '振り子スクワット',
+      'ペンデュラムマシンスクワット',
+    ],
     'lever-belt-squat': [
       'ベルトスクワット',
       'プレート式ベルトスクワット',

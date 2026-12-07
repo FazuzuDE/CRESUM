@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'pendulum-squat-machine': [
+      'agachamento pêndulo',
+      'agachamento pendular',
+      'pendulum squat',
+    ],
     'lever-belt-squat': [
       'agachamento de cinto',
       'belt squat com discos',

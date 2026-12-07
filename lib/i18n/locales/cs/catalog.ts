@@ -2,6 +2,7 @@ export default {
   'catalog.exercise.seated-plate-loaded-pullover':
     'Pullover vsedě na kotoučovém stroji',
   'catalog.exercise.lever-belt-squat': 'Dřep s opaskem na pákovém stroji',
+  'catalog.exercise.pendulum-squat-machine': 'Kyvadlový dřep na stroji',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Rumunský mrtvý tah na jedné noze s jednoručkami',
   'catalog.exercise.bodyweight-glute-bridge': 'Hýžďový most s vlastní vahou',

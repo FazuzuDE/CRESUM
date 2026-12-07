@@ -11,6 +11,12 @@ export const techniqueSources = {
     url: 'https://www.lifefitness.com/en-us/catalog/strength-training/plate-loaded/hammer-strength-plate-loaded-belt-squat',
     checkedOn: '2026-12-07',
   },
+  'panatta-freeweight-pendulum-squat': {
+    publisher: 'Panatta',
+    title: 'FreeWeight One Pendulum Squat',
+    url: 'https://www.panattasport.com/en/freeweight-one/pendulum-squat/',
+    checkedOn: '2026-12-07',
+  },
   'ace-bodyweight-squat': {
     publisher: 'American Council on Exercise',
     title: 'Bodyweight Squat',

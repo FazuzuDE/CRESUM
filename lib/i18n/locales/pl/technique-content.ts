@@ -18,6 +18,15 @@ export default {
     'Trzymaj pięty na platformie, a kolana w kierunku palców.',
   'guide.lever-belt-squat.mistakes.0':
     'Nie podciągaj się na uchwytach. Zablokuj dźwignię przed odpięciem pasa.',
+  'guide.pendulum-squat-machine.scope': 'Przysiad wahadłowy na maszynie',
+  'guide.pendulum-squat-machine.setup.0':
+    'Ustaw obie stopy na platformie i oprzyj plecy oraz barki o poduszki. Zwolnij blokadę zgodnie z instrukcją.',
+  'guide.pendulum-squat-machine.movement.0':
+    'Zegnij biodra i kolana, schodząc po łuku. Odepchnij się obiema stopami, by wstać w kontrolowany sposób.',
+  'guide.pendulum-squat-machine.checks.0':
+    'Trzymaj pięty na platformie i kieruj kolana w stronę palców.',
+  'guide.pendulum-squat-machine.mistakes.0':
+    'Nie odbijaj się na dole. Załóż blokadę przed zejściem z maszyny.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Martwy ciąg rumuński na jednej nodze z hantlami',
   'guide.single-leg-dumbbell-rdl.setup.0':

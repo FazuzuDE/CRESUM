@@ -18,6 +18,15 @@ export default {
     'Hold hælene på plattformen og før knærne i tærnes retning.',
   'guide.lever-belt-squat.mistakes.0':
     'Ikke trekk deg opp i håndtakene. Sett på sperren før du hekter av beltet.',
+  'guide.pendulum-squat-machine.scope': 'Pendelknebøy i maskin',
+  'guide.pendulum-squat-machine.setup.0':
+    'Sett begge føttene på plattformen og støtt ryggen og skuldrene mot putene. Løsne sperren etter anvisningen.',
+  'guide.pendulum-squat-machine.movement.0':
+    'Bøy hofter og knær og senk deg i en bue. Press gjennom begge føtter for å reise deg kontrollert.',
+  'guide.pendulum-squat-machine.checks.0':
+    'Hold hælene på plattformen og knærne i tærnes retning.',
+  'guide.pendulum-squat-machine.mistakes.0':
+    'Ikke sprett i bunnposisjonen. Sett på sperren før du går ut.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Ettbeins rumensk markløft med manualer',
   'guide.single-leg-dumbbell-rdl.setup.0':

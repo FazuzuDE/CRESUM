@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'pendulum-squat-machine': [
+      'przysiady wahadłowe',
+      'pendulum squat',
+      'przysiad na maszynie wahadłowej',
+    ],
     'lever-belt-squat': [
       'przysiady z pasem',
       'belt squat',

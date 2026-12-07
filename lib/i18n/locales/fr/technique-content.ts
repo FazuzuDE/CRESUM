@@ -28,6 +28,21 @@ export default flattenTechniqueText({
       'Ne tirez pas sur les poignées. Remettez le verrou avant de détacher la ceinture.',
     ],
   },
+  'pendulum-squat-machine': {
+    scope: 'Squat pendulaire à la machine',
+    setup: [
+      'Posez les deux pieds sur la plateforme et appuyez le dos et les épaules contre les coussins. Déverrouillez selon la notice.',
+    ],
+    movement: [
+      'Fléchissez les hanches et les genoux pour descendre en arc. Poussez sur les deux pieds pour remonter sans à-coup.',
+    ],
+    checks: [
+      'Gardez les talons en appui et les genoux dans l’axe des orteils.',
+    ],
+    mistakes: [
+      'Ne rebondissez pas en bas. Remettez le verrou avant de sortir.',
+    ],
+  },
   'single-leg-dumbbell-rdl': {
     scope: 'Soulevé de terre roumain sur une jambe avec haltères',
     setup: [

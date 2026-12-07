@@ -18,6 +18,15 @@ export default {
     'Pidä kantapäät tasolla ja polvet varpaiden suuntaisina.',
   'guide.lever-belt-squat.mistakes.0':
     'Älä vedä itseäsi ylös kahvoista. Lukitse vipu ennen vyön irrottamista.',
+  'guide.pendulum-squat-machine.scope': 'Heilurikyykky laitteessa',
+  'guide.pendulum-squat-machine.setup.0':
+    'Aseta molemmat jalat tasolle ja nojaa selällä ja hartioilla pehmusteisiin. Vapauta salpa ohjeen mukaan.',
+  'guide.pendulum-squat-machine.movement.0':
+    'Kyykisty kaarevaa rataa lonkkia ja polvia koukistaen. Nouse molemmilla jaloilla hallitusti.',
+  'guide.pendulum-squat-machine.checks.0':
+    'Pidä kantapäät tasossa ja polvet varpaiden suuntaisina.',
+  'guide.pendulum-squat-machine.mistakes.0':
+    'Älä ponnahda ala-asennosta. Lukitse laite ennen poistumista.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Yhden jalan romanialainen maastaveto käsipainoilla',
   'guide.single-leg-dumbbell-rdl.setup.0':

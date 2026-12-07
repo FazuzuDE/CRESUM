@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'pendulum-squat-machine': [
+      'pendelknäböj',
+      'pendulum squat',
+      'knäböj i pendelmaskin',
+    ],
     'lever-belt-squat': [
       'belt squat',
       'knäböj med höftbälte',

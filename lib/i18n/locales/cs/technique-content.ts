@@ -18,6 +18,15 @@ export default {
     'Paty držte na plošině a kolena ve směru prstů.',
   'guide.lever-belt-squat.mistakes.0':
     'Nepřitahujte se za madla. Před odpojením pásu zajistěte páku.',
+  'guide.pendulum-squat-machine.scope': 'Kyvadlový dřep na stroji',
+  'guide.pendulum-squat-machine.setup.0':
+    'Postavte obě chodidla na plošinu a opřete záda i ramena o podložky. Uvolněte pojistku podle návodu.',
+  'guide.pendulum-squat-machine.movement.0':
+    'Pokrčte kyčle a kolena a klesejte po oblouku. Odtlačte se oběma chodidly a kontrolovaně vstaňte.',
+  'guide.pendulum-squat-machine.checks.0':
+    'Paty držte na plošině a kolena ve směru prstů.',
+  'guide.pendulum-squat-machine.mistakes.0':
+    'Neodrážejte se ve spodní poloze. Před vystoupením stroj zajistěte.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumunský mrtvý tah na jedné noze s jednoručkami',
   'guide.single-leg-dumbbell-rdl.setup.0':

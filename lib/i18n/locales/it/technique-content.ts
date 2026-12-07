@@ -18,6 +18,15 @@ export default {
     'Tieni i talloni appoggiati e le ginocchia in linea con le punte.',
   'guide.lever-belt-squat.mistakes.0':
     'Non tirarti su con le maniglie. Reinserisci il fermo prima di sganciare la cintura.',
+  'guide.pendulum-squat-machine.scope': 'Squat pendolare alla macchina',
+  'guide.pendulum-squat-machine.setup.0':
+    'Appoggia i piedi sulla pedana, la schiena e le spalle ai cuscini. Sblocca il fermo secondo le istruzioni.',
+  'guide.pendulum-squat-machine.movement.0':
+    'Piega anche e ginocchia seguendo l’arco. Spingi con entrambi i piedi per risalire con controllo.',
+  'guide.pendulum-squat-machine.checks.0':
+    'Tieni i talloni appoggiati e le ginocchia in linea con le punte.',
+  'guide.pendulum-squat-machine.mistakes.0':
+    'Non rimbalzare in basso. Blocca il fermo prima di uscire.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Stacco rumeno su una gamba con manubri',
   'guide.single-leg-dumbbell-rdl.setup.0':

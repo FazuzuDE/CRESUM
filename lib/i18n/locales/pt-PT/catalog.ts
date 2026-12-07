@@ -3,6 +3,7 @@ export default {
     'Pullover sentado na máquina de discos',
   'catalog.exercise.lever-belt-squat':
     'Agachamento com cinto na máquina de alavanca',
+  'catalog.exercise.pendulum-squat-machine': 'Agachamento pendular na máquina',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Peso morto romeno unilateral com halteres',
   'catalog.exercise.bodyweight-glute-bridge':

@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'pendulum-squat-machine': [
+      'pendel squat',
+      'pendulum squat',
+      'pendelkniebuiging',
+    ],
     'lever-belt-squat': [
       'belt squat',
       'kniebuiging met heupriem',

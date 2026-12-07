@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'pendulum-squat-machine': [
+      'kyvadlové dřepy',
+      'pendulum squat',
+      'dřep na kyvadle',
+    ],
     'lever-belt-squat': [
       'dřepy s opaskem',
       'belt squat',

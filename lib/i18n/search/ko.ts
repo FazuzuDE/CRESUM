@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'pendulum-squat-machine': [
+      '펜듈럼 스쿼트',
+      '진자 스쿼트',
+      '펜듈럼 머신 스쿼트',
+    ],
     'lever-belt-squat': [
       '벨트 스쿼트',
       '레버 벨트 스쿼트',

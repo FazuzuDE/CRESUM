@@ -17,6 +17,15 @@ export default {
     'एड़ियाँ प्लेटफ़ॉर्म पर और घुटने पंजों की दिशा में रखें।',
   'guide.lever-belt-squat.mistakes.0':
     'हैंडल खींचकर न उठें। बेल्ट खोलने से पहले लॉक लगाएँ।',
+  'guide.pendulum-squat-machine.scope': 'पेंडुलम मशीन पर स्क्वाट',
+  'guide.pendulum-squat-machine.setup.0':
+    'दोनों पैर प्लेटफ़ॉर्म पर रखें और पीठ व कंधे पैड से लगाएँ। निर्देश के अनुसार लॉक खोलें।',
+  'guide.pendulum-squat-machine.movement.0':
+    'कूल्हे और घुटने मोड़कर चाप में नीचे जाएँ। दोनों पैरों से धक्का देकर नियंत्रण से उठें।',
+  'guide.pendulum-squat-machine.checks.0':
+    'एड़ियाँ प्लेटफ़ॉर्म पर और घुटने पंजों की दिशा में रखें।',
+  'guide.pendulum-squat-machine.mistakes.0':
+    'नीचे से उछलकर न उठें। बाहर निकलने से पहले लॉक लगाएँ।',
   'guide.single-leg-dumbbell-rdl.scope': 'डंबल से एक पैर पर रोमानियन डेडलिफ्ट',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'हर हाथ में एक डंबल लें। एक पैर पर खड़े हों और उसका घुटना थोड़ा मोड़ें।',

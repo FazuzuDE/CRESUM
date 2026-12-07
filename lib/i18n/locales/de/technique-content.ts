@@ -26,6 +26,19 @@ export default flattenTechniqueText({
       'Ziehe dich nicht an den Griffen hoch. Raste die Sperre ein, bevor du den Gurt löst.',
     ],
   },
+  'pendulum-squat-machine': {
+    scope: 'Pendelkniebeuge an der Maschine',
+    setup: [
+      'Stelle beide Füße auf die Plattform und lege Rücken und Schultern an die Polster. Löse die Sperre nach Geräteanleitung.',
+    ],
+    movement: [
+      'Beuge Hüfte und Knie und senke dich entlang des Bogens. Drücke dich über beide Füße kontrolliert hoch.',
+    ],
+    checks: ['Lass die Fersen unten und führe die Knie in Richtung der Zehen.'],
+    mistakes: [
+      'Federe unten nicht. Raste die Sperre vor dem Aussteigen wieder ein.',
+    ],
+  },
   'single-leg-dumbbell-rdl': {
     scope: 'Einbeiniges rumänisches Kreuzheben mit Kurzhanteln',
     setup: [

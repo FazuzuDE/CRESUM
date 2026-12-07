@@ -18,6 +18,15 @@ export default {
     'গোড়ালি প্ল্যাটফর্মে রাখুন এবং হাঁটু পায়ের আঙুলের দিকে রাখুন।',
   'guide.lever-belt-squat.mistakes.0':
     'হাতল টেনে উঠবেন না। বেল্ট খোলার আগে লক লাগান।',
+  'guide.pendulum-squat-machine.scope': 'পেন্ডুলাম মেশিনে স্কোয়াট',
+  'guide.pendulum-squat-machine.setup.0':
+    'দুই পা প্ল্যাটফর্মে রাখুন এবং পিঠ ও কাঁধ প্যাডে ঠেকান। নির্দেশনা অনুযায়ী লক খুলুন।',
+  'guide.pendulum-squat-machine.movement.0':
+    'নিতম্ব ও হাঁটু ভাঁজ করে বাঁকা পথে নামুন। দুই পা দিয়ে ঠেলে নিয়ন্ত্রণ রেখে উঠুন।',
+  'guide.pendulum-squat-machine.checks.0':
+    'গোড়ালি প্ল্যাটফর্মে রাখুন এবং হাঁটু পায়ের আঙুলের দিকে রাখুন।',
+  'guide.pendulum-squat-machine.mistakes.0':
+    'নিচ থেকে লাফিয়ে উঠবেন না। বের হওয়ার আগে লক লাগান।',
   'guide.single-leg-dumbbell-rdl.scope':
     'ডাম্বেল দিয়ে এক পায়ে রোমানিয়ান ডেডলিফট',
   'guide.single-leg-dumbbell-rdl.setup.0':

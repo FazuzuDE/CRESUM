@@ -19,6 +19,15 @@ export default {
     'Mantén los talones apoyados y alinea las rodillas con las puntas de los pies.',
   'guide.lever-belt-squat.mistakes.0':
     'No tires de las asas para subir. Activa el seguro antes de desenganchar el cinturón.',
+  'guide.pendulum-squat-machine.scope': 'Sentadilla pendular en máquina',
+  'guide.pendulum-squat-machine.setup.0':
+    'Coloca ambos pies en la plataforma y apoya la espalda y los hombros en las almohadillas. Libera el seguro según las indicaciones.',
+  'guide.pendulum-squat-machine.movement.0':
+    'Flexiona caderas y rodillas para bajar en arco. Empuja con ambos pies para subir con control.',
+  'guide.pendulum-squat-machine.checks.0':
+    'Mantén los talones apoyados y las rodillas alineadas con los dedos de los pies.',
+  'guide.pendulum-squat-machine.mistakes.0':
+    'No rebotes abajo. Activa el seguro antes de salir.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Peso muerto rumano a una pierna con mancuernas',
   'guide.single-leg-dumbbell-rdl.setup.0':

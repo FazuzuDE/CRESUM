@@ -2,6 +2,7 @@ export default {
   'catalog.exercise.seated-plate-loaded-pullover':
     'Pullover Duduk dengan Mesin Beban Piringan',
   'catalog.exercise.lever-belt-squat': 'Squat dengan Sabuk di Mesin Tuas',
+  'catalog.exercise.pendulum-squat-machine': 'Squat Pendulum di Mesin',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Deadlift Rumania satu kaki dengan dumbel',
   'catalog.exercise.bodyweight-glute-bridge': 'Glute Bridge dengan Berat Badan',

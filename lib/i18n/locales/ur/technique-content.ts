@@ -18,6 +18,15 @@ export default {
     'ایڑیاں پلیٹ فارم پر رکھیں اور گھٹنے پاؤں کی انگلیوں کی سمت رکھیں۔',
   'guide.lever-belt-squat.mistakes.0':
     'ہینڈل کھینچ کر نہ اٹھیں۔ بیلٹ کھولنے سے پہلے لاک لگائیں۔',
+  'guide.pendulum-squat-machine.scope': 'پینڈولم مشین پر اسکواٹ',
+  'guide.pendulum-squat-machine.setup.0':
+    'دونوں پاؤں پلیٹ فارم پر رکھیں اور کمر اور کندھے پیڈ سے لگائیں۔ ہدایات کے مطابق لاک کھولیں۔',
+  'guide.pendulum-squat-machine.movement.0':
+    'کولہے اور گھٹنے موڑ کر قوس میں نیچے جائیں۔ دونوں پاؤں سے دھکا دے کر قابو سے اوپر آئیں۔',
+  'guide.pendulum-squat-machine.checks.0':
+    'ایڑیاں پلیٹ فارم پر اور گھٹنے پاؤں کی انگلیوں کی سمت رکھیں۔',
+  'guide.pendulum-squat-machine.mistakes.0':
+    'نیچے اچھل کر اوپر نہ آئیں۔ باہر نکلنے سے پہلے لاک لگائیں۔',
   'guide.single-leg-dumbbell-rdl.scope': 'ایک ٹانگ پر ڈمبل رومانی ڈیڈ لفٹ',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'ہر ہاتھ میں ایک ڈمبل لیں۔ ایک پاؤں پر کھڑے ہوں اور سہارا دینے والا گھٹنا ذرا موڑیں۔',
