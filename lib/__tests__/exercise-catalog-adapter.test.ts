@@ -73,6 +73,7 @@ describe('non-destructive exercise catalog adapter', () => {
       'seated-leg-curl',
       'barbell-romanian-deadlift',
       'dumbbell-romanian-deadlift',
+      'single-leg-dumbbell-rdl',
       'standing-calf-raise',
       'seated-calf-raise',
     ]);
@@ -97,7 +98,11 @@ describe('non-destructive exercise catalog adapter', () => {
       'dumbbell-bench-press',
     ]);
     expect(listFamilyVariants('romanian-deadlift').map(({ id }) => id)).toEqual(
-      ['barbell-romanian-deadlift', 'dumbbell-romanian-deadlift'],
+      [
+        'barbell-romanian-deadlift',
+        'dumbbell-romanian-deadlift',
+        'single-leg-dumbbell-rdl',
+      ],
     );
     expect(getCatalogVariant('lat-pulldown')?.configuration).toBe(
       'unspecified',
