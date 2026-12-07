@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'kneeling-ab-wheel-rollout': [
+      'অ্যাব রোলার হাঁটু গেড়ে',
+      'হাঁটুতে অ্যাব হুইল',
+      'পেটের ব্যায়ামের চাকা',
+    ],
     'plate-loaded-kneeling-leg-curl': [
       'নীলিং লেগ কার্ল',
       'হাঁটু গেড়ে হ্যামস্ট্রিং কার্ল',
@@ -558,6 +563,7 @@ export default {
     ],
   },
   equipment: {
+    'ab-wheel': ['অ্যাব হুইল'],
     'chest-supported-t-bar-row-machine': [
       'বুকের সাপোর্টসহ টি-বার রো',
       'চেস্ট সাপোর্টেড টি বার রো',

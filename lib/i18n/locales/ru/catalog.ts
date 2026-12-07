@@ -19,6 +19,8 @@ export default {
     'Жим от плеч одной рукой в тренажёре с дисками',
   'catalog.exercise.plate-loaded-kneeling-leg-curl':
     'Сгибание ноги с опорой на колено в дисковом тренажёре',
+  'catalog.exercise.kneeling-ab-wheel-rollout':
+    'Выкаты с роликом для пресса с колен',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Румынская тяга на одной ноге с гантелями',
   'catalog.exercise.bodyweight-glute-bridge': 'Ягодичный мостик без веса',
@@ -223,6 +225,7 @@ export default {
   'catalog.equipment.bodyweight': 'Собственный вес',
   'catalog.equipment.kettlebell': 'Гиря',
   'catalog.equipment.ez-bar': 'EZ-штанга',
+  'catalog.equipment.ab-wheel': 'Ролик для пресса',
   'catalog.equipment.resistance-band': 'Эспандер',
   'catalog.template.upper': 'Верх тела',
   'catalog.template.push': 'Жимовая тренировка',

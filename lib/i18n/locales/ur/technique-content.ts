@@ -95,6 +95,15 @@ export default {
     'کولہے ساکن اور سہارا دینے والا گھٹنا پیڈ پر رکھیں۔ تکراریں اسی ٹانگ کے لیے درج کریں جو رولر ہلاتی ہے۔',
   'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
     'لیور نہ جھلائیں، کولہے نہ اٹھائیں اور واپسی پر گھٹنا جھٹکے سے سیدھا نہ کریں۔',
+  'guide.kneeling-ab-wheel-rollout.scope': 'گھٹنوں کے بل ایب وہیل رول آؤٹ',
+  'guide.kneeling-ab-wheel-rollout.setup.0':
+    'گھٹنوں کے بل بیٹھیں اور پہیہ کندھوں کے نیچے رکھیں۔',
+  'guide.kneeling-ab-wheel-rollout.movement.0':
+    'پیٹ کو کس کر کمر کو خم دیے بغیر پہیہ آگے لے جائیں اور آہستہ واپس لائیں۔',
+  'guide.kneeling-ab-wheel-rollout.checks.0':
+    'گھٹنے فرش پر رکھیں اور پہیہ سیدھا چلائیں۔',
+  'guide.kneeling-ab-wheel-rollout.mistakes.0':
+    'کمر میں خم آنے لگے تو پہیہ کم فاصلے تک لے جائیں۔',
   'guide.single-leg-dumbbell-rdl.scope': 'ایک ٹانگ پر ڈمبل رومانی ڈیڈ لفٹ',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'ہر ہاتھ میں ایک ڈمبل لیں۔ ایک پاؤں پر کھڑے ہوں اور سہارا دینے والا گھٹنا ذرا موڑیں۔',

@@ -16,6 +16,7 @@ export default {
     'Yhden käden pystypunnerrus levypainolaitteessa',
   'catalog.exercise.plate-loaded-kneeling-leg-curl':
     'Jalan koukistus polvillaan levypainolaitteessa',
+  'catalog.exercise.kneeling-ab-wheel-rollout': 'Vatsapyörärullaus polvilta',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Yhden jalan romanialainen maastaveto käsipainoilla',
   'catalog.exercise.bodyweight-glute-bridge': 'Lantionnosto omalla painolla',
@@ -213,6 +214,7 @@ export default {
   'catalog.equipment.bodyweight': 'Kehonpaino',
   'catalog.equipment.kettlebell': 'Kahvakuula',
   'catalog.equipment.ez-bar': 'Mutkatanko',
+  'catalog.equipment.ab-wheel': 'Vatsapyörä',
   'catalog.equipment.resistance-band': 'Vastuskuminauha',
   'catalog.template.upper': 'Ylävartalo',
   'catalog.template.push': 'Työntävät liikkeet',

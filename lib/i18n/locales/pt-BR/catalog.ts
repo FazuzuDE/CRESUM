@@ -18,6 +18,8 @@ export default {
     'Desenvolvimento unilateral na máquina de anilhas',
   'catalog.exercise.plate-loaded-kneeling-leg-curl':
     'Flexão de perna ajoelhado na máquina de anilhas',
+  'catalog.exercise.kneeling-ab-wheel-rollout':
+    'Rolamento de joelhos com roda abdominal',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Levantamento terra romeno unilateral com halteres',
   'catalog.exercise.bodyweight-glute-bridge':
@@ -223,6 +225,7 @@ export default {
   'catalog.equipment.bodyweight': 'Peso corporal',
   'catalog.equipment.kettlebell': 'Kettlebell',
   'catalog.equipment.ez-bar': 'Barra W',
+  'catalog.equipment.ab-wheel': 'Roda abdominal',
   'catalog.equipment.resistance-band': 'Elástico de resistência',
   'catalog.template.upper': 'Membros superiores',
   'catalog.template.push': 'Dia de empurrar',

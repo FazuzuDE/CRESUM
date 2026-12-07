@@ -3,6 +3,7 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'kneeling-ab-wheel-rollout': ['跪姿健腹轮', '跪姿腹肌轮', '跪姿滚轮练腹'],
     'plate-loaded-kneeling-leg-curl': [
       '跪姿腿弯举',
       '跪姿单腿弯举',
@@ -355,6 +356,7 @@ export default {
     'lying-barbell-triceps-extension': ['杠铃碎颅者', '杠铃仰卧三头伸展'],
   },
   equipment: {
+    'ab-wheel': ['健腹轮'],
     'chest-supported-t-bar-row-machine': [
       '胸托T杠划船',
       '胸部支撑T杠划船',

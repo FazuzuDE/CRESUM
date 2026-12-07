@@ -94,6 +94,15 @@ export default {
     '골반을 고정하고 지지 무릎을 패드에 둡니다. 롤러를 움직이는 다리의 반복을 기록합니다.',
   'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
     '레버를 반동으로 움직이거나 엉덩이를 들어 올리거나 돌아올 때 무릎을 갑자기 펴지 않습니다.',
+  'guide.kneeling-ab-wheel-rollout.scope': '무릎 대고 복근 롤아웃',
+  'guide.kneeling-ab-wheel-rollout.setup.0':
+    '무릎을 꿇고 롤러를 어깨 아래에 둡니다.',
+  'guide.kneeling-ab-wheel-rollout.movement.0':
+    '복부에 힘을 주고 허리가 꺾이지 않는 범위에서 앞으로 굴린 뒤 천천히 돌아옵니다.',
+  'guide.kneeling-ab-wheel-rollout.checks.0':
+    '무릎을 바닥에 붙이고 롤러를 똑바로 굴립니다.',
+  'guide.kneeling-ab-wheel-rollout.mistakes.0':
+    '허리가 과하게 휘면 굴리는 거리를 줄입니다.',
   'guide.single-leg-dumbbell-rdl.scope': '덤벨 싱글 레그 루마니안 데드리프트',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '양손에 덤벨을 하나씩 들고 한 발로 섭니다. 지지하는 다리의 무릎을 살짝 굽힙니다.',

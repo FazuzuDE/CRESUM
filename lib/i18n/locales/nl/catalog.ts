@@ -17,6 +17,8 @@ export default {
     'Schouderdrukken met één arm op een schijvenmachine',
   'catalog.exercise.plate-loaded-kneeling-leg-curl':
     'Knielende leg curl op een schijvenmachine',
+  'catalog.exercise.kneeling-ab-wheel-rollout':
+    'Uitrollen met een buikspierwiel op de knieën',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Eenbenige Roemeense deadlift met dumbbells',
   'catalog.exercise.bodyweight-glute-bridge':
@@ -225,6 +227,7 @@ export default {
   'catalog.equipment.bodyweight': 'Lichaamsgewicht',
   'catalog.equipment.kettlebell': 'Kettlebell',
   'catalog.equipment.ez-bar': 'EZ-stang',
+  'catalog.equipment.ab-wheel': 'Buikspierwiel',
   'catalog.equipment.resistance-band': 'Weerstandsband',
   'catalog.template.upper': 'Bovenlichaam',
   'catalog.template.push': 'Duwtraining',

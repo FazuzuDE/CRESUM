@@ -18,6 +18,8 @@ export default {
     'Press de ombro a um braço na máquina de discos',
   'catalog.exercise.plate-loaded-kneeling-leg-curl':
     'Flexão de perna de joelhos na máquina de discos',
+  'catalog.exercise.kneeling-ab-wheel-rollout':
+    'Rolamento de joelhos com roda abdominal',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Peso morto romeno unilateral com halteres',
   'catalog.exercise.bodyweight-glute-bridge':
@@ -226,6 +228,7 @@ export default {
   'catalog.equipment.bodyweight': 'Peso corporal',
   'catalog.equipment.kettlebell': 'Kettlebell',
   'catalog.equipment.ez-bar': 'Barra EZ',
+  'catalog.equipment.ab-wheel': 'Roda abdominal',
   'catalog.equipment.resistance-band': 'Banda elástica',
   'catalog.template.upper': 'Parte superior do corpo',
   'catalog.template.push': 'Treino de empurrar',

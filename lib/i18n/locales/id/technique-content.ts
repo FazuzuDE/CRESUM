@@ -95,6 +95,16 @@ export default {
     'Jaga panggul tetap stabil dan lutut penopang di bantalan. Catat repetisi untuk kaki yang menggerakkan rol.',
   'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
     'Jangan ayun tuas, angkat pinggul, atau luruskan lutut dengan hentakan saat kembali.',
+  'guide.kneeling-ab-wheel-rollout.scope':
+    'Rollout Roda Perut dengan Bertumpu pada Lutut',
+  'guide.kneeling-ab-wheel-rollout.setup.0':
+    'Berlutut dengan roda tepat di bawah bahu.',
+  'guide.kneeling-ab-wheel-rollout.movement.0':
+    'Kencangkan perut, dorong roda ke depan tanpa melengkungkan punggung bawah, lalu kembali perlahan.',
+  'guide.kneeling-ab-wheel-rollout.checks.0':
+    'Jaga lutut tetap di lantai dan arah roda tetap lurus.',
+  'guide.kneeling-ab-wheel-rollout.mistakes.0':
+    'Perpendek gerakan jika punggung bawah melengkung.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Deadlift Rumania satu kaki dengan dumbel',
   'guide.single-leg-dumbbell-rdl.setup.0':

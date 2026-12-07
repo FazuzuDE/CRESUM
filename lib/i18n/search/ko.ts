@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'kneeling-ab-wheel-rollout': [
+      '무릎 복근 롤러',
+      '무릎 ab휠',
+      '복근 휠 롤아웃',
+    ],
     'plate-loaded-kneeling-leg-curl': [
       '니링 레그 컬',
       '무릎 지지 햄스트링 컬',
@@ -427,6 +432,7 @@ export default {
     ],
   },
   equipment: {
+    'ab-wheel': ['복근 롤러'],
     'chest-supported-t-bar-row-machine': [
       '체스트 서포티드 티바 로우',
       '가슴 지지 티바 로우',

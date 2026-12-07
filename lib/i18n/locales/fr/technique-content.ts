@@ -146,6 +146,15 @@ export default flattenTechniqueText({
       'Ne balancez pas le levier, ne soulevez pas le bassin et ne tendez pas le genou brutalement au retour.',
     ],
   },
+  'kneeling-ab-wheel-rollout': {
+    scope: 'Déroulé à genoux avec roue abdominale',
+    setup: ['Mettez-vous à genoux, la roue sous les épaules.'],
+    movement: [
+      'Gainez le ventre, roulez vers l’avant sans creuser le bas du dos, puis revenez lentement.',
+    ],
+    checks: ['Gardez les genoux au sol et roulez en ligne droite.'],
+    mistakes: ['Réduisez l’amplitude si le bas du dos se creuse.'],
+  },
   'single-leg-dumbbell-rdl': {
     scope: 'Soulevé de terre roumain sur une jambe avec haltères',
     setup: [

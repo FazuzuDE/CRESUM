@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'kneeling-ab-wheel-rollout': [
+      'roue abdominale à genoux',
+      'ab wheel à genoux',
+      'roue pour abdos',
+      'rouleau abdominal à genoux',
+    ],
     'plate-loaded-kneeling-leg-curl': [
       'leg curl à genou',
       'leg curl agenouillé à disques',
@@ -433,6 +439,7 @@ export default {
     ],
   },
   equipment: {
+    'ab-wheel': ['Roue abdominale'],
     'chest-supported-t-bar-row-machine': [
       'Rowing à la barre en T avec appui thoracique',
       'rowing T-bar avec support poitrine',

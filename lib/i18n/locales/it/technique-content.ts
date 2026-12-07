@@ -95,6 +95,16 @@ export default {
     'Mantieni il bacino fermo e il ginocchio di appoggio sul cuscino. Registra le ripetizioni per la gamba che muove il rullo.',
   'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
     'Non dondolare la leva, non sollevare il bacino e non distendere il ginocchio di scatto al ritorno.',
+  'guide.kneeling-ab-wheel-rollout.scope':
+    'Estensione in ginocchio con ruota per addominali',
+  'guide.kneeling-ab-wheel-rollout.setup.0':
+    'Inginocchiati con la ruota sotto le spalle.',
+  'guide.kneeling-ab-wheel-rollout.movement.0':
+    'Contrai l’addome, fai scorrere la ruota in avanti senza inarcare la zona lombare e torna lentamente.',
+  'guide.kneeling-ab-wheel-rollout.checks.0':
+    'Mantieni le ginocchia a terra e guida la ruota in linea retta.',
+  'guide.kneeling-ab-wheel-rollout.mistakes.0':
+    'Riduci l’escursione se la zona lombare si inarca.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Stacco rumeno su una gamba con manubri',
   'guide.single-leg-dumbbell-rdl.setup.0':

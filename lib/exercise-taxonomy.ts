@@ -69,6 +69,7 @@ export const equipmentTaxonomy = [
   { id: 'parallel-dip-bars', label: 'Parallel Dip Bars' },
   { id: 'kettlebell', label: 'Kettlebell' },
   { id: 'ez-bar', label: 'EZ Bar' },
+  { id: 'ab-wheel', label: 'Ab Wheel' },
   { id: 'resistance-band', label: 'Resistance Band' },
 ] as const;
 

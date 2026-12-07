@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'kneeling-ab-wheel-rollout': [
+      'kolečko na břicho',
+      'výjezdy s kolečkem',
+      'kolečko v kleče',
+      'ab wheel v kleku',
+    ],
     'plate-loaded-kneeling-leg-curl': [
       'zakopávání v kleku na stroji',
       'zakopávání na koleni',
@@ -476,6 +482,7 @@ export default {
     ],
   },
   equipment: {
+    'ab-wheel': ['Posilovací kolečko'],
     'chest-supported-t-bar-row-machine': [
       'Přítahy T-osy s oporou hrudníku',
       'přítahy T tyče s oporou prsou',

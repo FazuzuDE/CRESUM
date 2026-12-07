@@ -15,6 +15,7 @@ export default {
     'Enarms axelpress i maskin med viktskivor',
   'catalog.exercise.plate-loaded-kneeling-leg-curl':
     'Knästående lårcurl i maskin med viktskivor',
+  'catalog.exercise.kneeling-ab-wheel-rollout': 'Utrullning på knä med maghjul',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Rumänska marklyft på ett ben med hantlar',
   'catalog.exercise.bodyweight-glute-bridge': 'Höftlyft med kroppsvikt',
@@ -203,6 +204,7 @@ export default {
   'catalog.equipment.bodyweight': 'Kroppsvikt',
   'catalog.equipment.kettlebell': 'Kettlebell',
   'catalog.equipment.ez-bar': 'EZ-stång',
+  'catalog.equipment.ab-wheel': 'Maghjul',
   'catalog.equipment.resistance-band': 'Gummiband',
   'catalog.template.upper': 'Överkropp',
   'catalog.template.push': 'Presspass',

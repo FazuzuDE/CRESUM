@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'kneeling-ab-wheel-rollout': [
+      'vatsapyörä polvilta',
+      'vatsarulla polvilta',
+      'rullaus vatsapyörällä',
+    ],
     'plate-loaded-kneeling-leg-curl': [
       'polvillaan takareisikoukistus',
       'polviasennon leg curl',
@@ -615,6 +620,7 @@ export default {
     ],
   },
   equipment: {
+    'ab-wheel': ['Vatsapyörä'],
     'chest-supported-t-bar-row-machine': [
       'T-tankosoutu rintatuella',
       'rintatuettu T-tankosoutu',

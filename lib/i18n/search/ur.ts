@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'kneeling-ab-wheel-rollout': [
+      'گھٹنوں پر ایب رولر',
+      'گھٹنوں پر ایب وہیل',
+      'پیٹ کی ورزش کا پہیہ',
+    ],
     'plate-loaded-kneeling-leg-curl': [
       'نیلنگ لیگ کرل',
       'گھٹنے پر لیگ کرل',
@@ -651,6 +656,7 @@ export default {
     ],
   },
   equipment: {
+    'ab-wheel': ['ایب وہیل'],
     'chest-supported-t-bar-row-machine': [
       'سینے کے سہارے ٹی بار رو',
       'چیسٹ سپورٹڈ ٹی بار رو',

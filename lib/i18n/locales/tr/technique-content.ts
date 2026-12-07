@@ -95,6 +95,16 @@ export default {
     'Kalçanı sabit tut ve destek dizini pedden kaldırma. Tekrarları ruloyu hareket ettiren bacak için kaydet.',
   'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
     'Kolu sallama, kalçanı kaldırma ve dönüşte dizini birden düzleştirme.',
+  'guide.kneeling-ab-wheel-rollout.scope':
+    'Diz Üstünde Karın Tekerleğiyle İleri Yuvarlanma',
+  'guide.kneeling-ab-wheel-rollout.setup.0':
+    'Diz çökün ve tekerleği omuzlarınızın altında tutun.',
+  'guide.kneeling-ab-wheel-rollout.movement.0':
+    'Karnınızı sıkın, belinizi çukurlaştırmadan ileri yuvarlanın ve kontrollü dönün.',
+  'guide.kneeling-ab-wheel-rollout.checks.0':
+    'Dizlerinizi yerden kaldırmayın ve tekerleği düz ilerletin.',
+  'guide.kneeling-ab-wheel-rollout.mistakes.0':
+    'Beliniz çukurlaşıyorsa hareket mesafesini kısaltın.',
   'guide.single-leg-dumbbell-rdl.scope': 'Dambıllarla tek bacak Romen deadlift',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'Her eline bir dambıl al. Bir ayağın üzerinde, destek dizin hafif bükülü dur.',

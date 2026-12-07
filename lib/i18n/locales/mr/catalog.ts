@@ -14,6 +14,7 @@ export default {
     'प्लेट लावायच्या मशीनवर एका हाताचा शोल्डर प्रेस',
   'catalog.exercise.plate-loaded-kneeling-leg-curl':
     'प्लेट लावायच्या मशीनवर गुडघ्यावर लेग कर्ल',
+  'catalog.exercise.kneeling-ab-wheel-rollout': 'गुडघ्यांवरून अ‍ॅब व्हील रोलआउट',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'डंबेलसह एका पायावर रोमानियन डेडलिफ्ट',
   'catalog.exercise.bodyweight-glute-bridge': 'शरीराच्या वजनाने ग्लूट ब्रिज',
@@ -194,6 +195,7 @@ export default {
   'catalog.equipment.bodyweight': 'शरीराचे वजन',
   'catalog.equipment.kettlebell': 'केटलबेल',
   'catalog.equipment.ez-bar': 'EZ बार',
+  'catalog.equipment.ab-wheel': 'अ‍ॅब व्हील',
   'catalog.equipment.resistance-band': 'रेझिस्टन्स बँड',
   'catalog.template.upper': 'शरीराचा वरचा भाग',
   'catalog.template.push': 'पुश दिवस',

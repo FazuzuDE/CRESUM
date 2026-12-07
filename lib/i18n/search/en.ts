@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'kneeling-ab-wheel-rollout': [
+      'ab wheel rollout',
+      'ab roller rollout',
+      'kneeling ab rollout',
+      'ab wheel rollouts',
+      'ab wheel from knees',
+    ],
     'plate-loaded-kneeling-leg-curl': [
       'kneeling leg curl',
       'kneeling hamstring curl',
@@ -524,6 +531,7 @@ export default {
     ],
   },
   equipment: {
+    'ab-wheel': ['Ab Wheel'],
     'chest-supported-t-bar-row-machine': [
       'Chest-Supported T-Bar Row',
       'chest supported t bar rows',

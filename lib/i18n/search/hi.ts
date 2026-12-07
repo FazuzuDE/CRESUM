@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search-only aliases. They never change exercise identities or stored names.
   exercise: {
+    'kneeling-ab-wheel-rollout': [
+      'एब रोलर घुटनों पर',
+      'घुटनों पर एब व्हील',
+      'पेट की रोलर एक्सरसाइज',
+    ],
     'plate-loaded-kneeling-leg-curl': [
       'नीलिंग लेग कर्ल',
       'घुटने टेककर लेग कर्ल',
@@ -540,6 +545,7 @@ export default {
   },
 
   equipment: {
+    'ab-wheel': ['एब व्हील'],
     'chest-supported-t-bar-row-machine': [
       'चेस्ट सपोर्टेड टी-बार रो',
       'छाती के सहारे टी बार रो',

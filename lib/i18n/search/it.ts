@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'kneeling-ab-wheel-rollout': [
+      'ruota addominali in ginocchio',
+      'rotella addominali',
+      'ab wheel in ginocchio',
+    ],
     'plate-loaded-kneeling-leg-curl': [
       'leg curl in ginocchio',
       'femorali in ginocchio macchina',
@@ -419,6 +424,7 @@ export default {
     ],
   },
   equipment: {
+    'ab-wheel': ['Ruota per addominali'],
     'chest-supported-t-bar-row-machine': [
       'Rematore a T con appoggio al petto',
       'rematore T-bar con supporto al petto',

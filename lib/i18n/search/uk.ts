@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'kneeling-ab-wheel-rollout': [
+      'ролик для преса',
+      'викочування з колін',
+      'колесо для преса',
+      'прокат ролика',
+    ],
     'plate-loaded-kneeling-leg-curl': [
       'згинання ноги на коліні',
       'згинання ніг з опорою на коліно',
@@ -519,6 +525,7 @@ export default {
     ],
   },
   equipment: {
+    'ab-wheel': ['Ролик для преса'],
     'chest-supported-t-bar-row-machine': [
       'Тяга Т-грифа з упором грудьми',
       'тяга т грифа з упором грудьми',

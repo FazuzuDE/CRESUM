@@ -97,6 +97,16 @@ export default {
     'Тримайте таз нерухомо, опорне коліно на подушці. Записуйте повторення для ноги, яка рухає валик.',
   'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
     'Не розгойдуйте важіль, не підіймайте таз і не випрямляйте коліно ривком.',
+  'guide.kneeling-ab-wheel-rollout.scope':
+    'Викочування ролика для преса з колін',
+  'guide.kneeling-ab-wheel-rollout.setup.0':
+    'Станьте на коліна та поставте ролик під плечима.',
+  'guide.kneeling-ab-wheel-rollout.movement.0':
+    'Напружте прес, прокотіть ролик уперед без прогину в попереку й плавно поверніться.',
+  'guide.kneeling-ab-wheel-rollout.checks.0':
+    'Ведіть ролик прямо, не відриваючи коліна від підлоги.',
+  'guide.kneeling-ab-wheel-rollout.mistakes.0':
+    'Якщо поперек прогинається, скоротіть амплітуду.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Румунська тяга на одній нозі з гантелями',
   'guide.single-leg-dumbbell-rdl.setup.0':

@@ -95,6 +95,16 @@ export default {
     'Houd je bekken stil en de steunende knie op het kussen. Noteer herhalingen voor het been dat de rol beweegt.',
   'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
     'Zwaai de hefboom niet, til de heupen niet op en strek de knie niet met een ruk.',
+  'guide.kneeling-ab-wheel-rollout.scope':
+    'Uitrollen met een buikspierwiel op de knieën',
+  'guide.kneeling-ab-wheel-rollout.setup.0':
+    'Kniel en houd het wiel onder je schouders.',
+  'guide.kneeling-ab-wheel-rollout.movement.0':
+    'Span je buik aan, rol naar voren zonder je onderrug hol te trekken en rol beheerst terug.',
+  'guide.kneeling-ab-wheel-rollout.checks.0':
+    'Houd je knieën op de vloer en rol in een rechte lijn.',
+  'guide.kneeling-ab-wheel-rollout.mistakes.0':
+    'Maak de beweging kleiner als je onderrug hol trekt.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Eenbenige Roemeense deadlift met dumbbells',
   'guide.single-leg-dumbbell-rdl.setup.0':

@@ -97,6 +97,16 @@ export default {
     'Mantén la pelvis estable y la rodilla de apoyo en el cojín. Registra las repeticiones de la pierna que mueve el rodillo.',
   'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
     'No balancees la palanca, no levantes la cadera ni extiendas la rodilla de golpe al volver.',
+  'guide.kneeling-ab-wheel-rollout.scope':
+    'Rodamiento con rueda abdominal de rodillas',
+  'guide.kneeling-ab-wheel-rollout.setup.0':
+    'Arrodíllate y coloca la rueda bajo los hombros.',
+  'guide.kneeling-ab-wheel-rollout.movement.0':
+    'Tensa el abdomen, rueda hacia delante sin arquear la zona lumbar y vuelve con control.',
+  'guide.kneeling-ab-wheel-rollout.checks.0':
+    'Mantén las rodillas en el suelo y la rueda en línea recta.',
+  'guide.kneeling-ab-wheel-rollout.mistakes.0':
+    'Acorta el recorrido si arqueas la zona lumbar.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Peso muerto rumano a una pierna con mancuernas',
   'guide.single-leg-dumbbell-rdl.setup.0':

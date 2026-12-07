@@ -16,6 +16,8 @@ export default {
     'Shoulder press satu lengan di mesin pelat beban',
   'catalog.exercise.plate-loaded-kneeling-leg-curl':
     'Kneeling leg curl di mesin pelat beban',
+  'catalog.exercise.kneeling-ab-wheel-rollout':
+    'Rollout Roda Perut dengan Bertumpu pada Lutut',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Deadlift Rumania satu kaki dengan dumbel',
   'catalog.exercise.bodyweight-glute-bridge': 'Glute Bridge dengan Berat Badan',
@@ -211,6 +213,7 @@ export default {
   'catalog.equipment.bodyweight': 'Berat badan',
   'catalog.equipment.kettlebell': 'Kettlebell',
   'catalog.equipment.ez-bar': 'Batang EZ',
+  'catalog.equipment.ab-wheel': 'Roda latihan perut',
   'catalog.equipment.resistance-band': 'Resistance band',
   'catalog.template.upper': 'Tubuh bagian atas',
   'catalog.template.push': 'Hari latihan dorong',

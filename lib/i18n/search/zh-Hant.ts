@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'kneeling-ab-wheel-rollout': ['跪姿健腹輪', '跪姿腹肌輪', '跪姿滾輪練腹'],
     'plate-loaded-kneeling-leg-curl': [
       '跪姿腿彎舉',
       '跪姿單腿彎舉',
@@ -360,6 +361,7 @@ export default {
     'lying-barbell-triceps-extension': ['躺姿槓鈴三頭伸展', '槓鈴碎顱者'],
   },
   equipment: {
+    'ab-wheel': ['健腹輪'],
     'chest-supported-t-bar-row-machine': [
       '胸托T槓划船',
       '胸部支撐T槓划船',

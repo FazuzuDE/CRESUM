@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'kneeling-ab-wheel-rollout': [
+      'diz üstü karın tekerleği',
+      'karın egzersiz tekerleği',
+      'ab wheel diz üstünde',
+    ],
     'plate-loaded-kneeling-leg-curl': [
       'diz üstü leg curl',
       'diz üzerinde arka bacak curl',
@@ -426,6 +431,7 @@ export default {
     'lying-barbell-triceps-extension': ['alna triceps', 'yatarak French press'],
   },
   equipment: {
+    'ab-wheel': ['Karın egzersiz tekerleği'],
     'chest-supported-t-bar-row-machine': [
       'Göğüs destekli T-bar row',
       'göğüs destekli T bar çekiş',

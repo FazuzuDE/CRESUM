@@ -18,6 +18,8 @@ export default {
     'Wyciskanie na barki jedną ręką na maszynie na talerze',
   'catalog.exercise.plate-loaded-kneeling-leg-curl':
     'Uginanie nogi w klęku na maszynie na talerze',
+  'catalog.exercise.kneeling-ab-wheel-rollout':
+    'Rozwijanie kółka do brzucha w klęku',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Martwy ciąg rumuński na jednej nodze z hantlami',
   'catalog.exercise.bodyweight-glute-bridge': 'Mostek biodrowy bez obciążenia',
@@ -234,6 +236,7 @@ export default {
   'catalog.equipment.bodyweight': 'Masa ciała',
   'catalog.equipment.kettlebell': 'Kettlebell',
   'catalog.equipment.ez-bar': 'Sztanga łamana',
+  'catalog.equipment.ab-wheel': 'Kółko do brzucha',
   'catalog.equipment.resistance-band': 'Guma oporowa',
   'catalog.template.upper': 'Górna część ciała',
   'catalog.template.push': 'Dzień wypychania',

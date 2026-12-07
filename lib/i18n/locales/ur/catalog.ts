@@ -15,6 +15,7 @@ export default {
     'وزنی پلیٹوں والی مشین پر ایک بازو کا شولڈر پریس',
   'catalog.exercise.plate-loaded-kneeling-leg-curl':
     'وزنی پلیٹوں والی مشین پر گھٹنے کے بل لیگ کرل',
+  'catalog.exercise.kneeling-ab-wheel-rollout': 'گھٹنوں کے بل ایب وہیل رول آؤٹ',
   'catalog.exercise.single-leg-dumbbell-rdl': 'ایک ٹانگ پر ڈمبل رومانی ڈیڈ لفٹ',
   'catalog.exercise.bodyweight-glute-bridge': 'جسمانی وزن سے گلوٹ برج',
   'catalog.exercise.bodyweight-squat': 'جسمانی وزن سے اسکواٹ',
@@ -201,6 +202,7 @@ export default {
   'catalog.equipment.bodyweight': 'اپنا جسمانی وزن',
   'catalog.equipment.kettlebell': 'کیٹل بیل',
   'catalog.equipment.ez-bar': 'ای زیڈ بار',
+  'catalog.equipment.ab-wheel': 'ایب وہیل',
   'catalog.equipment.resistance-band': 'ریزسٹنس بینڈ',
   'catalog.template.upper': 'جسم کا اوپری حصہ',
   'catalog.template.push': 'دبانے والی ورزشوں کا دن',

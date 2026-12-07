@@ -142,6 +142,17 @@ export default flattenTechniqueText({
       'Hol mit dem Hebel keinen Schwung, heb die Hüfte nicht an und streck das Knie nicht ruckartig.',
     ],
   },
+  'kneeling-ab-wheel-rollout': {
+    scope: 'Bauchroller aus dem Kniestand',
+    setup: ['Knie dich hin und halte den Roller unter den Schultern.'],
+    movement: [
+      'Spanne den Bauch an, rolle ohne Hohlkreuz nach vorn und kontrolliert zurück.',
+    ],
+    checks: ['Führe den Roller gerade und halte die Knie am Boden.'],
+    mistakes: [
+      'Verkürze den Rollweg, wenn der untere Rücken ins Hohlkreuz fällt.',
+    ],
+  },
   'single-leg-dumbbell-rdl': {
     scope: 'Einbeiniges rumänisches Kreuzheben mit Kurzhanteln',
     setup: [

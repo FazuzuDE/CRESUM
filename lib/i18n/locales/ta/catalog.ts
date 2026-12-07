@@ -16,6 +16,8 @@ export default {
     'எடைத் தட்டுகள் பொருத்தும் இயந்திரத்தில் ஒற்றைக்கை தோள் அழுத்தம்',
   'catalog.exercise.plate-loaded-kneeling-leg-curl':
     'எடைத் தட்டு இயந்திரத்தில் மண்டியிட்டு லெக் கர்ல்',
+  'catalog.exercise.kneeling-ab-wheel-rollout':
+    'முழங்காலில் வயிற்றுப் பயிற்சி சக்கர உருட்டல்',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'டம்பல்களுடன் ஒரு கால் ருமேனிய டெட்லிஃப்ட்',
   'catalog.exercise.bodyweight-glute-bridge': 'உடல் எடையுடன் குளூட் பிரிட்ஜ்',
@@ -200,6 +202,7 @@ export default {
   'catalog.equipment.bodyweight': 'உடல் எடை',
   'catalog.equipment.kettlebell': 'கெட்டில்பெல்',
   'catalog.equipment.ez-bar': 'ஈஸி பார்',
+  'catalog.equipment.ab-wheel': 'வயிற்றுப் பயிற்சி சக்கரம்',
   'catalog.equipment.resistance-band': 'எதிர்ப்புப் பட்டை',
   'catalog.template.upper': 'மேல் உடல்',
   'catalog.template.push': 'தள்ளும் பயிற்சி நாள்',

@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'kneeling-ab-wheel-rollout': [
+      'rueda abdominal de rodillas',
+      'rueda para abdominales',
+      'ab wheel de rodillas',
+      'rodillo abdominal',
+    ],
     'plate-loaded-kneeling-leg-curl': [
       'curl femoral de rodillas',
       'curl de isquios arrodillado',
@@ -440,6 +446,7 @@ export default {
     ],
   },
   equipment: {
+    'ab-wheel': ['Rueda abdominal'],
     'chest-supported-t-bar-row-machine': [
       'Remo en barra T con apoyo de pecho',
       'remo T con pecho apoyado',

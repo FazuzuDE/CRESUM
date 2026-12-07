@@ -95,6 +95,14 @@ export default {
     'Hold bækkenet stabilt og støtteknæet på puden. Registrér gentagelser for benet, der flytter rullen.',
   'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
     'Sving ikke løftearmen, løft ikke hofterne, og stræk ikke knæet rykvist på vejen tilbage.',
+  'guide.kneeling-ab-wheel-rollout.scope': 'Udrulning med mavehjul på knæ',
+  'guide.kneeling-ab-wheel-rollout.setup.0': 'Knæl med hjulet under skuldrene.',
+  'guide.kneeling-ab-wheel-rollout.movement.0':
+    'Spænd maven, rul frem uden at svaje i lænden, og rul roligt tilbage.',
+  'guide.kneeling-ab-wheel-rollout.checks.0':
+    'Hold knæene i gulvet, og rul lige frem.',
+  'guide.kneeling-ab-wheel-rollout.mistakes.0':
+    'Forkort bevægelsen, hvis lænden svajer.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumænsk dødløft på ét ben med håndvægte',
   'guide.single-leg-dumbbell-rdl.setup.0':

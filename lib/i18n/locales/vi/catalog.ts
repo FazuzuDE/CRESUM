@@ -16,6 +16,8 @@ export default {
     'Đẩy vai một tay trên máy gắn tạ đĩa',
   'catalog.exercise.plate-loaded-kneeling-leg-curl':
     'Gập chân quỳ trên máy gắn tạ đĩa',
+  'catalog.exercise.kneeling-ab-wheel-rollout':
+    'Lăn con lăn tập bụng ở tư thế quỳ',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Deadlift Romania một chân với tạ đơn',
   'catalog.exercise.bodyweight-glute-bridge': 'Nâng hông nằm ngửa không tạ',
@@ -202,6 +204,7 @@ export default {
   'catalog.equipment.bodyweight': 'Trọng lượng cơ thể',
   'catalog.equipment.kettlebell': 'Tạ ấm',
   'catalog.equipment.ez-bar': 'Thanh EZ',
+  'catalog.equipment.ab-wheel': 'Con lăn tập bụng',
   'catalog.equipment.resistance-band': 'Dây kháng lực',
   'catalog.template.upper': 'Thân trên',
   'catalog.template.push': 'Ngày tập đẩy',

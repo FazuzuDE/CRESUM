@@ -96,6 +96,15 @@ export default {
     'Giữ hông ổn định và đầu gối trụ trên đệm. Ghi số lần cho chân di chuyển con lăn.',
   'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
     'Không vung đòn bẩy, nhấc hông hay duỗi gối đột ngột khi trở về.',
+  'guide.kneeling-ab-wheel-rollout.scope': 'Lăn con lăn tập bụng ở tư thế quỳ',
+  'guide.kneeling-ab-wheel-rollout.setup.0':
+    'Quỳ gối và đặt con lăn ngay dưới vai.',
+  'guide.kneeling-ab-wheel-rollout.movement.0':
+    'Siết bụng, lăn tới trước mà không ưỡn thắt lưng, rồi thu về từ từ.',
+  'guide.kneeling-ab-wheel-rollout.checks.0':
+    'Giữ đầu gối trên sàn và lăn theo đường thẳng.',
+  'guide.kneeling-ab-wheel-rollout.mistakes.0':
+    'Rút ngắn đường lăn nếu lưng dưới bị ưỡn.',
   'guide.single-leg-dumbbell-rdl.scope': 'Deadlift Romania một chân với tạ đơn',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'Cầm một quả tạ mỗi tay. Đứng trên một chân, hơi gập gối chân trụ.',

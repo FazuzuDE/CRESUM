@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'kneeling-ab-wheel-rollout': [
+      'முழங்காலில் ஆப் வீல்',
+      'வயிற்று ரோலர்',
+      'முழங்கால் ஆப் ரோலர்',
+    ],
     'plate-loaded-kneeling-leg-curl': [
       'நீலிங் லெக் கர்ல்',
       'மண்டியிட்டு ஹாம்ஸ்ட்ரிங் கர்ல்',
@@ -441,6 +446,7 @@ export default {
     ],
   },
   equipment: {
+    'ab-wheel': ['வயிற்றுப் பயிற்சி சக்கரம்'],
     'chest-supported-t-bar-row-machine': [
       'மார்பு ஆதரவுடன் டி-பார் ரோ',
       'செஸ்ட் சப்போர்டெட் டி பார் ரோ',

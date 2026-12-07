@@ -18,6 +18,8 @@ export default {
     'Press de hombro a un brazo en máquina de discos',
   'catalog.exercise.plate-loaded-kneeling-leg-curl':
     'Curl femoral arrodillado en máquina de discos',
+  'catalog.exercise.kneeling-ab-wheel-rollout':
+    'Rodamiento con rueda abdominal de rodillas',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Peso muerto rumano a una pierna con mancuernas',
   'catalog.exercise.bodyweight-glute-bridge':
@@ -224,6 +226,7 @@ export default {
   'catalog.equipment.bodyweight': 'Peso corporal',
   'catalog.equipment.kettlebell': 'Pesa rusa',
   'catalog.equipment.ez-bar': 'Barra Z',
+  'catalog.equipment.ab-wheel': 'Rueda abdominal',
   'catalog.equipment.resistance-band': 'Banda elástica',
   'catalog.template.upper': 'Tren superior',
   'catalog.template.push': 'Día de empuje',
