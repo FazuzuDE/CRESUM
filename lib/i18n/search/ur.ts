@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'donkey-calf-raise-machine': [
+      'ڈونکی کاف ریز',
+      'ڈونکی پنڈلی ورزش',
+      'ڈونکی مشین ایڑی اٹھانا',
+    ],
     'plate-loaded-decline-chest-press': [
       'ڈیکلائن چیسٹ پریس مشین',
       'پلیٹ لوڈڈ ڈیکلائن پریس',

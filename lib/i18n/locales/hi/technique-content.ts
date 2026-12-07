@@ -45,6 +45,15 @@ export default {
     'कलाइयाँ अग्रबाहु की सीध में और कंधे पैड पर रखें।',
   'guide.plate-loaded-decline-chest-press.mistakes.0':
     'कंधे न उचकाएँ और कूल्हों को सीट से न उठाएँ।',
+  'guide.donkey-calf-raise-machine.scope': 'डॉन्की मशीन पर काफ़ रेज़',
+  'guide.donkey-calf-raise-machine.setup.0':
+    'पंजों को पायदान पर टिकाएँ और एड़ियाँ खुली रखें। पैड कूल्हों के पीछे लगाएँ और अग्रबाहुओं को सहारों पर टिकाएँ।',
+  'guide.donkey-calf-raise-machine.movement.0':
+    'पंजों पर ऊपर उठें, फिर एड़ियों को धीरे उतना नीचे लाएँ जितना आराम से नियंत्रित कर सकें।',
+  'guide.donkey-calf-raise-machine.checks.0':
+    'घुटने हल्के मुड़े और धड़ स्थिर रखें। दोनों पंजों पर समान दबाव दें।',
+  'guide.donkey-calf-raise-machine.mistakes.0':
+    'नीचे उछलें नहीं, कूल्हे न झुलाएँ और टखनों को बाहर की ओर न लुढ़कने दें।',
   'guide.single-leg-dumbbell-rdl.scope': 'डंबल से एक पैर पर रोमानियन डेडलिफ्ट',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'हर हाथ में एक डंबल लें। एक पैर पर खड़े हों और उसका घुटना थोड़ा मोड़ें।',

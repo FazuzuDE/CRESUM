@@ -7,6 +7,7 @@ export default {
     'Omvendt hyperekstension i rullemaskine',
   'catalog.exercise.plate-loaded-decline-chest-press':
     'Nedadgående brystpres i skivebelastet maskine',
+  'catalog.exercise.donkey-calf-raise-machine': 'Tåhævninger i donkey-maskine',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Rumænsk dødløft på ét ben med håndvægte',
   'catalog.exercise.bodyweight-glute-bridge': 'Hofteløft med kropsvægt',

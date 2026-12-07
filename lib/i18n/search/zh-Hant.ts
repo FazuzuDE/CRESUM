@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'donkey-calf-raise-machine': [
+      '驢式提踵',
+      '驢式提踵機',
+      '驢式抬腳跟',
+      '驢式練小腿',
+    ],
     'plate-loaded-decline-chest-press': [
       '器械下斜推胸',
       '掛片式下斜推胸',

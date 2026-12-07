@@ -47,6 +47,15 @@ export default {
     'Jaga pergelangan tangan sejajar dengan lengan bawah dan bahu menempel pada bantalan.',
   'guide.plate-loaded-decline-chest-press.mistakes.0':
     'Jangan angkat bahu atau pinggul dari kursi.',
+  'guide.donkey-calf-raise-machine.scope': 'Donkey calf raise dengan mesin',
+  'guide.donkey-calf-raise-machine.setup.0':
+    'Letakkan bagian depan telapak kaki di pijakan dengan tumit bebas. Tempelkan bantalan pada bagian belakang pinggul dan sandarkan lengan bawah.',
+  'guide.donkey-calf-raise-machine.movement.0':
+    'Jinjit, lalu turunkan tumit perlahan sejauh masih nyaman dan dapat dikendalikan.',
+  'guide.donkey-calf-raise-machine.checks.0':
+    'Jaga lutut sedikit menekuk dan badan tetap stabil. Bagi tekanan secara merata di kedua kaki.',
+  'guide.donkey-calf-raise-machine.mistakes.0':
+    'Jangan memantul di posisi bawah, mengayun pinggul, atau membiarkan pergelangan kaki berguling ke luar.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Deadlift Rumania satu kaki dengan dumbel',
   'guide.single-leg-dumbbell-rdl.setup.0':

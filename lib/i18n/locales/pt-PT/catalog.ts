@@ -8,6 +8,8 @@ export default {
     'Hiperextensão inversa na máquina com rolo',
   'catalog.exercise.plate-loaded-decline-chest-press':
     'Press declinado de peito na máquina de discos',
+  'catalog.exercise.donkey-calf-raise-machine':
+    'Elevação de gémeos na máquina donkey',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Peso morto romeno unilateral com halteres',
   'catalog.exercise.bodyweight-glute-bridge':

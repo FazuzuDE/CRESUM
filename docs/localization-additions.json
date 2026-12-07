@@ -6402,5 +6402,77 @@
     "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'hammer-strength-il-decline-chest-press'/ObjectLiteralExpression",
     "kind": "internal",
     "reason": "Stable decline chest press technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 749,
+    "text": "Donkey Calf Raise Machine",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1657,
+    "text": "Donkey Calf Raise Machine",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'donkey-calf-raise-machine'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1659,
+    "text": "Place the balls of your feet on the step with your heels free. Set the pad against the back of your hips and rest your forearms on the supports.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'donkey-calf-raise-machine'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1662,
+    "text": "Rise onto the balls of your feet, then lower your heels slowly as far as you can comfortably control.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'donkey-calf-raise-machine'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1665,
+    "text": "Keep your knees softly bent and your torso steady. Press evenly through both forefeet.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'donkey-calf-raise-machine'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1668,
+    "text": "Do not bounce at the bottom, rock your hips, or let your ankles roll outward.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'donkey-calf-raise-machine'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1670,
+    "text": "arsenal-m1-donkey-calf-raise",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'donkey-calf-raise-machine'",
+    "kind": "internal",
+    "reason": "Stable donkey calf raise technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 33,
+    "text": "Arsenal Strength",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'arsenal-m1-donkey-calf-raise'/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Stable donkey calf raise technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 34,
+    "text": "M-1 Selectorized Donkey Calf Raise",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'arsenal-m1-donkey-calf-raise'/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Stable donkey calf raise technique reference or approved artwork binding."
   }
 ]

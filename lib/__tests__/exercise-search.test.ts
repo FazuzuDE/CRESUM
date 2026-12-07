@@ -1161,3 +1161,21 @@ it('finds plate-loaded decline press in all locales without redirecting regular 
   }
   expect(ids('machine chest press', 'en')[0]).toBe('machine-chest-press');
 });
+
+it('finds donkey calf raise in all locales without redirecting regular calf raises', () => {
+  const id = 'donkey-calf-raise-machine';
+  for (const locale of Object.keys(localeRegistry) as AppLocale[]) {
+    const title =
+      catalogs[locale]['catalog.exercise.donkey-calf-raise-machine'];
+    expect(title).toBeTruthy();
+    for (const query of [title, ...searchAliases[locale].exercise[id]]) {
+      expect({ query, locale, id: ids(query, locale)[0] }).toEqual({
+        query,
+        locale,
+        id,
+      });
+    }
+  }
+  expect(ids('standing calf raise', 'en')[0]).toBe('standing-calf-raise');
+  expect(ids('seated calf raise', 'en')[0]).toBe('seated-calf-raise');
+});

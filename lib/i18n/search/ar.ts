@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'donkey-calf-raise-machine': [
+      'تمرين السمانة دونكي',
+      'رفع الكعبين دونكي',
+      'جهاز سمانة الحمار',
+    ],
     'plate-loaded-decline-chest-press': [
       'ضغط صدر سفلي جهاز',
       'ضغط صدر مائل للأسفل',

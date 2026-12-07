@@ -41,6 +41,15 @@ export default {
     '保持手腕與前臂成一直線，肩部貼住靠墊。',
   'guide.plate-loaded-decline-chest-press.mistakes.0':
     '不要聳肩，也不要讓臀部離開座椅。',
+  'guide.donkey-calf-raise-machine.scope': '器械驢式提踵',
+  'guide.donkey-calf-raise-machine.setup.0':
+    '將前腳掌放在踏階上，腳跟懸空。把靠墊抵在骨盆後側，前臂放在支撐墊上。',
+  'guide.donkey-calf-raise-machine.movement.0':
+    '以前腳掌出力抬起腳跟，再緩慢降低腳跟至舒適且可控制的幅度。',
+  'guide.donkey-calf-raise-machine.checks.0':
+    '膝蓋微彎，軀幹保持穩定，兩腳前掌均勻出力。',
+  'guide.donkey-calf-raise-machine.mistakes.0':
+    '不要在最低點借反彈，不要晃動髖部，也不要讓腳踝向外翻。',
   'guide.single-leg-dumbbell-rdl.scope': '啞鈴單腿羅馬尼亞硬舉',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '雙手各握一支啞鈴，單腳站立，支撐腿膝蓋微彎。',

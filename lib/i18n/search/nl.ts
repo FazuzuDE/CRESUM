@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'donkey-calf-raise-machine': [
+      'donkey calf raises machine',
+      'donkey kuitheffen',
+      'kuitheffen ezelmachine',
+    ],
     'plate-loaded-decline-chest-press': [
       'decline chest press machine',
       'neerwaartse borstpers',

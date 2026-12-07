@@ -7,6 +7,7 @@ export default {
     'رولر مشین پر ریورس ہائپر ایکسٹینشن',
   'catalog.exercise.plate-loaded-decline-chest-press':
     'وزنی پلیٹوں والی مشین پر ڈیکلائن چیسٹ پریس',
+  'catalog.exercise.donkey-calf-raise-machine': 'ڈونکی مشین پر پنڈلی اٹھانا',
   'catalog.exercise.single-leg-dumbbell-rdl': 'ایک ٹانگ پر ڈمبل رومانی ڈیڈ لفٹ',
   'catalog.exercise.bodyweight-glute-bridge': 'جسمانی وزن سے گلوٹ برج',
   'catalog.exercise.bodyweight-squat': 'جسمانی وزن سے اسکواٹ',

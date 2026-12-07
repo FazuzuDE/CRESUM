@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'donkey-calf-raise-machine': [
+      'ośle wspięcie',
+      'osiołek łydki',
+      'wspięcia ośle',
+    ],
     'plate-loaded-decline-chest-press': [
       'wyciskanie na maszynie w dół',
       'decline chest press maszyna',

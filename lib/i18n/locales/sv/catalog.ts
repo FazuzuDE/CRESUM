@@ -7,6 +7,7 @@ export default {
     'Omvänd hyperextension i maskin med rulle',
   'catalog.exercise.plate-loaded-decline-chest-press':
     'Nedåtriktad bröstpress i viktplatteladdad maskin',
+  'catalog.exercise.donkey-calf-raise-machine': 'Tåhävningar i donkeymaskin',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Rumänska marklyft på ett ben med hantlar',
   'catalog.exercise.bodyweight-glute-bridge': 'Höftlyft med kroppsvikt',

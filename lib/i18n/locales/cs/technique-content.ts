@@ -47,6 +47,15 @@ export default {
     'Zápěstí držte v linii předloktí a ramena u opěrky.',
   'guide.plate-loaded-decline-chest-press.mistakes.0':
     'Nezvedejte ramena ani pánev ze sedadla.',
+  'guide.donkey-calf-raise-machine.scope': 'Oslí výpony na stroji',
+  'guide.donkey-calf-raise-machine.setup.0':
+    'Postavte se přední částí chodidel na stupínek a nechte paty volné. Opěrku nastavte za pánev a předloktí položte na podpěry.',
+  'guide.donkey-calf-raise-machine.movement.0':
+    'Zvedněte paty a pak je pomalu spusťte tak hluboko, jak je vám příjemné a pohyb ještě ovládáte.',
+  'guide.donkey-calf-raise-machine.checks.0':
+    'Kolena nechte mírně pokrčená a trup v klidu. Tlačte oběma chodidly rovnoměrně.',
+  'guide.donkey-calf-raise-machine.mistakes.0':
+    'Dole se neodrážejte, nekývejte pánví a nevytáčejte kotníky ven.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumunský mrtvý tah na jedné noze s jednoručkami',
   'guide.single-leg-dumbbell-rdl.setup.0':

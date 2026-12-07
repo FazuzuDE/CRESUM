@@ -8,6 +8,8 @@ export default {
     'Odwrotna hiperekstensja na maszynie z wałkiem',
   'catalog.exercise.plate-loaded-decline-chest-press':
     'Wyciskanie na klatkę w dół na maszynie na talerze',
+  'catalog.exercise.donkey-calf-raise-machine':
+    'Ośle wspięcia na palce na maszynie',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Martwy ciąg rumuński na jednej nodze z hantlami',
   'catalog.exercise.bodyweight-glute-bridge': 'Mostek biodrowy bez obciążenia',

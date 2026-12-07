@@ -86,6 +86,7 @@ export default {
   "catalog.exercise.machine-hip-thrust": "Machine Hip Thrust",
   "catalog.exercise.barbell-hip-thrust": "Barbell Hip Thrust",
   "catalog.exercise.cable-glute-kickback": "Cable Glute Kickback",
+  "catalog.exercise.donkey-calf-raise-machine": "Donkey Calf Raise Machine",
   "catalog.exercise.standing-calf-raise": "Standing Calf Raise",
   "catalog.exercise.bodyweight-standing-calf-raise": "Bodyweight Standing Calf Raise",
   "catalog.exercise.dumbbell-standing-calf-raise": "Standing Dumbbell Calf Raise",

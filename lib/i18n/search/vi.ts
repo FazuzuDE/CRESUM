@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'donkey-calf-raise-machine': [
+      'nhón gót máy donkey',
+      'máy donkey calf raise',
+      'tập bắp chân kiểu donkey',
+    ],
     'plate-loaded-decline-chest-press': [
       'đẩy ngực dưới máy',
       'decline chest press máy',

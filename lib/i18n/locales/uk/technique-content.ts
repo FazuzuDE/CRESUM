@@ -47,6 +47,16 @@ export default {
     'Тримайте зап’ястки на лінії передпліч, а плечі притиснутими до спинки.',
   'guide.plate-loaded-decline-chest-press.mistakes.0':
     'Не піднімайте плечі й не відривайте таз від сидіння.',
+  'guide.donkey-calf-raise-machine.scope':
+    'Підйом на носки в тренажері «Ослик»',
+  'guide.donkey-calf-raise-machine.setup.0':
+    'Поставте передню частину стоп на сходинку, залишивши п’яти вільними. Розташуйте подушку за тазом, а передпліччя покладіть на опори.',
+  'guide.donkey-calf-raise-machine.movement.0':
+    'Підніміться на носки, потім повільно опустіть п’яти до комфортної глибини, зберігаючи контроль.',
+  'guide.donkey-calf-raise-machine.checks.0':
+    'Злегка зігніть коліна й тримайте корпус нерухомо. Тисніть обома стопами рівномірно.',
+  'guide.donkey-calf-raise-machine.mistakes.0':
+    'Не пружиньте внизу, не розгойдуйте таз і не завалюйте стопи назовні.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Румунська тяга на одній нозі з гантелями',
   'guide.single-leg-dumbbell-rdl.setup.0':

@@ -1,0 +1,41 @@
+{
+  "exerciseId": "donkey-calf-raise-machine",
+  "revision": 1,
+  "approvalDate": "2026-12-07",
+  "sourceStatus": "Owner-approved CRESUM frames. The forearm supports and foot platform stay fixed. Heels lowered at START; heels up and hip pad raised at FINISH. The manufacturer source is a comparable machine, not a confirmed identity.",
+  "techniqueReference": "https://www.homeofthestrong.com/en/products/m-1-selectorized-donkey-calf-raise",
+  "export": {
+    "width": 887,
+    "height": 887,
+    "format": "webp",
+    "quality": 92,
+    "effort": 6,
+    "resized": false
+  },
+  "frames": [
+    {
+      "original": "Donkey-calf-raise-male-start.png",
+      "originalSha256": "1364b54ce31a3b99edaae3ae92bc9f37174fc1052da6135894549544423e5a28",
+      "asset": "assets/exercises/donkey-calf-raise-machine/start.webp",
+      "assetSha256": "1f777a1de33812223ac877a9ef917ed4b8206a5e7e3d035387c55a1d5b8d61ea"
+    },
+    {
+      "original": "Donkey-calf-raise-male-finish.png",
+      "originalSha256": "a66008898fdf45b8ccc6763a90d828c9d5d5703def4c60a8c488483f30da3ce2",
+      "asset": "assets/exercises/donkey-calf-raise-machine/finish.webp",
+      "assetSha256": "5b2d2152c1c516cbbc8d5cfe87c96f1c233f537c10f0e6424a053680dd194ce6"
+    },
+    {
+      "original": "Donkey-calf-raise-female-start.png",
+      "originalSha256": "1319aacd8b0926b5836982e0ed823dd8039a2e65efc19bf7bb9b6151c75744d9",
+      "asset": "assets/exercises/donkey-calf-raise-machine/female/start.webp",
+      "assetSha256": "778a77e1e635113343b21a7bdea1473957297d0e899fcfc6087ffe3aeec2299d"
+    },
+    {
+      "original": "Donkey-calf-raise-female-finish.png",
+      "originalSha256": "9db579f377195879b0c844bdd686e807932e7b964cc2951798071f75f534f3a4",
+      "asset": "assets/exercises/donkey-calf-raise-machine/female/finish.webp",
+      "assetSha256": "4786be1085249f6af28450919337b755e27252893362bcca939248b9fc32da8f"
+    }
+  ]
+}

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'donkey-calf-raise-machine': [
+      '동키 카프레이즈',
+      '동키 카프 레이즈',
+      '동키 종아리 머신',
+    ],
     'plate-loaded-decline-chest-press': [
       '디클라인 체스트 프레스 머신',
       '플레이트 로드 디클라인 프레스',

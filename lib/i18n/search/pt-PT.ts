@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'donkey-calf-raise-machine': [
+      'gémeos à burro',
+      'gémeos na máquina donkey',
+      'elevações de gémeos donkey',
+    ],
     'plate-loaded-decline-chest-press': [
       'press de peito declinado na máquina',
       'supino declinado na máquina',

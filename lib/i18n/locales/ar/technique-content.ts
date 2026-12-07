@@ -47,6 +47,15 @@ export default {
     'حافظ على الرسغين في امتداد الساعدين والكتفين على المسند.',
   'guide.plate-loaded-decline-chest-press.mistakes.0':
     'لا ترفع الكتفين نحو الأذنين ولا ترفع الحوض عن المقعد.',
+  'guide.donkey-calf-raise-machine.scope': 'رفع السمانة على جهاز الدونكي',
+  'guide.donkey-calf-raise-machine.setup.0':
+    'ضع مقدمتي قدميك على الدرجة واترك الكعبين حرّين. ضع الوسادة خلف الحوض وأرح ساعديك على الدعامتين.',
+  'guide.donkey-calf-raise-machine.movement.0':
+    'ارتفع على مقدمتي القدمين، ثم اخفض الكعبين ببطء ضمن مدى مريح يمكنك التحكم فيه.',
+  'guide.donkey-calf-raise-machine.checks.0':
+    'أبقِ الركبتين مثنيتين قليلاً والجذع ثابتاً. وزّع الضغط بالتساوي على القدمين.',
+  'guide.donkey-calf-raise-machine.mistakes.0':
+    'لا ترتد عند القاع ولا تؤرجح الحوض ولا تدع الكاحلين يميلان إلى الخارج.',
   'guide.single-leg-dumbbell-rdl.scope':
     'الرفعة الميتة الرومانية بساق واحدة بالدمبل',
   'guide.single-leg-dumbbell-rdl.setup.0':
