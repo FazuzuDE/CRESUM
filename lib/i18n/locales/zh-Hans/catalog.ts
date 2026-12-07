@@ -2,6 +2,7 @@ export default {
   'catalog.exercise.seated-plate-loaded-pullover': '坐姿杠铃片式器械直臂下拉',
   'catalog.exercise.lever-belt-squat': '杠杆器械腰带深蹲',
   'catalog.exercise.pendulum-squat-machine': '摆锤式器械深蹲',
+  'catalog.exercise.roller-reverse-hyperextension': '滚轴式器械反向挺身',
   'catalog.exercise.single-leg-dumbbell-rdl': '哑铃单腿罗马尼亚硬拉',
   'catalog.exercise.bodyweight-glute-bridge': '自重臀桥',
   'catalog.exercise.bodyweight-squat': '徒手深蹲',

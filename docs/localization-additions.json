@@ -6250,5 +6250,77 @@
     "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'panatta-freeweight-pendulum-squat'/ObjectLiteralExpression",
     "kind": "internal",
     "reason": "Stable pendulum squat technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 938,
+    "text": "Reverse Hyperextension on a Roller Machine",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1625,
+    "text": "Reverse Hyperextension on a Roller Machine",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'roller-reverse-hyperextension'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1627,
+    "text": "Lie face down with your hips at the edge of the pad. Hold the fixed handles and place the backs of your lower legs against the roller.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'roller-reverse-hyperextension'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1630,
+    "text": "Lift both legs from your hips until they are roughly in line with your torso, then lower slowly.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'roller-reverse-hyperextension'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1633,
+    "text": "Keep your torso on the pad and control the lever in both directions.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'roller-reverse-hyperextension'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1635,
+    "text": "Do not swing or arch your lower back to lift higher.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'roller-reverse-hyperextension'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1636,
+    "text": "rogue-hyper-roller-attachment",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'roller-reverse-hyperextension'",
+    "kind": "internal",
+    "reason": "Stable roller reverse hyper technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 21,
+    "text": "Rogue Fitness",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'rogue-hyper-roller-attachment'/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Stable roller reverse hyper technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 22,
+    "text": "Hyper Roller Attachment",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'rogue-hyper-roller-attachment'/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Stable roller reverse hyper technique reference or approved artwork binding."
   }
 ]

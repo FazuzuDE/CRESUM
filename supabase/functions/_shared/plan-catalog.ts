@@ -126,6 +126,7 @@ export default {
   'selectorized-preacher-curl': 'selectorized-preacher-curl',
   'seated-triceps-press': 'seated-triceps-press',
   'machine-seated-back-extension': 'machine-seated-back-extension',
+  'roller-reverse-hyperextension': 'roller-reverse-hyperextension',
   'back-extension': 'back-extension',
   'dumbbell-shrug': 'dumbbell-shrug',
   'standing-cable-anti-rotation-press': 'standing-cable-anti-rotation-press',

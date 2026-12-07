@@ -27,6 +27,16 @@ export default {
     'Jaga tumit menapak dan arah lutut sejalan dengan jari kaki.',
   'guide.pendulum-squat-machine.mistakes.0':
     'Jangan memantul di bawah. Pasang pengunci sebelum keluar.',
+  'guide.roller-reverse-hyperextension.scope':
+    'Hiperekstensi Terbalik dengan Mesin Rol',
+  'guide.roller-reverse-hyperextension.setup.0':
+    'Tengkurap dengan pinggul di tepi bantalan. Pegang gagang tetap dan letakkan belakang betis pada rol.',
+  'guide.roller-reverse-hyperextension.movement.0':
+    'Angkat kedua kaki dari pinggul hingga kurang lebih sejajar dengan tubuh. Turunkan perlahan.',
+  'guide.roller-reverse-hyperextension.checks.0':
+    'Jaga badan tetap pada bantalan dan kendalikan tuas pada kedua arah.',
+  'guide.roller-reverse-hyperextension.mistakes.0':
+    'Jangan mengayun atau melengkungkan punggung bawah.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Deadlift Rumania satu kaki dengan dumbel',
   'guide.single-leg-dumbbell-rdl.setup.0':

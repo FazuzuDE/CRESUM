@@ -27,6 +27,16 @@ export default {
     'Pidä kantapäät tasossa ja polvet varpaiden suuntaisina.',
   'guide.pendulum-squat-machine.mistakes.0':
     'Älä ponnahda ala-asennosta. Lukitse laite ennen poistumista.',
+  'guide.roller-reverse-hyperextension.scope':
+    'Käänteinen selänojennus rullalaitteessa',
+  'guide.roller-reverse-hyperextension.setup.0':
+    'Asetu vatsallesi lantio pehmusteen reunalla. Tartu kiinteisiin kahvoihin ja aseta säärten takaosa rullaa vasten.',
+  'guide.roller-reverse-hyperextension.movement.0':
+    'Nosta molemmat jalat lantiosta suunnilleen vartalon linjaan. Laske hitaasti.',
+  'guide.roller-reverse-hyperextension.checks.0':
+    'Pidä ylävartalo pehmusteella ja hallitse vipua molempiin suuntiin.',
+  'guide.roller-reverse-hyperextension.mistakes.0':
+    'Älä heilauta jalkoja tai notkista alaselkää.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Yhden jalan romanialainen maastaveto käsipainoilla',
   'guide.single-leg-dumbbell-rdl.setup.0':

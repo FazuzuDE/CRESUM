@@ -51,6 +51,7 @@ describe('canonical exercise metadata', () => {
               'seated-plate-loaded-pullover',
               'lever-belt-squat',
               'pendulum-squat-machine',
+              'roller-reverse-hyperextension',
               'single-leg-dumbbell-rdl',
               'lying-dumbbell-triceps-extension',
               'bodyweight-floor-reverse-crunch',

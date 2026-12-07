@@ -28,6 +28,16 @@ export default {
     'Mantenha os calcanhares apoiados e os joelhos na direção dos dedos dos pés.',
   'guide.pendulum-squat-machine.mistakes.0':
     'Não quique no fundo. Acione a trava antes de sair.',
+  'guide.roller-reverse-hyperextension.scope':
+    'Hiperextensão reversa na máquina com rolo',
+  'guide.roller-reverse-hyperextension.setup.0':
+    'Deite de barriga para baixo com o quadril na borda do apoio. Segure as alças fixas e encoste a parte de trás das pernas no rolo.',
+  'guide.roller-reverse-hyperextension.movement.0':
+    'Eleve as duas pernas pelo quadril até ficarem aproximadamente alinhadas com o tronco. Desça devagar.',
+  'guide.roller-reverse-hyperextension.checks.0':
+    'Mantenha o tronco apoiado e controle a alavanca nos dois sentidos.',
+  'guide.roller-reverse-hyperextension.mistakes.0':
+    'Não embale o movimento nem arqueie a lombar.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Levantamento terra romeno unilateral com halteres',
   'guide.single-leg-dumbbell-rdl.setup.0':

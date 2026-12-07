@@ -3,6 +3,8 @@ export default {
     'Pullover da seduti alla macchina a dischi',
   'catalog.exercise.lever-belt-squat': 'Squat con cintura alla macchina a leva',
   'catalog.exercise.pendulum-squat-machine': 'Squat pendolare alla macchina',
+  'catalog.exercise.roller-reverse-hyperextension':
+    'Iperestensione inversa alla macchina con rullo',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Stacco rumeno su una gamba con manubri',
   'catalog.exercise.bodyweight-glute-bridge':

@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'roller-reverse-hyperextension': [
+      'รีเวิร์สไฮเปอร์',
+      'รีเวิร์สไฮเปอร์เอ็กซ์เทนชัน',
+      'รีเวิร์สไฮเปอร์ลูกกลิ้ง',
+    ],
     'pendulum-squat-machine': ['เพนดูลัมสควอต', 'สควอตลูกตุ้ม', 'เครื่องสควอตเพนดูลัม'],
     'lever-belt-squat': ['เบลต์สควอต', 'สควอตคาดเข็มขัด', 'เบลท์สควอทเครื่องคาน'],
     'seated-plate-loaded-pullover': [

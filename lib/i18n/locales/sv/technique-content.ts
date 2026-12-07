@@ -27,6 +27,16 @@ export default {
     'Håll hälarna nere och låt knäna följa tårnas riktning.',
   'guide.pendulum-squat-machine.mistakes.0':
     'Studsa inte i bottenläget. Lås spärren innan du kliver ur.',
+  'guide.roller-reverse-hyperextension.scope':
+    'Omvänd hyperextension i maskin med rulle',
+  'guide.roller-reverse-hyperextension.setup.0':
+    'Ligg på mage med höfterna vid dynans kant. Håll i de fasta greppen och placera baksidan av underbenen mot rullen.',
+  'guide.roller-reverse-hyperextension.movement.0':
+    'Lyft båda benen från höfterna till ungefär i linje med överkroppen. Sänk långsamt.',
+  'guide.roller-reverse-hyperextension.checks.0':
+    'Behåll överkroppen på dynan och kontrollera hävarmen åt båda håll.',
+  'guide.roller-reverse-hyperextension.mistakes.0':
+    'Gunga inte och svanka inte för att lyfta högre.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumänska marklyft på ett ben med hantlar',
   'guide.single-leg-dumbbell-rdl.setup.0':

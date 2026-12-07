@@ -28,6 +28,16 @@ export default {
     'Mantén los talones apoyados y las rodillas alineadas con los dedos de los pies.',
   'guide.pendulum-squat-machine.mistakes.0':
     'No rebotes abajo. Activa el seguro antes de salir.',
+  'guide.roller-reverse-hyperextension.scope':
+    'Hiperextensión inversa en máquina con rodillo',
+  'guide.roller-reverse-hyperextension.setup.0':
+    'Túmbate boca abajo con la cadera en el borde del apoyo. Sujeta las asas fijas y coloca la parte posterior de las piernas contra el rodillo.',
+  'guide.roller-reverse-hyperextension.movement.0':
+    'Eleva ambas piernas desde la cadera hasta alinearlas aproximadamente con el tronco. Baja despacio.',
+  'guide.roller-reverse-hyperextension.checks.0':
+    'Mantén el tronco apoyado y controla la palanca en ambas direcciones.',
+  'guide.roller-reverse-hyperextension.mistakes.0':
+    'No te balancees ni arquees la zona lumbar.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Peso muerto rumano a una pierna con mancuernas',
   'guide.single-leg-dumbbell-rdl.setup.0':

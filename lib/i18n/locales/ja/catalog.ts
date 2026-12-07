@@ -3,6 +3,8 @@ export default {
     'プレート式マシンで座って行うプルオーバー',
   'catalog.exercise.lever-belt-squat': 'レバーマシンで行うベルトスクワット',
   'catalog.exercise.pendulum-squat-machine': 'ペンデュラムスクワットマシン',
+  'catalog.exercise.roller-reverse-hyperextension':
+    'ローラー式リバースハイパーエクステンション',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'ダンベル・片脚ルーマニアンデッドリフト',
   'catalog.exercise.bodyweight-glute-bridge': '自重グルートブリッジ',

@@ -25,6 +25,16 @@ export default {
     'ให้ส้นเท้าติดแท่นและเข่าไปทางเดียวกับปลายเท้า',
   'guide.pendulum-squat-machine.mistakes.0':
     'อย่าเด้งจากจุดต่ำสุด ล็อกเครื่องก่อนก้าวออก',
+  'guide.roller-reverse-hyperextension.scope':
+    'รีเวิร์สไฮเปอร์เอ็กซ์เทนชันด้วยเครื่องลูกกลิ้ง',
+  'guide.roller-reverse-hyperextension.setup.0':
+    'นอนคว่ำให้สะโพกอยู่ขอบเบาะ จับด้ามคงที่แล้ววางด้านหลังหน้าแข้งชิดลูกกลิ้ง',
+  'guide.roller-reverse-hyperextension.movement.0':
+    'ยกขาทั้งสองจากสะโพกจนเกือบอยู่แนวเดียวกับลำตัว แล้วลดลงช้า ๆ',
+  'guide.roller-reverse-hyperextension.checks.0':
+    'ให้ลำตัวแนบเบาะและควบคุมคานทั้งขึ้นและลง',
+  'guide.roller-reverse-hyperextension.mistakes.0':
+    'อย่าเหวี่ยงขาหรือแอ่นเอวเพื่อยกให้สูงขึ้น',
   'guide.single-leg-dumbbell-rdl.scope': 'โรมาเนียนเดดลิฟต์ขาเดียวด้วยดัมเบล',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'ถือดัมเบลข้างละหนึ่งอัน ยืนขาเดียวและงอเข่าข้างที่รับน้ำหนักเล็กน้อย',

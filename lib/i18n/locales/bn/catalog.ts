@@ -3,6 +3,8 @@ export default {
     'ওজনের প্লেট লাগানো মেশিনে বসে পুলওভার',
   'catalog.exercise.lever-belt-squat': 'লিভার মেশিনে বেল্ট স্কোয়াট',
   'catalog.exercise.pendulum-squat-machine': 'পেন্ডুলাম মেশিনে স্কোয়াট',
+  'catalog.exercise.roller-reverse-hyperextension':
+    'রোলার মেশিনে রিভার্স হাইপারএক্সটেনশন',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'ডাম্বেল দিয়ে এক পায়ে রোমানিয়ান ডেডলিফট',
   'catalog.exercise.bodyweight-glute-bridge': 'নিজের ওজনের গ্লুট ব্রিজ',

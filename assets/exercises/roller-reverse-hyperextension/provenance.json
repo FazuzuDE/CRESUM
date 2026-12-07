@@ -1,0 +1,41 @@
+{
+  "exerciseId": "roller-reverse-hyperextension",
+  "revision": 1,
+  "approvalDate": "2026-12-07",
+  "sourceStatus": "Owner-approved CRESUM frames. Legs down START and raised FINISH. This batch models distal leg rollers rather than a strap. The manufacturer source is a comparable machine, not a confirmed identity.",
+  "techniqueReference": "https://www.roguefitness.com/rh-2-hyper-roller-attachment",
+  "export": {
+    "width": 887,
+    "height": 887,
+    "format": "webp",
+    "quality": 92,
+    "effort": 6,
+    "resized": false
+  },
+  "frames": [
+    {
+      "original": "Reverse-hyper-male-start.png",
+      "originalSha256": "20d0165cdeaa1e27b271b453184a503cecc29c8c506aa51b1f6f8f78551bfa02",
+      "asset": "assets/exercises/roller-reverse-hyperextension/start.webp",
+      "assetSha256": "54cc25a1c9e6f181c68f6168e73d2547c3b21a44ea4021d7cc96d82933de52c3"
+    },
+    {
+      "original": "Reverse-hyper-male-finish.png",
+      "originalSha256": "a26a15b3628811bb418a5fbc180255841ae59ac38ba9ab28686a5f22736199f8",
+      "asset": "assets/exercises/roller-reverse-hyperextension/finish.webp",
+      "assetSha256": "071307d4acd305b48648fd6053daa09321032de84bca3f0f23fd75bd070ea884"
+    },
+    {
+      "original": "Reverse-hyper-female-start.png",
+      "originalSha256": "d21457bdfa3f01baaeeb564b82243addea79d3976e8ab4b42d9a1cb9470199f0",
+      "asset": "assets/exercises/roller-reverse-hyperextension/female/start.webp",
+      "assetSha256": "7cb1640245ff388341227a2e82a8adda3475589f9e58a1710416584b08d61092"
+    },
+    {
+      "original": "Reverse-hyper-female-finish.png",
+      "originalSha256": "7a2593002567bf15ee7321b58384158764f9a6c1cdb36bc6ab969b9dd594eed6",
+      "asset": "assets/exercises/roller-reverse-hyperextension/female/finish.webp",
+      "assetSha256": "c519c1cc033f16f59c1378061379f463b7334b8cf83970b5b4c130b1f819b6c2"
+    }
+  ]
+}

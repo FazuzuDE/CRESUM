@@ -1127,3 +1127,20 @@ it('finds pendulum squat in all locales without redirecting nearby machine squat
     expect(ids('belt squat', 'en')[0]).toBe('lever-belt-squat');
   }
 });
+
+it('finds roller reverse hyper in all locales without redirecting regular back extensions', () => {
+  const id = 'roller-reverse-hyperextension';
+  for (const locale of Object.keys(localeRegistry) as AppLocale[]) {
+    const title =
+      catalogs[locale]['catalog.exercise.roller-reverse-hyperextension'];
+    expect(title).toBeTruthy();
+    for (const query of [title, ...searchAliases[locale].exercise[id]]) {
+      expect({ query, locale, id: ids(query, locale)[0] }).toEqual({
+        query,
+        locale,
+        id,
+      });
+    }
+  }
+  expect(ids('hyperextension', 'en')[0]).toBe('back-extension');
+});

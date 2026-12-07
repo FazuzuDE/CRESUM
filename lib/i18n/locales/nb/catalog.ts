@@ -3,6 +3,8 @@ export default {
     'Sittende pullover i skivebelastet maskin',
   'catalog.exercise.lever-belt-squat': 'Knebøy med hoftebelte i spakmaskin',
   'catalog.exercise.pendulum-squat-machine': 'Pendelknebøy i maskin',
+  'catalog.exercise.roller-reverse-hyperextension':
+    'Omvendt hyperekstensjon i rullemaskin',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Ettbeins rumensk markløft med manualer',
   'catalog.exercise.bodyweight-glute-bridge': 'Seteløft med kroppsvekt',

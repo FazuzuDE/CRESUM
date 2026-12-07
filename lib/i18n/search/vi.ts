@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'roller-reverse-hyperextension': [
+      'duỗi hông ngược',
+      'reverse hyper máy',
+      'reverse hyper con lăn',
+    ],
     'pendulum-squat-machine': [
       'squat con lắc',
       'pendulum squat',

@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'roller-reverse-hyperextension': [
+      'обратная гиперэкстензия',
+      'обратные гиперэкстензии',
+      'реверс гипер',
+      'обратная гиперэкстензия с валиком',
+    ],
     'pendulum-squat-machine': [
       'маятниковый присед',
       'маятниковые приседы',

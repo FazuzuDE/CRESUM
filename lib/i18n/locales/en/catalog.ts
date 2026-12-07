@@ -108,6 +108,7 @@ export default {
   "catalog.exercise.recumbent-bike": "Recumbent Stationary Bike",
   "catalog.exercise.seated-triceps-press": "Seated Machine Triceps Press",
   "catalog.exercise.machine-seated-back-extension": "Seated Back Extension",
+  "catalog.exercise.roller-reverse-hyperextension": "Reverse Hyperextension on a Roller Machine",
   "catalog.exercise.back-extension": "Back Extension",
   "catalog.exercise.dumbbell-shrug": "Dumbbell Shrug",
   "catalog.exercise.farmers-carry": "Farmer's Carry",

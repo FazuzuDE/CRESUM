@@ -4,6 +4,8 @@ export default {
   'catalog.exercise.lever-belt-squat':
     'Przysiad z pasem na maszynie dźwigniowej',
   'catalog.exercise.pendulum-squat-machine': 'Przysiad wahadłowy na maszynie',
+  'catalog.exercise.roller-reverse-hyperextension':
+    'Odwrotna hiperekstensja na maszynie z wałkiem',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Martwy ciąg rumuński na jednej nodze z hantlami',
   'catalog.exercise.bodyweight-glute-bridge': 'Mostek biodrowy bez obciążenia',

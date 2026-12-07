@@ -253,6 +253,10 @@ const pendulumSquatMachinePair = {
   start: require('../assets/exercises/pendulum-squat-machine/start.webp'),
   finish: require('../assets/exercises/pendulum-squat-machine/finish.webp'),
 };
+const rollerReverseHyperextensionPair = {
+  start: require('../assets/exercises/roller-reverse-hyperextension/start.webp'),
+  finish: require('../assets/exercises/roller-reverse-hyperextension/finish.webp'),
+};
 const singleLegDumbbellRdlPair = {
   start: require('../assets/exercises/single-leg-dumbbell-rdl/start.webp'),
   finish: require('../assets/exercises/single-leg-dumbbell-rdl/finish.webp'),
@@ -743,6 +747,10 @@ const femalePairs: Readonly<
     start: require('../assets/exercises/pendulum-squat-machine/female/start.webp'),
     finish: require('../assets/exercises/pendulum-squat-machine/female/finish.webp'),
   },
+  'roller-reverse-hyperextension': {
+    start: require('../assets/exercises/roller-reverse-hyperextension/female/start.webp'),
+    finish: require('../assets/exercises/roller-reverse-hyperextension/female/finish.webp'),
+  },
   'single-leg-dumbbell-rdl': {
     start: require('../assets/exercises/single-leg-dumbbell-rdl/female/start.webp'),
     finish: require('../assets/exercises/single-leg-dumbbell-rdl/female/finish.webp'),
@@ -1056,6 +1064,8 @@ export function resolveExerciseArtwork(
   if (variantId === 'lever-belt-squat') return leverBeltSquatPair[phase];
   if (variantId === 'pendulum-squat-machine')
     return pendulumSquatMachinePair[phase];
+  if (variantId === 'roller-reverse-hyperextension')
+    return rollerReverseHyperextensionPair[phase];
   if (variantId === 'single-leg-dumbbell-rdl')
     return singleLegDumbbellRdlPair[phase];
   if (variantId === 'dumbbell-romanian-deadlift')

@@ -43,6 +43,19 @@ export default flattenTechniqueText({
       'Ne rebondissez pas en bas. Remettez le verrou avant de sortir.',
     ],
   },
+  'roller-reverse-hyperextension': {
+    scope: 'Extension inversée des hanches à la machine à rouleau',
+    setup: [
+      'Allongez-vous sur le ventre, hanches au bord du coussin. Tenez les poignées fixes et placez l’arrière des jambes contre le rouleau.',
+    ],
+    movement: [
+      'Relevez les deux jambes depuis les hanches jusqu’à les aligner à peu près avec le buste. Redescendez lentement.',
+    ],
+    checks: [
+      'Gardez le buste sur le coussin et contrôlez le levier dans les deux sens.',
+    ],
+    mistakes: ['Ne prenez pas d’élan et ne cambrez pas les lombaires.'],
+  },
   'single-leg-dumbbell-rdl': {
     scope: 'Soulevé de terre roumain sur une jambe avec haltères',
     setup: [

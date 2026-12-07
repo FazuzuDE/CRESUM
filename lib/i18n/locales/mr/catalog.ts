@@ -3,6 +3,8 @@ export default {
     'वेट प्लेटच्या मशीनवर बसून पुलओव्हर',
   'catalog.exercise.lever-belt-squat': 'लीव्हर मशीनवर बेल्ट स्क्वॅट',
   'catalog.exercise.pendulum-squat-machine': 'पेंडुलम मशीनवर स्क्वॅट',
+  'catalog.exercise.roller-reverse-hyperextension':
+    'रोलर मशीनवर रिव्हर्स हायपरएक्स्टेन्शन',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'डंबेलसह एका पायावर रोमानियन डेडलिफ्ट',
   'catalog.exercise.bodyweight-glute-bridge': 'शरीराच्या वजनाने ग्लूट ब्रिज',

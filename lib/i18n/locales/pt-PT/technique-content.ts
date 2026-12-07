@@ -28,6 +28,16 @@ export default {
     'Mantenha os calcanhares apoiados e os joelhos alinhados com os dedos dos pés.',
   'guide.pendulum-squat-machine.mistakes.0':
     'Não faça ressalto em baixo. Bloqueie a máquina antes de sair.',
+  'guide.roller-reverse-hyperextension.scope':
+    'Hiperextensão inversa na máquina com rolo',
+  'guide.roller-reverse-hyperextension.setup.0':
+    'Deite-se de barriga para baixo com a anca na borda do apoio. Segure as pegas fixas e encoste a parte de trás das pernas ao rolo.',
+  'guide.roller-reverse-hyperextension.movement.0':
+    'Levante as duas pernas a partir das ancas até ficarem aproximadamente alinhadas com o tronco. Baixe devagar.',
+  'guide.roller-reverse-hyperextension.checks.0':
+    'Mantenha o tronco apoiado e controle a alavanca nos dois sentidos.',
+  'guide.roller-reverse-hyperextension.mistakes.0':
+    'Não balance nem arqueie a zona lombar.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Peso morto romeno unilateral com halteres',
   'guide.single-leg-dumbbell-rdl.setup.0':

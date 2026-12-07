@@ -27,6 +27,16 @@ export default {
     'かかとを台につけ、膝をつま先と同じ方向に向けます。',
   'guide.pendulum-squat-machine.mistakes.0':
     '下で反動を使わないでください。台から降りる前にストッパーを掛け直します。',
+  'guide.roller-reverse-hyperextension.scope':
+    'ローラー式リバースハイパーエクステンション',
+  'guide.roller-reverse-hyperextension.setup.0':
+    '腰をパッドの端に合わせてうつ伏せになり、固定グリップを握ります。下腿の後ろをローラーに当てます。',
+  'guide.roller-reverse-hyperextension.movement.0':
+    '股関節から両脚を体幹とほぼ同じ高さまで上げ、ゆっくり下ろします。',
+  'guide.roller-reverse-hyperextension.checks.0':
+    '上体をパッドにつけ、両方向にレバーを制御します。',
+  'guide.roller-reverse-hyperextension.mistakes.0':
+    '脚を振ったり腰を反らしたりしないでください。',
   'guide.single-leg-dumbbell-rdl.scope':
     'ダンベル・片脚ルーマニアンデッドリフト',
   'guide.single-leg-dumbbell-rdl.setup.0':

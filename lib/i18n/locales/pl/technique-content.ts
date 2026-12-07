@@ -27,6 +27,16 @@ export default {
     'Trzymaj pięty na platformie i kieruj kolana w stronę palców.',
   'guide.pendulum-squat-machine.mistakes.0':
     'Nie odbijaj się na dole. Załóż blokadę przed zejściem z maszyny.',
+  'guide.roller-reverse-hyperextension.scope':
+    'Odwrotna hiperekstensja na maszynie z wałkiem',
+  'guide.roller-reverse-hyperextension.setup.0':
+    'Połóż się na brzuchu z biodrami przy krawędzi poduszki. Złap stałe uchwyty i oprzyj tył podudzi o wałek.',
+  'guide.roller-reverse-hyperextension.movement.0':
+    'Unieś obie nogi z bioder mniej więcej do linii tułowia. Opuść je powoli.',
+  'guide.roller-reverse-hyperextension.checks.0':
+    'Trzymaj tułów na poduszce i kontroluj dźwignię w obu kierunkach.',
+  'guide.roller-reverse-hyperextension.mistakes.0':
+    'Nie kołysz się i nie wyginaj odcinka lędźwiowego.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Martwy ciąg rumuński na jednej nodze z hantlami',
   'guide.single-leg-dumbbell-rdl.setup.0':

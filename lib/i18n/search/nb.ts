@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'roller-reverse-hyperextension': [
+      'omvendt hyperekstensjon',
+      'reverse hyper',
+      'reverse hyper med rulle',
+    ],
     'pendulum-squat-machine': [
       'pendelknebøy',
       'pendulum squat',

@@ -1620,6 +1620,21 @@ export const techniqueCatalog = {
     ],
     sources: ['panatta-freeweight-pendulum-squat'],
   },
+  'roller-reverse-hyperextension': {
+    revision: 1,
+    scope: 'Reverse Hyperextension on a Roller Machine',
+    setup: [
+      'Lie face down with your hips at the edge of the pad. Hold the fixed handles and place the backs of your lower legs against the roller.',
+    ],
+    movement: [
+      'Lift both legs from your hips until they are roughly in line with your torso, then lower slowly.',
+    ],
+    checks: [
+      'Keep your torso on the pad and control the lever in both directions.',
+    ],
+    mistakes: ['Do not swing or arch your lower back to lift higher.'],
+    sources: ['rogue-hyper-roller-attachment'],
+  },
   'single-leg-dumbbell-rdl': {
     revision: 1,
     scope: 'Single-Leg Dumbbell Romanian Deadlift',

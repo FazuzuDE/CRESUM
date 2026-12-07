@@ -27,6 +27,16 @@ export default {
     'Hold hælene på plattformen og knærne i tærnes retning.',
   'guide.pendulum-squat-machine.mistakes.0':
     'Ikke sprett i bunnposisjonen. Sett på sperren før du går ut.',
+  'guide.roller-reverse-hyperextension.scope':
+    'Omvendt hyperekstensjon i rullemaskin',
+  'guide.roller-reverse-hyperextension.setup.0':
+    'Ligg på magen med hoftene ved kanten av puten. Ta tak i håndtakene og plasser baksiden av leggene mot rullen.',
+  'guide.roller-reverse-hyperextension.movement.0':
+    'Løft begge beina fra hoftene til omtrent på linje med overkroppen. Senk rolig.',
+  'guide.roller-reverse-hyperextension.checks.0':
+    'Hold overkroppen på puten og styr spaken begge veier.',
+  'guide.roller-reverse-hyperextension.mistakes.0':
+    'Unngå å svinge eller svaie i korsryggen.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Ettbeins rumensk markløft med manualer',
   'guide.single-leg-dumbbell-rdl.setup.0':

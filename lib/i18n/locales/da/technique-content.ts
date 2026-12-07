@@ -27,6 +27,16 @@ export default {
     'Hold hælene nede og knæene i tæernes retning.',
   'guide.pendulum-squat-machine.mistakes.0':
     'Undgå at fjedre i bunden. Lås spærren, før du træder ud.',
+  'guide.roller-reverse-hyperextension.scope':
+    'Omvendt hyperekstension i rullemaskine',
+  'guide.roller-reverse-hyperextension.setup.0':
+    'Læg dig på maven med hofterne ved kanten af puden. Hold de faste håndtag, og læg bagsiden af underbenene mod rullen.',
+  'guide.roller-reverse-hyperextension.movement.0':
+    'Løft begge ben fra hoften til omtrent på linje med overkroppen. Sænk langsomt.',
+  'guide.roller-reverse-hyperextension.checks.0':
+    'Hold overkroppen på puden, og styr armen begge veje.',
+  'guide.roller-reverse-hyperextension.mistakes.0':
+    'Brug ikke sving, og svaj ikke i lænden.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumænsk dødløft på ét ben med håndvægte',
   'guide.single-leg-dumbbell-rdl.setup.0':
