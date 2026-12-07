@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'kneeling-glute-kickback-machine': [
+      '跪姿臀後踢',
+      '器械跪姿後踢腿',
+      '跪姿器械髖伸',
+      '跪姿臀部後蹬',
+    ],
     'donkey-calf-raise-machine': [
       '驢式提踵',
       '驢式提踵機',

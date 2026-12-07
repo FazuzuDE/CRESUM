@@ -56,6 +56,16 @@ export default {
     'Houd je knieën licht gebogen en je romp stil. Verdeel de druk over beide voorvoeten.',
   'guide.donkey-calf-raise-machine.mistakes.0':
     'Veer onderaan niet, zwaai niet met je heupen en laat je enkels niet naar buiten kantelen.',
+  'guide.kneeling-glute-kickback-machine.scope':
+    'Knielende glute kickback op de machine',
+  'guide.kneeling-glute-kickback-machine.setup.0':
+    'Leg één knie en scheen op het kussen, de andere voetzool op de bewegende plaat en je onderarmen op de steunen.',
+  'guide.kneeling-glute-kickback-machine.movement.0':
+    'Duw de plaat met de hiel van het werkende been naar achteren door je heup te strekken. Houd de knie gebogen en keer langzaam terug.',
+  'guide.kneeling-glute-kickback-machine.checks.0':
+    'Houd je bekken recht en de steunende knie op het kussen. Noteer de herhalingen voor het been dat de plaat beweegt.',
+  'guide.kneeling-glute-kickback-machine.mistakes.0':
+    'Strek de werkende knie niet om te duwen, draai je bekken niet en trek je onderrug niet hol.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Eenbenige Roemeense deadlift met dumbbells',
   'guide.single-leg-dumbbell-rdl.setup.0':

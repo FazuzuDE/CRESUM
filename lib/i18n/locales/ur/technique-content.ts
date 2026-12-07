@@ -56,6 +56,16 @@ export default {
     'گھٹنے قدرے مڑے اور دھڑ ساکن رکھیں۔ دونوں پنجوں پر برابر دباؤ رکھیں۔',
   'guide.donkey-calf-raise-machine.mistakes.0':
     'نیچے اچھلیں نہیں، کولہے نہ جھلائیں اور ٹخنوں کو باہر کی طرف نہ لڑھکنے دیں۔',
+  'guide.kneeling-glute-kickback-machine.scope':
+    'گھٹنے کے بل مشین پر گلوٹ کک بیک',
+  'guide.kneeling-glute-kickback-machine.setup.0':
+    'ایک گھٹنا اور پنڈلی پیڈ پر، دوسرے پاؤں کا تلا حرکت کرنے والی پلیٹ پر اور ساعد سہاروں پر رکھیں۔',
+  'guide.kneeling-glute-kickback-machine.movement.0':
+    'کام کرنے والی ٹانگ کی ایڑی سے پلیٹ کو پیچھے دھکیلیں اور کولہے کو سیدھا کریں۔ گھٹنا مڑا رکھیں، پھر آہستہ واپس آئیں۔',
+  'guide.kneeling-glute-kickback-machine.checks.0':
+    'کولہوں کو سامنے رکھیں اور سہارا دینے والا گھٹنا پیڈ سے نہ اٹھائیں۔ تکراریں اسی ٹانگ کے لیے درج کریں جو پلیٹ ہلاتی ہے۔',
+  'guide.kneeling-glute-kickback-machine.mistakes.0':
+    'پلیٹ دھکیلنے کے لیے کام کرنے والا گھٹنا سیدھا نہ کریں، کولہے نہ گھمائیں اور کمر کو زیادہ نہ موڑیں۔',
   'guide.single-leg-dumbbell-rdl.scope': 'ایک ٹانگ پر ڈمبل رومانی ڈیڈ لفٹ',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'ہر ہاتھ میں ایک ڈمبل لیں۔ ایک پاؤں پر کھڑے ہوں اور سہارا دینے والا گھٹنا ذرا موڑیں۔',

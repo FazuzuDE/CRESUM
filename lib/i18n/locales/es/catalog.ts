@@ -10,6 +10,8 @@ export default {
     'Press declinado de pecho en máquina de discos',
   'catalog.exercise.donkey-calf-raise-machine':
     'Elevación de talones en máquina tipo burro',
+  'catalog.exercise.kneeling-glute-kickback-machine':
+    'Patada de glúteo de rodillas en máquina',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Peso muerto rumano a una pierna con mancuernas',
   'catalog.exercise.bodyweight-glute-bridge':

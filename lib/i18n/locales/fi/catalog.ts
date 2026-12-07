@@ -8,6 +8,8 @@ export default {
   'catalog.exercise.plate-loaded-decline-chest-press':
     'Alaviisto rintapunnerrus levypainolaitteessa',
   'catalog.exercise.donkey-calf-raise-machine': 'Aasipohjenousu laitteessa',
+  'catalog.exercise.kneeling-glute-kickback-machine':
+    'Polviseisonnassa tehtävä pakarapotku laitteessa',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Yhden jalan romanialainen maastaveto käsipainoilla',
   'catalog.exercise.bodyweight-glute-bridge': 'Lantionnosto omalla painolla',

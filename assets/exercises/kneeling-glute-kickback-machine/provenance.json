@@ -1,0 +1,41 @@
+{
+  "exerciseId": "kneeling-glute-kickback-machine",
+  "revision": 1,
+  "approvalDate": "2026-12-07",
+  "sourceStatus": "Owner-approved CRESUM frames. The supporting knee remains on the pad in both frames. The working foot stays on the same platform as it pivots. The manufacturer source is a comparable machine, not a confirmed identity.",
+  "techniqueReference": "https://www.precor.com/en-US/strength/glutebuilder/pendulum-kickback",
+  "export": {
+    "width": 887,
+    "height": 887,
+    "format": "webp",
+    "quality": 92,
+    "effort": 6,
+    "resized": false
+  },
+  "frames": [
+    {
+      "original": "Glute-kickback-male-start-r3.png",
+      "originalSha256": "f82e6bf812324f545256b4670370563b8cb4f540ce7ce8ecc6a1bbe73fea7c91",
+      "asset": "assets/exercises/kneeling-glute-kickback-machine/start.webp",
+      "assetSha256": "d2c5a860bc77f5b664b17ebf2a54c4c9014479043a1b6a02f67670e03c4e68f6"
+    },
+    {
+      "original": "Glute-kickback-male-finish-r4.png",
+      "originalSha256": "695fccd58c35fbba56f3b9ad7ef3b383d23c0a6a61be1831a3f2b2cd774aea5b",
+      "asset": "assets/exercises/kneeling-glute-kickback-machine/finish.webp",
+      "assetSha256": "b1aae2bf9c7ec8acacb57af25a692f5c55937db1fed69eadc25e423683277936"
+    },
+    {
+      "original": "Glute-kickback-female-start-r3.png",
+      "originalSha256": "3308f22e295a40a6c9c65f023677421c2d564ab8394446d2f629a89976eae7e6",
+      "asset": "assets/exercises/kneeling-glute-kickback-machine/female/start.webp",
+      "assetSha256": "7e6b25d77f0b219b92db1b1295656f0fb00e780eb343fe7130cb4484792a8d4e"
+    },
+    {
+      "original": "Glute-kickback-female-finish-r4.png",
+      "originalSha256": "48210c736a2006c89e0bd7451e0dc13c72d7229ffc4896c613de243125cdf1a4",
+      "asset": "assets/exercises/kneeling-glute-kickback-machine/female/finish.webp",
+      "assetSha256": "601a84536141531d180ef96bd8cb2fda6c1c50a167ac702bb83c3dc360a83dee"
+    }
+  ]
+}

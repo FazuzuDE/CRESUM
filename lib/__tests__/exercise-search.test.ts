@@ -1179,3 +1179,20 @@ it('finds donkey calf raise in all locales without redirecting regular calf rais
   expect(ids('standing calf raise', 'en')[0]).toBe('standing-calf-raise');
   expect(ids('seated calf raise', 'en')[0]).toBe('seated-calf-raise');
 });
+
+it('finds kneeling glute kickback in all locales without redirecting cable kickback', () => {
+  const id = 'kneeling-glute-kickback-machine';
+  for (const locale of Object.keys(localeRegistry) as AppLocale[]) {
+    const title =
+      catalogs[locale]['catalog.exercise.kneeling-glute-kickback-machine'];
+    expect(title).toBeTruthy();
+    for (const query of [title, ...searchAliases[locale].exercise[id]]) {
+      expect({ query, locale, id: ids(query, locale)[0] }).toEqual({
+        query,
+        locale,
+        id,
+      });
+    }
+  }
+  expect(ids('cable glute kickback', 'en')[0]).toBe('cable-glute-kickback');
+});

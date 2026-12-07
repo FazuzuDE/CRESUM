@@ -9,6 +9,8 @@ export default {
     'Neerwaartse borstdruk op een schijfbeladen machine',
   'catalog.exercise.donkey-calf-raise-machine':
     'Donkey calf raise op de machine',
+  'catalog.exercise.kneeling-glute-kickback-machine':
+    'Knielende glute kickback op de machine',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Eenbenige Roemeense deadlift met dumbbells',
   'catalog.exercise.bodyweight-glute-bridge':

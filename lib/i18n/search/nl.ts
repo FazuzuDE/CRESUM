@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'kneeling-glute-kickback-machine': [
+      'knielende kickback',
+      'glute kickbacks knielend',
+      'knielende heupstrekking machine',
+    ],
     'donkey-calf-raise-machine': [
       'donkey calf raises machine',
       'donkey kuitheffen',

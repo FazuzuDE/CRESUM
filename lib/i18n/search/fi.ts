@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'kneeling-glute-kickback-machine': [
+      'polvillaan pakarapotku',
+      'polviseisonnan kickback',
+      'lonkan ojennus polvillaan laitteessa',
+    ],
     'donkey-calf-raise-machine': [
       'aasipohjenousut',
       'donkey pohjenousu',

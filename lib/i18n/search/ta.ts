@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'kneeling-glute-kickback-machine': [
+      'நீலிங் குளூட் கிக்பேக்',
+      'மண்டியிட்ட குளூட் கிக்பேக்',
+      'மண்டியிட்டு இடுப்பு நீட்டல் இயந்திரம்',
+    ],
     'donkey-calf-raise-machine': [
       'டாங்கி காஃப் ரெய்ஸ்',
       'டான்கி கால்ஃப் ரைஸ்',

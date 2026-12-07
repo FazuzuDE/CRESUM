@@ -56,6 +56,16 @@ export default {
     'Dizlerini hafif bükülü, gövdeni sabit tut. İki ayağına da eşit bas.',
   'guide.donkey-calf-raise-machine.mistakes.0':
     'Altta sekme, kalçanı sallama ve ayak bileklerinin dışa devrilmesine izin verme.',
+  'guide.kneeling-glute-kickback-machine.scope':
+    'Makinede diz üstü kalça itişi',
+  'guide.kneeling-glute-kickback-machine.setup.0':
+    'Bir dizini ve kaval kemiğini pede, diğer ayağının tabanını hareketli plakaya, ön kollarını ise desteklere yerleştir.',
+  'guide.kneeling-glute-kickback-machine.movement.0':
+    'Kalçadan geriye doğru açılarak çalışan topuğunla plakayı it. Dizini bükülü tutup yavaşça geri dön.',
+  'guide.kneeling-glute-kickback-machine.checks.0':
+    'Pelvisini düz tut ve destek dizini pedden kaldırma. Tekrarları plakayı hareket ettiren bacak için kaydet.',
+  'guide.kneeling-glute-kickback-machine.mistakes.0':
+    'Plakayı itmek için çalışan dizini düzleştirme, pelvisini döndürme ve belini çukurlaştırma.',
   'guide.single-leg-dumbbell-rdl.scope': 'Dambıllarla tek bacak Romen deadlift',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'Her eline bir dambıl al. Bir ayağın üzerinde, destek dizin hafif bükülü dur.',

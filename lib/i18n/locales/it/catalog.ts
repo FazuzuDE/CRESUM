@@ -9,6 +9,8 @@ export default {
     'Chest press declinata alla macchina a dischi',
   'catalog.exercise.donkey-calf-raise-machine':
     'Calf raise alla macchina donkey',
+  'catalog.exercise.kneeling-glute-kickback-machine':
+    'Slancio posteriore per glutei in ginocchio alla macchina',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Stacco rumeno su una gamba con manubri',
   'catalog.exercise.bodyweight-glute-bridge':

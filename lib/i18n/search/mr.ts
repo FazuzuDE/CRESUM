@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'kneeling-glute-kickback-machine': [
+      'नीलिंग ग्लूट किकबॅक',
+      'गुडघ्यावर ग्लूट किकबॅक',
+      'गुडघ्यावर हिप एक्स्टेन्शन मशीन',
+    ],
     'donkey-calf-raise-machine': [
       'डॉन्की काफ रेज',
       'डंकी काफ रेझ',

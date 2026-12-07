@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'kneeling-glute-kickback-machine': [
+      'ركلة المؤخرة من الركوع',
+      'ركل خلفي للعضلة الألوية على الجهاز',
+      'مد الورك من الركوع على الجهاز',
+    ],
     'donkey-calf-raise-machine': [
       'تمرين السمانة دونكي',
       'رفع الكعبين دونكي',

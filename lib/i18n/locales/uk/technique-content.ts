@@ -57,6 +57,16 @@ export default {
     'Злегка зігніть коліна й тримайте корпус нерухомо. Тисніть обома стопами рівномірно.',
   'guide.donkey-calf-raise-machine.mistakes.0':
     'Не пружиньте внизу, не розгойдуйте таз і не завалюйте стопи назовні.',
+  'guide.kneeling-glute-kickback-machine.scope':
+    'Відведення ноги назад з опорою на коліно в тренажері',
+  'guide.kneeling-glute-kickback-machine.setup.0':
+    'Покладіть коліно й гомілку однієї ноги на подушку, стопу іншої поставте на рухому платформу, а передпліччя покладіть на опори.',
+  'guide.kneeling-glute-kickback-machine.movement.0':
+    'Штовхніть платформу назад п’ятою робочої ноги, розгинаючи стегно. Тримайте коліно зігнутим і повільно поверніться.',
+  'guide.kneeling-glute-kickback-machine.checks.0':
+    'Тримайте таз рівно й не відривайте опорне коліно від подушки. Записуйте повторення для ноги, яка рухає платформу.',
+  'guide.kneeling-glute-kickback-machine.mistakes.0':
+    'Не випрямляйте робоче коліно, не розвертайте таз і не прогинайте поперек.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Румунська тяга на одній нозі з гантелями',
   'guide.single-leg-dumbbell-rdl.setup.0':

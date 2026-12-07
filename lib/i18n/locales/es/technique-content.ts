@@ -58,6 +58,16 @@ export default {
     'Mantén las rodillas ligeramente flexionadas y el tronco quieto. Reparte la presión entre ambos antepiés.',
   'guide.donkey-calf-raise-machine.mistakes.0':
     'No rebotes abajo, no balancees la cadera ni dejes que los tobillos se inclinen hacia fuera.',
+  'guide.kneeling-glute-kickback-machine.scope':
+    'Patada de glúteo de rodillas en máquina',
+  'guide.kneeling-glute-kickback-machine.setup.0':
+    'Coloca una rodilla y la espinilla sobre el cojín, el otro pie en la plataforma móvil y los antebrazos sobre los apoyos.',
+  'guide.kneeling-glute-kickback-machine.movement.0':
+    'Empuja la plataforma atrás con el talón de la pierna activa extendiendo la cadera. Mantén la rodilla flexionada y vuelve despacio.',
+  'guide.kneeling-glute-kickback-machine.checks.0':
+    'Mantén la pelvis alineada y la rodilla de apoyo en el cojín. Registra las repeticiones de la pierna que mueve la plataforma.',
+  'guide.kneeling-glute-kickback-machine.mistakes.0':
+    'No estires la rodilla activa para empujar, no gires la pelvis ni arquees la zona lumbar.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Peso muerto rumano a una pierna con mancuernas',
   'guide.single-leg-dumbbell-rdl.setup.0':

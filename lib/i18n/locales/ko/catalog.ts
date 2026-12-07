@@ -8,6 +8,8 @@ export default {
   'catalog.exercise.plate-loaded-decline-chest-press':
     '플레이트 로드 디클라인 체스트 프레스',
   'catalog.exercise.donkey-calf-raise-machine': '동키 카프 레이즈 머신',
+  'catalog.exercise.kneeling-glute-kickback-machine':
+    '무릎 지지 글루트 킥백 머신',
   'catalog.exercise.single-leg-dumbbell-rdl':
     '덤벨 싱글 레그 루마니안 데드리프트',
   'catalog.exercise.bodyweight-glute-bridge': '맨몸 글루트 브리지',

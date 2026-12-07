@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'kneeling-glute-kickback-machine': [
+      'kickback glutei in ginocchio',
+      'slanci glutei in ginocchio alla macchina',
+      'estensione anca in ginocchio macchina',
+    ],
     'donkey-calf-raise-machine': [
       'calf donkey',
       'polpacci macchina donkey',

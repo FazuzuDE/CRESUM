@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search-only aliases. They never change exercise identities or stored names.
   exercise: {
+    'kneeling-glute-kickback-machine': [
+      'नीलिंग ग्लूट किकबैक',
+      'घुटने टेककर ग्लूट किकबैक',
+      'घुटने के बल मशीन हिप एक्सटेंशन',
+    ],
     'donkey-calf-raise-machine': [
       'डॉन्की काफ रेज',
       'डंकी काफ़ रेज़',

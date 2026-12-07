@@ -8,6 +8,8 @@ export default {
   'catalog.exercise.plate-loaded-decline-chest-press':
     'Tlak na hrudník na negativně skloněném kotoučovém stroji',
   'catalog.exercise.donkey-calf-raise-machine': 'Oslí výpony na stroji',
+  'catalog.exercise.kneeling-glute-kickback-machine':
+    'Zanožování v kleku na stroji',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Rumunský mrtvý tah na jedné noze s jednoručkami',
   'catalog.exercise.bodyweight-glute-bridge': 'Hýžďový most s vlastní vahou',

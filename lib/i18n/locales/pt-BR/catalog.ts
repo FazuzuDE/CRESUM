@@ -10,6 +10,8 @@ export default {
     'Supino declinado na máquina com anilhas',
   'catalog.exercise.donkey-calf-raise-machine':
     'Elevação de panturrilhas na máquina burrinho',
+  'catalog.exercise.kneeling-glute-kickback-machine':
+    'Coice para glúteos ajoelhado na máquina',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Levantamento terra romeno unilateral com halteres',
   'catalog.exercise.bodyweight-glute-bridge':

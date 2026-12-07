@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'kneeling-glute-kickback-machine': [
+      'knestående kickback',
+      'setespark på kne',
+      'knestående hoftestrekk i maskin',
+    ],
     'donkey-calf-raise-machine': [
       'donkey tåhev',
       'donkey tåhev maskin',

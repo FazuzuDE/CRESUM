@@ -8,6 +8,8 @@ export default {
   'catalog.exercise.plate-loaded-decline-chest-press':
     'プレート式デクラインチェストプレス',
   'catalog.exercise.donkey-calf-raise-machine': 'ドンキーカーフレイズマシン',
+  'catalog.exercise.kneeling-glute-kickback-machine':
+    '膝立ちグルートキックバックマシン',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'ダンベル・片脚ルーマニアンデッドリフト',
   'catalog.exercise.bodyweight-glute-bridge': '自重グルートブリッジ',

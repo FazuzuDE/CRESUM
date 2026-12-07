@@ -11,6 +11,8 @@ export default {
     'Жим от груди в тренажёре под отрицательным углом',
   'catalog.exercise.donkey-calf-raise-machine':
     'Подъём на носки в тренажёре «Ослик»',
+  'catalog.exercise.kneeling-glute-kickback-machine':
+    'Мах ногой назад с опорой на колено в тренажёре',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Румынская тяга на одной ноге с гантелями',
   'catalog.exercise.bodyweight-glute-bridge': 'Ягодичный мостик без веса',

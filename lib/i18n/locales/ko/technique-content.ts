@@ -56,6 +56,15 @@ export default {
     '무릎을 살짝 굽히고 몸통을 고정합니다. 양쪽 발 앞부분에 힘을 고르게 줍니다.',
   'guide.donkey-calf-raise-machine.mistakes.0':
     '아래에서 반동을 주거나 골반을 흔들거나 발목이 바깥으로 꺾이지 않게 합니다.',
+  'guide.kneeling-glute-kickback-machine.scope': '무릎 지지 글루트 킥백 머신',
+  'guide.kneeling-glute-kickback-machine.setup.0':
+    '한쪽 무릎과 정강이를 패드에, 반대쪽 발바닥을 움직이는 발판에 놓고 아래팔을 받침대에 올립니다.',
+  'guide.kneeling-glute-kickback-machine.movement.0':
+    '운동하는 쪽의 뒤꿈치로 발판을 뒤로 밀며 고관절을 폅니다. 무릎은 구부린 상태로 유지하고 천천히 돌아옵니다.',
+  'guide.kneeling-glute-kickback-machine.checks.0':
+    '골반은 정면을 향하게 하고 지지 무릎은 패드에 둡니다. 발판을 움직이는 쪽의 반복을 기록합니다.',
+  'guide.kneeling-glute-kickback-machine.mistakes.0':
+    '밀기 위해 운동하는 무릎을 펴거나 골반을 비틀거나 허리를 과하게 젖히지 않습니다.',
   'guide.single-leg-dumbbell-rdl.scope': '덤벨 싱글 레그 루마니안 데드리프트',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '양손에 덤벨을 하나씩 들고 한 발로 섭니다. 지지하는 다리의 무릎을 살짝 굽힙니다.',

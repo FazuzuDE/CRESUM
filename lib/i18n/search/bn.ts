@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'kneeling-glute-kickback-machine': [
+      'নীলিং গ্লুট কিকব্যাক',
+      'হাঁটু গেড়ে গ্লুট কিকব্যাক',
+      'হাঁটু গেড়ে মেশিন হিপ এক্সটেনশন',
+    ],
     'donkey-calf-raise-machine': [
       'ডনকি কাফ রেজ',
       'ডঙ্কি কাফ রেজ',

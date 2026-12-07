@@ -56,6 +56,16 @@ export default {
     '膝は軽く曲げ、体幹を動かさず、左右の足の前側に均等に力をかけます。',
   'guide.donkey-calf-raise-machine.mistakes.0':
     '下で反動をつけたり、腰を振ったり、足首を外側に傾けたりしないでください。',
+  'guide.kneeling-glute-kickback-machine.scope':
+    '膝立ちグルートキックバックマシン',
+  'guide.kneeling-glute-kickback-machine.setup.0':
+    '片方の膝とすねをパッドに、反対側の足裏を可動プレートに置き、前腕を台に載せます。',
+  'guide.kneeling-glute-kickback-machine.movement.0':
+    '動かす側のかかとでプレートを後方へ押し、股関節を伸ばします。膝は曲げたまま、ゆっくり戻します。',
+  'guide.kneeling-glute-kickback-machine.checks.0':
+    '骨盤を正面に保ち、支える膝をパッドから離しません。プレートを動かす側の脚に回数を記録します。',
+  'guide.kneeling-glute-kickback-machine.mistakes.0':
+    '押すために動かす側の膝を伸ばしたり、骨盤をひねったり、腰を反らしたりしないでください。',
   'guide.single-leg-dumbbell-rdl.scope':
     'ダンベル・片脚ルーマニアンデッドリフト',
   'guide.single-leg-dumbbell-rdl.setup.0':

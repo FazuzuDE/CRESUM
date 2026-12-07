@@ -56,6 +56,16 @@ export default {
     'Tieni le ginocchia leggermente flesse e il busto fermo. Distribuisci il carico su entrambi gli avampiedi.',
   'guide.donkey-calf-raise-machine.mistakes.0':
     'Non rimbalzare in basso, non oscillare con il bacino e non far cedere le caviglie verso l’esterno.',
+  'guide.kneeling-glute-kickback-machine.scope':
+    'Slancio posteriore per glutei in ginocchio alla macchina',
+  'guide.kneeling-glute-kickback-machine.setup.0':
+    'Appoggia un ginocchio e la tibia sul cuscino, l’altro piede sulla pedana mobile e gli avambracci sui supporti.',
+  'guide.kneeling-glute-kickback-machine.movement.0':
+    'Spingi indietro la pedana con il tallone della gamba attiva estendendo l’anca. Mantieni il ginocchio piegato e torna lentamente.',
+  'guide.kneeling-glute-kickback-machine.checks.0':
+    'Mantieni il bacino allineato e il ginocchio di appoggio sul cuscino. Registra le ripetizioni per la gamba che muove la pedana.',
+  'guide.kneeling-glute-kickback-machine.mistakes.0':
+    'Non distendere il ginocchio attivo per spingere, non ruotare il bacino e non inarcare la zona lombare.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Stacco rumeno su una gamba con manubri',
   'guide.single-leg-dumbbell-rdl.setup.0':

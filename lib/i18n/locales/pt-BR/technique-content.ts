@@ -58,6 +58,16 @@ export default {
     'Mantenha os joelhos levemente flexionados e o tronco firme. Distribua a pressão entre os dois pés.',
   'guide.donkey-calf-raise-machine.mistakes.0':
     'Não quique embaixo, não balance o quadril nem deixe os tornozelos virarem para fora.',
+  'guide.kneeling-glute-kickback-machine.scope':
+    'Coice para glúteos ajoelhado na máquina',
+  'guide.kneeling-glute-kickback-machine.setup.0':
+    'Apoie um joelho e a canela na almofada, a outra sola na plataforma móvel e os antebraços nos apoios.',
+  'guide.kneeling-glute-kickback-machine.movement.0':
+    'Empurre a plataforma para trás com o calcanhar da perna ativa, estendendo o quadril. Mantenha o joelho flexionado e volte devagar.',
+  'guide.kneeling-glute-kickback-machine.checks.0':
+    'Mantenha a pelve alinhada e o joelho de apoio na almofada. Registre as repetições da perna que move a plataforma.',
+  'guide.kneeling-glute-kickback-machine.mistakes.0':
+    'Não estenda o joelho ativo para empurrar, não gire a pelve e não arqueie a lombar.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Levantamento terra romeno unilateral com halteres',
   'guide.single-leg-dumbbell-rdl.setup.0':

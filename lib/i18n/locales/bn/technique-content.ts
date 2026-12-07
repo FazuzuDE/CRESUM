@@ -56,6 +56,15 @@ export default {
     'হাঁটু সামান্য ভাঁজ করে ধড় স্থির রাখুন। দুই পায়ের সামনের অংশে সমান চাপ দিন।',
   'guide.donkey-calf-raise-machine.mistakes.0':
     'নিচে বাউন্স করবেন না, নিতম্ব দোলাবেন না এবং গোড়ালির জয়েন্ট বাইরে কাত হতে দেবেন না।',
+  'guide.kneeling-glute-kickback-machine.scope': 'হাঁটু গেড়ে মেশিনে গ্লুট কিকব্যাক',
+  'guide.kneeling-glute-kickback-machine.setup.0':
+    'এক পায়ের হাঁটু ও পায়ের নিচের সামনের অংশ প্যাডে, অন্য পায়ের তলা চলন্ত প্ল্যাটফর্মে ও বাহুর নিচের অংশ সাপোর্টে রাখুন।',
+  'guide.kneeling-glute-kickback-machine.movement.0':
+    'কাজের পায়ের গোড়ালি দিয়ে প্ল্যাটফর্ম পেছনে ঠেলুন, নিতম্বের জয়েন্ট সোজা করুন। হাঁটু বাঁকা রাখুন, তারপর ধীরে ফিরুন।',
+  'guide.kneeling-glute-kickback-machine.checks.0':
+    'শ্রোণি সোজা রাখুন এবং ভর দেওয়া হাঁটু প্যাডে রাখুন। যে পা প্ল্যাটফর্ম নাড়ায়, তার পুনরাবৃত্তি লিখুন।',
+  'guide.kneeling-glute-kickback-machine.mistakes.0':
+    'ঠেলার জন্য কাজের হাঁটু সোজা করবেন না, শ্রোণি ঘোরাবেন না বা কোমর বেশি বাঁকাবেন না।',
   'guide.single-leg-dumbbell-rdl.scope':
     'ডাম্বেল দিয়ে এক পায়ে রোমানিয়ান ডেডলিফট',
   'guide.single-leg-dumbbell-rdl.setup.0':

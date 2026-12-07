@@ -56,6 +56,16 @@ export default {
     'Utrzymuj lekko ugięte kolana i nieruchomy tułów. Rozłóż nacisk równomiernie na obie stopy.',
   'guide.donkey-calf-raise-machine.mistakes.0':
     'Nie odbijaj się na dole, nie kołysz biodrami i nie pozwalaj kostkom uciekać na zewnątrz.',
+  'guide.kneeling-glute-kickback-machine.scope':
+    'Wykop w tył w klęku na maszynie',
+  'guide.kneeling-glute-kickback-machine.setup.0':
+    'Oprzyj jedno kolano i goleń na poduszce, stopę drugiej nogi na ruchomej platformie, a przedramiona na podporach.',
+  'guide.kneeling-glute-kickback-machine.movement.0':
+    'Pchnij platformę do tyłu piętą pracującej nogi, prostując biodro. Utrzymaj zgięte kolano i powoli wróć.',
+  'guide.kneeling-glute-kickback-machine.checks.0':
+    'Ustaw miednicę prosto i nie odrywaj kolana podporowego od poduszki. Zapisuj powtórzenia nogi poruszającej platformą.',
+  'guide.kneeling-glute-kickback-machine.mistakes.0':
+    'Nie prostuj pracującego kolana przy pchaniu, nie skręcaj miednicy ani nie wyginaj lędźwi.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Martwy ciąg rumuński na jednej nodze z hantlami',
   'guide.single-leg-dumbbell-rdl.setup.0':

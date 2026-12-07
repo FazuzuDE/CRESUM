@@ -56,6 +56,16 @@ export default {
     'Hold knæene let bøjede og overkroppen i ro. Pres jævnt gennem begge forfødder.',
   'guide.donkey-calf-raise-machine.mistakes.0':
     'Undgå at hoppe i bunden, svinge med hoften eller lade anklerne vippe udad.',
+  'guide.kneeling-glute-kickback-machine.scope':
+    'Knælende glute kickback i maskine',
+  'guide.kneeling-glute-kickback-machine.setup.0':
+    'Læg det ene knæ og skinneben på puden, den anden fodsål på den bevægelige plade og underarmene på støtterne.',
+  'guide.kneeling-glute-kickback-machine.movement.0':
+    'Pres pladen bagud med arbejdsbenets hæl ved at strække hoften. Hold knæet bøjet, og vend langsomt tilbage.',
+  'guide.kneeling-glute-kickback-machine.checks.0':
+    'Hold bækkenet lige og støtteknæet på puden. Registrér gentagelser for benet, der flytter pladen.',
+  'guide.kneeling-glute-kickback-machine.mistakes.0':
+    'Stræk ikke arbejdsknæet for at presse, drej ikke bækkenet, og svaj ikke i lænden.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumænsk dødløft på ét ben med håndvægte',
   'guide.single-leg-dumbbell-rdl.setup.0':

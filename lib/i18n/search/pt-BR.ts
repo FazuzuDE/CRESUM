@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'kneeling-glute-kickback-machine': [
+      'coice glúteo ajoelhado',
+      'coices ajoelhados na máquina',
+      'extensão de quadril ajoelhado na máquina',
+    ],
     'donkey-calf-raise-machine': [
       'panturrilha burrinho',
       'panturrilhas no burrinho',

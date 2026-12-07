@@ -58,6 +58,16 @@ export default {
     'Mantém os joelhos ligeiramente fletidos e o tronco estável. Faz pressão por igual com os dois pés.',
   'guide.donkey-calf-raise-machine.mistakes.0':
     'Não ressaltes na parte inferior, não balances a bacia nem deixes os tornozelos inclinar para fora.',
+  'guide.kneeling-glute-kickback-machine.scope':
+    'Pontapé para glúteos de joelhos na máquina',
+  'guide.kneeling-glute-kickback-machine.setup.0':
+    'Apoia um joelho e a tíbia na almofada, a outra planta do pé na plataforma móvel e os antebraços nos apoios.',
+  'guide.kneeling-glute-kickback-machine.movement.0':
+    'Empurra a plataforma para trás com o calcanhar da perna ativa, estendendo a anca. Mantém o joelho fletido e regressa devagar.',
+  'guide.kneeling-glute-kickback-machine.checks.0':
+    'Mantém a bacia alinhada e o joelho de apoio na almofada. Regista as repetições da perna que move a plataforma.',
+  'guide.kneeling-glute-kickback-machine.mistakes.0':
+    'Não estendas o joelho ativo para empurrar, não rodes a bacia nem arqueies a zona lombar.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Peso morto romeno unilateral com halteres',
   'guide.single-leg-dumbbell-rdl.setup.0':

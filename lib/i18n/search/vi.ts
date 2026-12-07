@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'kneeling-glute-kickback-machine': [
+      'đá mông quỳ máy',
+      'glute kickback quỳ',
+      'duỗi hông quỳ trên máy',
+    ],
     'donkey-calf-raise-machine': [
       'nhón gót máy donkey',
       'máy donkey calf raise',

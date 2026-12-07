@@ -8,6 +8,8 @@ export default {
   'catalog.exercise.plate-loaded-decline-chest-press':
     'Nedadgående brystpress i skivebelastet maskin',
   'catalog.exercise.donkey-calf-raise-machine': 'Tåhev i donkey-maskin',
+  'catalog.exercise.kneeling-glute-kickback-machine':
+    'Knestående setespark i maskin',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Ettbeins rumensk markløft med manualer',
   'catalog.exercise.bodyweight-glute-bridge': 'Seteløft med kroppsvekt',

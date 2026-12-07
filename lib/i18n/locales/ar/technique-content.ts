@@ -56,6 +56,16 @@ export default {
     'أبقِ الركبتين مثنيتين قليلاً والجذع ثابتاً. وزّع الضغط بالتساوي على القدمين.',
   'guide.donkey-calf-raise-machine.mistakes.0':
     'لا ترتد عند القاع ولا تؤرجح الحوض ولا تدع الكاحلين يميلان إلى الخارج.',
+  'guide.kneeling-glute-kickback-machine.scope':
+    'دفع الساق للخلف من الركوع على الجهاز',
+  'guide.kneeling-glute-kickback-machine.setup.0':
+    'ضع ركبةً وساقها على الوسادة، وباطن القدم الأخرى على المنصة المتحركة، والساعدين على الدعامتين.',
+  'guide.kneeling-glute-kickback-machine.movement.0':
+    'ادفع المنصة إلى الخلف بكعب الساق العاملة بمدّ الورك. أبقِ ركبتها مثنية ثم عُد ببطء.',
+  'guide.kneeling-glute-kickback-machine.checks.0':
+    'أبقِ الحوض مستقيماً والركبة الداعمة على الوسادة. سجّل التكرارات للساق التي تحرّك المنصة.',
+  'guide.kneeling-glute-kickback-machine.mistakes.0':
+    'لا تفرد الركبة العاملة للدفع ولا تلف الحوض ولا تقوّس أسفل الظهر.',
   'guide.single-leg-dumbbell-rdl.scope':
     'الرفعة الميتة الرومانية بساق واحدة بالدمبل',
   'guide.single-leg-dumbbell-rdl.setup.0':

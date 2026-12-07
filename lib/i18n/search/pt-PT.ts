@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'kneeling-glute-kickback-machine': [
+      'kickback de joelhos na máquina',
+      'pontapé glúteo ajoelhado',
+      'extensão de anca de joelhos na máquina',
+    ],
     'donkey-calf-raise-machine': [
       'gémeos à burro',
       'gémeos na máquina donkey',

@@ -86,6 +86,21 @@ export default flattenTechniqueText({
       'Ne rebondissez pas en bas, ne balancez pas le bassin et ne laissez pas les chevilles basculer vers l’extérieur.',
     ],
   },
+  'kneeling-glute-kickback-machine': {
+    scope: 'Extension de hanche à genou à la machine',
+    setup: [
+      'Posez un genou et le tibia sur le coussin, l’autre pied sur la plateforme mobile et les avant-bras sur les appuis.',
+    ],
+    movement: [
+      'Poussez la plateforme vers l’arrière avec le talon de la jambe active en tendant la hanche. Gardez le genou fléchi et revenez lentement.',
+    ],
+    checks: [
+      'Gardez le bassin de face et le genou d’appui sur le coussin. Comptez les répétitions pour la jambe qui déplace la plateforme.',
+    ],
+    mistakes: [
+      'Ne tendez pas le genou actif pour pousser, ne tournez pas le bassin et ne cambrez pas les lombaires.',
+    ],
+  },
   'single-leg-dumbbell-rdl': {
     scope: 'Soulevé de terre roumain sur une jambe avec haltères',
     setup: [

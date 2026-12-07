@@ -56,6 +56,16 @@ export default {
     'Håll knäna lätt böjda och överkroppen stilla. Fördela trycket jämnt över båda framfötterna.',
   'guide.donkey-calf-raise-machine.mistakes.0':
     'Studsa inte i bottenläget, gunga inte med höfterna och låt inte fotlederna tippa utåt.',
+  'guide.kneeling-glute-kickback-machine.scope':
+    'Knästående glute kickback i maskin',
+  'guide.kneeling-glute-kickback-machine.setup.0':
+    'Placera ena knät och underbenet på dynan, den andra fotsulan på den rörliga plattan och underarmarna på stöden.',
+  'guide.kneeling-glute-kickback-machine.movement.0':
+    'Pressa plattan bakåt med den arbetande hälen genom att sträcka i höften. Håll knät böjt och återgå långsamt.',
+  'guide.kneeling-glute-kickback-machine.checks.0':
+    'Håll bäckenet rakt och stödknät på dynan. Registrera repetitioner för benet som flyttar plattan.',
+  'guide.kneeling-glute-kickback-machine.mistakes.0':
+    'Räta inte ut det arbetande knät för att trycka, vrid inte bäckenet och svanka inte.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumänska marklyft på ett ben med hantlar',
   'guide.single-leg-dumbbell-rdl.setup.0':

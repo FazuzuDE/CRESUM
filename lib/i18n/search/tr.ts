@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'kneeling-glute-kickback-machine': [
+      'diz üstü glute kickback',
+      'diz üzerinde kalça geriye itiş',
+      'diz üstü makinede kalça ekstansiyonu',
+    ],
     'donkey-calf-raise-machine': [
       'donkey calf raise makinesi',
       'eşek baldır kaldırma',

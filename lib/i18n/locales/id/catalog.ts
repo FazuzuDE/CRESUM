@@ -9,6 +9,8 @@ export default {
     'Decline Chest Press dengan Mesin Beban Piringan',
   'catalog.exercise.donkey-calf-raise-machine':
     'Donkey calf raise dengan mesin',
+  'catalog.exercise.kneeling-glute-kickback-machine':
+    'Kneeling glute kickback dengan mesin',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Deadlift Rumania satu kaki dengan dumbel',
   'catalog.exercise.bodyweight-glute-bridge': 'Glute Bridge dengan Berat Badan',
