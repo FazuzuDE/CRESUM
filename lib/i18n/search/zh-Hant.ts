@@ -2,6 +2,12 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-kneeling-leg-curl': [
+      '跪姿腿彎舉',
+      '跪姿單腿彎舉',
+      '掛片跪姿屈膝',
+      '器械單腿跪姿腿彎舉',
+    ],
     'single-arm-plate-loaded-shoulder-press': [
       '掛片肩推單臂',
       '單手掛片器械推肩',

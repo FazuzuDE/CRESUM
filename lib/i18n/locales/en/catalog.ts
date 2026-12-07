@@ -80,6 +80,7 @@ export default {
   "catalog.exercise.lying-leg-curl": "Lying Leg Curl",
   "catalog.exercise.single-leg-seated-leg-curl": "Single-Leg Seated Leg Curl",
   "catalog.exercise.seated-leg-curl": "Seated Leg Curl",
+  "catalog.exercise.plate-loaded-kneeling-leg-curl": "Plate-Loaded Kneeling Leg Curl",
   "catalog.exercise.standing-leg-curl": "Standing Leg Curl",
   "catalog.exercise.glute-ham-raise": "Glute-ham raise on a GHD",
   "catalog.exercise.barbell-romanian-deadlift": "Barbell Romanian Deadlift",

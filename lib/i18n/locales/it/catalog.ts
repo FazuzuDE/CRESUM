@@ -14,6 +14,8 @@ export default {
   'catalog.exercise.single-leg-seated-leg-curl': 'Leg curl seduto a una gamba',
   'catalog.exercise.single-arm-plate-loaded-shoulder-press':
     'Shoulder press a un braccio alla macchina a dischi',
+  'catalog.exercise.plate-loaded-kneeling-leg-curl':
+    'Leg curl in ginocchio alla macchina a dischi',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Stacco rumeno su una gamba con manubri',
   'catalog.exercise.bodyweight-glute-bridge':

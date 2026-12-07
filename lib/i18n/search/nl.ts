@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-kneeling-leg-curl': [
+      'knielende leg curl',
+      'knielende hamstring curl machine',
+      'leg curl knielend met schijven',
+    ],
     'single-arm-plate-loaded-shoulder-press': [
       'eenarmige shoulder press plate loaded',
       'schouderdruk een arm met schijven',

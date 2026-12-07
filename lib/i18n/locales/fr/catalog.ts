@@ -16,6 +16,8 @@ export default {
     'Leg curl assis unilatéral à la machine',
   'catalog.exercise.single-arm-plate-loaded-shoulder-press':
     'Développé épaules à un bras à la machine à disques',
+  'catalog.exercise.plate-loaded-kneeling-leg-curl':
+    'Leg curl à genou à la machine à disques',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Soulevé de terre roumain sur une jambe avec haltères',
   'catalog.exercise.bodyweight-glute-bridge': 'Pont fessier au poids du corps',

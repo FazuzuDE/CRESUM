@@ -12,6 +12,8 @@ export default {
   'catalog.exercise.single-leg-seated-leg-curl': 'बसून एका पायाचा लेग कर्ल',
   'catalog.exercise.single-arm-plate-loaded-shoulder-press':
     'प्लेट लावायच्या मशीनवर एका हाताचा शोल्डर प्रेस',
+  'catalog.exercise.plate-loaded-kneeling-leg-curl':
+    'प्लेट लावायच्या मशीनवर गुडघ्यावर लेग कर्ल',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'डंबेलसह एका पायावर रोमानियन डेडलिफ्ट',
   'catalog.exercise.bodyweight-glute-bridge': 'शरीराच्या वजनाने ग्लूट ब्रिज',

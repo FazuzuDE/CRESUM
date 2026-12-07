@@ -86,6 +86,16 @@ export default {
     'Trzymaj nadgarstek w linii z przedramieniem i tułów nieruchomo. Zapisuj powtórzenia ręki poruszającej dźwignią.',
   'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
     'Nie pomagaj wolną ręką, nie wyginaj lędźwi i nie pozwalaj dźwigni opaść.',
+  'guide.plate-loaded-kneeling-leg-curl.scope':
+    'Uginanie nogi w klęku na maszynie na talerze',
+  'guide.plate-loaded-kneeling-leg-curl.setup.0':
+    'Oprzyj jedno kolano i goleń na poduszce. Ustaw pracujące kolano na wysokości osi i oprzyj tył podudzia na wałku tuż nad piętą.',
+  'guide.plate-loaded-kneeling-leg-curl.movement.0':
+    'Zegnij pracujące kolano, przyciągając piętę do tyłu uda. Opuść wałek powoli.',
+  'guide.plate-loaded-kneeling-leg-curl.checks.0':
+    'Trzymaj miednicę nieruchomo i kolano podporowe na poduszce. Zapisuj powtórzenia nogi poruszającej wałkiem.',
+  'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
+    'Nie rozbujaj dźwigni, nie unoś bioder i nie prostuj kolana szarpnięciem.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Martwy ciąg rumuński na jednej nodze z hantlami',
   'guide.single-leg-dumbbell-rdl.setup.0':

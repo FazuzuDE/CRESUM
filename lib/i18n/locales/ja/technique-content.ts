@@ -85,6 +85,16 @@ export default {
     '手首と前腕を一直線に保ち、体を動かしません。レバーを動かす側の腕に回数を記録します。',
   'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
     '反対の手で補助したり、腰を反らしたり、レバーを落としたりしないでください。',
+  'guide.plate-loaded-kneeling-leg-curl.scope':
+    'プレートロード式レッグカール（膝立ち）',
+  'guide.plate-loaded-kneeling-leg-curl.setup.0':
+    '片方の膝とすねをパッドに載せます。動かす側の膝を回転軸に合わせ、かかとのすぐ上の脚の後ろ側をローラーに当てます。',
+  'guide.plate-loaded-kneeling-leg-curl.movement.0':
+    '動かす側の膝を曲げ、かかとを太ももの裏へ近づけます。ローラーをゆっくり下ろします。',
+  'guide.plate-loaded-kneeling-leg-curl.checks.0':
+    '骨盤を安定させ、支える膝をパッドに付けます。ローラーを動かす側の脚に回数を記録します。',
+  'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
+    '反動を使ったり、腰を浮かせたり、戻すときに膝を急に伸ばしたりしないでください。',
   'guide.single-leg-dumbbell-rdl.scope':
     'ダンベル・片脚ルーマニアンデッドリフト',
   'guide.single-leg-dumbbell-rdl.setup.0':

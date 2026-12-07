@@ -14,6 +14,8 @@ export default {
     'シーテッドレッグカール（片脚）',
   'catalog.exercise.single-arm-plate-loaded-shoulder-press':
     'プレートロード式ショルダープレス（片腕）',
+  'catalog.exercise.plate-loaded-kneeling-leg-curl':
+    'プレートロード式レッグカール（膝立ち）',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'ダンベル・片脚ルーマニアンデッドリフト',
   'catalog.exercise.bodyweight-glute-bridge': '自重グルートブリッジ',

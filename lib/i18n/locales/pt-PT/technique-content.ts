@@ -88,6 +88,16 @@ export default {
     'Mantém o pulso alinhado com o antebraço e o tronco quieto. Regista as repetições do braço que move a alavanca.',
   'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
     'Não ajudes com a mão livre, não arqueies a zona lombar nem deixes cair a alavanca.',
+  'guide.plate-loaded-kneeling-leg-curl.scope':
+    'Flexão de perna de joelhos na máquina de discos',
+  'guide.plate-loaded-kneeling-leg-curl.setup.0':
+    'Apoia um joelho e a tíbia na almofada. Alinha o joelho ativo com o eixo e coloca a parte de trás da perna no rolo, acima do calcanhar.',
+  'guide.plate-loaded-kneeling-leg-curl.movement.0':
+    'Flete o joelho ativo, aproximando o calcanhar da parte de trás da coxa. Baixa o rolo devagar.',
+  'guide.plate-loaded-kneeling-leg-curl.checks.0':
+    'Mantém a bacia estável e o joelho de apoio na almofada. Regista as repetições da perna que move o rolo.',
+  'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
+    'Não balances a alavanca, não levantes a bacia e não estendas o joelho de repente ao voltar.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Peso morto romeno unilateral com halteres',
   'guide.single-leg-dumbbell-rdl.setup.0':

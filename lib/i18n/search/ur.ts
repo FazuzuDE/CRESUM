@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-kneeling-leg-curl': [
+      'نیلنگ لیگ کرل',
+      'گھٹنے پر لیگ کرل',
+      'پلیٹ لوڈڈ نیلنگ لیگ کرل',
+    ],
     'single-arm-plate-loaded-shoulder-press': [
       'سنگل آرم پلیٹ لوڈڈ شولڈر پریس',
       'ایک ہاتھ شولڈر پریس وزنی پلیٹیں',

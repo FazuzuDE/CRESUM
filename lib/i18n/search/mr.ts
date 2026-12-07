@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'plate-loaded-kneeling-leg-curl': [
+      'नीलिंग लेग कर्ल',
+      'गुडघ्यावर हॅमस्ट्रिंग कर्ल',
+      'प्लेट लोडेड नीलिंग लेग कर्ल',
+    ],
     'single-arm-plate-loaded-shoulder-press': [
       'सिंगल आर्म प्लेट लोडेड शोल्डर प्रेस',
       'एका हाताचा शोल्डर प्रेस प्लेट मशीन',

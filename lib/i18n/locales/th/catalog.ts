@@ -13,6 +13,8 @@ export default {
   'catalog.exercise.single-leg-seated-leg-curl': 'งอเข่าข้างเดียวบนเครื่องแบบนั่ง',
   'catalog.exercise.single-arm-plate-loaded-shoulder-press':
     'ดันไหล่แขนเดียวด้วยเครื่องใส่แผ่นน้ำหนัก',
+  'catalog.exercise.plate-loaded-kneeling-leg-curl':
+    'งอเข่าท่าคุกเข่าด้วยเครื่องใส่แผ่นน้ำหนัก',
   'catalog.exercise.single-leg-dumbbell-rdl': 'โรมาเนียนเดดลิฟต์ขาเดียวด้วยดัมเบล',
   'catalog.exercise.bodyweight-glute-bridge': 'กลูตบริดจ์ด้วยน้ำหนักตัว',
   'catalog.exercise.bodyweight-squat': 'สควอตด้วยน้ำหนักตัว',

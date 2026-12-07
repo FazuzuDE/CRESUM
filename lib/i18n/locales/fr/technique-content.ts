@@ -131,6 +131,21 @@ export default flattenTechniqueText({
       'N’aidez pas avec la main libre, ne cambrez pas les lombaires et ne laissez pas retomber le levier.',
     ],
   },
+  'plate-loaded-kneeling-leg-curl': {
+    scope: 'Leg curl à genou à la machine à disques',
+    setup: [
+      'Posez un genou et le tibia sur le coussin. Alignez le genou actif avec l’axe et placez l’arrière de la jambe sur le rouleau, juste au-dessus du talon.',
+    ],
+    movement: [
+      'Pliez le genou actif en rapprochant le talon de l’arrière de la cuisse. Ramenez le rouleau lentement.',
+    ],
+    checks: [
+      'Gardez le bassin stable et le genou d’appui sur le coussin. Comptez les répétitions pour la jambe qui déplace le rouleau.',
+    ],
+    mistakes: [
+      'Ne balancez pas le levier, ne soulevez pas le bassin et ne tendez pas le genou brutalement au retour.',
+    ],
+  },
   'single-leg-dumbbell-rdl': {
     scope: 'Soulevé de terre roumain sur une jambe avec haltères',
     setup: [

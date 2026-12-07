@@ -77,6 +77,15 @@ export default {
     '手腕与前臂保持一条直线，躯干稳定。为移动杠杆的手臂记录次数。',
   'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
     '不要用空闲手助力，不要过度反弓下背，也不要让杠杆掉下。',
+  'guide.plate-loaded-kneeling-leg-curl.scope': '挂片器械跪姿腿弯举',
+  'guide.plate-loaded-kneeling-leg-curl.setup.0':
+    '把一侧膝盖和小腿放在软垫上。让发力腿的膝盖对准器械转轴，小腿后方在略高于脚跟的位置贴住滚垫。',
+  'guide.plate-loaded-kneeling-leg-curl.movement.0':
+    '弯曲发力腿的膝盖，使脚跟靠近大腿后侧，然后缓慢放回滚垫。',
+  'guide.plate-loaded-kneeling-leg-curl.checks.0':
+    '保持骨盆稳定，支撑膝盖留在软垫上。为移动滚垫的那条腿记录次数。',
+  'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
+    '不要借惯性摆动杠杆、抬起臀部或在回程中猛然伸直膝盖。',
   'guide.single-leg-dumbbell-rdl.scope': '哑铃单腿罗马尼亚硬拉',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '双手各握一只哑铃，单脚站立，支撑腿膝盖微屈。',

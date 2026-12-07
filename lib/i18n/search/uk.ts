@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'plate-loaded-kneeling-leg-curl': [
+      'згинання ноги на коліні',
+      'згинання ніг з опорою на коліно',
+      'лег керл на коліні з дисками',
+    ],
     'single-arm-plate-loaded-shoulder-press': [
       'жим плеча однією рукою з дисками',
       'одноручний жим від плеча дисковий тренажер',

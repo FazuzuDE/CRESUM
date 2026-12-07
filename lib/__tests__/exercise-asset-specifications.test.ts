@@ -251,6 +251,7 @@ describe('exercise asset specifications', () => {
             'kneeling-glute-kickback-machine',
             'single-leg-seated-leg-curl',
             'single-arm-plate-loaded-shoulder-press',
+            'plate-loaded-kneeling-leg-curl',
             'single-leg-dumbbell-rdl',
             'lying-dumbbell-triceps-extension',
             'bodyweight-floor-reverse-crunch',

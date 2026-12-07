@@ -16,6 +16,8 @@ export default {
     'Einbeiniges Beinbeugen sitzend an der Maschine',
   'catalog.exercise.single-arm-plate-loaded-shoulder-press':
     'Einarmiges Schulterdrücken an der scheibenbeladenen Maschine',
+  'catalog.exercise.plate-loaded-kneeling-leg-curl':
+    'Kniendes Beinbeugen an der scheibenbeladenen Maschine',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Einbeiniges rumänisches Kreuzheben mit Kurzhanteln',
   'catalog.exercise.bodyweight-glute-bridge': 'Glute Bridge ohne Zusatzgewicht',

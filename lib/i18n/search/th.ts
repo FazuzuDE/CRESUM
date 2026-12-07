@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-kneeling-leg-curl': [
+      'นีลลิงเลกเคิร์ล',
+      'เลกเคิร์ลท่าคุกเข่า',
+      'เลกเคิร์ลคุกเข่าเครื่องใส่แผ่น',
+    ],
     'single-arm-plate-loaded-shoulder-press': [
       'ชอลเดอร์เพรสแขนเดียวเครื่องใส่แผ่น',
       'ซิงเกิลอาร์มเพลตโหลดชอลเดอร์เพรส',

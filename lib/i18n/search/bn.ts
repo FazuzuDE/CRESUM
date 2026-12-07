@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'plate-loaded-kneeling-leg-curl': [
+      'নীলিং লেগ কার্ল',
+      'হাঁটু গেড়ে হ্যামস্ট্রিং কার্ল',
+      'প্লেট লোডেড নীলিং লেগ কার্ল',
+    ],
     'single-arm-plate-loaded-shoulder-press': [
       'সিঙ্গেল আর্ম প্লেট লোডেড শোল্ডার প্রেস',
       'প্লেট মেশিনে এক হাত শোল্ডার প্রেস',

@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-kneeling-leg-curl': [
+      'నీలింగ్ లెగ్ కర్ల్',
+      'మోకరించి హామ్‌స్ట్రింగ్ కర్ల్',
+      'ప్లేట్ లోడెడ్ నీలింగ్ లెగ్ కర్ల్',
+    ],
     'single-arm-plate-loaded-shoulder-press': [
       'సింగిల్ ఆర్మ్ ప్లేట్ లోడెడ్ షోల్డర్ ప్రెస్',
       'ప్లేట్ మెషిన్ ఒక చేతి షోల్డర్ ప్రెస్',

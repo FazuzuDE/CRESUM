@@ -88,6 +88,16 @@ export default {
     'Deixe o punho alinhado ao antebraço e o tronco firme. Registre repetições para o braço que move a alavanca.',
   'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
     'Não ajude com a mão livre, não arqueie a lombar e não solte a alavanca.',
+  'guide.plate-loaded-kneeling-leg-curl.scope':
+    'Flexão de perna ajoelhado na máquina de anilhas',
+  'guide.plate-loaded-kneeling-leg-curl.setup.0':
+    'Apoie um joelho e a canela na almofada. Alinhe o joelho ativo ao eixo e apoie a parte de trás da perna no rolo logo acima do calcanhar.',
+  'guide.plate-loaded-kneeling-leg-curl.movement.0':
+    'Dobre o joelho ativo, aproximando o calcanhar da parte de trás da coxa. Abaixe o rolo devagar.',
+  'guide.plate-loaded-kneeling-leg-curl.checks.0':
+    'Mantenha a pelve firme e o joelho de apoio na almofada. Registre repetições da perna que move o rolo.',
+  'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
+    'Não balance a alavanca, não levante o quadril e não estenda o joelho de uma vez ao retornar.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Levantamento terra romeno unilateral com halteres',
   'guide.single-leg-dumbbell-rdl.setup.0':

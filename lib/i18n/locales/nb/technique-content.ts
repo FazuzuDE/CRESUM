@@ -85,6 +85,16 @@ export default {
     'Hold håndleddet på linje med underarmen og overkroppen i ro. Registrer repetisjoner for armen som flytter spaken.',
   'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
     'Ikke hjelp til med den frie hånden, svai i korsryggen eller slipp spaken.',
+  'guide.plate-loaded-kneeling-leg-curl.scope':
+    'Knestående lårcurl i maskin med vektskiver',
+  'guide.plate-loaded-kneeling-leg-curl.setup.0':
+    'Legg ett kne og én legg på puten. Plasser arbeidskneet på linje med dreieaksen og legg baksiden av leggen på rullen like over hælen.',
+  'guide.plate-loaded-kneeling-leg-curl.movement.0':
+    'Bøy arbeidskneet og før hælen mot baksiden av låret. Senk rullen rolig tilbake.',
+  'guide.plate-loaded-kneeling-leg-curl.checks.0':
+    'Hold bekkenet i ro og støttekneet på puten. Registrer repetisjoner for beinet som flytter rullen.',
+  'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
+    'Ikke sving spaken, løft hoftene eller strekk kneet brått på vei tilbake.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Ettbeins rumensk markløft med manualer',
   'guide.single-leg-dumbbell-rdl.setup.0':

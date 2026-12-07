@@ -85,6 +85,16 @@ export default {
     'Bileğini ön kolunla hizalı, gövdeni sabit tut. Tekrarları kolu hareket ettiren kolun için kaydet.',
   'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
     'Boş elinle yardım etme, belini çukurlaştırma ve makinenin kolunu düşürme.',
+  'guide.plate-loaded-kneeling-leg-curl.scope':
+    'Plaka yüklemeli makinede diz üstü leg curl',
+  'guide.plate-loaded-kneeling-leg-curl.setup.0':
+    'Bir dizini ve kaval kemiğini pede yerleştir. Çalışan dizini makinenin ekseniyle hizala ve alt bacağının arkasını topuğunun hemen üstünden ruloya daya.',
+  'guide.plate-loaded-kneeling-leg-curl.movement.0':
+    'Çalışan dizini bükerek topuğunu uyluğunun arkasına yaklaştır. Ruloyu yavaşça geri indir.',
+  'guide.plate-loaded-kneeling-leg-curl.checks.0':
+    'Kalçanı sabit tut ve destek dizini pedden kaldırma. Tekrarları ruloyu hareket ettiren bacak için kaydet.',
+  'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
+    'Kolu sallama, kalçanı kaldırma ve dönüşte dizini birden düzleştirme.',
   'guide.single-leg-dumbbell-rdl.scope': 'Dambıllarla tek bacak Romen deadlift',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'Her eline bir dambıl al. Bir ayağın üzerinde, destek dizin hafif bükülü dur.',

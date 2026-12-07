@@ -17,6 +17,8 @@ export default {
     'Сгибание одной ноги сидя в тренажёре',
   'catalog.exercise.single-arm-plate-loaded-shoulder-press':
     'Жим от плеч одной рукой в тренажёре с дисками',
+  'catalog.exercise.plate-loaded-kneeling-leg-curl':
+    'Сгибание ноги с опорой на колено в дисковом тренажёре',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Румынская тяга на одной ноге с гантелями',
   'catalog.exercise.bodyweight-glute-bridge': 'Ягодичный мостик без веса',

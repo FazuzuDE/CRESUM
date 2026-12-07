@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'plate-loaded-kneeling-leg-curl': [
+      'uginanie nogi w klęku',
+      'uginanie nóg klęcząc na maszynie',
+      'leg curl w klęku na talerze',
+    ],
     'single-arm-plate-loaded-shoulder-press': [
       'jednorącz wyciskanie na barki maszyna talerze',
       'wyciskanie barków jednorącz na talerze',

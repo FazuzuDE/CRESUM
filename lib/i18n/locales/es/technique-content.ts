@@ -87,6 +87,16 @@ export default {
     'Mantén la muñeca alineada con el antebrazo y el tronco quieto. Registra las repeticiones del brazo que mueve la palanca.',
   'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
     'No ayudes con la mano libre, no arquees la zona lumbar ni dejes caer la palanca.',
+  'guide.plate-loaded-kneeling-leg-curl.scope':
+    'Curl femoral arrodillado en máquina de discos',
+  'guide.plate-loaded-kneeling-leg-curl.setup.0':
+    'Apoya una rodilla y la espinilla en el cojín. Alinea la rodilla activa con el eje y coloca la parte posterior de la pierna en el rodillo, justo encima del talón.',
+  'guide.plate-loaded-kneeling-leg-curl.movement.0':
+    'Flexiona la rodilla activa acercando el talón a la parte posterior del muslo. Baja el rodillo despacio.',
+  'guide.plate-loaded-kneeling-leg-curl.checks.0':
+    'Mantén la pelvis estable y la rodilla de apoyo en el cojín. Registra las repeticiones de la pierna que mueve el rodillo.',
+  'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
+    'No balancees la palanca, no levantes la cadera ni extiendas la rodilla de golpe al volver.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Peso muerto rumano a una pierna con mancuernas',
   'guide.single-leg-dumbbell-rdl.setup.0':

@@ -84,6 +84,16 @@ export default {
     '손목과 아래팔을 일직선으로 두고 몸통을 고정합니다. 레버를 움직이는 팔의 반복을 기록합니다.',
   'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
     '반대 손으로 돕거나 허리를 과하게 젖히거나 레버를 떨어뜨리지 않습니다.',
+  'guide.plate-loaded-kneeling-leg-curl.scope':
+    '플레이트 로드 무릎 지지 레그 컬',
+  'guide.plate-loaded-kneeling-leg-curl.setup.0':
+    '한쪽 무릎과 정강이를 패드에 올립니다. 운동하는 무릎을 회전축에 맞추고 뒤꿈치 바로 위 종아리 뒤를 롤러에 댑니다.',
+  'guide.plate-loaded-kneeling-leg-curl.movement.0':
+    '운동하는 쪽 무릎을 구부려 뒤꿈치를 허벅지 뒤로 가져옵니다. 롤러를 천천히 내립니다.',
+  'guide.plate-loaded-kneeling-leg-curl.checks.0':
+    '골반을 고정하고 지지 무릎을 패드에 둡니다. 롤러를 움직이는 다리의 반복을 기록합니다.',
+  'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
+    '레버를 반동으로 움직이거나 엉덩이를 들어 올리거나 돌아올 때 무릎을 갑자기 펴지 않습니다.',
   'guide.single-leg-dumbbell-rdl.scope': '덤벨 싱글 레그 루마니안 데드리프트',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '양손에 덤벨을 하나씩 들고 한 발로 섭니다. 지지하는 다리의 무릎을 살짝 굽힙니다.',

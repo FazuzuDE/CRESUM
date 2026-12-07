@@ -127,6 +127,21 @@ export default flattenTechniqueText({
       'Hilf nicht mit der freien Hand, geh nicht ins Hohlkreuz und lass den Hebel nicht fallen.',
     ],
   },
+  'plate-loaded-kneeling-leg-curl': {
+    scope: 'Kniendes Beinbeugen an der scheibenbeladenen Maschine',
+    setup: [
+      'Leg ein Knie und den Unterschenkel auf das Polster. Richte das Arbeitsknie an der Drehachse aus und setz die Rückseite des Unterschenkels knapp über der Ferse an die Rolle.',
+    ],
+    movement: [
+      'Beuge das Arbeitsknie und zieh die Ferse zum hinteren Oberschenkel. Senk die Rolle langsam zurück.',
+    ],
+    checks: [
+      'Halte das Becken ruhig und das Stützknie auf dem Polster. Zähle für das Bein, das die Rolle bewegt.',
+    ],
+    mistakes: [
+      'Hol mit dem Hebel keinen Schwung, heb die Hüfte nicht an und streck das Knie nicht ruckartig.',
+    ],
+  },
   'single-leg-dumbbell-rdl': {
     scope: 'Einbeiniges rumänisches Kreuzheben mit Kurzhanteln',
     setup: [

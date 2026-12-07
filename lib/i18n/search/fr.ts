@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'plate-loaded-kneeling-leg-curl': [
+      'leg curl à genou',
+      'leg curl agenouillé à disques',
+      'curl ischios à genou machine',
+    ],
     'single-arm-plate-loaded-shoulder-press': [
       'développé épaules unilatéral à disques',
       'presse épaules un bras à disques',

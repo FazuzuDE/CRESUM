@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-kneeling-leg-curl': [
+      'knælende leg curl',
+      'baglårscurl på knæ',
+      'knælende leg curl vægtskiver',
+    ],
     'single-arm-plate-loaded-shoulder-press': [
       'enarms skulderpres vægtskiver',
       'enarmet skulderpres plate loaded',

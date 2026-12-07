@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-kneeling-leg-curl': [
+      'நீலிங் லெக் கர்ல்',
+      'மண்டியிட்டு ஹாம்ஸ்ட்ரிங் கர்ல்',
+      'பிளேட் லோடட் நீலிங் லெக் கர்ல்',
+    ],
     'single-arm-plate-loaded-shoulder-press': [
       'சிங்கிள் ஆர்ம் பிளேட் லோடட் ஷோல்டர் பிரஸ்',
       'எடைத் தட்டு இயந்திரம் ஒருகை தோள் பிரஸ்',

@@ -85,6 +85,16 @@ export default {
     'کلائی ساعد کی سیدھ میں اور دھڑ ساکن رکھیں۔ تکراریں اسی بازو کے لیے درج کریں جو لیور ہلاتا ہے۔',
   'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
     'خالی ہاتھ سے مدد نہ دیں، کمر کو زیادہ نہ موڑیں اور لیور گرنے نہ دیں۔',
+  'guide.plate-loaded-kneeling-leg-curl.scope':
+    'وزنی پلیٹوں والی مشین پر گھٹنے کے بل لیگ کرل',
+  'guide.plate-loaded-kneeling-leg-curl.setup.0':
+    'ایک گھٹنا اور پنڈلی پیڈ پر رکھیں۔ کام کرنے والا گھٹنا مشین کے محور کے برابر اور پنڈلی کا پچھلا حصہ ایڑی سے ذرا اوپر رولر پر رکھیں۔',
+  'guide.plate-loaded-kneeling-leg-curl.movement.0':
+    'کام کرنے والا گھٹنا موڑ کر ایڑی ران کے پچھلے حصے کی طرف لائیں، پھر رولر آہستہ نیچے کریں۔',
+  'guide.plate-loaded-kneeling-leg-curl.checks.0':
+    'کولہے ساکن اور سہارا دینے والا گھٹنا پیڈ پر رکھیں۔ تکراریں اسی ٹانگ کے لیے درج کریں جو رولر ہلاتی ہے۔',
+  'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
+    'لیور نہ جھلائیں، کولہے نہ اٹھائیں اور واپسی پر گھٹنا جھٹکے سے سیدھا نہ کریں۔',
   'guide.single-leg-dumbbell-rdl.scope': 'ایک ٹانگ پر ڈمبل رومانی ڈیڈ لفٹ',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'ہر ہاتھ میں ایک ڈمبل لیں۔ ایک پاؤں پر کھڑے ہوں اور سہارا دینے والا گھٹنا ذرا موڑیں۔',

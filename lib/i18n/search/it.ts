@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'plate-loaded-kneeling-leg-curl': [
+      'leg curl in ginocchio',
+      'femorali in ginocchio macchina',
+      'leg curl in ginocchio a dischi',
+    ],
     'single-arm-plate-loaded-shoulder-press': [
       'shoulder press unilaterale a dischi',
       'spinte spalle un braccio macchina a dischi',

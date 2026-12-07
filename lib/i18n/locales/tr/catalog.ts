@@ -14,6 +14,8 @@ export default {
   'catalog.exercise.single-leg-seated-leg-curl': 'Oturarak tek bacak leg curl',
   'catalog.exercise.single-arm-plate-loaded-shoulder-press':
     'Plaka yüklemeli makinede tek kol omuz press',
+  'catalog.exercise.plate-loaded-kneeling-leg-curl':
+    'Plaka yüklemeli makinede diz üstü leg curl',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Dambıllarla tek bacak Romen deadlift',
   'catalog.exercise.bodyweight-glute-bridge': 'Vücut ağırlığıyla kalça köprüsü',

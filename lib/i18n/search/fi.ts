@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-kneeling-leg-curl': [
+      'polvillaan takareisikoukistus',
+      'polviasennon leg curl',
+      'jalan koukistus polvillaan levypaino',
+    ],
     'single-arm-plate-loaded-shoulder-press': [
       'yhden käden hartiapunnerrus levypainoilla',
       'levypaino pystypunnerrus yhdellä kädellä',

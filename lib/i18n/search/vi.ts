@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'plate-loaded-kneeling-leg-curl': [
+      'leg curl quỳ',
+      'cuốn đùi sau tư thế quỳ',
+      'máy gập chân quỳ gắn tạ đĩa',
+    ],
     'single-arm-plate-loaded-shoulder-press': [
       'đẩy vai máy tạ đĩa một tay',
       'shoulder press một tay tạ đĩa',

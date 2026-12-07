@@ -85,6 +85,16 @@ export default {
     'Håll handleden i linje med underarmen och bålen stilla. Registrera repetitioner för armen som flyttar hävarmen.',
   'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
     'Hjälp inte till med den fria handen, svanka inte och släpp inte hävarmen.',
+  'guide.plate-loaded-kneeling-leg-curl.scope':
+    'Knästående lårcurl i maskin med viktskivor',
+  'guide.plate-loaded-kneeling-leg-curl.setup.0':
+    'Placera ena knät och underbenet på dynan. Rikta det arbetande knät mot rotationsaxeln och lägg baksidan av underbenet på rullen ovanför hälen.',
+  'guide.plate-loaded-kneeling-leg-curl.movement.0':
+    'Böj det arbetande knät och för hälen mot lårets baksida. Sänk rullen långsamt tillbaka.',
+  'guide.plate-loaded-kneeling-leg-curl.checks.0':
+    'Håll bäckenet stilla och stödknät på dynan. Registrera repetitioner för benet som flyttar rullen.',
+  'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
+    'Svinga inte hävarmen, lyft inte höfterna och räta inte ut knät ryckigt.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumänska marklyft på ett ben med hantlar',
   'guide.single-leg-dumbbell-rdl.setup.0':
