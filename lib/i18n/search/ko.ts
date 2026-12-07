@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'single-leg-seated-leg-curl': [
+      '싱글 레그 시티드 레그 컬',
+      '시티드 레그컬 한 다리',
+      '한쪽 다리 시티드 햄스트링 컬',
+    ],
     'kneeling-glute-kickback-machine': [
       '니링 글루트 킥백',
       '무릎 대고 글루트 킥백',

@@ -68,6 +68,15 @@ export default {
     'Mantén la pelvis alineada y la rodilla de apoyo en el cojín. Registra las repeticiones de la pierna que mueve la plataforma.',
   'guide.kneeling-glute-kickback-machine.mistakes.0':
     'No estires la rodilla activa para empujar, no gires la pelvis ni arquees la zona lumbar.',
+  'guide.single-leg-seated-leg-curl.scope': 'Curl femoral sentado a una pierna',
+  'guide.single-leg-seated-leg-curl.setup.0':
+    'Siéntate contra el respaldo. Alinea la rodilla activa con el eje de la máquina, fija el muslo bajo el cojín y apoya la parte posterior de la pierna en el rodillo, justo encima del talón.',
+  'guide.single-leg-seated-leg-curl.movement.0':
+    'Flexiona la rodilla activa para llevar el rodillo abajo y atrás y regresa despacio. Mantén la otra pierna quieta, fuera del rodillo.',
+  'guide.single-leg-seated-leg-curl.checks.0':
+    'Mantén el muslo debajo del cojín y la cadera y la espalda contra el asiento. Registra las repeticiones de la pierna que mueve el rodillo.',
+  'guide.single-leg-seated-leg-curl.mistakes.0':
+    'No levantes la cadera, no balancees el rodillo ni estires la rodilla de golpe.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Peso muerto rumano a una pierna con mancuernas',
   'guide.single-leg-dumbbell-rdl.setup.0':

@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-leg-seated-leg-curl': [
+      'leg curl sentado unilateral',
+      'flexão de perna sentado unilateral',
+      'flexora sentada uma perna',
+    ],
     'kneeling-glute-kickback-machine': [
       'kickback de joelhos na máquina',
       'pontapé glúteo ajoelhado',

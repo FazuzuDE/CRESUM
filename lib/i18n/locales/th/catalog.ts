@@ -10,6 +10,7 @@ export default {
   'catalog.exercise.donkey-calf-raise-machine': 'เขย่งปลายเท้าด้วยเครื่องดองกี',
   'catalog.exercise.kneeling-glute-kickback-machine':
     'ดันขาไปด้านหลังด้วยเครื่องในท่าคุกเข่า',
+  'catalog.exercise.single-leg-seated-leg-curl': 'งอเข่าข้างเดียวบนเครื่องแบบนั่ง',
   'catalog.exercise.single-leg-dumbbell-rdl': 'โรมาเนียนเดดลิฟต์ขาเดียวด้วยดัมเบล',
   'catalog.exercise.bodyweight-glute-bridge': 'กลูตบริดจ์ด้วยน้ำหนักตัว',
   'catalog.exercise.bodyweight-squat': 'สควอตด้วยน้ำหนักตัว',

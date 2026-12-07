@@ -1686,6 +1686,23 @@ export const techniqueCatalog = {
     ],
     sources: ['precor-pendulum-glute-kickback'],
   },
+  'single-leg-seated-leg-curl': {
+    revision: 1,
+    scope: 'Single-Leg Seated Leg Curl',
+    setup: [
+      'Sit with your back supported. Align the working knee with the machine pivot, secure the thigh pad, and rest the back of your lower leg on the roller just above the heel.',
+    ],
+    movement: [
+      'Bend the working knee to pull the roller down and back, then return slowly. Keep the other leg still and clear of the roller.',
+    ],
+    checks: [
+      'Keep your thigh under the pad and your hips and back against the seat. Log reps for the leg that moves the roller.',
+    ],
+    mistakes: [
+      'Do not lift your hips, swing the roller, or snap your knee straight.',
+    ],
+    sources: ['mayo-leg-curl'],
+  },
   'single-leg-dumbbell-rdl': {
     revision: 1,
     scope: 'Single-Leg Dumbbell Romanian Deadlift',

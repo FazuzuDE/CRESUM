@@ -66,6 +66,16 @@ export default {
     'Ustaw miednicę prosto i nie odrywaj kolana podporowego od poduszki. Zapisuj powtórzenia nogi poruszającej platformą.',
   'guide.kneeling-glute-kickback-machine.mistakes.0':
     'Nie prostuj pracującego kolana przy pchaniu, nie skręcaj miednicy ani nie wyginaj lędźwi.',
+  'guide.single-leg-seated-leg-curl.scope':
+    'Uginanie jednej nogi siedząc na maszynie',
+  'guide.single-leg-seated-leg-curl.setup.0':
+    'Usiądź z plecami przy oparciu. Ustaw pracujące kolano na wysokości osi, zamocuj poduszkę uda i połóż tył podudzia na wałku tuż nad piętą.',
+  'guide.single-leg-seated-leg-curl.movement.0':
+    'Zegnij pracujące kolano, ściągając wałek w dół i do tyłu. Wróć powoli, trzymając drugą nogę nieruchomo poza wałkiem.',
+  'guide.single-leg-seated-leg-curl.checks.0':
+    'Trzymaj udo pod poduszką, a biodra i plecy przy siedzisku. Zapisuj powtórzenia nogi poruszającej wałkiem.',
+  'guide.single-leg-seated-leg-curl.mistakes.0':
+    'Nie unoś bioder, nie rozbujaj wałka i nie prostuj kolana szarpnięciem.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Martwy ciąg rumuński na jednej nodze z hantlami',
   'guide.single-leg-dumbbell-rdl.setup.0':

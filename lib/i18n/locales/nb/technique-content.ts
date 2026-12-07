@@ -66,6 +66,15 @@ export default {
     'Hold bekkenet rett og støttekneet på puten. Registrer repetisjoner for beinet som flytter platen.',
   'guide.kneeling-glute-kickback-machine.mistakes.0':
     'Ikke rett ut arbeidskneet for å presse, vri bekkenet eller svai i korsryggen.',
+  'guide.single-leg-seated-leg-curl.scope': 'Sittende lårcurl med ett bein',
+  'guide.single-leg-seated-leg-curl.setup.0':
+    'Sitt med ryggen mot støtten. Plasser arbeidskneet på linje med dreieaksen, fest lårputen og legg baksiden av leggen på rullen like over hælen.',
+  'guide.single-leg-seated-leg-curl.movement.0':
+    'Bøy arbeidskneet for å trekke rullen ned og bakover. Gå rolig tilbake og hold det andre beinet stille og unna rullen.',
+  'guide.single-leg-seated-leg-curl.checks.0':
+    'Hold låret under puten og bekken og rygg mot setet. Registrer repetisjoner for beinet som flytter rullen.',
+  'guide.single-leg-seated-leg-curl.mistakes.0':
+    'Ikke løft hoftene, sving rullen eller strekk kneet brått.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Ettbeins rumensk markløft med manualer',
   'guide.single-leg-dumbbell-rdl.setup.0':

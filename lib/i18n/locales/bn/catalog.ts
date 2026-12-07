@@ -10,6 +10,7 @@ export default {
   'catalog.exercise.donkey-calf-raise-machine': 'ডঙ্কি মেশিনে কাফ রেইজ',
   'catalog.exercise.kneeling-glute-kickback-machine':
     'হাঁটু গেড়ে মেশিনে গ্লুট কিকব্যাক',
+  'catalog.exercise.single-leg-seated-leg-curl': 'বসে এক পায়ে লেগ কার্ল',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'ডাম্বেল দিয়ে এক পায়ে রোমানিয়ান ডেডলিফট',
   'catalog.exercise.bodyweight-glute-bridge': 'নিজের ওজনের গ্লুট ব্রিজ',

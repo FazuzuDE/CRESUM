@@ -12,6 +12,8 @@ export default {
     'Wadenheben an der Donkey-Maschine',
   'catalog.exercise.kneeling-glute-kickback-machine':
     'Kniender Glute Kickback an der Maschine',
+  'catalog.exercise.single-leg-seated-leg-curl':
+    'Einbeiniges Beinbeugen sitzend an der Maschine',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Einbeiniges rumänisches Kreuzheben mit Kurzhanteln',
   'catalog.exercise.bodyweight-glute-bridge': 'Glute Bridge ohne Zusatzgewicht',

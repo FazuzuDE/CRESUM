@@ -9,6 +9,7 @@ export default {
     'वेट प्लेटच्या मशीनवर डिक्लाइन चेस्ट प्रेस',
   'catalog.exercise.donkey-calf-raise-machine': 'डॉन्की मशीनवर काफ रेझ',
   'catalog.exercise.kneeling-glute-kickback-machine': 'गुडघ्यावर मशीन ग्लूट किकबॅक',
+  'catalog.exercise.single-leg-seated-leg-curl': 'बसून एका पायाचा लेग कर्ल',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'डंबेलसह एका पायावर रोमानियन डेडलिफ्ट',
   'catalog.exercise.bodyweight-glute-bridge': 'शरीराच्या वजनाने ग्लूट ब्रिज',

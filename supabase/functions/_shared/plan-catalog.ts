@@ -98,6 +98,7 @@ export default {
   'bulgarian-split-squat': 'bulgarian-split-squat',
   'leg-extension': 'leg-extension',
   'lying-leg-curl': 'lying-leg-curl',
+  'single-leg-seated-leg-curl': 'single-leg-seated-leg-curl',
   'seated-leg-curl': 'seated-leg-curl',
   'standing-leg-curl': 'standing-leg-curl',
   'glute-ham-raise': 'glute-ham-raise',

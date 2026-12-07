@@ -10,6 +10,8 @@ export default {
   'catalog.exercise.donkey-calf-raise-machine': 'Nhón gót trên máy donkey',
   'catalog.exercise.kneeling-glute-kickback-machine':
     'Đá chân ra sau trên máy ở tư thế quỳ',
+  'catalog.exercise.single-leg-seated-leg-curl':
+    'Gập chân một bên trên máy ở tư thế ngồi',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Deadlift Romania một chân với tạ đơn',
   'catalog.exercise.bodyweight-glute-bridge': 'Nâng hông nằm ngửa không tạ',

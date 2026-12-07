@@ -6,6 +6,7 @@ export default {
   'catalog.exercise.plate-loaded-decline-chest-press': '槓片式器械下斜推胸',
   'catalog.exercise.donkey-calf-raise-machine': '器械驢式提踵',
   'catalog.exercise.kneeling-glute-kickback-machine': '器械跪姿臀部後踢',
+  'catalog.exercise.single-leg-seated-leg-curl': '器械坐姿單腿彎舉',
   'catalog.exercise.single-leg-dumbbell-rdl': '啞鈴單腿羅馬尼亞硬舉',
   'catalog.exercise.bodyweight-glute-bridge': '自重臀橋',
   'catalog.exercise.bodyweight-squat': '徒手深蹲',

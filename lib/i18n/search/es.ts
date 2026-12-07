@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'single-leg-seated-leg-curl': [
+      'curl femoral sentado unilateral',
+      'curl de isquios sentado una pierna',
+      'flexiones de pierna sentadas unilaterales',
+    ],
     'kneeling-glute-kickback-machine': [
       'patada glúteo arrodillado',
       'patadas de glúteo de rodillas',

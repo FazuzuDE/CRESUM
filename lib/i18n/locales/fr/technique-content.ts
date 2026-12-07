@@ -101,6 +101,21 @@ export default flattenTechniqueText({
       'Ne tendez pas le genou actif pour pousser, ne tournez pas le bassin et ne cambrez pas les lombaires.',
     ],
   },
+  'single-leg-seated-leg-curl': {
+    scope: 'Leg curl assis unilatéral à la machine',
+    setup: [
+      'Asseyez-vous dos au dossier. Alignez le genou actif avec l’axe, ajustez le coussin sur la cuisse et posez l’arrière de la jambe sur le rouleau juste au-dessus du talon.',
+    ],
+    movement: [
+      'Pliez le genou actif pour tirer le rouleau vers le bas et l’arrière, puis revenez lentement. L’autre jambe reste immobile, hors du rouleau.',
+    ],
+    checks: [
+      'Gardez la cuisse sous le coussin et le bassin et le dos contre le siège. Comptez les répétitions pour la jambe qui déplace le rouleau.',
+    ],
+    mistakes: [
+      'Ne soulevez pas le bassin, ne donnez pas d’élan au rouleau et ne tendez pas le genou d’un coup.',
+    ],
+  },
   'single-leg-dumbbell-rdl': {
     scope: 'Soulevé de terre roumain sur une jambe avec haltères',
     setup: [

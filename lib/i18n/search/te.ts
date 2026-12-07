@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-leg-seated-leg-curl': [
+      'సింగిల్ లెగ్ సీటెడ్ లెగ్ కర్ల్',
+      'కూర్చుని ఒంటి కాలి కర్ల్',
+      'కూర్చుని ఒక కాలి హామ్‌స్ట్రింగ్ కర్ల్',
+    ],
     'kneeling-glute-kickback-machine': [
       'నీలింగ్ గ్లూట్ కిక్‌బ్యాక్',
       'మోకరించి గ్లూట్ కిక్‌బ్యాక్',

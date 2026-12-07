@@ -13,6 +13,8 @@ export default {
     'Підйом на носки в тренажері «Ослик»',
   'catalog.exercise.kneeling-glute-kickback-machine':
     'Відведення ноги назад з опорою на коліно в тренажері',
+  'catalog.exercise.single-leg-seated-leg-curl':
+    'Згинання однієї ноги сидячи в тренажері',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Румунська тяга на одній нозі з гантелями',
   'catalog.exercise.bodyweight-glute-bridge': 'Сідничний місток без ваги',

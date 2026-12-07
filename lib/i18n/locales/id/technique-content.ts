@@ -66,6 +66,15 @@ export default {
     'Jaga panggul tetap lurus dan lutut penopang di bantalan. Catat repetisi untuk kaki yang menggerakkan pelat.',
   'guide.kneeling-glute-kickback-machine.mistakes.0':
     'Jangan luruskan lutut kaki yang bekerja saat mendorong, putar panggul, atau lengkungkan punggung bawah.',
+  'guide.single-leg-seated-leg-curl.scope': 'Seated leg curl satu kaki',
+  'guide.single-leg-seated-leg-curl.setup.0':
+    'Duduk dengan punggung bersandar. Sejajarkan lutut kaki yang bekerja dengan poros mesin, kencangkan bantalan paha, dan letakkan bagian belakang tungkai bawah pada rol tepat di atas tumit.',
+  'guide.single-leg-seated-leg-curl.movement.0':
+    'Tekuk lutut kaki yang bekerja untuk menarik rol ke bawah dan ke belakang, lalu kembali perlahan. Tahan kaki lainnya agar tetap diam dan tidak menyentuh rol.',
+  'guide.single-leg-seated-leg-curl.checks.0':
+    'Jaga paha tetap di bawah bantalan serta pinggul dan punggung menempel pada dudukan. Catat repetisi untuk kaki yang menggerakkan rol.',
+  'guide.single-leg-seated-leg-curl.mistakes.0':
+    'Jangan angkat pinggul, ayun rol, atau luruskan lutut dengan hentakan.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Deadlift Rumania satu kaki dengan dumbel',
   'guide.single-leg-dumbbell-rdl.setup.0':

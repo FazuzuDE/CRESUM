@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'single-leg-seated-leg-curl': [
+      'सिंगल लेग सीटेड लेग कर्ल',
+      'बसून एकपायी लेग कर्ल',
+      'बसून एका पायाचा हॅमस्ट्रिंग कर्ल',
+    ],
     'kneeling-glute-kickback-machine': [
       'नीलिंग ग्लूट किकबॅक',
       'गुडघ्यावर ग्लूट किकबॅक',

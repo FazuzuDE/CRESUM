@@ -249,6 +249,7 @@ describe('exercise asset specifications', () => {
             'plate-loaded-decline-chest-press',
             'donkey-calf-raise-machine',
             'kneeling-glute-kickback-machine',
+            'single-leg-seated-leg-curl',
             'single-leg-dumbbell-rdl',
             'lying-dumbbell-triceps-extension',
             'bodyweight-floor-reverse-crunch',

@@ -65,6 +65,16 @@ export default {
     'Pánev držte rovně a opěrné koleno na podložce. Opakování zapisujte pro nohu, která pohybuje plošinou.',
   'guide.kneeling-glute-kickback-machine.mistakes.0':
     'Při tlaku nepropínejte pracující koleno, neotáčejte pánev a neprohýbejte bedra.',
+  'guide.single-leg-seated-leg-curl.scope':
+    'Zakopávání vsedě jednou nohou na stroji',
+  'guide.single-leg-seated-leg-curl.setup.0':
+    'Sedněte si zády k opěrce. Srovnejte pracující koleno s osou stroje, upevněte opěrku stehna a položte zadní část bérce na válec těsně nad patou.',
+  'guide.single-leg-seated-leg-curl.movement.0':
+    'Ohněte pracující koleno a táhněte válec dolů a dozadu. Pomalu se vraťte, druhou nohu nechte nehybnou mimo válec.',
+  'guide.single-leg-seated-leg-curl.checks.0':
+    'Stehno držte pod opěrkou a pánev i záda u sedáku. Opakování zapisujte pro nohu, která pohybuje válcem.',
+  'guide.single-leg-seated-leg-curl.mistakes.0':
+    'Nezvedejte pánev, nerozhoupávejte válec a nepropínejte koleno trhnutím.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumunský mrtvý tah na jedné noze s jednoručkami',
   'guide.single-leg-dumbbell-rdl.setup.0':

@@ -66,6 +66,15 @@ export default {
     'Pelvisini düz tut ve destek dizini pedden kaldırma. Tekrarları plakayı hareket ettiren bacak için kaydet.',
   'guide.kneeling-glute-kickback-machine.mistakes.0':
     'Plakayı itmek için çalışan dizini düzleştirme, pelvisini döndürme ve belini çukurlaştırma.',
+  'guide.single-leg-seated-leg-curl.scope': 'Oturarak tek bacak leg curl',
+  'guide.single-leg-seated-leg-curl.setup.0':
+    'Sırtını dayayarak otur. Çalışan dizini makinenin dönme ekseniyle hizala, uyluk pedini sabitle ve alt bacağının arkasını topuğunun hemen üstünden ruloya yerleştir.',
+  'guide.single-leg-seated-leg-curl.movement.0':
+    'Çalışan dizini bükerek ruloyu aşağı ve arkaya çek, sonra yavaşça dön. Diğer bacağını sabit ve rulodan uzak tut.',
+  'guide.single-leg-seated-leg-curl.checks.0':
+    'Uyluğunu pedin altında, kalçalarını ve sırtını koltuğa dayalı tut. Tekrarları ruloyu hareket ettiren bacak için kaydet.',
+  'guide.single-leg-seated-leg-curl.mistakes.0':
+    'Kalçanı kaldırma, ruloyu sallama ve dizini birden düzleştirme.',
   'guide.single-leg-dumbbell-rdl.scope': 'Dambıllarla tek bacak Romen deadlift',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'Her eline bir dambıl al. Bir ayağın üzerinde, destek dizin hafif bükülü dur.',

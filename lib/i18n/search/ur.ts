@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-leg-seated-leg-curl': [
+      'سنگل لیگ سیٹڈ لیگ کرل',
+      'بیٹھ کر ایک ٹانگ لیگ کرل',
+      'سیٹڈ ہیم اسٹرنگ کرل ایک ٹانگ',
+    ],
     'kneeling-glute-kickback-machine': [
       'گھٹنے پر گلوٹ کک بیک',
       'گلوٹ کک بیکس گھٹنے کے بل',

@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-leg-seated-leg-curl': [
+      'yhden jalan istuva koukistus',
+      'istuva takareisikoukistus yhdellä jalalla',
+      'yksijalkainen leg curl istuen',
+    ],
     'kneeling-glute-kickback-machine': [
       'polvillaan pakarapotku',
       'polviseisonnan kickback',

@@ -10,6 +10,8 @@ export default {
   'catalog.exercise.donkey-calf-raise-machine': 'رفع السمانة على جهاز الدونكي',
   'catalog.exercise.kneeling-glute-kickback-machine':
     'دفع الساق للخلف من الركوع على الجهاز',
+  'catalog.exercise.single-leg-seated-leg-curl':
+    'ثني الركبة بساق واحدة من الجلوس على الجهاز',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'الرفعة الميتة الرومانية بساق واحدة بالدمبل',
   'catalog.exercise.bodyweight-glute-bridge': 'جسر الألوية بوزن الجسم',

@@ -667,6 +667,16 @@ export const exerciseLibrary = [
     movementPattern: 'isolation',
   }),
   exercise({
+    id: 'single-leg-seated-leg-curl',
+    name: 'Single-Leg Seated Leg Curl',
+    measurement: 'repetitions',
+    primaryMuscles: ['hamstrings'],
+    secondaryMuscles: ['calves'],
+    perSide: true,
+    equipment: ['machine'],
+    movementPattern: 'isolation',
+  }),
+  exercise({
     id: 'seated-leg-curl',
     name: 'Seated Leg Curl',
     primaryMuscles: ['hamstrings'],

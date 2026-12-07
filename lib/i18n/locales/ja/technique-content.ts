@@ -66,6 +66,15 @@ export default {
     '骨盤を正面に保ち、支える膝をパッドから離しません。プレートを動かす側の脚に回数を記録します。',
   'guide.kneeling-glute-kickback-machine.mistakes.0':
     '押すために動かす側の膝を伸ばしたり、骨盤をひねったり、腰を反らしたりしないでください。',
+  'guide.single-leg-seated-leg-curl.scope': 'シーテッドレッグカール（片脚）',
+  'guide.single-leg-seated-leg-curl.setup.0':
+    '背もたれに寄りかかって座ります。動かす側の膝を回転軸に合わせ、太もものパッドを固定し、かかとのすぐ上の脚の後ろ側をローラーに載せます。',
+  'guide.single-leg-seated-leg-curl.movement.0':
+    '動かす側の膝を曲げてローラーを下と後ろに引き、ゆっくり戻します。もう一方の脚はローラーから離して動かしません。',
+  'guide.single-leg-seated-leg-curl.checks.0':
+    '太ももをパッドの下に置き、腰と背中をシートに付けます。ローラーを動かす側の脚に回数を記録します。',
+  'guide.single-leg-seated-leg-curl.mistakes.0':
+    '腰を浮かせたり、反動を使ったり、膝を急に伸ばしたりしないでください。',
   'guide.single-leg-dumbbell-rdl.scope':
     'ダンベル・片脚ルーマニアンデッドリフト',
   'guide.single-leg-dumbbell-rdl.setup.0':

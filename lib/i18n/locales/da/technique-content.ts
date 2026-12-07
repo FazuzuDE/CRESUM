@@ -66,6 +66,15 @@ export default {
     'Hold bækkenet lige og støtteknæet på puden. Registrér gentagelser for benet, der flytter pladen.',
   'guide.kneeling-glute-kickback-machine.mistakes.0':
     'Stræk ikke arbejdsknæet for at presse, drej ikke bækkenet, og svaj ikke i lænden.',
+  'guide.single-leg-seated-leg-curl.scope': 'Siddende leg curl med ét ben',
+  'guide.single-leg-seated-leg-curl.setup.0':
+    'Sid med ryggen mod ryglænet. Justér arbejdsknæet ud for drejeaksen, fastgør lårpuden, og læg underbenets bagside på rullen lige over hælen.',
+  'guide.single-leg-seated-leg-curl.movement.0':
+    'Bøj arbejdsknæet for at trække rullen ned og bagud. Vend langsomt tilbage, og hold det andet ben stille og væk fra rullen.',
+  'guide.single-leg-seated-leg-curl.checks.0':
+    'Hold låret under puden samt hofterne og ryggen mod sædet. Registrér gentagelser for benet, der flytter rullen.',
+  'guide.single-leg-seated-leg-curl.mistakes.0':
+    'Løft ikke hofterne, sving ikke rullen, og stræk ikke knæet med et ryk.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumænsk dødløft på ét ben med håndvægte',
   'guide.single-leg-dumbbell-rdl.setup.0':
