@@ -115,6 +115,15 @@ export default {
     'Allinea i polsi agli avambracci e tieni i gomiti leggermente verso l’interno.',
   'guide.plate-loaded-incline-chest-press.mistakes.0':
     'Non sollevare il bacino e non lasciare cadere le leve.',
+  'guide.plate-loaded-v-squat.scope': 'Squat a V alla macchina a dischi',
+  'guide.plate-loaded-v-squat.setup.0':
+    'Appoggia entrambi i piedi sulla pedana fissa e porta le spalle sotto le imbottiture.',
+  'guide.plate-loaded-v-squat.movement.0':
+    'Sblocca la leva, fletti anche e ginocchia per scendere, poi risali spingendo con entrambi i piedi.',
+  'guide.plate-loaded-v-squat.checks.0':
+    'Tieni i piedi piatti e le ginocchia in linea con le punte.',
+  'guide.plate-loaded-v-squat.mistakes.0':
+    'Non rimbalzare in basso. Blocca la leva prima di uscire.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Stacco rumeno su una gamba con manubri',
   'guide.single-leg-dumbbell-rdl.setup.0':

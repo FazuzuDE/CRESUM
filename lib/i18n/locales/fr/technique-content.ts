@@ -170,6 +170,21 @@ export default flattenTechniqueText({
       'Ne décollez pas le bassin et ne laissez pas retomber les leviers.',
     ],
   },
+  'plate-loaded-v-squat': {
+    scope: 'Squat en V à la machine à disques',
+    setup: [
+      'Posez les deux pieds à plat sur la plateforme fixe et placez les épaules sous les coussins.',
+    ],
+    movement: [
+      'Déverrouillez le levier, pliez les hanches et les genoux pour descendre, puis repoussez avec les deux pieds.',
+    ],
+    checks: [
+      'Gardez les pieds à plat et les genoux dans la direction des orteils.',
+    ],
+    mistakes: [
+      'Ne rebondissez pas en bas. Reverrouillez le levier avant de sortir.',
+    ],
+  },
   'single-leg-dumbbell-rdl': {
     scope: 'Soulevé de terre roumain sur une jambe avec haltères',
     setup: [

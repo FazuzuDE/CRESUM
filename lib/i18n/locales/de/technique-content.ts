@@ -166,6 +166,19 @@ export default flattenTechniqueText({
     ],
     mistakes: ['Hebe das Becken nicht ab und lass die Hebel nicht fallen.'],
   },
+  'plate-loaded-v-squat': {
+    scope: 'V-Kniebeuge an der scheibenbeladenen Hebelmaschine',
+    setup: [
+      'Stelle beide Füße fest auf die unbewegliche Plattform und die Schultern unter die Polster.',
+    ],
+    movement: [
+      'Löse die Sicherung, beuge Hüften und Knie und richte dich mit Druck über beide Füße wieder auf.',
+    ],
+    checks: [
+      'Lass die Füße flach aufliegen und führe die Knie in Richtung der Zehen.',
+    ],
+    mistakes: ['Federe unten nicht. Sichere den Hebel, bevor du aussteigst.'],
+  },
   'single-leg-dumbbell-rdl': {
     scope: 'Einbeiniges rumänisches Kreuzheben mit Kurzhanteln',
     setup: [

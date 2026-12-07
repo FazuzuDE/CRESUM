@@ -115,6 +115,15 @@ export default {
     'Giữ cổ tay thẳng với cẳng tay và khuỷu hơi khép.',
   'guide.plate-loaded-incline-chest-press.mistakes.0':
     'Không nhấc hông khỏi ghế hoặc thả rơi tay đòn.',
+  'guide.plate-loaded-v-squat.scope': 'Squat chữ V bằng máy lắp đĩa tạ',
+  'guide.plate-loaded-v-squat.setup.0':
+    'Đặt hai bàn chân vững trên bệ cố định và đưa vai vào dưới đệm.',
+  'guide.plate-loaded-v-squat.movement.0':
+    'Mở khóa cần đòn, gập hông và gối để hạ người, rồi đạp bằng hai chân để đứng lên.',
+  'guide.plate-loaded-v-squat.checks.0':
+    'Giữ bàn chân áp bệ và cho gối hướng theo mũi chân.',
+  'guide.plate-loaded-v-squat.mistakes.0':
+    'Không nảy ở đáy. Khóa cần đòn trước khi bước ra.',
   'guide.single-leg-dumbbell-rdl.scope': 'Deadlift Romania một chân với tạ đơn',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'Cầm một quả tạ mỗi tay. Đứng trên một chân, hơi gập gối chân trụ.',

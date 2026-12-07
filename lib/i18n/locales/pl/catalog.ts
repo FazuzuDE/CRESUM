@@ -22,6 +22,7 @@ export default {
     'Rozwijanie kółka do brzucha w klęku',
   'catalog.exercise.plate-loaded-incline-chest-press':
     'Wyciskanie skośne na maszynie na talerze',
+  'catalog.exercise.plate-loaded-v-squat': 'Przysiad V na maszynie na talerze',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Martwy ciąg rumuński na jednej nodze z hantlami',
   'catalog.exercise.bodyweight-glute-bridge': 'Mostek biodrowy bez obciążenia',

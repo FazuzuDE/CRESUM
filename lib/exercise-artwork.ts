@@ -289,6 +289,10 @@ const plateLoadedInclineChestPressPair = {
   start: require('../assets/exercises/plate-loaded-incline-chest-press/start.webp'),
   finish: require('../assets/exercises/plate-loaded-incline-chest-press/finish.webp'),
 };
+const plateLoadedVSquatPair = {
+  start: require('../assets/exercises/plate-loaded-v-squat/start.webp'),
+  finish: require('../assets/exercises/plate-loaded-v-squat/finish.webp'),
+};
 const singleLegDumbbellRdlPair = {
   start: require('../assets/exercises/single-leg-dumbbell-rdl/start.webp'),
   finish: require('../assets/exercises/single-leg-dumbbell-rdl/finish.webp'),
@@ -815,6 +819,10 @@ const femalePairs: Readonly<
     start: require('../assets/exercises/plate-loaded-incline-chest-press/female/start.webp'),
     finish: require('../assets/exercises/plate-loaded-incline-chest-press/female/finish.webp'),
   },
+  'plate-loaded-v-squat': {
+    start: require('../assets/exercises/plate-loaded-v-squat/female/start.webp'),
+    finish: require('../assets/exercises/plate-loaded-v-squat/female/finish.webp'),
+  },
   'single-leg-dumbbell-rdl': {
     start: require('../assets/exercises/single-leg-dumbbell-rdl/female/start.webp'),
     finish: require('../assets/exercises/single-leg-dumbbell-rdl/female/finish.webp'),
@@ -1146,6 +1154,7 @@ export function resolveExerciseArtwork(
     return kneelingAbWheelRolloutPair[phase];
   if (variantId === 'plate-loaded-incline-chest-press')
     return plateLoadedInclineChestPressPair[phase];
+  if (variantId === 'plate-loaded-v-squat') return plateLoadedVSquatPair[phase];
   if (variantId === 'single-leg-dumbbell-rdl')
     return singleLegDumbbellRdlPair[phase];
   if (variantId === 'dumbbell-romanian-deadlift')

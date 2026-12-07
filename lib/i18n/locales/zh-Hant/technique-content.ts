@@ -103,6 +103,14 @@ export default {
     '保持手腕與前臂成一直線，手肘略向內收。',
   'guide.plate-loaded-incline-chest-press.mistakes.0':
     '不要讓臀部離開座椅，也不要任由槓桿落下。',
+  'guide.plate-loaded-v-squat.scope': '掛片式 V 型深蹲',
+  'guide.plate-loaded-v-squat.setup.0': '雙腳踩穩固定踏板，雙肩置於肩墊下。',
+  'guide.plate-loaded-v-squat.movement.0':
+    '解除槓桿鎖定，彎曲髖部與膝蓋下蹲，再用雙腳蹬起。',
+  'guide.plate-loaded-v-squat.checks.0':
+    '腳掌全程貼住踏板，膝蓋與腳尖方向一致。',
+  'guide.plate-loaded-v-squat.mistakes.0':
+    '底部不要借反彈。離開前重新鎖住槓桿。',
   'guide.single-leg-dumbbell-rdl.scope': '啞鈴單腿羅馬尼亞硬舉',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '雙手各握一支啞鈴，單腳站立，支撐腿膝蓋微彎。',

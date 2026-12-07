@@ -113,6 +113,15 @@ export default {
     '손목과 아래팔을 일직선으로 두고 팔꿈치는 살짝 안쪽을 향하게 합니다.',
   'guide.plate-loaded-incline-chest-press.mistakes.0':
     '엉덩이를 들거나 레버를 떨어뜨리지 않습니다.',
+  'guide.plate-loaded-v-squat.scope': '플레이트 로드 V 스쿼트',
+  'guide.plate-loaded-v-squat.setup.0':
+    '고정 발판에 양발을 단단히 대고 어깨를 패드 아래에 놓습니다.',
+  'guide.plate-loaded-v-squat.movement.0':
+    '레버 잠금을 풀고 엉덩관절과 무릎을 굽혀 내려간 뒤 양발로 밀어 일어납니다.',
+  'guide.plate-loaded-v-squat.checks.0':
+    '발바닥을 발판에 붙이고 무릎은 발끝 방향으로 움직입니다.',
+  'guide.plate-loaded-v-squat.mistakes.0':
+    '바닥 구간에서 반동을 쓰지 말고 나오기 전에 레버를 잠급니다.',
   'guide.single-leg-dumbbell-rdl.scope': '덤벨 싱글 레그 루마니안 데드리프트',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '양손에 덤벨을 하나씩 들고 한 발로 섭니다. 지지하는 다리의 무릎을 살짝 굽힙니다.',

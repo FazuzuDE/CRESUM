@@ -1298,3 +1298,20 @@ it('finds plate-loaded incline chest press in all locales without redirecting ne
   );
   expect(ids('incline dumbbell press', 'en')[0]).toBe('incline-dumbbell-press');
 });
+
+it('finds plate-loaded v squat in all locales without redirecting nearby squat variants', () => {
+  const id = 'plate-loaded-v-squat';
+  for (const locale of Object.keys(localeRegistry) as AppLocale[]) {
+    const title = catalogs[locale]['catalog.exercise.plate-loaded-v-squat'];
+    expect(title).toBeTruthy();
+    for (const query of [title, ...searchAliases[locale].exercise[id]]) {
+      expect({ query, locale, id: ids(query, locale)[0] }).toEqual({
+        query,
+        locale,
+        id,
+      });
+    }
+  }
+  expect(ids('hack squat', 'en')[0]).toBe('machine-hack-squat');
+  expect(ids('pendulum squat', 'en')[0]).toBe('pendulum-squat-machine');
+});

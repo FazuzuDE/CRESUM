@@ -1,0 +1,41 @@
+{
+  "exerciseId": "plate-loaded-v-squat",
+  "revision": 1,
+  "approvalDate": "2026-12-07",
+  "sourceStatus": "Owner-approved CRESUM frames. The loaded lever follows a curved path while the platform and main frame remain fixed. The manufacturer source is a comparable machine, not a confirmed identity.",
+  "techniqueReference": "https://www.lifefitness.com/en-gb/catalog/strength-training/plate-loaded/plate-loaded-v-squat",
+  "export": {
+    "width": 887,
+    "height": 887,
+    "format": "webp",
+    "quality": 92,
+    "effort": 6,
+    "resized": false
+  },
+  "frames": [
+    {
+      "original": "male-start.png",
+      "originalSha256": "7e99bcbfe5a24fe727193425b9217df7332232bd39251bdf1d4fab878f60225c",
+      "asset": "assets/exercises/plate-loaded-v-squat/start.webp",
+      "assetSha256": "33a40c634d54f49c19cb7c8e812f67a376d647028e2dd00134096a031ef1781a"
+    },
+    {
+      "original": "male-finish.png",
+      "originalSha256": "562e79159eb22bf1afb7c06ecceba2d21202fa0e521d65b87e2e7237eebfeb84",
+      "asset": "assets/exercises/plate-loaded-v-squat/finish.webp",
+      "assetSha256": "acddfa67e2e25639b792eb860f5790109e68bfeab2d12ad48e13d74cb56a0605"
+    },
+    {
+      "original": "female-start.png",
+      "originalSha256": "15ac9a07e8f8255551d66461b3386a1b65840d7e5fa4a169f9811d819f36d107",
+      "asset": "assets/exercises/plate-loaded-v-squat/female/start.webp",
+      "assetSha256": "036eda2f0df327a2c683ec54129e55a53060ccb41aa18343ac1968078441b583"
+    },
+    {
+      "original": "female-finish.png",
+      "originalSha256": "11eb381d509b10e59dbd770d83aaa4ece2c465ba268190e42f1dc7cc0d75f3a6",
+      "asset": "assets/exercises/plate-loaded-v-squat/female/finish.webp",
+      "assetSha256": "d01b6e61ab4eb443e4226a7df8b7ab557e0c05ad455626b95717646a47948137"
+    }
+  ]
+}

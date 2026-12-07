@@ -118,6 +118,15 @@ export default {
     'Mantém os pulsos alinhados com os antebraços e os cotovelos ligeiramente para dentro.',
   'guide.plate-loaded-incline-chest-press.mistakes.0':
     'Não levantes a bacia nem deixes cair as alavancas.',
+  'guide.plate-loaded-v-squat.scope': 'Agachamento em V na máquina de discos',
+  'guide.plate-loaded-v-squat.setup.0':
+    'Coloca os dois pés na plataforma fixa e os ombros por baixo das almofadas.',
+  'guide.plate-loaded-v-squat.movement.0':
+    'Desbloqueia a alavanca, flete as ancas e os joelhos para descer e empurra com os dois pés para subir.',
+  'guide.plate-loaded-v-squat.checks.0':
+    'Mantém os pés assentes e os joelhos na direção dos dedos.',
+  'guide.plate-loaded-v-squat.mistakes.0':
+    'Não ressaltes na parte baixa. Bloqueia a alavanca antes de sair.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Peso morto romeno unilateral com halteres',
   'guide.single-leg-dumbbell-rdl.setup.0':

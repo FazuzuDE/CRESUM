@@ -109,6 +109,14 @@ export default {
     'ให้ข้อมืออยู่แนวเดียวกับปลายแขนและหุบศอกเล็กน้อย',
   'guide.plate-loaded-incline-chest-press.mistakes.0':
     'อย่ายกสะโพกจากเบาะหรือปล่อยคันโยกตก',
+  'guide.plate-loaded-v-squat.scope': 'สควอตตัววีด้วยเครื่องใส่แผ่นน้ำหนัก',
+  'guide.plate-loaded-v-squat.setup.0':
+    'วางเท้าทั้งสองบนแท่นที่อยู่กับที่และสอดไหล่ใต้เบาะรอง',
+  'guide.plate-loaded-v-squat.movement.0':
+    'ปลดตัวล็อก งอสะโพกและเข่าเพื่อลดตัว แล้วดันด้วยเท้าทั้งสองเพื่อลุกขึ้น',
+  'guide.plate-loaded-v-squat.checks.0':
+    'ให้ฝ่าเท้าแนบแท่นและเข่าเคลื่อนไปตามแนวปลายเท้า',
+  'guide.plate-loaded-v-squat.mistakes.0': 'อย่าเด้งจากจุดต่ำสุด ล็อกคันโยกก่อนก้าวออก',
   'guide.single-leg-dumbbell-rdl.scope': 'โรมาเนียนเดดลิฟต์ขาเดียวด้วยดัมเบล',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'ถือดัมเบลข้างละหนึ่งอัน ยืนขาเดียวและงอเข่าข้างที่รับน้ำหนักเล็กน้อย',

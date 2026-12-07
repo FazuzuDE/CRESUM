@@ -20,6 +20,7 @@ export default {
     'Lăn con lăn tập bụng ở tư thế quỳ',
   'catalog.exercise.plate-loaded-incline-chest-press':
     'Đẩy ngực dốc lên bằng máy lắp đĩa tạ',
+  'catalog.exercise.plate-loaded-v-squat': 'Squat chữ V bằng máy lắp đĩa tạ',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Deadlift Romania một chân với tạ đơn',
   'catalog.exercise.bodyweight-glute-bridge': 'Nâng hông nằm ngửa không tạ',

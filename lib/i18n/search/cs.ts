@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-v-squat': [
+      'v dřep na stroji',
+      'v squat s kotouči',
+      'v squat hammer',
+    ],
     'plate-loaded-incline-chest-press': [
       'šikmý tlak na kotoučovém stroji',
       'šikmý tlak hammer',

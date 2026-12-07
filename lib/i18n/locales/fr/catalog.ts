@@ -22,6 +22,7 @@ export default {
     'Déroulé à genoux avec roue abdominale',
   'catalog.exercise.plate-loaded-incline-chest-press':
     'Développé incliné à la machine à disques',
+  'catalog.exercise.plate-loaded-v-squat': 'Squat en V à la machine à disques',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Soulevé de terre roumain sur une jambe avec haltères',
   'catalog.exercise.bodyweight-glute-bridge': 'Pont fessier au poids du corps',

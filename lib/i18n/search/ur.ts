@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-v-squat': [
+      'پلیٹ لوڈڈ وی اسکواٹ',
+      'وی اسکواٹ مشین',
+      'ہیمر وی اسکواٹ',
+    ],
     'plate-loaded-incline-chest-press': [
       'پلیٹ لوڈڈ انکلائن پریس',
       'پلیٹ والی مشین انکلائن پریس',

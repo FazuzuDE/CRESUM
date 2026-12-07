@@ -112,6 +112,15 @@ export default {
     'मनगटे आणि पुढचे हात एका रेषेत ठेवा; कोपरे किंचित आत असू द्या.',
   'guide.plate-loaded-incline-chest-press.mistakes.0':
     'नितंब आसनावरून उचलू नका किंवा लीव्हर खाली पडू देऊ नका.',
+  'guide.plate-loaded-v-squat.scope': 'प्लेट लावलेल्या यंत्रावर व्ही स्क्वॅट',
+  'guide.plate-loaded-v-squat.setup.0':
+    'दोन्ही पाय स्थिर प्लॅटफॉर्मवर आणि खांदे पॅडखाली ठेवा.',
+  'guide.plate-loaded-v-squat.movement.0':
+    'लीव्हरचे लॉक उघडा, नितंब आणि गुडघे वाकवून खाली या आणि दोन्ही पायांनी दाब देऊन उभे राहा.',
+  'guide.plate-loaded-v-squat.checks.0':
+    'पायांचे तळवे टेकवून ठेवा आणि गुडघे पायांच्या बोटांच्या दिशेने न्या.',
+  'guide.plate-loaded-v-squat.mistakes.0':
+    'खाली उसळी घेऊ नका. बाहेर पडण्यापूर्वी लीव्हर लॉक करा.',
   'guide.single-leg-dumbbell-rdl.scope': 'डंबेलसह एका पायावर रोमानियन डेडलिफ्ट',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'प्रत्येक हातात एक डंबेल धरा. एका पायावर उभे राहा आणि त्या पायाचा गुडघा थोडा वाकवा.',

@@ -21,6 +21,8 @@ export default {
   'catalog.exercise.kneeling-ab-wheel-rollout': 'Bauchroller aus dem Kniestand',
   'catalog.exercise.plate-loaded-incline-chest-press':
     'Schrägbankdrücken an der scheibenbeladenen Brustpresse',
+  'catalog.exercise.plate-loaded-v-squat':
+    'V-Kniebeuge an der scheibenbeladenen Hebelmaschine',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Einbeiniges rumänisches Kreuzheben mit Kurzhanteln',
   'catalog.exercise.bodyweight-glute-bridge': 'Glute Bridge ohne Zusatzgewicht',

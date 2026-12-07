@@ -117,6 +117,15 @@ export default {
     'Alinea las muñecas con los antebrazos y mantén los codos un poco hacia dentro.',
   'guide.plate-loaded-incline-chest-press.mistakes.0':
     'No levantes la cadera ni dejes caer las palancas.',
+  'guide.plate-loaded-v-squat.scope': 'Sentadilla en V en máquina de discos',
+  'guide.plate-loaded-v-squat.setup.0':
+    'Apoya ambos pies en la plataforma fija y coloca los hombros bajo las almohadillas.',
+  'guide.plate-loaded-v-squat.movement.0':
+    'Suelta el seguro y flexiona caderas y rodillas para bajar. Empuja con ambos pies para subir.',
+  'guide.plate-loaded-v-squat.checks.0':
+    'Mantén los pies planos y orienta las rodillas en la dirección de los dedos.',
+  'guide.plate-loaded-v-squat.mistakes.0':
+    'No rebotes abajo. Vuelve a bloquear la palanca antes de salir.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Peso muerto rumano a una pierna con mancuernas',
   'guide.single-leg-dumbbell-rdl.setup.0':

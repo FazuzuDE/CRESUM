@@ -115,6 +115,15 @@ export default {
     'Bilekleri ön kollarla aynı hizada, dirsekleri hafif içe dönük tutun.',
   'guide.plate-loaded-incline-chest-press.mistakes.0':
     'Kalçanızı koltuktan kaldırmayın ve kolları düşürmeyin.',
+  'guide.plate-loaded-v-squat.scope': 'Plaka Yüklemeli Makinede V Squat',
+  'guide.plate-loaded-v-squat.setup.0':
+    'İki ayağınızı sabit platforma, omuzlarınızı pedlerin altına yerleştirin.',
+  'guide.plate-loaded-v-squat.movement.0':
+    'Kolu kilitten çıkarın, kalça ve dizleri bükerek alçalın, sonra iki ayağınızla iterek yükselin.',
+  'guide.plate-loaded-v-squat.checks.0':
+    'Ayak tabanlarını platformda tutun ve dizleri ayak parmakları yönünde ilerletin.',
+  'guide.plate-loaded-v-squat.mistakes.0':
+    'Dipte sekmeyin. Çıkmadan önce kolu yeniden kilitleyin.',
   'guide.single-leg-dumbbell-rdl.scope': 'Dambıllarla tek bacak Romen deadlift',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'Her eline bir dambıl al. Bir ayağın üzerinde, destek dizin hafif bükülü dur.',

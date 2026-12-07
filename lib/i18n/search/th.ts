@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-v-squat': [
+      'วีสควอตเครื่องใส่แผ่น',
+      'เครื่องสควอตตัววี',
+      'วีสควอตแฮมเมอร์',
+    ],
     'plate-loaded-incline-chest-press': [
       'เครื่องดันอกเฉียงใส่แผ่น',
       'ดันอกบนเครื่องแผ่นน้ำหนัก',

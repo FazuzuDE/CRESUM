@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-v-squat': [
+      'agachamento v com discos',
+      'agachamento em v na máquina',
+      'v squat hammer',
+    ],
     'plate-loaded-incline-chest-press': [
       'press inclinado com discos',
       'supino inclinado em máquina de discos',

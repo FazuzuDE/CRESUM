@@ -23,6 +23,8 @@ export default {
     'Викочування ролика для преса з колін',
   'catalog.exercise.plate-loaded-incline-chest-press':
     'Жим від грудей у похилому важільному тренажері',
+  'catalog.exercise.plate-loaded-v-squat':
+    'Присідання у важільному V-тренажері',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Румунська тяга на одній нозі з гантелями',
   'catalog.exercise.bodyweight-glute-bridge': 'Сідничний місток без ваги',

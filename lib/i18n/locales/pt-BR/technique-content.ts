@@ -118,6 +118,15 @@ export default {
     'Mantenha os punhos alinhados aos antebraços e os cotovelos levemente para dentro.',
   'guide.plate-loaded-incline-chest-press.mistakes.0':
     'Não tire o quadril do assento nem solte as alavancas na descida.',
+  'guide.plate-loaded-v-squat.scope': 'Agachamento V na máquina com anilhas',
+  'guide.plate-loaded-v-squat.setup.0':
+    'Apoie os pés na plataforma fixa e encaixe os ombros sob as almofadas.',
+  'guide.plate-loaded-v-squat.movement.0':
+    'Destrave a alavanca, dobre quadris e joelhos para descer e empurre com os dois pés para subir.',
+  'guide.plate-loaded-v-squat.checks.0':
+    'Mantenha os pés planos e os joelhos na direção dos dedos.',
+  'guide.plate-loaded-v-squat.mistakes.0':
+    'Não quique embaixo. Trave a alavanca antes de sair.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Levantamento terra romeno unilateral com halteres',
   'guide.single-leg-dumbbell-rdl.setup.0':

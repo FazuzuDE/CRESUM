@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'plate-loaded-v-squat': [
+      'प्लेट लोडेड व्ही स्क्वॅट',
+      'व्ही स्क्वॅट मशीन',
+      'हॅमर व्ही स्क्वॅट',
+    ],
     'plate-loaded-incline-chest-press': [
       'प्लेट लोडेड इनक्लाइन प्रेस',
       'प्लेट मशीन छातीचा तिरका प्रेस',

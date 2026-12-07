@@ -23,6 +23,7 @@ export default {
     'Выкаты с роликом для пресса с колен',
   'catalog.exercise.plate-loaded-incline-chest-press':
     'Жим от груди в наклонном рычажном тренажёре',
+  'catalog.exercise.plate-loaded-v-squat': 'Приседания в рычажном V-тренажёре',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Румынская тяга на одной ноге с гантелями',
   'catalog.exercise.bodyweight-glute-bridge': 'Ягодичный мостик без веса',

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'plate-loaded-v-squat': [
+      'v squat a dischi',
+      'squat a v macchina',
+      'v squat hammer',
+    ],
     'plate-loaded-incline-chest-press': [
       'chest press inclinata a dischi',
       'press inclinato macchina a dischi',

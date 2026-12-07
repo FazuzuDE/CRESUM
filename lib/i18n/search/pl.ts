@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'plate-loaded-v-squat': [
+      'przysiad v na maszynie',
+      'v squat z talerzami',
+      'v squat hammer',
+    ],
     'plate-loaded-incline-chest-press': [
       'wyciskanie skos maszyna na talerze',
       'wyciskanie skośne na hammerze',

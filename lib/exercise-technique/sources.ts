@@ -72,6 +72,12 @@ export const techniqueSources = {
     url: 'https://www.lifefitness.com/en-us/catalog/strength-training/plate-loaded/plate-loaded-iso-lateral-incline-press',
     checkedOn: '2026-12-07',
   },
+  'hammer-strength-v-squat': {
+    publisher: 'Hammer Strength',
+    title: 'Plate-Loaded V-Squat',
+    url: 'https://www.lifefitness.com/en-gb/catalog/strength-training/plate-loaded/plate-loaded-v-squat',
+    checkedOn: '2026-12-07',
+  },
   'ace-bodyweight-squat': {
     publisher: 'American Council on Exercise',
     title: 'Bodyweight Squat',

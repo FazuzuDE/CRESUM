@@ -11,6 +11,7 @@ export default {
   'catalog.exercise.plate-loaded-kneeling-leg-curl': '掛片器械跪姿腿彎舉',
   'catalog.exercise.kneeling-ab-wheel-rollout': '跪姿健腹輪前滾',
   'catalog.exercise.plate-loaded-incline-chest-press': '掛片式上斜推胸',
+  'catalog.exercise.plate-loaded-v-squat': '掛片式 V 型深蹲',
   'catalog.exercise.single-leg-dumbbell-rdl': '啞鈴單腿羅馬尼亞硬舉',
   'catalog.exercise.bodyweight-glute-bridge': '自重臀橋',
   'catalog.exercise.bodyweight-squat': '徒手深蹲',

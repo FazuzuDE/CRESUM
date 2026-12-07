@@ -114,6 +114,15 @@ export default {
     'Hold håndleddene i linje med underarmene og albuene litt inn.',
   'guide.plate-loaded-incline-chest-press.mistakes.0':
     'Ikke løft hoftene fra setet eller slipp armene på apparatet ned.',
+  'guide.plate-loaded-v-squat.scope': 'V-knebøy i skivebelastet apparat',
+  'guide.plate-loaded-v-squat.setup.0':
+    'Sett begge føttene stødig på den faste plattformen, med skuldrene under putene.',
+  'guide.plate-loaded-v-squat.movement.0':
+    'Løsne låsen, bøy i hofter og knær for å senke deg, og press opp med begge føtter.',
+  'guide.plate-loaded-v-squat.checks.0':
+    'Hold føttene flatt og før knærne i tærnes retning.',
+  'guide.plate-loaded-v-squat.mistakes.0':
+    'Ikke sprett i bunnen. Lås armen før du går ut av apparatet.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Ettbeins rumensk markløft med manualer',
   'guide.single-leg-dumbbell-rdl.setup.0':

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'plate-loaded-v-squat': [
+      'máy v squat lắp đĩa',
+      'squat chữ v máy bánh tạ',
+      'v squat hammer',
+    ],
     'plate-loaded-incline-chest-press': [
       'đẩy ngực trên máy lắp đĩa',
       'máy đẩy ngực dốc lắp bánh tạ',

@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'plate-loaded-v-squat': [
+      'V-Squat',
+      'V-Kniebeuge an der Maschine',
+      'V-Squat mit Scheiben',
+      'V Squat Hammer Strength',
+    ],
     'plate-loaded-incline-chest-press': [
       'Schrägbrustpresse mit Scheiben',
       'Schrägbankdrücken Hebelmaschine',

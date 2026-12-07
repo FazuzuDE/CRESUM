@@ -20,6 +20,8 @@ export default {
     'Rollout Roda Perut dengan Bertumpu pada Lutut',
   'catalog.exercise.plate-loaded-incline-chest-press':
     'Tekan Dada Miring dengan Mesin Beban Piringan',
+  'catalog.exercise.plate-loaded-v-squat':
+    'V Squat dengan Mesin Beban Piringan',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Deadlift Rumania satu kaki dengan dumbel',
   'catalog.exercise.bodyweight-glute-bridge': 'Glute Bridge dengan Berat Badan',

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'plate-loaded-v-squat': [
+      'v squat mesin piringan',
+      'v squat dengan pelat',
+      'hammer v squat',
+    ],
     'plate-loaded-incline-chest-press': [
       'incline chest press beban piringan',
       'tekan dada miring mesin piringan',

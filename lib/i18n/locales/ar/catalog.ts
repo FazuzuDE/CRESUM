@@ -19,6 +19,7 @@ export default {
   'catalog.exercise.kneeling-ab-wheel-rollout': 'دحرجة عجلة البطن على الركبتين',
   'catalog.exercise.plate-loaded-incline-chest-press':
     'ضغط الصدر المائل بجهاز الأقراص',
+  'catalog.exercise.plate-loaded-v-squat': 'قرفصاء على جهاز V بالأقراص',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'الرفعة الميتة الرومانية بساق واحدة بالدمبل',
   'catalog.exercise.bodyweight-glute-bridge': 'جسر الألوية بوزن الجسم',

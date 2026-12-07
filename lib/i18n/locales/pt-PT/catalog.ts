@@ -22,6 +22,8 @@ export default {
     'Rolamento de joelhos com roda abdominal',
   'catalog.exercise.plate-loaded-incline-chest-press':
     'Press inclinado de peito na máquina de discos',
+  'catalog.exercise.plate-loaded-v-squat':
+    'Agachamento em V na máquina de discos',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Peso morto romeno unilateral com halteres',
   'catalog.exercise.bodyweight-glute-bridge':

@@ -116,6 +116,15 @@ export default {
     'Trzymaj nadgarstki w linii z przedramionami, a łokcie lekko do wewnątrz.',
   'guide.plate-loaded-incline-chest-press.mistakes.0':
     'Nie odrywaj bioder od siedziska ani nie puszczaj dźwigni w dół.',
+  'guide.plate-loaded-v-squat.scope': 'Przysiad V na maszynie na talerze',
+  'guide.plate-loaded-v-squat.setup.0':
+    'Ustaw stopy na nieruchomej platformie i wsuń barki pod poduszki.',
+  'guide.plate-loaded-v-squat.movement.0':
+    'Odblokuj dźwignię, zegnij biodra i kolana, a następnie wstań, naciskając obiema stopami.',
+  'guide.plate-loaded-v-squat.checks.0':
+    'Trzymaj całe stopy na platformie, a kolana prowadź zgodnie z kierunkiem palców.',
+  'guide.plate-loaded-v-squat.mistakes.0':
+    'Nie odbijaj na dole. Zablokuj dźwignię przed wyjściem.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Martwy ciąg rumuński na jednej nodze z hantlami',
   'guide.single-leg-dumbbell-rdl.setup.0':

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'plate-loaded-v-squat': [
+      'plakalı v squat',
+      'v squat makinesi',
+      'hammer v squat',
+    ],
     'plate-loaded-incline-chest-press': [
       'plakalı eğimli göğüs presi',
       'plaka yüklemeli incline press',

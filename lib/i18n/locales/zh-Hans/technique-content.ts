@@ -103,6 +103,13 @@ export default {
     '保持手腕与前臂成一直线，肘部略向内收。',
   'guide.plate-loaded-incline-chest-press.mistakes.0':
     '不要让臀部离开座椅，也不要让杠杆直接落下。',
+  'guide.plate-loaded-v-squat.scope': '挂片式 V 型深蹲',
+  'guide.plate-loaded-v-squat.setup.0': '双脚踩稳固定踏板，双肩置于肩垫下。',
+  'guide.plate-loaded-v-squat.movement.0':
+    '解除杠杆锁止，屈髋屈膝下蹲，再用双脚蹬起。',
+  'guide.plate-loaded-v-squat.checks.0': '全脚掌贴住踏板，膝盖与脚尖方向一致。',
+  'guide.plate-loaded-v-squat.mistakes.0':
+    '底部不要借反弹。离开前重新锁住杠杆。',
   'guide.single-leg-dumbbell-rdl.scope': '哑铃单腿罗马尼亚硬拉',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '双手各握一只哑铃，单脚站立，支撑腿膝盖微屈。',

@@ -114,6 +114,15 @@ export default {
     'أبق الرسغين على استقامة مع الساعدين والمرفقين إلى الداخل قليلًا.',
   'guide.plate-loaded-incline-chest-press.mistakes.0':
     'لا ترفع وركيك عن المقعد ولا تدع الذراعين يهبطان دون تحكم.',
+  'guide.plate-loaded-v-squat.scope': 'قرفصاء على جهاز V بالأقراص',
+  'guide.plate-loaded-v-squat.setup.0':
+    'ثبّت القدمين على المنصة الثابتة وضع الكتفين أسفل الوسادات.',
+  'guide.plate-loaded-v-squat.movement.0':
+    'حرّر الذراع واثن الوركين والركبتين للنزول، ثم ادفع بالقدمين للنهوض.',
+  'guide.plate-loaded-v-squat.checks.0':
+    'أبق القدمين مسطحتين ووجّه الركبتين مع أصابع القدم.',
+  'guide.plate-loaded-v-squat.mistakes.0':
+    'لا ترتد في الأسفل. ثبّت الذراع قبل الخروج.',
   'guide.single-leg-dumbbell-rdl.scope':
     'الرفعة الميتة الرومانية بساق واحدة بالدمبل',
   'guide.single-leg-dumbbell-rdl.setup.0':
