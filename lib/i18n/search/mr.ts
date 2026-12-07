@@ -3,6 +3,7 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'sissy-squat-machine': ['सिसी स्क्वॅट मशीन', 'सिसी स्क्वॅट बेंच', 'मशीन सिसी स्क्वॅट'],
     'plate-loaded-v-squat': [
       'प्लेट लोडेड व्ही स्क्वॅट',
       'व्ही स्क्वॅट मशीन',

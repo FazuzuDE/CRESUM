@@ -123,6 +123,15 @@ export default {
     'تلوے پلیٹ فارم پر رکھیں اور گھٹنوں کو پیروں کی انگلیوں کی سمت چلائیں۔',
   'guide.plate-loaded-v-squat.mistakes.0':
     'نیچے اچھال نہ لیں۔ باہر نکلنے سے پہلے لیور دوبارہ لاک کریں۔',
+  'guide.sissy-squat-machine.scope': 'مشین پر سیسی اسکواٹ',
+  'guide.sissy-squat-machine.setup.0':
+    'پنڈلیاں پچھلے پیڈ سے لگائیں اور پاؤں اگلے رولر کے نیچے رکھیں۔',
+  'guide.sissy-squat-machine.movement.0':
+    'بازو سینے پر باندھیں، گھٹنے موڑ کر آہستہ نیچے جائیں اور واپس کھڑے ہوں۔',
+  'guide.sissy-squat-machine.checks.0':
+    'دونوں پاؤں کو سہارا دیں اور پنڈلیوں کو پیڈ سے لگائے رکھیں۔',
+  'guide.sissy-squat-machine.mistakes.0':
+    'نیچے اچھال نہ لیں اور گھٹنوں کو اندر نہ جانے دیں۔',
   'guide.single-leg-dumbbell-rdl.scope': 'ایک ٹانگ پر ڈمبل رومانی ڈیڈ لفٹ',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'ہر ہاتھ میں ایک ڈمبل لیں۔ ایک پاؤں پر کھڑے ہوں اور سہارا دینے والا گھٹنا ذرا موڑیں۔',

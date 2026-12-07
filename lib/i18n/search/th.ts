@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'sissy-squat-machine': ['เครื่องซิสซี่สควอต', 'ม้านั่งซิสซี่สควอต', 'ซิสซีสควอตเครื่อง'],
     'plate-loaded-v-squat': [
       'วีสควอตเครื่องใส่แผ่น',
       'เครื่องสควอตตัววี',

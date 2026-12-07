@@ -185,6 +185,17 @@ export default flattenTechniqueText({
       'Ne rebondissez pas en bas. Reverrouillez le levier avant de sortir.',
     ],
   },
+  'sissy-squat-machine': {
+    scope: 'Sissy squat à la machine',
+    setup: [
+      'Placez les mollets contre le coussin arrière et calez les pieds sous le rouleau avant.',
+    ],
+    movement: [
+      'Croisez les bras, pliez les genoux pour descendre avec contrôle, puis redressez-vous.',
+    ],
+    checks: ['Gardez les pieds en appui et les mollets contre le coussin.'],
+    mistakes: ['Ne rebondissez pas en bas et évitez de rentrer les genoux.'],
+  },
   'single-leg-dumbbell-rdl': {
     scope: 'Soulevé de terre roumain sur une jambe avec haltères',
     setup: [

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'sissy-squat-machine': [
+      '시시 스쿼트 머신',
+      '시시 스쿼트 벤치',
+      '씨씨 스쿼트 머신',
+    ],
     'plate-loaded-v-squat': [
       '브이 스쿼트 머신',
       '원판 브이 스쿼트',

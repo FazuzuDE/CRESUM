@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'sissy-squat-machine': [
+      'جهاز سيسي سكوات',
+      'بنش سيسي سكوات',
+      'سكوات سيسي بالجهاز',
+    ],
     'plate-loaded-v-squat': [
       'سكوات في بالأقراص',
       'جهاز سكوات حرف في',

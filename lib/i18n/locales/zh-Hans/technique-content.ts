@@ -110,6 +110,12 @@ export default {
   'guide.plate-loaded-v-squat.checks.0': '全脚掌贴住踏板，膝盖与脚尖方向一致。',
   'guide.plate-loaded-v-squat.mistakes.0':
     '底部不要借反弹。离开前重新锁住杠杆。',
+  'guide.sissy-squat-machine.scope': '器械西西深蹲',
+  'guide.sissy-squat-machine.setup.0': '小腿贴住后垫，双脚固定在前滚轴下。',
+  'guide.sissy-squat-machine.movement.0':
+    '双臂交叉，屈膝缓慢下蹲，再站回原位。',
+  'guide.sissy-squat-machine.checks.0': '双脚保持支撑，小腿不离开后垫。',
+  'guide.sissy-squat-machine.mistakes.0': '底部不借反弹，不让膝盖向内扣。',
   'guide.single-leg-dumbbell-rdl.scope': '哑铃单腿罗马尼亚硬拉',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '双手各握一只哑铃，单脚站立，支撑腿膝盖微屈。',

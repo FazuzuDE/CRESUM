@@ -123,6 +123,15 @@ export default {
     'Håll fötterna platt och låt knäna följa tårnas riktning.',
   'guide.plate-loaded-v-squat.mistakes.0':
     'Studsa inte i botten. Lås hävarmen innan du kliver ur maskinen.',
+  'guide.sissy-squat-machine.scope': 'Sissy squat i maskin',
+  'guide.sissy-squat-machine.setup.0':
+    'Sätt vaderna mot den bakre dynan och fötterna under den främre rullen.',
+  'guide.sissy-squat-machine.movement.0':
+    'Korsa armarna, böj knäna för att sjunka ned kontrollerat och res dig igen.',
+  'guide.sissy-squat-machine.checks.0':
+    'Håll båda fötterna stödda och vaderna mot dynan.',
+  'guide.sissy-squat-machine.mistakes.0':
+    'Studsa inte i botten och låt inte knäna falla inåt.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumänska marklyft på ett ben med hantlar',
   'guide.single-leg-dumbbell-rdl.setup.0':

@@ -20,6 +20,7 @@ export default {
   'catalog.exercise.plate-loaded-incline-chest-press':
     'プレート式インクラインチェストプレス',
   'catalog.exercise.plate-loaded-v-squat': 'プレート式Vスクワット',
+  'catalog.exercise.sissy-squat-machine': 'マシン・シシースクワット',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'ダンベル・片脚ルーマニアンデッドリフト',
   'catalog.exercise.bodyweight-glute-bridge': '自重グルートブリッジ',

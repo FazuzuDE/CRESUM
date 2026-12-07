@@ -7058,5 +7058,77 @@
     "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'hammer-strength-v-squat'/ObjectLiteralExpression",
     "kind": "internal",
     "reason": "Stable plate-loaded v squat technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 609,
+    "text": "Sissy Squat Machine",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1779,
+    "text": "Sissy Squat Machine",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'sissy-squat-machine'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1781,
+    "text": "Set your calves against the rear pad and secure your feet under the front roller.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'sissy-squat-machine'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1784,
+    "text": "Cross your arms, bend your knees to lower under control, then stand back up.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'sissy-squat-machine'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1787,
+    "text": "Keep both feet supported and your lower legs in contact with the pad.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'sissy-squat-machine'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1790,
+    "text": "Avoid bouncing at the bottom or letting your knees collapse inward.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'sissy-squat-machine'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1792,
+    "text": "legend-fitness-sissy-squat",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'sissy-squat-machine'",
+    "kind": "internal",
+    "reason": "Stable sissy squat machine technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 82,
+    "text": "Legend Fitness",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'legend-fitness-sissy-squat'/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Stable sissy squat machine technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 83,
+    "text": "Sissy Squat Machine",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'legend-fitness-sissy-squat'/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Stable sissy squat machine technique reference or approved artwork binding."
   }
 ]

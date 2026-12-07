@@ -20,6 +20,7 @@ export default {
     'Lutande bröstpress i viktskivebelastad maskin',
   'catalog.exercise.plate-loaded-v-squat':
     'V-knäböj i viktskivebelastad maskin',
+  'catalog.exercise.sissy-squat-machine': 'Sissy squat i maskin',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Rumänska marklyft på ett ben med hantlar',
   'catalog.exercise.bodyweight-glute-bridge': 'Höftlyft med kroppsvikt',

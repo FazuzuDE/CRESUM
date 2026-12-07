@@ -3,6 +3,7 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'sissy-squat-machine': ['西西深蹲机', '西斯深蹲架', '固定脚西西蹲'],
     'plate-loaded-v-squat': ['v型深蹲机', '挂片v蹲', '悍马v深蹲'],
     'plate-loaded-incline-chest-press': [
       '挂片上斜推胸',

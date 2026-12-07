@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'sissy-squat-machine': [
+      'máquina sissy squat',
+      'agachamento sissy no banco',
+      'banco para sissy squat',
+    ],
     'plate-loaded-v-squat': [
       'agachamento v com discos',
       'agachamento em v na máquina',

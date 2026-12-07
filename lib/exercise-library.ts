@@ -605,6 +605,15 @@ export const exerciseLibrary = [
     movementPattern: 'squat',
   }),
   exercise({
+    id: 'sissy-squat-machine',
+    name: 'Sissy Squat Machine',
+    measurement: 'repetitions',
+    primaryMuscles: ['quadriceps'],
+    secondaryMuscles: [],
+    equipment: ['machine', 'bodyweight'],
+    movementPattern: 'squat',
+  }),
+  exercise({
     id: 'machine-hack-squat',
     name: '45° Hack Squat (Machine)',
     imageKey: 'machine-hack-squat',

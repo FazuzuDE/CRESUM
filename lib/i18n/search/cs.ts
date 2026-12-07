@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'sissy-squat-machine': [
+      'sissy dřepy na stroji',
+      'sissy squat stroj',
+      'sissy dřep na lavici',
+    ],
     'plate-loaded-v-squat': [
       'v dřep na stroji',
       'v squat s kotouči',

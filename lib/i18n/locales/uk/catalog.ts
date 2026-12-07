@@ -25,6 +25,7 @@ export default {
     'Жим від грудей у похилому важільному тренажері',
   'catalog.exercise.plate-loaded-v-squat':
     'Присідання у важільному V-тренажері',
+  'catalog.exercise.sissy-squat-machine': 'Сісі-присідання в тренажері',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Румунська тяга на одній нозі з гантелями',
   'catalog.exercise.bodyweight-glute-bridge': 'Сідничний місток без ваги',

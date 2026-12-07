@@ -122,6 +122,15 @@ export default {
     'Hold fødderne fladt, og lad knæene følge tæernes retning.',
   'guide.plate-loaded-v-squat.mistakes.0':
     'Undgå at hoppe i bunden. Lås armen, før du træder ud.',
+  'guide.sissy-squat-machine.scope': 'Sissy squat i maskine',
+  'guide.sissy-squat-machine.setup.0':
+    'Placer læggene mod den bageste pude og fødderne under den forreste rulle.',
+  'guide.sissy-squat-machine.movement.0':
+    'Kryds armene, bøj knæene for at sænke dig roligt, og rejs dig igen.',
+  'guide.sissy-squat-machine.checks.0':
+    'Hold begge fødder støttet og læggene mod puden.',
+  'guide.sissy-squat-machine.mistakes.0':
+    'Undgå at hoppe i bunden og at lade knæene falde indad.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumænsk dødløft på ét ben med håndvægte',
   'guide.single-leg-dumbbell-rdl.setup.0':

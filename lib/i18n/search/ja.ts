@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'sissy-squat-machine': [
+      'シシースクワットマシン',
+      'シシースクワット台',
+      'シシースクワット ベンチ',
+    ],
     'plate-loaded-v-squat': [
       'Vスクワットマシン',
       'プレートロード式Vスクワット',

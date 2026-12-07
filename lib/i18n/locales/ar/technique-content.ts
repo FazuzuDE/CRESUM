@@ -123,6 +123,15 @@ export default {
     'أبق القدمين مسطحتين ووجّه الركبتين مع أصابع القدم.',
   'guide.plate-loaded-v-squat.mistakes.0':
     'لا ترتد في الأسفل. ثبّت الذراع قبل الخروج.',
+  'guide.sissy-squat-machine.scope': 'قرفصاء سيسي على الجهاز',
+  'guide.sissy-squat-machine.setup.0':
+    'أسند ربلة الساق إلى الوسادة الخلفية وثبت القدمين تحت الأسطوانة الأمامية.',
+  'guide.sissy-squat-machine.movement.0':
+    'اعقد ذراعيك واثن ركبتيك للنزول بتحكم ثم عد للوقوف.',
+  'guide.sissy-squat-machine.checks.0':
+    'أبق القدمين على القاعدة والساقين ملامستين للوسادة.',
+  'guide.sissy-squat-machine.mistakes.0':
+    'لا ترتد في الأسفل ولا تدع الركبتين تتجهان للداخل.',
   'guide.single-leg-dumbbell-rdl.scope':
     'الرفعة الميتة الرومانية بساق واحدة بالدمبل',
   'guide.single-leg-dumbbell-rdl.setup.0':

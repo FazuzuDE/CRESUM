@@ -19,6 +19,7 @@ export default {
   'catalog.exercise.plate-loaded-incline-chest-press':
     'ดันอกเฉียงขึ้นด้วยเครื่องใส่แผ่นน้ำหนัก',
   'catalog.exercise.plate-loaded-v-squat': 'สควอตตัววีด้วยเครื่องใส่แผ่นน้ำหนัก',
+  'catalog.exercise.sissy-squat-machine': 'ซิสซี่สควอตด้วยเครื่อง',
   'catalog.exercise.single-leg-dumbbell-rdl': 'โรมาเนียนเดดลิฟต์ขาเดียวด้วยดัมเบล',
   'catalog.exercise.bodyweight-glute-bridge': 'กลูตบริดจ์ด้วยน้ำหนักตัว',
   'catalog.exercise.bodyweight-squat': 'สควอตด้วยน้ำหนักตัว',

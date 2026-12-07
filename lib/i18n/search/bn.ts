@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'sissy-squat-machine': [
+      'সিসি স্কোয়াট মেশিন',
+      'সিসি স্কোয়াট বেঞ্চ',
+      'মেশিন সিসি স্কোয়াট',
+    ],
     'plate-loaded-v-squat': [
       'প্লেট লোডেড ভি স্কোয়াট',
       'ভি স্কোয়াট মেশিন',

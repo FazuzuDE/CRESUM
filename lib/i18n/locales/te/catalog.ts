@@ -18,6 +18,7 @@ export default {
   'catalog.exercise.plate-loaded-incline-chest-press':
     'ప్లేట్లు అమర్చే మెషిన్‌లో ఇంక్లైన్ ఛాతీ ప్రెస్',
   'catalog.exercise.plate-loaded-v-squat': 'ప్లేట్లు అమర్చే మెషిన్‌లో వీ స్క్వాట్',
+  'catalog.exercise.sissy-squat-machine': 'మెషిన్‌లో సిస్సీ స్క్వాట్',
   'catalog.exercise.single-leg-dumbbell-rdl': 'డంబెల్స్‌తో ఒక కాలిపై రొమేనియన్ డెడ్‌లిఫ్ట్',
   'catalog.exercise.bodyweight-glute-bridge': 'శరీర బరువుతో గ్లూట్ బ్రిడ్జ్',
   'catalog.exercise.bodyweight-squat': 'శరీర బరువుతో స్క్వాట్',

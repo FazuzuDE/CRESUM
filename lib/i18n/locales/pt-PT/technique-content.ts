@@ -127,6 +127,15 @@ export default {
     'Mantém os pés assentes e os joelhos na direção dos dedos.',
   'guide.plate-loaded-v-squat.mistakes.0':
     'Não ressaltes na parte baixa. Bloqueia a alavanca antes de sair.',
+  'guide.sissy-squat-machine.scope': 'Agachamento sissy na máquina',
+  'guide.sissy-squat-machine.setup.0':
+    'Encosta os gémeos à almofada traseira e fixa os pés por baixo do rolo dianteiro.',
+  'guide.sissy-squat-machine.movement.0':
+    'Cruza os braços, flete os joelhos para descer com controlo e volta à posição de pé.',
+  'guide.sissy-squat-machine.checks.0':
+    'Mantém ambos os pés apoiados e as pernas em contacto com a almofada.',
+  'guide.sissy-squat-machine.mistakes.0':
+    'Não ressaltes na parte baixa nem deixes os joelhos ceder para dentro.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Peso morto romeno unilateral com halteres',
   'guide.single-leg-dumbbell-rdl.setup.0':

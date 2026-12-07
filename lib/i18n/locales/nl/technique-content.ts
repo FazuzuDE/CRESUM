@@ -125,6 +125,15 @@ export default {
     'Houd je voeten plat en laat de knieën de tenen volgen.',
   'guide.plate-loaded-v-squat.mistakes.0':
     'Veer onderin niet op. Vergrendel de hefboom voordat je uitstapt.',
+  'guide.sissy-squat-machine.scope': 'Sissy squat op een toestel',
+  'guide.sissy-squat-machine.setup.0':
+    'Zet je kuiten tegen het achterkussen en je voeten onder de voorste rol.',
+  'guide.sissy-squat-machine.movement.0':
+    'Kruis je armen, buig je knieën om beheerst te zakken en kom weer overeind.',
+  'guide.sissy-squat-machine.checks.0':
+    'Houd beide voeten gesteund en je onderbenen tegen het kussen.',
+  'guide.sissy-squat-machine.mistakes.0':
+    'Veer onderin niet op en laat je knieën niet naar binnen vallen.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Eenbenige Roemeense deadlift met dumbbells',
   'guide.single-leg-dumbbell-rdl.setup.0':

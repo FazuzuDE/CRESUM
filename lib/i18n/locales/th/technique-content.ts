@@ -117,6 +117,13 @@ export default {
   'guide.plate-loaded-v-squat.checks.0':
     'ให้ฝ่าเท้าแนบแท่นและเข่าเคลื่อนไปตามแนวปลายเท้า',
   'guide.plate-loaded-v-squat.mistakes.0': 'อย่าเด้งจากจุดต่ำสุด ล็อกคันโยกก่อนก้าวออก',
+  'guide.sissy-squat-machine.scope': 'ซิสซี่สควอตด้วยเครื่อง',
+  'guide.sissy-squat-machine.setup.0':
+    'ให้น่องแนบเบาะด้านหลังและสอดเท้าใต้ลูกกลิ้งด้านหน้า',
+  'guide.sissy-squat-machine.movement.0':
+    'กอดอก งอเข่าเพื่อลดตัวอย่างควบคุม แล้วลุกกลับ',
+  'guide.sissy-squat-machine.checks.0': 'ให้เท้าทั้งสองอยู่บนแท่นและน่องยังแนบเบาะ',
+  'guide.sissy-squat-machine.mistakes.0': 'อย่าเด้งจากจุดต่ำสุดหรือปล่อยให้เข่าหุบเข้า',
   'guide.single-leg-dumbbell-rdl.scope': 'โรมาเนียนเดดลิฟต์ขาเดียวด้วยดัมเบล',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'ถือดัมเบลข้างละหนึ่งอัน ยืนขาเดียวและงอเข่าข้างที่รับน้ำหนักเล็กน้อย',

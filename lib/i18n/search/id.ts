@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'sissy-squat-machine': [
+      'sissy squat mesin',
+      'bangku sissy squat',
+      'alat sissy squat',
+    ],
     'plate-loaded-v-squat': [
       'v squat mesin piringan',
       'v squat dengan pelat',

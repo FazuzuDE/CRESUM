@@ -124,6 +124,15 @@ export default {
     'Ayak tabanlarını platformda tutun ve dizleri ayak parmakları yönünde ilerletin.',
   'guide.plate-loaded-v-squat.mistakes.0':
     'Dipte sekmeyin. Çıkmadan önce kolu yeniden kilitleyin.',
+  'guide.sissy-squat-machine.scope': 'Makinede Sissy Squat',
+  'guide.sissy-squat-machine.setup.0':
+    'Baldırlarınızı arka pede dayayın ve ayaklarınızı ön silindirin altına yerleştirin.',
+  'guide.sissy-squat-machine.movement.0':
+    'Kollarınızı çaprazlayın, dizleri bükerek kontrollü alçalın ve tekrar ayağa kalkın.',
+  'guide.sissy-squat-machine.checks.0':
+    'İki ayağınızı destek üzerinde, baldırları pedle temas halinde tutun.',
+  'guide.sissy-squat-machine.mistakes.0':
+    'Dipte sekmeyin ve dizlerin içe kapanmasına izin vermeyin.',
   'guide.single-leg-dumbbell-rdl.scope': 'Dambıllarla tek bacak Romen deadlift',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'Her eline bir dambıl al. Bir ayağın üzerinde, destek dizin hafif bükülü dur.',

@@ -19,6 +19,7 @@ export default {
   'catalog.exercise.plate-loaded-incline-chest-press':
     'প্লেট লাগানো মেশিনে ইনক্লাইন চেস্ট প্রেস',
   'catalog.exercise.plate-loaded-v-squat': 'প্লেট লাগানো মেশিনে ভি স্কোয়াট',
+  'catalog.exercise.sissy-squat-machine': 'মেশিনে সিসি স্কোয়াট',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'ডাম্বেল দিয়ে এক পায়ে রোমানিয়ান ডেডলিফট',
   'catalog.exercise.bodyweight-glute-bridge': 'নিজের ওজনের গ্লুট ব্রিজ',

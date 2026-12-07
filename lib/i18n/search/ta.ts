@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'sissy-squat-machine': [
+      'சிசி ஸ்குவாட் இயந்திரம்',
+      'சிசி ஸ்குவாட் பெஞ்ச்',
+      'மெஷின் சிசி ஸ்குவாட்',
+    ],
     'plate-loaded-v-squat': [
       'பிளேட் லோடட் வி ஸ்குவாட்',
       'வி ஸ்குவாட் இயந்திரம்',

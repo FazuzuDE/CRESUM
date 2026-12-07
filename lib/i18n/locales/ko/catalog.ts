@@ -19,6 +19,7 @@ export default {
   'catalog.exercise.plate-loaded-incline-chest-press':
     '플레이트 로드 인클라인 체스트 프레스',
   'catalog.exercise.plate-loaded-v-squat': '플레이트 로드 V 스쿼트',
+  'catalog.exercise.sissy-squat-machine': '머신 시시 스쿼트',
   'catalog.exercise.single-leg-dumbbell-rdl':
     '덤벨 싱글 레그 루마니안 데드리프트',
   'catalog.exercise.bodyweight-glute-bridge': '맨몸 글루트 브리지',

@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'sissy-squat-machine': ['సిస్సీ స్క్వాట్ మెషిన్', 'సిస్సీ స్క్వాట్ బెంచ్', 'సిస్సీ స్క్వాట్ యంత్రం'],
     'plate-loaded-v-squat': ['ప్లేట్ లోడెడ్ వీ స్క్వాట్', 'వీ స్క్వాట్ మెషిన్', 'హామర్ వీ స్క్వాట్'],
     'plate-loaded-incline-chest-press': [
       'ప్లేట్ లోడెడ్ ఇంక్లైన్ ప్రెస్',

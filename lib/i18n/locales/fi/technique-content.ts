@@ -124,6 +124,15 @@ export default {
     'Pidä koko jalkapohja alustalla ja polvet varpaiden suuntaisesti.',
   'guide.plate-loaded-v-squat.mistakes.0':
     'Älä pompauta ala-asennossa. Lukitse vipu ennen kuin astut pois.',
+  'guide.sissy-squat-machine.scope': 'Sissykyykky laitteessa',
+  'guide.sissy-squat-machine.setup.0':
+    'Tue pohkeet takapehmusteeseen ja aseta jalat eturullan alle.',
+  'guide.sissy-squat-machine.movement.0':
+    'Risti kädet, laskeudu rauhassa polvia koukistamalla ja nouse takaisin seisomaan.',
+  'guide.sissy-squat-machine.checks.0':
+    'Pidä molemmat jalat alustalla ja pohkeet pehmustetta vasten.',
+  'guide.sissy-squat-machine.mistakes.0':
+    'Älä pompauta ala-asennossa tai anna polvien painua sisään.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Yhden jalan romanialainen maastaveto käsipainoilla',
   'guide.single-leg-dumbbell-rdl.setup.0':

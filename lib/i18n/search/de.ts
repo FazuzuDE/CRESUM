@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'sissy-squat-machine': [
+      'Sissy Squat Gerät',
+      'Sissy Kniebeuge Gerät',
+      'Sissy Squat Bank',
+    ],
     'plate-loaded-v-squat': [
       'V-Squat',
       'V-Kniebeuge an der Maschine',

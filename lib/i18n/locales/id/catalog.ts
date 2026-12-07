@@ -22,6 +22,7 @@ export default {
     'Tekan Dada Miring dengan Mesin Beban Piringan',
   'catalog.exercise.plate-loaded-v-squat':
     'V Squat dengan Mesin Beban Piringan',
+  'catalog.exercise.sissy-squat-machine': 'Sissy Squat dengan Mesin',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Deadlift Rumania satu kaki dengan dumbel',
   'catalog.exercise.bodyweight-glute-bridge': 'Glute Bridge dengan Berat Badan',

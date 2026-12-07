@@ -120,6 +120,15 @@ export default {
     'पैरों के तलवे प्लेटफॉर्म पर रखें और घुटनों को पंजों की दिशा में ले जाएँ।',
   'guide.plate-loaded-v-squat.mistakes.0':
     'नीचे से उछलें नहीं। बाहर निकलने से पहले लीवर लॉक करें।',
+  'guide.sissy-squat-machine.scope': 'मशीन पर सिसी स्क्वाट',
+  'guide.sissy-squat-machine.setup.0':
+    'पिंडलियाँ पिछले पैड से टिकाएँ और पैर आगे के रोलर के नीचे रखें।',
+  'guide.sissy-squat-machine.movement.0':
+    'बाँहें मोड़कर छाती पर रखें, घुटने मोड़कर धीरे नीचे जाएँ और वापस खड़े हों।',
+  'guide.sissy-squat-machine.checks.0':
+    'दोनों पैर टिके रखें और पिंडलियों को पैड से लगाए रखें।',
+  'guide.sissy-squat-machine.mistakes.0':
+    'नीचे से उछलें नहीं और घुटनों को अंदर न जाने दें।',
   'guide.single-leg-dumbbell-rdl.scope': 'डंबल से एक पैर पर रोमानियन डेडलिफ्ट',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'हर हाथ में एक डंबल लें। एक पैर पर खड़े हों और उसका घुटना थोड़ा मोड़ें।',

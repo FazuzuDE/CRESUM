@@ -125,6 +125,15 @@ export default {
     'Trzymaj całe stopy na platformie, a kolana prowadź zgodnie z kierunkiem palców.',
   'guide.plate-loaded-v-squat.mistakes.0':
     'Nie odbijaj na dole. Zablokuj dźwignię przed wyjściem.',
+  'guide.sissy-squat-machine.scope': 'Przysiad sissy na maszynie',
+  'guide.sissy-squat-machine.setup.0':
+    'Oprzyj łydki o tylną poduszkę i wsuń stopy pod przedni wałek.',
+  'guide.sissy-squat-machine.movement.0':
+    'Skrzyżuj ręce, ugnij kolana i opuść się z kontrolą, a następnie wstań.',
+  'guide.sissy-squat-machine.checks.0':
+    'Nie odrywaj stóp od podstawy ani łydek od poduszki.',
+  'guide.sissy-squat-machine.mistakes.0':
+    'Nie odbijaj na dole i nie pozwól kolanom schodzić się do środka.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Martwy ciąg rumuński na jednej nodze z hantlami',
   'guide.single-leg-dumbbell-rdl.setup.0':
