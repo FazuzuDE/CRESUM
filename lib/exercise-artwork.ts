@@ -257,6 +257,10 @@ const rollerReverseHyperextensionPair = {
   start: require('../assets/exercises/roller-reverse-hyperextension/start.webp'),
   finish: require('../assets/exercises/roller-reverse-hyperextension/finish.webp'),
 };
+const plateLoadedDeclineChestPressPair = {
+  start: require('../assets/exercises/plate-loaded-decline-chest-press/start.webp'),
+  finish: require('../assets/exercises/plate-loaded-decline-chest-press/finish.webp'),
+};
 const singleLegDumbbellRdlPair = {
   start: require('../assets/exercises/single-leg-dumbbell-rdl/start.webp'),
   finish: require('../assets/exercises/single-leg-dumbbell-rdl/finish.webp'),
@@ -751,6 +755,10 @@ const femalePairs: Readonly<
     start: require('../assets/exercises/roller-reverse-hyperextension/female/start.webp'),
     finish: require('../assets/exercises/roller-reverse-hyperextension/female/finish.webp'),
   },
+  'plate-loaded-decline-chest-press': {
+    start: require('../assets/exercises/plate-loaded-decline-chest-press/female/start.webp'),
+    finish: require('../assets/exercises/plate-loaded-decline-chest-press/female/finish.webp'),
+  },
   'single-leg-dumbbell-rdl': {
     start: require('../assets/exercises/single-leg-dumbbell-rdl/female/start.webp'),
     finish: require('../assets/exercises/single-leg-dumbbell-rdl/female/finish.webp'),
@@ -1066,6 +1074,8 @@ export function resolveExerciseArtwork(
     return pendulumSquatMachinePair[phase];
   if (variantId === 'roller-reverse-hyperextension')
     return rollerReverseHyperextensionPair[phase];
+  if (variantId === 'plate-loaded-decline-chest-press')
+    return plateLoadedDeclineChestPressPair[phase];
   if (variantId === 'single-leg-dumbbell-rdl')
     return singleLegDumbbellRdlPair[phase];
   if (variantId === 'dumbbell-romanian-deadlift')

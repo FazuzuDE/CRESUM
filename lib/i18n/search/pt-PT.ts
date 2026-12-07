@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-decline-chest-press': [
+      'press de peito declinado na máquina',
+      'supino declinado na máquina',
+      'press declinado com discos',
+    ],
     'roller-reverse-hyperextension': [
       'hiperextensão inversa',
       'reverse hyper com rolo',

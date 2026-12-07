@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-decline-chest-press': [
+      'alaviisto rintapunnerrus',
+      'alaviistopunnerrus laitteessa',
+      'decline chest press',
+    ],
     'roller-reverse-hyperextension': [
       'käänteinen selänojennus',
       'reverse hyper',

@@ -35,6 +35,16 @@ export default {
     'धड़ पैड पर रखें और लीवर को दोनों दिशाओं में नियंत्रित करें।',
   'guide.roller-reverse-hyperextension.mistakes.0':
     'झटका न दें और कमर ज़्यादा न मोड़ें।',
+  'guide.plate-loaded-decline-chest-press.scope':
+    'वेट प्लेट वाली मशीन पर डिक्लाइन चेस्ट प्रेस',
+  'guide.plate-loaded-decline-chest-press.setup.0':
+    'सीट ऐसी रखें कि हैंडल सीने के बीच से थोड़ा नीचे हों। पीठ टिकाएँ, पैर जमाएँ और दोनों हैंडल पकड़ें।',
+  'guide.plate-loaded-decline-chest-press.movement.0':
+    'दोनों हैंडल लीवर के रास्ते पर आगे धकेलें। प्लेटों को टकराए बिना धीरे वापस लाएँ।',
+  'guide.plate-loaded-decline-chest-press.checks.0':
+    'कलाइयाँ अग्रबाहु की सीध में और कंधे पैड पर रखें।',
+  'guide.plate-loaded-decline-chest-press.mistakes.0':
+    'कंधे न उचकाएँ और कूल्हों को सीट से न उठाएँ।',
   'guide.single-leg-dumbbell-rdl.scope': 'डंबल से एक पैर पर रोमानियन डेडलिफ्ट',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'हर हाथ में एक डंबल लें। एक पैर पर खड़े हों और उसका घुटना थोड़ा मोड़ें।',

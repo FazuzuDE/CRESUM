@@ -5,6 +5,8 @@ export default {
   'catalog.exercise.pendulum-squat-machine': 'Squat pendolare alla macchina',
   'catalog.exercise.roller-reverse-hyperextension':
     'Iperestensione inversa alla macchina con rullo',
+  'catalog.exercise.plate-loaded-decline-chest-press':
+    'Chest press declinata alla macchina a dischi',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Stacco rumeno su una gamba con manubri',
   'catalog.exercise.bodyweight-glute-bridge':

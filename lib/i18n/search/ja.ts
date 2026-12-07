@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'plate-loaded-decline-chest-press': [
+      'デクラインチェストプレスマシン',
+      'プレートロード式デクラインプレス',
+      'マシンデクラインプレス',
+    ],
     'roller-reverse-hyperextension': [
       'リバースハイパー',
       'リバースハイパーエクステンション',

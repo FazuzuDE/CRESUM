@@ -5,6 +5,8 @@ export default {
   'catalog.exercise.pendulum-squat-machine': 'Pendelknäböj i maskin',
   'catalog.exercise.roller-reverse-hyperextension':
     'Omvänd hyperextension i maskin med rulle',
+  'catalog.exercise.plate-loaded-decline-chest-press':
+    'Nedåtriktad bröstpress i viktplatteladdad maskin',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Rumänska marklyft på ett ben med hantlar',
   'catalog.exercise.bodyweight-glute-bridge': 'Höftlyft med kroppsvikt',

@@ -37,6 +37,16 @@ export default {
     'Jaga badan tetap pada bantalan dan kendalikan tuas pada kedua arah.',
   'guide.roller-reverse-hyperextension.mistakes.0':
     'Jangan mengayun atau melengkungkan punggung bawah.',
+  'guide.plate-loaded-decline-chest-press.scope':
+    'Decline Chest Press dengan Mesin Beban Piringan',
+  'guide.plate-loaded-decline-chest-press.setup.0':
+    'Atur kursi agar gagang mulai sedikit di bawah tengah dada. Sandarkan tubuh, pijakkan kedua kaki dan pegang kedua gagang.',
+  'guide.plate-loaded-decline-chest-press.movement.0':
+    'Dorong kedua gagang ke depan mengikuti jalur tuas. Kembalikan perlahan tanpa membenturkan piringan.',
+  'guide.plate-loaded-decline-chest-press.checks.0':
+    'Jaga pergelangan tangan sejajar dengan lengan bawah dan bahu menempel pada bantalan.',
+  'guide.plate-loaded-decline-chest-press.mistakes.0':
+    'Jangan angkat bahu atau pinggul dari kursi.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Deadlift Rumania satu kaki dengan dumbel',
   'guide.single-leg-dumbbell-rdl.setup.0':

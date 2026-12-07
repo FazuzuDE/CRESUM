@@ -56,6 +56,21 @@ export default flattenTechniqueText({
     ],
     mistakes: ['Ne prenez pas d’élan et ne cambrez pas les lombaires.'],
   },
+  'plate-loaded-decline-chest-press': {
+    scope: 'Développé décliné à la machine à disques',
+    setup: [
+      'Réglez le siège pour placer les poignées juste sous le milieu de la poitrine. Appuyez le dos, posez les pieds et prenez les deux poignées.',
+    ],
+    movement: [
+      'Poussez les poignées vers l’avant selon l’arc des leviers. Revenez lentement sans laisser les disques cogner.',
+    ],
+    checks: [
+      'Alignez les poignets avec les avant-bras et gardez les épaules contre le dossier.',
+    ],
+    mistakes: [
+      'Ne haussez pas les épaules et ne soulevez pas le bassin du siège.',
+    ],
+  },
   'single-leg-dumbbell-rdl': {
     scope: 'Soulevé de terre roumain sur une jambe avec haltères',
     setup: [

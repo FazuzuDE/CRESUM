@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-decline-chest-press': [
+      'டிக்லைன் செஸ்ட் பிரஸ் மெஷின்',
+      'பிளேட் லோடட் டிக்லைன் பிரஸ்',
+      'லோயர் செஸ்ட் பிரஸ்',
+    ],
     'roller-reverse-hyperextension': [
       'ரிவர்ஸ் ஹைப்பர்',
       'ரிவர்ஸ் ஹைப்பர் எக்ஸ்டென்ஷன்',

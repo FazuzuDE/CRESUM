@@ -37,6 +37,16 @@ export default {
     'Houd je romp op het kussen en beweeg de hefboom beheerst in beide richtingen.',
   'guide.roller-reverse-hyperextension.mistakes.0':
     'Zwaai niet en trek je onderrug niet hol.',
+  'guide.plate-loaded-decline-chest-press.scope':
+    'Neerwaartse borstdruk op een schijfbeladen machine',
+  'guide.plate-loaded-decline-chest-press.setup.0':
+    'Stel de zitting zo af dat de grepen net onder het midden van de borst beginnen. Leun tegen het kussen, zet je voeten neer en pak beide grepen.',
+  'guide.plate-loaded-decline-chest-press.movement.0':
+    'Duw beide grepen langs de hefboombaan naar voren. Ga langzaam terug zonder de schijven te laten kletteren.',
+  'guide.plate-loaded-decline-chest-press.checks.0':
+    'Houd de polsen in lijn met de onderarmen en de schouders tegen de leuning.',
+  'guide.plate-loaded-decline-chest-press.mistakes.0':
+    'Haal je schouders niet op en til je heupen niet van de zitting.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Eenbenige Roemeense deadlift met dumbbells',
   'guide.single-leg-dumbbell-rdl.setup.0':

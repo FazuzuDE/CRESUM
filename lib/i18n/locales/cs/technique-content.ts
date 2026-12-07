@@ -37,6 +37,16 @@ export default {
     'Trup držte na opěrce a kontrolujte páku v obou směrech.',
   'guide.roller-reverse-hyperextension.mistakes.0':
     'Nekmitejte a neprohýbejte bedra.',
+  'guide.plate-loaded-decline-chest-press.scope':
+    'Tlak na hrudník na negativně skloněném kotoučovém stroji',
+  'guide.plate-loaded-decline-chest-press.setup.0':
+    'Nastavte sedadlo tak, aby madla začínala těsně pod středem hrudníku. Opřete záda, položte chodidla na zem a uchopte obě madla.',
+  'guide.plate-loaded-decline-chest-press.movement.0':
+    'Tlačte obě madla vpřed po dráze pák. Pomalu se vraťte bez nárazu kotoučů.',
+  'guide.plate-loaded-decline-chest-press.checks.0':
+    'Zápěstí držte v linii předloktí a ramena u opěrky.',
+  'guide.plate-loaded-decline-chest-press.mistakes.0':
+    'Nezvedejte ramena ani pánev ze sedadla.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumunský mrtvý tah na jedné noze s jednoručkami',
   'guide.single-leg-dumbbell-rdl.setup.0':

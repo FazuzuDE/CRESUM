@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'plate-loaded-decline-chest-press': [
+      'đẩy ngực dưới máy',
+      'decline chest press máy',
+      'đẩy ngực dốc xuống máy tạ đĩa',
+    ],
     'roller-reverse-hyperextension': [
       'duỗi hông ngược',
       'reverse hyper máy',

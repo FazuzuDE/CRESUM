@@ -6,6 +6,8 @@ export default {
   'catalog.exercise.pendulum-squat-machine': 'Squat pendulaire à la machine',
   'catalog.exercise.roller-reverse-hyperextension':
     'Extension inversée des hanches à la machine à rouleau',
+  'catalog.exercise.plate-loaded-decline-chest-press':
+    'Développé décliné à la machine à disques',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Soulevé de terre roumain sur une jambe avec haltères',
   'catalog.exercise.bodyweight-glute-bridge': 'Pont fessier au poids du corps',

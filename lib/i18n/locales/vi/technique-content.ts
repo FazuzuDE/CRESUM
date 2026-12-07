@@ -37,6 +37,16 @@ export default {
     'Giữ thân trên đệm và kiểm soát cần máy theo cả hai chiều.',
   'guide.roller-reverse-hyperextension.mistakes.0':
     'Không vung chân hoặc ưỡn thắt lưng.',
+  'guide.plate-loaded-decline-chest-press.scope':
+    'Đẩy ngực dốc xuống trên máy tạ đĩa',
+  'guide.plate-loaded-decline-chest-press.setup.0':
+    'Chỉnh ghế để tay cầm bắt đầu ngay dưới giữa ngực. Tựa lưng, đặt chân vững và nắm cả hai tay cầm.',
+  'guide.plate-loaded-decline-chest-press.movement.0':
+    'Đẩy hai tay cầm ra trước theo quỹ đạo cần đẩy. Đưa về chậm, không để đĩa tạ va vào nhau.',
+  'guide.plate-loaded-decline-chest-press.checks.0':
+    'Giữ cổ tay thẳng với cẳng tay và vai tựa vào đệm.',
+  'guide.plate-loaded-decline-chest-press.mistakes.0':
+    'Không nhún vai hay nhấc hông khỏi ghế.',
   'guide.single-leg-dumbbell-rdl.scope': 'Deadlift Romania một chân với tạ đơn',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'Cầm một quả tạ mỗi tay. Đứng trên một chân, hơi gập gối chân trụ.',

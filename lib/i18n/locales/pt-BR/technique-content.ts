@@ -38,6 +38,16 @@ export default {
     'Mantenha o tronco apoiado e controle a alavanca nos dois sentidos.',
   'guide.roller-reverse-hyperextension.mistakes.0':
     'Não embale o movimento nem arqueie a lombar.',
+  'guide.plate-loaded-decline-chest-press.scope':
+    'Supino declinado na máquina com anilhas',
+  'guide.plate-loaded-decline-chest-press.setup.0':
+    'Ajuste o banco para deixar as alças pouco abaixo do meio do peito. Encoste as costas, apoie os pés e segure as duas alças.',
+  'guide.plate-loaded-decline-chest-press.movement.0':
+    'Empurre as alças para frente seguindo as alavancas. Volte devagar, sem deixar as anilhas baterem.',
+  'guide.plate-loaded-decline-chest-press.checks.0':
+    'Alinhe os punhos aos antebraços e mantenha os ombros no encosto.',
+  'guide.plate-loaded-decline-chest-press.mistakes.0':
+    'Não encolha os ombros nem tire o quadril do assento.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Levantamento terra romeno unilateral com halteres',
   'guide.single-leg-dumbbell-rdl.setup.0':

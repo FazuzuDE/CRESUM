@@ -37,6 +37,16 @@ export default {
     'دھڑ پیڈ پر رکھیں اور لیور کو دونوں طرف قابو سے چلائیں۔',
   'guide.roller-reverse-hyperextension.mistakes.0':
     'جھولا نہ دیں اور کمر کو ضرورت سے زیادہ نہ موڑیں۔',
+  'guide.plate-loaded-decline-chest-press.scope':
+    'وزنی پلیٹوں والی مشین پر ڈیکلائن چیسٹ پریس',
+  'guide.plate-loaded-decline-chest-press.setup.0':
+    'نشست کو ایڈجسٹ کریں تاکہ گرفتیں سینے کے وسط سے ذرا نیچے ہوں۔ پیٹھ ٹکائیں، پاؤں جمائیں اور دونوں گرفتیں پکڑیں۔',
+  'guide.plate-loaded-decline-chest-press.movement.0':
+    'دونوں گرفتیں لیور کی راہ پر آگے دھکیلیں۔ پلیٹوں کو ٹکرائے بغیر آہستہ واپس لائیں۔',
+  'guide.plate-loaded-decline-chest-press.checks.0':
+    'کلائیاں بازو کے نچلے حصے کی سیدھ میں اور کندھے پیڈ سے لگے رکھیں۔',
+  'guide.plate-loaded-decline-chest-press.mistakes.0':
+    'کندھے نہ اچکائیں اور کولہے نشست سے نہ اٹھائیں۔',
   'guide.single-leg-dumbbell-rdl.scope': 'ایک ٹانگ پر ڈمبل رومانی ڈیڈ لفٹ',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'ہر ہاتھ میں ایک ڈمبل لیں۔ ایک پاؤں پر کھڑے ہوں اور سہارا دینے والا گھٹنا ذرا موڑیں۔',

@@ -35,6 +35,16 @@ export default {
     'ให้ลำตัวแนบเบาะและควบคุมคานทั้งขึ้นและลง',
   'guide.roller-reverse-hyperextension.mistakes.0':
     'อย่าเหวี่ยงขาหรือแอ่นเอวเพื่อยกให้สูงขึ้น',
+  'guide.plate-loaded-decline-chest-press.scope':
+    'ดันอกมุมลาดลงด้วยเครื่องแบบใส่แผ่นน้ำหนัก',
+  'guide.plate-loaded-decline-chest-press.setup.0':
+    'ปรับเบาะให้ด้ามจับเริ่มต่ำกว่ากึ่งกลางอกเล็กน้อย พิงพนัก วางเท้าให้มั่นคง แล้วจับด้ามทั้งสอง',
+  'guide.plate-loaded-decline-chest-press.movement.0':
+    'ดันด้ามทั้งสองไปข้างหน้าตามแนวคาน แล้วค่อย ๆ กลับโดยไม่ให้แผ่นน้ำหนักกระแทก',
+  'guide.plate-loaded-decline-chest-press.checks.0':
+    'ให้ข้อมืออยู่แนวเดียวกับท่อนแขนและไหล่แนบพนัก',
+  'guide.plate-loaded-decline-chest-press.mistakes.0':
+    'อย่ายักไหล่หรือยกสะโพกออกจากเบาะ',
   'guide.single-leg-dumbbell-rdl.scope': 'โรมาเนียนเดดลิฟต์ขาเดียวด้วยดัมเบล',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'ถือดัมเบลข้างละหนึ่งอัน ยืนขาเดียวและงอเข่าข้างที่รับน้ำหนักเล็กน้อย',

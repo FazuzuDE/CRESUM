@@ -37,6 +37,16 @@ export default {
     'Behåll överkroppen på dynan och kontrollera hävarmen åt båda håll.',
   'guide.roller-reverse-hyperextension.mistakes.0':
     'Gunga inte och svanka inte för att lyfta högre.',
+  'guide.plate-loaded-decline-chest-press.scope':
+    'Nedåtriktad bröstpress i viktplatteladdad maskin',
+  'guide.plate-loaded-decline-chest-press.setup.0':
+    'Ställ sätet så att handtagen börjar strax under bröstets mitt. Luta dig mot dynan, placera fötterna stadigt och greppa båda handtagen.',
+  'guide.plate-loaded-decline-chest-press.movement.0':
+    'Pressa båda handtagen framåt längs hävarmarnas bana. Gå långsamt tillbaka utan att slå ihop skivorna.',
+  'guide.plate-loaded-decline-chest-press.checks.0':
+    'Håll handlederna i linje med underarmarna och axlarna mot dynan.',
+  'guide.plate-loaded-decline-chest-press.mistakes.0':
+    'Dra inte upp axlarna och lyft inte höfterna från sätet.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumänska marklyft på ett ben med hantlar',
   'guide.single-leg-dumbbell-rdl.setup.0':

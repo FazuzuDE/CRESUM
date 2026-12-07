@@ -12,6 +12,7 @@ export default {
   "catalog.exercise.incline-barbell-bench-press": "Incline Barbell Bench Press",
   "catalog.exercise.incline-dumbbell-press": "Incline Dumbbell Press",
   "catalog.exercise.dumbbell-bench-press": "Dumbbell Bench Press",
+  "catalog.exercise.plate-loaded-decline-chest-press": "Plate-Loaded Decline Chest Press",
   "catalog.exercise.machine-chest-press": "Machine Chest Press",
   "catalog.exercise.flat-dumbbell-fly": "Flat Dumbbell Fly",
   "catalog.exercise.cable-chest-fly": "Cable Chest Fly",

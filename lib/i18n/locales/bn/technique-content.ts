@@ -37,6 +37,16 @@ export default {
     'ধড় প্যাডে রেখে দুই দিকেই লিভার নিয়ন্ত্রণ করুন।',
   'guide.roller-reverse-hyperextension.mistakes.0':
     'পা দোলাবেন না বা কোমর বেশি বাঁকাবেন না।',
+  'guide.plate-loaded-decline-chest-press.scope':
+    'ওজনের প্লেট লাগানো মেশিনে ডিক্লাইন চেস্ট প্রেস',
+  'guide.plate-loaded-decline-chest-press.setup.0':
+    'সিট এমনভাবে ঠিক করুন যাতে হাতল বুকের মাঝের চেয়ে একটু নিচে থাকে। পিঠ ঠেকিয়ে পা স্থির করুন এবং দুই হাতল ধরুন।',
+  'guide.plate-loaded-decline-chest-press.movement.0':
+    'লিভারের পথে দুই হাতল সামনে ঠেলুন। প্লেট ধাক্কা না খাইয়ে ধীরে ফেরান।',
+  'guide.plate-loaded-decline-chest-press.checks.0':
+    'কবজি বাহুর নিচের অংশের সঙ্গে সোজা রাখুন এবং কাঁধ প্যাডে রাখুন।',
+  'guide.plate-loaded-decline-chest-press.mistakes.0':
+    'কাঁধ তুলবেন না বা সিট থেকে নিতম্ব উঠাবেন না।',
   'guide.single-leg-dumbbell-rdl.scope':
     'ডাম্বেল দিয়ে এক পায়ে রোমানিয়ান ডেডলিফট',
   'guide.single-leg-dumbbell-rdl.setup.0':

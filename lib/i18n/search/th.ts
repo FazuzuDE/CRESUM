@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-decline-chest-press': [
+      'ดิไคลน์เชสต์เพรสเครื่อง',
+      'ดันอกล่างเครื่อง',
+      'ดันอกมุมลบแบบใส่แผ่น',
+    ],
     'roller-reverse-hyperextension': [
       'รีเวิร์สไฮเปอร์',
       'รีเวิร์สไฮเปอร์เอ็กซ์เทนชัน',

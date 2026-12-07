@@ -5,6 +5,8 @@ export default {
   'catalog.exercise.pendulum-squat-machine': 'پینڈولم مشین پر اسکواٹ',
   'catalog.exercise.roller-reverse-hyperextension':
     'رولر مشین پر ریورس ہائپر ایکسٹینشن',
+  'catalog.exercise.plate-loaded-decline-chest-press':
+    'وزنی پلیٹوں والی مشین پر ڈیکلائن چیسٹ پریس',
   'catalog.exercise.single-leg-dumbbell-rdl': 'ایک ٹانگ پر ڈمبل رومانی ڈیڈ لفٹ',
   'catalog.exercise.bodyweight-glute-bridge': 'جسمانی وزن سے گلوٹ برج',
   'catalog.exercise.bodyweight-squat': 'جسمانی وزن سے اسکواٹ',

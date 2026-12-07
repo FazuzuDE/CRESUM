@@ -37,6 +37,16 @@ export default {
     'Tieni il busto sul cuscino e controlla la leva in entrambe le direzioni.',
   'guide.roller-reverse-hyperextension.mistakes.0':
     'Non prendere slancio e non inarcare la zona lombare.',
+  'guide.plate-loaded-decline-chest-press.scope':
+    'Chest press declinata alla macchina a dischi',
+  'guide.plate-loaded-decline-chest-press.setup.0':
+    'Regola il sedile con le maniglie appena sotto il centro del petto. Appoggia la schiena, pianta i piedi e afferra le maniglie.',
+  'guide.plate-loaded-decline-chest-press.movement.0':
+    'Spingi in avanti entrambe le maniglie seguendo la traiettoria delle leve. Torna lentamente senza far sbattere i dischi.',
+  'guide.plate-loaded-decline-chest-press.checks.0':
+    'Allinea polsi e avambracci e tieni le spalle allo schienale.',
+  'guide.plate-loaded-decline-chest-press.mistakes.0':
+    'Non alzare le spalle e non sollevare il bacino dal sedile.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Stacco rumeno su una gamba con manubri',
   'guide.single-leg-dumbbell-rdl.setup.0':

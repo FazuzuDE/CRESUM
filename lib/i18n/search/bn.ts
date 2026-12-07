@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'plate-loaded-decline-chest-press': [
+      'ডিক্লাইন চেস্ট প্রেস মেশিন',
+      'প্লেট লোডেড ডিক্লাইন প্রেস',
+      'লোয়ার চেস্ট প্রেস মেশিন',
+    ],
     'roller-reverse-hyperextension': [
       'রিভার্স হাইপার',
       'রিভার্স হাইপারএক্সটেনশন',

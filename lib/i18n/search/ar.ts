@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'plate-loaded-decline-chest-press': [
+      'ضغط صدر سفلي جهاز',
+      'ضغط صدر مائل للأسفل',
+      'ديكلاين تشست برس جهاز',
+    ],
     'roller-reverse-hyperextension': [
       'فرط المد العكسي',
       'ريفيرس هايبر',

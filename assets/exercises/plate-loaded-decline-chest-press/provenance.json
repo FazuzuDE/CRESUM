@@ -1,0 +1,41 @@
+{
+  "exerciseId": "plate-loaded-decline-chest-press",
+  "revision": 1,
+  "approvalDate": "2026-12-07",
+  "sourceStatus": "Owner-approved CRESUM frames. The bilateral demo uses independent levers that are pressed together. Lower chest START, forward press FINISH. The manufacturer source is a comparable machine, not a confirmed identity.",
+  "techniqueReference": "https://resources.lifefitness.com/hub/life-fitness/en-US/1000419-0001-xd_32ce9968be620066-6b5ac64-1817a3e5ec1--7f3d.ditamap?onepage=true",
+  "export": {
+    "width": 887,
+    "height": 887,
+    "format": "webp",
+    "quality": 92,
+    "effort": 6,
+    "resized": false
+  },
+  "frames": [
+    {
+      "original": "Decline-chest-press-male-start.png",
+      "originalSha256": "635202519f022a6a73fae2e85d73bc943d7770caee50291dbb8a94756fa69cbe",
+      "asset": "assets/exercises/plate-loaded-decline-chest-press/start.webp",
+      "assetSha256": "231fd207ce2f072cb33b384ddd9354cc5b45317d7831e713a5d97687d82dd32f"
+    },
+    {
+      "original": "Decline-chest-press-male-finish.png",
+      "originalSha256": "675de3ded57a2515dd1aec90f239cdc8bbbd452d594a2d24da65812a85d73c4b",
+      "asset": "assets/exercises/plate-loaded-decline-chest-press/finish.webp",
+      "assetSha256": "889572138d6ac6bc2816a0a76a6c1459c69ae16f51af7e051790eb3bd059cd76"
+    },
+    {
+      "original": "Decline-chest-press-female-start.png",
+      "originalSha256": "faab1baa5b7e3144387cff5bc186be8cae9bc18fce6a3ca90ebb10254931a4d0",
+      "asset": "assets/exercises/plate-loaded-decline-chest-press/female/start.webp",
+      "assetSha256": "ec5367cea466e0e2c516ddebcff079551792920eca661b283cd0835ddac36490"
+    },
+    {
+      "original": "Decline-chest-press-female-finish.png",
+      "originalSha256": "d34a65d37ac29571ad036303efc07a415dd05f4f2e15c3ca34f17c54b867cfa9",
+      "asset": "assets/exercises/plate-loaded-decline-chest-press/female/finish.webp",
+      "assetSha256": "0f9e59210c5529338c57c9bb679587419b9a8f4e772de9df18099da7b12461e0"
+    }
+  ]
+}

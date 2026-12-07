@@ -6,6 +6,8 @@ export default {
   'catalog.exercise.pendulum-squat-machine': 'Pendelkniebeuge an der Maschine',
   'catalog.exercise.roller-reverse-hyperextension':
     'Reverse Hyperextension an der Rollenmaschine',
+  'catalog.exercise.plate-loaded-decline-chest-press':
+    'Negatives Brustdrücken an der scheibenbeladenen Maschine',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Einbeiniges rumänisches Kreuzheben mit Kurzhanteln',
   'catalog.exercise.bodyweight-glute-bridge': 'Glute Bridge ohne Zusatzgewicht',

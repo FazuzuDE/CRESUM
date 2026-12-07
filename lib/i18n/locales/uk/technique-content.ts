@@ -37,6 +37,16 @@ export default {
     'Не відривайте тулуб від подушки й контролюйте важіль в обох напрямках.',
   'guide.roller-reverse-hyperextension.mistakes.0':
     'Не розгойдуйтеся й не прогинайте поперек.',
+  'guide.plate-loaded-decline-chest-press.scope':
+    'Жим від грудей у тренажері під від’ємним кутом',
+  'guide.plate-loaded-decline-chest-press.setup.0':
+    'Налаштуйте сидіння так, щоб рукоятки були трохи нижче середини грудей. Притисніться до спинки, поставте стопи на підлогу й візьміться за обидві рукоятки.',
+  'guide.plate-loaded-decline-chest-press.movement.0':
+    'Виштовхніть рукоятки вперед за траєкторією важелів. Повільно поверніть їх, не вдаряючи дисками.',
+  'guide.plate-loaded-decline-chest-press.checks.0':
+    'Тримайте зап’ястки на лінії передпліч, а плечі притиснутими до спинки.',
+  'guide.plate-loaded-decline-chest-press.mistakes.0':
+    'Не піднімайте плечі й не відривайте таз від сидіння.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Румунська тяга на одній нозі з гантелями',
   'guide.single-leg-dumbbell-rdl.setup.0':

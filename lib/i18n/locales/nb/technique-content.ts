@@ -37,6 +37,16 @@ export default {
     'Hold overkroppen på puten og styr spaken begge veier.',
   'guide.roller-reverse-hyperextension.mistakes.0':
     'Unngå å svinge eller svaie i korsryggen.',
+  'guide.plate-loaded-decline-chest-press.scope':
+    'Nedadgående brystpress i skivebelastet maskin',
+  'guide.plate-loaded-decline-chest-press.setup.0':
+    'Still setet slik at håndtakene starter like under midten av brystet. Len ryggen mot puten, sett ned føttene og ta tak i begge håndtakene.',
+  'guide.plate-loaded-decline-chest-press.movement.0':
+    'Press begge håndtakene fram langs spakenes bane. Før dem rolig tilbake uten at skivene slår.',
+  'guide.plate-loaded-decline-chest-press.checks.0':
+    'Hold håndleddene på linje med underarmene og skuldrene mot puten.',
+  'guide.plate-loaded-decline-chest-press.mistakes.0':
+    'Ikke trekk skuldrene opp eller løft hoftene fra setet.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Ettbeins rumensk markløft med manualer',
   'guide.single-leg-dumbbell-rdl.setup.0':

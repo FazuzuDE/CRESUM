@@ -37,6 +37,16 @@ export default {
     'أبقِ الجذع على الوسادة وتحكم بالرافعة في الاتجاهين.',
   'guide.roller-reverse-hyperextension.mistakes.0':
     'لا تتأرجح ولا تقوّس أسفل الظهر.',
+  'guide.plate-loaded-decline-chest-press.scope':
+    'ضغط الصدر المنحدر على جهاز بأقراص',
+  'guide.plate-loaded-decline-chest-press.setup.0':
+    'اضبط المقعد بحيث تبدأ المقابض أسفل منتصف الصدر قليلًا. أسند ظهرك وثبّت قدميك وأمسك المقبضين.',
+  'guide.plate-loaded-decline-chest-press.movement.0':
+    'ادفع المقبضين للأمام على مسار الرافعتين. أعدهما ببطء دون ارتطام الأقراص.',
+  'guide.plate-loaded-decline-chest-press.checks.0':
+    'حافظ على الرسغين في امتداد الساعدين والكتفين على المسند.',
+  'guide.plate-loaded-decline-chest-press.mistakes.0':
+    'لا ترفع الكتفين نحو الأذنين ولا ترفع الحوض عن المقعد.',
   'guide.single-leg-dumbbell-rdl.scope':
     'الرفعة الميتة الرومانية بساق واحدة بالدمبل',
   'guide.single-leg-dumbbell-rdl.setup.0':

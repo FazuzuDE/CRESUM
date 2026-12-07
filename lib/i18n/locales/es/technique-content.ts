@@ -38,6 +38,16 @@ export default {
     'Mantén el tronco apoyado y controla la palanca en ambas direcciones.',
   'guide.roller-reverse-hyperextension.mistakes.0':
     'No te balancees ni arquees la zona lumbar.',
+  'guide.plate-loaded-decline-chest-press.scope':
+    'Press declinado de pecho en máquina de discos',
+  'guide.plate-loaded-decline-chest-press.setup.0':
+    'Ajusta el asiento para que los agarres queden un poco por debajo de la mitad del pecho. Apoya la espalda y los pies, y sujeta ambos agarres.',
+  'guide.plate-loaded-decline-chest-press.movement.0':
+    'Empuja los agarres hacia delante siguiendo el recorrido de las palancas. Vuelve despacio sin que los discos golpeen.',
+  'guide.plate-loaded-decline-chest-press.checks.0':
+    'Alinea las muñecas con los antebrazos y mantén los hombros apoyados.',
+  'guide.plate-loaded-decline-chest-press.mistakes.0':
+    'No encojas los hombros ni despegues la cadera del asiento.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Peso muerto rumano a una pierna con mancuernas',
   'guide.single-leg-dumbbell-rdl.setup.0':

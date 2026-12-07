@@ -5,6 +5,8 @@ export default {
   'catalog.exercise.pendulum-squat-machine': 'ஊசல் இயந்திரத்தில் ஸ்குவாட்',
   'catalog.exercise.roller-reverse-hyperextension':
     'உருளை இயந்திரத்தில் ரிவர்ஸ் ஹைப்பர் எக்ஸ்டென்ஷன்',
+  'catalog.exercise.plate-loaded-decline-chest-press':
+    'எடைத் தட்டு இயந்திரத்தில் டிக்லைன் செஸ்ட் பிரஸ்',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'டம்பல்களுடன் ஒரு கால் ருமேனிய டெட்லிஃப்ட்',
   'catalog.exercise.bodyweight-glute-bridge': 'உடல் எடையுடன் குளூட் பிரிட்ஜ்',
