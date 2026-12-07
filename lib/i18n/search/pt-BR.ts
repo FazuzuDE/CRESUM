@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'kneeling-ab-wheel-rollout': [
+      'roda abdominal de joelhos',
+      'rodinha abdominal',
+      'ab wheel de joelhos',
+    ],
     'plate-loaded-kneeling-leg-curl': [
       'flexora ajoelhada',
       'leg curl ajoelhado',
@@ -427,6 +432,7 @@ export default {
     ],
   },
   equipment: {
+    'ab-wheel': ['Roda abdominal'],
     'chest-supported-t-bar-row-machine': [
       'Remada T com apoio no peito',
       'remada cavalinho com apoio no peito',

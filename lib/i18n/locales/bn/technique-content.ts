@@ -94,6 +94,14 @@ export default {
     'শ্রোণি স্থির এবং ভর দেওয়া হাঁটু প্যাডে রাখুন। যে পা রোলার নাড়ায়, তার পুনরাবৃত্তি লিখুন।',
   'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
     'লিভার দোলাবেন না, নিতম্ব তুলবেন না এবং ফেরার সময় হাঁটু ঝটকা দিয়ে সোজা করবেন না।',
+  'guide.kneeling-ab-wheel-rollout.scope': 'হাঁটু গেড়ে অ্যাব হুইল রোলআউট',
+  'guide.kneeling-ab-wheel-rollout.setup.0': 'হাঁটু গেড়ে চাকা কাঁধের নিচে রাখুন।',
+  'guide.kneeling-ab-wheel-rollout.movement.0':
+    'পেট শক্ত করে কোমর না বাঁকিয়ে চাকা সামনে ঠেলুন, তারপর ধীরে ফিরুন।',
+  'guide.kneeling-ab-wheel-rollout.checks.0':
+    'হাঁটু মেঝেতে রাখুন এবং চাকা সোজা চালান।',
+  'guide.kneeling-ab-wheel-rollout.mistakes.0':
+    'কোমর বেঁকে গেলে কম দূরত্বে চাকা ঠেলুন।',
   'guide.single-leg-dumbbell-rdl.scope':
     'ডাম্বেল দিয়ে এক পায়ে রোমানিয়ান ডেডলিফট',
   'guide.single-leg-dumbbell-rdl.setup.0':

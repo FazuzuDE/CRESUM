@@ -1,0 +1,41 @@
+{
+  "exerciseId": "kneeling-ab-wheel-rollout",
+  "revision": 1,
+  "approvalDate": "2026-12-07",
+  "sourceStatus": "Owner-approved CRESUM frames. The same ab wheel and kneeling support are used for both phases. The technique reference supports the movement, not the artwork.",
+  "techniqueReference": "https://www.nsca.com/globalassets/education/tsac-report/tsac-report-55.pdf#page=17",
+  "export": {
+    "width": 887,
+    "height": 887,
+    "format": "webp",
+    "quality": 92,
+    "effort": 6,
+    "resized": false
+  },
+  "frames": [
+    {
+      "original": "male-start.png",
+      "originalSha256": "7f303e19690c0aa71bbee21e9b6b4e20932acfc041406fa0352b4fe32fa4eb73",
+      "asset": "assets/exercises/kneeling-ab-wheel-rollout/start.webp",
+      "assetSha256": "91dc1e2769eb803d437e465a3b0eb510f6983c386702aefb15008e808bd67b55"
+    },
+    {
+      "original": "male-finish.png",
+      "originalSha256": "31bf895a8a372e3e8b610eab87223dd064cdbc4d70055f15d12ca10b70a19439",
+      "asset": "assets/exercises/kneeling-ab-wheel-rollout/finish.webp",
+      "assetSha256": "a54375345965f65ccfe3a7a4ebcab6ab0465087a066571d2f1af8628f5a3df99"
+    },
+    {
+      "original": "female-start.png",
+      "originalSha256": "504b1e43be6d6f63c73ce56c8248fb72b0775acefc543b0e2f6923d1509bb623",
+      "asset": "assets/exercises/kneeling-ab-wheel-rollout/female/start.webp",
+      "assetSha256": "1b401ca1a635d5a8443e8d7337dc64f801c83d53afa3bf86ff16b16e8a89f21a"
+    },
+    {
+      "original": "female-finish.png",
+      "originalSha256": "d692cfc70b2101f25e4d593178ec2956662e68d5b4fdcc804ef0aa3b0e5b6cdb",
+      "asset": "assets/exercises/kneeling-ab-wheel-rollout/female/finish.webp",
+      "assetSha256": "5e7911932faaadc53a62b9ef6c962958cf23931c2e35818103a0f1a2271ff2d7"
+    }
+  ]
+}

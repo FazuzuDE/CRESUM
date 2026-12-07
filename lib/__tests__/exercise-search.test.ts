@@ -1258,3 +1258,23 @@ it('finds plate-loaded kneeling leg curl in all locales without redirecting neig
   );
   expect(ids('seated leg curl', 'en')[0]).toBe('seated-leg-curl');
 });
+
+it('finds kneeling ab wheel rollout in all locales without redirecting nearby core exercises', () => {
+  const id = 'kneeling-ab-wheel-rollout';
+  for (const locale of Object.keys(localeRegistry) as AppLocale[]) {
+    const title =
+      catalogs[locale]['catalog.exercise.kneeling-ab-wheel-rollout'];
+    expect(title).toBeTruthy();
+    for (const query of [title, ...searchAliases[locale].exercise[id]]) {
+      expect({ query, locale, id: ids(query, locale)[0] }).toEqual({
+        query,
+        locale,
+        id,
+      });
+    }
+  }
+  expect(ids('reverse crunch', 'en')[0]).toBe(
+    'bodyweight-floor-reverse-crunch',
+  );
+  expect(ids('планка', 'ru')[0]).toBe('plank');
+});

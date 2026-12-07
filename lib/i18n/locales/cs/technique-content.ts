@@ -95,6 +95,16 @@ export default {
     'Pánev držte v klidu a opěrné koleno na podložce. Opakování zapisujte pro nohu, která pohybuje válcem.',
   'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
     'Nerozhoupávejte páku, nezvedejte pánev a při návratu nepropínejte koleno trhnutím.',
+  'guide.kneeling-ab-wheel-rollout.scope':
+    'Výjezd s posilovacím kolečkem v kleku',
+  'guide.kneeling-ab-wheel-rollout.setup.0':
+    'Klekni si a dej kolečko pod ramena.',
+  'guide.kneeling-ab-wheel-rollout.movement.0':
+    'Zpevni břicho, vyjeď vpřed bez prohnutí v bedrech a kontrolovaně se vrať.',
+  'guide.kneeling-ab-wheel-rollout.checks.0':
+    'Veď kolečko rovně a kolena nech na podlaze.',
+  'guide.kneeling-ab-wheel-rollout.mistakes.0':
+    'Pokud se prohýbáš v bedrech, zkrať rozsah.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumunský mrtvý tah na jedné noze s jednoručkami',
   'guide.single-leg-dumbbell-rdl.setup.0':

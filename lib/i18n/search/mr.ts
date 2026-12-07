@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'kneeling-ab-wheel-rollout': [
+      'अ‍ॅब रोलर गुडघ्यांवरून',
+      'पोटाचे चाक',
+      'गुडघ्यांवर अ‍ॅब व्हील',
+    ],
     'plate-loaded-kneeling-leg-curl': [
       'नीलिंग लेग कर्ल',
       'गुडघ्यावर हॅमस्ट्रिंग कर्ल',
@@ -528,6 +533,7 @@ export default {
     ],
   },
   equipment: {
+    'ab-wheel': ['अ‍ॅब व्हील'],
     'chest-supported-t-bar-row-machine': [
       'छातीला आधार देऊन टी-बार रो',
       'चेस्ट सपोर्टेड टी बार रो',

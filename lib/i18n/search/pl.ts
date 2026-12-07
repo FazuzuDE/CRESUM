@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'kneeling-ab-wheel-rollout': [
+      'kółko do brzucha',
+      'wałek do brzucha w klęku',
+      'rolowanie kółkiem',
+      'ab wheel w klęku',
+    ],
     'plate-loaded-kneeling-leg-curl': [
       'uginanie nogi w klęku',
       'uginanie nóg klęcząc na maszynie',
@@ -438,6 +444,7 @@ export default {
     ],
   },
   equipment: {
+    'ab-wheel': ['Kółko do brzucha'],
     'chest-supported-t-bar-row-machine': [
       'Wiosłowanie na maszynie T-bar z podparciem klatki',
       'wiosłowanie sztangą T z podparciem klatki',

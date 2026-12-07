@@ -96,6 +96,15 @@ export default {
     'Pidä lantio paikallaan ja tukipolvi pehmusteella. Kirjaa toistot rullaa liikuttavalle jalalle.',
   'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
     'Älä heilauta vipua, nosta lantiota tai nykäise polvea suoraksi paluussa.',
+  'guide.kneeling-ab-wheel-rollout.scope': 'Vatsapyörärullaus polvilta',
+  'guide.kneeling-ab-wheel-rollout.setup.0':
+    'Asetu polvillesi ja pidä pyörä hartioiden alla.',
+  'guide.kneeling-ab-wheel-rollout.movement.0':
+    'Jännitä vatsaa, rullaa eteen notkistamatta alaselkää ja palaa hallitusti.',
+  'guide.kneeling-ab-wheel-rollout.checks.0':
+    'Pidä polvet lattiassa ja pyörä suoralla linjalla.',
+  'guide.kneeling-ab-wheel-rollout.mistakes.0':
+    'Lyhennä liikettä, jos alaselkä notkistuu.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Yhden jalan romanialainen maastaveto käsipainoilla',
   'guide.single-leg-dumbbell-rdl.setup.0':

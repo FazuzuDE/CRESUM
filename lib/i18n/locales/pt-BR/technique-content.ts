@@ -98,6 +98,16 @@ export default {
     'Mantenha a pelve firme e o joelho de apoio na almofada. Registre repetições da perna que move o rolo.',
   'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
     'Não balance a alavanca, não levante o quadril e não estenda o joelho de uma vez ao retornar.',
+  'guide.kneeling-ab-wheel-rollout.scope':
+    'Rolamento de joelhos com roda abdominal',
+  'guide.kneeling-ab-wheel-rollout.setup.0':
+    'Ajoelhe-se e coloque a roda sob os ombros.',
+  'guide.kneeling-ab-wheel-rollout.movement.0':
+    'Contraia o abdômen, role para a frente sem arquear a lombar e volte com controle.',
+  'guide.kneeling-ab-wheel-rollout.checks.0':
+    'Mantenha os joelhos no chão e role em linha reta.',
+  'guide.kneeling-ab-wheel-rollout.mistakes.0':
+    'Reduza a amplitude se a lombar arquear.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Levantamento terra romeno unilateral com halteres',
   'guide.single-leg-dumbbell-rdl.setup.0':

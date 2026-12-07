@@ -16,6 +16,8 @@ export default {
     'Plaka yüklemeli makinede tek kol omuz press',
   'catalog.exercise.plate-loaded-kneeling-leg-curl':
     'Plaka yüklemeli makinede diz üstü leg curl',
+  'catalog.exercise.kneeling-ab-wheel-rollout':
+    'Diz Üstünde Karın Tekerleğiyle İleri Yuvarlanma',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Dambıllarla tek bacak Romen deadlift',
   'catalog.exercise.bodyweight-glute-bridge': 'Vücut ağırlığıyla kalça köprüsü',
@@ -207,6 +209,7 @@ export default {
   'catalog.equipment.bodyweight': 'Vücut ağırlığı',
   'catalog.equipment.kettlebell': 'Kettlebell',
   'catalog.equipment.ez-bar': 'EZ bar',
+  'catalog.equipment.ab-wheel': 'Karın egzersiz tekerleği',
   'catalog.equipment.resistance-band': 'Direnç bandı',
   'catalog.template.upper': 'Üst vücut',
   'catalog.template.push': 'İtiş günü',

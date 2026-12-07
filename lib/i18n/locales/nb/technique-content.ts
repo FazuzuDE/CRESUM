@@ -95,6 +95,15 @@ export default {
     'Hold bekkenet i ro og støttekneet på puten. Registrer repetisjoner for beinet som flytter rullen.',
   'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
     'Ikke sving spaken, løft hoftene eller strekk kneet brått på vei tilbake.',
+  'guide.kneeling-ab-wheel-rollout.scope': 'Utrulling med magehjul på knærne',
+  'guide.kneeling-ab-wheel-rollout.setup.0':
+    'Stå på knærne med hjulet under skuldrene.',
+  'guide.kneeling-ab-wheel-rollout.movement.0':
+    'Stram magen, rull frem uten svai i korsryggen og rull rolig tilbake.',
+  'guide.kneeling-ab-wheel-rollout.checks.0':
+    'Hold knærne på gulvet og før hjulet rett frem.',
+  'guide.kneeling-ab-wheel-rollout.mistakes.0':
+    'Gjør bevegelsen kortere hvis korsryggen svaier.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Ettbeins rumensk markløft med manualer',
   'guide.single-leg-dumbbell-rdl.setup.0':

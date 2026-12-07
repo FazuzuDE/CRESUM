@@ -93,6 +93,15 @@ export default {
     'श्रोणी स्थिर आणि आधाराचा गुडघा पॅडवर ठेवा. रोलर हलवणाऱ्या पायासाठीच पुनरावृत्ती नोंदवा.',
   'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
     'लीव्हरला झोका देऊ नका, नितंब उचलू नका आणि परतताना गुडघा झटक्याने सरळ करू नका.',
+  'guide.kneeling-ab-wheel-rollout.scope': 'गुडघ्यांवरून अ‍ॅब व्हील रोलआउट',
+  'guide.kneeling-ab-wheel-rollout.setup.0':
+    'गुडघे जमिनीवर ठेवून चाक खांद्याखाली धरा.',
+  'guide.kneeling-ab-wheel-rollout.movement.0':
+    'पोट घट्ट करा, कंबर न वाकवता चाक पुढे न्या आणि हळू परत या.',
+  'guide.kneeling-ab-wheel-rollout.checks.0':
+    'गुडघे जमिनीवर ठेवा आणि चाक सरळ फिरवा.',
+  'guide.kneeling-ab-wheel-rollout.mistakes.0':
+    'कंबरेला कमान पडल्यास कमी अंतरापर्यंत चाक न्या.',
   'guide.single-leg-dumbbell-rdl.scope': 'डंबेलसह एका पायावर रोमानियन डेडलिफ्ट',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'प्रत्येक हातात एक डंबेल धरा. एका पायावर उभे राहा आणि त्या पायाचा गुडघा थोडा वाकवा.',

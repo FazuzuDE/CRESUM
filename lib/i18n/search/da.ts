@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'kneeling-ab-wheel-rollout': [
+      'mavehjul på knæ',
+      'udrulning med ab wheel',
+      'mavehjulsrul',
+    ],
     'plate-loaded-kneeling-leg-curl': [
       'knælende leg curl',
       'baglårscurl på knæ',
@@ -620,6 +625,7 @@ export default {
     ],
   },
   equipment: {
+    'ab-wheel': ['Mavehjul'],
     'chest-supported-t-bar-row-machine': [
       'T-bar-roning med bryststøtte',
       'bryststøttet T-bar row',

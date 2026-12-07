@@ -705,6 +705,15 @@ export const exerciseLibrary = [
     movementPattern: 'isolation',
   }),
   exercise({
+    id: 'kneeling-ab-wheel-rollout',
+    name: 'Kneeling Ab Wheel Rollout',
+    measurement: 'repetitions',
+    primaryMuscles: ['abs'],
+    secondaryMuscles: ['lats'],
+    equipment: ['ab-wheel'],
+    movementPattern: 'core',
+  }),
+  exercise({
     id: 'standing-leg-curl',
     name: 'Standing Leg Curl',
     measurement: 'repetitions',

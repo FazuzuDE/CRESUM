@@ -93,6 +93,12 @@ export default {
     'ให้สะโพกอยู่นิ่งและเข่าข้างที่รองรับอยู่บนเบาะ บันทึกจำนวนครั้งสำหรับขาข้างที่ขยับลูกกลิ้ง',
   'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
     'ไม่เหวี่ยงคันโยก ไม่ยกสะโพก และไม่เหยียดเข่ากระชากตอนกลับ',
+  'guide.kneeling-ab-wheel-rollout.scope': 'กลิ้งลูกกลิ้งบริหารหน้าท้องท่าคุกเข่า',
+  'guide.kneeling-ab-wheel-rollout.setup.0': 'คุกเข่าและวางลูกกลิ้งใต้หัวไหล่',
+  'guide.kneeling-ab-wheel-rollout.movement.0':
+    'เกร็งหน้าท้อง กลิ้งไปข้างหน้าโดยไม่แอ่นเอว แล้วค่อย ๆ กลิ้งกลับ',
+  'guide.kneeling-ab-wheel-rollout.checks.0': 'ให้เข่าแตะพื้นและกลิ้งเป็นเส้นตรง',
+  'guide.kneeling-ab-wheel-rollout.mistakes.0': 'ถ้าเอวแอ่น ให้ลดระยะกลิ้ง',
   'guide.single-leg-dumbbell-rdl.scope': 'โรมาเนียนเดดลิฟต์ขาเดียวด้วยดัมเบล',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'ถือดัมเบลข้างละหนึ่งอัน ยืนขาเดียวและงอเข่าข้างที่รับน้ำหนักเล็กน้อย',

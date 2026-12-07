@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'kneeling-ab-wheel-rollout': [
+      'con lăn tập bụng quỳ gối',
+      'lăn bụng quỳ',
+      'ab wheel quỳ gối',
+    ],
     'plate-loaded-kneeling-leg-curl': [
       'leg curl quỳ',
       'cuốn đùi sau tư thế quỳ',
@@ -583,6 +588,7 @@ export default {
     ],
   },
   equipment: {
+    'ab-wheel': ['Con lăn tập bụng'],
     'chest-supported-t-bar-row-machine': [
       'Kéo tạ chữ T có tựa ngực',
       'kéo máy T-bar có đệm ngực',

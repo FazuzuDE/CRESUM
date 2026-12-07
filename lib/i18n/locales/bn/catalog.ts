@@ -15,6 +15,7 @@ export default {
     'ওজনের প্লেট লাগানো মেশিনে এক হাতে শোল্ডার প্রেস',
   'catalog.exercise.plate-loaded-kneeling-leg-curl':
     'ওজনের প্লেট লাগানো মেশিনে হাঁটু গেড়ে লেগ কার্ল',
+  'catalog.exercise.kneeling-ab-wheel-rollout': 'হাঁটু গেড়ে অ্যাব হুইল রোলআউট',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'ডাম্বেল দিয়ে এক পায়ে রোমানিয়ান ডেডলিফট',
   'catalog.exercise.bodyweight-glute-bridge': 'নিজের ওজনের গ্লুট ব্রিজ',
@@ -195,6 +196,7 @@ export default {
   'catalog.equipment.bodyweight': 'শরীরের ওজন',
   'catalog.equipment.kettlebell': 'কেটলবেল',
   'catalog.equipment.ez-bar': 'ইজি বার',
+  'catalog.equipment.ab-wheel': 'অ্যাব হুইল',
   'catalog.equipment.resistance-band': 'রেজিস্ট্যান্স ব্যান্ড',
   'catalog.template.upper': 'শরীরের ওপরের অংশ',
   'catalog.template.push': 'পুশ ডে',

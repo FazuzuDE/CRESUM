@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'kneeling-ab-wheel-rollout': [
+      'Bauchroller kniend',
+      'Bauchrad kniend',
+      'Ab Wheel kniend',
+      'Bauchroller ausrollen',
+    ],
     'plate-loaded-kneeling-leg-curl': [
       'kniender beinbeuger scheiben',
       'beinbeugen kniend',
@@ -466,6 +472,7 @@ export default {
     'lying-barbell-triceps-extension': ['Stirndrücken', 'French Press liegend'],
   },
   equipment: {
+    'ab-wheel': ['Bauchroller'],
     'chest-supported-t-bar-row-machine': [
       'T-Bar-Rudern mit Brustauflage',
       'T Bar Rudern mit Bruststütze',

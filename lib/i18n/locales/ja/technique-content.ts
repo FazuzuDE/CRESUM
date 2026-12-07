@@ -95,6 +95,15 @@ export default {
     '骨盤を安定させ、支える膝をパッドに付けます。ローラーを動かす側の脚に回数を記録します。',
   'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
     '反動を使ったり、腰を浮かせたり、戻すときに膝を急に伸ばしたりしないでください。',
+  'guide.kneeling-ab-wheel-rollout.scope': '膝つき腹筋ローラー',
+  'guide.kneeling-ab-wheel-rollout.setup.0':
+    '膝をつき、肩の真下にローラーを置きます。',
+  'guide.kneeling-ab-wheel-rollout.movement.0':
+    'お腹に力を入れて腰を反らさず前に転がし、ゆっくり戻します。',
+  'guide.kneeling-ab-wheel-rollout.checks.0':
+    '膝を床につけたまま、ローラーをまっすぐ動かします。',
+  'guide.kneeling-ab-wheel-rollout.mistakes.0':
+    '腰が反るなら、転がす距離を短くします。',
   'guide.single-leg-dumbbell-rdl.scope':
     'ダンベル・片脚ルーマニアンデッドリフト',
   'guide.single-leg-dumbbell-rdl.setup.0':

@@ -98,6 +98,16 @@ export default {
     'Mantém a bacia estável e o joelho de apoio na almofada. Regista as repetições da perna que move o rolo.',
   'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
     'Não balances a alavanca, não levantes a bacia e não estendas o joelho de repente ao voltar.',
+  'guide.kneeling-ab-wheel-rollout.scope':
+    'Rolamento de joelhos com roda abdominal',
+  'guide.kneeling-ab-wheel-rollout.setup.0':
+    'Ajoelha-te e coloca a roda por baixo dos ombros.',
+  'guide.kneeling-ab-wheel-rollout.movement.0':
+    'Contrai o abdómen, rola para a frente sem arquear a lombar e regressa com controlo.',
+  'guide.kneeling-ab-wheel-rollout.checks.0':
+    'Mantém os joelhos no chão e a roda em linha reta.',
+  'guide.kneeling-ab-wheel-rollout.mistakes.0':
+    'Encurta o movimento se a lombar arquear.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Peso morto romeno unilateral com halteres',
   'guide.single-leg-dumbbell-rdl.setup.0':

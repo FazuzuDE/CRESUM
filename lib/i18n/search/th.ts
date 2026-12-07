@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'kneeling-ab-wheel-rollout': [
+      'ลูกกลิ้งหน้าท้องคุกเข่า',
+      'ลูกกลิ้งลดหน้าท้องท่าคุกเข่า',
+      'ล้อบริหารหน้าท้อง',
+    ],
     'plate-loaded-kneeling-leg-curl': [
       'นีลลิงเลกเคิร์ล',
       'เลกเคิร์ลท่าคุกเข่า',
@@ -489,6 +494,7 @@ export default {
     ],
   },
   equipment: {
+    'ab-wheel': ['ลูกกลิ้งบริหารหน้าท้อง'],
     'chest-supported-t-bar-row-machine': [
       'ทีบาร์โรว์แบบมีที่รองอก',
       'ทีบาร์โรว์พิงอก',

@@ -18,6 +18,8 @@ export default {
     'Développé épaules à un bras à la machine à disques',
   'catalog.exercise.plate-loaded-kneeling-leg-curl':
     'Leg curl à genou à la machine à disques',
+  'catalog.exercise.kneeling-ab-wheel-rollout':
+    'Déroulé à genoux avec roue abdominale',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Soulevé de terre roumain sur une jambe avec haltères',
   'catalog.exercise.bodyweight-glute-bridge': 'Pont fessier au poids du corps',
@@ -226,6 +228,7 @@ export default {
   'catalog.equipment.bodyweight': 'Poids du corps',
   'catalog.equipment.kettlebell': 'Kettlebell',
   'catalog.equipment.ez-bar': 'Barre EZ',
+  'catalog.equipment.ab-wheel': 'Roue abdominale',
   'catalog.equipment.resistance-band': 'Bande élastique',
   'catalog.template.upper': 'Haut du corps',
   'catalog.template.push': 'Séance de poussée',

@@ -15,6 +15,7 @@ export default {
     '한 팔 플레이트 로드 숄더 프레스',
   'catalog.exercise.plate-loaded-kneeling-leg-curl':
     '플레이트 로드 무릎 지지 레그 컬',
+  'catalog.exercise.kneeling-ab-wheel-rollout': '무릎 대고 복근 롤아웃',
   'catalog.exercise.single-leg-dumbbell-rdl':
     '덤벨 싱글 레그 루마니안 데드리프트',
   'catalog.exercise.bodyweight-glute-bridge': '맨몸 글루트 브리지',
@@ -195,6 +196,7 @@ export default {
   'catalog.equipment.bodyweight': '맨몸',
   'catalog.equipment.kettlebell': '케틀벨',
   'catalog.equipment.ez-bar': '이지바',
+  'catalog.equipment.ab-wheel': '복근 롤러',
   'catalog.equipment.resistance-band': '저항 밴드',
   'catalog.template.upper': '상체',
   'catalog.template.push': '밀기 운동일',

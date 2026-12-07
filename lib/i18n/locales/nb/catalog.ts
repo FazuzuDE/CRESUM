@@ -16,6 +16,8 @@ export default {
     'Enarms skulderpress i maskin med vektskiver',
   'catalog.exercise.plate-loaded-kneeling-leg-curl':
     'Knestående lårcurl i maskin med vektskiver',
+  'catalog.exercise.kneeling-ab-wheel-rollout':
+    'Utrulling med magehjul på knærne',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Ettbeins rumensk markløft med manualer',
   'catalog.exercise.bodyweight-glute-bridge': 'Seteløft med kroppsvekt',
@@ -204,6 +206,7 @@ export default {
   'catalog.equipment.bodyweight': 'Kroppsvekt',
   'catalog.equipment.kettlebell': 'Kulevekt',
   'catalog.equipment.ez-bar': 'EZ-stang',
+  'catalog.equipment.ab-wheel': 'Magehjul',
   'catalog.equipment.resistance-band': 'Treningsstrikk',
   'catalog.template.upper': 'Overkropp',
   'catalog.template.push': 'Pressøkt',

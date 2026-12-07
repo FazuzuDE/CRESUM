@@ -91,6 +91,14 @@ export default {
     'తుంటిని స్థిరంగా, ఆధారంగా ఉన్న మోకాలిని ప్యాడ్‌పై ఉంచండి. రోలర్‌ను కదిలించే కాలుకు రిప్స్ నమోదు చేయండి.',
   'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
     'లీవర్‌ను ఊపవద్దు, తుంటిని ఎత్తవద్దు, తిరిగి వచ్చేటప్పుడు మోకాలిని ఒక్కసారిగా నిటారుగా చేయవద్దు.',
+  'guide.kneeling-ab-wheel-rollout.scope': 'మోకాళ్లపై అబ్ వీల్ రోల్‌అవుట్',
+  'guide.kneeling-ab-wheel-rollout.setup.0': 'మోకాళ్లపై నిలిచి చక్రాన్ని భుజాల కింద ఉంచండి.',
+  'guide.kneeling-ab-wheel-rollout.movement.0':
+    'పొట్ట బిగించి నడుము వంగకుండా చక్రాన్ని ముందుకు దొర్లించి నెమ్మదిగా వెనక్కి తీసుకురండి.',
+  'guide.kneeling-ab-wheel-rollout.checks.0':
+    'మోకాళ్లు నేలపై ఉంచి చక్రాన్ని నేరుగా దొర్లించండి.',
+  'guide.kneeling-ab-wheel-rollout.mistakes.0':
+    'నడుము వంగితే చక్రాన్ని తక్కువ దూరం దొర్లించండి.',
   'guide.single-leg-dumbbell-rdl.scope': 'డంబెల్స్‌తో ఒక కాలిపై రొమేనియన్ డెడ్‌లిఫ్ట్',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'ప్రతి చేతిలో ఒక డంబెల్ పట్టుకోండి. ఒక కాలిపై నిలబడి ఆ మోకాలిని కొద్దిగా వంచండి.',

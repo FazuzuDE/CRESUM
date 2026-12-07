@@ -86,6 +86,14 @@ export default {
     '保持骨盆穩定，支撐膝蓋留在軟墊上。為移動滾墊的那一條腿記錄次數。',
   'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
     '不要借慣性擺動槓桿、抬起臀部或在回程中突然伸直膝蓋。',
+  'guide.kneeling-ab-wheel-rollout.scope': '跪姿健腹輪前滾',
+  'guide.kneeling-ab-wheel-rollout.setup.0':
+    '雙膝跪地，將健腹輪置於肩部正下方。',
+  'guide.kneeling-ab-wheel-rollout.movement.0':
+    '收緊腹部，在下背不反弓的範圍內向前滾動，再穩穩拉回。',
+  'guide.kneeling-ab-wheel-rollout.checks.0':
+    '膝蓋不離地，保持滾輪沿直線移動。',
+  'guide.kneeling-ab-wheel-rollout.mistakes.0': '如果下背反弓，縮短前滾距離。',
   'guide.single-leg-dumbbell-rdl.scope': '啞鈴單腿羅馬尼亞硬舉',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '雙手各握一支啞鈴，單腳站立，支撐腿膝蓋微彎。',

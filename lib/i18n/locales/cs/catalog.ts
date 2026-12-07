@@ -16,6 +16,8 @@ export default {
     'Tlaky na ramena jednou rukou na kotoučovém stroji',
   'catalog.exercise.plate-loaded-kneeling-leg-curl':
     'Zakopávání v kleku na kotoučovém stroji',
+  'catalog.exercise.kneeling-ab-wheel-rollout':
+    'Výjezd s posilovacím kolečkem v kleku',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Rumunský mrtvý tah na jedné noze s jednoručkami',
   'catalog.exercise.bodyweight-glute-bridge': 'Hýžďový most s vlastní vahou',
@@ -223,6 +225,7 @@ export default {
   'catalog.equipment.bodyweight': 'Vlastní váha',
   'catalog.equipment.kettlebell': 'Kettlebell',
   'catalog.equipment.ez-bar': 'EZ osa',
+  'catalog.equipment.ab-wheel': 'Posilovací kolečko',
   'catalog.equipment.resistance-band': 'Odporová guma',
   'catalog.template.upper': 'Horní část těla',
   'catalog.template.push': 'Tlakový trénink',

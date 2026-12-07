@@ -16,6 +16,7 @@ export default {
     'ضغط الكتف بذراع واحدة على جهاز الأوزان القرصية',
   'catalog.exercise.plate-loaded-kneeling-leg-curl':
     'ثني الركبة من الركوع على جهاز الأوزان القرصية',
+  'catalog.exercise.kneeling-ab-wheel-rollout': 'دحرجة عجلة البطن على الركبتين',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'الرفعة الميتة الرومانية بساق واحدة بالدمبل',
   'catalog.exercise.bodyweight-glute-bridge': 'جسر الألوية بوزن الجسم',
@@ -205,6 +206,7 @@ export default {
   'catalog.equipment.bodyweight': 'وزن الجسم',
   'catalog.equipment.kettlebell': 'كيتل بيل',
   'catalog.equipment.ez-bar': 'بار EZ',
+  'catalog.equipment.ab-wheel': 'عجلة البطن',
   'catalog.equipment.resistance-band': 'شريط مقاومة',
   'catalog.template.upper': 'الجزء العلوي',
   'catalog.template.push': 'يوم الدفع',

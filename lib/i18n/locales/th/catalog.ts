@@ -15,6 +15,7 @@ export default {
     'ดันไหล่แขนเดียวด้วยเครื่องใส่แผ่นน้ำหนัก',
   'catalog.exercise.plate-loaded-kneeling-leg-curl':
     'งอเข่าท่าคุกเข่าด้วยเครื่องใส่แผ่นน้ำหนัก',
+  'catalog.exercise.kneeling-ab-wheel-rollout': 'กลิ้งลูกกลิ้งบริหารหน้าท้องท่าคุกเข่า',
   'catalog.exercise.single-leg-dumbbell-rdl': 'โรมาเนียนเดดลิฟต์ขาเดียวด้วยดัมเบล',
   'catalog.exercise.bodyweight-glute-bridge': 'กลูตบริดจ์ด้วยน้ำหนักตัว',
   'catalog.exercise.bodyweight-squat': 'สควอตด้วยน้ำหนักตัว',
@@ -187,6 +188,7 @@ export default {
   'catalog.equipment.bodyweight': 'น้ำหนักตัว',
   'catalog.equipment.kettlebell': 'เคตเทิลเบล',
   'catalog.equipment.ez-bar': 'บาร์อีซี',
+  'catalog.equipment.ab-wheel': 'ลูกกลิ้งบริหารหน้าท้อง',
   'catalog.equipment.resistance-band': 'ยางยืดออกกำลังกาย',
   'catalog.template.upper': 'ช่วงบน',
   'catalog.template.push': 'วันฝึกท่าดัน',

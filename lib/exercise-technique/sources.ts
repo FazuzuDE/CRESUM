@@ -53,6 +53,19 @@ export const techniqueSources = {
     url: 'https://www.lifefitness.com/en-us/catalog/strength-training/plate-loaded/plate-loaded-iso-lateral-kneeling-leg-curl',
     checkedOn: '2026-12-07',
   },
+  'nsca-kneeling-ab-wheel-rollout': {
+    publisher: 'NSCA',
+    title: 'Ab Wheel Rollout (TSAC Report 55)',
+    url: 'https://www.nsca.com/globalassets/education/tsac-report/tsac-report-55.pdf#page=17',
+    checkedOn: '2026-12-07',
+  },
+  'escamilla-power-wheel-emg': {
+    publisher: 'Physical Therapy',
+    title:
+      'Electromyographic Analysis of Traditional and Nontraditional Abdominal Exercises',
+    url: 'https://pubmed.ncbi.nlm.nih.gov/16649890/',
+    checkedOn: '2026-12-07',
+  },
   'ace-bodyweight-squat': {
     publisher: 'American Council on Exercise',
     title: 'Bodyweight Squat',

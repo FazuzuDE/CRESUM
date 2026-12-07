@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'kneeling-ab-wheel-rollout': [
+      'magehjul på knær',
+      'utrulling med magehjul',
+      'ab wheel på knær',
+    ],
     'plate-loaded-kneeling-leg-curl': [
       'knestående lårcurl',
       'lårcurl på kne',
@@ -600,6 +605,7 @@ export default {
     ],
   },
   equipment: {
+    'ab-wheel': ['Magehjul'],
     'chest-supported-t-bar-row-machine': [
       'T-stangroing med bryststøtte',
       'bryststøttet T-bar-roing',

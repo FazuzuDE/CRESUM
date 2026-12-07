@@ -1737,6 +1737,17 @@ export const techniqueCatalog = {
     ],
     sources: ['hammer-strength-il-kneeling-leg-curl'],
   },
+  'kneeling-ab-wheel-rollout': {
+    revision: 1,
+    scope: 'Kneeling Ab Wheel Rollout',
+    setup: ['Kneel and hold the wheel beneath your shoulders.'],
+    movement: [
+      'Brace and roll forward as far as you can without arching your lower back, then roll back under control.',
+    ],
+    checks: ['Keep the wheel tracking straight and your knees on the floor.'],
+    mistakes: ['If your lower back arches, shorten the rollout.'],
+    sources: ['nsca-kneeling-ab-wheel-rollout', 'escamilla-power-wheel-emg'],
+  },
   'single-leg-dumbbell-rdl': {
     revision: 1,
     scope: 'Single-Leg Dumbbell Romanian Deadlift',

@@ -6794,5 +6794,125 @@
     "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'hammer-strength-il-kneeling-leg-curl'/ObjectLiteralExpression",
     "kind": "internal",
     "reason": "Stable plate-loaded kneeling leg curl technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 709,
+    "text": "Kneeling Ab Wheel Rollout",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1742,
+    "text": "Kneeling Ab Wheel Rollout",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'kneeling-ab-wheel-rollout'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1743,
+    "text": "Kneel and hold the wheel beneath your shoulders.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'kneeling-ab-wheel-rollout'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1745,
+    "text": "Brace and roll forward as far as you can without arching your lower back, then roll back under control.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'kneeling-ab-wheel-rollout'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1747,
+    "text": "Keep the wheel tracking straight and your knees on the floor.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'kneeling-ab-wheel-rollout'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1748,
+    "text": "If your lower back arches, shorten the rollout.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'kneeling-ab-wheel-rollout'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1749,
+    "text": "nsca-kneeling-ab-wheel-rollout",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'kneeling-ab-wheel-rollout'",
+    "kind": "internal",
+    "reason": "Stable kneeling ab wheel rollout technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1749,
+    "text": "escamilla-power-wheel-emg",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'kneeling-ab-wheel-rollout'",
+    "kind": "internal",
+    "reason": "Stable kneeling ab wheel rollout technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 57,
+    "text": "NSCA",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'nsca-kneeling-ab-wheel-rollout'/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Stable kneeling ab wheel rollout technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 58,
+    "text": "Ab Wheel Rollout (TSAC Report 55)",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'nsca-kneeling-ab-wheel-rollout'/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Stable kneeling ab wheel rollout technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 63,
+    "text": "Physical Therapy",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'escamilla-power-wheel-emg'/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Stable kneeling ab wheel rollout technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 65,
+    "text": "Electromyographic Analysis of Traditional and Nontraditional Abdominal Exercises",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'escamilla-power-wheel-emg'/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Stable kneeling ab wheel rollout technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 72,
+    "text": "Ab Wheel",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 712,
+    "text": "lats",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:secondaryMuscles/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable kneeling ab wheel rollout technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 713,
+    "text": "ab-wheel",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable kneeling ab wheel rollout technique reference or approved artwork binding."
   }
 ]

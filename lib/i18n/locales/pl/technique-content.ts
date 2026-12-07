@@ -96,6 +96,16 @@ export default {
     'Trzymaj miednicę nieruchomo i kolano podporowe na poduszce. Zapisuj powtórzenia nogi poruszającej wałkiem.',
   'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
     'Nie rozbujaj dźwigni, nie unoś bioder i nie prostuj kolana szarpnięciem.',
+  'guide.kneeling-ab-wheel-rollout.scope':
+    'Rozwijanie kółka do brzucha w klęku',
+  'guide.kneeling-ab-wheel-rollout.setup.0':
+    'Uklęknij i ustaw kółko pod barkami.',
+  'guide.kneeling-ab-wheel-rollout.movement.0':
+    'Napnij brzuch, przetocz kółko w przód bez wyginania lędźwi i wróć powoli.',
+  'guide.kneeling-ab-wheel-rollout.checks.0':
+    'Prowadź kółko prosto, nie odrywając kolan od podłogi.',
+  'guide.kneeling-ab-wheel-rollout.mistakes.0':
+    'Skróć ruch, jeśli wyginasz dolną część pleców.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Martwy ciąg rumuński na jednej nodze z hantlami',
   'guide.single-leg-dumbbell-rdl.setup.0':

@@ -18,6 +18,7 @@ export default {
     'Einarmiges Schulterdrücken an der scheibenbeladenen Maschine',
   'catalog.exercise.plate-loaded-kneeling-leg-curl':
     'Kniendes Beinbeugen an der scheibenbeladenen Maschine',
+  'catalog.exercise.kneeling-ab-wheel-rollout': 'Bauchroller aus dem Kniestand',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Einbeiniges rumänisches Kreuzheben mit Kurzhanteln',
   'catalog.exercise.bodyweight-glute-bridge': 'Glute Bridge ohne Zusatzgewicht',
@@ -219,6 +220,7 @@ export default {
   'catalog.equipment.bodyweight': 'Körpergewicht',
   'catalog.equipment.kettlebell': 'Kettlebell',
   'catalog.equipment.ez-bar': 'SZ-Stange',
+  'catalog.equipment.ab-wheel': 'Bauchroller',
   'catalog.equipment.resistance-band': 'Widerstandsband',
   'catalog.template.upper': 'Oberkörper',
   'catalog.template.push': 'Drücktraining',

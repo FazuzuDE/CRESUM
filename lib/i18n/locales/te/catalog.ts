@@ -14,6 +14,7 @@ export default {
     'ప్లేట్లు అమర్చే మెషిన్‌లో ఒక చేతితో షోల్డర్ ప్రెస్',
   'catalog.exercise.plate-loaded-kneeling-leg-curl':
     'ప్లేట్లు అమర్చే మెషిన్‌లో మోకరించి లెగ్ కర్ల్',
+  'catalog.exercise.kneeling-ab-wheel-rollout': 'మోకాళ్లపై అబ్ వీల్ రోల్‌అవుట్',
   'catalog.exercise.single-leg-dumbbell-rdl': 'డంబెల్స్‌తో ఒక కాలిపై రొమేనియన్ డెడ్‌లిఫ్ట్',
   'catalog.exercise.bodyweight-glute-bridge': 'శరీర బరువుతో గ్లూట్ బ్రిడ్జ్',
   'catalog.exercise.bodyweight-squat': 'శరీర బరువుతో స్క్వాట్',
@@ -190,6 +191,7 @@ export default {
   'catalog.equipment.bodyweight': 'శరీర బరువు',
   'catalog.equipment.kettlebell': 'కెటిల్‌బెల్',
   'catalog.equipment.ez-bar': 'ఈజెడ్ బార్',
+  'catalog.equipment.ab-wheel': 'అబ్ వీల్',
   'catalog.equipment.resistance-band': 'రెసిస్టెన్స్ బ్యాండ్',
   'catalog.template.upper': 'పైశరీరం',
   'catalog.template.push': 'నెట్టే వ్యాయామాల రోజు',

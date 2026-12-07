@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'kneeling-ab-wheel-rollout': [
+      'buikspierwiel op knieën',
+      'buikroller knielend',
+      'ab wheel op knieën',
+    ],
     'plate-loaded-kneeling-leg-curl': [
       'knielende leg curl',
       'knielende hamstring curl machine',
@@ -516,6 +521,7 @@ export default {
     ],
   },
   equipment: {
+    'ab-wheel': ['Buikspierwiel'],
     'chest-supported-t-bar-row-machine': [
       'T-bar row met borststeun',
       't-bar roeien met borststeun',

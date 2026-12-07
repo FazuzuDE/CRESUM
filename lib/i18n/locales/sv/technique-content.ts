@@ -95,6 +95,15 @@ export default {
     'Håll bäckenet stilla och stödknät på dynan. Registrera repetitioner för benet som flyttar rullen.',
   'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
     'Svinga inte hävarmen, lyft inte höfterna och räta inte ut knät ryckigt.',
+  'guide.kneeling-ab-wheel-rollout.scope': 'Utrullning på knä med maghjul',
+  'guide.kneeling-ab-wheel-rollout.setup.0':
+    'Ställ dig på knä med hjulet under axlarna.',
+  'guide.kneeling-ab-wheel-rollout.movement.0':
+    'Spänn magen, rulla fram utan att svanka och rulla tillbaka kontrollerat.',
+  'guide.kneeling-ab-wheel-rollout.checks.0':
+    'Håll knäna i golvet och rulla rakt.',
+  'guide.kneeling-ab-wheel-rollout.mistakes.0':
+    'Korta rörelsen om ländryggen svankar.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumänska marklyft på ett ben med hantlar',
   'guide.single-leg-dumbbell-rdl.setup.0':

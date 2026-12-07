@@ -16,6 +16,7 @@ export default {
     'プレートロード式ショルダープレス（片腕）',
   'catalog.exercise.plate-loaded-kneeling-leg-curl':
     'プレートロード式レッグカール（膝立ち）',
+  'catalog.exercise.kneeling-ab-wheel-rollout': '膝つき腹筋ローラー',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'ダンベル・片脚ルーマニアンデッドリフト',
   'catalog.exercise.bodyweight-glute-bridge': '自重グルートブリッジ',
@@ -213,6 +214,7 @@ export default {
   'catalog.equipment.bodyweight': '自重',
   'catalog.equipment.kettlebell': 'ケトルベル',
   'catalog.equipment.ez-bar': 'EZバー',
+  'catalog.equipment.ab-wheel': '腹筋ローラー',
   'catalog.equipment.resistance-band': 'レジスタンスバンド',
   'catalog.template.upper': '上半身',
   'catalog.template.push': 'プッシュの日',

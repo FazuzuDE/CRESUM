@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'kneeling-ab-wheel-rollout': [
+      'ab wheel berlutut',
+      'rol perut berlutut',
+      'roda perut',
+    ],
     'plate-loaded-kneeling-leg-curl': [
       'leg curl berlutut',
       'kneeling hamstring curl mesin',
@@ -463,6 +468,7 @@ export default {
     ],
   },
   equipment: {
+    'ab-wheel': ['Roda latihan perut'],
     'chest-supported-t-bar-row-machine': [
       'T-bar row dengan penyangga dada',
       'T bar row dengan sandaran dada',

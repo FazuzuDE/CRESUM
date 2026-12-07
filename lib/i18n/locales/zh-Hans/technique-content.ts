@@ -86,6 +86,14 @@ export default {
     '保持骨盆稳定，支撑膝盖留在软垫上。为移动滚垫的那条腿记录次数。',
   'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
     '不要借惯性摆动杠杆、抬起臀部或在回程中猛然伸直膝盖。',
+  'guide.kneeling-ab-wheel-rollout.scope': '跪姿健腹轮前滚',
+  'guide.kneeling-ab-wheel-rollout.setup.0':
+    '双膝跪地，将健腹轮置于肩部正下方。',
+  'guide.kneeling-ab-wheel-rollout.movement.0':
+    '收紧腹部，在腰部不反弓的范围内向前滚动，再稳稳拉回。',
+  'guide.kneeling-ab-wheel-rollout.checks.0':
+    '膝盖不离地，保持轮子沿直线移动。',
+  'guide.kneeling-ab-wheel-rollout.mistakes.0': '如果腰部反弓，缩短前滚距离。',
   'guide.single-leg-dumbbell-rdl.scope': '哑铃单腿罗马尼亚硬拉',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '双手各握一只哑铃，单脚站立，支撑腿膝盖微屈。',

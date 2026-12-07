@@ -92,6 +92,15 @@ export default {
     'कूल्हे स्थिर और सहारा देने वाला घुटना पैड पर रखें। दोहराव उसी पैर के लिए दर्ज करें जो रोलर हिलाता है।',
   'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
     'लीवर न झुलाएँ, कूल्हे न उठाएँ और लौटते समय घुटना झटके से सीधा न करें।',
+  'guide.kneeling-ab-wheel-rollout.scope': 'घुटनों के बल एब व्हील रोलआउट',
+  'guide.kneeling-ab-wheel-rollout.setup.0':
+    'घुटनों के बल बैठें और पहिया कंधों के नीचे रखें।',
+  'guide.kneeling-ab-wheel-rollout.movement.0':
+    'पेट कसें, कमर को मोड़े बिना पहिया आगे ले जाएँ और धीरे वापस लौटें।',
+  'guide.kneeling-ab-wheel-rollout.checks.0':
+    'घुटनों को ज़मीन पर रखें और पहिया सीधा चलाएँ।',
+  'guide.kneeling-ab-wheel-rollout.mistakes.0':
+    'कमर ज़्यादा झुके तो पहिया कम दूरी तक ले जाएँ।',
   'guide.single-leg-dumbbell-rdl.scope': 'डंबल से एक पैर पर रोमानियन डेडलिफ्ट',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'हर हाथ में एक डंबल लें। एक पैर पर खड़े हों और उसका घुटना थोड़ा मोड़ें।',

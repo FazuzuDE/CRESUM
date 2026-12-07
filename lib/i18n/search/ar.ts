@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'kneeling-ab-wheel-rollout': [
+      'عجلة البطن على الركبتين',
+      'عجلة تمارين البطن',
+      'رول البطن من الركوع',
+    ],
     'plate-loaded-kneeling-leg-curl': [
       'ليج كيرل ركوع',
       'ثني خلفية الفخذ من الركوع',
@@ -544,6 +549,7 @@ export default {
     ],
   },
   equipment: {
+    'ab-wheel': ['عجلة البطن'],
     'chest-supported-t-bar-row-machine': [
       'تجديف تي بار مع دعم الصدر',
       'سحب تي بار مع مسند الصدر',

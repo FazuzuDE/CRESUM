@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'kneeling-ab-wheel-rollout': [
+      'roda de abdominais de joelhos',
+      'roda abdominal',
+      'ab wheel de joelhos',
+    ],
     'plate-loaded-kneeling-leg-curl': [
       'leg curl de joelhos',
       'flexora de joelhos',
@@ -479,6 +484,7 @@ export default {
     ],
   },
   equipment: {
+    'ab-wheel': ['Roda abdominal'],
     'chest-supported-t-bar-row-machine': [
       'Remada com barra em T e apoio no peito',
       'remada T com apoio peitoral',

@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'kneeling-ab-wheel-rollout': [
+      'మోకాళ్లపై అబ్ రోలర్',
+      'పొట్ట వ్యాయామ చక్రం',
+      'అబ్ వీల్ మోకాళ్లపై',
+    ],
     'plate-loaded-kneeling-leg-curl': [
       'నీలింగ్ లెగ్ కర్ల్',
       'మోకరించి హామ్‌స్ట్రింగ్ కర్ల్',
@@ -607,6 +612,7 @@ export default {
     ],
   },
   equipment: {
+    'ab-wheel': ['అబ్ వీల్'],
     'chest-supported-t-bar-row-machine': [
       'ఛాతీ ఆధారంతో టీ-బార్ రో',
       'చెస్ట్ సపోర్టెడ్ టీ బార్ రో',

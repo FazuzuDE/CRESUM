@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'kneeling-ab-wheel-rollout': [
+      '膝コロ',
+      '膝つきアブローラー',
+      '腹筋ローラー 膝',
+      '腹筋ローラー膝つき',
+    ],
     'plate-loaded-kneeling-leg-curl': [
       'ニーリングレッグカール',
       '膝立ちハムストリングカール',
@@ -523,6 +529,7 @@ export default {
     ],
   },
   equipment: {
+    'ab-wheel': ['腹筋ローラー'],
     'chest-supported-t-bar-row-machine': [
       'チェストサポート付きTバーロー',
       'チェストサポーテッドTバーロウ',

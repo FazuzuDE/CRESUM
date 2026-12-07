@@ -16,6 +16,8 @@ export default {
     'Shoulder press a un braccio alla macchina a dischi',
   'catalog.exercise.plate-loaded-kneeling-leg-curl':
     'Leg curl in ginocchio alla macchina a dischi',
+  'catalog.exercise.kneeling-ab-wheel-rollout':
+    'Estensione in ginocchio con ruota per addominali',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Stacco rumeno su una gamba con manubri',
   'catalog.exercise.bodyweight-glute-bridge':
@@ -222,6 +224,7 @@ export default {
   'catalog.equipment.bodyweight': 'Corpo libero',
   'catalog.equipment.kettlebell': 'Kettlebell',
   'catalog.equipment.ez-bar': 'Bilanciere EZ',
+  'catalog.equipment.ab-wheel': 'Ruota per addominali',
   'catalog.equipment.resistance-band': 'Elastico',
   'catalog.template.upper': 'Parte superiore',
   'catalog.template.push': 'Giorno di spinta',

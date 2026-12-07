@@ -96,6 +96,14 @@ export default {
     'أبقِ الحوض ثابتاً والركبة الداعمة على الوسادة. سجّل التكرارات للساق التي تحرّك الأسطوانة.',
   'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
     'لا تؤرجح الرافعة ولا ترفع الحوض ولا تفرد الركبة فجأة عند العودة.',
+  'guide.kneeling-ab-wheel-rollout.scope': 'دحرجة عجلة البطن على الركبتين',
+  'guide.kneeling-ab-wheel-rollout.setup.0': 'اركع وضع العجلة أسفل الكتفين.',
+  'guide.kneeling-ab-wheel-rollout.movement.0':
+    'شد عضلات البطن ودحرج العجلة للأمام دون تقويس أسفل الظهر ثم ارجع ببطء.',
+  'guide.kneeling-ab-wheel-rollout.checks.0':
+    'أبق ركبتيك على الأرض والعجلة في مسار مستقيم.',
+  'guide.kneeling-ab-wheel-rollout.mistakes.0':
+    'قلل مدى الحركة إذا تقوس أسفل الظهر.',
   'guide.single-leg-dumbbell-rdl.scope':
     'الرفعة الميتة الرومانية بساق واحدة بالدمبل',
   'guide.single-leg-dumbbell-rdl.setup.0':
