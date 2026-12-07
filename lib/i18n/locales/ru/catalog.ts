@@ -15,6 +15,8 @@ export default {
     'Мах ногой назад с опорой на колено в тренажёре',
   'catalog.exercise.single-leg-seated-leg-curl':
     'Сгибание одной ноги сидя в тренажёре',
+  'catalog.exercise.single-arm-plate-loaded-shoulder-press':
+    'Жим от плеч одной рукой в тренажёре с дисками',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Румынская тяга на одной ноге с гантелями',
   'catalog.exercise.bodyweight-glute-bridge': 'Ягодичный мостик без веса',

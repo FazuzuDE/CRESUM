@@ -72,6 +72,16 @@ export default {
     'जाँघ पैड के नीचे और कूल्हे व पीठ सीट के सहारे रखें। दोहराव उसी पैर के लिए दर्ज करें जो रोलर हिलाता है।',
   'guide.single-leg-seated-leg-curl.mistakes.0':
     'कूल्हे न उठाएँ, रोलर न झुलाएँ और घुटना झटके से सीधा न करें।',
+  'guide.single-arm-plate-loaded-shoulder-press.scope':
+    'प्लेट वाली मशीन पर एक हाथ से शोल्डर प्रेस',
+  'guide.single-arm-plate-loaded-shoulder-press.setup.0':
+    'सीट ऐसी सेट करें कि हैंडल कंधे की ऊँचाई के पास हो। दोनों पैर जमीन पर रखें, पीठ टिकाएँ और खाली हाथ जाँघ पर रखें।',
+  'guide.single-arm-plate-loaded-shoulder-press.movement.0':
+    'धड़ घुमाए बिना काम करने वाला हैंडल लीवर के रास्ते पर ऊपर धकेलें, फिर धीरे कंधे की ऊँचाई तक नीचे लाएँ।',
+  'guide.single-arm-plate-loaded-shoulder-press.checks.0':
+    'कलाई को अग्रबाहु की सीध में और धड़ को स्थिर रखें। दोहराव उसी हाथ के लिए दर्ज करें जो लीवर हिलाता है।',
+  'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
+    'खाली हाथ से मदद न करें, कमर को अधिक न मोड़ें और लीवर को गिरने न दें।',
   'guide.single-leg-dumbbell-rdl.scope': 'डंबल से एक पैर पर रोमानियन डेडलिफ्ट',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'हर हाथ में एक डंबल लें। एक पैर पर खड़े हों और उसका घुटना थोड़ा मोड़ें।',

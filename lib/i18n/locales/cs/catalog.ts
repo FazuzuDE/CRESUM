@@ -12,6 +12,8 @@ export default {
     'Zanožování v kleku na stroji',
   'catalog.exercise.single-leg-seated-leg-curl':
     'Zakopávání vsedě jednou nohou na stroji',
+  'catalog.exercise.single-arm-plate-loaded-shoulder-press':
+    'Tlaky na ramena jednou rukou na kotoučovém stroji',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Rumunský mrtvý tah na jedné noze s jednoručkami',
   'catalog.exercise.bodyweight-glute-bridge': 'Hýžďový most s vlastní vahou',

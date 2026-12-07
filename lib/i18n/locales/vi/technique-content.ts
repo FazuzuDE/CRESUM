@@ -76,6 +76,16 @@ export default {
     'Giữ đùi dưới đệm, hông và lưng sát ghế. Ghi số lần cho chân di chuyển con lăn.',
   'guide.single-leg-seated-leg-curl.mistakes.0':
     'Không nhấc hông, vung con lăn hoặc duỗi gối đột ngột.',
+  'guide.single-arm-plate-loaded-shoulder-press.scope':
+    'Đẩy vai một tay trên máy gắn tạ đĩa',
+  'guide.single-arm-plate-loaded-shoulder-press.setup.0':
+    'Chỉnh ghế để tay cầm gần ngang vai. Đặt hai bàn chân trên sàn, tựa lưng vào ghế và đặt tay còn lại lên đùi.',
+  'guide.single-arm-plate-loaded-shoulder-press.movement.0':
+    'Đẩy tay cầm bên tập lên theo đường của đòn bẩy, không xoay thân. Hạ chậm về ngang vai.',
+  'guide.single-arm-plate-loaded-shoulder-press.checks.0':
+    'Giữ cổ tay thẳng hàng với cẳng tay và thân người ổn định. Ghi số lần cho tay di chuyển đòn bẩy.',
+  'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
+    'Không hỗ trợ bằng tay còn lại, không ưỡn thắt lưng và không thả rơi đòn bẩy.',
   'guide.single-leg-dumbbell-rdl.scope': 'Deadlift Romania một chân với tạ đơn',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'Cầm một quả tạ mỗi tay. Đứng trên một chân, hơi gập gối chân trụ.',

@@ -73,6 +73,16 @@ export default {
     'मांडी पॅडच्या खाली आणि नितंब व पाठ आसनाला टेकून ठेवा. रोलर हलवणाऱ्या पायासाठीच पुनरावृत्ती नोंदवा.',
   'guide.single-leg-seated-leg-curl.mistakes.0':
     'नितंब उचलू नका, रोलरला झोका देऊ नका आणि गुडघा झटक्याने सरळ करू नका.',
+  'guide.single-arm-plate-loaded-shoulder-press.scope':
+    'प्लेट लावायच्या मशीनवर एका हाताचा शोल्डर प्रेस',
+  'guide.single-arm-plate-loaded-shoulder-press.setup.0':
+    'हँडल खांद्याच्या उंचीजवळ येईल असे आसन लावा. दोन्ही पाय जमिनीवर, पाठ आधाराला आणि मोकळा हात मांडीवर ठेवा.',
+  'guide.single-arm-plate-loaded-shoulder-press.movement.0':
+    'धड न वळवता काम करणारे हँडल लीव्हरच्या मार्गाने वर ढकला. खांद्याच्या उंचीपर्यंत हळू खाली आणा.',
+  'guide.single-arm-plate-loaded-shoulder-press.checks.0':
+    'मनगट कोपराखालच्या हाताच्या रेषेत आणि धड स्थिर ठेवा. लीव्हर हलवणाऱ्या हातासाठीच पुनरावृत्ती नोंदवा.',
+  'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
+    'मोकळ्या हाताची मदत घेऊ नका, कंबर जास्त वाकवू नका आणि लीव्हर पडू देऊ नका.',
   'guide.single-leg-dumbbell-rdl.scope': 'डंबेलसह एका पायावर रोमानियन डेडलिफ्ट',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'प्रत्येक हातात एक डंबेल धरा. एका पायावर उभे राहा आणि त्या पायाचा गुडघा थोडा वाकवा.',

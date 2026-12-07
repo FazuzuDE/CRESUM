@@ -1,0 +1,41 @@
+{
+  "exerciseId": "single-arm-plate-loaded-shoulder-press",
+  "revision": 1,
+  "approvalDate": "2026-12-07",
+  "sourceStatus": "Owner-approved CRESUM frames. Only the working lever and its plates move. The free hand stays on the thigh in both frames. The manufacturer source is a comparable machine, not a confirmed identity.",
+  "techniqueReference": "https://www.lifefitness.com/en-us/catalog/strength-training/plate-loaded/plate-loaded-iso-lateral-shoulder-press",
+  "export": {
+    "width": 887,
+    "height": 887,
+    "format": "webp",
+    "quality": 92,
+    "effort": 6,
+    "resized": false
+  },
+  "frames": [
+    {
+      "original": "Single-arm-shoulder-press-male-start.png",
+      "originalSha256": "ddd695a1ca81ab6884a8dea8d2e180293c7818036cd5d32cac9ede1ff8526968",
+      "asset": "assets/exercises/single-arm-plate-loaded-shoulder-press/start.webp",
+      "assetSha256": "bde7f335da6c928e7a28d08cf9da40e861daa031444d5a6ff5195e4b1dbc1e75"
+    },
+    {
+      "original": "Single-arm-shoulder-press-male-finish.png",
+      "originalSha256": "70aafab1065b3e9bce227000c2516e1e41c6d021fe841184d7c90c9213456df4",
+      "asset": "assets/exercises/single-arm-plate-loaded-shoulder-press/finish.webp",
+      "assetSha256": "7344818cec3c6bb83aa4bf5da09679a56a42ddbe4007b33af903c750d3457ffb"
+    },
+    {
+      "original": "Single-arm-shoulder-press-female-start.png",
+      "originalSha256": "857fc6a8388f58d041920fc99fa5f043f39f2c732414e2e53fabc01d32141eef",
+      "asset": "assets/exercises/single-arm-plate-loaded-shoulder-press/female/start.webp",
+      "assetSha256": "df71d132dc3e4017141b1206d66561576302ebe137ed17e6a597d69e813974c5"
+    },
+    {
+      "original": "Single-arm-shoulder-press-female-finish.png",
+      "originalSha256": "dfd3fbac141dcbfe2ae1d0ad3a96804a16e057e2ca952432993a9d64b54c1f0b",
+      "asset": "assets/exercises/single-arm-plate-loaded-shoulder-press/female/finish.webp",
+      "assetSha256": "479a1bfde4ea1fe81e7c99aa5db87d0b4691c56a9618c19af66e4a20811aa7ac"
+    }
+  ]
+}

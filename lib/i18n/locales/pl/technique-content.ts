@@ -76,6 +76,16 @@ export default {
     'Trzymaj udo pod poduszką, a biodra i plecy przy siedzisku. Zapisuj powtórzenia nogi poruszającej wałkiem.',
   'guide.single-leg-seated-leg-curl.mistakes.0':
     'Nie unoś bioder, nie rozbujaj wałka i nie prostuj kolana szarpnięciem.',
+  'guide.single-arm-plate-loaded-shoulder-press.scope':
+    'Wyciskanie na barki jedną ręką na maszynie na talerze',
+  'guide.single-arm-plate-loaded-shoulder-press.setup.0':
+    'Ustaw siedzisko tak, aby uchwyt znajdował się w pobliżu wysokości barku. Trzymaj stopy na podłodze, plecy przy oparciu i wolną dłoń na udzie.',
+  'guide.single-arm-plate-loaded-shoulder-press.movement.0':
+    'Wyciskaj uchwyt w górę po torze dźwigni bez skręcania tułowia. Opuść powoli do wysokości barku.',
+  'guide.single-arm-plate-loaded-shoulder-press.checks.0':
+    'Trzymaj nadgarstek w linii z przedramieniem i tułów nieruchomo. Zapisuj powtórzenia ręki poruszającej dźwignią.',
+  'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
+    'Nie pomagaj wolną ręką, nie wyginaj lędźwi i nie pozwalaj dźwigni opaść.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Martwy ciąg rumuński na jednej nodze z hantlami',
   'guide.single-leg-dumbbell-rdl.setup.0':

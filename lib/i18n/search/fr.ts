@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'single-arm-plate-loaded-shoulder-press': [
+      'développé épaules unilatéral à disques',
+      'presse épaules un bras à disques',
+      'développé militaire à un bras sur machine à disques',
+    ],
     'single-leg-seated-leg-curl': [
       'leg curl assis une jambe',
       'curl ischios assis unilatéral',

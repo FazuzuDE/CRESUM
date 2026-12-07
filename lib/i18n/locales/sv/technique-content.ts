@@ -75,6 +75,16 @@ export default {
     'Håll låret under dynan och höfter och rygg mot sätet. Registrera repetitioner för benet som flyttar rullen.',
   'guide.single-leg-seated-leg-curl.mistakes.0':
     'Lyft inte höfterna, svinga inte rullen och räta inte ut knät ryckigt.',
+  'guide.single-arm-plate-loaded-shoulder-press.scope':
+    'Enarms axelpress i maskin med viktskivor',
+  'guide.single-arm-plate-loaded-shoulder-press.setup.0':
+    'Ställ in sätet så att handtaget är nära axelhöjd. Håll båda fötterna i golvet, ryggen mot stödet och den fria handen på låret.',
+  'guide.single-arm-plate-loaded-shoulder-press.movement.0':
+    'Pressa det arbetande handtaget upp längs hävarmens bana utan att vrida kroppen. Sänk långsamt till axelhöjd.',
+  'guide.single-arm-plate-loaded-shoulder-press.checks.0':
+    'Håll handleden i linje med underarmen och bålen stilla. Registrera repetitioner för armen som flyttar hävarmen.',
+  'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
+    'Hjälp inte till med den fria handen, svanka inte och släpp inte hävarmen.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumänska marklyft på ett ben med hantlar',
   'guide.single-leg-dumbbell-rdl.setup.0':

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'single-arm-plate-loaded-shoulder-press': [
+      'tek kol plate loaded shoulder press',
+      'plakalı makinede tek kol omuz presi',
+      'tek taraflı plakalı omuz press',
+    ],
     'single-leg-seated-leg-curl': [
       'oturarak tek bacak curl',
       'tek taraflı seated leg curl',

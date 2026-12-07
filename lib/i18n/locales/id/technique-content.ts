@@ -75,6 +75,16 @@ export default {
     'Jaga paha tetap di bawah bantalan serta pinggul dan punggung menempel pada dudukan. Catat repetisi untuk kaki yang menggerakkan rol.',
   'guide.single-leg-seated-leg-curl.mistakes.0':
     'Jangan angkat pinggul, ayun rol, atau luruskan lutut dengan hentakan.',
+  'guide.single-arm-plate-loaded-shoulder-press.scope':
+    'Shoulder press satu lengan di mesin pelat beban',
+  'guide.single-arm-plate-loaded-shoulder-press.setup.0':
+    'Atur kursi agar pegangan dekat dengan tinggi bahu. Jaga kedua kaki menapak, punggung bersandar, dan tangan bebas di paha.',
+  'guide.single-arm-plate-loaded-shoulder-press.movement.0':
+    'Dorong pegangan lengan yang bekerja ke atas mengikuti jalur tuas tanpa memutar badan. Turunkan perlahan sampai setinggi bahu.',
+  'guide.single-arm-plate-loaded-shoulder-press.checks.0':
+    'Jaga pergelangan tangan sejajar dengan lengan bawah dan badan tetap stabil. Catat repetisi untuk lengan yang menggerakkan tuas.',
+  'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
+    'Jangan bantu dengan tangan bebas, lengkungkan punggung bawah, atau biarkan tuas jatuh.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Deadlift Rumania satu kaki dengan dumbel',
   'guide.single-leg-dumbbell-rdl.setup.0':

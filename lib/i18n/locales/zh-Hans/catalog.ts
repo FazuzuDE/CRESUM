@@ -7,6 +7,7 @@ export default {
   'catalog.exercise.donkey-calf-raise-machine': '器械驴式提踵',
   'catalog.exercise.kneeling-glute-kickback-machine': '器械跪姿臀部后踢',
   'catalog.exercise.single-leg-seated-leg-curl': '器械坐姿单腿弯举',
+  'catalog.exercise.single-arm-plate-loaded-shoulder-press': '挂片器械单臂肩推',
   'catalog.exercise.single-leg-dumbbell-rdl': '哑铃单腿罗马尼亚硬拉',
   'catalog.exercise.bodyweight-glute-bridge': '自重臀桥',
   'catalog.exercise.bodyweight-squat': '徒手深蹲',

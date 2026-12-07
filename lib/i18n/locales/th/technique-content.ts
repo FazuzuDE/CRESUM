@@ -73,6 +73,16 @@ export default {
     'ให้ต้นขาอยู่ใต้เบาะ สะโพกและหลังแนบกับที่นั่ง บันทึกจำนวนครั้งสำหรับขาข้างที่ขยับลูกกลิ้ง',
   'guide.single-leg-seated-leg-curl.mistakes.0':
     'ไม่ยกสะโพก ไม่เหวี่ยงลูกกลิ้ง และไม่เหยียดเข่ากระชาก',
+  'guide.single-arm-plate-loaded-shoulder-press.scope':
+    'ดันไหล่แขนเดียวด้วยเครื่องใส่แผ่นน้ำหนัก',
+  'guide.single-arm-plate-loaded-shoulder-press.setup.0':
+    'ปรับเบาะให้มือจับอยู่ใกล้ระดับไหล่ วางเท้าทั้งสองข้างบนพื้น พิงหลัง และวางมือที่ไม่ได้ออกแรงบนต้นขา',
+  'guide.single-arm-plate-loaded-shoulder-press.movement.0':
+    'ดันมือจับข้างที่ออกแรงขึ้นตามแนวคันโยกโดยไม่บิดตัว แล้วค่อย ๆ ลดลงถึงระดับไหล่',
+  'guide.single-arm-plate-loaded-shoulder-press.checks.0':
+    'ให้ข้อมืออยู่ในแนวเดียวกับท่อนแขนและลำตัวอยู่นิ่ง บันทึกจำนวนครั้งสำหรับแขนที่ขยับคันโยก',
+  'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
+    'ไม่ใช้มืออีกข้างช่วย ไม่แอ่นเอว และไม่ปล่อยคันโยกตก',
   'guide.single-leg-dumbbell-rdl.scope': 'โรมาเนียนเดดลิฟต์ขาเดียวด้วยดัมเบล',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'ถือดัมเบลข้างละหนึ่งอัน ยืนขาเดียวและงอเข่าข้างที่รับน้ำหนักเล็กน้อย',

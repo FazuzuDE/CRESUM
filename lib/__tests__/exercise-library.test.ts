@@ -56,6 +56,7 @@ describe('canonical exercise metadata', () => {
               'donkey-calf-raise-machine',
               'kneeling-glute-kickback-machine',
               'single-leg-seated-leg-curl',
+              'single-arm-plate-loaded-shoulder-press',
               'single-leg-dumbbell-rdl',
               'lying-dumbbell-triceps-extension',
               'bodyweight-floor-reverse-crunch',

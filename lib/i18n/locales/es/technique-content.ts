@@ -77,6 +77,16 @@ export default {
     'Mantén el muslo debajo del cojín y la cadera y la espalda contra el asiento. Registra las repeticiones de la pierna que mueve el rodillo.',
   'guide.single-leg-seated-leg-curl.mistakes.0':
     'No levantes la cadera, no balancees el rodillo ni estires la rodilla de golpe.',
+  'guide.single-arm-plate-loaded-shoulder-press.scope':
+    'Press de hombro a un brazo en máquina de discos',
+  'guide.single-arm-plate-loaded-shoulder-press.setup.0':
+    'Ajusta el asiento para que el agarre quede cerca del hombro. Mantén ambos pies apoyados, la espalda contra el respaldo y la mano libre en el muslo.',
+  'guide.single-arm-plate-loaded-shoulder-press.movement.0':
+    'Empuja el agarre activo hacia arriba por la trayectoria de la palanca sin girar el tronco. Baja despacio hasta el hombro.',
+  'guide.single-arm-plate-loaded-shoulder-press.checks.0':
+    'Mantén la muñeca alineada con el antebrazo y el tronco quieto. Registra las repeticiones del brazo que mueve la palanca.',
+  'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
+    'No ayudes con la mano libre, no arquees la zona lumbar ni dejes caer la palanca.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Peso muerto rumano a una pierna con mancuernas',
   'guide.single-leg-dumbbell-rdl.setup.0':

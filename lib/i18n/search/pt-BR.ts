@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'single-arm-plate-loaded-shoulder-press': [
+      'desenvolvimento na máquina unilateral com anilhas',
+      'shoulder press unilateral anilhas',
+      'desenvolvimento de ombro uma mão com anilhas',
+    ],
     'single-leg-seated-leg-curl': [
       'cadeira flexora unilateral',
       'flexora sentada uma perna',

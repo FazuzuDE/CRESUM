@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'single-arm-plate-loaded-shoulder-press': [
+      'einarmiges schulterdrücken maschine mit scheiben',
+      'einarmige schulterpresse plate loaded',
+      'schulterdrücken einarmig hammer strength',
+    ],
     'single-leg-seated-leg-curl': [
       'sitzender beinbeuger einbeinig',
       'beinbeugen sitzend einbeinig',

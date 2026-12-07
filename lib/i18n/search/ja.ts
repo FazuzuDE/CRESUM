@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'single-arm-plate-loaded-shoulder-press': [
+      '片腕プレートロードショルダープレス',
+      'プレート式片手ショルダープレス',
+      '片腕アイソラテラルショルダープレス',
+    ],
     'single-leg-seated-leg-curl': [
       '片脚シーテッドレッグカール',
       '片脚座位レッグカール',

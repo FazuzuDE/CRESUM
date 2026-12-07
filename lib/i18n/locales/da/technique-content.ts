@@ -75,6 +75,16 @@ export default {
     'Hold låret under puden samt hofterne og ryggen mod sædet. Registrér gentagelser for benet, der flytter rullen.',
   'guide.single-leg-seated-leg-curl.mistakes.0':
     'Løft ikke hofterne, sving ikke rullen, og stræk ikke knæet med et ryk.',
+  'guide.single-arm-plate-loaded-shoulder-press.scope':
+    'Enarms skulderpres i maskine med vægtskiver',
+  'guide.single-arm-plate-loaded-shoulder-press.setup.0':
+    'Indstil sædet, så håndtaget er omtrent i skulderhøjde. Hold fødderne på gulvet, ryggen mod ryglænet og den frie hånd på låret.',
+  'guide.single-arm-plate-loaded-shoulder-press.movement.0':
+    'Pres arbejdshåndtaget op langs løftearmens bane uden at dreje overkroppen. Sænk langsomt til skulderhøjde.',
+  'guide.single-arm-plate-loaded-shoulder-press.checks.0':
+    'Hold håndleddet i linje med underarmen og overkroppen i ro. Registrér gentagelser for armen, der flytter løftearmen.',
+  'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
+    'Hjælp ikke med den frie hånd, svaj ikke i lænden, og lad ikke løftearmen falde.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumænsk dødløft på ét ben med håndvægte',
   'guide.single-leg-dumbbell-rdl.setup.0':

@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-arm-plate-loaded-shoulder-press': [
+      'ชอลเดอร์เพรสแขนเดียวเครื่องใส่แผ่น',
+      'ซิงเกิลอาร์มเพลตโหลดชอลเดอร์เพรส',
+      'เครื่องดันไหล่ข้างเดียวแผ่นน้ำหนัก',
+    ],
     'single-leg-seated-leg-curl': [
       'ซีทเต็ดเลกเคิร์ลขาเดียว',
       'เลกเคิร์ลนั่งข้างเดียว',

@@ -74,6 +74,16 @@ export default {
     '허벅지는 패드 아래, 엉덩이와 등은 좌석에 붙입니다. 롤러를 움직이는 다리의 반복을 기록합니다.',
   'guide.single-leg-seated-leg-curl.mistakes.0':
     '엉덩이를 들어 올리거나 롤러를 반동으로 움직이거나 무릎을 갑자기 펴지 않습니다.',
+  'guide.single-arm-plate-loaded-shoulder-press.scope':
+    '한 팔 플레이트 로드 숄더 프레스',
+  'guide.single-arm-plate-loaded-shoulder-press.setup.0':
+    '손잡이가 어깨 높이 근처에 오도록 좌석을 맞춥니다. 두 발을 바닥에 두고 등을 기대며, 반대 손은 허벅지에 올립니다.',
+  'guide.single-arm-plate-loaded-shoulder-press.movement.0':
+    '몸통을 비틀지 않고 운동하는 손잡이를 레버 궤적을 따라 위로 밉니다. 어깨 높이까지 천천히 내립니다.',
+  'guide.single-arm-plate-loaded-shoulder-press.checks.0':
+    '손목과 아래팔을 일직선으로 두고 몸통을 고정합니다. 레버를 움직이는 팔의 반복을 기록합니다.',
+  'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
+    '반대 손으로 돕거나 허리를 과하게 젖히거나 레버를 떨어뜨리지 않습니다.',
   'guide.single-leg-dumbbell-rdl.scope': '덤벨 싱글 레그 루마니안 데드리프트',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '양손에 덤벨을 하나씩 들고 한 발로 섭니다. 지지하는 다리의 무릎을 살짝 굽힙니다.',

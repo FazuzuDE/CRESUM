@@ -75,6 +75,16 @@ export default {
     'Houd je bovenbeen onder het kussen en houd heupen en rug tegen de zitting. Noteer herhalingen voor het been dat de rol beweegt.',
   'guide.single-leg-seated-leg-curl.mistakes.0':
     'Til je heupen niet op, zwaai de rol niet en strek je knie niet schoksgewijs.',
+  'guide.single-arm-plate-loaded-shoulder-press.scope':
+    'Schouderdrukken met één arm op een schijvenmachine',
+  'guide.single-arm-plate-loaded-shoulder-press.setup.0':
+    'Stel de zitting in zodat de handgreep op schouderhoogte is. Houd beide voeten op de vloer, je rug tegen de leuning en je vrije hand op je dij.',
+  'guide.single-arm-plate-loaded-shoulder-press.movement.0':
+    'Duw de werkende greep omhoog langs het pad van de hefboom zonder te draaien. Laat hem langzaam zakken tot schouderhoogte.',
+  'guide.single-arm-plate-loaded-shoulder-press.checks.0':
+    'Houd je pols in het verlengde van je onderarm en je romp stil. Noteer herhalingen voor de arm die de hefboom beweegt.',
+  'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
+    'Help niet met je vrije hand, trek je onderrug niet hol en laat de hefboom niet vallen.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Eenbenige Roemeense deadlift met dumbbells',
   'guide.single-leg-dumbbell-rdl.setup.0':

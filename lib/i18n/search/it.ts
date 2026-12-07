@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'single-arm-plate-loaded-shoulder-press': [
+      'shoulder press unilaterale a dischi',
+      'spinte spalle un braccio macchina a dischi',
+      'press spalla un braccio plate loaded',
+    ],
     'single-leg-seated-leg-curl': [
       'leg curl seduto unilaterale',
       'leg curl seduto una gamba',

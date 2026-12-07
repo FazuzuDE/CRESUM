@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'single-arm-plate-loaded-shoulder-press': [
+      '싱글 암 플레이트 로드 숄더 프레스',
+      '플레이트 머신 한 팔 숄더 프레스',
+      '한 손 원판 숄더 프레스',
+    ],
     'single-leg-seated-leg-curl': [
       '싱글 레그 시티드 레그 컬',
       '시티드 레그컬 한 다리',

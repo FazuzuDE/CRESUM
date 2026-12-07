@@ -75,6 +75,16 @@ export default {
     'Uyluğunu pedin altında, kalçalarını ve sırtını koltuğa dayalı tut. Tekrarları ruloyu hareket ettiren bacak için kaydet.',
   'guide.single-leg-seated-leg-curl.mistakes.0':
     'Kalçanı kaldırma, ruloyu sallama ve dizini birden düzleştirme.',
+  'guide.single-arm-plate-loaded-shoulder-press.scope':
+    'Plaka yüklemeli makinede tek kol omuz press',
+  'guide.single-arm-plate-loaded-shoulder-press.setup.0':
+    'Koltuğu tutamak omuz hizasına yakın olacak şekilde ayarla. İki ayağını yere bas, sırtını desteğe daya ve boş elini uyluğuna koy.',
+  'guide.single-arm-plate-loaded-shoulder-press.movement.0':
+    'Çalışan tutamağı gövdeni döndürmeden kolun izlediği hat boyunca yukarı it. Omuz hizasına yavaşça indir.',
+  'guide.single-arm-plate-loaded-shoulder-press.checks.0':
+    'Bileğini ön kolunla hizalı, gövdeni sabit tut. Tekrarları kolu hareket ettiren kolun için kaydet.',
+  'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
+    'Boş elinle yardım etme, belini çukurlaştırma ve makinenin kolunu düşürme.',
   'guide.single-leg-dumbbell-rdl.scope': 'Dambıllarla tek bacak Romen deadlift',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'Her eline bir dambıl al. Bir ayağın üzerinde, destek dizin hafif bükülü dur.',

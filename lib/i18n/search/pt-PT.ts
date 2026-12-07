@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-arm-plate-loaded-shoulder-press': [
+      'press de ombros unilateral na máquina de discos',
+      'press de ombro um braço com discos',
+      'shoulder press a um braço em máquina com discos',
+    ],
     'single-leg-seated-leg-curl': [
       'leg curl sentado unilateral',
       'flexão de perna sentado unilateral',

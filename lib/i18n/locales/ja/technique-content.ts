@@ -75,6 +75,16 @@ export default {
     '太ももをパッドの下に置き、腰と背中をシートに付けます。ローラーを動かす側の脚に回数を記録します。',
   'guide.single-leg-seated-leg-curl.mistakes.0':
     '腰を浮かせたり、反動を使ったり、膝を急に伸ばしたりしないでください。',
+  'guide.single-arm-plate-loaded-shoulder-press.scope':
+    'プレートロード式ショルダープレス（片腕）',
+  'guide.single-arm-plate-loaded-shoulder-press.setup.0':
+    'グリップが肩の高さに来るようにシートを調整します。両足を床に付け、背中を背もたれに付け、使わない手は太ももに置きます。',
+  'guide.single-arm-plate-loaded-shoulder-press.movement.0':
+    '体幹をひねらず、動かす側のグリップをレバーの軌道に沿って押し上げます。肩の高さまでゆっくり下ろします。',
+  'guide.single-arm-plate-loaded-shoulder-press.checks.0':
+    '手首と前腕を一直線に保ち、体を動かしません。レバーを動かす側の腕に回数を記録します。',
+  'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
+    '反対の手で補助したり、腰を反らしたり、レバーを落としたりしないでください。',
   'guide.single-leg-dumbbell-rdl.scope':
     'ダンベル・片脚ルーマニアンデッドリフト',
   'guide.single-leg-dumbbell-rdl.setup.0':

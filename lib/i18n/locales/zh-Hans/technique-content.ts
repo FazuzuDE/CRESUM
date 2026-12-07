@@ -68,6 +68,15 @@ export default {
     '大腿留在压垫下，臀部和背部贴住座椅。为移动滚垫的那条腿记录次数。',
   'guide.single-leg-seated-leg-curl.mistakes.0':
     '不要抬起臀部、借惯性摆动滚垫或猛然伸直膝盖。',
+  'guide.single-arm-plate-loaded-shoulder-press.scope': '挂片器械单臂肩推',
+  'guide.single-arm-plate-loaded-shoulder-press.setup.0':
+    '调整座椅，使握把接近肩高。双脚踩地、背部贴靠背，空闲手放在大腿上。',
+  'guide.single-arm-plate-loaded-shoulder-press.movement.0':
+    '沿杠杆轨迹向上推起训练侧握把，不转动躯干，再缓慢降至肩高。',
+  'guide.single-arm-plate-loaded-shoulder-press.checks.0':
+    '手腕与前臂保持一条直线，躯干稳定。为移动杠杆的手臂记录次数。',
+  'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
+    '不要用空闲手助力，不要过度反弓下背，也不要让杠杆掉下。',
   'guide.single-leg-dumbbell-rdl.scope': '哑铃单腿罗马尼亚硬拉',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '双手各握一只哑铃，单脚站立，支撑腿膝盖微屈。',

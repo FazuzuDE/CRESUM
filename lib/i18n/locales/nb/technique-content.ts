@@ -75,6 +75,16 @@ export default {
     'Hold låret under puten og bekken og rygg mot setet. Registrer repetisjoner for beinet som flytter rullen.',
   'guide.single-leg-seated-leg-curl.mistakes.0':
     'Ikke løft hoftene, sving rullen eller strekk kneet brått.',
+  'guide.single-arm-plate-loaded-shoulder-press.scope':
+    'Enarms skulderpress i maskin med vektskiver',
+  'guide.single-arm-plate-loaded-shoulder-press.setup.0':
+    'Juster setet så håndtaket er omtrent i skulderhøyde. Ha begge føttene på gulvet, ryggen mot støtten og den frie hånden på låret.',
+  'guide.single-arm-plate-loaded-shoulder-press.movement.0':
+    'Press arbeidshåndtaket opp langs spakens bane uten å vri overkroppen. Senk rolig til skulderhøyde.',
+  'guide.single-arm-plate-loaded-shoulder-press.checks.0':
+    'Hold håndleddet på linje med underarmen og overkroppen i ro. Registrer repetisjoner for armen som flytter spaken.',
+  'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
+    'Ikke hjelp til med den frie hånden, svai i korsryggen eller slipp spaken.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Ettbeins rumensk markløft med manualer',
   'guide.single-leg-dumbbell-rdl.setup.0':

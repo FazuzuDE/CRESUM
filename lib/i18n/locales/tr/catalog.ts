@@ -12,6 +12,8 @@ export default {
   'catalog.exercise.kneeling-glute-kickback-machine':
     'Makinede diz üstü kalça itişi',
   'catalog.exercise.single-leg-seated-leg-curl': 'Oturarak tek bacak leg curl',
+  'catalog.exercise.single-arm-plate-loaded-shoulder-press':
+    'Plaka yüklemeli makinede tek kol omuz press',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Dambıllarla tek bacak Romen deadlift',
   'catalog.exercise.bodyweight-glute-bridge': 'Vücut ağırlığıyla kalça köprüsü',

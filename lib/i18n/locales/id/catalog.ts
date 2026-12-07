@@ -12,6 +12,8 @@ export default {
   'catalog.exercise.kneeling-glute-kickback-machine':
     'Kneeling glute kickback dengan mesin',
   'catalog.exercise.single-leg-seated-leg-curl': 'Seated leg curl satu kaki',
+  'catalog.exercise.single-arm-plate-loaded-shoulder-press':
+    'Shoulder press satu lengan di mesin pelat beban',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Deadlift Rumania satu kaki dengan dumbel',
   'catalog.exercise.bodyweight-glute-bridge': 'Glute Bridge dengan Berat Badan',

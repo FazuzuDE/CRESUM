@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'single-arm-plate-loaded-shoulder-press': [
+      'đẩy vai máy tạ đĩa một tay',
+      'shoulder press một tay tạ đĩa',
+      'máy đẩy vai đơn bên gắn đĩa tạ',
+    ],
     'single-leg-seated-leg-curl': [
       'cuốn đùi sau một chân ngồi',
       'seated leg curl một chân',

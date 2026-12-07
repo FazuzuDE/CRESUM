@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'single-arm-plate-loaded-shoulder-press': [
+      'one arm plate loaded shoulder press',
+      'single-arm machine shoulder press',
+      'unilateral plate-loaded overhead press',
+      'one arm iso lateral shoulder press',
+    ],
     'single-leg-seated-leg-curl': [
       'single leg seated curl',
       'single-leg seated hamstring curl',

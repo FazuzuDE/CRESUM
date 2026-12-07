@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'single-arm-plate-loaded-shoulder-press': [
+      'jednorącz wyciskanie na barki maszyna talerze',
+      'wyciskanie barków jednorącz na talerze',
+      'maszyna talerzowa shoulder press jedną ręką',
+    ],
     'single-leg-seated-leg-curl': [
       'uginanie nogi siedząc jednonóż',
       'jednostronne uginanie nóg siedząc',
