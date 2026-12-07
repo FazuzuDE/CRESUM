@@ -46,6 +46,15 @@ export default {
     'मनगटे हातांच्या खालच्या भागाच्या रेषेत आणि खांदे पॅडवर ठेवा.',
   'guide.plate-loaded-decline-chest-press.mistakes.0':
     'खांदे उचलू नका किंवा नितंब सीटवरून वर करू नका.',
+  'guide.donkey-calf-raise-machine.scope': 'डॉन्की मशीनवर काफ रेझ',
+  'guide.donkey-calf-raise-machine.setup.0':
+    'दोन्ही पायांचे चवडे पायरीवर ठेवा आणि टाचा मोकळ्या ठेवा. पॅड नितंबांच्या मागे लावा आणि कोपराखालचे हात आधारांवर ठेवा.',
+  'guide.donkey-calf-raise-machine.movement.0':
+    'चवड्यांवर उंच या आणि नंतर टाचा आरामात व नियंत्रणात शक्य तितक्या हळू खाली आणा.',
+  'guide.donkey-calf-raise-machine.checks.0':
+    'गुडघे किंचित वाकलेले आणि धड स्थिर ठेवा. दोन्ही चवड्यांवर समान दाब द्या.',
+  'guide.donkey-calf-raise-machine.mistakes.0':
+    'तळाशी उसळी घेऊ नका, नितंब हलवू नका आणि घोटे बाहेर वळू देऊ नका.',
   'guide.single-leg-dumbbell-rdl.scope': 'डंबेलसह एका पायावर रोमानियन डेडलिफ्ट',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'प्रत्येक हातात एक डंबेल धरा. एका पायावर उभे राहा आणि त्या पायाचा गुडघा थोडा वाकवा.',

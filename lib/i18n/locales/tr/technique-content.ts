@@ -47,6 +47,15 @@ export default {
     'El bileklerini ön kollarla aynı hizada, omuzları pede dayalı tutun.',
   'guide.plate-loaded-decline-chest-press.mistakes.0':
     'Omuzlarınızı yukarı çekmeyin ve kalçanızı koltuktan kaldırmayın.',
+  'guide.donkey-calf-raise-machine.scope': 'Donkey makinesinde baldır kaldırma',
+  'guide.donkey-calf-raise-machine.setup.0':
+    'Ayaklarının ön kısmını basamağa koyup topuklarını boşta bırak. Pedi kalçanın arkasına yerleştir, ön kollarını desteklere daya.',
+  'guide.donkey-calf-raise-machine.movement.0':
+    'Ayak uçlarında yüksel, sonra topuklarını rahatça ve kontrollü indirebildiğin kadar yavaşça indir.',
+  'guide.donkey-calf-raise-machine.checks.0':
+    'Dizlerini hafif bükülü, gövdeni sabit tut. İki ayağına da eşit bas.',
+  'guide.donkey-calf-raise-machine.mistakes.0':
+    'Altta sekme, kalçanı sallama ve ayak bileklerinin dışa devrilmesine izin verme.',
   'guide.single-leg-dumbbell-rdl.scope': 'Dambıllarla tek bacak Romen deadlift',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'Her eline bir dambıl al. Bir ayağın üzerinde, destek dizin hafif bükülü dur.',

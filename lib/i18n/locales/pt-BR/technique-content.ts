@@ -48,6 +48,16 @@ export default {
     'Alinhe os punhos aos antebraços e mantenha os ombros no encosto.',
   'guide.plate-loaded-decline-chest-press.mistakes.0':
     'Não encolha os ombros nem tire o quadril do assento.',
+  'guide.donkey-calf-raise-machine.scope':
+    'Elevação de panturrilhas na máquina burrinho',
+  'guide.donkey-calf-raise-machine.setup.0':
+    'Apoie a parte da frente dos pés no degrau, com os calcanhares livres. Encoste a almofada na parte de trás do quadril e apoie os antebraços.',
+  'guide.donkey-calf-raise-machine.movement.0':
+    'Suba na ponta dos pés e abaixe devagar os calcanhares até onde conseguir controlar sem desconforto.',
+  'guide.donkey-calf-raise-machine.checks.0':
+    'Mantenha os joelhos levemente flexionados e o tronco firme. Distribua a pressão entre os dois pés.',
+  'guide.donkey-calf-raise-machine.mistakes.0':
+    'Não quique embaixo, não balance o quadril nem deixe os tornozelos virarem para fora.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Levantamento terra romeno unilateral com halteres',
   'guide.single-leg-dumbbell-rdl.setup.0':

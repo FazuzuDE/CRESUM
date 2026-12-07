@@ -8,6 +8,8 @@ export default {
     'Extension inversée des hanches à la machine à rouleau',
   'catalog.exercise.plate-loaded-decline-chest-press':
     'Développé décliné à la machine à disques',
+  'catalog.exercise.donkey-calf-raise-machine':
+    'Extensions des mollets à la machine donkey',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Soulevé de terre roumain sur une jambe avec haltères',
   'catalog.exercise.bodyweight-glute-bridge': 'Pont fessier au poids du corps',

@@ -47,6 +47,15 @@ export default {
     '手首を前腕と一直線にし、肩を背もたれにつけたままにします。',
   'guide.plate-loaded-decline-chest-press.mistakes.0':
     '肩をすくめたり、お尻を座面から浮かせたりしないでください。',
+  'guide.donkey-calf-raise-machine.scope': 'ドンキーカーフレイズマシン',
+  'guide.donkey-calf-raise-machine.setup.0':
+    '足の指の付け根をステップに載せ、かかとは浮かせます。骨盤の後ろにパッドを当て、前腕を台に置きます。',
+  'guide.donkey-calf-raise-machine.movement.0':
+    'つま先立ちになり、無理なくコントロールできる範囲まで、かかとをゆっくり下ろします。',
+  'guide.donkey-calf-raise-machine.checks.0':
+    '膝は軽く曲げ、体幹を動かさず、左右の足の前側に均等に力をかけます。',
+  'guide.donkey-calf-raise-machine.mistakes.0':
+    '下で反動をつけたり、腰を振ったり、足首を外側に傾けたりしないでください。',
   'guide.single-leg-dumbbell-rdl.scope':
     'ダンベル・片脚ルーマニアンデッドリフト',
   'guide.single-leg-dumbbell-rdl.setup.0':

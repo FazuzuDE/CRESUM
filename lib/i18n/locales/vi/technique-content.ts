@@ -47,6 +47,15 @@ export default {
     'Giữ cổ tay thẳng với cẳng tay và vai tựa vào đệm.',
   'guide.plate-loaded-decline-chest-press.mistakes.0':
     'Không nhún vai hay nhấc hông khỏi ghế.',
+  'guide.donkey-calf-raise-machine.scope': 'Nhón gót trên máy donkey',
+  'guide.donkey-calf-raise-machine.setup.0':
+    'Đặt phần trước bàn chân lên bậc, để gót tự do. Tựa đệm vào phía sau hông và đặt cẳng tay lên giá đỡ.',
+  'guide.donkey-calf-raise-machine.movement.0':
+    'Nhón gót lên rồi hạ gót chậm trong biên độ thoải mái và kiểm soát được.',
+  'guide.donkey-calf-raise-machine.checks.0':
+    'Giữ đầu gối hơi chùng và thân người ổn định. Dồn lực đều lên phần trước hai bàn chân.',
+  'guide.donkey-calf-raise-machine.mistakes.0':
+    'Không nhún bật ở điểm thấp, lắc hông hay để cổ chân nghiêng ra ngoài.',
   'guide.single-leg-dumbbell-rdl.scope': 'Deadlift Romania một chân với tạ đơn',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'Cầm một quả tạ mỗi tay. Đứng trên một chân, hơi gập gối chân trụ.',

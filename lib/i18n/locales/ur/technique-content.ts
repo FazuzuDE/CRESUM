@@ -47,6 +47,15 @@ export default {
     'کلائیاں بازو کے نچلے حصے کی سیدھ میں اور کندھے پیڈ سے لگے رکھیں۔',
   'guide.plate-loaded-decline-chest-press.mistakes.0':
     'کندھے نہ اچکائیں اور کولہے نشست سے نہ اٹھائیں۔',
+  'guide.donkey-calf-raise-machine.scope': 'ڈونکی مشین پر پنڈلی اٹھانا',
+  'guide.donkey-calf-raise-machine.setup.0':
+    'پنجے سیڑھی پر رکھیں اور ایڑیاں آزاد چھوڑیں۔ پیڈ کولہوں کے پچھلے حصے پر رکھیں اور ساعد سہاروں پر ٹکائیں۔',
+  'guide.donkey-calf-raise-machine.movement.0':
+    'پنجوں پر اٹھیں، پھر ایڑیاں آہستہ اتنی نیچے لائیں جتنا آرام سے قابو میں رکھ سکیں۔',
+  'guide.donkey-calf-raise-machine.checks.0':
+    'گھٹنے قدرے مڑے اور دھڑ ساکن رکھیں۔ دونوں پنجوں پر برابر دباؤ رکھیں۔',
+  'guide.donkey-calf-raise-machine.mistakes.0':
+    'نیچے اچھلیں نہیں، کولہے نہ جھلائیں اور ٹخنوں کو باہر کی طرف نہ لڑھکنے دیں۔',
   'guide.single-leg-dumbbell-rdl.scope': 'ایک ٹانگ پر ڈمبل رومانی ڈیڈ لفٹ',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'ہر ہاتھ میں ایک ڈمبل لیں۔ ایک پاؤں پر کھڑے ہوں اور سہارا دینے والا گھٹنا ذرا موڑیں۔',

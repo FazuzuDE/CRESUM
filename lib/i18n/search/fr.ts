@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'donkey-calf-raise-machine': [
+      'mollets donkey',
+      'extension mollet donkey',
+      'élévations des mollets à la machine âne',
+    ],
     'plate-loaded-decline-chest-press': [
       'développé décliné à la machine',
       'presse pectorale déclinée',

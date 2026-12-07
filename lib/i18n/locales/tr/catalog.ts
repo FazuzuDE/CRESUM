@@ -7,6 +7,8 @@ export default {
     'Silindirli makinede ters hiperekstansiyon',
   'catalog.exercise.plate-loaded-decline-chest-press':
     'Plaka yüklemeli makinede aşağı açılı göğüs presi',
+  'catalog.exercise.donkey-calf-raise-machine':
+    'Donkey makinesinde baldır kaldırma',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Dambıllarla tek bacak Romen deadlift',
   'catalog.exercise.bodyweight-glute-bridge': 'Vücut ağırlığıyla kalça köprüsü',

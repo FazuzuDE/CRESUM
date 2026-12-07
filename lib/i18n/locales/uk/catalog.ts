@@ -9,6 +9,8 @@ export default {
     'Зворотна гіперекстензія в тренажері з валиком',
   'catalog.exercise.plate-loaded-decline-chest-press':
     'Жим від грудей у тренажері під від’ємним кутом',
+  'catalog.exercise.donkey-calf-raise-machine':
+    'Підйом на носки в тренажері «Ослик»',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Румунська тяга на одній нозі з гантелями',
   'catalog.exercise.bodyweight-glute-bridge': 'Сідничний місток без ваги',

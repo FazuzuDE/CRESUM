@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'donkey-calf-raise-machine': [
+      'aasipohjenousut',
+      'donkey pohjenousu',
+      'pohjenousu aasilaitteessa',
+    ],
     'plate-loaded-decline-chest-press': [
       'alaviisto rintapunnerrus',
       'alaviistopunnerrus laitteessa',

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'donkey-calf-raise-machine': [
+      'donkey calf raise makinesi',
+      'eşek baldır kaldırma',
+      'donkey baldır',
+    ],
     'plate-loaded-decline-chest-press': [
       'decline chest press makinesi',
       'negatif açılı göğüs presi',

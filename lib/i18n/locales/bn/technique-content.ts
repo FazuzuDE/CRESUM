@@ -47,6 +47,15 @@ export default {
     'কবজি বাহুর নিচের অংশের সঙ্গে সোজা রাখুন এবং কাঁধ প্যাডে রাখুন।',
   'guide.plate-loaded-decline-chest-press.mistakes.0':
     'কাঁধ তুলবেন না বা সিট থেকে নিতম্ব উঠাবেন না।',
+  'guide.donkey-calf-raise-machine.scope': 'ডঙ্কি মেশিনে কাফ রেইজ',
+  'guide.donkey-calf-raise-machine.setup.0':
+    'পায়ের সামনের অংশ ধাপে রাখুন, গোড়ালি মুক্ত রাখুন। প্যাডটি নিতম্বের পেছনে রাখুন এবং বাহুর নিচের অংশ সাপোর্টে ঠেকান।',
+  'guide.donkey-calf-raise-machine.movement.0':
+    'পায়ের আঙুলের ওপর ভর দিয়ে উঠুন, তারপর আরামদায়ক ও নিয়ন্ত্রিত সীমা পর্যন্ত গোড়ালি ধীরে নামান।',
+  'guide.donkey-calf-raise-machine.checks.0':
+    'হাঁটু সামান্য ভাঁজ করে ধড় স্থির রাখুন। দুই পায়ের সামনের অংশে সমান চাপ দিন।',
+  'guide.donkey-calf-raise-machine.mistakes.0':
+    'নিচে বাউন্স করবেন না, নিতম্ব দোলাবেন না এবং গোড়ালির জয়েন্ট বাইরে কাত হতে দেবেন না।',
   'guide.single-leg-dumbbell-rdl.scope':
     'ডাম্বেল দিয়ে এক পায়ে রোমানিয়ান ডেডলিফট',
   'guide.single-leg-dumbbell-rdl.setup.0':

@@ -8,6 +8,8 @@ export default {
     'Hiperextensão reversa na máquina com rolo',
   'catalog.exercise.plate-loaded-decline-chest-press':
     'Supino declinado na máquina com anilhas',
+  'catalog.exercise.donkey-calf-raise-machine':
+    'Elevação de panturrilhas na máquina burrinho',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Levantamento terra romeno unilateral com halteres',
   'catalog.exercise.bodyweight-glute-bridge':

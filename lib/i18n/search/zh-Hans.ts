@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'donkey-calf-raise-machine': [
+      '驴式提踵',
+      '驴式提踵机',
+      '驴式提脚跟',
+      '驴式练小腿',
+    ],
     'plate-loaded-decline-chest-press': [
       '器械下斜推胸',
       '挂片式下斜推胸',

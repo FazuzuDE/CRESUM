@@ -745,6 +745,15 @@ export const exerciseLibrary = [
     movementPattern: 'isolation',
   }),
   exercise({
+    id: 'donkey-calf-raise-machine',
+    name: 'Donkey Calf Raise Machine',
+    measurement: 'repetitions',
+    primaryMuscles: ['calves'],
+    secondaryMuscles: [],
+    equipment: ['machine'],
+    movementPattern: 'isolation',
+  }),
+  exercise({
     id: 'standing-calf-raise',
     name: 'Standing Calf Raise',
     primaryMuscles: ['calves'],

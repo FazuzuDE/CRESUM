@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'donkey-calf-raise-machine': [
+      'ডনকি কাফ রেজ',
+      'ডঙ্কি কাফ রেজ',
+      'ডঙ্কি কাফ মেশিন',
+    ],
     'plate-loaded-decline-chest-press': [
       'ডিক্লাইন চেস্ট প্রেস মেশিন',
       'প্লেট লোডেড ডিক্লাইন প্রেস',

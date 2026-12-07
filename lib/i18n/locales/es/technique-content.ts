@@ -48,6 +48,16 @@ export default {
     'Alinea las muñecas con los antebrazos y mantén los hombros apoyados.',
   'guide.plate-loaded-decline-chest-press.mistakes.0':
     'No encojas los hombros ni despegues la cadera del asiento.',
+  'guide.donkey-calf-raise-machine.scope':
+    'Elevación de talones en máquina tipo burro',
+  'guide.donkey-calf-raise-machine.setup.0':
+    'Coloca la parte delantera de los pies sobre el escalón, con los talones libres. Apoya la almohadilla en la parte posterior de la pelvis y los antebrazos en los soportes.',
+  'guide.donkey-calf-raise-machine.movement.0':
+    'Eleva los talones y bájalos despacio hasta donde puedas controlar el movimiento sin molestias.',
+  'guide.donkey-calf-raise-machine.checks.0':
+    'Mantén las rodillas ligeramente flexionadas y el tronco quieto. Reparte la presión entre ambos antepiés.',
+  'guide.donkey-calf-raise-machine.mistakes.0':
+    'No rebotes abajo, no balancees la cadera ni dejes que los tobillos se inclinen hacia fuera.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Peso muerto rumano a una pierna con mancuernas',
   'guide.single-leg-dumbbell-rdl.setup.0':

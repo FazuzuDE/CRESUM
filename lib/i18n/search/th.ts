@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'donkey-calf-raise-machine': [
+      'ดองกี้คาล์ฟเรส',
+      'ดองกีคาล์ฟเรซ',
+      'เครื่องเขย่งดองกี้',
+    ],
     'plate-loaded-decline-chest-press': [
       'ดิไคลน์เชสต์เพรสเครื่อง',
       'ดันอกล่างเครื่อง',

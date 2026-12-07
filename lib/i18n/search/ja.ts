@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'donkey-calf-raise-machine': [
+      'ドンキーカーフレイズ',
+      'ドンキー・カーフレイズ',
+      'ドンキー式カーフレイズ',
+    ],
     'plate-loaded-decline-chest-press': [
       'デクラインチェストプレスマシン',
       'プレートロード式デクラインプレス',

@@ -8,6 +8,8 @@ export default {
     'Reverse Hyperextension an der Rollenmaschine',
   'catalog.exercise.plate-loaded-decline-chest-press':
     'Negatives Brustdrücken an der scheibenbeladenen Maschine',
+  'catalog.exercise.donkey-calf-raise-machine':
+    'Wadenheben an der Donkey-Maschine',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Einbeiniges rumänisches Kreuzheben mit Kurzhanteln',
   'catalog.exercise.bodyweight-glute-bridge': 'Glute Bridge ohne Zusatzgewicht',
