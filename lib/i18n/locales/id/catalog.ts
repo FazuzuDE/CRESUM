@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.single-leg-dumbbell-rdl':
+    'Deadlift Rumania satu kaki dengan dumbel',
   'catalog.exercise.bodyweight-glute-bridge': 'Glute Bridge dengan Berat Badan',
   'catalog.exercise.bodyweight-squat': 'Squat dengan berat badan',
   'catalog.exercise.dead-bug': 'Dead bug telentang',

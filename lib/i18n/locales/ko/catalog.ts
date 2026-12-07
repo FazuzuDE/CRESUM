@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.single-leg-dumbbell-rdl':
+    '덤벨 싱글 레그 루마니안 데드리프트',
   'catalog.exercise.bodyweight-glute-bridge': '맨몸 글루트 브리지',
   'catalog.exercise.bodyweight-squat': '맨몸 스쿼트',
   'catalog.exercise.dead-bug': '데드버그',

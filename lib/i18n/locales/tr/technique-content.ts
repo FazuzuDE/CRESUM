@@ -1,4 +1,13 @@
 export default {
+  'guide.single-leg-dumbbell-rdl.scope': 'Dambıllarla tek bacak Romen deadlift',
+  'guide.single-leg-dumbbell-rdl.setup.0':
+    'Her eline bir dambıl al. Bir ayağın üzerinde, destek dizin hafif bükülü dur.',
+  'guide.single-leg-dumbbell-rdl.movement.0':
+    'Kalçanı geriye gönderirken boş bacağını arkaya uzat. Dambılları destek bacağına yakın tut ve kontrollü doğrul.',
+  'guide.single-leg-dumbbell-rdl.checks.0':
+    'Kalçanı düz, omurganı nötr tut. Tekrarları destek bacağına göre kaydet.',
+  'guide.single-leg-dumbbell-rdl.mistakes.0':
+    'Kalçanı döndürme, sırtını yuvarlama ve yere uzanmaya çalışma.',
   'guide.bodyweight-glute-bridge.scope': 'Vücut ağırlığıyla kalça köprüsü',
   'guide.bodyweight-glute-bridge.setup.0':
     'Dizlerinizi büküp ayaklarınızı kalça genişliğinde yere basarak sırtüstü yatın. Kollarınız yanlarda olsun.',

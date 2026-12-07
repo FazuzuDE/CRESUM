@@ -5962,5 +5962,77 @@
     "context": "TemplateExpression/JsxExpression/JsxAttribute:key/JsxAttributes/JsxSelfClosingElement",
     "kind": "internal",
     "reason": "Unique React editor key scoped to its program assignment."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 676,
+    "text": "Single-Leg Dumbbell Romanian Deadlift",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1580,
+    "text": "Single-Leg Dumbbell Romanian Deadlift",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'single-leg-dumbbell-rdl'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1582,
+    "text": "Hold one dumbbell in each hand. Stand on one foot with that knee slightly bent.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'single-leg-dumbbell-rdl'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1585,
+    "text": "Hinge at the hip as the free leg reaches back. Keep the weights close to the supporting leg, then return to standing with control.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'single-leg-dumbbell-rdl'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1588,
+    "text": "Keep your hips level and your back neutral. Log each side by the supporting leg.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'single-leg-dumbbell-rdl'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1591,
+    "text": "Do not twist your pelvis, round your back, or reach for the floor.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'single-leg-dumbbell-rdl'",
+    "kind": "canonical",
+    "reason": "Catalog or technique copy translated into all 31 registry locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1593,
+    "text": "nsca-single-leg-dumbbell-rdl",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'single-leg-dumbbell-rdl'",
+    "kind": "internal",
+    "reason": "Stable exercise, equipment, artwork or source identifier."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 614,
+    "text": "National Strength and Conditioning Association",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'nsca-single-leg-dumbbell-rdl'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original reference title or publisher."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 615,
+    "text": "NSCA Coach 3.1: Single-Leg Romanian Deadlift, figures 19–20",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'nsca-single-leg-dumbbell-rdl'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Original reference title or publisher."
   }
 ]

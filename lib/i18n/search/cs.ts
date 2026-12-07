@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-leg-dumbbell-rdl': [
+      'rumunský tah jednonož s jednoručkami',
+      'jednonož RDL s činkami',
+    ],
     'seated-dumbbell-arnold-press': [
       'Arnoldovy tlaky',
       'Arnoldův tlak',

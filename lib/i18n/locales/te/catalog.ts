@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.single-leg-dumbbell-rdl': 'డంబెల్స్‌తో ఒక కాలిపై రొమేనియన్ డెడ్‌లిఫ్ట్',
   'catalog.exercise.bodyweight-glute-bridge': 'శరీర బరువుతో గ్లూట్ బ్రిడ్జ్',
   'catalog.exercise.bodyweight-squat': 'శరీర బరువుతో స్క్వాట్',
   'catalog.exercise.dead-bug': 'డెడ్ బగ్',

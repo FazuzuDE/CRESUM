@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.single-leg-dumbbell-rdl':
+    'Peso muerto rumano a una pierna con mancuernas',
   'catalog.exercise.bodyweight-glute-bridge':
     'Puente de glúteos con peso corporal',
   'catalog.exercise.bodyweight-squat': 'Sentadilla con peso corporal',

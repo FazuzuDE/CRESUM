@@ -672,6 +672,15 @@ export const exerciseLibrary = [
     movementPattern: 'hinge',
   }),
   exercise({
+    id: 'single-leg-dumbbell-rdl',
+    name: 'Single-Leg Dumbbell Romanian Deadlift',
+    primaryMuscles: ['hamstrings', 'glutes'],
+    secondaryMuscles: ['lower-back', 'forearms'],
+    equipment: ['dumbbell'],
+    movementPattern: 'hinge',
+    perSide: true,
+  }),
+  exercise({
     id: 'machine-hip-thrust',
     name: 'Machine Hip Thrust',
     regionalMuscles: {

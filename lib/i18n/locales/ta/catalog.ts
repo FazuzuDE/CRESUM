@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.single-leg-dumbbell-rdl':
+    'டம்பல்களுடன் ஒரு கால் ருமேனிய டெட்லிஃப்ட்',
   'catalog.exercise.bodyweight-glute-bridge': 'உடல் எடையுடன் குளூட் பிரிட்ஜ்',
   'catalog.exercise.bodyweight-squat': 'உடல் எடை ஸ்குவாட்',
   'catalog.exercise.dead-bug': 'டெட் பக்',

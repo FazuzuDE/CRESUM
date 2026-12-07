@@ -1,4 +1,14 @@
 export default {
+  'guide.single-leg-dumbbell-rdl.scope':
+    'Yhden jalan romanialainen maastaveto käsipainoilla',
+  'guide.single-leg-dumbbell-rdl.setup.0':
+    'Pidä käsipainoa kummassakin kädessä. Seiso yhdellä jalalla, polvi hieman koukussa.',
+  'guide.single-leg-dumbbell-rdl.movement.0':
+    'Työnnä lantiota taakse ja ojenna vapaa jalka taakse. Pidä painot lähellä tukijalkaa ja nouse hallitusti.',
+  'guide.single-leg-dumbbell-rdl.checks.0':
+    'Pidä lantio vaakatasossa ja selkä neutraalina. Kirjaa toistot tukijalan mukaan.',
+  'guide.single-leg-dumbbell-rdl.mistakes.0':
+    'Älä kierrä lantiota, pyöristä selkää tai kurota lattiaan.',
   'guide.bodyweight-glute-bridge.scope': 'Lantionnosto omalla painolla',
   'guide.bodyweight-glute-bridge.setup.0':
     'Makaa selälläsi, polvet koukussa, jalkapohjat lattialla lantion leveydellä ja kädet sivuilla.',

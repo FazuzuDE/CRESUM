@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-leg-dumbbell-rdl': ['單腿啞鈴羅馬尼亞硬舉', '啞鈴單腳RDL'],
     'seated-dumbbell-arnold-press': ['阿諾肩推', '阿諾德推舉', '坐姿阿諾推舉'],
     'barbell-sumo-deadlift': [
       '相撲硬舉',

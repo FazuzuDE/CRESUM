@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.single-leg-dumbbell-rdl':
+    'Soulevé de terre roumain sur une jambe avec haltères',
   'catalog.exercise.bodyweight-glute-bridge': 'Pont fessier au poids du corps',
   'catalog.exercise.bodyweight-squat': 'Squat au poids du corps',
   'catalog.exercise.dead-bug': 'Dead bug au sol',

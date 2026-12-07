@@ -1,5 +1,20 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'single-leg-dumbbell-rdl': {
+    scope: 'Soulevé de terre roumain sur une jambe avec haltères',
+    setup: [
+      'Tiens un haltère dans chaque main. Prends appui sur un pied, genou légèrement fléchi.',
+    ],
+    movement: [
+      'Recule les hanches en tendant la jambe libre vers l’arrière. Garde les haltères près de la jambe d’appui et redresse-toi sans à-coup.',
+    ],
+    checks: [
+      'Garde le bassin horizontal et le dos neutre. Compte les répétitions par jambe d’appui.',
+    ],
+    mistakes: [
+      'Ne tourne pas le bassin, n’arrondis pas le dos et ne cherche pas à toucher le sol.',
+    ],
+  },
   'bodyweight-glute-bridge': {
     scope: 'Pont fessier au poids du corps',
     setup: [

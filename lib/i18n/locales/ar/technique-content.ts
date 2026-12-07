@@ -1,4 +1,14 @@
 export default {
+  'guide.single-leg-dumbbell-rdl.scope':
+    'الرفعة الميتة الرومانية بساق واحدة بالدمبل',
+  'guide.single-leg-dumbbell-rdl.setup.0':
+    'أمسك دمبلاً في كل يد. قف على قدم واحدة مع ثني ركبة الساق الداعمة قليلاً.',
+  'guide.single-leg-dumbbell-rdl.movement.0':
+    'ادفع الوركين إلى الخلف ومد الساق الحرة خلفك. أبق الدمبلين قريبين من الساق الداعمة وارجع للوقوف بتحكم.',
+  'guide.single-leg-dumbbell-rdl.checks.0':
+    'أبق الحوض أفقياً والظهر في وضع محايد. سجل التكرارات بحسب الساق الداعمة.',
+  'guide.single-leg-dumbbell-rdl.mistakes.0':
+    'لا تدوّر الحوض أو تقوّس الظهر، ولا تحاول الوصول إلى الأرض.',
   'guide.bodyweight-glute-bridge.scope': 'جسر الألوية بوزن الجسم',
   'guide.bodyweight-glute-bridge.setup.0':
     'استلقِ على ظهرك واثنِ ركبتيك وضع قدميك مسطحتين على الأرض بعرض الوركين. أرح ذراعيك بجانب جسمك.',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.single-leg-dumbbell-rdl':
+    'ダンベル・片脚ルーマニアンデッドリフト',
   'catalog.exercise.bodyweight-glute-bridge': '自重グルートブリッジ',
   'catalog.exercise.bodyweight-squat': '自重スクワット',
   'catalog.exercise.dead-bug': 'デッドバグ',

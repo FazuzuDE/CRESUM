@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.single-leg-dumbbell-rdl':
+    'डंबेलसह एका पायावर रोमानियन डेडलिफ्ट',
   'catalog.exercise.bodyweight-glute-bridge': 'शरीराच्या वजनाने ग्लूट ब्रिज',
   'catalog.exercise.bodyweight-squat': 'शरीराच्या वजनाने स्क्वॅट',
   'catalog.exercise.dead-bug': 'डेड बग',

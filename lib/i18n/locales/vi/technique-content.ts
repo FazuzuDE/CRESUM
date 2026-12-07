@@ -1,4 +1,13 @@
 export default {
+  'guide.single-leg-dumbbell-rdl.scope': 'Deadlift Romania một chân với tạ đơn',
+  'guide.single-leg-dumbbell-rdl.setup.0':
+    'Cầm một quả tạ mỗi tay. Đứng trên một chân, hơi gập gối chân trụ.',
+  'guide.single-leg-dumbbell-rdl.movement.0':
+    'Đẩy hông ra sau và duỗi chân còn lại về sau. Giữ tạ sát chân trụ rồi đứng thẳng có kiểm soát.',
+  'guide.single-leg-dumbbell-rdl.checks.0':
+    'Giữ hông cân bằng và lưng trung tính. Ghi số lần theo chân trụ.',
+  'guide.single-leg-dumbbell-rdl.mistakes.0':
+    'Không xoay hông, cong lưng hay cố hạ tạ chạm sàn.',
   'guide.bodyweight-glute-bridge.scope': 'Nâng hông nằm ngửa không tạ',
   'guide.bodyweight-glute-bridge.setup.0':
     'Nằm ngửa, gập gối, đặt hai bàn chân phẳng trên sàn rộng bằng hông và hai tay dọc thân.',

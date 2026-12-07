@@ -1,4 +1,14 @@
 export default {
+  'guide.single-leg-dumbbell-rdl.scope':
+    'Martwy ciąg rumuński na jednej nodze z hantlami',
+  'guide.single-leg-dumbbell-rdl.setup.0':
+    'Trzymaj po hantlu w każdej dłoni. Stań na jednej stopie, lekko ugnij kolano nogi podporowej.',
+  'guide.single-leg-dumbbell-rdl.movement.0':
+    'Cofnij biodra i wyciągnij wolną nogę w tył. Prowadź hantle blisko nogi podporowej i wróć do stania bez pośpiechu.',
+  'guide.single-leg-dumbbell-rdl.checks.0':
+    'Utrzymuj miednicę poziomo, a plecy w neutralnym ustawieniu. Zapisuj powtórzenia według nogi podporowej.',
+  'guide.single-leg-dumbbell-rdl.mistakes.0':
+    'Nie skręcaj miednicy, nie zaokrąglaj pleców i nie sięgaj do podłogi.',
   'guide.bodyweight-glute-bridge.scope': 'Mostek biodrowy bez obciążenia',
   'guide.bodyweight-glute-bridge.setup.0':
     'Połóż się na plecach, ugnij kolana i ustaw stopy płasko na szerokość bioder. Ręce połóż wzdłuż tułowia.',

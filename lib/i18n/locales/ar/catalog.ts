@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.single-leg-dumbbell-rdl':
+    'الرفعة الميتة الرومانية بساق واحدة بالدمبل',
   'catalog.exercise.bodyweight-glute-bridge': 'جسر الألوية بوزن الجسم',
   'catalog.exercise.bodyweight-squat': 'القرفصاء بوزن الجسم',
   'catalog.exercise.dead-bug': 'تمرين الحشرة الميتة',

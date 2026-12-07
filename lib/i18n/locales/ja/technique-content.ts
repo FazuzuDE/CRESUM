@@ -1,4 +1,14 @@
 export default {
+  'guide.single-leg-dumbbell-rdl.scope':
+    'ダンベル・片脚ルーマニアンデッドリフト',
+  'guide.single-leg-dumbbell-rdl.setup.0':
+    '両手にダンベルを1個ずつ持ち、片脚で立って支える脚の膝を軽く曲げます。',
+  'guide.single-leg-dumbbell-rdl.movement.0':
+    '尻を後ろへ引き、浮かせた脚を後方に伸ばします。ダンベルを軸脚の近くに保ち、ゆっくり立ち上がります。',
+  'guide.single-leg-dumbbell-rdl.checks.0':
+    '骨盤を水平に保ち、背骨は自然な姿勢にします。回数は支える脚ごとに記録します。',
+  'guide.single-leg-dumbbell-rdl.mistakes.0':
+    '骨盤をねじったり背中を丸めたりせず、床に届かせようとしないでください。',
   'guide.bodyweight-glute-bridge.scope': '自重グルートブリッジ',
   'guide.bodyweight-glute-bridge.setup.0':
     '仰向けになり、膝を曲げて足を腰幅に開き、足裏を床につけます。腕は体の横に置きます。',

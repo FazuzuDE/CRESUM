@@ -241,6 +241,10 @@ const dumbbellRomanianDeadliftPair = {
   start: require('../assets/exercises/dumbbell-romanian-deadlift/start.webp'),
   finish: require('../assets/exercises/dumbbell-romanian-deadlift/finish.webp'),
 };
+const singleLegDumbbellRdlPair = {
+  start: require('../assets/exercises/single-leg-dumbbell-rdl/start.webp'),
+  finish: require('../assets/exercises/single-leg-dumbbell-rdl/finish.webp'),
+};
 const barbellRomanianDeadliftPair = {
   start: require('../assets/exercises/barbell-romanian-deadlift/start.webp'),
   finish: require('../assets/exercises/barbell-romanian-deadlift/finish.webp'),
@@ -715,6 +719,10 @@ const femalePairs: Readonly<
     start: require('../assets/exercises/dumbbell-romanian-deadlift/female/start.webp'),
     finish: require('../assets/exercises/dumbbell-romanian-deadlift/female/finish.webp'),
   },
+  'single-leg-dumbbell-rdl': {
+    start: require('../assets/exercises/single-leg-dumbbell-rdl/female/start.webp'),
+    finish: require('../assets/exercises/single-leg-dumbbell-rdl/female/finish.webp'),
+  },
   'seated-leg-curl': {
     start: require('../assets/exercises/seated-leg-curl/female/start.webp'),
     finish: require('../assets/exercises/seated-leg-curl/female/finish.webp'),
@@ -1019,6 +1027,8 @@ export function resolveExerciseArtwork(
     return seatedBackExtensionPair[phase];
   if (variantId === 'stair-climbing') return stairClimbingPair[phase];
   if (variantId === 'barbell-hip-thrust') return hipThrustPair[phase];
+  if (variantId === 'single-leg-dumbbell-rdl')
+    return singleLegDumbbellRdlPair[phase];
   if (variantId === 'dumbbell-romanian-deadlift')
     return dumbbellRomanianDeadliftPair[phase];
   if (variantId === 'barbell-romanian-deadlift')

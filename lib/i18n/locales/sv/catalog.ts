@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.single-leg-dumbbell-rdl':
+    'Rumänska marklyft på ett ben med hantlar',
   'catalog.exercise.bodyweight-glute-bridge': 'Höftlyft med kroppsvikt',
   'catalog.exercise.bodyweight-squat': 'Knäböj med kroppsvikt',
   'catalog.exercise.dead-bug': 'Dead bug på rygg',

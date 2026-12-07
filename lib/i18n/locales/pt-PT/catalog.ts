@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.single-leg-dumbbell-rdl':
+    'Peso morto romeno unilateral com halteres',
   'catalog.exercise.bodyweight-glute-bridge':
     'Ponte de glúteos com o peso do corpo',
   'catalog.exercise.bodyweight-squat': 'Agachamento com o peso do corpo',

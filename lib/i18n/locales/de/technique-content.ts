@@ -1,5 +1,20 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'single-leg-dumbbell-rdl': {
+    scope: 'Einbeiniges rumänisches Kreuzheben mit Kurzhanteln',
+    setup: [
+      'Halte in jeder Hand eine Kurzhantel. Stehe auf einem Bein und beuge das Standknie leicht.',
+    ],
+    movement: [
+      'Schiebe die Hüfte zurück und strecke das freie Bein nach hinten. Führe die Hanteln dicht am Standbein und richte dich kontrolliert auf.',
+    ],
+    checks: [
+      'Halte das Becken waagerecht und den Rücken neutral. Zähle die Wiederholungen nach Standbein.',
+    ],
+    mistakes: [
+      'Verdrehe das Becken nicht, runde den Rücken nicht und greife nicht bis zum Boden.',
+    ],
+  },
   'bodyweight-glute-bridge': {
     scope: 'Glute Bridge ohne Zusatzgewicht',
     setup: [

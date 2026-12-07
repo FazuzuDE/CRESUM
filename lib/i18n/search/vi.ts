@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'single-leg-dumbbell-rdl': [
+      'RDL một chân với tạ đơn',
+      'Romanian deadlift một chân tạ tay',
+    ],
     'seated-dumbbell-arnold-press': [
       'Arnold press',
       'đẩy vai Arnold',

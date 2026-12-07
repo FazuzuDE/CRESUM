@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'single-leg-dumbbell-rdl': [
+      'румунка на одній нозі',
+      'румунська тяга з гантелями на одній нозі',
+    ],
     'seated-dumbbell-arnold-press': [
       'жим Арнольда',
       'жими Арнольда',

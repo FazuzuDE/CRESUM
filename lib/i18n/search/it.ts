@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'single-leg-dumbbell-rdl': [
+      'stacco rumeno monopodalico con manubri',
+      'RDL a una gamba con manubri',
+    ],
     'seated-dumbbell-arnold-press': [
       'Arnold press',
       'spinte Arnold',

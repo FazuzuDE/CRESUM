@@ -1,4 +1,14 @@
 export default {
+  'guide.single-leg-dumbbell-rdl.scope':
+    'Deadlift Rumania satu kaki dengan dumbel',
+  'guide.single-leg-dumbbell-rdl.setup.0':
+    'Pegang satu dumbel di setiap tangan. Berdiri pada satu kaki dengan lutut sedikit ditekuk.',
+  'guide.single-leg-dumbbell-rdl.movement.0':
+    'Dorong pinggul ke belakang sambil meluruskan kaki bebas ke belakang. Jaga dumbel dekat kaki tumpu dan kembali berdiri dengan terkendali.',
+  'guide.single-leg-dumbbell-rdl.checks.0':
+    'Jaga panggul tetap rata dan punggung netral. Catat repetisi menurut kaki tumpu.',
+  'guide.single-leg-dumbbell-rdl.mistakes.0':
+    'Jangan putar panggul, membulatkan punggung, atau meraih lantai.',
   'guide.bodyweight-glute-bridge.scope': 'Glute Bridge dengan Berat Badan',
   'guide.bodyweight-glute-bridge.setup.0':
     'Berbaring telentang, tekuk lutut dan letakkan telapak kaki rata selebar pinggul. Letakkan lengan di sisi tubuh.',

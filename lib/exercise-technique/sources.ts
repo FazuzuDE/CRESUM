@@ -610,6 +610,12 @@ export const techniqueSources = {
     url: 'https://journal.iusca.org/index.php/Journal/article/view/396',
     checkedOn: '2026-12-06',
   },
+  'nsca-single-leg-dumbbell-rdl': {
+    publisher: 'National Strength and Conditioning Association',
+    title: 'NSCA Coach 3.1: Single-Leg Romanian Deadlift, figures 19–20',
+    url: 'https://www.nsca.com/contentassets/9dab08fc28274f3ba1d76af31bbbe40b/coach3.1-screening_and_preventing_common_injuries_in_division_i_basketball_players.pdf#page=7',
+    checkedOn: '2026-12-07',
+  },
   'puregym-arnold-press': {
     publisher: 'PureGym',
     title: 'How To Do An Arnold Press',

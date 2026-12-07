@@ -1,4 +1,14 @@
 export default {
+  'guide.single-leg-dumbbell-rdl.scope':
+    'Eenbenige Roemeense deadlift met dumbbells',
+  'guide.single-leg-dumbbell-rdl.setup.0':
+    'Houd in elke hand een dumbbell. Sta op één voet met de knie licht gebogen.',
+  'guide.single-leg-dumbbell-rdl.movement.0':
+    'Duw je heupen naar achteren en strek je vrije been naar achteren. Houd de dumbbells dicht bij je standbeen en kom rustig overeind.',
+  'guide.single-leg-dumbbell-rdl.checks.0':
+    'Houd je bekken horizontaal en je rug neutraal. Noteer herhalingen per standbeen.',
+  'guide.single-leg-dumbbell-rdl.mistakes.0':
+    'Draai je bekken niet, maak je rug niet bol en reik niet naar de vloer.',
   'guide.bodyweight-glute-bridge.scope': 'Glute bridge met lichaamsgewicht',
   'guide.bodyweight-glute-bridge.setup.0':
     'Ga op je rug liggen met gebogen knieën, voeten plat op heupbreedte en armen langs je lichaam.',

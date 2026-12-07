@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.single-leg-dumbbell-rdl':
+    'Levantamento terra romeno unilateral com halteres',
   'catalog.exercise.bodyweight-glute-bridge':
     'Ponte de glúteos com peso corporal',
   'catalog.exercise.bodyweight-squat': 'Agachamento com peso corporal',

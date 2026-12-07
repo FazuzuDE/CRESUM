@@ -178,6 +178,11 @@ const mapping = {
     configuration: 'specific',
     equipmentType: 'dumbbell',
   },
+  'single-leg-dumbbell-rdl': {
+    familyId: 'romanian-deadlift',
+    configuration: 'specific',
+    equipmentType: 'dumbbell',
+  },
   'standing-calf-raise': {
     familyId: 'calf-raise',
     configuration: 'unspecified',

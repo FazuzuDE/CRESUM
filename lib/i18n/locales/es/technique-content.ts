@@ -1,4 +1,14 @@
 export default {
+  'guide.single-leg-dumbbell-rdl.scope':
+    'Peso muerto rumano a una pierna con mancuernas',
+  'guide.single-leg-dumbbell-rdl.setup.0':
+    'Sujeta una mancuerna en cada mano. Apóyate en un pie con la rodilla ligeramente flexionada.',
+  'guide.single-leg-dumbbell-rdl.movement.0':
+    'Lleva la cadera atrás mientras extiendes la pierna libre. Mantén las mancuernas cerca de la pierna de apoyo y vuelve de forma controlada.',
+  'guide.single-leg-dumbbell-rdl.checks.0':
+    'Mantén la pelvis nivelada y la espalda neutra. Registra las repeticiones por pierna de apoyo.',
+  'guide.single-leg-dumbbell-rdl.mistakes.0':
+    'No gires la pelvis, no redondees la espalda ni busques tocar el suelo.',
   'guide.bodyweight-glute-bridge.scope': 'Puente de glúteos con peso corporal',
   'guide.bodyweight-glute-bridge.setup.0':
     'Túmbate boca arriba con las rodillas flexionadas, los pies planos al ancho de la cadera y los brazos a los lados.',

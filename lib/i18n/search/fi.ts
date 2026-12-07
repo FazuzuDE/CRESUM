@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-leg-dumbbell-rdl': [
+      'yhden jalan RDL käsipainoilla',
+      'romanialainen maastaveto yhdellä jalalla käsipainoilla',
+    ],
     'seated-dumbbell-arnold-press': [
       'Arnold-punnerrus',
       'Arnold press istuen',

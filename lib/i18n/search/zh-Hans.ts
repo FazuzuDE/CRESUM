@@ -3,6 +3,7 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'single-leg-dumbbell-rdl': ['单腿哑铃罗马尼亚硬拉', '哑铃单脚RDL'],
     'seated-dumbbell-arnold-press': [
       '阿诺德推举',
       '阿诺德哑铃推举',

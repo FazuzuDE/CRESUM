@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.single-leg-dumbbell-rdl':
+    'Dambıllarla tek bacak Romen deadlift',
   'catalog.exercise.bodyweight-glute-bridge': 'Vücut ağırlığıyla kalça köprüsü',
   'catalog.exercise.bodyweight-squat': 'Vücut ağırlığıyla squat',
   'catalog.exercise.dead-bug': 'Sırtüstü dead bug',

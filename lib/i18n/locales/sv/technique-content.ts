@@ -1,4 +1,14 @@
 export default {
+  'guide.single-leg-dumbbell-rdl.scope':
+    'Rumänska marklyft på ett ben med hantlar',
+  'guide.single-leg-dumbbell-rdl.setup.0':
+    'Håll en hantel i varje hand. Stå på ett ben med lätt böjt knä.',
+  'guide.single-leg-dumbbell-rdl.movement.0':
+    'För höfterna bakåt och sträck det fria benet bakåt. Håll hantlarna nära stödbenet och res dig kontrollerat.',
+  'guide.single-leg-dumbbell-rdl.checks.0':
+    'Håll bäckenet rakt och ryggen neutral. Registrera repetitionerna för stödbenet.',
+  'guide.single-leg-dumbbell-rdl.mistakes.0':
+    'Vrid inte bäckenet, runda inte ryggen och sträck dig inte mot golvet.',
   'guide.bodyweight-glute-bridge.scope': 'Höftlyft med kroppsvikt',
   'guide.bodyweight-glute-bridge.setup.0':
     'Ligg på rygg med böjda knän, fötterna plant i höftbredd och armarna längs sidorna.',

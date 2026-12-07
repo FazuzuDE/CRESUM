@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.single-leg-dumbbell-rdl':
+    'Румунська тяга на одній нозі з гантелями',
   'catalog.exercise.bodyweight-glute-bridge': 'Сідничний місток без ваги',
   'catalog.exercise.bodyweight-squat': 'Присідання без ваги',
   'catalog.exercise.dead-bug': 'Мертвий жук',

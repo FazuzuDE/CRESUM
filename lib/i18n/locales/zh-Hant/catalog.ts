@@ -1,4 +1,5 @@
 export default {
+  'catalog.exercise.single-leg-dumbbell-rdl': '啞鈴單腿羅馬尼亞硬舉',
   'catalog.exercise.bodyweight-glute-bridge': '自重臀橋',
   'catalog.exercise.bodyweight-squat': '徒手深蹲',
   'catalog.exercise.dead-bug': '死蟲式',

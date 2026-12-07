@@ -1,4 +1,13 @@
 export default {
+  'guide.single-leg-dumbbell-rdl.scope': '덤벨 싱글 레그 루마니안 데드리프트',
+  'guide.single-leg-dumbbell-rdl.setup.0':
+    '양손에 덤벨을 하나씩 들고 한 발로 섭니다. 지지하는 다리의 무릎을 살짝 굽힙니다.',
+  'guide.single-leg-dumbbell-rdl.movement.0':
+    '엉덩이를 뒤로 빼면서 반대쪽 다리를 뒤로 뻗습니다. 덤벨을 지지 다리 가까이에 두고 천천히 일어섭니다.',
+  'guide.single-leg-dumbbell-rdl.checks.0':
+    '골반은 수평, 척추는 중립으로 유지합니다. 지지한 다리를 기준으로 횟수를 기록합니다.',
+  'guide.single-leg-dumbbell-rdl.mistakes.0':
+    '골반을 돌리거나 등을 둥글게 말지 말고, 바닥에 닿으려고 하지 마세요.',
   'guide.bodyweight-glute-bridge.scope': '맨몸 글루트 브리지',
   'guide.bodyweight-glute-bridge.setup.0':
     '등을 대고 누워 무릎을 굽히고 두 발을 골반 너비로 벌려 바닥에 붙입니다. 팔은 몸 옆에 둡니다.',
