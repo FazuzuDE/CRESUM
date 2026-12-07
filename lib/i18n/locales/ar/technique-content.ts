@@ -9,6 +9,15 @@ export default {
     'أبقِ ظهرك مسنودًا ومرفقيك مثنيين قليلًا.',
   'guide.seated-plate-loaded-pullover.mistakes.0':
     'لا تقوّس أسفل الظهر ولا تبالغ في الإطالة.',
+  'guide.lever-belt-squat.scope': 'قرفصاء بحزام على جهاز الرافعة',
+  'guide.lever-belt-squat.setup.0':
+    'ثبّت الحزام حول الوركين وصله بالرافعة. قف على المنصة وحرّر القفل حسب تعليمات الجهاز.',
+  'guide.lever-belt-squat.movement.0':
+    'اثنِ الوركين والركبتين، ثم ادفع بكلتا القدمين للوقوف. اخفض نفسك بتحكم.',
+  'guide.lever-belt-squat.checks.0':
+    'أبقِ الكعبين على المنصة والركبتين في اتجاه أصابع القدم.',
+  'guide.lever-belt-squat.mistakes.0':
+    'لا تسحب جسمك بالمقابض. أعد القفل قبل فصل الحزام.',
   'guide.single-leg-dumbbell-rdl.scope':
     'الرفعة الميتة الرومانية بساق واحدة بالدمبل',
   'guide.single-leg-dumbbell-rdl.setup.0':

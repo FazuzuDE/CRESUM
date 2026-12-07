@@ -9,6 +9,15 @@ export default {
     'পিঠ প্যাডে লাগিয়ে কনুই সামান্য ভাঁজ করে রাখুন।',
   'guide.seated-plate-loaded-pullover.mistakes.0':
     'কোমর বাঁকাবেন না বা জোর করে বেশি প্রসারিত করবেন না।',
+  'guide.lever-belt-squat.scope': 'লিভার মেশিনে বেল্ট স্কোয়াট',
+  'guide.lever-belt-squat.setup.0':
+    'নিতম্বের চারপাশে বেল্ট বেঁধে লিভারে আটকান। প্ল্যাটফর্মে দাঁড়িয়ে নির্দেশনা অনুযায়ী লক খুলুন।',
+  'guide.lever-belt-squat.movement.0':
+    'নিতম্ব ও হাঁটু ভাঁজ করুন, তারপর দুই পা দিয়ে ঠেলে দাঁড়ান। নিয়ন্ত্রণ রেখে নামুন।',
+  'guide.lever-belt-squat.checks.0':
+    'গোড়ালি প্ল্যাটফর্মে রাখুন এবং হাঁটু পায়ের আঙুলের দিকে রাখুন।',
+  'guide.lever-belt-squat.mistakes.0':
+    'হাতল টেনে উঠবেন না। বেল্ট খোলার আগে লক লাগান।',
   'guide.single-leg-dumbbell-rdl.scope':
     'ডাম্বেল দিয়ে এক পায়ে রোমানিয়ান ডেডলিফট',
   'guide.single-leg-dumbbell-rdl.setup.0':

@@ -1,6 +1,7 @@
 export default {
   'catalog.exercise.seated-plate-loaded-pullover':
     'Pullover istuen levypainolaitteessa',
+  'catalog.exercise.lever-belt-squat': 'Vyökyykky vipulaitteessa',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Yhden jalan romanialainen maastaveto käsipainoilla',
   'catalog.exercise.bodyweight-glute-bridge': 'Lantionnosto omalla painolla',

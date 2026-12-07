@@ -1,6 +1,7 @@
 export default {
   'catalog.exercise.seated-plate-loaded-pullover':
     'वेट प्लेट वाली मशीन पर बैठकर पुलओवर',
+  'catalog.exercise.lever-belt-squat': 'लीवर मशीन पर बेल्ट स्क्वाट',
   'catalog.exercise.single-leg-dumbbell-rdl': 'डंबल से एक पैर पर रोमानियन डेडलिफ्ट',
   'catalog.exercise.bodyweight-glute-bridge': 'बॉडीवेट ग्लूट ब्रिज',
   'catalog.exercise.bodyweight-squat': 'शरीर के वजन से स्क्वाट',

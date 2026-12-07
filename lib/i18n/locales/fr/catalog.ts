@@ -1,6 +1,8 @@
 export default {
   'catalog.exercise.seated-plate-loaded-pullover':
     'Pullover assis à la machine à disques',
+  'catalog.exercise.lever-belt-squat':
+    'Squat avec ceinture à la machine à levier',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Soulevé de terre roumain sur une jambe avec haltères',
   'catalog.exercise.bodyweight-glute-bridge': 'Pont fessier au poids du corps',

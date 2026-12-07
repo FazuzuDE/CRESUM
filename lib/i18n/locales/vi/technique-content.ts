@@ -9,6 +9,15 @@ export default {
     'Giữ lưng sát đệm và khuỷu tay hơi gập.',
   'guide.seated-plate-loaded-pullover.mistakes.0':
     'Không ưỡn thắt lưng hay cố kéo giãn quá mức.',
+  'guide.lever-belt-squat.scope': 'Squat đeo đai trên máy đòn bẩy',
+  'guide.lever-belt-squat.setup.0':
+    'Đeo đai quanh hông và móc vào cần máy. Đứng trên bục rồi mở chốt theo hướng dẫn.',
+  'guide.lever-belt-squat.movement.0':
+    'Gập hông và gối, sau đó đẩy bằng cả hai chân để đứng lên. Hạ xuống có kiểm soát.',
+  'guide.lever-belt-squat.checks.0':
+    'Giữ gót chân trên bục và đầu gối cùng hướng với các ngón chân.',
+  'guide.lever-belt-squat.mistakes.0':
+    'Không kéo người lên bằng tay vịn. Gài lại chốt trước khi tháo đai.',
   'guide.single-leg-dumbbell-rdl.scope': 'Deadlift Romania một chân với tạ đơn',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'Cầm một quả tạ mỗi tay. Đứng trên một chân, hơi gập gối chân trụ.',

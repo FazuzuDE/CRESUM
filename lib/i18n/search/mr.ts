@@ -3,6 +3,7 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'lever-belt-squat': ['बेल्ट स्क्वॅट', 'लीव्हर बेल्ट स्क्वॅट', 'बेल्ट स्क्वॅट मशीन'],
     'seated-plate-loaded-pullover': [
       'बसून मशीन पुलओव्हर',
       'प्लेट लोडेड पुलओव्हर',

@@ -13,6 +13,21 @@ export default flattenTechniqueText({
     ],
     mistakes: ['Ne creusez pas les lombaires et ne forcez pas l’étirement.'],
   },
+  'lever-belt-squat': {
+    scope: 'Squat avec ceinture à la machine à levier',
+    setup: [
+      'Fixez la ceinture aux hanches puis au levier. Montez sur la plateforme et déverrouillez selon la notice.',
+    ],
+    movement: [
+      'Fléchissez les hanches et les genoux, puis poussez sur les deux pieds pour remonter. Descendez lentement.',
+    ],
+    checks: [
+      'Gardez les talons en appui et alignez les genoux avec les orteils.',
+    ],
+    mistakes: [
+      'Ne tirez pas sur les poignées. Remettez le verrou avant de détacher la ceinture.',
+    ],
+  },
   'single-leg-dumbbell-rdl': {
     scope: 'Soulevé de terre roumain sur une jambe avec haltères',
     setup: [

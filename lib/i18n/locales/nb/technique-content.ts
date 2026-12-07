@@ -9,6 +9,15 @@ export default {
     'Hold ryggen mot puten og albuene lett bøyd.',
   'guide.seated-plate-loaded-pullover.mistakes.0':
     'Ikke svai i korsryggen eller tving fram mer strekk.',
+  'guide.lever-belt-squat.scope': 'Knebøy med hoftebelte i spakmaskin',
+  'guide.lever-belt-squat.setup.0':
+    'Fest beltet rundt hoftene og hekt det i spaken. Stå på plattformen og løsne sperren etter anvisningen.',
+  'guide.lever-belt-squat.movement.0':
+    'Bøy hofter og knær, og press gjennom begge føtter for å reise deg. Senk kontrollert.',
+  'guide.lever-belt-squat.checks.0':
+    'Hold hælene på plattformen og før knærne i tærnes retning.',
+  'guide.lever-belt-squat.mistakes.0':
+    'Ikke trekk deg opp i håndtakene. Sett på sperren før du hekter av beltet.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Ettbeins rumensk markløft med manualer',
   'guide.single-leg-dumbbell-rdl.setup.0':

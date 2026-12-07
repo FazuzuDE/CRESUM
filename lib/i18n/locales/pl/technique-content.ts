@@ -9,6 +9,15 @@ export default {
     'Trzymaj plecy przy oparciu i łokcie lekko ugięte.',
   'guide.seated-plate-loaded-pullover.mistakes.0':
     'Nie wyginaj odcinka lędźwiowego i nie wymuszaj rozciągania.',
+  'guide.lever-belt-squat.scope': 'Przysiad z pasem na maszynie dźwigniowej',
+  'guide.lever-belt-squat.setup.0':
+    'Załóż pas na biodra i przypnij go do dźwigni. Stań na platformie i zwolnij blokadę zgodnie z instrukcją.',
+  'guide.lever-belt-squat.movement.0':
+    'Zegnij biodra i kolana, potem odepchnij się obiema stopami, aby wstać. Opuszczaj się w kontrolowany sposób.',
+  'guide.lever-belt-squat.checks.0':
+    'Trzymaj pięty na platformie, a kolana w kierunku palców.',
+  'guide.lever-belt-squat.mistakes.0':
+    'Nie podciągaj się na uchwytach. Zablokuj dźwignię przed odpięciem pasa.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Martwy ciąg rumuński na jednej nodze z hantlami',
   'guide.single-leg-dumbbell-rdl.setup.0':

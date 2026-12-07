@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'lever-belt-squat': [
+      '벨트 스쿼트',
+      '레버 벨트 스쿼트',
+      '플레이트 벨트 스쿼트',
+    ],
     'seated-plate-loaded-pullover': [
       '시티드 머신 풀오버',
       '플레이트 로드 풀오버',

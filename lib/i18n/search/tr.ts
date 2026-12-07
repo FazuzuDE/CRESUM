@@ -3,6 +3,7 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'lever-belt-squat': ['kemerli squat', 'belt squat', 'plakalı kemer squat'],
     'seated-plate-loaded-pullover': [
       'oturarak makine pullover',
       'plakalı pullover',

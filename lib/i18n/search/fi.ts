@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'lever-belt-squat': ['vyökyykky', 'belt squat', 'vyökyykky levypainoilla'],
     'seated-plate-loaded-pullover': [
       'istuva pullover laitteessa',
       'pullover levypainoilla',

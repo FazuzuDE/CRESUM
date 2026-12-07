@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'lever-belt-squat': [
+      'belt squat',
+      'kniebuiging met heupriem',
+      'hefboom belt squat',
+    ],
     'seated-plate-loaded-pullover': [
       'zittende machine pullover',
       'pullover met halterschijven',

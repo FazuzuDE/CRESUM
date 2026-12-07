@@ -9,6 +9,15 @@ export default {
     'Håll ryggen mot dynan och armbågarna lätt böjda.',
   'guide.seated-plate-loaded-pullover.mistakes.0':
     'Svanka inte och pressa inte fram en djupare stretch.',
+  'guide.lever-belt-squat.scope': 'Bältesknäböj i hävarmsmaskin',
+  'guide.lever-belt-squat.setup.0':
+    'Fäst bältet runt höfterna och haka fast det i hävarmen. Ställ dig på plattformen och lossa spärren enligt instruktionen.',
+  'guide.lever-belt-squat.movement.0':
+    'Böj höfter och knän och pressa sedan genom båda fötterna. Sänk dig kontrollerat.',
+  'guide.lever-belt-squat.checks.0':
+    'Håll hälarna nere och låt knäna följa tårnas riktning.',
+  'guide.lever-belt-squat.mistakes.0':
+    'Dra dig inte upp i handtagen. Lås spärren innan du lossar bältet.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumänska marklyft på ett ben med hantlar',
   'guide.single-leg-dumbbell-rdl.setup.0':

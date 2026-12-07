@@ -243,6 +243,7 @@ describe('exercise asset specifications', () => {
             'seated-dumbbell-arnold-press',
             'barbell-sumo-deadlift',
             'seated-plate-loaded-pullover',
+            'lever-belt-squat',
             'single-leg-dumbbell-rdl',
             'lying-dumbbell-triceps-extension',
             'bodyweight-floor-reverse-crunch',

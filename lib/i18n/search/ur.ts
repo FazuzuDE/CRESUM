@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'lever-belt-squat': [
+      'بیلٹ اسکواٹ',
+      'لیور بیلٹ اسکواٹ',
+      'وزنی پلیٹ بیلٹ اسکواٹ',
+    ],
     'seated-plate-loaded-pullover': [
       'بیٹھ کر مشین پل اوور',
       'پلیٹ والی پل اوور مشین',

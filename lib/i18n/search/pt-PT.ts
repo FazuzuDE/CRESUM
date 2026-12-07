@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'lever-belt-squat': [
+      'agachamento de cinto',
+      'belt squat com discos',
+      'agachamento com cinto e alavanca',
+    ],
     'seated-plate-loaded-pullover': [
       'pullover sentado na máquina',
       'pullover com discos',

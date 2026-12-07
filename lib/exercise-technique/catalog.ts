@@ -1590,6 +1590,21 @@ export const techniqueCatalog = {
     mistakes: ['Do not arch your lower back or force a deeper stretch.'],
     sources: ['panatta-freeweight-pullover'],
   },
+  'lever-belt-squat': {
+    revision: 1,
+    scope: 'Lever Belt Squat',
+    setup: [
+      'Secure the belt around your hips and attach it to the lever. Stand on the platform and release the catch as indicated on the machine.',
+    ],
+    movement: [
+      'Bend your hips and knees to squat, then push through both feet to stand. Lower with control.',
+    ],
+    checks: ['Keep your heels down and knees in line with your toes.'],
+    mistakes: [
+      'Do not pull yourself up by the rails. Re-engage the catch before unhooking the belt.',
+    ],
+    sources: ['hammer-strength-plate-loaded-belt-squat'],
+  },
   'single-leg-dumbbell-rdl': {
     revision: 1,
     scope: 'Single-Leg Dumbbell Romanian Deadlift',

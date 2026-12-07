@@ -3,6 +3,7 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'lever-belt-squat': ['腰带深蹲', '负重腰带深蹲', '挂片式腰带深蹲'],
     'seated-plate-loaded-pullover': [
       '坐姿器械上拉',
       '挂片式器械下拉',

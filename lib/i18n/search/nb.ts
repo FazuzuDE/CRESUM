@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'lever-belt-squat': [
+      'belt squat',
+      'knebøy med belte',
+      'knebøy med hoftebelte i maskin',
+    ],
     'seated-plate-loaded-pullover': [
       'sittende pullover i maskin',
       'pullover med vektskiver',

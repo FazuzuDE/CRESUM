@@ -8,6 +8,15 @@ export default {
     'पीठ पैड पर और कोहनियाँ हल्की मुड़ी रखें।',
   'guide.seated-plate-loaded-pullover.mistakes.0':
     'कमर को न मोड़ें और ज़ोर लगाकर खिंचाव न बढ़ाएँ।',
+  'guide.lever-belt-squat.scope': 'लीवर मशीन पर बेल्ट स्क्वाट',
+  'guide.lever-belt-squat.setup.0':
+    'बेल्ट कूल्हों पर कसकर लीवर से जोड़ें। प्लेटफ़ॉर्म पर खड़े हों और निर्देश के अनुसार लॉक खोलें।',
+  'guide.lever-belt-squat.movement.0':
+    'कूल्हे और घुटने मोड़ें, फिर दोनों पैरों से धक्का देकर खड़े हों। नियंत्रण से नीचे जाएँ।',
+  'guide.lever-belt-squat.checks.0':
+    'एड़ियाँ प्लेटफ़ॉर्म पर और घुटने पंजों की दिशा में रखें।',
+  'guide.lever-belt-squat.mistakes.0':
+    'हैंडल खींचकर न उठें। बेल्ट खोलने से पहले लॉक लगाएँ।',
   'guide.single-leg-dumbbell-rdl.scope': 'डंबल से एक पैर पर रोमानियन डेडलिफ्ट',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'हर हाथ में एक डंबल लें। एक पैर पर खड़े हों और उसका घुटना थोड़ा मोड़ें।',

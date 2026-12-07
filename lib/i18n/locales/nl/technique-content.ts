@@ -9,6 +9,15 @@ export default {
     'Houd je rug tegen het kussen en je ellebogen licht gebogen.',
   'guide.seated-plate-loaded-pullover.mistakes.0':
     'Trek je onderrug niet hol en forceer de rek niet.',
+  'guide.lever-belt-squat.scope': 'Riemkniebuiging op een hefboommachine',
+  'guide.lever-belt-squat.setup.0':
+    'Doe de riem om je heupen en haak hem aan de hefboom. Ga op het platform staan en ontgrendel volgens de instructies.',
+  'guide.lever-belt-squat.movement.0':
+    'Buig heupen en knieën. Duw met beide voeten om op te staan en zak beheerst terug.',
+  'guide.lever-belt-squat.checks.0':
+    'Houd je hielen op het platform en je knieën in de richting van je tenen.',
+  'guide.lever-belt-squat.mistakes.0':
+    'Trek je niet op aan de handgrepen. Vergrendel de machine voordat je de riem losmaakt.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Eenbenige Roemeense deadlift met dumbbells',
   'guide.single-leg-dumbbell-rdl.setup.0':

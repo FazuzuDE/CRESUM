@@ -9,6 +9,15 @@ export default {
     'Pidä selkä pehmusteessa ja kyynärpäät hieman koukussa.',
   'guide.seated-plate-loaded-pullover.mistakes.0':
     'Älä notkista alaselkää tai pakota venytystä syvemmäksi.',
+  'guide.lever-belt-squat.scope': 'Vyökyykky vipulaitteessa',
+  'guide.lever-belt-squat.setup.0':
+    'Kiinnitä vyö lantiolle ja kytke se vipuun. Seiso tasolla ja vapauta salpa laitteen ohjeen mukaan.',
+  'guide.lever-belt-squat.movement.0':
+    'Kyykisty koukistamalla lonkat ja polvet. Nouse työntämällä molemmilla jaloilla ja laskeudu hallitusti.',
+  'guide.lever-belt-squat.checks.0':
+    'Pidä kantapäät tasolla ja polvet varpaiden suuntaisina.',
+  'guide.lever-belt-squat.mistakes.0':
+    'Älä vedä itseäsi ylös kahvoista. Lukitse vipu ennen vyön irrottamista.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Yhden jalan romanialainen maastaveto käsipainoilla',
   'guide.single-leg-dumbbell-rdl.setup.0':

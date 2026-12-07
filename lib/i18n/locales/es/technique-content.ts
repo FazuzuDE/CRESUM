@@ -9,6 +9,16 @@ export default {
     'Mantén la espalda apoyada y los codos ligeramente flexionados.',
   'guide.seated-plate-loaded-pullover.mistakes.0':
     'No arquees la zona lumbar ni fuerces el estiramiento.',
+  'guide.lever-belt-squat.scope':
+    'Sentadilla con cinturón en máquina de palanca',
+  'guide.lever-belt-squat.setup.0':
+    'Ajusta el cinturón a la cadera y engánchalo a la palanca. Sube a la plataforma y libera el seguro según las indicaciones.',
+  'guide.lever-belt-squat.movement.0':
+    'Flexiona caderas y rodillas, luego empuja con ambos pies para levantarte. Baja con control.',
+  'guide.lever-belt-squat.checks.0':
+    'Mantén los talones apoyados y alinea las rodillas con las puntas de los pies.',
+  'guide.lever-belt-squat.mistakes.0':
+    'No tires de las asas para subir. Activa el seguro antes de desenganchar el cinturón.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Peso muerto rumano a una pierna con mancuernas',
   'guide.single-leg-dumbbell-rdl.setup.0':
