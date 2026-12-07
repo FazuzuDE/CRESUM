@@ -1,4 +1,14 @@
 export default {
+  'guide.single-leg-dumbbell-rdl.scope':
+    'Levantamento terra romeno unilateral com halteres',
+  'guide.single-leg-dumbbell-rdl.setup.0':
+    'Segure um halter em cada mão. Apoie-se em um pé com o joelho levemente flexionado.',
+  'guide.single-leg-dumbbell-rdl.movement.0':
+    'Leve o quadril para trás enquanto estende a perna livre. Mantenha os halteres perto da perna de apoio e volte com controle.',
+  'guide.single-leg-dumbbell-rdl.checks.0':
+    'Mantenha a pelve nivelada e a coluna neutra. Registre as repetições por perna de apoio.',
+  'guide.single-leg-dumbbell-rdl.mistakes.0':
+    'Não gire a pelve, não arredonde as costas nem tente alcançar o chão.',
   'guide.bodyweight-glute-bridge.scope': 'Ponte de glúteos com peso corporal',
   'guide.bodyweight-glute-bridge.setup.0':
     'Deite de costas, dobre os joelhos e apoie os pés no chão na largura do quadril. Mantenha os braços ao lado do corpo.',

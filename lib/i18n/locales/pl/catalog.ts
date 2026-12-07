@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.single-leg-dumbbell-rdl':
+    'Martwy ciąg rumuński na jednej nodze z hantlami',
   'catalog.exercise.bodyweight-glute-bridge': 'Mostek biodrowy bez obciążenia',
   'catalog.exercise.bodyweight-squat': 'Przysiad z masą ciała',
   'catalog.exercise.dead-bug': 'Martwy robak',

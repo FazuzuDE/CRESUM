@@ -1,4 +1,13 @@
 export default {
+  'guide.single-leg-dumbbell-rdl.scope': 'डंबल से एक पैर पर रोमानियन डेडलिफ्ट',
+  'guide.single-leg-dumbbell-rdl.setup.0':
+    'हर हाथ में एक डंबल लें। एक पैर पर खड़े हों और उसका घुटना थोड़ा मोड़ें।',
+  'guide.single-leg-dumbbell-rdl.movement.0':
+    'कूल्हों को पीछे ले जाते हुए दूसरे पैर को पीछे फैलाएँ। डंबल सहारा देने वाले पैर के पास रखें और धीरे वापस खड़े हों।',
+  'guide.single-leg-dumbbell-rdl.checks.0':
+    'श्रोणि समतल और पीठ सहज स्थिति में रखें। सहारा देने वाले पैर के अनुसार दोहराव दर्ज करें।',
+  'guide.single-leg-dumbbell-rdl.mistakes.0':
+    'कूल्हे न घुमाएँ, पीठ गोल न करें और डंबल को फर्श तक ले जाने की कोशिश न करें।',
   'guide.bodyweight-glute-bridge.scope': 'बॉडीवेट ग्लूट ब्रिज',
   'guide.bodyweight-glute-bridge.setup.0':
     'पीठ के बल लेटें, घुटने मोड़ें और पैरों को कूल्हों की चौड़ाई पर ज़मीन पर सपाट रखें। बाँहें शरीर के बगल में रखें।',

@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'single-leg-dumbbell-rdl': [
+      'peso muerto rumano unilateral con mancuernas',
+      'RDL con mancuernas a una pierna',
+    ],
     'seated-dumbbell-arnold-press': [
       'press Arnold',
       'press de Arnold',

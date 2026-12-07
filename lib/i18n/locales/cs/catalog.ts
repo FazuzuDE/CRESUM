@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.single-leg-dumbbell-rdl':
+    'Rumunský mrtvý tah na jedné noze s jednoručkami',
   'catalog.exercise.bodyweight-glute-bridge': 'Hýžďový most s vlastní vahou',
   'catalog.exercise.bodyweight-squat': 'Dřep s vlastní vahou',
   'catalog.exercise.dead-bug': 'Mrtvý brouk',

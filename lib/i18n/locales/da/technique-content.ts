@@ -1,4 +1,14 @@
 export default {
+  'guide.single-leg-dumbbell-rdl.scope':
+    'Rumænsk dødløft på ét ben med håndvægte',
+  'guide.single-leg-dumbbell-rdl.setup.0':
+    'Hold en håndvægt i hver hånd. Stå på én fod med let bøjet knæ.',
+  'guide.single-leg-dumbbell-rdl.movement.0':
+    'Før hoften bagud, mens det frie ben føres bagud. Hold vægtene tæt ved standbenet og rejs dig kontrolleret.',
+  'guide.single-leg-dumbbell-rdl.checks.0':
+    'Hold bækkenet vandret og ryggen neutral. Registrér gentagelserne efter standben.',
+  'guide.single-leg-dumbbell-rdl.mistakes.0':
+    'Drej ikke bækkenet, rund ikke ryggen, og ræk ikke efter gulvet.',
   'guide.bodyweight-glute-bridge.scope': 'Hofteløft med kropsvægt',
   'guide.bodyweight-glute-bridge.setup.0':
     'Læg dig på ryggen med bøjede knæ, fødderne fladt i hoftebredde og armene langs siden.',

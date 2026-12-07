@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-leg-dumbbell-rdl': [
+      'etbens rumænsk dødløft med håndvægte',
+      'RDL på ét ben med håndvægte',
+    ],
     'seated-dumbbell-arnold-press': [
       'Arnoldpres',
       'Arnold press siddende',

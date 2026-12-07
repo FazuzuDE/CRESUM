@@ -1,4 +1,14 @@
 export default {
+  'guide.single-leg-dumbbell-rdl.scope':
+    'Ettbeins rumensk markløft med manualer',
+  'guide.single-leg-dumbbell-rdl.setup.0':
+    'Hold en manual i hver hånd. Stå på én fot med lett bøyd kne.',
+  'guide.single-leg-dumbbell-rdl.movement.0':
+    'Skyv hoftene bakover og strekk det frie beinet bakover. Hold manualene nær standbeinet og reis deg kontrollert.',
+  'guide.single-leg-dumbbell-rdl.checks.0':
+    'Hold bekkenet vannrett og ryggen nøytral. Registrer repetisjonene etter standbein.',
+  'guide.single-leg-dumbbell-rdl.mistakes.0':
+    'Ikke vri bekkenet, rund ryggen eller strekk deg mot gulvet.',
   'guide.bodyweight-glute-bridge.scope': 'Seteløft med kroppsvekt',
   'guide.bodyweight-glute-bridge.setup.0':
     'Ligg på ryggen med bøyde knær, føttene flatt i hoftebredde og armene langs siden.',

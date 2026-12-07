@@ -1,4 +1,14 @@
 export default {
+  'guide.single-leg-dumbbell-rdl.scope':
+    'Peso morto romeno unilateral com halteres',
+  'guide.single-leg-dumbbell-rdl.setup.0':
+    'Segure um haltere em cada mão. Apoie-se num pé e dobre ligeiramente o joelho da perna de apoio.',
+  'guide.single-leg-dumbbell-rdl.movement.0':
+    'Recue a anca e estenda a perna livre para trás. Mantenha os halteres junto à perna de apoio e endireite-se de forma controlada.',
+  'guide.single-leg-dumbbell-rdl.checks.0':
+    'Mantenha a bacia nivelada e as costas em posição neutra. Registe as repetições por perna de apoio.',
+  'guide.single-leg-dumbbell-rdl.mistakes.0':
+    'Não rode a bacia, não arredonde as costas nem tente tocar no chão.',
   'guide.bodyweight-glute-bridge.scope': 'Ponte de glúteos com o peso do corpo',
   'guide.bodyweight-glute-bridge.setup.0':
     'Deita-te de costas, dobra os joelhos e apoia os pés no chão à largura da bacia. Deixa os braços junto ao corpo.',

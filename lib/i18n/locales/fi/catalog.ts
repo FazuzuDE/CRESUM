@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.single-leg-dumbbell-rdl':
+    'Yhden jalan romanialainen maastaveto käsipainoilla',
   'catalog.exercise.bodyweight-glute-bridge': 'Lantionnosto omalla painolla',
   'catalog.exercise.bodyweight-squat': 'Kehonpainokyykky',
   'catalog.exercise.dead-bug': 'Kuollut ötökkä',

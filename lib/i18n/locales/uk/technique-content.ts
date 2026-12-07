@@ -1,4 +1,14 @@
 export default {
+  'guide.single-leg-dumbbell-rdl.scope':
+    'Румунська тяга на одній нозі з гантелями',
+  'guide.single-leg-dumbbell-rdl.setup.0':
+    'Візьміть по гантелі в кожну руку. Станьте на одну ногу й трохи зігніть опорне коліно.',
+  'guide.single-leg-dumbbell-rdl.movement.0':
+    'Відведіть таз назад і витягніть вільну ногу назад. Тримайте гантелі близько до опорної ноги й плавно випряміться.',
+  'guide.single-leg-dumbbell-rdl.checks.0':
+    'Тримайте таз рівно, спину нейтрально. Записуйте повторення за опорною ногою.',
+  'guide.single-leg-dumbbell-rdl.mistakes.0':
+    'Не повертайте таз, не округлюйте спину й не тягніться до підлоги.',
   'guide.bodyweight-glute-bridge.scope': 'Сідничний місток без ваги',
   'guide.bodyweight-glute-bridge.setup.0':
     'Ляжте на спину, зігніть коліна, поставте стопи на підлогу на ширині таза. Руки вздовж тіла.',

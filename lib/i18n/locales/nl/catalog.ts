@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.single-leg-dumbbell-rdl':
+    'Eenbenige Roemeense deadlift met dumbbells',
   'catalog.exercise.bodyweight-glute-bridge':
     'Glute bridge met lichaamsgewicht',
   'catalog.exercise.bodyweight-squat': 'Squat met lichaamsgewicht',

@@ -1,4 +1,14 @@
 export default {
+  'guide.single-leg-dumbbell-rdl.scope':
+    'Stacco rumeno su una gamba con manubri',
+  'guide.single-leg-dumbbell-rdl.setup.0':
+    'Tieni un manubrio per mano. Appoggiati su un piede con il ginocchio leggermente piegato.',
+  'guide.single-leg-dumbbell-rdl.movement.0':
+    'Porta indietro il bacino e allunga all’indietro la gamba libera. Tieni i manubri vicini alla gamba d’appoggio e rialzati lentamente.',
+  'guide.single-leg-dumbbell-rdl.checks.0':
+    'Mantieni il bacino orizzontale e la schiena neutra. Registra le ripetizioni per gamba d’appoggio.',
+  'guide.single-leg-dumbbell-rdl.mistakes.0':
+    'Non ruotare il bacino, non incurvare la schiena e non cercare di raggiungere il pavimento.',
   'guide.bodyweight-glute-bridge.scope': 'Ponte per i glutei a corpo libero',
   'guide.bodyweight-glute-bridge.setup.0':
     'Sdraiati sulla schiena con le ginocchia piegate, i piedi appoggiati alla larghezza delle anche e le braccia lungo i fianchi.',

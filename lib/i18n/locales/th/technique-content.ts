@@ -1,4 +1,13 @@
 export default {
+  'guide.single-leg-dumbbell-rdl.scope': 'โรมาเนียนเดดลิฟต์ขาเดียวด้วยดัมเบล',
+  'guide.single-leg-dumbbell-rdl.setup.0':
+    'ถือดัมเบลข้างละหนึ่งอัน ยืนขาเดียวและงอเข่าข้างที่รับน้ำหนักเล็กน้อย',
+  'guide.single-leg-dumbbell-rdl.movement.0':
+    'ดันสะโพกไปด้านหลังพร้อมเหยียดขาอีกข้างไปด้านหลัง ให้ดัมเบลอยู่ใกล้ขาข้างที่ยืน แล้วกลับมายืนอย่างควบคุม',
+  'guide.single-leg-dumbbell-rdl.checks.0':
+    'รักษาระดับเชิงกรานและแนวกระดูกสันหลังให้เป็นกลาง บันทึกจำนวนครั้งตามขาข้างที่ยืน',
+  'guide.single-leg-dumbbell-rdl.mistakes.0':
+    'อย่าบิดเชิงกราน งอหลัง หรือฝืนลดดัมเบลให้ถึงพื้น',
   'guide.bodyweight-glute-bridge.scope': 'กลูตบริดจ์ด้วยน้ำหนักตัว',
   'guide.bodyweight-glute-bridge.setup.0':
     'นอนหงาย งอเข่า วางเท้าราบกับพื้นห่างเท่าความกว้างสะโพก และวางแขนข้างลำตัว',

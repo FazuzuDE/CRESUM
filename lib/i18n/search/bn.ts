@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'single-leg-dumbbell-rdl': [
+      'এক পায়ে ডাম্বেল আরডিএল',
+      'সিঙ্গেল লেগ ডাম্বেল রোমানিয়ান ডেডলিফট',
+    ],
     'seated-dumbbell-arnold-press': [
       'আর্নল্ড প্রেস',
       'ডাম্বেল আর্নল্ড প্রেস',

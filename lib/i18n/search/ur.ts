@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-leg-dumbbell-rdl': [
+      'ایک ٹانگ کی رومانی ڈمبل ڈیڈ لفٹ',
+      'ڈمبل سنگل لیگ آر ڈی ایل',
+    ],
     'seated-dumbbell-arnold-press': [
       'آرنلڈ پریس',
       'ڈمبل آرنلڈ پریس',

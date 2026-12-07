@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.single-leg-dumbbell-rdl':
+    'ডাম্বেল দিয়ে এক পায়ে রোমানিয়ান ডেডলিফট',
   'catalog.exercise.bodyweight-glute-bridge': 'নিজের ওজনের গ্লুট ব্রিজ',
   'catalog.exercise.bodyweight-squat': 'নিজের ওজনে স্কোয়াট',
   'catalog.exercise.dead-bug': 'ডেড বাগ',

@@ -1575,6 +1575,23 @@ export const techniqueCatalog = {
     ],
     sources: ['hss-posterior'],
   },
+  'single-leg-dumbbell-rdl': {
+    revision: 1,
+    scope: 'Single-Leg Dumbbell Romanian Deadlift',
+    setup: [
+      'Hold one dumbbell in each hand. Stand on one foot with that knee slightly bent.',
+    ],
+    movement: [
+      'Hinge at the hip as the free leg reaches back. Keep the weights close to the supporting leg, then return to standing with control.',
+    ],
+    checks: [
+      'Keep your hips level and your back neutral. Log each side by the supporting leg.',
+    ],
+    mistakes: [
+      'Do not twist your pelvis, round your back, or reach for the floor.',
+    ],
+    sources: ['nsca-single-leg-dumbbell-rdl'],
+  },
   'machine-hip-thrust': {
     revision: 1,
     scope: 'Machine Hip Thrust',

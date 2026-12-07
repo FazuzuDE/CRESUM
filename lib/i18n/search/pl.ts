@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'single-leg-dumbbell-rdl': [
+      'jednonóż RDL z hantlami',
+      'jednonóż martwy ciąg rumuński z hantlami',
+    ],
     'seated-dumbbell-arnold-press': [
       'wyciskanie Arnolda',
       'arnoldki',

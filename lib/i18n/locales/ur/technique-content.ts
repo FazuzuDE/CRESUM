@@ -1,4 +1,13 @@
 export default {
+  'guide.single-leg-dumbbell-rdl.scope': 'ایک ٹانگ پر ڈمبل رومانی ڈیڈ لفٹ',
+  'guide.single-leg-dumbbell-rdl.setup.0':
+    'ہر ہاتھ میں ایک ڈمبل لیں۔ ایک پاؤں پر کھڑے ہوں اور سہارا دینے والا گھٹنا ذرا موڑیں۔',
+  'guide.single-leg-dumbbell-rdl.movement.0':
+    'کولہوں کو پیچھے لے جائیں اور دوسری ٹانگ پیچھے پھیلائیں۔ ڈمبل سہارا دینے والی ٹانگ کے قریب رکھیں اور قابو سے سیدھے ہوں۔',
+  'guide.single-leg-dumbbell-rdl.checks.0':
+    'پیڑو برابر اور کمر قدرتی حالت میں رکھیں۔ تکرار سہارا دینے والی ٹانگ کے مطابق درج کریں۔',
+  'guide.single-leg-dumbbell-rdl.mistakes.0':
+    'پیڑو نہ گھمائیں، پیٹھ نہ گول کریں اور فرش تک پہنچنے کی کوشش نہ کریں۔',
   'guide.bodyweight-glute-bridge.scope': 'جسمانی وزن سے گلوٹ برج',
   'guide.bodyweight-glute-bridge.setup.0':
     'پیٹھ کے بل لیٹیں، گھٹنے موڑیں اور دونوں پاؤں کولہوں کی چوڑائی پر فرش پر ہموار رکھیں۔ بازو جسم کے ساتھ رکھیں۔',

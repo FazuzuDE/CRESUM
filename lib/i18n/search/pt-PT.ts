@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-leg-dumbbell-rdl': [
+      'peso morto romeno a uma perna com halteres',
+      'RDL unilateral com halteres',
+    ],
     'seated-dumbbell-arnold-press': [
       'press Arnold',
       'press de Arnold',

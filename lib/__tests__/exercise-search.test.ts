@@ -169,7 +169,7 @@ it('keeps ambiguous equipment queries broad, exact variants first and filters co
       { query: 'румынка', equipment: 'dumbbell' },
       'en',
     ).map((x) => x.id),
-  ).toEqual(['dumbbell-romanian-deadlift']);
+  ).toEqual(['dumbbell-romanian-deadlift', 'single-leg-dumbbell-rdl']);
 });
 
 it('preserves grouped Goblet discovery, original objects and empty-query curated order', () => {
@@ -1056,4 +1056,19 @@ it('finds the seated Arnold press by localized labels and aliases', () => {
   expect(ids('Dumbbell Shoulder Press', 'en')[0]).toBe(
     'dumbbell-shoulder-press',
   );
+});
+
+it('finds the unilateral dumbbell RDL without changing bilateral RDL shortcuts', () => {
+  const id = 'single-leg-dumbbell-rdl';
+  for (const locale of Object.keys(localeRegistry) as AppLocale[]) {
+    const title = catalogs[locale]['catalog.exercise.single-leg-dumbbell-rdl'];
+    for (const query of [title, ...searchAliases[locale].exercise[id]]) {
+      expect(ids(query, locale)[0]).toBe(id);
+    }
+  }
+  expect(ids('румынка', 'ru')[0]).toBe('barbell-romanian-deadlift');
+  expect(ids('румынка с гантелями', 'ru')[0]).toBe(
+    'dumbbell-romanian-deadlift',
+  );
+  expect(ids('DB RDL', 'en')[0]).toBe('dumbbell-romanian-deadlift');
 });

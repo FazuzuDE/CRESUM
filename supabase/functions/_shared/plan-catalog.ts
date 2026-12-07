@@ -22,6 +22,7 @@ export const planFamilyByVariant = {
   'kettlebell-goblet-squat': 'squat',
   'barbell-romanian-deadlift': 'romanian-deadlift',
   'dumbbell-romanian-deadlift': 'romanian-deadlift',
+  'single-leg-dumbbell-rdl': 'romanian-deadlift',
 } as const;
 export default {
   'vertical-leg-press': 'vertical-leg-press',
@@ -98,6 +99,7 @@ export default {
   'glute-ham-raise': 'glute-ham-raise',
   'barbell-romanian-deadlift': 'barbell-romanian-deadlift',
   'dumbbell-romanian-deadlift': 'dumbbell-romanian-deadlift',
+  'single-leg-dumbbell-rdl': 'single-leg-dumbbell-rdl',
   'machine-hip-thrust': 'machine-hip-thrust',
   'barbell-hip-thrust': 'barbell-hip-thrust',
   'cable-glute-kickback': 'cable-glute-kickback',

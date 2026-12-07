@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-leg-dumbbell-rdl': [
+      'ஒரு கால் டம்பல் ஆர்டிஎல்',
+      'ஒற்றைக் கால் டம்பல் ருமேனிய டெட்லிஃப்ட்',
+    ],
     'seated-dumbbell-arnold-press': [
       'ஆர்னால்ட் பிரஸ்',
       'டம்பெல் ஆர்னால்ட் பிரஸ்',

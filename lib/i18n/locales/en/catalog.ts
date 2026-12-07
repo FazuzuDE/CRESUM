@@ -78,6 +78,7 @@ export default {
   "catalog.exercise.glute-ham-raise": "Glute-ham raise on a GHD",
   "catalog.exercise.barbell-romanian-deadlift": "Barbell Romanian Deadlift",
   "catalog.exercise.dumbbell-romanian-deadlift": "Dumbbell Romanian Deadlift",
+  "catalog.exercise.single-leg-dumbbell-rdl": "Single-Leg Dumbbell Romanian Deadlift",
   "catalog.exercise.machine-hip-thrust": "Machine Hip Thrust",
   "catalog.exercise.barbell-hip-thrust": "Barbell Hip Thrust",
   "catalog.exercise.cable-glute-kickback": "Cable Glute Kickback",

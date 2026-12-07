@@ -1,4 +1,13 @@
 export default {
+  'guide.single-leg-dumbbell-rdl.scope': '啞鈴單腿羅馬尼亞硬舉',
+  'guide.single-leg-dumbbell-rdl.setup.0':
+    '雙手各握一支啞鈴，單腳站立，支撐腿膝蓋微彎。',
+  'guide.single-leg-dumbbell-rdl.movement.0':
+    '臀部向後推，另一條腿向後伸。啞鈴靠近支撐腿，再穩定地站起。',
+  'guide.single-leg-dumbbell-rdl.checks.0':
+    '保持骨盆水平及脊椎中立，依支撐腿記錄次數。',
+  'guide.single-leg-dumbbell-rdl.mistakes.0':
+    '不要轉動骨盆、拱背或刻意把啞鈴降到地板。',
   'guide.bodyweight-glute-bridge.scope': '自重臀橋',
   'guide.bodyweight-glute-bridge.setup.0':
     '仰臥屈膝，雙腳與髖同寬、腳掌貼地，雙臂放在身體兩側。',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.single-leg-dumbbell-rdl':
+    'Einbeiniges rumänisches Kreuzheben mit Kurzhanteln',
   'catalog.exercise.bodyweight-glute-bridge': 'Glute Bridge ohne Zusatzgewicht',
   'catalog.exercise.bodyweight-squat': 'Kniebeuge ohne Gewicht',
   'catalog.exercise.dead-bug': 'Dead Bug in Rückenlage',

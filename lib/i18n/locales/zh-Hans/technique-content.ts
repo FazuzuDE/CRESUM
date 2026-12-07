@@ -1,4 +1,13 @@
 export default {
+  'guide.single-leg-dumbbell-rdl.scope': '哑铃单腿罗马尼亚硬拉',
+  'guide.single-leg-dumbbell-rdl.setup.0':
+    '双手各握一只哑铃，单脚站立，支撑腿膝盖微屈。',
+  'guide.single-leg-dumbbell-rdl.movement.0':
+    '髋部向后推，另一条腿向后伸。哑铃贴近支撑腿，再有控制地站起。',
+  'guide.single-leg-dumbbell-rdl.checks.0':
+    '骨盆保持水平，脊柱保持中立。按支撑腿记录次数。',
+  'guide.single-leg-dumbbell-rdl.mistakes.0':
+    '不要转动骨盆、弓背或刻意让哑铃触地。',
   'guide.bodyweight-glute-bridge.scope': '自重臀桥',
   'guide.bodyweight-glute-bridge.setup.0':
     '仰卧屈膝，双脚与髋同宽、脚掌贴地，双臂放在身体两侧。',

@@ -1,0 +1,42 @@
+{
+  "exerciseId": "single-leg-dumbbell-rdl",
+  "revision": 1,
+  "approvalDate": "2026-12-03",
+  "sourceArchiveSha256": "015b7750b0119b3a442c18a438f1ff3b79924c70a00b50e00f088b55702d3591",
+  "sourceStatus": "Approved PNGs verified against the retained artwork pack; original generation prompt and independent archive receipt not verified.",
+  "techniqueReference": "https://www.nsca.com/contentassets/9dab08fc28274f3ba1d76af31bbbe40b/coach3.1-screening_and_preventing_common_injuries_in_division_i_basketball_players.pdf#page=7",
+  "export": {
+    "width": 887,
+    "height": 887,
+    "format": "webp",
+    "quality": 92,
+    "effort": 6,
+    "resized": false
+  },
+  "frames": [
+    {
+      "original": "single-leg-dumbbell-rdl/male-start.png",
+      "originalSha256": "08554ecab1fd5cc265012bc510481e88a628354b9e6a64b6431d130a13b09186",
+      "asset": "assets/exercises/single-leg-dumbbell-rdl/start.webp",
+      "assetSha256": "12dd3d3caee824878be62300449815a8239cb88ee3def20f1d442d96e2c363fa"
+    },
+    {
+      "original": "single-leg-dumbbell-rdl/male-finish.png",
+      "originalSha256": "d8c50bf199619d2394b5325459a32ded92a4e6ca2cf6ceea6483e68645f05708",
+      "asset": "assets/exercises/single-leg-dumbbell-rdl/finish.webp",
+      "assetSha256": "182cd3251b3601bfe321982c6d297b07e14aca3de8b23ed092fdcbb30ad5ee81"
+    },
+    {
+      "original": "single-leg-dumbbell-rdl/female-start.png",
+      "originalSha256": "7cf203c8ed80cd58677c8c32a43276160b9fe367c2b4700fba52cad45ac68556",
+      "asset": "assets/exercises/single-leg-dumbbell-rdl/female/start.webp",
+      "assetSha256": "620c5f100de1ee036d11074660a365d946ec0407e7169058882cae48569887c6"
+    },
+    {
+      "original": "single-leg-dumbbell-rdl/female-finish.png",
+      "originalSha256": "bb5e268fc6e3bd7041939cc45e7cf922a90399fe6f45311ec90677ef2ae5a913",
+      "asset": "assets/exercises/single-leg-dumbbell-rdl/female/finish.webp",
+      "assetSha256": "3cdff43a868082757586fe85f4f8dc4c1299b0bd523fda8576e28520dba39e26"
+    }
+  ]
+}

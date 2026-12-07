@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'single-leg-dumbbell-rdl': [
+      'एका पायावर डंबेल आरडीएल',
+      'सिंगल लेग डंबेल रोमानियन डेडलिफ्ट',
+    ],
     'seated-dumbbell-arnold-press': [
       'आर्नोल्ड प्रेस',
       'अर्नोल्ड प्रेस',

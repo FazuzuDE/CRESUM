@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-leg-dumbbell-rdl': [
+      'Roemeense deadlift op één been met halters',
+      'eenbenige dumbbell RDL',
+    ],
     'seated-dumbbell-arnold-press': [
       'Arnold press',
       'Arnold dumbbell press',

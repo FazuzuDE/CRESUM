@@ -3,6 +3,10 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'single-leg-dumbbell-rdl': [
+      '덤벨 한발 루마니안 데드리프트',
+      '덤벨 싱글레그 RDL',
+    ],
     'seated-dumbbell-arnold-press': [
       '아놀드 프레스',
       '덤벨 아놀드프레스',

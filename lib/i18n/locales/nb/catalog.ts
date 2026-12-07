@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.single-leg-dumbbell-rdl':
+    'Ettbeins rumensk markløft med manualer',
   'catalog.exercise.bodyweight-glute-bridge': 'Seteløft med kroppsvekt',
   'catalog.exercise.bodyweight-squat': 'Knebøy med egen kroppsvekt',
   'catalog.exercise.dead-bug': 'Dead bug i ryggleie',

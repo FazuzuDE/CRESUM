@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.single-leg-dumbbell-rdl':
+    'Stacco rumeno su una gamba con manubri',
   'catalog.exercise.bodyweight-glute-bridge':
     'Ponte per i glutei a corpo libero',
   'catalog.exercise.bodyweight-squat': 'Squat a corpo libero',

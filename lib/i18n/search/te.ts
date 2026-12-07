@@ -2,6 +2,10 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-leg-dumbbell-rdl': [
+      'ఒక కాలి డంబెల్ ఆర్‌డీఎల్',
+      'సింగిల్ లెగ్ డంబెల్ రొమేనియన్ డెడ్‌లిఫ్ట్',
+    ],
     'seated-dumbbell-arnold-press': [
       'ఆర్నాల్డ్ ప్రెస్',
       'డంబెల్ ఆర్నాల్డ్ ప్రెస్',

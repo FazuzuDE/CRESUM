@@ -1,4 +1,14 @@
 export default {
+  'guide.single-leg-dumbbell-rdl.scope':
+    'Rumunský mrtvý tah na jedné noze s jednoručkami',
+  'guide.single-leg-dumbbell-rdl.setup.0':
+    'V každé ruce držte jednu jednoručku. Postavte se na jednu nohu a mírně pokrčte její koleno.',
+  'guide.single-leg-dumbbell-rdl.movement.0':
+    'Posuňte boky dozadu a natáhněte volnou nohu za sebe. Veďte činky blízko stojné nohy a kontrolovaně se narovnejte.',
+  'guide.single-leg-dumbbell-rdl.checks.0':
+    'Udržujte pánev vodorovně a záda v neutrální poloze. Opakování zapisujte podle stojné nohy.',
+  'guide.single-leg-dumbbell-rdl.mistakes.0':
+    'Nevytáčejte pánev, nekulaťte záda a nesnažte se dosáhnout na podlahu.',
   'guide.bodyweight-glute-bridge.scope': 'Hýžďový most s vlastní vahou',
   'guide.bodyweight-glute-bridge.setup.0':
     'Lehněte si na záda, pokrčte kolena a položte chodidla naplocho na šířku boků. Paže nechte podél těla.',

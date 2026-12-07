@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.single-leg-dumbbell-rdl':
+    'Rumænsk dødløft på ét ben med håndvægte',
   'catalog.exercise.bodyweight-glute-bridge': 'Hofteløft med kropsvægt',
   'catalog.exercise.bodyweight-squat': 'Squat med kropsvægt',
   'catalog.exercise.dead-bug': 'Dead bug i rygliggende',

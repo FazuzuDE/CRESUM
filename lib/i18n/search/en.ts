@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'single-leg-dumbbell-rdl': [
+      'single-leg dumbbell RDL',
+      'single leg DB RDL',
+      'one-leg Romanian deadlift with dumbbells',
+      'single-leg RDL with two dumbbells',
+    ],
     'seated-dumbbell-arnold-press': [
       'Arnold press',
       'Arnold dumbbell press',
