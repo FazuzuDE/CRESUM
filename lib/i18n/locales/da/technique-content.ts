@@ -37,6 +37,16 @@ export default {
     'Hold overkroppen på puden, og styr armen begge veje.',
   'guide.roller-reverse-hyperextension.mistakes.0':
     'Brug ikke sving, og svaj ikke i lænden.',
+  'guide.plate-loaded-decline-chest-press.scope':
+    'Nedadgående brystpres i skivebelastet maskine',
+  'guide.plate-loaded-decline-chest-press.setup.0':
+    'Indstil sædet, så håndtagene starter lidt under midten af brystet. Læn ryggen mod puden, plant fødderne og grib begge håndtag.',
+  'guide.plate-loaded-decline-chest-press.movement.0':
+    'Pres begge håndtag frem langs armens bane. Før dem roligt tilbage, uden at skiverne støder.',
+  'guide.plate-loaded-decline-chest-press.checks.0':
+    'Hold håndleddene på linje med underarmene og skuldrene mod puden.',
+  'guide.plate-loaded-decline-chest-press.mistakes.0':
+    'Træk ikke skuldrene op, og løft ikke hoften fra sædet.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumænsk dødløft på ét ben med håndvægte',
   'guide.single-leg-dumbbell-rdl.setup.0':

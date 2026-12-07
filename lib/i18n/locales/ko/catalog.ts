@@ -5,6 +5,8 @@ export default {
   'catalog.exercise.pendulum-squat-machine': '펜듈럼 스쿼트 머신',
   'catalog.exercise.roller-reverse-hyperextension':
     '롤러 머신 리버스 하이퍼익스텐션',
+  'catalog.exercise.plate-loaded-decline-chest-press':
+    '플레이트 로드 디클라인 체스트 프레스',
   'catalog.exercise.single-leg-dumbbell-rdl':
     '덤벨 싱글 레그 루마니안 데드리프트',
   'catalog.exercise.bodyweight-glute-bridge': '맨몸 글루트 브리지',

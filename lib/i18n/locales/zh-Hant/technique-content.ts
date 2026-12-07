@@ -32,6 +32,15 @@ export default {
     '軀幹始終貼墊，上下都要控制槓桿。',
   'guide.roller-reverse-hyperextension.mistakes.0':
     '不要甩腿或為了抬得更高而過度拱腰。',
+  'guide.plate-loaded-decline-chest-press.scope': '槓片式器械下斜推胸',
+  'guide.plate-loaded-decline-chest-press.setup.0':
+    '調整座椅，使把手起點略低於胸部中線。背靠墊，雙腳踩穩，握住兩個把手。',
+  'guide.plate-loaded-decline-chest-press.movement.0':
+    '沿槓桿軌跡將把手向前推出，再慢慢回位，避免槓片撞擊。',
+  'guide.plate-loaded-decline-chest-press.checks.0':
+    '保持手腕與前臂成一直線，肩部貼住靠墊。',
+  'guide.plate-loaded-decline-chest-press.mistakes.0':
+    '不要聳肩，也不要讓臀部離開座椅。',
   'guide.single-leg-dumbbell-rdl.scope': '啞鈴單腿羅馬尼亞硬舉',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '雙手各握一支啞鈴，單腳站立，支撐腿膝蓋微彎。',

@@ -37,6 +37,16 @@ export default {
     'Trzymaj tułów na poduszce i kontroluj dźwignię w obu kierunkach.',
   'guide.roller-reverse-hyperextension.mistakes.0':
     'Nie kołysz się i nie wyginaj odcinka lędźwiowego.',
+  'guide.plate-loaded-decline-chest-press.scope':
+    'Wyciskanie na klatkę w dół na maszynie na talerze',
+  'guide.plate-loaded-decline-chest-press.setup.0':
+    'Ustaw siedzisko tak, by uchwyty zaczynały nieco poniżej środka klatki. Oprzyj plecy, ustaw stopy stabilnie i chwyć oba uchwyty.',
+  'guide.plate-loaded-decline-chest-press.movement.0':
+    'Wypchnij oba uchwyty w przód po torze dźwigni. Wróć powoli, bez uderzania talerzami.',
+  'guide.plate-loaded-decline-chest-press.checks.0':
+    'Ustaw nadgarstki w linii przedramion i trzymaj barki przy oparciu.',
+  'guide.plate-loaded-decline-chest-press.mistakes.0':
+    'Nie unoś barków ani bioder z siedziska.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Martwy ciąg rumuński na jednej nodze z hantlami',
   'guide.single-leg-dumbbell-rdl.setup.0':

@@ -5,6 +5,8 @@ export default {
   'catalog.exercise.pendulum-squat-machine': 'పెండులం యంత్రంపై స్క్వాట్',
   'catalog.exercise.roller-reverse-hyperextension':
     'రోలర్ యంత్రంపై రివర్స్ హైపర్‌ఎక్స్‌టెన్షన్',
+  'catalog.exercise.plate-loaded-decline-chest-press':
+    'వెయిట్ ప్లేట్ల యంత్రంపై డిక్లైన్ చెస్ట్ ప్రెస్',
   'catalog.exercise.single-leg-dumbbell-rdl': 'డంబెల్స్‌తో ఒక కాలిపై రొమేనియన్ డెడ్‌లిఫ్ట్',
   'catalog.exercise.bodyweight-glute-bridge': 'శరీర బరువుతో గ్లూట్ బ్రిడ్జ్',
   'catalog.exercise.bodyweight-squat': 'శరీర బరువుతో స్క్వాట్',

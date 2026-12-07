@@ -6,6 +6,8 @@ export default {
   'catalog.exercise.pendulum-squat-machine': 'Agachamento pendular na máquina',
   'catalog.exercise.roller-reverse-hyperextension':
     'Hiperextensão reversa na máquina com rolo',
+  'catalog.exercise.plate-loaded-decline-chest-press':
+    'Supino declinado na máquina com anilhas',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Levantamento terra romeno unilateral com halteres',
   'catalog.exercise.bodyweight-glute-bridge':

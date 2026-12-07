@@ -37,6 +37,16 @@ export default {
     'Gövdeniz pedde kalsın ve kolu iki yönde de kontrollü hareket ettirin.',
   'guide.roller-reverse-hyperextension.mistakes.0':
     'Sallanmayın veya belinizi çukurlaştırmayın.',
+  'guide.plate-loaded-decline-chest-press.scope':
+    'Plaka yüklemeli makinede aşağı açılı göğüs presi',
+  'guide.plate-loaded-decline-chest-press.setup.0':
+    'Koltuğu tutacaklar göğsün orta hizasının biraz altında olacak şekilde ayarlayın. Sırtınızı dayayın, ayaklarınızı yere basın ve iki tutacağı kavrayın.',
+  'guide.plate-loaded-decline-chest-press.movement.0':
+    'Her iki tutacağı kaldıraçların yolunu izleyerek ileri itin. Plakaları çarpmadan yavaşça geri getirin.',
+  'guide.plate-loaded-decline-chest-press.checks.0':
+    'El bileklerini ön kollarla aynı hizada, omuzları pede dayalı tutun.',
+  'guide.plate-loaded-decline-chest-press.mistakes.0':
+    'Omuzlarınızı yukarı çekmeyin ve kalçanızı koltuktan kaldırmayın.',
   'guide.single-leg-dumbbell-rdl.scope': 'Dambıllarla tek bacak Romen deadlift',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'Her eline bir dambıl al. Bir ayağın üzerinde, destek dizin hafif bükülü dur.',

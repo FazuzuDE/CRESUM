@@ -5,6 +5,8 @@ export default {
   'catalog.exercise.pendulum-squat-machine': 'Kyvadlový dřep na stroji',
   'catalog.exercise.roller-reverse-hyperextension':
     'Reverzní hyperextenze na stroji s válcem',
+  'catalog.exercise.plate-loaded-decline-chest-press':
+    'Tlak na hrudník na negativně skloněném kotoučovém stroji',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Rumunský mrtvý tah na jedné noze s jednoručkami',
   'catalog.exercise.bodyweight-glute-bridge': 'Hýžďový most s vlastní vahou',

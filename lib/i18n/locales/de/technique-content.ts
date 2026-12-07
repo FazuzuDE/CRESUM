@@ -52,6 +52,21 @@ export default flattenTechniqueText({
     ],
     mistakes: ['Hole keinen Schwung und vermeide ein Hohlkreuz.'],
   },
+  'plate-loaded-decline-chest-press': {
+    scope: 'Negatives Brustdrücken an der scheibenbeladenen Maschine',
+    setup: [
+      'Stelle den Sitz so ein, dass die Griffe knapp unter der Brustmitte liegen. Lehne dich an, stelle beide Füße auf und greife beide Griffe.',
+    ],
+    movement: [
+      'Drücke beide Griffe der Hebelbahn entlang nach vorn. Führe sie langsam zurück, ohne die Scheiben aufschlagen zu lassen.',
+    ],
+    checks: [
+      'Halte die Handgelenke in Linie mit den Unterarmen und die Schultern am Polster.',
+    ],
+    mistakes: [
+      'Ziehe die Schultern nicht hoch und hebe das Becken nicht vom Sitz.',
+    ],
+  },
   'single-leg-dumbbell-rdl': {
     scope: 'Einbeiniges rumänisches Kreuzheben mit Kurzhanteln',
     setup: [

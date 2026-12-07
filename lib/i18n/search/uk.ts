@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'plate-loaded-decline-chest-press': [
+      'жим під від’ємним кутом у тренажері',
+      'жим на нижні груди в тренажері',
+      'жим вниз у хамері',
+    ],
     'roller-reverse-hyperextension': [
       'зворотна гіперекстензія',
       'обернена гіперекстензія',

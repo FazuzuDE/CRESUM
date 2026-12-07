@@ -5,6 +5,8 @@ export default {
   'catalog.exercise.pendulum-squat-machine': 'ペンデュラムスクワットマシン',
   'catalog.exercise.roller-reverse-hyperextension':
     'ローラー式リバースハイパーエクステンション',
+  'catalog.exercise.plate-loaded-decline-chest-press':
+    'プレート式デクラインチェストプレス',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'ダンベル・片脚ルーマニアンデッドリフト',
   'catalog.exercise.bodyweight-glute-bridge': '自重グルートブリッジ',

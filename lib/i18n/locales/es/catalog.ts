@@ -6,6 +6,8 @@ export default {
   'catalog.exercise.pendulum-squat-machine': 'Sentadilla pendular en máquina',
   'catalog.exercise.roller-reverse-hyperextension':
     'Hiperextensión inversa en máquina con rodillo',
+  'catalog.exercise.plate-loaded-decline-chest-press':
+    'Press declinado de pecho en máquina de discos',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Peso muerto rumano a una pierna con mancuernas',
   'catalog.exercise.bodyweight-glute-bridge':

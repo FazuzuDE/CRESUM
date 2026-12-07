@@ -1144,3 +1144,20 @@ it('finds roller reverse hyper in all locales without redirecting regular back e
   }
   expect(ids('hyperextension', 'en')[0]).toBe('back-extension');
 });
+
+it('finds plate-loaded decline press in all locales without redirecting regular chest press', () => {
+  const id = 'plate-loaded-decline-chest-press';
+  for (const locale of Object.keys(localeRegistry) as AppLocale[]) {
+    const title =
+      catalogs[locale]['catalog.exercise.plate-loaded-decline-chest-press'];
+    expect(title).toBeTruthy();
+    for (const query of [title, ...searchAliases[locale].exercise[id]]) {
+      expect({ query, locale, id: ids(query, locale)[0] }).toEqual({
+        query,
+        locale,
+        id,
+      });
+    }
+  }
+  expect(ids('machine chest press', 'en')[0]).toBe('machine-chest-press');
+});

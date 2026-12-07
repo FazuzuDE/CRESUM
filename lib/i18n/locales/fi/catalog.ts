@@ -5,6 +5,8 @@ export default {
   'catalog.exercise.pendulum-squat-machine': 'Heilurikyykky laitteessa',
   'catalog.exercise.roller-reverse-hyperextension':
     'Käänteinen selänojennus rullalaitteessa',
+  'catalog.exercise.plate-loaded-decline-chest-press':
+    'Alaviisto rintapunnerrus levypainolaitteessa',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Yhden jalan romanialainen maastaveto käsipainoilla',
   'catalog.exercise.bodyweight-glute-bridge': 'Lantionnosto omalla painolla',

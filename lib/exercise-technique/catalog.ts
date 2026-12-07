@@ -1635,6 +1635,23 @@ export const techniqueCatalog = {
     mistakes: ['Do not swing or arch your lower back to lift higher.'],
     sources: ['rogue-hyper-roller-attachment'],
   },
+  'plate-loaded-decline-chest-press': {
+    revision: 1,
+    scope: 'Plate-Loaded Decline Chest Press',
+    setup: [
+      'Set the seat so the handles start just below mid-chest. Sit against the pad, plant both feet and grip both handles.',
+    ],
+    movement: [
+      'Press both handles forward along the levers’ path. Return slowly without letting the plates slam.',
+    ],
+    checks: [
+      'Keep your wrists in line with your forearms and your shoulders against the pad.',
+    ],
+    mistakes: [
+      'Avoid shrugging your shoulders or lifting your hips off the seat.',
+    ],
+    sources: ['hammer-strength-il-decline-chest-press'],
+  },
   'single-leg-dumbbell-rdl': {
     revision: 1,
     scope: 'Single-Leg Dumbbell Romanian Deadlift',

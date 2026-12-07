@@ -5,6 +5,8 @@ export default {
   'catalog.exercise.pendulum-squat-machine': 'Pendelknæbøjning i maskine',
   'catalog.exercise.roller-reverse-hyperextension':
     'Omvendt hyperekstension i rullemaskine',
+  'catalog.exercise.plate-loaded-decline-chest-press':
+    'Nedadgående brystpres i skivebelastet maskine',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Rumænsk dødløft på ét ben med håndvægte',
   'catalog.exercise.bodyweight-glute-bridge': 'Hofteløft med kropsvægt',

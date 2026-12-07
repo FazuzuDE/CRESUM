@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'plate-loaded-decline-chest-press': [
+      'डिक्लाइन चेस्ट प्रेस मशीन',
+      'प्लेट लोडेड डिक्लाइन प्रेस',
+      'लोअर चेस्ट प्रेस मशीन',
+    ],
     'roller-reverse-hyperextension': [
       'रिव्हर्स हायपर',
       'रिव्हर्स हायपरएक्स्टेन्शन',

@@ -32,6 +32,15 @@ export default {
     '躯干始终贴垫，上下都要控制杠杆。',
   'guide.roller-reverse-hyperextension.mistakes.0':
     '不要甩腿或为了抬高而过度拱腰。',
+  'guide.plate-loaded-decline-chest-press.scope': '杠铃片式器械下斜推胸',
+  'guide.plate-loaded-decline-chest-press.setup.0':
+    '调节座椅，使手柄起点略低于胸部中线。背靠垫，双脚踩稳，握住两个手柄。',
+  'guide.plate-loaded-decline-chest-press.movement.0':
+    '沿杠杆轨迹将手柄向前推出，再慢慢回位，避免杠铃片撞击。',
+  'guide.plate-loaded-decline-chest-press.checks.0':
+    '保持手腕与前臂成一直线，肩部贴住靠垫。',
+  'guide.plate-loaded-decline-chest-press.mistakes.0':
+    '不要耸肩，也不要让臀部离开座椅。',
   'guide.single-leg-dumbbell-rdl.scope': '哑铃单腿罗马尼亚硬拉',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '双手各握一只哑铃，单脚站立，支撑腿膝盖微屈。',

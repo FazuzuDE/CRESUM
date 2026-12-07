@@ -38,6 +38,16 @@ export default {
     'Mantenha o tronco apoiado e controle a alavanca nos dois sentidos.',
   'guide.roller-reverse-hyperextension.mistakes.0':
     'Não balance nem arqueie a zona lombar.',
+  'guide.plate-loaded-decline-chest-press.scope':
+    'Press declinado de peito na máquina de discos',
+  'guide.plate-loaded-decline-chest-press.setup.0':
+    'Ajuste o banco para que as pegas fiquem um pouco abaixo do meio do peito. Encoste as costas, apoie os pés e agarre as duas pegas.',
+  'guide.plate-loaded-decline-chest-press.movement.0':
+    'Empurre as duas pegas para a frente seguindo as alavancas. Volte devagar sem deixar os discos bater.',
+  'guide.plate-loaded-decline-chest-press.checks.0':
+    'Alinhe os pulsos com os antebraços e mantenha os ombros no encosto.',
+  'guide.plate-loaded-decline-chest-press.mistakes.0':
+    'Não encolha os ombros nem levante a anca do banco.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Peso morto romeno unilateral com halteres',
   'guide.single-leg-dumbbell-rdl.setup.0':

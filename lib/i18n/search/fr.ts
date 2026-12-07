@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'plate-loaded-decline-chest-press': [
+      'développé décliné à la machine',
+      'presse pectorale déclinée',
+      'développé décliné à leviers',
+    ],
     'roller-reverse-hyperextension': [
       'hyperextension inversée',
       'reverse hyper à rouleau',

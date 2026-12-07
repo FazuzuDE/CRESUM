@@ -37,6 +37,16 @@ export default {
     '上体をパッドにつけ、両方向にレバーを制御します。',
   'guide.roller-reverse-hyperextension.mistakes.0':
     '脚を振ったり腰を反らしたりしないでください。',
+  'guide.plate-loaded-decline-chest-press.scope':
+    'プレート式デクラインチェストプレス',
+  'guide.plate-loaded-decline-chest-press.setup.0':
+    'ハンドルが胸の中央より少し下になるよう座面を調整します。背をパッドにつけ、両足を床につけて握ります。',
+  'guide.plate-loaded-decline-chest-press.movement.0':
+    'レバーの軌道に沿って両方のハンドルを前へ押し出し、プレートをぶつけずゆっくり戻します。',
+  'guide.plate-loaded-decline-chest-press.checks.0':
+    '手首を前腕と一直線にし、肩を背もたれにつけたままにします。',
+  'guide.plate-loaded-decline-chest-press.mistakes.0':
+    '肩をすくめたり、お尻を座面から浮かせたりしないでください。',
   'guide.single-leg-dumbbell-rdl.scope':
     'ダンベル・片脚ルーマニアンデッドリフト',
   'guide.single-leg-dumbbell-rdl.setup.0':

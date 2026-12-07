@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-decline-chest-press': [
+      'nedadgående brystpres',
+      'decline brystpres i maskine',
+      'decline chest press',
+    ],
     'roller-reverse-hyperextension': [
       'omvendt hyperekstension',
       'reverse hyper',

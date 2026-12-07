@@ -5,6 +5,8 @@ export default {
   'catalog.exercise.pendulum-squat-machine': 'Squat Pendulum di Mesin',
   'catalog.exercise.roller-reverse-hyperextension':
     'Hiperekstensi Terbalik dengan Mesin Rol',
+  'catalog.exercise.plate-loaded-decline-chest-press':
+    'Decline Chest Press dengan Mesin Beban Piringan',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Deadlift Rumania satu kaki dengan dumbel',
   'catalog.exercise.bodyweight-glute-bridge': 'Glute Bridge dengan Berat Badan',

@@ -35,6 +35,16 @@ export default {
     'మొండెంను ప్యాడ్‌పై ఉంచి లీవర్‌ను రెండు దిశల్లో నియంత్రించండి.',
   'guide.roller-reverse-hyperextension.mistakes.0':
     'కాళ్లను ఊపవద్దు, నడుమును అతిగా వంచవద్దు.',
+  'guide.plate-loaded-decline-chest-press.scope':
+    'వెయిట్ ప్లేట్ల యంత్రంపై డిక్లైన్ చెస్ట్ ప్రెస్',
+  'guide.plate-loaded-decline-chest-press.setup.0':
+    'హ్యాండిల్స్ ఛాతీ మధ్యకు కొంచెం దిగువ ఉండేలా సీటు సర్దండి. వీపును ఆనించి పాదాలను స్థిరంగా ఉంచి రెండు హ్యాండిల్స్ పట్టుకోండి.',
+  'guide.plate-loaded-decline-chest-press.movement.0':
+    'లీవర్ల మార్గంలో రెండు హ్యాండిల్స్‌ను ముందుకు నెట్టండి. ప్లేట్లు ఢీకొనకుండా నెమ్మదిగా వెనక్కి తీసుకురండి.',
+  'guide.plate-loaded-decline-chest-press.checks.0':
+    'మణికట్టులను ముంజేతుల రేఖలో ఉంచి భుజాలను ప్యాడ్‌కు ఆనించండి.',
+  'guide.plate-loaded-decline-chest-press.mistakes.0':
+    'భుజాలను పైకి ఎత్తవద్దు లేదా తుంటిని సీటు నుంచి లేపవద్దు.',
   'guide.single-leg-dumbbell-rdl.scope': 'డంబెల్స్‌తో ఒక కాలిపై రొమేనియన్ డెడ్‌లిఫ్ట్',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'ప్రతి చేతిలో ఒక డంబెల్ పట్టుకోండి. ఒక కాలిపై నిలబడి ఆ మోకాలిని కొద్దిగా వంచండి.',

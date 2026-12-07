@@ -37,6 +37,16 @@ export default {
     '몸통을 패드에 대고 레버를 양방향으로 제어합니다.',
   'guide.roller-reverse-hyperextension.mistakes.0':
     '다리를 휘두르거나 허리를 과하게 젖히지 않습니다.',
+  'guide.plate-loaded-decline-chest-press.scope':
+    '플레이트 로드 디클라인 체스트 프레스',
+  'guide.plate-loaded-decline-chest-press.setup.0':
+    '손잡이가 가슴 중앙보다 조금 아래에 오도록 좌석을 조절합니다. 등을 대고 발을 바닥에 붙인 뒤 두 손잡이를 잡습니다.',
+  'guide.plate-loaded-decline-chest-press.movement.0':
+    '레버의 경로를 따라 두 손잡이를 앞으로 밉니다. 원판이 부딪치지 않게 천천히 돌아옵니다.',
+  'guide.plate-loaded-decline-chest-press.checks.0':
+    '손목을 아래팔과 일직선으로 유지하고 어깨를 패드에 댑니다.',
+  'guide.plate-loaded-decline-chest-press.mistakes.0':
+    '어깨를 으쓱하거나 엉덩이를 좌석에서 떼지 않습니다.',
   'guide.single-leg-dumbbell-rdl.scope': '덤벨 싱글 레그 루마니안 데드리프트',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '양손에 덤벨을 하나씩 들고 한 발로 섭니다. 지지하는 다리의 무릎을 살짝 굽힙니다.',

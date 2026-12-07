@@ -36,6 +36,16 @@ export default {
     'धड पॅडवर ठेवा व लीव्हर दोन्ही दिशांनी नियंत्रित करा.',
   'guide.roller-reverse-hyperextension.mistakes.0':
     'झोका देऊ नका आणि कंबरेला जास्त बाक देऊ नका.',
+  'guide.plate-loaded-decline-chest-press.scope':
+    'वेट प्लेटच्या मशीनवर डिक्लाइन चेस्ट प्रेस',
+  'guide.plate-loaded-decline-chest-press.setup.0':
+    'हँडल छातीच्या मध्यापेक्षा थोडे खाली राहतील असे सीट समायोजित करा. पाठ टेकवा, पाय स्थिर ठेवा आणि दोन्ही हँडल धरा.',
+  'guide.plate-loaded-decline-chest-press.movement.0':
+    'दोन्ही हँडल लीव्हरच्या मार्गाने पुढे ढकला. प्लेट न आपटता हळू परत आणा.',
+  'guide.plate-loaded-decline-chest-press.checks.0':
+    'मनगटे हातांच्या खालच्या भागाच्या रेषेत आणि खांदे पॅडवर ठेवा.',
+  'guide.plate-loaded-decline-chest-press.mistakes.0':
+    'खांदे उचलू नका किंवा नितंब सीटवरून वर करू नका.',
   'guide.single-leg-dumbbell-rdl.scope': 'डंबेलसह एका पायावर रोमानियन डेडलिफ्ट',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'प्रत्येक हातात एक डंबेल धरा. एका पायावर उभे राहा आणि त्या पायाचा गुडघा थोडा वाकवा.',

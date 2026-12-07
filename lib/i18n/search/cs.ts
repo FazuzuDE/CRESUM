@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-decline-chest-press': [
+      'tlak na hrudník v negativním sklonu na stroji',
+      'decline chest press stroj',
+      'negativní tlak na stroji',
+    ],
     'roller-reverse-hyperextension': [
       'reverzní hyperextenze',
       'obrácená hyperextenze',

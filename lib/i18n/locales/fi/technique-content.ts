@@ -37,6 +37,16 @@ export default {
     'Pidä ylävartalo pehmusteella ja hallitse vipua molempiin suuntiin.',
   'guide.roller-reverse-hyperextension.mistakes.0':
     'Älä heilauta jalkoja tai notkista alaselkää.',
+  'guide.plate-loaded-decline-chest-press.scope':
+    'Alaviisto rintapunnerrus levypainolaitteessa',
+  'guide.plate-loaded-decline-chest-press.setup.0':
+    'Säädä istuin niin, että kahvat ovat alussa hieman rintakehän keskikohdan alapuolella. Nojaa pehmusteeseen, aseta jalat tukevasti ja tartu kahvoihin.',
+  'guide.plate-loaded-decline-chest-press.movement.0':
+    'Työnnä molempia kahvoja eteen vipujen rataa pitkin. Palauta hitaasti kolauttamatta levyjä.',
+  'guide.plate-loaded-decline-chest-press.checks.0':
+    'Pidä ranteet kyynärvarsien linjassa ja hartiat pehmusteessa.',
+  'guide.plate-loaded-decline-chest-press.mistakes.0':
+    'Älä kohauta hartioita tai irrota lantiota istuimesta.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Yhden jalan romanialainen maastaveto käsipainoilla',
   'guide.single-leg-dumbbell-rdl.setup.0':

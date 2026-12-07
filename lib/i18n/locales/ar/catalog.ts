@@ -5,6 +5,8 @@ export default {
   'catalog.exercise.pendulum-squat-machine': 'قرفصاء البندول على الجهاز',
   'catalog.exercise.roller-reverse-hyperextension':
     'فرط المد العكسي على جهاز بأسطوانة',
+  'catalog.exercise.plate-loaded-decline-chest-press':
+    'ضغط الصدر المنحدر على جهاز بأقراص',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'الرفعة الميتة الرومانية بساق واحدة بالدمبل',
   'catalog.exercise.bodyweight-glute-bridge': 'جسر الألوية بوزن الجسم',

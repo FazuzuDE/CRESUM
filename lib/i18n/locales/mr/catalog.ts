@@ -5,6 +5,8 @@ export default {
   'catalog.exercise.pendulum-squat-machine': 'पेंडुलम मशीनवर स्क्वॅट',
   'catalog.exercise.roller-reverse-hyperextension':
     'रोलर मशीनवर रिव्हर्स हायपरएक्स्टेन्शन',
+  'catalog.exercise.plate-loaded-decline-chest-press':
+    'वेट प्लेटच्या मशीनवर डिक्लाइन चेस्ट प्रेस',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'डंबेलसह एका पायावर रोमानियन डेडलिफ्ट',
   'catalog.exercise.bodyweight-glute-bridge': 'शरीराच्या वजनाने ग्लूट ब्रिज',
