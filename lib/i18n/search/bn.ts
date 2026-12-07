@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'lever-belt-squat': [
+      'বেল্ট স্কোয়াট',
+      'লিভার বেল্ট স্কোয়াট',
+      'বেল্ট স্কোয়াট মেশিন',
+    ],
     'seated-plate-loaded-pullover': [
       'বসে মেশিন পুলওভার',
       'প্লেট লোডেড পুলওভার',

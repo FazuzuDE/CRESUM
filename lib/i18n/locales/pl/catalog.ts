@@ -1,6 +1,8 @@
 export default {
   'catalog.exercise.seated-plate-loaded-pullover':
     'Przenoszenie ramion siedząc na maszynie na talerze',
+  'catalog.exercise.lever-belt-squat':
+    'Przysiad z pasem na maszynie dźwigniowej',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Martwy ciąg rumuński na jednej nodze z hantlami',
   'catalog.exercise.bodyweight-glute-bridge': 'Mostek biodrowy bez obciążenia',

@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'lever-belt-squat': ['เบลต์สควอต', 'สควอตคาดเข็มขัด', 'เบลท์สควอทเครื่องคาน'],
     'seated-plate-loaded-pullover': [
       'พูลโอเวอร์เครื่องท่านั่ง',
       'พูลโอเวอร์แบบใส่แผ่น',

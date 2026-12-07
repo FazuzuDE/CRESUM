@@ -1,6 +1,8 @@
 export default {
   'catalog.exercise.seated-plate-loaded-pullover':
     'Пуловер сидя у важільному тренажері',
+  'catalog.exercise.lever-belt-squat':
+    'Присідання з поясом у важільному тренажері',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Румунська тяга на одній нозі з гантелями',
   'catalog.exercise.bodyweight-glute-bridge': 'Сідничний місток без ваги',

@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'lever-belt-squat': ['பெல்ட் ஸ்குவாட்', 'லீவர் பெல்ட் ஸ்குவாட்', 'பெல்ட் ஸ்குவாட் மெஷின்'],
     'seated-plate-loaded-pullover': [
       'அமர்ந்து மெஷின் புல்ஓவர்',
       'பிளேட் லோடட் புல்ஓவர்',

@@ -1,6 +1,8 @@
 export default {
   'catalog.exercise.seated-plate-loaded-pullover':
     'Pullover sentado en máquina de discos',
+  'catalog.exercise.lever-belt-squat':
+    'Sentadilla con cinturón en máquina de palanca',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Peso muerto rumano a una pierna con mancuernas',
   'catalog.exercise.bodyweight-glute-bridge':

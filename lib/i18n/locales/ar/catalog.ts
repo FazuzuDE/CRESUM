@@ -1,6 +1,7 @@
 export default {
   'catalog.exercise.seated-plate-loaded-pullover':
     'بول أوفر جلوسًا على جهاز بأقراص الأوزان',
+  'catalog.exercise.lever-belt-squat': 'قرفصاء بحزام على جهاز الرافعة',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'الرفعة الميتة الرومانية بساق واحدة بالدمبل',
   'catalog.exercise.bodyweight-glute-bridge': 'جسر الألوية بوزن الجسم',

@@ -1,6 +1,7 @@
 export default {
   'catalog.exercise.seated-plate-loaded-pullover':
     'Sittande pullover i viktplatteladdad maskin',
+  'catalog.exercise.lever-belt-squat': 'Bältesknäböj i hävarmsmaskin',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Rumänska marklyft på ett ben med hantlar',
   'catalog.exercise.bodyweight-glute-bridge': 'Höftlyft med kroppsvikt',

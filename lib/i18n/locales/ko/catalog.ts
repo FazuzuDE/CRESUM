@@ -1,6 +1,7 @@
 export default {
   'catalog.exercise.seated-plate-loaded-pullover':
     '플레이트 로드 머신 시티드 풀오버',
+  'catalog.exercise.lever-belt-squat': '레버 머신 벨트 스쿼트',
   'catalog.exercise.single-leg-dumbbell-rdl':
     '덤벨 싱글 레그 루마니안 데드리프트',
   'catalog.exercise.bodyweight-glute-bridge': '맨몸 글루트 브리지',

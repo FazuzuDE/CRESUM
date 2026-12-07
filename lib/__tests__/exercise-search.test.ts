@@ -1091,3 +1091,20 @@ it('finds the seated plate-loaded pullover in all 31 locales without redirecting
     'cable-straight-arm-pulldown',
   );
 });
+
+it('finds lever belt squat in all locales without redirecting barbell or bodyweight shortcuts', () => {
+  const id = 'lever-belt-squat';
+  for (const locale of Object.keys(localeRegistry) as AppLocale[]) {
+    const title = catalogs[locale]['catalog.exercise.lever-belt-squat'];
+    expect(title).toBeTruthy();
+    for (const query of [title, ...searchAliases[locale].exercise[id]]) {
+      expect({ query, locale, id: ids(query, locale)[0] }).toEqual({
+        query,
+        locale,
+        id,
+      });
+    }
+  }
+  expect(ids('bodyweight squat', 'en')[0]).toBe('bodyweight-squat');
+  expect(ids('barbell back squat', 'en')[0]).toBe('barbell-back-squat');
+});

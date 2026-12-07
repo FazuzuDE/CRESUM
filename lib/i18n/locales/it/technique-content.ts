@@ -9,6 +9,15 @@ export default {
     'Mantieni la schiena appoggiata e i gomiti leggermente flessi.',
   'guide.seated-plate-loaded-pullover.mistakes.0':
     'Non inarcare la zona lombare e non forzare l’allungamento.',
+  'guide.lever-belt-squat.scope': 'Squat con cintura alla macchina a leva',
+  'guide.lever-belt-squat.setup.0':
+    'Fissa la cintura ai fianchi e agganciala alla leva. Sali sulla pedana e sblocca il fermo secondo le istruzioni.',
+  'guide.lever-belt-squat.movement.0':
+    'Piega anche e ginocchia, poi spingi con entrambi i piedi per risalire. Scendi con controllo.',
+  'guide.lever-belt-squat.checks.0':
+    'Tieni i talloni appoggiati e le ginocchia in linea con le punte.',
+  'guide.lever-belt-squat.mistakes.0':
+    'Non tirarti su con le maniglie. Reinserisci il fermo prima di sganciare la cintura.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Stacco rumeno su una gamba con manubri',
   'guide.single-leg-dumbbell-rdl.setup.0':

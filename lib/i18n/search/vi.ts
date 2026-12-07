@@ -3,6 +3,7 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'lever-belt-squat': ['squat đeo đai', 'belt squat máy', 'squat đai tạ đĩa'],
     'seated-plate-loaded-pullover': [
       'pullover ngồi máy',
       'pullover máy tạ đĩa',

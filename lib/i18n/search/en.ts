@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'lever-belt-squat': [
+      'belt squat',
+      'plate loaded belt squat',
+      'lever belt squats',
+      'machine hip belt squat',
+    ],
     'seated-plate-loaded-pullover': [
       'seated machine pullover',
       'plate loaded pullover',

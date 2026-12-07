@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'lever-belt-squat': [
+      'belt squat',
+      'squat sabuk mesin',
+      'squat sabuk dengan pelat',
+    ],
     'seated-plate-loaded-pullover': [
       'pullover mesin duduk',
       'pullover mesin tuas',

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'lever-belt-squat': [
+      'سكوات بالحزام',
+      'بيلت سكوات',
+      'قرفصاء الحزام بالرافعة',
+    ],
     'seated-plate-loaded-pullover': [
       'بول اوفر على الجهاز جالس',
       'تمرين بلوفر بجهاز الرافعة',

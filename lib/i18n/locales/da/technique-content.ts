@@ -9,6 +9,15 @@ export default {
     'Hold ryggen mod puden og albuerne let bøjede.',
   'guide.seated-plate-loaded-pullover.mistakes.0':
     'Undgå at svaje i lænden eller tvinge et dybere stræk.',
+  'guide.lever-belt-squat.scope': 'Bælteknæbøjning i vægtstangsmaskine',
+  'guide.lever-belt-squat.setup.0':
+    'Fastgør bæltet om hofterne og hægt det på armen. Stå på platformen og lås op efter anvisningen.',
+  'guide.lever-belt-squat.movement.0':
+    'Bøj hofter og knæ og pres gennem begge fødder for at rejse dig. Sænk dig kontrolleret.',
+  'guide.lever-belt-squat.checks.0':
+    'Hold hælene nede og knæene i tæernes retning.',
+  'guide.lever-belt-squat.mistakes.0':
+    'Træk dig ikke op i håndtagene. Lås maskinen, før du tager bæltet af.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumænsk dødløft på ét ben med håndvægte',
   'guide.single-leg-dumbbell-rdl.setup.0':

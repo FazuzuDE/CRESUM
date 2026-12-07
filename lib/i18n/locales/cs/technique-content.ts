@@ -9,6 +9,15 @@ export default {
     'Záda držte na opěrce a lokty mírně pokrčené.',
   'guide.seated-plate-loaded-pullover.mistakes.0':
     'Neprohýbejte bedra ani netlačte do hlubšího protažení.',
+  'guide.lever-belt-squat.scope': 'Dřep s opaskem na pákovém stroji',
+  'guide.lever-belt-squat.setup.0':
+    'Upevněte pás kolem kyčlí a připojte jej k páce. Postavte se na plošinu a uvolněte pojistku podle návodu.',
+  'guide.lever-belt-squat.movement.0':
+    'Pokrčte kyčle a kolena, pak se oběma chodidly odtlačte do stoje. Klesejte kontrolovaně.',
+  'guide.lever-belt-squat.checks.0':
+    'Paty držte na plošině a kolena ve směru prstů.',
+  'guide.lever-belt-squat.mistakes.0':
+    'Nepřitahujte se za madla. Před odpojením pásu zajistěte páku.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumunský mrtvý tah na jedné noze s jednoručkami',
   'guide.single-leg-dumbbell-rdl.setup.0':

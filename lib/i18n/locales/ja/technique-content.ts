@@ -9,6 +9,15 @@ export default {
     '背中をパッドにつけたまま、肘の軽い曲げを保ちます。',
   'guide.seated-plate-loaded-pullover.mistakes.0':
     '腰を反らしたり、無理に深く伸ばしたりしないでください。',
+  'guide.lever-belt-squat.scope': 'レバーマシンで行うベルトスクワット',
+  'guide.lever-belt-squat.setup.0':
+    '腰回りにベルトを着けてレバーに接続します。台に立ち、機器の指示に従いストッパーを外します。',
+  'guide.lever-belt-squat.movement.0':
+    '股関節と膝を曲げてしゃがみます。両足で台を押して立ち上がり、ゆっくり下ろします。',
+  'guide.lever-belt-squat.checks.0':
+    'かかとを台につけ、膝をつま先と同じ方向に向けます。',
+  'guide.lever-belt-squat.mistakes.0':
+    '手すりで体を引き上げないでください。ベルトを外す前にストッパーを掛け直します。',
   'guide.single-leg-dumbbell-rdl.scope':
     'ダンベル・片脚ルーマニアンデッドリフト',
   'guide.single-leg-dumbbell-rdl.setup.0':

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'lever-belt-squat': [
+      'Belt Squat',
+      'Kniebeugen mit Hüftgurt',
+      'Gurtkniebeuge am Hebel',
+    ],
     'seated-plate-loaded-pullover': [
       'Pullover an der Maschine',
       'Überzüge sitzend am Gerät',

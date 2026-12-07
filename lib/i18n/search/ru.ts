@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'lever-belt-squat': [
+      'присед с поясом',
+      'приседания с поясом',
+      'присед в рычажном с поясом',
+      'поясные приседания',
+      'белт сквот',
+    ],
     'seated-plate-loaded-pullover': [
       'пуловер в тренажере сидя',
       'пуловер с блинами',

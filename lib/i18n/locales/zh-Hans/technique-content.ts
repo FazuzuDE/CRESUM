@@ -7,6 +7,14 @@ export default {
   'guide.seated-plate-loaded-pullover.checks.0': '背部贴住靠垫，肘部始终略弯。',
   'guide.seated-plate-loaded-pullover.mistakes.0':
     '不要过度反弓腰部，也不要强行拉伸。',
+  'guide.lever-belt-squat.scope': '杠杆器械腰带深蹲',
+  'guide.lever-belt-squat.setup.0':
+    '将腰带固定在髋部并连接杠杆。站上平台，按器械指示解锁。',
+  'guide.lever-belt-squat.movement.0':
+    '弯曲髋关节和膝盖下蹲，再用双脚蹬伸站起。控制下蹲速度。',
+  'guide.lever-belt-squat.checks.0': '脚跟不离开平台，膝盖朝脚尖方向。',
+  'guide.lever-belt-squat.mistakes.0':
+    '不要靠扶手把身体拉起来。解开腰带前重新锁住杠杆。',
   'guide.single-leg-dumbbell-rdl.scope': '哑铃单腿罗马尼亚硬拉',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '双手各握一只哑铃，单脚站立，支撑腿膝盖微屈。',

@@ -1,0 +1,41 @@
+{
+  "exerciseId": "lever-belt-squat",
+  "revision": 1,
+  "approvalDate": "2026-12-07",
+  "sourceStatus": "Owner-approved CRESUM frames. Owner-approved bottom START and upright FINISH depict the lifting segment, not the setup or un-racking sequence. The manufacturer source is a comparable machine, not a confirmed identity.",
+  "techniqueReference": "https://www.lifefitness.com/en-us/catalog/strength-training/plate-loaded/hammer-strength-plate-loaded-belt-squat",
+  "export": {
+    "width": 887,
+    "height": 887,
+    "format": "webp",
+    "quality": 92,
+    "effort": 6,
+    "resized": false
+  },
+  "frames": [
+    {
+      "original": "Belt-squat-male-START.png",
+      "originalSha256": "3b0b392c5198b9cd10006ceb63de7633b0ebdda2730d86822978c5b4219e7aed",
+      "asset": "assets/exercises/lever-belt-squat/start.webp",
+      "assetSha256": "f1426b28436c0786c8e46ae5c4d8fc81d5a044850ca5acc0152a4b9a99143b3a"
+    },
+    {
+      "original": "Belt-squat-male-FINISH.png",
+      "originalSha256": "d5044061cdbdf23c992f485fe180c8c689ba60b84ae18cb75850798a4413c156",
+      "asset": "assets/exercises/lever-belt-squat/finish.webp",
+      "assetSha256": "e0521fdd8ce110d3f08eaf5869ee6639dfa522c4c51ac6ace55dcd19e5cf0d0e"
+    },
+    {
+      "original": "Belt-squat-female-START.png",
+      "originalSha256": "786c47bf418d3a2c1169e193fcac52335ff65a6f604c015ef60e8ee6519c947c",
+      "asset": "assets/exercises/lever-belt-squat/female/start.webp",
+      "assetSha256": "37925f976a6cc6db2114b75a9af11088c7f4c0ee159f184f8eb4da924e59d8af"
+    },
+    {
+      "original": "Belt-squat-female-FINISH.png",
+      "originalSha256": "2c4a79f07fb24769e2bf1805c0764e3b9103c26ed308a7d3b8b01087d9e857e0",
+      "asset": "assets/exercises/lever-belt-squat/female/finish.webp",
+      "assetSha256": "06826cc7210bf4983bd3ae24b5432d8785bbdce650a0acdf28467e0a8c5aeae3"
+    }
+  ]
+}

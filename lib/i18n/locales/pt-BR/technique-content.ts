@@ -9,6 +9,16 @@ export default {
     'Mantenha as costas apoiadas e os cotovelos levemente flexionados.',
   'guide.seated-plate-loaded-pullover.mistakes.0':
     'Não arqueie a lombar nem force o alongamento.',
+  'guide.lever-belt-squat.scope':
+    'Agachamento com cinto na máquina de alavanca',
+  'guide.lever-belt-squat.setup.0':
+    'Ajuste o cinto no quadril e prenda-o à alavanca. Suba na plataforma e destrave conforme as instruções.',
+  'guide.lever-belt-squat.movement.0':
+    'Flexione quadril e joelhos, depois empurre com os dois pés para subir. Desça com controle.',
+  'guide.lever-belt-squat.checks.0':
+    'Mantenha os calcanhares apoiados e os joelhos na direção dos dedos dos pés.',
+  'guide.lever-belt-squat.mistakes.0':
+    'Não se puxe pelas alças. Acione a trava antes de soltar o cinto.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Levantamento terra romeno unilateral com halteres',
   'guide.single-leg-dumbbell-rdl.setup.0':

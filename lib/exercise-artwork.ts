@@ -245,6 +245,10 @@ const seatedPlateLoadedPulloverPair = {
   start: require('../assets/exercises/seated-plate-loaded-pullover/start.webp'),
   finish: require('../assets/exercises/seated-plate-loaded-pullover/finish.webp'),
 };
+const leverBeltSquatPair = {
+  start: require('../assets/exercises/lever-belt-squat/start.webp'),
+  finish: require('../assets/exercises/lever-belt-squat/finish.webp'),
+};
 const singleLegDumbbellRdlPair = {
   start: require('../assets/exercises/single-leg-dumbbell-rdl/start.webp'),
   finish: require('../assets/exercises/single-leg-dumbbell-rdl/finish.webp'),
@@ -727,6 +731,10 @@ const femalePairs: Readonly<
     start: require('../assets/exercises/seated-plate-loaded-pullover/female/start.webp'),
     finish: require('../assets/exercises/seated-plate-loaded-pullover/female/finish.webp'),
   },
+  'lever-belt-squat': {
+    start: require('../assets/exercises/lever-belt-squat/female/start.webp'),
+    finish: require('../assets/exercises/lever-belt-squat/female/finish.webp'),
+  },
   'single-leg-dumbbell-rdl': {
     start: require('../assets/exercises/single-leg-dumbbell-rdl/female/start.webp'),
     finish: require('../assets/exercises/single-leg-dumbbell-rdl/female/finish.webp'),
@@ -1037,6 +1045,7 @@ export function resolveExerciseArtwork(
   if (variantId === 'barbell-hip-thrust') return hipThrustPair[phase];
   if (variantId === 'seated-plate-loaded-pullover')
     return seatedPlateLoadedPulloverPair[phase];
+  if (variantId === 'lever-belt-squat') return leverBeltSquatPair[phase];
   if (variantId === 'single-leg-dumbbell-rdl')
     return singleLegDumbbellRdlPair[phase];
   if (variantId === 'dumbbell-romanian-deadlift')

@@ -7,6 +7,14 @@ export default {
   'guide.seated-plate-loaded-pullover.checks.0': '背部貼住靠墊，手肘保持微彎。',
   'guide.seated-plate-loaded-pullover.mistakes.0':
     '不要過度拱起腰部，也不要強迫伸展。',
+  'guide.lever-belt-squat.scope': '槓桿式器械腰帶深蹲',
+  'guide.lever-belt-squat.setup.0':
+    '將腰帶固定在髖部並連接槓桿。站上平台，依器材指示解鎖。',
+  'guide.lever-belt-squat.movement.0':
+    '彎曲髖關節和膝蓋下蹲，再用雙腳蹬伸站起。控制下蹲速度。',
+  'guide.lever-belt-squat.checks.0': '腳跟不離開平台，膝蓋朝腳尖方向。',
+  'guide.lever-belt-squat.mistakes.0':
+    '不要靠扶手將身體拉起。解開腰帶前重新鎖住槓桿。',
   'guide.single-leg-dumbbell-rdl.scope': '啞鈴單腿羅馬尼亞硬舉',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '雙手各握一支啞鈴，單腳站立，支撐腿膝蓋微彎。',

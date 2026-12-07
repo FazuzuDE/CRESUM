@@ -9,6 +9,15 @@ export default {
     '등을 패드에 대고 팔꿈치는 살짝 굽힌 상태를 유지합니다.',
   'guide.seated-plate-loaded-pullover.mistakes.0':
     '허리를 과하게 젖히거나 억지로 더 늘이지 않습니다.',
+  'guide.lever-belt-squat.scope': '레버 머신 벨트 스쿼트',
+  'guide.lever-belt-squat.setup.0':
+    '벨트를 엉덩이 주위에 고정하고 레버에 연결합니다. 발판에 서서 기기 지침에 따라 잠금장치를 풉니다.',
+  'guide.lever-belt-squat.movement.0':
+    '고관절과 무릎을 굽혀 내려갑니다. 두 발로 밀며 일어서고 천천히 내려갑니다.',
+  'guide.lever-belt-squat.checks.0':
+    '뒤꿈치를 발판에 두고 무릎을 발끝과 같은 방향으로 움직입니다.',
+  'guide.lever-belt-squat.mistakes.0':
+    '손잡이를 당겨 일어서지 않습니다. 벨트를 풀기 전에 잠금장치를 다시 겁니다.',
   'guide.single-leg-dumbbell-rdl.scope': '덤벨 싱글 레그 루마니안 데드리프트',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '양손에 덤벨을 하나씩 들고 한 발로 섭니다. 지지하는 다리의 무릎을 살짝 굽힙니다.',

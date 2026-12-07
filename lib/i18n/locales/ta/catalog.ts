@@ -1,6 +1,7 @@
 export default {
   'catalog.exercise.seated-plate-loaded-pullover':
     'எடைத் தட்டு இயந்திரத்தில் அமர்ந்து புல்ஓவர்',
+  'catalog.exercise.lever-belt-squat': 'நெம்புகோல் இயந்திரத்தில் பெல்ட் ஸ்குவாட்',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'டம்பல்களுடன் ஒரு கால் ருமேனிய டெட்லிஃப்ட்',
   'catalog.exercise.bodyweight-glute-bridge': 'உடல் எடையுடன் குளூட் பிரிட்ஜ்',

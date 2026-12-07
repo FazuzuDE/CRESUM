@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'lever-belt-squat': [
+      'agachamento com cinto',
+      'belt squat articulado',
+      'agachamento com cinto e anilhas',
+    ],
     'seated-plate-loaded-pullover': [
       'pullover sentado na máquina',
       'pullover com anilhas',

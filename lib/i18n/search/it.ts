@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'lever-belt-squat': [
+      'squat con cintura',
+      'belt squat a leva',
+      'squat con cintura a dischi',
+    ],
     'seated-plate-loaded-pullover': [
       'pullover alla macchina da seduti',
       'pullover a leva',

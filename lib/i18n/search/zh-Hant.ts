@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'lever-belt-squat': ['腰帶深蹲', '負重腰帶深蹲', '掛片式腰帶深蹲'],
     'seated-plate-loaded-pullover': [
       '坐姿器械上拉',
       '掛片式器械下拉',

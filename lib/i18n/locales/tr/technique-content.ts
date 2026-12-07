@@ -9,6 +9,15 @@ export default {
     'Sırtınız desteğe dayalı, dirsekleriniz hafif bükülü kalsın.',
   'guide.seated-plate-loaded-pullover.mistakes.0':
     'Belinizi çukurlaştırmayın ve esnemeyi zorlamayın.',
+  'guide.lever-belt-squat.scope': 'Kaldıraçlı makinede kemerli squat',
+  'guide.lever-belt-squat.setup.0':
+    'Kemeri kalçanıza takıp kaldıraca bağlayın. Platforma çıkın ve emniyeti talimata göre açın.',
+  'guide.lever-belt-squat.movement.0':
+    'Kalça ve dizlerinizi büküp çömelin. İki ayağınızla iterek kalkın ve kontrollü inin.',
+  'guide.lever-belt-squat.checks.0':
+    'Topukları platformda, dizleri ayak parmakları yönünde tutun.',
+  'guide.lever-belt-squat.mistakes.0':
+    'Tutacaklardan kendinizi çekmeyin. Kemeri çıkarmadan emniyeti kapatın.',
   'guide.single-leg-dumbbell-rdl.scope': 'Dambıllarla tek bacak Romen deadlift',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'Her eline bir dambıl al. Bir ayağın üzerinde, destek dizin hafif bükülü dur.',

@@ -9,6 +9,15 @@ export default {
     'Jaga punggung menempel pada bantalan dan siku sedikit ditekuk.',
   'guide.seated-plate-loaded-pullover.mistakes.0':
     'Jangan lengkungkan pinggang atau memaksakan peregangan.',
+  'guide.lever-belt-squat.scope': 'Squat dengan Sabuk di Mesin Tuas',
+  'guide.lever-belt-squat.setup.0':
+    'Pasang sabuk di pinggul dan kaitkan ke tuas. Berdiri di platform lalu buka pengunci sesuai petunjuk.',
+  'guide.lever-belt-squat.movement.0':
+    'Tekuk pinggul dan lutut, lalu dorong dengan kedua kaki untuk berdiri. Turun perlahan dan terkendali.',
+  'guide.lever-belt-squat.checks.0':
+    'Jaga tumit tetap menapak dan lutut searah jari kaki.',
+  'guide.lever-belt-squat.mistakes.0':
+    'Jangan menarik tubuh dengan pegangan. Pasang kembali pengunci sebelum melepas sabuk.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Deadlift Rumania satu kaki dengan dumbel',
   'guide.single-leg-dumbbell-rdl.setup.0':

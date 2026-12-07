@@ -1,6 +1,7 @@
 export default {
   'catalog.exercise.seated-plate-loaded-pullover':
     'Pullover da seduti alla macchina a dischi',
+  'catalog.exercise.lever-belt-squat': 'Squat con cintura alla macchina a leva',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Stacco rumeno su una gamba con manubri',
   'catalog.exercise.bodyweight-glute-bridge':

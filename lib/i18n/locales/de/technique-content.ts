@@ -11,6 +11,21 @@ export default flattenTechniqueText({
     checks: ['Halte den Rücken am Polster und die Ellbogen leicht gebeugt.'],
     mistakes: ['Vermeide ein Hohlkreuz und erzwinge keine stärkere Dehnung.'],
   },
+  'lever-belt-squat': {
+    scope: 'Kniebeuge mit Hüftgurt an der Hebelmaschine',
+    setup: [
+      'Lege den Gurt um die Hüfte und hänge ihn am Hebel ein. Stelle dich auf die Plattform und löse die Sperre nach Geräteanleitung.',
+    ],
+    movement: [
+      'Beuge Hüfte und Knie. Drücke dich über beide Füße hoch und senke dich kontrolliert ab.',
+    ],
+    checks: [
+      'Lass die Fersen auf der Plattform und führe die Knie in Richtung der Zehen.',
+    ],
+    mistakes: [
+      'Ziehe dich nicht an den Griffen hoch. Raste die Sperre ein, bevor du den Gurt löst.',
+    ],
+  },
   'single-leg-dumbbell-rdl': {
     scope: 'Einbeiniges rumänisches Kreuzheben mit Kurzhanteln',
     setup: [

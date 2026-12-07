@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'lever-belt-squat': ['బెల్ట్ స్క్వాట్', 'లీవర్ బెల్ట్ స్క్వాట్', 'బెల్ట్ స్క్వాట్ మెషిన్'],
     'seated-plate-loaded-pullover': [
       'కూర్చుని మెషిన్ పుల్‌ఓవర్',
       'ప్లేట్ లోడెడ్ పుల్‌ఓవర్',

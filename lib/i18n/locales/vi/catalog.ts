@@ -1,6 +1,7 @@
 export default {
   'catalog.exercise.seated-plate-loaded-pullover':
     'Kéo tay qua đầu khi ngồi trên máy dùng đĩa tạ',
+  'catalog.exercise.lever-belt-squat': 'Squat đeo đai trên máy đòn bẩy',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Deadlift Romania một chân với tạ đơn',
   'catalog.exercise.bodyweight-glute-bridge': 'Nâng hông nằm ngửa không tạ',

@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'lever-belt-squat': [
+      'dřepy s opaskem',
+      'belt squat',
+      'pákový dřep s pásem',
+    ],
     'seated-plate-loaded-pullover': [
       'pullover vsedě na stroji',
       'pullover s kotouči',

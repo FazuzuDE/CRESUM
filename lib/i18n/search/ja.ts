@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'lever-belt-squat': [
+      'ベルトスクワット',
+      'プレート式ベルトスクワット',
+      'レバー式ベルトスクワット',
+    ],
     'seated-plate-loaded-pullover': [
       '座位マシンプルオーバー',
       'プレートロード式プルオーバー',
