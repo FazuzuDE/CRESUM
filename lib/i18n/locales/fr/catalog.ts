@@ -10,6 +10,8 @@ export default {
     'Développé décliné à la machine à disques',
   'catalog.exercise.donkey-calf-raise-machine':
     'Extensions des mollets à la machine donkey',
+  'catalog.exercise.kneeling-glute-kickback-machine':
+    'Extension de hanche à genou à la machine',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Soulevé de terre roumain sur une jambe avec haltères',
   'catalog.exercise.bodyweight-glute-bridge': 'Pont fessier au poids du corps',

@@ -737,6 +737,18 @@ export const exerciseLibrary = [
     movementPattern: 'hinge',
   }),
   exercise({
+    id: 'kneeling-glute-kickback-machine',
+    name: 'Kneeling Glute Kickback Machine',
+    measurement: 'repetitions',
+    regionalMuscles: {
+      primary: ['gluteus-maximus'],
+      secondary: ['hamstrings'],
+    },
+    perSide: true,
+    equipment: ['machine'],
+    movementPattern: 'isolation',
+  }),
+  exercise({
     id: 'cable-glute-kickback',
     name: 'Cable Glute Kickback',
     primaryMuscles: ['glutes'],

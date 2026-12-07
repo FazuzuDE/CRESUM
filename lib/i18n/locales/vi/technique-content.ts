@@ -56,6 +56,16 @@ export default {
     'Giữ đầu gối hơi chùng và thân người ổn định. Dồn lực đều lên phần trước hai bàn chân.',
   'guide.donkey-calf-raise-machine.mistakes.0':
     'Không nhún bật ở điểm thấp, lắc hông hay để cổ chân nghiêng ra ngoài.',
+  'guide.kneeling-glute-kickback-machine.scope':
+    'Đá chân ra sau trên máy ở tư thế quỳ',
+  'guide.kneeling-glute-kickback-machine.setup.0':
+    'Đặt một đầu gối và cẳng chân lên đệm, lòng bàn chân còn lại lên bàn đạp di động và cẳng tay lên giá đỡ.',
+  'guide.kneeling-glute-kickback-machine.movement.0':
+    'Dùng gót chân đang tập đẩy bàn đạp ra sau bằng động tác duỗi hông. Giữ gối co rồi từ từ trở về.',
+  'guide.kneeling-glute-kickback-machine.checks.0':
+    'Giữ hông thẳng, đầu gối trụ luôn trên đệm. Ghi số lần cho chân đẩy bàn đạp.',
+  'guide.kneeling-glute-kickback-machine.mistakes.0':
+    'Không duỗi thẳng gối để đẩy, không xoay hông và không ưỡn thắt lưng.',
   'guide.single-leg-dumbbell-rdl.scope': 'Deadlift Romania một chân với tạ đơn',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'Cầm một quả tạ mỗi tay. Đứng trên một chân, hơi gập gối chân trụ.',

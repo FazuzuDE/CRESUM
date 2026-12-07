@@ -106,6 +106,7 @@ export default {
   'single-leg-dumbbell-rdl': 'single-leg-dumbbell-rdl',
   'machine-hip-thrust': 'machine-hip-thrust',
   'barbell-hip-thrust': 'barbell-hip-thrust',
+  'kneeling-glute-kickback-machine': 'kneeling-glute-kickback-machine',
   'cable-glute-kickback': 'cable-glute-kickback',
   'donkey-calf-raise-machine': 'donkey-calf-raise-machine',
   'standing-calf-raise': 'standing-calf-raise',

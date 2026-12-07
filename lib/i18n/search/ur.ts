@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'kneeling-glute-kickback-machine': [
+      'گھٹنے پر گلوٹ کک بیک',
+      'گلوٹ کک بیکس گھٹنے کے بل',
+      'مشین پر گھٹنے کے بل ہپ ایکسٹینشن',
+    ],
     'donkey-calf-raise-machine': [
       'ڈونکی کاف ریز',
       'ڈونکی پنڈلی ورزش',

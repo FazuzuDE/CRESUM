@@ -54,6 +54,15 @@ export default {
     'घुटने हल्के मुड़े और धड़ स्थिर रखें। दोनों पंजों पर समान दबाव दें।',
   'guide.donkey-calf-raise-machine.mistakes.0':
     'नीचे उछलें नहीं, कूल्हे न झुलाएँ और टखनों को बाहर की ओर न लुढ़कने दें।',
+  'guide.kneeling-glute-kickback-machine.scope': 'घुटने के बल मशीन पर ग्लूट किकबैक',
+  'guide.kneeling-glute-kickback-machine.setup.0':
+    'एक घुटना और पिंडली पैड पर, दूसरे पैर का तलवा चलने वाली प्लेट पर और अग्रबाहुएँ सहारों पर रखें।',
+  'guide.kneeling-glute-kickback-machine.movement.0':
+    'काम करने वाले पैर की एड़ी से प्लेट पीछे धकेलें और कूल्हा सीधा करें। घुटना मुड़ा रखें, फिर धीरे लौटें।',
+  'guide.kneeling-glute-kickback-machine.checks.0':
+    'श्रोणि सामने रखें और सहारा देने वाला घुटना पैड पर रखें। दोहराव उसी पैर के लिए दर्ज करें जो प्लेट हिलाता है।',
+  'guide.kneeling-glute-kickback-machine.mistakes.0':
+    'धकेलने के लिए काम करने वाला घुटना सीधा न करें, श्रोणि न घुमाएँ और कमर न मोड़ें।',
   'guide.single-leg-dumbbell-rdl.scope': 'डंबल से एक पैर पर रोमानियन डेडलिफ्ट',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'हर हाथ में एक डंबल लें। एक पैर पर खड़े हों और उसका घुटना थोड़ा मोड़ें।',

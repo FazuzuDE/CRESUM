@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'kneeling-glute-kickback-machine': [
+      'wykopy w tył w klęku',
+      'kickback w klęku na maszynie',
+      'wyprost biodra w klęku na maszynie',
+    ],
     'donkey-calf-raise-machine': [
       'ośle wspięcie',
       'osiołek łydki',

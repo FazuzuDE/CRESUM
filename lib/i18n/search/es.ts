@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'kneeling-glute-kickback-machine': [
+      'patada glúteo arrodillado',
+      'patadas de glúteo de rodillas',
+      'extensión de cadera arrodillada en máquina',
+    ],
     'donkey-calf-raise-machine': [
       'gemelos en máquina burro',
       'elevaciones de talones burro',

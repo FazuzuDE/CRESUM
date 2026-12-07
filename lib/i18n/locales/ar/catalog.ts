@@ -8,6 +8,8 @@ export default {
   'catalog.exercise.plate-loaded-decline-chest-press':
     'ضغط الصدر المنحدر على جهاز بأقراص',
   'catalog.exercise.donkey-calf-raise-machine': 'رفع السمانة على جهاز الدونكي',
+  'catalog.exercise.kneeling-glute-kickback-machine':
+    'دفع الساق للخلف من الركوع على الجهاز',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'الرفعة الميتة الرومانية بساق واحدة بالدمبل',
   'catalog.exercise.bodyweight-glute-bridge': 'جسر الألوية بوزن الجسم',

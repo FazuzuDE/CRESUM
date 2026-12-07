@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'kneeling-glute-kickback-machine': [
+      'คุกเข่ากลูตคิกแบ็ก',
+      'เครื่องดันขาหลังท่าคุกเข่า',
+      'เหยียดสะโพกคุกเข่าบนเครื่อง',
+    ],
     'donkey-calf-raise-machine': [
       'ดองกี้คาล์ฟเรส',
       'ดองกีคาล์ฟเรซ',

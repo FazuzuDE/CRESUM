@@ -56,6 +56,15 @@ export default {
     'Kolena nechte mírně pokrčená a trup v klidu. Tlačte oběma chodidly rovnoměrně.',
   'guide.donkey-calf-raise-machine.mistakes.0':
     'Dole se neodrážejte, nekývejte pánví a nevytáčejte kotníky ven.',
+  'guide.kneeling-glute-kickback-machine.scope': 'Zanožování v kleku na stroji',
+  'guide.kneeling-glute-kickback-machine.setup.0':
+    'Jedno koleno a holeň položte na podložku, chodidlo druhé nohy na pohyblivou plošinu a předloktí na opěrky.',
+  'guide.kneeling-glute-kickback-machine.movement.0':
+    'Patou pracující nohy tlačte plošinu dozadu pohybem v kyčli. Nechte koleno pokrčené a pomalu se vraťte.',
+  'guide.kneeling-glute-kickback-machine.checks.0':
+    'Pánev držte rovně a opěrné koleno na podložce. Opakování zapisujte pro nohu, která pohybuje plošinou.',
+  'guide.kneeling-glute-kickback-machine.mistakes.0':
+    'Při tlaku nepropínejte pracující koleno, neotáčejte pánev a neprohýbejte bedra.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumunský mrtvý tah na jedné noze s jednoručkami',
   'guide.single-leg-dumbbell-rdl.setup.0':

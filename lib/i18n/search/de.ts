@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'kneeling-glute-kickback-machine': [
+      'kniender glute kickback',
+      'kickbacks im knien',
+      'hüftstrecken kniend an der maschine',
+    ],
     'donkey-calf-raise-machine': [
       'donkey wadenheben',
       'wadenheben esel',

@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'kneeling-glute-kickback-machine': [
+      'zanožení v kleku na stroji',
+      'zakopávání dozadu v kleku na hýždě',
+      'kickback v kleku na stroji',
+    ],
     'donkey-calf-raise-machine': [
       'oslí výpon',
       'oslí výpony na lýtka',

@@ -3,6 +3,14 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'kneeling-glute-kickback-machine': [
+      'махи ногой назад с опорой на колено',
+      'разгибание бедра на колене в тренажере',
+      'махи назад на колене',
+      'кикбэк на коленях',
+      'отведение ноги назад в тренажере на колене',
+      'жим ногой назад с опорой на колено',
+    ],
     'donkey-calf-raise-machine': [
       'ослик',
       'осликом',

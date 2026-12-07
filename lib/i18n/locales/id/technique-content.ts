@@ -56,6 +56,16 @@ export default {
     'Jaga lutut sedikit menekuk dan badan tetap stabil. Bagi tekanan secara merata di kedua kaki.',
   'guide.donkey-calf-raise-machine.mistakes.0':
     'Jangan memantul di posisi bawah, mengayun pinggul, atau membiarkan pergelangan kaki berguling ke luar.',
+  'guide.kneeling-glute-kickback-machine.scope':
+    'Kneeling glute kickback dengan mesin',
+  'guide.kneeling-glute-kickback-machine.setup.0':
+    'Letakkan satu lutut dan tulang kering di bantalan, telapak kaki lainnya di pelat bergerak, dan lengan bawah di penopang.',
+  'guide.kneeling-glute-kickback-machine.movement.0':
+    'Dorong pelat ke belakang dengan tumit kaki yang bekerja dengan meluruskan pinggul. Jaga lutut tetap tertekuk lalu kembali perlahan.',
+  'guide.kneeling-glute-kickback-machine.checks.0':
+    'Jaga panggul tetap lurus dan lutut penopang di bantalan. Catat repetisi untuk kaki yang menggerakkan pelat.',
+  'guide.kneeling-glute-kickback-machine.mistakes.0':
+    'Jangan luruskan lutut kaki yang bekerja saat mendorong, putar panggul, atau lengkungkan punggung bawah.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Deadlift Rumania satu kaki dengan dumbel',
   'guide.single-leg-dumbbell-rdl.setup.0':

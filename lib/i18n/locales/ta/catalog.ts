@@ -9,6 +9,8 @@ export default {
     'எடைத் தட்டு இயந்திரத்தில் டிக்லைன் செஸ்ட் பிரஸ்',
   'catalog.exercise.donkey-calf-raise-machine':
     'டாங்கி இயந்திரத்தில் குதிகால் உயர்த்தல்',
+  'catalog.exercise.kneeling-glute-kickback-machine':
+    'மண்டியிட்டு இயந்திரத்தில் குளூட் கிக்பேக்',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'டம்பல்களுடன் ஒரு கால் ருமேனிய டெட்லிஃப்ட்',
   'catalog.exercise.bodyweight-glute-bridge': 'உடல் எடையுடன் குளூட் பிரிட்ஜ்',

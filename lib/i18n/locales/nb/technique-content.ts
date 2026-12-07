@@ -56,6 +56,16 @@ export default {
     'Hold knærne lett bøyd og overkroppen i ro. Fordel trykket jevnt på begge føttene.',
   'guide.donkey-calf-raise-machine.mistakes.0':
     'Ikke sprett i bunn, sving med hoftene eller la anklene tippe utover.',
+  'guide.kneeling-glute-kickback-machine.scope':
+    'Knestående setespark i maskin',
+  'guide.kneeling-glute-kickback-machine.setup.0':
+    'Legg ett kne og én legg på puten, den andre fotsålen på den bevegelige platen og underarmene på støttene.',
+  'guide.kneeling-glute-kickback-machine.movement.0':
+    'Press platen bakover med hælen på arbeidsbeinet ved å strekke hoften. Behold knebøyen og gå rolig tilbake.',
+  'guide.kneeling-glute-kickback-machine.checks.0':
+    'Hold bekkenet rett og støttekneet på puten. Registrer repetisjoner for beinet som flytter platen.',
+  'guide.kneeling-glute-kickback-machine.mistakes.0':
+    'Ikke rett ut arbeidskneet for å presse, vri bekkenet eller svai i korsryggen.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Ettbeins rumensk markløft med manualer',
   'guide.single-leg-dumbbell-rdl.setup.0':

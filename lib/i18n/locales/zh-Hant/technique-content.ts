@@ -50,6 +50,15 @@ export default {
     '膝蓋微彎，軀幹保持穩定，兩腳前掌均勻出力。',
   'guide.donkey-calf-raise-machine.mistakes.0':
     '不要在最低點借反彈，不要晃動髖部，也不要讓腳踝向外翻。',
+  'guide.kneeling-glute-kickback-machine.scope': '器械跪姿臀部後踢',
+  'guide.kneeling-glute-kickback-machine.setup.0':
+    '將一側膝蓋和小腿放在軟墊上，另一側腳掌踩在活動踏板上，前臂放在支撐墊上。',
+  'guide.kneeling-glute-kickback-machine.movement.0':
+    '用出力腿的腳跟向後推踏板，透過髖關節伸展出力。保持膝蓋彎曲，再緩慢回到起始位置。',
+  'guide.kneeling-glute-kickback-machine.checks.0':
+    '保持骨盆朝正前方，支撐膝蓋留在軟墊上。為推動踏板的那一條腿記錄次數。',
+  'guide.kneeling-glute-kickback-machine.mistakes.0':
+    '不要靠伸直出力腿的膝蓋來推踏板，不要轉動骨盆或過度反弓下背。',
   'guide.single-leg-dumbbell-rdl.scope': '啞鈴單腿羅馬尼亞硬舉',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '雙手各握一支啞鈴，單腳站立，支撐腿膝蓋微彎。',

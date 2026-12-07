@@ -55,6 +55,15 @@ export default {
     'गुडघे किंचित वाकलेले आणि धड स्थिर ठेवा. दोन्ही चवड्यांवर समान दाब द्या.',
   'guide.donkey-calf-raise-machine.mistakes.0':
     'तळाशी उसळी घेऊ नका, नितंब हलवू नका आणि घोटे बाहेर वळू देऊ नका.',
+  'guide.kneeling-glute-kickback-machine.scope': 'गुडघ्यावर मशीन ग्लूट किकबॅक',
+  'guide.kneeling-glute-kickback-machine.setup.0':
+    'एका पायाचा गुडघा आणि नडगी पॅडवर, दुसऱ्या पायाचा तळवा हलणाऱ्या प्लेटवर आणि कोपराखालचे हात आधारावर ठेवा.',
+  'guide.kneeling-glute-kickback-machine.movement.0':
+    'काम करणाऱ्या पायाच्या टाचेने प्लेट मागे ढकला आणि नितंबाचा सांधा सरळ करा. गुडघा वाकलेलाच ठेवा, नंतर हळू परत या.',
+  'guide.kneeling-glute-kickback-machine.checks.0':
+    'श्रोणी सरळ आणि आधाराचा गुडघा पॅडवर ठेवा. प्लेट हलवणाऱ्या पायासाठीच पुनरावृत्ती नोंदवा.',
+  'guide.kneeling-glute-kickback-machine.mistakes.0':
+    'ढकलताना काम करणारा गुडघा सरळ करू नका, श्रोणी वळवू नका किंवा कंबर कमानीसारखी वाकवू नका.',
   'guide.single-leg-dumbbell-rdl.scope': 'डंबेलसह एका पायावर रोमानियन डेडलिफ्ट',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'प्रत्येक हातात एक डंबेल धरा. एका पायावर उभे राहा आणि त्या पायाचा गुडघा थोडा वाकवा.',

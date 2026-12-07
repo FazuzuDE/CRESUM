@@ -56,6 +56,16 @@ export default {
     'Pidä polvet hieman koukussa ja ylävartalo paikallaan. Jaa paine tasaisesti molemmille päkiöille.',
   'guide.donkey-calf-raise-machine.mistakes.0':
     'Älä jousta ala-asennossa, heiluta lantiota tai päästä nilkkoja kallistumaan ulos.',
+  'guide.kneeling-glute-kickback-machine.scope':
+    'Polviseisonnassa tehtävä pakarapotku laitteessa',
+  'guide.kneeling-glute-kickback-machine.setup.0':
+    'Aseta toinen polvi ja sääri pehmusteelle, toisen jalan jalkapohja liikkuvalle levylle ja kyynärvarret tukien päälle.',
+  'guide.kneeling-glute-kickback-machine.movement.0':
+    'Työnnä levyä taakse työjalan kantapäällä ojentamalla lonkkaa. Pidä polvi koukussa ja palaa hitaasti alkuun.',
+  'guide.kneeling-glute-kickback-machine.checks.0':
+    'Pidä lantio suorassa ja tukipolvi pehmusteella. Kirjaa toistot levyn liikuttavalle jalalle.',
+  'guide.kneeling-glute-kickback-machine.mistakes.0':
+    'Älä ojenna työjalan polvea työntöä varten, kierrä lantiota tai notkista alaselkää.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Yhden jalan romanialainen maastaveto käsipainoilla',
   'guide.single-leg-dumbbell-rdl.setup.0':

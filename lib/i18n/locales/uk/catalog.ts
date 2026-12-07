@@ -11,6 +11,8 @@ export default {
     'Жим від грудей у тренажері під від’ємним кутом',
   'catalog.exercise.donkey-calf-raise-machine':
     'Підйом на носки в тренажері «Ослик»',
+  'catalog.exercise.kneeling-glute-kickback-machine':
+    'Відведення ноги назад з опорою на коліно в тренажері',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Румунська тяга на одній нозі з гантелями',
   'catalog.exercise.bodyweight-glute-bridge': 'Сідничний місток без ваги',

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'kneeling-glute-kickback-machine': [
+      'kickback glute berlutut',
+      'mesin kickback berlutut',
+      'ekstensi pinggul berlutut',
+    ],
     'donkey-calf-raise-machine': [
       'angkat betis donkey',
       'mesin donkey calf raises',

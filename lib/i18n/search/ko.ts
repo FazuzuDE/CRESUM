@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'kneeling-glute-kickback-machine': [
+      '니링 글루트 킥백',
+      '무릎 대고 글루트 킥백',
+      '무릎 지지 힙 익스텐션 머신',
+    ],
     'donkey-calf-raise-machine': [
       '동키 카프레이즈',
       '동키 카프 레이즈',

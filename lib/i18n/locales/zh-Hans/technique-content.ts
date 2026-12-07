@@ -50,6 +50,15 @@ export default {
     '膝盖微屈，躯干保持稳定，双脚前掌均匀发力。',
   'guide.donkey-calf-raise-machine.mistakes.0':
     '不要在最低点借反弹，不要晃动髋部，也不要让脚踝向外翻。',
+  'guide.kneeling-glute-kickback-machine.scope': '器械跪姿臀部后踢',
+  'guide.kneeling-glute-kickback-machine.setup.0':
+    '将一侧膝盖和小腿放在软垫上，另一侧脚掌踩在活动踏板上，前臂放在支撑垫上。',
+  'guide.kneeling-glute-kickback-machine.movement.0':
+    '用发力腿的脚跟向后推踏板，通过髋关节伸展发力。保持膝盖弯曲，再缓慢回到起始位。',
+  'guide.kneeling-glute-kickback-machine.checks.0':
+    '保持骨盆朝正前方，支撑膝盖留在软垫上。为推动踏板的那条腿记录次数。',
+  'guide.kneeling-glute-kickback-machine.mistakes.0':
+    '不要靠伸直发力腿膝盖来推踏板，不要转动骨盆或过度反弓下背。',
   'guide.single-leg-dumbbell-rdl.scope': '哑铃单腿罗马尼亚硬拉',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '双手各握一只哑铃，单脚站立，支撑腿膝盖微屈。',

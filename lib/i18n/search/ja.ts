@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'kneeling-glute-kickback-machine': [
+      'ニーリンググルートキックバック',
+      '膝立ちグルートキックバック',
+      '膝立ちヒップエクステンションマシン',
+    ],
     'donkey-calf-raise-machine': [
       'ドンキーカーフレイズ',
       'ドンキー・カーフレイズ',

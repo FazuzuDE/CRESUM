@@ -85,6 +85,7 @@ export default {
   "catalog.exercise.single-leg-dumbbell-rdl": "Single-Leg Dumbbell Romanian Deadlift",
   "catalog.exercise.machine-hip-thrust": "Machine Hip Thrust",
   "catalog.exercise.barbell-hip-thrust": "Barbell Hip Thrust",
+  "catalog.exercise.kneeling-glute-kickback-machine": "Kneeling Glute Kickback Machine",
   "catalog.exercise.cable-glute-kickback": "Cable Glute Kickback",
   "catalog.exercise.donkey-calf-raise-machine": "Donkey Calf Raise Machine",
   "catalog.exercise.standing-calf-raise": "Standing Calf Raise",

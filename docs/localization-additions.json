@@ -6474,5 +6474,101 @@
     "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'arsenal-m1-donkey-calf-raise'/ObjectLiteralExpression",
     "kind": "internal",
     "reason": "Stable donkey calf raise technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 42,
+    "text": "hamstrings",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:secondaryMuscles/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable kneeling glute kickback technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 379,
+    "text": "hamstrings",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:primaryMuscles/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable kneeling glute kickback technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 741,
+    "text": "Kneeling Glute Kickback Machine",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1674,
+    "text": "Kneeling Glute Kickback Machine",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'kneeling-glute-kickback-machine'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1676,
+    "text": "Place one knee and shin on the pad, the opposite sole on the moving platform, and your forearms on the supports.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'kneeling-glute-kickback-machine'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1679,
+    "text": "Drive the platform back with the working heel by extending your hip. Keep that knee bent, then return slowly.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'kneeling-glute-kickback-machine'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1682,
+    "text": "Keep your pelvis square and the supporting knee on the pad. Log reps for the leg that moves the platform.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'kneeling-glute-kickback-machine'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1685,
+    "text": "Do not straighten the working knee to push the platform, twist your pelvis, or arch your lower back.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'kneeling-glute-kickback-machine'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1687,
+    "text": "precor-pendulum-glute-kickback",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'kneeling-glute-kickback-machine'",
+    "kind": "internal",
+    "reason": "Stable kneeling glute kickback technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 39,
+    "text": "Precor",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'precor-pendulum-glute-kickback'/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Stable kneeling glute kickback technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 40,
+    "text": "Glutebuilder Pendulum Kickback",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'precor-pendulum-glute-kickback'/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Stable kneeling glute kickback technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 577,
+    "text": "Muscle mechanics: hamstrings / standing hip extension",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'ace-hip-extension'/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Stable kneeling glute kickback technique reference or approved artwork binding."
   }
 ]

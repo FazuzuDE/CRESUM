@@ -82,6 +82,21 @@ export default flattenTechniqueText({
       'Federe unten nicht, schwing nicht mit der Hüfte und kipp mit den Füßen nicht nach außen.',
     ],
   },
+  'kneeling-glute-kickback-machine': {
+    scope: 'Kniender Glute Kickback an der Maschine',
+    setup: [
+      'Leg ein Knie und den Unterschenkel auf das Polster, die andere Fußsohle auf die bewegliche Platte und die Unterarme auf die Stützen.',
+    ],
+    movement: [
+      'Drück die Platte mit der Ferse des arbeitenden Beins über eine Hüftstreckung nach hinten. Lass das Knie gebeugt und kehr langsam zurück.',
+    ],
+    checks: [
+      'Halte das Becken gerade und das Stützknie auf dem Polster. Zähle die Wiederholungen für das Bein, das die Platte bewegt.',
+    ],
+    mistakes: [
+      'Streck das arbeitende Knie nicht durch, verdreh das Becken nicht und geh nicht ins Hohlkreuz.',
+    ],
+  },
   'single-leg-dumbbell-rdl': {
     scope: 'Einbeiniges rumänisches Kreuzheben mit Kurzhanteln',
     setup: [

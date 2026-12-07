@@ -35,6 +35,12 @@ export const techniqueSources = {
     url: 'https://www.homeofthestrong.com/en/products/m-1-selectorized-donkey-calf-raise',
     checkedOn: '2026-12-07',
   },
+  'precor-pendulum-glute-kickback': {
+    publisher: 'Precor',
+    title: 'Glutebuilder Pendulum Kickback',
+    url: 'https://www.precor.com/en-US/strength/glutebuilder/pendulum-kickback',
+    checkedOn: '2026-12-07',
+  },
   'ace-bodyweight-squat': {
     publisher: 'American Council on Exercise',
     title: 'Bodyweight Squat',

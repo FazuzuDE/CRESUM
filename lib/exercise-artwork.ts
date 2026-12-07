@@ -265,6 +265,10 @@ const donkeyCalfRaisePair = {
   start: require('../assets/exercises/donkey-calf-raise-machine/start.webp'),
   finish: require('../assets/exercises/donkey-calf-raise-machine/finish.webp'),
 };
+const kneelingGluteKickbackPair = {
+  start: require('../assets/exercises/kneeling-glute-kickback-machine/start.webp'),
+  finish: require('../assets/exercises/kneeling-glute-kickback-machine/finish.webp'),
+};
 const singleLegDumbbellRdlPair = {
   start: require('../assets/exercises/single-leg-dumbbell-rdl/start.webp'),
   finish: require('../assets/exercises/single-leg-dumbbell-rdl/finish.webp'),
@@ -767,6 +771,10 @@ const femalePairs: Readonly<
     start: require('../assets/exercises/donkey-calf-raise-machine/female/start.webp'),
     finish: require('../assets/exercises/donkey-calf-raise-machine/female/finish.webp'),
   },
+  'kneeling-glute-kickback-machine': {
+    start: require('../assets/exercises/kneeling-glute-kickback-machine/female/start.webp'),
+    finish: require('../assets/exercises/kneeling-glute-kickback-machine/female/finish.webp'),
+  },
   'single-leg-dumbbell-rdl': {
     start: require('../assets/exercises/single-leg-dumbbell-rdl/female/start.webp'),
     finish: require('../assets/exercises/single-leg-dumbbell-rdl/female/finish.webp'),
@@ -1086,6 +1094,8 @@ export function resolveExerciseArtwork(
     return plateLoadedDeclineChestPressPair[phase];
   if (variantId === 'donkey-calf-raise-machine')
     return donkeyCalfRaisePair[phase];
+  if (variantId === 'kneeling-glute-kickback-machine')
+    return kneelingGluteKickbackPair[phase];
   if (variantId === 'single-leg-dumbbell-rdl')
     return singleLegDumbbellRdlPair[phase];
   if (variantId === 'dumbbell-romanian-deadlift')

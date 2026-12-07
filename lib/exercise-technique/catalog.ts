@@ -1669,6 +1669,23 @@ export const techniqueCatalog = {
     ],
     sources: ['arsenal-m1-donkey-calf-raise'],
   },
+  'kneeling-glute-kickback-machine': {
+    revision: 1,
+    scope: 'Kneeling Glute Kickback Machine',
+    setup: [
+      'Place one knee and shin on the pad, the opposite sole on the moving platform, and your forearms on the supports.',
+    ],
+    movement: [
+      'Drive the platform back with the working heel by extending your hip. Keep that knee bent, then return slowly.',
+    ],
+    checks: [
+      'Keep your pelvis square and the supporting knee on the pad. Log reps for the leg that moves the platform.',
+    ],
+    mistakes: [
+      'Do not straighten the working knee to push the platform, twist your pelvis, or arch your lower back.',
+    ],
+    sources: ['precor-pendulum-glute-kickback'],
+  },
   'single-leg-dumbbell-rdl': {
     revision: 1,
     scope: 'Single-Leg Dumbbell Romanian Deadlift',
