@@ -27,6 +27,16 @@ export default {
     'ایڑیاں پلیٹ فارم پر اور گھٹنے پاؤں کی انگلیوں کی سمت رکھیں۔',
   'guide.pendulum-squat-machine.mistakes.0':
     'نیچے اچھل کر اوپر نہ آئیں۔ باہر نکلنے سے پہلے لاک لگائیں۔',
+  'guide.roller-reverse-hyperextension.scope':
+    'رولر مشین پر ریورس ہائپر ایکسٹینشن',
+  'guide.roller-reverse-hyperextension.setup.0':
+    'پیٹ کے بل لیٹیں، کولہے پیڈ کے کنارے پر ہوں۔ ہینڈل پکڑیں اور پنڈلیوں کا پچھلا حصہ رولر سے لگائیں۔',
+  'guide.roller-reverse-hyperextension.movement.0':
+    'دونوں ٹانگوں کو کولہوں سے تقریباً دھڑ کی سطح تک اٹھا کر آہستہ نیچے لائیں۔',
+  'guide.roller-reverse-hyperextension.checks.0':
+    'دھڑ پیڈ پر رکھیں اور لیور کو دونوں طرف قابو سے چلائیں۔',
+  'guide.roller-reverse-hyperextension.mistakes.0':
+    'جھولا نہ دیں اور کمر کو ضرورت سے زیادہ نہ موڑیں۔',
   'guide.single-leg-dumbbell-rdl.scope': 'ایک ٹانگ پر ڈمبل رومانی ڈیڈ لفٹ',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'ہر ہاتھ میں ایک ڈمبل لیں۔ ایک پاؤں پر کھڑے ہوں اور سہارا دینے والا گھٹنا ذرا موڑیں۔',

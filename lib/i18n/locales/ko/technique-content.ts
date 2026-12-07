@@ -27,6 +27,16 @@ export default {
     '뒤꿈치를 발판에 두고 무릎은 발끝 방향으로 움직입니다.',
   'guide.pendulum-squat-machine.mistakes.0':
     '아래에서 반동을 쓰지 않습니다. 머신에서 나오기 전에 잠급니다.',
+  'guide.roller-reverse-hyperextension.scope':
+    '롤러 머신 리버스 하이퍼익스텐션',
+  'guide.roller-reverse-hyperextension.setup.0':
+    '골반을 패드 끝에 두고 엎드립니다. 고정 손잡이를 잡고 종아리 뒤쪽을 롤러에 댑니다.',
+  'guide.roller-reverse-hyperextension.movement.0':
+    '엉덩관절에서 두 다리를 몸통과 거의 같은 높이로 올렸다가 천천히 내립니다.',
+  'guide.roller-reverse-hyperextension.checks.0':
+    '몸통을 패드에 대고 레버를 양방향으로 제어합니다.',
+  'guide.roller-reverse-hyperextension.mistakes.0':
+    '다리를 휘두르거나 허리를 과하게 젖히지 않습니다.',
   'guide.single-leg-dumbbell-rdl.scope': '덤벨 싱글 레그 루마니안 데드리프트',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '양손에 덤벨을 하나씩 들고 한 발로 섭니다. 지지하는 다리의 무릎을 살짝 굽힙니다.',

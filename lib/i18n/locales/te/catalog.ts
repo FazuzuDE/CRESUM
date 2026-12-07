@@ -3,6 +3,8 @@ export default {
     'వెయిట్ ప్లేట్ల యంత్రంపై కూర్చుని పుల్‌ఓవర్',
   'catalog.exercise.lever-belt-squat': 'లీవర్ యంత్రంపై బెల్ట్ స్క్వాట్',
   'catalog.exercise.pendulum-squat-machine': 'పెండులం యంత్రంపై స్క్వాట్',
+  'catalog.exercise.roller-reverse-hyperextension':
+    'రోలర్ యంత్రంపై రివర్స్ హైపర్‌ఎక్స్‌టెన్షన్',
   'catalog.exercise.single-leg-dumbbell-rdl': 'డంబెల్స్‌తో ఒక కాలిపై రొమేనియన్ డెడ్‌లిఫ్ట్',
   'catalog.exercise.bodyweight-glute-bridge': 'శరీర బరువుతో గ్లూట్ బ్రిడ్జ్',
   'catalog.exercise.bodyweight-squat': 'శరీర బరువుతో స్క్వాట్',

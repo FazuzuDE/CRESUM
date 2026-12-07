@@ -23,6 +23,15 @@ export default {
   'guide.pendulum-squat-machine.checks.0': '脚跟不离开平台，膝盖朝脚尖方向。',
   'guide.pendulum-squat-machine.mistakes.0':
     '不要在最低点反弹。离开前重新锁住器械。',
+  'guide.roller-reverse-hyperextension.scope': '滚轴式器械反向挺身',
+  'guide.roller-reverse-hyperextension.setup.0':
+    '俯卧，髋部靠近垫边。握住固定把手，将小腿后侧贴住滚轴。',
+  'guide.roller-reverse-hyperextension.movement.0':
+    '从髋部抬起双腿至大致与躯干成一直线，再缓慢放下。',
+  'guide.roller-reverse-hyperextension.checks.0':
+    '躯干始终贴垫，上下都要控制杠杆。',
+  'guide.roller-reverse-hyperextension.mistakes.0':
+    '不要甩腿或为了抬高而过度拱腰。',
   'guide.single-leg-dumbbell-rdl.scope': '哑铃单腿罗马尼亚硬拉',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '双手各握一只哑铃，单脚站立，支撑腿膝盖微屈。',

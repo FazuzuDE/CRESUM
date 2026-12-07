@@ -4,6 +4,8 @@ export default {
   'catalog.exercise.lever-belt-squat':
     'Kniebeuge mit Hüftgurt an der Hebelmaschine',
   'catalog.exercise.pendulum-squat-machine': 'Pendelkniebeuge an der Maschine',
+  'catalog.exercise.roller-reverse-hyperextension':
+    'Reverse Hyperextension an der Rollenmaschine',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Einbeiniges rumänisches Kreuzheben mit Kurzhanteln',
   'catalog.exercise.bodyweight-glute-bridge': 'Glute Bridge ohne Zusatzgewicht',

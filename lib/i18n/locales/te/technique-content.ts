@@ -26,6 +26,15 @@ export default {
     'మడమలు ప్లాట్‌ఫారమ్‌పై, మోకాళ్లు కాలి వేళ్ల దిశగా ఉండాలి.',
   'guide.pendulum-squat-machine.mistakes.0':
     'కింది స్థితి నుంచి అదిమి ఎగరవద్దు. బయటకు వచ్చే ముందు లాక్ వేయండి.',
+  'guide.roller-reverse-hyperextension.scope': 'రోలర్ యంత్రంపై రివర్స్ హైపర్‌ఎక్స్‌టెన్షన్',
+  'guide.roller-reverse-hyperextension.setup.0':
+    'పొట్టపై పడుకుని తుంటిని ప్యాడ్ అంచు వద్ద ఉంచండి. స్థిర హ్యాండిల్స్ పట్టుకుని కాలి దిగువ భాగం వెనుకను రోలర్‌కు ఆనించండి.',
+  'guide.roller-reverse-hyperextension.movement.0':
+    'తుంటి నుంచి రెండు కాళ్లను మొండెం స్థాయికి దగ్గరగా పైకి లేపండి. నెమ్మదిగా దించండి.',
+  'guide.roller-reverse-hyperextension.checks.0':
+    'మొండెంను ప్యాడ్‌పై ఉంచి లీవర్‌ను రెండు దిశల్లో నియంత్రించండి.',
+  'guide.roller-reverse-hyperextension.mistakes.0':
+    'కాళ్లను ఊపవద్దు, నడుమును అతిగా వంచవద్దు.',
   'guide.single-leg-dumbbell-rdl.scope': 'డంబెల్స్‌తో ఒక కాలిపై రొమేనియన్ డెడ్‌లిఫ్ట్',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'ప్రతి చేతిలో ఒక డంబెల్ పట్టుకోండి. ఒక కాలిపై నిలబడి ఆ మోకాలిని కొద్దిగా వంచండి.',

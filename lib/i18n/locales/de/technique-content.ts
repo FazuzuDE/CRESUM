@@ -39,6 +39,19 @@ export default flattenTechniqueText({
       'Federe unten nicht. Raste die Sperre vor dem Aussteigen wieder ein.',
     ],
   },
+  'roller-reverse-hyperextension': {
+    scope: 'Reverse Hyperextension an der Rollenmaschine',
+    setup: [
+      'Lege dich bäuchlings mit der Hüfte an die Polsterkante. Greife die festen Griffe und lege die Rückseite der Unterschenkel an die Rolle.',
+    ],
+    movement: [
+      'Hebe beide Beine aus der Hüfte etwa bis zur Rumpflinie an. Senke sie langsam wieder.',
+    ],
+    checks: [
+      'Lass den Oberkörper auf dem Polster und kontrolliere den Hebel in beide Richtungen.',
+    ],
+    mistakes: ['Hole keinen Schwung und vermeide ein Hohlkreuz.'],
+  },
   'single-leg-dumbbell-rdl': {
     scope: 'Einbeiniges rumänisches Kreuzheben mit Kurzhanteln',
     setup: [

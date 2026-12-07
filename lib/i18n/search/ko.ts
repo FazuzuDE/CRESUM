@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'roller-reverse-hyperextension': [
+      '리버스 하이퍼',
+      '리버스 하이퍼익스텐션',
+      '롤러 리버스 하이퍼',
+    ],
     'pendulum-squat-machine': [
       '펜듈럼 스쿼트',
       '진자 스쿼트',

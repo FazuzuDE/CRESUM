@@ -27,6 +27,16 @@ export default {
     'Paty držte na plošině a kolena ve směru prstů.',
   'guide.pendulum-squat-machine.mistakes.0':
     'Neodrážejte se ve spodní poloze. Před vystoupením stroj zajistěte.',
+  'guide.roller-reverse-hyperextension.scope':
+    'Reverzní hyperextenze na stroji s válcem',
+  'guide.roller-reverse-hyperextension.setup.0':
+    'Lehněte si na břicho s kyčlemi u hrany opěrky. Uchopte pevná madla a opřete zadní stranu bérců o válec.',
+  'guide.roller-reverse-hyperextension.movement.0':
+    'Zvedněte obě nohy z kyčlí přibližně do roviny s trupem. Pomalu je spusťte.',
+  'guide.roller-reverse-hyperextension.checks.0':
+    'Trup držte na opěrce a kontrolujte páku v obou směrech.',
+  'guide.roller-reverse-hyperextension.mistakes.0':
+    'Nekmitejte a neprohýbejte bedra.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumunský mrtvý tah na jedné noze s jednoručkami',
   'guide.single-leg-dumbbell-rdl.setup.0':

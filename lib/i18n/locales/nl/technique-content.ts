@@ -27,6 +27,16 @@ export default {
     'Houd je hielen op het platform en je knieën in de richting van je tenen.',
   'guide.pendulum-squat-machine.mistakes.0':
     'Veer onderaan niet terug. Vergrendel het toestel voordat je uitstapt.',
+  'guide.roller-reverse-hyperextension.scope':
+    'Omgekeerde hyperextensie op een rolmachine',
+  'guide.roller-reverse-hyperextension.setup.0':
+    'Ga op je buik liggen met je heupen bij de rand van het kussen. Pak de vaste grepen en plaats de achterzijde van je onderbenen tegen de rol.',
+  'guide.roller-reverse-hyperextension.movement.0':
+    'Til beide benen vanuit je heupen tot ongeveer in lijn met je romp. Laat ze langzaam zakken.',
+  'guide.roller-reverse-hyperextension.checks.0':
+    'Houd je romp op het kussen en beweeg de hefboom beheerst in beide richtingen.',
+  'guide.roller-reverse-hyperextension.mistakes.0':
+    'Zwaai niet en trek je onderrug niet hol.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Eenbenige Roemeense deadlift met dumbbells',
   'guide.single-leg-dumbbell-rdl.setup.0':

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'roller-reverse-hyperextension': [
+      'रिव्हर्स हायपर',
+      'रिव्हर्स हायपरएक्स्टेन्शन',
+      'रोलर रिव्हर्स हायपर',
+    ],
     'pendulum-squat-machine': ['पेंडुलम स्क्वॅट', 'पेंडुलम मशीन स्क्वॅट', 'पेंडुलम स्क्वॅट मशीन'],
     'lever-belt-squat': ['बेल्ट स्क्वॅट', 'लीव्हर बेल्ट स्क्वॅट', 'बेल्ट स्क्वॅट मशीन'],
     'seated-plate-loaded-pullover': [

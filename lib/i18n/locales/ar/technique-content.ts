@@ -27,6 +27,16 @@ export default {
     'أبقِ الكعبين على المنصة والركبتين في اتجاه أصابع القدم.',
   'guide.pendulum-squat-machine.mistakes.0':
     'لا ترتد في الأسفل. أعد القفل قبل النزول من الجهاز.',
+  'guide.roller-reverse-hyperextension.scope':
+    'فرط المد العكسي على جهاز بأسطوانة',
+  'guide.roller-reverse-hyperextension.setup.0':
+    'استلقِ على البطن بحيث تكون الوركان عند حافة الوسادة. أمسك المقبضين الثابتين وضع مؤخرة الساقين على الأسطوانة.',
+  'guide.roller-reverse-hyperextension.movement.0':
+    'ارفع الساقين من الوركين حتى تقتربا من مستوى الجذع، ثم اخفضهما ببطء.',
+  'guide.roller-reverse-hyperextension.checks.0':
+    'أبقِ الجذع على الوسادة وتحكم بالرافعة في الاتجاهين.',
+  'guide.roller-reverse-hyperextension.mistakes.0':
+    'لا تتأرجح ولا تقوّس أسفل الظهر.',
   'guide.single-leg-dumbbell-rdl.scope':
     'الرفعة الميتة الرومانية بساق واحدة بالدمبل',
   'guide.single-leg-dumbbell-rdl.setup.0':

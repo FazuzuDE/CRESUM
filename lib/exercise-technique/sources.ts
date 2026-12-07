@@ -17,6 +17,12 @@ export const techniqueSources = {
     url: 'https://www.panattasport.com/en/freeweight-one/pendulum-squat/',
     checkedOn: '2026-12-07',
   },
+  'rogue-hyper-roller-attachment': {
+    publisher: 'Rogue Fitness',
+    title: 'Hyper Roller Attachment',
+    url: 'https://www.roguefitness.com/rh-2-hyper-roller-attachment',
+    checkedOn: '2026-12-07',
+  },
   'ace-bodyweight-squat': {
     publisher: 'American Council on Exercise',
     title: 'Bodyweight Squat',

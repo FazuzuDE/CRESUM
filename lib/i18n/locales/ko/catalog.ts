@@ -3,6 +3,8 @@ export default {
     '플레이트 로드 머신 시티드 풀오버',
   'catalog.exercise.lever-belt-squat': '레버 머신 벨트 스쿼트',
   'catalog.exercise.pendulum-squat-machine': '펜듈럼 스쿼트 머신',
+  'catalog.exercise.roller-reverse-hyperextension':
+    '롤러 머신 리버스 하이퍼익스텐션',
   'catalog.exercise.single-leg-dumbbell-rdl':
     '덤벨 싱글 레그 루마니안 데드리프트',
   'catalog.exercise.bodyweight-glute-bridge': '맨몸 글루트 브리지',

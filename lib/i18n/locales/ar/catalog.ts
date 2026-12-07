@@ -3,6 +3,8 @@ export default {
     'بول أوفر جلوسًا على جهاز بأقراص الأوزان',
   'catalog.exercise.lever-belt-squat': 'قرفصاء بحزام على جهاز الرافعة',
   'catalog.exercise.pendulum-squat-machine': 'قرفصاء البندول على الجهاز',
+  'catalog.exercise.roller-reverse-hyperextension':
+    'فرط المد العكسي على جهاز بأسطوانة',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'الرفعة الميتة الرومانية بساق واحدة بالدمبل',
   'catalog.exercise.bodyweight-glute-bridge': 'جسر الألوية بوزن الجسم',

@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'roller-reverse-hyperextension': [
+      'käänteinen selänojennus',
+      'reverse hyper',
+      'reverse hyper rullalla',
+    ],
     'pendulum-squat-machine': [
       'heilurikyykky',
       'pendulum squat',

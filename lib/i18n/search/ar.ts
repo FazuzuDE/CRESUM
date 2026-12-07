@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'roller-reverse-hyperextension': [
+      'فرط المد العكسي',
+      'ريفيرس هايبر',
+      'تمديد الورك العكسي بالأسطوانة',
+    ],
     'pendulum-squat-machine': [
       'سكوات البندول',
       'قرفصاء بندولية',

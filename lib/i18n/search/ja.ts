@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'roller-reverse-hyperextension': [
+      'リバースハイパー',
+      'リバースハイパーエクステンション',
+      'ローラー式リバースハイパー',
+    ],
     'pendulum-squat-machine': [
       'ペンデュラムスクワット',
       '振り子スクワット',

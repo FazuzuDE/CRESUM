@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'roller-reverse-hyperextension': [
+      'రివర్స్ హైపర్',
+      'రివర్స్ హైపర్‌ఎక్స్‌టెన్షన్',
+      'రోలర్ రివర్స్ హైపర్',
+    ],
     'pendulum-squat-machine': [
       'పెండులం స్క్వాట్',
       'పెండులం స్క్వాట్ మెషిన్',

@@ -27,6 +27,16 @@ export default {
     'Tieni i talloni appoggiati e le ginocchia in linea con le punte.',
   'guide.pendulum-squat-machine.mistakes.0':
     'Non rimbalzare in basso. Blocca il fermo prima di uscire.',
+  'guide.roller-reverse-hyperextension.scope':
+    'Iperestensione inversa alla macchina con rullo',
+  'guide.roller-reverse-hyperextension.setup.0':
+    'Sdraiati a pancia in giù con le anche al bordo del cuscino. Afferra le maniglie fisse e appoggia la parte posteriore delle gambe al rullo.',
+  'guide.roller-reverse-hyperextension.movement.0':
+    'Solleva entrambe le gambe dalle anche fino a circa la linea del busto. Scendi lentamente.',
+  'guide.roller-reverse-hyperextension.checks.0':
+    'Tieni il busto sul cuscino e controlla la leva in entrambe le direzioni.',
+  'guide.roller-reverse-hyperextension.mistakes.0':
+    'Non prendere slancio e non inarcare la zona lombare.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Stacco rumeno su una gamba con manubri',
   'guide.single-leg-dumbbell-rdl.setup.0':

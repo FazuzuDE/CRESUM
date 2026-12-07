@@ -5,6 +5,8 @@ export default {
     'Присідання з поясом у важільному тренажері',
   'catalog.exercise.pendulum-squat-machine':
     'Маятникові присідання в тренажері',
+  'catalog.exercise.roller-reverse-hyperextension':
+    'Зворотна гіперекстензія в тренажері з валиком',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Румунська тяга на одній нозі з гантелями',
   'catalog.exercise.bodyweight-glute-bridge': 'Сідничний місток без ваги',

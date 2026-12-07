@@ -27,6 +27,16 @@ export default {
     'গোড়ালি প্ল্যাটফর্মে রাখুন এবং হাঁটু পায়ের আঙুলের দিকে রাখুন।',
   'guide.pendulum-squat-machine.mistakes.0':
     'নিচ থেকে লাফিয়ে উঠবেন না। বের হওয়ার আগে লক লাগান।',
+  'guide.roller-reverse-hyperextension.scope':
+    'রোলার মেশিনে রিভার্স হাইপারএক্সটেনশন',
+  'guide.roller-reverse-hyperextension.setup.0':
+    'প্যাডে উপুড় হয়ে শুয়ে নিতম্ব কিনারায় রাখুন। স্থির হাতল ধরুন ও পায়ের নিচের অংশের পেছনটা রোলারে ঠেকান।',
+  'guide.roller-reverse-hyperextension.movement.0':
+    'নিতম্ব থেকে দুই পা তুলে প্রায় ধড়ের সমতলে আনুন। ধীরে নামান।',
+  'guide.roller-reverse-hyperextension.checks.0':
+    'ধড় প্যাডে রেখে দুই দিকেই লিভার নিয়ন্ত্রণ করুন।',
+  'guide.roller-reverse-hyperextension.mistakes.0':
+    'পা দোলাবেন না বা কোমর বেশি বাঁকাবেন না।',
   'guide.single-leg-dumbbell-rdl.scope':
     'ডাম্বেল দিয়ে এক পায়ে রোমানিয়ান ডেডলিফট',
   'guide.single-leg-dumbbell-rdl.setup.0':

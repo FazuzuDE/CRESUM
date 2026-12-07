@@ -3,6 +3,7 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'roller-reverse-hyperextension': ['反向挺身', '反向背伸', '滚轴反向挺身机'],
     'pendulum-squat-machine': ['摆锤深蹲', '摆动式深蹲机', '摆锤深蹲机'],
     'lever-belt-squat': ['腰带深蹲', '负重腰带深蹲', '挂片式腰带深蹲'],
     'seated-plate-loaded-pullover': [

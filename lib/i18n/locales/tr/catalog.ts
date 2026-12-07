@@ -3,6 +3,8 @@ export default {
     'Plaka yüklemeli makinede oturarak pullover',
   'catalog.exercise.lever-belt-squat': 'Kaldıraçlı makinede kemerli squat',
   'catalog.exercise.pendulum-squat-machine': 'Makinede sarkaç squat',
+  'catalog.exercise.roller-reverse-hyperextension':
+    'Silindirli makinede ters hiperekstansiyon',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Dambıllarla tek bacak Romen deadlift',
   'catalog.exercise.bodyweight-glute-bridge': 'Vücut ağırlığıyla kalça köprüsü',

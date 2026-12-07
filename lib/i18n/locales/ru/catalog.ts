@@ -5,6 +5,8 @@ export default {
     'Приседания с поясом в рычажном тренажёре',
   'catalog.exercise.pendulum-squat-machine':
     'Маятниковые приседания в тренажёре',
+  'catalog.exercise.roller-reverse-hyperextension':
+    'Обратная гиперэкстензия в тренажёре с валиками',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Румынская тяга на одной ноге с гантелями',
   'catalog.exercise.bodyweight-glute-bridge': 'Ягодичный мостик без веса',

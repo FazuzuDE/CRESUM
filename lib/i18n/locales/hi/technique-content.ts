@@ -26,6 +26,15 @@ export default {
     'एड़ियाँ प्लेटफ़ॉर्म पर और घुटने पंजों की दिशा में रखें।',
   'guide.pendulum-squat-machine.mistakes.0':
     'नीचे से उछलकर न उठें। बाहर निकलने से पहले लॉक लगाएँ।',
+  'guide.roller-reverse-hyperextension.scope': 'रोलर मशीन पर रिवर्स हाइपरएक्सटेंशन',
+  'guide.roller-reverse-hyperextension.setup.0':
+    'पैड पर पेट के बल लेटें, कूल्हे किनारे पर हों। स्थिर हैंडल पकड़ें और पिंडलियों के पीछे का भाग रोलर पर रखें।',
+  'guide.roller-reverse-hyperextension.movement.0':
+    'दोनों टाँगें कूल्हों से उठाकर लगभग धड़ की सीध में लाएँ। धीरे नीचे करें।',
+  'guide.roller-reverse-hyperextension.checks.0':
+    'धड़ पैड पर रखें और लीवर को दोनों दिशाओं में नियंत्रित करें।',
+  'guide.roller-reverse-hyperextension.mistakes.0':
+    'झटका न दें और कमर ज़्यादा न मोड़ें।',
   'guide.single-leg-dumbbell-rdl.scope': 'डंबल से एक पैर पर रोमानियन डेडलिफ्ट',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'हर हाथ में एक डंबल लें। एक पैर पर खड़े हों और उसका घुटना थोड़ा मोड़ें।',

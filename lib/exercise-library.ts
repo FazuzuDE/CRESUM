@@ -934,6 +934,15 @@ export const exerciseLibrary = [
     movementPattern: 'core',
   }),
   exercise({
+    id: 'roller-reverse-hyperextension',
+    name: 'Reverse Hyperextension on a Roller Machine',
+    measurement: 'repetitions',
+    primaryMuscles: ['glutes', 'hamstrings'],
+    secondaryMuscles: ['lower-back'],
+    equipment: ['machine'],
+    movementPattern: 'hinge',
+  }),
+  exercise({
     id: 'back-extension',
     name: 'Back Extension',
     primaryMuscles: ['lower-back'],

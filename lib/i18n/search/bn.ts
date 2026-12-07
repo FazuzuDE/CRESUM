@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'roller-reverse-hyperextension': [
+      'রিভার্স হাইপার',
+      'রিভার্স হাইপারএক্সটেনশন',
+      'রোলার রিভার্স হাইপার',
+    ],
     'pendulum-squat-machine': [
       'পেন্ডুলাম স্কোয়াট',
       'পেন্ডুলাম স্কোয়াট মেশিন',

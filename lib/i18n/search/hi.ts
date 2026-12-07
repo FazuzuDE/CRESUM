@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search-only aliases. They never change exercise identities or stored names.
   exercise: {
+    'roller-reverse-hyperextension': [
+      'रिवर्स हाइपर',
+      'रिवर्स हाइपरएक्सटेंशन',
+      'रोलर रिवर्स हाइपर',
+    ],
     'pendulum-squat-machine': [
       'पेंडुलम स्क्वाट',
       'पेंडुलम स्क्वाट मशीन',

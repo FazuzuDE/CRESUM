@@ -27,6 +27,16 @@ export default {
     'Topukları platformda, dizleri ayak parmakları yönünde tutun.',
   'guide.pendulum-squat-machine.mistakes.0':
     'Dipte sekmeyin. Çıkmadan önce emniyeti kapatın.',
+  'guide.roller-reverse-hyperextension.scope':
+    'Silindirli makinede ters hiperekstansiyon',
+  'guide.roller-reverse-hyperextension.setup.0':
+    'Yüzüstü yatıp kalçanızı pedin kenarına getirin. Sabit tutacakları kavrayıp alt bacaklarınızın arkasını silindire dayayın.',
+  'guide.roller-reverse-hyperextension.movement.0':
+    'İki bacağı kalçadan gövde hizasına yakın kaldırın ve yavaşça indirin.',
+  'guide.roller-reverse-hyperextension.checks.0':
+    'Gövdeniz pedde kalsın ve kolu iki yönde de kontrollü hareket ettirin.',
+  'guide.roller-reverse-hyperextension.mistakes.0':
+    'Sallanmayın veya belinizi çukurlaştırmayın.',
   'guide.single-leg-dumbbell-rdl.scope': 'Dambıllarla tek bacak Romen deadlift',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'Her eline bir dambıl al. Bir ayağın üzerinde, destek dizin hafif bükülü dur.',

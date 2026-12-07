@@ -4,6 +4,8 @@ export default {
   'catalog.exercise.lever-belt-squat':
     'Squat avec ceinture à la machine à levier',
   'catalog.exercise.pendulum-squat-machine': 'Squat pendulaire à la machine',
+  'catalog.exercise.roller-reverse-hyperextension':
+    'Extension inversée des hanches à la machine à rouleau',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Soulevé de terre roumain sur une jambe avec haltères',
   'catalog.exercise.bodyweight-glute-bridge': 'Pont fessier au poids du corps',

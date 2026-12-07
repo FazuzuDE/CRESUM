@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'roller-reverse-hyperextension': [
+      'reverzní hyperextenze',
+      'obrácená hyperextenze',
+      'reverse hyper s válcem',
+    ],
     'pendulum-squat-machine': [
       'kyvadlové dřepy',
       'pendulum squat',

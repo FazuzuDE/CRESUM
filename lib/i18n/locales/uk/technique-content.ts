@@ -27,6 +27,16 @@ export default {
     'Тримайте п’яти на платформі, а коліна спрямовуйте за носками.',
   'guide.pendulum-squat-machine.mistakes.0':
     'Не пружиньте внизу. Поверніть фіксатор перед виходом.',
+  'guide.roller-reverse-hyperextension.scope':
+    'Зворотна гіперекстензія в тренажері з валиком',
+  'guide.roller-reverse-hyperextension.setup.0':
+    'Ляжте на живіт, розташувавши таз біля краю подушки. Візьміться за нерухомі ручки й упріться задньою частиною гомілок у валик.',
+  'guide.roller-reverse-hyperextension.movement.0':
+    'Підніміть обидві ноги від кульшових суглобів приблизно до лінії тулуба. Повільно опустіть.',
+  'guide.roller-reverse-hyperextension.checks.0':
+    'Не відривайте тулуб від подушки й контролюйте важіль в обох напрямках.',
+  'guide.roller-reverse-hyperextension.mistakes.0':
+    'Не розгойдуйтеся й не прогинайте поперек.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Румунська тяга на одній нозі з гантелями',
   'guide.single-leg-dumbbell-rdl.setup.0':

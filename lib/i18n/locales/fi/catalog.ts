@@ -3,6 +3,8 @@ export default {
     'Pullover istuen levypainolaitteessa',
   'catalog.exercise.lever-belt-squat': 'Vyökyykky vipulaitteessa',
   'catalog.exercise.pendulum-squat-machine': 'Heilurikyykky laitteessa',
+  'catalog.exercise.roller-reverse-hyperextension':
+    'Käänteinen selänojennus rullalaitteessa',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Yhden jalan romanialainen maastaveto käsipainoilla',
   'catalog.exercise.bodyweight-glute-bridge': 'Lantionnosto omalla painolla',
