@@ -90,6 +90,7 @@ export default {
   'barbell-back-squat': 'barbell-back-squat',
   'barbell-front-squat': 'barbell-front-squat',
   'lever-belt-squat': 'lever-belt-squat',
+  'plate-loaded-v-squat': 'plate-loaded-v-squat',
   'machine-hack-squat': 'machine-hack-squat',
   'leg-press': 'leg-press',
   'smith-machine-squat': 'smith-machine-squat',

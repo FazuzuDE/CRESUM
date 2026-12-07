@@ -22,6 +22,8 @@ export default {
     'Rolamento de joelhos com roda abdominal',
   'catalog.exercise.plate-loaded-incline-chest-press':
     'Supino inclinado na máquina com anilhas',
+  'catalog.exercise.plate-loaded-v-squat':
+    'Agachamento V na máquina com anilhas',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Levantamento terra romeno unilateral com halteres',
   'catalog.exercise.bodyweight-glute-bridge':

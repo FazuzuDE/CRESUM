@@ -18,6 +18,7 @@ export default {
   'catalog.exercise.kneeling-ab-wheel-rollout': 'گھٹنوں کے بل ایب وہیل رول آؤٹ',
   'catalog.exercise.plate-loaded-incline-chest-press':
     'پلیٹوں والی مشین پر انکلائن چیسٹ پریس',
+  'catalog.exercise.plate-loaded-v-squat': 'پلیٹوں والی مشین پر وی اسکواٹ',
   'catalog.exercise.single-leg-dumbbell-rdl': 'ایک ٹانگ پر ڈمبل رومانی ڈیڈ لفٹ',
   'catalog.exercise.bodyweight-glute-bridge': 'جسمانی وزن سے گلوٹ برج',
   'catalog.exercise.bodyweight-squat': 'جسمانی وزن سے اسکواٹ',

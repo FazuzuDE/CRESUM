@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-v-squat': [
+      'v knäböj med viktskivor',
+      'v squat maskin',
+      'v squat hammer',
+    ],
     'plate-loaded-incline-chest-press': [
       'lutande bröstpress med viktskivor',
       'sned bröstpress i skivmaskin',

@@ -115,6 +115,15 @@ export default {
     'Drž zápěstí v ose předloktí a lokty mírně u těla.',
   'guide.plate-loaded-incline-chest-press.mistakes.0':
     'Nezvedej pánev a nenechávej páky spadnout.',
+  'guide.plate-loaded-v-squat.scope': 'Dřep ve V stroji s kotouči',
+  'guide.plate-loaded-v-squat.setup.0':
+    'Postav obě chodidla pevně na nehybnou plošinu a ramena dej pod opěrky.',
+  'guide.plate-loaded-v-squat.movement.0':
+    'Odjisti páku, pokrč kyčle a kolena a potom se vytlač vzhůru oběma chodidly.',
+  'guide.plate-loaded-v-squat.checks.0':
+    'Chodidla nech celá opřená a kolena veď ve směru špiček.',
+  'guide.plate-loaded-v-squat.mistakes.0':
+    'Dole se neodrážej. Než vystoupíš, vrať páku do zarážky.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumunský mrtvý tah na jedné noze s jednoručkami',
   'guide.single-leg-dumbbell-rdl.setup.0':

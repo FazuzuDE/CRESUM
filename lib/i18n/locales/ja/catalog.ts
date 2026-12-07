@@ -19,6 +19,7 @@ export default {
   'catalog.exercise.kneeling-ab-wheel-rollout': '膝つき腹筋ローラー',
   'catalog.exercise.plate-loaded-incline-chest-press':
     'プレート式インクラインチェストプレス',
+  'catalog.exercise.plate-loaded-v-squat': 'プレート式Vスクワット',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'ダンベル・片脚ルーマニアンデッドリフト',
   'catalog.exercise.bodyweight-glute-bridge': '自重グルートブリッジ',

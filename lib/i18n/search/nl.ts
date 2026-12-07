@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-v-squat': [
+      'v squat met schijven',
+      'v squat machine',
+      'v squat met hefboom',
+    ],
     'plate-loaded-incline-chest-press': [
       'schuine chest press met schijven',
       'incline press met schijven',

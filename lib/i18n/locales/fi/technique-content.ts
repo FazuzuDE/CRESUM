@@ -115,6 +115,15 @@ export default {
     'Pidä ranteet kyynärvarsien linjassa ja kyynärpäät hieman sisempänä.',
   'guide.plate-loaded-incline-chest-press.mistakes.0':
     'Älä nosta lantiota istuimelta tai päästä vipuja putoamaan.',
+  'guide.plate-loaded-v-squat.scope': 'V-kyykky levypainolaitteessa',
+  'guide.plate-loaded-v-squat.setup.0':
+    'Aseta molemmat jalat kiinteälle alustalle ja hartiat pehmusteiden alle.',
+  'guide.plate-loaded-v-squat.movement.0':
+    'Vapauta lukitus, laskeudu koukistamalla lonkkia ja polvia ja nouse ponnistamalla molemmilla jaloilla.',
+  'guide.plate-loaded-v-squat.checks.0':
+    'Pidä koko jalkapohja alustalla ja polvet varpaiden suuntaisesti.',
+  'guide.plate-loaded-v-squat.mistakes.0':
+    'Älä pompauta ala-asennossa. Lukitse vipu ennen kuin astut pois.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Yhden jalan romanialainen maastaveto käsipainoilla',
   'guide.single-leg-dumbbell-rdl.setup.0':

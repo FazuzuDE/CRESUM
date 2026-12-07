@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-v-squat': [
+      'v kyykky levypainoilla',
+      'v kyykkylaite',
+      'v squat hammer',
+    ],
     'plate-loaded-incline-chest-press': [
       'vinorintapunnerrus levypainoilla',
       'vinopenkkipunnerrus vipulaitteessa',

@@ -114,6 +114,15 @@ export default {
     'Håll handlederna i linje med underarmarna och armbågarna något inåt.',
   'guide.plate-loaded-incline-chest-press.mistakes.0':
     'Lyft inte höften från sitsen och släpp inte ner hävarmarna.',
+  'guide.plate-loaded-v-squat.scope': 'V-knäböj i viktskivebelastad maskin',
+  'guide.plate-loaded-v-squat.setup.0':
+    'Placera båda fötterna stadigt på den fasta plattformen och axlarna under dynorna.',
+  'guide.plate-loaded-v-squat.movement.0':
+    'Frigör spärren, böj höfter och knän för att sjunka ned och tryck upp med båda fötterna.',
+  'guide.plate-loaded-v-squat.checks.0':
+    'Håll fötterna platt och låt knäna följa tårnas riktning.',
+  'guide.plate-loaded-v-squat.mistakes.0':
+    'Studsa inte i botten. Lås hävarmen innan du kliver ur maskinen.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumänska marklyft på ett ben med hantlar',
   'guide.single-leg-dumbbell-rdl.setup.0':

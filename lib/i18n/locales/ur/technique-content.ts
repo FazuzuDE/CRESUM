@@ -114,6 +114,15 @@ export default {
     'کلائیوں کو بازوؤں کے نچلے حصے کی سیدھ میں اور کہنیوں کو قدرے اندر رکھیں۔',
   'guide.plate-loaded-incline-chest-press.mistakes.0':
     'کولہوں کو نشست سے نہ اٹھائیں اور لیور نہ گرنے دیں۔',
+  'guide.plate-loaded-v-squat.scope': 'پلیٹوں والی مشین پر وی اسکواٹ',
+  'guide.plate-loaded-v-squat.setup.0':
+    'دونوں پاؤں مقررہ پلیٹ فارم پر رکھیں اور کندھے پیڈز کے نیچے رکھیں۔',
+  'guide.plate-loaded-v-squat.movement.0':
+    'لیور کا لاک کھولیں، کولہے اور گھٹنے موڑ کر نیچے جائیں، پھر دونوں پاؤں سے دھکا دے کر کھڑے ہوں۔',
+  'guide.plate-loaded-v-squat.checks.0':
+    'تلوے پلیٹ فارم پر رکھیں اور گھٹنوں کو پیروں کی انگلیوں کی سمت چلائیں۔',
+  'guide.plate-loaded-v-squat.mistakes.0':
+    'نیچے اچھال نہ لیں۔ باہر نکلنے سے پہلے لیور دوبارہ لاک کریں۔',
   'guide.single-leg-dumbbell-rdl.scope': 'ایک ٹانگ پر ڈمبل رومانی ڈیڈ لفٹ',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'ہر ہاتھ میں ایک ڈمبل لیں۔ ایک پاؤں پر کھڑے ہوں اور سہارا دینے والا گھٹنا ذرا موڑیں۔',

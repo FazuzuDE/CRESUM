@@ -115,6 +115,15 @@ export default {
     'Jaga pergelangan segaris dengan lengan bawah dan siku agak ke dalam.',
   'guide.plate-loaded-incline-chest-press.mistakes.0':
     'Jangan angkat pinggul dari kursi atau menjatuhkan tuas.',
+  'guide.plate-loaded-v-squat.scope': 'V Squat dengan Mesin Beban Piringan',
+  'guide.plate-loaded-v-squat.setup.0':
+    'Pijakkan kedua kaki di platform tetap dan tempatkan bahu di bawah bantalan.',
+  'guide.plate-loaded-v-squat.movement.0':
+    'Buka pengunci tuas, tekuk pinggul dan lutut untuk turun, lalu dorong dengan kedua kaki untuk berdiri.',
+  'guide.plate-loaded-v-squat.checks.0':
+    'Jaga telapak kaki tetap rata dan arah lutut mengikuti jari kaki.',
+  'guide.plate-loaded-v-squat.mistakes.0':
+    'Jangan memantul di bawah. Kunci lagi tuas sebelum keluar.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Deadlift Rumania satu kaki dengan dumbel',
   'guide.single-leg-dumbbell-rdl.setup.0':

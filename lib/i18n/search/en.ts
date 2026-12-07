@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'plate-loaded-v-squat': [
+      'v squat',
+      'plate loaded v squat',
+      'v squat machine',
+      'v squat hammer strength',
+      'lever v squat',
+    ],
     'plate-loaded-incline-chest-press': [
       'plate loaded incline press',
       'iso lateral incline chest press',

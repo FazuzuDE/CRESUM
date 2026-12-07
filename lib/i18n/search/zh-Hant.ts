@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-v-squat': ['v型深蹲機', '槓片v蹲', '悍馬v深蹲'],
     'plate-loaded-incline-chest-press': [
       '掛片上斜推胸',
       '槓片式上斜胸推',

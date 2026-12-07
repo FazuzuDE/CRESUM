@@ -115,6 +115,16 @@ export default {
     'Houd je polsen in lijn met de onderarmen en de ellebogen iets naar binnen.',
   'guide.plate-loaded-incline-chest-press.mistakes.0':
     'Til je heupen niet op en laat de hefbomen niet vallen.',
+  'guide.plate-loaded-v-squat.scope':
+    'V-squat op een toestel met gewichtsschijven',
+  'guide.plate-loaded-v-squat.setup.0':
+    'Zet beide voeten stevig op het vaste platform en plaats de schouders onder de kussens.',
+  'guide.plate-loaded-v-squat.movement.0':
+    'Ontgrendel de hefboom, buig heupen en knieën en druk via beide voeten weer omhoog.',
+  'guide.plate-loaded-v-squat.checks.0':
+    'Houd je voeten plat en laat de knieën de tenen volgen.',
+  'guide.plate-loaded-v-squat.mistakes.0':
+    'Veer onderin niet op. Vergrendel de hefboom voordat je uitstapt.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Eenbenige Roemeense deadlift met dumbbells',
   'guide.single-leg-dumbbell-rdl.setup.0':

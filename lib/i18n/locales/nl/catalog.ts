@@ -21,6 +21,8 @@ export default {
     'Uitrollen met een buikspierwiel op de knieën',
   'catalog.exercise.plate-loaded-incline-chest-press':
     'Schuine borstdruk met schijven op een toestel',
+  'catalog.exercise.plate-loaded-v-squat':
+    'V-squat op een toestel met gewichtsschijven',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Eenbenige Roemeense deadlift met dumbbells',
   'catalog.exercise.bodyweight-glute-bridge':

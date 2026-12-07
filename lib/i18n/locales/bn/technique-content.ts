@@ -112,6 +112,15 @@ export default {
     'কবজি বাহুর নিচের অংশের সঙ্গে সোজা রাখুন এবং কনুই সামান্য ভেতরে রাখুন।',
   'guide.plate-loaded-incline-chest-press.mistakes.0':
     'আসন থেকে নিতম্ব তুলবেন না বা লিভার ছেড়ে দেবেন না।',
+  'guide.plate-loaded-v-squat.scope': 'প্লেট লাগানো মেশিনে ভি স্কোয়াট',
+  'guide.plate-loaded-v-squat.setup.0':
+    'দুই পা স্থির প্ল্যাটফর্মে রাখুন এবং কাঁধ প্যাডের নিচে নিন।',
+  'guide.plate-loaded-v-squat.movement.0':
+    'লিভারের লক খুলুন, নিতম্ব ও হাঁটু ভাঁজ করে নামুন, তারপর দুই পায়ে চাপ দিয়ে উঠুন।',
+  'guide.plate-loaded-v-squat.checks.0':
+    'পায়ের পাতা সমানভাবে ঠেকিয়ে হাঁটু আঙুলের দিকে রাখুন।',
+  'guide.plate-loaded-v-squat.mistakes.0':
+    'নিচ থেকে ঝটকা দিয়ে উঠবেন না। নামার আগে লিভার লক করুন।',
   'guide.single-leg-dumbbell-rdl.scope':
     'ডাম্বেল দিয়ে এক পায়ে রোমানিয়ান ডেডলিফট',
   'guide.single-leg-dumbbell-rdl.setup.0':

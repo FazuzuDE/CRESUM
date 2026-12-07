@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'plate-loaded-v-squat': [
+      'v присід',
+      'присідання в v тренажері',
+      'ві присід',
+      'v squat хамер',
+    ],
     'plate-loaded-incline-chest-press': [
       'похилий жим у важільному тренажері',
       'жим під кутом у хамері',

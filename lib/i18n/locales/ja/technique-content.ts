@@ -114,6 +114,15 @@ export default {
     '手首と前腕をそろえ、肘を少し内側に保ちます。',
   'guide.plate-loaded-incline-chest-press.mistakes.0':
     'お尻を浮かせたりレバーを落としたりしないでください。',
+  'guide.plate-loaded-v-squat.scope': 'プレート式Vスクワット',
+  'guide.plate-loaded-v-squat.setup.0':
+    '固定された足台に両足を置き、肩をパッドの下に入れます。',
+  'guide.plate-loaded-v-squat.movement.0':
+    'レバーのロックを外し、股関節と膝を曲げて下がり、両足で押して立ち上がります。',
+  'guide.plate-loaded-v-squat.checks.0':
+    '足裏全体を足台につけ、膝をつま先と同じ方向に動かします。',
+  'guide.plate-loaded-v-squat.mistakes.0':
+    '一番下で反動を使わず、降りる前にレバーを固定します。',
   'guide.single-leg-dumbbell-rdl.scope':
     'ダンベル・片脚ルーマニアンデッドリフト',
   'guide.single-leg-dumbbell-rdl.setup.0':

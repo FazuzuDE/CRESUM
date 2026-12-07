@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'plate-loaded-v-squat': [
+      'سكوات في بالأقراص',
+      'جهاز سكوات حرف في',
+      'في سكوات هامر',
+    ],
     'plate-loaded-incline-chest-press': [
       'جهاز ضغط صدر مائل بأقراص',
       'بنش مائل جهاز أوزان أقراص',

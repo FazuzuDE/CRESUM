@@ -111,6 +111,15 @@ export default {
     'कलाइयों को अग्रबाहु की सीध में और कोहनियों को थोड़ा भीतर रखें।',
   'guide.plate-loaded-incline-chest-press.mistakes.0':
     'कूल्हे सीट से न उठाएँ और लीवर को गिरने न दें।',
+  'guide.plate-loaded-v-squat.scope': 'प्लेट वाली मशीन पर वी स्क्वाट',
+  'guide.plate-loaded-v-squat.setup.0':
+    'दोनों पैर स्थिर प्लेटफॉर्म पर रखें और कंधे पैड के नीचे रखें।',
+  'guide.plate-loaded-v-squat.movement.0':
+    'लीवर का लॉक खोलें, कूल्हों और घुटनों को मोड़कर नीचे जाएँ और दोनों पैरों से धक्का देकर उठें।',
+  'guide.plate-loaded-v-squat.checks.0':
+    'पैरों के तलवे प्लेटफॉर्म पर रखें और घुटनों को पंजों की दिशा में ले जाएँ।',
+  'guide.plate-loaded-v-squat.mistakes.0':
+    'नीचे से उछलें नहीं। बाहर निकलने से पहले लीवर लॉक करें।',
   'guide.single-leg-dumbbell-rdl.scope': 'डंबल से एक पैर पर रोमानियन डेडलिफ्ट',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'हर हाथ में एक डंबल लें। एक पैर पर खड़े हों और उसका घुटना थोड़ा मोड़ें।',

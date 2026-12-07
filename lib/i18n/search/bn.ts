@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'plate-loaded-v-squat': [
+      'প্লেট লোডেড ভি স্কোয়াট',
+      'ভি স্কোয়াট মেশিন',
+      'হ্যামার ভি স্কোয়াট',
+    ],
     'plate-loaded-incline-chest-press': [
       'প্লেট লোডেড ইনক্লাইন প্রেস',
       'প্লেট মেশিনে ঢালু চেস্ট প্রেস',

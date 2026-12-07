@@ -20,6 +20,7 @@ export default {
     'Diz Üstünde Karın Tekerleğiyle İleri Yuvarlanma',
   'catalog.exercise.plate-loaded-incline-chest-press':
     'Plaka Yüklemeli Makinede Eğimli Göğüs Presi',
+  'catalog.exercise.plate-loaded-v-squat': 'Plaka Yüklemeli Makinede V Squat',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Dambıllarla tek bacak Romen deadlift',
   'catalog.exercise.bodyweight-glute-bridge': 'Vücut ağırlığıyla kalça köprüsü',

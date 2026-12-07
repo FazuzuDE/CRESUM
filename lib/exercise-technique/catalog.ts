@@ -1759,6 +1759,21 @@ export const techniqueCatalog = {
     mistakes: ['Do not lift your hips or let the levers drop.'],
     sources: ['hammer-strength-il-incline-press'],
   },
+  'plate-loaded-v-squat': {
+    revision: 1,
+    scope: 'Plate-Loaded V-Squat',
+    setup: [
+      'Set both feet firmly on the fixed platform and place your shoulders under the pads.',
+    ],
+    movement: [
+      'Unlock the lever, bend your hips and knees to descend, then push through both feet to rise.',
+    ],
+    checks: ['Keep your feet flat and let your knees follow your toes.'],
+    mistakes: [
+      'Do not bounce at the bottom. Re-engage the catches before stepping out.',
+    ],
+    sources: ['hammer-strength-v-squat'],
+  },
   'single-leg-dumbbell-rdl': {
     revision: 1,
     scope: 'Single-Leg Dumbbell Romanian Deadlift',

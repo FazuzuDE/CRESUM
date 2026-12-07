@@ -60,6 +60,7 @@ describe('canonical exercise metadata', () => {
               'plate-loaded-kneeling-leg-curl',
               'kneeling-ab-wheel-rollout',
               'plate-loaded-incline-chest-press',
+              'plate-loaded-v-squat',
               'single-leg-dumbbell-rdl',
               'lying-dumbbell-triceps-extension',
               'bodyweight-floor-reverse-crunch',

@@ -113,6 +113,15 @@ export default {
     'Hold håndleddene på linje med underarmene og albuerne let indad.',
   'guide.plate-loaded-incline-chest-press.mistakes.0':
     'Hold hofterne på sædet, og lad ikke armene på maskinen falde.',
+  'guide.plate-loaded-v-squat.scope': 'V-squat i skivebelastet maskine',
+  'guide.plate-loaded-v-squat.setup.0':
+    'Stil begge fødder sikkert på den faste platform og skuldrene under puderne.',
+  'guide.plate-loaded-v-squat.movement.0':
+    'Frigør låsen, bøj hofter og knæ for at sænke dig, og pres op gennem begge fødder.',
+  'guide.plate-loaded-v-squat.checks.0':
+    'Hold fødderne fladt, og lad knæene følge tæernes retning.',
+  'guide.plate-loaded-v-squat.mistakes.0':
+    'Undgå at hoppe i bunden. Lås armen, før du træder ud.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumænsk dødløft på ét ben med håndvægte',
   'guide.single-leg-dumbbell-rdl.setup.0':

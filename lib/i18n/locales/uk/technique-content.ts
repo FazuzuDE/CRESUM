@@ -117,6 +117,15 @@ export default {
     'Тримайте зап’ястки на одній лінії з передпліччями, а лікті трохи наблизьте до тулуба.',
   'guide.plate-loaded-incline-chest-press.mistakes.0':
     'Не відривайте таз від сидіння й не кидайте важелі.',
+  'guide.plate-loaded-v-squat.scope': 'Присідання у важільному V-тренажері',
+  'guide.plate-loaded-v-squat.setup.0':
+    'Поставте обидві стопи на нерухому платформу й підведіть плечі під подушки.',
+  'guide.plate-loaded-v-squat.movement.0':
+    'Зніміть важіль із фіксатора, зігніть коліна й кульшові суглоби, потім підніміться, штовхаючи обома стопами.',
+  'guide.plate-loaded-v-squat.checks.0':
+    'Тримайте стопи повністю на платформі, а коліна ведіть у напрямку носків.',
+  'guide.plate-loaded-v-squat.mistakes.0':
+    'Не пружиньте внизу. Перед виходом зафіксуйте важіль.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Румунська тяга на одній нозі з гантелями',
   'guide.single-leg-dumbbell-rdl.setup.0':
