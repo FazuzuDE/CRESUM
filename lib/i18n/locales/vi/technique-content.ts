@@ -18,6 +18,15 @@ export default {
     'Giữ gót chân trên bục và đầu gối cùng hướng với các ngón chân.',
   'guide.lever-belt-squat.mistakes.0':
     'Không kéo người lên bằng tay vịn. Gài lại chốt trước khi tháo đai.',
+  'guide.pendulum-squat-machine.scope': 'Squat con lắc trên máy',
+  'guide.pendulum-squat-machine.setup.0':
+    'Đặt hai chân lên bục, tựa lưng và vai vào đệm. Mở chốt theo hướng dẫn của máy.',
+  'guide.pendulum-squat-machine.movement.0':
+    'Gập hông và gối để hạ người theo cung tròn. Dùng cả hai chân đẩy lên có kiểm soát.',
+  'guide.pendulum-squat-machine.checks.0':
+    'Giữ gót trên bục và đầu gối cùng hướng với ngón chân.',
+  'guide.pendulum-squat-machine.mistakes.0':
+    'Không nhún bật ở đáy. Gài lại chốt trước khi bước ra.',
   'guide.single-leg-dumbbell-rdl.scope': 'Deadlift Romania một chân với tạ đơn',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'Cầm một quả tạ mỗi tay. Đứng trên một chân, hơi gập gối chân trụ.',

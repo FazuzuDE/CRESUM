@@ -19,6 +19,15 @@ export default {
     'Mantenha os calcanhares apoiados e os joelhos na direção dos dedos dos pés.',
   'guide.lever-belt-squat.mistakes.0':
     'Não se puxe pelas alças. Acione a trava antes de soltar o cinto.',
+  'guide.pendulum-squat-machine.scope': 'Agachamento pendular na máquina',
+  'guide.pendulum-squat-machine.setup.0':
+    'Posicione os dois pés na plataforma e apoie costas e ombros nas almofadas. Destrave conforme as instruções.',
+  'guide.pendulum-squat-machine.movement.0':
+    'Flexione quadril e joelhos para descer em arco. Empurre com os dois pés para subir com controle.',
+  'guide.pendulum-squat-machine.checks.0':
+    'Mantenha os calcanhares apoiados e os joelhos na direção dos dedos dos pés.',
+  'guide.pendulum-squat-machine.mistakes.0':
+    'Não quique no fundo. Acione a trava antes de sair.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Levantamento terra romeno unilateral com halteres',
   'guide.single-leg-dumbbell-rdl.setup.0':

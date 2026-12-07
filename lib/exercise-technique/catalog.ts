@@ -1605,6 +1605,21 @@ export const techniqueCatalog = {
     ],
     sources: ['hammer-strength-plate-loaded-belt-squat'],
   },
+  'pendulum-squat-machine': {
+    revision: 1,
+    scope: 'Pendulum Squat Machine',
+    setup: [
+      'Plant both feet on the platform and set your back and shoulders firmly against the pads. Release the catch as indicated on the machine.',
+    ],
+    movement: [
+      'Bend your hips and knees to descend along the arc. Push through both feet to rise with control.',
+    ],
+    checks: ['Keep your heels down and knees in line with your toes.'],
+    mistakes: [
+      'Do not bounce out of the bottom. Secure the catch before stepping out.',
+    ],
+    sources: ['panatta-freeweight-pendulum-squat'],
+  },
   'single-leg-dumbbell-rdl': {
     revision: 1,
     scope: 'Single-Leg Dumbbell Romanian Deadlift',

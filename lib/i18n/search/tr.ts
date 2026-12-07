@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'pendulum-squat-machine': [
+      'sarkaç squat',
+      'pendulum squat',
+      'pendulum çömelme',
+    ],
     'lever-belt-squat': ['kemerli squat', 'belt squat', 'plakalı kemer squat'],
     'seated-plate-loaded-pullover': [
       'oturarak makine pullover',

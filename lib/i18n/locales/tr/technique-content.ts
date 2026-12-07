@@ -18,6 +18,15 @@ export default {
     'Topukları platformda, dizleri ayak parmakları yönünde tutun.',
   'guide.lever-belt-squat.mistakes.0':
     'Tutacaklardan kendinizi çekmeyin. Kemeri çıkarmadan emniyeti kapatın.',
+  'guide.pendulum-squat-machine.scope': 'Makinede sarkaç squat',
+  'guide.pendulum-squat-machine.setup.0':
+    'İki ayağınızı platforma koyup sırt ve omuzlarınızı pedlere dayayın. Emniyeti talimata göre açın.',
+  'guide.pendulum-squat-machine.movement.0':
+    'Kalça ve dizleri bükerek yay çizerek inin. İki ayağınızla itip kontrollü kalkın.',
+  'guide.pendulum-squat-machine.checks.0':
+    'Topukları platformda, dizleri ayak parmakları yönünde tutun.',
+  'guide.pendulum-squat-machine.mistakes.0':
+    'Dipte sekmeyin. Çıkmadan önce emniyeti kapatın.',
   'guide.single-leg-dumbbell-rdl.scope': 'Dambıllarla tek bacak Romen deadlift',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'Her eline bir dambıl al. Bir ayağın üzerinde, destek dizin hafif bükülü dur.',

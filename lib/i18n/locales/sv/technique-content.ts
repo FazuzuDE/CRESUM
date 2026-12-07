@@ -18,6 +18,15 @@ export default {
     'Håll hälarna nere och låt knäna följa tårnas riktning.',
   'guide.lever-belt-squat.mistakes.0':
     'Dra dig inte upp i handtagen. Lås spärren innan du lossar bältet.',
+  'guide.pendulum-squat-machine.scope': 'Pendelknäböj i maskin',
+  'guide.pendulum-squat-machine.setup.0':
+    'Ställ båda fötterna på plattan och håll rygg och axlar mot dynorna. Lossa spärren enligt instruktionen.',
+  'guide.pendulum-squat-machine.movement.0':
+    'Böj höfter och knän och sänk dig längs bågen. Pressa genom båda fötterna för att resa dig kontrollerat.',
+  'guide.pendulum-squat-machine.checks.0':
+    'Håll hälarna nere och låt knäna följa tårnas riktning.',
+  'guide.pendulum-squat-machine.mistakes.0':
+    'Studsa inte i bottenläget. Lås spärren innan du kliver ur.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumänska marklyft på ett ben med hantlar',
   'guide.single-leg-dumbbell-rdl.setup.0':

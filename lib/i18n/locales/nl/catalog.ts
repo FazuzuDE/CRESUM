@@ -2,6 +2,7 @@ export default {
   'catalog.exercise.seated-plate-loaded-pullover':
     'Zittende pullover op een schijfbeladen machine',
   'catalog.exercise.lever-belt-squat': 'Riemkniebuiging op een hefboommachine',
+  'catalog.exercise.pendulum-squat-machine': 'Pendelkniebuiging op een machine',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Eenbenige Roemeense deadlift met dumbbells',
   'catalog.exercise.bodyweight-glute-bridge':

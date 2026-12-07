@@ -18,6 +18,15 @@ export default {
     'Jaga tumit tetap menapak dan lutut searah jari kaki.',
   'guide.lever-belt-squat.mistakes.0':
     'Jangan menarik tubuh dengan pegangan. Pasang kembali pengunci sebelum melepas sabuk.',
+  'guide.pendulum-squat-machine.scope': 'Squat Pendulum di Mesin',
+  'guide.pendulum-squat-machine.setup.0':
+    'Letakkan kedua kaki di platform serta punggung dan bahu pada bantalan. Buka pengunci sesuai petunjuk.',
+  'guide.pendulum-squat-machine.movement.0':
+    'Tekuk pinggul dan lutut untuk turun mengikuti lintasan lengkung. Dorong dengan kedua kaki untuk naik dengan terkendali.',
+  'guide.pendulum-squat-machine.checks.0':
+    'Jaga tumit menapak dan arah lutut sejalan dengan jari kaki.',
+  'guide.pendulum-squat-machine.mistakes.0':
+    'Jangan memantul di bawah. Pasang pengunci sebelum keluar.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Deadlift Rumania satu kaki dengan dumbel',
   'guide.single-leg-dumbbell-rdl.setup.0':

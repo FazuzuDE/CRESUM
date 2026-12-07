@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'pendulum-squat-machine': [
+      'పెండులం స్క్వాట్',
+      'పెండులం స్క్వాట్ మెషిన్',
+      'పెండులం యంత్ర స్క్వాట్',
+    ],
     'lever-belt-squat': ['బెల్ట్ స్క్వాట్', 'లీవర్ బెల్ట్ స్క్వాట్', 'బెల్ట్ స్క్వాట్ మెషిన్'],
     'seated-plate-loaded-pullover': [
       'కూర్చుని మెషిన్ పుల్‌ఓవర్',

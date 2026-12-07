@@ -244,6 +244,7 @@ describe('exercise asset specifications', () => {
             'barbell-sumo-deadlift',
             'seated-plate-loaded-pullover',
             'lever-belt-squat',
+            'pendulum-squat-machine',
             'single-leg-dumbbell-rdl',
             'lying-dumbbell-triceps-extension',
             'bodyweight-floor-reverse-crunch',

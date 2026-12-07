@@ -18,6 +18,15 @@ export default {
     'أبقِ الكعبين على المنصة والركبتين في اتجاه أصابع القدم.',
   'guide.lever-belt-squat.mistakes.0':
     'لا تسحب جسمك بالمقابض. أعد القفل قبل فصل الحزام.',
+  'guide.pendulum-squat-machine.scope': 'قرفصاء البندول على الجهاز',
+  'guide.pendulum-squat-machine.setup.0':
+    'ضع القدمين على المنصة وأسند الظهر والكتفين إلى الوسائد. حرّر القفل حسب تعليمات الجهاز.',
+  'guide.pendulum-squat-machine.movement.0':
+    'اثنِ الوركين والركبتين للنزول في مسار قوسي. ادفع بكلتا القدمين للصعود بتحكم.',
+  'guide.pendulum-squat-machine.checks.0':
+    'أبقِ الكعبين على المنصة والركبتين في اتجاه أصابع القدم.',
+  'guide.pendulum-squat-machine.mistakes.0':
+    'لا ترتد في الأسفل. أعد القفل قبل النزول من الجهاز.',
   'guide.single-leg-dumbbell-rdl.scope':
     'الرفعة الميتة الرومانية بساق واحدة بالدمبل',
   'guide.single-leg-dumbbell-rdl.setup.0':

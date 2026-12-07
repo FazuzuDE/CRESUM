@@ -18,6 +18,15 @@ export default {
     'Hold hælene nede og knæene i tæernes retning.',
   'guide.lever-belt-squat.mistakes.0':
     'Træk dig ikke op i håndtagene. Lås maskinen, før du tager bæltet af.',
+  'guide.pendulum-squat-machine.scope': 'Pendelknæbøjning i maskine',
+  'guide.pendulum-squat-machine.setup.0':
+    'Stå med begge fødder på platformen og ryg og skuldre mod puderne. Løsn spærren som anvist.',
+  'guide.pendulum-squat-machine.movement.0':
+    'Bøj hofter og knæ og sænk kroppen i en bue. Pres gennem begge fødder for at rejse dig kontrolleret.',
+  'guide.pendulum-squat-machine.checks.0':
+    'Hold hælene nede og knæene i tæernes retning.',
+  'guide.pendulum-squat-machine.mistakes.0':
+    'Undgå at fjedre i bunden. Lås spærren, før du træder ud.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumænsk dødløft på ét ben med håndvægte',
   'guide.single-leg-dumbbell-rdl.setup.0':

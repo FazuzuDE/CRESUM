@@ -2,6 +2,7 @@ export default {
   'catalog.exercise.seated-plate-loaded-pullover':
     'พูลโอเวอร์ท่านั่งด้วยเครื่องแบบใส่แผ่นน้ำหนัก',
   'catalog.exercise.lever-belt-squat': 'เบลต์สควอตด้วยเครื่องคาน',
+  'catalog.exercise.pendulum-squat-machine': 'สควอตด้วยเครื่องเพนดูลัม',
   'catalog.exercise.single-leg-dumbbell-rdl': 'โรมาเนียนเดดลิฟต์ขาเดียวด้วยดัมเบล',
   'catalog.exercise.bodyweight-glute-bridge': 'กลูตบริดจ์ด้วยน้ำหนักตัว',
   'catalog.exercise.bodyweight-squat': 'สควอตด้วยน้ำหนักตัว',

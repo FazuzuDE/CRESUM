@@ -48,6 +48,7 @@ export default {
   'one-arm-dumbbell-row': 'one-arm-dumbbell-row',
   'chest-supported-dumbbell-row': 'chest-supported-dumbbell-row',
   'seated-plate-loaded-pullover': 'seated-plate-loaded-pullover',
+  'pendulum-squat-machine': 'pendulum-squat-machine',
   'lat-pulldown': 'lat-pulldown',
   'lat-pulldown-wide-pronated-bar': 'lat-pulldown-wide-pronated-bar',
   'lat-pulldown-close-neutral-v-handle': 'lat-pulldown-close-neutral-v-handle',

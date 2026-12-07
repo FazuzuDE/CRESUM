@@ -2,6 +2,7 @@ export default {
   'catalog.exercise.seated-plate-loaded-pullover':
     'وزنی پلیٹوں والی مشین پر بیٹھ کر پل اوور',
   'catalog.exercise.lever-belt-squat': 'لیور مشین پر ہپ بیلٹ کے ساتھ اسکواٹ',
+  'catalog.exercise.pendulum-squat-machine': 'پینڈولم مشین پر اسکواٹ',
   'catalog.exercise.single-leg-dumbbell-rdl': 'ایک ٹانگ پر ڈمبل رومانی ڈیڈ لفٹ',
   'catalog.exercise.bodyweight-glute-bridge': 'جسمانی وزن سے گلوٹ برج',
   'catalog.exercise.bodyweight-squat': 'جسمانی وزن سے اسکواٹ',

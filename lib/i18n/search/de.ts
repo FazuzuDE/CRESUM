@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'pendulum-squat-machine': [
+      'Pendelkniebeugen',
+      'Pendel-Kniebeuge',
+      'Pendulum Squat',
+    ],
     'lever-belt-squat': [
       'Belt Squat',
       'Kniebeugen mit Hüftgurt',

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'pendulum-squat-machine': [
+      'পেন্ডুলাম স্কোয়াট',
+      'পেন্ডুলাম স্কোয়াট মেশিন',
+      'পেন্ডুলাম মেশিন স্কোয়াট',
+    ],
     'lever-belt-squat': [
       'বেল্ট স্কোয়াট',
       'লিভার বেল্ট স্কোয়াট',

@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'pendulum-squat-machine': [
+      'پینڈولم اسکواٹ',
+      'پینڈولم اسکواٹ مشین',
+      'پینڈولم مشین اسکواٹ',
+    ],
     'lever-belt-squat': [
       'بیلٹ اسکواٹ',
       'لیور بیلٹ اسکواٹ',

@@ -1108,3 +1108,22 @@ it('finds lever belt squat in all locales without redirecting barbell or bodywei
   expect(ids('bodyweight squat', 'en')[0]).toBe('bodyweight-squat');
   expect(ids('barbell back squat', 'en')[0]).toBe('barbell-back-squat');
 });
+
+it('finds pendulum squat in all locales without redirecting nearby machine squat variants', () => {
+  const id = 'pendulum-squat-machine';
+  for (const locale of Object.keys(localeRegistry) as AppLocale[]) {
+    const title = catalogs[locale]['catalog.exercise.pendulum-squat-machine'];
+    expect(title).toBeTruthy();
+    for (const query of [title, ...searchAliases[locale].exercise[id]]) {
+      expect({ query, locale, id: ids(query, locale)[0] }).toEqual({
+        query,
+        locale,
+        id,
+      });
+    }
+  }
+  expect(ids('hack squat', 'en')[0]).toBe('machine-hack-squat');
+  if (ids('belt squat', 'en').length) {
+    expect(ids('belt squat', 'en')[0]).toBe('lever-belt-squat');
+  }
+});

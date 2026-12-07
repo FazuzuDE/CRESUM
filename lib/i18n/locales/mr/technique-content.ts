@@ -17,6 +17,15 @@ export default {
     'टाचा प्लॅटफॉर्मवर ठेवा आणि गुडघे पायांच्या बोटांच्या दिशेने ठेवा.',
   'guide.lever-belt-squat.mistakes.0':
     'हँडल ओढून वर येऊ नका. बेल्ट सोडण्यापूर्वी लॉक लावा.',
+  'guide.pendulum-squat-machine.scope': 'पेंडुलम मशीनवर स्क्वॅट',
+  'guide.pendulum-squat-machine.setup.0':
+    'दोन्ही पाय प्लॅटफॉर्मवर ठेवा आणि पाठ व खांदे पॅडला टेकवा. सूचनेप्रमाणे लॉक सोडा.',
+  'guide.pendulum-squat-machine.movement.0':
+    'नितंब व गुडघे वाकवून कमानीच्या मार्गाने खाली या. दोन्ही पायांनी दाब देऊन नियंत्रितपणे उठा.',
+  'guide.pendulum-squat-machine.checks.0':
+    'टाचा प्लॅटफॉर्मवर आणि गुडघे पायांच्या बोटांच्या दिशेने ठेवा.',
+  'guide.pendulum-squat-machine.mistakes.0':
+    'खालून उसळी घेऊ नका. बाहेर पडण्याआधी लॉक लावा.',
   'guide.single-leg-dumbbell-rdl.scope': 'डंबेलसह एका पायावर रोमानियन डेडलिफ्ट',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'प्रत्येक हातात एक डंबेल धरा. एका पायावर उभे राहा आणि त्या पायाचा गुडघा थोडा वाकवा.',

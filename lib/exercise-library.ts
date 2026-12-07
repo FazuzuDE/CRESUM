@@ -266,6 +266,15 @@ export const exerciseLibrary = [
     movementPattern: 'isolation',
   }),
   exercise({
+    id: 'pendulum-squat-machine',
+    name: 'Pendulum Squat Machine',
+    measurement: 'repetitions',
+    primaryMuscles: ['quadriceps', 'glutes'],
+    secondaryMuscles: ['hamstrings'],
+    equipment: ['machine'],
+    movementPattern: 'squat',
+  }),
+  exercise({
     id: 'lat-pulldown',
     name: 'Lat Pulldown',
     primaryMuscles: ['lats'],

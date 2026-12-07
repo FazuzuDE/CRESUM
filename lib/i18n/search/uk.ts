@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'pendulum-squat-machine': [
+      'маятниковий присід',
+      'присідання в маятнику',
+      'маятникові присіди',
+    ],
     'lever-belt-squat': [
       'присід з поясом',
       'присідання з поясом',

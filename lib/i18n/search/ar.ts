@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'pendulum-squat-machine': [
+      'سكوات البندول',
+      'قرفصاء بندولية',
+      'سكوات بندول',
+    ],
     'lever-belt-squat': [
       'سكوات بالحزام',
       'بيلت سكوات',

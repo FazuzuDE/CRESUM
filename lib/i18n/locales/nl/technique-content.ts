@@ -18,6 +18,15 @@ export default {
     'Houd je hielen op het platform en je knieën in de richting van je tenen.',
   'guide.lever-belt-squat.mistakes.0':
     'Trek je niet op aan de handgrepen. Vergrendel de machine voordat je de riem losmaakt.',
+  'guide.pendulum-squat-machine.scope': 'Pendelkniebuiging op een machine',
+  'guide.pendulum-squat-machine.setup.0':
+    'Zet beide voeten op het platform en druk je rug en schouders tegen de kussens. Ontgrendel volgens de instructies.',
+  'guide.pendulum-squat-machine.movement.0':
+    'Buig heupen en knieën en zak in een boog. Duw met beide voeten om beheerst omhoog te komen.',
+  'guide.pendulum-squat-machine.checks.0':
+    'Houd je hielen op het platform en je knieën in de richting van je tenen.',
+  'guide.pendulum-squat-machine.mistakes.0':
+    'Veer onderaan niet terug. Vergrendel het toestel voordat je uitstapt.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Eenbenige Roemeense deadlift met dumbbells',
   'guide.single-leg-dumbbell-rdl.setup.0':
