@@ -1,4 +1,10 @@
 export const techniqueSources = {
+  'panatta-freeweight-pullover': {
+    publisher: 'Panatta',
+    title: 'FreeWeight One Pullover Machine',
+    url: 'https://www.panattasport.com/en/freeweight-one/pullover-machine/',
+    checkedOn: '2026-12-07',
+  },
   'ace-bodyweight-squat': {
     publisher: 'American Council on Exercise',
     title: 'Bodyweight Squat',

@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.seated-plate-loaded-pullover':
+    'Sittende pullover i skivebelastet maskin',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Ettbeins rumensk markløft med manualer',
   'catalog.exercise.bodyweight-glute-bridge': 'Seteløft med kroppsvekt',

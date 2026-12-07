@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'seated-plate-loaded-pullover': [
+      'pullover ngồi máy',
+      'pullover máy tạ đĩa',
+      'kéo tay qua đầu máy đòn bẩy',
+    ],
     'single-leg-dumbbell-rdl': [
       'RDL một chân với tạ đơn',
       'Romanian deadlift một chân tạ tay',

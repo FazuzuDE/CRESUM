@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'seated-plate-loaded-pullover': [
+      '坐姿器械上拉',
+      '挂片式器械下拉',
+      '坐姿杠杆器械上拉',
+    ],
     'single-leg-dumbbell-rdl': ['单腿哑铃罗马尼亚硬拉', '哑铃单脚RDL'],
     'seated-dumbbell-arnold-press': [
       '阿诺德推举',

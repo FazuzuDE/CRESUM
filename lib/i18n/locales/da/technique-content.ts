@@ -1,4 +1,14 @@
 export default {
+  'guide.seated-plate-loaded-pullover.scope':
+    'Siddende pullover i skivebelastet maskine',
+  'guide.seated-plate-loaded-pullover.setup.0':
+    'Sæt ryggen mod ryglænet og fødderne fladt i gulvet. Grib det buede håndtag over hovedet med let bøjede albuer.',
+  'guide.seated-plate-loaded-pullover.movement.0':
+    'Træk håndtaget frem og ned i en bue mod den nederste del af brystet. Før det langsomt tilbage.',
+  'guide.seated-plate-loaded-pullover.checks.0':
+    'Hold ryggen mod puden og albuerne let bøjede.',
+  'guide.seated-plate-loaded-pullover.mistakes.0':
+    'Undgå at svaje i lænden eller tvinge et dybere stræk.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumænsk dødløft på ét ben med håndvægte',
   'guide.single-leg-dumbbell-rdl.setup.0':

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'seated-plate-loaded-pullover': [
+      'pull-over assis à la machine',
+      'pullover machine à disques',
+      'pull over à levier',
+    ],
     'single-leg-dumbbell-rdl': [
       'soulevé de terre roumain unilatéral avec haltères',
       'RDL sur une jambe avec haltères',

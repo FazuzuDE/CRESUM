@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.seated-plate-loaded-pullover':
+    'Plaka yüklemeli makinede oturarak pullover',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Dambıllarla tek bacak Romen deadlift',
   'catalog.exercise.bodyweight-glute-bridge': 'Vücut ağırlığıyla kalça köprüsü',

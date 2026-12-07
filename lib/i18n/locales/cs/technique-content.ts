@@ -1,4 +1,14 @@
 export default {
+  'guide.seated-plate-loaded-pullover.scope':
+    'Pullover vsedě na kotoučovém stroji',
+  'guide.seated-plate-loaded-pullover.setup.0':
+    'Opřete záda o opěrku a chodidla položte na zem. Uchopte zahnuté madlo nad hlavou s mírně pokrčenými lokty.',
+  'guide.seated-plate-loaded-pullover.movement.0':
+    'Táhněte madlo obloukem vpřed a dolů ke spodní části hrudníku. Pomalu se vraťte.',
+  'guide.seated-plate-loaded-pullover.checks.0':
+    'Záda držte na opěrce a lokty mírně pokrčené.',
+  'guide.seated-plate-loaded-pullover.mistakes.0':
+    'Neprohýbejte bedra ani netlačte do hlubšího protažení.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumunský mrtvý tah na jedné noze s jednoručkami',
   'guide.single-leg-dumbbell-rdl.setup.0':

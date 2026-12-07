@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.seated-plate-loaded-pullover':
+    'Pullover sentado na máquina com anilhas',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Levantamento terra romeno unilateral com halteres',
   'catalog.exercise.bodyweight-glute-bridge':

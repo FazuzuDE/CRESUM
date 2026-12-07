@@ -1,4 +1,12 @@
 export default {
+  'guide.seated-plate-loaded-pullover.scope': '坐姿槓片式器械直臂下拉',
+  'guide.seated-plate-loaded-pullover.setup.0':
+    '背靠靠墊，雙腳平放。手肘略彎，握住頭頂的弧形把手。',
+  'guide.seated-plate-loaded-pullover.movement.0':
+    '沿弧線將把手向前、向下拉向胸部下緣，再緩慢回到原位。',
+  'guide.seated-plate-loaded-pullover.checks.0': '背部貼住靠墊，手肘保持微彎。',
+  'guide.seated-plate-loaded-pullover.mistakes.0':
+    '不要過度拱起腰部，也不要強迫伸展。',
   'guide.single-leg-dumbbell-rdl.scope': '啞鈴單腿羅馬尼亞硬舉',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '雙手各握一支啞鈴，單腳站立，支撐腿膝蓋微彎。',

@@ -6034,5 +6034,77 @@
     "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'nsca-single-leg-dumbbell-rdl'/ObjectLiteralExpression",
     "kind": "bibliography",
     "reason": "Original reference title or publisher."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 261,
+    "text": "Seated Plate-Loaded Pullover",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1580,
+    "text": "Seated Plate-Loaded Pullover",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'seated-plate-loaded-pullover'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1582,
+    "text": "Sit against the backrest with both feet flat. Grip the curved handle overhead with elbows slightly bent.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'seated-plate-loaded-pullover'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1585,
+    "text": "Pull the handle forward and down in an arc toward your lower chest. Return slowly.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'seated-plate-loaded-pullover'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1588,
+    "text": "Keep your back against the pad and your elbows softly bent throughout.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'seated-plate-loaded-pullover'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1590,
+    "text": "Do not arch your lower back or force a deeper stretch.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'seated-plate-loaded-pullover'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1591,
+    "text": "panatta-freeweight-pullover",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'seated-plate-loaded-pullover'",
+    "kind": "internal",
+    "reason": "Stable pullover technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 3,
+    "text": "Panatta",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'panatta-freeweight-pullover'/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Stable pullover technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 4,
+    "text": "FreeWeight One Pullover Machine",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'panatta-freeweight-pullover'/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Stable pullover technique reference or approved artwork binding."
   }
 ]

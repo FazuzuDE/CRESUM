@@ -1,4 +1,14 @@
 export default {
+  'guide.seated-plate-loaded-pullover.scope':
+    'بول أوفر جلوسًا على جهاز بأقراص الأوزان',
+  'guide.seated-plate-loaded-pullover.setup.0':
+    'أسند ظهرك إلى المسند وضع قدميك على الأرض. أمسك المقبض المنحني فوق الرأس مع ثني المرفقين قليلًا.',
+  'guide.seated-plate-loaded-pullover.movement.0':
+    'اسحب المقبض للأمام ولأسفل في قوس نحو أسفل الصدر. أعده ببطء.',
+  'guide.seated-plate-loaded-pullover.checks.0':
+    'أبقِ ظهرك مسنودًا ومرفقيك مثنيين قليلًا.',
+  'guide.seated-plate-loaded-pullover.mistakes.0':
+    'لا تقوّس أسفل الظهر ولا تبالغ في الإطالة.',
   'guide.single-leg-dumbbell-rdl.scope':
     'الرفعة الميتة الرومانية بساق واحدة بالدمبل',
   'guide.single-leg-dumbbell-rdl.setup.0':

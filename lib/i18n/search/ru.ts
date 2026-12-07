@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'seated-plate-loaded-pullover': [
+      'пуловер в тренажере сидя',
+      'пуловер с блинами',
+      'рычажный пуловер',
+      'пуловеры в рычажном тренажере',
+      'пуловер машина',
+    ],
     'single-leg-dumbbell-rdl': [
       'румынка на одной ноге',
       'румынская тяга с гантелями на одной ноге',

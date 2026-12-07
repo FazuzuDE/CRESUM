@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.seated-plate-loaded-pullover':
+    'Пуловер сидя в рычажном тренажёре',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Румынская тяга на одной ноге с гантелями',
   'catalog.exercise.bodyweight-glute-bridge': 'Ягодичный мостик без веса',

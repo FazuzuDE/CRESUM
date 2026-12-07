@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'seated-plate-loaded-pullover': [
+      'pullover vsedě na stroji',
+      'pullover s kotouči',
+      'pullover na pákovém stroji',
+    ],
     'single-leg-dumbbell-rdl': [
       'rumunský tah jednonož s jednoručkami',
       'jednonož RDL s činkami',

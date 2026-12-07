@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'seated-plate-loaded-pullover': [
+      'zittende machine pullover',
+      'pullover met halterschijven',
+      'pullover op hefboommachine',
+    ],
     'single-leg-dumbbell-rdl': [
       'Roemeense deadlift op één been met halters',
       'eenbenige dumbbell RDL',

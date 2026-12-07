@@ -1,4 +1,14 @@
 export default {
+  'guide.seated-plate-loaded-pullover.scope':
+    'Pullover Duduk dengan Mesin Beban Piringan',
+  'guide.seated-plate-loaded-pullover.setup.0':
+    'Sandarkan punggung dan letakkan kedua kaki rata di lantai. Pegang gagang melengkung di atas kepala dengan siku sedikit ditekuk.',
+  'guide.seated-plate-loaded-pullover.movement.0':
+    'Tarik gagang melengkung ke depan dan ke bawah menuju dada bagian bawah. Kembalikan perlahan.',
+  'guide.seated-plate-loaded-pullover.checks.0':
+    'Jaga punggung menempel pada bantalan dan siku sedikit ditekuk.',
+  'guide.seated-plate-loaded-pullover.mistakes.0':
+    'Jangan lengkungkan pinggang atau memaksakan peregangan.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Deadlift Rumania satu kaki dengan dumbel',
   'guide.single-leg-dumbbell-rdl.setup.0':

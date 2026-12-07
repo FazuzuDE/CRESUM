@@ -1575,6 +1575,21 @@ export const techniqueCatalog = {
     ],
     sources: ['hss-posterior'],
   },
+  'seated-plate-loaded-pullover': {
+    revision: 1,
+    scope: 'Seated Plate-Loaded Pullover',
+    setup: [
+      'Sit against the backrest with both feet flat. Grip the curved handle overhead with elbows slightly bent.',
+    ],
+    movement: [
+      'Pull the handle forward and down in an arc toward your lower chest. Return slowly.',
+    ],
+    checks: [
+      'Keep your back against the pad and your elbows softly bent throughout.',
+    ],
+    mistakes: ['Do not arch your lower back or force a deeper stretch.'],
+    sources: ['panatta-freeweight-pullover'],
+  },
   'single-leg-dumbbell-rdl': {
     revision: 1,
     scope: 'Single-Leg Dumbbell Romanian Deadlift',

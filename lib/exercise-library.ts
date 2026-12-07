@@ -257,6 +257,15 @@ export const exerciseLibrary = [
     movementPattern: 'horizontal-pull',
   }),
   exercise({
+    id: 'seated-plate-loaded-pullover',
+    name: 'Seated Plate-Loaded Pullover',
+    measurement: 'repetitions',
+    primaryMuscles: ['lats', 'chest'],
+    secondaryMuscles: [],
+    equipment: ['machine'],
+    movementPattern: 'isolation',
+  }),
+  exercise({
     id: 'lat-pulldown',
     name: 'Lat Pulldown',
     primaryMuscles: ['lats'],

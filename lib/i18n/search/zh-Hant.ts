@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'seated-plate-loaded-pullover': [
+      '坐姿器械上拉',
+      '掛片式器械下拉',
+      '坐姿槓桿器械上拉',
+    ],
     'single-leg-dumbbell-rdl': ['單腿啞鈴羅馬尼亞硬舉', '啞鈴單腳RDL'],
     'seated-dumbbell-arnold-press': ['阿諾肩推', '阿諾德推舉', '坐姿阿諾推舉'],
     'barbell-sumo-deadlift': [

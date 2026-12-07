@@ -1072,3 +1072,22 @@ it('finds the unilateral dumbbell RDL without changing bilateral RDL shortcuts',
   );
   expect(ids('DB RDL', 'en')[0]).toBe('dumbbell-romanian-deadlift');
 });
+
+it('finds the seated plate-loaded pullover in all 31 locales without redirecting cable searches', () => {
+  const id = 'seated-plate-loaded-pullover';
+  for (const locale of Object.keys(localeRegistry) as AppLocale[]) {
+    const title =
+      catalogs[locale]['catalog.exercise.seated-plate-loaded-pullover'];
+    expect(title).toBeTruthy();
+    for (const query of [title, ...searchAliases[locale].exercise[id]]) {
+      expect({ query, locale, id: ids(query, locale)[0] }).toEqual({
+        query,
+        locale,
+        id,
+      });
+    }
+  }
+  expect(ids('cable straight arm pulldown', 'en')[0]).toBe(
+    'cable-straight-arm-pulldown',
+  );
+});

@@ -1,4 +1,14 @@
 export default {
+  'guide.seated-plate-loaded-pullover.scope':
+    'Sittande pullover i viktplatteladdad maskin',
+  'guide.seated-plate-loaded-pullover.setup.0':
+    'Sitt med ryggen mot stödet och fötterna plant i golvet. Greppa det böjda handtaget ovanför huvudet med lätt böjda armbågar.',
+  'guide.seated-plate-loaded-pullover.movement.0':
+    'Dra handtaget framåt och nedåt i en båge mot nedre delen av bröstet. Gå långsamt tillbaka.',
+  'guide.seated-plate-loaded-pullover.checks.0':
+    'Håll ryggen mot dynan och armbågarna lätt böjda.',
+  'guide.seated-plate-loaded-pullover.mistakes.0':
+    'Svanka inte och pressa inte fram en djupare stretch.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumänska marklyft på ett ben med hantlar',
   'guide.single-leg-dumbbell-rdl.setup.0':

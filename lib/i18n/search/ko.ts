@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'seated-plate-loaded-pullover': [
+      '시티드 머신 풀오버',
+      '플레이트 로드 풀오버',
+      '레버 머신 풀오버',
+    ],
     'single-leg-dumbbell-rdl': [
       '덤벨 한발 루마니안 데드리프트',
       '덤벨 싱글레그 RDL',

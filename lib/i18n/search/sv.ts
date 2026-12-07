@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'seated-plate-loaded-pullover': [
+      'sittande pullover i maskin',
+      'pullover med viktskivor',
+      'pullover i hävarmsmaskin',
+    ],
     'single-leg-dumbbell-rdl': [
       'enbens RDL med hantlar',
       'enbens rumänskt marklyft med hantlar',

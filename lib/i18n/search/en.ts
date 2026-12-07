@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'seated-plate-loaded-pullover': [
+      'seated machine pullover',
+      'plate loaded pullover',
+      'lever pullover machine',
+      'seated lever pullover',
+    ],
     'single-leg-dumbbell-rdl': [
       'single-leg dumbbell RDL',
       'single leg DB RDL',

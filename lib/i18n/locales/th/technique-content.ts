@@ -1,4 +1,14 @@
 export default {
+  'guide.seated-plate-loaded-pullover.scope':
+    'พูลโอเวอร์ท่านั่งด้วยเครื่องแบบใส่แผ่นน้ำหนัก',
+  'guide.seated-plate-loaded-pullover.setup.0':
+    'พิงพนักและวางเท้าราบ จับด้ามโค้งเหนือศีรษะโดยงอข้อศอกเล็กน้อย',
+  'guide.seated-plate-loaded-pullover.movement.0':
+    'ดึงด้ามเป็นแนวโค้งไปด้านหน้าและลงมาทางอกส่วนล่าง แล้วค่อย ๆ กลับ',
+  'guide.seated-plate-loaded-pullover.checks.0':
+    'ให้หลังแนบพนักและข้อศอกงอเล็กน้อยตลอดท่า',
+  'guide.seated-plate-loaded-pullover.mistakes.0':
+    'อย่าแอ่นเอวหรือฝืนยืดเกินช่วงที่ควบคุมได้',
   'guide.single-leg-dumbbell-rdl.scope': 'โรมาเนียนเดดลิฟต์ขาเดียวด้วยดัมเบล',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'ถือดัมเบลข้างละหนึ่งอัน ยืนขาเดียวและงอเข่าข้างที่รับน้ำหนักเล็กน้อย',

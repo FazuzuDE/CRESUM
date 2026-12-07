@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'seated-plate-loaded-pullover': [
+      '座位マシンプルオーバー',
+      'プレートロード式プルオーバー',
+      'レバーマシンプルオーバー',
+    ],
     'single-leg-dumbbell-rdl': [
       'ダンベル片脚RDL',
       '片足ダンベルルーマニアンデッドリフト',

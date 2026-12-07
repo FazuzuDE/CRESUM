@@ -47,6 +47,7 @@ export default {
     'seated-cable-row-close-neutral-v-handle',
   'one-arm-dumbbell-row': 'one-arm-dumbbell-row',
   'chest-supported-dumbbell-row': 'chest-supported-dumbbell-row',
+  'seated-plate-loaded-pullover': 'seated-plate-loaded-pullover',
   'lat-pulldown': 'lat-pulldown',
   'lat-pulldown-wide-pronated-bar': 'lat-pulldown-wide-pronated-bar',
   'lat-pulldown-close-neutral-v-handle': 'lat-pulldown-close-neutral-v-handle',

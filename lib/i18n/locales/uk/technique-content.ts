@@ -1,4 +1,14 @@
 export default {
+  'guide.seated-plate-loaded-pullover.scope':
+    'Пуловер сидя у важільному тренажері',
+  'guide.seated-plate-loaded-pullover.setup.0':
+    'Притисніть спину до спинки й поставте стопи на підлогу. Візьміться за вигнуту рукоятку над головою, злегка зігнувши лікті.',
+  'guide.seated-plate-loaded-pullover.movement.0':
+    'Потягніть рукоятку по дузі вперед і вниз до нижньої частини грудей. Повільно поверніть її назад.',
+  'guide.seated-plate-loaded-pullover.checks.0':
+    'Тримайте спину на опорі, а лікті злегка зігнутими.',
+  'guide.seated-plate-loaded-pullover.mistakes.0':
+    'Не прогинайте поперек і не змушуйте себе розтягуватися сильніше.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Румунська тяга на одній нозі з гантелями',
   'guide.single-leg-dumbbell-rdl.setup.0':
