@@ -16,6 +16,8 @@ export default {
     'Flexão de perna unilateral na máquina sentada',
   'catalog.exercise.single-arm-plate-loaded-shoulder-press':
     'Press de ombro a um braço na máquina de discos',
+  'catalog.exercise.plate-loaded-kneeling-leg-curl':
+    'Flexão de perna de joelhos na máquina de discos',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Peso morto romeno unilateral com halteres',
   'catalog.exercise.bodyweight-glute-bridge':

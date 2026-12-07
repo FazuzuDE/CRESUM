@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'plate-loaded-kneeling-leg-curl': [
+      'flexora ajoelhada',
+      'leg curl ajoelhado',
+      'flexão de perna ajoelhado com anilhas',
+    ],
     'single-arm-plate-loaded-shoulder-press': [
       'desenvolvimento na máquina unilateral com anilhas',
       'shoulder press unilateral anilhas',

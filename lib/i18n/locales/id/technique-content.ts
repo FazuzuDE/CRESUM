@@ -85,6 +85,16 @@ export default {
     'Jaga pergelangan tangan sejajar dengan lengan bawah dan badan tetap stabil. Catat repetisi untuk lengan yang menggerakkan tuas.',
   'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
     'Jangan bantu dengan tangan bebas, lengkungkan punggung bawah, atau biarkan tuas jatuh.',
+  'guide.plate-loaded-kneeling-leg-curl.scope':
+    'Kneeling leg curl di mesin pelat beban',
+  'guide.plate-loaded-kneeling-leg-curl.setup.0':
+    'Letakkan satu lutut dan tulang kering di bantalan. Sejajarkan lutut kaki yang bekerja dengan poros mesin dan tempatkan bagian belakang tungkai bawah pada rol tepat di atas tumit.',
+  'guide.plate-loaded-kneeling-leg-curl.movement.0':
+    'Tekuk lutut kaki yang bekerja dan arahkan tumit mendekati bagian belakang paha. Turunkan rol perlahan.',
+  'guide.plate-loaded-kneeling-leg-curl.checks.0':
+    'Jaga panggul tetap stabil dan lutut penopang di bantalan. Catat repetisi untuk kaki yang menggerakkan rol.',
+  'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
+    'Jangan ayun tuas, angkat pinggul, atau luruskan lutut dengan hentakan saat kembali.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Deadlift Rumania satu kaki dengan dumbel',
   'guide.single-leg-dumbbell-rdl.setup.0':

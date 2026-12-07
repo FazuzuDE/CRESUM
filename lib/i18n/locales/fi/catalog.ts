@@ -14,6 +14,8 @@ export default {
     'Yhden jalan koukistus istuen laitteessa',
   'catalog.exercise.single-arm-plate-loaded-shoulder-press':
     'Yhden käden pystypunnerrus levypainolaitteessa',
+  'catalog.exercise.plate-loaded-kneeling-leg-curl':
+    'Jalan koukistus polvillaan levypainolaitteessa',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Yhden jalan romanialainen maastaveto käsipainoilla',
   'catalog.exercise.bodyweight-glute-bridge': 'Lantionnosto omalla painolla',

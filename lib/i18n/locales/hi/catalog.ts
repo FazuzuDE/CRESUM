@@ -13,6 +13,8 @@ export default {
   'catalog.exercise.single-leg-seated-leg-curl': 'बैठकर एक पैर से लेग कर्ल',
   'catalog.exercise.single-arm-plate-loaded-shoulder-press':
     'प्लेट वाली मशीन पर एक हाथ से शोल्डर प्रेस',
+  'catalog.exercise.plate-loaded-kneeling-leg-curl':
+    'प्लेट वाली मशीन पर घुटने के बल लेग कर्ल',
   'catalog.exercise.single-leg-dumbbell-rdl': 'डंबल से एक पैर पर रोमानियन डेडलिफ्ट',
   'catalog.exercise.bodyweight-glute-bridge': 'बॉडीवेट ग्लूट ब्रिज',
   'catalog.exercise.bodyweight-squat': 'शरीर के वजन से स्क्वाट',

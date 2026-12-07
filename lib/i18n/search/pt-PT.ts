@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-kneeling-leg-curl': [
+      'leg curl de joelhos',
+      'flexora de joelhos',
+      'flexão de perna ajoelhado com discos',
+    ],
     'single-arm-plate-loaded-shoulder-press': [
       'press de ombros unilateral na máquina de discos',
       'press de ombro um braço com discos',

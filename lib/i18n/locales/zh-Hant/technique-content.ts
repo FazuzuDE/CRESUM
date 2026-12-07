@@ -77,6 +77,15 @@ export default {
     '手腕與前臂保持一直線，軀幹穩定。為移動槓桿的手臂記錄次數。',
   'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
     '不要用空閒手助力，不要過度反弓下背，也不要讓槓桿掉下。',
+  'guide.plate-loaded-kneeling-leg-curl.scope': '掛片器械跪姿腿彎舉',
+  'guide.plate-loaded-kneeling-leg-curl.setup.0':
+    '把一側膝蓋和小腿放在軟墊上。讓出力腿的膝蓋對準器械轉軸，小腿後方在略高於腳跟的位置貼住滾墊。',
+  'guide.plate-loaded-kneeling-leg-curl.movement.0':
+    '彎曲出力腿的膝蓋，使腳跟靠近大腿後側，再慢慢放回滾墊。',
+  'guide.plate-loaded-kneeling-leg-curl.checks.0':
+    '保持骨盆穩定，支撐膝蓋留在軟墊上。為移動滾墊的那一條腿記錄次數。',
+  'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
+    '不要借慣性擺動槓桿、抬起臀部或在回程中突然伸直膝蓋。',
   'guide.single-leg-dumbbell-rdl.scope': '啞鈴單腿羅馬尼亞硬舉',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '雙手各握一支啞鈴，單腳站立，支撐腿膝蓋微彎。',

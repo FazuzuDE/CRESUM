@@ -1720,6 +1720,23 @@ export const techniqueCatalog = {
     ],
     sources: ['hammer-strength-il-shoulder-press'],
   },
+  'plate-loaded-kneeling-leg-curl': {
+    revision: 1,
+    scope: 'Plate-Loaded Kneeling Leg Curl',
+    setup: [
+      'Put one knee and shin on the support pad. Align the working knee with the machine pivot and place the back of the lower leg on the roller just above the heel.',
+    ],
+    movement: [
+      'Bend the working knee and bring the heel toward the back of the thigh. Lower the roller back slowly.',
+    ],
+    checks: [
+      'Keep your pelvis steady and your supporting knee on the pad. Log reps for the leg moving the roller.',
+    ],
+    mistakes: [
+      'Do not swing the lever, lift your hips or force the knee straight on the return.',
+    ],
+    sources: ['hammer-strength-il-kneeling-leg-curl'],
+  },
   'single-leg-dumbbell-rdl': {
     revision: 1,
     scope: 'Single-Leg Dumbbell Romanian Deadlift',

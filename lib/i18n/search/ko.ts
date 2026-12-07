@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'plate-loaded-kneeling-leg-curl': [
+      '니링 레그 컬',
+      '무릎 지지 햄스트링 컬',
+      '플레이트 로드 니링 레그 컬',
+    ],
     'single-arm-plate-loaded-shoulder-press': [
       '싱글 암 플레이트 로드 숄더 프레스',
       '플레이트 머신 한 팔 숄더 프레스',

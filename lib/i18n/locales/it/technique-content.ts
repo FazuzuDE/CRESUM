@@ -85,6 +85,16 @@ export default {
     'Tieni il polso in linea con l’avambraccio e il busto fermo. Registra le ripetizioni del braccio che muove la leva.',
   'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
     'Non aiutarti con la mano libera, non inarcare la zona lombare e non lasciar cadere la leva.',
+  'guide.plate-loaded-kneeling-leg-curl.scope':
+    'Leg curl in ginocchio alla macchina a dischi',
+  'guide.plate-loaded-kneeling-leg-curl.setup.0':
+    'Appoggia un ginocchio e la tibia sul cuscino. Allinea il ginocchio attivo al perno e appoggia il retro della gamba sul rullo, appena sopra il tallone.',
+  'guide.plate-loaded-kneeling-leg-curl.movement.0':
+    'Piega il ginocchio attivo avvicinando il tallone alla parte posteriore della coscia. Riporta il rullo lentamente.',
+  'guide.plate-loaded-kneeling-leg-curl.checks.0':
+    'Mantieni il bacino fermo e il ginocchio di appoggio sul cuscino. Registra le ripetizioni per la gamba che muove il rullo.',
+  'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
+    'Non dondolare la leva, non sollevare il bacino e non distendere il ginocchio di scatto al ritorno.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Stacco rumeno su una gamba con manubri',
   'guide.single-leg-dumbbell-rdl.setup.0':

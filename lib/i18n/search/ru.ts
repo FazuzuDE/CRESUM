@@ -3,6 +3,14 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'plate-loaded-kneeling-leg-curl': [
+      'сгибание ноги на колене',
+      'сгибание ноги с упором на колено',
+      'сгибания ног на коленях в тренажере',
+      'сгибание по одной ноге с опорой',
+      'лег керл на колене',
+      'сгибание ноги на колене с блинами',
+    ],
     'single-arm-plate-loaded-shoulder-press': [
       'жим одной рукой от плеч в тренажере',
       'односторонний жим вверх с дисками',

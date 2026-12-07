@@ -86,6 +86,16 @@ export default {
     'حافظ على استقامة المعصم مع الساعد وثبات الجذع. سجّل التكرارات للذراع التي تحرّك الرافعة.',
   'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
     'لا تساعد باليد الحرة ولا تقوّس أسفل الظهر ولا تدع الرافعة تسقط.',
+  'guide.plate-loaded-kneeling-leg-curl.scope':
+    'ثني الركبة من الركوع على جهاز الأوزان القرصية',
+  'guide.plate-loaded-kneeling-leg-curl.setup.0':
+    'ضع ركبةً وساقها على الوسادة. حاذِ الركبة العاملة مع محور الجهاز وضع خلف أسفل الساق على الأسطوانة فوق الكعب مباشرة.',
+  'guide.plate-loaded-kneeling-leg-curl.movement.0':
+    'اثنِ الركبة العاملة وقرّب الكعب إلى خلف الفخذ، ثم اخفض الأسطوانة ببطء.',
+  'guide.plate-loaded-kneeling-leg-curl.checks.0':
+    'أبقِ الحوض ثابتاً والركبة الداعمة على الوسادة. سجّل التكرارات للساق التي تحرّك الأسطوانة.',
+  'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
+    'لا تؤرجح الرافعة ولا ترفع الحوض ولا تفرد الركبة فجأة عند العودة.',
   'guide.single-leg-dumbbell-rdl.scope':
     'الرفعة الميتة الرومانية بساق واحدة بالدمبل',
   'guide.single-leg-dumbbell-rdl.setup.0':

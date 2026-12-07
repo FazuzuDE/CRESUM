@@ -13,6 +13,8 @@ export default {
   'catalog.exercise.single-leg-seated-leg-curl': 'Sittande lårcurl med ett ben',
   'catalog.exercise.single-arm-plate-loaded-shoulder-press':
     'Enarms axelpress i maskin med viktskivor',
+  'catalog.exercise.plate-loaded-kneeling-leg-curl':
+    'Knästående lårcurl i maskin med viktskivor',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Rumänska marklyft på ett ben med hantlar',
   'catalog.exercise.bodyweight-glute-bridge': 'Höftlyft med kroppsvikt',

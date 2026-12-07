@@ -14,6 +14,8 @@ export default {
     'ثني الركبة بساق واحدة من الجلوس على الجهاز',
   'catalog.exercise.single-arm-plate-loaded-shoulder-press':
     'ضغط الكتف بذراع واحدة على جهاز الأوزان القرصية',
+  'catalog.exercise.plate-loaded-kneeling-leg-curl':
+    'ثني الركبة من الركوع على جهاز الأوزان القرصية',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'الرفعة الميتة الرومانية بساق واحدة بالدمبل',
   'catalog.exercise.bodyweight-glute-bridge': 'جسر الألوية بوزن الجسم',

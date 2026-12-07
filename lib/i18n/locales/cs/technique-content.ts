@@ -85,6 +85,16 @@ export default {
     'Držte zápěstí v ose předloktí a trup v klidu. Opakování zapisujte pro ruku, která hýbe pákou.',
   'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
     'Nepomáhejte volnou rukou, neprohýbejte bedra a nenechte páku spadnout.',
+  'guide.plate-loaded-kneeling-leg-curl.scope':
+    'Zakopávání v kleku na kotoučovém stroji',
+  'guide.plate-loaded-kneeling-leg-curl.setup.0':
+    'Jedno koleno a holeň položte na podložku. Srovnejte pracující koleno s osou a opřete zadní část bérce o válec těsně nad patou.',
+  'guide.plate-loaded-kneeling-leg-curl.movement.0':
+    'Ohněte pracující koleno a přitáhněte patu k zadní straně stehna. Pomalu spusťte válec zpět.',
+  'guide.plate-loaded-kneeling-leg-curl.checks.0':
+    'Pánev držte v klidu a opěrné koleno na podložce. Opakování zapisujte pro nohu, která pohybuje válcem.',
+  'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
+    'Nerozhoupávejte páku, nezvedejte pánev a při návratu nepropínejte koleno trhnutím.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumunský mrtvý tah na jedné noze s jednoručkami',
   'guide.single-leg-dumbbell-rdl.setup.0':

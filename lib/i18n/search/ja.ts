@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'plate-loaded-kneeling-leg-curl': [
+      'ニーリングレッグカール',
+      '膝立ちハムストリングカール',
+      'プレートロードニーリングレッグカール',
+    ],
     'single-arm-plate-loaded-shoulder-press': [
       '片腕プレートロードショルダープレス',
       'プレート式片手ショルダープレス',

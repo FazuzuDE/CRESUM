@@ -695,6 +695,16 @@ export const exerciseLibrary = [
     movementPattern: 'isolation',
   }),
   exercise({
+    id: 'plate-loaded-kneeling-leg-curl',
+    name: 'Plate-Loaded Kneeling Leg Curl',
+    measurement: 'repetitions',
+    primaryMuscles: ['hamstrings'],
+    secondaryMuscles: ['calves'],
+    perSide: true,
+    equipment: ['machine'],
+    movementPattern: 'isolation',
+  }),
+  exercise({
     id: 'standing-leg-curl',
     name: 'Standing Leg Curl',
     measurement: 'repetitions',

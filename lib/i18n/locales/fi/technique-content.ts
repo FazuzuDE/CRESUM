@@ -86,6 +86,16 @@ export default {
     'Pidä ranne kyynärvarren jatkeena ja vartalo paikallaan. Kirjaa toistot vipua liikuttavalle kädelle.',
   'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
     'Älä auta vapaalla kädellä, notkista alaselkää tai anna vivun pudota.',
+  'guide.plate-loaded-kneeling-leg-curl.scope':
+    'Jalan koukistus polvillaan levypainolaitteessa',
+  'guide.plate-loaded-kneeling-leg-curl.setup.0':
+    'Aseta toinen polvi ja sääri pehmusteelle. Kohdista työjalan polvi laitteen akseliin ja aseta säären takaosa rullalle juuri kantapään yläpuolelle.',
+  'guide.plate-loaded-kneeling-leg-curl.movement.0':
+    'Koukista työjalan polvea ja tuo kantapää kohti reiden takaosaa. Laske rulla hitaasti takaisin.',
+  'guide.plate-loaded-kneeling-leg-curl.checks.0':
+    'Pidä lantio paikallaan ja tukipolvi pehmusteella. Kirjaa toistot rullaa liikuttavalle jalalle.',
+  'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
+    'Älä heilauta vipua, nosta lantiota tai nykäise polvea suoraksi paluussa.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Yhden jalan romanialainen maastaveto käsipainoilla',
   'guide.single-leg-dumbbell-rdl.setup.0':

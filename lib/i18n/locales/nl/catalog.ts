@@ -15,6 +15,8 @@ export default {
     'Zittende leg curl met één been',
   'catalog.exercise.single-arm-plate-loaded-shoulder-press':
     'Schouderdrukken met één arm op een schijvenmachine',
+  'catalog.exercise.plate-loaded-kneeling-leg-curl':
+    'Knielende leg curl op een schijvenmachine',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Eenbenige Roemeense deadlift met dumbbells',
   'catalog.exercise.bodyweight-glute-bridge':

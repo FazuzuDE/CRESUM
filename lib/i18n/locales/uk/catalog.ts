@@ -17,6 +17,8 @@ export default {
     'Згинання однієї ноги сидячи в тренажері',
   'catalog.exercise.single-arm-plate-loaded-shoulder-press':
     'Жим від плеча однією рукою в тренажері з дисками',
+  'catalog.exercise.plate-loaded-kneeling-leg-curl':
+    'Згинання ноги з опорою на коліно в дисковому тренажері',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Румунська тяга на одній нозі з гантелями',
   'catalog.exercise.bodyweight-glute-bridge': 'Сідничний місток без ваги',

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'plate-loaded-kneeling-leg-curl': [
+      'ليج كيرل ركوع',
+      'ثني خلفية الفخذ من الركوع',
+      'ثني ساق ركوع جهاز أقراص',
+    ],
     'single-arm-plate-loaded-shoulder-press': [
       'ضغط كتف يد واحدة جهاز أقراص',
       'شولدر برس ذراع واحدة أوزان قرصية',

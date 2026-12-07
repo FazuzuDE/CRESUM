@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'plate-loaded-kneeling-leg-curl': [
+      'kneeling leg curl',
+      'kneeling hamstring curl',
+      'leg curl kneeling machine',
+      'iso lateral kneeling leg curl',
+    ],
     'single-arm-plate-loaded-shoulder-press': [
       'one arm plate loaded shoulder press',
       'single-arm machine shoulder press',

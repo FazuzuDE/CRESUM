@@ -14,6 +14,8 @@ export default {
   'catalog.exercise.single-leg-seated-leg-curl': 'அமர்ந்து ஒற்றைக் காலில் லெக் கர்ல்',
   'catalog.exercise.single-arm-plate-loaded-shoulder-press':
     'எடைத் தட்டுகள் பொருத்தும் இயந்திரத்தில் ஒற்றைக்கை தோள் அழுத்தம்',
+  'catalog.exercise.plate-loaded-kneeling-leg-curl':
+    'எடைத் தட்டு இயந்திரத்தில் மண்டியிட்டு லெக் கர்ல்',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'டம்பல்களுடன் ஒரு கால் ருமேனிய டெட்லிஃப்ட்',
   'catalog.exercise.bodyweight-glute-bridge': 'உடல் எடையுடன் குளூட் பிரிட்ஜ்',

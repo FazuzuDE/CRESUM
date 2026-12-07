@@ -85,6 +85,16 @@ export default {
     'Houd je pols in het verlengde van je onderarm en je romp stil. Noteer herhalingen voor de arm die de hefboom beweegt.',
   'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
     'Help niet met je vrije hand, trek je onderrug niet hol en laat de hefboom niet vallen.',
+  'guide.plate-loaded-kneeling-leg-curl.scope':
+    'Knielende leg curl op een schijvenmachine',
+  'guide.plate-loaded-kneeling-leg-curl.setup.0':
+    'Leg één knie en scheen op het kussen. Lijn de werkende knie uit met de draaias en plaats je onderbeen vlak boven de hiel tegen de rol.',
+  'guide.plate-loaded-kneeling-leg-curl.movement.0':
+    'Buig de werkende knie en breng de hiel richting de achterkant van het bovenbeen. Laat de rol langzaam terugzakken.',
+  'guide.plate-loaded-kneeling-leg-curl.checks.0':
+    'Houd je bekken stil en de steunende knie op het kussen. Noteer herhalingen voor het been dat de rol beweegt.',
+  'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
+    'Zwaai de hefboom niet, til de heupen niet op en strek de knie niet met een ruk.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Eenbenige Roemeense deadlift met dumbbells',
   'guide.single-leg-dumbbell-rdl.setup.0':

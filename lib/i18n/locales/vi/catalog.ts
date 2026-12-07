@@ -14,6 +14,8 @@ export default {
     'Gập chân một bên trên máy ở tư thế ngồi',
   'catalog.exercise.single-arm-plate-loaded-shoulder-press':
     'Đẩy vai một tay trên máy gắn tạ đĩa',
+  'catalog.exercise.plate-loaded-kneeling-leg-curl':
+    'Gập chân quỳ trên máy gắn tạ đĩa',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Deadlift Romania một chân với tạ đơn',
   'catalog.exercise.bodyweight-glute-bridge': 'Nâng hông nằm ngửa không tạ',

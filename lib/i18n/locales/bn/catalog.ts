@@ -13,6 +13,8 @@ export default {
   'catalog.exercise.single-leg-seated-leg-curl': 'বসে এক পায়ে লেগ কার্ল',
   'catalog.exercise.single-arm-plate-loaded-shoulder-press':
     'ওজনের প্লেট লাগানো মেশিনে এক হাতে শোল্ডার প্রেস',
+  'catalog.exercise.plate-loaded-kneeling-leg-curl':
+    'ওজনের প্লেট লাগানো মেশিনে হাঁটু গেড়ে লেগ কার্ল',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'ডাম্বেল দিয়ে এক পায়ে রোমানিয়ান ডেডলিফট',
   'catalog.exercise.bodyweight-glute-bridge': 'নিজের ওজনের গ্লুট ব্রিজ',

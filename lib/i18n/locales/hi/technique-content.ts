@@ -82,6 +82,16 @@ export default {
     'कलाई को अग्रबाहु की सीध में और धड़ को स्थिर रखें। दोहराव उसी हाथ के लिए दर्ज करें जो लीवर हिलाता है।',
   'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
     'खाली हाथ से मदद न करें, कमर को अधिक न मोड़ें और लीवर को गिरने न दें।',
+  'guide.plate-loaded-kneeling-leg-curl.scope':
+    'प्लेट वाली मशीन पर घुटने के बल लेग कर्ल',
+  'guide.plate-loaded-kneeling-leg-curl.setup.0':
+    'एक घुटना और पिंडली पैड पर रखें। काम करने वाले घुटने को मशीन की धुरी से मिलाएँ और निचले पैर के पिछले हिस्से को एड़ी के ठीक ऊपर रोलर पर रखें।',
+  'guide.plate-loaded-kneeling-leg-curl.movement.0':
+    'काम करने वाला घुटना मोड़कर एड़ी को जाँघ के पीछे की ओर लाएँ। रोलर धीरे नीचे लौटाएँ।',
+  'guide.plate-loaded-kneeling-leg-curl.checks.0':
+    'कूल्हे स्थिर और सहारा देने वाला घुटना पैड पर रखें। दोहराव उसी पैर के लिए दर्ज करें जो रोलर हिलाता है।',
+  'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
+    'लीवर न झुलाएँ, कूल्हे न उठाएँ और लौटते समय घुटना झटके से सीधा न करें।',
   'guide.single-leg-dumbbell-rdl.scope': 'डंबल से एक पैर पर रोमानियन डेडलिफ्ट',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'हर हाथ में एक डंबल लें। एक पैर पर खड़े हों और उसका घुटना थोड़ा मोड़ें।',

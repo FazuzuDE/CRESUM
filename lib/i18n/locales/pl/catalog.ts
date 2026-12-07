@@ -16,6 +16,8 @@ export default {
     'Uginanie jednej nogi siedząc na maszynie',
   'catalog.exercise.single-arm-plate-loaded-shoulder-press':
     'Wyciskanie na barki jedną ręką na maszynie na talerze',
+  'catalog.exercise.plate-loaded-kneeling-leg-curl':
+    'Uginanie nogi w klęku na maszynie na talerze',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Martwy ciąg rumuński na jednej nodze z hantlami',
   'catalog.exercise.bodyweight-glute-bridge': 'Mostek biodrowy bez obciążenia',

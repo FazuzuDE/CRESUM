@@ -277,6 +277,10 @@ const singleArmPlateLoadedShoulderPair = {
   start: require('../assets/exercises/single-arm-plate-loaded-shoulder-press/start.webp'),
   finish: require('../assets/exercises/single-arm-plate-loaded-shoulder-press/finish.webp'),
 };
+const plateLoadedKneelingLegCurlPair = {
+  start: require('../assets/exercises/plate-loaded-kneeling-leg-curl/start.webp'),
+  finish: require('../assets/exercises/plate-loaded-kneeling-leg-curl/finish.webp'),
+};
 const singleLegDumbbellRdlPair = {
   start: require('../assets/exercises/single-leg-dumbbell-rdl/start.webp'),
   finish: require('../assets/exercises/single-leg-dumbbell-rdl/finish.webp'),
@@ -791,6 +795,10 @@ const femalePairs: Readonly<
     start: require('../assets/exercises/single-arm-plate-loaded-shoulder-press/female/start.webp'),
     finish: require('../assets/exercises/single-arm-plate-loaded-shoulder-press/female/finish.webp'),
   },
+  'plate-loaded-kneeling-leg-curl': {
+    start: require('../assets/exercises/plate-loaded-kneeling-leg-curl/female/start.webp'),
+    finish: require('../assets/exercises/plate-loaded-kneeling-leg-curl/female/finish.webp'),
+  },
   'single-leg-dumbbell-rdl': {
     start: require('../assets/exercises/single-leg-dumbbell-rdl/female/start.webp'),
     finish: require('../assets/exercises/single-leg-dumbbell-rdl/female/finish.webp'),
@@ -1116,6 +1124,8 @@ export function resolveExerciseArtwork(
     return singleLegSeatedLegCurlPair[phase];
   if (variantId === 'single-arm-plate-loaded-shoulder-press')
     return singleArmPlateLoadedShoulderPair[phase];
+  if (variantId === 'plate-loaded-kneeling-leg-curl')
+    return plateLoadedKneelingLegCurlPair[phase];
   if (variantId === 'single-leg-dumbbell-rdl')
     return singleLegDumbbellRdlPair[phase];
   if (variantId === 'dumbbell-romanian-deadlift')

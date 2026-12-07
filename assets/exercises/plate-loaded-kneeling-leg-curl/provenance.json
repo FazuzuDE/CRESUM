@@ -1,0 +1,41 @@
+{
+  "exerciseId": "plate-loaded-kneeling-leg-curl",
+  "revision": 1,
+  "approvalDate": "2026-12-07",
+  "sourceStatus": "Owner-approved CRESUM frames. The supporting knee remains on the pad in both frames. Only the working roller, lever, and its plates move as the knee bends. The manufacturer source is a comparable machine, not a confirmed identity.",
+  "techniqueReference": "https://www.lifefitness.com/en-us/catalog/strength-training/plate-loaded/plate-loaded-iso-lateral-kneeling-leg-curl",
+  "export": {
+    "width": 887,
+    "height": 887,
+    "format": "webp",
+    "quality": 92,
+    "effort": 6,
+    "resized": false
+  },
+  "frames": [
+    {
+      "original": "Kneeling-leg-curl-male-start.png",
+      "originalSha256": "16feb0e8c391384dff422e4f9978b5cb9d11540689fe252c5bb18510e5749dee",
+      "asset": "assets/exercises/plate-loaded-kneeling-leg-curl/start.webp",
+      "assetSha256": "1f776f019c1c9c5db0c41af00117f7783d97923dbe1dd2973bff10672725aaec"
+    },
+    {
+      "original": "Kneeling-leg-curl-male-finish.png",
+      "originalSha256": "bb94cc96e8a3f17999b3bffc6871c217a6afeb14a1c677b58bc6a165e9cffbda",
+      "asset": "assets/exercises/plate-loaded-kneeling-leg-curl/finish.webp",
+      "assetSha256": "e584ffeb894e228edee46bf30fefb28b6d2be64bc7da1f16b1dd3bef9a988953"
+    },
+    {
+      "original": "Kneeling-leg-curl-female-start.png",
+      "originalSha256": "4537549b6312627878c26c26eb3363b940f0e9a03e9b717f75f156cb3cd91435",
+      "asset": "assets/exercises/plate-loaded-kneeling-leg-curl/female/start.webp",
+      "assetSha256": "a3bd9a2d06d4a33cfdc047e36465ca1cb378fbf470a2a692d1eaf4d3eb5e72a2"
+    },
+    {
+      "original": "Kneeling-leg-curl-female-finish.png",
+      "originalSha256": "55dc52ebf6c07d62deab1f5a04bcae089908555e23dfac9b8d347069d4e630bd",
+      "asset": "assets/exercises/plate-loaded-kneeling-leg-curl/female/finish.webp",
+      "assetSha256": "c8ee69b3ba08787225e91cfa24a310a3efde41d33caac061848bc90755dc4672"
+    }
+  ]
+}

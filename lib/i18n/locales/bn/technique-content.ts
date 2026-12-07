@@ -84,6 +84,16 @@ export default {
     'কবজি বাহুর নিচের অংশের সঙ্গে সোজা ও ধড় স্থির রাখুন। যে হাত লিভার নাড়ায়, তার পুনরাবৃত্তি লিখুন।',
   'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
     'খালি হাত দিয়ে সাহায্য করবেন না, কোমর বেশি বাঁকাবেন না বা লিভার পড়তে দেবেন না।',
+  'guide.plate-loaded-kneeling-leg-curl.scope':
+    'ওজনের প্লেট লাগানো মেশিনে হাঁটু গেড়ে লেগ কার্ল',
+  'guide.plate-loaded-kneeling-leg-curl.setup.0':
+    'একটি হাঁটু ও পায়ের নিচের অংশ প্যাডে রাখুন। কাজের হাঁটু অক্ষের সঙ্গে মেলান এবং গোড়ালির ঠিক ওপরের পেছনটা রোলারে রাখুন।',
+  'guide.plate-loaded-kneeling-leg-curl.movement.0':
+    'কাজের হাঁটু ভাঁজ করে গোড়ালি উরুর পেছনের দিকে আনুন। রোলার ধীরে নামান।',
+  'guide.plate-loaded-kneeling-leg-curl.checks.0':
+    'শ্রোণি স্থির এবং ভর দেওয়া হাঁটু প্যাডে রাখুন। যে পা রোলার নাড়ায়, তার পুনরাবৃত্তি লিখুন।',
+  'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
+    'লিভার দোলাবেন না, নিতম্ব তুলবেন না এবং ফেরার সময় হাঁটু ঝটকা দিয়ে সোজা করবেন না।',
   'guide.single-leg-dumbbell-rdl.scope':
     'ডাম্বেল দিয়ে এক পায়ে রোমানিয়ান ডেডলিফট',
   'guide.single-leg-dumbbell-rdl.setup.0':

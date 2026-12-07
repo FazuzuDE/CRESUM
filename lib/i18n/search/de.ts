@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'plate-loaded-kneeling-leg-curl': [
+      'kniender beinbeuger scheiben',
+      'beinbeugen kniend',
+      'leg curl kniend mit scheiben',
+    ],
     'single-arm-plate-loaded-shoulder-press': [
       'einarmiges schulterdrücken maschine mit scheiben',
       'einarmige schulterpresse plate loaded',

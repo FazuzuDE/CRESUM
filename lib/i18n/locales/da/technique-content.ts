@@ -85,6 +85,16 @@ export default {
     'Hold håndleddet i linje med underarmen og overkroppen i ro. Registrér gentagelser for armen, der flytter løftearmen.',
   'guide.single-arm-plate-loaded-shoulder-press.mistakes.0':
     'Hjælp ikke med den frie hånd, svaj ikke i lænden, og lad ikke løftearmen falde.',
+  'guide.plate-loaded-kneeling-leg-curl.scope':
+    'Knælende leg curl i maskine med vægtskiver',
+  'guide.plate-loaded-kneeling-leg-curl.setup.0':
+    'Læg det ene knæ og skinneben på puden. Justér arbejdsknæet ud for aksen, og læg underbenets bagside på rullen lige over hælen.',
+  'guide.plate-loaded-kneeling-leg-curl.movement.0':
+    'Bøj arbejdsknæet og før hælen mod bagsiden af låret. Sænk langsomt rullen igen.',
+  'guide.plate-loaded-kneeling-leg-curl.checks.0':
+    'Hold bækkenet stabilt og støtteknæet på puden. Registrér gentagelser for benet, der flytter rullen.',
+  'guide.plate-loaded-kneeling-leg-curl.mistakes.0':
+    'Sving ikke løftearmen, løft ikke hofterne, og stræk ikke knæet rykvist på vejen tilbage.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumænsk dødløft på ét ben med håndvægte',
   'guide.single-leg-dumbbell-rdl.setup.0':

@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-kneeling-leg-curl': [
+      'zakopávání v kleku na stroji',
+      'zakopávání na koleni',
+      'leg curl v kleku s kotouči',
+    ],
     'single-arm-plate-loaded-shoulder-press': [
       'tlak na rameno jednou rukou na kotoučích',
       'jednoruční tlaky na ramena kotoučový stroj',

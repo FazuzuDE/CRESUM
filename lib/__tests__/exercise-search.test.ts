@@ -1237,3 +1237,24 @@ it('finds single-arm plate-loaded shoulder press in all locales without redirect
     'dumbbell-shoulder-press',
   );
 });
+
+it('finds plate-loaded kneeling leg curl in all locales without redirecting neighbor curls', () => {
+  const id = 'plate-loaded-kneeling-leg-curl';
+  for (const locale of Object.keys(localeRegistry) as AppLocale[]) {
+    const title =
+      catalogs[locale]['catalog.exercise.plate-loaded-kneeling-leg-curl'];
+    expect(title).toBeTruthy();
+    for (const query of [title, ...searchAliases[locale].exercise[id]]) {
+      expect({ query, locale, id: ids(query, locale)[0] }).toEqual({
+        query,
+        locale,
+        id,
+      });
+    }
+  }
+  expect(ids('standing leg curl', 'en')[0]).toBe('standing-leg-curl');
+  expect(ids('single leg seated curl', 'en')[0]).toBe(
+    'single-leg-seated-leg-curl',
+  );
+  expect(ids('seated leg curl', 'en')[0]).toBe('seated-leg-curl');
+});

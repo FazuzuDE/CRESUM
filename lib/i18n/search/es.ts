@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'plate-loaded-kneeling-leg-curl': [
+      'curl femoral de rodillas',
+      'curl de isquios arrodillado',
+      'curl pierna arrodillado máquina de discos',
+    ],
     'single-arm-plate-loaded-shoulder-press': [
       'press de hombros unilateral en máquina de discos',
       'press hombro una mano con discos',

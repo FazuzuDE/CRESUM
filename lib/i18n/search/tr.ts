@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'plate-loaded-kneeling-leg-curl': [
+      'diz üstü leg curl',
+      'diz üzerinde arka bacak curl',
+      'plakalı diz üstü leg curl',
+    ],
     'single-arm-plate-loaded-shoulder-press': [
       'tek kol plate loaded shoulder press',
       'plakalı makinede tek kol omuz presi',

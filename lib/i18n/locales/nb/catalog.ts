@@ -14,6 +14,8 @@ export default {
     'Sittende lårcurl med ett bein',
   'catalog.exercise.single-arm-plate-loaded-shoulder-press':
     'Enarms skulderpress i maskin med vektskiver',
+  'catalog.exercise.plate-loaded-kneeling-leg-curl':
+    'Knestående lårcurl i maskin med vektskiver',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Ettbeins rumensk markløft med manualer',
   'catalog.exercise.bodyweight-glute-bridge': 'Seteløft med kroppsvekt',

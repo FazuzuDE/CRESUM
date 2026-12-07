@@ -8,6 +8,7 @@ export default {
   'catalog.exercise.kneeling-glute-kickback-machine': '器械跪姿臀部後踢',
   'catalog.exercise.single-leg-seated-leg-curl': '器械坐姿單腿彎舉',
   'catalog.exercise.single-arm-plate-loaded-shoulder-press': '掛片器械單臂肩推',
+  'catalog.exercise.plate-loaded-kneeling-leg-curl': '掛片器械跪姿腿彎舉',
   'catalog.exercise.single-leg-dumbbell-rdl': '啞鈴單腿羅馬尼亞硬舉',
   'catalog.exercise.bodyweight-glute-bridge': '自重臀橋',
   'catalog.exercise.bodyweight-squat': '徒手深蹲',
