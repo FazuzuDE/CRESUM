@@ -68,6 +68,16 @@ export default {
     'Mantenha a pelve alinhada e o joelho de apoio na almofada. Registre as repetições da perna que move a plataforma.',
   'guide.kneeling-glute-kickback-machine.mistakes.0':
     'Não estenda o joelho ativo para empurrar, não gire a pelve e não arqueie a lombar.',
+  'guide.single-leg-seated-leg-curl.scope':
+    'Flexão unilateral de pernas na cadeira flexora',
+  'guide.single-leg-seated-leg-curl.setup.0':
+    'Sente-se com as costas apoiadas. Alinhe o joelho ativo ao eixo, ajuste a almofada da coxa e apoie a parte de trás da perna no rolo logo acima do calcanhar.',
+  'guide.single-leg-seated-leg-curl.movement.0':
+    'Dobre o joelho ativo para puxar o rolo para baixo e para trás. Volte devagar, mantendo a outra perna parada e sem tocar no rolo.',
+  'guide.single-leg-seated-leg-curl.checks.0':
+    'Mantenha a coxa sob a almofada e o quadril e as costas nos apoios. Registre repetições da perna que move o rolo.',
+  'guide.single-leg-seated-leg-curl.mistakes.0':
+    'Não levante o quadril, não balance o rolo e não estenda o joelho de uma vez.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Levantamento terra romeno unilateral com halteres',
   'guide.single-leg-dumbbell-rdl.setup.0':

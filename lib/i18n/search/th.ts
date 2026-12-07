@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-leg-seated-leg-curl': [
+      'ซีทเต็ดเลกเคิร์ลขาเดียว',
+      'เลกเคิร์ลนั่งข้างเดียว',
+      'เครื่องงอขานั่งขาเดียว',
+    ],
     'kneeling-glute-kickback-machine': [
       'คุกเข่ากลูตคิกแบ็ก',
       'เครื่องดันขาหลังท่าคุกเข่า',

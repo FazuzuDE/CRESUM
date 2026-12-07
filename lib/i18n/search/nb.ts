@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-leg-seated-leg-curl': [
+      'sittende lårcurl ett bein',
+      'ettbeins sittende lårcurl',
+      'ensidig lårcurl sittende',
+    ],
     'kneeling-glute-kickback-machine': [
       'knestående kickback',
       'setespark på kne',

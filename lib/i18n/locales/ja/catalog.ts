@@ -10,6 +10,8 @@ export default {
   'catalog.exercise.donkey-calf-raise-machine': 'ドンキーカーフレイズマシン',
   'catalog.exercise.kneeling-glute-kickback-machine':
     '膝立ちグルートキックバックマシン',
+  'catalog.exercise.single-leg-seated-leg-curl':
+    'シーテッドレッグカール（片脚）',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'ダンベル・片脚ルーマニアンデッドリフト',
   'catalog.exercise.bodyweight-glute-bridge': '自重グルートブリッジ',

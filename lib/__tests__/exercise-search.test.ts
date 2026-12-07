@@ -1196,3 +1196,22 @@ it('finds kneeling glute kickback in all locales without redirecting cable kickb
   }
   expect(ids('cable glute kickback', 'en')[0]).toBe('cable-glute-kickback');
 });
+
+it('finds single-leg seated curl in all locales without redirecting regular leg curls', () => {
+  const id = 'single-leg-seated-leg-curl';
+  for (const locale of Object.keys(localeRegistry) as AppLocale[]) {
+    const title =
+      catalogs[locale]['catalog.exercise.single-leg-seated-leg-curl'];
+    expect(title).toBeTruthy();
+    for (const query of [title, ...searchAliases[locale].exercise[id]]) {
+      expect({ query, locale, id: ids(query, locale)[0] }).toEqual({
+        query,
+        locale,
+        id,
+      });
+    }
+  }
+  expect(ids('seated leg curl', 'en')[0]).toBe('seated-leg-curl');
+  expect(ids('standing leg curl', 'en')[0]).toBe('standing-leg-curl');
+  expect(ids('lying leg curl', 'en')[0]).toBe('lying-leg-curl');
+});

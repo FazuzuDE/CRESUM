@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'single-leg-seated-leg-curl': [
+      '片脚シーテッドレッグカール',
+      '片脚座位レッグカール',
+      '片足シーテッドハムストリングカール',
+    ],
     'kneeling-glute-kickback-machine': [
       'ニーリンググルートキックバック',
       '膝立ちグルートキックバック',

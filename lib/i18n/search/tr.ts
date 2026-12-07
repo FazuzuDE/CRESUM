@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'single-leg-seated-leg-curl': [
+      'oturarak tek bacak curl',
+      'tek taraflı seated leg curl',
+      'oturarak tek diz bükme makinesi',
+    ],
     'kneeling-glute-kickback-machine': [
       'diz üstü glute kickback',
       'diz üzerinde kalça geriye itiş',

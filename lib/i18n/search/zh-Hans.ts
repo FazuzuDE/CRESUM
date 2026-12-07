@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'single-leg-seated-leg-curl': [
+      '坐姿单腿腿弯举',
+      '坐姿单侧腿弯举',
+      '单腿坐姿腿弯举',
+      '坐姿单腿屈膝',
+    ],
     'kneeling-glute-kickback-machine': [
       '跪姿臀后踢',
       '器械跪姿后踢腿',

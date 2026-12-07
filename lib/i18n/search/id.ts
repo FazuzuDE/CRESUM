@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'single-leg-seated-leg-curl': [
+      'seated leg curl sebelah kaki',
+      'leg curl satu kaki duduk',
+      'seated leg curl unilateral',
+    ],
     'kneeling-glute-kickback-machine': [
       'kickback glute berlutut',
       'mesin kickback berlutut',

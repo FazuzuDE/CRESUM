@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'single-leg-seated-leg-curl': [
+      'cuốn đùi sau một chân ngồi',
+      'seated leg curl một chân',
+      'gập gối một chân trên máy ngồi',
+    ],
     'kneeling-glute-kickback-machine': [
       'đá mông quỳ máy',
       'glute kickback quỳ',

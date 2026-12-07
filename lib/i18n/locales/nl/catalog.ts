@@ -11,6 +11,8 @@ export default {
     'Donkey calf raise op de machine',
   'catalog.exercise.kneeling-glute-kickback-machine':
     'Knielende glute kickback op de machine',
+  'catalog.exercise.single-leg-seated-leg-curl':
+    'Zittende leg curl met één been',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Eenbenige Roemeense deadlift met dumbbells',
   'catalog.exercise.bodyweight-glute-bridge':

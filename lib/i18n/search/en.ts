@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'single-leg-seated-leg-curl': [
+      'single leg seated curl',
+      'single-leg seated hamstring curl',
+      'seated leg curl one leg',
+      'unilateral seated leg curl',
+    ],
     'kneeling-glute-kickback-machine': [
       'kneeling glute kickback',
       'kneeling glute kickbacks',

@@ -9,6 +9,7 @@ export default {
     'వెయిట్ ప్లేట్ల యంత్రంపై డిక్లైన్ చెస్ట్ ప్రెస్',
   'catalog.exercise.donkey-calf-raise-machine': 'డాంకీ మెషిన్‌లో కాఫ్ రైజ్',
   'catalog.exercise.kneeling-glute-kickback-machine': 'మోకరించి మెషిన్‌లో గ్లూట్ కిక్‌బ్యాక్',
+  'catalog.exercise.single-leg-seated-leg-curl': 'కూర్చుని ఒక కాలితో లెగ్ కర్ల్',
   'catalog.exercise.single-leg-dumbbell-rdl': 'డంబెల్స్‌తో ఒక కాలిపై రొమేనియన్ డెడ్‌లిఫ్ట్',
   'catalog.exercise.bodyweight-glute-bridge': 'శరీర బరువుతో గ్లూట్ బ్రిడ్జ్',
   'catalog.exercise.bodyweight-squat': 'శరీర బరువుతో స్క్వాట్',

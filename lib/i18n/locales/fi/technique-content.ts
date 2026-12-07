@@ -66,6 +66,16 @@ export default {
     'Pidä lantio suorassa ja tukipolvi pehmusteella. Kirjaa toistot levyn liikuttavalle jalalle.',
   'guide.kneeling-glute-kickback-machine.mistakes.0':
     'Älä ojenna työjalan polvea työntöä varten, kierrä lantiota tai notkista alaselkää.',
+  'guide.single-leg-seated-leg-curl.scope':
+    'Yhden jalan koukistus istuen laitteessa',
+  'guide.single-leg-seated-leg-curl.setup.0':
+    'Istu selkä tuettuna. Kohdista työjalan polvi laitteen akseliin, kiinnitä reisituki ja aseta säären takaosa rullalle juuri kantapään yläpuolelle.',
+  'guide.single-leg-seated-leg-curl.movement.0':
+    'Koukista työjalan polvea ja vedä rulla alas ja taakse. Palaa hitaasti ja pidä toinen jalka paikallaan erossa rullasta.',
+  'guide.single-leg-seated-leg-curl.checks.0':
+    'Pidä reisi tuen alla ja lantio ja selkä vasten istuinta. Kirjaa toistot rullaa liikuttavalle jalalle.',
+  'guide.single-leg-seated-leg-curl.mistakes.0':
+    'Älä nosta lantiota, heilauta rullaa tai ojenna polvea nykäisten.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Yhden jalan romanialainen maastaveto käsipainoilla',
   'guide.single-leg-dumbbell-rdl.setup.0':

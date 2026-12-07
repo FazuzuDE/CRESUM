@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-leg-seated-leg-curl': [
+      'jednonožní zakopávání vsedě',
+      'zakopávání vsedě jednou nohou',
+      'jednostranný leg curl vsedě',
+    ],
     'kneeling-glute-kickback-machine': [
       'zanožení v kleku na stroji',
       'zakopávání dozadu v kleku na hýždě',

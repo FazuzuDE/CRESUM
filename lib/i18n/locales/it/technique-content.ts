@@ -66,6 +66,15 @@ export default {
     'Mantieni il bacino allineato e il ginocchio di appoggio sul cuscino. Registra le ripetizioni per la gamba che muove la pedana.',
   'guide.kneeling-glute-kickback-machine.mistakes.0':
     'Non distendere il ginocchio attivo per spingere, non ruotare il bacino e non inarcare la zona lombare.',
+  'guide.single-leg-seated-leg-curl.scope': 'Leg curl seduto a una gamba',
+  'guide.single-leg-seated-leg-curl.setup.0':
+    'Siediti con la schiena appoggiata. Allinea il ginocchio attivo al perno, fissa il cuscinetto sulla coscia e appoggia il retro della gamba sul rullo, subito sopra il tallone.',
+  'guide.single-leg-seated-leg-curl.movement.0':
+    'Piega il ginocchio attivo per portare il rullo in basso e indietro, poi torna lentamente. Tieni ferma e lontana dal rullo l’altra gamba.',
+  'guide.single-leg-seated-leg-curl.checks.0':
+    'Mantieni la coscia sotto il cuscinetto e il bacino e la schiena a contatto con il sedile. Registra le ripetizioni per la gamba che muove il rullo.',
+  'guide.single-leg-seated-leg-curl.mistakes.0':
+    'Non alzare il bacino, non oscillare con il rullo e non distendere il ginocchio di scatto.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Stacco rumeno su una gamba con manubri',
   'guide.single-leg-dumbbell-rdl.setup.0':

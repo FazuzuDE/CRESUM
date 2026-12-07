@@ -3,6 +3,14 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'single-leg-seated-leg-curl': [
+      'сгибания одной ноги сидя',
+      'сгибание ноги сидя по одной',
+      'одностороннее сгибание ног сидя',
+      'сгибания ног в тренажере сидя одной ногой',
+      'сгибание колена сидя одной ногой',
+      'лег керл одной ногой сидя',
+    ],
     'kneeling-glute-kickback-machine': [
       'махи ногой назад с опорой на колено',
       'разгибание бедра на колене в тренажере',

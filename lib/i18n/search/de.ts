@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'single-leg-seated-leg-curl': [
+      'sitzender beinbeuger einbeinig',
+      'beinbeugen sitzend einbeinig',
+      'einbeiniger leg curl sitzend',
+    ],
     'kneeling-glute-kickback-machine': [
       'kniender glute kickback',
       'kickbacks im knien',

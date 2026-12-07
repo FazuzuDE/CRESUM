@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-leg-seated-leg-curl': [
+      'zittende leg curl een been',
+      'unilaterale zittende leg curl',
+      'single leg hamstring curl zittend',
+    ],
     'kneeling-glute-kickback-machine': [
       'knielende kickback',
       'glute kickbacks knielend',

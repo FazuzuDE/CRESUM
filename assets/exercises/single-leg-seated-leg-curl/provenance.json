@@ -1,0 +1,41 @@
+{
+  "exerciseId": "single-leg-seated-leg-curl",
+  "revision": 1,
+  "approvalDate": "2026-12-07",
+  "sourceStatus": "Owner-approved CRESUM frames. The thigh pad and torso remain fixed. The working leg curls the moving roller down; the other leg remains still. The manufacturer source is a comparable machine, not a confirmed identity.",
+  "techniqueReference": "https://www.mayoclinic.org/healthy-lifestyle/fitness/multimedia/seated-hamstring-curl/vid-20084685",
+  "export": {
+    "width": 887,
+    "height": 887,
+    "format": "webp",
+    "quality": 92,
+    "effort": 6,
+    "resized": false
+  },
+  "frames": [
+    {
+      "original": "Single-leg-seated-curl-male-start.png",
+      "originalSha256": "36da1236bb73def7d14b73b80e36f3365da3bcbab5b5b6f86fe4748ecb075c37",
+      "asset": "assets/exercises/single-leg-seated-leg-curl/start.webp",
+      "assetSha256": "a641d8eee63f5998f14a65e141dd38a711b13976dcc8c4c5ae69b6ae56442e30"
+    },
+    {
+      "original": "Single-leg-seated-curl-male-finish.png",
+      "originalSha256": "6196588b04b320fe725aec5a6240767c8c3f17c93eaaa12b1b287a3064d2c620",
+      "asset": "assets/exercises/single-leg-seated-leg-curl/finish.webp",
+      "assetSha256": "14c22dc0aa73ce5bae9dd64f308af6d6f2ea21033ff1c2be309d6b14f64885c1"
+    },
+    {
+      "original": "Single-leg-seated-curl-female-start.png",
+      "originalSha256": "a064acb3b528d0f8cd1027acdf0088c6c66296c354f763a0bb4fd3df1ff7b1b5",
+      "asset": "assets/exercises/single-leg-seated-leg-curl/female/start.webp",
+      "assetSha256": "5a274f7c19220335ac4a67c486ac0167fe9961c2e803dc10c3864519c02e3023"
+    },
+    {
+      "original": "Single-leg-seated-curl-female-finish.png",
+      "originalSha256": "9da4297d65357e2fde81e208b9c02eeb0d85bc09118a08b1e27164caf73edec4",
+      "asset": "assets/exercises/single-leg-seated-leg-curl/female/finish.webp",
+      "assetSha256": "78e54661907da62b76d191a8c05838562eb32e6c3712558fa5f10c7596ee5e2b"
+    }
+  ]
+}

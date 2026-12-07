@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'single-leg-seated-leg-curl': [
+      'leg curl seduto unilaterale',
+      'leg curl seduto una gamba',
+      'flessione femorali seduta a una gamba',
+    ],
     'kneeling-glute-kickback-machine': [
       'kickback glutei in ginocchio',
       'slanci glutei in ginocchio alla macchina',

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'single-leg-seated-leg-curl': [
+      'leg curl assis une jambe',
+      'curl ischios assis unilatéral',
+      'flexion de jambe assise unilatérale',
+    ],
     'kneeling-glute-kickback-machine': [
       'kickback fessier à genou',
       'kickback genou à la machine',

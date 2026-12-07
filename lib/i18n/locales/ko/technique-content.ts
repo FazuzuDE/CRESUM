@@ -65,6 +65,15 @@ export default {
     '골반은 정면을 향하게 하고 지지 무릎은 패드에 둡니다. 발판을 움직이는 쪽의 반복을 기록합니다.',
   'guide.kneeling-glute-kickback-machine.mistakes.0':
     '밀기 위해 운동하는 무릎을 펴거나 골반을 비틀거나 허리를 과하게 젖히지 않습니다.',
+  'guide.single-leg-seated-leg-curl.scope': '한 다리 시티드 레그 컬',
+  'guide.single-leg-seated-leg-curl.setup.0':
+    '등받이에 등을 기대고 앉습니다. 운동하는 무릎을 회전축에 맞추고 허벅지 패드를 고정한 뒤, 뒤꿈치 바로 위 종아리 뒤를 롤러에 올립니다.',
+  'guide.single-leg-seated-leg-curl.movement.0':
+    '운동하는 쪽 무릎을 구부려 롤러를 아래와 뒤로 당긴 뒤 천천히 돌아옵니다. 반대쪽 다리는 롤러에서 떼고 움직이지 않습니다.',
+  'guide.single-leg-seated-leg-curl.checks.0':
+    '허벅지는 패드 아래, 엉덩이와 등은 좌석에 붙입니다. 롤러를 움직이는 다리의 반복을 기록합니다.',
+  'guide.single-leg-seated-leg-curl.mistakes.0':
+    '엉덩이를 들어 올리거나 롤러를 반동으로 움직이거나 무릎을 갑자기 펴지 않습니다.',
   'guide.single-leg-dumbbell-rdl.scope': '덤벨 싱글 레그 루마니안 데드리프트',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '양손에 덤벨을 하나씩 들고 한 발로 섭니다. 지지하는 다리의 무릎을 살짝 굽힙니다.',

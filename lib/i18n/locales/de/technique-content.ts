@@ -97,6 +97,21 @@ export default flattenTechniqueText({
       'Streck das arbeitende Knie nicht durch, verdreh das Becken nicht und geh nicht ins Hohlkreuz.',
     ],
   },
+  'single-leg-seated-leg-curl': {
+    scope: 'Einbeiniges Beinbeugen sitzend an der Maschine',
+    setup: [
+      'Setz dich mit dem Rücken an die Lehne. Richte das arbeitende Knie an der Drehachse aus, fixiere das Oberschenkelpolster und leg den Unterschenkel knapp oberhalb der Ferse auf die Rolle.',
+    ],
+    movement: [
+      'Beuge das arbeitende Knie, um die Rolle nach unten und hinten zu ziehen. Kehre langsam zurück und halte das andere Bein still und von der Rolle fern.',
+    ],
+    checks: [
+      'Halte den Oberschenkel unter dem Polster sowie Becken und Rücken am Sitz. Zähle für das Bein, das die Rolle bewegt.',
+    ],
+    mistakes: [
+      'Heb das Becken nicht an, hol keinen Schwung und streck das Knie nicht ruckartig durch.',
+    ],
+  },
   'single-leg-dumbbell-rdl': {
     scope: 'Einbeiniges rumänisches Kreuzheben mit Kurzhanteln',
     setup: [

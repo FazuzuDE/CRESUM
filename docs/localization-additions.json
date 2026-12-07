@@ -6570,5 +6570,85 @@
     "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'ace-hip-extension'/ObjectLiteralExpression",
     "kind": "internal",
     "reason": "Stable kneeling glute kickback technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 671,
+    "text": "Single-Leg Seated Leg Curl",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1544,
+    "text": "mayo-leg-curl",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'seated-leg-curl'",
+    "kind": "internal",
+    "reason": "Stable single-leg seated curl technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1691,
+    "text": "Single-Leg Seated Leg Curl",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'single-leg-seated-leg-curl'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1693,
+    "text": "Sit with your back supported. Align the working knee with the machine pivot, secure the thigh pad, and rest the back of your lower leg on the roller just above the heel.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'single-leg-seated-leg-curl'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1696,
+    "text": "Bend the working knee to pull the roller down and back, then return slowly. Keep the other leg still and clear of the roller.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'single-leg-seated-leg-curl'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1699,
+    "text": "Keep your thigh under the pad and your hips and back against the seat. Log reps for the leg that moves the roller.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'single-leg-seated-leg-curl'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1702,
+    "text": "Do not lift your hips, swing the roller, or snap your knee straight.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'single-leg-seated-leg-curl'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1704,
+    "text": "mayo-leg-curl",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'single-leg-seated-leg-curl'",
+    "kind": "internal",
+    "reason": "Stable single-leg seated curl technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 594,
+    "text": "Mayo Clinic",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'mayo-leg-curl'/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Stable single-leg seated curl technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 595,
+    "text": "Seated hamstring curl with weight machine",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'mayo-leg-curl'/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Stable single-leg seated curl technique reference or approved artwork binding."
   }
 ]

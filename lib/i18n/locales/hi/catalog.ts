@@ -10,6 +10,7 @@ export default {
   'catalog.exercise.donkey-calf-raise-machine': 'डॉन्की मशीन पर काफ़ रेज़',
   'catalog.exercise.kneeling-glute-kickback-machine':
     'घुटने के बल मशीन पर ग्लूट किकबैक',
+  'catalog.exercise.single-leg-seated-leg-curl': 'बैठकर एक पैर से लेग कर्ल',
   'catalog.exercise.single-leg-dumbbell-rdl': 'डंबल से एक पैर पर रोमानियन डेडलिफ्ट',
   'catalog.exercise.bodyweight-glute-bridge': 'बॉडीवेट ग्लूट ब्रिज',
   'catalog.exercise.bodyweight-squat': 'शरीर के वजन से स्क्वाट',

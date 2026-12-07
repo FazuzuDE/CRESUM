@@ -77,6 +77,7 @@ export default {
   "catalog.exercise.bulgarian-split-squat": "Bulgarian Split Squat",
   "catalog.exercise.leg-extension": "Leg Extension",
   "catalog.exercise.lying-leg-curl": "Lying Leg Curl",
+  "catalog.exercise.single-leg-seated-leg-curl": "Single-Leg Seated Leg Curl",
   "catalog.exercise.seated-leg-curl": "Seated Leg Curl",
   "catalog.exercise.standing-leg-curl": "Standing Leg Curl",
   "catalog.exercise.glute-ham-raise": "Glute-ham raise on a GHD",

@@ -66,6 +66,16 @@ export default {
     'Giữ hông thẳng, đầu gối trụ luôn trên đệm. Ghi số lần cho chân đẩy bàn đạp.',
   'guide.kneeling-glute-kickback-machine.mistakes.0':
     'Không duỗi thẳng gối để đẩy, không xoay hông và không ưỡn thắt lưng.',
+  'guide.single-leg-seated-leg-curl.scope':
+    'Gập chân một bên trên máy ở tư thế ngồi',
+  'guide.single-leg-seated-leg-curl.setup.0':
+    'Ngồi tựa lưng vào ghế. Căn đầu gối bên tập với trục quay, cố định đệm đùi và đặt mặt sau cẳng chân lên con lăn ngay trên gót.',
+  'guide.single-leg-seated-leg-curl.movement.0':
+    'Gập gối bên tập để kéo con lăn xuống và về sau rồi từ từ trở về. Giữ chân còn lại đứng yên, không chạm con lăn.',
+  'guide.single-leg-seated-leg-curl.checks.0':
+    'Giữ đùi dưới đệm, hông và lưng sát ghế. Ghi số lần cho chân di chuyển con lăn.',
+  'guide.single-leg-seated-leg-curl.mistakes.0':
+    'Không nhấc hông, vung con lăn hoặc duỗi gối đột ngột.',
   'guide.single-leg-dumbbell-rdl.scope': 'Deadlift Romania một chân với tạ đơn',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'Cầm một quả tạ mỗi tay. Đứng trên một chân, hơi gập gối chân trụ.',

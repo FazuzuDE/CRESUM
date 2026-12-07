@@ -12,6 +12,8 @@ export default {
     'Elevação de gémeos na máquina donkey',
   'catalog.exercise.kneeling-glute-kickback-machine':
     'Pontapé para glúteos de joelhos na máquina',
+  'catalog.exercise.single-leg-seated-leg-curl':
+    'Flexão de perna unilateral na máquina sentada',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Peso morto romeno unilateral com halteres',
   'catalog.exercise.bodyweight-glute-bridge':

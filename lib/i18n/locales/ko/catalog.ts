@@ -10,6 +10,7 @@ export default {
   'catalog.exercise.donkey-calf-raise-machine': '동키 카프 레이즈 머신',
   'catalog.exercise.kneeling-glute-kickback-machine':
     '무릎 지지 글루트 킥백 머신',
+  'catalog.exercise.single-leg-seated-leg-curl': '한 다리 시티드 레그 컬',
   'catalog.exercise.single-leg-dumbbell-rdl':
     '덤벨 싱글 레그 루마니안 데드리프트',
   'catalog.exercise.bodyweight-glute-bridge': '맨몸 글루트 브리지',

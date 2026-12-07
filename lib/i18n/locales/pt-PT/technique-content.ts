@@ -68,6 +68,16 @@ export default {
     'Mantém a bacia alinhada e o joelho de apoio na almofada. Regista as repetições da perna que move a plataforma.',
   'guide.kneeling-glute-kickback-machine.mistakes.0':
     'Não estendas o joelho ativo para empurrar, não rodes a bacia nem arqueies a zona lombar.',
+  'guide.single-leg-seated-leg-curl.scope':
+    'Flexão de perna unilateral na máquina sentada',
+  'guide.single-leg-seated-leg-curl.setup.0':
+    'Senta-te com as costas apoiadas. Alinha o joelho ativo com o eixo, ajusta a almofada da coxa e coloca a parte de trás da perna sobre o rolo um pouco acima do calcanhar.',
+  'guide.single-leg-seated-leg-curl.movement.0':
+    'Flete o joelho ativo para puxar o rolo para baixo e para trás e regressa devagar. Mantém a outra perna imóvel e afastada do rolo.',
+  'guide.single-leg-seated-leg-curl.checks.0':
+    'Mantém a coxa por baixo da almofada e a bacia e as costas no assento. Regista as repetições da perna que move o rolo.',
+  'guide.single-leg-seated-leg-curl.mistakes.0':
+    'Não levantes a bacia, não ganhes balanço no rolo nem estendas o joelho de repente.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Peso morto romeno unilateral com halteres',
   'guide.single-leg-dumbbell-rdl.setup.0':

@@ -10,6 +10,8 @@ export default {
   'catalog.exercise.donkey-calf-raise-machine': 'Tåhev i donkey-maskin',
   'catalog.exercise.kneeling-glute-kickback-machine':
     'Knestående setespark i maskin',
+  'catalog.exercise.single-leg-seated-leg-curl':
+    'Sittende lårcurl med ett bein',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Ettbeins rumensk markløft med manualer',
   'catalog.exercise.bodyweight-glute-bridge': 'Seteløft med kroppsvekt',

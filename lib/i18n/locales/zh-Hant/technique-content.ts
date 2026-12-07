@@ -59,6 +59,15 @@ export default {
     '保持骨盆朝正前方，支撐膝蓋留在軟墊上。為推動踏板的那一條腿記錄次數。',
   'guide.kneeling-glute-kickback-machine.mistakes.0':
     '不要靠伸直出力腿的膝蓋來推踏板，不要轉動骨盆或過度反弓下背。',
+  'guide.single-leg-seated-leg-curl.scope': '器械坐姿單腿彎舉',
+  'guide.single-leg-seated-leg-curl.setup.0':
+    '背靠椅背坐穩。將出力腿的膝蓋對準器械轉軸，固定大腿壓墊，把小腿後方放在滾墊上，位置略高於腳跟。',
+  'guide.single-leg-seated-leg-curl.movement.0':
+    '彎曲出力腿的膝蓋，把滾墊向下和向後拉，再慢慢回到起始位置。另一條腿保持不動，不要碰到滾墊。',
+  'guide.single-leg-seated-leg-curl.checks.0':
+    '大腿留在壓墊下，臀部及背部貼住座椅。為移動滾墊的那條腿記錄次數。',
+  'guide.single-leg-seated-leg-curl.mistakes.0':
+    '不要抬起臀部、借慣性擺動滾墊或突然伸直膝蓋。',
   'guide.single-leg-dumbbell-rdl.scope': '啞鈴單腿羅馬尼亞硬舉',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '雙手各握一支啞鈴，單腳站立，支撐腿膝蓋微彎。',

@@ -66,6 +66,15 @@ export default {
     'Houd je bekken recht en de steunende knie op het kussen. Noteer de herhalingen voor het been dat de plaat beweegt.',
   'guide.kneeling-glute-kickback-machine.mistakes.0':
     'Strek de werkende knie niet om te duwen, draai je bekken niet en trek je onderrug niet hol.',
+  'guide.single-leg-seated-leg-curl.scope': 'Zittende leg curl met één been',
+  'guide.single-leg-seated-leg-curl.setup.0':
+    'Zit met je rug tegen de leuning. Lijn de werkende knie uit met de draaias, zet het dijbeenkussen vast en leg de achterkant van je onderbeen vlak boven de hiel op de rol.',
+  'guide.single-leg-seated-leg-curl.movement.0':
+    'Buig de werkende knie om de rol omlaag en naar achteren te trekken en keer langzaam terug. Houd het andere been stil en vrij van de rol.',
+  'guide.single-leg-seated-leg-curl.checks.0':
+    'Houd je bovenbeen onder het kussen en houd heupen en rug tegen de zitting. Noteer herhalingen voor het been dat de rol beweegt.',
+  'guide.single-leg-seated-leg-curl.mistakes.0':
+    'Til je heupen niet op, zwaai de rol niet en strek je knie niet schoksgewijs.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Eenbenige Roemeense deadlift met dumbbells',
   'guide.single-leg-dumbbell-rdl.setup.0':

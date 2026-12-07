@@ -66,6 +66,15 @@ export default {
     'Håll bäckenet rakt och stödknät på dynan. Registrera repetitioner för benet som flyttar plattan.',
   'guide.kneeling-glute-kickback-machine.mistakes.0':
     'Räta inte ut det arbetande knät för att trycka, vrid inte bäckenet och svanka inte.',
+  'guide.single-leg-seated-leg-curl.scope': 'Sittande lårcurl med ett ben',
+  'guide.single-leg-seated-leg-curl.setup.0':
+    'Sitt med ryggen mot stödet. Rikta det arbetande knät mot rotationsaxeln, fäst lårdynan och lägg baksidan av underbenet på rullen strax ovanför hälen.',
+  'guide.single-leg-seated-leg-curl.movement.0':
+    'Böj det arbetande knät och dra rullen nedåt och bakåt. Återgå långsamt och håll det andra benet stilla och borta från rullen.',
+  'guide.single-leg-seated-leg-curl.checks.0':
+    'Håll låret under dynan och höfter och rygg mot sätet. Registrera repetitioner för benet som flyttar rullen.',
+  'guide.single-leg-seated-leg-curl.mistakes.0':
+    'Lyft inte höfterna, svinga inte rullen och räta inte ut knät ryckigt.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumänska marklyft på ett ben med hantlar',
   'guide.single-leg-dumbbell-rdl.setup.0':

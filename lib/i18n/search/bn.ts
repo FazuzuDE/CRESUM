@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'single-leg-seated-leg-curl': [
+      'সিঙ্গেল লেগ সিটেড লেগ কার্ল',
+      'বসে এক পায়ে কার্ল',
+      'বসে এক পায়ে হ্যামস্ট্রিং কার্ল',
+    ],
     'kneeling-glute-kickback-machine': [
       'নীলিং গ্লুট কিকব্যাক',
       'হাঁটু গেড়ে গ্লুট কিকব্যাক',

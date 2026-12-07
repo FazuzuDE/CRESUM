@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'single-leg-seated-leg-curl': [
+      'uginanie nogi siedząc jednonóż',
+      'jednostronne uginanie nóg siedząc',
+      'seated leg curl jednonóż',
+    ],
     'kneeling-glute-kickback-machine': [
       'wykopy w tył w klęku',
       'kickback w klęku na maszynie',

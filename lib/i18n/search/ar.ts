@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'single-leg-seated-leg-curl': [
+      'ليج كيرل جلوس ساق واحدة',
+      'ثني رجل واحدة جالس',
+      'ثني خلفية الفخذ جالس بساق واحدة',
+    ],
     'kneeling-glute-kickback-machine': [
       'ركلة المؤخرة من الركوع',
       'ركل خلفي للعضلة الألوية على الجهاز',

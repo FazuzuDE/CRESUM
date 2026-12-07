@@ -12,6 +12,8 @@ export default {
     'Elevación de talones en máquina tipo burro',
   'catalog.exercise.kneeling-glute-kickback-machine':
     'Patada de glúteo de rodillas en máquina',
+  'catalog.exercise.single-leg-seated-leg-curl':
+    'Curl femoral sentado a una pierna',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Peso muerto rumano a una pierna con mancuernas',
   'catalog.exercise.bodyweight-glute-bridge':

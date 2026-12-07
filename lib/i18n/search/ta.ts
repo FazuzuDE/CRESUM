@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-leg-seated-leg-curl': [
+      'சிங்கிள் லெக் சீட்டட் லெக் கர்ல்',
+      'அமர்ந்த ஒற்றைக்கால் கர்ல்',
+      'அமர்ந்து ஒரு காலில் ஹாம்ஸ்ட்ரிங் கர்ல்',
+    ],
     'kneeling-glute-kickback-machine': [
       'நீலிங் குளூட் கிக்பேக்',
       'மண்டியிட்ட குளூட் கிக்பேக்',
