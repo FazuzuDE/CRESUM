@@ -136,6 +136,14 @@ Never claim completion while relevant checks fail. Clearly distinguish pre-exist
 - Keep commits focused.
 - Never discard uncommitted work just to obtain a clean tree.
 
+## Exercise PR publication
+
+- For a focused new exercise PR, include the exercise ID, scope report, and
+  validation results in the publication request. Localized labels, techniques,
+  aliases, generated catalog records, and tests are part of the exercise
+  change when the diff ties them to that ID. Follow
+  [the publication checklist](docs/EXERCISE_ADDITION_WORKFLOW.md#проверка-состава-pr-перед-публикацией).
+
 ## Application version per PR
 
 - Follow `docs/PR_VERSIONING.md`: after opening a draft PR, use its actual number
