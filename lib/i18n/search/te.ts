@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'donkey-calf-raise-machine': ['డాంకీ కాఫ్ రైజెస్', 'డాంకీ కాల్ఫ్ రేజ్', 'డాంకీ పిక్క వ్యాయామం'],
     'plate-loaded-decline-chest-press': [
       'డిక్లైన్ చెస్ట్ ప్రెస్ మెషిన్',
       'ప్లేట్ లోడెడ్ డిక్లైన్ ప్రెస్',

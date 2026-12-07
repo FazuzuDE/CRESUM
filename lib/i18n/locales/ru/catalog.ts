@@ -9,6 +9,8 @@ export default {
     'Обратная гиперэкстензия в тренажёре с валиками',
   'catalog.exercise.plate-loaded-decline-chest-press':
     'Жим от груди в тренажёре под отрицательным углом',
+  'catalog.exercise.donkey-calf-raise-machine':
+    'Подъём на носки в тренажёре «Ослик»',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Румынская тяга на одной ноге с гантелями',
   'catalog.exercise.bodyweight-glute-bridge': 'Ягодичный мостик без веса',

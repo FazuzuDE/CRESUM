@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'donkey-calf-raise-machine': [
+      'ослик',
+      'підйоми на носки осликом',
+      'підняття на носки в ослику',
+    ],
     'plate-loaded-decline-chest-press': [
       'жим під від’ємним кутом у тренажері',
       'жим на нижні груди в тренажері',

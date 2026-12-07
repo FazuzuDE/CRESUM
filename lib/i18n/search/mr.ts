@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'donkey-calf-raise-machine': [
+      'डॉन्की काफ रेज',
+      'डंकी काफ रेझ',
+      'डॉन्की पोटरी व्यायाम',
+    ],
     'plate-loaded-decline-chest-press': [
       'डिक्लाइन चेस्ट प्रेस मशीन',
       'प्लेट लोडेड डिक्लाइन प्रेस',

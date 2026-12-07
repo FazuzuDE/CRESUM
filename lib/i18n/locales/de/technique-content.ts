@@ -67,6 +67,21 @@ export default flattenTechniqueText({
       'Ziehe die Schultern nicht hoch und hebe das Becken nicht vom Sitz.',
     ],
   },
+  'donkey-calf-raise-machine': {
+    scope: 'Wadenheben an der Donkey-Maschine',
+    setup: [
+      'Stell die Fußballen auf die Stufe und lass die Fersen frei. Leg das Polster hinten ans Becken und stütz die Unterarme ab.',
+    ],
+    movement: [
+      'Drück dich auf die Fußballen hoch und senk die Fersen langsam so weit ab, wie es angenehm und kontrolliert möglich ist.',
+    ],
+    checks: [
+      'Halte die Knie leicht gebeugt und den Oberkörper ruhig. Belaste beide Fußballen gleichmäßig.',
+    ],
+    mistakes: [
+      'Federe unten nicht, schwing nicht mit der Hüfte und kipp mit den Füßen nicht nach außen.',
+    ],
+  },
   'single-leg-dumbbell-rdl': {
     scope: 'Einbeiniges rumänisches Kreuzheben mit Kurzhanteln',
     setup: [

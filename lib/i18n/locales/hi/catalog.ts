@@ -7,6 +7,7 @@ export default {
     'रोलर मशीन पर रिवर्स हाइपरएक्सटेंशन',
   'catalog.exercise.plate-loaded-decline-chest-press':
     'वेट प्लेट वाली मशीन पर डिक्लाइन चेस्ट प्रेस',
+  'catalog.exercise.donkey-calf-raise-machine': 'डॉन्की मशीन पर काफ़ रेज़',
   'catalog.exercise.single-leg-dumbbell-rdl': 'डंबल से एक पैर पर रोमानियन डेडलिफ्ट',
   'catalog.exercise.bodyweight-glute-bridge': 'बॉडीवेट ग्लूट ब्रिज',
   'catalog.exercise.bodyweight-squat': 'शरीर के वजन से स्क्वाट',

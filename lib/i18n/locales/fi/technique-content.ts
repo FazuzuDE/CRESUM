@@ -47,6 +47,15 @@ export default {
     'Pidä ranteet kyynärvarsien linjassa ja hartiat pehmusteessa.',
   'guide.plate-loaded-decline-chest-press.mistakes.0':
     'Älä kohauta hartioita tai irrota lantiota istuimesta.',
+  'guide.donkey-calf-raise-machine.scope': 'Aasipohjenousu laitteessa',
+  'guide.donkey-calf-raise-machine.setup.0':
+    'Aseta päkiät korokkeelle ja jätä kantapäät vapaiksi. Aseta pehmuste lantion takaosaa vasten ja tue kyynärvarret tukiin.',
+  'guide.donkey-calf-raise-machine.movement.0':
+    'Nouse päkiöille ja laske sitten kantapäät hitaasti niin alas kuin pystyt hallitusti ja ilman epämukavuutta.',
+  'guide.donkey-calf-raise-machine.checks.0':
+    'Pidä polvet hieman koukussa ja ylävartalo paikallaan. Jaa paine tasaisesti molemmille päkiöille.',
+  'guide.donkey-calf-raise-machine.mistakes.0':
+    'Älä jousta ala-asennossa, heiluta lantiota tai päästä nilkkoja kallistumaan ulos.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Yhden jalan romanialainen maastaveto käsipainoilla',
   'guide.single-leg-dumbbell-rdl.setup.0':

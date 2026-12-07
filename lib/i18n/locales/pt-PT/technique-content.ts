@@ -48,6 +48,16 @@ export default {
     'Alinhe os pulsos com os antebraços e mantenha os ombros no encosto.',
   'guide.plate-loaded-decline-chest-press.mistakes.0':
     'Não encolha os ombros nem levante a anca do banco.',
+  'guide.donkey-calf-raise-machine.scope':
+    'Elevação de gémeos na máquina donkey',
+  'guide.donkey-calf-raise-machine.setup.0':
+    'Coloca a parte anterior dos pés no degrau, com os calcanhares livres. Encosta a almofada à parte de trás da bacia e apoia os antebraços.',
+  'guide.donkey-calf-raise-machine.movement.0':
+    'Sobe para a ponta dos pés e baixa depois os calcanhares devagar até onde for confortável e controlado.',
+  'guide.donkey-calf-raise-machine.checks.0':
+    'Mantém os joelhos ligeiramente fletidos e o tronco estável. Faz pressão por igual com os dois pés.',
+  'guide.donkey-calf-raise-machine.mistakes.0':
+    'Não ressaltes na parte inferior, não balances a bacia nem deixes os tornozelos inclinar para fora.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Peso morto romeno unilateral com halteres',
   'guide.single-leg-dumbbell-rdl.setup.0':

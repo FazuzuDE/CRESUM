@@ -45,6 +45,15 @@ export default {
     'ให้ข้อมืออยู่แนวเดียวกับท่อนแขนและไหล่แนบพนัก',
   'guide.plate-loaded-decline-chest-press.mistakes.0':
     'อย่ายักไหล่หรือยกสะโพกออกจากเบาะ',
+  'guide.donkey-calf-raise-machine.scope': 'เขย่งปลายเท้าด้วยเครื่องดองกี',
+  'guide.donkey-calf-raise-machine.setup.0':
+    'วางหน้าเท้าบนขั้นโดยปล่อยส้นเท้าให้ขยับได้ วางเบาะที่ด้านหลังสะโพกและพักท่อนแขนบนที่รอง',
+  'guide.donkey-calf-raise-machine.movement.0':
+    'เขย่งขึ้น แล้วค่อย ๆ ลดส้นเท้าลงเท่าที่ควบคุมได้โดยไม่ฝืน',
+  'guide.donkey-calf-raise-machine.checks.0':
+    'งอเข่าเล็กน้อยและให้ลำตัวอยู่นิ่ง ลงน้ำหนักที่หน้าเท้าทั้งสองข้างเท่า ๆ กัน',
+  'guide.donkey-calf-raise-machine.mistakes.0':
+    'ไม่เด้งที่จุดต่ำสุด ไม่เหวี่ยงสะโพก และไม่ปล่อยให้ข้อเท้าพลิกออกด้านนอก',
   'guide.single-leg-dumbbell-rdl.scope': 'โรมาเนียนเดดลิฟต์ขาเดียวด้วยดัมเบล',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'ถือดัมเบลข้างละหนึ่งอัน ยืนขาเดียวและงอเข่าข้างที่รับน้ำหนักเล็กน้อย',

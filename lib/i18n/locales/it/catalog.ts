@@ -7,6 +7,8 @@ export default {
     'Iperestensione inversa alla macchina con rullo',
   'catalog.exercise.plate-loaded-decline-chest-press':
     'Chest press declinata alla macchina a dischi',
+  'catalog.exercise.donkey-calf-raise-machine':
+    'Calf raise alla macchina donkey',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Stacco rumeno su una gamba con manubri',
   'catalog.exercise.bodyweight-glute-bridge':

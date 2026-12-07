@@ -7,6 +7,7 @@ export default {
     'রোলার মেশিনে রিভার্স হাইপারএক্সটেনশন',
   'catalog.exercise.plate-loaded-decline-chest-press':
     'ওজনের প্লেট লাগানো মেশিনে ডিক্লাইন চেস্ট প্রেস',
+  'catalog.exercise.donkey-calf-raise-machine': 'ডঙ্কি মেশিনে কাফ রেইজ',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'ডাম্বেল দিয়ে এক পায়ে রোমানিয়ান ডেডলিফট',
   'catalog.exercise.bodyweight-glute-bridge': 'নিজের ওজনের গ্লুট ব্রিজ',

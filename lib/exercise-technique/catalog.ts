@@ -1652,6 +1652,23 @@ export const techniqueCatalog = {
     ],
     sources: ['hammer-strength-il-decline-chest-press'],
   },
+  'donkey-calf-raise-machine': {
+    revision: 1,
+    scope: 'Donkey Calf Raise Machine',
+    setup: [
+      'Place the balls of your feet on the step with your heels free. Set the pad against the back of your hips and rest your forearms on the supports.',
+    ],
+    movement: [
+      'Rise onto the balls of your feet, then lower your heels slowly as far as you can comfortably control.',
+    ],
+    checks: [
+      'Keep your knees softly bent and your torso steady. Press evenly through both forefeet.',
+    ],
+    mistakes: [
+      'Do not bounce at the bottom, rock your hips, or let your ankles roll outward.',
+    ],
+    sources: ['arsenal-m1-donkey-calf-raise'],
+  },
   'single-leg-dumbbell-rdl': {
     revision: 1,
     scope: 'Single-Leg Dumbbell Romanian Deadlift',

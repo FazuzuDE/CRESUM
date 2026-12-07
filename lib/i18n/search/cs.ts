@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'donkey-calf-raise-machine': [
+      'oslí výpon',
+      'oslí výpony na lýtka',
+      'donkey výpony',
+    ],
     'plate-loaded-decline-chest-press': [
       'tlak na hrudník v negativním sklonu na stroji',
       'decline chest press stroj',

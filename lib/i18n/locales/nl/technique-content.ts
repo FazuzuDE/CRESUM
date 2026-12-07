@@ -47,6 +47,15 @@ export default {
     'Houd de polsen in lijn met de onderarmen en de schouders tegen de leuning.',
   'guide.plate-loaded-decline-chest-press.mistakes.0':
     'Haal je schouders niet op en til je heupen niet van de zitting.',
+  'guide.donkey-calf-raise-machine.scope': 'Donkey calf raise op de machine',
+  'guide.donkey-calf-raise-machine.setup.0':
+    'Plaats de bal van beide voeten op de trede met de hielen vrij. Zet het kussen achter tegen je bekken en leg je onderarmen op de steunen.',
+  'guide.donkey-calf-raise-machine.movement.0':
+    'Kom op je voorvoeten omhoog en laat je hielen daarna langzaam en beheerst zakken binnen een comfortabele bewegingsuitslag.',
+  'guide.donkey-calf-raise-machine.checks.0':
+    'Houd je knieën licht gebogen en je romp stil. Verdeel de druk over beide voorvoeten.',
+  'guide.donkey-calf-raise-machine.mistakes.0':
+    'Veer onderaan niet, zwaai niet met je heupen en laat je enkels niet naar buiten kantelen.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Eenbenige Roemeense deadlift met dumbbells',
   'guide.single-leg-dumbbell-rdl.setup.0':

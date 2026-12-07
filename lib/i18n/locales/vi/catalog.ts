@@ -7,6 +7,7 @@ export default {
     'Duỗi hông ngược trên máy con lăn',
   'catalog.exercise.plate-loaded-decline-chest-press':
     'Đẩy ngực dốc xuống trên máy tạ đĩa',
+  'catalog.exercise.donkey-calf-raise-machine': 'Nhón gót trên máy donkey',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Deadlift Romania một chân với tạ đơn',
   'catalog.exercise.bodyweight-glute-bridge': 'Nâng hông nằm ngửa không tạ',

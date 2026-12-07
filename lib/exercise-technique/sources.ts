@@ -29,6 +29,12 @@ export const techniqueSources = {
     url: 'https://resources.lifefitness.com/hub/life-fitness/en-US/1000419-0001-xd_32ce9968be620066-6b5ac64-1817a3e5ec1--7f3d.ditamap?onepage=true',
     checkedOn: '2026-12-07',
   },
+  'arsenal-m1-donkey-calf-raise': {
+    publisher: 'Arsenal Strength',
+    title: 'M-1 Selectorized Donkey Calf Raise',
+    url: 'https://www.homeofthestrong.com/en/products/m-1-selectorized-donkey-calf-raise',
+    checkedOn: '2026-12-07',
+  },
   'ace-bodyweight-squat': {
     publisher: 'American Council on Exercise',
     title: 'Bodyweight Squat',

@@ -47,6 +47,15 @@ export default {
     'Hold håndleddene på linje med underarmene og skuldrene mod puden.',
   'guide.plate-loaded-decline-chest-press.mistakes.0':
     'Træk ikke skuldrene op, og løft ikke hoften fra sædet.',
+  'guide.donkey-calf-raise-machine.scope': 'Tåhævninger i donkey-maskine',
+  'guide.donkey-calf-raise-machine.setup.0':
+    'Placér forfødderne på trinnet med hælene fri. Placér puden bag på hofterne, og hvil underarmene på støtterne.',
+  'guide.donkey-calf-raise-machine.movement.0':
+    'Pres op på forfødderne, og sænk derefter hælene langsomt så langt, du kan kontrollere uden ubehag.',
+  'guide.donkey-calf-raise-machine.checks.0':
+    'Hold knæene let bøjede og overkroppen i ro. Pres jævnt gennem begge forfødder.',
+  'guide.donkey-calf-raise-machine.mistakes.0':
+    'Undgå at hoppe i bunden, svinge med hoften eller lade anklerne vippe udad.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumænsk dødløft på ét ben med håndvægte',
   'guide.single-leg-dumbbell-rdl.setup.0':

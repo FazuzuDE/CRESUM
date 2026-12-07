@@ -47,6 +47,15 @@ export default {
     '손목을 아래팔과 일직선으로 유지하고 어깨를 패드에 댑니다.',
   'guide.plate-loaded-decline-chest-press.mistakes.0':
     '어깨를 으쓱하거나 엉덩이를 좌석에서 떼지 않습니다.',
+  'guide.donkey-calf-raise-machine.scope': '동키 카프 레이즈 머신',
+  'guide.donkey-calf-raise-machine.setup.0':
+    '발 앞부분을 발판에 올리고 뒤꿈치는 자유롭게 둡니다. 패드를 골반 뒤에 대고 아래팔을 받침대에 올립니다.',
+  'guide.donkey-calf-raise-machine.movement.0':
+    '발 앞쪽으로 밀어 뒤꿈치를 들어 올린 다음 편안하게 조절할 수 있는 범위까지 천천히 내립니다.',
+  'guide.donkey-calf-raise-machine.checks.0':
+    '무릎을 살짝 굽히고 몸통을 고정합니다. 양쪽 발 앞부분에 힘을 고르게 줍니다.',
+  'guide.donkey-calf-raise-machine.mistakes.0':
+    '아래에서 반동을 주거나 골반을 흔들거나 발목이 바깥으로 꺾이지 않게 합니다.',
   'guide.single-leg-dumbbell-rdl.scope': '덤벨 싱글 레그 루마니안 데드리프트',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '양손에 덤벨을 하나씩 들고 한 발로 섭니다. 지지하는 다리의 무릎을 살짝 굽힙니다.',

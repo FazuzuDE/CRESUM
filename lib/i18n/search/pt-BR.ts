@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'donkey-calf-raise-machine': [
+      'panturrilha burrinho',
+      'panturrilhas no burrinho',
+      'elevação de gêmeos burrinho',
+    ],
     'plate-loaded-decline-chest-press': [
       'supino declinado na máquina',
       'supino declinado articulado',

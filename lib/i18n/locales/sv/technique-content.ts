@@ -47,6 +47,15 @@ export default {
     'Håll handlederna i linje med underarmarna och axlarna mot dynan.',
   'guide.plate-loaded-decline-chest-press.mistakes.0':
     'Dra inte upp axlarna och lyft inte höfterna från sätet.',
+  'guide.donkey-calf-raise-machine.scope': 'Tåhävningar i donkeymaskin',
+  'guide.donkey-calf-raise-machine.setup.0':
+    'Ställ framfötterna på steget med hälarna fria. Placera dynan mot baksidan av höfterna och vila underarmarna på stöden.',
+  'guide.donkey-calf-raise-machine.movement.0':
+    'Pressa upp på framfötterna och sänk sedan hälarna långsamt så långt du kan kontrollera bekvämt.',
+  'guide.donkey-calf-raise-machine.checks.0':
+    'Håll knäna lätt böjda och överkroppen stilla. Fördela trycket jämnt över båda framfötterna.',
+  'guide.donkey-calf-raise-machine.mistakes.0':
+    'Studsa inte i bottenläget, gunga inte med höfterna och låt inte fotlederna tippa utåt.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumänska marklyft på ett ben med hantlar',
   'guide.single-leg-dumbbell-rdl.setup.0':

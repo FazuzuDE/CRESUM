@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'donkey-calf-raise-machine': [
+      'angkat betis donkey',
+      'mesin donkey calf raises',
+      'latihan betis donkey',
+    ],
     'plate-loaded-decline-chest-press': [
       'decline chest press mesin',
       'press dada turun mesin',

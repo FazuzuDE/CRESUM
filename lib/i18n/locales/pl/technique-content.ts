@@ -47,6 +47,15 @@ export default {
     'Ustaw nadgarstki w linii przedramion i trzymaj barki przy oparciu.',
   'guide.plate-loaded-decline-chest-press.mistakes.0':
     'Nie unoś barków ani bioder z siedziska.',
+  'guide.donkey-calf-raise-machine.scope': 'Ośle wspięcia na palce na maszynie',
+  'guide.donkey-calf-raise-machine.setup.0':
+    'Oprzyj przodostopie obu stóp na stopniu, zostawiając pięty swobodne. Ustaw poduszkę za biodrami i oprzyj przedramiona.',
+  'guide.donkey-calf-raise-machine.movement.0':
+    'Wspnij się na palce, a następnie powoli obniż pięty na tyle, na ile pozwala wygodny i kontrolowany ruch.',
+  'guide.donkey-calf-raise-machine.checks.0':
+    'Utrzymuj lekko ugięte kolana i nieruchomy tułów. Rozłóż nacisk równomiernie na obie stopy.',
+  'guide.donkey-calf-raise-machine.mistakes.0':
+    'Nie odbijaj się na dole, nie kołysz biodrami i nie pozwalaj kostkom uciekać na zewnątrz.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Martwy ciąg rumuński na jednej nodze z hantlami',
   'guide.single-leg-dumbbell-rdl.setup.0':

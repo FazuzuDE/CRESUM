@@ -47,6 +47,15 @@ export default {
     'Allinea polsi e avambracci e tieni le spalle allo schienale.',
   'guide.plate-loaded-decline-chest-press.mistakes.0':
     'Non alzare le spalle e non sollevare il bacino dal sedile.',
+  'guide.donkey-calf-raise-machine.scope': 'Calf raise alla macchina donkey',
+  'guide.donkey-calf-raise-machine.setup.0':
+    'Appoggia gli avampiedi sul gradino lasciando liberi i talloni. Posiziona il cuscinetto dietro al bacino e appoggia gli avambracci sui supporti.',
+  'guide.donkey-calf-raise-machine.movement.0':
+    'Sali sulle punte e poi abbassa lentamente i talloni fin dove riesci a mantenere il controllo senza fastidio.',
+  'guide.donkey-calf-raise-machine.checks.0':
+    'Tieni le ginocchia leggermente flesse e il busto fermo. Distribuisci il carico su entrambi gli avampiedi.',
+  'guide.donkey-calf-raise-machine.mistakes.0':
+    'Non rimbalzare in basso, non oscillare con il bacino e non far cedere le caviglie verso l’esterno.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Stacco rumeno su una gamba con manubri',
   'guide.single-leg-dumbbell-rdl.setup.0':

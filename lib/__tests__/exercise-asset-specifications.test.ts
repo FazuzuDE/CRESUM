@@ -247,6 +247,7 @@ describe('exercise asset specifications', () => {
             'pendulum-squat-machine',
             'roller-reverse-hyperextension',
             'plate-loaded-decline-chest-press',
+            'donkey-calf-raise-machine',
             'single-leg-dumbbell-rdl',
             'lying-dumbbell-triceps-extension',
             'bodyweight-floor-reverse-crunch',

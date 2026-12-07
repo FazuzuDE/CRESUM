@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'donkey-calf-raise-machine': [
+      'donkey tåhävning',
+      'donkey tåhävningar',
+      'vadpress donkey',
+    ],
     'plate-loaded-decline-chest-press': [
       'nedåtriktad bröstpress',
       'decline bröstpress maskin',

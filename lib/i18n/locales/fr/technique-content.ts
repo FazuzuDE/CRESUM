@@ -71,6 +71,21 @@ export default flattenTechniqueText({
       'Ne haussez pas les épaules et ne soulevez pas le bassin du siège.',
     ],
   },
+  'donkey-calf-raise-machine': {
+    scope: 'Extensions des mollets à la machine donkey',
+    setup: [
+      'Posez l’avant des pieds sur la marche, talons libres. Placez le coussin contre l’arrière du bassin et posez les avant-bras sur les appuis.',
+    ],
+    movement: [
+      'Montez sur la pointe des pieds, puis abaissez lentement les talons dans une amplitude confortable et contrôlée.',
+    ],
+    checks: [
+      'Gardez les genoux légèrement fléchis et le buste stable. Appuyez autant sur les deux avant-pieds.',
+    ],
+    mistakes: [
+      'Ne rebondissez pas en bas, ne balancez pas le bassin et ne laissez pas les chevilles basculer vers l’extérieur.',
+    ],
+  },
   'single-leg-dumbbell-rdl': {
     scope: 'Soulevé de terre roumain sur une jambe avec haltères',
     setup: [

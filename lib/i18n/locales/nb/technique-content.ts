@@ -47,6 +47,15 @@ export default {
     'Hold håndleddene på linje med underarmene og skuldrene mot puten.',
   'guide.plate-loaded-decline-chest-press.mistakes.0':
     'Ikke trekk skuldrene opp eller løft hoftene fra setet.',
+  'guide.donkey-calf-raise-machine.scope': 'Tåhev i donkey-maskin',
+  'guide.donkey-calf-raise-machine.setup.0':
+    'Plasser forfoten på trinnet med hælene fri. Sett puten mot baksiden av hoftene, og hvil underarmene på støttene.',
+  'guide.donkey-calf-raise-machine.movement.0':
+    'Press deg opp på forfoten og senk deretter hælene rolig så langt du kan kontrollere uten ubehag.',
+  'guide.donkey-calf-raise-machine.checks.0':
+    'Hold knærne lett bøyd og overkroppen i ro. Fordel trykket jevnt på begge føttene.',
+  'guide.donkey-calf-raise-machine.mistakes.0':
+    'Ikke sprett i bunn, sving med hoftene eller la anklene tippe utover.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Ettbeins rumensk markløft med manualer',
   'guide.single-leg-dumbbell-rdl.setup.0':
