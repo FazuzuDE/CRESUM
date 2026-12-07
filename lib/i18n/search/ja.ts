@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'plate-loaded-incline-chest-press': [
+      'プレートロード式インクラインプレス',
+      'インクラインチェストプレス プレート式',
+      'ハンマーインクラインプレス',
+    ],
     'kneeling-ab-wheel-rollout': [
       '膝コロ',
       '膝つきアブローラー',

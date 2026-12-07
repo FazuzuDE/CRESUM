@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'plate-loaded-incline-chest-press': [
+      'développé incliné machine à disques',
+      'presse inclinée à disques',
+      'développé incliné Hammer Strength',
+    ],
     'kneeling-ab-wheel-rollout': [
       'roue abdominale à genoux',
       'ab wheel à genoux',

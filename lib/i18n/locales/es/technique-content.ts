@@ -107,6 +107,16 @@ export default {
     'Mantén las rodillas en el suelo y la rueda en línea recta.',
   'guide.kneeling-ab-wheel-rollout.mistakes.0':
     'Acorta el recorrido si arqueas la zona lumbar.',
+  'guide.plate-loaded-incline-chest-press.scope':
+    'Press inclinado de pecho en máquina de discos',
+  'guide.plate-loaded-incline-chest-press.setup.0':
+    'Ajusta el asiento para que los agarres queden a la altura de la parte alta del pecho.',
+  'guide.plate-loaded-incline-chest-press.movement.0':
+    'Con los pies firmes y la espalda apoyada, empuja ambos agarres hacia arriba y adelante y baja despacio.',
+  'guide.plate-loaded-incline-chest-press.checks.0':
+    'Alinea las muñecas con los antebrazos y mantén los codos un poco hacia dentro.',
+  'guide.plate-loaded-incline-chest-press.mistakes.0':
+    'No levantes la cadera ni dejes caer las palancas.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Peso muerto rumano a una pierna con mancuernas',
   'guide.single-leg-dumbbell-rdl.setup.0':

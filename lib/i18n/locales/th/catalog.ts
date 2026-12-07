@@ -16,6 +16,8 @@ export default {
   'catalog.exercise.plate-loaded-kneeling-leg-curl':
     'งอเข่าท่าคุกเข่าด้วยเครื่องใส่แผ่นน้ำหนัก',
   'catalog.exercise.kneeling-ab-wheel-rollout': 'กลิ้งลูกกลิ้งบริหารหน้าท้องท่าคุกเข่า',
+  'catalog.exercise.plate-loaded-incline-chest-press':
+    'ดันอกเฉียงขึ้นด้วยเครื่องใส่แผ่นน้ำหนัก',
   'catalog.exercise.single-leg-dumbbell-rdl': 'โรมาเนียนเดดลิฟต์ขาเดียวด้วยดัมเบล',
   'catalog.exercise.bodyweight-glute-bridge': 'กลูตบริดจ์ด้วยน้ำหนักตัว',
   'catalog.exercise.bodyweight-squat': 'สควอตด้วยน้ำหนักตัว',

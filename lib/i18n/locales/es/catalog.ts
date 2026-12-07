@@ -20,6 +20,8 @@ export default {
     'Curl femoral arrodillado en máquina de discos',
   'catalog.exercise.kneeling-ab-wheel-rollout':
     'Rodamiento con rueda abdominal de rodillas',
+  'catalog.exercise.plate-loaded-incline-chest-press':
+    'Press inclinado de pecho en máquina de discos',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Peso muerto rumano a una pierna con mancuernas',
   'catalog.exercise.bodyweight-glute-bridge':

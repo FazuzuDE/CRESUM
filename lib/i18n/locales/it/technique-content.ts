@@ -105,6 +105,16 @@ export default {
     'Mantieni le ginocchia a terra e guida la ruota in linea retta.',
   'guide.kneeling-ab-wheel-rollout.mistakes.0':
     'Riduci l’escursione se la zona lombare si inarca.',
+  'guide.plate-loaded-incline-chest-press.scope':
+    'Distensioni inclinate alla macchina a dischi',
+  'guide.plate-loaded-incline-chest-press.setup.0':
+    'Regola il sedile in modo che le impugnature partano dalla parte alta del petto.',
+  'guide.plate-loaded-incline-chest-press.movement.0':
+    'Con i piedi fermi e la schiena appoggiata, spingi le maniglie in alto e in avanti, poi abbassale lentamente.',
+  'guide.plate-loaded-incline-chest-press.checks.0':
+    'Allinea i polsi agli avambracci e tieni i gomiti leggermente verso l’interno.',
+  'guide.plate-loaded-incline-chest-press.mistakes.0':
+    'Non sollevare il bacino e non lasciare cadere le leve.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Stacco rumeno su una gamba con manubri',
   'guide.single-leg-dumbbell-rdl.setup.0':

@@ -108,6 +108,16 @@ export default {
     'Mantém os joelhos no chão e a roda em linha reta.',
   'guide.kneeling-ab-wheel-rollout.mistakes.0':
     'Encurta o movimento se a lombar arquear.',
+  'guide.plate-loaded-incline-chest-press.scope':
+    'Press inclinado de peito na máquina de discos',
+  'guide.plate-loaded-incline-chest-press.setup.0':
+    'Ajusta o banco para que as pegas fiquem à altura da parte superior do peito.',
+  'guide.plate-loaded-incline-chest-press.movement.0':
+    'Com os pés firmes e as costas apoiadas, empurra ambas as pegas para cima e para a frente. Baixa-as devagar.',
+  'guide.plate-loaded-incline-chest-press.checks.0':
+    'Mantém os pulsos alinhados com os antebraços e os cotovelos ligeiramente para dentro.',
+  'guide.plate-loaded-incline-chest-press.mistakes.0':
+    'Não levantes a bacia nem deixes cair as alavancas.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Peso morto romeno unilateral com halteres',
   'guide.single-leg-dumbbell-rdl.setup.0':

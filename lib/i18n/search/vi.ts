@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'plate-loaded-incline-chest-press': [
+      'đẩy ngực trên máy lắp đĩa',
+      'máy đẩy ngực dốc lắp bánh tạ',
+      'incline press máy hammer',
+    ],
     'kneeling-ab-wheel-rollout': [
       'con lăn tập bụng quỳ gối',
       'lăn bụng quỳ',

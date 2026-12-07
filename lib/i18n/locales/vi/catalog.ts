@@ -18,6 +18,8 @@ export default {
     'Gập chân quỳ trên máy gắn tạ đĩa',
   'catalog.exercise.kneeling-ab-wheel-rollout':
     'Lăn con lăn tập bụng ở tư thế quỳ',
+  'catalog.exercise.plate-loaded-incline-chest-press':
+    'Đẩy ngực dốc lên bằng máy lắp đĩa tạ',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Deadlift Romania một chân với tạ đơn',
   'catalog.exercise.bodyweight-glute-bridge': 'Nâng hông nằm ngửa không tạ',

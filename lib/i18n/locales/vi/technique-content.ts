@@ -105,6 +105,16 @@ export default {
     'Giữ đầu gối trên sàn và lăn theo đường thẳng.',
   'guide.kneeling-ab-wheel-rollout.mistakes.0':
     'Rút ngắn đường lăn nếu lưng dưới bị ưỡn.',
+  'guide.plate-loaded-incline-chest-press.scope':
+    'Đẩy ngực dốc lên bằng máy lắp đĩa tạ',
+  'guide.plate-loaded-incline-chest-press.setup.0':
+    'Chỉnh ghế để tay cầm bắt đầu ngang phần ngực trên.',
+  'guide.plate-loaded-incline-chest-press.movement.0':
+    'Giữ chân vững và tựa lưng. Đẩy hai tay cầm lên và ra trước rồi hạ chậm.',
+  'guide.plate-loaded-incline-chest-press.checks.0':
+    'Giữ cổ tay thẳng với cẳng tay và khuỷu hơi khép.',
+  'guide.plate-loaded-incline-chest-press.mistakes.0':
+    'Không nhấc hông khỏi ghế hoặc thả rơi tay đòn.',
   'guide.single-leg-dumbbell-rdl.scope': 'Deadlift Romania một chân với tạ đơn',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'Cầm một quả tạ mỗi tay. Đứng trên một chân, hơi gập gối chân trụ.',

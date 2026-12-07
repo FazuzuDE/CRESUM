@@ -10,6 +10,7 @@ export default {
   'catalog.exercise.single-arm-plate-loaded-shoulder-press': '挂片器械单臂肩推',
   'catalog.exercise.plate-loaded-kneeling-leg-curl': '挂片器械跪姿腿弯举',
   'catalog.exercise.kneeling-ab-wheel-rollout': '跪姿健腹轮前滚',
+  'catalog.exercise.plate-loaded-incline-chest-press': '挂片式上斜推胸',
   'catalog.exercise.single-leg-dumbbell-rdl': '哑铃单腿罗马尼亚硬拉',
   'catalog.exercise.bodyweight-glute-bridge': '自重臀桥',
   'catalog.exercise.bodyweight-squat': '徒手深蹲',

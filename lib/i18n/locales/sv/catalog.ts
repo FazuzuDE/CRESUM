@@ -16,6 +16,8 @@ export default {
   'catalog.exercise.plate-loaded-kneeling-leg-curl':
     'Knästående lårcurl i maskin med viktskivor',
   'catalog.exercise.kneeling-ab-wheel-rollout': 'Utrullning på knä med maghjul',
+  'catalog.exercise.plate-loaded-incline-chest-press':
+    'Lutande bröstpress i viktskivebelastad maskin',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Rumänska marklyft på ett ben med hantlar',
   'catalog.exercise.bodyweight-glute-bridge': 'Höftlyft med kroppsvikt',

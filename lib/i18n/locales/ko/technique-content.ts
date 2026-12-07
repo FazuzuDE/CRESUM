@@ -103,6 +103,16 @@ export default {
     '무릎을 바닥에 붙이고 롤러를 똑바로 굴립니다.',
   'guide.kneeling-ab-wheel-rollout.mistakes.0':
     '허리가 과하게 휘면 굴리는 거리를 줄입니다.',
+  'guide.plate-loaded-incline-chest-press.scope':
+    '플레이트 로드 인클라인 체스트 프레스',
+  'guide.plate-loaded-incline-chest-press.setup.0':
+    '손잡이가 윗가슴 높이에 오도록 좌석을 조절합니다.',
+  'guide.plate-loaded-incline-chest-press.movement.0':
+    '발을 단단히 딛고 등을 댄 채 손잡이를 위와 앞으로 밀고 천천히 내립니다.',
+  'guide.plate-loaded-incline-chest-press.checks.0':
+    '손목과 아래팔을 일직선으로 두고 팔꿈치는 살짝 안쪽을 향하게 합니다.',
+  'guide.plate-loaded-incline-chest-press.mistakes.0':
+    '엉덩이를 들거나 레버를 떨어뜨리지 않습니다.',
   'guide.single-leg-dumbbell-rdl.scope': '덤벨 싱글 레그 루마니안 데드리프트',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '양손에 덤벨을 하나씩 들고 한 발로 섭니다. 지지하는 다리의 무릎을 살짝 굽힙니다.',

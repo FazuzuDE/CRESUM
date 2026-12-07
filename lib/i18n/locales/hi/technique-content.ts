@@ -101,6 +101,16 @@ export default {
     'घुटनों को ज़मीन पर रखें और पहिया सीधा चलाएँ।',
   'guide.kneeling-ab-wheel-rollout.mistakes.0':
     'कमर ज़्यादा झुके तो पहिया कम दूरी तक ले जाएँ।',
+  'guide.plate-loaded-incline-chest-press.scope':
+    'प्लेट वाली मशीन पर इन्क्लाइन चेस्ट प्रेस',
+  'guide.plate-loaded-incline-chest-press.setup.0':
+    'सीट ऐसी रखें कि हैंडल छाती के ऊपरी हिस्से के पास हों।',
+  'guide.plate-loaded-incline-chest-press.movement.0':
+    'पैर मजबूती से रखें और पीठ टिकाएँ। दोनों हैंडल ऊपर और आगे धकेलकर धीरे नीचे लाएँ।',
+  'guide.plate-loaded-incline-chest-press.checks.0':
+    'कलाइयों को अग्रबाहु की सीध में और कोहनियों को थोड़ा भीतर रखें।',
+  'guide.plate-loaded-incline-chest-press.mistakes.0':
+    'कूल्हे सीट से न उठाएँ और लीवर को गिरने न दें।',
   'guide.single-leg-dumbbell-rdl.scope': 'डंबल से एक पैर पर रोमानियन डेडलिफ्ट',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'हर हाथ में एक डंबल लें। एक पैर पर खड़े हों और उसका घुटना थोड़ा मोड़ें।',

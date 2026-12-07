@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-incline-chest-press': [
+      'press inclinado com discos',
+      'supino inclinado em máquina de discos',
+      'press inclinado hammer',
+    ],
     'kneeling-ab-wheel-rollout': [
       'roda de abdominais de joelhos',
       'roda abdominal',

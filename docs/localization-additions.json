@@ -6914,5 +6914,77 @@
     "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
     "kind": "internal",
     "reason": "Stable kneeling ab wheel rollout technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 148,
+    "text": "Plate-Loaded Incline Chest Press",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1753,
+    "text": "Plate-Loaded Incline Chest Press",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'plate-loaded-incline-chest-press'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1754,
+    "text": "Set the seat so the handles start by your upper chest.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'plate-loaded-incline-chest-press'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1756,
+    "text": "With feet planted and back supported, press both handles up and forward, then lower slowly.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'plate-loaded-incline-chest-press'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1758,
+    "text": "Keep wrists in line with forearms and elbows slightly inward.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'plate-loaded-incline-chest-press'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1759,
+    "text": "Do not lift your hips or let the levers drop.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'plate-loaded-incline-chest-press'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1760,
+    "text": "hammer-strength-il-incline-press",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'plate-loaded-incline-chest-press'",
+    "kind": "internal",
+    "reason": "Stable plate-loaded incline chest press technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 70,
+    "text": "Hammer Strength",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'hammer-strength-il-incline-press'/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Stable plate-loaded incline chest press technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 71,
+    "text": "Plate-Loaded Iso-Lateral Incline Press",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'hammer-strength-il-incline-press'/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Stable plate-loaded incline chest press technique reference or approved artwork binding."
   }
 ]

@@ -20,6 +20,8 @@ export default {
     'Flexão de perna de joelhos na máquina de discos',
   'catalog.exercise.kneeling-ab-wheel-rollout':
     'Rolamento de joelhos com roda abdominal',
+  'catalog.exercise.plate-loaded-incline-chest-press':
+    'Press inclinado de peito na máquina de discos',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Peso morto romeno unilateral com halteres',
   'catalog.exercise.bodyweight-glute-bridge':

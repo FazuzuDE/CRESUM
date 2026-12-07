@@ -155,6 +155,21 @@ export default flattenTechniqueText({
     checks: ['Gardez les genoux au sol et roulez en ligne droite.'],
     mistakes: ['Réduisez l’amplitude si le bas du dos se creuse.'],
   },
+  'plate-loaded-incline-chest-press': {
+    scope: 'Développé incliné à la machine à disques',
+    setup: [
+      'Réglez le siège pour placer les poignées à hauteur du haut de la poitrine.',
+    ],
+    movement: [
+      'Pieds stables et dos en appui, poussez les poignées vers le haut et l’avant, puis redescendez lentement.',
+    ],
+    checks: [
+      'Alignez les poignets et les avant-bras. Gardez les coudes légèrement rentrés.',
+    ],
+    mistakes: [
+      'Ne décollez pas le bassin et ne laissez pas retomber les leviers.',
+    ],
+  },
   'single-leg-dumbbell-rdl': {
     scope: 'Soulevé de terre roumain sur une jambe avec haltères',
     setup: [

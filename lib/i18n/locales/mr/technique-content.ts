@@ -102,6 +102,16 @@ export default {
     'गुडघे जमिनीवर ठेवा आणि चाक सरळ फिरवा.',
   'guide.kneeling-ab-wheel-rollout.mistakes.0':
     'कंबरेला कमान पडल्यास कमी अंतरापर्यंत चाक न्या.',
+  'guide.plate-loaded-incline-chest-press.scope':
+    'प्लेट लावलेल्या यंत्रावर इनक्लाइन चेस्ट प्रेस',
+  'guide.plate-loaded-incline-chest-press.setup.0':
+    'हँडल छातीच्या वरच्या भागाशी येतील असे आसन जुळवा.',
+  'guide.plate-loaded-incline-chest-press.movement.0':
+    'पाय स्थिर ठेवा व पाठ टेकवा. दोन्ही हँडल वर आणि पुढे दाबा, मग हळू खाली आणा.',
+  'guide.plate-loaded-incline-chest-press.checks.0':
+    'मनगटे आणि पुढचे हात एका रेषेत ठेवा; कोपरे किंचित आत असू द्या.',
+  'guide.plate-loaded-incline-chest-press.mistakes.0':
+    'नितंब आसनावरून उचलू नका किंवा लीव्हर खाली पडू देऊ नका.',
   'guide.single-leg-dumbbell-rdl.scope': 'डंबेलसह एका पायावर रोमानियन डेडलिफ्ट',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'प्रत्येक हातात एक डंबेल धरा. एका पायावर उभे राहा आणि त्या पायाचा गुडघा थोडा वाकवा.',

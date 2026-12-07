@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-incline-chest-press': [
+      'เครื่องดันอกเฉียงใส่แผ่น',
+      'ดันอกบนเครื่องแผ่นน้ำหนัก',
+      'อินไคลน์เชสต์เพรสแฮมเมอร์',
+    ],
     'kneeling-ab-wheel-rollout': [
       'ลูกกลิ้งหน้าท้องคุกเข่า',
       'ลูกกลิ้งลดหน้าท้องท่าคุกเข่า',

@@ -104,6 +104,16 @@ export default {
     'Hold knærne på gulvet og før hjulet rett frem.',
   'guide.kneeling-ab-wheel-rollout.mistakes.0':
     'Gjør bevegelsen kortere hvis korsryggen svaier.',
+  'guide.plate-loaded-incline-chest-press.scope':
+    'Skrå brystpress i skivebelastet apparat',
+  'guide.plate-loaded-incline-chest-press.setup.0':
+    'Still inn setet slik at håndtakene starter ved øvre del av brystet.',
+  'guide.plate-loaded-incline-chest-press.movement.0':
+    'Støtt ryggen og hold føttene stødig. Press håndtakene opp og frem og senk rolig.',
+  'guide.plate-loaded-incline-chest-press.checks.0':
+    'Hold håndleddene i linje med underarmene og albuene litt inn.',
+  'guide.plate-loaded-incline-chest-press.mistakes.0':
+    'Ikke løft hoftene fra setet eller slipp armene på apparatet ned.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Ettbeins rumensk markløft med manualer',
   'guide.single-leg-dumbbell-rdl.setup.0':

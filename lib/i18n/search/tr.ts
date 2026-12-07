@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'plate-loaded-incline-chest-press': [
+      'plakalı eğimli göğüs presi',
+      'plaka yüklemeli incline press',
+      'hammer incline chest press',
+    ],
     'kneeling-ab-wheel-rollout': [
       'diz üstü karın tekerleği',
       'karın egzersiz tekerleği',

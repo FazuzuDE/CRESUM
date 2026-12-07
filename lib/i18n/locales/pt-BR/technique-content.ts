@@ -108,6 +108,16 @@ export default {
     'Mantenha os joelhos no chão e role em linha reta.',
   'guide.kneeling-ab-wheel-rollout.mistakes.0':
     'Reduza a amplitude se a lombar arquear.',
+  'guide.plate-loaded-incline-chest-press.scope':
+    'Supino inclinado na máquina com anilhas',
+  'guide.plate-loaded-incline-chest-press.setup.0':
+    'Ajuste o banco para que as manoplas comecem na altura da parte superior do peito.',
+  'guide.plate-loaded-incline-chest-press.movement.0':
+    'Apoie os pés e as costas, empurre as manoplas para cima e para a frente e baixe devagar.',
+  'guide.plate-loaded-incline-chest-press.checks.0':
+    'Mantenha os punhos alinhados aos antebraços e os cotovelos levemente para dentro.',
+  'guide.plate-loaded-incline-chest-press.mistakes.0':
+    'Não tire o quadril do assento nem solte as alavancas na descida.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Levantamento terra romeno unilateral com halteres',
   'guide.single-leg-dumbbell-rdl.setup.0':

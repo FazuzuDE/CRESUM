@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-incline-chest-press': [
+      'skrå brystpres med vægtskiver',
+      'skrå maskinpres med skiver',
+      'hammer incline press',
+    ],
     'kneeling-ab-wheel-rollout': [
       'mavehjul på knæ',
       'udrulning med ab wheel',

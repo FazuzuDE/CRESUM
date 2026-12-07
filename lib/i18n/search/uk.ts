@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'plate-loaded-incline-chest-press': [
+      'похилий жим у важільному тренажері',
+      'жим під кутом у хамері',
+      'жим на верх грудей у хамері',
+    ],
     'kneeling-ab-wheel-rollout': [
       'ролик для преса',
       'викочування з колін',

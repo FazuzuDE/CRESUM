@@ -104,6 +104,16 @@ export default {
     'Håll knäna i golvet och rulla rakt.',
   'guide.kneeling-ab-wheel-rollout.mistakes.0':
     'Korta rörelsen om ländryggen svankar.',
+  'guide.plate-loaded-incline-chest-press.scope':
+    'Lutande bröstpress i viktskivebelastad maskin',
+  'guide.plate-loaded-incline-chest-press.setup.0':
+    'Ställ in sitsen så att handtagen börjar vid övre delen av bröstet.',
+  'guide.plate-loaded-incline-chest-press.movement.0':
+    'Med fötterna stadigt och ryggen stödd, pressa handtagen uppåt och framåt. Sänk långsamt.',
+  'guide.plate-loaded-incline-chest-press.checks.0':
+    'Håll handlederna i linje med underarmarna och armbågarna något inåt.',
+  'guide.plate-loaded-incline-chest-press.mistakes.0':
+    'Lyft inte höften från sitsen och släpp inte ner hävarmarna.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumänska marklyft på ett ben med hantlar',
   'guide.single-leg-dumbbell-rdl.setup.0':

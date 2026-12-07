@@ -18,6 +18,8 @@ export default {
     'Plaka yüklemeli makinede diz üstü leg curl',
   'catalog.exercise.kneeling-ab-wheel-rollout':
     'Diz Üstünde Karın Tekerleğiyle İleri Yuvarlanma',
+  'catalog.exercise.plate-loaded-incline-chest-press':
+    'Plaka Yüklemeli Makinede Eğimli Göğüs Presi',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Dambıllarla tek bacak Romen deadlift',
   'catalog.exercise.bodyweight-glute-bridge': 'Vücut ağırlığıyla kalça köprüsü',

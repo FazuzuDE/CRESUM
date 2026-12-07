@@ -16,6 +16,8 @@ export default {
   'catalog.exercise.plate-loaded-kneeling-leg-curl':
     'Knælende leg curl i maskine med vægtskiver',
   'catalog.exercise.kneeling-ab-wheel-rollout': 'Udrulning med mavehjul på knæ',
+  'catalog.exercise.plate-loaded-incline-chest-press':
+    'Skrå brystpres i skivebelastet maskine',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Rumænsk dødløft på ét ben med håndvægte',
   'catalog.exercise.bodyweight-glute-bridge': 'Hofteløft med kropsvægt',

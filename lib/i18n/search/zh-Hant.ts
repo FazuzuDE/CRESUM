@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-incline-chest-press': [
+      '掛片上斜推胸',
+      '槓片式上斜胸推',
+      '上斜悍馬推胸',
+    ],
     'kneeling-ab-wheel-rollout': ['跪姿健腹輪', '跪姿腹肌輪', '跪姿滾輪練腹'],
     'plate-loaded-kneeling-leg-curl': [
       '跪姿腿彎舉',

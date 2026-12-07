@@ -104,6 +104,16 @@ export default {
     'گھٹنے فرش پر رکھیں اور پہیہ سیدھا چلائیں۔',
   'guide.kneeling-ab-wheel-rollout.mistakes.0':
     'کمر میں خم آنے لگے تو پہیہ کم فاصلے تک لے جائیں۔',
+  'guide.plate-loaded-incline-chest-press.scope':
+    'پلیٹوں والی مشین پر انکلائن چیسٹ پریس',
+  'guide.plate-loaded-incline-chest-press.setup.0':
+    'نشست اس طرح درست کریں کہ ہینڈل سینے کے اوپری حصے کے سامنے ہوں۔',
+  'guide.plate-loaded-incline-chest-press.movement.0':
+    'پاؤں جما کر کمر کو سہارا دیں۔ دونوں ہینڈل اوپر اور آگے دھکیلیں، پھر آہستہ نیچے لائیں۔',
+  'guide.plate-loaded-incline-chest-press.checks.0':
+    'کلائیوں کو بازوؤں کے نچلے حصے کی سیدھ میں اور کہنیوں کو قدرے اندر رکھیں۔',
+  'guide.plate-loaded-incline-chest-press.mistakes.0':
+    'کولہوں کو نشست سے نہ اٹھائیں اور لیور نہ گرنے دیں۔',
   'guide.single-leg-dumbbell-rdl.scope': 'ایک ٹانگ پر ڈمبل رومانی ڈیڈ لفٹ',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'ہر ہاتھ میں ایک ڈمبل لیں۔ ایک پاؤں پر کھڑے ہوں اور سہارا دینے والا گھٹنا ذرا موڑیں۔',

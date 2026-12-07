@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-incline-chest-press': [
+      'பிளேட் லோடட் இன்க்லைன் பிரஸ்',
+      'தகடு இயந்திர சாய்வு செஸ்ட் பிரஸ்',
+      'ஹாமர் இன்க்லைன் பிரஸ்',
+    ],
     'kneeling-ab-wheel-rollout': [
       'முழங்காலில் ஆப் வீல்',
       'வயிற்று ரோலர்',

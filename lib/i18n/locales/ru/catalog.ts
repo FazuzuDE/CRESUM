@@ -21,6 +21,8 @@ export default {
     'Сгибание ноги с опорой на колено в дисковом тренажёре',
   'catalog.exercise.kneeling-ab-wheel-rollout':
     'Выкаты с роликом для пресса с колен',
+  'catalog.exercise.plate-loaded-incline-chest-press':
+    'Жим от груди в наклонном рычажном тренажёре',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Румынская тяга на одной ноге с гантелями',
   'catalog.exercise.bodyweight-glute-bridge': 'Ягодичный мостик без веса',

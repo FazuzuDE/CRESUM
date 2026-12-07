@@ -102,6 +102,16 @@ export default {
     'হাঁটু মেঝেতে রাখুন এবং চাকা সোজা চালান।',
   'guide.kneeling-ab-wheel-rollout.mistakes.0':
     'কোমর বেঁকে গেলে কম দূরত্বে চাকা ঠেলুন।',
+  'guide.plate-loaded-incline-chest-press.scope':
+    'প্লেট লাগানো মেশিনে ইনক্লাইন চেস্ট প্রেস',
+  'guide.plate-loaded-incline-chest-press.setup.0':
+    'হাতল যেন বুকের ওপরের অংশের কাছে থাকে, সেভাবে আসন ঠিক করুন।',
+  'guide.plate-loaded-incline-chest-press.movement.0':
+    'পা স্থির রেখে পিঠ ঠেকান। দুই হাতল ওপর ও সামনে ঠেলুন, তারপর ধীরে নামান।',
+  'guide.plate-loaded-incline-chest-press.checks.0':
+    'কবজি বাহুর নিচের অংশের সঙ্গে সোজা রাখুন এবং কনুই সামান্য ভেতরে রাখুন।',
+  'guide.plate-loaded-incline-chest-press.mistakes.0':
+    'আসন থেকে নিতম্ব তুলবেন না বা লিভার ছেড়ে দেবেন না।',
   'guide.single-leg-dumbbell-rdl.scope':
     'ডাম্বেল দিয়ে এক পায়ে রোমানিয়ান ডেডলিফট',
   'guide.single-leg-dumbbell-rdl.setup.0':

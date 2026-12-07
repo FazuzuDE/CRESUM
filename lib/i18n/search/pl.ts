@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'plate-loaded-incline-chest-press': [
+      'wyciskanie skos maszyna na talerze',
+      'wyciskanie skośne na hammerze',
+      'incline chest press na talerze',
+    ],
     'kneeling-ab-wheel-rollout': [
       'kółko do brzucha',
       'wałek do brzucha w klęku',

@@ -253,6 +253,7 @@ describe('exercise asset specifications', () => {
             'single-arm-plate-loaded-shoulder-press',
             'plate-loaded-kneeling-leg-curl',
             'kneeling-ab-wheel-rollout',
+            'plate-loaded-incline-chest-press',
             'single-leg-dumbbell-rdl',
             'lying-dumbbell-triceps-extension',
             'bodyweight-floor-reverse-crunch',

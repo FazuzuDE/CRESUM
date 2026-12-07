@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'plate-loaded-incline-chest-press': [
+      'plate loaded incline press',
+      'iso lateral incline chest press',
+      'incline lever chest press',
+      'incline plate machine press',
+    ],
     'kneeling-ab-wheel-rollout': [
       'ab wheel rollout',
       'ab roller rollout',

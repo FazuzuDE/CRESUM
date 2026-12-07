@@ -18,6 +18,8 @@ export default {
     'எடைத் தட்டு இயந்திரத்தில் மண்டியிட்டு லெக் கர்ல்',
   'catalog.exercise.kneeling-ab-wheel-rollout':
     'முழங்காலில் வயிற்றுப் பயிற்சி சக்கர உருட்டல்',
+  'catalog.exercise.plate-loaded-incline-chest-press':
+    'எடைத் தகடு இயந்திரத்தில் சாய்வு மார்பு அழுத்தம்',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'டம்பல்களுடன் ஒரு கால் ருமேனிய டெட்லிஃப்ட்',
   'catalog.exercise.bodyweight-glute-bridge': 'உடல் எடையுடன் குளூட் பிரிட்ஜ்',

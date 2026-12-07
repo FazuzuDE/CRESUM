@@ -21,6 +21,8 @@ export default {
     'Згинання ноги з опорою на коліно в дисковому тренажері',
   'catalog.exercise.kneeling-ab-wheel-rollout':
     'Викочування ролика для преса з колін',
+  'catalog.exercise.plate-loaded-incline-chest-press':
+    'Жим від грудей у похилому важільному тренажері',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Румунська тяга на одній нозі з гантелями',
   'catalog.exercise.bodyweight-glute-bridge': 'Сідничний місток без ваги',

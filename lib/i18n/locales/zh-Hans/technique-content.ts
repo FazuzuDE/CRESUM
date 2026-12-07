@@ -94,6 +94,15 @@ export default {
   'guide.kneeling-ab-wheel-rollout.checks.0':
     '膝盖不离地，保持轮子沿直线移动。',
   'guide.kneeling-ab-wheel-rollout.mistakes.0': '如果腰部反弓，缩短前滚距离。',
+  'guide.plate-loaded-incline-chest-press.scope': '挂片式上斜推胸',
+  'guide.plate-loaded-incline-chest-press.setup.0':
+    '调节座椅，使手柄起始位置与上胸齐平。',
+  'guide.plate-loaded-incline-chest-press.movement.0':
+    '双脚踩稳，背部贴靠垫，将双手柄向前上方推起，再慢慢放低。',
+  'guide.plate-loaded-incline-chest-press.checks.0':
+    '保持手腕与前臂成一直线，肘部略向内收。',
+  'guide.plate-loaded-incline-chest-press.mistakes.0':
+    '不要让臀部离开座椅，也不要让杠杆直接落下。',
   'guide.single-leg-dumbbell-rdl.scope': '哑铃单腿罗马尼亚硬拉',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '双手各握一只哑铃，单脚站立，支撑腿膝盖微屈。',

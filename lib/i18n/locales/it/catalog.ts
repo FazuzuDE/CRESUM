@@ -18,6 +18,8 @@ export default {
     'Leg curl in ginocchio alla macchina a dischi',
   'catalog.exercise.kneeling-ab-wheel-rollout':
     'Estensione in ginocchio con ruota per addominali',
+  'catalog.exercise.plate-loaded-incline-chest-press':
+    'Distensioni inclinate alla macchina a dischi',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Stacco rumeno su una gamba con manubri',
   'catalog.exercise.bodyweight-glute-bridge':

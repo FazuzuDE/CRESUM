@@ -1748,6 +1748,17 @@ export const techniqueCatalog = {
     mistakes: ['If your lower back arches, shorten the rollout.'],
     sources: ['nsca-kneeling-ab-wheel-rollout', 'escamilla-power-wheel-emg'],
   },
+  'plate-loaded-incline-chest-press': {
+    revision: 1,
+    scope: 'Plate-Loaded Incline Chest Press',
+    setup: ['Set the seat so the handles start by your upper chest.'],
+    movement: [
+      'With feet planted and back supported, press both handles up and forward, then lower slowly.',
+    ],
+    checks: ['Keep wrists in line with forearms and elbows slightly inward.'],
+    mistakes: ['Do not lift your hips or let the levers drop.'],
+    sources: ['hammer-strength-il-incline-press'],
+  },
   'single-leg-dumbbell-rdl': {
     revision: 1,
     scope: 'Single-Leg Dumbbell Romanian Deadlift',

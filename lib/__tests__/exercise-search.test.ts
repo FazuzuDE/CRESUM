@@ -1278,3 +1278,23 @@ it('finds kneeling ab wheel rollout in all locales without redirecting nearby co
   );
   expect(ids('планка', 'ru')[0]).toBe('plank');
 });
+
+it('finds plate-loaded incline chest press in all locales without redirecting nearby chest presses', () => {
+  const id = 'plate-loaded-incline-chest-press';
+  for (const locale of Object.keys(localeRegistry) as AppLocale[]) {
+    const title =
+      catalogs[locale]['catalog.exercise.plate-loaded-incline-chest-press'];
+    expect(title).toBeTruthy();
+    for (const query of [title, ...searchAliases[locale].exercise[id]]) {
+      expect({ query, locale, id: ids(query, locale)[0] }).toEqual({
+        query,
+        locale,
+        id,
+      });
+    }
+  }
+  expect(ids('incline smith press', 'en')[0]).toBe(
+    'incline-smith-machine-press',
+  );
+  expect(ids('incline dumbbell press', 'en')[0]).toBe('incline-dumbbell-press');
+});
