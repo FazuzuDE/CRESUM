@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'seated-plate-loaded-pullover': [
+      'Pullover an der Maschine',
+      'Überzüge sitzend am Gerät',
+      'Pullover mit Hantelscheiben',
+      'Hebel-Pullover',
+    ],
     'single-leg-dumbbell-rdl': [
       'einbeiniges Kurzhantel-RDL',
       'rumänisches Kreuzheben auf einem Bein mit Hanteln',

@@ -1,4 +1,14 @@
 export default {
+  'guide.seated-plate-loaded-pullover.scope':
+    'Przenoszenie ramion siedząc na maszynie na talerze',
+  'guide.seated-plate-loaded-pullover.setup.0':
+    'Oprzyj plecy o oparcie i ustaw stopy płasko. Chwyć wygięty uchwyt nad głową z lekko ugiętymi łokciami.',
+  'guide.seated-plate-loaded-pullover.movement.0':
+    'Pociągnij uchwyt po łuku w przód i w dół ku dolnej części klatki. Wróć powoli.',
+  'guide.seated-plate-loaded-pullover.checks.0':
+    'Trzymaj plecy przy oparciu i łokcie lekko ugięte.',
+  'guide.seated-plate-loaded-pullover.mistakes.0':
+    'Nie wyginaj odcinka lędźwiowego i nie wymuszaj rozciągania.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Martwy ciąg rumuński na jednej nodze z hantlami',
   'guide.single-leg-dumbbell-rdl.setup.0':

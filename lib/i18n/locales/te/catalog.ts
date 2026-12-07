@@ -1,4 +1,6 @@
 export default {
+  'catalog.exercise.seated-plate-loaded-pullover':
+    'వెయిట్ ప్లేట్ల యంత్రంపై కూర్చుని పుల్‌ఓవర్',
   'catalog.exercise.single-leg-dumbbell-rdl': 'డంబెల్స్‌తో ఒక కాలిపై రొమేనియన్ డెడ్‌లిఫ్ట్',
   'catalog.exercise.bodyweight-glute-bridge': 'శరీర బరువుతో గ్లూట్ బ్రిడ్జ్',
   'catalog.exercise.bodyweight-squat': 'శరీర బరువుతో స్క్వాట్',

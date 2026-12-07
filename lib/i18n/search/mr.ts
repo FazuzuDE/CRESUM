@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'seated-plate-loaded-pullover': [
+      'बसून मशीन पुलओव्हर',
+      'प्लेट लोडेड पुलओव्हर',
+      'लीव्हर पुलओव्हर',
+    ],
     'single-leg-dumbbell-rdl': [
       'एका पायावर डंबेल आरडीएल',
       'सिंगल लेग डंबेल रोमानियन डेडलिफ्ट',

@@ -1,4 +1,13 @@
 export default {
+  'guide.seated-plate-loaded-pullover.scope': 'वेट प्लेट वाली मशीन पर बैठकर पुलओवर',
+  'guide.seated-plate-loaded-pullover.setup.0':
+    'पीठ पैड से लगाएँ और दोनों पैर ज़मीन पर रखें। कोहनियाँ थोड़ी मोड़कर सिर के ऊपर घुमावदार हैंडल पकड़ें।',
+  'guide.seated-plate-loaded-pullover.movement.0':
+    'हैंडल को चाप में आगे और नीचे, सीने के निचले हिस्से की ओर खींचें। धीरे लौटाएँ।',
+  'guide.seated-plate-loaded-pullover.checks.0':
+    'पीठ पैड पर और कोहनियाँ हल्की मुड़ी रखें।',
+  'guide.seated-plate-loaded-pullover.mistakes.0':
+    'कमर को न मोड़ें और ज़ोर लगाकर खिंचाव न बढ़ाएँ।',
   'guide.single-leg-dumbbell-rdl.scope': 'डंबल से एक पैर पर रोमानियन डेडलिफ्ट',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'हर हाथ में एक डंबल लें। एक पैर पर खड़े हों और उसका घुटना थोड़ा मोड़ें।',

@@ -1,4 +1,14 @@
 export default {
+  'guide.seated-plate-loaded-pullover.scope':
+    'Kéo tay qua đầu khi ngồi trên máy dùng đĩa tạ',
+  'guide.seated-plate-loaded-pullover.setup.0':
+    'Tựa lưng và đặt hai bàn chân phẳng trên sàn. Nắm tay cầm cong trên đầu, khuỷu tay hơi gập.',
+  'guide.seated-plate-loaded-pullover.movement.0':
+    'Kéo tay cầm theo cung tròn về trước và xuống về phía ngực dưới. Từ từ đưa trở lại.',
+  'guide.seated-plate-loaded-pullover.checks.0':
+    'Giữ lưng sát đệm và khuỷu tay hơi gập.',
+  'guide.seated-plate-loaded-pullover.mistakes.0':
+    'Không ưỡn thắt lưng hay cố kéo giãn quá mức.',
   'guide.single-leg-dumbbell-rdl.scope': 'Deadlift Romania một chân với tạ đơn',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'Cầm một quả tạ mỗi tay. Đứng trên một chân, hơi gập gối chân trụ.',

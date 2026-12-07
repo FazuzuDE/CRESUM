@@ -1,5 +1,16 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'seated-plate-loaded-pullover': {
+    scope: 'Sitzender Überzug an der scheibenbeladenen Maschine',
+    setup: [
+      'Lehne den Rücken an und stelle beide Füße flach auf. Greife den gebogenen Griff über dem Kopf mit leicht gebeugten Ellbogen.',
+    ],
+    movement: [
+      'Ziehe den Griff im Bogen nach vorn und unten zur unteren Brust. Führe ihn langsam zurück.',
+    ],
+    checks: ['Halte den Rücken am Polster und die Ellbogen leicht gebeugt.'],
+    mistakes: ['Vermeide ein Hohlkreuz und erzwinge keine stärkere Dehnung.'],
+  },
   'single-leg-dumbbell-rdl': {
     scope: 'Einbeiniges rumänisches Kreuzheben mit Kurzhanteln',
     setup: [

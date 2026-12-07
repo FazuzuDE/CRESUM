@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'seated-plate-loaded-pullover': [
+      'বসে মেশিন পুলওভার',
+      'প্লেট লোডেড পুলওভার',
+      'লিভার পুলওভার মেশিন',
+    ],
     'single-leg-dumbbell-rdl': [
       'এক পায়ে ডাম্বেল আরডিএল',
       'সিঙ্গেল লেগ ডাম্বেল রোমানিয়ান ডেডলিফট',

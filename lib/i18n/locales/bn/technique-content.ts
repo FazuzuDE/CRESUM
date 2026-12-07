@@ -1,4 +1,14 @@
 export default {
+  'guide.seated-plate-loaded-pullover.scope':
+    'ওজনের প্লেট লাগানো মেশিনে বসে পুলওভার',
+  'guide.seated-plate-loaded-pullover.setup.0':
+    'পিঠ প্যাডে ঠেকিয়ে দুই পা মেঝেতে রাখুন। কনুই সামান্য ভাঁজ করে মাথার ওপরের বাঁকা হাতল ধরুন।',
+  'guide.seated-plate-loaded-pullover.movement.0':
+    'হাতলটি বাঁকা পথে সামনে ও নিচে বুকের নিচের দিকে টানুন। ধীরে ফেরান।',
+  'guide.seated-plate-loaded-pullover.checks.0':
+    'পিঠ প্যাডে লাগিয়ে কনুই সামান্য ভাঁজ করে রাখুন।',
+  'guide.seated-plate-loaded-pullover.mistakes.0':
+    'কোমর বাঁকাবেন না বা জোর করে বেশি প্রসারিত করবেন না।',
   'guide.single-leg-dumbbell-rdl.scope':
     'ডাম্বেল দিয়ে এক পায়ে রোমানিয়ান ডেডলিফট',
   'guide.single-leg-dumbbell-rdl.setup.0':

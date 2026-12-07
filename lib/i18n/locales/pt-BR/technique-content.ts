@@ -1,4 +1,14 @@
 export default {
+  'guide.seated-plate-loaded-pullover.scope':
+    'Pullover sentado na máquina com anilhas',
+  'guide.seated-plate-loaded-pullover.setup.0':
+    'Apoie as costas no encosto e os pés no chão. Segure a alça curva acima da cabeça com os cotovelos levemente flexionados.',
+  'guide.seated-plate-loaded-pullover.movement.0':
+    'Puxe a alça para frente e para baixo em arco, em direção à parte inferior do peito. Volte devagar.',
+  'guide.seated-plate-loaded-pullover.checks.0':
+    'Mantenha as costas apoiadas e os cotovelos levemente flexionados.',
+  'guide.seated-plate-loaded-pullover.mistakes.0':
+    'Não arqueie a lombar nem force o alongamento.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Levantamento terra romeno unilateral com halteres',
   'guide.single-leg-dumbbell-rdl.setup.0':

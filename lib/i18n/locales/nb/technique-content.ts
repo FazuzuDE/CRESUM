@@ -1,4 +1,14 @@
 export default {
+  'guide.seated-plate-loaded-pullover.scope':
+    'Sittende pullover i skivebelastet maskin',
+  'guide.seated-plate-loaded-pullover.setup.0':
+    'Sitt med ryggen mot puten og begge føttene flatt i gulvet. Grip det buede håndtaket over hodet med lett bøyde albuer.',
+  'guide.seated-plate-loaded-pullover.movement.0':
+    'Trekk håndtaket fram og ned i en bue mot nedre del av brystet. Før det rolig tilbake.',
+  'guide.seated-plate-loaded-pullover.checks.0':
+    'Hold ryggen mot puten og albuene lett bøyd.',
+  'guide.seated-plate-loaded-pullover.mistakes.0':
+    'Ikke svai i korsryggen eller tving fram mer strekk.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Ettbeins rumensk markløft med manualer',
   'guide.single-leg-dumbbell-rdl.setup.0':

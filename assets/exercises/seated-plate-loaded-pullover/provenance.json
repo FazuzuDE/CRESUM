@@ -1,0 +1,41 @@
+{
+  "exerciseId": "seated-plate-loaded-pullover",
+  "revision": 1,
+  "approvalDate": "2026-12-07",
+  "sourceStatus": "Owner-approved CRESUM frames. Preview order differed from movement phase labels; overhead is the movement start. The manufacturer source is a comparable machine, not a confirmed identity.",
+  "techniqueReference": "https://www.panattasport.com/en/freeweight-one/pullover-machine/",
+  "export": {
+    "width": 887,
+    "height": 887,
+    "format": "webp",
+    "quality": 92,
+    "effort": 6,
+    "resized": false
+  },
+  "frames": [
+    {
+      "original": "Pullover-male-start-v2.png",
+      "originalSha256": "86c82c7a3a38b67613c6d2f48bdb581b193f53c54374a36a9aefae864b435d7a",
+      "asset": "assets/exercises/seated-plate-loaded-pullover/start.webp",
+      "assetSha256": "dc8714e345a38260ff5b6c08424edd090bd0d2b52e517de2247c53ecd52e29bc"
+    },
+    {
+      "original": "Pullover-male-finish.png",
+      "originalSha256": "511e082cab0fe0958bc397d7b7ea526ef15851eecb08f744dcaa6bb8c10f79cf",
+      "asset": "assets/exercises/seated-plate-loaded-pullover/finish.webp",
+      "assetSha256": "e9f123ed1d3555854fbd747ac0c647db0eee9efe73f0876cfb1e5c9f9c5ca313"
+    },
+    {
+      "original": "Pullover-female-start-v2.png",
+      "originalSha256": "51e2ab1924dba4b8b029b6d8c42ead16457cbe8e5c405fce356c63d8bca83992",
+      "asset": "assets/exercises/seated-plate-loaded-pullover/female/start.webp",
+      "assetSha256": "7f8c526df46f9bc44996e66bbd5cac3913568c66920fd91280b8befab0594fa9"
+    },
+    {
+      "original": "Pullover-female-finish.png",
+      "originalSha256": "3fc538e47140b7e43005dc77ae1bae6a8431e95059118ba8455031db6b55c5da",
+      "asset": "assets/exercises/seated-plate-loaded-pullover/female/finish.webp",
+      "assetSha256": "5ef6c4e90def7cacb28226ed0818e8a7be6c87d6061b284fcce239b61241319c"
+    }
+  ]
+}

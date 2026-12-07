@@ -1,4 +1,14 @@
 export default {
+  'guide.seated-plate-loaded-pullover.scope':
+    'Pullover da seduti alla macchina a dischi',
+  'guide.seated-plate-loaded-pullover.setup.0':
+    'Appoggia la schiena allo schienale e i piedi a terra. Impugna la maniglia curva sopra la testa con i gomiti leggermente flessi.',
+  'guide.seated-plate-loaded-pullover.movement.0':
+    'Porta la maniglia avanti e in basso ad arco verso la parte inferiore del petto. Torna lentamente.',
+  'guide.seated-plate-loaded-pullover.checks.0':
+    'Mantieni la schiena appoggiata e i gomiti leggermente flessi.',
+  'guide.seated-plate-loaded-pullover.mistakes.0':
+    'Non inarcare la zona lombare e non forzare l’allungamento.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Stacco rumeno su una gamba con manubri',
   'guide.single-leg-dumbbell-rdl.setup.0':

@@ -1,4 +1,14 @@
 export default {
+  'guide.seated-plate-loaded-pullover.scope':
+    'プレート式マシンで座って行うプルオーバー',
+  'guide.seated-plate-loaded-pullover.setup.0':
+    '背もたれに背中をつけ、両足を床につけます。肘を軽く曲げ、頭上の曲がったハンドルを握ります。',
+  'guide.seated-plate-loaded-pullover.movement.0':
+    'ハンドルを弧を描くように前方から胸の下部に向けて引き下ろし、ゆっくり戻します。',
+  'guide.seated-plate-loaded-pullover.checks.0':
+    '背中をパッドにつけたまま、肘の軽い曲げを保ちます。',
+  'guide.seated-plate-loaded-pullover.mistakes.0':
+    '腰を反らしたり、無理に深く伸ばしたりしないでください。',
   'guide.single-leg-dumbbell-rdl.scope':
     'ダンベル・片脚ルーマニアンデッドリフト',
   'guide.single-leg-dumbbell-rdl.setup.0':

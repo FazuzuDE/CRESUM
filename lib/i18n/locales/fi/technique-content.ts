@@ -1,4 +1,14 @@
 export default {
+  'guide.seated-plate-loaded-pullover.scope':
+    'Pullover istuen levypainolaitteessa',
+  'guide.seated-plate-loaded-pullover.setup.0':
+    'Nojaa selkänojaan ja aseta jalkapohjat lattialle. Tartu pään yläpuolella olevaan kaarevaan kahvaan kyynärpäät hieman koukussa.',
+  'guide.seated-plate-loaded-pullover.movement.0':
+    'Vedä kahva kaaressa eteen ja alas kohti rintakehän alaosaa. Palauta hitaasti.',
+  'guide.seated-plate-loaded-pullover.checks.0':
+    'Pidä selkä pehmusteessa ja kyynärpäät hieman koukussa.',
+  'guide.seated-plate-loaded-pullover.mistakes.0':
+    'Älä notkista alaselkää tai pakota venytystä syvemmäksi.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Yhden jalan romanialainen maastaveto käsipainoilla',
   'guide.single-leg-dumbbell-rdl.setup.0':

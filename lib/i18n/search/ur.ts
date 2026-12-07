@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'seated-plate-loaded-pullover': [
+      'بیٹھ کر مشین پل اوور',
+      'پلیٹ والی پل اوور مشین',
+      'لیور پل اوور',
+    ],
     'single-leg-dumbbell-rdl': [
       'ایک ٹانگ کی رومانی ڈمبل ڈیڈ لفٹ',
       'ڈمبل سنگل لیگ آر ڈی ایل',

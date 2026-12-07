@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'seated-plate-loaded-pullover': [
+      'pullover sentado na máquina',
+      'pullover com discos',
+      'pullover em máquina de alavanca',
+    ],
     'single-leg-dumbbell-rdl': [
       'peso morto romeno a uma perna com halteres',
       'RDL unilateral com halteres',

@@ -1,4 +1,14 @@
 export default {
+  'guide.seated-plate-loaded-pullover.scope':
+    '플레이트 로드 머신 시티드 풀오버',
+  'guide.seated-plate-loaded-pullover.setup.0':
+    '등을 등받이에 대고 두 발을 바닥에 붙입니다. 팔꿈치를 살짝 굽힌 채 머리 위의 굽은 손잡이를 잡습니다.',
+  'guide.seated-plate-loaded-pullover.movement.0':
+    '손잡이를 원호를 그리면서 가슴 아래쪽을 향해 앞과 아래로 당깁니다. 천천히 돌아옵니다.',
+  'guide.seated-plate-loaded-pullover.checks.0':
+    '등을 패드에 대고 팔꿈치는 살짝 굽힌 상태를 유지합니다.',
+  'guide.seated-plate-loaded-pullover.mistakes.0':
+    '허리를 과하게 젖히거나 억지로 더 늘이지 않습니다.',
   'guide.single-leg-dumbbell-rdl.scope': '덤벨 싱글 레그 루마니안 데드리프트',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '양손에 덤벨을 하나씩 들고 한 발로 섭니다. 지지하는 다리의 무릎을 살짝 굽힙니다.',

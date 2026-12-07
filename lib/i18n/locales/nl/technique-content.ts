@@ -1,4 +1,14 @@
 export default {
+  'guide.seated-plate-loaded-pullover.scope':
+    'Zittende pullover op een schijfbeladen machine',
+  'guide.seated-plate-loaded-pullover.setup.0':
+    'Houd je rug tegen de leuning en zet beide voeten plat neer. Pak de gebogen greep boven je hoofd met licht gebogen ellebogen.',
+  'guide.seated-plate-loaded-pullover.movement.0':
+    'Trek de greep in een boog naar voren en omlaag tot aan je onderste borst. Ga langzaam terug.',
+  'guide.seated-plate-loaded-pullover.checks.0':
+    'Houd je rug tegen het kussen en je ellebogen licht gebogen.',
+  'guide.seated-plate-loaded-pullover.mistakes.0':
+    'Trek je onderrug niet hol en forceer de rek niet.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Eenbenige Roemeense deadlift met dumbbells',
   'guide.single-leg-dumbbell-rdl.setup.0':

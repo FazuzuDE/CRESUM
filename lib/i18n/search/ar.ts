@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'seated-plate-loaded-pullover': [
+      'بول اوفر على الجهاز جالس',
+      'تمرين بلوفر بجهاز الرافعة',
+      'بول أوفر بأقراص',
+    ],
     'single-leg-dumbbell-rdl': [
       'رفعة رومانية على ساق واحدة بالدمبل',
       'تمرين دمبل روماني برجل واحدة',

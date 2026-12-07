@@ -1,4 +1,13 @@
 export default {
+  'guide.seated-plate-loaded-pullover.scope': 'वेट प्लेटच्या मशीनवर बसून पुलओव्हर',
+  'guide.seated-plate-loaded-pullover.setup.0':
+    'पाठ टेकवा आणि दोन्ही पाय जमिनीवर सपाट ठेवा. कोपरे किंचित वाकवून डोक्यावरचे वक्र हँडल धरा.',
+  'guide.seated-plate-loaded-pullover.movement.0':
+    'हँडल कमानीत पुढे आणि खाली छातीच्या खालच्या भागाकडे ओढा. हळू परत आणा.',
+  'guide.seated-plate-loaded-pullover.checks.0':
+    'पाठ आधाराला लावून कोपरे किंचित वाकलेले ठेवा.',
+  'guide.seated-plate-loaded-pullover.mistakes.0':
+    'कंबरेला बाक देऊ नका आणि अधिक ताण जबरदस्तीने घेऊ नका.',
   'guide.single-leg-dumbbell-rdl.scope': 'डंबेलसह एका पायावर रोमानियन डेडलिफ्ट',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'प्रत्येक हातात एक डंबेल धरा. एका पायावर उभे राहा आणि त्या पायाचा गुडघा थोडा वाकवा.',

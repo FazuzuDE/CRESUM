@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'seated-plate-loaded-pullover': [
+      'కూర్చుని మెషిన్ పుల్‌ఓవర్',
+      'ప్లేట్ లోడెడ్ పుల్‌ఓవర్',
+      'లీవర్ పుల్ ఓవర్',
+    ],
     'single-leg-dumbbell-rdl': [
       'ఒక కాలి డంబెల్ ఆర్‌డీఎల్',
       'సింగిల్ లెగ్ డంబెల్ రొమేనియన్ డెడ్‌లిఫ్ట్',

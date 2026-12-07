@@ -1,4 +1,14 @@
 export default {
+  'guide.seated-plate-loaded-pullover.scope':
+    'Plaka yüklemeli makinede oturarak pullover',
+  'guide.seated-plate-loaded-pullover.setup.0':
+    'Sırtınızı desteğe dayayın, ayaklarınızı yere basın. Kavisli tutacağı başınızın üzerinde dirsekler hafif bükülü tutun.',
+  'guide.seated-plate-loaded-pullover.movement.0':
+    'Tutacağı yay çizerek öne ve aşağıya, göğsünüzün altına doğru çekin. Yavaşça geri dönün.',
+  'guide.seated-plate-loaded-pullover.checks.0':
+    'Sırtınız desteğe dayalı, dirsekleriniz hafif bükülü kalsın.',
+  'guide.seated-plate-loaded-pullover.mistakes.0':
+    'Belinizi çukurlaştırmayın ve esnemeyi zorlamayın.',
   'guide.single-leg-dumbbell-rdl.scope': 'Dambıllarla tek bacak Romen deadlift',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'Her eline bir dambıl al. Bir ayağın üzerinde, destek dizin hafif bükülü dur.',

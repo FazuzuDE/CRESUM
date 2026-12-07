@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'seated-plate-loaded-pullover': [
+      'พูลโอเวอร์เครื่องท่านั่ง',
+      'พูลโอเวอร์แบบใส่แผ่น',
+      'พูลโอเวอร์เครื่องคาน',
+    ],
     'single-leg-dumbbell-rdl': [
       'เดดลิฟต์โรมาเนียนขาเดียวใช้ดัมเบล',
       'ดัมเบลอาร์ดีแอลขาเดียว',

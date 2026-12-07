@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'seated-plate-loaded-pullover': [
+      'istuva pullover laitteessa',
+      'pullover levypainoilla',
+      'pullover vipulaitteessa',
+    ],
     'single-leg-dumbbell-rdl': [
       'yhden jalan RDL käsipainoilla',
       'romanialainen maastaveto yhdellä jalalla käsipainoilla',

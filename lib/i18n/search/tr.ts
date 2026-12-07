@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'seated-plate-loaded-pullover': [
+      'oturarak makine pullover',
+      'plakalı pullover',
+      'levyeli pullover makinesi',
+    ],
     'single-leg-dumbbell-rdl': [
       'tek ayak dambıl RDL',
       'tek bacak dambıl Romen deadlift',

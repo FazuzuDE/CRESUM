@@ -1,4 +1,12 @@
 export default {
+  'guide.seated-plate-loaded-pullover.scope': '坐姿杠铃片式器械直臂下拉',
+  'guide.seated-plate-loaded-pullover.setup.0':
+    '背靠靠垫，双脚平放。肘部略弯，握住头顶的弧形手柄。',
+  'guide.seated-plate-loaded-pullover.movement.0':
+    '沿弧线将手柄向前、向下拉向胸部下缘，再缓慢复位。',
+  'guide.seated-plate-loaded-pullover.checks.0': '背部贴住靠垫，肘部始终略弯。',
+  'guide.seated-plate-loaded-pullover.mistakes.0':
+    '不要过度反弓腰部，也不要强行拉伸。',
   'guide.single-leg-dumbbell-rdl.scope': '哑铃单腿罗马尼亚硬拉',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '双手各握一只哑铃，单脚站立，支撑腿膝盖微屈。',

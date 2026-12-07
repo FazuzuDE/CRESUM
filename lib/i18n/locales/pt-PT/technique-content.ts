@@ -1,4 +1,14 @@
 export default {
+  'guide.seated-plate-loaded-pullover.scope':
+    'Pullover sentado na máquina de discos',
+  'guide.seated-plate-loaded-pullover.setup.0':
+    'Apoie as costas no encosto e os pés no chão. Agarre a pega curva acima da cabeça com os cotovelos ligeiramente fletidos.',
+  'guide.seated-plate-loaded-pullover.movement.0':
+    'Puxe a pega para a frente e para baixo em arco, até à zona inferior do peito. Volte devagar.',
+  'guide.seated-plate-loaded-pullover.checks.0':
+    'Mantenha as costas apoiadas e os cotovelos ligeiramente fletidos.',
+  'guide.seated-plate-loaded-pullover.mistakes.0':
+    'Não arqueie a zona lombar nem force o alongamento.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Peso morto romeno unilateral com halteres',
   'guide.single-leg-dumbbell-rdl.setup.0':

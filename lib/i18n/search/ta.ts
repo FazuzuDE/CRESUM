@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'seated-plate-loaded-pullover': [
+      'அமர்ந்து மெஷின் புல்ஓவர்',
+      'பிளேட் லோடட் புல்ஓவர்',
+      'லீவர் புல்ஓவர்',
+    ],
     'single-leg-dumbbell-rdl': [
       'ஒரு கால் டம்பல் ஆர்டிஎல்',
       'ஒற்றைக் கால் டம்பல் ருமேனிய டெட்லிஃப்ட்',

@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'seated-plate-loaded-pullover': {
+    scope: 'Pullover assis à la machine à disques',
+    setup: [
+      'Appuyez le dos au dossier et posez les pieds à plat. Saisissez la poignée courbe au-dessus de la tête, coudes légèrement fléchis.',
+    ],
+    movement: [
+      'Amenez la poignée vers l’avant et le bas, en arc, jusqu’au bas de la poitrine. Revenez lentement.',
+    ],
+    checks: [
+      'Gardez le dos contre le dossier et les coudes légèrement fléchis.',
+    ],
+    mistakes: ['Ne creusez pas les lombaires et ne forcez pas l’étirement.'],
+  },
   'single-leg-dumbbell-rdl': {
     scope: 'Soulevé de terre roumain sur une jambe avec haltères',
     setup: [

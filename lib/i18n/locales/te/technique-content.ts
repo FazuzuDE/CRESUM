@@ -1,4 +1,13 @@
 export default {
+  'guide.seated-plate-loaded-pullover.scope': 'వెయిట్ ప్లేట్ల యంత్రంపై కూర్చుని పుల్‌ఓవర్',
+  'guide.seated-plate-loaded-pullover.setup.0':
+    'వీపును ప్యాడ్‌కు ఆనించి పాదాలను నేలపై ఉంచండి. మోచేతులను స్వల్పంగా వంచి తలపై ఉన్న వంపు హ్యాండిల్‌ను పట్టుకోండి.',
+  'guide.seated-plate-loaded-pullover.movement.0':
+    'హ్యాండిల్‌ను వంపులో ముందుకు, కిందకు ఛాతీ దిగువ భాగం వైపు లాగండి. నెమ్మదిగా వెనక్కి తీసుకురండి.',
+  'guide.seated-plate-loaded-pullover.checks.0':
+    'వీపును ప్యాడ్‌కు ఆనించి, మోచేతులను స్వల్పంగా వంచి ఉంచండి.',
+  'guide.seated-plate-loaded-pullover.mistakes.0':
+    'నడుమును అతిగా వంచవద్దు, స్ట్రెచ్‌ను బలవంతం చేయవద్దు.',
   'guide.single-leg-dumbbell-rdl.scope': 'డంబెల్స్‌తో ఒక కాలిపై రొమేనియన్ డెడ్‌లిఫ్ట్',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'ప్రతి చేతిలో ఒక డంబెల్ పట్టుకోండి. ఒక కాలిపై నిలబడి ఆ మోకాలిని కొద్దిగా వంచండి.',

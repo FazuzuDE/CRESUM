@@ -1,4 +1,14 @@
 export default {
+  'guide.seated-plate-loaded-pullover.scope':
+    'Pullover sentado en máquina de discos',
+  'guide.seated-plate-loaded-pullover.setup.0':
+    'Apoya la espalda en el respaldo y los pies en el suelo. Sujeta el agarre curvo por encima de la cabeza con los codos algo flexionados.',
+  'guide.seated-plate-loaded-pullover.movement.0':
+    'Lleva el agarre hacia delante y abajo en un arco hasta la parte baja del pecho. Vuelve despacio.',
+  'guide.seated-plate-loaded-pullover.checks.0':
+    'Mantén la espalda apoyada y los codos ligeramente flexionados.',
+  'guide.seated-plate-loaded-pullover.mistakes.0':
+    'No arquees la zona lumbar ni fuerces el estiramiento.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Peso muerto rumano a una pierna con mancuernas',
   'guide.single-leg-dumbbell-rdl.setup.0':

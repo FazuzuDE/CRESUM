@@ -1,4 +1,14 @@
 export default {
+  'guide.seated-plate-loaded-pullover.scope':
+    'وزنی پلیٹوں والی مشین پر بیٹھ کر پل اوور',
+  'guide.seated-plate-loaded-pullover.setup.0':
+    'کمر پیڈ سے لگا کر دونوں پاؤں زمین پر رکھیں۔ مڑی ہوئی گرفت سر کے اوپر تھامیں اور کہنیاں ذرا موڑیں۔',
+  'guide.seated-plate-loaded-pullover.movement.0':
+    'گرفت کو قوس میں آگے اور نیچے سینے کے نچلے حصے کی طرف کھینچیں۔ آہستہ واپس لائیں۔',
+  'guide.seated-plate-loaded-pullover.checks.0':
+    'کمر پیڈ سے لگی رہے اور کہنیاں ذرا مڑی رہیں۔',
+  'guide.seated-plate-loaded-pullover.mistakes.0':
+    'کمر کے نچلے حصے کو محراب نہ بنائیں اور کھنچاؤ پر زور نہ دیں۔',
   'guide.single-leg-dumbbell-rdl.scope': 'ایک ٹانگ پر ڈمبل رومانی ڈیڈ لفٹ',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'ہر ہاتھ میں ایک ڈمبل لیں۔ ایک پاؤں پر کھڑے ہوں اور سہارا دینے والا گھٹنا ذرا موڑیں۔',
