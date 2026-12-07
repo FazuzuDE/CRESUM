@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'plate-loaded-incline-chest-press': [
+      'supino inclinado com anilhas',
+      'supino inclinado máquina articulada',
+      'supino inclinado hammer',
+    ],
     'kneeling-ab-wheel-rollout': [
       'roda abdominal de joelhos',
       'rodinha abdominal',

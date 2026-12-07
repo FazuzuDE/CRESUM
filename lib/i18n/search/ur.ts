@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-incline-chest-press': [
+      'پلیٹ لوڈڈ انکلائن پریس',
+      'پلیٹ والی مشین انکلائن پریس',
+      'ہیمر انکلائن پریس',
+    ],
     'kneeling-ab-wheel-rollout': [
       'گھٹنوں پر ایب رولر',
       'گھٹنوں پر ایب وہیل',

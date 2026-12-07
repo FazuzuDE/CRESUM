@@ -99,6 +99,16 @@ export default {
     'เกร็งหน้าท้อง กลิ้งไปข้างหน้าโดยไม่แอ่นเอว แล้วค่อย ๆ กลิ้งกลับ',
   'guide.kneeling-ab-wheel-rollout.checks.0': 'ให้เข่าแตะพื้นและกลิ้งเป็นเส้นตรง',
   'guide.kneeling-ab-wheel-rollout.mistakes.0': 'ถ้าเอวแอ่น ให้ลดระยะกลิ้ง',
+  'guide.plate-loaded-incline-chest-press.scope':
+    'ดันอกเฉียงขึ้นด้วยเครื่องใส่แผ่นน้ำหนัก',
+  'guide.plate-loaded-incline-chest-press.setup.0':
+    'ปรับเบาะให้มือจับอยู่ระดับอกส่วนบน',
+  'guide.plate-loaded-incline-chest-press.movement.0':
+    'วางเท้าให้มั่นคง พิงพนัก ดันมือจับทั้งสองขึ้นไปด้านหน้า แล้วลดลงช้า ๆ',
+  'guide.plate-loaded-incline-chest-press.checks.0':
+    'ให้ข้อมืออยู่แนวเดียวกับปลายแขนและหุบศอกเล็กน้อย',
+  'guide.plate-loaded-incline-chest-press.mistakes.0':
+    'อย่ายกสะโพกจากเบาะหรือปล่อยคันโยกตก',
   'guide.single-leg-dumbbell-rdl.scope': 'โรมาเนียนเดดลิฟต์ขาเดียวด้วยดัมเบล',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'ถือดัมเบลข้างละหนึ่งอัน ยืนขาเดียวและงอเข่าข้างที่รับน้ำหนักเล็กน้อย',

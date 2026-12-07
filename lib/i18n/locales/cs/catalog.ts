@@ -18,6 +18,8 @@ export default {
     'Zakopávání v kleku na kotoučovém stroji',
   'catalog.exercise.kneeling-ab-wheel-rollout':
     'Výjezd s posilovacím kolečkem v kleku',
+  'catalog.exercise.plate-loaded-incline-chest-press':
+    'Šikmý tlak na prsa na kotoučovém stroji',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Rumunský mrtvý tah na jedné noze s jednoručkami',
   'catalog.exercise.bodyweight-glute-bridge': 'Hýžďový most s vlastní vahou',

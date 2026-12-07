@@ -105,6 +105,16 @@ export default {
     'Jaga lutut tetap di lantai dan arah roda tetap lurus.',
   'guide.kneeling-ab-wheel-rollout.mistakes.0':
     'Perpendek gerakan jika punggung bawah melengkung.',
+  'guide.plate-loaded-incline-chest-press.scope':
+    'Tekan Dada Miring dengan Mesin Beban Piringan',
+  'guide.plate-loaded-incline-chest-press.setup.0':
+    'Atur kursi agar pegangan mulai setinggi dada atas.',
+  'guide.plate-loaded-incline-chest-press.movement.0':
+    'Tumpukan kaki dengan mantap dan sandarkan punggung. Dorong kedua pegangan ke atas dan depan, lalu turunkan perlahan.',
+  'guide.plate-loaded-incline-chest-press.checks.0':
+    'Jaga pergelangan segaris dengan lengan bawah dan siku agak ke dalam.',
+  'guide.plate-loaded-incline-chest-press.mistakes.0':
+    'Jangan angkat pinggul dari kursi atau menjatuhkan tuas.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Deadlift Rumania satu kaki dengan dumbel',
   'guide.single-leg-dumbbell-rdl.setup.0':

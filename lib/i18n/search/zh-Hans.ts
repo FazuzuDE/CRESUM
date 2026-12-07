@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'plate-loaded-incline-chest-press': [
+      '挂片上斜推胸',
+      '插杠铃片上斜推胸',
+      '上斜悍马推胸',
+    ],
     'kneeling-ab-wheel-rollout': ['跪姿健腹轮', '跪姿腹肌轮', '跪姿滚轮练腹'],
     'plate-loaded-kneeling-leg-curl': [
       '跪姿腿弯举',

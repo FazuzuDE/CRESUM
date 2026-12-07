@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'plate-loaded-incline-chest-press': [
+      'प्लेट लोडेड इनक्लाइन प्रेस',
+      'प्लेट मशीन छातीचा तिरका प्रेस',
+      'हॅमर इनक्लाइन प्रेस',
+    ],
     'kneeling-ab-wheel-rollout': [
       'अ‍ॅब रोलर गुडघ्यांवरून',
       'पोटाचे चाक',

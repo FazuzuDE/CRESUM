@@ -144,6 +144,17 @@ export const exerciseLibrary = [
     movementPattern: 'horizontal-push',
   }),
   exercise({
+    id: 'plate-loaded-incline-chest-press',
+    name: 'Plate-Loaded Incline Chest Press',
+    measurement: 'repetitions',
+    regionalMuscles: {
+      primary: ['pectoralis-major-clavicular'],
+      secondary: ['pectoralis-major-sternocostal', 'front-delts', 'triceps'],
+    },
+    equipment: ['machine'],
+    movementPattern: 'horizontal-push',
+  }),
+  exercise({
     id: 'machine-chest-press',
     name: 'Machine Chest Press',
     primaryMuscles: ['chest'],

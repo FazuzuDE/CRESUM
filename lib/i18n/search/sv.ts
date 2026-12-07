@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-incline-chest-press': [
+      'lutande bröstpress med viktskivor',
+      'sned bröstpress i skivmaskin',
+      'hammer lutande press',
+    ],
     'kneeling-ab-wheel-rollout': [
       'maghjul på knä',
       'maghjulsrullning',

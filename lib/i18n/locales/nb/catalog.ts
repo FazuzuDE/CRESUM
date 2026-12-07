@@ -18,6 +18,8 @@ export default {
     'Knestående lårcurl i maskin med vektskiver',
   'catalog.exercise.kneeling-ab-wheel-rollout':
     'Utrulling med magehjul på knærne',
+  'catalog.exercise.plate-loaded-incline-chest-press':
+    'Skrå brystpress i skivebelastet apparat',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Ettbeins rumensk markløft med manualer',
   'catalog.exercise.bodyweight-glute-bridge': 'Seteløft med kroppsvekt',

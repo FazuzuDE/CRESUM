@@ -104,6 +104,16 @@ export default {
     'أبق ركبتيك على الأرض والعجلة في مسار مستقيم.',
   'guide.kneeling-ab-wheel-rollout.mistakes.0':
     'قلل مدى الحركة إذا تقوس أسفل الظهر.',
+  'guide.plate-loaded-incline-chest-press.scope':
+    'ضغط الصدر المائل بجهاز الأقراص',
+  'guide.plate-loaded-incline-chest-press.setup.0':
+    'اضبط المقعد بحيث تبدأ المقابض عند أعلى الصدر.',
+  'guide.plate-loaded-incline-chest-press.movement.0':
+    'ثبّت قدميك وأسند ظهرك، ثم ادفع المقبضين إلى أعلى وأمامك وأعدهما ببطء.',
+  'guide.plate-loaded-incline-chest-press.checks.0':
+    'أبق الرسغين على استقامة مع الساعدين والمرفقين إلى الداخل قليلًا.',
+  'guide.plate-loaded-incline-chest-press.mistakes.0':
+    'لا ترفع وركيك عن المقعد ولا تدع الذراعين يهبطان دون تحكم.',
   'guide.single-leg-dumbbell-rdl.scope':
     'الرفعة الميتة الرومانية بساق واحدة بالدمبل',
   'guide.single-leg-dumbbell-rdl.setup.0':

@@ -103,6 +103,16 @@ export default {
     'Hold knæene i gulvet, og rul lige frem.',
   'guide.kneeling-ab-wheel-rollout.mistakes.0':
     'Forkort bevægelsen, hvis lænden svajer.',
+  'guide.plate-loaded-incline-chest-press.scope':
+    'Skrå brystpres i skivebelastet maskine',
+  'guide.plate-loaded-incline-chest-press.setup.0':
+    'Indstil sædet, så håndtagene starter ved den øverste del af brystet.',
+  'guide.plate-loaded-incline-chest-press.movement.0':
+    'Sæt fødderne fast, støt ryggen og pres begge håndtag op og frem. Sænk langsomt.',
+  'guide.plate-loaded-incline-chest-press.checks.0':
+    'Hold håndleddene på linje med underarmene og albuerne let indad.',
+  'guide.plate-loaded-incline-chest-press.mistakes.0':
+    'Hold hofterne på sædet, og lad ikke armene på maskinen falde.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumænsk dødløft på ét ben med håndvægte',
   'guide.single-leg-dumbbell-rdl.setup.0':

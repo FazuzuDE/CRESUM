@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'plate-loaded-incline-chest-press': [
+      'incline chest press beban piringan',
+      'tekan dada miring mesin piringan',
+      'incline press hammer',
+    ],
     'kneeling-ab-wheel-rollout': [
       'ab wheel berlutut',
       'rol perut berlutut',

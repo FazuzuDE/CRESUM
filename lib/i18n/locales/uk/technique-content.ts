@@ -107,6 +107,16 @@ export default {
     'Ведіть ролик прямо, не відриваючи коліна від підлоги.',
   'guide.kneeling-ab-wheel-rollout.mistakes.0':
     'Якщо поперек прогинається, скоротіть амплітуду.',
+  'guide.plate-loaded-incline-chest-press.scope':
+    'Жим від грудей у похилому важільному тренажері',
+  'guide.plate-loaded-incline-chest-press.setup.0':
+    'Відрегулюйте сидіння, щоб руків’я починали рух біля верхньої частини грудей.',
+  'guide.plate-loaded-incline-chest-press.movement.0':
+    'Зі стійким упором стоп і спини виштовхніть руків’я вгору й уперед, потім повільно опустіть.',
+  'guide.plate-loaded-incline-chest-press.checks.0':
+    'Тримайте зап’ястки на одній лінії з передпліччями, а лікті трохи наблизьте до тулуба.',
+  'guide.plate-loaded-incline-chest-press.mistakes.0':
+    'Не відривайте таз від сидіння й не кидайте важелі.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Румунська тяга на одній нозі з гантелями',
   'guide.single-leg-dumbbell-rdl.setup.0':

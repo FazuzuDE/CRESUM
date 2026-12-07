@@ -17,6 +17,8 @@ export default {
   'catalog.exercise.plate-loaded-kneeling-leg-curl':
     'プレートロード式レッグカール（膝立ち）',
   'catalog.exercise.kneeling-ab-wheel-rollout': '膝つき腹筋ローラー',
+  'catalog.exercise.plate-loaded-incline-chest-press':
+    'プレート式インクラインチェストプレス',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'ダンベル・片脚ルーマニアンデッドリフト',
   'catalog.exercise.bodyweight-glute-bridge': '自重グルートブリッジ',

@@ -105,6 +105,16 @@ export default {
     'Pidä polvet lattiassa ja pyörä suoralla linjalla.',
   'guide.kneeling-ab-wheel-rollout.mistakes.0':
     'Lyhennä liikettä, jos alaselkä notkistuu.',
+  'guide.plate-loaded-incline-chest-press.scope':
+    'Vinorintapunnerrus levypainolaitteessa',
+  'guide.plate-loaded-incline-chest-press.setup.0':
+    'Säädä istuin niin, että kahvat ovat rinnan yläosan kohdalla.',
+  'guide.plate-loaded-incline-chest-press.movement.0':
+    'Tue selkä ja pidä jalat tukevasti alustalla. Työnnä kahvat ylös ja eteen, laske hitaasti.',
+  'guide.plate-loaded-incline-chest-press.checks.0':
+    'Pidä ranteet kyynärvarsien linjassa ja kyynärpäät hieman sisempänä.',
+  'guide.plate-loaded-incline-chest-press.mistakes.0':
+    'Älä nosta lantiota istuimelta tai päästä vipuja putoamaan.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Yhden jalan romanialainen maastaveto käsipainoilla',
   'guide.single-leg-dumbbell-rdl.setup.0':

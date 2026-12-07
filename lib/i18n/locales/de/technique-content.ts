@@ -153,6 +153,19 @@ export default flattenTechniqueText({
       'Verkürze den Rollweg, wenn der untere Rücken ins Hohlkreuz fällt.',
     ],
   },
+  'plate-loaded-incline-chest-press': {
+    scope: 'Schrägbankdrücken an der scheibenbeladenen Brustpresse',
+    setup: [
+      'Stelle den Sitz so ein, dass die Griffe auf Höhe der oberen Brust liegen.',
+    ],
+    movement: [
+      'Stütze den Rücken ab, setze die Füße fest auf und drücke beide Griffe nach vorne oben. Senke sie langsam ab.',
+    ],
+    checks: [
+      'Halte die Handgelenke in Linie mit den Unterarmen und die Ellbogen leicht nach innen.',
+    ],
+    mistakes: ['Hebe das Becken nicht ab und lass die Hebel nicht fallen.'],
+  },
   'single-leg-dumbbell-rdl': {
     scope: 'Einbeiniges rumänisches Kreuzheben mit Kurzhanteln',
     setup: [

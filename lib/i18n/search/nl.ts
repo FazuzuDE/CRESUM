@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-incline-chest-press': [
+      'schuine chest press met schijven',
+      'incline press met schijven',
+      'schuine borstpers met schijven',
+    ],
     'kneeling-ab-wheel-rollout': [
       'buikspierwiel op knieën',
       'buikroller knielend',

@@ -99,6 +99,16 @@ export default {
     'మోకాళ్లు నేలపై ఉంచి చక్రాన్ని నేరుగా దొర్లించండి.',
   'guide.kneeling-ab-wheel-rollout.mistakes.0':
     'నడుము వంగితే చక్రాన్ని తక్కువ దూరం దొర్లించండి.',
+  'guide.plate-loaded-incline-chest-press.scope':
+    'ప్లేట్లు అమర్చే మెషిన్‌లో ఇంక్లైన్ ఛాతీ ప్రెస్',
+  'guide.plate-loaded-incline-chest-press.setup.0':
+    'హ్యాండిల్స్ ఛాతీ పైభాగం దగ్గర ఉండేలా సీటును సర్దండి.',
+  'guide.plate-loaded-incline-chest-press.movement.0':
+    'పాదాలను స్థిరంగా ఉంచి వీపును ఆనించండి. రెండు హ్యాండిల్స్‌ను ముందుకు పైకి నెట్టి నెమ్మదిగా దించండి.',
+  'guide.plate-loaded-incline-chest-press.checks.0':
+    'మణికట్టును ముంజేతితో ఒకే రేఖలో ఉంచి మోచేతులను కొద్దిగా లోపలికి ఉంచండి.',
+  'guide.plate-loaded-incline-chest-press.mistakes.0':
+    'నడుము సీటు నుంచి పైకి లేవనివ్వకండి, లీవర్లను వదిలేయకండి.',
   'guide.single-leg-dumbbell-rdl.scope': 'డంబెల్స్‌తో ఒక కాలిపై రొమేనియన్ డెడ్‌లిఫ్ట్',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'ప్రతి చేతిలో ఒక డంబెల్ పట్టుకోండి. ఒక కాలిపై నిలబడి ఆ మోకాలిని కొద్దిగా వంచండి.',

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'plate-loaded-incline-chest-press': [
+      'Schrägbrustpresse mit Scheiben',
+      'Schrägbankdrücken Hebelmaschine',
+      'Schrägdrücken Hammer Strength',
+    ],
     'kneeling-ab-wheel-rollout': [
       'Bauchroller kniend',
       'Bauchrad kniend',

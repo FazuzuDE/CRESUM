@@ -105,6 +105,16 @@ export default {
     'Houd je knieën op de vloer en rol in een rechte lijn.',
   'guide.kneeling-ab-wheel-rollout.mistakes.0':
     'Maak de beweging kleiner als je onderrug hol trekt.',
+  'guide.plate-loaded-incline-chest-press.scope':
+    'Schuine borstdruk met schijven op een toestel',
+  'guide.plate-loaded-incline-chest-press.setup.0':
+    'Stel de zitting zo in dat de handgrepen bij de bovenkant van je borst beginnen.',
+  'guide.plate-loaded-incline-chest-press.movement.0':
+    'Zet je voeten stevig neer, steun je rug en duw beide grepen omhoog en naar voren. Laat ze rustig terugkomen.',
+  'guide.plate-loaded-incline-chest-press.checks.0':
+    'Houd je polsen in lijn met de onderarmen en de ellebogen iets naar binnen.',
+  'guide.plate-loaded-incline-chest-press.mistakes.0':
+    'Til je heupen niet op en laat de hefbomen niet vallen.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Eenbenige Roemeense deadlift met dumbbells',
   'guide.single-leg-dumbbell-rdl.setup.0':

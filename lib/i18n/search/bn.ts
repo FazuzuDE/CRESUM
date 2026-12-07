@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'plate-loaded-incline-chest-press': [
+      'প্লেট লোডেড ইনক্লাইন প্রেস',
+      'প্লেট মেশিনে ঢালু চেস্ট প্রেস',
+      'হ্যামার ইনক্লাইন প্রেস',
+    ],
     'kneeling-ab-wheel-rollout': [
       'অ্যাব রোলার হাঁটু গেড়ে',
       'হাঁটুতে অ্যাব হুইল',

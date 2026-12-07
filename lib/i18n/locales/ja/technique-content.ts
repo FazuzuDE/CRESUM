@@ -104,6 +104,16 @@ export default {
     '膝を床につけたまま、ローラーをまっすぐ動かします。',
   'guide.kneeling-ab-wheel-rollout.mistakes.0':
     '腰が反るなら、転がす距離を短くします。',
+  'guide.plate-loaded-incline-chest-press.scope':
+    'プレート式インクラインチェストプレス',
+  'guide.plate-loaded-incline-chest-press.setup.0':
+    'ハンドルが胸の上部に来るようにシートを調整します。',
+  'guide.plate-loaded-incline-chest-press.movement.0':
+    '足を安定させて背をつけ、両ハンドルを斜め上前方へ押し、ゆっくり戻します。',
+  'guide.plate-loaded-incline-chest-press.checks.0':
+    '手首と前腕をそろえ、肘を少し内側に保ちます。',
+  'guide.plate-loaded-incline-chest-press.mistakes.0':
+    'お尻を浮かせたりレバーを落としたりしないでください。',
   'guide.single-leg-dumbbell-rdl.scope':
     'ダンベル・片脚ルーマニアンデッドリフト',
   'guide.single-leg-dumbbell-rdl.setup.0':

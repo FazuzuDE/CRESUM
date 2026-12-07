@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'plate-loaded-incline-chest-press': [
+      '원판 인클라인 체스트 프레스',
+      '플레이트 인클라인 프레스',
+      '해머 인클라인 프레스',
+    ],
     'kneeling-ab-wheel-rollout': [
       '무릎 복근 롤러',
       '무릎 ab휠',

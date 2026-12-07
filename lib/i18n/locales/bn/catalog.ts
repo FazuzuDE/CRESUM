@@ -16,6 +16,8 @@ export default {
   'catalog.exercise.plate-loaded-kneeling-leg-curl':
     'ওজনের প্লেট লাগানো মেশিনে হাঁটু গেড়ে লেগ কার্ল',
   'catalog.exercise.kneeling-ab-wheel-rollout': 'হাঁটু গেড়ে অ্যাব হুইল রোলআউট',
+  'catalog.exercise.plate-loaded-incline-chest-press':
+    'প্লেট লাগানো মেশিনে ইনক্লাইন চেস্ট প্রেস',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'ডাম্বেল দিয়ে এক পায়ে রোমানিয়ান ডেডলিফট',
   'catalog.exercise.bodyweight-glute-bridge': 'নিজের ওজনের গ্লুট ব্রিজ',

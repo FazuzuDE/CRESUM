@@ -105,6 +105,16 @@ export default {
     'Dizlerinizi yerden kaldırmayın ve tekerleği düz ilerletin.',
   'guide.kneeling-ab-wheel-rollout.mistakes.0':
     'Beliniz çukurlaşıyorsa hareket mesafesini kısaltın.',
+  'guide.plate-loaded-incline-chest-press.scope':
+    'Plaka Yüklemeli Makinede Eğimli Göğüs Presi',
+  'guide.plate-loaded-incline-chest-press.setup.0':
+    'Koltuğu, tutacaklar üst göğüs hizasında başlayacak şekilde ayarlayın.',
+  'guide.plate-loaded-incline-chest-press.movement.0':
+    'Ayaklarınız sabit, sırtınız destekli olsun. İki tutacağı yukarı ve ileri itin, sonra yavaşça indirin.',
+  'guide.plate-loaded-incline-chest-press.checks.0':
+    'Bilekleri ön kollarla aynı hizada, dirsekleri hafif içe dönük tutun.',
+  'guide.plate-loaded-incline-chest-press.mistakes.0':
+    'Kalçanızı koltuktan kaldırmayın ve kolları düşürmeyin.',
   'guide.single-leg-dumbbell-rdl.scope': 'Dambıllarla tek bacak Romen deadlift',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'Her eline bir dambıl al. Bir ayağın üzerinde, destek dizin hafif bükülü dur.',

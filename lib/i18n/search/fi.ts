@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-incline-chest-press': [
+      'vinorintapunnerrus levypainoilla',
+      'vinopenkkipunnerrus vipulaitteessa',
+      'incline press levypainoilla',
+    ],
     'kneeling-ab-wheel-rollout': [
       'vatsapyörä polvilta',
       'vatsarulla polvilta',

@@ -16,6 +16,8 @@ export default {
   'catalog.exercise.plate-loaded-kneeling-leg-curl':
     'प्लेट वाली मशीन पर घुटने के बल लेग कर्ल',
   'catalog.exercise.kneeling-ab-wheel-rollout': 'घुटनों के बल एब व्हील रोलआउट',
+  'catalog.exercise.plate-loaded-incline-chest-press':
+    'प्लेट वाली मशीन पर इन्क्लाइन चेस्ट प्रेस',
   'catalog.exercise.single-leg-dumbbell-rdl': 'डंबल से एक पैर पर रोमानियन डेडलिफ्ट',
   'catalog.exercise.bodyweight-glute-bridge': 'बॉडीवेट ग्लूट ब्रिज',
   'catalog.exercise.bodyweight-squat': 'शरीर के वजन से स्क्वाट',

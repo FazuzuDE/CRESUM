@@ -66,6 +66,12 @@ export const techniqueSources = {
     url: 'https://pubmed.ncbi.nlm.nih.gov/16649890/',
     checkedOn: '2026-12-07',
   },
+  'hammer-strength-il-incline-press': {
+    publisher: 'Hammer Strength',
+    title: 'Plate-Loaded Iso-Lateral Incline Press',
+    url: 'https://www.lifefitness.com/en-us/catalog/strength-training/plate-loaded/plate-loaded-iso-lateral-incline-press',
+    checkedOn: '2026-12-07',
+  },
   'ace-bodyweight-squat': {
     publisher: 'American Council on Exercise',
     title: 'Bodyweight Squat',

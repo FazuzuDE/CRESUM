@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search-only aliases. They never change exercise identities or stored names.
   exercise: {
+    'plate-loaded-incline-chest-press': [
+      'प्लेट लोडेड इन्क्लाइन प्रेस',
+      'मशीन पर अपर चेस्ट प्रेस प्लेट के साथ',
+      'हैमर इन्क्लाइन प्रेस',
+    ],
     'kneeling-ab-wheel-rollout': [
       'एब रोलर घुटनों पर',
       'घुटनों पर एब व्हील',

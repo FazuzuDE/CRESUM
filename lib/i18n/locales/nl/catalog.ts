@@ -19,6 +19,8 @@ export default {
     'Knielende leg curl op een schijvenmachine',
   'catalog.exercise.kneeling-ab-wheel-rollout':
     'Uitrollen met een buikspierwiel op de knieën',
+  'catalog.exercise.plate-loaded-incline-chest-press':
+    'Schuine borstdruk met schijven op een toestel',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Eenbenige Roemeense deadlift met dumbbells',
   'catalog.exercise.bodyweight-glute-bridge':

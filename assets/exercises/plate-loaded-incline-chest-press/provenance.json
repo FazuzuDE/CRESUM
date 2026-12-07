@@ -1,0 +1,41 @@
+{
+  "exerciseId": "plate-loaded-incline-chest-press",
+  "revision": 1,
+  "approvalDate": "2026-12-07",
+  "sourceStatus": "Owner-approved CRESUM frames. The handles and working plates move together and the frame and backrest remain fixed. The manufacturer source is a comparable machine, not a confirmed identity.",
+  "techniqueReference": "https://www.lifefitness.com/en-us/catalog/strength-training/plate-loaded/plate-loaded-iso-lateral-incline-press",
+  "export": {
+    "width": 887,
+    "height": 887,
+    "format": "webp",
+    "quality": 92,
+    "effort": 6,
+    "resized": false
+  },
+  "frames": [
+    {
+      "original": "male-start.png",
+      "originalSha256": "4003b7ddae51d966cf0baaa7e7e91755f6c32a5f34f5269969ae0e6fe5b67c70",
+      "asset": "assets/exercises/plate-loaded-incline-chest-press/start.webp",
+      "assetSha256": "9ba0a80491e942a66d05848d87c85e3735caf2f59f8efd7cb4dd13322e238d7f"
+    },
+    {
+      "original": "male-finish.png",
+      "originalSha256": "8366541b1c6cf506123107a09edacda6b6f7733269c20045c28c0b423cb80ecc",
+      "asset": "assets/exercises/plate-loaded-incline-chest-press/finish.webp",
+      "assetSha256": "aa6477bbe977a015d832a776a2e28cfff8580cdbc4cdd7a322019e45c29fe5f1"
+    },
+    {
+      "original": "female-start.png",
+      "originalSha256": "bd05687b25621f876b3cc201759539a5b20f56f02e3b7324aa7dfdc0810f9b67",
+      "asset": "assets/exercises/plate-loaded-incline-chest-press/female/start.webp",
+      "assetSha256": "a517f06f3281615d9126e6f634c010aa6c1e45e71f3b20c185b357bca0951e57"
+    },
+    {
+      "original": "female-finish.png",
+      "originalSha256": "1e30d310d3662639c0bd6ee30b10e125b27ddf4658d3ec9289a6388967840496",
+      "asset": "assets/exercises/plate-loaded-incline-chest-press/female/finish.webp",
+      "assetSha256": "c358dfb0fa3af570d15b2f41ddc4dd94f8ee7c8a7b260640a601965c02380879"
+    }
+  ]
+}

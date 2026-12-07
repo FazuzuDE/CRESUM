@@ -106,6 +106,16 @@ export default {
     'Prowadź kółko prosto, nie odrywając kolan od podłogi.',
   'guide.kneeling-ab-wheel-rollout.mistakes.0':
     'Skróć ruch, jeśli wyginasz dolną część pleców.',
+  'guide.plate-loaded-incline-chest-press.scope':
+    'Wyciskanie skośne na maszynie na talerze',
+  'guide.plate-loaded-incline-chest-press.setup.0':
+    'Ustaw siedzisko tak, by uchwyty zaczynały na wysokości górnej części klatki.',
+  'guide.plate-loaded-incline-chest-press.movement.0':
+    'Ustaw stabilnie stopy i oprzyj plecy. Wypchnij uchwyty w górę i w przód, a potem powoli opuść.',
+  'guide.plate-loaded-incline-chest-press.checks.0':
+    'Trzymaj nadgarstki w linii z przedramionami, a łokcie lekko do wewnątrz.',
+  'guide.plate-loaded-incline-chest-press.mistakes.0':
+    'Nie odrywaj bioder od siedziska ani nie puszczaj dźwigni w dół.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Martwy ciąg rumuński na jednej nodze z hantlami',
   'guide.single-leg-dumbbell-rdl.setup.0':

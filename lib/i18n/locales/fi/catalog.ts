@@ -17,6 +17,8 @@ export default {
   'catalog.exercise.plate-loaded-kneeling-leg-curl':
     'Jalan koukistus polvillaan levypainolaitteessa',
   'catalog.exercise.kneeling-ab-wheel-rollout': 'Vatsapyörärullaus polvilta',
+  'catalog.exercise.plate-loaded-incline-chest-press':
+    'Vinorintapunnerrus levypainolaitteessa',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Yhden jalan romanialainen maastaveto käsipainoilla',
   'catalog.exercise.bodyweight-glute-bridge': 'Lantionnosto omalla painolla',

@@ -105,6 +105,16 @@ export default {
     'Veď kolečko rovně a kolena nech na podlaze.',
   'guide.kneeling-ab-wheel-rollout.mistakes.0':
     'Pokud se prohýbáš v bedrech, zkrať rozsah.',
+  'guide.plate-loaded-incline-chest-press.scope':
+    'Šikmý tlak na prsa na kotoučovém stroji',
+  'guide.plate-loaded-incline-chest-press.setup.0':
+    'Nastav sedadlo tak, aby madla začínala u horní části hrudníku.',
+  'guide.plate-loaded-incline-chest-press.movement.0':
+    'Opři záda, polož chodidla pevně a tlač obě madla nahoru a dopředu. Pomalu je vrať.',
+  'guide.plate-loaded-incline-chest-press.checks.0':
+    'Drž zápěstí v ose předloktí a lokty mírně u těla.',
+  'guide.plate-loaded-incline-chest-press.mistakes.0':
+    'Nezvedej pánev a nenechávej páky spadnout.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumunský mrtvý tah na jedné noze s jednoručkami',
   'guide.single-leg-dumbbell-rdl.setup.0':

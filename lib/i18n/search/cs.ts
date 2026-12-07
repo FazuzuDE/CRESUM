@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-incline-chest-press': [
+      'šikmý tlak na kotoučovém stroji',
+      'šikmý tlak hammer',
+      'šikmý chest press s kotouči',
+    ],
     'kneeling-ab-wheel-rollout': [
       'kolečko na břicho',
       'výjezdy s kolečkem',
