@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'leg-press-calf-raise': [
+      'tập bắp chân trên máy leg press',
+      'nhón bắp chân máy đạp chân',
+      'calf raise máy leg press',
+    ],
     'single-arm-landmine-press': [
       'landmine press một tay',
       'đẩy vai landmine đơn tay',

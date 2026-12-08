@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'leg-press-calf-raise': [
+      'ยกส้นเท้าบนเครื่องเลกเพรส',
+      'เล่นน่องบนเครื่องเลกเพรส',
+      'ดันน่องเลกเพรส',
+    ],
     'single-arm-landmine-press': [
       'แลนด์ไมน์เพรสมือเดียว',
       'ดันบาร์แลนด์ไมน์แขนเดียว',

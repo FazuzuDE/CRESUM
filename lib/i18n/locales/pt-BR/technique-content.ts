@@ -1525,4 +1525,13 @@ export default {
     'Cotovelos à deriva: reduzir a carga.',
   'guide.lying-barbell-triceps-extension.mistakes.2':
     'Pulsos Bent: alinhar antebraços.',
+  'guide.leg-press-calf-raise.scope': 'Elevação de panturrilhas no leg press',
+  'guide.leg-press-calf-raise.setup.0':
+    'Apoie as costas no encosto e posicione a parte da frente dos pés na borda inferior da plataforma, com os calcanhares livres.',
+  'guide.leg-press-calf-raise.movement.0':
+    'Empurre com a frente dos pés para elevar os calcanhares. Abaixe-os devagar.',
+  'guide.leg-press-calf-raise.checks.0':
+    'Mantenha os joelhos levemente flexionados no mesmo ângulo e as costas apoiadas.',
+  'guide.leg-press-calf-raise.mistakes.0':
+    'Não dê impulso nem empurre estendendo os joelhos.',
 } as const;

@@ -248,4 +248,6 @@ export default {
   'catalog.program.gym-general_fitness-some': 'Acondicionamiento general',
   'catalog.program.gym-general_fitness-experienced':
     'Acondicionamiento general',
+  'catalog.exercise.leg-press-calf-raise':
+    'Elevación de talones en prensa de piernas',
 } as const;

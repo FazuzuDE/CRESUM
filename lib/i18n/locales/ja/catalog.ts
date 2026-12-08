@@ -233,4 +233,5 @@ export default {
   'catalog.program.gym-general_fitness-beginner': '総合的な体力づくり',
   'catalog.program.gym-general_fitness-some': '総合的な体力づくり',
   'catalog.program.gym-general_fitness-experienced': '総合的な体力づくり',
+  'catalog.exercise.leg-press-calf-raise': 'レッグプレスでのカーフレイズ',
 } as const;

@@ -1508,4 +1508,13 @@ export default {
     '肘の位置がずれる：負荷を減らします。',
   'guide.lying-barbell-triceps-extension.mistakes.2':
     '手首が曲がる：前腕との位置を整えます。',
+  'guide.leg-press-calf-raise.scope': 'レッグプレスでのカーフレイズ',
+  'guide.leg-press-calf-raise.setup.0':
+    '背もたれに背中をつけ、足の前側をプレートの下縁に置き、かかとを浮かせます。',
+  'guide.leg-press-calf-raise.movement.0':
+    '足の前側で押してかかとを上げ、ゆっくり下ろします。',
+  'guide.leg-press-calf-raise.checks.0':
+    '膝は軽く曲げた角度を保ち、背中を背もたれから離しません。',
+  'guide.leg-press-calf-raise.mistakes.0':
+    '反動を使ったり、膝を伸ばしてプレートを押したりしないでください。',
 } as const;

@@ -1515,4 +1515,13 @@ export default {
     'کہنیاں اپنی جگہ سے ہٹیں تو وزن کم کریں۔',
   'guide.lying-barbell-triceps-extension.mistakes.2':
     'کلائیاں مڑ جائیں تو ساعدوں کی سیدھ میں لائیں۔',
+  'guide.leg-press-calf-raise.scope': 'لیگ پریس پر ایڑیاں اٹھانا',
+  'guide.leg-press-calf-raise.setup.0':
+    'کمر ٹیک سے لگا کر بیٹھیں اور پاؤں کے اگلے حصے پلیٹ کے نچلے کنارے پر رکھیں۔ ایڑیاں آزاد رہیں۔',
+  'guide.leg-press-calf-raise.movement.0':
+    'پاؤں کے اگلے حصوں سے دباؤ دے کر ایڑیاں اٹھائیں۔ پھر آہستہ سے نیچے لائیں۔',
+  'guide.leg-press-calf-raise.checks.0':
+    'گھٹنے ایک ہی زاویے پر تھوڑے مڑے رکھیں اور کمر ٹیک سے لگی رہے۔',
+  'guide.leg-press-calf-raise.mistakes.0':
+    'جھٹکا نہ دیں اور گھٹنے سیدھے کر کے پلیٹ نہ دھکیلیں۔',
 } as const;

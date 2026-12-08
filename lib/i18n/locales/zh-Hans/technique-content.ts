@@ -1247,4 +1247,13 @@ export default {
     '杠铃碰头：保持足够间距。',
   'guide.lying-barbell-triceps-extension.mistakes.1': '肘部偏移：减轻负荷。',
   'guide.lying-barbell-triceps-extension.mistakes.2': '手腕弯曲：与前臂对齐。',
+  'guide.leg-press-calf-raise.scope': '腿举机提踵',
+  'guide.leg-press-calf-raise.setup.0':
+    '背部贴住靠垫，前脚掌踩在踏板下缘，脚跟悬空。',
+  'guide.leg-press-calf-raise.movement.0':
+    '用前脚掌推踏板以抬高脚跟，再缓慢放下。',
+  'guide.leg-press-calf-raise.checks.0':
+    '双膝保持同样的微屈角度，背部始终贴住靠垫。',
+  'guide.leg-press-calf-raise.mistakes.0':
+    '不要借反弹发力，也不要通过伸膝推动踏板。',
 } as const;

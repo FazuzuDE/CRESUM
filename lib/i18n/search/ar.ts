@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'leg-press-calf-raise': [
+      'سمانة على جهاز ضغط الساقين',
+      'تمرين الربلة على جهاز ضغط الأرجل',
+      'رفع الكعب على جهاز ضغط الرجلين',
+    ],
     'single-arm-landmine-press': [
       'لاندماين برس ذراع واحدة',
       'ضغط لاندماين بيد واحدة',

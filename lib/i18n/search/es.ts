@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'leg-press-calf-raise': [
+      'gemelos en prensa de piernas',
+      'elevaciones de talones en prensa',
+      'prensa de pantorrillas',
+    ],
     'single-arm-landmine-press': [
       'press landmine a un brazo',
       'press landmine unilateral',

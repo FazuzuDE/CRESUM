@@ -1546,4 +1546,13 @@ export default {
     'Siku bergeser: kurangi beban.',
   'guide.lying-barbell-triceps-extension.mistakes.2':
     'Pergelangan tertekuk: sejajarkan dengan lengan bawah.',
+  'guide.leg-press-calf-raise.scope': 'Angkat tumit di mesin leg press',
+  'guide.leg-press-calf-raise.setup.0':
+    'Sandarkan punggung dan letakkan bagian depan telapak kaki di tepi bawah pelat. Biarkan tumit bebas.',
+  'guide.leg-press-calf-raise.movement.0':
+    'Tekan dengan bagian depan telapak kaki untuk mengangkat tumit. Turunkan perlahan.',
+  'guide.leg-press-calf-raise.checks.0':
+    'Jaga lutut sedikit menekuk dengan sudut tetap dan punggung bersandar.',
+  'guide.leg-press-calf-raise.mistakes.0':
+    'Jangan memantul atau mendorong dengan meluruskan lutut.',
 } as const;

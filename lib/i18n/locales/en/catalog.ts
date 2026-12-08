@@ -96,6 +96,7 @@ export default {
   "catalog.exercise.kneeling-glute-kickback-machine": "Kneeling Glute Kickback Machine",
   "catalog.exercise.cable-glute-kickback": "Cable Glute Kickback",
   "catalog.exercise.donkey-calf-raise-machine": "Donkey Calf Raise Machine",
+  "catalog.exercise.leg-press-calf-raise": "Leg Press Calf Raise",
   "catalog.exercise.standing-calf-raise": "Standing Calf Raise",
   "catalog.exercise.bodyweight-standing-calf-raise": "Bodyweight Standing Calf Raise",
   "catalog.exercise.dumbbell-standing-calf-raise": "Standing Dumbbell Calf Raise",

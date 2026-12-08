@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'leg-press-calf-raise': [
+      'výpony na leg pressu',
+      'lýtka na legpressu',
+      'výpon lýtek v leg pressu',
+    ],
     'single-arm-landmine-press': [
       'landmine press jednoruč',
       'jednoruční tlak s ukotvenou osou',

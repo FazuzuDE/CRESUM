@@ -256,4 +256,5 @@ export default {
   'catalog.program.gym-general_fitness-beginner': 'Ogólna sprawność',
   'catalog.program.gym-general_fitness-some': 'Ogólna sprawność',
   'catalog.program.gym-general_fitness-experienced': 'Ogólna sprawność',
+  'catalog.exercise.leg-press-calf-raise': 'Wspięcia na palce na suwnicy',
 } as const;

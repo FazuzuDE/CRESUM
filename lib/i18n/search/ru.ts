@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'leg-press-calf-raise': [
+      'жим носками',
+      'икры в жиме ногами',
+      'подъёмы на носки в жиме ногами',
+      'жим платформы носками',
+      'икроножные в жиме ногами',
+    ],
     'single-arm-landmine-press': [
       'одноручный жим лэндмайн',
       'жим лэндмайн одной рукой',

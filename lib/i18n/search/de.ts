@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'leg-press-calf-raise': [
+      'wadenpresse an der beinpresse',
+      'wadenheben beinpresse',
+      'wadendrücken an der beinpresse',
+    ],
     'single-arm-landmine-press': [
       'Landmine Press einarmig',
       'einarmige Landmine Schulterpresse',

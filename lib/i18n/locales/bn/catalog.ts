@@ -215,4 +215,5 @@ export default {
   'catalog.program.gym-general_fitness-beginner': 'সামগ্রিক ফিটনেস',
   'catalog.program.gym-general_fitness-some': 'সামগ্রিক ফিটনেস',
   'catalog.program.gym-general_fitness-experienced': 'সামগ্রিক ফিটনেস',
+  'catalog.exercise.leg-press-calf-raise': 'লেগ প্রেস মেশিনে গোড়ালি তোলা',
 } as const;

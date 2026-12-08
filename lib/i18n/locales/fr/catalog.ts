@@ -249,4 +249,6 @@ export default {
   'catalog.program.gym-general_fitness-some': 'Condition physique générale',
   'catalog.program.gym-general_fitness-experienced':
     'Condition physique générale',
+  'catalog.exercise.leg-press-calf-raise':
+    'Élévation des talons à la presse à cuisses',
 } as const;

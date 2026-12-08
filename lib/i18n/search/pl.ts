@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'leg-press-calf-raise': [
+      'łydki na suwnicy',
+      'wspięcie na palce na suwnicy',
+      'łydki na leg pressie',
+    ],
     'single-arm-landmine-press': [
       'landmine press jednorącz',
       'wyciskanie jednorącz sztangi w uchwycie',

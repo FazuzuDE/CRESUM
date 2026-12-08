@@ -1270,4 +1270,11 @@ export default {
   'guide.lying-barbell-triceps-extension.mistakes.1': 'ถ้าศอกเลื่อนไปมา ให้ลดน้ำหนัก',
   'guide.lying-barbell-triceps-extension.mistakes.2':
     'ถ้าข้อมือพับ ให้จัดแนวกับท่อนแขน',
+  'guide.leg-press-calf-raise.scope': 'เขย่งปลายเท้าบนเครื่องเลกเพรส',
+  'guide.leg-press-calf-raise.setup.0':
+    'แนบหลังกับพนักพิง วางส่วนหน้าของฝ่าเท้าบนขอบล่างของแผ่นดันโดยปล่อยส้นเท้าลอย',
+  'guide.leg-press-calf-raise.movement.0':
+    'กดด้วยส่วนหน้าของฝ่าเท้าเพื่อยกส้นเท้า แล้วลดส้นลงช้า ๆ',
+  'guide.leg-press-calf-raise.checks.0': 'งอเข่าเล็กน้อยและคงมุมเดิม ให้หลังแนบพนักพิง',
+  'guide.leg-press-calf-raise.mistakes.0': 'อย่าเด้งตัวหรือดันแผ่นด้วยการเหยียดเข่า',
 } as const;

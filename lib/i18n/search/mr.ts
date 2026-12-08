@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'leg-press-calf-raise': [
+      'लेग प्रेस काफ रेज',
+      'लेग प्रेसवर पोटरीचा व्यायाम',
+      'लेग प्रेसवर टाचा उचलण्याचा व्यायाम',
+    ],
     'single-arm-landmine-press': [
       'एक हात लँडमाइन प्रेस',
       'सिंगल आर्म लँडमाइन प्रेस',

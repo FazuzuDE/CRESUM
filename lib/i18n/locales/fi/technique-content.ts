@@ -1564,4 +1564,13 @@ export default {
     'Jos kyynärpäät siirtyvät, kevennä painoa.',
   'guide.lying-barbell-triceps-extension.mistakes.2':
     'Jos ranteet taipuvat, suorista ne kyynärvarsien linjaan.',
+  'guide.leg-press-calf-raise.scope': 'Pohjenousu jalkaprässissä',
+  'guide.leg-press-calf-raise.setup.0':
+    'Istu selkä selkänojaa vasten. Aseta päkiät levyn alareunalle niin, että kantapäät jäävät vapaiksi.',
+  'guide.leg-press-calf-raise.movement.0':
+    'Paina päkiöillä ja nosta kantapäät. Laske ne hitaasti.',
+  'guide.leg-press-calf-raise.checks.0':
+    'Pidä polvet samassa, hieman koukistetussa asennossa ja selkä tuettuna.',
+  'guide.leg-press-calf-raise.mistakes.0':
+    'Älä jousta tai työnnä levyä suoristamalla polvia.',
 } as const;

@@ -222,4 +222,5 @@ export default {
   'catalog.program.gym-general_fitness-beginner': 'عمومی فٹنس',
   'catalog.program.gym-general_fitness-some': 'عمومی فٹنس',
   'catalog.program.gym-general_fitness-experienced': 'عمومی فٹنس',
+  'catalog.exercise.leg-press-calf-raise': 'لیگ پریس پر ایڑیاں اٹھانا',
 } as const;

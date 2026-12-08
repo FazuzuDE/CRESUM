@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'leg-press-calf-raise': [
+      'لیگ پریس کاف ریز',
+      'لیگ پریس پر پنڈلی کی ورزش',
+      'لیگ پریس پر ایڑیاں اوپر اٹھانا',
+    ],
     'single-arm-landmine-press': [
       'ایک ہاتھ لینڈمائن پریس',
       'سنگل آرم لینڈمائن پریس',

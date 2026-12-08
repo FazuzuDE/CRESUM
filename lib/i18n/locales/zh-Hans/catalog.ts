@@ -196,4 +196,5 @@ export default {
   'catalog.program.gym-general_fitness-beginner': '综合健身',
   'catalog.program.gym-general_fitness-some': '综合健身',
   'catalog.program.gym-general_fitness-experienced': '综合健身',
+  'catalog.exercise.leg-press-calf-raise': '腿举机提踵',
 } as const;

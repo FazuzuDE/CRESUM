@@ -228,4 +228,5 @@ export default {
   'catalog.program.gym-general_fitness-beginner': 'Almen form',
   'catalog.program.gym-general_fitness-some': 'Almen form',
   'catalog.program.gym-general_fitness-experienced': 'Almen form',
+  'catalog.exercise.leg-press-calf-raise': 'Hælløft i benpres',
 } as const;

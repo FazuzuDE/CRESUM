@@ -1356,4 +1356,13 @@ export default {
     'कोहनियाँ भटकना: भार घटाएँ।',
   'guide.lying-barbell-triceps-extension.mistakes.2':
     'कलाइयाँ मोड़ना: अग्रबाहुओं की सीध में रखें।',
+  'guide.leg-press-calf-raise.scope': 'लेग प्रेस पर काफ़ रेज़',
+  'guide.leg-press-calf-raise.setup.0':
+    'पीठ को सहारे पर टिकाएँ और पैर के अगले हिस्से प्लेट के निचले किनारे पर रखें। एड़ियाँ खुली रहें।',
+  'guide.leg-press-calf-raise.movement.0':
+    'पैर के अगले हिस्से से दबाकर एड़ियाँ उठाएँ। उन्हें धीरे से नीचे लाएँ।',
+  'guide.leg-press-calf-raise.checks.0':
+    'घुटनों को हल्का मोड़कर उसी कोण पर रखें और पीठ टिकाए रखें।',
+  'guide.leg-press-calf-raise.mistakes.0':
+    'झटका न दें और घुटने सीधे करके प्लेट को न धकेलें।',
 } as const;

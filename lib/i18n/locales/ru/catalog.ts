@@ -246,4 +246,6 @@ export default {
   'catalog.program.gym-general_fitness-some': 'Общая физическая подготовка',
   'catalog.program.gym-general_fitness-experienced':
     'Общая физическая подготовка',
+  'catalog.exercise.leg-press-calf-raise':
+    'Подъём на носки в тренажёре для жима ногами',
 } as const;

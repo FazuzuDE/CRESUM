@@ -215,4 +215,5 @@ export default {
   'catalog.program.gym-general_fitness-beginner': '전반적인 체력 향상',
   'catalog.program.gym-general_fitness-some': '전반적인 체력 향상',
   'catalog.program.gym-general_fitness-experienced': '전반적인 체력 향상',
+  'catalog.exercise.leg-press-calf-raise': '레그 프레스 카프 레이즈',
 } as const;

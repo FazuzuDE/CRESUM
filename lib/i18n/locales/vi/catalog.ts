@@ -224,4 +224,5 @@ export default {
   'catalog.program.gym-general_fitness-beginner': 'Thể lực tổng quát',
   'catalog.program.gym-general_fitness-some': 'Thể lực tổng quát',
   'catalog.program.gym-general_fitness-experienced': 'Thể lực tổng quát',
+  'catalog.exercise.leg-press-calf-raise': 'Nhón gót trên máy đạp chân',
 } as const;

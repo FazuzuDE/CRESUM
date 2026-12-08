@@ -1483,4 +1483,13 @@ export default {
     'Sürüklenen dirsekler: yükü azaltır.',
   'guide.lying-barbell-triceps-extension.mistakes.2':
     'Bent bilekleri: önkolları hizalayın.',
+  'guide.leg-press-calf-raise.scope': 'Bacak presinde baldır kaldırışı',
+  'guide.leg-press-calf-raise.setup.0':
+    'Sırtınızı desteğe yaslayın. Topuklar serbest kalacak şekilde ayaklarınızın ön kısmını plakanın alt kenarına koyun.',
+  'guide.leg-press-calf-raise.movement.0':
+    'Ayaklarınızın ön kısmıyla iterek topukları kaldırın. Yavaşça indirin.',
+  'guide.leg-press-calf-raise.checks.0':
+    'Dizlerinizi aynı hafif bükük açıda ve sırtınızı destek üzerinde tutun.',
+  'guide.leg-press-calf-raise.mistakes.0':
+    'Zıplamayın ve dizlerinizi düzelterek plakayı itmeyin.',
 } as const;

@@ -7202,5 +7202,77 @@
     "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'nsca-split-stance-landmine-press'/ObjectLiteralExpression",
     "kind": "internal",
     "reason": "Stable single-arm landmine press technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 848,
+    "text": "Leg Press Calf Raise",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1674,
+    "text": "Leg Press Calf Raise",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'leg-press-calf-raise'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1676,
+    "text": "Sit against the backrest. Place the balls of your feet on the lower edge of the plate, with your heels free.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'leg-press-calf-raise'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1679,
+    "text": "Push through your forefeet to raise your heels. Lower them slowly.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'leg-press-calf-raise'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1682,
+    "text": "Keep a slight, constant bend in both knees and your back supported.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'leg-press-calf-raise'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1684,
+    "text": "Do not bounce or press by straightening your knees.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'leg-press-calf-raise'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1685,
+    "text": "nasm-leg-press-calf-raise",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'leg-press-calf-raise'",
+    "kind": "internal",
+    "reason": "Exact leg press calf raise technique source or artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 39,
+    "text": "NASM",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'nasm-leg-press-calf-raise'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Exact leg press calf raise technique source or artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 40,
+    "text": "Leg Press Calf Raise",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'nasm-leg-press-calf-raise'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Exact leg press calf raise technique source or artwork binding."
   }
 ]

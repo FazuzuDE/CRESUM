@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'leg-press-calf-raise': {
+    scope: 'Élévation des talons à la presse à cuisses',
+    setup: [
+      'Appuie le dos contre le dossier et pose l’avant des pieds sur le bord inférieur du plateau, talons libres.',
+    ],
+    movement: [
+      'Pousse sur l’avant des pieds pour lever les talons. Redescends lentement.',
+    ],
+    checks: [
+      'Garde les genoux légèrement fléchis au même angle et le dos appuyé.',
+    ],
+    mistakes: ['Ne rebondis pas et ne pousse pas en tendant les genoux.'],
+  },
   'seated-plate-loaded-pullover': {
     scope: 'Pullover assis à la machine à disques',
     setup: [

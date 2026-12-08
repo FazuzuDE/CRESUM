@@ -234,4 +234,5 @@ export default {
   'catalog.program.gym-general_fitness-beginner': 'Kebugaran umum',
   'catalog.program.gym-general_fitness-some': 'Kebugaran umum',
   'catalog.program.gym-general_fitness-experienced': 'Kebugaran umum',
+  'catalog.exercise.leg-press-calf-raise': 'Angkat tumit di mesin leg press',
 } as const;

@@ -1669,6 +1669,21 @@ export const techniqueCatalog = {
     ],
     sources: ['arsenal-m1-donkey-calf-raise'],
   },
+  'leg-press-calf-raise': {
+    revision: 1,
+    scope: 'Leg Press Calf Raise',
+    setup: [
+      'Sit against the backrest. Place the balls of your feet on the lower edge of the plate, with your heels free.',
+    ],
+    movement: [
+      'Push through your forefeet to raise your heels. Lower them slowly.',
+    ],
+    checks: [
+      'Keep a slight, constant bend in both knees and your back supported.',
+    ],
+    mistakes: ['Do not bounce or press by straightening your knees.'],
+    sources: ['nasm-leg-press-calf-raise'],
+  },
   'kneeling-glute-kickback-machine': {
     revision: 1,
     scope: 'Kneeling Glute Kickback Machine',

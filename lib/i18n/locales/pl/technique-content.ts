@@ -1548,4 +1548,13 @@ export default {
     'Drifting łokci: zmniejszyć obciążenie.',
   'guide.lying-barbell-triceps-extension.mistakes.2':
     'Przegubowe nadgarstki: wyrównać przedramiona.',
+  'guide.leg-press-calf-raise.scope': 'Wspięcia na palce na suwnicy',
+  'guide.leg-press-calf-raise.setup.0':
+    'Oprzyj plecy o oparcie. Oprzyj przodostopie o dolną krawędź platformy, zostawiając pięty swobodne.',
+  'guide.leg-press-calf-raise.movement.0':
+    'Naciśnij przodostopiem i unieś pięty. Powoli je opuść.',
+  'guide.leg-press-calf-raise.checks.0':
+    'Utrzymuj lekkie zgięcie kolan pod stałym kątem i nie odrywaj pleców od oparcia.',
+  'guide.leg-press-calf-raise.mistakes.0':
+    'Nie odbijaj się ani nie wypychaj platformy przez prostowanie kolan.',
 } as const;

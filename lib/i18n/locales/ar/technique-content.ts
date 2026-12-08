@@ -1374,4 +1374,13 @@ export default {
     'ابتعاد المرفقين: قلّل الوزن.',
   'guide.lying-barbell-triceps-extension.mistakes.2':
     'ثني الرسغين: حاذِ الساعدين.',
+  'guide.leg-press-calf-raise.scope': 'رفع الكعبين على جهاز ضغط الساقين',
+  'guide.leg-press-calf-raise.setup.0':
+    'أسند ظهرك وضع مقدمتي القدمين على الحافة السفلية للمنصة واترك الكعبين حرين.',
+  'guide.leg-press-calf-raise.movement.0':
+    'اضغط بمقدمتي القدمين وارفع الكعبين، ثم اخفضهما ببطء.',
+  'guide.leg-press-calf-raise.checks.0':
+    'أبق ركبتيك مثنيتين قليلاً بالزاوية نفسها وظهرك مسنوداً.',
+  'guide.leg-press-calf-raise.mistakes.0':
+    'لا ترتد ولا تدفع المنصة بفرد الركبتين.',
 } as const;

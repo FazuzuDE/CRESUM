@@ -1361,4 +1361,13 @@ export default {
   'guide.lying-barbell-triceps-extension.mistakes.1': 'कोपरे हलणे: भार कमी करा.',
   'guide.lying-barbell-triceps-extension.mistakes.2':
     'मनगटे वाकवणे: अग्रबाहूंशी सरळ करा.',
+  'guide.leg-press-calf-raise.scope': 'लेग प्रेसवर टाचा उचलणे',
+  'guide.leg-press-calf-raise.setup.0':
+    'पाठ आधाराला टेकवा. पायांचा पुढचा भाग प्लेटच्या खालच्या कडेवर ठेवा आणि टाचा मोकळ्या ठेवा.',
+  'guide.leg-press-calf-raise.movement.0':
+    'पायांच्या पुढच्या भागाने दाब देऊन टाचा उचला, मग हळूहळू खाली आणा.',
+  'guide.leg-press-calf-raise.checks.0':
+    'गुडघे थोडे वाकवून त्याच कोनात ठेवा आणि पाठ आधाराला टेकलेली ठेवा.',
+  'guide.leg-press-calf-raise.mistakes.0':
+    'झटका देऊ नका आणि गुडघे सरळ करून प्लेट ढकलू नका.',
 } as const;
