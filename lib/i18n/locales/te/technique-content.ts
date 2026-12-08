@@ -1379,4 +1379,13 @@ export default {
     'మోకాళ్లను ఒకే కోణంలో కొద్దిగా వంచి, వీపును ఆధారానికి ఆనించి ఉంచండి.',
   'guide.leg-press-calf-raise.mistakes.0':
     'ఊపుతో చేయవద్దు. మోకాళ్లను నిటారుగా చేసి ప్లేట్‌ను నెట్టవద్దు.',
+  'guide.plate-loaded-shrug-machine.scope': 'ప్లేట్ లోడెడ్ మెషీన్‌పై నిలబడి ష్రగ్',
+  'guide.plate-loaded-shrug-machine.setup.0':
+    'ప్లాట్‌ఫారమ్‌పై నిలబడి, చేతులు చాపి పక్క హ్యాండిల్స్ పట్టుకోండి.',
+  'guide.plate-loaded-shrug-machine.movement.0':
+    'భుజాలను చెవుల వైపు ఎత్తి మెల్లగా దించండి.',
+  'guide.plate-loaded-shrug-machine.checks.0':
+    'తల సరైన రేఖలో, మణికట్టులు నిటారుగా, మొండెం స్థిరంగా ఉంచండి.',
+  'guide.plate-loaded-shrug-machine.mistakes.0':
+    'భుజాలను గుండ్రంగా తిప్పకుండా నేరుగా పైకింద కదపండి. మోచేతులు వంగితే చేతులను చాపి ఉంచండి.',
 } as const;

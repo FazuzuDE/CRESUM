@@ -1557,4 +1557,14 @@ export default {
     'Mantén las rodillas ligeramente flexionadas, sin cambiar el ángulo, y la espalda apoyada.',
   'guide.leg-press-calf-raise.mistakes.0':
     'No rebotes ni empujes extendiendo las rodillas.',
+  'guide.plate-loaded-shrug-machine.scope':
+    'Encogimientos de hombros de pie en máquina de discos',
+  'guide.plate-loaded-shrug-machine.setup.0':
+    'Ponte de pie sobre la plataforma y agarra las asas laterales con los brazos extendidos.',
+  'guide.plate-loaded-shrug-machine.movement.0':
+    'Eleva los hombros hacia las orejas y bájalos despacio.',
+  'guide.plate-loaded-shrug-machine.checks.0':
+    'Mantenga la cabeza alineada, las muñecas rectas y el tronco firme.',
+  'guide.plate-loaded-shrug-machine.mistakes.0':
+    'Círculos de hombro: se mueven verticalmente. Rizos del codo: mantenga los brazos largos.',
 } as const;

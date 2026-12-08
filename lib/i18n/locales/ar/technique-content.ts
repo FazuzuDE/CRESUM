@@ -1383,4 +1383,14 @@ export default {
     'أبق ركبتيك مثنيتين قليلاً بالزاوية نفسها وظهرك مسنوداً.',
   'guide.leg-press-calf-raise.mistakes.0':
     'لا ترتد ولا تدفع المنصة بفرد الركبتين.',
+  'guide.plate-loaded-shrug-machine.scope':
+    'رفع الكتفين وقوفاً على جهاز محمّل بالأقراص',
+  'guide.plate-loaded-shrug-machine.setup.0':
+    'قف على المنصة وأمسك المقبضين الجانبيين مع إبقاء الذراعين ممدودتين.',
+  'guide.plate-loaded-shrug-machine.movement.0':
+    'ارفع الكتفين نحو الأذنين ثم اخفض ببطء.',
+  'guide.plate-loaded-shrug-machine.checks.0':
+    'حاذِ الرأس وأبقِ الرسغين مستقيمين والجذع ثابتًا.',
+  'guide.plate-loaded-shrug-machine.mistakes.0':
+    'تدوير الكتفين: تحرّك عموديًا. ثني المرفقين: أبقِ الذراعين طويلتين.',
 } as const;

@@ -25,6 +25,10 @@ const farmersCarryPair = {
   start: require('../assets/exercises/farmers-carry/start.webp'),
   finish: require('../assets/exercises/farmers-carry/finish.webp'),
 };
+const plateLoadedShrugPair = {
+  start: require('../assets/exercises/plate-loaded-shrug-machine/start.webp'),
+  finish: require('../assets/exercises/plate-loaded-shrug-machine/finish.webp'),
+};
 const shrugPair = {
   start: require('../assets/exercises/dumbbell-shrug/start.webp'),
   finish: require('../assets/exercises/dumbbell-shrug/finish.webp'),
@@ -563,6 +567,10 @@ const femalePairs: Readonly<
     start: require('../assets/exercises/farmers-carry/female/start.webp'),
     finish: require('../assets/exercises/farmers-carry/female/finish.webp'),
   },
+  'plate-loaded-shrug-machine': {
+    start: require('../assets/exercises/plate-loaded-shrug-machine/female/start.webp'),
+    finish: require('../assets/exercises/plate-loaded-shrug-machine/female/finish.webp'),
+  },
   'dumbbell-shrug': {
     start: require('../assets/exercises/dumbbell-shrug/female/start.webp'),
     finish: require('../assets/exercises/dumbbell-shrug/female/finish.webp'),
@@ -1068,6 +1076,8 @@ export function resolveExerciseArtwork(
   if (variantId === 'standing-cable-anti-rotation-press')
     return pallofPair[phase];
   if (variantId === 'farmers-carry') return farmersCarryPair[phase];
+  if (variantId === 'plate-loaded-shrug-machine')
+    return plateLoadedShrugPair[phase];
   if (variantId === 'dumbbell-shrug') return shrugPair[phase];
   if (variantId === 'back-extension') return backExtensionPair[phase];
   if (variantId === 'cable-crunch') return cableCrunchPair[phase];

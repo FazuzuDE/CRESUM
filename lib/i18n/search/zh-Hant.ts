@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-shrug-machine': ['器材聳肩', '掛片機聳肩', '站姿器械聳肩'],
     'leg-press-calf-raise': ['腿舉提踵', '腿推提踵', '腿推機練小腿'],
     'single-arm-landmine-press': [
       '單臂地雷槓推舉',

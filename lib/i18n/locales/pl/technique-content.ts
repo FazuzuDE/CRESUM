@@ -1557,4 +1557,14 @@ export default {
     'Utrzymuj lekkie zgięcie kolan pod stałym kątem i nie odrywaj pleców od oparcia.',
   'guide.leg-press-calf-raise.mistakes.0':
     'Nie odbijaj się ani nie wypychaj platformy przez prostowanie kolan.',
+  'guide.plate-loaded-shrug-machine.scope':
+    'Szrugsy stojąc na maszynie na talerze',
+  'guide.plate-loaded-shrug-machine.setup.0':
+    'Stań na platformie i chwyć boczne uchwyty z wyprostowanymi rękami.',
+  'guide.plate-loaded-shrug-machine.movement.0':
+    'Unieś barki w stronę uszu i powoli je opuść.',
+  'guide.plate-loaded-shrug-machine.checks.0':
+    'Głowa w linii, nadgarstki proste i tułów stały.',
+  'guide.plate-loaded-shrug-machine.mistakes.0':
+    'Kręgi barkowe: przesuwać się pionowo. Łokieć lokówka: trzymać ramiona długie.',
 } as const;

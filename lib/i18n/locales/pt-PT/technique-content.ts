@@ -1586,4 +1586,14 @@ export default {
     'Mantém os joelhos ligeiramente fletidos no mesmo ângulo e as costas apoiadas.',
   'guide.leg-press-calf-raise.mistakes.0':
     'Não uses balanço nem empurres esticando os joelhos.',
+  'guide.plate-loaded-shrug-machine.scope':
+    'Encolhimento de ombros de pé na máquina de discos',
+  'guide.plate-loaded-shrug-machine.setup.0':
+    'Suba para a plataforma e agarre as pegas laterais com os braços estendidos.',
+  'guide.plate-loaded-shrug-machine.movement.0':
+    'Eleve os ombros em direção às orelhas e baixe-os devagar.',
+  'guide.plate-loaded-shrug-machine.checks.0':
+    'Mantenha a cabeça alinhada, os pulsos direitos e o tronco estável.',
+  'guide.plate-loaded-shrug-machine.mistakes.0':
+    'Rodar os ombros em círculos: mova-os na vertical. Fletir os cotovelos: mantenha os braços estendidos.',
 } as const;

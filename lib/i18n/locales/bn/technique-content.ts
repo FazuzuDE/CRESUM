@@ -1402,4 +1402,13 @@ export default {
     'হাঁটু একই কোণে সামান্য ভাঁজ করে রাখুন এবং পিঠের ঠেকনা বজায় রাখুন।',
   'guide.leg-press-calf-raise.mistakes.0':
     'ঝাঁকুনি দেবেন না বা হাঁটু সোজা করে প্লেট ঠেলবেন না।',
+  'guide.plate-loaded-shrug-machine.scope': 'প্লেট-লোডেড মেশিনে দাঁড়িয়ে শ্রাগ',
+  'guide.plate-loaded-shrug-machine.setup.0':
+    'প্ল্যাটফর্মে দাঁড়িয়ে হাত সোজা রেখে পাশের হাতল দুটি ধরুন।',
+  'guide.plate-loaded-shrug-machine.movement.0':
+    'কাঁধ কানের দিকে তুলে ধীরে নামান।',
+  'guide.plate-loaded-shrug-machine.checks.0':
+    'মাথা সোজা, কবজি সোজা ও ধড় স্থির রাখুন।',
+  'guide.plate-loaded-shrug-machine.mistakes.0':
+    'কাঁধ ঘোরানো: ওপর-নিচে নাড়ুন। কনুই কার্ল করা: হাত লম্বা রাখুন।',
 } as const;

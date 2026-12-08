@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'plate-loaded-shrug-machine': [
+      'encolhimento na máquina',
+      'encolhimentos na máquina',
+      'shrug na máquina com anilhas',
+    ],
     'leg-press-calf-raise': [
       'panturrilha no leg press',
       'panturrilhas no leg press 45',

@@ -248,4 +248,6 @@ export default {
   'catalog.program.gym-general_fitness-experienced': 'Condicionamento geral',
   'catalog.exercise.leg-press-calf-raise':
     'Elevação de panturrilhas no leg press',
+  'catalog.exercise.plate-loaded-shrug-machine':
+    'Encolhimento de ombros em pé na máquina de anilhas',
 } as const;

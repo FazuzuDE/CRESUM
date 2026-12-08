@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'plate-loaded-shrug-machine': [
+      'マシンシュラッグ',
+      'マシンで肩すくめ',
+      '立位マシンシュラッグ',
+    ],
     'leg-press-calf-raise': [
       'レッグプレスカーフレイズ',
       'レッグプレスでふくらはぎ',

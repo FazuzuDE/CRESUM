@@ -235,4 +235,6 @@ export default {
   'catalog.program.gym-general_fitness-some': 'Yleiskunto',
   'catalog.program.gym-general_fitness-experienced': 'Yleiskunto',
   'catalog.exercise.leg-press-calf-raise': 'Pohjenousu jalkaprässissä',
+  'catalog.exercise.plate-loaded-shrug-machine':
+    'Seisten tehtävä hartiankohotus levypainolaitteessa',
 } as const;

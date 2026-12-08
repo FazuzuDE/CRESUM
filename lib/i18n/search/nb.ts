@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-shrug-machine': [
+      'skulderhev i maskin',
+      'shrugs i maskin',
+      'stående maskinshrugs',
+    ],
     'leg-press-calf-raise': [
       'tåhev i benpress',
       'leggpress i beinpress',

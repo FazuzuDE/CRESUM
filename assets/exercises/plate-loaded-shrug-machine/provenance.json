@@ -1,0 +1,41 @@
+{
+  "exerciseId": "plate-loaded-shrug-machine",
+  "revision": 1,
+  "approvalDate": "2026-12-08",
+  "sourceStatus": "Owner-approved CRESUM frames. Standing, fixed platform. The shoulders elevate and the two loaded handle levers move upward; elbow angle stays long.",
+  "techniqueReference": "https://www.lifefitness.com/en-us/catalog/strength-training/plate-loaded/plate-loaded-seated-standing-shrug",
+  "export": {
+    "width": 887,
+    "height": 887,
+    "format": "webp",
+    "quality": 92,
+    "effort": 6,
+    "resized": false
+  },
+  "frames": [
+    {
+      "original": "male-start.png",
+      "originalSha256": "8f198fc377860f86a9247f7e82883b6ff618e2ed53cc302a25d6053ba88966c3",
+      "asset": "assets/exercises/plate-loaded-shrug-machine/start.webp",
+      "assetSha256": "66eca8eb88dfe1c144293111cd220c0854d4b74a602d45b9a3fc8ffbaa65fc5a"
+    },
+    {
+      "original": "male-finish.png",
+      "originalSha256": "db438116edf390aa11e932c77eda0aa980ab190914666e54b7cf19ba09633b09",
+      "asset": "assets/exercises/plate-loaded-shrug-machine/finish.webp",
+      "assetSha256": "1c609b1dbab80b580e9e4724a6c09ef33dc66b1516761f78175b5473f441b274"
+    },
+    {
+      "original": "female-start.png",
+      "originalSha256": "0e1d24ed11487c6e5a5e80c7b3707cd690d2a3c35df9b7d2013a357ab42986c8",
+      "asset": "assets/exercises/plate-loaded-shrug-machine/female/start.webp",
+      "assetSha256": "10bdf48450643834402691e9b4044275cefff579a8a1031183721f69e857eb69"
+    },
+    {
+      "original": "female-finish.png",
+      "originalSha256": "4b0101cda0b88b61e27efccb7d000ec3076c43f9b6e44a86ab5d333cfe937fa6",
+      "asset": "assets/exercises/plate-loaded-shrug-machine/female/finish.webp",
+      "assetSha256": "8eed665402bb99b8f7f58e680987a6b240d5428e08e746e08a0aced2f33ba6f7"
+    }
+  ]
+}

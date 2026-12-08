@@ -1517,4 +1517,14 @@ export default {
     'Kolena držte stále mírně pokrčená a záda opřená.',
   'guide.leg-press-calf-raise.mistakes.0':
     'Nepružte a netlačte narovnáváním kolen.',
+  'guide.plate-loaded-shrug-machine.scope':
+    'Krčení ramen vestoje na kotoučovém stroji',
+  'guide.plate-loaded-shrug-machine.setup.0':
+    'Postavte se na plošinu a uchopte boční madla s nataženými pažemi.',
+  'guide.plate-loaded-shrug-machine.movement.0':
+    'Zvedněte ramena k uším a pomalu je spusťte.',
+  'guide.plate-loaded-shrug-machine.checks.0':
+    'Držte hlavu v ose páteře, zápěstí rovně a trup v klidu.',
+  'guide.plate-loaded-shrug-machine.mistakes.0':
+    'Kroužení rameny: pohybujte jimi svisle. Ohýbání loktů: držte paže natažené.',
 } as const;

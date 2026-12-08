@@ -1573,4 +1573,14 @@ export default {
     'Pidä polvet samassa, hieman koukistetussa asennossa ja selkä tuettuna.',
   'guide.leg-press-calf-raise.mistakes.0':
     'Älä jousta tai työnnä levyä suoristamalla polvia.',
+  'guide.plate-loaded-shrug-machine.scope':
+    'Seisten tehtävä hartiankohotus levypainolaitteessa',
+  'guide.plate-loaded-shrug-machine.setup.0':
+    'Seiso alustalla ja tartu sivukahvoihin kädet suorina.',
+  'guide.plate-loaded-shrug-machine.movement.0':
+    'Nosta hartiat kohti korvia ja laske hitaasti.',
+  'guide.plate-loaded-shrug-machine.checks.0':
+    'Pidä pää linjassa, ranteet suorina ja vartalo vakaana.',
+  'guide.plate-loaded-shrug-machine.mistakes.0':
+    'Jos pyörität hartioita, liikuta niitä suoraan ylös ja alas. Jos kyynärpäät koukistuvat, pidä kädet suorina.',
 } as const;

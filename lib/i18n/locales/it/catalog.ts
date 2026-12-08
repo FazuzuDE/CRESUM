@@ -247,4 +247,6 @@ export default {
   'catalog.program.gym-general_fitness-experienced': 'Condizionamento generale',
   'catalog.exercise.leg-press-calf-raise':
     'Sollevamento dei talloni alla pressa',
+  'catalog.exercise.plate-loaded-shrug-machine':
+    'Scrollate in piedi alla macchina a dischi',
 } as const;

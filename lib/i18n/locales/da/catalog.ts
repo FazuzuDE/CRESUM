@@ -229,4 +229,6 @@ export default {
   'catalog.program.gym-general_fitness-some': 'Almen form',
   'catalog.program.gym-general_fitness-experienced': 'Almen form',
   'catalog.exercise.leg-press-calf-raise': 'Hælløft i benpres',
+  'catalog.exercise.plate-loaded-shrug-machine':
+    'Stående skulderløft i skivebelastet maskine',
 } as const;

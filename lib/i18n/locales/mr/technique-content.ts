@@ -1370,4 +1370,13 @@ export default {
     'गुडघे थोडे वाकवून त्याच कोनात ठेवा आणि पाठ आधाराला टेकलेली ठेवा.',
   'guide.leg-press-calf-raise.mistakes.0':
     'झटका देऊ नका आणि गुडघे सरळ करून प्लेट ढकलू नका.',
+  'guide.plate-loaded-shrug-machine.scope': 'प्लेट-लोडेड मशीनवर उभे राहून श्रग',
+  'guide.plate-loaded-shrug-machine.setup.0':
+    'प्लॅटफॉर्मवर उभे राहा आणि हात सरळ ठेवून बाजूचे हँडल पकडा.',
+  'guide.plate-loaded-shrug-machine.movement.0':
+    'खांदे कानांकडे उचला, मग हळू खाली आणा.',
+  'guide.plate-loaded-shrug-machine.checks.0':
+    'डोके सरळ, मनगटे सरळ आणि धड स्थिर ठेवा.',
+  'guide.plate-loaded-shrug-machine.mistakes.0':
+    'खांद्यांची वर्तुळे: उभ्या दिशेने हलवा. कोपरांत कर्ल करणे: हात सरळ ठेवा.',
 } as const;

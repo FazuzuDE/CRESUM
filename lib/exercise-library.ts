@@ -1070,6 +1070,15 @@ export const exerciseLibrary = [
     movementPattern: 'hinge',
   }),
   exercise({
+    id: 'plate-loaded-shrug-machine',
+    name: 'Standing Plate-Loaded Shrug',
+    measurement: 'repetitions',
+    primaryMuscles: ['traps'],
+    secondaryMuscles: ['forearms'],
+    equipment: ['machine'],
+    movementPattern: 'isolation',
+  }),
+  exercise({
     id: 'dumbbell-shrug',
     name: 'Dumbbell Shrug',
     primaryMuscles: ['traps'],

@@ -230,4 +230,6 @@ export default {
   'catalog.program.gym-general_fitness-some': 'Genel kondisyon',
   'catalog.program.gym-general_fitness-experienced': 'Genel kondisyon',
   'catalog.exercise.leg-press-calf-raise': 'Bacak presinde baldır kaldırışı',
+  'catalog.exercise.plate-loaded-shrug-machine':
+    'Plaka yüklemeli makinede ayakta omuz silkme',
 } as const;

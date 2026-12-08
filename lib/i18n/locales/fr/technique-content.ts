@@ -1,5 +1,16 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'plate-loaded-shrug-machine': {
+    scope: 'Haussement d’épaules debout à la machine à disques',
+    setup: [
+      'Place-toi debout sur la plateforme et prends les poignées latérales, les bras allongés.',
+    ],
+    movement: ['Monte les épaules vers les oreilles puis descends lentement.'],
+    checks: ['Garde la tête alignée, les poignets droits et le tronc stable.'],
+    mistakes: [
+      'Cercles d’épaules : bouge verticalement. Flexion des coudes : garde les bras longs.',
+    ],
+  },
   'leg-press-calf-raise': {
     scope: 'Élévation des talons à la presse à cuisses',
     setup: [

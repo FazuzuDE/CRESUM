@@ -226,4 +226,6 @@ export default {
   'catalog.program.gym-general_fitness-some': 'Förbättra formen',
   'catalog.program.gym-general_fitness-experienced': 'Förbättra formen',
   'catalog.exercise.leg-press-calf-raise': 'Tåhävning i benpress',
+  'catalog.exercise.plate-loaded-shrug-machine':
+    'Stående axelryck i skivbelastad maskin',
 } as const;

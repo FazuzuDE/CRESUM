@@ -2120,6 +2120,19 @@ export const techniqueCatalog = {
     adaptation:
       'Hip-hinge bench example is explicit; it does not redefine this generic ID as one machine type.',
   },
+  'plate-loaded-shrug-machine': {
+    revision: 1,
+    scope: 'Standing Plate-Loaded Shrug',
+    setup: [
+      'Stand on the platform and take the side handles with your arms long.',
+    ],
+    movement: ['Raise shoulders toward ears, then lower slowly.'],
+    checks: ['Keep head aligned, wrists straight and trunk steady.'],
+    mistakes: [
+      'Shoulder circles: move vertically. Elbow curling: keep arms long.',
+    ],
+    sources: ['hammer-strength-plate-loaded-standing-shrug'],
+  },
   'dumbbell-shrug': {
     revision: 1,
     scope: 'Standing dumbbell shoulder elevation.',

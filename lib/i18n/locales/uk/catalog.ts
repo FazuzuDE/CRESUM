@@ -247,4 +247,6 @@ export default {
   'catalog.program.gym-general_fitness-experienced': 'Покращити фізичну форму',
   'catalog.exercise.leg-press-calf-raise':
     'Підйом на носки в тренажері для жиму ногами',
+  'catalog.exercise.plate-loaded-shrug-machine':
+    'Шраги стоя в тренажері з дисками',
 } as const;

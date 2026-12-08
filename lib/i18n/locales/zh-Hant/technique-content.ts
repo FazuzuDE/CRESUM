@@ -1271,4 +1271,12 @@ export default {
     '雙膝維持相同的微彎角度，背部保持貼住靠墊。',
   'guide.leg-press-calf-raise.mistakes.0':
     '不要藉由反彈發力，也不要伸膝推動踏板。',
+  'guide.plate-loaded-shrug-machine.scope': '掛片式器材站姿聳肩',
+  'guide.plate-loaded-shrug-machine.setup.0':
+    '站在踏台上，手臂伸直握住兩側把手。',
+  'guide.plate-loaded-shrug-machine.movement.0':
+    '雙肩向耳部方向抬高，再緩慢放下。',
+  'guide.plate-loaded-shrug-machine.checks.0': '頭部對齊，手腕伸直，軀幹穩定。',
+  'guide.plate-loaded-shrug-machine.mistakes.0':
+    '肩部繞圈：垂直移動即可。 屈肘彎舉：雙臂保持伸展。',
 } as const;

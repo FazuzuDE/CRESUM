@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-shrug-machine': [
+      'மெஷின் ஷ்ரக்',
+      'மெஷினில் தோள் உயர்த்தல்',
+      'நின்று மெஷின் ஷ்ரக்',
+    ],
     'leg-press-calf-raise': [
       'லெக் பிரஸ் காஃப் ரெய்ஸ்',
       'லெக் பிரஸ் கெண்டைக்கால் பயிற்சி',

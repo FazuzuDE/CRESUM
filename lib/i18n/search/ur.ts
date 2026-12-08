@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-shrug-machine': [
+      'مشین شرگ',
+      'مشین شولڈر شرگ',
+      'مشین پر کندھے اٹھانا',
+    ],
     'leg-press-calf-raise': [
       'لیگ پریس کاف ریز',
       'لیگ پریس پر پنڈلی کی ورزش',

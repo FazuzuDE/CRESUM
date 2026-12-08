@@ -1596,4 +1596,13 @@ export default {
     'Зберігайте незмінний невеликий згин у колінах і не відривайте спину.',
   'guide.leg-press-calf-raise.mistakes.0':
     'Не пружиньте й не штовхайте платформу розгинанням колін.',
+  'guide.plate-loaded-shrug-machine.scope': 'Шраги стоя в тренажері з дисками',
+  'guide.plate-loaded-shrug-machine.setup.0':
+    'Станьте на платформу й візьміться за бічні рукоятки, тримаючи руки випрямленими.',
+  'guide.plate-loaded-shrug-machine.movement.0':
+    'Підніміть плечі до вух, а потім повільно опустіть.',
+  'guide.plate-loaded-shrug-machine.checks.0':
+    'Тримайте голову на одній лінії з корпусом, зап’ястки прямо, а корпус стабільно.',
+  'guide.plate-loaded-shrug-machine.mistakes.0':
+    'Обертаєте плечима. Рухайте ними вертикально. Згинаєте руки в ліктях. Тримайте руки випрямленими.',
 } as const;

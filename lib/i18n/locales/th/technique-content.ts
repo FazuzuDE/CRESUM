@@ -1277,4 +1277,12 @@ export default {
     'กดด้วยส่วนหน้าของฝ่าเท้าเพื่อยกส้นเท้า แล้วลดส้นลงช้า ๆ',
   'guide.leg-press-calf-raise.checks.0': 'งอเข่าเล็กน้อยและคงมุมเดิม ให้หลังแนบพนักพิง',
   'guide.leg-press-calf-raise.mistakes.0': 'อย่าเด้งตัวหรือดันแผ่นด้วยการเหยียดเข่า',
+  'guide.plate-loaded-shrug-machine.scope': 'ยักไหล่ยืนด้วยเครื่องแบบใส่แผ่นน้ำหนัก',
+  'guide.plate-loaded-shrug-machine.setup.0':
+    'ยืนบนแท่นและจับด้ามจับด้านข้างทั้งสองข้างโดยเหยียดแขน',
+  'guide.plate-loaded-shrug-machine.movement.0': 'ยกไหล่ขึ้นเข้าหาหูแล้วค่อยลดลง',
+  'guide.plate-loaded-shrug-machine.checks.0':
+    'ให้ศีรษะอยู่ในแนวเดียวกับตัว ข้อมือตรง และลำตัวนิ่ง',
+  'guide.plate-loaded-shrug-machine.mistakes.0':
+    'ถ้าหมุนไหล่ ให้ยกขึ้นลงแนวตั้ง ถ้างอศอก ให้เหยียดแขนไว้',
 } as const;

@@ -141,6 +141,7 @@ export default {
   'machine-seated-back-extension': 'machine-seated-back-extension',
   'roller-reverse-hyperextension': 'roller-reverse-hyperextension',
   'back-extension': 'back-extension',
+  'plate-loaded-shrug-machine': 'plate-loaded-shrug-machine',
   'dumbbell-shrug': 'dumbbell-shrug',
   'standing-cable-anti-rotation-press': 'standing-cable-anti-rotation-press',
   'bodyweight-step-up': 'bodyweight-step-up',

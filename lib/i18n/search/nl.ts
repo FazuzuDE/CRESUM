@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-shrug-machine': [
+      'shrugs op de machine',
+      'schouderophalen op de machine',
+      'staande machine shrug',
+    ],
     'leg-press-calf-raise': [
       'kuiten op de legpress',
       'calf raises op de leg press',

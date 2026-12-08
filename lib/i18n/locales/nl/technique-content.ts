@@ -1614,4 +1614,14 @@ export default {
     'Houd je knieën steeds licht gebogen en je rug tegen de leuning.',
   'guide.leg-press-calf-raise.mistakes.0':
     'Veer niet en duw niet door je knieën te strekken.',
+  'guide.plate-loaded-shrug-machine.scope':
+    'Schouderophalen staand aan de halterschijfmachine',
+  'guide.plate-loaded-shrug-machine.setup.0':
+    'Ga op het platform staan en pak de zijgrepen met gestrekte armen.',
+  'guide.plate-loaded-shrug-machine.movement.0':
+    'Trek je schouders op richting je oren. Laat ze daarna langzaam zakken.',
+  'guide.plate-loaded-shrug-machine.checks.0':
+    'Houd het hoofd recht, de polsen recht en de romp stabiel.',
+  'guide.plate-loaded-shrug-machine.mistakes.0':
+    'Met je schouders draaien: beweeg ze recht omhoog en omlaag. Je ellebogen buigen: houd je armen gestrekt.',
 } as const;

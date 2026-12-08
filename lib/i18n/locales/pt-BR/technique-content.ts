@@ -1534,4 +1534,14 @@ export default {
     'Mantenha os joelhos levemente flexionados no mesmo ângulo e as costas apoiadas.',
   'guide.leg-press-calf-raise.mistakes.0':
     'Não dê impulso nem empurre estendendo os joelhos.',
+  'guide.plate-loaded-shrug-machine.scope':
+    'Encolhimento de ombros em pé na máquina de anilhas',
+  'guide.plate-loaded-shrug-machine.setup.0':
+    'Fique em pé sobre a plataforma e segure as manoplas laterais com os braços estendidos.',
+  'guide.plate-loaded-shrug-machine.movement.0':
+    'Eleve os ombros em direção às orelhas e abaixe lentamente.',
+  'guide.plate-loaded-shrug-machine.checks.0':
+    'Mantenha a cabeça alinhada, os pulsos retos e o tronco firmes.',
+  'guide.plate-loaded-shrug-machine.mistakes.0':
+    'Círculos de ombro: mover-se verticalmente. Ondulação do cotovelo: mantenha os braços longos.',
 } as const;

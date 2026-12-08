@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'plate-loaded-shrug-machine': [
+      'shrug alla macchina',
+      'scrollate alla macchina',
+      'scrollata in piedi alla macchina',
+    ],
     'leg-press-calf-raise': [
       'polpacci alla leg press',
       'calf alla pressa',

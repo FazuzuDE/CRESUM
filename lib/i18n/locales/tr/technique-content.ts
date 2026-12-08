@@ -1492,4 +1492,14 @@ export default {
     'Dizlerinizi aynı hafif bükük açıda ve sırtınızı destek üzerinde tutun.',
   'guide.leg-press-calf-raise.mistakes.0':
     'Zıplamayın ve dizlerinizi düzelterek plakayı itmeyin.',
+  'guide.plate-loaded-shrug-machine.scope':
+    'Plaka yüklemeli makinede ayakta omuz silkme',
+  'guide.plate-loaded-shrug-machine.setup.0':
+    'Platformda ayakta durun ve kollarınız düzken yan tutamakları kavrayın.',
+  'guide.plate-loaded-shrug-machine.movement.0':
+    'Omuzlarını kulaklarına doğru kaldır, ardından yavaşça indir.',
+  'guide.plate-loaded-shrug-machine.checks.0':
+    'Başını hizada tut, bilekleri düz ve gövdeyi sabit tut.',
+  'guide.plate-loaded-shrug-machine.mistakes.0':
+    'Omuz çevreleri: Dikey olarak hareket edin. Dirsek kıvırma: Kolları uzun tutun.',
 } as const;

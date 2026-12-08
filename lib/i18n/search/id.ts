@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'plate-loaded-shrug-machine': [
+      'shrug di mesin',
+      'angkat bahu di mesin',
+      'shrug berdiri di mesin',
+    ],
     'leg-press-calf-raise': [
       'calf raise di leg press',
       'latihan betis leg press',

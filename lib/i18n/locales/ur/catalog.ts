@@ -223,4 +223,6 @@ export default {
   'catalog.program.gym-general_fitness-some': 'عمومی فٹنس',
   'catalog.program.gym-general_fitness-experienced': 'عمومی فٹنس',
   'catalog.exercise.leg-press-calf-raise': 'لیگ پریس پر ایڑیاں اٹھانا',
+  'catalog.exercise.plate-loaded-shrug-machine':
+    'پلیٹ لوڈڈ مشین پر کھڑے ہو کر شَرگ',
 } as const;

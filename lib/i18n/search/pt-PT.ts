@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-shrug-machine': [
+      'encolhimento na máquina',
+      'encolhimentos na máquina',
+      'shrug na máquina com discos',
+    ],
     'leg-press-calf-raise': [
       'gémeos na prensa',
       'gémeos no leg press',

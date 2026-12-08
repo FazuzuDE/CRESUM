@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-shrug-machine': [
+      'hartiankohotus laitteessa',
+      'olankohautus laitteessa',
+      'shrug laitteessa',
+    ],
     'leg-press-calf-raise': [
       'pohkeet jalkaprässissä',
       'päkiänousu jalkaprässissä',

@@ -1578,4 +1578,14 @@ export default {
     'Hold knæene let bøjede i samme vinkel, og hold ryggen mod ryglænet.',
   'guide.leg-press-calf-raise.mistakes.0':
     'Undgå at fjedre eller presse ved at strække knæene.',
+  'guide.plate-loaded-shrug-machine.scope':
+    'Stående skulderløft i skivebelastet maskine',
+  'guide.plate-loaded-shrug-machine.setup.0':
+    'Stå på platformen, og tag fat i sidehåndtagene med strakte arme.',
+  'guide.plate-loaded-shrug-machine.movement.0':
+    'Løft skuldrene mod ørerne, og sænk dem langsomt.',
+  'guide.plate-loaded-shrug-machine.checks.0':
+    'Hold hovedet på linje med kroppen, håndleddene lige og overkroppen stabil.',
+  'guide.plate-loaded-shrug-machine.mistakes.0':
+    'Løft skuldrene lodret frem for at rulle dem. Hold armene strakte frem for at bøje albuerne.',
 } as const;

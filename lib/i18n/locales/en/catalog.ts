@@ -122,6 +122,7 @@ export default {
   "catalog.exercise.machine-seated-back-extension": "Seated Back Extension",
   "catalog.exercise.roller-reverse-hyperextension": "Reverse Hyperextension on a Roller Machine",
   "catalog.exercise.back-extension": "Back Extension",
+  "catalog.exercise.plate-loaded-shrug-machine": "Standing Plate-Loaded Shrug",
   "catalog.exercise.dumbbell-shrug": "Dumbbell Shrug",
   "catalog.exercise.farmers-carry": "Farmer's Carry",
   "catalog.exercise.standing-cable-anti-rotation-press": "Standing Cable Anti-rotation Press",

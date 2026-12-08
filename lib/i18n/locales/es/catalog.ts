@@ -250,4 +250,6 @@ export default {
     'Acondicionamiento general',
   'catalog.exercise.leg-press-calf-raise':
     'Elevación de talones en prensa de piernas',
+  'catalog.exercise.plate-loaded-shrug-machine':
+    'Encogimientos de hombros de pie en máquina de discos',
 } as const;

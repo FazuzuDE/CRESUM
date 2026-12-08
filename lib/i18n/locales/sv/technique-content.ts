@@ -1559,4 +1559,14 @@ export default {
     'Håll knäna lätt böjda i samma vinkel och ryggen mot stödet.',
   'guide.leg-press-calf-raise.mistakes.0':
     'Studsa inte och pressa inte genom att sträcka knäna.',
+  'guide.plate-loaded-shrug-machine.scope':
+    'Stående axelryck i skivbelastad maskin',
+  'guide.plate-loaded-shrug-machine.setup.0':
+    'Stå på plattformen och ta tag i sidohandtagen med raka armar.',
+  'guide.plate-loaded-shrug-machine.movement.0':
+    'Dra upp axlarna mot öronen och sänk dem sedan långsamt.',
+  'guide.plate-loaded-shrug-machine.checks.0':
+    'Håll huvudet i linje med kroppen, handlederna raka och bålen stabil.',
+  'guide.plate-loaded-shrug-machine.mistakes.0':
+    'Du rullar axlarna: för dem rakt upp och ner. Armbågarna böjs: håll armarna raka.',
 } as const;

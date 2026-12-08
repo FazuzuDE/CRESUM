@@ -1565,4 +1565,14 @@ export default {
     'Mantieni le ginocchia leggermente flesse sempre allo stesso angolo e la schiena appoggiata.',
   'guide.leg-press-calf-raise.mistakes.0':
     'Non rimbalzare e non spingere distendendo le ginocchia.',
+  'guide.plate-loaded-shrug-machine.scope':
+    'Scrollate in piedi alla macchina a dischi',
+  'guide.plate-loaded-shrug-machine.setup.0':
+    'Sali sulla piattaforma e afferra le maniglie laterali con le braccia distese.',
+  'guide.plate-loaded-shrug-machine.movement.0':
+    'Sollevare le spalle verso le orecchie e abbassarle lentamente.',
+  'guide.plate-loaded-shrug-machine.checks.0':
+    'Tenere la testa allineata, i polsi dritti e il tronco stabile.',
+  'guide.plate-loaded-shrug-machine.mistakes.0':
+    'Cerchi di spalla: muoversi verticalmente. Gomito curling: tenere le braccia lunghe.',
 } as const;

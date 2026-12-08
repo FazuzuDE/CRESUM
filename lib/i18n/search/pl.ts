@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'plate-loaded-shrug-machine': [
+      'szrugsy na maszynie',
+      'szrugs na maszynie',
+      'wznosy barków na maszynie',
+    ],
     'leg-press-calf-raise': [
       'łydki na suwnicy',
       'wspięcie na palce na suwnicy',
