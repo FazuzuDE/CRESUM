@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-cable-hip-adduction': [
+      'adução de perna no cabo',
+      'adutores na polia',
+      'adução no crossover',
+    ],
     'standing-cable-hip-abduction': [
       'abdução de quadril no cabo',
       'abduções na polia baixa',

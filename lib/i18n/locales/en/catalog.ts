@@ -103,6 +103,7 @@ export default {
   "catalog.exercise.seated-calf-raise": "Seated Calf Raise",
   "catalog.exercise.standing-cable-hip-abduction": "Standing Cable Hip Abduction",
   "catalog.exercise.machine-hip-abduction": "Seated Hip Abduction (Machine)",
+  "catalog.exercise.standing-cable-hip-adduction": "Standing Cable Hip Adduction",
   "catalog.exercise.machine-hip-adduction": "Machine Hip Adduction",
   "catalog.exercise.kettlebell-swing": "Kettlebell Swing",
   "catalog.exercise.dead-bug": "Dead Bug",

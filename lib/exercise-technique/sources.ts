@@ -53,6 +53,12 @@ export const techniqueSources = {
     url: 'https://bmjopen.bmj.com/content/bmjopen/suppl/2021/10/22/bmjopen-2021-051392.DC1/bmjopen-2021-051392supp004_data_supplement.pdf#page=10',
     checkedOn: '2026-12-08',
   },
+  'ace-standing-cable-hip-adduction': {
+    publisher: 'American Council on Exercise',
+    title: 'Standing Hip Adduction',
+    url: 'https://www.acefitness.org/resources/everyone/exercise-library/104/standing-hip-adduction/',
+    checkedOn: '2026-12-08',
+  },
   'precor-pendulum-glute-kickback': {
     publisher: 'Precor',
     title: 'Glutebuilder Pendulum Kickback',

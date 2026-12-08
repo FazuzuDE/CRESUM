@@ -233,4 +233,6 @@ export default {
     'Stående skulderløft i skivebelastet maskine',
   'catalog.exercise.standing-cable-hip-abduction':
     'Stående hofteabduktion i lavt kabeltræk',
+  'catalog.exercise.standing-cable-hip-adduction':
+    'Stående hofteadduktion i kabelmaskine',
 } as const;

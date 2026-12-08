@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search-only aliases. They never change exercise identities or stored names.
   exercise: {
+    'standing-cable-hip-adduction': [
+      'केबल हिप एडडक्शन',
+      'केबल से टाँग अंदर खींचना',
+      'केबल इनर थाई',
+    ],
     'standing-cable-hip-abduction': [
       'खड़े होकर केबल हिप एब्डक्शन',
       'लो पुली से पैर बगल में उठाना',

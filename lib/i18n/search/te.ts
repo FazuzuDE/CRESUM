@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-cable-hip-adduction': [
+      'కేబుల్ హిప్ అడక్షన్',
+      'కేబుల్‌తో కాలును లోపలికి లాగడం',
+      'కేబుల్‌తో తొడ లోపలి వ్యాయామం',
+    ],
     'standing-cable-hip-abduction': [
       'స్టాండింగ్ కేబుల్ హిప్ అబ్డక్షన్',
       'లో పుల్లీతో కాలు పక్కకు ఎత్తడం',

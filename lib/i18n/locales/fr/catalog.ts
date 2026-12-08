@@ -255,4 +255,6 @@ export default {
     'Haussement d’épaules debout à la machine à disques',
   'catalog.exercise.standing-cable-hip-abduction':
     'Abduction de hanche debout à la poulie basse',
+  'catalog.exercise.standing-cable-hip-adduction':
+    'Adduction de hanche debout à la poulie basse',
 } as const;

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-cable-hip-adduction': [
+      'przywodzenie nogi na wyciągu',
+      'przywodziciele na wyciągu dolnym',
+      'wewnętrzna strona ud na wyciągu',
+    ],
     'standing-cable-hip-abduction': [
       'odwodzenie nogi na wyciągu',
       'odwodzenie biodra na wyciągu dolnym',

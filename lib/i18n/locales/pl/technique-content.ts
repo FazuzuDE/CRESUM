@@ -1577,4 +1577,14 @@ export default {
     'Trzymaj miednicę poziomo i tułów nieruchomo. Licz dla każdej strony osobno.',
   'guide.standing-cable-hip-abduction.mistakes.0':
     'Nie kołysz tułowiem i nie szarp linki.',
+  'guide.standing-cable-hip-adduction.scope':
+    'Przywodzenie biodra stojąc na wyciągu dolnym',
+  'guide.standing-cable-hip-adduction.setup.0':
+    'Stań bokiem. Zapnij opaskę tuż nad kostką nogi bliższej wyciągu.',
+  'guide.standing-cable-hip-adduction.movement.0':
+    'Przywiedź tę nogę do środka przed nogą podporową i powoli wróć.',
+  'guide.standing-cable-hip-adduction.checks.0':
+    'Utrzymuj miednicę i tułów nieruchomo. Licz osobno dla każdej strony.',
+  'guide.standing-cable-hip-adduction.mistakes.0':
+    'Nie używaj zamachu, nie skręcaj bioder i nie przestawiaj stopy podporowej.',
 } as const;

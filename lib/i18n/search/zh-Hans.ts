@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-cable-hip-adduction': [
+      '低位拉力器髋内收',
+      '绳索腿部内收',
+      '拉力器练大腿内侧',
+    ],
     'standing-cable-hip-abduction': [
       '站姿绳索髋外展',
       '低位拉力器髋外展',

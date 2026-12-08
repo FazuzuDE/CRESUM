@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-cable-hip-adduction': [
+      'adducteurs à la poulie basse',
+      'adduction de jambe à la poulie',
+      'adduction debout au câble',
+    ],
     'standing-cable-hip-abduction': [
       'abductions de hanche à la poulie',
       'élévation latérale de jambe à la poulie basse',

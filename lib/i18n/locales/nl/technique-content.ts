@@ -1634,4 +1634,14 @@ export default {
     'Houd het bekken horizontaal en de romp stil. Tel per kant.',
   'guide.standing-cable-hip-abduction.mistakes.0':
     'Zwaai niet met je romp en ruk niet aan de kabel.',
+  'guide.standing-cable-hip-adduction.scope':
+    'Staande heupadductie aan de lage kabel',
+  'guide.standing-cable-hip-adduction.setup.0':
+    'Ga zijwaarts staan. Maak de manchet vast boven de enkel het dichtst bij de katrol.',
+  'guide.standing-cable-hip-adduction.movement.0':
+    'Breng dat been naar binnen vóór je standbeen langs en keer langzaam terug.',
+  'guide.standing-cable-hip-adduction.checks.0':
+    'Houd je bekken en romp stil. Tel per kant.',
+  'guide.standing-cable-hip-adduction.mistakes.0':
+    'Zwaai niet, draai je heupen niet en verplaats je standvoet niet.',
 } as const;

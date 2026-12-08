@@ -7426,5 +7426,85 @@
     "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'bmjopen-standing-cable-hip-abduction'/ObjectLiteralExpression",
     "kind": "bibliography",
     "reason": "Exact standing cable hip abduction technique source or artwork binding."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 56,
+    "text": "standing-cable-hip-adduction",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Exact standing cable hip adduction technique source or artwork binding."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 915,
+    "text": "Standing Cable Hip Adduction",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1968,
+    "text": "Standing Cable Hip Adduction",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'standing-cable-hip-adduction'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1970,
+    "text": "Stand side-on to the low pulley and fasten the cuff above the nearer ankle.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'standing-cable-hip-adduction'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1973,
+    "text": "Draw that leg inward across the front of the planted leg, then return slowly.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'standing-cable-hip-adduction'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1976,
+    "text": "Keep pelvis and torso steady. Count reps separately on each side.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'standing-cable-hip-adduction'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1978,
+    "text": "Do not swing, twist your hips or move your supporting foot.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'standing-cable-hip-adduction'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1979,
+    "text": "ace-standing-cable-hip-adduction",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'standing-cable-hip-adduction'",
+    "kind": "internal",
+    "reason": "Exact standing cable hip adduction technique source or artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 57,
+    "text": "American Council on Exercise",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'ace-standing-cable-hip-adduction'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Exact standing cable hip adduction technique source or artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 58,
+    "text": "Standing Hip Adduction",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'ace-standing-cable-hip-adduction'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Exact standing cable hip adduction technique source or artwork binding."
   }
 ]

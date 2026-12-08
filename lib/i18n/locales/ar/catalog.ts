@@ -231,4 +231,6 @@ export default {
     'رفع الكتفين وقوفاً على جهاز محمّل بالأقراص',
   'catalog.exercise.standing-cable-hip-abduction':
     'إبعاد الورك واقفًا بكابل البكرة السفلية',
+  'catalog.exercise.standing-cable-hip-adduction':
+    'تقريب الورك واقفًا بالكابل السفلي',
 } as const;

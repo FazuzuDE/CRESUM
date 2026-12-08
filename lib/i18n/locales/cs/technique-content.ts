@@ -1537,4 +1537,14 @@ export default {
     'Držte pánev vodorovně a trup klidný. Počítejte každou stranu zvlášť.',
   'guide.standing-cable-hip-abduction.mistakes.0':
     'Nehoupejte trupem a netrhejte lankem.',
+  'guide.standing-cable-hip-adduction.scope':
+    'Přinožování ve stoje na spodní kladce',
+  'guide.standing-cable-hip-adduction.setup.0':
+    'Postavte se bokem ke kladce. Upevněte manžetu nad bližší kotník.',
+  'guide.standing-cable-hip-adduction.movement.0':
+    'Přitáhněte pracovní nohu dovnitř před opěrnou nohu a pomalu ji vraťte.',
+  'guide.standing-cable-hip-adduction.checks.0':
+    'Držte pánev a trup v klidu. Počítejte každou stranu zvlášť.',
+  'guide.standing-cable-hip-adduction.mistakes.0':
+    'Nepoužívejte švih, neotáčejte pánví a neposouvejte opěrnou nohu.',
 } as const;

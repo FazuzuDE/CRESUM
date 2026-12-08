@@ -1554,4 +1554,14 @@ export default {
     'Mantenha a pelve nivelada e o tronco parado. Conte cada lado separadamente.',
   'guide.standing-cable-hip-abduction.mistakes.0':
     'Não balance o tronco nem dê trancos no cabo.',
+  'guide.standing-cable-hip-adduction.scope':
+    'Adução de quadril em pé na polia baixa',
+  'guide.standing-cable-hip-adduction.setup.0':
+    'Fique de lado para a polia baixa. Prenda a tornozeleira acima do tornozelo mais próximo.',
+  'guide.standing-cable-hip-adduction.movement.0':
+    'Leve a perna para dentro, à frente da perna de apoio, e volte devagar.',
+  'guide.standing-cable-hip-adduction.checks.0':
+    'Mantenha a pelve e o tronco estáveis. Conte cada lado separadamente.',
+  'guide.standing-cable-hip-adduction.mistakes.0':
+    'Não use impulso, gire o quadril nem mova o pé de apoio.',
 } as const;

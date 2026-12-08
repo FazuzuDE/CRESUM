@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'standing-cable-hip-adduction': {
+    scope: 'Hüftadduktion stehend am Kabelzug',
+    setup: [
+      'Stell dich seitlich zum unteren Kabelzug. Befestige die Manschette oberhalb des näheren Knöchels.',
+    ],
+    movement: [
+      'Führe das Arbeitsbein vor dem Standbein nach innen und langsam zurück.',
+    ],
+    checks: ['Halte Becken und Oberkörper ruhig. Zähle pro Seite.'],
+    mistakes: [
+      'Hol keinen Schwung, verdreh die Hüfte nicht und halte den Standfuß fest.',
+    ],
+  },
   'standing-cable-hip-abduction': {
     scope: 'Hüftabduktion im Stand am Kabelzug',
     setup: [

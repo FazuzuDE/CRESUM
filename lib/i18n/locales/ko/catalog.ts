@@ -220,4 +220,5 @@ export default {
     '플레이트 로드 머신 스탠딩 슈러그',
   'catalog.exercise.standing-cable-hip-abduction':
     '선 자세 로우 케이블 힙 어브덕션',
+  'catalog.exercise.standing-cable-hip-adduction': '스탠딩 케이블 고관절 내전',
 } as const;

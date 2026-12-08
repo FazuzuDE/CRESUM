@@ -238,4 +238,5 @@ export default {
     'プレートロード式マシンでの立位シュラッグ',
   'catalog.exercise.standing-cable-hip-abduction':
     '立位ケーブル・ヒップアブダクション',
+  'catalog.exercise.standing-cable-hip-adduction': '立位ケーブル股関節内転',
 } as const;

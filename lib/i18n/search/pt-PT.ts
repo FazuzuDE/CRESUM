@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-cable-hip-adduction': [
+      'adução de perna no cabo',
+      'adutores na polia baixa',
+      'adução da anca ao cabo',
+    ],
     'standing-cable-hip-abduction': [
       'abdução da anca no cabo',
       'abduções da anca na polia',

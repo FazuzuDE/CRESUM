@@ -1,0 +1,41 @@
+{
+  "exerciseId": "standing-cable-hip-adduction",
+  "revision": 1,
+  "approvalDate": "2026-12-08",
+  "sourceStatus": "Owner-approved CRESUM frames. Standing side-on to the low pulley with cuff on the near ankle; the working leg crosses in front of the planted supporting leg. Approved 887x887 artwork.",
+  "techniqueReference": "https://www.acefitness.org/resources/everyone/exercise-library/104/standing-hip-adduction/",
+  "export": {
+    "width": 887,
+    "height": 887,
+    "format": "webp",
+    "quality": 92,
+    "effort": 6,
+    "resized": false
+  },
+  "frames": [
+    {
+      "original": "male-start.png",
+      "originalSha256": "8e849b2fd9eab9fd543ccdeca66e07a6af4fbd06a894ac0ba180461c41a264e8",
+      "asset": "assets/exercises/standing-cable-hip-adduction/start.webp",
+      "assetSha256": "f87f96c01c492ad2a9836f2e5032e30013d286679c9f82c4037c75010f0b70a4"
+    },
+    {
+      "original": "male-finish.png",
+      "originalSha256": "1b99e1ce10baaaba83b8db4caacfc45917e7a0c510739783bcb4055e19bcc6d8",
+      "asset": "assets/exercises/standing-cable-hip-adduction/finish.webp",
+      "assetSha256": "aefacc8d6a3e9cbf2bf81f865e15109857c3b5b6fbcee24dabe3b1dba02bb5be"
+    },
+    {
+      "original": "female-start.png",
+      "originalSha256": "649e79c3787dbc93aa4f0f54d960142994490762c874ec007370b4d5c48f837e",
+      "asset": "assets/exercises/standing-cable-hip-adduction/female/start.webp",
+      "assetSha256": "fb51126d12520db769af7c50db6b10f48642637ba59834a132cf93934096214a"
+    },
+    {
+      "original": "female-finish.png",
+      "originalSha256": "61d5b16fb593723832fea8b2b986278e55662687edf42ad71d5599d741c19b2b",
+      "asset": "assets/exercises/standing-cable-hip-adduction/female/finish.webp",
+      "assetSha256": "7ca75f666d45c62073b0e18d075d1614d82c1748be19d966f10d2417046e6ea4"
+    }
+  ]
+}

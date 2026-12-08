@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-cable-hip-adduction': [
+      'cable hip adduction',
+      'cable inner thigh pull',
+      'standing cable leg adduction',
+    ],
     'standing-cable-hip-abduction': [
       'standing cable hip abductions',
       'cable lateral leg raise',

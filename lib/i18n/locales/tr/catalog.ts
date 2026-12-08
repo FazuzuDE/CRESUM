@@ -234,4 +234,6 @@ export default {
     'Plaka yüklemeli makinede ayakta omuz silkme',
   'catalog.exercise.standing-cable-hip-abduction':
     'Alt makarada ayakta kalça abdüksiyonu',
+  'catalog.exercise.standing-cable-hip-adduction':
+    'Alt makarada ayakta kalça adduksiyonu',
 } as const;

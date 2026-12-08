@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-cable-hip-adduction': [
+      'Adduktion am Kabelzug',
+      'Bein heranziehen am Kabel',
+      'Adduktoren am Kabelturm',
+    ],
     'standing-cable-hip-abduction': [
       'stehende Hüftabduktion am Kabelzug',
       'seitliches Beinheben am Kabelzug',

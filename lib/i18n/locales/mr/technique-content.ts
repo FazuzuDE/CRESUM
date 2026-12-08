@@ -1388,4 +1388,13 @@ export default {
     'श्रोणी समपातळीत आणि धड स्थिर ठेवा. प्रत्येक बाजू वेगळी मोजा.',
   'guide.standing-cable-hip-abduction.mistakes.0':
     'धड हलवू नका आणि केबलला झटका देऊ नका.',
+  'guide.standing-cable-hip-adduction.scope': 'उभे राहून खालच्या पुलीने हिप अॅडक्शन',
+  'guide.standing-cable-hip-adduction.setup.0':
+    'पुलीच्या बाजूने उभे राहा. जवळच्या घोट्याच्या थोडे वर पट्टा बांधा.',
+  'guide.standing-cable-hip-adduction.movement.0':
+    'पट्ट्याचा पाय आधाराच्या पायासमोरून आत ओढा आणि हळू परत न्या.',
+  'guide.standing-cable-hip-adduction.checks.0':
+    'श्रोणी आणि धड स्थिर ठेवा. दोन्ही बाजू स्वतंत्र मोजा.',
+  'guide.standing-cable-hip-adduction.mistakes.0':
+    'झोका देऊ नका, कंबर फिरवू नका आणि आधाराचा पाय हलवू नका.',
 } as const;

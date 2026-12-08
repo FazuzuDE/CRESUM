@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'standing-cable-hip-adduction': [
+      'কেবল হিপ অ্যাডাকশন',
+      'কেবলে পা ভেতরে টানা',
+      'কেবলে ঊরুর ভেতরের ব্যায়াম',
+    ],
     'standing-cable-hip-abduction': [
       'দাঁড়িয়ে কেবল হিপ অ্যাবডাকশন',
       'নিচু পুলিতে পা পাশে তোলা',

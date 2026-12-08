@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-cable-hip-adduction': [
+      'lonkan lähennys taljassa',
+      'jalan lähennys alataljassa',
+      'sisäreidet taljassa',
+    ],
     'standing-cable-hip-abduction': [
       'seisten lonkan loitonnus taljassa',
       'jalan sivunosto alataljassa',

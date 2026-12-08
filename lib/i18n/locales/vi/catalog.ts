@@ -229,4 +229,6 @@ export default {
     'Nhún vai đứng trên máy lắp đĩa tạ',
   'catalog.exercise.standing-cable-hip-abduction':
     'Dạng hông đứng với cáp ròng rọc thấp',
+  'catalog.exercise.standing-cable-hip-adduction':
+    'Khép hông đứng với cáp thấp',
 } as const;

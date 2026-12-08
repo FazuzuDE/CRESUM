@@ -1383,4 +1383,13 @@ export default {
     'श्रोणि समतल और धड़ स्थिर रखें। हर तरफ अलग गिनें।',
   'guide.standing-cable-hip-abduction.mistakes.0':
     'धड़ न झुलाएँ और केबल को झटका न दें।',
+  'guide.standing-cable-hip-adduction.scope': 'खड़े होकर लो-पुली केबल हिप एडडक्शन',
+  'guide.standing-cable-hip-adduction.setup.0':
+    'निचली पुली के बगल में करवट लेकर खड़े हों। पास वाले टखने के ऊपर पट्टा बाँधें।',
+  'guide.standing-cable-hip-adduction.movement.0':
+    'पट्टे वाली टाँग को सहारे वाली टाँग के सामने से अंदर खींचें और धीरे लौटें।',
+  'guide.standing-cable-hip-adduction.checks.0':
+    'श्रोणि और धड़ स्थिर रखें। दोनों तरफ़ अलग गिनें।',
+  'guide.standing-cable-hip-adduction.mistakes.0':
+    'झटका न दें, कूल्हे न घुमाएँ और सहारे वाला पैर न खिसकाएँ।',
 } as const;

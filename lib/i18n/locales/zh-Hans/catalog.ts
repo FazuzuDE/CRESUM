@@ -199,4 +199,5 @@ export default {
   'catalog.exercise.leg-press-calf-raise': '腿举机提踵',
   'catalog.exercise.plate-loaded-shrug-machine': '挂片式器械站姿耸肩',
   'catalog.exercise.standing-cable-hip-abduction': '站姿低位绳索髋外展',
+  'catalog.exercise.standing-cable-hip-adduction': '站姿低位绳索髋内收',
 } as const;

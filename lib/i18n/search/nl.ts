@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-cable-hip-adduction': [
+      'heupadductie aan de kabel',
+      'kabeladductie staand',
+      'binnenkant bovenbeen aan de kabel',
+    ],
     'standing-cable-hip-abduction': [
       'staande heupabducties met kabel',
       'zijwaarts beenheffen aan de kabel',

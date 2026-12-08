@@ -252,4 +252,6 @@ export default {
     'Шраги стоя в рычажном тренажёре',
   'catalog.exercise.standing-cable-hip-abduction':
     'Отведение бедра стоя на нижнем блоке',
+  'catalog.exercise.standing-cable-hip-adduction':
+    'Приведение бедра стоя на нижнем блоке',
 } as const;

@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-cable-hip-adduction': [
+      'کیبل ہپ ایڈکشن',
+      'کیبل سے ٹانگ اندر کھینچنا',
+      'کیبل سے ران کے اندرونی حصے کی ورزش',
+    ],
     'standing-cable-hip-abduction': [
       'کھڑے ہو کر کیبل ہپ ابڈکشن',
       'لو پلّی پر ٹانگ پہلو کی طرف اٹھانا',

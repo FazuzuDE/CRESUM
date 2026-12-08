@@ -220,4 +220,6 @@ export default {
     'প্লেট-লোডেড মেশিনে দাঁড়িয়ে শ্রাগ',
   'catalog.exercise.standing-cable-hip-abduction':
     'নিচু পুলিতে দাঁড়িয়ে হিপ অ্যাবডাকশন',
+  'catalog.exercise.standing-cable-hip-adduction':
+    'লো পুলিতে দাঁড়িয়ে কেবল হিপ অ্যাডাকশন',
 } as const;

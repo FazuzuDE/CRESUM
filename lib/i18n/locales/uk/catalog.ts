@@ -251,4 +251,6 @@ export default {
     'Шраги стоя в тренажері з дисками',
   'catalog.exercise.standing-cable-hip-abduction':
     'Відведення стегна стоячи на нижньому блоці',
+  'catalog.exercise.standing-cable-hip-adduction':
+    'Приведення стегна стоячи на нижньому блоці',
 } as const;

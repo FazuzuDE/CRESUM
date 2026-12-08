@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'standing-cable-hip-adduction': [
+      '케이블 힙 어덕션',
+      '스탠딩 케이블 내전',
+      '케이블 허벅지 안쪽 운동',
+    ],
     'standing-cable-hip-abduction': [
       '스탠딩 케이블 힙 어브덕션',
       '케이블 고관절 외전',

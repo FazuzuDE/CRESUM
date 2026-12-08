@@ -230,4 +230,6 @@ export default {
     'Stående axelryck i skivbelastad maskin',
   'catalog.exercise.standing-cable-hip-abduction':
     'Stående höftabduktion i låg kabel',
+  'catalog.exercise.standing-cable-hip-adduction':
+    'Stående höftadduktion i kabelmaskin',
 } as const;

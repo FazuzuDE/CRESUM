@@ -246,4 +246,6 @@ export default {
     'Schulterheben stehend an der Scheibenmaschine',
   'catalog.exercise.standing-cable-hip-abduction':
     'Hüftabduktion im Stand am Kabelzug',
+  'catalog.exercise.standing-cable-hip-adduction':
+    'Hüftadduktion stehend am Kabelzug',
 } as const;

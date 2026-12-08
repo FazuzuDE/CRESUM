@@ -253,4 +253,6 @@ export default {
     'Schouderophalen staand aan de halterschijfmachine',
   'catalog.exercise.standing-cable-hip-abduction':
     'Staande heupabductie aan de lage kabel',
+  'catalog.exercise.standing-cable-hip-adduction':
+    'Staande heupadductie aan de lage kabel',
 } as const;

@@ -250,4 +250,6 @@ export default {
     'Krčení ramen vestoje na kotoučovém stroji',
   'catalog.exercise.standing-cable-hip-abduction':
     'Unožování ve stoje na spodní kladce',
+  'catalog.exercise.standing-cable-hip-adduction':
+    'Přinožování ve stoje na spodní kladce',
 } as const;

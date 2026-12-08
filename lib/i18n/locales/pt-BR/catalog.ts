@@ -252,4 +252,6 @@ export default {
     'Encolhimento de ombros em pé na máquina de anilhas',
   'catalog.exercise.standing-cable-hip-abduction':
     'Abdução de quadril em pé na polia baixa',
+  'catalog.exercise.standing-cable-hip-adduction':
+    'Adução de quadril em pé na polia baixa',
 } as const;
