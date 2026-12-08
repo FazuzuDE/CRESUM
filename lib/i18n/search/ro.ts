@@ -129,6 +129,11 @@ export default {
       'trageri cu frânghia spre față',
       'tracțiuni spre față la scripete',
       'tras sfoara spre față',
+      'face pull cu frânghie',
+      'face pull cu sfoară',
+      'face pulls cu frânghie',
+      'tragerea sforii la față',
+      'tragerea corzii spre față',
     ],
     'seated-cable-row': [
       'ramat la cablu din șezut',
@@ -587,6 +592,8 @@ export default {
       'rotiri de trunchi la aparat',
       'rotații de trunchi din șezut la mașină',
       'răsuciri pentru oblici la aparat',
+      'rotație de trunchi la aparat',
+      'rotirea trunchiului din șezut la aparat',
     ],
     'selectorized-preacher-curl': [
       'flexii Scott din șezut la aparat',
@@ -612,6 +619,8 @@ export default {
       'extensii lombare la aparat din șezut',
       'hiperextensii din așezat la aparat',
       'extensii pentru zona lombară din șezut la mașină',
+      'extensie lombară din șezut la aparat',
+      'extensii ale spatelui din șezut la aparat',
     ],
     'roller-reverse-hyperextension': [
       'hiperextensii inverse la aparatul cu role',
