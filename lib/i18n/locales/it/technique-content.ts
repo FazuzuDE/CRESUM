@@ -133,6 +133,16 @@ export default {
     'Tieni i piedi appoggiati e i polpacci a contatto con il cuscino.',
   'guide.sissy-squat-machine.mistakes.0':
     'Non rimbalzare in basso e non lasciare cedere le ginocchia verso l’interno.',
+  'guide.single-arm-landmine-press.scope':
+    'Landmine press a un braccio in piedi',
+  'guide.single-arm-landmine-press.setup.0':
+    'Tieni un piede poco più avanti e impugna l’estremità della barra vicino a una spalla.',
+  'guide.single-arm-landmine-press.movement.0':
+    'Spingi la barra in diagonale verso l’alto e avanti con una mano, poi abbassala con controllo.',
+  'guide.single-arm-landmine-press.checks.0':
+    'Mantieni i piedi ben appoggiati, il busto fermo e il braccio libero lungo il fianco.',
+  'guide.single-arm-landmine-press.mistakes.0':
+    'Non ruotare il busto e non spingere con le gambe. Allena entrambi i lati.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Stacco rumeno su una gamba con manubri',
   'guide.single-leg-dumbbell-rdl.setup.0':

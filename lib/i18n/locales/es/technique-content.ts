@@ -135,6 +135,15 @@ export default {
     'Mantén ambos pies apoyados y las pantorrillas en contacto con la almohadilla.',
   'guide.sissy-squat-machine.mistakes.0':
     'No rebotes abajo ni dejes que las rodillas se junten.',
+  'guide.single-arm-landmine-press.scope': 'Press landmine de pie a un brazo',
+  'guide.single-arm-landmine-press.setup.0':
+    'Coloca un pie algo adelantado y sujeta el extremo de la barra junto a un hombro.',
+  'guide.single-arm-landmine-press.movement.0':
+    'Empuja la barra en diagonal hacia arriba y adelante con una mano y bájala con control.',
+  'guide.single-arm-landmine-press.checks.0':
+    'Mantén ambos pies apoyados, el tronco estable y el brazo libre al lado.',
+  'guide.single-arm-landmine-press.mistakes.0':
+    'No gires ni empujes con las piernas. Trabaja ambos lados.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Peso muerto rumano a una pierna con mancuernas',
   'guide.single-leg-dumbbell-rdl.setup.0':

@@ -297,6 +297,10 @@ const sissySquatMachinePair = {
   start: require('../assets/exercises/sissy-squat-machine/start.webp'),
   finish: require('../assets/exercises/sissy-squat-machine/finish.webp'),
 };
+const singleArmLandminePressPair = {
+  start: require('../assets/exercises/single-arm-landmine-press/start.webp'),
+  finish: require('../assets/exercises/single-arm-landmine-press/finish.webp'),
+};
 const singleLegDumbbellRdlPair = {
   start: require('../assets/exercises/single-leg-dumbbell-rdl/start.webp'),
   finish: require('../assets/exercises/single-leg-dumbbell-rdl/finish.webp'),
@@ -831,6 +835,10 @@ const femalePairs: Readonly<
     start: require('../assets/exercises/sissy-squat-machine/female/start.webp'),
     finish: require('../assets/exercises/sissy-squat-machine/female/finish.webp'),
   },
+  'single-arm-landmine-press': {
+    start: require('../assets/exercises/single-arm-landmine-press/female/start.webp'),
+    finish: require('../assets/exercises/single-arm-landmine-press/female/finish.webp'),
+  },
   'single-leg-dumbbell-rdl': {
     start: require('../assets/exercises/single-leg-dumbbell-rdl/female/start.webp'),
     finish: require('../assets/exercises/single-leg-dumbbell-rdl/female/finish.webp'),
@@ -1164,6 +1172,8 @@ export function resolveExerciseArtwork(
     return plateLoadedInclineChestPressPair[phase];
   if (variantId === 'plate-loaded-v-squat') return plateLoadedVSquatPair[phase];
   if (variantId === 'sissy-squat-machine') return sissySquatMachinePair[phase];
+  if (variantId === 'single-arm-landmine-press')
+    return singleArmLandminePressPair[phase];
   if (variantId === 'single-leg-dumbbell-rdl')
     return singleLegDumbbellRdlPair[phase];
   if (variantId === 'dumbbell-romanian-deadlift')

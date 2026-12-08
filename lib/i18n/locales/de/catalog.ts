@@ -24,6 +24,8 @@ export default {
   'catalog.exercise.plate-loaded-v-squat':
     'V-Kniebeuge an der scheibenbeladenen Hebelmaschine',
   'catalog.exercise.sissy-squat-machine': 'Sissy-Kniebeuge am Gerät',
+  'catalog.exercise.single-arm-landmine-press':
+    'Einarmiges Landmine-Drücken im Stand',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Einbeiniges rumänisches Kreuzheben mit Kurzhanteln',
   'catalog.exercise.bodyweight-glute-bridge': 'Glute Bridge ohne Zusatzgewicht',

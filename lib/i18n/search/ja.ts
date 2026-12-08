@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'single-arm-landmine-press': [
+      '片手ランドマインプレス',
+      'ワンアームランドマインプレス',
+      '立位ランドマイン片腕',
+    ],
     'sissy-squat-machine': [
       'シシースクワットマシン',
       'シシースクワット台',

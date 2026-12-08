@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-arm-landmine-press': [
+      'press landmine unilateral',
+      'landmine com um braço',
+      'press com barra ancorada a uma mão',
+    ],
     'sissy-squat-machine': [
       'máquina sissy squat',
       'agachamento sissy no banco',

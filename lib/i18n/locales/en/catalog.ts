@@ -45,6 +45,7 @@ export default {
   "catalog.exercise.barbell-deadlift": "Barbell Deadlift",
   "catalog.exercise.dumbbell-shoulder-press": "Dumbbell Shoulder Press",
   "catalog.exercise.seated-dumbbell-arnold-press": "Seated Dumbbell Arnold Press",
+  "catalog.exercise.single-arm-landmine-press": "Single-Arm Landmine Press",
   "catalog.exercise.barbell-overhead-press": "Barbell Overhead Press",
   "catalog.exercise.single-arm-plate-loaded-shoulder-press": "Single-Arm Plate-Loaded Shoulder Press",
   "catalog.exercise.machine-shoulder-press": "Machine Shoulder Press",

@@ -136,6 +136,16 @@ export default {
     'Mantenha os pés apoiados e as pernas em contato com a almofada.',
   'guide.sissy-squat-machine.mistakes.0':
     'Não quique embaixo nem deixe os joelhos caírem para dentro.',
+  'guide.single-arm-landmine-press.scope':
+    'Desenvolvimento landmine em pé com um braço',
+  'guide.single-arm-landmine-press.setup.0':
+    'Posicione um pé ligeiramente à frente e segure a ponta da barra junto a um ombro.',
+  'guide.single-arm-landmine-press.movement.0':
+    'Empurre a barra na diagonal para cima e para a frente com uma mão e abaixe com controle.',
+  'guide.single-arm-landmine-press.checks.0':
+    'Mantenha os pés apoiados, o tronco firme e o braço livre ao lado do corpo.',
+  'guide.single-arm-landmine-press.mistakes.0':
+    'Não gire o tronco nem impulsione com as pernas. Treine os dois lados.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Levantamento terra romeno unilateral com halteres',
   'guide.single-leg-dumbbell-rdl.setup.0':

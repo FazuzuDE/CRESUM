@@ -66,6 +66,7 @@ export default {
   'barbell-deadlift': 'barbell-deadlift',
   'dumbbell-shoulder-press': 'dumbbell-shoulder-press',
   'seated-dumbbell-arnold-press': 'seated-dumbbell-arnold-press',
+  'single-arm-landmine-press': 'single-arm-landmine-press',
   'barbell-overhead-press': 'barbell-overhead-press',
   'single-arm-plate-loaded-shoulder-press':
     'single-arm-plate-loaded-shoulder-press',

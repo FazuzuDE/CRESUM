@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'single-arm-landmine-press': [
+      '원암 랜드마인 프레스',
+      '한 손 랜드마인 프레스',
+      '스플릿 스탠스 원암 랜드마인 프레스',
+    ],
     'sissy-squat-machine': [
       '시시 스쿼트 머신',
       '시시 스쿼트 벤치',

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'single-arm-landmine-press': [
+      'landmine press jednorącz',
+      'wyciskanie jednorącz sztangi w uchwycie',
+      'jednoręczne wyciskanie landmine',
+    ],
     'sissy-squat-machine': [
       'sissy squat na maszynie',
       'przysiad sissy na ławce',

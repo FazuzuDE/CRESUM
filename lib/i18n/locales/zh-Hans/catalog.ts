@@ -13,6 +13,7 @@ export default {
   'catalog.exercise.plate-loaded-incline-chest-press': '挂片式上斜推胸',
   'catalog.exercise.plate-loaded-v-squat': '挂片式 V 型深蹲',
   'catalog.exercise.sissy-squat-machine': '器械西西深蹲',
+  'catalog.exercise.single-arm-landmine-press': '站姿单臂地雷杆推举',
   'catalog.exercise.single-leg-dumbbell-rdl': '哑铃单腿罗马尼亚硬拉',
   'catalog.exercise.bodyweight-glute-bridge': '自重臀桥',
   'catalog.exercise.bodyweight-squat': '徒手深蹲',

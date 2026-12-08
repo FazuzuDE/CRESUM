@@ -132,6 +132,15 @@ export default {
     'أبق القدمين على القاعدة والساقين ملامستين للوسادة.',
   'guide.sissy-squat-machine.mistakes.0':
     'لا ترتد في الأسفل ولا تدع الركبتين تتجهان للداخل.',
+  'guide.single-arm-landmine-press.scope': 'ضغط اللاندماين بذراع واحدة واقفًا',
+  'guide.single-arm-landmine-press.setup.0':
+    'قدم إحدى القدمين قليلًا وأمسك طرف القضيب قرب أحد الكتفين.',
+  'guide.single-arm-landmine-press.movement.0':
+    'ادفع القضيب بيد واحدة إلى أعلى وأمامك بزاوية ثم أنزله بتحكم.',
+  'guide.single-arm-landmine-press.checks.0':
+    'أبق القدمين ثابتتين والجذع مستقرًا والذراع الحرة بجانبك.',
+  'guide.single-arm-landmine-press.mistakes.0':
+    'لا تدر الجذع أو تدفع بساقيك. تمرن على الجانبين.',
   'guide.single-leg-dumbbell-rdl.scope':
     'الرفعة الميتة الرومانية بساق واحدة بالدمبل',
   'guide.single-leg-dumbbell-rdl.setup.0':

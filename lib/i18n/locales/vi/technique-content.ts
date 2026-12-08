@@ -133,6 +133,15 @@ export default {
     'Giữ hai bàn chân trên bệ và bắp chân áp vào đệm.',
   'guide.sissy-squat-machine.mistakes.0':
     'Không nảy ở đáy hoặc để đầu gối đổ vào trong.',
+  'guide.single-arm-landmine-press.scope': 'Đẩy landmine một tay ở tư thế đứng',
+  'guide.single-arm-landmine-press.setup.0':
+    'Đặt một chân hơi ra trước và giữ đầu thanh đòn cạnh một bên vai.',
+  'guide.single-arm-landmine-press.movement.0':
+    'Dùng một tay đẩy thanh đòn chéo lên trước rồi hạ có kiểm soát.',
+  'guide.single-arm-landmine-press.checks.0':
+    'Giữ hai chân vững, thân người ổn định và tay còn lại ở bên hông.',
+  'guide.single-arm-landmine-press.mistakes.0':
+    'Không xoay thân hay dùng chân lấy đà. Tập cả hai bên.',
   'guide.single-leg-dumbbell-rdl.scope': 'Deadlift Romania một chân với tạ đơn',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'Cầm một quả tạ mỗi tay. Đứng trên một chân, hơi gập gối chân trụ.',

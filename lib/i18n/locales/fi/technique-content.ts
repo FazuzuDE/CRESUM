@@ -133,6 +133,16 @@ export default {
     'Pidä molemmat jalat alustalla ja pohkeet pehmustetta vasten.',
   'guide.sissy-squat-machine.mistakes.0':
     'Älä pompauta ala-asennossa tai anna polvien painua sisään.',
+  'guide.single-arm-landmine-press.scope':
+    'Seisten tehtävä yhden käden landmine-punnerrus',
+  'guide.single-arm-landmine-press.setup.0':
+    'Aseta toinen jalka hieman eteen ja pidä tangon päästä olkapään vieressä.',
+  'guide.single-arm-landmine-press.movement.0':
+    'Työnnä tankoa yhdellä kädellä viistosti ylös ja eteen ja laske hallitusti.',
+  'guide.single-arm-landmine-press.checks.0':
+    'Pidä molemmat jalat maassa, vartalo vakaana ja vapaa käsi sivulla.',
+  'guide.single-arm-landmine-press.mistakes.0':
+    'Älä kierrä vartaloa tai ponnista jaloilla. Tee molemmille puolille.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Yhden jalan romanialainen maastaveto käsipainoilla',
   'guide.single-leg-dumbbell-rdl.setup.0':

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'single-arm-landmine-press': [
+      'لاندماين برس ذراع واحدة',
+      'ضغط لاندماين بيد واحدة',
+      'ضغط البار المثبت بيد واحدة',
+    ],
     'sissy-squat-machine': [
       'جهاز سيسي سكوات',
       'بنش سيسي سكوات',

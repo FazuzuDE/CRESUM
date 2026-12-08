@@ -133,6 +133,15 @@ export default {
     'İki ayağınızı destek üzerinde, baldırları pedle temas halinde tutun.',
   'guide.sissy-squat-machine.mistakes.0':
     'Dipte sekmeyin ve dizlerin içe kapanmasına izin vermeyin.',
+  'guide.single-arm-landmine-press.scope': 'Ayakta Tek Kolla Landmine Pres',
+  'guide.single-arm-landmine-press.setup.0':
+    'Bir ayağınızı hafif öne koyun ve barın ucunu bir omzunuzun yanında tutun.',
+  'guide.single-arm-landmine-press.movement.0':
+    'Barı tek elle çapraz olarak yukarı ve ileri itin, sonra kontrollü indirin.',
+  'guide.single-arm-landmine-press.checks.0':
+    'Ayaklarınızı yerde, gövdenizi sabit ve boş kolunuzu yanda tutun.',
+  'guide.single-arm-landmine-press.mistakes.0':
+    'Gövdenizi döndürmeyin ve bacaklarınızla itmeyin. İki tarafı da çalıştırın.',
   'guide.single-leg-dumbbell-rdl.scope': 'Dambıllarla tek bacak Romen deadlift',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'Her eline bir dambıl al. Bir ayağın üzerinde, destek dizin hafif bükülü dur.',

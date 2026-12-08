@@ -196,6 +196,21 @@ export default flattenTechniqueText({
     checks: ['Gardez les pieds en appui et les mollets contre le coussin.'],
     mistakes: ['Ne rebondissez pas en bas et évitez de rentrer les genoux.'],
   },
+  'single-arm-landmine-press': {
+    scope: 'Développé landmine debout à un bras',
+    setup: [
+      'Avancez légèrement un pied et tenez le bout de la barre près d’une épaule.',
+    ],
+    movement: [
+      'Poussez d’une main en diagonale vers le haut et l’avant, puis redescendez avec contrôle.',
+    ],
+    checks: [
+      'Gardez les pieds au sol, le tronc stable et le bras libre le long du corps.',
+    ],
+    mistakes: [
+      'Ne pivotez pas et ne poussez pas avec les jambes. Travaillez les deux côtés.',
+    ],
+  },
   'single-leg-dumbbell-rdl': {
     scope: 'Soulevé de terre roumain sur une jambe avec haltères',
     setup: [

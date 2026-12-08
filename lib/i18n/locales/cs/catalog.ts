@@ -22,6 +22,8 @@ export default {
     'Šikmý tlak na prsa na kotoučovém stroji',
   'catalog.exercise.plate-loaded-v-squat': 'Dřep ve V stroji s kotouči',
   'catalog.exercise.sissy-squat-machine': 'Sissy dřep na stroji',
+  'catalog.exercise.single-arm-landmine-press':
+    'Jednoruční landmine tlak ve stoje',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Rumunský mrtvý tah na jedné noze s jednoručkami',
   'catalog.exercise.bodyweight-glute-bridge': 'Hýžďový most s vlastní vahou',

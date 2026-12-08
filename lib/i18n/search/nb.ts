@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-arm-landmine-press': [
+      'enarms landminepress',
+      'stående landmine press én arm',
+      'landminepress enhånds',
+    ],
     'sissy-squat-machine': [
       'sissy squat apparat',
       'sissy knebøy benk',

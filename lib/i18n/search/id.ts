@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'single-arm-landmine-press': [
+      'landmine press satu tangan',
+      'landmine press satu lengan',
+      'landmine press unilateral berdiri',
+    ],
     'sissy-squat-machine': [
       'sissy squat mesin',
       'bangku sissy squat',

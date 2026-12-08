@@ -23,6 +23,8 @@ export default {
   'catalog.exercise.plate-loaded-v-squat':
     'V Squat dengan Mesin Beban Piringan',
   'catalog.exercise.sissy-squat-machine': 'Sissy Squat dengan Mesin',
+  'catalog.exercise.single-arm-landmine-press':
+    'Landmine Press Satu Lengan Berdiri',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Deadlift Rumania satu kaki dengan dumbel',
   'catalog.exercise.bodyweight-glute-bridge': 'Glute Bridge dengan Berat Badan',

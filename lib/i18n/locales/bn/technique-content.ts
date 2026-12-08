@@ -130,6 +130,15 @@ export default {
     'দুই পা বেদিতে এবং পায়ের পেছন প্যাডে ঠেকিয়ে রাখুন।',
   'guide.sissy-squat-machine.mistakes.0':
     'নিচে ঝটকা দেবেন না বা হাঁটু ভেতরে ঢুকতে দেবেন না।',
+  'guide.single-arm-landmine-press.scope': 'দাঁড়িয়ে এক হাতে ল্যান্ডমাইন প্রেস',
+  'guide.single-arm-landmine-press.setup.0':
+    'এক পা একটু সামনে রেখে বারের শেষ অংশ এক কাঁধের কাছে ধরুন।',
+  'guide.single-arm-landmine-press.movement.0':
+    'এক হাতে বার ওপর ও সামনে তির্যকভাবে ঠেলুন, তারপর নিয়ন্ত্রণ করে নামান।',
+  'guide.single-arm-landmine-press.checks.0':
+    'দুই পা স্থির, শরীর স্থির এবং অন্য হাত শরীরের পাশে রাখুন।',
+  'guide.single-arm-landmine-press.mistakes.0':
+    'ধড় ঘোরাবেন না বা পা দিয়ে ধাক্কা দেবেন না। দুই পাশে করুন।',
   'guide.single-leg-dumbbell-rdl.scope':
     'ডাম্বেল দিয়ে এক পায়ে রোমানিয়ান ডেডলিফট',
   'guide.single-leg-dumbbell-rdl.setup.0':

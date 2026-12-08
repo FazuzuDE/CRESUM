@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-arm-landmine-press': [
+      'ایک ہاتھ لینڈمائن پریس',
+      'سنگل آرم لینڈمائن پریس',
+      'کھڑے ہو کر یک بازو لینڈمائن',
+    ],
     'sissy-squat-machine': [
       'سیسی اسکواٹ مشین',
       'سیسی اسکواٹ بینچ',

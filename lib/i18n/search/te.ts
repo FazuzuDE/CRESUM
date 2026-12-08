@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-arm-landmine-press': [
+      'ఒంటి చేతి ల్యాండ్‌మైన్ ప్రెస్',
+      'సింగిల్ ఆర్మ్ ల్యాండ్‌మైన్ ప్రెస్',
+      'నిలబడి ఒక చేయి ల్యాండ్‌మైన్',
+    ],
     'sissy-squat-machine': ['సిస్సీ స్క్వాట్ మెషిన్', 'సిస్సీ స్క్వాట్ బెంచ్', 'సిస్సీ స్క్వాట్ యంత్రం'],
     'plate-loaded-v-squat': ['ప్లేట్ లోడెడ్ వీ స్క్వాట్', 'వీ స్క్వాట్ మెషిన్', 'హామర్ వీ స్క్వాట్'],
     'plate-loaded-incline-chest-press': [

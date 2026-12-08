@@ -1791,6 +1791,21 @@ export const techniqueCatalog = {
     ],
     sources: ['legend-fitness-sissy-squat'],
   },
+  'single-arm-landmine-press': {
+    revision: 1,
+    scope: 'Single-Arm Landmine Press',
+    setup: [
+      'Stand with one foot slightly ahead and hold the bar end by one shoulder.',
+    ],
+    movement: [
+      'Press the bar diagonally up and forward with one hand, then lower under control.',
+    ],
+    checks: [
+      'Keep both feet planted, your torso steady, and your free arm by your side.',
+    ],
+    mistakes: ['Do not twist or push off with your legs. Train both sides.'],
+    sources: ['nsca-split-stance-landmine-press'],
+  },
   'single-leg-dumbbell-rdl': {
     revision: 1,
     scope: 'Single-Leg Dumbbell Romanian Deadlift',

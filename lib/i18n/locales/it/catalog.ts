@@ -22,6 +22,8 @@ export default {
     'Distensioni inclinate alla macchina a dischi',
   'catalog.exercise.plate-loaded-v-squat': 'Squat a V alla macchina a dischi',
   'catalog.exercise.sissy-squat-machine': 'Sissy squat alla macchina',
+  'catalog.exercise.single-arm-landmine-press':
+    'Landmine press a un braccio in piedi',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Stacco rumeno su una gamba con manubri',
   'catalog.exercise.bodyweight-glute-bridge':

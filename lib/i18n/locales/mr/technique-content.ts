@@ -130,6 +130,15 @@ export default {
     'दोन्ही पाय आधारावर आणि पोटऱ्या पॅडला लागून ठेवा.',
   'guide.sissy-squat-machine.mistakes.0':
     'खाली उसळी घेऊ नका आणि गुडघे आत वळू देऊ नका.',
+  'guide.single-arm-landmine-press.scope': 'उभे राहून एक हाताने लँडमाइन प्रेस',
+  'guide.single-arm-landmine-press.setup.0':
+    'एक पाय थोडा पुढे ठेवा आणि बारचे टोक एका खांद्याजवळ धरा.',
+  'guide.single-arm-landmine-press.movement.0':
+    'एका हाताने बार तिरपा वर आणि पुढे दाबा, मग हळू खाली आणा.',
+  'guide.single-arm-landmine-press.checks.0':
+    'दोन्ही पाय स्थिर, धड स्थिर आणि मोकळा हात बाजूला ठेवा.',
+  'guide.single-arm-landmine-press.mistakes.0':
+    'धड वळवू नका किंवा पायांचा जोर लावू नका. दोन्ही बाजूंनी करा.',
   'guide.single-leg-dumbbell-rdl.scope': 'डंबेलसह एका पायावर रोमानियन डेडलिफ्ट',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'प्रत्येक हातात एक डंबेल धरा. एका पायावर उभे राहा आणि त्या पायाचा गुडघा थोडा वाकवा.',
