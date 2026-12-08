@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-cable-hip-abduction': [
+      'abdução de quadril no cabo',
+      'abduções na polia baixa',
+      'elevação lateral de perna no crossover',
+    ],
     'plate-loaded-shrug-machine': [
       'encolhimento na máquina',
       'encolhimentos na máquina',

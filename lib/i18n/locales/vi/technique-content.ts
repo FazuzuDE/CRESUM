@@ -1435,4 +1435,14 @@ export default {
     'Giữ đầu thẳng hàng, cổ tay thẳng và thân ổn định.',
   'guide.plate-loaded-shrug-machine.mistakes.0':
     'Xoay vai vòng tròn: di chuyển thẳng đứng. Co khuỷu tay: giữ tay duỗi.',
+  'guide.standing-cable-hip-abduction.scope':
+    'Dạng hông đứng với cáp ròng rọc thấp',
+  'guide.standing-cable-hip-abduction.setup.0':
+    'Đứng nghiêng bên cạnh ròng rọc thấp. Gắn đai vào cổ chân xa ròng rọc và để dây đi trước chân trụ.',
+  'guide.standing-cable-hip-abduction.movement.0':
+    'Đưa chân sang bên, ra xa ròng rọc. Từ từ đưa chân về.',
+  'guide.standing-cable-hip-abduction.checks.0':
+    'Giữ khung chậu cân bằng và thân người yên. Đếm riêng mỗi bên.',
+  'guide.standing-cable-hip-abduction.mistakes.0':
+    'Không lắc thân người hoặc giật dây cáp.',
 } as const;

@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-cable-hip-abduction': [
+      'స్టాండింగ్ కేబుల్ హిప్ అబ్డక్షన్',
+      'లో పుల్లీతో కాలు పక్కకు ఎత్తడం',
+      'కేబుల్‌తో కాలును పక్కకు చాపడం',
+    ],
     'plate-loaded-shrug-machine': [
       'మెషీన్ ష్రగ్',
       'మెషీన్‌పై భుజాలు పైకెత్తడం',

@@ -254,4 +254,6 @@ export default {
     'Elevação de gémeos na prensa de pernas',
   'catalog.exercise.plate-loaded-shrug-machine':
     'Encolhimento de ombros de pé na máquina de discos',
+  'catalog.exercise.standing-cable-hip-abduction':
+    'Abdução da anca em pé na polia baixa',
 } as const;

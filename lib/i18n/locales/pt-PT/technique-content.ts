@@ -1596,4 +1596,14 @@ export default {
     'Mantenha a cabeça alinhada, os pulsos direitos e o tronco estável.',
   'guide.plate-loaded-shrug-machine.mistakes.0':
     'Rodar os ombros em círculos: mova-os na vertical. Fletir os cotovelos: mantenha os braços estendidos.',
+  'guide.standing-cable-hip-abduction.scope':
+    'Abdução da anca em pé na polia baixa',
+  'guide.standing-cable-hip-abduction.setup.0':
+    'Coloca-te de lado. Prende a cinta ao tornozelo mais afastado e passa o cabo à frente da perna de apoio.',
+  'guide.standing-cable-hip-abduction.movement.0':
+    'Afasta a perna lateralmente, para longe da polia. Regressa devagar.',
+  'guide.standing-cable-hip-abduction.checks.0':
+    'Mantém a bacia nivelada e o tronco imóvel. Conta as repetições por lado.',
+  'guide.standing-cable-hip-abduction.mistakes.0':
+    'Não balances o tronco nem puxes aos solavancos.',
 } as const;

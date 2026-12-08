@@ -123,6 +123,7 @@ export default {
   'bodyweight-standing-calf-raise': 'bodyweight-standing-calf-raise',
   'dumbbell-standing-calf-raise': 'dumbbell-standing-calf-raise',
   'seated-calf-raise': 'seated-calf-raise',
+  'standing-cable-hip-abduction': 'standing-cable-hip-abduction',
   'machine-hip-abduction': 'machine-hip-abduction',
   'machine-hip-adduction': 'machine-hip-adduction',
   'kettlebell-swing': 'kettlebell-swing',

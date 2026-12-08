@@ -1527,4 +1527,14 @@ export default {
     '頭の位置を揃え、手首をまっすぐにして体幹を安定させます。',
   'guide.plate-loaded-shrug-machine.mistakes.0':
     '肩を回す：上下に動かします。 肘を曲げる：腕を伸ばしたまま保ちます。',
+  'guide.standing-cable-hip-abduction.scope':
+    '立位ケーブル・ヒップアブダクション',
+  'guide.standing-cable-hip-abduction.setup.0':
+    '低いプーリーに横向きに立ち、遠い側の足首にカフを装着します。ケーブルは軸脚の前を通します。',
+  'guide.standing-cable-hip-abduction.movement.0':
+    'カフ側の脚をプーリーから離れる方向へ横に開き、ゆっくり戻します。',
+  'guide.standing-cable-hip-abduction.checks.0':
+    '骨盤を水平に保ち、上体は動かさず左右別々に回数を数えます。',
+  'guide.standing-cable-hip-abduction.mistakes.0':
+    '上体を振ったりケーブルを勢いよく引いたりしないでください。',
 } as const;

@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-cable-hip-abduction': [
+      'abdukce kyčle na kladce',
+      'unožování na kladce',
+      'boční zvedání nohy na kladce',
+    ],
     'plate-loaded-shrug-machine': [
       'krčení ramen na stroji',
       'shrug na stroji',

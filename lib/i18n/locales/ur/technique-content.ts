@@ -1533,4 +1533,13 @@ export default {
     'سر سیدھ میں، کلائیاں سیدھی اور دھڑ مستحکم رکھیں۔',
   'guide.plate-loaded-shrug-machine.mistakes.0':
     'کندھے گول گھمانے کے بجائے سیدھے اوپر اور نیچے کریں۔ کہنیاں مڑیں تو بازو سیدھے رکھیں۔',
+  'guide.standing-cable-hip-abduction.scope': 'لو پلّی پر کھڑے ہو کر ہپ ابڈکشن',
+  'guide.standing-cable-hip-abduction.setup.0':
+    'پلّی کے پہلو میں کھڑے ہوں۔ دور والے ٹخنے پر پٹی باندھیں اور کیبل کو سہارا دینے والی ٹانگ کے سامنے سے گزاریں۔',
+  'guide.standing-cable-hip-abduction.movement.0':
+    'پٹی والی ٹانگ کو پہلو میں پلّی سے دور لے جائیں اور آہستہ واپس لائیں۔',
+  'guide.standing-cable-hip-abduction.checks.0':
+    'حوض کو برابر اور دھڑ کو ساکن رکھیں۔ ہر طرف الگ گنیں۔',
+  'guide.standing-cable-hip-abduction.mistakes.0':
+    'دھڑ کو نہ جھلائیں اور کیبل کو جھٹکا نہ دیں۔',
 } as const;

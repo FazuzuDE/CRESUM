@@ -887,6 +887,18 @@ export const exerciseLibrary = [
     movementPattern: 'isolation',
   }),
   exercise({
+    id: 'standing-cable-hip-abduction',
+    name: 'Standing Cable Hip Abduction',
+    measurement: 'repetitions',
+    regionalMuscles: {
+      primary: ['gluteus-medius', 'gluteus-minimus'],
+      secondary: ['tensor-fasciae-latae'],
+    },
+    perSide: true,
+    equipment: ['cable'],
+    movementPattern: 'isolation',
+  }),
+  exercise({
     id: 'machine-hip-abduction',
     name: 'Seated Hip Abduction (Machine)',
     imageKey: 'machine-hip-abduction',

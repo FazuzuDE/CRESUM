@@ -244,4 +244,6 @@ export default {
   'catalog.exercise.leg-press-calf-raise': 'Wadenheben an der Beinpresse',
   'catalog.exercise.plate-loaded-shrug-machine':
     'Schulterheben stehend an der Scheibenmaschine',
+  'catalog.exercise.standing-cable-hip-abduction':
+    'Hüftabduktion im Stand am Kabelzug',
 } as const;

@@ -252,4 +252,6 @@ export default {
     'Elevación de talones en prensa de piernas',
   'catalog.exercise.plate-loaded-shrug-machine':
     'Encogimientos de hombros de pie en máquina de discos',
+  'catalog.exercise.standing-cable-hip-abduction':
+    'Abducción de cadera de pie en polea baja',
 } as const;

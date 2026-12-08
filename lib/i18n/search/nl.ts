@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-cable-hip-abduction': [
+      'staande heupabducties met kabel',
+      'zijwaarts beenheffen aan de kabel',
+      'heupabductie aan de lage katrol',
+    ],
     'plate-loaded-shrug-machine': [
       'shrugs op de machine',
       'schouderophalen op de machine',

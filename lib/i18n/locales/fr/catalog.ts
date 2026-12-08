@@ -253,4 +253,6 @@ export default {
     'Élévation des talons à la presse à cuisses',
   'catalog.exercise.plate-loaded-shrug-machine':
     'Haussement d’épaules debout à la machine à disques',
+  'catalog.exercise.standing-cable-hip-abduction':
+    'Abduction de hanche debout à la poulie basse',
 } as const;

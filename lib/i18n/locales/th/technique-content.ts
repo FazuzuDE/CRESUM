@@ -1285,4 +1285,12 @@ export default {
     'ให้ศีรษะอยู่ในแนวเดียวกับตัว ข้อมือตรง และลำตัวนิ่ง',
   'guide.plate-loaded-shrug-machine.mistakes.0':
     'ถ้าหมุนไหล่ ให้ยกขึ้นลงแนวตั้ง ถ้างอศอก ให้เหยียดแขนไว้',
+  'guide.standing-cable-hip-abduction.scope': 'ยืนกางขาด้านข้างด้วยเคเบิลรอกต่ำ',
+  'guide.standing-cable-hip-abduction.setup.0':
+    'ยืนหันข้างให้รอกต่ำ รัดสายที่ข้อเท้าข้างไกลรอกและให้สายผ่านหน้าขาข้างที่รับน้ำหนัก',
+  'guide.standing-cable-hip-abduction.movement.0':
+    'กางขาออกด้านข้างให้ห่างจากรอก แล้วค่อย ๆ กลับ',
+  'guide.standing-cable-hip-abduction.checks.0':
+    'ให้เชิงกรานอยู่ระดับและลำตัวนิ่ง นับแยกแต่ละข้าง',
+  'guide.standing-cable-hip-abduction.mistakes.0': 'อย่าโยกลำตัวหรือกระชากสาย',
 } as const;

@@ -1,5 +1,14 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'standing-cable-hip-abduction': {
+    scope: 'Hüftabduktion im Stand am Kabelzug',
+    setup: [
+      'Stell dich seitlich zum tiefen Kabelzug. Befestige die Manschette am weiter entfernten Knöchel. Das Kabel verläuft vor dem Standbein.',
+    ],
+    movement: ['Führe das Bein seitlich vom Kabelzug weg und langsam zurück.'],
+    checks: ['Halte Becken und Oberkörper ruhig. Zähle pro Seite.'],
+    mistakes: ['Nicht mit dem Oberkörper schwingen oder ruckartig ziehen.'],
+  },
   'plate-loaded-shrug-machine': {
     scope: 'Schulterheben stehend an der Scheibenmaschine',
     setup: [

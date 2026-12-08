@@ -218,4 +218,6 @@ export default {
   'catalog.exercise.leg-press-calf-raise': 'লেগ প্রেস মেশিনে গোড়ালি তোলা',
   'catalog.exercise.plate-loaded-shrug-machine':
     'প্লেট-লোডেড মেশিনে দাঁড়িয়ে শ্রাগ',
+  'catalog.exercise.standing-cable-hip-abduction':
+    'নিচু পুলিতে দাঁড়িয়ে হিপ অ্যাবডাকশন',
 } as const;

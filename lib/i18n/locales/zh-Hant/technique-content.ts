@@ -1279,4 +1279,12 @@ export default {
   'guide.plate-loaded-shrug-machine.checks.0': '頭部對齊，手腕伸直，軀幹穩定。',
   'guide.plate-loaded-shrug-machine.mistakes.0':
     '肩部繞圈：垂直移動即可。 屈肘彎舉：雙臂保持伸展。',
+  'guide.standing-cable-hip-abduction.scope': '站姿低位滑輪髖外展',
+  'guide.standing-cable-hip-abduction.setup.0':
+    '側身站在低位滑輪旁，把腳踝帶繫在較遠側，讓繩索從支撐腿前方通過。',
+  'guide.standing-cable-hip-abduction.movement.0':
+    '將訓練腿往遠離滑輪的方向側抬，再慢慢回到起始位置。',
+  'guide.standing-cable-hip-abduction.checks.0':
+    '保持骨盆水平、軀幹穩定，左右分開計次。',
+  'guide.standing-cable-hip-abduction.mistakes.0': '不要擺動身體或猛拉繩索。',
 } as const;

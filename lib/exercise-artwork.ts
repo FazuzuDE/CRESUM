@@ -133,6 +133,10 @@ const machineHackSquatPair = {
   start: require('../assets/exercises/machine-hack-squat/start.webp'),
   finish: require('../assets/exercises/machine-hack-squat/finish.webp'),
 };
+const standingCableHipAbductionPair = {
+  start: require('../assets/exercises/standing-cable-hip-abduction/start.webp'),
+  finish: require('../assets/exercises/standing-cable-hip-abduction/finish.webp'),
+};
 const hipAbductionPair = {
   start: require('../assets/exercises/machine-hip-abduction/start.webp'),
   finish: require('../assets/exercises/machine-hip-abduction/finish.webp'),
@@ -675,6 +679,10 @@ const femalePairs: Readonly<
     start: require('../assets/exercises/machine-hack-squat/female/start.webp'),
     finish: require('../assets/exercises/machine-hack-squat/female/finish.webp'),
   },
+  'standing-cable-hip-abduction': {
+    start: require('../assets/exercises/standing-cable-hip-abduction/female/start.webp'),
+    finish: require('../assets/exercises/standing-cable-hip-abduction/female/finish.webp'),
+  },
   'machine-hip-abduction': {
     start: require('../assets/exercises/machine-hip-abduction/female/start.webp'),
     finish: require('../assets/exercises/machine-hip-abduction/female/finish.webp'),
@@ -1132,6 +1140,8 @@ export function resolveExerciseArtwork(
       finish: require('../assets/exercises/cable-rope-pull-through/finish.webp'),
     }[phase];
   if (variantId === 'machine-hack-squat') return machineHackSquatPair[phase];
+  if (variantId === 'standing-cable-hip-abduction')
+    return standingCableHipAbductionPair[phase];
   if (variantId === 'machine-hip-abduction') return hipAbductionPair[phase];
   if (variantId === 'seated-calf-raise') return seatedCalfPair[phase];
   if (variantId === 'standing-calf-raise') return standingCalfPair[phase];

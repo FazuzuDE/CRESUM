@@ -1411,4 +1411,13 @@ export default {
     'মাথা সোজা, কবজি সোজা ও ধড় স্থির রাখুন।',
   'guide.plate-loaded-shrug-machine.mistakes.0':
     'কাঁধ ঘোরানো: ওপর-নিচে নাড়ুন। কনুই কার্ল করা: হাত লম্বা রাখুন।',
+  'guide.standing-cable-hip-abduction.scope': 'নিচু পুলিতে দাঁড়িয়ে হিপ অ্যাবডাকশন',
+  'guide.standing-cable-hip-abduction.setup.0':
+    'পুলির দিকে পাশ ফিরে দাঁড়ান। দূরের গোড়ালিতে স্ট্র্যাপ লাগান এবং কেবলটি ভর দেওয়া পায়ের সামনে দিয়ে নিন।',
+  'guide.standing-cable-hip-abduction.movement.0':
+    'স্ট্র্যাপ লাগানো পা পাশে, পুলি থেকে দূরে নিন। ধীরে ফেরান।',
+  'guide.standing-cable-hip-abduction.checks.0':
+    'শ্রোণি সমতলে ও ধড় স্থির রাখুন। দুই পাশ আলাদা গুনুন।',
+  'guide.standing-cable-hip-abduction.mistakes.0':
+    'ধড় দোলাবেন না এবং কেবলে ঝাঁকুনি দেবেন না।',
 } as const;

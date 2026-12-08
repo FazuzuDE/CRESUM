@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-cable-hip-abduction': [
+      'відведення ноги вбік у кросовері',
+      'махи ногою вбік на нижньому блоці',
+      'відведення стегна на блоці',
+    ],
     'plate-loaded-shrug-machine': [
       'шраги в тренажері',
       'шраг у тренажері',

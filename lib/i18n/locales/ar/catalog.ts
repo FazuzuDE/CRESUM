@@ -229,4 +229,6 @@ export default {
   'catalog.exercise.leg-press-calf-raise': 'رفع الكعبين على جهاز ضغط الساقين',
   'catalog.exercise.plate-loaded-shrug-machine':
     'رفع الكتفين وقوفاً على جهاز محمّل بالأقراص',
+  'catalog.exercise.standing-cable-hip-abduction':
+    'إبعاد الورك واقفًا بكابل البكرة السفلية',
 } as const;

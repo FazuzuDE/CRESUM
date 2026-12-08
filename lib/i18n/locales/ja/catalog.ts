@@ -236,4 +236,6 @@ export default {
   'catalog.exercise.leg-press-calf-raise': 'レッグプレスでのカーフレイズ',
   'catalog.exercise.plate-loaded-shrug-machine':
     'プレートロード式マシンでの立位シュラッグ',
+  'catalog.exercise.standing-cable-hip-abduction':
+    '立位ケーブル・ヒップアブダクション',
 } as const;

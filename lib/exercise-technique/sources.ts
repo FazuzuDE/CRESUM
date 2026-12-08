@@ -47,6 +47,12 @@ export const techniqueSources = {
     url: 'https://www.lifefitness.com/en-us/catalog/strength-training/plate-loaded/plate-loaded-seated-standing-shrug',
     checkedOn: '2026-12-08',
   },
+  'bmjopen-standing-cable-hip-abduction': {
+    publisher: 'BMJ Open',
+    title: 'Standing cable hip abduction (supplementary exercise protocol)',
+    url: 'https://bmjopen.bmj.com/content/bmjopen/suppl/2021/10/22/bmjopen-2021-051392.DC1/bmjopen-2021-051392supp004_data_supplement.pdf#page=10',
+    checkedOn: '2026-12-08',
+  },
   'precor-pendulum-glute-kickback': {
     publisher: 'Precor',
     title: 'Glutebuilder Pendulum Kickback',

@@ -214,4 +214,6 @@ export default {
   'catalog.program.gym-general_fitness-experienced': 'सामान्य फिटनेस',
   'catalog.exercise.leg-press-calf-raise': 'लेग प्रेस पर काफ़ रेज़',
   'catalog.exercise.plate-loaded-shrug-machine': 'प्लेट-लोडेड मशीन पर खड़े होकर श्रग',
+  'catalog.exercise.standing-cable-hip-abduction':
+    'लो पुली पर खड़े होकर कूल्हे का एब्डक्शन',
 } as const;

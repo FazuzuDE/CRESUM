@@ -1567,4 +1567,14 @@ export default {
     'Mantenga la cabeza alineada, las muñecas rectas y el tronco firme.',
   'guide.plate-loaded-shrug-machine.mistakes.0':
     'Círculos de hombro: se mueven verticalmente. Rizos del codo: mantenga los brazos largos.',
+  'guide.standing-cable-hip-abduction.scope':
+    'Abducción de cadera de pie en polea baja',
+  'guide.standing-cable-hip-abduction.setup.0':
+    'Colócate de lado. Sujeta la tobillera al tobillo más alejado de la polea y pasa el cable por delante de la pierna de apoyo.',
+  'guide.standing-cable-hip-abduction.movement.0':
+    'Lleva la pierna hacia el lado, lejos de la polea. Vuelve despacio.',
+  'guide.standing-cable-hip-abduction.checks.0':
+    'Mantén la pelvis nivelada y el tronco quieto. Cuenta por separado cada lado.',
+  'guide.standing-cable-hip-abduction.mistakes.0':
+    'No inclines la pelvis ni tires del cable de golpe.',
 } as const;

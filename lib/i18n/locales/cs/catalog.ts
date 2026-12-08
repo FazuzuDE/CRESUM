@@ -248,4 +248,6 @@ export default {
   'catalog.exercise.leg-press-calf-raise': 'Výpony lýtek na leg pressu',
   'catalog.exercise.plate-loaded-shrug-machine':
     'Krčení ramen vestoje na kotoučovém stroji',
+  'catalog.exercise.standing-cable-hip-abduction':
+    'Unožování ve stoje na spodní kladce',
 } as const;

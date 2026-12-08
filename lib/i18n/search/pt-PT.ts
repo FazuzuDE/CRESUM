@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-cable-hip-abduction': [
+      'abdução da anca no cabo',
+      'abduções da anca na polia',
+      'elevação lateral da perna na polia baixa',
+    ],
     'plate-loaded-shrug-machine': [
       'encolhimento na máquina',
       'encolhimentos na máquina',

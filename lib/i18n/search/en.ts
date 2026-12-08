@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-cable-hip-abduction': [
+      'standing cable hip abductions',
+      'cable lateral leg raise',
+      'standing low pulley hip abduction',
+    ],
     'plate-loaded-shrug-machine': [
       'machine shoulder shrug',
       'standing machine shrug',

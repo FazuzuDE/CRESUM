@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-cable-hip-abduction': [
+      'odwodzenie nogi na wyciągu',
+      'odwodzenie biodra na wyciągu dolnym',
+      'unoszenie nogi w bok na wyciągu',
+    ],
     'plate-loaded-shrug-machine': [
       'szrugsy na maszynie',
       'szrugs na maszynie',

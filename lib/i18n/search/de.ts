@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-cable-hip-abduction': [
+      'stehende Hüftabduktion am Kabelzug',
+      'seitliches Beinheben am Kabelzug',
+      'Beinabspreizen am tiefen Kabelzug',
+    ],
     'plate-loaded-shrug-machine': [
       'shrugs an der maschine',
       'schulterheben an der maschine',

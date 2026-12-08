@@ -1588,4 +1588,14 @@ export default {
     'Hold hovedet på linje med kroppen, håndleddene lige og overkroppen stabil.',
   'guide.plate-loaded-shrug-machine.mistakes.0':
     'Løft skuldrene lodret frem for at rulle dem. Hold armene strakte frem for at bøje albuerne.',
+  'guide.standing-cable-hip-abduction.scope':
+    'Stående hofteabduktion i lavt kabeltræk',
+  'guide.standing-cable-hip-abduction.setup.0':
+    'Stå med siden til trissen. Sæt stroppen om den fjerneste ankel, og før kablet foran støttebenet.',
+  'guide.standing-cable-hip-abduction.movement.0':
+    'Før benet til siden væk fra trissen. Før det kontrolleret tilbage.',
+  'guide.standing-cable-hip-abduction.checks.0':
+    'Hold bækkenet vandret og overkroppen i ro. Tæl pr. side.',
+  'guide.standing-cable-hip-abduction.mistakes.0':
+    'Sving ikke med kroppen, og ryk ikke i kablet.',
 } as const;

@@ -237,4 +237,6 @@ export default {
   'catalog.exercise.leg-press-calf-raise': 'Angkat tumit di mesin leg press',
   'catalog.exercise.plate-loaded-shrug-machine':
     'Angkat bahu berdiri di mesin beban pelat',
+  'catalog.exercise.standing-cable-hip-abduction':
+    'Abduksi pinggul berdiri dengan kabel rendah',
 } as const;

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-cable-hip-abduction': [
+      '站姿绳索髋外展',
+      '低位拉力器髋外展',
+      '绳索侧抬腿',
+    ],
     'plate-loaded-shrug-machine': ['器械耸肩', '挂片机耸肩', '站姿器械耸肩'],
     'leg-press-calf-raise': ['腿举提踵', '倒蹬机提踵', '腿举机练小腿'],
     'single-arm-landmine-press': [
