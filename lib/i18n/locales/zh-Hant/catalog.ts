@@ -197,4 +197,5 @@ export default {
   'catalog.program.gym-general_fitness-some': '綜合健身',
   'catalog.program.gym-general_fitness-experienced': '綜合健身',
   'catalog.exercise.leg-press-calf-raise': '腿推機提踵',
+  'catalog.exercise.plate-loaded-shrug-machine': '掛片式器材站姿聳肩',
 } as const;

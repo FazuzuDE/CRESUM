@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'plate-loaded-shrug-machine': [
+      'মেশিন শ্রাগ',
+      'মেশিন শোল্ডার শ্রাগ',
+      'মেশিনে কাঁধ তোলা',
+    ],
     'leg-press-calf-raise': [
       'লেগ প্রেস কাফ রেইজ',
       'লেগ প্রেসে পিণ্ডলির ব্যায়াম',

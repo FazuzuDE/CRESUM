@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'plate-loaded-shrug-machine': [
+      'encogimientos en máquina',
+      'encogimiento de hombros en máquina',
+      'encogimientos con discos',
+    ],
     'leg-press-calf-raise': [
       'gemelos en prensa de piernas',
       'elevaciones de talones en prensa',

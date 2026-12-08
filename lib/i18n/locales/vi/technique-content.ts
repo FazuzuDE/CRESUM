@@ -1426,4 +1426,13 @@ export default {
     'Giữ đầu gối hơi chùng ở một góc cố định và lưng tựa vào đệm.',
   'guide.leg-press-calf-raise.mistakes.0':
     'Không nhún bật hoặc đẩy bằng cách duỗi gối.',
+  'guide.plate-loaded-shrug-machine.scope': 'Nhún vai đứng trên máy lắp đĩa tạ',
+  'guide.plate-loaded-shrug-machine.setup.0':
+    'Đứng trên bục và nắm hai tay cầm bên hông với cánh tay duỗi thẳng.',
+  'guide.plate-loaded-shrug-machine.movement.0':
+    'Nâng vai về phía tai rồi hạ chậm.',
+  'guide.plate-loaded-shrug-machine.checks.0':
+    'Giữ đầu thẳng hàng, cổ tay thẳng và thân ổn định.',
+  'guide.plate-loaded-shrug-machine.mistakes.0':
+    'Xoay vai vòng tròn: di chuyển thẳng đứng. Co khuỷu tay: giữ tay duỗi.',
 } as const;

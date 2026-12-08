@@ -1524,4 +1524,13 @@ export default {
     'گھٹنے ایک ہی زاویے پر تھوڑے مڑے رکھیں اور کمر ٹیک سے لگی رہے۔',
   'guide.leg-press-calf-raise.mistakes.0':
     'جھٹکا نہ دیں اور گھٹنے سیدھے کر کے پلیٹ نہ دھکیلیں۔',
+  'guide.plate-loaded-shrug-machine.scope': 'پلیٹ لوڈڈ مشین پر کھڑے ہو کر شَرگ',
+  'guide.plate-loaded-shrug-machine.setup.0':
+    'پلیٹ فارم پر کھڑے ہوں اور بازو سیدھے رکھتے ہوئے دائیں بائیں ہینڈل پکڑیں۔',
+  'guide.plate-loaded-shrug-machine.movement.0':
+    'کندھے کانوں کی طرف اٹھائیں، پھر آہستہ نیچے لائیں۔',
+  'guide.plate-loaded-shrug-machine.checks.0':
+    'سر سیدھ میں، کلائیاں سیدھی اور دھڑ مستحکم رکھیں۔',
+  'guide.plate-loaded-shrug-machine.mistakes.0':
+    'کندھے گول گھمانے کے بجائے سیدھے اوپر اور نیچے کریں۔ کہنیاں مڑیں تو بازو سیدھے رکھیں۔',
 } as const;

@@ -3,6 +3,7 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'plate-loaded-shrug-machine': ['器械耸肩', '挂片机耸肩', '站姿器械耸肩'],
     'leg-press-calf-raise': ['腿举提踵', '倒蹬机提踵', '腿举机练小腿'],
     'single-arm-landmine-press': [
       '单臂地雷管推举',

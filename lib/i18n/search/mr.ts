@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'plate-loaded-shrug-machine': [
+      'मशीन श्रग',
+      'मशीनवर खांदे उचलणे',
+      'प्लेट मशीनवर श्रग',
+    ],
     'leg-press-calf-raise': [
       'लेग प्रेस काफ रेज',
       'लेग प्रेसवर पोटरीचा व्यायाम',

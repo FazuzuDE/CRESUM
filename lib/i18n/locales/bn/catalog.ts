@@ -216,4 +216,6 @@ export default {
   'catalog.program.gym-general_fitness-some': 'সামগ্রিক ফিটনেস',
   'catalog.program.gym-general_fitness-experienced': 'সামগ্রিক ফিটনেস',
   'catalog.exercise.leg-press-calf-raise': 'লেগ প্রেস মেশিনে গোড়ালি তোলা',
+  'catalog.exercise.plate-loaded-shrug-machine':
+    'প্লেট-লোডেড মেশিনে দাঁড়িয়ে শ্রাগ',
 } as const;

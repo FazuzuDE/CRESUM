@@ -41,6 +41,12 @@ export const techniqueSources = {
     url: 'https://www.nasm.org/resource-center/exercise-library/leg-press-calf-raise',
     checkedOn: '2026-12-08',
   },
+  'hammer-strength-plate-loaded-standing-shrug': {
+    publisher: 'Hammer Strength',
+    title: 'Plate-Loaded Seated/Standing Shrug',
+    url: 'https://www.lifefitness.com/en-us/catalog/strength-training/plate-loaded/plate-loaded-seated-standing-shrug',
+    checkedOn: '2026-12-08',
+  },
   'precor-pendulum-glute-kickback': {
     publisher: 'Precor',
     title: 'Glutebuilder Pendulum Kickback',

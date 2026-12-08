@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-shrug-machine': [
+      'krčení ramen na stroji',
+      'shrug na stroji',
+      'trapézy na kotoučovém stroji',
+    ],
     'leg-press-calf-raise': [
       'výpony na leg pressu',
       'lýtka na legpressu',

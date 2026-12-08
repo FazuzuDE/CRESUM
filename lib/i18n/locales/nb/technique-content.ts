@@ -1574,4 +1574,14 @@ export default {
     'Hold knærne lett bøyd i samme vinkel og ryggen mot støtten.',
   'guide.leg-press-calf-raise.mistakes.0':
     'Ikke sprett eller press ved å rette ut knærne.',
+  'guide.plate-loaded-shrug-machine.scope':
+    'Stående skulderhev i skivebelastet maskin',
+  'guide.plate-loaded-shrug-machine.setup.0':
+    'Stå på plattformen og grip sidehåndtakene med strake armer.',
+  'guide.plate-loaded-shrug-machine.movement.0':
+    'Løft skuldrene mot ørene og senk dem rolig.',
+  'guide.plate-loaded-shrug-machine.checks.0':
+    'Hold hodet på linje med kroppen, håndleddene rette og overkroppen stødig.',
+  'guide.plate-loaded-shrug-machine.mistakes.0':
+    'Hvis skuldrene går i sirkel, før dem rett opp og ned. Hvis albuene bøyes, hold armene strake.',
 } as const;

@@ -246,4 +246,6 @@ export default {
   'catalog.program.gym-general_fitness-some': 'Zlepšit kondici',
   'catalog.program.gym-general_fitness-experienced': 'Zlepšit kondici',
   'catalog.exercise.leg-press-calf-raise': 'Výpony lýtek na leg pressu',
+  'catalog.exercise.plate-loaded-shrug-machine':
+    'Krčení ramen vestoje na kotoučovém stroji',
 } as const;

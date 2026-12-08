@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'plate-loaded-shrug-machine': [
+      '머신 슈러그',
+      '머신 쉬러그',
+      '스탠딩 머신 슈러그',
+    ],
     'leg-press-calf-raise': [
       '레그프레스 카프레이즈',
       '레그 프레스 종아리 운동',

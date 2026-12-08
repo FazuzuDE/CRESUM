@@ -249,4 +249,6 @@ export default {
   'catalog.program.gym-general_fitness-some': 'Algemene conditie',
   'catalog.program.gym-general_fitness-experienced': 'Algemene conditie',
   'catalog.exercise.leg-press-calf-raise': 'Kuitheffen op de legpress',
+  'catalog.exercise.plate-loaded-shrug-machine':
+    'Schouderophalen staand aan de halterschijfmachine',
 } as const;

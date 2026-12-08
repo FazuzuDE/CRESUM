@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'plate-loaded-shrug-machine': [
+      'makinede shrug',
+      'makinede omuz silkme',
+      'ayakta makine shrug',
+    ],
     'leg-press-calf-raise': [
       'leg presste calf raise',
       'bacak presinde baldır itişi',

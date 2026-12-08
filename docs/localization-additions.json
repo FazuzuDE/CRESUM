@@ -7274,5 +7274,77 @@
     "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'nasm-leg-press-calf-raise'/ObjectLiteralExpression",
     "kind": "bibliography",
     "reason": "Exact leg press calf raise technique source or artwork binding."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 1074,
+    "text": "Standing Plate-Loaded Shrug",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 2125,
+    "text": "Standing Plate-Loaded Shrug",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'plate-loaded-shrug-machine'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 2127,
+    "text": "Stand on the platform and take the side handles with your arms long.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'plate-loaded-shrug-machine'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 2129,
+    "text": "Raise shoulders toward ears, then lower slowly.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'plate-loaded-shrug-machine'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 2130,
+    "text": "Keep head aligned, wrists straight and trunk steady.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'plate-loaded-shrug-machine'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 2132,
+    "text": "Shoulder circles: move vertically. Elbow curling: keep arms long.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'plate-loaded-shrug-machine'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 2134,
+    "text": "hammer-strength-plate-loaded-standing-shrug",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'plate-loaded-shrug-machine'",
+    "kind": "internal",
+    "reason": "Exact standing plate-loaded shrug technique source or artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 45,
+    "text": "Hammer Strength",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'hammer-strength-plate-loaded-standing-shrug'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Exact standing plate-loaded shrug technique source or artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 46,
+    "text": "Plate-Loaded Seated/Standing Shrug",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'hammer-strength-plate-loaded-standing-shrug'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Exact standing plate-loaded shrug technique source or artwork binding."
   }
 ]

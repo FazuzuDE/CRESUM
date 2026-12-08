@@ -242,4 +242,6 @@ export default {
   'catalog.program.gym-general_fitness-some': 'Allgemeine Fitness',
   'catalog.program.gym-general_fitness-experienced': 'Allgemeine Fitness',
   'catalog.exercise.leg-press-calf-raise': 'Wadenheben an der Beinpresse',
+  'catalog.exercise.plate-loaded-shrug-machine':
+    'Schulterheben stehend an der Scheibenmaschine',
 } as const;

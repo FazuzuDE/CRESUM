@@ -1511,4 +1511,13 @@ export default {
     '무릎은 살짝 굽힌 각도로 유지하고 등은 등받이에 댑니다.',
   'guide.leg-press-calf-raise.mistakes.0':
     '반동을 쓰거나 무릎을 펴서 발판을 밀지 않습니다.',
+  'guide.plate-loaded-shrug-machine.scope': '플레이트 로드 머신 스탠딩 슈러그',
+  'guide.plate-loaded-shrug-machine.setup.0':
+    '발판에 서서 팔을 편 상태로 양옆 손잡이를 잡습니다.',
+  'guide.plate-loaded-shrug-machine.movement.0':
+    '어깨를 귀 쪽으로 올리고 천천히 내리세요.',
+  'guide.plate-loaded-shrug-machine.checks.0':
+    '머리를 정렬하고 손목을 곧게 유지하며 몸통을 안정적으로 두세요.',
+  'guide.plate-loaded-shrug-machine.mistakes.0':
+    '어깨를 돌림: 수직으로 움직이세요. 팔꿈치를 굽힘: 팔을 길게 유지하세요.',
 } as const;

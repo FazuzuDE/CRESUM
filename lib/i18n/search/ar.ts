@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'plate-loaded-shrug-machine': [
+      'شرغ على الجهاز',
+      'رفع الكتفين على الجهاز',
+      'هز الكتفين بجهاز الأوزان',
+    ],
     'leg-press-calf-raise': [
       'سمانة على جهاز ضغط الساقين',
       'تمرين الربلة على جهاز ضغط الأرجل',

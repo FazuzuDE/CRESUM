@@ -252,4 +252,6 @@ export default {
     'Melhorar a condição física',
   'catalog.exercise.leg-press-calf-raise':
     'Elevação de gémeos na prensa de pernas',
+  'catalog.exercise.plate-loaded-shrug-machine':
+    'Encolhimento de ombros de pé na máquina de discos',
 } as const;

@@ -251,4 +251,6 @@ export default {
     'Condition physique générale',
   'catalog.exercise.leg-press-calf-raise':
     'Élévation des talons à la presse à cuisses',
+  'catalog.exercise.plate-loaded-shrug-machine':
+    'Haussement d’épaules debout à la machine à disques',
 } as const;

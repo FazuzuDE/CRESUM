@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'plate-loaded-shrug-machine': [
+      'ยักไหล่ด้วยเครื่อง',
+      'ชรักเครื่อง',
+      'ยักไหล่บนเครื่องใส่แผ่นน้ำหนัก',
+    ],
     'leg-press-calf-raise': [
       'ยกส้นเท้าบนเครื่องเลกเพรส',
       'เล่นน่องบนเครื่องเลกเพรส',

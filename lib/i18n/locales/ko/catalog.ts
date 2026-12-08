@@ -216,4 +216,6 @@ export default {
   'catalog.program.gym-general_fitness-some': '전반적인 체력 향상',
   'catalog.program.gym-general_fitness-experienced': '전반적인 체력 향상',
   'catalog.exercise.leg-press-calf-raise': '레그 프레스 카프 레이즈',
+  'catalog.exercise.plate-loaded-shrug-machine':
+    '플레이트 로드 머신 스탠딩 슈러그',
 } as const;

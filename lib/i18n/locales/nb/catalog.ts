@@ -227,4 +227,6 @@ export default {
   'catalog.program.gym-general_fitness-some': 'Allmenn form',
   'catalog.program.gym-general_fitness-experienced': 'Allmenn form',
   'catalog.exercise.leg-press-calf-raise': 'Tåhev i beinpress',
+  'catalog.exercise.plate-loaded-shrug-machine':
+    'Stående skulderhev i skivebelastet maskin',
 } as const;

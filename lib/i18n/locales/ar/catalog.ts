@@ -227,4 +227,6 @@ export default {
   'catalog.program.gym-general_fitness-some': 'اللياقة العامة',
   'catalog.program.gym-general_fitness-experienced': 'اللياقة العامة',
   'catalog.exercise.leg-press-calf-raise': 'رفع الكعبين على جهاز ضغط الساقين',
+  'catalog.exercise.plate-loaded-shrug-machine':
+    'رفع الكتفين وقوفاً على جهاز محمّل بالأقراص',
 } as const;

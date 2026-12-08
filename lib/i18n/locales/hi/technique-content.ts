@@ -1365,4 +1365,13 @@ export default {
     'घुटनों को हल्का मोड़कर उसी कोण पर रखें और पीठ टिकाए रखें।',
   'guide.leg-press-calf-raise.mistakes.0':
     'झटका न दें और घुटने सीधे करके प्लेट को न धकेलें।',
+  'guide.plate-loaded-shrug-machine.scope': 'प्लेट-लोडेड मशीन पर खड़े होकर श्रग',
+  'guide.plate-loaded-shrug-machine.setup.0':
+    'प्लेटफ़ॉर्म पर खड़े हों और बाँहें सीधी रखते हुए दोनों ओर के हैंडल पकड़ें।',
+  'guide.plate-loaded-shrug-machine.movement.0':
+    'कंधे कानों की ओर उठाएँ, फिर धीरे नीचे लाएँ।',
+  'guide.plate-loaded-shrug-machine.checks.0':
+    'सिर सीध में, कलाइयाँ सीधी और धड़ स्थिर रखें।',
+  'guide.plate-loaded-shrug-machine.mistakes.0':
+    'कंधे घुमाना: सीधा ऊपर-नीचे चलें। कोहनी से कर्ल करना: बाँहें लंबी रखें।',
 } as const;

@@ -1555,4 +1555,14 @@ export default {
     'Jaga lutut sedikit menekuk dengan sudut tetap dan punggung bersandar.',
   'guide.leg-press-calf-raise.mistakes.0':
     'Jangan memantul atau mendorong dengan meluruskan lutut.',
+  'guide.plate-loaded-shrug-machine.scope':
+    'Angkat bahu berdiri di mesin beban pelat',
+  'guide.plate-loaded-shrug-machine.setup.0':
+    'Berdiri di atas platform dan pegang gagang samping dengan lengan lurus.',
+  'guide.plate-loaded-shrug-machine.movement.0':
+    'Angkat bahu menuju telinga, lalu turunkan perlahan.',
+  'guide.plate-loaded-shrug-machine.checks.0':
+    'Jaga kepala sejajar, pergelangan lurus, dan batang tubuh stabil.',
+  'guide.plate-loaded-shrug-machine.mistakes.0':
+    'Memutar bahu: gerakkan vertikal. Menekuk siku: jaga lengan memanjang.',
 } as const;

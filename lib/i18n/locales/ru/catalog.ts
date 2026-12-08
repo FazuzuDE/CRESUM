@@ -248,4 +248,6 @@ export default {
     'Общая физическая подготовка',
   'catalog.exercise.leg-press-calf-raise':
     'Подъём на носки в тренажёре для жима ногами',
+  'catalog.exercise.plate-loaded-shrug-machine':
+    'Шраги стоя в рычажном тренажёре',
 } as const;

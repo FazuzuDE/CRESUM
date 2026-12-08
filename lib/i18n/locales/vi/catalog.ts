@@ -225,4 +225,6 @@ export default {
   'catalog.program.gym-general_fitness-some': 'Thể lực tổng quát',
   'catalog.program.gym-general_fitness-experienced': 'Thể lực tổng quát',
   'catalog.exercise.leg-press-calf-raise': 'Nhón gót trên máy đạp chân',
+  'catalog.exercise.plate-loaded-shrug-machine':
+    'Nhún vai đứng trên máy lắp đĩa tạ',
 } as const;

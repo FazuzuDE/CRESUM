@@ -1,5 +1,16 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'plate-loaded-shrug-machine': {
+    scope: 'Schulterheben stehend an der Scheibenmaschine',
+    setup: [
+      'Stell dich auf die Plattform und greife die seitlichen Griffe mit langen Armen.',
+    ],
+    movement: ['Hebe die Schultern zu den Ohren und senke langsam.'],
+    checks: ['Halte Kopf ausgerichtet, Handgelenke gerade und Rumpf stabil.'],
+    mistakes: [
+      'Schulterkreisen: vertikal bewegen. Ellbogenbeugung: Arme lang halten.',
+    ],
+  },
   'leg-press-calf-raise': {
     scope: 'Wadenheben an der Beinpresse',
     setup: [

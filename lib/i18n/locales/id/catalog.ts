@@ -235,4 +235,6 @@ export default {
   'catalog.program.gym-general_fitness-some': 'Kebugaran umum',
   'catalog.program.gym-general_fitness-experienced': 'Kebugaran umum',
   'catalog.exercise.leg-press-calf-raise': 'Angkat tumit di mesin leg press',
+  'catalog.exercise.plate-loaded-shrug-machine':
+    'Angkat bahu berdiri di mesin beban pelat',
 } as const;

@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'plate-loaded-shrug-machine': [
+      'nhún vai trên máy',
+      'shrug trên máy',
+      'nhún vai đứng với máy đĩa tạ',
+    ],
     'leg-press-calf-raise': [
       'tập bắp chân trên máy leg press',
       'nhón bắp chân máy đạp chân',

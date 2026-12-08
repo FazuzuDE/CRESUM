@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search-only aliases. They never change exercise identities or stored names.
   exercise: {
+    'plate-loaded-shrug-machine': [
+      'मशीन श्रग',
+      'मशीन शोल्डर श्रग',
+      'प्लेट वाली मशीन पर श्रग',
+    ],
     'leg-press-calf-raise': [
       'लेग प्रेस काफ रेज',
       'लेग प्रेस पर पिंडली',

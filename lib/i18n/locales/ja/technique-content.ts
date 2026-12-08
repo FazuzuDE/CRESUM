@@ -1517,4 +1517,14 @@ export default {
     '膝は軽く曲げた角度を保ち、背中を背もたれから離しません。',
   'guide.leg-press-calf-raise.mistakes.0':
     '反動を使ったり、膝を伸ばしてプレートを押したりしないでください。',
+  'guide.plate-loaded-shrug-machine.scope':
+    'プレートロード式マシンでの立位シュラッグ',
+  'guide.plate-loaded-shrug-machine.setup.0':
+    '台に立ち、腕を伸ばしたまま両側のハンドルを握ります。',
+  'guide.plate-loaded-shrug-machine.movement.0':
+    '肩を耳へ近づけるように上げ、ゆっくり下ろします。',
+  'guide.plate-loaded-shrug-machine.checks.0':
+    '頭の位置を揃え、手首をまっすぐにして体幹を安定させます。',
+  'guide.plate-loaded-shrug-machine.mistakes.0':
+    '肩を回す：上下に動かします。 肘を曲げる：腕を伸ばしたまま保ちます。',
 } as const;
