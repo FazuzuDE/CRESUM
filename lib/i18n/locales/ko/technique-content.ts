@@ -1520,4 +1520,13 @@ export default {
     '머리를 정렬하고 손목을 곧게 유지하며 몸통을 안정적으로 두세요.',
   'guide.plate-loaded-shrug-machine.mistakes.0':
     '어깨를 돌림: 수직으로 움직이세요. 팔꿈치를 굽힘: 팔을 길게 유지하세요.',
+  'guide.standing-cable-hip-abduction.scope': '선 자세 로우 케이블 힙 어브덕션',
+  'guide.standing-cable-hip-abduction.setup.0':
+    '낮은 도르래에 옆으로 서서 먼 쪽 발목에 스트랩을 채우고 케이블을 지지 다리 앞으로 보냅니다.',
+  'guide.standing-cable-hip-abduction.movement.0':
+    '스트랩을 찬 다리를 도르래에서 멀어지는 쪽으로 벌린 뒤 천천히 돌아옵니다.',
+  'guide.standing-cable-hip-abduction.checks.0':
+    '골반은 수평으로, 몸통은 고정하고 좌우를 따로 셉니다.',
+  'guide.standing-cable-hip-abduction.mistakes.0':
+    '몸통을 흔들거나 케이블을 급하게 당기지 않습니다.',
 } as const;

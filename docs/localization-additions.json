@@ -7346,5 +7346,85 @@
     "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'hammer-strength-plate-loaded-standing-shrug'/ObjectLiteralExpression",
     "kind": "bibliography",
     "reason": "Exact standing plate-loaded shrug technique source or artwork binding."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 55,
+    "text": "standing-cable-hip-abduction",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Exact standing cable hip abduction technique source or artwork binding."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 891,
+    "text": "Standing Cable Hip Abduction",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1934,
+    "text": "Standing Cable Hip Abduction",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'standing-cable-hip-abduction'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1936,
+    "text": "Stand side-on to a low pulley. Attach the cuff to the farther ankle and pass the cable in front of the supporting leg.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'standing-cable-hip-abduction'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1939,
+    "text": "Move the cuffed leg out to the side, away from the pulley. Return slowly and under control.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'standing-cable-hip-abduction'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1942,
+    "text": "Keep the pelvis level and torso still. Count reps separately for each side.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'standing-cable-hip-abduction'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1944,
+    "text": "Do not tilt the pelvis, swing your torso or jerk the cable.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'standing-cable-hip-abduction'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1945,
+    "text": "bmjopen-standing-cable-hip-abduction",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'standing-cable-hip-abduction'",
+    "kind": "internal",
+    "reason": "Exact standing cable hip abduction technique source or artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 51,
+    "text": "BMJ Open",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'bmjopen-standing-cable-hip-abduction'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Exact standing cable hip abduction technique source or artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 52,
+    "text": "Standing cable hip abduction (supplementary exercise protocol)",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'bmjopen-standing-cable-hip-abduction'/ObjectLiteralExpression",
+    "kind": "bibliography",
+    "reason": "Exact standing cable hip abduction technique source or artwork binding."
   }
 ]

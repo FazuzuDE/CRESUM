@@ -101,6 +101,7 @@ export default {
   "catalog.exercise.bodyweight-standing-calf-raise": "Bodyweight Standing Calf Raise",
   "catalog.exercise.dumbbell-standing-calf-raise": "Standing Dumbbell Calf Raise",
   "catalog.exercise.seated-calf-raise": "Seated Calf Raise",
+  "catalog.exercise.standing-cable-hip-abduction": "Standing Cable Hip Abduction",
   "catalog.exercise.machine-hip-abduction": "Seated Hip Abduction (Machine)",
   "catalog.exercise.machine-hip-adduction": "Machine Hip Adduction",
   "catalog.exercise.kettlebell-swing": "Kettlebell Swing",

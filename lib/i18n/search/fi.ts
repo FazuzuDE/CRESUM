@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-cable-hip-abduction': [
+      'seisten lonkan loitonnus taljassa',
+      'jalan sivunosto alataljassa',
+      'lonkan loitonnukset alataljassa',
+    ],
     'plate-loaded-shrug-machine': [
       'hartiankohotus laitteessa',
       'olankohautus laitteessa',

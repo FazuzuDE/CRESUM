@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-cable-hip-abduction': [
+      'stående höftabduktion i kabeldrag',
+      'sidolyft med ben i kabel',
+      'höftabduktion i kabelmaskin',
+    ],
     'plate-loaded-shrug-machine': [
       'axelryck i maskin',
       'shrugs i maskin',

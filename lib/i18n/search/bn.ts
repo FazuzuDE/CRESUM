@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'standing-cable-hip-abduction': [
+      'দাঁড়িয়ে কেবল হিপ অ্যাবডাকশন',
+      'নিচু পুলিতে পা পাশে তোলা',
+      'কেবল দিয়ে পা পাশে নেওয়া',
+    ],
     'plate-loaded-shrug-machine': [
       'মেশিন শ্রাগ',
       'মেশিন শোল্ডার শ্রাগ',

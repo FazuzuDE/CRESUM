@@ -249,4 +249,6 @@ export default {
     'Sollevamento dei talloni alla pressa',
   'catalog.exercise.plate-loaded-shrug-machine':
     'Scrollate in piedi alla macchina a dischi',
+  'catalog.exercise.standing-cable-hip-abduction':
+    'Abduzione dell’anca in piedi al cavo basso',
 } as const;

@@ -1374,4 +1374,13 @@ export default {
     'सिर सीध में, कलाइयाँ सीधी और धड़ स्थिर रखें।',
   'guide.plate-loaded-shrug-machine.mistakes.0':
     'कंधे घुमाना: सीधा ऊपर-नीचे चलें। कोहनी से कर्ल करना: बाँहें लंबी रखें।',
+  'guide.standing-cable-hip-abduction.scope': 'लो पुली पर खड़े होकर कूल्हे का एब्डक्शन',
+  'guide.standing-cable-hip-abduction.setup.0':
+    'पुली की ओर करवट करके खड़े हों। दूर वाले टखने में पट्टा बाँधें और केबल को सहारे वाले पैर के सामने से ले जाएँ।',
+  'guide.standing-cable-hip-abduction.movement.0':
+    'पट्टे वाले पैर को बगल में पुली से दूर ले जाएँ और धीरे वापस लाएँ।',
+  'guide.standing-cable-hip-abduction.checks.0':
+    'श्रोणि समतल और धड़ स्थिर रखें। हर तरफ अलग गिनें।',
+  'guide.standing-cable-hip-abduction.mistakes.0':
+    'धड़ न झुलाएँ और केबल को झटका न दें।',
 } as const;

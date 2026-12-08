@@ -1527,4 +1527,14 @@ export default {
     'Držte hlavu v ose páteře, zápěstí rovně a trup v klidu.',
   'guide.plate-loaded-shrug-machine.mistakes.0':
     'Kroužení rameny: pohybujte jimi svisle. Ohýbání loktů: držte paže natažené.',
+  'guide.standing-cable-hip-abduction.scope':
+    'Unožování ve stoje na spodní kladce',
+  'guide.standing-cable-hip-abduction.setup.0':
+    'Postavte se bokem ke kladce. Upevněte manžetu na vzdálenější kotník a veďte lanko před opěrnou nohou.',
+  'guide.standing-cable-hip-abduction.movement.0':
+    'Unožte směrem od kladky. Pomalu se vraťte.',
+  'guide.standing-cable-hip-abduction.checks.0':
+    'Držte pánev vodorovně a trup klidný. Počítejte každou stranu zvlášť.',
+  'guide.standing-cable-hip-abduction.mistakes.0':
+    'Nehoupejte trupem a netrhejte lankem.',
 } as const;

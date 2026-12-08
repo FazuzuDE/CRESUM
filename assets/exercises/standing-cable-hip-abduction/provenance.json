@@ -1,0 +1,41 @@
+{
+  "exerciseId": "standing-cable-hip-abduction",
+  "revision": 1,
+  "approvalDate": "2026-12-08",
+  "sourceStatus": "Owner-approved CRESUM frames. Standing side-on to the low pulley with cuff on the far ankle; supporting foot stays fixed as the working leg moves away from the pulley. Approved 887x887 artwork.",
+  "techniqueReference": "https://bmjopen.bmj.com/content/bmjopen/suppl/2021/10/22/bmjopen-2021-051392.DC1/bmjopen-2021-051392supp004_data_supplement.pdf#page=10",
+  "export": {
+    "width": 887,
+    "height": 887,
+    "format": "webp",
+    "quality": 92,
+    "effort": 6,
+    "resized": false
+  },
+  "frames": [
+    {
+      "original": "male-start.png",
+      "originalSha256": "8383c853db18fea636e96e983dd92a36368668d4d9e8e691d98408d51aa06a0a",
+      "asset": "assets/exercises/standing-cable-hip-abduction/start.webp",
+      "assetSha256": "ec689b899dbf306f9c1f40af9f8f7fbe2c1a2b13b608d5cd06c549711b45ef24"
+    },
+    {
+      "original": "male-finish.png",
+      "originalSha256": "21c00efda7ff6355b7c53a2fe87a228c97bfbf6de9beb0173d31b2221173685d",
+      "asset": "assets/exercises/standing-cable-hip-abduction/finish.webp",
+      "assetSha256": "749480f565592e6c08b262bfb7dafda1e4bca8a6db7c06637f75eb3b992cef02"
+    },
+    {
+      "original": "female-start.png",
+      "originalSha256": "329b3ced94af9f00eee1afc1879c9774d39f941795934ef9fcc91908908517ed",
+      "asset": "assets/exercises/standing-cable-hip-abduction/female/start.webp",
+      "assetSha256": "c5364e929fa6f7050145dfc47d5e7e6ccadc8e6de6c92bf679b3a32e8abf67b5"
+    },
+    {
+      "original": "female-finish.png",
+      "originalSha256": "69ecbf80e0f2d1041878e8ef5d01b6a10bfe62d18e755dd06ccabb21ed8517cb",
+      "asset": "assets/exercises/standing-cable-hip-abduction/female/finish.webp",
+      "assetSha256": "ceb201b2545954e4af19ae22e0e97cf9cb4d7b24a6272ada22c8712f3418073b"
+    }
+  ]
+}

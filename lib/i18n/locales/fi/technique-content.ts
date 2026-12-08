@@ -1583,4 +1583,14 @@ export default {
     'Pidä pää linjassa, ranteet suorina ja vartalo vakaana.',
   'guide.plate-loaded-shrug-machine.mistakes.0':
     'Jos pyörität hartioita, liikuta niitä suoraan ylös ja alas. Jos kyynärpäät koukistuvat, pidä kädet suorina.',
+  'guide.standing-cable-hip-abduction.scope':
+    'Lonkan loitonnus seisten alataljassa',
+  'guide.standing-cable-hip-abduction.setup.0':
+    'Seiso kylki alataljaan päin. Kiinnitä remmi kauempaan nilkkaan ja vie vaijeri tukijalan editse.',
+  'guide.standing-cable-hip-abduction.movement.0':
+    'Vie jalka sivulle poispäin taljasta. Palauta hitaasti.',
+  'guide.standing-cable-hip-abduction.checks.0':
+    'Pidä lantio vaakatasossa ja vartalo paikallaan. Laske toistot puolittain.',
+  'guide.standing-cable-hip-abduction.mistakes.0':
+    'Älä heilauta vartaloa tai nykäise vaijeria.',
 } as const;

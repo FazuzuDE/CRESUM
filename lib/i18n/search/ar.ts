@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Arabic gym alternatives are discovery metadata, never persistence identities.
 export default {
   exercise: {
+    'standing-cable-hip-abduction': [
+      'إبعاد الورك بالكابل واقفًا',
+      'رفع الساق جانبًا بالكابل السفلي',
+      'تبعيد الورك على جهاز الكابل',
+    ],
     'plate-loaded-shrug-machine': [
       'شرغ على الجهاز',
       'رفع الكتفين على الجهاز',

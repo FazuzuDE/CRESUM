@@ -198,4 +198,5 @@ export default {
   'catalog.program.gym-general_fitness-experienced': '综合健身',
   'catalog.exercise.leg-press-calf-raise': '腿举机提踵',
   'catalog.exercise.plate-loaded-shrug-machine': '挂片式器械站姿耸肩',
+  'catalog.exercise.standing-cable-hip-abduction': '站姿低位绳索髋外展',
 } as const;

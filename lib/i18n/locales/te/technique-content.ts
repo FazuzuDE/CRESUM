@@ -1388,4 +1388,13 @@ export default {
     'తల సరైన రేఖలో, మణికట్టులు నిటారుగా, మొండెం స్థిరంగా ఉంచండి.',
   'guide.plate-loaded-shrug-machine.mistakes.0':
     'భుజాలను గుండ్రంగా తిప్పకుండా నేరుగా పైకింద కదపండి. మోచేతులు వంగితే చేతులను చాపి ఉంచండి.',
+  'guide.standing-cable-hip-abduction.scope': 'లో పుల్లీ వద్ద నిలబడి హిప్ అబ్డక్షన్',
+  'guide.standing-cable-hip-abduction.setup.0':
+    'పక్కగా నిలబడి దూరపు చీలమండకు పట్టీ బిగించండి. ఆధారపు కాలి ముందు నుంచి కేబుల్ వెళ్లాలి.',
+  'guide.standing-cable-hip-abduction.movement.0':
+    'పట్టీ ఉన్న కాలును పక్కకు, పుల్లీకి దూరంగా కదిపి నెమ్మదిగా వెనక్కి తీసుకురండి.',
+  'guide.standing-cable-hip-abduction.checks.0':
+    'తుంటిని సమంగా, మొండెంను స్థిరంగా ఉంచండి. ప్రతి వైపు విడిగా లెక్కించండి.',
+  'guide.standing-cable-hip-abduction.mistakes.0':
+    'మొండెంను ఊపవద్దు, కేబుల్‌ను ఒక్కసారిగా లాగవద్దు.',
 } as const;

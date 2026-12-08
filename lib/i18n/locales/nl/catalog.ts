@@ -251,4 +251,6 @@ export default {
   'catalog.exercise.leg-press-calf-raise': 'Kuitheffen op de legpress',
   'catalog.exercise.plate-loaded-shrug-machine':
     'Schouderophalen staand aan de halterschijfmachine',
+  'catalog.exercise.standing-cable-hip-abduction':
+    'Staande heupabductie aan de lage kabel',
 } as const;

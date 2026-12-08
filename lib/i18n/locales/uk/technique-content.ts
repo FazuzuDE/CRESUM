@@ -1605,4 +1605,14 @@ export default {
     'Тримайте голову на одній лінії з корпусом, зап’ястки прямо, а корпус стабільно.',
   'guide.plate-loaded-shrug-machine.mistakes.0':
     'Обертаєте плечима. Рухайте ними вертикально. Згинаєте руки в ліктях. Тримайте руки випрямленими.',
+  'guide.standing-cable-hip-abduction.scope':
+    'Відведення стегна стоячи на нижньому блоці',
+  'guide.standing-cable-hip-abduction.setup.0':
+    'Станьте боком. Закріпіть манжету на дальшій від блока щиколотці й проведіть трос перед опорною ногою.',
+  'guide.standing-cable-hip-abduction.movement.0':
+    'Відведіть ногу вбік від блока та повільно поверніть назад.',
+  'guide.standing-cable-hip-abduction.checks.0':
+    'Тримайте таз рівно, тулуб нерухомо. Рахуйте окремо для кожної ноги.',
+  'guide.standing-cable-hip-abduction.mistakes.0':
+    'Не розгойдуйте тулуб і не смикайте трос.',
 } as const;

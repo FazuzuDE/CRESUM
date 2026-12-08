@@ -1624,4 +1624,14 @@ export default {
     'Houd het hoofd recht, de polsen recht en de romp stabiel.',
   'guide.plate-loaded-shrug-machine.mistakes.0':
     'Met je schouders draaien: beweeg ze recht omhoog en omlaag. Je ellebogen buigen: houd je armen gestrekt.',
+  'guide.standing-cable-hip-abduction.scope':
+    'Staande heupabductie aan de lage kabel',
+  'guide.standing-cable-hip-abduction.setup.0':
+    'Ga zijwaarts staan. Bevestig de enkelband aan de verste enkel en laat de kabel vóór het standbeen langs lopen.',
+  'guide.standing-cable-hip-abduction.movement.0':
+    'Beweeg het been zijwaarts van de katrol af en breng het langzaam terug.',
+  'guide.standing-cable-hip-abduction.checks.0':
+    'Houd het bekken horizontaal en de romp stil. Tel per kant.',
+  'guide.standing-cable-hip-abduction.mistakes.0':
+    'Zwaai niet met je romp en ruk niet aan de kabel.',
 } as const;

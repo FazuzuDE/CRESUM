@@ -250,4 +250,6 @@ export default {
     'Подъём на носки в тренажёре для жима ногами',
   'catalog.exercise.plate-loaded-shrug-machine':
     'Шраги стоя в рычажном тренажёре',
+  'catalog.exercise.standing-cable-hip-abduction':
+    'Отведение бедра стоя на нижнем блоке',
 } as const;

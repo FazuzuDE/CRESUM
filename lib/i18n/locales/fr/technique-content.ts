@@ -1,5 +1,18 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'standing-cable-hip-abduction': {
+    scope: 'Abduction de hanche debout à la poulie basse',
+    setup: [
+      'Place-toi de profil. Fixe la sangle à la cheville la plus éloignée et passe le câble devant la jambe d’appui.',
+    ],
+    movement: [
+      'Écarte la jambe sur le côté, loin de la poulie. Reviens lentement.',
+    ],
+    checks: [
+      'Garde le bassin horizontal et le buste immobile. Compte chaque côté séparément.',
+    ],
+    mistakes: ['Ne balance pas le buste et ne tire pas par à-coups.'],
+  },
   'plate-loaded-shrug-machine': {
     scope: 'Haussement d’épaules debout à la machine à disques',
     setup: [

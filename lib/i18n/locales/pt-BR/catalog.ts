@@ -250,4 +250,6 @@ export default {
     'Elevação de panturrilhas no leg press',
   'catalog.exercise.plate-loaded-shrug-machine':
     'Encolhimento de ombros em pé na máquina de anilhas',
+  'catalog.exercise.standing-cable-hip-abduction':
+    'Abdução de quadril em pé na polia baixa',
 } as const;

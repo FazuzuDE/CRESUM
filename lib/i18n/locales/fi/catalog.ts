@@ -237,4 +237,6 @@ export default {
   'catalog.exercise.leg-press-calf-raise': 'Pohjenousu jalkaprässissä',
   'catalog.exercise.plate-loaded-shrug-machine':
     'Seisten tehtävä hartiankohotus levypainolaitteessa',
+  'catalog.exercise.standing-cable-hip-abduction':
+    'Lonkan loitonnus seisten alataljassa',
 } as const;

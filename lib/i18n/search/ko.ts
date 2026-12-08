@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'standing-cable-hip-abduction': [
+      '스탠딩 케이블 힙 어브덕션',
+      '케이블 고관절 외전',
+      '로우 케이블 다리 옆으로 들기',
+    ],
     'plate-loaded-shrug-machine': [
       '머신 슈러그',
       '머신 쉬러그',

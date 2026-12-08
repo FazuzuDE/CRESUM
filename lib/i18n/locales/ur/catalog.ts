@@ -225,4 +225,6 @@ export default {
   'catalog.exercise.leg-press-calf-raise': 'لیگ پریس پر ایڑیاں اٹھانا',
   'catalog.exercise.plate-loaded-shrug-machine':
     'پلیٹ لوڈڈ مشین پر کھڑے ہو کر شَرگ',
+  'catalog.exercise.standing-cable-hip-abduction':
+    'لو پلّی پر کھڑے ہو کر ہپ ابڈکشن',
 } as const;

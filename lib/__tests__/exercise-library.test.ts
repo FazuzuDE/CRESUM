@@ -32,6 +32,7 @@ describe('canonical exercise metadata', () => {
               'kettlebell-goblet-squat',
               'captains-chair-knee-raise',
               'machine-hip-abduction',
+              'standing-cable-hip-abduction',
               'machine-hack-squat',
               'cable-rope-face-pull',
               'cable-rope-pull-through',

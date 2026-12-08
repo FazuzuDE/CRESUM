@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never persisted as exercise identities.
 export default {
   exercise: {
+    'standing-cable-hip-abduction': [
+      'abduksi pinggul berdiri dengan kabel',
+      'angkat kaki ke samping dengan kabel rendah',
+      'abduksi kaki di katrol bawah',
+    ],
     'plate-loaded-shrug-machine': [
       'shrug di mesin',
       'angkat bahu di mesin',

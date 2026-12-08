@@ -1393,4 +1393,14 @@ export default {
     'حاذِ الرأس وأبقِ الرسغين مستقيمين والجذع ثابتًا.',
   'guide.plate-loaded-shrug-machine.mistakes.0':
     'تدوير الكتفين: تحرّك عموديًا. ثني المرفقين: أبقِ الذراعين طويلتين.',
+  'guide.standing-cable-hip-abduction.scope':
+    'إبعاد الورك واقفًا بكابل البكرة السفلية',
+  'guide.standing-cable-hip-abduction.setup.0':
+    'قف بجانب البكرة السفلية. ثبّت رباط الكاحل على الكاحل الأبعد ومرّر الكابل أمام الساق الداعمة.',
+  'guide.standing-cable-hip-abduction.movement.0':
+    'حرّك الساق جانبًا بعيدًا عن البكرة ثم أعدها ببطء.',
+  'guide.standing-cable-hip-abduction.checks.0':
+    'أبقِ الحوض مستويًا والجذع ثابتًا. احسب لكل جانب على حدة.',
+  'guide.standing-cable-hip-abduction.mistakes.0':
+    'لا تؤرجح الجذع أو تشدّ الكابل بعنف.',
 } as const;

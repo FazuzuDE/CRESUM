@@ -231,4 +231,6 @@ export default {
   'catalog.exercise.leg-press-calf-raise': 'Hælløft i benpres',
   'catalog.exercise.plate-loaded-shrug-machine':
     'Stående skulderløft i skivebelastet maskine',
+  'catalog.exercise.standing-cable-hip-abduction':
+    'Stående hofteabduktion i lavt kabeltræk',
 } as const;

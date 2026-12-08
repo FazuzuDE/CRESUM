@@ -1565,4 +1565,14 @@ export default {
     'Jaga kepala sejajar, pergelangan lurus, dan batang tubuh stabil.',
   'guide.plate-loaded-shrug-machine.mistakes.0':
     'Memutar bahu: gerakkan vertikal. Menekuk siku: jaga lengan memanjang.',
+  'guide.standing-cable-hip-abduction.scope':
+    'Abduksi pinggul berdiri dengan kabel rendah',
+  'guide.standing-cable-hip-abduction.setup.0':
+    'Berdiri menyamping. Pasang manset pada pergelangan kaki yang lebih jauh dan lewatkan kabel di depan kaki tumpu.',
+  'guide.standing-cable-hip-abduction.movement.0':
+    'Gerakkan kaki ke samping menjauhi katrol. Kembalikan perlahan.',
+  'guide.standing-cable-hip-abduction.checks.0':
+    'Jaga panggul rata dan badan diam. Hitung repetisi tiap sisi.',
+  'guide.standing-cable-hip-abduction.mistakes.0':
+    'Jangan mengayun atau menyentak kabel.',
 } as const;

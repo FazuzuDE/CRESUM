@@ -227,4 +227,6 @@ export default {
   'catalog.exercise.leg-press-calf-raise': 'Nhón gót trên máy đạp chân',
   'catalog.exercise.plate-loaded-shrug-machine':
     'Nhún vai đứng trên máy lắp đĩa tạ',
+  'catalog.exercise.standing-cable-hip-abduction':
+    'Dạng hông đứng với cáp ròng rọc thấp',
 } as const;

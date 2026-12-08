@@ -232,4 +232,6 @@ export default {
   'catalog.exercise.leg-press-calf-raise': 'Bacak presinde baldır kaldırışı',
   'catalog.exercise.plate-loaded-shrug-machine':
     'Plaka yüklemeli makinede ayakta omuz silkme',
+  'catalog.exercise.standing-cable-hip-abduction':
+    'Alt makarada ayakta kalça abdüksiyonu',
 } as const;

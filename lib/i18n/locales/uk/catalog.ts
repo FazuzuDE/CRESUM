@@ -249,4 +249,6 @@ export default {
     'Підйом на носки в тренажері для жиму ногами',
   'catalog.exercise.plate-loaded-shrug-machine':
     'Шраги стоя в тренажері з дисками',
+  'catalog.exercise.standing-cable-hip-abduction':
+    'Відведення стегна стоячи на нижньому блоці',
 } as const;

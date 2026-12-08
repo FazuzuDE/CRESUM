@@ -1575,4 +1575,14 @@ export default {
     'Tenere la testa allineata, i polsi dritti e il tronco stabile.',
   'guide.plate-loaded-shrug-machine.mistakes.0':
     'Cerchi di spalla: muoversi verticalmente. Gomito curling: tenere le braccia lunghe.',
+  'guide.standing-cable-hip-abduction.scope':
+    'Abduzione dell’anca in piedi al cavo basso',
+  'guide.standing-cable-hip-abduction.setup.0':
+    'Mettiti di fianco al cavo basso. Fissa la cavigliera alla caviglia più lontana e passa il cavo davanti alla gamba d’appoggio.',
+  'guide.standing-cable-hip-abduction.movement.0':
+    'Allontana lateralmente la gamba dalla puleggia. Torna sotto controllo.',
+  'guide.standing-cable-hip-abduction.checks.0':
+    'Mantieni il bacino in piano e il busto fermo. Conta le ripetizioni per lato.',
+  'guide.standing-cable-hip-abduction.mistakes.0':
+    'Non oscillare con il busto e non strattonare il cavo.',
 } as const;

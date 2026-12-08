@@ -1544,4 +1544,14 @@ export default {
     'Mantenha a cabeça alinhada, os pulsos retos e o tronco firmes.',
   'guide.plate-loaded-shrug-machine.mistakes.0':
     'Círculos de ombro: mover-se verticalmente. Ondulação do cotovelo: mantenha os braços longos.',
+  'guide.standing-cable-hip-abduction.scope':
+    'Abdução de quadril em pé na polia baixa',
+  'guide.standing-cable-hip-abduction.setup.0':
+    'Fique de lado. Prenda a tornozeleira no tornozelo mais distante e passe o cabo à frente da perna de apoio.',
+  'guide.standing-cable-hip-abduction.movement.0':
+    'Afaste a perna lateralmente, para longe da polia. Volte devagar.',
+  'guide.standing-cable-hip-abduction.checks.0':
+    'Mantenha a pelve nivelada e o tronco parado. Conte cada lado separadamente.',
+  'guide.standing-cable-hip-abduction.mistakes.0':
+    'Não balance o tronco nem dê trancos no cabo.',
 } as const;

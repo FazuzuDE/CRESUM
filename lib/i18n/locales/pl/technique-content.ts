@@ -1567,4 +1567,14 @@ export default {
     'Głowa w linii, nadgarstki proste i tułów stały.',
   'guide.plate-loaded-shrug-machine.mistakes.0':
     'Kręgi barkowe: przesuwać się pionowo. Łokieć lokówka: trzymać ramiona długie.',
+  'guide.standing-cable-hip-abduction.scope':
+    'Odwodzenie nogi w bok na dolnym wyciągu',
+  'guide.standing-cable-hip-abduction.setup.0':
+    'Stań bokiem. Zapnij opaskę na dalszej kostce i poprowadź linkę przed nogą podporową.',
+  'guide.standing-cable-hip-abduction.movement.0':
+    'Odwiedź nogę w bok, z dala od wyciągu. Wróć powoli.',
+  'guide.standing-cable-hip-abduction.checks.0':
+    'Trzymaj miednicę poziomo i tułów nieruchomo. Licz dla każdej strony osobno.',
+  'guide.standing-cable-hip-abduction.mistakes.0':
+    'Nie kołysz tułowiem i nie szarp linki.',
 } as const;

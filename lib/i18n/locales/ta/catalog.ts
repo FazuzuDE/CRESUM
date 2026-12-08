@@ -225,4 +225,6 @@ export default {
     'லெக் பிரஸ் இயந்திரத்தில் குதிகால் உயர்த்துதல்',
   'catalog.exercise.plate-loaded-shrug-machine':
     'எடைத் தட்டு இயந்திரத்தில் நின்று தோள்களை உயர்த்துதல்',
+  'catalog.exercise.standing-cable-hip-abduction':
+    'தாழ் புல்லியில் நின்றபடி இடுப்புப் பக்கவிரிப்பு',
 } as const;

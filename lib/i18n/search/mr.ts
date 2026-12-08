@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search alternatives only; identities and historical user text never change.
   exercise: {
+    'standing-cable-hip-abduction': [
+      'उभे राहून केबल हिप अब्डक्शन',
+      'लो पुलीवर पाय बाजूला उचलणे',
+      'केबलने पाय बाजूला नेणे',
+    ],
     'plate-loaded-shrug-machine': [
       'मशीन श्रग',
       'मशीनवर खांदे उचलणे',

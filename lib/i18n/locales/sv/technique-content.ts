@@ -1569,4 +1569,14 @@ export default {
     'Håll huvudet i linje med kroppen, handlederna raka och bålen stabil.',
   'guide.plate-loaded-shrug-machine.mistakes.0':
     'Du rullar axlarna: för dem rakt upp och ner. Armbågarna böjs: håll armarna raka.',
+  'guide.standing-cable-hip-abduction.scope':
+    'Stående höftabduktion i låg kabel',
+  'guide.standing-cable-hip-abduction.setup.0':
+    'Stå med sidan mot trissan. Fäst manschetten på vristen längst bort och låt kabeln gå framför stödbenet.',
+  'guide.standing-cable-hip-abduction.movement.0':
+    'För benet åt sidan, bort från trissan. Gå långsamt tillbaka.',
+  'guide.standing-cable-hip-abduction.checks.0':
+    'Håll bäckenet vågrätt och bålen stilla. Räkna per sida.',
+  'guide.standing-cable-hip-abduction.mistakes.0':
+    'Gunga inte med bålen och ryck inte i kabeln.',
 } as const;

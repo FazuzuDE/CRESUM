@@ -1502,4 +1502,14 @@ export default {
     'Başını hizada tut, bilekleri düz ve gövdeyi sabit tut.',
   'guide.plate-loaded-shrug-machine.mistakes.0':
     'Omuz çevreleri: Dikey olarak hareket edin. Dirsek kıvırma: Kolları uzun tutun.',
+  'guide.standing-cable-hip-abduction.scope':
+    'Alt makarada ayakta kalça abdüksiyonu',
+  'guide.standing-cable-hip-abduction.setup.0':
+    'Makaraya yan dönün. Kayışı uzak ayak bileğine takın ve kabloyu destek bacağının önünden geçirin.',
+  'guide.standing-cable-hip-abduction.movement.0':
+    'Bacağı yana, makaradan uzağa açıp yavaşça geri getirin.',
+  'guide.standing-cable-hip-abduction.checks.0':
+    'Pelvisi düz, gövdeyi sabit tutun. Her tarafı ayrı sayın.',
+  'guide.standing-cable-hip-abduction.mistakes.0':
+    'Gövdeyi sallamayın ve kabloyu aniden çekmeyin.',
 } as const;

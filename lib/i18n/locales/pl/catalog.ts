@@ -259,4 +259,6 @@ export default {
   'catalog.exercise.leg-press-calf-raise': 'Wspięcia na palce na suwnicy',
   'catalog.exercise.plate-loaded-shrug-machine':
     'Szrugsy stojąc na maszynie na talerze',
+  'catalog.exercise.standing-cable-hip-abduction':
+    'Odwodzenie nogi w bok na dolnym wyciągu',
 } as const;

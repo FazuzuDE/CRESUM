@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-cable-hip-abduction': [
+      'کھڑے ہو کر کیبل ہپ ابڈکشن',
+      'لو پلّی پر ٹانگ پہلو کی طرف اٹھانا',
+      'کیبل سے ٹانگ پہلو میں لے جانا',
+    ],
     'plate-loaded-shrug-machine': [
       'مشین شرگ',
       'مشین شولڈر شرگ',

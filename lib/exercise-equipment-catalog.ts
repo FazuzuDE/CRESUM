@@ -52,6 +52,7 @@ const illustratedAttachments: ReadonlyMap<string, string> = new Map([
   ['cable-chest-fly', 'single-handle'],
   ['standing-cable-anti-rotation-press', 'single-handle'],
   ['cable-crunch', 'rope'],
+  ['standing-cable-hip-abduction', 'ankle-strap'],
   ['cable-glute-kickback', 'ankle-strap'],
 ]);
 

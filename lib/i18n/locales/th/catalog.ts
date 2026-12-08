@@ -209,4 +209,5 @@ export default {
   'catalog.program.gym-general_fitness-experienced': 'เพิ่มความฟิต',
   'catalog.exercise.leg-press-calf-raise': 'เขย่งปลายเท้าบนเครื่องเลกเพรส',
   'catalog.exercise.plate-loaded-shrug-machine': 'ยักไหล่ยืนด้วยเครื่องแบบใส่แผ่นน้ำหนัก',
+  'catalog.exercise.standing-cable-hip-abduction': 'ยืนกางขาด้านข้างด้วยเคเบิลรอกต่ำ',
 } as const;

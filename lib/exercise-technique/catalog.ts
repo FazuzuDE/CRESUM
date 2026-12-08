@@ -1929,6 +1929,21 @@ export const techniqueCatalog = {
     adaptation:
       'Machine adaptation of seated-calf technique; machine release/safeties follow its placard.',
   },
+  'standing-cable-hip-abduction': {
+    revision: 1,
+    scope: 'Standing Cable Hip Abduction',
+    setup: [
+      'Stand side-on to a low pulley. Attach the cuff to the farther ankle and pass the cable in front of the supporting leg.',
+    ],
+    movement: [
+      'Move the cuffed leg out to the side, away from the pulley. Return slowly and under control.',
+    ],
+    checks: [
+      'Keep the pelvis level and torso still. Count reps separately for each side.',
+    ],
+    mistakes: ['Do not tilt the pelvis, swing your torso or jerk the cable.'],
+    sources: ['bmjopen-standing-cable-hip-abduction'],
+  },
   'machine-hip-abduction': {
     revision: 1,
     sources: ['lf-axiom-hip-abduction', 'seated-abduction-emg'],

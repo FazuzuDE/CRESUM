@@ -216,4 +216,6 @@ export default {
   'catalog.program.gym-general_fitness-experienced': 'सर्वांगीण तंदुरुस्ती',
   'catalog.exercise.leg-press-calf-raise': 'लेग प्रेसवर टाचा उचलणे',
   'catalog.exercise.plate-loaded-shrug-machine': 'प्लेट-लोडेड मशीनवर उभे राहून श्रग',
+  'catalog.exercise.standing-cable-hip-abduction':
+    'लो पुलीवर उभे राहून हिप अब्डक्शन',
 } as const;

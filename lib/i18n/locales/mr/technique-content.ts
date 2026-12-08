@@ -1379,4 +1379,13 @@ export default {
     'डोके सरळ, मनगटे सरळ आणि धड स्थिर ठेवा.',
   'guide.plate-loaded-shrug-machine.mistakes.0':
     'खांद्यांची वर्तुळे: उभ्या दिशेने हलवा. कोपरांत कर्ल करणे: हात सरळ ठेवा.',
+  'guide.standing-cable-hip-abduction.scope': 'लो पुलीवर उभे राहून हिप अब्डक्शन',
+  'guide.standing-cable-hip-abduction.setup.0':
+    'पुलीकडे बाजू करून उभे राहा. दूरच्या घोट्याला पट्टा लावा आणि केबल आधाराच्या पायासमोरून न्या.',
+  'guide.standing-cable-hip-abduction.movement.0':
+    'पाय बाजूला, पुलीपासून दूर न्या. हळू परत आणा.',
+  'guide.standing-cable-hip-abduction.checks.0':
+    'श्रोणी समपातळीत आणि धड स्थिर ठेवा. प्रत्येक बाजू वेगळी मोजा.',
+  'guide.standing-cable-hip-abduction.mistakes.0':
+    'धड हलवू नका आणि केबलला झटका देऊ नका.',
 } as const;

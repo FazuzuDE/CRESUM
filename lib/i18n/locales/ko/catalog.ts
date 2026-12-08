@@ -218,4 +218,6 @@ export default {
   'catalog.exercise.leg-press-calf-raise': '레그 프레스 카프 레이즈',
   'catalog.exercise.plate-loaded-shrug-machine':
     '플레이트 로드 머신 스탠딩 슈러그',
+  'catalog.exercise.standing-cable-hip-abduction':
+    '선 자세 로우 케이블 힙 어브덕션',
 } as const;

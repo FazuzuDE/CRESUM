@@ -1584,4 +1584,14 @@ export default {
     'Hold hodet på linje med kroppen, håndleddene rette og overkroppen stødig.',
   'guide.plate-loaded-shrug-machine.mistakes.0':
     'Hvis skuldrene går i sirkel, før dem rett opp og ned. Hvis albuene bøyes, hold armene strake.',
+  'guide.standing-cable-hip-abduction.scope':
+    'Stående hofteabduksjon i kabelapparat',
+  'guide.standing-cable-hip-abduction.setup.0':
+    'Stå med siden mot trinsen. Fest stroppen på ankelen lengst unna og før kabelen foran støttebeinet.',
+  'guide.standing-cable-hip-abduction.movement.0':
+    'Før beinet ut til siden, bort fra trinsen. Før det rolig tilbake.',
+  'guide.standing-cable-hip-abduction.checks.0':
+    'Hold bekkenet vannrett og overkroppen i ro. Tell for hver side.',
+  'guide.standing-cable-hip-abduction.mistakes.0':
+    'Ikke vri kroppen eller rykk i kabelen.',
 } as const;

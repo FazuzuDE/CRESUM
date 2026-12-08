@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-cable-hip-abduction': [
+      'abduzioni dell’anca ai cavi',
+      'slanci laterali della gamba al cavo basso',
+      'abduttori in piedi al cavo',
+    ],
     'plate-loaded-shrug-machine': [
       'shrug alla macchina',
       'scrollate alla macchina',
