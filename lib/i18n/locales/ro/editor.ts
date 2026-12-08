@@ -1,0 +1,60 @@
+export default {
+  'quick.title': 'Introducere rapidă din text',
+  'quick.hint':
+    'Introdu greutatea, unitatea și repetările. Exemplu: {{example}}',
+  'quick.error':
+    'Verifică exercițiul, greutatea, unitatea și repetările. Folosește doar seriile rămase.',
+  'editor.restSeconds': 'Pauza din acest plan (secunde)',
+  'error.editorEmpty': 'Alege cel puțin un exercițiu.',
+  'error.editorUnavailable':
+    'Elimină sau înlocuiește exercițiile indisponibile înainte de a salva.',
+  'error.editorMissing': 'Șablonul nu mai este disponibil.',
+  'editor.discardTitle': 'Renunți la modificările antrenamentului?',
+  'editor.discardMessage':
+    'Modificările nesalvate ale antrenamentului se vor pierde.',
+  'editor.discard': 'Renunță la modificări',
+  'editor.keep': 'Continuă editarea',
+  'editor.create': 'Creează un antrenament',
+  'editor.edit': 'Editează antrenamentul',
+  'editor.name': 'Numele antrenamentului',
+  'editor.next': 'Înainte',
+  'editor.unavailable': 'Exercițiu indisponibil',
+  'editor.unavailableNamed': 'Exercițiu indisponibil: {{id}}',
+  'editor.sets': 'Serii planificate',
+  'editor.weight': 'Greutate inițială ({{weightUnit}}) · opțional',
+  'editor.weightLabel': 'Greutate inițială în kilograme',
+  'editor.unset': 'Nesetat',
+  'editor.help':
+    'Poți modifica valorile planificate în timpul antrenamentului.',
+  'editor.updateExercise': 'Actualizează exercițiul',
+  'editor.addExercise': 'Adaugă un exercițiu',
+  'editor.exercises': {
+    one: '{{count, number}} exercițiu',
+    few: '{{count, number}} exerciții',
+    other: '{{count, number}} de exerciții',
+  },
+  'editor.planned': '{{sets}} · {{weight}}',
+  'editor.setCount': {
+    one: '{{count, number}} serie',
+    few: '{{count, number}} serii',
+    other: '{{count, number}} de serii',
+  },
+  'editor.weightValue': '{{weight}} {{weightUnit}}',
+  'editor.weightUnset': 'greutate nesetată',
+  'editor.editNamed': 'Editează {{name}}',
+  'editor.up': 'Mută {{name}} mai sus',
+  'editor.down': 'Mută {{name}} mai jos',
+  'editor.remove': 'Elimină {{name}}',
+  'editor.saving': 'Se salvează…',
+  'editor.save': 'Salvează antrenamentul',
+  'editor.back': 'Înapoi',
+  'editor.cancel': 'Anulează',
+  'error.editorName': 'Introdu un nume pentru antrenament.',
+  'error.editorDuplicate': 'Acest exercițiu este deja în antrenament.',
+  'error.editorSets': 'Introdu între 1 și 20 de serii planificate.',
+  'error.editorWeight':
+    'Introdu o greutate validă, mai mare sau egală cu zero.',
+  'error.editorReview':
+    'Verifică numele antrenamentului, exercițiile și valorile planificate înainte de a salva.',
+  'error.editorSave': 'Antrenamentul nu a putut fi salvat. Încearcă din nou.',
+} as const;

@@ -1,0 +1,66 @@
+{
+  "calendar.title": {
+    "text": "Calendar",
+    "reason": "Standard Romanian noun, with the same spelling as in English."
+  },
+  "catalog.equipment.kettlebell": {
+    "text": "Kettlebell",
+    "reason": "This borrowed equipment label is used in Romanian gyms; the search layer also supplies Romanian alternatives."
+  },
+  "conflict.setValue": {
+    "text": "{{weight}} kg × {{reps}} · {{status}}",
+    "reason": "Numeric layout and SI unit; status is supplied as a localized value."
+  },
+  "conflict.setValueBoth": {
+    "text": "{{weight}} kg × {{reps}} / {{other}} · {{status}}",
+    "reason": "Numeric layout and SI unit; status is supplied as a localized value."
+  },
+  "feedback.title": {
+    "text": "Feedback",
+    "reason": "This loanword is standard in Romanian UI terminology."
+  },
+  "home.densityRegular": {
+    "text": "Standard",
+    "reason": "Standard Romanian adjective spelled as in English."
+  },
+  "home.tonnes": {
+    "text": "{{value}} t",
+    "reason": "SI unit symbol and numeric placeholder."
+  },
+  "onboarding.cm": {
+    "text": "cm",
+    "reason": "Length unit symbol, not translatable."
+  },
+  "onboarding.kg": {
+    "text": "kg",
+    "reason": "Mass unit symbol, not translatable."
+  },
+  "onboarding.welcomeOk": {
+    "text": "OK",
+    "reason": "Conventional short button text also used in Romanian."
+  },
+  "profile.homeDesignOriginal": {
+    "text": "Original",
+    "reason": "Romanian masculine adjective referring to design, spelled as in English."
+  },
+  "program.universal": {
+    "text": "Universal",
+    "reason": "Romanian masculine adjective agreeing with program."
+  },
+  "progress.kg": {
+    "text": "kg",
+    "reason": "Mass unit symbol, not translatable."
+  },
+  "sharing.linkRef": {
+    "text": "Link {{id}} · {{date}}",
+    "reason": "Link is the ordinary Romanian UI borrowing; ID and date are supplied at runtime."
+  },
+  "sharing.weight": {
+    "text": "{{weight}} kg",
+    "reason": "Numeric placeholder and SI unit symbol."
+  },
+  "technique.start": {
+    "text": "START",
+    "reason": "Standard Romanian button or position label for the start of a movement."
+  }
+}

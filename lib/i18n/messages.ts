@@ -334,6 +334,20 @@ import ptPTOnboarding from './locales/pt-PT/onboarding';
 import ptPTEditor from './locales/pt-PT/editor';
 import ptPTProgramTechnique from './locales/pt-PT/program-technique';
 import ptPTTechniqueContent from './locales/pt-PT/technique-content';
+import roCatalog from './locales/ro/catalog';
+import roCommon from './locales/ro/common';
+import roEditor from './locales/ro/editor';
+import roEquipment from './locales/ro/equipment';
+import roHistory from './locales/ro/history';
+import roHome from './locales/ro/home';
+import roLibrary from './locales/ro/library';
+import roOnboarding from './locales/ro/onboarding';
+import roProfile from './locales/ro/profile';
+import roProgramTechnique from './locales/ro/program-technique';
+import roProgress from './locales/ro/progress';
+import roSharing from './locales/ro/sharing';
+import roTechniqueContent from './locales/ro/technique-content';
+import roWorkout from './locales/ro/workout';
 import ptBREquipment from './locales/pt-BR/equipment';
 import ptBRSharing from './locales/pt-BR/sharing';
 import ptBRProfile from './locales/pt-BR/profile';
@@ -928,11 +942,28 @@ const ko = {
   ...koTechniqueContent,
   ...koWorkout,
 } as const;
+const ro = {
+  ...roCatalog,
+  ...roCommon,
+  ...roEditor,
+  ...roEquipment,
+  ...roHistory,
+  ...roHome,
+  ...roLibrary,
+  ...roOnboarding,
+  ...roProfile,
+  ...roProgramTechnique,
+  ...roProgress,
+  ...roSharing,
+  ...roTechniqueContent,
+  ...roWorkout,
+};
 export type MessageValue =
   string | Readonly<Partial<Record<Intl.LDMLPluralRule, string>>>;
 export type MessageCatalog = Readonly<Record<string, MessageValue>>;
 export const catalogs = {
   en,
+  ro,
   ru,
   de,
   fr,

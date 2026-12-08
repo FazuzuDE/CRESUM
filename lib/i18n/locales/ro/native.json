@@ -1,0 +1,5 @@
+{
+  "ios": {
+    "NSCameraUsageDescription": "Permite aplicației CRESUM să folosească camera pentru a scana codurile QR ale planurilor de antrenament."
+  }
+}

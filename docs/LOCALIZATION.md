@@ -1248,3 +1248,21 @@ Status for physical iPhone and Android in test and signed final builds:
 
 Browser and JavaScript export are recorded separately from signed device
 acceptance. Independent linguistic review is not planned.
+
+## Romanian (Română)
+
+Romanian uses the ro locale in both Romania and Moldova. System mode recognizes
+ro-RO and ro-MD; manual selection uses the same language picker and persisted
+preference as other locales. The Romanian catalog, technique guides and search
+alternatives are offline; exercise IDs remain unchanged. Romanian uses a decimal
+comma and the one, few, and other plural forms. Older public plans retain their
+English metadata when a Romanian translation is not supplied.
+
+For acceptance, test the picker and System mode on iPhone and Android, search
+with and without Romanian diacritics (for example “împins la piept” and
+“impins la piept”), open exact exercise variants, enter 62,5 kg, and verify
+that the draft survives changing the language. Finish and reopen a workout,
+check the history plural forms for 1, 2 and 20, and test QR camera permission
+on iOS. Check narrow layouts with large text. Record web, physical-device and
+independent linguistic acceptance separately; do not mark any of those gates
+as passed on the strength of the automated localization contracts alone.
