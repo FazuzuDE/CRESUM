@@ -245,4 +245,6 @@ export default {
   'catalog.program.gym-general_fitness-beginner': 'Condizionamento generale',
   'catalog.program.gym-general_fitness-some': 'Condizionamento generale',
   'catalog.program.gym-general_fitness-experienced': 'Condizionamento generale',
+  'catalog.exercise.leg-press-calf-raise':
+    'Sollevamento dei talloni alla pressa',
 } as const;

@@ -214,4 +214,5 @@ export default {
   'catalog.program.gym-general_fitness-beginner': 'सर्वांगीण तंदुरुस्ती',
   'catalog.program.gym-general_fitness-some': 'सर्वांगीण तंदुरुस्ती',
   'catalog.program.gym-general_fitness-experienced': 'सर्वांगीण तंदुरुस्ती',
+  'catalog.exercise.leg-press-calf-raise': 'लेग प्रेसवर टाचा उचलणे',
 } as const;

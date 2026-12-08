@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'leg-press-calf-raise': [
+      'leg presste calf raise',
+      'bacak presinde baldır itişi',
+      'leg press baldır',
+    ],
     'single-arm-landmine-press': [
       'tek kol landmine press',
       'ayakta tek taraflı landmine pres',

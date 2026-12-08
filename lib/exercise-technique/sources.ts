@@ -35,6 +35,12 @@ export const techniqueSources = {
     url: 'https://www.homeofthestrong.com/en/products/m-1-selectorized-donkey-calf-raise',
     checkedOn: '2026-12-07',
   },
+  'nasm-leg-press-calf-raise': {
+    publisher: 'NASM',
+    title: 'Leg Press Calf Raise',
+    url: 'https://www.nasm.org/resource-center/exercise-library/leg-press-calf-raise',
+    checkedOn: '2026-12-08',
+  },
   'precor-pendulum-glute-kickback': {
     publisher: 'Precor',
     title: 'Glutebuilder Pendulum Kickback',

@@ -1393,4 +1393,13 @@ export default {
     'কনুই সরে যাওয়া: ওজন কমান।',
   'guide.lying-barbell-triceps-extension.mistakes.2':
     'কবজি বাঁকানো: বাহুর নিচের অংশের সঙ্গে সোজা রাখুন।',
+  'guide.leg-press-calf-raise.scope': 'লেগ প্রেস মেশিনে গোড়ালি তোলা',
+  'guide.leg-press-calf-raise.setup.0':
+    'পিঠ ঠেকিয়ে বসুন। পায়ের সামনের অংশ প্লেটের নিচের কিনারায় রাখুন, গোড়ালি মুক্ত রাখুন।',
+  'guide.leg-press-calf-raise.movement.0':
+    'পায়ের সামনের অংশ দিয়ে চাপ দিয়ে গোড়ালি তুলুন। ধীরে নামান।',
+  'guide.leg-press-calf-raise.checks.0':
+    'হাঁটু একই কোণে সামান্য ভাঁজ করে রাখুন এবং পিঠের ঠেকনা বজায় রাখুন।',
+  'guide.leg-press-calf-raise.mistakes.0':
+    'ঝাঁকুনি দেবেন না বা হাঁটু সোজা করে প্লেট ঠেলবেন না।',
 } as const;

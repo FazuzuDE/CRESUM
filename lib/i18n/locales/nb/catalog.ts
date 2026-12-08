@@ -226,4 +226,5 @@ export default {
   'catalog.program.gym-general_fitness-beginner': 'Allmenn form',
   'catalog.program.gym-general_fitness-some': 'Allmenn form',
   'catalog.program.gym-general_fitness-experienced': 'Allmenn form',
+  'catalog.exercise.leg-press-calf-raise': 'Tåhev i beinpress',
 } as const;

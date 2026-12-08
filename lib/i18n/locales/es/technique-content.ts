@@ -1547,4 +1547,14 @@ export default {
     'Codos a la deriva: reducir la carga.',
   'guide.lying-barbell-triceps-extension.mistakes.2':
     'Muñecas dobladas: alinear antebrazos.',
+  'guide.leg-press-calf-raise.scope':
+    'Elevación de talones en prensa de piernas',
+  'guide.leg-press-calf-raise.setup.0':
+    'Apoya la espalda en el respaldo y coloca el antepié en el borde inferior de la plataforma, con los talones libres.',
+  'guide.leg-press-calf-raise.movement.0':
+    'Empuja con el antepié y eleva los talones. Bájalos despacio.',
+  'guide.leg-press-calf-raise.checks.0':
+    'Mantén las rodillas ligeramente flexionadas, sin cambiar el ángulo, y la espalda apoyada.',
+  'guide.leg-press-calf-raise.mistakes.0':
+    'No rebotes ni empujes extendiendo las rodillas.',
 } as const;

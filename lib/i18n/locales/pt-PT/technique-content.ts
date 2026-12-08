@@ -1577,4 +1577,13 @@ export default {
     'Deixar os cotovelos desviarem-se: reduza a carga.',
   'guide.lying-barbell-triceps-extension.mistakes.2':
     'Dobrar os pulsos: alinhe-os com os antebraços.',
+  'guide.leg-press-calf-raise.scope': 'Elevação de gémeos na prensa de pernas',
+  'guide.leg-press-calf-raise.setup.0':
+    'Apoia as costas no encosto e coloca a parte da frente dos pés no rebordo inferior da plataforma, com os calcanhares livres.',
+  'guide.leg-press-calf-raise.movement.0':
+    'Empurra com a parte da frente dos pés para elevar os calcanhares. Baixa-os devagar.',
+  'guide.leg-press-calf-raise.checks.0':
+    'Mantém os joelhos ligeiramente fletidos no mesmo ângulo e as costas apoiadas.',
+  'guide.leg-press-calf-raise.mistakes.0':
+    'Não uses balanço nem empurres esticando os joelhos.',
 } as const;

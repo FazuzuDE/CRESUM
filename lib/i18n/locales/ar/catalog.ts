@@ -226,4 +226,5 @@ export default {
   'catalog.program.gym-general_fitness-beginner': 'اللياقة العامة',
   'catalog.program.gym-general_fitness-some': 'اللياقة العامة',
   'catalog.program.gym-general_fitness-experienced': 'اللياقة العامة',
+  'catalog.exercise.leg-press-calf-raise': 'رفع الكعبين على جهاز ضغط الساقين',
 } as const;

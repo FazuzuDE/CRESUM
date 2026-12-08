@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'leg-press-calf-raise': [
+      'లెగ్ ప్రెస్ కాఫ్ రైజ్',
+      'లెగ్ ప్రెస్ పిక్కల వ్యాయామం',
+      'లెగ్ ప్రెస్ మడమలు ఎత్తడం',
+    ],
     'single-arm-landmine-press': [
       'ఒంటి చేతి ల్యాండ్‌మైన్ ప్రెస్',
       'సింగిల్ ఆర్మ్ ల్యాండ్‌మైన్ ప్రెస్',

@@ -229,4 +229,5 @@ export default {
   'catalog.program.gym-general_fitness-beginner': 'Genel kondisyon',
   'catalog.program.gym-general_fitness-some': 'Genel kondisyon',
   'catalog.program.gym-general_fitness-experienced': 'Genel kondisyon',
+  'catalog.exercise.leg-press-calf-raise': 'Bacak presinde baldır kaldırışı',
 } as const;

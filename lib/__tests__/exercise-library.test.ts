@@ -54,6 +54,7 @@ describe('canonical exercise metadata', () => {
               'roller-reverse-hyperextension',
               'plate-loaded-decline-chest-press',
               'donkey-calf-raise-machine',
+              'leg-press-calf-raise',
               'kneeling-glute-kickback-machine',
               'single-leg-seated-leg-curl',
               'single-arm-plate-loaded-shoulder-press',

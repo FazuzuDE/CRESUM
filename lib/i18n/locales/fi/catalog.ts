@@ -234,4 +234,5 @@ export default {
   'catalog.program.gym-general_fitness-beginner': 'Yleiskunto',
   'catalog.program.gym-general_fitness-some': 'Yleiskunto',
   'catalog.program.gym-general_fitness-experienced': 'Yleiskunto',
+  'catalog.exercise.leg-press-calf-raise': 'Pohjenousu jalkaprässissä',
 } as const;

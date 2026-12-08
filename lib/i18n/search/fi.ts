@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'leg-press-calf-raise': [
+      'pohkeet jalkaprässissä',
+      'päkiänousu jalkaprässissä',
+      'pohjenousut prässissä',
+    ],
     'single-arm-landmine-press': [
       'landmine punnerrus yhdellä kädellä',
       'yhden käden landmine press',

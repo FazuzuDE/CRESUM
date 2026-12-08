@@ -248,4 +248,5 @@ export default {
   'catalog.program.gym-general_fitness-beginner': 'Algemene conditie',
   'catalog.program.gym-general_fitness-some': 'Algemene conditie',
   'catalog.program.gym-general_fitness-experienced': 'Algemene conditie',
+  'catalog.exercise.leg-press-calf-raise': 'Kuitheffen op de legpress',
 } as const;

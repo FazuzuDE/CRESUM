@@ -221,4 +221,6 @@ export default {
   'catalog.program.gym-general_fitness-beginner': 'பொது உடற்தகுதி',
   'catalog.program.gym-general_fitness-some': 'பொது உடற்தகுதி',
   'catalog.program.gym-general_fitness-experienced': 'பொது உடற்தகுதி',
+  'catalog.exercise.leg-press-calf-raise':
+    'லெக் பிரஸ் இயந்திரத்தில் குதிகால் உயர்த்துதல்',
 } as const;

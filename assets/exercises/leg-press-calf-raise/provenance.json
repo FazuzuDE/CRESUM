@@ -1,0 +1,41 @@
+{
+  "exerciseId": "leg-press-calf-raise",
+  "revision": 4,
+  "approvalDate": "2026-12-08",
+  "sourceStatus": "Owner-approved CRESUM frames. Forefeet contact the lower platform edge and heels move through ankle flexion. The sled and its attached plate move together.",
+  "techniqueReference": "https://www.nasm.org/resource-center/exercise-library/leg-press-calf-raise",
+  "export": {
+    "width": 887,
+    "height": 887,
+    "format": "webp",
+    "quality": 92,
+    "effort": 6,
+    "resized": false
+  },
+  "frames": [
+    {
+      "original": "male-start.png",
+      "originalSha256": "34fcdf0868f5e15a9cd2fdf7f715c8a5163941f0bc7410395905e42a43791d7d",
+      "asset": "assets/exercises/leg-press-calf-raise/start.webp",
+      "assetSha256": "99cf9c94b3226aaf0367abe8204c6c91e4cca1d6b99f7cfbeaf330a965c328c7"
+    },
+    {
+      "original": "male-finish.png",
+      "originalSha256": "9ed220cd6b14853602b82b09c3c27a4907cad158b510099b475ddebcac1fdc5e",
+      "asset": "assets/exercises/leg-press-calf-raise/finish.webp",
+      "assetSha256": "c82c8638b755987462cd92e3b6b1dd87c32beaf4148ded004ae5c5f026146a7a"
+    },
+    {
+      "original": "female-start.png",
+      "originalSha256": "caed434e0fef12c1fa9bfb3d425e2830289b0b4832f604068ba2d101584d3f94",
+      "asset": "assets/exercises/leg-press-calf-raise/female/start.webp",
+      "assetSha256": "e805780e97f54c8b303be1c7a723c632cac2b248e928e186a0b38d2b28029c89"
+    },
+    {
+      "original": "female-finish.png",
+      "originalSha256": "b0cd4577f34437566a760832d5fa190464627f0ff0b68bd3fdd7737e31959d84",
+      "asset": "assets/exercises/leg-press-calf-raise/female/finish.webp",
+      "assetSha256": "5330974df682e0a438ef71f0e792b0044e9375a2e2d659b2f23a341b726344e2"
+    }
+  ]
+}

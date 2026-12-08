@@ -3,6 +3,12 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'leg-press-calf-raise': [
+      'calf press on leg press',
+      'leg press calf raises',
+      'incline leg press calf press',
+      '45 degree calf press',
+    ],
     'single-arm-landmine-press': [
       'single arm landmine press',
       'one arm landmine press',

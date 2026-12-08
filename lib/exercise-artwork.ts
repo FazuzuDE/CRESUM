@@ -261,6 +261,10 @@ const plateLoadedDeclineChestPressPair = {
   start: require('../assets/exercises/plate-loaded-decline-chest-press/start.webp'),
   finish: require('../assets/exercises/plate-loaded-decline-chest-press/finish.webp'),
 };
+const legPressCalfRaisePair = {
+  start: require('../assets/exercises/leg-press-calf-raise/start.webp'),
+  finish: require('../assets/exercises/leg-press-calf-raise/finish.webp'),
+};
 const donkeyCalfRaisePair = {
   start: require('../assets/exercises/donkey-calf-raise-machine/start.webp'),
   finish: require('../assets/exercises/donkey-calf-raise-machine/finish.webp'),
@@ -799,6 +803,10 @@ const femalePairs: Readonly<
     start: require('../assets/exercises/plate-loaded-decline-chest-press/female/start.webp'),
     finish: require('../assets/exercises/plate-loaded-decline-chest-press/female/finish.webp'),
   },
+  'leg-press-calf-raise': {
+    start: require('../assets/exercises/leg-press-calf-raise/female/start.webp'),
+    finish: require('../assets/exercises/leg-press-calf-raise/female/finish.webp'),
+  },
   'donkey-calf-raise-machine': {
     start: require('../assets/exercises/donkey-calf-raise-machine/female/start.webp'),
     finish: require('../assets/exercises/donkey-calf-raise-machine/female/finish.webp'),
@@ -1156,6 +1164,7 @@ export function resolveExerciseArtwork(
     return rollerReverseHyperextensionPair[phase];
   if (variantId === 'plate-loaded-decline-chest-press')
     return plateLoadedDeclineChestPressPair[phase];
+  if (variantId === 'leg-press-calf-raise') return legPressCalfRaisePair[phase];
   if (variantId === 'donkey-calf-raise-machine')
     return donkeyCalfRaisePair[phase];
   if (variantId === 'kneeling-glute-kickback-machine')

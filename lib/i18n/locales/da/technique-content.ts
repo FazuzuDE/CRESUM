@@ -1569,4 +1569,13 @@ export default {
     'Hvis albuerne flytter sig, så sænk belastningen.',
   'guide.lying-barbell-triceps-extension.mistakes.2':
     'Hvis håndleddene bøjes, så ret dem ind efter underarmene.',
+  'guide.leg-press-calf-raise.scope': 'Hælløft i benpres',
+  'guide.leg-press-calf-raise.setup.0':
+    'Sid med ryggen mod ryglænet. Sæt forfoden på pladens nederste kant med hælene fri.',
+  'guide.leg-press-calf-raise.movement.0':
+    'Pres med forfoden, og løft hælene. Sænk dem langsomt.',
+  'guide.leg-press-calf-raise.checks.0':
+    'Hold knæene let bøjede i samme vinkel, og hold ryggen mod ryglænet.',
+  'guide.leg-press-calf-raise.mistakes.0':
+    'Undgå at fjedre eller presse ved at strække knæene.',
 } as const;

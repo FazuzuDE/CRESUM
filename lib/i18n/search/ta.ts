@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'leg-press-calf-raise': [
+      'லெக் பிரஸ் காஃப் ரெய்ஸ்',
+      'லெக் பிரஸ் கெண்டைக்கால் பயிற்சி',
+      'லெக் பிரஸ்ஸில் குதிகால் உயர்த்தல்',
+    ],
     'single-arm-landmine-press': [
       'ஒரு கை லேண்ட்மைன் பிரஸ்',
       'சிங்கிள் ஆர்ம் லேண்ட்மைன்',

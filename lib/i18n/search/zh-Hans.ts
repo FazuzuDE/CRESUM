@@ -3,6 +3,7 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'leg-press-calf-raise': ['腿举提踵', '倒蹬机提踵', '腿举机练小腿'],
     'single-arm-landmine-press': [
       '单臂地雷管推举',
       '单手地雷杆推举',

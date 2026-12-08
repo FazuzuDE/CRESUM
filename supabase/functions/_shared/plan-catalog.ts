@@ -118,6 +118,7 @@ export default {
   'kneeling-glute-kickback-machine': 'kneeling-glute-kickback-machine',
   'cable-glute-kickback': 'cable-glute-kickback',
   'donkey-calf-raise-machine': 'donkey-calf-raise-machine',
+  'leg-press-calf-raise': 'leg-press-calf-raise',
   'standing-calf-raise': 'standing-calf-raise',
   'bodyweight-standing-calf-raise': 'bodyweight-standing-calf-raise',
   'dumbbell-standing-calf-raise': 'dumbbell-standing-calf-raise',

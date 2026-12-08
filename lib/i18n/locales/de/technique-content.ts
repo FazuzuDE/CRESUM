@@ -1,5 +1,20 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'leg-press-calf-raise': {
+    scope: 'Wadenheben an der Beinpresse',
+    setup: [
+      'Lehne dich an. Setze die Fußballen auf die Unterkante der Platte und lasse die Fersen frei.',
+    ],
+    movement: [
+      'Drücke mit den Fußballen und hebe die Fersen. Senke sie langsam ab.',
+    ],
+    checks: [
+      'Halte die Knie gleichmäßig leicht gebeugt und den Rücken an der Lehne.',
+    ],
+    mistakes: [
+      'Federe nicht und drücke die Platte nicht durch Strecken der Knie weg.',
+    ],
+  },
   'seated-plate-loaded-pullover': {
     scope: 'Sitzender Überzug an der scheibenbeladenen Maschine',
     setup: [

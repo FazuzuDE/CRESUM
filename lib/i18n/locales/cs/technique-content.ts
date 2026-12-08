@@ -1508,4 +1508,13 @@ export default {
     'Posouvání loktů: snižte zátěž.',
   'guide.lying-barbell-triceps-extension.mistakes.2':
     'Zalomená zápěstí: srovnejte je do osy předloktí.',
+  'guide.leg-press-calf-raise.scope': 'Výpony lýtek na leg pressu',
+  'guide.leg-press-calf-raise.setup.0':
+    'Opřete záda o opěrku. Položte přední části chodidel na dolní okraj desky a nechte paty volné.',
+  'guide.leg-press-calf-raise.movement.0':
+    'Zatlačte přední částí chodidel a zvedněte paty. Pomalu je spusťte.',
+  'guide.leg-press-calf-raise.checks.0':
+    'Kolena držte stále mírně pokrčená a záda opřená.',
+  'guide.leg-press-calf-raise.mistakes.0':
+    'Nepružte a netlačte narovnáváním kolen.',
 } as const;

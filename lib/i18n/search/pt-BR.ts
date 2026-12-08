@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'leg-press-calf-raise': [
+      'panturrilha no leg press',
+      'panturrilhas no leg press 45',
+      'elevação de calcanhares no leg press',
+    ],
     'single-arm-landmine-press': [
       'landmine press unilateral',
       'desenvolvimento landmine unilateral',

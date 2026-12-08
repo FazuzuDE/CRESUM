@@ -210,4 +210,5 @@ export default {
   'catalog.program.gym-general_fitness-beginner': 'సాధారణ ఫిట్‌నెస్',
   'catalog.program.gym-general_fitness-some': 'సాధారణ ఫిట్‌నెస్',
   'catalog.program.gym-general_fitness-experienced': 'సాధారణ ఫిట్‌నెస్',
+  'catalog.exercise.leg-press-calf-raise': 'లెగ్ ప్రెస్ యంత్రంపై మడమలు పైకెత్తడం',
 } as const;

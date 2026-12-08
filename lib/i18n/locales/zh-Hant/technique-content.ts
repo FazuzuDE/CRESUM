@@ -1262,4 +1262,13 @@ export default {
     '槓鈴碰頭：保持足夠間距。',
   'guide.lying-barbell-triceps-extension.mistakes.1': '手肘偏移：減輕負重。',
   'guide.lying-barbell-triceps-extension.mistakes.2': '手腕彎曲：與前臂對齊。',
+  'guide.leg-press-calf-raise.scope': '腿推機提踵',
+  'guide.leg-press-calf-raise.setup.0':
+    '背部貼住靠墊，前腳掌踩在踏板下緣，腳跟懸空。',
+  'guide.leg-press-calf-raise.movement.0':
+    '以前腳掌推踏板抬高腳跟，再慢慢放低。',
+  'guide.leg-press-calf-raise.checks.0':
+    '雙膝維持相同的微彎角度，背部保持貼住靠墊。',
+  'guide.leg-press-calf-raise.mistakes.0':
+    '不要藉由反彈發力，也不要伸膝推動踏板。',
 } as const;

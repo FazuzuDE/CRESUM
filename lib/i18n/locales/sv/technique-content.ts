@@ -1550,4 +1550,13 @@ export default {
     'Armbågarna flyttas: minska vikten.',
   'guide.lying-barbell-triceps-extension.mistakes.2':
     'Handlederna böjs: håll dem i linje med underarmarna.',
+  'guide.leg-press-calf-raise.scope': 'Tåhävning i benpress',
+  'guide.leg-press-calf-raise.setup.0':
+    'Sitt med ryggen mot stödet. Placera trampdynorna på plattans nedre kant så att hälarna är fria.',
+  'guide.leg-press-calf-raise.movement.0':
+    'Tryck med framfötterna och lyft hälarna. Sänk dem långsamt.',
+  'guide.leg-press-calf-raise.checks.0':
+    'Håll knäna lätt böjda i samma vinkel och ryggen mot stödet.',
+  'guide.leg-press-calf-raise.mistakes.0':
+    'Studsa inte och pressa inte genom att sträcka knäna.',
 } as const;

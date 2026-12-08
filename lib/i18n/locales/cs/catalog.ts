@@ -245,4 +245,5 @@ export default {
   'catalog.program.gym-general_fitness-beginner': 'Zlepšit kondici',
   'catalog.program.gym-general_fitness-some': 'Zlepšit kondici',
   'catalog.program.gym-general_fitness-experienced': 'Zlepšit kondici',
+  'catalog.exercise.leg-press-calf-raise': 'Výpony lýtek na leg pressu',
 } as const;

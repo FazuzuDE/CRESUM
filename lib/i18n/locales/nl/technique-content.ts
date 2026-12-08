@@ -1605,4 +1605,13 @@ export default {
     'Je ellebogen laten verschuiven: gebruik minder gewicht.',
   'guide.lying-barbell-triceps-extension.mistakes.2':
     'Je polsen buigen: houd ze in lijn met je onderarmen.',
+  'guide.leg-press-calf-raise.scope': 'Kuitheffen op de legpress',
+  'guide.leg-press-calf-raise.setup.0':
+    'Steun met je rug tegen de leuning. Zet de bal van beide voeten op de onderste rand van de plaat, met de hielen vrij.',
+  'guide.leg-press-calf-raise.movement.0':
+    'Duw met je voorvoeten en hef je hielen. Laat ze langzaam zakken.',
+  'guide.leg-press-calf-raise.checks.0':
+    'Houd je knieën steeds licht gebogen en je rug tegen de leuning.',
+  'guide.leg-press-calf-raise.mistakes.0':
+    'Veer niet en duw niet door je knieën te strekken.',
 } as const;

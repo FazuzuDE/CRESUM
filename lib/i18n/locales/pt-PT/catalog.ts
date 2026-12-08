@@ -250,4 +250,6 @@ export default {
   'catalog.program.gym-general_fitness-some': 'Melhorar a condição física',
   'catalog.program.gym-general_fitness-experienced':
     'Melhorar a condição física',
+  'catalog.exercise.leg-press-calf-raise':
+    'Elevação de gémeos na prensa de pernas',
 } as const;

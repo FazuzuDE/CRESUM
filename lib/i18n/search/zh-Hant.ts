@@ -2,6 +2,7 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'leg-press-calf-raise': ['腿舉提踵', '腿推提踵', '腿推機練小腿'],
     'single-arm-landmine-press': [
       '單臂地雷槓推舉',
       '單手地雷管推舉',

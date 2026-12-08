@@ -246,4 +246,6 @@ export default {
   'catalog.program.gym-general_fitness-beginner': 'Condicionamento geral',
   'catalog.program.gym-general_fitness-some': 'Condicionamento geral',
   'catalog.program.gym-general_fitness-experienced': 'Condicionamento geral',
+  'catalog.exercise.leg-press-calf-raise':
+    'Elevação de panturrilhas no leg press',
 } as const;

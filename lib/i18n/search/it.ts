@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'leg-press-calf-raise': [
+      'polpacci alla leg press',
+      'calf alla pressa',
+      'calf raise alla pressa',
+    ],
     'single-arm-landmine-press': [
       'landmine press a un braccio',
       'landmine press unilaterale',

@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'leg-press-calf-raise': [
+      'lægpres i benpres',
+      'tåhævninger i benpres',
+      'lægtræning i benpres',
+    ],
     'single-arm-landmine-press': [
       'enarms landmine press',
       'landminepres med én arm',

@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'leg-press-calf-raise': [
+      'gémeos na prensa',
+      'gémeos no leg press',
+      'elevação de calcanhares na prensa de pernas',
+    ],
     'single-arm-landmine-press': [
       'press landmine unilateral',
       'landmine com um braço',

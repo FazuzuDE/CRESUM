@@ -207,4 +207,5 @@ export default {
   'catalog.program.gym-general_fitness-beginner': 'เพิ่มความฟิต',
   'catalog.program.gym-general_fitness-some': 'เพิ่มความฟิต',
   'catalog.program.gym-general_fitness-experienced': 'เพิ่มความฟิต',
+  'catalog.exercise.leg-press-calf-raise': 'เขย่งปลายเท้าบนเครื่องเลกเพรส',
 } as const;

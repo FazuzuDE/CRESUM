@@ -1417,4 +1417,13 @@ export default {
   'guide.lying-barbell-triceps-extension.mistakes.1': 'Khuỷu trôi: giảm tải.',
   'guide.lying-barbell-triceps-extension.mistakes.2':
     'Gập cổ tay: căn thẳng cẳng tay.',
+  'guide.leg-press-calf-raise.scope': 'Nhón gót trên máy đạp chân',
+  'guide.leg-press-calf-raise.setup.0':
+    'Tựa lưng vào đệm. Đặt phần trước bàn chân lên mép dưới của bàn đạp, để gót chân tự do.',
+  'guide.leg-press-calf-raise.movement.0':
+    'Ấn bằng phần trước bàn chân để nâng gót lên. Từ từ hạ gót xuống.',
+  'guide.leg-press-calf-raise.checks.0':
+    'Giữ đầu gối hơi chùng ở một góc cố định và lưng tựa vào đệm.',
+  'guide.leg-press-calf-raise.mistakes.0':
+    'Không nhún bật hoặc đẩy bằng cách duỗi gối.',
 } as const;

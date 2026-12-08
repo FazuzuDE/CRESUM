@@ -1502,4 +1502,13 @@ export default {
     '팔꿈치가 움직임: 중량을 줄이세요.',
   'guide.lying-barbell-triceps-extension.mistakes.2':
     '손목이 꺾임: 전완과 정렬하세요.',
+  'guide.leg-press-calf-raise.scope': '레그 프레스 카프 레이즈',
+  'guide.leg-press-calf-raise.setup.0':
+    '등을 등받이에 대고 발 앞쪽을 발판 아래쪽 가장자리에 얹어 뒤꿈치가 자유롭게 움직이게 합니다.',
+  'guide.leg-press-calf-raise.movement.0':
+    '발 앞쪽으로 밀어 뒤꿈치를 들어 올린 뒤 천천히 내립니다.',
+  'guide.leg-press-calf-raise.checks.0':
+    '무릎은 살짝 굽힌 각도로 유지하고 등은 등받이에 댑니다.',
+  'guide.leg-press-calf-raise.mistakes.0':
+    '반동을 쓰거나 무릎을 펴서 발판을 밀지 않습니다.',
 } as const;

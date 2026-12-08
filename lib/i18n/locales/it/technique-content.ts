@@ -1556,4 +1556,13 @@ export default {
     'Gomiti alla deriva: ridurre il carico.',
   'guide.lying-barbell-triceps-extension.mistakes.2':
     'Polsi bendati: allineare gli avambracci.',
+  'guide.leg-press-calf-raise.scope': 'Sollevamento dei talloni alla pressa',
+  'guide.leg-press-calf-raise.setup.0':
+    'Appoggia la schiena allo schienale e porta gli avampiedi sul bordo inferiore della pedana, con i talloni liberi.',
+  'guide.leg-press-calf-raise.movement.0':
+    'Spingi con gli avampiedi e solleva i talloni. Abbassali lentamente.',
+  'guide.leg-press-calf-raise.checks.0':
+    'Mantieni le ginocchia leggermente flesse sempre allo stesso angolo e la schiena appoggiata.',
+  'guide.leg-press-calf-raise.mistakes.0':
+    'Non rimbalzare e non spingere distendendo le ginocchia.',
 } as const;

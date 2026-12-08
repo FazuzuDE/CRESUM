@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'leg-press-calf-raise': [
+      'লেগ প্রেস কাফ রেইজ',
+      'লেগ প্রেসে পিণ্ডলির ব্যায়াম',
+      'লেগ প্রেসে গোড়ালি ওঠানো',
+    ],
     'single-arm-landmine-press': [
       'এক হাতে ল্যান্ডমাইন প্রেস',
       'সিঙ্গেল আর্ম ল্যান্ডমাইন প্রেস',

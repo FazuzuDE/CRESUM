@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'leg-press-calf-raise': [
+      'レッグプレスカーフレイズ',
+      'レッグプレスでふくらはぎ',
+      'レッグプレスかかと上げ',
+    ],
     'single-arm-landmine-press': [
       '片手ランドマインプレス',
       'ワンアームランドマインプレス',

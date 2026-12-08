@@ -245,4 +245,6 @@ export default {
   'catalog.program.gym-general_fitness-beginner': 'Покращити фізичну форму',
   'catalog.program.gym-general_fitness-some': 'Покращити фізичну форму',
   'catalog.program.gym-general_fitness-experienced': 'Покращити фізичну форму',
+  'catalog.exercise.leg-press-calf-raise':
+    'Підйом на носки в тренажері для жиму ногами',
 } as const;

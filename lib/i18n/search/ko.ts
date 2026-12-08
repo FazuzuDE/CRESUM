@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only gym terms; stable identities and saved text are unchanged.
 export default {
   exercise: {
+    'leg-press-calf-raise': [
+      '레그프레스 카프레이즈',
+      '레그 프레스 종아리 운동',
+      '레그프레스 뒤꿈치 들기',
+    ],
     'single-arm-landmine-press': [
       '원암 랜드마인 프레스',
       '한 손 랜드마인 프레스',

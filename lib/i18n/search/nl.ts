@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'leg-press-calf-raise': [
+      'kuiten op de legpress',
+      'calf raises op de leg press',
+      'hielheffen op de beenpers',
+    ],
     'single-arm-landmine-press': [
       'landmine press eenarmig',
       'eenarmige landmine druk',

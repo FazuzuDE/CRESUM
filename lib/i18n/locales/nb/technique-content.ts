@@ -1565,4 +1565,13 @@ export default {
     'Hvis albuene vandrer, reduser belastningen.',
   'guide.lying-barbell-triceps-extension.mistakes.2':
     'Hvis håndleddene bøyes, hold dem på linje med underarmene.',
+  'guide.leg-press-calf-raise.scope': 'Tåhev i beinpress',
+  'guide.leg-press-calf-raise.setup.0':
+    'Sitt med ryggen mot støtten. Sett tåballene på nedre kant av platen med hælene fri.',
+  'guide.leg-press-calf-raise.movement.0':
+    'Press med forfoten og løft hælene. Senk dem sakte.',
+  'guide.leg-press-calf-raise.checks.0':
+    'Hold knærne lett bøyd i samme vinkel og ryggen mot støtten.',
+  'guide.leg-press-calf-raise.mistakes.0':
+    'Ikke sprett eller press ved å rette ut knærne.',
 } as const;
