@@ -94,6 +94,7 @@ export default {
     'chest-supported-t-bar-row': [
       'chest supported t bar row',
       't bar row sokong dada',
+      't bar row machine',
       'tarikan bar T dada bersandar',
     ],
     'bent-over-resistance-band-row': [
@@ -655,7 +656,7 @@ export default {
     machine: ['mesin gim', 'mesin senaman'],
     'hip-thrust-machine': ['glute drive machine', 'mesin tolak pinggul'],
     'chest-supported-t-bar-row-machine': [
-      't bar row machine',
+      'mesin t bar row sokong dada',
       'mesin t bar pad dada',
     ],
     'smith-machine': ['smith machine', 'rak smith'],
