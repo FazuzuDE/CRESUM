@@ -1,0 +1,41 @@
+{
+  "exerciseId": "single-arm-landmine-press",
+  "revision": 1,
+  "approvalDate": "2026-12-07",
+  "sourceStatus": "Owner-approved CRESUM frames. A single working hand presses the loaded bar along an arc. The pivot stays fixed. The other arm stays beside the thigh.",
+  "techniqueReference": "https://www.nsca.com/globalassets/education/tsac-report/tsac-report-67.pdf#page=31",
+  "export": {
+    "width": 887,
+    "height": 887,
+    "format": "webp",
+    "quality": 92,
+    "effort": 6,
+    "resized": false
+  },
+  "frames": [
+    {
+      "original": "male-start.png",
+      "originalSha256": "b0c4497d41caf7f228458632d2c35713fec96fa3f3907c4e648d80c052a72acf",
+      "asset": "assets/exercises/single-arm-landmine-press/start.webp",
+      "assetSha256": "b553247e09702544175366e7b4496d908b93c337bc8acff41d00810d90e76c35"
+    },
+    {
+      "original": "male-finish.png",
+      "originalSha256": "f73d459974695ddbc1499acb0dedbbe9465757df1da4dbf693eec56f115bbddd",
+      "asset": "assets/exercises/single-arm-landmine-press/finish.webp",
+      "assetSha256": "db84e5520f9192a7aaca4733a2f3430d5866df4e43fc276432cf2d7b82547911"
+    },
+    {
+      "original": "female-start.png",
+      "originalSha256": "9a285c137fd3d37d24a44a479d80f71154112da31bad24f9808d00419cbde9cb",
+      "asset": "assets/exercises/single-arm-landmine-press/female/start.webp",
+      "assetSha256": "d8736fb8975943562019bf729483b0e1f30a7be077e26bf770b1291c9cd23aa2"
+    },
+    {
+      "original": "female-finish.png",
+      "originalSha256": "2048ee5648f2d8f556af3c5bd8376061936bfc4a1c5d59d975f4d4f9c900ad18",
+      "asset": "assets/exercises/single-arm-landmine-press/female/finish.webp",
+      "assetSha256": "046f265068fe3a51df41f9ea3adefe3ca23caca7bdb27924413eb0edc3038da6"
+    }
+  ]
+}

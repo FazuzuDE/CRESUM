@@ -132,6 +132,16 @@ export default {
     'دونوں پاؤں کو سہارا دیں اور پنڈلیوں کو پیڈ سے لگائے رکھیں۔',
   'guide.sissy-squat-machine.mistakes.0':
     'نیچے اچھال نہ لیں اور گھٹنوں کو اندر نہ جانے دیں۔',
+  'guide.single-arm-landmine-press.scope':
+    'کھڑے ہو کر ایک بازو سے لینڈمائن پریس',
+  'guide.single-arm-landmine-press.setup.0':
+    'ایک پاؤں ذرا آگے رکھیں اور بار کا سرا ایک کندھے کے پاس پکڑیں۔',
+  'guide.single-arm-landmine-press.movement.0':
+    'ایک ہاتھ سے بار کو ترچھا اوپر اور آگے دھکیلیں، پھر آہستہ نیچے لائیں۔',
+  'guide.single-arm-landmine-press.checks.0':
+    'دونوں پاؤں جما کر دھڑ ساکن اور دوسرا بازو جسم کے ساتھ رکھیں۔',
+  'guide.single-arm-landmine-press.mistakes.0':
+    'دھڑ کو نہ گھمائیں اور ٹانگوں سے زور نہ لگائیں۔ دونوں طرف کریں۔',
   'guide.single-leg-dumbbell-rdl.scope': 'ایک ٹانگ پر ڈمبل رومانی ڈیڈ لفٹ',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'ہر ہاتھ میں ایک ڈمبل لیں۔ ایک پاؤں پر کھڑے ہوں اور سہارا دینے والا گھٹنا ذرا موڑیں۔',

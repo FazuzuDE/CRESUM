@@ -192,6 +192,21 @@ export default flattenTechniqueText({
     ],
     mistakes: ['Federe unten nicht und lass die Knie nicht nach innen fallen.'],
   },
+  'single-arm-landmine-press': {
+    scope: 'Einarmiges Landmine-Drücken im Stand',
+    setup: [
+      'Stelle einen Fuß etwas weiter nach vorne und halte das Stangenende an einer Schulter.',
+    ],
+    movement: [
+      'Drücke die Stange einarmig schräg nach oben und vorne und senke sie kontrolliert.',
+    ],
+    checks: [
+      'Halte beide Füße fest am Boden, den Oberkörper ruhig und den freien Arm seitlich.',
+    ],
+    mistakes: [
+      'Dreh den Oberkörper nicht und nimm keinen Schwung aus den Beinen. Trainiere beide Seiten.',
+    ],
+  },
   'single-leg-dumbbell-rdl': {
     scope: 'Einbeiniges rumänisches Kreuzheben mit Kurzhanteln',
     setup: [

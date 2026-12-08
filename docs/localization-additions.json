@@ -7130,5 +7130,77 @@
     "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'legend-fitness-sissy-squat'/ObjectLiteralExpression",
     "kind": "internal",
     "reason": "Stable sissy squat machine technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 413,
+    "text": "Single-Arm Landmine Press",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1796,
+    "text": "Single-Arm Landmine Press",
+    "context": "StringLiteral/PropertyAssignment:scope/ObjectLiteralExpression/PropertyAssignment:'single-arm-landmine-press'/ObjectLiteralExpression",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1798,
+    "text": "Stand with one foot slightly ahead and hold the bar end by one shoulder.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:setup/ObjectLiteralExpression/PropertyAssignment:'single-arm-landmine-press'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1801,
+    "text": "Press the bar diagonally up and forward with one hand, then lower under control.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:movement/ObjectLiteralExpression/PropertyAssignment:'single-arm-landmine-press'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1804,
+    "text": "Keep both feet planted, your torso steady, and your free arm by your side.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:checks/ObjectLiteralExpression/PropertyAssignment:'single-arm-landmine-press'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1806,
+    "text": "Do not twist or push off with your legs. Train both sides.",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mistakes/ObjectLiteralExpression/PropertyAssignment:'single-arm-landmine-press'",
+    "kind": "canonical",
+    "reason": "Canonical exercise title and original technique; translated in all supported locales."
+  },
+  {
+    "file": "lib/exercise-technique/catalog.ts",
+    "line": 1807,
+    "text": "nsca-split-stance-landmine-press",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:sources/ObjectLiteralExpression/PropertyAssignment:'single-arm-landmine-press'",
+    "kind": "internal",
+    "reason": "Stable single-arm landmine press technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 88,
+    "text": "NSCA",
+    "context": "StringLiteral/PropertyAssignment:publisher/ObjectLiteralExpression/PropertyAssignment:'nsca-split-stance-landmine-press'/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Stable single-arm landmine press technique reference or approved artwork binding."
+  },
+  {
+    "file": "lib/exercise-technique/sources.ts",
+    "line": 89,
+    "text": "Single-Arm Split-Stance Landmine Press",
+    "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'nsca-split-stance-landmine-press'/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Stable single-arm landmine press technique reference or approved artwork binding."
   }
 ]

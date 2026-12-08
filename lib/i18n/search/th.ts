@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-arm-landmine-press': [
+      'แลนด์ไมน์เพรสมือเดียว',
+      'ดันบาร์แลนด์ไมน์แขนเดียว',
+      'แลนด์ไมน์เพรสแขนเดียวท่ายืน',
+    ],
     'sissy-squat-machine': ['เครื่องซิสซี่สควอต', 'ม้านั่งซิสซี่สควอต', 'ซิสซีสควอตเครื่อง'],
     'plate-loaded-v-squat': [
       'วีสควอตเครื่องใส่แผ่น',

@@ -25,6 +25,8 @@ export default {
   'catalog.exercise.plate-loaded-v-squat':
     'Agachamento V na máquina com anilhas',
   'catalog.exercise.sissy-squat-machine': 'Agachamento sissy na máquina',
+  'catalog.exercise.single-arm-landmine-press':
+    'Desenvolvimento landmine em pé com um braço',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Levantamento terra romeno unilateral com halteres',
   'catalog.exercise.bodyweight-glute-bridge':

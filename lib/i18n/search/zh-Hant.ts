@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-arm-landmine-press': [
+      '單臂地雷槓推舉',
+      '單手地雷管推舉',
+      '前後站姿單臂地雷推舉',
+    ],
     'sissy-squat-machine': ['西西深蹲機', '西斯深蹲架', '固定腳西西蹲'],
     'plate-loaded-v-squat': ['v型深蹲機', '槓片v蹲', '悍馬v深蹲'],
     'plate-loaded-incline-chest-press': [

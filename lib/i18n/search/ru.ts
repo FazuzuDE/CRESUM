@@ -3,6 +3,13 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'single-arm-landmine-press': [
+      'одноручный жим лэндмайн',
+      'жим лэндмайн одной рукой',
+      'жим лендмайн одной рукой',
+      'жим закреплённой штанги одной рукой',
+      'жим штанги в упоре одной рукой',
+    ],
     'sissy-squat-machine': [
       'сисси присед',
       'сисси приседания',

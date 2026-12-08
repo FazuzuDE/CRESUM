@@ -21,6 +21,8 @@ export default {
     'ضغط الصدر المائل بجهاز الأقراص',
   'catalog.exercise.plate-loaded-v-squat': 'قرفصاء على جهاز V بالأقراص',
   'catalog.exercise.sissy-squat-machine': 'قرفصاء سيسي على الجهاز',
+  'catalog.exercise.single-arm-landmine-press':
+    'ضغط اللاندماين بذراع واحدة واقفًا',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'الرفعة الميتة الرومانية بساق واحدة بالدمبل',
   'catalog.exercise.bodyweight-glute-bridge': 'جسر الألوية بوزن الجسم',

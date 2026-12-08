@@ -134,6 +134,16 @@ export default {
     'Nie odrywaj stóp od podstawy ani łydek od poduszki.',
   'guide.sissy-squat-machine.mistakes.0':
     'Nie odbijaj na dole i nie pozwól kolanom schodzić się do środka.',
+  'guide.single-arm-landmine-press.scope':
+    'Wyciskanie landmine jednorącz w staniu',
+  'guide.single-arm-landmine-press.setup.0':
+    'Ustaw jedną stopę odrobinę z przodu i trzymaj koniec sztangi przy barku.',
+  'guide.single-arm-landmine-press.movement.0':
+    'Wypchnij sztangę jedną ręką po skosie w górę i w przód, po czym opuść ją z kontrolą.',
+  'guide.single-arm-landmine-press.checks.0':
+    'Trzymaj obie stopy na podłodze, tułów nieruchomo, a wolną rękę przy boku.',
+  'guide.single-arm-landmine-press.mistakes.0':
+    'Nie obracaj tułowia ani nie pomagaj nogami. Ćwicz obie strony.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Martwy ciąg rumuński na jednej nodze z hantlami',
   'guide.single-leg-dumbbell-rdl.setup.0':

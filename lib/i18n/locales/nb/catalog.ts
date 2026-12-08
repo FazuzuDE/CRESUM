@@ -22,6 +22,8 @@ export default {
     'Skrå brystpress i skivebelastet apparat',
   'catalog.exercise.plate-loaded-v-squat': 'V-knebøy i skivebelastet apparat',
   'catalog.exercise.sissy-squat-machine': 'Sissy squat i apparat',
+  'catalog.exercise.single-arm-landmine-press':
+    'Stående landminepress med én arm',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Ettbeins rumensk markløft med manualer',
   'catalog.exercise.bodyweight-glute-bridge': 'Seteløft med kroppsvekt',

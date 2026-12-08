@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'single-arm-landmine-press': [
+      'landmine press jednoruč',
+      'jednoruční tlak s ukotvenou osou',
+      'landmine tlak jednou rukou',
+    ],
     'sissy-squat-machine': [
       'sissy dřepy na stroji',
       'sissy squat stroj',

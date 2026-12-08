@@ -24,6 +24,8 @@ export default {
   'catalog.exercise.plate-loaded-v-squat':
     'V-squat op een toestel met gewichtsschijven',
   'catalog.exercise.sissy-squat-machine': 'Sissy squat op een toestel',
+  'catalog.exercise.single-arm-landmine-press':
+    'Landmine press met één arm staand',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Eenbenige Roemeense deadlift met dumbbells',
   'catalog.exercise.bodyweight-glute-bridge':

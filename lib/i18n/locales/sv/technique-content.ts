@@ -132,6 +132,15 @@ export default {
     'Håll båda fötterna stödda och vaderna mot dynan.',
   'guide.sissy-squat-machine.mistakes.0':
     'Studsa inte i botten och låt inte knäna falla inåt.',
+  'guide.single-arm-landmine-press.scope': 'Stående landminepress med en arm',
+  'guide.single-arm-landmine-press.setup.0':
+    'Placera ena foten något framför den andra och håll stångänden vid ena axeln.',
+  'guide.single-arm-landmine-press.movement.0':
+    'Pressa stången snett uppåt och framåt med ena handen och sänk kontrollerat.',
+  'guide.single-arm-landmine-press.checks.0':
+    'Håll båda fötterna i golvet, bålen stilla och den fria armen vid sidan.',
+  'guide.single-arm-landmine-press.mistakes.0':
+    'Vrid inte kroppen och ta inte sats med benen. Träna båda sidor.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumänska marklyft på ett ben med hantlar',
   'guide.single-leg-dumbbell-rdl.setup.0':

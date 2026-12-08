@@ -135,6 +135,16 @@ export default {
     'Тримайте обидві стопи на опорі, а литки біля подушки.',
   'guide.sissy-squat-machine.mistakes.0':
     'Не пружиньте внизу й не зводьте коліна досередини.',
+  'guide.single-arm-landmine-press.scope':
+    'Жим однією рукою зі штангою в упорі',
+  'guide.single-arm-landmine-press.setup.0':
+    'Поставте одну стопу трохи попереду й утримуйте кінець закріпленої штанги біля плеча.',
+  'guide.single-arm-landmine-press.movement.0':
+    'Однією рукою витисніть штангу вгору й уперед по дузі, потім плавно опустіть.',
+  'guide.single-arm-landmine-press.checks.0':
+    'Не відривайте стопи від підлоги, тримайте тулуб нерухомо, а вільну руку біля стегна.',
+  'guide.single-arm-landmine-press.mistakes.0':
+    'Не повертайте тулуб і не відштовхуйтеся ногами. Повторіть іншою рукою.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Румунська тяга на одній нозі з гантелями',
   'guide.single-leg-dumbbell-rdl.setup.0':

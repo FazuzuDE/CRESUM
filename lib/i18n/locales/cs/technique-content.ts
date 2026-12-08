@@ -133,6 +133,15 @@ export default {
     'Nech chodidla na plošině a lýtka v kontaktu s podložkou.',
   'guide.sissy-squat-machine.mistakes.0':
     'Dole se neodrážej a nenech kolena padat dovnitř.',
+  'guide.single-arm-landmine-press.scope': 'Jednoruční landmine tlak ve stoje',
+  'guide.single-arm-landmine-press.setup.0':
+    'Dej jedno chodidlo lehce vpřed a drž konec osy u jednoho ramene.',
+  'guide.single-arm-landmine-press.movement.0':
+    'Jednou rukou tlač osu šikmo vzhůru a vpřed, pak ji pomalu spusť.',
+  'guide.single-arm-landmine-press.checks.0':
+    'Obě chodidla nech na podlaze, trup pevný a volnou ruku u boku.',
+  'guide.single-arm-landmine-press.mistakes.0':
+    'Nevytáčej trup a nepomáhej si nohama. Cvič na obě strany.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Rumunský mrtvý tah na jedné noze s jednoručkami',
   'guide.single-leg-dumbbell-rdl.setup.0':

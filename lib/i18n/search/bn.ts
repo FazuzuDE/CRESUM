@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only Bengali alternatives and Roman Bangla gym names.
 export default {
   exercise: {
+    'single-arm-landmine-press': [
+      'এক হাতে ল্যান্ডমাইন প্রেস',
+      'সিঙ্গেল আর্ম ল্যান্ডমাইন প্রেস',
+      'এক হাত অ্যাঙ্কর বার প্রেস',
+    ],
     'sissy-squat-machine': [
       'সিসি স্কোয়াট মেশিন',
       'সিসি স্কোয়াট বেঞ্চ',

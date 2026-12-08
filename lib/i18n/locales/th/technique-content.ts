@@ -124,6 +124,15 @@ export default {
     'กอดอก งอเข่าเพื่อลดตัวอย่างควบคุม แล้วลุกกลับ',
   'guide.sissy-squat-machine.checks.0': 'ให้เท้าทั้งสองอยู่บนแท่นและน่องยังแนบเบาะ',
   'guide.sissy-squat-machine.mistakes.0': 'อย่าเด้งจากจุดต่ำสุดหรือปล่อยให้เข่าหุบเข้า',
+  'guide.single-arm-landmine-press.scope': 'ดันแลนด์ไมน์มือเดียวท่ายืน',
+  'guide.single-arm-landmine-press.setup.0':
+    'วางเท้าข้างหนึ่งเยื้องไปด้านหน้าและจับปลายบาร์ไว้ใกล้หัวไหล่ข้างหนึ่ง',
+  'guide.single-arm-landmine-press.movement.0':
+    'ใช้มือเดียวกันดันบาร์เฉียงขึ้นไปด้านหน้า แล้วลดลงอย่างควบคุม',
+  'guide.single-arm-landmine-press.checks.0':
+    'วางเท้าทั้งสองให้มั่นคง ลำตัวนิ่ง และปล่อยแขนอีกข้างไว้ข้างตัว',
+  'guide.single-arm-landmine-press.mistakes.0':
+    'ไม่บิดตัวและไม่ออกแรงส่งจากขา ฝึกทั้งสองข้าง',
   'guide.single-leg-dumbbell-rdl.scope': 'โรมาเนียนเดดลิฟต์ขาเดียวด้วยดัมเบล',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'ถือดัมเบลข้างละหนึ่งอัน ยืนขาเดียวและงอเข่าข้างที่รับน้ำหนักเล็กน้อย',

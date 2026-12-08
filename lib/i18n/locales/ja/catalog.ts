@@ -21,6 +21,7 @@ export default {
     'プレート式インクラインチェストプレス',
   'catalog.exercise.plate-loaded-v-squat': 'プレート式Vスクワット',
   'catalog.exercise.sissy-squat-machine': 'マシン・シシースクワット',
+  'catalog.exercise.single-arm-landmine-press': '立位片腕ランドマインプレス',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'ダンベル・片脚ルーマニアンデッドリフト',
   'catalog.exercise.bodyweight-glute-bridge': '自重グルートブリッジ',

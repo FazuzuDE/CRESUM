@@ -21,6 +21,8 @@ export default {
     'Vinorintapunnerrus levypainolaitteessa',
   'catalog.exercise.plate-loaded-v-squat': 'V-kyykky levypainolaitteessa',
   'catalog.exercise.sissy-squat-machine': 'Sissykyykky laitteessa',
+  'catalog.exercise.single-arm-landmine-press':
+    'Seisten tehtävä yhden käden landmine-punnerrus',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Yhden jalan romanialainen maastaveto käsipainoilla',
   'catalog.exercise.bodyweight-glute-bridge': 'Lantionnosto omalla painolla',

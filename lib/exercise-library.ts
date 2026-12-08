@@ -409,6 +409,16 @@ export const exerciseLibrary = [
     movementPattern: 'vertical-push',
   }),
   exercise({
+    id: 'single-arm-landmine-press',
+    name: 'Single-Arm Landmine Press',
+    measurement: 'repetitions',
+    primaryMuscles: ['front-delts'],
+    secondaryMuscles: ['triceps', 'chest'],
+    perSide: true,
+    equipment: ['barbell'],
+    movementPattern: 'vertical-push',
+  }),
+  exercise({
     id: 'barbell-overhead-press',
     name: 'Barbell Overhead Press',
     primaryMuscles: ['front-delts', 'side-delts'],

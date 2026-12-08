@@ -132,6 +132,15 @@ export default {
     'Hold begge føttene støttet og leggene mot puten.',
   'guide.sissy-squat-machine.mistakes.0':
     'Ikke sprett i bunnen eller la knærne falle innover.',
+  'guide.single-arm-landmine-press.scope': 'Stående landminepress med én arm',
+  'guide.single-arm-landmine-press.setup.0':
+    'Sett én fot litt foran den andre, og hold stangenden ved den ene skulderen.',
+  'guide.single-arm-landmine-press.movement.0':
+    'Press stangen skrått opp og frem med én hånd, og senk den kontrollert.',
+  'guide.single-arm-landmine-press.checks.0':
+    'Hold begge føttene i gulvet, kroppen rolig og den frie armen langs siden.',
+  'guide.single-arm-landmine-press.mistakes.0':
+    'Ikke vri kroppen eller skyv fra med beina. Tren begge sider.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Ettbeins rumensk markløft med manualer',
   'guide.single-leg-dumbbell-rdl.setup.0':

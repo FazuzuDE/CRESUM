@@ -256,6 +256,7 @@ describe('exercise asset specifications', () => {
             'plate-loaded-incline-chest-press',
             'plate-loaded-v-squat',
             'sissy-squat-machine',
+            'single-arm-landmine-press',
             'single-leg-dumbbell-rdl',
             'lying-dumbbell-triceps-extension',
             'bodyweight-floor-reverse-crunch',

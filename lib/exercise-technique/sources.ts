@@ -84,6 +84,12 @@ export const techniqueSources = {
     url: 'https://www.legendfitness.com/product/sissy-squat/',
     checkedOn: '2026-12-07',
   },
+  'nsca-split-stance-landmine-press': {
+    publisher: 'NSCA',
+    title: 'Single-Arm Split-Stance Landmine Press',
+    url: 'https://www.nsca.com/globalassets/education/tsac-report/tsac-report-67.pdf#page=31',
+    checkedOn: '2026-12-07',
+  },
   'ace-bodyweight-squat': {
     publisher: 'American Council on Exercise',
     title: 'Bodyweight Squat',

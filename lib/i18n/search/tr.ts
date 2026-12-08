@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'single-arm-landmine-press': [
+      'tek kol landmine press',
+      'ayakta tek taraflı landmine pres',
+      'tek elle landmine omuz presi',
+    ],
     'sissy-squat-machine': [
       'sissy squat makinesi',
       'sissy squat sehpası',

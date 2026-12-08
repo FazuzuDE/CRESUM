@@ -116,6 +116,15 @@ export default {
     '双臂交叉，屈膝缓慢下蹲，再站回原位。',
   'guide.sissy-squat-machine.checks.0': '双脚保持支撑，小腿不离开后垫。',
   'guide.sissy-squat-machine.mistakes.0': '底部不借反弹，不让膝盖向内扣。',
+  'guide.single-arm-landmine-press.scope': '站姿单臂地雷杆推举',
+  'guide.single-arm-landmine-press.setup.0':
+    '一脚略靠前，单手将杠铃末端握在肩旁。',
+  'guide.single-arm-landmine-press.movement.0':
+    '用一只手将杠铃向前上方推起，再慢慢放低。',
+  'guide.single-arm-landmine-press.checks.0':
+    '双脚踩稳，躯干保持稳定，空闲手臂放在体侧。',
+  'guide.single-arm-landmine-press.mistakes.0':
+    '不要转体，也不要借腿发力。两侧都训练。',
   'guide.single-leg-dumbbell-rdl.scope': '哑铃单腿罗马尼亚硬拉',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '双手各握一只哑铃，单脚站立，支撑腿膝盖微屈。',

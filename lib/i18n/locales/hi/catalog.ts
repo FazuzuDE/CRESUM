@@ -20,6 +20,7 @@ export default {
     'प्लेट वाली मशीन पर इन्क्लाइन चेस्ट प्रेस',
   'catalog.exercise.plate-loaded-v-squat': 'प्लेट वाली मशीन पर वी स्क्वाट',
   'catalog.exercise.sissy-squat-machine': 'मशीन पर सिसी स्क्वाट',
+  'catalog.exercise.single-arm-landmine-press': 'खड़े होकर एक हाथ का लैंडमाइन प्रेस',
   'catalog.exercise.single-leg-dumbbell-rdl': 'डंबल से एक पैर पर रोमानियन डेडलिफ्ट',
   'catalog.exercise.bodyweight-glute-bridge': 'बॉडीवेट ग्लूट ब्रिज',
   'catalog.exercise.bodyweight-squat': 'शरीर के वजन से स्क्वाट',

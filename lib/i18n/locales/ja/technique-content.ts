@@ -132,6 +132,15 @@ export default {
     '両足を足台につけ、ふくらはぎをパッドにつけたまま動きます。',
   'guide.sissy-squat-machine.mistakes.0':
     '一番下で反動を使わず、膝を内側に入れません。',
+  'guide.single-arm-landmine-press.scope': '立位片腕ランドマインプレス',
+  'guide.single-arm-landmine-press.setup.0':
+    '片足を少し前に置き、バーの先端を片側の肩のそばに構えます。',
+  'guide.single-arm-landmine-press.movement.0':
+    '片手でバーを斜め上前方へ押し、ゆっくり下ろします。',
+  'guide.single-arm-landmine-press.checks.0':
+    '両足を床につけ、胴体を安定させ、反対の腕は体の横に置きます。',
+  'guide.single-arm-landmine-press.mistakes.0':
+    '胴体をひねったり脚の反動を使ったりせず、左右とも行います。',
   'guide.single-leg-dumbbell-rdl.scope':
     'ダンベル・片脚ルーマニアンデッドリフト',
   'guide.single-leg-dumbbell-rdl.setup.0':

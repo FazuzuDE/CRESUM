@@ -25,6 +25,8 @@ export default {
   'catalog.exercise.plate-loaded-v-squat':
     'Sentadilla en V en máquina de discos',
   'catalog.exercise.sissy-squat-machine': 'Sentadilla sissy en máquina',
+  'catalog.exercise.single-arm-landmine-press':
+    'Press landmine de pie a un brazo',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Peso muerto rumano a una pierna con mancuernas',
   'catalog.exercise.bodyweight-glute-bridge':

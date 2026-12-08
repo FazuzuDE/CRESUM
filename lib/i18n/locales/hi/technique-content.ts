@@ -129,6 +129,15 @@ export default {
     'दोनों पैर टिके रखें और पिंडलियों को पैड से लगाए रखें।',
   'guide.sissy-squat-machine.mistakes.0':
     'नीचे से उछलें नहीं और घुटनों को अंदर न जाने दें।',
+  'guide.single-arm-landmine-press.scope': 'खड़े होकर एक हाथ का लैंडमाइन प्रेस',
+  'guide.single-arm-landmine-press.setup.0':
+    'एक पैर थोड़ा आगे रखें और बार का सिरा एक कंधे के पास पकड़ें।',
+  'guide.single-arm-landmine-press.movement.0':
+    'एक हाथ से बार ऊपर और आगे तिरछा धकेलें, फिर धीरे नीचे लाएँ।',
+  'guide.single-arm-landmine-press.checks.0':
+    'दोनों पैर टिके रखें, धड़ स्थिर और खाली बाँह बगल में रखें।',
+  'guide.single-arm-landmine-press.mistakes.0':
+    'धड़ न घुमाएँ और पैरों से धक्का न दें। दोनों तरफ करें।',
   'guide.single-leg-dumbbell-rdl.scope': 'डंबल से एक पैर पर रोमानियन डेडलिफ्ट',
   'guide.single-leg-dumbbell-rdl.setup.0':
     'हर हाथ में एक डंबल लें। एक पैर पर खड़े हों और उसका घुटना थोड़ा मोड़ें।',

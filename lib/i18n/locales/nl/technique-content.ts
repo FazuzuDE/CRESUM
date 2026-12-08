@@ -134,6 +134,15 @@ export default {
     'Houd beide voeten gesteund en je onderbenen tegen het kussen.',
   'guide.sissy-squat-machine.mistakes.0':
     'Veer onderin niet op en laat je knieën niet naar binnen vallen.',
+  'guide.single-arm-landmine-press.scope': 'Landmine press met één arm staand',
+  'guide.single-arm-landmine-press.setup.0':
+    'Zet één voet iets naar voren en houd het uiteinde van de stang bij één schouder.',
+  'guide.single-arm-landmine-press.movement.0':
+    'Duw de stang met één hand schuin omhoog en vooruit en laat haar beheerst zakken.',
+  'guide.single-arm-landmine-press.checks.0':
+    'Houd beide voeten op de grond, je romp stil en de vrije arm naast je lichaam.',
+  'guide.single-arm-landmine-press.mistakes.0':
+    'Draai je romp niet en zet niet af met je benen. Train beide kanten.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Eenbenige Roemeense deadlift met dumbbells',
   'guide.single-leg-dumbbell-rdl.setup.0':

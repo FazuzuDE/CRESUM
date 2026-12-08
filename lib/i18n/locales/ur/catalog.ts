@@ -20,6 +20,8 @@ export default {
     'پلیٹوں والی مشین پر انکلائن چیسٹ پریس',
   'catalog.exercise.plate-loaded-v-squat': 'پلیٹوں والی مشین پر وی اسکواٹ',
   'catalog.exercise.sissy-squat-machine': 'مشین پر سیسی اسکواٹ',
+  'catalog.exercise.single-arm-landmine-press':
+    'کھڑے ہو کر ایک بازو سے لینڈمائن پریس',
   'catalog.exercise.single-leg-dumbbell-rdl': 'ایک ٹانگ پر ڈمبل رومانی ڈیڈ لفٹ',
   'catalog.exercise.bodyweight-glute-bridge': 'جسمانی وزن سے گلوٹ برج',
   'catalog.exercise.bodyweight-squat': 'جسمانی وزن سے اسکواٹ',

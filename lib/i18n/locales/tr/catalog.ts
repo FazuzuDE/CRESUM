@@ -22,6 +22,8 @@ export default {
     'Plaka Yüklemeli Makinede Eğimli Göğüs Presi',
   'catalog.exercise.plate-loaded-v-squat': 'Plaka Yüklemeli Makinede V Squat',
   'catalog.exercise.sissy-squat-machine': 'Makinede Sissy Squat',
+  'catalog.exercise.single-arm-landmine-press':
+    'Ayakta Tek Kolla Landmine Pres',
   'catalog.exercise.single-leg-dumbbell-rdl':
     'Dambıllarla tek bacak Romen deadlift',
   'catalog.exercise.bodyweight-glute-bridge': 'Vücut ağırlığıyla kalça köprüsü',

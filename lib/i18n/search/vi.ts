@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'single-arm-landmine-press': [
+      'landmine press một tay',
+      'đẩy vai landmine đơn tay',
+      'đẩy landmine một bên đứng',
+    ],
     'sissy-squat-machine': [
       'máy sissy squat',
       'ghế sissy squat',

@@ -133,6 +133,15 @@ export default {
     'Jaga kedua kaki tetap bertumpu dan betis menyentuh bantalan.',
   'guide.sissy-squat-machine.mistakes.0':
     'Jangan memantul di bawah atau membiarkan lutut masuk ke dalam.',
+  'guide.single-arm-landmine-press.scope': 'Landmine Press Satu Lengan Berdiri',
+  'guide.single-arm-landmine-press.setup.0':
+    'Letakkan satu kaki sedikit di depan dan pegang ujung palang di dekat satu bahu.',
+  'guide.single-arm-landmine-press.movement.0':
+    'Dorong palang dengan satu tangan ke arah atas dan depan, lalu turunkan perlahan.',
+  'guide.single-arm-landmine-press.checks.0':
+    'Jaga kedua kaki menapak, badan tetap stabil, dan lengan bebas di samping tubuh.',
+  'guide.single-arm-landmine-press.mistakes.0':
+    'Jangan memutar badan atau mendorong dengan kaki. Latih kedua sisi.',
   'guide.single-leg-dumbbell-rdl.scope':
     'Deadlift Rumania satu kaki dengan dumbel',
   'guide.single-leg-dumbbell-rdl.setup.0':

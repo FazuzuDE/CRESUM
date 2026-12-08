@@ -131,6 +131,15 @@ export default {
     '양발은 발판에 놓고 종아리는 패드에 댑니다.',
   'guide.sissy-squat-machine.mistakes.0':
     '아래에서 반동을 쓰거나 무릎을 안쪽으로 모으지 않습니다.',
+  'guide.single-arm-landmine-press.scope': '서서 한 팔 랜드마인 프레스',
+  'guide.single-arm-landmine-press.setup.0':
+    '한 발을 약간 앞에 놓고 바 끝을 한쪽 어깨 가까이 잡습니다.',
+  'guide.single-arm-landmine-press.movement.0':
+    '한 손으로 바를 위쪽 대각선 앞으로 밀고 천천히 내립니다.',
+  'guide.single-arm-landmine-press.checks.0':
+    '양발을 바닥에 붙이고 몸통을 고정하며 빈 팔은 몸 옆에 둡니다.',
+  'guide.single-arm-landmine-press.mistakes.0':
+    '몸을 비틀거나 다리로 밀어 올리지 말고 양쪽을 모두 운동합니다.',
   'guide.single-leg-dumbbell-rdl.scope': '덤벨 싱글 레그 루마니안 데드리프트',
   'guide.single-leg-dumbbell-rdl.setup.0':
     '양손에 덤벨을 하나씩 들고 한 발로 섭니다. 지지하는 다리의 무릎을 살짝 굽힙니다.',
