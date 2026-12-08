@@ -348,6 +348,20 @@ import roProgress from './locales/ro/progress';
 import roSharing from './locales/ro/sharing';
 import roTechniqueContent from './locales/ro/technique-content';
 import roWorkout from './locales/ro/workout';
+import msCatalog from './locales/ms/catalog';
+import msCommon from './locales/ms/common';
+import msEditor from './locales/ms/editor';
+import msEquipment from './locales/ms/equipment';
+import msHistory from './locales/ms/history';
+import msHome from './locales/ms/home';
+import msLibrary from './locales/ms/library';
+import msOnboarding from './locales/ms/onboarding';
+import msProfile from './locales/ms/profile';
+import msProgramTechnique from './locales/ms/program-technique';
+import msProgress from './locales/ms/progress';
+import msSharing from './locales/ms/sharing';
+import msTechniqueContent from './locales/ms/technique-content';
+import msWorkout from './locales/ms/workout';
 import ptBREquipment from './locales/pt-BR/equipment';
 import ptBRSharing from './locales/pt-BR/sharing';
 import ptBRProfile from './locales/pt-BR/profile';
@@ -958,12 +972,29 @@ const ro = {
   ...roTechniqueContent,
   ...roWorkout,
 };
+const ms = {
+  ...msCatalog,
+  ...msCommon,
+  ...msEditor,
+  ...msEquipment,
+  ...msHistory,
+  ...msHome,
+  ...msLibrary,
+  ...msOnboarding,
+  ...msProfile,
+  ...msProgramTechnique,
+  ...msProgress,
+  ...msSharing,
+  ...msTechniqueContent,
+  ...msWorkout,
+};
 export type MessageValue =
   string | Readonly<Partial<Record<Intl.LDMLPluralRule, string>>>;
 export type MessageCatalog = Readonly<Record<string, MessageValue>>;
 export const catalogs = {
   en,
   ro,
+  ms,
   ru,
   de,
   fr,

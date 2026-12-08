@@ -59,9 +59,10 @@ const strictCopyLocales = [
   'cs',
   'pt-PT',
   'ro',
+  'ms',
 ];
 
-const sourceReviewedLocales = ['nb', 'fi', 'da', 'cs', 'pt-PT', 'ro'];
+const sourceReviewedLocales = ['nb', 'fi', 'da', 'cs', 'pt-PT', 'ro', 'ms'];
 
 function validateReviewedSource(locale, current, reviewed) {
   return Object.keys({ ...current, ...reviewed })
