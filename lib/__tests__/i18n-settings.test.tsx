@@ -35,6 +35,7 @@ it('opens at the effective language, stages wheel choices, and saves only with D
   expect(view!.root.findByType(AppPicker).props.cyclic).toBe(true);
   expect(view!.root.findByType(AppPicker).props.columns[0]).toEqual([
     '🇮🇩  Bahasa Indonesia',
+    '🇲🇾  Bahasa Melayu',
     '🇨🇿  Čeština',
     '🇩🇰  Dansk',
     '🇩🇪  Deutsch',
@@ -121,6 +122,8 @@ it.each([
   ['sv-FI', '🇸🇪  Svenska'],
   ['ro-RO', '🇷🇴  Română'],
   ['ro-MD', '🇷🇴  Română'],
+  ['ms-MY', '🇲🇾  Bahasa Melayu'],
+  ['ms-BN', '🇲🇾  Bahasa Melayu'],
 ])(
   'centers the resolved device language for %s without saving',
   async (tag, expectedRow) => {

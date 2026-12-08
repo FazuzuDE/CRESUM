@@ -24,6 +24,12 @@ export const localeRegistry = {
     direction: 'ltr',
     released: false,
   },
+  ms: {
+    flag: '🇲🇾',
+    nativeName: 'Bahasa Melayu',
+    direction: 'ltr',
+    released: false,
+  },
   ro: { flag: '🇷🇴', nativeName: 'Română', direction: 'ltr', released: false },
   en: { flag: '🇬🇧', nativeName: 'English', direction: 'ltr', released: true },
   ru: { flag: '🇷🇺', nativeName: 'Русский', direction: 'ltr', released: false },

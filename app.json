@@ -57,6 +57,7 @@
       "package": "com.fitflow.app"
     },
     "locales": {
+      "ms": "./lib/i18n/locales/ms/native.json",
       "ro": "./lib/i18n/locales/ro/native.json",
       "pt-PT": "./lib/i18n/locales/pt-PT/native.json",
       "nb": "./lib/i18n/locales/nb/native.json",

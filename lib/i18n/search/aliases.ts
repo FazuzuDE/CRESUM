@@ -2,6 +2,7 @@ import type { AppLocale } from '../registry';
 import type { SearchAliasCatalog } from './types';
 import en from './en';
 import ro from './ro';
+import ms from './ms';
 import ru from './ru';
 import de from './de';
 import fr from './fr';
@@ -54,6 +55,7 @@ export const searchAliases: Record<AppLocale, SearchAliasCatalog> = {
   th,
   en,
   ro,
+  ms,
   ru,
   de,
   fr,

@@ -1,0 +1,5 @@
+{
+  "ios": {
+    "NSCameraUsageDescription": "Benarkan CRESUM menggunakan kamera untuk mengimbas kod QR pelan latihan."
+  }
+}

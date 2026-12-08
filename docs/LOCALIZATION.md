@@ -1266,3 +1266,20 @@ check the history plural forms for 1, 2 and 20, and test QR camera permission
 on iOS. Check narrow layouts with large text. Record web, physical-device and
 independent linguistic acceptance separately; do not mark any of those gates
 as passed on the strength of the automated localization contracts alone.
+
+## Malay (Bahasa Melayu)
+
+The Latin-script Malay catalog serves Malaysia and Brunei. The device language
+resolver maps ms, ms-MY and ms-BN to ms and keeps Indonesian separate. Manual
+selection persists across reopens. Malay uses invariant count grammar and the
+app's generic Malay locale displays a decimal point; input accepts both a point
+and a comma. A separate Brunei number-format setting and Jawi are not included.
+Older public plans retain their English metadata when a Malay translation is not
+supplied.
+
+The offline catalog covers equipment, attachments, muscle groups and exact
+exercise variants. In test and signed builds, verify manual/System language
+switching, a draft workout after relaunch, searching a Malay phrase and an English
+gym term, decimal input, and the localized QR camera prompt on physical iPhone
+and Android. Check narrow layouts with large text. Record browser, native and
+independent linguistic acceptance separately.

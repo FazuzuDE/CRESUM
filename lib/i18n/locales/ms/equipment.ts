@@ -1,0 +1,47 @@
+export default {
+  'equipment.save': 'Simpan',
+  'equipment.shortStraightBar': 'Palang lurus pendek',
+  'equipment.rope': 'Pemegang tali',
+  'equipment.singleHandle': 'Pemegang tunggal',
+  'equipment.ankleStrap': 'Tali buku lali',
+  'equipment.catalog': 'Katalog peralatan',
+  'equipment.illustratedDefault': 'Peralatan dalam ilustrasi',
+  'equipment.personalSelection': 'Pilihan peralatan anda',
+  'equipment.stationName': 'Tarikan blok atas (lat pulldown)',
+  'equipment.configureSets': 'Set',
+  'equipment.plannedReps': 'Ulangan yang dirancang',
+  'equipment.addSets': 'Tambah set',
+  'equipment.valuesError':
+    'Pilih pemegang dan masukkan 1–20 set dengan berat serta bilangan ulangan yang sah.',
+  'equipment.duplicate':
+    'Variasi ini sudah ada di luar kumpulan ini. Buka senaman tersebut untuk mengeditnya.',
+  'equipment.saveError':
+    'Tidak dapat menyimpan. Tetapan anda masih ada; cuba lagi.',
+  'equipment.rowWeight': 'Berat bagi set {{index}}',
+  'equipment.rowReps': 'Ulangan bagi set {{index}}',
+  'equipment.removeRow': 'Alih keluar set {{index}} yang dirancang',
+  'equipment.removeBlock': 'Alih keluar kumpulan set untuk pemegang ini',
+  'equipment.addGroup': 'Tambah kumpulan pada sesi latihan',
+  'equipment.cancel': 'Kembali',
+  'equipment.changeAttachment': 'Tukar aksesori untuk set seterusnya',
+  'equipment.syncPending':
+    'Kumpulan set mengikut aksesori disimpan pada peranti ini. Sokongan awan memerlukan kemas kini; sesi latihan lain masih boleh disegerakkan.',
+  'equipment.sharePending':
+    'Pelan ini disimpan pada peranti ini. Pelayan perlu dikemas kini sebelum kumpulan set mengikut aksesori boleh diterbitkan.',
+  'equipment.handle': 'Pemegang',
+  'equipment.accessories': 'Aksesori',
+  'equipment.compact': 'Pemegang ergonomik pendek',
+  'equipment.vHandle': 'Pemegang berbentuk V',
+  'equipment.wideBar': 'Palang lebar',
+  'equipment.closeNeutral': 'Genggaman neutral rapat',
+  'equipment.widePronated':
+    'Genggaman lebar dengan tapak tangan menghadap ke hadapan',
+  'equipment.none': 'Tanpa aksesori tambahan',
+  'equipment.notRequired': 'Aksesori tambahan tidak diperlukan',
+  'equipment.choose': 'Pilih pemegang',
+  'equipment.change': 'Tukar peralatan: {{name}}',
+  'equipment.chooseHint': 'Membuka senarai peralatan yang serasi',
+  'equipment.close': 'Tutup pilihan peralatan',
+  'equipment.unavailable': 'Peralatan tidak tersedia',
+  'equipment.imageUnavailable': 'Imej tidak tersedia',
+} as const;

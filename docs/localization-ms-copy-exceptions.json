@@ -1,0 +1,110 @@
+{
+  "catalog.equipment.kettlebell": {
+    "text": "Kettlebell",
+    "reason": "Recognizable gym loan term, intentionally retained; Malay alternatives are supplied in offline search."
+  },
+  "catalog.equipment.treadmill-machine": {
+    "text": "Treadmill",
+    "reason": "Recognizable gym loan term, intentionally retained; Malay alternatives are supplied in offline search."
+  },
+  "catalog.exercise.bird-dog": {
+    "text": "Bird dog",
+    "reason": "Recognizable gym loan term, intentionally retained; Malay alternatives are supplied in offline search."
+  },
+  "catalog.exercise.dead-bug": {
+    "text": "Dead bug",
+    "reason": "Recognizable gym loan term, intentionally retained; Malay alternatives are supplied in offline search."
+  },
+  "catalog.exercise.plank": {
+    "text": "Plank",
+    "reason": "Recognizable gym loan term, intentionally retained; Malay alternatives are supplied in offline search."
+  },
+  "catalog.muscle.gluteus-medius": {
+    "text": "Gluteus medius",
+    "reason": "International anatomical term written in Latin, intentionally retained."
+  },
+  "catalog.muscle.gluteus-minimus": {
+    "text": "Gluteus minimus",
+    "reason": "International anatomical term written in Latin, intentionally retained."
+  },
+  "catalog.muscle.infraspinatus": {
+    "text": "Infraspinatus",
+    "reason": "International anatomical term written in Latin, intentionally retained."
+  },
+  "common.setCount.other": {
+    "text": "{{count, number}} set",
+    "reason": "Set is a Malay training term of the same spelling; Malay does not add a plural suffix after a numeral."
+  },
+  "conflict.set": {
+    "text": "Set {{number}}",
+    "reason": "Set is a Malay training term of the same spelling; Malay does not add a plural suffix after a numeral."
+  },
+  "conflict.setValue": {
+    "text": "{{weight}} kg × {{reps}} · {{status}}",
+    "reason": "The text consists of SI units, numbers or localized substitutions."
+  },
+  "conflict.setValueBoth": {
+    "text": "{{weight}} kg × {{reps}} / {{other}} · {{status}}",
+    "reason": "The text consists of SI units, numbers or localized substitutions."
+  },
+  "editor.setCount.other": {
+    "text": "{{count, number}} set",
+    "reason": "Set is a Malay training term of the same spelling; Malay does not add a plural suffix after a numeral."
+  },
+  "entry.title": {
+    "text": "Set {{index}}",
+    "reason": "Set is a Malay training term of the same spelling; Malay does not add a plural suffix after a numeral."
+  },
+  "history.set": {
+    "text": "Set {{index, number}} · {{weight}} {{weightUnit}} × {{reps}}",
+    "reason": "Set is a Malay training term of the same spelling; Malay does not add a plural suffix after a numeral."
+  },
+  "home.tonnes": {
+    "text": "{{value}} t",
+    "reason": "The text consists of SI units, numbers or localized substitutions."
+  },
+  "muscle.setRole": {
+    "text": "Set {{index, number}} · {{role}}",
+    "reason": "Set is a Malay training term of the same spelling; Malay does not add a plural suffix after a numeral."
+  },
+  "onboarding.cm": {
+    "text": "cm",
+    "reason": "The text consists of SI units, numbers or localized substitutions."
+  },
+  "onboarding.kg": {
+    "text": "kg",
+    "reason": "The text consists of SI units, numbers or localized substitutions."
+  },
+  "onboarding.welcomeOk": {
+    "text": "OK",
+    "reason": "Conventional universal confirmation button."
+  },
+  "profile.dataSection": {
+    "text": "Data",
+    "reason": "Data is the standard Malay noun and is spelled as in English."
+  },
+  "progress.kg": {
+    "text": "kg",
+    "reason": "The text consists of SI units, numbers or localized substitutions."
+  },
+  "sharing.sets.other": {
+    "text": "{{count}} set",
+    "reason": "Set is a Malay training term of the same spelling; Malay does not add a plural suffix after a numeral."
+  },
+  "sharing.weight": {
+    "text": "{{weight}} kg",
+    "reason": "The text consists of SI units, numbers or localized substitutions."
+  },
+  "workout.savedSummary.other": {
+    "text": "{{count, number}} set · {{volume}} {{weightUnit}} · {{time}}",
+    "reason": "Set is a Malay training term of the same spelling; Malay does not add a plural suffix after a numeral."
+  },
+  "workout.summary.other": {
+    "text": "{{completed}}/{{count}} set · {{volume}} {{weightUnit}}",
+    "reason": "Set is a Malay training term of the same spelling; Malay does not add a plural suffix after a numeral."
+  },
+  "workout.tableSet": {
+    "text": "SET",
+    "reason": "Set is a Malay training term of the same spelling; Malay does not add a plural suffix after a numeral."
+  }
+}
