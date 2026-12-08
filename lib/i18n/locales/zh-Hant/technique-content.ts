@@ -1287,4 +1287,13 @@ export default {
   'guide.standing-cable-hip-abduction.checks.0':
     '保持骨盆水平、軀幹穩定，左右分開計次。',
   'guide.standing-cable-hip-abduction.mistakes.0': '不要擺動身體或猛拉繩索。',
+  'guide.standing-cable-hip-adduction.scope': '站姿低滑輪纜繩髖內收',
+  'guide.standing-cable-hip-adduction.setup.0':
+    '側身站在低滑輪旁，將綁帶固定在靠近滑輪的腳踝上方。',
+  'guide.standing-cable-hip-adduction.movement.0':
+    '將訓練腿從支撐腿前方往內收，再慢慢回到起始位置。',
+  'guide.standing-cable-hip-adduction.checks.0':
+    '保持骨盆和軀幹穩定，左右分開計次。',
+  'guide.standing-cable-hip-adduction.mistakes.0':
+    '不要借力甩腿、轉動骨盆或移動支撐腳。',
 } as const;

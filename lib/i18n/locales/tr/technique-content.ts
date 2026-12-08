@@ -1512,4 +1512,14 @@ export default {
     'Pelvisi düz, gövdeyi sabit tutun. Her tarafı ayrı sayın.',
   'guide.standing-cable-hip-abduction.mistakes.0':
     'Gövdeyi sallamayın ve kabloyu aniden çekmeyin.',
+  'guide.standing-cable-hip-adduction.scope':
+    'Alt makarada ayakta kalça adduksiyonu',
+  'guide.standing-cable-hip-adduction.setup.0':
+    'Makaraya yan dönün. Kayışı makaraya yakın bileğin hemen üstüne takın.',
+  'guide.standing-cable-hip-adduction.movement.0':
+    'Çalışan bacağı destek bacağının önünden içe çekin, sonra yavaşça geri dönün.',
+  'guide.standing-cable-hip-adduction.checks.0':
+    'Pelvisi ve gövdeyi sabit tutun. Her tarafı ayrı sayın.',
+  'guide.standing-cable-hip-adduction.mistakes.0':
+    'Savurmayın, kalçayı döndürmeyin ve destek ayağını oynatmayın.',
 } as const;

@@ -218,4 +218,6 @@ export default {
   'catalog.exercise.plate-loaded-shrug-machine': 'प्लेट-लोडेड मशीनवर उभे राहून श्रग',
   'catalog.exercise.standing-cable-hip-abduction':
     'लो पुलीवर उभे राहून हिप अब्डक्शन',
+  'catalog.exercise.standing-cable-hip-adduction':
+    'उभे राहून खालच्या पुलीने हिप अॅडक्शन',
 } as const;

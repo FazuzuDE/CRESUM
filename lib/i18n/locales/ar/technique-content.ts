@@ -1403,4 +1403,14 @@ export default {
     'أبقِ الحوض مستويًا والجذع ثابتًا. احسب لكل جانب على حدة.',
   'guide.standing-cable-hip-abduction.mistakes.0':
     'لا تؤرجح الجذع أو تشدّ الكابل بعنف.',
+  'guide.standing-cable-hip-adduction.scope':
+    'تقريب الورك واقفًا بالكابل السفلي',
+  'guide.standing-cable-hip-adduction.setup.0':
+    'قف بجانب البكرة السفلية وثبّت الحزام فوق كاحل الساق الأقرب إليها.',
+  'guide.standing-cable-hip-adduction.movement.0':
+    'اسحب الساق للداخل أمام ساق الارتكاز ثم أعدها ببطء.',
+  'guide.standing-cable-hip-adduction.checks.0':
+    'ثبّت الحوض والجذع، واحسب التكرارات لكل جانب على حدة.',
+  'guide.standing-cable-hip-adduction.mistakes.0':
+    'لا تؤرجح الساق ولا تلف الحوض أو تحرّك قدم الارتكاز.',
 } as const;

@@ -239,4 +239,6 @@ export default {
     'Seisten tehtävä hartiankohotus levypainolaitteessa',
   'catalog.exercise.standing-cable-hip-abduction':
     'Lonkan loitonnus seisten alataljassa',
+  'catalog.exercise.standing-cable-hip-adduction':
+    'Lonkan lähennys seisten alataljassa',
 } as const;

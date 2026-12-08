@@ -1397,4 +1397,13 @@ export default {
     'తుంటిని సమంగా, మొండెంను స్థిరంగా ఉంచండి. ప్రతి వైపు విడిగా లెక్కించండి.',
   'guide.standing-cable-hip-abduction.mistakes.0':
     'మొండెంను ఊపవద్దు, కేబుల్‌ను ఒక్కసారిగా లాగవద్దు.',
+  'guide.standing-cable-hip-adduction.scope': 'లో పుల్లీతో నిలబడి కేబుల్ హిప్ అడక్షన్',
+  'guide.standing-cable-hip-adduction.setup.0':
+    'లో పుల్లీకి పక్కగా నిలబడి, దగ్గరగా ఉన్న చీలమండ పైన పట్టీ కట్టండి.',
+  'guide.standing-cable-hip-adduction.movement.0':
+    'పట్టీ ఉన్న కాలును ఆధారపు కాలు ముందు నుంచి లోపలికి లాగి, నెమ్మదిగా వెనక్కి తీసుకురండి.',
+  'guide.standing-cable-hip-adduction.checks.0':
+    'నడుము, మొండెం స్థిరంగా ఉంచండి. రెండు వైపులా విడిగా లెక్కించండి.',
+  'guide.standing-cable-hip-adduction.mistakes.0':
+    'కాలును ఊపవద్దు, నడుమును తిప్పవద్దు, ఆధారపు పాదాన్ని కదపవద్దు.',
 } as const;

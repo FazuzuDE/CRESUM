@@ -1606,4 +1606,14 @@ export default {
     'Mantém a bacia nivelada e o tronco imóvel. Conta as repetições por lado.',
   'guide.standing-cable-hip-abduction.mistakes.0':
     'Não balances o tronco nem puxes aos solavancos.',
+  'guide.standing-cable-hip-adduction.scope':
+    'Adução da anca em pé na polia baixa',
+  'guide.standing-cable-hip-adduction.setup.0':
+    'Coloca-te de lado para a polia baixa. Prende a cinta acima do tornozelo mais próximo.',
+  'guide.standing-cable-hip-adduction.movement.0':
+    'Leva a perna para dentro, à frente da perna de apoio, e regressa devagar.',
+  'guide.standing-cable-hip-adduction.checks.0':
+    'Mantém a bacia e o tronco estáveis. Conta cada lado separadamente.',
+  'guide.standing-cable-hip-adduction.mistakes.0':
+    'Não uses balanço, não rodes a bacia nem desloques o pé de apoio.',
 } as const;

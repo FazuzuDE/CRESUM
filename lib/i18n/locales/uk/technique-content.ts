@@ -1615,4 +1615,14 @@ export default {
     'Тримайте таз рівно, тулуб нерухомо. Рахуйте окремо для кожної ноги.',
   'guide.standing-cable-hip-abduction.mistakes.0':
     'Не розгойдуйте тулуб і не смикайте трос.',
+  'guide.standing-cable-hip-adduction.scope':
+    'Приведення стегна стоячи на нижньому блоці',
+  'guide.standing-cable-hip-adduction.setup.0':
+    'Станьте боком. Закріпіть манжету трохи вище щиколотки ближчої до блока ноги.',
+  'guide.standing-cable-hip-adduction.movement.0':
+    'Приведіть робочу ногу досередини перед опорною і повільно поверніть назад.',
+  'guide.standing-cable-hip-adduction.checks.0':
+    'Тримайте таз і тулуб нерухомо. Рахуйте окремо для кожної ноги.',
+  'guide.standing-cable-hip-adduction.mistakes.0':
+    'Не розгойдуйтеся, не розвертайте таз і не переставляйте опорну стопу.',
 } as const;

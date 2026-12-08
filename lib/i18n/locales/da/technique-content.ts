@@ -1598,4 +1598,14 @@ export default {
     'Hold bækkenet vandret og overkroppen i ro. Tæl pr. side.',
   'guide.standing-cable-hip-abduction.mistakes.0':
     'Sving ikke med kroppen, og ryk ikke i kablet.',
+  'guide.standing-cable-hip-adduction.scope':
+    'Stående hofteadduktion i kabelmaskine',
+  'guide.standing-cable-hip-adduction.setup.0':
+    'Stå med siden til den nederste trisse. Spænd manchetten lige over den nærmeste ankel.',
+  'guide.standing-cable-hip-adduction.movement.0':
+    'Før arbejdsbenet indad foran støttebenet, og vend langsomt tilbage.',
+  'guide.standing-cable-hip-adduction.checks.0':
+    'Hold bækken og overkrop i ro. Tæl hver side separat.',
+  'guide.standing-cable-hip-adduction.mistakes.0':
+    'Undgå at svinge, dreje hoften eller flytte støttefoden.',
 } as const;

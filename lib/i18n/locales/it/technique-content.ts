@@ -1585,4 +1585,14 @@ export default {
     'Mantieni il bacino in piano e il busto fermo. Conta le ripetizioni per lato.',
   'guide.standing-cable-hip-abduction.mistakes.0':
     'Non oscillare con il busto e non strattonare il cavo.',
+  'guide.standing-cable-hip-adduction.scope':
+    'Adduzione dell’anca in piedi al cavo basso',
+  'guide.standing-cable-hip-adduction.setup.0':
+    'Mettiti di fianco al cavo basso. Fissa la cavigliera sopra la caviglia più vicina.',
+  'guide.standing-cable-hip-adduction.movement.0':
+    'Porta la gamba verso l’interno davanti a quella d’appoggio, poi torna lentamente.',
+  'guide.standing-cable-hip-adduction.checks.0':
+    'Mantieni stabili bacino e tronco. Conta le ripetizioni per lato.',
+  'guide.standing-cable-hip-adduction.mistakes.0':
+    'Non prendere slancio, ruotare il bacino o spostare il piede d’appoggio.',
 } as const;

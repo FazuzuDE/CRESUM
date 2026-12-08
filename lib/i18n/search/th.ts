@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-cable-hip-adduction': [
+      'หุบขาด้วยสายเคเบิล',
+      'ดึงขาเข้าด้านในด้วยรอกต่ำ',
+      'ต้นขาด้านในด้วยเคเบิล',
+    ],
     'standing-cable-hip-abduction': [
       'กางสะโพกด้วยเคเบิล',
       'ยืนกางขาด้วยสายเคเบิล',

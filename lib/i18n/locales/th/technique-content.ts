@@ -1293,4 +1293,13 @@ export default {
   'guide.standing-cable-hip-abduction.checks.0':
     'ให้เชิงกรานอยู่ระดับและลำตัวนิ่ง นับแยกแต่ละข้าง',
   'guide.standing-cable-hip-abduction.mistakes.0': 'อย่าโยกลำตัวหรือกระชากสาย',
+  'guide.standing-cable-hip-adduction.scope': 'ยืนหุบสะโพกด้วยสายเคเบิลรอกต่ำ',
+  'guide.standing-cable-hip-adduction.setup.0':
+    'ยืนหันข้างให้รอกต่ำ รัดสายเหนือข้อเท้าข้างที่อยู่ใกล้รอก',
+  'guide.standing-cable-hip-adduction.movement.0':
+    'ดึงขาที่รัดสายเข้าด้านในผ่านด้านหน้าขาข้างที่รับน้ำหนัก แล้วค่อย ๆ กลับ',
+  'guide.standing-cable-hip-adduction.checks.0':
+    'ให้เชิงกรานและลำตัวนิ่ง นับแยกแต่ละข้าง',
+  'guide.standing-cable-hip-adduction.mistakes.0':
+    'อย่าเหวี่ยงขา บิดสะโพก หรือขยับเท้าข้างที่รับน้ำหนัก',
 } as const;

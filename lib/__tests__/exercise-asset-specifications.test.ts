@@ -226,6 +226,7 @@ describe('exercise asset specifications', () => {
             'captains-chair-knee-raise',
             'machine-hip-abduction',
             'standing-cable-hip-abduction',
+            'standing-cable-hip-adduction',
             'machine-hack-squat',
             'cable-rope-face-pull',
             'cable-rope-pull-through',

@@ -261,4 +261,6 @@ export default {
     'Szrugsy stojąc na maszynie na talerze',
   'catalog.exercise.standing-cable-hip-abduction':
     'Odwodzenie nogi w bok na dolnym wyciągu',
+  'catalog.exercise.standing-cable-hip-adduction':
+    'Przywodzenie biodra stojąc na wyciągu dolnym',
 } as const;

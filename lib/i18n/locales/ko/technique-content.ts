@@ -1529,4 +1529,13 @@ export default {
     '골반은 수평으로, 몸통은 고정하고 좌우를 따로 셉니다.',
   'guide.standing-cable-hip-abduction.mistakes.0':
     '몸통을 흔들거나 케이블을 급하게 당기지 않습니다.',
+  'guide.standing-cable-hip-adduction.scope': '스탠딩 케이블 고관절 내전',
+  'guide.standing-cable-hip-adduction.setup.0':
+    '낮은 도르래에 옆으로 서서 가까운 쪽 발목 바로 위에 스트랩을 채웁니다.',
+  'guide.standing-cable-hip-adduction.movement.0':
+    '스트랩을 찬 다리를 지지 다리 앞으로 지나가게 안쪽으로 당긴 뒤 천천히 돌아옵니다.',
+  'guide.standing-cable-hip-adduction.checks.0':
+    '골반과 몸통을 안정시키고 좌우를 따로 셉니다.',
+  'guide.standing-cable-hip-adduction.mistakes.0':
+    '반동을 쓰거나 골반을 돌리거나 지지하는 발을 움직이지 않습니다.',
 } as const;

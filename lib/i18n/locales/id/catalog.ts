@@ -239,4 +239,6 @@ export default {
     'Angkat bahu berdiri di mesin beban pelat',
   'catalog.exercise.standing-cable-hip-abduction':
     'Abduksi pinggul berdiri dengan kabel rendah',
+  'catalog.exercise.standing-cable-hip-adduction':
+    'Adduksi pinggul berdiri dengan kabel',
 } as const;

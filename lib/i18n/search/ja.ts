@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Search vocabulary only; canonical identities and saved user text stay intact.
   exercise: {
+    'standing-cable-hip-adduction': [
+      'ケーブルヒップアダクション',
+      '立位ケーブル内転',
+      'ケーブルで内もも',
+    ],
     'standing-cable-hip-abduction': [
       'ケーブルでの股関節外転',
       '立位ケーブルアブダクション',

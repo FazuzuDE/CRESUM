@@ -1537,4 +1537,13 @@ export default {
     '骨盤を水平に保ち、上体は動かさず左右別々に回数を数えます。',
   'guide.standing-cable-hip-abduction.mistakes.0':
     '上体を振ったりケーブルを勢いよく引いたりしないでください。',
+  'guide.standing-cable-hip-adduction.scope': '立位ケーブル股関節内転',
+  'guide.standing-cable-hip-adduction.setup.0':
+    '低いプーリーに横向きに立ち、近い側の足首のすぐ上にカフを付けます。',
+  'guide.standing-cable-hip-adduction.movement.0':
+    'カフ側の脚を軸脚の前を通して内側へ寄せ、ゆっくり戻します。',
+  'guide.standing-cable-hip-adduction.checks.0':
+    '骨盤と胴体を安定させ、左右別々に回数を数えます。',
+  'guide.standing-cable-hip-adduction.mistakes.0':
+    '反動を使わず、骨盤をひねったり軸足を動かしたりしないでください。',
 } as const;

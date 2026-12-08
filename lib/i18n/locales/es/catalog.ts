@@ -254,4 +254,6 @@ export default {
     'Encogimientos de hombros de pie en máquina de discos',
   'catalog.exercise.standing-cable-hip-abduction':
     'Abducción de cadera de pie en polea baja',
+  'catalog.exercise.standing-cable-hip-adduction':
+    'Aducción de cadera de pie en polea baja',
 } as const;

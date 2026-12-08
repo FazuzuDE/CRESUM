@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-cable-hip-adduction': [
+      'addukce kyčle na kladce',
+      'přítah nohy dovnitř na kladce',
+      'vnitřní stehna na kladce',
+    ],
     'standing-cable-hip-abduction': [
       'abdukce kyčle na kladce',
       'unožování na kladce',

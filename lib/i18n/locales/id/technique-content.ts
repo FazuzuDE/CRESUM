@@ -1575,4 +1575,14 @@ export default {
     'Jaga panggul rata dan badan diam. Hitung repetisi tiap sisi.',
   'guide.standing-cable-hip-abduction.mistakes.0':
     'Jangan mengayun atau menyentak kabel.',
+  'guide.standing-cable-hip-adduction.scope':
+    'Adduksi pinggul berdiri dengan kabel',
+  'guide.standing-cable-hip-adduction.setup.0':
+    'Berdiri menyamping. Pasang manset tepat di atas pergelangan kaki yang paling dekat ke katrol.',
+  'guide.standing-cable-hip-adduction.movement.0':
+    'Tarik kaki itu ke dalam melintasi depan kaki tumpu, lalu kembali perlahan.',
+  'guide.standing-cable-hip-adduction.checks.0':
+    'Jaga panggul dan badan stabil. Hitung tiap sisi secara terpisah.',
+  'guide.standing-cable-hip-adduction.mistakes.0':
+    'Jangan mengayun, memutar pinggul, atau menggeser kaki tumpu.',
 } as const;

@@ -1420,4 +1420,14 @@ export default {
     'শ্রোণি সমতলে ও ধড় স্থির রাখুন। দুই পাশ আলাদা গুনুন।',
   'guide.standing-cable-hip-abduction.mistakes.0':
     'ধড় দোলাবেন না এবং কেবলে ঝাঁকুনি দেবেন না।',
+  'guide.standing-cable-hip-adduction.scope':
+    'লো পুলিতে দাঁড়িয়ে কেবল হিপ অ্যাডাকশন',
+  'guide.standing-cable-hip-adduction.setup.0':
+    'লো পুলির পাশে দাঁড়ান। কাছের পায়ের গোড়ালির ঠিক ওপরে স্ট্র্যাপ বাঁধুন।',
+  'guide.standing-cable-hip-adduction.movement.0':
+    'স্ট্র্যাপ বাঁধা পা ভর দেওয়া পায়ের সামনে দিয়ে ভেতরে টানুন, তারপর ধীরে ফিরুন।',
+  'guide.standing-cable-hip-adduction.checks.0':
+    'শ্রোণি ও ধড় স্থির রাখুন। দুই পাশ আলাদা গুনুন।',
+  'guide.standing-cable-hip-adduction.mistakes.0':
+    'পা দোলাবেন না, কোমর ঘোরাবেন না, ভর দেওয়া পা সরাবেন না।',
 } as const;

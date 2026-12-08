@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 export default {
   // Discovery vocabulary only; stable IDs and historical names are untouched.
   exercise: {
+    'standing-cable-hip-adduction': [
+      'khép chân với cáp',
+      'kéo cáp khép đùi',
+      'tập đùi trong với ròng rọc thấp',
+    ],
     'standing-cable-hip-abduction': [
       'dạng hông đứng với cáp',
       'đá chân sang ngang với cáp thấp',

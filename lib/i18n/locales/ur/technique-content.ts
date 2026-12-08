@@ -1542,4 +1542,14 @@ export default {
     'حوض کو برابر اور دھڑ کو ساکن رکھیں۔ ہر طرف الگ گنیں۔',
   'guide.standing-cable-hip-abduction.mistakes.0':
     'دھڑ کو نہ جھلائیں اور کیبل کو جھٹکا نہ دیں۔',
+  'guide.standing-cable-hip-adduction.scope':
+    'کھڑے ہو کر نچلی پلی پر کیبل ہِپ ایڈکشن',
+  'guide.standing-cable-hip-adduction.setup.0':
+    'نچلی پلی کے پہلو میں کھڑے ہوں۔ قریب والے ٹخنے سے ذرا اوپر پٹی باندھیں۔',
+  'guide.standing-cable-hip-adduction.movement.0':
+    'پٹی والی ٹانگ کو سہارا دینے والی ٹانگ کے سامنے سے اندر کی طرف کھینچیں، پھر آہستہ واپس لائیں۔',
+  'guide.standing-cable-hip-adduction.checks.0':
+    'کولہوں اور دھڑ کو ساکن رکھیں۔ دونوں طرف الگ گنیں۔',
+  'guide.standing-cable-hip-adduction.mistakes.0':
+    'جھٹکا نہ دیں، کولہے نہ گھمائیں اور سہارا دینے والا پاؤں نہ ہلائیں۔',
 } as const;

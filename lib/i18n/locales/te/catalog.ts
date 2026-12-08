@@ -213,4 +213,5 @@ export default {
   'catalog.exercise.leg-press-calf-raise': 'లెగ్ ప్రెస్ యంత్రంపై మడమలు పైకెత్తడం',
   'catalog.exercise.plate-loaded-shrug-machine': 'ప్లేట్ లోడెడ్ మెషీన్‌పై నిలబడి ష్రగ్',
   'catalog.exercise.standing-cable-hip-abduction': 'లో పుల్లీ వద్ద నిలబడి హిప్ అబ్డక్షన్',
+  'catalog.exercise.standing-cable-hip-adduction': 'లో పుల్లీతో నిలబడి కేబుల్ హిప్ అడక్షన్',
 } as const;

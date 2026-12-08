@@ -1445,4 +1445,13 @@ export default {
     'Giữ khung chậu cân bằng và thân người yên. Đếm riêng mỗi bên.',
   'guide.standing-cable-hip-abduction.mistakes.0':
     'Không lắc thân người hoặc giật dây cáp.',
+  'guide.standing-cable-hip-adduction.scope': 'Khép hông đứng với cáp thấp',
+  'guide.standing-cable-hip-adduction.setup.0':
+    'Đứng nghiêng bên cạnh ròng rọc thấp. Cài đai ngay trên mắt cá chân gần ròng rọc.',
+  'guide.standing-cable-hip-adduction.movement.0':
+    'Kéo chân đeo đai vào trong qua phía trước chân trụ, rồi từ từ trở về.',
+  'guide.standing-cable-hip-adduction.checks.0':
+    'Giữ khung chậu và thân người ổn định. Đếm riêng từng bên.',
+  'guide.standing-cable-hip-adduction.mistakes.0':
+    'Không vung chân, xoay hông hoặc dịch chân trụ.',
 } as const;

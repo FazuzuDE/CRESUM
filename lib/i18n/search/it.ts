@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-cable-hip-adduction': [
+      'adduzione della gamba al cavo',
+      'adduttori ai cavi in piedi',
+      'adduzione alla puleggia bassa',
+    ],
     'standing-cable-hip-abduction': [
       'abduzioni dell’anca ai cavi',
       'slanci laterali della gamba al cavo basso',

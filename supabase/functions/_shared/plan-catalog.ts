@@ -125,6 +125,7 @@ export default {
   'seated-calf-raise': 'seated-calf-raise',
   'standing-cable-hip-abduction': 'standing-cable-hip-abduction',
   'machine-hip-abduction': 'machine-hip-abduction',
+  'standing-cable-hip-adduction': 'standing-cable-hip-adduction',
   'machine-hip-adduction': 'machine-hip-adduction',
   'kettlebell-swing': 'kettlebell-swing',
   'dead-bug': 'dead-bug',

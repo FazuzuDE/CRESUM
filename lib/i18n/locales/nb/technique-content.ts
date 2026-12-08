@@ -1594,4 +1594,14 @@ export default {
     'Hold bekkenet vannrett og overkroppen i ro. Tell for hver side.',
   'guide.standing-cable-hip-abduction.mistakes.0':
     'Ikke vri kroppen eller rykk i kabelen.',
+  'guide.standing-cable-hip-adduction.scope':
+    'Stående hofteadduksjon i kabelapparat',
+  'guide.standing-cable-hip-adduction.setup.0':
+    'Stå med siden mot den nedre trinsen. Fest mansjetten like over den nærmeste ankelen.',
+  'guide.standing-cable-hip-adduction.movement.0':
+    'Før arbeidsbeinet innover foran støttebeinet, og gå rolig tilbake.',
+  'guide.standing-cable-hip-adduction.checks.0':
+    'Hold bekken og overkropp i ro. Tell for hver side.',
+  'guide.standing-cable-hip-adduction.mistakes.0':
+    'Ikke bruk fart, vri hoftene eller flytt støttefoten.',
 } as const;

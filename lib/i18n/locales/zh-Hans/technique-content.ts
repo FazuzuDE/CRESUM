@@ -1272,4 +1272,13 @@ export default {
   'guide.standing-cable-hip-abduction.checks.0':
     '保持骨盆水平、躯干稳定，左右分别计数。',
   'guide.standing-cable-hip-abduction.mistakes.0': '不要摆动身体或猛拉绳索。',
+  'guide.standing-cable-hip-adduction.scope': '站姿低位绳索髋内收',
+  'guide.standing-cable-hip-adduction.setup.0':
+    '侧身站在低位滑轮旁，将绑带固定在靠近滑轮的脚踝上方。',
+  'guide.standing-cable-hip-adduction.movement.0':
+    '将训练腿从支撑腿前方向内收，再缓慢还原。',
+  'guide.standing-cable-hip-adduction.checks.0':
+    '保持骨盆和躯干稳定，左右分别计数。',
+  'guide.standing-cable-hip-adduction.mistakes.0':
+    '不要借力甩腿、转动骨盆或移动支撑脚。',
 } as const;

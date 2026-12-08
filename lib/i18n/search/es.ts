@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-cable-hip-adduction': [
+      'aducción de pierna con polea',
+      'aductores en polea baja',
+      'cruce de pierna en polea',
+    ],
     'standing-cable-hip-abduction': [
       'abducciones de cadera en polea',
       'elevación lateral de pierna en polea baja',

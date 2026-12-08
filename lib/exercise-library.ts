@@ -911,6 +911,16 @@ export const exerciseLibrary = [
     equipment: ['machine'],
   }),
   exercise({
+    id: 'standing-cable-hip-adduction',
+    name: 'Standing Cable Hip Adduction',
+    measurement: 'repetitions',
+    primaryMuscles: ['adductors'],
+    secondaryMuscles: [],
+    perSide: true,
+    equipment: ['cable'],
+    movementPattern: 'isolation',
+  }),
+  exercise({
     id: 'machine-hip-adduction',
     name: 'Machine Hip Adduction',
     primaryMuscles: ['adductors'],

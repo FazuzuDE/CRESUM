@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-cable-hip-adduction': [
+      'கேபிள் ஹிப் அடக்ஷன்',
+      'கேபிளில் காலை உள்நோக்கி இழுத்தல்',
+      'கேபிளில் உள்தொடை பயிற்சி',
+    ],
     'standing-cable-hip-abduction': [
       'நின்றபடி கேபிள் ஹிப் அப்டக்ஷன்',
       'தாழ் புல்லியில் பக்கவாட்டுக் கால் உயர்த்தல்',

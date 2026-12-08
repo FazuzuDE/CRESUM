@@ -1963,6 +1963,21 @@ export const techniqueCatalog = {
     adaptation:
       'Adjust the pads and release mechanism according to the machine’s instructions.',
   },
+  'standing-cable-hip-adduction': {
+    revision: 1,
+    scope: 'Standing Cable Hip Adduction',
+    setup: [
+      'Stand side-on to the low pulley and fasten the cuff above the nearer ankle.',
+    ],
+    movement: [
+      'Draw that leg inward across the front of the planted leg, then return slowly.',
+    ],
+    checks: [
+      'Keep pelvis and torso steady. Count reps separately on each side.',
+    ],
+    mistakes: ['Do not swing, twist your hips or move your supporting foot.'],
+    sources: ['ace-standing-cable-hip-adduction'],
+  },
   'machine-hip-adduction': {
     revision: 1,
     scope: 'Seated hip-adduction machine.',

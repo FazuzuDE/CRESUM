@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-cable-hip-adduction': [
+      'höftadduktion med kabel',
+      'stående benadduktion i kabelmaskin',
+      'insida lår i kabelmaskin',
+    ],
     'standing-cable-hip-abduction': [
       'stående höftabduktion i kabeldrag',
       'sidolyft med ben i kabel',

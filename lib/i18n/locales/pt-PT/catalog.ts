@@ -256,4 +256,6 @@ export default {
     'Encolhimento de ombros de pé na máquina de discos',
   'catalog.exercise.standing-cable-hip-abduction':
     'Abdução da anca em pé na polia baixa',
+  'catalog.exercise.standing-cable-hip-adduction':
+    'Adução da anca em pé na polia baixa',
 } as const;

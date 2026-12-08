@@ -227,4 +227,6 @@ export default {
     'پلیٹ لوڈڈ مشین پر کھڑے ہو کر شَرگ',
   'catalog.exercise.standing-cable-hip-abduction':
     'لو پلّی پر کھڑے ہو کر ہپ ابڈکشن',
+  'catalog.exercise.standing-cable-hip-adduction':
+    'کھڑے ہو کر نچلی پلی پر کیبل ہِپ ایڈکشن',
 } as const;

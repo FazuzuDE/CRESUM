@@ -1579,4 +1579,14 @@ export default {
     'Håll bäckenet vågrätt och bålen stilla. Räkna per sida.',
   'guide.standing-cable-hip-abduction.mistakes.0':
     'Gunga inte med bålen och ryck inte i kabeln.',
+  'guide.standing-cable-hip-adduction.scope':
+    'Stående höftadduktion i kabelmaskin',
+  'guide.standing-cable-hip-adduction.setup.0':
+    'Stå med sidan mot den nedre trissan. Fäst manschetten ovanför den närmaste fotleden.',
+  'guide.standing-cable-hip-adduction.movement.0':
+    'För arbetsbenet inåt framför stödbenet och återgå långsamt.',
+  'guide.standing-cable-hip-adduction.checks.0':
+    'Håll bäcken och bål stilla. Räkna per sida.',
+  'guide.standing-cable-hip-adduction.mistakes.0':
+    'Svinga inte, vrid inte höfterna och flytta inte stödfoten.',
 } as const;

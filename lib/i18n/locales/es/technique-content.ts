@@ -1577,4 +1577,14 @@ export default {
     'Mantén la pelvis nivelada y el tronco quieto. Cuenta por separado cada lado.',
   'guide.standing-cable-hip-abduction.mistakes.0':
     'No inclines la pelvis ni tires del cable de golpe.',
+  'guide.standing-cable-hip-adduction.scope':
+    'Aducción de cadera de pie en polea baja',
+  'guide.standing-cable-hip-adduction.setup.0':
+    'Colócate de lado y sujeta la tobillera justo por encima del tobillo más cercano.',
+  'guide.standing-cable-hip-adduction.movement.0':
+    'Lleva la pierna hacia dentro por delante de la de apoyo y vuelve despacio.',
+  'guide.standing-cable-hip-adduction.checks.0':
+    'Mantén la pelvis y el tronco estables. Cuenta cada lado por separado.',
+  'guide.standing-cable-hip-adduction.mistakes.0':
+    'No tomes impulso, gires la cadera ni muevas el pie de apoyo.',
 } as const;

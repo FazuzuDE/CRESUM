@@ -3,6 +3,11 @@ import type { SearchAliasCatalog } from './types';
 // Search-only alternatives; never displayed or persisted as exercise identity.
 export default {
   exercise: {
+    'standing-cable-hip-adduction': [
+      'kabloda kalça adduksiyonu',
+      'makarada bacağı içe çekme',
+      'kabloda iç bacak',
+    ],
     'standing-cable-hip-abduction': [
       'kabloda ayakta kalça abdüksiyonu',
       'alt makarada yana bacak açma',

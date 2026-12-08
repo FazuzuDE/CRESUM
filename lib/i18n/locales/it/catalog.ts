@@ -251,4 +251,6 @@ export default {
     'Scrollate in piedi alla macchina a dischi',
   'catalog.exercise.standing-cable-hip-abduction':
     'Abduzione dell’anca in piedi al cavo basso',
+  'catalog.exercise.standing-cable-hip-adduction':
+    'Adduzione dell’anca in piedi al cavo basso',
 } as const;

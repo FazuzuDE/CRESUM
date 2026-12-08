@@ -2,6 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
+    'standing-cable-hip-adduction': [
+      '低滑輪髖內收',
+      '滑輪腿部內收',
+      '纜繩練大腿內側',
+    ],
     'standing-cable-hip-abduction': [
       '站姿滑輪髖外展',
       '低位繩索髖外展',

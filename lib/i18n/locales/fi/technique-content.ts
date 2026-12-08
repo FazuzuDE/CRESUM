@@ -1593,4 +1593,14 @@ export default {
     'Pidä lantio vaakatasossa ja vartalo paikallaan. Laske toistot puolittain.',
   'guide.standing-cable-hip-abduction.mistakes.0':
     'Älä heilauta vartaloa tai nykäise vaijeria.',
+  'guide.standing-cable-hip-adduction.scope':
+    'Lonkan lähennys seisten alataljassa',
+  'guide.standing-cable-hip-adduction.setup.0':
+    'Asetu kylki alataljaan päin. Kiinnitä mansetti taljaa lähimmän nilkan yläpuolelle.',
+  'guide.standing-cable-hip-adduction.movement.0':
+    'Tuo jalka sisäänpäin tukijalan editse ja palauta hitaasti.',
+  'guide.standing-cable-hip-adduction.checks.0':
+    'Pidä lantio ja vartalo paikallaan. Laske toistot puolittain.',
+  'guide.standing-cable-hip-adduction.mistakes.0':
+    'Älä heilauta jalkaa, kierrä lantiota tai siirrä tukijalkaa.',
 } as const;

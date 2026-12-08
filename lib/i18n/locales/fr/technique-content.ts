@@ -1,5 +1,20 @@
 import { flattenTechniqueText } from '../../technique-text';
 export default flattenTechniqueText({
+  'standing-cable-hip-adduction': {
+    scope: 'Adduction de hanche debout à la poulie basse',
+    setup: [
+      'Place-toi de côté et fixe la sangle juste au-dessus de la cheville la plus proche.',
+    ],
+    movement: [
+      'Ramène cette jambe vers l’intérieur devant la jambe d’appui, puis reviens lentement.',
+    ],
+    checks: [
+      'Garde le bassin et le buste stables. Compte chaque côté séparément.',
+    ],
+    mistakes: [
+      'Évite l’élan et ne tourne pas le bassin ni ne bouge le pied d’appui.',
+    ],
+  },
   'standing-cable-hip-abduction': {
     scope: 'Abduction de hanche debout à la poulie basse',
     setup: [
