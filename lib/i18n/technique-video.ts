@@ -21,6 +21,7 @@ export const techniqueVideoLabel = {
   pl: 'Film',
   'pt-BR': 'Vídeo',
   'pt-PT': 'Vídeo',
+  ro: 'Clip',
   ru: 'Видео',
   sv: 'Video',
   ta: 'காணொளி',
