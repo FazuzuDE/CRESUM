@@ -101,6 +101,7 @@ export const useWorkoutStyles = createThemedStyles((colors) => ({
   },
   setTitle: { ...typography.headline, color: colors.textPrimary },
   repeatSet: { minHeight: 44, justifyContent: 'center' },
+  repeatAction: { maxWidth: '100%', minWidth: 0 },
   activeSetCell: {
     paddingVertical: spacing.xs,
     paddingHorizontal: spacing.xs,

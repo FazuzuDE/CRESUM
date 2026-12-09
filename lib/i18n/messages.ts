@@ -348,6 +348,20 @@ import roProgress from './locales/ro/progress';
 import roSharing from './locales/ro/sharing';
 import roTechniqueContent from './locales/ro/technique-content';
 import roWorkout from './locales/ro/workout';
+import elCatalog from './locales/el/catalog';
+import elCommon from './locales/el/common';
+import elEditor from './locales/el/editor';
+import elEquipment from './locales/el/equipment';
+import elHistory from './locales/el/history';
+import elHome from './locales/el/home';
+import elLibrary from './locales/el/library';
+import elOnboarding from './locales/el/onboarding';
+import elProfile from './locales/el/profile';
+import elProgramTechnique from './locales/el/program-technique';
+import elProgress from './locales/el/progress';
+import elSharing from './locales/el/sharing';
+import elTechniqueContent from './locales/el/technique-content';
+import elWorkout from './locales/el/workout';
 import msCatalog from './locales/ms/catalog';
 import msCommon from './locales/ms/common';
 import msEditor from './locales/ms/editor';
@@ -972,6 +986,22 @@ const ro = {
   ...roTechniqueContent,
   ...roWorkout,
 };
+const el = {
+  ...elCatalog,
+  ...elCommon,
+  ...elEditor,
+  ...elEquipment,
+  ...elHistory,
+  ...elHome,
+  ...elLibrary,
+  ...elOnboarding,
+  ...elProfile,
+  ...elProgramTechnique,
+  ...elProgress,
+  ...elSharing,
+  ...elTechniqueContent,
+  ...elWorkout,
+};
 const ms = {
   ...msCatalog,
   ...msCommon,
@@ -995,6 +1025,7 @@ export const catalogs = {
   en,
   ro,
   ms,
+  el,
   ru,
   de,
   fr,

@@ -1028,26 +1028,28 @@ export function Workout({
                                     </Text>
                                   </Pressable>
                                   {repeat && !set.dropSegments ? (
-                                    <AppButton
-                                      title={t('entry.repeat', {
-                                        summary: priorSummary!,
-                                      })}
-                                      secondary
-                                      presentation="text"
-                                      disabled={busy}
-                                      onPress={() =>
-                                        update((current) =>
-                                          saveSetEntry(
-                                            current,
-                                            session.id,
-                                            exercise.id,
-                                            set.id,
-                                            repeat,
-                                            'always',
-                                          ),
-                                        )
-                                      }
-                                    />
+                                    <View style={s.repeatAction}>
+                                      <AppButton
+                                        title={t('entry.repeat', {
+                                          summary: priorSummary!,
+                                        })}
+                                        secondary
+                                        presentation="text"
+                                        disabled={busy}
+                                        onPress={() =>
+                                          update((current) =>
+                                            saveSetEntry(
+                                              current,
+                                              session.id,
+                                              exercise.id,
+                                              set.id,
+                                              repeat,
+                                              'always',
+                                            ),
+                                          )
+                                        }
+                                      />
+                                    </View>
                                   ) : null}
                                 </View>
                                 <Text style={s.previous}>

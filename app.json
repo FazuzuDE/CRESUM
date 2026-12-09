@@ -2,7 +2,7 @@
   "expo": {
     "name": "CRESUM",
     "slug": "cresum",
-    "version": "0.4.91",
+    "version": "0.4.92",
     "orientation": "portrait",
     "scheme": ["cresum", "fitflow"],
     "userInterfaceStyle": "automatic",
@@ -57,6 +57,7 @@
       "package": "com.fitflow.app"
     },
     "locales": {
+      "el": "./lib/i18n/locales/el/native.json",
       "ms": "./lib/i18n/locales/ms/native.json",
       "ro": "./lib/i18n/locales/ro/native.json",
       "pt-PT": "./lib/i18n/locales/pt-PT/native.json",

@@ -1283,3 +1283,20 @@ switching, a draft workout after relaunch, searching a Malay phrase and an Engli
 gym term, decimal input, and the localized QR camera prompt on physical iPhone
 and Android. Check narrow layouts with large text. Record browser, native and
 independent linguistic acceptance separately.
+
+## Greek (Ελληνικά)
+
+The device language resolver maps el, el-GR and el-CY to the Greek catalog.
+An explicit choice is stored separately from the device language. Greek uses
+a decimal comma and distinct singular/plural forms; the input parser accepts
+either a point or a comma without rounding the entry. International SI unit
+symbols remain unchanged.
+
+Greek offline discovery covers exercise names and everyday aliases, equipment,
+attachments and muscle groups. Search accepts capital letters, omitted tonos
+and either sigma form while preserving diaeresis and display spelling.
+
+Record browser, physical iPhone/Android and independent language review
+separately. Check the language picker, workout entry with 12,5, history and
+progress, exercise and equipment search, technique, sharing and QR camera
+permission. Exercise metadata previously authored by users is not translated.
