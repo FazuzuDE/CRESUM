@@ -43,6 +43,7 @@ it('opens at the effective language, stages wheel choices, and saves only with D
     '🇪🇸  Español',
     '🇫🇷  Français',
     '🇮🇹  Italiano',
+    '🇭🇺  Magyar',
     '🇳🇱  Nederlands',
     '🇳🇴  Norsk bokmål',
     '🇵🇱  Polski',
@@ -125,6 +126,7 @@ it.each([
   ['ro-MD', '🇷🇴  Română'],
   ['ms-MY', '🇲🇾  Bahasa Melayu'],
   ['ms-BN', '🇲🇾  Bahasa Melayu'],
+  ['hu-HU', '🇭🇺  Magyar'],
 ])(
   'centers the resolved device language for %s without saving',
   async (tag, expectedRow) => {

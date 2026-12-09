@@ -1,0 +1,5 @@
+{
+  "ios": {
+    "NSCameraUsageDescription": "Engedélyezd, hogy a CRESUM a kamerával beolvassa az edzéstervek QR-kódjait."
+  }
+}

@@ -156,49 +156,71 @@ const field = (values: readonly string[]): Field => {
 export const prepareExerciseQuery = (query: string): Field => field([query]);
 type SearchDocument = { names: Field; equipment: Field; muscle: Field };
 
-const locales = Object.keys(localeRegistry) as AppLocale[];
-const documents = new Map<string, SearchDocument>();
-for (const exercise of exerciseLibrary) {
-  const names = [
-    exercise.name,
-    ...Object.entries(legacyExerciseIds)
-      .filter(([, id]) => id === exercise.id)
-      .map(([alias]) => alias),
-  ];
-  const equipment: string[] = [];
-  const muscle: string[] = [];
-  for (const locale of locales) {
-    names.push(
-      label(locale, `catalog.exercise.${exercise.id}`),
-      ...searchAliases[locale].exercise[exercise.id],
-    );
-    for (const id of defaultExerciseEquipment(exercise.id)) {
-      const record = exerciseEquipmentCatalog.find((entry) => entry.id === id)!;
-      const key =
-        'messageKey' in record ? record.messageKey : `catalog.equipment.${id}`;
-      const label = (catalogs[locale] as Record<string, unknown>)[key];
-      if (typeof label === 'string') equipment.push(label);
-      equipment.push(
-        ...searchAliases[locale].equipment[
-          id as keyof SearchAliasCatalog['equipment']
-        ],
+// Preserve existing fuzzy matches in other interfaces. Use complete Hungarian
+// names and aliases there; include Hungarian token matching in Magyar.
+const defaultLocales = (Object.keys(localeRegistry) as AppLocale[]).filter(
+  (locale) => locale !== 'hu',
+);
+function buildSearchDocuments(locales: readonly AppLocale[]) {
+  const documents = new Map<string, SearchDocument>();
+  for (const exercise of exerciseLibrary) {
+    const names = [
+      exercise.name,
+      ...Object.entries(legacyExerciseIds)
+        .filter(([, id]) => id === exercise.id)
+        .map(([alias]) => alias),
+    ];
+    const equipment: string[] = [];
+    const muscle: string[] = [];
+    for (const locale of locales) {
+      names.push(
+        label(locale, `catalog.exercise.${exercise.id}`),
+        ...searchAliases[locale].exercise[exercise.id],
       );
+      for (const id of defaultExerciseEquipment(exercise.id)) {
+        const record = exerciseEquipmentCatalog.find(
+          (entry) => entry.id === id,
+        )!;
+        const key =
+          'messageKey' in record
+            ? record.messageKey
+            : `catalog.equipment.${id}`;
+        const label = (catalogs[locale] as Record<string, unknown>)[key];
+        if (typeof label === 'string') equipment.push(label);
+        equipment.push(
+          ...searchAliases[locale].equipment[
+            id as keyof SearchAliasCatalog['equipment']
+          ],
+        );
+      }
+      for (const id of [
+        ...exercise.primaryMuscles,
+        ...exercise.secondaryMuscles,
+      ]) {
+        muscle.push(
+          catalogs[locale][`catalog.muscle.${id}`],
+          ...searchAliases[locale].muscle[id],
+        );
+      }
     }
-    for (const id of [
-      ...exercise.primaryMuscles,
-      ...exercise.secondaryMuscles,
-    ]) {
-      muscle.push(
-        catalogs[locale][`catalog.muscle.${id}`],
-        ...searchAliases[locale].muscle[id],
-      );
-    }
+    documents.set(exercise.id, {
+      names: field(names),
+      equipment: field(equipment),
+      muscle: field(muscle),
+    });
   }
-  documents.set(exercise.id, {
-    names: field(names),
-    equipment: field(equipment),
-    muscle: field(muscle),
-  });
+  return documents;
+}
+
+const documents = buildSearchDocuments(defaultLocales);
+const hungarianExact = buildSearchDocuments(['hu']);
+let hungarianDocuments: Map<string, SearchDocument> | undefined;
+function searchDocumentsFor(locale: AppLocale) {
+  if (locale !== 'hu') return documents;
+  return (hungarianDocuments ??= buildSearchDocuments([
+    ...defaultLocales,
+    'hu',
+  ]));
 }
 
 // A single edit only on longer tokens: short abbreviations must stay precise.
@@ -244,13 +266,17 @@ export function exerciseSearchScore(
 ): number {
   if (!query.values.length) return 1;
   const id = canonicalExerciseId(exerciseId);
-  const document = id ? documents.get(id) : undefined;
+  const document = id ? searchDocumentsFor(locale).get(id) : undefined;
+  const exact = id && locale !== 'hu' ? hungarianExact.get(id) : undefined;
   const snapshot = snapshotName ? field([snapshotName]) : undefined;
   let best = 0;
   for (const value of query.values) {
     const snapshotScore = snapshot ? fieldScore(snapshot, value) : 0;
     if (snapshotScore) best = Math.max(best, 900 + snapshotScore);
     if (!document || !id) continue;
+    if (exact?.names.values.includes(value)) best = Math.max(best, 1000);
+    if (exact?.equipment.values.includes(value)) best = Math.max(best, 500);
+    if (exact?.muscle.values.includes(value)) best = Math.max(best, 300);
     const nameScore = fieldScore(document.names, value);
     if (nameScore) best = Math.max(best, 900 + nameScore);
     // For equivalent results, favor the current display language's exact name.

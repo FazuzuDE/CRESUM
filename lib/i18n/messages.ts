@@ -362,6 +362,20 @@ import elProgress from './locales/el/progress';
 import elSharing from './locales/el/sharing';
 import elTechniqueContent from './locales/el/technique-content';
 import elWorkout from './locales/el/workout';
+import huCatalog from './locales/hu/catalog';
+import huCommon from './locales/hu/common';
+import huEditor from './locales/hu/editor';
+import huEquipment from './locales/hu/equipment';
+import huHistory from './locales/hu/history';
+import huHome from './locales/hu/home';
+import huLibrary from './locales/hu/library';
+import huOnboarding from './locales/hu/onboarding';
+import huProfile from './locales/hu/profile';
+import huProgramTechnique from './locales/hu/program-technique';
+import huProgress from './locales/hu/progress';
+import huSharing from './locales/hu/sharing';
+import huTechniqueContent from './locales/hu/technique-content';
+import huWorkout from './locales/hu/workout';
 import msCatalog from './locales/ms/catalog';
 import msCommon from './locales/ms/common';
 import msEditor from './locales/ms/editor';
@@ -1002,6 +1016,22 @@ const el = {
   ...elTechniqueContent,
   ...elWorkout,
 };
+const hu = {
+  ...huCatalog,
+  ...huCommon,
+  ...huEditor,
+  ...huEquipment,
+  ...huHistory,
+  ...huHome,
+  ...huLibrary,
+  ...huOnboarding,
+  ...huProfile,
+  ...huProgramTechnique,
+  ...huProgress,
+  ...huSharing,
+  ...huTechniqueContent,
+  ...huWorkout,
+};
 const ms = {
   ...msCatalog,
   ...msCommon,
@@ -1026,6 +1056,7 @@ export const catalogs = {
   ro,
   ms,
   el,
+  hu,
   ru,
   de,
   fr,

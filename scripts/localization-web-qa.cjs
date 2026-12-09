@@ -894,7 +894,10 @@ async function main() {
             .getByRole('tab', { name: contains(text('nav.profile')) })
             .click();
           await button('profile.myWorkouts', false).waitFor();
-          if ((locale === 'ta' || taiwan || regionalLocale) && !expand) {
+          if (
+            (locale === 'ta' || locale === 'hu' || taiwan || regionalLocale) &&
+            !expand
+          ) {
             const dataBeforeSwitch = await readProgramState();
             await selectLanguage(locale, 'en', true);
             await selectLanguage('en', locale, true);
@@ -912,7 +915,15 @@ async function main() {
             else if (danish) result.danishSettingsSelection = true;
             else if (czech) result.czechSettingsSelection = true;
             else if (portuguese) result.portugueseSettingsSelection = true;
-            else result.tamilSettingsSelection = true;
+            else if (locale === 'hu') {
+              await page.reload();
+              await page
+                .getByRole('tab', { name: contains(text('nav.profile')) })
+                .click();
+              await button('profile.myWorkouts', false).waitFor();
+              assert.deepEqual(await readProgramState(), dataBeforeSwitch);
+              result.hungarianSettingsSelectionPersists = true;
+            } else result.tamilSettingsSelection = true;
           }
           await page
             .getByText(text('profile.version', { version: displayVersion }), {
