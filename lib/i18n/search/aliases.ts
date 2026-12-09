@@ -3,6 +3,7 @@ import type { SearchAliasCatalog } from './types';
 import en from './en';
 import ro from './ro';
 import ms from './ms';
+import el from './el';
 import ru from './ru';
 import de from './de';
 import fr from './fr';
@@ -56,6 +57,7 @@ export const searchAliases: Record<AppLocale, SearchAliasCatalog> = {
   en,
   ro,
   ms,
+  el,
   ru,
   de,
   fr,

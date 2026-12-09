@@ -38,6 +38,9 @@ export function normalizeSearch(value: string): string {
       .normalize('NFD')
       // Keep Latin and Cyrillic folding while retaining meaningful Indic marks.
       .replace(/(\p{Script=Latin}|\p{Script=Cyrillic})\p{M}+/gu, '$1')
+      // Ignore Greek tonos and final-sigma spelling, while keeping diaeresis.
+      .replace(/(\p{Script=Greek})(\u0308?)\u0301/gu, '$1$2')
+      .replace(/ς/g, 'σ')
       .replace(/[\u064b-\u065f\u0670]/g, '')
       .normalize('NFC')
       .replace(/['’ʼ]/g, '')

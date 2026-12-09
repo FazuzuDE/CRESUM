@@ -1,0 +1,57 @@
+export default {
+  'quick.title': 'Γρήγορη καταχώριση με κείμενο',
+  'quick.hint': 'Γράψε βάρος, μονάδα και επαναλήψεις. Παράδειγμα: {{example}}',
+  'quick.error':
+    'Έλεγξε την άσκηση, το βάρος, τη μονάδα και τις επαναλήψεις. Συμπλήρωσε μόνο τα σετ που απομένουν.',
+  'editor.restSeconds': 'Διάλειμμα στο πλάνο (δευτερόλεπτα)',
+  'error.editorEmpty': 'Επίλεξε τουλάχιστον μία άσκηση.',
+  'error.editorUnavailable':
+    'Αφαίρεσε ή αντικατάστησε τις μη διαθέσιμες ασκήσεις πριν από την αποθήκευση.',
+  'error.editorMissing': 'Το πρότυπο δεν είναι πλέον διαθέσιμο.',
+  'editor.discardTitle': 'Απόρριψη αλλαγών στην προπόνηση;',
+  'editor.discardMessage': 'Οι αλλαγές που δεν αποθήκευσες θα χαθούν.',
+  'editor.discard': 'Απόρριψη αλλαγών',
+  'editor.keep': 'Συνέχεια επεξεργασίας',
+  'editor.create': 'Δημιουργία προπόνησης',
+  'editor.edit': 'Επεξεργασία προπόνησης',
+  'editor.name': 'Όνομα προπόνησης',
+  'editor.next': 'Επόμενο',
+  'editor.unavailable': 'Μη διαθέσιμη άσκηση',
+  'editor.unavailableNamed': 'Μη διαθέσιμη άσκηση {{id}}',
+  'editor.sets': 'Προγραμματισμένα σετ',
+  'editor.weight': 'Αρχικό βάρος ({{weightUnit}}) · προαιρετικό',
+  'editor.weightLabel': 'Αρχικό βάρος σε κιλά',
+  'editor.unset': 'Δεν έχει οριστεί',
+  'editor.help':
+    'Μπορείς να αλλάξεις τις προγραμματισμένες τιμές κατά την προπόνηση.',
+  'editor.updateExercise': 'Ενημέρωση άσκησης',
+  'editor.addExercise': 'Προσθήκη άσκησης',
+  'editor.exercises': {
+    one: '{{count, number}} άσκηση',
+    other: '{{count, number}} ασκήσεις',
+  },
+  'editor.planned': '{{sets}} · {{weight}}',
+  'editor.setCount': {
+    one: '{{count, number}} σετ',
+    other: '{{count, number}} σετ',
+  },
+  'editor.weightValue': '{{weight}} {{weightUnit}}',
+  'editor.weightUnset': 'χωρίς καθορισμένο βάρος',
+  'editor.editNamed': 'Επεξεργασία: {{name}}',
+  'editor.up': 'Μετακίνηση προς τα πάνω: {{name}}',
+  'editor.down': 'Μετακίνηση προς τα κάτω: {{name}}',
+  'editor.remove': 'Αφαίρεση: {{name}}',
+  'editor.saving': 'Αποθήκευση…',
+  'editor.save': 'Αποθήκευση προπόνησης',
+  'editor.back': 'Πίσω',
+  'editor.cancel': 'Ακύρωση',
+  'error.editorName': 'Δώσε όνομα στην προπόνηση.',
+  'error.editorDuplicate': 'Αυτή η άσκηση υπάρχει ήδη στην προπόνηση.',
+  'error.editorSets': 'Καταχώρισε 1–20 προγραμματισμένα σετ.',
+  'error.editorWeight':
+    'Καταχώρισε έγκυρο βάρος, ίσο ή μεγαλύτερο από το μηδέν.',
+  'error.editorReview':
+    'Έλεγξε όνομα, ασκήσεις και προγραμματισμένες τιμές πριν από την αποθήκευση.',
+  'error.editorSave':
+    'Δεν ήταν δυνατή η αποθήκευση της προπόνησης. Δοκίμασε ξανά.',
+} as const;

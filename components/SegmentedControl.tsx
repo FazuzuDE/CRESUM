@@ -87,6 +87,7 @@ const useStyles = createThemedStyles((colors) => ({
     ...typography.footnote,
     color: colors.textSecondary,
     textAlign: 'center',
+    maxWidth: '100%',
   },
   largeText: { ...typography.headline },
   active: { color: colors.primary, fontWeight: '600' },

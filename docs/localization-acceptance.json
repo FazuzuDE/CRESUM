@@ -94,6 +94,7 @@
   "da": { "web": true, "native": false, "linguistic": false },
   "fi": { "web": true, "native": false, "linguistic": false },
   "nb": { "web": true, "native": false, "linguistic": false },
+  "el": { "web": false, "native": false, "linguistic": false },
   "ms": { "web": false, "native": false, "linguistic": false },
   "ro": { "web": false, "native": false, "linguistic": false },
   "zh-Hant": { "web": true, "native": false, "linguistic": false }
