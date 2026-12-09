@@ -1300,3 +1300,17 @@ Record browser, physical iPhone/Android and independent language review
 separately. Check the language picker, workout entry with 12,5, history and
 progress, exercise and equipment search, technique, sharing and QR camera
 permission. Exercise metadata previously authored by users is not translated.
+
+## Hungarian (Magyar)
+
+Hungarian uses a decimal comma. Counted nouns remain singular after a number,
+including when ICU selects the `other` form. Keep Hungarian long vowels in
+displayed text; the existing Latin search normalization already supports
+queries typed without accents. Complete Hungarian names and aliases work across
+interface languages, like other authored aliases. Hungarian prefix, token and
+fuzzy matching activates in the Magyar interface so short queries in another
+language do not pick up Hungarian fragments.
+
+The Hungarian pack includes localized technique, equipment, attachments,
+muscles, search aliases, and the iOS QR camera prompt. Web, physical-device,
+and independent linguistic acceptance are tracked separately.

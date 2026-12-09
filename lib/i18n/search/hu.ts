@@ -1,0 +1,580 @@
+import type { SearchAliasCatalog } from './types';
+
+export default {
+  exercise: {
+    'vertical-leg-press': [
+      'függőleges lábtoló',
+      'vertikális lábnyomás',
+      'függőleges lábprés',
+    ],
+    'upright-stationary-bike': [
+      'szobabicikli',
+      'álló szobakerékpár',
+      'ülő szobabiciklizés',
+    ],
+    'elliptical-trainer': [
+      'elliptikus tréner',
+      'ellipszisgép',
+      'elliptikus edzés',
+    ],
+    'treadmill-running': ['futópados futás', 'futógépes futás'],
+    'indoor-rowing': ['evezőpad', 'evezőergométer', 'evezőgépes edzés'],
+    'stair-climbing': ['lépcsőzőgép', 'lépcsőző edzés', 'stairmaster'],
+    'treadmill-walking': ['futópados séta', 'gyaloglás futópadon'],
+    'barbell-bench-press': [
+      'rudas fekvenyomás',
+      'fekve nyomás rúddal',
+      'vízszintes fekvenyomás rúddal',
+    ],
+    'incline-smith-machine-press': [
+      'smith ferde fekvenyomás',
+      'ferde nyomás vezetett rúddal',
+    ],
+    'incline-barbell-bench-press': [
+      'ferde fekvenyomás rúddal',
+      'fekve nyomás ferde padon rúddal',
+    ],
+    'incline-dumbbell-press': [
+      'ferde pados kézisúlyzós nyomás',
+      'ferde fekvenyomás kézisúlyzókkal',
+    ],
+    'dumbbell-bench-press': [
+      'kézisúlyzós fekvenyomás',
+      'fekvenyomás kézisúlyzókkal',
+      'fekve nyomás kézisúlyzóval',
+    ],
+    'plate-loaded-decline-chest-press': [
+      'negatív mellnyomás tárcsás gépen',
+      'lefelé nyomó mellgép',
+    ],
+    'plate-loaded-incline-chest-press': [
+      'pozitív mellnyomás tárcsás gépen',
+      'ferde tárcsás mellnyomó',
+    ],
+    'machine-chest-press': [
+      'ülő mellnyomó',
+      'mellkasnyomás gépen',
+      'gépes mellnyomás',
+    ],
+    'flat-dumbbell-fly': [
+      'kézisúlyzós tárogatás fekve',
+      'tárogatás egyenes padon kézisúlyzókkal',
+    ],
+    'cable-chest-fly': [
+      'melltárogatás csigán',
+      'mellösszehúzás kábellel',
+      'kábeles tárogatás',
+    ],
+    'pec-deck-fly': [
+      'pillangó mellgép',
+      'pec deck tárogatás',
+      'gépes tárogatás',
+    ],
+    'incline-push-up': [
+      'emelt kéztámaszos fekvőtámasz',
+      'fekvőtámasz magas támaszon',
+    ],
+    'push-up': ['fekvő támasz', 'fekvőtámaszok', 'fekvőzés'],
+    'bodyweight-inverted-row': [
+      'ausztrál húzódzkodás',
+      'inverz evezés',
+      'vízszintes húzódzkodás',
+    ],
+    'chest-supported-t-bar-row': [
+      'evezés T-rúddal melltámasszal',
+      'tárcsás T-rudas evezőgép',
+    ],
+    'bent-over-resistance-band-row': [
+      'gumiszalagos evezés döntött törzzsel',
+      'evezés edzőgumival előredőlve',
+    ],
+    'barbell-bent-over-row': [
+      'rudas evezés döntött törzzsel',
+      'görnyedt evezés rúddal',
+    ],
+    'cable-rope-face-pull': [
+      'face pull kötéllel',
+      'köteles face pull',
+      'arcráhúzás csigán',
+      'archúzás kötéllel',
+      'húzás arcra felső csigán',
+      'csigás húzás az arc irányába',
+      'kötélhúzás arc felé',
+      'archoz húzás csigán',
+    ],
+    'seated-cable-row': ['evezés alsó csigán ülve', 'kábeles ülő evezés'],
+    'seated-cable-row-close-neutral-v-handle': [
+      'szűk csigás evezés V-fogantyúval',
+      'ülő evezés háromszög fogantyúval',
+    ],
+    'one-arm-dumbbell-row': [
+      'egykaros evezés kézisúlyzóval',
+      'fűrészelés kézisúlyzóval',
+    ],
+    'chest-supported-dumbbell-row': [
+      'evezés ferde padon melltámasszal kézisúlyzóval',
+      'melltámaszos kézisúlyzós evezés',
+    ],
+    'seated-plate-loaded-pullover': [
+      'ülő pullover tárcsás gépen',
+      'tárcsás áthúzógép',
+    ],
+    'pendulum-squat-machine': [
+      'inga guggolás',
+      'pendulum guggolás',
+      'ingás guggológép',
+    ],
+    'lat-pulldown': ['csigás lehúzás mellhez', 'hátlehúzás felső csigán'],
+    'lat-pulldown-wide-pronated-bar': [
+      'széles lehúzás felső fogással',
+      'széles fogású lehúzás felső csigán',
+    ],
+    'lat-pulldown-close-neutral-v-handle': [
+      'lehúzás szűken V-fogantyúval',
+      'semleges lehúzás háromszög fogantyúval',
+    ],
+    'lat-pulldown-reverse-grip': [
+      'fordított fogású lehúzás',
+      'szupinált lehúzás csigán',
+    ],
+    'lat-pulldown-close-neutral-ergonomic-handle': [
+      'ergonomikus szűk lehúzás',
+      'semleges lehúzás ergonomikus fogantyúval',
+    ],
+    'chin-up': ['húzódzkodás tenyérrel magad felé', 'szupinált húzódzkodás'],
+    'pull-up': [
+      'pronált húzódzkodás',
+      'húzódzkodás felülfogással',
+      'húzódzkodások felső fogással',
+    ],
+    'assisted-pull-up': ['rásegített húzódzkodás', 'ellensúlyos húzódzkodás'],
+    'machine-high-row': ['magas gépes húzás', 'magas mellkasi evezés gépen'],
+    'cable-straight-arm-pulldown': [
+      'egyenes karos csigás lehúzás',
+      'nyújtott karú lehúzás felső csigán',
+    ],
+    'barbell-sumo-deadlift': [
+      'szumó deadlift',
+      'széles terpeszes felhúzás rúddal',
+    ],
+    'barbell-deadlift': ['hagyományos felhúzás', 'klasszikus rudas deadlift'],
+    'dumbbell-shoulder-press': [
+      'kézisúlyzós vállnyomás',
+      'fej fölé nyomás kézisúlyzókkal',
+    ],
+    'seated-dumbbell-arnold-press': [
+      'ülő arnold press',
+      'arnold vállnyomás kézisúlyzóval',
+    ],
+    'single-arm-landmine-press': [
+      'landmine nyomás egy kézzel',
+      'ferde nyomás rúdvéggel egy kézzel',
+    ],
+    'barbell-overhead-press': [
+      'rudas vállnyomás',
+      'rudas fej fölötti nyomás',
+      'military press rúddal',
+    ],
+    'single-arm-plate-loaded-shoulder-press': [
+      'egykaros tárcsás vállnyomás',
+      'egykezes gépi vállprés tárcsákkal',
+    ],
+    'machine-shoulder-press': ['gépes vállnyomás', 'ülő vállprés gépen'],
+    'machine-lateral-raise': ['gépes oldalemelés', 'ülő váll-oldalemelő gép'],
+    'dumbbell-lateral-raise': [
+      'kézisúlyzós oldalemelés',
+      'oldalra emelés kézisúlyzókkal',
+    ],
+    'cable-lateral-raise': [
+      'oldalemelés csigán',
+      'kábeles oldalemelés',
+      'oldalra emelés csigával',
+    ],
+    'reverse-pec-deck': ['fordított pillangó', 'hátsóváll-tárogatás gépen'],
+    'resistance-band-pull-apart': [
+      'szalag széthúzása mellkas előtt',
+      'gumiszalagos széthúzás',
+    ],
+    'dumbbell-biceps-curl': ['kézisúlyzós bicepsz', 'bicepsz kézisúlyzókkal'],
+    'barbell-curl': [
+      'bicepsz egyenes rúddal',
+      'rudas bicepszkarhajlítás egyenes rúddal',
+    ],
+    'ez-bar-preacher-curl': [
+      'scott-bicepsz EZ-rúddal',
+      'ülő prédikátoros bicepsz EZ-rúddal',
+    ],
+    'ez-bar-curl': ['bicepsz francia rúddal', 'álló EZ-rudas bicepsz'],
+    'hammer-curl': ['kalapács bicepsz', 'semleges fogású kézisúlyzós bicepsz'],
+    'cable-biceps-curl': ['bicepsz csigán', 'alsó csigás karhajlítás'],
+    'cable-triceps-pushdown': [
+      'tricepsz letolás',
+      'tricepsz lenyomás csigán',
+      'felső csigás tricepsz',
+    ],
+    'overhead-cable-triceps-extension': [
+      'fej fölötti tricepsz csigán',
+      'csigás tricepsznyújtás fej mögött',
+    ],
+    'dumbbell-overhead-triceps-extension': [
+      'kézisúlyzós tricepsznyújtás fej mögött',
+      'fej fölötti tricepsz kézisúlyzóval',
+    ],
+    'close-grip-bench-press': [
+      'szűk fekvenyomás',
+      'fekvenyomás keskeny fogással',
+    ],
+    'parallel-bar-dip': [
+      'korlátos tolódzkodás',
+      'párhuzamos korlát',
+      'tolódzkodó korlát',
+      'tolódzkodások korláton',
+    ],
+    'assisted-dip-machine': [
+      'rásegített tolódzkodás',
+      'ellensúlyos tolódzkodás',
+    ],
+    'barbell-back-squat': [
+      'hátsó guggolás rúddal',
+      'rudas hátguggolás',
+      'guggolás háton tartott rúddal',
+    ],
+    'barbell-front-squat': [
+      'elöl guggolás rúddal',
+      'mellről guggolás',
+      'guggolás elöl tartott rúddal',
+    ],
+    'lever-belt-squat': [
+      'belt squat',
+      'csípőöves guggolás',
+      'karos öves guggolás',
+    ],
+    'plate-loaded-v-squat': ['tárcsás V-guggolás', 'V-squat gép'],
+    'sissy-squat-machine': ['gépes sissy squat', 'sissy guggológép'],
+    'machine-hack-squat': [
+      'hack squat',
+      'hack guggolás',
+      'szános hack guggolás',
+    ],
+    'leg-press': ['lábtoló', 'lábprés', 'lábtolások'],
+    'smith-machine-squat': [
+      'smith guggolás',
+      'guggolás vezetett rúddal',
+      'guggolás smith keretben',
+    ],
+    'bodyweight-squat': [
+      'guggolás súly nélkül',
+      'testsúlyos guggolás',
+      'guggolások saját testsúllyal',
+    ],
+    'goblet-squat': [
+      'goblet guggolás kézisúlyzóval',
+      'kézisúlyzós serlegguggolás',
+    ],
+    'kettlebell-goblet-squat': [
+      'goblet guggolás kettlebellel',
+      'kettlebelles serlegguggolás',
+    ],
+    'bodyweight-reverse-lunge': [
+      'hátralépéses kitörés súly nélkül',
+      'fordított kitörés saját testsúllyal',
+      'hátrafelé kitörések testsúllyal',
+    ],
+    'dumbbell-reverse-lunge': [
+      'kézisúlyzós hátralépéses kitörés',
+      'hátra kitörés kézisúlyzókkal',
+    ],
+    'bulgarian-split-squat': [
+      'bolgár kitörés',
+      'bolgár guggolás kézisúlyzókkal',
+      'hátsó lábemeléses osztott guggolás',
+    ],
+    'leg-extension': ['lábnyújtás gépen', 'ülő térdnyújtás', 'combfeszítő gép'],
+    'lying-leg-curl': ['fekvő lábhajlítás', 'fekvő combhajlítás gépen'],
+    'single-leg-seated-leg-curl': [
+      'egy lábas ülő lábhajlítás',
+      'ülő combhajlítás egy lábbal',
+    ],
+    'seated-leg-curl': ['ülő lábhajlítás', 'ülő combhajlító gép'],
+    'plate-loaded-kneeling-leg-curl': [
+      'térdelő egylábas combhajlítás',
+      'tárcsás térdelő lábhajlító gép',
+    ],
+    'kneeling-ab-wheel-rollout': [
+      'haskerék térdelve',
+      'térdelő kigördülés haskerékkel',
+      'hasizomkerék térdelésben',
+    ],
+    'standing-leg-curl': [
+      'álló lábhajlítás',
+      'álló combhajlítás gépen',
+      'álló térdhajlítás egy lábbal',
+    ],
+    'glute-ham-raise': [
+      'ghd combhajlítás',
+      'glute ham raise',
+      'farizom és combhajlító emelés',
+      'ghd lábhajlítás',
+    ],
+    'barbell-romanian-deadlift': [
+      'rudas román felhúzás',
+      'román deadlift rúddal',
+      'rdl rúddal',
+    ],
+    'dumbbell-romanian-deadlift': [
+      'kézisúlyzós román felhúzás',
+      'román felhúzás kézisúlyzókkal',
+      'rdl kézisúlyzóval',
+    ],
+    'single-leg-dumbbell-rdl': [
+      'egy lábas rdl kézisúlyzóval',
+      'egylábas kézisúlyzós román felhúzás',
+    ],
+    'machine-hip-thrust': [
+      'gépes hip thrust',
+      'csípőtolás gépen',
+      'farizomemelés gépen',
+    ],
+    'barbell-hip-thrust': [
+      'rudas hip thrust',
+      'csípőtolás rúddal',
+      'rudas csípőemelés padon',
+    ],
+    'kneeling-glute-kickback-machine': [
+      'térdelő farizomrúgás gépen',
+      'térdelő fenékrúgás gépen',
+    ],
+    'cable-glute-kickback': [
+      'álló hátrarúgás csigán',
+      'farizomrúgás bokapánttal',
+    ],
+    'donkey-calf-raise-machine': [
+      'szamár vádliemelés',
+      'döntött törzsű vádliemelés gépen',
+    ],
+    'leg-press-calf-raise': ['vádli lábtolón', 'vádlinyomás lábtoló gépen'],
+    'standing-calf-raise': ['álló vádligép', 'vádliemelés álló gépen'],
+    'bodyweight-standing-calf-raise': [
+      'testsúlyos vádliemelés',
+      'lábujjhegyre állás súly nélkül',
+    ],
+    'dumbbell-standing-calf-raise': [
+      'kézisúlyzós álló vádliemelés',
+      'lábujjhegyre állás kézisúlyzókkal',
+    ],
+    'seated-calf-raise': ['ülő vádligép', 'ülő vádliemelés gépen'],
+    'standing-cable-hip-abduction': [
+      'oldalsó lábemelés csigán',
+      'csigás lábtávolítás bokapánttal',
+    ],
+    'machine-hip-abduction': [
+      'ülő combtávolítás',
+      'combtávolító gép',
+      'külsőcombgép',
+    ],
+    'standing-cable-hip-adduction': [
+      'csigás lábközelítés bokapánttal',
+      'álló combközelítés csigán',
+    ],
+    'machine-hip-adduction': [
+      'ülő combközelítés',
+      'combközelítő gép',
+      'belsőcombgép',
+    ],
+    'kettlebell-swing': [
+      'kettlebell swing',
+      'kétkezes kettlebell-lendítés',
+      'súlygolyó lendítése',
+    ],
+    'dead-bug': [
+      'döglött bogár',
+      'halott bogár',
+      'hanyatt fekvő ellenoldali karnyújtás és lábnyújtás',
+    ],
+    'bird-dog': ['bird dog gyakorlat', 'négykézláb ellenoldali kar láb emelés'],
+    plank: ['alkartámasz tartás', 'alkaros plank', 'deszkatartás alkaron'],
+    'captains-chair-knee-raise': [
+      'kapitányszék térdemelés',
+      'térdfelhúzás alkartámaszban',
+    ],
+    'hanging-straight-leg-raise': [
+      'nyújtott lábas függő lábemelés',
+      'lábemelés rúdon nyújtott lábbal',
+    ],
+    'hanging-knee-raise': [
+      'függő térdfelhúzás',
+      'hajlított lábemelés függésben',
+    ],
+    'bodyweight-floor-crunch': [
+      'talajon végzett hasprés',
+      'testsúlyos hasprés',
+      'hasprések talajon',
+    ],
+    'bodyweight-floor-reverse-crunch': [
+      'fordított hasprés',
+      'fordított hasprés fekve',
+      'medenceemelés hasizomra',
+    ],
+    'cable-crunch': ['hasprés felső csigán', 'kábeles hasprés'],
+    'seated-abdominal-crunch': [
+      'ülő hasprésgép',
+      'ülő gépes hasprés',
+      'hasprés hasgépen',
+    ],
+    'rotary-torso': [
+      'rotációs törzsgép',
+      'törzsrotáció ülve',
+      'gépes törzsfordítás',
+      'derékforgató gép',
+      'ülő törzsforgatás',
+    ],
+    'selectorized-preacher-curl': [
+      'ülő bicepsz Scott-gépen',
+      'lapsúlyos prédikátoros bicepsz',
+    ],
+    'standing-ski-erg': ['síergométer állva', 'álló síergométerezés'],
+    'recumbent-bike': ['fekvő szobabicikli', 'ülő háttámlás szobabiciklizés'],
+    'seated-triceps-press': ['gépes ülő tricepsznyomás', 'ülő tricepszprés'],
+    'machine-seated-back-extension': [
+      'ülő derékfeszítő gép',
+      'ülő gépes hátfeszítés',
+      'ülő ágyéki feszítés',
+      'gépes törzsnyújtás ülve',
+      'hátfeszítő gép ülve',
+    ],
+    'roller-reverse-hyperextension': [
+      'fordított hiperhajlítás görgővel',
+      'fordított hátfeszítés görgős gépen',
+    ],
+    'back-extension': ['hiperextenzió padon', 'padon végzett törzsemelés'],
+    'plate-loaded-shrug-machine': [
+      'tárcsás vállvonogató',
+      'álló vállvonogatás géppel',
+    ],
+    'dumbbell-shrug': [
+      'kézisúlyzós vállvonogatás',
+      'vállvonogatás kézisúlyzókkal',
+    ],
+    'farmers-carry': [
+      'farmers walk',
+      'farmers carry',
+      'gazdajárás két súlyzóval',
+    ],
+    'standing-cable-anti-rotation-press': [
+      'pallof nyomás csigán',
+      'álló pallof press',
+      'törzsfordulás elleni nyomás csigán',
+    ],
+    'bodyweight-step-up': [
+      'lépcsőre fellépés súly nélkül',
+      'dobozra fellépés saját testsúllyal',
+    ],
+    'bodyweight-glute-bridge': [
+      'testsúlyos farizomhíd',
+      'csípőemelés talajon súly nélkül',
+    ],
+    'dumbbell-floor-glute-bridge': [
+      'kézisúlyzós farizomhíd',
+      'fekvő csípőemelés kézisúlyzóval',
+    ],
+    'lying-dumbbell-triceps-extension': [
+      'fekvő kézisúlyzós tricepsz',
+      'tricepsznyújtás padon kézisúlyzókkal',
+    ],
+    'lying-barbell-triceps-extension': [
+      'rudas fekvő tricepsznyújtás',
+      'koponyatörő rúddal',
+    ],
+    'standing-dual-cable-reverse-fly': [
+      'kétcsigás fordított tárogatás',
+      'hátsóváll-tárogatás keresztezett kábellel',
+    ],
+    'standing-cable-wood-chop-high-to-low': [
+      'felső csigás favágás',
+      'átlós törzsfordítás fentről lefelé csigán',
+    ],
+    'cable-rope-pull-through': [
+      'pull through kötéllel',
+      'köteles áthúzás lábak között',
+      'csigás csípőnyújtás kötéllel',
+    ],
+  },
+  equipment: {
+    barbell: ['edzőrúd', 'rudas súlyzó'],
+    dumbbell: ['kézi súlyzó', 'kézi súlyzók'],
+    bench: ['súlyzópad', 'kondipad'],
+    'step-platform': ['step pad', 'fellépődoboz'],
+    cable: ['csigás állomás', 'edzőkábel'],
+    machine: ['kondigép', 'edzőgépek'],
+    'hip-thrust-machine': ['hip thrust gép', 'csípőtoló gép'],
+    'chest-supported-t-bar-row-machine': [
+      't-rudas evezőgép',
+      'melltámaszos húzógép',
+    ],
+    'smith-machine': ['smith keret', 'vezetett rudas keret'],
+    bodyweight: ['eszköz nélkül', 'súly nélkül'],
+    'elliptical-cross-trainer': ['ellipszisgép', 'elliptikus gép'],
+    'treadmill-machine': ['futógép', 'futópadok'],
+    'rowing-machine': ['evezőpad', 'evezőergométer'],
+    'vertical-leg-press-machine': [
+      'vertikális lábtológép',
+      'függőleges lábprésgép',
+    ],
+    'standing-leg-curl-machine': [
+      'álló combhajlító gép',
+      'álló térdhajlító gép',
+    ],
+    'glute-ham-developer': ['ghd gép', 'far- és combhajlító pad'],
+    'abdominal-crunch-machine': ['ülő hasgép', 'hasizomgép'],
+    'rotary-torso-machine': ['törzsrotációs gép', 'törzsforgató gép'],
+    'selectorized-preacher-machine': [
+      'lapsúlyos bicepszgép',
+      'ülő bicepszgép Scott támasszal',
+    ],
+    'ski-erg-machine': ['sígép', 'beltéri síergométer'],
+    'recumbent-bike-machine': ['fekvő szobakerékpár', 'támlás edzőbicikli'],
+    'seated-triceps-press-machine': ['gépi tricepszprés', 'ülő tricepszgép'],
+    'seated-back-extension-machine': [
+      'derékfeszítő gép',
+      'ülő törzsnyújtó gép',
+    ],
+    'stair-climber': ['lépcsőző', 'lépcsőjáró edzőgép'],
+    'pull-up-bar': ['húzódzkodó rúd', 'húzódzkodó állvány'],
+    'preacher-curl-bench': ['scott pad bicepszhez', 'prédikátorpad'],
+    'lateral-raise-machine': ['oldalemelő vállgép', 'válltávolító gép'],
+    'parallel-dip-bars': ['párhuzamos korlát', 'tolódzkodó korlát'],
+    kettlebell: ['füles súlygolyó', 'gíra'],
+    'ez-bar': ['francia rúd', 'cikkcakk rúd'],
+    'ab-wheel': ['haskerék', 'hasizomkerék'],
+    'resistance-band': ['edzőgumi', 'ellenállásszalag'],
+    'short-straight-bar': ['rövid egyenes fogantyú', 'rövid csigarúd'],
+    'wide-bar': ['széles lehúzórúd', 'hosszú csigarúd'],
+    'v-handle': ['háromszög fogantyú', 'szűk v fogás'],
+    'ergonomic-handle': [
+      'ergonomikus csigafogantyú',
+      'formázott lehúzófogantyú',
+    ],
+    rope: ['tricepsz kötél', 'kétvégű csigakötél'],
+    'single-handle': ['d fogantyú', 'egykezes csigafogantyú'],
+    'ankle-strap': ['bokaheveder', 'csigás bokamandzsetta'],
+  },
+  muscle: {
+    chest: ['mellizmok', 'mellkas izmai'],
+    'upper-back': ['felső hátizmok', 'felső háti izmok'],
+    lats: ['széles hátizmok', 'nagy széles hátizom'],
+    traps: ['trapézizom', 'csuklyás izmok'],
+    'front-delts': ['elülső vállizom', 'első delta'],
+    'side-delts': ['oldalsó vállizom', 'középső delta'],
+    'rear-delts': ['hátsó vállizom', 'hátsó delta'],
+    biceps: ['kétfejű karizom', 'bicepszek'],
+    triceps: ['háromfejű karizom', 'tricepszek'],
+    forearms: ['alkarizmok', 'alkar izmai'],
+    abs: ['hasizmok', 'egyenes hasizom'],
+    'lower-back': ['alsó hátizmok', 'ágyéki hátizmok'],
+    glutes: ['farizmok', 'fenékizmok'],
+    quadriceps: ['négyfejű combizmok', 'elülső combizmok'],
+    hamstrings: ['hátsó combizmok', 'combhajlító izmok'],
+    calves: ['vádliizmok', 'lábszár hátsó izmai'],
+    adductors: ['csípőközelítő izmok', 'belső combizmok'],
+  },
+} satisfies SearchAliasCatalog;

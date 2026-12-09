@@ -25,6 +25,7 @@ export const localeRegistry = {
     released: false,
   },
   el: { flag: '🇬🇷', nativeName: 'Ελληνικά', direction: 'ltr', released: false },
+  hu: { flag: '🇭🇺', nativeName: 'Magyar', direction: 'ltr', released: false },
   ms: {
     flag: '🇲🇾',
     nativeName: 'Bahasa Melayu',
