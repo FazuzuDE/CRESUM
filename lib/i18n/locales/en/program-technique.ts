@@ -1,4 +1,12 @@
 export default {
+  'plan.archiveTitle': 'Program archive',
+  'plan.archiveAction': 'Archive program',
+  'plan.archiveConfirm':
+    'Hide this program and its scheduled workouts? Your workout history will be kept.',
+  'plan.archiveActiveWorkout':
+    'Finish the workout in progress before archiving this program.',
+  'plan.archiveRestoreConflict':
+    'Archive the current program before restoring another one.',
   'phase.title': 'Program phases',
   'phase.add': 'Add phase',
   'phase.name': 'Phase name',

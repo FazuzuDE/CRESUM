@@ -1,4 +1,12 @@
 export default {
+  'plan.archiveTitle': 'پروگراموں کا آرکائیو',
+  'plan.archiveAction': 'پروگرام آرکائیو کریں',
+  'plan.archiveConfirm':
+    'یہ پروگرام اور اس کے طے شدہ ورک آؤٹس چھپائیں؟ آپ کی ورزش کی ہسٹری محفوظ رہے گی۔',
+  'plan.archiveActiveWorkout':
+    'اس پروگرام کو آرکائیو کرنے سے پہلے جاری ورک آؤٹ مکمل کریں۔',
+  'plan.archiveRestoreConflict':
+    'دوسرا پروگرام بحال کرنے سے پہلے موجودہ پروگرام آرکائیو کریں۔',
   'phase.title': 'پروگرام کے مراحل',
   'phase.add': 'مرحلہ شامل کریں',
   'phase.name': 'مرحلے کا نام',

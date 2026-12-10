@@ -1,4 +1,12 @@
 export default {
+  'plan.archiveTitle': 'Archivo de programas',
+  'plan.archiveAction': 'Archivar programa',
+  'plan.archiveConfirm':
+    '¿Ocultar este programa y sus entrenamientos programados? Se conservará tu historial de entrenamiento.',
+  'plan.archiveActiveWorkout':
+    'Termina el entrenamiento en curso antes de archivar este programa.',
+  'plan.archiveRestoreConflict':
+    'Archiva el programa actual antes de restaurar otro.',
   'phase.title': 'Fases del programa',
   'phase.add': 'Añadir fase',
   'phase.name': 'Nombre de la fase',

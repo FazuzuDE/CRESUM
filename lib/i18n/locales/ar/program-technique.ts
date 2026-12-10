@@ -1,4 +1,10 @@
 export default {
+  'plan.archiveTitle': 'أرشيف البرامج',
+  'plan.archiveAction': 'أرشفة البرنامج',
+  'plan.archiveConfirm':
+    'هل تريد إخفاء هذا البرنامج وتمارينه المجدولة؟ سيُحتفظ بسجل تمارينك.',
+  'plan.archiveActiveWorkout': 'أنه التمرين الجاري قبل أرشفة هذا البرنامج.',
+  'plan.archiveRestoreConflict': 'أرشف البرنامج الحالي قبل استعادة برنامج آخر.',
   'phase.title': 'مراحل البرنامج',
   'phase.add': 'إضافة مرحلة',
   'phase.name': 'اسم المرحلة',

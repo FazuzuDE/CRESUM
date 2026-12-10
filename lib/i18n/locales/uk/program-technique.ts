@@ -1,4 +1,12 @@
 export default {
+  'plan.archiveTitle': 'Архів програм',
+  'plan.archiveAction': 'Архівувати програму',
+  'plan.archiveConfirm':
+    'Приховати програму та її заплановані тренування? Історія тренувань збережеться.',
+  'plan.archiveActiveWorkout':
+    'Заверши поточне тренування, перш ніж архівувати програму.',
+  'plan.archiveRestoreConflict':
+    'Щоб відновити іншу програму, спочатку архівуй поточну.',
   'phase.title': 'Фази програми',
   'phase.add': 'Додати фазу',
   'phase.name': 'Назва фази',

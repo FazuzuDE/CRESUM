@@ -609,6 +609,10 @@ function AppContent({
     : '';
   const [scheduleWelcome, setScheduleWelcome] = useState<{ saved: boolean }>();
   const [assignment, setAssignment] = useState<ProgramAssignment | null>(null);
+  const [archivedPrograms, setArchivedPrograms] = useState<ProgramAssignment[]>(
+    [],
+  );
+  const archiveOperation = useRef(false);
   const [deloadReview, setDeloadReview] = useState<{
     slot: ProjectedProgramSlot;
     template: Template;
@@ -946,13 +950,47 @@ function AppContent({
     setAssignment(result.assignment);
     return true;
   };
+  const changeProgramArchive = async (
+    id: string,
+    operation: 'archive' | 'restore',
+  ) => {
+    if (
+      archiveOperation.current ||
+      resetInProgress.current ||
+      !localDataAccess.isReady() ||
+      !programReady ||
+      programError
+    )
+      return false;
+    archiveOperation.current = true;
+    const epoch = onboardingEpoch.current;
+    try {
+      const result = await programAcceptance.changeArchive(id, operation);
+      if (
+        result.status !== 'accepted' ||
+        resetInProgress.current ||
+        onboardingEpoch.current !== epoch
+      )
+        return false;
+      setAssignment(result.assignment ?? null);
+      setArchivedPrograms(result.archived ?? []);
+      setDeloadReview(undefined);
+      setScheduleWelcome(undefined);
+      return true;
+    } finally {
+      archiveOperation.current = false;
+    }
+  };
   const recoverProgram = async () => {
     const epoch = onboardingEpoch.current;
     const result = await programAcceptance.recover();
     if (resetInProgress.current || onboardingEpoch.current !== epoch) return;
-    if (result.status === 'accepted') {
-      setAssignment(result.assignment!);
+    if (result.status === 'accepted' || result.status === 'empty') {
+      setAssignment(result.assignment ?? null);
+      setArchivedPrograms(result.archived ?? []);
       setProgramError('');
+    }
+    if (result.status === 'accepted') {
       const next = await onboardingRepository.load();
       if (!resetInProgress.current && onboardingEpoch.current === epoch) {
         setOnboardingState(next);
@@ -1033,6 +1071,7 @@ function AppContent({
         throw Error(result.error ?? 'Program saving is pending. Try again.');
       if (resetInProgress.current || onboardingEpoch.current !== epoch) return;
       setAssignment(result.assignment!);
+      setArchivedPrograms(result.archived ?? []);
       setProgramError('');
     } else await queueOnboardingSave(next);
     if (resetInProgress.current || onboardingEpoch.current !== epoch) return;
@@ -1083,7 +1122,13 @@ function AppContent({
       );
     }
   };
+  const archivedTemplateIds = new Set(
+    archivedPrograms.flatMap(({ templates }) => templates.map(({ id }) => id)),
+  );
+  const programTemplateHidden = (id: string) =>
+    archivedTemplateIds.has(id) || (!programReady && id.startsWith('program-'));
   const startTemplate = (template: Template) => {
+    if (archiveOperation.current || programTemplateHidden(template.id)) return;
     if (data.activeWorkout) {
       setTab('workout');
       return;
@@ -1103,6 +1148,11 @@ function AppContent({
     template: Template,
     snapshot?: DeloadWeek,
   ) => {
+    if (
+      archiveOperation.current ||
+      slot.context.assignmentId !== assignment?.id
+    )
+      return;
     if (store.getSnapshot().data.activeWorkout) {
       setTab('workout');
       return;
@@ -1121,6 +1171,7 @@ function AppContent({
   };
   const startProgramSlot = (slot: ProjectedProgramSlot, template: Template) => {
     const { assignmentId, weekIndex } = slot.context;
+    if (archiveOperation.current || assignmentId !== assignment?.id) return;
     const today = localDate();
     const plans = store.getSnapshot().data.deloadWeeks;
     const plan =
@@ -1172,7 +1223,9 @@ function AppContent({
     }
   };
   const visibleTemplates = data.templates.filter(
-    (template) => !hiddenBuiltInIds.includes(template.id),
+    (template) =>
+      !hiddenBuiltInIds.includes(template.id) &&
+      !programTemplateHidden(template.id),
   );
   const cloud = useHistorySync(account, store);
   const effortControls: SessionEffortControls = {
@@ -1393,6 +1446,7 @@ function AppContent({
       setBodyWeightError('');
       setAcceptingProgram(false);
       setAssignment(null);
+      setArchivedPrograms([]);
       setScheduleWelcome(undefined);
       setProgramError('');
       setHiddenBuiltInIds([]);
@@ -1951,6 +2005,8 @@ function AppContent({
                   onStartEmpty={startEmpty}
                   displayName={onboardingState.answers.displayName}
                   assignment={assignment}
+                  archivedPrograms={archivedPrograms}
+                  changeProgramArchive={changeProgramArchive}
                   exerciseOrders={data.programExerciseOrders}
                   startProgramSlot={startProgramSlot}
                   deloadWeeks={data.deloadWeeks}

@@ -476,7 +476,12 @@ it('roundtrips actual completed History, custom routines and every sidecar docum
   source.values.set(STATE_KEY, JSON.stringify(state));
   source.values.set(
     'cresum_training_program_v1',
-    JSON.stringify({ version: 1, assignment, pending: null }),
+    JSON.stringify({
+      version: 1,
+      assignment: null,
+      pending: null,
+      archived: [assignment],
+    }),
   );
   source.values.set(
     'cresum_hidden_builtins_v1',

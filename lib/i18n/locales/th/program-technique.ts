@@ -1,4 +1,10 @@
 export default {
+  'plan.archiveTitle': 'คลังโปรแกรมฝึก',
+  'plan.archiveAction': 'เก็บโปรแกรมเข้าคลัง',
+  'plan.archiveConfirm':
+    'ซ่อนโปรแกรมนี้และการฝึกตามกำหนดการหรือไม่ ประวัติการฝึกของคุณจะยังคงอยู่',
+  'plan.archiveActiveWorkout': 'จบการฝึกที่กำลังดำเนินอยู่ก่อนเก็บโปรแกรมนี้เข้าคลัง',
+  'plan.archiveRestoreConflict': 'เก็บโปรแกรมปัจจุบันเข้าคลังก่อนกู้คืนโปรแกรมอื่น',
   'phase.title': 'ช่วงของโปรแกรม',
   'phase.add': 'เพิ่มช่วง',
   'phase.name': 'ชื่อช่วง',

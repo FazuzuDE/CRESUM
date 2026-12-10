@@ -1,4 +1,12 @@
 export default {
+  'plan.archiveTitle': 'Archiv programů',
+  'plan.archiveAction': 'Archivovat program',
+  'plan.archiveConfirm':
+    'Skrýt tento program a jeho naplánované tréninky? Historie tréninků zůstane zachována.',
+  'plan.archiveActiveWorkout':
+    'Před archivací programu dokonči probíhající trénink.',
+  'plan.archiveRestoreConflict':
+    'Před obnovením jiného programu archivuj ten aktuální.',
   'phase.title': 'Fáze programu',
   'phase.add': 'Přidat fázi',
   'phase.name': 'Název fáze',

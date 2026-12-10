@@ -9,6 +9,7 @@ import { DatePickerSheet } from '../../components/DatePickerSheet';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import App from '../../app/index';
 import { AppButton } from '../../components/AppButton';
+import { HomeDashboard } from '../../components/HomeDashboard';
 import { Onboarding } from '../../components/Onboarding';
 import { Dock } from '../../components/Dock';
 import { ONBOARDING_KEY } from '../onboarding-repository';
@@ -294,3 +295,49 @@ it.each([false, true])(
     }
   },
 );
+
+it('archives and restores a program through Home, including after app reload', async () => {
+  let view = await seed('universal');
+  const program = async () =>
+    JSON.parse((await AsyncStorage.getItem(PROGRAM_KEY))!);
+  const templateIds = () =>
+    view.root
+      .findByType(HomeDashboard)
+      .props.templates.map(({ id }: { id: string }) => id);
+  try {
+    await act(async () => button(view, 'Set schedule').props.onPress());
+    await chooseDays(view);
+    await act(async () =>
+      view.root.findByType(StarterProgramSchedule).props.onDone(),
+    );
+    await act(async () => button(view, 'OK').props.onPress());
+    const { assignment } = await program();
+    const ids = assignment.templates.map(({ id }: { id: string }) => id);
+    expect(templateIds()).toEqual(expect.arrayContaining(ids));
+    await act(async () => button(view, 'Program archive').props.onPress());
+    await act(async () => button(view, 'Archive program').props.onPress());
+    await act(async () => button(view, 'Cancel').props.onPress());
+    expect((await program()).assignment).toEqual(assignment);
+    await act(async () => button(view, 'Archive program').props.onPress());
+    await act(async () => button(view, 'Archive program').props.onPress());
+    expect(await program()).toMatchObject({
+      assignment: null,
+      archived: [assignment],
+    });
+    expect(button(view, 'Weekly schedule')).toBeUndefined();
+    expect(templateIds().some((id: string) => ids.includes(id))).toBe(false);
+
+    await act(async () => view.unmount());
+    await act(async () => {
+      view = create(<App />);
+    });
+    expect(templateIds().some((id: string) => ids.includes(id))).toBe(false);
+    await act(async () => button(view, 'Program archive').props.onPress());
+    await act(async () => button(view, 'Restore').props.onPress());
+    expect(await program()).toMatchObject({ assignment, archived: [] });
+    expect(button(view, 'Weekly schedule')).toBeDefined();
+    expect(templateIds()).toEqual(expect.arrayContaining(ids));
+  } finally {
+    await act(async () => view.unmount());
+  }
+});

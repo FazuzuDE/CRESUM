@@ -1,4 +1,12 @@
 export default {
+  'plan.archiveTitle': 'Arhiva programelor',
+  'plan.archiveAction': 'Arhivează programul',
+  'plan.archiveConfirm':
+    'Ascunzi acest program și antrenamentele planificate? Istoricul antrenamentelor va fi păstrat.',
+  'plan.archiveActiveWorkout':
+    'Termină antrenamentul în curs înainte de a arhiva programul.',
+  'plan.archiveRestoreConflict':
+    'Arhivează programul actual înainte de a restaura altul.',
   'phase.title': 'Fazele programului',
   'phase.add': 'Adaugă o fază',
   'phase.name': 'Numele fazei',

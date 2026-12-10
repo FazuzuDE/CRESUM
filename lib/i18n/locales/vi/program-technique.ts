@@ -1,4 +1,12 @@
 export default {
+  'plan.archiveTitle': 'Kho lưu trữ chương trình',
+  'plan.archiveAction': 'Lưu trữ chương trình',
+  'plan.archiveConfirm':
+    'Ẩn chương trình này và các buổi tập đã lên lịch? Lịch sử tập luyện của bạn vẫn được lưu.',
+  'plan.archiveActiveWorkout':
+    'Kết thúc buổi tập đang diễn ra trước khi lưu trữ chương trình này.',
+  'plan.archiveRestoreConflict':
+    'Lưu trữ chương trình hiện tại trước khi khôi phục chương trình khác.',
   'phase.title': 'Các giai đoạn của chương trình',
   'phase.add': 'Thêm giai đoạn',
   'phase.name': 'Tên giai đoạn',

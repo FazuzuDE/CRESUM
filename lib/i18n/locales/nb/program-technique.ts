@@ -1,4 +1,12 @@
 export default {
+  'plan.archiveTitle': 'Programarkiv',
+  'plan.archiveAction': 'Arkiver programmet',
+  'plan.archiveConfirm':
+    'Skjule programmet og de planlagte øktene? Treningshistorikken din beholdes.',
+  'plan.archiveActiveWorkout':
+    'Avslutt den pågående økten før du arkiverer programmet.',
+  'plan.archiveRestoreConflict':
+    'Arkiver det nåværende programmet før du gjenoppretter et annet.',
   'phase.title': 'Programfaser',
   'phase.add': 'Legg til fase',
   'phase.name': 'Fasenavn',

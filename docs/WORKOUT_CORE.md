@@ -51,6 +51,16 @@ document. Existing sets, active exercise identity, timers and History survive a
 move. Grouped stations move together. The Home and schedule previews use the
 same future order as workout start and keep phase targets and deloads by ID.
 
+### Program archive
+
+The existing program document stores archived assignment snapshots alongside
+the current assignment. Archiving and restoring update only that document.
+The current assignment drives the schedule, and templates belonging to archived
+assignments are hidden from start, management and sharing lists. The workout
+document retains template IDs, completion history, future exercise order and
+deload plans. Existing version 1 program documents without an archive load
+normally. Full local backups include the archive.
+
 ## Storage
 
 The workout repository stores the active workout, history and templates in one

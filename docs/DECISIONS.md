@@ -1,5 +1,14 @@
 # CRESUM Decision Log
 
+## 2026-12-10 — Program archive and restore
+
+Implement the approved program archive within Home. A program in use by an
+ongoing workout stays current until that workout ends. Restoring an archived
+program requires the current slot to be free and retains its original calendar
+and assignment ID. When a new program is explicitly accepted, the previous
+assignment is kept in the archive. Automated regression coverage includes
+offline persistence and backup. Physical-device acceptance is pending.
+
 ## 2026-12-10 — Competitive follow-up
 
 Owner approved eight refinements: P0 adaptive 60/120 Hz interaction and workout

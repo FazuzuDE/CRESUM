@@ -1,4 +1,12 @@
 export default {
+  'plan.archiveTitle': '프로그램 보관함',
+  'plan.archiveAction': '프로그램 보관',
+  'plan.archiveConfirm':
+    '이 프로그램과 예정된 운동을 숨길까요? 운동 기록은 유지됩니다.',
+  'plan.archiveActiveWorkout':
+    '이 프로그램을 보관하기 전에 진행 중인 운동을 끝내세요.',
+  'plan.archiveRestoreConflict':
+    '다른 프로그램을 복원하려면 현재 프로그램을 먼저 보관하세요.',
   'phase.title': '프로그램 단계',
   'phase.add': '단계 추가',
   'phase.name': '단계 이름',

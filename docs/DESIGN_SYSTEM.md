@@ -57,6 +57,15 @@ branded header and dock remain available while editing. The entire width of
 each editable row is a tap target. The date wheel uses bounded scrollers in
 the embedded Expo Go and Android fallback.
 
+## Program archive
+
+Open the archive from Home using the existing secondary action. Show the
+current assignment and archived assignments in a branded sheet with the
+shared card and button components. Ask for confirmation before hiding the
+current assignment. During a workout from that assignment, explain when
+archiving becomes available. Label each restore action with its program name
+and start date for assistive technology.
+
 ## bca Home design — approved 2026-11-28
 
 The opt-in bca Home keeps the branded header, glass dock and round calendar markers. Put the Today action first, then the week, then optional comparable exercise history. Use the scoped pine and lime palette for the hero only; do not change the shared theme. Keep the main action available with large text, mirrored RTL and no art dependency.

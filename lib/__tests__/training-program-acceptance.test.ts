@@ -10,6 +10,8 @@ import { WorkoutStore } from '../workout-store';
 import { OnboardingRepository } from '../onboarding-repository';
 import { initialOnboardingState } from '../onboarding';
 import { exerciseLibrary } from '../exercise-library';
+import { projectProgramWeek } from '../training-programs/schedule';
+import { finishWorkout, startWorkout } from '../workout-engine';
 import { resetLocalData } from '../local-data-reset';
 const assignment = () =>
   makeAssignment(
@@ -274,4 +276,112 @@ it('saves phases once across stale edits and recognizes an interrupted write tha
     'accepted',
   );
   expect((await repo.load()).assignment?.program.phases).toEqual([]);
+});
+
+it('protects an active program workout and keeps logged history and completion on restore', async () => {
+  const s = await setup();
+  const current = assignment();
+  await s.controller.accept(current, complete);
+  const slot = projectProgramWeek(current, [], current.startDate).slots[0];
+  const template = current.templates.find(({ id }) => id === slot.templateId)!;
+  s.store.start(template, slot.context);
+  await s.store.waitForPendingWrites();
+  const active = s.store.getSnapshot().data.activeWorkout;
+  expect((await s.controller.changeArchive(current.id, 'archive')).status).toBe(
+    'conflict',
+  );
+  expect(s.store.getSnapshot().data.activeWorkout).toBe(active);
+
+  const started = Date.now() - 60000;
+  const session = {
+    ...startWorkout(template, exerciseLibrary, started),
+    programSlot: slot.context,
+  };
+  Object.assign(session.exercises[0].sets[0], {
+    weight: '35',
+    reps: '8',
+    completedAt: started + 1000,
+  });
+  const workout = finishWorkout(session, started + 2000);
+  const state = {
+    ...s.store.getSnapshot().data,
+    history: [workout],
+    activeWorkout: null,
+  };
+  await new WorkoutRepository(s.storage).save(state);
+  await s.store.load();
+  const storedState = s.values.get(STATE_KEY);
+  expect((await s.controller.changeArchive(current.id, 'archive')).status).toBe(
+    'accepted',
+  );
+  expect(s.values.get(STATE_KEY)).toBe(storedState);
+  expect((await s.controller.recover()).archived).toEqual([current]);
+  expect(await s.controller.changeArchive(current.id, 'archive')).toMatchObject(
+    {
+      status: 'accepted',
+      archived: [current],
+    },
+  );
+  const restored = await s.controller.changeArchive(current.id, 'restore');
+  expect(restored.assignment).toEqual(current);
+  expect(await s.controller.changeArchive(current.id, 'restore')).toEqual(
+    restored,
+  );
+  expect(s.values.get(STATE_KEY)).toBe(storedState);
+  expect(
+    projectProgramWeek(restored.assignment!, state.history, current.startDate)
+      .slots[0].completedWorkoutIds,
+  ).toEqual([workout.id]);
+});
+
+it('keeps replaced programs and never silently switches the current assignment on restore', async () => {
+  const s = await setup();
+  const current = assignment();
+  const next = makeAssignment(current.program, 'accept-2', current.startDate);
+  await s.controller.accept(current, complete);
+  expect((await s.controller.accept(next, complete)).archived).toEqual([
+    current,
+  ]);
+  expect((await s.controller.changeArchive(current.id, 'restore')).status).toBe(
+    'conflict',
+  );
+  expect((await s.repo.load()).assignment).toEqual(next);
+  await s.controller.changeArchive(next.id, 'archive');
+  expect(await s.controller.changeArchive(current.id, 'restore')).toMatchObject(
+    {
+      assignment: current,
+      archived: [next],
+    },
+  );
+});
+
+it('reconciles an archive write that committed before reporting an error', async () => {
+  const s = await setup();
+  const current = assignment();
+  await s.controller.accept(current, complete);
+  s.fail(1);
+  expect(await s.controller.changeArchive(current.id, 'archive')).toMatchObject(
+    {
+      status: 'accepted',
+      archived: [current],
+    },
+  );
+  expect((await s.repo.load()).assignment).toBeNull();
+});
+
+it('keeps the assignment current when archive storage fails and allows retry', async () => {
+  const s = await setup();
+  const current = assignment();
+  await s.controller.accept(current, complete);
+  jest.spyOn(s.repo, 'save').mockRejectedValueOnce(Error('write failed'));
+  expect((await s.controller.changeArchive(current.id, 'archive')).status).toBe(
+    'pending',
+  );
+  expect((await s.repo.load()).assignment).toEqual(current);
+  expect(await s.controller.changeArchive(current.id, 'archive')).toMatchObject(
+    {
+      status: 'accepted',
+      archived: [current],
+    },
+  );
 });

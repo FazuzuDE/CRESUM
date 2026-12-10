@@ -27,6 +27,16 @@ training from their local history. These are approved product requirements,
 not a statement of current availability. See
 [scope and acceptance criteria](COMPETITIVE_ROADMAP.md#follow-up--approved-2026-12-06).
 
+## Program archive
+
+From Home, open the program archive to hide an unused assignment and its
+workout templates from the schedule and workout pickers. Confirm archiving
+after any ongoing session for that assignment has ended. To restore an
+assignment while another is current, archive the current one first.
+Restoration returns the original schedule and assignment, including its
+completion markers, phases and saved preferences. History remains in History.
+Local backup and restore include archived assignments.
+
 ## Workout on the Lock Screen and Dynamic Island
 
 With system display enabled in Profile and notifications permitted, a saved

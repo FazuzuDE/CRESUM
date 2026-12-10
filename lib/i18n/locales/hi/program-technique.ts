@@ -1,4 +1,12 @@
 export default {
+  'plan.archiveTitle': 'प्रोग्राम संग्रह',
+  'plan.archiveAction': 'प्रोग्राम संग्रहित करें',
+  'plan.archiveConfirm':
+    'क्या यह प्रोग्राम और इसके निर्धारित वर्कआउट छिपाएँ? आपका वर्कआउट इतिहास सुरक्षित रहेगा।',
+  'plan.archiveActiveWorkout':
+    'इस प्रोग्राम को संग्रहित करने से पहले जारी वर्कआउट पूरा करें।',
+  'plan.archiveRestoreConflict':
+    'दूसरा प्रोग्राम वापस लाने से पहले मौजूदा प्रोग्राम संग्रहित करें।',
   'phase.title': 'कार्यक्रम के चरण',
   'phase.add': 'चरण जोड़ें',
   'phase.name': 'चरण का नाम',
