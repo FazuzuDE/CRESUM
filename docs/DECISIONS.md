@@ -1,5 +1,15 @@
 # CRESUM Decision Log
 
+## 2026-12-10 — Competitive follow-up
+
+Owner approved eight refinements: P0 adaptive 60/120 Hz interaction and workout
+change integrity; P1 scoped exercise ordering, program archive, in-workout
+baseline comparison and formatted notes; P2 dynamic Wrapped and unified
+integrations center. Extend existing features and the 2026-12-06 approval
+without duplicating systems. See
+[competitive specification](COMPETITIVE_ROADMAP.md#follow-up--approved-2026-12-10).
+Implementation and device acceptance remain pending.
+
 ## 2026-12-06 — Competitive roadmap follow-up
 
 The owner approved six additions: P0 multi-year history performance at 1,000,

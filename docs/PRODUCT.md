@@ -1,5 +1,19 @@
 # CRESUM — Product Definition
 
+## Competitive refinements — approved 2026-12-10
+
+Future behavior: adaptive interaction at supported 60/120 Hz with Reduce Motion
+and energy awareness; identifiable workout changes with explicit confirmation
+and safe undo for automated changes; exercise reordering scoped to this session
+or future program sessions; reversible program archiving without history loss;
+in-workout comparison with actual program baseline; optional formatted exercise
+and program notes; refreshed annual Wrapped with previous years, comparisons,
+as-of date and explicit card export; and one external integrations center with
+connection, permission and error states. Preserve existing Core, historical
+snapshots and offline behavior. See
+[approved specification](COMPETITIVE_ROADMAP.md#follow-up--approved-2026-12-10).
+These are approved requirements, not shipped functionality.
+
 ## Competitive follow-up — approved 2026-12-06
 
 CRESUM should keep a multi-year workout history usable without losing or
