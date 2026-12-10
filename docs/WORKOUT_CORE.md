@@ -134,3 +134,18 @@ fonts, safe areas, 44-point workout controls and keyboard avoidance are retained
 
 Timer timestamps recover when returning to the app; this iteration does not
 schedule operating-system notifications while the app is suspended.
+
+## Personal notes
+
+Exercise details use the exact catalog variant ID. The program schedule uses
+the installed assignment ID, so a new assignment starts with an empty note
+and restoring an archived assignment brings its note back. Notes are edited
+offline and preserve the user's language. They are separate from routine
+sharing, logged sets, historical snapshots, gym settings and phase instructions.
+
+An ordinary note renders as literal text. Formatting enables a small syntax
+for bold, italics, bullet lists and HTTP(S) links. Only a tap on a rendered
+link opens it. Other markup stays literal. Full backup version 5 carries notes
+together with existing data. The app still accepts versions 1–4. Importing
+history does not import notes. A full restore applies the notes from the
+selected backup, and the local-data reset removes notes.

@@ -1,3 +1,4 @@
+import { PersonalNotes } from './PersonalNotes';
 import { ProgramPhaseEditor } from './ProgramPhaseEditor';
 import type { ProgramPhase } from '@/lib/training-programs/model';
 import { DeloadWeekEditor } from './DeloadWeekEditor';
@@ -118,6 +119,7 @@ export function TrainingProgramWeek({
     return (
       <View style={s.page}>
         {title}
+        <PersonalNotes key={assignment.id} scope="program" id={assignment.id} />
         {resume}
         {first && !active && onStartUnscheduled ? (
           <AppButton
@@ -140,6 +142,7 @@ export function TrainingProgramWeek({
   return (
     <View style={s.page}>
       {title}
+      <PersonalNotes key={assignment.id} scope="program" id={assignment.id} />
       {week.phase ? (
         <GlassCard style={s.guidance}>
           <Text style={s.name}>{week.phase.name}</Text>

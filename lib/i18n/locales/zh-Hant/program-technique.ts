@@ -1,4 +1,12 @@
 export default {
+  'notes.title': '個人筆記',
+  'notes.bold': '粗體',
+  'notes.italic': '斜體',
+  'notes.list': '項目符號清單',
+  'notes.link': '連結',
+  'notes.error': '無法載入或儲存筆記。請再試一次。',
+  'notes.invalidLink': '請輸入有效的 HTTP 或 HTTPS 連結。',
+  'notes.openError': '無法開啟連結。',
   'plan.baselineStart': '計畫開始時',
   'plan.baselineCurrent': '本次訓練',
   'plan.baselineChange': '與開始時相比的變化',

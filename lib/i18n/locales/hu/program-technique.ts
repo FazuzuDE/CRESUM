@@ -1,4 +1,13 @@
 export default {
+  'notes.title': 'Személyes jegyzetek',
+  'notes.bold': 'Félkövér',
+  'notes.italic': 'Dőlt',
+  'notes.list': 'Felsorolás',
+  'notes.link': 'Hivatkozás',
+  'notes.error':
+    'Nem sikerült betölteni vagy menteni a jegyzeteket. Próbáld újra.',
+  'notes.invalidLink': 'Adj meg egy érvényes HTTP- vagy HTTPS-hivatkozást.',
+  'notes.openError': 'Nem sikerült megnyitni a hivatkozást.',
   'plan.baselineStart': 'A program kezdete',
   'plan.baselineCurrent': 'Ez az edzés',
   'plan.baselineChange': 'Változás a kezdethez képest',

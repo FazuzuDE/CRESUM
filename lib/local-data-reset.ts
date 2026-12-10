@@ -1,3 +1,4 @@
+import { PERSONAL_NOTES_KEY } from './personal-notes';
 import { CARDIO_TIMERS_KEY } from './cardio-timer';
 import { BACKUP_POLICY_KEY } from './backup-policy';
 import { AppError } from './app-error';
@@ -17,6 +18,7 @@ export const LOCAL_DATA_KEYS = [
   PROGRAM_KEY,
   HIDDEN_BUILT_INS_KEY,
   CARDIO_TIMERS_KEY,
+  PERSONAL_NOTES_KEY,
   ...LEGACY_KEYS,
   STATE_KEY,
 ] as const;

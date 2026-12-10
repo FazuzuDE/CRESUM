@@ -1,4 +1,12 @@
 export default {
+  'notes.title': 'Note personali',
+  'notes.bold': 'Grassetto',
+  'notes.italic': 'Corsivo',
+  'notes.list': 'Elenco puntato',
+  'notes.link': 'Link',
+  'notes.error': 'Impossibile caricare o salvare le note. Riprova.',
+  'notes.invalidLink': 'Inserisci un link HTTP o HTTPS valido.',
+  'notes.openError': 'Impossibile aprire il link.',
   'plan.baselineStart': 'Inizio del programma',
   'plan.baselineCurrent': 'Questo allenamento',
   'plan.baselineChange': 'Variazione dall’inizio',

@@ -1,4 +1,12 @@
 export default {
+  'notes.title': 'Notatki osobiste',
+  'notes.bold': 'Pogrubienie',
+  'notes.italic': 'Kursywa',
+  'notes.list': 'Lista punktowana',
+  'notes.link': 'Link',
+  'notes.error': 'Nie udało się wczytać lub zapisać notatek. Spróbuj ponownie.',
+  'notes.invalidLink': 'Wpisz poprawny link HTTP lub HTTPS.',
+  'notes.openError': 'Nie udało się otworzyć linku.',
   'plan.baselineStart': 'Początek programu',
   'plan.baselineCurrent': 'Ten trening',
   'plan.baselineChange': 'Zmiana od początku',

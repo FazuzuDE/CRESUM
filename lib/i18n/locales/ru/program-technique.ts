@@ -1,4 +1,13 @@
 export default {
+  'notes.title': 'Личные заметки',
+  'notes.bold': 'Полужирный',
+  'notes.italic': 'Курсив',
+  'notes.list': 'Маркированный список',
+  'notes.link': 'Ссылка',
+  'notes.error':
+    'Не удалось загрузить или сохранить заметки. Повторите попытку.',
+  'notes.invalidLink': 'Введите действительную ссылку HTTP или HTTPS.',
+  'notes.openError': 'Не удалось открыть ссылку.',
   'plan.baselineStart': 'Начало программы',
   'plan.baselineCurrent': 'Эта тренировка',
   'plan.baselineChange': 'Изменение с начала',

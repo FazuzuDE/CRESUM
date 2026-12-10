@@ -1,4 +1,12 @@
 export default {
+  'notes.title': 'वैयक्तिक नोंदी',
+  'notes.bold': 'ठळक',
+  'notes.italic': 'तिरपे',
+  'notes.list': 'बुलेट सूची',
+  'notes.link': 'दुवा',
+  'notes.error': 'नोंदी लोड किंवा जतन करता आल्या नाहीत. पुन्हा प्रयत्न करा.',
+  'notes.invalidLink': 'वैध HTTP किंवा HTTPS दुवा प्रविष्ट करा.',
+  'notes.openError': 'दुवा उघडता आला नाही.',
   'plan.baselineStart': 'प्रोग्रामची सुरुवात',
   'plan.baselineCurrent': 'हे वर्कआउट',
   'plan.baselineChange': 'सुरुवातीपासूनचा बदल',

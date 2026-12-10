@@ -1,4 +1,12 @@
 export default {
+  'notes.title': 'निजी नोट्स',
+  'notes.bold': 'बोल्ड',
+  'notes.italic': 'इटैलिक',
+  'notes.list': 'बुलेट सूची',
+  'notes.link': 'लिंक',
+  'notes.error': 'नोट्स लोड या सेव नहीं हो सके। फिर कोशिश करें।',
+  'notes.invalidLink': 'कोई मान्य HTTP या HTTPS लिंक दर्ज करें।',
+  'notes.openError': 'लिंक नहीं खुल सका।',
   'plan.baselineStart': 'प्रोग्राम की शुरुआत',
   'plan.baselineCurrent': 'यह वर्कआउट',
   'plan.baselineChange': 'शुरुआत से बदलाव',

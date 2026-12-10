@@ -1,4 +1,12 @@
 export default {
+  'notes.title': 'Kişisel notlar',
+  'notes.bold': 'Kalın',
+  'notes.italic': 'İtalik',
+  'notes.list': 'Madde işaretli liste',
+  'notes.link': 'Bağlantı',
+  'notes.error': 'Notlar yüklenemedi veya kaydedilemedi. Tekrar deneyin.',
+  'notes.invalidLink': 'Geçerli bir HTTP veya HTTPS bağlantısı girin.',
+  'notes.openError': 'Bağlantı açılamadı.',
   'plan.baselineStart': 'Program başlangıcı',
   'plan.baselineCurrent': 'Bu antrenman',
   'plan.baselineChange': 'Başlangıca göre değişim',

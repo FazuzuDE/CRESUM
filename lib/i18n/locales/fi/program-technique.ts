@@ -1,4 +1,13 @@
 export default {
+  'notes.title': 'Omat muistiinpanot',
+  'notes.bold': 'Lihavointi',
+  'notes.italic': 'Kursivointi',
+  'notes.list': 'Luettelomerkit',
+  'notes.link': 'Linkki',
+  'notes.error':
+    'Muistiinpanojen lataaminen tai tallennus epäonnistui. Yritä uudelleen.',
+  'notes.invalidLink': 'Syötä kelvollinen HTTP- tai HTTPS-linkki.',
+  'notes.openError': 'Linkkiä ei voitu avata.',
   'plan.baselineStart': 'Ohjelman alku',
   'plan.baselineCurrent': 'Tämä treeni',
   'plan.baselineChange': 'Muutos alusta',

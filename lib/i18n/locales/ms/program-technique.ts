@@ -1,4 +1,12 @@
 export default {
+  'notes.title': 'Nota peribadi',
+  'notes.bold': 'Tebal',
+  'notes.italic': 'Condong',
+  'notes.list': 'Senarai berbulet',
+  'notes.link': 'Pautan',
+  'notes.error': 'Nota tidak dapat dimuatkan atau disimpan. Cuba lagi.',
+  'notes.invalidLink': 'Masukkan pautan HTTP atau HTTPS yang sah.',
+  'notes.openError': 'Pautan tidak dapat dibuka.',
   'plan.baselineStart': 'Permulaan program',
   'plan.baselineCurrent': 'Sesi latihan ini',
   'plan.baselineChange': 'Perubahan sejak mula',

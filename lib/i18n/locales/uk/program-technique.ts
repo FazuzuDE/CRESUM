@@ -1,4 +1,13 @@
 export default {
+  'notes.title': 'Особисті нотатки',
+  'notes.bold': 'Напівжирний',
+  'notes.italic': 'Курсив',
+  'notes.list': 'Маркований список',
+  'notes.link': 'Посилання',
+  'notes.error':
+    'Не вдалося завантажити або зберегти нотатки. Спробуйте ще раз.',
+  'notes.invalidLink': 'Введіть дійсне посилання HTTP або HTTPS.',
+  'notes.openError': 'Не вдалося відкрити посилання.',
   'plan.baselineStart': 'Початок програми',
   'plan.baselineCurrent': 'Це тренування',
   'plan.baselineChange': 'Зміна від початку',

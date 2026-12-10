@@ -1,4 +1,12 @@
 export default {
+  'notes.title': 'వ్యక్తిగత గమనికలు',
+  'notes.bold': 'మందమైన అక్షరాలు',
+  'notes.italic': 'వాలు అక్షరాలు',
+  'notes.list': 'బుల్లెట్ జాబితా',
+  'notes.link': 'లింక్',
+  'notes.error': 'గమనికలను లోడ్ చేయడం లేదా సేవ్ చేయడం సాధ్యపడలేదు. మళ్లీ ప్రయత్నించండి.',
+  'notes.invalidLink': 'చెల్లుబాటు అయ్యే HTTP లేదా HTTPS లింక్‌ను నమోదు చేయండి.',
+  'notes.openError': 'లింక్‌ను తెరవడం సాధ్యపడలేదు.',
   'plan.baselineStart': 'ప్రోగ్రామ్ ప్రారంభం',
   'plan.baselineCurrent': 'ఈ వర్కౌట్',
   'plan.baselineChange': 'ప్రారంభం నుంచి మార్పు',

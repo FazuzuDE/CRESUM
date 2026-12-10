@@ -1,4 +1,12 @@
 export default {
+  'notes.title': 'ملاحظات شخصية',
+  'notes.bold': 'خط عريض',
+  'notes.italic': 'خط مائل',
+  'notes.list': 'قائمة نقطية',
+  'notes.link': 'رابط',
+  'notes.error': 'تعذر تحميل الملاحظات أو حفظها. حاول مرة أخرى.',
+  'notes.invalidLink': 'أدخل رابط HTTP أو HTTPS صالحًا.',
+  'notes.openError': 'تعذر فتح الرابط.',
   'plan.baselineStart': 'بداية البرنامج',
   'plan.baselineCurrent': 'هذا التمرين',
   'plan.baselineChange': 'التغير منذ البداية',

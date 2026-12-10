@@ -1,4 +1,13 @@
 export default {
+  'notes.title': 'Anotações pessoais',
+  'notes.bold': 'Negrito',
+  'notes.italic': 'Itálico',
+  'notes.list': 'Lista com marcadores',
+  'notes.link': 'Link',
+  'notes.error':
+    'Não foi possível carregar ou salvar as anotações. Tente novamente.',
+  'notes.invalidLink': 'Digite um link HTTP ou HTTPS válido.',
+  'notes.openError': 'Não foi possível abrir o link.',
   'plan.baselineStart': 'Início do programa',
   'plan.baselineCurrent': 'Este treino',
   'plan.baselineChange': 'Variação desde o início',

@@ -1,4 +1,12 @@
 export default {
+  'notes.title': 'Osobní poznámky',
+  'notes.bold': 'Tučné',
+  'notes.italic': 'Kurzíva',
+  'notes.list': 'Odrážkový seznam',
+  'notes.link': 'Odkaz',
+  'notes.error': 'Poznámky se nepodařilo načíst nebo uložit. Zkuste to znovu.',
+  'notes.invalidLink': 'Zadejte platný odkaz HTTP nebo HTTPS.',
+  'notes.openError': 'Odkaz se nepodařilo otevřít.',
   'plan.baselineStart': 'Začátek programu',
   'plan.baselineCurrent': 'Tento trénink',
   'plan.baselineChange': 'Změna od začátku',

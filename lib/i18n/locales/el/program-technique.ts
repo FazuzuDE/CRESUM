@@ -1,4 +1,13 @@
 export default {
+  'notes.title': 'Προσωπικές σημειώσεις',
+  'notes.bold': 'Έντονα',
+  'notes.italic': 'Πλάγια',
+  'notes.list': 'Λίστα με κουκκίδες',
+  'notes.link': 'Σύνδεσμος',
+  'notes.error':
+    'Δεν ήταν δυνατή η φόρτωση ή η αποθήκευση των σημειώσεων. Δοκιμάστε ξανά.',
+  'notes.invalidLink': 'Εισαγάγετε έναν έγκυρο σύνδεσμο HTTP ή HTTPS.',
+  'notes.openError': 'Δεν ήταν δυνατό το άνοιγμα του συνδέσμου.',
   'plan.baselineStart': 'Έναρξη προγράμματος',
   'plan.baselineCurrent': 'Αυτή η προπόνηση',
   'plan.baselineChange': 'Μεταβολή από την έναρξη',

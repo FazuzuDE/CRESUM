@@ -8,6 +8,7 @@ import {
   LocalizedText as Text,
   DirectionalIcon as Ionicons,
 } from '@/components/LayoutDirection';
+import { PersonalNotes } from './PersonalNotes';
 import { ScreenModal } from './ScreenModal';
 import { useState, type ReactNode } from 'react';
 import { BrandHeader } from './BrandHeader';
@@ -132,6 +133,7 @@ export function ExerciseTechnique({
           </View>
           <AppScrollView
             safeAreaEdges={['bottom']}
+            keyboardShouldPersistTaps="handled"
             contentContainerStyle={s.content}
           >
             <View style={s.detailHeading}>
@@ -162,6 +164,11 @@ export function ExerciseTechnique({
                 </Pressable>
               ) : null}
             </View>
+            <PersonalNotes
+              key={exercise.id}
+              scope="exercise"
+              id={exercise.id}
+            />
             {history !== undefined ? (
               <View style={s.tabs}>
                 {(['Technique', 'Statistics'] as const).map((value) => (

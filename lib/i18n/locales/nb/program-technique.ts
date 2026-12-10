@@ -1,4 +1,12 @@
 export default {
+  'notes.title': 'Personlige notater',
+  'notes.bold': 'Fet',
+  'notes.italic': 'Kursiv',
+  'notes.list': 'Punktliste',
+  'notes.link': 'Lenke',
+  'notes.error': 'Notatene kunne ikke lastes inn eller lagres. Prøv igjen.',
+  'notes.invalidLink': 'Oppgi en gyldig HTTP- eller HTTPS-lenke.',
+  'notes.openError': 'Kunne ikke åpne lenken.',
   'plan.baselineStart': 'Programstart',
   'plan.baselineCurrent': 'Denne økten',
   'plan.baselineChange': 'Endring siden start',

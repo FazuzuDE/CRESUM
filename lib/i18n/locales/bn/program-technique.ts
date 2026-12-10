@@ -1,4 +1,12 @@
 export default {
+  'notes.title': 'ব্যক্তিগত নোট',
+  'notes.bold': 'মোটা অক্ষর',
+  'notes.italic': 'তির্যক অক্ষর',
+  'notes.list': 'বুলেট তালিকা',
+  'notes.link': 'লিংক',
+  'notes.error': 'নোট লোড বা সংরক্ষণ করা যায়নি। আবার চেষ্টা করুন।',
+  'notes.invalidLink': 'একটি বৈধ HTTP বা HTTPS লিংক লিখুন।',
+  'notes.openError': 'লিংকটি খোলা যায়নি।',
   'plan.baselineStart': 'প্রোগ্রামের শুরু',
   'plan.baselineCurrent': 'এই ওয়ার্কআউট',
   'plan.baselineChange': 'শুরু থেকে পরিবর্তন',
