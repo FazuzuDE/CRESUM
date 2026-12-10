@@ -160,6 +160,7 @@ export class WorkoutStore {
     if (!ready || busy || !data.activeWorkout || this.pendingSetData) return;
     const previous = data.activeWorkout;
     const next = transform(previous);
+    if (next === previous) return;
     const current = previous.exercises[previous.currentExerciseIndex];
     const exercises =
       current?.cardio?.startedAt !== undefined &&

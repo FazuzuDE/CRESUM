@@ -1,4 +1,5 @@
 export default {
+  'entry.undoRepeat': '復原複製組數值',
   'workout.liveExtendRest': '增加 30 秒',
   'plates.title': '槓片計算機',
   'plates.target': '目標重量（{{weightUnit}}）',

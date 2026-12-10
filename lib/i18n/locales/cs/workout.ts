@@ -1,4 +1,5 @@
 export default {
+  'entry.undoRepeat': 'Vrátit zopakování',
   'workout.liveExtendRest': 'Přidat 30 s',
   'plates.title': 'Kalkulačka kotoučů',
   'plates.target': 'Cílová hmotnost ({{weightUnit}})',

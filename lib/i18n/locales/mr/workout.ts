@@ -1,4 +1,5 @@
 export default {
+  'entry.undoRepeat': 'संचाची प्रत रद्द करा',
   'workout.liveExtendRest': '३० सेकंद वाढवा',
   'plates.title': 'वेट प्लेट कॅल्क्युलेटर',
   'plates.target': 'लक्ष्य वजन ({{weightUnit}})',

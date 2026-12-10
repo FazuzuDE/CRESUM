@@ -5,6 +5,7 @@ import { normalizeDecimalInput, normalizeInputDigits } from './i18n/format';
 import { exerciseIdsMatch, setInputIsValid, updateSet } from './workout-engine';
 import {
   isSetComplete,
+  type SetRepeatSource,
   type SetType,
   type WorkoutExercise,
   type WorkoutSession,
@@ -99,7 +100,7 @@ export function suggestSetValues(
   set: WorkoutSet,
   previous?: WorkoutSet,
 ): SetValues {
-  if (set.entered) return normalizedEntry(set);
+  if (set.entered || isSetComplete(set)) return normalizedEntry(set);
   const bilateral = set.otherSideReps !== undefined;
   const target =
     exercise.target && (!bilateral || exercise.target.perSide)
@@ -186,6 +187,135 @@ export function applySetEntry(
       saveSetEntry(current, sessionId, exerciseId, id, values, 'always'),
     session,
   );
+}
+
+export type SetRepeatProposal = {
+  sessionId: string;
+  exerciseId: string;
+  setId: string;
+  expected: string;
+  source: SetRepeatSource;
+  values: SetValues;
+};
+
+const repeatable = (set: WorkoutSet) =>
+  !isSetComplete(set) && !set.dropSegments && !set.performedToFailure;
+
+function repeatRevision(set: WorkoutSet) {
+  return JSON.stringify([
+    set.weight,
+    set.reps,
+    set.otherSideReps,
+    set.entered,
+    set.type,
+    set.plannedWeight,
+    set.plannedReps,
+    set.repeatUndo?.source,
+    set.repeatUndo?.weight,
+    set.repeatUndo?.reps,
+    set.repeatUndo?.otherSideReps,
+    set.repeatUndo?.entered,
+  ]);
+}
+
+export function proposeSetRepeat(
+  session: WorkoutSession,
+  exercise: WorkoutExercise,
+  set: WorkoutSet,
+  values: SetValues,
+  source: SetRepeatSource,
+): SetRepeatProposal {
+  return {
+    sessionId: session.id,
+    exerciseId: exercise.id,
+    setId: set.id,
+    expected: repeatRevision(set),
+    source,
+    values: normalizedEntry(values),
+  };
+}
+
+export function confirmSetRepeat(
+  session: WorkoutSession,
+  proposal: SetRepeatProposal,
+): WorkoutSession {
+  const { sessionId, exerciseId, setId, expected, source, values } = proposal;
+  const exercise = session.exercises[session.currentExerciseIndex];
+  const index = exercise?.sets.findIndex((set) => !isSetComplete(set)) ?? -1;
+  const set = exercise?.sets[index];
+  if (
+    session.id !== sessionId ||
+    session.finishedAt !== undefined ||
+    exercise?.id !== exerciseId ||
+    !set ||
+    set.id !== setId ||
+    !repeatable(set) ||
+    repeatRevision(set) !== expected ||
+    (set.otherSideReps === undefined) !==
+      (values.otherSideReps === undefined) ||
+    !entryIsValid(values, exercise.libraryId)
+  )
+    return session;
+
+  const next = saveSetEntry(
+    session,
+    sessionId,
+    exerciseId,
+    setId,
+    values,
+    'always',
+  );
+  if (next !== session) {
+    next.exercises[session.currentExerciseIndex].sets[index].repeatUndo = {
+      source,
+      weight: set.weight,
+      reps: set.reps,
+      ...(set.otherSideReps === undefined
+        ? {}
+        : { otherSideReps: set.otherSideReps }),
+      ...(set.entered ? { entered: true } : {}),
+    };
+  }
+  return next;
+}
+
+export function undoSetRepeat(
+  session: WorkoutSession,
+  sessionId: string,
+  exerciseId: string,
+  expected: WorkoutSet,
+): WorkoutSession {
+  if (session.id !== sessionId || session.finishedAt !== undefined)
+    return session;
+  const exercise = session.exercises.find(
+    (candidate) => candidate.id === exerciseId,
+  );
+  const set = exercise?.sets.find((candidate) => candidate.id === expected.id);
+  if (
+    !set ||
+    !set.repeatUndo ||
+    !repeatable(set) ||
+    repeatRevision(set) !== repeatRevision(expected)
+  )
+    return session;
+  const before = set.repeatUndo;
+  const restored = { ...set, weight: before.weight, reps: before.reps };
+  if (before.otherSideReps !== undefined)
+    restored.otherSideReps = before.otherSideReps;
+  if (before.entered) restored.entered = true;
+  delete restored.repeatUndo;
+  if (!before.entered) delete restored.entered;
+  return {
+    ...session,
+    exercises: session.exercises.map((candidate) =>
+      candidate === exercise
+        ? {
+            ...candidate,
+            sets: candidate.sets.map((row) => (row === set ? restored : row)),
+          }
+        : candidate,
+    ),
+  };
 }
 
 // New fragments carry their origin in the ID. The finish cutoff also excludes

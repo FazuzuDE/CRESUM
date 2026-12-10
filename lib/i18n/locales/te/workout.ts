@@ -1,4 +1,5 @@
 export default {
+  'entry.undoRepeat': 'సెట్ కాపీని రద్దు చేయండి',
   'workout.liveExtendRest': '౩౦ సెకన్లు జోడించండి',
   'plates.title': 'వెయిట్ ప్లేట్ కాలిక్యులేటర్',
   'plates.target': 'లక్ష్య బరువు ({{weightUnit}})',

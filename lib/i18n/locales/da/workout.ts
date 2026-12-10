@@ -1,4 +1,5 @@
 export default {
+  'entry.undoRepeat': 'Fortryd gentagelse',
   'workout.liveExtendRest': 'Tilføj 30 sek.',
   'plates.title': 'Vægtskiveberegner',
   'plates.target': 'Målvægt ({{weightUnit}})',

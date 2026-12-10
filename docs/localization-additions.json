@@ -7506,5 +7506,29 @@
     "context": "StringLiteral/PropertyAssignment:title/ObjectLiteralExpression/PropertyAssignment:'ace-standing-cable-hip-adduction'/ObjectLiteralExpression",
     "kind": "bibliography",
     "reason": "Exact standing cable hip adduction technique source or artwork binding."
+  },
+  {
+    "file": "components/Workout.tsx",
+    "line": 461,
+    "text": "previous-set",
+    "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Identifies the source of the proposed draft values."
+  },
+  {
+    "file": "components/Workout.tsx",
+    "line": 461,
+    "text": "history",
+    "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Identifies the source of the proposed draft values."
+  },
+  {
+    "file": "components/Workout.tsx",
+    "line": 488,
+    "text": "`${t('entry.title', { index: nextSet + 1 })} · ${repeatReviewSource}`",
+    "context": "TemplateExpression/VariableDeclaration/VariableDeclarationList/FirstStatement/Block",
+    "kind": "internal",
+    "reason": "Combines localized set and source labels for the repeat confirmation."
   }
 ]

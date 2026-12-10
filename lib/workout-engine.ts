@@ -195,6 +195,7 @@ export const updateSet = (
   const exercise = next.exercises[exerciseIndex];
   const set = exercise.sets[setIndex];
   if (isSetComplete(set)) return session;
+  delete set.repeatUndo;
   Object.assign(set, values, markEntered ? { entered: true } : {});
   const extension = readSetExtensions(
     set,
@@ -244,6 +245,7 @@ export function setWorkoutSetType(
   )
     return session;
   const next = clone(session);
+  delete next.exercises[e].sets[s].repeatUndo;
   if (type === undefined) delete next.exercises[e].sets[s].type;
   else next.exercises[e].sets[s].type = type;
   return next;
@@ -304,6 +306,7 @@ export const toggleSet = (
 
   set.weight = set.weight.replace(',', '.').trim();
   set.reps = set.reps.trim();
+  delete set.repeatUndo;
   set.completedAt = now;
   const supersetNext = nextSupersetSet(next, exerciseIndex, setIndex);
   const restSeconds =
@@ -881,11 +884,13 @@ export const finishWorkout = (
       return {
         ...exercise,
         sets: exercise.sets.map((set) => {
-          if (!set.plannedWeight && !set.plannedReps) return set;
+          if (!set.plannedWeight && !set.plannedReps && !set.repeatUndo)
+            return set;
           // Plan provenance is only used to suggest values in an active draft.
           const recorded = { ...set };
           delete recorded.plannedWeight;
           delete recorded.plannedReps;
+          delete recorded.repeatUndo;
           return recorded;
         }),
       };

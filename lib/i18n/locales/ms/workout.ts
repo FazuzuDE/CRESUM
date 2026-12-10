@@ -1,4 +1,5 @@
 export default {
+  'entry.undoRepeat': 'Buat asal salinan set',
   'workout.liveExtendRest': 'Tambah 30 saat',
   'plates.title': 'Kalkulator plat beban',
   'plates.target': 'Beban sasaran ({{weightUnit}})',

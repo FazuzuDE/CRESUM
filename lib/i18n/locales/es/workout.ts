@@ -1,4 +1,5 @@
 export default {
+  'entry.undoRepeat': 'Deshacer repetición',
   'workout.liveExtendRest': 'Añadir 30 s',
   'plates.title': 'Calculadora de discos',
   'plates.target': 'Peso objetivo ({{weightUnit}})',

@@ -1,4 +1,5 @@
 export default {
+  'entry.undoRepeat': 'Ångra kopiering av set',
   'workout.liveExtendRest': 'Lägg till 30 sek.',
   'plates.title': 'Viktskivekalkylator',
   'plates.target': 'Målvikt ({{weightUnit}})',

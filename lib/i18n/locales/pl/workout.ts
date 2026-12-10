@@ -1,4 +1,5 @@
 export default {
+  'entry.undoRepeat': 'Cofnij kopiowanie serii',
   'workout.liveExtendRest': 'Dodaj 30 s',
   'plates.title': 'Kalkulator obciążenia sztangi',
   'plates.target': 'Docelowa masa ({{weightUnit}})',

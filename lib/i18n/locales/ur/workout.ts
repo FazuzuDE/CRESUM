@@ -1,4 +1,5 @@
 export default {
+  'entry.undoRepeat': 'سیٹ کی نقل واپس لیں',
   'workout.liveExtendRest': '۳۰ سیکنڈ بڑھائیں',
   'plates.title': 'ویٹ پلیٹ کیلکولیٹر',
   'plates.target': 'مطلوبہ وزن (⁨{{weightUnit}}⁩)',

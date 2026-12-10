@@ -1,4 +1,5 @@
 export default {
+  'entry.undoRepeat': 'Отменить подстановку',
   'workout.liveExtendRest': 'Добавить 30 сек',
   'plates.title': 'Калькулятор блинов',
   'plates.target': 'Желаемый вес ({{weightUnit}})',

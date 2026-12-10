@@ -1,4 +1,5 @@
 export default {
+  'entry.undoRepeat': 'Desfazer cópia da série',
   'workout.liveExtendRest': 'Adicionar 30 segundos',
   'plates.title': 'Calculadora de anilhas',
   'plates.target': 'Carga desejada ({{weightUnit}})',

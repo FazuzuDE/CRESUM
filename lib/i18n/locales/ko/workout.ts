@@ -1,4 +1,5 @@
 export default {
+  'entry.undoRepeat': '세트 복사 실행 취소',
   'workout.liveExtendRest': '30초 추가',
   'plates.title': '원판 계산기',
   'plates.target': '목표 중량 ({{weightUnit}})',

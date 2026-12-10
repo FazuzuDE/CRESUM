@@ -1,4 +1,5 @@
 export default {
+  'entry.undoRepeat': 'Anulează copierea setului',
   'workout.liveExtendRest': 'Adaugă 30 de secunde',
   'plates.title': 'Calculator de discuri',
   'plates.target': 'Greutate țintă ({{weightUnit}})',

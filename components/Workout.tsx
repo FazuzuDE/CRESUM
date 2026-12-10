@@ -61,13 +61,17 @@ import { applyQuickSets } from '@/lib/quick-set-entry';
 import { SetEntrySheet } from './SetEntrySheet';
 import {
   applySetEntry,
+  confirmSetRepeat,
   entryIsValid,
   normalizedEntry,
   previousEntry,
   previousExercise,
+  proposeSetRepeat,
   suggestSetValues,
   saveSetEntry,
+  undoSetRepeat,
   type SetEntryDetails,
+  type SetRepeatProposal,
   type SetValues,
 } from '@/lib/set-entry';
 import {
@@ -220,6 +224,7 @@ export function Workout({
   }>();
   const [technique, setTechnique] = useState<LibraryExercise | null>(null);
   const [inputError, setInputError] = useState<unknown>(null);
+  const [repeatProposal, setRepeatProposal] = useState<SetRepeatProposal>();
   const [editing, setEditing] = useState<{
     sessionId: string;
     exerciseId: string;
@@ -448,28 +453,39 @@ export function Workout({
       ? candidate
       : undefined;
   const historical = usablePrior(historicalSet);
-  const repeat =
-    (exercise && nextSet >= 0
+  const currentRepeat =
+    exercise && nextSet >= 0
       ? usablePrior(lastCompleted(exercise, nextSet))
-      : undefined) ?? historical;
+      : undefined;
+  const repeat = currentRepeat ?? historical;
+  const repeatSource = currentRepeat ? 'previous-set' : 'history';
   const setValues = (i: number) =>
     suggestSetValues(
       exercise,
       exercise.sets[i],
       i === nextSet ? historical : undefined,
     );
-  const priorSummary =
-    repeat &&
-    (repeat.otherSideReps === undefined
+  const repeatSummary = (values: SetValues) =>
+    values.otherSideReps === undefined
       ? t('entry.singleSummary', {
-          weight: weightText(repeat.weight),
-          reps: formatEntryNumber(locale, repeat.reps),
+          weight: weightText(values.weight),
+          reps: formatEntryNumber(locale, values.reps),
         })
       : t('entry.bilateralSummary', {
-          weight: weightText(repeat.weight),
-          reps: formatEntryNumber(locale, repeat.reps),
-          other: formatEntryNumber(locale, repeat.otherSideReps),
-        }));
+          weight: weightText(values.weight),
+          reps: formatEntryNumber(locale, values.reps),
+          other: formatEntryNumber(locale, values.otherSideReps),
+        });
+  const priorSummary = repeat && repeatSummary(repeat);
+  const repeatReview =
+    repeatProposal?.sessionId === session.id &&
+    repeatProposal.exerciseId === exercise?.id &&
+    repeatProposal.setId === exercise?.sets[nextSet]?.id
+      ? repeatProposal
+      : undefined;
+  const repeatReviewSource =
+    repeatReview?.source === 'history' ? t('history.title') : t('nav.workout');
+  const repeatReviewMessage = `${t('entry.title', { index: nextSet + 1 })} · ${repeatReviewSource}`;
   const toggle = (
     setIndex: number,
     child = index,
@@ -479,7 +495,18 @@ export function Workout({
     const set = session.exercises[child].sets[setIndex];
     const transform = (current: WorkoutSession) => {
       const target = current.exercises[child];
-      if (current.id !== session.id || target?.sets[setIndex]?.id !== set.id)
+      const currentSet = target?.sets[setIndex];
+      if (
+        current.id !== session.id ||
+        currentSet?.id !== set.id ||
+        currentSet.completedAt !== set.completedAt ||
+        (values &&
+          (currentSet.weight !== set.weight ||
+            currentSet.reps !== set.reps ||
+            currentSet.otherSideReps !== set.otherSideReps ||
+            currentSet.entered !== set.entered ||
+            currentSet.type !== set.type))
+      )
         return current;
       const entered = values
         ? saveSetEntry(
@@ -716,6 +743,24 @@ export function Workout({
           setRemoveIndex(null);
         }}
       />
+      {repeatReview ? (
+        <Confirmation
+          visible
+          title={t('entry.repeat', {
+            summary: repeatSummary(repeatReview.values),
+          })}
+          message={repeatReviewMessage}
+          confirmLabel={t('entry.apply')}
+          cancelLabel={t('common.cancel')}
+          busy={busy || !!pendingSet}
+          onCancel={() => setRepeatProposal(undefined)}
+          onConfirm={() => {
+            if (busy || pendingSet) return;
+            update((current) => confirmSetRepeat(current, repeatReview));
+            setRepeatProposal(undefined);
+          }}
+        />
+      ) : null}
       <AppScrollView
         branded
         dockAware
@@ -1027,7 +1072,9 @@ export function Workout({
                                       })}
                                     </Text>
                                   </Pressable>
-                                  {repeat && !set.dropSegments ? (
+                                  {repeat &&
+                                  !set.dropSegments &&
+                                  !set.performedToFailure ? (
                                     <View style={s.repeatAction}>
                                       <AppButton
                                         title={t('entry.repeat', {
@@ -1035,16 +1082,15 @@ export function Workout({
                                         })}
                                         secondary
                                         presentation="text"
-                                        disabled={busy}
+                                        disabled={busy || !!pendingSet}
                                         onPress={() =>
-                                          update((current) =>
-                                            saveSetEntry(
-                                              current,
-                                              session.id,
-                                              exercise.id,
-                                              set.id,
+                                          setRepeatProposal(
+                                            proposeSetRepeat(
+                                              session,
+                                              exercise,
+                                              set,
                                               repeat,
-                                              'always',
+                                              repeatSource,
                                             ),
                                           )
                                         }
@@ -1060,6 +1106,24 @@ export function Workout({
                                     : t('entry.noPrevious')}
                                 </Text>
                               </>
+                            ) : null}
+                            {!done && set.repeatUndo ? (
+                              <AppButton
+                                title={t('entry.undoRepeat')}
+                                secondary
+                                presentation="text"
+                                disabled={busy || !!pendingSet}
+                                onPress={() =>
+                                  update((current) =>
+                                    undoSetRepeat(
+                                      current,
+                                      session.id,
+                                      exercise.id,
+                                      set,
+                                    ),
+                                  )
+                                }
+                              />
                             ) : null}
                             {set.type ? (
                               <Text style={s.previous}>

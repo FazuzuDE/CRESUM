@@ -10,9 +10,92 @@ import {
   adjustEntry,
   saveSetEntry,
   previousEntry,
+  confirmSetRepeat,
+  proposeSetRepeat,
+  suggestSetValues,
+  undoSetRepeat,
 } from '../set-entry';
-import { startWorkout, moveWorkoutExercise } from '../workout-engine';
+import {
+  startWorkout,
+  moveWorkoutExercise,
+  toggleSet,
+  finishWorkout,
+} from '../workout-engine';
 import { defaultTemplates, exerciseLibrary } from '../workout-catalog';
+import { WorkoutRepository, type KeyValueStorage } from '../workout-repository';
+
+it('confirms a repeat only on the current draft and persists an undo without touching recorded sets', async () => {
+  const seed = startWorkout(defaultTemplates[0], exerciseLibrary, 1000);
+  Object.assign(seed.exercises[0].sets[0], { weight: '40', reps: '8' });
+  const session = toggleSet(seed, 0, 0, 2000).session;
+  const exercise = session.exercises[0];
+  const [recorded, target] = exercise.sets;
+  const values = { weight: '45', reps: '9' };
+  expect(
+    suggestSetValues(exercise, recorded, { id: 'previous', ...values }),
+  ).toEqual({
+    weight: '40',
+    reps: '8',
+  });
+  const proposal = proposeSetRepeat(
+    session,
+    exercise,
+    target,
+    values,
+    'history',
+  );
+  const edited = saveSetEntry(session, session.id, exercise.id, target.id, {
+    weight: '50',
+    reps: '10',
+  });
+  expect(confirmSetRepeat(edited, proposal)).toBe(edited);
+  const applied = confirmSetRepeat(session, proposal);
+  expect(confirmSetRepeat(applied, proposal)).toBe(applied);
+  expect(applied.exercises[0].sets[0]).toEqual(recorded);
+  expect(applied.restEndsAt).toBe(session.restEndsAt);
+  expect(applied.exercises[0].sets[1]).toMatchObject({
+    ...values,
+    entered: true,
+  });
+  expect(applied.exercises[0].sets[1].completedAt).toBeUndefined();
+  let saved: string | null = null;
+  const storage: KeyValueStorage = {
+    getItem: async () => saved,
+    setItem: async (_, value) => {
+      saved = value;
+    },
+  };
+  await new WorkoutRepository(storage).save({
+    schemaVersion: 1,
+    activeWorkout: applied,
+    history: [],
+    templates: [],
+  });
+  const resumed = (await new WorkoutRepository(storage).load()).activeWorkout!;
+  const repeated = resumed.exercises[0].sets[1];
+  expect(repeated.repeatUndo?.source).toBe('history');
+  const restored = undoSetRepeat(resumed, session.id, exercise.id, repeated);
+  expect(restored.exercises[0].sets[1]).toEqual(target);
+  expect(restored.exercises[0].sets[0]).toEqual(recorded);
+  expect(undoSetRepeat(restored, session.id, exercise.id, repeated)).toBe(
+    restored,
+  );
+
+  const manual = saveSetEntry(resumed, session.id, exercise.id, target.id, {
+    weight: '55',
+    reps: '8',
+  });
+  expect(undoSetRepeat(manual, session.id, exercise.id, repeated)).toBe(manual);
+  const completed = toggleSet(resumed, 0, 1, 3000).session;
+  expect(confirmSetRepeat(completed, proposal)).toBe(completed);
+  expect(undoSetRepeat(completed, session.id, exercise.id, repeated)).toBe(
+    completed,
+  );
+  expect(completed.exercises[0].sets[1].repeatUndo).toBeUndefined();
+  expect(
+    finishWorkout(resumed, 4000).exercises[0].sets[1].repeatUndo,
+  ).toBeUndefined();
+});
 
 it('uses equipment-aware increments and preserves off-grid exact weights in wheels', () => {
   expect(entryStep('barbell-bench-press')).toBe(2.5);
