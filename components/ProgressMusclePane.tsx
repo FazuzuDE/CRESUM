@@ -2,11 +2,11 @@ import { useEffect, type ReactNode } from 'react';
 import { StyleSheet, useWindowDimensions } from 'react-native';
 import Animated, {
   useAnimatedStyle,
-  useReducedMotion,
   useSharedValue,
   withTiming,
 } from 'react-native-reanimated';
 import { useAppColors } from './AppThemeProvider';
+import { useReducedMotionPreference } from './useReducedMotionPreference';
 
 /** A retained page, not another dock tab. Open and close vertically. */
 const pointerMode = { enabled: 'auto', disabled: 'none' } as const;
@@ -26,8 +26,8 @@ export function ProgressMusclePane({
 }) {
   const { height } = useWindowDimensions();
   const { background } = useAppColors();
-  const reduceMotion = useReducedMotion();
-  const progress = useSharedValue(0);
+  const reduceMotion = useReducedMotionPreference();
+  const progress = useSharedValue(open ? 1 : 0);
 
   useEffect(() => {
     const destination = open ? 1 : 0;
