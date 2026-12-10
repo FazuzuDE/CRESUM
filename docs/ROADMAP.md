@@ -1,5 +1,22 @@
 # CRESUM — Development Roadmap
 
+## Competitive follow-up — approved 2026-12-10
+
+| Priority | Direction | Existing scope extended |
+| --- | --- | --- |
+| P0 | Adaptive 60/120 Hz interaction | P0.2 performance |
+| P0 | Workout change integrity and undo | Durable recovery and progression |
+| P1 | Current or future exercise order | Workout and program ordering |
+| P1 | Program archive and restore | Program management |
+| P1 | In-workout program baseline comparison | Multi-phase programs and analytics |
+| P1 | Formatted exercise and program notes | Existing notes |
+| P2 | Dynamic annual Wrapped and card export | Wrapped approved 2026-12-06 |
+| P2 | Unified integrations center | Health and wearable integrations |
+
+Preserve existing delivery gates and avoid parallel implementations.
+See [scope and acceptance criteria](COMPETITIVE_ROADMAP.md#follow-up--approved-2026-12-10).
+Implementation and physical-device acceptance remain separate.
+
 ## Competitive follow-up — approved 2026-12-06
 
 These are approved requirements, not shipped features. Extend the existing
