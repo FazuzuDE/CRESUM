@@ -58,6 +58,7 @@ import { useWeightUnits } from './WeightUnitsProvider';
 import type { WeightUnit } from '@/lib/weight-units';
 import type { PlateSetup } from '@/lib/plate-calculator';
 import { applyQuickSets } from '@/lib/quick-set-entry';
+import type { WorkoutOrderMove } from '@/lib/training-programs/exercise-order';
 import { SetEntrySheet } from './SetEntrySheet';
 import {
   applySetEntry,
@@ -149,9 +150,16 @@ export function Workout({
   onStartPlan,
   onStartEmpty,
   timedActivities,
+  programOrderTemplate,
+  saveExerciseOrder,
 }: {
   session: WorkoutSession | null;
   timedActivities?: { hold?: ProgramHold; cardio?: CardioGuidance };
+  programOrderTemplate?: WorkoutTemplate;
+  saveExerciseOrder?: (
+    move: WorkoutOrderMove,
+    future: boolean,
+  ) => Promise<boolean>;
   history: WorkoutSession[];
   update: (transform: (session: WorkoutSession) => WorkoutSession) => void;
   recordSet?: (
@@ -820,9 +828,11 @@ export function Workout({
               key={`${session.id}:${exercise.id}`}
               session={session}
               now={now}
-              busy={busy}
+              busy={busy || !!pendingSet}
               update={update}
               scroll={programScroll}
+              programOrderTemplate={programOrderTemplate}
+              saveExerciseOrder={saveExerciseOrder}
             />
             {!exercise.cardio ? (
               <SetTypeRestControls

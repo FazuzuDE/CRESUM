@@ -15,6 +15,7 @@ import { Pressable, View } from 'react-native';
 import { GlassCard } from './GlassCard';
 import { AppButton } from './AppButton';
 import type { ProgramAssignment } from '@/lib/training-programs/assignment';
+import type { ProgramExerciseOrder } from '@/lib/training-programs/exercise-order';
 import {
   localDate,
   projectProgramWeek,
@@ -28,6 +29,7 @@ import { formatDate } from '@/lib/i18n/format';
 import { goalMessage, programDayLabel, programTitle } from '@/lib/i18n/program';
 type Props = {
   assignment: ProgramAssignment;
+  exerciseOrders?: readonly ProgramExerciseOrder[];
   history: readonly WorkoutSession[];
   templates: WorkoutTemplate[];
   active: boolean;
@@ -50,6 +52,7 @@ type Props = {
 };
 export function TrainingProgramWeek({
   assignment,
+  exerciseOrders,
   history,
   templates,
   active,
@@ -98,7 +101,12 @@ export function TrainingProgramWeek({
   let unavailable = '';
   if (selected) {
     try {
-      template = templateForProgramSlot(assignment, templates, selected);
+      template = templateForProgramSlot(
+        assignment,
+        templates,
+        selected,
+        exerciseOrders,
+      );
     } catch (error) {
       unavailable = (error as Error).message;
     }
@@ -263,6 +271,7 @@ export function TrainingProgramWeek({
             <DeloadWeekEditor
               key={`deload:${assignment.id}`}
               assignment={assignment}
+              exerciseOrders={exerciseOrders}
               history={history}
               activeWorkout={deload.activeWorkout}
               templates={templates}

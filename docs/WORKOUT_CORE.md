@@ -36,6 +36,21 @@ targets used for suggestions and native rest controls do not write set values.
 Future watch logging or recommendation providers need an equally guarded review
 path before they can write a draft.
 
+### Exercise order in scheduled workouts
+
+Moving an exercise by drag or accessibility action in a scheduled program
+workout offers **This workout only** or **This workout and future sessions**.
+Cancel keeps the current order. The future option changes the relative order
+of planned exercises for later occurrences of the same training day in the
+same assignment and phase. A workout outside any phase applies to later
+occurrences outside phases. Extra exercises and temporary replacements stay
+in the active workout. The saved plan retains its original exercise identities.
+
+The active order and future preference are saved together in the workout
+document. Existing sets, active exercise identity, timers and History survive a
+move. Grouped stations move together. The Home and schedule previews use the
+same future order as workout start and keep phase targets and deloads by ID.
+
 ## Storage
 
 The workout repository stores the active workout, history and templates in one

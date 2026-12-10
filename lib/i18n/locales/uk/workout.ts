@@ -1,4 +1,8 @@
 export default {
+  'workout.orderFutureScope':
+    'Порядок діятиме для майбутніх занять того самого дня програми в тій самій фазі.',
+  'workout.orderThisSession': 'Лише це тренування',
+  'workout.orderFutureSessions': 'Це тренування й майбутні заняття',
   'entry.undoRepeat': 'Скасувати повтор підходу',
   'workout.liveExtendRest': 'Додати 30 с',
   'plates.title': 'Калькулятор дисків',

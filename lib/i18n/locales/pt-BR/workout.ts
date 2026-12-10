@@ -1,4 +1,8 @@
 export default {
+  'workout.orderFutureScope':
+    'A ordem vale para as próximas sessões do mesmo dia e da mesma fase do programa.',
+  'workout.orderThisSession': 'Apenas este treino',
+  'workout.orderFutureSessions': 'Este treino e as próximas sessões',
   'entry.undoRepeat': 'Desfazer cópia da série',
   'workout.liveExtendRest': 'Adicionar 30 segundos',
   'plates.title': 'Calculadora de anilhas',

@@ -1,4 +1,8 @@
 export default {
+  'workout.orderFutureScope':
+    'De volgorde geldt voor toekomstige trainingen van dezelfde programmadag en fase.',
+  'workout.orderThisSession': 'Alleen deze training',
+  'workout.orderFutureSessions': 'Deze training en toekomstige sessies',
   'entry.undoRepeat': 'Kopiëren van set ongedaan maken',
   'workout.liveExtendRest': '30 sec. toevoegen',
   'plates.title': 'Halterschijvencalculator',

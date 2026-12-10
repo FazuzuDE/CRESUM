@@ -1,4 +1,8 @@
 export default {
+  'workout.orderFutureScope':
+    'El orden se aplica a las próximas sesiones del mismo día y fase del programa.',
+  'workout.orderThisSession': 'Solo este entrenamiento',
+  'workout.orderFutureSessions': 'Este entrenamiento y las próximas sesiones',
   'entry.undoRepeat': 'Deshacer repetición',
   'workout.liveExtendRest': 'Añadir 30 s',
   'plates.title': 'Calculadora de discos',

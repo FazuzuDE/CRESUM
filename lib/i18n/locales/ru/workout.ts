@@ -1,4 +1,8 @@
 export default {
+  'workout.orderFutureScope':
+    'Порядок применится к будущим занятиям того же дня программы в той же фазе.',
+  'workout.orderThisSession': 'Только эта тренировка',
+  'workout.orderFutureSessions': 'Эта тренировка и будущие занятия',
   'entry.undoRepeat': 'Отменить подстановку',
   'workout.liveExtendRest': 'Добавить 30 сек',
   'plates.title': 'Калькулятор блинов',

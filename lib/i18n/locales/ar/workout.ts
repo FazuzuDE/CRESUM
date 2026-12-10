@@ -1,4 +1,8 @@
 export default {
+  'workout.orderFutureScope':
+    'يسري الترتيب على الجلسات القادمة في اليوم والمرحلة نفسيهما من البرنامج.',
+  'workout.orderThisSession': 'هذا التمرين فقط',
+  'workout.orderFutureSessions': 'هذا التمرين والجلسات القادمة',
   'entry.undoRepeat': 'التراجع عن التكرار',
   'workout.liveExtendRest': 'أضف ٣٠ ثانية',
   'plates.title': 'حاسبة أقراص الأوزان',

@@ -1,4 +1,8 @@
 export default {
+  'workout.orderFutureScope':
+    'Pořadí platí pro budoucí tréninky stejného dne a fáze programu.',
+  'workout.orderThisSession': 'Jen tento trénink',
+  'workout.orderFutureSessions': 'Tento trénink i příští lekce',
   'entry.undoRepeat': 'Vrátit zopakování',
   'workout.liveExtendRest': 'Přidat 30 s',
   'plates.title': 'Kalkulačka kotoučů',

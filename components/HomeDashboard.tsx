@@ -131,6 +131,7 @@ type HomeProps = {
   onStartEmpty?: () => void;
   displayName?: string;
   assignment?: ProgramAssignment | null;
+  exerciseOrders?: readonly import('@/lib/training-programs/exercise-order').ProgramExerciseOrder[];
   deloadWeeks?: readonly DeloadWeek[];
   savePhases?: (
     assignment: ProgramAssignment,
@@ -542,6 +543,7 @@ export function HomeDashboard({
   createTemplate,
   busy = false,
   assignment,
+  exerciseOrders,
   deloadWeeks,
   saveDeloadWeek,
   savePhases,
@@ -669,7 +671,13 @@ export function HomeDashboard({
     templates,
     now,
   );
-  const program = projectHomeProgram(assignment, history, templates, now);
+  const program = projectHomeProgram(
+    assignment,
+    history,
+    templates,
+    now,
+    exerciseOrders,
+  );
   const comparison = useMemo(
     () => (isRoute ? routeComparison(history, now) : undefined),
     [history, isRoute, now],
@@ -1119,6 +1127,7 @@ export function HomeDashboard({
             >
               <TrainingProgramWeek
                 assignment={assignment}
+                exerciseOrders={exerciseOrders}
                 history={history}
                 templates={templates}
                 active={Boolean(activeWorkout)}

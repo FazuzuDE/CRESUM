@@ -1,4 +1,8 @@
 export default {
+  'workout.orderFutureScope':
+    'இந்த வரிசை அதே திட்ட நாள் மற்றும் கட்டத்தின் இனிவரும் பயிற்சி அமர்வுகளுக்குப் பொருந்தும்.',
+  'workout.orderThisSession': 'இந்தப் பயிற்சி மட்டும்',
+  'workout.orderFutureSessions': 'இந்தப் பயிற்சியும் இனிவரும் அமர்வுகளும்',
   'entry.undoRepeat': 'தொகுப்பை நகலெடுத்ததைச் செயல்தவிர்',
   'workout.liveExtendRest': '௩௦ விநாடிகள் சேர்',
   'plates.title': 'எடைத் தட்டு கணிப்பான்',

@@ -146,6 +146,7 @@ import { ProgramRepository } from '@/lib/training-programs/repository';
 import { ProgramAcceptance } from '@/lib/training-programs/acceptance';
 import {
   localDate,
+  programOrderTemplate,
   projectProgramWeek,
   templateForProgramSlot,
   timedActivitiesForWorkout,
@@ -1950,6 +1951,7 @@ function AppContent({
                   onStartEmpty={startEmpty}
                   displayName={onboardingState.answers.displayName}
                   assignment={assignment}
+                  exerciseOrders={data.programExerciseOrders}
                   startProgramSlot={startProgramSlot}
                   deloadWeeks={data.deloadWeeks}
                   saveDeloadWeek={(week) => store.changeDeloadWeek(week)}
@@ -1981,6 +1983,28 @@ function AppContent({
               >
                 <Workout
                   session={data.activeWorkout}
+                  programOrderTemplate={programOrderTemplate(
+                    assignment,
+                    data.activeWorkout,
+                    visibleTemplates,
+                    data.programExerciseOrders,
+                  )}
+                  saveExerciseOrder={(move, future) => {
+                    if (!localDataAccess.isReady())
+                      return Promise.resolve(false);
+                    const latest = store.getSnapshot().data;
+                    const template = future
+                      ? programOrderTemplate(
+                          assignment,
+                          latest.activeWorkout,
+                          latest.templates,
+                          latest.programExerciseOrders,
+                        )
+                      : undefined;
+                    return future && !template
+                      ? Promise.resolve(false)
+                      : store.saveExerciseOrder(move, template);
+                  }}
                   timedActivities={timedActivitiesForWorkout(
                     assignment,
                     data.activeWorkout,
@@ -2003,6 +2027,7 @@ function AppContent({
                               assignment,
                               visibleTemplates,
                               slot,
+                              data.programExerciseOrders,
                             ),
                           );
                           return;

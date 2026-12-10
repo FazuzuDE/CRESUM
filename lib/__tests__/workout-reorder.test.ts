@@ -13,6 +13,13 @@ import {
   WorkoutRepository,
 } from '../workout-repository';
 import { WorkoutStore } from '../workout-store';
+import { makeAssignment } from '../training-programs/assignment';
+import { selectProgram } from '../training-programs/selectors';
+import {
+  projectProgramWeek,
+  programOrderTemplate,
+  templateForProgramSlot,
+} from '../training-programs/schedule';
 
 const fixture = () => {
   let id = 0;
@@ -25,6 +32,156 @@ const fixture = () => {
   session = updateSet(session, 0, 0, { weight: '60.5', reps: '8' });
   return toggleSet(session, 0, 0, 2000).session;
 };
+
+it.each([false, true])(
+  'saves scheduled order atomically with future scope %s',
+  async (future) => {
+    const program = selectProgram('get_stronger', 'beginner')!;
+    const assignment = makeAssignment(
+      {
+        ...program,
+        phases: [
+          {
+            id: 'build',
+            name: 'Build',
+            goal: 'get_stronger',
+            startWeekIndex: 0,
+            weekCount: 1,
+            targets: [
+              {
+                dayKey: 'A',
+                exerciseId: 'goblet-squat',
+                sets: 4,
+                repMin: 8,
+                repMax: 10,
+              },
+            ],
+          },
+        ],
+      },
+      'order-test',
+      '2026-12-29',
+    );
+    const slots = projectProgramWeek(
+      assignment,
+      [],
+      assignment.startDate,
+    ).slots;
+    const template = templateForProgramSlot(
+      assignment,
+      assignment.templates,
+      slots[0],
+    );
+    const started = startWorkout(
+      template,
+      exerciseLibrary,
+      1000,
+      undefined,
+      slots[0].context,
+    );
+    const active = toggleSet(
+      updateSet(started, 0, 0, { weight: '50', reps: '8' }),
+      0,
+      0,
+      2000,
+    ).session;
+    const history = [{ ...finishWorkout(active, 3000), id: 'history-id' }];
+    const records = new Map([
+      [
+        STATE_KEY,
+        JSON.stringify({
+          ...emptyWorkoutState(),
+          templates: assignment.templates,
+          activeWorkout: active,
+          history,
+        }),
+      ],
+    ]);
+    let canWrite = false;
+    const storage = {
+      getItem: async (key: string) => records.get(key) ?? null,
+      setItem: async (key: string, value: string) => {
+        if (!canWrite) throw Error('unavailable');
+        records.set(key, value);
+      },
+    };
+    const store = new WorkoutStore(new WorkoutRepository(storage));
+    await store.load();
+    const [first, second] = active.exercises;
+    const move = {
+      sessionId: active.id,
+      order: active.exercises.map(({ id }) => id),
+      exerciseId: first.id,
+      targetIndex: 1,
+    };
+    const scope = future
+      ? programOrderTemplate(assignment, active, assignment.templates)
+      : undefined;
+    if (future) expect(scope).toBeDefined();
+    expect(await store.saveExerciseOrder(move, scope)).toBe(false);
+    expect(store.getSnapshot().data.activeWorkout?.exercises[0].id).toBe(
+      first.id,
+    );
+    canWrite = true;
+    expect(await store.saveExerciseOrder(move, scope)).toBe(true);
+    expect(await store.saveExerciseOrder(move, scope)).toBe(false);
+    const saved = await new WorkoutRepository(storage).load();
+    expect(
+      saved.activeWorkout?.exercises.map(({ id }) => id).slice(0, 2),
+    ).toEqual([second.id, first.id]);
+    expect(
+      saved.activeWorkout?.exercises[saved.activeWorkout.currentExerciseIndex],
+    ).toEqual(first);
+    expect(saved.activeWorkout?.restEndsAt).toBe(active.restEndsAt);
+    expect(saved.history).toEqual(history);
+    expect(saved.templates).toEqual(assignment.templates);
+    const next = templateForProgramSlot(
+      assignment,
+      saved.templates,
+      slots[2],
+      saved.programExerciseOrders,
+    );
+    expect(next.exerciseIds.slice(0, 2)).toEqual(
+      future
+        ? [second.libraryId, first.libraryId]
+        : [first.libraryId, second.libraryId],
+    );
+    expect(
+      next.plannedExercises?.find(
+        ({ exerciseId }) => exerciseId === 'goblet-squat',
+      )?.sets,
+    ).toBe(4);
+    expect(
+      templateForProgramSlot(
+        assignment,
+        saved.templates,
+        slots[0],
+        saved.programExerciseOrders,
+      ),
+    ).toEqual(template);
+    expect(
+      templateForProgramSlot(
+        assignment,
+        saved.templates,
+        slots[1],
+        saved.programExerciseOrders,
+      ),
+    ).toEqual(templateForProgramSlot(assignment, saved.templates, slots[1]));
+    const nextPhase = projectProgramWeek(
+      assignment,
+      [],
+      '2027-01-05',
+    ).slots.find(({ dayKey }) => dayKey === 'A')!;
+    expect(
+      templateForProgramSlot(
+        assignment,
+        saved.templates,
+        nextPhase,
+        saved.programExerciseOrders,
+      ).exerciseIds,
+    ).toEqual(template.exerciseIds);
+  },
+);
 
 it('moves an exercise downward while retaining current snapshot identity and logged state', () => {
   const before = fixture();

@@ -1,4 +1,8 @@
 export default {
+  'workout.orderFutureScope':
+    'A sorrend a program azonos napjához és szakaszához tartozó későbbi edzésekre érvényes.',
+  'workout.orderThisSession': 'Csak ez az edzés',
+  'workout.orderFutureSessions': 'Ez az edzés és a későbbi alkalmak',
   'entry.undoRepeat': 'Sorozat másolásának visszavonása',
   'workout.liveExtendRest': '30 másodperc hozzáadása',
   'plates.title': 'Tárcsakalkulátor',

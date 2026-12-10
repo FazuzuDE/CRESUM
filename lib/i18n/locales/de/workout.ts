@@ -1,4 +1,8 @@
 export default {
+  'workout.orderFutureScope':
+    'Die Reihenfolge gilt für kommende Einheiten am selben Programmtag in derselben Phase.',
+  'workout.orderThisSession': 'Nur dieses Training',
+  'workout.orderFutureSessions': 'Dieses Training und kommende Einheiten',
   'entry.undoRepeat': 'Übernahme rückgängig machen',
   'workout.liveExtendRest': '30 Sek. hinzufügen',
   'plates.title': 'Hantelscheiben-Rechner',

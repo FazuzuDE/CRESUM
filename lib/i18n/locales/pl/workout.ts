@@ -1,4 +1,8 @@
 export default {
+  'workout.orderFutureScope':
+    'Kolejność obowiązuje w przyszłych treningach tego samego dnia i etapu programu.',
+  'workout.orderThisSession': 'Tylko ten trening',
+  'workout.orderFutureSessions': 'Ten trening i przyszłe sesje',
   'entry.undoRepeat': 'Cofnij kopiowanie serii',
   'workout.liveExtendRest': 'Dodaj 30 s',
   'plates.title': 'Kalkulator obciążenia sztangi',

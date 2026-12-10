@@ -1,4 +1,8 @@
 export default {
+  'workout.orderFutureScope':
+    '同じプログラム日・フェーズの今後のワークアウトにこの順序が適用されます。',
+  'workout.orderThisSession': '今回のワークアウトのみ',
+  'workout.orderFutureSessions': '今回と今後のワークアウト',
   'entry.undoRepeat': 'セットのコピーを取り消す',
   'workout.liveExtendRest': '30秒追加',
   'plates.title': 'プレート計算',

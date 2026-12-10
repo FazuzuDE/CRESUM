@@ -1,4 +1,8 @@
 export default {
+  'workout.orderFutureScope':
+    'यह क्रम कार्यक्रम के उसी दिन और चरण के आने वाले सत्रों पर लागू होगा।',
+  'workout.orderThisSession': 'केवल यह वर्कआउट',
+  'workout.orderFutureSessions': 'यह वर्कआउट और आने वाले सत्र',
   'entry.undoRepeat': 'सेट की कॉपी रद्द करें',
   'workout.liveExtendRest': '30 सेकंड जोड़ें',
   'plates.title': 'वेट प्लेट कैलकुलेटर',

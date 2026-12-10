@@ -1,5 +1,12 @@
 import { isDeloadWeek, type DeloadWeek } from './training-programs/deload';
 import {
+  futureExerciseOrder,
+  moveWorkoutStation,
+  programOrderKey,
+  projectProgramExerciseOrder,
+  type WorkoutOrderMove,
+} from './training-programs/exercise-order';
+import {
   isGymProfiles,
   type GymProfile,
   type GymProfiles,
@@ -180,6 +187,43 @@ export class WorkoutStore {
   updateWorkout(transform: (session: WorkoutSession) => WorkoutSession) {
     const next = this.nextWorkout(transform);
     if (next) void this.persist(next);
+  }
+
+  async saveExerciseOrder(
+    move: WorkoutOrderMove,
+    futureTemplate?: WorkoutTemplate,
+  ) {
+    const { data, ready, busy } = this.snapshot;
+    const session = data.activeWorkout;
+    if (!ready || busy || this.pendingSetData || !session) return false;
+    const activeWorkout = moveWorkoutStation(session, move);
+    if (activeWorkout === session) return false;
+    let programExerciseOrders = data.programExerciseOrders;
+    if (futureTemplate) {
+      const order = futureExerciseOrder(session, activeWorkout, futureTemplate);
+      if (!order) return false;
+      programExerciseOrders = [
+        ...(programExerciseOrders ?? []).filter(
+          (entry) => programOrderKey(entry) !== programOrderKey(order),
+        ),
+        order,
+      ];
+    }
+    const next = {
+      ...data,
+      activeWorkout,
+      ...(programExerciseOrders ? { programExerciseOrders } : {}),
+    };
+    ++this.revision;
+    this.publish({ busy: true });
+    try {
+      const result = await this.repository.saveVerified(next);
+      if (!result.data) return false;
+      this.publish({ data: result.data, error: '' });
+      return true;
+    } finally {
+      this.publish({ busy: false });
+    }
   }
 
   async saveExerciseRest(
@@ -455,7 +499,13 @@ export class WorkoutStore {
     )
       throw Error('Required program exercises are unavailable.');
     const activeWorkout = startWorkout(
-      template,
+      programSlot
+        ? projectProgramExerciseOrder(
+            template,
+            programSlot,
+            data.programExerciseOrders,
+          )
+        : template,
       exerciseLibrary,
       Date.now(),
       createWorkoutSnapshotId,

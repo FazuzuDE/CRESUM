@@ -1,4 +1,8 @@
 export default {
+  'workout.orderFutureScope':
+    'The order applies to future sessions of the same program day and phase.',
+  'workout.orderThisSession': 'This workout only',
+  'workout.orderFutureSessions': 'This workout and future sessions',
   'entry.undoRepeat': 'Undo repeat',
   'workout.liveExtendRest': 'Add 30 seconds',
   'plates.title': 'Plate calculator',

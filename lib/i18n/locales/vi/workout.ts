@@ -1,4 +1,8 @@
 export default {
+  'workout.orderFutureScope':
+    'Thứ tự này áp dụng cho các buổi sau thuộc cùng ngày và giai đoạn của chương trình.',
+  'workout.orderThisSession': 'Chỉ buổi tập này',
+  'workout.orderFutureSessions': 'Buổi tập này và các buổi sau',
   'entry.undoRepeat': 'Hoàn tác sao chép hiệp',
   'workout.liveExtendRest': 'Thêm 30 giây',
   'plates.title': 'Tính đĩa tạ',
