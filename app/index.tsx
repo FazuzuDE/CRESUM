@@ -1148,11 +1148,7 @@ function AppContent({
     template: Template,
     snapshot?: DeloadWeek,
   ) => {
-    if (
-      archiveOperation.current ||
-      slot.context.assignmentId !== assignment?.id
-    )
-      return;
+    if (archiveOperation.current || programTemplateHidden(template.id)) return;
     if (store.getSnapshot().data.activeWorkout) {
       setTab('workout');
       return;
@@ -1171,7 +1167,7 @@ function AppContent({
   };
   const startProgramSlot = (slot: ProjectedProgramSlot, template: Template) => {
     const { assignmentId, weekIndex } = slot.context;
-    if (archiveOperation.current || assignmentId !== assignment?.id) return;
+    if (archiveOperation.current || programTemplateHidden(template.id)) return;
     const today = localDate();
     const plans = store.getSnapshot().data.deloadWeeks;
     const plan =
