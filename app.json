@@ -50,7 +50,8 @@
       "supportsTablet": false,
       "bundleIdentifier": "com.fitflow.app",
       "infoPlist": {
-        "CFBundleAllowMixedLocalizations": true
+        "CFBundleAllowMixedLocalizations": true,
+        "CADisableMinimumFrameDurationOnPhone": true
       }
     },
     "android": {
