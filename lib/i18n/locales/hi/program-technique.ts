@@ -1,4 +1,8 @@
 export default {
+  'plan.baselineStart': 'प्रोग्राम की शुरुआत',
+  'plan.baselineCurrent': 'यह वर्कआउट',
+  'plan.baselineChange': 'शुरुआत से बदलाव',
+  'plan.baselineMissing': 'तुलना के लिए कोई पिछला सेट नहीं',
   'plan.archiveTitle': 'प्रोग्राम संग्रह',
   'plan.archiveAction': 'प्रोग्राम संग्रहित करें',
   'plan.archiveConfirm':

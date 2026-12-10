@@ -1,4 +1,8 @@
 export default {
+  'plan.baselineStart': 'Début du programme',
+  'plan.baselineCurrent': 'Cette séance',
+  'plan.baselineChange': 'Écart depuis le début',
+  'plan.baselineMissing': 'Aucune série antérieure comparable',
   'plan.archiveTitle': 'Archives des programmes',
   'plan.archiveAction': 'Archiver le programme',
   'plan.archiveConfirm':

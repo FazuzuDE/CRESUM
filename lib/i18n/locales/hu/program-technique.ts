@@ -1,4 +1,8 @@
 export default {
+  'plan.baselineStart': 'A program kezdete',
+  'plan.baselineCurrent': 'Ez az edzés',
+  'plan.baselineChange': 'Változás a kezdethez képest',
+  'plan.baselineMissing': 'Nincs korábbi összehasonlítható sorozat',
   'plan.archiveTitle': 'Programarchívum',
   'plan.archiveAction': 'Program archiválása',
   'plan.archiveConfirm':

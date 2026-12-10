@@ -27,6 +27,14 @@ training from their local history. These are approved product requirements,
 not a statement of current availability. See
 [scope and acceptance criteria](COMPETITIVE_ROADMAP.md#follow-up--approved-2026-12-06).
 
+## Compare performance with program start
+
+During a program workout and in its History detail, show the first comparable
+recorded weight and reps from the program, the actual set in the selected
+workout, and signed changes. Use the same performed variant and rep format
+across phases. An unknown starting value is displayed explicitly and zero
+recorded weight remains a valid result.
+
 ## Program archive
 
 From Home, open the program archive to hide an unused assignment and its

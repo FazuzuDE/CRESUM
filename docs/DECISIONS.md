@@ -1,5 +1,14 @@
 # CRESUM Decision Log
 
+## 2026-12-10 — Program start comparison
+
+Compare the first ordinary working set in Workout and saved-session details
+with the first comparable set from an earlier session in the same assignment.
+Use exact performed variants and distinguish per-side and single-value rep
+records. Exclude prior deloads from the reference and still show actuals in a
+current deload. Compare across phase changes using recorded history.
+Physical-device acceptance is pending.
+
 ## 2026-12-10 — Program archive and restore
 
 Implement the approved program archive within Home. A program in use by an

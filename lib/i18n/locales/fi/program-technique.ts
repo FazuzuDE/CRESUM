@@ -1,4 +1,8 @@
 export default {
+  'plan.baselineStart': 'Ohjelman alku',
+  'plan.baselineCurrent': 'Tämä treeni',
+  'plan.baselineChange': 'Muutos alusta',
+  'plan.baselineMissing': 'Ei aiempaa vertailukelpoista sarjaa',
   'plan.archiveTitle': 'Ohjelma-arkisto',
   'plan.archiveAction': 'Arkistoi ohjelma',
   'plan.archiveConfirm':

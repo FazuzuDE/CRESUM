@@ -1,4 +1,8 @@
 export default {
+  'plan.baselineStart': 'پروگرام کا آغاز',
+  'plan.baselineCurrent': 'یہ ورزش',
+  'plan.baselineChange': 'آغاز سے تبدیلی',
+  'plan.baselineMissing': 'موازنے کے لیے کوئی پچھلا سیٹ نہیں',
   'plan.archiveTitle': 'پروگراموں کا آرکائیو',
   'plan.archiveAction': 'پروگرام آرکائیو کریں',
   'plan.archiveConfirm':

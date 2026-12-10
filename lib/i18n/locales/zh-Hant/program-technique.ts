@@ -1,4 +1,8 @@
 export default {
+  'plan.baselineStart': '計畫開始時',
+  'plan.baselineCurrent': '本次訓練',
+  'plan.baselineChange': '與開始時相比的變化',
+  'plan.baselineMissing': '沒有可比較的歷史組',
   'plan.archiveTitle': '訓練計畫封存',
   'plan.archiveAction': '封存訓練計畫',
   'plan.archiveConfirm':

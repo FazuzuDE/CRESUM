@@ -89,6 +89,11 @@ import type {
   WorkoutSet,
 } from '@/lib/workout-model';
 import { WorkoutProgram } from './WorkoutProgram';
+import { ProgramBaseline } from './ProgramBaseline';
+import {
+  programAssignmentId,
+  projectProgramBaselines,
+} from '@/lib/training-programs/baseline';
 import { useProgramScroll } from './useProgramScroll';
 import {
   addSet,
@@ -151,11 +156,13 @@ export function Workout({
   onStartEmpty,
   timedActivities,
   programOrderTemplate,
+  assignmentsByTemplate,
   saveExerciseOrder,
 }: {
   session: WorkoutSession | null;
   timedActivities?: { hold?: ProgramHold; cardio?: CardioGuidance };
   programOrderTemplate?: WorkoutTemplate;
+  assignmentsByTemplate?: ReadonlyMap<string, string>;
   saveExerciseOrder?: (
     move: WorkoutOrderMove,
     future: boolean,
@@ -203,6 +210,19 @@ export function Workout({
   >({});
   const [now, setNow] = useState(Date.now());
   const startedAt = session?.startedAt;
+  const assignmentId = programAssignmentId(session, assignmentsByTemplate);
+  const sessionId = session?.id;
+  const baselines = useMemo(
+    () =>
+      projectProgramBaselines(
+        history,
+        assignmentId,
+        sessionId,
+        startedAt,
+        assignmentsByTemplate,
+      ),
+    [history, assignmentId, sessionId, startedAt, assignmentsByTemplate],
+  );
   const estimateSamples = useMemo(
     () =>
       startedAt === undefined
@@ -857,6 +877,7 @@ export function Workout({
                     {gymDetails(session.exercises[child].libraryId)}
                     <ExerciseAttachmentBlock
                       pendingSetId={pendingSet?.id}
+                      baselines={baselines}
                       restPreference={exerciseRestPreference(
                         exerciseRestSeconds,
                         session.exercises[child].libraryId,
@@ -1028,6 +1049,10 @@ export function Workout({
                         <Text style={s.previous}>{t('workout.warmup')}</Text>
                       </View>
                     ) : null}
+                    <ProgramBaseline
+                      baselines={baselines}
+                      exercise={exercise}
+                    />
                     {!exercise.cardio ? (
                       <ExerciseRestControls
                         key={exercise.id}

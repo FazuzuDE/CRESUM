@@ -1,4 +1,8 @@
 export default {
+  'plan.baselineStart': 'Початок програми',
+  'plan.baselineCurrent': 'Це тренування',
+  'plan.baselineChange': 'Зміна від початку',
+  'plan.baselineMissing': 'Раніше не було зіставного підходу',
   'plan.archiveTitle': 'Архів програм',
   'plan.archiveAction': 'Архівувати програму',
   'plan.archiveConfirm':

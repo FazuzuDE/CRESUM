@@ -1,4 +1,8 @@
 export default {
+  'plan.baselineStart': 'Έναρξη προγράμματος',
+  'plan.baselineCurrent': 'Αυτή η προπόνηση',
+  'plan.baselineChange': 'Μεταβολή από την έναρξη',
+  'plan.baselineMissing': 'Δεν υπάρχει προηγούμενο συγκρίσιμο σετ',
   'plan.archiveTitle': 'Αρχείο προγραμμάτων',
   'plan.archiveAction': 'Αρχειοθέτηση προγράμματος',
   'plan.archiveConfirm':

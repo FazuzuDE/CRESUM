@@ -1,4 +1,8 @@
 export default {
+  'plan.baselineStart': 'Programstart',
+  'plan.baselineCurrent': 'Denne økten',
+  'plan.baselineChange': 'Endring siden start',
+  'plan.baselineMissing': 'Ingen tidligere sammenlignbare sett',
   'plan.archiveTitle': 'Programarkiv',
   'plan.archiveAction': 'Arkiver programmet',
   'plan.archiveConfirm':

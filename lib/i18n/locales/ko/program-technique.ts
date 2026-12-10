@@ -1,4 +1,8 @@
 export default {
+  'plan.baselineStart': '프로그램 시작 시점',
+  'plan.baselineCurrent': '이번 운동',
+  'plan.baselineChange': '시작 대비 변화',
+  'plan.baselineMissing': '비교할 수 있는 이전 세트가 없습니다',
   'plan.archiveTitle': '프로그램 보관함',
   'plan.archiveAction': '프로그램 보관',
   'plan.archiveConfirm':

@@ -1,4 +1,8 @@
 export default {
+  'plan.baselineStart': 'திட்டத்தின் தொடக்கம்',
+  'plan.baselineCurrent': 'இந்தப் பயிற்சி',
+  'plan.baselineChange': 'தொடக்கத்திலிருந்து மாற்றம்',
+  'plan.baselineMissing': 'ஒப்பிடக்கூடிய முந்தைய செட் இல்லை',
   'plan.archiveTitle': 'பயிற்சித் திட்டக் காப்பகம்',
   'plan.archiveAction': 'திட்டத்தைக் காப்பகப்படுத்து',
   'plan.archiveConfirm':

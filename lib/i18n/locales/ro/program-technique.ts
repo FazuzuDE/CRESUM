@@ -1,4 +1,8 @@
 export default {
+  'plan.baselineStart': 'Începutul programului',
+  'plan.baselineCurrent': 'Acest antrenament',
+  'plan.baselineChange': 'Diferență de la început',
+  'plan.baselineMissing': 'Nicio serie anterioară comparabilă',
   'plan.archiveTitle': 'Arhiva programelor',
   'plan.archiveAction': 'Arhivează programul',
   'plan.archiveConfirm':

@@ -1,4 +1,8 @@
 export default {
+  'plan.baselineStart': 'Program start',
+  'plan.baselineCurrent': 'This workout',
+  'plan.baselineChange': 'Change from start',
+  'plan.baselineMissing': 'No earlier comparable set',
   'plan.archiveTitle': 'Program archive',
   'plan.archiveAction': 'Archive program',
   'plan.archiveConfirm':

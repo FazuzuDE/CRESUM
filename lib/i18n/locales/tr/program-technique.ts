@@ -1,4 +1,8 @@
 export default {
+  'plan.baselineStart': 'Program başlangıcı',
+  'plan.baselineCurrent': 'Bu antrenman',
+  'plan.baselineChange': 'Başlangıca göre değişim',
+  'plan.baselineMissing': 'Önceki antrenmanlarda karşılaştırılabilir set yok',
   'plan.archiveTitle': 'Program arşivi',
   'plan.archiveAction': 'Programı arşivle',
   'plan.archiveConfirm':
