@@ -1,4 +1,8 @@
 export default {
+  'plan.baselineStart': 'بداية البرنامج',
+  'plan.baselineCurrent': 'هذا التمرين',
+  'plan.baselineChange': 'التغير منذ البداية',
+  'plan.baselineMissing': 'لا توجد مجموعة سابقة قابلة للمقارنة',
   'plan.archiveTitle': 'أرشيف البرامج',
   'plan.archiveAction': 'أرشفة البرنامج',
   'plan.archiveConfirm':

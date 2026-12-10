@@ -1,4 +1,8 @@
 export default {
+  'plan.baselineStart': 'Begin van het programma',
+  'plan.baselineCurrent': 'Deze training',
+  'plan.baselineChange': 'Verandering sinds het begin',
+  'plan.baselineMissing': 'Geen eerdere vergelijkbare set',
   'plan.archiveTitle': 'Programma-archief',
   'plan.archiveAction': 'Programma archiveren',
   'plan.archiveConfirm':

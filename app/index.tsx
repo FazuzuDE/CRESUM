@@ -176,6 +176,7 @@ function Stats({
   activeWorkout,
   measurements,
   effortControls,
+  assignmentsByTemplate,
 }: {
   active: boolean;
   visible: boolean;
@@ -186,6 +187,7 @@ function Stats({
   activeWorkout?: Session;
   measurements: BodyWeightProps & { updatedAt: number };
   effortControls: SessionEffortControls;
+  assignmentsByTemplate: ReadonlyMap<string, string>;
 }) {
   const s = useStyles();
   const { t, locale } = useLocalization();
@@ -466,6 +468,7 @@ function Stats({
                   <WorkoutHistory
                     history={history}
                     effortControls={effortControls}
+                    assignmentsByTemplate={assignmentsByTemplate}
                   />
                 </>
               ),
@@ -611,6 +614,16 @@ function AppContent({
   const [assignment, setAssignment] = useState<ProgramAssignment | null>(null);
   const [archivedPrograms, setArchivedPrograms] = useState<ProgramAssignment[]>(
     [],
+  );
+  const assignmentsByTemplate = useMemo(
+    () =>
+      new Map(
+        [...archivedPrograms, ...(assignment ? [assignment] : [])].flatMap(
+          (program) =>
+            program.templates.map(({ id }) => [id, program.id] as const),
+        ),
+      ),
+    [archivedPrograms, assignment],
   );
   const archiveOperation = useRef(false);
   const [deloadReview, setDeloadReview] = useState<{
@@ -2002,6 +2015,7 @@ function AppContent({
                   displayName={onboardingState.answers.displayName}
                   assignment={assignment}
                   archivedPrograms={archivedPrograms}
+                  assignmentsByTemplate={assignmentsByTemplate}
                   changeProgramArchive={changeProgramArchive}
                   exerciseOrders={data.programExerciseOrders}
                   startProgramSlot={startProgramSlot}
@@ -2035,6 +2049,7 @@ function AppContent({
               >
                 <Workout
                   session={data.activeWorkout}
+                  assignmentsByTemplate={assignmentsByTemplate}
                   programOrderTemplate={programOrderTemplate(
                     assignment,
                     data.activeWorkout,
@@ -2156,6 +2171,7 @@ function AppContent({
                   history={data.history}
                   activeWorkout={data.activeWorkout ?? undefined}
                   effortControls={effortControls}
+                  assignmentsByTemplate={assignmentsByTemplate}
                   measurements={{
                     entries: bodyWeights,
                     updatedAt: bodyWeightSnapshot.updatedAt,

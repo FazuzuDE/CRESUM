@@ -1,3 +1,8 @@
+import { ProgramBaseline } from './ProgramBaseline';
+import {
+  programAssignmentId,
+  projectProgramBaselines,
+} from '@/lib/training-programs/baseline';
 import {
   SessionEffortEditor,
   type SessionEffortControls,
@@ -77,11 +82,13 @@ const workoutMetadata = (
 export function WorkoutHistory({
   history,
   initialWorkoutId,
+  assignmentsByTemplate,
   onCloseDetails,
   effortControls,
 }: {
   history: readonly WorkoutSession[];
   initialWorkoutId?: string;
+  assignmentsByTemplate?: ReadonlyMap<string, string>;
   onCloseDetails?: () => void;
   effortControls?: SessionEffortControls;
 }) {
@@ -100,7 +107,19 @@ export function WorkoutHistory({
     [history, filter],
   );
   const ordered = useMemo(() => newestFirstHistory(history), [history]);
-  const selected = ordered.find((workout) => workout.id === selectedId);
+  const { selected, baselines } = useMemo(() => {
+    const workout = ordered.find((item) => item.id === selectedId);
+    return {
+      selected: workout,
+      baselines: projectProgramBaselines(
+        history,
+        programAssignmentId(workout, assignmentsByTemplate),
+        selectedId,
+        workout?.startedAt,
+        assignmentsByTemplate,
+      ),
+    };
+  }, [ordered, history, selectedId, assignmentsByTemplate]);
 
   useEffect(() => {
     let active = true;
@@ -248,6 +267,11 @@ export function WorkoutHistory({
                 ) : (
                   <ExerciseEquipmentCatalog exerciseId={exercise.libraryId} />
                 )}
+                <ProgramBaseline
+                  baselines={baselines}
+                  exercise={exercise}
+                  recordedThrough={completedAt(selected)}
+                />
                 {completedSets.length ? (
                   completedSets.map((set) => (
                     <Text key={set.id} style={s.setValue}>

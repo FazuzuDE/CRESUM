@@ -1,4 +1,8 @@
 export default {
+  'plan.baselineStart': 'প্রোগ্রামের শুরু',
+  'plan.baselineCurrent': 'এই ওয়ার্কআউট',
+  'plan.baselineChange': 'শুরু থেকে পরিবর্তন',
+  'plan.baselineMissing': 'তুলনা করার মতো আগের কোনো সেট নেই',
   'plan.archiveTitle': 'প্রোগ্রামের আর্কাইভ',
   'plan.archiveAction': 'প্রোগ্রাম আর্কাইভ করুন',
   'plan.archiveConfirm':

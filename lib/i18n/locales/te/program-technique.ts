@@ -1,4 +1,8 @@
 export default {
+  'plan.baselineStart': 'ప్రోగ్రామ్ ప్రారంభం',
+  'plan.baselineCurrent': 'ఈ వర్కౌట్',
+  'plan.baselineChange': 'ప్రారంభం నుంచి మార్పు',
+  'plan.baselineMissing': 'పోల్చడానికి మునుపటి సెట్ లేదు',
   'plan.archiveTitle': 'శిక్షణ ప్రోగ్రామ్‌ల ఆర్కైవ్',
   'plan.archiveAction': 'ప్రోగ్రామ్‌ను ఆర్కైవ్ చేయండి',
   'plan.archiveConfirm':

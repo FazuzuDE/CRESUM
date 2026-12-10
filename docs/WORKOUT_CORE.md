@@ -61,6 +61,18 @@ document retains template IDs, completion history, future exercise order and
 deload plans. Existing version 1 program documents without an archive load
 normally. Full local backups include the archive.
 
+### Compare with program start
+
+The workout and saved-session detail use the first comparable working set from
+the earliest earlier completed workout in the same assignment. Planned values,
+warm-ups, drop sets, workout fragments and prior deload sessions are excluded.
+The current comparison uses the first completed ordinary working set in set
+order, including in a current deload. Legacy untyped sets are treated as working sets.
+Exercise variants use canonical performed IDs, and single-value and per-side
+reps compare independently. Unscheduled assignments can identify sessions by their
+installed template IDs. Both live and saved comparisons derive from history and
+preserve the recorded values.
+
 ## Storage
 
 The workout repository stores the active workout, history and templates in one

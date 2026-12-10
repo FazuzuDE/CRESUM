@@ -1,4 +1,8 @@
 export default {
+  'plan.baselineStart': 'ช่วงเริ่มโปรแกรม',
+  'plan.baselineCurrent': 'การฝึกครั้งนี้',
+  'plan.baselineChange': 'การเปลี่ยนแปลงจากช่วงเริ่มต้น',
+  'plan.baselineMissing': 'ยังไม่มีเซตก่อนหน้าที่เทียบกันได้',
   'plan.archiveTitle': 'คลังโปรแกรมฝึก',
   'plan.archiveAction': 'เก็บโปรแกรมเข้าคลัง',
   'plan.archiveConfirm':

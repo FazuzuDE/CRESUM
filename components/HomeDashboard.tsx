@@ -133,6 +133,7 @@ type HomeProps = {
   displayName?: string;
   assignment?: ProgramAssignment | null;
   archivedPrograms?: readonly ProgramAssignment[];
+  assignmentsByTemplate?: ReadonlyMap<string, string>;
   changeProgramArchive?: (
     id: string,
     operation: 'archive' | 'restore',
@@ -550,6 +551,7 @@ export function HomeDashboard({
   busy = false,
   assignment,
   archivedPrograms = [],
+  assignmentsByTemplate,
   changeProgramArchive,
   exerciseOrders,
   deloadWeeks,
@@ -1338,6 +1340,7 @@ export function HomeDashboard({
               <WorkoutHistory
                 history={history}
                 initialWorkoutId={resultId}
+                assignmentsByTemplate={assignmentsByTemplate}
                 effortControls={effortControls}
                 onCloseDetails={() => setResultId(undefined)}
               />

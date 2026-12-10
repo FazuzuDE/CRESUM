@@ -1,3 +1,5 @@
+import { ProgramBaseline } from './ProgramBaseline';
+import type { ProgramBaselines } from '@/lib/training-programs/baseline';
 import { useWeightUnits } from './WeightUnitsProvider';
 import { previousExercise } from '@/lib/set-entry';
 import { LocalizedText as Text } from '@/components/LayoutDirection';
@@ -24,6 +26,7 @@ import { spacing } from '@/lib/theme';
 export function ExerciseAttachmentBlock({
   session,
   pendingSetId,
+  baselines,
   restPreference,
   saveExerciseRest,
   index,
@@ -37,6 +40,7 @@ export function ExerciseAttachmentBlock({
 }: {
   session: WorkoutSession;
   pendingSetId?: string;
+  baselines?: ProgramBaselines;
   restPreference?: number;
   saveExerciseRest?: SaveExerciseRest;
   index: number;
@@ -127,6 +131,7 @@ export function ExerciseAttachmentBlock({
           <Text style={s.previous}>{t('workout.warmup')}</Text>
         </View>
       ) : null}
+      <ProgramBaseline baselines={baselines} exercise={exercise} />
       <ExerciseRestControls
         session={session}
         exercise={exercise}

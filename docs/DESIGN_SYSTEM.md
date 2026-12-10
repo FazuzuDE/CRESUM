@@ -57,6 +57,15 @@ branded header and dock remain available while editing. The entire width of
 each editable row is a tap target. The date wheel uses bounded scrollers in
 the embedded Expo Go and Android fallback.
 
+## Program start comparison
+
+Place the comparison beside the set log in Workout and saved-session details.
+Use separate rows for the initial set, the current result and the change.
+Use the active weight units and keep the values neutral during a deload.
+On narrow displays or at larger text sizes the labels and values wrap.
+If no comparable earlier set exists, explain the missing starting value and
+omit the change until there is a completed set on both sides.
+
 ## Program archive
 
 Open the archive from Home using the existing secondary action. Show the

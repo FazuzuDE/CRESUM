@@ -13,6 +13,7 @@ import {
   View,
 } from 'react-native';
 import { Workout } from '../../components/Workout';
+import { WeightUnitsProvider } from '../../components/WeightUnitsProvider';
 import { AppButton } from '../../components/AppButton';
 import { defaultTemplates, exerciseLibrary } from '../workout-catalog';
 import { appendExercise, finishWorkout, startWorkout } from '../workout-engine';
@@ -770,3 +771,72 @@ it.each([
     }
   },
 );
+
+it('renders program-start values and signed working-set change in Workout and History', async () => {
+  const startedAt = Date.now() - 10_000;
+  const programSlot = {
+    assignmentId: 'baseline',
+    weekIndex: 0,
+    slotIndex: 0,
+    date: '2026-12-10',
+  };
+  const makeSession = (time: number, weight: string, reps: string) => {
+    const session = startWorkout(defaultTemplates[0], exerciseLibrary, time);
+    const first = session.exercises[0];
+    first.sets[0] = { ...first.sets[0], weight, reps, completedAt: time + 500 };
+    return { ...session, programSlot, exercises: [first] };
+  };
+  const first = finishWorkout(
+    makeSession(startedAt - 5_000, '50', '8'),
+    startedAt - 3_000,
+  );
+  const current = makeSession(startedAt, '55', '7');
+  const getText = (view: ReturnType<typeof create>) =>
+    view.root
+      .findAllByType(Text)
+      .map((node: { props: { children?: unknown } }) => node.props.children);
+  let view!: ReturnType<typeof create>;
+  await act(async () => {
+    view = create(
+      <Workout
+        session={current}
+        history={[first]}
+        busy={false}
+        finish={() => {}}
+        update={() => {}}
+      />,
+    );
+  });
+  try {
+    expect(getText(view)).toEqual(
+      expect.arrayContaining([
+        'Program start',
+        '50 kg × 8',
+        'This workout',
+        '55 kg × 7',
+        'Change from start',
+        '+5 kg × -1',
+      ]),
+    );
+    const saved = finishWorkout(current, startedAt + 1_000);
+    await act(async () =>
+      view.update(
+        <WeightUnitsProvider unit="lb">
+          <WorkoutHistory
+            history={[saved, first]}
+            initialWorkoutId={saved.id}
+          />
+        </WeightUnitsProvider>,
+      ),
+    );
+    expect(getText(view)).toEqual(
+      expect.arrayContaining([
+        '110.23 lb × 8',
+        '121.25 lb × 7',
+        '+11.02 lb × -1',
+      ]),
+    );
+  } finally {
+    await act(async () => view.unmount());
+  }
+});

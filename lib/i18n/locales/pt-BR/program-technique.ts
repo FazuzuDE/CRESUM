@@ -1,4 +1,8 @@
 export default {
+  'plan.baselineStart': 'Início do programa',
+  'plan.baselineCurrent': 'Este treino',
+  'plan.baselineChange': 'Variação desde o início',
+  'plan.baselineMissing': 'Nenhuma série anterior comparável',
   'plan.archiveTitle': 'Arquivo de programas',
   'plan.archiveAction': 'Arquivar programa',
   'plan.archiveConfirm':

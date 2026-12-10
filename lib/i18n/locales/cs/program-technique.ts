@@ -1,4 +1,8 @@
 export default {
+  'plan.baselineStart': 'Začátek programu',
+  'plan.baselineCurrent': 'Tento trénink',
+  'plan.baselineChange': 'Změna od začátku',
+  'plan.baselineMissing': 'Žádná dřívější srovnatelná série',
   'plan.archiveTitle': 'Archiv programů',
   'plan.archiveAction': 'Archivovat program',
   'plan.archiveConfirm':

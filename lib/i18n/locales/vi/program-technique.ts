@@ -1,4 +1,8 @@
 export default {
+  'plan.baselineStart': 'Đầu chương trình',
+  'plan.baselineCurrent': 'Buổi tập này',
+  'plan.baselineChange': 'Thay đổi so với ban đầu',
+  'plan.baselineMissing': 'Chưa có hiệp tập trước đó để so sánh',
   'plan.archiveTitle': 'Kho lưu trữ chương trình',
   'plan.archiveAction': 'Lưu trữ chương trình',
   'plan.archiveConfirm':

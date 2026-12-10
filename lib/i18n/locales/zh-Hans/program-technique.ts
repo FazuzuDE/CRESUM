@@ -1,4 +1,8 @@
 export default {
+  'plan.baselineStart': '计划开始时',
+  'plan.baselineCurrent': '本次训练',
+  'plan.baselineChange': '与开始时相比的变化',
+  'plan.baselineMissing': '没有可比较的历史组',
   'plan.archiveTitle': '训练计划归档',
   'plan.archiveAction': '归档训练计划',
   'plan.archiveConfirm': '要隐藏此计划及其已安排的训练吗？训练历史记录会保留。',

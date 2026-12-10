@@ -1,4 +1,8 @@
 export default {
+  'plan.baselineStart': 'Awal program',
+  'plan.baselineCurrent': 'Latihan ini',
+  'plan.baselineChange': 'Perubahan sejak awal',
+  'plan.baselineMissing': 'Belum ada set sebelumnya yang sebanding',
   'plan.archiveTitle': 'Arsip program',
   'plan.archiveAction': 'Arsipkan program',
   'plan.archiveConfirm':

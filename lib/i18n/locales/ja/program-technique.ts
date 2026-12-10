@@ -1,4 +1,8 @@
 export default {
+  'plan.baselineStart': 'プログラム開始時',
+  'plan.baselineCurrent': '今回のワークアウト',
+  'plan.baselineChange': '開始時からの変化',
+  'plan.baselineMissing': '比較できる過去のセットがありません',
   'plan.archiveTitle': 'プログラムのアーカイブ',
   'plan.archiveAction': 'プログラムをアーカイブ',
   'plan.archiveConfirm':
