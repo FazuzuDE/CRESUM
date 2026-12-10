@@ -30,6 +30,7 @@ import {
 import { HomeDragGrid } from './HomeDragGrid';
 import { useProgramScroll } from './useProgramScroll';
 import { TrainingProgramWeek } from './TrainingProgramWeek';
+import { ProgramArchive } from './ProgramArchive';
 import { validPlannedSets } from '@/lib/planned-exercise';
 import { ExerciseArtwork } from './ExerciseArtwork';
 import { useExerciseCharacter } from './ExerciseCharacterProvider';
@@ -131,6 +132,11 @@ type HomeProps = {
   onStartEmpty?: () => void;
   displayName?: string;
   assignment?: ProgramAssignment | null;
+  archivedPrograms?: readonly ProgramAssignment[];
+  changeProgramArchive?: (
+    id: string,
+    operation: 'archive' | 'restore',
+  ) => Promise<boolean>;
   exerciseOrders?: readonly import('@/lib/training-programs/exercise-order').ProgramExerciseOrder[];
   deloadWeeks?: readonly DeloadWeek[];
   savePhases?: (
@@ -543,6 +549,8 @@ export function HomeDashboard({
   createTemplate,
   busy = false,
   assignment,
+  archivedPrograms = [],
+  changeProgramArchive,
   exerciseOrders,
   deloadWeeks,
   saveDeloadWeek,
@@ -645,6 +653,7 @@ export function HomeDashboard({
   const [previewOpen, setPreviewOpen] = useState(false);
   const [builderOpen, setBuilderOpen] = useState(false);
   const [scheduleOpen, setScheduleOpen] = useState(false);
+  const [archiveOpen, setArchiveOpen] = useState(false);
   const openResult = (id: string) => {
     if (!draftRef.current) setResultId(id);
   };
@@ -1109,6 +1118,25 @@ export function HomeDashboard({
             presentation="text"
             disabled={Boolean(draft)}
             onPress={() => setScheduleOpen(true)}
+          />
+        ) : null}
+        {changeProgramArchive && (assignment || archivedPrograms.length) ? (
+          <AppButton
+            title={t('plan.archiveTitle')}
+            secondary
+            presentation="text"
+            disabled={Boolean(draft)}
+            onPress={() => setArchiveOpen(true)}
+          />
+        ) : null}
+        {archiveOpen && changeProgramArchive ? (
+          <ProgramArchive
+            assignment={assignment}
+            archived={archivedPrograms}
+            activeWorkout={activeWorkout}
+            busy={busy}
+            change={changeProgramArchive}
+            onClose={() => setArchiveOpen(false)}
           />
         ) : null}
         {scheduleOpen && assignment && startProgramSlot ? (

@@ -1,4 +1,12 @@
 export default {
+  'plan.archiveTitle': 'Ohjelma-arkisto',
+  'plan.archiveAction': 'Arkistoi ohjelma',
+  'plan.archiveConfirm':
+    'Piilotetaanko ohjelma ja sen suunnitellut treenit? Treenihistoriasi säilyy.',
+  'plan.archiveActiveWorkout':
+    'Lopeta käynnissä oleva treeni ennen ohjelman arkistointia.',
+  'plan.archiveRestoreConflict':
+    'Arkistoi nykyinen ohjelma ennen toisen palauttamista.',
   'phase.title': 'Ohjelman vaiheet',
   'phase.add': 'Lisää vaihe',
   'phase.name': 'Vaiheen nimi',

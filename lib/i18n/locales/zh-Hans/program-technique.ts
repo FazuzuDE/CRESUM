@@ -1,4 +1,9 @@
 export default {
+  'plan.archiveTitle': '训练计划归档',
+  'plan.archiveAction': '归档训练计划',
+  'plan.archiveConfirm': '要隐藏此计划及其已安排的训练吗？训练历史记录会保留。',
+  'plan.archiveActiveWorkout': '请先结束进行中的训练，再归档此计划。',
+  'plan.archiveRestoreConflict': '请先归档当前计划，再恢复其他计划。',
   'phase.title': '计划阶段',
   'phase.add': '添加阶段',
   'phase.name': '阶段名称',

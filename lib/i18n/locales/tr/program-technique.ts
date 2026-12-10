@@ -1,4 +1,12 @@
 export default {
+  'plan.archiveTitle': 'Program arşivi',
+  'plan.archiveAction': 'Programı arşivle',
+  'plan.archiveConfirm':
+    'Bu program ve planlı antrenmanları gizlensin mi? Antrenman geçmişin korunacak.',
+  'plan.archiveActiveWorkout':
+    'Programı arşivlemeden önce devam eden antrenmanı bitir.',
+  'plan.archiveRestoreConflict':
+    'Başka bir programı geri yüklemeden önce mevcut programı arşivle.',
   'phase.title': 'Program aşamaları',
   'phase.add': 'Aşama ekle',
   'phase.name': 'Aşama adı',

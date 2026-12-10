@@ -1,4 +1,12 @@
 export default {
+  'plan.archiveTitle': 'Arsip program',
+  'plan.archiveAction': 'Arsipkan program',
+  'plan.archiveConfirm':
+    'Sembunyikan program ini dan latihan terjadwalnya? Riwayat latihanmu akan tetap tersimpan.',
+  'plan.archiveActiveWorkout':
+    'Selesaikan latihan yang sedang berlangsung sebelum mengarsipkan program ini.',
+  'plan.archiveRestoreConflict':
+    'Arsipkan program saat ini sebelum memulihkan program lain.',
   'phase.title': 'Fase program',
   'phase.add': 'Tambah fase',
   'phase.name': 'Nama fase',

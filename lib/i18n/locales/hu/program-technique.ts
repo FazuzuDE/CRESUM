@@ -1,4 +1,12 @@
 export default {
+  'plan.archiveTitle': 'Programarchívum',
+  'plan.archiveAction': 'Program archiválása',
+  'plan.archiveConfirm':
+    'Elrejted ezt a programot és az ütemezett edzéseit? Az edzéselőzményeid megmaradnak.',
+  'plan.archiveActiveWorkout':
+    'A program archiválása előtt fejezd be a folyamatban lévő edzést.',
+  'plan.archiveRestoreConflict':
+    'Másik program visszaállítása előtt archiváld a jelenlegit.',
   'phase.title': 'A program szakaszai',
   'phase.add': 'Szakasz hozzáadása',
   'phase.name': 'Szakasz neve',

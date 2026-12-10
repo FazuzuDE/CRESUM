@@ -1,4 +1,12 @@
 export default {
+  'plan.archiveTitle': 'プログラムのアーカイブ',
+  'plan.archiveAction': 'プログラムをアーカイブ',
+  'plan.archiveConfirm':
+    'このプログラムと予定のワークアウトを非表示にしますか？ワークアウト履歴は保持されます。',
+  'plan.archiveActiveWorkout':
+    'このプログラムをアーカイブする前に、進行中のワークアウトを終了してください。',
+  'plan.archiveRestoreConflict':
+    '別のプログラムを復元する前に、現在のプログラムをアーカイブしてください。',
   'phase.title': 'プログラムのフェーズ',
   'phase.add': 'フェーズを追加',
   'phase.name': 'フェーズ名',

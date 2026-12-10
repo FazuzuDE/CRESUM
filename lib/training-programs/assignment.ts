@@ -1,4 +1,4 @@
-import type { WorkoutTemplate } from '../workout-model';
+import type { WorkoutSession, WorkoutTemplate } from '../workout-model';
 import type { ProgramDefinition } from './model';
 import { projectProgramReadiness } from './readiness';
 import { exerciseLibrary } from '../exercise-library';
@@ -67,3 +67,14 @@ export const makeAssignment = (
     })),
   };
 };
+
+export function isAssignmentWorkout(
+  assignment: ProgramAssignment,
+  workout: WorkoutSession | null,
+) {
+  return (
+    !!workout &&
+    (workout.programSlot?.assignmentId === assignment.id ||
+      assignment.templates.some(({ id }) => id === workout.templateId))
+  );
+}

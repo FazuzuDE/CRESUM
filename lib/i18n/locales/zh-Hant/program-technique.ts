@@ -1,4 +1,10 @@
 export default {
+  'plan.archiveTitle': '訓練計畫封存',
+  'plan.archiveAction': '封存訓練計畫',
+  'plan.archiveConfirm':
+    '要隱藏這個計畫及其已排定的訓練嗎？訓練歷史紀錄將會保留。',
+  'plan.archiveActiveWorkout': '請先結束進行中的訓練，再封存這個計畫。',
+  'plan.archiveRestoreConflict': '請先封存目前的計畫，再還原其他計畫。',
   'phase.title': '計畫階段',
   'phase.add': '新增階段',
   'phase.name': '階段名稱',

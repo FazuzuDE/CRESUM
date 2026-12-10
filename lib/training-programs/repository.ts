@@ -5,6 +5,7 @@ export const PROGRAM_KEY = 'cresum_training_program_v1';
 export type ProgramDocument = {
   version: 1;
   assignment: ProgramAssignment | null;
+  archived?: ProgramAssignment[];
   pending: {
     assignment: ProgramAssignment;
     onboarding: OnboardingState;
@@ -38,12 +39,24 @@ export class ProgramRepository {
         !('pending' in value)
       )
         throw Error();
+      const assignment =
+        value.assignment === null ? null : validateAssignment(value.assignment);
+      if (value.archived !== undefined && !Array.isArray(value.archived))
+        throw Error();
+      const archived = value.archived?.map(validateAssignment);
+      const ids = [
+        ...(archived ?? []),
+        ...(assignment ? [assignment] : []),
+      ].map(({ id }) => id);
+      if (
+        new Set(ids).size !== ids.length ||
+        archived?.some(({ id }) => id === value.pending?.assignment.id)
+      )
+        throw Error();
       return {
         version: 1,
-        assignment:
-          value.assignment === null
-            ? null
-            : validateAssignment(value.assignment),
+        assignment,
+        ...(archived ? { archived } : {}),
         pending:
           value.pending === null
             ? null
