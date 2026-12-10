@@ -1,4 +1,5 @@
 export default {
+  'entry.undoRepeat': 'التراجع عن التكرار',
   'workout.liveExtendRest': 'أضف ٣٠ ثانية',
   'plates.title': 'حاسبة أقراص الأوزان',
   'plates.target': 'الوزن المستهدف (⁨{{weightUnit}}⁩)',

@@ -1,4 +1,5 @@
 export default {
+  'entry.undoRepeat': 'Скасувати повтор підходу',
   'workout.liveExtendRest': 'Додати 30 с',
   'plates.title': 'Калькулятор дисків',
   'plates.target': 'Бажана вага ({{weightUnit}})',

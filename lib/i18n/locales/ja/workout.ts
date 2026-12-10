@@ -1,4 +1,5 @@
 export default {
+  'entry.undoRepeat': 'セットのコピーを取り消す',
   'workout.liveExtendRest': '30秒追加',
   'plates.title': 'プレート計算',
   'plates.target': '目標重量（{{weightUnit}}）',

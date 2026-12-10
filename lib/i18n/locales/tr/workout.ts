@@ -1,4 +1,5 @@
 export default {
+  'entry.undoRepeat': 'Set kopyalamayı geri al',
   'workout.liveExtendRest': '30 sn ekle',
   'plates.title': 'Plaka hesaplayıcı',
   'plates.target': 'Hedef ağırlık ({{weightUnit}})',

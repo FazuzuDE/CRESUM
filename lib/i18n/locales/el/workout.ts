@@ -1,4 +1,5 @@
 export default {
+  'entry.undoRepeat': 'Αναίρεση αντιγραφής σετ',
   'workout.liveExtendRest': 'Προσθήκη 30 δευτερολέπτων',
   'plates.title': 'Υπολογιστής δίσκων',
   'plates.target': 'Στόχος βάρους ({{weightUnit}})',

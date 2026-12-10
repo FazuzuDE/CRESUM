@@ -1,4 +1,5 @@
 export default {
+  'entry.undoRepeat': 'Kumoa sarjan kopiointi',
   'workout.liveExtendRest': 'Lisää 30 s',
   'plates.title': 'Levypainolaskuri',
   'plates.target': 'Tavoitepaino ({{weightUnit}})',

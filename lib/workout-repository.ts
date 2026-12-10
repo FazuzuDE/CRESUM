@@ -7,6 +7,7 @@ import { defaultTemplates } from './workout-catalog';
 import {
   isSetType,
   isSessionEffort,
+  type SetRepeatUndo,
   WorkoutSession,
   WorkoutState,
   WorkoutTemplate,
@@ -50,6 +51,31 @@ const number = (value: unknown): value is number =>
   typeof value === 'number' && Number.isFinite(value) && value >= 0;
 const optionalNumber = (value: unknown) => value === undefined || number(value);
 const string = (value: unknown): value is string => typeof value === 'string';
+function readSetRepeatUndo(
+  value: unknown,
+  perSide: boolean,
+): SetRepeatUndo | undefined {
+  if (
+    !object(value) ||
+    (value.source !== 'previous-set' && value.source !== 'history') ||
+    !string(value.weight) ||
+    !string(value.reps) ||
+    (perSide
+      ? !string(value.otherSideReps)
+      : value.otherSideReps !== undefined) ||
+    (value.entered !== undefined && value.entered !== true)
+  )
+    return;
+  return {
+    source: value.source,
+    weight: value.weight,
+    reps: value.reps,
+    ...(string(value.otherSideReps)
+      ? { otherSideReps: value.otherSideReps }
+      : {}),
+    ...(value.entered ? { entered: true } : {}),
+  };
+}
 const invalid = (): never => {
   throw new Error(
     'Saved workout data could not be read. No data has been overwritten.',
@@ -315,6 +341,16 @@ function session(
           Boolean(cardio),
         );
         if (!extension) return invalid();
+        const repeatUndo =
+          kind === 'active' &&
+          !legacy &&
+          !cardio &&
+          set.entered === true &&
+          set.completedAt === undefined &&
+          !extension.dropSegments &&
+          !extension.performedToFailure
+            ? readSetRepeatUndo(set.repeatUndo, set.otherSideReps !== undefined)
+            : undefined;
         return {
           id: set.id,
           ...extension,
@@ -331,6 +367,7 @@ function session(
             ? {}
             : { otherSideReps: set.otherSideReps as string }),
           ...(set.entered === true ? { entered: true as const } : {}),
+          ...(repeatUndo ? { repeatUndo } : {}),
           ...(set.plannedWeight === true
             ? { plannedWeight: true as const }
             : {}),

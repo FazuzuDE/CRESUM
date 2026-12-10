@@ -1,4 +1,5 @@
 export default {
+  'entry.undoRepeat': 'เลิกทำการคัดลอกเซ็ต',
   'workout.liveExtendRest': 'เพิ่ม ๓๐ วินาที',
   'plates.title': 'ตัวคำนวณแผ่นน้ำหนัก',
   'plates.target': 'น้ำหนักเป้าหมาย ({{weightUnit}})',

@@ -1,4 +1,5 @@
 export default {
+  'entry.undoRepeat': 'আগের সেট অনুলিপি করা বাতিল করুন',
   'workout.liveExtendRest': '৩০ সেকেন্ড বাড়ান',
   'plates.title': 'ওজনের প্লেট ক্যালকুলেটর',
   'plates.target': 'লক্ষ্য ওজন ({{weightUnit}})',

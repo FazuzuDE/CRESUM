@@ -1,4 +1,5 @@
 export default {
+  'entry.undoRepeat': 'Anular cópia da série',
   'workout.liveExtendRest': 'Adicionar 30 s',
   'plates.title': 'Calculadora de discos',
   'plates.target': 'Peso pretendido ({{weightUnit}})',

@@ -5,7 +5,7 @@ import { AppPicker } from '../../components/AppPicker';
 import { AppButton } from '../../components/AppButton';
 import { Workout } from '../../components/Workout';
 import { isPressable } from './pressable';
-import { startWorkout } from '../workout-engine';
+import { startWorkout, toggleSet } from '../workout-engine';
 import { defaultTemplates, exerciseLibrary } from '../workout-catalog';
 const { act, create } = jest.requireActual('react-test-renderer');
 jest.mock('expo', () => ({ requireOptionalNativeModule: () => null }));
@@ -38,6 +38,73 @@ const save = (v: any) =>
   v.root
     .findAllByType(AppButton)
     .find((n: any) => n.props.accessibilityLabel === 'Save set values');
+
+it('previews Repeat, cancels the proposal and undoes only a confirmed draft', () => {
+  const seed = startWorkout(
+    { id: 'bench', name: 'Bench', exerciseIds: ['barbell-bench-press'] },
+    exerciseLibrary,
+    1000,
+  );
+  Object.assign(seed.exercises[0].sets[0], { weight: '40', reps: '8' });
+  const started = toggleSet(seed, 0, 0, 2000).session;
+  function Harness() {
+    const [session, update] = useState(started);
+    return (
+      <Workout
+        session={session}
+        history={[]}
+        update={update}
+        finish={() => {}}
+        busy={false}
+      />
+    );
+  }
+  let view: any;
+  act(() => {
+    view = create(<Harness />);
+  });
+  const findAction = (match: (title: string) => boolean) =>
+    view.root
+      .findAllByType(AppButton)
+      .find(
+        (node: any) =>
+          typeof node.props.title === 'string' && match(node.props.title),
+      );
+  const sets = () =>
+    view.root.findByType(Workout).props.session.exercises[0].sets;
+  try {
+    const original = sets()[1];
+    act(() =>
+      findAction((title) => title.startsWith('Repeat ')).props.onPress(),
+    );
+    expect(sets()[1]).toBe(original);
+    act(() => findAction((title) => title === 'Cancel').props.onPress());
+    expect(sets()[1]).toBe(original);
+    act(() =>
+      findAction((title) => title.startsWith('Repeat ')).props.onPress(),
+    );
+    act(() => findAction((title) => title === 'Apply').props.onPress());
+    expect(sets()[1]).toMatchObject({ weight: '40', reps: '8', entered: true });
+    expect(sets()[1].completedAt).toBeUndefined();
+    act(() => findAction((title) => title === 'Undo repeat').props.onPress());
+    expect(sets()[1]).toEqual(original);
+    expect(sets()[0]).toEqual(started.exercises[0].sets[0]);
+
+    act(() =>
+      findAction((title) => title.startsWith('Repeat ')).props.onPress(),
+    );
+    act(() => findAction((title) => title === 'Apply').props.onPress());
+    const record = findAction((title) => title === 'Save set').props.onPress;
+    act(() => record());
+    const completed = sets()[1];
+    expect(completed.completedAt).toEqual(expect.any(Number));
+    act(() => record());
+    expect(sets()[1]).toEqual(completed);
+  } finally {
+    act(() => view.unmount());
+  }
+});
+
 function render(extra = {}) {
   let v: any;
   act(() => {

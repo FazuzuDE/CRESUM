@@ -41,6 +41,12 @@ export type WorkoutSetEntry = {
   otherSideReps?: string;
 };
 
+export type SetRepeatSource = 'previous-set' | 'history';
+export type SetRepeatUndo = WorkoutSetEntry & {
+  source: SetRepeatSource;
+  entered?: true;
+};
+
 export type DropSetSegment = WorkoutSetEntry & { id: string };
 
 export type WorkoutSetExtensions = {
@@ -57,6 +63,7 @@ export type WorkoutSet = WorkoutSetEntry &
     entered?: true;
     plannedWeight?: true;
     plannedReps?: true;
+    repeatUndo?: SetRepeatUndo;
     type?: SetType;
   };
 

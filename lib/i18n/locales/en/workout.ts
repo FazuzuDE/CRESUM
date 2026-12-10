@@ -1,4 +1,5 @@
 export default {
+  'entry.undoRepeat': 'Undo repeat',
   'workout.liveExtendRest': 'Add 30 seconds',
   'plates.title': 'Plate calculator',
   'plates.target': 'Target weight ({{weightUnit}})',

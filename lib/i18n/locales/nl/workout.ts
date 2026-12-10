@@ -1,4 +1,5 @@
 export default {
+  'entry.undoRepeat': 'Kopiëren van set ongedaan maken',
   'workout.liveExtendRest': '30 sec. toevoegen',
   'plates.title': 'Halterschijvencalculator',
   'plates.target': 'Doelgewicht ({{weightUnit}})',

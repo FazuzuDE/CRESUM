@@ -1,4 +1,5 @@
 export default {
+  'entry.undoRepeat': 'Sorozat másolásának visszavonása',
   'workout.liveExtendRest': '30 másodperc hozzáadása',
   'plates.title': 'Tárcsakalkulátor',
   'plates.target': 'Célsúly ({{weightUnit}})',

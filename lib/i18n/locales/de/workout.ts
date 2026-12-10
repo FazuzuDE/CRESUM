@@ -1,4 +1,5 @@
 export default {
+  'entry.undoRepeat': 'Übernahme rückgängig machen',
   'workout.liveExtendRest': '30 Sek. hinzufügen',
   'plates.title': 'Hantelscheiben-Rechner',
   'plates.target': 'Zielgewicht ({{weightUnit}})',

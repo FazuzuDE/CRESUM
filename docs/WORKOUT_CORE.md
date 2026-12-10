@@ -20,6 +20,22 @@ are adapted from the existing implementation. No backend is required.
 - Keep the active session and show a retry action if a write fails.
 - Show history with actual completed weights/reps, duration and volume.
 
+### Confirming suggested set values
+
+The Repeat action shows the proposed weight and repetitions, the target set,
+and whether the values came from the active workout or History. Apply writes
+them to the active incomplete draft. Cancel leaves it as it was. Completed sets
+always display their recorded values, including older entries without draft
+provenance. A proposal expires if the target draft changes, is completed, or is
+no longer the active set.
+
+Undo repeat restores the exact earlier draft and survives a successful offline
+save and restart. A subsequent value or set-type edit, or recording the set,
+retires its undo. History records contain no undo data. Program values remain
+targets used for suggestions and native rest controls do not write set values.
+Future watch logging or recommendation providers need an equally guarded review
+path before they can write a draft.
+
 ## Storage
 
 The workout repository stores the active workout, history and templates in one

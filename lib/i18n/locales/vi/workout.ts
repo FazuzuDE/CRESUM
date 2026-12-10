@@ -1,4 +1,5 @@
 export default {
+  'entry.undoRepeat': 'Hoàn tác sao chép hiệp',
   'workout.liveExtendRest': 'Thêm 30 giây',
   'plates.title': 'Tính đĩa tạ',
   'plates.target': 'Mức tạ mục tiêu ({{weightUnit}})',
