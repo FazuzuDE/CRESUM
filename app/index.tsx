@@ -82,6 +82,7 @@ import {
 import { SafeAreaView } from 'react-native-safe-area-context';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import workoutStorage from '@/lib/workout-storage';
+import { personalNotesRepository } from '@/lib/personal-notes-storage';
 import manifest from '../app.json';
 import { GlassCard } from '@/components/GlassCard';
 import {
@@ -1283,6 +1284,7 @@ function AppContent({
           await waitForCardioWrites();
           await hiddenWrites.current;
           await bodyWeightRepository.waitForPendingWrites();
+          await personalNotesRepository.waitForPendingWrites();
           const snapshot = store.getSnapshot();
           if (
             !snapshot.ready ||
@@ -1443,6 +1445,7 @@ function AppContent({
         await waitForCardioWrites();
         await hiddenWrites.current;
         await bodyWeightRepository.waitForPendingWrites();
+        await personalNotesRepository.waitForPendingWrites();
       });
       store.resetAfterLocalDataRemoval();
       restNotifications.onCommitted(null);

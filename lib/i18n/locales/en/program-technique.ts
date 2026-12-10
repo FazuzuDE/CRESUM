@@ -1,4 +1,12 @@
 export default {
+  'notes.title': 'Personal notes',
+  'notes.bold': 'Bold',
+  'notes.italic': 'Italic',
+  'notes.list': 'Bulleted list',
+  'notes.link': 'Link',
+  'notes.error': 'Could not load or save notes. Try again.',
+  'notes.invalidLink': 'Enter a valid HTTP or HTTPS link.',
+  'notes.openError': 'Could not open the link.',
   'plan.baselineStart': 'Program start',
   'plan.baselineCurrent': 'This workout',
   'plan.baselineChange': 'Change from start',

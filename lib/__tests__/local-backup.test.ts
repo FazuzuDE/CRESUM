@@ -1,3 +1,4 @@
+import { PERSONAL_NOTES_KEY, PersonalNotesRepository } from '../personal-notes';
 import { CARDIO_TIMERS_KEY, readCardioTimers } from '../cardio-timer';
 import { trainingPrograms } from '../training-programs/catalog';
 import { makeAssignment } from '../training-programs/assignment';
@@ -560,4 +561,36 @@ it('round-trips a shared plan origin and authored targets without credentials', 
     core.templates,
   );
   expect(backup).not.toContain('access_token');
+});
+
+it('preserves personal notes in a full backup and restores older backups without notes', async () => {
+  const source = storage();
+  const legacy = await parseLocalBackup(await createLocalBackup(source, now));
+  const repository = new PersonalNotesRepository(source);
+  const exercise = { text: 'Keep *both* feet planted' };
+  const program = {
+    text: '- **Technique**\n- [Guide](https://example.com/)',
+    formatted: true,
+  } as const;
+  await Promise.all([
+    repository.save('exercise', 'bench', exercise),
+    repository.save('program', 'program-1', program),
+  ]);
+
+  const text = await createLocalBackup(source, now);
+  expect(JSON.parse(text).version).toBe(5);
+  const prepared = await parseLocalBackup(text);
+  const target = storage();
+  await restoreLocalBackup(target, prepared);
+  const restored = new PersonalNotesRepository(target);
+  expect(await restored.load('exercise', 'bench')).toEqual(exercise);
+  expect(await restored.load('program', 'program-1')).toEqual(program);
+  expect(await restored.load('program', 'program-2')).toBeUndefined();
+
+  const invalid = JSON.parse(text);
+  invalid.data.notes.program['program-1'].formatted = 'html';
+  await expect(parseLocalBackup(JSON.stringify(invalid))).rejects.toThrow();
+
+  await restoreLocalBackup(target, legacy);
+  expect(target.values.has(PERSONAL_NOTES_KEY)).toBe(false);
 });

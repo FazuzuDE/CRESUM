@@ -1,4 +1,12 @@
 export default {
+  'notes.title': 'บันทึกส่วนตัว',
+  'notes.bold': 'ตัวหนา',
+  'notes.italic': 'ตัวเอียง',
+  'notes.list': 'รายการหัวข้อย่อย',
+  'notes.link': 'ลิงก์',
+  'notes.error': 'ไม่สามารถโหลดหรือบันทึกโน้ตได้ โปรดลองอีกครั้ง',
+  'notes.invalidLink': 'ป้อนลิงก์ HTTP หรือ HTTPS ที่ถูกต้อง',
+  'notes.openError': 'ไม่สามารถเปิดลิงก์ได้',
   'plan.baselineStart': 'ช่วงเริ่มโปรแกรม',
   'plan.baselineCurrent': 'การฝึกครั้งนี้',
   'plan.baselineChange': 'การเปลี่ยนแปลงจากช่วงเริ่มต้น',

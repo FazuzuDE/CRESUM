@@ -1,4 +1,12 @@
 export default {
+  'notes.title': 'தனிப்பட்ட குறிப்புகள்',
+  'notes.bold': 'தடித்த எழுத்து',
+  'notes.italic': 'சாய்வு எழுத்து',
+  'notes.list': 'குறியிட்ட பட்டியல்',
+  'notes.link': 'இணைப்பு',
+  'notes.error': 'குறிப்புகளை ஏற்றவோ சேமிக்கவோ முடியவில்லை. மீண்டும் முயலவும்.',
+  'notes.invalidLink': 'செல்லுபடியாகும் HTTP அல்லது HTTPS இணைப்பை உள்ளிடவும்.',
+  'notes.openError': 'இணைப்பைத் திறக்க முடியவில்லை.',
   'plan.baselineStart': 'திட்டத்தின் தொடக்கம்',
   'plan.baselineCurrent': 'இந்தப் பயிற்சி',
   'plan.baselineChange': 'தொடக்கத்திலிருந்து மாற்றம்',

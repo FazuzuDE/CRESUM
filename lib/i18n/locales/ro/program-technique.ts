@@ -1,4 +1,13 @@
 export default {
+  'notes.title': 'Notițe personale',
+  'notes.bold': 'Aldin',
+  'notes.italic': 'Cursiv',
+  'notes.list': 'Listă cu marcatori',
+  'notes.link': 'Legătură',
+  'notes.error':
+    'Notițele nu au putut fi încărcate sau salvate. Încercați din nou.',
+  'notes.invalidLink': 'Introduceți un link HTTP sau HTTPS valid.',
+  'notes.openError': 'Linkul nu a putut fi deschis.',
   'plan.baselineStart': 'Începutul programului',
   'plan.baselineCurrent': 'Acest antrenament',
   'plan.baselineChange': 'Diferență de la început',

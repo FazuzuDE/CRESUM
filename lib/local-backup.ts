@@ -1,3 +1,4 @@
+import { PERSONAL_NOTES_KEY, readPersonalNotes } from './personal-notes';
 import { CARDIO_TIMERS_KEY, readCardioTimers } from './cardio-timer';
 import { AppError } from './app-error';
 import { BodyWeightRepository, BODY_WEIGHT_KEY } from './body-weight';
@@ -64,6 +65,7 @@ function unique(ids: string[]) {
 }
 async function validate(values: Values) {
   readCardioTimers(values[CARDIO_TIMERS_KEY]);
+  readPersonalNotes(values[PERSONAL_NOTES_KEY]);
   const reader = memory(values);
   const workouts = await new WorkoutRepository(reader).load();
   unique(workouts.templates.map((t) => t.id));
@@ -107,7 +109,8 @@ export async function parseLocalBackup(text: string): Promise<PreparedBackup> {
       (envelope.version !== 1 &&
         envelope.version !== 2 &&
         envelope.version !== 3 &&
-        envelope.version !== 4) ||
+        envelope.version !== 4 &&
+        envelope.version !== 5) ||
       typeof envelope.createdAt !== 'number' ||
       !Number.isFinite(envelope.createdAt) ||
       envelope.createdAt < 0 ||
@@ -117,9 +120,11 @@ export async function parseLocalBackup(text: string): Promise<PreparedBackup> {
       throw invalid();
     const data = envelope.data;
     const hasCardio = Object.hasOwn(data, 'cardio');
+    const hasNotes = Object.hasOwn(data, 'notes');
     if (
       Object.keys(data).length !==
-        Object.keys(documents).length + (hasCardio ? 1 : 0) ||
+        Object.keys(documents).length + Number(hasCardio) + Number(hasNotes) ||
+      hasNotes !== (envelope.version === 5) ||
       (envelope.version < 3 && hasCardio) ||
       (envelope.version === 3 && !hasCardio) ||
       !object(data.workouts)
@@ -140,8 +145,15 @@ export async function parseLocalBackup(text: string): Promise<PreparedBackup> {
       if (!object(data.cardio)) throw invalid();
       values[CARDIO_TIMERS_KEY] = JSON.stringify(data.cardio);
     }
+    if (hasNotes) {
+      if (!object(data.notes)) throw invalid();
+      values[PERSONAL_NOTES_KEY] = JSON.stringify(data.notes);
+    }
     const { workouts, measurements } = await validate(values);
-    if ((envelope.version === 4) !== (workouts.schemaVersion === 2))
+    if (
+      envelope.version < 5 &&
+      (envelope.version === 4) !== (workouts.schemaVersion === 2)
+    )
       throw invalid();
     return {
       text,
@@ -181,10 +193,14 @@ export async function createLocalBackup(
   );
   const cardio = readCardioTimers(values[CARDIO_TIMERS_KEY]);
   if (cardio.size) data.cardio = Object.fromEntries(cardio);
+  const notes = readPersonalNotes(values[PERSONAL_NOTES_KEY]);
+  if (Object.keys(notes.exercise).length || Object.keys(notes.program).length)
+    data.notes = { version: 1, ...notes };
   const text = JSON.stringify({
     format: 'cresum-local-backup',
-    version:
-      workouts.schemaVersion === 2
+    version: data.notes
+      ? 5
+      : workouts.schemaVersion === 2
         ? 4
         : cardio.size
           ? 3
@@ -228,16 +244,24 @@ async function performRecovery(storage: BackupStorage): Promise<void> {
       !object(journal) ||
       journal.version !== 1 ||
       !object(before) ||
-      Object.keys(before).length !== LOCAL_DATA_KEYS.length ||
+      Object.keys(before).some(
+        (key) => !LOCAL_DATA_KEYS.some((known) => known === key),
+      ) ||
       LOCAL_DATA_KEYS.some(
         (k) =>
-          !Object.hasOwn(before as object, k) ||
-          ((before as Values)[k] !== null &&
+          (!Object.hasOwn(before, k) && k !== PERSONAL_NOTES_KEY) ||
+          (Object.hasOwn(before, k) &&
+            (before as Values)[k] !== null &&
             typeof (before as Values)[k] !== 'string'),
       )
     )
       throw Error();
-    await writeValues(storage, before as Values);
+    await writeValues(storage, {
+      [PERSONAL_NOTES_KEY]: Object.hasOwn(before, PERSONAL_NOTES_KEY)
+        ? null
+        : await storage.getItem(PERSONAL_NOTES_KEY),
+      ...before,
+    } as Values);
     await clearJournal(storage);
   } catch {
     throw new AppError(

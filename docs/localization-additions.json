@@ -7530,5 +7530,109 @@
     "context": "TemplateExpression/VariableDeclaration/VariableDeclarationList/FirstStatement/Block",
     "kind": "internal",
     "reason": "Combines localized set and source labels for the repeat confirmation."
+  },
+  {
+    "file": "components/PersonalNotes.tsx",
+    "line": 263,
+    "text": "https://",
+    "context": "StringLiteral/JsxAttribute:placeholder/JsxAttributes/JsxSelfClosingElement/JsxElement",
+    "kind": "canonical",
+    "reason": "Universal web scheme example for the localized link field."
+  },
+  {
+    "file": "components/PersonalNotes.tsx",
+    "line": 301,
+    "text": "editor.saving",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:title",
+    "kind": "internal",
+    "reason": "Message key resolved by the locale catalog."
+  },
+  {
+    "file": "components/PersonalNotes.tsx",
+    "line": 301,
+    "text": "profile.savePersonalization",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:title",
+    "kind": "internal",
+    "reason": "Message key resolved by the locale catalog."
+  },
+  {
+    "file": "components/PersonalNotes.tsx",
+    "line": 322,
+    "text": "link",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:accessibilityRole/JsxAttributes",
+    "kind": "internal",
+    "reason": "React Native accessibility role."
+  },
+  {
+    "file": "components/PersonalNotes.tsx",
+    "line": 344,
+    "text": "notes.error",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Message key resolved by the locale catalog."
+  },
+  {
+    "file": "components/PersonalNotes.tsx",
+    "line": 346,
+    "text": "notes.invalidLink",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/CallExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Message key resolved by the locale catalog."
+  },
+  {
+    "file": "components/PersonalNotes.tsx",
+    "line": 347,
+    "text": "notes.openError",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/CallExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Message key resolved by the locale catalog."
+  },
+  {
+    "file": "lib/personal-notes.ts",
+    "line": 3,
+    "text": "cresum_personal_notes_v1",
+    "context": "StringLiteral/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Versioned local storage key."
+  },
+  {
+    "file": "lib/personal-notes.ts",
+    "line": 22,
+    "text": "Invalid notes document",
+    "context": "StringLiteral/CallExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "Internal validation error. Note loading and backup show localized messages."
+  },
+  {
+    "file": "lib/personal-notes.ts",
+    "line": 47,
+    "text": "Invalid note",
+    "context": "StringLiteral/CallExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "Internal validation error. The editor shows a localized operation error."
+  },
+  {
+    "file": "lib/personal-notes.ts",
+    "line": 57,
+    "text": "Notes storage is full",
+    "context": "StringLiteral/CallExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "Internal storage limit error. The editor shows a localized operation error."
+  },
+  {
+    "file": "lib/personal-notes.ts",
+    "line": 60,
+    "text": "Could not verify saved note",
+    "context": "StringLiteral/CallExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "Internal storage error. The editor shows a localized operation error."
+  },
+  {
+    "file": "components/PersonalNotes.tsx",
+    "line": 154,
+    "text": "`[${label}](${target})`",
+    "context": "TemplateExpression/VariableDeclaration/VariableDeclarationList/FirstStatement/Block",
+    "kind": "internal",
+    "reason": "Formatting syntax around user-authored text and a validated URL."
   }
 ]

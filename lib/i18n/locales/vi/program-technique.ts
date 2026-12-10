@@ -1,4 +1,12 @@
 export default {
+  'notes.title': 'Ghi chú cá nhân',
+  'notes.bold': 'In đậm',
+  'notes.italic': 'In nghiêng',
+  'notes.list': 'Danh sách dấu đầu dòng',
+  'notes.link': 'Liên kết',
+  'notes.error': 'Không thể tải hoặc lưu ghi chú. Hãy thử lại.',
+  'notes.invalidLink': 'Nhập liên kết HTTP hoặc HTTPS hợp lệ.',
+  'notes.openError': 'Không thể mở liên kết.',
   'plan.baselineStart': 'Đầu chương trình',
   'plan.baselineCurrent': 'Buổi tập này',
   'plan.baselineChange': 'Thay đổi so với ban đầu',

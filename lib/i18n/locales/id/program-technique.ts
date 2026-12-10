@@ -1,4 +1,12 @@
 export default {
+  'notes.title': 'Catatan pribadi',
+  'notes.bold': 'Tebal',
+  'notes.italic': 'Miring',
+  'notes.list': 'Daftar berpoin',
+  'notes.link': 'Tautan',
+  'notes.error': 'Catatan tidak dapat dimuat atau disimpan. Coba lagi.',
+  'notes.invalidLink': 'Masukkan tautan HTTP atau HTTPS yang valid.',
+  'notes.openError': 'Tautan tidak dapat dibuka.',
   'plan.baselineStart': 'Awal program',
   'plan.baselineCurrent': 'Latihan ini',
   'plan.baselineChange': 'Perubahan sejak awal',

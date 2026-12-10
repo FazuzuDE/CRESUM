@@ -57,6 +57,13 @@ branded header and dock remain available while editing. The entire width of
 each editable row is a tap target. The date wheel uses bounded scrollers in
 the embedded Expo Go and Android fallback.
 
+## Personal notes
+
+Use a collapsible card in exercise details and the program schedule. Editing
+uses the shared text field and buttons. Keep plain entry available before
+applying optional formatting. Links are visibly underlined, have a link role
+and open only on press. Wrap controls and respect system text size.
+
 ## Program start comparison
 
 Place the comparison beside the set log in Workout and saved-session details.

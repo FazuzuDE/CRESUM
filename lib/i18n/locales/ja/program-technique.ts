@@ -1,4 +1,13 @@
 export default {
+  'notes.title': '個人メモ',
+  'notes.bold': '太字',
+  'notes.italic': '斜体',
+  'notes.list': '箇条書き',
+  'notes.link': 'リンク',
+  'notes.error':
+    'メモを読み込めなかったか、保存できませんでした。もう一度お試しください。',
+  'notes.invalidLink': '有効な HTTP または HTTPS のリンクを入力してください。',
+  'notes.openError': 'リンクを開けませんでした。',
   'plan.baselineStart': 'プログラム開始時',
   'plan.baselineCurrent': '今回のワークアウト',
   'plan.baselineChange': '開始時からの変化',

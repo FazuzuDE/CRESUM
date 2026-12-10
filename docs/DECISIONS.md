@@ -1,5 +1,12 @@
 # CRESUM Decision Log
 
+## 2026-12-10 — Formatted personal notes
+
+Add optional notes to exercise details and the installed program schedule.
+Keep plain entry and add bold, italic, bullets and explicit web links. Save
+notes locally with full backup and reset support. Physical-device acceptance
+is pending.
+
 ## 2026-12-10 — Program start comparison
 
 Compare the first ordinary working set in Workout and saved-session details

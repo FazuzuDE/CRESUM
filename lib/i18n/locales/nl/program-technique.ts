@@ -1,4 +1,13 @@
 export default {
+  'notes.title': 'Persoonlijke notities',
+  'notes.bold': 'Vet',
+  'notes.italic': 'Cursief',
+  'notes.list': 'Opsomming',
+  'notes.link': 'Koppeling',
+  'notes.error':
+    'De notities konden niet worden geladen of opgeslagen. Probeer het opnieuw.',
+  'notes.invalidLink': 'Voer een geldige HTTP- of HTTPS-link in.',
+  'notes.openError': 'De link kon niet worden geopend.',
   'plan.baselineStart': 'Begin van het programma',
   'plan.baselineCurrent': 'Deze training',
   'plan.baselineChange': 'Verandering sinds het begin',

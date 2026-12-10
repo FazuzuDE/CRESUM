@@ -1,4 +1,13 @@
 export default {
+  'notes.title': 'Personliga anteckningar',
+  'notes.bold': 'Fetstil',
+  'notes.italic': 'Kursiv',
+  'notes.list': 'Punktlista',
+  'notes.link': 'Länk',
+  'notes.error':
+    'Anteckningarna kunde inte läsas in eller sparas. Försök igen.',
+  'notes.invalidLink': 'Ange en giltig HTTP- eller HTTPS-länk.',
+  'notes.openError': 'Länken kunde inte öppnas.',
   'plan.baselineStart': 'Programmets början',
   'plan.baselineCurrent': 'Det här passet',
   'plan.baselineChange': 'Förändring sedan start',

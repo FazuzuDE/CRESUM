@@ -1,4 +1,12 @@
 export default {
+  'notes.title': 'Personlige noter',
+  'notes.bold': 'Fed',
+  'notes.italic': 'Kursiv',
+  'notes.list': 'Punktliste',
+  'notes.link': 'Weblink',
+  'notes.error': 'Noterne kunne ikke indlæses eller gemmes. Prøv igen.',
+  'notes.invalidLink': 'Indtast et gyldigt HTTP- eller HTTPS-link.',
+  'notes.openError': 'Linket kunne ikke åbnes.',
   'plan.baselineStart': 'Programmets start',
   'plan.baselineCurrent': 'Denne træning',
   'plan.baselineChange': 'Ændring siden start',

@@ -1,4 +1,12 @@
 export default {
+  'notes.title': '个人笔记',
+  'notes.bold': '粗体',
+  'notes.italic': '斜体',
+  'notes.list': '项目符号列表',
+  'notes.link': '链接',
+  'notes.error': '无法加载或保存笔记。请重试。',
+  'notes.invalidLink': '请输入有效的 HTTP 或 HTTPS 链接。',
+  'notes.openError': '无法打开链接。',
   'plan.baselineStart': '计划开始时',
   'plan.baselineCurrent': '本次训练',
   'plan.baselineChange': '与开始时相比的变化',

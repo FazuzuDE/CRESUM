@@ -1,4 +1,12 @@
 export default {
+  'notes.title': 'Notes personnelles',
+  'notes.bold': 'Gras',
+  'notes.italic': 'Italique',
+  'notes.list': 'Liste à puces',
+  'notes.link': 'Lien',
+  'notes.error': 'Impossible de charger ou d’enregistrer les notes. Réessayez.',
+  'notes.invalidLink': 'Saisissez un lien HTTP ou HTTPS valide.',
+  'notes.openError': 'Impossible d’ouvrir le lien.',
   'plan.baselineStart': 'Début du programme',
   'plan.baselineCurrent': 'Cette séance',
   'plan.baselineChange': 'Écart depuis le début',

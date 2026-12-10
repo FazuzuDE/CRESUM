@@ -1,4 +1,12 @@
 export default {
+  'notes.title': '개인 메모',
+  'notes.bold': '굵게',
+  'notes.italic': '기울임꼴',
+  'notes.list': '글머리 기호 목록',
+  'notes.link': '링크',
+  'notes.error': '메모를 불러오거나 저장할 수 없습니다. 다시 시도하세요.',
+  'notes.invalidLink': '유효한 HTTP 또는 HTTPS 링크를 입력하세요.',
+  'notes.openError': '링크를 열 수 없습니다.',
   'plan.baselineStart': '프로그램 시작 시점',
   'plan.baselineCurrent': '이번 운동',
   'plan.baselineChange': '시작 대비 변화',

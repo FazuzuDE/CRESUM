@@ -1,4 +1,13 @@
 export default {
+  'notes.title': 'Persönliche Notizen',
+  'notes.bold': 'Fett',
+  'notes.italic': 'Kursiv',
+  'notes.list': 'Aufzählung',
+  'notes.link': 'Link',
+  'notes.error':
+    'Die Notizen konnten nicht geladen oder gespeichert werden. Versuche es erneut.',
+  'notes.invalidLink': 'Gib einen gültigen HTTP- oder HTTPS-Link ein.',
+  'notes.openError': 'Der Link konnte nicht geöffnet werden.',
   'plan.baselineStart': 'Programmbeginn',
   'plan.baselineCurrent': 'Dieses Training',
   'plan.baselineChange': 'Änderung seit Beginn',

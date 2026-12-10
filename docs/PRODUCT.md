@@ -27,6 +27,13 @@ training from their local history. These are approved product requirements,
 not a statement of current availability. See
 [scope and acceptance criteria](COMPETITIVE_ROADMAP.md#follow-up--approved-2026-12-06).
 
+## Personal notes for exercises and programs
+
+A note belongs to an exact exercise variant or to an installed training
+program. Open it from exercise details or the program schedule. Plain
+text works without formatting and optional controls add bold, italics,
+bullets and web links. Notes are saved offline and included in full backups.
+
 ## Compare performance with program start
 
 During a program workout and in its History detail, show the first comparable

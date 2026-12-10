@@ -1,4 +1,12 @@
 export default {
+  'notes.title': 'ذاتی نوٹس',
+  'notes.bold': 'موٹا متن',
+  'notes.italic': 'ترچھا متن',
+  'notes.list': 'نکاتی فہرست',
+  'notes.link': 'لنک',
+  'notes.error': 'نوٹس لوڈ یا محفوظ نہیں ہو سکے۔ دوبارہ کوشش کریں۔',
+  'notes.invalidLink': 'درست HTTP یا HTTPS لنک درج کریں۔',
+  'notes.openError': 'لنک نہیں کھل سکا۔',
   'plan.baselineStart': 'پروگرام کا آغاز',
   'plan.baselineCurrent': 'یہ ورزش',
   'plan.baselineChange': 'آغاز سے تبدیلی',
