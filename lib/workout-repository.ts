@@ -2,11 +2,11 @@ import { isDeloadWeek } from './training-programs/deload';
 import { isProgramPhaseSnapshot } from './training-programs/phases';
 import { validPlanOrigin } from './workout-sharing/import';
 import { validLocalDate } from './training-programs/assignment';
-import type { ProgramSlotContext } from './workout-model';
 import { defaultTemplates } from './workout-catalog';
 import {
   isSetType,
   isSessionEffort,
+  type ProgramSlotContext,
   type SetRepeatUndo,
   WorkoutSession,
   WorkoutState,
