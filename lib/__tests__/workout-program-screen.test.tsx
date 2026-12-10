@@ -18,6 +18,7 @@ import { defaultTemplates, exerciseLibrary } from '../workout-catalog';
 import { appendExercise, finishWorkout, startWorkout } from '../workout-engine';
 import { findExercise } from '../exercise-library';
 import type { WorkoutSession } from '../workout-model';
+import { moveWorkoutStation } from '../training-programs/exercise-order';
 import { isPressable } from './pressable';
 import { editWorkoutSet } from './set-entry-fixture';
 
@@ -84,6 +85,74 @@ const choices = (view: ReturnType<typeof create>) =>
     .filter((node: { props: { accessibilityLabel?: string } }) =>
       node.props.accessibilityLabel?.startsWith('Select exercise '),
     );
+
+it('asks for exercise order scope and leaves the program order unchanged on cancel', async () => {
+  const template = defaultTemplates[0];
+  const initial = {
+    ...initialSession(),
+    programSlot: {
+      assignmentId: 'schedule',
+      weekIndex: 0,
+      slotIndex: 0,
+      date: '2026-12-10',
+    },
+  };
+  const save = jest.fn();
+  function ProgramHarness() {
+    const [session, update] = useState<WorkoutSession>(initial);
+    return (
+      <Workout
+        session={session}
+        history={[]}
+        update={update}
+        finish={() => {}}
+        busy={false}
+        programOrderTemplate={template}
+        saveExerciseOrder={async (move, future) => {
+          save(future);
+          update((current) => moveWorkoutStation(current, move));
+          return true;
+        }}
+      />
+    );
+  }
+  let view!: ReturnType<typeof create>;
+  act(() => {
+    view = create(<ProgramHarness />);
+  });
+  const button = (title: string) =>
+    view.root
+      .findAllByType(AppButton)
+      .find((node: { props: { title: string } }) => node.props.title === title);
+  const session = () =>
+    view.root.findByType(Workout).props.session as WorkoutSession;
+  const moveDown = () =>
+    act(() =>
+      choices(view)[0].props.onAccessibilityAction({
+        nativeEvent: { actionName: 'moveDown' },
+      }),
+    );
+  try {
+    act(() => pressable(view, 'All exercises')?.props.onPress());
+    moveDown();
+    expect(session()).toBe(initial);
+    act(() => button('Cancel').props.onPress());
+    expect(save).not.toHaveBeenCalled();
+    expect(session()).toBe(initial);
+    moveDown();
+    await act(async () => button('This workout only').props.onPress());
+    expect(save).toHaveBeenLastCalledWith(false);
+    expect(session().exercises[0].id).toBe(initial.exercises[1].id);
+    moveDown();
+    await act(async () =>
+      button('This workout and future sessions').props.onPress(),
+    );
+    expect(save).toHaveBeenLastCalledWith(true);
+    expect(session().exercises[0].id).toBe(initial.exercises[0].id);
+  } finally {
+    act(() => view.unmount());
+  }
+});
 
 it('shows only the current exercise until the program is explicitly expanded', () => {
   let view: ReturnType<typeof create>;

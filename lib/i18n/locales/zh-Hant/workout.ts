@@ -1,4 +1,8 @@
 export default {
+  'workout.orderFutureScope':
+    '此順序適用於計畫中同一訓練日、同一階段的後續訓練。',
+  'workout.orderThisSession': '僅本次訓練',
+  'workout.orderFutureSessions': '本次及後續訓練',
   'entry.undoRepeat': '復原複製組數值',
   'workout.liveExtendRest': '增加 30 秒',
   'plates.title': '槓片計算機',

@@ -8,6 +8,10 @@ import type {
 } from '../workout-model';
 import { findExercise } from '../exercise-library';
 import { AppError } from '../app-error';
+import {
+  projectProgramExerciseOrder,
+  type ProgramExerciseOrder,
+} from './exercise-order';
 export const localDate = (date = new Date()): string =>
   `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`;
 export const weekdayOffset = (date: Date): number => (date.getDay() + 6) % 7;
@@ -153,6 +157,7 @@ export const templateForProgramSlot = (
   a: ProgramAssignment,
   templates: readonly WorkoutTemplate[],
   slot: ProjectedProgramSlot,
+  orders?: readonly ProgramExerciseOrder[],
 ): WorkoutTemplate => {
   const dayIndex = a.templates.findIndex((t) => t.id === slot.templateId);
   const expected = a.templates[dayIndex];
@@ -198,8 +203,40 @@ export const templateForProgramSlot = (
       ...m,
       sets: Math.min(m.sets, a.program.firstSessionSetCap!),
     }));
-  return template;
+  return projectProgramExerciseOrder(template, slot.context, orders);
 };
+
+export function programOrderTemplate(
+  assignment: ProgramAssignment | null,
+  session: WorkoutSession | null,
+  templates: readonly WorkoutTemplate[],
+  orders?: readonly ProgramExerciseOrder[],
+): WorkoutTemplate | undefined {
+  const context = session?.programSlot;
+  if (
+    !assignment ||
+    !session ||
+    !context ||
+    assignment.id !== context.assignmentId
+  )
+    return;
+  const slot = projectProgramWeek(assignment, [], context.date).slots[
+    context.slotIndex
+  ];
+  if (
+    !slot ||
+    slot.templateId !== session.templateId ||
+    slot.date !== context.date ||
+    slot.context.weekIndex !== context.weekIndex ||
+    slot.context.phase?.id !== context.phase?.id
+  )
+    return;
+  try {
+    return templateForProgramSlot(assignment, templates, slot, orders);
+  } catch {
+    return undefined;
+  }
+}
 export const adjustProgramSchedule = (
   program: ProgramDefinition,
   offsets: number[],

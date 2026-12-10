@@ -4,6 +4,7 @@ import { localCalendarDay, workoutCompletionDay } from './workout-time';
 import { filterProgressWorkouts } from './progress-periods';
 import { exerciseIdsMatch } from './workout-engine';
 import type { ProgramAssignment } from './training-programs/assignment';
+import type { ProgramExerciseOrder } from './training-programs/exercise-order';
 import {
   addCalendarDays,
   localDate,
@@ -75,6 +76,7 @@ export function projectHomeProgram(
   history: WorkoutSession[],
   templates: WorkoutTemplate[],
   now: number,
+  exerciseOrders?: readonly ProgramExerciseOrder[],
 ) {
   if (!assignment || assignment.scheduleSkipped) return null;
   const today = localDate(new Date(now));
@@ -96,7 +98,7 @@ export function projectHomeProgram(
       slot,
       isToday,
       details: templateDetails(
-        templateForProgramSlot(assignment, templates, slot),
+        templateForProgramSlot(assignment, templates, slot, exerciseOrders),
       ),
     };
   } catch {

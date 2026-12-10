@@ -1,4 +1,8 @@
 export default {
+  'workout.orderFutureScope':
+    '같은 프로그램 요일과 단계의 이후 세션에 이 순서가 적용됩니다.',
+  'workout.orderThisSession': '이번 운동에만 적용',
+  'workout.orderFutureSessions': '이번 운동과 이후 세션에 적용',
   'entry.undoRepeat': '세트 복사 실행 취소',
   'workout.liveExtendRest': '30초 추가',
   'plates.title': '원판 계산기',

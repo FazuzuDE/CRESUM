@@ -30,6 +30,10 @@ import { isCardioTimer } from './cardio-timer';
 import { isGymProfile, isGymProfiles } from './gym-profiles';
 import { validWorkoutSupersets } from './workout-supersets';
 import { readWorkoutTime } from './workout-time';
+import {
+  isProgramExerciseOrder,
+  programOrderKey,
+} from './training-programs/exercise-order';
 
 // Stable on-device identifiers survive the CRESUM rebrand; renaming them
 // without a data migration would hide existing workouts and history.
@@ -489,6 +493,15 @@ function normalize(value: unknown, legacy = false): WorkoutState {
   )
     return invalid();
   const deloadWeeks = value.deloadWeeks;
+  const programExerciseOrders = value.programExerciseOrders;
+  if (
+    programExerciseOrders !== undefined &&
+    (!Array.isArray(programExerciseOrders) ||
+      !programExerciseOrders.every(isProgramExerciseOrder) ||
+      new Set(programExerciseOrders.map(programOrderKey)).size !==
+        programExerciseOrders.length)
+  )
+    return invalid();
   if (
     deloadWeeks !== undefined &&
     (!Array.isArray(deloadWeeks) ||
@@ -526,6 +539,7 @@ function normalize(value: unknown, legacy = false): WorkoutState {
     schemaVersion: value.schemaVersion,
     ...(gyms === undefined ? {} : { gyms }),
     ...(deloadWeeks === undefined ? {} : { deloadWeeks }),
+    ...(programExerciseOrders === undefined ? {} : { programExerciseOrders }),
     ...(value.programInstallations === undefined
       ? {}
       : {

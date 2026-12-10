@@ -17,6 +17,7 @@ import {
 import { radius, spacing, typography } from '@/lib/theme';
 import { storedWeight } from '@/lib/weight-units';
 import type { ProgramAssignment } from '@/lib/training-programs/assignment';
+import type { ProgramExerciseOrder } from '@/lib/training-programs/exercise-order';
 import {
   deloadTargets,
   deloadWeekFor,
@@ -32,6 +33,7 @@ import type { WorkoutSession, WorkoutTemplate } from '@/lib/workout-model';
 
 interface Props {
   assignment: ProgramAssignment;
+  exerciseOrders?: readonly ProgramExerciseOrder[];
   history: readonly WorkoutSession[];
   activeWorkout: WorkoutSession | null;
   templates: WorkoutTemplate[];
@@ -70,6 +72,7 @@ export function DeloadWeekEditor(props: Props) {
 
 function DeloadWeekForm({
   assignment,
+  exerciseOrders,
   history,
   activeWorkout,
   templates,
@@ -111,7 +114,7 @@ function DeloadWeekForm({
     let targets: ReturnType<typeof deloadTargets> | undefined;
     try {
       targets = deloadTargets(
-        templateForProgramSlot(assignment, templates, slot),
+        templateForProgramSlot(assignment, templates, slot, exerciseOrders),
       );
     } catch {
       return { slot, rows: [], changes: [], conflict: true };

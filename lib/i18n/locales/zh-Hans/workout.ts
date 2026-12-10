@@ -1,4 +1,8 @@
 export default {
+  'workout.orderFutureScope':
+    '此顺序适用于计划中同一训练日、同一阶段的后续训练。',
+  'workout.orderThisSession': '仅本次训练',
+  'workout.orderFutureSessions': '本次及后续训练',
   'entry.undoRepeat': '撤销复制组数值',
   'workout.liveExtendRest': '增加 30 秒',
   'plates.title': '杠铃片计算器',

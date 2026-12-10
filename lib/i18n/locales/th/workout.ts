@@ -1,4 +1,8 @@
 export default {
+  'workout.orderFutureScope':
+    'ลำดับนี้ใช้กับการฝึกครั้งต่อ ๆ ไปของวันและช่วงเดียวกันในโปรแกรม',
+  'workout.orderThisSession': 'เฉพาะการฝึกครั้งนี้',
+  'workout.orderFutureSessions': 'การฝึกครั้งนี้และครั้งต่อ ๆ ไป',
   'entry.undoRepeat': 'เลิกทำการคัดลอกเซ็ต',
   'workout.liveExtendRest': 'เพิ่ม ๓๐ วินาที',
   'plates.title': 'ตัวคำนวณแผ่นน้ำหนัก',

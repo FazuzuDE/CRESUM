@@ -1,4 +1,8 @@
 export default {
+  'workout.orderFutureScope':
+    'Rækkefølgen bruges til kommende pas på samme programdag og i samme fase.',
+  'workout.orderThisSession': 'Kun denne træning',
+  'workout.orderFutureSessions': 'Denne træning og kommende pas',
   'entry.undoRepeat': 'Fortryd gentagelse',
   'workout.liveExtendRest': 'Tilføj 30 sek.',
   'plates.title': 'Vægtskiveberegner',

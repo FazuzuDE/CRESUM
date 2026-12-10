@@ -29,17 +29,26 @@ import {
 
 import { Gesture, GestureDetector } from 'react-native-gesture-handler';
 import * as Haptics from 'expo-haptics';
-import { moveWorkoutExercise, setCurrentExercise } from '@/lib/workout-engine';
+import { setCurrentExercise } from '@/lib/workout-engine';
+import {
+  futureExerciseOrder,
+  moveWorkoutStation,
+  type WorkoutOrderMove,
+} from '@/lib/training-programs/exercise-order';
 import { cardioElapsed } from '@/lib/cardio-timer';
 import { workoutExerciseLabel, workoutMuscleLabel } from '@/lib/i18n/catalog';
 import {
   isSetComplete,
   WorkoutExercise,
   WorkoutSession,
+  type WorkoutTemplate,
 } from '@/lib/workout-model';
 import { cardShadow, radius, spacing, typography } from '@/lib/theme';
 import type { ProgramScroll } from './useProgramScroll';
 import { useLocalization } from './LocalizationProvider';
+import { AppButton } from './AppButton';
+import { GlassDialog } from './GlassDialog';
+import { ContentScrollView } from './ContentScrollView';
 
 type Update = (transform: (session: WorkoutSession) => WorkoutSession) => void;
 type Layout = { y: number; height: number; width: number };
@@ -65,12 +74,19 @@ export function WorkoutProgram({
   busy,
   update: sourceUpdate,
   scroll,
+  programOrderTemplate,
+  saveExerciseOrder,
 }: {
   session: WorkoutSession;
   now: number;
   busy: boolean;
   update: Update;
   scroll: ProgramScroll;
+  programOrderTemplate?: WorkoutTemplate;
+  saveExerciseOrder?: (
+    move: WorkoutOrderMove,
+    future: boolean,
+  ) => Promise<boolean>;
 }) {
   const s = useStyles();
   const session = projectProgramSession(sourceSession);
@@ -78,9 +94,51 @@ export function WorkoutProgram({
     sourceUpdate((current) => applyProgramProjection(current, transform));
   const { t, locale } = useLocalization();
   const [expanded, setExpanded] = useState(false);
+  const [pendingMove, setPendingMove] = useState<WorkoutOrderMove>();
+  const [savingMove, setSavingMove] = useState(false);
+  const [moveError, setMoveError] = useState(false);
   const suppressTapRef = useRef(0);
   const index = session.currentExerciseIndex;
   const exercise = session.exercises[index];
+  const announceMove = (move: WorkoutOrderMove) =>
+    AccessibilityInfo.announceForAccessibility(
+      t('workout.moved', {
+        index: move.targetIndex + 1,
+        total: move.order.length,
+      }),
+    );
+  const requestMove = (move: WorkoutOrderMove) => {
+    if (programOrderTemplate && saveExerciseOrder) {
+      setMoveError(false);
+      setPendingMove(move);
+      return;
+    }
+    sourceUpdate((current) => moveWorkoutStation(current, move));
+    announceMove(move);
+  };
+  const saveMove = async (future: boolean) => {
+    if (!pendingMove || !saveExerciseOrder || busy || savingMove) return;
+    setSavingMove(true);
+    setMoveError(false);
+    try {
+      if (await saveExerciseOrder(pendingMove, future)) {
+        announceMove(pendingMove);
+        setPendingMove(undefined);
+      } else setMoveError(true);
+    } catch {
+      setMoveError(true);
+    } finally {
+      setSavingMove(false);
+    }
+  };
+  const canSaveFuture =
+    pendingMove &&
+    programOrderTemplate &&
+    futureExerciseOrder(
+      sourceSession,
+      moveWorkoutStation(sourceSession, pendingMove),
+      programOrderTemplate,
+    );
   return (
     <>
       <View style={s.top}>
@@ -116,8 +174,49 @@ export function WorkoutProgram({
           scroll={scroll}
           suppressTapRef={suppressTapRef}
           onSelect={() => setExpanded(false)}
+          onMove={requestMove}
         />
       )}
+      {pendingMove ? (
+        <GlassDialog
+          onClose={() => {
+            if (!savingMove) setPendingMove(undefined);
+          }}
+        >
+          <ContentScrollView>
+            <Text style={s.position} accessibilityRole="header">
+              {t('workout.allExercises')}
+            </Text>
+            {canSaveFuture ? (
+              <Text style={s.position}>{t('workout.orderFutureScope')}</Text>
+            ) : null}
+            {moveError ? (
+              <Text style={s.position} accessibilityRole="alert">
+                {t('error.workoutOperation')}
+              </Text>
+            ) : null}
+            <AppButton
+              title={t('workout.orderThisSession')}
+              onPress={() => void saveMove(false)}
+              disabled={busy || savingMove}
+            />
+            {canSaveFuture ? (
+              <AppButton
+                title={t('workout.orderFutureSessions')}
+                onPress={() => void saveMove(true)}
+                disabled={busy || savingMove}
+              />
+            ) : null}
+            <AppButton
+              title={t('common.cancel')}
+              secondary
+              swipeBack
+              onPress={() => setPendingMove(undefined)}
+              disabled={savingMove}
+            />
+          </ContentScrollView>
+        </GlassDialog>
+      ) : null}
     </>
   );
 }
@@ -130,6 +229,7 @@ function ProgramList({
   scroll,
   suppressTapRef,
   onSelect,
+  onMove,
 }: {
   session: WorkoutSession;
   now: number;
@@ -138,6 +238,7 @@ function ProgramList({
   scroll: ProgramScroll;
   suppressTapRef: RefObject<number>;
   onSelect: () => void;
+  onMove: (move: WorkoutOrderMove) => void;
 }) {
   const s = useStyles();
   const { t } = useLocalization();
@@ -147,10 +248,10 @@ function ProgramList({
   }, [t]);
   const orderKey = JSON.stringify(session.exercises.map((item) => item.id));
   const ids = useMemo(() => JSON.parse(orderKey) as string[], [orderKey]);
-  const latest = useRef({ update, onSelect });
+  const latest = useRef({ update, onSelect, onMove });
   useLayoutEffect(() => {
-    latest.current = { update, onSelect };
-  }, [update, onSelect]);
+    latest.current = { update, onSelect, onMove };
+  }, [update, onSelect, onMove]);
   const layouts = useRef(new Map<string, Layout>());
   const drag = useRef<Drag | null>(null);
   const mountedRef = useRef(true);
@@ -288,27 +389,16 @@ function ProgramList({
       const held = drag.current;
       if (!mountedRef.current || !held || held.id !== owner) return;
       if (success && !busy && held.from !== held.target) {
-        latest.current.update((current) => {
-          if (
-            current.id !== session.id ||
-            current.exercises.length !== held.order.length ||
-            current.exercises.some(
-              (item, index) => item.id !== held.order[index],
-            )
-          )
-            return current;
-          return moveWorkoutExercise(current, held.id, held.target);
+        latest.current.onMove({
+          sessionId: session.id,
+          order: held.order,
+          exerciseId: held.id,
+          targetIndex: held.target,
         });
-        AccessibilityInfo.announceForAccessibility(
-          translate.current('workout.moved', {
-            index: held.target + 1,
-            total: ids.length,
-          }),
-        );
       }
       cancel();
     },
-    [busy, cancel, ids, session.id],
+    [busy, cancel, session.id],
   );
   const select = useCallback(
     (id: string, nonPointer = false) => {
@@ -334,18 +424,13 @@ function ProgramList({
       if (!mountedRef.current || busy || drag.current) return;
       const target = ids.indexOf(id) + direction;
       if (target < 0 || target >= ids.length) return;
-      latest.current.update((current) =>
-        current.id === session.id
-          ? moveWorkoutExercise(current, id, target)
-          : current,
-      );
+      latest.current.onMove({
+        sessionId: session.id,
+        order: ids,
+        exerciseId: id,
+        targetIndex: target,
+      });
       lightHaptic();
-      AccessibilityInfo.announceForAccessibility(
-        translate.current('workout.moved', {
-          index: target + 1,
-          total: ids.length,
-        }),
-      );
     },
     [busy, ids, session.id],
   );

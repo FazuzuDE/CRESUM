@@ -1,4 +1,8 @@
 export default {
+  'workout.orderFutureScope':
+    'Ordinea se aplică sesiunilor viitoare din aceeași zi și fază a programului.',
+  'workout.orderThisSession': 'Doar acest antrenament',
+  'workout.orderFutureSessions': 'Acest antrenament și sesiunile viitoare',
   'entry.undoRepeat': 'Anulează copierea setului',
   'workout.liveExtendRest': 'Adaugă 30 de secunde',
   'plates.title': 'Calculator de discuri',

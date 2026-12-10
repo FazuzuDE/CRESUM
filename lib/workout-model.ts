@@ -173,6 +173,7 @@ export type WorkoutState = {
   deloadWeeks?: DeloadWeek[];
   schemaVersion: 1 | 2;
   programInstallations?: string[];
+  programExerciseOrders?: import('./training-programs/exercise-order').ProgramExerciseOrder[];
   exerciseRestSeconds?: Record<string, number>;
   activeWorkout: WorkoutSession | null;
   history: WorkoutSession[];

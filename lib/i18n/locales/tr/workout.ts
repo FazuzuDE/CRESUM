@@ -1,4 +1,8 @@
 export default {
+  'workout.orderFutureScope':
+    'Sıralama, programın aynı gününe ve aşamasına ait sonraki seanslarda geçerlidir.',
+  'workout.orderThisSession': 'Yalnızca bu antrenman',
+  'workout.orderFutureSessions': 'Bu antrenman ve sonraki seanslar',
   'entry.undoRepeat': 'Set kopyalamayı geri al',
   'workout.liveExtendRest': '30 sn ekle',
   'plates.title': 'Plaka hesaplayıcı',

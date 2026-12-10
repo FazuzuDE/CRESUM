@@ -1,4 +1,8 @@
 export default {
+  'workout.orderFutureScope':
+    'এই ক্রম একই প্রোগ্রাম-দিন ও পর্যায়ের পরবর্তী সেশনগুলোতে প্রযোজ্য।',
+  'workout.orderThisSession': 'শুধু এই ওয়ার্কআউট',
+  'workout.orderFutureSessions': 'এই ওয়ার্কআউট ও পরবর্তী সেশনগুলো',
   'entry.undoRepeat': 'আগের সেট অনুলিপি করা বাতিল করুন',
   'workout.liveExtendRest': '৩০ সেকেন্ড বাড়ান',
   'plates.title': 'ওজনের প্লেট ক্যালকুলেটর',

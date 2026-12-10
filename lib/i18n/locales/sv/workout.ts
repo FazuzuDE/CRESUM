@@ -1,4 +1,8 @@
 export default {
+  'workout.orderFutureScope':
+    'Ordningen gäller kommande pass på samma programdag och i samma fas.',
+  'workout.orderThisSession': 'Bara det här passet',
+  'workout.orderFutureSessions': 'Det här passet och framtida pass',
   'entry.undoRepeat': 'Ångra kopiering av set',
   'workout.liveExtendRest': 'Lägg till 30 sek.',
   'plates.title': 'Viktskivekalkylator',

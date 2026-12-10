@@ -1,4 +1,8 @@
 export default {
+  'workout.orderFutureScope':
+    'Η σειρά ισχύει για τις επόμενες προπονήσεις της ίδιας ημέρας και φάσης του προγράμματος.',
+  'workout.orderThisSession': 'Μόνο αυτή η προπόνηση',
+  'workout.orderFutureSessions': 'Αυτή η προπόνηση και οι επόμενες συνεδρίες',
   'entry.undoRepeat': 'Αναίρεση αντιγραφής σετ',
   'workout.liveExtendRest': 'Προσθήκη 30 δευτερολέπτων',
   'plates.title': 'Υπολογιστής δίσκων',

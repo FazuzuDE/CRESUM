@@ -1,4 +1,8 @@
 export default {
+  'workout.orderFutureScope':
+    'ఇదే కార్యక్రమ దినం, దశకు చెందిన రాబోయే సెషన్‌లకు ఈ క్రమం వర్తిస్తుంది.',
+  'workout.orderThisSession': 'ఈ వ్యాయామం మాత్రమే',
+  'workout.orderFutureSessions': 'ఈ వ్యాయామం మరియు రాబోయే సెషన్‌లు',
   'entry.undoRepeat': 'సెట్ కాపీని రద్దు చేయండి',
   'workout.liveExtendRest': '౩౦ సెకన్లు జోడించండి',
   'plates.title': 'వెయిట్ ప్లేట్ కాలిక్యులేటర్',

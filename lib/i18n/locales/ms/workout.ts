@@ -1,4 +1,8 @@
 export default {
+  'workout.orderFutureScope':
+    'Susunan ini digunakan untuk sesi akan datang pada hari dan fasa program yang sama.',
+  'workout.orderThisSession': 'Latihan ini sahaja',
+  'workout.orderFutureSessions': 'Latihan ini dan sesi akan datang',
   'entry.undoRepeat': 'Buat asal salinan set',
   'workout.liveExtendRest': 'Tambah 30 saat',
   'plates.title': 'Kalkulator plat beban',

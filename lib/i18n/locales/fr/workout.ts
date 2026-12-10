@@ -1,4 +1,8 @@
 export default {
+  'workout.orderFutureScope':
+    'L’ordre s’applique aux prochaines séances du même jour et de la même phase du programme.',
+  'workout.orderThisSession': 'Cette séance uniquement',
+  'workout.orderFutureSessions': 'Cette séance et les suivantes',
   'entry.undoRepeat': 'Annuler la copie de la série',
   'workout.liveExtendRest': 'Ajouter 30 s',
   'plates.title': 'Calculateur de disques',

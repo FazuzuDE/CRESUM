@@ -1,4 +1,8 @@
 export default {
+  'workout.orderFutureScope':
+    'Urutan ini berlaku untuk sesi mendatang pada hari dan fase program yang sama.',
+  'workout.orderThisSession': 'Hanya latihan ini',
+  'workout.orderFutureSessions': 'Latihan ini dan sesi berikutnya',
   'entry.undoRepeat': 'Urungkan penyalinan set',
   'workout.liveExtendRest': 'Tambah 30 detik',
   'plates.title': 'Kalkulator pelat beban',

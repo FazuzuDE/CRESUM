@@ -1,4 +1,8 @@
 export default {
+  'workout.orderFutureScope':
+    'Järjestys koskee saman ohjelmapäivän ja vaiheen tulevia harjoituksia.',
+  'workout.orderThisSession': 'Vain tämä harjoitus',
+  'workout.orderFutureSessions': 'Tämä harjoitus ja tulevat harjoitukset',
   'entry.undoRepeat': 'Kumoa sarjan kopiointi',
   'workout.liveExtendRest': 'Lisää 30 s',
   'plates.title': 'Levypainolaskuri',

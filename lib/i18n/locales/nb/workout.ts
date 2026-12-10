@@ -1,4 +1,8 @@
 export default {
+  'workout.orderFutureScope':
+    'Rekkefølgen gjelder kommende økter på samme programdag og i samme fase.',
+  'workout.orderThisSession': 'Bare denne treningen',
+  'workout.orderFutureSessions': 'Denne treningen og kommende økter',
   'entry.undoRepeat': 'Angre kopiering av sett',
   'workout.liveExtendRest': 'Legg til 30 sek.',
   'plates.title': 'Vektskivekalkulator',

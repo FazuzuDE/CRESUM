@@ -1,4 +1,8 @@
 export default {
+  'workout.orderFutureScope':
+    'یہ ترتیب پروگرام کے اسی دن اور مرحلے کے آئندہ سیشنز پر لاگو ہوگی۔',
+  'workout.orderThisSession': 'صرف یہ ورزش',
+  'workout.orderFutureSessions': 'یہ ورزش اور آئندہ سیشن',
   'entry.undoRepeat': 'سیٹ کی نقل واپس لیں',
   'workout.liveExtendRest': '۳۰ سیکنڈ بڑھائیں',
   'plates.title': 'ویٹ پلیٹ کیلکولیٹر',
