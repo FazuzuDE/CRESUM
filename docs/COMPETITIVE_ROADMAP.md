@@ -1,5 +1,82 @@
 # Competitive development specification — approved 2026-11-26
 
+## Follow-up — approved 2026-12-10
+
+These eight refinements extend existing priorities and are approved for future
+delivery, not evidence of implementation or physical-device acceptance.
+
+### P0 — Adaptive 60/120 Hz interaction
+
+Extend P0.2 and the existing performance baseline. Measure frame pacing,
+scrolling, transition smoothness and input latency on physical iOS and Android
+devices at supported 60/120 Hz modes, including large histories. Respect system
+refresh policy, battery/thermal limits and Reduce Motion; do not force 120 Hz
+or assume every display supports it. Record device, build, observed refresh
+rate, dropped frames and energy impact. Retain the existing 60 Hz acceptance
+baseline; evaluate 120 Hz against its approximately 8.3 ms frame budget.
+
+### P0 — Workout change integrity
+
+Extend durable workout recovery and progression rather than replacing the
+store. Distinguish user, program, watch and recommendation changes. Preserve
+completed sets and actual values; automatic suggestions are reviewable and
+never silently modify logged work. Provide explicit confirmation and a safe
+undo for applied automatic changes, without overwriting subsequent user edits.
+Test conflicts, retries, offline recovery, stale suggestions and restart.
+Future watch integration must obey the same rules.
+
+### P1 — Exercise order scope
+
+Reuse existing workout and program ordering. When rearranging exercises during
+a program workout, offer current session only or future program sessions as an
+explicit choice. Preserve stable IDs, completed sets, timers and historical
+snapshots. Future changes affect only the selected program scope, not unrelated
+phases or past sessions. Test cancellation, grouped exercises, phase boundaries
+and persistence.
+
+### P1 — Program archive
+
+Allow hiding inactive programs and restoring them without deleting history,
+completion markers or reports. Keep archived program identity and metadata.
+Do not silently interrupt an active workout or program; require an explicit
+resolution if archiving conflicts with an active assignment. Test archive,
+restore, backup and offline access.
+
+### P1 — In-workout program baseline comparison
+
+Extend multi-phase programs and the completed-program report. Show the initial
+comparable logged weight/reps, current actual weight/reps and change for the
+same exercise variant within the assigned program. Distinguish planned targets
+from actuals and missing baselines from zero; preserve unit and set-type
+semantics. No retrospective mutation of history. Test substitutions, deload,
+phase transitions and missing comparable sets.
+
+### P1 — Formatted notes
+
+Extend existing exercise and program notes with emphasis, lists and links.
+Keep plain-text entry simple and compatible with existing notes, backups and
+supported sharing. Render links safely, require an explicit open action and
+avoid executable markup. User-authored content is not auto-translated. Test
+legacy notes, editing, offline use, accessibility and roundtrip.
+
+### P2 — CRESUM Wrapped refinement
+
+Extend the annual report approved on 2026-12-06, not a second analytics system.
+Recompute from current local history after additions, edits or deletion;
+support previous years, year-on-year comparison and a visible as-of date.
+Respect original workout time-zone semantics and honest missing data. Export
+individual cards only on explicit user action; no automatic publication.
+Test year boundaries, empty years, imports, corrected records and privacy.
+
+### P2 — Unified integrations center
+
+Reuse planned HealthKit, Health Connect, Strava and watch integrations in one
+settings area. Display connection status, permissions, errors and supported
+recovery actions per provider. Disconnection or denied permissions must not
+block offline Core. Do not imply unavailable integrations are connected; no
+new provider, data sharing or backend is authorized by this decision alone.
+Test revocation, offline state, partial permissions and duplicate prevention.
+
 The owner approved these priorities. Existing behavior was audited against
 [develop at `ced4a99`](https://github.com/FazuzuDE/CRESUM/commit/ced4a9982aa0df8eda8db11cc41ac87db38a7fca).
 The targets below guide future implementation. Physical-device acceptance
