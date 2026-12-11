@@ -584,6 +584,8 @@ export default {
       'rotacija trupa na spravi',
       'zakretanje trupa sjedeći na mašini',
       'sjedeće rotacije za kose trbušne mišiće',
+      'sjedeća rotacija trupa',
+      'okretanje trupa na spravi',
     ],
     'selectorized-preacher-curl': [
       'Scottov pregib na spravi',
@@ -609,6 +611,8 @@ export default {
       'sjedeće ekstenzije leđa na spravi',
       'opružanje trupa na spravi s naslonom',
       'sjedeća hiperekstenzija na spravi',
+      'opružanje leđa sjedeći na spravi',
+      'ekstenzija donjeg dijela leđa na mašini',
     ],
     'roller-reverse-hyperextension': [
       'obrnute hiperekstenzije s valjkom',
