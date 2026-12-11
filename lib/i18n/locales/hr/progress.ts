@@ -185,8 +185,8 @@ export default {
   'chart.curveSelected': 'Krivulja za {{measure}}: {{point}}',
   'chart.hint':
     'Dodirni krivulju za odabir stavke: {{item}}. Povuci gore ili dolje za promjenu odabrane stavke: {{item}}.',
-  'chart.next': 'Sljedeća stavka: {{item}}',
-  'chart.previous': 'Prethodna stavka: {{item}}',
+  'chart.next': 'Dalje: {{item}}',
+  'chart.previous': 'Natrag: {{item}}',
   'chart.viewSelected': 'Prikaži odabranu stavku: {{item}}',
   'chart.workout': 'trening',
   'chart.measurement': 'mjerenje',
