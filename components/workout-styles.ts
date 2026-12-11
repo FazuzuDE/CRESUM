@@ -1,5 +1,5 @@
 import { createThemedStyles } from '@/components/AppThemeProvider';
-import { radius, spacing, typography } from '@/lib/theme';
+import { radius, spacing, tempoColors, typography } from '@/lib/theme';
 export const useWorkoutStyles = createThemedStyles((colors) => ({
   valueCell: { justifyContent: 'center', alignItems: 'center' },
   valueText: {
@@ -172,6 +172,14 @@ export const useWorkoutStyles = createThemedStyles((colors) => ({
     ...typography.largeTitle,
     fontVariant: ['tabular-nums'],
     color: colors.primary,
+  },
+  tempoRestCard: { backgroundColor: tempoColors.background },
+  tempoRestHeading: { flexDirection: 'column', alignItems: 'stretch' },
+  tempoRestLabel: { color: tempoColors.text },
+  tempoTimer: {
+    color: tempoColors.accent,
+    fontSize: 56,
+    lineHeight: 62,
   },
   actionRow: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.xs },
   action: { flexGrow: 1, flexBasis: 120, minWidth: 0 },

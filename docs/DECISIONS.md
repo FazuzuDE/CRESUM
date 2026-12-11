@@ -1,5 +1,11 @@
 # CRESUM Decision Log
 
+## 2026-12-11 — Lime Tempo replaces BCA
+
+Apply the Stitch graphite and lime palette to the optional Home variant and its
+workout rest card. Reuse the saved BCA preference so existing selections stay
+active.
+
 ## 2026-12-11 — CRESUM Wrapped
 
 Add the approved dynamic annual report in Progress. Use local completed

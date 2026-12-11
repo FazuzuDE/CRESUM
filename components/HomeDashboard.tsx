@@ -70,7 +70,7 @@ import {
   type HomeTemplateDetails,
 } from '@/lib/home-dashboard';
 import type { WorkoutSession, WorkoutTemplate } from '@/lib/workout-model';
-import { radius, routeColors, spacing, typography } from '@/lib/theme';
+import { radius, tempoColors, spacing, typography } from '@/lib/theme';
 import { useLocalization } from './LocalizationProvider';
 import {
   formatWorkoutCompletion,
@@ -1411,7 +1411,7 @@ export function HomeDashboard({
 }
 
 const useStyles = createThemedStyles((colors) => ({
-  routeBackground: { backgroundColor: routeColors.background },
+  routeBackground: { backgroundColor: tempoColors.background },
   scheduleBackground: { backgroundColor: colors.background },
   routeComparison: {
     borderRadius: radius.xl,

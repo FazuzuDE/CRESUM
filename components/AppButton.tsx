@@ -10,7 +10,7 @@ import { useBackSwipeAction } from './BackSwipe';
 import type { ComponentProps } from 'react';
 import { Pressable, View } from 'react-native';
 
-import { spacing, typography } from '@/lib/theme';
+import { spacing, tempoColors, typography } from '@/lib/theme';
 
 export function AppButton({
   title,
@@ -30,6 +30,7 @@ export function AppButton({
   presentation = 'button',
   wordmark = false,
   swipeBack = false,
+  limeTempo = false,
 }: {
   title: string;
   accessibilityLabel?: string;
@@ -48,6 +49,7 @@ export function AppButton({
   presentation?: 'button' | 'row' | 'text' | 'choice' | 'settings';
   wordmark?: boolean;
   swipeBack?: boolean;
+  limeTempo?: boolean;
 }) {
   useBackSwipeAction(swipeBack ? { onPress, disabled } : undefined, 'inline');
   const colors = useAppColors();
@@ -77,6 +79,7 @@ export function AppButton({
         choice && s.choice,
         choice && (selected || highlighted) && s.highlighted,
         presentation === 'text' && s.textAction,
+        limeTempo && (secondary ? s.tempoSecondary : s.tempoPrimary),
         (pressed || (disabled && dimWhenDisabled)) && s.dim,
       ]}
     >
@@ -110,6 +113,8 @@ export function AppButton({
             presentation === 'text' && s.actionText,
             presentation === 'text' && !destructive && s.linkText,
             wordmark && s.wordmark,
+            limeTempo &&
+              (secondary ? s.tempoSecondaryText : s.tempoPrimaryText),
           ]}
         >
           {title}
@@ -163,6 +168,10 @@ const useStyles = createThemedStyles((colors) => ({
     textAlign: 'center',
     maxWidth: '100%',
   },
+  tempoPrimary: { backgroundColor: tempoColors.accent },
+  tempoSecondary: { backgroundColor: tempoColors.hero },
+  tempoPrimaryText: { color: tempoColors.actionInk },
+  tempoSecondaryText: { color: tempoColors.text },
   secondaryText: { color: colors.textPrimary },
   destructiveText: { color: colors.danger },
   row: {

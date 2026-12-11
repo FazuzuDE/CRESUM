@@ -1,10 +1,9 @@
 import { Pressable, StyleSheet, View } from 'react-native';
-import Svg, { Path } from 'react-native-svg';
 import {
   DirectionalIcon as Ionicons,
   LocalizedText as Text,
 } from './LayoutDirection';
-import { radius, routeColors, spacing, typography } from '@/lib/theme';
+import { radius, tempoColors, spacing, typography } from '@/lib/theme';
 import { useLocalization } from './LocalizationProvider';
 import { AppButton } from './AppButton';
 
@@ -33,22 +32,6 @@ export function HomeRouteHero({
   const { t } = useLocalization();
   return (
     <View testID="home-bca-hero" style={styles.hero}>
-      <View
-        pointerEvents="none"
-        importantForAccessibility="no-hide-descendants"
-        style={styles.art}
-      >
-        <Svg width={152} height={145} viewBox="0 0 152 145">
-          {[12, 25, 38, 51, 64, 77, 90].map((x) => (
-            <Path
-              key={x}
-              d={`M${x} -12c-25 28 16 37 25 61c9 27-25 35-34 65c-4 12 1 24 9 34`}
-              stroke={routeColors.contour}
-              fill="none"
-            />
-          ))}
-        </Svg>
-      </View>
       <Text style={styles.badge}>{state.badge}</Text>
       <Text accessibilityRole="header" style={styles.title}>
         {state.title}
@@ -71,7 +54,7 @@ export function HomeRouteHero({
           <Ionicons
             name="chevron-forward"
             size={15}
-            color={routeColors.accent}
+            color={tempoColors.accent}
           />
         </Pressable>
       ) : null}
@@ -89,7 +72,7 @@ export function HomeRouteHero({
         <Ionicons
           name="arrow-forward"
           size={18}
-          color={routeColors.actionInk}
+          color={tempoColors.actionInk}
         />
       </Pressable>
     </View>
@@ -118,7 +101,7 @@ export function HomeDesignSelector({
         onPress={() => onSelect('original')}
       />
       <AppButton
-        title="bca"
+        title="Lime Tempo"
         presentation="choice"
         disabled={disabled}
         selected={value === 'bca'}
@@ -133,26 +116,25 @@ export function HomeDesignSelector({
 
 const styles = StyleSheet.create({
   hero: {
-    backgroundColor: routeColors.hero,
-    borderColor: routeColors.border,
+    backgroundColor: tempoColors.hero,
+    borderColor: tempoColors.border,
     borderWidth: 1,
     borderRadius: radius.xl,
     padding: spacing.lg,
     gap: spacing.sm,
     overflow: 'hidden',
   },
-  art: { position: 'absolute', end: 0, top: 0 },
   badge: {
     ...typography.caption,
-    color: routeColors.accent,
+    color: tempoColors.accent,
     fontWeight: '700',
   },
-  title: { ...typography.title1, color: routeColors.text },
-  copy: { ...typography.subheadline, color: routeColors.copy },
+  title: { ...typography.largeTitle, color: tempoColors.text },
+  copy: { ...typography.subheadline, color: tempoColors.copy },
   link: {
     ...typography.footnote,
     fontWeight: '700',
-    color: routeColors.accent,
+    color: tempoColors.accent,
     flexShrink: 1,
   },
   preview: {
@@ -166,7 +148,7 @@ const styles = StyleSheet.create({
     padding: spacing.sm,
     minHeight: 48,
     borderRadius: radius.md,
-    backgroundColor: routeColors.accent,
+    backgroundColor: tempoColors.accent,
     flexDirection: 'row',
     justifyContent: 'center',
     alignItems: 'center',
@@ -174,19 +156,19 @@ const styles = StyleSheet.create({
   },
   buttonText: {
     ...typography.headline,
-    color: routeColors.actionInk,
+    color: tempoColors.actionInk,
     flexShrink: 1,
     textAlign: 'center',
   },
   track: {
     height: 6,
     borderRadius: radius.pill,
-    backgroundColor: routeColors.border,
+    backgroundColor: tempoColors.border,
     overflow: 'hidden',
   },
   fill: {
     height: '100%',
-    backgroundColor: routeColors.accent,
+    backgroundColor: tempoColors.accent,
     borderRadius: radius.pill,
   },
   dim: { opacity: 0.72 },
