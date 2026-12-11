@@ -159,7 +159,7 @@ type SearchDocument = { names: Field; equipment: Field; muscle: Field };
 // Preserve existing fuzzy matches in other interfaces. Use complete Hungarian
 // names and aliases there; include Hungarian token matching in Magyar.
 const defaultLocales = (Object.keys(localeRegistry) as AppLocale[]).filter(
-  (locale) => locale !== 'hu',
+  (locale) => locale !== 'hu' && locale !== 'hr',
 );
 function buildSearchDocuments(locales: readonly AppLocale[]) {
   const documents = new Map<string, SearchDocument>();
@@ -214,8 +214,17 @@ function buildSearchDocuments(locales: readonly AppLocale[]) {
 
 const documents = buildSearchDocuments(defaultLocales);
 const hungarianExact = buildSearchDocuments(['hu']);
+const croatianExact = buildSearchDocuments(['hr']);
+let croatianDocuments: Map<string, SearchDocument> | undefined;
 let hungarianDocuments: Map<string, SearchDocument> | undefined;
 function searchDocumentsFor(locale: AppLocale) {
+  // Use Croatian fuzzy matches in Hrvatski; use exact names elsewhere.
+  if (locale === 'hr') {
+    return (croatianDocuments ??= buildSearchDocuments([
+      ...defaultLocales,
+      'hr',
+    ]));
+  }
   if (locale !== 'hu') return documents;
   return (hungarianDocuments ??= buildSearchDocuments([
     ...defaultLocales,
@@ -268,13 +277,19 @@ export function exerciseSearchScore(
   const id = canonicalExerciseId(exerciseId);
   const document = id ? searchDocumentsFor(locale).get(id) : undefined;
   const exact = id && locale !== 'hu' ? hungarianExact.get(id) : undefined;
+  const exactCroatian =
+    id && locale !== 'hr' ? croatianExact.get(id) : undefined;
   const snapshot = snapshotName ? field([snapshotName]) : undefined;
   let best = 0;
   for (const value of query.values) {
     const snapshotScore = snapshot ? fieldScore(snapshot, value) : 0;
     if (snapshotScore) best = Math.max(best, 900 + snapshotScore);
     if (!document || !id) continue;
-    if (exact?.names.values.includes(value)) best = Math.max(best, 1000);
+    if (
+      exact?.names.values.includes(value) ||
+      exactCroatian?.names.values.includes(value)
+    )
+      best = Math.max(best, 1000);
     if (exact?.equipment.values.includes(value)) best = Math.max(best, 500);
     if (exact?.muscle.values.includes(value)) best = Math.max(best, 300);
     const nameScore = fieldScore(document.names, value);

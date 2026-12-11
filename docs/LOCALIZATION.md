@@ -1314,3 +1314,18 @@ language do not pick up Hungarian fragments.
 The Hungarian pack includes localized technique, equipment, attachments,
 muscles, search aliases, and the iOS QR camera prompt. Web, physical-device,
 and independent linguistic acceptance are tracked separately.
+
+## Croatian (hr)
+
+`Hrvatski` uses Croatian device tags, including `hr-HR` and `hr-BA`.
+Bosnian, Serbian and Montenegrin tags do not implicitly select Croatian.
+The package covers all 2,331 messages, including 864 technique messages,
+with aliases for all 136 exercises and the supported muscle/equipment
+catalog. Croatian fuzzy matching is scoped to the Croatian interface. Exact
+Croatian names and synonyms are also searchable in older locales.
+
+The localized iOS camera prompt applies to workout-plan QR scanning.
+Record browser, physical iPhone/Android and independent language review
+separately. Check the language picker, workout entry with `62,5` and legacy
+`62.5`, per-side technique cues, offline search, history, progress and
+program editing. Store listing localization is not part of this package.
