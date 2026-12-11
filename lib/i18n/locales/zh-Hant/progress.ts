@@ -1,4 +1,6 @@
 export default {
+  'wrapped.asOf': '截至 {{date}}',
+  'wrapped.export': '匯出卡片',
   'activity.title': '依類型檢視活動',
   'activity.strength': '肌力訓練',
   'activity.cardio': '有氧訓練',

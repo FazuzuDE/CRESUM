@@ -1,4 +1,6 @@
 export default {
+  'wrapped.asOf': 'Setakat {{date}}',
+  'wrapped.export': 'Eksport kad',
   'activity.title': 'Aktiviti mengikut jenis',
   'activity.strength': 'Latihan kekuatan',
   'activity.cardio': 'Latihan kardio',

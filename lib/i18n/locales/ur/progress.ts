@@ -1,4 +1,6 @@
 export default {
+  'wrapped.asOf': '{{date}} تک',
+  'wrapped.export': 'کارڈ برآمد کریں',
   'activity.title': 'قسم کے لحاظ سے سرگرمی',
   'activity.strength': 'طاقت کی تربیت',
   'activity.cardio': 'کارڈیو تربیت',

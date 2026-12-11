@@ -1,4 +1,6 @@
 export default {
+  'wrapped.asOf': '{{date}} నాటికి',
+  'wrapped.export': 'కార్డ్‌ను ఎగుమతి చేయండి',
   'activity.title': 'రకం వారీగా కార్యకలాపం',
   'activity.strength': 'బల శిక్షణ',
   'activity.cardio': 'కార్డియో శిక్షణ',

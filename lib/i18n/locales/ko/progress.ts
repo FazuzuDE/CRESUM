@@ -1,4 +1,6 @@
 export default {
+  'wrapped.asOf': '{{date}} 기준',
+  'wrapped.export': '카드 내보내기',
   'activity.title': '유형별 활동',
   'activity.strength': '근력 운동',
   'activity.cardio': '유산소 운동',

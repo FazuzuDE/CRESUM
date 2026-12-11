@@ -1,4 +1,6 @@
 export default {
+  'wrapped.asOf': 'Data per {{date}}',
+  'wrapped.export': 'Ekspor kartu',
   'activity.title': 'Aktivitas menurut jenis',
   'activity.strength': 'Latihan kekuatan',
   'activity.cardio': 'Latihan kardio',

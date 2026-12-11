@@ -1,3 +1,4 @@
+import { AnnualWrapped, wrappedTitle } from '@/components/AnnualWrapped';
 import { projectActivityBreakdown } from '@/lib/activity-breakdown';
 import {
   SessionEffortEditor,
@@ -319,6 +320,11 @@ function Stats({
                   </View>
                 </View>
               ),
+            },
+            {
+              id: 'wrapped',
+              label: wrappedTitle,
+              content: <AnnualWrapped history={history} now={now} />,
             },
             {
               id: 'volume',

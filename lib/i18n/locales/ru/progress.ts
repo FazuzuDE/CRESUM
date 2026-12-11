@@ -1,4 +1,6 @@
 export default {
+  'wrapped.asOf': 'На {{date}}',
+  'wrapped.export': 'Экспорт карточки',
   'activity.title': 'Активность по типам',
   'activity.strength': 'Силовая тренировка',
   'activity.cardio': 'Кардиотренировка',

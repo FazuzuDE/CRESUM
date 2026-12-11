@@ -1,4 +1,6 @@
 export default {
+  'wrapped.asOf': 'K datu {{date}}',
+  'wrapped.export': 'Exportovat kartu',
   'activity.title': 'Aktivita podle typu',
   'activity.strength': 'Silový trénink',
   'activity.cardio': 'Kardio',

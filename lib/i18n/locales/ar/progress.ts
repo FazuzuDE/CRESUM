@@ -1,4 +1,6 @@
 export default {
+  'wrapped.asOf': 'حتى {{date}}',
+  'wrapped.export': 'تصدير البطاقة',
   'activity.title': 'النشاط حسب النوع',
   'activity.strength': 'تمارين القوة',
   'activity.cardio': 'تمارين القلب',

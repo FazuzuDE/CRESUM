@@ -1,4 +1,6 @@
 export default {
+  'wrapped.asOf': '{{date}} நிலவரப்படி',
+  'wrapped.export': 'அட்டையை ஏற்றுமதி செய்',
   'activity.title': 'வகை வாரியான செயல்பாடு',
   'activity.strength': 'வலிமைப் பயிற்சி',
   'activity.cardio': 'இதயத் தாங்குதிறன் பயிற்சி',

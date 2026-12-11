@@ -57,6 +57,13 @@ branded header and dock remain available while editing. The entire width of
 each editable row is a tap target. The date wheel uses bounded scrollers in
 the embedded Expo Go and Android fallback.
 
+## CRESUM Wrapped
+
+Open a branded sheet from the Progress overview. Show the selected year and
+data date above the cards. Keep each comparison year identifiable and use the
+same unit and mapping rules as Progress. Put an export button on each populated
+card.
+
 ## Personal notes
 
 Use a collapsible card in exercise details and the program schedule. Editing

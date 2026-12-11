@@ -1,4 +1,6 @@
 export default {
+  'wrapped.asOf': '截至 {{date}}',
+  'wrapped.export': '导出卡片',
   'activity.title': '按类型查看活动',
   'activity.strength': '力量训练',
   'activity.cardio': '有氧训练',

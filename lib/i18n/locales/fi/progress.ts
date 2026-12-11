@@ -1,4 +1,6 @@
 export default {
+  'wrapped.asOf': 'Tilanne {{date}}',
+  'wrapped.export': 'Vie kortti',
   'activity.title': 'Aktiivisuus tyypeittäin',
   'activity.strength': 'Voimaharjoittelu',
   'activity.cardio': 'Kestävyysharjoittelu',
