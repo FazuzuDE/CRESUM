@@ -1,4 +1,6 @@
 export default {
+  'wrapped.asOf': 'Έως {{date}}',
+  'wrapped.export': 'Εξαγωγή κάρτας',
   'activity.title': 'Δραστηριότητα ανά τύπο',
   'activity.strength': 'Προπόνηση δύναμης',
   'activity.cardio': 'Αερόβια προπόνηση',

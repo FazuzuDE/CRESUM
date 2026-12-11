@@ -1,4 +1,6 @@
 export default {
+  'wrapped.asOf': 'La data de {{date}}',
+  'wrapped.export': 'Exportă cardul',
   'activity.title': 'Activitate după tip',
   'activity.strength': 'Antrenament de forță',
   'activity.cardio': 'Antrenament cardio',

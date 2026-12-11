@@ -27,6 +27,15 @@ training from their local history. These are approved product requirements,
 not a statement of current availability. See
 [scope and acceptance criteria](COMPETITIVE_ROADMAP.md#follow-up--approved-2026-12-06).
 
+## CRESUM Wrapped
+
+Open the annual report from Progress. It summarizes saved completed workouts
+by the original completion year and updates when local history changes.
+Choose a year, compare its workout count, duration and volume with the
+previous calendar year, and view estimated records, frequent exercises and
+muscle participation. The report shows its data date and flags missing data.
+Export an individual card as a local SVG only after selecting its export action.
+
 ## Personal notes for exercises and programs
 
 A note belongs to an exact exercise variant or to an installed training

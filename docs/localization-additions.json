@@ -7634,5 +7634,117 @@
     "context": "TemplateExpression/VariableDeclaration/VariableDeclarationList/FirstStatement/Block",
     "kind": "internal",
     "reason": "Formatting syntax around user-authored text and a validated URL."
+  },
+  {
+    "file": "components/AnnualWrapped.tsx",
+    "line": 25,
+    "text": "CRESUM Wrapped",
+    "context": "StringLiteral/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "brand",
+    "reason": "Shared product feature name."
+  },
+  {
+    "file": "components/AnnualWrapped.tsx",
+    "line": 111,
+    "text": "`${workoutExerciseLabel(locale, exercise)} · ${t('home.completed', { count: exercise.count })}`",
+    "context": "TemplateExpression/ArrowFunction/CallExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Localized report values composed with a neutral separator."
+  },
+  {
+    "file": "components/AnnualWrapped.tsx",
+    "line": 117,
+    "text": "`${workoutExerciseLabel(locale, { libraryId: record.exerciseId, name: record.name })} · ${load(record.estimatedOneRepMax)}`",
+    "context": "TemplateExpression/ArrowFunction/CallExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Localized report values composed with a neutral separator."
+  },
+  {
+    "file": "components/AnnualWrapped.tsx",
+    "line": 125,
+    "text": "`${catalogLabel(locale, 'muscle', muscle.id, muscle.label)} · ${t('common.setCount', { count: muscle.primary + muscle.secondary })}`",
+    "context": "TemplateExpression/ArrowFunction/CallExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Localized report values composed with a neutral separator."
+  },
+  {
+    "file": "components/AnnualWrapped.tsx",
+    "line": 127,
+    "text": "`${wrappedTitle} · ${yearLabel(year)}`",
+    "context": "TemplateExpression/VariableDeclaration/VariableDeclarationList/FirstStatement/Block",
+    "kind": "internal",
+    "reason": "Localized report values composed with a neutral separator."
+  },
+  {
+    "file": "components/AnnualWrapped.tsx",
+    "line": 132,
+    "text": "`${yearLabel(y)} · ${item.count ? t('home.completed', { count: item.count }) : noData}`",
+    "context": "TemplateExpression/ArrowFunction/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Localized report values composed with a neutral separator."
+  },
+  {
+    "file": "components/AnnualWrapped.tsx",
+    "line": 138,
+    "text": "`${t('progress.trainingVolume')} · ${summary.hasVolume ? load(summary.totalVolume) : noData}`",
+    "context": "TemplateExpression/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Localized report values composed with a neutral separator."
+  },
+  {
+    "file": "components/AnnualWrapped.tsx",
+    "line": 143,
+    "text": "`${t('progress.trainingVolume')} · ${prior.hasVolume ? load(prior.totalVolume) : noData}`",
+    "context": "TemplateExpression/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Localized report values composed with a neutral separator."
+  },
+  {
+    "file": "lib/wrapped-card.ts",
+    "line": 30,
+    "text": "`<text x=\"${rtl ? 588 : 32}\" y=\"${at}\" font-size=\"${fittedSize}\" fill=\"${color}\" unicode-bidi=\"embed\" direction=\"${rtl ? 'rtl' : 'ltr'}\">${xml(value)}</text>`",
+    "context": "TemplateExpression/ReturnStatement/Block/ArrowFunction/VariableDeclaration",
+    "kind": "internal",
+    "reason": "SVG serialization syntax or direction attribute."
+  },
+  {
+    "file": "lib/wrapped-card.ts",
+    "line": 30,
+    "text": "rtl",
+    "context": "StringLiteral/ConditionalExpression/TemplateSpan/TemplateExpression/ReturnStatement",
+    "kind": "internal",
+    "reason": "SVG serialization syntax or direction attribute."
+  },
+  {
+    "file": "lib/wrapped-card.ts",
+    "line": 30,
+    "text": "ltr",
+    "context": "StringLiteral/ConditionalExpression/TemplateSpan/TemplateExpression/ReturnStatement",
+    "kind": "internal",
+    "reason": "SVG serialization syntax or direction attribute."
+  },
+  {
+    "file": "lib/wrapped-card.ts",
+    "line": 32,
+    "text": "`<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"620\" height=\"${height}\" viewBox=\"0 0 620 ${height}\"><rect width=\"620\" height=\"${height}\" rx=\"28\" fill=\"${colors.background}\"/><g font-family=\"system-ui,sans-serif\">${line(title, 50, 24, colors.textSecondary)}${line(heading, 99, 36, colors.textPrimary)}${rows.map((row, i) => line(row, 150 + 48 * i, 27, colors.textPrimary)).join('')}${line(footer, height - 23, 18, colors.textSecondary)}</g></svg>`",
+    "context": "TemplateExpression/ReturnStatement/Block/FunctionDeclaration",
+    "kind": "internal",
+    "reason": "SVG serialization syntax or direction attribute."
+  },
+  {
+    "file": "lib/annual-wrapped.ts",
+    "line": 16,
+    "text": "ALL",
+    "context": "StringLiteral/CallExpression/ForOfStatement/Block/FunctionDeclaration",
+    "kind": "internal",
+    "reason": "Existing progress period identifier."
+  },
+  {
+    "file": "components/AnnualWrapped.tsx",
+    "line": 175,
+    "text": "`${t('wrapped.export')} · ${label}`",
+    "context": "TemplateExpression/JsxExpression/JsxAttribute:accessibilityLabel/JsxAttributes/JsxSelfClosingElement",
+    "kind": "internal",
+    "reason": "Accessible action name composed of a localized command and card title."
   }
 ]

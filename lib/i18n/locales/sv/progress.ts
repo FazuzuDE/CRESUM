@@ -1,4 +1,6 @@
 export default {
+  'wrapped.asOf': 'Per {{date}}',
+  'wrapped.export': 'Exportera kort',
   'activity.title': 'Aktivitet per typ',
   'activity.strength': 'Styrketräning',
   'activity.cardio': 'Konditionsträning',

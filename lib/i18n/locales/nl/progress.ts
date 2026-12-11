@@ -1,4 +1,6 @@
 export default {
+  'wrapped.asOf': 'Stand op {{date}}',
+  'wrapped.export': 'Kaart exporteren',
   'activity.title': 'Activiteit per type',
   'activity.strength': 'Krachttraining',
   'activity.cardio': 'Cardiotraining',

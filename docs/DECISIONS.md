@@ -1,5 +1,12 @@
 # CRESUM Decision Log
 
+## 2026-12-11 — CRESUM Wrapped
+
+Add the approved dynamic annual report in Progress. Use local completed
+history and original completion dates. Compare with the previous calendar
+year and export individual cards only on demand. Physical-device acceptance
+is pending.
+
 ## 2026-12-10 — Formatted personal notes
 
 Add optional notes to exercise details and the installed program schedule.

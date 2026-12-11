@@ -1,4 +1,6 @@
 export default {
+  'wrapped.asOf': 'Datos al {{date}}',
+  'wrapped.export': 'Exportar tarjeta',
   'activity.title': 'Actividad por tipo',
   'activity.strength': 'Entrenamiento de fuerza',
   'activity.cardio': 'Entrenamiento cardiovascular',

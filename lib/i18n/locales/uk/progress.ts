@@ -1,4 +1,6 @@
 export default {
+  'wrapped.asOf': 'Станом на {{date}}',
+  'wrapped.export': 'Експортувати картку',
   'activity.title': 'Активність за типами',
   'activity.strength': 'Силове тренування',
   'activity.cardio': 'Кардіотренування',

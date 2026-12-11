@@ -1,4 +1,6 @@
 export default {
+  'wrapped.asOf': 'ข้อมูล ณ {{date}}',
+  'wrapped.export': 'ส่งออกการ์ด',
   'activity.title': 'กิจกรรมตามประเภท',
   'activity.strength': 'การฝึกความแข็งแรง',
   'activity.cardio': 'การฝึกคาร์ดิโอ',

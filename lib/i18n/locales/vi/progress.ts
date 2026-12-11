@@ -1,4 +1,6 @@
 export default {
+  'wrapped.asOf': 'Tính đến {{date}}',
+  'wrapped.export': 'Xuất thẻ',
   'activity.title': 'Hoạt động theo loại',
   'activity.strength': 'Tập sức mạnh',
   'activity.cardio': 'Tập cardio',

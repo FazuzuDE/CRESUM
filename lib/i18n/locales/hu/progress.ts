@@ -1,4 +1,6 @@
 export default {
+  'wrapped.asOf': 'Adatok ekkor: {{date}}',
+  'wrapped.export': 'Kártya exportálása',
   'activity.title': 'Aktivitás típus szerint',
   'activity.strength': 'Erőedzés',
   'activity.cardio': 'Kardióedzés',

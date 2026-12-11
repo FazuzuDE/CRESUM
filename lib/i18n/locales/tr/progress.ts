@@ -1,4 +1,6 @@
 export default {
+  'wrapped.asOf': '{{date}} itibarıyla',
+  'wrapped.export': 'Kartı dışa aktar',
   'activity.title': 'Türe göre aktivite',
   'activity.strength': 'Kuvvet antrenmanı',
   'activity.cardio': 'Kardiyo antrenmanı',

@@ -52,6 +52,24 @@ export function projectMuscleParticipation(
         ? [validActive]
         : completed.slice(-1)
       : completed.filter((session) => session.finishedAt! >= +cutoff);
+  return {
+    ...projectSessionMuscles(sessions, now),
+    context:
+      period === 'workout'
+        ? validActive
+          ? 'Current workout'
+          : 'Latest completed workout'
+        : period === '7d'
+          ? 'Last 7 days'
+          : 'Last 4 weeks',
+    workoutName: period === 'workout' ? sessions[0]?.name : undefined,
+  };
+}
+
+export function projectSessionMuscles(
+  sessions: readonly WorkoutSession[],
+  now: number,
+) {
   const muscles = muscleTaxonomy.map((muscle) => ({
     ...muscle,
     primary: 0,
@@ -129,15 +147,6 @@ export function projectMuscleParticipation(
       : undefined,
     totalSets,
     unmappedSets,
-    context:
-      period === 'workout'
-        ? validActive
-          ? 'Current workout'
-          : 'Latest completed workout'
-        : period === '7d'
-          ? 'Last 7 days'
-          : 'Last 4 weeks',
-    workoutName: period === 'workout' ? sessions[0]?.name : undefined,
   };
 }
 export type MuscleParticipation = ReturnType<typeof projectMuscleParticipation>;

@@ -1,4 +1,6 @@
 export default {
+  'wrapped.asOf': '{{date}} পর্যন্ত',
+  'wrapped.export': 'কার্ড রপ্তানি করুন',
   'activity.title': 'ধরন অনুযায়ী কার্যকলাপ',
   'activity.strength': 'শক্তি প্রশিক্ষণ',
   'activity.cardio': 'কার্ডিও',

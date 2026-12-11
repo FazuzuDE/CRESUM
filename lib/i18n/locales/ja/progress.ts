@@ -1,4 +1,6 @@
 export default {
+  'wrapped.asOf': '{{date}} 時点',
+  'wrapped.export': 'カードを書き出す',
   'activity.title': '種類別の活動',
   'activity.strength': '筋力トレーニング',
   'activity.cardio': '有酸素運動',
