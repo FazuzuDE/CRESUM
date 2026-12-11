@@ -138,14 +138,13 @@ export const cardShadow = {
   shadowOffset: { width: 0, height: 6 },
 };
 
-// Local to the opt-in bca Home design; never override the global theme.
-export const routeColors = {
-  background: '#0E1D1E',
-  hero: '#304C43',
-  border: '#709080',
-  contour: '#587467',
-  accent: '#DAF58A',
-  text: '#F3F7EE',
-  copy: '#E0EBE2',
-  actionInk: '#122522',
+// Scoped to the opt-in Lime Tempo surfaces.
+export const tempoColors = {
+  background: '#161719',
+  hero: '#222428',
+  border: '#2F3238',
+  accent: '#C8F135',
+  text: '#F5F3EE',
+  copy: '#B9BDC4',
+  actionInk: '#161719',
 } as const;

@@ -11,7 +11,7 @@ jest.mock('@expo/vector-icons', () => ({
   Ionicons: jest.requireActual('react-native').View,
 }));
 
-it('selects bca through Profile Appearance, restores on re-open and reverts', async () => {
+it('selects Lime Tempo through Profile Appearance, restores on re-open and reverts', async () => {
   const cache = new Map<string, string>();
   const storage = {
     getItem: jest.fn(async (key: string) => cache.get(key) ?? null),
@@ -46,16 +46,16 @@ it('selects bca through Profile Appearance, restores on re-open and reverts', as
   await open();
   await act(async () => button('Appearance').props.onPress());
   expect(button('Original').props.selected).toBe(true);
-  await act(async () => button('bca').props.onPress());
-  expect(button('bca').props.selected).toBe(true);
+  await act(async () => button('Lime Tempo').props.onPress());
+  expect(button('Lime Tempo').props.selected).toBe(true);
   expect(storage.setItem).toHaveBeenCalledWith(HOME_DESIGN_KEY, 'bca');
   await act(async () => view.unmount());
   await open();
   await act(async () => button('Appearance').props.onPress());
-  expect(button('bca').props.selected).toBe(true);
+  expect(button('Lime Tempo').props.selected).toBe(true);
   storage.setItem.mockRejectedValueOnce(new Error('disk'));
   await act(async () => button('Original').props.onPress());
-  expect(button('bca').props.selected).toBe(true);
+  expect(button('Lime Tempo').props.selected).toBe(true);
   await act(async () => button('Original').props.onPress());
   expect(cache.get(HOME_DESIGN_KEY)).toBe('original');
   expect(button('Original').props.selected).toBe(true);

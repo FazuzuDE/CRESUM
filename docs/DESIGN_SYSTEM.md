@@ -89,9 +89,9 @@ current assignment. During a workout from that assignment, explain when
 archiving becomes available. Label each restore action with its program name
 and start date for assistive technology.
 
-## bca Home design — approved 2026-11-28
+## Lime Tempo
 
-The opt-in bca Home keeps the branded header, glass dock and round calendar markers. Put the Today action first, then the week, then optional comparable exercise history. Use the scoped pine and lime palette for the hero only; do not change the shared theme. Keep the main action available with large text, mirrored RTL and no art dependency.
+Lime Tempo replaces the BCA presentation and uses its stored preference. The Home hero and workout rest card use graphite surfaces, lime actions and strong numeric hierarchy. Keep Today first, followed by the week and comparable history. Keep the branded header, glass dock, calendar markers, rest actions and accessible text scaling.
 
 ## Competitive follow-up interactions — approved 2026-11-28
 

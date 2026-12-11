@@ -158,7 +158,9 @@ export function Workout({
   programOrderTemplate,
   assignmentsByTemplate,
   saveExerciseOrder,
+  limeTempo = false,
 }: {
+  limeTempo?: boolean;
   session: WorkoutSession | null;
   timedActivities?: { hold?: ProgramHold; cardio?: CardioGuidance };
   programOrderTemplate?: WorkoutTemplate;
@@ -1357,14 +1359,21 @@ export function Workout({
           </>
         ) : null}
         {deadline !== undefined && (
-          <GlassCard style={s.restCard}>
-            <View style={s.restHeading}>
-              <Text style={s.heading} accessibilityRole="header">
+          <GlassCard
+            style={
+              limeTempo ? { ...s.restCard, ...s.tempoRestCard } : s.restCard
+            }
+          >
+            <View style={[s.restHeading, limeTempo && s.tempoRestHeading]}>
+              <Text
+                style={[s.heading, limeTempo && s.tempoRestLabel]}
+                accessibilityRole="header"
+              >
                 {t(rest > 0 ? 'workout.restActive' : 'workout.restDone')}
               </Text>
               <Text
                 accessibilityLabel={t('workout.remaining', { count: rest })}
-                style={s.timer}
+                style={[s.timer, limeTempo && s.tempoTimer]}
               >
                 {duration(rest * 1000)}
               </Text>
@@ -1372,6 +1381,7 @@ export function Workout({
             <View style={s.actionRow}>
               <View style={s.action}>
                 <AppButton
+                  limeTempo={limeTempo}
                   title={t('workout.minus15')}
                   secondary
                   disabled={busy}
@@ -1380,6 +1390,7 @@ export function Workout({
               </View>
               <View style={s.action}>
                 <AppButton
+                  limeTempo={limeTempo}
                   title={t('workout.plus15')}
                   secondary
                   disabled={busy}
@@ -1390,6 +1401,7 @@ export function Workout({
             <View style={s.actionRow}>
               <View style={s.action}>
                 <AppButton
+                  limeTempo={limeTempo}
                   title={t('workout.restart')}
                   secondary
                   disabled={busy}
@@ -1398,6 +1410,7 @@ export function Workout({
               </View>
               <View style={s.action}>
                 <AppButton
+                  limeTempo={limeTempo}
                   title={t(rest ? 'workout.skipRest' : 'workout.continue')}
                   secondary
                   disabled={busy}
@@ -1407,6 +1420,7 @@ export function Workout({
             </View>
             {session.restTrackingSetId !== undefined ? (
               <AppButton
+                limeTempo={limeTempo}
                 title={t('workout.startSetAfterRest')}
                 disabled={busy}
                 onPress={() => update(startSetAfterRest)}
@@ -1414,6 +1428,7 @@ export function Workout({
             ) : null}
             {rest > 0 && enableRestNotifications ? (
               <AppButton
+                limeTempo={limeTempo}
                 title={t('workout.enableRestNotifications')}
                 onPress={enableRestNotifications}
                 secondary

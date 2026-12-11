@@ -2057,6 +2057,7 @@ function AppContent({
                 {...scenes}
               >
                 <Workout
+                  limeTempo={homeDesign.value === 'bca'}
                   session={data.activeWorkout}
                   assignmentsByTemplate={assignmentsByTemplate}
                   programOrderTemplate={programOrderTemplate(

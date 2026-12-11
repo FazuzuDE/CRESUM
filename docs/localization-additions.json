@@ -604,14 +604,6 @@
     "reason": "Layout width as a CSS percentage."
   },
   {
-    "file": "components/HomeRouteHero.tsx",
-    "line": 121,
-    "text": "bca",
-    "context": "StringLiteral/JsxAttribute:title/JsxAttributes/JsxSelfClosingElement/JsxFragment",
-    "kind": "brand",
-    "reason": "Exact variant name chosen by the product owner; retained across locales."
-  },
-  {
     "file": "components/useHomeDesign.ts",
     "line": 5,
     "text": "cresum.homeDesign.v1",
@@ -7746,5 +7738,13 @@
     "context": "TemplateExpression/JsxExpression/JsxAttribute:accessibilityLabel/JsxAttributes/JsxSelfClosingElement",
     "kind": "internal",
     "reason": "Accessible action name composed of a localized command and card title."
+  },
+  {
+    "file": "components/HomeRouteHero.tsx",
+    "line": 104,
+    "text": "Lime Tempo",
+    "context": "StringLiteral/JsxAttribute:title/JsxAttributes/JsxSelfClosingElement/JsxFragment",
+    "kind": "brand",
+    "reason": "Shared product style name used identically in all locales."
   }
 ]
