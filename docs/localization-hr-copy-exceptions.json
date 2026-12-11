@@ -1,0 +1,30 @@
+{
+  "sharing.weight": {
+    "text": "{{weight}} kg",
+    "reason": "International SI symbol."
+  },
+  "conflict.setValue": {
+    "text": "{{weight}} kg × {{reps}} · {{status}}",
+    "reason": "International SI symbol and unchanged numeric template; status text is localized."
+  },
+  "conflict.setValueBoth": {
+    "text": "{{weight}} kg × {{reps}} / {{other}} · {{status}}",
+    "reason": "International SI symbol and unchanged numeric template; status text is localized."
+  },
+  "progress.kg": {
+    "text": "kg",
+    "reason": "International SI symbol."
+  },
+  "home.tonnes": {
+    "text": "{{value}} t",
+    "reason": "International SI-compatible tonne symbol."
+  },
+  "onboarding.cm": {
+    "text": "cm",
+    "reason": "International SI symbol."
+  },
+  "onboarding.kg": {
+    "text": "kg",
+    "reason": "International SI symbol."
+  }
+}

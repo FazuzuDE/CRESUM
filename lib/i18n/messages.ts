@@ -362,6 +362,20 @@ import elProgress from './locales/el/progress';
 import elSharing from './locales/el/sharing';
 import elTechniqueContent from './locales/el/technique-content';
 import elWorkout from './locales/el/workout';
+import hrCatalog from './locales/hr/catalog';
+import hrCommon from './locales/hr/common';
+import hrEditor from './locales/hr/editor';
+import hrEquipment from './locales/hr/equipment';
+import hrHistory from './locales/hr/history';
+import hrHome from './locales/hr/home';
+import hrLibrary from './locales/hr/library';
+import hrOnboarding from './locales/hr/onboarding';
+import hrProfile from './locales/hr/profile';
+import hrProgramTechnique from './locales/hr/program-technique';
+import hrProgress from './locales/hr/progress';
+import hrSharing from './locales/hr/sharing';
+import hrTechniqueContent from './locales/hr/technique-content';
+import hrWorkout from './locales/hr/workout';
 import huCatalog from './locales/hu/catalog';
 import huCommon from './locales/hu/common';
 import huEditor from './locales/hu/editor';
@@ -1016,6 +1030,22 @@ const el = {
   ...elTechniqueContent,
   ...elWorkout,
 };
+const hr = {
+  ...hrCatalog,
+  ...hrCommon,
+  ...hrEditor,
+  ...hrEquipment,
+  ...hrHistory,
+  ...hrHome,
+  ...hrLibrary,
+  ...hrOnboarding,
+  ...hrProfile,
+  ...hrProgramTechnique,
+  ...hrProgress,
+  ...hrSharing,
+  ...hrTechniqueContent,
+  ...hrWorkout,
+};
 const hu = {
   ...huCatalog,
   ...huCommon,
@@ -1057,6 +1087,7 @@ export const catalogs = {
   ms,
   el,
   hu,
+  hr,
   ru,
   de,
   fr,
