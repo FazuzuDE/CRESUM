@@ -1,5 +1,18 @@
 # CRESUM — Development Roadmap
 
+## Competitive follow-up — approved 2026-12-12
+
+- P0: all-theme regression coverage, extending shared theme and Core tests.
+- P1: exact equipment loads and explainable progression, refining P1.1/P1.2.
+- P1: gym equipment compatibility for ready-made programs.
+- P1: understandable interactive charts using existing analytics.
+- P2: annual personal records alongside lifetime records.
+- P2: optional personal challenges after CRESUM Wrapped.
+- P3: web dashboard architecture and privacy discovery only, no paid services.
+
+See [scope and acceptance criteria](COMPETITIVE_ROADMAP.md#follow-up--approved-2026-12-12).
+Preserve existing delivery gates and avoid parallel implementations.
+
 ## Competitive follow-up — approved 2026-12-10
 
 | Priority | Direction                              | Existing scope extended            |
