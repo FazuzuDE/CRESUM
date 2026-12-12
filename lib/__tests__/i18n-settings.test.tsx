@@ -57,6 +57,7 @@ it('opens at the effective language, stages wheel choices, and saves only with D
     '🇻🇳  Tiếng Việt',
     '🇹🇷  Türkçe',
     '🇬🇷  Ελληνικά',
+    '🇧🇬  Български',
     '🇷🇺  Русский',
     '🇺🇦  Українська',
     '🇵🇰  اردو',

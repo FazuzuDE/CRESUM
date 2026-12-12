@@ -158,7 +158,8 @@ type SearchDocument = { names: Field; equipment: Field; muscle: Field };
 
 // Keep locale-specific Slovak tokens out of previously released search rankings.
 const defaultLocales = (Object.keys(localeRegistry) as AppLocale[]).filter(
-  (locale) => locale !== 'hu' && locale !== 'hr' && locale !== 'sk',
+  (locale) =>
+    locale !== 'hu' && locale !== 'hr' && locale !== 'sk' && locale !== 'bg',
 );
 function buildSearchDocuments(locales: readonly AppLocale[]) {
   const documents = new Map<string, SearchDocument>();
@@ -214,12 +215,20 @@ function buildSearchDocuments(locales: readonly AppLocale[]) {
 const documents = buildSearchDocuments(defaultLocales);
 const hungarianExact = buildSearchDocuments(['hu']);
 const croatianExact = buildSearchDocuments(['hr']);
+const bulgarianExact = buildSearchDocuments(['bg']);
+let bulgarianDocuments: Map<string, SearchDocument> | undefined;
 const slovakExact = buildSearchDocuments(['sk']);
 let slovakDocuments: Map<string, SearchDocument> | undefined;
 let croatianDocuments: Map<string, SearchDocument> | undefined;
 let hungarianDocuments: Map<string, SearchDocument> | undefined;
 function searchDocumentsFor(locale: AppLocale) {
   // Use Croatian fuzzy matches in Hrvatski; use exact names elsewhere.
+  if (locale === 'bg') {
+    return (bulgarianDocuments ??= buildSearchDocuments([
+      ...defaultLocales,
+      'bg',
+    ]));
+  }
   if (locale === 'sk') {
     return (slovakDocuments ??= buildSearchDocuments([
       ...defaultLocales,
@@ -286,6 +295,8 @@ export function exerciseSearchScore(
   const exact = id && locale !== 'hu' ? hungarianExact.get(id) : undefined;
   const exactCroatian =
     id && locale !== 'hr' ? croatianExact.get(id) : undefined;
+  const exactBulgarian =
+    id && locale !== 'bg' ? bulgarianExact.get(id) : undefined;
   const exactSlovak = id && locale !== 'sk' ? slovakExact.get(id) : undefined;
   const snapshot = snapshotName ? field([snapshotName]) : undefined;
   let best = 0;
@@ -296,7 +307,8 @@ export function exerciseSearchScore(
     if (
       exact?.names.values.includes(value) ||
       exactCroatian?.names.values.includes(value) ||
-      exactSlovak?.names.values.includes(value)
+      exactSlovak?.names.values.includes(value) ||
+      exactBulgarian?.names.values.includes(value)
     )
       best = Math.max(best, 1000);
     if (exact?.equipment.values.includes(value)) best = Math.max(best, 500);

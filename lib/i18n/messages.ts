@@ -376,6 +376,20 @@ import hrProgress from './locales/hr/progress';
 import hrSharing from './locales/hr/sharing';
 import hrTechniqueContent from './locales/hr/technique-content';
 import hrWorkout from './locales/hr/workout';
+import bgCatalog from './locales/bg/catalog';
+import bgCommon from './locales/bg/common';
+import bgEditor from './locales/bg/editor';
+import bgEquipment from './locales/bg/equipment';
+import bgHistory from './locales/bg/history';
+import bgHome from './locales/bg/home';
+import bgLibrary from './locales/bg/library';
+import bgOnboarding from './locales/bg/onboarding';
+import bgProfile from './locales/bg/profile';
+import bgProgramTechnique from './locales/bg/program-technique';
+import bgProgress from './locales/bg/progress';
+import bgSharing from './locales/bg/sharing';
+import bgTechniqueContent from './locales/bg/technique-content';
+import bgWorkout from './locales/bg/workout';
 import skCatalog from './locales/sk/catalog';
 import skCommon from './locales/sk/common';
 import skEditor from './locales/sk/editor';
@@ -1060,6 +1074,22 @@ const hr = {
   ...hrTechniqueContent,
   ...hrWorkout,
 };
+const bg = {
+  ...bgCatalog,
+  ...bgCommon,
+  ...bgEditor,
+  ...bgEquipment,
+  ...bgHistory,
+  ...bgHome,
+  ...bgLibrary,
+  ...bgOnboarding,
+  ...bgProfile,
+  ...bgProgramTechnique,
+  ...bgProgress,
+  ...bgSharing,
+  ...bgTechniqueContent,
+  ...bgWorkout,
+};
 const sk = {
   ...skCatalog,
   ...skCommon,
@@ -1118,6 +1148,7 @@ export const catalogs = {
   el,
   hu,
   hr,
+  bg,
   sk,
   ru,
   de,
