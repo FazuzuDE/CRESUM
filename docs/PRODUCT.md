@@ -1,5 +1,18 @@
 # CRESUM — Product Definition
 
+## Competitive refinements — approved 2026-12-12
+
+All supported themes must preserve the same Core capabilities and saved state.
+Future progression uses known exact available equipment loads and explains
+each recommendation with an option to retain the previous target. Ready-made
+programs show gym compatibility before acceptance. Interactive charts explain
+units, calculations, source data and actual versus estimated results.
+Annual records remain distinct from lifetime records; Wrapped may offer
+optional personal consistency goals. Desktop access to history, charts and
+programs is a discovery item only, without new paid services.
+See [approved specification](COMPETITIVE_ROADMAP.md#follow-up--approved-2026-12-12).
+These requirements do not certify implementation or device acceptance.
+
 ## Competitive refinements — approved 2026-12-10
 
 Future behavior: adaptive interaction at supported 60/120 Hz with Reduce Motion

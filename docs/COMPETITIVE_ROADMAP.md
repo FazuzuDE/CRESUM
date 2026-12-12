@@ -1,5 +1,97 @@
 # Competitive development specification — approved 2026-11-26
 
+## Follow-up — approved 2026-12-12
+
+Extend the existing workstreams below. This approval defines requirements,
+not implementation, release readiness or physical-device acceptance.
+
+### P0 — All-theme regression coverage
+
+Extend P0.2 and interaction continuity. Lime Tempo already uses the shared
+theme across the app; do not rebuild it. Inventory every reachable screen,
+nested route, sheet, modal, keyboard and timer in each supported theme and
+color mode. Verify readable text, semantic colors, accessible controls,
+safe areas, RTL, large text and Reduce Motion. Exercise theme changes during
+an active workout, rest, draft editing and navigation; preserve all logged
+sets, deadlines, drafts, saved preferences and history after relaunch.
+Check iOS and Android and record uncovered routes or device-only scenarios.
+No theme may silently remove features; visual differences are intentional,
+not missing migration. Reuse shared theme tokens and regression fixtures.
+
+### P1 — Exact available equipment loads
+
+Extend P1.1, P1.2 and gym profiles. Allow an optional ordered set of actual
+available loads per gym and exact exercise/equipment configuration, including
+irregular values such as 18, 20, 23, 27 and 32 kg. Keep units and per-side,
+total, assisted and bodyweight semantics explicit. Deduplicate and validate
+finite values; do not invent availability or round to an unavailable load.
+When an exact list is known, recommendations must select from that list or
+retain the current actual load with an explanation. Unknown stock keeps
+the existing configurable increment fallback clearly identified. Manual
+logging must retain actual performed values even outside the list. Test
+two gyms, kg/lb, irregular increments, deleted stock and backup/restore.
+
+### P1 — Explain every progression recommendation
+
+Refine the existing explain/override/dismiss rule in P1.1 and the workout
+change integrity requirement approved on 2026-12-10. Show the prior comparable
+completed sets, target range, relevant effort feedback when available,
+available-load constraint and reason for increasing, retaining or reducing
+weight or repetitions. Distinguish missing evidence from zero. Let the user
+retain the previous target or dismiss the suggestion; no silent mutation of
+logged sets. Reuse the same decision logic and explanation across entry points.
+Test stale or insufficient data, deload, changed equipment and manual override.
+
+### P1 — Program compatibility with gym equipment
+
+Extend gym profiles and the program equipment checklist approved on 2026-12-06.
+Before accepting a ready-made program, compare its exact requirements with
+the selected gym and show missing equipment or optionally filter incompatible
+programs. Treat unknown availability separately from confirmed absence.
+Reuse canonical equipment IDs and existing exercise alternatives. Do not
+silently substitute movements, modify programs or block manual logging.
+Test no gym, partial inventory, multiple phases and equipment alternatives.
+
+### P1 — Understandable interactive charts
+
+Extend the existing Progress and Library analytics and PROGRESS_ANALYTICS.md
+rather than changing formulas. Provide accessible metric definitions, units,
+legends, period, aggregation and source-set drilldown where applicable.
+Label estimates separately from actual recorded results; explain estimated
+1RM and missing data. Preserve existing source identity, unit conversions
+and eligibility rules. Test empty and sparse series, overlapping muscle
+participation, large history, narrow screens and assistive technology.
+
+### P2 — Annual personal records
+
+Extend P1.3, immediate record feedback and existing Wrapped analytics.
+Show lifetime best and selected calendar-year best separately, with metric,
+date and comparable source set. Keep the current year accessible without
+resetting lifetime history. Use original completion-date context and the
+existing legacy fallback. Distinguish actual load, reps and estimated 1RM.
+Reuse eligibility rules; no new false record notifications after import,
+correction or year rollover. Test ties, empty years and corrections.
+
+### P2 — Personal challenges after Wrapped
+
+Extend the existing annual report and goal system. Offer an optional,
+editable achievable frequency or workout-count goal informed by actual
+history, with an explicit period and progress from eligible completed
+workouts. Allow dismissing or stopping without penalty. No invented
+progress, unsafe load targets, automatic enrollment, commercial rewards
+or engagement pressure. Separate recognition from commercial entitlements.
+Test sparse history, duplicate records, corrections and period boundaries.
+
+### P3 — CRESUM web dashboard discovery
+
+Investigate reuse of Expo Web, existing account/sync and analytics for a
+desktop view of history, charts and programs. First document feasibility,
+data availability, authentication, authorization, privacy, responsive layout
+and cost. Prefer read-only scope and existing infrastructure; evaluate
+account isolation, session expiry and local-only users. No deployment,
+new paid service, vendor, data upload or backend change is authorized by
+this approval. Implementation requires a separate reviewed proposal.
+
 ## Follow-up — approved 2026-12-10
 
 These eight refinements extend existing priorities and are approved for future

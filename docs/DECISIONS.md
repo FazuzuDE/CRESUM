@@ -1,5 +1,17 @@
 # CRESUM Decision Log
 
+## 2026-12-12 — Competitive follow-up
+
+Owner approved eight refinements: P0 all-theme regression coverage; P1
+exact equipment loads, explanations for progression recommendations, gym
+compatibility for ready-made programs and interactive chart clarity; P2
+annual personal records and optional challenges after Wrapped; P3 desktop
+web dashboard discovery without new paid services. Extend existing features
+and prior approvals, including the shared Lime Tempo theme, rather than
+duplicate systems. See
+[competitive specification](COMPETITIVE_ROADMAP.md#follow-up--approved-2026-12-12).
+Implementation and physical-device acceptance remain separate.
+
 ## 2026-12-12 — Lime Tempo across the app
 
 Apply Lime Tempo through the shared theme for every screen and its controls.
