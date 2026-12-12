@@ -1,0 +1,5 @@
+{
+  "ios": {
+    "NSCameraUsageDescription": "Povoľte aplikácii CRESUM prístup ku kamere na skenovanie QR kódov tréningových plánov."
+  }
+}

@@ -310,8 +310,7 @@ it('selects Danish singular and plural phrases', () => {
 it('resolves Czech device tags and uses one, few, other and many', () => {
   expect(resolveLocale('system', ['cs'])).toBe('cs');
   expect(resolveLocale('system', ['cs-CZ'])).toBe('cs');
-  expect(resolveLocale('system', ['sk-SK', 'de-DE'])).toBe('de');
-  expect(resolveLocale('system', ['sk'])).toBe('en');
+  expect(resolveLocale('system', ['cs-CZ', 'sk-SK'])).toBe('cs');
 
   const t = createTranslator('cs');
   expect(t('library.count', { count: 1 })).toBe('1 cvik');

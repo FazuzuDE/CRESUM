@@ -376,6 +376,20 @@ import hrProgress from './locales/hr/progress';
 import hrSharing from './locales/hr/sharing';
 import hrTechniqueContent from './locales/hr/technique-content';
 import hrWorkout from './locales/hr/workout';
+import skCatalog from './locales/sk/catalog';
+import skCommon from './locales/sk/common';
+import skEditor from './locales/sk/editor';
+import skEquipment from './locales/sk/equipment';
+import skHistory from './locales/sk/history';
+import skHome from './locales/sk/home';
+import skLibrary from './locales/sk/library';
+import skOnboarding from './locales/sk/onboarding';
+import skProfile from './locales/sk/profile';
+import skProgramTechnique from './locales/sk/program-technique';
+import skProgress from './locales/sk/progress';
+import skSharing from './locales/sk/sharing';
+import skTechniqueContent from './locales/sk/technique-content';
+import skWorkout from './locales/sk/workout';
 import huCatalog from './locales/hu/catalog';
 import huCommon from './locales/hu/common';
 import huEditor from './locales/hu/editor';
@@ -1046,6 +1060,22 @@ const hr = {
   ...hrTechniqueContent,
   ...hrWorkout,
 };
+const sk = {
+  ...skCatalog,
+  ...skCommon,
+  ...skEditor,
+  ...skEquipment,
+  ...skHistory,
+  ...skHome,
+  ...skLibrary,
+  ...skOnboarding,
+  ...skProfile,
+  ...skProgramTechnique,
+  ...skProgress,
+  ...skSharing,
+  ...skTechniqueContent,
+  ...skWorkout,
+};
 const hu = {
   ...huCatalog,
   ...huCommon,
@@ -1088,6 +1118,7 @@ export const catalogs = {
   el,
   hu,
   hr,
+  sk,
   ru,
   de,
   fr,
