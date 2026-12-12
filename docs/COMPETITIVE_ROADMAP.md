@@ -1,5 +1,70 @@
 # Competitive development specification — approved 2026-11-26
 
+## P0 — External workout history portability
+
+Approved 2026-12-12. This release gate supersedes the P1 priority of
+[P1.4 CSV portability](#p14-csv-portability); retain its data and safety
+requirements. Extend the existing backup and additive History import instead
+of introducing a second storage or recovery system.
+
+### Delivery and supported sources
+
+- Define a documented, versioned CRESUM CSV interchange format for completed
+  workouts and sets, plus a universal column-mapping import for other CSV
+  files. Keep JSON as the full-fidelity backup.
+- Deliver explicit Hevy and Strong adapters first using verified export
+  samples and documented field semantics. Then prepare Fitbod, JEFIT,
+  Alpha Progression, Strive Gym Log and GymBook adapters. Verify available
+  export formats and permissions before claiming support; document limitations
+  rather than inventing fields or promising unsupported transfers.
+- Preserve original exercise names, exact performed variants, session dates,
+  known time zones, actual loads and units, repetitions, order, set types,
+  notes, duration and effort when present and supported. Missing values remain
+  unknown; report unsupported fields and rows. Never synthesize actual
+  performance or infer a precise time zone from an ambiguous timestamp.
+
+### Review, identity and recovery
+
+- Provide an exercise mapping wizard using the existing canonical library
+  and localized search. Allow explicit correction and user-defined exercises
+  for unmatched names using supported catalog behavior. Never silently map
+  incompatible variants or discard unmatched results. Retain the source
+  name and mapping provenance; unknown muscle mappings remain unknown.
+- Preview counts of workouts, sets, mapped and unresolved exercises,
+  duplicates, conflicts, skipped rows and unsupported fields. Allow editing
+  mappings or cancellation before any writes. Confirm the exact additive
+  import scope; do not overwrite existing history or active work.
+- Reuse stable IDs and rollback protections. Use deterministic source
+  identities when available and conservative duplicate matching otherwise;
+  present ambiguous matches for review, not automatic deletion. Repeat
+  imports must not duplicate confirmed records. Block import while a workout
+  is active, following existing recovery rules.
+- Commit validated history atomically and retain a durable import receipt.
+  Undo removes only records added by that import, not pre-existing or
+  subsequently logged work. Protect records edited after import and surface
+  conflicts explicitly. Respect existing sync and deletion contracts;
+  do not resurrect deleted records or bypass account isolation. Test
+  interrupted commit and undo, restart, backup and repeated import.
+- Recompute existing History-derived Progress, eligible personal records,
+  muscle distribution and Wrapped after import or undo. Preserve existing
+  formulas and exact-variant semantics; no false new-record notifications
+  for historical imports. Missing muscle mappings must not invent load.
+
+### Acceptance
+
+Use synthetic and anonymized fixtures for every supported format. Test
+quoted delimiters, multiline notes, Unicode, locale decimals, kg/lb,
+ambiguous dates, malformed and oversized files, formula injection in export,
+duplicate or conflicting workouts, missing fields, unknown exercise mappings,
+cancellation and rollback. Validate roundtrip of supported CSV fields and
+preservation of the original history. Exercise archives of 1,000, 5,000 and
+10,000 workouts with existing performance fixtures. Verify offline operation,
+all registry locales, both platforms and file picker/share accessibility.
+Do not declare a source supported before its adapter and fixtures pass.
+Public release acceptance requires the approved migration scope and recorded
+format limitations; unsupported sources require explicit review, not a
+silent downgrade of the gate.
+
 ## Follow-up — approved 2026-12-10
 
 These eight refinements extend existing priorities and are approved for future
@@ -264,6 +329,9 @@ measured strength; no false PR after import or ties. Test source consistency
 across History, Progress, Library and active workout.
 
 ### P1.4 CSV portability
+
+Priority superseded by the [P0 release gate](#p0--external-workout-history-portability)
+approved 2026-12-12. Retain the original portability requirements below.
 
 The [backup implementation](../lib/local-backup.ts) uses versioned JSON. The
 [History importer](../lib/history-import.ts) appends completed workouts by
