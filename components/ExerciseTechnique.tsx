@@ -481,7 +481,7 @@ const useStyles = createThemedStyles((colors) => ({
     borderRadius: radius.sm,
   },
   activeTab: { backgroundColor: colors.primaryTint },
-  activeTabText: { color: colors.primary },
+  activeTabText: { color: colors.libraryAccentText },
   title: { ...typography.title1, color: colors.textPrimary },
   metadata: { ...typography.footnote, color: colors.textSecondary },
   artwork: { position: 'relative' },
@@ -510,6 +510,6 @@ const useStyles = createThemedStyles((colors) => ({
   },
   sourceList: { gap: spacing.sm },
   source: { minHeight: 44, gap: spacing.xxs, paddingVertical: spacing.xs },
-  link: { ...typography.footnote, color: colors.primary },
+  link: { ...typography.footnote, color: colors.libraryAccentText },
   error: { ...typography.footnote, color: colors.danger },
 }));

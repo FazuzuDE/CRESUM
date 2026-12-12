@@ -6,6 +6,7 @@ import {
   Platform,
   ScrollView,
   StyleSheet,
+  Text,
   TextInput,
   View,
 } from 'react-native';
@@ -16,6 +17,14 @@ import { ExerciseLibrary } from '../../components/ExerciseLibrary';
 import { Workout } from '../../components/Workout';
 import { AppPicker } from '../../components/AppPicker';
 import { AppButton } from '../../components/AppButton';
+import {
+  AppThemeProvider,
+  THEME_PREFERENCE_KEY,
+} from '../../components/AppThemeProvider';
+import { ExerciseTechnique } from '../../components/ExerciseTechnique';
+import { ProfileSettings } from '../../components/ProfileSettings';
+import { HOME_DESIGN_KEY } from '../../components/useHomeDesign';
+import { appPalettes } from '../theme';
 import { exerciseLibrary, findExercise } from '../exercise-library';
 import { defaultTemplates } from '../workout-catalog';
 import { startWorkout } from '../workout-engine';
@@ -96,6 +105,152 @@ const chooseFilter = (
     .find((node: { props: { title: string } }) => node.props.title === 'Done');
   act(() => done.props.onPress());
 };
+
+// WCAG relative luminance for the opaque sRGB colors used in these controls.
+function luminance(hex: string) {
+  const channels = [1, 3, 5].map((offset) => {
+    const value = Number.parseInt(hex.slice(offset, offset + 2), 16) / 255;
+    return value <= 0.04045 ? value / 12.92 : ((value + 0.055) / 1.055) ** 2.4;
+  });
+  return 0.2126 * channels[0] + 0.7152 * channels[1] + 0.0722 * channels[2];
+}
+
+function expectReadableText(foreground: string, background: string) {
+  const ink = luminance(foreground);
+  const surface = luminance(background);
+  expect(
+    (Math.max(ink, surface) + 0.05) / (Math.min(ink, surface) + 0.05),
+  ).toBeGreaterThanOrEqual(4.5);
+}
+
+it.each([
+  ['light', 'light', 'original'],
+  ['dark', 'dark', 'original'],
+  ['limeTempo', 'light', 'bca'],
+] as const)(
+  'keeps search, combined filters and exercise details usable in %s',
+  async (palette, mode, design) => {
+    const colors = appPalettes[palette];
+    let view!: ReturnType<typeof create>;
+    const storage = {
+      getItem: async (key: string) =>
+        ({ [THEME_PREFERENCE_KEY]: mode, [HOME_DESIGN_KEY]: design })[key] ??
+        null,
+      setItem: async () => {},
+    };
+    const libraryButton = () =>
+      view.root
+        .findAllByType(AppButton)
+        .find(
+          (node: { props: { title: string } }) =>
+            node.props.title === 'Exercise Library',
+        );
+    const search = () => view.root.findByType(TextInput);
+    const press = (label: string) =>
+      act(async () => findPressable(view, label).props.onPress());
+    const textColor = (
+      control: ReturnType<typeof create>['root'],
+      copy: string,
+    ) =>
+      StyleSheet.flatten(
+        control
+          .findAllByType(Text)
+          .find(
+            (node: { props: { children: unknown } }) =>
+              node.props.children === copy,
+          ).props.style,
+      ).color;
+
+    try {
+      await act(async () => {
+        view = create(
+          <AppThemeProvider storage={storage}>
+            <ProfileSettings
+              templates={[]}
+              history={[]}
+              busy={false}
+              createTemplate={jest.fn()}
+              updateTemplate={jest.fn()}
+              deleteTemplate={jest.fn()}
+            />
+          </AppThemeProvider>,
+        );
+      });
+      await act(async () => libraryButton().props.onPress());
+      const searchStyle = StyleSheet.flatten(search().props.style);
+      expect(searchStyle).toMatchObject({
+        backgroundColor: colors.surface,
+        color: colors.textPrimary,
+      });
+      expectReadableText(searchStyle.color, searchStyle.backgroundColor);
+      expectReadableText(
+        search().props.placeholderTextColor,
+        searchStyle.backgroundColor,
+      );
+
+      act(() => search().props.onChangeText('press'));
+      expect(resultLabels(view, 'View Barbell Bench Press')).toHaveLength(1);
+      chooseFilter(view, 'Filter muscle All', 'Chest');
+      chooseFilter(view, 'Filter equipment All', 'Dumbbell');
+
+      for (const [label, copy] of [
+        ['Filter muscle Chest', 'Chest'],
+        ['Filter equipment Dumbbell', 'Dumbbell'],
+      ]) {
+        const filter = findPressable(view, label);
+        const { backgroundColor } = StyleSheet.flatten(
+          filter.props.style({ pressed: false }),
+        );
+        expect(backgroundColor).toBe(colors.primaryTint);
+        expectReadableText(textColor(filter, copy), backgroundColor);
+      }
+
+      const name = 'Incline Dumbbell Press';
+      expect(resultLabels(view, 'View Barbell Bench Press')).toHaveLength(0);
+      expect(resultLabels(view, 'View Dumbbell Shoulder Press')).toHaveLength(
+        0,
+      );
+      expect(textColor(findPressable(view, `View ${name}`), name)).toBe(
+        colors.textPrimary,
+      );
+      expectReadableText(
+        textColor(findPressable(view, `Technique for ${name}`), 'Technique'),
+        colors.surface,
+      );
+      await press(`View ${name}`);
+      expect(view.root.findByType(ExerciseTechnique).props.exercise.id).toBe(
+        'incline-dumbbell-press',
+      );
+      const technique = findPressable(view, 'Exercise detail Technique');
+      expect(technique.props.accessibilityState.selected).toBe(true);
+      expectReadableText(
+        textColor(technique, 'Technique'),
+        StyleSheet.flatten(technique.props.style).backgroundColor,
+      );
+      await press('Exercise detail Statistics');
+      expect(
+        findPressable(view, 'Exercise detail Statistics').props
+          .accessibilityState.selected,
+      ).toBe(true);
+      await press('Close exercise details');
+      expect(search().props.value).toBe('press');
+      expect(findPressable(view, 'Filter muscle Chest')).toBeDefined();
+      expect(findPressable(view, 'Filter equipment Dumbbell')).toBeDefined();
+      expect(resultLabels(view, `View ${name}`)).toHaveLength(1);
+
+      chooseFilter(view, 'Filter equipment Dumbbell', 'All');
+      expect(resultLabels(view, 'View Barbell Bench Press')).toHaveLength(1);
+      expect(findPressable(view, 'Filter muscle Chest')).toBeDefined();
+
+      act(() => search().props.onChangeText('not-a-real-exercise'));
+      expect(renderedText(view.toJSON())).toContain('No exercises found');
+      await press('Back to Profile');
+      expect(libraryButton()).toBeDefined();
+    } finally {
+      if (view) await act(async () => view.unmount());
+    }
+  },
+);
 
 describe('ExerciseLibrary', () => {
   it('adds the exact exercise found through slang from a different language', () => {

@@ -317,7 +317,7 @@ export function ExerciseLibrary({
                 onChangeText={setQuery}
                 onSubmitEditing={Keyboard.dismiss}
                 placeholder={t('library.searchPlaceholder')}
-                placeholderTextColor={colors.textTertiary}
+                placeholderTextColor={colors.textSecondary}
                 returnKeyType="search"
                 style={s.search}
               />
@@ -623,7 +623,7 @@ const useStyles = createThemedStyles((colors) => ({
   filterCopy: { flex: 1, minWidth: 0 },
   filterValue: { ...typography.subheadline, color: colors.textPrimary },
   selectedFilter: { backgroundColor: colors.primaryTint },
-  selectedFilterText: { color: colors.primary },
+  selectedFilterText: { color: colors.libraryAccentText },
   pressedFilter: { opacity: 0.65 },
   listHeader: { paddingBottom: spacing.sm },
   row: {
@@ -641,7 +641,7 @@ const useStyles = createThemedStyles((colors) => ({
   techniqueAction: { width: 76, alignItems: 'center', gap: spacing.xxs },
   techniqueLabel: {
     ...typography.caption,
-    color: colors.primary,
+    color: colors.libraryAccentText,
     maxWidth: '100%',
     textAlign: 'center',
   },
