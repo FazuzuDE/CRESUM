@@ -7,6 +7,8 @@ import { radius, tempoColors, spacing, typography } from '@/lib/theme';
 import { useLocalization } from './LocalizationProvider';
 import { AppButton } from './AppButton';
 
+export const limeTempoName = 'Lime Tempo';
+
 export type HomeHeroState = {
   badge: string;
   context?: string;
@@ -101,7 +103,7 @@ export function HomeDesignSelector({
         onPress={() => onSelect('original')}
       />
       <AppButton
-        title="Lime Tempo"
+        title={limeTempoName}
         presentation="choice"
         disabled={disabled}
         selected={value === 'bca'}

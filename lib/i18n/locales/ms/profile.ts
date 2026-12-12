@@ -30,7 +30,7 @@ export default {
   'profile.byRegion': 'Mengikut wilayah',
   'profile.pounds': 'Paun',
   'profile.savePersonalization': 'Simpan perubahan',
-  'profile.homeDesign': 'Reka bentuk Laman Utama',
+  'profile.homeDesign': 'Gaya visual',
   'profile.homeDesignOriginal': 'Asal',
   'profile.notificationTransparency': 'Ketelusan pemberitahuan',
   'profile.headerOpacity': 'Kelegapan pengepala',

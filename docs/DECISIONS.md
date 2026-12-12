@@ -1,5 +1,10 @@
 # CRESUM Decision Log
 
+## 2026-12-12 — Lime Tempo across the app
+
+Apply Lime Tempo through the shared theme for every screen and its controls.
+Keep the saved Original color-mode preference for users returning to Original.
+
 ## 2026-12-11 — Lime Tempo replaces BCA
 
 Apply the Stitch graphite and lime palette to the optional Home variant and its

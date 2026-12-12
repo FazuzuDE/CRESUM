@@ -30,7 +30,7 @@ export default {
   'profile.byRegion': 'Bölgeye göre',
   'profile.pounds': 'Libre',
   'profile.savePersonalization': 'Değişiklikleri kaydet',
-  'profile.homeDesign': 'Ana ekran tasarımı',
+  'profile.homeDesign': 'Görsel stil',
   'profile.homeDesignOriginal': 'Orijinal',
   'profile.notificationTransparency': 'Bildirim saydamlığı',
   'profile.headerOpacity': 'Üst başlık opaklığı',

@@ -31,7 +31,7 @@ export default {
   'profile.byRegion': 'Volgens regio',
   'profile.pounds': 'Pond',
   'profile.savePersonalization': 'Wijzigingen opslaan',
-  'profile.homeDesign': 'Ontwerp van het beginscherm',
+  'profile.homeDesign': 'Visuele stijl',
   'profile.homeDesignOriginal': 'Origineel',
   'profile.notificationTransparency': 'Transparantie van meldingen',
   'profile.headerOpacity': 'Dekking van kop',

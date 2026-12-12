@@ -91,7 +91,7 @@ and start date for assistive technology.
 
 ## Lime Tempo
 
-Lime Tempo replaces the BCA presentation and uses its stored preference. The Home hero and workout rest card use graphite surfaces, lime actions and strong numeric hierarchy. Keep Today first, followed by the week and comparable history. Keep the branded header, glass dock, calendar markers, rest actions and accessible text scaling.
+Lime Tempo replaces the BCA presentation and uses its stored preference. Use graphite surfaces, lime controls and warm text across tabs, navigation, dialogs and nested pages. The Home hero and rest card retain their strong numeric hierarchy. Keep muscle-map and semantic status colors distinct. Keep Today first, followed by the week and comparable history. Keep the branded header, glass dock, calendar markers, rest actions and accessible text scaling.
 
 ## Competitive follow-up interactions — approved 2026-11-28
 

@@ -30,7 +30,7 @@ export default {
   'profile.byRegion': 'Etter region',
   'profile.pounds': 'Pund',
   'profile.savePersonalization': 'Lagre endringer',
-  'profile.homeDesign': 'Design for startsiden',
+  'profile.homeDesign': 'Visuell stil',
   'profile.homeDesignOriginal': 'Original',
   'profile.notificationTransparency': 'Gjennomsiktighet for varsler',
   'profile.headerOpacity': 'Opasitet i toppfeltet',

@@ -31,7 +31,7 @@ export default {
   'profile.byRegion': 'În funcție de regiune',
   'profile.pounds': 'Livre',
   'profile.savePersonalization': 'Salvează modificările',
-  'profile.homeDesign': 'Designul ecranului principal',
+  'profile.homeDesign': 'Stil vizual',
   'profile.homeDesignOriginal': 'Original',
   'profile.notificationTransparency': 'Transparența notificărilor',
   'profile.headerOpacity': 'Opacitatea antetului',

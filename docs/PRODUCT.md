@@ -197,9 +197,13 @@ at or below the target. Using a result fills the weight draft. Saving the set
 still requires the usual explicit action. The Workout screen reuses applied
 calculator settings in the same unit while it remains mounted.
 
-## Optional Home design — approved 2026-11-28
+## App appearance
 
-**Profile → Appearance → Home design** offers **Original** (default) and **Lime Tempo**. The choice is an offline device appearance preference and does not change saved workouts, templates, history, program, global color mode or the Original widget order. Lime Tempo serves the same Start/Resume, calendar and saved-workout actions. When selected, the workout rest card also uses the Lime Tempo presentation. Plan targets and actual previous values are distinct.
+**Profile → Appearance → Visual style** offers **Original** (default) and
+**Lime Tempo**. Lime Tempo applies its graphite and lime palette across the
+app, including navigation, sheets and nested screens. The Original appearance
+uses its saved light, dark or system preference. The visual style selection
+is saved on the device.
 
 ## Competitive follow-up — approved 2026-11-28
 

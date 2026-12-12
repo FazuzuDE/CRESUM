@@ -30,7 +30,7 @@ export default {
   'profile.byRegion': 'Alueen mukaan',
   'profile.pounds': 'Paunat',
   'profile.savePersonalization': 'Tallenna muutokset',
-  'profile.homeDesign': 'Etusivun ulkoasu',
+  'profile.homeDesign': 'Visuaalinen tyyli',
   'profile.homeDesignOriginal': 'Alkuperäinen',
   'profile.notificationTransparency': 'Ilmoitusten läpinäkyvyys',
   'profile.headerOpacity': 'Yläpalkin peittävyys',

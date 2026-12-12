@@ -30,7 +30,7 @@ export default {
   'profile.byRegion': 'Podľa regiónu',
   'profile.pounds': 'Libry',
   'profile.savePersonalization': 'Uložiť zmeny',
-  'profile.homeDesign': 'Vzhľad domovskej obrazovky',
+  'profile.homeDesign': 'Vizuálny štýl',
   'profile.homeDesignOriginal': 'Pôvodný',
   'profile.notificationTransparency': 'Priehľadnosť oznámení',
   'profile.headerOpacity': 'Nepriehľadnosť hlavičky',

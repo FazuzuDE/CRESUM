@@ -30,7 +30,7 @@ export default {
   'profile.byRegion': 'Régió szerint',
   'profile.pounds': 'Font',
   'profile.savePersonalization': 'Változtatások mentése',
-  'profile.homeDesign': 'A főoldal megjelenése',
+  'profile.homeDesign': 'Vizuális stílus',
   'profile.homeDesignOriginal': 'Eredeti',
   'profile.notificationTransparency': 'Az értesítések átlátszósága',
   'profile.headerOpacity': 'A fejléc fedettsége',

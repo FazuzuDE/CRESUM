@@ -5,7 +5,7 @@ import {
 } from '@/components/AppThemeProvider';
 import { LocalizedText as Text } from '@/components/LayoutDirection';
 import { AppSlider } from './AppSlider';
-import { HomeDesignSelector } from './HomeRouteHero';
+import { HomeDesignSelector, limeTempoName } from './HomeRouteHero';
 import type { useHomeDesign } from './useHomeDesign';
 import { formatNumber } from '@/lib/i18n/format';
 import { useLocalization } from './LocalizationProvider';
@@ -298,7 +298,7 @@ export function ProfileSettings({
                 />
               </ProfileGroup>
             ) : null}
-            <ThemeSetting />
+            {homeDesign?.value !== 'bca' ? <ThemeSetting /> : null}
             {headerOpacity !== undefined ? (
               <PercentSetting
                 label={t('profile.headerOpacity')}
@@ -448,7 +448,11 @@ export function ProfileSettings({
         <AppButton
           title={t('profile.appearance')}
           icon="sunny-outline"
-          value={t(`profile.theme.${preference}`)}
+          value={
+            homeDesign?.value === 'bca'
+              ? limeTempoName
+              : t(`profile.theme.${preference}`)
+          }
           presentation="settings"
           onPress={() => setDetail('appearance')}
         />

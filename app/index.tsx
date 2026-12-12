@@ -24,6 +24,7 @@ import {
 import {
   createThemedStyles,
   useAppColors,
+  useAppTheme,
 } from '@/components/AppThemeProvider';
 import {
   DirectionalIcon as Ionicons,
@@ -97,7 +98,6 @@ import { useGlassTransparency } from '@/components/useGlassTransparency';
 import { DockSpace } from '@/components/DockSpace';
 import { AppButton } from '@/components/AppButton';
 import { HomeDashboard } from '@/components/HomeDashboard';
-import { useHomeDesign } from '@/components/useHomeDesign';
 import { ProfileSettings } from '@/components/ProfileSettings';
 import { Onboarding } from '@/components/Onboarding';
 import { Confirmation } from '@/components/Confirmation';
@@ -670,7 +670,7 @@ function AppContent({
   );
   if (tab === 'progress' && !progressVisited) setProgressVisited(true);
   const [dockSpace, setDockSpace] = useState(78);
-  const homeDesign = useHomeDesign();
+  const { homeDesign } = useAppTheme();
   const dockGlass = useGlassTransparency(
     DOCK_TRANSPARENCY_KEY,
     DEFAULT_DOCK_TRANSPARENCY,
@@ -2057,7 +2057,6 @@ function AppContent({
                 {...scenes}
               >
                 <Workout
-                  limeTempo={homeDesign.value === 'bca'}
                   session={data.activeWorkout}
                   assignmentsByTemplate={assignmentsByTemplate}
                   programOrderTemplate={programOrderTemplate(

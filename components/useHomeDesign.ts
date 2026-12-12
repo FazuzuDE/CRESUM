@@ -1,11 +1,13 @@
-import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useEffect, useRef, useState } from 'react';
 
 export type HomeDesign = 'original' | 'bca';
 export const HOME_DESIGN_KEY = 'cresum.homeDesign.v1';
-type Storage = Pick<typeof AsyncStorage, 'getItem' | 'setItem'>;
+type Storage = {
+  getItem(key: string): Promise<string | null>;
+  setItem(key: string, value: string): Promise<void>;
+};
 
-export function useHomeDesign(storage: Storage = AsyncStorage) {
+export function useHomeDesign(storage: Storage) {
   const [value, setValue] = useState<HomeDesign>('original');
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);

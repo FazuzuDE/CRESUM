@@ -29,7 +29,7 @@ export default {
   'profile.byRegion': 'ตามภูมิภาค',
   'profile.pounds': 'ปอนด์',
   'profile.savePersonalization': 'บันทึกการเปลี่ยนแปลง',
-  'profile.homeDesign': 'ดีไซน์หน้าหลัก',
+  'profile.homeDesign': 'สไตล์หน้าตา',
   'profile.homeDesignOriginal': 'แบบเดิม',
   'profile.notificationTransparency': 'ความโปร่งใสของการแจ้งเตือน',
   'profile.headerOpacity': 'ความทึบของแถบด้านบน',

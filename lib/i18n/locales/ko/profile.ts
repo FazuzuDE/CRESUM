@@ -30,7 +30,7 @@ export default {
   'profile.byRegion': '지역에 따름',
   'profile.pounds': '파운드',
   'profile.savePersonalization': '변경 사항 저장',
-  'profile.homeDesign': '홈 디자인',
+  'profile.homeDesign': '화면 스타일',
   'profile.homeDesignOriginal': '기본 디자인',
   'profile.notificationTransparency': '알림 투명도',
   'profile.headerOpacity': '헤더 불투명도',
