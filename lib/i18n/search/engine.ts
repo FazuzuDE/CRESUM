@@ -156,10 +156,9 @@ const field = (values: readonly string[]): Field => {
 export const prepareExerciseQuery = (query: string): Field => field([query]);
 type SearchDocument = { names: Field; equipment: Field; muscle: Field };
 
-// Preserve existing fuzzy matches in other interfaces. Use complete Hungarian
-// names and aliases there; include Hungarian token matching in Magyar.
+// Keep locale-specific Slovak tokens out of previously released search rankings.
 const defaultLocales = (Object.keys(localeRegistry) as AppLocale[]).filter(
-  (locale) => locale !== 'hu' && locale !== 'hr',
+  (locale) => locale !== 'hu' && locale !== 'hr' && locale !== 'sk',
 );
 function buildSearchDocuments(locales: readonly AppLocale[]) {
   const documents = new Map<string, SearchDocument>();
@@ -215,10 +214,18 @@ function buildSearchDocuments(locales: readonly AppLocale[]) {
 const documents = buildSearchDocuments(defaultLocales);
 const hungarianExact = buildSearchDocuments(['hu']);
 const croatianExact = buildSearchDocuments(['hr']);
+const slovakExact = buildSearchDocuments(['sk']);
+let slovakDocuments: Map<string, SearchDocument> | undefined;
 let croatianDocuments: Map<string, SearchDocument> | undefined;
 let hungarianDocuments: Map<string, SearchDocument> | undefined;
 function searchDocumentsFor(locale: AppLocale) {
   // Use Croatian fuzzy matches in Hrvatski; use exact names elsewhere.
+  if (locale === 'sk') {
+    return (slovakDocuments ??= buildSearchDocuments([
+      ...defaultLocales,
+      'sk',
+    ]));
+  }
   if (locale === 'hr') {
     return (croatianDocuments ??= buildSearchDocuments([
       ...defaultLocales,
@@ -279,6 +286,7 @@ export function exerciseSearchScore(
   const exact = id && locale !== 'hu' ? hungarianExact.get(id) : undefined;
   const exactCroatian =
     id && locale !== 'hr' ? croatianExact.get(id) : undefined;
+  const exactSlovak = id && locale !== 'sk' ? slovakExact.get(id) : undefined;
   const snapshot = snapshotName ? field([snapshotName]) : undefined;
   let best = 0;
   for (const value of query.values) {
@@ -287,7 +295,8 @@ export function exerciseSearchScore(
     if (!document || !id) continue;
     if (
       exact?.names.values.includes(value) ||
-      exactCroatian?.names.values.includes(value)
+      exactCroatian?.names.values.includes(value) ||
+      exactSlovak?.names.values.includes(value)
     )
       best = Math.max(best, 1000);
     if (exact?.equipment.values.includes(value)) best = Math.max(best, 500);

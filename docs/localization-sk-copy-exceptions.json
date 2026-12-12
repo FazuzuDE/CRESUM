@@ -1,0 +1,57 @@
+{
+  "sharing.weight": {
+    "text": "{{weight}} kg",
+    "reason": "International SI symbol."
+  },
+  "conflict.setValue": {
+    "text": "{{weight}} kg × {{reps}} · {{status}}",
+    "reason": "Language-independent format; status text is localized."
+  },
+  "conflict.setValueBoth": {
+    "text": "{{weight}} kg × {{reps}} / {{other}} · {{status}}",
+    "reason": "Language-independent format; status text is localized."
+  },
+  "progress.period.1M": {
+    "text": "1M",
+    "reason": "Compact label for jeden mesiac (one month)."
+  },
+  "progress.period.3M": {
+    "text": "3M",
+    "reason": "Compact label for tri mesiace (three months)."
+  },
+  "progress.period.6M": {
+    "text": "6M",
+    "reason": "Compact label for šesť mesiacov (six months)."
+  },
+  "progress.kg": { "text": "kg", "reason": "International SI symbol." },
+  "catalog.exercise.leg-press": {
+    "text": "Leg press",
+    "reason": "Common Slovak gym term; Slovak synonyms are indexed separately."
+  },
+  "catalog.muscle.biceps": {
+    "text": "Biceps",
+    "reason": "Standard Slovak anatomical term."
+  },
+  "catalog.muscle.triceps": {
+    "text": "Triceps",
+    "reason": "Standard Slovak anatomical term."
+  },
+  "catalog.equipment.kettlebell": {
+    "text": "Kettlebell",
+    "reason": "Common Slovak name for this implement, distinct from a dumbbell."
+  },
+  "home.tonnes": {
+    "text": "{{value}} t",
+    "reason": "International SI-compatible tonne symbol."
+  },
+  "history.filterButton": {
+    "text": "Filter · {{filter}}",
+    "reason": "Standard Slovak noun for a filter."
+  },
+  "onboarding.welcomeOk": {
+    "text": "OK",
+    "reason": "Common Slovak acknowledgment."
+  },
+  "onboarding.cm": { "text": "cm", "reason": "International SI symbol." },
+  "onboarding.kg": { "text": "kg", "reason": "International SI symbol." }
+}

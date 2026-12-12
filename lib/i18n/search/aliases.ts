@@ -6,6 +6,7 @@ import ms from './ms';
 import el from './el';
 import hu from './hu';
 import hr from './hr';
+import sk from './sk';
 import ru from './ru';
 import de from './de';
 import fr from './fr';
@@ -62,6 +63,7 @@ export const searchAliases: Record<AppLocale, SearchAliasCatalog> = {
   el,
   hu,
   hr,
+  sk,
   ru,
   de,
   fr,

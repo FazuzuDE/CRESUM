@@ -14,6 +14,7 @@ export function displayNumberingSystem(locale: AppLocale) {
 }
 export function formatLocaleTag(locale: AppLocale) {
   if (locale === 'ta') return 'ta-IN';
+  if (locale === 'sk') return 'sk-SK';
   if (locale === 'hr') return 'hr-HR';
   if (locale === 'cs') return 'cs-CZ';
   if (locale === 'da') return 'da-DK';
