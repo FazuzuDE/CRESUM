@@ -311,6 +311,7 @@ async function main() {
         const czech = locale === 'cs';
         const croatian = locale === 'hr';
         const slovak = locale === 'sk';
+        const bulgarian = locale === 'bg';
         const portuguese = locale === 'pt-PT' || locale === 'pt-BR';
         const regionalLocale =
           bokmal ||
@@ -319,7 +320,8 @@ async function main() {
           czech ||
           portuguese ||
           croatian ||
-          slovak;
+          slovak ||
+          bulgarian;
         const verifyRtlRoundTrip = ['te', 'ta', 'ur'].includes(locale);
         const offlineWorkout =
           (verifyRtlRoundTrip && locale !== 'ur') || taiwan || regionalLocale;
@@ -563,14 +565,15 @@ async function main() {
             else if (finnish) result.finnishDeviceLanguage = true;
             else if (danish) result.danishDeviceLanguage = true;
             else if (czech) result.czechDeviceLanguage = true;
-            else if (slovak) {
+            else if (slovak || bulgarian) {
               await page
                 .getByRole('textbox', {
                   name: text('onboarding.name'),
                   exact: true,
                 })
                 .waitFor();
-              result.slovakDeviceLanguage = true;
+              if (bulgarian) result.bulgarianDeviceLanguage = true;
+              else result.slovakDeviceLanguage = true;
             } else if (croatian) result.croatianDeviceLanguage = true;
             else result.portugueseDeviceLanguage = true;
           }
@@ -932,14 +935,15 @@ async function main() {
             else if (danish) result.danishSettingsSelection = true;
             else if (czech) result.czechSettingsSelection = true;
             else if (portuguese) result.portugueseSettingsSelection = true;
-            else if (locale === 'hu' || croatian || slovak) {
+            else if (locale === 'hu' || croatian || slovak || bulgarian) {
               await page.reload();
               await page
                 .getByRole('tab', { name: contains(text('nav.profile')) })
                 .click();
               await button('profile.myWorkouts', false).waitFor();
               assert.deepEqual(await readProgramState(), dataBeforeSwitch);
-              if (slovak) result.slovakSettingsSelectionPersists = true;
+              if (bulgarian) result.bulgarianSettingsSelectionPersists = true;
+              else if (slovak) result.slovakSettingsSelectionPersists = true;
               else if (croatian)
                 result.croatianSettingsSelectionPersists = true;
               else result.hungarianSettingsSelectionPersists = true;
@@ -973,96 +977,113 @@ async function main() {
                 name: text('library.searchLabel'),
                 exact: true,
               });
-              const queries = slovak
+              const queries = bulgarian
                 ? [
-                    ['rotácia trupu na stroji', 'rotary-torso'],
+                    ['мъртва тяга', 'barbell-deadlift'],
+                    ['klek s shtanga', 'barbell-back-squat'],
+                    ['ротари торсо', 'rotary-torso'],
                     [
-                      'chrbtove extenzie na stroji',
+                      'седяща гръбна екстензия на машина',
                       'machine-seated-back-extension',
                     ],
-                    ['drepy bez závažia', 'bodyweight-squat'],
-                    ['výpady dozadu s činkami', 'dumbbell-reverse-lunge'],
                     [
-                      'prinoženie na kladke v stoji',
-                      'standing-cable-hip-adduction',
+                      'обратни коремни преси',
+                      'bodyweight-floor-reverse-crunch',
                     ],
                   ]
-                : croatian
+                : slovak
                   ? [
-                      ['obični čučnjevi bez težine', 'bodyweight-squat'],
-                      ['obicni cucnjevi bez tezine', 'bodyweight-squat'],
+                      ['rotácia trupu na stroji', 'rotary-torso'],
                       [
-                        'obrnuti iskoraci bez utega',
-                        'bodyweight-reverse-lunge',
+                        'chrbtove extenzie na stroji',
+                        'machine-seated-back-extension',
                       ],
-                      ['obrnuti iskoraci s bučicama', 'dumbbell-reverse-lunge'],
-                      ['GHD pregib za stražnju ložu', 'glute-ham-raise'],
+                      ['drepy bez závažia', 'bodyweight-squat'],
+                      ['výpady dozadu s činkami', 'dumbbell-reverse-lunge'],
+                      [
+                        'prinoženie na kladke v stoji',
+                        'standing-cable-hip-adduction',
+                      ],
                     ]
-                  : portuguese
-                    ? locale === 'pt-PT'
-                      ? [
-                          ['passadeira', 'treadmill-walking'],
-                          ['peso morto', 'barbell-deadlift'],
-                          ['supino plano', 'barbell-bench-press'],
-                          ['elevacoes na barra', 'pull-up'],
-                          ['prensa de pernas', 'leg-press'],
-                        ]
-                      : [
-                          ['esteira', 'treadmill-walking'],
-                          ['levantamento terra', 'barbell-deadlift'],
-                          ['supino reto', 'barbell-bench-press'],
-                          ['prensa de pernas', 'leg-press'],
-                        ]
-                    : czech
-                      ? [
-                          ['dřep', 'barbell-back-squat'],
-                          ['drep', 'barbell-back-squat'],
-                          ['bench press', 'barbell-bench-press'],
-                          ['tlak na lavici', 'barbell-bench-press'],
-                          ['leg press', 'leg-press'],
-                          ['tlak nohama', 'leg-press'],
-                          ['běžecký pás', 'treadmill-walking'],
-                          ['bezecky pas', 'treadmill-walking'],
-                        ]
-                      : danish
+                  : croatian
+                    ? [
+                        ['obični čučnjevi bez težine', 'bodyweight-squat'],
+                        ['obicni cucnjevi bez tezine', 'bodyweight-squat'],
+                        [
+                          'obrnuti iskoraci bez utega',
+                          'bodyweight-reverse-lunge',
+                        ],
+                        [
+                          'obrnuti iskoraci s bučicama',
+                          'dumbbell-reverse-lunge',
+                        ],
+                        ['GHD pregib za stražnju ložu', 'glute-ham-raise'],
+                      ]
+                    : portuguese
+                      ? locale === 'pt-PT'
                         ? [
-                            ['bænkpres', 'barbell-bench-press'],
-                            ['baenkpres', 'barbell-bench-press'],
-                            ['håndvægte', 'dumbbell-lateral-raise'],
-                            ['haandvaegte', 'dumbbell-lateral-raise'],
-                            ['løbebånd', 'treadmill-walking'],
-                            ['loebebaand', 'treadmill-walking'],
-                            ['benpres', 'leg-press'],
-                            ['motionscykel', 'upright-stationary-bike'],
+                            ['passadeira', 'treadmill-walking'],
+                            ['peso morto', 'barbell-deadlift'],
+                            ['supino plano', 'barbell-bench-press'],
+                            ['elevacoes na barra', 'pull-up'],
+                            ['prensa de pernas', 'leg-press'],
                           ]
-                        : finnish
+                        : [
+                            ['esteira', 'treadmill-walking'],
+                            ['levantamento terra', 'barbell-deadlift'],
+                            ['supino reto', 'barbell-bench-press'],
+                            ['prensa de pernas', 'leg-press'],
+                          ]
+                      : czech
+                        ? [
+                            ['dřep', 'barbell-back-squat'],
+                            ['drep', 'barbell-back-squat'],
+                            ['bench press', 'barbell-bench-press'],
+                            ['tlak na lavici', 'barbell-bench-press'],
+                            ['leg press', 'leg-press'],
+                            ['tlak nohama', 'leg-press'],
+                            ['běžecký pás', 'treadmill-walking'],
+                            ['bezecky pas', 'treadmill-walking'],
+                          ]
+                        : danish
                           ? [
-                              ['JALKAPRÄSSI', 'leg-press'],
-                              ['ylätalja', 'lat-pulldown'],
-                              ['KUNTOPYORA', 'upright-stationary-bike'],
-                              [
-                                'ylätaljaveto V-kahvalla',
-                                'lat-pulldown-close-neutral-v-handle',
-                              ],
+                              ['bænkpres', 'barbell-bench-press'],
+                              ['baenkpres', 'barbell-bench-press'],
+                              ['håndvægte', 'dumbbell-lateral-raise'],
+                              ['haandvaegte', 'dumbbell-lateral-raise'],
+                              ['løbebånd', 'treadmill-walking'],
+                              ['loebebaand', 'treadmill-walking'],
+                              ['benpres', 'leg-press'],
+                              ['motionscykel', 'upright-stationary-bike'],
                             ]
-                          : bokmal
+                          : finnish
                             ? [
-                                ['KNEBØY', 'barbell-back-squat'],
-                                ['nedtrekk', 'lat-pulldown'],
-                                ['beinpress', 'leg-press'],
+                                ['JALKAPRÄSSI', 'leg-press'],
+                                ['ylätalja', 'lat-pulldown'],
+                                ['KUNTOPYORA', 'upright-stationary-bike'],
                                 [
-                                  'nedtrekk med V-håndtak',
+                                  'ylätaljaveto V-kahvalla',
                                   'lat-pulldown-close-neutral-v-handle',
                                 ],
                               ]
-                            : [
-                                ['槓鈴臥推', 'barbell-bench-press'],
-                                [
-                                  '三角握把下拉',
-                                  'lat-pulldown-close-neutral-v-handle',
-                                ],
-                                ['跑步機', 'treadmill-walking'],
-                              ];
+                            : bokmal
+                              ? [
+                                  ['KNEBØY', 'barbell-back-squat'],
+                                  ['nedtrekk', 'lat-pulldown'],
+                                  ['beinpress', 'leg-press'],
+                                  [
+                                    'nedtrekk med V-håndtak',
+                                    'lat-pulldown-close-neutral-v-handle',
+                                  ],
+                                ]
+                              : [
+                                  ['槓鈴臥推', 'barbell-bench-press'],
+                                  [
+                                    '三角握把下拉',
+                                    'lat-pulldown-close-neutral-v-handle',
+                                  ],
+                                  ['跑步機', 'treadmill-walking'],
+                                ];
               for (const [term, exercise] of queries) {
                 await query.fill(term);
                 await page
@@ -1080,6 +1101,7 @@ async function main() {
               else if (finnish) result.finnishOfflineSearch = true;
               else if (danish) result.danishOfflineSearch = true;
               else if (czech) result.czechOfflineSearch = true;
+              else if (bulgarian) result.bulgarianOfflineSearch = true;
               else if (slovak) result.slovakOfflineSearch = true;
               else if (croatian) result.croatianOfflineSearch = true;
               else result.portugueseOfflineSearch = true;
@@ -1104,6 +1126,7 @@ async function main() {
               'zh-Hant',
               'hr',
               'sk',
+              'bg',
             ].includes(locale)
           ) {
             const all = text('library.all');
@@ -1399,6 +1422,7 @@ async function main() {
               'zh-Hant',
               'hr',
               'sk',
+              'bg',
             ].includes(locale)
               ? 62.5
               : 12.5;
@@ -1412,7 +1436,8 @@ async function main() {
               czech ||
               portuguese ||
               croatian ||
-              slovak) &&
+              slovak ||
+              bulgarian) &&
             width === 390;
           const weightInput =
             taiwan && !asciiDigitCase
@@ -1431,7 +1456,12 @@ async function main() {
           if (regionalLocale) {
             assert.equal(
               weightInput,
-              (danish || czech || portuguese || croatian || slovak) &&
+              (danish ||
+                czech ||
+                portuguese ||
+                croatian ||
+                slovak ||
+                bulgarian) &&
                 asciiDigitCase
                 ? '62.5'
                 : '62,5',
@@ -1444,6 +1474,7 @@ async function main() {
             else if (czech) result.czechInput = input;
             else if (croatian) result.croatianInput = input;
             else if (slovak) result.slovakInput = input;
+            else if (bulgarian) result.bulgarianInput = input;
             else result.portugueseInput = input;
           }
           if (locale === 'te')
@@ -1741,7 +1772,7 @@ async function main() {
             .waitFor();
           result.localizedProgressRecord = true;
           await capture('progress');
-          if (croatian || slovak) {
+          if (croatian || slovak || bulgarian) {
             await page
               .getByRole('button', { name: 'CRESUM Wrapped', exact: true })
               .click();
@@ -1770,7 +1801,8 @@ async function main() {
             assert.ok(svg.includes(dateLine));
             assert.ok(svg.includes(text('stats.workouts')));
             assert.ok(!svg.includes(text('progress.estimated')));
-            if (slovak) result.slovakWrappedExport = true;
+            if (bulgarian) result.bulgarianWrappedExport = true;
+            else if (slovak) result.slovakWrappedExport = true;
             else result.croatianWrappedExport = true;
             await button('library.back').click();
           }

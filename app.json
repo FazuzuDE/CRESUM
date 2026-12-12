@@ -60,6 +60,7 @@
     "locales": {
       "el": "./lib/i18n/locales/el/native.json",
       "hr": "./lib/i18n/locales/hr/native.json",
+      "bg": "./lib/i18n/locales/bg/native.json",
       "sk": "./lib/i18n/locales/sk/native.json",
       "hu": "./lib/i18n/locales/hu/native.json",
       "ms": "./lib/i18n/locales/ms/native.json",

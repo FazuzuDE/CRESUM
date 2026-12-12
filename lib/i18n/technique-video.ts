@@ -27,6 +27,7 @@ export const techniqueVideoLabel = {
   hu: 'Videó',
   hr: 'Video',
   sk: 'Video',
+  bg: 'Видео',
   ru: 'Видео',
   sv: 'Video',
   ta: 'காணொளி',

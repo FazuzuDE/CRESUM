@@ -1,0 +1,57 @@
+export default {
+  'quick.title': 'Бързо въвеждане с текст',
+  'quick.hint':
+    'Въведи тежест, мерна единица и повторения. Пример: {{example}}',
+  'quick.error':
+    'Провери упражнението, тежестта, мерната единица и повторенията. Въвеждай само оставащите серии.',
+  'editor.restSeconds': 'Почивка по плана (секунди)',
+  'error.editorEmpty': 'Избери поне едно упражнение.',
+  'error.editorUnavailable':
+    'Премахни или замени недостъпните упражнения, преди да запазиш.',
+  'error.editorMissing': 'Шаблонът вече не е наличен.',
+  'editor.discardTitle': 'Да се отхвърлят ли промените в тренировката?',
+  'editor.discardMessage': 'Незапазените промени в тренировката ще се загубят.',
+  'editor.discard': 'Отхвърли промените',
+  'editor.keep': 'Продължи редактирането',
+  'editor.create': 'Създай тренировка',
+  'editor.edit': 'Редактирай тренировката',
+  'editor.name': 'Име на тренировката',
+  'editor.next': 'Напред',
+  'editor.unavailable': 'Недостъпно упражнение',
+  'editor.unavailableNamed': 'Недостъпно упражнение {{id}}',
+  'editor.sets': 'Планирани серии',
+  'editor.weight': 'Начална тежест ({{weightUnit}}) · по избор',
+  'editor.weightLabel': 'Начална тежест в килограми',
+  'editor.unset': 'Не е зададено',
+  'editor.help':
+    'Можеш да променяш планираните стойности по време на тренировката.',
+  'editor.updateExercise': 'Обнови упражнението',
+  'editor.addExercise': 'Добави упражнение',
+  'editor.exercises': {
+    one: '{{count, number}} упражнение',
+    other: '{{count, number}} упражнения',
+  },
+  'editor.planned': '{{sets}} · {{weight}}',
+  'editor.setCount': {
+    one: '{{count, number}} серия',
+    other: '{{count, number}} серии',
+  },
+  'editor.weightValue': '{{weight}} {{weightUnit}}',
+  'editor.weightUnset': 'няма зададена тежест',
+  'editor.editNamed': 'Редактирай „{{name}}“',
+  'editor.up': 'Премести „{{name}}“ нагоре',
+  'editor.down': 'Премести „{{name}}“ надолу',
+  'editor.remove': 'Премахни „{{name}}“',
+  'editor.saving': 'Запазване…',
+  'editor.save': 'Запази тренировката',
+  'editor.back': 'Назад',
+  'editor.cancel': 'Отказ',
+  'error.editorName': 'Въведи име на тренировката.',
+  'error.editorDuplicate': 'Това упражнение вече е в тренировката.',
+  'error.editorSets': 'Въведи от 1 до 20 планирани серии.',
+  'error.editorWeight':
+    'Въведи валидна тежест, равна на или по-голяма от нула.',
+  'error.editorReview':
+    'Провери името на тренировката, упражненията и планираните стойности, преди да запазиш.',
+  'error.editorSave': 'Тренировката не беше запазена. Опитай отново.',
+} as const;
