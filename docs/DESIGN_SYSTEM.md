@@ -1,5 +1,19 @@
 # CRESUM Design System v1.0
 
+## Competitive interaction refinements — approved 2026-12-12
+
+All supported themes retain every screen, control and Core interaction.
+Validate shared tokens, semantic colors, keyboard, dialogs, timer surfaces,
+accessibility and saved state when switching themes; Lime Tempo is not a
+separate feature set. Show actual available equipment loads and concise,
+reviewable progression explanations without crowding the set editor.
+Show missing gym equipment before program acceptance. Charts expose readable
+legends, units, metric explanations and actual/estimated distinctions with
+accessible source details. Annual and lifetime records remain identifiable;
+Wrapped challenges are optional and dismissible. Exact layouts remain subject
+to focused design review.
+See [acceptance criteria](COMPETITIVE_ROADMAP.md#follow-up--approved-2026-12-12).
+
 ## Competitive follow-up interactions — approved 2026-12-02
 
 Reuse the Home layout editor and preserve its default appearance and required
