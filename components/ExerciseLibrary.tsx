@@ -623,7 +623,7 @@ const useStyles = createThemedStyles((colors) => ({
   filterCopy: { flex: 1, minWidth: 0 },
   filterValue: { ...typography.subheadline, color: colors.textPrimary },
   selectedFilter: { backgroundColor: colors.primaryTint },
-  selectedFilterText: { color: colors.libraryAccentText },
+  selectedFilterText: { color: colors.accentText },
   pressedFilter: { opacity: 0.65 },
   listHeader: { paddingBottom: spacing.sm },
   row: {
@@ -641,7 +641,7 @@ const useStyles = createThemedStyles((colors) => ({
   techniqueAction: { width: 76, alignItems: 'center', gap: spacing.xxs },
   techniqueLabel: {
     ...typography.caption,
-    color: colors.libraryAccentText,
+    color: colors.accentText,
     maxWidth: '100%',
     textAlign: 'center',
   },

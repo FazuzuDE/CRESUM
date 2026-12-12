@@ -1,5 +1,18 @@
 import App from '../../app/index';
 import { AppButton } from '../../components/AppButton';
+import { AppScrollView } from '../../components/AppScrollView';
+import {
+  AppThemeProvider,
+  THEME_PREFERENCE_KEY,
+} from '../../components/AppThemeProvider';
+import { TrainingProgramWeek } from '../../components/TrainingProgramWeek';
+import { HOME_DESIGN_KEY } from '../../components/useHomeDesign';
+import { defaultHomeLayout, HOME_LAYOUT_KEY } from '../home-layout';
+import { makeAssignment } from '../training-programs/assignment';
+import { PROGRAM_KEY } from '../training-programs/repository';
+import { localDate } from '../training-programs/schedule';
+import { starterProgram } from '../training-programs/selectors';
+import { expectReadableText } from './text-contrast';
 import { Dock } from '../../components/Dock';
 import { GlassCard } from '../../components/GlassCard';
 import { shouldStackHomeSummary } from '../../components/HomeDashboard';
@@ -19,7 +32,7 @@ import {
   type StyleProp,
   type ViewStyle,
 } from 'react-native';
-import { colors } from '../theme';
+import { appPalettes, colors, spacing } from '../theme';
 import { shouldShowLatestWorkout } from '../home-dashboard';
 
 const { act, create } = jest.requireActual('react-test-renderer');
@@ -118,6 +131,176 @@ it('renders the established Home modules in stable grid order', async () => {
   expect(visibleText(view)).toContain('Your week');
   await act(async () => view.unmount());
 });
+
+it.each([
+  ['light', 'light', 'original'],
+  ['dark', 'dark', 'original'],
+  ['limeTempo', 'light', 'bca'],
+] as const)(
+  'keeps Home widgets, the calendar and the installed schedule usable in %s',
+  async (palette, mode, design) => {
+    const theme = appPalettes[palette];
+    const layout = defaultHomeLayout();
+    layout.density = 'compact';
+    layout.widgets.reverse();
+    layout.widgets.find(({ id }) => id === 'summary')!.visible = false;
+    const history = [
+      completed('today', 'Morning workout', Date.now(), '60', '8'),
+    ];
+    const startDate = localDate(new Date(Date.now()));
+    const assignment = makeAssignment(
+      starterProgram('universal', 'beginner')!,
+      'home-theme-program',
+      startDate,
+    );
+    const program = JSON.stringify({ version: 1, assignment, pending: null });
+    await AsyncStorage.clear();
+    await completeOnboardingForTest();
+    await AsyncStorage.multiSet([
+      [THEME_PREFERENCE_KEY, mode],
+      [HOME_DESIGN_KEY, design],
+      [HOME_LAYOUT_KEY, JSON.stringify(layout)],
+      [PROGRAM_KEY, program],
+      [
+        STATE_KEY,
+        JSON.stringify({
+          schemaVersion: 1,
+          activeWorkout: null,
+          templates: [...assignment.templates, ...defaultTemplates],
+          history,
+        }),
+      ],
+    ]);
+
+    let view!: ReturnType<typeof create>;
+    const controls = () => view.root.findAll(isPressable);
+    const press = async (label: string) =>
+      act(async () =>
+        controls()
+          .find(
+            (node: { props: { accessibilityLabel?: string } }) =>
+              node.props.accessibilityLabel === label,
+          )
+          .props.onPress(),
+      );
+    const open = async (title: string) =>
+      act(async () => button(view, title).props.onPress());
+
+    try {
+      await act(async () => {
+        view = create(
+          <AppThemeProvider storage={AsyncStorage}>
+            <App />
+          </AppThemeProvider>,
+        );
+      });
+      expect(view.root.findByType(Dock).props.active).toBe('home');
+      expect(visibleText(view)).toContain('Your week');
+      expect(visibleText(view)).toContain('More templates');
+      if (design === 'original') {
+        const grid = view.root.findByType(DashboardGrid);
+        expect(grid.props.items.map(({ id }: { id: string }) => id)).toEqual([
+          'templates',
+          'latest',
+          'primary',
+          'week',
+        ]);
+        expect(grid.props.gap).toBe(spacing.sm);
+        await open('Customize Home');
+        await open('Cancel');
+      } else {
+        const hero = view.root.findAllByProps({ testID: 'home-bca-hero' })[0];
+        expect(StyleSheet.flatten(hero.props.style).backgroundColor).toBe(
+          theme.surface,
+        );
+      }
+
+      const template = controls().find(
+        (node: { props: { accessibilityLabel?: string } }) =>
+          node.props.accessibilityLabel === 'Start Upper Body',
+      );
+      expect(template.props.accessibilityState.disabled).toBe(false);
+      expectReadableText(
+        StyleSheet.flatten(template.findByType(Text).props.style).color,
+        StyleSheet.flatten(template.props.style({ pressed: false }))
+          .backgroundColor,
+      );
+
+      const markers = view.root
+        .findAllByType(View)
+        .filter(
+          (node: { props: { testID?: string } }) =>
+            node.props.testID === 'home-week-marker-fill',
+        );
+      expect(markers).toHaveLength(7);
+      expect(
+        markers.filter(
+          (node: { props: { style: StyleProp<ViewStyle> } }) =>
+            StyleSheet.flatten(node.props.style).backgroundColor ===
+            theme.primary,
+        ),
+      ).toHaveLength(1);
+      await open(design === 'original' ? 'Month' : 'Calendar');
+      expect(visibleText(view)).toContain('Morning workout');
+      await press('Close calendar');
+
+      const scheduleButton = button(view, 'Weekly schedule');
+      expectReadableText(
+        StyleSheet.flatten(scheduleButton.findByType(Text).props.style).color,
+        theme.background,
+      );
+      await open('Weekly schedule');
+      const schedule = view.root.findByType(TrainingProgramWeek);
+      const schedulePage = view.root
+        .findAllByType(AppScrollView)
+        .findLast(
+          (node: ReturnType<typeof create>['root']) =>
+            node.findAllByType(TrainingProgramWeek).length === 1,
+        );
+      expect(StyleSheet.flatten(schedulePage.props.style).backgroundColor).toBe(
+        theme.background,
+      );
+      const days = schedule
+        .findAll(isPressable)
+        .filter(
+          (node: { props: { accessibilityRole?: string } }) =>
+            node.props.accessibilityRole === 'radio',
+        );
+      expect(days).toHaveLength(3);
+      expect(days[0].props.accessibilityState.checked).toBe(true);
+      expect(
+        button(
+          view,
+          'Start planned workout · ' + assignment.program.days[0].key,
+        ),
+      ).toBeDefined();
+      await act(async () => days[2].props.onPress());
+      expect(days[2].props.accessibilityState.checked).toBe(true);
+      expect(days[0].props.accessibilityState.checked).toBe(false);
+      expect(
+        StyleSheet.flatten(days[2].props.style({ pressed: false }))
+          .backgroundColor,
+      ).toBe(theme.primaryTint);
+      expect(
+        view.root
+          .findAllByType(AppButton)
+          .some((node: { props: { title: string } }) =>
+            node.props.title.startsWith('Start planned workout'),
+          ),
+      ).toBe(false);
+
+      await press('Back');
+      expect(view.root.findAllByType(TrainingProgramWeek)).toHaveLength(0);
+      expect(button(view, 'Weekly schedule')).toBeDefined();
+      expect(await AsyncStorage.getItem(HOME_LAYOUT_KEY)).toBe(
+        JSON.stringify(layout),
+      );
+      expect(await AsyncStorage.getItem(PROGRAM_KEY)).toBe(program);
+    } finally {
+      if (view) await act(async () => view.unmount());
+    }
+  },
+);
 
 it('shows CRESUM, a prominent template action, and truthful empty training stats', async () => {
   await AsyncStorage.clear();
