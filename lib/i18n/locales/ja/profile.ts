@@ -30,7 +30,7 @@ export default {
   'profile.byRegion': '地域に合わせる',
   'profile.pounds': 'ポンド',
   'profile.savePersonalization': '変更を保存',
-  'profile.homeDesign': 'ホームのデザイン',
+  'profile.homeDesign': '表示スタイル',
   'profile.homeDesignOriginal': 'オリジナル',
   'profile.notificationTransparency': '通知の透明度',
   'profile.headerOpacity': 'ヘッダーの不透明度',

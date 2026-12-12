@@ -31,7 +31,7 @@ export default {
   'profile.byRegion': 'Conforme a região',
   'profile.pounds': 'Libras',
   'profile.savePersonalization': 'Salvar alterações',
-  'profile.homeDesign': 'Design da tela inicial',
+  'profile.homeDesign': 'Estilo visual',
   'profile.homeDesignOriginal': 'Original',
   'profile.notificationTransparency': 'Transparência das notificações',
   'profile.headerOpacity': 'Opacidade do cabeçalho',

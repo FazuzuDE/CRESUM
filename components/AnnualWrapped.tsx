@@ -2,7 +2,11 @@ import { useMemo, useState } from 'react';
 import { View } from 'react-native';
 import { AppButton } from './AppButton';
 import { AppScrollView } from './AppScrollView';
-import { createThemedStyles } from './AppThemeProvider';
+import {
+  createThemedStyles,
+  useAppColors,
+  useAppTheme,
+} from './AppThemeProvider';
 import { GlassCard } from './GlassCard';
 import { LocalizedText as Text } from './LayoutDirection';
 import { useLocalization } from './LocalizationProvider';
@@ -62,6 +66,8 @@ function AnnualReport({
   close: () => void;
 }) {
   const { t, locale } = useLocalization();
+  const { palette } = useAppTheme();
+  const colors = useAppColors();
   const rtl = localeRegistry[locale].direction === 'rtl';
   const { mass } = useWeightUnits();
   const s = useStyles();
@@ -149,7 +155,14 @@ function AnnualReport({
     setShareError(false);
     try {
       await exportWrappedCard(
-        wrappedCardSvg(heading, label, rows, asOf, rtl),
+        wrappedCardSvg(
+          heading,
+          label,
+          rows,
+          asOf,
+          rtl,
+          palette === 'limeTempo' ? colors : undefined,
+        ),
         label,
       );
     } catch {

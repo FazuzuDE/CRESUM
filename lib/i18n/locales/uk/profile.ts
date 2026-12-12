@@ -30,7 +30,7 @@ export default {
   'profile.byRegion': 'За регіоном',
   'profile.pounds': 'Фунти',
   'profile.savePersonalization': 'Зберегти зміни',
-  'profile.homeDesign': 'Дизайн головної',
+  'profile.homeDesign': 'Стиль інтерфейсу',
   'profile.homeDesignOriginal': 'Оригінал',
   'profile.notificationTransparency': 'Прозорість сповіщень',
   'profile.headerOpacity': 'Непрозорість шапки',

@@ -30,7 +30,7 @@ export default {
   'profile.byRegion': 'علاقے کے مطابق',
   'profile.pounds': 'پاؤنڈ',
   'profile.savePersonalization': 'تبدیلیاں محفوظ کریں',
-  'profile.homeDesign': 'ہوم اسکرین کا ڈیزائن',
+  'profile.homeDesign': 'ظاہری انداز',
   'profile.homeDesignOriginal': 'اصل',
   'profile.notificationTransparency': 'اطلاعات کی شفافیت',
   'profile.headerOpacity': 'اوپری پٹی کی کدورت',

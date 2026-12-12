@@ -29,7 +29,7 @@ export default {
   'profile.byRegion': 'ప్రాంతం ప్రకారం',
   'profile.pounds': 'పౌండ్లు',
   'profile.savePersonalization': 'మార్పులను సేవ్ చేయండి',
-  'profile.homeDesign': 'హోమ్ స్క్రీన్ డిజైన్',
+  'profile.homeDesign': 'దృశ్య శైలి',
   'profile.homeDesignOriginal': 'అసలు',
   'profile.notificationTransparency': 'నోటిఫికేషన్‌ల పారదర్శకత',
   'profile.headerOpacity': 'హెడర్ అపారదర్శకత',

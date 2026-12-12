@@ -31,7 +31,7 @@ export default {
   'profile.byRegion': 'Ανά περιοχή',
   'profile.pounds': 'Λίβρες',
   'profile.savePersonalization': 'Αποθήκευση αλλαγών',
-  'profile.homeDesign': 'Σχεδιασμός αρχικής οθόνης',
+  'profile.homeDesign': 'Οπτικό στιλ',
   'profile.homeDesignOriginal': 'Αρχικός',
   'profile.notificationTransparency': 'Διαφάνεια ειδοποιήσεων',
   'profile.headerOpacity': 'Αδιαφάνεια κεφαλίδας',

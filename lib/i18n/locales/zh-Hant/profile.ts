@@ -29,7 +29,7 @@ export default {
   'profile.byRegion': '依地區',
   'profile.pounds': '磅',
   'profile.savePersonalization': '儲存變更',
-  'profile.homeDesign': '首頁設計',
+  'profile.homeDesign': '介面風格',
   'profile.homeDesignOriginal': '原版',
   'profile.notificationTransparency': '通知透明度',
   'profile.headerOpacity': '頂部欄不透明度',

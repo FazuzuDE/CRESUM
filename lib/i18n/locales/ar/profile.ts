@@ -30,7 +30,7 @@ export default {
   'profile.byRegion': 'حسب المنطقة',
   'profile.pounds': 'رطل',
   'profile.savePersonalization': 'حفظ التغييرات',
-  'profile.homeDesign': 'تصميم الصفحة الرئيسية',
+  'profile.homeDesign': 'النمط البصري',
   'profile.homeDesignOriginal': 'الأصلي',
   'profile.notificationTransparency': 'شفافية الإشعارات',
   'profile.headerOpacity': 'عتامة الترويسة',

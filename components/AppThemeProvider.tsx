@@ -17,7 +17,13 @@ import {
   type TextStyle,
   type ViewStyle,
 } from 'react-native';
-import { palettes, type AppColors, type AppColorScheme } from '@/lib/theme';
+import {
+  appPalettes,
+  type AppColors,
+  type AppColorScheme,
+  type AppPalette,
+} from '@/lib/theme';
+import { useHomeDesign } from './useHomeDesign';
 
 export const THEME_PREFERENCE_KEY = 'cresum.colorScheme';
 export const themePreferences = ['system', 'light', 'dark'] as const;
@@ -30,10 +36,20 @@ type ThemeStorage = {
 const ThemeContext = createContext<{
   preference: ThemePreference;
   scheme: AppColorScheme;
+  palette: AppPalette;
+  homeDesign: ReturnType<typeof useHomeDesign>;
   select: (preference: ThemePreference) => void;
 }>({
   preference: 'system',
   scheme: 'light',
+  palette: 'light',
+  homeDesign: {
+    value: 'original',
+    loading: false,
+    saving: false,
+    error: false,
+    select: async () => {},
+  },
   select: () => {},
 });
 
@@ -45,6 +61,8 @@ export function AppThemeProvider({
   storage: ThemeStorage;
 }) {
   const deviceScheme = useColorScheme();
+  const homeDesign = useHomeDesign(storage);
+  const limeTempo = homeDesign.value === 'bca';
   const [saved, setSaved] = useState<ThemePreference>();
   const selected = useRef(false);
   const pendingWrite = useRef(Promise.resolve());
@@ -64,10 +82,19 @@ export function AppThemeProvider({
     };
   }, [storage]);
   useEffect(() => {
-    if (saved && (Platform.OS === 'ios' || Platform.OS === 'android')) {
-      Appearance.setColorScheme(saved === 'system' ? 'auto' : saved);
-    }
-  }, [saved]);
+    if (
+      (!saved && !limeTempo) ||
+      (Platform.OS !== 'ios' && Platform.OS !== 'android')
+    )
+      return;
+    Appearance.setColorScheme(
+      limeTempo
+        ? 'dark'
+        : saved === 'light' || saved === 'dark'
+          ? saved
+          : 'auto',
+    );
+  }, [limeTempo, saved]);
   const select = useCallback(
     (next: ThemePreference) => {
       selected.current = true;
@@ -79,11 +106,15 @@ export function AppThemeProvider({
     [storage],
   );
   const preference = saved ?? 'system';
-  const scheme =
-    preference === 'system' ? (deviceScheme ?? 'light') : preference;
+  const scheme = limeTempo
+    ? 'dark'
+    : preference === 'system'
+      ? (deviceScheme ?? 'light')
+      : preference;
+  const palette: AppPalette = limeTempo ? 'limeTempo' : scheme;
   const value = useMemo(
-    () => ({ preference, scheme, select }),
-    [preference, scheme, select],
+    () => ({ preference, scheme, palette, homeDesign, select }),
+    [preference, scheme, palette, homeDesign, select],
   );
   return (
     <ThemeContext.Provider value={value}>{children}</ThemeContext.Provider>
@@ -95,7 +126,7 @@ export function useAppTheme() {
 }
 
 export function useAppColors() {
-  return palettes[useAppTheme().scheme];
+  return appPalettes[useAppTheme().palette];
 }
 
 type NamedStyles = Record<string, ViewStyle | TextStyle | ImageStyle>;
@@ -104,10 +135,11 @@ export function createThemedStyles<Styles extends NamedStyles>(
   createStyles: (colors: AppColors) => Styles & NamedStyles,
 ) {
   const styles = {
-    light: StyleSheet.create(createStyles(palettes.light)),
-    dark: StyleSheet.create(createStyles(palettes.dark)),
+    light: StyleSheet.create(createStyles(appPalettes.light)),
+    dark: StyleSheet.create(createStyles(appPalettes.dark)),
+    limeTempo: StyleSheet.create(createStyles(appPalettes.limeTempo)),
   };
   return function useThemedStyles() {
-    return styles[useAppTheme().scheme];
+    return styles[useAppTheme().palette];
   };
 }

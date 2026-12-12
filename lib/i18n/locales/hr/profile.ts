@@ -30,7 +30,7 @@ export default {
   'profile.byRegion': 'Prema regiji',
   'profile.pounds': 'Funte',
   'profile.savePersonalization': 'Spremi promjene',
-  'profile.homeDesign': 'Izgled početnog zaslona',
+  'profile.homeDesign': 'Vizualni stil',
   'profile.homeDesignOriginal': 'Izvorni',
   'profile.notificationTransparency': 'Prozirnost obavijesti',
   'profile.headerOpacity': 'Neprozirnost zaglavlja',

@@ -29,7 +29,7 @@ export default {
   'profile.byRegion': 'অঞ্চল অনুযায়ী',
   'profile.pounds': 'পাউন্ড',
   'profile.savePersonalization': 'পরিবর্তন সংরক্ষণ করুন',
-  'profile.homeDesign': 'হোমের নকশা',
+  'profile.homeDesign': 'ভিজ্যুয়াল স্টাইল',
   'profile.homeDesignOriginal': 'মূল',
   'profile.notificationTransparency': 'বিজ্ঞপ্তির স্বচ্ছতা',
   'profile.headerOpacity': 'হেডারের অস্বচ্ছতা',

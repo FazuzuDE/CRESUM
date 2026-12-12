@@ -30,7 +30,7 @@ export default {
   'profile.byRegion': 'प्रदेशानुसार',
   'profile.pounds': 'पाउंड',
   'profile.savePersonalization': 'बदल जतन करा',
-  'profile.homeDesign': 'मुख्यपृष्ठाची रचना',
+  'profile.homeDesign': 'दृश्य शैली',
   'profile.homeDesignOriginal': 'मूळ',
   'profile.notificationTransparency': 'सूचनांची पारदर्शकता',
   'profile.headerOpacity': 'हेडरची अपारदर्शकता',

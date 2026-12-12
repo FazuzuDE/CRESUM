@@ -30,7 +30,7 @@ export default {
   'profile.byRegion': 'பிராந்தியத்தின்படி',
   'profile.pounds': 'பவுண்டுகள்',
   'profile.savePersonalization': 'மாற்றங்களைச் சேமி',
-  'profile.homeDesign': 'முகப்புத் திரை வடிவமைப்பு',
+  'profile.homeDesign': 'காட்சி பாணி',
   'profile.homeDesignOriginal': 'அசல்',
   'profile.notificationTransparency': 'அறிவிப்புகளின் வெளிப்படைத்தன்மை',
   'profile.headerOpacity': 'தலைப்பு ஒளிபுகாமை',

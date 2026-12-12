@@ -31,7 +31,7 @@ export default {
   'profile.byRegion': 'Według regionu',
   'profile.pounds': 'Funty',
   'profile.savePersonalization': 'Zapisz zmiany',
-  'profile.homeDesign': 'Wygląd ekranu głównego',
+  'profile.homeDesign': 'Styl wizualny',
   'profile.homeDesignOriginal': 'Oryginalny',
   'profile.notificationTransparency': 'Przezroczystość powiadomień',
   'profile.headerOpacity': 'Krycie nagłówka',

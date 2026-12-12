@@ -7746,5 +7746,53 @@
     "context": "StringLiteral/JsxAttribute:title/JsxAttributes/JsxSelfClosingElement/JsxFragment",
     "kind": "brand",
     "reason": "Shared product style name used identically in all locales."
+  },
+  {
+    "file": "components/AppThemeProvider.tsx",
+    "line": 92,
+    "text": "dark",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ExpressionStatement/Block",
+    "kind": "internal",
+    "reason": "Internal palette, platform or preference identifier."
+  },
+  {
+    "file": "components/AppThemeProvider.tsx",
+    "line": 95,
+    "text": "auto",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/CallExpression/ExpressionStatement",
+    "kind": "internal",
+    "reason": "Internal palette, platform or preference identifier."
+  },
+  {
+    "file": "components/AppThemeProvider.tsx",
+    "line": 110,
+    "text": "dark",
+    "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Internal palette, platform or preference identifier."
+  },
+  {
+    "file": "components/AppThemeProvider.tsx",
+    "line": 114,
+    "text": "limeTempo",
+    "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Internal palette, platform or preference identifier."
+  },
+  {
+    "file": "components/HomeRouteHero.tsx",
+    "line": 10,
+    "text": "Lime Tempo",
+    "context": "StringLiteral/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "brand",
+    "reason": "Shared product style name."
+  },
+  {
+    "file": "lib/wrapped-card.ts",
+    "line": 33,
+    "text": "`<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"620\" height=\"${height}\" viewBox=\"0 0 620 ${height}\"><rect width=\"620\" height=\"${height}\" rx=\"28\" fill=\"${palette.background}\"/><g font-family=\"system-ui,sans-serif\">${line(title, 50, 24, palette.textSecondary)}${line(heading, 99, 36, palette.textPrimary)}${rows.map((row, i) => line(row, 150 + 48 * i, 27, palette.textPrimary)).join('')}${line(footer, height - 23, 18, palette.textSecondary)}</g></svg>`",
+    "context": "TemplateExpression/ReturnStatement/Block/FunctionDeclaration",
+    "kind": "internal",
+    "reason": "SVG serialization syntax."
   }
 ]

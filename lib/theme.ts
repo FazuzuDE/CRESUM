@@ -65,6 +65,38 @@ export const palettes: Record<AppColorScheme, AppColors> = {
   },
 };
 
+// Shared Lime Tempo design tokens.
+export const tempoColors = {
+  background: '#161719',
+  hero: '#222428',
+  border: '#2F3238',
+  accent: '#C8F135',
+  text: '#F5F3EE',
+  copy: '#B9BDC4',
+  actionInk: '#161719',
+} as const;
+
+export type AppPalette = AppColorScheme | 'limeTempo';
+export const appPalettes: Record<AppPalette, AppColors> = {
+  ...palettes,
+  limeTempo: {
+    ...palettes.dark,
+    primary: tempoColors.accent,
+    primaryTint: '#30391F',
+    secondary: '#C9C4B8',
+    background: tempoColors.background,
+    surface: tempoColors.hero,
+    surfaceSubtle: '#2A2D31',
+    textPrimary: tempoColors.text,
+    textEmphasis: '#FFFFFF',
+    textSecondary: tempoColors.copy,
+    textTertiary: '#A3A7AD',
+    libraryActionInk: tempoColors.accent,
+    separator: tempoColors.border,
+    wheelSelectionSeparator: '#666A72',
+  },
+};
+
 export const spacing = {
   xxs: 4,
   xs: 8,
@@ -137,14 +169,3 @@ export const cardShadow = {
   shadowRadius: 16,
   shadowOffset: { width: 0, height: 6 },
 };
-
-// Scoped to the opt-in Lime Tempo surfaces.
-export const tempoColors = {
-  background: '#161719',
-  hero: '#222428',
-  border: '#2F3238',
-  accent: '#C8F135',
-  text: '#F5F3EE',
-  copy: '#B9BDC4',
-  actionInk: '#161719',
-} as const;

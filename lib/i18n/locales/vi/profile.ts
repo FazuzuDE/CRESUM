@@ -30,7 +30,7 @@ export default {
   'profile.byRegion': 'Theo khu vực',
   'profile.pounds': 'Pao',
   'profile.savePersonalization': 'Lưu thay đổi',
-  'profile.homeDesign': 'Thiết kế màn hình chính',
+  'profile.homeDesign': 'Phong cách giao diện',
   'profile.homeDesignOriginal': 'Bản gốc',
   'profile.notificationTransparency': 'Độ trong suốt của thông báo',
   'profile.headerOpacity': 'Độ mờ của đầu trang',
