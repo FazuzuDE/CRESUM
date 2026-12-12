@@ -1,11 +1,17 @@
 import { isPressable } from './pressable';
-import { FlatList, Text, TextInput, View } from 'react-native';
+import { FlatList, StyleSheet, Text, TextInput, View } from 'react-native';
 import type { ReactElement } from 'react';
 import { VolumeTrendChart } from '../../components/VolumeTrendChart';
 import { EstimatedOneRepMaxBars } from '../../components/EstimatedOneRepMaxBars';
 import { ExercisePerformance } from '../../components/ExercisePerformance';
 import { WorkoutHistory } from '../../components/WorkoutHistory';
 import { Dock } from '../../components/Dock';
+import { AppButton } from '../../components/AppButton';
+import {
+  AppThemeProvider,
+  THEME_PREFERENCE_KEY,
+} from '../../components/AppThemeProvider';
+import { appPalettes, type AppPalette } from '../theme';
 import { MuscleProgress } from '../../components/MuscleProgress';
 import { MuscleSegments } from '../../components/MusclePageControls';
 import App from '../../app/index';
@@ -127,6 +133,107 @@ it('uses the same Progress period after loading history without filtering the ar
   expect(view.root.findByType(ExercisePerformance).props.period).toBe('ALL');
   act(() => view.unmount());
 });
+
+it('preserves the open Progress panes and saved history across appearance changes', async () => {
+  const savedWorkout = {
+    ...workout('saved', 22, 'bench', 'Saved Bench', '65'),
+    name: 'Upper Body',
+  };
+  await AsyncStorage.clear();
+  await AsyncStorage.setItem(THEME_PREFERENCE_KEY, 'light');
+  await AsyncStorage.setItem(
+    'fitflow_state_v1',
+    JSON.stringify({
+      schemaVersion: 1,
+      activeWorkout: null,
+      history: [savedWorkout],
+      templates: [],
+    }),
+  );
+
+  let view: ReturnType<typeof create> | undefined;
+  const mount = () =>
+    act(async () => {
+      view = create(
+        <AppThemeProvider storage={AsyncStorage}>
+          <App />
+        </AppThemeProvider>,
+      );
+    });
+  const button = (title: string) =>
+    view!.root
+      .findAllByType(AppButton)
+      .find((node: { props: { title: string } }) => node.props.title === title);
+  const pane = () => view!.root.findByProps({ testID: 'progress-muscle-pane' });
+  const period = () => view!.root.findByType(MuscleSegments);
+  const assertPalette = (palette: AppPalette) =>
+    expect(StyleSheet.flatten(pane().props.style).backgroundColor).toBe(
+      appPalettes[palette].background,
+    );
+  const checkHistoryDetails = () => {
+    const history = view!.root.findByType(WorkoutHistory);
+    expect(history.props.history).toEqual([savedWorkout]);
+    expect(
+      history
+        .findAllByType(Text)
+        .map((text: { props: { children: unknown } }) => text.props.children),
+    ).toContain('Workout details');
+  };
+
+  try {
+    await mount();
+    press(view!, 'Progress');
+    press(view!, 'Progress period ALL');
+    press(view!, 'Open Upper Body workout details');
+    checkHistoryDetails();
+    press(view!, 'Muscles');
+    act(() => period().props.onChange('4w'));
+    assertPalette('light');
+    const originalPane = pane();
+
+    for (const [option, palette] of [
+      ['Dark', 'dark'],
+      ['Lime Tempo', 'limeTempo'],
+      ['Original', 'dark'],
+      ['Lime Tempo', 'limeTempo'],
+    ] as const) {
+      press(view!, 'Profile');
+      expect(pane().props.accessibilityElementsHidden).toBe(true);
+      if (!button(option))
+        await act(async () => button('Appearance').props.onPress());
+      await act(async () => button(option).props.onPress());
+      press(view!, 'Progress');
+
+      assertPalette(palette);
+      expect(pane()).toBe(originalPane);
+      expect(pane().props.accessibilityElementsHidden).toBe(false);
+      expect(period().props.value).toBe('4w');
+    }
+
+    const back = pane()
+      .findAll(isPressable)
+      .find(
+        (node: { props: { testID?: string } }) =>
+          node.props.testID === 'progress-muscle-back',
+      );
+    act(() => back.props.onPress());
+    expect(pane().props.accessibilityElementsHidden).toBe(true);
+    expect(view!.root.findByType(ExercisePerformance).props.period).toBe('ALL');
+    checkHistoryDetails();
+
+    await act(async () => view!.unmount());
+    view = undefined;
+    await mount();
+    press(view!, 'Progress');
+    press(view!, 'Open Upper Body workout details');
+    checkHistoryDetails();
+    press(view!, 'Muscles');
+    assertPalette('limeTempo');
+    expect(pane().props.accessibilityElementsHidden).toBe(false);
+  } finally {
+    if (view) await act(async () => view!.unmount());
+  }
+}, 15_000);
 
 const press = (view: ReturnType<typeof create>, label: string) => {
   const node = view.root
