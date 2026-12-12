@@ -4,7 +4,12 @@ import { Text, StyleSheet, View } from 'react-native';
 import App from '../../app/index';
 import { AppButton } from '../../components/AppButton';
 import { Confirmation } from '../../components/Confirmation';
-import { Dock } from '../../components/Dock';
+import { Dock, type DockTab } from '../../components/Dock';
+import {
+  AppThemeProvider,
+  THEME_PREFERENCE_KEY,
+} from '../../components/AppThemeProvider';
+import { appPalettes } from '../theme';
 import { SessionEffortEditor } from '../../components/SessionEffortEditor';
 import { GlassCard } from '../../components/GlassCard';
 import { LocalizedTextInput } from '../../components/LayoutDirection';
@@ -852,3 +857,89 @@ it('sets up and selects a gym from Profile, then displays its settings in Workou
   expect(text).toContain('Equipment not listed at this gym');
   act(() => view.unmount());
 });
+
+it('preserves logged sets and the rest deadline across theme switches and relaunch', async () => {
+  await AsyncStorage.clear();
+  await completeOnboardingForTest();
+  await AsyncStorage.setItem(THEME_PREFERENCE_KEY, 'light');
+
+  let view: ReturnType<typeof create> | undefined;
+  const mount = () =>
+    act(async () => {
+      view = create(
+        <AppThemeProvider storage={AsyncStorage}>
+          <App />
+        </AppThemeProvider>,
+      );
+    });
+  const button = (title: string) =>
+    view!.root
+      .findAllByType(AppButton)
+      .find((node: { props: { title: string } }) => node.props.title === title);
+  const pressable = (label: string) =>
+    view!.root
+      .findAll(isPressable)
+      .find(
+        (node: { props: { accessibilityLabel: string } }) =>
+          node.props.accessibilityLabel === label,
+      );
+  const navigate = (tab: DockTab) =>
+    act(async () => view!.root.findByType(Dock).props.onChange(tab));
+  const selectAppearance = async (option: string) => {
+    await navigate('profile');
+    if (!button(option))
+      await act(async () => button('Appearance').props.onPress());
+    await act(async () => button(option).props.onPress());
+    await navigate('workout');
+  };
+  const workout = (): WorkoutSession =>
+    view!.root.findByType(Workout).props.session;
+  const restTextColor = () => {
+    const timer = view!.root
+      .findAllByType(Text)
+      .find(({ props }: { props: { accessibilityLabel?: string } }) =>
+        /^\d+ seconds? remaining$/.test(props.accessibilityLabel ?? ''),
+      );
+    return StyleSheet.flatten(timer?.props.style)?.color;
+  };
+
+  try {
+    await mount();
+    await act(async () => pressable('Start Upper Body').props.onPress());
+    editWorkoutSet(view, 1, '60.5', '8');
+    await act(async () => pressable('Complete set 1').props.onPress());
+    editWorkoutSet(view, 2, '62.5', '7');
+    const before = workout();
+    expect(before.restEndsAt).toEqual(expect.any(Number));
+    expect(before.exercises[0].sets[0]).toMatchObject({
+      weight: '60.5',
+      reps: '8',
+      completedAt: expect.any(Number),
+    });
+    expect(before.exercises[0].sets[1]).toMatchObject({
+      weight: '62.5',
+      reps: '7',
+    });
+
+    expect(restTextColor()).toBe(appPalettes.light.primary);
+    await selectAppearance('Dark');
+    expect(restTextColor()).toBe(appPalettes.dark.primary);
+    expect(workout()).toEqual(before);
+    await selectAppearance('Lime Tempo');
+    expect(restTextColor()).toBe(appPalettes.limeTempo.primary);
+    expect(workout()).toEqual(before);
+
+    await act(async () => view!.unmount());
+    view = undefined;
+    await mount();
+    await navigate('workout');
+    expect(restTextColor()).toBe(appPalettes.limeTempo.primary);
+    expect(workout()).toEqual(before);
+
+    await act(async () => button('Skip rest').props.onPress());
+    expect(workout().restEndsAt).toBeUndefined();
+    expect(workout().exercises).toEqual(before.exercises);
+  } finally {
+    if (view) await act(async () => view!.unmount());
+  }
+}, 15_000);
