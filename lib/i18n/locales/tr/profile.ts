@@ -1,4 +1,5 @@
 export default {
+  'csv.export': 'Antrenman geçmişini CSV olarak dışa aktar',
   'csv.undoUnavailable':
     'Bu içe aktarmada özgün verileri doğrulanabilen antrenman yok.',
   'csv.undoImport': 'Son CSV içe aktarmasını geri al',

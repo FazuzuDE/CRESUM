@@ -1,4 +1,5 @@
 export default {
+  'csv.export': 'Xuất lịch sử tập luyện dưới dạng CSV',
   'csv.undoUnavailable':
     'Lần nhập này không có buổi tập nào có dữ liệu gốc xác minh được.',
   'csv.undoImport': 'Hoàn tác lần nhập CSV gần nhất',

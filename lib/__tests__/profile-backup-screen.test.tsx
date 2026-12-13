@@ -145,6 +145,44 @@ it('previews new/existing history counts and imports only after the explicit act
   act(() => view.unmount());
 });
 
+it('offers a separate CSV export while a workout is active', () => {
+  const onCsvExport = jest.fn();
+  const onExport = jest.fn();
+  let view: any;
+  const render = (history: ReturnType<typeof make>[]) => (
+    <ProfileSettings
+      templates={[...defaultTemplates]}
+      history={history}
+      busy={false}
+      createTemplate={jest.fn()}
+      updateTemplate={jest.fn()}
+      deleteTemplate={jest.fn()}
+      backup={{
+        disabled: false,
+        hasActiveWorkout: true,
+        onExport,
+        onRestore: jest.fn(),
+        onCsvExport,
+      }}
+    />
+  );
+  act(() => {
+    view = create(render([]));
+  });
+  act(() => button(view, 'Backup & restore').props.onPress());
+  expect(button(view, 'Export workout history as CSV').props.disabled).toBe(
+    true,
+  );
+  act(() => view.update(render([make()])));
+  expect(button(view, 'Export workout history as CSV').props.disabled).toBe(
+    false,
+  );
+  act(() => button(view, 'Export workout history as CSV').props.onPress());
+  expect(onCsvExport).toHaveBeenCalledTimes(1);
+  expect(onExport).not.toHaveBeenCalled();
+  act(() => view.unmount());
+});
+
 it('opens CSV preview from Profile during an active workout without invoking history writers', async () => {
   const onImport = jest.fn();
   const onRestore = jest.fn();

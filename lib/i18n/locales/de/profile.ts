@@ -1,4 +1,5 @@
 export default {
+  'csv.export': 'Trainingsverlauf als CSV exportieren',
   'csv.undoUnavailable':
     'Dieser Import enthält keine Trainings, deren ursprüngliche Daten sich prüfen lassen.',
   'csv.undoImport': 'Letzten CSV-Import rückgängig machen',

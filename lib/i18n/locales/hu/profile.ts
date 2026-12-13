@@ -1,4 +1,5 @@
 export default {
+  'csv.export': 'Edzéselőzmények exportálása CSV-be',
   'csv.undoUnavailable':
     'Ebben az importban nincsenek olyan edzések, amelyek eredeti adatai ellenőrizhetők.',
   'csv.undoImport': 'Utolsó CSV-import visszavonása',

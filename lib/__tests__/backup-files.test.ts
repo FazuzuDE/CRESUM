@@ -50,6 +50,20 @@ it('passes the app-provided localized title to the OS without changing backup by
   );
   expect(mockWrite).toHaveBeenCalledWith('{"backup":true}');
 });
+it('shares workout history as CSV through the native file share sheet', async () => {
+  const csv = '\uFEFFworkout_id,weight_kg\r\n"workout-1",30\r\n';
+  await shareBackupFile(csv, 'Export workout history as CSV', 'csv');
+  expect(mockWrite).toHaveBeenCalledWith(csv);
+  expect(Sharing.shareAsync).toHaveBeenCalledWith(
+    expect.any(String),
+    expect.objectContaining({
+      mimeType: 'text/csv',
+      UTI: 'public.comma-separated-values-text',
+      dialogTitle: 'Export workout history as CSV',
+    }),
+  );
+  expect(mockDelete).toHaveBeenCalledTimes(1);
+});
 it('returns picker cancellation silently and rejects oversized files before reading', async () => {
   expect(await pickBackupFile()).toBeNull();
   jest.mocked(Picker.getDocumentAsync).mockResolvedValueOnce({

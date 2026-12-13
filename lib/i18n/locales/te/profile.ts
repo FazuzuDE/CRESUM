@@ -1,4 +1,5 @@
 export default {
+  'csv.export': 'వ్యాయామ చరిత్రను CSVగా ఎగుమతి చేయండి',
   'csv.undoUnavailable': 'అసలు డేటాను ధృవీకరించగల వర్కౌట్‌లు ఈ దిగుమతిలో లేవు.',
   'csv.undoImport': 'చివరి CSV దిగుమతిని రద్దు చేయండి',
   'csv.undoQuestion':
