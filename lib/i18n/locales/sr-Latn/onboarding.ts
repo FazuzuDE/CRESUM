@@ -1,0 +1,167 @@
+export default {
+  'onboarding.skipSchedule': 'Preskoči i počni!',
+  'onboarding.scheduleFlexible':
+    'Ovo je predlog rasporeda. Možeš ga promeniti u bilo kom trenutku.',
+  'onboarding.scheduleWelcome': 'Dobro došli!',
+  'onboarding.scheduleSaved': 'Raspored je podešen.',
+  'onboarding.scheduleReady': 'Sve je spremno za tvoj prvi trening.',
+  'onboarding.personalRecords': 'Do novih ličnih rekorda!',
+  'onboarding.welcomeOk': 'U redu',
+  'program.universal': 'Univerzalni',
+  'onboarding.configureSchedule': 'Podesi raspored',
+  'onboarding.chooseWeekdays': 'Izaberi tri dana u nedelji.',
+  'program.chestAndArms': 'Grudi i ruke',
+  'program.treadmill': 'Hodanje na traci',
+  'program.bike': 'Sobni bicikl',
+  'program.moderate': 'Umereno',
+  'onboarding.decimalPart': 'Decimalni deo',
+  'onboarding.welcomeTagline': 'Svi tvoji treninzi na jednom mestu.',
+  'onboarding.bodyOptionalHelp':
+    'Unesi podatke koje želiš. Možeš ih izmeniti u profilu.',
+  'onboarding.skipForNow': 'Preskoči za sada',
+  'onboarding.heightLabel': 'Visina',
+  'onboarding.weightLabel': 'Težina',
+  'onboarding.select': 'Izaberi',
+  'onboarding.cm': 'cm',
+  'onboarding.kg': 'kg',
+  'onboarding.startPath': 'Kako želiš da počneš?',
+  'onboarding.findProgram': 'Pronađi program',
+  'onboarding.findProgramHelp': 'Izaberi cilj i dobićeš početni plan.',
+  'onboarding.startOwn': 'Počni samostalno',
+  'onboarding.startOwnHelp': 'Idi pravo na početni ekran.',
+  'onboarding.goalQuestion': 'Koji je tvoj cilj treninga?',
+  'onboarding.loseWeight': 'Smanjenje telesne težine',
+  'onboarding.strengthPlan': 'Tvoj plan treninga snage',
+  'onboarding.trainingPlan': 'Tvoj plan treninga',
+  'onboarding.weeklySchedule': 'Nedeljni raspored',
+  'onboarding.workoutIndex': 'Trening {{index, number}}',
+  'onboarding.begin': 'Počni',
+  'onboarding.weeklyCount': {
+    one: '{{count, number}} trening nedeljno',
+    few: '{{count, number}} treninga nedeljno',
+    other: '{{count, number}} treninga nedeljno',
+  },
+  'onboarding.workoutSaved':
+    'Trening je sačuvan, ali napredak u početnom podešavanju nije sačuvan.',
+  'onboarding.firstWorkout': 'Tvoj prvi trening',
+  'onboarding.firstWorkoutHelp':
+    'Napravi trening koji kasnije možeš da pokreneš i izmeniš. Planirane vrednosti se ne računaju kao završene serije.',
+  'onboarding.welcome': 'Dobro došli u CRESUM',
+  'onboarding.intro': 'Treniraj. Beleži. Napreduj. Tvoj napredak počinje ovde.',
+  'onboarding.nameQuestion': 'Kako da te zovemo?',
+  'onboarding.name': 'Tvoje ime',
+  'onboarding.continue': 'Nastavi',
+  'onboarding.next': 'Dalje',
+  'onboarding.goal': 'Cilj treninga',
+  'onboarding.goalHelp': 'Na šta želiš da se usredsrediš?',
+  'onboarding.muscle': 'Povećanje mišićne mase',
+  'onboarding.strength': 'Povećanje snage',
+  'onboarding.fitness': 'Opšta kondicija',
+  'onboarding.manual': 'Samostalno podesi treninge',
+  'onboarding.experience': 'Iskustvo u treningu',
+  'onboarding.experienceHelp': 'Izaberi nivo koji ti najviše odgovara.',
+  'onboarding.beginner': 'Početni nivo',
+  'onboarding.some': 'Imam nešto iskustva',
+  'onboarding.experienced': 'Napredni nivo',
+  'onboarding.body': 'Telesni podaci',
+  'onboarding.bodyHelp':
+    'Neobavezni podaci za profil. Ne koriste se za određivanje radne težine.',
+  'onboarding.optional': '{{label}} · neobavezno',
+  'onboarding.birth': 'Datum rođenja',
+  'onboarding.chooseDate': 'Izaberi datum',
+  'onboarding.height': 'Visina (cm)',
+  'onboarding.weight': 'Telesna težina ({{weightUnit}})',
+  'onboarding.notProvided': 'Nije uneto',
+  'onboarding.skipBody': 'Nastavi bez telesnih podataka',
+  'onboarding.ready': 'Sve je spremno za početak',
+  'onboarding.review': 'Pregledaj svoj program',
+  'onboarding.summary': {
+    one: '{{count, number}} trening snage nedeljno · teretana · početak {{date}}',
+    few: '{{count, number}} treninga snage nedeljno · teretana · početak {{date}}',
+    other:
+      '{{count, number}} treninga snage nedeljno · teretana · početak {{date}}',
+  },
+  'onboarding.attribution':
+    'CRESUM je prilagodio objavljene programe prema smernicama organizacija ACSM, NSCA, ACE, HSS i NHS. Radnu težinu podešavaš ručno. Planirane vrednosti se ne računaju kao završene serije.',
+  'onboarding.hideProgram': 'Sakrij ceo program',
+  'onboarding.viewProgram': 'Prikaži ceo program',
+  'onboarding.week': 'Nedelja {{index, number}}: {{schedule}}',
+  'onboarding.slot': '{{key}} · {{date}}',
+  'onboarding.day': '{{key}} · {{name}}',
+  'onboarding.movement':
+    '{{name}} · {{sets, number}} × {{min, number}}–{{max, number}} · odmor {{restMin, number}}–{{restMax, number}} s',
+  'onboarding.movementPerSide':
+    '{{name}} · {{sets, number}} × {{min, number}}–{{max, number}} po strani · odmor {{restMin, number}}–{{restMax, number}} s',
+  'onboarding.warmup':
+    'Zagrej se zasebno. Izaberi opterećenje s kojim ti ostaju 2–3 ponavljanja u rezervi. Kada kontrolisano dostigneš gornju granicu ponavljanja, povećaj opterećenje ručno. Nema automatskog povećanja.',
+  'onboarding.cardio':
+    'Hodanje ili vožnja bicikla: postepeno teži ka 150 minuta umerene aktivnosti nedeljno. Počni od 10–15 minuta po treningu, tempom koji ti odgovara. Kardio smernice su odvojene od evidencije treninga snage.',
+  'onboarding.hideSchedule': 'Sakrij podešavanja rasporeda',
+  'onboarding.schedule': 'Podešavanja rasporeda',
+  'onboarding.startDateValue': 'Datum početka · {{date}}',
+  'onboarding.startDate': 'Datum početka',
+  'onboarding.frequency': 'Treninga nedeljno',
+  'onboarding.workouts': {
+    one: '{{count, number}} trening',
+    few: '{{count, number}} treninga',
+    other: '{{count, number}} treninga',
+  },
+  'onboarding.frequencyHelp':
+    'Za ovaj cilj i nivo iskustva proveren program postoji samo za preporučeni broj treninga. Za drugačiji broj podesi program ručno.',
+  'onboarding.sessionDay':
+    'Trening {{index, number}} · dan nedelje programa (1–7)',
+  'onboarding.sessionDayLabel':
+    'Trening {{index, number}}: dan nedelje programa',
+  'onboarding.reduced': 'Prvi trening: 1 serija po vežbi',
+  'onboarding.reduce':
+    'Tek počinješ? Svaku vežbu na prvom treningu svedi na 1 seriju',
+  'onboarding.retryStart': 'Pokušaj ponovo',
+  'onboarding.saving': 'Čuvanje programa…',
+  'onboarding.start': 'POČNI!',
+  'onboarding.openSaved': 'Otvori sačuvane treninge',
+  'onboarding.back': 'Nazad',
+  'onboarding.backProfile': 'Nazad na profil',
+  'onboarding.missing': 'Potrebne vežbe nisu dostupne: {{exercises}}',
+  'onboarding.retry': 'Ponovi početno podešavanje',
+  'onboarding.bypass': 'Nastavi u aplikaciju',
+  'onboarding.loading': 'Učitavanje treninga…',
+  'onboarding.savedUnavailable':
+    'Sačuvani treninzi nisu dostupni. Koristi dugme iznad da pokušaš ponovo.',
+  'program.day.F': 'Celo telo',
+  'program.day.U': 'Gornji deo tela',
+  'program.day.L': 'Donji deo tela',
+  'program.day.A': 'Snaga A',
+  'program.day.B': 'Snaga B',
+  'program.day.C': 'Snaga C',
+  'program.day.D': 'Snaga D',
+  'program.day.E': 'Snaga E',
+  'program.day.G': 'Kondicija G',
+  'program.day.H': 'Kondicija H',
+  'error.nameRequired': 'Unesi ime da nastaviš.',
+  'error.birthDate': 'Unesi ispravan datum rođenja ili ostavi polje prazno.',
+  'error.height': 'Unesi ispravnu visinu ili ostavi polje prazno.',
+  'error.bodyWeight': 'Unesi ispravnu telesnu težinu ili ostavi polje prazno.',
+  'error.age': 'Unesi ispravan broj godina ili ostavi polje prazno.',
+  'error.under18':
+    'Početni programi za odrasle nisu dostupni mlađima od 18 godina. Treninge možeš da podesiš ručno.',
+  'error.programFrequency':
+    'Za ovaj broj treninga nema proverenog programa. Zadrži preporučeni broj ili podesi program ručno.',
+  'error.programMissing':
+    'Potrebne vežbe nisu dostupne. Pregledaj program ili ga podesi ručno.',
+  'error.programSelection':
+    'Izaberi cilj i nivo iskustva za pripremu programa.',
+  'error.programProposal':
+    'Predlog programa nije dostupan. Pregledaj sve potrebne vežbe i datume.',
+  'error.programSchedule':
+    'Izaberi datum za svaki planirani trening. Za drugačiji broj treninga potreban je proveren program.',
+  'error.programRest':
+    'Ostavi bar jedan dan odmora između treninga za celo telo.',
+  'error.programSplitRest':
+    'Ostavi dovoljno vremena za oporavak pre ponovnog treninga istog dela tela.',
+  'error.programSave':
+    'Čuvanje programa nije uspelo. Pokušaj ponovo; treninzi nisu izgubljeni.',
+  'error.onboardingLoad':
+    'Sačuvano početno podešavanje nije dostupno. Pokušaj ponovo ili nastavi u aplikaciju; treninzi nisu izgubljeni.',
+  'error.onboardingSave':
+    'Napredak u početnom podešavanju nije sačuvan. Pokušaj ponovo pre zatvaranja aplikacije.',
+} as const;

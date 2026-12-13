@@ -1,0 +1,18 @@
+{
+  "home.tonnes": {
+    "text": "{{value}} t",
+    "reason": "International metric tonne symbol."
+  },
+  "onboarding.cm": {
+    "text": "cm",
+    "reason": "International centimetre symbol."
+  },
+  "onboarding.kg": {
+    "text": "kg",
+    "reason": "International kilogram symbol."
+  },
+  "sharing.weight": {
+    "text": "{{weight}} kg",
+    "reason": "Numeral and international kilogram symbol only."
+  }
+}

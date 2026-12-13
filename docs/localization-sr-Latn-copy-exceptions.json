@@ -1,0 +1,46 @@
+{
+  "catalog.exercise.plank": {
+    "text": "Plank",
+    "reason": "Established borrowed exercise name in Serbian gyms."
+  },
+  "history.filterButton": {
+    "text": "Filter · {{filter}}",
+    "reason": "Filter is the Serbian word for this control."
+  },
+  "home.tonnes": {
+    "text": "{{value}} t",
+    "reason": "International metric tonne symbol."
+  },
+  "onboarding.cm": {
+    "text": "cm",
+    "reason": "International centimetre symbol."
+  },
+  "onboarding.kg": {
+    "text": "kg",
+    "reason": "International kilogram symbol."
+  },
+  "profile.homeDesignOriginal": {
+    "text": "Original",
+    "reason": "Original is the app's established design option name and is also Serbian."
+  },
+  "conflict.setValue": {
+    "text": "{{weight}} kg × {{reps}} · {{status}}",
+    "reason": "Placeholders and international kilogram symbol only."
+  },
+  "conflict.setValueBoth": {
+    "text": "{{weight}} kg × {{reps}} / {{other}} · {{status}}",
+    "reason": "Placeholders and international kilogram symbol only."
+  },
+  "progress.kg": {
+    "text": "kg",
+    "reason": "International kilogram symbol."
+  },
+  "sharing.weight": {
+    "text": "{{weight}} kg",
+    "reason": "Numeral and international kilogram symbol only."
+  },
+  "sharing.linkRef": {
+    "text": "Link {{id}} · {{date}}",
+    "reason": "Link is the ordinary Serbian loanword for a web link."
+  }
+}

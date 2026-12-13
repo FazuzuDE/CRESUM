@@ -312,6 +312,7 @@ async function main() {
         const croatian = locale === 'hr';
         const slovak = locale === 'sk';
         const bulgarian = locale === 'bg';
+        const serbian = locale === 'sr-Cyrl' || locale === 'sr-Latn';
         const portuguese = locale === 'pt-PT' || locale === 'pt-BR';
         const regionalLocale =
           bokmal ||
@@ -321,6 +322,7 @@ async function main() {
           portuguese ||
           croatian ||
           slovak ||
+          serbian ||
           bulgarian;
         const verifyRtlRoundTrip = ['te', 'ta', 'ur'].includes(locale);
         const offlineWorkout =
@@ -565,14 +567,15 @@ async function main() {
             else if (finnish) result.finnishDeviceLanguage = true;
             else if (danish) result.danishDeviceLanguage = true;
             else if (czech) result.czechDeviceLanguage = true;
-            else if (slovak || bulgarian) {
+            else if (slovak || bulgarian || serbian) {
               await page
                 .getByRole('textbox', {
                   name: text('onboarding.name'),
                   exact: true,
                 })
                 .waitFor();
-              if (bulgarian) result.bulgarianDeviceLanguage = true;
+              if (serbian) result.serbianDeviceLanguage = true;
+              else if (bulgarian) result.bulgarianDeviceLanguage = true;
               else result.slovakDeviceLanguage = true;
             } else if (croatian) result.croatianDeviceLanguage = true;
             else result.portugueseDeviceLanguage = true;
@@ -935,14 +938,22 @@ async function main() {
             else if (danish) result.danishSettingsSelection = true;
             else if (czech) result.czechSettingsSelection = true;
             else if (portuguese) result.portugueseSettingsSelection = true;
-            else if (locale === 'hu' || croatian || slovak || bulgarian) {
+            else if (
+              locale === 'hu' ||
+              croatian ||
+              slovak ||
+              bulgarian ||
+              serbian
+            ) {
               await page.reload();
               await page
                 .getByRole('tab', { name: contains(text('nav.profile')) })
                 .click();
               await button('profile.myWorkouts', false).waitFor();
               assert.deepEqual(await readProgramState(), dataBeforeSwitch);
-              if (bulgarian) result.bulgarianSettingsSelectionPersists = true;
+              if (serbian) result.serbianSettingsSelectionPersists = true;
+              else if (bulgarian)
+                result.bulgarianSettingsSelectionPersists = true;
               else if (slovak) result.slovakSettingsSelectionPersists = true;
               else if (croatian)
                 result.croatianSettingsSelectionPersists = true;
@@ -1084,7 +1095,16 @@ async function main() {
                                   ],
                                   ['跑步機', 'treadmill-walking'],
                                 ];
-              for (const [term, exercise] of queries) {
+              const localizedQueries = serbian
+                ? [
+                    ['мртво дизање', 'barbell-deadlift'],
+                    ['mrtvo dizanje', 'barbell-deadlift'],
+                    ['cucanj sa sipkom na ledjima', 'barbell-back-squat'],
+                    ['GHD подизање', 'glute-ham-raise'],
+                    ['obrnuti trbusnjak', 'bodyweight-floor-reverse-crunch'],
+                  ]
+                : queries;
+              for (const [term, exercise] of localizedQueries) {
                 await query.fill(term);
                 await page
                   .getByRole('button', {
@@ -1101,6 +1121,7 @@ async function main() {
               else if (finnish) result.finnishOfflineSearch = true;
               else if (danish) result.danishOfflineSearch = true;
               else if (czech) result.czechOfflineSearch = true;
+              else if (serbian) result.serbianOfflineSearch = true;
               else if (bulgarian) result.bulgarianOfflineSearch = true;
               else if (slovak) result.slovakOfflineSearch = true;
               else if (croatian) result.croatianOfflineSearch = true;
@@ -1127,6 +1148,8 @@ async function main() {
               'hr',
               'sk',
               'bg',
+              'sr-Cyrl',
+              'sr-Latn',
             ].includes(locale)
           ) {
             const all = text('library.all');
@@ -1423,6 +1446,8 @@ async function main() {
               'hr',
               'sk',
               'bg',
+              'sr-Cyrl',
+              'sr-Latn',
             ].includes(locale)
               ? 62.5
               : 12.5;
@@ -1437,7 +1462,8 @@ async function main() {
               portuguese ||
               croatian ||
               slovak ||
-              bulgarian) &&
+              bulgarian ||
+              serbian) &&
             width === 390;
           const weightInput =
             taiwan && !asciiDigitCase
@@ -1461,7 +1487,8 @@ async function main() {
                 portuguese ||
                 croatian ||
                 slovak ||
-                bulgarian) &&
+                bulgarian ||
+                serbian) &&
                 asciiDigitCase
                 ? '62.5'
                 : '62,5',
@@ -1474,6 +1501,7 @@ async function main() {
             else if (czech) result.czechInput = input;
             else if (croatian) result.croatianInput = input;
             else if (slovak) result.slovakInput = input;
+            else if (serbian) result.serbianInput = input;
             else if (bulgarian) result.bulgarianInput = input;
             else result.portugueseInput = input;
           }
@@ -1772,7 +1800,7 @@ async function main() {
             .waitFor();
           result.localizedProgressRecord = true;
           await capture('progress');
-          if (croatian || slovak || bulgarian) {
+          if (croatian || slovak || bulgarian || serbian) {
             await page
               .getByRole('button', { name: 'CRESUM Wrapped', exact: true })
               .click();
@@ -1801,7 +1829,8 @@ async function main() {
             assert.ok(svg.includes(dateLine));
             assert.ok(svg.includes(text('stats.workouts')));
             assert.ok(!svg.includes(text('progress.estimated')));
-            if (bulgarian) result.bulgarianWrappedExport = true;
+            if (serbian) result.serbianWrappedExport = true;
+            else if (bulgarian) result.bulgarianWrappedExport = true;
             else if (slovak) result.slovakWrappedExport = true;
             else result.croatianWrappedExport = true;
             await button('library.back').click();

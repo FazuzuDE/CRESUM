@@ -16,8 +16,11 @@ it.each(['hr', 'hr-HR', 'hr-BA', 'HR-hr'])(
 
 it('does not map unregistered Balkan languages to Croatian', () => {
   expect(resolveLocale('system', ['bs-BA', 'de-DE'])).toBe('de');
-  expect(resolveLocale('system', ['sr-Latn-RS', 'de-DE'])).toBe('de');
   expect(resolveLocale('system', ['cnr-ME'])).toBe('en');
+});
+
+it('uses explicit Serbian Latin instead of Croatian or the secondary language', () => {
+  expect(resolveLocale('system', ['sr-Latn-RS', 'de-DE'])).toBe('sr-Latn');
 });
 
 it('keeps a selected Croatian preference and can return to device language', async () => {

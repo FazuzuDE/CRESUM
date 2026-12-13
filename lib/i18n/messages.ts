@@ -376,6 +376,34 @@ import hrProgress from './locales/hr/progress';
 import hrSharing from './locales/hr/sharing';
 import hrTechniqueContent from './locales/hr/technique-content';
 import hrWorkout from './locales/hr/workout';
+import srCyrlCatalog from './locales/sr-Cyrl/catalog';
+import srCyrlCommon from './locales/sr-Cyrl/common';
+import srCyrlEditor from './locales/sr-Cyrl/editor';
+import srCyrlEquipment from './locales/sr-Cyrl/equipment';
+import srCyrlHistory from './locales/sr-Cyrl/history';
+import srCyrlHome from './locales/sr-Cyrl/home';
+import srCyrlLibrary from './locales/sr-Cyrl/library';
+import srCyrlOnboarding from './locales/sr-Cyrl/onboarding';
+import srCyrlProfile from './locales/sr-Cyrl/profile';
+import srCyrlProgramTechnique from './locales/sr-Cyrl/program-technique';
+import srCyrlProgress from './locales/sr-Cyrl/progress';
+import srCyrlSharing from './locales/sr-Cyrl/sharing';
+import srCyrlTechniqueContent from './locales/sr-Cyrl/technique-content';
+import srCyrlWorkout from './locales/sr-Cyrl/workout';
+import srLatnCatalog from './locales/sr-Latn/catalog';
+import srLatnCommon from './locales/sr-Latn/common';
+import srLatnEditor from './locales/sr-Latn/editor';
+import srLatnEquipment from './locales/sr-Latn/equipment';
+import srLatnHistory from './locales/sr-Latn/history';
+import srLatnHome from './locales/sr-Latn/home';
+import srLatnLibrary from './locales/sr-Latn/library';
+import srLatnOnboarding from './locales/sr-Latn/onboarding';
+import srLatnProfile from './locales/sr-Latn/profile';
+import srLatnProgramTechnique from './locales/sr-Latn/program-technique';
+import srLatnProgress from './locales/sr-Latn/progress';
+import srLatnSharing from './locales/sr-Latn/sharing';
+import srLatnTechniqueContent from './locales/sr-Latn/technique-content';
+import srLatnWorkout from './locales/sr-Latn/workout';
 import bgCatalog from './locales/bg/catalog';
 import bgCommon from './locales/bg/common';
 import bgEditor from './locales/bg/editor';
@@ -1074,6 +1102,38 @@ const hr = {
   ...hrTechniqueContent,
   ...hrWorkout,
 };
+const srCyrl = {
+  ...srCyrlCatalog,
+  ...srCyrlCommon,
+  ...srCyrlEditor,
+  ...srCyrlEquipment,
+  ...srCyrlHistory,
+  ...srCyrlHome,
+  ...srCyrlLibrary,
+  ...srCyrlOnboarding,
+  ...srCyrlProfile,
+  ...srCyrlProgramTechnique,
+  ...srCyrlProgress,
+  ...srCyrlSharing,
+  ...srCyrlTechniqueContent,
+  ...srCyrlWorkout,
+};
+const srLatn = {
+  ...srLatnCatalog,
+  ...srLatnCommon,
+  ...srLatnEditor,
+  ...srLatnEquipment,
+  ...srLatnHistory,
+  ...srLatnHome,
+  ...srLatnLibrary,
+  ...srLatnOnboarding,
+  ...srLatnProfile,
+  ...srLatnProgramTechnique,
+  ...srLatnProgress,
+  ...srLatnSharing,
+  ...srLatnTechniqueContent,
+  ...srLatnWorkout,
+};
 const bg = {
   ...bgCatalog,
   ...bgCommon,
@@ -1148,6 +1208,8 @@ export const catalogs = {
   el,
   hu,
   hr,
+  'sr-Cyrl': srCyrl,
+  'sr-Latn': srLatn,
   bg,
   sk,
   ru,
