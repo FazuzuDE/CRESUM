@@ -1,3 +1,4 @@
+import { useLargeChart } from './WidgetBoard';
 import { massAxis } from '@/lib/i18n/measurements';
 import { useWeightUnits } from './WeightUnitsProvider';
 import { createThemedStyles } from '@/components/AppThemeProvider';
@@ -69,7 +70,8 @@ export function VolumeTrendChart({
   const { width, fontScale } = useWindowDimensions();
   const [measured, setMeasured] = useState<number>();
   const [selectedId, setSelectedId] = useState<string>();
-  const height = spacing.xxxl * 2 * Math.max(1, fontScale);
+  const height =
+    spacing.xxxl * (useLargeChart() ? 4 : 2) * Math.max(1, fontScale);
   const axisWidth = Math.max(
     spacing.xxl,
     ...(valueRange

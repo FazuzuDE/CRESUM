@@ -1,5 +1,9 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-14 — Modular Home and Progress widgets
+
+First implementation covers Home and Progress with independent layouts, optional gaps, a hidden widget gallery and responsive chart sizes. Device QA remains for gesture conflicts, large text, RTL, screen readers and theme changes during active workouts. Other screens remain unchanged.
+
 ## P0 — Workout history CSV import
 
 - Preview Hevy and Strong workout files, rejected rows and possible duplicates.

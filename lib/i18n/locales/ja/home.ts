@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': '進捗をカスタマイズ',
+  'home.widgetSize': 'ウィジェットのサイズ',
+  'home.spaceBefore': 'ウィジェットの前の余白',
+  'home.layoutReadError': 'レイアウトを読み込めませんでした。',
+  'home.layoutWriteError': 'レイアウトを保存できませんでした。',
+  'home.addWidgets': 'ウィジェットを追加',
   'home.density': 'カードの間隔',
   'home.densityRegular': '標準',
   'home.densityCompact': 'コンパクト',

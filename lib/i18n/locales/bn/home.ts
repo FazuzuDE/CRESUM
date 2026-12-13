@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'অগ্রগতি সাজান',
+  'home.widgetSize': 'উইজেটের আকার',
+  'home.spaceBefore': 'উইজেটের আগে ফাঁকা জায়গা',
+  'home.layoutReadError': 'বিন্যাস লোড করা যায়নি।',
+  'home.layoutWriteError': 'বিন্যাস সংরক্ষণ করা যায়নি।',
+  'home.addWidgets': 'উইজেট যোগ করুন',
   'home.density': 'কার্ডের ব্যবধান',
   'home.densityRegular': 'স্বাভাবিক',
   'home.densityCompact': 'সংকুচিত',

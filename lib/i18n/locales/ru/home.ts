@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'Настроить Прогресс',
+  'home.widgetSize': 'Размер виджета',
+  'home.spaceBefore': 'Место перед виджетом',
+  'home.layoutReadError': 'Не удалось загрузить раскладку.',
+  'home.layoutWriteError': 'Не удалось сохранить раскладку.',
+  'home.addWidgets': 'Добавить виджеты',
   'home.density': 'Интервалы между карточками',
   'home.densityRegular': 'Обычный',
   'home.densityCompact': 'Компактный',

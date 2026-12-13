@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': '自訂進度頁面',
+  'home.widgetSize': '小工具大小',
+  'home.spaceBefore': '小工具前的空白',
+  'home.layoutReadError': '無法載入版面配置。',
+  'home.layoutWriteError': '無法儲存版面配置。',
+  'home.addWidgets': '加入小工具',
   'home.density': '卡片間距',
   'home.densityRegular': '標準',
   'home.densityCompact': '緊湊',

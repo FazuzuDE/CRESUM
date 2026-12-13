@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'పురోగతిని అనుకూలీకరించండి',
+  'home.widgetSize': 'విడ్జెట్ పరిమాణం',
+  'home.spaceBefore': 'విడ్జెట్ ముందు ఖాళీ',
+  'home.layoutReadError': 'లేఅవుట్‌ను లోడ్ చేయలేకపోయాం.',
+  'home.layoutWriteError': 'లేఅవుట్‌ను సేవ్ చేయలేకపోయాం.',
+  'home.addWidgets': 'విడ్జెట్లను జోడించండి',
   'home.density': 'కార్డుల మధ్య అంతరం',
   'home.densityRegular': 'సాధారణం',
   'home.densityCompact': 'తక్కువ',

@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'முன்னேற்றத்தைத் தனிப்பயனாக்கு',
+  'home.widgetSize': 'விட்ஜெட் அளவு',
+  'home.spaceBefore': 'விட்ஜெட்டுக்கு முன் இடைவெளி',
+  'home.layoutReadError': 'தளவமைப்பை ஏற்ற முடியவில்லை.',
+  'home.layoutWriteError': 'தளவமைப்பைச் சேமிக்க முடியவில்லை.',
+  'home.addWidgets': 'விட்ஜெட்டுகளைச் சேர்',
   'home.density': 'அட்டைகளுக்கு இடையிலான இடைவெளி',
   'home.densityRegular': 'இயல்பு',
   'home.densityCompact': 'நெருக்கம்',

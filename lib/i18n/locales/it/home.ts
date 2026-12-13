@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'Personalizza i progressi',
+  'home.widgetSize': 'Dimensioni del widget',
+  'home.spaceBefore': 'Spazio prima del widget',
+  'home.layoutReadError': 'Impossibile caricare il layout.',
+  'home.layoutWriteError': 'Impossibile salvare il layout.',
+  'home.addWidgets': 'Aggiungi widget',
   'home.density': 'Spaziatura delle schede',
   'home.densityRegular': 'Standard',
   'home.densityCompact': 'Compatta',

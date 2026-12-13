@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'Voortgang aanpassen',
+  'home.widgetSize': 'Widgetgrootte',
+  'home.spaceBefore': 'Ruimte vóór widget',
+  'home.layoutReadError': 'Indeling laden mislukt.',
+  'home.layoutWriteError': 'Indeling opslaan mislukt.',
+  'home.addWidgets': 'Widgets toevoegen',
   'home.density': 'Kaartafstand',
   'home.densityRegular': 'Standaard',
   'home.densityCompact': 'Klein',

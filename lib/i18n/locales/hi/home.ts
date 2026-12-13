@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'प्रगति को अनुकूलित करें',
+  'home.widgetSize': 'विजेट का आकार',
+  'home.spaceBefore': 'विजेट से पहले जगह',
+  'home.layoutReadError': 'लेआउट लोड नहीं हो सका।',
+  'home.layoutWriteError': 'लेआउट सहेजा नहीं जा सका।',
+  'home.addWidgets': 'विजेट जोड़ें',
   'home.density': 'कार्ड के बीच की दूरी',
   'home.densityRegular': 'सामान्य',
   'home.densityCompact': 'सघन',

@@ -8842,5 +8842,197 @@
     "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
     "kind": "diagnostic",
     "reason": "Storage diagnostic presented through a localized application error."
+  },
+  {
+    "file": "components/HomeLayoutEditor.tsx",
+    "line": 99,
+    "text": "home.customize",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Translation key selected for Home or Progress in the shared widget editor."
+  },
+  {
+    "file": "components/HomeLayoutEditor.tsx",
+    "line": 99,
+    "text": "home.customizeProgress",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Translation key selected for Home or Progress in the shared widget editor."
+  },
+  {
+    "file": "components/HomeLayoutEditor.tsx",
+    "line": 102,
+    "text": "home.editorIntro",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Translation key selected for Home or Progress in the shared widget editor."
+  },
+  {
+    "file": "components/HomeLayoutEditor.tsx",
+    "line": 102,
+    "text": "home.editHint",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Translation key selected for Home or Progress in the shared widget editor."
+  },
+  {
+    "file": "components/HomeLayoutEditor.tsx",
+    "line": 285,
+    "text": "home.editorError",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Translation key selected for Home or Progress in the shared widget editor."
+  },
+  {
+    "file": "components/HomeLayoutEditor.tsx",
+    "line": 285,
+    "text": "home.layoutWriteError",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Translation key selected for Home or Progress in the shared widget editor."
+  },
+  {
+    "file": "components/ProgressScrollView.tsx",
+    "line": 89,
+    "text": "home.layoutWriteError",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Translation key selected for Home or Progress in the shared widget editor."
+  },
+  {
+    "file": "components/ProgressScrollView.tsx",
+    "line": 90,
+    "text": "home.layoutReadError",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Translation key selected for Home or Progress in the shared widget editor."
+  },
+  {
+    "file": "components/WidgetBoard.tsx",
+    "line": 130,
+    "text": "medium",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/PropertyAssignment:width/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Internal widget size or density discriminator. Controls use dimensions and localized labels."
+  },
+  {
+    "file": "components/WidgetPreview.tsx",
+    "line": 102,
+    "text": "resize-",
+    "context": "StringLiteral/ConditionalExpression/ParenthesizedExpression/BinaryExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Test identifier prefix for a widget drag or resize handle."
+  },
+  {
+    "file": "components/WidgetPreview.tsx",
+    "line": 102,
+    "text": "move-",
+    "context": "StringLiteral/ConditionalExpression/ParenthesizedExpression/BinaryExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Test identifier prefix for a widget drag or resize handle."
+  },
+  {
+    "file": "components/WidgetPreview.tsx",
+    "line": 137,
+    "text": "resize-outline",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Ionicons identifier for the widget preview handle."
+  },
+  {
+    "file": "components/WidgetPreview.tsx",
+    "line": 137,
+    "text": "reorder-three-outline",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Ionicons identifier for the widget preview handle."
+  },
+  {
+    "file": "lib/home-dashboard.ts",
+    "line": 36,
+    "text": "icon",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:supportedSizes/ObjectLiteralExpression/ArrayLiteralExpression",
+    "kind": "internal",
+    "reason": "Internal widget size or density discriminator. Controls use dimensions and localized labels."
+  },
+  {
+    "file": "lib/home-dashboard.ts",
+    "line": 36,
+    "text": "small",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:supportedSizes/ObjectLiteralExpression/ArrayLiteralExpression",
+    "kind": "internal",
+    "reason": "Internal widget size or density discriminator. Controls use dimensions and localized labels."
+  },
+  {
+    "file": "lib/widget-layout.ts",
+    "line": 30,
+    "text": "icon",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:supportedSizes/ObjectLiteralExpression/ArrayLiteralExpression",
+    "kind": "internal",
+    "reason": "Internal widget size or density discriminator. Controls use dimensions and localized labels."
+  },
+  {
+    "file": "lib/widget-layout.ts",
+    "line": 30,
+    "text": "small",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:supportedSizes/ObjectLiteralExpression/ArrayLiteralExpression",
+    "kind": "internal",
+    "reason": "Internal widget size or density discriminator. Controls use dimensions and localized labels."
+  },
+  {
+    "file": "lib/widget-layout.ts",
+    "line": 30,
+    "text": "medium",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:supportedSizes/ObjectLiteralExpression/ArrayLiteralExpression",
+    "kind": "internal",
+    "reason": "Internal widget size or density discriminator. Controls use dimensions and localized labels."
+  },
+  {
+    "file": "lib/widget-layout.ts",
+    "line": 29,
+    "text": "large",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:supportedSizes/ObjectLiteralExpression/ArrayLiteralExpression",
+    "kind": "internal",
+    "reason": "Internal widget size or density discriminator. Controls use dimensions and localized labels."
+  },
+  {
+    "file": "lib/widget-layout.ts",
+    "line": 33,
+    "text": "cresum_progress_layout_v2",
+    "context": "StringLiteral/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Device-local storage key for Progress widget preferences."
+  },
+  {
+    "file": "lib/widget-layout.ts",
+    "line": 48,
+    "text": "Invalid widget preferences",
+    "context": "StringLiteral/NewExpression/ArrowFunction/VariableDeclaration/VariableDeclarationList",
+    "kind": "diagnostic",
+    "reason": "Internal validation error caught by the layout hook. The screen shows localized recovery controls."
+  },
+  {
+    "file": "lib/widget-layout.ts",
+    "line": 59,
+    "text": "compact",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAccessExpression/CallExpression/PrefixUnaryExpression",
+    "kind": "internal",
+    "reason": "Internal widget size or density discriminator. Controls use dimensions and localized labels."
+  },
+  {
+    "file": "lib/widget-layout.ts",
+    "line": 59,
+    "text": "regular",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAccessExpression/CallExpression/PrefixUnaryExpression",
+    "kind": "internal",
+    "reason": "Internal widget size or density discriminator. Controls use dimensions and localized labels."
+  },
+  {
+    "file": "components/HomeLayoutEditor.tsx",
+    "line": 87,
+    "text": "bottom",
+    "context": "StringLiteral/ArrayLiteralExpression/JsxExpression/JsxAttribute:edges/JsxAttributes",
+    "kind": "internal",
+    "reason": "Safe area inset for the fixed save button."
   }
 ]

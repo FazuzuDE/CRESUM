@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'Прилагоди напредак',
+  'home.widgetSize': 'Величина виџета',
+  'home.spaceBefore': 'Размак испред виџета',
+  'home.layoutReadError': 'Учитавање распореда није успело.',
+  'home.layoutWriteError': 'Чување распореда није успело.',
+  'home.addWidgets': 'Додај виџете',
   'home.density': 'Размак између картица',
   'home.densityRegular': 'Стандардно',
   'home.densityCompact': 'Компактно',

@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'Personalizează progresul',
+  'home.widgetSize': 'Dimensiunea widgetului',
+  'home.spaceBefore': 'Spațiu înaintea widgetului',
+  'home.layoutReadError': 'Aspectul nu a putut fi încărcat.',
+  'home.layoutWriteError': 'Aspectul nu a putut fi salvat.',
+  'home.addWidgets': 'Adaugă widgeturi',
   'home.density': 'Spațierea cardurilor',
   'home.densityRegular': 'Standard',
   'home.densityCompact': 'Compactă',

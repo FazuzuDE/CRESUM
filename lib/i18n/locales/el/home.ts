@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'Προσαρμογή προόδου',
+  'home.widgetSize': 'Μέγεθος γραφικού στοιχείου',
+  'home.spaceBefore': 'Κενό πριν από το στοιχείο',
+  'home.layoutReadError': 'Αδυναμία φόρτωσης της διάταξης.',
+  'home.layoutWriteError': 'Αδυναμία αποθήκευσης της διάταξης.',
+  'home.addWidgets': 'Προσθήκη γραφικών στοιχείων',
   'home.density': 'Απόσταση μεταξύ καρτών',
   'home.densityRegular': 'Κανονική',
   'home.densityCompact': 'Συμπαγής',
