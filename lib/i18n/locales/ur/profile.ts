@@ -1,4 +1,17 @@
 export default {
+  'csv.preview': 'CSV کا پیش منظر',
+  'csv.choose': 'Hevy یا Strong کی CSV فائل منتخب کریں',
+  'csv.readOnly': 'صرف پیش منظر۔ آپ کی ہسٹری تبدیل نہیں ہوگی۔',
+  'csv.unsupported':
+    'Hevy یا Strong سے برآمد کی گئی ورزشوں کی CSV فائل منتخب کریں۔',
+  'csv.limit': 'CSV فائل حجم یا قطاروں کی حد سے زیادہ ہے۔',
+  'csv.issues': 'جائزے کے لیے قطاریں',
+  'csv.possibleDuplicates': 'ممکنہ نقلیں',
+  'csv.possibleDuplicate': 'ممکنہ نقل',
+  'csv.invalidRow': 'غلط قطار {{line}}',
+  'csv.repeatedRow': 'قطار {{line}} میں دہرایا گیا سیٹ',
+  'csv.unknownUnit': 'اکائی نامعلوم',
+  'csv.reps': 'تکرار: {{reps}}',
   'profile.liveWorkout': 'لاک اسکرین پر ورزش',
   'feedback.title': 'رائے اور تجاویز',
   'feedback.prompt': 'مسئلہ بیان کریں یا بہتری تجویز کریں',

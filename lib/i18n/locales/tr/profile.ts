@@ -1,4 +1,17 @@
 export default {
+  'csv.preview': 'CSV önizlemesi',
+  'csv.choose': 'Hevy veya Strong CSV dosyası seç',
+  'csv.readOnly': 'Yalnızca önizleme. Geçmişin değişmez.',
+  'csv.unsupported':
+    'Hevy veya Strong’dan dışa aktarılan bir antrenman CSV dosyası seç.',
+  'csv.limit': 'CSV dosyası boyut veya satır sınırını aşıyor.',
+  'csv.issues': 'İncelenecek satırlar',
+  'csv.possibleDuplicates': 'Olası yinelenen kayıtlar',
+  'csv.possibleDuplicate': 'Olası yinelenen kayıt',
+  'csv.invalidRow': 'Geçersiz satır: {{line}}',
+  'csv.repeatedRow': '{{line}}. satırda yinelenen set',
+  'csv.unknownUnit': 'birim bilinmiyor',
+  'csv.reps': '{{reps}} tekrar',
   'profile.liveWorkout': 'Kilit ekranında antrenman',
   'feedback.title': 'Geri bildirim',
   'feedback.prompt': 'Bir sorunu açıklayın veya bir iyileştirme önerin',

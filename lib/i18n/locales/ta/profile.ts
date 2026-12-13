@@ -1,4 +1,17 @@
 export default {
+  'csv.preview': 'CSV முன்னோட்டம்',
+  'csv.choose': 'Hevy அல்லது Strong CSV கோப்பைத் தேர்ந்தெடு',
+  'csv.readOnly': 'முன்னோட்டம் மட்டும். உன் பயிற்சி வரலாறு மாறாது.',
+  'csv.unsupported':
+    'Hevy அல்லது Strong இலிருந்து ஏற்றுமதி செய்த பயிற்சி CSV கோப்பைத் தேர்ந்தெடு.',
+  'csv.limit': 'CSV கோப்பின் அளவு அல்லது வரிசை எண்ணிக்கை வரம்பை மீறுகிறது.',
+  'csv.issues': 'சரிபார்க்க வேண்டிய வரிசைகள்',
+  'csv.possibleDuplicates': 'சாத்தியமான நகல்கள்',
+  'csv.possibleDuplicate': 'சாத்தியமான நகல்',
+  'csv.invalidRow': 'தவறான வரிசை {{line}}',
+  'csv.repeatedRow': 'வரிசை {{line}} இல் மீண்டும் வந்த செட்',
+  'csv.unknownUnit': 'அலகு தெரியவில்லை',
+  'csv.reps': 'முறை: {{reps}}',
   'profile.liveWorkout': 'பூட்டுத் திரையில் உடற்பயிற்சி',
   'feedback.title': 'கருத்து',
   'feedback.prompt': 'சிக்கலை விவரிக்கவும் அல்லது மேம்பாட்டைப் பரிந்துரைக்கவும்',

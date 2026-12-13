@@ -1,4 +1,18 @@
 export default {
+  'csv.preview': 'CSV-voorbeeld',
+  'csv.choose': 'CSV uit Hevy of Strong kiezen',
+  'csv.readOnly': 'Alleen een voorbeeld. Je geschiedenis blijft ongewijzigd.',
+  'csv.unsupported':
+    'Kies een trainings-CSV die uit Hevy of Strong is geëxporteerd.',
+  'csv.limit':
+    'De CSV overschrijdt de maximale bestandsgrootte of het maximumaantal rijen.',
+  'csv.issues': 'Te controleren rijen',
+  'csv.possibleDuplicates': 'Mogelijke duplicaten',
+  'csv.possibleDuplicate': 'Mogelijk duplicaat',
+  'csv.invalidRow': 'Ongeldige rij {{line}}',
+  'csv.repeatedRow': 'Herhaalde set op rij {{line}}',
+  'csv.unknownUnit': 'eenheid onbekend',
+  'csv.reps': '{{reps}} herh.',
   'profile.liveWorkout': 'Training op het vergrendelscherm',
   'feedback.title': 'Feedback geven',
   'feedback.prompt': 'Beschrijf een probleem of stel een verbetering voor',

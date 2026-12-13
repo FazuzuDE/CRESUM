@@ -1,4 +1,17 @@
 export default {
+  'csv.preview': 'Náhľad CSV',
+  'csv.choose': 'Vybrať CSV z Hevy alebo Strong',
+  'csv.readOnly': 'Iba náhľad. História zostane nezmenená.',
+  'csv.unsupported':
+    'Vyberte CSV s tréningami exportované z Hevy alebo Strong.',
+  'csv.limit': 'CSV prekračuje limit veľkosti alebo počtu riadkov.',
+  'csv.issues': 'Riadky na kontrolu',
+  'csv.possibleDuplicates': 'Možné duplicity',
+  'csv.possibleDuplicate': 'Možná duplicita',
+  'csv.invalidRow': 'Neplatný riadok {{line}}',
+  'csv.repeatedRow': 'Opakovaná séria na riadku {{line}}',
+  'csv.unknownUnit': 'neznáma jednotka',
+  'csv.reps': '{{reps}} opak.',
   'profile.liveWorkout': 'Tréning na zamknutej obrazovke',
   'feedback.title': 'Spätná väzba',
   'feedback.prompt': 'Opíšte problém alebo navrhnite zlepšenie',

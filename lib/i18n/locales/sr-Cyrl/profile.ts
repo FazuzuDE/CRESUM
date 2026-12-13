@@ -1,4 +1,17 @@
 export default {
+  'csv.preview': 'Преглед CSV-а',
+  'csv.choose': 'Изабери CSV из апликације Hevy или Strong',
+  'csv.readOnly': 'Само преглед. Историја остаје непромењена.',
+  'csv.unsupported':
+    'Изабери CSV са тренинзима извезен из апликације Hevy или Strong.',
+  'csv.limit': 'CSV премашује ограничење величине или броја редова.',
+  'csv.issues': 'Редови за проверу',
+  'csv.possibleDuplicates': 'Могући дупликати',
+  'csv.possibleDuplicate': 'Могући дупликат',
+  'csv.invalidRow': 'Неисправан ред {{line}}',
+  'csv.repeatedRow': 'Поновљена серија у реду {{line}}',
+  'csv.unknownUnit': 'непозната јединица',
+  'csv.reps': 'Понављања: {{reps}}',
   'profile.liveWorkout': 'Тренинг на закључаном екрану',
   'feedback.title': 'Повратне информације',
   'feedback.prompt': 'Опиши проблем или предложи побољшање',

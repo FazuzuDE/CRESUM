@@ -13,6 +13,7 @@ import { Pressable, Switch, View } from 'react-native';
 import { AppScrollView } from './AppScrollView';
 import { GlassCard } from './GlassCard';
 import { AppButton } from './AppButton';
+import { WorkoutCsvPreviewPage } from './WorkoutCsvPreviewPage';
 import { BackupControls, type BackupControlsProps } from './BackupControls';
 import { pickBackupFile } from '@/lib/backup-files';
 import { parseLocalBackup, type PreparedBackup } from '@/lib/local-backup';
@@ -53,6 +54,7 @@ export function BackupPage({
     [error, setError] = useState<{ problem: unknown }>();
   const [file, setFile] = useState<PreparedBackup>();
   const [filename, setFilename] = useState('');
+  const [csvOpen, setCsvOpen] = useState(false);
   const pickBusy = useRef(false);
   const busy = backup.disabled || checking || !!backup.settingsBusy;
   const choose = async () => {
@@ -83,6 +85,13 @@ export function BackupPage({
         file,
       )
     : undefined;
+  if (csvOpen)
+    return (
+      <WorkoutCsvPreviewPage
+        history={history}
+        onClose={() => setCsvOpen(false)}
+      />
+    );
   if (fullRestore)
     return (
       <AppScrollView
@@ -227,6 +236,12 @@ export function BackupPage({
           secondary
           disabled={busy || backup.hasActiveWorkout}
           onPress={() => void choose()}
+        />
+        <AppButton
+          title={t('csv.preview')}
+          secondary
+          disabled={busy}
+          onPress={() => setCsvOpen(true)}
         />
         {backup.lastCopy ? (
           <AppButton

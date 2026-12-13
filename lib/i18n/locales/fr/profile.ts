@@ -1,4 +1,17 @@
 export default {
+  'csv.preview': 'Aperçu CSV',
+  'csv.choose': 'Choisir un CSV Hevy ou Strong',
+  'csv.readOnly': 'Aperçu uniquement. Votre historique reste inchangé.',
+  'csv.unsupported':
+    'Choisissez un CSV de séances exporté depuis Hevy ou Strong.',
+  'csv.limit': 'Le CSV dépasse la limite de taille ou de lignes.',
+  'csv.issues': 'Lignes à vérifier',
+  'csv.possibleDuplicates': 'Doublons possibles',
+  'csv.possibleDuplicate': 'Doublon possible',
+  'csv.invalidRow': 'Ligne {{line}} non valide',
+  'csv.repeatedRow': 'Série répétée à la ligne {{line}}',
+  'csv.unknownUnit': 'unité inconnue',
+  'csv.reps': '{{reps}} rép.',
   'profile.liveWorkout': 'Entraînement sur l’écran verrouillé',
   'feedback.title': 'Votre avis',
   'feedback.prompt': 'Décrivez un problème ou proposez une amélioration',

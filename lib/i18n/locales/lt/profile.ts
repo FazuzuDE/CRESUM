@@ -1,4 +1,17 @@
 export default {
+  'csv.preview': 'CSV peržiūra',
+  'csv.choose': 'Pasirinkti „Hevy“ arba „Strong“ CSV',
+  'csv.readOnly': 'Tik peržiūra. Istorija nepasikeis.',
+  'csv.unsupported':
+    'Pasirinkite treniruočių CSV, eksportuotą iš „Hevy“ arba „Strong“.',
+  'csv.limit': 'CSV viršija dydžio arba eilučių skaičiaus ribą.',
+  'csv.issues': 'Tikrintinos eilutės',
+  'csv.possibleDuplicates': 'Galimi dublikatai',
+  'csv.possibleDuplicate': 'Galimas dublikatas',
+  'csv.invalidRow': 'Netinkama eilutė {{line}}',
+  'csv.repeatedRow': 'Pasikartojanti serija {{line}} eilutėje',
+  'csv.unknownUnit': 'nežinomas vienetas',
+  'csv.reps': 'Pakartojimai: {{reps}}',
   'profile.liveWorkout': 'Treniruotė užrakintame ekrane',
   'feedback.title': 'Atsiliepimai',
   'feedback.prompt': 'Aprašykite problemą arba pasiūlykite patobulinimą',

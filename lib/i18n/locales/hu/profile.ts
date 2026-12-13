@@ -1,4 +1,17 @@
 export default {
+  'csv.preview': 'CSV-előnézet',
+  'csv.choose': 'Hevy vagy Strong CSV kiválasztása',
+  'csv.readOnly': 'Csak előnézet. Az előzmények nem változnak.',
+  'csv.unsupported':
+    'Válassz a Hevyből vagy a Strongból exportált edzés-CSV-t.',
+  'csv.limit': 'A CSV túllépi a méret- vagy sorszámkorlátot.',
+  'csv.issues': 'Ellenőrizendő sorok',
+  'csv.possibleDuplicates': 'Lehetséges ismétlődések',
+  'csv.possibleDuplicate': 'Lehetséges ismétlődés',
+  'csv.invalidRow': 'Érvénytelen sor: {{line}}',
+  'csv.repeatedRow': 'Ismétlődő sorozat a(z) {{line}}. sorban',
+  'csv.unknownUnit': 'ismeretlen mértékegység',
+  'csv.reps': '{{reps}} ism.',
   'profile.liveWorkout': 'Edzés a zárolási képernyőn',
   'feedback.title': 'Visszajelzés',
   'feedback.prompt': 'Írd le a problémát vagy javasolj fejlesztést',

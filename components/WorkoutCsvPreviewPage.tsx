@@ -1,0 +1,299 @@
+import { useMemo, useRef, useState } from 'react';
+import { View } from 'react-native';
+import { pickWorkoutCsv } from '@/lib/workout-csv-file';
+import {
+  previewWorkoutCsv,
+  WorkoutCsvError,
+  type CsvWorkout,
+  type CsvWorkoutSet,
+  type WorkoutCsvPreview,
+} from '@/lib/workout-csv-preview';
+import type { WorkoutSession } from '@/lib/workout-model';
+import { formatDate, formatNumber } from '@/lib/i18n/format';
+import { spacing, typography } from '@/lib/theme';
+import { AppButton } from './AppButton';
+import { AppFlatList } from './AppFlatList';
+import { createThemedStyles } from './AppThemeProvider';
+import { BrandHeader } from './BrandHeader';
+import { GlassCard } from './GlassCard';
+import { LocalizedText as Text } from './LayoutDirection';
+import { useLocalization } from './LocalizationProvider';
+
+type PreviewEntry =
+  | { kind: 'workout'; workout: CsvWorkout }
+  | { kind: 'issue'; issue: WorkoutCsvPreview['issues'][number] }
+  | { kind: 'set'; set: CsvWorkoutSet };
+
+export function WorkoutCsvPreviewPage({
+  history,
+  onClose,
+}: {
+  history: readonly WorkoutSession[];
+  onClose: () => void;
+}) {
+  const s = useStyles();
+  const { t, locale } = useLocalization();
+  const [file, setFile] = useState<{
+    name: string;
+    preview: WorkoutCsvPreview;
+  }>();
+  const [error, setError] = useState<WorkoutCsvError['code']>();
+  const [loading, setLoading] = useState(false);
+  const [showIssues, setShowIssues] = useState(false);
+  const [selected, setSelected] = useState<CsvWorkout>();
+  const picking = useRef(false);
+  const choose = async () => {
+    if (picking.current) return;
+    picking.current = true;
+    setLoading(true);
+    setError(undefined);
+    try {
+      const result = await pickWorkoutCsv();
+      if (result) {
+        setFile({
+          name: result.name,
+          preview: previewWorkoutCsv(result.text, history),
+        });
+        setShowIssues(false);
+        setSelected(undefined);
+      }
+    } catch (problem) {
+      setError(problem instanceof WorkoutCsvError ? problem.code : 'read');
+    } finally {
+      picking.current = false;
+      setLoading(false);
+    }
+  };
+  const preview = file?.preview;
+  const duplicates = useMemo(
+    () =>
+      preview?.workouts.filter(
+        (workout) =>
+          workout.possibleFileDuplicate || workout.possibleHistoryDuplicate,
+      ).length ?? 0,
+    [preview],
+  );
+  const entries = useMemo<PreviewEntry[]>(() => {
+    if (selected) return selected.sets.map((set) => ({ kind: 'set', set }));
+    if (!preview) return [];
+    if (showIssues)
+      return preview.issues.map((issue) => ({ kind: 'issue', issue }));
+    return preview.workouts.map((workout) => ({ kind: 'workout', workout }));
+  }, [preview, selected, showIssues]);
+  const summary = (workout: CsvWorkout) =>
+    [
+      formatDate(locale, workout.start.wallTime, {
+        dateStyle: 'medium',
+        timeStyle: 'short',
+        timeZone: 'UTC',
+      }),
+      t('common.setCount', { count: workout.sets.length }),
+      workout.durationSeconds === undefined
+        ? undefined
+        : formatNumber(locale, workout.durationSeconds, {
+            style: 'unit',
+            unit: 'second',
+          }),
+    ]
+      .filter(Boolean)
+      .join(' · ');
+  const errorLabel =
+    error === 'unsupported'
+      ? t('csv.unsupported')
+      : error === 'tooLarge'
+        ? t('csv.limit')
+        : t('error.backupRead');
+
+  return (
+    <AppFlatList
+      key={
+        selected ? String(selected.line) : showIssues ? 'issues' : 'workouts'
+      }
+      dockAware
+      data={entries}
+      keyExtractor={(item) =>
+        String(
+          item.kind === 'workout'
+            ? item.workout.line
+            : item.kind === 'issue'
+              ? item.issue.line
+              : item.set.line,
+        )
+      }
+      contentContainerStyle={s.content}
+      fixedHeader={
+        <BrandHeader
+          back={{
+            scope: selected
+              ? 'csv-workout'
+              : showIssues
+                ? 'csv-issues'
+                : 'csv-preview',
+            accessibilityLabel:
+              selected || showIssues ? t('csv.preview') : t('backup.back'),
+            disabled: loading,
+            onPress: selected
+              ? () => setSelected(undefined)
+              : showIssues
+                ? () => setShowIssues(false)
+                : onClose,
+          }}
+        />
+      }
+      ListHeaderComponent={
+        <View style={s.section}>
+          <Text style={s.title} accessibilityRole="header">
+            {selected?.title ?? t('csv.preview')}
+          </Text>
+          {selected ? (
+            <GlassCard style={s.section}>
+              <Text style={s.body}>{summary(selected)}</Text>
+              {selected.notes ? (
+                <Text style={s.copy}>{selected.notes}</Text>
+              ) : null}
+            </GlassCard>
+          ) : (
+            <>
+              <Text style={s.copy}>{t('csv.readOnly')}</Text>
+              <AppButton
+                title={
+                  loading
+                    ? t('backup.checkingFile')
+                    : file
+                      ? t('backup.chooseAnother')
+                      : t('csv.choose')
+                }
+                onPress={() => void choose()}
+                disabled={loading}
+              />
+              {error ? (
+                <Text accessibilityRole="alert" style={s.error}>
+                  {errorLabel}
+                </Text>
+              ) : null}
+              {file ? (
+                <GlassCard style={s.section}>
+                  <Text style={s.body}>{file.name}</Text>
+                  <Text style={s.copy}>{file.preview.source}</Text>
+                  <Text style={s.body}>
+                    {t('backup.total')} ·{' '}
+                    {formatNumber(locale, file.preview.workouts.length)}
+                  </Text>
+                  <Text style={s.body}>
+                    {t('csv.possibleDuplicates')} ·{' '}
+                    {formatNumber(locale, duplicates)}
+                  </Text>
+                  <Text style={s.body}>
+                    {t('csv.issues')} ·{' '}
+                    {formatNumber(locale, file.preview.issues.length)}
+                  </Text>
+                  {file.preview.issues.length ? (
+                    <AppButton
+                      title={showIssues ? t('backup.total') : t('csv.issues')}
+                      onPress={() => setShowIssues(!showIssues)}
+                      secondary
+                      disabled={loading}
+                    />
+                  ) : null}
+                </GlassCard>
+              ) : null}
+            </>
+          )}
+        </View>
+      }
+      renderItem={({ item }) => {
+        switch (item.kind) {
+          case 'workout': {
+            const { workout } = item;
+            const possibleDuplicate =
+              workout.possibleFileDuplicate || workout.possibleHistoryDuplicate;
+            return (
+              <GlassCard style={s.section}>
+                <AppButton
+                  title={workout.title}
+                  detail={summary(workout)}
+                  presentation="row"
+                  onPress={() => setSelected(workout)}
+                  secondary
+                  disabled={loading}
+                />
+                {possibleDuplicate ? (
+                  <Text style={s.copy}>{t('csv.possibleDuplicate')}</Text>
+                ) : null}
+              </GlassCard>
+            );
+          }
+          case 'issue': {
+            const { issue } = item;
+            return (
+              <GlassCard>
+                <Text style={s.body}>
+                  {t(
+                    issue.type === 'repeated'
+                      ? 'csv.repeatedRow'
+                      : 'csv.invalidRow',
+                    { line: formatNumber(locale, issue.line) },
+                  )}
+                  {issue.column ? ' · ' + issue.column : ''}
+                </Text>
+              </GlassCard>
+            );
+          }
+          case 'set': {
+            const { set } = item;
+            const metrics = [
+              set.weight === undefined
+                ? undefined
+                : formatNumber(locale, set.weight, {
+                    maximumFractionDigits: 8,
+                  }) +
+                  ' ' +
+                  (set.weightUnit ?? t('csv.unknownUnit')),
+              set.reps === undefined
+                ? undefined
+                : t('csv.reps', { reps: formatNumber(locale, set.reps) }),
+              set.seconds === undefined
+                ? undefined
+                : formatNumber(locale, set.seconds, {
+                    style: 'unit',
+                    unit: 'second',
+                  }),
+              set.distance === undefined
+                ? undefined
+                : formatNumber(locale, set.distance) +
+                  ' ' +
+                  (set.distanceUnit ?? t('csv.unknownUnit')),
+              set.rpe === undefined
+                ? undefined
+                : 'RPE ' + formatNumber(locale, set.rpe),
+            ]
+              .filter(Boolean)
+              .join(' · ');
+            return (
+              <GlassCard style={s.section}>
+                <Text style={s.body}>{set.exercise}</Text>
+                {metrics ? <Text style={s.copy}>{metrics}</Text> : null}
+                {set.notes ? <Text style={s.copy}>{set.notes}</Text> : null}
+              </GlassCard>
+            );
+          }
+        }
+      }}
+    />
+  );
+}
+
+const useStyles = createThemedStyles((colors) => ({
+  content: {
+    width: '100%',
+    maxWidth: 600,
+    alignSelf: 'center',
+    padding: spacing.md,
+    gap: spacing.sm,
+  },
+  section: { gap: spacing.sm },
+  title: { ...typography.largeTitle, color: colors.textPrimary },
+  body: { ...typography.body, color: colors.textPrimary },
+  copy: { ...typography.footnote, color: colors.textSecondary },
+  error: { ...typography.body, color: colors.dangerText },
+}));

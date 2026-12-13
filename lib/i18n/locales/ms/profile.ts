@@ -1,4 +1,17 @@
 export default {
+  'csv.preview': 'Pratonton CSV',
+  'csv.choose': 'Pilih CSV daripada Hevy atau Strong',
+  'csv.readOnly': 'Pratonton sahaja. Sejarah anda tidak berubah.',
+  'csv.unsupported':
+    'Pilih CSV senaman yang dieksport daripada Hevy atau Strong.',
+  'csv.limit': 'CSV melebihi had saiz fail atau bilangan baris.',
+  'csv.issues': 'Baris untuk disemak',
+  'csv.possibleDuplicates': 'Kemungkinan rekod pendua',
+  'csv.possibleDuplicate': 'Rekod mungkin pendua',
+  'csv.invalidRow': 'Baris {{line}} tidak sah',
+  'csv.repeatedRow': 'Set berulang pada baris {{line}}',
+  'csv.unknownUnit': 'unit tidak diketahui',
+  'csv.reps': '{{reps}} ulangan',
   'profile.liveWorkout': 'Latihan pada skrin kunci',
   'feedback.title': 'Maklum balas',
   'feedback.prompt': 'Terangkan masalah atau cadangkan penambahbaikan',

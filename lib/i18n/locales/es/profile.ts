@@ -1,4 +1,17 @@
 export default {
+  'csv.preview': 'Vista previa del CSV',
+  'csv.choose': 'Elegir un CSV de Hevy o Strong',
+  'csv.readOnly': 'Solo vista previa. Tu historial no cambia.',
+  'csv.unsupported':
+    'Elige un CSV de entrenamientos exportado desde Hevy o Strong.',
+  'csv.limit': 'El CSV supera el límite de tamaño o de filas.',
+  'csv.issues': 'Filas por revisar',
+  'csv.possibleDuplicates': 'Posibles duplicados',
+  'csv.possibleDuplicate': 'Posible duplicado',
+  'csv.invalidRow': 'Fila {{line}} no válida',
+  'csv.repeatedRow': 'Serie repetida en la fila {{line}}',
+  'csv.unknownUnit': 'unidad desconocida',
+  'csv.reps': '{{reps}} rep.',
   'profile.liveWorkout': 'Entrenamiento en la pantalla de bloqueo',
   'feedback.title': 'Comentarios',
   'feedback.prompt': 'Describe un problema o sugiere una mejora',

@@ -1,4 +1,17 @@
 export default {
+  'csv.preview': 'Forhåndsvisning av CSV',
+  'csv.choose': 'Velg en CSV fra Hevy eller Strong',
+  'csv.readOnly': 'Bare forhåndsvisning. Historikken endres ikke.',
+  'csv.unsupported': 'Velg en trenings-CSV eksportert fra Hevy eller Strong.',
+  'csv.limit':
+    'CSV-filen overskrider grensen for størrelse eller antall rader.',
+  'csv.issues': 'Rader til gjennomgang',
+  'csv.possibleDuplicates': 'Mulige duplikater',
+  'csv.possibleDuplicate': 'Mulig duplikat',
+  'csv.invalidRow': 'Ugyldig rad {{line}}',
+  'csv.repeatedRow': 'Gjentatt sett på rad {{line}}',
+  'csv.unknownUnit': 'ukjent enhet',
+  'csv.reps': '{{reps}} rep.',
   'profile.liveWorkout': 'Trening på låseskjermen',
   'feedback.title': 'Tilbakemelding',
   'feedback.prompt': 'Beskriv et problem eller foreslå en forbedring',
