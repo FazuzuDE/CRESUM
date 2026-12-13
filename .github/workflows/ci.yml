@@ -26,7 +26,10 @@ jobs:
       github.actor == github.repository_owner &&
       github.triggering_actor == github.repository_owner &&
       fromJSON('["self-hosted","Linux","ARM64","cresum-ci"]') || fromJSON('["ubuntu-latest"]') }}
-    timeout-minutes: ${{ github.event_name == 'push' && github.ref == 'refs/heads/develop' && 45 || 25 }}
+    # PR checks need time for the full suite and both Expo exports.
+    timeout-minutes: >-
+      ${{ (github.event_name == 'pull_request' ||
+      (github.event_name == 'push' && github.ref == 'refs/heads/develop')) && 45 || 25 }}
     env:
       CI: '1'
       EXPO_NO_TELEMETRY: '1'

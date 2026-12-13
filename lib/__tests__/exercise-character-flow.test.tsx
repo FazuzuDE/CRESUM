@@ -1,11 +1,15 @@
 import { isPressable } from './pressable';
+import { expectReadableText } from './text-contrast';
+import { Personalization } from '../../components/Personalization';
+import { SlidingSelection } from '../../components/SlidingSelection';
+import { HOME_DESIGN_KEY } from '../../components/useHomeDesign';
 import { BrandHeaderBackdrop } from '../../components/BrandHeader';
 import { BrandWordmark } from '../../components/BrandWordmark';
 import {
   AppThemeProvider,
   THEME_PREFERENCE_KEY,
 } from '../../components/AppThemeProvider';
-import { palettes } from '../theme';
+import { appPalettes, palettes } from '../theme';
 import { Path } from 'react-native-svg';
 import { GlassMaterial } from '../../components/GlassMaterial';
 import { SharingHub } from '../../components/workout-sharing/SharingHub';
@@ -22,7 +26,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { completeOnboardingForTest } from './onboarding-fixture';
 import { ONBOARDING_KEY } from '../onboarding-repository';
 import { STATE_KEY } from '../workout-repository';
-import { Appearance, Image, StyleSheet, TextInput } from 'react-native';
+import { Appearance, Image, StyleSheet, Text, TextInput } from 'react-native';
 import { ExerciseCharacterPicker } from '../../components/ExerciseCharacterPicker';
 const { act, create } = jest.requireActual('react-test-renderer');
 
@@ -146,6 +150,116 @@ it('follows device appearance live and persists a forced theme from Profile', as
     setScheme.mockRestore();
   }
 });
+
+it.each([
+  ['light', 'light', 'original'],
+  ['dark', 'dark', 'original'],
+  ['limeTempo', 'light', 'bca'],
+] as const)(
+  'preserves Profile units and exercise character in %s',
+  async (palette, mode, design) => {
+    await AsyncStorage.multiSet([
+      [THEME_PREFERENCE_KEY, mode],
+      [HOME_DESIGN_KEY, design],
+      [
+        ONBOARDING_KEY,
+        JSON.stringify({
+          version: 1,
+          status: 'completed',
+          step: 'complete',
+          answers: {
+            displayName: 'Alex',
+            artworkModel: 'male',
+            bodyWeightKg: '80',
+            weightPreference: 'kg',
+          },
+        }),
+      ],
+    ]);
+    let view: ReturnType<typeof create> | undefined;
+    const mountProfile = async () => {
+      await act(async () => {
+        view = create(
+          <AppThemeProvider storage={AsyncStorage}>
+            <App />
+          </AppThemeProvider>,
+        );
+      });
+      await act(async () =>
+        view!.root.findByType(Dock).props.onChange('profile'),
+      );
+    };
+    const close = async () => {
+      if (view) await act(async () => view!.unmount());
+      view = undefined;
+    };
+    const press = async (label: string) =>
+      act(async () => button(view!, label).props.onPress());
+    const back = async () =>
+      act(async () => backToProfile(view).props.onPress());
+    const option = (label: string) =>
+      view!.root
+        .findByType(Personalization)
+        .findAll(isPressable)
+        .find(
+          (node: { props: { accessibilityLabel?: string } }) =>
+            node.props.accessibilityLabel === label,
+        );
+    const profileAnswers = async () =>
+      JSON.parse((await AsyncStorage.getItem(ONBOARDING_KEY))!).answers;
+
+    try {
+      await mountProfile();
+      await press('Personalization');
+      expect(option('kg').props.accessibilityState.selected).toBe(true);
+      await act(async () => option('Pounds').props.onPress());
+      expect(option('Pounds').props.accessibilityState.selected).toBe(true);
+      const selection = view!.root
+        .findByType(Personalization)
+        .findByType(SlidingSelection);
+      expect(selection.props.color).toBe(appPalettes[palette].primaryTint);
+      expectReadableText(
+        StyleSheet.flatten(option('Pounds').findByType(Text).props.style).color,
+        selection.props.color,
+      );
+
+      await back();
+      expect((await profileAnswers()).weightPreference).toBe('kg');
+      await press('Personalization');
+      expect(option('kg').props.accessibilityState.selected).toBe(true);
+      await act(async () => option('Pounds').props.onPress());
+      await press('Save changes');
+
+      expect(view!.root.findAllByType(Personalization)).toHaveLength(0);
+      expect(view!.root.findByType(Dock).props.active).toBe('profile');
+      expect(await profileAnswers()).toMatchObject({
+        bodyWeightKg: '80',
+        weightPreference: 'lb',
+      });
+      await press('Exercise character');
+      expect(button(view!, 'Male').props.selected).toBe(true);
+      await press('Female');
+      expect(button(view!, 'Female').props.selected).toBe(true);
+      await back();
+
+      await close();
+      await mountProfile();
+      await press('Personalization');
+      expect(option('Pounds').props.accessibilityState.selected).toBe(true);
+      await back();
+      await press('Exercise character');
+      expect(button(view!, 'Female').props.selected).toBe(true);
+      expect(await profileAnswers()).toMatchObject({
+        artworkModel: 'female',
+        bodyWeightKg: '80',
+        weightPreference: 'lb',
+      });
+    } finally {
+      await close();
+    }
+  },
+  15_000,
+);
 
 it('chooses female during welcome, keeps it through back and relaunch', async () => {
   const view = await mount();

@@ -90,5 +90,5 @@ const useStyles = createThemedStyles((colors) => ({
     maxWidth: '100%',
   },
   largeText: { ...typography.headline },
-  active: { color: colors.primary, fontWeight: '600' },
+  active: { color: colors.accentText, fontWeight: '600' },
 }));
