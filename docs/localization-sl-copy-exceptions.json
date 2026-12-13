@@ -1,0 +1,42 @@
+{
+  "sharing.weight": {
+    "text": "{{weight}} kg",
+    "reason": "Variable and international kilogram symbol."
+  },
+  "conflict.setValue": {
+    "text": "{{weight}} kg × {{reps}} · {{status}}",
+    "reason": "Variables and international notation; the status is translated separately."
+  },
+  "conflict.setValueBoth": {
+    "text": "{{weight}} kg × {{reps}} / {{other}} · {{status}}",
+    "reason": "Variables and international notation; the status is translated separately."
+  },
+  "progress.kg": {
+    "text": "kg",
+    "reason": "International kilogram symbol."
+  },
+  "home.tonnes": {
+    "text": "{{value}} t",
+    "reason": "International metric tonne symbol."
+  },
+  "onboarding.cm": {
+    "text": "cm",
+    "reason": "International centimetre symbol."
+  },
+  "onboarding.kg": {
+    "text": "kg",
+    "reason": "International kilogram symbol."
+  },
+  "catalog.muscle.biceps": {
+    "text": "Biceps",
+    "reason": "Standard Slovenian gym term, also listed with the anatomical synonym."
+  },
+  "catalog.muscle.triceps": {
+    "text": "Triceps",
+    "reason": "Standard Slovenian gym term, also listed with the anatomical synonym."
+  },
+  "history.filterButton": {
+    "text": "Filter · {{filter}}",
+    "reason": "Filter is also the natural singular Slovenian noun for this control."
+  }
+}
