@@ -44,6 +44,7 @@ it('opens at the effective language, stages wheel choices, and saves only with D
     '🇫🇷  Français',
     '🇭🇷  Hrvatski',
     '🇮🇹  Italiano',
+    '🇱🇹  Lietuvių',
     '🇭🇺  Magyar',
     '🇳🇱  Nederlands',
     '🇳🇴  Norsk bokmål',
@@ -136,6 +137,7 @@ it.each([
   ['sr-Cyrl-RS', '🇷🇸  Српски (ћирилица)'],
   ['sr-Latn-RS', '🇷🇸  Srpski (latinica)'],
   ['sr-ME', '🇷🇸  Srpski (latinica)'],
+  ['lt-LT', '🇱🇹  Lietuvių'],
   ['hr-BA', '🇭🇷  Hrvatski'],
 ])(
   'centers the resolved device language for %s without saving',

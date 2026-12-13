@@ -162,6 +162,7 @@ const isSerbian = (locale: AppLocale) =>
 const defaultLocales = (Object.keys(localeRegistry) as AppLocale[]).filter(
   (locale) =>
     !isSerbian(locale) &&
+    locale !== 'lt' &&
     locale !== 'hu' &&
     locale !== 'hr' &&
     locale !== 'sk' &&
@@ -224,6 +225,8 @@ const croatianExact = buildSearchDocuments(['hr']);
 const bulgarianExact = buildSearchDocuments(['bg']);
 let serbianDocuments: Map<string, SearchDocument> | undefined;
 const serbianExact = buildSearchDocuments(['sr-Cyrl', 'sr-Latn']);
+const lithuanianExact = buildSearchDocuments(['lt']);
+let lithuanianDocuments: Map<string, SearchDocument> | undefined;
 let bulgarianDocuments: Map<string, SearchDocument> | undefined;
 const slovakExact = buildSearchDocuments(['sk']);
 let slovakDocuments: Map<string, SearchDocument> | undefined;
@@ -235,6 +238,12 @@ function searchDocumentsFor(locale: AppLocale) {
       ...defaultLocales,
       'sr-Cyrl',
       'sr-Latn',
+    ]));
+  }
+  if (locale === 'lt') {
+    return (lithuanianDocuments ??= buildSearchDocuments([
+      ...defaultLocales,
+      'lt',
     ]));
   }
   // Use Croatian fuzzy matches in Hrvatski; use exact names elsewhere.
@@ -330,6 +339,11 @@ export function exerciseSearchScore(
     if (exact?.muscle.values.includes(value)) best = Math.max(best, 300);
     if (isSerbian(locale) && serbianExact.get(id)?.names.values.includes(value))
       best = Math.max(best, 1000.5);
+    if (
+      locale === 'lt' &&
+      lithuanianExact.get(id)?.names.values.includes(value)
+    )
+      best = Math.max(best, 1000.5);
     const nameScore = fieldScore(document.names, value);
     if (nameScore) best = Math.max(best, 900 + nameScore);
     // For equivalent results, favor the current display language's exact name.
@@ -364,6 +378,11 @@ export function exerciseSearchScore(
     const exactSerbianNames = serbianExact.get(id)?.names.values;
     if (query.values.some((value) => exactSerbianNames?.includes(value)))
       return 1;
+  }
+  // Localized exact names work in other interfaces without displacing existing scores.
+  if (!best && id && locale !== 'lt') {
+    const exactNames = lithuanianExact.get(id)?.names.values;
+    if (query.values.some((value) => exactNames?.includes(value))) return 1;
   }
   return best;
 }
