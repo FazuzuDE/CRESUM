@@ -15,11 +15,13 @@ failure.
 | Workout                         | Empty workout, plan chooser, active workout, set entry and rest, exercise replacement and removal, equipment and alternative selection, warm-up and plates, supersets, cardio and intervals, finish and discard, save summary | Completed sets, pending values, rest deadline, relaunch and Skip rest in [Workout coverage](../../lib/__tests__/workout-screen.test.tsx)                      |
 | Library from Profile or Workout | Search, equipment and muscle filters, picker, exercise details, technique, media, muscle map, notes and statistics; add and remove controls where offered                                                                     | Profile library search, filters, cards and text contrast in [Library tests]                                                                                   |
 | Progress                        | Overview, period controls, records, volume, performance, body weight, history filters, history details, muscle map and muscle exercise discovery, annual report                                                               | Retained muscle pane and period, history details, relaunch and saved history in [Progress coverage](../../lib/__tests__/exercise-performance-screen.test.tsx) |
-| Profile                         | Appearance, Personalization, character, saved workouts, gym and machine settings, account and sync, backup and restore, local-data reset, feedback                                                                            | Appearance selection, persistence and revert in [Appearance coverage](../../lib/__tests__/home-design-screen.test.tsx)                                        |
+| Profile                         | Appearance, Personalization, character, saved workouts, gym and machine settings, account and sync, backup and restore, local-data reset, feedback                                                                            | Appearance selection and revert in [Appearance tests]. Weight units, Back, saved character and text contrast in [Profile tests]                               |
 | Plans and inbound links         | Plan library, editor, exercise picker, preview and acceptance, share sheet, scanner, owned links, inbound preview and error states                                                                                            | Pending                                                                                                                                                       |
 | Shared controls                 | Dock and header, Back and swipe-back, keyboard dismissal, pickers, sheets, dialogs, confirmations, sliders, disabled controls and errors                                                                                      | Pending as a palette matrix                                                                                                                                   |
 
 [Onboarding tests]: ../../lib/__tests__/onboarding-screen.test.tsx
+[Appearance tests]: ../../lib/__tests__/home-design-screen.test.tsx
+[Profile tests]: ../../lib/__tests__/exercise-character-flow.test.tsx
 [Home tests]: ../../lib/__tests__/home-dashboard-screen.test.tsx
 [Library tests]: ../../lib/__tests__/exercise-library-screen.test.tsx
 
@@ -39,6 +41,6 @@ values are expected to persist.
 Physical acceptance is pending. Exercise the native keyboard, pickers and
 glass, TalkBack and VoiceOver, notification controls, Dynamic Island or Lock
 Screen and Android's ongoing workout display on supported builds. Jest executes
-the React Native interactions in a test renderer. The Onboarding, Home and
-Library tests calculate contrast for the assigned opaque colors. Rendered
+the React Native interactions in a test renderer. The Onboarding, Home, Library and
+Profile tests calculate contrast for the assigned opaque colors. Rendered
 contrast, clipping, animations and platform behavior still require device verification.
