@@ -1,4 +1,12 @@
 export default {
+  'csv.match': 'Ghép bài tập',
+  'csv.matchNeeded': 'Ghép hoặc bỏ qua từng bài tập trước khi nhập.',
+  'csv.skippedRows': 'Hàng đã bỏ qua',
+  'csv.units': 'Đơn vị cho mức tạ chưa ghi đơn vị',
+  'csv.importScope':
+    'Nhập mức tạ, số lần lặp và thời gian cardio được hỗ trợ. Ghi chú, RPE và quãng đường chỉ hiển thị trong bản xem trước.',
+  'csv.timezone': 'Ngày giờ không có độ lệch sẽ dùng múi giờ của thiết bị này.',
+  'csv.skippedExercise': 'Đã bỏ qua',
   'csv.preview': 'Xem trước CSV',
   'csv.choose': 'Chọn CSV từ Hevy hoặc Strong',
   'csv.readOnly': 'Chỉ xem trước. Lịch sử của bạn không thay đổi.',

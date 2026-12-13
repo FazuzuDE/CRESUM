@@ -1,4 +1,12 @@
 export default {
+  'csv.match': 'Match exercises',
+  'csv.matchNeeded': 'Match or skip each exercise before importing.',
+  'csv.skippedRows': 'Rows skipped',
+  'csv.units': 'Unit for weights without a unit',
+  'csv.importScope':
+    'Imports weights, repetitions and supported cardio time. Notes, RPE and distance remain in the preview.',
+  'csv.timezone': 'Dates without an offset use this device’s time zone.',
+  'csv.skippedExercise': 'Skipped',
   'csv.preview': 'CSV preview',
   'csv.choose': 'Choose a Hevy or Strong CSV',
   'csv.readOnly': 'Preview only. Your history stays unchanged.',

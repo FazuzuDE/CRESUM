@@ -1,4 +1,13 @@
 export default {
+  'csv.match': 'Übungen zuordnen',
+  'csv.matchNeeded': 'Ordne vor dem Import jede Übung zu oder überspringe sie.',
+  'csv.skippedRows': 'Übersprungene Zeilen',
+  'csv.units': 'Einheit für Gewichte ohne Angabe',
+  'csv.importScope':
+    'Gewichte, Wiederholungen und unterstützte Cardiozeiten werden importiert. Notizen, RPE und Distanzen bleiben in der Vorschau.',
+  'csv.timezone':
+    'Zeitangaben ohne UTC-Abweichung beziehen sich auf die Zeitzone dieses Geräts.',
+  'csv.skippedExercise': 'Übersprungen',
   'csv.preview': 'CSV-Vorschau',
   'csv.choose': 'CSV aus Hevy oder Strong auswählen',
   'csv.readOnly': 'Nur Vorschau. Dein Verlauf bleibt unverändert.',

@@ -1,4 +1,13 @@
 export default {
+  'csv.match': 'Abbina gli esercizi',
+  'csv.matchNeeded': 'Abbina o salta ogni esercizio prima di importare.',
+  'csv.skippedRows': 'Righe saltate',
+  'csv.units': 'Unità per i pesi senza indicazione',
+  'csv.importScope':
+    'Vengono importati pesi, ripetizioni e durate cardio supportate. Note, RPE e distanza restano nell’anteprima.',
+  'csv.timezone':
+    'Le date senza scostamento orario usano il fuso orario del dispositivo.',
+  'csv.skippedExercise': 'Saltato',
   'csv.preview': 'Anteprima CSV',
   'csv.choose': 'Scegli un CSV di Hevy o Strong',
   'csv.readOnly': 'Solo anteprima. La cronologia resta invariata.',

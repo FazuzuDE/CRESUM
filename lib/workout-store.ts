@@ -42,6 +42,8 @@ import {
 } from './personal-record';
 import { withWorkoutSetSchema } from './workout-set-extensions';
 import { AppError, type AppErrorCode } from './app-error';
+import type { CsvHistoryEntry } from './workout-csv-import';
+import { csvHistoryIndex } from './workout-csv-preview';
 import {
   createTemplate as createTemplateInList,
   deleteTemplate as deleteTemplateFromList,
@@ -797,6 +799,52 @@ export class WorkoutStore {
   }
   waitForPendingWrites(): Promise<void> {
     return this.repository.waitForWrites();
+  }
+  async appendCsvHistory(entries: readonly CsvHistoryEntry[]) {
+    const { data, ready, busy, error } = this.snapshot;
+    if (!ready || busy || error || this.pendingSetData)
+      throw new AppError(
+        'backup_busy',
+        'Workout storage is not ready for import.',
+      );
+
+    // Recheck the live snapshot after confirmation and asynchronous ID creation.
+    const index = csvHistoryIndex(data.history);
+    const added: WorkoutSession[] = [];
+    for (const { start, workout } of entries) {
+      if (
+        workout.id === data.activeWorkout?.id ||
+        index.has(workout.name, start, workout.id)
+      )
+        continue;
+      added.push(workout);
+      index.add(workout);
+    }
+    const result = {
+      added: added.length,
+      duplicates: entries.length - added.length,
+    };
+    if (!added.length) return result;
+
+    ++this.revision;
+    this.publish({ busy: true });
+    try {
+      const saved = await this.repository.saveVerified(
+        withWorkoutSetSchema({
+          ...data,
+          history: [...data.history, ...added],
+        }),
+      );
+      if (!saved.data)
+        throw new AppError(
+          'workout_save_failed',
+          'CSV history could not be verified after saving.',
+        );
+      this.publish({ data: saved.data, error: '' });
+      return result;
+    } finally {
+      this.publish({ busy: false });
+    }
   }
   async applyCloudHistory(
     expected: readonly WorkoutSession[],

@@ -1,4 +1,13 @@
 export default {
+  'csv.match': 'Oefeningen koppelen',
+  'csv.matchNeeded': 'Koppel of sla elke oefening over vóór het importeren.',
+  'csv.skippedRows': 'Overgeslagen rijen',
+  'csv.units': 'Eenheid voor gewichten zonder eenheid',
+  'csv.importScope':
+    'Gewichten, herhalingen en ondersteunde cardioduur worden geïmporteerd. Notities, RPE en afstand blijven in het voorbeeld.',
+  'csv.timezone':
+    'Datums zonder tijdsverschil gebruiken de tijdzone van dit apparaat.',
+  'csv.skippedExercise': 'Overgeslagen',
   'csv.preview': 'CSV-voorbeeld',
   'csv.choose': 'CSV uit Hevy of Strong kiezen',
   'csv.readOnly': 'Alleen een voorbeeld. Je geschiedenis blijft ongewijzigd.',

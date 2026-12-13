@@ -14,6 +14,7 @@ import { AppScrollView } from './AppScrollView';
 import { GlassCard } from './GlassCard';
 import { AppButton } from './AppButton';
 import { WorkoutCsvPreviewPage } from './WorkoutCsvPreviewPage';
+import type { CsvHistoryEntry } from '@/lib/workout-csv-import';
 import { BackupControls, type BackupControlsProps } from './BackupControls';
 import { pickBackupFile } from '@/lib/backup-files';
 import { parseLocalBackup, type PreparedBackup } from '@/lib/local-backup';
@@ -34,6 +35,9 @@ export type BackupPageOptions = {
   onPolicy: (policy: BackupPolicy) => Promise<void>;
   onRetrySettings: () => Promise<void>;
   onImport: (backup: PreparedBackup) => void;
+  onCsvImport: (
+    entries: readonly CsvHistoryEntry[],
+  ) => Promise<{ added: number; duplicates: number }>;
   onUseSaved: () => void;
 };
 export function BackupPage({
@@ -89,6 +93,8 @@ export function BackupPage({
     return (
       <WorkoutCsvPreviewPage
         history={history}
+        onImport={backup.onCsvImport}
+        disabled={backup.disabled}
         onClose={() => setCsvOpen(false)}
       />
     );

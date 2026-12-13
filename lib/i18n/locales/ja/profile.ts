@@ -1,4 +1,14 @@
 export default {
+  'csv.match': '種目を照合する',
+  'csv.matchNeeded':
+    'インポートの前に各種目を照合するか、スキップしてください。',
+  'csv.skippedRows': 'スキップされた行',
+  'csv.units': '単位が記録されていない重量の単位',
+  'csv.importScope':
+    '重量、回数、対応する有酸素運動の時間を読み込みます。メモ、RPE、距離はプレビューに残ります。',
+  'csv.timezone':
+    '時差の記載がない日時には、この端末のタイムゾーンを使用します。',
+  'csv.skippedExercise': 'スキップ済み',
   'csv.preview': 'CSV プレビュー',
   'csv.choose': 'Hevy または Strong の CSV を選ぶ',
   'csv.readOnly': 'プレビューのみです。履歴は変更されません。',

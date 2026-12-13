@@ -1,4 +1,14 @@
 export default {
+  'csv.match': 'Gyakorlatok párosítása',
+  'csv.matchNeeded':
+    'Importálás előtt párosíts vagy hagyj ki minden gyakorlatot.',
+  'csv.skippedRows': 'Kihagyott sorok',
+  'csv.units': 'Mértékegység a jelölés nélküli súlyokhoz',
+  'csv.importScope':
+    'A súlyok, az ismétlések és a támogatott kardióidők kerülnek be. A jegyzetek, az RPE és a távolság az előnézetben maradnak.',
+  'csv.timezone':
+    'Az időeltérés nélküli dátumok az eszköz időzónáját használják.',
+  'csv.skippedExercise': 'Kihagyva',
   'csv.preview': 'CSV-előnézet',
   'csv.choose': 'Hevy vagy Strong CSV kiválasztása',
   'csv.readOnly': 'Csak előnézet. Az előzmények nem változnak.',

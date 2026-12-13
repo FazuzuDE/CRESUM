@@ -1,4 +1,12 @@
 export default {
+  'csv.match': 'Padankan senaman',
+  'csv.matchNeeded': 'Padankan atau langkau setiap senaman sebelum mengimport.',
+  'csv.skippedRows': 'Baris yang dilangkau',
+  'csv.units': 'Unit bagi beban yang tidak menyatakan unit',
+  'csv.importScope':
+    'Beban, ulangan dan tempoh kardio yang disokong diimport. Nota, RPE dan jarak kekal dalam pratonton.',
+  'csv.timezone': 'Tarikh tanpa ofset menggunakan zon waktu peranti ini.',
+  'csv.skippedExercise': 'Dilangkau',
   'csv.preview': 'Pratonton CSV',
   'csv.choose': 'Pilih CSV daripada Hevy atau Strong',
   'csv.readOnly': 'Pratonton sahaja. Sejarah anda tidak berubah.',

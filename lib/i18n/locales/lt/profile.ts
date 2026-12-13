@@ -1,4 +1,14 @@
 export default {
+  'csv.match': 'Susieti pratimus',
+  'csv.matchNeeded':
+    'Prieš importuodami susiekite arba praleiskite kiekvieną pratimą.',
+  'csv.skippedRows': 'Praleistos eilutės',
+  'csv.units': 'Vienetas svoriams, kurių vienetas nenurodytas',
+  'csv.importScope':
+    'Importuojami svoriai, pakartojimai ir palaikoma kardio trukmė. Pastabos, RPE ir atstumas lieka peržiūroje.',
+  'csv.timezone':
+    'Datos be laiko poslinkio naudoja šio įrenginio laiko juostą.',
+  'csv.skippedExercise': 'Praleista',
   'csv.preview': 'CSV peržiūra',
   'csv.choose': 'Pasirinkti „Hevy“ arba „Strong“ CSV',
   'csv.readOnly': 'Tik peržiūra. Istorija nepasikeis.',

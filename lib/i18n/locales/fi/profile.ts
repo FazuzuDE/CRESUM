@@ -1,4 +1,13 @@
 export default {
+  'csv.match': 'Yhdistä harjoitusliikkeet',
+  'csv.matchNeeded': 'Yhdistä tai ohita jokainen liike ennen tuontia.',
+  'csv.skippedRows': 'Ohitetut rivit',
+  'csv.units': 'Yksikkö painoille, joilta se puuttuu',
+  'csv.importScope':
+    'Painot, toistot ja tuetut kardioajat tuodaan. Muistiinpanot, RPE ja matka jäävät esikatseluun.',
+  'csv.timezone':
+    'Ajankohdat ilman aikasiirtymää käyttävät tämän laitteen aikavyöhykettä.',
+  'csv.skippedExercise': 'Ohitettu',
   'csv.preview': 'CSV-esikatselu',
   'csv.choose': 'Valitse CSV-tiedosto Hevystä tai Strongista',
   'csv.readOnly': 'Vain esikatselu. Historiasi ei muutu.',

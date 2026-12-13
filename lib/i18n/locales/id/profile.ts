@@ -1,4 +1,13 @@
 export default {
+  'csv.match': 'Cocokkan latihan',
+  'csv.matchNeeded': 'Cocokkan atau lewati setiap latihan sebelum mengimpor.',
+  'csv.skippedRows': 'Baris yang dilewati',
+  'csv.units': 'Satuan untuk beban tanpa keterangan satuan',
+  'csv.importScope':
+    'Beban, repetisi, dan durasi kardio yang didukung akan diimpor. Catatan, RPE, dan jarak tetap di pratinjau.',
+  'csv.timezone':
+    'Tanggal tanpa selisih waktu memakai zona waktu perangkat ini.',
+  'csv.skippedExercise': 'Dilewati',
   'csv.preview': 'Pratinjau CSV',
   'csv.choose': 'Pilih CSV dari Hevy atau Strong',
   'csv.readOnly': 'Hanya pratinjau. Riwayat tidak berubah.',

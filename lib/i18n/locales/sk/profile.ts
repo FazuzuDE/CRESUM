@@ -1,4 +1,13 @@
 export default {
+  'csv.match': 'Priradiť cviky',
+  'csv.matchNeeded': 'Pred importom každý cvik priraďte alebo preskočte.',
+  'csv.skippedRows': 'Vynechané riadky',
+  'csv.units': 'Jednotka pre váhy bez uvedenej jednotky',
+  'csv.importScope':
+    'Importujú sa váhy, opakovania a podporované časy kardia. Poznámky, RPE a vzdialenosť zostávajú v náhľade.',
+  'csv.timezone':
+    'Dátumy bez časového posunu používajú časové pásmo tohto zariadenia.',
+  'csv.skippedExercise': 'Vynechané',
   'csv.preview': 'Náhľad CSV',
   'csv.choose': 'Vybrať CSV z Hevy alebo Strong',
   'csv.readOnly': 'Iba náhľad. História zostane nezmenená.',

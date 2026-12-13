@@ -1,4 +1,13 @@
 export default {
+  'csv.match': 'Asociază exercițiile',
+  'csv.matchNeeded': 'Asociază sau omite fiecare exercițiu înainte de import.',
+  'csv.skippedRows': 'Rânduri omise',
+  'csv.units': 'Unitate pentru greutățile fără unitate indicată',
+  'csv.importScope':
+    'Sunt importate greutățile, repetările și duratele cardio acceptate. Notițele, RPE și distanța rămân în previzualizare.',
+  'csv.timezone':
+    'Datele fără decalaj orar folosesc fusul orar al acestui dispozitiv.',
+  'csv.skippedExercise': 'Omis',
   'csv.preview': 'Previzualizare CSV',
   'csv.choose': 'Alege un CSV din Hevy sau Strong',
   'csv.readOnly': 'Doar previzualizare. Istoricul rămâne neschimbat.',

@@ -1,4 +1,13 @@
 export default {
+  'csv.match': 'Uskladi vježbe',
+  'csv.matchNeeded': 'Poveži ili preskoči svaku vježbu prije uvoza.',
+  'csv.skippedRows': 'Preskočeni redci',
+  'csv.units': 'Jedinica za težine bez navedene jedinice',
+  'csv.importScope':
+    'Uvoze se težine, ponavljanja i podržano trajanje kardio vježbi. Bilješke, RPE i udaljenost ostaju u pregledu.',
+  'csv.timezone':
+    'Datumi bez vremenskog pomaka koriste vremensku zonu ovog uređaja.',
+  'csv.skippedExercise': 'Preskočeno',
   'csv.preview': 'Pregled CSV-a',
   'csv.choose': 'Odaberi CSV iz aplikacije Hevy ili Strong',
   'csv.readOnly': 'Samo pregled. Povijest ostaje nepromijenjena.',

@@ -1,0 +1,235 @@
+import {
+  csvExerciseMatch,
+  csvImportReview,
+  finalizeCsvHistory,
+} from '../workout-csv-import';
+import { previewWorkoutCsv } from '../workout-csv-preview';
+import { WorkoutStore } from '../workout-store';
+import { emptyWorkoutState, WorkoutRepository } from '../workout-repository';
+import { startWorkout } from '../workout-engine';
+import { defaultTemplates, exerciseLibrary } from '../workout-catalog';
+import { encodeHistoryWorkout } from '../sync/history-mapper';
+import { volume } from '../workout-metrics';
+
+jest.mock('expo-crypto', () => ({
+  ...jest.requireActual('expo-crypto'),
+  digestStringAsync: async (_algorithm: string, value: string) =>
+    jest
+      .requireActual('node:crypto')
+      .createHash('sha256')
+      .update(value)
+      .digest('hex'),
+}));
+
+const strong = [
+  'Date,Workout Name,Duration,Exercise Name,Set Order,Weight,Reps',
+  '2026-07-15T09:52:00+02:00,Upper,45m,Bench Press (Barbell),1,100,8',
+  '2026-07-15T09:52:00+02:00,Upper,45m,Bench Press (Barbell),1,100,8',
+  '2026-07-15T09:52:00+02:00,Upper,45m,Custom pull,2,50,12',
+  '2026-07-15T09:52:00+02:00,Upper,45m,Ignore this,1,25,5',
+].join('\n');
+
+it('matches only exact names, keeps explicit overrides and converts unknown loads only after unit selection', async () => {
+  expect(csvExerciseMatch('  BENCH PRESS  (Barbell) ')).toBe(
+    'barbell-bench-press',
+  );
+  expect(csvExerciseMatch('Seated Cable Row - V Grip (Cable)')).toBe(
+    'seated-cable-row-close-neutral-v-handle',
+  );
+  expect(csvExerciseMatch('Bench Press')).toBeUndefined();
+  const preview = previewWorkoutCsv(strong, []);
+  const pending = csvImportReview(preview, [], new Map());
+  expect(pending.unresolved).toBe(2);
+  expect(pending.needsUnit).toBe(true);
+  expect(pending.entries).toHaveLength(0);
+
+  const review = csvImportReview(
+    preview,
+    [],
+    new Map([
+      ['custom pull', 'seated-cable-row'],
+      ['ignore this', null],
+      ['bench press (barbell)', 'dumbbell-bench-press'],
+    ]),
+    'lb',
+  );
+  expect(review).toMatchObject({
+    unresolved: 0,
+    needsUnit: false,
+    skippedRows: 2,
+  });
+  const [{ workout }] = await finalizeCsvHistory(review.entries);
+  expect(workout).toMatchObject({
+    name: 'Upper',
+    startedAt: Date.UTC(2026, 6, 15, 7, 52),
+    finishedAt: Date.UTC(2026, 6, 15, 8, 37),
+    startTimeContext: { utcOffsetMinutes: 120 },
+  });
+  expect(
+    workout.exercises.map(({ libraryId, sets }) => [
+      libraryId,
+      sets.map(({ weight, reps }) => [weight, reps]),
+    ]),
+  ).toEqual([
+    ['dumbbell-bench-press', [['45.359237', '8']]],
+    ['seated-cable-row', [['22.6796185', '12']]],
+  ]);
+  expect(
+    encodeHistoryWorkout(workout).exercises.flatMap(({ sets }) => sets),
+  ).toHaveLength(2);
+});
+
+it('stores timed cardio and set types using existing history fields', async () => {
+  const hevy = [
+    'title,start_time,end_time,exercise_title,set_index,set_type,weight_kg,reps,duration_seconds',
+    'Mixed,2026-07-15T09:52:00Z,2026-07-15T10:52:00Z,Barbell Bench Press,0,warmup,30,10,',
+    'Mixed,2026-07-15T09:52:00Z,2026-07-15T10:52:00Z,Barbell Bench Press,1,failure,55,7,',
+    'Mixed,2026-07-15T09:52:00Z,2026-07-15T10:52:00Z,Treadmill Running,0,normal,,,600',
+  ].join('\n');
+  const report = csvImportReview(previewWorkoutCsv(hevy, []), [], new Map());
+  expect(report).toMatchObject({
+    needsUnit: false,
+    unresolved: 0,
+    skippedRows: 0,
+  });
+  const [{ workout }] = await finalizeCsvHistory(report.entries);
+  expect(
+    workout.exercises[0].sets.map((set) => [set.type, set.performedToFailure]),
+  ).toEqual([
+    ['warmup', undefined],
+    ['working', true],
+  ]);
+  expect(workout.exercises[1]).toMatchObject({
+    sets: [],
+    cardio: { elapsedMs: 600_000, goalSeconds: 600 },
+  });
+});
+
+it('appends once, rechecks a stale review, and preserves the active workout after reopening', async () => {
+  const review = csvImportReview(
+    previewWorkoutCsv(strong, []),
+    [],
+    new Map([
+      ['custom pull', 'seated-cable-row'],
+      ['ignore this', null],
+    ]),
+    'kg',
+  );
+  const entries = await finalizeCsvHistory(review.entries);
+  const activeWorkout = startWorkout(
+    defaultTemplates[0],
+    exerciseLibrary,
+    1000,
+  );
+  let durable = JSON.stringify({ ...emptyWorkoutState(), activeWorkout });
+  const storage = {
+    getItem: jest.fn(async () => durable),
+    setItem: jest.fn(async (_key: string, value: string) => {
+      durable = value;
+    }),
+  };
+  const store = new WorkoutStore(new WorkoutRepository(storage));
+  await store.load();
+  const first = store.appendCsvHistory(entries);
+  await expect(store.appendCsvHistory(entries)).rejects.toMatchObject({
+    code: 'backup_busy',
+  });
+  await expect(first).resolves.toEqual({ added: 1, duplicates: 0 });
+  await expect(store.appendCsvHistory(entries)).resolves.toEqual({
+    added: 0,
+    duplicates: 1,
+  });
+  expect(storage.setItem).toHaveBeenCalledTimes(1);
+  expect(JSON.parse(durable).activeWorkout).toEqual(
+    JSON.parse(JSON.stringify(activeWorkout)),
+  );
+  const reloaded = new WorkoutStore(new WorkoutRepository(storage));
+  await reloaded.load();
+  expect(reloaded.getSnapshot().data.history[0].id).toBe(entries[0].workout.id);
+  expect(reloaded.getSnapshot().data.history.map(volume)).toEqual([1400]);
+  await expect(reloaded.appendCsvHistory(entries)).resolves.toEqual({
+    added: 0,
+    duplicates: 1,
+  });
+});
+
+it('keeps the source identity when the exercise match and the saved workout title change', async () => {
+  const preview = previewWorkoutCsv(strong, []);
+  const choices = new Map([
+    ['custom pull', 'seated-cable-row'],
+    ['ignore this', null],
+  ]);
+  const [original] = await finalizeCsvHistory(
+    csvImportReview(preview, [], choices, 'kg').entries,
+  );
+  const renamed = { ...original.workout, name: 'Edited title' };
+  const changes = new Map(choices).set(
+    'bench press (barbell)',
+    'dumbbell-bench-press',
+  );
+  const [reimport] = await finalizeCsvHistory(
+    csvImportReview(preview, [renamed], changes, 'lb').entries,
+  );
+  expect(reimport.workout.id).toBe(original.workout.id);
+  expect(reimport.workout.exercises[0].libraryId).toBe('dumbbell-bench-press');
+  const storage = {
+    getItem: async () =>
+      JSON.stringify({ ...emptyWorkoutState(), history: [renamed] }),
+    setItem: jest.fn(async () => {}),
+  };
+  const store = new WorkoutStore(new WorkoutRepository(storage));
+  await store.load();
+  await expect(store.appendCsvHistory([reimport])).resolves.toEqual({
+    added: 0,
+    duplicates: 1,
+  });
+  expect(storage.setItem).not.toHaveBeenCalled();
+});
+
+it('skips same-minute history matches from another source and protects existing snapshots on failure', async () => {
+  const matches = new Map([
+    ['custom pull', 'seated-cable-row'],
+    ['ignore this', null],
+  ]);
+  const preview = previewWorkoutCsv(strong, []);
+  const prepared = csvImportReview(preview, [], matches, 'kg');
+  const entries = await finalizeCsvHistory(prepared.entries);
+  const existing = {
+    ...entries[0].workout,
+    id: 'existing',
+    templateId: 'original',
+  };
+  expect(csvImportReview(preview, [existing], matches, 'kg')).toMatchObject({
+    duplicates: 1,
+    entries: [],
+  });
+  let durable = JSON.stringify({ ...emptyWorkoutState(), history: [existing] });
+  const storage = {
+    getItem: async () => durable,
+    setItem: jest.fn(async () => {
+      throw Error('disk');
+    }),
+  };
+  const store = new WorkoutStore(new WorkoutRepository(storage));
+  await store.load();
+  await expect(store.appendCsvHistory(entries)).resolves.toEqual({
+    added: 0,
+    duplicates: 1,
+  });
+  expect(storage.setItem).not.toHaveBeenCalled();
+  const later = csvImportReview(
+    previewWorkoutCsv(strong.replaceAll('2026-07-15', '2026-07-16'), []),
+    [existing],
+    matches,
+    'kg',
+  );
+  await expect(
+    store.appendCsvHistory(await finalizeCsvHistory(later.entries)),
+  ).rejects.toMatchObject({ code: 'workout_save_failed' });
+  expect(store.getSnapshot().data.history).toEqual([
+    expect.objectContaining({ id: existing.id }),
+  ]);
+  expect(durable).toBe(
+    JSON.stringify({ ...emptyWorkoutState(), history: [existing] }),
+  );
+});

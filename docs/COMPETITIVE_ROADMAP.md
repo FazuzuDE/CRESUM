@@ -14,7 +14,6 @@ Backup & restore → CSV preview. Show grouped workouts, parsed sets, rejected
 rows and possible duplicates. Match a session in existing history by normalized
 title and start minute, using the exported offset when present or comparing
 wall times otherwise. Flag repeated numbered sets in the CSV for review.
-Matches are provisional until exercise mapping and import confirmation.
 
 Accept Hevy's English-column kg and lb layouts and Strong's English-column
 legacy comma and current semicolon layouts. Read explicit weight units from
@@ -24,10 +23,23 @@ decimal separators and bounded files. Strong rest timer records are not sets.
 Use UTF-8 files up to 20 MiB and 250,000 records. Keep legacy Strong weights
 and distances with undeclared units unresolved for review.
 
-Next, add exercise mapping, corrections, atomic append with explicit
-confirmation, duplicate protection and undo. Preserve active workouts and
-recompute history statistics, records and muscle-map totals from the resulting
-history. Add further adapters after validating actual export formats.
+During review, match exact canonical exercise names and known source variants.
+Use manual selection from the canonical library for ambiguous or custom names,
+and allow explicit skips. Require a choice for unlabelled nonzero weights.
+Keep source wall time, using the device time zone only when the file lacks an
+offset. Store supported strength sets and cardio durations. Keep explicitly
+marked warm-ups and represent recorded drop-set rows as separate working sets.
+Preserve the repetition count as recorded, without inventing a second side.
+Keep notes, RPE and distance available in the preview because completed
+history lacks equivalent source fields. Preview the counts of importable
+workouts, skipped rows and duplicate workouts before asking for confirmation.
+
+Recheck deterministic source IDs, title and start minute against live history
+before a single verified append. Skip repeated numbered rows and matching
+sessions. Preserve existing workouts, templates and active sessions. History,
+Progress, records and muscle-map totals read the imported data through their
+existing completed-history paths. Batch undo, native acceptance and other
+source adapters remain follow-up work.
 
 Format references: [Hevy export instructions](https://help.hevyapp.com/hc/en-us/articles/43708290987415-Exporting-Your-Data-from-Hevy),
 [Hevy kg sample](https://github.com/matanabudy/workout-data-sync/blob/main/examples/hevy_export_sample.csv),

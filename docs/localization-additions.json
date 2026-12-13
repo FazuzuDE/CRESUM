@@ -8442,5 +8442,349 @@
     "context": "StringLiteral/ConditionalExpression/ParenthesizedExpression/BinaryExpression/VariableDeclaration",
     "kind": "internal",
     "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "app/index.tsx",
+    "line": 2344,
+    "text": "Local data is busy.",
+    "context": "StringLiteral/NewExpression/CallExpression/ReturnStatement/IfStatement",
+    "kind": "diagnostic",
+    "reason": "CSV import failure diagnostic displayed through a localized application error."
+  },
+  {
+    "file": "components/WorkoutCsvImportReview.tsx",
+    "line": 186,
+    "text": "kg",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "Standard measurement unit symbol used in CSV import review."
+  },
+  {
+    "file": "components/WorkoutCsvImportReview.tsx",
+    "line": 186,
+    "text": "lb",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "Standard measurement unit symbol used in CSV import review."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 32,
+    "text": "bench press (barbell)",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 32,
+    "text": "barbell-bench-press",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 33,
+    "text": "bench press (dumbbell)",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 33,
+    "text": "dumbbell-bench-press",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 34,
+    "text": "incline bench press (barbell)",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 34,
+    "text": "incline-barbell-bench-press",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 35,
+    "text": "incline bench press (dumbbell)",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 35,
+    "text": "incline-dumbbell-press",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 36,
+    "text": "bench press - barbell",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 37,
+    "text": "bench press - dumbbell",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 38,
+    "text": "squat (barbell)",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 38,
+    "text": "barbell-back-squat",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 39,
+    "text": "squat - barbell",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 40,
+    "text": "front squat (barbell)",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 40,
+    "text": "barbell-front-squat",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 41,
+    "text": "deadlift (barbell)",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 41,
+    "text": "barbell-deadlift",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 42,
+    "text": "deadlift - barbell",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 43,
+    "text": "romanian deadlift (barbell)",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 43,
+    "text": "barbell-romanian-deadlift",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 44,
+    "text": "romanian deadlift (dumbbell)",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 44,
+    "text": "dumbbell-romanian-deadlift",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 45,
+    "text": "sumo deadlift (barbell)",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 45,
+    "text": "barbell-sumo-deadlift",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 46,
+    "text": "seated row (cable)",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 46,
+    "text": "seated-cable-row",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 48,
+    "text": "seated cable row - v grip (cable)",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 49,
+    "text": "seated-cable-row-close-neutral-v-handle",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 51,
+    "text": "lat pulldown (cable)",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 51,
+    "text": "lat-pulldown",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 52,
+    "text": "shoulder press (dumbbell)",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 52,
+    "text": "dumbbell-shoulder-press",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 53,
+    "text": "bicep curl (dumbbell)",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 53,
+    "text": "dumbbell-biceps-curl",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 54,
+    "text": "triceps pushdown (cable)",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 54,
+    "text": "cable-triceps-pushdown",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "External exercise name or canonical catalog ID used for exact CSV matching."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 195,
+    "text": "warmup",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:type/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "CSV import workflow or workout model token."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 195,
+    "text": "working",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:type/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "CSV import workflow or workout model token."
+  },
+  {
+    "file": "lib/workout-store.ts",
+    "line": 808,
+    "text": "Workout storage is not ready for import.",
+    "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "CSV import failure diagnostic displayed through a localized application error."
+  },
+  {
+    "file": "lib/workout-store.ts",
+    "line": 841,
+    "text": "CSV history could not be verified after saving.",
+    "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "CSV import failure diagnostic displayed through a localized application error."
   }
 ]

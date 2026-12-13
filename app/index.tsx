@@ -2334,6 +2334,17 @@ function AppContent({
                     onPolicy: localBackups.savePolicy,
                     onRetrySettings: localBackups.refresh,
                     onImport: (backup) => backupOperation(backup, 'import'),
+                    onCsvImport: (entries) => {
+                      if (
+                        !localDataAccess.isReady() ||
+                        backupInProgress.current ||
+                        resetInProgress.current
+                      )
+                        return Promise.reject(
+                          new AppError('backup_busy', 'Local data is busy.'),
+                        );
+                      return store.appendCsvHistory(entries);
+                    },
                     onUseSaved: () => backupOperation(undefined, 'saved'),
                     disabled:
                       !ready ||
