@@ -1,4 +1,5 @@
 export default {
+  'csv.export': 'تصدير سجل التمارين بصيغة CSV',
   'csv.undoUnavailable':
     'لا تحتوي هذه العملية على تمارين يمكن التحقق من بياناتها الأصلية.',
   'csv.undoImport': 'التراجع عن آخر استيراد CSV',

@@ -1,4 +1,5 @@
 export default {
+  'csv.export': 'Izvozi zgodovino vadb v CSV',
   'csv.undoUnavailable':
     'Ta uvoz ne vsebuje vadb, katerih prvotne podatke je mogoče preveriti.',
   'csv.undoImport': 'Razveljavi zadnji uvoz CSV',

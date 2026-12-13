@@ -1,4 +1,5 @@
 export default {
+  'csv.export': 'Exportera träningshistorik som CSV',
   'csv.undoUnavailable':
     'Den här importen innehåller inga träningspass vars ursprungliga uppgifter kan verifieras.',
   'csv.undoImport': 'Ångra den senaste CSV-importen',

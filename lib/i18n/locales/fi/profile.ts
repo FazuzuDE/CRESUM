@@ -1,4 +1,5 @@
 export default {
+  'csv.export': 'Vie treenihistoria CSV-tiedostoon',
   'csv.undoUnavailable':
     'Tämä tuonti ei sisällä treenejä, joiden alkuperäiset tiedot voidaan tarkistaa.',
   'csv.undoImport': 'Kumoa viimeisin CSV-tuonti',

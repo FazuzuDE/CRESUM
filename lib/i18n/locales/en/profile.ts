@@ -1,4 +1,5 @@
 export default {
+  'csv.export': 'Export workout history as CSV',
   'csv.undoUnavailable':
     'This import has no workouts whose original contents can be verified.',
   'csv.undoImport': 'Undo last CSV import',

@@ -1,4 +1,5 @@
 export default {
+  'csv.export': 'Ekspordi treeninguajalugu CSV-failina',
   'csv.undoUnavailable':
     'Selles impordis pole treeninguid, mille algset sisu saaks kontrollida.',
   'csv.undoImport': 'Võta viimane CSV-import tagasi',

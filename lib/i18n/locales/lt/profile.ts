@@ -1,4 +1,5 @@
 export default {
+  'csv.export': 'Eksportuoti treniruočių istoriją CSV formatu',
   'csv.undoUnavailable':
     'Šiame importe nėra treniruočių, kurių pradinius duomenis būtų galima patikrinti.',
   'csv.undoImport': 'Atšaukti paskutinį CSV importavimą',

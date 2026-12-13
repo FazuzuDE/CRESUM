@@ -1,4 +1,5 @@
 export default {
+  'csv.export': 'Exportar histórico de treinos em CSV',
   'csv.undoUnavailable':
     'Esta importação não tem treinos cujos dados originais possam ser verificados.',
   'csv.undoImport': 'Desfazer a última importação de CSV',

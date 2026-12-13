@@ -5,6 +5,7 @@ import { MAX_BACKUP_BYTES } from './local-backup';
 export async function shareBackupFile(
   text: string,
   dialogTitle = 'Save CRESUM backup',
+  format: 'json' | 'csv' = 'json',
 ): Promise<void> {
   const Sharing = require('expo-sharing') as typeof import('expo-sharing');
   if (!(await Sharing.isAvailableAsync()))
@@ -16,19 +17,20 @@ export async function shareBackupFile(
     require('expo-file-system') as typeof import('expo-file-system');
   const file = new File(
     Paths.cache,
-    `cresum-backup-${Date.now()}-${Math.random().toString(36).slice(2, 8)}.json`,
+    `cresum-${format === 'csv' ? 'history' : 'backup'}-${Date.now()}-${Math.random().toString(36).slice(2, 8)}.${format}`,
   );
   try {
     file.create();
     await file.write(text);
-    if (file.size > MAX_BACKUP_BYTES)
+    if (format === 'json' && file.size > MAX_BACKUP_BYTES)
       throw new AppError(
         'backup_too_large',
         'Backup exceeds the 20 MiB file limit.',
       );
     await Sharing.shareAsync(file.uri, {
-      mimeType: 'application/json',
-      UTI: 'public.json',
+      mimeType: format === 'csv' ? 'text/csv' : 'application/json',
+      UTI:
+        format === 'csv' ? 'public.comma-separated-values-text' : 'public.json',
       dialogTitle,
     });
   } finally {
