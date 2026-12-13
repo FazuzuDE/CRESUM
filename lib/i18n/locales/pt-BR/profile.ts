@@ -1,4 +1,6 @@
 export default {
+  'csv.undoUnavailable':
+    'Esta importação não tem treinos cujos dados originais possam ser verificados.',
   'csv.undoImport': 'Desfazer a última importação de CSV',
   'csv.undoQuestion':
     'Remover apenas os treinos não alterados desta importação CSV ({{count}} no total), incluindo as cópias não alteradas na nuvem?',

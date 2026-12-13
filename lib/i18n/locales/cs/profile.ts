@@ -1,4 +1,6 @@
 export default {
+  'csv.undoUnavailable':
+    'Tento import neobsahuje tréninky, jejichž původní data lze ověřit.',
   'csv.undoImport': 'Vrátit poslední import CSV',
   'csv.undoQuestion':
     'Odebrat jen nezměněné tréninky z tohoto importu CSV (celkem {{count}}), včetně nezměněných kopií v cloudu?',

@@ -1,4 +1,6 @@
 export default {
+  'csv.undoUnavailable':
+    'Deze import bevat geen trainingen waarvan de oorspronkelijke gegevens kunnen worden geverifieerd.',
   'csv.undoImport': 'Laatste CSV-import ongedaan maken',
   'csv.undoQuestion':
     'Alleen ongewijzigde trainingen uit deze CSV-import ({{count}} in totaal) verwijderen, inclusief ongewijzigde kopieën in de cloud?',

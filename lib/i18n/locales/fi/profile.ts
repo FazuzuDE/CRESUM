@@ -1,4 +1,6 @@
 export default {
+  'csv.undoUnavailable':
+    'Tämä tuonti ei sisällä treenejä, joiden alkuperäiset tiedot voidaan tarkistaa.',
   'csv.undoImport': 'Kumoa viimeisin CSV-tuonti',
   'csv.undoQuestion':
     'Poistetaanko tästä CSV-tuonnista (yhteensä {{count}} harjoitusta) vain muuttamattomat harjoitukset ja niiden muuttamattomat pilvikopiot?',

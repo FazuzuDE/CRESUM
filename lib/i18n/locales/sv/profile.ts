@@ -1,4 +1,6 @@
 export default {
+  'csv.undoUnavailable':
+    'Den här importen innehåller inga träningspass vars ursprungliga uppgifter kan verifieras.',
   'csv.undoImport': 'Ångra den senaste CSV-importen',
   'csv.undoQuestion':
     'Vill du bara ta bort oförändrade träningspass från den här CSV-importen ({{count}} totalt), inklusive oförändrade kopior i molnet?',

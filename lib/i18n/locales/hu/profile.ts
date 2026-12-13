@@ -1,4 +1,6 @@
 export default {
+  'csv.undoUnavailable':
+    'Ebben az importban nincsenek olyan edzések, amelyek eredeti adatai ellenőrizhetők.',
   'csv.undoImport': 'Utolsó CSV-import visszavonása',
   'csv.undoQuestion':
     'Csak a módosítatlan edzéseket távolítod el ebből a CSV-importálásból (összesen {{count}}), a módosítatlan felhőmásolatokkal együtt?',

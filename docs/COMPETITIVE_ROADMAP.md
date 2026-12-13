@@ -44,7 +44,9 @@ Offer undo for the last successful batch from the CSV preview and import
 review. Record the original local fingerprint of each added workout. Remove
 only workouts that still match those fingerprints, preserving later local
 edits (including fields excluded from cloud sync), and edits already pulled
-from another device. Legacy ID-only batches do not offer undo. Duplicate-only
+from another device. Confirm the exact eligible workout IDs and recheck them
+before saving. Legacy ID-only batches show why their original contents cannot
+be verified and keep all workout data. Duplicate-only
 and failed attempts leave the previous batch available. Preserve manual
 sessions, earlier imports and active workout state. Cloud deletion requires
 a verified local undo, a matching cloud fingerprint, and an unchanged

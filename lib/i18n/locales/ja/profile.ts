@@ -1,4 +1,6 @@
 export default {
+  'csv.undoUnavailable':
+    'このインポートには元のデータを確認できるワークアウトがありません。',
   'csv.undoImport': '直近の CSV インポートを取り消す',
   'csv.undoQuestion':
     'このCSVインポートのワークアウト（全{{count}}件）のうち、変更されていないものと、その未変更のクラウドコピーだけを削除しますか？',

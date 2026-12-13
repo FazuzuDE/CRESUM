@@ -1,4 +1,6 @@
 export default {
+  'csv.undoUnavailable':
+    'Ta uvoz ne vsebuje vadb, katerih prvotne podatke je mogoče preveriti.',
   'csv.undoImport': 'Razveljavi zadnji uvoz CSV',
   'csv.undoQuestion':
     'Odstranim samo nespremenjene vadbe iz tega uvoza CSV (skupaj {{count}}), vključno z nespremenjenimi kopijami v oblaku?',

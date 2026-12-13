@@ -1,4 +1,6 @@
 export default {
+  'csv.undoUnavailable':
+    'This import has no workouts whose original contents can be verified.',
   'csv.undoImport': 'Undo last CSV import',
   'csv.undoQuestion':
     'Remove only unchanged workouts from this CSV import ({{count}} workouts), including unchanged cloud copies?',

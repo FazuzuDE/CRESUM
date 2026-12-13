@@ -1,4 +1,6 @@
 export default {
+  'csv.undoUnavailable':
+    'Ovaj uvoz ne sadrži treninge čiji se izvorni podaci mogu proveriti.',
   'csv.undoImport': 'Poništi poslednji uvoz CSV-a',
   'csv.undoQuestion':
     'Ukloniti samo neizmenjene treninge iz ovog uvoza CSV-a (ukupno {{count}}), uključujući neizmenjene kopije u oblaku?',

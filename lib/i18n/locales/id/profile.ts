@@ -1,4 +1,6 @@
 export default {
+  'csv.undoUnavailable':
+    'Impor ini tidak berisi latihan yang data aslinya dapat diverifikasi.',
   'csv.undoImport': 'Urungkan impor CSV terakhir',
   'csv.undoQuestion':
     'Hapus hanya latihan yang tidak diubah dari impor CSV ini (total {{count}}), termasuk salinan yang tidak diubah di cloud?',

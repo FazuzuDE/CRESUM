@@ -1,4 +1,6 @@
 export default {
+  'csv.undoUnavailable':
+    '이 가져오기에는 원본 데이터를 확인할 수 있는 운동 기록이 없습니다.',
   'csv.undoImport': '마지막 CSV 가져오기 실행 취소',
   'csv.undoQuestion':
     '이번 CSV 가져오기의 운동(총 {{count}}개) 중 수정되지 않은 운동과 수정되지 않은 클라우드 사본만 삭제할까요?',

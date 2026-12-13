@@ -1,4 +1,6 @@
 export default {
+  'csv.undoUnavailable':
+    'Denne importen inneholder ingen økter der de opprinnelige dataene kan bekreftes.',
   'csv.undoImport': 'Angre siste CSV-import',
   'csv.undoQuestion':
     'Vil du bare fjerne uendrede treningsøkter fra denne CSV-importen ({{count}} totalt), inkludert uendrede kopier i skyen?',

@@ -1,4 +1,6 @@
 export default {
+  'csv.undoUnavailable':
+    'Import ini tidak mengandungi senaman yang data asalnya boleh disahkan.',
   'csv.undoImport': 'Buat asal import CSV terakhir',
   'csv.undoQuestion':
     'Alih keluar hanya latihan yang tidak diubah daripada import CSV ini (jumlah {{count}}), termasuk salinan awan yang tidak diubah?',

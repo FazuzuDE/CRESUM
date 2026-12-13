@@ -1,4 +1,6 @@
 export default {
+  'csv.undoUnavailable':
+    'Denne import indeholder ingen træninger, hvis oprindelige data kan bekræftes.',
   'csv.undoImport': 'Fortryd seneste CSV-import',
   'csv.undoQuestion':
     'Vil du kun fjerne uændrede træninger fra denne CSV-import ({{count}} i alt), inklusive uændrede kopier i skyen?',

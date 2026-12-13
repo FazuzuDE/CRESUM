@@ -1,4 +1,5 @@
 export default {
+  'csv.undoUnavailable': '這次匯入沒有可核對原始資料的訓練紀錄。',
   'csv.undoImport': '復原上次 CSV 匯入',
   'csv.undoQuestion':
     '這次 CSV 匯入共有 {{count}} 筆訓練紀錄。只刪除未修改的訓練紀錄及其未修改的雲端副本嗎？',

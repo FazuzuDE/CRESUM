@@ -1,4 +1,5 @@
 export default {
+  'csv.undoUnavailable': '此次导入中没有可核验原始数据的训练记录。',
   'csv.undoImport': '撤销上次 CSV 导入',
   'csv.undoQuestion':
     '本次 CSV 导入共包含 {{count}} 条训练记录。是否仅删除未修改的训练记录及其未修改的云端副本？',

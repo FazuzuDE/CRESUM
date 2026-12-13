@@ -679,11 +679,18 @@ it('keeps already-pulled and local-only edits when undoing the import batch', as
   expect(await x.store.setSessionEffort(local.id, 8)).toBe(true);
   const reopened = new WorkoutStore(new WorkoutRepository(x.storage));
   await reopened.load();
+  const batchId = reopened.getSnapshot().data.csvImportBatch!.id;
   await expect(
-    reopened.undoCsvImport(
-      reopened.getSnapshot().data.csvImportBatch!.id,
-      () => true,
-    ),
+    reopened.prepareCsvImportUndo(batchId, () => true),
+  ).resolves.toEqual([unchanged.id]);
+  await expect(
+    reopened.undoCsvImport(batchId, () => true, [local.id]),
+  ).rejects.toMatchObject({ code: 'backup_busy' });
+  expect(
+    reopened.getSnapshot().data.history.some(({ id }) => id === unchanged.id),
+  ).toBe(true);
+  await expect(
+    reopened.undoCsvImport(batchId, () => true, [unchanged.id]),
   ).resolves.toBe(1);
   const persisted = new WorkoutStore(new WorkoutRepository(x.storage));
   await persisted.load();

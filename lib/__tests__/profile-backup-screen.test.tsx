@@ -1,6 +1,7 @@
 import { Text, TextInput } from 'react-native';
 import { ProfileSettings } from '../../components/ProfileSettings';
 import { AppButton } from '../../components/AppButton';
+import { CsvUndoAction } from '../../components/CsvUndoAction';
 import { Confirmation } from '../../components/Confirmation';
 import { isPressable } from './pressable';
 import { pickBackupFile } from '../backup-files';
@@ -295,7 +296,11 @@ it('offers the stored CSV undo from Profile and removes nothing until confirmati
           hasActiveWorkout: true,
           onExport: jest.fn(),
           onRestore: jest.fn(),
-          csvUndo: { batch: { id: 'stored-batch', count: 2 }, onUndo },
+          csvUndo: {
+            batch: { id: 'stored-batch', count: 3 },
+            onPrepare: async () => ['first', 'second'],
+            onUndo,
+          },
         }}
       />,
     );
@@ -303,19 +308,44 @@ it('offers the stored CSV undo from Profile and removes nothing until confirmati
   act(() => button(view, 'Backup & restore').props.onPress());
   act(() => button(view, 'CSV preview').props.onPress());
   const open = () =>
-    act(() => button(view, 'Undo last CSV import').props.onPress());
+    act(async () => button(view, 'Undo last CSV import').props.onPress());
   const confirmation = () =>
     view.root
       .findAllByType(Confirmation)
       .find((node: any) => node.props.visible);
-  open();
+  await open();
   expect(confirmation().props.message).toContain('only unchanged workouts');
   expect(confirmation().props.message).toContain('(2 workouts)');
   act(() => confirmation().props.onCancel());
   expect(onUndo).not.toHaveBeenCalled();
-  open();
+  await open();
   await act(async () => confirmation().props.onConfirm());
-  expect(onUndo).toHaveBeenCalledWith('stored-batch');
+  expect(onUndo).toHaveBeenCalledWith('stored-batch', ['first', 'second']);
   expect(text(view)).toContain('Workouts removed: 2');
+  act(() => view.unmount());
+});
+
+it('explains why a legacy CSV batch cannot be verified without offering deletion', () => {
+  let view: any;
+  const onUndo = jest.fn();
+  const onPrepare = jest.fn();
+  act(() => {
+    view = create(
+      <CsvUndoAction
+        disabled={false}
+        undo={{
+          batch: { id: 'legacy', count: 2, legacy: true },
+          onPrepare,
+          onUndo,
+        }}
+      />,
+    );
+  });
+  expect(text(view)).toContain(
+    'This import has no workouts whose original contents can be verified.',
+  );
+  expect(button(view, 'Undo last CSV import')).toBeUndefined();
+  expect(onPrepare).not.toHaveBeenCalled();
+  expect(onUndo).not.toHaveBeenCalled();
   act(() => view.unmount());
 });

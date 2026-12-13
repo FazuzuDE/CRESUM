@@ -1,4 +1,6 @@
 export default {
+  'csv.undoUnavailable':
+    'Cet import ne contient aucune séance dont les données d’origine peuvent être vérifiées.',
   'csv.undoImport': 'Annuler le dernier import CSV',
   'csv.undoQuestion':
     'Supprimer uniquement les entraînements non modifiés de cet import CSV ({{count}} au total), ainsi que leurs copies non modifiées dans le cloud ?',

@@ -1245,10 +1245,11 @@ function AppContent({
   );
   const cloud = useHistorySync(account, store);
   const csvUndoBatch = useMemo(() => {
-    if (!data.csvImportBatch?.localHashes) return undefined;
+    if (!data.csvImportBatch) return undefined;
     const ids = new Set(data.csvImportBatch.workoutIds);
     return {
       id: data.csvImportBatch.id,
+      legacy: !data.csvImportBatch.localHashes,
       count: data.history.filter(({ id }) => ids.has(id)).length,
     };
   }, [data.csvImportBatch, data.history]);
@@ -2355,13 +2356,22 @@ function AppContent({
                     },
                     csvUndo: {
                       batch: csvUndoBatch,
-                      onUndo: (batchId) =>
+                      onPrepare: (batchId) =>
+                        store.prepareCsvImportUndo(
+                          batchId,
+                          () =>
+                            localDataAccess.isReady() &&
+                            !backupInProgress.current &&
+                            !resetInProgress.current,
+                        ),
+                      onUndo: (batchId, ids) =>
                         store.undoCsvImport(
                           batchId,
                           () =>
                             localDataAccess.isReady() &&
                             !backupInProgress.current &&
                             !resetInProgress.current,
+                          ids,
                         ),
                     },
                     onUseSaved: () => backupOperation(undefined, 'saved'),

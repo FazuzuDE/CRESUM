@@ -1,4 +1,6 @@
 export default {
+  'csv.undoUnavailable':
+    'Lần nhập này không có buổi tập nào có dữ liệu gốc xác minh được.',
   'csv.undoImport': 'Hoàn tác lần nhập CSV gần nhất',
   'csv.undoQuestion':
     'Chỉ xóa các buổi tập chưa chỉnh sửa trong lần nhập CSV này (tổng cộng {{count}}), kể cả các bản sao chưa chỉnh sửa trên đám mây?',

@@ -1,4 +1,6 @@
 export default {
+  'csv.undoUnavailable':
+    'Šiame importe nėra treniruočių, kurių pradinius duomenis būtų galima patikrinti.',
   'csv.undoImport': 'Atšaukti paskutinį CSV importavimą',
   'csv.undoQuestion':
     'Pašalinti tik nepakeistas treniruotes iš šio CSV importo (iš viso {{count}}), įskaitant nepakeistas kopijas debesyje?',

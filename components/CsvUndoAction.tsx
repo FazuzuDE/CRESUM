@@ -9,8 +9,9 @@ import { createThemedStyles } from './AppThemeProvider';
 import { useLocalization } from './LocalizationProvider';
 
 export type CsvUndoControls = {
-  batch?: { id: string; count: number };
-  onUndo: (batchId: string) => Promise<number>;
+  batch?: { id: string; count: number; legacy?: boolean };
+  onPrepare: (batchId: string) => Promise<string[]>;
+  onUndo: (batchId: string, ids: readonly string[]) => Promise<number>;
 };
 
 export function CsvUndoAction({
@@ -22,13 +23,32 @@ export function CsvUndoAction({
 }) {
   const { t } = useLocalization();
   const s = useStyles();
-  const [confirm, setConfirm] = useState<CsvUndoControls['batch']>();
+  const [confirm, setConfirm] = useState<{ id: string; ids: string[] }>();
   const [working, setWorking] = useState(false);
+  const [unavailable, setUnavailable] = useState<string>();
   const [done, setDone] = useState<number>();
   const [error, setError] = useState<{ problem: unknown }>();
   const pending = useRef(false);
   const last = undo?.batch;
-  const enabled = !!last?.count && !disabled && !working;
+  const enabled = !!last?.count && !last.legacy && !disabled && !working;
+  const prepare = async () => {
+    if (!last || !undo || !enabled || pending.current) return;
+    pending.current = true;
+    setWorking(true);
+    setDone(undefined);
+    setError(undefined);
+    setUnavailable(undefined);
+    try {
+      const ids = await undo.onPrepare(last.id);
+      if (ids.length) setConfirm({ id: last.id, ids });
+      else setUnavailable(last.id);
+    } catch (problem) {
+      setError({ problem });
+    } finally {
+      setWorking(false);
+      pending.current = false;
+    }
+  };
   const run = async () => {
     if (
       !confirm ||
@@ -42,7 +62,7 @@ export function CsvUndoAction({
     setWorking(true);
     setError(undefined);
     try {
-      setDone(await undo.onUndo(confirm.id));
+      setDone(await undo.onUndo(confirm.id, confirm.ids));
     } catch (problem) {
       setError({ problem });
     } finally {
@@ -54,17 +74,18 @@ export function CsvUndoAction({
   if (!last?.count && !working && done === undefined && !error) return null;
   return (
     <View style={s.section}>
-      {last?.count ? (
+      {last?.count && !last.legacy ? (
         <AppButton
           title={t('csv.undoImport')}
-          onPress={() => {
-            setDone(undefined);
-            setError(undefined);
-            setConfirm(last);
-          }}
+          onPress={() => void prepare()}
           disabled={!enabled}
           secondary
         />
+      ) : null}
+      {last?.legacy || (last && unavailable === last.id) ? (
+        <Text style={s.copy} accessibilityLiveRegion="polite">
+          {t('csv.undoUnavailable')}
+        </Text>
       ) : null}
       {done !== undefined ? (
         <Text style={s.copy} accessibilityLiveRegion="polite">
@@ -82,7 +103,7 @@ export function CsvUndoAction({
         message={
           confirm
             ? t('csv.undoQuestion', {
-                count: confirm.count,
+                count: confirm.ids.length,
               })
             : ''
         }

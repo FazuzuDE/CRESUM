@@ -913,7 +913,7 @@ export class WorkoutStore {
       this.publish({ busy: false });
     }
   }
-  async undoCsvImport(batchId: string, allowed: () => boolean) {
+  private csvUndoSnapshot(batchId: string, allowed: () => boolean) {
     const { data } = this.snapshot;
     const check = () => {
       const { ready, busy, error, data: latest } = this.snapshot;
@@ -933,6 +933,12 @@ export class WorkoutStore {
         );
     };
     check();
+    return { data, check };
+  }
+
+  private async unchangedCsvWorkouts(
+    data: WorkoutState,
+  ): Promise<WorkoutSession[]> {
     const receipt = data.csvImportBatch!;
     const original = new Map(
       receipt.workoutIds.map((id, i) => [id, receipt.localHashes![i]]),
@@ -940,30 +946,63 @@ export class WorkoutStore {
     const candidates = data.history.filter(
       ({ id }) => original.has(id) && csvSourceWorkoutId(id),
     );
-    const removedIds = new Set<string>();
+    const unchanged: WorkoutSession[] = [];
+    for (let i = 0; i < candidates.length; i += 32) {
+      const matches = await Promise.all(
+        candidates
+          .slice(i, i + 32)
+          .map(async (workout) =>
+            (await csvUndoHash(readCompletedWorkout(workout))) ===
+            original.get(workout.id)
+              ? workout
+              : null,
+          ),
+      );
+      for (const workout of matches) if (workout) unchanged.push(workout);
+    }
+    return unchanged;
+  }
+
+  async prepareCsvImportUndo(batchId: string, allowed: () => boolean) {
+    const { data, check } = this.csvUndoSnapshot(batchId, allowed);
+    const unchanged = await this.unchangedCsvWorkouts(data);
+    check();
+    return unchanged.map(({ id }) => id);
+  }
+
+  async undoCsvImport(
+    batchId: string,
+    allowed: () => boolean,
+    confirmedIds?: readonly string[],
+  ) {
+    const { data, check } = this.csvUndoSnapshot(batchId, allowed);
+    const unchanged = await this.unchangedCsvWorkouts(data);
+    const removedIds = new Set(unchanged.map(({ id }) => id));
+    if (
+      confirmedIds &&
+      (confirmedIds.length !== removedIds.size ||
+        confirmedIds.some((id) => !removedIds.has(id)))
+    )
+      throw new AppError(
+        'backup_busy',
+        'The CSV import batch has changed or workout storage is busy.',
+      );
+    if (!unchanged.length) {
+      check();
+      return 0;
+    }
     const undone = new Map(
       (data.csvUndoneWorkouts ?? []).map((entry) => [entry.id, entry]),
     );
-    for (let i = 0; i < candidates.length; i += 32) {
+    for (let i = 0; i < unchanged.length; i += 32) {
       const entries = await Promise.all(
-        candidates.slice(i, i + 32).map(async (workout) => {
-          if (
-            (await csvUndoHash(readCompletedWorkout(workout))) !==
-            original.get(workout.id)
-          )
-            return null;
-          return {
-            id: workout.id,
-            hash: await csvUndoHash(encodeHistoryWorkout(workout)),
-            importVerified: true as const,
-          };
-        }),
+        unchanged.slice(i, i + 32).map(async (workout) => ({
+          id: workout.id,
+          hash: await csvUndoHash(encodeHistoryWorkout(workout)),
+          importVerified: true as const,
+        })),
       );
-      for (const entry of entries) {
-        if (!entry) continue;
-        removedIds.add(entry.id);
-        undone.set(entry.id, entry);
-      }
+      for (const entry of entries) undone.set(entry.id, entry);
     }
     check();
     const next = {

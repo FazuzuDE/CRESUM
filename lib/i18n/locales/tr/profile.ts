@@ -1,4 +1,6 @@
 export default {
+  'csv.undoUnavailable':
+    'Bu içe aktarmada özgün verileri doğrulanabilen antrenman yok.',
   'csv.undoImport': 'Son CSV içe aktarmasını geri al',
   'csv.undoQuestion':
     'Bu CSV içe aktarımındaki toplam {{count}} antrenmandan yalnızca değiştirilmeyenler, buluttaki değiştirilmemiş kopyalarıyla birlikte kaldırılsın mı?',
