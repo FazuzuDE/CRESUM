@@ -439,6 +439,7 @@ export function SharingHub({
                 onChangeText={setLink}
                 accessibilityLabel={t('sharing.paste')}
                 placeholder={t('sharing.paste')}
+                placeholderTextColor={colors.textSecondary}
                 autoCapitalize="none"
                 autoCorrect={false}
                 style={s.input}
