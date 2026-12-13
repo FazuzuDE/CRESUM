@@ -461,7 +461,7 @@ const useStyles = createThemedStyles((colors) => ({
   count: { flexGrow: 1, flexBasis: 120 },
   countValue: { ...typography.title1, color: colors.textPrimary },
   title: { ...typography.headline, color: colors.textPrimary },
-  link: { ...typography.headline, color: colors.libraryAccentText },
+  link: { ...typography.headline, color: colors.accentText },
   workout: {
     paddingVertical: spacing.sm,
     borderBottomWidth: 1,

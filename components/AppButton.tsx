@@ -209,7 +209,7 @@ const useStyles = createThemedStyles((colors) => ({
     alignItems: 'flex-start',
   },
   actionText: { ...typography.body, textAlign: 'left' },
-  linkText: { color: colors.primary },
+  linkText: { color: colors.accentText },
   dim: { opacity: 0.6 },
   wordmark: {
     ...typography.caption,

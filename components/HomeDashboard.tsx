@@ -1531,7 +1531,7 @@ const useStyles = createThemedStyles((colors) => ({
   },
   completedCircle: { backgroundColor: colors.primary },
   dayNumber: { ...typography.caption, color: colors.textSecondary },
-  todayNumber: { color: colors.primary },
+  todayNumber: { color: colors.accentText },
   metric: {
     ...typography.title1,
     color: colors.textPrimary,
@@ -1555,7 +1555,7 @@ const useStyles = createThemedStyles((colors) => ({
     borderRadius: radius.md,
     backgroundColor: colors.surfaceSubtle,
   },
-  templateActionText: { ...typography.caption, color: colors.primary },
+  templateActionText: { ...typography.caption, color: colors.accentText },
   pressed: { opacity: 0.6 },
   cardLabel: { ...typography.caption, color: colors.textSecondary },
   sub: { ...typography.footnote, color: colors.textSecondary },
