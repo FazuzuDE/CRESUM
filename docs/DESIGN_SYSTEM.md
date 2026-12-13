@@ -1406,6 +1406,8 @@ Glass is an accent, not the entire UI. Use blur mainly for the floating bottom d
 
 **PrimaryButton:** height 56, radius 16, primary blue, white headline text, 20 horizontal padding, >=44x44 touch target, subtle press feedback + light haptic.
 
+Use the readable accent for primary button fills, selected dock labels and header Back labels. Use the readable danger color for destructive button labels on the secondary surface.
+
 **SecondaryButton:** white/surfaceSubtle with dark text and matching geometry.
 
 **IconButton:** 40–44 visual size, >=44x44 touch target, circular or 12–14 radius.

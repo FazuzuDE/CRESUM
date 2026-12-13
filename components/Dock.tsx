@@ -85,7 +85,7 @@ export function Dock({
                   <Ionicons
                     name={icon}
                     size={23}
-                    color={selected ? colors.primary : colors.textPrimary}
+                    color={selected ? colors.accentText : colors.textPrimary}
                     accessible={false}
                   />
                   <Text style={[s.label, selected && s.selected]}>
@@ -141,5 +141,5 @@ const useStyles = createThemedStyles((colors) => ({
     color: colors.textPrimary,
     textAlign: 'center',
   },
-  selected: { color: colors.primary },
+  selected: { color: colors.accentText },
 }));

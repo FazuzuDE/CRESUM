@@ -1,4 +1,11 @@
-import { Platform, TextInput, View } from 'react-native';
+import {
+  Dimensions,
+  Platform,
+  StyleSheet,
+  Text,
+  TextInput,
+  View,
+} from 'react-native';
 import {
   GestureDetector,
   GestureStateManager,
@@ -14,6 +21,14 @@ import {
   ContentScrollView,
 } from '../../components/ContentScrollView';
 import { BrandHeader } from '../../components/BrandHeader';
+import {
+  AppThemeProvider,
+  THEME_PREFERENCE_KEY,
+} from '../../components/AppThemeProvider';
+import { HOME_DESIGN_KEY } from '../../components/useHomeDesign';
+import { Dock } from '../../components/Dock';
+import { Confirmation } from '../../components/Confirmation';
+import { SlidingSelection } from '../../components/SlidingSelection';
 import { ExerciseLibrary } from '../../components/ExerciseLibrary';
 import { ExerciseTechnique } from '../../components/ExerciseTechnique';
 import { MuscleExerciseDiscovery } from '../../components/MuscleExerciseDiscovery';
@@ -24,6 +39,8 @@ import {
   LocalizedModal,
 } from '../../components/LayoutDirection';
 import { isPressable } from './pressable';
+import { expectReadableText } from './text-contrast';
+import { appPalettes } from '../theme';
 
 const { act, create } = jest.requireActual('react-test-renderer');
 jest.unmock('../../components/ScreenModal');
@@ -88,6 +105,104 @@ function swipe(
   beginSwipe(gesture, pointerType);
   endSwipe(gesture, values);
 }
+
+it.each([
+  ['light', 'light', 'original'],
+  ['dark', 'dark', 'original'],
+  ['limeTempo', 'light', 'bca'],
+] as const)(
+  'keeps navigation and confirmation actions readable in %s',
+  async (palette, mode, design) => {
+    jest.spyOn(Dimensions, 'get').mockReturnValue({
+      width: 390,
+      height: 800,
+      scale: 1,
+      fontScale: 1,
+    });
+    const storage = {
+      getItem: async (key: string) =>
+        ({ [THEME_PREFERENCE_KEY]: mode, [HOME_DESIGN_KEY]: design })[key] ??
+        null,
+      setItem: async () => {},
+    };
+    const colors = appPalettes[palette];
+    const back = jest.fn();
+    const select = jest.fn();
+    const cancel = jest.fn();
+    const confirm = jest.fn();
+    let view: ReturnType<typeof create>;
+    const screen = (modal = false, busy = false, destructive = false) => (
+      <AppThemeProvider storage={storage}>
+        <AppScrollView branded back={{ onPress: back, testID: 'theme-back' }}>
+          <Confirmation
+            visible={modal}
+            opaque
+            title="Unsaved changes"
+            message="Continue without these changes?"
+            confirmLabel="Continue"
+            cancelLabel="Keep editing"
+            busyLabel="Saving changes"
+            busy={busy}
+            destructive={destructive}
+            onCancel={cancel}
+            onConfirm={confirm}
+          />
+        </AppScrollView>
+        <Dock active="home" onChange={select} transparency={0} />
+      </AppThemeProvider>
+    );
+    await act(async () => {
+      view = create(screen());
+    });
+    const labelColor = (label: string) =>
+      StyleSheet.flatten(
+        view.root
+          .findAllByType(Text)
+          .find((node: any) => node.props.children === label)!.props.style,
+      ).color;
+    const button = (label: string) =>
+      view.root
+        .findAllByType(AppButton)
+        .find((node: any) => node.props.title === label)!;
+    const buttonFill = (label: string) =>
+      StyleSheet.flatten(
+        button(label).find(isPressable).props.style({ pressed: false }),
+      ).backgroundColor;
+    try {
+      const indicator = view.root.findByType(SlidingSelection);
+      expect(indicator.props.color).toBe(colors.primaryTint);
+      expectReadableText(labelColor('Home'), indicator.props.color);
+      expectReadableText(labelColor('Back'), colors.surface);
+      const profile = view.root.find(
+        (node: any) =>
+          isPressable(node) && node.props.accessibilityLabel === 'Profile',
+      );
+      act(() => profile.props.onPress());
+      expect(select).toHaveBeenLastCalledWith('profile');
+      act(() => indicator.props.onPick(1));
+      expect(select).toHaveBeenLastCalledWith('workout');
+      const backButton = view.root.find(
+        (node: any) => isPressable(node) && node.props.testID === 'theme-back',
+      );
+      act(() => backButton.props.onPress());
+      swipe(gestures(view)[0]);
+      expect(back).toHaveBeenCalledTimes(2);
+
+      act(() => view.update(screen(true)));
+      expectReadableText(labelColor('Continue'), buttonFill('Continue'));
+      act(() => view.update(screen(true, false, true)));
+      expectReadableText(labelColor('Continue'), buttonFill('Continue'));
+      act(() => button('Keep editing').props.onPress());
+      expect(cancel).toHaveBeenCalledTimes(1);
+      expect(confirm).not.toHaveBeenCalled();
+      act(() => view.update(screen(true, true, true)));
+      expect(button('Saving changes').props.disabled).toBe(true);
+      expect(button('Keep editing').props.disabled).toBe(true);
+    } finally {
+      act(() => view.unmount());
+    }
+  },
+);
 
 it.each(['ios', 'android'] as const)(
   'commits only deliberate rightward swipes on %s and preserves the button',
