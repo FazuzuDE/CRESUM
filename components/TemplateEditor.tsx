@@ -344,7 +344,7 @@ export function TemplateEditor({
               }}
               editable={!disabled}
               placeholder={t('editor.name')}
-              placeholderTextColor={colors.textTertiary}
+              placeholderTextColor={colors.textSecondary}
               returnKeyType="next"
               onSubmitEditing={nextFromName}
               style={s.input}
@@ -497,7 +497,7 @@ export function TemplateEditor({
               editable={!disabled}
               keyboardType="decimal-pad"
               placeholder={t('editor.unset')}
-              placeholderTextColor={colors.textTertiary}
+              placeholderTextColor={colors.textSecondary}
               style={s.input}
             />
             {!isCardioExerciseId(configuration.exerciseId) ? (

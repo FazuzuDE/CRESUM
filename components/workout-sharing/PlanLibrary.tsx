@@ -1,4 +1,7 @@
-import { createThemedStyles } from '@/components/AppThemeProvider';
+import {
+  createThemedStyles,
+  useAppColors,
+} from '@/components/AppThemeProvider';
 import {
   LocalizedText as Text,
   LocalizedTextInput as TextInput,
@@ -26,6 +29,7 @@ export function PlanLibrary({
   client: SharingClient | null;
   onSelect: (id: string) => void;
 }) {
+  const colors = useAppColors();
   const s = useStyles();
   const { t, locale } = useLocalization();
   const [plans, setPlans] = useState<LibraryPlan[]>([]);
@@ -79,6 +83,7 @@ export function PlanLibrary({
       <TextInput
         accessibilityLabel={t('sharing.search')}
         placeholder={t('sharing.search')}
+        placeholderTextColor={colors.textSecondary}
         value={query}
         onChangeText={setQuery}
         style={s.input}
