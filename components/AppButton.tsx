@@ -148,7 +148,7 @@ const useStyles = createThemedStyles((colors) => ({
     paddingVertical: spacing.sm,
     alignItems: 'center',
     justifyContent: 'center',
-    backgroundColor: colors.primary,
+    backgroundColor: colors.accentText,
   },
   outlined: {
     backgroundColor: colors.background,
@@ -164,7 +164,7 @@ const useStyles = createThemedStyles((colors) => ({
     maxWidth: '100%',
   },
   secondaryText: { color: colors.textPrimary },
-  destructiveText: { color: colors.danger },
+  destructiveText: { color: colors.dangerText },
   row: {
     flexDirection: 'row',
     justifyContent: 'space-between',

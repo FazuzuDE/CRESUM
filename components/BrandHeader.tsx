@@ -83,7 +83,7 @@ export function BrandHeader({
             <DirectionalIcon
               name="chevron-back"
               size={20}
-              color={colors.primary}
+              color={colors.accentText}
               accessible={false}
             />
             {compact ? null : (
@@ -149,7 +149,11 @@ const useStyles = createThemedStyles((colors) => ({
     alignItems: 'center',
     zIndex: 1,
   },
-  backLabel: { ...typography.footnote, color: colors.primary, flexShrink: 1 },
+  backLabel: {
+    ...typography.footnote,
+    color: colors.accentText,
+    flexShrink: 1,
+  },
   dim: { opacity: 0.5 },
   taglineWithBack: { fontSize: 11, letterSpacing: 0.3 },
   tagline: {
