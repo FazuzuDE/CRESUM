@@ -309,7 +309,8 @@ it('offers the stored CSV undo from Profile and removes nothing until confirmati
       .findAllByType(Confirmation)
       .find((node: any) => node.props.visible);
   open();
-  expect(confirmation().props.message).toContain('(2)');
+  expect(confirmation().props.message).toContain('only unchanged workouts');
+  expect(confirmation().props.message).toContain('(2 workouts)');
   act(() => confirmation().props.onCancel());
   expect(onUndo).not.toHaveBeenCalled();
   open();
