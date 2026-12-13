@@ -162,6 +162,7 @@ const isSerbian = (locale: AppLocale) =>
 const defaultLocales = (Object.keys(localeRegistry) as AppLocale[]).filter(
   (locale) =>
     !isSerbian(locale) &&
+    locale !== 'sl' &&
     locale !== 'lt' &&
     locale !== 'hu' &&
     locale !== 'hr' &&
@@ -225,6 +226,8 @@ const croatianExact = buildSearchDocuments(['hr']);
 const bulgarianExact = buildSearchDocuments(['bg']);
 let serbianDocuments: Map<string, SearchDocument> | undefined;
 const serbianExact = buildSearchDocuments(['sr-Cyrl', 'sr-Latn']);
+const slovenianExact = buildSearchDocuments(['sl']);
+let slovenianDocuments: Map<string, SearchDocument> | undefined;
 const lithuanianExact = buildSearchDocuments(['lt']);
 let lithuanianDocuments: Map<string, SearchDocument> | undefined;
 let bulgarianDocuments: Map<string, SearchDocument> | undefined;
@@ -238,6 +241,12 @@ function searchDocumentsFor(locale: AppLocale) {
       ...defaultLocales,
       'sr-Cyrl',
       'sr-Latn',
+    ]));
+  }
+  if (locale === 'sl') {
+    return (slovenianDocuments ??= buildSearchDocuments([
+      ...defaultLocales,
+      'sl',
     ]));
   }
   if (locale === 'lt') {
@@ -339,6 +348,8 @@ export function exerciseSearchScore(
     if (exact?.muscle.values.includes(value)) best = Math.max(best, 300);
     if (isSerbian(locale) && serbianExact.get(id)?.names.values.includes(value))
       best = Math.max(best, 1000.5);
+    if (locale === 'sl' && slovenianExact.get(id)?.names.values.includes(value))
+      best = Math.max(best, 1000.5);
     if (
       locale === 'lt' &&
       lithuanianExact.get(id)?.names.values.includes(value)
@@ -380,6 +391,10 @@ export function exerciseSearchScore(
       return 1;
   }
   // Localized exact names work in other interfaces without displacing existing scores.
+  if (!best && id && locale !== 'sl') {
+    const exactNames = slovenianExact.get(id)?.names.values;
+    if (query.values.some((value) => exactNames?.includes(value))) return 1;
+  }
   if (!best && id && locale !== 'lt') {
     const exactNames = lithuanianExact.get(id)?.names.values;
     if (query.values.some((value) => exactNames?.includes(value))) return 1;

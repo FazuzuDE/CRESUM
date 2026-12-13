@@ -404,6 +404,20 @@ import srLatnProgress from './locales/sr-Latn/progress';
 import srLatnSharing from './locales/sr-Latn/sharing';
 import srLatnTechniqueContent from './locales/sr-Latn/technique-content';
 import srLatnWorkout from './locales/sr-Latn/workout';
+import slCatalog from './locales/sl/catalog';
+import slCommon from './locales/sl/common';
+import slEditor from './locales/sl/editor';
+import slEquipment from './locales/sl/equipment';
+import slHistory from './locales/sl/history';
+import slHome from './locales/sl/home';
+import slLibrary from './locales/sl/library';
+import slOnboarding from './locales/sl/onboarding';
+import slProfile from './locales/sl/profile';
+import slProgramTechnique from './locales/sl/program-technique';
+import slProgress from './locales/sl/progress';
+import slSharing from './locales/sl/sharing';
+import slTechniqueContent from './locales/sl/technique-content';
+import slWorkout from './locales/sl/workout';
 import ltCatalog from './locales/lt/catalog';
 import ltCommon from './locales/lt/common';
 import ltEditor from './locales/lt/editor';
@@ -1148,6 +1162,22 @@ const srLatn = {
   ...srLatnTechniqueContent,
   ...srLatnWorkout,
 };
+const sl = {
+  ...slCatalog,
+  ...slCommon,
+  ...slEditor,
+  ...slEquipment,
+  ...slHistory,
+  ...slHome,
+  ...slLibrary,
+  ...slOnboarding,
+  ...slProfile,
+  ...slProgramTechnique,
+  ...slProgress,
+  ...slSharing,
+  ...slTechniqueContent,
+  ...slWorkout,
+};
 const lt = {
   ...ltCatalog,
   ...ltCommon,
@@ -1240,6 +1270,7 @@ export const catalogs = {
   hr,
   'sr-Cyrl': srCyrl,
   'sr-Latn': srLatn,
+  sl,
   lt,
   bg,
   sk,
