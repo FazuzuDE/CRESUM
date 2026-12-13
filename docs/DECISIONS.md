@@ -1,5 +1,12 @@
 # CRESUM Decision Log
 
+## 2026-12-13 — P0 CSV history import
+
+Promote CSV history import to P0. Start with local preview of Hevy and Strong
+workouts, row errors and possible duplicates. Follow with exercise mapping,
+confirmed additive import and undo. Keep CSV export in P1.4.
+See [CSV history import](COMPETITIVE_ROADMAP.md#p0--csv-history-import).
+
 ## 2026-12-12 — Competitive follow-up
 
 Owner approved eight refinements: P0 all-theme regression coverage; P1

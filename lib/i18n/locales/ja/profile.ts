@@ -1,4 +1,17 @@
 export default {
+  'csv.preview': 'CSV プレビュー',
+  'csv.choose': 'Hevy または Strong の CSV を選ぶ',
+  'csv.readOnly': 'プレビューのみです。履歴は変更されません。',
+  'csv.unsupported':
+    'Hevy または Strong から書き出したワークアウトの CSV を選んでください。',
+  'csv.limit': 'CSV がファイルサイズまたは行数の上限を超えています。',
+  'csv.issues': '確認が必要な行',
+  'csv.possibleDuplicates': '重複の可能性がある項目',
+  'csv.possibleDuplicate': '重複の可能性あり',
+  'csv.invalidRow': '{{line}} 行目が無効です',
+  'csv.repeatedRow': '{{line}} 行目に重複したセットがあります',
+  'csv.unknownUnit': '単位不明',
+  'csv.reps': '{{reps}} 回',
   'profile.liveWorkout': 'ロック画面にワークアウトを表示',
   'feedback.title': 'フィードバック',
   'feedback.prompt': '問題の内容や改善案を入力してください',

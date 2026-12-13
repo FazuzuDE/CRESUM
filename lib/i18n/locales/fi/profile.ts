@@ -1,4 +1,17 @@
 export default {
+  'csv.preview': 'CSV-esikatselu',
+  'csv.choose': 'Valitse CSV-tiedosto Hevystä tai Strongista',
+  'csv.readOnly': 'Vain esikatselu. Historiasi ei muutu.',
+  'csv.unsupported':
+    'Valitse Hevystä tai Strongista viety treenien CSV-tiedosto.',
+  'csv.limit': 'CSV-tiedosto ylittää koko- tai rivimäärärajan.',
+  'csv.issues': 'Tarkistettavat rivit',
+  'csv.possibleDuplicates': 'Mahdolliset kaksoiskappaleet',
+  'csv.possibleDuplicate': 'Mahdollinen kaksoiskappale',
+  'csv.invalidRow': 'Virheellinen rivi {{line}}',
+  'csv.repeatedRow': 'Toistuva sarja rivillä {{line}}',
+  'csv.unknownUnit': 'tuntematon yksikkö',
+  'csv.reps': '{{reps}} toistoa',
   'profile.liveWorkout': 'Harjoitus lukitusnäytöllä',
   'feedback.title': 'Palaute',
   'feedback.prompt': 'Kuvaile ongelmaa tai ehdota parannusta',

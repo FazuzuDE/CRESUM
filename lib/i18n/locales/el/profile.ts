@@ -1,4 +1,17 @@
 export default {
+  'csv.preview': 'Προεπισκόπηση CSV',
+  'csv.choose': 'Επιλογή CSV από το Hevy ή το Strong',
+  'csv.readOnly': 'Μόνο προεπισκόπηση. Το ιστορικό σου παραμένει αμετάβλητο.',
+  'csv.unsupported':
+    'Επίλεξε ένα CSV προπονήσεων που εξήχθη από το Hevy ή το Strong.',
+  'csv.limit': 'Το CSV υπερβαίνει το όριο μεγέθους ή γραμμών.',
+  'csv.issues': 'Γραμμές για έλεγχο',
+  'csv.possibleDuplicates': 'Πιθανά διπλότυπα',
+  'csv.possibleDuplicate': 'Πιθανό διπλότυπο',
+  'csv.invalidRow': 'Μη έγκυρη γραμμή {{line}}',
+  'csv.repeatedRow': 'Επαναλαμβανόμενο σετ στη γραμμή {{line}}',
+  'csv.unknownUnit': 'άγνωστη μονάδα',
+  'csv.reps': 'Επαναλήψεις: {{reps}}',
   'profile.liveWorkout': 'Προπόνηση στην οθόνη κλειδώματος',
   'feedback.title': 'Σχόλια',
   'feedback.prompt': 'Περίγραψε ένα πρόβλημα ή πρότεινε μια βελτίωση',

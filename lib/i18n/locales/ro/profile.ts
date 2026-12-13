@@ -1,4 +1,17 @@
 export default {
+  'csv.preview': 'Previzualizare CSV',
+  'csv.choose': 'Alege un CSV din Hevy sau Strong',
+  'csv.readOnly': 'Doar previzualizare. Istoricul rămâne neschimbat.',
+  'csv.unsupported':
+    'Alege un CSV cu antrenamente exportat din Hevy sau Strong.',
+  'csv.limit': 'CSV-ul depășește limita de dimensiune sau de rânduri.',
+  'csv.issues': 'Rânduri de verificat',
+  'csv.possibleDuplicates': 'Posibile duplicate',
+  'csv.possibleDuplicate': 'Posibil duplicat',
+  'csv.invalidRow': 'Rândul {{line}} nu este valid',
+  'csv.repeatedRow': 'Serie repetată la rândul {{line}}',
+  'csv.unknownUnit': 'unitate necunoscută',
+  'csv.reps': '{{reps}} rep.',
   'profile.liveWorkout': 'Antrenament pe ecranul de blocare',
   'feedback.title': 'Feedback',
   'feedback.prompt': 'Descrie o problemă sau propune o îmbunătățire',

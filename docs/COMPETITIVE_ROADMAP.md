@@ -5,6 +5,37 @@
 Extend the existing workstreams below. This approval defines requirements,
 not implementation, release readiness or physical-device acceptance.
 
+### P0 — CSV history import
+
+Extend the [History importer](../lib/history-import.ts), which appends
+completed workouts by stable ID and protects active workouts. Start with a
+local, read-only preview of Hevy and Strong workout exports in Profile →
+Backup & restore → CSV preview. Show grouped workouts, parsed sets, rejected
+rows and possible duplicates. Match a session in existing history by normalized
+title and start minute, using the exported offset when present or comparing
+wall times otherwise. Flag repeated numbered sets in the CSV for review.
+Matches are provisional until exercise mapping and import confirmation.
+
+Accept Hevy's English-column kg and lb layouts and Strong's English-column
+legacy comma and current semicolon layouts. Read explicit weight units from
+headers or rows and surface unknown units. Retain the source wall time for
+files without an offset. Handle quoted notes, multiline records, localized
+decimal separators and bounded files. Strong rest timer records are not sets.
+Use UTF-8 files up to 20 MiB and 250,000 records. Keep legacy Strong weights
+and distances with undeclared units unresolved for review.
+
+Next, add exercise mapping, corrections, atomic append with explicit
+confirmation, duplicate protection and undo. Preserve active workouts and
+recompute history statistics, records and muscle-map totals from the resulting
+history. Add further adapters after validating actual export formats.
+
+Format references: [Hevy export instructions](https://help.hevyapp.com/hc/en-us/articles/43708290987415-Exporting-Your-Data-from-Hevy),
+[Hevy kg sample](https://github.com/matanabudy/workout-data-sync/blob/main/examples/hevy_export_sample.csv),
+[Hevy lb layout](https://thetaperapp.com/articles/how-to-export-hevy-data/),
+[Strong export instructions](https://help.strongapp.io/article/235-export-workout-data),
+[Strong legacy layout](https://github.com/edvanbeinum/StrongCsvParser) and
+[Strong 6 semicolon layout](https://github.com/DuarteSantos8/openGym/issues/394).
+
 ### P0 — All-theme regression coverage
 
 Extend P0.2 and interaction continuity. Lime Tempo already uses the shared
@@ -355,18 +386,14 @@ unfinished sets, distinguish zero-load/paired sets and estimated 1RM from
 measured strength; no false PR after import or ties. Test source consistency
 across History, Progress, Library and active workout.
 
-### P1.4 CSV portability
+### P1.4 CSV export
 
-The [backup implementation](../lib/local-backup.ts) uses versioned JSON. The
-[History importer](../lib/history-import.ts) appends completed workouts by
-stable ID and protects active workouts. Add CSV alongside JSON. Export completed sets
-with stable IDs, timestamps/timezone, units, type, notes and optional metrics.
-Design explicit adapters for Hevy/Strong first using verified sample formats;
-others follow evidence. Preview mappings and duplicates, allow correction,
-report skipped rows, confirm additive import atomically; never overwrite
-active workout. Handle quoting, locale decimals, malformed/oversized files,
-spreadsheet formula injection and repeated import. Test roundtrip of supported
-fields and preservation of existing history; CSV is not full-fidelity backup.
+The [backup implementation](../lib/local-backup.ts) uses versioned JSON. Add CSV
+export of completed sets with stable IDs, timestamps and time zones, units,
+set types, notes and optional metrics. Handle quoting and spreadsheet formula
+injection. Test round-trip of supported fields and preservation of existing
+history. Keep JSON as the full-fidelity backup. The
+[CSV import workstream](#p0--csv-history-import) is P0.
 
 ### P1.5 Plate and warm-up calculator
 

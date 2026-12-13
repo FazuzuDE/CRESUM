@@ -1,5 +1,14 @@
 # CRESUM — Development Roadmap
 
+## P0 — Workout history CSV import
+
+- Preview Hevy and Strong workout files, rejected rows and possible duplicates.
+- Add exercise matching, a confirmed append with undo, and verification of
+  updated history, records, analytics and muscle-map totals.
+
+See [CSV history import](COMPETITIVE_ROADMAP.md#p0--csv-history-import).
+CSV export remains in [P1.4](COMPETITIVE_ROADMAP.md#p14-csv-export).
+
 ## Competitive follow-up — approved 2026-12-12
 
 - P0: all-theme regression coverage, extending shared theme and Core tests.

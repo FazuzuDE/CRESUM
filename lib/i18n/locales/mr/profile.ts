@@ -1,4 +1,17 @@
 export default {
+  'csv.preview': 'CSV पूर्वावलोकन',
+  'csv.choose': 'Hevy किंवा Strong ची CSV फाइल निवडा',
+  'csv.readOnly': 'फक्त पूर्वावलोकन. तुमचा इतिहास बदलणार नाही.',
+  'csv.unsupported':
+    'Hevy किंवा Strong मधून निर्यात केलेली वर्कआउटची CSV फाइल निवडा.',
+  'csv.limit': 'CSV फाइलचा आकार किंवा ओळींची संख्या मर्यादेपेक्षा जास्त आहे.',
+  'csv.issues': 'तपासायच्या ओळी',
+  'csv.possibleDuplicates': 'संभाव्य दुबार नोंदी',
+  'csv.possibleDuplicate': 'संभाव्य दुबार नोंद',
+  'csv.invalidRow': 'अवैध ओळ {{line}}',
+  'csv.repeatedRow': 'ओळ {{line}} मध्ये दुबार सेट',
+  'csv.unknownUnit': 'एकक अज्ञात',
+  'csv.reps': 'पुनरावृत्ती: {{reps}}',
   'profile.liveWorkout': 'लॉक स्क्रीनवर वर्कआउट',
   'feedback.title': 'अभिप्राय',
   'feedback.prompt': 'समस्या सांगा किंवा सुधारणा सुचवा',

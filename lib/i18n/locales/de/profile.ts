@@ -1,4 +1,16 @@
 export default {
+  'csv.preview': 'CSV-Vorschau',
+  'csv.choose': 'CSV aus Hevy oder Strong auswählen',
+  'csv.readOnly': 'Nur Vorschau. Dein Verlauf bleibt unverändert.',
+  'csv.unsupported': 'Wähle eine Trainings-CSV aus Hevy oder Strong.',
+  'csv.limit': 'Die CSV überschreitet die maximale Dateigröße oder Zeilenzahl.',
+  'csv.issues': 'Zu prüfende Zeilen',
+  'csv.possibleDuplicates': 'Mögliche Duplikate',
+  'csv.possibleDuplicate': 'Mögliches Duplikat',
+  'csv.invalidRow': 'Ungültige Zeile {{line}}',
+  'csv.repeatedRow': 'Wiederholter Satz in Zeile {{line}}',
+  'csv.unknownUnit': 'Einheit unbekannt',
+  'csv.reps': '{{reps}} Wdh.',
   'profile.liveWorkout': 'Training auf dem Sperrbildschirm',
   'feedback.title': 'Feedback',
   'feedback.prompt':

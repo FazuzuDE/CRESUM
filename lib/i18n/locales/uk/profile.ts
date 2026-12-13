@@ -1,4 +1,17 @@
 export default {
+  'csv.preview': 'Попередній перегляд CSV',
+  'csv.choose': 'Вибрати CSV із Hevy або Strong',
+  'csv.readOnly': 'Лише попередній перегляд. Історія не зміниться.',
+  'csv.unsupported':
+    'Виберіть CSV тренувань, експортований із Hevy або Strong.',
+  'csv.limit': 'CSV перевищує обмеження розміру або кількості рядків.',
+  'csv.issues': 'Рядки для перевірки',
+  'csv.possibleDuplicates': 'Можливі дублікати',
+  'csv.possibleDuplicate': 'Можливий дублікат',
+  'csv.invalidRow': 'Некоректний рядок {{line}}',
+  'csv.repeatedRow': 'Повторений підхід у рядку {{line}}',
+  'csv.unknownUnit': 'одиниця невідома',
+  'csv.reps': 'Повторення: {{reps}}',
   'profile.liveWorkout': 'Тренування на екрані блокування',
   'feedback.title': 'Зворотний зв’язок',
   'feedback.prompt': 'Опишіть проблему або запропонуйте покращення',

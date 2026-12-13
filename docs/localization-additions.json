@@ -7794,5 +7794,653 @@
     "context": "TemplateExpression/ReturnStatement/Block/FunctionDeclaration",
     "kind": "internal",
     "reason": "SVG serialization syntax."
+  },
+  {
+    "file": "components/WorkoutCsvPreviewPage.tsx",
+    "line": 61,
+    "text": "read",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ExpressionStatement/Block",
+    "kind": "internal",
+    "reason": "Preview route, date formatting or error identifier."
+  },
+  {
+    "file": "components/WorkoutCsvPreviewPage.tsx",
+    "line": 88,
+    "text": "UTC",
+    "context": "StringLiteral/PropertyAssignment:timeZone/ObjectLiteralExpression/CallExpression/ArrayLiteralExpression",
+    "kind": "internal",
+    "reason": "Preview route, date formatting or error identifier."
+  },
+  {
+    "file": "components/WorkoutCsvPreviewPage.tsx",
+    "line": 110,
+    "text": "issues",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/JsxExpression/JsxAttribute:key",
+    "kind": "internal",
+    "reason": "Preview route, date formatting or error identifier."
+  },
+  {
+    "file": "components/WorkoutCsvPreviewPage.tsx",
+    "line": 110,
+    "text": "workouts",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/JsxExpression/JsxAttribute:key",
+    "kind": "internal",
+    "reason": "Preview route, date formatting or error identifier."
+  },
+  {
+    "file": "components/WorkoutCsvPreviewPage.tsx",
+    "line": 128,
+    "text": "csv-workout",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:scope/ObjectLiteralExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Preview route, date formatting or error identifier."
+  },
+  {
+    "file": "components/WorkoutCsvPreviewPage.tsx",
+    "line": 130,
+    "text": "csv-issues",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/PropertyAssignment:scope/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Preview route, date formatting or error identifier."
+  },
+  {
+    "file": "components/WorkoutCsvPreviewPage.tsx",
+    "line": 131,
+    "text": "csv-preview",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/PropertyAssignment:scope/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Preview route, date formatting or error identifier."
+  },
+  {
+    "file": "components/WorkoutCsvPreviewPage.tsx",
+    "line": 233,
+    "text": "csv.repeatedRow",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Message identifier resolved against the localized CSV preview catalog."
+  },
+  {
+    "file": "components/WorkoutCsvPreviewPage.tsx",
+    "line": 234,
+    "text": "csv.invalidRow",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Message identifier resolved against the localized CSV preview catalog."
+  },
+  {
+    "file": "components/WorkoutCsvPreviewPage.tsx",
+    "line": 268,
+    "text": "RPE",
+    "context": "StringLiteral/BinaryExpression/ConditionalExpression/ArrayLiteralExpression/PropertyAccessExpression",
+    "kind": "canonical",
+    "reason": "Standard exercise effort metric acronym."
+  },
+  {
+    "file": "lib/workout-csv-file.ts",
+    "line": 11,
+    "text": "text/csv",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:type/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Document picker MIME type, platform identifier or cached-file protocol."
+  },
+  {
+    "file": "lib/workout-csv-file.ts",
+    "line": 12,
+    "text": "text/plain",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:type/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Document picker MIME type, platform identifier or cached-file protocol."
+  },
+  {
+    "file": "lib/workout-csv-file.ts",
+    "line": 13,
+    "text": "application/vnd.ms-excel",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:type/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Document picker MIME type, platform identifier or cached-file protocol."
+  },
+  {
+    "file": "lib/workout-csv-file.ts",
+    "line": 14,
+    "text": "application/octet-stream",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:type/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Document picker MIME type, platform identifier or cached-file protocol."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 18,
+    "text": "Hevy",
+    "context": "StringLiteral/LiteralType/UnionType/TypeAliasDeclaration",
+    "kind": "brand",
+    "reason": "Third-party source app name."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 18,
+    "text": "Strong",
+    "context": "StringLiteral/LiteralType/UnionType/TypeAliasDeclaration",
+    "kind": "brand",
+    "reason": "Third-party source app name."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 110,
+    "text": "jan",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 111,
+    "text": "feb",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 112,
+    "text": "mar",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 113,
+    "text": "apr",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 114,
+    "text": "may",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 115,
+    "text": "jun",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 116,
+    "text": "jul",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 117,
+    "text": "aug",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 118,
+    "text": "sep",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 119,
+    "text": "oct",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 120,
+    "text": "nov",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 121,
+    "text": "dec",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 124,
+    "text": "NFKC",
+    "context": "StringLiteral/CallExpression/PropertyAccessExpression/CallExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 162,
+    "text": "PM",
+    "context": "StringLiteral/BinaryExpression/ConditionalExpression/ParenthesizedExpression/BinaryExpression",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 168,
+    "text": "Z",
+    "context": "StringLiteral/BinaryExpression/IfStatement/Block/FunctionDeclaration",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 210,
+    "text": "title",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 210,
+    "text": "start_time",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 210,
+    "text": "exercise_title",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 210,
+    "text": "set_index",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 211,
+    "text": "workout name",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 211,
+    "text": "date",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 211,
+    "text": "exercise name",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 211,
+    "text": "set order",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 236,
+    "text": "Hevy",
+    "context": "StringLiteral/ConditionalExpression/ParenthesizedExpression/AsExpression/PropertyAssignment:source",
+    "kind": "brand",
+    "reason": "Third-party source app name."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 236,
+    "text": "Strong",
+    "context": "StringLiteral/ConditionalExpression/ParenthesizedExpression/AsExpression/PropertyAssignment:source",
+    "kind": "brand",
+    "reason": "Third-party source app name."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 244,
+    "text": "Hevy",
+    "context": "StringLiteral/BinaryExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "brand",
+    "reason": "Third-party source app name."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 250,
+    "text": "weight_kg",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 250,
+    "text": "weight_lbs",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 251,
+    "text": "weight (kg)",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 251,
+    "text": "weight (lbs)",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 251,
+    "text": "weight (lb)",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 251,
+    "text": "weight",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 254,
+    "text": "kg",
+    "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 256,
+    "text": "lb",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 260,
+    "text": "distance_km",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 260,
+    "text": "distance_miles",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 262,
+    "text": "distance (meters)",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 263,
+    "text": "distance (metres)",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 264,
+    "text": "distance (m)",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 265,
+    "text": "distance (km)",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 266,
+    "text": "distance (kilometers)",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 267,
+    "text": "distance (mi)",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 268,
+    "text": "distance (miles)",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 269,
+    "text": "distance",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 274,
+    "text": "km",
+    "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 276,
+    "text": "mi",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 278,
+    "text": "m",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/ConditionalExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 280,
+    "text": "duration_seconds",
+    "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 280,
+    "text": "seconds",
+    "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 281,
+    "text": "duration (sec)",
+    "context": "StringLiteral/CallExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 281,
+    "text": "duration (sec)",
+    "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 281,
+    "text": "duration",
+    "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 291,
+    "text": "rest timer",
+    "context": "StringLiteral/BinaryExpression/BinaryExpression/IfStatement/Block",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 317,
+    "text": "duration (sec)",
+    "context": "StringLiteral/BinaryExpression/ConditionalExpression/ConditionalExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 330,
+    "text": "reps",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/AsExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 333,
+    "text": "rpe",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/AsExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 334,
+    "text": "end_time",
+    "context": "StringLiteral/ConditionalExpression/ArrayLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 351,
+    "text": "weight unit",
+    "context": "StringLiteral/CallExpression/CallExpression/BinaryExpression/ParenthesizedExpression",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 357,
+    "text": "exercise_notes",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/BinaryExpression/PropertyAssignment:notes",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 357,
+    "text": "notes",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/BinaryExpression/PropertyAssignment:notes",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 365,
+    "text": "workout #",
+    "context": "StringLiteral/CallExpression/ArrayLiteralExpression/CallExpression/PropertyAssignment:key",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 371,
+    "text": "description",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/BinaryExpression/PropertyAssignment:notes",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 371,
+    "text": "workout notes",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/BinaryExpression/PropertyAssignment:notes",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 461,
+    "text": "wall:",
+    "context": "StringLiteral/ConditionalExpression/ParenthesizedExpression/BinaryExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 461,
+    "text": "offset:",
+    "context": "StringLiteral/ConditionalExpression/ParenthesizedExpression/BinaryExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "CSV source column, date token, metric unit symbol or comparison key."
   }
 ]
