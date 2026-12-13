@@ -38,8 +38,19 @@ Recheck deterministic source IDs, title and start minute against live history
 before a single verified append. Skip repeated numbered rows and matching
 sessions. Preserve existing workouts, templates and active sessions. History,
 Progress, records and muscle-map totals read the imported data through their
-existing completed-history paths. Batch undo, native acceptance and other
-source adapters remain follow-up work.
+existing completed-history paths.
+
+Offer undo for the last successful batch from the CSV preview and import
+review. Store only the IDs actually added, and remove those IDs from history
+in one verified write after confirmation. Duplicate-only and failed attempts
+leave the previous batch available. Preserve manual sessions,
+earlier imports and active workout state. Use the existing owner and revision
+checks to remove unchanged copies from cloud backup and keep any newer remote
+edit. Retry unacknowledged cloud changes on sync. An explicitly reimported
+workout uses a new ID when the original was undone, while duplicate detection
+still uses its source identity. Keep both batch metadata and deletion intent
+out of portable backup files. Native acceptance and other source adapters
+remain follow-up work.
 
 Format references: [Hevy export instructions](https://help.hevyapp.com/hc/en-us/articles/43708290987415-Exporting-Your-Data-from-Hevy),
 [Hevy kg sample](https://github.com/matanabudy/workout-data-sync/blob/main/examples/hevy_export_sample.csv),

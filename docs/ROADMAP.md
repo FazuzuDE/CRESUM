@@ -5,8 +5,9 @@
 - Preview Hevy and Strong workout files, rejected rows and possible duplicates.
 - Match exercises, review skipped rows and duplicates, and confirm the
   append-only import. Verify History, Progress, records and muscle-map totals.
-- Add undo for an imported batch and complete file-picker and import
-  acceptance on physical iOS and Android devices.
+- Confirm and undo the last imported batch, including removal of unchanged
+  cloud copies. Complete file-picker, import and undo acceptance on physical
+  iOS and Android devices.
 
 See [CSV history import](COMPETITIVE_ROADMAP.md#p0--csv-history-import).
 CSV export remains in [P1.4](COMPETITIVE_ROADMAP.md#p14-csv-export).

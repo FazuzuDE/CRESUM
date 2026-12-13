@@ -14,6 +14,7 @@ import { AppScrollView } from './AppScrollView';
 import { GlassCard } from './GlassCard';
 import { AppButton } from './AppButton';
 import { WorkoutCsvPreviewPage } from './WorkoutCsvPreviewPage';
+import type { CsvUndoControls } from './CsvUndoAction';
 import type { CsvHistoryEntry } from '@/lib/workout-csv-import';
 import { BackupControls, type BackupControlsProps } from './BackupControls';
 import { pickBackupFile } from '@/lib/backup-files';
@@ -38,6 +39,7 @@ export type BackupPageOptions = {
   onCsvImport: (
     entries: readonly CsvHistoryEntry[],
   ) => Promise<{ added: number; duplicates: number }>;
+  csvUndo: CsvUndoControls;
   onUseSaved: () => void;
 };
 export function BackupPage({
@@ -94,6 +96,7 @@ export function BackupPage({
       <WorkoutCsvPreviewPage
         history={history}
         onImport={backup.onCsvImport}
+        undo={backup.csvUndo}
         disabled={backup.disabled}
         onClose={() => setCsvOpen(false)}
       />

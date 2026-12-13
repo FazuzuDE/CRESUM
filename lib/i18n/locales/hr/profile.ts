@@ -1,4 +1,8 @@
 export default {
+  'csv.undoImport': 'Poništi posljednji uvoz CSV-a',
+  'csv.undoQuestion':
+    'Ukloniti treninge dodane ovim uvozom ({{count}}) i njihove neizmijenjene kopije iz sigurnosne kopije u oblaku?',
+  'csv.undoDone': 'Uvoz CSV-a poništen je. Uklonjeni treninzi: {{count}}.',
   'csv.match': 'Uskladi vježbe',
   'csv.matchNeeded': 'Poveži ili preskoči svaku vježbu prije uvoza.',
   'csv.skippedRows': 'Preskočeni redci',

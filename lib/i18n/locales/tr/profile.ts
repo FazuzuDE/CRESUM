@@ -1,4 +1,9 @@
 export default {
+  'csv.undoImport': 'Son CSV içe aktarmasını geri al',
+  'csv.undoQuestion':
+    'Bu içe aktarmayla eklenen antrenmanlar ({{count}}) ve bulut yedeğindeki değiştirilmemiş kopyaları kaldırılsın mı?',
+  'csv.undoDone':
+    'CSV içe aktarması geri alındı. Kaldırılan antrenman: {{count}}.',
   'csv.match': 'Egzersizleri eşleştir',
   'csv.matchNeeded': 'İçe aktarmadan önce her egzersizi eşleştir veya atla.',
   'csv.skippedRows': 'Atlanan satırlar',

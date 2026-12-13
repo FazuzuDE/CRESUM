@@ -1,4 +1,8 @@
 export default {
+  'csv.undoImport': 'Annulla l’ultima importazione CSV',
+  'csv.undoQuestion':
+    'Rimuovere gli allenamenti aggiunti da questa importazione ({{count}}) e le relative copie inalterate nel backup cloud?',
+  'csv.undoDone': 'Importazione CSV annullata. Allenamenti rimossi: {{count}}.',
   'csv.match': 'Abbina gli esercizi',
   'csv.matchNeeded': 'Abbina o salta ogni esercizio prima di importare.',
   'csv.skippedRows': 'Righe saltate',

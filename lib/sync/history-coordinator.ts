@@ -246,6 +246,8 @@ export class HistoryCoordinator {
       this.publish('pending');
       return;
     }
+    await this.pushCsvUndos(c);
+    if (!this.current(c)) return;
     await this.pushLocal(c, manual);
     if (!this.current(c)) return;
     const end = await this.ledger.read(),
@@ -346,7 +348,11 @@ export class HistoryCoordinator {
     const doc = await this.ledger.read();
     if (!this.current(c)) return;
     const a = historyAccount(doc, c.userId);
-    const expected = this.options.store.getSnapshot().data.history;
+    const data = this.options.store.getSnapshot().data;
+    const expected = data.history;
+    const undoneCsv = new Map(
+      (data.csvUndoneWorkouts ?? []).map(({ id, hash }) => [id, hash]),
+    );
     let history = [...expected];
     const facts: HistoryFact[] = [];
     const claims: string[] = [];
@@ -370,14 +376,24 @@ export class HistoryCoordinator {
               (change.workout === null) !== prior.deleted)))
       )
         throw new HistoryProtocolError('invalid');
-      const decision = decideHistoryChange({
-        owner,
-        userId: c.userId,
-        localHash,
-        remoteHash,
-        prior,
-        pending: a.requests.find((r) => r.id === change.workoutId),
-      });
+      const undoneHash = undoneCsv.get(change.workoutId);
+      const remainsUndone =
+        undoneHash !== undefined &&
+        owner === c.userId &&
+        !local &&
+        remoteHash !== null &&
+        (remoteHash === undoneHash ||
+          (prior?.hash === remoteHash && !prior.conflict));
+      const decision = remainsUndone
+        ? 'same'
+        : decideHistoryChange({
+            owner,
+            userId: c.userId,
+            localHash,
+            remoteHash,
+            prior,
+            pending: a.requests.find((r) => r.id === change.workoutId),
+          });
       if (decision !== 'conflict' && !owner) claims.push(change.workoutId);
       if (decision === 'add') history.push(change.workout!);
       else if (decision === 'replace')
@@ -443,6 +459,92 @@ export class HistoryCoordinator {
         fact = [...facts].reverse().find((f) => f.id === id);
       if (intent && fact && this.current(c))
         await this.queue.acknowledge(c.userId, id, intent.token, fact.revision);
+    }
+  }
+  private async pushCsvUndos(c: Context): Promise<void> {
+    const data = this.options.store.getSnapshot().data;
+    const { csvUndoneWorkouts } = data;
+    if (!csvUndoneWorkouts?.length) return;
+    const doc = await this.ledger.read();
+    if (!this.current(c)) return;
+    const account = historyAccount(doc, c.userId);
+    const claims = new Set(
+      doc.claims
+        .filter(({ userId }) => userId === c.userId)
+        .map(({ id }) => id),
+    );
+    const facts = new Map(account.facts.map((fact) => [fact.id, fact]));
+    const pending = await this.queue.snapshot(c.userId);
+    const intents = new Map(
+      pending.intents.map((intent) => [intent.entityId, intent.token]),
+    );
+    const requests = new Set(account.requests.map(({ id }) => id));
+    const candidates = csvUndoneWorkouts.filter(
+      ({ id }) =>
+        claims.has(id) &&
+        (intents.has(id) ||
+          requests.has(id) ||
+          (facts.has(id) && !facts.get(id)?.deleted)),
+    );
+    if (!candidates.length || !this.current(c)) return;
+    const deviceId = await this.queue.getDeviceId();
+    const localIds = new Set(data.history.map(({ id }) => id));
+    for (const { id } of candidates) {
+      if (!this.current(c)) return;
+      if (this.options.store.getSnapshot().data !== data) {
+        this.rerun = true;
+        return;
+      }
+      if (localIds.has(id)) continue;
+      const fact = facts.get(id);
+      if (fact?.conflict) continue;
+      let revision: number | undefined;
+      if (fact && !fact.deleted) {
+        try {
+          const result = await c.api.publish({
+            workoutId: id,
+            mutationId: JSON.stringify([
+              'csv-undo',
+              deviceId,
+              id,
+              fact.revision,
+            ]),
+            deviceId,
+            expectedRevision: fact.revision,
+            workout: null,
+          });
+          revision = result.revision;
+        } catch (problem) {
+          // Pull the newer cloud version before deciding if it still matches.
+          if (
+            problem instanceof HistoryProtocolError &&
+            problem.kind === 'conflict'
+          )
+            throw new HistoryProtocolError('retryable');
+          throw problem;
+        }
+        if (!this.current(c)) return;
+      }
+      const token = intents.get(id);
+      if (token) await this.queue.discardIntent(c.userId, token);
+      if (!this.current(c)) return;
+      await this.ledger.change(
+        (latest) => {
+          const record = historyAccount(latest, c.userId);
+          if (revision !== undefined) {
+            record.facts = record.facts.filter((item) => item.id !== id);
+            record.facts.push({
+              id,
+              revision,
+              hash: null,
+              deleted: true,
+              conflict: false,
+            });
+          }
+          record.requests = record.requests.filter((item) => item.id !== id);
+        },
+        () => this.current(c),
+      );
     }
   }
   private async pushLocal(c: Context, manual: boolean): Promise<void> {
@@ -545,6 +647,14 @@ export class HistoryCoordinator {
         if (!this.current(c)) return;
       }
       try {
+        const latestHistory = this.options.store.getSnapshot().data.history;
+        if (
+          latestHistory !== history &&
+          !latestHistory.some((entry) => entry.id === workout.id)
+        ) {
+          this.rerun = true;
+          return;
+        }
         const result = await c.api.publish({
           workoutId: workout.id,
           mutationId: JSON.stringify([

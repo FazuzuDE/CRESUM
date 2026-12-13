@@ -1,4 +1,9 @@
 export default {
+  'csv.undoImport': '直近の CSV インポートを取り消す',
+  'csv.undoQuestion':
+    'このインポートで追加されたワークアウト（{{count}} 件）と、クラウドバックアップ内の変更されていないコピーを削除しますか？',
+  'csv.undoDone':
+    'CSV インポートを取り消しました。削除したワークアウト: {{count}} 件。',
   'csv.match': '種目を照合する',
   'csv.matchNeeded':
     'インポートの前に各種目を照合するか、スキップしてください。',

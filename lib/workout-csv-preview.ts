@@ -1,4 +1,5 @@
 import type { WorkoutSession } from './workout-model';
+import { csvSourceWorkoutId } from './workout-snapshot-id';
 
 export const MAX_WORKOUT_CSV_BYTES = 20 * 1024 * 1024;
 const MAX_RECORDS = 250_000;
@@ -130,6 +131,7 @@ export function csvHistoryIndex(history: readonly WorkoutSession[]) {
   const wallTimes = new Set<string>();
   const instants = new Set<string>();
   const ids = new Set<string>();
+  const csvIds = new Set<string>();
   const add = (session: WorkoutSession) => {
     const offset =
       session.startTimeContext?.utcOffsetMinutes ??
@@ -140,12 +142,15 @@ export function csvHistoryIndex(history: readonly WorkoutSession[]) {
       );
     instants.add(minuteKey(session.name, session.startedAt));
     ids.add(session.id);
+    const csvId = csvSourceWorkoutId(session.id);
+    if (csvId) csvIds.add(csvId);
   };
   history.forEach(add);
   return {
     add,
     has: (title: string, start: CsvWorkoutStart, id?: string) =>
-      (id !== undefined && ids.has(id)) ||
+      (id !== undefined &&
+        (ids.has(id) || csvIds.has(csvSourceWorkoutId(id) ?? id))) ||
       (start.offsetMinutes === undefined
         ? wallTimes.has(minuteKey(title, start.wallTime))
         : instants.has(

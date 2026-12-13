@@ -169,6 +169,22 @@ export class SyncRepository {
       return false;
     });
   }
+  discardIntent(userId: string, token: IntentToken): Promise<boolean> {
+    return this.run(userId, async () => {
+      const doc = await this.read();
+      const user = doc?.users.find((entry) => entry.userId === userId);
+      if (!user || !this.matches(user, token.entityId, token)) return false;
+      const remaining = user.intents.filter(
+        (intent) =>
+          intent.entityId !== token.entityId ||
+          intent.sequence !== token.sequence,
+      );
+      if (remaining.length === user.intents.length) return false;
+      user.intents = remaining;
+      await this.save(doc!);
+      return true;
+    });
+  }
   private updateIntent(
     userId: string,
     entityId: string,

@@ -7,6 +7,16 @@ import { HistoryProtocolError, type HistoryPage } from '../sync/history-rpc';
 import { WorkoutRepository, STATE_KEY } from '../workout-repository';
 import { WorkoutStore } from '../workout-store';
 import type { WorkoutSession } from '../workout-model';
+jest.mock('expo-crypto', () => ({
+  ...jest.requireActual('expo-crypto'),
+  digestStringAsync: async (_algorithm: string, value: string) =>
+    jest
+      .requireActual('node:crypto')
+      .createHash('sha256')
+      .update(value)
+      .digest('hex'),
+  randomUUID: () => jest.requireActual('node:crypto').randomUUID(),
+}));
 const w = (id: string, name = id): WorkoutSession => ({
   id,
   name,
@@ -136,6 +146,67 @@ async function setup(history: WorkoutSession[] = [w('local')]) {
     server: new Server(),
   };
 }
+it('syncs a confirmed CSV undo once even when the cloud deletion response is lost', async () => {
+  const x = await setup();
+  const id = 'csv1-' + 'a'.repeat(64);
+  const workout = {
+    ...w(id, 'Imported workout'),
+    startedAt: 60_000,
+    finishedAt: 60_020,
+  };
+  await x.store.appendCsvHistory([
+    { start: { wallTime: 60_000, offsetMinutes: 0 }, workout },
+  ]);
+  await x.engine.setAccount('A', x.server.api('A'));
+  await x.engine.enable();
+  x.server.seed('B', workout);
+  expect(x.server.rows.get('A')?.get(id)?.revision).toBe(1);
+
+  const batch = x.store.getSnapshot().data.csvImportBatch!;
+  await expect(x.store.undoCsvImport(batch.id, () => true)).resolves.toBe(1);
+  x.server.failAfterCommit = true;
+  await x.engine.request();
+  expect(x.server.rows.get('A')?.get(id)).toEqual({
+    workout: null,
+    revision: 2,
+  });
+  const reopened = x.create();
+  await reopened.setAccount('A', x.server.api('A'));
+  await reopened.request(true);
+  expect(x.server.rows.get('A')?.get(id)?.revision).toBe(2);
+  expect(x.server.rows.get('B')?.get(id)?.workout).toEqual(workout);
+  expect(x.store.getSnapshot().data.history.map(({ id: key }) => key)).toEqual([
+    'local',
+  ]);
+  expect(reopened.getSnapshot().status).toBe('synced');
+});
+
+it('keeps a workout that was edited on another device before the CSV undo synced', async () => {
+  const x = await setup();
+  const id = 'csv1-' + 'b'.repeat(64);
+  const workout = {
+    ...w(id, 'Imported workout'),
+    startedAt: 120_000,
+    finishedAt: 120_020,
+  };
+  await x.store.appendCsvHistory([
+    { start: { wallTime: 120_000, offsetMinutes: 0 }, workout },
+  ]);
+  await x.engine.setAccount('A', x.server.api('A'));
+  await x.engine.enable();
+  const edited = { ...workout, name: 'Edited on the other phone' };
+  x.server.seed('A', edited);
+  await x.store.undoCsvImport(
+    x.store.getSnapshot().data.csvImportBatch!.id,
+    () => true,
+  );
+  await x.engine.request();
+  expect(x.server.rows.get('A')?.get(id)).toEqual({
+    workout: edited,
+    revision: 2,
+  });
+  expect(x.store.getSnapshot().data.history).toContainEqual(edited);
+});
 it('retains unsupported grouped history locally while syncing the other workouts', async () => {
   const grouped: WorkoutSession = {
     ...w('grouped'),

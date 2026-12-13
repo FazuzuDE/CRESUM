@@ -5,14 +5,20 @@ import {
 } from '../workout-csv-import';
 import { previewWorkoutCsv } from '../workout-csv-preview';
 import { WorkoutStore } from '../workout-store';
-import { emptyWorkoutState, WorkoutRepository } from '../workout-repository';
+import {
+  emptyWorkoutState,
+  STATE_KEY,
+  WorkoutRepository,
+} from '../workout-repository';
 import { startWorkout } from '../workout-engine';
 import { defaultTemplates, exerciseLibrary } from '../workout-catalog';
 import { encodeHistoryWorkout } from '../sync/history-mapper';
 import { volume } from '../workout-metrics';
+import { createLocalBackup, parseLocalBackup } from '../local-backup';
 
 jest.mock('expo-crypto', () => ({
   ...jest.requireActual('expo-crypto'),
+  randomUUID: () => jest.requireActual('node:crypto').randomUUID(),
   digestStringAsync: async (_algorithm: string, value: string) =>
     jest
       .requireActual('node:crypto')
@@ -184,6 +190,103 @@ it('keeps the source identity when the exercise match and the saved workout titl
     duplicates: 1,
   });
   expect(storage.setItem).not.toHaveBeenCalled();
+});
+
+it('undoes only the last successful batch after restart and permits a later reimport', async () => {
+  const choices = new Map([
+    ['custom pull', 'seated-cable-row'],
+    ['ignore this', null],
+  ]);
+  const preview = previewWorkoutCsv(strong, []);
+  const first = await finalizeCsvHistory(
+    csvImportReview(preview, [], choices, 'kg').entries,
+  );
+  const later = previewWorkoutCsv(
+    strong.replaceAll('2026-07-15', '2026-07-16'),
+    [],
+  );
+  const second = await finalizeCsvHistory(
+    csvImportReview(later, [], choices, 'kg').entries,
+  );
+  const activeWorkout = startWorkout(
+    defaultTemplates[0],
+    exerciseLibrary,
+    1000,
+  );
+  const manual = {
+    ...first[0].workout,
+    id: 'existing',
+    name: 'Manual workout',
+  };
+  const data = { ...emptyWorkoutState(), activeWorkout, history: [manual] };
+  const values = new Map([[STATE_KEY, JSON.stringify(data)]]);
+  const storage = {
+    getItem: async (key: string) => values.get(key) ?? null,
+    setItem: async (key: string, value: string) => {
+      values.set(key, value);
+    },
+    removeItem: async (key: string) => {
+      values.delete(key);
+    },
+  };
+  const store = new WorkoutStore(new WorkoutRepository(storage));
+  await store.load();
+  await store.appendCsvHistory(first);
+  const firstBatch = store.getSnapshot().data.csvImportBatch!.id;
+  await store.appendCsvHistory(second);
+  const latestBatch = store.getSnapshot().data.csvImportBatch!.id;
+  await store.appendCsvHistory(second);
+  expect(store.getSnapshot().data.csvImportBatch?.id).toBe(latestBatch);
+
+  const reloaded = new WorkoutStore(new WorkoutRepository(storage));
+  await reloaded.load();
+  await expect(
+    reloaded.undoCsvImport(firstBatch, () => true),
+  ).rejects.toMatchObject({ code: 'backup_busy' });
+  await expect(
+    reloaded.undoCsvImport(latestBatch, () => false),
+  ).rejects.toMatchObject({ code: 'backup_busy' });
+  await expect(reloaded.undoCsvImport(latestBatch, () => true)).resolves.toBe(
+    1,
+  );
+  expect(reloaded.getSnapshot().data.history.map(({ id }) => id)).toEqual([
+    'existing',
+    first[0].workout.id,
+  ]);
+  expect(reloaded.getSnapshot().data.activeWorkout?.id).toBe(activeWorkout.id);
+  expect(reloaded.getSnapshot().data.csvImportBatch).toBeUndefined();
+  expect(reloaded.getSnapshot().data.csvUndoneWorkouts).toEqual([
+    { id: second[0].workout.id, hash: expect.stringMatching(/^[a-f0-9]{64}$/) },
+  ]);
+  await expect(
+    reloaded.undoCsvImport(latestBatch, () => true),
+  ).rejects.toMatchObject({ code: 'backup_busy' });
+  await expect(reloaded.appendCsvHistory(second)).resolves.toEqual({
+    added: 1,
+    duplicates: 0,
+  });
+  const restored = reloaded.getSnapshot().data.history.at(-1)!;
+  expect(restored.id).toBe(second[0].workout.id + '-1');
+  expect(restored.exercises[0].id.startsWith(restored.id + '-')).toBe(true);
+  await expect(reloaded.appendCsvHistory(second)).resolves.toEqual({
+    added: 0,
+    duplicates: 1,
+  });
+
+  const backup = JSON.parse(await createLocalBackup(storage));
+  expect(backup.data.workouts).not.toHaveProperty('csvImportBatch');
+  expect(backup.data.workouts).not.toHaveProperty('csvUndoneWorkouts');
+  Object.assign(backup.data.workouts, {
+    csvImportBatch: reloaded.getSnapshot().data.csvImportBatch,
+    csvUndoneWorkouts: reloaded.getSnapshot().data.csvUndoneWorkouts,
+  });
+  const prepared = await parseLocalBackup(JSON.stringify(backup));
+  expect(JSON.parse(prepared.values[STATE_KEY]!)).not.toHaveProperty(
+    'csvImportBatch',
+  );
+  expect(JSON.parse(prepared.values[STATE_KEY]!)).not.toHaveProperty(
+    'csvUndoneWorkouts',
+  );
 });
 
 it('skips same-minute history matches from another source and protects existing snapshots on failure', async () => {

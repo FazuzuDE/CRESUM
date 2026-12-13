@@ -149,6 +149,11 @@ export async function parseLocalBackup(text: string): Promise<PreparedBackup> {
       if (!object(data.notes)) throw invalid();
       values[PERSONAL_NOTES_KEY] = JSON.stringify(data.notes);
     }
+    // A backup file is portable data, never authorization to replay a deletion.
+    const restoredWorkouts = { ...data.workouts };
+    delete restoredWorkouts.csvImportBatch;
+    delete restoredWorkouts.csvUndoneWorkouts;
+    values[STATE_KEY] = JSON.stringify(restoredWorkouts);
     const { workouts, measurements } = await validate(values);
     if (
       envelope.version < 5 &&
@@ -185,7 +190,11 @@ export async function createLocalBackup(
     Object.entries(documents).map(([name, key]) => [
       name,
       name === 'workouts'
-        ? workouts
+        ? {
+            ...workouts,
+            csvImportBatch: undefined,
+            csvUndoneWorkouts: undefined,
+          }
         : values[key] === null
           ? null
           : JSON.parse(values[key]!),

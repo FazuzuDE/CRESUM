@@ -8786,5 +8786,53 @@
     "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
     "kind": "diagnostic",
     "reason": "CSV import failure diagnostic displayed through a localized application error."
+  },
+  {
+    "file": "lib/history-import.ts",
+    "line": 35,
+    "text": "Finish local data recovery before importing.",
+    "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "Storage diagnostic presented through a localized application error."
+  },
+  {
+    "file": "lib/history-import.ts",
+    "line": 61,
+    "text": "Imported history could not be verified after saving.",
+    "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "Storage diagnostic presented through a localized application error."
+  },
+  {
+    "file": "lib/sync/history-coordinator.ts",
+    "line": 388,
+    "text": "same",
+    "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV undo synchronization decision or mutation identifier."
+  },
+  {
+    "file": "lib/sync/history-coordinator.ts",
+    "line": 507,
+    "text": "csv-undo",
+    "context": "StringLiteral/ArrayLiteralExpression/CallExpression/PropertyAssignment:mutationId/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "CSV undo synchronization decision or mutation identifier."
+  },
+  {
+    "file": "lib/workout-store.ts",
+    "line": 894,
+    "text": "The CSV import batch has changed or workout storage is busy.",
+    "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "Storage diagnostic presented through a localized application error."
+  },
+  {
+    "file": "lib/workout-store.ts",
+    "line": 936,
+    "text": "CSV import undo could not be verified after saving.",
+    "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "Storage diagnostic presented through a localized application error."
   }
 ]

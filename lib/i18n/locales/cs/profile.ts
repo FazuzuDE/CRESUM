@@ -1,4 +1,8 @@
 export default {
+  'csv.undoImport': 'Vrátit poslední import CSV',
+  'csv.undoQuestion':
+    'Odstranit tréninky přidané tímto importem ({{count}}) a jejich nezměněné kopie v cloudové záloze?',
+  'csv.undoDone': 'Import CSV byl vrácen. Odstraněné tréninky: {{count}}.',
   'csv.match': 'Přiřadit cviky',
   'csv.matchNeeded': 'Před importem každý cvik přiřaďte nebo přeskočte.',
   'csv.skippedRows': 'Vynechané řádky',

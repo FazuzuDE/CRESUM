@@ -1,4 +1,9 @@
 export default {
+  'csv.undoImport': 'Atšaukti paskutinį CSV importavimą',
+  'csv.undoQuestion':
+    'Pašalinti šiuo importavimu pridėtas treniruotes ({{count}}) ir jų nepakeistas kopijas iš atsarginės kopijos debesyje?',
+  'csv.undoDone':
+    'CSV importavimas atšauktas. Pašalinta treniruočių: {{count}}.',
   'csv.match': 'Susieti pratimus',
   'csv.matchNeeded':
     'Prieš importuodami susiekite arba praleiskite kiekvieną pratimą.',
