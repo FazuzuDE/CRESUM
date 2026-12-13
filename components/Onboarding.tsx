@@ -301,7 +301,7 @@ export function Onboarding({
           }}
           keyboardType="decimal-pad"
           placeholder={t('onboarding.notProvided')}
-          placeholderTextColor={colors.textTertiary}
+          placeholderTextColor={colors.textSecondary}
           style={s.input}
           maxLength={32}
         />
@@ -521,7 +521,7 @@ export function Onboarding({
                     autoComplete="given-name"
                     maxLength={80}
                     placeholder={t('onboarding.name')}
-                    placeholderTextColor={colors.textTertiary}
+                    placeholderTextColor={colors.textSecondary}
                     style={s.input}
                     onChangeText={(displayName) => {
                       setError('');
