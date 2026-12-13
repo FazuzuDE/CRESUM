@@ -351,7 +351,9 @@ export class HistoryCoordinator {
     const data = this.options.store.getSnapshot().data;
     const expected = data.history;
     const undoneCsv = new Map(
-      (data.csvUndoneWorkouts ?? []).map(({ id, hash }) => [id, hash]),
+      (data.csvUndoneWorkouts ?? [])
+        .filter(({ importVerified }) => importVerified)
+        .map(({ id, hash }) => [id, hash]),
     );
     let history = [...expected];
     const facts: HistoryFact[] = [];
@@ -382,8 +384,7 @@ export class HistoryCoordinator {
         owner === c.userId &&
         !local &&
         remoteHash !== null &&
-        (remoteHash === undoneHash ||
-          (prior?.hash === remoteHash && !prior.conflict));
+        remoteHash === undoneHash;
       const decision = remainsUndone
         ? 'same'
         : decideHistoryChange({
@@ -480,7 +481,8 @@ export class HistoryCoordinator {
     );
     const requests = new Set(account.requests.map(({ id }) => id));
     const candidates = csvUndoneWorkouts.filter(
-      ({ id }) =>
+      ({ id, importVerified }) =>
+        importVerified === true &&
         claims.has(id) &&
         (intents.has(id) ||
           requests.has(id) ||
@@ -489,7 +491,7 @@ export class HistoryCoordinator {
     if (!candidates.length || !this.current(c)) return;
     const deviceId = await this.queue.getDeviceId();
     const localIds = new Set(data.history.map(({ id }) => id));
-    for (const { id } of candidates) {
+    for (const { id, hash } of candidates) {
       if (!this.current(c)) return;
       if (this.options.store.getSnapshot().data !== data) {
         this.rerun = true;
@@ -497,7 +499,8 @@ export class HistoryCoordinator {
       }
       if (localIds.has(id)) continue;
       const fact = facts.get(id);
-      if (fact?.conflict) continue;
+      if (fact?.conflict || (fact && !fact.deleted && fact.hash !== hash))
+        continue;
       let revision: number | undefined;
       if (fact && !fact.deleted) {
         try {

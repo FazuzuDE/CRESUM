@@ -1,7 +1,9 @@
 export default {
+  'csv.undoUnavailable':
+    'Impor ini tidak berisi latihan yang data aslinya dapat diverifikasi.',
   'csv.undoImport': 'Urungkan impor CSV terakhir',
   'csv.undoQuestion':
-    'Hapus latihan yang ditambahkan melalui impor ini ({{count}}) dan salinannya yang tidak berubah di cadangan cloud?',
+    'Hapus hanya latihan yang tidak diubah dari impor CSV ini (total {{count}}), termasuk salinan yang tidak diubah di cloud?',
   'csv.undoDone': 'Impor CSV diurungkan. Latihan yang dihapus: {{count}}.',
   'csv.match': 'Cocokkan latihan',
   'csv.matchNeeded': 'Cocokkan atau lewati setiap latihan sebelum mengimpor.',

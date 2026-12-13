@@ -1,7 +1,9 @@
 export default {
+  'csv.undoUnavailable':
+    'Esta importación no contiene entrenamientos cuyos datos originales se puedan verificar.',
   'csv.undoImport': 'Deshacer la última importación CSV',
   'csv.undoQuestion':
-    '¿Eliminar los entrenamientos añadidos en esta importación ({{count}}) y las copias sin cambios de la copia de seguridad en la nube?',
+    '¿Eliminar solo los entrenamientos sin cambios de esta importación CSV ({{count}} en total), incluidas las copias sin cambios en la nube?',
   'csv.undoDone':
     'Importación CSV deshecha. Entrenamientos eliminados: {{count}}.',
   'csv.match': 'Vincular ejercicios',

@@ -41,12 +41,16 @@ Progress, records and muscle-map totals read the imported data through their
 existing completed-history paths.
 
 Offer undo for the last successful batch from the CSV preview and import
-review. Store only the IDs actually added, and remove those IDs from history
-in one verified write after confirmation. Duplicate-only and failed attempts
-leave the previous batch available. Preserve manual sessions,
-earlier imports and active workout state. Use the existing owner and revision
-checks to remove unchanged copies from cloud backup and keep any newer remote
-edit. Retry unacknowledged cloud changes on sync. An explicitly reimported
+review. Record the original local fingerprint of each added workout. Remove
+only workouts that still match those fingerprints, preserving later local
+edits (including fields excluded from cloud sync), and edits already pulled
+from another device. Confirm the exact eligible workout IDs and recheck them
+before saving. Legacy ID-only batches show why their original contents cannot
+be verified and keep all workout data. Duplicate-only
+and failed attempts leave the previous batch available. Preserve manual
+sessions, earlier imports and active workout state. Cloud deletion requires
+a verified local undo, a matching cloud fingerprint, and an unchanged
+server revision; pre-fix unverified deletion markers cannot trigger deletion. Retry unacknowledged cloud changes on sync. An explicitly reimported
 workout uses a new ID when the original was undone, while duplicate detection
 still uses its source identity. Keep both batch metadata and deletion intent
 out of portable backup files. Native acceptance and other source adapters

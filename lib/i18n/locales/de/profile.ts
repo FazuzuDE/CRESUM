@@ -1,7 +1,9 @@
 export default {
+  'csv.undoUnavailable':
+    'Dieser Import enthält keine Trainings, deren ursprüngliche Daten sich prüfen lassen.',
   'csv.undoImport': 'Letzten CSV-Import rückgängig machen',
   'csv.undoQuestion':
-    'Die bei diesem Import hinzugefügten Trainings ({{count}}) und ihre unveränderten Kopien in der Cloud-Sicherung entfernen?',
+    'Nur unveränderte Trainings aus diesem CSV-Import (insgesamt {{count}}) einschließlich unveränderter Cloud-Kopien entfernen?',
   'csv.undoDone':
     'CSV-Import rückgängig gemacht. Entfernte Trainings: {{count}}.',
   'csv.match': 'Übungen zuordnen',

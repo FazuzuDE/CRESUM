@@ -8781,6 +8781,14 @@
   },
   {
     "file": "lib/workout-store.ts",
+    "line": 892,
+    "text": "Workout history changed during import.",
+    "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "CSV import failure diagnostic displayed through a localized application error."
+  },
+  {
+    "file": "lib/workout-store.ts",
     "line": 841,
     "text": "CSV history could not be verified after saving.",
     "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",

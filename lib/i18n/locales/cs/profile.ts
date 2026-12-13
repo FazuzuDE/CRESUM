@@ -1,7 +1,9 @@
 export default {
+  'csv.undoUnavailable':
+    'Tento import neobsahuje tréninky, jejichž původní data lze ověřit.',
   'csv.undoImport': 'Vrátit poslední import CSV',
   'csv.undoQuestion':
-    'Odstranit tréninky přidané tímto importem ({{count}}) a jejich nezměněné kopie v cloudové záloze?',
+    'Odebrat jen nezměněné tréninky z tohoto importu CSV (celkem {{count}}), včetně nezměněných kopií v cloudu?',
   'csv.undoDone': 'Import CSV byl vrácen. Odstraněné tréninky: {{count}}.',
   'csv.match': 'Přiřadit cviky',
   'csv.matchNeeded': 'Před importem každý cvik přiřaďte nebo přeskočte.',

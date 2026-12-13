@@ -1,7 +1,9 @@
 export default {
+  'csv.undoUnavailable':
+    'Ten import nie zawiera treningów, których oryginalne dane można zweryfikować.',
   'csv.undoImport': 'Cofnij ostatni import CSV',
   'csv.undoQuestion':
-    'Usunąć treningi dodane przez ten import ({{count}}) i ich niezmienione kopie z kopii zapasowej w chmurze?',
+    'Usunąć tylko niezmienione treningi z tego importu CSV (łącznie {{count}}), w tym niezmienione kopie w chmurze?',
   'csv.undoDone': 'Cofnięto import CSV. Usunięte treningi: {{count}}.',
   'csv.match': 'Dopasuj ćwiczenia',
   'csv.matchNeeded': 'Przed importem dopasuj lub pomiń każde ćwiczenie.',

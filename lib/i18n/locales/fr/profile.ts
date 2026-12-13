@@ -1,7 +1,9 @@
 export default {
+  'csv.undoUnavailable':
+    'Cet import ne contient aucune séance dont les données d’origine peuvent être vérifiées.',
   'csv.undoImport': 'Annuler le dernier import CSV',
   'csv.undoQuestion':
-    'Supprimer les séances ajoutées par cet import ({{count}}) et leurs copies inchangées dans la sauvegarde cloud ?',
+    'Supprimer uniquement les entraînements non modifiés de cet import CSV ({{count}} au total), ainsi que leurs copies non modifiées dans le cloud ?',
   'csv.undoDone': 'Import CSV annulé. Séances supprimées : {{count}}.',
   'csv.match': 'Associer les exercices',
   'csv.matchNeeded': 'Associez ou ignorez chaque exercice avant l’importation.',
