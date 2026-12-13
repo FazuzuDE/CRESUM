@@ -17,6 +17,7 @@ import { AppFlatList } from './AppFlatList';
 import { createThemedStyles, useAppColors } from './AppThemeProvider';
 import { BrandHeader } from './BrandHeader';
 import { Confirmation } from './Confirmation';
+import { CsvUndoAction, type CsvUndoControls } from './CsvUndoAction';
 import { GlassCard } from './GlassCard';
 import {
   LocalizedText as Text,
@@ -39,12 +40,14 @@ export function WorkoutCsvImportReview({
   disabled,
   onClose,
   onImport,
+  undo,
 }: {
   preview: WorkoutCsvPreview;
   history: readonly WorkoutSession[];
   disabled: boolean;
   onClose: () => void;
   onImport: CommitCsvHistory;
+  undo?: CsvUndoControls;
 }) {
   const { t, locale } = useLocalization();
   const colors = useAppColors();
@@ -206,7 +209,7 @@ export function WorkoutCsvImportReview({
               }
               onPress={() => setConfirmation(review)}
             />
-            {result ? (
+            {result && (!result.added || !undo || undo.batch?.count) ? (
               <View accessibilityLiveRegion="polite">
                 <Text style={s.body}>
                   {t('backup.imported', { count: result.added })}
@@ -218,6 +221,9 @@ export function WorkoutCsvImportReview({
                   </Text>
                 ) : null}
               </View>
+            ) : null}
+            {result?.added ? (
+              <CsvUndoAction undo={undo} disabled={blocked} />
             ) : null}
             {error ? (
               <Text style={s.error} accessibilityRole="alert">

@@ -1,4 +1,8 @@
 export default {
+  'csv.undoImport': 'Hoàn tác lần nhập CSV gần nhất',
+  'csv.undoQuestion':
+    'Xóa các buổi tập thêm từ lần nhập này ({{count}}) và các bản sao chưa thay đổi trong bản sao lưu đám mây?',
+  'csv.undoDone': 'Đã hoàn tác lần nhập CSV. Số buổi tập đã xóa: {{count}}.',
   'csv.match': 'Ghép bài tập',
   'csv.matchNeeded': 'Ghép hoặc bỏ qua từng bài tập trước khi nhập.',
   'csv.skippedRows': 'Hàng đã bỏ qua',

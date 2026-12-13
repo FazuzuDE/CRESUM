@@ -18,6 +18,7 @@ import { BrandHeader } from './BrandHeader';
 import { GlassCard } from './GlassCard';
 import { LocalizedText as Text } from './LayoutDirection';
 import { useLocalization } from './LocalizationProvider';
+import { CsvUndoAction, type CsvUndoControls } from './CsvUndoAction';
 import {
   WorkoutCsvImportReview,
   type CommitCsvHistory,
@@ -31,11 +32,13 @@ type PreviewEntry =
 export function WorkoutCsvPreviewPage({
   history,
   onImport,
+  undo,
   disabled = false,
   onClose,
 }: {
   history: readonly WorkoutSession[];
   onImport?: CommitCsvHistory;
+  undo?: CsvUndoControls;
   disabled?: boolean;
   onClose: () => void;
 }) {
@@ -121,6 +124,7 @@ export function WorkoutCsvPreviewPage({
         disabled={disabled}
         onClose={() => setReviewOpen(false)}
         onImport={onImport}
+        undo={undo}
       />
     );
 
@@ -175,6 +179,7 @@ export function WorkoutCsvPreviewPage({
           ) : (
             <>
               <Text style={s.copy}>{t('csv.readOnly')}</Text>
+              <CsvUndoAction undo={undo} disabled={loading || disabled} />
               <AppButton
                 title={
                   loading

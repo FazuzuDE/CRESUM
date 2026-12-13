@@ -59,3 +59,25 @@ it('does not overwrite an active session during history import', async () => {
   );
   expect(JSON.parse(s.values.get(STATE_KEY)!)).toEqual(before);
 });
+
+it('preserves local CSV undo state when adding workouts from a JSON backup', async () => {
+  const importedId = 'csv1-' + 'a'.repeat(64);
+  const removedId = 'csv1-' + 'b'.repeat(64);
+  const current = storage([saved(importedId)]);
+  const before = JSON.parse(current.values.get(STATE_KEY)!);
+  before.csvImportBatch = { id: 'recent-batch', workoutIds: [importedId] };
+  before.csvUndoneWorkouts = [{ id: removedId, hash: 'c'.repeat(64) }];
+  current.values.set(STATE_KEY, JSON.stringify(before));
+  const backup = await parseLocalBackup(
+    await createLocalBackup(storage([saved('json-workout')])),
+  );
+  expect(await importBackupHistory(current, backup)).toBe(1);
+  expect(JSON.parse(current.values.get(STATE_KEY)!)).toMatchObject({
+    csvImportBatch: before.csvImportBatch,
+    csvUndoneWorkouts: before.csvUndoneWorkouts,
+    history: [
+      expect.objectContaining({ id: importedId }),
+      expect.objectContaining({ id: 'json-workout' }),
+    ],
+  });
+});

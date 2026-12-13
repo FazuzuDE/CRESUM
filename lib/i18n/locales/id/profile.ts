@@ -1,4 +1,8 @@
 export default {
+  'csv.undoImport': 'Urungkan impor CSV terakhir',
+  'csv.undoQuestion':
+    'Hapus latihan yang ditambahkan melalui impor ini ({{count}}) dan salinannya yang tidak berubah di cadangan cloud?',
+  'csv.undoDone': 'Impor CSV diurungkan. Latihan yang dihapus: {{count}}.',
   'csv.match': 'Cocokkan latihan',
   'csv.matchNeeded': 'Cocokkan atau lewati setiap latihan sebelum mengimpor.',
   'csv.skippedRows': 'Baris yang dilewati',

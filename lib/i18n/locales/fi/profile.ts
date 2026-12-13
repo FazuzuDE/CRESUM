@@ -1,4 +1,8 @@
 export default {
+  'csv.undoImport': 'Kumoa viimeisin CSV-tuonti',
+  'csv.undoQuestion':
+    'Poistetaanko tässä tuonnissa lisätyt treenit ({{count}}) ja niiden muuttumattomat kopiot pilvivarmuuskopiosta?',
+  'csv.undoDone': 'CSV-tuonti kumottiin. Poistettuja treenejä: {{count}}.',
   'csv.match': 'Yhdistä harjoitusliikkeet',
   'csv.matchNeeded': 'Yhdistä tai ohita jokainen liike ennen tuontia.',
   'csv.skippedRows': 'Ohitetut rivit',

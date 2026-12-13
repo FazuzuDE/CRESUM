@@ -1,11 +1,11 @@
 import {
-  createLocalBackup,
   parseLocalBackup,
-  restoreLocalBackup,
+  RESTORE_JOURNAL_KEY,
   type BackupStorage,
   type PreparedBackup,
 } from './local-backup';
-import { STATE_KEY } from './workout-repository';
+import { STATE_KEY, WorkoutRepository } from './workout-repository';
+import { AppError } from './app-error';
 import type { WorkoutState } from './workout-model';
 import { withWorkoutSetSchema } from './workout-set-extensions';
 export function previewHistoryImport(
@@ -29,8 +29,18 @@ export async function importBackupHistory(
   prepared: PreparedBackup,
 ): Promise<number> {
   const incoming = await parseLocalBackup(prepared.text);
-  const current = JSON.parse(await createLocalBackup(storage));
-  const state = current.data.workouts as WorkoutState;
+  if ((await storage.getItem(RESTORE_JOURNAL_KEY)) !== null)
+    throw new AppError(
+      'backup_pending',
+      'Finish local data recovery before importing.',
+    );
+  const repository = new WorkoutRepository({
+    getItem: (key) => storage.getItem(key),
+    setItem: async (key, value) => {
+      await storage.setItem(key, value);
+    },
+  });
+  const state = await repository.load();
   if (state.activeWorkout)
     throw Error(
       'Finish or discard the active workout before importing history.',
@@ -44,9 +54,11 @@ export async function importBackupHistory(
     ...state,
     history: [...state.history, ...history],
   });
-  current.data.workouts = mergedState;
-  if (mergedState.schemaVersion === 2) current.version = 4;
-  const merged = await parseLocalBackup(JSON.stringify(current));
-  await restoreLocalBackup(storage, merged);
+  const saved = await repository.saveVerified(mergedState);
+  if (!saved.data)
+    throw new AppError(
+      'workout_save_failed',
+      'Imported history could not be verified after saving.',
+    );
   return history.length;
 }

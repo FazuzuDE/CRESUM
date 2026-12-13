@@ -1,4 +1,5 @@
 import { isDeloadWeek } from './training-programs/deload';
+import { csvSourceWorkoutId } from './workout-snapshot-id';
 import { isProgramPhaseSnapshot } from './training-programs/phases';
 import { validPlanOrigin } from './workout-sharing/import';
 import { validLocalDate } from './training-programs/assignment';
@@ -515,6 +516,37 @@ function normalize(value: unknown, legacy = false): WorkoutState {
     return invalid();
   const gyms = value.gyms;
   if (gyms !== undefined && !isGymProfiles(gyms)) return invalid();
+  const csvImportBatch = value.csvImportBatch;
+  const csvUndoneWorkouts = value.csvUndoneWorkouts;
+  if (
+    csvImportBatch !== undefined &&
+    (!object(csvImportBatch) ||
+      typeof csvImportBatch.id !== 'string' ||
+      !csvImportBatch.id ||
+      !Array.isArray(csvImportBatch.workoutIds) ||
+      !csvImportBatch.workoutIds.length ||
+      !csvImportBatch.workoutIds.every(
+        (id) => typeof id === 'string' && csvSourceWorkoutId(id),
+      ) ||
+      new Set(csvImportBatch.workoutIds).size !==
+        csvImportBatch.workoutIds.length)
+  )
+    return invalid();
+  if (
+    csvUndoneWorkouts !== undefined &&
+    (!Array.isArray(csvUndoneWorkouts) ||
+      !csvUndoneWorkouts.every(
+        (entry) =>
+          object(entry) &&
+          typeof entry.id === 'string' &&
+          csvSourceWorkoutId(entry.id) &&
+          typeof entry.hash === 'string' &&
+          /^[a-f0-9]{64}$/.test(entry.hash),
+      ) ||
+      new Set(csvUndoneWorkouts.map((entry) => entry.id)).size !==
+        csvUndoneWorkouts.length)
+  )
+    return invalid();
   const history = value.history.map((item) => session(item, 'history', legacy));
   const active =
     value.activeWorkout === null
@@ -537,6 +569,22 @@ function normalize(value: unknown, legacy = false): WorkoutState {
   // the pre-v1 multi-key format, where an interrupted finish was non-atomic.
   const state: WorkoutState = {
     schemaVersion: value.schemaVersion,
+    ...(csvImportBatch === undefined
+      ? {}
+      : {
+          csvImportBatch: {
+            id: csvImportBatch.id as string,
+            workoutIds: [...(csvImportBatch.workoutIds as string[])],
+          },
+        }),
+    ...(csvUndoneWorkouts === undefined
+      ? {}
+      : {
+          csvUndoneWorkouts: csvUndoneWorkouts.map(({ id, hash }) => ({
+            id,
+            hash,
+          })),
+        }),
     ...(gyms === undefined ? {} : { gyms }),
     ...(deloadWeeks === undefined ? {} : { deloadWeeks }),
     ...(programExerciseOrders === undefined ? {} : { programExerciseOrders }),

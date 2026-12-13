@@ -1244,6 +1244,14 @@ function AppContent({
       !programTemplateHidden(template.id),
   );
   const cloud = useHistorySync(account, store);
+  const csvUndoBatch = useMemo(() => {
+    if (!data.csvImportBatch) return undefined;
+    const ids = new Set(data.csvImportBatch.workoutIds);
+    return {
+      id: data.csvImportBatch.id,
+      count: data.history.filter(({ id }) => ids.has(id)).length,
+    };
+  }, [data.csvImportBatch, data.history]);
   const effortControls: SessionEffortControls = {
     disabled: !ready || busy || !!pendingSet || !localDataAccess.ready,
     update: (id, effort) =>
@@ -2344,6 +2352,17 @@ function AppContent({
                           new AppError('backup_busy', 'Local data is busy.'),
                         );
                       return store.appendCsvHistory(entries);
+                    },
+                    csvUndo: {
+                      batch: csvUndoBatch,
+                      onUndo: (batchId) =>
+                        store.undoCsvImport(
+                          batchId,
+                          () =>
+                            localDataAccess.isReady() &&
+                            !backupInProgress.current &&
+                            !resetInProgress.current,
+                        ),
                     },
                     onUseSaved: () => backupOperation(undefined, 'saved'),
                     disabled:

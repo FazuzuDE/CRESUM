@@ -1,4 +1,8 @@
 export default {
+  'csv.undoImport': 'Razveljavi zadnji uvoz CSV',
+  'csv.undoQuestion':
+    'Odstraniš vadbe, dodane s tem uvozom ({{count}}), in njihove nespremenjene kopije v varnostni kopiji v oblaku?',
+  'csv.undoDone': 'Uvoz CSV je razveljavljen. Odstranjene vadbe: {{count}}.',
   'csv.match': 'Poveži vaje',
   'csv.matchNeeded': 'Pred uvozom poveži ali preskoči vsako vajo.',
   'csv.skippedRows': 'Preskočene vrstice',

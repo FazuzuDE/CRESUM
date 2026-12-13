@@ -278,3 +278,43 @@ it('requires a match, unit selection and explicit confirmation before committing
   expect(text(view)).toContain('1 workout imported');
   act(() => view.unmount());
 });
+
+it('offers the stored CSV undo from Profile and removes nothing until confirmation', async () => {
+  const onUndo = jest.fn(async () => 2);
+  let view: any;
+  await act(async () => {
+    view = create(
+      <ProfileSettings
+        templates={[...defaultTemplates]}
+        busy={false}
+        createTemplate={jest.fn()}
+        updateTemplate={jest.fn()}
+        deleteTemplate={jest.fn()}
+        backup={{
+          disabled: false,
+          hasActiveWorkout: true,
+          onExport: jest.fn(),
+          onRestore: jest.fn(),
+          csvUndo: { batch: { id: 'stored-batch', count: 2 }, onUndo },
+        }}
+      />,
+    );
+  });
+  act(() => button(view, 'Backup & restore').props.onPress());
+  act(() => button(view, 'CSV preview').props.onPress());
+  const open = () =>
+    act(() => button(view, 'Undo last CSV import').props.onPress());
+  const confirmation = () =>
+    view.root
+      .findAllByType(Confirmation)
+      .find((node: any) => node.props.visible);
+  open();
+  expect(confirmation().props.message).toContain('(2)');
+  act(() => confirmation().props.onCancel());
+  expect(onUndo).not.toHaveBeenCalled();
+  open();
+  await act(async () => confirmation().props.onConfirm());
+  expect(onUndo).toHaveBeenCalledWith('stored-batch');
+  expect(text(view)).toContain('Workouts removed: 2');
+  act(() => view.unmount());
+});

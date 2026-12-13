@@ -11,7 +11,10 @@ import {
   type GymProfile,
   type GymProfiles,
 } from './gym-profiles';
-import { createWorkoutSnapshotId } from './workout-snapshot-id';
+import {
+  createWorkoutSnapshotId,
+  csvSourceWorkoutId,
+} from './workout-snapshot-id';
 import { sharedPlanDraft } from './workout-sharing/adapter';
 import { validPlanOrigin } from './workout-sharing/import';
 import type { SharedPlan } from './workout-sharing/contract';
@@ -44,6 +47,8 @@ import { withWorkoutSetSchema } from './workout-set-extensions';
 import { AppError, type AppErrorCode } from './app-error';
 import type { CsvHistoryEntry } from './workout-csv-import';
 import { csvHistoryIndex } from './workout-csv-preview';
+import { encodeHistoryWorkout } from './sync/history-mapper';
+import { canonicalHistoryJson } from './sync/history-ledger';
 import {
   createTemplate as createTemplateInList,
   deleteTemplate as deleteTemplateFromList,
@@ -810,6 +815,9 @@ export class WorkoutStore {
 
     // Recheck the live snapshot after confirmation and asynchronous ID creation.
     const index = csvHistoryIndex(data.history);
+    const retiredIds = new Set(
+      (data.csvUndoneWorkouts ?? []).map(({ id }) => id),
+    );
     const added: WorkoutSession[] = [];
     for (const { start, workout } of entries) {
       if (
@@ -817,8 +825,26 @@ export class WorkoutStore {
         index.has(workout.name, start, workout.id)
       )
         continue;
-      added.push(workout);
-      index.add(workout);
+      let id = workout.id;
+      for (let generation = 1; retiredIds.has(id); generation++)
+        id = workout.id + '-' + generation;
+      const imported =
+        id === workout.id
+          ? workout
+          : {
+              ...workout,
+              id,
+              exercises: workout.exercises.map((exercise) => ({
+                ...exercise,
+                id: id + exercise.id.slice(workout.id.length),
+                sets: exercise.sets.map((set) => ({
+                  ...set,
+                  id: id + set.id.slice(workout.id.length),
+                })),
+              })),
+            };
+      added.push(imported);
+      index.add(imported);
     }
     const result = {
       added: added.length,
@@ -833,6 +859,10 @@ export class WorkoutStore {
         withWorkoutSetSchema({
           ...data,
           history: [...data.history, ...added],
+          csvImportBatch: {
+            id: createWorkoutSnapshotId(),
+            workoutIds: added.map(({ id }) => id),
+          },
         }),
       );
       if (!saved.data)
@@ -842,6 +872,71 @@ export class WorkoutStore {
         );
       this.publish({ data: saved.data, error: '' });
       return result;
+    } finally {
+      this.publish({ busy: false });
+    }
+  }
+  async undoCsvImport(batchId: string, allowed: () => boolean) {
+    const { data } = this.snapshot;
+    const check = () => {
+      const { ready, busy, error, data: latest } = this.snapshot;
+      if (
+        !allowed() ||
+        !ready ||
+        busy ||
+        error ||
+        this.pendingSetData ||
+        latest !== data ||
+        data.csvImportBatch?.id !== batchId
+      )
+        throw new AppError(
+          'backup_busy',
+          'The CSV import batch has changed or workout storage is busy.',
+        );
+    };
+    check();
+    const batch = new Set(data.csvImportBatch?.workoutIds);
+    const removed = data.history.filter(
+      ({ id }) => batch.has(id) && csvSourceWorkoutId(id),
+    );
+    const removedIds = new Set(removed.map(({ id }) => id));
+    const undone = new Map(
+      (data.csvUndoneWorkouts ?? []).map((entry) => [entry.id, entry]),
+    );
+    // eslint-disable-next-line @typescript-eslint/no-require-imports -- Load native crypto only for an explicitly confirmed undo.
+    const crypto = require('expo-crypto') as typeof import('expo-crypto');
+    for (let i = 0; i < removed.length; i += 32) {
+      const entries = await Promise.all(
+        removed.slice(i, i + 32).map(async (workout) => ({
+          id: workout.id,
+          hash: (
+            await crypto.digestStringAsync(
+              crypto.CryptoDigestAlgorithm.SHA256,
+              canonicalHistoryJson(encodeHistoryWorkout(workout)),
+            )
+          ).toLowerCase(),
+        })),
+      );
+      for (const entry of entries) undone.set(entry.id, entry);
+    }
+    check();
+    const next = {
+      ...data,
+      csvImportBatch: undefined,
+      csvUndoneWorkouts: [...undone.values()],
+      history: data.history.filter(({ id }) => !removedIds.has(id)),
+    };
+    ++this.revision;
+    this.publish({ busy: true });
+    try {
+      const saved = await this.repository.saveVerified(next);
+      if (!saved.data)
+        throw new AppError(
+          'workout_save_failed',
+          'CSV import undo could not be verified after saving.',
+        );
+      this.publish({ data: saved.data, error: '' });
+      return removed.length;
     } finally {
       this.publish({ busy: false });
     }

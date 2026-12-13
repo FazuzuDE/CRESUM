@@ -1,4 +1,8 @@
 export default {
+  'csv.undoImport': 'Utolsó CSV-import visszavonása',
+  'csv.undoQuestion':
+    'Eltávolítod az importálással hozzáadott edzéseket ({{count}}) és a változatlan példányaikat a felhőmentésből?',
+  'csv.undoDone': 'CSV-import visszavonva. Eltávolított edzések: {{count}}.',
   'csv.match': 'Gyakorlatok párosítása',
   'csv.matchNeeded':
     'Importálás előtt párosíts vagy hagyj ki minden gyakorlatot.',
