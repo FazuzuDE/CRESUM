@@ -1,7 +1,7 @@
 export default {
   'csv.undoImport': '撤销上次 CSV 导入',
   'csv.undoQuestion':
-    '要删除本次导入的训练（{{count}} 条）和云备份中未修改的副本吗？',
+    '本次 CSV 导入共包含 {{count}} 条训练记录。是否仅删除未修改的训练记录及其未修改的云端副本？',
   'csv.undoDone': '已撤销 CSV 导入。已删除 {{count}} 条训练记录。',
   'csv.match': '匹配动作',
   'csv.matchNeeded': '导入前，请匹配或跳过每个动作。',

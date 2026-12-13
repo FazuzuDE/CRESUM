@@ -1,7 +1,7 @@
 export default {
   'csv.undoImport': 'Anulează ultimul import CSV',
   'csv.undoQuestion':
-    'Elimini antrenamentele adăugate prin acest import ({{count}}) și copiile lor nemodificate din copia de rezervă din cloud?',
+    'Elimini doar antrenamentele nemodificate din acest import CSV ({{count}} în total), inclusiv copiile nemodificate din cloud?',
   'csv.undoDone':
     'Importul CSV a fost anulat. Antrenamente eliminate: {{count}}.',
   'csv.match': 'Asociază exercițiile',

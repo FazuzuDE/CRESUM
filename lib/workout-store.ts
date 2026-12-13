@@ -38,7 +38,11 @@ import {
   WorkoutTemplate,
   PlannedExercise,
 } from './workout-model';
-import { emptyWorkoutState, WorkoutRepository } from './workout-repository';
+import {
+  emptyWorkoutState,
+  readCompletedWorkout,
+  WorkoutRepository,
+} from './workout-repository';
 import {
   personalRecordForSet,
   type PersonalRecordNotice,
@@ -57,6 +61,17 @@ import {
   TemplateIdFactory,
   updateTemplate as updateTemplateInList,
 } from './workout-templates';
+
+async function csvUndoHash(value: unknown): Promise<string> {
+  // eslint-disable-next-line @typescript-eslint/no-require-imports -- Load native crypto only for CSV import and undo.
+  const crypto = require('expo-crypto') as typeof import('expo-crypto');
+  return (
+    await crypto.digestStringAsync(
+      crypto.CryptoDigestAlgorithm.SHA256,
+      canonicalHistoryJson(value),
+    )
+  ).toLowerCase();
+}
 
 export type TemplateMutationResult =
   | { ok: true; template?: WorkoutTemplate }
@@ -855,6 +870,27 @@ export class WorkoutStore {
     ++this.revision;
     this.publish({ busy: true });
     try {
+      // Normalize just as the repository does on reload, including local-only
+      // fields which are not covered by the cloud history encoding.
+      const localHashes: string[] = [];
+      for (let i = 0; i < added.length; i += 32) {
+        localHashes.push(
+          ...(await Promise.all(
+            added
+              .slice(i, i + 32)
+              .map((w) => csvUndoHash(readCompletedWorkout(w))),
+          )),
+        );
+      }
+      if (
+        this.snapshot.data !== data ||
+        this.pendingSetData ||
+        this.snapshot.error
+      )
+        throw new AppError(
+          'backup_busy',
+          'Workout history changed during import.',
+        );
       const saved = await this.repository.saveVerified(
         withWorkoutSetSchema({
           ...data,
@@ -862,6 +898,7 @@ export class WorkoutStore {
           csvImportBatch: {
             id: createWorkoutSnapshotId(),
             workoutIds: added.map(({ id }) => id),
+            localHashes,
           },
         }),
       );
@@ -887,7 +924,8 @@ export class WorkoutStore {
         error ||
         this.pendingSetData ||
         latest !== data ||
-        data.csvImportBatch?.id !== batchId
+        data.csvImportBatch?.id !== batchId ||
+        !data.csvImportBatch.localHashes
       )
         throw new AppError(
           'backup_busy',
@@ -895,29 +933,37 @@ export class WorkoutStore {
         );
     };
     check();
-    const batch = new Set(data.csvImportBatch?.workoutIds);
-    const removed = data.history.filter(
-      ({ id }) => batch.has(id) && csvSourceWorkoutId(id),
+    const receipt = data.csvImportBatch!;
+    const original = new Map(
+      receipt.workoutIds.map((id, i) => [id, receipt.localHashes![i]]),
     );
-    const removedIds = new Set(removed.map(({ id }) => id));
+    const candidates = data.history.filter(
+      ({ id }) => original.has(id) && csvSourceWorkoutId(id),
+    );
+    const removedIds = new Set<string>();
     const undone = new Map(
       (data.csvUndoneWorkouts ?? []).map((entry) => [entry.id, entry]),
     );
-    // eslint-disable-next-line @typescript-eslint/no-require-imports -- Load native crypto only for an explicitly confirmed undo.
-    const crypto = require('expo-crypto') as typeof import('expo-crypto');
-    for (let i = 0; i < removed.length; i += 32) {
+    for (let i = 0; i < candidates.length; i += 32) {
       const entries = await Promise.all(
-        removed.slice(i, i + 32).map(async (workout) => ({
-          id: workout.id,
-          hash: (
-            await crypto.digestStringAsync(
-              crypto.CryptoDigestAlgorithm.SHA256,
-              canonicalHistoryJson(encodeHistoryWorkout(workout)),
-            )
-          ).toLowerCase(),
-        })),
+        candidates.slice(i, i + 32).map(async (workout) => {
+          if (
+            (await csvUndoHash(readCompletedWorkout(workout))) !==
+            original.get(workout.id)
+          )
+            return null;
+          return {
+            id: workout.id,
+            hash: await csvUndoHash(encodeHistoryWorkout(workout)),
+            importVerified: true as const,
+          };
+        }),
       );
-      for (const entry of entries) undone.set(entry.id, entry);
+      for (const entry of entries) {
+        if (!entry) continue;
+        removedIds.add(entry.id);
+        undone.set(entry.id, entry);
+      }
     }
     check();
     const next = {
@@ -936,7 +982,7 @@ export class WorkoutStore {
           'CSV import undo could not be verified after saving.',
         );
       this.publish({ data: saved.data, error: '' });
-      return removed.length;
+      return removedIds.size;
     } finally {
       this.publish({ busy: false });
     }

@@ -1,7 +1,7 @@
 export default {
   'csv.undoImport': '마지막 CSV 가져오기 실행 취소',
   'csv.undoQuestion':
-    '이번 가져오기로 추가한 운동 기록({{count}}개)과 클라우드 백업에 있는 변경되지 않은 복사본을 삭제할까요?',
+    '이번 CSV 가져오기의 운동(총 {{count}}개) 중 수정되지 않은 운동과 수정되지 않은 클라우드 사본만 삭제할까요?',
   'csv.undoDone':
     'CSV 가져오기를 실행 취소했습니다. 삭제한 운동 기록: {{count}}개.',
   'csv.match': '운동 종목 매칭',

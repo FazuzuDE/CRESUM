@@ -1,7 +1,7 @@
 export default {
   'csv.undoImport': 'Buat asal import CSV terakhir',
   'csv.undoQuestion':
-    'Buang senaman yang ditambah melalui import ini ({{count}}) serta salinannya yang tidak berubah dalam sandaran awan?',
+    'Alih keluar hanya latihan yang tidak diubah daripada import CSV ini (jumlah {{count}}), termasuk salinan awan yang tidak diubah?',
   'csv.undoDone': 'Import CSV dibuat asal. Senaman yang dibuang: {{count}}.',
   'csv.match': 'Padankan senaman',
   'csv.matchNeeded': 'Padankan atau langkau setiap senaman sebelum mengimport.',

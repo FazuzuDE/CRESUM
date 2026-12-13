@@ -1,7 +1,7 @@
 export default {
   'csv.undoImport': 'Laatste CSV-import ongedaan maken',
   'csv.undoQuestion':
-    'De door deze import toegevoegde trainingen ({{count}}) en hun ongewijzigde kopieën in de cloudback-up verwijderen?',
+    'Alleen ongewijzigde trainingen uit deze CSV-import ({{count}} in totaal) verwijderen, inclusief ongewijzigde kopieën in de cloud?',
   'csv.undoDone':
     'CSV-import ongedaan gemaakt. Verwijderde trainingen: {{count}}.',
   'csv.match': 'Oefeningen koppelen',

@@ -1,6 +1,11 @@
 import { createHash } from 'crypto';
 import { HistoryCoordinator } from '../sync/history-coordinator';
-import { HISTORY_LEDGER_KEY, HISTORY_PAUSE_KEY } from '../sync/history-ledger';
+import {
+  canonicalHistoryJson,
+  HISTORY_LEDGER_KEY,
+  HISTORY_PAUSE_KEY,
+} from '../sync/history-ledger';
+import { encodeHistoryWorkout } from '../sync/history-mapper';
 import { SyncRepository } from '../sync/repository';
 import { SYNC_METADATA_KEY } from '../sync/storage';
 import { HistoryProtocolError, type HistoryPage } from '../sync/history-rpc';
@@ -649,3 +654,119 @@ it.each(['first pull', 'later page'])(
     expect(x.store.getSnapshot().data.history[0].name).toBe('local');
   },
 );
+
+it('keeps already-pulled and local-only edits when undoing the import batch', async () => {
+  const x = await setup();
+  const imported = ['c', 'd', 'e'].map((digit, index) => {
+    const startedAt = (index + 3) * 60_000;
+    return {
+      start: { wallTime: startedAt, offsetMinutes: 0 },
+      workout: {
+        ...w('csv1-' + digit.repeat(64)),
+        startedAt,
+        finishedAt: startedAt + 20,
+      },
+    };
+  });
+  const [remote, local, unchanged] = imported.map(({ workout }) => workout);
+  await x.store.appendCsvHistory(imported);
+  await x.engine.setAccount('A', x.server.api('A'));
+  await x.engine.enable();
+  const revised = { ...remote, name: 'Already synced edit' };
+  x.server.seed('A', revised);
+  await x.engine.request(true);
+  expect(x.store.getSnapshot().data.history).toContainEqual(revised);
+  expect(await x.store.setSessionEffort(local.id, 8)).toBe(true);
+  const reopened = new WorkoutStore(new WorkoutRepository(x.storage));
+  await reopened.load();
+  await expect(
+    reopened.undoCsvImport(
+      reopened.getSnapshot().data.csvImportBatch!.id,
+      () => true,
+    ),
+  ).resolves.toBe(1);
+  const persisted = new WorkoutStore(new WorkoutRepository(x.storage));
+  await persisted.load();
+  expect(persisted.getSnapshot().data.history).toEqual([
+    w('local'),
+    revised,
+    { ...local, effort: 8 },
+  ]);
+  expect(
+    persisted.getSnapshot().data.csvUndoneWorkouts?.map(({ id }) => id),
+  ).toEqual([unchanged.id]);
+  const sync = new HistoryCoordinator({
+    storage: x.storage,
+    store: persisted,
+    makeId: x.makeId,
+    digest,
+    isCurrent: () => true,
+  });
+  await sync.setAccount('A', x.server.api('A'));
+  await sync.request(true);
+  expect(x.server.rows.get('A')?.get(remote.id)).toEqual({
+    workout: revised,
+    revision: 2,
+  });
+  expect(x.server.rows.get('A')?.get(local.id)?.workout).toEqual(local);
+  expect(x.server.rows.get('A')?.get(unchanged.id)).toEqual({
+    workout: null,
+    revision: 2,
+  });
+});
+
+it('does not undo a legacy ID-only import or publish an unverified legacy deletion', async () => {
+  const x = await setup();
+  const id = 'csv1-' + 'f'.repeat(64);
+  const old = {
+    ...w(id, 'Legacy CSV workout'),
+    startedAt: 60_000,
+    finishedAt: 60_020,
+  };
+  await x.store.appendCsvHistory([
+    { start: { wallTime: 60_000, offsetMinutes: 0 }, workout: old },
+  ]);
+  await x.engine.setAccount('A', x.server.api('A'));
+  await x.engine.enable();
+
+  const repository = new WorkoutRepository(x.storage);
+  const state = x.store.getSnapshot().data;
+  const receipt = state.csvImportBatch!;
+  const legacy = { id: receipt.id, workoutIds: receipt.workoutIds };
+  await repository.save({ ...state, csvImportBatch: legacy });
+  const reopened = new WorkoutStore(repository);
+  await reopened.load();
+  await expect(
+    reopened.undoCsvImport(legacy.id, () => true),
+  ).rejects.toMatchObject({ code: 'backup_busy' });
+  expect(reopened.getSnapshot().data.history).toContainEqual(old);
+
+  // The old format could persist a deletion request after hashing an edited
+  // record at undo time. Even a matching cloud fingerprint is not proof.
+  await repository.save({
+    ...state,
+    history: state.history.filter((workout) => workout.id !== id),
+    csvImportBatch: undefined,
+    csvUndoneWorkouts: [
+      {
+        id,
+        hash: await digest(canonicalHistoryJson(encodeHistoryWorkout(old))),
+      },
+    ],
+  });
+  const persisted = new WorkoutStore(repository);
+  await persisted.load();
+  const sync = new HistoryCoordinator({
+    storage: x.storage,
+    store: persisted,
+    makeId: x.makeId,
+    digest,
+    isCurrent: () => true,
+  });
+  await sync.setAccount('A', x.server.api('A'));
+  await sync.request(true);
+  expect(x.server.rows.get('A')?.get(id)).toEqual({
+    workout: old,
+    revision: 1,
+  });
+});

@@ -529,7 +529,14 @@ function normalize(value: unknown, legacy = false): WorkoutState {
         (id) => typeof id === 'string' && csvSourceWorkoutId(id),
       ) ||
       new Set(csvImportBatch.workoutIds).size !==
-        csvImportBatch.workoutIds.length)
+        csvImportBatch.workoutIds.length ||
+      (csvImportBatch.localHashes !== undefined &&
+        (!Array.isArray(csvImportBatch.localHashes) ||
+          csvImportBatch.localHashes.length !==
+            csvImportBatch.workoutIds.length ||
+          !csvImportBatch.localHashes.every(
+            (hash) => typeof hash === 'string' && /^[a-f0-9]{64}$/.test(hash),
+          ))))
   )
     return invalid();
   if (
@@ -541,7 +548,8 @@ function normalize(value: unknown, legacy = false): WorkoutState {
           typeof entry.id === 'string' &&
           csvSourceWorkoutId(entry.id) &&
           typeof entry.hash === 'string' &&
-          /^[a-f0-9]{64}$/.test(entry.hash),
+          /^[a-f0-9]{64}$/.test(entry.hash) &&
+          (entry.importVerified === undefined || entry.importVerified === true),
       ) ||
       new Set(csvUndoneWorkouts.map((entry) => entry.id)).size !==
         csvUndoneWorkouts.length)
@@ -575,15 +583,21 @@ function normalize(value: unknown, legacy = false): WorkoutState {
           csvImportBatch: {
             id: csvImportBatch.id as string,
             workoutIds: [...(csvImportBatch.workoutIds as string[])],
+            ...(csvImportBatch.localHashes === undefined
+              ? {}
+              : { localHashes: [...(csvImportBatch.localHashes as string[])] }),
           },
         }),
     ...(csvUndoneWorkouts === undefined
       ? {}
       : {
-          csvUndoneWorkouts: csvUndoneWorkouts.map(({ id, hash }) => ({
-            id,
-            hash,
-          })),
+          csvUndoneWorkouts: csvUndoneWorkouts.map(
+            ({ id, hash, importVerified }) => ({
+              id,
+              hash,
+              ...(importVerified === true ? { importVerified: true } : {}),
+            }),
+          ),
         }),
     ...(gyms === undefined ? {} : { gyms }),
     ...(deloadWeeks === undefined ? {} : { deloadWeeks }),

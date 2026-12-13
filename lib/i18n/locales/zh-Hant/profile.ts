@@ -1,7 +1,7 @@
 export default {
   'csv.undoImport': '復原上次 CSV 匯入',
   'csv.undoQuestion':
-    '要刪除這次匯入的訓練（{{count}} 筆）及雲端備份中未變更的副本嗎？',
+    '這次 CSV 匯入共有 {{count}} 筆訓練紀錄。只刪除未修改的訓練紀錄及其未修改的雲端副本嗎？',
   'csv.undoDone': '已復原 CSV 匯入。已刪除 {{count}} 筆訓練紀錄。',
   'csv.match': '配對動作',
   'csv.matchNeeded': '匯入前，請配對或略過每個動作。',

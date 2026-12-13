@@ -1,7 +1,7 @@
 export default {
   'csv.undoImport': 'Desfazer a última importação de CSV',
   'csv.undoQuestion':
-    'Remover os treinos adicionados nessa importação ({{count}}) e as cópias sem alterações no backup na nuvem?',
+    'Remover apenas os treinos não alterados desta importação CSV ({{count}} no total), incluindo as cópias não alteradas na nuvem?',
   'csv.undoDone': 'Importação de CSV desfeita. Treinos removidos: {{count}}.',
   'csv.match': 'Associar exercícios',
   'csv.matchNeeded': 'Associe ou pule cada exercício antes de importar.',

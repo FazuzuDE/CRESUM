@@ -1,7 +1,7 @@
 export default {
   'csv.undoImport': 'Vrátiť posledný import CSV',
   'csv.undoQuestion':
-    'Odstrániť tréningy pridané týmto importom ({{count}}) a ich nezmenené kópie z cloudovej zálohy?',
+    'Odstrániť len nezmenené tréningy z tohto importu CSV (spolu {{count}}), vrátane nezmenených kópií v cloude?',
   'csv.undoDone': 'Import CSV bol vrátený. Odstránené tréningy: {{count}}.',
   'csv.match': 'Priradiť cviky',
   'csv.matchNeeded': 'Pred importom každý cvik priraďte alebo preskočte.',

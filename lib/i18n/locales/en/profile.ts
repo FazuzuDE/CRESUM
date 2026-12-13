@@ -1,7 +1,7 @@
 export default {
   'csv.undoImport': 'Undo last CSV import',
   'csv.undoQuestion':
-    'Remove the workouts added by this import ({{count}}) and any unchanged copies in your cloud backup?',
+    'Remove only unchanged workouts from this CSV import ({{count}} workouts), including unchanged cloud copies?',
   'csv.undoDone': 'CSV import undone. Workouts removed: {{count}}.',
   'csv.match': 'Match exercises',
   'csv.matchNeeded': 'Match or skip each exercise before importing.',

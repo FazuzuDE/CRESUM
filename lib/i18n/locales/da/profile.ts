@@ -1,7 +1,7 @@
 export default {
   'csv.undoImport': 'Fortryd seneste CSV-import',
   'csv.undoQuestion':
-    'Fjern de træninger, der blev tilføjet ved denne import ({{count}}), og deres uændrede kopier i sikkerhedskopien i skyen?',
+    'Vil du kun fjerne uændrede træninger fra denne CSV-import ({{count}} i alt), inklusive uændrede kopier i skyen?',
   'csv.undoDone': 'CSV-import fortrudt. Fjernede træninger: {{count}}.',
   'csv.match': 'Match øvelser',
   'csv.matchNeeded': 'Match eller spring hver øvelse over, før du importerer.',

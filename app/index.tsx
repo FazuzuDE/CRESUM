@@ -1245,7 +1245,7 @@ function AppContent({
   );
   const cloud = useHistorySync(account, store);
   const csvUndoBatch = useMemo(() => {
-    if (!data.csvImportBatch) return undefined;
+    if (!data.csvImportBatch?.localHashes) return undefined;
     const ids = new Set(data.csvImportBatch.workoutIds);
     return {
       id: data.csvImportBatch.id,

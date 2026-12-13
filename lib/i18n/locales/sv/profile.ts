@@ -1,7 +1,7 @@
 export default {
   'csv.undoImport': 'Ångra den senaste CSV-importen',
   'csv.undoQuestion':
-    'Ta bort passen som lades till vid importen ({{count}}) och deras oförändrade kopior i molnets säkerhetskopia?',
+    'Vill du bara ta bort oförändrade träningspass från den här CSV-importen ({{count}} totalt), inklusive oförändrade kopior i molnet?',
   'csv.undoDone': 'CSV-importen ångrades. Borttagna pass: {{count}}.',
   'csv.match': 'Matcha övningar',
   'csv.matchNeeded': 'Matcha eller hoppa över varje övning före import.',

@@ -169,8 +169,12 @@ export type LibraryExercise = {
 };
 
 export type WorkoutState = {
-  csvImportBatch?: { id: string; workoutIds: string[] };
-  csvUndoneWorkouts?: { id: string; hash: string }[];
+  csvImportBatch?: {
+    id: string;
+    workoutIds: string[];
+    localHashes?: string[];
+  };
+  csvUndoneWorkouts?: { id: string; hash: string; importVerified?: true }[];
   gyms?: GymProfiles;
   deloadWeeks?: DeloadWeek[];
   schemaVersion: 1 | 2;

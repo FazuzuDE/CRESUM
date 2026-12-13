@@ -256,7 +256,11 @@ it('undoes only the last successful batch after restart and permits a later reim
   expect(reloaded.getSnapshot().data.activeWorkout?.id).toBe(activeWorkout.id);
   expect(reloaded.getSnapshot().data.csvImportBatch).toBeUndefined();
   expect(reloaded.getSnapshot().data.csvUndoneWorkouts).toEqual([
-    { id: second[0].workout.id, hash: expect.stringMatching(/^[a-f0-9]{64}$/) },
+    {
+      id: second[0].workout.id,
+      hash: expect.stringMatching(/^[a-f0-9]{64}$/),
+      importVerified: true,
+    },
   ]);
   await expect(
     reloaded.undoCsvImport(latestBatch, () => true),
