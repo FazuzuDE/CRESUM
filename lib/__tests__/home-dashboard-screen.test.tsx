@@ -236,7 +236,7 @@ it.each([
       expect(
         markers.filter(
           (node: { props: { style: StyleProp<ViewStyle> } }) =>
-            StyleSheet.flatten(node.props.style).backgroundColor ===
+            StyleSheet.flatten(node.props.style)?.backgroundColor ===
             theme.primary,
         ),
       ).toHaveLength(1);
