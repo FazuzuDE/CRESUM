@@ -1,4 +1,12 @@
 export default {
+  'csv.match': '운동 종목 매칭',
+  'csv.matchNeeded': '가져오기 전에 각 운동을 매칭하거나 건너뛰세요.',
+  'csv.skippedRows': '건너뛴 행',
+  'csv.units': '단위가 표시되지 않은 무게의 단위',
+  'csv.importScope':
+    '무게, 반복 횟수, 지원되는 유산소 시간을 가져옵니다. 메모, RPE, 거리는 미리보기에 남습니다.',
+  'csv.timezone': '시간 오프셋이 없는 날짜는 이 기기의 시간대를 사용합니다.',
+  'csv.skippedExercise': '건너뜀',
   'csv.preview': 'CSV 미리보기',
   'csv.choose': 'Hevy 또는 Strong CSV 선택',
   'csv.readOnly': '미리보기만 합니다. 운동 기록은 변경되지 않습니다.',

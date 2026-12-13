@@ -1,4 +1,13 @@
 export default {
+  'csv.match': 'Matcha övningar',
+  'csv.matchNeeded': 'Matcha eller hoppa över varje övning före import.',
+  'csv.skippedRows': 'Överhoppade rader',
+  'csv.units': 'Enhet för vikter utan angiven enhet',
+  'csv.importScope':
+    'Vikter, repetitioner och konditionstider som stöds importeras. Anteckningar, RPE och distans finns kvar i förhandsgranskningen.',
+  'csv.timezone':
+    'Datum utan tidsförskjutning använder den här enhetens tidszon.',
+  'csv.skippedExercise': 'Överhoppad',
   'csv.preview': 'Förhandsgranskning av CSV',
   'csv.choose': 'Välj en CSV från Hevy eller Strong',
   'csv.readOnly': 'Endast förhandsgranskning. Din historik ändras inte.',

@@ -1,4 +1,13 @@
 export default {
+  'csv.match': 'Vincular ejercicios',
+  'csv.matchNeeded': 'Vincula u omite cada ejercicio antes de importar.',
+  'csv.skippedRows': 'Filas omitidas',
+  'csv.units': 'Unidad para pesos sin unidad indicada',
+  'csv.importScope':
+    'Se importan los pesos, las repeticiones y los tiempos de cardio compatibles. Las notas, el RPE y la distancia quedan en la vista previa.',
+  'csv.timezone':
+    'Las fechas sin desfase usan la zona horaria de este dispositivo.',
+  'csv.skippedExercise': 'Omitido',
   'csv.preview': 'Vista previa del CSV',
   'csv.choose': 'Elegir un CSV de Hevy o Strong',
   'csv.readOnly': 'Solo vista previa. Tu historial no cambia.',

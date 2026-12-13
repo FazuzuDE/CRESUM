@@ -1,6 +1,7 @@
-import { Text } from 'react-native';
+import { Text, TextInput } from 'react-native';
 import { ProfileSettings } from '../../components/ProfileSettings';
 import { AppButton } from '../../components/AppButton';
+import { Confirmation } from '../../components/Confirmation';
 import { isPressable } from './pressable';
 import { pickBackupFile } from '../backup-files';
 import { pickWorkoutCsv } from '../workout-csv-file';
@@ -11,6 +12,15 @@ import { defaultTemplates, exerciseLibrary } from '../workout-catalog';
 const { act, create } = jest.requireActual('react-test-renderer');
 jest.mock('../backup-files', () => ({ pickBackupFile: jest.fn() }));
 jest.mock('../workout-csv-file', () => ({ pickWorkoutCsv: jest.fn() }));
+jest.mock('expo-crypto', () => ({
+  ...jest.requireActual('expo-crypto'),
+  digestStringAsync: async (_algorithm: string, value: string) =>
+    jest
+      .requireActual('node:crypto')
+      .createHash('sha256')
+      .update(value)
+      .digest('hex'),
+}));
 jest.mock('react-native-safe-area-context', () => ({
   SafeAreaView: jest.requireActual('react-native').View,
 }));
@@ -192,5 +202,79 @@ it('opens CSV preview from Profile during an active workout without invoking his
   );
   expect(onImport).not.toHaveBeenCalled();
   expect(onRestore).not.toHaveBeenCalled();
+  act(() => view.unmount());
+});
+
+it('requires a match, unit selection and explicit confirmation before committing CSV history', async () => {
+  const onCsvImport = jest.fn(async () => ({ added: 1, duplicates: 0 }));
+  jest.mocked(pickWorkoutCsv).mockResolvedValueOnce({
+    name: 'strong.csv',
+    text: [
+      'Date,Workout Name,Exercise Name,Set Order,Weight,Reps',
+      '2026-07-15 09:52:00,Upper,Custom row,1,25,8',
+    ].join('\n'),
+  });
+  let view: any;
+  await act(async () => {
+    view = create(
+      <ProfileSettings
+        templates={[...defaultTemplates]}
+        busy={false}
+        createTemplate={jest.fn()}
+        updateTemplate={jest.fn()}
+        deleteTemplate={jest.fn()}
+        backup={{
+          disabled: false,
+          hasActiveWorkout: false,
+          onExport: jest.fn(),
+          onRestore: jest.fn(),
+          onCsvImport,
+        }}
+      />,
+    );
+  });
+  act(() => button(view, 'Backup & restore').props.onPress());
+  act(() => button(view, 'CSV preview').props.onPress());
+  await act(async () =>
+    button(view, 'Choose a Hevy or Strong CSV').props.onPress(),
+  );
+  act(() => button(view, 'Match exercises').props.onPress());
+  expect(button(view, 'Import 0 workouts').props.disabled).toBe(true);
+  act(() => button(view, 'Custom row').props.onPress());
+  act(() =>
+    view.root
+      .findAllByType(TextInput)
+      .find((node: any) => typeof node.props.onChangeText === 'function')
+      .props.onChangeText('seated cable row'),
+  );
+  act(() => button(view, 'Seated Cable Row').props.onPress());
+  expect(button(view, 'Import 0 workouts').props.disabled).toBe(true);
+  act(() => button(view, 'lb').props.onPress());
+  act(() => button(view, 'Import 1 workout').props.onPress());
+  expect(onCsvImport).not.toHaveBeenCalled();
+  const confirmation = () =>
+    view.root
+      .findAllByType(Confirmation)
+      .find((node: any) => node.props.visible);
+  act(() => confirmation().props.onCancel());
+  expect(onCsvImport).not.toHaveBeenCalled();
+  act(() => button(view, 'Import 1 workout').props.onPress());
+  await act(async () => confirmation().props.onConfirm());
+  expect(onCsvImport).toHaveBeenCalledTimes(1);
+  expect(onCsvImport).toHaveBeenCalledWith([
+    expect.objectContaining({
+      workout: expect.objectContaining({
+        exercises: [
+          expect.objectContaining({
+            libraryId: 'seated-cable-row',
+            sets: [
+              expect.objectContaining({ weight: '11.33980925', reps: '8' }),
+            ],
+          }),
+        ],
+      }),
+    }),
+  ]);
+  expect(text(view)).toContain('1 workout imported');
   act(() => view.unmount());
 });

@@ -1,5 +1,4 @@
 import type { WorkoutSession } from './workout-model';
-import { captureWorkoutTime } from './workout-time';
 
 export const MAX_WORKOUT_CSV_BYTES = 20 * 1024 * 1024;
 const MAX_RECORDS = 250_000;
@@ -11,7 +10,7 @@ export class WorkoutCsvError extends Error {
 }
 
 type CsvRecord = { line: number; fields: string[]; malformed: boolean };
-type CsvWorkoutStart = { wallTime: number; offsetMinutes?: number };
+export type CsvWorkoutStart = { wallTime: number; offsetMinutes?: number };
 type WeightUnit = 'kg' | 'lb';
 type DistanceUnit = 'm' | 'km' | 'mi';
 type SetType = 'normal' | 'warmup' | 'dropset' | 'failure';
@@ -31,12 +30,14 @@ export type CsvWorkoutSet = {
   rpe?: number;
   notes?: string;
   superset?: string;
+  repeated?: true;
 };
 
 export type CsvWorkout = {
   line: number;
   title: string;
   start: CsvWorkoutStart;
+  end?: CsvWorkoutStart;
   durationSeconds?: number;
   notes?: string;
   sets: CsvWorkoutSet[];
@@ -120,10 +121,38 @@ const MONTHS = [
   'nov',
   'dec',
 ];
-const cleanName = (name: string) =>
+export const csvNameKey = (name: string) =>
   name.normalize('NFKC').trim().replace(/\s+/gu, ' ').toLowerCase();
 const minuteKey = (name: string, time: number) =>
-  JSON.stringify([cleanName(name), Math.floor(time / 60_000)]);
+  JSON.stringify([csvNameKey(name), Math.floor(time / 60_000)]);
+
+export function csvHistoryIndex(history: readonly WorkoutSession[]) {
+  const wallTimes = new Set<string>();
+  const instants = new Set<string>();
+  const ids = new Set<string>();
+  const add = (session: WorkoutSession) => {
+    const offset =
+      session.startTimeContext?.utcOffsetMinutes ??
+      -new Date(session.startedAt).getTimezoneOffset();
+    if (Number.isFinite(offset))
+      wallTimes.add(
+        minuteKey(session.name, session.startedAt + offset * 60_000),
+      );
+    instants.add(minuteKey(session.name, session.startedAt));
+    ids.add(session.id);
+  };
+  history.forEach(add);
+  return {
+    add,
+    has: (title: string, start: CsvWorkoutStart, id?: string) =>
+      (id !== undefined && ids.has(id)) ||
+      (start.offsetMinutes === undefined
+        ? wallTimes.has(minuteKey(title, start.wallTime))
+        : instants.has(
+            minuteKey(title, start.wallTime - start.offsetMinutes * 60_000),
+          )),
+  };
+}
 
 function readStart(value: string): CsvWorkoutStart | undefined {
   const iso =
@@ -359,13 +388,14 @@ function adapter(source: Source, columns: string[]) {
     };
     return {
       key: JSON.stringify([
-        cleanName(title),
+        csvNameKey(title),
         start.wallTime,
         start.offsetMinutes,
         get('workout #'),
       ]),
       title,
       start,
+      end,
       durationSeconds,
       set,
       notes: get(hevy ? 'description' : 'workout notes') || undefined,
@@ -385,20 +415,7 @@ export function previewWorkoutCsv(
     string,
     { workout: CsvWorkout; setKeys: Set<string> }
   >();
-  const historyWallMinutes = new Set<string>();
-  const historyInstants = new Set<string>();
-  for (const session of history) {
-    const context =
-      session.startTimeContext ?? captureWorkoutTime(session.startedAt);
-    if (context)
-      historyWallMinutes.add(
-        minuteKey(
-          session.name,
-          session.startedAt + context.utcOffsetMinutes * 60_000,
-        ),
-      );
-    historyInstants.add(minuteKey(session.name, session.startedAt));
-  }
+  const historyIndex = csvHistoryIndex(history);
   const issues: CsvIssue[] = [];
   let count = 0;
   for (const record of rows) {
@@ -419,18 +436,14 @@ export function previewWorkoutCsv(
     }
     let group = workouts.get(row.key);
     if (!group) {
-      const { title, start, notes, durationSeconds } = row;
-      const possibleHistoryDuplicate =
-        start.offsetMinutes === undefined
-          ? historyWallMinutes.has(minuteKey(title, start.wallTime))
-          : historyInstants.has(
-              minuteKey(title, start.wallTime - start.offsetMinutes * 60_000),
-            );
+      const { title, start, end, notes, durationSeconds } = row;
+      const possibleHistoryDuplicate = historyIndex.has(title, start);
       group = {
         workout: {
           line: record.line,
           title,
           start,
+          end,
           notes,
           durationSeconds,
           sets: [],
@@ -442,16 +455,18 @@ export function previewWorkoutCsv(
       workouts.set(row.key, group);
     }
     const { line, ...set } = row.set;
+    let repeated: true | undefined;
     // Strong's non-numbered warmups and drop sets may legitimately be identical.
     if (set.order !== undefined) {
       const key = JSON.stringify(set);
       if (group.setKeys.has(key)) {
         group.workout.possibleFileDuplicate = true;
         issues.push({ line, type: 'repeated' });
+        repeated = true;
       }
       group.setKeys.add(key);
     }
-    group.workout.sets.push(row.set);
+    group.workout.sets.push(repeated ? { ...row.set, repeated } : row.set);
   }
   const grouped = [...workouts.values()].map(({ workout }) => workout);
   const sessionsByStart = new Map<string, CsvWorkout>();

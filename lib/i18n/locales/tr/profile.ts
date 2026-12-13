@@ -1,4 +1,13 @@
 export default {
+  'csv.match': 'Egzersizleri eşleştir',
+  'csv.matchNeeded': 'İçe aktarmadan önce her egzersizi eşleştir veya atla.',
+  'csv.skippedRows': 'Atlanan satırlar',
+  'csv.units': 'Birimi belirtilmeyen ağırlıklar için birim',
+  'csv.importScope':
+    'Ağırlıklar, tekrarlar ve desteklenen kardiyo süreleri içe aktarılır. Notlar, RPE ve mesafe önizlemede kalır.',
+  'csv.timezone':
+    'Saat farkı belirtilmeyen tarihler cihazın saat dilimini kullanır.',
+  'csv.skippedExercise': 'Atlandı',
   'csv.preview': 'CSV önizlemesi',
   'csv.choose': 'Hevy veya Strong CSV dosyası seç',
   'csv.readOnly': 'Yalnızca önizleme. Geçmişin değişmez.',

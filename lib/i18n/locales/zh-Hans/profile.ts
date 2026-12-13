@@ -1,4 +1,12 @@
 export default {
+  'csv.match': '匹配动作',
+  'csv.matchNeeded': '导入前，请匹配或跳过每个动作。',
+  'csv.skippedRows': '已跳过的行',
+  'csv.units': '未标注单位的重量所用单位',
+  'csv.importScope':
+    '导入重量、次数和支持的有氧时长。备注、RPE 和距离仅保留在预览中。',
+  'csv.timezone': '未注明时差的日期和时间使用此设备的时区。',
+  'csv.skippedExercise': '已跳过',
   'csv.preview': 'CSV 预览',
   'csv.choose': '选择 Hevy 或 Strong 的 CSV',
   'csv.readOnly': '仅预览，训练历史不会更改。',

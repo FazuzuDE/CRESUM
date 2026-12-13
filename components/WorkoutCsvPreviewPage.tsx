@@ -18,6 +18,10 @@ import { BrandHeader } from './BrandHeader';
 import { GlassCard } from './GlassCard';
 import { LocalizedText as Text } from './LayoutDirection';
 import { useLocalization } from './LocalizationProvider';
+import {
+  WorkoutCsvImportReview,
+  type CommitCsvHistory,
+} from './WorkoutCsvImportReview';
 
 type PreviewEntry =
   | { kind: 'workout'; workout: CsvWorkout }
@@ -26,9 +30,13 @@ type PreviewEntry =
 
 export function WorkoutCsvPreviewPage({
   history,
+  onImport,
+  disabled = false,
   onClose,
 }: {
   history: readonly WorkoutSession[];
+  onImport?: CommitCsvHistory;
+  disabled?: boolean;
   onClose: () => void;
 }) {
   const s = useStyles();
@@ -40,6 +48,7 @@ export function WorkoutCsvPreviewPage({
   const [error, setError] = useState<WorkoutCsvError['code']>();
   const [loading, setLoading] = useState(false);
   const [showIssues, setShowIssues] = useState(false);
+  const [reviewOpen, setReviewOpen] = useState(false);
   const [selected, setSelected] = useState<CsvWorkout>();
   const picking = useRef(false);
   const choose = async () => {
@@ -103,6 +112,17 @@ export function WorkoutCsvPreviewPage({
       : error === 'tooLarge'
         ? t('csv.limit')
         : t('error.backupRead');
+
+  if (preview && reviewOpen && onImport)
+    return (
+      <WorkoutCsvImportReview
+        preview={preview}
+        history={history}
+        disabled={disabled}
+        onClose={() => setReviewOpen(false)}
+        onImport={onImport}
+      />
+    );
 
   return (
     <AppFlatList
@@ -193,6 +213,13 @@ export function WorkoutCsvPreviewPage({
                       onPress={() => setShowIssues(!showIssues)}
                       secondary
                       disabled={loading}
+                    />
+                  ) : null}
+                  {onImport && file.preview.workouts.length ? (
+                    <AppButton
+                      title={t('csv.match')}
+                      onPress={() => setReviewOpen(true)}
+                      disabled={loading || disabled}
                     />
                   ) : null}
                 </GlassCard>

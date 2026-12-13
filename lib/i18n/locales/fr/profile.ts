@@ -1,4 +1,13 @@
 export default {
+  'csv.match': 'Associer les exercices',
+  'csv.matchNeeded': 'Associez ou ignorez chaque exercice avant l’importation.',
+  'csv.skippedRows': 'Lignes ignorées',
+  'csv.units': 'Unité des poids sans indication',
+  'csv.importScope':
+    'Les poids, les répétitions et les durées cardio prises en charge sont importés. Les notes, le RPE et la distance restent dans l’aperçu.',
+  'csv.timezone':
+    'Les dates sans décalage horaire utilisent le fuseau de cet appareil.',
+  'csv.skippedExercise': 'Ignoré',
   'csv.preview': 'Aperçu CSV',
   'csv.choose': 'Choisir un CSV Hevy ou Strong',
   'csv.readOnly': 'Aperçu uniquement. Votre historique reste inchangé.',

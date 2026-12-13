@@ -1,4 +1,13 @@
 export default {
+  'csv.match': 'Koble øvelser',
+  'csv.matchNeeded': 'Koble eller hopp over hver øvelse før import.',
+  'csv.skippedRows': 'Rader som hoppes over',
+  'csv.units': 'Enhet for vekter uten oppgitt enhet',
+  'csv.importScope':
+    'Vekter, repetisjoner og støttede kondisjonstider importeres. Notater, RPE og distanse blir i forhåndsvisningen.',
+  'csv.timezone':
+    'Datoer uten tidsforskyvning bruker tidssonen til denne enheten.',
+  'csv.skippedExercise': 'Hoppet over',
   'csv.preview': 'Forhåndsvisning av CSV',
   'csv.choose': 'Velg en CSV fra Hevy eller Strong',
   'csv.readOnly': 'Bare forhåndsvisning. Historikken endres ikke.',

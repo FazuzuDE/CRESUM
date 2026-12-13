@@ -1,0 +1,330 @@
+import { DEFAULT_REST_SECONDS } from './planned-exercise';
+import {
+  exerciseLibrary,
+  findExercise,
+  type ExerciseId,
+} from './exercise-library';
+import { muscleLabel } from './exercise-taxonomy';
+import { isCardioExerciseId, isCardioTimer } from './cardio-timer';
+import { storedWeight, type WeightUnit } from './weight-units';
+import { readCompletedWorkout } from './workout-repository';
+import {
+  csvHistoryIndex,
+  csvNameKey,
+  type CsvWorkout,
+  type CsvWorkoutSet,
+  type CsvWorkoutStart,
+  type WorkoutCsvPreview,
+} from './workout-csv-preview';
+import type {
+  WorkoutExercise,
+  WorkoutSession,
+  WorkoutSet,
+} from './workout-model';
+import { captureWorkoutTime } from './workout-time';
+
+type Source = WorkoutCsvPreview['source'];
+export type CsvExerciseChoices = ReadonlyMap<string, string | null>;
+
+// Exact external exercise spellings with an equipment or movement variant.
+// Fuzzy catalog search is available for user selection, never for auto-mapping.
+const exactSourceNames = new Map<string, ExerciseId>([
+  ['bench press (barbell)', 'barbell-bench-press'],
+  ['bench press (dumbbell)', 'dumbbell-bench-press'],
+  ['incline bench press (barbell)', 'incline-barbell-bench-press'],
+  ['incline bench press (dumbbell)', 'incline-dumbbell-press'],
+  ['bench press - barbell', 'barbell-bench-press'],
+  ['bench press - dumbbell', 'dumbbell-bench-press'],
+  ['squat (barbell)', 'barbell-back-squat'],
+  ['squat - barbell', 'barbell-back-squat'],
+  ['front squat (barbell)', 'barbell-front-squat'],
+  ['deadlift (barbell)', 'barbell-deadlift'],
+  ['deadlift - barbell', 'barbell-deadlift'],
+  ['romanian deadlift (barbell)', 'barbell-romanian-deadlift'],
+  ['romanian deadlift (dumbbell)', 'dumbbell-romanian-deadlift'],
+  ['sumo deadlift (barbell)', 'barbell-sumo-deadlift'],
+  ['seated row (cable)', 'seated-cable-row'],
+  [
+    'seated cable row - v grip (cable)',
+    'seated-cable-row-close-neutral-v-handle',
+  ],
+  ['lat pulldown (cable)', 'lat-pulldown'],
+  ['shoulder press (dumbbell)', 'dumbbell-shoulder-press'],
+  ['bicep curl (dumbbell)', 'dumbbell-biceps-curl'],
+  ['triceps pushdown (cable)', 'cable-triceps-pushdown'],
+]);
+
+const canonicalNames = new Map<string, ExerciseId | null>();
+for (const exercise of exerciseLibrary) {
+  const key = csvNameKey(exercise.name);
+  canonicalNames.set(key, canonicalNames.has(key) ? null : exercise.id);
+}
+
+export function csvExerciseMatch(name: string): ExerciseId | undefined {
+  const key = csvNameKey(name);
+  return exactSourceNames.get(key) ?? canonicalNames.get(key) ?? undefined;
+}
+
+const exerciseKey = (set: CsvWorkoutSet) => csvNameKey(set.exercise);
+const eligibleSet = (set: CsvWorkoutSet) =>
+  !set.repeated && ((set.reps ?? 0) > 0 || (set.seconds ?? 0) > 0);
+
+function sourceGroups(workout: CsvWorkout) {
+  const groups = new Map<string, CsvWorkoutSet[]>();
+  for (const set of workout.sets) {
+    if (!eligibleSet(set)) continue;
+    const key = exerciseKey(set);
+    const group = groups.get(key);
+    if (group) group.push(set);
+    else groups.set(key, [set]);
+  }
+  return groups;
+}
+
+type CsvHistoryDraft = {
+  sourceKey: string;
+  start: CsvWorkoutStart;
+  session: Omit<WorkoutSession, 'id'>;
+};
+
+export type CsvHistoryEntry = {
+  start: CsvWorkoutStart;
+  workout: WorkoutSession;
+};
+
+function timestamp({ wallTime, offsetMinutes }: CsvWorkoutStart) {
+  if (offsetMinutes !== undefined) {
+    return {
+      epoch: wallTime - offsetMinutes * 60_000,
+      context: { utcOffsetMinutes: offsetMinutes },
+    };
+  }
+  const date = new Date(wallTime);
+  const local = new Date(
+    date.getUTCFullYear(),
+    date.getUTCMonth(),
+    date.getUTCDate(),
+    date.getUTCHours(),
+    date.getUTCMinutes(),
+    date.getUTCSeconds(),
+  );
+  const utcOffsetMinutes = Math.round((wallTime - local.getTime()) / 60_000);
+  return { epoch: local.getTime(), context: { utcOffsetMinutes } };
+}
+
+// Expand exponent notation before using the app's exact decimal kg converter.
+function csvWeight(value: number, unit: WeightUnit): string {
+  const [mantissa, exponent] = Math.abs(value).toString().split('e');
+  const [integer, fractional = ''] = mantissa.split('.');
+  let decimal = mantissa;
+  if (exponent !== undefined) {
+    const point = integer.length + Number(exponent);
+    const digits = integer + fractional;
+    if (point <= 0) decimal = '0.' + '0'.repeat(-point) + digits;
+    else if (point >= digits.length) decimal = digits.padEnd(point, '0');
+    else decimal = digits.slice(0, point) + '.' + digits.slice(point);
+  }
+  return (value < 0 ? '-' : '') + storedWeight(decimal, unit);
+}
+
+function workoutDraft(
+  source: Source,
+  workout: CsvWorkout,
+  groups: Map<string, CsvWorkoutSet[]>,
+  choices: CsvExerciseChoices,
+  fallbackUnit?: WeightUnit,
+) {
+  const { epoch: startedAt, context: startTimeContext } = timestamp(
+    workout.start,
+  );
+  const durationMs = Math.round((workout.durationSeconds ?? 0) * 1000);
+  const finishedAt = startedAt + durationMs;
+  const exercises: WorkoutExercise[] = [];
+  let skippedRows = workout.sets.length;
+  let needsUnit = false;
+  if (
+    startedAt < 0 ||
+    !Number.isSafeInteger(finishedAt) ||
+    !Number.isFinite(new Date(finishedAt).getTime())
+  )
+    return { skippedRows, needsUnit };
+
+  for (const [key, rows] of groups) {
+    const id = choices.get(key);
+    const exercise = id ? findExercise(id) : undefined;
+    if (!exercise) continue;
+    const base = {
+      id: String(rows[0].line),
+      libraryId: exercise.id,
+      name: exercise.name,
+      muscle: muscleLabel(exercise.primaryMuscles[0]),
+    };
+    if (isCardioExerciseId(exercise.id)) {
+      const timed = rows.filter((set) => (set.seconds ?? 0) > 0);
+      const elapsedMs = Math.round(
+        timed.reduce((sum, set) => sum + set.seconds!, 0) * 1000,
+      );
+      const cardio = {
+        exerciseId: exercise.id,
+        elapsedMs,
+        goalSeconds: Math.max(15, Math.ceil(elapsedMs / 1000)),
+      };
+      if (elapsedMs > 0 && isCardioTimer(cardio)) {
+        exercises.push({ ...base, cardio, sets: [] });
+        skippedRows -= timed.length;
+      }
+      continue;
+    }
+    if (exercise.measurement && exercise.measurement !== 'repetitions')
+      continue;
+    const sets: WorkoutSet[] = [];
+    for (const row of rows) {
+      if (!row.reps || (exercise.id === 'bodyweight-step-up' && row.weight))
+        continue;
+      const unit = row.weightUnit ?? fallbackUnit;
+      if (row.weight && !unit) {
+        needsUnit = true;
+        continue;
+      }
+      sets.push({
+        id: String(row.line),
+        weight:
+          row.weight === undefined ? '' : csvWeight(row.weight, unit ?? 'kg'),
+        reps: String(row.reps),
+        completedAt: finishedAt,
+        type: row.type === 'warmup' ? 'warmup' : 'working',
+        ...(row.type === 'failure' &&
+        !exercise.perSide &&
+        row.weight !== undefined &&
+        row.weight >= 0
+          ? { performedToFailure: true as const }
+          : {}),
+      });
+    }
+    if (sets.length) {
+      exercises.push({ ...base, sets });
+      skippedRows -= sets.length;
+    }
+  }
+  if (!exercises.length) return { skippedRows, needsUnit };
+  const draft: CsvHistoryDraft = {
+    sourceKey: JSON.stringify([
+      1,
+      source,
+      csvNameKey(workout.title),
+      workout.start.wallTime,
+      workout.start.offsetMinutes,
+    ]),
+    start: workout.start,
+    session: {
+      templateId: 'csv-import',
+      name: workout.title,
+      startedAt,
+      startTimeContext,
+      finishedAt,
+      finishTimeContext:
+        workout.end?.offsetMinutes !== undefined
+          ? { utcOffsetMinutes: workout.end.offsetMinutes }
+          : workout.start.offsetMinutes === undefined
+            ? (captureWorkoutTime(finishedAt) ?? startTimeContext)
+            : startTimeContext,
+      currentExerciseIndex: 0,
+      restDurationSeconds: DEFAULT_REST_SECONDS,
+      exercises,
+    },
+  };
+  return { draft, skippedRows, needsUnit };
+}
+
+export function csvImportReview(
+  preview: WorkoutCsvPreview,
+  history: readonly WorkoutSession[],
+  overrides: CsvExerciseChoices,
+  fallbackUnit?: WeightUnit,
+) {
+  const index = csvHistoryIndex(history);
+  const choices = new Map(overrides);
+  const names = new Map<string, string>();
+  const entries: CsvHistoryDraft[] = [];
+  let duplicates = 0;
+  let skippedRows = preview.issues.filter(
+    ({ type }) => type === 'invalid',
+  ).length;
+  let needsUnit = false;
+  for (const workout of preview.workouts) {
+    if (index.has(workout.title, workout.start)) {
+      duplicates++;
+      continue;
+    }
+    const groups = sourceGroups(workout);
+    for (const [key, rows] of groups) {
+      names.set(key, rows[0].exercise);
+      const matched = csvExerciseMatch(rows[0].exercise);
+      if (!choices.has(key) && matched) choices.set(key, matched);
+    }
+    const draft = workoutDraft(
+      preview.source,
+      workout,
+      groups,
+      choices,
+      fallbackUnit,
+    );
+    skippedRows += draft.skippedRows;
+    needsUnit ||= draft.needsUnit;
+    if (draft.draft) {
+      entries.push(draft.draft);
+      index.add({ ...draft.draft.session, id: draft.draft.sourceKey });
+    }
+  }
+  const exercises = [...names].map(([key, name]) => ({
+    key,
+    name,
+    exerciseId: choices.get(key),
+  }));
+  return {
+    exercises,
+    unresolved: exercises.filter(
+      (exercise) => exercise.exerciseId === undefined,
+    ).length,
+    entries,
+    duplicates,
+    skippedRows,
+    needsUnit,
+  };
+}
+
+export async function finalizeCsvHistory(
+  drafts: readonly CsvHistoryDraft[],
+): Promise<CsvHistoryEntry[]> {
+  // Keep the native crypto boundary lazy until the user confirms an import.
+  // eslint-disable-next-line @typescript-eslint/no-require-imports
+  const crypto = require('expo-crypto') as typeof import('expo-crypto');
+  const result: CsvHistoryEntry[] = [];
+  for (let i = 0; i < drafts.length; i += 32) {
+    const batch = await Promise.all(
+      drafts.slice(i, i + 32).map(async (draft) => {
+        const id =
+          'csv1-' +
+          (await crypto.digestStringAsync(
+            crypto.CryptoDigestAlgorithm.SHA256,
+            draft.sourceKey,
+          ));
+        const workout = readCompletedWorkout({
+          ...draft.session,
+          id,
+          exercises: draft.session.exercises.map((exercise) => ({
+            ...exercise,
+            id: id + '-e-' + exercise.id,
+            sets: exercise.sets.map((set) => ({
+              ...set,
+              id: id + '-s-' + set.id,
+            })),
+          })),
+        });
+        return { start: draft.start, workout };
+      }),
+    );
+    result.push(...batch);
+  }
+  return result;
+}
