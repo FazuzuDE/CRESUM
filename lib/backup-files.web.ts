@@ -4,9 +4,12 @@ import { MAX_BACKUP_BYTES } from './local-backup';
 export async function shareBackupFile(
   text: string,
   _dialogTitle?: string,
+  format: 'json' | 'csv' = 'json',
 ): Promise<void> {
-  const blob = new Blob([text], { type: 'application/json' });
-  if (blob.size > MAX_BACKUP_BYTES)
+  const blob = new Blob([text], {
+    type: format === 'csv' ? 'text/csv;charset=utf-8' : 'application/json',
+  });
+  if (format === 'json' && blob.size > MAX_BACKUP_BYTES)
     throw new AppError(
       'backup_too_large',
       'Backup exceeds the 20 MiB file limit.',
@@ -14,7 +17,7 @@ export async function shareBackupFile(
   const url = URL.createObjectURL(blob),
     link = document.createElement('a');
   link.href = url;
-  link.download = `cresum-backup-${Date.now()}.json`;
+  link.download = `cresum-${format === 'csv' ? 'history' : 'backup'}-${Date.now()}.${format}`;
   link.click();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }

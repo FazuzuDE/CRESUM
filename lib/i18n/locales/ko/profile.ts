@@ -1,4 +1,5 @@
 export default {
+  'csv.export': '운동 기록을 CSV로 내보내기',
   'csv.undoUnavailable':
     '이 가져오기에는 원본 데이터를 확인할 수 있는 운동 기록이 없습니다.',
   'csv.undoImport': '마지막 CSV 가져오기 실행 취소',

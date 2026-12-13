@@ -36,6 +36,7 @@ export type BackupPageOptions = {
   onPolicy: (policy: BackupPolicy) => Promise<void>;
   onRetrySettings: () => Promise<void>;
   onImport: (backup: PreparedBackup) => void;
+  onCsvExport: () => void;
   onCsvImport: (
     entries: readonly CsvHistoryEntry[],
   ) => Promise<{ added: number; duplicates: number }>;
@@ -240,6 +241,14 @@ export function BackupPage({
           disabled={busy}
           onPress={backup.onExport}
         />
+        {backup.onCsvExport ? (
+          <AppButton
+            title={t('csv.export')}
+            secondary
+            disabled={busy || history.length === 0}
+            onPress={backup.onCsvExport}
+          />
+        ) : null}
         <AppButton
           title={checking ? t('backup.checkingFile') : t('backup.import')}
           secondary

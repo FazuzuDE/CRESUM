@@ -1,4 +1,5 @@
 export default {
+  'csv.export': 'व्यायामाचा इतिहास CSV म्हणून निर्यात करा',
   'csv.undoUnavailable':
     'या आयातीत मूळ डेटा पडताळता येईल असा कोणताही वर्कआउट नाही.',
   'csv.undoImport': 'शेवटची CSV आयात मागे घ्या',

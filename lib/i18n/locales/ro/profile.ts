@@ -1,4 +1,5 @@
 export default {
+  'csv.export': 'Exportă istoricul antrenamentelor în format CSV',
   'csv.undoUnavailable':
     'Acest import nu conține antrenamente ale căror date originale pot fi verificate.',
   'csv.undoImport': 'Anulează ultimul import CSV',

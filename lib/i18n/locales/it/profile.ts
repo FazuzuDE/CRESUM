@@ -1,4 +1,5 @@
 export default {
+  'csv.export': 'Esporta la cronologia degli allenamenti in CSV',
   'csv.undoUnavailable':
     'Questa importazione non contiene allenamenti di cui si possano verificare i dati originali.',
   'csv.undoImport': 'Annulla l’ultima importazione CSV',

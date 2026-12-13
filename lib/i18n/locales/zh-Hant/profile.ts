@@ -1,4 +1,5 @@
 export default {
+  'csv.export': '將訓練紀錄匯出為 CSV',
   'csv.undoUnavailable': '這次匯入沒有可核對原始資料的訓練紀錄。',
   'csv.undoImport': '復原上次 CSV 匯入',
   'csv.undoQuestion':

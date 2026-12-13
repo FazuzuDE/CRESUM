@@ -1,4 +1,5 @@
 export default {
+  'csv.export': 'ورزشوں کی تاریخ CSV میں برآمد کریں',
   'csv.undoUnavailable':
     'اس درآمد میں کوئی ایسی ورزش نہیں جس کے اصل ڈیٹا کی تصدیق کی جا سکے۔',
   'csv.undoImport': 'آخری CSV درآمد واپس لیں',

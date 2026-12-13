@@ -8842,5 +8842,325 @@
     "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
     "kind": "diagnostic",
     "reason": "Storage diagnostic presented through a localized application error."
+  },
+  {
+    "file": "lib/backup-files.ts",
+    "line": 20,
+    "text": "`cresum-${format === 'csv' ? 'history' : 'backup'}-${Date.now()}-${Math.random().toString(36).slice(2, 8)}.${format}`",
+    "context": "TemplateExpression/NewExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "File naming or MIME metadata for the JSON and CSV sharing adapters."
+  },
+  {
+    "file": "lib/backup-files.ts",
+    "line": 20,
+    "text": "history",
+    "context": "StringLiteral/ConditionalExpression/TemplateSpan/TemplateExpression/NewExpression",
+    "kind": "internal",
+    "reason": "File naming or MIME metadata for the JSON and CSV sharing adapters."
+  },
+  {
+    "file": "lib/backup-files.ts",
+    "line": 20,
+    "text": "backup",
+    "context": "StringLiteral/ConditionalExpression/TemplateSpan/TemplateExpression/NewExpression",
+    "kind": "internal",
+    "reason": "File naming or MIME metadata for the JSON and CSV sharing adapters."
+  },
+  {
+    "file": "lib/backup-files.ts",
+    "line": 31,
+    "text": "text/csv",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:mimeType/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "File naming or MIME metadata for the JSON and CSV sharing adapters."
+  },
+  {
+    "file": "lib/backup-files.ts",
+    "line": 33,
+    "text": "public.comma-separated-values-text",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:UTI/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "File naming or MIME metadata for the JSON and CSV sharing adapters."
+  },
+  {
+    "file": "lib/backup-files.ts",
+    "line": 33,
+    "text": "public.json",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:UTI/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "File naming or MIME metadata for the JSON and CSV sharing adapters."
+  },
+  {
+    "file": "lib/backup-files.web.ts",
+    "line": 10,
+    "text": "text/csv;charset=utf-8",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:type/ObjectLiteralExpression/NewExpression",
+    "kind": "internal",
+    "reason": "File naming or MIME metadata for the JSON and CSV sharing adapters."
+  },
+  {
+    "file": "lib/backup-files.web.ts",
+    "line": 20,
+    "text": "`cresum-${format === 'csv' ? 'history' : 'backup'}-${Date.now()}.${format}`",
+    "context": "TemplateExpression/BinaryExpression/ExpressionStatement/Block/FunctionDeclaration",
+    "kind": "internal",
+    "reason": "File naming or MIME metadata for the JSON and CSV sharing adapters."
+  },
+  {
+    "file": "lib/backup-files.web.ts",
+    "line": 20,
+    "text": "history",
+    "context": "StringLiteral/ConditionalExpression/TemplateSpan/TemplateExpression/BinaryExpression",
+    "kind": "internal",
+    "reason": "File naming or MIME metadata for the JSON and CSV sharing adapters."
+  },
+  {
+    "file": "lib/backup-files.web.ts",
+    "line": 20,
+    "text": "backup",
+    "context": "StringLiteral/ConditionalExpression/TemplateSpan/TemplateExpression/BinaryExpression",
+    "kind": "internal",
+    "reason": "File naming or MIME metadata for the JSON and CSV sharing adapters."
+  },
+  {
+    "file": "lib/workout-csv-export.ts",
+    "line": 7,
+    "text": "workout_id",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable workout history CSV field name or row type."
+  },
+  {
+    "file": "lib/workout-csv-export.ts",
+    "line": 8,
+    "text": "workout_name",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable workout history CSV field name or row type."
+  },
+  {
+    "file": "lib/workout-csv-export.ts",
+    "line": 9,
+    "text": "started_at_utc",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable workout history CSV field name or row type."
+  },
+  {
+    "file": "lib/workout-csv-export.ts",
+    "line": 10,
+    "text": "start_utc_offset_minutes",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable workout history CSV field name or row type."
+  },
+  {
+    "file": "lib/workout-csv-export.ts",
+    "line": 11,
+    "text": "start_time_zone",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable workout history CSV field name or row type."
+  },
+  {
+    "file": "lib/workout-csv-export.ts",
+    "line": 12,
+    "text": "finished_at_utc",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable workout history CSV field name or row type."
+  },
+  {
+    "file": "lib/workout-csv-export.ts",
+    "line": 13,
+    "text": "finish_utc_offset_minutes",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable workout history CSV field name or row type."
+  },
+  {
+    "file": "lib/workout-csv-export.ts",
+    "line": 14,
+    "text": "finish_time_zone",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable workout history CSV field name or row type."
+  },
+  {
+    "file": "lib/workout-csv-export.ts",
+    "line": 15,
+    "text": "workout_effort",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable workout history CSV field name or row type."
+  },
+  {
+    "file": "lib/workout-csv-export.ts",
+    "line": 16,
+    "text": "exercise_snapshot_id",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable workout history CSV field name or row type."
+  },
+  {
+    "file": "lib/workout-csv-export.ts",
+    "line": 17,
+    "text": "exercise_library_id",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable workout history CSV field name or row type."
+  },
+  {
+    "file": "lib/workout-csv-export.ts",
+    "line": 18,
+    "text": "exercise_name",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable workout history CSV field name or row type."
+  },
+  {
+    "file": "lib/workout-csv-export.ts",
+    "line": 19,
+    "text": "row_type",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable workout history CSV field name or row type."
+  },
+  {
+    "file": "lib/workout-csv-export.ts",
+    "line": 20,
+    "text": "set_id",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable workout history CSV field name or row type."
+  },
+  {
+    "file": "lib/workout-csv-export.ts",
+    "line": 21,
+    "text": "set_number",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable workout history CSV field name or row type."
+  },
+  {
+    "file": "lib/workout-csv-export.ts",
+    "line": 22,
+    "text": "drop_segment_id",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable workout history CSV field name or row type."
+  },
+  {
+    "file": "lib/workout-csv-export.ts",
+    "line": 23,
+    "text": "drop_segment_number",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable workout history CSV field name or row type."
+  },
+  {
+    "file": "lib/workout-csv-export.ts",
+    "line": 24,
+    "text": "set_type",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable workout history CSV field name or row type."
+  },
+  {
+    "file": "lib/workout-csv-export.ts",
+    "line": 25,
+    "text": "completed_at_utc",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable workout history CSV field name or row type."
+  },
+  {
+    "file": "lib/workout-csv-export.ts",
+    "line": 26,
+    "text": "weight_kg",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable workout history CSV field name or row type."
+  },
+  {
+    "file": "lib/workout-csv-export.ts",
+    "line": 27,
+    "text": "reps",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable workout history CSV field name or row type."
+  },
+  {
+    "file": "lib/workout-csv-export.ts",
+    "line": 28,
+    "text": "other_side_reps",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable workout history CSV field name or row type."
+  },
+  {
+    "file": "lib/workout-csv-export.ts",
+    "line": 29,
+    "text": "performed_to_failure",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable workout history CSV field name or row type."
+  },
+  {
+    "file": "lib/workout-csv-export.ts",
+    "line": 30,
+    "text": "observed_rest_after_ms",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable workout history CSV field name or row type."
+  },
+  {
+    "file": "lib/workout-csv-export.ts",
+    "line": 31,
+    "text": "cardio_duration_ms",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable workout history CSV field name or row type."
+  },
+  {
+    "file": "lib/workout-csv-export.ts",
+    "line": 92,
+    "text": "set",
+    "context": "StringLiteral/ArrayLiteralExpression/CallExpression/CallExpression/ExpressionStatement",
+    "kind": "internal",
+    "reason": "Stable workout history CSV field name or row type."
+  },
+  {
+    "file": "lib/workout-csv-export.ts",
+    "line": 112,
+    "text": "drop_segment",
+    "context": "StringLiteral/ArrayLiteralExpression/CallExpression/CallExpression/ExpressionStatement",
+    "kind": "internal",
+    "reason": "Stable workout history CSV field name or row type."
+  },
+  {
+    "file": "lib/workout-csv-export.ts",
+    "line": 135,
+    "text": "cardio",
+    "context": "StringLiteral/ArrayLiteralExpression/CallExpression/CallExpression/ExpressionStatement",
+    "kind": "internal",
+    "reason": "Stable workout history CSV field name or row type."
+  },
+  {
+    "file": "lib/backup-files.ts",
+    "line": 31,
+    "text": "application/json",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:mimeType/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "File naming or MIME metadata for the JSON and CSV sharing adapters."
+  },
+  {
+    "file": "lib/backup-files.web.ts",
+    "line": 10,
+    "text": "application/json",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:type/ObjectLiteralExpression/NewExpression",
+    "kind": "internal",
+    "reason": "File naming or MIME metadata for the JSON and CSV sharing adapters."
   }
 ]

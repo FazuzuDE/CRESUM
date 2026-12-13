@@ -1,4 +1,5 @@
 export default {
+  'csv.export': '将训练历史导出为 CSV',
   'csv.undoUnavailable': '此次导入中没有可核验原始数据的训练记录。',
   'csv.undoImport': '撤销上次 CSV 导入',
   'csv.undoQuestion':

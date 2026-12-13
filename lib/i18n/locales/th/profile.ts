@@ -1,4 +1,5 @@
 export default {
+  'csv.export': 'ส่งออกประวัติการออกกำลังกายเป็น CSV',
   'csv.undoUnavailable': 'การนำเข้านี้ไม่มีรายการออกกำลังกายที่ตรวจสอบข้อมูลเดิมได้',
   'csv.undoImport': 'เลิกทำการนำเข้า CSV ล่าสุด',
   'csv.undoQuestion':

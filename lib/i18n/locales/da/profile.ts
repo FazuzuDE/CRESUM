@@ -1,4 +1,5 @@
 export default {
+  'csv.export': 'Eksportér træningshistorik som CSV',
   'csv.undoUnavailable':
     'Denne import indeholder ingen træninger, hvis oprindelige data kan bekræftes.',
   'csv.undoImport': 'Fortryd seneste CSV-import',
