@@ -1,5 +1,14 @@
 import { StarterProgramSchedule } from '../../components/StarterProgramSchedule';
 import { isPressable } from './pressable';
+import { expectReadableText } from './text-contrast';
+import {
+  AppThemeProvider,
+  THEME_PREFERENCE_KEY,
+} from '../../components/AppThemeProvider';
+import { AppPicker } from '../../components/AppPicker';
+import { HOME_DESIGN_KEY } from '../../components/useHomeDesign';
+import { appPalettes } from '../theme';
+import { PROGRAM_KEY } from '../training-programs/repository';
 import { ContentScrollView } from '../../components/ContentScrollView';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import {
@@ -118,6 +127,107 @@ it('lets a new user go straight to Home without generating a program', async () 
   expect(saved.answers.goal).toBeUndefined();
   await act(async () => view.unmount());
 });
+
+it.each([
+  ['light', 'light', 'original'],
+  ['dark', 'dark', 'original'],
+  ['limeTempo', 'light', 'bca'],
+] as const)(
+  'keeps onboarding usable through starter-program acceptance in %s',
+  async (palette, mode, design) => {
+    await AsyncStorage.multiSet([
+      [THEME_PREFERENCE_KEY, mode],
+      [HOME_DESIGN_KEY, design],
+    ]);
+    let view: ReturnType<typeof create> | undefined;
+    const mountThemed = () =>
+      act(async () => {
+        view = create(
+          <AppThemeProvider storage={AsyncStorage}>
+            <App />
+          </AppThemeProvider>,
+        );
+      });
+    const close = async () => {
+      if (view) await act(async () => view!.unmount());
+      view = undefined;
+    };
+    const press = async (title: string) =>
+      act(async () => button(view!, title).props.onPress());
+
+    try {
+      await mountThemed();
+      const colors = appPalettes[palette];
+      const input = view!.root.findByType(TextInput);
+      const inputStyle = StyleSheet.flatten(input.props.style);
+      expect(inputStyle).toMatchObject({
+        backgroundColor: colors.surfaceSubtle,
+        color: colors.textPrimary,
+      });
+      expectReadableText(
+        input.props.placeholderTextColor,
+        inputStyle.backgroundColor,
+      );
+      expect(button(view!, 'Continue').props.disabled).toBe(true);
+      expect(view!.root.findAllByType(Dock)).toHaveLength(0);
+
+      await enterBody(view!);
+      const chooseHeight = view!.root
+        .findAllByType(AppButton)
+        .find(
+          (node: { props: { accessibilityLabel?: string } }) =>
+            node.props.accessibilityLabel === 'Height (cm)',
+        );
+      await act(async () => chooseHeight.props.onPress());
+      await act(async () =>
+        view!.root.findByType(AppPicker).props.onChange(0, 178),
+      );
+      await press('Done');
+      await press('Continue');
+      await press('Find a program');
+      await press('Build muscle');
+      expect(button(view!, 'Set schedule')).toBeDefined();
+
+      await close();
+      await mountThemed();
+      expect(button(view!, 'Set schedule')).toBeDefined();
+      await press('Set schedule');
+      await chooseDays(view!);
+      await act(async () =>
+        view!.root.findByType(StarterProgramSchedule).props.onDone(),
+      );
+
+      expect(view!.root.findByType(Dock).props.active).toBe('home');
+      expect(view!.root.findAllByType(Onboarding)).toHaveLength(0);
+      expect(
+        JSON.parse((await AsyncStorage.getItem(ONBOARDING_KEY))!),
+      ).toMatchObject({
+        status: 'completed',
+        answers: {
+          displayName: 'Ihor',
+          artworkModel: 'male',
+          heightCm: '178',
+          goal: 'build_muscle',
+        },
+      });
+      expect(
+        JSON.parse((await AsyncStorage.getItem(PROGRAM_KEY))!),
+      ).toMatchObject({
+        assignment: { id: expect.any(String) },
+        pending: null,
+      });
+      expect(
+        JSON.parse((await AsyncStorage.getItem(STATE_KEY))!),
+      ).toMatchObject({
+        activeWorkout: null,
+        history: [],
+      });
+    } finally {
+      await close();
+    }
+  },
+  15_000,
+);
 
 it('enables page scrolling only when the content exceeds the available height', async () => {
   const view = await mount();
