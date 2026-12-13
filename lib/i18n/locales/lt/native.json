@@ -1,0 +1,5 @@
+{
+  "ios": {
+    "NSCameraUsageDescription": "Leiskite CRESUM naudoti kamerą, kad galėtumėte nuskaityti treniruočių planų QR kodus."
+  }
+}

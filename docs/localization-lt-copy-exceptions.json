@@ -1,0 +1,24 @@
+{
+  "sharing.weight": {
+    "text": "{{weight}} kg",
+    "reason": "Variable and international kilogram symbol."
+  },
+  "conflict.setValue": {
+    "text": "{{weight}} kg × {{reps}} · {{status}}",
+    "reason": "Variables and international notation; the status is translated separately."
+  },
+  "conflict.setValueBoth": {
+    "text": "{{weight}} kg × {{reps}} / {{other}} · {{status}}",
+    "reason": "Variables and international notation; the status is translated separately."
+  },
+  "progress.kg": { "text": "kg", "reason": "International kilogram symbol." },
+  "home.tonnes": {
+    "text": "{{value}} t",
+    "reason": "International metric tonne symbol."
+  },
+  "onboarding.cm": {
+    "text": "cm",
+    "reason": "International centimetre symbol."
+  },
+  "onboarding.kg": { "text": "kg", "reason": "International kilogram symbol." }
+}

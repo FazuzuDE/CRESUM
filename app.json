@@ -62,6 +62,7 @@
       "hr": "./lib/i18n/locales/hr/native.json",
       "sr-Cyrl": "./lib/i18n/locales/sr-Cyrl/native.json",
       "sr-Latn": "./lib/i18n/locales/sr-Latn/native.json",
+      "lt": "./lib/i18n/locales/lt/native.json",
       "bg": "./lib/i18n/locales/bg/native.json",
       "sk": "./lib/i18n/locales/sk/native.json",
       "hu": "./lib/i18n/locales/hu/native.json",

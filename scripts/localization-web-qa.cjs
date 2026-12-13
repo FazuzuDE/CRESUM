@@ -313,6 +313,7 @@ async function main() {
         const slovak = locale === 'sk';
         const bulgarian = locale === 'bg';
         const serbian = locale === 'sr-Cyrl' || locale === 'sr-Latn';
+        const lithuanian = locale === 'lt';
         const portuguese = locale === 'pt-PT' || locale === 'pt-BR';
         const regionalLocale =
           bokmal ||
@@ -323,6 +324,7 @@ async function main() {
           croatian ||
           slovak ||
           serbian ||
+          lithuanian ||
           bulgarian;
         const verifyRtlRoundTrip = ['te', 'ta', 'ur'].includes(locale);
         const offlineWorkout =
@@ -567,7 +569,7 @@ async function main() {
             else if (finnish) result.finnishDeviceLanguage = true;
             else if (danish) result.danishDeviceLanguage = true;
             else if (czech) result.czechDeviceLanguage = true;
-            else if (slovak || bulgarian || serbian) {
+            else if (slovak || bulgarian || serbian || lithuanian) {
               await page
                 .getByRole('textbox', {
                   name: text('onboarding.name'),
@@ -575,6 +577,7 @@ async function main() {
                 })
                 .waitFor();
               if (serbian) result.serbianDeviceLanguage = true;
+              else if (lithuanian) result.lithuanianDeviceLanguage = true;
               else if (bulgarian) result.bulgarianDeviceLanguage = true;
               else result.slovakDeviceLanguage = true;
             } else if (croatian) result.croatianDeviceLanguage = true;
@@ -943,7 +946,8 @@ async function main() {
               croatian ||
               slovak ||
               bulgarian ||
-              serbian
+              serbian ||
+              lithuanian
             ) {
               await page.reload();
               await page
@@ -952,6 +956,8 @@ async function main() {
               await button('profile.myWorkouts', false).waitFor();
               assert.deepEqual(await readProgramState(), dataBeforeSwitch);
               if (serbian) result.serbianSettingsSelectionPersists = true;
+              else if (lithuanian)
+                result.lithuanianSettingsSelectionPersists = true;
               else if (bulgarian)
                 result.bulgarianSettingsSelectionPersists = true;
               else if (slovak) result.slovakSettingsSelectionPersists = true;
@@ -1103,7 +1109,21 @@ async function main() {
                     ['GHD подизање', 'glute-ham-raise'],
                     ['obrnuti trbusnjak', 'bodyweight-floor-reverse-crunch'],
                   ]
-                : queries;
+                : lithuanian
+                  ? [
+                      ['mirties trauka', 'barbell-deadlift'],
+                      [
+                        'rumuniska trauka su stanga',
+                        'barbell-romanian-deadlift',
+                      ],
+                      [
+                        'rumuniska mirties trauka viena koja su hanteliais',
+                        'single-leg-dumbbell-rdl',
+                      ],
+                      ['stangos spaudimas gulint', 'barbell-bench-press'],
+                      ['pritupimas su stanga ant peciu', 'barbell-back-squat'],
+                    ]
+                  : queries;
               for (const [term, exercise] of localizedQueries) {
                 await query.fill(term);
                 await page
@@ -1122,6 +1142,7 @@ async function main() {
               else if (danish) result.danishOfflineSearch = true;
               else if (czech) result.czechOfflineSearch = true;
               else if (serbian) result.serbianOfflineSearch = true;
+              else if (lithuanian) result.lithuanianOfflineSearch = true;
               else if (bulgarian) result.bulgarianOfflineSearch = true;
               else if (slovak) result.slovakOfflineSearch = true;
               else if (croatian) result.croatianOfflineSearch = true;
@@ -1150,6 +1171,7 @@ async function main() {
               'bg',
               'sr-Cyrl',
               'sr-Latn',
+              'lt',
             ].includes(locale)
           ) {
             const all = text('library.all');
@@ -1448,6 +1470,7 @@ async function main() {
               'bg',
               'sr-Cyrl',
               'sr-Latn',
+              'lt',
             ].includes(locale)
               ? 62.5
               : 12.5;
@@ -1463,7 +1486,8 @@ async function main() {
               croatian ||
               slovak ||
               bulgarian ||
-              serbian) &&
+              serbian ||
+              lithuanian) &&
             width === 390;
           const weightInput =
             taiwan && !asciiDigitCase
@@ -1488,7 +1512,8 @@ async function main() {
                 croatian ||
                 slovak ||
                 bulgarian ||
-                serbian) &&
+                serbian ||
+                lithuanian) &&
                 asciiDigitCase
                 ? '62.5'
                 : '62,5',
@@ -1502,6 +1527,7 @@ async function main() {
             else if (croatian) result.croatianInput = input;
             else if (slovak) result.slovakInput = input;
             else if (serbian) result.serbianInput = input;
+            else if (lithuanian) result.lithuanianInput = input;
             else if (bulgarian) result.bulgarianInput = input;
             else result.portugueseInput = input;
           }
@@ -1800,7 +1826,7 @@ async function main() {
             .waitFor();
           result.localizedProgressRecord = true;
           await capture('progress');
-          if (croatian || slovak || bulgarian || serbian) {
+          if (croatian || slovak || bulgarian || serbian || lithuanian) {
             await page
               .getByRole('button', { name: 'CRESUM Wrapped', exact: true })
               .click();
@@ -1830,6 +1856,7 @@ async function main() {
             assert.ok(svg.includes(text('stats.workouts')));
             assert.ok(!svg.includes(text('progress.estimated')));
             if (serbian) result.serbianWrappedExport = true;
+            else if (lithuanian) result.lithuanianWrappedExport = true;
             else if (bulgarian) result.bulgarianWrappedExport = true;
             else if (slovak) result.slovakWrappedExport = true;
             else result.croatianWrappedExport = true;
