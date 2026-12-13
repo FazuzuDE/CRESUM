@@ -8,7 +8,7 @@ import { normalizeSearch } from '../i18n/search/engine';
 it('selects Bulgarian for bg-BG and does not infer a neighboring language', () => {
   expect(resolveLocale('system', ['bg-BG'])).toBe('bg');
   expect(resolveLocale('system', ['mk-MK', 'de-DE'])).toBe('de');
-  expect(resolveLocale('system', ['sr-Cyrl-RS', 'de-DE'])).toBe('de');
+  expect(resolveLocale('system', ['cnr-ME', 'de-DE'])).toBe('de');
   expect(resolveLocale('de', ['bg-BG'])).toBe('de');
   expect(formatLocaleTag('bg')).toBe('bg-BG');
   expect(localeRegistry.bg).toMatchObject({

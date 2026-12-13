@@ -1,4 +1,16 @@
 export const localeRegistry = {
+  'sr-Cyrl': {
+    flag: '🇷🇸',
+    nativeName: 'Српски (ћирилица)',
+    direction: 'ltr',
+    released: false,
+  },
+  'sr-Latn': {
+    flag: '🇷🇸',
+    nativeName: 'Srpski (latinica)',
+    direction: 'ltr',
+    released: false,
+  },
   cs: { flag: '🇨🇿', nativeName: 'Čeština', direction: 'ltr', released: false },
   da: { flag: '🇩🇰', nativeName: 'Dansk', direction: 'ltr', released: false },
   fi: { flag: '🇫🇮', nativeName: 'Suomi', direction: 'ltr', released: false },
@@ -124,6 +136,15 @@ export function resolveLocale(
   for (const tag of deviceTags) {
     if (!/^[a-z]{2,3}(?:-[a-z0-9]{2,8})*$/i.test(tag)) continue;
     const language = tag.split('-')[0].toLowerCase();
+    if (language === 'sr') {
+      const subtags = tag.toLowerCase().split('-').slice(1);
+      const region = /^[a-z]{4}$/.test(subtags[0] ?? '')
+        ? subtags[1]
+        : subtags[0];
+      if (subtags[0] === 'cyrl') return 'sr-Cyrl';
+      if (subtags[0] === 'latn' || region === 'me') return 'sr-Latn';
+      return 'sr-Cyrl';
+    }
     if (language === 'pt')
       return tag.toLowerCase() === 'pt-pt' ? 'pt-PT' : 'pt-BR';
     if (language === 'no') return 'nb';

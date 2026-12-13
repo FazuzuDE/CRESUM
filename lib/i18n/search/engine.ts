@@ -156,10 +156,16 @@ const field = (values: readonly string[]): Field => {
 export const prepareExerciseQuery = (query: string): Field => field([query]);
 type SearchDocument = { names: Field; equipment: Field; muscle: Field };
 
+const isSerbian = (locale: AppLocale) =>
+  locale === 'sr-Cyrl' || locale === 'sr-Latn';
 // Keep locale-specific Slovak tokens out of previously released search rankings.
 const defaultLocales = (Object.keys(localeRegistry) as AppLocale[]).filter(
   (locale) =>
-    locale !== 'hu' && locale !== 'hr' && locale !== 'sk' && locale !== 'bg',
+    !isSerbian(locale) &&
+    locale !== 'hu' &&
+    locale !== 'hr' &&
+    locale !== 'sk' &&
+    locale !== 'bg',
 );
 function buildSearchDocuments(locales: readonly AppLocale[]) {
   const documents = new Map<string, SearchDocument>();
@@ -216,12 +222,21 @@ const documents = buildSearchDocuments(defaultLocales);
 const hungarianExact = buildSearchDocuments(['hu']);
 const croatianExact = buildSearchDocuments(['hr']);
 const bulgarianExact = buildSearchDocuments(['bg']);
+let serbianDocuments: Map<string, SearchDocument> | undefined;
+const serbianExact = buildSearchDocuments(['sr-Cyrl', 'sr-Latn']);
 let bulgarianDocuments: Map<string, SearchDocument> | undefined;
 const slovakExact = buildSearchDocuments(['sk']);
 let slovakDocuments: Map<string, SearchDocument> | undefined;
 let croatianDocuments: Map<string, SearchDocument> | undefined;
 let hungarianDocuments: Map<string, SearchDocument> | undefined;
 function searchDocumentsFor(locale: AppLocale) {
+  if (isSerbian(locale)) {
+    return (serbianDocuments ??= buildSearchDocuments([
+      ...defaultLocales,
+      'sr-Cyrl',
+      'sr-Latn',
+    ]));
+  }
   // Use Croatian fuzzy matches in Hrvatski; use exact names elsewhere.
   if (locale === 'bg') {
     return (bulgarianDocuments ??= buildSearchDocuments([
@@ -313,6 +328,8 @@ export function exerciseSearchScore(
       best = Math.max(best, 1000);
     if (exact?.equipment.values.includes(value)) best = Math.max(best, 500);
     if (exact?.muscle.values.includes(value)) best = Math.max(best, 300);
+    if (isSerbian(locale) && serbianExact.get(id)?.names.values.includes(value))
+      best = Math.max(best, 1000.5);
     const nameScore = fieldScore(document.names, value);
     if (nameScore) best = Math.max(best, 900 + nameScore);
     // For equivalent results, favor the current display language's exact name.
@@ -340,6 +357,13 @@ export function exerciseSearchScore(
       )
     )
       best = Math.max(best, 100);
+  }
+  // Exact Serbian queries also work in other UI languages without outranking
+  // any existing matches. Keep Serbian fuzzy matching in the two Serbian UIs.
+  if (!best && id && !isSerbian(locale)) {
+    const exactSerbianNames = serbianExact.get(id)?.names.values;
+    if (query.values.some((value) => exactSerbianNames?.includes(value)))
+      return 1;
   }
   return best;
 }
