@@ -1,4 +1,5 @@
 export default {
+  'csv.export': 'Ekspor riwayat latihan sebagai CSV',
   'csv.undoUnavailable':
     'Impor ini tidak berisi latihan yang data aslinya dapat diverifikasi.',
   'csv.undoImport': 'Urungkan impor CSV terakhir',

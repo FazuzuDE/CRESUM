@@ -1,4 +1,5 @@
 export default {
+  'csv.export': 'トレーニング履歴をCSVで書き出す',
   'csv.undoUnavailable':
     'このインポートには元のデータを確認できるワークアウトがありません。',
   'csv.undoImport': '直近の CSV インポートを取り消す',

@@ -1,4 +1,5 @@
 export default {
+  'csv.export': 'Izvezi povijest treninga u CSV',
   'csv.undoUnavailable':
     'Ovaj uvoz ne sadrži treninge čiji se izvorni podaci mogu provjeriti.',
   'csv.undoImport': 'Poništi posljednji uvoz CSV-a',

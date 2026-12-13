@@ -55,6 +55,7 @@ import {
   type PreparedBackup,
 } from '@/lib/local-backup';
 import { shareBackupFile } from '@/lib/backup-files';
+import { exportWorkoutHistoryCsv } from '@/lib/workout-csv-export';
 import { useLocalization } from '@/components/LocalizationProvider';
 import { catalogLabel, workoutExerciseLabel } from '@/lib/i18n/catalog';
 import { formatEntryNumber, formatNumber } from '@/lib/i18n/format';
@@ -1276,7 +1277,13 @@ function AppContent({
   };
   const backupOperation = (
     backup?: PreparedBackup,
-    mode: 'export' | 'restore' | 'import' | 'automatic' | 'saved' = 'restore',
+    mode:
+      | 'export'
+      | 'csv'
+      | 'restore'
+      | 'import'
+      | 'automatic'
+      | 'saved' = 'restore',
   ) => {
     if (
       resetInProgress.current ||
@@ -1314,6 +1321,15 @@ function AppContent({
               'backup_unsaved',
               'Save or retry your workout changes before using backup and restore.',
             );
+          if (mode === 'csv') {
+            if (snapshot.data.history.length)
+              await shareBackupFile(
+                exportWorkoutHistoryCsv(snapshot.data.history),
+                t('csv.export'),
+                'csv',
+              );
+            return '';
+          }
           if (mode === 'automatic') {
             if (snapshot.data.activeWorkout || !snapshot.data.history.length)
               return '';
@@ -2343,6 +2359,7 @@ function AppContent({
                     onPolicy: localBackups.savePolicy,
                     onRetrySettings: localBackups.refresh,
                     onImport: (backup) => backupOperation(backup, 'import'),
+                    onCsvExport: () => backupOperation(undefined, 'csv'),
                     onCsvImport: (entries) => {
                       if (
                         !localDataAccess.isReady() ||

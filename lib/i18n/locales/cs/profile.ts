@@ -1,4 +1,5 @@
 export default {
+  'csv.export': 'Exportovat historii tréninků do CSV',
   'csv.undoUnavailable':
     'Tento import neobsahuje tréninky, jejichž původní data lze ověřit.',
   'csv.undoImport': 'Vrátit poslední import CSV',

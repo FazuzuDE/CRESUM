@@ -415,12 +415,21 @@ across History, Progress, Library and active workout.
 
 ### P1.4 CSV export
 
-The [backup implementation](../lib/local-backup.ts) uses versioned JSON. Add CSV
-export of completed sets with stable IDs, timestamps and time zones, units,
-set types, notes and optional metrics. Handle quoting and spreadsheet formula
-injection. Test round-trip of supported fields and preservation of existing
-history. Keep JSON as the full-fidelity backup. The
-[CSV import workstream](#p0--csv-history-import) is P0.
+Profile → Backup & restore → Export workout history as CSV shares a local
+snapshot of completed workouts on iOS and Android and downloads it on web.
+The UTF-8 file uses a BOM, comma delimiters, and fixed English column names.
+Each completed set, drop segment, and recorded cardio exercise uses one row.
+The columns include stable workout, exercise, set and segment IDs, ISO UTC
+timestamps, recorded start/finish offsets and zone names where available,
+canonical kg, repetitions per side, set type, session effort, failure,
+observed rest and cardio duration. Durations use milliseconds. User-entered
+text uses CSV quote escaping and formula protection.
+
+The [JSON backup](../lib/local-backup.ts) remains the full-fidelity restore
+format. Active workouts and private exercise/program notes stay outside the
+CSV. Completed workouts have no note field. A CRESUM CSV import adapter and
+physical device acceptance remain follow-up work. See the
+[CSV import workstream](#p0--csv-history-import) for Hevy and Strong.
 
 ### P1.5 Plate and warm-up calculator
 
