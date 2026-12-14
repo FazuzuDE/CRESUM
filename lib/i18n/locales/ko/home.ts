@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': '진행 상황 맞춤 설정',
+  'home.widgetSize': '위젯 크기',
+  'home.spaceBefore': '위젯 앞 여백',
+  'home.layoutReadError': '레이아웃을 불러올 수 없습니다.',
+  'home.layoutWriteError': '레이아웃을 저장할 수 없습니다.',
+  'home.addWidgets': '위젯 추가',
   'home.density': '카드 간격',
   'home.densityRegular': '기본',
   'home.densityCompact': '좁게',

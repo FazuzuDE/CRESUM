@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'Přizpůsobit pokrok',
+  'home.widgetSize': 'Velikost widgetu',
+  'home.spaceBefore': 'Místo před widgetem',
+  'home.layoutReadError': 'Rozložení se nepodařilo načíst.',
+  'home.layoutWriteError': 'Rozložení se nepodařilo uložit.',
+  'home.addWidgets': 'Přidat widgety',
   'home.density': 'Rozestupy karet',
   'home.densityRegular': 'Běžné',
   'home.densityCompact': 'Kompaktní',

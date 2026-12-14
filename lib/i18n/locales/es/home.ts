@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'Personalizar el progreso',
+  'home.widgetSize': 'Tamaño del widget',
+  'home.spaceBefore': 'Espacio antes del widget',
+  'home.layoutReadError': 'No se pudo cargar el diseño.',
+  'home.layoutWriteError': 'No se pudo guardar el diseño.',
+  'home.addWidgets': 'Añadir widgets',
   'home.density': 'Espaciado de tarjetas',
   'home.densityRegular': 'Normal',
   'home.densityCompact': 'Compacto',

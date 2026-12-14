@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'پیش رفت کی ترتیب بدلیں',
+  'home.widgetSize': 'ویجٹ کا سائز',
+  'home.spaceBefore': 'ویجٹ سے پہلے جگہ',
+  'home.layoutReadError': 'ترتیب لوڈ نہیں ہو سکی۔',
+  'home.layoutWriteError': 'ترتیب محفوظ نہیں ہو سکی۔',
+  'home.addWidgets': 'ویجٹ شامل کریں',
   'home.density': 'کارڈز کے درمیان فاصلہ',
   'home.densityRegular': 'معمول کے مطابق',
   'home.densityCompact': 'کم',

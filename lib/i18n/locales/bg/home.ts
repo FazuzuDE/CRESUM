@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'Персонализиране на напредъка',
+  'home.widgetSize': 'Размер на уиджета',
+  'home.spaceBefore': 'Място преди уиджета',
+  'home.layoutReadError': 'Оформлението не можа да се зареди.',
+  'home.layoutWriteError': 'Оформлението не можа да се запази.',
+  'home.addWidgets': 'Добавяне на уиджети',
   'home.density': 'Разстояние между картите',
   'home.densityRegular': 'Стандартно',
   'home.densityCompact': 'Компактно',

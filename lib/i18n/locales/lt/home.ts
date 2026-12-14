@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'Tinkinti pažangą',
+  'home.widgetSize': 'Valdiklio dydis',
+  'home.spaceBefore': 'Tarpas prieš valdiklį',
+  'home.layoutReadError': 'Nepavyko įkelti išdėstymo.',
+  'home.layoutWriteError': 'Nepavyko išsaugoti išdėstymo.',
+  'home.addWidgets': 'Pridėti valdiklių',
   'home.density': 'Tarpai tarp kortelių',
   'home.densityRegular': 'Standartiniai',
   'home.densityCompact': 'Mažesni',

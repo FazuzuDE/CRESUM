@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'Personnaliser la progression',
+  'home.widgetSize': 'Taille du widget',
+  'home.spaceBefore': 'Espace avant le widget',
+  'home.layoutReadError': 'Impossible de charger la disposition.',
+  'home.layoutWriteError': 'Impossible de sauvegarder la disposition.',
+  'home.addWidgets': 'Ajouter des widgets',
   'home.density': 'Espacement des cartes',
   'home.densityRegular': 'Standard',
   'home.densityCompact': 'Compact',

@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'Haladás testreszabása',
+  'home.widgetSize': 'Widget mérete',
+  'home.spaceBefore': 'Hely a widget előtt',
+  'home.layoutReadError': 'Nem sikerült betölteni az elrendezést.',
+  'home.layoutWriteError': 'Nem sikerült menteni az elrendezést.',
+  'home.addWidgets': 'Widgetek hozzáadása',
   'home.density': 'Kártyák térköze',
   'home.densityRegular': 'Normál',
   'home.densityCompact': 'Kompakt',

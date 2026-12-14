@@ -1,0 +1,130 @@
+export type WidgetSize = 'icon' | 'small' | 'medium' | 'large';
+export const dimensions = {
+  icon: '1×1',
+  small: '2×2',
+  medium: '4×2',
+  large: '4×4',
+} as const;
+export type Widget<Id extends string> = {
+  id: Id;
+  visible: boolean;
+  size?: WidgetSize;
+  spaceBefore?: 1 | 2 | 4;
+};
+export type WidgetLayout<Id extends string> = {
+  version: 2;
+  density: 'regular' | 'compact';
+  widgets: Widget<Id>[];
+};
+export type Definition<Id extends string> = {
+  id: Id;
+  supportedSizes: readonly WidgetSize[];
+};
+export const PROGRESS_WIDGET_LAYOUT = [
+  { id: 'wrapped', supportedSizes: ['icon', 'small', 'medium'] },
+  { id: 'volume', supportedSizes: ['icon', 'small', 'medium', 'large'] },
+  { id: 'activity', supportedSizes: ['icon', 'small', 'medium'] },
+  { id: 'records', supportedSizes: ['icon', 'small', 'medium'] },
+  { id: 'performance', supportedSizes: ['icon', 'small', 'medium'] },
+  { id: 'body-weight', supportedSizes: ['icon', 'small', 'medium', 'large'] },
+  { id: 'history', supportedSizes: ['icon', 'small', 'medium'] },
+] as const;
+export type ProgressWidgetId = (typeof PROGRESS_WIDGET_LAYOUT)[number]['id'];
+export const PROGRESS_LAYOUT_KEY = 'cresum_progress_layout_v2';
+export const createLayout = <Id extends string>(
+  definitions: readonly Definition<Id>[],
+): WidgetLayout<Id> => ({
+  version: 2,
+  density: 'regular',
+  widgets: definitions.map(({ id }) => ({ id, visible: true })),
+});
+export const defaultProgressLayout = () => createLayout(PROGRESS_WIDGET_LAYOUT);
+
+export function parseLayout<Id extends string>(
+  raw: unknown,
+  definitions: readonly Definition<Id>[],
+  required?: Id,
+): WidgetLayout<Id> {
+  const invalid = () => new Error('Invalid widget preferences');
+  if (
+    !raw ||
+    typeof raw !== 'object' ||
+    !('version' in raw) ||
+    !(raw.version === 2 || (required && raw.version === 1)) ||
+    !('widgets' in raw) ||
+    !Array.isArray(raw.widgets) ||
+    (raw.version === 2 &&
+      (!raw.widgets.length ||
+        !('density' in raw) ||
+        (raw.density !== 'compact' && raw.density !== 'regular')))
+  )
+    throw invalid();
+  const result = createLayout(definitions);
+  if ('density' in raw && raw.density === 'compact') result.density = 'compact';
+  const saved: Widget<Id>[] = [];
+  for (const row of raw.widgets) {
+    if (
+      !row ||
+      typeof row !== 'object' ||
+      typeof row.id !== 'string' ||
+      typeof row.visible !== 'boolean'
+    )
+      throw invalid();
+    const def = definitions.find((d) => d.id === row.id);
+    if (!def || saved.some((w) => w.id === row.id)) continue;
+    const item: Widget<Id> = {
+      id: def.id,
+      visible: def.id === required || row.visible,
+    };
+    if (raw.version === 2) {
+      if (def.supportedSizes.includes(row.size) && row.size !== 'medium')
+        item.size = row.size;
+      if ([1, 2, 4].includes(row.spaceBefore))
+        item.spaceBefore = row.spaceBefore;
+    }
+    saved.push(item);
+  }
+  if (raw.version === 2 && !saved.length) throw invalid();
+  result.widgets = [
+    ...saved,
+    ...result.widgets.filter((w) => !saved.some((s) => s.id === w.id)),
+  ];
+  return result;
+}
+export function moveWidget<Id extends string>(
+  layout: WidgetLayout<Id>,
+  from: number,
+  to: number,
+) {
+  if (from === to || !layout.widgets[from] || !layout.widgets[to])
+    return layout;
+  const widgets = [...layout.widgets];
+  widgets.splice(to, 0, widgets.splice(from, 1)[0]);
+  return { ...layout, widgets };
+}
+type Storage = {
+  getItem: (key: string) => Promise<string | null>;
+  setItem: (key: string, value: string) => Promise<unknown>;
+};
+export class LayoutRepository<Id extends string> {
+  constructor(
+    private storage: Storage,
+    private key: string,
+    private definitions: readonly Definition<Id>[],
+    private required?: Id,
+  ) {}
+  async read() {
+    const raw = await this.storage.getItem(this.key);
+    return raw === null
+      ? null
+      : parseLayout(JSON.parse(raw), this.definitions, this.required);
+  }
+  async load() {
+    return (await this.read()) ?? createLayout(this.definitions);
+  }
+  async save(layout: WidgetLayout<Id>) {
+    const clean = parseLayout(layout, this.definitions, this.required);
+    await this.storage.setItem(this.key, JSON.stringify(clean));
+    return clean;
+  }
+}

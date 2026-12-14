@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'Tilpas fremskridt',
+  'home.widgetSize': 'Widgetstørrelse',
+  'home.spaceBefore': 'Plads før widgetten',
+  'home.layoutReadError': 'Layoutet kunne ikke indlæses.',
+  'home.layoutWriteError': 'Layoutet kunne ikke gemmes.',
+  'home.addWidgets': 'Tilføj widgets',
   'home.density': 'Afstand mellem kort',
   'home.densityRegular': 'Normal',
   'home.densityCompact': 'Kompakt',

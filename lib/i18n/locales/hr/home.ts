@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'Prilagodi napredak',
+  'home.widgetSize': 'Veličina widgeta',
+  'home.spaceBefore': 'Prostor ispred widgeta',
+  'home.layoutReadError': 'Učitavanje rasporeda nije uspjelo.',
+  'home.layoutWriteError': 'Spremanje rasporeda nije uspjelo.',
+  'home.addWidgets': 'Dodaj widgete',
   'home.density': 'Razmak između kartica',
   'home.densityRegular': 'Standardni',
   'home.densityCompact': 'Kompaktni',

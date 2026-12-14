@@ -1,3 +1,4 @@
+import { useLargeChart } from './WidgetBoard';
 import {
   createThemedStyles,
   useAppColors,
@@ -79,7 +80,7 @@ export function TrainingVolume({
       : value;
   };
   const textScale = Math.max(1, fontScale);
-  const plotHeight = spacing.xxxl * 2 * textScale;
+  const plotHeight = spacing.xxxl * (useLargeChart() ? 4 : 2) * textScale;
   const axisWidth = Math.max(
     spacing.xxl,
     ...scale.ticks.map(

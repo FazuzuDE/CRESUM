@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'Mukauta edistymisnäkymää',
+  'home.widgetSize': 'Widgetin koko',
+  'home.spaceBefore': 'Tila ennen widgetiä',
+  'home.layoutReadError': 'Asettelua ei voitu ladata.',
+  'home.layoutWriteError': 'Asettelua ei voitu tallentaa.',
+  'home.addWidgets': 'Lisää widgetejä',
   'home.density': 'Korttien välistys',
   'home.densityRegular': 'Tavallinen',
   'home.densityCompact': 'Tiivis',

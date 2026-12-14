@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'Dostosuj postępy',
+  'home.widgetSize': 'Rozmiar widżetu',
+  'home.spaceBefore': 'Odstęp przed widżetem',
+  'home.layoutReadError': 'Nie udało się wczytać układu.',
+  'home.layoutWriteError': 'Nie udało się zapisać układu.',
+  'home.addWidgets': 'Dodaj widżety',
   'home.density': 'Odstępy między kartami',
   'home.densityRegular': 'Standardowe',
   'home.densityCompact': 'Małe',

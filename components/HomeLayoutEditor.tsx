@@ -19,30 +19,60 @@ import { defaultHomeLayout, type HomeLayout } from '@/lib/home-layout';
 import { radius, spacing, typography } from '@/lib/theme';
 import { useLocalization } from './LocalizationProvider';
 
-export function HomeLayoutEditor({
+import { HOME_WIDGET_LAYOUT } from '@/lib/home-dashboard';
+import {
+  dimensions,
+  moveWidget,
+  type WidgetLayout,
+  type Definition,
+} from '@/lib/widget-layout';
+import { WidgetPreview } from './WidgetPreview';
+type Props<Id extends string> = {
+  initial: WidgetLayout<Id>;
+  saving: boolean;
+  error: boolean;
+  onSave: (layout: WidgetLayout<Id>) => void;
+  onClose: () => void;
+};
+export function HomeLayoutEditor(
+  props: Props<HomeLayout['widgets'][number]['id']> & {
+    reset?: () => HomeLayout;
+  },
+) {
+  const { t } = useLocalization();
+  return (
+    <WidgetEditor
+      {...props}
+      definitions={HOME_WIDGET_LAYOUT}
+      reset={props.reset ?? defaultHomeLayout}
+      labelFor={(id) => t(`home.widget.${id}`)}
+      home
+    />
+  );
+}
+export function WidgetEditor<Id extends string>({
+  definitions,
+  reset,
+  labelFor,
+  home = false,
   initial,
   saving,
   error,
   onSave,
   onClose,
-}: {
-  initial: HomeLayout;
-  saving: boolean;
-  error: boolean;
-  onSave: (layout: HomeLayout) => void;
-  onClose: () => void;
+}: Props<Id> & {
+  definitions: readonly Definition<Id>[];
+  reset: () => WidgetLayout<Id>;
+  labelFor: (id: Id) => string;
+  home?: boolean;
 }) {
+  const [locked, setLocked] = useState(false);
   const colors = useAppColors();
   const s = useStyles();
   const { t } = useLocalization();
   const [draft, setDraft] = useState(initial);
   function move(index: number, delta: number) {
-    const widgets = [...draft.widgets];
-    [widgets[index], widgets[index + delta]] = [
-      widgets[index + delta],
-      widgets[index],
-    ];
-    setDraft({ ...draft, widgets });
+    setDraft(moveWidget(draft, index, index + delta));
   }
   const close = () => {
     if (!saving) onClose();
@@ -54,8 +84,12 @@ export function HomeLayoutEditor({
       presentationStyle="pageSheet"
       onRequestClose={close}
     >
-      <SafeAreaView edges={['left', 'right']} style={s.screen}>
-        <AppScrollView branded contentContainerStyle={s.content}>
+      <SafeAreaView edges={['left', 'right', 'bottom']} style={s.screen}>
+        <AppScrollView
+          scrollEnabled={!locked}
+          branded
+          contentContainerStyle={s.content}
+        >
           <AppButton
             title={t('home.cancel')}
             swipeBack
@@ -64,9 +98,41 @@ export function HomeLayoutEditor({
             onPress={close}
           />
           <Text accessibilityRole="header" style={s.title}>
-            {t('home.customize')}
+            {t(home ? 'home.customize' : 'home.customizeProgress')}
           </Text>
-          <Text style={s.copy}>{t('home.editorIntro')}</Text>
+          {home ? <Text style={s.copy}>{t('home.editorIntro')}</Text> : null}
+          <WidgetPreview
+            layout={draft}
+            label={labelFor}
+            definitions={definitions}
+            disabled={saving}
+            change={setDraft}
+            lock={setLocked}
+          />
+          {draft.widgets.some((w) => !w.visible) ? (
+            <GlassCard style={s.card}>
+              <Text style={s.label}>{t('home.addWidgets')}</Text>
+              {draft.widgets.map((w) =>
+                w.visible ? null : (
+                  <AppButton
+                    key={w.id}
+                    disabled={saving}
+                    secondary
+                    title={labelFor(w.id)}
+                    icon="add-outline"
+                    onPress={() =>
+                      setDraft({
+                        ...draft,
+                        widgets: draft.widgets.map((x) =>
+                          x.id === w.id ? { ...x, visible: true } : x,
+                        ),
+                      })
+                    }
+                  />
+                ),
+              )}
+            </GlassCard>
+          ) : null}
           <GlassCard style={s.card}>
             <Text style={s.label}>{t('home.density')}</Text>
             <SegmentedControl<HomeLayout['density']>
@@ -88,7 +154,10 @@ export function HomeLayoutEditor({
             }}
           >
             {draft.widgets.map((widget, index) => {
-              const label = t(`home.widget.${widget.id}`);
+              const label = labelFor(widget.id);
+              const sizes = definitions.find(
+                (def) => def.id === widget.id,
+              )!.supportedSizes;
               return (
                 <GlassCard key={widget.id} style={s.card}>
                   <Text style={s.label}>{label}</Text>
@@ -148,14 +217,80 @@ export function HomeLayoutEditor({
                       </>
                     )}
                   </View>
+                  {widget.visible ? (
+                    <>
+                      {sizes.length > 1 ? (
+                        <>
+                          <Text style={s.copy}>{t('home.widgetSize')}</Text>
+                          <SegmentedControl
+                            accessibilityLabel={
+                              t('home.widgetSize') + ' · ' + label
+                            }
+                            disabled={saving}
+                            value={widget.size ?? 'medium'}
+                            options={sizes.map((size) => ({
+                              value: size,
+                              label: dimensions[size],
+                              accessibilityLabel:
+                                label + ' · ' + dimensions[size],
+                            }))}
+                            onChange={(size) =>
+                              setDraft({
+                                ...draft,
+                                widgets: draft.widgets.map((x) =>
+                                  x.id === widget.id ? { ...x, size } : x,
+                                ),
+                              })
+                            }
+                          />
+                        </>
+                      ) : null}
+                      <Text style={s.copy}>{t('home.spaceBefore')}</Text>
+                      <SegmentedControl
+                        disabled={saving}
+                        accessibilityLabel={
+                          t('home.spaceBefore') + ' · ' + label
+                        }
+                        value={String(widget.spaceBefore ?? 0)}
+                        options={[0, 1, 2, 4].map((v) => ({
+                          label: v ? v + '×1' : '0',
+                          value: String(v),
+                          accessibilityLabel:
+                            label + ' · ' + t('home.spaceBefore') + ' ' + v,
+                        }))}
+                        onChange={(v) =>
+                          setDraft({
+                            ...draft,
+                            widgets: draft.widgets.map((x) =>
+                              x.id === widget.id
+                                ? {
+                                    ...x,
+                                    spaceBefore:
+                                      (Number(v) as 1 | 2 | 4) || undefined,
+                                  }
+                                : x,
+                            ),
+                          })
+                        }
+                      />
+                    </>
+                  ) : null}
                 </GlassCard>
               );
             })}
           </View>
-          <Text style={s.copy}>{t('home.storage')}</Text>
+          {home ? <Text style={s.copy}>{t('home.storage')}</Text> : null}
+          <AppButton
+            title={t('home.restoreOrder')}
+            secondary
+            disabled={saving}
+            onPress={() => setDraft(reset())}
+          />
+        </AppScrollView>
+        <View style={s.content}>
           {error ? (
             <Text accessibilityRole="alert" style={s.error}>
-              {t('home.editorError')}
+              {t(home ? 'home.editorError' : 'home.layoutWriteError')}
             </Text>
           ) : null}
           <AppButton
@@ -163,13 +298,7 @@ export function HomeLayoutEditor({
             disabled={saving}
             onPress={() => onSave(draft)}
           />
-          <AppButton
-            title={t('home.restoreOrder')}
-            secondary
-            disabled={saving}
-            onPress={() => setDraft(defaultHomeLayout())}
-          />
-        </AppScrollView>
+        </View>
       </SafeAreaView>
     </ScreenModal>
   );

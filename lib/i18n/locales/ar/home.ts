@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'تخصيص التقدّم',
+  'home.widgetSize': 'حجم الأداة',
+  'home.spaceBefore': 'مساحة قبل الأداة',
+  'home.layoutReadError': 'تعذّر تحميل التخطيط.',
+  'home.layoutWriteError': 'تعذّر حفظ التخطيط.',
+  'home.addWidgets': 'إضافة أدوات',
   'home.density': 'تباعد البطاقات',
   'home.densityRegular': 'عادي',
   'home.densityCompact': 'مضغوط',
