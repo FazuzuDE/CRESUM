@@ -9980,94 +9980,6 @@
     "reason": "Equipment source label used to generate the English catalog; localized by equipment ID in each locale."
   },
   {
-    "file": "lib/exercise-library.ts",
-    "line": 928,
-    "text": "seated-hip-adduction-machine",
-    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
-    "kind": "internal",
-    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
-  },
-  {
-    "file": "lib/exercise-library.ts",
-    "line": 970,
-    "text": "captains-chair-station",
-    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
-    "kind": "internal",
-    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
-  },
-  {
-    "file": "lib/exercise-library.ts",
-    "line": 287,
-    "text": "plate-loaded-pullover-machine",
-    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
-    "kind": "internal",
-    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
-  },
-  {
-    "file": "lib/exercise-library.ts",
-    "line": 1100,
-    "text": "plate-loaded-shrug-apparatus",
-    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
-    "kind": "internal",
-    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
-  },
-  {
-    "file": "lib/exercise-library.ts",
-    "line": 178,
-    "text": "bridged-high-cable-crossover",
-    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
-    "kind": "internal",
-    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
-  },
-  {
-    "file": "lib/exercise-library.ts",
-    "line": 468,
-    "text": "compact-dual-adjustable-cable-station",
-    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
-    "kind": "internal",
-    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
-  },
-  {
-    "file": "lib/exercise-library.ts",
-    "line": 246,
-    "text": "single-adjustable-cable-tower",
-    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
-    "kind": "internal",
-    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
-  },
-  {
-    "file": "lib/exercise-library.ts",
-    "line": 548,
-    "text": "single-adjustable-cable-tower",
-    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
-    "kind": "internal",
-    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
-  },
-  {
-    "file": "lib/exercise-library.ts",
-    "line": 1125,
-    "text": "single-adjustable-cable-tower",
-    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
-    "kind": "internal",
-    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
-  },
-  {
-    "file": "lib/exercise-library.ts",
-    "line": 1184,
-    "text": "single-adjustable-cable-tower",
-    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
-    "kind": "internal",
-    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
-  },
-  {
-    "file": "lib/exercise-library.ts",
-    "line": 1195,
-    "text": "single-adjustable-cable-tower",
-    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
-    "kind": "internal",
-    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
-  },
-  {
     "file": "lib/exercise-taxonomy.ts",
     "line": 75,
     "text": "Seated Hip Adduction Machine",
@@ -10124,67 +10036,155 @@
     "reason": "Equipment source label used to generate the English catalog; localized by equipment ID in each locale."
   },
   {
-    "file": "lib/exercise-library.ts",
-    "line": 254,
-    "text": "lat-pulldown-low-row-station",
-    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
-    "kind": "internal",
-    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
-  },
-  {
-    "file": "lib/exercise-library.ts",
-    "line": 262,
-    "text": "lat-pulldown-low-row-station",
-    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
-    "kind": "internal",
-    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
-  },
-  {
-    "file": "lib/exercise-library.ts",
-    "line": 304,
-    "text": "lat-pulldown-low-row-station",
-    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
-    "kind": "internal",
-    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
-  },
-  {
-    "file": "lib/exercise-library.ts",
-    "line": 312,
-    "text": "lat-pulldown-low-row-station",
-    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
-    "kind": "internal",
-    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
-  },
-  {
-    "file": "lib/exercise-library.ts",
-    "line": 320,
-    "text": "lat-pulldown-low-row-station",
-    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
-    "kind": "internal",
-    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
-  },
-  {
-    "file": "lib/exercise-library.ts",
-    "line": 328,
-    "text": "lat-pulldown-low-row-station",
-    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
-    "kind": "internal",
-    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
-  },
-  {
-    "file": "lib/exercise-library.ts",
-    "line": 336,
-    "text": "lat-pulldown-low-row-station",
-    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
-    "kind": "internal",
-    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
-  },
-  {
     "file": "lib/exercise-taxonomy.ts",
     "line": 75,
     "text": "Lat Pulldown and Low Cable Row Station",
     "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
     "kind": "canonical",
     "reason": "Equipment source label used to generate the English catalog; localized by equipment ID in each locale."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 62,
+    "text": "bridged-high-cable-crossover",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Exercise and equipment IDs for illustrated equipment lookup; visible equipment names use the localized catalog."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 82,
+    "text": "single-adjustable-cable-tower",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Exercise and equipment IDs for illustrated equipment lookup; visible equipment names use the localized catalog."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 64,
+    "text": "seated-cable-row",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Exercise and equipment IDs for illustrated equipment lookup; visible equipment names use the localized catalog."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 73,
+    "text": "lat-pulldown-low-row-station",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Exercise and equipment IDs for illustrated equipment lookup; visible equipment names use the localized catalog."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 65,
+    "text": "seated-cable-row-close-neutral-v-handle",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Exercise and equipment IDs for illustrated equipment lookup; visible equipment names use the localized catalog."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 66,
+    "text": "seated-plate-loaded-pullover",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Exercise and equipment IDs for illustrated equipment lookup; visible equipment names use the localized catalog."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 66,
+    "text": "plate-loaded-pullover-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Exercise and equipment IDs for illustrated equipment lookup; visible equipment names use the localized catalog."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 67,
+    "text": "lat-pulldown",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Exercise and equipment IDs for illustrated equipment lookup; visible equipment names use the localized catalog."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 68,
+    "text": "lat-pulldown-wide-pronated-bar",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Exercise and equipment IDs for illustrated equipment lookup; visible equipment names use the localized catalog."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 69,
+    "text": "lat-pulldown-close-neutral-v-handle",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Exercise and equipment IDs for illustrated equipment lookup; visible equipment names use the localized catalog."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 72,
+    "text": "lat-pulldown-close-neutral-ergonomic-handle",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Exercise and equipment IDs for illustrated equipment lookup; visible equipment names use the localized catalog."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 75,
+    "text": "compact-dual-adjustable-cable-station",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Exercise and equipment IDs for illustrated equipment lookup; visible equipment names use the localized catalog."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 77,
+    "text": "machine-hip-adduction",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Exercise and equipment IDs for illustrated equipment lookup; visible equipment names use the localized catalog."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 77,
+    "text": "seated-hip-adduction-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Exercise and equipment IDs for illustrated equipment lookup; visible equipment names use the localized catalog."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 78,
+    "text": "captains-chair-knee-raise",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Exercise and equipment IDs for illustrated equipment lookup; visible equipment names use the localized catalog."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 78,
+    "text": "captains-chair-station",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Exercise and equipment IDs for illustrated equipment lookup; visible equipment names use the localized catalog."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 79,
+    "text": "plate-loaded-shrug-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Exercise and equipment IDs for illustrated equipment lookup; visible equipment names use the localized catalog."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 79,
+    "text": "plate-loaded-shrug-apparatus",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Exercise and equipment IDs for illustrated equipment lookup; visible equipment names use the localized catalog."
   }
 ]
