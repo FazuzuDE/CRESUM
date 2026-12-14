@@ -16,10 +16,10 @@ export default {
     'Датуми без временског помака користе временску зону овог уређаја.',
   'csv.skippedExercise': 'Прескочено',
   'csv.preview': 'Преглед CSV-а',
-  'csv.choose': 'Изабери CSV из апликације Hevy или Strong',
+  'csv.choose': 'Изабери CSV из апликације CRESUM, Hevy или Strong',
   'csv.readOnly': 'Само преглед. Историја остаје непромењена.',
   'csv.unsupported':
-    'Изабери CSV са тренинзима извезен из апликације Hevy или Strong.',
+    'Изабери CSV са тренинзима извезен из апликације CRESUM, Hevy или Strong.',
   'csv.limit': 'CSV премашује ограничење величине или броја редова.',
   'csv.issues': 'Редови за проверу',
   'csv.possibleDuplicates': 'Могући дупликати',

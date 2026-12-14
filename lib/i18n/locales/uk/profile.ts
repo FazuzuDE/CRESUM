@@ -16,10 +16,10 @@ export default {
     'Дата й час без зміщення належать до часового поясу цього пристрою.',
   'csv.skippedExercise': 'Пропущено',
   'csv.preview': 'Попередній перегляд CSV',
-  'csv.choose': 'Вибрати CSV із Hevy або Strong',
+  'csv.choose': 'Вибрати CSV із CRESUM, Hevy або Strong',
   'csv.readOnly': 'Лише попередній перегляд. Історія не зміниться.',
   'csv.unsupported':
-    'Виберіть CSV тренувань, експортований із Hevy або Strong.',
+    'Виберіть CSV тренувань, експортований із CRESUM, Hevy або Strong.',
   'csv.limit': 'CSV перевищує обмеження розміру або кількості рядків.',
   'csv.issues': 'Рядки для перевірки',
   'csv.possibleDuplicates': 'Можливі дублікати',

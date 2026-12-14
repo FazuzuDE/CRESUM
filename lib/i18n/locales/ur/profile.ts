@@ -16,10 +16,10 @@ export default {
     'جن تاریخوں میں وقت کا فرق درج نہیں وہ اس ڈیوائس کا ٹائم زون استعمال کرتی ہیں۔',
   'csv.skippedExercise': 'چھوڑ دیا گیا',
   'csv.preview': 'CSV کا پیش منظر',
-  'csv.choose': 'Hevy یا Strong کی CSV فائل منتخب کریں',
+  'csv.choose': 'CRESUM, Hevy یا Strong کی CSV فائل منتخب کریں',
   'csv.readOnly': 'صرف پیش منظر۔ آپ کی ہسٹری تبدیل نہیں ہوگی۔',
   'csv.unsupported':
-    'Hevy یا Strong سے برآمد کی گئی ورزشوں کی CSV فائل منتخب کریں۔',
+    'CRESUM, Hevy یا Strong سے برآمد کی گئی ورزشوں کی CSV فائل منتخب کریں۔',
   'csv.limit': 'CSV فائل حجم یا قطاروں کی حد سے زیادہ ہے۔',
   'csv.issues': 'جائزے کے لیے قطاریں',
   'csv.possibleDuplicates': 'ممکنہ نقلیں',

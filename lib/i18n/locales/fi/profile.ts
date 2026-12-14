@@ -16,10 +16,10 @@ export default {
     'Ajankohdat ilman aikasiirtymää käyttävät tämän laitteen aikavyöhykettä.',
   'csv.skippedExercise': 'Ohitettu',
   'csv.preview': 'CSV-esikatselu',
-  'csv.choose': 'Valitse CSV-tiedosto Hevystä tai Strongista',
+  'csv.choose': 'Valitse CSV-tiedosto CRESUM, Hevystä tai Strongista',
   'csv.readOnly': 'Vain esikatselu. Historiasi ei muutu.',
   'csv.unsupported':
-    'Valitse Hevystä tai Strongista viety treenien CSV-tiedosto.',
+    'Valitse CRESUM, Hevystä tai Strongista viety treenien CSV-tiedosto.',
   'csv.limit': 'CSV-tiedosto ylittää koko- tai rivimäärärajan.',
   'csv.issues': 'Tarkistettavat rivit',
   'csv.possibleDuplicates': 'Mahdolliset kaksoiskappaleet',

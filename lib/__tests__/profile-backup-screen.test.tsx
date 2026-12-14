@@ -220,7 +220,7 @@ it('opens CSV preview from Profile during an active workout without invoking his
   act(() => button(view, 'Backup & restore').props.onPress());
   act(() => button(view, 'CSV preview').props.onPress());
   await act(async () =>
-    button(view, 'Choose a Hevy or Strong CSV').props.onPress(),
+    button(view, 'Choose a CRESUM, Hevy or Strong CSV').props.onPress(),
   );
   expect(text(view)).toContain('strong.csv');
   expect(text(view)).toContain('Possible duplicate');
@@ -237,7 +237,7 @@ it('opens CSV preview from Profile during an active workout without invoking his
   expect(text(view)).toContain('Invalid row 4');
   await act(async () => button(view, 'Choose another file').props.onPress());
   expect(text(view)).toContain(
-    'Choose a workout CSV exported from Hevy or Strong.',
+    'Choose a workout CSV exported from CRESUM, Hevy or Strong.',
   );
   expect(onImport).not.toHaveBeenCalled();
   expect(onRestore).not.toHaveBeenCalled();
@@ -275,7 +275,7 @@ it('requires a match, unit selection and explicit confirmation before committing
   act(() => button(view, 'Backup & restore').props.onPress());
   act(() => button(view, 'CSV preview').props.onPress());
   await act(async () =>
-    button(view, 'Choose a Hevy or Strong CSV').props.onPress(),
+    button(view, 'Choose a CRESUM, Hevy or Strong CSV').props.onPress(),
   );
   act(() => button(view, 'Match exercises').props.onPress());
   expect(button(view, 'Import 0 workouts').props.disabled).toBe(true);

@@ -16,9 +16,10 @@ export default {
     'Le date senza scostamento orario usano il fuso orario del dispositivo.',
   'csv.skippedExercise': 'Saltato',
   'csv.preview': 'Anteprima CSV',
-  'csv.choose': 'Scegli un CSV di Hevy o Strong',
+  'csv.choose': 'Scegli un CSV di CRESUM, Hevy o Strong',
   'csv.readOnly': 'Solo anteprima. La cronologia resta invariata.',
-  'csv.unsupported': 'Scegli un CSV di allenamenti esportato da Hevy o Strong.',
+  'csv.unsupported':
+    'Scegli un CSV di allenamenti esportato da CRESUM, Hevy o Strong.',
   'csv.limit': 'Il CSV supera il limite di dimensione o di righe.',
   'csv.issues': 'Righe da controllare',
   'csv.possibleDuplicates': 'Possibili duplicati',

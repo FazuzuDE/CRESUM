@@ -17,10 +17,10 @@ export default {
     'Datele fără decalaj orar folosesc fusul orar al acestui dispozitiv.',
   'csv.skippedExercise': 'Omis',
   'csv.preview': 'Previzualizare CSV',
-  'csv.choose': 'Alege un CSV din Hevy sau Strong',
+  'csv.choose': 'Alege un CSV din CRESUM, Hevy sau Strong',
   'csv.readOnly': 'Doar previzualizare. Istoricul rămâne neschimbat.',
   'csv.unsupported':
-    'Alege un CSV cu antrenamente exportat din Hevy sau Strong.',
+    'Alege un CSV cu antrenamente exportat din CRESUM, Hevy sau Strong.',
   'csv.limit': 'CSV-ul depășește limita de dimensiune sau de rânduri.',
   'csv.issues': 'Rânduri de verificat',
   'csv.possibleDuplicates': 'Posibile duplicate',

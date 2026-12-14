@@ -1,3 +1,5 @@
+import { expandCsvDecimal } from './cresum-csv-format';
+import { csvSourceWorkoutId } from './workout-snapshot-id';
 import { DEFAULT_REST_SECONDS } from './planned-exercise';
 import {
   exerciseLibrary,
@@ -83,11 +85,13 @@ function sourceGroups(workout: CsvWorkout) {
 
 type CsvHistoryDraft = {
   sourceKey: string;
+  originalId?: string;
   start: CsvWorkoutStart;
   session: Omit<WorkoutSession, 'id'>;
 };
 
 export type CsvHistoryEntry = {
+  originalId?: string;
   start: CsvWorkoutStart;
   workout: WorkoutSession;
 };
@@ -114,17 +118,7 @@ function timestamp({ wallTime, offsetMinutes }: CsvWorkoutStart) {
 
 // Expand exponent notation before using the app's exact decimal kg converter.
 function csvWeight(value: number, unit: WeightUnit): string {
-  const [mantissa, exponent] = Math.abs(value).toString().split('e');
-  const [integer, fractional = ''] = mantissa.split('.');
-  let decimal = mantissa;
-  if (exponent !== undefined) {
-    const point = integer.length + Number(exponent);
-    const digits = integer + fractional;
-    if (point <= 0) decimal = '0.' + '0'.repeat(-point) + digits;
-    else if (point >= digits.length) decimal = digits.padEnd(point, '0');
-    else decimal = digits.slice(0, point) + '.' + digits.slice(point);
-  }
-  return (value < 0 ? '-' : '') + storedWeight(decimal, unit);
+  return (value < 0 ? '-' : '') + storedWeight(expandCsvDecimal(value), unit);
 }
 
 function workoutDraft(
@@ -247,13 +241,24 @@ export function csvImportReview(
   const names = new Map<string, string>();
   const entries: CsvHistoryDraft[] = [];
   let duplicates = 0;
-  let skippedRows = preview.issues.filter(
-    ({ type }) => type === 'invalid',
-  ).length;
+  let skippedRows =
+    preview.skippedRows ??
+    preview.issues.filter(({ type }) => type === 'invalid').length;
   let needsUnit = false;
   for (const workout of preview.workouts) {
-    if (index.has(workout.title, workout.start)) {
+    if (index.has(workout.title, workout.start, workout.cresumSession?.id)) {
       duplicates++;
+      continue;
+    }
+    if (workout.cresumSession) {
+      const { id, ...session } = workout.cresumSession;
+      entries.push({
+        originalId: id,
+        sourceKey: JSON.stringify(['CRESUM', id]),
+        start: workout.start,
+        session,
+      });
+      index.add(workout.cresumSession);
       continue;
     }
     const groups = sourceGroups(workout);
@@ -304,24 +309,37 @@ export async function finalizeCsvHistory(
     const batch = await Promise.all(
       drafts.slice(i, i + 32).map(async (draft) => {
         const id =
+          (draft.originalId && csvSourceWorkoutId(draft.originalId)) ||
           'csv1-' +
-          (await crypto.digestStringAsync(
-            crypto.CryptoDigestAlgorithm.SHA256,
-            draft.sourceKey,
-          ));
+            (await crypto.digestStringAsync(
+              crypto.CryptoDigestAlgorithm.SHA256,
+              draft.sourceKey,
+            ));
+        const nestedId = (snapshotId: string, marker: string) => {
+          const prefix = draft.originalId
+            ? draft.originalId + marker
+            : undefined;
+          return (
+            id +
+            marker +
+            (prefix && snapshotId.startsWith(prefix)
+              ? snapshotId.slice(prefix.length)
+              : snapshotId)
+          );
+        };
         const workout = readCompletedWorkout({
           ...draft.session,
           id,
           exercises: draft.session.exercises.map((exercise) => ({
             ...exercise,
-            id: id + '-e-' + exercise.id,
+            id: nestedId(exercise.id, '-e-'),
             sets: exercise.sets.map((set) => ({
               ...set,
-              id: id + '-s-' + set.id,
+              id: nestedId(set.id, '-s-'),
             })),
           })),
         });
-        return { start: draft.start, workout };
+        return { start: draft.start, workout, originalId: draft.originalId };
       }),
     );
     result.push(...batch);

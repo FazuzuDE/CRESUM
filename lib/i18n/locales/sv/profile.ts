@@ -16,10 +16,10 @@ export default {
     'Datum utan tidsförskjutning använder den här enhetens tidszon.',
   'csv.skippedExercise': 'Överhoppad',
   'csv.preview': 'Förhandsgranskning av CSV',
-  'csv.choose': 'Välj en CSV från Hevy eller Strong',
+  'csv.choose': 'Välj en CSV från CRESUM, Hevy eller Strong',
   'csv.readOnly': 'Endast förhandsgranskning. Din historik ändras inte.',
   'csv.unsupported':
-    'Välj en tränings-CSV som exporterats från Hevy eller Strong.',
+    'Välj en tränings-CSV som exporterats från CRESUM, Hevy eller Strong.',
   'csv.limit': 'CSV-filen överskrider gränsen för storlek eller antal rader.',
   'csv.issues': 'Rader att granska',
   'csv.possibleDuplicates': 'Möjliga dubbletter',

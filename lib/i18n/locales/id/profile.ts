@@ -16,9 +16,10 @@ export default {
     'Tanggal tanpa selisih waktu memakai zona waktu perangkat ini.',
   'csv.skippedExercise': 'Dilewati',
   'csv.preview': 'Pratinjau CSV',
-  'csv.choose': 'Pilih CSV dari Hevy atau Strong',
+  'csv.choose': 'Pilih CSV dari CRESUM, Hevy atau Strong',
   'csv.readOnly': 'Hanya pratinjau. Riwayat tidak berubah.',
-  'csv.unsupported': 'Pilih CSV latihan yang diekspor dari Hevy atau Strong.',
+  'csv.unsupported':
+    'Pilih CSV latihan yang diekspor dari CRESUM, Hevy atau Strong.',
   'csv.limit': 'CSV melebihi batas ukuran file atau jumlah baris.',
   'csv.issues': 'Baris yang perlu diperiksa',
   'csv.possibleDuplicates': 'Kemungkinan duplikat',

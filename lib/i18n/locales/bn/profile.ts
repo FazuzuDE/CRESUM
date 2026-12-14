@@ -15,9 +15,10 @@ export default {
   'csv.timezone': 'সময়ের অফসেট না থাকলে এই ডিভাইসের সময় অঞ্চল ব্যবহৃত হবে।',
   'csv.skippedExercise': 'বাদ দেওয়া হয়েছে',
   'csv.preview': 'CSV পূর্বরূপ',
-  'csv.choose': 'Hevy বা Strong-এর CSV বেছে নিন',
+  'csv.choose': 'CRESUM, Hevy বা Strong-এর CSV বেছে নিন',
   'csv.readOnly': 'শুধু পূর্বরূপ। আপনার ইতিহাস বদলাবে না।',
-  'csv.unsupported': 'Hevy বা Strong থেকে এক্সপোর্ট করা ওয়ার্কআউটের CSV বেছে নিন।',
+  'csv.unsupported':
+    'CRESUM, Hevy বা Strong থেকে এক্সপোর্ট করা ওয়ার্কআউটের CSV বেছে নিন।',
   'csv.limit': 'CSV ফাইলের আকার বা সারির সংখ্যা সীমা ছাড়িয়েছে।',
   'csv.issues': 'পর্যালোচনার জন্য সারি',
   'csv.possibleDuplicates': 'সম্ভাব্য ডুপ্লিকেট',

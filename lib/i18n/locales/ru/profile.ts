@@ -17,9 +17,10 @@ export default {
     'Дата и время без смещения относятся к часовому поясу этого устройства.',
   'csv.skippedExercise': 'Пропущено',
   'csv.preview': 'Предпросмотр CSV',
-  'csv.choose': 'Выбрать CSV из Hevy или Strong',
+  'csv.choose': 'Выбрать CSV из CRESUM, Hevy или Strong',
   'csv.readOnly': 'Только предпросмотр. История не изменится.',
-  'csv.unsupported': 'Выберите CSV тренировок, выгруженный из Hevy или Strong.',
+  'csv.unsupported':
+    'Выберите CSV тренировок, выгруженный из CRESUM, Hevy или Strong.',
   'csv.limit': 'CSV превышает ограничение по размеру или числу строк.',
   'csv.issues': 'Строки для проверки',
   'csv.possibleDuplicates': 'Возможные дубли',

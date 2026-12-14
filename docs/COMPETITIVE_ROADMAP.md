@@ -427,8 +427,12 @@ text uses CSV quote escaping and formula protection.
 
 The [JSON backup](../lib/local-backup.ts) remains the full-fidelity restore
 format. Active workouts and private exercise/program notes stay outside the
-CSV. Completed workouts have no note field. A CRESUM CSV import adapter and
-physical device acceptance remain follow-up work. See the
+CSV. Completed workouts have no note field. The CSV preview also accepts CRESUM exports. CRESUM exercise IDs bypass manual
+matching. Invalid workout groups are skipped as a unit. Stable IDs and the
+existing title/start-minute check protect against duplicate imports. The review
+and undo use the same history paths as other CSV sources. Observed rest is
+restored when the file includes its planned duration. Physical device acceptance
+remains pending. See the
 [CSV import workstream](#p0--csv-history-import) for Hevy and Strong.
 
 ### P1.5 Plate and warm-up calculator

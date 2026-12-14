@@ -16,10 +16,10 @@ export default {
     'Dátumy bez časového posunu používajú časové pásmo tohto zariadenia.',
   'csv.skippedExercise': 'Vynechané',
   'csv.preview': 'Náhľad CSV',
-  'csv.choose': 'Vybrať CSV z Hevy alebo Strong',
+  'csv.choose': 'Vybrať CSV z CRESUM, Hevy alebo Strong',
   'csv.readOnly': 'Iba náhľad. História zostane nezmenená.',
   'csv.unsupported':
-    'Vyberte CSV s tréningami exportované z Hevy alebo Strong.',
+    'Vyberte CSV s tréningami exportované z CRESUM, Hevy alebo Strong.',
   'csv.limit': 'CSV prekračuje limit veľkosti alebo počtu riadkov.',
   'csv.issues': 'Riadky na kontrolu',
   'csv.possibleDuplicates': 'Možné duplicity',

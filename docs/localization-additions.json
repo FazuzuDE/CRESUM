@@ -9354,5 +9354,309 @@
     "context": "StringLiteral/ArrayLiteralExpression/JsxExpression/JsxAttribute:edges/JsxAttributes",
     "kind": "internal",
     "reason": "Safe area inset for the fixed save button."
+  },
+  {
+    "file": "components/WorkoutCsvImportReview.tsx",
+    "line": 175,
+    "text": "CRESUM",
+    "context": "StringLiteral/BinaryExpression/ConditionalExpression/CallExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "components/WorkoutCsvImportReview.tsx",
+    "line": 175,
+    "text": "backup.import",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "components/WorkoutCsvImportReview.tsx",
+    "line": 175,
+    "text": "csv.match",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "components/WorkoutCsvImportReview.tsx",
+    "line": 270,
+    "text": "CRESUM",
+    "context": "StringLiteral/BinaryExpression/ConditionalExpression/ParenthesizedExpression/SpreadElement",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "components/WorkoutCsvPreviewPage.tsx",
+    "line": 226,
+    "text": "CRESUM",
+    "context": "StringLiteral/BinaryExpression/ConditionalExpression/CallExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "components/WorkoutCsvPreviewPage.tsx",
+    "line": 227,
+    "text": "backup.import",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:title",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "components/WorkoutCsvPreviewPage.tsx",
+    "line": 228,
+    "text": "csv.match",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:title",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "lib/cresum-csv-format.ts",
+    "line": 2,
+    "text": "workout_id",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "lib/cresum-csv-format.ts",
+    "line": 3,
+    "text": "workout_name",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "lib/cresum-csv-format.ts",
+    "line": 4,
+    "text": "started_at_utc",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "lib/cresum-csv-format.ts",
+    "line": 5,
+    "text": "start_utc_offset_minutes",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "lib/cresum-csv-format.ts",
+    "line": 6,
+    "text": "start_time_zone",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "lib/cresum-csv-format.ts",
+    "line": 7,
+    "text": "finished_at_utc",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "lib/cresum-csv-format.ts",
+    "line": 8,
+    "text": "finish_utc_offset_minutes",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "lib/cresum-csv-format.ts",
+    "line": 9,
+    "text": "finish_time_zone",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "lib/cresum-csv-format.ts",
+    "line": 10,
+    "text": "workout_effort",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "lib/cresum-csv-format.ts",
+    "line": 11,
+    "text": "exercise_snapshot_id",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "lib/cresum-csv-format.ts",
+    "line": 12,
+    "text": "exercise_library_id",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "lib/cresum-csv-format.ts",
+    "line": 13,
+    "text": "exercise_name",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "lib/cresum-csv-format.ts",
+    "line": 14,
+    "text": "row_type",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "lib/cresum-csv-format.ts",
+    "line": 15,
+    "text": "set_id",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "lib/cresum-csv-format.ts",
+    "line": 16,
+    "text": "set_number",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "lib/cresum-csv-format.ts",
+    "line": 17,
+    "text": "drop_segment_id",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "lib/cresum-csv-format.ts",
+    "line": 18,
+    "text": "drop_segment_number",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "lib/cresum-csv-format.ts",
+    "line": 19,
+    "text": "set_type",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "lib/cresum-csv-format.ts",
+    "line": 20,
+    "text": "completed_at_utc",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "lib/cresum-csv-format.ts",
+    "line": 21,
+    "text": "weight_kg",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "lib/cresum-csv-format.ts",
+    "line": 22,
+    "text": "reps",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "lib/cresum-csv-format.ts",
+    "line": 23,
+    "text": "other_side_reps",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "lib/cresum-csv-format.ts",
+    "line": 24,
+    "text": "performed_to_failure",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "lib/cresum-csv-format.ts",
+    "line": 25,
+    "text": "observed_rest_after_ms",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "lib/cresum-csv-format.ts",
+    "line": 26,
+    "text": "cardio_duration_ms",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "lib/cresum-csv-format.ts",
+    "line": 32,
+    "text": "planned_rest_after_seconds",
+    "context": "StringLiteral/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "lib/cresum-csv-import.ts",
+    "line": 179,
+    "text": "dropset",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:type/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "lib/cresum-csv-import.ts",
+    "line": 181,
+    "text": "normal",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/PropertyAssignment:type/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "lib/cresum-csv-import.ts",
+    "line": 304,
+    "text": "CRESUM",
+    "context": "StringLiteral/PropertyAssignment:source/ObjectLiteralExpression/ReturnStatement/Block",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 257,
+    "text": "CRESUM",
+    "context": "StringLiteral/ArrayLiteralExpression/CallExpression/PropertyAssignment:sourceKey/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 21,
+    "text": "CRESUM",
+    "context": "StringLiteral/LiteralType/UnionType/TypeAliasDeclaration",
+    "kind": "internal",
+    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
   }
 ]

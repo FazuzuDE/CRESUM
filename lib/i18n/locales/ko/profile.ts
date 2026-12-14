@@ -16,9 +16,10 @@ export default {
   'csv.timezone': '시간 오프셋이 없는 날짜는 이 기기의 시간대를 사용합니다.',
   'csv.skippedExercise': '건너뜀',
   'csv.preview': 'CSV 미리보기',
-  'csv.choose': 'Hevy 또는 Strong CSV 선택',
+  'csv.choose': 'CRESUM, Hevy 또는 Strong CSV 선택',
   'csv.readOnly': '미리보기만 합니다. 운동 기록은 변경되지 않습니다.',
-  'csv.unsupported': 'Hevy 또는 Strong에서 내보낸 운동 CSV를 선택하세요.',
+  'csv.unsupported':
+    'CRESUM, Hevy 또는 Strong에서 내보낸 운동 CSV를 선택하세요.',
   'csv.limit': 'CSV가 파일 크기 또는 행 수 제한을 초과합니다.',
   'csv.issues': '확인이 필요한 행',
   'csv.possibleDuplicates': '중복 가능 항목',

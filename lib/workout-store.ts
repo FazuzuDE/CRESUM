@@ -834,9 +834,11 @@ export class WorkoutStore {
       (data.csvUndoneWorkouts ?? []).map(({ id }) => id),
     );
     const added: WorkoutSession[] = [];
-    for (const { start, workout } of entries) {
+    for (const { start, workout, originalId } of entries) {
       if (
         workout.id === data.activeWorkout?.id ||
+        (originalId !== undefined &&
+          (originalId === data.activeWorkout?.id || index.hasId(originalId))) ||
         index.has(workout.name, start, workout.id)
       )
         continue;

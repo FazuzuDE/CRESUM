@@ -17,10 +17,10 @@ export default {
     'Datums zonder tijdsverschil gebruiken de tijdzone van dit apparaat.',
   'csv.skippedExercise': 'Overgeslagen',
   'csv.preview': 'CSV-voorbeeld',
-  'csv.choose': 'CSV uit Hevy of Strong kiezen',
+  'csv.choose': 'CSV uit CRESUM, Hevy of Strong kiezen',
   'csv.readOnly': 'Alleen een voorbeeld. Je geschiedenis blijft ongewijzigd.',
   'csv.unsupported':
-    'Kies een trainings-CSV die uit Hevy of Strong is geëxporteerd.',
+    'Kies een trainings-CSV die uit CRESUM, Hevy of Strong is geëxporteerd.',
   'csv.limit':
     'De CSV overschrijdt de maximale bestandsgrootte of het maximumaantal rijen.',
   'csv.issues': 'Te controleren rijen',

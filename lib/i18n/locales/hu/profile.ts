@@ -17,10 +17,10 @@ export default {
     'Az időeltérés nélküli dátumok az eszköz időzónáját használják.',
   'csv.skippedExercise': 'Kihagyva',
   'csv.preview': 'CSV-előnézet',
-  'csv.choose': 'Hevy vagy Strong CSV kiválasztása',
+  'csv.choose': 'CRESUM, Hevy vagy Strong CSV kiválasztása',
   'csv.readOnly': 'Csak előnézet. Az előzmények nem változnak.',
   'csv.unsupported':
-    'Válassz a Hevyből vagy a Strongból exportált edzés-CSV-t.',
+    'Válassz a CRESUM, Hevyből vagy a Strongból exportált edzés-CSV-t.',
   'csv.limit': 'A CSV túllépi a méret- vagy sorszámkorlátot.',
   'csv.issues': 'Ellenőrizendő sorok',
   'csv.possibleDuplicates': 'Lehetséges ismétlődések',

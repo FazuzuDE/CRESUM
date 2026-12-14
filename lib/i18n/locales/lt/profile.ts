@@ -18,10 +18,10 @@ export default {
     'Datos be laiko poslinkio naudoja šio įrenginio laiko juostą.',
   'csv.skippedExercise': 'Praleista',
   'csv.preview': 'CSV peržiūra',
-  'csv.choose': 'Pasirinkti „Hevy“ arba „Strong“ CSV',
+  'csv.choose': 'Pasirinkti „CRESUM, Hevy“ arba „Strong“ CSV',
   'csv.readOnly': 'Tik peržiūra. Istorija nepasikeis.',
   'csv.unsupported':
-    'Pasirinkite treniruočių CSV, eksportuotą iš „Hevy“ arba „Strong“.',
+    'Pasirinkite treniruočių CSV, eksportuotą iš „CRESUM, Hevy“ arba „Strong“.',
   'csv.limit': 'CSV viršija dydžio arba eilučių skaičiaus ribą.',
   'csv.issues': 'Tikrintinos eilutės',
   'csv.possibleDuplicates': 'Galimi dublikatai',

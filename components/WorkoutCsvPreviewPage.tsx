@@ -222,7 +222,11 @@ export function WorkoutCsvPreviewPage({
                   ) : null}
                   {onImport && file.preview.workouts.length ? (
                     <AppButton
-                      title={t('csv.match')}
+                      title={t(
+                        preview?.source === 'CRESUM'
+                          ? 'backup.import'
+                          : 'csv.match',
+                      )}
                       onPress={() => setReviewOpen(true)}
                       disabled={loading || disabled}
                     />

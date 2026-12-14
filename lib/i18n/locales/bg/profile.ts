@@ -18,9 +18,10 @@ export default {
     'Датите без часово отместване използват часовата зона на устройството.',
   'csv.skippedExercise': 'Пропуснато',
   'csv.preview': 'Преглед на CSV',
-  'csv.choose': 'Избери CSV от Hevy или Strong',
+  'csv.choose': 'Избери CSV от CRESUM, Hevy или Strong',
   'csv.readOnly': 'Само преглед. Историята остава непроменена.',
-  'csv.unsupported': 'Избери CSV с тренировки, експортиран от Hevy или Strong.',
+  'csv.unsupported':
+    'Избери CSV с тренировки, експортиран от CRESUM, Hevy или Strong.',
   'csv.limit': 'CSV надвишава ограничението за размер или брой редове.',
   'csv.issues': 'Редове за проверка',
   'csv.possibleDuplicates': 'Възможни дубликати',
