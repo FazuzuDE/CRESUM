@@ -15,9 +15,10 @@ export default {
   'csv.timezone': 'ऑफ़सेट के बिना तारीखें इस डिवाइस का समय क्षेत्र इस्तेमाल करती हैं।',
   'csv.skippedExercise': 'छोड़ा गया',
   'csv.preview': 'CSV का पूर्वावलोकन',
-  'csv.choose': 'Hevy या Strong की CSV फ़ाइल चुनें',
+  'csv.choose': 'CRESUM, Hevy या Strong की CSV फ़ाइल चुनें',
   'csv.readOnly': 'केवल पूर्वावलोकन। आपका इतिहास नहीं बदलेगा।',
-  'csv.unsupported': 'Hevy या Strong से निर्यात की गई वर्कआउट CSV फ़ाइल चुनें।',
+  'csv.unsupported':
+    'CRESUM, Hevy या Strong से निर्यात की गई वर्कआउट CSV फ़ाइल चुनें।',
   'csv.limit': 'CSV का आकार या पंक्तियों की संख्या सीमा से अधिक है।',
   'csv.issues': 'जाँचने के लिए पंक्तियाँ',
   'csv.possibleDuplicates': 'संभावित डुप्लिकेट',

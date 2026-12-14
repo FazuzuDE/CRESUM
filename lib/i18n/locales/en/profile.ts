@@ -15,9 +15,10 @@ export default {
   'csv.timezone': 'Dates without an offset use this device’s time zone.',
   'csv.skippedExercise': 'Skipped',
   'csv.preview': 'CSV preview',
-  'csv.choose': 'Choose a Hevy or Strong CSV',
+  'csv.choose': 'Choose a CRESUM, Hevy or Strong CSV',
   'csv.readOnly': 'Preview only. Your history stays unchanged.',
-  'csv.unsupported': 'Choose a workout CSV exported from Hevy or Strong.',
+  'csv.unsupported':
+    'Choose a workout CSV exported from CRESUM, Hevy or Strong.',
   'csv.limit': 'The CSV exceeds the file size or row limit.',
   'csv.issues': 'Rows to review',
   'csv.possibleDuplicates': 'Possible duplicates',

@@ -18,10 +18,10 @@ export default {
     'Οι ημερομηνίες χωρίς μετατόπιση ώρας χρησιμοποιούν τη ζώνη ώρας της συσκευής.',
   'csv.skippedExercise': 'Παραλείφθηκε',
   'csv.preview': 'Προεπισκόπηση CSV',
-  'csv.choose': 'Επιλογή CSV από το Hevy ή το Strong',
+  'csv.choose': 'Επιλογή CSV από το CRESUM, Hevy ή το Strong',
   'csv.readOnly': 'Μόνο προεπισκόπηση. Το ιστορικό σου παραμένει αμετάβλητο.',
   'csv.unsupported':
-    'Επίλεξε ένα CSV προπονήσεων που εξήχθη από το Hevy ή το Strong.',
+    'Επίλεξε ένα CSV προπονήσεων που εξήχθη από το CRESUM, Hevy ή το Strong.',
   'csv.limit': 'Το CSV υπερβαίνει το όριο μεγέθους ή γραμμών.',
   'csv.issues': 'Γραμμές για έλεγχο',
   'csv.possibleDuplicates': 'Πιθανά διπλότυπα',

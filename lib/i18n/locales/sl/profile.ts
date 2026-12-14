@@ -16,9 +16,10 @@ export default {
     'Datumi brez časovnega zamika uporabljajo časovni pas te naprave.',
   'csv.skippedExercise': 'Preskočeno',
   'csv.preview': 'Predogled CSV',
-  'csv.choose': 'Izberi CSV iz Hevy ali Strong',
+  'csv.choose': 'Izberi CSV iz CRESUM, Hevy ali Strong',
   'csv.readOnly': 'Samo predogled. Zgodovina ostane nespremenjena.',
-  'csv.unsupported': 'Izberi CSV z vadbami, izvožen iz Hevy ali Strong.',
+  'csv.unsupported':
+    'Izberi CSV z vadbami, izvožen iz CRESUM, Hevy ali Strong.',
   'csv.limit': 'CSV presega omejitev velikosti ali števila vrstic.',
   'csv.issues': 'Vrstice za pregled',
   'csv.possibleDuplicates': 'Možni dvojniki',

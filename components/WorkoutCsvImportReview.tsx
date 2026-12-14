@@ -172,7 +172,7 @@ export function WorkoutCsvImportReview({
         ListHeaderComponent={
           <View style={s.section}>
             <Text style={s.title} accessibilityRole="header">
-              {t('csv.match')}
+              {t(preview.source === 'CRESUM' ? 'backup.import' : 'csv.match')}
             </Text>
             <GlassCard style={s.section}>
               {report(review).map(([label, count]) => (
@@ -267,8 +267,9 @@ export function WorkoutCsvImportReview({
                   ([label, count]) =>
                     label + ' · ' + formatNumber(locale, count),
                 ),
-                t('csv.importScope'),
-                t('csv.timezone'),
+                ...(preview.source === 'CRESUM'
+                  ? [t('backup.importHint')]
+                  : [t('csv.importScope'), t('csv.timezone')]),
               ].join('\n')
             : ''
         }

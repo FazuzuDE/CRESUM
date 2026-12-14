@@ -15,9 +15,10 @@ export default {
   'csv.timezone': 'Datoer uden tidsforskydning bruger denne enheds tidszone.',
   'csv.skippedExercise': 'Sprunget over',
   'csv.preview': 'Forhåndsvisning af CSV',
-  'csv.choose': 'Vælg en CSV fra Hevy eller Strong',
+  'csv.choose': 'Vælg en CSV fra CRESUM, Hevy eller Strong',
   'csv.readOnly': 'Kun forhåndsvisning. Din historik ændres ikke.',
-  'csv.unsupported': 'Vælg en trænings-CSV eksporteret fra Hevy eller Strong.',
+  'csv.unsupported':
+    'Vælg en trænings-CSV eksporteret fra CRESUM, Hevy eller Strong.',
   'csv.limit':
     'CSV-filen overskrider grænsen for størrelse eller antal rækker.',
   'csv.issues': 'Rækker til gennemgang',

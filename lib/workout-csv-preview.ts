@@ -1,3 +1,5 @@
+import { cresumCsvColumns, cresumCsvRestColumn } from './cresum-csv-format';
+import { previewCresumCsv } from './cresum-csv-import';
 import type { WorkoutSession } from './workout-model';
 import { csvSourceWorkoutId } from './workout-snapshot-id';
 
@@ -10,12 +12,13 @@ export class WorkoutCsvError extends Error {
   }
 }
 
-type CsvRecord = { line: number; fields: string[]; malformed: boolean };
+export type CsvRecord = { line: number; fields: string[]; malformed: boolean };
 export type CsvWorkoutStart = { wallTime: number; offsetMinutes?: number };
 type WeightUnit = 'kg' | 'lb';
 type DistanceUnit = 'm' | 'km' | 'mi';
 type SetType = 'normal' | 'warmup' | 'dropset' | 'failure';
-type Source = 'Hevy' | 'Strong';
+type ExternalSource = 'Hevy' | 'Strong';
+type Source = ExternalSource | 'CRESUM';
 
 export type CsvWorkoutSet = {
   line: number;
@@ -42,6 +45,8 @@ export type CsvWorkout = {
   durationSeconds?: number;
   notes?: string;
   sets: CsvWorkoutSet[];
+  cresumSession?: WorkoutSession;
+  cresumImportId?: string;
   possibleHistoryDuplicate: boolean;
   possibleFileDuplicate: boolean;
 };
@@ -51,10 +56,15 @@ export type WorkoutCsvPreview = {
   source: Source;
   workouts: CsvWorkout[];
   issues: CsvIssue[];
+  skippedRows?: number;
 };
 
 // Keep physical line numbers even when a quoted field contains line breaks.
-function* records(text: string, delimiter: string): Generator<CsvRecord, void> {
+function* records(
+  text: string,
+  delimiter: string,
+  preserveNewlines = false,
+): Generator<CsvRecord, void> {
   let line = 1;
   let start = 1;
   let fields: string[] = [];
@@ -65,10 +75,11 @@ function* records(text: string, delimiter: string): Generator<CsvRecord, void> {
   for (let i = 0; i < text.length; i++) {
     const char = text[i];
     if (char === '\r' || char === '\n') {
-      if (char === '\r' && text[i + 1] === '\n') i++;
+      const crlf = char === '\r' && text[i + 1] === '\n';
+      if (crlf) i++;
       line++;
       if (quoted) {
-        value += '\n';
+        value += preserveNewlines ? (crlf ? '\r\n' : char) : '\n';
         continue;
       }
       if (fields.length || value.trim() || closed || malformed)
@@ -148,6 +159,8 @@ export function csvHistoryIndex(history: readonly WorkoutSession[]) {
   history.forEach(add);
   return {
     add,
+    hasId: (id: string) =>
+      ids.has(id) || csvIds.has(csvSourceWorkoutId(id) ?? id),
     has: (title: string, start: CsvWorkoutStart, id?: string) =>
       (id !== undefined &&
         (ids.has(id) || csvIds.has(csvSourceWorkoutId(id) ?? id))) ||
@@ -267,12 +280,16 @@ function identify(text: string) {
     const hevy = hevyHeader.every((key) => columns.includes(key));
     const strong = strongHeader.every((key) => columns.includes(key));
     if ((hevy || strong) && new Set(columns).size === columns.length)
-      return { rows, columns, source: (hevy ? 'Hevy' : 'Strong') as Source };
+      return {
+        rows,
+        columns,
+        source: (hevy ? 'Hevy' : 'Strong') as ExternalSource,
+      };
   }
   throw new WorkoutCsvError('unsupported');
 }
 
-function adapter(source: Source, columns: string[]) {
+function adapter(source: ExternalSource, columns: string[]) {
   const indices = new Map(columns.map((name, index) => [name, index]));
   const has = (name: string) => indices.has(name);
   const hevy = source === 'Hevy';
@@ -408,13 +425,39 @@ function adapter(source: Source, columns: string[]) {
   };
 }
 
+function* boundedRecords(rows: Iterable<CsvRecord>) {
+  let count = 0;
+  for (const row of rows) {
+    if (++count > MAX_RECORDS) throw new WorkoutCsvError('tooLarge');
+    yield row;
+  }
+}
+
 export function previewWorkoutCsv(
   text: string,
   history: readonly WorkoutSession[],
 ): WorkoutCsvPreview {
   if (text.length > MAX_WORKOUT_CSV_BYTES)
     throw new WorkoutCsvError('tooLarge');
-  const { rows, columns, source } = identify(text.replace(/^\uFEFF/, ''));
+  const payload = text.replace(/^\uFEFF/, '');
+  const nativeRows = records(payload, ',', true);
+  const header = nativeRows.next().value;
+  if (
+    header &&
+    !header.malformed &&
+    (header.fields.length === cresumCsvColumns.length ||
+      (header.fields.length === cresumCsvColumns.length + 1 &&
+        header.fields.at(-1) === cresumCsvRestColumn)) &&
+    cresumCsvColumns.every((column, i) => column === header.fields[i])
+  ) {
+    const index = csvHistoryIndex(history);
+    return previewCresumCsv(
+      boundedRecords(nativeRows),
+      index.hasId,
+      header.fields.length,
+    );
+  }
+  const { rows, columns, source } = identify(payload);
   const read = adapter(source, columns);
   const workouts = new Map<
     string,
@@ -422,9 +465,7 @@ export function previewWorkoutCsv(
   >();
   const historyIndex = csvHistoryIndex(history);
   const issues: CsvIssue[] = [];
-  let count = 0;
-  for (const record of rows) {
-    if (++count > MAX_RECORDS) throw new WorkoutCsvError('tooLarge');
+  for (const record of boundedRecords(rows)) {
     if (record.malformed || record.fields.length !== columns.length) {
       issues.push({ line: record.line, type: 'invalid' });
       continue;

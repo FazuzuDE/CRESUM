@@ -16,10 +16,10 @@ export default {
     'Daty bez przesunięcia korzystają ze strefy czasowej tego urządzenia.',
   'csv.skippedExercise': 'Pominięto',
   'csv.preview': 'Podgląd CSV',
-  'csv.choose': 'Wybierz CSV z Hevy lub Strong',
+  'csv.choose': 'Wybierz CSV z CRESUM, Hevy lub Strong',
   'csv.readOnly': 'Tylko podgląd. Historia pozostaje bez zmian.',
   'csv.unsupported':
-    'Wybierz CSV z treningami wyeksportowany z Hevy lub Strong.',
+    'Wybierz CSV z treningami wyeksportowany z CRESUM, Hevy lub Strong.',
   'csv.limit': 'Plik CSV przekracza limit rozmiaru lub liczby wierszy.',
   'csv.issues': 'Wiersze do sprawdzenia',
   'csv.possibleDuplicates': 'Możliwe duplikaty',

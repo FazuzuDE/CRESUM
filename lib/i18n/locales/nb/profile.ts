@@ -16,9 +16,10 @@ export default {
     'Datoer uten tidsforskyvning bruker tidssonen til denne enheten.',
   'csv.skippedExercise': 'Hoppet over',
   'csv.preview': 'Forhåndsvisning av CSV',
-  'csv.choose': 'Velg en CSV fra Hevy eller Strong',
+  'csv.choose': 'Velg en CSV fra CRESUM, Hevy eller Strong',
   'csv.readOnly': 'Bare forhåndsvisning. Historikken endres ikke.',
-  'csv.unsupported': 'Velg en trenings-CSV eksportert fra Hevy eller Strong.',
+  'csv.unsupported':
+    'Velg en trenings-CSV eksportert fra CRESUM, Hevy eller Strong.',
   'csv.limit':
     'CSV-filen overskrider grensen for størrelse eller antall rader.',
   'csv.issues': 'Rader til gjennomgang',

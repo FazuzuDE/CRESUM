@@ -15,10 +15,10 @@ export default {
   'csv.timezone': 'वेळेचा फरक नसलेल्या तारखा या डिव्हाइसचा वेळक्षेत्र वापरतात.',
   'csv.skippedExercise': 'वगळले',
   'csv.preview': 'CSV पूर्वावलोकन',
-  'csv.choose': 'Hevy किंवा Strong ची CSV फाइल निवडा',
+  'csv.choose': 'CRESUM, Hevy किंवा Strong ची CSV फाइल निवडा',
   'csv.readOnly': 'फक्त पूर्वावलोकन. तुमचा इतिहास बदलणार नाही.',
   'csv.unsupported':
-    'Hevy किंवा Strong मधून निर्यात केलेली वर्कआउटची CSV फाइल निवडा.',
+    'CRESUM, Hevy किंवा Strong मधून निर्यात केलेली वर्कआउटची CSV फाइल निवडा.',
   'csv.limit': 'CSV फाइलचा आकार किंवा ओळींची संख्या मर्यादेपेक्षा जास्त आहे.',
   'csv.issues': 'तपासायच्या ओळी',
   'csv.possibleDuplicates': 'संभाव्य दुबार नोंदी',

@@ -15,10 +15,10 @@ export default {
   'csv.timezone': 'Tarikh tanpa ofset menggunakan zon waktu peranti ini.',
   'csv.skippedExercise': 'Dilangkau',
   'csv.preview': 'Pratonton CSV',
-  'csv.choose': 'Pilih CSV daripada Hevy atau Strong',
+  'csv.choose': 'Pilih CSV daripada CRESUM, Hevy atau Strong',
   'csv.readOnly': 'Pratonton sahaja. Sejarah anda tidak berubah.',
   'csv.unsupported':
-    'Pilih CSV senaman yang dieksport daripada Hevy atau Strong.',
+    'Pilih CSV senaman yang dieksport daripada CRESUM, Hevy atau Strong.',
   'csv.limit': 'CSV melebihi had saiz fail atau bilangan baris.',
   'csv.issues': 'Baris untuk disemak',
   'csv.possibleDuplicates': 'Kemungkinan rekod pendua',

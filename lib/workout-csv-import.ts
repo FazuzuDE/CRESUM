@@ -1,3 +1,5 @@
+import { expandCsvDecimal } from './cresum-csv-format';
+import { csvSourceWorkoutId } from './workout-snapshot-id';
 import { DEFAULT_REST_SECONDS } from './planned-exercise';
 import {
   exerciseLibrary,
@@ -11,6 +13,7 @@ import { readCompletedWorkout } from './workout-repository';
 import {
   csvHistoryIndex,
   csvNameKey,
+  previewWorkoutCsv,
   type CsvWorkout,
   type CsvWorkoutSet,
   type CsvWorkoutStart,
@@ -83,11 +86,13 @@ function sourceGroups(workout: CsvWorkout) {
 
 type CsvHistoryDraft = {
   sourceKey: string;
+  originalId?: string;
   start: CsvWorkoutStart;
   session: Omit<WorkoutSession, 'id'>;
 };
 
 export type CsvHistoryEntry = {
+  originalId?: string;
   start: CsvWorkoutStart;
   workout: WorkoutSession;
 };
@@ -114,17 +119,7 @@ function timestamp({ wallTime, offsetMinutes }: CsvWorkoutStart) {
 
 // Expand exponent notation before using the app's exact decimal kg converter.
 function csvWeight(value: number, unit: WeightUnit): string {
-  const [mantissa, exponent] = Math.abs(value).toString().split('e');
-  const [integer, fractional = ''] = mantissa.split('.');
-  let decimal = mantissa;
-  if (exponent !== undefined) {
-    const point = integer.length + Number(exponent);
-    const digits = integer + fractional;
-    if (point <= 0) decimal = '0.' + '0'.repeat(-point) + digits;
-    else if (point >= digits.length) decimal = digits.padEnd(point, '0');
-    else decimal = digits.slice(0, point) + '.' + digits.slice(point);
-  }
-  return (value < 0 ? '-' : '') + storedWeight(decimal, unit);
+  return (value < 0 ? '-' : '') + storedWeight(expandCsvDecimal(value), unit);
 }
 
 function workoutDraft(
@@ -236,6 +231,51 @@ function workoutDraft(
   return { draft, skippedRows, needsUnit };
 }
 
+async function csvImportId(sourceKey: string, originalId?: string) {
+  const priorId = originalId && csvSourceWorkoutId(originalId);
+  if (priorId) return priorId;
+  // eslint-disable-next-line @typescript-eslint/no-require-imports -- Load native crypto only for CSV identity.
+  const crypto = require('expo-crypto') as typeof import('expo-crypto');
+  return (
+    'csv1-' +
+    (await crypto.digestStringAsync(
+      crypto.CryptoDigestAlgorithm.SHA256,
+      sourceKey,
+    ))
+  );
+}
+
+const cresumSourceKey = (id: string) => JSON.stringify(['CRESUM', id]);
+
+export async function prepareWorkoutCsvPreview(
+  text: string,
+  history: readonly WorkoutSession[],
+): Promise<WorkoutCsvPreview> {
+  const preview = previewWorkoutCsv(text, history);
+  if (!preview.workouts[0]?.cresumSession) return preview;
+  const index = csvHistoryIndex(history);
+  const seen = new Set<string>();
+  for (let i = 0; i < preview.workouts.length; i += 32) {
+    const batch = preview.workouts.slice(i, i + 32);
+    const ids = await Promise.all(
+      batch.map(async ({ cresumSession }) =>
+        cresumSession
+          ? csvImportId(cresumSourceKey(cresumSession.id), cresumSession.id)
+          : undefined,
+      ),
+    );
+    for (const [j, workout] of batch.entries()) {
+      const id = ids[j];
+      if (!id) continue;
+      workout.cresumImportId = id;
+      workout.possibleHistoryDuplicate ||= index.hasId(id);
+      workout.possibleFileDuplicate = seen.has(id);
+      seen.add(id);
+    }
+  }
+  return preview;
+}
+
 export function csvImportReview(
   preview: WorkoutCsvPreview,
   history: readonly WorkoutSession[],
@@ -247,13 +287,33 @@ export function csvImportReview(
   const names = new Map<string, string>();
   const entries: CsvHistoryDraft[] = [];
   let duplicates = 0;
-  let skippedRows = preview.issues.filter(
-    ({ type }) => type === 'invalid',
-  ).length;
+  let skippedRows =
+    preview.skippedRows ??
+    preview.issues.filter(({ type }) => type === 'invalid').length;
   let needsUnit = false;
   for (const workout of preview.workouts) {
-    if (index.has(workout.title, workout.start)) {
+    const nativeId = workout.cresumSession?.id;
+    const duplicate =
+      nativeId !== undefined
+        ? index.hasId(nativeId) ||
+          (workout.cresumImportId !== undefined &&
+            index.hasId(workout.cresumImportId))
+        : index.has(workout.title, workout.start);
+    if (duplicate) {
       duplicates++;
+      continue;
+    }
+    if (workout.cresumSession) {
+      const { id, ...session } = workout.cresumSession;
+      entries.push({
+        originalId: id,
+        sourceKey: cresumSourceKey(id),
+        start: workout.start,
+        session,
+      });
+      index.add(workout.cresumSession);
+      if (workout.cresumImportId)
+        index.add({ ...workout.cresumSession, id: workout.cresumImportId });
       continue;
     }
     const groups = sourceGroups(workout);
@@ -296,32 +356,36 @@ export function csvImportReview(
 export async function finalizeCsvHistory(
   drafts: readonly CsvHistoryDraft[],
 ): Promise<CsvHistoryEntry[]> {
-  // Keep the native crypto boundary lazy until the user confirms an import.
-  // eslint-disable-next-line @typescript-eslint/no-require-imports
-  const crypto = require('expo-crypto') as typeof import('expo-crypto');
   const result: CsvHistoryEntry[] = [];
   for (let i = 0; i < drafts.length; i += 32) {
     const batch = await Promise.all(
       drafts.slice(i, i + 32).map(async (draft) => {
-        const id =
-          'csv1-' +
-          (await crypto.digestStringAsync(
-            crypto.CryptoDigestAlgorithm.SHA256,
-            draft.sourceKey,
-          ));
+        const id = await csvImportId(draft.sourceKey, draft.originalId);
+        const nestedId = (snapshotId: string, marker: string) => {
+          const prefix = draft.originalId
+            ? draft.originalId + marker
+            : undefined;
+          return (
+            id +
+            marker +
+            (prefix && snapshotId.startsWith(prefix)
+              ? snapshotId.slice(prefix.length)
+              : snapshotId)
+          );
+        };
         const workout = readCompletedWorkout({
           ...draft.session,
           id,
           exercises: draft.session.exercises.map((exercise) => ({
             ...exercise,
-            id: id + '-e-' + exercise.id,
+            id: nestedId(exercise.id, '-e-'),
             sets: exercise.sets.map((set) => ({
               ...set,
-              id: id + '-s-' + set.id,
+              id: nestedId(set.id, '-s-'),
             })),
           })),
         });
-        return { start: draft.start, workout };
+        return { start: draft.start, workout, originalId: draft.originalId };
       }),
     );
     result.push(...batch);

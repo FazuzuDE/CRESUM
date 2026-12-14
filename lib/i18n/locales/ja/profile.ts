@@ -18,10 +18,10 @@ export default {
     '時差の記載がない日時には、この端末のタイムゾーンを使用します。',
   'csv.skippedExercise': 'スキップ済み',
   'csv.preview': 'CSV プレビュー',
-  'csv.choose': 'Hevy または Strong の CSV を選ぶ',
+  'csv.choose': 'CRESUM, Hevy または Strong の CSV を選ぶ',
   'csv.readOnly': 'プレビューのみです。履歴は変更されません。',
   'csv.unsupported':
-    'Hevy または Strong から書き出したワークアウトの CSV を選んでください。',
+    'CRESUM, Hevy または Strong から書き出したワークアウトの CSV を選んでください。',
   'csv.limit': 'CSV がファイルサイズまたは行数の上限を超えています。',
   'csv.issues': '確認が必要な行',
   'csv.possibleDuplicates': '重複の可能性がある項目',

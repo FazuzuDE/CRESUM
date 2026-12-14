@@ -17,10 +17,10 @@ export default {
     'Saat farkı belirtilmeyen tarihler cihazın saat dilimini kullanır.',
   'csv.skippedExercise': 'Atlandı',
   'csv.preview': 'CSV önizlemesi',
-  'csv.choose': 'Hevy veya Strong CSV dosyası seç',
+  'csv.choose': 'CRESUM, Hevy veya Strong CSV dosyası seç',
   'csv.readOnly': 'Yalnızca önizleme. Geçmişin değişmez.',
   'csv.unsupported':
-    'Hevy veya Strong’dan dışa aktarılan bir antrenman CSV dosyası seç.',
+    'CRESUM, Hevy veya Strong’dan dışa aktarılan bir antrenman CSV dosyası seç.',
   'csv.limit': 'CSV dosyası boyut veya satır sınırını aşıyor.',
   'csv.issues': 'İncelenecek satırlar',
   'csv.possibleDuplicates': 'Olası yinelenen kayıtlar',

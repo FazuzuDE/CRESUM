@@ -18,10 +18,10 @@ export default {
     'Kui kuupäeval puudub UTC nihe, kasutatakse selle seadme ajavööndit.',
   'csv.skippedExercise': 'Vahele jäetud',
   'csv.preview': 'CSV eelvaade',
-  'csv.choose': 'Vali Hevy või Strongi CSV-fail',
+  'csv.choose': 'Vali CRESUM, Hevy või Strongi CSV-fail',
   'csv.readOnly': 'See on ainult eelvaade. Sinu treeninguajalugu ei muutu.',
   'csv.unsupported':
-    'Vali Hevyst või Strongist eksporditud treeningute CSV-fail.',
+    'Vali CRESUM, Hevyst või Strongist eksporditud treeningute CSV-fail.',
   'csv.limit': 'CSV-fail ületab failisuuruse või ridade arvu piirangu.',
   'csv.issues': 'Kontrollimist vajavad read',
   'csv.possibleDuplicates': 'Võimalikud duplikaadid',

@@ -3,33 +3,11 @@ import { completedSetTimestamp } from './workout-metrics';
 import type { WorkoutSession } from './workout-model';
 import { readSetNumbers } from './workout-set-extensions';
 
-const columns = [
-  'workout_id',
-  'workout_name',
-  'started_at_utc',
-  'start_utc_offset_minutes',
-  'start_time_zone',
-  'finished_at_utc',
-  'finish_utc_offset_minutes',
-  'finish_time_zone',
-  'workout_effort',
-  'exercise_snapshot_id',
-  'exercise_library_id',
-  'exercise_name',
-  'row_type',
-  'set_id',
-  'set_number',
-  'drop_segment_id',
-  'drop_segment_number',
-  'set_type',
-  'completed_at_utc',
-  'weight_kg',
-  'reps',
-  'other_side_reps',
-  'performed_to_failure',
-  'observed_rest_after_ms',
-  'cardio_duration_ms',
-];
+import {
+  cresumCsvColumns,
+  cresumCsvRestColumn,
+  isCsvFormulaText,
+} from './cresum-csv-format';
 
 type Cell = string | number | undefined;
 
@@ -41,9 +19,7 @@ function csvRow(values: readonly Cell[]): string {
       // Quoting keeps cell boundaries intact. A leading apostrophe also
       // prevents spreadsheets from treating user-authored text as a formula.
       const text =
-        /^[\t\r\n]/.test(value) || /^\s*[=+\-@＝＋－＠]/u.test(value)
-          ? "'" + value
-          : value;
+        isCsvFormulaText(value) || value.startsWith("'") ? "'" + value : value;
       return '"' + text.replaceAll('"', '""') + '"';
     })
     .join(',');
@@ -57,7 +33,7 @@ function iso(timestamp: number): string | undefined {
 export function exportWorkoutHistoryCsv(
   history: readonly WorkoutSession[],
 ): string {
-  const rows = [columns.join(',')];
+  const rows = [[...cresumCsvColumns, cresumCsvRestColumn].join(',')];
   for (const workout of history) {
     const { finishedAt, startTimeContext, finishTimeContext } = workout;
     if (finishedAt === undefined) continue;
@@ -102,6 +78,7 @@ export function exportWorkoutHistoryCsv(
             set.performedToFailure ? 1 : undefined,
             set.observedRestAfterMs,
             undefined,
+            set.plannedRestAfterSeconds,
           ]),
         );
         set.dropSegments?.forEach((segment, segmentIndex) => {
@@ -122,6 +99,7 @@ export function exportWorkoutHistoryCsv(
               undefined,
               undefined,
               undefined,
+              undefined,
             ]),
           );
         });
@@ -135,6 +113,7 @@ export function exportWorkoutHistoryCsv(
             'cardio',
             ...Array<Cell>(11).fill(undefined),
             elapsed,
+            undefined,
           ]),
         );
       }

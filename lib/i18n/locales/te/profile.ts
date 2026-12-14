@@ -14,9 +14,10 @@ export default {
   'csv.timezone': 'సమయ వ్యత్యాసం లేని తేదీలు ఈ పరికరం సమయ మండలిని ఉపయోగిస్తాయి.',
   'csv.skippedExercise': 'దాటవేయబడింది',
   'csv.preview': 'CSV ముందస్తు వీక్షణ',
-  'csv.choose': 'Hevy లేదా Strong CSV ఫైల్‌ను ఎంచుకోండి',
+  'csv.choose': 'CRESUM, Hevy లేదా Strong CSV ఫైల్‌ను ఎంచుకోండి',
   'csv.readOnly': 'ముందస్తు వీక్షణ మాత్రమే. మీ చరిత్ర మారదు.',
-  'csv.unsupported': 'Hevy లేదా Strong నుంచి ఎగుమతి చేసిన వర్కౌట్ CSV ఫైల్‌ను ఎంచుకోండి.',
+  'csv.unsupported':
+    'CRESUM, Hevy లేదా Strong నుంచి ఎగుమతి చేసిన వర్కౌట్ CSV ఫైల్‌ను ఎంచుకోండి.',
   'csv.limit': 'CSV ఫైల్ పరిమాణం లేదా వరుసల పరిమితిని మించింది.',
   'csv.issues': 'పరిశీలించాల్సిన వరుసలు',
   'csv.possibleDuplicates': 'నకిలీగా ఉండే నమోదులు',

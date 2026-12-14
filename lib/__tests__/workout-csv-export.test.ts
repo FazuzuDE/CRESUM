@@ -1,8 +1,24 @@
+import { previewWorkoutCsv } from '../workout-csv-preview';
+import {
+  csvImportReview,
+  finalizeCsvHistory,
+  prepareWorkoutCsvPreview,
+} from '../workout-csv-import';
 import { cardioExerciseIds } from '../cardio-timer';
 import { exportWorkoutHistoryCsv } from '../workout-csv-export';
 import type { WorkoutSession } from '../workout-model';
 
-it('exports completed sets, drop segments and cardio with stable IDs and original time contexts', () => {
+jest.mock('expo-crypto', () => ({
+  CryptoDigestAlgorithm: { SHA256: 'SHA-256' },
+  digestStringAsync: async (_algorithm: string, value: string) =>
+    jest
+      .requireActual('node:crypto')
+      .createHash('sha256')
+      .update(value)
+      .digest('hex'),
+}));
+
+it('round trips completed sets, drop segments and cardio with original time contexts', async () => {
   const workout: WorkoutSession = {
     id: 'workout-1',
     templateId: 'private-template',
@@ -31,6 +47,7 @@ it('exports completed sets, drop segments and cardio with stable IDs and origina
             completedAt: 25_000,
             performedToFailure: true,
             observedRestAfterMs: 1200,
+            plannedRestAfterSeconds: 60,
             dropSegments: [
               { id: 'drop-1', weight: '15', reps: '10', otherSideReps: '9' },
             ],
@@ -60,21 +77,88 @@ it('exports completed sets, drop segments and cardio with stable IDs and origina
   expect(csv.startsWith('\uFEFFworkout_id,workout_name,started_at_utc,')).toBe(
     true,
   );
-  expect(csv.split('\r\n', 1)[0].split(',')).toHaveLength(25);
+  expect(csv.split('\r\n', 1)[0].split(',')).toHaveLength(26);
   expect(csv).toContain(
     prefix +
-      `,"exercise-1","leg-press","'+Leg Press","set","set-1",2,,,"working","1970-01-01T00:00:25.000Z",22.5,8,7,1,1200,\r\n`,
+      `,"exercise-1","leg-press","'+Leg Press","set","set-1",2,,,"working","1970-01-01T00:00:25.000Z",22.5,8,7,1,1200,,60\r\n`,
   );
   expect(csv).toContain(
     prefix +
-      `,"exercise-1","leg-press","'+Leg Press","drop_segment","set-1",2,"drop-1",1,"working","1970-01-01T00:00:25.000Z",15,10,9,,,\r\n`,
+      `,"exercise-1","leg-press","'+Leg Press","drop_segment","set-1",2,"drop-1",1,"working","1970-01-01T00:00:25.000Z",15,10,9,,,,\r\n`,
   );
   expect(csv).toContain(
     prefix +
       `,"exercise-2","${workout.exercises[1].libraryId}","Cardio","cardio",` +
       ','.repeat(11) +
-      '12345\r\n',
+      '12345,\r\n',
   );
   expect(csv).not.toMatch(/draft|active|private-template/);
   expect(JSON.stringify(workout)).toBe(original);
+  const preview = previewWorkoutCsv(csv, []);
+  expect(preview).toMatchObject({ source: 'CRESUM', issues: [] });
+  const review = csvImportReview(preview, [], new Map());
+  expect(review).toMatchObject({
+    unresolved: 0,
+    duplicates: 0,
+    skippedRows: 0,
+  });
+  const [entry] = await finalizeCsvHistory(review.entries);
+  expect(entry.originalId).toBe(workout.id);
+  expect(entry.workout).toMatchObject({
+    name: workout.name,
+    startTimeContext: workout.startTimeContext,
+    finishTimeContext: workout.finishTimeContext,
+    effort: 8,
+    exercises: [
+      {
+        name: '+Leg Press',
+        sets: [
+          {
+            weight: '22.5',
+            reps: '8',
+            otherSideReps: '7',
+            completedAt: 25000,
+            observedRestAfterMs: 1200,
+            plannedRestAfterSeconds: 60,
+            performedToFailure: true,
+            dropSegments: [{ weight: '15', reps: '10' }],
+          },
+        ],
+      },
+      { cardio: { elapsedMs: 12345 } },
+    ],
+  });
+  expect(
+    previewWorkoutCsv(csv, [workout]).workouts[0].possibleHistoryDuplicate,
+  ).toBe(true);
+  const prepared = await prepareWorkoutCsvPreview(csv, [entry.workout]);
+  expect(prepared.workouts[0].possibleHistoryDuplicate).toBe(true);
+  expect(csvImportReview(prepared, [entry.workout], new Map()).duplicates).toBe(
+    1,
+  );
+
+  const apostropheTitle = "'=literal title";
+  const apostropheCsv = exportWorkoutHistoryCsv([
+    { ...workout, name: apostropheTitle },
+  ]);
+  expect(previewWorkoutCsv(apostropheCsv, []).workouts[0].title).toBe(
+    apostropheTitle,
+  );
+
+  const invalid = previewWorkoutCsv(
+    csv.replace('"drop-1",1', '"drop-1",2'),
+    [],
+  );
+  expect(invalid.workouts).toHaveLength(0);
+  expect(invalid.issues).toHaveLength(1);
+  expect(invalid.skippedRows).toBe(3);
+  const oldExport = csv
+    .replace(',planned_rest_after_seconds', '')
+    .replace(',1200,,60\r\n', ',1200,\r\n')
+    .replace('15,10,9,,,,\r\n', '15,10,9,,,\r\n')
+    .replace('12345,\r\n', '12345\r\n');
+  expect(
+    previewWorkoutCsv(oldExport, []).workouts[0].cresumSession?.exercises[0]
+      .sets[0].completedAt,
+  ).toBe(25000);
 });
