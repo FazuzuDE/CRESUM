@@ -252,4 +252,6 @@ export default {
   'catalog.program.gym-general_fitness-some': 'Splošna telesna pripravljenost',
   'catalog.program.gym-general_fitness-experienced':
     'Splošna telesna pripravljenost',
+  'catalog.equipment.convertible-pec-deck':
+    'Kombinirana naprava za razpiranje rok za prsi in zadnja ramena',
 } as const;

@@ -271,4 +271,6 @@ export default {
   'catalog.program.gym-general_fitness-beginner': 'Fizinė forma',
   'catalog.program.gym-general_fitness-some': 'Fizinė forma',
   'catalog.program.gym-general_fitness-experienced': 'Fizinė forma',
+  'catalog.equipment.convertible-pec-deck':
+    'Krūtinės ir galinių deltų treniruoklis „du viename“',
 } as const;

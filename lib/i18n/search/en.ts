@@ -666,6 +666,10 @@ export default {
     rope: ['triceps rope', 'cable rope'],
     'single-handle': ['D handle', 'single cable handle'],
     'ankle-strap': ['ankle cuff', 'cable ankle strap'],
+    'convertible-pec-deck': [
+      'Convertible Pec Deck',
+      'Pec Deck Rear Delt Combo',
+    ],
   },
   muscle: {
     chest: ['pecs', 'pectorals'],

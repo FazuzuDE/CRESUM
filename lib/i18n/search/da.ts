@@ -746,6 +746,7 @@ export default {
     rope: ['tricepsreb', 'kabelreb'],
     'single-handle': ['enhåndsgreb', 'D-håndtag'],
     'ankle-strap': ['ankelmanchet', 'strop til anklen'],
+    'convertible-pec-deck': ['Kombineret pec deck og bagskuldermaskine'],
   },
   muscle: {
     chest: ['brystmuskler', 'store brystmuskel'],

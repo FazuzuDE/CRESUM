@@ -560,6 +560,7 @@ export default {
     rope: ['halat', 'triceps ipi'],
     'single-handle': ['tekli tutacak', 'D tutacak'],
     'ankle-strap': ['ayak bileği kayışı', 'bilek manşeti'],
+    'convertible-pec-deck': ['Kombine göğüs ve arka omuz açış makinesi'],
   },
   muscle: {
     chest: ['göğüs', 'göğüs kasları'],

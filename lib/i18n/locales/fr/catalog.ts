@@ -257,4 +257,6 @@ export default {
     'Abduction de hanche debout à la poulie basse',
   'catalog.exercise.standing-cable-hip-adduction':
     'Adduction de hanche debout à la poulie basse',
+  'catalog.equipment.convertible-pec-deck':
+    'Pec deck combiné pectoraux et deltoïdes postérieurs',
 } as const;

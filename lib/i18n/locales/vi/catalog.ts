@@ -231,4 +231,5 @@ export default {
     'Dạng hông đứng với cáp ròng rọc thấp',
   'catalog.exercise.standing-cable-hip-adduction':
     'Khép hông đứng với cáp thấp',
+  'catalog.equipment.convertible-pec-deck': 'Máy ép ngực và vai sau kết hợp',
 } as const;

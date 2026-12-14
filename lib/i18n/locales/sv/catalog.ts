@@ -232,4 +232,6 @@ export default {
     'Stående höftabduktion i låg kabel',
   'catalog.exercise.standing-cable-hip-adduction':
     'Stående höftadduktion i kabelmaskin',
+  'catalog.equipment.convertible-pec-deck':
+    'Kombinerad pec deck för bröst och baksida axlar',
 } as const;

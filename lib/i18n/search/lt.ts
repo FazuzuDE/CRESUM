@@ -837,6 +837,9 @@ export default {
       'dirželis kojai',
       'bloko dirželis čiurnai',
     ],
+    'convertible-pec-deck': [
+      'Krūtinės ir galinių deltų treniruoklis „du viename“',
+    ],
   },
   muscle: {
     chest: ['krūtinės raumenys', 'krūtinės raumuo', 'krūtinės raumenynas'],

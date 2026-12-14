@@ -233,4 +233,5 @@ export default {
     'إبعاد الورك واقفًا بكابل البكرة السفلية',
   'catalog.exercise.standing-cable-hip-adduction':
     'تقريب الورك واقفًا بالكابل السفلي',
+  'catalog.equipment.convertible-pec-deck': 'جهاز تفتيح الصدر والكتف الخلفي',
 } as const;

@@ -71,6 +71,7 @@ export const equipmentTaxonomy = [
   { id: 'ez-bar', label: 'EZ Bar' },
   { id: 'ab-wheel', label: 'Ab Wheel' },
   { id: 'resistance-band', label: 'Resistance Band' },
+  { id: 'convertible-pec-deck', label: 'Convertible Pec Deck' },
 ] as const;
 
 export type EquipmentId = (typeof equipmentTaxonomy)[number]['id'];

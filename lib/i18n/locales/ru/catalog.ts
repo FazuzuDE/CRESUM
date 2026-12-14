@@ -254,4 +254,6 @@ export default {
     'Отведение бедра стоя на нижнем блоке',
   'catalog.exercise.standing-cable-hip-adduction':
     'Приведение бедра стоя на нижнем блоке',
+  'catalog.equipment.convertible-pec-deck':
+    'Комбинированная бабочка для груди и задних дельт',
 } as const;

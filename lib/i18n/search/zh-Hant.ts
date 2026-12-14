@@ -432,6 +432,7 @@ export default {
     rope: ['三頭繩', '繩索握把'],
     'single-handle': ['單手握把', 'D 型握把'],
     'ankle-strap': ['踝帶', '腳踝扣帶'],
+    'convertible-pec-deck': ['夾胸及反向飛鳥兩用機'],
   },
   muscle: {
     chest: ['胸部', '胸大肌'],

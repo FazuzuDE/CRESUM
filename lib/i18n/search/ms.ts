@@ -714,6 +714,7 @@ export default {
     rope: ['tali trisep', 'tali takal', 'cable rope'],
     'single-handle': ['pemegang d', 'pemegang kabel satu tangan', 'd handle'],
     'ankle-strap': ['tali buku lali', 'ankle cuff', 'gelang buku lali kabel'],
+    'convertible-pec-deck': ['Mesin pec deck gabungan dada dan bahu belakang'],
   },
   muscle: {
     chest: ['pektoral', 'otot dada'],

@@ -703,6 +703,7 @@ export default {
     rope: ['dây thừng kéo tay sau', 'dây cáp thừng'],
     'single-handle': ['tay cầm chữ D', 'tay kéo một bên'],
     'ankle-strap': ['đai mắt cá', 'dây đeo cổ chân'],
+    'convertible-pec-deck': ['Máy ép ngực và vai sau kết hợp'],
   },
   muscle: {
     chest: ['cơ ngực', 'ngực'],

@@ -539,6 +539,7 @@ export default {
     rope: ['삼두 로프', '케이블 로프'],
     'single-handle': ['D 핸들', '한손 케이블 손잡이'],
     'ankle-strap': ['발목 커프', '케이블 발목 스트랩'],
+    'convertible-pec-deck': ['펙 덱 플라이·리어 델트 겸용 머신'],
   },
   muscle: {
     chest: ['가슴 근육', '대흉근'],

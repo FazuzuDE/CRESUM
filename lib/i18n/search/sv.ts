@@ -677,6 +677,7 @@ export default {
     rope: ['kabelrep', 'dragrep', 'triceps rep'],
     'single-handle': ['D-handtag', 'enhandsgrepp', 'kabelhandtag för en hand'],
     'ankle-strap': ['ankelrem', 'vristrem', 'fotledsmanschett'],
+    'convertible-pec-deck': ['Kombinerad pec deck för bröst och baksida axlar'],
   },
   muscle: {
     chest: ['bröst', 'pectoralis', 'bröstmuskel'],

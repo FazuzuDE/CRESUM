@@ -650,6 +650,9 @@ export default {
     rope: ['tricepstouw', 'kabeltouw', 'triceps rope'],
     'single-handle': ['enkel handvat', 'D-greep', 'eenhandsgreep'],
     'ankle-strap': ['enkelband', 'enkelmanchet', 'enkelband voor kabel'],
+    'convertible-pec-deck': [
+      'Gecombineerd pec deck voor borst en achterste schouder',
+    ],
   },
   muscle: {
     chest: ['borstspieren', 'borst', 'pecs'],

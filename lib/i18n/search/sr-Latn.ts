@@ -1192,6 +1192,7 @@ export default {
       'manžetna za nogu',
       'manzetna za nogu',
     ],
+    'convertible-pec-deck': ['Kombinovana sprava za grudi i zadnje rame'],
   },
   muscle: {
     chest: [

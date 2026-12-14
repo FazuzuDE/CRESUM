@@ -862,5 +862,8 @@ export default {
     rope: ['tõmbeköis', 'köiskäepide', 'triitsepsiköis', 'nöörkäepide'],
     'single-handle': ['ühe käe käepide', 'D-käepide', 'ühekäekäepide'],
     'ankle-strap': ['hüppeliigese rihm', 'pahkluurihm', 'jalarihm plokile'],
+    'convertible-pec-deck': [
+      'Rinna ja tagumise deltalihase kombineeritud trenažöör',
+    ],
   },
 } satisfies SearchAliasCatalog;

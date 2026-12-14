@@ -729,6 +729,7 @@ export default {
     rope: ['tricepstau', 'tau til kabel'],
     'single-handle': ['enhåndsgrep', 'D-håndtak'],
     'ankle-strap': ['ankelmansjett', 'stropp til ankelen'],
+    'convertible-pec-deck': ['Kombinert pec deck for bryst og bakside skulder'],
   },
   muscle: {
     chest: ['brystmusklene', 'store brystmuskel'],

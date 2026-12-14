@@ -255,4 +255,6 @@ export default {
     'Staande heupabductie aan de lage kabel',
   'catalog.exercise.standing-cable-hip-adduction':
     'Staande heupadductie aan de lage kabel',
+  'catalog.equipment.convertible-pec-deck':
+    'Gecombineerd pec deck voor borst en achterste schouder',
 } as const;

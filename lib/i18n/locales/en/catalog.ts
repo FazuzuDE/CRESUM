@@ -185,6 +185,7 @@ export default {
   "catalog.equipment.ez-bar": "EZ Bar",
   "catalog.equipment.ab-wheel": "Ab Wheel",
   "catalog.equipment.resistance-band": "Resistance Band",
+  "catalog.equipment.convertible-pec-deck": "Convertible Pec Deck",
   "catalog.template.upper": "Upper Body",
   "catalog.template.push": "Push Day",
   "catalog.template.legs": "Leg Day",

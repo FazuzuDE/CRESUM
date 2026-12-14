@@ -586,6 +586,7 @@ export default {
     rope: ['tali trisep', 'tali katrol'],
     'single-handle': ['pegangan D', 'pegangan kabel satu tangan'],
     'ankle-strap': ['manset pergelangan kaki', 'tali kaki kabel'],
+    'convertible-pec-deck': ['Mesin pec deck gabungan dada dan bahu belakang'],
   },
   muscle: {
     chest: ['otot dada', 'pektoral'],

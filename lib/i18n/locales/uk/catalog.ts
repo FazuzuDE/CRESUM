@@ -253,4 +253,6 @@ export default {
     'Відведення стегна стоячи на нижньому блоці',
   'catalog.exercise.standing-cable-hip-adduction':
     'Приведення стегна стоячи на нижньому блоці',
+  'catalog.equipment.convertible-pec-deck':
+    'Комбінований тренажер «метелик» для грудей і задніх дельт',
 } as const;

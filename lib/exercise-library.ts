@@ -183,7 +183,7 @@ export const exerciseLibrary = [
     name: 'Pec Deck Fly',
     primaryMuscles: ['chest'],
     secondaryMuscles: ['front-delts'],
-    equipment: ['machine'],
+    equipment: ['machine', 'convertible-pec-deck'],
     movementPattern: 'isolation',
   }),
   exercise({
@@ -473,7 +473,7 @@ export const exerciseLibrary = [
     name: 'Reverse Pec Deck',
     primaryMuscles: ['rear-delts'],
     secondaryMuscles: ['upper-back'],
-    equipment: ['machine'],
+    equipment: ['machine', 'convertible-pec-deck'],
     movementPattern: 'isolation',
   }),
   exercise({

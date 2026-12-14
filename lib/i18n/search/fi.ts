@@ -738,6 +738,7 @@ export default {
     rope: ['ojentajaköysi', 'vetoköysi'],
     'single-handle': ['yhden käden kahva', 'D-kahva'],
     'ankle-strap': ['nilkkaremmi', 'nilkkamansetti'],
+    'convertible-pec-deck': ['Rinta- ja takaolkapääyhdistelmälaite'],
   },
   muscle: {
     chest: ['rintalihas', 'iso rintalihas'],

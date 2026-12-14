@@ -236,4 +236,6 @@ export default {
     'Alt makarada ayakta kalça abdüksiyonu',
   'catalog.exercise.standing-cable-hip-adduction':
     'Alt makarada ayakta kalça adduksiyonu',
+  'catalog.equipment.convertible-pec-deck':
+    'Kombine göğüs ve arka omuz açış makinesi',
 } as const;

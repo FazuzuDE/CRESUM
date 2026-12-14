@@ -29,4 +29,5 @@ export const catalogArtwork: Record<string, ImageSourcePropType | undefined> = {
   bench: require('../assets/equipment/bench.webp'),
   'step-platform': require('../assets/equipment/step-platform.webp'),
   'resistance-band': require('../assets/equipment/resistance-band.webp'),
+  'convertible-pec-deck': require('../assets/equipment/convertible-pec-deck.webp'),
 };

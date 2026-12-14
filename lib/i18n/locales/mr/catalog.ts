@@ -220,4 +220,5 @@ export default {
     'लो पुलीवर उभे राहून हिप अब्डक्शन',
   'catalog.exercise.standing-cable-hip-adduction':
     'उभे राहून खालच्या पुलीने हिप अॅडक्शन',
+  'catalog.equipment.convertible-pec-deck': 'चेस्ट फ्लाय आणि रिअर डेल्टचे संयुक्त मशीन',
 } as const;

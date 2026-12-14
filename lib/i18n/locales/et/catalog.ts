@@ -248,4 +248,6 @@ export default {
   'catalog.program.gym-general_fitness-beginner': 'Üldfüüsiline vorm',
   'catalog.program.gym-general_fitness-some': 'Üldfüüsiline vorm',
   'catalog.program.gym-general_fitness-experienced': 'Üldfüüsiline vorm',
+  'catalog.equipment.convertible-pec-deck':
+    'Rinna ja tagumise deltalihase kombineeritud trenažöör',
 } as const;

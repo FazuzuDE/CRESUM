@@ -44,3 +44,13 @@ it('selects both the cable station and rope by default for Face Pull', () => {
     'rope',
   ]);
 });
+
+it('uses one catalog image for both exercises on the convertible pec deck', () => {
+  const id = 'convertible-pec-deck';
+  expect(
+    exerciseEquipmentCatalog.filter((item) => item.id === id),
+  ).toHaveLength(1);
+  expect(defaultExerciseEquipment('pec-deck-fly')).toContain(id);
+  expect(defaultExerciseEquipment('reverse-pec-deck')).toContain(id);
+  expect(parseExerciseEquipment(JSON.stringify([id]))).toEqual([id]);
+});

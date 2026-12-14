@@ -263,4 +263,6 @@ export default {
     'Odwodzenie nogi w bok na dolnym wyciągu',
   'catalog.exercise.standing-cable-hip-adduction':
     'Przywodzenie biodra stojąc na wyciągu dolnym',
+  'catalog.equipment.convertible-pec-deck':
+    'Maszyna łączona typu pec deck na klatkę i tył barków',
 } as const;

@@ -240,4 +240,6 @@ export default {
   'catalog.program.gym-general_fitness-beginner': 'Általános fittség',
   'catalog.program.gym-general_fitness-some': 'Általános fittség',
   'catalog.program.gym-general_fitness-experienced': 'Általános fittség',
+  'catalog.equipment.convertible-pec-deck':
+    'Kombinált tárogató és hátsóváll-gép',
 } as const;

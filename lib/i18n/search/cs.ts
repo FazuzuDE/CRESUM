@@ -614,6 +614,7 @@ export default {
     rope: ['tricepsové lano', 'lano na kladku'],
     'single-handle': ['jednoruční madlo', 'D úchop'],
     'ankle-strap': ['kotníková manžeta', 'popruh na kotník'],
+    'convertible-pec-deck': ['Kombinovaný pec deck na prsa a zadní delty'],
   },
   muscle: {
     chest: ['prsa', 'hrudník'],

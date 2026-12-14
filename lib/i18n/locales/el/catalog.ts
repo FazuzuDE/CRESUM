@@ -263,4 +263,6 @@ export default {
   'catalog.program.gym-general_fitness-beginner': 'Γενική φυσική κατάσταση',
   'catalog.program.gym-general_fitness-some': 'Γενική φυσική κατάσταση',
   'catalog.program.gym-general_fitness-experienced': 'Γενική φυσική κατάσταση',
+  'catalog.equipment.convertible-pec-deck':
+    'Συνδυαστικό μηχάνημα στήθους και οπίσθιων δελτοειδών',
 } as const;

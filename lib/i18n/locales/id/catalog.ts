@@ -241,4 +241,6 @@ export default {
     'Abduksi pinggul berdiri dengan kabel rendah',
   'catalog.exercise.standing-cable-hip-adduction':
     'Adduksi pinggul berdiri dengan kabel',
+  'catalog.equipment.convertible-pec-deck':
+    'Mesin pec deck gabungan dada dan bahu belakang',
 } as const;

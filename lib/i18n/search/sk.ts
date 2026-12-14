@@ -827,6 +827,7 @@ export default {
       'popruh na členok',
       'členkový remienok',
     ],
+    'convertible-pec-deck': ['Kombinovaný pec deck na hrudník a zadné delty'],
   },
   muscle: {
     chest: ['prsné svaly', 'prsia', 'pektorály'],

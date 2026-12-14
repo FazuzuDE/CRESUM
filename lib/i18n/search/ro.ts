@@ -795,6 +795,9 @@ export default {
       'manșetă de gleznă pentru scripete',
       'curea pentru gleznă',
     ],
+    'convertible-pec-deck': [
+      'Aparat combinat pentru piept și deltoidul posterior',
+    ],
   },
   muscle: {
     chest: ['pectoral', 'mușchi pectorali'],
