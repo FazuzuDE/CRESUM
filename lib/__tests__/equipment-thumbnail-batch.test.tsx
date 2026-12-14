@@ -10,6 +10,7 @@ import { equipmentSource } from '@/components/MetricWidget';
 import { catalogArtwork } from '@/components/equipmentArtwork';
 import {
   defaultExerciseEquipment,
+  illustratedExerciseEquipment,
   parseExerciseEquipment,
   exerciseEquipmentCatalog,
 } from '@/lib/exercise-equipment-catalog';
@@ -31,7 +32,8 @@ it.each(items)(
   (exercise, id) => {
     expect(catalogArtwork[id]).toBeDefined();
     expect(equipmentSource(exercise)).toBe(catalogArtwork[id]);
-    expect(defaultExerciseEquipment(exercise)).toContain(id);
+    expect(defaultExerciseEquipment(exercise)).not.toContain(id);
+    expect(illustratedExerciseEquipment(exercise)).toContain(id);
     expect(parseExerciseEquipment('["cable","rope"]')).toEqual(
       expect.arrayContaining(['cable', 'rope']),
     );
@@ -78,19 +80,19 @@ it('does not replace the training hardware or attachment already chosen for a sa
     exerciseEquipmentCatalog.filter((item) => item.id === single),
   ).toHaveLength(1);
   expect(
-    defaultExerciseEquipment('seated-cable-row-close-neutral-v-handle'),
+    illustratedExerciseEquipment('seated-cable-row-close-neutral-v-handle'),
   ).toEqual(expect.arrayContaining(['cable', combo, 'v-handle']));
-  expect(defaultExerciseEquipment('lat-pulldown-wide-pronated-bar')).toEqual(
-    expect.arrayContaining(['cable', combo, 'wide-bar']),
-  );
+  expect(
+    illustratedExerciseEquipment('lat-pulldown-wide-pronated-bar'),
+  ).toEqual(expect.arrayContaining(['cable', combo, 'wide-bar']));
   expect(parseExerciseEquipment('["cable","v-handle"]')).toEqual(
     expect.arrayContaining(['cable', 'v-handle']),
   );
   expect(parseExerciseEquipment('["cable","v-handle"]')).not.toContain(combo);
   expect(
-    defaultExerciseEquipment('standing-cable-hip-abduction'),
+    illustratedExerciseEquipment('standing-cable-hip-abduction'),
   ).not.toContain(combo);
   expect(
-    defaultExerciseEquipment('standing-cable-hip-adduction'),
+    illustratedExerciseEquipment('standing-cable-hip-adduction'),
   ).not.toContain(single);
 });
