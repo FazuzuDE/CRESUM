@@ -46,6 +46,7 @@ export type CsvWorkout = {
   notes?: string;
   sets: CsvWorkoutSet[];
   cresumSession?: WorkoutSession;
+  cresumImportId?: string;
   possibleHistoryDuplicate: boolean;
   possibleFileDuplicate: boolean;
 };
@@ -452,7 +453,7 @@ export function previewWorkoutCsv(
     const index = csvHistoryIndex(history);
     return previewCresumCsv(
       boundedRecords(nativeRows),
-      index.has,
+      index.hasId,
       header.fields.length,
     );
   }

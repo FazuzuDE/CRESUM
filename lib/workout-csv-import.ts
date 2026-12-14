@@ -13,6 +13,7 @@ import { readCompletedWorkout } from './workout-repository';
 import {
   csvHistoryIndex,
   csvNameKey,
+  previewWorkoutCsv,
   type CsvWorkout,
   type CsvWorkoutSet,
   type CsvWorkoutStart,
@@ -230,6 +231,51 @@ function workoutDraft(
   return { draft, skippedRows, needsUnit };
 }
 
+async function csvImportId(sourceKey: string, originalId?: string) {
+  const priorId = originalId && csvSourceWorkoutId(originalId);
+  if (priorId) return priorId;
+  // eslint-disable-next-line @typescript-eslint/no-require-imports -- Load native crypto only for CSV identity.
+  const crypto = require('expo-crypto') as typeof import('expo-crypto');
+  return (
+    'csv1-' +
+    (await crypto.digestStringAsync(
+      crypto.CryptoDigestAlgorithm.SHA256,
+      sourceKey,
+    ))
+  );
+}
+
+const cresumSourceKey = (id: string) => JSON.stringify(['CRESUM', id]);
+
+export async function prepareWorkoutCsvPreview(
+  text: string,
+  history: readonly WorkoutSession[],
+): Promise<WorkoutCsvPreview> {
+  const preview = previewWorkoutCsv(text, history);
+  if (preview.source !== 'CRESUM') return preview;
+  const index = csvHistoryIndex(history);
+  const seen = new Set<string>();
+  for (let i = 0; i < preview.workouts.length; i += 32) {
+    const batch = preview.workouts.slice(i, i + 32);
+    const ids = await Promise.all(
+      batch.map(async ({ cresumSession }) =>
+        cresumSession
+          ? csvImportId(cresumSourceKey(cresumSession.id), cresumSession.id)
+          : undefined,
+      ),
+    );
+    for (const [j, workout] of batch.entries()) {
+      const id = ids[j];
+      if (!id) continue;
+      workout.cresumImportId = id;
+      workout.possibleHistoryDuplicate ||= index.hasId(id);
+      workout.possibleFileDuplicate = seen.has(id);
+      seen.add(id);
+    }
+  }
+  return preview;
+}
+
 export function csvImportReview(
   preview: WorkoutCsvPreview,
   history: readonly WorkoutSession[],
@@ -246,7 +292,14 @@ export function csvImportReview(
     preview.issues.filter(({ type }) => type === 'invalid').length;
   let needsUnit = false;
   for (const workout of preview.workouts) {
-    if (index.has(workout.title, workout.start, workout.cresumSession?.id)) {
+    const nativeId = workout.cresumSession?.id;
+    const duplicate =
+      nativeId !== undefined
+        ? index.hasId(nativeId) ||
+          (workout.cresumImportId !== undefined &&
+            index.hasId(workout.cresumImportId))
+        : index.has(workout.title, workout.start);
+    if (duplicate) {
       duplicates++;
       continue;
     }
@@ -254,11 +307,13 @@ export function csvImportReview(
       const { id, ...session } = workout.cresumSession;
       entries.push({
         originalId: id,
-        sourceKey: JSON.stringify(['CRESUM', id]),
+        sourceKey: cresumSourceKey(id),
         start: workout.start,
         session,
       });
       index.add(workout.cresumSession);
+      if (workout.cresumImportId)
+        index.add({ ...workout.cresumSession, id: workout.cresumImportId });
       continue;
     }
     const groups = sourceGroups(workout);
@@ -301,20 +356,11 @@ export function csvImportReview(
 export async function finalizeCsvHistory(
   drafts: readonly CsvHistoryDraft[],
 ): Promise<CsvHistoryEntry[]> {
-  // Keep the native crypto boundary lazy until the user confirms an import.
-  // eslint-disable-next-line @typescript-eslint/no-require-imports
-  const crypto = require('expo-crypto') as typeof import('expo-crypto');
   const result: CsvHistoryEntry[] = [];
   for (let i = 0; i < drafts.length; i += 32) {
     const batch = await Promise.all(
       drafts.slice(i, i + 32).map(async (draft) => {
-        const id =
-          (draft.originalId && csvSourceWorkoutId(draft.originalId)) ||
-          'csv1-' +
-            (await crypto.digestStringAsync(
-              crypto.CryptoDigestAlgorithm.SHA256,
-              draft.sourceKey,
-            ));
+        const id = await csvImportId(draft.sourceKey, draft.originalId);
         const nestedId = (snapshotId: string, marker: string) => {
           const prefix = draft.originalId
             ? draft.originalId + marker

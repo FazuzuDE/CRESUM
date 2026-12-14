@@ -839,7 +839,9 @@ export class WorkoutStore {
         workout.id === data.activeWorkout?.id ||
         (originalId !== undefined &&
           (originalId === data.activeWorkout?.id || index.hasId(originalId))) ||
-        index.has(workout.name, start, workout.id)
+        (originalId === undefined
+          ? index.has(workout.name, start, workout.id)
+          : index.hasId(workout.id))
       )
         continue;
       let id = workout.id;

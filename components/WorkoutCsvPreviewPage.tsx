@@ -1,8 +1,8 @@
 import { useMemo, useRef, useState } from 'react';
 import { View } from 'react-native';
 import { pickWorkoutCsv } from '@/lib/workout-csv-file';
+import { prepareWorkoutCsvPreview } from '@/lib/workout-csv-import';
 import {
-  previewWorkoutCsv,
   WorkoutCsvError,
   type CsvWorkout,
   type CsvWorkoutSet,
@@ -64,7 +64,7 @@ export function WorkoutCsvPreviewPage({
       if (result) {
         setFile({
           name: result.name,
-          preview: previewWorkoutCsv(result.text, history),
+          preview: await prepareWorkoutCsvPreview(result.text, history),
         });
         setShowIssues(false);
         setSelected(undefined);

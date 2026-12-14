@@ -1,5 +1,9 @@
 import { previewWorkoutCsv } from '../workout-csv-preview';
-import { csvImportReview, finalizeCsvHistory } from '../workout-csv-import';
+import {
+  csvImportReview,
+  finalizeCsvHistory,
+  prepareWorkoutCsvPreview,
+} from '../workout-csv-import';
 import { cardioExerciseIds } from '../cardio-timer';
 import { exportWorkoutHistoryCsv } from '../workout-csv-export';
 import type { WorkoutSession } from '../workout-model';
@@ -127,7 +131,9 @@ it('round trips completed sets, drop segments and cardio with original time cont
   expect(
     previewWorkoutCsv(csv, [workout]).workouts[0].possibleHistoryDuplicate,
   ).toBe(true);
-  expect(csvImportReview(preview, [entry.workout], new Map()).duplicates).toBe(
+  const prepared = await prepareWorkoutCsvPreview(csv, [entry.workout]);
+  expect(prepared.workouts[0].possibleHistoryDuplicate).toBe(true);
+  expect(csvImportReview(prepared, [entry.workout], new Map()).duplicates).toBe(
     1,
   );
 

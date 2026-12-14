@@ -9,7 +9,6 @@ import { muscleLabel } from './exercise-taxonomy';
 import { DEFAULT_REST_SECONDS } from './planned-exercise';
 import type {
   CsvRecord,
-  CsvWorkoutStart,
   CsvWorkoutSet,
   WorkoutCsvPreview,
 } from './workout-csv-preview';
@@ -236,11 +235,7 @@ function toWorkout(group: Group, escapedApostrophes: boolean): WorkoutSession {
 
 export function previewCresumCsv(
   rows: Iterable<CsvRecord>,
-  alreadyPresent: (
-    title: string,
-    start: CsvWorkoutStart,
-    id: string,
-  ) => boolean,
+  alreadyPresent: (id: string) => boolean,
   columnCount: number,
 ): WorkoutCsvPreview {
   const groups = new Map<string, Group>();
@@ -298,11 +293,7 @@ export function previewCresumCsv(
         durationSeconds: (session.finishedAt! - session.startedAt) / 1000,
         sets: group.preview,
         cresumSession: session,
-        possibleHistoryDuplicate: alreadyPresent(
-          session.name,
-          start,
-          session.id,
-        ),
+        possibleHistoryDuplicate: alreadyPresent(session.id),
         possibleFileDuplicate: false,
       });
     } catch {

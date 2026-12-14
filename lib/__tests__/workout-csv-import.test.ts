@@ -2,8 +2,11 @@ import {
   csvExerciseMatch,
   csvImportReview,
   finalizeCsvHistory,
+  prepareWorkoutCsvPreview,
 } from '../workout-csv-import';
 import { previewWorkoutCsv } from '../workout-csv-preview';
+import { exportWorkoutHistoryCsv } from '../workout-csv-export';
+import type { WorkoutSession } from '../workout-model';
 import { WorkoutStore } from '../workout-store';
 import {
   emptyWorkoutState,
@@ -339,4 +342,107 @@ it('skips same-minute history matches from another source and protects existing 
   expect(durable).toBe(
     JSON.stringify({ ...emptyWorkoutState(), history: [existing] }),
   );
+});
+
+it('preserves both native IDs in the same minute and skips exact reimports at every stage', async () => {
+  const startedAt = Date.parse('2026-12-14T06:30:10Z');
+  const first: WorkoutSession = {
+    id: 'native-workout-a',
+    name: 'Lower Body',
+    templateId: 'native-template',
+    currentExerciseIndex: 0,
+    restDurationSeconds: 60,
+    startedAt,
+    finishedAt: startedAt + 60_000,
+    startTimeContext: { utcOffsetMinutes: 0 },
+    exercises: [
+      {
+        id: 'exercise-1',
+        libraryId: 'leg-press',
+        name: 'Leg Press',
+        muscle: 'Quads',
+        sets: [
+          {
+            id: 'set-1',
+            weight: '100',
+            reps: '8',
+            completedAt: startedAt + 20_000,
+          },
+        ],
+      },
+    ],
+  };
+  const second = {
+    ...first,
+    id: 'native-workout-b',
+    startedAt: startedAt + 38_000,
+    finishedAt: startedAt + 98_000,
+    exercises: first.exercises.map((exercise) => ({
+      ...exercise,
+      sets: exercise.sets.map((set) => ({
+        ...set,
+        completedAt: startedAt + 58_000,
+      })),
+    })),
+  };
+  const csv = exportWorkoutHistoryCsv([first, second]);
+  const preview = await prepareWorkoutCsvPreview(csv, [first]);
+  expect(
+    preview.workouts.map((workout) => workout.possibleHistoryDuplicate),
+  ).toEqual([true, false]);
+  const review = csvImportReview(preview, [first], new Map());
+  expect(review.duplicates).toBe(1);
+  expect(review.entries.map(({ originalId }) => originalId)).toEqual([
+    second.id,
+  ]);
+
+  const fresh = await prepareWorkoutCsvPreview(csv, []);
+  const freshReview = csvImportReview(fresh, [], new Map());
+  expect(freshReview.duplicates).toBe(0);
+  expect(freshReview.entries.map(({ originalId }) => originalId)).toEqual([
+    first.id,
+    second.id,
+  ]);
+  const entries = await finalizeCsvHistory(freshReview.entries);
+  for (const existing of [[], [first]]) {
+    let durable = JSON.stringify({ ...emptyWorkoutState(), history: existing });
+    const store = new WorkoutStore(
+      new WorkoutRepository({
+        getItem: jest.fn(async () => durable),
+        setItem: jest.fn(async (_key: string, value: string) => {
+          durable = value;
+        }),
+      }),
+    );
+    await store.load();
+    // Store may have changed since confirmation. Recheck against live history.
+    await expect(store.appendCsvHistory(entries)).resolves.toEqual({
+      added: 2 - existing.length,
+      duplicates: existing.length,
+    });
+    const history = store.getSnapshot().data.history;
+    expect(history.map((workout) => workout.startedAt).sort()).toEqual([
+      first.startedAt,
+      second.startedAt,
+    ]);
+    const repeat = await prepareWorkoutCsvPreview(csv, history);
+    expect(
+      repeat.workouts.every((workout) => workout.possibleHistoryDuplicate),
+    ).toBe(true);
+    expect(csvImportReview(repeat, history, new Map()).duplicates).toBe(2);
+    await expect(store.appendCsvHistory(entries)).resolves.toEqual({
+      added: 0,
+      duplicates: 2,
+    });
+    const reexport = await prepareWorkoutCsvPreview(
+      exportWorkoutHistoryCsv(history),
+      history,
+    );
+    expect(
+      reexport.workouts.every((workout) => workout.possibleHistoryDuplicate),
+    ).toBe(true);
+    expect(csvImportReview(reexport, history, new Map()).entries).toHaveLength(
+      0,
+    );
+  }
 });

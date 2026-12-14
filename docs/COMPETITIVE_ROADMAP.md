@@ -428,8 +428,9 @@ text uses CSV quote escaping and formula protection.
 The [JSON backup](../lib/local-backup.ts) remains the full-fidelity restore
 format. Active workouts and private exercise/program notes stay outside the
 CSV. Completed workouts have no note field. The CSV preview also accepts CRESUM exports. CRESUM exercise IDs bypass manual
-matching. Invalid workout groups are skipped as a unit. Stable IDs and the
-existing title/start-minute check protect against duplicate imports. The review
+matching. Invalid workout groups are skipped as a unit. CRESUM imports match
+duplicates by original or derived workout ID, not by title and start minute.
+Hevy and Strong keep their existing matching rules. The review
 and undo use the same history paths as other CSV sources. Observed rest is
 restored when the file includes its planned duration. Physical device acceptance
 remains pending. See the
