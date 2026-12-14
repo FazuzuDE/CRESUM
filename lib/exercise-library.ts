@@ -175,7 +175,7 @@ export const exerciseLibrary = [
     name: 'Cable Chest Fly',
     primaryMuscles: ['chest'],
     secondaryMuscles: ['front-delts'],
-    equipment: ['cable', 'bridged-high-cable-crossover'],
+    equipment: ['cable'],
     movementPattern: 'isolation',
   }),
   exercise({
@@ -243,7 +243,7 @@ export const exerciseLibrary = [
       primary: ['rear-delts', 'rhomboids'],
       secondary: ['trapezius-middle', 'infraspinatus', 'biceps'],
     },
-    equipment: ['cable', 'single-adjustable-cable-tower'],
+    equipment: ['cable'],
     movementPattern: 'horizontal-pull',
   }),
   exercise({
@@ -251,7 +251,7 @@ export const exerciseLibrary = [
     name: 'Seated Cable Row',
     primaryMuscles: ['upper-back', 'lats'],
     secondaryMuscles: ['biceps', 'rear-delts'],
-    equipment: ['cable', 'lat-pulldown-low-row-station'],
+    equipment: ['cable'],
     movementPattern: 'horizontal-pull',
   }),
   exercise({
@@ -259,7 +259,7 @@ export const exerciseLibrary = [
     name: 'Close Neutral V-Handle Seated Cable Row',
     primaryMuscles: ['upper-back', 'lats'],
     secondaryMuscles: ['biceps', 'rear-delts'],
-    equipment: ['cable', 'lat-pulldown-low-row-station'],
+    equipment: ['cable'],
     movementPattern: 'horizontal-pull',
   }),
   exercise({
@@ -284,7 +284,7 @@ export const exerciseLibrary = [
     measurement: 'repetitions',
     primaryMuscles: ['lats', 'chest'],
     secondaryMuscles: [],
-    equipment: ['machine', 'plate-loaded-pullover-machine'],
+    equipment: ['machine'],
     movementPattern: 'isolation',
   }),
   exercise({
@@ -301,7 +301,7 @@ export const exerciseLibrary = [
     name: 'Lat Pulldown',
     primaryMuscles: ['lats'],
     secondaryMuscles: ['biceps', 'upper-back'],
-    equipment: ['cable', 'lat-pulldown-low-row-station'],
+    equipment: ['cable'],
     movementPattern: 'vertical-pull',
   }),
   exercise({
@@ -309,7 +309,7 @@ export const exerciseLibrary = [
     name: 'Wide Pronated Bar Lat Pulldown',
     primaryMuscles: ['lats'],
     secondaryMuscles: ['biceps', 'upper-back'],
-    equipment: ['cable', 'lat-pulldown-low-row-station'],
+    equipment: ['cable'],
     movementPattern: 'vertical-pull',
   }),
   exercise({
@@ -317,7 +317,7 @@ export const exerciseLibrary = [
     name: 'Close Neutral V-Handle Lat Pulldown',
     primaryMuscles: ['lats'],
     secondaryMuscles: ['biceps', 'upper-back'],
-    equipment: ['cable', 'lat-pulldown-low-row-station'],
+    equipment: ['cable'],
     movementPattern: 'vertical-pull',
   }),
   exercise({
@@ -325,7 +325,7 @@ export const exerciseLibrary = [
     name: 'Reverse-Grip Lat Pulldown',
     primaryMuscles: ['lats'],
     secondaryMuscles: ['biceps', 'upper-back'],
-    equipment: ['cable', 'lat-pulldown-low-row-station'],
+    equipment: ['cable'],
     movementPattern: 'vertical-pull',
   }),
   exercise({
@@ -333,7 +333,7 @@ export const exerciseLibrary = [
     name: 'Close Neutral Ergonomic Handle Lat Pulldown',
     primaryMuscles: ['lats'],
     secondaryMuscles: ['biceps', 'upper-back'],
-    equipment: ['cable', 'lat-pulldown-low-row-station'],
+    equipment: ['cable'],
     movementPattern: 'vertical-pull',
   }),
   exercise({
@@ -465,7 +465,7 @@ export const exerciseLibrary = [
     name: 'Cable Lateral Raise',
     primaryMuscles: ['side-delts'],
     secondaryMuscles: ['front-delts'],
-    equipment: ['cable', 'compact-dual-adjustable-cable-station'],
+    equipment: ['cable'],
     movementPattern: 'isolation',
   }),
   exercise({
@@ -545,7 +545,7 @@ export const exerciseLibrary = [
     name: 'Overhead Cable Triceps Extension',
     primaryMuscles: ['triceps'],
     secondaryMuscles: [],
-    equipment: ['cable', 'single-adjustable-cable-tower'],
+    equipment: ['cable'],
     movementPattern: 'isolation',
   }),
   exercise({
@@ -925,7 +925,7 @@ export const exerciseLibrary = [
     name: 'Machine Hip Adduction',
     primaryMuscles: ['adductors'],
     secondaryMuscles: [],
-    equipment: ['machine', 'seated-hip-adduction-machine'],
+    equipment: ['machine'],
     movementPattern: 'isolation',
   }),
   exercise({
@@ -967,7 +967,7 @@ export const exerciseLibrary = [
     name: 'Captain’s Chair Knee Raise',
     primaryMuscles: ['abs'],
     secondaryMuscles: [],
-    equipment: ['machine', 'captains-chair-station'],
+    equipment: ['machine'],
     movementPattern: 'core',
   }),
   exercise({
@@ -1097,7 +1097,7 @@ export const exerciseLibrary = [
     measurement: 'repetitions',
     primaryMuscles: ['traps'],
     secondaryMuscles: ['forearms'],
-    equipment: ['machine', 'plate-loaded-shrug-apparatus'],
+    equipment: ['machine'],
     movementPattern: 'isolation',
   }),
   exercise({
@@ -1122,7 +1122,7 @@ export const exerciseLibrary = [
     name: 'Standing Cable Anti-rotation Press',
     primaryMuscles: ['abs'],
     secondaryMuscles: [],
-    equipment: ['cable', 'single-adjustable-cable-tower'],
+    equipment: ['cable'],
     movementPattern: 'core',
     perSide: true,
   }),
@@ -1181,7 +1181,7 @@ export const exerciseLibrary = [
     id: 'standing-cable-wood-chop-high-to-low',
     name: 'Standing High-to-Low Cable Wood Chop',
     regionalMuscles: { primary: ['external-obliques'], secondary: [] },
-    equipment: ['cable', 'single-adjustable-cable-tower'],
+    equipment: ['cable'],
     movementPattern: 'core',
     perSide: true,
   }),
@@ -1192,7 +1192,7 @@ export const exerciseLibrary = [
       primary: ['gluteus-maximus'],
       secondary: ['hamstrings'],
     },
-    equipment: ['cable', 'single-adjustable-cable-tower'],
+    equipment: ['cable'],
     movementPattern: 'hinge',
   }),
 ] as const satisfies readonly LibraryExercise[];

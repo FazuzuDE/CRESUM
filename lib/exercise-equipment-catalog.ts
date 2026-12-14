@@ -57,6 +57,31 @@ const illustratedAttachments: ReadonlyMap<string, string> = new Map([
   ['cable-glute-kickback', 'ankle-strap'],
 ]);
 
+// Illustrated equipment is a catalog default, not an exercise requirement.
+const illustratedStations = new Map<string, string>([
+  ['cable-chest-fly', 'bridged-high-cable-crossover'],
+  ['cable-rope-face-pull', 'single-adjustable-cable-tower'],
+  ['seated-cable-row', 'lat-pulldown-low-row-station'],
+  ['seated-cable-row-close-neutral-v-handle', 'lat-pulldown-low-row-station'],
+  ['seated-plate-loaded-pullover', 'plate-loaded-pullover-machine'],
+  ['lat-pulldown', 'lat-pulldown-low-row-station'],
+  ['lat-pulldown-wide-pronated-bar', 'lat-pulldown-low-row-station'],
+  ['lat-pulldown-close-neutral-v-handle', 'lat-pulldown-low-row-station'],
+  ['lat-pulldown-reverse-grip', 'lat-pulldown-low-row-station'],
+  [
+    'lat-pulldown-close-neutral-ergonomic-handle',
+    'lat-pulldown-low-row-station',
+  ],
+  ['cable-lateral-raise', 'compact-dual-adjustable-cable-station'],
+  ['overhead-cable-triceps-extension', 'single-adjustable-cable-tower'],
+  ['machine-hip-adduction', 'seated-hip-adduction-machine'],
+  ['captains-chair-knee-raise', 'captains-chair-station'],
+  ['plate-loaded-shrug-machine', 'plate-loaded-shrug-apparatus'],
+  ['standing-cable-anti-rotation-press', 'single-adjustable-cable-tower'],
+  ['standing-cable-wood-chop-high-to-low', 'single-adjustable-cable-tower'],
+  ['cable-rope-pull-through', 'single-adjustable-cable-tower'],
+]);
+
 export function defaultExerciseEquipment(exerciseId: string): string[] {
   const exercise = findExercise(exerciseId);
   if (!exercise) return [];
@@ -92,6 +117,14 @@ export function defaultExerciseEquipment(exerciseId: string): string[] {
     getCatalogVariant(exercise.id)?.attachmentType?.id ??
     illustratedAttachments.get(exercise.id);
   return attachment ? [...equipment, attachment] : [...equipment];
+}
+
+export function illustratedExerciseEquipment(exerciseId: string): string[] {
+  const defaults = defaultExerciseEquipment(exerciseId);
+  const exercise = findExercise(exerciseId);
+  const station = exercise && illustratedStations.get(exercise.id);
+  if (!station || defaults.includes(station)) return defaults;
+  return [...defaults.slice(0, 1), station, ...defaults.slice(1)];
 }
 
 export function parseExerciseEquipment(value: string | null): string[] | null {

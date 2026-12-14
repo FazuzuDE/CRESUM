@@ -15,7 +15,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { canonicalExerciseId } from '@/lib/exercise-library';
 import {
-  defaultExerciseEquipment,
+  illustratedExerciseEquipment,
   exerciseEquipmentCatalog,
   parseExerciseEquipment,
 } from '@/lib/exercise-equipment-catalog';
@@ -36,7 +36,7 @@ export function ExerciseEquipmentCatalog({
   const s = useStyles();
   const { t, locale } = useLocalization();
   const key = `cresum:exercise-equipment:${canonicalExerciseId(exerciseId) ?? exerciseId}`;
-  const defaults = defaultExerciseEquipment(exerciseId);
+  const defaults = illustratedExerciseEquipment(exerciseId);
   const [draft, setDraft] = useState<string[] | null>(null);
   const [opening, setOpening] = useState(false);
   const [saving, setSaving] = useState(false);

@@ -9,7 +9,7 @@ import { useLocalization } from './LocalizationProvider';
 import { useWeightUnits } from './WeightUnitsProvider';
 import { useAppColors, createThemedStyles } from './AppThemeProvider';
 import { spacing, radius, typography } from '@/lib/theme';
-import { defaultExerciseEquipment } from '@/lib/exercise-equipment-catalog';
+import { illustratedExerciseEquipment } from '@/lib/exercise-equipment-catalog';
 import { catalogArtwork } from './equipmentArtwork';
 import { EquipmentThumbnail, equipmentWordmark } from './EquipmentThumbnail';
 import { findExercise } from '@/lib/exercise-library';
@@ -87,7 +87,7 @@ const opaque = new Set([
   'vertical-leg-press-machine',
 ]);
 function equipmentArt(id: string) {
-  for (const key of defaultExerciseEquipment(id)) {
+  for (const key of illustratedExerciseEquipment(id)) {
     const source = opaque.has(key) ? undefined : catalogArtwork[key];
     if (source) return { id: key, source };
   }
