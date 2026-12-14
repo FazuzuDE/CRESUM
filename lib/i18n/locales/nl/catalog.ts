@@ -259,4 +259,20 @@ export default {
     'Gecombineerd pec deck voor borst en achterste schouder',
   'catalog.equipment.seated-hip-abduction-machine':
     'Toestel voor zittende heupabductie',
+  'catalog.equipment.seated-hip-adduction-machine':
+    'Toestel voor zittende heupadductie',
+  'catalog.equipment.captains-chair-station':
+    'Captain’s chair met onderarmsteunen',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'Zittend pullovertoestel met gewichtsschijven',
+  'catalog.equipment.plate-loaded-shrug-apparatus':
+    'Shrugtoestel met gewichtsschijven',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'Kabelcrossover met twee vaste hoge katrollen',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'Compact dubbel kabeltoestel met verstelbare katrollen',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'Enkele kabeltoren met verstelbare katrol',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'Combinatietoestel voor lat pulldown en zittend kabelroeien',
 } as const;

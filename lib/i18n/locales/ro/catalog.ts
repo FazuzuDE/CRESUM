@@ -288,4 +288,20 @@ export default {
     'Aparat combinat pentru piept și deltoidul posterior',
   'catalog.equipment.seated-hip-abduction-machine':
     'Aparat de abducție a șoldurilor din șezut',
+  'catalog.equipment.seated-hip-adduction-machine':
+    'Aparat de adducție a șoldurilor din șezut',
+  'catalog.equipment.captains-chair-station':
+    'Stație de ridicare a genunchilor cu suport pentru antebrațe',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'Aparat pentru pullover din șezut cu discuri',
+  'catalog.equipment.plate-loaded-shrug-apparatus':
+    'Aparat pentru ridicarea umerilor cu discuri',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'Stație crossover cu doi scripeți superiori ficși',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'Stație compactă cu doi scripeți reglabili',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'Turn cu scripete reglabil',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'Aparat combinat pentru tracțiuni la scripete înalt și ramat la scripete jos',
 } as const;

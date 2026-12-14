@@ -221,4 +221,16 @@ export default {
   'catalog.equipment.convertible-pec-deck': 'चेस्ट फ्लाई और रियर डेल्ट की संयुक्त मशीन',
   'catalog.equipment.seated-hip-abduction-machine':
     'बैठकर कूल्हे बाहर खोलने की मशीन',
+  'catalog.equipment.seated-hip-adduction-machine': 'बैठकर कूल्हे अंदर लाने की मशीन',
+  'catalog.equipment.captains-chair-station': 'बांह टिकाकर घुटने उठाने की कैप्टन चेयर',
+  'catalog.equipment.plate-loaded-pullover-machine': 'बैठकर प्लेट वाली पुलओवर मशीन',
+  'catalog.equipment.plate-loaded-shrug-apparatus': 'प्लेट वाली श्रग मशीन',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'दो स्थिर ऊपरी पुलियों वाला केबल क्रॉसओवर',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'दो समायोज्य पुलियों वाला कॉम्पैक्ट केबल स्टेशन',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'ऊँचाई बदलने वाली पुली का एक केबल टावर',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'लैट पुलडाउन और लो केबल रो स्टेशन',
 } as const;

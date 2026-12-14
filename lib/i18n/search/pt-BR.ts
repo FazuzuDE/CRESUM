@@ -565,6 +565,22 @@ export default {
       'Máquina combinada de peitoral e deltoide posterior',
     ],
     'seated-hip-abduction-machine': ['Cadeira abdutora'],
+    'seated-hip-adduction-machine': ['Cadeira adutora'],
+    'captains-chair-station': [
+      'Cadeira romana vertical com apoio de antebraço',
+    ],
+    'plate-loaded-pullover-machine': [
+      'Máquina de pullover sentado com anilhas',
+    ],
+    'plate-loaded-shrug-apparatus': ['Máquina de encolhimento com anilhas'],
+    'bridged-high-cable-crossover': ['Crossover com duas polias altas fixas'],
+    'compact-dual-adjustable-cable-station': [
+      'Estação compacta de polia dupla regulável',
+    ],
+    'single-adjustable-cable-tower': ['Torre de cabo com polia ajustável'],
+    'lat-pulldown-low-row-station': [
+      'Estação de polia alta e baixa para costas',
+    ],
   },
   muscle: {
     chest: ['peito', 'peitoral'],

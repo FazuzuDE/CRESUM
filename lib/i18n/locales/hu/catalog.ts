@@ -243,4 +243,18 @@ export default {
   'catalog.equipment.convertible-pec-deck':
     'Kombinált tárogató és hátsóváll-gép',
   'catalog.equipment.seated-hip-abduction-machine': 'Ülő csípőtávolító gép',
+  'catalog.equipment.seated-hip-adduction-machine': 'Ülő csípőközelítő gép',
+  'catalog.equipment.captains-chair-station': 'Alkartámaszos térdemelő állvány',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'Tárcsasúlyos ülő áthúzógép',
+  'catalog.equipment.plate-loaded-shrug-apparatus':
+    'Tárcsasúlyos vállvonogató gép',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'Keresztcsigás állvány két rögzített felső csigával',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'Kompakt állítható dupla csigás gép',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'Egy állítható csigás torony',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'Kombinált lehúzó- és alsó csigás evezőgép',
 } as const;

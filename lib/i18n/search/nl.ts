@@ -654,6 +654,22 @@ export default {
       'Gecombineerd pec deck voor borst en achterste schouder',
     ],
     'seated-hip-abduction-machine': ['Toestel voor zittende heupabductie'],
+    'seated-hip-adduction-machine': ['Toestel voor zittende heupadductie'],
+    'captains-chair-station': ['Captain’s chair met onderarmsteunen'],
+    'plate-loaded-pullover-machine': [
+      'Zittend pullovertoestel met gewichtsschijven',
+    ],
+    'plate-loaded-shrug-apparatus': ['Shrugtoestel met gewichtsschijven'],
+    'bridged-high-cable-crossover': [
+      'Kabelcrossover met twee vaste hoge katrollen',
+    ],
+    'compact-dual-adjustable-cable-station': [
+      'Compact dubbel kabeltoestel met verstelbare katrollen',
+    ],
+    'single-adjustable-cable-tower': [
+      'Enkele kabeltoren met verstelbare katrol',
+    ],
+    'lat-pulldown-low-row-station': ['Latpulldown- en roeimachine'],
   },
   muscle: {
     chest: ['borstspieren', 'borst', 'pecs'],

@@ -72,6 +72,26 @@ export const equipmentTaxonomy = [
   { id: 'ab-wheel', label: 'Ab Wheel' },
   { id: 'resistance-band', label: 'Resistance Band' },
   { id: 'convertible-pec-deck', label: 'Convertible Pec Deck' },
+  {
+    id: 'lat-pulldown-low-row-station',
+    label: 'Lat Pulldown and Low Cable Row Station',
+  },
+  { id: 'seated-hip-adduction-machine', label: 'Seated Hip Adduction Machine' },
+  { id: 'captains-chair-station', label: 'Captain’s Chair Station' },
+  {
+    id: 'plate-loaded-pullover-machine',
+    label: 'Seated Plate-Loaded Pullover Machine',
+  },
+  { id: 'plate-loaded-shrug-apparatus', label: 'Plate-Loaded Shrug Machine' },
+  { id: 'bridged-high-cable-crossover', label: 'Bridged High Cable Crossover' },
+  {
+    id: 'compact-dual-adjustable-cable-station',
+    label: 'Compact Dual Adjustable Cable Station',
+  },
+  {
+    id: 'single-adjustable-cable-tower',
+    label: 'Single Adjustable Cable Tower',
+  },
   { id: 'seated-hip-abduction-machine', label: 'Seated Hip Abduction Machine' },
 ] as const;
 

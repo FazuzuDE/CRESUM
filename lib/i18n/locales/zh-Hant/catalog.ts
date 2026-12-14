@@ -202,4 +202,14 @@ export default {
   'catalog.exercise.standing-cable-hip-adduction': '站姿低滑輪纜繩髖內收',
   'catalog.equipment.convertible-pec-deck': '夾胸及反向飛鳥兩用機',
   'catalog.equipment.seated-hip-abduction-machine': '坐姿髖外展機',
+  'catalog.equipment.seated-hip-adduction-machine': '坐姿髖內收機',
+  'catalog.equipment.captains-chair-station': '帶前臂支撐的舉膝架',
+  'catalog.equipment.plate-loaded-pullover-machine': '掛片式坐姿上拉機',
+  'catalog.equipment.plate-loaded-shrug-apparatus': '掛片式聳肩機',
+  'catalog.equipment.bridged-high-cable-crossover': '雙固定高位滑輪龍門架',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    '緊湊式雙可調滑輪訓練器',
+  'catalog.equipment.single-adjustable-cable-tower': '單立柱可調滑輪訓練器',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    '高位下拉與低位坐姿划船二合一訓練機',
 } as const;

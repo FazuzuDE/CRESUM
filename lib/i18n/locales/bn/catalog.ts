@@ -225,4 +225,17 @@ export default {
   'catalog.equipment.convertible-pec-deck':
     'চেস্ট ফ্লাই ও রিয়ার ডেল্টের যৌথ মেশিন',
   'catalog.equipment.seated-hip-abduction-machine': 'বসে হিপ অ্যাবডাকশন মেশিন',
+  'catalog.equipment.seated-hip-adduction-machine': 'বসে হিপ অ্যাডাকশন মেশিন',
+  'catalog.equipment.captains-chair-station': 'হাঁটু তোলার ক্যাপ্টেন চেয়ার',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'বসে প্লেট-লোডেড পুলওভার মেশিন',
+  'catalog.equipment.plate-loaded-shrug-apparatus': 'প্লেট-লোডেড শ্রাগ মেশিন',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'দুটি স্থির উঁচু পুলিসহ কেবল ক্রসওভার',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'দুটি সমন্বয়যোগ্য পুলিসহ কমপ্যাক্ট কেবল স্টেশন',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'উচ্চতা বদলানো যায় এমন একক কেবল টাওয়ার',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'ল্যাট পুলডাউন ও লো কেবল রো স্টেশন',
 } as const;

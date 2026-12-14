@@ -257,4 +257,20 @@ export default {
     'Pec deck combinata per pettorali e deltoidi posteriori',
   'catalog.equipment.seated-hip-abduction-machine':
     'Macchina per abduzioni dell’anca da seduti',
+  'catalog.equipment.seated-hip-adduction-machine':
+    'Macchina per adduzioni dell’anca da seduti',
+  'catalog.equipment.captains-chair-station':
+    'Stazione per sollevamento ginocchia con appoggi per avambracci',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'Macchina pullover da seduti a dischi',
+  'catalog.equipment.plate-loaded-shrug-apparatus':
+    'Macchina per scrollate a dischi',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'Crossover con due carrucole alte fisse',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'Stazione compatta a doppia carrucola regolabile',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'Torre a cavo singola con carrucola regolabile',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'Macchina combinata per lat machine e rematore al cavo basso',
 } as const;

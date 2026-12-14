@@ -716,6 +716,22 @@ export default {
     'ankle-strap': ['tali buku lali', 'ankle cuff', 'gelang buku lali kabel'],
     'convertible-pec-deck': ['Mesin pec deck gabungan dada dan bahu belakang'],
     'seated-hip-abduction-machine': ['Mesin abduksi pinggul duduk'],
+    'seated-hip-adduction-machine': ['Mesin adduksi pinggul duduk'],
+    'captains-chair-station': ['Kerusi kapten dengan sokongan lengan bawah'],
+    'plate-loaded-pullover-machine': ['Mesin pullover duduk dengan plat beban'],
+    'plate-loaded-shrug-apparatus': ['Mesin angkat bahu dengan plat beban'],
+    'bridged-high-cable-crossover': [
+      'Kabel silang dengan dua takal tinggi tetap',
+    ],
+    'compact-dual-adjustable-cable-station': [
+      'Stesen kabel berkembar kompak dengan takal boleh laras',
+    ],
+    'single-adjustable-cable-tower': [
+      'Menara kabel tunggal dengan takal boleh laras',
+    ],
+    'lat-pulldown-low-row-station': [
+      'Mesin takal atas dan bawah untuk otot belakang',
+    ],
   },
   muscle: {
     chest: ['pektoral', 'otot dada'],

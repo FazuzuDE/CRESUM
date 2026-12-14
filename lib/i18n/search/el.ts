@@ -575,6 +575,18 @@ export default {
       'Συνδυαστικό μηχάνημα στήθους και οπίσθιων δελτοειδών',
     ],
     'seated-hip-abduction-machine': ['Μηχάνημα απαγωγής ισχίων καθιστά'],
+    'seated-hip-adduction-machine': ['Μηχάνημα προσαγωγής ισχίων καθιστά'],
+    'captains-chair-station': ['Σταθμός άρσης γονάτων με στηρίγματα πήχεων'],
+    'plate-loaded-pullover-machine': ['Καθιστό μηχάνημα πουλόβερ με δίσκους'],
+    'plate-loaded-shrug-apparatus': ['Μηχάνημα ανασηκώσεων ώμων με δίσκους'],
+    'bridged-high-cable-crossover': [
+      'Κροσόβερ με δύο σταθερές ψηλές τροχαλίες',
+    ],
+    'compact-dual-adjustable-cable-station': [
+      'Συμπαγής διπλή τροχαλία με ρυθμιζόμενες εξόδους',
+    ],
+    'single-adjustable-cable-tower': ['Μονός πύργος με ρυθμιζόμενη τροχαλία'],
+    'lat-pulldown-low-row-station': ['Μηχάνημα με πάνω και κάτω τροχαλία'],
   },
   muscle: {
     chest: ['θωρακικοί μύες', 'θωρακικός μυς'],

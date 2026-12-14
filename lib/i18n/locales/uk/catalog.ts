@@ -257,4 +257,20 @@ export default {
     'Комбінований тренажер «метелик» для грудей і задніх дельт',
   'catalog.equipment.seated-hip-abduction-machine':
     'Тренажер для розведення ніг сидячи',
+  'catalog.equipment.seated-hip-adduction-machine':
+    'Тренажер для зведення ніг сидячи',
+  'catalog.equipment.captains-chair-station':
+    'Стійка для підйому колін з опорою на передпліччя',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'Дисковий тренажер для пуловера сидячи',
+  'catalog.equipment.plate-loaded-shrug-apparatus':
+    'Дисковий тренажер для шрагів',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'Кросовер із двома фіксованими верхніми блоками',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'Компактна станція з двома регульованими блоками',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'Одинарна блокова стійка з регульованим роликом',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'Комбінований тренажер для вертикальної та горизонтальної тяги',
 } as const;

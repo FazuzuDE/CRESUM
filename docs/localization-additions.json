@@ -9978,5 +9978,213 @@
     "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
     "kind": "canonical",
     "reason": "Equipment source label used to generate the English catalog; localized by equipment ID in each locale."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 928,
+    "text": "seated-hip-adduction-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 970,
+    "text": "captains-chair-station",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 287,
+    "text": "plate-loaded-pullover-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 1100,
+    "text": "plate-loaded-shrug-apparatus",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 178,
+    "text": "bridged-high-cable-crossover",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 468,
+    "text": "compact-dual-adjustable-cable-station",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 246,
+    "text": "single-adjustable-cable-tower",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 548,
+    "text": "single-adjustable-cable-tower",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 1125,
+    "text": "single-adjustable-cable-tower",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 1184,
+    "text": "single-adjustable-cable-tower",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 1195,
+    "text": "single-adjustable-cable-tower",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 75,
+    "text": "Seated Hip Adduction Machine",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Equipment source label used to generate the English catalog; localized by equipment ID in each locale."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 76,
+    "text": "Captain’s Chair Station",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Equipment source label used to generate the English catalog; localized by equipment ID in each locale."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 79,
+    "text": "Seated Plate-Loaded Pullover Machine",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Equipment source label used to generate the English catalog; localized by equipment ID in each locale."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 81,
+    "text": "Plate-Loaded Shrug Machine",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Equipment source label used to generate the English catalog; localized by equipment ID in each locale."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 82,
+    "text": "Bridged High Cable Crossover",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Equipment source label used to generate the English catalog; localized by equipment ID in each locale."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 85,
+    "text": "Compact Dual Adjustable Cable Station",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Equipment source label used to generate the English catalog; localized by equipment ID in each locale."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 89,
+    "text": "Single Adjustable Cable Tower",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Equipment source label used to generate the English catalog; localized by equipment ID in each locale."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 254,
+    "text": "lat-pulldown-low-row-station",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 262,
+    "text": "lat-pulldown-low-row-station",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 304,
+    "text": "lat-pulldown-low-row-station",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 312,
+    "text": "lat-pulldown-low-row-station",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 320,
+    "text": "lat-pulldown-low-row-station",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 328,
+    "text": "lat-pulldown-low-row-station",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 336,
+    "text": "lat-pulldown-low-row-station",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 75,
+    "text": "Lat Pulldown and Low Cable Row Station",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Equipment source label used to generate the English catalog; localized by equipment ID in each locale."
   }
 ]

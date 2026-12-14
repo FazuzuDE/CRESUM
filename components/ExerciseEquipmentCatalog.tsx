@@ -10,6 +10,7 @@ import {
 import { useState } from 'react';
 import { Image, Pressable, StyleSheet, View } from 'react-native';
 import { catalogArtwork } from './equipmentArtwork';
+import { EquipmentThumbnail, equipmentWordmark } from './EquipmentThumbnail';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { canonicalExerciseId } from '@/lib/exercise-library';
@@ -158,6 +159,12 @@ export function ExerciseEquipmentCatalog({
                     >
                       {item.id === 'kettlebell' ? (
                         <KettlebellCatalogArtwork size={s.image.width} />
+                      ) : source && equipmentWordmark(item.id) ? (
+                        <EquipmentThumbnail
+                          id={item.id}
+                          source={source}
+                          size={s.image.width}
+                        />
                       ) : source &&
                         (item.id === 'hip-thrust-machine' ||
                           item.id === 'parallel-dip-bars' ||

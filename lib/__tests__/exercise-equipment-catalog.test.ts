@@ -16,7 +16,7 @@ it('uses the pictured short bar for cable curls and straight-arm pulldowns', () 
   ]);
   expect(
     defaultExerciseEquipment('seated-cable-row-close-neutral-v-handle'),
-  ).toEqual(['cable', 'v-handle']);
+  ).toEqual(['cable', 'lat-pulldown-low-row-station', 'v-handle']);
 });
 
 it('keeps defaults within the shared catalog', () => {
@@ -38,9 +38,10 @@ it('distinguishes cleared equipment from missing or corrupt preferences', () => 
   ]);
 });
 
-it('selects both the cable station and rope by default for Face Pull', () => {
+it('uses the adjustable tower and keeps the cable tag and rope for Face Pull', () => {
   expect(defaultExerciseEquipment('cable-rope-face-pull')).toEqual([
     'cable',
+    'single-adjustable-cable-tower',
     'rope',
   ]);
 });

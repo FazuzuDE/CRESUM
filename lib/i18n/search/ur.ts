@@ -775,6 +775,20 @@ export default {
     'ankle-strap': ['کیبل کی پٹی', 'takhne ki patti'],
     'convertible-pec-deck': ['سینے اور پچھلے کندھوں کی مشترکہ پیک ڈیک مشین'],
     'seated-hip-abduction-machine': ['بیٹھ کر رانیں باہر لے جانے کی مشین'],
+    'seated-hip-adduction-machine': ['بیٹھ کر رانیں اندر لانے کی مشین'],
+    'captains-chair-station': ['بازو ٹکا کر گھٹنے اٹھانے کی کیپٹن چیئر'],
+    'plate-loaded-pullover-machine': ['بیٹھ کر پلیٹوں والی پل اوور مشین'],
+    'plate-loaded-shrug-apparatus': ['پلیٹوں والی شرگ مشین'],
+    'bridged-high-cable-crossover': [
+      'دو مستقل اوپری پلیوں والا کیبل کراس اوور',
+    ],
+    'compact-dual-adjustable-cable-station': [
+      'دو قابلِ ترتیب پلیوں والا چھوٹا کیبل اسٹیشن',
+    ],
+    'single-adjustable-cable-tower': ['قابلِ ترتیب پلی والا ایک کیبل ٹاور'],
+    'lat-pulldown-low-row-station': [
+      'کمر کے لیے اوپری اور نچلی چرخی والی مشین',
+    ],
   },
   muscle: {
     chest: ['سینے کے عضلات', 'seena'],

@@ -557,6 +557,24 @@ export default {
     'seated-hip-abduction-machine': [
       'Macchina per abduzioni dell’anca da seduti',
     ],
+    'seated-hip-adduction-machine': [
+      'Macchina per adduzioni dell’anca da seduti',
+    ],
+    'captains-chair-station': [
+      'Stazione per sollevamento ginocchia con appoggi per avambracci',
+    ],
+    'plate-loaded-pullover-machine': ['Macchina pullover da seduti a dischi'],
+    'plate-loaded-shrug-apparatus': ['Macchina per scrollate a dischi'],
+    'bridged-high-cable-crossover': ['Crossover con due carrucole alte fisse'],
+    'compact-dual-adjustable-cable-station': [
+      'Stazione compatta a doppia carrucola regolabile',
+    ],
+    'single-adjustable-cable-tower': [
+      'Torre a cavo singola con carrucola regolabile',
+    ],
+    'lat-pulldown-low-row-station': [
+      'Stazione con puleggia alta e bassa per la schiena',
+    ],
   },
   muscle: {
     chest: ['petto', 'pettorali'],

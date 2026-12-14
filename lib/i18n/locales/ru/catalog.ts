@@ -258,4 +258,20 @@ export default {
     'Комбинированная бабочка для груди и задних дельт',
   'catalog.equipment.seated-hip-abduction-machine':
     'Тренажёр для разведения ног сидя',
+  'catalog.equipment.seated-hip-adduction-machine':
+    'Тренажёр для сведения ног сидя',
+  'catalog.equipment.captains-chair-station':
+    'Стойка для подъёма коленей с упором на предплечья',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'Дисковый тренажёр для пуловера сидя',
+  'catalog.equipment.plate-loaded-shrug-apparatus':
+    'Дисковый тренажёр для шрагов',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'Кроссовер с двумя фиксированными верхними блоками',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'Компактная станция с двумя регулируемыми блоками',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'Одинарная блочная стойка с регулируемым роликом',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'Комбинированный тренажёр для вертикальной и горизонтальной тяги',
 } as const;

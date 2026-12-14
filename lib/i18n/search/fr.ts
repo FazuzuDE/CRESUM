@@ -579,6 +579,37 @@ export default {
       'Machine d’abduction des hanches assis',
       'Machine abducteurs',
     ],
+    'seated-hip-adduction-machine': [
+      'Machine d’adduction des hanches assis',
+      'Machine adducteurs',
+    ],
+    'captains-chair-station': [
+      'Chaise romaine verticale à appuis d’avant-bras',
+      'Chaise de relevé des genoux',
+    ],
+    'plate-loaded-pullover-machine': [
+      'Machine de pull-over assis à disques',
+      'Appareil de pull-over à disques',
+    ],
+    'plate-loaded-shrug-apparatus': [
+      'Machine de haussements d’épaules à disques',
+      'Appareil à shrugs avec disques',
+    ],
+    'bridged-high-cable-crossover': [
+      'Poulie vis-à-vis à deux sorties hautes fixes',
+      'Vis-à-vis à poulies hautes fixes',
+    ],
+    'compact-dual-adjustable-cable-station': [
+      'Station compacte à deux poulies réglables',
+      'Double poulie réglable compacte',
+    ],
+    'single-adjustable-cable-tower': [
+      'Colonne à poulie réglable',
+      'Tour à câble réglable',
+    ],
+    'lat-pulldown-low-row-station': [
+      'Machine de tirage à poulie haute et basse',
+    ],
   },
   muscle: {
     chest: ['pectoraux', 'pecs'],

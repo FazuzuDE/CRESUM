@@ -260,4 +260,19 @@ export default {
     'Máquina combinada de aperturas de pecho y deltoides posteriores',
   'catalog.equipment.seated-hip-abduction-machine':
     'Máquina de abducción de cadera sentado',
+  'catalog.equipment.seated-hip-adduction-machine':
+    'Máquina de aducción de cadera sentado',
+  'catalog.equipment.captains-chair-station':
+    'Silla romana vertical con apoyabrazos',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'Máquina de pullover sentado con discos',
+  'catalog.equipment.plate-loaded-shrug-apparatus':
+    'Máquina de encogimientos con discos',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'Cruce de poleas altas fijas',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'Estación compacta de polea doble regulable',
+  'catalog.equipment.single-adjustable-cable-tower': 'Torre de polea regulable',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'Máquina combinada de jalón al pecho y remo en polea baja',
 } as const;

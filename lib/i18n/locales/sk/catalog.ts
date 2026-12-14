@@ -256,4 +256,20 @@ export default {
     'Kombinovaný pec deck na hrudník a zadné delty',
   'catalog.equipment.seated-hip-abduction-machine':
     'Stroj na roznožovanie v sede',
+  'catalog.equipment.seated-hip-adduction-machine':
+    'Stroj na znožovanie v sede',
+  'catalog.equipment.captains-chair-station':
+    'Stojan na zdvíhanie kolien s oporou predlaktí',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'Kotúčový stroj na pullover v sede',
+  'catalog.equipment.plate-loaded-shrug-apparatus':
+    'Kotúčový stroj na dvíhanie ramien',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'Protismerná kladka s dvoma pevnými hornými vývodmi',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'Kompaktná dvojitá nastaviteľná kladka',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'Samostatná veža s nastaviteľnou kladkou',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'Kombinovaný stroj na sťahovanie hornej kladky a veslovanie na spodnej kladke',
 } as const;

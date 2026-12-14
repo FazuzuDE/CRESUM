@@ -262,4 +262,20 @@ export default {
     'Kombinirana sprava za prsa i stražnje rame',
   'catalog.equipment.seated-hip-abduction-machine':
     'Sprava za sjedeće odmicanje kukova',
+  'catalog.equipment.seated-hip-adduction-machine':
+    'Sprava za sjedeće primicanje kukova',
+  'catalog.equipment.captains-chair-station':
+    'Stalak za podizanje koljena s osloncem za podlaktice',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'Sprava s pločama za sjedeći pulover',
+  'catalog.equipment.plate-loaded-shrug-apparatus':
+    'Sprava s pločama za slijeganje ramenima',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'Križna sajla s dvije fiksne gornje koloture',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'Kompaktna sprava s dvije podesive koloture',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'Jednostruki toranj s podesivom koloturom',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'Kombinirana sprava za povlačenje s gornje koloture i sjedeće veslanje',
 } as const;

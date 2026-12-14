@@ -240,4 +240,20 @@ export default {
     'Kombine göğüs ve arka omuz açış makinesi',
   'catalog.equipment.seated-hip-abduction-machine':
     'Oturarak kalça açma makinesi',
+  'catalog.equipment.seated-hip-adduction-machine':
+    'Oturarak kalça kapama makinesi',
+  'catalog.equipment.captains-chair-station':
+    'Ön kol destekli diz kaldırma istasyonu',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'Plaka ağırlıklı oturarak pullover makinesi',
+  'catalog.equipment.plate-loaded-shrug-apparatus':
+    'Plaka ağırlıklı omuz silkme makinesi',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'Çift sabit üst makaralı kablo çapraz istasyonu',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'Çift ayarlanabilir makaralı kompakt kablo istasyonu',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'Ayarlanabilir makaralı tek kablo kulesi',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'Lat çekiş ve oturarak alçak makarada kürek çekiş istasyonu',
 } as const;

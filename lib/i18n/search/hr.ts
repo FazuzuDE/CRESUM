@@ -760,6 +760,22 @@ export default {
     'ankle-strap': ['remen za gležanj', 'manšeta za gležanj'],
     'convertible-pec-deck': ['Kombinirana sprava za prsa i stražnje rame'],
     'seated-hip-abduction-machine': ['Sprava za sjedeće odmicanje kukova'],
+    'seated-hip-adduction-machine': ['Sprava za sjedeće primicanje kukova'],
+    'captains-chair-station': [
+      'Stalak za podizanje koljena s osloncem za podlaktice',
+    ],
+    'plate-loaded-pullover-machine': ['Sprava s pločama za sjedeći pulover'],
+    'plate-loaded-shrug-apparatus': ['Sprava s pločama za slijeganje ramenima'],
+    'bridged-high-cable-crossover': [
+      'Križna sajla s dvije fiksne gornje koloture',
+    ],
+    'compact-dual-adjustable-cable-station': [
+      'Kompaktna sprava s dvije podesive koloture',
+    ],
+    'single-adjustable-cable-tower': [
+      'Jednostruki toranj s podesivom koloturom',
+    ],
+    'lat-pulldown-low-row-station': ['Sprava s gornjom i donjom koloturom'],
   },
   muscle: {
     chest: ['prsni mišići', 'pektoralni mišići'],

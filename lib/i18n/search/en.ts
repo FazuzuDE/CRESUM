@@ -674,6 +674,39 @@ export default {
       'Seated Hip Abduction Machine',
       'Hip Abductor Machine',
     ],
+    'seated-hip-adduction-machine': [
+      'Seated Hip Adduction Machine',
+      'Hip Adductor Machine',
+    ],
+    'captains-chair-station': [
+      'Captain’s Chair Station',
+      'Vertical Knee Raise Station',
+    ],
+    'plate-loaded-pullover-machine': [
+      'Seated Plate-Loaded Pullover Machine',
+      'Pullover Machine with Plate Loading',
+    ],
+    'plate-loaded-shrug-apparatus': [
+      'Plate-Loaded Shrug Machine',
+      'Standing Plate-Loaded Shrug Machine',
+    ],
+    'bridged-high-cable-crossover': [
+      'Bridged High Cable Crossover',
+      'Fixed High Pulley Crossover',
+    ],
+    'compact-dual-adjustable-cable-station': [
+      'Compact Dual Adjustable Cable Station',
+      'Compact Functional Trainer',
+    ],
+    'single-adjustable-cable-tower': [
+      'Single Adjustable Cable Tower',
+      'Height Adjustable Single Cable Station',
+      'Single Pulley Tower',
+    ],
+    'lat-pulldown-low-row-station': [
+      'Lat pulldown low row combo',
+      'High and low pulley row station',
+    ],
   },
   muscle: {
     chest: ['pecs', 'pectorals'],

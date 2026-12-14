@@ -217,4 +217,18 @@ export default {
   'catalog.equipment.convertible-pec-deck': 'ఛాతీ, వెనుక భుజాలకు కలిపిన పెక్ డెక్ యంత్రం',
   'catalog.equipment.seated-hip-abduction-machine':
     'కూర్చుని తొడలు బయటకు జరిపే యంత్రం',
+  'catalog.equipment.seated-hip-adduction-machine':
+    'కూర్చుని తొడలు లోపలికి జరిపే యంత్రం',
+  'catalog.equipment.captains-chair-station': 'ముంజేతి ఆధారాలతో మోకాళ్లు ఎత్తే స్టేషన్',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'ప్లేట్లతో కూర్చుని చేసే పుల్‌ఓవర్ యంత్రం',
+  'catalog.equipment.plate-loaded-shrug-apparatus': 'ప్లేట్లతో భుజాలు ఎత్తే యంత్రం',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'రెండు స్థిరమైన ఎగువ పుల్లీల కేబుల్ క్రాస్‌ఓవర్',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'సర్దుబాటు చేయగల రెండు పుల్లీలతో కాంపాక్ట్ కేబుల్ స్టేషన్',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'ఎత్తు మార్చగల పుల్లీతో ఒక కేబుల్ టవర్',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'లాట్ పుల్‌డౌన్ మరియు లో కేబుల్ రో యంత్రం',
 } as const;

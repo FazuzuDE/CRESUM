@@ -255,4 +255,20 @@ export default {
   'catalog.equipment.convertible-pec-deck':
     'Kombinovaný pec deck na prsa a zadní delty',
   'catalog.equipment.seated-hip-abduction-machine': 'Stroj na unožování v sedě',
+  'catalog.equipment.seated-hip-adduction-machine':
+    'Stroj na přinožování v sedě',
+  'catalog.equipment.captains-chair-station':
+    'Stojan na zdvih kolen s opěrkami předloktí',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'Kotoučový stroj na pullover v sedě',
+  'catalog.equipment.plate-loaded-shrug-apparatus':
+    'Kotoučový stroj na krčení ramen',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'Křížová kladka se dvěma pevnými horními vývody',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'Kompaktní dvojitá nastavitelná kladka',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'Samostatná věž s nastavitelnou kladkou',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'Kombinovaný stroj pro stahování horní kladky a přítahy spodní kladky',
 } as const;

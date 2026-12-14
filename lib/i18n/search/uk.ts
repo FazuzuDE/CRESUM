@@ -665,6 +665,22 @@ export default {
       'Комбінований тренажер «метелик» для грудей і задніх дельт',
     ],
     'seated-hip-abduction-machine': ['Тренажер для розведення ніг сидячи'],
+    'seated-hip-adduction-machine': ['Тренажер для зведення ніг сидячи'],
+    'captains-chair-station': [
+      'Стійка для підйому колін з опорою на передпліччя',
+    ],
+    'plate-loaded-pullover-machine': ['Дисковий тренажер для пуловера сидячи'],
+    'plate-loaded-shrug-apparatus': ['Дисковий тренажер для шрагів'],
+    'bridged-high-cable-crossover': [
+      'Кросовер із двома фіксованими верхніми блоками',
+    ],
+    'compact-dual-adjustable-cable-station': [
+      'Компактна станція з двома регульованими блоками',
+    ],
+    'single-adjustable-cable-tower': [
+      'Одинарна блокова стійка з регульованим роликом',
+    ],
+    'lat-pulldown-low-row-station': ['Верхній і нижній блок для тяги спини'],
   },
   muscle: {
     chest: ['груди', 'грудні'],

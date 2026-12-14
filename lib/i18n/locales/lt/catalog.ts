@@ -275,4 +275,20 @@ export default {
     'Krūtinės ir galinių deltų treniruoklis „du viename“',
   'catalog.equipment.seated-hip-abduction-machine':
     'Sėdimas šlaunų atitraukimo treniruoklis',
+  'catalog.equipment.seated-hip-adduction-machine':
+    'Sėdimas šlaunų pritraukimo treniruoklis',
+  'catalog.equipment.captains-chair-station':
+    'Kelių kėlimo stovas su dilbių atramomis',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'Sėdimas puloverio treniruoklis su diskais',
+  'catalog.equipment.plate-loaded-shrug-apparatus':
+    'Pečių kėlimo treniruoklis su diskais',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'Kryžminis kabelių treniruoklis su dviem fiksuotais viršutiniais skriemuliais',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'Kompaktiškas dviejų reguliuojamų skriemulių treniruoklis',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'Vienas kabelių bokštas su reguliuojamu skriemuliu',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'Kombinuotas vertikaliosios traukos ir sėdimojo irklavimo treniruoklis',
 } as const;

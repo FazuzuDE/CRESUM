@@ -243,4 +243,20 @@ export default {
     'ペックフライ・リアデルト兼用マシン',
   'catalog.equipment.seated-hip-abduction-machine':
     'シーテッドヒップアブダクションマシン',
+  'catalog.equipment.seated-hip-adduction-machine':
+    'シーテッドヒップアダクションマシン',
+  'catalog.equipment.captains-chair-station':
+    '前腕パッド付きキャプテンズチェア',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'プレート式シーテッドプルオーバーマシン',
+  'catalog.equipment.plate-loaded-shrug-apparatus':
+    'プレート式シュラッグマシン',
+  'catalog.equipment.bridged-high-cable-crossover':
+    '高位置固定ダブルプーリークロスオーバー',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'コンパクトな高さ調整式デュアルケーブルマシン',
+  'catalog.equipment.single-adjustable-cable-tower':
+    '高さ調整式シングルケーブルタワー',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'ラットプルダウン・ローケーブルロー兼用マシン',
 } as const;

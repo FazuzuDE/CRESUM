@@ -233,4 +233,20 @@ export default {
     'மார்பு மற்றும் பின்தோளுக்கான இணைந்த பெக் டெக் இயந்திரம்',
   'catalog.equipment.seated-hip-abduction-machine':
     'அமர்ந்து இடுப்பை வெளிப்புறம் இயக்கும் இயந்திரம்',
+  'catalog.equipment.seated-hip-adduction-machine':
+    'அமர்ந்து இடுப்பை உட்புறம் இயக்கும் இயந்திரம்',
+  'catalog.equipment.captains-chair-station':
+    'முன்கை ஆதரவுடன் முழங்கால் உயர்த்தும் நிலையம்',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'எடைத்தட்டுகள் கொண்ட அமர்ந்த புல்ஓவர் இயந்திரம்',
+  'catalog.equipment.plate-loaded-shrug-apparatus':
+    'எடைத்தட்டுகள் கொண்ட தோள் உயர்த்தும் இயந்திரம்',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'நிலையான இரண்டு மேல் புல்லிகளுடன் கேபிள் கிராஸ்ஓவர்',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'சரிசெய்யக்கூடிய இரண்டு புல்லிகளுடன் சிறிய கேபிள் நிலையம்',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'உயரம் மாற்றக்கூடிய புல்லியுடன் ஒற்றைக் கேபிள் கோபுரம்',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'லாட் புல்டவுன் மற்றும் கீழ் கேபிள் ரோ இயந்திரம்',
 } as const;

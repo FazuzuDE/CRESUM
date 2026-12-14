@@ -616,6 +616,20 @@ export default {
     'ankle-strap': ['kotníková manžeta', 'popruh na kotník'],
     'convertible-pec-deck': ['Kombinovaný pec deck na prsa a zadní delty'],
     'seated-hip-abduction-machine': ['Stroj na unožování v sedě'],
+    'seated-hip-adduction-machine': ['Stroj na přinožování v sedě'],
+    'captains-chair-station': ['Stojan na zdvih kolen s opěrkami předloktí'],
+    'plate-loaded-pullover-machine': ['Kotoučový stroj na pullover v sedě'],
+    'plate-loaded-shrug-apparatus': ['Kotoučový stroj na krčení ramen'],
+    'bridged-high-cable-crossover': [
+      'Křížová kladka se dvěma pevnými horními vývody',
+    ],
+    'compact-dual-adjustable-cable-station': [
+      'Kompaktní dvojitá nastavitelná kladka',
+    ],
+    'single-adjustable-cable-tower': ['Samostatná věž s nastavitelnou kladkou'],
+    'lat-pulldown-low-row-station': [
+      'Posilovací stroj s horní a spodní kladkou',
+    ],
   },
   muscle: {
     chest: ['prsa', 'hrudník'],

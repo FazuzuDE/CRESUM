@@ -269,4 +269,20 @@ export default {
     'Комбинирана машина за пек-дек и задно рамо',
   'catalog.equipment.seated-hip-abduction-machine':
     'Машина за отвеждане на бедрата от седеж',
+  'catalog.equipment.seated-hip-adduction-machine':
+    'Машина за привеждане на бедрата от седеж',
+  'catalog.equipment.captains-chair-station':
+    'Стойка за повдигане на коленете с опора за лакти',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'Машина за пулоувър от седеж с дискове',
+  'catalog.equipment.plate-loaded-shrug-apparatus':
+    'Машина за повдигане на раменете с дискове',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'Кросоувър с два фиксирани горни скрипеца',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'Компактна двойна станция с регулируеми скрипци',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'Единична кула с регулируем скрипец',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'Комбиниран уред за горен скрипец и гребане',
 } as const;

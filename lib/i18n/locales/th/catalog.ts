@@ -213,4 +213,17 @@ export default {
   'catalog.exercise.standing-cable-hip-adduction': 'ยืนหุบสะโพกด้วยสายเคเบิลรอกต่ำ',
   'catalog.equipment.convertible-pec-deck': 'เครื่องเพ็กเด็คสำหรับอกและหัวไหล่ด้านหลัง',
   'catalog.equipment.seated-hip-abduction-machine': 'เครื่องกางสะโพกแบบนั่ง',
+  'catalog.equipment.seated-hip-adduction-machine': 'เครื่องหุบสะโพกแบบนั่ง',
+  'catalog.equipment.captains-chair-station': 'แท่นยกเข่าพร้อมที่รองแขน',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'เครื่องพูลโอเวอร์แบบนั่งใส่แผ่นน้ำหนัก',
+  'catalog.equipment.plate-loaded-shrug-apparatus': 'เครื่องยักไหล่แบบใส่แผ่นน้ำหนัก',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'เครื่องเคเบิลครอสโอเวอร์รอกบนคงที่สองข้าง',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'เครื่องเคเบิลคู่ขนาดกะทัดรัดพร้อมรอกปรับระดับ',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'เสาเคเบิลเดี่ยวพร้อมรอกปรับระดับ',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'เครื่องรวมดึงหลังจากรอกบนและพายสายเคเบิลจากรอกล่าง',
 } as const;

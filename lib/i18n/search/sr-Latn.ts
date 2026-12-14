@@ -1194,6 +1194,22 @@ export default {
     ],
     'convertible-pec-deck': ['Kombinovana sprava za grudi i zadnje rame'],
     'seated-hip-abduction-machine': ['Sprava za sedeće odmicanje kukova'],
+    'seated-hip-adduction-machine': ['Sprava za sedeće primicanje kukova'],
+    'captains-chair-station': [
+      'Stativ za podizanje kolena s osloncem za podlaktice',
+    ],
+    'plate-loaded-pullover-machine': ['Sprava sa pločama za sedeći pulover'],
+    'plate-loaded-shrug-apparatus': ['Sprava sa pločama za sleganje ramenima'],
+    'bridged-high-cable-crossover': ['Krosover sa dve fiksne gornje koturače'],
+    'compact-dual-adjustable-cable-station': [
+      'Kompaktna sprava sa dve podesive koturače',
+    ],
+    'single-adjustable-cable-tower': [
+      'Jednostruki stub sa podesivom koturačom',
+    ],
+    'lat-pulldown-low-row-station': [
+      'Sprava sa gornjom i donjom remenicom za leđa',
+    ],
   },
   muscle: {
     chest: [

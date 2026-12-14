@@ -257,4 +257,19 @@ export default {
   'catalog.equipment.convertible-pec-deck':
     'Máquina combinada de peitoral e deltoide posterior',
   'catalog.equipment.seated-hip-abduction-machine': 'Cadeira abdutora',
+  'catalog.equipment.seated-hip-adduction-machine': 'Cadeira adutora',
+  'catalog.equipment.captains-chair-station':
+    'Cadeira romana vertical com apoio de antebraço',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'Máquina de pullover sentado com anilhas',
+  'catalog.equipment.plate-loaded-shrug-apparatus':
+    'Máquina de encolhimento com anilhas',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'Crossover com duas polias altas fixas',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'Estação compacta de polia dupla regulável',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'Torre de cabo com polia ajustável',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'Máquina combinada de puxada alta e remada baixa',
 } as const;

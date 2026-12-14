@@ -748,6 +748,16 @@ export default {
     'ankle-strap': ['ankelmanchet', 'strop til anklen'],
     'convertible-pec-deck': ['Kombineret pec deck og bagskuldermaskine'],
     'seated-hip-abduction-machine': ['Maskine til siddende hofteabduktion'],
+    'seated-hip-adduction-machine': ['Maskine til siddende hofteadduktion'],
+    'captains-chair-station': ['Stativ til knæløft med underarmsstøtte'],
+    'plate-loaded-pullover-machine': ['Skivebelastet siddende pullovermaskine'],
+    'plate-loaded-shrug-apparatus': ['Skivebelastet skulderløftemaskine'],
+    'bridged-high-cable-crossover': ['Kabelkryds med to faste høje trisser'],
+    'compact-dual-adjustable-cable-station': [
+      'Kompakt dobbelt kabelstation med justerbare trisser',
+    ],
+    'single-adjustable-cable-tower': ['Enkelt kabeltårn med justerbar trisse'],
+    'lat-pulldown-low-row-station': ['Maskine med høj og lav kabeltræk'],
   },
   muscle: {
     chest: ['brystmuskler', 'store brystmuskel'],

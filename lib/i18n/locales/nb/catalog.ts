@@ -237,4 +237,20 @@ export default {
     'Kombinert pec deck for bryst og bakside skulder',
   'catalog.equipment.seated-hip-abduction-machine':
     'Apparat for sittende hofteabduksjon',
+  'catalog.equipment.seated-hip-adduction-machine':
+    'Apparat for sittende hofteadduksjon',
+  'catalog.equipment.captains-chair-station':
+    'Stativ til kneløft med underarmstøtte',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'Skivebelastet sittende pulloverapparat',
+  'catalog.equipment.plate-loaded-shrug-apparatus':
+    'Skivebelastet apparat for skuldertrekk',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'Kabelkryss med to faste øvre trinser',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'Kompakt dobbelt kabelapparat med justerbare trinser',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'Enkelt kabeltårn med justerbar trinse',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'Kombinert apparat for nedtrekk og sittende kabelroing',
 } as const;
