@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'Fortschritt anpassen',
+  'home.widgetSize': 'Widgetgröße',
+  'home.spaceBefore': 'Abstand vor dem Widget',
+  'home.layoutReadError': 'Das Layout konnte nicht geladen werden.',
+  'home.layoutWriteError': 'Das Layout konnte nicht gespeichert werden.',
+  'home.addWidgets': 'Widgets hinzufügen',
   'home.density': 'Kartenabstand',
   'home.densityRegular': 'Standard',
   'home.densityCompact': 'Kompakt',

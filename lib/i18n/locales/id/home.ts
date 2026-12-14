@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'Sesuaikan kemajuan',
+  'home.widgetSize': 'Ukuran widget',
+  'home.spaceBefore': 'Ruang sebelum widget',
+  'home.layoutReadError': 'Tata letak tidak dapat dimuat.',
+  'home.layoutWriteError': 'Tata letak tidak dapat disimpan.',
+  'home.addWidgets': 'Tambahkan widget',
   'home.density': 'Jarak antarkartu',
   'home.densityRegular': 'Standar',
   'home.densityCompact': 'Rapat',

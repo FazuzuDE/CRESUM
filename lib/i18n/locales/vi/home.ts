@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'Tùy chỉnh tiến độ',
+  'home.widgetSize': 'Kích thước tiện ích',
+  'home.spaceBefore': 'Khoảng trống trước tiện ích',
+  'home.layoutReadError': 'Không thể tải bố cục.',
+  'home.layoutWriteError': 'Không thể lưu bố cục.',
+  'home.addWidgets': 'Thêm tiện ích',
   'home.density': 'Khoảng cách giữa các thẻ',
   'home.densityRegular': 'Chuẩn',
   'home.densityCompact': 'Thu gọn',

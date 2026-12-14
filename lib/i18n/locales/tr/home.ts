@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'İlerlemeyi özelleştir',
+  'home.widgetSize': 'Widget boyutu',
+  'home.spaceBefore': 'Widget öncesi boşluk',
+  'home.layoutReadError': 'Düzen yüklenemedi.',
+  'home.layoutWriteError': 'Düzen kaydedilemedi.',
+  'home.addWidgets': 'Widget ekle',
   'home.density': 'Kart aralığı',
   'home.densityRegular': 'Standart',
   'home.densityCompact': 'Sık',

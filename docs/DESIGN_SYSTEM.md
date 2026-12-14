@@ -1,5 +1,9 @@
 # CRESUM Design System v1.0
 
+## 2026-12-14 — Modular Home and Progress widgets
+
+Use a four-column wrapping board. 1×1 opens a shortcut, 2×2 shows a summary, 4×2 preserves full content and 4×4 gives volume and body weight charts more height. Heights adapt to content. Offer drag and corner handles alongside labelled buttons, switches and size selectors. Keep Save visible and use a single column for larger type or narrow screens. Preserve the existing Home reorder flow for standard rows.
+
 ## Competitive interaction refinements — approved 2026-12-12
 
 All supported themes retain every screen, control and Core interaction.

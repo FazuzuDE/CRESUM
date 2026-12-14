@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'Kohanda edenemisvaadet',
+  'home.widgetSize': 'Vidina suurus',
+  'home.spaceBefore': 'Vahe enne vidinat',
+  'home.layoutReadError': 'Paigutust ei õnnestunud laadida.',
+  'home.layoutWriteError': 'Paigutust ei õnnestunud salvestada.',
+  'home.addWidgets': 'Lisa vidinaid',
   'home.density': 'Kaartide vahed',
   'home.densityRegular': 'Tavaline',
   'home.densityCompact': 'Kompaktne',

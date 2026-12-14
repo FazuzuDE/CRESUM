@@ -1,5 +1,9 @@
 # CRESUM — Product Definition
 
+## 2026-12-14 — Modular Home and Progress widgets
+
+Home and Progress each have a local layout shared across Light, Dark and Lime Tempo. Customize either screen to move, hide, restore or resize widgets, insert space and change density. Start or resume stays available. Progress retains period selection and muscle access above its seven modules. Expanding a compact tile reveals the original controls.
+
 ## Competitive refinements — approved 2026-12-12
 
 All supported themes must preserve the same Core capabilities and saved state.

@@ -59,6 +59,7 @@ import {
 } from 'react-native';
 
 import { AppButton } from './AppButton';
+import { WidgetBoard, type Tile } from './WidgetBoard';
 import type { DashboardGridItem } from './DashboardGrid';
 import { GlassCard } from './GlassCard';
 import {
@@ -592,8 +593,8 @@ export function HomeDashboard({
       return false;
     if (!draftRef.current) {
       const next = {
-        ...homeLayout.layout,
-        widgets: homeLayout.layout.widgets.map((item) => ({ ...item })),
+        ...savedLayout,
+        widgets: savedLayout.widgets.map((item) => ({ ...item })),
       };
       draftRef.current = next;
       setDraft(next);
@@ -871,7 +872,14 @@ export function HomeDashboard({
     if (!draftRef.current) setCalendarDate(date ?? now);
   };
   const content = {
-    primary: (
+    primary: isRoute ? (
+      <HomeRouteHero
+        state={routeHero}
+        onAction={freshRoute ? onStartEmpty! : action}
+        onPreview={canPeek ? openPreview : undefined}
+        disabled={busy || Boolean(draft)}
+      />
+    ) : (
       <PrimaryWorkoutWidget
         state={hero}
         onAction={action}
@@ -904,9 +912,8 @@ export function HomeDashboard({
     week: (
       <TrainingWeekWidget
         week={data.week}
-        onOpenCalendar={(date) => {
-          if (!draftRef.current) setCalendarDate(date ?? now);
-        }}
+        routeSummary={isRoute ? routeSummary : undefined}
+        onOpenCalendar={openCalendar}
       />
     ),
     latest: shouldShowLatestWorkout(
@@ -935,7 +942,41 @@ export function HomeDashboard({
         />
       ) : null,
   };
-  const layout = draft ?? homeLayout.layout;
+  const routeDefault = (): HomeLayout => {
+    const base = defaultHomeLayout();
+    base.widgets.unshift(base.widgets.splice(1, 1)[0]);
+    base.widgets.forEach((w) => {
+      if (w.id === 'summary' || w.id === 'latest') w.visible = false;
+    });
+    return base;
+  };
+  const savedLayout =
+    isRoute && !homeLayout.customized ? routeDefault() : homeLayout.layout;
+  const layout = draft ?? savedLayout;
+  const mixed = layout.widgets.some(
+    (w) => w.visible && (w.spaceBefore || w.size),
+  );
+  const values: Partial<Record<HomeWidgetId, string>> = {
+    week: routeSummary,
+    summary: t('home.volume', mass(data.fourWeeks.totalVolume)),
+    latest: data.latestWorkout?.session.name ?? t('home.empty'),
+    templates: t('home.workouts', { count: templates.length }),
+  };
+  const tiles = Object.fromEntries(
+    HOME_WIDGET_LAYOUT.map(({ id }) => [
+      id,
+      {
+        content: content[id],
+        label: t(`home.widget.${id}`),
+        value: values[id],
+      },
+    ]),
+  ) as Record<HomeWidgetId, Tile>;
+  const rowLayout = (id: string, y: number) =>
+    setRowOffsets((current) =>
+      current[id] === y ? current : { ...current, [id]: y },
+    );
+
   const compact = layout.density === 'compact';
   const items: DashboardGridItem[] = layout.widgets.flatMap((layout) => {
     const definition = HOME_WIDGET_LAYOUT.find(({ id }) => id === layout.id)!;
@@ -996,123 +1037,117 @@ export function HomeDashboard({
             ) : null}
           </View>
         </View>
-        {isRoute ? (
-          <>
-            <HomeRouteHero
-              state={routeHero}
-              onAction={freshRoute ? onStartEmpty! : action}
-              onPreview={canPeek ? openPreview : undefined}
-              disabled={busy}
-            />
-            <TrainingWeekWidget
-              week={data.week}
-              onOpenCalendar={openCalendar}
-              routeSummary={routeSummary}
-            />
-            {comparison ? (
-              <GlassCard style={s.routeComparison}>
-                <Text accessibilityRole="header" style={s.section}>
-                  {t('performance.title')}
-                </Text>
-                <Text style={s.sub}>
-                  {catalogLabel(
-                    locale,
-                    'exercise',
-                    comparison.exerciseId,
-                    comparison.name,
-                  )}
-                </Text>
-                <Text style={s.sub}>
-                  {t('workout.last', {
-                    summary: loggedSet(
-                      comparison.previous.weight,
-                      comparison.previous.reps,
-                    ),
-                  })}
-                </Text>
-                <Text style={s.routeResult}>
-                  {loggedSet(
-                    comparison.current.weight,
-                    comparison.current.reps,
-                  )}
-                </Text>
-                <AppButton
-                  title={t('technique.statistics')}
-                  presentation="text"
-                  secondary
-                  onPress={() => setRouteStats(comparison)}
-                />
-              </GlassCard>
-            ) : null}
-            {content.templates}
-          </>
-        ) : (
-          <>
+        <AppButton
+          title={t('home.customize')}
+          secondary
+          presentation="text"
+          disabled={
+            Boolean(draft) ||
+            homeLayout.loading ||
+            homeLayout.saving ||
+            homeLayout.loadError
+          }
+          onPress={() => {
+            homeLayout.clearSaveError();
+            setEditingLayout(true);
+          }}
+        />
+        {homeLayout.loadError ? (
+          <GlassCard>
+            <Text accessibilityRole="alert" style={s.sub}>
+              {t('home.loadError')}
+            </Text>
             <AppButton
-              title={t('home.customize')}
+              title={t('home.retry')}
               secondary
-              presentation="text"
-              disabled={
-                Boolean(draft) ||
-                homeLayout.loading ||
-                homeLayout.saving ||
-                homeLayout.loadError
-              }
+              disabled={homeLayout.loading || homeLayout.saving}
               onPress={() => {
-                homeLayout.clearSaveError();
-                setEditingLayout(true);
+                void homeLayout.load();
               }}
             />
-            {homeLayout.loadError ? (
-              <GlassCard>
-                <Text accessibilityRole="alert" style={s.sub}>
-                  {t('home.loadError')}
-                </Text>
-                <AppButton
-                  title={t('home.retry')}
-                  secondary
-                  disabled={homeLayout.loading || homeLayout.saving}
-                  onPress={() => {
-                    void homeLayout.load();
-                  }}
-                />
-                <AppButton
-                  title={t('home.reset')}
-                  secondary
-                  disabled={homeLayout.loading || homeLayout.saving}
-                  onPress={() => {
-                    void homeLayout.save(defaultHomeLayout());
-                  }}
-                />
-                {homeLayout.saveError ? (
-                  <Text accessibilityRole="alert" style={s.sub}>
-                    {t('home.saveError')}
-                  </Text>
-                ) : null}
-              </GlassCard>
-            ) : null}
-            <HomeDragGrid
-              gap={compact ? spacing.sm : spacing.lg}
-              items={items}
-              editing={Boolean(draft)}
-              disabled={
-                homeLayout.loading ||
-                homeLayout.saving ||
-                homeLayout.loadError ||
-                editingLayout
-              }
-              scroll={dragScroll}
-              onBegin={beginEditing}
-              onMove={moveBlock}
-              onLayout={(event) => setGridTop(event.nativeEvent.layout.y)}
-              onRowLayout={(id, y) =>
-                setRowOffsets((current) =>
-                  current[id] === y ? current : { ...current, [id]: y },
-                )
-              }
+            <AppButton
+              title={t('home.reset')}
+              secondary
+              disabled={homeLayout.loading || homeLayout.saving}
+              onPress={() => {
+                void homeLayout.save(defaultHomeLayout());
+              }}
             />
-          </>
+            {homeLayout.saveError ? (
+              <Text accessibilityRole="alert" style={s.sub}>
+                {t('home.saveError')}
+              </Text>
+            ) : null}
+          </GlassCard>
+        ) : null}
+        {mixed ? (
+          <WidgetBoard
+            layout={layout}
+            tiles={tiles}
+            disabled={
+              homeLayout.loading ||
+              homeLayout.saving ||
+              homeLayout.loadError ||
+              editingLayout
+            }
+            onEdit={() => {
+              homeLayout.clearSaveError();
+              setEditingLayout(true);
+            }}
+            onRowLayout={rowLayout}
+            onLayout={(e) => setGridTop(e.nativeEvent.layout.y)}
+          />
+        ) : (
+          <HomeDragGrid
+            gap={compact ? spacing.sm : spacing.lg}
+            items={items}
+            editing={Boolean(draft)}
+            disabled={
+              homeLayout.loading ||
+              homeLayout.saving ||
+              homeLayout.loadError ||
+              editingLayout
+            }
+            scroll={dragScroll}
+            onBegin={beginEditing}
+            onMove={moveBlock}
+            onLayout={(event) => setGridTop(event.nativeEvent.layout.y)}
+            onRowLayout={rowLayout}
+          />
         )}
+        {comparison ? (
+          <GlassCard style={s.routeComparison}>
+            <Text accessibilityRole="header" style={s.section}>
+              {t('performance.title')}
+            </Text>
+            <Text style={s.sub}>
+              {catalogLabel(
+                locale,
+                'exercise',
+                comparison.exerciseId,
+                comparison.name,
+              )}
+            </Text>
+            <Text style={s.sub}>
+              {t('workout.last', {
+                summary: loggedSet(
+                  comparison.previous.weight,
+                  comparison.previous.reps,
+                ),
+              })}
+            </Text>
+            <Text style={s.routeResult}>
+              {loggedSet(comparison.current.weight, comparison.current.reps)}
+            </Text>
+            <AppButton
+              title={t('technique.statistics')}
+              presentation="text"
+              secondary
+              disabled={Boolean(draft)}
+              onPress={() => setRouteStats(comparison)}
+            />
+          </GlassCard>
+        ) : null}
         {assignment && startProgramSlot ? (
           <AppButton
             title={t('onboarding.weeklySchedule')}
@@ -1361,7 +1396,8 @@ export function HomeDashboard({
         ) : null}
         {editingLayout ? (
           <HomeLayoutEditor
-            initial={draft ?? homeLayout.layout}
+            initial={layout}
+            reset={isRoute ? routeDefault : defaultHomeLayout}
             saving={homeLayout.saving}
             error={homeLayout.saveError}
             onClose={() => setEditingLayout(false)}

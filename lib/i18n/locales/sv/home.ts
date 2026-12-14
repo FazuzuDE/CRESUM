@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'Anpassa framsteg',
+  'home.widgetSize': 'Widgetstorlek',
+  'home.spaceBefore': 'Utrymme före widgeten',
+  'home.layoutReadError': 'Kunde inte läsa in layouten.',
+  'home.layoutWriteError': 'Kunde inte spara layouten.',
+  'home.addWidgets': 'Lägg till widgetar',
   'home.density': 'Avstånd mellan kort',
   'home.densityRegular': 'Normal',
   'home.densityCompact': 'Kompakt',

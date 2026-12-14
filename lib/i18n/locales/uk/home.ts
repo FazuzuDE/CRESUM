@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'Налаштувати прогрес',
+  'home.widgetSize': 'Розмір віджета',
+  'home.spaceBefore': 'Місце перед віджетом',
+  'home.layoutReadError': 'Не вдалося завантажити макет.',
+  'home.layoutWriteError': 'Не вдалося зберегти макет.',
+  'home.addWidgets': 'Додати віджети',
   'home.density': 'Інтервали між картками',
   'home.densityRegular': 'Звичайний',
   'home.densityCompact': 'Компактний',

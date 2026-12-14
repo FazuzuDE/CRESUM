@@ -1,5 +1,9 @@
 # CRESUM Decision Log
 
+## 2026-12-14 — Modular Home and Progress widgets
+
+The approved modular design supersedes the initial fixed-size Home restriction. Keep the existing Home storage key and read legacy order, density and visibility without writing on load. Store version 2 only on explicit save. Progress uses a separate key. Cancel discards drafts and failed writes retain them for retry. Hiding a widget never deletes training data.
+
 ## 2026-12-13 — P0 CSV history import
 
 Promote CSV history import to P0. Start with local preview of Hevy and Strong

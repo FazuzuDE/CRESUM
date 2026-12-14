@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'Prispôsobiť pokrok',
+  'home.widgetSize': 'Veľkosť miniaplikácie',
+  'home.spaceBefore': 'Miesto pred miniaplikáciou',
+  'home.layoutReadError': 'Rozloženie sa nepodarilo načítať.',
+  'home.layoutWriteError': 'Rozloženie sa nepodarilo uložiť.',
+  'home.addWidgets': 'Pridať miniaplikácie',
   'home.density': 'Rozostupy medzi kartami',
   'home.densityRegular': 'Štandardné',
   'home.densityCompact': 'Kompaktné',

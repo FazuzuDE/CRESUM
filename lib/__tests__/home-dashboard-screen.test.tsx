@@ -197,18 +197,17 @@ it.each([
       expect(view.root.findByType(Dock).props.active).toBe('home');
       expect(visibleText(view)).toContain('Your week');
       expect(visibleText(view)).toContain('More templates');
-      if (design === 'original') {
-        const grid = view.root.findByType(DashboardGrid);
-        expect(grid.props.items.map(({ id }: { id: string }) => id)).toEqual([
-          'templates',
-          'latest',
-          'primary',
-          'week',
-        ]);
-        expect(grid.props.gap).toBe(spacing.sm);
-        await open('Customize Home');
-        await open('Cancel');
-      } else {
+      const grid = view.root.findByType(DashboardGrid);
+      expect(grid.props.items.map(({ id }: { id: string }) => id)).toEqual([
+        'templates',
+        'latest',
+        'primary',
+        'week',
+      ]);
+      expect(grid.props.gap).toBe(spacing.sm);
+      await open('Customize Home');
+      await open('Cancel');
+      if (design === 'bca') {
         const hero = view.root.findAllByProps({ testID: 'home-bca-hero' })[0];
         expect(StyleSheet.flatten(hero.props.style).backgroundColor).toBe(
           theme.surface,

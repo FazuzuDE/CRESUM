@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'Prilagodi napredek',
+  'home.widgetSize': 'Velikost gradnika',
+  'home.spaceBefore': 'Prostor pred gradnikom',
+  'home.layoutReadError': 'Postavitve ni bilo mogoče naložiti.',
+  'home.layoutWriteError': 'Postavitve ni bilo mogoče shraniti.',
+  'home.addWidgets': 'Dodaj gradnike',
   'home.density': 'Razmik med karticami',
   'home.densityRegular': 'Običajno',
   'home.densityCompact': 'Strnjeno',

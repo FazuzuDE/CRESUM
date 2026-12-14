@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'प्रगती विभाग सानुकूल करा',
+  'home.widgetSize': 'विजेटचा आकार',
+  'home.spaceBefore': 'विजेटपूर्वीची जागा',
+  'home.layoutReadError': 'मांडणी लोड करता आली नाही.',
+  'home.layoutWriteError': 'मांडणी जतन करता आली नाही.',
+  'home.addWidgets': 'विजेट जोडा',
   'home.density': 'कार्डांमधील अंतर',
   'home.densityRegular': 'सामान्य',
   'home.densityCompact': 'कमी',

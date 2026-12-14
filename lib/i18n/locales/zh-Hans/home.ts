@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': '自定义进度页',
+  'home.widgetSize': '小组件大小',
+  'home.spaceBefore': '组件前的空白',
+  'home.layoutReadError': '无法加载布局。',
+  'home.layoutWriteError': '无法保存布局。',
+  'home.addWidgets': '添加小组件',
   'home.density': '卡片间距',
   'home.densityRegular': '标准',
   'home.densityCompact': '紧凑',

@@ -124,6 +124,7 @@ import {
   PROGRESS_PERIODS,
   type ProgressPeriodId,
   projectPeriodAnalytics,
+  progressPeriodStart,
 } from '@/lib/progress-periods';
 import { extendRest, skipRest, workoutIsComplete } from '@/lib/workout-engine';
 import { projectVolumeComparison } from '@/lib/progress-volume-comparison';
@@ -254,11 +255,20 @@ function Stats({
     () => projectVolumeComparison(history, period, now),
     [history, period, now],
   );
+  const measurementSeries = useMemo(
+    () =>
+      measurements.entries
+        .filter((m) => m.recordedAt <= Math.max(now, measurements.updatedAt))
+        .slice(-7),
+    [measurements.entries, now, measurements.updatedAt],
+  );
+  const latestMeasurement = measurementSeries.at(-1);
   const musclesVisible = visible && section === 'muscles';
   return (
     <View style={s.progressPane}>
       <RetainedProgressPane active={section === 'overview'} behind>
         <ProgressScrollView
+          editable
           key={overviewKey}
           contentContainerStyle={[s.content, s.progressContent]}
           sections={[
@@ -329,6 +339,16 @@ function Stats({
             },
             {
               id: 'volume',
+              value: analytics.workoutVolumes.length
+                ? t(
+                    'progress.valueKg',
+                    formatMass(locale, analytics.totalVolume, unit),
+                  )
+                : t('volume.noData'),
+              trend: analytics.workoutVolumes
+                .slice(0, 7)
+                .reverse()
+                .map((w) => w.volume),
               label: t('progress.trainingVolume'),
               content: (
                 <>
@@ -344,6 +364,7 @@ function Stats({
             },
             {
               id: 'activity',
+              value: t('common.setCount', { count: activity.strengthSets }),
               label: t('activity.title'),
               content: (
                 <GlassCard style={s.progressCard}>
@@ -380,6 +401,9 @@ function Stats({
             },
             {
               id: 'records',
+              value: records.length
+                ? formatNumber(locale, records.length)
+                : t('progress.noRecords'),
               label: t('progress.estimated'),
               content: (
                 <>
@@ -459,6 +483,22 @@ function Stats({
             },
             {
               id: 'body-weight',
+              value: latestMeasurement
+                ? t(
+                    'progress.valueKg',
+                    formatMass(locale, latestMeasurement.kg, unit),
+                  )
+                : t('body.empty'),
+              trend: measurementSeries
+                .filter(
+                  (m) =>
+                    m.recordedAt >=
+                    (progressPeriodStart(
+                      period,
+                      Math.max(now, measurements.updatedAt),
+                    ) ?? 0),
+                )
+                .map((m) => m.kg),
               label: t('body.title'),
               content: (
                 <BodyWeight
@@ -470,6 +510,7 @@ function Stats({
             },
             {
               id: 'history',
+              value: t('home.workouts', { count: history.length }),
               label: t('history.title'),
               content: (
                 <>

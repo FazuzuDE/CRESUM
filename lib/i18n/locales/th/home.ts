@@ -1,4 +1,10 @@
 export default {
+  'home.customizeProgress': 'ปรับแต่งหน้าความคืบหน้า',
+  'home.widgetSize': 'ขนาดวิดเจ็ต',
+  'home.spaceBefore': 'พื้นที่ว่างก่อนวิดเจ็ต',
+  'home.layoutReadError': 'โหลดเค้าโครงไม่ได้',
+  'home.layoutWriteError': 'บันทึกเค้าโครงไม่ได้',
+  'home.addWidgets': 'เพิ่มวิดเจ็ต',
   'home.density': 'ระยะห่างระหว่างการ์ด',
   'home.densityRegular': 'ปกติ',
   'home.densityCompact': 'กระชับ',
