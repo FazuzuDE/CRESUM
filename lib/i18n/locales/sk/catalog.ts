@@ -252,4 +252,6 @@ export default {
   'catalog.program.gym-general_fitness-beginner': 'Všeobecná kondícia',
   'catalog.program.gym-general_fitness-some': 'Všeobecná kondícia',
   'catalog.program.gym-general_fitness-experienced': 'Všeobecná kondícia',
+  'catalog.equipment.convertible-pec-deck':
+    'Kombinovaný pec deck na hrudník a zadné delty',
 } as const;

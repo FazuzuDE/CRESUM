@@ -598,6 +598,10 @@ export default {
     rope: ['Trizepsseil', 'Seil'],
     'single-handle': ['Einhandgriff', 'D Griff'],
     'ankle-strap': ['Fußschlaufe', 'Knöchelmanschette'],
+    'convertible-pec-deck': [
+      'Kombinierte Butterfly- und Reverse-Fly-Maschine',
+      'Butterfly-Kombigerät',
+    ],
   },
   muscle: {
     chest: ['Brust', 'Brustmuskeln'],

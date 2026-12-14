@@ -579,6 +579,9 @@ export default {
     rope: ['lina', 'sznur'],
     'single-handle': ['uchwyt pojedynczy', 'uchwyt D'],
     'ankle-strap': ['opaska na kostkę', 'ściągacz na kostkę'],
+    'convertible-pec-deck': [
+      'Maszyna łączona typu pec deck na klatkę i tył barków',
+    ],
   },
   muscle: {
     chest: ['klata', 'klatka'],

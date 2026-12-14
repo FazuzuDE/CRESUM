@@ -773,6 +773,7 @@ export default {
     rope: ['ٹرائی سیپس کی رسی', 'triceps ki rassi'],
     'single-handle': ['ڈی ہینڈل', 'aik haath ka handle'],
     'ankle-strap': ['کیبل کی پٹی', 'takhne ki patti'],
+    'convertible-pec-deck': ['سینے اور پچھلے کندھوں کی مشترکہ پیک ڈیک مشین'],
   },
   muscle: {
     chest: ['سینے کے عضلات', 'seena'],

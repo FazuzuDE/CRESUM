@@ -265,4 +265,6 @@ export default {
   'catalog.program.gym-general_fitness-beginner': 'Обща физическа форма',
   'catalog.program.gym-general_fitness-some': 'Обща физическа форма',
   'catalog.program.gym-general_fitness-experienced': 'Обща физическа форма',
+  'catalog.equipment.convertible-pec-deck':
+    'Комбинирана машина за пек-дек и задно рамо',
 } as const;

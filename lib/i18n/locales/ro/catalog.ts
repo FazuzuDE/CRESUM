@@ -284,4 +284,6 @@ export default {
   'catalog.program.gym-general_fitness-beginner': 'Condiție fizică generală',
   'catalog.program.gym-general_fitness-some': 'Condiție fizică generală',
   'catalog.program.gym-general_fitness-experienced': 'Condiție fizică generală',
+  'catalog.equipment.convertible-pec-deck':
+    'Aparat combinat pentru piept și deltoidul posterior',
 } as const;

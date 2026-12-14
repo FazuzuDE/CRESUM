@@ -248,4 +248,6 @@ export default {
     'Hüftabduktion im Stand am Kabelzug',
   'catalog.exercise.standing-cable-hip-adduction':
     'Hüftadduktion stehend am Kabelzug',
+  'catalog.equipment.convertible-pec-deck':
+    'Kombinierte Butterfly- und Reverse-Fly-Maschine',
 } as const;

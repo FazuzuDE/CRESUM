@@ -256,4 +256,6 @@ export default {
     'Abducción de cadera de pie en polea baja',
   'catalog.exercise.standing-cable-hip-adduction':
     'Aducción de cadera de pie en polea baja',
+  'catalog.equipment.convertible-pec-deck':
+    'Máquina combinada de aperturas de pecho y deltoides posteriores',
 } as const;

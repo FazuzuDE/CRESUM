@@ -200,4 +200,5 @@ export default {
   'catalog.exercise.plate-loaded-shrug-machine': '挂片式器械站姿耸肩',
   'catalog.exercise.standing-cable-hip-abduction': '站姿低位绳索髋外展',
   'catalog.exercise.standing-cable-hip-adduction': '站姿低位绳索髋内收',
+  'catalog.equipment.convertible-pec-deck': '夹胸及反向飞鸟两用机',
 } as const;

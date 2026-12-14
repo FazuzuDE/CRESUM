@@ -218,4 +218,5 @@ export default {
     'लो पुली पर खड़े होकर कूल्हे का एब्डक्शन',
   'catalog.exercise.standing-cable-hip-adduction':
     'खड़े होकर लो-पुली केबल हिप एडडक्शन',
+  'catalog.equipment.convertible-pec-deck': 'चेस्ट फ्लाई और रियर डेल्ट की संयुक्त मशीन',
 } as const;

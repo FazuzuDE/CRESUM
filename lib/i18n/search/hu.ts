@@ -557,6 +557,7 @@ export default {
     rope: ['tricepsz kötél', 'kétvégű csigakötél'],
     'single-handle': ['d fogantyú', 'egykezes csigafogantyú'],
     'ankle-strap': ['bokaheveder', 'csigás bokamandzsetta'],
+    'convertible-pec-deck': ['Kombinált tárogató és hátsóváll-gép'],
   },
   muscle: {
     chest: ['mellizmok', 'mellkas izmai'],

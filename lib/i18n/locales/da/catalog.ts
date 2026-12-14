@@ -235,4 +235,6 @@ export default {
     'Stående hofteabduktion i lavt kabeltræk',
   'catalog.exercise.standing-cable-hip-adduction':
     'Stående hofteadduktion i kabelmaskine',
+  'catalog.equipment.convertible-pec-deck':
+    'Kombineret pec deck og bagskuldermaskine',
 } as const;

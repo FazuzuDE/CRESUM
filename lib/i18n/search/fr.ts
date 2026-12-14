@@ -571,6 +571,10 @@ export default {
     rope: ['corde', 'corde triceps'],
     'single-handle': ['poignée simple', 'poignée D'],
     'ankle-strap': ['sangle cheville', 'bracelet cheville'],
+    'convertible-pec-deck': [
+      'Pec deck combiné pectoraux et deltoïdes postérieurs',
+      'Pec deck réversible',
+    ],
   },
   muscle: {
     chest: ['pectoraux', 'pecs'],

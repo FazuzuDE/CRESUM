@@ -253,4 +253,6 @@ export default {
     'Abduzione dell’anca in piedi al cavo basso',
   'catalog.exercise.standing-cable-hip-adduction':
     'Adduzione dell’anca in piedi al cavo basso',
+  'catalog.equipment.convertible-pec-deck':
+    'Pec deck combinata per pettorali e deltoidi posteriori',
 } as const;

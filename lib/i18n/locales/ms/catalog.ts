@@ -256,4 +256,6 @@ export default {
   'catalog.program.gym-general_fitness-beginner': 'Kecergasan umum',
   'catalog.program.gym-general_fitness-some': 'Kecergasan umum',
   'catalog.program.gym-general_fitness-experienced': 'Kecergasan umum',
+  'catalog.equipment.convertible-pec-deck':
+    'Mesin pec deck gabungan dada dan bahu belakang',
 } as const;

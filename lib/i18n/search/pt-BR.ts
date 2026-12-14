@@ -561,6 +561,9 @@ export default {
     rope: ['corda', 'corda tríceps'],
     'single-handle': ['pegador individual', 'pegador D'],
     'ankle-strap': ['tornozeleira', 'alça tornozelo'],
+    'convertible-pec-deck': [
+      'Máquina combinada de peitoral e deltoide posterior',
+    ],
   },
   muscle: {
     chest: ['peito', 'peitoral'],

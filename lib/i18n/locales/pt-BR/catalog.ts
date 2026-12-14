@@ -254,4 +254,6 @@ export default {
     'Abdução de quadril em pé na polia baixa',
   'catalog.exercise.standing-cable-hip-adduction':
     'Adução de quadril em pé na polia baixa',
+  'catalog.equipment.convertible-pec-deck':
+    'Máquina combinada de peitoral e deltoide posterior',
 } as const;

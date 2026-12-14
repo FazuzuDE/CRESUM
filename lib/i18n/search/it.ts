@@ -551,6 +551,9 @@ export default {
     rope: ['corda', 'fune tricipiti'],
     'single-handle': ['maniglia singola', 'maniglia D'],
     'ankle-strap': ['cavigliera', 'fascia caviglia'],
+    'convertible-pec-deck': [
+      'Pec deck combinata per pettorali e deltoidi posteriori',
+    ],
   },
   muscle: {
     chest: ['petto', 'pettorali'],

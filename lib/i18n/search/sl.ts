@@ -1114,5 +1114,8 @@ export default {
       'gleženjski pašček',
       'manšeta za gleženj',
     ],
+    'convertible-pec-deck': [
+      'Kombinirana naprava za razpiranje rok za prsi in zadnja ramena',
+    ],
   },
 } satisfies SearchAliasCatalog;

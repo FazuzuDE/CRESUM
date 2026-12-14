@@ -758,6 +758,7 @@ export default {
     rope: ['triceps uže', 'dvokrako uže za sajlu'],
     'single-handle': ['D ručka', 'ručka za jednu ruku'],
     'ankle-strap': ['remen za gležanj', 'manšeta za gležanj'],
+    'convertible-pec-deck': ['Kombinirana sprava za prsa i stražnje rame'],
   },
   muscle: {
     chest: ['prsni mišići', 'pektoralni mišići'],

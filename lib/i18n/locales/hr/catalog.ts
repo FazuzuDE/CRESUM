@@ -258,4 +258,6 @@ export default {
   'catalog.program.gym-general_fitness-beginner': 'Opća kondicija',
   'catalog.program.gym-general_fitness-some': 'Opća kondicija',
   'catalog.program.gym-general_fitness-experienced': 'Opća kondicija',
+  'catalog.equipment.convertible-pec-deck':
+    'Kombinirana sprava za prsa i stražnje rame',
 } as const;

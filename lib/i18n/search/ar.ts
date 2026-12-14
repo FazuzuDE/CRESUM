@@ -660,6 +660,7 @@ export default {
     rope: ['حبل تراي', 'حبل بكرة'],
     'single-handle': ['مقبض يد واحدة', 'مقبض دي'],
     'ankle-strap': ['كف كاحل', 'حزام رجل'],
+    'convertible-pec-deck': ['جهاز تفتيح الصدر والكتف الخلفي'],
   },
   muscle: {
     chest: ['بنش', 'عضلات الصدر'],

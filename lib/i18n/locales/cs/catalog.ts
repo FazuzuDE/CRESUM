@@ -252,4 +252,6 @@ export default {
     'Unožování ve stoje na spodní kladce',
   'catalog.exercise.standing-cable-hip-adduction':
     'Přinožování ve stoje na spodní kladce',
+  'catalog.equipment.convertible-pec-deck':
+    'Kombinovaný pec deck na prsa a zadní delty',
 } as const;

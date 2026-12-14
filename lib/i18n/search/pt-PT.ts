@@ -615,6 +615,9 @@ export default {
     rope: ['corda de tríceps', 'corda para polia'],
     'single-handle': ['pega individual', 'pega em D'],
     'ankle-strap': ['fita de tornozelo', 'tornozeleira para polia'],
+    'convertible-pec-deck': [
+      'Máquina combinada de peitoral e deltoide posterior',
+    ],
   },
   muscle: {
     chest: ['peito', 'grande peitoral'],

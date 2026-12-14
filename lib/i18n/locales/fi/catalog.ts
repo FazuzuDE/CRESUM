@@ -241,4 +241,6 @@ export default {
     'Lonkan loitonnus seisten alataljassa',
   'catalog.exercise.standing-cable-hip-adduction':
     'Lonkan lähennys seisten alataljassa',
+  'catalog.equipment.convertible-pec-deck':
+    'Rinta- ja takaolkapääyhdistelmälaite',
 } as const;

@@ -9938,5 +9938,29 @@
     "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/ReturnStatement/Block",
     "kind": "internal",
     "reason": "Stored metric or time window identifier with a localized display label."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 186,
+    "text": "convertible-pec-deck",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-library.ts",
+    "line": 476,
+    "text": "convertible-pec-deck",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:equipment/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Stable equipment identifier used for lookup and artwork selection, not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 74,
+    "text": "Convertible Pec Deck",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Equipment source label used to generate the English catalog; localized by equipment ID in each locale."
   }
 ]

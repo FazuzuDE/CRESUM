@@ -577,6 +577,10 @@ export default {
     rope: ['cuerda', 'soga'],
     'single-handle': ['agarre individual', 'agarre D'],
     'ankle-strap': ['tobillera', 'correa tobillo'],
+    'convertible-pec-deck': [
+      'Máquina combinada de aperturas de pecho y deltoides posteriores',
+      'Contractora multifunción',
+    ],
   },
   muscle: {
     chest: ['pecho', 'pectorales'],

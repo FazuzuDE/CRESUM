@@ -588,6 +588,7 @@ export default {
     rope: ['ด้ามเชือก', 'เชือกฝึกไตรเซปส์', 'triceps rope'],
     'single-handle': ['ด้ามจับตัวดี', 'ด้ามเคเบิลมือเดียว', 'single handle'],
     'ankle-strap': ['ที่รัดข้อเท้า', 'ปลอกข้อเท้า', 'ankle strap'],
+    'convertible-pec-deck': ['เครื่องเพ็กเด็คสำหรับอกและหัวไหล่ด้านหลัง'],
   },
   muscle: {
     chest: ['อก', 'เพกทอรัล', 'pectorals'],

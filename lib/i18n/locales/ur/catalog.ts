@@ -229,4 +229,6 @@ export default {
     'لو پلّی پر کھڑے ہو کر ہپ ابڈکشن',
   'catalog.exercise.standing-cable-hip-adduction':
     'کھڑے ہو کر نچلی پلی پر کیبل ہِپ ایڈکشن',
+  'catalog.equipment.convertible-pec-deck':
+    'سینے اور پچھلے کندھوں کی مشترکہ پیک ڈیک مشین',
 } as const;
