@@ -739,6 +739,7 @@ export default {
     'single-handle': ['yhden käden kahva', 'D-kahva'],
     'ankle-strap': ['nilkkaremmi', 'nilkkamansetti'],
     'convertible-pec-deck': ['Rinta- ja takaolkapääyhdistelmälaite'],
+    'seated-hip-abduction-machine': ['Lonkan loitonnuslaite istuen'],
   },
   muscle: {
     chest: ['rintalihas', 'iso rintalihas'],

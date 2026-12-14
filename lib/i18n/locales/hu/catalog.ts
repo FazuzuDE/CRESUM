@@ -242,4 +242,5 @@ export default {
   'catalog.program.gym-general_fitness-experienced': 'Általános fittség',
   'catalog.equipment.convertible-pec-deck':
     'Kombinált tárogató és hátsóváll-gép',
+  'catalog.equipment.seated-hip-abduction-machine': 'Ülő csípőtávolító gép',
 } as const;

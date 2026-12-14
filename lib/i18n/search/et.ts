@@ -865,5 +865,6 @@ export default {
     'convertible-pec-deck': [
       'Rinna ja tagumise deltalihase kombineeritud trenažöör',
     ],
+    'seated-hip-abduction-machine': ['Istudes puusa eemaldamise trenažöör'],
   },
 } satisfies SearchAliasCatalog;

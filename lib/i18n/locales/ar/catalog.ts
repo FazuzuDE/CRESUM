@@ -234,4 +234,5 @@ export default {
   'catalog.exercise.standing-cable-hip-adduction':
     'تقريب الورك واقفًا بالكابل السفلي',
   'catalog.equipment.convertible-pec-deck': 'جهاز تفتيح الصدر والكتف الخلفي',
+  'catalog.equipment.seated-hip-abduction-machine': 'جهاز إبعاد الوركين جلوسًا',
 } as const;

@@ -554,6 +554,9 @@ export default {
     'convertible-pec-deck': [
       'Pec deck combinata per pettorali e deltoidi posteriori',
     ],
+    'seated-hip-abduction-machine': [
+      'Macchina per abduzioni dell’anca da seduti',
+    ],
   },
   muscle: {
     chest: ['petto', 'pettorali'],

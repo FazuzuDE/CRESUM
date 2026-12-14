@@ -564,6 +564,7 @@ export default {
     'convertible-pec-deck': [
       'Máquina combinada de peitoral e deltoide posterior',
     ],
+    'seated-hip-abduction-machine': ['Cadeira abdutora'],
   },
   muscle: {
     chest: ['peito', 'peitoral'],

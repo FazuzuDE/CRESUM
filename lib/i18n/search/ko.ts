@@ -540,6 +540,7 @@ export default {
     'single-handle': ['D 핸들', '한손 케이블 손잡이'],
     'ankle-strap': ['발목 커프', '케이블 발목 스트랩'],
     'convertible-pec-deck': ['펙 덱 플라이·리어 델트 겸용 머신'],
+    'seated-hip-abduction-machine': ['시티드 힙 어브덕션 머신'],
   },
   muscle: {
     chest: ['가슴 근육', '대흉근'],

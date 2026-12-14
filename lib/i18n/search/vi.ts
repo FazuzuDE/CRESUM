@@ -704,6 +704,7 @@ export default {
     'single-handle': ['tay cầm chữ D', 'tay kéo một bên'],
     'ankle-strap': ['đai mắt cá', 'dây đeo cổ chân'],
     'convertible-pec-deck': ['Máy ép ngực và vai sau kết hợp'],
+    'seated-hip-abduction-machine': ['Máy ngồi dạng hông'],
   },
   muscle: {
     chest: ['cơ ngực', 'ngực'],

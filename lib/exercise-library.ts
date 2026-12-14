@@ -908,7 +908,7 @@ export const exerciseLibrary = [
     },
     movementPattern: 'isolation',
     measurement: 'repetitions',
-    equipment: ['machine'],
+    equipment: ['machine', 'seated-hip-abduction-machine'],
   }),
   exercise({
     id: 'standing-cable-hip-adduction',

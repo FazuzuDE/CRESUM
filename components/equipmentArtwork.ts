@@ -30,4 +30,5 @@ export const catalogArtwork: Record<string, ImageSourcePropType | undefined> = {
   'step-platform': require('../assets/equipment/step-platform.webp'),
   'resistance-band': require('../assets/equipment/resistance-band.webp'),
   'convertible-pec-deck': require('../assets/equipment/convertible-pec-deck.webp'),
+  'seated-hip-abduction-machine': require('../assets/equipment/seated-hip-abduction-machine.webp'),
 };

@@ -231,4 +231,6 @@ export default {
     'کھڑے ہو کر نچلی پلی پر کیبل ہِپ ایڈکشن',
   'catalog.equipment.convertible-pec-deck':
     'سینے اور پچھلے کندھوں کی مشترکہ پیک ڈیک مشین',
+  'catalog.equipment.seated-hip-abduction-machine':
+    'بیٹھ کر رانیں باہر لے جانے کی مشین',
 } as const;

@@ -602,6 +602,10 @@ export default {
       'Kombinierte Butterfly- und Reverse-Fly-Maschine',
       'Butterfly-Kombigerät',
     ],
+    'seated-hip-abduction-machine': [
+      'Sitzende Hüftabduktorenmaschine',
+      'Abduktoren-Gerät',
+    ],
   },
   muscle: {
     chest: ['Brust', 'Brustmuskeln'],

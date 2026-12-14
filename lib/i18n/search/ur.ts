@@ -774,6 +774,7 @@ export default {
     'single-handle': ['ڈی ہینڈل', 'aik haath ka handle'],
     'ankle-strap': ['کیبل کی پٹی', 'takhne ki patti'],
     'convertible-pec-deck': ['سینے اور پچھلے کندھوں کی مشترکہ پیک ڈیک مشین'],
+    'seated-hip-abduction-machine': ['بیٹھ کر رانیں باہر لے جانے کی مشین'],
   },
   muscle: {
     chest: ['سینے کے عضلات', 'seena'],

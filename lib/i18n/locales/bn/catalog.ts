@@ -224,4 +224,5 @@ export default {
     'লো পুলিতে দাঁড়িয়ে কেবল হিপ অ্যাডাকশন',
   'catalog.equipment.convertible-pec-deck':
     'চেস্ট ফ্লাই ও রিয়ার ডেল্টের যৌথ মেশিন',
+  'catalog.equipment.seated-hip-abduction-machine': 'বসে হিপ অ্যাবডাকশন মেশিন',
 } as const;

@@ -664,6 +664,7 @@ export default {
     'convertible-pec-deck': [
       'Комбінований тренажер «метелик» для грудей і задніх дельт',
     ],
+    'seated-hip-abduction-machine': ['Тренажер для розведення ніг сидячи'],
   },
   muscle: {
     chest: ['груди', 'грудні'],

@@ -701,6 +701,7 @@ export default {
     'single-handle': ['డీ హ్యాండిల్', 'oka cheti handle'],
     'ankle-strap': ['కాలి కేబుల్ పట్టీ', 'kaali pattee'],
     'convertible-pec-deck': ['ఛాతీ, వెనుక భుజాలకు కలిపిన పెక్ డెక్ యంత్రం'],
+    'seated-hip-abduction-machine': ['కూర్చుని తొడలు బయటకు జరిపే యంత్రం'],
   },
   muscle: {
     chest: ['ఛాతి కండరాలు', 'chati kandaralu'],

@@ -255,4 +255,6 @@ export default {
     'Adduzione dell’anca in piedi al cavo basso',
   'catalog.equipment.convertible-pec-deck':
     'Pec deck combinata per pettorali e deltoidi posteriori',
+  'catalog.equipment.seated-hip-abduction-machine':
+    'Macchina per abduzioni dell’anca da seduti',
 } as const;

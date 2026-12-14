@@ -575,6 +575,10 @@ export default {
       'Pec deck combiné pectoraux et deltoïdes postérieurs',
       'Pec deck réversible',
     ],
+    'seated-hip-abduction-machine': [
+      'Machine d’abduction des hanches assis',
+      'Machine abducteurs',
+    ],
   },
   muscle: {
     chest: ['pectoraux', 'pecs'],

@@ -653,6 +653,7 @@ export default {
     'convertible-pec-deck': [
       'Gecombineerd pec deck voor borst en achterste schouder',
     ],
+    'seated-hip-abduction-machine': ['Toestel voor zittende heupabductie'],
   },
   muscle: {
     chest: ['borstspieren', 'borst', 'pecs'],

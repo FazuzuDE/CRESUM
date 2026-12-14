@@ -254,4 +254,6 @@ export default {
   'catalog.program.gym-general_fitness-experienced': 'Všeobecná kondícia',
   'catalog.equipment.convertible-pec-deck':
     'Kombinovaný pec deck na hrudník a zadné delty',
+  'catalog.equipment.seated-hip-abduction-machine':
+    'Stroj na roznožovanie v sede',
 } as const;

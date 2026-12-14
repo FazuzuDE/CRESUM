@@ -273,4 +273,6 @@ export default {
   'catalog.program.gym-general_fitness-experienced': 'Fizinė forma',
   'catalog.equipment.convertible-pec-deck':
     'Krūtinės ir galinių deltų treniruoklis „du viename“',
+  'catalog.equipment.seated-hip-abduction-machine':
+    'Sėdimas šlaunų atitraukimo treniruoklis',
 } as const;

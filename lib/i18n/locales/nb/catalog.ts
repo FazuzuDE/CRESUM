@@ -235,4 +235,6 @@ export default {
     'Stående hofteadduksjon i kabelapparat',
   'catalog.equipment.convertible-pec-deck':
     'Kombinert pec deck for bryst og bakside skulder',
+  'catalog.equipment.seated-hip-abduction-machine':
+    'Apparat for sittende hofteabduksjon',
 } as const;

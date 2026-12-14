@@ -678,6 +678,7 @@ export default {
     'single-handle': ['D-handtag', 'enhandsgrepp', 'kabelhandtag för en hand'],
     'ankle-strap': ['ankelrem', 'vristrem', 'fotledsmanschett'],
     'convertible-pec-deck': ['Kombinerad pec deck för bröst och baksida axlar'],
+    'seated-hip-abduction-machine': ['Maskin för sittande höftabduktion'],
   },
   muscle: {
     chest: ['bröst', 'pectoralis', 'bröstmuskel'],

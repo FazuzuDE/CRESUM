@@ -243,4 +243,6 @@ export default {
     'Lonkan lähennys seisten alataljassa',
   'catalog.equipment.convertible-pec-deck':
     'Rinta- ja takaolkapääyhdistelmälaite',
+  'catalog.equipment.seated-hip-abduction-machine':
+    'Lonkan loitonnuslaite istuen',
 } as const;

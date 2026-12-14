@@ -243,4 +243,6 @@ export default {
     'Adduksi pinggul berdiri dengan kabel',
   'catalog.equipment.convertible-pec-deck':
     'Mesin pec deck gabungan dada dan bahu belakang',
+  'catalog.equipment.seated-hip-abduction-machine':
+    'Mesin abduksi pinggul duduk',
 } as const;

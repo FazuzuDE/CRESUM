@@ -254,4 +254,5 @@ export default {
     'Přinožování ve stoje na spodní kladce',
   'catalog.equipment.convertible-pec-deck':
     'Kombinovaný pec deck na prsa a zadní delty',
+  'catalog.equipment.seated-hip-abduction-machine': 'Stroj na unožování v sedě',
 } as const;

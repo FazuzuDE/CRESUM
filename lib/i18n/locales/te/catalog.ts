@@ -215,4 +215,6 @@ export default {
   'catalog.exercise.standing-cable-hip-abduction': 'లో పుల్లీ వద్ద నిలబడి హిప్ అబ్డక్షన్',
   'catalog.exercise.standing-cable-hip-adduction': 'లో పుల్లీతో నిలబడి కేబుల్ హిప్ అడక్షన్',
   'catalog.equipment.convertible-pec-deck': 'ఛాతీ, వెనుక భుజాలకు కలిపిన పెక్ డెక్ యంత్రం',
+  'catalog.equipment.seated-hip-abduction-machine':
+    'కూర్చుని తొడలు బయటకు జరిపే యంత్రం',
 } as const;

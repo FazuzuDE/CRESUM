@@ -241,4 +241,6 @@ export default {
   'catalog.exercise.standing-cable-hip-adduction': '立位ケーブル股関節内転',
   'catalog.equipment.convertible-pec-deck':
     'ペックフライ・リアデルト兼用マシン',
+  'catalog.equipment.seated-hip-abduction-machine':
+    'シーテッドヒップアブダクションマシン',
 } as const;

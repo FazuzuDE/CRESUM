@@ -234,4 +234,6 @@ export default {
     'Stående höftadduktion i kabelmaskin',
   'catalog.equipment.convertible-pec-deck':
     'Kombinerad pec deck för bröst och baksida axlar',
+  'catalog.equipment.seated-hip-abduction-machine':
+    'Maskin för sittande höftabduktion',
 } as const;

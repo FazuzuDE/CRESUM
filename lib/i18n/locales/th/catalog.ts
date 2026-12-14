@@ -212,4 +212,5 @@ export default {
   'catalog.exercise.standing-cable-hip-abduction': 'ยืนกางขาด้านข้างด้วยเคเบิลรอกต่ำ',
   'catalog.exercise.standing-cable-hip-adduction': 'ยืนหุบสะโพกด้วยสายเคเบิลรอกต่ำ',
   'catalog.equipment.convertible-pec-deck': 'เครื่องเพ็กเด็คสำหรับอกและหัวไหล่ด้านหลัง',
+  'catalog.equipment.seated-hip-abduction-machine': 'เครื่องกางสะโพกแบบนั่ง',
 } as const;

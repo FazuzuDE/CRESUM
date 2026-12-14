@@ -798,6 +798,9 @@ export default {
     'convertible-pec-deck': [
       'Aparat combinat pentru piept și deltoidul posterior',
     ],
+    'seated-hip-abduction-machine': [
+      'Aparat de abducție a șoldurilor din șezut',
+    ],
   },
   muscle: {
     chest: ['pectoral', 'mușchi pectorali'],

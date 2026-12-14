@@ -250,4 +250,6 @@ export default {
   'catalog.program.gym-general_fitness-experienced': 'Üldfüüsiline vorm',
   'catalog.equipment.convertible-pec-deck':
     'Rinna ja tagumise deltalihase kombineeritud trenažöör',
+  'catalog.equipment.seated-hip-abduction-machine':
+    'Istudes puusa eemaldamise trenažöör',
 } as const;

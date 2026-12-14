@@ -256,4 +256,6 @@ export default {
     'Приведение бедра стоя на нижнем блоке',
   'catalog.equipment.convertible-pec-deck':
     'Комбинированная бабочка для груди и задних дельт',
+  'catalog.equipment.seated-hip-abduction-machine':
+    'Тренажёр для разведения ног сидя',
 } as const;

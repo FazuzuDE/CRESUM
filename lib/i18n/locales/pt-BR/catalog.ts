@@ -256,4 +256,5 @@ export default {
     'Adução de quadril em pé na polia baixa',
   'catalog.equipment.convertible-pec-deck':
     'Máquina combinada de peitoral e deltoide posterior',
+  'catalog.equipment.seated-hip-abduction-machine': 'Cadeira abdutora',
 } as const;

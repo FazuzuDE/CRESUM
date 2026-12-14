@@ -615,6 +615,7 @@ export default {
     'single-handle': ['jednoruční madlo', 'D úchop'],
     'ankle-strap': ['kotníková manžeta', 'popruh na kotník'],
     'convertible-pec-deck': ['Kombinovaný pec deck na prsa a zadní delty'],
+    'seated-hip-abduction-machine': ['Stroj na unožování v sedě'],
   },
   muscle: {
     chest: ['prsa', 'hrudník'],

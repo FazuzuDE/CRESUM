@@ -747,6 +747,7 @@ export default {
     'single-handle': ['enhåndsgreb', 'D-håndtag'],
     'ankle-strap': ['ankelmanchet', 'strop til anklen'],
     'convertible-pec-deck': ['Kombineret pec deck og bagskuldermaskine'],
+    'seated-hip-abduction-machine': ['Maskine til siddende hofteabduktion'],
   },
   muscle: {
     chest: ['brystmuskler', 'store brystmuskel'],

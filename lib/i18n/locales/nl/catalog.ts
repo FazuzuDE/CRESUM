@@ -257,4 +257,6 @@ export default {
     'Staande heupadductie aan de lage kabel',
   'catalog.equipment.convertible-pec-deck':
     'Gecombineerd pec deck voor borst en achterste schouder',
+  'catalog.equipment.seated-hip-abduction-machine':
+    'Toestel voor zittende heupabductie',
 } as const;

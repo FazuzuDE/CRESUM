@@ -759,6 +759,7 @@ export default {
     'single-handle': ['D ručka', 'ručka za jednu ruku'],
     'ankle-strap': ['remen za gležanj', 'manšeta za gležanj'],
     'convertible-pec-deck': ['Kombinirana sprava za prsa i stražnje rame'],
+    'seated-hip-abduction-machine': ['Sprava za sjedeće odmicanje kukova'],
   },
   muscle: {
     chest: ['prsni mišići', 'pektoralni mišići'],

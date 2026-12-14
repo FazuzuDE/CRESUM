@@ -428,6 +428,7 @@ export default {
     'single-handle': ['单手把手', 'D把', '单把'],
     'ankle-strap': ['脚踝绑带', '脚套', '踝带'],
     'convertible-pec-deck': ['夹胸及反向飞鸟两用机'],
+    'seated-hip-abduction-machine': ['坐姿髋外展机'],
   },
   muscle: {
     chest: ['胸部', '胸大肌'],

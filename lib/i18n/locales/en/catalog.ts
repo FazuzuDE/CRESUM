@@ -186,6 +186,7 @@ export default {
   "catalog.equipment.ab-wheel": "Ab Wheel",
   "catalog.equipment.resistance-band": "Resistance Band",
   "catalog.equipment.convertible-pec-deck": "Convertible Pec Deck",
+  "catalog.equipment.seated-hip-abduction-machine": "Seated Hip Abduction Machine",
   "catalog.template.upper": "Upper Body",
   "catalog.template.push": "Push Day",
   "catalog.template.legs": "Leg Day",

@@ -561,6 +561,7 @@ export default {
     'single-handle': ['tekli tutacak', 'D tutacak'],
     'ankle-strap': ['ayak bileği kayışı', 'bilek manşeti'],
     'convertible-pec-deck': ['Kombine göğüs ve arka omuz açış makinesi'],
+    'seated-hip-abduction-machine': ['Oturarak kalça açma makinesi'],
   },
   muscle: {
     chest: ['göğüs', 'göğüs kasları'],

@@ -1117,5 +1117,6 @@ export default {
     'convertible-pec-deck': [
       'Kombinirana naprava za razpiranje rok za prsi in zadnja ramena',
     ],
+    'seated-hip-abduction-machine': ['Naprava za sedeči odmik kolkov'],
   },
 } satisfies SearchAliasCatalog;
