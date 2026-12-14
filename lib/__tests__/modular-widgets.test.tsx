@@ -1,6 +1,11 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { Text } from 'react-native';
 import { AppButton } from '../../components/AppButton';
+import { ExerciseArtwork } from '../../components/ExerciseArtwork';
+import { metricExerciseThumbnailKey } from '../../components/MetricCatalog';
+import { MetricArt } from '../../components/MetricWidget';
+import { resolveExerciseArtwork } from '../exercise-artwork';
+import { exerciseLibrary } from '../exercise-library';
 import { ProgressScrollView } from '../../components/ProgressScrollView';
 import {
   AppThemeProvider,
@@ -71,6 +76,21 @@ it('normalizes unsupported sizes and spaces, rejects unknown versions', () => {
   expect(() =>
     parseLayout({ ...data, version: 3 }, PROGRESS_WIDGET_LAYOUT),
   ).toThrow();
+});
+it('has an exercise thumbnail for both character models for every catalog entry', () => {
+  const missing = exerciseLibrary.flatMap(({ id, imageKey }) =>
+    (['male', 'female'] as const)
+      .filter(
+        (model) =>
+          !resolveExerciseArtwork(
+            metricExerciseThumbnailKey(imageKey),
+            'start',
+            model,
+          ),
+      )
+      .map((model) => `${id}:${model}`),
+  );
+  expect(missing).toEqual([]);
 });
 it.each([
   ['light', 'original'],
@@ -155,6 +175,25 @@ it.each([
   ).toBe('widget-volume');
   await tap('Customize Progress');
   await tap('Add widgets');
+  const addRow = (name: string) =>
+    view.root
+      .findAll(isPressable)
+      .find((n: any) => n.props.accessibilityLabel === 'Add · ' + name);
+  expect(
+    addRow('Treadmill Running').findByType(ExerciseArtwork).props.imageKey,
+  ).toBe('treadmill-running');
+  expect(addRow('Total volume').findByType(MetricArt)).toBeTruthy();
+  const search = async (value: string) =>
+    act(async () => {
+      view.root
+        .findAllByProps({ accessibilityLabel: 'Search exercise library' })[0]
+        .props.onChangeText(value);
+    });
+  await search('barbell bench press');
+  expect(
+    addRow('Barbell Bench Press').findByType(ExerciseArtwork).props.imageKey,
+  ).toBe('barbell-bench-press');
+  await search('');
   await choose('Add · Total volume');
   await tap('Duplicate');
   await tap('Save layout');

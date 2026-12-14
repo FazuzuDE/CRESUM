@@ -9,7 +9,7 @@ import { useLocalization } from './LocalizationProvider';
 import { useAppColors, createThemedStyles } from './AppThemeProvider';
 import { spacing, radius, typography } from '@/lib/theme';
 import { searchLocalizedExercises } from '@/lib/i18n/catalog';
-import { exerciseLibrary } from '@/lib/exercise-library';
+import { exerciseLibrary, findExercise } from '@/lib/exercise-library';
 import {
   kindsFor,
   totals,
@@ -25,6 +25,20 @@ import {
 } from './MetricWidget';
 import { SegmentedControl } from './SegmentedControl';
 import { AppButton } from './AppButton';
+import { ExerciseArtwork } from './ExerciseArtwork';
+
+// The generic historical cable exercises have no dedicated artwork. Use a
+// representative approved variant only for the preview; keep their metric IDs.
+export function metricExerciseThumbnailKey(imageKey: string): string {
+  switch (imageKey) {
+    case 'seated-cable-row':
+      return 'seated-cable-row-close-neutral-v-handle';
+    case 'lat-pulldown':
+      return 'lat-pulldown-wide-pronated-bar';
+    default:
+      return imageKey;
+  }
+}
 
 export function MetricCatalog({
   add,
@@ -82,6 +96,7 @@ export function MetricCatalog({
         contentContainerStyle={{ gap: spacing.md }}
         renderItem={({ item: spec }) => {
           const name = metricTitle(t, locale, spec);
+          const exercise = spec.exercise ? findExercise(spec.exercise) : null;
           return (
             <Pressable
               accessibilityRole="button"
@@ -89,7 +104,19 @@ export function MetricCatalog({
               style={({ pressed }) => [s.row, pressed && { opacity: 0.7 }]}
               onPress={() => add(spec)}
             >
-              <MetricArt spec={spec} size={spacing.xxxl} />
+              <View
+                accessibilityElementsHidden
+                importantForAccessibility="no-hide-descendants"
+              >
+                {exercise ? (
+                  <ExerciseArtwork
+                    imageKey={metricExerciseThumbnailKey(exercise.imageKey)}
+                    size={spacing.xxxl}
+                  />
+                ) : (
+                  <MetricArt spec={spec} size={spacing.xxxl} />
+                )}
+              </View>
               <View style={{ flex: 1 }}>
                 <Text style={s.label}>{name}</Text>
                 {spec.exercise ? (
