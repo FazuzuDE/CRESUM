@@ -9,7 +9,7 @@ import {
 } from '@/components/LayoutDirection';
 import { useState } from 'react';
 import { Image, Pressable, StyleSheet, View } from 'react-native';
-import type { ImageSourcePropType } from 'react-native';
+import { catalogArtwork } from './equipmentArtwork';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { canonicalExerciseId } from '@/lib/exercise-library';
@@ -25,38 +25,6 @@ import { AppScrollView } from './AppScrollView';
 import { KettlebellCatalogArtwork } from './KettlebellCatalogArtwork';
 import { ExerciseArtworkWordmark } from './ExerciseArtworkWordmark';
 import { useLocalization } from './LocalizationProvider';
-
-const catalogArtwork: Record<string, ImageSourcePropType | undefined> = {
-  'vertical-leg-press-machine': require('../assets/equipment/vertical-leg-press-machine.webp'),
-  'standing-leg-curl-machine': require('../assets/equipment/standing-leg-curl-machine.webp'),
-  'glute-ham-developer': require('../assets/equipment/glute-ham-developer.webp'),
-  'abdominal-crunch-machine': require('../assets/equipment/abdominal-crunch-machine.webp'),
-  'rotary-torso-machine': require('../assets/equipment/rotary-torso-machine.webp'),
-  'selectorized-preacher-machine': require('../assets/equipment/selectorized-preacher-machine.webp'),
-  'ski-erg-machine': require('../assets/equipment/ski-erg-machine.webp'),
-  'recumbent-bike-machine': require('../assets/equipment/recumbent-bike-machine.webp'),
-  'seated-triceps-press-machine': require('../assets/equipment/seated-triceps-press-machine.webp'),
-  'seated-back-extension-machine': require('../assets/equipment/seated-back-extension-machine.webp'),
-  'stair-climber': require('../assets/equipment/stair-climber.webp'),
-  'rowing-machine': require('../assets/equipment/rowing-machine.webp'),
-  'treadmill-machine': require('../assets/equipment/treadmill-machine.webp'),
-  'elliptical-cross-trainer': require('../assets/equipment/elliptical-cross-trainer.webp'),
-  'pull-up-bar': require('../assets/equipment/pull-up-bar.webp'),
-  'preacher-curl-bench': require('../assets/equipment/preacher-curl-bench.webp'),
-  'lateral-raise-machine': require('../assets/equipment/lateral-raise-machine.webp'),
-  'parallel-dip-bars': require('../assets/equipment/parallel-dip-bars.webp'),
-  'hip-thrust-machine': require('../assets/equipment/hip-thrust-machine.webp'),
-  'short-straight-bar': require('../assets/equipment/short-straight-bar.webp'),
-  rope: require('../assets/equipment/triceps-rope.webp'),
-  'single-handle': require('../assets/equipment/single-d-handle.webp'),
-  'ankle-strap': require('../assets/equipment/ankle-strap.webp'),
-  dumbbell: require('../assets/equipment/dumbbells.webp'),
-  barbell: require('../assets/equipment/barbell.webp'),
-  'ez-bar': require('../assets/equipment/ez-bar.webp'),
-  bench: require('../assets/equipment/bench.webp'),
-  'step-platform': require('../assets/equipment/step-platform.webp'),
-  'resistance-band': require('../assets/equipment/resistance-band.webp'),
-};
 
 export function ExerciseEquipmentCatalog({
   exerciseId,

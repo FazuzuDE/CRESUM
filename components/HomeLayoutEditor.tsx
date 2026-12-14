@@ -15,7 +15,11 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { AppScrollView } from './AppScrollView';
 import { AppButton } from './AppButton';
 import { GlassCard } from './GlassCard';
-import { defaultHomeLayout, type HomeLayout } from '@/lib/home-layout';
+import {
+  defaultHomeLayout,
+  type HomeLayout,
+  type HomeWidgetId,
+} from '@/lib/home-layout';
 import { radius, spacing, typography } from '@/lib/theme';
 import { useLocalization } from './LocalizationProvider';
 
@@ -25,17 +29,24 @@ import {
   moveWidget,
   type WidgetLayout,
   type Definition,
+  metricSizes,
+  type Widget,
 } from '@/lib/widget-layout';
+import { MetricCatalog, MetricOptions } from './MetricCatalog';
+import { MetricWidget, metricTitle, type MetricData } from './MetricWidget';
+import { type MetricId, type Metric, isMetric } from '@/lib/widget-metrics';
 import { WidgetPreview } from './WidgetPreview';
 type Props<Id extends string> = {
   initial: WidgetLayout<Id>;
+  data: MetricData;
+  focusMetric?: MetricId;
   saving: boolean;
   error: boolean;
   onSave: (layout: WidgetLayout<Id>) => void;
   onClose: () => void;
 };
 export function HomeLayoutEditor(
-  props: Props<HomeLayout['widgets'][number]['id']> & {
+  props: Props<HomeWidgetId> & {
     reset?: () => HomeLayout;
   },
 ) {
@@ -53,7 +64,9 @@ export function HomeLayoutEditor(
 export function WidgetEditor<Id extends string>({
   definitions,
   reset,
-  labelFor,
+  labelFor: baseLabel,
+  data,
+  focusMetric,
   home = false,
   initial,
   saving,
@@ -69,236 +82,369 @@ export function WidgetEditor<Id extends string>({
   const [locked, setLocked] = useState(false);
   const colors = useAppColors();
   const s = useStyles();
-  const { t } = useLocalization();
+  const { t, locale } = useLocalization();
   const [draft, setDraft] = useState(initial);
+  const [catalog, setCatalog] = useState(false);
+  const [selected, select] = useState<MetricId | undefined>(focusMetric);
+  const current = draft.widgets.find((w) => w.id === selected);
+  const labelFor = (id: Id | MetricId) => {
+    if (!isMetric(id)) return baseLabel(id);
+    const metric = draft.widgets.find((w) => w.id === id)?.metric;
+    return metric ? metricTitle(t, locale, metric) : t('home.addWidgets');
+  };
+  function add(metric: Metric, size: Widget<string>['size'] = 'icon') {
+    let n = 1;
+    while (draft.widgets.some((w) => w.id === 'metric-' + n)) n++;
+    const id: MetricId = `metric-${n}`;
+    setDraft({
+      ...draft,
+      widgets: [...draft.widgets, { id, metric, size, visible: true }],
+    });
+    setCatalog(false);
+    select(id);
+  }
+  function update(changes: Partial<Widget<MetricId>>) {
+    setDraft({
+      ...draft,
+      widgets: draft.widgets.map((w) =>
+        w.id === selected ? { ...w, ...changes } : w,
+      ),
+    });
+  }
   function move(index: number, delta: number) {
     setDraft(moveWidget(draft, index, index + delta));
   }
   const close = () => {
     if (!saving) onClose();
   };
+  const detail = current?.metric;
+  const back = () => {
+    setCatalog(false);
+    select(undefined);
+  };
   return (
     <ScreenModal
       visible
       animationType="slide"
       presentationStyle="pageSheet"
-      onRequestClose={close}
+      onRequestClose={catalog || detail ? back : close}
     >
       <SafeAreaView edges={['left', 'right', 'bottom']} style={s.screen}>
-        <AppScrollView
-          scrollEnabled={!locked}
-          branded
-          contentContainerStyle={s.content}
-        >
-          <AppButton
-            title={t('home.cancel')}
-            swipeBack
-            secondary
-            disabled={saving}
-            onPress={close}
-          />
-          <Text accessibilityRole="header" style={s.title}>
-            {t(home ? 'home.customize' : 'home.customizeProgress')}
-          </Text>
-          {home ? <Text style={s.copy}>{t('home.editorIntro')}</Text> : null}
-          <WidgetPreview
-            layout={draft}
-            label={labelFor}
-            definitions={definitions}
-            disabled={saving}
-            change={setDraft}
-            lock={setLocked}
-          />
-          {draft.widgets.some((w) => !w.visible) ? (
-            <GlassCard style={s.card}>
-              <Text style={s.label}>{t('home.addWidgets')}</Text>
-              {draft.widgets.map((w) =>
-                w.visible ? null : (
-                  <AppButton
-                    key={w.id}
-                    disabled={saving}
-                    secondary
-                    title={labelFor(w.id)}
-                    icon="add-outline"
-                    onPress={() =>
-                      setDraft({
-                        ...draft,
-                        widgets: draft.widgets.map((x) =>
-                          x.id === w.id ? { ...x, visible: true } : x,
-                        ),
-                      })
-                    }
-                  />
-                ),
-              )}
-            </GlassCard>
-          ) : null}
-          <GlassCard style={s.card}>
-            <Text style={s.label}>{t('home.density')}</Text>
-            <SegmentedControl<HomeLayout['density']>
-              accessibilityLabel={t('home.density')}
-              options={[
-                { value: 'regular', label: t('home.densityRegular') },
-                { value: 'compact', label: t('home.densityCompact') },
-              ]}
-              value={draft.density}
-              disabled={saving}
-              onChange={(density) =>
-                setDraft((current) => ({ ...current, density }))
-              }
-            />
-          </GlassCard>
-          <View
-            style={{
-              gap: draft.density === 'compact' ? spacing.sm : spacing.md,
-            }}
+        {catalog ? (
+          <View style={[s.content, { flex: 1 }]}>
+            <MetricCatalog back={back} add={add} />
+          </View>
+        ) : (
+          <AppScrollView
+            key={selected ?? 'board'}
+            scrollEnabled={!locked}
+            branded
+            contentContainerStyle={s.content}
           >
-            {draft.widgets.map((widget, index) => {
-              const label = labelFor(widget.id);
-              const sizes = definitions.find(
-                (def) => def.id === widget.id,
-              )!.supportedSizes;
-              return (
-                <GlassCard key={widget.id} style={s.card}>
-                  <Text style={s.label}>{label}</Text>
-                  <View style={s.controls}>
-                    {([-1, 1] as const).map((delta) => {
-                      const disabled =
-                        saving ||
-                        index + delta < 0 ||
-                        index + delta >= draft.widgets.length;
-                      return (
-                        <Pressable
-                          key={delta}
-                          accessibilityRole="button"
-                          accessibilityLabel={t(
-                            delta === -1 ? 'home.moveUp' : 'home.moveDown',
-                            { label },
-                          )}
-                          accessibilityState={{ disabled }}
-                          disabled={disabled}
-                          onPress={() => move(index, delta)}
-                          style={({ pressed }) => [
-                            s.move,
-                            (disabled || pressed) && s.dim,
-                          ]}
-                        >
-                          <Ionicons
-                            name={delta === -1 ? 'arrow-up' : 'arrow-down'}
-                            size={22}
-                            color={colors.primary}
-                          />
-                        </Pressable>
-                      );
-                    })}
-                    {widget.id === 'primary' ? (
-                      <Text style={s.copy}>{t('home.always')}</Text>
-                    ) : (
-                      <>
-                        <Text style={s.copy}>
-                          {widget.visible ? t('home.shown') : t('home.hidden')}
-                        </Text>
-                        <Switch
-                          accessibilityLabel={t('home.show', { label })}
+            {detail && current ? (
+              <>
+                <AppButton
+                  title={t(home ? 'home.customize' : 'home.customizeProgress')}
+                  secondary
+                  swipeBack
+                  onPress={back}
+                />
+                <View
+                  style={{
+                    alignSelf: 'center',
+                    width:
+                      current.size === 'icon'
+                        ? '40%'
+                        : current.size === 'small'
+                          ? '50%'
+                          : '100%',
+                  }}
+                >
+                  <MetricWidget data={data} spec={detail} size={current.size} />
+                </View>
+                <MetricOptions
+                  disabled={saving}
+                  spec={detail}
+                  change={(metric) => update({ metric })}
+                />
+                <Text style={s.label}>{t('home.widgetSize')}</Text>
+                <SegmentedControl
+                  accessibilityLabel={t('home.widgetSize')}
+                  options={metricSizes.map((value) => ({
+                    value,
+                    label: dimensions[value],
+                  }))}
+                  value={current.size ?? 'medium'}
+                  disabled={saving}
+                  onChange={(size) => update({ size })}
+                />
+                <AppButton
+                  secondary
+                  disabled={saving}
+                  title={t('templates.duplicate')}
+                  onPress={() => add(detail, current.size ?? 'medium')}
+                />
+                <AppButton
+                  secondary
+                  disabled={saving}
+                  title={t('templates.delete')}
+                  onPress={() => {
+                    setDraft({
+                      ...draft,
+                      widgets: draft.widgets.filter((w) => w.id !== selected),
+                    });
+                    back();
+                  }}
+                />
+              </>
+            ) : (
+              <>
+                <AppButton
+                  title={t('home.cancel')}
+                  swipeBack
+                  secondary
+                  disabled={saving}
+                  onPress={close}
+                />
+                <Text accessibilityRole="header" style={s.title}>
+                  {t(home ? 'home.customize' : 'home.customizeProgress')}
+                </Text>
+                {home ? (
+                  <Text style={s.copy}>{t('home.editorIntro')}</Text>
+                ) : null}
+                <AppButton
+                  disabled={saving}
+                  title={t('home.addWidgets')}
+                  icon="add-outline"
+                  onPress={() => setCatalog(true)}
+                />
+                <WidgetPreview
+                  layout={draft}
+                  label={labelFor}
+                  definitions={definitions}
+                  disabled={saving}
+                  change={setDraft}
+                  lock={setLocked}
+                />
+                {draft.widgets.some((w) => !w.visible) ? (
+                  <GlassCard style={s.card}>
+                    <Text style={s.label}>{t('home.addWidgets')}</Text>
+                    {draft.widgets.map((w) =>
+                      w.visible ? null : (
+                        <AppButton
+                          key={w.id}
                           disabled={saving}
-                          value={widget.visible}
-                          onValueChange={(visible) =>
+                          secondary
+                          title={labelFor(w.id)}
+                          icon="add-outline"
+                          onPress={() =>
                             setDraft({
                               ...draft,
-                              widgets: draft.widgets.map((item) =>
-                                item.id === widget.id
-                                  ? { ...item, visible }
-                                  : item,
+                              widgets: draft.widgets.map((x) =>
+                                x.id === w.id ? { ...x, visible: true } : x,
                               ),
                             })
                           }
-                          trackColor={{ true: colors.primary }}
                         />
-                      </>
+                      ),
                     )}
-                  </View>
-                  {widget.visible ? (
-                    <>
-                      {sizes.length > 1 ? (
-                        <>
-                          <Text style={s.copy}>{t('home.widgetSize')}</Text>
-                          <SegmentedControl
-                            accessibilityLabel={
-                              t('home.widgetSize') + ' · ' + label
-                            }
-                            disabled={saving}
-                            value={widget.size ?? 'medium'}
-                            options={sizes.map((size) => ({
-                              value: size,
-                              label: dimensions[size],
-                              accessibilityLabel:
-                                label + ' · ' + dimensions[size],
-                            }))}
-                            onChange={(size) =>
-                              setDraft({
-                                ...draft,
-                                widgets: draft.widgets.map((x) =>
-                                  x.id === widget.id ? { ...x, size } : x,
-                                ),
-                              })
-                            }
-                          />
-                        </>
-                      ) : null}
-                      <Text style={s.copy}>{t('home.spaceBefore')}</Text>
-                      <SegmentedControl
-                        disabled={saving}
-                        accessibilityLabel={
-                          t('home.spaceBefore') + ' · ' + label
-                        }
-                        value={String(widget.spaceBefore ?? 0)}
-                        options={[0, 1, 2, 4].map((v) => ({
-                          label: v ? v + '×1' : '0',
-                          value: String(v),
-                          accessibilityLabel:
-                            label + ' · ' + t('home.spaceBefore') + ' ' + v,
-                        }))}
-                        onChange={(v) =>
-                          setDraft({
-                            ...draft,
-                            widgets: draft.widgets.map((x) =>
-                              x.id === widget.id
-                                ? {
-                                    ...x,
-                                    spaceBefore:
-                                      (Number(v) as 1 | 2 | 4) || undefined,
-                                  }
-                                : x,
-                            ),
-                          })
-                        }
-                      />
-                    </>
-                  ) : null}
+                  </GlassCard>
+                ) : null}
+                <GlassCard style={s.card}>
+                  <Text style={s.label}>{t('home.density')}</Text>
+                  <SegmentedControl<HomeLayout['density']>
+                    accessibilityLabel={t('home.density')}
+                    options={[
+                      { value: 'regular', label: t('home.densityRegular') },
+                      { value: 'compact', label: t('home.densityCompact') },
+                    ]}
+                    value={draft.density}
+                    disabled={saving}
+                    onChange={(density) =>
+                      setDraft((current) => ({ ...current, density }))
+                    }
+                  />
                 </GlassCard>
-              );
-            })}
+                <View
+                  style={{
+                    gap: draft.density === 'compact' ? spacing.sm : spacing.md,
+                  }}
+                >
+                  {draft.widgets.map((widget, index) => {
+                    const label = labelFor(widget.id);
+                    const sizes = widget.metric
+                      ? metricSizes
+                      : definitions.find((def) => def.id === widget.id)!
+                          .supportedSizes;
+                    return (
+                      <GlassCard key={widget.id} style={s.card}>
+                        <Text style={s.label}>{label}</Text>
+                        {widget.metric ? (
+                          <AppButton
+                            secondary
+                            disabled={saving}
+                            title={t('stats.metricGroup')}
+                            onPress={() => {
+                              if (isMetric(widget.id)) select(widget.id);
+                            }}
+                          />
+                        ) : null}
+                        <View style={s.controls}>
+                          {([-1, 1] as const).map((delta) => {
+                            const disabled =
+                              saving ||
+                              index + delta < 0 ||
+                              index + delta >= draft.widgets.length;
+                            return (
+                              <Pressable
+                                key={delta}
+                                accessibilityRole="button"
+                                accessibilityLabel={t(
+                                  delta === -1
+                                    ? 'home.moveUp'
+                                    : 'home.moveDown',
+                                  { label },
+                                )}
+                                accessibilityState={{ disabled }}
+                                disabled={disabled}
+                                onPress={() => move(index, delta)}
+                                style={({ pressed }) => [
+                                  s.move,
+                                  (disabled || pressed) && s.dim,
+                                ]}
+                              >
+                                <Ionicons
+                                  name={
+                                    delta === -1 ? 'arrow-up' : 'arrow-down'
+                                  }
+                                  size={22}
+                                  color={colors.primary}
+                                />
+                              </Pressable>
+                            );
+                          })}
+                          {widget.id === 'primary' ? (
+                            <Text style={s.copy}>{t('home.always')}</Text>
+                          ) : (
+                            <>
+                              <Text style={s.copy}>
+                                {widget.visible
+                                  ? t('home.shown')
+                                  : t('home.hidden')}
+                              </Text>
+                              <Switch
+                                accessibilityLabel={t('home.show', { label })}
+                                disabled={saving}
+                                value={widget.visible}
+                                onValueChange={(visible) =>
+                                  setDraft({
+                                    ...draft,
+                                    widgets: draft.widgets.map((item) =>
+                                      item.id === widget.id
+                                        ? { ...item, visible }
+                                        : item,
+                                    ),
+                                  })
+                                }
+                                trackColor={{ true: colors.primary }}
+                              />
+                            </>
+                          )}
+                        </View>
+                        {widget.visible ? (
+                          <>
+                            {sizes.length > 1 ? (
+                              <>
+                                <Text style={s.copy}>
+                                  {t('home.widgetSize')}
+                                </Text>
+                                <SegmentedControl
+                                  accessibilityLabel={
+                                    t('home.widgetSize') + ' · ' + label
+                                  }
+                                  disabled={saving}
+                                  value={widget.size ?? 'medium'}
+                                  options={sizes.map((size) => ({
+                                    value: size,
+                                    label: dimensions[size],
+                                    accessibilityLabel:
+                                      label + ' · ' + dimensions[size],
+                                  }))}
+                                  onChange={(size) =>
+                                    setDraft({
+                                      ...draft,
+                                      widgets: draft.widgets.map((x) =>
+                                        x.id === widget.id ? { ...x, size } : x,
+                                      ),
+                                    })
+                                  }
+                                />
+                              </>
+                            ) : null}
+                            <Text style={s.copy}>{t('home.spaceBefore')}</Text>
+                            <SegmentedControl
+                              disabled={saving}
+                              accessibilityLabel={
+                                t('home.spaceBefore') + ' · ' + label
+                              }
+                              value={String(widget.spaceBefore ?? 0)}
+                              options={[0, 1, 2, 4].map((v) => ({
+                                label: v ? v + '×1' : '0',
+                                value: String(v),
+                                accessibilityLabel:
+                                  label +
+                                  ' · ' +
+                                  t('home.spaceBefore') +
+                                  ' ' +
+                                  v,
+                              }))}
+                              onChange={(v) =>
+                                setDraft({
+                                  ...draft,
+                                  widgets: draft.widgets.map((x) =>
+                                    x.id === widget.id
+                                      ? {
+                                          ...x,
+                                          spaceBefore:
+                                            (Number(v) as 1 | 2 | 4) ||
+                                            undefined,
+                                        }
+                                      : x,
+                                  ),
+                                })
+                              }
+                            />
+                          </>
+                        ) : null}
+                      </GlassCard>
+                    );
+                  })}
+                </View>
+                {home ? <Text style={s.copy}>{t('home.storage')}</Text> : null}
+                <AppButton
+                  title={t('home.restoreOrder')}
+                  secondary
+                  disabled={saving}
+                  onPress={() => setDraft(reset())}
+                />
+              </>
+            )}
+          </AppScrollView>
+        )}
+        {!catalog ? (
+          <View style={s.content}>
+            {error ? (
+              <Text accessibilityRole="alert" style={s.error}>
+                {t(home ? 'home.editorError' : 'home.layoutWriteError')}
+              </Text>
+            ) : null}
+            <AppButton
+              title={saving ? t('home.saving') : t('home.saveLayout')}
+              disabled={saving}
+              onPress={() => onSave(draft)}
+            />
           </View>
-          {home ? <Text style={s.copy}>{t('home.storage')}</Text> : null}
-          <AppButton
-            title={t('home.restoreOrder')}
-            secondary
-            disabled={saving}
-            onPress={() => setDraft(reset())}
-          />
-        </AppScrollView>
-        <View style={s.content}>
-          {error ? (
-            <Text accessibilityRole="alert" style={s.error}>
-              {t(home ? 'home.editorError' : 'home.layoutWriteError')}
-            </Text>
-          ) : null}
-          <AppButton
-            title={saving ? t('home.saving') : t('home.saveLayout')}
-            disabled={saving}
-            onPress={() => onSave(draft)}
-          />
-        </View>
+        ) : null}
       </SafeAreaView>
     </ScreenModal>
   );

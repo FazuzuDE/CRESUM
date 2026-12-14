@@ -1,5 +1,9 @@
 # CRESUM Decision Log
 
+## 2026-12-14 — V4 metric widgets
+
+Keep each custom metric as a separate instance alongside the built-in widgets in v2. Save its type, optional exercise ID and comparison period locally. Recompute from completed history in the selected units. Skip unavailable custom metrics on read and preserve valid rows. Removing a card has no effect on workout records.
+
 ## 2026-12-14 — Modular Home and Progress widgets
 
 The approved modular design supersedes the initial fixed-size Home restriction. Keep the existing Home storage key and read legacy order, density and visibility without writing on load. Store version 2 only on explicit save. Progress uses a separate key. Cancel discards drafts and failed writes retain them for retry. Hiding a widget never deletes training data.

@@ -268,6 +268,7 @@ function Stats({
     <View style={s.progressPane}>
       <RetainedProgressPane active={section === 'overview'} behind>
         <ProgressScrollView
+          data={{ history, now }}
           editable
           key={overviewKey}
           contentContainerStyle={[s.content, s.progressContent]}

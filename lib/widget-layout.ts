@@ -1,3 +1,10 @@
+import {
+  isMetric,
+  readMetric,
+  type Metric,
+  type MetricId,
+} from './widget-metrics';
+export const metricSizes = ['icon', 'small', 'medium', 'large'] as const;
 export type WidgetSize = 'icon' | 'small' | 'medium' | 'large';
 export const dimensions = {
   icon: '1×1',
@@ -8,13 +15,14 @@ export const dimensions = {
 export type Widget<Id extends string> = {
   id: Id;
   visible: boolean;
+  metric?: Metric;
   size?: WidgetSize;
   spaceBefore?: 1 | 2 | 4;
 };
 export type WidgetLayout<Id extends string> = {
   version: 2;
   density: 'regular' | 'compact';
-  widgets: Widget<Id>[];
+  widgets: Widget<Id | MetricId>[];
 };
 export type Definition<Id extends string> = {
   id: Id;
@@ -61,7 +69,7 @@ export function parseLayout<Id extends string>(
     throw invalid();
   const result = createLayout(definitions);
   if ('density' in raw && raw.density === 'compact') result.density = 'compact';
-  const saved: Widget<Id>[] = [];
+  const saved: Widget<Id | MetricId>[] = [];
   for (const row of raw.widgets) {
     if (
       !row ||
@@ -70,8 +78,25 @@ export function parseLayout<Id extends string>(
       typeof row.visible !== 'boolean'
     )
       throw invalid();
+    if (saved.some((w) => w.id === row.id)) continue;
+    if (raw.version === 2 && isMetric(row.id)) {
+      const metric = readMetric(row.metric);
+      if (metric)
+        saved.push({
+          id: row.id,
+          metric,
+          visible: row.visible,
+          ...(metricSizes.includes(row.size) && row.size !== 'medium'
+            ? { size: row.size }
+            : {}),
+          ...([1, 2, 4].includes(row.spaceBefore)
+            ? { spaceBefore: row.spaceBefore }
+            : {}),
+        });
+      continue;
+    }
     const def = definitions.find((d) => d.id === row.id);
-    if (!def || saved.some((w) => w.id === row.id)) continue;
+    if (!def) continue;
     const item: Widget<Id> = {
       id: def.id,
       visible: def.id === required || row.visible,

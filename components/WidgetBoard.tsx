@@ -19,6 +19,8 @@ import { createThemedStyles, useAppColors } from './AppThemeProvider';
 import { radius, spacing, typography } from '@/lib/theme';
 import type { Widget, WidgetLayout } from '@/lib/widget-layout';
 import { useLocalization } from './LocalizationProvider';
+import { MetricWidget, type MetricData } from './MetricWidget';
+import { isMetric, type MetricId } from '@/lib/widget-metrics';
 const largeChart = createContext(false);
 export const useLargeChart = () => useContext(largeChart);
 
@@ -36,6 +38,17 @@ export function cellWidth(size: Widget<string>['size'], single: boolean) {
       : size === 'small'
         ? '50%'
         : '100%';
+}
+export function widgetWidth(
+  size: Widget<string>['size'],
+  metric: boolean,
+  width: number,
+  fontScale: number,
+) {
+  const single = fontScale > 1.3 || width < 320;
+  if (metric && size === 'icon' && !single)
+    return width < 365 || fontScale > 1.1 ? '50%' : '33.333%';
+  return cellWidth(size, single);
 }
 export const symbols = {
   week: 'calendar-outline',
@@ -77,6 +90,7 @@ function MiniTrend({ values }: { values: readonly number[] }) {
 export function WidgetBoard<Id extends string>({
   layout,
   tiles,
+  data,
   onEdit,
   disabled,
   onLayout,
@@ -84,7 +98,8 @@ export function WidgetBoard<Id extends string>({
 }: {
   layout: WidgetLayout<Id>;
   tiles: Record<Id, Tile>;
-  onEdit: () => void;
+  data: MetricData;
+  onEdit: (id?: MetricId) => void;
   disabled: boolean;
   onLayout?: ViewProps['onLayout'];
   onRowLayout?: (id: string, y: number) => void;
@@ -93,7 +108,7 @@ export function WidgetBoard<Id extends string>({
     colors = useAppColors(),
     { t } = useLocalization();
   const { fontScale, width } = useWindowDimensions();
-  const [expanded, setExpanded] = useState<Id>();
+  const [expanded, setExpanded] = useState<Id | MetricId>();
   const gap = layout.density === 'compact' ? spacing.sm : spacing.md;
   const single = fontScale > 1.3 || width < 320;
   return (
@@ -101,11 +116,11 @@ export function WidgetBoard<Id extends string>({
       style={{ flexDirection: 'row', flexWrap: 'wrap', margin: -gap / 2 }}
       onLayout={onLayout}
     >
-      {layout.widgets.map(({ id, visible, size, spaceBefore }) => {
-        const tile = tiles[id];
-        if (!visible || !tile?.content) return null;
+      {layout.widgets.map(({ id, visible, size, spaceBefore, metric }) => {
+        const tile = isMetric(id) ? undefined : tiles[id];
+        if (!visible || (!tile?.content && !metric)) return null;
         const mini = size === 'icon' || size === 'small',
-          open = mini && expanded === id;
+          open = (mini || !!metric) && expanded === id;
         const icon = size === 'icon' && !single;
         return (
           <Fragment key={id}>
@@ -127,11 +142,25 @@ export function WidgetBoard<Id extends string>({
               testID={'widget-' + id}
               onLayout={(e) => onRowLayout?.(id, e.nativeEvent.layout.y)}
               style={{
-                width: cellWidth(open ? 'medium' : size, single),
-                padding: gap / 2,
+                width: widgetWidth(
+                  open ? 'medium' : size,
+                  !!metric,
+                  width,
+                  fontScale,
+                ),
+                padding: metric && icon && !open ? spacing.xxs : gap / 2,
               }}
             >
-              {mini && !open ? (
+              {metric && isMetric(id) ? (
+                <MetricWidget
+                  spec={metric}
+                  expanded={open}
+                  onToggle={() => setExpanded(open ? undefined : id)}
+                  data={data}
+                  size={size}
+                  edit={disabled ? undefined : () => onEdit(id)}
+                />
+              ) : !tile ? null : mini && !open ? (
                 <Pressable
                   accessibilityRole="button"
                   accessibilityLabel={[tile.label, tile.value]
@@ -139,7 +168,7 @@ export function WidgetBoard<Id extends string>({
                     .join(', ')}
                   accessibilityState={{ expanded: false }}
                   onPress={() => setExpanded(id)}
-                  onLongPress={disabled ? undefined : onEdit}
+                  onLongPress={disabled ? undefined : () => onEdit()}
                   style={({ pressed }) => [
                     s.mini,
                     icon && s.icon,
@@ -181,7 +210,7 @@ export function WidgetBoard<Id extends string>({
                   ) : null}
                   <Pressable
                     accessible={false}
-                    onLongPress={disabled ? undefined : onEdit}
+                    onLongPress={disabled ? undefined : () => onEdit()}
                     delayLongPress={500}
                   >
                     <largeChart.Provider value={size === 'large'}>

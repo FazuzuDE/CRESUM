@@ -20,6 +20,16 @@ import {
   routeWeekCounts,
 } from '@/lib/home-route';
 import { HomeCalendar } from './HomeCalendar';
+import { isMetric, type MetricId } from '@/lib/widget-metrics';
+import {
+  Image,
+  AppState,
+  BackHandler,
+  Pressable,
+  useWindowDimensions,
+  View,
+} from 'react-native';
+import { metricTitle, equipmentSource } from './MetricWidget';
 import { HomeLayoutEditor } from './HomeLayoutEditor';
 import { useHomeLayout } from './useHomeLayout';
 import {
@@ -50,13 +60,6 @@ import type { ProjectedProgramSlot } from '@/lib/training-programs/schedule';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { AppScrollView } from './AppScrollView';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import {
-  AppState,
-  BackHandler,
-  Pressable,
-  useWindowDimensions,
-  View,
-} from 'react-native';
 
 import { AppButton } from './AppButton';
 import { WidgetBoard, type Tile } from './WidgetBoard';
@@ -178,6 +181,10 @@ function PrimaryWorkoutWidget({
   const { t } = useLocalization();
   const { width, fontScale } = useWindowDimensions();
   const { model } = useExerciseCharacter();
+  const machine =
+    state.equipmentId && width >= 350 && fontScale < 1.3
+      ? equipmentSource(state.equipmentId)
+      : undefined;
   const showArt =
     state.imageKey &&
     width >= 350 &&
@@ -200,7 +207,14 @@ function PrimaryWorkoutWidget({
           {state.meta ? <Text style={s.meta}>{state.meta}</Text> : null}
           {state.preview ? <Text style={s.sub}>{state.preview}</Text> : null}
         </View>
-        {showArt && state.imageKey ? (
+        {machine ? (
+          <Image
+            accessible={false}
+            resizeMode="contain"
+            source={machine}
+            style={{ width: 112, height: 112 }}
+          />
+        ) : showArt && state.imageKey ? (
           <ExerciseArtwork imageKey={state.imageKey} size={112} />
         ) : null}
       </View>
@@ -572,6 +586,7 @@ export function HomeDashboard({
     exerciseId: string;
     name: string;
   }>();
+  const [focusMetric, setFocusMetric] = useState<MetricId>();
   const [editingLayout, setEditingLayout] = useState(false);
   const [draft, setDraft] = useState<HomeLayout | null>(null);
   const draftRef = useRef<HomeLayout | null>(null);
@@ -722,6 +737,9 @@ export function HomeDashboard({
   const featured = program ? program.details : data.primaryTemplate;
   const template = featured?.template;
   const exercise = activeWorkout?.exercises[activeWorkout.currentExerciseIndex];
+  const equipmentId = activeWorkout
+    ? exercise?.libraryId
+    : template?.exerciseIds.map(findExercise).find(Boolean)?.id;
   const imageKey = activeWorkout
     ? findExercise(exercise?.libraryId ?? '')?.imageKey
     : template?.exerciseIds.map(findExercise).find(Boolean)?.imageKey;
@@ -777,6 +795,7 @@ export function HomeDashboard({
       ].join(' · '),
       progress: setCount ? Math.min(1, recorded / setCount) : undefined,
       imageKey,
+      equipmentId,
       action: t('home.resume', { name: activeWorkout.name }),
     };
     action = guardedResume;
@@ -821,6 +840,7 @@ export function HomeDashboard({
       ].join(' · '),
       preview: program ? undefined : presentation.preview,
       imageKey,
+      equipmentId,
       action:
         program && !program.isToday
           ? t('plan.title')
@@ -954,7 +974,7 @@ export function HomeDashboard({
     isRoute && !homeLayout.customized ? routeDefault() : homeLayout.layout;
   const layout = draft ?? savedLayout;
   const mixed = layout.widgets.some(
-    (w) => w.visible && (w.spaceBefore || w.size),
+    (w) => w.visible && (w.spaceBefore || w.size || w.metric),
   );
   const values: Partial<Record<HomeWidgetId, string>> = {
     week: routeSummary,
@@ -979,6 +999,7 @@ export function HomeDashboard({
 
   const compact = layout.density === 'compact';
   const items: DashboardGridItem[] = layout.widgets.flatMap((layout) => {
+    if (isMetric(layout.id)) return [];
     const definition = HOME_WIDGET_LAYOUT.find(({ id }) => id === layout.id)!;
     const widget = layout.visible ? content[layout.id] : null;
     return widget
@@ -997,9 +1018,20 @@ export function HomeDashboard({
         onLayout={onHomeScrollLayout}
         onContentSizeChange={onContentSizeChange}
         contentContainerStyle={[s.content, s.homeContent]}
-        sectionPositions={Object.entries(rowOffsets)
-          .filter(([id]) => items.some((item) => item.id === id))
-          .map(([id, y]) => ({ id, label: id, y: gridTop + y }))}
+        sectionPositions={Object.entries(rowOffsets).flatMap(([id, y]) => {
+          const metric = layout.widgets.find(
+            (w) => w.visible && w.id === id,
+          )?.metric;
+          return metric || items.some((item) => item.id === id)
+            ? [
+                {
+                  id,
+                  label: metric ? metricTitle(t, locale, metric) : id,
+                  y: gridTop + y,
+                },
+              ]
+            : [];
+        })}
       >
         <View style={[s.header, compact && s.compactHeader]}>
           <View style={s.greetingRow}>
@@ -1049,6 +1081,7 @@ export function HomeDashboard({
           }
           onPress={() => {
             homeLayout.clearSaveError();
+            setFocusMetric(undefined);
             setEditingLayout(true);
           }}
         />
@@ -1082,6 +1115,7 @@ export function HomeDashboard({
         ) : null}
         {mixed ? (
           <WidgetBoard
+            data={{ history, now }}
             layout={layout}
             tiles={tiles}
             disabled={
@@ -1090,7 +1124,8 @@ export function HomeDashboard({
               homeLayout.loadError ||
               editingLayout
             }
-            onEdit={() => {
+            onEdit={(id) => {
+              setFocusMetric(id);
               homeLayout.clearSaveError();
               setEditingLayout(true);
             }}
@@ -1396,11 +1431,16 @@ export function HomeDashboard({
         ) : null}
         {editingLayout ? (
           <HomeLayoutEditor
+            data={{ history, now }}
+            focusMetric={focusMetric}
             initial={layout}
             reset={isRoute ? routeDefault : defaultHomeLayout}
             saving={homeLayout.saving}
             error={homeLayout.saveError}
-            onClose={() => setEditingLayout(false)}
+            onClose={() => {
+              setEditingLayout(false);
+              setFocusMetric(undefined);
+            }}
             onSave={saveEditing}
           />
         ) : null}

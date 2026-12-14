@@ -9658,5 +9658,285 @@
     "context": "StringLiteral/LiteralType/UnionType/TypeAliasDeclaration",
     "kind": "internal",
     "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+  },
+  {
+    "file": "components/HomeLayoutEditor.tsx",
+    "line": 98,
+    "text": "`metric-${n}`",
+    "context": "TemplateExpression/VariableDeclaration/VariableDeclarationList/FirstStatement/Block",
+    "kind": "internal",
+    "reason": "Internal React navigation key or persisted widget instance ID."
+  },
+  {
+    "file": "components/HomeLayoutEditor.tsx",
+    "line": 147,
+    "text": "home.customize",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:title",
+    "kind": "internal",
+    "reason": "Translation key selected for Home or Progress in the shared widget editor."
+  },
+  {
+    "file": "components/HomeLayoutEditor.tsx",
+    "line": 147,
+    "text": "home.customizeProgress",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:title",
+    "kind": "internal",
+    "reason": "Translation key selected for Home or Progress in the shared widget editor."
+  },
+  {
+    "file": "components/MetricWidget.tsx",
+    "line": 74,
+    "text": "ankle-strap",
+    "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment catalog ID used to exclude opaque artwork."
+  },
+  {
+    "file": "components/MetricWidget.tsx",
+    "line": 75,
+    "text": "barbell",
+    "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment catalog ID used to exclude opaque artwork."
+  },
+  {
+    "file": "components/MetricWidget.tsx",
+    "line": 76,
+    "text": "bench",
+    "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment catalog ID used to exclude opaque artwork."
+  },
+  {
+    "file": "components/MetricWidget.tsx",
+    "line": 77,
+    "text": "dumbbell",
+    "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment catalog ID used to exclude opaque artwork."
+  },
+  {
+    "file": "components/MetricWidget.tsx",
+    "line": 78,
+    "text": "ez-bar",
+    "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment catalog ID used to exclude opaque artwork."
+  },
+  {
+    "file": "components/MetricWidget.tsx",
+    "line": 79,
+    "text": "glute-ham-developer",
+    "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment catalog ID used to exclude opaque artwork."
+  },
+  {
+    "file": "components/MetricWidget.tsx",
+    "line": 80,
+    "text": "resistance-band",
+    "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment catalog ID used to exclude opaque artwork."
+  },
+  {
+    "file": "components/MetricWidget.tsx",
+    "line": 81,
+    "text": "short-straight-bar",
+    "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment catalog ID used to exclude opaque artwork."
+  },
+  {
+    "file": "components/MetricWidget.tsx",
+    "line": 82,
+    "text": "single-handle",
+    "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment catalog ID used to exclude opaque artwork."
+  },
+  {
+    "file": "components/MetricWidget.tsx",
+    "line": 83,
+    "text": "standing-leg-curl-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment catalog ID used to exclude opaque artwork."
+  },
+  {
+    "file": "components/MetricWidget.tsx",
+    "line": 84,
+    "text": "step-platform",
+    "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment catalog ID used to exclude opaque artwork."
+  },
+  {
+    "file": "components/MetricWidget.tsx",
+    "line": 85,
+    "text": "rope",
+    "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment catalog ID used to exclude opaque artwork."
+  },
+  {
+    "file": "components/MetricWidget.tsx",
+    "line": 86,
+    "text": "vertical-leg-press-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/NewExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment catalog ID used to exclude opaque artwork."
+  },
+  {
+    "file": "components/MetricWidget.tsx",
+    "line": 112,
+    "text": "time-outline",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Ionicons identifier for the widget preview handle."
+  },
+  {
+    "file": "components/MetricWidget.tsx",
+    "line": 114,
+    "text": "calendar-outline",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/JsxExpression/JsxAttribute:name",
+    "kind": "internal",
+    "reason": "Ionicons identifier for the widget preview handle."
+  },
+  {
+    "file": "components/MetricWidget.tsx",
+    "line": 115,
+    "text": "barbell-outline",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/JsxExpression/JsxAttribute:name",
+    "kind": "internal",
+    "reason": "Ionicons identifier for the widget preview handle."
+  },
+  {
+    "file": "lib/widget-layout.ts",
+    "line": 7,
+    "text": "icon",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Internal widget size or density discriminator. Controls use dimensions and localized labels."
+  },
+  {
+    "file": "lib/widget-layout.ts",
+    "line": 7,
+    "text": "small",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Internal widget size or density discriminator. Controls use dimensions and localized labels."
+  },
+  {
+    "file": "lib/widget-layout.ts",
+    "line": 7,
+    "text": "medium",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Internal widget size or density discriminator. Controls use dimensions and localized labels."
+  },
+  {
+    "file": "lib/widget-layout.ts",
+    "line": 7,
+    "text": "large",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Internal widget size or density discriminator. Controls use dimensions and localized labels."
+  },
+  {
+    "file": "lib/widget-metrics.ts",
+    "line": 7,
+    "text": "1W",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Stored metric or time window identifier with a localized display label."
+  },
+  {
+    "file": "lib/widget-metrics.ts",
+    "line": 7,
+    "text": "4W",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Stored metric or time window identifier with a localized display label."
+  },
+  {
+    "file": "lib/widget-metrics.ts",
+    "line": 7,
+    "text": "3M",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Stored metric or time window identifier with a localized display label."
+  },
+  {
+    "file": "lib/widget-metrics.ts",
+    "line": 7,
+    "text": "1Y",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Stored metric or time window identifier with a localized display label."
+  },
+  {
+    "file": "lib/widget-metrics.ts",
+    "line": 9,
+    "text": "volume",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Stored metric or time window identifier with a localized display label."
+  },
+  {
+    "file": "lib/widget-metrics.ts",
+    "line": 9,
+    "text": "workouts",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Stored metric or time window identifier with a localized display label."
+  },
+  {
+    "file": "lib/widget-metrics.ts",
+    "line": 9,
+    "text": "duration",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Stored metric or time window identifier with a localized display label."
+  },
+  {
+    "file": "lib/widget-metrics.ts",
+    "line": 9,
+    "text": "sets",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Stored metric or time window identifier with a localized display label."
+  },
+  {
+    "file": "lib/widget-metrics.ts",
+    "line": 23,
+    "text": "cardio",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/ReturnStatement/Block",
+    "kind": "internal",
+    "reason": "Stored metric or time window identifier with a localized display label."
+  },
+  {
+    "file": "lib/widget-metrics.ts",
+    "line": 24,
+    "text": "weight",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/ReturnStatement/Block",
+    "kind": "internal",
+    "reason": "Stored metric or time window identifier with a localized display label."
+  },
+  {
+    "file": "lib/widget-metrics.ts",
+    "line": 24,
+    "text": "reps",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/ReturnStatement/Block",
+    "kind": "internal",
+    "reason": "Stored metric or time window identifier with a localized display label."
+  },
+  {
+    "file": "lib/widget-metrics.ts",
+    "line": 24,
+    "text": "estimate",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/ReturnStatement/Block",
+    "kind": "internal",
+    "reason": "Stored metric or time window identifier with a localized display label."
   }
 ]
