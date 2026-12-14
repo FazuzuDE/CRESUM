@@ -1,0 +1,312 @@
+export default {
+  'wrapped.asOf': 'Seisuga {{date}}',
+  'wrapped.export': 'Ekspordi kaart',
+  'activity.title': 'Treeninguliikide kaupa',
+  'activity.strength': 'Jõutreening',
+  'activity.cardio': 'Vastupidavustreening',
+  'activity.duration': 'Salvestatud aeg {{time}}',
+  'activity.unknown': 'Liigitamata seeriaid {{count, number}}',
+  'catalog.muscle.pectoralis-major-clavicular': 'Suure rinnalihase rangluuosa',
+  'catalog.muscle.pectoralis-major-sternocostal':
+    'Suure rinnalihase rinnaku-roideosa',
+  'catalog.muscle.gluteus-maximus': 'Suur tuharalihas',
+  'catalog.muscle.external-obliques': 'Kõhu välimised põikilihased',
+  'catalog.muscle.rhomboids': 'Romblihased',
+  'catalog.muscle.trapezius-middle': 'Trapetslihase keskosa',
+  'catalog.muscle.infraspinatus': 'Harjaalune lihas',
+  'muscle.action.rhomboids': 'Tõmbavad abaluud lülisamba poole.',
+  'muscle.action.trapezius-middle': 'Aitab abaluud kokku tõmmata.',
+  'muscle.action.infraspinatus': 'Pöörab õlavart väljapoole.',
+  'catalog.muscle.gluteus-medius': 'Keskmine tuharalihas',
+  'catalog.muscle.gluteus-minimus': 'Väike tuharalihas',
+  'catalog.muscle.tensor-fasciae-latae': 'Lailestapingutaja',
+  'catalog.muscle.gluteus-maximus-upper': 'Suure tuharalihase ülemised kiud',
+  'muscle.action.gluteus-medius':
+    'Viib reie puusast küljele ja aitab vaagnat stabiliseerida.',
+  'muscle.action.gluteus-minimus':
+    'Aitab viia reie küljele ja stabiliseerida puusa. Asub keskmise tuharalihase all.',
+  'muscle.action.tensor-fasciae-latae':
+    'Aitab viia reie küljele. Kaardil on näha selle pindmine ala reie ülaosa eesmisel välisküljel.',
+  'muscle.action.gluteus-maximus-upper':
+    'Võivad aidata reit küljele viia. Pindmine mudel näitab kogu lihast ega erista neid kiude eraldi piirdega.',
+  'muscle.guideExample': 'Ühe lõpetatud seeria näide',
+  'muscle.guideNoSets': 'Hall tähendab, et seeriaid pole salvestatud',
+  'muscle.guideCount':
+    'Üks seeria võib arvesse minna mitme lihase puhul. Iga lihast arvestatakse selle rolli järgi harjutuses.',
+  'muscle.function': 'Ülesanne',
+  'muscle.periodHistory': 'Sellel perioodil',
+  'muscle.action.chest': 'Toob surumisel õlavarred rinna poole kokku.',
+  'muscle.action.upper-back':
+    'Abaluude vahelised lihased aitavad tõmmetel abaluud kokku tuua ja paigal hoida.',
+  'muscle.action.lats': 'Tõmbab õlavarred tõmmetel alla ja taha.',
+  'muscle.action.traps':
+    'Trapetslihase osad tõstavad, liigutavad ja stabiliseerivad abaluusid.',
+  'muscle.action.front-delts': 'Tõstab kätt ette ja aitab pea kohale suruda.',
+  'muscle.action.side-delts': 'Tõstab kätt küljele.',
+  'muscle.action.rear-delts': 'Viib õlavarre tõmmetel taha ja küljele.',
+  'muscle.action.biceps':
+    'Painutab küünarliigest ja aitab pöörata peopesa üles.',
+  'muscle.action.triceps':
+    'Sirutab küünarliigest surumisel ja sirutusharjutustes.',
+  'muscle.action.forearms':
+    'Aitavad käepidemest kinni hoida ja rannet stabiliseerida.',
+  'muscle.action.abs': 'Painutavad keret ja aitavad seda stabiliseerida.',
+  'muscle.action.lower-back':
+    'Aitab keret sirutada ja koormuse all stabiliseerida.',
+  'muscle.action.glutes':
+    'Sirutavad puusaliigest ja aitavad vaagnat stabiliseerida.',
+  'muscle.action.quadriceps': 'Sirutab põlveliigest kükkides ja jalasirutusel.',
+  'muscle.action.hamstrings':
+    'Painutavad põlveliigest ja aitavad puusaliigest sirutada.',
+  'muscle.action.calves': 'Tõstavad kanda, suunates jalalaba alla.',
+  'muscle.action.adductors':
+    'Toovad reie keha keskjoone poole ja aitavad puusi stabiliseerida.',
+  'muscle.discover': 'Leia harjutusi',
+  'muscle.choose': 'Vali lihased',
+  'muscle.chooseHint': 'Vali lihased kaardilt või loendist.',
+  'muscle.showExercises': 'Kuva harjutused',
+  'muscle.results': 'Harjutused',
+  'muscle.matchAll': 'Kõik valitud',
+  'muscle.matchAny': 'Vähemalt üks valitud',
+  'muscle.readMap': 'Kuidas kaarti lugeda',
+  'muscle.setsByMuscle': 'Seeriad lihaste kaupa',
+  'muscle.clearSelection': 'Tühjenda valik',
+  'muscle.shortMeaning':
+    'Värv näitab lihase rolli salvestatud harjutustes. Kui lihasel oli mõlemat tüüpi roll, näitab kaart põhirolli.',
+  'muscle.catalogBasis':
+    'Vasted põhinevad lihaste rollidel CRESUMi harjutuste kogus.',
+  'muscle.area.upper': 'Ülakeha',
+  'muscle.area.core': 'Kere',
+  'muscle.area.lower': 'Alakeha',
+  'muscle.group.chest': 'Rind',
+  'muscle.group.arms': 'Käed',
+  'muscle.group.back': 'Selg',
+  'muscle.group.shoulders': 'Õlad',
+  'muscle.group.core': 'Kere',
+  'muscle.group.hips': 'Puusad',
+  'muscle.group.legs': 'Jalad',
+  'muscle.adductorRegion':
+    'Esiletõst näitab ainult reie sisekülje valitud pindmisi alasid. Piirid on ligikaudsed ja sügavamaid osi ei kuvata.',
+  'muscle.rearDeltRegion':
+    'Esiletõst näitab õla tagaosa skemaatiliselt. Taga- ja küljeosa piir on ligikaudne.',
+  'muscle.upperBackProjection':
+    'Ülaselja esiletõst on trapetslihase alla jäävate alade skemaatiline kujutis, mitte romblihaste täpne nähtav piir.',
+  'volume.recentSummary':
+    'Hiljutiste treeningute mahud kilogrammides: {{points}}',
+  'progress.title': 'Edusammud',
+  'progress.overview': 'Ülevaade',
+  'progress.muscles': 'Lihased',
+  'progress.subtitle': 'Treeningumaht ja hinnangulised jõurekordid',
+  'progress.periodGroup': 'Edusammude periood',
+  'progress.periodAction': 'Edusammude periood: {{period}}',
+  'progress.periodHint': 'Kuva edusammud · {{period}}',
+  'progress.period.1W': '1 N',
+  'progress.period.1M': '1 K',
+  'progress.period.3M': '3 K',
+  'progress.period.6M': '6 K',
+  'progress.period.1Y': '1 A',
+  'progress.period.ALL': 'KÕIK',
+  'progress.long.1W': '1 nädal',
+  'progress.long.1M': 'Viimased 30 päeva',
+  'progress.long.3M': '3 kuud',
+  'progress.long.6M': '6 kuud',
+  'progress.long.1Y': '1 aasta',
+  'progress.long.ALL': 'Kogu aeg',
+  'progress.trainingVolume': 'Treeningumaht',
+  'progress.estimated': 'Hinnanguline 1RM',
+  'progress.estimateContext': 'Epley valem · lõpetatud seeriate põhjal',
+  'progress.excluded': 'Mõnda salvestatud seeriat ei saanud arvesse võtta.',
+  'progress.noRecords': 'Sel perioodil pole hinnangulisi rekordeid.',
+  'progress.topPR': 'PARIM TULEMUS',
+  'progress.kg': 'kg',
+  'progress.close': 'Sulge',
+  'progress.saving': 'Salvestamine…',
+  'progress.vsPrevious': 'võrreldes eelmise perioodiga',
+  'progress.valueKg': '{{value}} {{weightUnit}}',
+  'progress.point': '{{name}}, {{date}}, {{value}} {{weightUnit}}',
+  'progress.bilateral': '{{reps}} V / {{other}} P',
+  'progress.loggedSet': '{{weight}} {{weightUnit}} × {{reps}}',
+  'progress.loggedBilateral':
+    '{{weight}} {{weightUnit}} × {{reps}} V / {{other}} P',
+  'muscle.map': 'Lihaskaart',
+  'muscle.workout': 'Treening',
+  'muscle.seven': '7 päeva',
+  'muscle.four': '4 nädalat',
+  'muscle.current': 'Praegune treening',
+  'muscle.latest': 'Viimane lõpetatud treening',
+  'muscle.lastSeven': 'Viimased 7 päeva',
+  'muscle.lastFour': 'Viimased 4 nädalat',
+  'muscle.primary': 'Peamine',
+  'muscle.secondary': 'Teisene',
+  'muscle.neutral': 'Esile tõstmata',
+  'muscle.meaning':
+    'Kaart kujutab anatoomilisi piirkondi skemaatiliselt ega mõõda lihaste aktiivsust ega taastumist. Värv näitab rolli, mitte koormuse tugevust. Kui lihasel on mõlemad rollid, kuvatakse peamine.',
+  'muscle.coverage':
+    'Esile tõstmata alale ei pruugi vastata ühtegi kaardipiirkonda. Järgmised rühmad pole kaardil veel kuvatud: {{groups}}. Nende seeriate arv on allpool endiselt nähtav. Alaselja esiletõst näitab sidekirme all olevaid alasid skemaatiliselt.',
+  'muscle.empty':
+    'Sel perioodil ei ole lõpetatud seeriaid. Lihaste osaluse nägemiseks salvesta seeria.',
+  'muscle.basis':
+    'Kaart põhineb harjutuste kataloogis määratud seostel. Ühes seerias võib töötada mitu lihast. Peamise ja teisese rolli seeriaid loendatakse eraldi; arve ei liideta. Üks salvestatud kahe poole seeria loetakse üheks seeriaks.',
+  'muscle.counts':
+    'Peamine: {{primary, number}} · teisene: {{secondary, number}} seeriat',
+  'muscle.row':
+    '{{name}} · peamine: {{primary, number}} · teisene: {{secondary, number}}',
+  'muscle.rowA11y':
+    '{{name}}. Seeriaid peamises rollis: {{primary, number}}. Seeriaid teiseses rollis: {{secondary, number}}. Vaata üksikasju',
+  'muscle.contributing': 'Lihast koormavad harjutused',
+  'muscle.noSets':
+    'Sel perioodil ei ole selle lihasega seotud lõpetatud seeriaid.',
+  'muscle.showSets': 'Vaata lõpetatud seeriaid',
+  'muscle.hideSets': 'Peida lõpetatud seeriad',
+  'muscle.setRole': 'Seeria {{index, number}} · {{role}}',
+  'muscle.logged':
+    'Salvestatud raskus: {{weight}} {{weightUnit}} · kordusi: {{reps}}',
+  'muscle.front': 'Eestvaade',
+  'muscle.back': 'Tagantvaade',
+  'volume.heading': 'TREENINGUMAHT',
+  'volume.noData': 'Andmed puuduvad',
+  'volume.noChange': 'Muutust pole',
+  'volume.noComparison': 'Treeningumahu võrdlemiseks pole andmeid',
+  'volume.unchanged': 'Treeningumaht ei muutunud võrreldes eelmise perioodiga',
+  'volume.increased':
+    'Treeningumaht suurenes eelmise perioodiga võrreldes {{amount}} {{weightUnit}} võrra',
+  'volume.decreased':
+    'Treeningumaht vähenes eelmise perioodiga võrreldes {{amount}} {{weightUnit}} võrra',
+  'volume.empty': 'Sel perioodil ei ole veel treeninguid.',
+  'volume.recent':
+    'Hiljutised treeningud · kuvamisel {{shown, number}}, kokku {{total, number}}',
+  'volume.lastThirty': 'Viimased 30 päeva · {{weightUnit}}',
+  'volume.byWorkout': 'Maht treeningu kaupa · {{weightUnit}}',
+  'volume.viewAll': 'Vaata kõiki treeninguid · {{period}}',
+  'volume.listTitle': 'Treeningumahud',
+  'volume.close': 'Sulge treeningumahtude loend',
+  'chart.summary': '{{measure}} kilogrammides: {{points}}',
+  'chart.scale': '{{measure}} · skaala kilogrammides',
+  'chart.title': 'Graafik: {{measure}}',
+  'chart.curve': 'Kõver: {{measure}}',
+  'chart.curveSelected': '{{measure}} · kõvera valitud punkt: {{point}}',
+  'chart.hint':
+    'Valiku tegemiseks puuduta kõverat ({{item}}). Valiku muutmiseks libista üles või alla ({{item}}).',
+  'chart.next': 'Järgmine {{item}}',
+  'chart.previous': 'Eelmine {{item}}',
+  'chart.viewSelected': 'Vaata valikut: {{item}}',
+  'chart.workout': 'treening',
+  'chart.measurement': 'mõõtmine',
+  'chart.workoutVolume': 'Treeningu maht',
+  'chart.oneWorkout': 'Salvestatud on üks treening. Kõverat veel ei kuvata.',
+  'chart.point': '{{measure}}: {{point}}',
+  'series.point':
+    'Hinnanguline 1RM: {{name}}, {{date}}, {{value}} {{weightUnit}}. Arvutatud tulemuse põhjal: {{weight}} {{weightUnit}} × {{reps}}.',
+  'series.value': 'Umbes {{value}} {{weightUnit}}',
+  'series.source': 'Aluseks {{weight}} {{weightUnit}} × {{reps}}',
+  'series.title': 'Hinnanguline 1RM · treeningu kaupa',
+  'series.empty':
+    'Selle harjutuse hinnangulise 1RM-i andmed puuduvad · {{period}}.',
+  'series.one': 'Salvestatud on üks hinnang. Suundumust veel ei kuvata.',
+  'series.viewAll': 'Vaata kõiki hinnanguid · {{period}}',
+  'series.modalTitle': 'Hinnanguline 1RM · {{period}}',
+  'series.close': 'Sulge hinnangulise 1RM-i andmed',
+  'stats.volume': 'Maht',
+  'stats.topWeight': 'Suurim raskus',
+  'stats.periodGroup': 'Harjutuse statistika periood',
+  'stats.periodAction': 'Harjutuse periood: {{period}}',
+  'stats.metricGroup': 'Harjutuse statistika näitaja',
+  'stats.metricAction': 'Harjutuse näitaja: {{metric}}',
+  'stats.comparisonUnavailable': 'Võrdlus pole saadaval',
+  'stats.noPrevious': 'Eelmise perioodi andmed puuduvad',
+  'stats.volumeHelp': 'Lõpetatud seeriate treeningumaht sel perioodil',
+  'stats.weightHelp': 'Sel perioodil salvestatud suurim raskus',
+  'stats.estimateHelp': 'Iga treeningu parim hinnang',
+  'stats.noEstimate':
+    '1RM-i ei arvutata eraldi vasaku ja parema poolega ega nullkoormusega seeriatele. Vali „Maht” või „Suurim raskus”.',
+  'stats.empty': 'Sel perioodil pole selle harjutuse lõpetatud seeriaid.',
+  'stats.estimateNote':
+    'Hinnang põhineb Epley valemil, mitte katsel mõõdetud maksimumil. Eraldi vasaku ja parema poolega seeriad ning nullkoormusega seeriad jäetakse välja.',
+  'stats.tap': 'Lõpetatud seeriate vaatamiseks puuduta punkti.',
+  'stats.workouts': 'Treeningud',
+  'stats.completed': 'Lõpetatud seeriad',
+  'stats.viewSets': 'Vaata seeriaid: {{name}} · {{id}}',
+  'stats.logged': 'Salvestatud seeriad',
+  'stats.back': '‹ Statistika',
+  'stats.backA11y': 'Tagasi harjutuse statistika juurde',
+  'stats.source':
+    'Aluseks {{weight}} {{weightUnit}} × {{reps}} · Epley hinnang',
+  'stats.included': 'Arvesse lähevad ainult selle harjutuse lõpetatud seeriad.',
+  'performance.title': 'Salvestatud harjutustulemused',
+  'performance.subtitle': 'Salvestatud lõpetatud seeriad · raskus × kordused',
+  'performance.first':
+    'Harjutuste salvestatud tulemuste nägemiseks lõpeta treening.',
+  'performance.empty':
+    'Ühtegi sobivat lõpetatud seeriat pole veel salvestatud.',
+  'performance.chooseA11y': 'Vali harjutus, mille tulemusi vaadata',
+  'performance.choose': 'Vali harjutus',
+  'performance.paired':
+    'Kui vasak ja parem pool on seerias eraldi kirjas, siis 1RM-i ei arvutata. Mõlema poole tulemused jäävad alles.',
+  'performance.zero':
+    'Nullkoormusega seeria 1RM-i ei arvutata. Väline koormus ei ole sama mis kehakaal.',
+  'performance.noSets':
+    'Selle harjutuse salvestatud seeriad puuduvad · {{period}}.',
+  'performance.viewSets': 'Vaata salvestatud seeriaid',
+  'performance.loggedTitle': 'Salvestatud seeriad · {{name}}',
+  'performance.closeSets': 'Sulge salvestatud seeriate loend',
+  'performance.selectorTitle': 'Tehtud harjutused',
+  'performance.closeSelector': 'Sulge tehtud harjutuste loend',
+  'performance.search': 'Otsi tehtud harjutusi',
+  'performance.noMatches': 'Tehtud harjutusi ei leitud.',
+  'performance.choice': 'Vaata tulemusi: {{name}}',
+  'body.title': 'Kehakaal',
+  'body.add': 'Lisa mõõtmine',
+  'body.recorded': 'Salvestatud mõõtmised · {{weightUnit}}',
+  'body.loadError':
+    'Salvestatud kehakaalu ei saa kuvada. Sinu mõõtmisi pole muudetud.',
+  'body.retry': 'Proovi mõõtmisi uuesti laadida',
+  'body.initial': 'Algne',
+  'body.current': 'Praegune',
+  'body.change': '{{change}} {{weightUnit}} võrreldes esimese mõõtmisega',
+  'body.empty': 'Lisa esimene mõõtmine, et hakata kehakaalu jälgima.',
+  'body.point': '{{date}} · {{value}} {{weightUnit}}',
+  'body.one': 'Salvestatud on üks mõõtmine. Muutuse nägemiseks lisa veel üks.',
+  'body.noPeriod':
+    'Mõõtmisi pole · {{period}}. Varasemad mõõtmised jäävad alles.',
+  'body.addCurrent': 'Lisa praegune mõõtmine. {{date}}',
+  'body.input': 'Praegune kehakaal ({{weightUnit}})',
+  'body.save': 'Salvesta mõõtmine',
+  'body.invalid': 'Sisesta kehakaal vahemikus 0 kuni 1 000 kg.',
+  'body.saveError': 'Mõõtmist ei õnnestunud salvestada. Proovi uuesti.',
+  'muscle.completed': {
+    one: '{{count, number}} lõpetatud seeria',
+    other: '{{count, number}} lõpetatud seeriat',
+  },
+  'muscle.unmapped': {
+    one: '{{count, number}} lõpetatud seerial puudub kataloogis lihaseseos ja seda ei kuvata kaardil.',
+    other:
+      'Kataloogis puudub lihaseseos järgmisel arvul lõpetatud seeriatel: {{count, number}}. Neid ei kuvata kaardil.',
+  },
+  'volume.workouts': {
+    one: '{{count, number}} lõpetatud treening · {{period}}',
+    other: '{{count, number}} lõpetatud treeningut · {{period}}',
+  },
+  'volume.viewAllA11y': {
+    one: 'Vaata treeningumahtu · {{count, number}} treening · {{period}}',
+    other:
+      'Vaata kõigi treeningute mahtu · {{count, number}} treeningut · {{period}}',
+  },
+  'volume.all': {
+    one: '{{count, number}} treening · {{period}}',
+    other: 'Kõik {{count, number}} treeningut · {{period}}',
+  },
+  'series.count': {
+    one: '{{count, number}} treening · {{period}} · hinnang ühikus {{weightUnit}}',
+    other:
+      '{{count, number}} treeningut · {{period}} · hinnang ühikus {{weightUnit}}',
+  },
+  'series.viewAllA11y': {
+    one: 'Vaata hinnangulist 1RM-i · {{count, number}} punkt · {{period}}',
+    other:
+      'Vaata kõiki hinnangulise 1RM-i punkte · {{count, number}} punkti · {{period}}',
+  },
+  'stats.trainingSets': {
+    one: 'Treeningumaht · {{count, number}} lõpetatud seeria',
+    other: 'Treeningumaht · {{count, number}} lõpetatud seeriat',
+  },
+} as const;

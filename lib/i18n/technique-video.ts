@@ -29,6 +29,7 @@ export const techniqueVideoLabel = {
   sk: 'Video',
   'sr-Cyrl': 'Видео',
   'sr-Latn': 'Video',
+  et: 'Video',
   sl: 'Videoposnetek',
   lt: 'Vaizdo įrašas',
   bg: 'Видео',

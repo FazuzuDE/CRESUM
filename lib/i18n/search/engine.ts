@@ -162,6 +162,7 @@ const isSerbian = (locale: AppLocale) =>
 const defaultLocales = (Object.keys(localeRegistry) as AppLocale[]).filter(
   (locale) =>
     !isSerbian(locale) &&
+    locale !== 'et' &&
     locale !== 'sl' &&
     locale !== 'lt' &&
     locale !== 'hu' &&
@@ -226,6 +227,8 @@ const croatianExact = buildSearchDocuments(['hr']);
 const bulgarianExact = buildSearchDocuments(['bg']);
 let serbianDocuments: Map<string, SearchDocument> | undefined;
 const serbianExact = buildSearchDocuments(['sr-Cyrl', 'sr-Latn']);
+const estonianExact = buildSearchDocuments(['et']);
+let estonianDocuments: Map<string, SearchDocument> | undefined;
 const slovenianExact = buildSearchDocuments(['sl']);
 let slovenianDocuments: Map<string, SearchDocument> | undefined;
 const lithuanianExact = buildSearchDocuments(['lt']);
@@ -241,6 +244,12 @@ function searchDocumentsFor(locale: AppLocale) {
       ...defaultLocales,
       'sr-Cyrl',
       'sr-Latn',
+    ]));
+  }
+  if (locale === 'et') {
+    return (estonianDocuments ??= buildSearchDocuments([
+      ...defaultLocales,
+      'et',
     ]));
   }
   if (locale === 'sl') {
@@ -348,6 +357,8 @@ export function exerciseSearchScore(
     if (exact?.muscle.values.includes(value)) best = Math.max(best, 300);
     if (isSerbian(locale) && serbianExact.get(id)?.names.values.includes(value))
       best = Math.max(best, 1000.5);
+    if (locale === 'et' && estonianExact.get(id)?.names.values.includes(value))
+      best = Math.max(best, 1000.5);
     if (locale === 'sl' && slovenianExact.get(id)?.names.values.includes(value))
       best = Math.max(best, 1000.5);
     if (
@@ -393,6 +404,10 @@ export function exerciseSearchScore(
   // Localized exact names work in other interfaces without displacing existing scores.
   if (!best && id && locale !== 'sl') {
     const exactNames = slovenianExact.get(id)?.names.values;
+    if (query.values.some((value) => exactNames?.includes(value))) return 1;
+  }
+  if (!best && id && locale !== 'et') {
+    const exactNames = estonianExact.get(id)?.names.values;
     if (query.values.some((value) => exactNames?.includes(value))) return 1;
   }
   if (!best && id && locale !== 'lt') {

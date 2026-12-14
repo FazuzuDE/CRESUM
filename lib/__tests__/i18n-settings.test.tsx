@@ -39,6 +39,7 @@ it('opens at the effective language, stages wheel choices, and saves only with D
     '🇨🇿  Čeština',
     '🇩🇰  Dansk',
     '🇩🇪  Deutsch',
+    '🇪🇪  Eesti',
     '🇬🇧  English',
     '🇪🇸  Español',
     '🇫🇷  Français',
@@ -115,6 +116,7 @@ it('opens at the effective language, stages wheel choices, and saves only with D
 });
 it.each([
   ['de-DE', '🇩🇪  Deutsch'],
+  ['et-EE', '🇪🇪  Eesti'],
   ['ja-JP', '🇯🇵  日本語'],
   ['vi-VN', '🇻🇳  Tiếng Việt'],
   ['mr-IN', '🇮🇳  मराठी'],
@@ -341,7 +343,7 @@ it('keeps a cyclic language draft unsaved until motion settles and Done is press
     expect(done().props.disabled).toBe(false);
     expect(system().props.accessibilityState.disabled).toBe(false);
     await act(async () => done().props.onPress());
-    expect(store.getSnapshot().preference).toBe('de');
+    expect(store.getSnapshot().preference).toBe('et');
     expect(write).toHaveBeenCalledTimes(1);
   } finally {
     act(() => view.unmount());

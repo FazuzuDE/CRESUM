@@ -1,0 +1,50 @@
+{
+  "sharing.weight": {
+    "text": "{{weight}} kg",
+    "reason": "International unit notation."
+  },
+  "sharing.linkRef": {
+    "text": "Link {{id}} · {{date}}",
+    "reason": "Link is standard Estonian; the rest of the label is interpolation and a separator."
+  },
+  "conflict.setValue": {
+    "text": "{{weight}} kg × {{reps}} · {{status}}",
+    "reason": "Variables and international notation; status is localized separately."
+  },
+  "conflict.setValueBoth": {
+    "text": "{{weight}} kg × {{reps}} / {{other}} · {{status}}",
+    "reason": "Variables and international notation; status is localized separately."
+  },
+  "progress.kg": {
+    "text": "kg",
+    "reason": "International kilogram symbol."
+  },
+  "catalog.exercise.plank": {
+    "text": "Plank",
+    "reason": "Plank is the established Estonian exercise name."
+  },
+  "home.tonnes": {
+    "text": "{{value}} t",
+    "reason": "International metric tonne symbol."
+  },
+  "history.filterButton": {
+    "text": "Filter · {{filter}}",
+    "reason": "Filter is standard Estonian; the selected filter is localized separately."
+  },
+  "onboarding.welcomeOk": {
+    "text": "OK",
+    "reason": "Standard OK confirmation."
+  },
+  "onboarding.cm": {
+    "text": "cm",
+    "reason": "International centimetre symbol."
+  },
+  "onboarding.kg": {
+    "text": "kg",
+    "reason": "International kilogram symbol."
+  },
+  "notes.link": {
+    "text": "Link",
+    "reason": "Link is standard Estonian."
+  }
+}
