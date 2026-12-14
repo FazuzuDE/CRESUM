@@ -250,4 +250,6 @@ export default {
     'Hüftadduktion stehend am Kabelzug',
   'catalog.equipment.convertible-pec-deck':
     'Kombinierte Butterfly- und Reverse-Fly-Maschine',
+  'catalog.equipment.seated-hip-abduction-machine':
+    'Sitzende Hüftabduktorenmaschine',
 } as const;

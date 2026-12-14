@@ -259,4 +259,6 @@ export default {
     'Adduction de hanche debout à la poulie basse',
   'catalog.equipment.convertible-pec-deck':
     'Pec deck combiné pectoraux et deltoïdes postérieurs',
+  'catalog.equipment.seated-hip-abduction-machine':
+    'Machine d’abduction des hanches assis',
 } as const;

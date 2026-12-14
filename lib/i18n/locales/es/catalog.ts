@@ -258,4 +258,6 @@ export default {
     'Aducción de cadera de pie en polea baja',
   'catalog.equipment.convertible-pec-deck':
     'Máquina combinada de aperturas de pecho y deltoides posteriores',
+  'catalog.equipment.seated-hip-abduction-machine':
+    'Máquina de abducción de cadera sentado',
 } as const;

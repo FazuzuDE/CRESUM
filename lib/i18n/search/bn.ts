@@ -682,6 +682,7 @@ export default {
     'single-handle': ['ডি হ্যান্ডেল', 'সিঙ্গেল কেবল হ্যান্ডেল'],
     'ankle-strap': ['গোড়ালির কাফ', 'অ্যাঙ্কল স্ট্র্যাপ'],
     'convertible-pec-deck': ['চেস্ট ফ্লাই ও রিয়ার ডেল্টের যৌথ মেশিন'],
+    'seated-hip-abduction-machine': ['বসে হিপ অ্যাবডাকশন মেশিন'],
   },
   muscle: {
     chest: ['বুকের পেশি', 'চেস্ট', 'buk'],

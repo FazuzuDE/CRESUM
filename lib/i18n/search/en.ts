@@ -670,6 +670,10 @@ export default {
       'Convertible Pec Deck',
       'Pec Deck Rear Delt Combo',
     ],
+    'seated-hip-abduction-machine': [
+      'Seated Hip Abduction Machine',
+      'Hip Abductor Machine',
+    ],
   },
   muscle: {
     chest: ['pecs', 'pectorals'],

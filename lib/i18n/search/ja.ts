@@ -659,6 +659,7 @@ export default {
     'single-handle': ['Dハンドル', 'シングルハンドル'],
     'ankle-strap': ['アンクルストラップ', 'アンクルカフ', '足首ベルト'],
     'convertible-pec-deck': ['ペックフライ・リアデルト兼用マシン'],
+    'seated-hip-abduction-machine': ['シーテッドヒップアブダクションマシン'],
   },
   muscle: {
     chest: ['胸筋', '大胸筋', '胸'],

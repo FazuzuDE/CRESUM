@@ -54,3 +54,18 @@ it('uses one catalog image for both exercises on the convertible pec deck', () =
   expect(defaultExerciseEquipment('reverse-pec-deck')).toContain(id);
   expect(parseExerciseEquipment(JSON.stringify([id]))).toEqual([id]);
 });
+
+it('uses the seated abduction machine for seated abduction, not cable or adduction', () => {
+  const id = 'seated-hip-abduction-machine';
+  expect(
+    exerciseEquipmentCatalog.filter((item) => item.id === id),
+  ).toHaveLength(1);
+  expect(defaultExerciseEquipment('machine-hip-abduction')).toContain(id);
+  expect(
+    defaultExerciseEquipment('standing-cable-hip-abduction'),
+  ).not.toContain(id);
+  expect(
+    defaultExerciseEquipment('standing-cable-hip-adduction'),
+  ).not.toContain(id);
+  expect(parseExerciseEquipment(JSON.stringify([id]))).toEqual([id]);
+});

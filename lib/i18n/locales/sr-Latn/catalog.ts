@@ -253,4 +253,6 @@ export default {
   'catalog.program.gym-general_fitness-experienced': 'Opšta kondicija',
   'catalog.equipment.convertible-pec-deck':
     'Kombinovana sprava za grudi i zadnje rame',
+  'catalog.equipment.seated-hip-abduction-machine':
+    'Sprava za sedeće odmicanje kukova',
 } as const;

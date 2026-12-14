@@ -260,4 +260,6 @@ export default {
   'catalog.program.gym-general_fitness-experienced': 'Opća kondicija',
   'catalog.equipment.convertible-pec-deck':
     'Kombinirana sprava za prsa i stražnje rame',
+  'catalog.equipment.seated-hip-abduction-machine':
+    'Sprava za sjedeće odmicanje kukova',
 } as const;

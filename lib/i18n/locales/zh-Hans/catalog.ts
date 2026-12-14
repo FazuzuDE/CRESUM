@@ -201,4 +201,5 @@ export default {
   'catalog.exercise.standing-cable-hip-abduction': '站姿低位绳索髋外展',
   'catalog.exercise.standing-cable-hip-adduction': '站姿低位绳索髋内收',
   'catalog.equipment.convertible-pec-deck': '夹胸及反向飞鸟两用机',
+  'catalog.equipment.seated-hip-abduction-machine': '坐姿髋外展机',
 } as const;

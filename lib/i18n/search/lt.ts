@@ -840,6 +840,7 @@ export default {
     'convertible-pec-deck': [
       'Krūtinės ir galinių deltų treniruoklis „du viename“',
     ],
+    'seated-hip-abduction-machine': ['Sėdimas šlaunų atitraukimo treniruoklis'],
   },
   muscle: {
     chest: ['krūtinės raumenys', 'krūtinės raumuo', 'krūtinės raumenynas'],

@@ -238,4 +238,6 @@ export default {
     'Alt makarada ayakta kalça adduksiyonu',
   'catalog.equipment.convertible-pec-deck':
     'Kombine göğüs ve arka omuz açış makinesi',
+  'catalog.equipment.seated-hip-abduction-machine':
+    'Oturarak kalça açma makinesi',
 } as const;

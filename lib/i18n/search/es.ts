@@ -581,6 +581,10 @@ export default {
       'Máquina combinada de aperturas de pecho y deltoides posteriores',
       'Contractora multifunción',
     ],
+    'seated-hip-abduction-machine': [
+      'Máquina de abducción de cadera sentado',
+      'Máquina abductora',
+    ],
   },
   muscle: {
     chest: ['pecho', 'pectorales'],

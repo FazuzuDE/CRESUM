@@ -219,4 +219,6 @@ export default {
   'catalog.exercise.standing-cable-hip-adduction':
     'खड़े होकर लो-पुली केबल हिप एडडक्शन',
   'catalog.equipment.convertible-pec-deck': 'चेस्ट फ्लाई और रियर डेल्ट की संयुक्त मशीन',
+  'catalog.equipment.seated-hip-abduction-machine':
+    'बैठकर कूल्हे बाहर खोलने की मशीन',
 } as const;

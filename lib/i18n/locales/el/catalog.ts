@@ -265,4 +265,6 @@ export default {
   'catalog.program.gym-general_fitness-experienced': 'Γενική φυσική κατάσταση',
   'catalog.equipment.convertible-pec-deck':
     'Συνδυαστικό μηχάνημα στήθους και οπίσθιων δελτοειδών',
+  'catalog.equipment.seated-hip-abduction-machine':
+    'Μηχάνημα απαγωγής ισχίων καθιστά',
 } as const;

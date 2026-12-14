@@ -587,6 +587,7 @@ export default {
     'single-handle': ['pegangan D', 'pegangan kabel satu tangan'],
     'ankle-strap': ['manset pergelangan kaki', 'tali kaki kabel'],
     'convertible-pec-deck': ['Mesin pec deck gabungan dada dan bahu belakang'],
+    'seated-hip-abduction-machine': ['Mesin abduksi pinggul duduk'],
   },
   muscle: {
     chest: ['otot dada', 'pektoral'],

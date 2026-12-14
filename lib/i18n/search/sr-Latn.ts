@@ -1193,6 +1193,7 @@ export default {
       'manzetna za nogu',
     ],
     'convertible-pec-deck': ['Kombinovana sprava za grudi i zadnje rame'],
+    'seated-hip-abduction-machine': ['Sprava za sedeće odmicanje kukova'],
   },
   muscle: {
     chest: [

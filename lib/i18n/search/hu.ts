@@ -558,6 +558,7 @@ export default {
     'single-handle': ['d fogantyú', 'egykezes csigafogantyú'],
     'ankle-strap': ['bokaheveder', 'csigás bokamandzsetta'],
     'convertible-pec-deck': ['Kombinált tárogató és hátsóváll-gép'],
+    'seated-hip-abduction-machine': ['Ülő csípőtávolító gép'],
   },
   muscle: {
     chest: ['mellizmok', 'mellkas izmai'],

@@ -654,6 +654,7 @@ export default {
     'single-handle': ['डी हैंडल', 'एक हाथ का हैंडल'],
     'ankle-strap': ['टखने की पट्टी', 'एंकल कफ'],
     'convertible-pec-deck': ['चेस्ट फ्लाई और रियर डेल्ट की संयुक्त मशीन'],
+    'seated-hip-abduction-machine': ['बैठकर कूल्हे बाहर खोलने की मशीन'],
   },
   muscle: {
     chest: ['छाती', 'चेस्ट', 'पेक्स'],

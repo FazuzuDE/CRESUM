@@ -286,4 +286,6 @@ export default {
   'catalog.program.gym-general_fitness-experienced': 'Condiție fizică generală',
   'catalog.equipment.convertible-pec-deck':
     'Aparat combinat pentru piept și deltoidul posterior',
+  'catalog.equipment.seated-hip-abduction-machine':
+    'Aparat de abducție a șoldurilor din șezut',
 } as const;

@@ -222,4 +222,5 @@ export default {
     '선 자세 로우 케이블 힙 어브덕션',
   'catalog.exercise.standing-cable-hip-adduction': '스탠딩 케이블 고관절 내전',
   'catalog.equipment.convertible-pec-deck': '펙 덱 플라이·리어 델트 겸용 머신',
+  'catalog.equipment.seated-hip-abduction-machine': '시티드 힙 어브덕션 머신',
 } as const;

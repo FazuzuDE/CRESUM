@@ -260,4 +260,6 @@ export default {
     'Adução da anca em pé na polia baixa',
   'catalog.equipment.convertible-pec-deck':
     'Máquina combinada de peitoral e deltoide posterior',
+  'catalog.equipment.seated-hip-abduction-machine':
+    'Máquina de abdução da anca sentado',
 } as const;

@@ -72,6 +72,7 @@ export const equipmentTaxonomy = [
   { id: 'ab-wheel', label: 'Ab Wheel' },
   { id: 'resistance-band', label: 'Resistance Band' },
   { id: 'convertible-pec-deck', label: 'Convertible Pec Deck' },
+  { id: 'seated-hip-abduction-machine', label: 'Seated Hip Abduction Machine' },
 ] as const;
 
 export type EquipmentId = (typeof equipmentTaxonomy)[number]['id'];

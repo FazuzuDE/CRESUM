@@ -254,4 +254,6 @@ export default {
     'Splošna telesna pripravljenost',
   'catalog.equipment.convertible-pec-deck':
     'Kombinirana naprava za razpiranje rok za prsi in zadnja ramena',
+  'catalog.equipment.seated-hip-abduction-machine':
+    'Naprava za sedeči odmik kolkov',
 } as const;

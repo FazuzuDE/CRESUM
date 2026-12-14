@@ -221,4 +221,5 @@ export default {
   'catalog.exercise.standing-cable-hip-adduction':
     'उभे राहून खालच्या पुलीने हिप अॅडक्शन',
   'catalog.equipment.convertible-pec-deck': 'चेस्ट फ्लाय आणि रिअर डेल्टचे संयुक्त मशीन',
+  'catalog.equipment.seated-hip-abduction-machine': 'बसून कूल्हे बाहेर नेण्याचे मशीन',
 } as const;

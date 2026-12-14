@@ -267,4 +267,6 @@ export default {
   'catalog.program.gym-general_fitness-experienced': 'Обща физическа форма',
   'catalog.equipment.convertible-pec-deck':
     'Комбинирана машина за пек-дек и задно рамо',
+  'catalog.equipment.seated-hip-abduction-machine':
+    'Машина за отвеждане на бедрата от седеж',
 } as const;

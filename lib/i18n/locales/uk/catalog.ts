@@ -255,4 +255,6 @@ export default {
     'Приведення стегна стоячи на нижньому блоці',
   'catalog.equipment.convertible-pec-deck':
     'Комбінований тренажер «метелик» для грудей і задніх дельт',
+  'catalog.equipment.seated-hip-abduction-machine':
+    'Тренажер для розведення ніг сидячи',
 } as const;

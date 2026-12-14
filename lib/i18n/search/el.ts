@@ -574,6 +574,7 @@ export default {
     'convertible-pec-deck': [
       'Συνδυαστικό μηχάνημα στήθους και οπίσθιων δελτοειδών',
     ],
+    'seated-hip-abduction-machine': ['Μηχάνημα απαγωγής ισχίων καθιστά'],
   },
   muscle: {
     chest: ['θωρακικοί μύες', 'θωρακικός μυς'],

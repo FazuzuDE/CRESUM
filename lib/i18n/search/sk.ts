@@ -828,6 +828,7 @@ export default {
       'členkový remienok',
     ],
     'convertible-pec-deck': ['Kombinovaný pec deck na hrudník a zadné delty'],
+    'seated-hip-abduction-machine': ['Stroj na roznožovanie v sede'],
   },
   muscle: {
     chest: ['prsné svaly', 'prsia', 'pektorály'],

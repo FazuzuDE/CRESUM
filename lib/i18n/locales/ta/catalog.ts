@@ -231,4 +231,6 @@ export default {
     'நின்றபடி கீழ் கப்பியில் இடுப்பு உள்நகர்த்தல்',
   'catalog.equipment.convertible-pec-deck':
     'மார்பு மற்றும் பின்தோளுக்கான இணைந்த பெக் டெக் இயந்திரம்',
+  'catalog.equipment.seated-hip-abduction-machine':
+    'அமர்ந்து இடுப்பை வெளிப்புறம் இயக்கும் இயந்திரம்',
 } as const;

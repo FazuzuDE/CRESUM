@@ -582,6 +582,7 @@ export default {
     'convertible-pec-deck': [
       'Maszyna łączona typu pec deck na klatkę i tył barków',
     ],
+    'seated-hip-abduction-machine': ['Maszyna do odwodzenia bioder siedząc'],
   },
   muscle: {
     chest: ['klata', 'klatka'],
