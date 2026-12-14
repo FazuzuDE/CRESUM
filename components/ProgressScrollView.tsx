@@ -2,6 +2,8 @@ import { useState } from 'react';
 import { View, type StyleProp, type ViewStyle } from 'react-native';
 import { AppScrollView } from './AppScrollView';
 
+import { metricTitle, type MetricData } from './MetricWidget';
+import type { MetricId } from '@/lib/widget-metrics';
 import { WidgetBoard, type Tile } from './WidgetBoard';
 import { WidgetEditor } from './HomeLayoutEditor';
 import { useProgressLayout } from './useHomeLayout';
@@ -17,15 +19,18 @@ type Props = {
   sections: (Tile & { id: string })[];
   contentContainerStyle?: StyleProp<ViewStyle>;
   editable?: boolean;
+  data?: MetricData;
 };
 export function ProgressScrollView({
   sections,
   contentContainerStyle,
   editable,
+  data,
 }: Props) {
   if (editable)
     return (
       <ProgressDashboard
+        data={data}
         sections={sections}
         contentContainerStyle={contentContainerStyle}
       />
@@ -43,10 +48,15 @@ export function ProgressScrollView({
   );
 }
 
-function ProgressDashboard({ sections, contentContainerStyle }: Props) {
+function ProgressDashboard({
+  sections,
+  contentContainerStyle,
+  data = { history: [], now: 0 },
+}: Props) {
   const prefs = useProgressLayout();
+  const [focusMetric, setFocusMetric] = useState<MetricId>();
   const [editing, setEditing] = useState(false);
-  const { t } = useLocalization(),
+  const { t, locale } = useLocalization(),
     colors = useAppColors();
   const [top, setTop] = useState(0),
     [offsets, setOffsets] = useState<Record<string, number>>({});
@@ -54,7 +64,8 @@ function ProgressDashboard({ sections, contentContainerStyle }: Props) {
     sections.map((entry) => [entry.id, entry]),
   );
   const busy = prefs.loading || prefs.saving;
-  const open = () => {
+  const open = (id?: MetricId) => {
+    setFocusMetric(id);
     prefs.clearSaveError();
     setEditing(true);
   };
@@ -63,10 +74,19 @@ function ProgressDashboard({ sections, contentContainerStyle }: Props) {
       branded
       dockAware
       contentContainerStyle={contentContainerStyle}
-      sectionPositions={prefs.layout.widgets.flatMap(({ id, visible }) =>
-        visible && offsets[id] !== undefined
-          ? [{ id, label: tiles[id].label, y: top + offsets[id] }]
-          : [],
+      sectionPositions={prefs.layout.widgets.flatMap(
+        ({ id, visible, metric }) =>
+          visible && offsets[id] !== undefined
+            ? [
+                {
+                  id,
+                  label: metric
+                    ? metricTitle(t, locale, metric)
+                    : tiles[id].label,
+                  y: top + offsets[id],
+                },
+              ]
+            : [],
       )}
     >
       <View>{sections.find((s) => s.id === 'overview')?.content}</View>
@@ -75,7 +95,7 @@ function ProgressDashboard({ sections, contentContainerStyle }: Props) {
         secondary
         presentation="text"
         disabled={busy || prefs.loadError}
-        onPress={open}
+        onPress={() => open()}
       />
       {prefs.loadError ? (
         <View>
@@ -104,6 +124,7 @@ function ProgressDashboard({ sections, contentContainerStyle }: Props) {
         </View>
       ) : null}
       <WidgetBoard
+        data={data}
         layout={prefs.layout}
         tiles={tiles}
         onEdit={open}
@@ -115,6 +136,8 @@ function ProgressDashboard({ sections, contentContainerStyle }: Props) {
       />
       {editing ? (
         <WidgetEditor
+          data={data}
+          focusMetric={focusMetric}
           definitions={PROGRESS_WIDGET_LAYOUT}
           reset={defaultProgressLayout}
           initial={prefs.layout}

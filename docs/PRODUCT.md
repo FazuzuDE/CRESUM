@@ -1,5 +1,9 @@
 # CRESUM — Product Definition
 
+## 2026-12-14 — V4 metric widgets
+
+In Home or Progress customization, choose Add widgets and select a total or search for an exercise. Choose a metric, period and size, then save. Tap to inspect the chart or long press to change, duplicate or remove an instance. Strength metrics compare the first and latest session peaks for working weight, reps or estimated 1RM. Cardio compares recorded minutes per session. Volume, completed sets, workout count and recorded time compare adjacent periods. A missing comparison shows a dash. Zero baselines omit percentages.
+
 ## 2026-12-14 — Modular Home and Progress widgets
 
 Home and Progress each have a local layout shared across Light, Dark and Lime Tempo. Customize either screen to move, hide, restore or resize widgets, insert space and change density. Start or resume stays available. Progress retains period selection and muscle access above its seven modules. Expanding a compact tile reveals the original controls.

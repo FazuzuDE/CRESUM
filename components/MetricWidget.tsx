@@ -1,0 +1,371 @@
+import { useMemo } from 'react';
+import { Image, Pressable, View, useWindowDimensions } from 'react-native';
+import Svg, { Polyline, Circle } from 'react-native-svg';
+import {
+  LocalizedText as Text,
+  DirectionalIcon as Icon,
+} from './LayoutDirection';
+import { useLocalization } from './LocalizationProvider';
+import { useWeightUnits } from './WeightUnitsProvider';
+import { useAppColors, createThemedStyles } from './AppThemeProvider';
+import { spacing, radius, typography } from '@/lib/theme';
+import { defaultExerciseEquipment } from '@/lib/exercise-equipment-catalog';
+import { catalogArtwork } from './equipmentArtwork';
+import { findExercise } from '@/lib/exercise-library';
+import { formatDate, formatNumber, formatLocaleTag } from '@/lib/i18n/format';
+import { catalogLabel } from '@/lib/i18n/catalog';
+import type { Translate } from '@/lib/i18n/messages';
+import type { AppLocale } from '@/lib/i18n/registry';
+import type { WorkoutSession } from '@/lib/workout-model';
+import type { WidgetSize } from '@/lib/widget-layout';
+import {
+  projectMetric,
+  type Metric,
+  type MetricWindow,
+  type MetricKind,
+} from '@/lib/widget-metrics';
+
+function minuteUnit(locale: AppLocale) {
+  try {
+    return (
+      new Intl.NumberFormat(formatLocaleTag(locale), {
+        style: 'unit',
+        unit: 'minute',
+        unitDisplay: 'short',
+      })
+        .formatToParts(1)
+        .find((p) => p.type === 'unit')?.value ?? 'min'
+    );
+  } catch {
+    return 'min';
+  }
+}
+export function metricKind(t: Translate, k: MetricKind) {
+  switch (k) {
+    case 'weight':
+      return t('stats.topWeight');
+    case 'estimate':
+      return t('progress.estimated');
+    case 'reps':
+      return t('workout.tableReps');
+    case 'cardio':
+      return t('activity.cardio');
+    case 'duration':
+      return t('activity.duration', { time: '' }).trim();
+    case 'volume':
+      return t('home.totalVolume');
+    case 'sets':
+      return t('stats.completed');
+    case 'workouts':
+      return t('stats.workouts');
+  }
+}
+export function metricTitle(t: Translate, locale: AppLocale, spec: Metric) {
+  const ex = spec.exercise && findExercise(spec.exercise);
+  return ex
+    ? catalogLabel(locale, 'exercise', ex.id, ex.name)
+    : metricKind(t, spec.kind);
+}
+export function windowTitle(t: Translate, p: MetricWindow) {
+  return p === '4W' ? t('muscle.four') : t(`progress.period.${p}`);
+}
+// These catalog thumbnails contain a baked-in background.
+const opaque = new Set([
+  'ankle-strap',
+  'barbell',
+  'bench',
+  'dumbbell',
+  'ez-bar',
+  'glute-ham-developer',
+  'resistance-band',
+  'short-straight-bar',
+  'single-handle',
+  'standing-leg-curl-machine',
+  'step-platform',
+  'rope',
+  'vertical-leg-press-machine',
+]);
+export function equipmentSource(id: string) {
+  return defaultExerciseEquipment(id)
+    .filter((key) => !opaque.has(key))
+    .map((key) => catalogArtwork[key])
+    .find(Boolean);
+}
+export function MetricArt({ spec, size }: { spec: Metric; size: number }) {
+  const c = useAppColors();
+  const src = spec.exercise
+    ? equipmentSource(spec.exercise)
+    : spec.kind === 'volume'
+      ? require('../assets/widget-volume.webp')
+      : undefined;
+  return src ? (
+    <Image
+      accessible={false}
+      source={src}
+      style={{ width: size, height: size, maxWidth: '100%' }}
+      resizeMode="contain"
+    />
+  ) : (
+    <Icon
+      name={
+        spec.kind === 'duration'
+          ? 'time-outline'
+          : spec.kind === 'workouts'
+            ? 'calendar-outline'
+            : 'barbell-outline'
+      }
+      color={c.primary}
+      size={Math.min(size, spacing.xxl)}
+    />
+  );
+}
+export type MetricData = { history: readonly WorkoutSession[]; now: number };
+export function MetricWidget({
+  data,
+  spec,
+  size = 'medium',
+  edit,
+  expanded = false,
+  onToggle,
+}: {
+  data: MetricData;
+  spec: Metric;
+  size?: WidgetSize;
+  expanded?: boolean;
+  onToggle?: () => void;
+  edit?: () => void;
+}) {
+  const { t, locale } = useLocalization();
+  const { mass } = useWeightUnits();
+  const c = useAppColors(),
+    s = styles();
+
+  const { width, fontScale } = useWindowDimensions();
+  const { history, now } = data;
+  const { points, value, delta, ratio } = useMemo(
+    () => projectMetric(history, spec, now),
+    [history, spec, now],
+  );
+  const title = metricTitle(t, locale, spec),
+    period = windowTitle(t, spec.period);
+  const kind = metricKind(t, spec.kind);
+  const name = title === kind ? title : title + ' · ' + kind;
+  const time = spec.kind === 'cardio' || spec.kind === 'duration';
+  const count =
+    spec.kind === 'workouts' || spec.kind === 'sets' || spec.kind === 'reps';
+  function measure(n: number) {
+    if (!time && !count) return mass(n);
+    return {
+      value: formatNumber(locale, n, { maximumFractionDigits: 2 }),
+      weightUnit: time ? minuteUnit(locale) : '',
+    };
+  }
+  const current = value === undefined ? undefined : measure(value);
+  const amount = delta === undefined ? undefined : measure(Math.abs(delta));
+  const sign = delta === undefined || delta === 0 ? '' : delta < 0 ? '−' : '+';
+  const change = amount
+    ? sign + amount.value + (amount.weightUnit ? ' ' + amount.weightUnit : '')
+    : '—';
+  const percent =
+    ratio !== undefined && Number.isFinite(ratio)
+      ? sign +
+        formatNumber(locale, Math.abs(ratio), {
+          style: 'percent',
+          maximumFractionDigits: 1,
+        })
+      : undefined;
+  const color =
+    delta === undefined || delta === 0
+      ? c.textSecondary
+      : delta < 0
+        ? c.danger
+        : c.accentText;
+  const icon = size === 'icon' && !expanded && fontScale <= 1.3 && width >= 320;
+  const small = size === 'small' && !expanded;
+  const chart = size === 'large' || expanded;
+  const dates = (n: number) =>
+    formatDate(locale, n, { day: 'numeric', month: 'short' });
+  const min = points.reduce((v, p) => Math.min(v, p.value), Infinity),
+    max = points.reduce((v, p) => Math.max(v, p.value), -Infinity);
+  const last = points.length - 1;
+  const coords = chart
+    ? points.map((p, i) => [
+        4 + (i * 292) / Math.max(1, last),
+        max === min ? 50 : 94 - (88 * (p.value - min)) / (max - min),
+      ])
+    : [];
+  const desc = [
+    name,
+    current?.value ?? t('volume.noData'),
+    current?.weightUnit,
+    change,
+    percent,
+    period,
+  ]
+    .filter(Boolean)
+    .join(' · ');
+  const trend = (
+    <Text
+      numberOfLines={1}
+      adjustsFontSizeToFit
+      minimumFontScale={0.65}
+      style={[icon ? s.tiny : s.delta, { color }]}
+    >
+      {change}
+      {percent ? ' │ ' + percent : ''}
+    </Text>
+  );
+  const art = (
+    <MetricArt
+      spec={spec}
+      size={
+        icon
+          ? spacing.xxxl + spacing.sm
+          : small
+            ? spacing.xxxl * 2
+            : spacing.xxxl * 2 + spacing.md
+      }
+    />
+  );
+  return (
+    <Pressable
+      accessibilityRole="button"
+      accessibilityLabel={desc}
+      accessibilityState={{ expanded }}
+      onLongPress={edit}
+      disabled={!onToggle}
+      onPress={onToggle}
+      style={({ pressed }) => [
+        s.card,
+        icon && s.icon,
+        pressed && { opacity: 0.8 },
+      ]}
+    >
+      {icon ? (
+        <>
+          {art}
+          <View style={s.bottom}>
+            <View style={s.left}>
+              <Text
+                adjustsFontSizeToFit
+                numberOfLines={1}
+                minimumFontScale={0.65}
+                style={s.number}
+              >
+                {current?.value ?? '—'}
+              </Text>
+              {current?.weightUnit ? (
+                <Text style={s.tiny}>{current.weightUnit}</Text>
+              ) : null}
+            </View>
+            <View style={s.right}>
+              {trend}
+              <Text
+                numberOfLines={1}
+                adjustsFontSizeToFit
+                style={[s.tiny, { color: c.textSecondary }]}
+              >
+                {period}
+              </Text>
+            </View>
+          </View>
+        </>
+      ) : (
+        <>
+          <View
+            style={[
+              s.body,
+              (small || fontScale > 1.3) && { flexDirection: 'column' },
+            ]}
+          >
+            <View style={s.copy}>
+              <Text style={s.name}>{title}</Text>
+              {title !== kind ? <Text style={s.sub}>{kind}</Text> : null}
+              <Text style={s.value}>
+                {current
+                  ? [current.value, current.weightUnit].join(' ').trim()
+                  : t('volume.noData')}
+              </Text>
+              {trend}
+              <Text style={s.sub}>{period}</Text>
+            </View>
+            {art}
+          </View>
+          {chart && points.length > 0 ? (
+            <>
+              <Svg
+                width="100%"
+                height={spacing.xxxl * 3}
+                viewBox="0 0 300 100"
+                preserveAspectRatio="none"
+              >
+                <Polyline
+                  points={coords.map((p) => p.join(',')).join(' ')}
+                  fill="none"
+                  stroke={c.primary}
+                  strokeWidth={2.5}
+                />
+                {coords.map(([x, y], i) =>
+                  i === 0 || i === last || coords.length <= 16 ? (
+                    <Circle key={i} cx={x} cy={y} r={3} fill={c.primary} />
+                  ) : null,
+                )}
+              </Svg>
+              <View style={s.axis}>
+                <Text style={s.sub}>{dates(points[0].time)}</Text>
+                <Text style={s.sub}>{dates(points[last].time)}</Text>
+              </View>
+              {!spec.exercise ? (
+                <Text style={s.sub}>{t('progress.vsPrevious')}</Text>
+              ) : null}
+            </>
+          ) : null}
+        </>
+      )}
+    </Pressable>
+  );
+}
+const styles = createThemedStyles((c) => ({
+  card: {
+    backgroundColor: c.surface,
+    borderRadius: radius.lg,
+    padding: spacing.sm,
+    flexGrow: 1,
+    gap: spacing.xs,
+  },
+  icon: {
+    alignItems: 'center',
+    padding: spacing.xxs,
+    gap: 0,
+    justifyContent: 'space-between',
+  },
+  bottom: { flexDirection: 'row', alignItems: 'center', width: '100%' },
+  left: { flex: 4, alignItems: 'center', paddingEnd: 2 },
+  right: {
+    flex: 6,
+    alignItems: 'center',
+    borderStartWidth: 1,
+    borderColor: c.separator,
+    paddingStart: 2,
+  },
+  number: { ...typography.headline, color: c.textPrimary },
+  tiny: {
+    ...typography.caption,
+    fontSize: 10,
+    lineHeight: 13,
+    color: c.textPrimary,
+    textAlign: 'center',
+  },
+  delta: { ...typography.footnote, fontWeight: '600' },
+  body: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: spacing.xs,
+    justifyContent: 'space-between',
+  },
+  copy: { flexShrink: 1, gap: spacing.xxs, width: '100%' },
+  name: { ...typography.headline, color: c.textPrimary },
+  value: { ...typography.title2, color: c.textPrimary },
+  sub: { ...typography.caption, color: c.textSecondary },
+  axis: { flexDirection: 'row', justifyContent: 'space-between' },
+}));

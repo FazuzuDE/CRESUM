@@ -1,5 +1,9 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-14 — V4 metric widgets
+
+V4 adds a searchable metric gallery, independently configured instances and expanded charts on Home and Progress. Verify three-across compact cards, long localized values, drag resizing and real equipment images on physical iOS and Android devices. Equipment without transparent art uses a symbol.
+
 ## 2026-12-14 — Modular Home and Progress widgets
 
 First implementation covers Home and Progress with independent layouts, optional gaps, a hidden widget gallery and responsive chart sizes. Device QA remains for gesture conflicts, large text, RTL, screen readers and theme changes during active workouts. Other screens remain unchanged.

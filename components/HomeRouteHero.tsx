@@ -1,4 +1,11 @@
-import { Pressable, StyleSheet, View } from 'react-native';
+import { equipmentSource } from './MetricWidget';
+import {
+  Image,
+  useWindowDimensions,
+  Pressable,
+  StyleSheet,
+  View,
+} from 'react-native';
 import {
   DirectionalIcon as Ionicons,
   LocalizedText as Text,
@@ -15,6 +22,7 @@ export type HomeHeroState = {
   title: string;
   meta?: string;
   preview?: string;
+  equipmentId?: string;
   imageKey?: string;
   action: string;
   progress?: number;
@@ -32,14 +40,35 @@ export function HomeRouteHero({
   disabled: boolean;
 }) {
   const { t } = useLocalization();
+  const { width, fontScale } = useWindowDimensions();
+  const machine =
+    state.equipmentId && width >= 350 && fontScale < 1.3
+      ? equipmentSource(state.equipmentId)
+      : undefined;
   return (
     <View testID="home-bca-hero" style={styles.hero}>
-      <Text style={styles.badge}>{state.badge}</Text>
-      <Text accessibilityRole="header" style={styles.title}>
-        {state.title}
-      </Text>
-      {state.context ? <Text style={styles.copy}>{state.context}</Text> : null}
-      {state.meta ? <Text style={styles.copy}>{state.meta}</Text> : null}
+      <View
+        style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.sm }}
+      >
+        <View style={{ flex: 1, gap: spacing.xs }}>
+          <Text style={styles.badge}>{state.badge}</Text>
+          <Text accessibilityRole="header" style={styles.title}>
+            {state.title}
+          </Text>
+          {state.context ? (
+            <Text style={styles.copy}>{state.context}</Text>
+          ) : null}
+          {state.meta ? <Text style={styles.copy}>{state.meta}</Text> : null}
+        </View>
+        {machine ? (
+          <Image
+            accessible={false}
+            resizeMode="contain"
+            source={machine}
+            style={{ width: 112, height: 112 }}
+          />
+        ) : null}
+      </View>
       {state.progress !== undefined ? (
         <View accessible={false} style={styles.track}>
           <View style={[styles.fill, { width: `${state.progress * 100}%` }]} />

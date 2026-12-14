@@ -2,6 +2,7 @@ import { Fragment, useRef, useState } from 'react';
 import {
   View,
   Pressable,
+  useWindowDimensions,
   type LayoutRectangle,
   type GestureResponderEvent,
 } from 'react-native';
@@ -13,9 +14,12 @@ import {
 import { createThemedStyles, useAppColors } from './AppThemeProvider';
 import { useLocalization } from './LocalizationProvider';
 import { radius, spacing, typography } from '@/lib/theme';
-import { cellWidth, symbols } from './WidgetBoard';
+import { MetricArt } from './MetricWidget';
+import type { MetricId } from '@/lib/widget-metrics';
+import { widgetWidth, symbols } from './WidgetBoard';
 import {
   dimensions,
+  metricSizes,
   moveWidget,
   type WidgetLayout,
   type Definition,
@@ -39,17 +43,18 @@ export function WidgetPreview<Id extends string>({
 }: {
   layout: WidgetLayout<Id>;
   definitions: readonly Definition<Id>[];
-  label: (id: Id) => string;
+  label: (id: Id | MetricId) => string;
   disabled: boolean;
   change: (next: WidgetLayout<Id>) => void;
   lock: (active: boolean) => void;
 }) {
+  const { width, fontScale } = useWindowDimensions();
   const s = useStyles(),
     colors = useAppColors(),
     rtl = useLayoutDirection() === 'rtl',
     { t } = useLocalization();
   const dragging = useRef<Drag | null>(null),
-    rects = useRef(new Map<Id, LayoutRectangle>());
+    rects = useRef(new Map<Id | MetricId, LayoutRectangle>());
   const [hint, setHint] = useState<{ target: number; size?: WidgetSize }>();
   function end() {
     dragging.current = null;
@@ -63,9 +68,9 @@ export function WidgetPreview<Id extends string>({
       dy = event.nativeEvent.pageY - d.y;
     const item = layout.widgets[d.index];
     if (d.resize) {
-      const sizes = definitions.find(
-        (def) => def.id === item.id,
-      )!.supportedSizes;
+      const sizes = item.metric
+        ? metricSizes
+        : definitions.find((def) => def.id === item.id)!.supportedSizes;
       const step = Math.round(((rtl ? -dx : dx) + dy) / spacing.xxxl);
       return {
         target: d.index,
@@ -148,6 +153,7 @@ export function WidgetPreview<Id extends string>({
         const { id, size = 'medium', spaceBefore } = item;
         const selected = hint?.target === index;
         const canResize =
+          !!item.metric ||
           definitions.find((def) => def.id === id)!.supportedSizes.length > 1;
         return (
           <Fragment key={id}>
@@ -166,7 +172,10 @@ export function WidgetPreview<Id extends string>({
             ) : null}
             <View
               onLayout={(e) => rects.current.set(id, e.nativeEvent.layout)}
-              style={{ width: cellWidth(size, false), padding: spacing.xxs }}
+              style={{
+                width: widgetWidth(size, !!item.metric, width, fontScale),
+                padding: spacing.xxs,
+              }}
             >
               <View
                 style={[
@@ -200,7 +209,14 @@ export function WidgetPreview<Id extends string>({
                   ) : null}
                   {handle(index, false)}
                 </View>
-                {size === 'icon' ? (
+                {item.metric ? (
+                  <View style={{ alignItems: 'center' }}>
+                    <MetricArt spec={item.metric} size={spacing.xxxl} />
+                    {size !== 'icon' ? (
+                      <Text style={s.name}>{label(id)}</Text>
+                    ) : null}
+                  </View>
+                ) : size === 'icon' ? (
                   <Icon
                     accessibilityLabel={label(id)}
                     style={{ alignSelf: 'center' }}

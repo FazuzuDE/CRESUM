@@ -1,5 +1,9 @@
 # CRESUM Design System v1.0
 
+## 2026-12-14 — V4 metric widgets
+
+V4 metric cards use transparent equipment artwork or a themed symbol. A 1×1 metric shows the value and unit on the left, signed change and percentage separated by a vertical rule on the right, with the period below. Fit three across, then two or one for increased text size or reduced width. Keep four-column shortcuts for legacy widgets. Place artwork below the summary at 2×2 and beside it at 4×2. Include a chart at 4×4. Keep red muscle highlights across themes.
+
 ## 2026-12-14 — Modular Home and Progress widgets
 
 Use a four-column wrapping board. 1×1 opens a shortcut, 2×2 shows a summary, 4×2 preserves full content and 4×4 gives volume and body weight charts more height. Heights adapt to content. Offer drag and corner handles alongside labelled buttons, switches and size selectors. Keep Save visible and use a single column for larger type or narrow screens. Preserve the existing Home reorder flow for standard rows.

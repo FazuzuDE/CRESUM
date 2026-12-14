@@ -153,5 +153,23 @@ it.each([
     view.root.findAll((n: any) => n.props.testID?.startsWith('widget-'))[0]
       .props.testID,
   ).toBe('widget-volume');
+  await tap('Customize Progress');
+  await tap('Add widgets');
+  await choose('Add · Total volume');
+  await tap('Duplicate');
+  await tap('Save layout');
+  await act(async () => view.unmount());
+  await render();
+  expect(handle('widget-metric-1')).toBeTruthy();
+  expect(handle('widget-metric-2')).toBeTruthy();
+  const first = () => handle('widget-metric-1').findAll(isPressable)[0];
+  await act(async () => first().props.onPress());
+  expect(first().props.accessibilityState.expanded).toBe(true);
+  await act(async () => first().props.onLongPress());
+  await tap('Delete');
+  await tap('Save layout');
+  expect(handle('widget-metric-1')).toBeUndefined();
+  expect(handle('widget-metric-2')).toBeTruthy();
+  expect(await AsyncStorage.getItem(HOME_LAYOUT_KEY)).toBe(legacy);
   await act(async () => view.unmount());
 });
