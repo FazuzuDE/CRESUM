@@ -252,7 +252,7 @@ export async function prepareWorkoutCsvPreview(
   history: readonly WorkoutSession[],
 ): Promise<WorkoutCsvPreview> {
   const preview = previewWorkoutCsv(text, history);
-  if (preview.source !== 'CRESUM') return preview;
+  if (!preview.workouts[0]?.cresumSession) return preview;
   const index = csvHistoryIndex(history);
   const seen = new Set<string>();
   for (let i = 0; i < preview.workouts.length; i += 32) {

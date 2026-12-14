@@ -9645,11 +9645,11 @@
   },
   {
     "file": "lib/workout-csv-import.ts",
-    "line": 257,
+    "line": 248,
     "text": "CRESUM",
-    "context": "StringLiteral/ArrayLiteralExpression/CallExpression/PropertyAssignment:sourceKey/ObjectLiteralExpression",
+    "context": "StringLiteral/ArrayLiteralExpression/CallExpression/ArrowFunction/VariableDeclaration",
     "kind": "internal",
-    "reason": "CSV schema identifier, stored metadata, or localization key used by the CSV review."
+    "reason": "Stable format namespace used to derive a native CSV workout identifier; never displayed."
   },
   {
     "file": "lib/workout-csv-preview.ts",
