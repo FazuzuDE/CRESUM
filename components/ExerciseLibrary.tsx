@@ -48,6 +48,11 @@ import { cardShadow, radius, spacing, typography } from '@/lib/theme';
 
 type FilterGroup = 'muscle' | 'equipment';
 
+// This photo is a manually selectable alternative, not a catalog exercise default.
+const equipmentFilterOptions = equipmentTaxonomy.filter(
+  ({ id }) => id !== 'open-high-pulley-tower',
+);
+
 type ExerciseLibraryProps = {
   visible: boolean;
   presentation?: 'sheet' | 'page';
@@ -127,14 +132,15 @@ export function ExerciseLibrary({
     ],
     equipment: [
       t('library.all'),
-      ...equipmentTaxonomy.map(({ id, label }) =>
+      ...equipmentFilterOptions.map(({ id, label }) =>
         catalogLabel(locale, 'equipment', id, label),
       ),
     ],
   };
   const selectedRows = {
     muscle: muscleTaxonomy.findIndex((item) => item.id === muscle) + 1,
-    equipment: equipmentTaxonomy.findIndex((item) => item.id === equipment) + 1,
+    equipment:
+      equipmentFilterOptions.findIndex((item) => item.id === equipment) + 1,
   };
 
   const reset = () => {
@@ -452,7 +458,7 @@ export function ExerciseLibrary({
             if (filterDraft.group === 'muscle') {
               setMuscle(muscleTaxonomy[filterDraft.row - 1]?.id);
             } else {
-              setEquipment(equipmentTaxonomy[filterDraft.row - 1]?.id);
+              setEquipment(equipmentFilterOptions[filterDraft.row - 1]?.id);
             }
             setFilterDraft(undefined);
           }}

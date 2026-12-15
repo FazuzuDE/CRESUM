@@ -589,6 +589,18 @@ export default {
     ],
   },
   equipment: {
+    'open-high-pulley-tower': ['Öppet kabeltorn med övre trissa'],
+    'hack-squat-sled': ['Hack squat-maskin'],
+    'plate-loaded-v-squat-machine': ['V-knäböjsmaskin'],
+    'pendulum-squat-apparatus': ['Pendelknäböjsmaskin'],
+    'lever-belt-squat-machine': ['Bältesknäböjsmaskin med hävarm'],
+    'assisted-pull-up-station': ['Maskin för assisterade pull-ups'],
+    'plate-loaded-incline-chest-press-machine': [
+      'Skivbelastad lutande bröstpress',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'Skivbelastad nedåtlutande bröstpress',
+    ],
     'ab-wheel': ['Maghjul'],
     'chest-supported-t-bar-row-machine': [
       'T-stångsrodd med bröststöd',

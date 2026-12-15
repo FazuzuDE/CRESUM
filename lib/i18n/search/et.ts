@@ -753,6 +753,18 @@ export default {
     adductors: ['reie sisekülg', 'reie lähendajad', 'lähendajalihased'],
   },
   equipment: {
+    'open-high-pulley-tower': ['Avatud ülemise plokiga trosstorn'],
+    'hack-squat-sled': ['Hack-küki trenažöör'],
+    'plate-loaded-v-squat-machine': ['V-küki trenažöör'],
+    'pendulum-squat-apparatus': ['Pendelküki trenažöör'],
+    'lever-belt-squat-machine': ['Kangmehhanismiga vööküki trenažöör'],
+    'assisted-pull-up-station': ['Abistatud lõuatõmbe trenažöör'],
+    'plate-loaded-incline-chest-press-machine': [
+      'Positiivse kaldega rinnalt surumise trenažöör ketastega',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'Negatiivse kaldega rinnalt surumise trenažöör ketastega',
+    ],
     'ab-wheel': ['kõhuratas', 'kõhurull', 'kõhulihaste ratas'],
     'chest-supported-t-bar-row-machine': [
       'rinnatoega T-kangi masin',

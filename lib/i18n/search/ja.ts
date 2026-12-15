@@ -569,6 +569,18 @@ export default {
     ],
   },
   equipment: {
+    'open-high-pulley-tower': ['オープン型上部プーリータワー'],
+    'hack-squat-sled': ['ハックスクワットマシン'],
+    'plate-loaded-v-squat-machine': ['Vスクワットマシン'],
+    'pendulum-squat-apparatus': ['ペンデュラムスクワットマシン'],
+    'lever-belt-squat-machine': ['レバー式ベルトスクワットマシン'],
+    'assisted-pull-up-station': ['アシスト懸垂マシン'],
+    'plate-loaded-incline-chest-press-machine': [
+      'プレート式インクラインチェストプレスマシン',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'プレート式デクラインチェストプレスマシン',
+    ],
     'ab-wheel': ['腹筋ローラー'],
     'chest-supported-t-bar-row-machine': [
       'チェストサポート付きTバーロー',

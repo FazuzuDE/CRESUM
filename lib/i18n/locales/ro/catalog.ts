@@ -304,4 +304,19 @@ export default {
     'Turn cu scripete reglabil',
   'catalog.equipment.lat-pulldown-low-row-station':
     'Aparat combinat pentru tracțiuni la scripete înalt și ramat la scripete jos',
+  'catalog.equipment.open-high-pulley-tower':
+    'Turn deschis cu scripete superior',
+  'catalog.equipment.hack-squat-sled': 'Aparat pentru genuflexiuni hack',
+  'catalog.equipment.plate-loaded-v-squat-machine':
+    'Aparat pentru genuflexiuni în V',
+  'catalog.equipment.pendulum-squat-apparatus':
+    'Aparat pentru genuflexiuni cu pendul',
+  'catalog.equipment.lever-belt-squat-machine':
+    'Aparat cu pârghie pentru genuflexiuni cu centură',
+  'catalog.equipment.assisted-pull-up-station':
+    'Aparat pentru tracțiuni asistate',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'Aparat pentru împins înclinat la piept cu discuri',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'Aparat pentru împins declinat la piept cu discuri',
 } as const;

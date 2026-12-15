@@ -249,4 +249,15 @@ export default {
     'برج كابل واحد ببكرة قابلة للضبط',
   'catalog.equipment.lat-pulldown-low-row-station':
     'جهاز السحب العلوي والتجديف بالكابل السفلي',
+  'catalog.equipment.open-high-pulley-tower': 'برج كابل علوي مكشوف',
+  'catalog.equipment.hack-squat-sled': 'جهاز هاك سكوات المائل',
+  'catalog.equipment.plate-loaded-v-squat-machine':
+    'جهاز القرفصاء بذراع على شكل V',
+  'catalog.equipment.pendulum-squat-apparatus': 'جهاز قرفصاء البندول',
+  'catalog.equipment.lever-belt-squat-machine': 'جهاز القرفصاء بالحزام والذراع',
+  'catalog.equipment.assisted-pull-up-station': 'جهاز العقلة بالمساعدة',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'جهاز ضغط الصدر المائل لأعلى بالأقراص',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'جهاز ضغط الصدر المائل لأسفل بالأقراص',
 } as const;

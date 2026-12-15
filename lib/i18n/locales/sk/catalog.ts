@@ -272,4 +272,15 @@ export default {
     'Samostatná veža s nastaviteľnou kladkou',
   'catalog.equipment.lat-pulldown-low-row-station':
     'Kombinovaný stroj na sťahovanie hornej kladky a veslovanie na spodnej kladke',
+  'catalog.equipment.open-high-pulley-tower': 'Otvorená veža s hornou kladkou',
+  'catalog.equipment.hack-squat-sled': 'Stroj na hacken drep',
+  'catalog.equipment.plate-loaded-v-squat-machine': 'Stroj na V-drep',
+  'catalog.equipment.pendulum-squat-apparatus': 'Stroj na kyvadlový drep',
+  'catalog.equipment.lever-belt-squat-machine':
+    'Pákový stroj na drep s opaskom',
+  'catalog.equipment.assisted-pull-up-station': 'Stroj na zhyby s dopomocou',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'Kotúčový stroj na tlaky na hrudník na kladnom sklone',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'Kotúčový stroj na tlaky na hrudník na zápornom sklone',
 } as const;

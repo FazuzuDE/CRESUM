@@ -644,6 +644,14 @@ export default {
     ],
   },
   equipment: {
+    'open-high-pulley-tower': ['పై పుల్లీతో తెరిచిన కేబుల్ టవర్'],
+    'hack-squat-sled': ['హాక్ స్క్వాట్ యంత్రం'],
+    'plate-loaded-v-squat-machine': ['వి స్క్వాట్ యంత్రం'],
+    'pendulum-squat-apparatus': ['పెండ్యులం స్క్వాట్ యంత్రం'],
+    'lever-belt-squat-machine': ['లీవర్ బెల్ట్ స్క్వాట్ యంత్రం'],
+    'assisted-pull-up-station': ['సహాయక పుల్-అప్ యంత్రం'],
+    'plate-loaded-incline-chest-press-machine': ['ప్లేట్లతో పైవాలు ఛాతీ ప్రెస్ యంత్రం'],
+    'plate-loaded-decline-chest-press-machine': ['ప్లేట్లతో దిగువవాలు ఛాతీ ప్రెస్ యంత్రం'],
     'ab-wheel': ['అబ్ వీల్'],
     'chest-supported-t-bar-row-machine': [
       'ఛాతీ ఆధారంతో టీ-బార్ రో',

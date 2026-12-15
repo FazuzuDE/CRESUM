@@ -268,4 +268,16 @@ export default {
     'Einzelner Kabelturm mit höhenverstellbarer Rolle',
   'catalog.equipment.lat-pulldown-low-row-station':
     'Kombigerät für Latzug und sitzendes Kabelrudern',
+  'catalog.equipment.open-high-pulley-tower':
+    'Offener Kabelzugturm mit oberer Rolle',
+  'catalog.equipment.hack-squat-sled': 'Hackenschmidt-Kniebeugenmaschine',
+  'catalog.equipment.plate-loaded-v-squat-machine': 'V-Squat-Maschine',
+  'catalog.equipment.pendulum-squat-apparatus': 'Pendel-Kniebeugenmaschine',
+  'catalog.equipment.lever-belt-squat-machine': 'Belt-Squat-Maschine mit Hebel',
+  'catalog.equipment.assisted-pull-up-station':
+    'Klimmzugmaschine mit Unterstützung',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'Schrägbrustpresse mit Gewichtsscheiben',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'Negativ-Brustpresse mit Gewichtsscheiben',
 } as const;

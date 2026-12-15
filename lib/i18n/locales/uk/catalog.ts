@@ -273,4 +273,18 @@ export default {
     'Одинарна блокова стійка з регульованим роликом',
   'catalog.equipment.lat-pulldown-low-row-station':
     'Комбінований тренажер для вертикальної та горизонтальної тяги',
+  'catalog.equipment.open-high-pulley-tower':
+    'Відкрита стійка з верхнім блоком',
+  'catalog.equipment.hack-squat-sled': 'Гак-тренажер',
+  'catalog.equipment.plate-loaded-v-squat-machine': 'Тренажер для V-присідань',
+  'catalog.equipment.pendulum-squat-apparatus':
+    'Тренажер для маятникових присідань',
+  'catalog.equipment.lever-belt-squat-machine':
+    'Важільний тренажер для присідань із поясом',
+  'catalog.equipment.assisted-pull-up-station':
+    'Тренажер для підтягувань із противагою',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'Тренажер для жиму від грудей під кутом вгору з дисками',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'Тренажер для жиму від грудей під кутом вниз з дисками',
 } as const;

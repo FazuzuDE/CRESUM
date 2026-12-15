@@ -297,4 +297,18 @@ export default {
     'Uzlabot vispārējo fizisko sagatavotību',
   'catalog.program.gym-general_fitness-experienced':
     'Uzlabot vispārējo fizisko sagatavotību',
+  'catalog.equipment.open-high-pulley-tower': 'Atvērta augšējā bloka stacija',
+  'catalog.equipment.hack-squat-sled': 'Hakpietupienu trenažieris',
+  'catalog.equipment.plate-loaded-v-squat-machine':
+    'V veida pietupienu trenažieris ar diskiem',
+  'catalog.equipment.pendulum-squat-apparatus':
+    'Svārsta pietupienu trenažieris',
+  'catalog.equipment.lever-belt-squat-machine':
+    'Sviras trenažieris pietupieniem ar jostu',
+  'catalog.equipment.assisted-pull-up-station':
+    'Pievilkšanās trenažieris ar pretsvaru',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'Slīpais krūšu spiešanas trenažieris ar diskiem',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'Krūšu spiešanas trenažieris lejupvērstā slīpumā ar diskiem',
 } as const;

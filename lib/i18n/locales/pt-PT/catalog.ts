@@ -278,4 +278,18 @@ export default {
     'Torre de cabo com polia regulável',
   'catalog.equipment.lat-pulldown-low-row-station':
     'Máquina combinada de puxada alta e remo em polia baixa',
+  'catalog.equipment.open-high-pulley-tower': 'Torre aberta com polia superior',
+  'catalog.equipment.hack-squat-sled': 'Máquina de agachamento hack',
+  'catalog.equipment.plate-loaded-v-squat-machine':
+    'Máquina de agachamento em V',
+  'catalog.equipment.pendulum-squat-apparatus':
+    'Máquina de agachamento pendular',
+  'catalog.equipment.lever-belt-squat-machine':
+    'Máquina de agachamento com cinto e alavanca',
+  'catalog.equipment.assisted-pull-up-station':
+    'Máquina de elevações assistidas',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'Máquina de supino inclinado com discos',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'Máquina de supino declinado com discos',
 } as const;

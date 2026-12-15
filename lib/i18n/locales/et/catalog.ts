@@ -267,4 +267,16 @@ export default {
     'Üks reguleeritava plokiga trossitorn',
   'catalog.equipment.lat-pulldown-low-row-station':
     'Kombineeritud ülalt tõmbe ja istudes plokitõmbe masin',
+  'catalog.equipment.open-high-pulley-tower':
+    'Avatud ülemise plokiga trosstorn',
+  'catalog.equipment.hack-squat-sled': 'Hack-küki trenažöör',
+  'catalog.equipment.plate-loaded-v-squat-machine': 'V-küki trenažöör',
+  'catalog.equipment.pendulum-squat-apparatus': 'Pendelküki trenažöör',
+  'catalog.equipment.lever-belt-squat-machine':
+    'Kangmehhanismiga vööküki trenažöör',
+  'catalog.equipment.assisted-pull-up-station': 'Abistatud lõuatõmbe trenažöör',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'Positiivse kaldega rinnalt surumise trenažöör ketastega',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'Negatiivse kaldega rinnalt surumise trenažöör ketastega',
 } as const;

@@ -261,4 +261,14 @@ export default {
     'Yksi korkeussäädettävä taljatorni',
   'catalog.equipment.lat-pulldown-low-row-station':
     'Ylätaljan ja istumasoudun yhdistelmälaite',
+  'catalog.equipment.open-high-pulley-tower': 'Avoin ylätaljatorni',
+  'catalog.equipment.hack-squat-sled': 'Hack-kyykkylaite',
+  'catalog.equipment.plate-loaded-v-squat-machine': 'V-kyykkylaite',
+  'catalog.equipment.pendulum-squat-apparatus': 'Heilurikyykkylaite',
+  'catalog.equipment.lever-belt-squat-machine': 'Vipuvartinen vyökyykkylaite',
+  'catalog.equipment.assisted-pull-up-station': 'Avustettu leuanvetolaite',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'Levypainollinen vinorintaprässi',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'Levypainollinen alaviisto rintaprässi',
 } as const;

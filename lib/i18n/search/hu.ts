@@ -500,6 +500,18 @@ export default {
     ],
   },
   equipment: {
+    'open-high-pulley-tower': ['Nyitott felső csigás torony'],
+    'hack-squat-sled': ['Hack-guggológép'],
+    'plate-loaded-v-squat-machine': ['V-guggológép'],
+    'pendulum-squat-apparatus': ['Inga-guggológép'],
+    'lever-belt-squat-machine': ['Karos öves guggológép'],
+    'assisted-pull-up-station': ['Rásegítéses húzódzkodógép'],
+    'plate-loaded-incline-chest-press-machine': [
+      'Tárcsasúlyos ferde mellnyomó gép',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'Tárcsasúlyos negatív mellnyomó gép',
+    ],
     barbell: ['edzőrúd', 'rudas súlyzó'],
     dumbbell: ['kézi súlyzó', 'kézi súlyzók'],
     bench: ['súlyzópad', 'kondipad'],

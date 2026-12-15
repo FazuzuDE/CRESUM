@@ -39,4 +39,12 @@ export const catalogArtwork: Record<string, ImageSourcePropType | undefined> = {
   'compact-dual-adjustable-cable-station': require('../assets/equipment/compact-dual-adjustable-cable-station.webp'),
   'single-adjustable-cable-tower': require('../assets/equipment/single-adjustable-cable-tower.webp'),
   'seated-hip-abduction-machine': require('../assets/equipment/seated-hip-abduction-machine.webp'),
+  'open-high-pulley-tower': require('../assets/equipment/open-high-pulley-tower.webp'),
+  'hack-squat-sled': require('../assets/equipment/hack-squat-sled.webp'),
+  'plate-loaded-v-squat-machine': require('../assets/equipment/plate-loaded-v-squat-machine.webp'),
+  'pendulum-squat-apparatus': require('../assets/equipment/pendulum-squat-apparatus.webp'),
+  'lever-belt-squat-machine': require('../assets/equipment/lever-belt-squat-machine.webp'),
+  'assisted-pull-up-station': require('../assets/equipment/assisted-pull-up-station.webp'),
+  'plate-loaded-incline-chest-press-machine': require('../assets/equipment/plate-loaded-incline-chest-press-machine.webp'),
+  'plate-loaded-decline-chest-press-machine': require('../assets/equipment/plate-loaded-decline-chest-press-machine.webp'),
 };

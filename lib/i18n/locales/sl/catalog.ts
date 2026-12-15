@@ -272,4 +272,16 @@ export default {
     'Enojni stolp z nastavljivim škripcem',
   'catalog.equipment.lat-pulldown-low-row-station':
     'Kombinirana naprava za vlečenje z zgornjega škripca in veslanje sede',
+  'catalog.equipment.open-high-pulley-tower': 'Odprt stolp z zgornjo jermenico',
+  'catalog.equipment.hack-squat-sled': 'Naprava za hack počep',
+  'catalog.equipment.plate-loaded-v-squat-machine': 'Naprava za V-počep',
+  'catalog.equipment.pendulum-squat-apparatus': 'Naprava za nihajni počep',
+  'catalog.equipment.lever-belt-squat-machine':
+    'Naprava z vzvodom za počep s pasom',
+  'catalog.equipment.assisted-pull-up-station':
+    'Naprava za dvige na drogu s pomočjo',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'Naprava za poševni potisk s prsi navzgor z utežnimi koluti',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'Naprava za poševni potisk s prsi navzdol z utežnimi koluti',
 } as const;

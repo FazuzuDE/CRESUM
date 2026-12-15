@@ -274,4 +274,18 @@ export default {
     'Одинарная блочная стойка с регулируемым роликом',
   'catalog.equipment.lat-pulldown-low-row-station':
     'Комбинированный тренажёр для вертикальной и горизонтальной тяги',
+  'catalog.equipment.open-high-pulley-tower':
+    'Открытая стойка с верхним блоком',
+  'catalog.equipment.hack-squat-sled': 'Гакк-тренажёр',
+  'catalog.equipment.plate-loaded-v-squat-machine': 'Тренажёр для V-приседаний',
+  'catalog.equipment.pendulum-squat-apparatus':
+    'Тренажёр для маятниковых приседаний',
+  'catalog.equipment.lever-belt-squat-machine':
+    'Рычажный тренажёр для приседаний с поясом',
+  'catalog.equipment.assisted-pull-up-station':
+    'Тренажёр для подтягиваний с противовесом',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'Тренажёр для жима от груди вверх под наклоном с дисками',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'Тренажёр для жима от груди вниз под наклоном с дисками',
 } as const;

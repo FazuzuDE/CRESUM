@@ -660,6 +660,18 @@ export default {
     ],
   },
   equipment: {
+    'open-high-pulley-tower': ['Avoin ylätaljatorni'],
+    'hack-squat-sled': ['Hack-kyykkylaite'],
+    'plate-loaded-v-squat-machine': ['V-kyykkylaite'],
+    'pendulum-squat-apparatus': ['Heilurikyykkylaite'],
+    'lever-belt-squat-machine': ['Vipuvartinen vyökyykkylaite'],
+    'assisted-pull-up-station': ['Avustettu leuanvetolaite'],
+    'plate-loaded-incline-chest-press-machine': [
+      'Levypainollinen vinorintaprässi',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'Levypainollinen alaviisto rintaprässi',
+    ],
     'ab-wheel': ['Vatsapyörä'],
     'chest-supported-t-bar-row-machine': [
       'T-tankosoutu rintatuella',

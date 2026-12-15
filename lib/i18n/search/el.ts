@@ -499,6 +499,18 @@ export default {
     ],
   },
   equipment: {
+    'open-high-pulley-tower': ['Ανοιχτός πύργος με άνω τροχαλία'],
+    'hack-squat-sled': ['Μηχάνημα καθισμάτων hack'],
+    'plate-loaded-v-squat-machine': ['Μηχάνημα καθισμάτων V'],
+    'pendulum-squat-apparatus': ['Μηχάνημα καθισμάτων εκκρεμούς'],
+    'lever-belt-squat-machine': ['Μηχάνημα καθισμάτων με ζώνη και μοχλό'],
+    'assisted-pull-up-station': ['Μηχάνημα υποβοηθούμενων έλξεων'],
+    'plate-loaded-incline-chest-press-machine': [
+      'Μηχάνημα επικλινών πιέσεων στήθους με δίσκους',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'Μηχάνημα κατακλινών πιέσεων στήθους με δίσκους',
+    ],
     barbell: ['μπάρα με βάρη', 'μπάρες άρσης βαρών'],
     dumbbell: ['αλτήρας γυμναστικής', 'βαράκια χειρός'],
     bench: ['πάγκος γυμναστικής', 'πάγκοι για βάρη'],

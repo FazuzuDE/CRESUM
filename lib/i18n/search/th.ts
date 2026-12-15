@@ -530,6 +530,18 @@ export default {
     ],
   },
   equipment: {
+    'open-high-pulley-tower': ['เสาเคเบิลโครงเปิดพร้อมรอกบน'],
+    'hack-squat-sled': ['เครื่องแฮกสควอต'],
+    'plate-loaded-v-squat-machine': ['เครื่องวีสควอต'],
+    'pendulum-squat-apparatus': ['เครื่องเพนดูลัมสควอต'],
+    'lever-belt-squat-machine': ['เครื่องเบลต์สควอตแบบคาน'],
+    'assisted-pull-up-station': ['เครื่องช่วยดึงข้อ'],
+    'plate-loaded-incline-chest-press-machine': [
+      'เครื่องดันอกมุมเอียงขึ้นแบบใส่แผ่นน้ำหนัก',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'เครื่องดันอกมุมเอียงลงแบบใส่แผ่นน้ำหนัก',
+    ],
     'ab-wheel': ['ลูกกลิ้งบริหารหน้าท้อง'],
     'chest-supported-t-bar-row-machine': [
       'ทีบาร์โรว์แบบมีที่รองอก',

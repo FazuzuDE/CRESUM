@@ -283,4 +283,16 @@ export default {
     'Μονός πύργος με ρυθμιζόμενη τροχαλία',
   'catalog.equipment.lat-pulldown-low-row-station':
     'Συνδυαστικό μηχάνημα τροχαλίας για έλξεις πλάτης και καθιστή κωπηλατική',
+  'catalog.equipment.open-high-pulley-tower': 'Ανοιχτός πύργος με άνω τροχαλία',
+  'catalog.equipment.hack-squat-sled': 'Μηχάνημα καθισμάτων hack',
+  'catalog.equipment.plate-loaded-v-squat-machine': 'Μηχάνημα καθισμάτων V',
+  'catalog.equipment.pendulum-squat-apparatus': 'Μηχάνημα καθισμάτων εκκρεμούς',
+  'catalog.equipment.lever-belt-squat-machine':
+    'Μηχάνημα καθισμάτων με ζώνη και μοχλό',
+  'catalog.equipment.assisted-pull-up-station':
+    'Μηχάνημα υποβοηθούμενων έλξεων',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'Μηχάνημα επικλινών πιέσεων στήθους με δίσκους',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'Μηχάνημα κατακλινών πιέσεων στήθους με δίσκους',
 } as const;

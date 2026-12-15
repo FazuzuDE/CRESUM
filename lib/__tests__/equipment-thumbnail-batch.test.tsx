@@ -42,9 +42,7 @@ it.each(items)(
 );
 
 it.each([
-  ['bridged-high-cable-crossover', [0.44, -0.014, 0.016, 0.43, 323, 117]],
   ['compact-dual-adjustable-cable-station', [0, -0.65, 0.65, 0, 248.2, 325.15]],
-  ['lat-pulldown-low-row-station', [0, -0.7, 0.7, 0, 313.6, 303.7]],
 ])(
   'keeps the approved wordmark for %s in the contained artwork coordinates',
   (id, transform) => {
@@ -96,3 +94,16 @@ it('does not replace the training hardware or attachment already chosen for a sa
     illustratedExerciseEquipment('standing-cable-hip-adduction'),
   ).not.toContain(single);
 });
+
+it.each([
+  'bridged-high-cable-crossover',
+  'lat-pulldown-low-row-station',
+  'lever-belt-squat-machine',
+  'plate-loaded-incline-chest-press-machine',
+])(
+  'does not draw a duplicate wordmark over the approved bitmap for %s',
+  (id) => {
+    expect(catalogArtwork[id]).toBeDefined();
+    expect(equipmentWordmark(id)).toBeUndefined();
+  },
+);

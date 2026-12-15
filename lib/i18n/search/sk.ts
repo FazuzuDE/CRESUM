@@ -684,6 +684,18 @@ export default {
     ],
   },
   equipment: {
+    'open-high-pulley-tower': ['Otvorená veža s hornou kladkou'],
+    'hack-squat-sled': ['Stroj na hacken drep'],
+    'plate-loaded-v-squat-machine': ['Stroj na V-drep'],
+    'pendulum-squat-apparatus': ['Stroj na kyvadlový drep'],
+    'lever-belt-squat-machine': ['Pákový stroj na drep s opaskom'],
+    'assisted-pull-up-station': ['Stroj na zhyby s dopomocou'],
+    'plate-loaded-incline-chest-press-machine': [
+      'Kotúčový stroj na tlaky na hrudník na kladnom sklone',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'Kotúčový stroj na tlaky na hrudník na zápornom sklone',
+    ],
     barbell: ['osi na činky', 'olympijská tyč', 'veľké činky'],
     dumbbell: ['jednoručky', 'jednoručné činky', 'jednoručiek'],
     bench: ['lavičky', 'posilňovacia lavica', 'lavica na cvičenie'],

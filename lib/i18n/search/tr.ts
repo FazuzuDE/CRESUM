@@ -471,6 +471,18 @@ export default {
     'lying-barbell-triceps-extension': ['alna triceps', 'yatarak French press'],
   },
   equipment: {
+    'open-high-pulley-tower': ['Üst makaralı açık kablo kulesi'],
+    'hack-squat-sled': ['Hack squat makinesi'],
+    'plate-loaded-v-squat-machine': ['V squat makinesi'],
+    'pendulum-squat-apparatus': ['Sarkaç squat makinesi'],
+    'lever-belt-squat-machine': ['Kaldıraçlı kemer squat makinesi'],
+    'assisted-pull-up-station': ['Destekli barfiks makinesi'],
+    'plate-loaded-incline-chest-press-machine': [
+      'Plaka ağırlıklı eğimli göğüs pres makinesi',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'Plaka ağırlıklı aşağı eğimli göğüs pres makinesi',
+    ],
     'ab-wheel': ['Karın egzersiz tekerleği'],
     'chest-supported-t-bar-row-machine': [
       'Göğüs destekli T-bar row',

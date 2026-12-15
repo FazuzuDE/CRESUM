@@ -472,6 +472,18 @@ export default {
     ],
   },
   equipment: {
+    'open-high-pulley-tower': ['개방형 상단 풀리 케이블 타워'],
+    'hack-squat-sled': ['핵 스쿼트 머신'],
+    'plate-loaded-v-squat-machine': ['V 스쿼트 머신'],
+    'pendulum-squat-apparatus': ['펜듈럼 스쿼트 머신'],
+    'lever-belt-squat-machine': ['레버식 벨트 스쿼트 머신'],
+    'assisted-pull-up-station': ['어시스트 풀업 머신'],
+    'plate-loaded-incline-chest-press-machine': [
+      '플레이트 로드 인클라인 체스트 프레스 머신',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      '플레이트 로드 디클라인 체스트 프레스 머신',
+    ],
     'ab-wheel': ['복근 롤러'],
     'chest-supported-t-bar-row-machine': [
       '체스트 서포티드 티바 로우',

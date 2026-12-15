@@ -252,4 +252,16 @@ export default {
     'Enkelt kabeltorn med justerbar trissa',
   'catalog.equipment.lat-pulldown-low-row-station':
     'Kombinerad maskin för latsdrag och sittande kabelrodd',
+  'catalog.equipment.open-high-pulley-tower': 'Öppet kabeltorn med övre trissa',
+  'catalog.equipment.hack-squat-sled': 'Hack squat-maskin',
+  'catalog.equipment.plate-loaded-v-squat-machine': 'V-knäböjsmaskin',
+  'catalog.equipment.pendulum-squat-apparatus': 'Pendelknäböjsmaskin',
+  'catalog.equipment.lever-belt-squat-machine':
+    'Bältesknäböjsmaskin med hävarm',
+  'catalog.equipment.assisted-pull-up-station':
+    'Maskin för assisterade pull-ups',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'Skivbelastad lutande bröstpress',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'Skivbelastad nedåtlutande bröstpress',
 } as const;

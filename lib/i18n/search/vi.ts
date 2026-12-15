@@ -628,6 +628,18 @@ export default {
     ],
   },
   equipment: {
+    'open-high-pulley-tower': ['Trụ cáp khung hở có ròng rọc cao'],
+    'hack-squat-sled': ['Máy hack squat'],
+    'plate-loaded-v-squat-machine': ['Máy squat chữ V'],
+    'pendulum-squat-apparatus': ['Máy squat con lắc'],
+    'lever-belt-squat-machine': ['Máy squat đai đòn bẩy'],
+    'assisted-pull-up-station': ['Máy hỗ trợ kéo xà đơn'],
+    'plate-loaded-incline-chest-press-machine': [
+      'Máy đẩy ngực dốc lên lắp đĩa tạ',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'Máy đẩy ngực dốc xuống lắp đĩa tạ',
+    ],
     'ab-wheel': ['Con lăn tập bụng'],
     'chest-supported-t-bar-row-machine': [
       'Kéo tạ chữ T có tựa ngực',

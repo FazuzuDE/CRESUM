@@ -270,4 +270,15 @@ export default {
     'Једноструки стуб са подесивом котурачом',
   'catalog.equipment.lat-pulldown-low-row-station':
     'Комбинована справа за повлачење са горње ременице и веслање седећи',
+  'catalog.equipment.open-high-pulley-tower': 'Отворени торањ с горњим котуром',
+  'catalog.equipment.hack-squat-sled': 'Справа за хак чучањ',
+  'catalog.equipment.plate-loaded-v-squat-machine': 'Справа за V-чучањ',
+  'catalog.equipment.pendulum-squat-apparatus': 'Справа за клатнасти чучањ',
+  'catalog.equipment.lever-belt-squat-machine':
+    'Полужна справа за чучањ са појасом',
+  'catalog.equipment.assisted-pull-up-station': 'Справа за згибове са помоћи',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'Справа са плочама за коси потисак за груди',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'Справа са плочама за потисак за груди под негативним нагибом',
 } as const;

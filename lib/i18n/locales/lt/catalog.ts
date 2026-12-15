@@ -291,4 +291,19 @@ export default {
     'Vienas kabelių bokštas su reguliuojamu skriemuliu',
   'catalog.equipment.lat-pulldown-low-row-station':
     'Kombinuotas vertikaliosios traukos ir sėdimojo irklavimo treniruoklis',
+  'catalog.equipment.open-high-pulley-tower':
+    'Atviras bokštas su viršutiniu skriemuliu',
+  'catalog.equipment.hack-squat-sled': 'Hack pritūpimų treniruoklis',
+  'catalog.equipment.plate-loaded-v-squat-machine':
+    'V formos pritūpimų treniruoklis',
+  'catalog.equipment.pendulum-squat-apparatus':
+    'Švytuoklinių pritūpimų treniruoklis',
+  'catalog.equipment.lever-belt-squat-machine':
+    'Svirtinis pritūpimų su diržu treniruoklis',
+  'catalog.equipment.assisted-pull-up-station':
+    'Prisitraukimų su pagalba treniruoklis',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'Krūtinės spaudimo treniruoklis su diskais teigiamu kampu',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'Krūtinės spaudimo treniruoklis su diskais neigiamu kampu',
 } as const;

@@ -821,6 +821,35 @@ export default {
     ],
   },
   equipment: {
+    'open-high-pulley-tower': [
+      'Atvērta augšējā bloka stacija',
+      'Atvērts augšējais troses bloks',
+    ],
+    'hack-squat-sled': ['Hakpietupienu trenažieris', 'Haka pietupienu ragavas'],
+    'plate-loaded-v-squat-machine': [
+      'V veida pietupienu trenažieris ar diskiem',
+      'V pietupienu trenažieris',
+    ],
+    'pendulum-squat-apparatus': [
+      'Svārsta pietupienu trenažieris',
+      'Pietupienu svārsts',
+    ],
+    'lever-belt-squat-machine': [
+      'Sviras trenažieris pietupieniem ar jostu',
+      'Pietupienu trenažieris ar jostu',
+    ],
+    'assisted-pull-up-station': [
+      'Pievilkšanās trenažieris ar pretsvaru',
+      'Pievilkšanās stacija ar atbalstu',
+    ],
+    'plate-loaded-incline-chest-press-machine': [
+      'Slīpais krūšu spiešanas trenažieris ar diskiem',
+      'Spiešanas trenažieris slīpi uz augšu',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'Krūšu spiešanas trenažieris lejupvērstā slīpumā ar diskiem',
+      'Spiešanas trenažieris slīpi uz leju',
+    ],
     'ab-wheel': ['vēdera preses ritenītis', 'preses rullītis'],
     'chest-supported-t-bar-row-machine': [
       'T stieņa vilkmes trenažieris ar krūšu atbalstu',

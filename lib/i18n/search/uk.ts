@@ -567,6 +567,18 @@ export default {
     ],
   },
   equipment: {
+    'open-high-pulley-tower': ['Відкрита стійка з верхнім блоком'],
+    'hack-squat-sled': ['Гак-тренажер'],
+    'plate-loaded-v-squat-machine': ['Тренажер для V-присідань'],
+    'pendulum-squat-apparatus': ['Тренажер для маятникових присідань'],
+    'lever-belt-squat-machine': ['Важільний тренажер для присідань із поясом'],
+    'assisted-pull-up-station': ['Тренажер для підтягувань із противагою'],
+    'plate-loaded-incline-chest-press-machine': [
+      'Тренажер для жиму від грудей під кутом вгору з дисками',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'Тренажер для жиму від грудей під кутом вниз з дисками',
+    ],
     'ab-wheel': ['Ролик для преса'],
     'chest-supported-t-bar-row-machine': [
       'Тяга Т-грифа з упором грудьми',

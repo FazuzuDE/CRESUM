@@ -10362,5 +10362,181 @@
     "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:supportedSizes/ObjectLiteralExpression/ArrayLiteralExpression",
     "kind": "internal",
     "reason": "Internal layout axis or widget size identifier. Size controls display numeric dimensions."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 83,
+    "text": "machine-hack-squat",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable exercise or equipment identifier for illustrated equipment; labels come from the localized catalog."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 83,
+    "text": "hack-squat-sled",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable exercise or equipment identifier for illustrated equipment; labels come from the localized catalog."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 84,
+    "text": "plate-loaded-v-squat",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable exercise or equipment identifier for illustrated equipment; labels come from the localized catalog."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 84,
+    "text": "plate-loaded-v-squat-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable exercise or equipment identifier for illustrated equipment; labels come from the localized catalog."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 85,
+    "text": "pendulum-squat-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable exercise or equipment identifier for illustrated equipment; labels come from the localized catalog."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 85,
+    "text": "pendulum-squat-apparatus",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable exercise or equipment identifier for illustrated equipment; labels come from the localized catalog."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 86,
+    "text": "lever-belt-squat",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable exercise or equipment identifier for illustrated equipment; labels come from the localized catalog."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 86,
+    "text": "lever-belt-squat-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable exercise or equipment identifier for illustrated equipment; labels come from the localized catalog."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 87,
+    "text": "assisted-pull-up",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable exercise or equipment identifier for illustrated equipment; labels come from the localized catalog."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 87,
+    "text": "assisted-pull-up-station",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable exercise or equipment identifier for illustrated equipment; labels come from the localized catalog."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 89,
+    "text": "plate-loaded-incline-chest-press",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable exercise or equipment identifier for illustrated equipment; labels come from the localized catalog."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 90,
+    "text": "plate-loaded-incline-chest-press-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable exercise or equipment identifier for illustrated equipment; labels come from the localized catalog."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 93,
+    "text": "plate-loaded-decline-chest-press",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable exercise or equipment identifier for illustrated equipment; labels come from the localized catalog."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 94,
+    "text": "plate-loaded-decline-chest-press-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable exercise or equipment identifier for illustrated equipment; labels come from the localized catalog."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 96,
+    "text": "Open High Pulley Tower",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical equipment name localized in the catalog for every registered language."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 97,
+    "text": "Hack Squat Sled",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical equipment name localized in the catalog for every registered language."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 98,
+    "text": "Plate-Loaded V-Squat Machine",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical equipment name localized in the catalog for every registered language."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 99,
+    "text": "Pendulum Squat Apparatus",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical equipment name localized in the catalog for every registered language."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 100,
+    "text": "Lever Belt Squat Machine",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical equipment name localized in the catalog for every registered language."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 101,
+    "text": "Assisted Pull-Up Machine",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical equipment name localized in the catalog for every registered language."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 104,
+    "text": "Plate-Loaded Incline Chest Press Machine",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical equipment name localized in the catalog for every registered language."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 108,
+    "text": "Plate-Loaded Decline Chest Press Machine",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical equipment name localized in the catalog for every registered language."
   }
 ]

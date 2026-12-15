@@ -648,6 +648,18 @@ export default {
     ],
   },
   equipment: {
+    'open-high-pulley-tower': ['Menara kabel terbuka dengan takal atas'],
+    'hack-squat-sled': ['Mesin hack squat'],
+    'plate-loaded-v-squat-machine': ['Mesin squat V'],
+    'pendulum-squat-apparatus': ['Mesin squat pendulum'],
+    'lever-belt-squat-machine': ['Mesin squat tali pinggang bertuil'],
+    'assisted-pull-up-station': ['Mesin pull-up berbantu'],
+    'plate-loaded-incline-chest-press-machine': [
+      'Mesin tekan dada condong ke atas dengan plat beban',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'Mesin tekan dada condong ke bawah dengan plat beban',
+    ],
     barbell: ['barbell', 'bar beban panjang'],
     dumbbell: ['dumbbell', 'dumbell', 'beban tangan'],
     bench: ['bench', 'bangku latihan'],

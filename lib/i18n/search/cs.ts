@@ -522,6 +522,18 @@ export default {
     ],
   },
   equipment: {
+    'open-high-pulley-tower': ['Otevřená věž s horní kladkou'],
+    'hack-squat-sled': ['Stroj na hacken dřep'],
+    'plate-loaded-v-squat-machine': ['Stroj na V-dřep'],
+    'pendulum-squat-apparatus': ['Stroj na kyvadlový dřep'],
+    'lever-belt-squat-machine': ['Pákový stroj na dřep s opaskem'],
+    'assisted-pull-up-station': ['Stroj na shyby s dopomocí'],
+    'plate-loaded-incline-chest-press-machine': [
+      'Kotoučový stroj na tlaky na šikmé lavici hlavou nahoru',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'Kotoučový stroj na tlaky na šikmé lavici hlavou dolů',
+    ],
     'ab-wheel': ['Posilovací kolečko'],
     'chest-supported-t-bar-row-machine': [
       'Přítahy T-osy s oporou hrudníku',

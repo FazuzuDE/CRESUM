@@ -696,6 +696,18 @@ export default {
     ],
   },
   equipment: {
+    'open-high-pulley-tower': ['اوپری چرخی والا کھلا کیبل ٹاور'],
+    'hack-squat-sled': ['ہیک اسکواٹ مشین'],
+    'plate-loaded-v-squat-machine': ['وی اسکواٹ مشین'],
+    'pendulum-squat-apparatus': ['پینڈولم اسکواٹ مشین'],
+    'lever-belt-squat-machine': ['لیور بیلٹ اسکواٹ مشین'],
+    'assisted-pull-up-station': ['معاون پل اپ مشین'],
+    'plate-loaded-incline-chest-press-machine': [
+      'وزنی پلیٹوں والی اوپری زاویے کی چیسٹ پریس مشین',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'وزنی پلیٹوں والی نچلے زاویے کی چیسٹ پریس مشین',
+    ],
     'ab-wheel': ['ایب وہیل'],
     'chest-supported-t-bar-row-machine': [
       'سینے کے سہارے ٹی بار رو',

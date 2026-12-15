@@ -248,4 +248,14 @@ export default {
     'قابلِ ترتیب پلی والا ایک کیبل ٹاور',
   'catalog.equipment.lat-pulldown-low-row-station':
     'لیٹ پل ڈاؤن اور لو کیبل رو کی مشترکہ مشین',
+  'catalog.equipment.open-high-pulley-tower': 'اوپری چرخی والا کھلا کیبل ٹاور',
+  'catalog.equipment.hack-squat-sled': 'ہیک اسکواٹ مشین',
+  'catalog.equipment.plate-loaded-v-squat-machine': 'وی اسکواٹ مشین',
+  'catalog.equipment.pendulum-squat-apparatus': 'پینڈولم اسکواٹ مشین',
+  'catalog.equipment.lever-belt-squat-machine': 'لیور بیلٹ اسکواٹ مشین',
+  'catalog.equipment.assisted-pull-up-station': 'معاون پل اپ مشین',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'وزنی پلیٹوں والی اوپری زاویے کی چیسٹ پریس مشین',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'وزنی پلیٹوں والی نچلے زاویے کی چیسٹ پریس مشین',
 } as const;

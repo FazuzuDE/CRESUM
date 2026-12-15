@@ -285,4 +285,16 @@ export default {
     'Единична кула с регулируем скрипец',
   'catalog.equipment.lat-pulldown-low-row-station':
     'Комбиниран уред за горен скрипец и гребане',
+  'catalog.equipment.open-high-pulley-tower':
+    'Открита кабелна колона с горен скрипец',
+  'catalog.equipment.hack-squat-sled': 'Машина за хак клек',
+  'catalog.equipment.plate-loaded-v-squat-machine': 'Машина за V-клек',
+  'catalog.equipment.pendulum-squat-apparatus': 'Машина за клек с махало',
+  'catalog.equipment.lever-belt-squat-machine': 'Машина за клек с колан и лост',
+  'catalog.equipment.assisted-pull-up-station':
+    'Машина за асистирани набирания',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'Наклонена нагоре преса за гърди с дискове',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'Наклонена надолу преса за гърди с дискове',
 } as const;

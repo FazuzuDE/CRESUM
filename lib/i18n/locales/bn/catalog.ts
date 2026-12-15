@@ -238,4 +238,14 @@ export default {
     'উচ্চতা বদলানো যায় এমন একক কেবল টাওয়ার',
   'catalog.equipment.lat-pulldown-low-row-station':
     'ল্যাট পুলডাউন ও লো কেবল রো স্টেশন',
+  'catalog.equipment.open-high-pulley-tower': 'ওপরের পুলিসহ খোলা কেবল টাওয়ার',
+  'catalog.equipment.hack-squat-sled': 'হ্যাক স্কোয়াট মেশিন',
+  'catalog.equipment.plate-loaded-v-squat-machine': 'ভি-স্কোয়াট মেশিন',
+  'catalog.equipment.pendulum-squat-apparatus': 'পেন্ডুলাম স্কোয়াট মেশিন',
+  'catalog.equipment.lever-belt-squat-machine': 'লিভার বেল্ট স্কোয়াট মেশিন',
+  'catalog.equipment.assisted-pull-up-station': 'সহায়তাযুক্ত পুল-আপ মেশিন',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'প্লেট-লোডেড ইনক্লাইন চেস্ট প্রেস মেশিন',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'প্লেট-লোডেড ডিক্লাইন চেস্ট প্রেস মেশিন',
 } as const;

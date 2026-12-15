@@ -8,21 +8,12 @@ type WordmarkPlacement = {
   strokeWidth: number;
 };
 
-// Matrices are measured on the corresponding approved 512 px artwork.
+// Only unbranded bitmaps need a vector overlay. The approved gray crossover
+// and combination station already include their exact reviewed wordmarks.
 const wordmarks: Readonly<Record<string, WordmarkPlacement>> = {
-  'bridged-high-cable-crossover': {
-    matrix: [0.44, -0.014, 0.016, 0.43, 323, 117],
-    stroke: '#e4e6e8',
-    strokeWidth: 4,
-  },
   'compact-dual-adjustable-cable-station': {
     matrix: [0, -0.65, 0.65, 0, 248.2, 325.15],
     stroke: '#e4e6e8',
-    strokeWidth: 3.7,
-  },
-  'lat-pulldown-low-row-station': {
-    matrix: [0, -0.7, 0.7, 0, 313.6, 303.7],
-    stroke: '#d5d9dc',
     strokeWidth: 3.7,
   },
 };

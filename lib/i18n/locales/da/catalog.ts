@@ -255,4 +255,15 @@ export default {
     'Enkelt kabeltårn med justerbar trisse',
   'catalog.equipment.lat-pulldown-low-row-station':
     'Kombineret maskine til nedtræk og siddende kabelroning',
+  'catalog.equipment.open-high-pulley-tower': 'Åbent kabeltårn med høj trisse',
+  'catalog.equipment.hack-squat-sled': 'Hack squat-maskine',
+  'catalog.equipment.plate-loaded-v-squat-machine': 'V-squatmaskine',
+  'catalog.equipment.pendulum-squat-apparatus': 'Pendul-squatmaskine',
+  'catalog.equipment.lever-belt-squat-machine': 'Bæltesquatmaskine med vægtarm',
+  'catalog.equipment.assisted-pull-up-station':
+    'Maskine til assisterede pull-ups',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'Skivebelastet skrå brystpresmaskine',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'Skivebelastet brystpresmaskine med negativ hældning',
 } as const;

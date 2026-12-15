@@ -275,4 +275,16 @@ export default {
     'Enkele kabeltoren met verstelbare katrol',
   'catalog.equipment.lat-pulldown-low-row-station':
     'Combinatietoestel voor lat pulldown en zittend kabelroeien',
+  'catalog.equipment.open-high-pulley-tower': 'Open kabeltoren met hoge katrol',
+  'catalog.equipment.hack-squat-sled': 'Hack squat-toestel',
+  'catalog.equipment.plate-loaded-v-squat-machine': 'V-squat-toestel',
+  'catalog.equipment.pendulum-squat-apparatus': 'Pendulum squat-toestel',
+  'catalog.equipment.lever-belt-squat-machine':
+    'Belt squat-toestel met hefboom',
+  'catalog.equipment.assisted-pull-up-station':
+    'Toestel voor geassisteerde pull-ups',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'Schuin oplopende borstpers met gewichtsschijven',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'Schuin aflopende borstpers met gewichtsschijven',
 } as const;

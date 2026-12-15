@@ -513,6 +513,35 @@ export default {
     'lying-barbell-triceps-extension': ['Stirndrücken', 'French Press liegend'],
   },
   equipment: {
+    'open-high-pulley-tower': [
+      'Offener Kabelzugturm mit oberer Rolle',
+      'Offene obere Zugstation',
+    ],
+    'hack-squat-sled': [
+      'Hackenschmidt-Kniebeugenmaschine',
+      'Hackenschmidt-Maschine',
+    ],
+    'plate-loaded-v-squat-machine': ['V-Squat-Maschine', 'V-Kniebeugegerät'],
+    'pendulum-squat-apparatus': [
+      'Pendel-Kniebeugenmaschine',
+      'Pendulum-Squat-Maschine',
+    ],
+    'lever-belt-squat-machine': [
+      'Belt-Squat-Maschine mit Hebel',
+      'Hebel-Gürtelkniebeugengerät',
+    ],
+    'assisted-pull-up-station': [
+      'Klimmzugmaschine mit Unterstützung',
+      'Klimmzuggerät mit Gegengewicht',
+    ],
+    'plate-loaded-incline-chest-press-machine': [
+      'Schrägbrustpresse mit Gewichtsscheiben',
+      'Scheibenbeladene Schrägbrustpresse',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'Negativ-Brustpresse mit Gewichtsscheiben',
+      'Scheibenbeladene Negativ-Brustpresse',
+    ],
     'ab-wheel': ['Bauchroller'],
     'chest-supported-t-bar-row-machine': [
       'T-Bar-Rudern mit Brustauflage',

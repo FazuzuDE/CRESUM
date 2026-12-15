@@ -464,6 +464,18 @@ export default {
     ],
   },
   equipment: {
+    'open-high-pulley-tower': ['Torre aperta con puleggia alta'],
+    'hack-squat-sled': ['Macchina per hack squat'],
+    'plate-loaded-v-squat-machine': ['Macchina per V squat'],
+    'pendulum-squat-apparatus': ['Macchina per pendulum squat'],
+    'lever-belt-squat-machine': ['Macchina per belt squat a leva'],
+    'assisted-pull-up-station': ['Macchina per trazioni assistite'],
+    'plate-loaded-incline-chest-press-machine': [
+      'Chest press inclinata a dischi',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'Chest press declinata a dischi',
+    ],
     'ab-wheel': ['Ruota per addominali'],
     'chest-supported-t-bar-row-machine': [
       'Rematore a T con appoggio al petto',

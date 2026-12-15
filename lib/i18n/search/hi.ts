@@ -585,6 +585,18 @@ export default {
   },
 
   equipment: {
+    'open-high-pulley-tower': ['ऊपरी पुली वाला खुला केबल टावर'],
+    'hack-squat-sled': ['हैक स्क्वाट मशीन'],
+    'plate-loaded-v-squat-machine': ['वी-स्क्वाट मशीन'],
+    'pendulum-squat-apparatus': ['पेंडुलम स्क्वाट मशीन'],
+    'lever-belt-squat-machine': ['लीवर बेल्ट स्क्वाट मशीन'],
+    'assisted-pull-up-station': ['सहायता वाली पुल-अप मशीन'],
+    'plate-loaded-incline-chest-press-machine': [
+      'प्लेट वाली इंक्लाइन चेस्ट प्रेस मशीन',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'प्लेट वाली डिक्लाइन चेस्ट प्रेस मशीन',
+    ],
     'ab-wheel': ['एब व्हील'],
     'chest-supported-t-bar-row-machine': [
       'चेस्ट सपोर्टेड टी-बार रो',

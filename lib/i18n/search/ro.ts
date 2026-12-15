@@ -694,6 +694,20 @@ export default {
     ],
   },
   equipment: {
+    'open-high-pulley-tower': ['Turn deschis cu scripete superior'],
+    'hack-squat-sled': ['Aparat pentru genuflexiuni hack'],
+    'plate-loaded-v-squat-machine': ['Aparat pentru genuflexiuni în V'],
+    'pendulum-squat-apparatus': ['Aparat pentru genuflexiuni cu pendul'],
+    'lever-belt-squat-machine': [
+      'Aparat cu pârghie pentru genuflexiuni cu centură',
+    ],
+    'assisted-pull-up-station': ['Aparat pentru tracțiuni asistate'],
+    'plate-loaded-incline-chest-press-machine': [
+      'Aparat pentru împins înclinat la piept cu discuri',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'Aparat pentru împins declinat la piept cu discuri',
+    ],
     'ab-wheel': ['roată de abdomene', 'rolă pentru abdomen'],
     'chest-supported-t-bar-row-machine': [
       'aparat pentru ramat T cu suport la piept',

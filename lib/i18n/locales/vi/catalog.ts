@@ -247,4 +247,15 @@ export default {
     'Trụ cáp đơn có ròng rọc chỉnh độ cao',
   'catalog.equipment.lat-pulldown-low-row-station':
     'Máy kết hợp kéo xô và kéo cáp thấp ngồi',
+  'catalog.equipment.open-high-pulley-tower':
+    'Trụ cáp khung hở có ròng rọc cao',
+  'catalog.equipment.hack-squat-sled': 'Máy hack squat',
+  'catalog.equipment.plate-loaded-v-squat-machine': 'Máy squat chữ V',
+  'catalog.equipment.pendulum-squat-apparatus': 'Máy squat con lắc',
+  'catalog.equipment.lever-belt-squat-machine': 'Máy squat đai đòn bẩy',
+  'catalog.equipment.assisted-pull-up-station': 'Máy hỗ trợ kéo xà đơn',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'Máy đẩy ngực dốc lên lắp đĩa tạ',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'Máy đẩy ngực dốc xuống lắp đĩa tạ',
 } as const;

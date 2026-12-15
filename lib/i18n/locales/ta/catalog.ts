@@ -249,4 +249,16 @@ export default {
     'உயரம் மாற்றக்கூடிய புல்லியுடன் ஒற்றைக் கேபிள் கோபுரம்',
   'catalog.equipment.lat-pulldown-low-row-station':
     'லாட் புல்டவுன் மற்றும் கீழ் கேபிள் ரோ இயந்திரம்',
+  'catalog.equipment.open-high-pulley-tower':
+    'மேல்க் கப்பியுள்ள திறந்த கேபிள் கோபுரம்',
+  'catalog.equipment.hack-squat-sled': 'ஹாக் ஸ்குவாட் இயந்திரம்',
+  'catalog.equipment.plate-loaded-v-squat-machine': 'வி ஸ்குவாட் இயந்திரம்',
+  'catalog.equipment.pendulum-squat-apparatus': 'பெண்டுலம் ஸ்குவாட் இயந்திரம்',
+  'catalog.equipment.lever-belt-squat-machine': 'நெம்புகோல் பெல்ட் ஸ்குவாட் இயந்திரம்',
+  'catalog.equipment.assisted-pull-up-station':
+    'உதவியுடன் புல்-அப் செய்யும் இயந்திரம்',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'எடைத்தட்டுகள் கொண்ட மேல்சாய்வு மார்பு அழுத்த இயந்திரம்',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'எடைத்தட்டுகள் கொண்ட கீழ்சாய்வு மார்பு அழுத்த இயந்திரம்',
 } as const;
