@@ -9,6 +9,7 @@ import hr from './hr';
 import srCyrl from './sr-Cyrl';
 import srLatn from './sr-Latn';
 import et from './et';
+import lv from './lv';
 import sl from './sl';
 import lt from './lt';
 import bg from './bg';
@@ -72,6 +73,7 @@ export const searchAliases: Record<AppLocale, SearchAliasCatalog> = {
   'sr-Cyrl': srCyrl,
   'sr-Latn': srLatn,
   et,
+  lv,
   sl,
   lt,
   bg,

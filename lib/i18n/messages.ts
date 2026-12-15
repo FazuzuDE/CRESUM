@@ -418,6 +418,20 @@ import etProgress from './locales/et/progress';
 import etSharing from './locales/et/sharing';
 import etTechniqueContent from './locales/et/technique-content';
 import etWorkout from './locales/et/workout';
+import lvCatalog from './locales/lv/catalog';
+import lvCommon from './locales/lv/common';
+import lvEditor from './locales/lv/editor';
+import lvEquipment from './locales/lv/equipment';
+import lvHistory from './locales/lv/history';
+import lvHome from './locales/lv/home';
+import lvLibrary from './locales/lv/library';
+import lvOnboarding from './locales/lv/onboarding';
+import lvProfile from './locales/lv/profile';
+import lvProgramTechnique from './locales/lv/program-technique';
+import lvProgress from './locales/lv/progress';
+import lvSharing from './locales/lv/sharing';
+import lvTechniqueContent from './locales/lv/technique-content';
+import lvWorkout from './locales/lv/workout';
 import slCatalog from './locales/sl/catalog';
 import slCommon from './locales/sl/common';
 import slEditor from './locales/sl/editor';
@@ -1192,6 +1206,22 @@ const et = {
   ...etTechniqueContent,
   ...etWorkout,
 };
+const lv = {
+  ...lvCatalog,
+  ...lvCommon,
+  ...lvEditor,
+  ...lvEquipment,
+  ...lvHistory,
+  ...lvHome,
+  ...lvLibrary,
+  ...lvOnboarding,
+  ...lvProfile,
+  ...lvProgramTechnique,
+  ...lvProgress,
+  ...lvSharing,
+  ...lvTechniqueContent,
+  ...lvWorkout,
+};
 const sl = {
   ...slCatalog,
   ...slCommon,
@@ -1301,6 +1331,7 @@ export const catalogs = {
   'sr-Cyrl': srCyrl,
   'sr-Latn': srLatn,
   et,
+  lv,
   sl,
   lt,
   bg,

@@ -37,6 +37,7 @@ export const localeRegistry = {
     released: false,
   },
   el: { flag: '🇬🇷', nativeName: 'Ελληνικά', direction: 'ltr', released: false },
+  lv: { flag: '🇱🇻', nativeName: 'Latviešu', direction: 'ltr', released: false },
   et: { flag: '🇪🇪', nativeName: 'Eesti', direction: 'ltr', released: false },
   sl: {
     flag: '🇸🇮',

@@ -1,0 +1,38 @@
+{
+  "home.tonnes": {
+    "text": "{{value}} t",
+    "reason": "Intentional shared SI unit symbol or unit-only numeric pattern in Latvian."
+  },
+  "onboarding.cm": {
+    "text": "cm",
+    "reason": "Intentional shared SI unit symbol or unit-only numeric pattern in Latvian."
+  },
+  "onboarding.kg": {
+    "text": "kg",
+    "reason": "Intentional shared SI unit symbol or unit-only numeric pattern in Latvian."
+  },
+  "conflict.setValue": {
+    "text": "{{weight}} kg × {{reps}} · {{status}}",
+    "reason": "This is a locale-neutral numeric pattern with the SI unit kg; the status is supplied as a localized parameter."
+  },
+  "conflict.setValueBoth": {
+    "text": "{{weight}} kg × {{reps}} / {{other}} · {{status}}",
+    "reason": "This is a locale-neutral numeric pattern with the SI unit kg; the status is supplied as a localized parameter."
+  },
+  "progress.title": {
+    "text": "Progress",
+    "reason": "Progress is a standard Latvian noun and the intentional short label for training progress."
+  },
+  "progress.kg": {
+    "text": "kg",
+    "reason": "Intentional shared SI unit symbol or unit-only numeric pattern in Latvian."
+  },
+  "sharing.weight": {
+    "text": "{{weight}} kg",
+    "reason": "Intentional shared SI unit symbol or unit-only numeric pattern in Latvian."
+  },
+  "nav.progress": {
+    "text": "Progress",
+    "reason": "Progress is a standard Latvian noun and the intentional short label for training progress."
+  }
+}

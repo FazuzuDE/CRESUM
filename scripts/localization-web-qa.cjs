@@ -316,6 +316,7 @@ async function main() {
         const lithuanian = locale === 'lt';
         const slovenian = locale === 'sl';
         const estonian = locale === 'et';
+        const latvian = locale === 'lv';
         const portuguese = locale === 'pt-PT' || locale === 'pt-BR';
         const regionalLocale =
           bokmal ||
@@ -327,6 +328,7 @@ async function main() {
           slovak ||
           serbian ||
           estonian ||
+          latvian ||
           lithuanian ||
           slovenian ||
           bulgarian;
@@ -578,6 +580,7 @@ async function main() {
               bulgarian ||
               serbian ||
               estonian ||
+              latvian ||
               lithuanian ||
               slovenian
             ) {
@@ -590,6 +593,7 @@ async function main() {
               if (serbian) result.serbianDeviceLanguage = true;
               else if (slovenian) result.slovenianDeviceLanguage = true;
               else if (estonian) result.estonianDeviceLanguage = true;
+              else if (latvian) result.latvianDeviceLanguage = true;
               else if (lithuanian) result.lithuanianDeviceLanguage = true;
               else if (bulgarian) result.bulgarianDeviceLanguage = true;
               else result.slovakDeviceLanguage = true;
@@ -962,6 +966,7 @@ async function main() {
               serbian ||
               slovenian ||
               estonian ||
+              latvian ||
               lithuanian
             ) {
               await page.reload();
@@ -975,6 +980,7 @@ async function main() {
                 result.slovenianSettingsSelectionPersists = true;
               else if (estonian)
                 result.estonianSettingsSelectionPersists = true;
+              else if (latvian) result.latvianSettingsSelectionPersists = true;
               else if (lithuanian)
                 result.lithuanianSettingsSelectionPersists = true;
               else if (bulgarian)
@@ -1128,51 +1134,53 @@ async function main() {
                     ['GHD подизање', 'glute-ham-raise'],
                     ['obrnuti trbusnjak', 'bodyweight-floor-reverse-crunch'],
                   ]
-                : estonian
-                  ? [
-                      ['kükk', 'bodyweight-squat'],
-                      ['kukk', 'bodyweight-squat'],
-                      ['joutomme', 'barbell-deadlift'],
-                      ['Rumeenia jõutõmme', 'barbell-romanian-deadlift'],
-                      ['ühe jalaga jõutõmme', 'single-leg-dumbbell-rdl'],
-                      ['lamades surumine', 'barbell-bench-press'],
-                    ]
-                  : lithuanian
+                : latvian
+                  ? [['pietupieni bez svara', 'bodyweight-squat']]
+                  : estonian
                     ? [
-                        ['mirties trauka', 'barbell-deadlift'],
-                        [
-                          'rumuniska trauka su stanga',
-                          'barbell-romanian-deadlift',
-                        ],
-                        [
-                          'rumuniska mirties trauka viena koja su hanteliais',
-                          'single-leg-dumbbell-rdl',
-                        ],
-                        ['stangos spaudimas gulint', 'barbell-bench-press'],
-                        [
-                          'pritupimas su stanga ant peciu',
-                          'barbell-back-squat',
-                        ],
+                        ['kükk', 'bodyweight-squat'],
+                        ['kukk', 'bodyweight-squat'],
+                        ['joutomme', 'barbell-deadlift'],
+                        ['Rumeenia jõutõmme', 'barbell-romanian-deadlift'],
+                        ['ühe jalaga jõutõmme', 'single-leg-dumbbell-rdl'],
+                        ['lamades surumine', 'barbell-bench-press'],
                       ]
-                    : slovenian
+                    : lithuanian
                       ? [
-                          ['počepi', 'bodyweight-squat'],
-                          ['pocepi', 'bodyweight-squat'],
-                          ['bolgarski pocepi', 'bulgarian-split-squat'],
+                          ['mirties trauka', 'barbell-deadlift'],
                           [
-                            'potisk s palico na ravni klopi',
-                            'barbell-bench-press',
+                            'rumuniska trauka su stanga',
+                            'barbell-romanian-deadlift',
                           ],
                           [
-                            'posevni potisk s palico',
-                            'incline-barbell-bench-press',
+                            'rumuniska mirties trauka viena koja su hanteliais',
+                            'single-leg-dumbbell-rdl',
                           ],
+                          ['stangos spaudimas gulint', 'barbell-bench-press'],
                           [
-                            'obratni trebusnjaki',
-                            'bodyweight-floor-reverse-crunch',
+                            'pritupimas su stanga ant peciu',
+                            'barbell-back-squat',
                           ],
                         ]
-                      : queries;
+                      : slovenian
+                        ? [
+                            ['počepi', 'bodyweight-squat'],
+                            ['pocepi', 'bodyweight-squat'],
+                            ['bolgarski pocepi', 'bulgarian-split-squat'],
+                            [
+                              'potisk s palico na ravni klopi',
+                              'barbell-bench-press',
+                            ],
+                            [
+                              'posevni potisk s palico',
+                              'incline-barbell-bench-press',
+                            ],
+                            [
+                              'obratni trebusnjaki',
+                              'bodyweight-floor-reverse-crunch',
+                            ],
+                          ]
+                        : queries;
               for (const [term, exercise] of localizedQueries) {
                 await query.fill(term);
                 await page
@@ -1193,6 +1201,7 @@ async function main() {
               else if (serbian) result.serbianOfflineSearch = true;
               else if (slovenian) result.slovenianOfflineSearch = true;
               else if (estonian) result.estonianOfflineSearch = true;
+              else if (latvian) result.latvianOfflineSearch = true;
               else if (lithuanian) result.lithuanianOfflineSearch = true;
               else if (bulgarian) result.bulgarianOfflineSearch = true;
               else if (slovak) result.slovakOfflineSearch = true;
@@ -1524,6 +1533,7 @@ async function main() {
               'sr-Latn',
               'lt',
               'et',
+              'lv',
               'sl',
             ].includes(locale)
               ? 62.5
@@ -1543,6 +1553,7 @@ async function main() {
               serbian ||
               slovenian ||
               estonian ||
+              latvian ||
               lithuanian) &&
             width === 390;
           const weightInput =
@@ -1571,6 +1582,7 @@ async function main() {
                 serbian ||
                 slovenian ||
                 estonian ||
+                latvian ||
                 lithuanian) &&
                 asciiDigitCase
                 ? '62.5'
@@ -1587,6 +1599,7 @@ async function main() {
             else if (serbian) result.serbianInput = input;
             else if (slovenian) result.slovenianInput = input;
             else if (estonian) result.estonianInput = input;
+            else if (latvian) result.latvianInput = input;
             else if (lithuanian) result.lithuanianInput = input;
             else if (bulgarian) result.bulgarianInput = input;
             else result.portugueseInput = input;
@@ -1892,6 +1905,7 @@ async function main() {
             bulgarian ||
             serbian ||
             estonian ||
+            latvian ||
             lithuanian ||
             slovenian
           ) {
@@ -1926,6 +1940,7 @@ async function main() {
             if (serbian) result.serbianWrappedExport = true;
             else if (slovenian) result.slovenianWrappedExport = true;
             else if (estonian) result.estonianWrappedExport = true;
+            else if (latvian) result.latvianWrappedExport = true;
             else if (lithuanian) result.lithuanianWrappedExport = true;
             else if (bulgarian) result.bulgarianWrappedExport = true;
             else if (slovak) result.slovakWrappedExport = true;

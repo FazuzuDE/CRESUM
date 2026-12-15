@@ -1,0 +1,322 @@
+export default {
+  'wrapped.asOf': 'Stāvoklis uz {{date}}',
+  'wrapped.export': 'Eksportēt kartīti',
+  'activity.title': 'Aktivitātes pēc veida',
+  'activity.strength': 'Spēka treniņi',
+  'activity.cardio': 'Kardio treniņi',
+  'activity.duration': 'Reģistrētais ilgums: {{time}}',
+  'activity.unknown': 'Neklasificētas sērijas: {{count, number}}',
+  'catalog.muscle.pectoralis-major-clavicular':
+    'Lielā krūšu muskuļa atslēgkaula daļa',
+  'catalog.muscle.pectoralis-major-sternocostal':
+    'Lielā krūšu muskuļa krūšu kaula un ribu daļa',
+  'catalog.muscle.gluteus-maximus': 'Lielais sēžas muskulis',
+  'catalog.muscle.external-obliques': 'Vēdera ārējie slīpie muskuļi',
+  'catalog.muscle.rhomboids': 'Rombveida muskuļi',
+  'catalog.muscle.trapezius-middle': 'Trapecveida muskuļa vidusdaļa',
+  'catalog.muscle.infraspinatus': 'Zemšķautnes muskulis',
+  'muscle.action.rhomboids': 'Velk lāpstiņas mugurkaula virzienā.',
+  'muscle.action.trapezius-middle': 'Palīdz savilkt lāpstiņas kopā.',
+  'muscle.action.infraspinatus': 'Pagriež augšdelmu uz āru.',
+  'catalog.muscle.gluteus-medius': 'Vidējais sēžas muskulis',
+  'catalog.muscle.gluteus-minimus': 'Mazais sēžas muskulis',
+  'catalog.muscle.tensor-fasciae-latae':
+    'Platās fascijas sasprindzinātājmuskulis',
+  'catalog.muscle.gluteus-maximus-upper':
+    'Lielā sēžas muskuļa augšējās šķiedras',
+  'muscle.action.gluteus-medius':
+    'Virza augšstilbu uz sāniem gūžas locītavā un palīdz stabilizēt iegurni.',
+  'muscle.action.gluteus-minimus':
+    'Palīdz virzīt augšstilbu uz sāniem un stabilizēt gūžu. Atrodas zem vidējā sēžas muskuļa.',
+  'muscle.action.tensor-fasciae-latae':
+    'Palīdz virzīt augšstilbu uz sāniem. Kartē iezīmēta tā redzamā zona augšstilba augšdaļas priekšpusē un ārmalā.',
+  'muscle.action.gluteus-maximus-upper':
+    'Var palīdzēt virzīt augšstilbu uz sāniem. Virsmas modelī redzams viss muskulis, bez atsevišķas šo šķiedru robežas.',
+  'muscle.guideExample': 'Vienas pabeigtas sērijas piemērs',
+  'muscle.guideNoSets': 'Pelēks nozīmē, ka nav reģistrētu sēriju',
+  'muscle.guideCount':
+    'Viena sērija var tikt ieskaitīta vairākiem muskuļiem atbilstoši to lomai vingrinājumā.',
+  'muscle.function': 'Muskuļa funkcija',
+  'muscle.periodHistory': 'Šajā periodā',
+  'muscle.action.chest':
+    'Spiešanas vingrinājumos virza augšdelmus uz priekšu un uz ķermeņa viduslīniju.',
+  'muscle.action.upper-back':
+    'Vilcienos muskuļi starp lāpstiņām palīdz tās savilkt kopā un stabilizēt.',
+  'muscle.action.lats': 'Vilcienos virza augšdelmus uz leju un atpakaļ.',
+  'muscle.action.traps':
+    'Dažādas trapecveida muskuļa daļas paceļ, pārvieto un stabilizē lāpstiņas.',
+  'muscle.action.front-delts':
+    'Paceļ roku uz priekšu un palīdz spiešanā virs galvas.',
+  'muscle.action.side-delts': 'Paceļ roku uz sāniem.',
+  'muscle.action.rear-delts': 'Vilcienos virza augšdelmu atpakaļ un uz sāniem.',
+  'muscle.action.biceps': 'Saliec elkoni un palīdz pagriezt plaukstu uz augšu.',
+  'muscle.action.triceps':
+    'Iztaisno elkoni spiešanas un roku iztaisnošanas vingrinājumos.',
+  'muscle.action.forearms':
+    'Palīdz noturēt rokturi un stabilizēt plaukstas locītavu.',
+  'muscle.action.abs': 'Saliec rumpi un palīdz to stabilizēt.',
+  'muscle.action.lower-back':
+    'Palīdz iztaisnot rumpi un to stabilizēt slodzes laikā.',
+  'muscle.action.glutes':
+    'Iztaisno gūžas locītavu un palīdz stabilizēt iegurni.',
+  'muscle.action.quadriceps':
+    'Iztaisno ceļa locītavu pietupienos un kāju iztaisnošanā.',
+  'muscle.action.hamstrings':
+    'Saliec ceļa locītavu un palīdz iztaisnot gūžas locītavu.',
+  'muscle.action.calves': 'Paceļ papēdi, virzot pēdu uz leju.',
+  'muscle.action.adductors':
+    'Velk augšstilbu uz ķermeņa viduslīniju un palīdz stabilizēt gūžas.',
+  'muscle.discover': 'Atrast vingrinājumus',
+  'muscle.choose': 'Izvēlies muskuļus',
+  'muscle.chooseHint': 'Atlasi muskuļus kartē vai sarakstā.',
+  'muscle.showExercises': 'Rādīt vingrinājumus',
+  'muscle.results': 'Vingrinājumi',
+  'muscle.matchAll': 'Visi atlasītie muskuļi',
+  'muscle.matchAny': 'Vismaz viens atlasītais muskulis',
+  'muscle.readMap': 'Kā lasīt karti',
+  'muscle.setsByMuscle': 'Sērijas pa muskuļiem',
+  'muscle.clearSelection': 'Notīrīt atlasi',
+  'muscle.shortMeaning':
+    'Krāsa norāda muskuļa lomu reģistrētajos vingrinājumos. Ja muskulim bija abas lomas, kartē rādīta galvenā.',
+  'muscle.catalogBasis':
+    'Meklēšanā izmanto CRESUM katalogā norādītās muskuļu lomas.',
+  'muscle.area.upper': 'Ķermeņa augšdaļa',
+  'muscle.area.core': 'Ķermeņa korsete',
+  'muscle.area.lower': 'Ķermeņa lejasdaļa',
+  'muscle.group.chest': 'Krūtis',
+  'muscle.group.arms': 'Rokas',
+  'muscle.group.back': 'Mugura',
+  'muscle.group.shoulders': 'Pleci',
+  'muscle.group.core': 'Ķermeņa korsete',
+  'muscle.group.hips': 'Gūžas',
+  'muscle.group.legs': 'Kājas',
+  'muscle.adductorRegion':
+    'Pievilcējmuskuļu iezīmējums rāda tikai atsevišķas redzamās zonas augšstilba iekšpusē. Robežas ir aptuvenas, dziļākās daļas nav parādītas.',
+  'muscle.rearDeltRegion':
+    'Aizmugurējās deltveida muskuļa daļas iezīmējums shematiski rāda pleca mugurējo zonu. Robeža ar vidējo daļu ir aptuvena.',
+  'muscle.upperBackProjection':
+    'Muguras augšdaļas iezīmējums ir shematiska projekcija zem trapecveida muskuļa, nevis precīza rombveida muskuļu kontūra.',
+  'volume.recentSummary': 'Jaunāko treniņu apjoms kilogramos: {{points}}',
+  'progress.title': 'Progress',
+  'progress.overview': 'Pārskats',
+  'progress.muscles': 'Muskuļi',
+  'progress.subtitle': 'Treniņu apjoms un aplēstie spēka rekordi',
+  'progress.periodGroup': 'Progresa periods',
+  'progress.periodAction': 'Progresa periods: {{period}}',
+  'progress.periodHint': 'Rādīt progresu periodā {{period}}',
+  'progress.period.1W': '1 ned.',
+  'progress.period.1M': '1 mēn.',
+  'progress.period.3M': '3 mēn.',
+  'progress.period.6M': '6 mēn.',
+  'progress.period.1Y': '1 g.',
+  'progress.period.ALL': 'VISS',
+  'progress.long.1W': '1 nedēļa',
+  'progress.long.1M': 'Pēdējās 30 dienas',
+  'progress.long.3M': '3 mēneši',
+  'progress.long.6M': '6 mēneši',
+  'progress.long.1Y': '1 gads',
+  'progress.long.ALL': 'Viss periods',
+  'progress.trainingVolume': 'Treniņu apjoms',
+  'progress.estimated': 'Aprēķinātais 1RM',
+  'progress.estimateContext': 'Eplija formula · pēc pabeigtajām sērijām',
+  'progress.excluded': 'Dažas saglabātās sērijas nevarēja iekļaut.',
+  'progress.noRecords': 'Šajā periodā nav aprēķinātu rekordu.',
+  'progress.topPR': 'LABĀKIE REKORDI',
+  'progress.kg': 'kg',
+  'progress.close': 'Aizvērt',
+  'progress.saving': 'Saglabā…',
+  'progress.vsPrevious': 'salīdzinot ar iepriekšējo periodu',
+  'progress.valueKg': '{{value}} {{weightUnit}}',
+  'progress.point': '{{name}}, {{date}}, {{value}} {{weightUnit}}',
+  'progress.bilateral': '{{reps}} kr. / {{other}} lab.',
+  'progress.loggedSet': '{{weight}} {{weightUnit}} × {{reps}}',
+  'progress.loggedBilateral':
+    '{{weight}} {{weightUnit}} × {{reps}} kr. / {{other}} lab.',
+  'muscle.map': 'Muskuļu karte',
+  'muscle.workout': 'Treniņš',
+  'muscle.seven': '7 dienas',
+  'muscle.four': '4 nedēļas',
+  'muscle.current': 'Pašreizējais treniņš',
+  'muscle.latest': 'Pēdējais pabeigtais treniņš',
+  'muscle.lastSeven': 'Pēdējās 7 dienas',
+  'muscle.lastFour': 'Pēdējās 4 nedēļas',
+  'muscle.primary': 'Galvenie',
+  'muscle.secondary': 'Palīgmuskuļi',
+  'muscle.neutral': 'Bez izcēluma',
+  'muscle.meaning':
+    'Kartē attēlotas shematiskas anatomiskās zonas, nevis izmērīta muskuļu aktivitāte vai atjaunošanās. Krāsa norāda muskuļa lomu, nevis slodzes intensitāti. Ja muskulim ir abas lomas, attēlo galveno.',
+  'muscle.coverage':
+    'Neitrālai zonai var nebūt piešķirta vieta kartē. Šīs muskuļu grupas vēl nav attēlotas: {{groups}}. To sēriju skaits ir redzams zemāk. Jostasvietas izcēlumi shematiski attēlo apvidus zem fascijas.',
+  'muscle.empty':
+    'Šajā periodā nav pabeigtu sēriju. Reģistrē sēriju, lai redzētu iesaistītos muskuļus.',
+  'muscle.basis':
+    'Dati balstīti uz pašreizējām vingrinājumu kataloga saitēm ar muskuļiem. Vienā sērijā var darboties vairāki muskuļi. Galveno un palīgmuskuļu sēriju skaitu rāda atsevišķi; tos nesummē. Vienu abām pusēm reģistrētu sēriju skaita vienreiz.',
+  'muscle.counts':
+    '{{primary, number}} galvenajā lomā · {{secondary, number}} palīglomā',
+  'muscle.row':
+    '{{name}} · {{primary, number}} galvenajā lomā · {{secondary, number}} palīglomā',
+  'muscle.rowA11y':
+    '{{name}}. Galvenajā lomā: {{primary, number}}. Palīglomā: {{secondary, number}}. Rādīt detalizētu informāciju.',
+  'muscle.contributing': 'Vingrinājumi, kuros muskulis iesaistīts',
+  'muscle.noSets':
+    'Šajā periodā nav pabeigtu sēriju, kas būtu sasaistītas ar šo muskuli.',
+  'muscle.showSets': 'Skatīt pabeigtās sērijas',
+  'muscle.hideSets': 'Paslēpt pabeigtās sērijas',
+  'muscle.setRole': '{{index, number}}. sērija · {{role}}',
+  'muscle.logged':
+    'Reģistrētais svars: {{weight}} {{weightUnit}} · Atkārtojumi: {{reps}}',
+  'muscle.front': 'Priekšpuse',
+  'muscle.back': 'Mugurpuse',
+  'volume.heading': 'TRENIŅU APJOMS',
+  'volume.noData': 'Nav datu',
+  'volume.noChange': 'Bez izmaiņām',
+  'volume.noComparison': 'Nav datu treniņu apjoma salīdzināšanai',
+  'volume.unchanged':
+    'Treniņu apjoms nav mainījies salīdzinājumā ar iepriekšējo periodu',
+  'volume.increased':
+    'Treniņu apjoms pieauga par {{amount}} {{weightUnit}} salīdzinājumā ar iepriekšējo periodu',
+  'volume.decreased':
+    'Treniņu apjoms samazinājās par {{amount}} {{weightUnit}} salīdzinājumā ar iepriekšējo periodu',
+  'volume.empty': 'Šajā periodā vēl nav treniņu.',
+  'volume.recent': 'Jaunākie treniņi · {{shown, number}} no {{total, number}}',
+  'volume.lastThirty': 'Pēdējās 30 dienas · {{weightUnit}}',
+  'volume.byWorkout': 'Apjoms pa treniņiem · {{weightUnit}}',
+  'volume.viewAll': 'Skatīt visus perioda treniņus: {{period}}',
+  'volume.listTitle': 'Treniņu apjomi',
+  'volume.close': 'Aizvērt treniņu apjomu sarakstu',
+  'chart.summary': '{{measure}} kilogramos: {{points}}',
+  'chart.scale': 'Skala kilogramos: {{measure}}',
+  'chart.title': 'Diagramma: {{measure}}',
+  'chart.curve': 'Līkne: {{measure}}',
+  'chart.curveSelected': 'Līkne ({{measure}}): {{point}}',
+  'chart.hint':
+    'Pieskaries līknei, lai atlasītu punktu ({{item}}). Velc uz augšu vai leju, lai mainītu atlasīto punktu ({{item}}).',
+  'chart.next': 'Nākamais punkts ({{item}})',
+  'chart.previous': 'Iepriekšējais punkts ({{item}})',
+  'chart.viewSelected': 'Skatīt atlasīto punktu ({{item}})',
+  'chart.workout': 'treniņš',
+  'chart.measurement': 'mērījums',
+  'chart.workoutVolume': 'Treniņa apjoms',
+  'chart.oneWorkout': 'Saglabāts viens treniņš; līkne vēl nav pieejama.',
+  'chart.point': '{{measure}}: {{point}}',
+  'series.point':
+    'Aprēķinātais 1RM: {{name}}, {{date}}, {{value}} {{weightUnit}}. Aprēķins no {{weight}} {{weightUnit}} × {{reps}}.',
+  'series.value': 'Aprēķins: {{value}} {{weightUnit}}',
+  'series.source': 'No {{weight}} {{weightUnit}} × {{reps}}',
+  'series.title': 'Aprēķinātais 1RM pa treniņiem',
+  'series.empty':
+    'Šim vingrinājumam nav aprēķinātā 1RM datu periodā: {{period}}.',
+  'series.one': 'Saglabāts viens aprēķins; tendence vēl nav redzama.',
+  'series.viewAll': 'Skatīt visus perioda aprēķinus: {{period}}',
+  'series.modalTitle': 'Aprēķinātais 1RM · {{period}}',
+  'series.close': 'Aizvērt aprēķinātā 1RM punktu sarakstu',
+  'stats.volume': 'Apjoms',
+  'stats.topWeight': 'Lielākais svars',
+  'stats.periodGroup': 'Vingrinājuma statistikas periods',
+  'stats.periodAction': 'Vingrinājuma periods: {{period}}',
+  'stats.metricGroup': 'Vingrinājuma statistikas rādītājs',
+  'stats.metricAction': 'Vingrinājuma rādītājs: {{metric}}',
+  'stats.comparisonUnavailable': 'Salīdzinājums nav pieejams',
+  'stats.noPrevious': 'Nav datu par iepriekšējo periodu',
+  'stats.volumeHelp': 'Pabeigto sēriju treniņu apjoms šajā periodā',
+  'stats.weightHelp': 'Lielākais šajā periodā reģistrētais svars',
+  'stats.estimateHelp': 'Labākais aprēķins katrā treniņā',
+  'stats.noEstimate':
+    '1RM nav pieejams sērijām ar atsevišķu uzskaiti katrai pusei vai bez ārējās slodzes. Izvēlies apjomu vai lielāko svaru.',
+  'stats.empty': 'Šim vingrinājumam šajā periodā nav pabeigtu sēriju.',
+  'stats.estimateNote':
+    'Aprēķins pēc Eplija formulas, nevis pārbaudīts maksimums. Sērijas ar atsevišķu uzskaiti katrai pusei vai bez ārējās slodzes nav iekļautas.',
+  'stats.tap': 'Pieskaries punktam, lai skatītu pabeigtās sērijas.',
+  'stats.workouts': 'Treniņi',
+  'stats.completed': 'Pabeigtās sērijas',
+  'stats.viewSets': 'Skatīt vingrinājuma «{{name}}» sērijas · {{id}}',
+  'stats.logged': 'Reģistrētās sērijas',
+  'stats.back': '‹ Statistika',
+  'stats.backA11y': 'Atpakaļ uz vingrinājuma statistiku',
+  'stats.source':
+    'No {{weight}} {{weightUnit}} × {{reps}} · aprēķins pēc Eplija formulas',
+  'stats.included': 'Iekļautas tikai šī vingrinājuma pabeigtās sērijas.',
+  'performance.title': 'Reģistrētie vingrinājumu rezultāti',
+  'performance.subtitle': 'Saglabātās pabeigtās sērijas · svars × atkārtojumi',
+  'performance.first':
+    'Pabeidz treniņu, lai redzētu reģistrētos vingrinājumu rezultātus.',
+  'performance.empty': 'Vēl nav derīgu pabeigtu vingrinājumu sēriju.',
+  'performance.chooseA11y': 'Izvēlies vingrinājumu, kura rezultātus skatīt',
+  'performance.choose': 'Izvēlēties vingrinājumu',
+  'performance.paired':
+    '1RM nav pieejams sērijām, kur kreisā un labā puse uzskaitīta atsevišķi. Rezultātos saglabājas dati par abām pusēm.',
+  'performance.zero':
+    '1RM nav pieejams sērijām bez ārējās slodzes. Ķermeņa svaru neuzskata par ārējo slodzi.',
+  'performance.noSets':
+    'Šim vingrinājumam nav reģistrētu sēriju periodā: {{period}}.',
+  'performance.viewSets': 'Skatīt reģistrētās sērijas',
+  'performance.loggedTitle': 'Reģistrētās sērijas · {{name}}',
+  'performance.closeSets': 'Aizvērt reģistrēto sēriju sarakstu',
+  'performance.selectorTitle': 'Treniņos veiktie vingrinājumi',
+  'performance.closeSelector': 'Aizvērt treniņos veikto vingrinājumu sarakstu',
+  'performance.search': 'Meklēt treniņos veiktos vingrinājumus',
+  'performance.noMatches': 'Nav atrasts neviens treniņos veikts vingrinājums.',
+  'performance.choice': 'Skatīt vingrinājuma «{{name}}» rezultātus',
+  'body.title': 'Ķermeņa svars',
+  'body.add': 'Pievienot mērījumu',
+  'body.recorded': 'Reģistrētie mērījumi · {{weightUnit}}',
+  'body.loadError':
+    'Saglabātie ķermeņa svara dati nav pieejami. Tavi mērījumi nav mainīti.',
+  'body.retry': 'Mēģināt vēlreiz ielādēt mērījumus',
+  'body.initial': 'Sākotnējais',
+  'body.current': 'Pašreizējais',
+  'body.change': '{{change}} {{weightUnit}} kopš pirmā mērījuma',
+  'body.empty':
+    'Pievieno pirmo mērījumu, lai sāktu sekot līdzi ķermeņa svaram.',
+  'body.point': '{{date}} · {{value}} {{weightUnit}}',
+  'body.one':
+    'Saglabāts viens mērījums. Pievieno vēl vienu, lai redzētu tendenci.',
+  'body.noPeriod':
+    'Nav mērījumu periodā: {{period}}. Iepriekšējie mērījumi ir saglabāti.',
+  'body.addCurrent': 'Pievieno pašreizējo mērījumu. {{date}}',
+  'body.input': 'Pašreizējais ķermeņa svars ({{weightUnit}})',
+  'body.save': 'Saglabāt mērījumu',
+  'body.invalid': 'Ievadi derīgu ķermeņa svaru diapazonā no 0 līdz 1000 kg.',
+  'body.saveError': 'Neizdevās saglabāt mērījumu. Mēģini vēlreiz.',
+  'muscle.completed': {
+    zero: 'Pabeigto sēriju skaits: {{count, number}}',
+    one: '{{count, number}} pabeigta sērija',
+    other: '{{count, number}} pabeigtas sērijas',
+  },
+  'muscle.unmapped': {
+    zero: 'Kartē nav parādītas {{count, number}} pabeigtās sērijas, kam katalogā nav atbilstības.',
+    one: '{{count, number}} pabeigta sērija nav sasaistīta katalogā un kartē nav redzama.',
+    other:
+      '{{count, number}} pabeigtas sērijas nav sasaistītas katalogā un kartē nav redzamas.',
+  },
+  'volume.workouts': {
+    zero: 'Periodā pabeigto treniņu skaits: {{count, number}} · {{period}}',
+    one: '{{count, number}} pabeigts treniņš · {{period}}',
+    other: '{{count, number}} pabeigti treniņi · {{period}}',
+  },
+  'volume.viewAllA11y': {
+    zero: 'Skatīt treniņu apjomus: {{count, number}} · {{period}}',
+    one: 'Skatīt {{count, number}} treniņa apjomu · {{period}}',
+    other: 'Skatīt visu {{count, number}} treniņu apjomus · {{period}}',
+  },
+  'volume.all': {
+    zero: 'Visi treniņi: {{count, number}} · {{period}}',
+    one: 'Visi treniņi: {{count, number}} · {{period}}',
+    other: 'Visi {{count, number}} treniņi · {{period}}',
+  },
+  'series.count': {
+    zero: 'Treniņu skaits: {{count, number}} · {{period}} · aprēķins {{weightUnit}}',
+    one: '{{count, number}} treniņš · {{period}} · aprēķins {{weightUnit}}',
+    other: '{{count, number}} treniņi · {{period}} · aprēķins {{weightUnit}}',
+  },
+  'series.viewAllA11y': {
+    zero: 'Skatīt aprēķinātā 1RM punktus: {{count, number}} · {{period}}',
+    one: 'Skatīt {{count, number}} aprēķinātā 1RM punktu · {{period}}',
+    other: 'Skatīt visus {{count, number}} aprēķinātā 1RM punktus · {{period}}',
+  },
+  'stats.trainingSets': {
+    zero: 'Treniņu apjoms · pabeigto sēriju skaits: {{count, number}}',
+    one: 'Treniņu apjoms · {{count, number}} pabeigta sērija',
+    other: 'Treniņu apjoms · {{count, number}} pabeigtas sērijas',
+  },
+} as const;
