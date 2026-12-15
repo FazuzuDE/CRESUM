@@ -245,4 +245,20 @@ export default {
     'Mesin pec deck gabungan dada dan bahu belakang',
   'catalog.equipment.seated-hip-abduction-machine':
     'Mesin abduksi pinggul duduk',
+  'catalog.equipment.seated-hip-adduction-machine':
+    'Mesin adduksi pinggul duduk',
+  'catalog.equipment.captains-chair-station':
+    'Captain’s chair dengan sandaran lengan',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'Mesin pullover duduk dengan pelat beban',
+  'catalog.equipment.plate-loaded-shrug-apparatus':
+    'Mesin shrug dengan pelat beban',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'Kabel crossover dengan dua katrol atas tetap',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'Stasiun kabel ganda ringkas dengan katrol yang dapat diatur',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'Menara kabel tunggal dengan katrol yang dapat diatur',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'Mesin kombinasi lat pulldown dan seated cable row',
 } as const;

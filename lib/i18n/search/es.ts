@@ -585,6 +585,37 @@ export default {
       'Máquina de abducción de cadera sentado',
       'Máquina abductora',
     ],
+    'seated-hip-adduction-machine': [
+      'Máquina de aducción de cadera sentado',
+      'Máquina aductora',
+    ],
+    'captains-chair-station': [
+      'Silla romana vertical con apoyabrazos',
+      'Estación de elevación de rodillas',
+    ],
+    'plate-loaded-pullover-machine': [
+      'Máquina de pullover sentado con discos',
+      'Pullover con discos',
+    ],
+    'plate-loaded-shrug-apparatus': [
+      'Máquina de encogimientos con discos',
+      'Máquina de encogimientos de hombros',
+    ],
+    'bridged-high-cable-crossover': [
+      'Cruce de poleas altas fijas',
+      'Crossover de poleas fijas superiores',
+    ],
+    'compact-dual-adjustable-cable-station': [
+      'Estación compacta de polea doble regulable',
+      'Entrenador funcional compacto',
+    ],
+    'single-adjustable-cable-tower': [
+      'Torre de polea regulable',
+      'Columna de polea ajustable',
+    ],
+    'lat-pulldown-low-row-station': [
+      'Estación de polea alta y baja para espalda',
+    ],
   },
   muscle: {
     chest: ['pecho', 'pectorales'],

@@ -562,6 +562,22 @@ export default {
     'ankle-strap': ['ayak bileği kayışı', 'bilek manşeti'],
     'convertible-pec-deck': ['Kombine göğüs ve arka omuz açış makinesi'],
     'seated-hip-abduction-machine': ['Oturarak kalça açma makinesi'],
+    'seated-hip-adduction-machine': ['Oturarak kalça kapama makinesi'],
+    'captains-chair-station': ['Ön kol destekli diz kaldırma istasyonu'],
+    'plate-loaded-pullover-machine': [
+      'Plaka ağırlıklı oturarak pullover makinesi',
+    ],
+    'plate-loaded-shrug-apparatus': ['Plaka ağırlıklı omuz silkme makinesi'],
+    'bridged-high-cable-crossover': [
+      'Çift sabit üst makaralı kablo çapraz istasyonu',
+    ],
+    'compact-dual-adjustable-cable-station': [
+      'Çift ayarlanabilir makaralı kompakt kablo istasyonu',
+    ],
+    'single-adjustable-cable-tower': [
+      'Ayarlanabilir makaralı tek kablo kulesi',
+    ],
+    'lat-pulldown-low-row-station': ['Üst ve alt makaralı sırt makinesi'],
   },
   muscle: {
     chest: ['göğüs', 'göğüs kasları'],

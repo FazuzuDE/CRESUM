@@ -9,8 +9,9 @@ import { useLocalization } from './LocalizationProvider';
 import { useWeightUnits } from './WeightUnitsProvider';
 import { useAppColors, createThemedStyles } from './AppThemeProvider';
 import { spacing, radius, typography } from '@/lib/theme';
-import { defaultExerciseEquipment } from '@/lib/exercise-equipment-catalog';
+import { illustratedExerciseEquipment } from '@/lib/exercise-equipment-catalog';
 import { catalogArtwork } from './equipmentArtwork';
+import { EquipmentThumbnail, equipmentWordmark } from './EquipmentThumbnail';
 import { findExercise } from '@/lib/exercise-library';
 import { formatDate, formatNumber, formatLocaleTag } from '@/lib/i18n/format';
 import { catalogLabel } from '@/lib/i18n/catalog';
@@ -85,19 +86,27 @@ const opaque = new Set([
   'rope',
   'vertical-leg-press-machine',
 ]);
+function equipmentArt(id: string) {
+  for (const key of illustratedExerciseEquipment(id)) {
+    const source = opaque.has(key) ? undefined : catalogArtwork[key];
+    if (source) return { id: key, source };
+  }
+  return undefined;
+}
 export function equipmentSource(id: string) {
-  return defaultExerciseEquipment(id)
-    .filter((key) => !opaque.has(key))
-    .map((key) => catalogArtwork[key])
-    .find(Boolean);
+  return equipmentArt(id)?.source;
 }
 export function MetricArt({ spec, size }: { spec: Metric; size: number }) {
   const c = useAppColors();
-  const src = spec.exercise
-    ? equipmentSource(spec.exercise)
-    : spec.kind === 'volume'
+  const item = spec.exercise ? equipmentArt(spec.exercise) : undefined;
+  if (item && equipmentWordmark(item.id)) {
+    return <EquipmentThumbnail id={item.id} source={item.source} size={size} />;
+  }
+  const src =
+    item?.source ??
+    (!spec.exercise && spec.kind === 'volume'
       ? require('../assets/widget-volume.webp')
-      : undefined;
+      : undefined);
   return src ? (
     <Image
       accessible={false}

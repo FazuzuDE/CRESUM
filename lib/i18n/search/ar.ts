@@ -662,6 +662,16 @@ export default {
     'ankle-strap': ['كف كاحل', 'حزام رجل'],
     'convertible-pec-deck': ['جهاز تفتيح الصدر والكتف الخلفي'],
     'seated-hip-abduction-machine': ['جهاز إبعاد الوركين جلوسًا'],
+    'seated-hip-adduction-machine': ['جهاز تقريب الوركين جلوسًا'],
+    'captains-chair-station': ['كرسي رفع الركبتين مع مسندي الساعدين'],
+    'plate-loaded-pullover-machine': ['جهاز البل أوفر جلوسًا بالأقراص'],
+    'plate-loaded-shrug-apparatus': ['جهاز هز الكتفين بالأقراص'],
+    'bridged-high-cable-crossover': ['جهاز كروس أوفر ببكرتين علويتين ثابتتين'],
+    'compact-dual-adjustable-cable-station': [
+      'محطة كابل مزدوجة مدمجة قابلة للضبط',
+    ],
+    'single-adjustable-cable-tower': ['برج كابل واحد ببكرة قابلة للضبط'],
+    'lat-pulldown-low-row-station': ['جهاز سحب علوي وسفلي'],
   },
   muscle: {
     chest: ['بنش', 'عضلات الصدر'],

@@ -256,4 +256,20 @@ export default {
     'Kombinirana naprava za razpiranje rok za prsi in zadnja ramena',
   'catalog.equipment.seated-hip-abduction-machine':
     'Naprava za sedeči odmik kolkov',
+  'catalog.equipment.seated-hip-adduction-machine':
+    'Naprava za sedeči primik kolkov',
+  'catalog.equipment.captains-chair-station':
+    'Stojalo za dvig kolen z oporo za podlakti',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'Naprava za sedeči pulover z utežnimi koluti',
+  'catalog.equipment.plate-loaded-shrug-apparatus':
+    'Naprava za dvig ramen z utežnimi koluti',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'Križna kabelska postaja z dvema fiksnima zgornjima škripcema',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'Kompaktna postaja z dvema nastavljivima škripcema',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'Enojni stolp z nastavljivim škripcem',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'Kombinirana naprava za vlečenje z zgornjega škripca in veslanje sede',
 } as const;

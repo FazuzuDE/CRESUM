@@ -235,4 +235,18 @@ export default {
     'تقريب الورك واقفًا بالكابل السفلي',
   'catalog.equipment.convertible-pec-deck': 'جهاز تفتيح الصدر والكتف الخلفي',
   'catalog.equipment.seated-hip-abduction-machine': 'جهاز إبعاد الوركين جلوسًا',
+  'catalog.equipment.seated-hip-adduction-machine': 'جهاز تقريب الوركين جلوسًا',
+  'catalog.equipment.captains-chair-station':
+    'كرسي رفع الركبتين مع مسندي الساعدين',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'جهاز البل أوفر جلوسًا بالأقراص',
+  'catalog.equipment.plate-loaded-shrug-apparatus': 'جهاز هز الكتفين بالأقراص',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'جهاز كروس أوفر ببكرتين علويتين ثابتتين',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'محطة كابل مزدوجة مدمجة قابلة للضبط',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'برج كابل واحد ببكرة قابلة للضبط',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'جهاز السحب العلوي والتجديف بالكابل السفلي',
 } as const;

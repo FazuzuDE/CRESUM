@@ -233,4 +233,18 @@ export default {
     'Khép hông đứng với cáp thấp',
   'catalog.equipment.convertible-pec-deck': 'Máy ép ngực và vai sau kết hợp',
   'catalog.equipment.seated-hip-abduction-machine': 'Máy ngồi dạng hông',
+  'catalog.equipment.seated-hip-adduction-machine': 'Máy ngồi khép hông',
+  'catalog.equipment.captains-chair-station':
+    'Ghế nâng gối có đệm tựa cẳng tay',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'Máy pullover ngồi lắp đĩa tạ',
+  'catalog.equipment.plate-loaded-shrug-apparatus': 'Máy nhún vai lắp đĩa tạ',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'Máy kéo cáp chéo có hai ròng rọc cao cố định',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'Trạm cáp đôi nhỏ gọn có ròng rọc điều chỉnh',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'Trụ cáp đơn có ròng rọc chỉnh độ cao',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'Máy kết hợp kéo xô và kéo cáp thấp ngồi',
 } as const;

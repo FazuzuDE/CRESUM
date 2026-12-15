@@ -223,4 +223,17 @@ export default {
   'catalog.exercise.standing-cable-hip-adduction': '스탠딩 케이블 고관절 내전',
   'catalog.equipment.convertible-pec-deck': '펙 덱 플라이·리어 델트 겸용 머신',
   'catalog.equipment.seated-hip-abduction-machine': '시티드 힙 어브덕션 머신',
+  'catalog.equipment.seated-hip-adduction-machine': '시티드 힙 어덕션 머신',
+  'catalog.equipment.captains-chair-station': '팔 받침이 있는 캡틴 체어',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    '플레이트 로드 시티드 풀오버 머신',
+  'catalog.equipment.plate-loaded-shrug-apparatus': '플레이트 로드 슈러그 머신',
+  'catalog.equipment.bridged-high-cable-crossover':
+    '상단 고정 풀리형 케이블 크로스오버',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    '콤팩트 높이 조절식 듀얼 케이블 머신',
+  'catalog.equipment.single-adjustable-cable-tower':
+    '높이 조절식 싱글 케이블 타워',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    '랫 풀다운·로우 케이블 로우 겸용 머신',
 } as const;

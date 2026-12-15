@@ -679,6 +679,18 @@ export default {
     'ankle-strap': ['ankelrem', 'vristrem', 'fotledsmanschett'],
     'convertible-pec-deck': ['Kombinerad pec deck för bröst och baksida axlar'],
     'seated-hip-abduction-machine': ['Maskin för sittande höftabduktion'],
+    'seated-hip-adduction-machine': ['Maskin för sittande höftadduktion'],
+    'captains-chair-station': ['Ställning för knälyft med underarmsstöd'],
+    'plate-loaded-pullover-machine': ['Skivbelastad sittande pullovermaskin'],
+    'plate-loaded-shrug-apparatus': ['Skivbelastad axelrycksmaskin'],
+    'bridged-high-cable-crossover': ['Kabelkryss med två fasta höga trissor'],
+    'compact-dual-adjustable-cable-station': [
+      'Kompakt dubbel kabelstation med justerbara trissor',
+    ],
+    'single-adjustable-cable-tower': ['Enkelt kabeltorn med justerbar trissa'],
+    'lat-pulldown-low-row-station': [
+      'Latsdrags- och roddmaskin med övre och nedre kabel',
+    ],
   },
   muscle: {
     chest: ['bröst', 'pectoralis', 'bröstmuskel'],

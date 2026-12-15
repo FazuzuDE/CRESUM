@@ -583,6 +583,22 @@ export default {
       'Maszyna łączona typu pec deck na klatkę i tył barków',
     ],
     'seated-hip-abduction-machine': ['Maszyna do odwodzenia bioder siedząc'],
+    'seated-hip-adduction-machine': ['Maszyna do przywodzenia bioder siedząc'],
+    'captains-chair-station': [
+      'Stojak do unoszenia kolan z podpórkami pod przedramiona',
+    ],
+    'plate-loaded-pullover-machine': [
+      'Maszyna na talerze do przenoszenia ramion siedząc',
+    ],
+    'plate-loaded-shrug-apparatus': ['Maszyna na talerze do szrugsów'],
+    'bridged-high-cable-crossover': ['Brama z dwoma stałymi górnymi wyciągami'],
+    'compact-dual-adjustable-cable-station': [
+      'Kompaktowy podwójny wyciąg z regulacją',
+    ],
+    'single-adjustable-cable-tower': [
+      'Pojedynczy wyciąg z regulacją wysokości bloczka',
+    ],
+    'lat-pulldown-low-row-station': ['Wyciąg górny i dolny do ćwiczeń pleców'],
   },
   muscle: {
     chest: ['klata', 'klatka'],

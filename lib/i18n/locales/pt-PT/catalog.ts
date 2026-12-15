@@ -262,4 +262,20 @@ export default {
     'Máquina combinada de peitoral e deltoide posterior',
   'catalog.equipment.seated-hip-abduction-machine':
     'Máquina de abdução da anca sentado',
+  'catalog.equipment.seated-hip-adduction-machine':
+    'Máquina de adução da anca sentado',
+  'catalog.equipment.captains-chair-station':
+    'Cadeira romana vertical com apoios de antebraço',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'Máquina de pullover sentado com discos',
+  'catalog.equipment.plate-loaded-shrug-apparatus':
+    'Máquina de encolhimento de ombros com discos',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'Crossover com duas polias altas fixas',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'Estação compacta de polia dupla regulável',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'Torre de cabo com polia regulável',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'Máquina combinada de puxada alta e remo em polia baixa',
 } as const;

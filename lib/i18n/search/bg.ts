@@ -874,6 +874,24 @@ export default {
     ],
     'convertible-pec-deck': ['Комбинирана машина за пек-дек и задно рамо'],
     'seated-hip-abduction-machine': ['Машина за отвеждане на бедрата от седеж'],
+    'seated-hip-adduction-machine': [
+      'Машина за привеждане на бедрата от седеж',
+    ],
+    'captains-chair-station': [
+      'Стойка за повдигане на коленете с опора за лакти',
+    ],
+    'plate-loaded-pullover-machine': ['Машина за пулоувър от седеж с дискове'],
+    'plate-loaded-shrug-apparatus': [
+      'Машина за повдигане на раменете с дискове',
+    ],
+    'bridged-high-cable-crossover': [
+      'Кросоувър с два фиксирани горни скрипеца',
+    ],
+    'compact-dual-adjustable-cable-station': [
+      'Компактна двойна станция с регулируеми скрипци',
+    ],
+    'single-adjustable-cable-tower': ['Единична кула с регулируем скрипец'],
+    'lat-pulldown-low-row-station': ['Уред с горен и долен скрипец'],
   },
   muscle: {
     chest: ['гръдни мускули', 'пекторали', 'гръден мускул'],

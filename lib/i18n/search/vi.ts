@@ -705,6 +705,18 @@ export default {
     'ankle-strap': ['đai mắt cá', 'dây đeo cổ chân'],
     'convertible-pec-deck': ['Máy ép ngực và vai sau kết hợp'],
     'seated-hip-abduction-machine': ['Máy ngồi dạng hông'],
+    'seated-hip-adduction-machine': ['Máy ngồi khép hông'],
+    'captains-chair-station': ['Ghế nâng gối có đệm tựa cẳng tay'],
+    'plate-loaded-pullover-machine': ['Máy pullover ngồi lắp đĩa tạ'],
+    'plate-loaded-shrug-apparatus': ['Máy nhún vai lắp đĩa tạ'],
+    'bridged-high-cable-crossover': [
+      'Máy kéo cáp chéo có hai ròng rọc cao cố định',
+    ],
+    'compact-dual-adjustable-cable-station': [
+      'Trạm cáp đôi nhỏ gọn có ròng rọc điều chỉnh',
+    ],
+    'single-adjustable-cable-tower': ['Trụ cáp đơn có ròng rọc chỉnh độ cao'],
+    'lat-pulldown-low-row-station': ['Máy tập lưng có ròng rọc trên và dưới'],
   },
   muscle: {
     chest: ['cơ ngực', 'ngực'],

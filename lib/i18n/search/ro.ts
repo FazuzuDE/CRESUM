@@ -801,6 +801,28 @@ export default {
     'seated-hip-abduction-machine': [
       'Aparat de abducție a șoldurilor din șezut',
     ],
+    'seated-hip-adduction-machine': [
+      'Aparat de adducție a șoldurilor din șezut',
+    ],
+    'captains-chair-station': [
+      'Stație de ridicare a genunchilor cu suport pentru antebrațe',
+    ],
+    'plate-loaded-pullover-machine': [
+      'Aparat pentru pullover din șezut cu discuri',
+    ],
+    'plate-loaded-shrug-apparatus': [
+      'Aparat pentru ridicarea umerilor cu discuri',
+    ],
+    'bridged-high-cable-crossover': [
+      'Stație crossover cu doi scripeți superiori ficși',
+    ],
+    'compact-dual-adjustable-cable-station': [
+      'Stație compactă cu doi scripeți reglabili',
+    ],
+    'single-adjustable-cable-tower': ['Turn cu scripete reglabil'],
+    'lat-pulldown-low-row-station': [
+      'Aparat cu scripete superior și inferior pentru spate',
+    ],
   },
   muscle: {
     chest: ['pectoral', 'mușchi pectorali'],

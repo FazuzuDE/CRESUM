@@ -261,4 +261,20 @@ export default {
     'Pec deck combiné pectoraux et deltoïdes postérieurs',
   'catalog.equipment.seated-hip-abduction-machine':
     'Machine d’abduction des hanches assis',
+  'catalog.equipment.seated-hip-adduction-machine':
+    'Machine d’adduction des hanches assis',
+  'catalog.equipment.captains-chair-station':
+    'Chaise romaine verticale à appuis d’avant-bras',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'Machine de pull-over assis à disques',
+  'catalog.equipment.plate-loaded-shrug-apparatus':
+    'Machine de haussements d’épaules à disques',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'Poulie vis-à-vis à deux sorties hautes fixes',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'Station compacte à deux poulies réglables',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'Colonne à poulie réglable',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'Combiné de tirage vertical et de rowing à poulie basse',
 } as const;

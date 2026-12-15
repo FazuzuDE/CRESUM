@@ -606,6 +606,36 @@ export default {
       'Sitzende Hüftabduktorenmaschine',
       'Abduktoren-Gerät',
     ],
+    'seated-hip-adduction-machine': [
+      'Sitzende Hüftadduktorenmaschine',
+      'Adduktoren-Gerät',
+    ],
+    'captains-chair-station': [
+      'Captain’s Chair mit Unterarmauflagen',
+      'Kniehebestation mit Armpolstern',
+    ],
+    'plate-loaded-pullover-machine': [
+      'Sitzende Pullover-Maschine mit Gewichtsscheiben',
+      'Überzugmaschine mit Scheiben',
+    ],
+    'plate-loaded-shrug-apparatus': [
+      'Schulterheben-Maschine mit Gewichtsscheiben',
+      'Scheibenbeladenes Gerät zum Schulterheben',
+    ],
+    'bridged-high-cable-crossover': [
+      'Kabelcrossover mit zwei festen oberen Rollen',
+      'Fixer oberer Doppelkabelzug',
+    ],
+    'compact-dual-adjustable-cable-station': [
+      'Kompakter doppelter Kabelzug mit verstellbaren Rollen',
+      'Kompakter Doppel-Seilzug',
+    ],
+    'single-adjustable-cable-tower': [
+      'Einzelner Kabelturm mit höhenverstellbarer Rolle',
+      'Einzel-Kabelzug',
+      'Verstellbarer Seilzugturm',
+    ],
+    'lat-pulldown-low-row-station': ['Latzug-Ruder-Kombigerät'],
   },
   muscle: {
     chest: ['Brust', 'Brustmuskeln'],

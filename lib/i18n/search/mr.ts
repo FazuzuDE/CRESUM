@@ -627,6 +627,16 @@ export default {
     'ankle-strap': ['घोट्याचा पट्टा', 'अँकल कफ'],
     'convertible-pec-deck': ['चेस्ट फ्लाय आणि रिअर डेल्टचे संयुक्त मशीन'],
     'seated-hip-abduction-machine': ['बसून कूल्हे बाहेर नेण्याचे मशीन'],
+    'seated-hip-adduction-machine': ['बसून कूल्हे आत आणण्याचे मशीन'],
+    'captains-chair-station': ['हात टेकवून गुडघे उचलण्याची कॅप्टन चेअर'],
+    'plate-loaded-pullover-machine': ['बसून प्लेट लावण्याचे पुलओव्हर मशीन'],
+    'plate-loaded-shrug-apparatus': ['प्लेट लावण्याचे श्रग मशीन'],
+    'bridged-high-cable-crossover': ['दोन स्थिर वरच्या पुलींचा केबल क्रॉसओव्हर'],
+    'compact-dual-adjustable-cable-station': [
+      'दोन समायोज्य पुलींचे कॉम्पॅक्ट केबल स्टेशन',
+    ],
+    'single-adjustable-cable-tower': ['उंची बदलता येणाऱ्या पुलीसह एक केबल टॉवर'],
+    'lat-pulldown-low-row-station': ['वरच्या आणि खालच्या पुलीचे पाठीचे मशीन'],
   },
   muscle: {
     chest: ['छाती', 'चेस्ट', 'पेक्स'],

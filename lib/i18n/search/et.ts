@@ -866,5 +866,17 @@ export default {
       'Rinna ja tagumise deltalihase kombineeritud trenažöör',
     ],
     'seated-hip-abduction-machine': ['Istudes puusa eemaldamise trenažöör'],
+    'seated-hip-adduction-machine': ['Istudes puusa lähendamise trenažöör'],
+    'captains-chair-station': ['Küünarvarretoega põlvetõstejaam'],
+    'plate-loaded-pullover-machine': ['Istudes pullover’i trenažöör ketastega'],
+    'plate-loaded-shrug-apparatus': ['Õlakehituste trenažöör ketastega'],
+    'bridged-high-cable-crossover': [
+      'Krossplokk kahe fikseeritud ülemise plokiga',
+    ],
+    'compact-dual-adjustable-cable-station': [
+      'Kompaktne kahe reguleeritava plokiga trossijaam',
+    ],
+    'single-adjustable-cable-tower': ['Üks reguleeritava plokiga trossitorn'],
+    'lat-pulldown-low-row-station': ['Ülemise ja alumise plokiga tõmbemasin'],
   },
 } satisfies SearchAliasCatalog;

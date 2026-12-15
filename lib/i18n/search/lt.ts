@@ -841,6 +841,24 @@ export default {
       'Krūtinės ir galinių deltų treniruoklis „du viename“',
     ],
     'seated-hip-abduction-machine': ['Sėdimas šlaunų atitraukimo treniruoklis'],
+    'seated-hip-adduction-machine': ['Sėdimas šlaunų pritraukimo treniruoklis'],
+    'captains-chair-station': ['Kelių kėlimo stovas su dilbių atramomis'],
+    'plate-loaded-pullover-machine': [
+      'Sėdimas puloverio treniruoklis su diskais',
+    ],
+    'plate-loaded-shrug-apparatus': ['Pečių kėlimo treniruoklis su diskais'],
+    'bridged-high-cable-crossover': [
+      'Kryžminis kabelių treniruoklis su dviem fiksuotais viršutiniais skriemuliais',
+    ],
+    'compact-dual-adjustable-cable-station': [
+      'Kompaktiškas dviejų reguliuojamų skriemulių treniruoklis',
+    ],
+    'single-adjustable-cable-tower': [
+      'Vienas kabelių bokštas su reguliuojamu skriemuliu',
+    ],
+    'lat-pulldown-low-row-station': [
+      'Treniruoklis su viršutiniu ir apatiniu skriemuliu',
+    ],
   },
   muscle: {
     chest: ['krūtinės raumenys', 'krūtinės raumuo', 'krūtinės raumenynas'],

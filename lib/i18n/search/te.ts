@@ -702,6 +702,16 @@ export default {
     'ankle-strap': ['కాలి కేబుల్ పట్టీ', 'kaali pattee'],
     'convertible-pec-deck': ['ఛాతీ, వెనుక భుజాలకు కలిపిన పెక్ డెక్ యంత్రం'],
     'seated-hip-abduction-machine': ['కూర్చుని తొడలు బయటకు జరిపే యంత్రం'],
+    'seated-hip-adduction-machine': ['కూర్చుని తొడలు లోపలికి జరిపే యంత్రం'],
+    'captains-chair-station': ['ముంజేతి ఆధారాలతో మోకాళ్లు ఎత్తే స్టేషన్'],
+    'plate-loaded-pullover-machine': ['ప్లేట్లతో కూర్చుని చేసే పుల్‌ఓవర్ యంత్రం'],
+    'plate-loaded-shrug-apparatus': ['ప్లేట్లతో భుజాలు ఎత్తే యంత్రం'],
+    'bridged-high-cable-crossover': ['రెండు స్థిరమైన ఎగువ పుల్లీల కేబుల్ క్రాస్‌ఓవర్'],
+    'compact-dual-adjustable-cable-station': [
+      'సర్దుబాటు చేయగల రెండు పుల్లీలతో కాంపాక్ట్ కేబుల్ స్టేషన్',
+    ],
+    'single-adjustable-cable-tower': ['ఎత్తు మార్చగల పుల్లీతో ఒక కేబుల్ టవర్'],
+    'lat-pulldown-low-row-station': ['పైన, కింద పుల్లీలు ఉన్న వీపు వ్యాయామ యంత్రం'],
   },
   muscle: {
     chest: ['ఛాతి కండరాలు', 'chati kandaralu'],

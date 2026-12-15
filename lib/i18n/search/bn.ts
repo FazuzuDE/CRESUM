@@ -683,6 +683,16 @@ export default {
     'ankle-strap': ['গোড়ালির কাফ', 'অ্যাঙ্কল স্ট্র্যাপ'],
     'convertible-pec-deck': ['চেস্ট ফ্লাই ও রিয়ার ডেল্টের যৌথ মেশিন'],
     'seated-hip-abduction-machine': ['বসে হিপ অ্যাবডাকশন মেশিন'],
+    'seated-hip-adduction-machine': ['বসে হিপ অ্যাডাকশন মেশিন'],
+    'captains-chair-station': ['হাঁটু তোলার ক্যাপ্টেন চেয়ার'],
+    'plate-loaded-pullover-machine': ['বসে প্লেট-লোডেড পুলওভার মেশিন'],
+    'plate-loaded-shrug-apparatus': ['প্লেট-লোডেড শ্রাগ মেশিন'],
+    'bridged-high-cable-crossover': ['দুটি স্থির উঁচু পুলিসহ কেবল ক্রসওভার'],
+    'compact-dual-adjustable-cable-station': [
+      'দুটি সমন্বয়যোগ্য পুলিসহ কমপ্যাক্ট কেবল স্টেশন',
+    ],
+    'single-adjustable-cable-tower': ['উচ্চতা বদলানো যায় এমন একক কেবল টাওয়ার'],
+    'lat-pulldown-low-row-station': ['ওপর ও নিচ থেকে কেবল টানার মেশিন'],
   },
   muscle: {
     chest: ['বুকের পেশি', 'চেস্ট', 'buk'],

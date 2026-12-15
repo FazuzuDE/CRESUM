@@ -254,4 +254,20 @@ export default {
     'Комбинована справа за груди и задње раме',
   'catalog.equipment.seated-hip-abduction-machine':
     'Справа за седеће одмицање кукова',
+  'catalog.equipment.seated-hip-adduction-machine':
+    'Справа за седеће примицање кукова',
+  'catalog.equipment.captains-chair-station':
+    'Статив за подизање колена с ослонцем за подлактице',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'Справа са плочама за седећи пуловер',
+  'catalog.equipment.plate-loaded-shrug-apparatus':
+    'Справа са плочама за слегање раменима',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'Кросовер са две фиксне горње котураче',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'Компактна справа са две подесиве котураче',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'Једноструки стуб са подесивом котурачом',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'Комбинована справа за повлачење са горње ременице и веслање седећи',
 } as const;

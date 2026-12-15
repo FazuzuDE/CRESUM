@@ -267,4 +267,20 @@ export default {
     'Maszyna łączona typu pec deck na klatkę i tył barków',
   'catalog.equipment.seated-hip-abduction-machine':
     'Maszyna do odwodzenia bioder siedząc',
+  'catalog.equipment.seated-hip-adduction-machine':
+    'Maszyna do przywodzenia bioder siedząc',
+  'catalog.equipment.captains-chair-station':
+    'Stojak do unoszenia kolan z podpórkami pod przedramiona',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'Maszyna na talerze do przenoszenia ramion siedząc',
+  'catalog.equipment.plate-loaded-shrug-apparatus':
+    'Maszyna na talerze do szrugsów',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'Brama z dwoma stałymi górnymi wyciągami',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'Kompaktowy podwójny wyciąg z regulacją',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'Pojedynczy wyciąg z regulacją wysokości bloczka',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'Maszyna łączona do ściągania drążka i wiosłowania siedząc',
 } as const;

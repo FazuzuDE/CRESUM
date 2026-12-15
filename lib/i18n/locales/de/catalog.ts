@@ -252,4 +252,20 @@ export default {
     'Kombinierte Butterfly- und Reverse-Fly-Maschine',
   'catalog.equipment.seated-hip-abduction-machine':
     'Sitzende Hüftabduktorenmaschine',
+  'catalog.equipment.seated-hip-adduction-machine':
+    'Sitzende Hüftadduktorenmaschine',
+  'catalog.equipment.captains-chair-station':
+    'Captain’s Chair mit Unterarmauflagen',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'Sitzende Pullover-Maschine mit Gewichtsscheiben',
+  'catalog.equipment.plate-loaded-shrug-apparatus':
+    'Schulterheben-Maschine mit Gewichtsscheiben',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'Kabelcrossover mit zwei festen oberen Rollen',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'Kompakter doppelter Kabelzug mit verstellbaren Rollen',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'Einzelner Kabelturm mit höhenverstellbarer Rolle',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'Kombigerät für Latzug und sitzendes Kabelrudern',
 } as const;

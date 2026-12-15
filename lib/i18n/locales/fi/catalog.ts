@@ -245,4 +245,20 @@ export default {
     'Rinta- ja takaolkapääyhdistelmälaite',
   'catalog.equipment.seated-hip-abduction-machine':
     'Lonkan loitonnuslaite istuen',
+  'catalog.equipment.seated-hip-adduction-machine':
+    'Lonkan lähennyslaite istuen',
+  'catalog.equipment.captains-chair-station':
+    'Kyynärtuellinen polvennostoteline',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'Levypainollinen istuen tehtävän pulloverin laite',
+  'catalog.equipment.plate-loaded-shrug-apparatus':
+    'Levypainollinen hartiankohautuslaite',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'Ristikkäistalja kahdella kiinteällä ylätaljalla',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'Kompakti säädettävä kaksoistalja',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'Yksi korkeussäädettävä taljatorni',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'Ylätaljan ja istumasoudun yhdistelmälaite',
 } as const;

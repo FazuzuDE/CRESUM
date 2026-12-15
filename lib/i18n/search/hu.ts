@@ -559,6 +559,18 @@ export default {
     'ankle-strap': ['bokaheveder', 'csigás bokamandzsetta'],
     'convertible-pec-deck': ['Kombinált tárogató és hátsóváll-gép'],
     'seated-hip-abduction-machine': ['Ülő csípőtávolító gép'],
+    'seated-hip-adduction-machine': ['Ülő csípőközelítő gép'],
+    'captains-chair-station': ['Alkartámaszos térdemelő állvány'],
+    'plate-loaded-pullover-machine': ['Tárcsasúlyos ülő áthúzógép'],
+    'plate-loaded-shrug-apparatus': ['Tárcsasúlyos vállvonogató gép'],
+    'bridged-high-cable-crossover': [
+      'Keresztcsigás állvány két rögzített felső csigával',
+    ],
+    'compact-dual-adjustable-cable-station': [
+      'Kompakt állítható dupla csigás gép',
+    ],
+    'single-adjustable-cable-tower': ['Egy állítható csigás torony'],
+    'lat-pulldown-low-row-station': ['Felső és alsó csigás hátgép'],
   },
   muscle: {
     chest: ['mellizmok', 'mellkas izmai'],

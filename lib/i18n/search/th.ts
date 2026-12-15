@@ -590,6 +590,16 @@ export default {
     'ankle-strap': ['ที่รัดข้อเท้า', 'ปลอกข้อเท้า', 'ankle strap'],
     'convertible-pec-deck': ['เครื่องเพ็กเด็คสำหรับอกและหัวไหล่ด้านหลัง'],
     'seated-hip-abduction-machine': ['เครื่องกางสะโพกแบบนั่ง'],
+    'seated-hip-adduction-machine': ['เครื่องหุบสะโพกแบบนั่ง'],
+    'captains-chair-station': ['แท่นยกเข่าพร้อมที่รองแขน'],
+    'plate-loaded-pullover-machine': ['เครื่องพูลโอเวอร์แบบนั่งใส่แผ่นน้ำหนัก'],
+    'plate-loaded-shrug-apparatus': ['เครื่องยักไหล่แบบใส่แผ่นน้ำหนัก'],
+    'bridged-high-cable-crossover': ['เครื่องเคเบิลครอสโอเวอร์รอกบนคงที่สองข้าง'],
+    'compact-dual-adjustable-cable-station': [
+      'เครื่องเคเบิลคู่ขนาดกะทัดรัดพร้อมรอกปรับระดับ',
+    ],
+    'single-adjustable-cable-tower': ['เสาเคเบิลเดี่ยวพร้อมรอกปรับระดับ'],
+    'lat-pulldown-low-row-station': ['เครื่องฝึกหลังรอกบนและรอกล่าง'],
   },
   muscle: {
     chest: ['อก', 'เพกทอรัล', 'pectorals'],

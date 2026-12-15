@@ -740,6 +740,20 @@ export default {
     'ankle-strap': ['nilkkaremmi', 'nilkkamansetti'],
     'convertible-pec-deck': ['Rinta- ja takaolkapääyhdistelmälaite'],
     'seated-hip-abduction-machine': ['Lonkan loitonnuslaite istuen'],
+    'seated-hip-adduction-machine': ['Lonkan lähennyslaite istuen'],
+    'captains-chair-station': ['Kyynärtuellinen polvennostoteline'],
+    'plate-loaded-pullover-machine': [
+      'Levypainollinen istuen tehtävän pulloverin laite',
+    ],
+    'plate-loaded-shrug-apparatus': ['Levypainollinen hartiankohautuslaite'],
+    'bridged-high-cable-crossover': [
+      'Ristikkäistalja kahdella kiinteällä ylätaljalla',
+    ],
+    'compact-dual-adjustable-cable-station': [
+      'Kompakti säädettävä kaksoistalja',
+    ],
+    'single-adjustable-cable-tower': ['Yksi korkeussäädettävä taljatorni'],
+    'lat-pulldown-low-row-station': ['Ylä- ja alataljayhdistelmä'],
   },
   muscle: {
     chest: ['rintalihas', 'iso rintalihas'],

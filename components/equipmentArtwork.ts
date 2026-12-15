@@ -30,5 +30,13 @@ export const catalogArtwork: Record<string, ImageSourcePropType | undefined> = {
   'step-platform': require('../assets/equipment/step-platform.webp'),
   'resistance-band': require('../assets/equipment/resistance-band.webp'),
   'convertible-pec-deck': require('../assets/equipment/convertible-pec-deck.webp'),
+  'lat-pulldown-low-row-station': require('../assets/equipment/lat-pulldown-low-row-station.webp'),
+  'seated-hip-adduction-machine': require('../assets/equipment/seated-hip-adduction-machine.webp'),
+  'captains-chair-station': require('../assets/equipment/captains-chair-station.webp'),
+  'plate-loaded-pullover-machine': require('../assets/equipment/plate-loaded-pullover-machine.webp'),
+  'plate-loaded-shrug-apparatus': require('../assets/equipment/plate-loaded-shrug-apparatus.webp'),
+  'bridged-high-cable-crossover': require('../assets/equipment/bridged-high-cable-crossover.webp'),
+  'compact-dual-adjustable-cable-station': require('../assets/equipment/compact-dual-adjustable-cable-station.webp'),
+  'single-adjustable-cable-tower': require('../assets/equipment/single-adjustable-cable-tower.webp'),
   'seated-hip-abduction-machine': require('../assets/equipment/seated-hip-abduction-machine.webp'),
 };

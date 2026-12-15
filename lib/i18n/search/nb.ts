@@ -731,6 +731,16 @@ export default {
     'ankle-strap': ['ankelmansjett', 'stropp til ankelen'],
     'convertible-pec-deck': ['Kombinert pec deck for bryst og bakside skulder'],
     'seated-hip-abduction-machine': ['Apparat for sittende hofteabduksjon'],
+    'seated-hip-adduction-machine': ['Apparat for sittende hofteadduksjon'],
+    'captains-chair-station': ['Stativ til kneløft med underarmstøtte'],
+    'plate-loaded-pullover-machine': ['Skivebelastet sittende pulloverapparat'],
+    'plate-loaded-shrug-apparatus': ['Skivebelastet apparat for skuldertrekk'],
+    'bridged-high-cable-crossover': ['Kabelkryss med to faste øvre trinser'],
+    'compact-dual-adjustable-cable-station': [
+      'Kompakt dobbelt kabelapparat med justerbare trinser',
+    ],
+    'single-adjustable-cable-tower': ['Enkelt kabeltårn med justerbar trinse'],
+    'lat-pulldown-low-row-station': ['Apparat med øvre og nedre kabeltrekk'],
   },
   muscle: {
     chest: ['brystmusklene', 'store brystmuskel'],

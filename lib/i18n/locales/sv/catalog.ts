@@ -236,4 +236,20 @@ export default {
     'Kombinerad pec deck för bröst och baksida axlar',
   'catalog.equipment.seated-hip-abduction-machine':
     'Maskin för sittande höftabduktion',
+  'catalog.equipment.seated-hip-adduction-machine':
+    'Maskin för sittande höftadduktion',
+  'catalog.equipment.captains-chair-station':
+    'Ställning för knälyft med underarmsstöd',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'Skivbelastad sittande pullovermaskin',
+  'catalog.equipment.plate-loaded-shrug-apparatus':
+    'Skivbelastad axelrycksmaskin',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'Kabelkryss med två fasta höga trissor',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'Kompakt dubbel kabelstation med justerbara trissor',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'Enkelt kabeltorn med justerbar trissa',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'Kombinerad maskin för latsdrag och sittande kabelrodd',
 } as const;

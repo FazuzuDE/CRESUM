@@ -4,7 +4,7 @@ import {
   legacyExerciseIds,
 } from '../../exercise-library';
 import {
-  defaultExerciseEquipment,
+  illustratedExerciseEquipment,
   exerciseEquipmentCatalog,
 } from '../../exercise-equipment-catalog';
 import { catalogs } from '../messages';
@@ -186,7 +186,7 @@ function buildSearchDocuments(locales: readonly AppLocale[]) {
         label(locale, `catalog.exercise.${exercise.id}`),
         ...searchAliases[locale].exercise[exercise.id],
       );
-      for (const id of defaultExerciseEquipment(exercise.id)) {
+      for (const id of illustratedExerciseEquipment(exercise.id)) {
         const record = exerciseEquipmentCatalog.find(
           (entry) => entry.id === id,
         )!;

@@ -829,6 +829,22 @@ export default {
     ],
     'convertible-pec-deck': ['Kombinovaný pec deck na hrudník a zadné delty'],
     'seated-hip-abduction-machine': ['Stroj na roznožovanie v sede'],
+    'seated-hip-adduction-machine': ['Stroj na znožovanie v sede'],
+    'captains-chair-station': ['Stojan na zdvíhanie kolien s oporou predlaktí'],
+    'plate-loaded-pullover-machine': ['Kotúčový stroj na pullover v sede'],
+    'plate-loaded-shrug-apparatus': ['Kotúčový stroj na dvíhanie ramien'],
+    'bridged-high-cable-crossover': [
+      'Protismerná kladka s dvoma pevnými hornými vývodmi',
+    ],
+    'compact-dual-adjustable-cable-station': [
+      'Kompaktná dvojitá nastaviteľná kladka',
+    ],
+    'single-adjustable-cable-tower': [
+      'Samostatná veža s nastaviteľnou kladkou',
+    ],
+    'lat-pulldown-low-row-station': [
+      'Posilňovací stroj s hornou a spodnou kladkou',
+    ],
   },
   muscle: {
     chest: ['prsné svaly', 'prsia', 'pektorály'],

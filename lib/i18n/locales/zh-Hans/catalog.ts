@@ -202,4 +202,14 @@ export default {
   'catalog.exercise.standing-cable-hip-adduction': '站姿低位绳索髋内收',
   'catalog.equipment.convertible-pec-deck': '夹胸及反向飞鸟两用机',
   'catalog.equipment.seated-hip-abduction-machine': '坐姿髋外展机',
+  'catalog.equipment.seated-hip-adduction-machine': '坐姿髋内收机',
+  'catalog.equipment.captains-chair-station': '带前臂支撑的举膝架',
+  'catalog.equipment.plate-loaded-pullover-machine': '挂片式坐姿上拉机',
+  'catalog.equipment.plate-loaded-shrug-apparatus': '挂片式耸肩机',
+  'catalog.equipment.bridged-high-cable-crossover': '双固定高位滑轮龙门架',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    '紧凑式双可调滑轮训练器',
+  'catalog.equipment.single-adjustable-cable-tower': '单立柱可调滑轮训练器',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    '高位下拉与低位坐姿划船一体机',
 } as const;

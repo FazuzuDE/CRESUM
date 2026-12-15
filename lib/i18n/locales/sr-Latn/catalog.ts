@@ -255,4 +255,20 @@ export default {
     'Kombinovana sprava za grudi i zadnje rame',
   'catalog.equipment.seated-hip-abduction-machine':
     'Sprava za sedeće odmicanje kukova',
+  'catalog.equipment.seated-hip-adduction-machine':
+    'Sprava za sedeće primicanje kukova',
+  'catalog.equipment.captains-chair-station':
+    'Stativ za podizanje kolena s osloncem za podlaktice',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'Sprava sa pločama za sedeći pulover',
+  'catalog.equipment.plate-loaded-shrug-apparatus':
+    'Sprava sa pločama za sleganje ramenima',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'Krosover sa dve fiksne gornje koturače',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'Kompaktna sprava sa dve podesive koturače',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'Jednostruki stub sa podesivom koturačom',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'Kombinovana sprava za povlačenje sa gornje remenice i veslanje sedeći',
 } as const;

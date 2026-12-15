@@ -267,4 +267,20 @@ export default {
     'Συνδυαστικό μηχάνημα στήθους και οπίσθιων δελτοειδών',
   'catalog.equipment.seated-hip-abduction-machine':
     'Μηχάνημα απαγωγής ισχίων καθιστά',
+  'catalog.equipment.seated-hip-adduction-machine':
+    'Μηχάνημα προσαγωγής ισχίων καθιστά',
+  'catalog.equipment.captains-chair-station':
+    'Σταθμός άρσης γονάτων με στηρίγματα πήχεων',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'Καθιστό μηχάνημα πουλόβερ με δίσκους',
+  'catalog.equipment.plate-loaded-shrug-apparatus':
+    'Μηχάνημα ανασηκώσεων ώμων με δίσκους',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'Κροσόβερ με δύο σταθερές ψηλές τροχαλίες',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'Συμπαγής διπλή τροχαλία με ρυθμιζόμενες εξόδους',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'Μονός πύργος με ρυθμιζόμενη τροχαλία',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'Συνδυαστικό μηχάνημα τροχαλίας για έλξεις πλάτης και καθιστή κωπηλατική',
 } as const;

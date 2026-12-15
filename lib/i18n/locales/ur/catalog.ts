@@ -233,4 +233,19 @@ export default {
     'سینے اور پچھلے کندھوں کی مشترکہ پیک ڈیک مشین',
   'catalog.equipment.seated-hip-abduction-machine':
     'بیٹھ کر رانیں باہر لے جانے کی مشین',
+  'catalog.equipment.seated-hip-adduction-machine':
+    'بیٹھ کر رانیں اندر لانے کی مشین',
+  'catalog.equipment.captains-chair-station':
+    'بازو ٹکا کر گھٹنے اٹھانے کی کیپٹن چیئر',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'بیٹھ کر پلیٹوں والی پل اوور مشین',
+  'catalog.equipment.plate-loaded-shrug-apparatus': 'پلیٹوں والی شرگ مشین',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'دو مستقل اوپری پلیوں والا کیبل کراس اوور',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'دو قابلِ ترتیب پلیوں والا چھوٹا کیبل اسٹیشن',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'قابلِ ترتیب پلی والا ایک کیبل ٹاور',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'لیٹ پل ڈاؤن اور لو کیبل رو کی مشترکہ مشین',
 } as const;

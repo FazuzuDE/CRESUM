@@ -660,6 +660,18 @@ export default {
     'ankle-strap': ['アンクルストラップ', 'アンクルカフ', '足首ベルト'],
     'convertible-pec-deck': ['ペックフライ・リアデルト兼用マシン'],
     'seated-hip-abduction-machine': ['シーテッドヒップアブダクションマシン'],
+    'seated-hip-adduction-machine': ['シーテッドヒップアダクションマシン'],
+    'captains-chair-station': ['前腕パッド付きキャプテンズチェア'],
+    'plate-loaded-pullover-machine': ['プレート式シーテッドプルオーバーマシン'],
+    'plate-loaded-shrug-apparatus': ['プレート式シュラッグマシン'],
+    'bridged-high-cable-crossover': ['高位置固定ダブルプーリークロスオーバー'],
+    'compact-dual-adjustable-cable-station': [
+      'コンパクトな高さ調整式デュアルケーブルマシン',
+    ],
+    'single-adjustable-cable-tower': ['高さ調整式シングルケーブルタワー'],
+    'lat-pulldown-low-row-station': [
+      '上部プーリーと下部プーリーのプルダウン・ロー複合機',
+    ],
   },
   muscle: {
     chest: ['胸筋', '大胸筋', '胸'],

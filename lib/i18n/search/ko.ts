@@ -541,6 +541,16 @@ export default {
     'ankle-strap': ['발목 커프', '케이블 발목 스트랩'],
     'convertible-pec-deck': ['펙 덱 플라이·리어 델트 겸용 머신'],
     'seated-hip-abduction-machine': ['시티드 힙 어브덕션 머신'],
+    'seated-hip-adduction-machine': ['시티드 힙 어덕션 머신'],
+    'captains-chair-station': ['팔 받침이 있는 캡틴 체어'],
+    'plate-loaded-pullover-machine': ['플레이트 로드 시티드 풀오버 머신'],
+    'plate-loaded-shrug-apparatus': ['플레이트 로드 슈러그 머신'],
+    'bridged-high-cable-crossover': ['상단 고정 풀리형 케이블 크로스오버'],
+    'compact-dual-adjustable-cable-station': [
+      '콤팩트 높이 조절식 듀얼 케이블 머신',
+    ],
+    'single-adjustable-cable-tower': ['높이 조절식 싱글 케이블 타워'],
+    'lat-pulldown-low-row-station': ['상하 풀리 등 운동 기구'],
   },
   muscle: {
     chest: ['가슴 근육', '대흉근'],

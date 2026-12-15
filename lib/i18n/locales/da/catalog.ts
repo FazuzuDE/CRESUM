@@ -239,4 +239,20 @@ export default {
     'Kombineret pec deck og bagskuldermaskine',
   'catalog.equipment.seated-hip-abduction-machine':
     'Maskine til siddende hofteabduktion',
+  'catalog.equipment.seated-hip-adduction-machine':
+    'Maskine til siddende hofteadduktion',
+  'catalog.equipment.captains-chair-station':
+    'Stativ til knæløft med underarmsstøtte',
+  'catalog.equipment.plate-loaded-pullover-machine':
+    'Skivebelastet siddende pullovermaskine',
+  'catalog.equipment.plate-loaded-shrug-apparatus':
+    'Skivebelastet skulderløftemaskine',
+  'catalog.equipment.bridged-high-cable-crossover':
+    'Kabelkryds med to faste høje trisser',
+  'catalog.equipment.compact-dual-adjustable-cable-station':
+    'Kompakt dobbelt kabelstation med justerbare trisser',
+  'catalog.equipment.single-adjustable-cable-tower':
+    'Enkelt kabeltårn med justerbar trisse',
+  'catalog.equipment.lat-pulldown-low-row-station':
+    'Kombineret maskine til nedtræk og siddende kabelroning',
 } as const;
