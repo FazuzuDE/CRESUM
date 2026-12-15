@@ -417,6 +417,11 @@ export function exerciseSearchScore(
     const exactNames = slovenianExact.get(id)?.names.values;
     if (query.values.some((value) => exactNames?.includes(value))) return 1;
   }
+  // Exact Latvian terms are available in other interfaces without displacing existing matches.
+  if (!best && id && locale !== 'lv') {
+    const exactNames = latvianExact.get(id)?.names.values;
+    if (query.values.some((value) => exactNames?.includes(value))) return 1;
+  }
   if (!best && id && locale !== 'et') {
     const exactNames = estonianExact.get(id)?.names.values;
     if (query.values.some((value) => exactNames?.includes(value))) return 1;

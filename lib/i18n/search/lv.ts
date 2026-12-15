@@ -30,10 +30,7 @@ export default {
     ],
     'machine-hack-squat': [
       'haka pietupiens',
-      'haka pietupieni',
-      'hakas pietupieni',
       'hack squat trenažierī',
-      'pietupieni haka trenažierī',
       '45 grādu haka pietupieni',
     ],
     'leg-press': [
@@ -828,18 +825,43 @@ export default {
     'chest-supported-t-bar-row-machine': [
       'T stieņa vilkmes trenažieris ar krūšu atbalstu',
     ],
-    'selectorized-preacher-machine': ['Skota trenažieris ar svaru bloku'],
+    'selectorized-preacher-machine': [
+      'Skota trenažieris ar svaru bloku',
+      'roku saliekšanas trenažieris ar Skota balstu',
+    ],
     'ski-erg-machine': ['slēpošanas ergometrs', 'slēpošanas trenažieris'],
-    'recumbent-bike-machine': ['velotrenažieris ar atzveltni'],
-    'seated-triceps-press-machine': ['tricepsa spiediena trenažieris sēdus'],
+    'recumbent-bike-machine': [
+      'velotrenažieris ar atzveltni',
+      'horizontālais velotrenažieris',
+    ],
+    'seated-triceps-press-machine': [
+      'tricepsa spiediena trenažieris sēdus',
+      'sēdus tricepsu spiešanas trenažieris',
+    ],
     'seated-back-extension-machine': [
       'muguras iztaisnošanas trenažieris sēdus',
+      'trenažieris muguras iztaisnošanai sēdus',
     ],
-    'rotary-torso-machine': ['rumpja rotācijas trenažieris'],
-    'abdominal-crunch-machine': ['vēdera preses trenažieris'],
-    'glute-ham-developer': ['GHD sols'],
-    'standing-leg-curl-machine': ['kāju saliekšanas trenažieris stāvus'],
-    'vertical-leg-press-machine': ['vertikālais kāju spiediena trenažieris'],
+    'rotary-torso-machine': [
+      'rumpja rotācijas trenažieris',
+      'trenažieris ķermeņa pagriezieniem sēdus',
+    ],
+    'abdominal-crunch-machine': [
+      'vēdera preses trenažieris',
+      'trenažieris vēdera saliekšanai sēdus',
+    ],
+    'glute-ham-developer': [
+      'GHD sols',
+      'sēžas un augšstilbu aizmugures trenažieris',
+    ],
+    'standing-leg-curl-machine': [
+      'kāju saliekšanas trenažieris stāvus',
+      'trenažieris ceļa saliekšanai stāvus',
+    ],
+    'vertical-leg-press-machine': [
+      'vertikālais kāju spiediena trenažieris',
+      'vertikālā kāju prese trenažierī',
+    ],
     'stair-climber': ['kāpņu trenažieris'],
     'rowing-machine': ['airēšanas trenažieris', 'airēšanas ergometrs'],
     'treadmill-machine': ['skrejceliņš'],
