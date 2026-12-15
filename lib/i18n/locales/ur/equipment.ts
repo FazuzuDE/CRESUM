@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'ضروری سامان',
+  'equipment.searchPrompt': 'سامان تلاش کریں',
+  'equipment.cardioGroup': 'کارڈیو',
+  'equipment.strengthGroup': 'طاقت کی مشینیں',
+  'equipment.freeWeights': 'فری ویٹس',
+  'equipment.supports': 'بینچ اور سہارے',
   'equipment.save': 'محفوظ کریں',
   'equipment.shortStraightBar': 'چھوٹی سیدھی بار',
   'equipment.rope': 'رسی کا ہینڈل',

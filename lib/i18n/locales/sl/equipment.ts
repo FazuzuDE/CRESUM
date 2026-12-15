@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'Potrebna oprema',
+  'equipment.searchPrompt': 'Poišči opremo',
+  'equipment.cardioGroup': 'Kardio',
+  'equipment.strengthGroup': 'Naprave za moč',
+  'equipment.freeWeights': 'Proste uteži',
+  'equipment.supports': 'Klopi in opore',
   'equipment.save': 'Shrani',
   'equipment.shortStraightBar': 'Kratka ravna palica',
   'equipment.rope': 'Vrvni nastavek',

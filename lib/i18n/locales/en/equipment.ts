@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'Required equipment',
+  'equipment.searchPrompt': 'Search equipment',
+  'equipment.cardioGroup': 'Cardio',
+  'equipment.strengthGroup': 'Strength machines',
+  'equipment.freeWeights': 'Free weights',
+  'equipment.supports': 'Benches and supports',
   'equipment.save': 'Save',
   'equipment.shortStraightBar': 'Short straight bar',
   'equipment.rope': 'Rope attachment',

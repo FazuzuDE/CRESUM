@@ -25,6 +25,7 @@ import {
 import { BackSwipeBoundary } from './BackSwipe';
 import { BrandHeader, type BrandBackAction } from './BrandHeader';
 import { DockSpace } from './DockSpace';
+import { TabContentLayout } from './TabContentMotion';
 import { GlassCard } from './GlassCard';
 import { useScrollReturn } from './useScrollReturn';
 import { ScrollReturnButton } from './ScrollReturnButton';
@@ -58,6 +59,8 @@ export const AppScrollView = forwardRef<
   },
   forwardedRef,
 ) {
+  // Mount the native glass with a visible backdrop, even on preloaded tabs.
+  const tab = useContext(TabContentLayout);
   const dockSpace = useContext(DockSpace);
   const bottomOverlay = dockAware ? dockSpace : 0;
   const ref = useRef<ComponentRef<typeof ScrollView>>(null);
@@ -131,7 +134,11 @@ export const AppScrollView = forwardRef<
         control={control}
         bottomOverlay={bottomOverlay}
         safeAreaBottom={safeAreaEdges.includes('bottom')}
-        disabled={props.horizontal || props.scrollEnabled === false}
+        disabled={
+          (dockAware && tab?.visible === false) ||
+          props.horizontal ||
+          props.scrollEnabled === false
+        }
       />
     </BackSwipeBoundary>
   );

@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'Potrebné vybavenie',
+  'equipment.searchPrompt': 'Hľadať vybavenie',
+  'equipment.cardioGroup': 'Kardio',
+  'equipment.strengthGroup': 'Posilňovacie stroje',
+  'equipment.freeWeights': 'Voľné váhy',
+  'equipment.supports': 'Lavice a opory',
   'equipment.save': 'Uložiť',
   'equipment.shortStraightBar': 'Krátka rovná tyč',
   'equipment.rope': 'Lanový nadstavec',

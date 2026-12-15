@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'Potrzebny sprzęt',
+  'equipment.searchPrompt': 'Szukaj sprzętu',
+  'equipment.cardioGroup': 'Kardio',
+  'equipment.strengthGroup': 'Maszyny siłowe',
+  'equipment.freeWeights': 'Wolne ciężary',
+  'equipment.supports': 'Ławki i podpory',
   'equipment.save': 'Zapisz',
   'equipment.shortStraightBar': 'Krótki prosty drążek',
   'equipment.rope': 'Lina do wyciągu',

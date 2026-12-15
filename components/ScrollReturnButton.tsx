@@ -86,6 +86,7 @@ export function FloatingGlassButton({
       onPress={onPress}
     >
       <GlassMaterial
+        floating
         borderRadius={radius.pill}
         transparency={transparency}
         solid={Platform.OS === 'ios' && reduceTransparency}

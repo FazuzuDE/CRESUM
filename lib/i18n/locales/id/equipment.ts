@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'Peralatan yang diperlukan',
+  'equipment.searchPrompt': 'Cari peralatan',
+  'equipment.cardioGroup': 'Kardio',
+  'equipment.strengthGroup': 'Mesin kekuatan',
+  'equipment.freeWeights': 'Beban bebas',
+  'equipment.supports': 'Bangku dan penyangga',
   'equipment.save': 'Simpan',
   'equipment.shortStraightBar': 'Batang lurus pendek',
   'equipment.rope': 'Tali kabel',

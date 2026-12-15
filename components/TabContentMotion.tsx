@@ -38,6 +38,7 @@ export type TabTransition = {
 type Navigation = { active: DockTab; transition?: TabTransition };
 
 export const TabContentLayout = createContext<{
+  visible?: boolean;
   transition?: TabTransition;
   headerHeight?: number;
 } | null>(null);
@@ -164,7 +165,9 @@ export function TabScene({
       accessibilityElementsHidden={!selected}
       importantForAccessibility={selected ? 'auto' : 'no-hide-descendants'}
     >
-      <TabContentLayout.Provider value={{ transition: entering, headerHeight }}>
+      <TabContentLayout.Provider
+        value={{ transition: entering, headerHeight, visible }}
+      >
         <Animated.View style={[styles.clip, reveal]}>
           <Animated.View
             style={[

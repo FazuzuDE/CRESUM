@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'Utrustning som behövs',
+  'equipment.searchPrompt': 'Sök utrustning',
+  'equipment.cardioGroup': 'Kondition',
+  'equipment.strengthGroup': 'Styrkemaskiner',
+  'equipment.freeWeights': 'Fria vikter',
+  'equipment.supports': 'Bänkar och stöd',
   'equipment.save': 'Spara',
   'equipment.shortStraightBar': 'Kort rak stång',
   'equipment.rope': 'Tricepsrep',

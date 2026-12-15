@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'Tarvittavat välineet',
+  'equipment.searchPrompt': 'Hae välineitä',
+  'equipment.cardioGroup': 'Kestävyys',
+  'equipment.strengthGroup': 'Voimalaitteet',
+  'equipment.freeWeights': 'Vapaat painot',
+  'equipment.supports': 'Penkit ja tuet',
   'equipment.save': 'Tallenna',
   'equipment.shortStraightBar': 'Lyhyt suora tanko',
   'equipment.rope': 'Taljaköysi',

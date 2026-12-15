@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': '所需器材',
+  'equipment.searchPrompt': '搜尋器材',
+  'equipment.cardioGroup': '有氧',
+  'equipment.strengthGroup': '肌力器材',
+  'equipment.freeWeights': '自由重量',
+  'equipment.supports': '訓練椅與支架',
   'equipment.save': '儲存',
   'equipment.shortStraightBar': '短直槓',
   'equipment.rope': '繩索握把',

@@ -10186,5 +10186,117 @@
     "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
     "kind": "internal",
     "reason": "Exercise and equipment IDs for illustrated equipment lookup; visible equipment names use the localized catalog."
+  },
+  {
+    "file": "components/ExerciseEquipmentCatalog.tsx",
+    "line": 61,
+    "text": "body-outline",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Ionicons name for an equipment item without a catalog photograph."
+  },
+  {
+    "file": "components/ExerciseEquipmentCatalog.tsx",
+    "line": 63,
+    "text": "disc-outline",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/JsxExpression/JsxAttribute:name",
+    "kind": "internal",
+    "reason": "Ionicons name for an equipment item without a catalog photograph."
+  },
+  {
+    "file": "components/ExerciseEquipmentCatalog.tsx",
+    "line": 65,
+    "text": "git-network-outline",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/ConditionalExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Ionicons name for an equipment item without a catalog photograph."
+  },
+  {
+    "file": "components/ExerciseEquipmentCatalog.tsx",
+    "line": 66,
+    "text": "barbell-outline",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/ConditionalExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Ionicons name for an equipment item without a catalog photograph."
+  },
+  {
+    "file": "components/ExerciseEquipmentCatalog.tsx",
+    "line": 211,
+    "text": "required-",
+    "context": "StringLiteral/ConditionalExpression/ParenthesizedExpression/BinaryExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Test ID prefix to disambiguate synchronized copies of an equipment tile."
+  },
+  {
+    "file": "components/ExerciseEquipmentCatalog.tsx",
+    "line": 211,
+    "text": "catalog-",
+    "context": "StringLiteral/ConditionalExpression/ParenthesizedExpression/BinaryExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Test ID prefix to disambiguate synchronized copies of an equipment tile."
+  },
+  {
+    "file": "components/GlassMaterial.tsx",
+    "line": 42,
+    "text": "regular",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:glassEffectStyle/JsxAttributes",
+    "kind": "internal",
+    "reason": "Native expo-glass-effect material option."
+  },
+  {
+    "file": "components/GlassMaterial.tsx",
+    "line": 42,
+    "text": "clear",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:glassEffectStyle/JsxAttributes",
+    "kind": "internal",
+    "reason": "Native expo-glass-effect material option."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 148,
+    "text": "cardioGroup",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment category identifier used to resolve a localized equipment message."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 149,
+    "text": "strengthGroup",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment category identifier used to resolve a localized equipment message."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 150,
+    "text": "freeWeights",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment category identifier used to resolve a localized equipment message."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 151,
+    "text": "supports",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment category identifier used to resolve a localized equipment message."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 152,
+    "text": "accessories",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment category identifier used to resolve a localized equipment message."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 188,
+    "text": "`cresum:exercise-equipment:${canonicalExerciseId(exerciseId) ?? exerciseId}`",
+    "context": "TemplateExpression/ArrowFunction/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Existing local storage key shared by the catalog and plan."
   }
 ]

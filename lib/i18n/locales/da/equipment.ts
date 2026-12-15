@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'Nødvendigt udstyr',
+  'equipment.searchPrompt': 'Søg efter udstyr',
+  'equipment.cardioGroup': 'Kondition',
+  'equipment.strengthGroup': 'Styrkemaskiner',
+  'equipment.freeWeights': 'Frie vægte',
+  'equipment.supports': 'Bænke og støtter',
   'equipment.save': 'Gem',
   'equipment.shortStraightBar': 'Kort lige stang',
   'equipment.rope': 'Rebgreb',

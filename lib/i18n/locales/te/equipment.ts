@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'అవసరమైన పరికరాలు',
+  'equipment.searchPrompt': 'పరికరాలను వెతకండి',
+  'equipment.cardioGroup': 'కార్డియో',
+  'equipment.strengthGroup': 'బలవర్ధక యంత్రాలు',
+  'equipment.freeWeights': 'ఫ్రీ వెయిట్స్',
+  'equipment.supports': 'బెంచీలు మరియు ఆధారాలు',
   'equipment.save': 'సేవ్ చేయండి',
   'equipment.shortStraightBar': 'పొట్టి నిటారు బార్',
   'equipment.rope': 'తాడు అటాచ్‌మెంట్',

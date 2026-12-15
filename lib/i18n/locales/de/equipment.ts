@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'Benötigte Geräte',
+  'equipment.searchPrompt': 'Geräte suchen',
+  'equipment.cardioGroup': 'Cardio',
+  'equipment.strengthGroup': 'Kraftgeräte',
+  'equipment.freeWeights': 'Freie Gewichte',
+  'equipment.supports': 'Bänke und Stützen',
   'equipment.save': 'Speichern',
   'equipment.shortStraightBar': 'Kurze gerade Griffstange',
   'equipment.rope': 'Trizepsseil',

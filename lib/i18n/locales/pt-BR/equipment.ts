@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'Equipamento necessário',
+  'equipment.searchPrompt': 'Buscar equipamento',
+  'equipment.cardioGroup': 'Cardio',
+  'equipment.strengthGroup': 'Aparelhos de musculação',
+  'equipment.freeWeights': 'Pesos livres',
+  'equipment.supports': 'Bancos e suportes',
   'equipment.save': 'Salvar',
   'equipment.shortStraightBar': 'Barra reta curta',
   'equipment.rope': 'Corda para polia',

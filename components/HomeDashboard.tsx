@@ -1,3 +1,4 @@
+import AsyncStorage from '@react-native-async-storage/async-storage';
 import { workoutCompletionDay } from '@/lib/workout-time';
 import type { DeloadWeek } from '@/lib/training-programs/deload';
 import type { SessionEffortControls } from './SessionEffortEditor';
@@ -22,14 +23,13 @@ import {
 import { HomeCalendar } from './HomeCalendar';
 import { isMetric, type MetricId } from '@/lib/widget-metrics';
 import {
-  Image,
   AppState,
   BackHandler,
   Pressable,
   useWindowDimensions,
   View,
 } from 'react-native';
-import { metricTitle, equipmentSource } from './MetricWidget';
+import { metricTitle, PlanArtwork } from './MetricWidget';
 import { HomeLayoutEditor } from './HomeLayoutEditor';
 import { useHomeLayout } from './useHomeLayout';
 import {
@@ -87,6 +87,10 @@ import {
   programTitle,
   workoutTemplateLabel,
 } from '@/lib/i18n/program';
+import {
+  exerciseEquipmentKey,
+  parseExerciseEquipment,
+} from '@/lib/exercise-equipment-catalog';
 import { findExercise } from '@/lib/exercise-library';
 import type { Translate } from '@/lib/i18n/messages';
 import type { AppLocale } from '@/lib/i18n/registry';
@@ -183,7 +187,7 @@ function PrimaryWorkoutWidget({
   const { model } = useExerciseCharacter();
   const machine =
     state.equipmentId && width >= 350 && fontScale < 1.3
-      ? equipmentSource(state.equipmentId)
+      ? state.equipmentId
       : undefined;
   const showArt =
     state.imageKey &&
@@ -208,12 +212,7 @@ function PrimaryWorkoutWidget({
           {state.preview ? <Text style={s.sub}>{state.preview}</Text> : null}
         </View>
         {machine ? (
-          <Image
-            accessible={false}
-            resizeMode="contain"
-            source={machine}
-            style={{ width: 112, height: 112 }}
-          />
+          <PlanArtwork exercise={machine} size={112} />
         ) : showArt && state.imageKey ? (
           <ExerciseArtwork imageKey={state.imageKey} size={112} />
         ) : null}
@@ -581,6 +580,11 @@ export function HomeDashboard({
   const homeLayout = useHomeLayout();
   const isRoute = design === 'bca';
   const { scheme } = useAppTheme();
+  const { width: screenWidth, fontScale: planScale } = useWindowDimensions();
+  const artworkSize = Math.min(
+    152,
+    Math.round(screenWidth * (planScale > 1.3 ? 0.25 : 0.31)),
+  );
   const darkRoute = isRoute && scheme === 'dark';
   const [routeStats, setRouteStats] = useState<{
     exerciseId: string;
@@ -736,6 +740,31 @@ export function HomeDashboard({
       : null;
   const featured = program ? program.details : data.primaryTemplate;
   const template = featured?.template;
+  const [pictures, setPictures] = useState<Map<string, string[]>>();
+  const previewIds = previewOpen
+    ? JSON.stringify(template?.exerciseIds)
+    : undefined;
+  useEffect(() => {
+    if (!previewIds) return;
+    let current = true;
+    const keys = (JSON.parse(previewIds) as string[]).map(exerciseEquipmentKey);
+    void AsyncStorage.multiGet(keys)
+      .then((rows) => {
+        if (!current) return;
+        const saved = new Map<string, string[]>();
+        for (const [key, value] of rows) {
+          const ids = parseExerciseEquipment(value);
+          if (ids) saved.set(key, ids);
+        }
+        setPictures(saved);
+      })
+      .catch(() => {
+        /* The library defaults remain available offline. */
+      });
+    return () => {
+      current = false;
+    };
+  }, [previewIds]);
   const exercise = activeWorkout?.exercises[activeWorkout.currentExerciseIndex];
   const equipmentId = activeWorkout
     ? exercise?.libraryId
@@ -775,6 +804,12 @@ export function HomeDashboard({
     }
   };
   const showResult = !activeWorkout && !program?.isToday ? latestToday : null;
+  const openPreview = () => {
+    if (!draftRef.current) {
+      setPictures(undefined);
+      setPreviewOpen(true);
+    }
+  };
   let hero: HomeHeroState;
   let action: () => void;
   if (activeWorkout) {
@@ -846,12 +881,7 @@ export function HomeDashboard({
           ? t('plan.title')
           : t('home.startNamed', { name: templateName }),
     };
-    action =
-      program && !program.isToday
-        ? () => {
-            if (!draftRef.current) setPreviewOpen(true);
-          }
-        : startFeatured;
+    action = program && !program.isToday ? openPreview : startFeatured;
   } else {
     hero = {
       badge: t('home.templates'),
@@ -870,9 +900,6 @@ export function HomeDashboard({
     !!template &&
     (!program || program.isToday) &&
     !freshRoute;
-  const openPreview = () => {
-    if (!draftRef.current) setPreviewOpen(true);
-  };
   const routeHero = freshRoute
     ? {
         badge: t('home.quickStart'),
@@ -909,9 +936,7 @@ export function HomeDashboard({
           !showResult &&
           template &&
           (!program || program.isToday)
-            ? () => {
-                if (!draftRef.current) setPreviewOpen(true);
-              }
+            ? openPreview
             : undefined
         }
       />
@@ -1303,12 +1328,17 @@ export function HomeDashboard({
             visible
             animationType="slide"
             presentationStyle="pageSheet"
+            allowSwipeDismissal
             onRequestClose={() => setPreviewOpen(false)}
           >
             <AppScrollView
               branded
+              bounces
+              decelerationRate="normal"
+              directionalLockEnabled
+              style={s.scheduleBackground}
               back={{ onPress: () => setPreviewOpen(false) }}
-              contentContainerStyle={s.content}
+              contentContainerStyle={[s.content, s.homeContent]}
             >
               <Text accessibilityRole="header" style={s.title}>
                 {templateName}
@@ -1333,57 +1363,71 @@ export function HomeDashboard({
                     ? previousPlanSet(history, template.id, item.id, now)
                     : undefined;
                 return (
-                  <GlassCard key={index}>
-                    <Text style={s.templateName}>
-                      {catalogLabel(locale, 'exercise', item.id, item.name)}
-                    </Text>
-                    <Text style={s.sub}>
-                      {t('home.planned', {
-                        count: sets && validPlannedSets(sets) ? sets : 3,
-                      })}
-                    </Text>
-                    {isRoute &&
-                    weight !== undefined &&
-                    reps !== undefined &&
-                    Number.isFinite(Number(weight.replace(',', '.'))) &&
-                    Number.isFinite(Number(reps)) ? (
-                      <Text style={s.routeResult}>
-                        {t('plan.planned')} ·{' '}
-                        {loggedSet(
-                          Number(weight.replace(',', '.')),
-                          Number(reps),
-                        )}
+                  <GlassCard key={index} style={s.planRow}>
+                    <View style={s.planCopy}>
+                      <Text style={s.templateName}>
+                        {catalogLabel(locale, 'exercise', item.id, item.name)}
                       </Text>
-                    ) : null}
-                    {isRoute && planned?.target && reps === undefined ? (
                       <Text style={s.sub}>
-                        {t(
-                          planned.target.perSide
-                            ? 'workout.targetPerSide'
-                            : 'workout.target',
-                          {
-                            min: planned.target.repMin,
-                            max: planned.target.repMax,
-                            restMin:
-                              planned.restSeconds ?? planned.target.restMin,
-                            restMax:
-                              planned.restSeconds ?? planned.target.restMax,
-                          },
-                        )}
+                        {t('home.planned', {
+                          count: sets && validPlannedSets(sets) ? sets : 3,
+                        })}
                       </Text>
-                    ) : null}
-                    {isRoute ? (
-                      <Text style={s.sub}>
-                        {previous
-                          ? t('entry.previous', {
-                              summary: loggedSet(
-                                previous.weight,
-                                previous.reps,
-                              ),
-                            })
-                          : t('entry.noPrevious')}
-                      </Text>
-                    ) : null}
+                      {isRoute &&
+                      weight !== undefined &&
+                      reps !== undefined &&
+                      Number.isFinite(Number(weight.replace(',', '.'))) &&
+                      Number.isFinite(Number(reps)) ? (
+                        <Text style={s.routeResult}>
+                          {t('plan.planned')} ·{' '}
+                          {loggedSet(
+                            Number(weight.replace(',', '.')),
+                            Number(reps),
+                          )}
+                        </Text>
+                      ) : null}
+                      {isRoute && planned?.target && reps === undefined ? (
+                        <Text style={s.sub}>
+                          {t(
+                            planned.target.perSide
+                              ? 'workout.targetPerSide'
+                              : 'workout.target',
+                            {
+                              min: planned.target.repMin,
+                              max: planned.target.repMax,
+                              restMin:
+                                planned.restSeconds ?? planned.target.restMin,
+                              restMax:
+                                planned.restSeconds ?? planned.target.restMax,
+                            },
+                          )}
+                        </Text>
+                      ) : null}
+                      {isRoute ? (
+                        <Text style={s.sub}>
+                          {previous
+                            ? t('entry.previous', {
+                                summary: loggedSet(
+                                  previous.weight,
+                                  previous.reps,
+                                ),
+                              })
+                            : t('entry.noPrevious')}
+                        </Text>
+                      ) : null}
+                    </View>
+                    <View
+                      testID={'plan-art-' + item.id}
+                      accessible={false}
+                      importantForAccessibility="no-hide-descendants"
+                      accessibilityElementsHidden
+                    >
+                      <PlanArtwork
+                        exercise={item.id}
+                        size={artworkSize}
+                        selection={pictures?.get(exerciseEquipmentKey(item.id))}
+                      />
+                    </View>
                   </GlassCard>
                 );
               })}
@@ -1488,6 +1532,19 @@ export function HomeDashboard({
 
 const useStyles = createThemedStyles((colors) => ({
   routeBackground: { backgroundColor: tempoColors.background },
+  planRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: spacing.xs,
+    padding: spacing.xs,
+    paddingStart: spacing.md,
+  },
+  planCopy: {
+    flex: 1,
+    minWidth: 0,
+    gap: spacing.xxs,
+    paddingVertical: spacing.xs,
+  },
   scheduleBackground: { backgroundColor: colors.background },
   routeComparison: {
     borderRadius: radius.xl,

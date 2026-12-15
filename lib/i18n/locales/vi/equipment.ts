@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'Dụng cụ cần thiết',
+  'equipment.searchPrompt': 'Tìm dụng cụ',
+  'equipment.cardioGroup': 'Cardio',
+  'equipment.strengthGroup': 'Máy tập sức mạnh',
+  'equipment.freeWeights': 'Tạ tự do',
+  'equipment.supports': 'Ghế và giá đỡ',
   'equipment.save': 'Lưu',
   'equipment.shortStraightBar': 'Thanh thẳng ngắn',
   'equipment.rope': 'Dây thừng kéo cáp',

@@ -268,3 +268,23 @@ it('does not overwrite a saved layout when loading fails and can retry the read'
   expect(ids(view)[0]).toBe('templates');
   await act(async () => view.unmount());
 });
+
+it('opens a themed scrollable plan with a large square for every exercise', async () => {
+  const v = await render();
+  try {
+    await act(async () => button(v, 'Your training plan').props.onPress());
+    const cards = v.root.findAll((n: any) =>
+      n.props.testID?.startsWith('plan-art-'),
+    );
+    expect(cards.length).toBeGreaterThan(0);
+    const preview = v.root.findAll(
+      (n: any) =>
+        n.props.decelerationRate === 'normal' &&
+        n.props.bounces &&
+        n.props.branded,
+    )[0];
+    expect(preview.props.style.backgroundColor).toBeTruthy();
+  } finally {
+    await act(async () => v.unmount());
+  }
+});

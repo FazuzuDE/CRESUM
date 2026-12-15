@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': '必要な器具',
+  'equipment.searchPrompt': '器具を検索',
+  'equipment.cardioGroup': '有酸素運動',
+  'equipment.strengthGroup': '筋トレマシン',
+  'equipment.freeWeights': 'フリーウェイト',
+  'equipment.supports': 'ベンチとサポート',
   'equipment.save': '保存',
   'equipment.shortStraightBar': 'ショートストレートバー',
   'equipment.rope': 'ロープアタッチメント',

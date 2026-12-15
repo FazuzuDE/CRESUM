@@ -1,5 +1,5 @@
 import { getCatalogVariant } from './exercise-catalog-adapter';
-import { findExercise } from './exercise-library';
+import { canonicalExerciseId, findExercise } from './exercise-library';
 import { equipmentTaxonomy } from './exercise-taxonomy';
 
 type Attachment = {
@@ -143,3 +143,46 @@ export function parseExerciseEquipment(value: string | null): string[] | null {
     return null;
   }
 }
+
+export const equipmentGroups = [
+  'cardioGroup',
+  'strengthGroup',
+  'freeWeights',
+  'supports',
+  'accessories',
+] as const;
+export type EquipmentGroup = (typeof equipmentGroups)[number];
+export type EquipmentItem = (typeof exerciseEquipmentCatalog)[number];
+export function equipmentGroup(item: EquipmentItem): EquipmentGroup {
+  if ('messageKey' in item) return 'accessories';
+  switch (item.id) {
+    case 'ski-erg-machine':
+    case 'recumbent-bike-machine':
+    case 'elliptical-cross-trainer':
+    case 'treadmill-machine':
+    case 'rowing-machine':
+    case 'stair-climber':
+      return 'cardioGroup';
+    case 'barbell':
+    case 'ez-bar':
+    case 'dumbbell':
+    case 'kettlebell':
+      return 'freeWeights';
+    case 'step-platform':
+    case 'bench':
+    case 'preacher-curl-bench':
+    case 'pull-up-bar':
+    case 'parallel-dip-bars':
+    case 'captains-chair-station':
+    case 'glute-ham-developer':
+      return 'supports';
+    case 'ab-wheel':
+    case 'resistance-band':
+      return 'accessories';
+    default:
+      return 'strengthGroup';
+  }
+}
+
+export const exerciseEquipmentKey = (exerciseId: string) =>
+  `cresum:exercise-equipment:${canonicalExerciseId(exerciseId) ?? exerciseId}`;

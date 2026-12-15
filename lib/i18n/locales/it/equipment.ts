@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'Attrezzatura necessaria',
+  'equipment.searchPrompt': 'Cerca attrezzatura',
+  'equipment.cardioGroup': 'Cardio',
+  'equipment.strengthGroup': 'Macchine per la forza',
+  'equipment.freeWeights': 'Pesi liberi',
+  'equipment.supports': 'Panche e supporti',
   'equipment.save': 'Salva',
   'equipment.shortStraightBar': 'Barra dritta corta',
   'equipment.rope': 'Corda per cavo',

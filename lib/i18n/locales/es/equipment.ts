@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'Equipo necesario',
+  'equipment.searchPrompt': 'Buscar equipo',
+  'equipment.cardioGroup': 'Cardio',
+  'equipment.strengthGroup': 'Máquinas de fuerza',
+  'equipment.freeWeights': 'Pesos libres',
+  'equipment.supports': 'Bancos y soportes',
   'equipment.save': 'Guardar',
   'equipment.shortStraightBar': 'Barra recta corta',
   'equipment.rope': 'Cuerda para polea',

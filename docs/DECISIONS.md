@@ -1,5 +1,9 @@
 # CRESUM Decision Log
 
+## 2026-12-15 — Plan artwork and equipment picker
+
+Keep the existing per-exercise storage keys and illustrated defaults. Reuse library artwork, multilingual alias dictionaries and tab glass settings. The equipment picker opens from below with header actions and swipe dismissal.
+
 ## 2026-12-14 — V4 metric widgets
 
 Keep each custom metric as a separate instance alongside the built-in widgets in v2. Save its type, optional exercise ID and comparison period locally. Recompute from completed history in the selected units. Skip unavailable custom metrics on read and preserve valid rows. Removing a card has no effect on workout records.

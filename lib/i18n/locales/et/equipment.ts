@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'Vajalik varustus',
+  'equipment.searchPrompt': 'Otsi varustust',
+  'equipment.cardioGroup': 'Kardio',
+  'equipment.strengthGroup': 'Jõumasinad',
+  'equipment.freeWeights': 'Vabad raskused',
+  'equipment.supports': 'Pingid ja toed',
   'equipment.save': 'Salvesta',
   'equipment.shortStraightBar': 'Lühike sirge tõmbekang',
   'equipment.rope': 'Tõmbeköis',

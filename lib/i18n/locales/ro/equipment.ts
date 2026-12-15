@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'Echipament necesar',
+  'equipment.searchPrompt': 'Caută echipament',
+  'equipment.cardioGroup': 'Aparate cardio',
+  'equipment.strengthGroup': 'Aparate de forță',
+  'equipment.freeWeights': 'Greutăți libere',
+  'equipment.supports': 'Bănci și suporturi',
   'equipment.save': 'Salvează',
   'equipment.shortStraightBar': 'Bară dreaptă scurtă',
   'equipment.rope': 'Frânghie pentru scripete',

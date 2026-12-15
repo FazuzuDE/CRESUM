@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'Benodigd materiaal',
+  'equipment.searchPrompt': 'Materiaal zoeken',
+  'equipment.cardioGroup': 'Cardiotoestellen',
+  'equipment.strengthGroup': 'Krachttoestellen',
+  'equipment.freeWeights': 'Losse gewichten',
+  'equipment.supports': 'Banken en steunen',
   'equipment.save': 'Opslaan',
   'equipment.shortStraightBar': 'Korte rechte stang',
   'equipment.rope': 'Tricepstouw',
