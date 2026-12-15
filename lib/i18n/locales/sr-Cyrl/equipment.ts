@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'Потребна опрема',
+  'equipment.searchPrompt': 'Претражи опрему',
+  'equipment.cardioGroup': 'Кардио',
+  'equipment.strengthGroup': 'Справе за снагу',
+  'equipment.freeWeights': 'Слободни тегови',
+  'equipment.supports': 'Клупе и ослонци',
   'equipment.save': 'Сачувај',
   'equipment.shortStraightBar': 'Кратка равна шипка',
   'equipment.rope': 'Уже за сајлу',

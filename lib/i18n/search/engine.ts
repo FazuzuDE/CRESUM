@@ -416,3 +416,34 @@ export function exerciseSearchScore(
   }
   return best;
 }
+
+// A separate equipment index keeps exercise ranking and history IDs unchanged.
+let equipmentIndex: Map<string, Field> | undefined;
+export function searchEquipment(query: string) {
+  const terms = prepareExerciseQuery(query);
+  if (!terms.values.length) return exerciseEquipmentCatalog;
+  if (!equipmentIndex) {
+    const locales = Object.keys(localeRegistry) as AppLocale[];
+    equipmentIndex = new Map(
+      exerciseEquipmentCatalog.map((item) => {
+        const id = item.id as keyof SearchAliasCatalog['equipment'];
+        const key =
+          'messageKey' in item ? item.messageKey : `catalog.equipment.${id}`;
+        return [
+          id,
+          field([
+            id,
+            ...locales.flatMap((locale) => [
+              label(locale, key),
+              ...searchAliases[locale].equipment[id],
+            ]),
+          ]),
+        ];
+      }),
+    );
+  }
+  const index = equipmentIndex;
+  return exerciseEquipmentCatalog.filter((item) =>
+    terms.values.some((term) => fieldScore(index.get(item.id)!, term) > 0),
+  );
+}

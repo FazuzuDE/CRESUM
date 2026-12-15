@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'อุปกรณ์ที่จำเป็น',
+  'equipment.searchPrompt': 'ค้นหาอุปกรณ์',
+  'equipment.cardioGroup': 'คาร์ดิโอ',
+  'equipment.strengthGroup': 'เครื่องฝึกกล้ามเนื้อ',
+  'equipment.freeWeights': 'ฟรีเวท',
+  'equipment.supports': 'ม้านั่งและที่รองรับ',
   'equipment.save': 'บันทึก',
   'equipment.shortStraightBar': 'บาร์ตรงสั้น',
   'equipment.rope': 'เชือกเคเบิล',

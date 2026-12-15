@@ -12,11 +12,13 @@ export const DEFAULT_GLASS_TRANSPARENCY = 66;
 export function GlassMaterial({
   borderRadius,
   edgeToEdge = false,
+  floating = false,
   solid,
   transparency = DEFAULT_GLASS_TRANSPARENCY,
 }: {
   borderRadius: number;
   edgeToEdge?: boolean;
+  floating?: boolean;
   solid: boolean;
   transparency?: number;
 }) {
@@ -37,7 +39,7 @@ export function GlassMaterial({
       {nativeGlass ? (
         <GlassView
           pointerEvents="none"
-          glassEffectStyle="clear"
+          glassEffectStyle={floating ? 'regular' : 'clear'}
           colorScheme={scheme}
           style={bounds}
         />

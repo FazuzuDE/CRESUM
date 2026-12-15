@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'Reikalinga įranga',
+  'equipment.searchPrompt': 'Ieškoti įrangos',
+  'equipment.cardioGroup': 'Kardio',
+  'equipment.strengthGroup': 'Jėgos treniruokliai',
+  'equipment.freeWeights': 'Laisvieji svoriai',
+  'equipment.supports': 'Suolai ir atramos',
   'equipment.save': 'Išsaugoti',
   'equipment.shortStraightBar': 'Trumpa tiesi rankena',
   'equipment.rope': 'Virvinė rankena',

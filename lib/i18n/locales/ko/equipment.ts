@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': '필요한 장비',
+  'equipment.searchPrompt': '장비 검색',
+  'equipment.cardioGroup': '유산소',
+  'equipment.strengthGroup': '근력 운동 기구',
+  'equipment.freeWeights': '프리 웨이트',
+  'equipment.supports': '벤치 및 지지대',
   'equipment.save': '저장',
   'equipment.shortStraightBar': '짧은 스트레이트 바',
   'equipment.rope': '로프',

@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'Potrebna oprema',
+  'equipment.searchPrompt': 'Pretraži opremu',
+  'equipment.cardioGroup': 'Kardio',
+  'equipment.strengthGroup': 'Sprave za snagu',
+  'equipment.freeWeights': 'Slobodni utezi',
+  'equipment.supports': 'Klupe i oslonci',
   'equipment.save': 'Spremi',
   'equipment.shortStraightBar': 'Kratka ravna šipka',
   'equipment.rope': 'Uže za kolotur',

@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'Необхідне',
+  'equipment.searchPrompt': 'Пошук обладнання',
+  'equipment.cardioGroup': 'Кардіо',
+  'equipment.strengthGroup': 'Силові',
+  'equipment.freeWeights': 'Вільні ваги',
+  'equipment.supports': 'Лави та опори',
   'equipment.save': 'Зберегти',
   'equipment.shortStraightBar': 'Коротка пряма рукоятка',
   'equipment.rope': 'Канатна рукоятка',

@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'Необходимое',
+  'equipment.searchPrompt': 'Поиск оборудования',
+  'equipment.cardioGroup': 'Кардио',
+  'equipment.strengthGroup': 'Силовые',
+  'equipment.freeWeights': 'Свободные веса',
+  'equipment.supports': 'Скамьи и опоры',
   'equipment.save': 'Сохранить',
   'equipment.shortStraightBar': 'Короткая прямая рукоятка',
   'equipment.rope': 'Канат',

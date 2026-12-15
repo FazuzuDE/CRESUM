@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'Необходимо',
+  'equipment.searchPrompt': 'Търсене на оборудване',
+  'equipment.cardioGroup': 'Кардио',
+  'equipment.strengthGroup': 'Силови уреди',
+  'equipment.freeWeights': 'Свободни тежести',
+  'equipment.supports': 'Пейки и опори',
   'equipment.save': 'Запази',
   'equipment.shortStraightBar': 'Къс прав лост',
   'equipment.rope': 'Въже за скрипец',

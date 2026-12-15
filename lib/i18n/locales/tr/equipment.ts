@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'Gerekli ekipman',
+  'equipment.searchPrompt': 'Ekipman ara',
+  'equipment.cardioGroup': 'Kardiyo',
+  'equipment.strengthGroup': 'Kuvvet makineleri',
+  'equipment.freeWeights': 'Serbest ağırlıklar',
+  'equipment.supports': 'Sehpalar ve destekler',
   'equipment.save': 'Kaydet',
   'equipment.shortStraightBar': 'Kısa düz bar',
   'equipment.rope': 'Kablo halatı',

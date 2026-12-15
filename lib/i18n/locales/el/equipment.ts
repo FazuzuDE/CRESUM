@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'Απαραίτητος εξοπλισμός',
+  'equipment.searchPrompt': 'Αναζήτηση εξοπλισμού',
+  'equipment.cardioGroup': 'Αερόβια',
+  'equipment.strengthGroup': 'Όργανα δύναμης',
+  'equipment.freeWeights': 'Ελεύθερα βάρη',
+  'equipment.supports': 'Πάγκοι και στηρίγματα',
   'equipment.save': 'Αποθήκευση',
   'equipment.shortStraightBar': 'Κοντή ίσια μπάρα',
   'equipment.rope': 'Λαβή με σχοινί',

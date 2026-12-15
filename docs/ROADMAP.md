@@ -1,5 +1,9 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-15 — Plan artwork and equipment picker
+
+Check the profile arrow after tab switches, plan inertia and art sizing, equipment search and draft dismissal on physical iOS and Android devices in Light, Dark and Lime Tempo.
+
 ## 2026-12-14 — V4 metric widgets
 
 V4 adds a searchable metric gallery, independently configured instances and expanded charts on Home and Progress. Verify three-across compact cards, long localized values, drag resizing and real equipment images on physical iOS and Android devices. Equipment without transparent art uses a symbol.

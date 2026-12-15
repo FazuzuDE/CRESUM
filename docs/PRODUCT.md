@@ -1,5 +1,9 @@
 # CRESUM — Product Definition
 
+## 2026-12-15 — Plan artwork and equipment picker
+
+Selecting an equipment tile toggles the same draft in both grids. Search matches translated names and equipment aliases across languages. Filter by cardio, strength machines, free weights, benches and supports, or accessories. Save keeps per-exercise preferences. Back and dismissal discard the draft. The plan reads these preferences for pictures only. Preserve programmed targets, attachment identities and history.
+
 ## 2026-12-14 — V4 metric widgets
 
 In Home or Progress customization, choose Add widgets and select a total or search for an exercise. Choose a metric, period and size, then save. Tap to inspect the chart or long press to change, duplicate or remove an instance. Strength metrics compare the first and latest session peaks for working weight, reps or estimated 1RM. Cardio compares recorded minutes per session. Volume, completed sets, workout count and recorded time compare adjacent periods. A missing comparison shows a dash. Zero baselines omit percentages.

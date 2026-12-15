@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'தேவையான உபகரணங்கள்',
+  'equipment.searchPrompt': 'உபகரணங்களைத் தேடு',
+  'equipment.cardioGroup': 'கார்டியோ',
+  'equipment.strengthGroup': 'வலிமைப் பயிற்சி இயந்திரங்கள்',
+  'equipment.freeWeights': 'தனி எடைகள்',
+  'equipment.supports': 'பெஞ்சுகள் மற்றும் ஆதாரங்கள்',
   'equipment.save': 'சேமி',
   'equipment.shortStraightBar': 'குட்டை நேர்க் கம்பி',
   'equipment.rope': 'கயிற்றுக் கைப்பிடி',

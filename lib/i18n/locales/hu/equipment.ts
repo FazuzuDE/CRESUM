@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'Szükséges eszközök',
+  'equipment.searchPrompt': 'Eszközök keresése',
+  'equipment.cardioGroup': 'Kardió',
+  'equipment.strengthGroup': 'Erőgépek',
+  'equipment.freeWeights': 'Szabadsúlyok',
+  'equipment.supports': 'Padok és támaszok',
   'equipment.save': 'Mentés',
   'equipment.shortStraightBar': 'Rövid egyenes rúd',
   'equipment.rope': 'Kötélfogantyú',

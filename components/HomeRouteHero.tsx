@@ -1,11 +1,5 @@
-import { equipmentSource } from './MetricWidget';
-import {
-  Image,
-  useWindowDimensions,
-  Pressable,
-  StyleSheet,
-  View,
-} from 'react-native';
+import { PlanArtwork } from './MetricWidget';
+import { useWindowDimensions, Pressable, StyleSheet, View } from 'react-native';
 import {
   DirectionalIcon as Ionicons,
   LocalizedText as Text,
@@ -43,7 +37,7 @@ export function HomeRouteHero({
   const { width, fontScale } = useWindowDimensions();
   const machine =
     state.equipmentId && width >= 350 && fontScale < 1.3
-      ? equipmentSource(state.equipmentId)
+      ? state.equipmentId
       : undefined;
   return (
     <View testID="home-bca-hero" style={styles.hero}>
@@ -60,14 +54,7 @@ export function HomeRouteHero({
           ) : null}
           {state.meta ? <Text style={styles.copy}>{state.meta}</Text> : null}
         </View>
-        {machine ? (
-          <Image
-            accessible={false}
-            resizeMode="contain"
-            source={machine}
-            style={{ width: 112, height: 112 }}
-          />
-        ) : null}
+        {machine ? <PlanArtwork exercise={machine} size={112} /> : null}
       </View>
       {state.progress !== undefined ? (
         <View accessible={false} style={styles.track}>

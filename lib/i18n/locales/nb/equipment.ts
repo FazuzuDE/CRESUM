@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'Nødvendig utstyr',
+  'equipment.searchPrompt': 'Søk etter utstyr',
+  'equipment.cardioGroup': 'Kondisjon',
+  'equipment.strengthGroup': 'Styrkeapparater',
+  'equipment.freeWeights': 'Frivekter',
+  'equipment.supports': 'Benker og støtter',
   'equipment.save': 'Lagre',
   'equipment.shortStraightBar': 'Kort, rett stang',
   'equipment.rope': 'Tauhåndtak',

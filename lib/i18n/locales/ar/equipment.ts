@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'المعدات المطلوبة',
+  'equipment.searchPrompt': 'البحث عن معدات',
+  'equipment.cardioGroup': 'كارديو',
+  'equipment.strengthGroup': 'أجهزة القوة',
+  'equipment.freeWeights': 'أوزان حرة',
+  'equipment.supports': 'مقاعد ودعامات',
   'equipment.save': 'حفظ',
   'equipment.shortStraightBar': 'بار قصير مستقيم',
   'equipment.rope': 'حبل الكابل',

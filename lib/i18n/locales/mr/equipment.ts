@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'आवश्यक उपकरणे',
+  'equipment.searchPrompt': 'उपकरणे शोधा',
+  'equipment.cardioGroup': 'कार्डिओ',
+  'equipment.strengthGroup': 'शक्तिवर्धक यंत्रे',
+  'equipment.freeWeights': 'फ्री वेट्स',
+  'equipment.supports': 'बेंच आणि आधार',
   'equipment.save': 'जतन करा',
   'equipment.shortStraightBar': 'लहान सरळ बार',
   'equipment.rope': 'रोप अटॅचमेंट',

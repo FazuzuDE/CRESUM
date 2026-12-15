@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'প্রয়োজনীয় সরঞ্জাম',
+  'equipment.searchPrompt': 'সরঞ্জাম খুঁজুন',
+  'equipment.cardioGroup': 'কার্ডিও',
+  'equipment.strengthGroup': 'শক্তিবর্ধক যন্ত্র',
+  'equipment.freeWeights': 'ফ্রি ওয়েট',
+  'equipment.supports': 'বেঞ্চ ও সাপোর্ট',
   'equipment.save': 'সেভ করুন',
   'equipment.shortStraightBar': 'ছোট সোজা বার',
   'equipment.rope': 'দড়ির অ্যাটাচমেন্ট',

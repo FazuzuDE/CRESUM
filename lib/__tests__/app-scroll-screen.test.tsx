@@ -264,3 +264,28 @@ it('keeps the down arrow headed to the final row as the virtualized list measure
     act(() => view.unmount());
   }
 });
+
+it('mounts the glass arrow on a visible tab without losing its measured scroll range', () => {
+  let view: any;
+  const tree = (visible: boolean) => (
+    <TabContentLayout.Provider value={{ visible }}>
+      <AppScrollView dockAware>
+        <Text>Profile</Text>
+      </AppScrollView>
+    </TabContentLayout.Provider>
+  );
+  act(() => {
+    view = create(tree(false));
+  });
+  const list = view.root.findByType(ScrollView);
+  act(() =>
+    list.props.onLayout({
+      nativeEvent: { layout: { height: 400, width: 320 } },
+    }),
+  );
+  act(() => list.props.onContentSizeChange(320, 1300));
+  expect(view.root.findAll(isPressable)).toHaveLength(0);
+  act(() => view.update(tree(true)));
+  expect(view.root.findAll(isPressable)).toHaveLength(1);
+  act(() => view.unmount());
+});

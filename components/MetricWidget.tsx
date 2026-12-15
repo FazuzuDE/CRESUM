@@ -10,6 +10,8 @@ import { useWeightUnits } from './WeightUnitsProvider';
 import { useAppColors, createThemedStyles } from './AppThemeProvider';
 import { spacing, radius, typography } from '@/lib/theme';
 import { illustratedExerciseEquipment } from '@/lib/exercise-equipment-catalog';
+import { ExerciseArtwork } from './ExerciseArtwork';
+import { KettlebellCatalogArtwork } from './KettlebellCatalogArtwork';
 import { catalogArtwork } from './equipmentArtwork';
 import { EquipmentThumbnail, equipmentWordmark } from './EquipmentThumbnail';
 import { findExercise } from '@/lib/exercise-library';
@@ -86,8 +88,8 @@ const opaque = new Set([
   'rope',
   'vertical-leg-press-machine',
 ]);
-function equipmentArt(id: string) {
-  for (const key of illustratedExerciseEquipment(id)) {
+function equipmentArt(id: string, keys = illustratedExerciseEquipment(id)) {
+  for (const key of keys) {
     const source = opaque.has(key) ? undefined : catalogArtwork[key];
     if (source) return { id: key, source };
   }
@@ -95,6 +97,38 @@ function equipmentArt(id: string) {
 }
 export function equipmentSource(id: string) {
   return equipmentArt(id)?.source;
+}
+export function PlanArtwork({
+  selection,
+  exercise,
+  size,
+}: {
+  selection?: string[];
+  exercise: string;
+  size: number;
+}) {
+  const keys = selection ?? illustratedExerciseEquipment(exercise);
+  const machine = equipmentArt(exercise, keys);
+  if (machine) return <EquipmentThumbnail {...machine} size={size} />;
+  const key = keys.find((id) => catalogArtwork[id] || id === 'kettlebell');
+  const source = key && catalogArtwork[key];
+  const imageKey = findExercise(exercise)?.imageKey;
+  if (key === 'kettlebell')
+    return (
+      <View style={{ borderRadius: radius.md, overflow: 'hidden' }}>
+        <KettlebellCatalogArtwork size={size} />
+      </View>
+    );
+  if (source)
+    return (
+      <Image
+        accessible={false}
+        source={source}
+        resizeMode="contain"
+        style={{ width: size, height: size, borderRadius: radius.md }}
+      />
+    );
+  return imageKey ? <ExerciseArtwork size={size} imageKey={imageKey} /> : null;
 }
 export function MetricArt({ spec, size }: { spec: Metric; size: number }) {
   const c = useAppColors();

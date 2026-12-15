@@ -1,4 +1,10 @@
 export default {
+  'equipment.requiredTitle': 'Matériel nécessaire',
+  'equipment.searchPrompt': 'Rechercher du matériel',
+  'equipment.cardioGroup': 'Cardio',
+  'equipment.strengthGroup': 'Machines de musculation',
+  'equipment.freeWeights': 'Poids libres',
+  'equipment.supports': 'Bancs et supports',
   'equipment.save': 'Enregistrer',
   'equipment.shortStraightBar': 'Barre droite courte',
   'equipment.rope': 'Corde de tirage',
