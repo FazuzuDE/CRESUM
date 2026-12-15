@@ -1,5 +1,9 @@
 # CRESUM — Product Definition
 
+## 2026-12-15 — Fixed widget sizes and touch editing
+
+Hold a dashboard card and release to choose a supported size immediately or open layout editing. Drag a card to reorder it, drag its lower corner to resize it, or tap to configure. The minus hides a widget. Save or cancel the draft independently on Home and Progress. Hold a metric for removal or metric settings. Tap it to inspect all values without reflow.
+
 ## 2026-12-15 — Plan artwork and equipment picker
 
 Selecting an equipment tile toggles the same draft in both grids. Search matches translated names and equipment aliases across languages. Filter by cardio, strength machines, free weights, benches and supports, or accessories. Save keeps per-exercise preferences. Back and dismissal discard the draft. The plan reads these preferences for pictures only. Preserve programmed targets, attachment identities and history.

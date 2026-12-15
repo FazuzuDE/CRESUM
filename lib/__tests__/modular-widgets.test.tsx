@@ -1,5 +1,6 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { Text } from 'react-native';
+import { Text, StyleSheet } from 'react-native';
+import { WidgetBoard } from '../../components/WidgetBoard';
 import { AppButton } from '../../components/AppButton';
 import { ProgressScrollView } from '../../components/ProgressScrollView';
 import {
@@ -153,6 +154,15 @@ it.each([
     view.root.findAll((n: any) => n.props.testID?.startsWith('widget-'))[0]
       .props.testID,
   ).toBe('widget-volume');
+  const volume = () => handle('widget-volume').findAll(isPressable)[0];
+  await act(async () => volume().props.onLongPress());
+  await choose('volume · 1×4');
+  expect(
+    JSON.parse((await AsyncStorage.getItem(PROGRESS_LAYOUT_KEY))!).widgets[0]
+      .size,
+  ).toBe('column');
+  await act(async () => volume().props.onLongPress());
+  await tap('Cancel');
   await tap('Customize Progress');
   await tap('Add widgets');
   await choose('Add · Total volume');
@@ -171,5 +181,50 @@ it.each([
   expect(handle('widget-metric-1')).toBeUndefined();
   expect(handle('widget-metric-2')).toBeTruthy();
   expect(await AsyncStorage.getItem(HOME_LAYOUT_KEY)).toBe(legacy);
+  await act(async () => view.unmount());
+});
+
+it('renders identical squares for a volume image and a fallback symbol', async () => {
+  let view: any;
+  await act(async () => {
+    view = create(
+      <AppThemeProvider storage={AsyncStorage}>
+        <WidgetBoard<string>
+          layout={{
+            version: 2,
+            density: 'regular',
+            widgets: [
+              {
+                id: 'metric-1',
+                size: 'icon',
+                visible: true,
+                metric: { kind: 'volume', period: '4W' },
+              },
+              {
+                id: 'metric-2',
+                size: 'icon',
+                visible: true,
+                metric: { kind: 'workouts', period: '4W' },
+              },
+            ],
+          }}
+          tiles={{}}
+          data={{ history: [], now: 0 }}
+          disabled={false}
+          onEdit={() => {}}
+        />
+      </AppThemeProvider>,
+    );
+  });
+  const dimensions = (testID: string) => {
+    const tile = view.root.findAllByProps({ testID })[0];
+    const style = StyleSheet.flatten(
+      tile.findAll(isPressable)[0].props.style({ pressed: false }),
+    );
+    expect(style.width).toBeGreaterThan(0);
+    expect(style.width).toEqual(style.height);
+    return style.width;
+  };
+  expect(dimensions('widget-metric-1')).toEqual(dimensions('widget-metric-2'));
   await act(async () => view.unmount());
 });

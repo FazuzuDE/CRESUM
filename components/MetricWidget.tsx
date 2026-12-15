@@ -168,12 +168,16 @@ export function MetricWidget({
   spec,
   size = 'medium',
   edit,
+  detailVisible,
+  frame,
   expanded = false,
   onToggle,
 }: {
   data: MetricData;
   spec: Metric;
   size?: WidgetSize;
+  detailVisible?: boolean;
+  frame?: { width: number; height: number };
   expanded?: boolean;
   onToggle?: () => void;
   edit?: () => void;
@@ -183,7 +187,7 @@ export function MetricWidget({
   const c = useAppColors(),
     s = styles();
 
-  const { width, fontScale } = useWindowDimensions();
+  const { fontScale } = useWindowDimensions();
   const { history, now } = data;
   const { points, value, delta, ratio } = useMemo(
     () => projectMetric(history, spec, now),
@@ -223,8 +227,12 @@ export function MetricWidget({
       : delta < 0
         ? c.danger
         : c.accentText;
-  const icon = size === 'icon' && !expanded && fontScale <= 1.3 && width >= 320;
+  const icon = size === 'icon' && !expanded;
+  const column = size === 'column' && !expanded;
+  const strip = size === 'strip' && !expanded;
   const small = size === 'small' && !expanded;
+  const fixed = frame && !expanded;
+  const side = frame?.width ?? 100;
   const chart = size === 'large' || expanded;
   const dates = (n: number) =>
     formatDate(locale, n, { day: 'numeric', month: 'short' });
@@ -251,40 +259,150 @@ export function MetricWidget({
     <Text
       numberOfLines={1}
       adjustsFontSizeToFit
-      minimumFontScale={0.65}
+      minimumFontScale={0.55}
+      maxFontSizeMultiplier={1}
       style={[icon ? s.tiny : s.delta, { color }]}
     >
       {change}
       {percent ? ' │ ' + percent : ''}
     </Text>
   );
+  const artSize = frame
+    ? Math.max(
+        18,
+        Math.min(
+          frame.width - 8,
+          icon
+            ? frame.height - 41
+            : strip
+              ? frame.height - 16
+              : small
+                ? frame.height - 100
+                : frame.height * (chart ? 0.45 : 0.76),
+        ),
+      )
+    : 112;
   const art = (
-    <MetricArt
-      spec={spec}
-      size={
-        icon
-          ? spacing.xxxl + spacing.sm
-          : small
-            ? spacing.xxxl * 2
-            : spacing.xxxl * 2 + spacing.md
-      }
-    />
+    <View
+      style={{
+        alignItems: 'center',
+        justifyContent: 'center',
+        width: artSize,
+        height: artSize,
+      }}
+    >
+      <MetricArt spec={spec} size={artSize} />
+    </View>
   );
   return (
     <Pressable
       accessibilityRole="button"
       accessibilityLabel={desc}
-      accessibilityState={{ expanded }}
+      accessibilityState={{ expanded: detailVisible ?? expanded }}
       onLongPress={edit}
       disabled={!onToggle}
       onPress={onToggle}
       style={({ pressed }) => [
         s.card,
         icon && s.icon,
+        fixed && {
+          height: frame.height,
+          width: frame.width,
+          overflow: 'hidden',
+          padding: icon ? 3 : spacing.xs,
+          justifyContent: 'center',
+        },
         pressed && { opacity: 0.8 },
       ]}
     >
-      {icon ? (
+      {fixed && !icon ? (
+        <>
+          <View
+            style={{
+              flexDirection: small || column ? 'column' : 'row',
+              alignItems: 'center',
+              justifyContent: 'space-between',
+              gap: spacing.xxs,
+            }}
+          >
+            <View
+              style={{
+                flexShrink: 1,
+                alignSelf: 'stretch',
+                justifyContent: 'center',
+              }}
+            >
+              <Text
+                numberOfLines={column ? 3 : 1}
+                maxFontSizeMultiplier={1.1}
+                style={s.name}
+                adjustsFontSizeToFit
+              >
+                {title}
+              </Text>
+              {!small && !strip && title !== kind ? (
+                <Text numberOfLines={column ? 2 : 1} style={s.sub}>
+                  {kind}
+                </Text>
+              ) : null}
+              <Text
+                numberOfLines={1}
+                adjustsFontSizeToFit
+                maxFontSizeMultiplier={1.1}
+                style={[s.value, (strip || small || column) && s.number]}
+              >
+                {current
+                  ? [current.value, current.weightUnit].join(' ').trim()
+                  : '—'}
+              </Text>
+              {!strip ? (
+                <>
+                  {trend}
+                  <Text numberOfLines={1} adjustsFontSizeToFit style={s.sub}>
+                    {period}
+                  </Text>
+                </>
+              ) : null}
+            </View>
+            {strip ? (
+              <View style={{ flexShrink: 1 }}>
+                {trend}
+                <Text numberOfLines={1} style={s.sub}>
+                  {period}
+                </Text>
+              </View>
+            ) : null}
+            {art}
+          </View>
+          {chart && points.length > 0 ? (
+            <>
+              <Svg
+                width="100%"
+                height={side * 0.35}
+                viewBox="0 0 300 100"
+                preserveAspectRatio="none"
+              >
+                <Polyline
+                  points={coords.map((p) => p.join(',')).join(' ')}
+                  fill="none"
+                  stroke={c.primary}
+                  strokeWidth={2.5}
+                />
+                <Circle
+                  cx={coords[last][0]}
+                  cy={coords[last][1]}
+                  r={3}
+                  fill={c.primary}
+                />
+              </Svg>
+              <View style={s.axis}>
+                <Text style={s.sub}>{dates(points[0].time)}</Text>
+                <Text style={s.sub}>{dates(points[last].time)}</Text>
+              </View>
+            </>
+          ) : null}
+        </>
+      ) : icon ? (
         <>
           {art}
           <View style={s.bottom}>
@@ -293,12 +411,19 @@ export function MetricWidget({
                 adjustsFontSizeToFit
                 numberOfLines={1}
                 minimumFontScale={0.65}
+                maxFontSizeMultiplier={1}
                 style={s.number}
               >
                 {current?.value ?? '—'}
               </Text>
               {current?.weightUnit ? (
-                <Text style={s.tiny}>{current.weightUnit}</Text>
+                <Text
+                  maxFontSizeMultiplier={1}
+                  numberOfLines={1}
+                  style={s.tiny}
+                >
+                  {current.weightUnit}
+                </Text>
               ) : null}
             </View>
             <View style={s.right}>
@@ -306,6 +431,7 @@ export function MetricWidget({
               <Text
                 numberOfLines={1}
                 adjustsFontSizeToFit
+                maxFontSizeMultiplier={1}
                 style={[s.tiny, { color: c.textSecondary }]}
               >
                 {period}

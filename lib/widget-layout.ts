@@ -4,10 +4,19 @@ import {
   type Metric,
   type MetricId,
 } from './widget-metrics';
-export const metricSizes = ['icon', 'small', 'medium', 'large'] as const;
-export type WidgetSize = 'icon' | 'small' | 'medium' | 'large';
+export const metricSizes = [
+  'icon',
+  'strip',
+  'column',
+  'small',
+  'medium',
+  'large',
+] as const;
+export type WidgetSize = (typeof metricSizes)[number];
 export const dimensions = {
   icon: '1×1',
+  strip: '4×1',
+  column: '1×4',
   small: '2×2',
   medium: '4×2',
   large: '4×4',
@@ -17,6 +26,7 @@ export type Widget<Id extends string> = {
   visible: boolean;
   metric?: Metric;
   size?: WidgetSize;
+  slots?: number;
   spaceBefore?: 1 | 2 | 4;
 };
 export type WidgetLayout<Id extends string> = {
@@ -29,13 +39,34 @@ export type Definition<Id extends string> = {
   supportedSizes: readonly WidgetSize[];
 };
 export const PROGRESS_WIDGET_LAYOUT = [
-  { id: 'wrapped', supportedSizes: ['icon', 'small', 'medium'] },
-  { id: 'volume', supportedSizes: ['icon', 'small', 'medium', 'large'] },
-  { id: 'activity', supportedSizes: ['icon', 'small', 'medium'] },
-  { id: 'records', supportedSizes: ['icon', 'small', 'medium'] },
-  { id: 'performance', supportedSizes: ['icon', 'small', 'medium'] },
-  { id: 'body-weight', supportedSizes: ['icon', 'small', 'medium', 'large'] },
-  { id: 'history', supportedSizes: ['icon', 'small', 'medium'] },
+  {
+    id: 'wrapped',
+    supportedSizes: ['icon', 'strip', 'column', 'small', 'medium'],
+  },
+  {
+    id: 'volume',
+    supportedSizes: ['icon', 'strip', 'column', 'small', 'medium', 'large'],
+  },
+  {
+    id: 'activity',
+    supportedSizes: ['icon', 'strip', 'column', 'small', 'medium'],
+  },
+  {
+    id: 'records',
+    supportedSizes: ['icon', 'strip', 'column', 'small', 'medium'],
+  },
+  {
+    id: 'performance',
+    supportedSizes: ['icon', 'strip', 'column', 'small', 'medium'],
+  },
+  {
+    id: 'body-weight',
+    supportedSizes: ['icon', 'strip', 'column', 'small', 'medium', 'large'],
+  },
+  {
+    id: 'history',
+    supportedSizes: ['icon', 'strip', 'column', 'small', 'medium'],
+  },
 ] as const;
 export type ProgressWidgetId = (typeof PROGRESS_WIDGET_LAYOUT)[number]['id'];
 export const PROGRESS_LAYOUT_KEY = 'cresum_progress_layout_v2';
@@ -79,16 +110,22 @@ export function parseLayout<Id extends string>(
     )
       throw invalid();
     if (saved.some((w) => w.id === row.id)) continue;
+    const offset =
+      raw.version === 2 &&
+      Number.isInteger(row.slots) &&
+      row.slots > 0 &&
+      row.slots <= 32
+        ? { slots: row.slots }
+        : {};
     if (raw.version === 2 && isMetric(row.id)) {
       const metric = readMetric(row.metric);
       if (metric)
         saved.push({
           id: row.id,
           metric,
+          ...offset,
           visible: row.visible,
-          ...(metricSizes.includes(row.size) && row.size !== 'medium'
-            ? { size: row.size }
-            : {}),
+          ...(metricSizes.includes(row.size) ? { size: row.size } : {}),
           ...([1, 2, 4].includes(row.spaceBefore)
             ? { spaceBefore: row.spaceBefore }
             : {}),
@@ -99,11 +136,11 @@ export function parseLayout<Id extends string>(
     if (!def) continue;
     const item: Widget<Id> = {
       id: def.id,
+      ...offset,
       visible: def.id === required || row.visible,
     };
     if (raw.version === 2) {
-      if (def.supportedSizes.includes(row.size) && row.size !== 'medium')
-        item.size = row.size;
+      if (def.supportedSizes.includes(row.size)) item.size = row.size;
       if ([1, 2, 4].includes(row.spaceBefore))
         item.spaceBefore = row.spaceBefore;
     }

@@ -39,6 +39,7 @@ export function HomeDragGrid({
   disabled,
   scroll,
   onBegin,
+  onInspect,
   onMove,
   onLayout,
   onRowLayout,
@@ -49,6 +50,7 @@ export function HomeDragGrid({
   disabled: boolean;
   scroll: ProgramScroll;
   onBegin: () => boolean;
+  onInspect?: (id: HomeWidgetId) => void;
   onMove: (id: HomeWidgetId, target: HomeWidgetId) => void;
   onLayout: NonNullable<React.ComponentProps<typeof View>['onLayout']>;
   onRowLayout: (id: string, y: number) => void;
@@ -58,11 +60,19 @@ export function HomeDragGrid({
   useLayoutEffect(() => {
     translate.current = t;
   }, [t]);
-  const latest = useRef({ items, disabled, onBegin, onMove });
+  const latest = useRef({
+    items,
+    disabled,
+    onBegin,
+    onMove,
+    onInspect,
+    editing,
+  });
   useLayoutEffect(() => {
-    latest.current = { items, disabled, onBegin, onMove };
-  }, [items, disabled, onBegin, onMove]);
+    latest.current = { items, disabled, onBegin, onMove, onInspect, editing };
+  }, [items, disabled, onBegin, onMove, onInspect, editing]);
   const layouts = useRef(new Map<string, Partial<Layout>>());
+  const inspecting = useRef(false);
   const held = useRef<Held | null>(null);
   const alive = useRef(true);
   const [offset] = useState(() => new Animated.Value(0));
@@ -150,6 +160,7 @@ export function HomeDragGrid({
         ['inactive', 'background'].includes(AppState.currentState ?? '')
       )
         return;
+      inspecting.current = !current.editing;
       if (!current.onBegin()) return;
       feedback();
       const ids = current.items.map((x) => x.id),
@@ -199,7 +210,7 @@ export function HomeDragGrid({
     [move, scroll],
   );
   const end = useCallback(
-    (id: string, success: boolean) => {
+    (id: string, success: boolean, distance: number) => {
       const drag = held.current,
         current = latest.current;
       if (!alive.current || !drag || drag.id !== id) return;
@@ -221,7 +232,16 @@ export function HomeDragGrid({
           }),
         );
       }
+      const inspect =
+        success &&
+        !current.disabled &&
+        drag.from === drag.target &&
+        distance < 5 &&
+        Math.abs(drag.translation) < 5 &&
+        !drag.scroll;
       cancel();
+      if (inspect && inspecting.current)
+        current.onInspect?.(id as HomeWidgetId);
     },
     [cancel],
   );
@@ -313,7 +333,7 @@ type CardProps = {
   measure: (id: string, patch: Partial<Layout>) => void;
   start: (id: string, y: number) => void;
   change: (id: string, translation: number, y: number) => void;
-  end: (id: string, success: boolean) => void;
+  end: (id: string, success: boolean, distance: number) => void;
   cancel: (id?: string) => void;
   onAccessibleMove: (direction: number) => void;
 };
@@ -374,7 +394,9 @@ function DragCard({
         .runOnJS(true)
         .onStart((e) => start(id, e.absoluteY))
         .onUpdate((e) => change(id, e.translationY, e.absoluteY))
-        .onEnd((_e, success) => end(id, success))
+        .onEnd((e, success) =>
+          end(id, success, Math.hypot(e.translationX, e.translationY)),
+        )
         .onFinalize(() => cancel(id)),
     [disabled, count, start, id, change, end, cancel],
   );

@@ -590,7 +590,7 @@ export function HomeDashboard({
     exerciseId: string;
     name: string;
   }>();
-  const [focusMetric, setFocusMetric] = useState<MetricId>();
+  const [focusMetric, setFocusMetric] = useState<HomeWidgetId | MetricId>();
   const [editingLayout, setEditingLayout] = useState(false);
   const [draft, setDraft] = useState<HomeLayout | null>(null);
   const draftRef = useRef<HomeLayout | null>(null);
@@ -1170,6 +1170,11 @@ export function HomeDashboard({
             }
             scroll={dragScroll}
             onBegin={beginEditing}
+            onInspect={(id) => {
+              cancelEditing();
+              setFocusMetric(id);
+              setEditingLayout(true);
+            }}
             onMove={moveBlock}
             onLayout={(event) => setGridTop(event.nativeEvent.layout.y)}
             onRowLayout={rowLayout}

@@ -288,3 +288,20 @@ it('lifts the entire grid row above its siblings during a drag', async () => {
     await act(async () => v.unmount());
   }
 });
+it('opens size choices on a stationary hold without committing a draft', async () => {
+  const { v } = await render();
+  try {
+    const g = gesture(v, 'week');
+    act(() => g.handlers.onStart({ absoluteY: 100 }));
+    act(() => g.handlers.onEnd({ translationX: 1, translationY: 1 }, true));
+    expect(
+      v.root.findAll((n: any) => n.props.accessibilityLabel?.endsWith(' · 1×1'))
+        .length,
+    ).toBeGreaterThan(0);
+    await act(async () => button(v, 'Cancel').props.onPress());
+    expect(button(v, 'Done')).toBeUndefined();
+    expect(await AsyncStorage.getItem(HOME_LAYOUT_KEY)).toBeNull();
+  } finally {
+    await act(async () => v.unmount());
+  }
+});

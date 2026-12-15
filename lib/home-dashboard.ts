@@ -17,23 +17,23 @@ import type { WorkoutSession, WorkoutTemplate } from './workout-model';
 export const HOME_WIDGET_LAYOUT = [
   {
     id: 'week',
-    supportedSizes: ['icon', 'small', 'medium'],
+    supportedSizes: ['icon', 'strip', 'column', 'small', 'medium'],
     defaultSize: 'medium',
   },
   { id: 'primary', supportedSizes: ['medium'], defaultSize: 'medium' },
   {
     id: 'summary',
-    supportedSizes: ['icon', 'small', 'medium'],
+    supportedSizes: ['icon', 'strip', 'column', 'small', 'medium'],
     defaultSize: 'medium',
   },
   {
     id: 'latest',
-    supportedSizes: ['icon', 'small', 'medium'],
+    supportedSizes: ['icon', 'strip', 'column', 'small', 'medium'],
     defaultSize: 'medium',
   },
   {
     id: 'templates',
-    supportedSizes: ['icon', 'small', 'medium'],
+    supportedSizes: ['icon', 'strip', 'column', 'small', 'medium'],
     defaultSize: 'medium',
   },
 ] as const;
