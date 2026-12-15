@@ -1,11 +1,6 @@
+import { createContext, useContext, useState, type ReactNode } from 'react';
 import {
-  Fragment,
-  createContext,
-  useContext,
-  useState,
-  type ReactNode,
-} from 'react';
-import {
+  ScrollView,
   Pressable,
   View,
   useWindowDimensions,
@@ -17,8 +12,10 @@ import {
 } from './LayoutDirection';
 import { createThemedStyles, useAppColors } from './AppThemeProvider';
 import { radius, spacing, typography } from '@/lib/theme';
+import { ScreenModal } from './ScreenModal';
+import { AppScrollView } from './AppScrollView';
+import { gridFrames } from '@/lib/widget-grid';
 import type { Widget, WidgetLayout } from '@/lib/widget-layout';
-import { useLocalization } from './LocalizationProvider';
 import { MetricWidget, type MetricData } from './MetricWidget';
 import { isMetric, type MetricId } from '@/lib/widget-metrics';
 const largeChart = createContext(false);
@@ -30,26 +27,6 @@ export type Tile = {
   trend?: readonly number[];
   content: ReactNode;
 };
-export function cellWidth(size: Widget<string>['size'], single: boolean) {
-  return single
-    ? '100%'
-    : size === 'icon'
-      ? '25%'
-      : size === 'small'
-        ? '50%'
-        : '100%';
-}
-export function widgetWidth(
-  size: Widget<string>['size'],
-  metric: boolean,
-  width: number,
-  fontScale: number,
-) {
-  const single = fontScale > 1.3 || width < 320;
-  if (metric && size === 'icon' && !single)
-    return width < 365 || fontScale > 1.1 ? '50%' : '33.333%';
-  return cellWidth(size, single);
-}
 export const symbols = {
   week: 'calendar-outline',
   latest: 'time-outline',
@@ -99,130 +76,186 @@ export function WidgetBoard<Id extends string>({
   layout: WidgetLayout<Id>;
   tiles: Record<Id, Tile>;
   data: MetricData;
-  onEdit: (id?: MetricId) => void;
+  onEdit: (id?: Id | MetricId) => void;
   disabled: boolean;
   onLayout?: ViewProps['onLayout'];
   onRowLayout?: (id: string, y: number) => void;
 }) {
   const s = useStyles(),
-    colors = useAppColors(),
-    { t } = useLocalization();
-  const { fontScale, width } = useWindowDimensions();
+    colors = useAppColors();
+  const { width } = useWindowDimensions();
+  const [measured, measure] = useState<number>();
   const [expanded, setExpanded] = useState<Id | MetricId>();
-  const gap = layout.density === 'compact' ? spacing.sm : spacing.md;
-  const single = fontScale > 1.3 || width < 320;
+  const gap = layout.density === 'compact' ? spacing.xs : spacing.sm;
+  const available = measured ?? Math.max(1, width - spacing.md * 2);
+  type Entry = Widget<Id | MetricId>;
+  const bands: Entry[][] = [];
+  for (const item of layout.widgets) {
+    if (!item.visible || (!isMetric(item.id) && !tiles[item.id]?.content))
+      continue;
+    const tail = bands.at(-1);
+    if ((item.metric || item.size) && tail && (tail[0].metric || tail[0].size))
+      tail.push(item);
+    else bands.push([item]);
+  }
+  const close = () => setExpanded(undefined);
+  const current = layout.widgets.find((w) => w.visible && w.id === expanded);
+  const full = (item: Entry, tile: Tile) => (
+    <Pressable
+      accessible={false}
+      onLongPress={disabled ? undefined : () => onEdit(item.id)}
+      delayLongPress={450}
+    >
+      <largeChart.Provider value={item.size === 'large'}>
+        {tile.content}
+      </largeChart.Provider>
+    </Pressable>
+  );
   return (
     <View
-      style={{ flexDirection: 'row', flexWrap: 'wrap', margin: -gap / 2 }}
-      onLayout={onLayout}
+      style={{ gap }}
+      onLayout={(e) => {
+        measure(e.nativeEvent.layout.width);
+        onLayout?.(e);
+      }}
     >
-      {layout.widgets.map(({ id, visible, size, spaceBefore, metric }) => {
-        const tile = isMetric(id) ? undefined : tiles[id];
-        if (!visible || (!tile?.content && !metric)) return null;
-        const mini = size === 'icon' || size === 'small',
-          open = (mini || !!metric) && expanded === id;
-        const icon = size === 'icon' && !single;
-        return (
-          <Fragment key={id}>
-            {spaceBefore ? (
-              <View
-                pointerEvents="none"
-                style={{
-                  width:
-                    spaceBefore === 1
-                      ? '25%'
-                      : spaceBefore === 2
-                        ? '50%'
-                        : '100%',
-                  minHeight: spacing.xxxl,
-                }}
-              />
-            ) : null}
+      {bands.map((band) => {
+        const first = band[0];
+        if (!first.metric && !first.size && !isMetric(first.id))
+          return (
             <View
-              testID={'widget-' + id}
-              onLayout={(e) => onRowLayout?.(id, e.nativeEvent.layout.y)}
-              style={{
-                width: widgetWidth(
-                  open ? 'medium' : size,
-                  !!metric,
-                  width,
-                  fontScale,
-                ),
-                padding: metric && icon && !open ? spacing.xxs : gap / 2,
-              }}
+              key={first.id}
+              testID={'widget-' + first.id}
+              style={{ marginTop: first.spaceBefore ? spacing.xxxl : 0 }}
+              onLayout={(e) => onRowLayout?.(first.id, e.nativeEvent.layout.y)}
             >
-              {metric && isMetric(id) ? (
-                <MetricWidget
-                  spec={metric}
-                  expanded={open}
-                  onToggle={() => setExpanded(open ? undefined : id)}
-                  data={data}
-                  size={size}
-                  edit={disabled ? undefined : () => onEdit(id)}
-                />
-              ) : !tile ? null : mini && !open ? (
-                <Pressable
-                  accessibilityRole="button"
-                  accessibilityLabel={[tile.label, tile.value]
-                    .filter(Boolean)
-                    .join(', ')}
-                  accessibilityState={{ expanded: false }}
-                  onPress={() => setExpanded(id)}
-                  onLongPress={disabled ? undefined : () => onEdit()}
-                  style={({ pressed }) => [
-                    s.mini,
-                    icon && s.icon,
-                    pressed && s.pressed,
-                  ]}
+              {full(first, tiles[first.id])}
+            </View>
+          );
+        const { frames, height } = gridFrames(band, available, gap);
+        return (
+          <View
+            key={first.id}
+            style={{ height }}
+            onLayout={(e) => {
+              const y = e.nativeEvent.layout.y;
+              band.forEach((w, i) => onRowLayout?.(w.id, y + frames[i]!.y));
+            }}
+          >
+            {band.map(({ id, size, metric }, i) => {
+              const f = frames[i]!;
+              const tile = isMetric(id) ? undefined : tiles[id];
+              const open = expanded === id;
+              const edit = disabled ? undefined : () => onEdit(id);
+              const icon = size === 'icon';
+              return (
+                <View
+                  key={id}
+                  testID={'widget-' + id}
+                  style={{
+                    position: 'absolute',
+                    start: f.x,
+                    top: f.y,
+                    width: f.width,
+                    height: f.height,
+                    overflow: 'hidden',
+                    borderRadius: radius.lg,
+                  }}
                 >
-                  <Icon
-                    name={symbols[id as keyof typeof symbols] ?? 'grid-outline'}
-                    size={24}
-                    color={colors.primary}
-                  />
-                  {!icon ? (
-                    <>
-                      <Text style={s.label}>{tile.label}</Text>
-                      {tile.value ? (
-                        <Text style={s.value}>{tile.value}</Text>
-                      ) : null}
-                      {tile.trend ? <MiniTrend values={tile.trend} /> : null}
-                    </>
-                  ) : null}
-                </Pressable>
-              ) : (
-                <>
-                  {open ? (
+                  {metric ? (
+                    <MetricWidget
+                      spec={metric}
+                      data={data}
+                      size={size}
+                      frame={f}
+                      detailVisible={open}
+                      onToggle={() => setExpanded(open ? undefined : id)}
+                      edit={edit}
+                    />
+                  ) : tile && (size === 'medium' || size === 'large') ? (
+                    <ScrollView nestedScrollEnabled>
+                      {full(band[i], tile)}
+                    </ScrollView>
+                  ) : tile ? (
                     <Pressable
                       accessibilityRole="button"
-                      accessibilityLabel={t('workout.collapse')}
-                      accessibilityState={{ expanded: true }}
-                      style={s.fold}
-                      onPress={() => setExpanded(undefined)}
+                      accessibilityLabel={[tile.label, tile.value]
+                        .filter(Boolean)
+                        .join(', ')}
+                      accessibilityState={{ expanded: open }}
+                      onPress={() => setExpanded(id)}
+                      onLongPress={edit}
+                      style={({ pressed }) => [
+                        s.mini,
+                        icon && s.icon,
+                        size === 'strip' && {
+                          flexDirection: 'row',
+                          alignItems: 'center',
+                        },
+                        pressed && s.pressed,
+                      ]}
                     >
                       <Icon
-                        name="chevron-up"
-                        size={22}
+                        name={
+                          symbols[id as keyof typeof symbols] ?? 'grid-outline'
+                        }
+                        size={24}
                         color={colors.primary}
                       />
-                      <Text style={s.label}>{tile.label}</Text>
+                      {!icon ? (
+                        <>
+                          <Text numberOfLines={2} style={s.label}>
+                            {tile.label}
+                          </Text>
+                          {tile.value ? (
+                            <Text
+                              numberOfLines={1}
+                              adjustsFontSizeToFit
+                              style={s.value}
+                            >
+                              {tile.value}
+                            </Text>
+                          ) : null}
+                          {tile.trend && size !== 'strip' ? (
+                            <MiniTrend values={tile.trend} />
+                          ) : null}
+                        </>
+                      ) : null}
                     </Pressable>
                   ) : null}
-                  <Pressable
-                    accessible={false}
-                    onLongPress={disabled ? undefined : () => onEdit()}
-                    delayLongPress={500}
-                  >
-                    <largeChart.Provider value={size === 'large'}>
-                      {tile.content}
-                    </largeChart.Provider>
-                  </Pressable>
-                </>
-              )}
-            </View>
-          </Fragment>
+                </View>
+              );
+            })}
+          </View>
         );
       })}
+      {current ? (
+        <ScreenModal
+          visible
+          animationType="slide"
+          presentationStyle="pageSheet"
+          allowSwipeDismissal
+          onRequestClose={close}
+        >
+          <AppScrollView
+            branded
+            back={{ onPress: close }}
+            style={{ backgroundColor: colors.background }}
+            contentContainerStyle={{ padding: spacing.md }}
+          >
+            {current.metric ? (
+              <MetricWidget
+                spec={current.metric}
+                data={data}
+                expanded
+                onToggle={close}
+              />
+            ) : !isMetric(current.id) ? (
+              tiles[current.id]?.content
+            ) : null}
+          </AppScrollView>
+        </ScreenModal>
+      ) : null}
     </View>
   );
 }
@@ -233,10 +266,10 @@ const useStyles = createThemedStyles((colors) => ({
     padding: spacing.md,
     gap: spacing.sm,
     borderRadius: radius.xl,
-    minHeight: spacing.xxxl * 3,
+
     justifyContent: 'center',
   },
-  icon: { alignItems: 'center', padding: spacing.xs, minHeight: spacing.xxxl },
+  icon: { alignItems: 'center', padding: spacing.xs, minHeight: 0 },
   label: {
     ...typography.subheadline,
     color: colors.textSecondary,

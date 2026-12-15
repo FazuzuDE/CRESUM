@@ -9,7 +9,7 @@ import {
 import { SegmentedControl } from './SegmentedControl';
 import { ScreenModal } from './ScreenModal';
 import { useState } from 'react';
-import { Pressable, Switch, View } from 'react-native';
+import { Pressable, ScrollView, Switch, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { AppScrollView } from './AppScrollView';
@@ -35,11 +35,12 @@ import {
 import { MetricCatalog, MetricOptions } from './MetricCatalog';
 import { MetricWidget, metricTitle, type MetricData } from './MetricWidget';
 import { type MetricId, type Metric, isMetric } from '@/lib/widget-metrics';
+import { gridFrames } from '@/lib/widget-grid';
 import { WidgetPreview } from './WidgetPreview';
 type Props<Id extends string> = {
   initial: WidgetLayout<Id>;
   data: MetricData;
-  focusMetric?: MetricId;
+  focusMetric?: Id | MetricId;
   saving: boolean;
   error: boolean;
   onSave: (layout: WidgetLayout<Id>) => void;
@@ -85,7 +86,7 @@ export function WidgetEditor<Id extends string>({
   const { t, locale } = useLocalization();
   const [draft, setDraft] = useState(initial);
   const [catalog, setCatalog] = useState(false);
-  const [selected, select] = useState<MetricId | undefined>(focusMetric);
+  const [selected, select] = useState<Id | MetricId | undefined>(focusMetric);
   const current = draft.widgets.find((w) => w.id === selected);
   const labelFor = (id: Id | MetricId) => {
     if (!isMetric(id)) return baseLabel(id);
@@ -103,7 +104,9 @@ export function WidgetEditor<Id extends string>({
     setCatalog(false);
     select(id);
   }
-  function update(changes: Partial<Widget<MetricId>>) {
+  function update(
+    changes: Pick<Partial<Widget<MetricId>>, 'size' | 'metric' | 'visible'>,
+  ) {
     setDraft({
       ...draft,
       widgets: draft.widgets.map((w) =>
@@ -117,17 +120,175 @@ export function WidgetEditor<Id extends string>({
   const close = () => {
     if (!saving) onClose();
   };
+  const [width, measure] = useState(320);
   const detail = current?.metric;
+  const sizes = current
+    ? detail
+      ? metricSizes
+      : definitions.find((def) => def.id === current.id)!.supportedSizes
+    : [];
+  const frame = current
+    ? gridFrames(
+        [{ size: current.size, visible: true }],
+        width,
+        draft.density === 'compact' ? spacing.xs : spacing.sm,
+      ).frames[0]
+    : undefined;
+  const [quick, setQuick] = useState(!!focusMetric);
   const back = () => {
+    setQuick(false);
     setCatalog(false);
     select(undefined);
   };
+  const sizeMenu =
+    current && sizes.length > 1 ? (
+      <View
+        style={{
+          flexDirection: 'row',
+          flexWrap: 'wrap',
+          gap: spacing.xxs,
+        }}
+      >
+        {sizes.map((value) => (
+          <Pressable
+            key={value}
+            accessibilityRole="button"
+            disabled={saving}
+            accessibilityState={{
+              selected: (current.size ?? 'medium') === value,
+            }}
+            accessibilityLabel={
+              labelFor(current.id) + ' · ' + dimensions[value]
+            }
+            onPress={() => {
+              if (quick) {
+                const next = {
+                  ...draft,
+                  widgets: draft.widgets.map((w) =>
+                    w.id === selected ? { ...w, size: value } : w,
+                  ),
+                };
+                setDraft(next);
+                onSave(next);
+              } else update({ size: value });
+            }}
+            style={{
+              padding: spacing.xs,
+              minHeight: 44,
+              minWidth: 44,
+              backgroundColor:
+                (current.size ?? 'medium') === value
+                  ? colors.primaryTint
+                  : colors.surface,
+              borderRadius: radius.sm,
+              justifyContent: 'center',
+              alignItems: 'center',
+            }}
+          >
+            <Text style={{ color: colors.accentText }}>
+              {dimensions[value]}
+            </Text>
+          </Pressable>
+        ))}
+      </View>
+    ) : null;
+  if (quick && current)
+    return (
+      <ScreenModal
+        visible
+        transparent
+        animationType="fade"
+        onRequestClose={close}
+      >
+        <SafeAreaView
+          style={{
+            flex: 1,
+            justifyContent: 'center',
+            padding: spacing.md,
+            backgroundColor: 'rgba(0,0,0,0.42)',
+          }}
+        >
+          <Pressable
+            style={{
+              position: 'absolute',
+              top: 0,
+              bottom: 0,
+              left: 0,
+              right: 0,
+            }}
+            onPress={close}
+            accessible={false}
+          />
+          <View
+            style={{
+              maxHeight: '95%',
+              maxWidth: 420,
+              width: '100%',
+              alignSelf: 'center',
+              backgroundColor: colors.surface,
+              borderRadius: radius.lg,
+              overflow: 'hidden',
+            }}
+          >
+            <ScrollView
+              style={{ flexGrow: 0 }}
+              contentContainerStyle={s.content}
+            >
+              <Text style={s.label}>{labelFor(current.id)}</Text>
+              {sizeMenu}
+              {error ? (
+                <Text accessibilityRole="alert" style={s.copy}>
+                  {t('home.saveError')}
+                </Text>
+              ) : null}
+              <AppButton
+                secondary
+                disabled={saving}
+                title={t(home ? 'home.customize' : 'home.customizeProgress')}
+                onPress={back}
+              />
+              {detail ? (
+                <AppButton
+                  secondary
+                  disabled={saving}
+                  title={t('stats.metricGroup')}
+                  onPress={() => setQuick(false)}
+                />
+              ) : null}
+              {current.id !== 'primary' ? (
+                <AppButton
+                  secondary
+                  disabled={saving}
+                  title={detail ? t('templates.delete') : t('home.hidden')}
+                  onPress={() => {
+                    if (detail)
+                      setDraft({
+                        ...draft,
+                        widgets: draft.widgets.filter((w) => w.id !== selected),
+                      });
+                    else update({ visible: false });
+                    back();
+                  }}
+                />
+              ) : null}
+              <AppButton
+                secondary
+                presentation="text"
+                disabled={saving}
+                title={t('home.cancel')}
+                onPress={close}
+              />
+            </ScrollView>
+          </View>
+        </SafeAreaView>
+      </ScreenModal>
+    );
   return (
     <ScreenModal
       visible
       animationType="slide"
       presentationStyle="pageSheet"
-      onRequestClose={catalog || detail ? back : close}
+      onRequestClose={catalog || current ? back : close}
     >
       <SafeAreaView edges={['left', 'right', 'bottom']} style={s.screen}>
         {catalog ? (
@@ -141,7 +302,7 @@ export function WidgetEditor<Id extends string>({
             branded
             contentContainerStyle={s.content}
           >
-            {detail && current ? (
+            {current ? (
               <>
                 <AppButton
                   title={t(home ? 'home.customize' : 'home.customizeProgress')}
@@ -149,53 +310,63 @@ export function WidgetEditor<Id extends string>({
                   swipeBack
                   onPress={back}
                 />
-                <View
-                  style={{
-                    alignSelf: 'center',
-                    width:
-                      current.size === 'icon'
-                        ? '40%'
-                        : current.size === 'small'
-                          ? '50%'
-                          : '100%',
-                  }}
-                >
-                  <MetricWidget data={data} spec={detail} size={current.size} />
-                </View>
-                <MetricOptions
-                  disabled={saving}
-                  spec={detail}
-                  change={(metric) => update({ metric })}
-                />
-                <Text style={s.label}>{t('home.widgetSize')}</Text>
-                <SegmentedControl
-                  accessibilityLabel={t('home.widgetSize')}
-                  options={metricSizes.map((value) => ({
-                    value,
-                    label: dimensions[value],
-                  }))}
-                  value={current.size ?? 'medium'}
-                  disabled={saving}
-                  onChange={(size) => update({ size })}
-                />
-                <AppButton
-                  secondary
-                  disabled={saving}
-                  title={t('templates.duplicate')}
-                  onPress={() => add(detail, current.size ?? 'medium')}
-                />
-                <AppButton
-                  secondary
-                  disabled={saving}
-                  title={t('templates.delete')}
-                  onPress={() => {
-                    setDraft({
-                      ...draft,
-                      widgets: draft.widgets.filter((w) => w.id !== selected),
-                    });
-                    back();
-                  }}
-                />
+                <Text style={s.label}>{labelFor(current.id)}</Text>
+                {sizeMenu}
+                {detail && frame ? (
+                  <>
+                    <View
+                      onLayout={(e) => measure(e.nativeEvent.layout.width)}
+                      style={{ alignItems: 'center' }}
+                    >
+                      <MetricWidget
+                        data={data}
+                        spec={detail}
+                        size={current.size}
+                        frame={frame}
+                      />
+                    </View>
+                    <MetricOptions
+                      disabled={saving}
+                      spec={detail}
+                      change={(metric) => update({ metric })}
+                    />
+                  </>
+                ) : null}
+                {current.id !== 'primary' ? (
+                  <AppButton
+                    secondary
+                    disabled={saving}
+                    title={t('home.hidden')}
+                    onPress={() => {
+                      update({ visible: false });
+                      back();
+                    }}
+                  />
+                ) : null}
+                {detail ? (
+                  <>
+                    <AppButton
+                      secondary
+                      disabled={saving}
+                      title={t('templates.duplicate')}
+                      onPress={() => add(detail, current.size ?? 'medium')}
+                    />
+                    <AppButton
+                      secondary
+                      disabled={saving}
+                      title={t('templates.delete')}
+                      onPress={() => {
+                        setDraft({
+                          ...draft,
+                          widgets: draft.widgets.filter(
+                            (w) => w.id !== selected,
+                          ),
+                        });
+                        back();
+                      }}
+                    />
+                  </>
+                ) : null}
               </>
             ) : (
               <>
@@ -219,6 +390,8 @@ export function WidgetEditor<Id extends string>({
                   onPress={() => setCatalog(true)}
                 />
                 <WidgetPreview
+                  data={data}
+                  select={select}
                   layout={draft}
                   label={labelFor}
                   definitions={definitions}
@@ -405,6 +578,7 @@ export function WidgetEditor<Id extends string>({
                                     x.id === widget.id
                                       ? {
                                           ...x,
+                                          slots: undefined,
                                           spaceBefore:
                                             (Number(v) as 1 | 2 | 4) ||
                                             undefined,

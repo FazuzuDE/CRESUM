@@ -1,9 +1,11 @@
+import type { MetricId } from '@/lib/widget-metrics';
+import type { ProgressWidgetId } from '@/lib/widget-layout';
 import { useState } from 'react';
 import { View, type StyleProp, type ViewStyle } from 'react-native';
 import { AppScrollView } from './AppScrollView';
 
 import { metricTitle, type MetricData } from './MetricWidget';
-import type { MetricId } from '@/lib/widget-metrics';
+
 import { WidgetBoard, type Tile } from './WidgetBoard';
 import { WidgetEditor } from './HomeLayoutEditor';
 import { useProgressLayout } from './useHomeLayout';
@@ -54,7 +56,7 @@ function ProgressDashboard({
   data = { history: [], now: 0 },
 }: Props) {
   const prefs = useProgressLayout();
-  const [focusMetric, setFocusMetric] = useState<MetricId>();
+  const [focusMetric, setFocusMetric] = useState<ProgressWidgetId | MetricId>();
   const [editing, setEditing] = useState(false);
   const { t, locale } = useLocalization(),
     colors = useAppColors();
@@ -64,7 +66,7 @@ function ProgressDashboard({
     sections.map((entry) => [entry.id, entry]),
   );
   const busy = prefs.loading || prefs.saving;
-  const open = (id?: MetricId) => {
+  const open = (id?: ProgressWidgetId | MetricId) => {
     setFocusMetric(id);
     prefs.clearSaveError();
     setEditing(true);

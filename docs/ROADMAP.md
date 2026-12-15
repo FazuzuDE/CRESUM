@@ -1,5 +1,9 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-15 — Fixed widget sizes and touch editing
+
+Home and Progress now support a fixed widget grid and quick editing. Device QA remains open. Check drag, corner snapping, dismissal, scrolling, RTL, reduced motion and artwork fallback across light, dark and Lime Tempo on iOS and Android.
+
 ## 2026-12-15 — Plan artwork and equipment picker
 
 Check the profile arrow after tab switches, plan inertia and art sizing, equipment search and draft dismissal on physical iOS and Android devices in Light, Dark and Lime Tempo.

@@ -1,12 +1,16 @@
 # CRESUM Design System v1.0
 
+## 2026-12-15 — Fixed widget sizes and touch editing
+
+Use four equal columns on Home and Progress. Sizes are width × height in cells, including internal gutters. A 1×1 square reserves the same space for artwork or a symbol. Support 4×1, 1×4, 2×2, 4×2 and 4×4 where the widget allows them. Open the full metric in a sheet. Show a minus control, a trailing resize corner and the current size while dragging. Respect reduced motion and RTL.
+
 ## 2026-12-15 — Plan artwork and equipment picker
 
 Use the shared floating glass material for the scroll arrow on visible tabs. Give plan sheets a themed background and large square library illustrations at the trailing edge. In the equipment sheet, pin Back and Save above the selected grid, search field, group filters and grouped catalog. Use six columns, an unfilled green ring and a check for selected items. Respect the Lime Tempo accent.
 
 ## 2026-12-14 — V4 metric widgets
 
-V4 metric cards use transparent equipment artwork or a themed symbol. A 1×1 metric shows the value and unit on the left, signed change and percentage separated by a vertical rule on the right, with the period below. Fit three across, then two or one for increased text size or reduced width. Keep four-column shortcuts for legacy widgets. Place artwork below the summary at 2×2 and beside it at 4×2. Include a chart at 4×4. Keep red muscle highlights across themes.
+V4 metric cards use transparent equipment artwork or a themed symbol. A 1×1 metric shows the value and unit on the left, signed change and percentage separated by a vertical rule on the right, with the period below. Use the shared four-column grid. Place artwork below the summary at 2×2 and beside it at 4×2. Include a chart at 4×4. Keep red muscle highlights across themes.
 
 ## 2026-12-14 — Modular Home and Progress widgets
 

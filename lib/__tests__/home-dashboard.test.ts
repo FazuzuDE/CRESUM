@@ -68,11 +68,11 @@ it('defines stable module identity and order with explicit supported sizes', () 
       item.supportedSizes,
     ]),
   ).toEqual([
-    ['week', 'medium', ['icon', 'small', 'medium']],
+    ['week', 'medium', ['icon', 'strip', 'column', 'small', 'medium']],
     ['primary', 'medium', ['medium']],
-    ['summary', 'medium', ['icon', 'small', 'medium']],
-    ['latest', 'medium', ['icon', 'small', 'medium']],
-    ['templates', 'medium', ['icon', 'small', 'medium']],
+    ['summary', 'medium', ['icon', 'strip', 'column', 'small', 'medium']],
+    ['latest', 'medium', ['icon', 'strip', 'column', 'small', 'medium']],
+    ['templates', 'medium', ['icon', 'strip', 'column', 'small', 'medium']],
   ]);
 });
 

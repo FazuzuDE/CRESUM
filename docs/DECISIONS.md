@@ -1,5 +1,9 @@
 # CRESUM Decision Log
 
+## 2026-12-15 — Fixed widget sizes and touch editing
+
+The editor and dashboard share grid arithmetic independent of media, font scale and data. Persist explicit sizes including 4×2 in layout v2. Unconfigured full sections keep their natural height. Preserve legacy spacing and support bounded empty cell offsets. Keep start/resume available and retain accessible list controls.
+
 ## 2026-12-15 — Plan artwork and equipment picker
 
 Keep the existing per-exercise storage keys and illustrated defaults. Reuse library artwork, multilingual alias dictionaries and tab glass settings. The equipment picker opens from below with header actions and swipe dismissal.

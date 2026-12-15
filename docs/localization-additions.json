@@ -10298,5 +10298,69 @@
     "context": "TemplateExpression/ArrowFunction/VariableDeclaration/VariableDeclarationList/FirstStatement",
     "kind": "internal",
     "reason": "Existing local storage key shared by the catalog and plan."
+  },
+  {
+    "file": "components/MetricWidget.tsx",
+    "line": 322,
+    "text": "column",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:flexDirection/ObjectLiteralExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Internal layout axis or widget size identifier. Size controls display numeric dimensions."
+  },
+  {
+    "file": "components/MetricWidget.tsx",
+    "line": 322,
+    "text": "row",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:flexDirection/ObjectLiteralExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Internal layout axis or widget size identifier. Size controls display numeric dimensions."
+  },
+  {
+    "file": "lib/home-dashboard.ts",
+    "line": 36,
+    "text": "strip",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:supportedSizes/ObjectLiteralExpression/ArrayLiteralExpression",
+    "kind": "internal",
+    "reason": "Internal layout axis or widget size identifier. Size controls display numeric dimensions."
+  },
+  {
+    "file": "lib/home-dashboard.ts",
+    "line": 36,
+    "text": "column",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:supportedSizes/ObjectLiteralExpression/ArrayLiteralExpression",
+    "kind": "internal",
+    "reason": "Internal layout axis or widget size identifier. Size controls display numeric dimensions."
+  },
+  {
+    "file": "lib/widget-layout.ts",
+    "line": 9,
+    "text": "strip",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Internal layout axis or widget size identifier. Size controls display numeric dimensions."
+  },
+  {
+    "file": "lib/widget-layout.ts",
+    "line": 10,
+    "text": "column",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Internal layout axis or widget size identifier. Size controls display numeric dimensions."
+  },
+  {
+    "file": "lib/widget-layout.ts",
+    "line": 68,
+    "text": "strip",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:supportedSizes/ObjectLiteralExpression/ArrayLiteralExpression",
+    "kind": "internal",
+    "reason": "Internal layout axis or widget size identifier. Size controls display numeric dimensions."
+  },
+  {
+    "file": "lib/widget-layout.ts",
+    "line": 68,
+    "text": "column",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:supportedSizes/ObjectLiteralExpression/ArrayLiteralExpression",
+    "kind": "internal",
+    "reason": "Internal layout axis or widget size identifier. Size controls display numeric dimensions."
   }
 ]
