@@ -45,6 +45,7 @@ it('opens at the effective language, stages wheel choices, and saves only with D
     '🇫🇷  Français',
     '🇭🇷  Hrvatski',
     '🇮🇹  Italiano',
+    '🇱🇻  Latviešu',
     '🇱🇹  Lietuvių',
     '🇭🇺  Magyar',
     '🇳🇱  Nederlands',
@@ -117,6 +118,7 @@ it('opens at the effective language, stages wheel choices, and saves only with D
 it.each([
   ['de-DE', '🇩🇪  Deutsch'],
   ['et-EE', '🇪🇪  Eesti'],
+  ['lv-LV', '🇱🇻  Latviešu'],
   ['ja-JP', '🇯🇵  日本語'],
   ['vi-VN', '🇻🇳  Tiếng Việt'],
   ['mr-IN', '🇮🇳  मराठी'],

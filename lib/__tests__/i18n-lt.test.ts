@@ -7,7 +7,8 @@ import { normalizeSearch } from '../i18n/search/engine';
 it('selects Lithuanian by system tag without changing an explicit manual preference', () => {
   expect(resolveLocale('system', ['lt-LT'])).toBe('lt');
   expect(resolveLocale('system', ['lt'])).toBe('lt');
-  expect(resolveLocale('system', ['lv-LV', 'de-DE'])).toBe('de');
+  expect(resolveLocale('system', ['lv-LV', 'de-DE'])).toBe('lv');
+  expect(resolveLocale('system', ['is-IS', 'de-DE'])).toBe('de');
   expect(resolveLocale('de', ['lt-LT'])).toBe('de');
 });
 
