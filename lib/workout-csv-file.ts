@@ -53,8 +53,8 @@ export async function pickWorkoutCsv(): Promise<{
       if (asset.uri.startsWith('blob:')) URL.revokeObjectURL(asset.uri);
     }
   }
-  // eslint-disable-next-line @typescript-eslint/no-require-imports -- Load the native adapter only on native file actions.
   const { File, Paths } =
+    // eslint-disable-next-line @typescript-eslint/no-require-imports -- Load the adapter only on native file actions.
     require('expo-file-system') as typeof import('expo-file-system');
   const file = new File(asset.uri);
   const pickerCache = Paths.cache.uri.replace(/\/$/, '') + '/DocumentPicker/';
