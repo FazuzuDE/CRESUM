@@ -603,6 +603,18 @@ export default {
     ],
   },
   equipment: {
+    'open-high-pulley-tower': ['ওপরের পুলিসহ খোলা কেবল টাওয়ার'],
+    'hack-squat-sled': ['হ্যাক স্কোয়াট মেশিন'],
+    'plate-loaded-v-squat-machine': ['ভি-স্কোয়াট মেশিন'],
+    'pendulum-squat-apparatus': ['পেন্ডুলাম স্কোয়াট মেশিন'],
+    'lever-belt-squat-machine': ['লিভার বেল্ট স্কোয়াট মেশিন'],
+    'assisted-pull-up-station': ['সহায়তাযুক্ত পুল-আপ মেশিন'],
+    'plate-loaded-incline-chest-press-machine': [
+      'প্লেট-লোডেড ইনক্লাইন চেস্ট প্রেস মেশিন',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'প্লেট-লোডেড ডিক্লাইন চেস্ট প্রেস মেশিন',
+    ],
     'ab-wheel': ['অ্যাব হুইল'],
     'chest-supported-t-bar-row-machine': [
       'বুকের সাপোর্টসহ টি-বার রো',

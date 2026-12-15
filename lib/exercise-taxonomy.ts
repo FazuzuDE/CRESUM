@@ -93,6 +93,20 @@ export const equipmentTaxonomy = [
     label: 'Single Adjustable Cable Tower',
   },
   { id: 'seated-hip-abduction-machine', label: 'Seated Hip Abduction Machine' },
+  { id: 'open-high-pulley-tower', label: 'Open High Pulley Tower' },
+  { id: 'hack-squat-sled', label: 'Hack Squat Sled' },
+  { id: 'plate-loaded-v-squat-machine', label: 'Plate-Loaded V-Squat Machine' },
+  { id: 'pendulum-squat-apparatus', label: 'Pendulum Squat Apparatus' },
+  { id: 'lever-belt-squat-machine', label: 'Lever Belt Squat Machine' },
+  { id: 'assisted-pull-up-station', label: 'Assisted Pull-Up Machine' },
+  {
+    id: 'plate-loaded-incline-chest-press-machine',
+    label: 'Plate-Loaded Incline Chest Press Machine',
+  },
+  {
+    id: 'plate-loaded-decline-chest-press-machine',
+    label: 'Plate-Loaded Decline Chest Press Machine',
+  },
 ] as const;
 
 export type EquipmentId = (typeof equipmentTaxonomy)[number]['id'];

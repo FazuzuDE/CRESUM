@@ -653,6 +653,18 @@ export default {
     ],
   },
   equipment: {
+    'open-high-pulley-tower': ['Отворени торањ с горњим котуром'],
+    'hack-squat-sled': ['Справа за хак чучањ'],
+    'plate-loaded-v-squat-machine': ['Справа за V-чучањ'],
+    'pendulum-squat-apparatus': ['Справа за клатнасти чучањ'],
+    'lever-belt-squat-machine': ['Полужна справа за чучањ са појасом'],
+    'assisted-pull-up-station': ['Справа за згибове са помоћи'],
+    'plate-loaded-incline-chest-press-machine': [
+      'Справа са плочама за коси потисак за груди',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'Справа са плочама за потисак за груди под негативним нагибом',
+    ],
     'ab-wheel': ['трбушни точкић', 'ролер за трбушњаке', 'точкић за трбух'],
     'chest-supported-t-bar-row-machine': [
       'машина за Т веслање са ослонцем',

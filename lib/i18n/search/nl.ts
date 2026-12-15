@@ -561,6 +561,18 @@ export default {
     ],
   },
   equipment: {
+    'open-high-pulley-tower': ['Open kabeltoren met hoge katrol'],
+    'hack-squat-sled': ['Hack squat-toestel'],
+    'plate-loaded-v-squat-machine': ['V-squat-toestel'],
+    'pendulum-squat-apparatus': ['Pendulum squat-toestel'],
+    'lever-belt-squat-machine': ['Belt squat-toestel met hefboom'],
+    'assisted-pull-up-station': ['Toestel voor geassisteerde pull-ups'],
+    'plate-loaded-incline-chest-press-machine': [
+      'Schuin oplopende borstpers met gewichtsschijven',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'Schuin aflopende borstpers met gewichtsschijven',
+    ],
     'ab-wheel': ['Buikspierwiel'],
     'chest-supported-t-bar-row-machine': [
       'T-bar row met borststeun',

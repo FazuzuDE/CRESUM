@@ -259,4 +259,15 @@ export default {
     '高さ調整式シングルケーブルタワー',
   'catalog.equipment.lat-pulldown-low-row-station':
     'ラットプルダウン・ローケーブルロー兼用マシン',
+  'catalog.equipment.open-high-pulley-tower': 'オープン型上部プーリータワー',
+  'catalog.equipment.hack-squat-sled': 'ハックスクワットマシン',
+  'catalog.equipment.plate-loaded-v-squat-machine': 'Vスクワットマシン',
+  'catalog.equipment.pendulum-squat-apparatus': 'ペンデュラムスクワットマシン',
+  'catalog.equipment.lever-belt-squat-machine':
+    'レバー式ベルトスクワットマシン',
+  'catalog.equipment.assisted-pull-up-station': 'アシスト懸垂マシン',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'プレート式インクラインチェストプレスマシン',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'プレート式デクラインチェストプレスマシン',
 } as const;

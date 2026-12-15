@@ -645,6 +645,18 @@ export default {
     ],
   },
   equipment: {
+    'open-high-pulley-tower': ['Åpent kabeltårn med øvre trinse'],
+    'hack-squat-sled': ['Hack squat-maskin'],
+    'plate-loaded-v-squat-machine': ['V-knebøymaskin'],
+    'pendulum-squat-apparatus': ['Pendelbøymaskin'],
+    'lever-belt-squat-machine': ['Belteknebøymaskin med vektarm'],
+    'assisted-pull-up-station': ['Apparat for assisterte kroppshevinger'],
+    'plate-loaded-incline-chest-press-machine': [
+      'Skivebelastet skrå brystpress',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'Skivebelastet brystpress med negativ vinkel',
+    ],
     'ab-wheel': ['Magehjul'],
     'chest-supported-t-bar-row-machine': [
       'T-stangroing med bryststøtte',

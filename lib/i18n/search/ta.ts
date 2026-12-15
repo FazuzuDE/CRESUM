@@ -486,6 +486,18 @@ export default {
     ],
   },
   equipment: {
+    'open-high-pulley-tower': ['மேல்க் கப்பியுள்ள திறந்த கேபிள் கோபுரம்'],
+    'hack-squat-sled': ['ஹாக் ஸ்குவாட் இயந்திரம்'],
+    'plate-loaded-v-squat-machine': ['வி ஸ்குவாட் இயந்திரம்'],
+    'pendulum-squat-apparatus': ['பெண்டுலம் ஸ்குவாட் இயந்திரம்'],
+    'lever-belt-squat-machine': ['நெம்புகோல் பெல்ட் ஸ்குவாட் இயந்திரம்'],
+    'assisted-pull-up-station': ['உதவியுடன் புல்-அப் செய்யும் இயந்திரம்'],
+    'plate-loaded-incline-chest-press-machine': [
+      'எடைத்தட்டுகள் கொண்ட மேல்சாய்வு மார்பு அழுத்த இயந்திரம்',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'எடைத்தட்டுகள் கொண்ட கீழ்சாய்வு மார்பு அழுத்த இயந்திரம்',
+    ],
     'ab-wheel': ['வயிற்றுப் பயிற்சி சக்கரம்'],
     'chest-supported-t-bar-row-machine': [
       'மார்பு ஆதரவுடன் டி-பார் ரோ',

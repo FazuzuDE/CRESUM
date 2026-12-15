@@ -261,4 +261,15 @@ export default {
     'Menara kabel tunggal dengan katrol yang dapat diatur',
   'catalog.equipment.lat-pulldown-low-row-station':
     'Mesin kombinasi lat pulldown dan seated cable row',
+  'catalog.equipment.open-high-pulley-tower':
+    'Menara kabel terbuka dengan katrol atas',
+  'catalog.equipment.hack-squat-sled': 'Mesin hack squat',
+  'catalog.equipment.plate-loaded-v-squat-machine': 'Mesin V squat',
+  'catalog.equipment.pendulum-squat-apparatus': 'Mesin pendulum squat',
+  'catalog.equipment.lever-belt-squat-machine': 'Mesin belt squat tuas',
+  'catalog.equipment.assisted-pull-up-station': 'Mesin pull-up berbantuan',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'Mesin incline chest press dengan pelat beban',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'Mesin decline chest press dengan pelat beban',
 } as const;

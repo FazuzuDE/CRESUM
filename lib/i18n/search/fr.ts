@@ -480,6 +480,32 @@ export default {
     ],
   },
   equipment: {
+    'open-high-pulley-tower': ['Colonne ouverte à poulie haute'],
+    'hack-squat-sled': ['Machine de hack squat', 'Presse hack squat'],
+    'plate-loaded-v-squat-machine': [
+      'Machine de squat en V',
+      'Machine V-squat',
+    ],
+    'pendulum-squat-apparatus': [
+      'Machine de squat pendulaire',
+      'Appareil de squat pendulaire',
+    ],
+    'lever-belt-squat-machine': [
+      'Machine de belt squat à levier',
+      'Appareil à squat avec ceinture et levier',
+    ],
+    'assisted-pull-up-station': [
+      'Machine à tractions assistées',
+      'Machine de traction à contrepoids',
+    ],
+    'plate-loaded-incline-chest-press-machine': [
+      'Presse pectorale inclinée à disques',
+      'Presse inclinée à chargement par disques',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'Presse pectorale déclinée à disques',
+      'Presse déclinée à chargement par disques',
+    ],
     'ab-wheel': ['Roue abdominale'],
     'chest-supported-t-bar-row-machine': [
       'Rowing à la barre en T avec appui thoracique',

@@ -589,6 +589,18 @@ export default {
     ],
   },
   equipment: {
+    'open-high-pulley-tower': ['برج كابل علوي مكشوف'],
+    'hack-squat-sled': ['جهاز هاك سكوات المائل'],
+    'plate-loaded-v-squat-machine': ['جهاز القرفصاء بذراع على شكل V'],
+    'pendulum-squat-apparatus': ['جهاز قرفصاء البندول'],
+    'lever-belt-squat-machine': ['جهاز القرفصاء بالحزام والذراع'],
+    'assisted-pull-up-station': ['جهاز العقلة بالمساعدة'],
+    'plate-loaded-incline-chest-press-machine': [
+      'جهاز ضغط الصدر المائل لأعلى بالأقراص',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'جهاز ضغط الصدر المائل لأسفل بالأقراص',
+    ],
     'ab-wheel': ['عجلة البطن'],
     'chest-supported-t-bar-row-machine': [
       'تجديف تي بار مع دعم الصدر',

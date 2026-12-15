@@ -275,4 +275,18 @@ export default {
   'catalog.equipment.single-adjustable-cable-tower': 'Torre de polea regulable',
   'catalog.equipment.lat-pulldown-low-row-station':
     'Máquina combinada de jalón al pecho y remo en polea baja',
+  'catalog.equipment.open-high-pulley-tower': 'Torre abierta con polea alta',
+  'catalog.equipment.hack-squat-sled': 'Máquina de sentadilla hack',
+  'catalog.equipment.plate-loaded-v-squat-machine':
+    'Máquina de sentadilla en V',
+  'catalog.equipment.pendulum-squat-apparatus':
+    'Máquina de sentadilla pendular',
+  'catalog.equipment.lever-belt-squat-machine':
+    'Máquina de sentadilla con cinturón y palanca',
+  'catalog.equipment.assisted-pull-up-station':
+    'Máquina de dominadas asistidas',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'Máquina de press inclinado de pecho con discos',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'Máquina de press declinado de pecho con discos',
 } as const;

@@ -486,6 +486,32 @@ export default {
     ],
   },
   equipment: {
+    'open-high-pulley-tower': ['Torre abierta con polea alta'],
+    'hack-squat-sled': ['Máquina de sentadilla hack', 'Prensa hack'],
+    'plate-loaded-v-squat-machine': [
+      'Máquina de sentadilla en V',
+      'Máquina V squat',
+    ],
+    'pendulum-squat-apparatus': [
+      'Máquina de sentadilla pendular',
+      'Máquina de sentadilla de péndulo',
+    ],
+    'lever-belt-squat-machine': [
+      'Máquina de sentadilla con cinturón y palanca',
+      'Máquina de belt squat con palanca',
+    ],
+    'assisted-pull-up-station': [
+      'Máquina de dominadas asistidas',
+      'Máquina de dominadas con contrapeso',
+    ],
+    'plate-loaded-incline-chest-press-machine': [
+      'Máquina de press inclinado de pecho con discos',
+      'Prensa de pecho inclinada de discos',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'Máquina de press declinado de pecho con discos',
+      'Prensa de pecho declinada de discos',
+    ],
     'ab-wheel': ['Rueda abdominal'],
     'chest-supported-t-bar-row-machine': [
       'Remo en barra T con apoyo de pecho',

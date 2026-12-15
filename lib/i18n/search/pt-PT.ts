@@ -524,6 +524,18 @@ export default {
     ],
   },
   equipment: {
+    'open-high-pulley-tower': ['Torre aberta com polia superior'],
+    'hack-squat-sled': ['Máquina de agachamento hack'],
+    'plate-loaded-v-squat-machine': ['Máquina de agachamento em V'],
+    'pendulum-squat-apparatus': ['Máquina de agachamento pendular'],
+    'lever-belt-squat-machine': ['Máquina de agachamento com cinto e alavanca'],
+    'assisted-pull-up-station': ['Máquina de elevações assistidas'],
+    'plate-loaded-incline-chest-press-machine': [
+      'Máquina de supino inclinado com discos',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'Máquina de supino declinado com discos',
+    ],
     'ab-wheel': ['Roda abdominal'],
     'chest-supported-t-bar-row-machine': [
       'Remada com barra em T e apoio no peito',

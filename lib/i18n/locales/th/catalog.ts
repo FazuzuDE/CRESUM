@@ -226,4 +226,14 @@ export default {
     'เสาเคเบิลเดี่ยวพร้อมรอกปรับระดับ',
   'catalog.equipment.lat-pulldown-low-row-station':
     'เครื่องรวมดึงหลังจากรอกบนและพายสายเคเบิลจากรอกล่าง',
+  'catalog.equipment.open-high-pulley-tower': 'เสาเคเบิลโครงเปิดพร้อมรอกบน',
+  'catalog.equipment.hack-squat-sled': 'เครื่องแฮกสควอต',
+  'catalog.equipment.plate-loaded-v-squat-machine': 'เครื่องวีสควอต',
+  'catalog.equipment.pendulum-squat-apparatus': 'เครื่องเพนดูลัมสควอต',
+  'catalog.equipment.lever-belt-squat-machine': 'เครื่องเบลต์สควอตแบบคาน',
+  'catalog.equipment.assisted-pull-up-station': 'เครื่องช่วยดึงข้อ',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'เครื่องดันอกมุมเอียงขึ้นแบบใส่แผ่นน้ำหนัก',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'เครื่องดันอกมุมเอียงลงแบบใส่แผ่นน้ำหนัก',
 } as const;

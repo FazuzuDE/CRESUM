@@ -902,6 +902,18 @@ export default {
     ],
   },
   equipment: {
+    'open-high-pulley-tower': ['Odprt stolp z zgornjo jermenico'],
+    'hack-squat-sled': ['Naprava za hack počep'],
+    'plate-loaded-v-squat-machine': ['Naprava za V-počep'],
+    'pendulum-squat-apparatus': ['Naprava za nihajni počep'],
+    'lever-belt-squat-machine': ['Naprava z vzvodom za počep s pasom'],
+    'assisted-pull-up-station': ['Naprava za dvige na drogu s pomočjo'],
+    'plate-loaded-incline-chest-press-machine': [
+      'Naprava za poševni potisk s prsi navzgor z utežnimi koluti',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'Naprava za poševni potisk s prsi navzdol z utežnimi koluti',
+    ],
     'ab-wheel': [
       'vadbeni kolešček',
       'trebušni kolešček',

@@ -80,6 +80,19 @@ const illustratedStations = new Map<string, string>([
   ['standing-cable-anti-rotation-press', 'single-adjustable-cable-tower'],
   ['standing-cable-wood-chop-high-to-low', 'single-adjustable-cable-tower'],
   ['cable-rope-pull-through', 'single-adjustable-cable-tower'],
+  ['machine-hack-squat', 'hack-squat-sled'],
+  ['plate-loaded-v-squat', 'plate-loaded-v-squat-machine'],
+  ['pendulum-squat-machine', 'pendulum-squat-apparatus'],
+  ['lever-belt-squat', 'lever-belt-squat-machine'],
+  ['assisted-pull-up', 'assisted-pull-up-station'],
+  [
+    'plate-loaded-incline-chest-press',
+    'plate-loaded-incline-chest-press-machine',
+  ],
+  [
+    'plate-loaded-decline-chest-press',
+    'plate-loaded-decline-chest-press-machine',
+  ],
 ]);
 
 export function defaultExerciseEquipment(exerciseId: string): string[] {

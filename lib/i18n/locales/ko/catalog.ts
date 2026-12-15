@@ -236,4 +236,14 @@ export default {
     '높이 조절식 싱글 케이블 타워',
   'catalog.equipment.lat-pulldown-low-row-station':
     '랫 풀다운·로우 케이블 로우 겸용 머신',
+  'catalog.equipment.open-high-pulley-tower': '개방형 상단 풀리 케이블 타워',
+  'catalog.equipment.hack-squat-sled': '핵 스쿼트 머신',
+  'catalog.equipment.plate-loaded-v-squat-machine': 'V 스쿼트 머신',
+  'catalog.equipment.pendulum-squat-apparatus': '펜듈럼 스쿼트 머신',
+  'catalog.equipment.lever-belt-squat-machine': '레버식 벨트 스쿼트 머신',
+  'catalog.equipment.assisted-pull-up-station': '어시스트 풀업 머신',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    '플레이트 로드 인클라인 체스트 프레스 머신',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    '플레이트 로드 디클라인 체스트 프레스 머신',
 } as const;

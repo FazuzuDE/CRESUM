@@ -212,4 +212,14 @@ export default {
   'catalog.equipment.single-adjustable-cable-tower': '单立柱可调滑轮训练器',
   'catalog.equipment.lat-pulldown-low-row-station':
     '高位下拉与低位坐姿划船一体机',
+  'catalog.equipment.open-high-pulley-tower': '开放式高位滑轮塔',
+  'catalog.equipment.hack-squat-sled': '哈克深蹲机',
+  'catalog.equipment.plate-loaded-v-squat-machine': 'V 型深蹲机',
+  'catalog.equipment.pendulum-squat-apparatus': '摆锤深蹲机',
+  'catalog.equipment.lever-belt-squat-machine': '杠杆式腰带深蹲机',
+  'catalog.equipment.assisted-pull-up-station': '辅助引体向上机',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    '挂片式上斜推胸机',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    '挂片式下斜推胸机',
 } as const;

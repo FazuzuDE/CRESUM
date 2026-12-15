@@ -277,4 +277,15 @@ export default {
     'Colonne à poulie réglable',
   'catalog.equipment.lat-pulldown-low-row-station':
     'Combiné de tirage vertical et de rowing à poulie basse',
+  'catalog.equipment.open-high-pulley-tower': 'Colonne ouverte à poulie haute',
+  'catalog.equipment.hack-squat-sled': 'Machine de hack squat',
+  'catalog.equipment.plate-loaded-v-squat-machine': 'Machine de squat en V',
+  'catalog.equipment.pendulum-squat-apparatus': 'Machine de squat pendulaire',
+  'catalog.equipment.lever-belt-squat-machine':
+    'Machine de belt squat à levier',
+  'catalog.equipment.assisted-pull-up-station': 'Machine à tractions assistées',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'Presse pectorale inclinée à disques',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'Presse pectorale déclinée à disques',
 } as const;

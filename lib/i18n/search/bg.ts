@@ -719,6 +719,18 @@ export default {
     ],
   },
   equipment: {
+    'open-high-pulley-tower': ['Открита кабелна колона с горен скрипец'],
+    'hack-squat-sled': ['Машина за хак клек'],
+    'plate-loaded-v-squat-machine': ['Машина за V-клек'],
+    'pendulum-squat-apparatus': ['Машина за клек с махало'],
+    'lever-belt-squat-machine': ['Машина за клек с колан и лост'],
+    'assisted-pull-up-station': ['Машина за асистирани набирания'],
+    'plate-loaded-incline-chest-press-machine': [
+      'Наклонена нагоре преса за гърди с дискове',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'Наклонена надолу преса за гърди с дискове',
+    ],
     barbell: ['щанги', 'лост за щанга', 'олимпийски лост'],
     dumbbell: ['дъмбели', 'гири', 'едноръчни тежести'],
     bench: ['лежанки', 'фитнес пейка', 'тренировъчна пейка'],

@@ -1,3 +1,4 @@
+import { illustratedExerciseEquipment } from '../exercise-equipment-catalog';
 import type { ExerciseMuscleId } from '../exercise-muscle-roles';
 import {
   canonicalExerciseId,
@@ -53,18 +54,18 @@ export function searchLocalizedExercises(
   const visible = exerciseLibrary.filter(
     (x) => exactVariants || x.id !== 'kettlebell-goblet-squat',
   );
-  return filterExercises(
-    visible.map((x) =>
-      !exactVariants && x.id === 'goblet-squat'
-        ? { ...x, equipment: ['dumbbell', 'kettlebell'] }
-        : x,
-    ),
-    {
-      ...filters,
-      query: undefined,
-    },
-  )
-    .map((item) => exerciseLibrary.find((x) => x.id === item.id)!)
+  const equipment = filters.equipment;
+  const matching = equipment
+    ? visible.filter(
+        (item) =>
+          item.equipment.includes(equipment) ||
+          (!exactVariants &&
+            item.id === 'goblet-squat' &&
+            equipment === 'kettlebell') ||
+          illustratedExerciseEquipment(item.id).includes(equipment),
+      )
+    : visible;
+  return filterExercises(matching, { muscle: filters.muscle })
     .map((item) => ({
       item,
       score: Math.max(

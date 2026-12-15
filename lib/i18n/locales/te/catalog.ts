@@ -231,4 +231,14 @@ export default {
     'ఎత్తు మార్చగల పుల్లీతో ఒక కేబుల్ టవర్',
   'catalog.equipment.lat-pulldown-low-row-station':
     'లాట్ పుల్‌డౌన్ మరియు లో కేబుల్ రో యంత్రం',
+  'catalog.equipment.open-high-pulley-tower': 'పై పుల్లీతో తెరిచిన కేబుల్ టవర్',
+  'catalog.equipment.hack-squat-sled': 'హాక్ స్క్వాట్ యంత్రం',
+  'catalog.equipment.plate-loaded-v-squat-machine': 'వి స్క్వాట్ యంత్రం',
+  'catalog.equipment.pendulum-squat-apparatus': 'పెండ్యులం స్క్వాట్ యంత్రం',
+  'catalog.equipment.lever-belt-squat-machine': 'లీవర్ బెల్ట్ స్క్వాట్ యంత్రం',
+  'catalog.equipment.assisted-pull-up-station': 'సహాయక పుల్-అప్ యంత్రం',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'ప్లేట్లతో పైవాలు ఛాతీ ప్రెస్ యంత్రం',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'ప్లేట్లతో దిగువవాలు ఛాతీ ప్రెస్ యంత్రం',
 } as const;

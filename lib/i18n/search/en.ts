@@ -578,6 +578,36 @@ export default {
     ],
   },
   equipment: {
+    'open-high-pulley-tower': [
+      'Open High Pulley Tower',
+      'Open High Cable Column',
+    ],
+    'hack-squat-sled': ['Hack Squat Sled', 'Hack Squat Machine'],
+    'plate-loaded-v-squat-machine': [
+      'Plate-Loaded V-Squat Machine',
+      'V Squat Lever Machine',
+    ],
+    'pendulum-squat-apparatus': [
+      'Pendulum Squat Apparatus',
+      'Pendulum Squat Machine',
+    ],
+    'lever-belt-squat-machine': [
+      'Lever Belt Squat Machine',
+      'Lever Belt Squat Station',
+    ],
+    'assisted-pull-up-station': [
+      'Assisted Pull-Up Machine',
+      'Assisted Pull-Up Station',
+      'Counterweight Pull-Up Machine',
+    ],
+    'plate-loaded-incline-chest-press-machine': [
+      'Plate-Loaded Incline Chest Press Machine',
+      'Plate-Loaded Incline Press',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'Plate-Loaded Decline Chest Press Machine',
+      'Plate-Loaded Decline Press',
+    ],
     'ab-wheel': ['Ab Wheel'],
     'chest-supported-t-bar-row-machine': [
       'Chest-Supported T-Bar Row',

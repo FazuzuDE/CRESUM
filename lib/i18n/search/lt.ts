@@ -690,6 +690,18 @@ export default {
     ],
   },
   equipment: {
+    'open-high-pulley-tower': ['Atviras bokštas su viršutiniu skriemuliu'],
+    'hack-squat-sled': ['Hack pritūpimų treniruoklis'],
+    'plate-loaded-v-squat-machine': ['V formos pritūpimų treniruoklis'],
+    'pendulum-squat-apparatus': ['Švytuoklinių pritūpimų treniruoklis'],
+    'lever-belt-squat-machine': ['Svirtinis pritūpimų su diržu treniruoklis'],
+    'assisted-pull-up-station': ['Prisitraukimų su pagalba treniruoklis'],
+    'plate-loaded-incline-chest-press-machine': [
+      'Krūtinės spaudimo treniruoklis su diskais teigiamu kampu',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'Krūtinės spaudimo treniruoklis su diskais neigiamu kampu',
+    ],
     'ab-wheel': ['pilvo preso ratukas', 'ridenimo ratukas', 'ab wheel'],
     'chest-supported-t-bar-row-machine': [
       'T štangos traukos staklės su atrama',

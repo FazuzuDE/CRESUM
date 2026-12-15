@@ -257,4 +257,14 @@ export default {
     'Egy állítható csigás torony',
   'catalog.equipment.lat-pulldown-low-row-station':
     'Kombinált lehúzó- és alsó csigás evezőgép',
+  'catalog.equipment.open-high-pulley-tower': 'Nyitott felső csigás torony',
+  'catalog.equipment.hack-squat-sled': 'Hack-guggológép',
+  'catalog.equipment.plate-loaded-v-squat-machine': 'V-guggológép',
+  'catalog.equipment.pendulum-squat-apparatus': 'Inga-guggológép',
+  'catalog.equipment.lever-belt-squat-machine': 'Karos öves guggológép',
+  'catalog.equipment.assisted-pull-up-station': 'Rásegítéses húzódzkodógép',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'Tárcsasúlyos ferde mellnyomó gép',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'Tárcsasúlyos negatív mellnyomó gép',
 } as const;

@@ -278,4 +278,17 @@ export default {
     'Jednostruki toranj s podesivom koloturom',
   'catalog.equipment.lat-pulldown-low-row-station':
     'Kombinirana sprava za povlačenje s gornje koloture i sjedeće veslanje',
+  'catalog.equipment.open-high-pulley-tower':
+    'Otvoreni toranj s gornjom koloturom',
+  'catalog.equipment.hack-squat-sled': 'Sprava za hack čučanj',
+  'catalog.equipment.plate-loaded-v-squat-machine': 'Sprava za V-čučanj',
+  'catalog.equipment.pendulum-squat-apparatus': 'Sprava za njihajući čučanj',
+  'catalog.equipment.lever-belt-squat-machine':
+    'Polužna sprava za čučanj s pojasom',
+  'catalog.equipment.assisted-pull-up-station':
+    'Sprava za potpomognute zgibove',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'Sprava s pločama za kosi potisak za prsa',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'Sprava s pločama za potisak za prsa na negativnom nagibu',
 } as const;

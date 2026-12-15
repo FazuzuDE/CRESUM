@@ -276,4 +276,16 @@ export default {
     'Menara kabel tunggal dengan takal boleh laras',
   'catalog.equipment.lat-pulldown-low-row-station':
     'Mesin gabungan tarik turun lat dan kayuhan kabel rendah',
+  'catalog.equipment.open-high-pulley-tower':
+    'Menara kabel terbuka dengan takal atas',
+  'catalog.equipment.hack-squat-sled': 'Mesin hack squat',
+  'catalog.equipment.plate-loaded-v-squat-machine': 'Mesin squat V',
+  'catalog.equipment.pendulum-squat-apparatus': 'Mesin squat pendulum',
+  'catalog.equipment.lever-belt-squat-machine':
+    'Mesin squat tali pinggang bertuil',
+  'catalog.equipment.assisted-pull-up-station': 'Mesin pull-up berbantu',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'Mesin tekan dada condong ke atas dengan plat beban',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'Mesin tekan dada condong ke bawah dengan plat beban',
 } as const;

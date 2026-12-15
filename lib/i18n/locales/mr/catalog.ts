@@ -235,4 +235,14 @@ export default {
     'उंची बदलता येणाऱ्या पुलीसह एक केबल टॉवर',
   'catalog.equipment.lat-pulldown-low-row-station':
     'लॅट पुलडाउन आणि लो केबल रो स्टेशन',
+  'catalog.equipment.open-high-pulley-tower': 'वरची पुली असलेला खुला केबल टॉवर',
+  'catalog.equipment.hack-squat-sled': 'हॅक स्क्वॅट मशीन',
+  'catalog.equipment.plate-loaded-v-squat-machine': 'व्ही स्क्वॅट मशीन',
+  'catalog.equipment.pendulum-squat-apparatus': 'पेंडुलम स्क्वॅट मशीन',
+  'catalog.equipment.lever-belt-squat-machine': 'लीव्हर बेल्ट स्क्वॅट मशीन',
+  'catalog.equipment.assisted-pull-up-station': 'सहाय्यक पुल-अप मशीन',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'प्लेट लावण्याचे इन्क्लाइन चेस्ट प्रेस मशीन',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'प्लेट लावण्याचे डिक्लाइन चेस्ट प्रेस मशीन',
 } as const;

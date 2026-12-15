@@ -380,6 +380,14 @@ export default {
     'lying-barbell-triceps-extension': ['杠铃碎颅者', '杠铃仰卧三头伸展'],
   },
   equipment: {
+    'open-high-pulley-tower': ['开放式高位滑轮塔'],
+    'hack-squat-sled': ['哈克深蹲机'],
+    'plate-loaded-v-squat-machine': ['V 型深蹲机'],
+    'pendulum-squat-apparatus': ['摆锤深蹲机'],
+    'lever-belt-squat-machine': ['杠杆式腰带深蹲机'],
+    'assisted-pull-up-station': ['辅助引体向上机'],
+    'plate-loaded-incline-chest-press-machine': ['挂片式上斜推胸机'],
+    'plate-loaded-decline-chest-press-machine': ['挂片式下斜推胸机'],
     'ab-wheel': ['健腹轮'],
     'chest-supported-t-bar-row-machine': [
       '胸托T杠划船',

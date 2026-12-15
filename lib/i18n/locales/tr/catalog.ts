@@ -256,4 +256,15 @@ export default {
     'Ayarlanabilir makaralı tek kablo kulesi',
   'catalog.equipment.lat-pulldown-low-row-station':
     'Lat çekiş ve oturarak alçak makarada kürek çekiş istasyonu',
+  'catalog.equipment.open-high-pulley-tower': 'Üst makaralı açık kablo kulesi',
+  'catalog.equipment.hack-squat-sled': 'Hack squat makinesi',
+  'catalog.equipment.plate-loaded-v-squat-machine': 'V squat makinesi',
+  'catalog.equipment.pendulum-squat-apparatus': 'Sarkaç squat makinesi',
+  'catalog.equipment.lever-belt-squat-machine':
+    'Kaldıraçlı kemer squat makinesi',
+  'catalog.equipment.assisted-pull-up-station': 'Destekli barfiks makinesi',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'Plaka ağırlıklı eğimli göğüs pres makinesi',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'Plaka ağırlıklı aşağı eğimli göğüs pres makinesi',
 } as const;

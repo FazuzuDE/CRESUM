@@ -271,4 +271,16 @@ export default {
     'Jednostruki stub sa podesivom koturačom',
   'catalog.equipment.lat-pulldown-low-row-station':
     'Kombinovana sprava za povlačenje sa gornje remenice i veslanje sedeći',
+  'catalog.equipment.open-high-pulley-tower':
+    'Otvoreni toranj s gornjim koturom',
+  'catalog.equipment.hack-squat-sled': 'Sprava za hak čučanj',
+  'catalog.equipment.plate-loaded-v-squat-machine': 'Sprava za V-čučanj',
+  'catalog.equipment.pendulum-squat-apparatus': 'Sprava za klatnasti čučanj',
+  'catalog.equipment.lever-belt-squat-machine':
+    'Polužna sprava za čučanj sa pojasom',
+  'catalog.equipment.assisted-pull-up-station': 'Sprava za zgibove sa pomoći',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'Sprava sa pločama za kosi potisak za grudi',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'Sprava sa pločama za potisak za grudi pod negativnim nagibom',
 } as const;

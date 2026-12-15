@@ -484,6 +484,18 @@ export default {
     ],
   },
   equipment: {
+    'open-high-pulley-tower': ['Otwarta wieża z górnym wyciągiem'],
+    'hack-squat-sled': ['Maszyna do hack przysiadów'],
+    'plate-loaded-v-squat-machine': ['Maszyna do przysiadów V-squat'],
+    'pendulum-squat-apparatus': ['Maszyna do przysiadów wahadłowych'],
+    'lever-belt-squat-machine': ['Maszyna dźwigniowa do przysiadów z pasem'],
+    'assisted-pull-up-station': ['Maszyna do podciągania ze wspomaganiem'],
+    'plate-loaded-incline-chest-press-machine': [
+      'Maszyna na talerze do wyciskania na skosie dodatnim',
+    ],
+    'plate-loaded-decline-chest-press-machine': [
+      'Maszyna na talerze do wyciskania na skosie ujemnym',
+    ],
     'ab-wheel': ['Kółko do brzucha'],
     'chest-supported-t-bar-row-machine': [
       'Wiosłowanie na maszynie T-bar z podparciem klatki',

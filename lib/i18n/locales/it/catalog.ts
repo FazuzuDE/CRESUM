@@ -273,4 +273,16 @@ export default {
     'Torre a cavo singola con carrucola regolabile',
   'catalog.equipment.lat-pulldown-low-row-station':
     'Macchina combinata per lat machine e rematore al cavo basso',
+  'catalog.equipment.open-high-pulley-tower': 'Torre aperta con puleggia alta',
+  'catalog.equipment.hack-squat-sled': 'Macchina per hack squat',
+  'catalog.equipment.plate-loaded-v-squat-machine': 'Macchina per V squat',
+  'catalog.equipment.pendulum-squat-apparatus': 'Macchina per pendulum squat',
+  'catalog.equipment.lever-belt-squat-machine':
+    'Macchina per belt squat a leva',
+  'catalog.equipment.assisted-pull-up-station':
+    'Macchina per trazioni assistite',
+  'catalog.equipment.plate-loaded-incline-chest-press-machine':
+    'Chest press inclinata a dischi',
+  'catalog.equipment.plate-loaded-decline-chest-press-machine':
+    'Chest press declinata a dischi',
 } as const;
