@@ -327,4 +327,18 @@ export default {
     'Vienas rokas spiešana virs galvas trenažierī ar svaru diskiem',
   'catalog.equipment.plate-loaded-high-row-machine':
     'Vilkšana no augšas trenažierī',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'Reversās hiperekstenzijas trenažieris ar siksnu',
+  'catalog.equipment.sissy-squat-station': 'Sissy pietupienu statīvs',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'Disku trenažieris kājas saliekšanai ceļos',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'Trenažieris kājas atvēzienam atpakaļ, balstoties uz ceļa',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'Disku trenažieris ikriem ar noliektu ķermeni',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'Disku trenažieris ikriem sēdus',
+  'catalog.equipment.roman-chair': 'Hiperekstenzijas sols',
+  'catalog.equipment.floor-landmine-attachment':
+    'Landmine stiprinājums pie grīdas',
 } as const;

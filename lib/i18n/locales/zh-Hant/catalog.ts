@@ -231,4 +231,13 @@ export default {
   'catalog.equipment.selectorized-shoulder-press-machine': '機械式肩推',
   'catalog.equipment.plate-loaded-shoulder-press-machine': '掛片器械單臂肩推',
   'catalog.equipment.plate-loaded-high-row-machine': '高位划船機',
+  'catalog.equipment.strap-reverse-hyper-machine': '綁帶式反向挺身機',
+  'catalog.equipment.sissy-squat-station': '西西深蹲架',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    '掛片式跪姿腿彎舉機',
+  'catalog.equipment.kneeling-glute-kickback-station': '跪姿臀部後踢機',
+  'catalog.equipment.plate-loaded-donkey-calf-machine': '掛片式驢式提踵機',
+  'catalog.equipment.plate-loaded-seated-calf-machine': '掛片式坐姿提踵機',
+  'catalog.equipment.roman-chair': '羅馬椅',
+  'catalog.equipment.floor-landmine-attachment': '地面固定式地雷架',
 } as const;

@@ -5066,3 +5066,18 @@ day in History and Home calendars. Preserve absolute instants, leave older
 workouts' context unknown and preserve the device-local fallback for them.
 Backup retains the optional context in the existing format. History sync v4
 guards the stored context from older history clients.
+
+## 2026-12-16 — Equipment thumbnails №29–38 approved
+
+Add the approved 512 × 512 transparent thumbnails in one equipment-only PR.
+Reuse the existing ab-wheel and kettlebell IDs. The kettlebell uses the existing
+CRESUM image without its background and the approved centered vector wordmark.
+Keep the reviewed CRESUM markings on the sissy squat and kneeling leg curl as
+separate layers. Do not insert manufacturer marks or change exercise frames.
+
+Searchable equipment compatibility is separate from defaults and default art.
+The strap reverse hyper is a catalog option, not the existing roller exercise.
+The plate-loaded donkey calf machine is optional and does not replace the
+selectorized example. The Roman chair is an option for the generic back extension,
+not the seated back-extension machine; its adjustment angles are not asserted.
+The floor Landmine is an attachment and does not replace the shared barbell ID.

@@ -567,6 +567,50 @@ export default {
     ],
   },
   equipment: {
+    'strap-reverse-hyper-machine': [
+      'реверсна гіперекстензія з поясом',
+      'reverse hyper with strap',
+      'strap reverse hyper',
+    ],
+    'sissy-squat-station': [
+      'лава для сіссі-присідань',
+      'сісі присід',
+      'sissy squat',
+      'sissy squat bench',
+    ],
+    'plate-loaded-kneeling-leg-curl-machine': [
+      'згинання ноги з колінною опорою і дисками',
+      'згинання ноги на коліні',
+      'kneeling leg curl',
+      'plate loaded kneeling hamstring curl',
+    ],
+    'kneeling-glute-kickback-station': [
+      'мах ногою назад з коліна',
+      'відведення ноги назад на коліні',
+      'kneeling glute kickback',
+      'kneeling hip extension machine',
+    ],
+    'plate-loaded-donkey-calf-machine': [
+      'віслюк з дисками',
+      'donkey calf raise',
+      'plate loaded donkey calf raise',
+    ],
+    'plate-loaded-seated-calf-machine': [
+      'литки сидячи з дисками',
+      'литки сидячи',
+      'seated calf raise',
+      'plate loaded seated calf raise',
+    ],
+    'roman-chair': [
+      'римський стілець',
+      'roman chair bench',
+      'hyperextension bench',
+    ],
+    'floor-landmine-attachment': [
+      'підлоговий шарнір для грифа',
+      'floor landmine',
+      'landmine pivot',
+    ],
     'inclined-leg-press-machine': ['жим ногами', 'платформа ногами'],
     'seated-leg-curl-machine': [
       'Згинання ніг сидячи',

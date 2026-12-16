@@ -276,4 +276,17 @@ export default {
   'catalog.equipment.plate-loaded-shoulder-press-machine':
     'Axelpress med viktskivor',
   'catalog.equipment.plate-loaded-high-row-machine': 'Hög rodd med viktskivor',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'Omvänd hyperextensionsmaskin med rem',
+  'catalog.equipment.sissy-squat-station': 'Sissy squat-ställning',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'Viktskivebelastad knästående lårcurlmaskin',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'Knästående kickbackmaskin för säte',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'Viktskivebelastad maskin för framåtlutade tåhävningar',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'Viktskivebelastad sittande vadmaskin',
+  'catalog.equipment.roman-chair': 'Ryggresningsbänk',
+  'catalog.equipment.floor-landmine-attachment': 'Golvfäste för Landmine',
 } as const;

@@ -304,4 +304,17 @@ export default {
   'catalog.equipment.plate-loaded-shoulder-press-machine':
     'Press de ombro a um braço na máquina de discos',
   'catalog.equipment.plate-loaded-high-row-machine': 'Remada alta na máquina',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'Máquina de hiperextensão inversa com cinta',
+  'catalog.equipment.sissy-squat-station': 'Estação de agachamento sissy',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'Máquina de flexão de pernas de joelhos com discos',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'Máquina de extensão da anca de joelhos',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'Máquina de gémeos tipo burro com discos',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'Máquina de gémeos sentado com discos',
+  'catalog.equipment.roman-chair': 'Banco de hiperextensões',
+  'catalog.equipment.floor-landmine-attachment': 'Suporte Landmine de chão',
 } as const;

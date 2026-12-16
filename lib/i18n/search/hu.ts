@@ -500,6 +500,46 @@ export default {
     ],
   },
   equipment: {
+    'strap-reverse-hyper-machine': [
+      'fordított hiperextenzió hevederrel',
+      'reverse hyper with strap',
+      'strap reverse hyper',
+    ],
+    'sissy-squat-station': [
+      'sissy guggolópad',
+      'gépes sissy squat',
+      'sissy squat',
+      'sissy squat bench',
+    ],
+    'plate-loaded-kneeling-leg-curl-machine': [
+      'térdelő combhajlítás tárcsával',
+      'térdelő egylábas combhajlítás',
+      'kneeling leg curl',
+      'plate loaded kneeling hamstring curl',
+    ],
+    'kneeling-glute-kickback-station': [
+      'térdelő hátrarúgó gép',
+      'térdelő farizomrúgás gépen',
+      'kneeling glute kickback',
+      'kneeling hip extension machine',
+    ],
+    'plate-loaded-donkey-calf-machine': [
+      'szamárvádli gép tárcsával',
+      'donkey calf raise',
+      'plate loaded donkey calf raise',
+    ],
+    'plate-loaded-seated-calf-machine': [
+      'ülő vádliemelés tárcsával',
+      'ülő vádligép',
+      'seated calf raise',
+      'plate loaded seated calf raise',
+    ],
+    'roman-chair': ['római pad', 'roman chair bench', 'hyperextension bench'],
+    'floor-landmine-attachment': [
+      'rúdvég padlócsukló',
+      'floor landmine',
+      'landmine pivot',
+    ],
     'inclined-leg-press-machine': [
       'Lábtolás',
       'lábtoló',

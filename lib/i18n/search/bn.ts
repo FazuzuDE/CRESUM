@@ -603,6 +603,46 @@ export default {
     ],
   },
   equipment: {
+    'strap-reverse-hyper-machine': [
+      'বেল্টসহ উল্টো ব্যাক এক্সটেনশন',
+      'reverse hyper with strap',
+      'strap reverse hyper',
+    ],
+    'sissy-squat-station': [
+      'সিসি স্কোয়াট ফ্রেম',
+      'সিসি স্কোয়াট মেশিন',
+      'sissy squat',
+      'sissy squat bench',
+    ],
+    'plate-loaded-kneeling-leg-curl-machine': [
+      'হাঁটু গেড়ে প্লেট দিয়ে হ্যামস্ট্রিং কার্ল',
+      'নীলিং লেগ কার্ল',
+      'kneeling leg curl',
+      'plate loaded kneeling hamstring curl',
+    ],
+    'kneeling-glute-kickback-station': [
+      'হাঁটু গেড়ে পা পেছনে তোলার যন্ত্র',
+      'নীলিং গ্লুট কিকব্যাক',
+      'kneeling glute kickback',
+      'kneeling hip extension machine',
+    ],
+    'plate-loaded-donkey-calf-machine': [
+      'ঝুঁকে প্লেট দিয়ে কাফ রেইজ',
+      'donkey calf raise',
+      'plate loaded donkey calf raise',
+    ],
+    'plate-loaded-seated-calf-machine': [
+      'বসে প্লেট দিয়ে গোড়ালি তোলা',
+      'সিটেড কাফ রেইজ',
+      'seated calf raise',
+      'plate loaded seated calf raise',
+    ],
+    'roman-chair': ['রোমান চেয়ার', 'roman chair bench', 'hyperextension bench'],
+    'floor-landmine-attachment': [
+      'বারবেলের মেঝের পিভট',
+      'floor landmine',
+      'landmine pivot',
+    ],
     'inclined-leg-press-machine': [
       'লেগ প্রেস',
       'লেগপ্রেস',

@@ -499,6 +499,50 @@ export default {
     ],
   },
   equipment: {
+    'strap-reverse-hyper-machine': [
+      'αντίστροφοι ραχιαίοι με ιμάντα',
+      'reverse hyper with strap',
+      'strap reverse hyper',
+    ],
+    'sissy-squat-station': [
+      'πάγκος sissy squat',
+      'σίσι σκουότ στο μηχάνημα',
+      'sissy squat',
+      'sissy squat bench',
+    ],
+    'plate-loaded-kneeling-leg-curl-machine': [
+      'κάμψεις μηριαίων γονατιστά με πλάκες',
+      'γονατιστή κάμψη μηριαίων με δίσκους',
+      'kneeling leg curl',
+      'plate loaded kneeling hamstring curl',
+    ],
+    'kneeling-glute-kickback-station': [
+      'κλωτσιά γλουτού από γονάτισμα',
+      'γονατιστή κλοτσιά γλουτού στο μηχάνημα',
+      'kneeling glute kickback',
+      'kneeling hip extension machine',
+    ],
+    'plate-loaded-donkey-calf-machine': [
+      'γαμπάδες donkey με πλάκες',
+      'donkey calf raise',
+      'plate loaded donkey calf raise',
+    ],
+    'plate-loaded-seated-calf-machine': [
+      'καθιστοί γαμπάδες με πλάκες',
+      'γάμπες καθιστά στο μηχάνημα',
+      'seated calf raise',
+      'plate loaded seated calf raise',
+    ],
+    'roman-chair': [
+      'ρωμαϊκή καρέκλα',
+      'roman chair bench',
+      'hyperextension bench',
+    ],
+    'floor-landmine-attachment': [
+      'άρθρωση δαπέδου για μπάρα',
+      'floor landmine',
+      'landmine pivot',
+    ],
     'inclined-leg-press-machine': [
       'Πρέσα ποδιών',
       'πρέσα ποδιών σε μηχάνημα',

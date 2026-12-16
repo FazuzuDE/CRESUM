@@ -293,4 +293,17 @@ export default {
     'Schulterpresse mit Gewichtsscheiben',
   'catalog.equipment.plate-loaded-high-row-machine':
     'High-Row-Maschine mit Gewichtsscheiben',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'Reverse-Hyperextension-Gerät mit Gurt',
+  'catalog.equipment.sissy-squat-station': 'Sissy-Squat-Station',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'Scheibenbeladener Beinbeuger kniend',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'Kickback-Gerät für Gesäßtraining kniend',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'Scheibenbeladenes Gerät für Donkey-Wadenheben',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'Scheibenbeladenes Gerät für sitzendes Wadenheben',
+  'catalog.equipment.roman-chair': 'Hyperextensionsbank',
+  'catalog.equipment.floor-landmine-attachment': 'Landmine-Bodenhalterung',
 } as const;

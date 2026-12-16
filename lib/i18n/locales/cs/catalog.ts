@@ -294,4 +294,17 @@ export default {
   'catalog.equipment.plate-loaded-shoulder-press-machine':
     'Tlaky na ramena jednou rukou na kotoučovém stroji',
   'catalog.equipment.plate-loaded-high-row-machine': 'Vysoké přítahy na stroji',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'Stroj na obrácené hyperextenze s popruhem',
+  'catalog.equipment.sissy-squat-station': 'Stojan na sissy dřepy',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'Kotoučový stroj na zakopávání vkleče',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'Stroj na zanožování vkleče',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'Kotoučový stroj na výpony v předklonu',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'Kotoučový stroj na výpony vsedě',
+  'catalog.equipment.roman-chair': 'Hyperextenzní lavice',
+  'catalog.equipment.floor-landmine-attachment': 'Podlahový držák Landmine',
 } as const;

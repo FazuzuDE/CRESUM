@@ -271,4 +271,17 @@ export default {
   'catalog.equipment.plate-loaded-shoulder-press-machine':
     'ضغط الكتف بذراع واحدة على جهاز الأوزان القرصية',
   'catalog.equipment.plate-loaded-high-row-machine': 'تجديف عالٍ بالجهاز',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'جهاز فرط التمديد العكسي بحزام',
+  'catalog.equipment.sissy-squat-station': 'محطة قرفصاء سيسي',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'جهاز ثني الساق من الركوع بأقراص الأوزان',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'جهاز ركل الساق للخلف من الركوع',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'جهاز رفع السمانة مع الانحناء بأقراص الأوزان',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'جهاز رفع السمانة جلوسًا بأقراص الأوزان',
+  'catalog.equipment.roman-chair': 'مقعد تمديد الظهر',
+  'catalog.equipment.floor-landmine-attachment': 'قاعدة لاندماين أرضية',
 } as const;

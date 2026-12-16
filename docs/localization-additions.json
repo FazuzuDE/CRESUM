@@ -10786,5 +10786,181 @@
     "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
     "kind": "canonical",
     "reason": "Canonical equipment label shown through translated catalog keys for the reviewed equipment artwork."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 114,
+    "text": "sissy-squat-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable compatibility ID; never rendered as user-facing copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 114,
+    "text": "sissy-squat-station",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression",
+    "kind": "internal",
+    "reason": "Stable compatibility ID; never rendered as user-facing copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 116,
+    "text": "plate-loaded-kneeling-leg-curl",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable compatibility ID; never rendered as user-facing copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 117,
+    "text": "plate-loaded-kneeling-leg-curl-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression",
+    "kind": "internal",
+    "reason": "Stable compatibility ID; never rendered as user-facing copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 119,
+    "text": "kneeling-glute-kickback-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable compatibility ID; never rendered as user-facing copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 119,
+    "text": "kneeling-glute-kickback-station",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression",
+    "kind": "internal",
+    "reason": "Stable compatibility ID; never rendered as user-facing copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 120,
+    "text": "donkey-calf-raise-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable compatibility ID; never rendered as user-facing copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 120,
+    "text": "plate-loaded-donkey-calf-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression",
+    "kind": "internal",
+    "reason": "Stable compatibility ID; never rendered as user-facing copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 121,
+    "text": "seated-calf-raise",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable compatibility ID; never rendered as user-facing copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 121,
+    "text": "plate-loaded-seated-calf-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression",
+    "kind": "internal",
+    "reason": "Stable compatibility ID; never rendered as user-facing copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 122,
+    "text": "back-extension",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable compatibility ID; never rendered as user-facing copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 122,
+    "text": "roman-chair",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression",
+    "kind": "internal",
+    "reason": "Stable compatibility ID; never rendered as user-facing copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 123,
+    "text": "single-arm-landmine-press",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable compatibility ID; never rendered as user-facing copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 123,
+    "text": "floor-landmine-attachment",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression",
+    "kind": "internal",
+    "reason": "Stable compatibility ID; never rendered as user-facing copy."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 133,
+    "text": "Strap Reverse Hyperextension Machine",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical equipment name localized in the catalog for every registered language."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 135,
+    "text": "Sissy Squat Station",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical equipment name localized in the catalog for every registered language."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 138,
+    "text": "Plate-Loaded Kneeling Leg Curl Machine",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical equipment name localized in the catalog for every registered language."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 142,
+    "text": "Kneeling Glute Kickback Machine",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical equipment name localized in the catalog for every registered language."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 146,
+    "text": "Plate-Loaded Donkey Calf Raise Machine",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical equipment name localized in the catalog for every registered language."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 150,
+    "text": "Plate-Loaded Seated Calf Raise Machine",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical equipment name localized in the catalog for every registered language."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 152,
+    "text": "Roman Chair",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical equipment name localized in the catalog for every registered language."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 155,
+    "text": "Floor-Mounted Landmine Attachment",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical equipment name localized in the catalog for every registered language."
   }
 ]

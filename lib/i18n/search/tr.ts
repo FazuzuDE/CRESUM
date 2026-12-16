@@ -471,6 +471,50 @@ export default {
     'lying-barbell-triceps-extension': ['alna triceps', 'yatarak French press'],
   },
   equipment: {
+    'strap-reverse-hyper-machine': [
+      'kemerli ters bel ekstansiyonu',
+      'reverse hyper with strap',
+      'strap reverse hyper',
+    ],
+    'sissy-squat-station': [
+      'sissy squat sehpası',
+      'sissy squat makinesi',
+      'sissy squat',
+      'sissy squat bench',
+    ],
+    'plate-loaded-kneeling-leg-curl-machine': [
+      'plakalı diz üstü hamstring curl',
+      'diz üstü leg curl',
+      'kneeling leg curl',
+      'plate loaded kneeling hamstring curl',
+    ],
+    'kneeling-glute-kickback-station': [
+      'diz üstü geriye kalça tekmesi',
+      'diz üstü glute kickback',
+      'kneeling glute kickback',
+      'kneeling hip extension machine',
+    ],
+    'plate-loaded-donkey-calf-machine': [
+      'plakalı eşek baldır kaldırma',
+      'donkey calf raise',
+      'plate loaded donkey calf raise',
+    ],
+    'plate-loaded-seated-calf-machine': [
+      'plakalı oturarak topuk kaldırma',
+      'oturarak calf raise',
+      'seated calf raise',
+      'plate loaded seated calf raise',
+    ],
+    'roman-chair': [
+      'Roma sandalyesi',
+      'roman chair bench',
+      'hyperextension bench',
+    ],
+    'floor-landmine-attachment': [
+      'halter için zemin mafsalı',
+      'floor landmine',
+      'landmine pivot',
+    ],
     'inclined-leg-press-machine': ['Bacak press', 'leg press', 'bacak pres'],
     'seated-leg-curl-machine': [
       'Oturarak bacak bükme',

@@ -585,6 +585,46 @@ export default {
   },
 
   equipment: {
+    'strap-reverse-hyper-machine': [
+      'बेल्ट वाली उलटी बैक एक्सटेंशन',
+      'reverse hyper with strap',
+      'strap reverse hyper',
+    ],
+    'sissy-squat-station': [
+      'सिसी स्क्वैट बेंच',
+      'सिसी स्क्वाट मशीन',
+      'sissy squat',
+      'sissy squat bench',
+    ],
+    'plate-loaded-kneeling-leg-curl-machine': [
+      'घुटने टेककर प्लेट वाला हैमस्ट्रिंग कर्ल',
+      'नीलिंग लेग कर्ल',
+      'kneeling leg curl',
+      'plate loaded kneeling hamstring curl',
+    ],
+    'kneeling-glute-kickback-station': [
+      'घुटने टेककर कूल्हे की किक',
+      'नीलिंग ग्लूट किकबैक',
+      'kneeling glute kickback',
+      'kneeling hip extension machine',
+    ],
+    'plate-loaded-donkey-calf-machine': [
+      'झुककर प्लेट वाली पिंडली मशीन',
+      'donkey calf raise',
+      'plate loaded donkey calf raise',
+    ],
+    'plate-loaded-seated-calf-machine': [
+      'बैठकर प्लेट वाली पिंडली मशीन',
+      'बैठकर काफ रेज',
+      'seated calf raise',
+      'plate loaded seated calf raise',
+    ],
+    'roman-chair': ['रोमन चेयर', 'roman chair bench', 'hyperextension bench'],
+    'floor-landmine-attachment': [
+      'बारबेल का फ़र्श वाला जोड़',
+      'floor landmine',
+      'landmine pivot',
+    ],
     'inclined-leg-press-machine': [
       'लेग प्रेस',
       'लेगप्रेस',

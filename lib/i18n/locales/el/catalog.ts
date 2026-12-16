@@ -308,4 +308,17 @@ export default {
     'Πίεση ώμων με ένα χέρι σε μηχάνημα με δίσκους',
   'catalog.equipment.plate-loaded-high-row-machine':
     'Ψηλή κωπηλατική σε μηχάνημα',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'Μηχάνημα αντίστροφης υπερέκτασης με ιμάντα',
+  'catalog.equipment.sissy-squat-station': 'Σταθμός καθισμάτων sissy',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'Μηχάνημα κάμψεων ποδιού γονατιστά με δίσκους',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'Μηχάνημα γλουτιαίων εκτάσεων γονατιστά',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'Μηχάνημα γαμπών σε επίκυψη με δίσκους',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'Μηχάνημα καθιστών γαμπών με δίσκους',
+  'catalog.equipment.roman-chair': 'Πάγκος ραχιαίων',
+  'catalog.equipment.floor-landmine-attachment': 'Επιδαπέδια βάση Landmine',
 } as const;

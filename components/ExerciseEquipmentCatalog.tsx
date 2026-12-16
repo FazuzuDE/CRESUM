@@ -55,7 +55,8 @@ function Artwork({ item, size }: { item: EquipmentItem; size: number }) {
   const source =
     catalogArtwork[id] ??
     (variant ? resolveAttachmentArtwork(variant) : undefined);
-  if (id === 'kettlebell') return <KettlebellCatalogArtwork size={size} />;
+  if (id === 'kettlebell' && !source)
+    return <KettlebellCatalogArtwork size={size} />;
   if (!source)
     return (
       <Ionicons

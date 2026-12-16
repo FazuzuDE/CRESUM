@@ -513,6 +513,48 @@ export default {
     'lying-barbell-triceps-extension': ['Stirndrücken', 'French Press liegend'],
   },
   equipment: {
+    'strap-reverse-hyper-machine': [
+      'Reverse Hyper mit Gurt',
+      'reverse hyper with strap',
+      'strap reverse hyper',
+    ],
+    'sissy-squat-station': [
+      'Sissy Squat Bank',
+      'sissy squat',
+      'sissy squat bench',
+    ],
+    'plate-loaded-kneeling-leg-curl-machine': [
+      'kniender Beinbeuger mit Hantelscheiben',
+      'kneeling leg curl',
+      'plate loaded kneeling hamstring curl',
+    ],
+    'kneeling-glute-kickback-station': [
+      'Glute Kickback kniend',
+      'kneeling glute kickback',
+      'kneeling hip extension machine',
+    ],
+    'plate-loaded-donkey-calf-machine': [
+      'Donkey Wadenheben mit Scheiben',
+      'donkey calf raise',
+      'plate loaded donkey calf raise',
+    ],
+    'plate-loaded-seated-calf-machine': [
+      'Wadenheben sitzend mit Scheiben',
+      'seated calf raise',
+      'plate loaded seated calf raise',
+    ],
+    'roman-chair': [
+      'Römerstuhl',
+      'Rückenstreckerbank',
+      'roman chair bench',
+      'hyperextension bench',
+    ],
+    'floor-landmine-attachment': [
+      'Langhantel Bodenhalter',
+      'Landmine Gelenk',
+      'floor landmine',
+      'landmine pivot',
+    ],
     'inclined-leg-press-machine': ['Beinpresse', 'Legpress'],
     'seated-leg-curl-machine': [
       'Beinbeugen im Sitzen',

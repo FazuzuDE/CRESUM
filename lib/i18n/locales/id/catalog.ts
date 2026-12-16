@@ -284,4 +284,17 @@ export default {
   'catalog.equipment.plate-loaded-shoulder-press-machine':
     'Shoulder press satu lengan di mesin pelat beban',
   'catalog.equipment.plate-loaded-high-row-machine': 'High Row Mesin',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'Mesin ekstensi punggung terbalik dengan tali',
+  'catalog.equipment.sissy-squat-station': 'Stasiun sissy squat',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'Mesin leg curl berlutut dengan pelat beban',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'Mesin glute kickback berlutut',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'Mesin donkey calf raise dengan pelat beban',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'Mesin calf raise duduk dengan pelat beban',
+  'catalog.equipment.roman-chair': 'Bangku ekstensi punggung',
+  'catalog.equipment.floor-landmine-attachment': 'Dudukan Landmine lantai',
 } as const;

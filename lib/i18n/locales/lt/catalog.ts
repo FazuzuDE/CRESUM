@@ -319,4 +319,17 @@ export default {
     'Spaudimas virš galvos viena ranka diskiniame treniruoklyje',
   'catalog.equipment.plate-loaded-high-row-machine':
     'Aukšta trauka treniruoklyje',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'Atvirkštinės hiperekstenzijos treniruoklis su diržu',
+  'catalog.equipment.sissy-squat-station': 'Sissy pritūpimų stovas',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'Diskinis kojų lenkimo treniruoklis klūpint',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'Kojos tiesimo atgal treniruoklis klūpint',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'Diskinis blauzdų kėlimo treniruoklis pasilenkus',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'Diskinis blauzdų kėlimo treniruoklis sėdint',
+  'catalog.equipment.roman-chair': 'Hiperekstenzijos suoliukas',
+  'catalog.equipment.floor-landmine-attachment': 'Grindinis Landmine laikiklis',
 } as const;

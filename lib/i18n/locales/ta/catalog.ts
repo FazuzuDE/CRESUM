@@ -272,4 +272,18 @@ export default {
   'catalog.equipment.plate-loaded-shoulder-press-machine':
     'எடைத் தட்டுகள் பொருத்தும் இயந்திரத்தில் ஒற்றைக்கை தோள் அழுத்தம்',
   'catalog.equipment.plate-loaded-high-row-machine': 'இயந்திர ஹை ரோ',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'பட்டையுடன் கூடிய ரிவர்ஸ் ஹைபர் எக்ஸ்டென்ஷன் இயந்திரம்',
+  'catalog.equipment.sissy-squat-station': 'சிஸ்ஸி ஸ்குவாட் ஸ்டேஷன்',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'எடைத் தட்டுகளுடன் மண்டியிட்டு லெக் கர்ல் செய்யும் இயந்திரம்',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'மண்டியிட்டு குளூட் கிக்பேக் செய்யும் இயந்திரம்',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'எடைத் தட்டுகளுடன் குனிந்து கால் விரலில் எழும் இயந்திரம்',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'எடைத் தட்டுகளுடன் அமர்ந்து கால் விரலில் எழும் இயந்திரம்',
+  'catalog.equipment.roman-chair': 'பேக் எக்ஸ்டென்ஷன் பெஞ்ச்',
+  'catalog.equipment.floor-landmine-attachment':
+    'தரையில் பொருத்தும் லேண்ட்மைன் இணைப்பு',
 } as const;

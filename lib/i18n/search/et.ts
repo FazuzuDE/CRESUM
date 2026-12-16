@@ -753,6 +753,46 @@ export default {
     adductors: ['reie sisekülg', 'reie lähendajad', 'lähendajalihased'],
   },
   equipment: {
+    'strap-reverse-hyper-machine': [
+      'tagurpidi seljasirutus rihmaga',
+      'reverse hyper with strap',
+      'strap reverse hyper',
+    ],
+    'sissy-squat-station': [
+      'sissy-küki pink',
+      'sissy-kükk',
+      'sissy squat',
+      'sissy squat bench',
+    ],
+    'plate-loaded-kneeling-leg-curl-machine': [
+      'põlvitades reie tagaosa kõverdus ketastega',
+      'põlvitades jalakõverdus ketasraskustega',
+      'kneeling leg curl',
+      'plate loaded kneeling hamstring curl',
+    ],
+    'kneeling-glute-kickback-station': [
+      'tuharalöök põlvitades',
+      'põlvitades jalalüke taha masinal',
+      'kneeling glute kickback',
+      'kneeling hip extension machine',
+    ],
+    'plate-loaded-donkey-calf-machine': [
+      'ette kallutatud sääretõsted ketastega',
+      'donkey calf raise',
+      'plate loaded donkey calf raise',
+    ],
+    'plate-loaded-seated-calf-machine': [
+      'istudes sääretõsted ketastega',
+      'sääretõsted istudes',
+      'seated calf raise',
+      'plate loaded seated calf raise',
+    ],
+    'roman-chair': ['Rooma tool', 'roman chair bench', 'hyperextension bench'],
+    'floor-landmine-attachment': [
+      'kangile mõeldud põrandakinnitus',
+      'floor landmine',
+      'landmine pivot',
+    ],
     'inclined-leg-press-machine': [
       'Jalapress',
       'jalgadega surumine',

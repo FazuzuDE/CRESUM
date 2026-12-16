@@ -484,6 +484,50 @@ export default {
     ],
   },
   equipment: {
+    'strap-reverse-hyper-machine': [
+      'odwrotne hiperekstensje z taśmą',
+      'reverse hyper with strap',
+      'strap reverse hyper',
+    ],
+    'sissy-squat-station': [
+      'ławka do przysiadu syzyfowego',
+      'sissy squat na maszynie',
+      'sissy squat',
+      'sissy squat bench',
+    ],
+    'plate-loaded-kneeling-leg-curl-machine': [
+      'uginanie nóg klęcząc na maszynie na talerze',
+      'uginanie nogi w klęku',
+      'kneeling leg curl',
+      'plate loaded kneeling hamstring curl',
+    ],
+    'kneeling-glute-kickback-station': [
+      'kopnięcia pośladkowe w klęku',
+      'wykopy w tył w klęku',
+      'kneeling glute kickback',
+      'kneeling hip extension machine',
+    ],
+    'plate-loaded-donkey-calf-machine': [
+      'ośle wspięcia na palce na talerze',
+      'donkey calf raise',
+      'plate loaded donkey calf raise',
+    ],
+    'plate-loaded-seated-calf-machine': [
+      'łydki siedząc na talerze',
+      'łydki siedząc',
+      'seated calf raise',
+      'plate loaded seated calf raise',
+    ],
+    'roman-chair': [
+      'stół do wyprostów grzbietu',
+      'roman chair bench',
+      'hyperextension bench',
+    ],
+    'floor-landmine-attachment': [
+      'przegub podłogowy do sztangi',
+      'floor landmine',
+      'landmine pivot',
+    ],
     'inclined-leg-press-machine': [
       'Wypychanie na suwnicy',
       'suwnica',

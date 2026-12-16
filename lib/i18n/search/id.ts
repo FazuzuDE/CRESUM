@@ -508,6 +508,46 @@ export default {
     ],
   },
   equipment: {
+    'strap-reverse-hyper-machine': [
+      'reverse hyper dengan sabuk',
+      'reverse hyper with strap',
+      'strap reverse hyper',
+    ],
+    'sissy-squat-station': [
+      'bangku sissy squat',
+      'sissy squat mesin',
+      'sissy squat',
+      'sissy squat bench',
+    ],
+    'plate-loaded-kneeling-leg-curl-machine': [
+      'tekuk paha belakang berlutut dengan pelat',
+      'leg curl berlutut',
+      'kneeling leg curl',
+      'plate loaded kneeling hamstring curl',
+    ],
+    'kneeling-glute-kickback-station': [
+      'mesin tendang bokong posisi berlutut',
+      'kickback glute berlutut',
+      'kneeling glute kickback',
+      'kneeling hip extension machine',
+    ],
+    'plate-loaded-donkey-calf-machine': [
+      'angkat betis membungkuk dengan pelat',
+      'donkey calf raise',
+      'plate loaded donkey calf raise',
+    ],
+    'plate-loaded-seated-calf-machine': [
+      'angkat betis duduk dengan pelat',
+      'jinjit duduk',
+      'seated calf raise',
+      'plate loaded seated calf raise',
+    ],
+    'roman-chair': ['kursi roman', 'roman chair bench', 'hyperextension bench'],
+    'floor-landmine-attachment': [
+      'poros barbel di lantai',
+      'floor landmine',
+      'landmine pivot',
+    ],
     'inclined-leg-press-machine': [
       'Leg Press',
       'mesin dorong kaki',

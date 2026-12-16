@@ -690,6 +690,50 @@ export default {
     ],
   },
   equipment: {
+    'strap-reverse-hyper-machine': [
+      'atbulinė hiperekstenzija su juosta',
+      'reverse hyper with strap',
+      'strap reverse hyper',
+    ],
+    'sissy-squat-station': [
+      'sissy pritūpimų suolas',
+      'sisy pritūpimai',
+      'sissy squat',
+      'sissy squat bench',
+    ],
+    'plate-loaded-kneeling-leg-curl-machine': [
+      'šlaunies lenkimas klūpint su diskais',
+      'lenkimas koja klūpint su diskais',
+      'kneeling leg curl',
+      'plate loaded kneeling hamstring curl',
+    ],
+    'kneeling-glute-kickback-station': [
+      'sėdmenų spyriai atgal klūpint',
+      'sėdmenų stūmimas atgal klūpint',
+      'kneeling glute kickback',
+      'kneeling hip extension machine',
+    ],
+    'plate-loaded-donkey-calf-machine': [
+      'blauzdų kėlimas pasilenkus su diskais',
+      'donkey calf raise',
+      'plate loaded donkey calf raise',
+    ],
+    'plate-loaded-seated-calf-machine': [
+      'blauzdų kėlimas sėdint su diskais',
+      'pasistiebimai sėdint',
+      'seated calf raise',
+      'plate loaded seated calf raise',
+    ],
+    'roman-chair': [
+      'romėniška kėdė',
+      'roman chair bench',
+      'hyperextension bench',
+    ],
+    'floor-landmine-attachment': [
+      'štangos grindinė atrama',
+      'floor landmine',
+      'landmine pivot',
+    ],
     'inclined-leg-press-machine': [
       'Kojų spaudimas',
       'kojų presas',
