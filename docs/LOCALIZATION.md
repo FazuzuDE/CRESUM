@@ -1329,3 +1329,19 @@ Record browser, physical iPhone/Android and independent language review
 separately. Check the language picker, workout entry with `62,5` and legacy
 `62.5`, per-side technique cues, offline search, history, progress and
 program editing. Store listing localization is not part of this package.
+
+## Albanian (Shqip)
+
+Albanian device tags, including `sq-AL`, `sq-XK` and `sq-MK`, resolve to
+`Shqip` unless an explicit choice takes precedence. The shared input parser
+accepts both `62,5` and `62.5`; display uses the Albanian decimal format.
+The catalog includes all interface and technique messages, the iOS workout-plan
+QR camera prompt, and the technique-video label. Albanian fuzzy ranking is
+limited to the Albanian interface. On other interfaces, exact Albanian names
+and aliases can add missing matches below existing results. The equipment
+picker stays multilingual.
+
+Test language selection and reopen, narrow and enlarged text, offline workout
+entry and history, exercise/equipment lookup, technique and the QR permission
+prompt. Track browser, physical iOS/Android and independent language review as
+separate checks. Store listings are not part of this package.

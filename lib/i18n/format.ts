@@ -1,3 +1,9 @@
+import {
+  formatAlbanianDateFallback,
+  formatAlbanianNumberFallback,
+  needsAlbanianDateFallback,
+  needsAlbanianNumberFallback,
+} from './albanian-formats';
 import type { AppLocale } from './registry';
 import type { WorkoutSession } from '../workout-model';
 import {
@@ -16,6 +22,7 @@ export function formatLocaleTag(locale: AppLocale) {
   if (locale === 'ta') return 'ta-IN';
   if (locale === 'sr-Cyrl' || locale === 'sr-Latn') return locale + '-RS';
   if (locale === 'lv') return 'lv-LV';
+  if (locale === 'sq') return 'sq-AL';
   if (locale === 'et') return 'et-EE';
   if (locale === 'sl') return 'sl-SI';
   if (locale === 'lt') return 'lt-LT';
@@ -36,12 +43,7 @@ export function formatEntryNumber(locale: AppLocale, raw: string): string {
   if (normalized === null) return raw;
   let separator = decimalSeparators.get(locale);
   if (!separator) {
-    separator =
-      new Intl.NumberFormat(formatLocaleTag(locale), {
-        numberingSystem: displayNumberingSystem(locale),
-      })
-        .format(1.1)
-        .match(/[.,\u066b]/)?.[0] ?? '.';
+    separator = formatNumber(locale, 1.1).match(/[.,\u066b]/)?.[0] ?? '.';
     decimalSeparators.set(locale, separator);
   }
   return normalized.replace('.', separator);
@@ -51,6 +53,8 @@ export function formatNumber(
   value: number,
   options?: Intl.NumberFormatOptions,
 ): string {
+  if (locale === 'sq' && needsAlbanianNumberFallback())
+    return formatAlbanianNumberFallback(value, options);
   return new Intl.NumberFormat(formatLocaleTag(locale), {
     numberingSystem: displayNumberingSystem(locale),
     ...options,
@@ -61,6 +65,8 @@ export function formatDate(
   epochMs: number,
   options?: Intl.DateTimeFormatOptions,
 ): string {
+  if (locale === 'sq' && needsAlbanianDateFallback())
+    return formatAlbanianDateFallback(new Date(epochMs), options);
   return new Intl.DateTimeFormat(formatLocaleTag(locale), {
     numberingSystem: displayNumberingSystem(locale),
     ...(locale === 'th' ? { calendar: 'gregory' } : {}),

@@ -164,6 +164,7 @@ const defaultLocales = (Object.keys(localeRegistry) as AppLocale[]).filter(
     !isSerbian(locale) &&
     locale !== 'et' &&
     locale !== 'lv' &&
+    locale !== 'sq' &&
     locale !== 'sl' &&
     locale !== 'lt' &&
     locale !== 'hu' &&
@@ -230,6 +231,8 @@ let serbianDocuments: Map<string, SearchDocument> | undefined;
 const serbianExact = buildSearchDocuments(['sr-Cyrl', 'sr-Latn']);
 const latvianExact = buildSearchDocuments(['lv']);
 let latvianDocuments: Map<string, SearchDocument> | undefined;
+const albanianExact = buildSearchDocuments(['sq']);
+let albanianDocuments: Map<string, SearchDocument> | undefined;
 const estonianExact = buildSearchDocuments(['et']);
 let estonianDocuments: Map<string, SearchDocument> | undefined;
 const slovenianExact = buildSearchDocuments(['sl']);
@@ -247,6 +250,12 @@ function searchDocumentsFor(locale: AppLocale) {
       ...defaultLocales,
       'sr-Cyrl',
       'sr-Latn',
+    ]));
+  }
+  if (locale === 'sq') {
+    return (albanianDocuments ??= buildSearchDocuments([
+      ...defaultLocales,
+      'sq',
     ]));
   }
   if (locale === 'lv') {
@@ -366,6 +375,8 @@ export function exerciseSearchScore(
     if (exact?.muscle.values.includes(value)) best = Math.max(best, 300);
     if (isSerbian(locale) && serbianExact.get(id)?.names.values.includes(value))
       best = Math.max(best, 1000.5);
+    if (locale === 'sq' && albanianExact.get(id)?.names.values.includes(value))
+      best = Math.max(best, 1000.5);
     if (locale === 'lv' && latvianExact.get(id)?.names.values.includes(value))
       best = Math.max(best, 1000.5);
     if (locale === 'et' && estonianExact.get(id)?.names.values.includes(value))
@@ -420,6 +431,12 @@ export function exerciseSearchScore(
   // Exact Latvian terms are available in other interfaces without displacing existing matches.
   if (!best && id && locale !== 'lv') {
     const exactNames = latvianExact.get(id)?.names.values;
+    if (query.values.some((value) => exactNames?.includes(value))) return 1;
+  }
+  // Albanian exact queries can find a missing match in another UI, but cannot
+  // displace any scored match or add Albanian tokens to that language's index.
+  if (!best && id && locale !== 'sq') {
+    const exactNames = albanianExact.get(id)?.names.values;
     if (query.values.some((value) => exactNames?.includes(value))) return 1;
   }
   if (!best && id && locale !== 'et') {
