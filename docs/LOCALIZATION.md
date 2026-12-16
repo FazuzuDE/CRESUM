@@ -1336,8 +1336,10 @@ Albanian device tags, including `sq-AL`, `sq-XK` and `sq-MK`, resolve to
 `Shqip` unless an explicit choice takes precedence. The shared input parser
 accepts both `62,5` and `62.5`; display uses the Albanian decimal format.
 The catalog includes all interface and technique messages, the iOS workout-plan
-QR camera prompt, and the technique-video label. Exercise ranking uses Albanian
-aliases only in the Albanian interface; the equipment picker stays multilingual.
+QR camera prompt, and the technique-video label. Albanian fuzzy ranking is
+limited to the Albanian interface. On other interfaces, exact Albanian names
+and aliases can add missing matches below existing results. The equipment
+picker stays multilingual.
 
 Test language selection and reopen, narrow and enlarged text, offline workout
 entry and history, exercise/equipment lookup, technique and the QR permission

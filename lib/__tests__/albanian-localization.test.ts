@@ -73,13 +73,20 @@ it('finds equipment and muscles using Albanian search terms', () => {
     ).toContain('glute-ham-raise');
 });
 
-it('keeps new exercise synonyms out of pre-existing locale scores', () => {
+it('uses only a low-ranked exact Albanian fallback in existing UI languages', () => {
   const query = prepareExerciseQuery('pajisje vrapimi');
   expect(exerciseSearchScore('treadmill-running', query, 'sq')).toBeGreaterThan(
     0,
   );
-  expect(exerciseSearchScore('treadmill-running', query, 'en')).toBe(0);
-  expect(exerciseSearchScore('treadmill-running', query, 'lv')).toBe(0);
+  expect(exerciseSearchScore('treadmill-running', query, 'en')).toBe(1);
+  expect(exerciseSearchScore('treadmill-running', query, 'lv')).toBe(1);
+  expect(
+    exerciseSearchScore(
+      'treadmill-running',
+      prepareExerciseQuery('pajisje vrapim'),
+      'en',
+    ),
+  ).toBe(0);
   expect(
     exerciseSearchScore(
       'incline-dumbbell-press',

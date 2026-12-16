@@ -433,6 +433,12 @@ export function exerciseSearchScore(
     const exactNames = latvianExact.get(id)?.names.values;
     if (query.values.some((value) => exactNames?.includes(value))) return 1;
   }
+  // Albanian exact queries can find a missing match in another UI, but cannot
+  // displace any scored match or add Albanian tokens to that language's index.
+  if (!best && id && locale !== 'sq') {
+    const exactNames = albanianExact.get(id)?.names.values;
+    if (query.values.some((value) => exactNames?.includes(value))) return 1;
+  }
   if (!best && id && locale !== 'et') {
     const exactNames = estonianExact.get(id)?.names.values;
     if (query.values.some((value) => exactNames?.includes(value))) return 1;
