@@ -74,7 +74,7 @@ it('finds equipment and muscles using Albanian search terms', () => {
 });
 
 it('uses only a low-ranked exact Albanian fallback in existing UI languages', () => {
-  const query = prepareExerciseQuery('pajisje vrapimi');
+  const query = prepareExerciseQuery('vrap në tapet vrapimi');
   expect(exerciseSearchScore('treadmill-running', query, 'sq')).toBeGreaterThan(
     0,
   );
@@ -83,7 +83,7 @@ it('uses only a low-ranked exact Albanian fallback in existing UI languages', ()
   expect(
     exerciseSearchScore(
       'treadmill-running',
-      prepareExerciseQuery('pajisje vrapim'),
+      prepareExerciseQuery('pajisje vrapimi'),
       'en',
     ),
   ).toBe(0);
