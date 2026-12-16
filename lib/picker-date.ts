@@ -1,4 +1,8 @@
 import {
+  formatIcelandicDateFallback,
+  needsIcelandicDateFallback,
+} from './i18n/icelandic-formats';
+import {
   formatAlbanianDateFallback,
   needsAlbanianDateFallback,
 } from './i18n/albanian-formats';
@@ -32,6 +36,11 @@ export function projectDatePicker(
       ),
       Array.from({ length: 12 }, (_, i) => {
         const date = new Date(2000, i, 1);
+        if (
+          (locale === 'is' || locale === 'is-IS') &&
+          needsIcelandicDateFallback()
+        )
+          return formatIcelandicDateFallback(date, { month: 'long' });
         return (locale === 'sq' || locale === 'sq-AL') &&
           needsAlbanianDateFallback()
           ? formatAlbanianDateFallback(date, { month: 'long' })

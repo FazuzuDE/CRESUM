@@ -32,6 +32,7 @@ export const techniqueVideoLabel = {
   et: 'Video',
   lv: 'Vingrinājuma tehnikas video',
   sq: 'Video e teknikës së ushtrimit',
+  is: 'Myndskeið um framkvæmd æfingar',
   sl: 'Videoposnetek',
   lt: 'Vaizdo įrašas',
   bg: 'Видео',

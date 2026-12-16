@@ -1345,3 +1345,9 @@ Test language selection and reopen, narrow and enlarged text, offline workout
 entry and history, exercise/equipment lookup, technique and the QR permission
 prompt. Track browser, physical iOS/Android and independent language review as
 separate checks. Store listings are not part of this package.
+
+### Icelandic (is-IS)
+
+- Includes UI, program and sharing text, all exercise technique guides, and the native iOS camera description.
+- Icelandic search accepts Icelandic letters and keyboard variants (d for ð, th for þ, and ae for æ). The variants are indexed only in Icelandic exercise search. Exact native Icelandic names and aliases can add previously missing matches in other interfaces without displacing existing scores.
+- Review localized numbers, dates and saved workout values on iOS, Android and web. Keep release acceptance flags unset until independent linguistic and device checks are complete.

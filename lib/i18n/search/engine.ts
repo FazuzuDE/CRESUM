@@ -165,6 +165,7 @@ const defaultLocales = (Object.keys(localeRegistry) as AppLocale[]).filter(
     locale !== 'et' &&
     locale !== 'lv' &&
     locale !== 'sq' &&
+    locale !== 'is' &&
     locale !== 'sl' &&
     locale !== 'lt' &&
     locale !== 'hu' &&
@@ -172,6 +173,18 @@ const defaultLocales = (Object.keys(localeRegistry) as AppLocale[]).filter(
     locale !== 'sk' &&
     locale !== 'bg',
 );
+function localSearchTerms(locale: AppLocale, values: readonly string[]) {
+  if (locale !== 'is') return values;
+  return values.flatMap((value) => {
+    const lowercase = value.toLowerCase();
+    const ascii = lowercase
+      .replace(/ð/g, 'd')
+      .replace(/þ/g, 'th')
+      .replace(/æ/g, 'ae');
+    return ascii === lowercase ? [value] : [value, ascii];
+  });
+}
+
 function buildSearchDocuments(locales: readonly AppLocale[]) {
   const documents = new Map<string, SearchDocument>();
   for (const exercise of exerciseLibrary) {
@@ -185,8 +198,10 @@ function buildSearchDocuments(locales: readonly AppLocale[]) {
     const muscle: string[] = [];
     for (const locale of locales) {
       names.push(
-        label(locale, `catalog.exercise.${exercise.id}`),
-        ...searchAliases[locale].exercise[exercise.id],
+        ...localSearchTerms(locale, [
+          label(locale, `catalog.exercise.${exercise.id}`),
+          ...searchAliases[locale].exercise[exercise.id],
+        ]),
       );
       for (const id of illustratedExerciseEquipment(exercise.id)) {
         const record = exerciseEquipmentCatalog.find(
@@ -197,11 +212,13 @@ function buildSearchDocuments(locales: readonly AppLocale[]) {
             ? record.messageKey
             : `catalog.equipment.${id}`;
         const label = (catalogs[locale] as Record<string, unknown>)[key];
-        if (typeof label === 'string') equipment.push(label);
         equipment.push(
-          ...searchAliases[locale].equipment[
-            id as keyof SearchAliasCatalog['equipment']
-          ],
+          ...localSearchTerms(locale, [
+            ...(typeof label === 'string' ? [label] : []),
+            ...searchAliases[locale].equipment[
+              id as keyof SearchAliasCatalog['equipment']
+            ],
+          ]),
         );
       }
       for (const id of [
@@ -209,8 +226,10 @@ function buildSearchDocuments(locales: readonly AppLocale[]) {
         ...exercise.secondaryMuscles,
       ]) {
         muscle.push(
-          catalogs[locale][`catalog.muscle.${id}`],
-          ...searchAliases[locale].muscle[id],
+          ...localSearchTerms(locale, [
+            catalogs[locale][`catalog.muscle.${id}`],
+            ...searchAliases[locale].muscle[id],
+          ]),
         );
       }
     }
@@ -231,6 +250,20 @@ let serbianDocuments: Map<string, SearchDocument> | undefined;
 const serbianExact = buildSearchDocuments(['sr-Cyrl', 'sr-Latn']);
 const latvianExact = buildSearchDocuments(['lv']);
 let latvianDocuments: Map<string, SearchDocument> | undefined;
+const icelandicExact = buildSearchDocuments(['is']);
+const icelandicCrossLocaleNames = new Map(
+  exerciseLibrary.map(({ id }) => [
+    id,
+    new Set(
+      field([
+        label('is', `catalog.exercise.${id}`),
+        ...searchAliases.is.exercise[id],
+      ]).values,
+    ),
+  ]),
+);
+
+let icelandicDocuments: Map<string, SearchDocument> | undefined;
 const albanianExact = buildSearchDocuments(['sq']);
 let albanianDocuments: Map<string, SearchDocument> | undefined;
 const estonianExact = buildSearchDocuments(['et']);
@@ -250,6 +283,12 @@ function searchDocumentsFor(locale: AppLocale) {
       ...defaultLocales,
       'sr-Cyrl',
       'sr-Latn',
+    ]));
+  }
+  if (locale === 'is') {
+    return (icelandicDocuments ??= buildSearchDocuments([
+      ...defaultLocales,
+      'is',
     ]));
   }
   if (locale === 'sq') {
@@ -375,6 +414,8 @@ export function exerciseSearchScore(
     if (exact?.muscle.values.includes(value)) best = Math.max(best, 300);
     if (isSerbian(locale) && serbianExact.get(id)?.names.values.includes(value))
       best = Math.max(best, 1000.5);
+    if (locale === 'is' && icelandicExact.get(id)?.names.values.includes(value))
+      best = Math.max(best, 1000.5);
     if (locale === 'sq' && albanianExact.get(id)?.names.values.includes(value))
       best = Math.max(best, 1000.5);
     if (locale === 'lv' && latvianExact.get(id)?.names.values.includes(value))
@@ -439,6 +480,12 @@ export function exerciseSearchScore(
     const exactNames = albanianExact.get(id)?.names.values;
     if (query.values.some((value) => exactNames?.includes(value))) return 1;
   }
+  // Find exact Icelandic terms in other interfaces without changing positive
+  // scores or introducing Icelandic keyboard expansions into their indexes.
+  if (!best && id && locale !== 'is') {
+    const exactNames = icelandicCrossLocaleNames.get(id);
+    if (query.values.some((value) => exactNames?.has(value))) return 1;
+  }
   if (!best && id && locale !== 'et') {
     const exactNames = estonianExact.get(id)?.names.values;
     if (query.values.some((value) => exactNames?.includes(value))) return 1;
@@ -466,10 +513,12 @@ export function searchEquipment(query: string) {
           id,
           field([
             id,
-            ...locales.flatMap((locale) => [
-              label(locale, key),
-              ...searchAliases[locale].equipment[id],
-            ]),
+            ...locales.flatMap((locale) =>
+              localSearchTerms(locale, [
+                label(locale, key),
+                ...searchAliases[locale].equipment[id],
+              ]),
+            ),
           ]),
         ];
       }),
