@@ -4,6 +4,8 @@ import type { WorkoutSession } from './workout-model';
 import { csvSourceWorkoutId } from './workout-snapshot-id';
 
 export const MAX_WORKOUT_CSV_BYTES = 20 * 1024 * 1024;
+export const MAX_CRESUM_CSV_BYTES = 40 * 1024 * 1024;
+export const CSV_HEADER_READ_BYTES = 1024;
 const MAX_RECORDS = 250_000;
 
 export class WorkoutCsvError extends Error {
@@ -433,15 +435,8 @@ function* boundedRecords(rows: Iterable<CsvRecord>) {
   }
 }
 
-export function previewWorkoutCsv(
-  text: string,
-  history: readonly WorkoutSession[],
-): WorkoutCsvPreview {
-  if (text.length > MAX_WORKOUT_CSV_BYTES)
-    throw new WorkoutCsvError('tooLarge');
-  const payload = text.replace(/^\uFEFF/, '');
-  const nativeRows = records(payload, ',', true);
-  const header = nativeRows.next().value;
+export function cresumCsvColumnCount(prefix: string): number | undefined {
+  const header = records(prefix.replace(/^\uFEFF/, ''), ',').next().value;
   if (
     header &&
     !header.malformed &&
@@ -449,13 +444,26 @@ export function previewWorkoutCsv(
       (header.fields.length === cresumCsvColumns.length + 1 &&
         header.fields.at(-1) === cresumCsvRestColumn)) &&
     cresumCsvColumns.every((column, i) => column === header.fields[i])
-  ) {
+  )
+    return header.fields.length;
+}
+
+export function previewWorkoutCsv(
+  text: string,
+  history: readonly WorkoutSession[],
+): WorkoutCsvPreview {
+  if (text.length > MAX_CRESUM_CSV_BYTES) throw new WorkoutCsvError('tooLarge');
+  const columnCount = cresumCsvColumnCount(
+    text.slice(0, CSV_HEADER_READ_BYTES),
+  );
+  if (text.length > MAX_WORKOUT_CSV_BYTES && !columnCount)
+    throw new WorkoutCsvError('tooLarge');
+  const payload = text.replace(/^\uFEFF/, '');
+  if (columnCount) {
+    const rows = records(payload, ',', true);
+    rows.next();
     const index = csvHistoryIndex(history);
-    return previewCresumCsv(
-      boundedRecords(nativeRows),
-      index.hasId,
-      header.fields.length,
-    );
+    return previewCresumCsv(boundedRecords(rows), index.hasId, columnCount);
   }
   const { rows, columns, source } = identify(payload);
   const read = adapter(source, columns);
