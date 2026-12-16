@@ -246,4 +246,15 @@ export default {
     '플레이트 로드 인클라인 체스트 프레스 머신',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     '플레이트 로드 디클라인 체스트 프레스 머신',
+  'catalog.equipment.inclined-leg-press-machine': '레그 프레스 (45°)',
+  'catalog.equipment.seated-leg-curl-machine': '시티드 레그 컬',
+  'catalog.equipment.leg-extension-machine': '레그 익스텐션',
+  'catalog.equipment.lying-leg-curl-machine': '라잉 레그 컬',
+  'catalog.equipment.upright-exercise-bike': '업라이트 실내 자전거',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    '머신 체스트 프레스',
+  'catalog.equipment.selectorized-shoulder-press-machine': '머신 숄더 프레스',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    '한 팔 플레이트 로드 숄더 프레스',
+  'catalog.equipment.plate-loaded-high-row-machine': '머신 하이 로우',
 } as const;

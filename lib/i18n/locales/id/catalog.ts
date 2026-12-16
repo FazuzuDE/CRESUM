@@ -272,4 +272,16 @@ export default {
     'Mesin incline chest press dengan pelat beban',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'Mesin decline chest press dengan pelat beban',
+  'catalog.equipment.inclined-leg-press-machine': 'Leg Press (45°)',
+  'catalog.equipment.seated-leg-curl-machine': 'Curl Tungkai Duduk',
+  'catalog.equipment.leg-extension-machine': 'Ekstensi Tungkai',
+  'catalog.equipment.lying-leg-curl-machine': 'Curl Tungkai Berbaring',
+  'catalog.equipment.upright-exercise-bike': 'Sepeda statis tegak',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'Chest Press Mesin',
+  'catalog.equipment.selectorized-shoulder-press-machine':
+    'Shoulder Press Mesin',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'Shoulder press satu lengan di mesin pelat beban',
+  'catalog.equipment.plate-loaded-high-row-machine': 'High Row Mesin',
 } as const;

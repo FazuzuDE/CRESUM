@@ -471,6 +471,47 @@ export default {
     'lying-barbell-triceps-extension': ['alna triceps', 'yatarak French press'],
   },
   equipment: {
+    'inclined-leg-press-machine': ['Bacak press', 'leg press', 'bacak pres'],
+    'seated-leg-curl-machine': [
+      'Oturarak bacak bükme',
+      'seated leg curl',
+      'oturarak arka bacak',
+    ],
+    'leg-extension-machine': [
+      'Makinede bacak açışı',
+      'leg extension',
+      'ön bacak makinesi',
+    ],
+    'lying-leg-curl-machine': [
+      'Yatarak bacak bükme',
+      'lying leg curl',
+      'yatarak arka bacak',
+    ],
+    'upright-exercise-bike': [
+      'Dik kondisyon bisikleti',
+      'sabit bisiklet',
+      'egzersiz bisikleti',
+    ],
+    'plate-loaded-seated-chest-press-machine': [
+      'Makinede göğüs itişi',
+      'chest press',
+      'göğüs pres makinesi',
+    ],
+    'selectorized-shoulder-press-machine': [
+      'Makinede omuz press',
+      'omuz press makinesi',
+    ],
+    'plate-loaded-shoulder-press-machine': [
+      'Plaka yüklemeli makinede tek kol omuz press',
+      'tek kol plate loaded shoulder press',
+      'plakalı makinede tek kol omuz presi',
+      'tek taraflı plakalı omuz press',
+    ],
+    'plate-loaded-high-row-machine': [
+      'Makinede yüksek kürek çekişi',
+      'high row',
+      'makinede yüksek çekiş',
+    ],
     'open-high-pulley-tower': ['Üst makaralı açık kablo kulesi'],
     'hack-squat-sled': ['Hack squat makinesi'],
     'plate-loaded-v-squat-machine': ['V squat makinesi'],

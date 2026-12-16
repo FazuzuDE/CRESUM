@@ -261,4 +261,15 @@ export default {
     'எடைத்தட்டுகள் கொண்ட மேல்சாய்வு மார்பு அழுத்த இயந்திரம்',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'எடைத்தட்டுகள் கொண்ட கீழ்சாய்வு மார்பு அழுத்த இயந்திரம்',
+  'catalog.equipment.inclined-leg-press-machine': 'லெக் பிரஸ் (45°)',
+  'catalog.equipment.seated-leg-curl-machine': 'அமர்ந்து கால் மடக்கல்',
+  'catalog.equipment.leg-extension-machine': 'கால் நீட்டல்',
+  'catalog.equipment.lying-leg-curl-machine': 'குப்புறப் படுத்துக் கால் மடக்கல்',
+  'catalog.equipment.upright-exercise-bike': 'நிலையான உடற்பயிற்சி சைக்கிள்',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'இயந்திர மார்பு பிரஸ்',
+  'catalog.equipment.selectorized-shoulder-press-machine': 'இயந்திர தோள் பிரஸ்',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'எடைத் தட்டுகள் பொருத்தும் இயந்திரத்தில் ஒற்றைக்கை தோள் அழுத்தம்',
+  'catalog.equipment.plate-loaded-high-row-machine': 'இயந்திர ஹை ரோ',
 } as const;

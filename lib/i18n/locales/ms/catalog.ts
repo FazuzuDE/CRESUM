@@ -288,4 +288,16 @@ export default {
     'Mesin tekan dada condong ke atas dengan plat beban',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'Mesin tekan dada condong ke bawah dengan plat beban',
+  'catalog.equipment.inclined-leg-press-machine': 'Tekan kaki (45°)',
+  'catalog.equipment.seated-leg-curl-machine': 'Lentik kaki sambil duduk',
+  'catalog.equipment.leg-extension-machine': 'Luruskan lutut di mesin',
+  'catalog.equipment.lying-leg-curl-machine': 'Lentik kaki sambil meniarap',
+  'catalog.equipment.upright-exercise-bike': 'Basikal statik tegak',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'Tekan dada di mesin',
+  'catalog.equipment.selectorized-shoulder-press-machine':
+    'Tekan bahu di mesin',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'Tekan bahu sebelah tangan di mesin berplat beban',
+  'catalog.equipment.plate-loaded-high-row-machine': 'Tarikan tinggi di mesin',
 } as const;

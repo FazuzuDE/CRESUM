@@ -289,4 +289,18 @@ export default {
     'Máquina de press inclinado de pecho con discos',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'Máquina de press declinado de pecho con discos',
+  'catalog.equipment.inclined-leg-press-machine': 'Prensa de piernas a 45°',
+  'catalog.equipment.seated-leg-curl-machine':
+    'Máquina de curl femoral sentado',
+  'catalog.equipment.leg-extension-machine': 'Máquina de extensión de piernas',
+  'catalog.equipment.lying-leg-curl-machine': 'Máquina de curl femoral tumbado',
+  'catalog.equipment.upright-exercise-bike': 'Bicicleta estática vertical',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'Máquina de press de pecho sentado con discos',
+  'catalog.equipment.selectorized-shoulder-press-machine':
+    'Máquina de press de hombros con bloque de pesas',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'Máquina de press de hombros con discos',
+  'catalog.equipment.plate-loaded-high-row-machine':
+    'Máquina de remo alto con discos',
 } as const;

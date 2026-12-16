@@ -271,4 +271,16 @@ export default {
     'Levypainollinen vinorintaprässi',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'Levypainollinen alaviisto rintaprässi',
+  'catalog.equipment.inclined-leg-press-machine': 'Jalkaprässi (45°)',
+  'catalog.equipment.seated-leg-curl-machine': 'Polven koukistus istuen',
+  'catalog.equipment.leg-extension-machine': 'Polven ojennus laitteessa',
+  'catalog.equipment.lying-leg-curl-machine': 'Polven koukistus maaten',
+  'catalog.equipment.upright-exercise-bike': 'Kuntopyöräily',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'Rintapunnerrus laitteessa',
+  'catalog.equipment.selectorized-shoulder-press-machine':
+    'Pystypunnerrus laitteessa',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'Yhden käden pystypunnerrus levypainolaitteessa',
+  'catalog.equipment.plate-loaded-high-row-machine': 'Yläsoutu laitteessa',
 } as const;

@@ -472,6 +472,48 @@ export default {
     ],
   },
   equipment: {
+    'inclined-leg-press-machine': [
+      '레그 프레스',
+      '레그프레스',
+      '하체 프레스 머신',
+    ],
+    'seated-leg-curl-machine': [
+      '시티드 레그 컬',
+      '시티드 레그컬',
+      '앉아서 레그 컬',
+    ],
+    'leg-extension-machine': [
+      '레그 익스텐션',
+      '레그익스텐션',
+      '무릎 펴기 머신',
+    ],
+    'lying-leg-curl-machine': ['라잉 레그 컬', '라잉 레그컬', '누워서 레그 컬'],
+    'upright-exercise-bike': [
+      '업라이트 실내 자전거',
+      '실내 사이클',
+      '고정식 자전거',
+    ],
+    'plate-loaded-seated-chest-press-machine': [
+      '머신 체스트 프레스',
+      '체스트프레스 머신',
+      '가슴 프레스 머신',
+    ],
+    'selectorized-shoulder-press-machine': [
+      '머신 숄더 프레스',
+      '숄더프레스 머신',
+      '머신 어깨 프레스',
+    ],
+    'plate-loaded-shoulder-press-machine': [
+      '한 팔 플레이트 로드 숄더 프레스',
+      '싱글 암 플레이트 로드 숄더 프레스',
+      '플레이트 머신 한 팔 숄더 프레스',
+      '한 손 원판 숄더 프레스',
+    ],
+    'plate-loaded-high-row-machine': [
+      '머신 하이 로우',
+      '하이로우 머신',
+      '머신 하이로우',
+    ],
     'open-high-pulley-tower': ['개방형 상단 풀리 케이블 타워'],
     'hack-squat-sled': ['핵 스쿼트 머신'],
     'plate-loaded-v-squat-machine': ['V 스쿼트 머신'],

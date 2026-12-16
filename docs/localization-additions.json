@@ -10538,5 +10538,253 @@
     "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
     "kind": "canonical",
     "reason": "Canonical equipment name localized in the catalog for every registered language."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 96,
+    "text": "leg-press",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable catalog linkage ID for the reviewed equipment artwork; not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 96,
+    "text": "inclined-leg-press-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable catalog linkage ID for the reviewed equipment artwork; not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 97,
+    "text": "leg-press-calf-raise",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable catalog linkage ID for the reviewed equipment artwork; not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 97,
+    "text": "inclined-leg-press-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable catalog linkage ID for the reviewed equipment artwork; not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 98,
+    "text": "seated-leg-curl",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable catalog linkage ID for the reviewed equipment artwork; not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 98,
+    "text": "seated-leg-curl-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable catalog linkage ID for the reviewed equipment artwork; not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 99,
+    "text": "single-leg-seated-leg-curl",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable catalog linkage ID for the reviewed equipment artwork; not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 99,
+    "text": "seated-leg-curl-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable catalog linkage ID for the reviewed equipment artwork; not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 100,
+    "text": "leg-extension",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable catalog linkage ID for the reviewed equipment artwork; not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 100,
+    "text": "leg-extension-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable catalog linkage ID for the reviewed equipment artwork; not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 101,
+    "text": "lying-leg-curl",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable catalog linkage ID for the reviewed equipment artwork; not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 101,
+    "text": "lying-leg-curl-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable catalog linkage ID for the reviewed equipment artwork; not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 102,
+    "text": "upright-stationary-bike",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable catalog linkage ID for the reviewed equipment artwork; not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 102,
+    "text": "upright-exercise-bike",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable catalog linkage ID for the reviewed equipment artwork; not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 103,
+    "text": "machine-chest-press",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable catalog linkage ID for the reviewed equipment artwork; not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 103,
+    "text": "plate-loaded-seated-chest-press-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable catalog linkage ID for the reviewed equipment artwork; not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 104,
+    "text": "machine-shoulder-press",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable catalog linkage ID for the reviewed equipment artwork; not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 104,
+    "text": "selectorized-shoulder-press-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable catalog linkage ID for the reviewed equipment artwork; not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 105,
+    "text": "single-arm-plate-loaded-shoulder-press",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable catalog linkage ID for the reviewed equipment artwork; not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 105,
+    "text": "plate-loaded-shoulder-press-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable catalog linkage ID for the reviewed equipment artwork; not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 106,
+    "text": "machine-high-row",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable catalog linkage ID for the reviewed equipment artwork; not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 106,
+    "text": "plate-loaded-high-row-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable catalog linkage ID for the reviewed equipment artwork; not displayed as copy."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 110,
+    "text": "45° Leg Press Machine",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical equipment label shown through translated catalog keys for the reviewed equipment artwork."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 111,
+    "text": "Seated Leg Curl Machine",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical equipment label shown through translated catalog keys for the reviewed equipment artwork."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 112,
+    "text": "Leg Extension Machine",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical equipment label shown through translated catalog keys for the reviewed equipment artwork."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 113,
+    "text": "Lying Leg Curl Machine",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical equipment label shown through translated catalog keys for the reviewed equipment artwork."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 114,
+    "text": "Upright Exercise Bike",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical equipment label shown through translated catalog keys for the reviewed equipment artwork."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 115,
+    "text": "Plate-Loaded Seated Chest Press Machine",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical equipment label shown through translated catalog keys for the reviewed equipment artwork."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 116,
+    "text": "Selectorized Shoulder Press Machine",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical equipment label shown through translated catalog keys for the reviewed equipment artwork."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 117,
+    "text": "Independent Plate-Loaded Shoulder Press Machine",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical equipment label shown through translated catalog keys for the reviewed equipment artwork."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 118,
+    "text": "Plate-Loaded High Row Machine",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical equipment label shown through translated catalog keys for the reviewed equipment artwork."
   }
 ]

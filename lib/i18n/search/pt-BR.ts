@@ -473,6 +473,31 @@ export default {
     ],
   },
   equipment: {
+    'inclined-leg-press-machine': ['leg press', 'prensa de pernas'],
+    'seated-leg-curl-machine': ['cadeira flexora', 'flexora sentada'],
+    'leg-extension-machine': ['cadeira extensora', 'extensora'],
+    'lying-leg-curl-machine': ['mesa flexora', 'flexora deitada'],
+    'upright-exercise-bike': [
+      'Bicicleta ergométrica vertical',
+      'bicicleta ergométrica',
+      'bike ergométrica',
+    ],
+    'plate-loaded-seated-chest-press-machine': [
+      'Supino na máquina',
+      'supino máquina',
+      'chest press',
+    ],
+    'selectorized-shoulder-press-machine': [
+      'Desenvolvimento na máquina',
+      'desenvolvimento máquina',
+    ],
+    'plate-loaded-shoulder-press-machine': [
+      'Desenvolvimento unilateral na máquina de anilhas',
+      'desenvolvimento na máquina unilateral com anilhas',
+      'shoulder press unilateral anilhas',
+      'desenvolvimento de ombro uma mão com anilhas',
+    ],
+    'plate-loaded-high-row-machine': ['remada alta na máquina', 'high row'],
     'open-high-pulley-tower': ['Torre aberta com polia alta'],
     'hack-squat-sled': ['Máquina de agachamento hack'],
     'plate-loaded-v-squat-machine': ['Máquina de agachamento em V'],

@@ -628,6 +628,57 @@ export default {
     ],
   },
   equipment: {
+    'inclined-leg-press-machine': [
+      'Đạp đùi',
+      'máy đạp đùi',
+      'đạp chân máy',
+      'legpress',
+    ],
+    'seated-leg-curl-machine': [
+      'Ngồi cuốn đùi sau',
+      'ngồi móc đùi sau',
+      'cuốn chân ngồi',
+      'seated hamstring curl',
+    ],
+    'leg-extension-machine': [
+      'Duỗi đùi',
+      'máy duỗi đùi',
+      'đá đùi trước',
+      'knee extension',
+    ],
+    'lying-leg-curl-machine': [
+      'Nằm cuốn đùi sau',
+      'nằm móc đùi sau',
+      'cuốn chân nằm sấp',
+      'lying hamstring curl',
+    ],
+    'upright-exercise-bike': [
+      'Xe đạp tập dáng đứng',
+      'xe đạp tập tại chỗ',
+      'đạp xe tại chỗ',
+    ],
+    'plate-loaded-seated-chest-press-machine': [
+      'Đẩy ngực với máy',
+      'máy đẩy ngực',
+      'đẩy ngực máy',
+    ],
+    'selectorized-shoulder-press-machine': [
+      'Đẩy vai với máy',
+      'máy đẩy vai',
+      'đẩy vai máy',
+    ],
+    'plate-loaded-shoulder-press-machine': [
+      'Đẩy vai một tay trên máy gắn tạ đĩa',
+      'đẩy vai máy tạ đĩa một tay',
+      'shoulder press một tay tạ đĩa',
+      'máy đẩy vai đơn bên gắn đĩa tạ',
+    ],
+    'plate-loaded-high-row-machine': [
+      'Kéo cao với máy',
+      'máy kéo lưng cao',
+      'kéo cao máy',
+      'high row',
+    ],
     'open-high-pulley-tower': ['Trụ cáp khung hở có ròng rọc cao'],
     'hack-squat-sled': ['Máy hack squat'],
     'plate-loaded-v-squat-machine': ['Máy squat chữ V'],

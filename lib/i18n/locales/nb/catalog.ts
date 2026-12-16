@@ -264,4 +264,16 @@ export default {
     'Skivebelastet skrå brystpress',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'Skivebelastet brystpress med negativ vinkel',
+  'catalog.equipment.inclined-leg-press-machine': 'Beinpress (45°)',
+  'catalog.equipment.seated-leg-curl-machine': 'Sittende lårcurl',
+  'catalog.equipment.leg-extension-machine': 'Beinstrekk',
+  'catalog.equipment.lying-leg-curl-machine': 'Liggende lårcurl',
+  'catalog.equipment.upright-exercise-bike': 'Oppreist ergometersykkel',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'Brystpress i apparat',
+  'catalog.equipment.selectorized-shoulder-press-machine':
+    'Skulderpress i apparat',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'Enarms skulderpress i maskin med vektskiver',
+  'catalog.equipment.plate-loaded-high-row-machine': 'Høy roing i apparat',
 } as const;

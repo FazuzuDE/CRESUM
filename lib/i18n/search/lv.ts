@@ -821,6 +821,62 @@ export default {
     ],
   },
   equipment: {
+    'inclined-leg-press-machine': [
+      'kāju spiešana trenažierī',
+      'kāju prese',
+      'kāju presi',
+      'kāju spiešanu trenažierī',
+    ],
+    'seated-leg-curl-machine': [
+      'kāju saliekšana sēdus trenažierī',
+      'kāju saliekumi sēdus',
+      'ceļgalu saliekšana sēdus',
+      'abu kāju saliekšana sēdus',
+    ],
+    'leg-extension-machine': [
+      'kāju iztaisnošana trenažierī',
+      'kāju iztaisnošanu sēdus',
+      'ceļgalu iztaisnošana trenažierī',
+      'kāju ekstenzijas sēdus',
+    ],
+    'lying-leg-curl-machine': [
+      'Kāju saliekšana guļus trenažierī',
+      'kāju saliekšana guļus',
+      'ceļgalu saliekšana guļus trenažierī',
+      'kāju saliekumi guļus',
+      'hamstringu saliekšana guļus',
+    ],
+    'upright-exercise-bike': [
+      'vertikālais velotrenažieris',
+      'velotrenažieris',
+      'stacionārais velosipēds',
+      'braukšana uz velotrenažiera',
+    ],
+    'plate-loaded-seated-chest-press-machine': [
+      'krūšu spiešana trenažierī',
+      'krūšu prese trenažierī',
+      'krūšu spiešanu trenažierī',
+      'spiešana krūtīm trenažierī',
+    ],
+    'selectorized-shoulder-press-machine': [
+      'plecu spiešana trenažierī',
+      'plecu prese trenažierī',
+      'spiešana virs galvas plecu trenažierī',
+      'plecu spiešanu trenažierī',
+    ],
+    'plate-loaded-shoulder-press-machine': [
+      'Vienas rokas spiešana virs galvas trenažierī ar svaru diskiem',
+      'plecu spiešana ar vienu roku trenažierī ar diskiem',
+      'vienrocīga plecu prese ar diskiem',
+      'vienas rokas spiešana virs galvas trenažierī ar diskiem',
+    ],
+    'plate-loaded-high-row-machine': [
+      'Vilkšana no augšas trenažierī',
+      'augstā vilkme trenažierī',
+      'augšējā diagonālā vilkme trenažierī',
+      'augstā airēšana trenažierī',
+      'high row trenažierī',
+    ],
     'open-high-pulley-tower': [
       'Atvērta augšējā bloka stacija',
       'Atvērts augšējais troses bloks',

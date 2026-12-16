@@ -248,4 +248,15 @@ export default {
     'প্লেট-লোডেড ইনক্লাইন চেস্ট প্রেস মেশিন',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'প্লেট-লোডেড ডিক্লাইন চেস্ট প্রেস মেশিন',
+  'catalog.equipment.inclined-leg-press-machine': 'লেগ প্রেস (45°)',
+  'catalog.equipment.seated-leg-curl-machine': 'বসে লেগ কার্ল',
+  'catalog.equipment.leg-extension-machine': 'লেগ এক্সটেনশন',
+  'catalog.equipment.lying-leg-curl-machine': 'শুয়ে লেগ কার্ল',
+  'catalog.equipment.upright-exercise-bike': 'সোজা ভঙ্গির স্থির ব্যায়ামের সাইকেল',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'মেশিন চেস্ট প্রেস',
+  'catalog.equipment.selectorized-shoulder-press-machine': 'মেশিন শোল্ডার প্রেস',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'ওজনের প্লেট লাগানো মেশিনে এক হাতে শোল্ডার প্রেস',
+  'catalog.equipment.plate-loaded-high-row-machine': 'মেশিন হাই রো',
 } as const;

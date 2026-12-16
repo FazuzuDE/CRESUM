@@ -264,4 +264,16 @@ export default {
     'Skivbelastad lutande bröstpress',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'Skivbelastad nedåtlutande bröstpress',
+  'catalog.equipment.inclined-leg-press-machine': 'Benpress i 45°',
+  'catalog.equipment.seated-leg-curl-machine': 'Sittande lårcurlmaskin',
+  'catalog.equipment.leg-extension-machine': 'Bensparksmaskin',
+  'catalog.equipment.lying-leg-curl-machine': 'Liggande lårcurlmaskin',
+  'catalog.equipment.upright-exercise-bike': 'Upprätt motionscykel',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'Sittande bröstpress med viktskivor',
+  'catalog.equipment.selectorized-shoulder-press-machine':
+    'Axelpress med viktmagasin',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'Axelpress med viktskivor',
+  'catalog.equipment.plate-loaded-high-row-machine': 'Hög rodd med viktskivor',
 } as const;

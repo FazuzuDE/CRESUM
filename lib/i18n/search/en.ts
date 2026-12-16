@@ -578,6 +578,40 @@ export default {
     ],
   },
   equipment: {
+    'inclined-leg-press-machine': [
+      'incline leg press',
+      'angled leg press',
+      'leg press sled',
+    ],
+    'seated-leg-curl-machine': [
+      'seated hamstring curl',
+      'seated leg curl apparatus',
+    ],
+    'leg-extension-machine': ['quad extension', 'knee extension machine'],
+    'lying-leg-curl-machine': ['prone leg curl', 'lying hamstring curl'],
+    'upright-exercise-bike': [
+      'stationary bike',
+      'upright stationary bike',
+      'exercise bicycle',
+    ],
+    'plate-loaded-seated-chest-press-machine': [
+      'plate loaded chest press',
+      'wide chest press machine',
+      'iso lateral chest press',
+    ],
+    'selectorized-shoulder-press-machine': [
+      'shoulder press weight stack',
+      'pin loaded shoulder press',
+    ],
+    'plate-loaded-shoulder-press-machine': [
+      'plate loaded shoulder press',
+      'iso lateral shoulder press',
+    ],
+    'plate-loaded-high-row-machine': [
+      'high row machine',
+      'lever high row',
+      'iso lateral high row',
+    ],
     'open-high-pulley-tower': [
       'Open High Pulley Tower',
       'Open High Cable Column',

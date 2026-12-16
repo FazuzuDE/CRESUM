@@ -519,6 +519,51 @@ export default {
     ],
   },
   equipment: {
+    'inclined-leg-press-machine': [
+      'Shtytje me këmbë në makineri',
+      'presë këmbësh',
+      'shtypje në makinë me këmbë',
+    ],
+    'seated-leg-curl-machine': [
+      'Përkulje e gjunjëve ulur',
+      'leg curl me të dyja këmbët ulur',
+      'përkulje e këmbëve ulur në makinë',
+    ],
+    'leg-extension-machine': [
+      'Shtrirje e gjunjëve në makineri',
+      'ekstension i këmbëve ulur',
+      'drejtim i gjunjëve në makinë për kuadriceps',
+    ],
+    'lying-leg-curl-machine': [
+      'Përkulje e gjunjëve shtrirë',
+      'leg curl shtrirë me bark poshtë',
+      'përkulje e këmbëve shtrirë në makinë',
+    ],
+    'upright-exercise-bike': [
+      'Biçikletë statike vertikale',
+      'biçikletë ushtrimesh vertikale',
+      'pedalim në biçikletë statike pa mbështetëse',
+    ],
+    'plate-loaded-seated-chest-press-machine': [
+      'Shtytje gjoksi në makineri',
+      'presë gjoksi në makinë',
+      'shtytje horizontale për gjoks në makineri',
+    ],
+    'selectorized-shoulder-press-machine': [
+      'Shtytje për supe në makineri',
+      'presë vertikale për supe në makinë',
+      'shtytje mbi kokë në makineri për supe',
+    ],
+    'plate-loaded-shoulder-press-machine': [
+      'Shtytje për supe me një krah në makineri me disqe',
+      'presë për supe me një dorë në makinë me disqe',
+      'shtytje njëkrahëshe për supe në makineri me leva',
+    ],
+    'plate-loaded-high-row-machine': [
+      'Tërheqje nga lart në makineri (high row)',
+      'high row në makinë',
+      'tërheqje për shpinë nga lart me leva',
+    ],
     barbell: ['shufër për pesha', 'shtangë olimpike'],
     dumbbell: ['peshë dore', 'hantelë'],
     bench: ['stol për ushtrime', 'bankë palestre'],

@@ -513,6 +513,48 @@ export default {
     'lying-barbell-triceps-extension': ['Stirndrücken', 'French Press liegend'],
   },
   equipment: {
+    'inclined-leg-press-machine': ['Beinpresse', 'Legpress'],
+    'seated-leg-curl-machine': [
+      'Beinbeugen im Sitzen',
+      'Beinbeuger sitzend',
+      'sitzender Leg Curl',
+    ],
+    'leg-extension-machine': [
+      'Beinstrecken an der Maschine',
+      'Beinstrecker',
+      'Beinstrecken',
+    ],
+    'lying-leg-curl-machine': [
+      'Beinbeugen im Liegen',
+      'Beinbeuger liegend',
+      'liegender Leg Curl',
+    ],
+    'upright-exercise-bike': [
+      'Aufrechtes Fahrradergometer',
+      'Heimtrainer',
+      'Ergometer fahren',
+    ],
+    'plate-loaded-seated-chest-press-machine': [
+      'Brustpresse an der Maschine',
+      'Brustpresse',
+      'sitzende Brustpresse',
+    ],
+    'selectorized-shoulder-press-machine': [
+      'Schulterdrücken an der Maschine',
+      'Schulterpresse',
+      'Schultermaschine',
+    ],
+    'plate-loaded-shoulder-press-machine': [
+      'Einarmiges Schulterdrücken an der scheibenbeladenen Maschine',
+      'einarmiges schulterdrücken maschine mit scheiben',
+      'einarmige schulterpresse plate loaded',
+      'schulterdrücken einarmig hammer strength',
+    ],
+    'plate-loaded-high-row-machine': [
+      'Hoher Ruderzug an der Maschine',
+      'High Row',
+      'hohes Maschinenrudern',
+    ],
     'open-high-pulley-tower': [
       'Offener Kabelzugturm mit oberer Rolle',
       'Offene obere Zugstation',

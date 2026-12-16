@@ -270,4 +270,16 @@ export default {
     'プレート式インクラインチェストプレスマシン',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'プレート式デクラインチェストプレスマシン',
+  'catalog.equipment.inclined-leg-press-machine': 'レッグプレス (45°)',
+  'catalog.equipment.seated-leg-curl-machine': 'シーテッドレッグカール',
+  'catalog.equipment.leg-extension-machine': 'レッグエクステンション',
+  'catalog.equipment.lying-leg-curl-machine': 'ライイングレッグカール',
+  'catalog.equipment.upright-exercise-bike': 'アップライト型エアロバイク',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'マシンチェストプレス',
+  'catalog.equipment.selectorized-shoulder-press-machine':
+    'マシンショルダープレス',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'プレートロード式ショルダープレス（片腕）',
+  'catalog.equipment.plate-loaded-high-row-machine': 'マシンハイロウ',
 } as const;

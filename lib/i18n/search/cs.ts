@@ -522,6 +522,48 @@ export default {
     ],
   },
   equipment: {
+    'inclined-leg-press-machine': [
+      'Leg press',
+      'tlak nohama',
+      'tlaky nohama na stroji',
+    ],
+    'seated-leg-curl-machine': [
+      'Zakopávání vsedě',
+      'zakopávání v sedu',
+      'seated leg curl',
+    ],
+    'leg-extension-machine': [
+      'Předkopávání na stroji',
+      'extenze kolen na stroji',
+      'leg extension',
+    ],
+    'lying-leg-curl-machine': [
+      'Zakopávání vleže',
+      'zakopávání na břiše',
+      'lying leg curl',
+    ],
+    'upright-exercise-bike': ['Rotoped', 'stacionární kolo', 'cyklotrenažér'],
+    'plate-loaded-seated-chest-press-machine': [
+      'Tlaky na prsa na stroji',
+      'tlak na prsa vsedě',
+      'machine chest press',
+    ],
+    'selectorized-shoulder-press-machine': [
+      'Tlaky na ramena na stroji',
+      'tlaky nad hlavu na stroji',
+      'machine shoulder press',
+    ],
+    'plate-loaded-shoulder-press-machine': [
+      'Tlaky na ramena jednou rukou na kotoučovém stroji',
+      'tlak na rameno jednou rukou na kotoučích',
+      'jednoruční tlaky na ramena kotoučový stroj',
+      'jednoruční shoulder press s kotouči',
+    ],
+    'plate-loaded-high-row-machine': [
+      'Vysoké přítahy na stroji',
+      'přítahy shora na stroji',
+      'machine high row',
+    ],
     'open-high-pulley-tower': ['Otevřená věž s horní kladkou'],
     'hack-squat-sled': ['Stroj na hacken dřep'],
     'plate-loaded-v-squat-machine': ['Stroj na V-dřep'],

@@ -284,4 +284,17 @@ export default {
     'Naprava za poševni potisk s prsi navzgor z utežnimi koluti',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'Naprava za poševni potisk s prsi navzdol z utežnimi koluti',
+  'catalog.equipment.inclined-leg-press-machine': 'Potisk z nogami (45°)',
+  'catalog.equipment.seated-leg-curl-machine': 'Upogib kolen sede',
+  'catalog.equipment.leg-extension-machine': 'Izteg kolen na napravi',
+  'catalog.equipment.lying-leg-curl-machine': 'Upogib kolen leže',
+  'catalog.equipment.upright-exercise-bike': 'Pokončno sobno kolo',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'Potisk za prsi na napravi',
+  'catalog.equipment.selectorized-shoulder-press-machine':
+    'Potisk za ramena na napravi',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'Enoročni potisk za ramena na napravi s ploščami',
+  'catalog.equipment.plate-loaded-high-row-machine':
+    'Visoko veslanje na napravi',
 } as const;

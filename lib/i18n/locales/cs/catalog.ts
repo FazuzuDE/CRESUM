@@ -282,4 +282,16 @@ export default {
     'Kotoučový stroj na tlaky na šikmé lavici hlavou nahoru',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'Kotoučový stroj na tlaky na šikmé lavici hlavou dolů',
+  'catalog.equipment.inclined-leg-press-machine': 'Leg press (45°)',
+  'catalog.equipment.seated-leg-curl-machine': 'Zakopávání vsedě',
+  'catalog.equipment.leg-extension-machine': 'Předkopávání na stroji',
+  'catalog.equipment.lying-leg-curl-machine': 'Zakopávání vleže',
+  'catalog.equipment.upright-exercise-bike': 'Rotoped',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'Tlaky na prsa na stroji',
+  'catalog.equipment.selectorized-shoulder-press-machine':
+    'Tlaky na ramena na stroji',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'Tlaky na ramena jednou rukou na kotoučovém stroji',
+  'catalog.equipment.plate-loaded-high-row-machine': 'Vysoké přítahy na stroji',
 } as const;

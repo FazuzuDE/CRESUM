@@ -303,4 +303,20 @@ export default {
   'catalog.program.gym-general_fitness-some': 'Formë e përgjithshme fizike',
   'catalog.program.gym-general_fitness-experienced':
     'Formë e përgjithshme fizike',
+  'catalog.equipment.inclined-leg-press-machine':
+    'Pajisje për shtypje me këmbë në 45°',
+  'catalog.equipment.seated-leg-curl-machine':
+    'Pajisje për përkulje të këmbëve ulur',
+  'catalog.equipment.leg-extension-machine': 'Pajisje për shtrirje të këmbëve',
+  'catalog.equipment.lying-leg-curl-machine':
+    'Pajisje për përkulje të këmbëve shtrirë',
+  'catalog.equipment.upright-exercise-bike': 'Biçikletë statike vertikale',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'Pajisje për shtypje gjoksi ulur me disqe',
+  'catalog.equipment.selectorized-shoulder-press-machine':
+    'Pajisje për shtypje shpatullash me bllok peshash',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'Pajisje për shtypje shpatullash me disqe',
+  'catalog.equipment.plate-loaded-high-row-machine':
+    'Pajisje për tërheqje të lartë me disqe',
 } as const;

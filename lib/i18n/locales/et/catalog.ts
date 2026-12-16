@@ -279,4 +279,16 @@ export default {
     'Positiivse kaldega rinnalt surumise trenažöör ketastega',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'Negatiivse kaldega rinnalt surumise trenažöör ketastega',
+  'catalog.equipment.inclined-leg-press-machine': 'Jalapress (45°)',
+  'catalog.equipment.seated-leg-curl-machine': 'Jalgade kõverdamine istudes',
+  'catalog.equipment.leg-extension-machine': 'Jalgade sirutamine trenažööril',
+  'catalog.equipment.lying-leg-curl-machine': 'Jalgade kõverdamine kõhuli',
+  'catalog.equipment.upright-exercise-bike': 'Püstise asendiga veloergomeeter',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'Rinnalt surumine trenažööril',
+  'catalog.equipment.selectorized-shoulder-press-machine':
+    'Õlapress trenažööril',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'Ühe käega õlapress ketasraskustega masinas',
+  'catalog.equipment.plate-loaded-high-row-machine': 'Kõrge tõmme seljamasinas',
 } as const;

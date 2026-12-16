@@ -93,6 +93,20 @@ const illustratedStations = new Map<string, string>([
     'plate-loaded-decline-chest-press',
     'plate-loaded-decline-chest-press-machine',
   ],
+  ['leg-press', 'inclined-leg-press-machine'],
+  ['leg-press-calf-raise', 'inclined-leg-press-machine'],
+  ['seated-leg-curl', 'seated-leg-curl-machine'],
+  ['single-leg-seated-leg-curl', 'seated-leg-curl-machine'],
+  ['leg-extension', 'leg-extension-machine'],
+  ['lying-leg-curl', 'lying-leg-curl-machine'],
+  ['upright-stationary-bike', 'upright-exercise-bike'],
+  ['machine-chest-press', 'plate-loaded-seated-chest-press-machine'],
+  ['machine-shoulder-press', 'selectorized-shoulder-press-machine'],
+  [
+    'single-arm-plate-loaded-shoulder-press',
+    'plate-loaded-shoulder-press-machine',
+  ],
+  ['machine-high-row', 'plate-loaded-high-row-machine'],
 ]);
 
 export function defaultExerciseEquipment(exerciseId: string): string[] {
@@ -170,6 +184,7 @@ export function equipmentGroup(item: EquipmentItem): EquipmentGroup {
   if ('messageKey' in item) return 'accessories';
   switch (item.id) {
     case 'ski-erg-machine':
+    case 'upright-exercise-bike':
     case 'recumbent-bike-machine':
     case 'elliptical-cross-trainer':
     case 'treadmill-machine':

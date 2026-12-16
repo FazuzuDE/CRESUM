@@ -645,6 +645,58 @@ export default {
     ],
   },
   equipment: {
+    'inclined-leg-press-machine': [
+      'Beinpress',
+      'beinpressmaskin',
+      'benpress',
+      'leg press',
+    ],
+    'seated-leg-curl-machine': [
+      'Sittende lårcurl',
+      'sittende beincurl',
+      'sittende knefleksjon i apparat',
+      'seated leg curl',
+    ],
+    'leg-extension-machine': [
+      'Beinstrekk',
+      'beinstrekkmaskin',
+      'knestrekk i apparat',
+      'leg extension',
+    ],
+    'lying-leg-curl-machine': [
+      'Liggende lårcurl',
+      'liggende beincurl',
+      'liggende knefleksjon i apparat',
+      'lying leg curl',
+    ],
+    'upright-exercise-bike': [
+      'Oppreist ergometersykkel',
+      'trimsykkel',
+      'stasjonær treningssykkel',
+      'stationary bike',
+    ],
+    'plate-loaded-seated-chest-press-machine': [
+      'Brystpress i apparat',
+      'brystpressmaskin',
+      'sittende brystpress',
+    ],
+    'selectorized-shoulder-press-machine': [
+      'Skulderpress i apparat',
+      'skulderpressmaskin',
+      'sittende apparatpress for skuldre',
+    ],
+    'plate-loaded-shoulder-press-machine': [
+      'Enarms skulderpress i maskin med vektskiver',
+      'enarms skulderpress med vektskiver',
+      'skulderpress ettarms plate loaded',
+      'ensidig skulderpress skivemaskin',
+    ],
+    'plate-loaded-high-row-machine': [
+      'Høy roing i apparat',
+      'høy apparatroing',
+      'høy roing med bryststøtte',
+      'machine high row',
+    ],
     'open-high-pulley-tower': ['Åpent kabeltårn med øvre trinse'],
     'hack-squat-sled': ['Hack squat-maskin'],
     'plate-loaded-v-squat-machine': ['V-knebøymaskin'],

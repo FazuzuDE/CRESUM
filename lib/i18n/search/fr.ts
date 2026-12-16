@@ -480,6 +480,48 @@ export default {
     ],
   },
   equipment: {
+    'inclined-leg-press-machine': ['presse à cuisses', 'presse jambes'],
+    'seated-leg-curl-machine': [
+      'Flexion des jambes assis',
+      'leg curl assis',
+      'ischios assis',
+    ],
+    'leg-extension-machine': [
+      'Extension des jambes à la machine',
+      'leg extension',
+      'extension quadriceps',
+    ],
+    'lying-leg-curl-machine': [
+      'Flexion des jambes allongé',
+      'leg curl couché',
+      'ischios couché',
+    ],
+    'upright-exercise-bike': [
+      'Vélo d’appartement vertical',
+      'vélo stationnaire',
+      'vélo d’intérieur',
+    ],
+    'plate-loaded-seated-chest-press-machine': [
+      'Développé à la machine pour pectoraux',
+      'presse pectoraux',
+      'développé machine',
+    ],
+    'selectorized-shoulder-press-machine': [
+      'Développé épaules à la machine',
+      'presse épaules',
+      'développé épaules machine',
+    ],
+    'plate-loaded-shoulder-press-machine': [
+      'Développé épaules à un bras à la machine à disques',
+      'développé épaules unilatéral à disques',
+      'presse épaules un bras à disques',
+      'développé militaire à un bras sur machine à disques',
+    ],
+    'plate-loaded-high-row-machine': [
+      'Tirage haut à la machine',
+      'rowing haut machine',
+      'tirage haut machine',
+    ],
     'open-high-pulley-tower': ['Colonne ouverte à poulie haute'],
     'hack-squat-sled': ['Machine de hack squat', 'Presse hack squat'],
     'plate-loaded-v-squat-machine': [

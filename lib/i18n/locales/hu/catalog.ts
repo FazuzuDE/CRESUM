@@ -267,4 +267,16 @@ export default {
     'Tárcsasúlyos ferde mellnyomó gép',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'Tárcsasúlyos negatív mellnyomó gép',
+  'catalog.equipment.inclined-leg-press-machine': 'Lábtolás (45°)',
+  'catalog.equipment.seated-leg-curl-machine': 'Lábhajlítás ülve',
+  'catalog.equipment.leg-extension-machine': 'Combfeszítés gépen',
+  'catalog.equipment.lying-leg-curl-machine': 'Lábhajlítás fekve',
+  'catalog.equipment.upright-exercise-bike': 'Egyenes ülésű szobakerékpár',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'Mellnyomás gépen',
+  'catalog.equipment.selectorized-shoulder-press-machine':
+    'Vállból nyomás gépen',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'Egykezes vállból nyomás tárcsás gépen',
+  'catalog.equipment.plate-loaded-high-row-machine': 'Magas evezés gépen',
 } as const;

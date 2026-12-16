@@ -319,4 +319,20 @@ export default {
     'Aparat pentru împins înclinat la piept cu discuri',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'Aparat pentru împins declinat la piept cu discuri',
+  'catalog.equipment.inclined-leg-press-machine': 'Presă pentru picioare (45°)',
+  'catalog.equipment.seated-leg-curl-machine':
+    'Flexii ale picioarelor la aparat din șezut',
+  'catalog.equipment.leg-extension-machine':
+    'Extensii ale picioarelor la aparat',
+  'catalog.equipment.lying-leg-curl-machine':
+    'Flexii ale picioarelor la aparat din culcat',
+  'catalog.equipment.upright-exercise-bike':
+    'Pedalat pe bicicletă staționară verticală',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'Împins pentru piept la aparat',
+  'catalog.equipment.selectorized-shoulder-press-machine':
+    'Împins pentru umeri la aparat',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'Împins pentru umeri cu un singur braț la aparat cu discuri',
+  'catalog.equipment.plate-loaded-high-row-machine': 'Ramat de sus la aparat',
 } as const;

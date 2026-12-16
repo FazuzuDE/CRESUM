@@ -297,4 +297,16 @@ export default {
     'Наклонена нагоре преса за гърди с дискове',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'Наклонена надолу преса за гърди с дискове',
+  'catalog.equipment.inclined-leg-press-machine': 'Лег преса (45°)',
+  'catalog.equipment.seated-leg-curl-machine': 'Сгъване на краката от седеж',
+  'catalog.equipment.leg-extension-machine': 'Разгъване на краката на машина',
+  'catalog.equipment.lying-leg-curl-machine': 'Сгъване на краката от лег',
+  'catalog.equipment.upright-exercise-bike': 'Вертикален велоергометър',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'Избутване за гърди на машина',
+  'catalog.equipment.selectorized-shoulder-press-machine':
+    'Раменна преса на машина',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'Раменна преса с една ръка на машина с дискове',
+  'catalog.equipment.plate-loaded-high-row-machine': 'Високо гребане на машина',
 } as const;

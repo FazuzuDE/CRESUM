@@ -266,4 +266,16 @@ export default {
     'Skivebelastet skrå brystpresmaskine',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'Skivebelastet brystpresmaskine med negativ hældning',
+  'catalog.equipment.inclined-leg-press-machine': 'Benpres (45°)',
+  'catalog.equipment.seated-leg-curl-machine': 'Siddende leg curl',
+  'catalog.equipment.leg-extension-machine': 'Benstræk i maskine',
+  'catalog.equipment.lying-leg-curl-machine': 'Liggende leg curl',
+  'catalog.equipment.upright-exercise-bike': 'Opret motionscykel',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'Brystpres i maskine',
+  'catalog.equipment.selectorized-shoulder-press-machine':
+    'Skulderpres i maskine',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'Enarms skulderpres i maskine med vægtskiver',
+  'catalog.equipment.plate-loaded-high-row-machine': 'Højt træk i romaskine',
 } as const;

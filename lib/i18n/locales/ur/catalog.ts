@@ -258,4 +258,14 @@ export default {
     'وزنی پلیٹوں والی اوپری زاویے کی چیسٹ پریس مشین',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'وزنی پلیٹوں والی نچلے زاویے کی چیسٹ پریس مشین',
+  'catalog.equipment.inclined-leg-press-machine': 'لیگ پریس (45°)',
+  'catalog.equipment.seated-leg-curl-machine': 'بیٹھ کر لیگ کرل',
+  'catalog.equipment.leg-extension-machine': 'لیگ ایکسٹینشن',
+  'catalog.equipment.lying-leg-curl-machine': 'لیٹ کر لیگ کرل',
+  'catalog.equipment.upright-exercise-bike': 'سیدھی اسٹیشنری سائیکل',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine': 'مشین چیسٹ پریس',
+  'catalog.equipment.selectorized-shoulder-press-machine': 'مشین شولڈر پریس',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'وزنی پلیٹوں والی مشین پر ایک بازو کا شولڈر پریس',
+  'catalog.equipment.plate-loaded-high-row-machine': 'مشین ہائی رو',
 } as const;

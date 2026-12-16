@@ -241,4 +241,14 @@ export default {
     'ప్లేట్లతో పైవాలు ఛాతీ ప్రెస్ యంత్రం',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'ప్లేట్లతో దిగువవాలు ఛాతీ ప్రెస్ యంత్రం',
+  'catalog.equipment.inclined-leg-press-machine': 'లెగ్ ప్రెస్ (45°)',
+  'catalog.equipment.seated-leg-curl-machine': 'కూర్చొని లెగ్ కర్ల్',
+  'catalog.equipment.leg-extension-machine': 'లెగ్ ఎక్స్‌టెన్షన్',
+  'catalog.equipment.lying-leg-curl-machine': 'పడుకుని లెగ్ కర్ల్',
+  'catalog.equipment.upright-exercise-bike': 'నిటారు స్టేషనరీ సైకిల్',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine': 'మెషిన్ ఛాతి ప్రెస్',
+  'catalog.equipment.selectorized-shoulder-press-machine': 'మెషిన్ షోల్డర్ ప్రెస్',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'ప్లేట్లు అమర్చే మెషిన్‌లో ఒక చేతితో షోల్డర్ ప్రెస్',
+  'catalog.equipment.plate-loaded-high-row-machine': 'మెషిన్ హై రో',
 } as const;

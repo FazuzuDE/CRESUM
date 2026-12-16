@@ -236,4 +236,14 @@ export default {
     'เครื่องดันอกมุมเอียงขึ้นแบบใส่แผ่นน้ำหนัก',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'เครื่องดันอกมุมเอียงลงแบบใส่แผ่นน้ำหนัก',
+  'catalog.equipment.inclined-leg-press-machine': 'เลกเพรส (45°)',
+  'catalog.equipment.seated-leg-curl-machine': 'นั่งงอเข่าด้วยเครื่อง',
+  'catalog.equipment.leg-extension-machine': 'เหยียดเข่าด้วยเครื่อง',
+  'catalog.equipment.lying-leg-curl-machine': 'นอนงอเข่าด้วยเครื่อง',
+  'catalog.equipment.upright-exercise-bike': 'จักรยานออกกำลังกายแบบนั่งตรง',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine': 'ดันอกด้วยเครื่อง',
+  'catalog.equipment.selectorized-shoulder-press-machine': 'ดันไหล่ด้วยเครื่อง',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'ดันไหล่แขนเดียวด้วยเครื่องใส่แผ่นน้ำหนัก',
+  'catalog.equipment.plate-loaded-high-row-machine': 'ดึงโรว์สูงด้วยเครื่อง',
 } as const;

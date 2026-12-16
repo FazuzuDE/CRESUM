@@ -569,6 +569,36 @@ export default {
     ],
   },
   equipment: {
+    'inclined-leg-press-machine': ['レッグプレス', '脚プレスマシン'],
+    'seated-leg-curl-machine': ['シーテッドレッグカール', '座位レッグカール'],
+    'leg-extension-machine': ['レッグエクステンション', '膝伸展マシン'],
+    'lying-leg-curl-machine': [
+      'ライイングレッグカール',
+      'プローンレッグカール',
+      'うつ伏せレッグカール',
+    ],
+    'upright-exercise-bike': [
+      'アップライト型エアロバイク',
+      'エアロバイク',
+      'フィットネスバイク',
+    ],
+    'plate-loaded-seated-chest-press-machine': [
+      'マシンチェストプレス',
+      'チェストプレスマシン',
+      'マシンベンチプレス',
+    ],
+    'selectorized-shoulder-press-machine': [
+      'マシンショルダープレス',
+      'ショルダープレスマシン',
+      'マシンオーバーヘッドプレス',
+    ],
+    'plate-loaded-shoulder-press-machine': [
+      'プレートロード式ショルダープレス（片腕）',
+      '片腕プレートロードショルダープレス',
+      'プレート式片手ショルダープレス',
+      '片腕アイソラテラルショルダープレス',
+    ],
+    'plate-loaded-high-row-machine': ['マシンハイロウ', 'ハイローマシン'],
     'open-high-pulley-tower': ['オープン型上部プーリータワー'],
     'hack-squat-sled': ['ハックスクワットマシン'],
     'plate-loaded-v-squat-machine': ['Vスクワットマシン'],

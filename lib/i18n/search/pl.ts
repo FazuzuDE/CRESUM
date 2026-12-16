@@ -484,6 +484,49 @@ export default {
     ],
   },
   equipment: {
+    'inclined-leg-press-machine': [
+      'Wypychanie na suwnicy',
+      'suwnica',
+      'wypychanie nóg',
+    ],
+    'seated-leg-curl-machine': [
+      'Uginanie nóg na maszynie siedząc',
+      'uginanie siedząc',
+      'dwugłowe siedząc',
+    ],
+    'leg-extension-machine': [
+      'Prostowanie nóg na maszynie',
+      'prostowanie nóg',
+      'wyprosty nóg',
+    ],
+    'lying-leg-curl-machine': [
+      'Uginanie nóg na maszynie leżąc',
+      'uginanie leżąc',
+      'dwugłowe leżąc',
+    ],
+    'upright-exercise-bike': [
+      'Pionowy rower stacjonarny',
+      'rowerek stacjonarny',
+      'jazda na rowerze stacjonarnym',
+    ],
+    'plate-loaded-seated-chest-press-machine': [
+      'Wyciskanie na maszynie na klatkę',
+      'maszyna do wyciskania na klatkę',
+    ],
+    'selectorized-shoulder-press-machine': [
+      'Wyciskanie nad głowę na maszynie',
+      'wyciskanie na barki maszyna',
+    ],
+    'plate-loaded-shoulder-press-machine': [
+      'Wyciskanie na barki jedną ręką na maszynie na talerze',
+      'jednorącz wyciskanie na barki maszyna talerze',
+      'wyciskanie barków jednorącz na talerze',
+      'maszyna talerzowa shoulder press jedną ręką',
+    ],
+    'plate-loaded-high-row-machine': [
+      'Wiosłowanie wysokie na maszynie',
+      'wiosło na maszynie z góry',
+    ],
     'open-high-pulley-tower': ['Otwarta wieża z górnym wyciągiem'],
     'hack-squat-sled': ['Maszyna do hack przysiadów'],
     'plate-loaded-v-squat-machine': ['Maszyna do przysiadów V-squat'],

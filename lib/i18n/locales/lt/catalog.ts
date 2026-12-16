@@ -306,4 +306,17 @@ export default {
     'Krūtinės spaudimo treniruoklis su diskais teigiamu kampu',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'Krūtinės spaudimo treniruoklis su diskais neigiamu kampu',
+  'catalog.equipment.inclined-leg-press-machine': 'Kojų spaudimas (45°)',
+  'catalog.equipment.seated-leg-curl-machine': 'Kojų lenkimas sėdint',
+  'catalog.equipment.leg-extension-machine': 'Kojų tiesimas treniruoklyje',
+  'catalog.equipment.lying-leg-curl-machine': 'Kojų lenkimas gulint',
+  'catalog.equipment.upright-exercise-bike': 'Vertikalus dviratis treniruoklis',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'Krūtinės spaudimas treniruoklyje',
+  'catalog.equipment.selectorized-shoulder-press-machine':
+    'Pečių spaudimas treniruoklyje',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'Spaudimas virš galvos viena ranka diskiniame treniruoklyje',
+  'catalog.equipment.plate-loaded-high-row-machine':
+    'Aukšta trauka treniruoklyje',
 } as const;
