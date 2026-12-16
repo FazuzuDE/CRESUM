@@ -2,7 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
-    'vertical-leg-press': ['presë vertikale për këmbët', 'leg press vertikal'],
+    'vertical-leg-press': [
+      'presë vertikale për këmbët',
+      'leg press vertikal',
+      'shtytje vertikale me këmbë',
+    ],
     'upright-stationary-bike': [
       'biçikletë ushtrimesh vertikale',
       'pedalim në biçikletë statike pa mbështetëse',
@@ -321,6 +325,7 @@ export default {
     'standing-leg-curl': [
       'leg curl në këmbë',
       'përkulje me një këmbë në makineri në këmbë',
+      'përkulje e gjurit në këmbë',
     ],
     'glute-ham-raise': [
       'ngritje në GHD',
@@ -433,6 +438,7 @@ export default {
     'seated-abdominal-crunch': [
       'crunch për bark ulur në makinë',
       'përkulje e barkut në makinë me doreza',
+      'crunch ulur me peshë',
     ],
     'rotary-torso': [
       'rrotullim i trungut në makinë ulur',
@@ -531,17 +537,39 @@ export default {
     ],
     'treadmill-machine': ['tapet për ecje e vrap', 'pajisje vrapimi'],
     'rowing-machine': ['aparat vozitjeje', 'ergometër për varkim'],
-    'vertical-leg-press-machine': ['presë këmbësh vertikale në makinë'],
-    'standing-leg-curl-machine': ['pajisje për përkulje të një gjuri në këmbë'],
+    'vertical-leg-press-machine': [
+      'presë këmbësh vertikale në makinë',
+      'pajisje vertikale për shtytje me këmbë',
+    ],
+    'standing-leg-curl-machine': [
+      'pajisje për përkulje të një gjuri në këmbë',
+      'aparat leg curl në këmbë',
+    ],
     'glute-ham-developer': ['stol GHD', 'aparat për vithe e kofshë të pasme'],
     'abdominal-crunch-machine': ['aparat për bark ulur', 'makinë për crunch'],
-    'rotary-torso-machine': ['aparat për kthim të bustit'],
-    'selectorized-preacher-machine': ['makinë bicepsi Scott me bllok peshash'],
-    'ski-erg-machine': ['pajisje për simulim skish me kabllo'],
-    'recumbent-bike-machine': ['biçikletë horizontale me ndenjëse me shpinore'],
-    'seated-triceps-press-machine': ['aparat për shtytje tricepsi poshtë ulur'],
+    'rotary-torso-machine': [
+      'aparat për kthim të bustit',
+      'pajisje për rrotullim të trungut',
+    ],
+    'selectorized-preacher-machine': [
+      'makinë bicepsi Scott me bllok peshash',
+      'aparat për përkulje Scott',
+    ],
+    'ski-erg-machine': [
+      'pajisje për simulim skish me kabllo',
+      'ergometër për ski në këmbë',
+    ],
+    'recumbent-bike-machine': [
+      'biçikletë horizontale me ndenjëse me shpinore',
+      'biçikletë statike me shpinore',
+    ],
+    'seated-triceps-press-machine': [
+      'aparat për shtytje tricepsi poshtë ulur',
+      'makinë për zgjatje të tricepsit ulur',
+    ],
     'seated-back-extension-machine': [
       'aparat për shtrirje të pjesës së poshtme të shpinës ulur',
+      'pajisje për ekstenzion të shpinës ulur',
     ],
     'stair-climber': [
       'shkallë lëvizëse për kardio',
