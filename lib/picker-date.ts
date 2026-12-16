@@ -1,3 +1,8 @@
+import {
+  formatAlbanianDateFallback,
+  needsAlbanianDateFallback,
+} from './i18n/albanian-formats';
+
 /** Local calendar dates; never use Date's special 1900 offset for years 1–99. */
 export function calendarTime(year: number, month: number, day: number) {
   const date = new Date(0);
@@ -25,9 +30,13 @@ export function projectDatePicker(
         { length: new Date(calendarTime(year, month + 1, 0)).getDate() },
         (_, i) => String(i + 1),
       ),
-      Array.from({ length: 12 }, (_, i) =>
-        new Date(2000, i, 1).toLocaleDateString(locale, { month: 'long' }),
-      ),
+      Array.from({ length: 12 }, (_, i) => {
+        const date = new Date(2000, i, 1);
+        return (locale === 'sq' || locale === 'sq-AL') &&
+          needsAlbanianDateFallback()
+          ? formatAlbanianDateFallback(date, { month: 'long' })
+          : date.toLocaleDateString(locale, { month: 'long' });
+      }),
       Array.from({ length: lastYear - firstYear + 1 }, (_, i) =>
         String(firstYear + i),
       ),

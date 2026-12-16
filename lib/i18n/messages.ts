@@ -432,6 +432,20 @@ import lvProgress from './locales/lv/progress';
 import lvSharing from './locales/lv/sharing';
 import lvTechniqueContent from './locales/lv/technique-content';
 import lvWorkout from './locales/lv/workout';
+import sqCatalog from './locales/sq/catalog';
+import sqCommon from './locales/sq/common';
+import sqEditor from './locales/sq/editor';
+import sqEquipment from './locales/sq/equipment';
+import sqHistory from './locales/sq/history';
+import sqHome from './locales/sq/home';
+import sqLibrary from './locales/sq/library';
+import sqOnboarding from './locales/sq/onboarding';
+import sqProfile from './locales/sq/profile';
+import sqProgramTechnique from './locales/sq/program-technique';
+import sqProgress from './locales/sq/progress';
+import sqSharing from './locales/sq/sharing';
+import sqTechniqueContent from './locales/sq/technique-content';
+import sqWorkout from './locales/sq/workout';
 import slCatalog from './locales/sl/catalog';
 import slCommon from './locales/sl/common';
 import slEditor from './locales/sl/editor';
@@ -1222,6 +1236,22 @@ const lv = {
   ...lvTechniqueContent,
   ...lvWorkout,
 };
+const sq = {
+  ...sqCatalog,
+  ...sqCommon,
+  ...sqEditor,
+  ...sqEquipment,
+  ...sqHistory,
+  ...sqHome,
+  ...sqLibrary,
+  ...sqOnboarding,
+  ...sqProfile,
+  ...sqProgramTechnique,
+  ...sqProgress,
+  ...sqSharing,
+  ...sqTechniqueContent,
+  ...sqWorkout,
+};
 const sl = {
   ...slCatalog,
   ...slCommon,
@@ -1332,6 +1362,7 @@ export const catalogs = {
   'sr-Latn': srLatn,
   et,
   lv,
+  sq,
   sl,
   lt,
   bg,

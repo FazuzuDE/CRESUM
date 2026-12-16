@@ -1,0 +1,34 @@
+{
+  "sharing.weight": {
+    "text": "{{weight}} kg",
+    "reason": "Shared SI unit symbol or unit-only pattern. Any status argument is independently localized."
+  },
+  "conflict.setValue": {
+    "text": "{{weight}} kg × {{reps}} · {{status}}",
+    "reason": "Shared SI unit symbol or unit-only pattern. Any status argument is independently localized."
+  },
+  "conflict.setValueBoth": {
+    "text": "{{weight}} kg × {{reps}} / {{other}} · {{status}}",
+    "reason": "Shared SI unit symbol or unit-only pattern. Any status argument is independently localized."
+  },
+  "progress.kg": {
+    "text": "kg",
+    "reason": "Shared SI unit symbol or unit-only pattern. Any status argument is independently localized."
+  },
+  "catalog.equipment.kettlebell": {
+    "text": "Kettlebell",
+    "reason": "Kettlebell is a borrowed gym term retained in the Albanian catalog; the search aliases also include descriptive Albanian names."
+  },
+  "home.tonnes": {
+    "text": "{{value}} t",
+    "reason": "Shared SI unit symbol or unit-only pattern. Any status argument is independently localized."
+  },
+  "onboarding.cm": {
+    "text": "cm",
+    "reason": "Shared SI unit symbol or unit-only pattern. Any status argument is independently localized."
+  },
+  "onboarding.kg": {
+    "text": "kg",
+    "reason": "Shared SI unit symbol or unit-only pattern. Any status argument is independently localized."
+  }
+}

@@ -3,7 +3,11 @@ import type { WeightUnit } from '../weight-units';
 import { createInstance } from 'i18next';
 import { catalogs, type MessageCatalog, type Translate } from './messages';
 import type { AppLocale } from './registry';
-import { displayNumberingSystem, formatLocaleTag } from './format';
+import {
+  displayNumberingSystem,
+  formatLocaleTag,
+  formatNumber,
+} from './format';
 // UI callers receive only a translation function, never the mutable engine.
 // Share one engine per locale instead of rebuilding its resources per component.
 const translators = new Map<string, Translate>();
@@ -66,6 +70,11 @@ export function createTranslator(
       });
       return (value: number) => formatter.format(value);
     });
+  if (locale === 'sq')
+    engine.services.formatter?.addCached(
+      'number',
+      (_, options) => (value: number) => formatNumber(locale, value, options),
+    );
   const translate = ((key: string, options?: Record<string, unknown>) =>
     engine.t(key, options)) as Translate;
   if (!overrides) translators.set(cacheKey, translate);
