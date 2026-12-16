@@ -1,5 +1,11 @@
 # CRESUM Decision Log
 
+## 2026-12-16 — Four equipment tiles per row
+
+The owner selected the four-column equipment picker mockup. Use the same
+four-column sizing for selected items and catalog results; keep search,
+filters, theme accents, and saved choices unchanged.
+
 ## 2026-12-15 — Fixed widget sizes and touch editing
 
 The editor and dashboard share grid arithmetic independent of media, font scale and data. Persist explicit sizes including 4×2 in layout v2. Unconfigured full sections keep their natural height. Preserve legacy spacing and support bounded empty cell offsets. Keep start/resume available and retain accessible list controls.

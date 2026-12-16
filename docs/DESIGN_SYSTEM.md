@@ -6,7 +6,7 @@ Use four equal columns on Home and Progress. Sizes are width × height in cells,
 
 ## 2026-12-15 — Plan artwork and equipment picker
 
-Use the shared floating glass material for the scroll arrow on visible tabs. Give plan sheets a themed background and large square library illustrations at the trailing edge. In the equipment sheet, pin Back and Save above the selected grid, search field, group filters and grouped catalog. Use six columns, an unfilled green ring and a check for selected items. Respect the Lime Tempo accent.
+Use the shared floating glass material for the scroll arrow on visible tabs. Give plan sheets a themed background and large square library illustrations at the trailing edge. In the equipment sheet, pin Back and Save above the selected grid, search field, group filters and grouped catalog. Use four equal columns in both equipment grids, an unfilled green ring and a check for selected items. Respect the Lime Tempo accent.
 
 ## 2026-12-14 — V4 metric widgets
 

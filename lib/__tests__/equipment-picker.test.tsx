@@ -83,10 +83,30 @@ it.each([
         true,
       );
       expect(find('required-hip-thrust-machine')).toBeDefined();
-      const styles = StyleSheet.flatten(
-        find('catalog-rope').props.style({ pressed: false }),
-      );
-      expect(styles.width).toBeGreaterThan(0);
+      const measure = view.root.findAll(
+        (node: any) =>
+          node.props.testID === 'equipment-grid-measure' &&
+          typeof node.props.onLayout === 'function',
+      )[0];
+      for (const [contentWidth, tileWidth] of [
+        [288, 69],
+        [358, 86],
+        [398, 96],
+      ]) {
+        await act(async () =>
+          measure.props.onLayout({
+            nativeEvent: { layout: { width: contentWidth } },
+          }),
+        );
+        for (const id of ['catalog-rope', 'required-hip-thrust-machine']) {
+          const styles = StyleSheet.flatten(
+            find(id).props.style({ pressed: false }),
+          );
+          expect(styles.width).toBe(tileWidth);
+          expect(styles.width * 4 + 3 * 4).toBeLessThanOrEqual(contentWidth);
+          expect(styles.width * 5 + 4 * 4).toBeGreaterThan(contentWidth);
+        }
+      }
       await tap('Cardio');
       expect(find('catalog-treadmill-machine')).toBeDefined();
       expect(find('catalog-rope')).toBeUndefined();
