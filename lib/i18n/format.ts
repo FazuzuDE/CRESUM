@@ -1,4 +1,10 @@
 import {
+  formatIcelandicDateFallback,
+  formatIcelandicNumberFallback,
+  needsIcelandicDateFallback,
+  needsIcelandicNumberFallback,
+} from './icelandic-formats';
+import {
   formatAlbanianDateFallback,
   formatAlbanianNumberFallback,
   needsAlbanianDateFallback,
@@ -23,6 +29,7 @@ export function formatLocaleTag(locale: AppLocale) {
   if (locale === 'sr-Cyrl' || locale === 'sr-Latn') return locale + '-RS';
   if (locale === 'lv') return 'lv-LV';
   if (locale === 'sq') return 'sq-AL';
+  if (locale === 'is') return 'is-IS';
   if (locale === 'et') return 'et-EE';
   if (locale === 'sl') return 'sl-SI';
   if (locale === 'lt') return 'lt-LT';
@@ -53,6 +60,8 @@ export function formatNumber(
   value: number,
   options?: Intl.NumberFormatOptions,
 ): string {
+  if (locale === 'is' && needsIcelandicNumberFallback())
+    return formatIcelandicNumberFallback(value, options);
   if (locale === 'sq' && needsAlbanianNumberFallback())
     return formatAlbanianNumberFallback(value, options);
   return new Intl.NumberFormat(formatLocaleTag(locale), {
@@ -65,6 +74,8 @@ export function formatDate(
   epochMs: number,
   options?: Intl.DateTimeFormatOptions,
 ): string {
+  if (locale === 'is' && needsIcelandicDateFallback())
+    return formatIcelandicDateFallback(new Date(epochMs), options);
   if (locale === 'sq' && needsAlbanianDateFallback())
     return formatAlbanianDateFallback(new Date(epochMs), options);
   return new Intl.DateTimeFormat(formatLocaleTag(locale), {

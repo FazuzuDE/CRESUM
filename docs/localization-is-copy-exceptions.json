@@ -1,0 +1,42 @@
+{
+  "sharing.weight": {
+    "text": "{{weight}} kg",
+    "reason": "SI unit symbols and numeric notation used unchanged in Icelandic."
+  },
+  "conflict.setValue": {
+    "text": "{{weight}} kg × {{reps}} · {{status}}",
+    "reason": "SI unit symbols and numeric notation used unchanged in Icelandic."
+  },
+  "conflict.setValueBoth": {
+    "text": "{{weight}} kg × {{reps}} / {{other}} · {{status}}",
+    "reason": "SI unit symbols and numeric notation used unchanged in Icelandic."
+  },
+  "progress.kg": {
+    "text": "kg",
+    "reason": "SI unit symbols and numeric notation used unchanged in Icelandic."
+  },
+  "home.tonnes": {
+    "text": "{{value}} t",
+    "reason": "SI unit symbols and numeric notation used unchanged in Icelandic."
+  },
+  "onboarding.cm": {
+    "text": "cm",
+    "reason": "SI unit symbols and numeric notation used unchanged in Icelandic."
+  },
+  "onboarding.kg": {
+    "text": "kg",
+    "reason": "SI unit symbols and numeric notation used unchanged in Icelandic."
+  },
+  "catalog.muscle.tensor-fasciae-latae": {
+    "text": "Tensor fasciae latae",
+    "reason": "International Latin anatomical name, also used in Icelandic clinical terminology."
+  },
+  "guide.dead-bug.scope": {
+    "text": "Dead bug",
+    "reason": "Common borrowed exercise name; technique and alternative search terms are Icelandic."
+  },
+  "guide.bird-dog.scope": {
+    "text": "Bird dog",
+    "reason": "Common borrowed exercise name; technique and alternative search terms are Icelandic."
+  }
+}

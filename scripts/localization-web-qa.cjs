@@ -318,6 +318,7 @@ async function main() {
         const estonian = locale === 'et';
         const latvian = locale === 'lv';
         const albanian = locale === 'sq';
+        const icelandic = locale === 'is';
         const portuguese = locale === 'pt-PT' || locale === 'pt-BR';
         const regionalLocale =
           bokmal ||
@@ -331,6 +332,7 @@ async function main() {
           estonian ||
           latvian ||
           albanian ||
+          icelandic ||
           lithuanian ||
           slovenian ||
           bulgarian;
@@ -584,6 +586,7 @@ async function main() {
               estonian ||
               latvian ||
               albanian ||
+              icelandic ||
               lithuanian ||
               slovenian
             ) {
@@ -597,7 +600,10 @@ async function main() {
               else if (slovenian) result.slovenianDeviceLanguage = true;
               else if (estonian) result.estonianDeviceLanguage = true;
               else if (latvian) result.latvianDeviceLanguage = true;
-              else if (albanian) result.albanianDeviceLanguage = true;
+              else if (albanian || icelandic)
+                result[
+                  (albanian ? 'albanian' : 'icelandic') + 'DeviceLanguage'
+                ] = true;
               else if (lithuanian) result.lithuanianDeviceLanguage = true;
               else if (bulgarian) result.bulgarianDeviceLanguage = true;
               else result.slovakDeviceLanguage = true;
@@ -972,6 +978,7 @@ async function main() {
               estonian ||
               latvian ||
               albanian ||
+              icelandic ||
               lithuanian
             ) {
               await page.reload();
@@ -986,8 +993,11 @@ async function main() {
               else if (estonian)
                 result.estonianSettingsSelectionPersists = true;
               else if (latvian) result.latvianSettingsSelectionPersists = true;
-              else if (albanian)
-                result.albanianSettingsSelectionPersists = true;
+              else if (albanian || icelandic)
+                result[
+                  (albanian ? 'albanian' : 'icelandic') +
+                    'SettingsSelectionPersists'
+                ] = true;
               else if (lithuanian)
                 result.lithuanianSettingsSelectionPersists = true;
               else if (bulgarian)
@@ -1141,62 +1151,70 @@ async function main() {
                     ['GHD подизање', 'glute-ham-raise'],
                     ['obrnuti trbusnjak', 'bodyweight-floor-reverse-crunch'],
                   ]
-                : albanian
+                : icelandic
                   ? [
-                      ['mbledhje pa pesha', 'bodyweight-squat'],
-                      ['ngritje ne GHD', 'glute-ham-raise'],
-                      [
-                        'perkulje barku e kundert me ngritje legeni',
-                        'bodyweight-floor-reverse-crunch',
-                      ],
+                      ['hnebeygja an loda', 'bodyweight-squat'],
+                      ['andlitstog með kaðli', 'cable-rope-face-pull'],
                     ]
-                  : latvian
-                    ? [['pietupieni bez svara', 'bodyweight-squat']]
-                    : estonian
-                      ? [
-                          ['kükk', 'bodyweight-squat'],
-                          ['kukk', 'bodyweight-squat'],
-                          ['joutomme', 'barbell-deadlift'],
-                          ['Rumeenia jõutõmme', 'barbell-romanian-deadlift'],
-                          ['ühe jalaga jõutõmme', 'single-leg-dumbbell-rdl'],
-                          ['lamades surumine', 'barbell-bench-press'],
-                        ]
-                      : lithuanian
+                  : albanian
+                    ? [
+                        ['mbledhje pa pesha', 'bodyweight-squat'],
+                        ['ngritje ne GHD', 'glute-ham-raise'],
+                        [
+                          'perkulje barku e kundert me ngritje legeni',
+                          'bodyweight-floor-reverse-crunch',
+                        ],
+                      ]
+                    : latvian
+                      ? [['pietupieni bez svara', 'bodyweight-squat']]
+                      : estonian
                         ? [
-                            ['mirties trauka', 'barbell-deadlift'],
-                            [
-                              'rumuniska trauka su stanga',
-                              'barbell-romanian-deadlift',
-                            ],
-                            [
-                              'rumuniska mirties trauka viena koja su hanteliais',
-                              'single-leg-dumbbell-rdl',
-                            ],
-                            ['stangos spaudimas gulint', 'barbell-bench-press'],
-                            [
-                              'pritupimas su stanga ant peciu',
-                              'barbell-back-squat',
-                            ],
+                            ['kükk', 'bodyweight-squat'],
+                            ['kukk', 'bodyweight-squat'],
+                            ['joutomme', 'barbell-deadlift'],
+                            ['Rumeenia jõutõmme', 'barbell-romanian-deadlift'],
+                            ['ühe jalaga jõutõmme', 'single-leg-dumbbell-rdl'],
+                            ['lamades surumine', 'barbell-bench-press'],
                           ]
-                        : slovenian
+                        : lithuanian
                           ? [
-                              ['počepi', 'bodyweight-squat'],
-                              ['pocepi', 'bodyweight-squat'],
-                              ['bolgarski pocepi', 'bulgarian-split-squat'],
+                              ['mirties trauka', 'barbell-deadlift'],
                               [
-                                'potisk s palico na ravni klopi',
+                                'rumuniska trauka su stanga',
+                                'barbell-romanian-deadlift',
+                              ],
+                              [
+                                'rumuniska mirties trauka viena koja su hanteliais',
+                                'single-leg-dumbbell-rdl',
+                              ],
+                              [
+                                'stangos spaudimas gulint',
                                 'barbell-bench-press',
                               ],
                               [
-                                'posevni potisk s palico',
-                                'incline-barbell-bench-press',
-                              ],
-                              [
-                                'obratni trebusnjaki',
-                                'bodyweight-floor-reverse-crunch',
+                                'pritupimas su stanga ant peciu',
+                                'barbell-back-squat',
                               ],
                             ]
-                          : queries;
+                          : slovenian
+                            ? [
+                                ['počepi', 'bodyweight-squat'],
+                                ['pocepi', 'bodyweight-squat'],
+                                ['bolgarski pocepi', 'bulgarian-split-squat'],
+                                [
+                                  'potisk s palico na ravni klopi',
+                                  'barbell-bench-press',
+                                ],
+                                [
+                                  'posevni potisk s palico',
+                                  'incline-barbell-bench-press',
+                                ],
+                                [
+                                  'obratni trebusnjaki',
+                                  'bodyweight-floor-reverse-crunch',
+                                ],
+                              ]
+                            : queries;
               for (const [term, exercise] of localizedQueries) {
                 await query.fill(term);
                 await page
@@ -1218,7 +1236,10 @@ async function main() {
               else if (slovenian) result.slovenianOfflineSearch = true;
               else if (estonian) result.estonianOfflineSearch = true;
               else if (latvian) result.latvianOfflineSearch = true;
-              else if (albanian) result.albanianOfflineSearch = true;
+              else if (albanian || icelandic)
+                result[
+                  (albanian ? 'albanian' : 'icelandic') + 'OfflineSearch'
+                ] = true;
               else if (lithuanian) result.lithuanianOfflineSearch = true;
               else if (bulgarian) result.bulgarianOfflineSearch = true;
               else if (slovak) result.slovakOfflineSearch = true;
@@ -1552,6 +1573,7 @@ async function main() {
               'et',
               'lv',
               'sq',
+              'is',
               'sl',
             ].includes(locale)
               ? 62.5
@@ -1573,6 +1595,7 @@ async function main() {
               estonian ||
               latvian ||
               albanian ||
+              icelandic ||
               lithuanian) &&
             width === 390;
           const weightInput =
@@ -1603,6 +1626,7 @@ async function main() {
                 estonian ||
                 latvian ||
                 albanian ||
+                icelandic ||
                 lithuanian) &&
                 asciiDigitCase
                 ? '62.5'
@@ -1620,7 +1644,8 @@ async function main() {
             else if (slovenian) result.slovenianInput = input;
             else if (estonian) result.estonianInput = input;
             else if (latvian) result.latvianInput = input;
-            else if (albanian) result.albanianInput = input;
+            else if (albanian || icelandic)
+              result[(albanian ? 'albanian' : 'icelandic') + 'Input'] = input;
             else if (lithuanian) result.lithuanianInput = input;
             else if (bulgarian) result.bulgarianInput = input;
             else result.portugueseInput = input;
@@ -1987,7 +2012,13 @@ async function main() {
           await page
             .getByRole('tab', { name: contains(text('nav.home')) })
             .click();
-          if (verifyRtlRoundTrip || taiwan || portuguese || albanian) {
+          if (
+            verifyRtlRoundTrip ||
+            taiwan ||
+            portuguese ||
+            albanian ||
+            icelandic
+          ) {
             await button('home.openCalendar').click();
             if (portuguese) {
               const month = await page.evaluate(
@@ -2003,9 +2034,9 @@ async function main() {
                 .waitFor();
               result.portugueseCalendar = true;
             }
-            if (albanian) {
+            if (albanian || icelandic) {
               const formatted = formatDate(
-                'sq',
+                locale,
                 await page.evaluate(() => Date.now()),
                 {
                   month: 'long',
@@ -2015,7 +2046,8 @@ async function main() {
               await page
                 .getByRole('heading', { name: formatted, exact: true })
                 .waitFor();
-              result.albanianCalendar = formatted;
+              result[(albanian ? 'albanian' : 'icelandic') + 'Calendar'] =
+                formatted;
             }
             const previousMonth = button('calendar.previous');
             const nextMonth = button('calendar.next');

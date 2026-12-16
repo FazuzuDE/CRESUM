@@ -68,6 +68,7 @@ export const localeRegistry = {
     released: false,
   },
   ro: { flag: '🇷🇴', nativeName: 'Română', direction: 'ltr', released: false },
+  is: { flag: '🇮🇸', nativeName: 'Íslenska', direction: 'ltr', released: false },
   en: { flag: '🇬🇧', nativeName: 'English', direction: 'ltr', released: true },
   ru: { flag: '🇷🇺', nativeName: 'Русский', direction: 'ltr', released: false },
   de: { flag: '🇩🇪', nativeName: 'Deutsch', direction: 'ltr', released: false },
