@@ -821,6 +821,15 @@ export default {
     ],
   },
   equipment: {
+    'assisted-dip-station': ['Līdztekas ar pretsvaru', 'assisted dips'],
+    'selectorized-standing-calf-machine': [
+      'Pacelšanās pirkstgalos stāvus ar svaru bloku',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      'Reversā hiperekstenzija ar potīšu rullīšiem',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       'reversā hiperekstenzija ar jostu',
       'reverse hyper with strap',

@@ -348,4 +348,10 @@ export default {
     'Aparat cu discuri pentru ridicări pe vârfuri din șezut',
   'catalog.equipment.roman-chair': 'Bancă de hiperextensii',
   'catalog.equipment.floor-landmine-attachment': 'Suport Landmine pentru podea',
+  'catalog.equipment.assisted-dip-station':
+    'Aparat pentru flotări asistate la paralele',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'Aparat cu stivă de greutăți pentru gambe din picioare',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'Aparat pentru hiperextensii inverse cu role',
 } as const;

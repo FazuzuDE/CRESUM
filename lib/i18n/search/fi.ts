@@ -660,6 +660,15 @@ export default {
     ],
   },
   equipment: {
+    'assisted-dip-station': ['Vastapainolliset dippitelineet', 'assisted dips'],
+    'selectorized-standing-calf-machine': [
+      'Seisten pohjenousu painopakalla',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      'Käänteinen selänojennus nilkkarullilla',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       'käänteinen selänojennus hihnalla',
       'reverse hyper with strap',

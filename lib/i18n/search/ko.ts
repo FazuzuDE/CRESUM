@@ -472,6 +472,15 @@ export default {
     ],
   },
   equipment: {
+    'assisted-dip-station': ['균형추 보조 딥스 기구', 'assisted dips'],
+    'selectorized-standing-calf-machine': [
+      '핀 선택형 서서 하는 카프레이즈',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      '발목 롤러형 역방향 백 익스텐션',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       '벨트형 역방향 백 익스텐션',
       'reverse hyper with strap',

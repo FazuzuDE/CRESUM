@@ -561,6 +561,15 @@ export default {
     ],
   },
   equipment: {
+    'assisted-dip-station': ['Dipmachine met contragewicht', 'assisted dips'],
+    'selectorized-standing-calf-machine': [
+      'Staand kuitheffen met gewichtstapel',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      'Reverse hyper met enkelrollen',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       'reverse hyper met riem',
       'reverse hyper with strap',

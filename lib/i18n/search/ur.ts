@@ -696,6 +696,15 @@ export default {
     ],
   },
   equipment: {
+    'assisted-dip-station': ['توازنی وزن والی ڈِپ مشین', 'assisted dips'],
+    'selectorized-standing-calf-machine': [
+      'وزنی بلاک والی کھڑے ہو کر پنڈلی اٹھانے کی مشین',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      'ٹخنے کے رولروں والی الٹی بیک ایکسٹینشن',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       'بیلٹ والی الٹی بیک ایکسٹینشن',
       'reverse hyper with strap',

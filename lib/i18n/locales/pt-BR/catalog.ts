@@ -311,4 +311,9 @@ export default {
     'Máquina de panturrilha sentada com anilhas',
   'catalog.equipment.roman-chair': 'Banco de hiperextensão',
   'catalog.equipment.floor-landmine-attachment': 'Suporte Landmine de chão',
+  'catalog.equipment.assisted-dip-station': 'Estação de paralelas assistidas',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'Máquina de panturrilha em pé com torre de pesos',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'Máquina de hiperextensão reversa com roletes',
 } as const;

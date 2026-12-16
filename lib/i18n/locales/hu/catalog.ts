@@ -293,4 +293,9 @@ export default {
   'catalog.equipment.roman-chair': 'Hiperextenziós pad',
   'catalog.equipment.floor-landmine-attachment':
     'Padlóra rögzíthető Landmine adapter',
+  'catalog.equipment.assisted-dip-station': 'Ellensúlyos tolódzkodógép',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'Súlyblokkos álló vádligép',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'Görgős fordított hiperextenziós gép',
 } as const;

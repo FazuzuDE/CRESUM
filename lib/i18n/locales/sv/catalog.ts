@@ -289,4 +289,9 @@ export default {
     'Viktskivebelastad sittande vadmaskin',
   'catalog.equipment.roman-chair': 'Ryggresningsbänk',
   'catalog.equipment.floor-landmine-attachment': 'Golvfäste för Landmine',
+  'catalog.equipment.assisted-dip-station': 'Assisterad dipsstation',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'Stående vadmaskin med viktmagasin',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'Omvänd hyperextensionsmaskin med rullar',
 } as const;

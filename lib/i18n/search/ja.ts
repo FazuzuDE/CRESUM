@@ -569,6 +569,18 @@ export default {
     ],
   },
   equipment: {
+    'assisted-dip-station': [
+      'カウンターウェイト付きディップ台',
+      'assisted dips',
+    ],
+    'selectorized-standing-calf-machine': [
+      'ピン選択式立位カーフレイズ',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      '足首ローラー付きリバースハイパー',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       'ベルト式リバースハイパー',
       'reverse hyper with strap',

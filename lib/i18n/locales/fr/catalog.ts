@@ -313,4 +313,9 @@ export default {
     'Machine à disques pour mollets assis',
   'catalog.equipment.roman-chair': 'Banc à lombaires',
   'catalog.equipment.floor-landmine-attachment': 'Support Landmine au sol',
+  'catalog.equipment.assisted-dip-station': 'Station de dips assistés',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'Machine à mollets debout à pile de poids',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'Machine d’hyperextension inversée à rouleaux',
 } as const;

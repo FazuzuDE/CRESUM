@@ -240,4 +240,8 @@ export default {
   'catalog.equipment.plate-loaded-seated-calf-machine': '挂片式坐姿提踵机',
   'catalog.equipment.roman-chair': '罗马椅',
   'catalog.equipment.floor-landmine-attachment': '地面固定式地雷架',
+  'catalog.equipment.assisted-dip-station': '辅助双杠臂屈伸机',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    '插销配重式站姿提踵机',
+  'catalog.equipment.roller-reverse-hyper-machine': '滚轮式反向挺身机',
 } as const;

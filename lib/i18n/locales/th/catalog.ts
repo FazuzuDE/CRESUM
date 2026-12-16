@@ -259,4 +259,9 @@ export default {
     'เครื่องเขย่งน่องท่านั่งแบบใส่แผ่นน้ำหนัก',
   'catalog.equipment.roman-chair': 'ม้านั่งเหยียดหลัง',
   'catalog.equipment.floor-landmine-attachment': 'ฐานแลนด์ไมน์แบบติดพื้น',
+  'catalog.equipment.assisted-dip-station': 'เครื่องช่วยดิป',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'เครื่องเขย่งน่องท่ายืนแบบชุดน้ำหนัก',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'เครื่องรีเวิร์สไฮเปอร์เอ็กซ์เทนชันแบบลูกกลิ้ง',
 } as const;

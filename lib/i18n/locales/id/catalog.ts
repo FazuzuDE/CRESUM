@@ -297,4 +297,9 @@ export default {
     'Mesin calf raise duduk dengan pelat beban',
   'catalog.equipment.roman-chair': 'Bangku ekstensi punggung',
   'catalog.equipment.floor-landmine-attachment': 'Dudukan Landmine lantai',
+  'catalog.equipment.assisted-dip-station': 'Stasiun dip berbantuan',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'Mesin calf raise berdiri dengan tumpukan beban',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'Mesin ekstensi punggung terbalik dengan rol',
 } as const;

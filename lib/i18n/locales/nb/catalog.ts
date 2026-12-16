@@ -289,4 +289,9 @@ export default {
     'Sittende tåhevapparat med vektskiver',
   'catalog.equipment.roman-chair': 'Rygghevbenk',
   'catalog.equipment.floor-landmine-attachment': 'Gulvfeste til Landmine',
+  'catalog.equipment.assisted-dip-station': 'Assistert dipstasjon',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'Stående tåhevapparat med vektmagasin',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'Omvendt rygghevapparat med ruller',
 } as const;

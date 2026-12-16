@@ -326,4 +326,9 @@ export default {
     'Maszyna na talerze do wspięć na palce siedząc',
   'catalog.equipment.roman-chair': 'Ławka rzymska',
   'catalog.equipment.floor-landmine-attachment': 'Podłogowy uchwyt Landmine',
+  'catalog.equipment.assisted-dip-station': 'Maszyna do dipów z asystą',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'Maszyna ze stosem do wspięć na palce stojąc',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'Maszyna do odwrotnej hiperekstensji z rolkami',
 } as const;

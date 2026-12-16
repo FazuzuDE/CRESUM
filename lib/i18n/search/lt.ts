@@ -690,6 +690,15 @@ export default {
     ],
   },
   equipment: {
+    'assisted-dip-station': ['Lygiagretės su atsvaru', 'assisted dips'],
+    'selectorized-standing-calf-machine': [
+      'Blauzdų kėlimas stovint su svorių rietuve',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      'Atvirkštinė hiperekstenzija su čiurnų voleliais',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       'atbulinė hiperekstenzija su juosta',
       'reverse hyper with strap',

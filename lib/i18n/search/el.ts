@@ -499,6 +499,15 @@ export default {
     ],
   },
   equipment: {
+    'assisted-dip-station': ['Δίζυγο με αντίβαρο', 'assisted dips'],
+    'selectorized-standing-calf-machine': [
+      'Όρθιες άρσεις γαμπών με επιλογέα βάρους',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      'Αντίστροφη υπερέκταση με ρολά αστραγάλων',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       'αντίστροφοι ραχιαίοι με ιμάντα',
       'reverse hyper with strap',

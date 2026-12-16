@@ -310,4 +310,10 @@ export default {
     'Naprava z diski za sedeči dvig na prste',
   'catalog.equipment.roman-chair': 'Klop za hiperekstenzijo',
   'catalog.equipment.floor-landmine-attachment': 'Talni nastavek Landmine',
+  'catalog.equipment.assisted-dip-station':
+    'Postaja za sklece na bradlji z asistenco',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'Naprava z utežnim skladom za stoječi dvig na prste',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'Naprava za obratno hiperekstenzijo z valji',
 } as const;

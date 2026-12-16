@@ -719,6 +719,18 @@ export default {
     ],
   },
   equipment: {
+    'assisted-dip-station': [
+      'Уред за кофички с противотежест',
+      'assisted dips',
+    ],
+    'selectorized-standing-calf-machine': [
+      'Машина за прасци прав със стек',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      'Обратна хиперекстензия с валяци',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       'обратен хиперекстензор с колан',
       'reverse hyper with strap',

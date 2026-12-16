@@ -263,4 +263,9 @@ export default {
     'ప్లేట్లతో కూర్చుని కాఫ్ రైజ్ యంత్రం',
   'catalog.equipment.roman-chair': 'బ్యాక్ ఎక్స్‌టెన్షన్ బెంచ్',
   'catalog.equipment.floor-landmine-attachment': 'నేలపై అమర్చే ల్యాండ్‌మైన్ అటాచ్‌మెంట్',
+  'catalog.equipment.assisted-dip-station': 'సహాయక డిప్ స్టేషన్',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'బరువు స్టాక్‌తో నిల్చొని కాఫ్ రైజ్ యంత్రం',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'రోలర్లతో రివర్స్ హైపర్‌ఎక్స్‌టెన్షన్ యంత్రం',
 } as const;

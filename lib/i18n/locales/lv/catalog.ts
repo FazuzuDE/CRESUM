@@ -341,4 +341,10 @@ export default {
   'catalog.equipment.roman-chair': 'Hiperekstenzijas sols',
   'catalog.equipment.floor-landmine-attachment':
     'Landmine stiprinājums pie grīdas',
+  'catalog.equipment.assisted-dip-station':
+    'Atbalstīto atspiešanos līdztekās trenažieris',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'Stāvus ikru trenažieris ar svaru bloku',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'Reversās hiperekstenzijas trenažieris ar rullīšiem',
 } as const;

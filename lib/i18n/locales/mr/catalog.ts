@@ -268,4 +268,9 @@ export default {
     'प्लेट लावण्याचे बसून काफ रेझ मशीन',
   'catalog.equipment.roman-chair': 'बॅक एक्स्टेन्शन बेंच',
   'catalog.equipment.floor-landmine-attachment': 'जमिनीवर बसवायचा लँडमाइन अटॅचमेंट',
+  'catalog.equipment.assisted-dip-station': 'सहाय्यित डिप स्टेशन',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'वजन स्टॅकसह उभे राहून काफ रेझ मशीन',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'रोलरसह रिव्हर्स हायपरएक्स्टेन्शन मशीन',
 } as const;

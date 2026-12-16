@@ -282,4 +282,9 @@ export default {
     'Máy nhón gót ngồi dùng đĩa tạ',
   'catalog.equipment.roman-chair': 'Ghế tập duỗi lưng',
   'catalog.equipment.floor-landmine-attachment': 'Đế Landmine gắn sàn',
+  'catalog.equipment.assisted-dip-station': 'Máy xà kép trợ lực',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'Máy nhón gót đứng có chồng tạ',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'Máy duỗi lưng ngược có con lăn',
 } as const;

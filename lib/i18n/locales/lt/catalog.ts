@@ -332,4 +332,10 @@ export default {
     'Diskinis blauzdų kėlimo treniruoklis sėdint',
   'catalog.equipment.roman-chair': 'Hiperekstenzijos suoliukas',
   'catalog.equipment.floor-landmine-attachment': 'Grindinis Landmine laikiklis',
+  'catalog.equipment.assisted-dip-station':
+    'Atsispaudimų lygiagretėse su pagalba treniruoklis',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'Blauzdų kėlimo stovint treniruoklis su svorių bloku',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'Atvirkštinės hiperekstenzijos treniruoklis su voleliais',
 } as const;

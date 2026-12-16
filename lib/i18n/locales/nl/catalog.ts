@@ -313,4 +313,9 @@ export default {
     'Schijfgeladen zittende kuitmachine',
   'catalog.equipment.roman-chair': 'Hyperextensiebank',
   'catalog.equipment.floor-landmine-attachment': 'Landmine-vloerbevestiging',
+  'catalog.equipment.assisted-dip-station': 'Dipstation met ondersteuning',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'Staande kuitmachine met gewichtstapel',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'Omgekeerde hyperextensiemachine met rollen',
 } as const;

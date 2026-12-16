@@ -67,4 +67,8 @@ export const catalogArtwork: Record<string, ImageSourcePropType | undefined> = {
   'ab-wheel': require('../assets/equipment/ab-wheel.webp'),
   kettlebell: require('../assets/equipment/kettlebell.webp'),
   'floor-landmine-attachment': require('../assets/equipment/floor-landmine-attachment.webp'),
+  'chest-supported-t-bar-row-machine': require('../assets/equipment/chest-supported-t-bar-row-machine.webp'),
+  'assisted-dip-station': require('../assets/equipment/assisted-dip-station.webp'),
+  'selectorized-standing-calf-machine': require('../assets/equipment/selectorized-standing-calf-machine.webp'),
+  'roller-reverse-hyper-machine': require('../assets/equipment/roller-reverse-hyper-machine.webp'),
 };

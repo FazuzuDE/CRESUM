@@ -271,4 +271,9 @@ export default {
   'catalog.equipment.roman-chair': '백 익스텐션 벤치',
   'catalog.equipment.floor-landmine-attachment':
     '바닥 고정형 랜드마인 어태치먼트',
+  'catalog.equipment.assisted-dip-station': '어시스트 딥스 머신',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    '웨이트 스택형 스탠딩 카프 레이즈 머신',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    '롤러형 리버스 하이퍼익스텐션 머신',
 } as const;

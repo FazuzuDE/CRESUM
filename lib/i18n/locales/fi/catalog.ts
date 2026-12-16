@@ -297,4 +297,9 @@ export default {
   'catalog.equipment.roman-chair': 'Selänojennuspenkki',
   'catalog.equipment.floor-landmine-attachment':
     'Lattiaan kiinnitettävä Landmine',
+  'catalog.equipment.assisted-dip-station': 'Avustettu dippilaite',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'Painopakallinen seisova pohjelaite',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'Rullallinen käänteisen selänojennuksen laite',
 } as const;

@@ -473,6 +473,15 @@ export default {
     ],
   },
   equipment: {
+    'assisted-dip-station': ['Paralelas com contrapeso', 'assisted dips'],
+    'selectorized-standing-calf-machine': [
+      'Elevação de panturrilha em pé com carga guiada',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      'Hiperextensão reversa com roletes nos tornozelos',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       'hiperextensão reversa com faixa',
       'reverse hyper with strap',

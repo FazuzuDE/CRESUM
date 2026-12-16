@@ -332,4 +332,10 @@ export default {
     'Pajisje me disqe për ngritje në majë të gishtave ulur',
   'catalog.equipment.roman-chair': 'Stol për hiperekstension',
   'catalog.equipment.floor-landmine-attachment': 'Mbajtëse dyshemeje Landmine',
+  'catalog.equipment.assisted-dip-station':
+    'Pajisje për ulje në paralele me asistencë',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'Pajisje me bllok peshash për ngritje në majë të gishtave në këmbë',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'Pajisje për hiperekstension të kundërt me rula',
 } as const;

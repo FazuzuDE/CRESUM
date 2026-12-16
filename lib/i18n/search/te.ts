@@ -644,6 +644,15 @@ export default {
     ],
   },
   equipment: {
+    'assisted-dip-station': ['ఎదురు బరువుతో డిప్ యంత్రం', 'assisted dips'],
+    'selectorized-standing-calf-machine': [
+      'బరువు స్టాక్‌తో నిల్చొని మడమలు పైకెత్తే యంత్రం',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      'చీలమండ రోలర్లతో రివర్స్ బ్యాక్ ఎక్స్‌టెన్షన్',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       'బెల్ట్‌తో రివర్స్ బ్యాక్ ఎక్స్‌టెన్షన్',
       'reverse hyper with strap',

@@ -486,6 +486,15 @@ export default {
     ],
   },
   equipment: {
+    'assisted-dip-station': ['எதிர் எடையுடன் டிப்ஸ் செய்யும் கருவி', 'assisted dips'],
+    'selectorized-standing-calf-machine': [
+      'எடை அடுக்குடன் நின்று குதிகால் உயர்த்தும் இயந்திரம்',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      'கணுக்கால் உருளையுடன் ரிவர்ஸ் பேக் எக்ஸ்டென்ஷன்',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       'பெல்ட் பொருத்திய ரிவர்ஸ் பேக் எக்ஸ்டென்ஷன்',
       'reverse hyper with strap',

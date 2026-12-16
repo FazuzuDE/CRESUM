@@ -10962,5 +10962,165 @@
     "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
     "kind": "canonical",
     "reason": "Canonical equipment name localized in the catalog for every registered language."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 114,
+    "text": "assisted-dip-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable artwork and compatibility ID; not user-facing copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 114,
+    "text": "assisted-dip-station",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression",
+    "kind": "internal",
+    "reason": "Stable artwork and compatibility ID; not user-facing copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 115,
+    "text": "standing-calf-raise",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable artwork and compatibility ID; not user-facing copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 115,
+    "text": "selectorized-standing-calf-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression",
+    "kind": "internal",
+    "reason": "Stable artwork and compatibility ID; not user-facing copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 116,
+    "text": "roller-reverse-hyperextension",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable artwork and compatibility ID; not user-facing copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 116,
+    "text": "roller-reverse-hyper-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression",
+    "kind": "internal",
+    "reason": "Stable artwork and compatibility ID; not user-facing copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 143,
+    "text": "pull-up",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable artwork and compatibility ID; not user-facing copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 143,
+    "text": "pull-up-bar",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable artwork and compatibility ID; not user-facing copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 144,
+    "text": "hanging-straight-leg-raise",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable artwork and compatibility ID; not user-facing copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 144,
+    "text": "pull-up-bar",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable artwork and compatibility ID; not user-facing copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 145,
+    "text": "hanging-knee-raise",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable artwork and compatibility ID; not user-facing copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 145,
+    "text": "pull-up-bar",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable artwork and compatibility ID; not user-facing copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 147,
+    "text": "open-high-pulley-tower",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable artwork and compatibility ID; not user-facing copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 148,
+    "text": "open-high-pulley-tower",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Stable artwork and compatibility ID; not user-facing copy."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 157,
+    "text": "Assisted Dip Station",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical equipment name localized in the catalog for every registered language."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 160,
+    "text": "Selectorized Standing Calf Raise Machine",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical equipment name localized in the catalog for every registered language."
+  },
+  {
+    "file": "lib/exercise-taxonomy.ts",
+    "line": 164,
+    "text": "Roller Reverse Hyperextension Machine",
+    "context": "StringLiteral/PropertyAssignment:label/ObjectLiteralExpression/ArrayLiteralExpression/AsExpression",
+    "kind": "canonical",
+    "reason": "Canonical equipment name localized in the catalog for every registered language."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 143,
+    "text": "assisted-dip-station",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Presentation-only equipment ID; it is not user-facing copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 144,
+    "text": "selectorized-standing-calf-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Presentation-only equipment ID; it is not user-facing copy."
+  },
+  {
+    "file": "lib/exercise-equipment-catalog.ts",
+    "line": 145,
+    "text": "roller-reverse-hyper-machine",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Presentation-only equipment ID; it is not user-facing copy."
   }
 ]

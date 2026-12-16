@@ -313,4 +313,9 @@ export default {
     'Mesin angkat tumit duduk dengan plat beban',
   'catalog.equipment.roman-chair': 'Bangku hiperekstensi',
   'catalog.equipment.floor-landmine-attachment': 'Tapak Landmine lantai',
+  'catalog.equipment.assisted-dip-station': 'Stesen dip berbantu',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'Mesin angkat tumit berdiri dengan susunan pemberat',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'Mesin hiperekstensi songsang berpenggelek',
 } as const;

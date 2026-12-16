@@ -321,4 +321,9 @@ export default {
     'Μηχάνημα καθιστών γαμπών με δίσκους',
   'catalog.equipment.roman-chair': 'Πάγκος ραχιαίων',
   'catalog.equipment.floor-landmine-attachment': 'Επιδαπέδια βάση Landmine',
+  'catalog.equipment.assisted-dip-station': 'Σταθμός υποβοηθούμενων βυθίσεων',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'Μηχάνημα όρθιων γαμπών με στοίβα βαρών',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'Μηχάνημα αντίστροφης υπερέκτασης με κυλίνδρους',
 } as const;

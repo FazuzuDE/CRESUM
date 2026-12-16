@@ -519,6 +519,15 @@ export default {
     ],
   },
   equipment: {
+    'assisted-dip-station': ['Paralele me kundërpeshë', 'assisted dips'],
+    'selectorized-standing-calf-machine': [
+      'Pajisje për pulpat në këmbë me pesha të integruara',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      'Hiperekstension i kundërt me rula për kyçet',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       'hiperekstension i kundërt me shirit',
       'reverse hyper with strap',

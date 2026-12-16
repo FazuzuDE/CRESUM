@@ -323,4 +323,9 @@ export default {
   'catalog.equipment.roman-chair': 'Пейка за хиперекстензия',
   'catalog.equipment.floor-landmine-attachment':
     'Подова стойка Landmine за щанга',
+  'catalog.equipment.assisted-dip-station': 'Уред за кофички с асистенция',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'Уред за повдигане на пръсти от стоеж с блок тежести',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'Уред за обратна хиперекстензия с ролки',
 } as const;

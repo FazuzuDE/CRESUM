@@ -694,6 +694,15 @@ export default {
     ],
   },
   equipment: {
+    'assisted-dip-station': ['Paralele cu contragreutate', 'assisted dips'],
+    'selectorized-standing-calf-machine': [
+      'Ridicări pe vârfuri din picioare la aparat cu stivă',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      'Hiperextensie inversă cu role pentru glezne',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       'hiperextensie inversă cu curea',
       'reverse hyper with strap',

@@ -9,7 +9,10 @@ import { useLocalization } from './LocalizationProvider';
 import { useWeightUnits } from './WeightUnitsProvider';
 import { useAppColors, createThemedStyles } from './AppThemeProvider';
 import { spacing, radius, typography } from '@/lib/theme';
-import { illustratedExerciseEquipment } from '@/lib/exercise-equipment-catalog';
+import {
+  illustratedExerciseEquipment,
+  verifiedEquipmentPreview,
+} from '@/lib/exercise-equipment-catalog';
 import { ExerciseArtwork } from './ExerciseArtwork';
 import { KettlebellCatalogArtwork } from './KettlebellCatalogArtwork';
 import { catalogArtwork } from './equipmentArtwork';
@@ -88,8 +91,11 @@ const opaque = new Set([
   'rope',
   'vertical-leg-press-machine',
 ]);
-function equipmentArt(id: string, keys = illustratedExerciseEquipment(id)) {
-  for (const key of keys) {
+function equipmentArt(id: string, selection?: readonly string[]) {
+  const preview =
+    selection === undefined ? verifiedEquipmentPreview(id) : undefined;
+  const keys = selection ?? illustratedExerciseEquipment(id);
+  for (const key of preview ? [preview, ...keys] : keys) {
     const source = opaque.has(key) ? undefined : catalogArtwork[key];
     if (source) return { id: key, source };
   }
@@ -108,7 +114,7 @@ export function PlanArtwork({
   size: number;
 }) {
   const keys = selection ?? illustratedExerciseEquipment(exercise);
-  const machine = equipmentArt(exercise, keys);
+  const machine = equipmentArt(exercise, selection);
   if (machine) return <EquipmentThumbnail {...machine} size={size} />;
   const key = keys.find((id) => catalogArtwork[id] || id === 'kettlebell');
   const source = key && catalogArtwork[key];

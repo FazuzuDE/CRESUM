@@ -305,4 +305,10 @@ export default {
   'catalog.equipment.roman-chair': 'Seljasirutuspink',
   'catalog.equipment.floor-landmine-attachment':
     'Põrandale kinnitatav Landmine-adapter',
+  'catalog.equipment.assisted-dip-station':
+    'Abistusega rööbaspuudel surumise masin',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'Raskuspakiga seistes sääretõstemasin',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'Rullikutega tagurpidi hüperekstensiooni masin',
 } as const;

@@ -286,4 +286,9 @@ export default {
   'catalog.equipment.roman-chair': 'பேக் எக்ஸ்டென்ஷன் பெஞ்ச்',
   'catalog.equipment.floor-landmine-attachment':
     'தரையில் பொருத்தும் லேண்ட்மைன் இணைப்பு',
+  'catalog.equipment.assisted-dip-station': 'உதவியுடன் டிப்ஸ் செய்யும் கருவி',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'எடை அடுக்குடன் நின்று கால் விரலில் எழும் இயந்திரம்',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'உருளைகளுடன் கூடிய ரிவர்ஸ் ஹைபர் எக்ஸ்டென்ஷன் இயந்திரம்',
 } as const;

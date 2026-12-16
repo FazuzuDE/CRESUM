@@ -317,4 +317,9 @@ export default {
   'catalog.equipment.roman-chair': 'Лава для гіперекстензії',
   'catalog.equipment.floor-landmine-attachment':
     'Підлогове кріплення Landmine для штанги',
+  'catalog.equipment.assisted-dip-station': 'Гравітрон для віджимань на брусах',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'Тренажер для підйому на носки стоячи з ваговим стеком',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'Тренажер для зворотної гіперекстензії з валиками',
 } as const;

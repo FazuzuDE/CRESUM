@@ -306,4 +306,10 @@ export default {
     'Справа са плочама за подизање на прсте седећи',
   'catalog.equipment.roman-chair': 'Клупа за хиперекстензију',
   'catalog.equipment.floor-landmine-attachment': 'Подни наставак Лендмајн',
+  'catalog.equipment.assisted-dip-station':
+    'Справа за пропадања уз асистенцију',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'Справа са блоком тегова за стојеће подизање на прсте',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'Справа за обрнуту хиперекстензију са ваљцима',
 } as const;
