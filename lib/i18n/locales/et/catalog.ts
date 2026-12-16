@@ -291,4 +291,18 @@ export default {
   'catalog.equipment.plate-loaded-shoulder-press-machine':
     'Ühe käega õlapress ketasraskustega masinas',
   'catalog.equipment.plate-loaded-high-row-machine': 'Kõrge tõmme seljamasinas',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'Rihmaga tagurpidi hüperekstensiooni pink',
+  'catalog.equipment.sissy-squat-station': 'Sissy-küki raam',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'Ketastega põlvitades jalakõverdusmasin',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'Põlvitades jala tahaviimise masin',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'Ketastega ettekallutatud sääretõstemasin',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'Ketastega istudes sääretõstemasin',
+  'catalog.equipment.roman-chair': 'Seljasirutuspink',
+  'catalog.equipment.floor-landmine-attachment':
+    'Põrandale kinnitatav Landmine-adapter',
 } as const;

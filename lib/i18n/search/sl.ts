@@ -902,6 +902,46 @@ export default {
     ],
   },
   equipment: {
+    'strap-reverse-hyper-machine': [
+      'obratna hiperekstenzija s pasom',
+      'reverse hyper with strap',
+      'strap reverse hyper',
+    ],
+    'sissy-squat-station': [
+      'klop za sissy počepe',
+      'sissy počep na napravi',
+      'sissy squat',
+      'sissy squat bench',
+    ],
+    'plate-loaded-kneeling-leg-curl-machine': [
+      'upogib zadnje stegenske mišice v kleku z diski',
+      'upogib kolena kleče na napravi s ploščami',
+      'kneeling leg curl',
+      'plate loaded kneeling hamstring curl',
+    ],
+    'kneeling-glute-kickback-station': [
+      'brca nazaj v kleku',
+      'izteg kolka nazaj kleče na napravi',
+      'kneeling glute kickback',
+      'kneeling hip extension machine',
+    ],
+    'plate-loaded-donkey-calf-machine': [
+      'oslovski dvigi na prste z diski',
+      'donkey calf raise',
+      'plate loaded donkey calf raise',
+    ],
+    'plate-loaded-seated-calf-machine': [
+      'dvigi na prste sede z diski',
+      'dvig na prste sede',
+      'seated calf raise',
+      'plate loaded seated calf raise',
+    ],
+    'roman-chair': ['rimska klop', 'roman chair bench', 'hyperextension bench'],
+    'floor-landmine-attachment': [
+      'talni zglob za drog',
+      'floor landmine',
+      'landmine pivot',
+    ],
     'inclined-leg-press-machine': [
       'potisk z nogami',
       'potiski z nogami',

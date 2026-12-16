@@ -297,4 +297,17 @@ export default {
     'Enoročni potisk za ramena na napravi s ploščami',
   'catalog.equipment.plate-loaded-high-row-machine':
     'Visoko veslanje na napravi',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'Naprava za obratno hiperekstenzijo s trakom',
+  'catalog.equipment.sissy-squat-station': 'Postaja za sissy počep',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'Naprava z diski za upogib nog v kleku',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'Naprava za izteg noge nazaj v kleku',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'Naprava z diski za dvig na prste v predklonu',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'Naprava z diski za sedeči dvig na prste',
+  'catalog.equipment.roman-chair': 'Klop za hiperekstenzijo',
+  'catalog.equipment.floor-landmine-attachment': 'Talni nastavek Landmine',
 } as const;

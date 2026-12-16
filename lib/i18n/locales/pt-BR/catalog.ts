@@ -298,4 +298,17 @@ export default {
   'catalog.equipment.plate-loaded-shoulder-press-machine':
     'Desenvolvimento unilateral na máquina de anilhas',
   'catalog.equipment.plate-loaded-high-row-machine': 'Remada alta na máquina',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'Máquina de hiperextensão reversa com cinta',
+  'catalog.equipment.sissy-squat-station': 'Estação de agachamento sissy',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'Máquina de flexão de pernas ajoelhado com anilhas',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'Máquina de coice para glúteos ajoelhado',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'Máquina de panturrilha tipo burrinho com anilhas',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'Máquina de panturrilha sentada com anilhas',
+  'catalog.equipment.roman-chair': 'Banco de hiperextensão',
+  'catalog.equipment.floor-landmine-attachment': 'Suporte Landmine de chão',
 } as const;

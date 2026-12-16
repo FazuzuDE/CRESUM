@@ -293,4 +293,17 @@ export default {
   'catalog.equipment.plate-loaded-shoulder-press-machine':
     'Једноручни потисак за раме на справи с плочастим теговима',
   'catalog.equipment.plate-loaded-high-row-machine': 'Високо веслање на справи',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'Справа за обрнуту хиперекстензију са каишем',
+  'catalog.equipment.sissy-squat-station': 'Справа за сиси чучањ',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'Справа са плочама за прегиб ногу клечећи',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'Справа за опружање ноге уназад клечећи',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'Справа са плочама за подизање на прсте у претклону',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'Справа са плочама за подизање на прсте седећи',
+  'catalog.equipment.roman-chair': 'Клупа за хиперекстензију',
+  'catalog.equipment.floor-landmine-attachment': 'Подни наставак Лендмајн',
 } as const;

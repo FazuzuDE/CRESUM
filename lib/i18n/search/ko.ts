@@ -472,6 +472,46 @@ export default {
     ],
   },
   equipment: {
+    'strap-reverse-hyper-machine': [
+      '벨트형 역방향 백 익스텐션',
+      'reverse hyper with strap',
+      'strap reverse hyper',
+    ],
+    'sissy-squat-station': [
+      '시시 스쿼트 벤치',
+      '시시 스쿼트 머신',
+      'sissy squat',
+      'sissy squat bench',
+    ],
+    'plate-loaded-kneeling-leg-curl-machine': [
+      '무릎 지지 원판 레그컬',
+      '니링 레그 컬',
+      'kneeling leg curl',
+      'plate loaded kneeling hamstring curl',
+    ],
+    'kneeling-glute-kickback-station': [
+      '무릎을 대고 하는 엉덩이 킥백',
+      '니링 글루트 킥백',
+      'kneeling glute kickback',
+      'kneeling hip extension machine',
+    ],
+    'plate-loaded-donkey-calf-machine': [
+      '원판형 덩키 카프레이즈',
+      'donkey calf raise',
+      'plate loaded donkey calf raise',
+    ],
+    'plate-loaded-seated-calf-machine': [
+      '앉아서 하는 원판 카프레이즈',
+      '시티드 카프레이즈',
+      'seated calf raise',
+      'plate loaded seated calf raise',
+    ],
+    'roman-chair': ['로만 체어', 'roman chair bench', 'hyperextension bench'],
+    'floor-landmine-attachment': [
+      '바벨 바닥 회전 받침대',
+      'floor landmine',
+      'landmine pivot',
+    ],
     'inclined-leg-press-machine': [
       '레그 프레스',
       '레그프레스',

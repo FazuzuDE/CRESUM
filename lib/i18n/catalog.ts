@@ -1,4 +1,7 @@
-import { illustratedExerciseEquipment } from '../exercise-equipment-catalog';
+import {
+  compatibleExerciseEquipment,
+  illustratedExerciseEquipment,
+} from '../exercise-equipment-catalog';
 import type { ExerciseMuscleId } from '../exercise-muscle-roles';
 import {
   canonicalExerciseId,
@@ -62,7 +65,8 @@ export function searchLocalizedExercises(
           (!exactVariants &&
             item.id === 'goblet-squat' &&
             equipment === 'kettlebell') ||
-          illustratedExerciseEquipment(item.id).includes(equipment),
+          illustratedExerciseEquipment(item.id).includes(equipment) ||
+          compatibleExerciseEquipment(item.id, equipment),
       )
     : visible;
   return filterExercises(matching, { muscle: filters.muscle })

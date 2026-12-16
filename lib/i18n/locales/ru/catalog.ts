@@ -302,4 +302,18 @@ export default {
     'Тренажёр для жима на плечи с дисками',
   'catalog.equipment.plate-loaded-high-row-machine':
     'Рычажный тренажёр для высокой тяги',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'Тренажёр для обратной гиперэкстензии с ремнём',
+  'catalog.equipment.sissy-squat-station': 'Тренажёр для сисси-приседаний',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'Дисковый тренажёр для сгибания ног с опорой на колено',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'Тренажёр для отведения ноги назад с опорой на колено',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'Дисковый тренажёр для подъёма на носки «Ослик»',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'Дисковый тренажёр для подъёма на носки сидя',
+  'catalog.equipment.roman-chair': 'Скамья для гиперэкстензии',
+  'catalog.equipment.floor-landmine-attachment':
+    'Напольное крепление для штанги Landmine',
 } as const;

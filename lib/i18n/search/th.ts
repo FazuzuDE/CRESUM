@@ -530,6 +530,46 @@ export default {
     ],
   },
   equipment: {
+    'strap-reverse-hyper-machine': [
+      'รีเวิร์สไฮเปอร์แบบสายคล้อง',
+      'reverse hyper with strap',
+      'strap reverse hyper',
+    ],
+    'sissy-squat-station': [
+      'ม้าซิสซีสควอต',
+      'เครื่องซิสซี่สควอต',
+      'sissy squat',
+      'sissy squat bench',
+    ],
+    'plate-loaded-kneeling-leg-curl-machine': [
+      'เครื่องพับขาคุกเข่าใส่แผ่น',
+      'นีลลิงเลกเคิร์ล',
+      'kneeling leg curl',
+      'plate loaded kneeling hamstring curl',
+    ],
+    'kneeling-glute-kickback-station': [
+      'เครื่องเตะก้นท่าคุกเข่า',
+      'คุกเข่ากลูตคิกแบ็ก',
+      'kneeling glute kickback',
+      'kneeling hip extension machine',
+    ],
+    'plate-loaded-donkey-calf-machine': [
+      'ดองกีคาล์ฟเรสแบบแผ่นน้ำหนัก',
+      'donkey calf raise',
+      'plate loaded donkey calf raise',
+    ],
+    'plate-loaded-seated-calf-machine': [
+      'ยกส้นเท้านั่งแบบแผ่นน้ำหนัก',
+      'นั่งยกส้น',
+      'seated calf raise',
+      'plate loaded seated calf raise',
+    ],
+    'roman-chair': ['เก้าอี้โรมัน', 'roman chair bench', 'hyperextension bench'],
+    'floor-landmine-attachment': [
+      'ฐานหมุนบาร์เบลติดพื้น',
+      'floor landmine',
+      'landmine pivot',
+    ],
     'inclined-leg-press-machine': [
       'เลกเพรส',
       'เลก เพรส',

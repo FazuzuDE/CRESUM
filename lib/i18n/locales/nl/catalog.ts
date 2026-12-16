@@ -300,4 +300,17 @@ export default {
     'Schouderpers met gewichtsschijven',
   'catalog.equipment.plate-loaded-high-row-machine':
     'Hoge roeimachine met gewichtsschijven',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'Omgekeerde hyperextensiemachine met band',
+  'catalog.equipment.sissy-squat-station': 'Sissy-squatstation',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'Schijfgeladen knielende legcurlmachine',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'Knielende glute-kickbackmachine',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'Schijfgeladen donkey calf raise-machine',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'Schijfgeladen zittende kuitmachine',
+  'catalog.equipment.roman-chair': 'Hyperextensiebank',
+  'catalog.equipment.floor-landmine-attachment': 'Landmine-vloerbevestiging',
 } as const;

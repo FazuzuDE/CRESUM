@@ -628,6 +628,46 @@ export default {
     ],
   },
   equipment: {
+    'strap-reverse-hyper-machine': [
+      'duỗi lưng đảo chiều có đai',
+      'reverse hyper with strap',
+      'strap reverse hyper',
+    ],
+    'sissy-squat-station': [
+      'ghế sissy squat',
+      'máy sissy squat',
+      'sissy squat',
+      'sissy squat bench',
+    ],
+    'plate-loaded-kneeling-leg-curl-machine': [
+      'gập gối ở tư thế quỳ với đĩa tạ',
+      'leg curl quỳ',
+      'kneeling leg curl',
+      'plate loaded kneeling hamstring curl',
+    ],
+    'kneeling-glute-kickback-station': [
+      'đá chân sau khi quỳ',
+      'đá mông quỳ máy',
+      'kneeling glute kickback',
+      'kneeling hip extension machine',
+    ],
+    'plate-loaded-donkey-calf-machine': [
+      'nhón gót kiểu lừa với đĩa tạ',
+      'donkey calf raise',
+      'plate loaded donkey calf raise',
+    ],
+    'plate-loaded-seated-calf-machine': [
+      'kiễng gót ngồi với đĩa tạ',
+      'ngồi nâng bắp chân',
+      'seated calf raise',
+      'plate loaded seated calf raise',
+    ],
+    'roman-chair': ['ghế La Mã', 'roman chair bench', 'hyperextension bench'],
+    'floor-landmine-attachment': [
+      'khớp xoay gắn sàn cho đòn tạ',
+      'floor landmine',
+      'landmine pivot',
+    ],
     'inclined-leg-press-machine': [
       'Đạp đùi',
       'máy đạp đùi',

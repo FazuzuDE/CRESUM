@@ -380,6 +380,46 @@ export default {
     'lying-barbell-triceps-extension': ['杠铃碎颅者', '杠铃仰卧三头伸展'],
   },
   equipment: {
+    'strap-reverse-hyper-machine': [
+      '带绑带的反向背伸器',
+      'reverse hyper with strap',
+      'strap reverse hyper',
+    ],
+    'sissy-squat-station': [
+      '西西深蹲凳',
+      '西西深蹲机',
+      'sissy squat',
+      'sissy squat bench',
+    ],
+    'plate-loaded-kneeling-leg-curl-machine': [
+      '跪姿挂片腿屈伸弯举',
+      '跪姿腿弯举',
+      'kneeling leg curl',
+      'plate loaded kneeling hamstring curl',
+    ],
+    'kneeling-glute-kickback-station': [
+      '跪姿臀大肌后踢器',
+      '跪姿臀后踢',
+      'kneeling glute kickback',
+      'kneeling hip extension machine',
+    ],
+    'plate-loaded-donkey-calf-machine': [
+      '挂片俯身提踵器',
+      'donkey calf raise',
+      'plate loaded donkey calf raise',
+    ],
+    'plate-loaded-seated-calf-machine': [
+      '杠铃片坐姿提踵器',
+      '坐姿踮脚',
+      'seated calf raise',
+      'plate loaded seated calf raise',
+    ],
+    'roman-chair': ['山羊挺身凳', 'roman chair bench', 'hyperextension bench'],
+    'floor-landmine-attachment': [
+      '落地式杠铃旋转底座',
+      'floor landmine',
+      'landmine pivot',
+    ],
     'inclined-leg-press-machine': ['腿举', '倒蹬', '腿推', '蹬腿机'],
     'seated-leg-curl-machine': ['坐姿腿弯举', '坐姿勾腿', '坐式腿弯举'],
     'leg-extension-machine': ['腿屈伸', '坐姿伸腿', '腿伸展机', '伸膝机'],

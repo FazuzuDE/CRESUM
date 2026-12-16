@@ -694,6 +694,46 @@ export default {
     ],
   },
   equipment: {
+    'strap-reverse-hyper-machine': [
+      'hiperextensie inversă cu curea',
+      'reverse hyper with strap',
+      'strap reverse hyper',
+    ],
+    'sissy-squat-station': [
+      'bancă de genuflexiuni sissy',
+      'genuflexiuni sissy la aparat',
+      'sissy squat',
+      'sissy squat bench',
+    ],
+    'plate-loaded-kneeling-leg-curl-machine': [
+      'flexia femuralilor din genunchi cu discuri',
+      'flexii la femurali cu sprijin pe genunchi',
+      'kneeling leg curl',
+      'plate loaded kneeling hamstring curl',
+    ],
+    'kneeling-glute-kickback-station': [
+      'lovitură în spate pentru fesieri din genunchi',
+      'extensii de șold cu genunchiul sprijinit',
+      'kneeling glute kickback',
+      'kneeling hip extension machine',
+    ],
+    'plate-loaded-donkey-calf-machine': [
+      'gambe aplecat cu discuri',
+      'donkey calf raise',
+      'plate loaded donkey calf raise',
+    ],
+    'plate-loaded-seated-calf-machine': [
+      'gambe din șezut cu discuri',
+      'gambe la aparat din șezut',
+      'seated calf raise',
+      'plate loaded seated calf raise',
+    ],
+    'roman-chair': ['scaun roman', 'roman chair bench', 'hyperextension bench'],
+    'floor-landmine-attachment': [
+      'pivot la podea pentru halteră',
+      'floor landmine',
+      'landmine pivot',
+    ],
     'inclined-leg-press-machine': [
       'Presă pentru picioare',
       'împins la presa pentru picioare',

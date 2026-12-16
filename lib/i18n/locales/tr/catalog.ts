@@ -280,4 +280,18 @@ export default {
     'Plaka yüklemeli makinede tek kol omuz press',
   'catalog.equipment.plate-loaded-high-row-machine':
     'Makinede yüksek kürek çekişi',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'Kayışlı ters hiperekstansiyon makinesi',
+  'catalog.equipment.sissy-squat-station': 'Sissy squat istasyonu',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'Plaka yüklemeli diz çökerek bacak bükme makinesi',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'Diz çökerek kalça itişi makinesi',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'Plaka yüklemeli öne eğilerek baldır kaldırma makinesi',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'Plaka yüklemeli oturarak baldır kaldırma makinesi',
+  'catalog.equipment.roman-chair': 'Hiperekstansiyon sehpası',
+  'catalog.equipment.floor-landmine-attachment':
+    'Zemine monte Landmine aparatı',
 } as const;

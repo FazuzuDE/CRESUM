@@ -251,4 +251,16 @@ export default {
   'catalog.equipment.plate-loaded-shoulder-press-machine':
     'ప్లేట్లు అమర్చే మెషిన్‌లో ఒక చేతితో షోల్డర్ ప్రెస్',
   'catalog.equipment.plate-loaded-high-row-machine': 'మెషిన్ హై రో',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'పట్టీతో రివర్స్ హైపర్‌ఎక్స్‌టెన్షన్ యంత్రం',
+  'catalog.equipment.sissy-squat-station': 'సిస్సీ స్క్వాట్ స్టేషన్',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'ప్లేట్లతో మోకాళ్లపై లెగ్ కర్ల్ యంత్రం',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'మోకాళ్లపై గ్లూట్ కిక్‌బ్యాక్ యంత్రం',
+  'catalog.equipment.plate-loaded-donkey-calf-machine': 'ప్లేట్లతో వంగి కాఫ్ రైజ్ యంత్రం',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'ప్లేట్లతో కూర్చుని కాఫ్ రైజ్ యంత్రం',
+  'catalog.equipment.roman-chair': 'బ్యాక్ ఎక్స్‌టెన్షన్ బెంచ్',
+  'catalog.equipment.floor-landmine-attachment': 'నేలపై అమర్చే ల్యాండ్‌మైన్ అటాచ్‌మెంట్',
 } as const;

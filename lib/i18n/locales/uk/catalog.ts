@@ -303,4 +303,18 @@ export default {
     'Тренажер для жиму на плечі з дисками',
   'catalog.equipment.plate-loaded-high-row-machine':
     'Важільний тренажер для високої тяги',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'Тренажер для зворотної гіперекстензії з ременем',
+  'catalog.equipment.sissy-squat-station': 'Тренажер для сіссі-присідань',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'Дисковий тренажер для згинання ніг з опорою на коліно',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'Тренажер для відведення ноги назад з опорою на коліно',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'Дисковий тренажер для підйому на носки «Віслюк»',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'Дисковий тренажер для підйому на носки сидячи',
+  'catalog.equipment.roman-chair': 'Лава для гіперекстензії',
+  'catalog.equipment.floor-landmine-attachment':
+    'Підлогове кріплення Landmine для штанги',
 } as const;

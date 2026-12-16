@@ -253,4 +253,17 @@ export default {
   'catalog.equipment.plate-loaded-shoulder-press-machine':
     'प्लेट वाली मशीन पर एक हाथ से शोल्डर प्रेस',
   'catalog.equipment.plate-loaded-high-row-machine': 'मशीन हाई रो',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'पट्टे वाली रिवर्स हाइपरएक्सटेंशन मशीन',
+  'catalog.equipment.sissy-squat-station': 'सिसी स्क्वैट स्टेशन',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'प्लेट वाली घुटने टेककर लेग कर्ल मशीन',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'घुटने टेककर ग्लूट किकबैक मशीन',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'प्लेट वाली डॉन्की काफ़ रेज़ मशीन',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'प्लेट वाली बैठकर काफ़ रेज़ मशीन',
+  'catalog.equipment.roman-chair': 'बैक एक्सटेंशन बेंच',
+  'catalog.equipment.floor-landmine-attachment': 'फ़र्श पर लगने वाला लैंडमाइन अटैचमेंट',
 } as const;

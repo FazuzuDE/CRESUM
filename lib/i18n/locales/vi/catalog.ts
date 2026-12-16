@@ -269,4 +269,17 @@ export default {
   'catalog.equipment.plate-loaded-shoulder-press-machine':
     'Đẩy vai một tay trên máy gắn tạ đĩa',
   'catalog.equipment.plate-loaded-high-row-machine': 'Kéo cao với máy',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'Máy duỗi lưng ngược dùng dây đai',
+  'catalog.equipment.sissy-squat-station': 'Khung squat sissy',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'Máy gập chân quỳ dùng đĩa tạ',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'Máy đá mông ra sau ở tư thế quỳ',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'Máy nhón gót cúi người dùng đĩa tạ',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'Máy nhón gót ngồi dùng đĩa tạ',
+  'catalog.equipment.roman-chair': 'Ghế tập duỗi lưng',
+  'catalog.equipment.floor-landmine-attachment': 'Đế Landmine gắn sàn',
 } as const;

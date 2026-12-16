@@ -519,6 +519,50 @@ export default {
     ],
   },
   equipment: {
+    'strap-reverse-hyper-machine': [
+      'hiperekstension i kundërt me shirit',
+      'reverse hyper with strap',
+      'strap reverse hyper',
+    ],
+    'sissy-squat-station': [
+      'stol për squat sissy',
+      'sissy ulje në aparat me rul',
+      'sissy squat',
+      'sissy squat bench',
+    ],
+    'plate-loaded-kneeling-leg-curl-machine': [
+      'përkulje të këmbës me disqe në gjunjë',
+      'leg curl në gjunjë me disqe',
+      'kneeling leg curl',
+      'plate loaded kneeling hamstring curl',
+    ],
+    'kneeling-glute-kickback-station': [
+      'goditje prapa për vithet në gjunjë',
+      'kickback në gjunjë në makineri',
+      'kneeling glute kickback',
+      'kneeling hip extension machine',
+    ],
+    'plate-loaded-donkey-calf-machine': [
+      'ngritje për pulpat përkulur me disqe',
+      'donkey calf raise',
+      'plate loaded donkey calf raise',
+    ],
+    'plate-loaded-seated-calf-machine': [
+      'ngritje për pulpat ulur me disqe',
+      'ngritje thembrash ulur',
+      'seated calf raise',
+      'plate loaded seated calf raise',
+    ],
+    'roman-chair': [
+      'karrige romake',
+      'roman chair bench',
+      'hyperextension bench',
+    ],
+    'floor-landmine-attachment': [
+      'nyjë dyshemeje për shtangë',
+      'floor landmine',
+      'landmine pivot',
+    ],
     'inclined-leg-press-machine': [
       'Shtytje me këmbë në makineri',
       'presë këmbësh',

@@ -684,6 +684,50 @@ export default {
     ],
   },
   equipment: {
+    'strap-reverse-hyper-machine': [
+      'reverzná hyperextenzia s pásom',
+      'reverse hyper with strap',
+      'strap reverse hyper',
+    ],
+    'sissy-squat-station': [
+      'lavica na sissy drep',
+      'sissy drepy na stroji',
+      'sissy squat',
+      'sissy squat bench',
+    ],
+    'plate-loaded-kneeling-leg-curl-machine': [
+      'zakopávanie v kľaku so závažím',
+      'zakopávanie v kľaku na stroji s kotúčmi',
+      'kneeling leg curl',
+      'plate loaded kneeling hamstring curl',
+    ],
+    'kneeling-glute-kickback-station': [
+      'unožovanie dozadu v kľaku',
+      'zanožovanie na stroji v kľaku',
+      'kneeling glute kickback',
+      'kneeling hip extension machine',
+    ],
+    'plate-loaded-donkey-calf-machine': [
+      'oslie výpony s kotúčmi',
+      'donkey calf raise',
+      'plate loaded donkey calf raise',
+    ],
+    'plate-loaded-seated-calf-machine': [
+      'lýtka v sede s kotúčmi',
+      'výpony na lýtka v sede',
+      'seated calf raise',
+      'plate loaded seated calf raise',
+    ],
+    'roman-chair': [
+      'rímska lavica',
+      'roman chair bench',
+      'hyperextension bench',
+    ],
+    'floor-landmine-attachment': [
+      'podlahový kĺb pre veľkú činku',
+      'floor landmine',
+      'landmine pivot',
+    ],
     'inclined-leg-press-machine': [
       'Leg press',
       'tlak nohami na stroji',

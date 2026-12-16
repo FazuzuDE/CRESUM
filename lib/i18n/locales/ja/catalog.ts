@@ -282,4 +282,18 @@ export default {
   'catalog.equipment.plate-loaded-shoulder-press-machine':
     'プレートロード式ショルダープレス（片腕）',
   'catalog.equipment.plate-loaded-high-row-machine': 'マシンハイロウ',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'ストラップ式リバースハイパーエクステンションマシン',
+  'catalog.equipment.sissy-squat-station': 'シシースクワット台',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'プレート式膝立ちレッグカールマシン',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    '膝立ちグルートキックバックマシン',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'プレート式ドンキーカーフレイズマシン',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'プレート式シーテッドカーフレイズマシン',
+  'catalog.equipment.roman-chair': 'バックエクステンションベンチ',
+  'catalog.equipment.floor-landmine-attachment':
+    '床固定式ランドマインアタッチメント',
 } as const;

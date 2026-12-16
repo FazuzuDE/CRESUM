@@ -109,6 +109,31 @@ const illustratedStations = new Map<string, string>([
   ['machine-high-row', 'plate-loaded-high-row-machine'],
 ]);
 
+// Searchable compatibility does not change default equipment or saved selections.
+const compatibleStations = new Map<string, readonly string[]>([
+  ['sissy-squat-machine', ['sissy-squat-station']],
+  [
+    'plate-loaded-kneeling-leg-curl',
+    ['plate-loaded-kneeling-leg-curl-machine'],
+  ],
+  ['kneeling-glute-kickback-machine', ['kneeling-glute-kickback-station']],
+  ['donkey-calf-raise-machine', ['plate-loaded-donkey-calf-machine']],
+  ['seated-calf-raise', ['plate-loaded-seated-calf-machine']],
+  ['back-extension', ['roman-chair']],
+  ['single-arm-landmine-press', ['floor-landmine-attachment']],
+]);
+
+export function compatibleExerciseEquipment(
+  exerciseId: string,
+  equipmentId: string,
+): boolean {
+  const canonical = canonicalExerciseId(exerciseId);
+  return (
+    !!canonical &&
+    (compatibleStations.get(canonical)?.includes(equipmentId) ?? false)
+  );
+}
+
 export function defaultExerciseEquipment(exerciseId: string): string[] {
   const exercise = findExercise(exerciseId);
   if (!exercise) return [];
@@ -203,8 +228,10 @@ export function equipmentGroup(item: EquipmentItem): EquipmentGroup {
     case 'parallel-dip-bars':
     case 'captains-chair-station':
     case 'glute-ham-developer':
+    case 'roman-chair':
       return 'supports';
     case 'ab-wheel':
+    case 'floor-landmine-attachment':
     case 'resistance-band':
       return 'accessories';
     default:

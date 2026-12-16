@@ -589,6 +589,49 @@ export default {
     ],
   },
   equipment: {
+    'strap-reverse-hyper-machine': [
+      'تمديد عكسي بحزام',
+      'reverse hyper with strap',
+      'strap reverse hyper',
+    ],
+    'sissy-squat-station': [
+      'جهاز سيسي سكوات',
+      'sissy squat',
+      'sissy squat bench',
+    ],
+    'plate-loaded-kneeling-leg-curl-machine': [
+      'ثني الركبة على جهاز الأقراص',
+      'ليج كيرل ركوع',
+      'kneeling leg curl',
+      'plate loaded kneeling hamstring curl',
+    ],
+    'kneeling-glute-kickback-station': [
+      'ركل خلفي للأرداف',
+      'ركلة المؤخرة من الركوع',
+      'kneeling glute kickback',
+      'kneeling hip extension machine',
+    ],
+    'plate-loaded-donkey-calf-machine': [
+      'سمانة منحنٍ بالأقراص',
+      'donkey calf raise',
+      'plate loaded donkey calf raise',
+    ],
+    'plate-loaded-seated-calf-machine': [
+      'سمانة جالس بالأقراص',
+      'سمانة قاعد',
+      'seated calf raise',
+      'plate loaded seated calf raise',
+    ],
+    'roman-chair': [
+      'الكرسي الروماني',
+      'roman chair bench',
+      'hyperextension bench',
+    ],
+    'floor-landmine-attachment': [
+      'مثبت أرضي للبار',
+      'floor landmine',
+      'landmine pivot',
+    ],
     'inclined-leg-press-machine': [
       'ضغط الساقين',
       'ليج برس',

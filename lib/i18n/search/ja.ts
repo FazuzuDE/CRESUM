@@ -569,6 +569,50 @@ export default {
     ],
   },
   equipment: {
+    'strap-reverse-hyper-machine': [
+      'ベルト式リバースハイパー',
+      'reverse hyper with strap',
+      'strap reverse hyper',
+    ],
+    'sissy-squat-station': [
+      'シシースクワットベンチ',
+      'シシースクワットマシン',
+      'sissy squat',
+      'sissy squat bench',
+    ],
+    'plate-loaded-kneeling-leg-curl-machine': [
+      '膝立ちプレートロード式レッグカール',
+      'ニーリングレッグカール',
+      'kneeling leg curl',
+      'plate loaded kneeling hamstring curl',
+    ],
+    'kneeling-glute-kickback-station': [
+      '膝立ちで脚を後ろに蹴る臀部マシン',
+      'ニーリンググルートキックバック',
+      'kneeling glute kickback',
+      'kneeling hip extension machine',
+    ],
+    'plate-loaded-donkey-calf-machine': [
+      'プレートロード式ドンキーカーフ',
+      'donkey calf raise',
+      'plate loaded donkey calf raise',
+    ],
+    'plate-loaded-seated-calf-machine': [
+      'プレートロード式座位カーフレイズ',
+      'シーテッドカーフレイズ',
+      'seated calf raise',
+      'plate loaded seated calf raise',
+    ],
+    'roman-chair': [
+      'ローマンチェア',
+      'roman chair bench',
+      'hyperextension bench',
+    ],
+    'floor-landmine-attachment': [
+      'バーベル用床アンカー',
+      'floor landmine',
+      'landmine pivot',
+    ],
     'inclined-leg-press-machine': ['レッグプレス', '脚プレスマシン'],
     'seated-leg-curl-machine': ['シーテッドレッグカール', '座位レッグカール'],
     'leg-extension-machine': ['レッグエクステンション', '膝伸展マシン'],

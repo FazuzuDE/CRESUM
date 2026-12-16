@@ -589,6 +589,50 @@ export default {
     ],
   },
   equipment: {
+    'strap-reverse-hyper-machine': [
+      'omvänd ryggresning med bälte',
+      'reverse hyper with strap',
+      'strap reverse hyper',
+    ],
+    'sissy-squat-station': [
+      'sissy squat-bänk',
+      'sissy squat maskin',
+      'sissy squat',
+      'sissy squat bench',
+    ],
+    'plate-loaded-kneeling-leg-curl-machine': [
+      'knästående bencurl med viktskivor',
+      'knästående lårcurl',
+      'kneeling leg curl',
+      'plate loaded kneeling hamstring curl',
+    ],
+    'kneeling-glute-kickback-station': [
+      'bakåtspark för sätet på knä',
+      'knästående kickback',
+      'kneeling glute kickback',
+      'kneeling hip extension machine',
+    ],
+    'plate-loaded-donkey-calf-machine': [
+      'åsnelyft för vader med viktskivor',
+      'donkey calf raise',
+      'plate loaded donkey calf raise',
+    ],
+    'plate-loaded-seated-calf-machine': [
+      'sittande tåhävning med viktskivor',
+      'sittande vadpress',
+      'seated calf raise',
+      'plate loaded seated calf raise',
+    ],
+    'roman-chair': [
+      'romersk stol',
+      'roman chair bench',
+      'hyperextension bench',
+    ],
+    'floor-landmine-attachment': [
+      'golvled för skivstång',
+      'floor landmine',
+      'landmine pivot',
+    ],
     'inclined-leg-press-machine': ['Benpress', 'benpressmaskin', 'leg press'],
     'seated-leg-curl-machine': [
       'Sittande lårcurl',

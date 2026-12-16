@@ -319,4 +319,17 @@ export default {
     'Pajisje për shtypje shpatullash me disqe',
   'catalog.equipment.plate-loaded-high-row-machine':
     'Pajisje për tërheqje të lartë me disqe',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'Pajisje për hiperekstension të kundërt me rrip',
+  'catalog.equipment.sissy-squat-station': 'Pajisje për ulje sissy',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'Pajisje me disqe për përkulje të këmbës në gjunjë',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'Pajisje për shtyrje të këmbës prapa në gjunjë',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'Pajisje me disqe për ngritje në majë të gishtave me trupin përkulur',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'Pajisje me disqe për ngritje në majë të gishtave ulur',
+  'catalog.equipment.roman-chair': 'Stol për hiperekstension',
+  'catalog.equipment.floor-landmine-attachment': 'Mbajtëse dyshemeje Landmine',
 } as const;

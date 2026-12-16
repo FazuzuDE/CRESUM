@@ -299,4 +299,18 @@ export default {
   'catalog.equipment.plate-loaded-shoulder-press-machine':
     'Shoulder press a dischi',
   'catalog.equipment.plate-loaded-high-row-machine': 'High row a dischi',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'Macchina per iperestensioni inverse con cinghia',
+  'catalog.equipment.sissy-squat-station': 'Stazione per sissy squat',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'Macchina a dischi per leg curl in ginocchio',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'Macchina per slanci dei glutei in ginocchio',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'Macchina a dischi per donkey calf raise',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'Macchina a dischi per polpacci da seduti',
+  'catalog.equipment.roman-chair': 'Panca per iperestensioni',
+  'catalog.equipment.floor-landmine-attachment':
+    'Supporto Landmine da pavimento',
 } as const;

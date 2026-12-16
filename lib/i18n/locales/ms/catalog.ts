@@ -300,4 +300,17 @@ export default {
   'catalog.equipment.plate-loaded-shoulder-press-machine':
     'Tekan bahu sebelah tangan di mesin berplat beban',
   'catalog.equipment.plate-loaded-high-row-machine': 'Tarikan tinggi di mesin',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'Mesin hiperekstensi songsang bertali',
+  'catalog.equipment.sissy-squat-station': 'Stesen cangkung sissy',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'Mesin leg curl melutut dengan plat beban',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'Mesin tendangan glute melutut',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'Mesin angkat tumit membongkok dengan plat beban',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'Mesin angkat tumit duduk dengan plat beban',
+  'catalog.equipment.roman-chair': 'Bangku hiperekstensi',
+  'catalog.equipment.floor-landmine-attachment': 'Tapak Landmine lantai',
 } as const;

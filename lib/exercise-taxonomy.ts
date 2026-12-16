@@ -128,6 +128,32 @@ export const equipmentTaxonomy = [
     id: 'plate-loaded-high-row-machine',
     label: 'Plate-Loaded High Row Machine',
   },
+  {
+    id: 'strap-reverse-hyper-machine',
+    label: 'Strap Reverse Hyperextension Machine',
+  },
+  { id: 'sissy-squat-station', label: 'Sissy Squat Station' },
+  {
+    id: 'plate-loaded-kneeling-leg-curl-machine',
+    label: 'Plate-Loaded Kneeling Leg Curl Machine',
+  },
+  {
+    id: 'kneeling-glute-kickback-station',
+    label: 'Kneeling Glute Kickback Machine',
+  },
+  {
+    id: 'plate-loaded-donkey-calf-machine',
+    label: 'Plate-Loaded Donkey Calf Raise Machine',
+  },
+  {
+    id: 'plate-loaded-seated-calf-machine',
+    label: 'Plate-Loaded Seated Calf Raise Machine',
+  },
+  { id: 'roman-chair', label: 'Roman Chair' },
+  {
+    id: 'floor-landmine-attachment',
+    label: 'Floor-Mounted Landmine Attachment',
+  },
 ] as const;
 
 export type EquipmentId = (typeof equipmentTaxonomy)[number]['id'];
