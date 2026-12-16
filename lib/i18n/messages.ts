@@ -446,6 +446,20 @@ import sqProgress from './locales/sq/progress';
 import sqSharing from './locales/sq/sharing';
 import sqTechniqueContent from './locales/sq/technique-content';
 import sqWorkout from './locales/sq/workout';
+import isCatalog from './locales/is/catalog';
+import isCommon from './locales/is/common';
+import isEditor from './locales/is/editor';
+import isEquipment from './locales/is/equipment';
+import isHistory from './locales/is/history';
+import isHome from './locales/is/home';
+import isLibrary from './locales/is/library';
+import isOnboarding from './locales/is/onboarding';
+import isProfile from './locales/is/profile';
+import isProgramTechnique from './locales/is/program-technique';
+import isProgress from './locales/is/progress';
+import isSharing from './locales/is/sharing';
+import isTechniqueContent from './locales/is/technique-content';
+import isWorkout from './locales/is/workout';
 import slCatalog from './locales/sl/catalog';
 import slCommon from './locales/sl/common';
 import slEditor from './locales/sl/editor';
@@ -1252,6 +1266,23 @@ const sq = {
   ...sqTechniqueContent,
   ...sqWorkout,
 };
+
+const is = {
+  ...isCatalog,
+  ...isCommon,
+  ...isEditor,
+  ...isEquipment,
+  ...isHistory,
+  ...isHome,
+  ...isLibrary,
+  ...isOnboarding,
+  ...isProfile,
+  ...isProgramTechnique,
+  ...isProgress,
+  ...isSharing,
+  ...isTechniqueContent,
+  ...isWorkout,
+};
 const sl = {
   ...slCatalog,
   ...slCommon,
@@ -1363,6 +1394,7 @@ export const catalogs = {
   et,
   lv,
   sq,
+  is,
   sl,
   lt,
   bg,
