@@ -567,6 +567,15 @@ export default {
     ],
   },
   equipment: {
+    'assisted-dip-station': ['Бруси з противагою', 'assisted dips'],
+    'selectorized-standing-calf-machine': [
+      'Блоковий тренажер для литок стоячи',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      'Зворотний гіперекстензор з роликами',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       'реверсна гіперекстензія з поясом',
       'reverse hyper with strap',

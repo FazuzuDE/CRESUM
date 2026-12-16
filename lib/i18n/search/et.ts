@@ -753,6 +753,15 @@ export default {
     adductors: ['reie sisekülg', 'reie lähendajad', 'lähendajalihased'],
   },
   equipment: {
+    'assisted-dip-station': ['Vasturaskusega dipipukk', 'assisted dips'],
+    'selectorized-standing-calf-machine': [
+      'Seistes sääretõsted raskusplokiga',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      'Tagurpidi seljasirutus pahkluurullidega',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       'tagurpidi seljasirutus rihmaga',
       'reverse hyper with strap',

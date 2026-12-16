@@ -486,6 +486,18 @@ export default {
     ],
   },
   equipment: {
+    'assisted-dip-station': [
+      'Máquina de fondos con contrapeso',
+      'assisted dips',
+    ],
+    'selectorized-standing-calf-machine': [
+      'Elevación de talones de pie con torre de pesas',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      'Hiperextensión reversa con rodillos de tobillo',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       'hiperextensión inversa con cinta',
       'reverse hyper with strap',

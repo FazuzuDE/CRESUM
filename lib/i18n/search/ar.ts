@@ -589,6 +589,15 @@ export default {
     ],
   },
   equipment: {
+    'assisted-dip-station': ['متوازٍ بثقل موازن', 'assisted dips'],
+    'selectorized-standing-calf-machine': [
+      'جهاز سمانة واقف بأوزان مدمجة',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      'تمديد عكسي ببكرات للكاحلين',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       'تمديد عكسي بحزام',
       'reverse hyper with strap',

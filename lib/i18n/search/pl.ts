@@ -484,6 +484,15 @@ export default {
     ],
   },
   equipment: {
+    'assisted-dip-station': ['Poręcze z przeciwwagą', 'assisted dips'],
+    'selectorized-standing-calf-machine': [
+      'Maszyna na łydki stojąc z obciążeniem stosowym',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      'Odwrócone wyprosty z rolkami na kostki',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       'odwrotne hiperekstensje z taśmą',
       'reverse hyper with strap',

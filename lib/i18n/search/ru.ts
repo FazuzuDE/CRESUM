@@ -801,6 +801,15 @@ export default {
     ],
   },
   equipment: {
+    'assisted-dip-station': ['Брусья с противовесом', 'assisted dips'],
+    'selectorized-standing-calf-machine': [
+      'Икроножный тренажёр стоя с блоком',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      'Обратный гиперэкстензор с валиками',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       'обратная гиперэкстензия с ремнём',
       'реверс гипер с ремнём',

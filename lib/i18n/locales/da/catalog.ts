@@ -291,4 +291,9 @@ export default {
     'Siddende lægmaskine med vægtskiver',
   'catalog.equipment.roman-chair': 'Rygstrækningsbænk',
   'catalog.equipment.floor-landmine-attachment': 'Gulvbeslag til Landmine',
+  'catalog.equipment.assisted-dip-station': 'Assisteret dipstation',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'Stående lægmaskine med vægtmagasin',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'Omvendt hyperekstensionsmaskine med ruller',
 } as const;

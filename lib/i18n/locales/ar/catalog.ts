@@ -284,4 +284,9 @@ export default {
     'جهاز رفع السمانة جلوسًا بأقراص الأوزان',
   'catalog.equipment.roman-chair': 'مقعد تمديد الظهر',
   'catalog.equipment.floor-landmine-attachment': 'قاعدة لاندماين أرضية',
+  'catalog.equipment.assisted-dip-station': 'محطة المتوازي بمساعدة',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'جهاز رفع السمانة واقفًا بمجموعة أوزان',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'جهاز فرط التمديد العكسي ببكرات مبطنة',
 } as const;

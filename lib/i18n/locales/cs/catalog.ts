@@ -307,4 +307,9 @@ export default {
     'Kotoučový stroj na výpony vsedě',
   'catalog.equipment.roman-chair': 'Hyperextenzní lavice',
   'catalog.equipment.floor-landmine-attachment': 'Podlahový držák Landmine',
+  'catalog.equipment.assisted-dip-station': 'Bradla s dopomocí',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'Stroj se zásobníkem závaží na výpony ve stoji',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'Stroj na obrácené hyperextenze s válečky',
 } as const;

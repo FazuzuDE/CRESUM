@@ -530,6 +530,15 @@ export default {
     ],
   },
   equipment: {
+    'assisted-dip-station': ['เครื่องดิปแบบตุ้มน้ำหนักช่วย', 'assisted dips'],
+    'selectorized-standing-calf-machine': [
+      'เครื่องยกส้นเท้ายืนแบบเสียบสลักน้ำหนัก',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      'เครื่องเหยียดหลังย้อนกลับแบบลูกกลิ้งรองข้อเท้า',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       'รีเวิร์สไฮเปอร์แบบสายคล้อง',
       'reverse hyper with strap',

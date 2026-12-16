@@ -500,6 +500,15 @@ export default {
     ],
   },
   equipment: {
+    'assisted-dip-station': ['Rásegítéses tolódzkodó állvány', 'assisted dips'],
+    'selectorized-standing-calf-machine': [
+      'Álló vádliemelő súlyoszloppal',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      'Fordított hiperextenzió bokagörgőkkel',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       'fordított hiperextenzió hevederrel',
       'reverse hyper with strap',

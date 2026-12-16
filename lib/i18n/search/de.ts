@@ -513,6 +513,15 @@ export default {
     'lying-barbell-triceps-extension': ['Stirndrücken', 'French Press liegend'],
   },
   equipment: {
+    'assisted-dip-station': ['Dipmaschine mit Gegengewicht', 'assisted dips'],
+    'selectorized-standing-calf-machine': [
+      'Stehende Wadenmaschine mit Gewichtsblock',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      'Reverse Hyper mit Fußrollen',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       'Reverse Hyper mit Gurt',
       'reverse hyper with strap',

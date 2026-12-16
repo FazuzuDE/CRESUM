@@ -480,6 +480,15 @@ export default {
     ],
   },
   equipment: {
+    'assisted-dip-station': ['Appareil de dips à contrepoids', 'assisted dips'],
+    'selectorized-standing-calf-machine': [
+      'Mollets debout à charge guidée',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      'Hyper inversé avec rouleaux de chevilles',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       'hyper inversé à sangle',
       'reverse hyper with strap',

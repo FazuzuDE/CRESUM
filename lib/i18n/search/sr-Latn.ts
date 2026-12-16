@@ -944,6 +944,15 @@ export default {
     ],
   },
   equipment: {
+    'assisted-dip-station': ['Razboj sa protivtegom', 'assisted dips'],
+    'selectorized-standing-calf-machine': [
+      'Sprava za listove stojeći sa blokom tegova',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      'Obrnuta hiperekstenzija sa valjcima za članke',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       'obrnuta hiperekstenzija sa trakom',
       'reverse hyper with strap',

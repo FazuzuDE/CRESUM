@@ -296,4 +296,9 @@ export default {
   'catalog.equipment.roman-chair': 'バックエクステンションベンチ',
   'catalog.equipment.floor-landmine-attachment':
     '床固定式ランドマインアタッチメント',
+  'catalog.equipment.assisted-dip-station': 'アシストディップマシン',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'ウェイトスタック式スタンディングカーフレイズマシン',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'ローラー式リバースハイパーエクステンションマシン',
 } as const;

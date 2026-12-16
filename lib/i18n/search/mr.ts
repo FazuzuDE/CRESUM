@@ -569,6 +569,15 @@ export default {
     ],
   },
   equipment: {
+    'assisted-dip-station': ['प्रतिवजनासह डिप मशीन', 'assisted dips'],
+    'selectorized-standing-calf-machine': [
+      'उभे राहून पोटरी उचलण्याचे स्टॅक मशीन',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      'घोट्याच्या रोलरसह उलटी बॅक एक्स्टेन्शन',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       'बेल्टसह उलटी बॅक एक्स्टेन्शन',
       'reverse hyper with strap',

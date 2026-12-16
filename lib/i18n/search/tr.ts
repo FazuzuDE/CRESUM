@@ -471,6 +471,15 @@ export default {
     'lying-barbell-triceps-extension': ['alna triceps', 'yatarak French press'],
   },
   equipment: {
+    'assisted-dip-station': ['Karşı ağırlıklı dip makinesi', 'assisted dips'],
+    'selectorized-standing-calf-machine': [
+      'Ağırlık bloklu ayakta baldır makinesi',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      'Ayak bileği makaralı ters hiperekstansiyon',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       'kemerli ters bel ekstansiyonu',
       'reverse hyper with strap',

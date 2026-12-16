@@ -273,4 +273,9 @@ export default {
   'catalog.equipment.roman-chair': 'ব্যাক এক্সটেনশন বেঞ্চ',
   'catalog.equipment.floor-landmine-attachment':
     'মেঝেতে বসানো ল্যান্ডমাইন অ্যাটাচমেন্ট',
+  'catalog.equipment.assisted-dip-station': 'সহায়তাযুক্ত ডিপ স্টেশন',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'ওজনের স্ট্যাকসহ দাঁড়িয়ে কাফ রেইজ মেশিন',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'রোলারসহ রিভার্স হাইপারএক্সটেনশন মেশিন',
 } as const;

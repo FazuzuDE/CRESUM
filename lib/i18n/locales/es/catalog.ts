@@ -316,4 +316,9 @@ export default {
     'Máquina de gemelos sentado con discos',
   'catalog.equipment.roman-chair': 'Banco de hiperextensiones',
   'catalog.equipment.floor-landmine-attachment': 'Soporte Landmine de suelo',
+  'catalog.equipment.assisted-dip-station': 'Estación de fondos asistidos',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'Máquina de gemelos de pie con placas selectoras',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'Máquina de hiperextensión inversa con rodillos',
 } as const;

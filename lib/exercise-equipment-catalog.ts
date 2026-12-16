@@ -111,6 +111,9 @@ const illustratedStations = new Map<string, string>([
 
 // Searchable compatibility does not change default equipment or saved selections.
 const compatibleStations = new Map<string, readonly string[]>([
+  ['assisted-dip-machine', ['assisted-dip-station']],
+  ['standing-calf-raise', ['selectorized-standing-calf-machine']],
+  ['roller-reverse-hyperextension', ['roller-reverse-hyper-machine']],
   ['sissy-squat-machine', ['sissy-squat-station']],
   [
     'plate-loaded-kneeling-leg-curl',
@@ -132,6 +135,27 @@ export function compatibleExerciseEquipment(
     !!canonical &&
     (compatibleStations.get(canonical)?.includes(equipmentId) ?? false)
   );
+}
+
+// Presentation only: a device can represent the same hardware class without
+// changing required/saved equipment or how exercises are classified and found.
+const equipmentPreviewFallback = new Map<string, string>([
+  ['assisted-dip-machine', 'assisted-dip-station'],
+  ['standing-calf-raise', 'selectorized-standing-calf-machine'],
+  ['roller-reverse-hyperextension', 'roller-reverse-hyper-machine'],
+  ['pull-up', 'pull-up-bar'],
+  ['hanging-straight-leg-raise', 'pull-up-bar'],
+  ['hanging-knee-raise', 'pull-up-bar'],
+  ['cable-biceps-curl', 'single-adjustable-cable-tower'],
+  ['cable-triceps-pushdown', 'open-high-pulley-tower'],
+  ['cable-crunch', 'open-high-pulley-tower'],
+]);
+
+export function verifiedEquipmentPreview(
+  exerciseId: string,
+): string | undefined {
+  const canonical = canonicalExerciseId(exerciseId);
+  return canonical ? equipmentPreviewFallback.get(canonical) : undefined;
 }
 
 export function defaultExerciseEquipment(exerciseId: string): string[] {

@@ -522,6 +522,15 @@ export default {
     ],
   },
   equipment: {
+    'assisted-dip-station': ['Stroj na dipy s protiváhou', 'assisted dips'],
+    'selectorized-standing-calf-machine': [
+      'Výponový stroj ve stoji se zátěžovým sloupcem',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      'Reverzní hyperextenze s opěrnými válci',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       'reverzní hyperextenze s pásem',
       'reverse hyper with strap',

@@ -380,6 +380,15 @@ export default {
     'lying-barbell-triceps-extension': ['杠铃碎颅者', '杠铃仰卧三头伸展'],
   },
   equipment: {
+    'assisted-dip-station': ['配重辅助双杠机', 'assisted dips'],
+    'selectorized-standing-calf-machine': [
+      '配重块站姿提踵器',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      '带脚踝滚轮的反向背伸器',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       '带绑带的反向背伸器',
       'reverse hyper with strap',

@@ -294,4 +294,9 @@ export default {
   'catalog.equipment.roman-chair': 'Hiperekstansiyon sehpası',
   'catalog.equipment.floor-landmine-attachment':
     'Zemine monte Landmine aparatı',
+  'catalog.equipment.assisted-dip-station': 'Destekli dip istasyonu',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'Ağırlık istifli ayakta baldır kaldırma makinesi',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'Silindirli ters hiperekstansiyon makinesi',
 } as const;

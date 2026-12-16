@@ -628,6 +628,15 @@ export default {
     ],
   },
   equipment: {
+    'assisted-dip-station': ['Xà kép có đối trọng', 'assisted dips'],
+    'selectorized-standing-calf-machine': [
+      'Nhón gót đứng với máy tạ khối',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      'Duỗi lưng đảo chiều có con lăn đỡ cổ chân',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       'duỗi lưng đảo chiều có đai',
       'reverse hyper with strap',

@@ -313,4 +313,9 @@ export default {
   'catalog.equipment.roman-chair': 'Panca per iperestensioni',
   'catalog.equipment.floor-landmine-attachment':
     'Supporto Landmine da pavimento',
+  'catalog.equipment.assisted-dip-station': 'Stazione per dip assistite',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'Macchina per polpacci in piedi con pacco pesi',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'Macchina per iperestensioni inverse con rulli',
 } as const;

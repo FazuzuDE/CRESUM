@@ -316,4 +316,10 @@ export default {
   'catalog.equipment.roman-chair': 'Скамья для гиперэкстензии',
   'catalog.equipment.floor-landmine-attachment':
     'Напольное крепление для штанги Landmine',
+  'catalog.equipment.assisted-dip-station':
+    'Гравитрон для отжиманий на брусьях',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'Тренажёр для подъёма на носки стоя с весовым стеком',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'Тренажёр для обратной гиперэкстензии с роликами',
 } as const;

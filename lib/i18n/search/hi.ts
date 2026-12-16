@@ -585,6 +585,15 @@ export default {
   },
 
   equipment: {
+    'assisted-dip-station': ['काउंटरवेट वाली डिप मशीन', 'assisted dips'],
+    'selectorized-standing-calf-machine': [
+      'खड़े होकर पिंडली उठाने की वेट स्टैक मशीन',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      'टखने के रोलर वाली उलटी बैक एक्सटेंशन',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       'बेल्ट वाली उलटी बैक एक्सटेंशन',
       'reverse hyper with strap',

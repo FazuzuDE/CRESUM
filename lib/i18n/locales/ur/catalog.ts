@@ -281,4 +281,9 @@ export default {
     'پلیٹ والی بیٹھ کر کاف ریز مشین',
   'catalog.equipment.roman-chair': 'بیک ایکسٹینشن بینچ',
   'catalog.equipment.floor-landmine-attachment': 'فرش پر نصب لینڈمائن اٹیچمنٹ',
+  'catalog.equipment.assisted-dip-station': 'مدد والی ڈِپ اسٹیشن',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'وزن کے اسٹیک والی کھڑے ہو کر کاف ریز مشین',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'رولروں والی ریورس ہائپر ایکسٹینشن مشین',
 } as const;

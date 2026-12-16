@@ -154,6 +154,15 @@ export const equipmentTaxonomy = [
     id: 'floor-landmine-attachment',
     label: 'Floor-Mounted Landmine Attachment',
   },
+  { id: 'assisted-dip-station', label: 'Assisted Dip Station' },
+  {
+    id: 'selectorized-standing-calf-machine',
+    label: 'Selectorized Standing Calf Raise Machine',
+  },
+  {
+    id: 'roller-reverse-hyper-machine',
+    label: 'Roller Reverse Hyperextension Machine',
+  },
 ] as const;
 
 export type EquipmentId = (typeof equipmentTaxonomy)[number]['id'];

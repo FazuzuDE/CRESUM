@@ -648,6 +648,18 @@ export default {
     ],
   },
   equipment: {
+    'assisted-dip-station': [
+      'Mesin dip dengan pemberat pengimbang',
+      'assisted dips',
+    ],
+    'selectorized-standing-calf-machine': [
+      'Angkat betis berdiri dengan blok beban',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      'Hiperekstensi terbalik dengan penggelek buku lali',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       'hiperekstensi terbalik dengan tali',
       'reverse hyper with strap',

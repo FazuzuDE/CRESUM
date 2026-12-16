@@ -589,6 +589,15 @@ export default {
     ],
   },
   equipment: {
+    'assisted-dip-station': ['Dipsmaskin med motvikt', 'assisted dips'],
+    'selectorized-standing-calf-machine': [
+      'Stående tåhävning i maskin med viktstapel',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      'Omvänd ryggresning med ankelrullar',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       'omvänd ryggresning med bälte',
       'reverse hyper with strap',

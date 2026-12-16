@@ -306,4 +306,9 @@ export default {
     'Scheibenbeladenes Gerät für sitzendes Wadenheben',
   'catalog.equipment.roman-chair': 'Hyperextensionsbank',
   'catalog.equipment.floor-landmine-attachment': 'Landmine-Bodenhalterung',
+  'catalog.equipment.assisted-dip-station': 'Dip-Assistenzstation',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'Wadenhebemaschine stehend mit Steckgewichten',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'Reverse-Hyperextension-Gerät mit Rollen',
 } as const;

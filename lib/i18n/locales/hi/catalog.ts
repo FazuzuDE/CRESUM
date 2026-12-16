@@ -266,4 +266,9 @@ export default {
     'प्लेट वाली बैठकर काफ़ रेज़ मशीन',
   'catalog.equipment.roman-chair': 'बैक एक्सटेंशन बेंच',
   'catalog.equipment.floor-landmine-attachment': 'फ़र्श पर लगने वाला लैंडमाइन अटैचमेंट',
+  'catalog.equipment.assisted-dip-station': 'सहायता वाली डिप स्टेशन',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'वेट स्टैक वाली खड़े होकर काफ़ रेज़ मशीन',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'रोलर वाली रिवर्स हाइपरएक्सटेंशन मशीन',
 } as const;

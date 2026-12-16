@@ -309,4 +309,10 @@ export default {
     'Sprava sa pločama za podizanje na prste sedeći',
   'catalog.equipment.roman-chair': 'Klupa za hiperekstenziju',
   'catalog.equipment.floor-landmine-attachment': 'Podni nastavak Landmine',
+  'catalog.equipment.assisted-dip-station':
+    'Sprava za propadanja uz asistenciju',
+  'catalog.equipment.selectorized-standing-calf-machine':
+    'Sprava sa blokom tegova za stojeće podizanje na prste',
+  'catalog.equipment.roller-reverse-hyper-machine':
+    'Sprava za obrnutu hiperekstenziju sa valjcima',
 } as const;

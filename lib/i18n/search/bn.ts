@@ -603,6 +603,15 @@ export default {
     ],
   },
   equipment: {
+    'assisted-dip-station': ['কাউন্টারওয়েটসহ ডিপ মেশিন', 'assisted dips'],
+    'selectorized-standing-calf-machine': [
+      'দাঁড়িয়ে গোড়ালি তোলার ওজন স্ট্যাক মেশিন',
+      'standing calf raise station',
+    ],
+    'roller-reverse-hyper-machine': [
+      'গোড়ালির রোলারসহ উল্টো ব্যাক এক্সটেনশন',
+      'roller reverse hyper',
+    ],
     'strap-reverse-hyper-machine': [
       'বেল্টসহ উল্টো ব্যাক এক্সটেনশন',
       'reverse hyper with strap',
