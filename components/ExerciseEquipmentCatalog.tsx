@@ -46,6 +46,8 @@ import { searchEquipment } from '@/lib/i18n/search/engine';
 
 import { ContentScrollView } from './ContentScrollView';
 
+const equipmentGridColumns = 4;
+
 function Artwork({ item, size }: { item: EquipmentItem; size: number }) {
   const colors = useAppColors();
   const { id } = item;
@@ -127,7 +129,11 @@ export function ExerciseEquipmentCatalog({
   const [measured, measure] = useState<number>();
   const size = Math.max(
     1,
-    Math.floor(((measured ?? width - spacing.md * 2) - 5 * spacing.xxs) / 6),
+    Math.floor(
+      ((measured ?? width - spacing.md * 2) -
+        (equipmentGridColumns - 1) * spacing.xxs) /
+        equipmentGridColumns,
+    ),
   );
   const accent =
     useAppTheme().palette === 'limeTempo' ? colors.primary : colors.success;
@@ -323,6 +329,7 @@ export function ExerciseEquipmentCatalog({
               contentContainerStyle={s.body}
             >
               <View
+                testID="equipment-grid-measure"
                 style={s.row}
                 onLayout={(e) => measure(e.nativeEvent.layout.width)}
               >
