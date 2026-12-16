@@ -243,4 +243,14 @@ export default {
     'प्लेट वाली इंक्लाइन चेस्ट प्रेस मशीन',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'प्लेट वाली डिक्लाइन चेस्ट प्रेस मशीन',
+  'catalog.equipment.inclined-leg-press-machine': 'लेग प्रेस (45°)',
+  'catalog.equipment.seated-leg-curl-machine': 'सीटेड लेग कर्ल',
+  'catalog.equipment.leg-extension-machine': 'लेग एक्सटेंशन',
+  'catalog.equipment.lying-leg-curl-machine': 'लाइंग लेग कर्ल',
+  'catalog.equipment.upright-exercise-bike': 'सीधी स्थिर व्यायाम साइकिल',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine': 'मशीन चेस्ट प्रेस',
+  'catalog.equipment.selectorized-shoulder-press-machine': 'मशीन शोल्डर प्रेस',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'प्लेट वाली मशीन पर एक हाथ से शोल्डर प्रेस',
+  'catalog.equipment.plate-loaded-high-row-machine': 'मशीन हाई रो',
 } as const;

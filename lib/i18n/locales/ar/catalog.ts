@@ -260,4 +260,15 @@ export default {
     'جهاز ضغط الصدر المائل لأعلى بالأقراص',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'جهاز ضغط الصدر المائل لأسفل بالأقراص',
+  'catalog.equipment.inclined-leg-press-machine': 'ضغط الساقين (45°)',
+  'catalog.equipment.seated-leg-curl-machine': 'ثني الركبتين بالجهاز جلوسًا',
+  'catalog.equipment.leg-extension-machine': 'مدّ الركبتين بالجهاز',
+  'catalog.equipment.lying-leg-curl-machine': 'ثني الركبتين بالجهاز استلقاءً',
+  'catalog.equipment.upright-exercise-bike': 'دراجة تمارين ثابتة عمودية',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'ضغط صدر بالجهاز',
+  'catalog.equipment.selectorized-shoulder-press-machine': 'ضغط كتف بالجهاز',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'ضغط الكتف بذراع واحدة على جهاز الأوزان القرصية',
+  'catalog.equipment.plate-loaded-high-row-machine': 'تجديف عالٍ بالجهاز',
 } as const;

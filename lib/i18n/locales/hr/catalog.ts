@@ -291,4 +291,17 @@ export default {
     'Sprava s pločama za kosi potisak za prsa',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'Sprava s pločama za potisak za prsa na negativnom nagibu',
+  'catalog.equipment.inclined-leg-press-machine': 'Nožni potisak (45°)',
+  'catalog.equipment.seated-leg-curl-machine': 'Sjedeći nožni pregib',
+  'catalog.equipment.leg-extension-machine': 'Opružanje nogu na spravi',
+  'catalog.equipment.lying-leg-curl-machine': 'Ležeći nožni pregib',
+  'catalog.equipment.upright-exercise-bike': 'Uspravni sobni bicikl',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'Potisak za prsa na spravi',
+  'catalog.equipment.selectorized-shoulder-press-machine':
+    'Potisak za ramena na spravi',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'Jednoručni potisak za ramena na spravi s pločama',
+  'catalog.equipment.plate-loaded-high-row-machine':
+    'Visoko veslanje na spravi',
 } as const;

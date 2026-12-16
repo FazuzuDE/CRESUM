@@ -288,4 +288,18 @@ export default {
     'Тренажёр для жима от груди вверх под наклоном с дисками',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'Тренажёр для жима от груди вниз под наклоном с дисками',
+  'catalog.equipment.inclined-leg-press-machine':
+    'Тренажёр для жима ногами под 45°',
+  'catalog.equipment.seated-leg-curl-machine': 'Тренажёр для сгибания ног сидя',
+  'catalog.equipment.leg-extension-machine': 'Тренажёр для разгибания ног',
+  'catalog.equipment.lying-leg-curl-machine': 'Тренажёр для сгибания ног лёжа',
+  'catalog.equipment.upright-exercise-bike': 'Вертикальный велотренажёр',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'Рычажный тренажёр для жима от груди сидя',
+  'catalog.equipment.selectorized-shoulder-press-machine':
+    'Тренажёр для жима на плечи с грузоблоком',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'Тренажёр для жима на плечи с дисками',
+  'catalog.equipment.plate-loaded-high-row-machine':
+    'Рычажный тренажёр для высокой тяги',
 } as const;

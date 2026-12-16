@@ -107,6 +107,27 @@ export const equipmentTaxonomy = [
     id: 'plate-loaded-decline-chest-press-machine',
     label: 'Plate-Loaded Decline Chest Press Machine',
   },
+  { id: 'inclined-leg-press-machine', label: '45° Leg Press Machine' },
+  { id: 'seated-leg-curl-machine', label: 'Seated Leg Curl Machine' },
+  { id: 'leg-extension-machine', label: 'Leg Extension Machine' },
+  { id: 'lying-leg-curl-machine', label: 'Lying Leg Curl Machine' },
+  { id: 'upright-exercise-bike', label: 'Upright Exercise Bike' },
+  {
+    id: 'plate-loaded-seated-chest-press-machine',
+    label: 'Plate-Loaded Seated Chest Press Machine',
+  },
+  {
+    id: 'selectorized-shoulder-press-machine',
+    label: 'Selectorized Shoulder Press Machine',
+  },
+  {
+    id: 'plate-loaded-shoulder-press-machine',
+    label: 'Independent Plate-Loaded Shoulder Press Machine',
+  },
+  {
+    id: 'plate-loaded-high-row-machine',
+    label: 'Plate-Loaded High Row Machine',
+  },
 ] as const;
 
 export type EquipmentId = (typeof equipmentTaxonomy)[number]['id'];

@@ -298,4 +298,19 @@ export default {
     'Maszyna na talerze do wyciskania na skosie dodatnim',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'Maszyna na talerze do wyciskania na skosie ujemnym',
+  'catalog.equipment.inclined-leg-press-machine':
+    'Suwnica do nóg pod kątem 45°',
+  'catalog.equipment.seated-leg-curl-machine':
+    'Maszyna do uginania nóg siedząc',
+  'catalog.equipment.leg-extension-machine': 'Maszyna do prostowania nóg',
+  'catalog.equipment.lying-leg-curl-machine': 'Maszyna do uginania nóg leżąc',
+  'catalog.equipment.upright-exercise-bike': 'Pionowy rower stacjonarny',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'Prasa na klatkę piersiową z talerzami',
+  'catalog.equipment.selectorized-shoulder-press-machine':
+    'Maszyna do wyciskania na barki ze stosem',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'Maszyna do wyciskania na barki z talerzami',
+  'catalog.equipment.plate-loaded-high-row-machine':
+    'Maszyna do wysokiego wiosłowania z talerzami',
 } as const;

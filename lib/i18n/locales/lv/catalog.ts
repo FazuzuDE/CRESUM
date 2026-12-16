@@ -311,4 +311,20 @@ export default {
     'Slīpais krūšu spiešanas trenažieris ar diskiem',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'Krūšu spiešanas trenažieris lejupvērstā slīpumā ar diskiem',
+  'catalog.equipment.inclined-leg-press-machine':
+    'Kāju spiešana trenažierī (45°)',
+  'catalog.equipment.seated-leg-curl-machine':
+    'Kāju saliekšana sēdus trenažierī',
+  'catalog.equipment.leg-extension-machine': 'Kāju iztaisnošana trenažierī',
+  'catalog.equipment.lying-leg-curl-machine':
+    'Kāju saliekšana guļus trenažierī',
+  'catalog.equipment.upright-exercise-bike': 'Vertikālais velotrenažieris',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'Krūšu spiešana trenažierī',
+  'catalog.equipment.selectorized-shoulder-press-machine':
+    'Plecu spiešana trenažierī',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'Vienas rokas spiešana virs galvas trenažierī ar svaru diskiem',
+  'catalog.equipment.plate-loaded-high-row-machine':
+    'Vilkšana no augšas trenažierī',
 } as const;

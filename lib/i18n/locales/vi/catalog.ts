@@ -258,4 +258,15 @@ export default {
     'Máy đẩy ngực dốc lên lắp đĩa tạ',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'Máy đẩy ngực dốc xuống lắp đĩa tạ',
+  'catalog.equipment.inclined-leg-press-machine': 'Đạp đùi (45°)',
+  'catalog.equipment.seated-leg-curl-machine': 'Ngồi cuốn đùi sau',
+  'catalog.equipment.leg-extension-machine': 'Duỗi đùi',
+  'catalog.equipment.lying-leg-curl-machine': 'Nằm cuốn đùi sau',
+  'catalog.equipment.upright-exercise-bike': 'Xe đạp tập dáng đứng',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'Đẩy ngực với máy',
+  'catalog.equipment.selectorized-shoulder-press-machine': 'Đẩy vai với máy',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'Đẩy vai một tay trên máy gắn tạ đĩa',
+  'catalog.equipment.plate-loaded-high-row-machine': 'Kéo cao với máy',
 } as const;

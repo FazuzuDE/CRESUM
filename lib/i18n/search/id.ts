@@ -508,6 +508,52 @@ export default {
     ],
   },
   equipment: {
+    'inclined-leg-press-machine': [
+      'Leg Press',
+      'mesin dorong kaki',
+      'legpress',
+    ],
+    'seated-leg-curl-machine': [
+      'Curl Tungkai Duduk',
+      'leg curl duduk',
+      'mesin paha belakang duduk',
+    ],
+    'leg-extension-machine': [
+      'Ekstensi Tungkai',
+      'mesin paha depan',
+      'luruskan lutut mesin',
+    ],
+    'lying-leg-curl-machine': [
+      'Curl Tungkai Berbaring',
+      'leg curl tengkurap',
+      'mesin paha belakang berbaring',
+    ],
+    'upright-exercise-bike': [
+      'Sepeda statis tegak',
+      'sepeda olahraga',
+      'bersepeda statis',
+    ],
+    'plate-loaded-seated-chest-press-machine': [
+      'Chest Press Mesin',
+      'mesin dorong dada',
+      'chest press duduk',
+    ],
+    'selectorized-shoulder-press-machine': [
+      'Shoulder Press Mesin',
+      'mesin dorong bahu',
+      'shoulder press duduk mesin',
+    ],
+    'plate-loaded-shoulder-press-machine': [
+      'Shoulder press satu lengan di mesin pelat beban',
+      'single arm plate loaded shoulder press',
+      'shoulder press satu tangan mesin pelat',
+      'press bahu unilateral mesin piringan',
+    ],
+    'plate-loaded-high-row-machine': [
+      'High Row Mesin',
+      'mesin dayung atas',
+      'high row duduk',
+    ],
     'open-high-pulley-tower': ['Menara kabel terbuka dengan katrol atas'],
     'hack-squat-sled': ['Mesin hack squat'],
     'plate-loaded-v-squat-machine': ['Mesin V squat'],

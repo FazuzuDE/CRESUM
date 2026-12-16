@@ -500,6 +500,55 @@ export default {
     ],
   },
   equipment: {
+    'inclined-leg-press-machine': [
+      'Lábtolás',
+      'lábtoló',
+      'lábprés',
+      'lábtolások',
+    ],
+    'seated-leg-curl-machine': [
+      'Lábhajlítás ülve',
+      'ülő lábhajlítás',
+      'ülő combhajlító gép',
+    ],
+    'leg-extension-machine': [
+      'Combfeszítés gépen',
+      'lábnyújtás gépen',
+      'ülő térdnyújtás',
+      'combfeszítő gép',
+    ],
+    'lying-leg-curl-machine': [
+      'Lábhajlítás fekve',
+      'fekvő lábhajlítás',
+      'fekvő combhajlítás gépen',
+    ],
+    'upright-exercise-bike': [
+      'Egyenes ülésű szobakerékpár',
+      'szobabicikli',
+      'álló szobakerékpár',
+      'ülő szobabiciklizés',
+    ],
+    'plate-loaded-seated-chest-press-machine': [
+      'Mellnyomás gépen',
+      'ülő mellnyomó',
+      'mellkasnyomás gépen',
+      'gépes mellnyomás',
+    ],
+    'selectorized-shoulder-press-machine': [
+      'Vállból nyomás gépen',
+      'gépes vállnyomás',
+      'ülő vállprés gépen',
+    ],
+    'plate-loaded-shoulder-press-machine': [
+      'Egykezes vállból nyomás tárcsás gépen',
+      'egykaros tárcsás vállnyomás',
+      'egykezes gépi vállprés tárcsákkal',
+    ],
+    'plate-loaded-high-row-machine': [
+      'Magas evezés gépen',
+      'magas gépes húzás',
+      'magas mellkasi evezés gépen',
+    ],
     'open-high-pulley-tower': ['Nyitott felső csigás torony'],
     'hack-squat-sled': ['Hack-guggológép'],
     'plate-loaded-v-squat-machine': ['V-guggológép'],

@@ -286,4 +286,16 @@ export default {
     'Máquina de supino inclinado com anilhas',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'Máquina de supino declinado com anilhas',
+  'catalog.equipment.inclined-leg-press-machine': 'Leg press (45°)',
+  'catalog.equipment.seated-leg-curl-machine': 'Cadeira flexora',
+  'catalog.equipment.leg-extension-machine': 'Cadeira extensora',
+  'catalog.equipment.lying-leg-curl-machine': 'Mesa flexora',
+  'catalog.equipment.upright-exercise-bike': 'Bicicleta ergométrica vertical',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'Supino na máquina',
+  'catalog.equipment.selectorized-shoulder-press-machine':
+    'Desenvolvimento na máquina',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'Desenvolvimento unilateral na máquina de anilhas',
+  'catalog.equipment.plate-loaded-high-row-machine': 'Remada alta na máquina',
 } as const;

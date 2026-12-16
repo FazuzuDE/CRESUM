@@ -267,4 +267,17 @@ export default {
     'Plaka ağırlıklı eğimli göğüs pres makinesi',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'Plaka ağırlıklı aşağı eğimli göğüs pres makinesi',
+  'catalog.equipment.inclined-leg-press-machine': 'Bacak press (45°)',
+  'catalog.equipment.seated-leg-curl-machine': 'Oturarak bacak bükme',
+  'catalog.equipment.leg-extension-machine': 'Makinede bacak açışı',
+  'catalog.equipment.lying-leg-curl-machine': 'Yatarak bacak bükme',
+  'catalog.equipment.upright-exercise-bike': 'Dik kondisyon bisikleti',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'Makinede göğüs itişi',
+  'catalog.equipment.selectorized-shoulder-press-machine':
+    'Makinede omuz press',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'Plaka yüklemeli makinede tek kol omuz press',
+  'catalog.equipment.plate-loaded-high-row-machine':
+    'Makinede yüksek kürek çekişi',
 } as const;

@@ -464,6 +464,39 @@ export default {
     ],
   },
   equipment: {
+    'inclined-leg-press-machine': ['leg press', 'pressa gambe'],
+    'seated-leg-curl-machine': ['Leg curl da seduti', 'leg curl seduto'],
+    'leg-extension-machine': ['leg extension', 'estensioni gambe'],
+    'lying-leg-curl-machine': [
+      'Leg curl da sdraiati',
+      'leg curl sdraiato',
+      'leg curl prono',
+    ],
+    'upright-exercise-bike': [
+      'Cyclette verticale',
+      'cyclette',
+      'bici da camera',
+    ],
+    'plate-loaded-seated-chest-press-machine': [
+      'Chest press alla macchina',
+      'chest press macchina',
+      'pressa petto',
+    ],
+    'selectorized-shoulder-press-machine': [
+      'Shoulder press alla macchina',
+      'shoulder press macchina',
+    ],
+    'plate-loaded-shoulder-press-machine': [
+      'Shoulder press a un braccio alla macchina a dischi',
+      'shoulder press unilaterale a dischi',
+      'spinte spalle un braccio macchina a dischi',
+      'press spalla un braccio plate loaded',
+    ],
+    'plate-loaded-high-row-machine': [
+      'Rematore alto alla macchina',
+      'high row macchina',
+      'rematore alto macchina',
+    ],
     'open-high-pulley-tower': ['Torre aperta con puleggia alta'],
     'hack-squat-sled': ['Macchina per hack squat'],
     'plate-loaded-v-squat-machine': ['Macchina per V squat'],

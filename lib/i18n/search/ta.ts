@@ -486,6 +486,45 @@ export default {
     ],
   },
   equipment: {
+    'inclined-leg-press-machine': ['லெக் பிரஸ்', 'கால் பிரஸ் மெஷின்', 'leg press'],
+    'seated-leg-curl-machine': [
+      'அமர்ந்து கால் மடக்கல்',
+      'சீட்டட் லெக் கர்ல்',
+      'seated leg curl',
+    ],
+    'leg-extension-machine': ['கால் நீட்டல்', 'லெக் எக்ஸ்டென்ஷன்', 'leg extension'],
+    'lying-leg-curl-machine': [
+      'குப்புறப் படுத்துக் கால் மடக்கல்',
+      'லையிங் லெக் கர்ல்',
+      'lying leg curl',
+    ],
+    'upright-exercise-bike': [
+      'நிலையான உடற்பயிற்சி சைக்கிள்',
+      'ஜிம் சைக்கிள்',
+      'ஸ்டேஷனரி பைக்',
+      'stationary bike',
+    ],
+    'plate-loaded-seated-chest-press-machine': [
+      'இயந்திர மார்பு பிரஸ்',
+      'செஸ்ட் பிரஸ் மெஷின்',
+      'machine chest press',
+    ],
+    'selectorized-shoulder-press-machine': [
+      'இயந்திர தோள் பிரஸ்',
+      'ஷோல்டர் பிரஸ் மெஷின்',
+      'machine shoulder press',
+    ],
+    'plate-loaded-shoulder-press-machine': [
+      'எடைத் தட்டுகள் பொருத்தும் இயந்திரத்தில் ஒற்றைக்கை தோள் அழுத்தம்',
+      'சிங்கிள் ஆர்ம் பிளேட் லோடட் ஷோல்டர் பிரஸ்',
+      'எடைத் தட்டு இயந்திரம் ஒருகை தோள் பிரஸ்',
+      'ஒற்றைக்கை பிளேட் தோள் அழுத்தம்',
+    ],
+    'plate-loaded-high-row-machine': [
+      'இயந்திர ஹை ரோ',
+      'ஹை ரோ மெஷின்',
+      'machine high row',
+    ],
     'open-high-pulley-tower': ['மேல்க் கப்பியுள்ள திறந்த கேபிள் கோபுரம்'],
     'hack-squat-sled': ['ஹாக் ஸ்குவாட் இயந்திரம்'],
     'plate-loaded-v-squat-machine': ['வி ஸ்குவாட் இயந்திரம்'],

@@ -295,4 +295,17 @@ export default {
     'Μηχάνημα επικλινών πιέσεων στήθους με δίσκους',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'Μηχάνημα κατακλινών πιέσεων στήθους με δίσκους',
+  'catalog.equipment.inclined-leg-press-machine': 'Πρέσα ποδιών (45°)',
+  'catalog.equipment.seated-leg-curl-machine': 'Καθιστές κάμψεις γονάτων',
+  'catalog.equipment.leg-extension-machine': 'Εκτάσεις γονάτων',
+  'catalog.equipment.lying-leg-curl-machine': 'Ξαπλωτές κάμψεις γονάτων',
+  'catalog.equipment.upright-exercise-bike': 'Όρθιο στατικό ποδήλατο',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'Πιέσεις στήθους σε μηχάνημα',
+  'catalog.equipment.selectorized-shoulder-press-machine':
+    'Πιέσεις ώμων σε μηχάνημα',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'Πίεση ώμων με ένα χέρι σε μηχάνημα με δίσκους',
+  'catalog.equipment.plate-loaded-high-row-machine':
+    'Ψηλή κωπηλατική σε μηχάνημα',
 } as const;

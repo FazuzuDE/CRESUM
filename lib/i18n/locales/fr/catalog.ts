@@ -288,4 +288,16 @@ export default {
     'Presse pectorale inclinée à disques',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'Presse pectorale déclinée à disques',
+  'catalog.equipment.inclined-leg-press-machine': 'Presse à cuisses à 45°',
+  'catalog.equipment.seated-leg-curl-machine': 'Leg curl assis',
+  'catalog.equipment.leg-extension-machine': 'Machine à extensions des jambes',
+  'catalog.equipment.lying-leg-curl-machine': 'Leg curl allongé',
+  'catalog.equipment.upright-exercise-bike': 'Vélo d’appartement vertical',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'Presse pectorale assise à disques',
+  'catalog.equipment.selectorized-shoulder-press-machine':
+    'Presse à épaules à pile de poids',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'Presse à épaules à disques',
+  'catalog.equipment.plate-loaded-high-row-machine': 'Tirage haut à disques',
 } as const;

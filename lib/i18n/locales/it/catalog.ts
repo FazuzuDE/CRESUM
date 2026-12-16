@@ -285,4 +285,18 @@ export default {
     'Chest press inclinata a dischi',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'Chest press declinata a dischi',
+  'catalog.equipment.inclined-leg-press-machine': 'Pressa per gambe a 45°',
+  'catalog.equipment.seated-leg-curl-machine':
+    'Macchina per leg curl da seduti',
+  'catalog.equipment.leg-extension-machine': 'Macchina per leg extension',
+  'catalog.equipment.lying-leg-curl-machine':
+    'Macchina per leg curl da sdraiati',
+  'catalog.equipment.upright-exercise-bike': 'Cyclette verticale',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'Chest press da seduti a dischi',
+  'catalog.equipment.selectorized-shoulder-press-machine':
+    'Shoulder press con pacco pesi',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'Shoulder press a dischi',
+  'catalog.equipment.plate-loaded-high-row-machine': 'High row a dischi',
 } as const;

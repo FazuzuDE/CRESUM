@@ -585,6 +585,59 @@ export default {
   },
 
   equipment: {
+    'inclined-leg-press-machine': [
+      'लेग प्रेस',
+      'लेगप्रेस',
+      'पैर प्रेस मशीन',
+      'legpress',
+    ],
+    'seated-leg-curl-machine': [
+      'सीटेड लेग कर्ल',
+      'सीटेड हैमस्ट्रिंग कर्ल',
+      'बैठकर लेग कर्ल',
+      'seated hamstring curl',
+    ],
+    'leg-extension-machine': [
+      'लेग एक्सटेंशन',
+      'लेग एक्सटेंशन मशीन',
+      'घुटने सीधे करने की मशीन',
+      'leg extension machine',
+    ],
+    'lying-leg-curl-machine': [
+      'लाइंग लेग कर्ल',
+      'लाइंग हैमस्ट्रिंग कर्ल',
+      'लेटकर लेग कर्ल',
+      'lying hamstring curl',
+    ],
+    'upright-exercise-bike': [
+      'सीधी स्थिर व्यायाम साइकिल',
+      'एक्सरसाइज़ बाइक',
+      'स्टेशनरी बाइक',
+    ],
+    'plate-loaded-seated-chest-press-machine': [
+      'मशीन चेस्ट प्रेस',
+      'चेस्ट प्रेस मशीन',
+      'छाती प्रेस मशीन',
+      'chest ki machine',
+    ],
+    'selectorized-shoulder-press-machine': [
+      'मशीन शोल्डर प्रेस',
+      'शोल्डर प्रेस मशीन',
+      'कंधे की प्रेस मशीन',
+      'shoulder ki machine',
+    ],
+    'plate-loaded-shoulder-press-machine': [
+      'प्लेट वाली मशीन पर एक हाथ से शोल्डर प्रेस',
+      'सिंगल आर्म प्लेट लोडेड शोल्डर प्रेस',
+      'एक हाथ शोल्डर प्रेस प्लेट मशीन',
+      'एक तरफ प्लेट वाला शोल्डर प्रेस',
+    ],
+    'plate-loaded-high-row-machine': [
+      'मशीन हाई रो',
+      'हाई रो मशीन',
+      'मशीन पर हाई रो',
+      'high row machine',
+    ],
     'open-high-pulley-tower': ['ऊपरी पुली वाला खुला केबल टावर'],
     'hack-squat-sled': ['हैक स्क्वाट मशीन'],
     'plate-loaded-v-squat-machine': ['वी-स्क्वाट मशीन'],

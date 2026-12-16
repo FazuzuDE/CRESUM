@@ -222,4 +222,13 @@ export default {
     '掛片式上斜推胸機',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     '掛片式下斜推胸機',
+  'catalog.equipment.inclined-leg-press-machine': '腿推 (45°)',
+  'catalog.equipment.seated-leg-curl-machine': '坐姿腿彎舉',
+  'catalog.equipment.leg-extension-machine': '腿部伸展',
+  'catalog.equipment.lying-leg-curl-machine': '趴姿腿彎舉',
+  'catalog.equipment.upright-exercise-bike': '直立式健身車',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine': '機械式胸推',
+  'catalog.equipment.selectorized-shoulder-press-machine': '機械式肩推',
+  'catalog.equipment.plate-loaded-shoulder-press-machine': '掛片器械單臂肩推',
+  'catalog.equipment.plate-loaded-high-row-machine': '高位划船機',
 } as const;

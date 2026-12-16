@@ -292,4 +292,16 @@ export default {
     'Máquina de supino inclinado com discos',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'Máquina de supino declinado com discos',
+  'catalog.equipment.inclined-leg-press-machine': 'Prensa de pernas (45°)',
+  'catalog.equipment.seated-leg-curl-machine': 'Flexão de pernas sentado',
+  'catalog.equipment.leg-extension-machine': 'Extensão de pernas na máquina',
+  'catalog.equipment.lying-leg-curl-machine': 'Flexão de pernas deitado',
+  'catalog.equipment.upright-exercise-bike': 'Bicicleta estática vertical',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'Press de peito na máquina',
+  'catalog.equipment.selectorized-shoulder-press-machine':
+    'Press de ombros na máquina',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'Press de ombro a um braço na máquina de discos',
+  'catalog.equipment.plate-loaded-high-row-machine': 'Remada alta na máquina',
 } as const;

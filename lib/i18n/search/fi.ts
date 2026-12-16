@@ -660,6 +660,58 @@ export default {
     ],
   },
   equipment: {
+    'inclined-leg-press-machine': [
+      'Jalkaprässi',
+      'jalkaprässilaite',
+      'prässi jaloilla',
+      'leg press',
+    ],
+    'seated-leg-curl-machine': [
+      'Polven koukistus istuen',
+      'takareisikoukistus istuen',
+      'istuen tehtävä takareisikääntö',
+      'seated leg curl',
+    ],
+    'leg-extension-machine': [
+      'Polven ojennus laitteessa',
+      'reiden ojennus',
+      'etureisilaite',
+      'leg extension',
+    ],
+    'lying-leg-curl-machine': [
+      'Polven koukistus maaten',
+      'takareisikoukistus maaten',
+      'maaten tehtävä takareisikääntö',
+      'lying leg curl',
+    ],
+    'upright-exercise-bike': [
+      'Kuntopyöräily',
+      'kuntopyörä',
+      'kuntopyörällä polkeminen',
+      'stationary bike',
+    ],
+    'plate-loaded-seated-chest-press-machine': [
+      'Rintapunnerrus laitteessa',
+      'rintaprässi',
+      'istuen tehtävä rintapunnerrus',
+    ],
+    'selectorized-shoulder-press-machine': [
+      'Pystypunnerrus laitteessa',
+      'olkapääpunnerrus laitteessa',
+      'pystypunnerruslaite',
+    ],
+    'plate-loaded-shoulder-press-machine': [
+      'Yhden käden pystypunnerrus levypainolaitteessa',
+      'yhden käden hartiapunnerrus levypainoilla',
+      'levypaino pystypunnerrus yhdellä kädellä',
+      'yhden käden plate loaded shoulder press',
+    ],
+    'plate-loaded-high-row-machine': [
+      'Yläsoutu laitteessa',
+      'yläsoutulaite',
+      'korkea laitesoutu',
+      'machine high row',
+    ],
     'open-high-pulley-tower': ['Avoin ylätaljatorni'],
     'hack-squat-sled': ['Hack-kyykkylaite'],
     'plate-loaded-v-squat-machine': ['V-kyykkylaite'],

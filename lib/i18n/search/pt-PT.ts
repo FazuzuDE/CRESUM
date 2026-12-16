@@ -524,6 +524,52 @@ export default {
     ],
   },
   equipment: {
+    'inclined-leg-press-machine': [
+      'Prensa de pernas',
+      'leg press',
+      'prensa de pernas na máquina',
+    ],
+    'seated-leg-curl-machine': [
+      'Flexão de pernas sentado',
+      'curl femoral sentado',
+      'flexora sentado',
+    ],
+    'leg-extension-machine': [
+      'Extensão de pernas na máquina',
+      'extensora',
+      'extensão de joelhos na máquina',
+    ],
+    'lying-leg-curl-machine': [
+      'Flexão de pernas deitado',
+      'curl femoral deitado',
+      'flexora deitado',
+    ],
+    'upright-exercise-bike': [
+      'Bicicleta estática vertical',
+      'bicicleta de ginásio',
+      'bicicleta estática',
+    ],
+    'plate-loaded-seated-chest-press-machine': [
+      'Press de peito na máquina',
+      'supino na máquina',
+      'chest press',
+    ],
+    'selectorized-shoulder-press-machine': [
+      'Press de ombros na máquina',
+      'press vertical na máquina',
+      'máquina de ombros',
+    ],
+    'plate-loaded-shoulder-press-machine': [
+      'Press de ombro a um braço na máquina de discos',
+      'press de ombros unilateral na máquina de discos',
+      'press de ombro um braço com discos',
+      'shoulder press a um braço em máquina com discos',
+    ],
+    'plate-loaded-high-row-machine': [
+      'Remada alta na máquina',
+      'remada máquina de alavanca alta',
+      'high row',
+    ],
     'open-high-pulley-tower': ['Torre aberta com polia superior'],
     'hack-squat-sled': ['Máquina de agachamento hack'],
     'plate-loaded-v-squat-machine': ['Máquina de agachamento em V'],

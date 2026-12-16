@@ -281,4 +281,16 @@ export default {
     'Справа са плочама за коси потисак за груди',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'Справа са плочама за потисак за груди под негативним нагибом',
+  'catalog.equipment.inclined-leg-press-machine': 'Потисак ногама (45°)',
+  'catalog.equipment.seated-leg-curl-machine': 'Прегиб ногу седећи',
+  'catalog.equipment.leg-extension-machine': 'Опружање ногу на справи',
+  'catalog.equipment.lying-leg-curl-machine': 'Прегиб ногу лежећи',
+  'catalog.equipment.upright-exercise-bike': 'Усправни собни бицикл',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'Потисак за груди на справи',
+  'catalog.equipment.selectorized-shoulder-press-machine':
+    'Потисак за рамена на справи',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'Једноручни потисак за раме на справи с плочастим теговима',
+  'catalog.equipment.plate-loaded-high-row-machine': 'Високо веслање на справи',
 } as const;

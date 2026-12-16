@@ -287,4 +287,20 @@ export default {
     'Тренажер для жиму від грудей під кутом вгору з дисками',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'Тренажер для жиму від грудей під кутом вниз з дисками',
+  'catalog.equipment.inclined-leg-press-machine':
+    'Тренажер для жиму ногами під кутом 45°',
+  'catalog.equipment.seated-leg-curl-machine':
+    'Тренажер для згинання ніг сидячи',
+  'catalog.equipment.leg-extension-machine': 'Тренажер для розгинання ніг',
+  'catalog.equipment.lying-leg-curl-machine':
+    'Тренажер для згинання ніг лежачи',
+  'catalog.equipment.upright-exercise-bike': 'Вертикальний велотренажер',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'Важільний тренажер для жиму від грудей сидячи',
+  'catalog.equipment.selectorized-shoulder-press-machine':
+    'Тренажер для жиму на плечі з вантажним блоком',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'Тренажер для жиму на плечі з дисками',
+  'catalog.equipment.plate-loaded-high-row-machine':
+    'Важільний тренажер для високої тяги',
 } as const;

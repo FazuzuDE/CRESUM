@@ -287,4 +287,17 @@ export default {
     'Schuin oplopende borstpers met gewichtsschijven',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'Schuin aflopende borstpers met gewichtsschijven',
+  'catalog.equipment.inclined-leg-press-machine': '45°-legpress',
+  'catalog.equipment.seated-leg-curl-machine': 'Zittende legcurlmachine',
+  'catalog.equipment.leg-extension-machine': 'Legextensionmachine',
+  'catalog.equipment.lying-leg-curl-machine': 'Liggende legcurlmachine',
+  'catalog.equipment.upright-exercise-bike': 'Rechtopstaande hometrainer',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'Zittende borstpers met gewichtsschijven',
+  'catalog.equipment.selectorized-shoulder-press-machine':
+    'Schouderpers met gewichtsstapel',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'Schouderpers met gewichtsschijven',
+  'catalog.equipment.plate-loaded-high-row-machine':
+    'Hoge roeimachine met gewichtsschijven',
 } as const;

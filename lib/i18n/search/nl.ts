@@ -561,6 +561,54 @@ export default {
     ],
   },
   equipment: {
+    'inclined-leg-press-machine': [
+      'Beendrukken op machine',
+      'legpress',
+      'leg press',
+      'beenpers',
+    ],
+    'seated-leg-curl-machine': [
+      'Zittende leg curl',
+      'zittende hamstringcurl',
+      'seated leg curl',
+    ],
+    'leg-extension-machine': [
+      'Beenstrekken op machine',
+      'leg extension',
+      'beenstrekker',
+    ],
+    'lying-leg-curl-machine': [
+      'Liggende leg curl',
+      'liggende hamstringcurl',
+      'lying leg curl',
+    ],
+    'upright-exercise-bike': [
+      'Hometrainer (rechtop)',
+      'hometrainer',
+      'trainingsfiets',
+      'stationair fietsen',
+    ],
+    'plate-loaded-seated-chest-press-machine': [
+      'Borstdrukken op machine',
+      'borstpers',
+      'chest press machine',
+    ],
+    'selectorized-shoulder-press-machine': [
+      'Schouderdrukken op machine',
+      'schouderpers',
+      'shoulder press machine',
+    ],
+    'plate-loaded-shoulder-press-machine': [
+      'Schouderdrukken met één arm op een schijvenmachine',
+      'eenarmige shoulder press plate loaded',
+      'schouderdruk een arm met schijven',
+      'unilaterale schouderpress schijvenmachine',
+    ],
+    'plate-loaded-high-row-machine': [
+      'Hoog roeien op machine',
+      'high row machine',
+      'hoge roeimachine',
+    ],
     'open-high-pulley-tower': ['Open kabeltoren met hoge katrol'],
     'hack-squat-sled': ['Hack squat-toestel'],
     'plate-loaded-v-squat-machine': ['V-squat-toestel'],

@@ -280,4 +280,17 @@ export default {
     'Schrägbrustpresse mit Gewichtsscheiben',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'Negativ-Brustpresse mit Gewichtsscheiben',
+  'catalog.equipment.inclined-leg-press-machine': '45°-Beinpresse',
+  'catalog.equipment.seated-leg-curl-machine': 'Beinbeuger sitzend',
+  'catalog.equipment.leg-extension-machine': 'Beinstrecker',
+  'catalog.equipment.lying-leg-curl-machine': 'Beinbeuger liegend',
+  'catalog.equipment.upright-exercise-bike': 'Aufrechtes Ergometer',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'Brustpresse mit Gewichtsscheiben',
+  'catalog.equipment.selectorized-shoulder-press-machine':
+    'Schulterpresse mit Gewichtsblock',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'Schulterpresse mit Gewichtsscheiben',
+  'catalog.equipment.plate-loaded-high-row-machine':
+    'High-Row-Maschine mit Gewichtsscheiben',
 } as const;

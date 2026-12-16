@@ -283,4 +283,16 @@ export default {
     'Kotúčový stroj na tlaky na hrudník na kladnom sklone',
   'catalog.equipment.plate-loaded-decline-chest-press-machine':
     'Kotúčový stroj na tlaky na hrudník na zápornom sklone',
+  'catalog.equipment.inclined-leg-press-machine': 'Leg press (45°)',
+  'catalog.equipment.seated-leg-curl-machine': 'Zakopávanie v sede',
+  'catalog.equipment.leg-extension-machine': 'Predkopávanie na stroji',
+  'catalog.equipment.lying-leg-curl-machine': 'Zakopávanie v ľahu',
+  'catalog.equipment.upright-exercise-bike': 'Vzpriamený stacionárny bicykel',
+  'catalog.equipment.plate-loaded-seated-chest-press-machine':
+    'Tlak na hrudník na stroji',
+  'catalog.equipment.selectorized-shoulder-press-machine':
+    'Tlak na ramená na stroji',
+  'catalog.equipment.plate-loaded-shoulder-press-machine':
+    'Tlak nad hlavu jednou rukou na kotúčovom stroji',
+  'catalog.equipment.plate-loaded-high-row-machine': 'Vysoké príťahy na stroji',
 } as const;

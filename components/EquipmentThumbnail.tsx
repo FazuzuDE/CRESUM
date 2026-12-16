@@ -16,6 +16,16 @@ const wordmarks: Readonly<Record<string, WordmarkPlacement>> = {
     stroke: '#e4e6e8',
     strokeWidth: 3.7,
   },
+  'lying-leg-curl-machine': {
+    matrix: [0.52, 0, 0, 0.52, 253.68, 92.76],
+    stroke: '#d5d9dc',
+    strokeWidth: 3.7,
+  },
+  'plate-loaded-high-row-machine': {
+    matrix: [0, -0.42, 0.42, 0, 201.96, 373.22],
+    stroke: '#d5d9dc',
+    strokeWidth: 3.7,
+  },
 };
 
 export function equipmentWordmark(id: string): WordmarkPlacement | undefined {
