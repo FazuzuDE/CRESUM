@@ -3,6 +3,10 @@ import {
   needsIcelandicDateFallback,
 } from './i18n/icelandic-formats';
 import {
+  formatBelarusianDateFallback,
+  needsBelarusianDateFallback,
+} from './i18n/belarusian-formats';
+import {
   formatAlbanianDateFallback,
   needsAlbanianDateFallback,
 } from './i18n/albanian-formats';
@@ -41,6 +45,11 @@ export function projectDatePicker(
           needsIcelandicDateFallback()
         )
           return formatIcelandicDateFallback(date, { month: 'long' });
+        if (
+          (locale === 'be' || locale === 'be-BY') &&
+          needsBelarusianDateFallback()
+        )
+          return formatBelarusianDateFallback(date, { month: 'long' });
         return (locale === 'sq' || locale === 'sq-AL') &&
           needsAlbanianDateFallback()
           ? formatAlbanianDateFallback(date, { month: 'long' })

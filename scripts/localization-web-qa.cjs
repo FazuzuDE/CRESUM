@@ -319,6 +319,7 @@ async function main() {
         const latvian = locale === 'lv';
         const albanian = locale === 'sq';
         const icelandic = locale === 'is';
+        const belarusian = locale === 'be';
         const portuguese = locale === 'pt-PT' || locale === 'pt-BR';
         const regionalLocale =
           bokmal ||
@@ -333,6 +334,7 @@ async function main() {
           latvian ||
           albanian ||
           icelandic ||
+          belarusian ||
           lithuanian ||
           slovenian ||
           bulgarian;
@@ -587,6 +589,7 @@ async function main() {
               latvian ||
               albanian ||
               icelandic ||
+              belarusian ||
               lithuanian ||
               slovenian
             ) {
@@ -604,6 +607,7 @@ async function main() {
                 result[
                   (albanian ? 'albanian' : 'icelandic') + 'DeviceLanguage'
                 ] = true;
+              else if (belarusian) result.belarusianDeviceLanguage = true;
               else if (lithuanian) result.lithuanianDeviceLanguage = true;
               else if (bulgarian) result.bulgarianDeviceLanguage = true;
               else result.slovakDeviceLanguage = true;
@@ -979,6 +983,7 @@ async function main() {
               latvian ||
               albanian ||
               icelandic ||
+              belarusian ||
               lithuanian
             ) {
               await page.reload();
@@ -998,6 +1003,8 @@ async function main() {
                   (albanian ? 'albanian' : 'icelandic') +
                     'SettingsSelectionPersists'
                 ] = true;
+              else if (belarusian)
+                result.belarusianSettingsSelectionPersists = true;
               else if (lithuanian)
                 result.lithuanianSettingsSelectionPersists = true;
               else if (bulgarian)
@@ -1143,7 +1150,7 @@ async function main() {
                                   ],
                                   ['跑步機', 'treadmill-walking'],
                                 ];
-              const localizedQueries = serbian
+              let localizedQueries = serbian
                 ? [
                     ['мртво дизање', 'barbell-deadlift'],
                     ['mrtvo dizanje', 'barbell-deadlift'],
@@ -1215,6 +1222,12 @@ async function main() {
                                 ],
                               ]
                             : queries;
+              if (belarusian)
+                localizedQueries = [
+                  'barbell-deadlift',
+                  'bodyweight-squat',
+                  'bodyweight-floor-reverse-crunch',
+                ].map((id) => [aliases.be.exercise[id][0], id]);
               for (const [term, exercise] of localizedQueries) {
                 await query.fill(term);
                 await page
@@ -1240,6 +1253,7 @@ async function main() {
                 result[
                   (albanian ? 'albanian' : 'icelandic') + 'OfflineSearch'
                 ] = true;
+              else if (belarusian) result.belarusianOfflineSearch = true;
               else if (lithuanian) result.lithuanianOfflineSearch = true;
               else if (bulgarian) result.bulgarianOfflineSearch = true;
               else if (slovak) result.slovakOfflineSearch = true;
@@ -1574,6 +1588,7 @@ async function main() {
               'lv',
               'sq',
               'is',
+              'be',
               'sl',
             ].includes(locale)
               ? 62.5
@@ -1596,6 +1611,7 @@ async function main() {
               latvian ||
               albanian ||
               icelandic ||
+              belarusian ||
               lithuanian) &&
             width === 390;
           const weightInput =
@@ -1627,6 +1643,7 @@ async function main() {
                 latvian ||
                 albanian ||
                 icelandic ||
+                belarusian ||
                 lithuanian) &&
                 asciiDigitCase
                 ? '62.5'
@@ -1646,6 +1663,7 @@ async function main() {
             else if (latvian) result.latvianInput = input;
             else if (albanian || icelandic)
               result[(albanian ? 'albanian' : 'icelandic') + 'Input'] = input;
+            else if (belarusian) result.belarusianInput = input;
             else if (lithuanian) result.lithuanianInput = input;
             else if (bulgarian) result.bulgarianInput = input;
             else result.portugueseInput = input;
@@ -2017,7 +2035,8 @@ async function main() {
             taiwan ||
             portuguese ||
             albanian ||
-            icelandic
+            icelandic ||
+            belarusian
           ) {
             await button('home.openCalendar').click();
             if (portuguese) {
@@ -2034,7 +2053,7 @@ async function main() {
                 .waitFor();
               result.portugueseCalendar = true;
             }
-            if (albanian || icelandic) {
+            if (albanian || icelandic || belarusian) {
               const formatted = formatDate(
                 locale,
                 await page.evaluate(() => Date.now()),
@@ -2046,8 +2065,13 @@ async function main() {
               await page
                 .getByRole('heading', { name: formatted, exact: true })
                 .waitFor();
-              result[(albanian ? 'albanian' : 'icelandic') + 'Calendar'] =
-                formatted;
+              result[
+                (belarusian
+                  ? 'belarusian'
+                  : albanian
+                    ? 'albanian'
+                    : 'icelandic') + 'Calendar'
+              ] = formatted;
             }
             const previousMonth = button('calendar.previous');
             const nextMonth = button('calendar.next');

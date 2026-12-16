@@ -70,7 +70,7 @@ export function createTranslator(
       });
       return (value: number) => formatter.format(value);
     });
-  if (locale === 'sq' || locale === 'is')
+  if (locale === 'sq' || locale === 'is' || locale === 'be')
     engine.services.formatter?.addCached(
       'number',
       (_, options) => (value: number) => formatNumber(locale, value, options),

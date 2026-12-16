@@ -166,6 +166,7 @@ const defaultLocales = (Object.keys(localeRegistry) as AppLocale[]).filter(
     locale !== 'lv' &&
     locale !== 'sq' &&
     locale !== 'is' &&
+    locale !== 'be' &&
     locale !== 'sl' &&
     locale !== 'lt' &&
     locale !== 'hu' &&
@@ -264,6 +265,8 @@ const icelandicCrossLocaleNames = new Map(
 );
 
 let icelandicDocuments: Map<string, SearchDocument> | undefined;
+const belarusianExact = buildSearchDocuments(['be']);
+let belarusianDocuments: Map<string, SearchDocument> | undefined;
 const albanianExact = buildSearchDocuments(['sq']);
 let albanianDocuments: Map<string, SearchDocument> | undefined;
 const estonianExact = buildSearchDocuments(['et']);
@@ -289,6 +292,12 @@ function searchDocumentsFor(locale: AppLocale) {
     return (icelandicDocuments ??= buildSearchDocuments([
       ...defaultLocales,
       'is',
+    ]));
+  }
+  if (locale === 'be') {
+    return (belarusianDocuments ??= buildSearchDocuments([
+      ...defaultLocales,
+      'be',
     ]));
   }
   if (locale === 'sq') {
@@ -416,6 +425,11 @@ export function exerciseSearchScore(
       best = Math.max(best, 1000.5);
     if (locale === 'is' && icelandicExact.get(id)?.names.values.includes(value))
       best = Math.max(best, 1000.5);
+    if (
+      locale === 'be' &&
+      belarusianExact.get(id)?.names.values.includes(value)
+    )
+      best = Math.max(best, 1000.5);
     if (locale === 'sq' && albanianExact.get(id)?.names.values.includes(value))
       best = Math.max(best, 1000.5);
     if (locale === 'lv' && latvianExact.get(id)?.names.values.includes(value))
@@ -472,6 +486,11 @@ export function exerciseSearchScore(
   // Exact Latvian terms are available in other interfaces without displacing existing matches.
   if (!best && id && locale !== 'lv') {
     const exactNames = latvianExact.get(id)?.names.values;
+    if (query.values.some((value) => exactNames?.includes(value))) return 1;
+  }
+  // Exact Belarusian matches don't displace existing positive scores.
+  if (!best && id && locale !== 'be') {
+    const exactNames = belarusianExact.get(id)?.names.values;
     if (query.values.some((value) => exactNames?.includes(value))) return 1;
   }
   // Albanian exact queries can find a missing match in another UI, but cannot

@@ -432,6 +432,20 @@ import lvProgress from './locales/lv/progress';
 import lvSharing from './locales/lv/sharing';
 import lvTechniqueContent from './locales/lv/technique-content';
 import lvWorkout from './locales/lv/workout';
+import beCatalog from './locales/be/catalog';
+import beCommon from './locales/be/common';
+import beEditor from './locales/be/editor';
+import beEquipment from './locales/be/equipment';
+import beHistory from './locales/be/history';
+import beHome from './locales/be/home';
+import beLibrary from './locales/be/library';
+import beOnboarding from './locales/be/onboarding';
+import beProfile from './locales/be/profile';
+import beProgramTechnique from './locales/be/program-technique';
+import beProgress from './locales/be/progress';
+import beSharing from './locales/be/sharing';
+import beTechniqueContent from './locales/be/technique-content';
+import beWorkout from './locales/be/workout';
 import sqCatalog from './locales/sq/catalog';
 import sqCommon from './locales/sq/common';
 import sqEditor from './locales/sq/editor';
@@ -1250,6 +1264,22 @@ const lv = {
   ...lvTechniqueContent,
   ...lvWorkout,
 };
+const be = {
+  ...beCatalog,
+  ...beCommon,
+  ...beEditor,
+  ...beEquipment,
+  ...beHistory,
+  ...beHome,
+  ...beLibrary,
+  ...beOnboarding,
+  ...beProfile,
+  ...beProgramTechnique,
+  ...beProgress,
+  ...beSharing,
+  ...beTechniqueContent,
+  ...beWorkout,
+};
 const sq = {
   ...sqCatalog,
   ...sqCommon,
@@ -1395,6 +1425,7 @@ export const catalogs = {
   lv,
   sq,
   is,
+  be,
   sl,
   lt,
   bg,
