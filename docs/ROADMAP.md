@@ -1,5 +1,21 @@
 # CRESUM — Development Roadmap
 
+## Competitive follow-up — approved 2026-12-16
+
+| Priority | Direction                                                     | Existing workstream extended                |
+| -------- | ------------------------------------------------------------- | ------------------------------------------- |
+| P0       | Universal data portability and Roadmap alignment              | CSV import, export, backup/restore          |
+| P1       | Additional-load availability across exercise types            | Exact equipment loads and exercise metadata |
+| P1       | Adaptive session duration and exercise count                  | Program builder and remaining-time estimate |
+| P1       | Select source of previous results                             | Previous performance and program baseline   |
+| P1       | Exclude atypical sets from analytics without deleting history | Shared analytics and record eligibility     |
+| P2       | Recovery widgets after HealthKit and Health Connect           | Integrations and modular widget board       |
+| P2       | Richer Wrapped animations, haptics and achievements           | Existing annual report and record feedback  |
+
+See [scope and acceptance criteria](COMPETITIVE_ROADMAP.md#follow-up--approved-2026-12-16).
+Extend existing implementations in focused PRs; these are approved
+requirements, not implementation or device acceptance claims.
+
 ## 2026-12-15 — Fixed widget sizes and touch editing
 
 Home and Progress now support a fixed widget grid and quick editing. Device QA remains open. Check drag, corner snapping, dismissal, scrolling, RTL, reduced motion and artwork fallback across light, dark and Lime Tempo on iOS and Android.
@@ -16,7 +32,7 @@ V4 adds a searchable metric gallery, independently configured instances and expa
 
 First implementation covers Home and Progress with independent layouts, optional gaps, a hidden widget gallery and responsive chart sizes. Device QA remains for gesture conflicts, large text, RTL, screen readers and theme changes during active workouts. Other screens remain unchanged.
 
-## P0 — Workout history CSV import
+## P0 — Universal workout data portability
 
 - Preview Hevy and Strong workout files, rejected rows and possible duplicates.
 - Match exercises, review skipped rows and duplicates, and confirm the
@@ -26,7 +42,11 @@ First implementation covers Home and Progress with independent layouts, optional
   iOS and Android devices.
 
 See [CSV history import](COMPETITIVE_ROADMAP.md#p0--csv-history-import).
-CSV export remains in [P1.4](COMPETITIVE_ROADMAP.md#p14-csv-export).
+CRESUM CSV export and re-import are now part of the same P0 workstream
+([existing export contract](COMPETITIVE_ROADMAP.md#p14-csv-export)).
+Extend the common pipeline for future adapters; verify supported-field
+roundtrips, format limitations and device acceptance. Full JSON backup/restore
+remains separate. No duplicate P1 export task.
 
 ## Competitive follow-up — approved 2026-12-12
 
@@ -129,7 +149,7 @@ existing P0–P3 gates without changing other approved queues. See
 
 ## Competitive development priorities — approved 2026-11-26
 
-Follow [the P0–P3 specification](COMPETITIVE_ROADMAP.md): P0 recovery, smoothness, fast entry and locked-phone timers; P1 RIR/RPE and double progression, historical notes/settings, records/comparison, CSV, plate/warm-up calculators and cardio; P2 HealthKit/Health Connect and watches; P3 GPS, AI and nutrition discovery. Keep existing localization and artwork PRs separate. Review existing implementations before each focused PR; P0 acceptance gates precede affected P1 work. This is not a release claim.
+Follow [the P0–P3 specification](COMPETITIVE_ROADMAP.md): P0 recovery, smoothness, fast entry and locked-phone timers; P1 RIR/RPE and double progression, historical notes/settings, records/comparison, plate/warm-up calculators and cardio; P2 HealthKit/Health Connect and watches; CSV portability is P0 as of 2026-12-16; P3 GPS, AI and nutrition discovery. Keep existing localization and artwork PRs separate. Review existing implementations before each focused PR; P0 acceptance gates precede affected P1 work. This is not a release claim.
 
 ## Multilingual search and contribution rule — approved 2026-11-17
 
