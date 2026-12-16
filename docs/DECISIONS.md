@@ -1,5 +1,18 @@
 # CRESUM Decision Log
 
+## 2026-12-16 — Competitive roadmap and universal data portability
+
+Owner approved P0 synchronization with universal workout import/export;
+P1 additional-load availability for all exercise types, adaptive duration
+and exercise count, previous-result source selection and reversible exclusion
+of atypical sets from analytics; P2 recovery widgets after HealthKit and
+Health Connect, and richer Wrapped motion, haptics and achievements.
+Consolidate existing CSV import and export under P0 (supersedes the P1.4
+priority in the 2026-12-13 entry). Extend existing program, history, analytics,
+widget and Wrapped implementations rather than duplicating them.
+See [scope and acceptance criteria](COMPETITIVE_ROADMAP.md#follow-up--approved-2026-12-16).
+Implementation and physical-device acceptance remain separate.
+
 ## 2026-12-16 — Check Expo compatibility before expensive CI
 
 The owner approved an Expo SDK 58 compatibility update after the Icelandic PR's

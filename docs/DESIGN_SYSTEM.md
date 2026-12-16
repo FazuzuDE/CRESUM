@@ -1,5 +1,16 @@
 # CRESUM Design System v1.0
 
+## Competitive interaction follow-up — approved 2026-12-16
+
+Use existing set-entry and plan controls for load availability, editable
+duration/count estimates and the selected prior-result source. Keep an
+excluded set visible in History and make its analytical exclusion and reversal
+explicit. Recovery widgets reuse the existing grid and themes; show unavailable
+or stale data instead of a misleading score. Wrapped motion and haptics support
+real achievements, remain nonblocking and respect Reduce Motion and
+accessibility. Exact layouts and feedback patterns remain for focused review.
+See [scope and acceptance criteria](COMPETITIVE_ROADMAP.md#follow-up--approved-2026-12-16).
+
 ## 2026-12-15 — Fixed widget sizes and touch editing
 
 Use four equal columns on Home and Progress. Sizes are width × height in cells, including internal gutters. A 1×1 square reserves the same space for artwork or a symbol. Support 4×1, 1×4, 2×2, 4×2 and 4×4 where the widget allows them. Open the full metric in a sheet. Show a minus control, a trailing resize corner and the current size while dragging. Respect reduced motion and RTL.

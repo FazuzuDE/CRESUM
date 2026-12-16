@@ -1,5 +1,24 @@
 # CRESUM — Product Definition
 
+## Competitive follow-up — approved 2026-12-16
+
+Users should be able to move supported workout history into and out of CRESUM
+with preview, explicit confirmation, duplicate protection, undo and clear
+format limitations. Use the existing CSV adapters and retain full JSON backup
+as a separate full-fidelity restore path. Verify whether added resistance
+applies to each exact exercise and distinguish added load from assistance.
+Plans should adapt proposed duration and exercise count to selected constraints
+and available evidence without silently changing work. Users may choose which
+comparable past result to reference and reversibly exclude atypical sets from
+analytics while preserving factual History.
+
+After consented HealthKit and Health Connect integration, offer optional
+recovery widgets using available data without fabricated recovery scores.
+Enhance private CRESUM Wrapped with meaningful motion, supported haptics and
+history-derived achievements, respecting accessibility and explicit sharing.
+See [scope and acceptance criteria](COMPETITIVE_ROADMAP.md#follow-up--approved-2026-12-16).
+These are requirements for focused follow-up, not shipped functionality.
+
 ## 2026-12-15 — Fixed widget sizes and touch editing
 
 Hold a dashboard card and release to choose a supported size immediately or open layout editing. Drag a card to reorder it, drag its lower corner to resize it, or tap to configure. The minus hides a widget. Save or cancel the draft independently on Home and Progress. Hold a metric for removal or metric settings. Tap it to inspect all values without reflow.

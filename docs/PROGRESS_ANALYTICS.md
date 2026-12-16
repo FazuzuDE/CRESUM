@@ -1,5 +1,16 @@
 # CRESUM Progress Analytics
 
+## Approved follow-up — reversible atypical-set exclusion (2026-12-16)
+
+The planned P1 exclusion is an explicit user choice independent of completion
+or numerical validity. Retain the performed set and its identity in History;
+make exclusion and reversal visible and recalculate affected derived views
+through shared eligibility. Preserve factual History totals and distinguish
+them from filtered analytical totals. Define durable metadata and
+backup/import/sync compatibility before implementation. This does not change
+the current eligibility rules below. See
+[acceptance criteria](COMPETITIVE_ROADMAP.md#p1--exclude-atypical-sets-from-analytics).
+
 Progress analytics are derived from completed `WorkoutSession` snapshots stored in the existing schema-v1 workout state. The projection is read-only: it does not rewrite History, migrate persistence, or reconstruct saved workouts from current templates or Exercise Library display metadata.
 
 ## Exercise identity and labels

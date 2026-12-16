@@ -1,5 +1,88 @@
 # Competitive development specification — approved 2026-11-26
 
+## Follow-up — approved 2026-12-16
+
+Extend existing workstreams; preserve Core gates. These are approved
+requirements, not shipped-feature or physical-device acceptance claims.
+
+### P0 — Universal workout data portability
+
+Consolidate the existing [CSV importer](#p0--csv-history-import) and
+[CSV export contract](#p14-csv-export) under P0. Hevy and Strong are the first
+third-party adapters; CRESUM CSV already supports export and re-import.
+Verify preview, explicit exercise mapping and skips, live duplicate checks,
+confirmed additive import, undo and analytics recalculation. Extend the same
+normalized pipeline for future sources with documented formats, unit/time-zone
+semantics, fixtures and disclosed unsupported fields. CRESUM CSV roundtrips
+must retain documented supported fields, not private notes or active sessions.
+Full JSON backup/restore remains the separate full-fidelity path. Test repeated
+imports, malformed input, kg/lb, original dates, undo after edits, cloud conflicts
+and iOS/Android file picker/share acceptance.
+
+### P1 — Additional-load availability across exercise types
+
+Extend exact equipment loads and canonical exercise metadata. Audit every
+catalog type and exact variant for whether additional resistance is applicable,
+including bodyweight, assisted, machine, free-weight, cable and timed/cardio
+entries. Distinguish added resistance, assistance, total/per-side load and
+not applicable; do not treat assistance as positive added weight or invent
+equipment availability. Reuse shared validation in entry, planning and
+progression; preserve legacy history and exact manual logging where supported.
+Test eligible and ineligible variants, zero load, kg/lb, backup and import.
+
+### P1 — Adaptive session duration and exercise count
+
+Extend the guided program builder and existing remaining-duration estimator.
+Adapt proposed exercise count and session duration to selected time budget,
+goals, experience, gym constraints, planned sets/rest and comparable recorded
+history where available. Distinguish estimates from actual time and disclose
+insufficient observations. Allow review and manual adjustment before
+acceptance; do not silently remove or rewrite current work. Recalculate after
+edits and test short/long budgets, supersets, cardio, missing history and
+changed equipment.
+
+### P1 — Select previous-result source
+
+Extend the existing previous matching workout and program-start comparison,
+not another history store. Allow an explicit source choice (for example
+latest comparable workout, program baseline or a selected prior comparable
+session), show source and date, and retain the current default until changed.
+Respect exact variant, set ordinal, set type, units, side semantics and
+completed comparable results. Missing data stays missing; no implicit changes
+to completed sets. Test substitutions, deload, imports and absent sources.
+
+### P1 — Exclude atypical sets from analytics
+
+Allow explicit exclusion and reinclusion of an atypical completed set without
+deleting or changing its performed weight, reps or history entry. Use stable
+workout/exercise/set identity and shared eligibility for affected analytics,
+records, progression and Wrapped; distinguish factual History totals from
+filtered analytics and disclose exclusions. No automatic outlier deletion,
+false record notifications or hidden changes. Define persistence, backup,
+import/export and supported sync compatibility before implementation.
+Test reversal, duplicate imports, drop segments, records and all-excluded
+series. See [Progress analytics](PROGRESS_ANALYTICS.md).
+
+### P2 — Recovery widgets after HealthKit and Health Connect
+
+After the existing [native health integration](#p21-apple-health-and-android-health-connect)
+and read permissions are accepted on signed iOS/Android builds, extend the
+modular Home/Progress gallery with optional recovery context from consented
+available signals. Show source, freshness, missing data and permission state;
+avoid fabricated scores or medical recovery claims. Respect revocation,
+offline Core, privacy, themes and widget dimensions. Exact metrics and visual
+design require focused review.
+
+### P2 — Wrapped motion, haptics and achievements
+
+Extend the existing annual report, card export and recognition workstreams.
+Use meaningful optional motion and supported haptic feedback for truthful
+history-derived milestones and annual achievements, with Reduce Motion,
+accessibility and user control. Retain year selection, local data and explicit
+export; no automatic sharing, commercial entitlement changes or false
+achievements after duplicate imports/corrections. Test sparse history, year
+rollover, repeat views, exclusions, reduced motion and physical devices.
+
 ## Follow-up — approved 2026-12-12
 
 Extend the existing workstreams below. This approval defines requirements,
@@ -414,6 +497,9 @@ measured strength; no false PR after import or ties. Test source consistency
 across History, Progress, Library and active workout.
 
 ### P1.4 CSV export
+
+**Priority updated 2026-12-16: P0** within universal data portability.
+The historical section number is retained for existing links.
 
 Profile → Backup & restore → Export workout history as CSV shares a local
 snapshot of completed workouts on iOS and Android and downloads it on web.
