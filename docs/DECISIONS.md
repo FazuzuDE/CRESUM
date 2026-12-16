@@ -1,5 +1,14 @@
 # CRESUM Decision Log
 
+## 2026-12-16 — Check Expo compatibility before expensive CI
+
+The owner approved an Expo SDK 58 compatibility update after the Icelandic PR's
+tests passed but Expo rejected eight package versions inherited from `develop`.
+Align only the versions reported by Expo; keep React Native unchanged. Run the
+online SDK preflight before opening future PRs and before CI's full test suite.
+Handle drift on unchanged `develop` in a separate maintenance PR; do not disable
+the compatibility check to ship a feature.
+
 ## 2026-12-16 — Four equipment tiles per row
 
 The owner selected the four-column equipment picker mockup. Use the same
