@@ -21,11 +21,16 @@ counters. Release/store publication remains a separate workflow.
 ## PR workflow
 
 1. Prepare the change on an isolated branch using the current version snapshot.
-2. Open a draft PR and obtain its actual number. Do not predict the next number:
+2. After `npm ci` on a fresh `develop` checkout, run `npm run deps:check` online
+   before opening a PR. If the unchanged base fails, fix the SDK compatibility
+   mismatch in a separate maintenance PR before publishing feature work. Limit
+   upgrades to versions Expo expects for the installed SDK; do not install
+   unrelated updates or bypass the gate.
+3. Open a draft PR and obtain its actual number. Do not predict the next number:
    GitHub shares the issue/PR number sequence.
-3. Run `npm run version:pr -- <actual-number>`. Commit package.json,
+4. Run `npm run version:pr -- <actual-number>`. Commit package.json,
    package-lock.json and app.json with the calculated normalized version.
-4. Run checks and make the PR ready after validation. Repeat for every PR,
+5. Run checks and make the PR ready after validation. Repeat for every PR,
    including documentation-only changes. A version-stamp commit uses the same
    PR number; commits do not independently increment the version.
 
@@ -36,6 +41,11 @@ checks the declared version's encoding and all four synchronized fields:
 package version, lock root version, lock root package version, and Expo version.
 Checks never write files or query GitHub. Version generation writes only these
 metadata fields and preserves dependency versions and native identities.
+
+`npm run check:preflight` runs the version guard and Expo's dependency check
+before TypeScript, lint and the full test suite, both locally and in CI. This
+still uses the online compatibility check; the early order avoids waiting for
+the full test suite to learn that Expo's SDK recommendations have changed.
 
 References:
 [SemVer format](https://semver.org/),
