@@ -278,4 +278,17 @@ export default {
   'catalog.equipment.plate-loaded-shoulder-press-machine':
     'Enarms skulderpres i maskine med vægtskiver',
   'catalog.equipment.plate-loaded-high-row-machine': 'Højt træk i romaskine',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'Omvendt hyperekstensionsmaskine med strop',
+  'catalog.equipment.sissy-squat-station': 'Sissy squat-stativ',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'Knælende leg curl-maskine med vægtskiver',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'Knælende kickback-maskine til balder',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'Donkey calf raise-maskine med vægtskiver',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'Siddende lægmaskine med vægtskiver',
+  'catalog.equipment.roman-chair': 'Rygstrækningsbænk',
+  'catalog.equipment.floor-landmine-attachment': 'Gulvbeslag til Landmine',
 } as const;

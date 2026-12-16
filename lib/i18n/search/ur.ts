@@ -696,6 +696,46 @@ export default {
     ],
   },
   equipment: {
+    'strap-reverse-hyper-machine': [
+      'بیلٹ والی الٹی بیک ایکسٹینشن',
+      'reverse hyper with strap',
+      'strap reverse hyper',
+    ],
+    'sissy-squat-station': [
+      'سِسی اسکواٹ بینچ',
+      'سیسی اسکواٹ مشین',
+      'sissy squat',
+      'sissy squat bench',
+    ],
+    'plate-loaded-kneeling-leg-curl-machine': [
+      'گھٹنے ٹیک کر پلیٹ والا ہیم اسٹرنگ کرل',
+      'نیلنگ لیگ کرل',
+      'kneeling leg curl',
+      'plate loaded kneeling hamstring curl',
+    ],
+    'kneeling-glute-kickback-station': [
+      'گھٹنے ٹیک کر ٹانگ پیچھے لے جانے کی مشین',
+      'گھٹنے پر گلوٹ کک بیک',
+      'kneeling glute kickback',
+      'kneeling hip extension machine',
+    ],
+    'plate-loaded-donkey-calf-machine': [
+      'جھک کر پلیٹ والی پنڈلی کی ورزش',
+      'donkey calf raise',
+      'plate loaded donkey calf raise',
+    ],
+    'plate-loaded-seated-calf-machine': [
+      'بیٹھ کر پلیٹ والی پنڈلی کی ورزش',
+      'بیٹھ کر ایڑیاں اٹھانا',
+      'seated calf raise',
+      'plate loaded seated calf raise',
+    ],
+    'roman-chair': ['رومن چیئر', 'roman chair bench', 'hyperextension bench'],
+    'floor-landmine-attachment': [
+      'باربل کا فرشی جوڑ',
+      'floor landmine',
+      'landmine pivot',
+    ],
     'inclined-leg-press-machine': [
       'لیگ پریس',
       'ٹانگوں کی پریس مشین',

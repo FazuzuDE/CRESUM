@@ -665,6 +665,50 @@ export default {
     ],
   },
   equipment: {
+    'strap-reverse-hyper-machine': [
+      'omvendt rygstræk med bælte',
+      'reverse hyper with strap',
+      'strap reverse hyper',
+    ],
+    'sissy-squat-station': [
+      'sissysquat stativ',
+      'sissy squat maskine',
+      'sissy squat',
+      'sissy squat bench',
+    ],
+    'plate-loaded-kneeling-leg-curl-machine': [
+      'lårcurl på knæ med skiver',
+      'knælende leg curl',
+      'kneeling leg curl',
+      'plate loaded kneeling hamstring curl',
+    ],
+    'kneeling-glute-kickback-station': [
+      'ballekick på knæ',
+      'knælende kickback',
+      'kneeling glute kickback',
+      'kneeling hip extension machine',
+    ],
+    'plate-loaded-donkey-calf-machine': [
+      'foroverbøjet læghævning med skiver',
+      'donkey calf raise',
+      'plate loaded donkey calf raise',
+    ],
+    'plate-loaded-seated-calf-machine': [
+      'siddende tåhævning med skiver',
+      'siddende tåhævning',
+      'seated calf raise',
+      'plate loaded seated calf raise',
+    ],
+    'roman-chair': [
+      'romersk stol',
+      'roman chair bench',
+      'hyperextension bench',
+    ],
+    'floor-landmine-attachment': [
+      'gulvled til vægtstang',
+      'floor landmine',
+      'landmine pivot',
+    ],
     'inclined-leg-press-machine': [
       'Benpres',
       'benpresmaskine',

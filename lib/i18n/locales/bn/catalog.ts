@@ -259,4 +259,18 @@ export default {
   'catalog.equipment.plate-loaded-shoulder-press-machine':
     'ওজনের প্লেট লাগানো মেশিনে এক হাতে শোল্ডার প্রেস',
   'catalog.equipment.plate-loaded-high-row-machine': 'মেশিন হাই রো',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'স্ট্র্যাপসহ রিভার্স হাইপারএক্সটেনশন মেশিন',
+  'catalog.equipment.sissy-squat-station': 'সিসি স্কোয়াট স্টেশন',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'প্লেট লাগানো হাঁটু গেড়ে লেগ কার্ল মেশিন',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'হাঁটু গেড়ে গ্লুট কিকব্যাক মেশিন',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'প্লেট লাগানো ডঙ্কি কাফ রেইজ মেশিন',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'প্লেট লাগানো বসে কাফ রেইজ মেশিন',
+  'catalog.equipment.roman-chair': 'ব্যাক এক্সটেনশন বেঞ্চ',
+  'catalog.equipment.floor-landmine-attachment':
+    'মেঝেতে বসানো ল্যান্ডমাইন অ্যাটাচমেন্ট',
 } as const;

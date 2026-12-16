@@ -660,6 +660,50 @@ export default {
     ],
   },
   equipment: {
+    'strap-reverse-hyper-machine': [
+      'käänteinen selänojennus hihnalla',
+      'reverse hyper with strap',
+      'strap reverse hyper',
+    ],
+    'sissy-squat-station': [
+      'sissykyykkypenkki',
+      'sissy kyykky laitteessa',
+      'sissy squat',
+      'sissy squat bench',
+    ],
+    'plate-loaded-kneeling-leg-curl-machine': [
+      'reidenkoukistus polvillaan levypainoilla',
+      'polvillaan takareisikoukistus',
+      'kneeling leg curl',
+      'plate loaded kneeling hamstring curl',
+    ],
+    'kneeling-glute-kickback-station': [
+      'pakarapotku polvillaan',
+      'polvillaan pakarapotku',
+      'kneeling glute kickback',
+      'kneeling hip extension machine',
+    ],
+    'plate-loaded-donkey-calf-machine': [
+      'etunojapohkeet levypainoilla',
+      'donkey calf raise',
+      'plate loaded donkey calf raise',
+    ],
+    'plate-loaded-seated-calf-machine': [
+      'istuen pohjenousu levypainoilla',
+      'istuen tehtävä varpaille nousu',
+      'seated calf raise',
+      'plate loaded seated calf raise',
+    ],
+    'roman-chair': [
+      'roomalainen tuoli',
+      'roman chair bench',
+      'hyperextension bench',
+    ],
+    'floor-landmine-attachment': [
+      'levytangon lattianivel',
+      'floor landmine',
+      'landmine pivot',
+    ],
     'inclined-leg-press-machine': [
       'Jalkaprässi',
       'jalkaprässilaite',

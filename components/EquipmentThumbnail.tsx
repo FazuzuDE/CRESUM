@@ -11,6 +11,21 @@ type WordmarkPlacement = {
 // Only unbranded bitmaps need a vector overlay. The approved gray crossover
 // and combination station already include their exact reviewed wordmarks.
 const wordmarks: Readonly<Record<string, WordmarkPlacement>> = {
+  'sissy-squat-station': {
+    matrix: [0.38971, 0.18173, -0.21131, 0.45315, 245.07189, 155.0251],
+    stroke: '#e1e3e7',
+    strokeWidth: 3.7,
+  },
+  'plate-loaded-kneeling-leg-curl-machine': {
+    matrix: [0.23967, 0.01256, -0.01779, 0.33953, 356.40346, 236.78257],
+    stroke: '#292c30',
+    strokeWidth: 5,
+  },
+  kettlebell: {
+    matrix: [0.85, 0, 0, 0.85, 177.65, 323.8],
+    stroke: '#d1d2d3',
+    strokeWidth: 3.7,
+  },
   'compact-dual-adjustable-cable-station': {
     matrix: [0, -0.65, 0.65, 0, 248.2, 325.15],
     stroke: '#e4e6e8',

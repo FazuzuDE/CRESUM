@@ -300,4 +300,17 @@ export default {
   'catalog.equipment.plate-loaded-shoulder-press-machine':
     'Presse à épaules à disques',
   'catalog.equipment.plate-loaded-high-row-machine': 'Tirage haut à disques',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'Machine d’hyperextension inversée à sangle',
+  'catalog.equipment.sissy-squat-station': 'Station de sissy squat',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'Machine de leg curl à genoux à disques',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'Machine de kickback fessier à genoux',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'Machine à disques pour mollets en position penchée',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'Machine à disques pour mollets assis',
+  'catalog.equipment.roman-chair': 'Banc à lombaires',
+  'catalog.equipment.floor-landmine-attachment': 'Support Landmine au sol',
 } as const;

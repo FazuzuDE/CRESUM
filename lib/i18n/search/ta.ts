@@ -486,6 +486,46 @@ export default {
     ],
   },
   equipment: {
+    'strap-reverse-hyper-machine': [
+      'பெல்ட் பொருத்திய ரிவர்ஸ் பேக் எக்ஸ்டென்ஷன்',
+      'reverse hyper with strap',
+      'strap reverse hyper',
+    ],
+    'sissy-squat-station': [
+      'சிஸ்ஸி ஸ்குவாட் பெஞ்ச்',
+      'சிசி ஸ்குவாட் இயந்திரம்',
+      'sissy squat',
+      'sissy squat bench',
+    ],
+    'plate-loaded-kneeling-leg-curl-machine': [
+      'மண்டியிட்டு தட்டுடன் தொடைப் பின்தசை மடிப்பு',
+      'நீலிங் லெக் கர்ல்',
+      'kneeling leg curl',
+      'plate loaded kneeling hamstring curl',
+    ],
+    'kneeling-glute-kickback-station': [
+      'மண்டியிட்டு காலை பின்னால் உதைக்கும் கருவி',
+      'நீலிங் குளூட் கிக்பேக்',
+      'kneeling glute kickback',
+      'kneeling hip extension machine',
+    ],
+    'plate-loaded-donkey-calf-machine': [
+      'தட்டுடன் குனிந்து கால் விரலில் எழுதல்',
+      'donkey calf raise',
+      'plate loaded donkey calf raise',
+    ],
+    'plate-loaded-seated-calf-machine': [
+      'தட்டுடன் அமர்ந்து கால் விரலில் எழுதல்',
+      'சீட்டட் கால்ஃப் ரேஸ்',
+      'seated calf raise',
+      'plate loaded seated calf raise',
+    ],
+    'roman-chair': ['ரோமன் சேர்', 'roman chair bench', 'hyperextension bench'],
+    'floor-landmine-attachment': [
+      'பார்பெல்லுக்கான தரை சுழல் இணைப்பு',
+      'floor landmine',
+      'landmine pivot',
+    ],
     'inclined-leg-press-machine': ['லெக் பிரஸ்', 'கால் பிரஸ் மெஷின்', 'leg press'],
     'seated-leg-curl-machine': [
       'அமர்ந்து கால் மடக்கல்',

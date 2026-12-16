@@ -480,6 +480,50 @@ export default {
     ],
   },
   equipment: {
+    'strap-reverse-hyper-machine': [
+      'hyper inversé à sangle',
+      'reverse hyper with strap',
+      'strap reverse hyper',
+    ],
+    'sissy-squat-station': [
+      'banc de sissy squat',
+      'sissy squat machine',
+      'sissy squat',
+      'sissy squat bench',
+    ],
+    'plate-loaded-kneeling-leg-curl-machine': [
+      'curl ischios à genoux avec disques',
+      'leg curl à genou',
+      'kneeling leg curl',
+      'plate loaded kneeling hamstring curl',
+    ],
+    'kneeling-glute-kickback-station': [
+      'extension de hanche à genoux',
+      'kickback fessier à genou',
+      'kneeling glute kickback',
+      'kneeling hip extension machine',
+    ],
+    'plate-loaded-donkey-calf-machine': [
+      'mollets façon donkey à disques',
+      'donkey calf raise',
+      'plate loaded donkey calf raise',
+    ],
+    'plate-loaded-seated-calf-machine': [
+      'élévation des mollets assis à disques',
+      'mollets assis',
+      'seated calf raise',
+      'plate loaded seated calf raise',
+    ],
+    'roman-chair': [
+      'chaise romaine pour lombaires',
+      'roman chair bench',
+      'hyperextension bench',
+    ],
+    'floor-landmine-attachment': [
+      'pivot au sol pour barre',
+      'floor landmine',
+      'landmine pivot',
+    ],
     'inclined-leg-press-machine': ['presse à cuisses', 'presse jambes'],
     'seated-leg-curl-machine': [
       'Flexion des jambes assis',

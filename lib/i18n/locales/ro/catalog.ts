@@ -335,4 +335,17 @@ export default {
   'catalog.equipment.plate-loaded-shoulder-press-machine':
     'Împins pentru umeri cu un singur braț la aparat cu discuri',
   'catalog.equipment.plate-loaded-high-row-machine': 'Ramat de sus la aparat',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'Aparat pentru hiperextensii inverse cu chingă',
+  'catalog.equipment.sissy-squat-station': 'Stație pentru genuflexiuni sissy',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'Aparat cu discuri pentru flexia picioarelor din genunchi',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'Aparat pentru extensia șoldului din genunchi',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'Aparat cu discuri pentru ridicări pe vârfuri aplecat',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'Aparat cu discuri pentru ridicări pe vârfuri din șezut',
+  'catalog.equipment.roman-chair': 'Bancă de hiperextensii',
+  'catalog.equipment.floor-landmine-attachment': 'Suport Landmine pentru podea',
 } as const;

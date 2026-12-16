@@ -296,4 +296,17 @@ export default {
     'Jednoručni potisak za rame na spravi s pločastim tegovima',
   'catalog.equipment.plate-loaded-high-row-machine':
     'Visoko veslanje na spravi',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'Sprava za obrnutu hiperekstenziju sa kaišem',
+  'catalog.equipment.sissy-squat-station': 'Sprava za sissy čučanj',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'Sprava sa pločama za pregib nogu klečeći',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'Sprava za opružanje noge unazad klečeći',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'Sprava sa pločama za podizanje na prste u pretklonu',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'Sprava sa pločama za podizanje na prste sedeći',
+  'catalog.equipment.roman-chair': 'Klupa za hiperekstenziju',
+  'catalog.equipment.floor-landmine-attachment': 'Podni nastavak Landmine',
 } as const;

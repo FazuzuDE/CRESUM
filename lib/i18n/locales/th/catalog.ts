@@ -246,4 +246,17 @@ export default {
   'catalog.equipment.plate-loaded-shoulder-press-machine':
     'ดันไหล่แขนเดียวด้วยเครื่องใส่แผ่นน้ำหนัก',
   'catalog.equipment.plate-loaded-high-row-machine': 'ดึงโรว์สูงด้วยเครื่อง',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'เครื่องรีเวิร์สไฮเปอร์เอ็กซ์เทนชันแบบสายรัด',
+  'catalog.equipment.sissy-squat-station': 'อุปกรณ์ซิสซีสควอต',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'เครื่องงอขาท่าคุกเข่าแบบใส่แผ่นน้ำหนัก',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'เครื่องเตะขาไปด้านหลังท่าคุกเข่า',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'เครื่องเขย่งน่องท่าก้มแบบใส่แผ่นน้ำหนัก',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'เครื่องเขย่งน่องท่านั่งแบบใส่แผ่นน้ำหนัก',
+  'catalog.equipment.roman-chair': 'ม้านั่งเหยียดหลัง',
+  'catalog.equipment.floor-landmine-attachment': 'ฐานแลนด์ไมน์แบบติดพื้น',
 } as const;

@@ -283,4 +283,18 @@ export default {
   'catalog.equipment.plate-loaded-shoulder-press-machine':
     'Yhden käden pystypunnerrus levypainolaitteessa',
   'catalog.equipment.plate-loaded-high-row-machine': 'Yläsoutu laitteessa',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'Hihnallinen käänteisen selänojennuksen laite',
+  'catalog.equipment.sissy-squat-station': 'Sissy-kyykkyteline',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'Levypainokuormitteinen polviseisonnan reidenkoukistuslaite',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'Polviseisonnan pakarapotkulaite',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'Levypainokuormitteinen etunojan pohjelaite',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'Levypainokuormitteinen istuva pohjelaite',
+  'catalog.equipment.roman-chair': 'Selänojennuspenkki',
+  'catalog.equipment.floor-landmine-attachment':
+    'Lattiaan kiinnitettävä Landmine',
 } as const;

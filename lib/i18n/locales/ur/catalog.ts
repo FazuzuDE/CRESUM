@@ -268,4 +268,17 @@ export default {
   'catalog.equipment.plate-loaded-shoulder-press-machine':
     'وزنی پلیٹوں والی مشین پر ایک بازو کا شولڈر پریس',
   'catalog.equipment.plate-loaded-high-row-machine': 'مشین ہائی رو',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'پٹے والی ریورس ہائپر ایکسٹینشن مشین',
+  'catalog.equipment.sissy-squat-station': 'سِسی اسکواٹ اسٹیشن',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'پلیٹ والی گھٹنے ٹیک کر لیگ کرل مشین',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'گھٹنے ٹیک کر گلوٹ کک بیک مشین',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'پلیٹ والی ڈونکی کاف ریز مشین',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'پلیٹ والی بیٹھ کر کاف ریز مشین',
+  'catalog.equipment.roman-chair': 'بیک ایکسٹینشن بینچ',
+  'catalog.equipment.floor-landmine-attachment': 'فرش پر نصب لینڈمائن اٹیچمنٹ',
 } as const;

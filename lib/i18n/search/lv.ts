@@ -821,6 +821,50 @@ export default {
     ],
   },
   equipment: {
+    'strap-reverse-hyper-machine': [
+      'reversā hiperekstenzija ar jostu',
+      'reverse hyper with strap',
+      'strap reverse hyper',
+    ],
+    'sissy-squat-station': [
+      'sissy pietupienu sols',
+      'sisī pietupiens trenažierī',
+      'sissy squat',
+      'sissy squat bench',
+    ],
+    'plate-loaded-kneeling-leg-curl-machine': [
+      'augšstilba saliekšana ceļos ar diskiem',
+      'kājas saliekšana uz ceļa trenažierī ar diskiem',
+      'kneeling leg curl',
+      'plate loaded kneeling hamstring curl',
+    ],
+    'kneeling-glute-kickback-station': [
+      'sēžas muskuļu atvēzieni ceļos',
+      'kājas atspēriens atpakaļ trenažierī uz ceļa',
+      'kneeling glute kickback',
+      'kneeling hip extension machine',
+    ],
+    'plate-loaded-donkey-calf-machine': [
+      'pacelšanās pirkstgalos noliecoties ar diskiem',
+      'donkey calf raise',
+      'plate loaded donkey calf raise',
+    ],
+    'plate-loaded-seated-calf-machine': [
+      'pacelšanās pirkstgalos sēdus ar diskiem',
+      'ikru pacēlieni sēdus',
+      'seated calf raise',
+      'plate loaded seated calf raise',
+    ],
+    'roman-chair': [
+      'romiešu krēsls',
+      'roman chair bench',
+      'hyperextension bench',
+    ],
+    'floor-landmine-attachment': [
+      'stieņa grīdas šarnīrs',
+      'floor landmine',
+      'landmine pivot',
+    ],
     'inclined-leg-press-machine': [
       'kāju spiešana trenažierī',
       'kāju prese',

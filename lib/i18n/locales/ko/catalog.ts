@@ -257,4 +257,18 @@ export default {
   'catalog.equipment.plate-loaded-shoulder-press-machine':
     '한 팔 플레이트 로드 숄더 프레스',
   'catalog.equipment.plate-loaded-high-row-machine': '머신 하이 로우',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    '스트랩형 리버스 하이퍼익스텐션 머신',
+  'catalog.equipment.sissy-squat-station': '시시 스쿼트 스테이션',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    '원판 장착형 무릎 지지 레그 컬 머신',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    '무릎 지지 글루트 킥백 머신',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    '원판 장착형 동키 카프 레이즈 머신',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    '원판 장착형 시티드 카프 레이즈 머신',
+  'catalog.equipment.roman-chair': '백 익스텐션 벤치',
+  'catalog.equipment.floor-landmine-attachment':
+    '바닥 고정형 랜드마인 어태치먼트',
 } as const;

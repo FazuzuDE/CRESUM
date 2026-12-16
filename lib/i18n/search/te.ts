@@ -644,6 +644,46 @@ export default {
     ],
   },
   equipment: {
+    'strap-reverse-hyper-machine': [
+      'బెల్ట్‌తో రివర్స్ బ్యాక్ ఎక్స్‌టెన్షన్',
+      'reverse hyper with strap',
+      'strap reverse hyper',
+    ],
+    'sissy-squat-station': [
+      'సిస్సీ స్క్వాట్ బెంచ్',
+      'సిస్సీ స్క్వాట్ మెషిన్',
+      'sissy squat',
+      'sissy squat bench',
+    ],
+    'plate-loaded-kneeling-leg-curl-machine': [
+      'మోకాళ్లపై ప్లేట్లతో హామ్‌స్ట్రింగ్ కర్ల్',
+      'నీలింగ్ లెగ్ కర్ల్',
+      'kneeling leg curl',
+      'plate loaded kneeling hamstring curl',
+    ],
+    'kneeling-glute-kickback-station': [
+      'మోకాళ్లపై కాలు వెనక్కి తన్నే పరికరం',
+      'నీలింగ్ గ్లూట్ కిక్‌బ్యాక్',
+      'kneeling glute kickback',
+      'kneeling hip extension machine',
+    ],
+    'plate-loaded-donkey-calf-machine': [
+      'ప్లేట్లతో వంగి మడమలు పైకెత్తడం',
+      'donkey calf raise',
+      'plate loaded donkey calf raise',
+    ],
+    'plate-loaded-seated-calf-machine': [
+      'ప్లేట్లతో కూర్చుని మడమలు పైకెత్తడం',
+      'కూర్చుని మడమలు ఎత్తడం',
+      'seated calf raise',
+      'plate loaded seated calf raise',
+    ],
+    'roman-chair': ['రోమన్ చైర్', 'roman chair bench', 'hyperextension bench'],
+    'floor-landmine-attachment': [
+      'బార్‌బెల్ నేల పివట్',
+      'floor landmine',
+      'landmine pivot',
+    ],
     'inclined-leg-press-machine': [
       'లెగ్ ప్రెస్',
       'కాళ్ల ప్రెస్ మెషిన్',

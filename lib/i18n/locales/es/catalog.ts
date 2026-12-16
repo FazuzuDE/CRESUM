@@ -303,4 +303,17 @@ export default {
     'Máquina de press de hombros con discos',
   'catalog.equipment.plate-loaded-high-row-machine':
     'Máquina de remo alto con discos',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'Máquina de hiperextensión inversa con correa',
+  'catalog.equipment.sissy-squat-station': 'Estación de sentadilla sissy',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'Máquina de curl femoral de rodillas con discos',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'Máquina de patada de glúteo de rodillas',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'Máquina de gemelos tipo burro con discos',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'Máquina de gemelos sentado con discos',
+  'catalog.equipment.roman-chair': 'Banco de hiperextensiones',
+  'catalog.equipment.floor-landmine-attachment': 'Soporte Landmine de suelo',
 } as const;

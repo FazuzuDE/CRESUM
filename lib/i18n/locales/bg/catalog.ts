@@ -309,4 +309,18 @@ export default {
   'catalog.equipment.plate-loaded-shoulder-press-machine':
     'Раменна преса с една ръка на машина с дискове',
   'catalog.equipment.plate-loaded-high-row-machine': 'Високо гребане на машина',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'Уред за обратна хиперекстензия с ремък',
+  'catalog.equipment.sissy-squat-station': 'Уред за сиси клек',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'Дисков уред за сгъване на крака от колянна опора',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'Уред за избутване на крака назад от колянна опора',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'Дисков уред за повдигане на пръсти в наклон',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'Дисков уред за повдигане на пръсти от седеж',
+  'catalog.equipment.roman-chair': 'Пейка за хиперекстензия',
+  'catalog.equipment.floor-landmine-attachment':
+    'Подова стойка Landmine за щанга',
 } as const;

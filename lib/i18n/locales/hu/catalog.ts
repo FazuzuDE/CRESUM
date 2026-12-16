@@ -279,4 +279,18 @@ export default {
   'catalog.equipment.plate-loaded-shoulder-press-machine':
     'Egykezes vállból nyomás tárcsás gépen',
   'catalog.equipment.plate-loaded-high-row-machine': 'Magas evezés gépen',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'Hevederes fordított hiperextenziós gép',
+  'catalog.equipment.sissy-squat-station': 'Sissy guggoló állvány',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'Tárcsasúlyos térdelő lábhajlító gép',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'Térdelő farizomrúgó gép',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'Tárcsasúlyos döntött törzsű vádligép',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'Tárcsasúlyos ülő vádligép',
+  'catalog.equipment.roman-chair': 'Hiperextenziós pad',
+  'catalog.equipment.floor-landmine-attachment':
+    'Padlóra rögzíthető Landmine adapter',
 } as const;

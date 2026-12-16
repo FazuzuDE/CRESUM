@@ -313,4 +313,17 @@ export default {
     'Maszyna do wyciskania na barki z talerzami',
   'catalog.equipment.plate-loaded-high-row-machine':
     'Maszyna do wysokiego wiosłowania z talerzami',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'Maszyna do odwrotnych wyprostów grzbietu z pasem',
+  'catalog.equipment.sissy-squat-station': 'Stacja do sissy squat',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'Maszyna na talerze do uginania nóg w klęku',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'Maszyna do wykopów w tył w klęku',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'Maszyna na talerze do wspięć na palce w opadzie',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'Maszyna na talerze do wspięć na palce siedząc',
+  'catalog.equipment.roman-chair': 'Ławka rzymska',
+  'catalog.equipment.floor-landmine-attachment': 'Podłogowy uchwyt Landmine',
 } as const;

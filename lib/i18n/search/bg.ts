@@ -719,6 +719,49 @@ export default {
     ],
   },
   equipment: {
+    'strap-reverse-hyper-machine': [
+      'обратен хиперекстензор с колан',
+      'reverse hyper with strap',
+      'strap reverse hyper',
+    ],
+    'sissy-squat-station': [
+      'стойка за сиси клек',
+      'сиси клек на тренажор',
+      'sissy squat',
+      'sissy squat bench',
+    ],
+    'plate-loaded-kneeling-leg-curl-machine': [
+      'едностранно бедрено сгъване на колене с дискове',
+      'kneeling leg curl',
+      'plate loaded kneeling hamstring curl',
+    ],
+    'kneeling-glute-kickback-station': [
+      'глутеус кикбек от колене',
+      'кикбек за седалище от колене на машина',
+      'kneeling glute kickback',
+      'kneeling hip extension machine',
+    ],
+    'plate-loaded-donkey-calf-machine': [
+      'прасци магарешки с дискове',
+      'donkey calf raise',
+      'plate loaded donkey calf raise',
+    ],
+    'plate-loaded-seated-calf-machine': [
+      'прасци седнал с дискове',
+      'седящи повдигания за прасци',
+      'seated calf raise',
+      'plate loaded seated calf raise',
+    ],
+    'roman-chair': [
+      'римско столче',
+      'roman chair bench',
+      'hyperextension bench',
+    ],
+    'floor-landmine-attachment': [
+      'подова опора за щанга',
+      'floor landmine',
+      'landmine pivot',
+    ],
     'inclined-leg-press-machine': [
       'Лег преса',
       'легпреса',

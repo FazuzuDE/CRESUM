@@ -276,4 +276,17 @@ export default {
   'catalog.equipment.plate-loaded-shoulder-press-machine':
     'Enarms skulderpress i maskin med vektskiver',
   'catalog.equipment.plate-loaded-high-row-machine': 'Høy roing i apparat',
+  'catalog.equipment.strap-reverse-hyper-machine':
+    'Omvendt rygghevapparat med stropp',
+  'catalog.equipment.sissy-squat-station': 'Sissy squat-stativ',
+  'catalog.equipment.plate-loaded-kneeling-leg-curl-machine':
+    'Knestående lårcurlapparat med vektskiver',
+  'catalog.equipment.kneeling-glute-kickback-station':
+    'Knestående kickbackapparat for setet',
+  'catalog.equipment.plate-loaded-donkey-calf-machine':
+    'Apparat for foroverbøyd tåhev med vektskiver',
+  'catalog.equipment.plate-loaded-seated-calf-machine':
+    'Sittende tåhevapparat med vektskiver',
+  'catalog.equipment.roman-chair': 'Rygghevbenk',
+  'catalog.equipment.floor-landmine-attachment': 'Gulvfeste til Landmine',
 } as const;
