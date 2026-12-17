@@ -58,3 +58,13 @@ it('finds Gaelic exercise and equipment aliases with or without accents', () => 
     );
   }
 });
+
+it('adds an exact Gaelic hit without adding Irish fuzzy tokens to older languages', () => {
+  const full = 'preas ingearach agus tú sínte';
+  const id = 'vertical-leg-press';
+  const score = (query: string, locale: 'ga' | 'de') =>
+    exerciseSearchScore(id, prepareExerciseQuery(query), locale);
+  expect(score(full, 'ga')).toBeGreaterThanOrEqual(1000);
+  expect(score(full, 'de')).toBe(1);
+  expect(score('preas ingearach agus tú sín', 'de')).toBe(0);
+});

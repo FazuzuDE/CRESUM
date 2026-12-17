@@ -309,6 +309,17 @@ const hebrewCrossLocaleNames = new Map(
 let hebrewDocuments: Map<string, SearchDocument> | undefined;
 const catalanExact = buildSearchDocuments(['ca']);
 const irishExact = buildSearchDocuments(['ga']);
+const irishCrossLocaleNames = new Map(
+  exerciseLibrary.map(({ id }) => [
+    id,
+    new Set(
+      field([
+        label('ga', `catalog.exercise.${id}`),
+        ...searchAliases.ga.exercise[id],
+      ]).values,
+    ),
+  ]),
+);
 let irishDocuments: Map<string, SearchDocument> | undefined;
 const catalanCrossLocaleNames = new Map(
   exerciseLibrary.map(({ id }) => [
@@ -620,6 +631,11 @@ export function exerciseSearchScore(
   // Fill missing cross-language Catalan matches without changing any positive score.
   if (!best && id && locale !== 'ca') {
     const exactNames = catalanCrossLocaleNames.get(id);
+    if (query.values.some((value) => exactNames?.has(value))) return 1;
+  }
+  // Irish exact terms fill missing results without changing any existing ranks.
+  if (!best && id && locale !== 'ga') {
+    const exactNames = irishCrossLocaleNames.get(id);
     if (query.values.some((value) => exactNames?.has(value))) return 1;
   }
   return best;
