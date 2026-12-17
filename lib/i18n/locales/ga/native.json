@@ -1,0 +1,5 @@
+{
+  "ios": {
+    "NSCameraUsageDescription": "Ceadaigh do CRESUM an ceamara a úsáid chun cóid QR na bpleananna traenála a scanadh."
+  }
+}

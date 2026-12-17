@@ -474,6 +474,20 @@ import heProgress from './locales/he/progress';
 import heSharing from './locales/he/sharing';
 import heTechniqueContent from './locales/he/technique-content';
 import heWorkout from './locales/he/workout';
+import gaCatalog from './locales/ga/catalog';
+import gaCommon from './locales/ga/common';
+import gaEditor from './locales/ga/editor';
+import gaEquipment from './locales/ga/equipment';
+import gaHistory from './locales/ga/history';
+import gaHome from './locales/ga/home';
+import gaLibrary from './locales/ga/library';
+import gaOnboarding from './locales/ga/onboarding';
+import gaProfile from './locales/ga/profile';
+import gaProgramTechnique from './locales/ga/program-technique';
+import gaProgress from './locales/ga/progress';
+import gaSharing from './locales/ga/sharing';
+import gaTechniqueContent from './locales/ga/technique-content';
+import gaWorkout from './locales/ga/workout';
 import caCatalog from './locales/ca/catalog';
 import caCommon from './locales/ca/common';
 import caEditor from './locales/ca/editor';
@@ -1354,6 +1368,22 @@ const he = {
   ...heTechniqueContent,
   ...heWorkout,
 };
+const ga = {
+  ...gaCatalog,
+  ...gaCommon,
+  ...gaEditor,
+  ...gaEquipment,
+  ...gaHistory,
+  ...gaHome,
+  ...gaLibrary,
+  ...gaOnboarding,
+  ...gaProfile,
+  ...gaProgramTechnique,
+  ...gaProgress,
+  ...gaSharing,
+  ...gaTechniqueContent,
+  ...gaWorkout,
+};
 const ca = {
   ...caCatalog,
   ...caCommon,
@@ -1514,6 +1544,7 @@ export const catalogs = {
   et,
   lv,
   sq,
+  ga,
   ca,
   he,
   kk,
