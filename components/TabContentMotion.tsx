@@ -48,7 +48,7 @@ export function useTabNavigation(initial: DockTab) {
   const reduced = useReducedMotionPreference();
   const [navigation, setNavigation] = useState<Navigation>({ active: initial });
   const current = useRef(navigation);
-  const pending = useRef<DockTab | undefined>(undefined);
+
   const sequence = useRef(0);
   const preferences = useRef({ direction, reduced });
   const [headerHeight, setHeaderHeight] = useState<number>();
@@ -60,12 +60,8 @@ export function useTabNavigation(initial: DockTab) {
   const select = useCallback((next: DockTab, animate = false) => {
     const { active, transition } = current.current;
     const { direction, reduced } = preferences.current;
-    // Finish the visible handoff before starting the most recent dock request.
-    if (animate && !reduced && transition) {
-      pending.current = next === active ? undefined : next;
-      return;
-    }
-    pending.current = undefined;
+    // Supersede an in-flight slide immediately. The sequence check below
+    // ignores completion callbacks from an interrupted animation.
     if (next === active && !transition) return;
 
     const delta =
@@ -88,24 +84,17 @@ export function useTabNavigation(initial: DockTab) {
   }, []);
 
   const press = (next: DockTab) => {
-    // A second tap can arrive before a queued tab has been shown.
-    if (next === (pending.current ?? current.current.active)) return true;
+    if (next === current.current.active) return true;
     select(next, true);
     return false;
   };
 
-  const complete = useCallback(
-    (id: number) => {
-      if (current.current.transition?.id !== id) return;
-      const { active } = current.current;
-      const next = pending.current ?? active;
-      current.current = { active };
-      pending.current = undefined;
-      if (next !== active) select(next, true);
-      else setNavigation(current.current);
-    },
-    [select],
-  );
+  const complete = useCallback((id: number) => {
+    if (current.current.transition?.id !== id) return;
+    const { active } = current.current;
+    current.current = { active };
+    setNavigation(current.current);
+  }, []);
 
   const { transition } = navigation;
   useLayoutEffect(() => {
@@ -116,7 +105,7 @@ export function useTabNavigation(initial: DockTab) {
       return;
     }
     progress.set(
-      withTiming(1, { duration: 230 }, (finished) => {
+      withTiming(1, { duration: 185 }, (finished) => {
         'worklet';
         if (finished) scheduleOnRN(complete, id);
       }),

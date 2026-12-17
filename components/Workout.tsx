@@ -833,7 +833,6 @@ export function Workout({
   );
   const programControls = exercise ? (
     <>
-      {' '}
       <WorkoutProgram
         key={`${session.id}:${exercise.id}`}
         session={session}
