@@ -80,9 +80,23 @@ export const tempoColors = {
   actionInk: '#161719',
 } as const;
 
-export type AppPalette = AppColorScheme | 'limeTempo';
+export type AppPalette = AppColorScheme | 'limeTempo' | 'raw';
+export const rawColors = {
+  ...palettes.dark,
+  background: '#111210',
+  surface: '#1E1F1B',
+  surfaceSubtle: '#2C2E28',
+  primary: '#D9FC53',
+  accentText: '#D9FC53',
+  libraryActionInk: '#D9FC53',
+  primaryTint: '#30371E',
+  textPrimary: '#F6F5EB',
+  textSecondary: '#B8BAB4',
+  separator: '#383A34',
+} as const;
 export const appPalettes: Record<AppPalette, AppColors> = {
   ...palettes,
+  raw: rawColors,
   limeTempo: {
     ...palettes.dark,
     primary: tempoColors.accent,

@@ -8,6 +8,8 @@ import { radius, tempoColors, spacing, typography } from '@/lib/theme';
 import { useLocalization } from './LocalizationProvider';
 import { AppButton } from './AppButton';
 
+import type { HomeDesign } from './useHomeDesign';
+export const rawName = 'Raw Performance V2';
 export const limeTempoName = 'Lime Tempo';
 
 export type HomeHeroState = {
@@ -103,10 +105,10 @@ export function HomeDesignSelector({
   error,
   onSelect,
 }: {
-  value: 'original' | 'bca';
+  value: HomeDesign;
   disabled: boolean;
   error: boolean;
-  onSelect: (next: 'original' | 'bca') => void;
+  onSelect: (next: HomeDesign) => void;
 }) {
   const { t } = useLocalization();
   return (
@@ -124,6 +126,13 @@ export function HomeDesignSelector({
         disabled={disabled}
         selected={value === 'bca'}
         onPress={() => onSelect('bca')}
+      />
+      <AppButton
+        title={rawName}
+        presentation="choice"
+        disabled={disabled}
+        selected={value === 'raw'}
+        onPress={() => onSelect('raw')}
       />
       {error ? (
         <Text accessibilityRole="alert">{t('home.saveError')}</Text>

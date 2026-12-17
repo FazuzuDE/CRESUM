@@ -1,5 +1,18 @@
 # CRESUM Design System v1.0
 
+## 2026-12-17 — Raw Performance V2 and Home widget editing
+
+Raw Performance V2 uses warm ivory on graphite, a lime action color, two
+slanted bars, bundled Oswald Bold for display text and system text as fallback.
+Use the approved monochrome grip cover on regular Home and omit it on short
+screens, at large font scales or during a live session. Keep the primary action
+outside the image. Workout prioritizes rest, the active set and previous
+values over program controls. Keep the full set sheet accessible from values.
+
+Use a short Home context menu and a direct grid with plus, minus, resize grip,
+Cancel and Done. Keep detailed controls scoped to one selected widget.
+The shared Progress board keeps its existing behavior.
+
 ## Competitive interaction follow-up — approved 2026-12-16
 
 Use existing set-entry and plan controls for load availability, editable

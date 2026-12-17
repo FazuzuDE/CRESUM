@@ -13,6 +13,7 @@ import {
   DirectionalIcon as Ionicons,
 } from '@/components/LayoutDirection';
 import { ExerciseStatistics } from './ExerciseStatistics';
+import { RawHero, RawWordmark } from './RawPerformance';
 import { HomeRouteHero, type HomeHeroState } from './HomeRouteHero';
 import type { HomeDesign } from './useHomeDesign';
 import {
@@ -578,19 +579,21 @@ export function HomeDashboard({
   const { t, locale } = useLocalization();
   const { mass, recordedWeight } = useWeightUnits();
   const homeLayout = useHomeLayout();
-  const isRoute = design === 'bca';
+  const raw = design === 'raw';
+  const isRoute = raw || design === 'bca';
   const { scheme } = useAppTheme();
   const { width: screenWidth, fontScale: planScale } = useWindowDimensions();
   const artworkSize = Math.min(
     152,
     Math.round(screenWidth * (planScale > 1.3 ? 0.25 : 0.31)),
   );
-  const darkRoute = isRoute && scheme === 'dark';
+  const darkRoute = !raw && isRoute && scheme === 'dark';
   const [routeStats, setRouteStats] = useState<{
     exerciseId: string;
     name: string;
   }>();
   const [focusMetric, setFocusMetric] = useState<HomeWidgetId | MetricId>();
+  const [adding, setAdding] = useState(false);
   const [editingLayout, setEditingLayout] = useState(false);
   const [draft, setDraft] = useState<HomeLayout | null>(null);
   const draftRef = useRef<HomeLayout | null>(null);
@@ -643,6 +646,7 @@ export function HomeDashboard({
     if (await homeLayout.save(layout)) {
       draftRef.current = null;
       setDraft(null);
+      setAdding(false);
       setEditingLayout(false);
     }
   }
@@ -918,8 +922,28 @@ export function HomeDashboard({
   const openCalendar = (date?: number) => {
     if (!draftRef.current) setCalendarDate(date ?? now);
   };
+  const routeDefault = (): HomeLayout => {
+    const base = defaultHomeLayout();
+    base.widgets.unshift(base.widgets.splice(1, 1)[0]);
+    base.widgets.forEach((w) => {
+      if (w.id === 'summary' || w.id === 'latest') w.visible = false;
+    });
+    return base;
+  };
+  const savedLayout =
+    isRoute && !homeLayout.customized ? routeDefault() : homeLayout.layout;
+  const layout = draft ?? savedLayout;
+  const compact = layout.density === 'compact';
   const content = {
-    primary: isRoute ? (
+    primary: raw ? (
+      <RawHero
+        state={routeHero}
+        onAction={freshRoute ? onStartEmpty! : action}
+        onPreview={canPeek ? openPreview : undefined}
+        disabled={busy || Boolean(draft)}
+        compact={compact || !!activeWorkout}
+      />
+    ) : isRoute ? (
       <HomeRouteHero
         state={routeHero}
         onAction={freshRoute ? onStartEmpty! : action}
@@ -987,17 +1011,6 @@ export function HomeDashboard({
         />
       ) : null,
   };
-  const routeDefault = (): HomeLayout => {
-    const base = defaultHomeLayout();
-    base.widgets.unshift(base.widgets.splice(1, 1)[0]);
-    base.widgets.forEach((w) => {
-      if (w.id === 'summary' || w.id === 'latest') w.visible = false;
-    });
-    return base;
-  };
-  const savedLayout =
-    isRoute && !homeLayout.customized ? routeDefault() : homeLayout.layout;
-  const layout = draft ?? savedLayout;
   const mixed = layout.widgets.some(
     (w) => w.visible && (w.spaceBefore || w.size || w.metric),
   );
@@ -1022,7 +1035,16 @@ export function HomeDashboard({
       current[id] === y ? current : { ...current, [id]: y },
     );
 
-  const compact = layout.density === 'compact';
+  const editDisabled =
+    Boolean(draft) ||
+    homeLayout.loading ||
+    homeLayout.saving ||
+    homeLayout.loadError;
+  function customize() {
+    homeLayout.clearSaveError();
+    setFocusMetric(undefined);
+    setEditingLayout(true);
+  }
   const items: DashboardGridItem[] = layout.widgets.flatMap((layout) => {
     if (isMetric(layout.id)) return [];
     const definition = HOME_WIDGET_LAYOUT.find(({ id }) => id === layout.id)!;
@@ -1033,7 +1055,13 @@ export function HomeDashboard({
   });
 
   return (
-    <View style={[{ flex: 1 }, darkRoute && s.routeBackground]}>
+    <View
+      style={[
+        { flex: 1 },
+        raw && { backgroundColor: colors.background },
+        darkRoute && s.routeBackground,
+      ]}
+    >
       <AppScrollView
         branded
         dockAware
@@ -1068,16 +1096,35 @@ export function HomeDashboard({
                   month: 'long',
                 })}
               </Text>
-              <Text style={s.title} accessibilityRole="header">
-                {isRoute
-                  ? t('home.today')
-                  : displayName?.trim()
-                    ? t('home.welcomeNamed', { name: displayName.trim() })
-                    : history.length
-                      ? t('home.welcomeBack')
-                      : t('home.welcome')}
-              </Text>
+              {raw ? (
+                <RawWordmark />
+              ) : (
+                <Text style={s.title} accessibilityRole="header">
+                  {isRoute
+                    ? t('home.today')
+                    : displayName?.trim()
+                      ? t('home.welcomeNamed', { name: displayName.trim() })
+                      : history.length
+                        ? t('home.welcomeBack')
+                        : t('home.welcome')}
+                </Text>
+              )}
             </View>
+            {raw ? (
+              <Pressable
+                accessibilityRole="button"
+                accessibilityLabel={t('home.customize')}
+                disabled={editDisabled}
+                onPress={customize}
+                style={s.avatar}
+              >
+                <Ionicons
+                  name="grid-outline"
+                  size={22}
+                  color={colors.primary}
+                />
+              </Pressable>
+            ) : null}
             {onOpenProfile ? (
               <Pressable
                 accessibilityRole="button"
@@ -1094,22 +1141,15 @@ export function HomeDashboard({
             ) : null}
           </View>
         </View>
-        <AppButton
-          title={t('home.customize')}
-          secondary
-          presentation="text"
-          disabled={
-            Boolean(draft) ||
-            homeLayout.loading ||
-            homeLayout.saving ||
-            homeLayout.loadError
-          }
-          onPress={() => {
-            homeLayout.clearSaveError();
-            setFocusMetric(undefined);
-            setEditingLayout(true);
-          }}
-        />
+        {!raw ? (
+          <AppButton
+            title={t('home.customize')}
+            secondary
+            presentation="text"
+            disabled={editDisabled}
+            onPress={customize}
+          />
+        ) : null}
         {homeLayout.loadError ? (
           <GlassCard>
             <Text accessibilityRole="alert" style={s.sub}>
@@ -1481,12 +1521,14 @@ export function HomeDashboard({
         {editingLayout ? (
           <HomeLayoutEditor
             data={{ history, now }}
+            startAdding={adding}
             focusMetric={focusMetric}
             initial={layout}
             reset={isRoute ? routeDefault : defaultHomeLayout}
             saving={homeLayout.saving}
             error={homeLayout.saveError}
             onClose={() => {
+              setAdding(false);
               setEditingLayout(false);
               setFocusMetric(undefined);
             }}
@@ -1516,12 +1558,28 @@ export function HomeDashboard({
                 if (next) void saveEditing(next);
               }}
             />
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel={t('home.addWidgets')}
+              disabled={homeLayout.saving || dragging}
+              style={s.avatar}
+              onPress={() => {
+                setFocusMetric(undefined);
+                setAdding(true);
+                setEditingLayout(true);
+              }}
+            >
+              <Ionicons name="add" size={24} color={colors.primary} />
+            </Pressable>
             <AppButton
               title={t('home.order')}
               secondary
               presentation="text"
               disabled={homeLayout.saving || dragging}
-              onPress={() => setEditingLayout(true)}
+              onPress={() => {
+                setFocusMetric(undefined);
+                setEditingLayout(true);
+              }}
             />
           </View>
           {homeLayout.saveError ? (

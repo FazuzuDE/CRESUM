@@ -84,6 +84,14 @@ it('selects Lime Tempo through Profile Appearance, restores on re-open and rever
   await act(async () => button('Original').props.onPress());
   expect(button('Lime Tempo').props.selected).toBe(true);
   await act(async () => button('Original').props.onPress());
+  await act(async () => button('Raw Performance V2').props.onPress());
+  expect(cache.get(HOME_DESIGN_KEY)).toBe('raw');
+  await act(async () => view.unmount());
+  await open();
+  expect(probe().style.backgroundColor).toBe(appPalettes.raw.background);
+  await act(async () => button('Appearance').props.onPress());
+  expect(button('Raw Performance V2').props.selected).toBe(true);
+  await act(async () => button('Original').props.onPress());
   expect(cache.get(HOME_DESIGN_KEY)).toBe('original');
   expect(cache.get(THEME_PREFERENCE_KEY)).toBe('light');
   expect(probe().style.borderColor).toBe(appPalettes.light.primary);

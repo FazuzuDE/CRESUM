@@ -1,6 +1,42 @@
 import { createThemedStyles } from '@/components/AppThemeProvider';
 import { radius, spacing, tempoColors, typography } from '@/lib/theme';
 export const useWorkoutStyles = createThemedStyles((colors) => ({
+  rawStep: {
+    flex: 1,
+    minHeight: 44,
+    backgroundColor: colors.surfaceSubtle,
+    alignItems: 'center',
+    justifyContent: 'center',
+    borderRadius: radius.sm,
+  },
+  rawTrack: {
+    height: 5,
+    backgroundColor: colors.surfaceSubtle,
+    marginBottom: spacing.sm,
+  },
+  rawFill: { height: '100%', backgroundColor: colors.primary },
+  rawExercise: {
+    padding: 0,
+    backgroundColor: colors.background,
+    shadowOpacity: 0,
+    elevation: 0,
+    gap: spacing.xs,
+  },
+  rawSet: { gap: spacing.sm, paddingVertical: spacing.sm },
+  rawHeading: { fontSize: 32, lineHeight: 46 },
+  rawCell: {
+    minHeight: 108,
+    backgroundColor: colors.surface,
+    paddingVertical: spacing.sm,
+  },
+  rawValue: { fontSize: 54, lineHeight: 76, fontWeight: '800' },
+  rawRest: {
+    gap: spacing.sm,
+    padding: spacing.md,
+    backgroundColor: colors.surface,
+    borderRadius: radius.md,
+  },
+  rawTimer: { fontSize: 76, lineHeight: 106, textAlign: 'center' },
   valueCell: { justifyContent: 'center', alignItems: 'center' },
   valueText: {
     maxWidth: '100%',

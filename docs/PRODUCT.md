@@ -1,5 +1,22 @@
 # CRESUM — Product Definition
 
+## 2026-12-17 — Raw Performance V2 and Home widget editing
+
+Profile → Appearance offers Raw Performance V2 as an opt-in style. It leaves
+the stored system/light/dark preference intact. Home and Workout share the same
+training state, history, layouts and units as Original and Lime Tempo. Compact
+spacing or a workout in progress replaces the cover with the shorter header.
+For a valid ordinary set, use the inline controls to adjust weight and reps
+without completing it. Tap a value for the full editor. The original editor
+continues to handle empty, bilateral, failure and drop sets.
+
+On Home in all styles, hold a widget for its supported sizes, removal and
+layout actions. In edit mode drag tiles, resize from the corner, hide with
+minus and use plus to restore hidden widgets or find a new metric. Tap a
+tile for its own controls, including spacing and accessible moves. Expand
+card spacing for density and reset. Done commits the draft. Cancel discards
+it. Start/resume stays available. Progress retains its separate editor.
+
 ## Competitive follow-up — approved 2026-12-16
 
 Users should be able to move supported workout history into and out of CRESUM

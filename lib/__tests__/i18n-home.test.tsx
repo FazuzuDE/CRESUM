@@ -79,30 +79,19 @@ it('changes Home language with calendar selection and unsaved layout preserved',
     );
     await press('Startseite anpassen');
     const editor = view!.root.findByType(HomeLayoutEditor);
-    const switches = view!.root.findAll(
-      (n: { props: { accessibilityLabel?: string } }) =>
-        n.props.accessibilityLabel === 'Anzeigen: Deine Woche',
-    );
-    act(() =>
-      switches
-        .find(
-          (n: { props: { onValueChange?: unknown } }) => n.props.onValueChange,
-        )!
-        .props.onValueChange(false),
-    );
+    const minus = (name: string) =>
+      view!.root
+        .findAll(isPressable)
+        .find((n: any) => n.props.accessibilityLabel === name);
+    expect(minus('Ausgeblendet · Deine Woche')).toBeDefined();
+    act(() => minus('Ausgeblendet · Deine Woche')!.props.onPress());
     await act(async () => {
       await locale.select('fr');
     });
     expect(view!.root.findByType(HomeLayoutEditor)).toBe(editor);
-    const toggle = view!.root.findAll(
-      (n: {
-        props: { accessibilityLabel?: string; onValueChange?: unknown };
-      }) =>
-        n.props.accessibilityLabel === 'Afficher : Ta semaine' &&
-        Boolean(n.props.onValueChange),
-    )[0];
-    expect(toggle.props.value).toBe(false);
-    await press('Enregistrer la disposition');
+    expect(minus('Masqué · Ta semaine')).toBeUndefined();
+    expect(view!.root.findAllByProps({ testID: 'move-week' })).toHaveLength(0);
+    await press('Terminé');
     await act(async () => {});
     const saved = JSON.parse((await AsyncStorage.getItem(HOME_LAYOUT_KEY))!);
     expect(

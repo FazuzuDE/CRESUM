@@ -11122,5 +11122,157 @@
     "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/NewExpression/VariableDeclaration",
     "kind": "internal",
     "reason": "Presentation-only equipment ID; it is not user-facing copy."
+  },
+  {
+    "file": "components/AppThemeProvider.tsx",
+    "line": 115,
+    "text": "raw",
+    "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Palette, font, icon or test identifier."
+  },
+  {
+    "file": "components/AppThemeProvider.tsx",
+    "line": 115,
+    "text": "limeTempo",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Palette, font, icon or test identifier."
+  },
+  {
+    "file": "components/HomeLayoutEditor.tsx",
+    "line": 401,
+    "text": "chevron-up",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Palette, font, icon or test identifier."
+  },
+  {
+    "file": "components/HomeLayoutEditor.tsx",
+    "line": 401,
+    "text": "chevron-down",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Palette, font, icon or test identifier."
+  },
+  {
+    "file": "components/HomeRouteHero.tsx",
+    "line": 12,
+    "text": "Raw Performance V2",
+    "context": "StringLiteral/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "brand",
+    "reason": "Shared product or visual style name in every locale."
+  },
+  {
+    "file": "components/RawPerformance.tsx",
+    "line": 24,
+    "text": "RawOswald",
+    "context": "StringLiteral/CallExpression/PropertyAccessExpression/CallExpression/VoidExpression",
+    "kind": "internal",
+    "reason": "Palette, font, icon or test identifier."
+  },
+  {
+    "file": "components/RawPerformance.tsx",
+    "line": 48,
+    "text": "CRESUM",
+    "context": "JsxText/JsxElement/JsxElement/ParenthesizedExpression/ReturnStatement",
+    "kind": "brand",
+    "reason": "Shared product or visual style name in every locale."
+  },
+  {
+    "file": "components/RawPerformance.tsx",
+    "line": 101,
+    "text": "`${state.progress * 100}%`",
+    "context": "TemplateExpression/PropertyAssignment:width/ObjectLiteralExpression/JsxExpression/JsxAttribute:style",
+    "kind": "internal",
+    "reason": "Relative progress track width."
+  },
+  {
+    "file": "components/RawPerformance.tsx",
+    "line": 136,
+    "text": "RawOswald",
+    "context": "StringLiteral/PropertyAssignment:fontFamily/ObjectLiteralExpression/PropertyAssignment:face/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Palette, font, icon or test identifier."
+  },
+  {
+    "file": "components/Workout.tsx",
+    "line": 959,
+    "text": "`${(completed / total) * 100}%`",
+    "context": "TemplateExpression/ConditionalExpression/PropertyAssignment:width/ObjectLiteralExpression/ArrayLiteralExpression",
+    "kind": "internal",
+    "reason": "Relative progress track width."
+  },
+  {
+    "file": "components/Workout.tsx",
+    "line": 1382,
+    "text": "raw-set-value",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
+    "kind": "internal",
+    "reason": "Palette, font, icon or test identifier."
+  },
+  {
+    "file": "components/Workout.tsx",
+    "line": 1453,
+    "text": "weight",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "Internal theme, field, font, icon or test identifier."
+  },
+  {
+    "file": "components/Workout.tsx",
+    "line": 1453,
+    "text": "reps",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "Internal theme, field, font, icon or test identifier."
+  },
+  {
+    "file": "components/Workout.tsx",
+    "line": 1459,
+    "text": "entry.decreaseWeight",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Existing localized set adjustment key."
+  },
+  {
+    "file": "components/Workout.tsx",
+    "line": 1460,
+    "text": "entry.increaseWeight",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Existing localized set adjustment key."
+  },
+  {
+    "file": "components/Workout.tsx",
+    "line": 1462,
+    "text": "entry.decreaseReps",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Existing localized set adjustment key."
+  },
+  {
+    "file": "components/Workout.tsx",
+    "line": 1463,
+    "text": "entry.increaseReps",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Existing localized set adjustment key."
+  },
+  {
+    "file": "components/Workout.tsx",
+    "line": 1523,
+    "text": "remove",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal theme, field, font, icon or test identifier."
+  },
+  {
+    "file": "components/Workout.tsx",
+    "line": 1523,
+    "text": "add",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal theme, field, font, icon or test identifier."
   }
 ]
