@@ -197,6 +197,7 @@ const defaultLocales = (Object.keys(localeRegistry) as AppLocale[]).filter(
     locale !== 'ca' &&
     locale !== 'ga' &&
     locale !== 'uz' &&
+    locale !== 'ka' &&
     locale !== 'sq' &&
     locale !== 'is' &&
     locale !== 'be' &&
@@ -354,6 +355,18 @@ const uzbekCrossLocaleNames = new Map(
   ]),
 );
 let uzbekDocuments: Map<string, SearchDocument> | undefined;
+const georgianCrossLocaleNames = new Map(
+  exerciseLibrary.map(({ id }) => [
+    id,
+    new Set(
+      field([
+        label('ka', `catalog.exercise.${id}`),
+        ...searchAliases.ka.exercise[id],
+      ]).values,
+    ),
+  ]),
+);
+let georgianDocuments: Map<string, SearchDocument> | undefined;
 const catalanCrossLocaleNames = new Map(
   exerciseLibrary.map(({ id }) => [
     id,
@@ -417,6 +430,11 @@ function searchDocumentsFor(locale: AppLocale) {
     return (irishDocuments ??= buildSearchDocuments([...defaultLocales, 'ga']));
   if (locale === 'uz')
     return (uzbekDocuments ??= buildSearchDocuments([...defaultLocales, 'uz']));
+  if (locale === 'ka')
+    return (georgianDocuments ??= buildSearchDocuments([
+      ...defaultLocales,
+      'ka',
+    ]));
   if (locale === 'ca') {
     return (catalanDocuments ??= buildSearchDocuments([
       ...defaultLocales,
@@ -569,6 +587,8 @@ export function exerciseSearchScore(
       best = Math.max(best, 1000.5);
     if (locale === 'uz' && uzbekCrossLocaleNames.get(id)?.has(value))
       best = Math.max(best, 1000.5);
+    if (locale === 'ka' && georgianCrossLocaleNames.get(id)?.has(value))
+      best = Math.max(best, 1000.5);
     if (locale === 'ca' && catalanExact.get(id)?.names.values.includes(value))
       best = Math.max(best, 1000.5);
     if (locale === 'sq' && albanianExact.get(id)?.names.values.includes(value))
@@ -690,6 +710,12 @@ export function exerciseSearchScore(
     if ((uzbek ?? query.values).some((value) => exactNames?.has(value)))
       return 1;
   }
+  // Existing locales receive missing exact Georgian names, not Georgian
+  // fuzzy terms or equipment/muscle synonyms, and keep their positive scores.
+  if (!best && id && locale !== 'ka') {
+    const exactNames = georgianCrossLocaleNames.get(id);
+    if (query.values.some((value) => exactNames?.has(value))) return 1;
+  }
   return best;
 }
 
@@ -698,6 +724,7 @@ let equipmentIndex: Map<string, Field> | undefined;
 let catalanEquipmentIndex: Map<string, Field> | undefined;
 let irishEquipmentIndex: Map<string, Field> | undefined;
 let uzbekEquipmentIndex: Map<string, Field> | undefined;
+let georgianEquipmentIndex: Map<string, Field> | undefined;
 let hebrewEquipmentIndex: Map<string, Field> | undefined;
 export function searchEquipment(query: string, locale?: AppLocale) {
   const terms = prepareExerciseQuery(query);
@@ -705,7 +732,11 @@ export function searchEquipment(query: string, locale?: AppLocale) {
   if (!equipmentIndex) {
     const locales = (Object.keys(localeRegistry) as AppLocale[]).filter(
       (entry) =>
-        entry !== 'he' && entry !== 'ca' && entry !== 'ga' && entry !== 'uz',
+        entry !== 'he' &&
+        entry !== 'ca' &&
+        entry !== 'ga' &&
+        entry !== 'uz' &&
+        entry !== 'ka',
     );
     equipmentIndex = new Map(
       exerciseEquipmentCatalog.map((item) => {
@@ -793,7 +824,21 @@ export function searchEquipment(query: string, locale?: AppLocale) {
   );
   const uzbekIndex = uzbekEquipmentIndex;
   const uzbekTerms = uzbekQueryValues.get(terms) ?? terms.values;
+  if (!georgianEquipmentIndex) {
+    georgianEquipmentIndex = new Map(
+      exerciseEquipmentCatalog.map((item) => {
+        const id = item.id as keyof SearchAliasCatalog['equipment'];
+        const key =
+          'messageKey' in item ? item.messageKey : `catalog.equipment.${id}`;
+        return [
+          id,
+          field([label('ka', key), ...searchAliases.ka.equipment[id]]),
+        ];
+      }),
+    );
+  }
   const catalanIndex = catalanEquipmentIndex;
+  const georgianIndex = georgianEquipmentIndex;
   return exerciseEquipmentCatalog.filter(
     (item) =>
       terms.values.some((term) =>
@@ -810,6 +855,13 @@ export function searchEquipment(query: string, locale?: AppLocale) {
         locale === 'uz'
           ? fieldScore(uzbekIndex.get(item.id)!, term) > 0
           : uzbekIndex.get(item.id)!.values.includes(term),
+      ) ||
+      // Explicit Georgian UI gets fuzzy matching. The locale-agnostic picker
+      // and older locales get exact names only, in the existing catalog order.
+      terms.values.some((term) =>
+        locale === 'ka'
+          ? fieldScore(georgianIndex.get(item.id)!, term) > 0
+          : georgianIndex.get(item.id)!.values.includes(term),
       ) ||
       terms.values.some((term) => fieldScore(index.get(item.id)!, term) > 0) ||
       hebrewTerms.some(

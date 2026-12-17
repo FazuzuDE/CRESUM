@@ -474,6 +474,20 @@ import heProgress from './locales/he/progress';
 import heSharing from './locales/he/sharing';
 import heTechniqueContent from './locales/he/technique-content';
 import heWorkout from './locales/he/workout';
+import kaCatalog from './locales/ka/catalog';
+import kaCommon from './locales/ka/common';
+import kaEditor from './locales/ka/editor';
+import kaEquipment from './locales/ka/equipment';
+import kaHistory from './locales/ka/history';
+import kaHome from './locales/ka/home';
+import kaLibrary from './locales/ka/library';
+import kaOnboarding from './locales/ka/onboarding';
+import kaProfile from './locales/ka/profile';
+import kaProgramTechnique from './locales/ka/program-technique';
+import kaProgress from './locales/ka/progress';
+import kaSharing from './locales/ka/sharing';
+import kaTechniqueContent from './locales/ka/technique-content';
+import kaWorkout from './locales/ka/workout';
 import uzCatalog from './locales/uz/catalog';
 import uzCommon from './locales/uz/common';
 import uzEditor from './locales/uz/editor';
@@ -1382,6 +1396,22 @@ const he = {
   ...heTechniqueContent,
   ...heWorkout,
 };
+const ka = {
+  ...kaCatalog,
+  ...kaCommon,
+  ...kaEditor,
+  ...kaEquipment,
+  ...kaHistory,
+  ...kaHome,
+  ...kaLibrary,
+  ...kaOnboarding,
+  ...kaProfile,
+  ...kaProgramTechnique,
+  ...kaProgress,
+  ...kaSharing,
+  ...kaTechniqueContent,
+  ...kaWorkout,
+};
 const uz = {
   ...uzCatalog,
   ...uzCommon,
@@ -1574,6 +1604,7 @@ export const catalogs = {
   et,
   lv,
   sq,
+  ka,
   uz,
   ga,
   ca,

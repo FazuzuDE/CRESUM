@@ -27,6 +27,7 @@ export const localeRegistry = {
     released: false,
   },
   ta: { flag: '🇮🇳', nativeName: 'தமிழ்', direction: 'ltr', released: false },
+  ka: { flag: '🇬🇪', nativeName: 'ქართული', direction: 'ltr', released: false },
   te: { flag: '🇮🇳', nativeName: 'తెలుగు', direction: 'ltr', released: false },
   ur: { flag: '🇵🇰', nativeName: 'اردو', direction: 'rtl', released: false },
   th: { flag: '🇹🇭', nativeName: 'ไทย', direction: 'ltr', released: false },
@@ -163,6 +164,14 @@ export function resolveLocale(
   for (const tag of deviceTags) {
     if (!/^[a-z]{2,3}(?:-[a-z0-9]{2,8})*$/i.test(tag)) continue;
     const language = tag.split('-')[0].toLowerCase();
+    if (language === 'ka') {
+      const explicitScript = tag.toLowerCase().split('-')[1];
+      // Only the modern Georgian-script translation is available. Do not
+      // conflate an explicit Latin or other script with a generic Georgian tag.
+      if (/^[a-z]{4}$/.test(explicitScript ?? '') && explicitScript !== 'geor')
+        continue;
+      return 'ka';
+    }
     if (language === 'sr') {
       const subtags = tag.toLowerCase().split('-').slice(1);
       const region = /^[a-z]{4}$/.test(subtags[0] ?? '')

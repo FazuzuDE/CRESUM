@@ -33,6 +33,13 @@ import {
   formatIrishDateFallback,
   needsIrishDateFallback,
 } from './irish-formats';
+import {
+  formatGeorgianDateFallback,
+  formatGeorgianNumberFallback,
+  needsGeorgianDateFallback,
+  needsGeorgianNumberFallback,
+  georgianLocaleTag,
+} from './georgian-formats';
 import type { AppLocale } from './registry';
 import type { WorkoutSession } from '../workout-model';
 import {
@@ -51,6 +58,7 @@ export function displayNumberingSystem(locale: AppLocale) {
 export function formatLocaleTag(locale: AppLocale) {
   if (locale === 'uz') return uzbekLocaleTag;
   if (locale === 'ta') return 'ta-IN';
+  if (locale === 'ka') return georgianLocaleTag;
   if (locale === 'sr-Cyrl' || locale === 'sr-Latn') return locale + '-RS';
   if (locale === 'lv') return 'lv-LV';
   if (locale === 'kk') return 'kk-KZ';
@@ -92,6 +100,8 @@ export function formatNumber(
 ): string {
   if (locale === 'uz' && needsUzbekNumberFallback())
     return formatUzbekNumberFallback(value, options);
+  if (locale === 'ka' && needsGeorgianNumberFallback())
+    return formatGeorgianNumberFallback(value, options);
   if (locale === 'is' && needsIcelandicNumberFallback())
     return formatIcelandicNumberFallback(value, options);
   if (locale === 'be' && needsBelarusianNumberFallback())
@@ -112,6 +122,8 @@ export function formatDate(
 ): string {
   if (locale === 'uz' && needsUzbekDateFallback())
     return formatUzbekDateFallback(new Date(epochMs), options);
+  if (locale === 'ka' && needsGeorgianDateFallback())
+    return formatGeorgianDateFallback(new Date(epochMs), options);
   if (locale === 'is' && needsIcelandicDateFallback())
     return formatIcelandicDateFallback(new Date(epochMs), options);
   if (locale === 'be' && needsBelarusianDateFallback())

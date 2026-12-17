@@ -24,6 +24,11 @@ import {
   needsAlbanianDateFallback,
 } from './i18n/albanian-formats';
 
+import {
+  formatGeorgianDateFallback,
+  needsGeorgianDateFallback,
+} from './i18n/georgian-formats';
+
 /** Local calendar dates; never use Date's special 1900 offset for years 1–99. */
 export function calendarTime(year: number, month: number, day: number) {
   const date = new Date(0);
@@ -45,6 +50,10 @@ export function projectDatePicker(
     day = date.getDate();
   const useIrishFallback =
     (locale === 'ga' || locale === 'ga-IE') && needsIrishDateFallback();
+  const useGeorgianFallback =
+    locale !== undefined &&
+    /^ka(?:-geor)?(?:-[a-z]{2}|-\d{3})?$/i.test(locale) &&
+    needsGeorgianDateFallback();
   const firstYear = new Date(minimum).getFullYear();
   const lastYear = new Date(maximum).getFullYear();
   const useUzbekFallback =
@@ -61,6 +70,8 @@ export function projectDatePicker(
       ),
       Array.from({ length: 12 }, (_, i) => {
         const date = new Date(2000, i, 1);
+        if (useGeorgianFallback)
+          return formatGeorgianDateFallback(date, { month: 'long' });
         if (useIrishFallback)
           return formatIrishDateFallback(date, { month: 'long' });
         if (
