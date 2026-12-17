@@ -1,4 +1,8 @@
 import {
+  formatIrishDateFallback,
+  needsIrishDateFallback,
+} from './i18n/irish-formats';
+import {
   formatKazakhDateFallback,
   needsKazakhDateFallback,
 } from './i18n/kazakh-formats';
@@ -34,6 +38,8 @@ export function projectDatePicker(
   const year = date.getFullYear(),
     month = date.getMonth(),
     day = date.getDate();
+  const useIrishFallback =
+    (locale === 'ga' || locale === 'ga-IE') && needsIrishDateFallback();
   const firstYear = new Date(minimum).getFullYear();
   const lastYear = new Date(maximum).getFullYear();
   return {
@@ -44,6 +50,8 @@ export function projectDatePicker(
       ),
       Array.from({ length: 12 }, (_, i) => {
         const date = new Date(2000, i, 1);
+        if (useIrishFallback)
+          return formatIrishDateFallback(date, { month: 'long' });
         if (
           (locale === 'kk' || locale === 'kk-KZ') &&
           needsKazakhDateFallback()

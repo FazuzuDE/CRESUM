@@ -47,6 +47,7 @@ export const localeRegistry = {
   kk: { flag: '🇰🇿', nativeName: 'Қазақша', direction: 'ltr', released: false },
   he: { flag: '🇮🇱', nativeName: 'עברית', direction: 'rtl', released: false },
   ca: { flag: '🇪🇸', nativeName: 'Català', direction: 'ltr', released: false },
+  ga: { flag: '🇮🇪', nativeName: 'Gaeilge', direction: 'ltr', released: false },
   sq: { flag: '🇦🇱', nativeName: 'Shqip', direction: 'ltr', released: false },
   et: { flag: '🇪🇪', nativeName: 'Eesti', direction: 'ltr', released: false },
   sl: {
