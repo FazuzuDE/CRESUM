@@ -175,10 +175,17 @@ it('keeps pilot display titles and guide scope capitalized without relying on se
     ] as const) {
       const messages = catalogs[locale] as Record<string, unknown>;
       const title = catalogLabel(locale, 'exercise', id, '');
+      const scope = messages[`guide.${id}.scope`];
       expect(title).not.toBe('');
-      expect(title).not.toMatch(/^\p{Ll}/u);
-      expect(messages[`guide.${id}.scope`]).toBeTruthy();
-      expect(messages[`guide.${id}.scope`]).not.toMatch(/^\p{Ll}/u);
+      expect(scope).toBeTruthy();
+      if (locale === 'ka') {
+        // Georgian prose uses Mkhedruli, not Mtavruli display capitals.
+        expect(title).toMatch(/^[ა-ჰ]/u);
+        expect(scope).toMatch(/^[ა-ჰ]/u);
+      } else {
+        expect(title).not.toMatch(/^\p{Ll}/u);
+        expect(scope).not.toMatch(/^\p{Ll}/u);
+      }
     }
   }
   expect(catalogLabel('ru', 'exercise', 'cable-rope-pull-through', '')).toBe(
