@@ -164,6 +164,7 @@ const defaultLocales = (Object.keys(localeRegistry) as AppLocale[]).filter(
     !isSerbian(locale) &&
     locale !== 'et' &&
     locale !== 'lv' &&
+    locale !== 'kk' &&
     locale !== 'sq' &&
     locale !== 'is' &&
     locale !== 'be' &&
@@ -267,6 +268,8 @@ const icelandicCrossLocaleNames = new Map(
 let icelandicDocuments: Map<string, SearchDocument> | undefined;
 const belarusianExact = buildSearchDocuments(['be']);
 let belarusianDocuments: Map<string, SearchDocument> | undefined;
+const kazakhExact = buildSearchDocuments(['kk']);
+let kazakhDocuments: Map<string, SearchDocument> | undefined;
 const albanianExact = buildSearchDocuments(['sq']);
 let albanianDocuments: Map<string, SearchDocument> | undefined;
 const estonianExact = buildSearchDocuments(['et']);
@@ -298,6 +301,12 @@ function searchDocumentsFor(locale: AppLocale) {
     return (belarusianDocuments ??= buildSearchDocuments([
       ...defaultLocales,
       'be',
+    ]));
+  }
+  if (locale === 'kk') {
+    return (kazakhDocuments ??= buildSearchDocuments([
+      ...defaultLocales,
+      'kk',
     ]));
   }
   if (locale === 'sq') {
@@ -430,6 +439,8 @@ export function exerciseSearchScore(
       belarusianExact.get(id)?.names.values.includes(value)
     )
       best = Math.max(best, 1000.5);
+    if (locale === 'kk' && kazakhExact.get(id)?.names.values.includes(value))
+      best = Math.max(best, 1000.5);
     if (locale === 'sq' && albanianExact.get(id)?.names.values.includes(value))
       best = Math.max(best, 1000.5);
     if (locale === 'lv' && latvianExact.get(id)?.names.values.includes(value))
@@ -511,6 +522,11 @@ export function exerciseSearchScore(
   }
   if (!best && id && locale !== 'lt') {
     const exactNames = lithuanianExact.get(id)?.names.values;
+    if (query.values.some((value) => exactNames?.includes(value))) return 1;
+  }
+  // Exact Kazakh names can fill missing legacy matches without changing any positive score.
+  if (!best && id && locale !== 'kk') {
+    const exactNames = kazakhExact.get(id)?.names.values;
     if (query.values.some((value) => exactNames?.includes(value))) return 1;
   }
   return best;

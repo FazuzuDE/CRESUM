@@ -64,6 +64,7 @@
       "sr-Latn": "./lib/i18n/locales/sr-Latn/native.json",
       "lv": "./lib/i18n/locales/lv/native.json",
       "sq": "./lib/i18n/locales/sq/native.json",
+      "kk": "./lib/i18n/locales/kk/native.json",
       "be": "./lib/i18n/locales/be/native.json",
       "is": "./lib/i18n/locales/is/native.json",
       "et": "./lib/i18n/locales/et/native.json",

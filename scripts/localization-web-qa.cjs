@@ -318,6 +318,7 @@ async function main() {
         const estonian = locale === 'et';
         const latvian = locale === 'lv';
         const albanian = locale === 'sq';
+        const kazakh = locale === 'kk';
         const icelandic = locale === 'is';
         const belarusian = locale === 'be';
         const portuguese = locale === 'pt-PT' || locale === 'pt-BR';
@@ -333,6 +334,7 @@ async function main() {
           estonian ||
           latvian ||
           albanian ||
+          kazakh ||
           icelandic ||
           belarusian ||
           lithuanian ||
@@ -588,6 +590,7 @@ async function main() {
               estonian ||
               latvian ||
               albanian ||
+              kazakh ||
               icelandic ||
               belarusian ||
               lithuanian ||
@@ -608,6 +611,7 @@ async function main() {
                   (albanian ? 'albanian' : 'icelandic') + 'DeviceLanguage'
                 ] = true;
               else if (belarusian) result.belarusianDeviceLanguage = true;
+              else if (kazakh) result.kazakhDeviceLanguage = true;
               else if (lithuanian) result.lithuanianDeviceLanguage = true;
               else if (bulgarian) result.bulgarianDeviceLanguage = true;
               else result.slovakDeviceLanguage = true;
@@ -982,6 +986,7 @@ async function main() {
               estonian ||
               latvian ||
               albanian ||
+              kazakh ||
               icelandic ||
               belarusian ||
               lithuanian
@@ -1005,6 +1010,7 @@ async function main() {
                 ] = true;
               else if (belarusian)
                 result.belarusianSettingsSelectionPersists = true;
+              else if (kazakh) result.kazakhSettingsSelectionPersists = true;
               else if (lithuanian)
                 result.lithuanianSettingsSelectionPersists = true;
               else if (bulgarian)
@@ -1228,6 +1234,12 @@ async function main() {
                   'bodyweight-squat',
                   'bodyweight-floor-reverse-crunch',
                 ].map((id) => [aliases.be.exercise[id][0], id]);
+              if (kazakh)
+                localizedQueries = [
+                  'barbell-deadlift',
+                  'bodyweight-squat',
+                  'bodyweight-floor-reverse-crunch',
+                ].map((id) => [aliases.kk.exercise[id][0], id]);
               for (const [term, exercise] of localizedQueries) {
                 await query.fill(term);
                 await page
@@ -1254,6 +1266,7 @@ async function main() {
                   (albanian ? 'albanian' : 'icelandic') + 'OfflineSearch'
                 ] = true;
               else if (belarusian) result.belarusianOfflineSearch = true;
+              else if (kazakh) result.kazakhOfflineSearch = true;
               else if (lithuanian) result.lithuanianOfflineSearch = true;
               else if (bulgarian) result.bulgarianOfflineSearch = true;
               else if (slovak) result.slovakOfflineSearch = true;
@@ -1566,6 +1579,7 @@ async function main() {
           await button('entry.useKeypad').click();
           const manualWeight =
             portuguese ||
+            kazakh ||
             [
               'cs',
               'da',
@@ -1610,6 +1624,7 @@ async function main() {
               estonian ||
               latvian ||
               albanian ||
+              kazakh ||
               icelandic ||
               belarusian ||
               lithuanian) &&
@@ -1642,6 +1657,7 @@ async function main() {
                 estonian ||
                 latvian ||
                 albanian ||
+                kazakh ||
                 icelandic ||
                 belarusian ||
                 lithuanian) &&
@@ -1664,6 +1680,7 @@ async function main() {
             else if (albanian || icelandic)
               result[(albanian ? 'albanian' : 'icelandic') + 'Input'] = input;
             else if (belarusian) result.belarusianInput = input;
+            else if (kazakh) result.kazakhInput = input;
             else if (lithuanian) result.lithuanianInput = input;
             else if (bulgarian) result.bulgarianInput = input;
             else result.portugueseInput = input;
@@ -2035,10 +2052,25 @@ async function main() {
             taiwan ||
             portuguese ||
             albanian ||
+            kazakh ||
             icelandic ||
             belarusian
           ) {
             await button('home.openCalendar').click();
+            if (kazakh) {
+              const formatted = formatDate(
+                'kk',
+                await page.evaluate(() => Date.now()),
+                {
+                  month: 'long',
+                  year: 'numeric',
+                },
+              );
+              await page
+                .getByRole('heading', { name: formatted, exact: true })
+                .waitFor();
+              result.kazakhCalendar = formatted;
+            }
             if (portuguese) {
               const month = await page.evaluate(
                 (locale) =>

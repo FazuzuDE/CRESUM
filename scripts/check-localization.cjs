@@ -74,6 +74,7 @@ const strictCopyLocales = [
   'sq',
   'is',
   'be',
+  'kk',
 ];
 
 const sourceReviewedLocales = [
@@ -98,6 +99,7 @@ const sourceReviewedLocales = [
   'sq',
   'is',
   'be',
+  'kk',
 ];
 
 function validateReviewedSource(locale, current, reviewed) {
