@@ -1,4 +1,8 @@
 import {
+  formatKazakhDateFallback,
+  needsKazakhDateFallback,
+} from './i18n/kazakh-formats';
+import {
   formatIcelandicDateFallback,
   needsIcelandicDateFallback,
 } from './i18n/icelandic-formats';
@@ -40,6 +44,11 @@ export function projectDatePicker(
       ),
       Array.from({ length: 12 }, (_, i) => {
         const date = new Date(2000, i, 1);
+        if (
+          (locale === 'kk' || locale === 'kk-KZ') &&
+          needsKazakhDateFallback()
+        )
+          return formatKazakhDateFallback(date, { month: 'long' });
         if (
           (locale === 'is' || locale === 'is-IS') &&
           needsIcelandicDateFallback()

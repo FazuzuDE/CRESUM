@@ -16,6 +16,12 @@ import {
   needsBelarusianDateFallback,
   needsBelarusianNumberFallback,
 } from './belarusian-formats';
+import {
+  formatKazakhDateFallback,
+  formatKazakhNumberFallback,
+  needsKazakhDateFallback,
+  needsKazakhNumberFallback,
+} from './kazakh-formats';
 import type { AppLocale } from './registry';
 import type { WorkoutSession } from '../workout-model';
 import {
@@ -34,6 +40,7 @@ export function formatLocaleTag(locale: AppLocale) {
   if (locale === 'ta') return 'ta-IN';
   if (locale === 'sr-Cyrl' || locale === 'sr-Latn') return locale + '-RS';
   if (locale === 'lv') return 'lv-LV';
+  if (locale === 'kk') return 'kk-KZ';
   if (locale === 'sq') return 'sq-AL';
   if (locale === 'is') return 'is-IS';
   if (locale === 'be') return 'be-BY';
@@ -71,6 +78,8 @@ export function formatNumber(
     return formatIcelandicNumberFallback(value, options);
   if (locale === 'be' && needsBelarusianNumberFallback())
     return formatBelarusianNumberFallback(value, options);
+  if (locale === 'kk' && needsKazakhNumberFallback())
+    return formatKazakhNumberFallback(value, options);
   if (locale === 'sq' && needsAlbanianNumberFallback())
     return formatAlbanianNumberFallback(value, options);
   return new Intl.NumberFormat(formatLocaleTag(locale), {
@@ -87,6 +96,8 @@ export function formatDate(
     return formatIcelandicDateFallback(new Date(epochMs), options);
   if (locale === 'be' && needsBelarusianDateFallback())
     return formatBelarusianDateFallback(new Date(epochMs), options);
+  if (locale === 'kk' && needsKazakhDateFallback())
+    return formatKazakhDateFallback(new Date(epochMs), options);
   if (locale === 'sq' && needsAlbanianDateFallback())
     return formatAlbanianDateFallback(new Date(epochMs), options);
   return new Intl.DateTimeFormat(formatLocaleTag(locale), {

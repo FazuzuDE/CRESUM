@@ -446,6 +446,20 @@ import beProgress from './locales/be/progress';
 import beSharing from './locales/be/sharing';
 import beTechniqueContent from './locales/be/technique-content';
 import beWorkout from './locales/be/workout';
+import kkCatalog from './locales/kk/catalog';
+import kkCommon from './locales/kk/common';
+import kkEditor from './locales/kk/editor';
+import kkEquipment from './locales/kk/equipment';
+import kkHistory from './locales/kk/history';
+import kkHome from './locales/kk/home';
+import kkLibrary from './locales/kk/library';
+import kkOnboarding from './locales/kk/onboarding';
+import kkProfile from './locales/kk/profile';
+import kkProgramTechnique from './locales/kk/program-technique';
+import kkProgress from './locales/kk/progress';
+import kkSharing from './locales/kk/sharing';
+import kkTechniqueContent from './locales/kk/technique-content';
+import kkWorkout from './locales/kk/workout';
 import sqCatalog from './locales/sq/catalog';
 import sqCommon from './locales/sq/common';
 import sqEditor from './locales/sq/editor';
@@ -1280,6 +1294,22 @@ const be = {
   ...beTechniqueContent,
   ...beWorkout,
 };
+const kk = {
+  ...kkCatalog,
+  ...kkCommon,
+  ...kkEditor,
+  ...kkEquipment,
+  ...kkHistory,
+  ...kkHome,
+  ...kkLibrary,
+  ...kkOnboarding,
+  ...kkProfile,
+  ...kkProgramTechnique,
+  ...kkProgress,
+  ...kkSharing,
+  ...kkTechniqueContent,
+  ...kkWorkout,
+};
 const sq = {
   ...sqCatalog,
   ...sqCommon,
@@ -1424,6 +1454,7 @@ export const catalogs = {
   et,
   lv,
   sq,
+  kk,
   is,
   be,
   sl,

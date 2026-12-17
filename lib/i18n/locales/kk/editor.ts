@@ -1,0 +1,57 @@
+export default {
+  'quick.title': 'Жылдам мәтіндік енгізу',
+  'quick.hint':
+    'Салмақты, өлшем бірлігін және қайталау санын енгізіңіз. Мысал: {{example}}',
+  'quick.error':
+    'Жаттығуды, салмақты, өлшем бірлігін және қайталау санын тексеріңіз. Тек қалған тәсілдерді енгізіңіз.',
+  'editor.restSeconds': 'Осы жоспардағы демалыс (секунд)',
+  'error.editorEmpty': 'Кемінде бір жаттығуды таңдаңыз.',
+  'error.editorUnavailable':
+    'Сақтамас бұрын қолжетімсіз жаттығуларды алып тастаңыз немесе ауыстырыңыз.',
+  'error.editorMissing': 'Үлгі енді қолжетімсіз.',
+  'editor.discardTitle': 'Жаттығудағы өзгерістерден бас тарту керек пе?',
+  'editor.discardMessage':
+    'Жаттығуға енгізілген сақталмаған өзгерістер жоғалады.',
+  'editor.discard': 'Өзгерістерден бас тарту',
+  'editor.keep': 'Өңдеуді жалғастыру',
+  'editor.create': 'Жаттығу жасау',
+  'editor.edit': 'Жаттығуды өңдеу',
+  'editor.name': 'Жаттығу атауы',
+  'editor.next': 'Келесі',
+  'editor.unavailable': 'Қолжетімсіз жаттығу',
+  'editor.unavailableNamed': 'Қолжетімсіз жаттығу: {{id}}',
+  'editor.sets': 'Жоспарланған тәсілдер',
+  'editor.weight': 'Бастапқы салмақ ({{weightUnit}}) · міндетті емес',
+  'editor.weightLabel': 'Бастапқы салмақ, килограмм',
+  'editor.unset': 'Көрсетілмеген',
+  'editor.help': 'Жоспарланған мәндерді жаттығу кезінде өзгертуге болады.',
+  'editor.updateExercise': 'Жаттығуды жаңарту',
+  'editor.addExercise': 'Жаттығу қосу',
+  'editor.exercises': {
+    one: '{{count, number}} жаттығу',
+    other: '{{count, number}} жаттығу',
+  },
+  'editor.planned': '{{sets}} · {{weight}}',
+  'editor.setCount': {
+    one: '{{count, number}} тәсіл',
+    other: '{{count, number}} тәсіл',
+  },
+  'editor.weightValue': '{{weight}} {{weightUnit}}',
+  'editor.weightUnset': 'салмақ көрсетілмеген',
+  'editor.editNamed': 'Өңдеу: {{name}}',
+  'editor.up': 'Жоғары жылжыту: {{name}}',
+  'editor.down': 'Төмен жылжыту: {{name}}',
+  'editor.remove': 'Алып тастау: {{name}}',
+  'editor.saving': 'Сақталуда…',
+  'editor.save': 'Жаттығуды сақтау',
+  'editor.back': 'Артқа',
+  'editor.cancel': 'Бас тарту',
+  'error.editorName': 'Жаттығу атауын енгізіңіз.',
+  'error.editorDuplicate': 'Бұл жаттығу осы жоспарға қосылған.',
+  'error.editorSets': 'Жоспарланған тәсіл санын 1 мен 20 аралығында енгізіңіз.',
+  'error.editorWeight':
+    'Нөлге тең немесе нөлден үлкен жарамды салмақ енгізіңіз.',
+  'error.editorReview':
+    'Сақтамас бұрын жаттығу атауын, жаттығуларды және жоспарланған мәндерді тексеріңіз.',
+  'error.editorSave': 'Жаттығуды сақтау мүмкін болмады. Қайталап көріңіз.',
+} as const;
