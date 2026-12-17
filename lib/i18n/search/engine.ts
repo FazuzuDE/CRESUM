@@ -177,6 +177,7 @@ const defaultLocales = (Object.keys(localeRegistry) as AppLocale[]).filter(
     locale !== 'lv' &&
     locale !== 'kk' &&
     locale !== 'he' &&
+    locale !== 'ca' &&
     locale !== 'sq' &&
     locale !== 'is' &&
     locale !== 'be' &&
@@ -188,6 +189,13 @@ const defaultLocales = (Object.keys(localeRegistry) as AppLocale[]).filter(
     locale !== 'bg',
 );
 function localSearchTerms(locale: AppLocale, values: readonly string[]) {
+  // Let keyboards without a middle dot find Catalan l·l without modifying
+  // any existing locale's spelling or generic query normalization.
+  if (locale === 'ca')
+    return values.flatMap((value) => {
+      const joined = value.replace(/l[·‧]l/giu, 'll');
+      return joined === value ? [value] : [value, joined];
+    });
   if (locale === 'he') return values.map(withoutHebrewMarks);
   if (locale !== 'is') return values;
   return values.flatMap((value) => {
@@ -298,6 +306,21 @@ const hebrewCrossLocaleNames = new Map(
   ]),
 );
 let hebrewDocuments: Map<string, SearchDocument> | undefined;
+const catalanExact = buildSearchDocuments(['ca']);
+const catalanCrossLocaleNames = new Map(
+  exerciseLibrary.map(({ id }) => [
+    id,
+    new Set(
+      field(
+        localSearchTerms('ca', [
+          label('ca', `catalog.exercise.${id}`),
+          ...searchAliases.ca.exercise[id],
+        ]),
+      ).values,
+    ),
+  ]),
+);
+let catalanDocuments: Map<string, SearchDocument> | undefined;
 const albanianExact = buildSearchDocuments(['sq']);
 let albanianDocuments: Map<string, SearchDocument> | undefined;
 const estonianExact = buildSearchDocuments(['et']);
@@ -341,6 +364,12 @@ function searchDocumentsFor(locale: AppLocale) {
     return (hebrewDocuments ??= buildSearchDocuments([
       ...defaultLocales,
       'he',
+    ]));
+  }
+  if (locale === 'ca') {
+    return (catalanDocuments ??= buildSearchDocuments([
+      ...defaultLocales,
+      'ca',
     ]));
   }
   if (locale === 'sq') {
@@ -480,6 +509,8 @@ export function exerciseSearchScore(
       best = Math.max(best, 1000.5);
     if (locale === 'he' && hebrewExact.get(id)?.names.values.includes(value))
       best = Math.max(best, 1000.5);
+    if (locale === 'ca' && catalanExact.get(id)?.names.values.includes(value))
+      best = Math.max(best, 1000.5);
     if (locale === 'sq' && albanianExact.get(id)?.names.values.includes(value))
       best = Math.max(best, 1000.5);
     if (locale === 'lv' && latvianExact.get(id)?.names.values.includes(value))
@@ -579,18 +610,24 @@ export function exerciseSearchScore(
     if ((unpointed ?? query.values).some((value) => exactNames?.has(value)))
       return 1;
   }
+  // Fill missing cross-language Catalan matches without changing any positive score.
+  if (!best && id && locale !== 'ca') {
+    const exactNames = catalanCrossLocaleNames.get(id);
+    if (query.values.some((value) => exactNames?.has(value))) return 1;
+  }
   return best;
 }
 
 // A separate equipment index keeps exercise ranking and history IDs unchanged.
 let equipmentIndex: Map<string, Field> | undefined;
+let catalanEquipmentIndex: Map<string, Field> | undefined;
 let hebrewEquipmentIndex: Map<string, Field> | undefined;
-export function searchEquipment(query: string) {
+export function searchEquipment(query: string, locale?: AppLocale) {
   const terms = prepareExerciseQuery(query);
   if (!terms.values.length) return exerciseEquipmentCatalog;
   if (!equipmentIndex) {
     const locales = (Object.keys(localeRegistry) as AppLocale[]).filter(
-      (locale) => locale !== 'he',
+      (entry) => entry !== 'he' && entry !== 'ca',
     );
     equipmentIndex = new Map(
       exerciseEquipmentCatalog.map((item) => {
@@ -634,8 +671,30 @@ export function searchEquipment(query: string) {
       }),
     );
   }
+  catalanEquipmentIndex ??= new Map(
+    exerciseEquipmentCatalog.map((item) => {
+      const id = item.id as keyof SearchAliasCatalog['equipment'];
+      const key =
+        'messageKey' in item ? item.messageKey : `catalog.equipment.${id}`;
+      return [
+        id,
+        field(
+          localSearchTerms('ca', [
+            label('ca', key),
+            ...searchAliases.ca.equipment[id],
+          ]),
+        ),
+      ];
+    }),
+  );
+  const catalanIndex = catalanEquipmentIndex;
   return exerciseEquipmentCatalog.filter(
     (item) =>
+      terms.values.some((term) =>
+        locale === 'ca'
+          ? fieldScore(catalanIndex.get(item.id)!, term) > 0
+          : catalanIndex.get(item.id)!.values.includes(term),
+      ) ||
       terms.values.some((term) => fieldScore(index.get(item.id)!, term) > 0) ||
       hebrewTerms.some(
         (term) => fieldScore(hebrewEquipmentIndex!.get(item.id)!, term) > 0,
