@@ -128,9 +128,24 @@ it.each([
   }
   measure('volume', 100);
   measure('wrapped', 0);
+  const event = (y: number) => ({ nativeEvent: { pageX: 100, pageY: y } });
+  // Moving within the same destination cell updates only the visual position,
+  // not the editor tree. Crossing into another cell previews a new order.
+  const move = () => handle('move-volume').props;
+  await act(async () => move().onResponderGrant(event(150)));
+  const before = move().onResponderMove;
+  await act(async () => before(event(146)));
+  expect(move().onResponderMove).toBe(before);
+  await act(async () => move().onResponderMove(event(50)));
+  expect(move().onResponderMove).not.toBe(before);
+  await act(async () => move().onResponderTerminate());
+  // A stale release after cancellation must neither reorder nor persist.
+  await act(async () => move().onResponderRelease(event(50)));
+  expect(await AsyncStorage.getItem(PROGRESS_LAYOUT_KEY)).toBeNull();
+
   const drag = async (id: string, pageY: number) => {
-    const event = (y: number) => ({ nativeEvent: { pageX: 100, pageY: y } });
     await act(async () => handle(id).props.onResponderGrant(event(150)));
+    await act(async () => handle(id).props.onResponderMove(event(pageY)));
     await act(async () => handle(id).props.onResponderRelease(event(pageY)));
   };
   await drag('resize-volume', 250);
@@ -184,47 +199,53 @@ it.each([
   await act(async () => view.unmount());
 });
 
-it('renders identical squares for a volume image and a fallback symbol', async () => {
-  let view: any;
-  await act(async () => {
-    view = create(
-      <AppThemeProvider storage={AsyncStorage}>
-        <WidgetBoard<string>
-          layout={{
-            version: 2,
-            density: 'regular',
-            widgets: [
-              {
-                id: 'metric-1',
-                size: 'icon',
-                visible: true,
-                metric: { kind: 'volume', period: '4W' },
-              },
-              {
-                id: 'metric-2',
-                size: 'icon',
-                visible: true,
-                metric: { kind: 'workouts', period: '4W' },
-              },
-            ],
-          }}
-          tiles={{}}
-          data={{ history: [], now: 0 }}
-          disabled={false}
-          onEdit={() => {}}
-        />
-      </AppThemeProvider>,
+it.each(['icon', 'column'] as const)(
+  'keeps %s dimensions identical for artwork and a fallback',
+  async (size) => {
+    let view: any;
+    await act(async () => {
+      view = create(
+        <AppThemeProvider storage={AsyncStorage}>
+          <WidgetBoard<string>
+            layout={{
+              version: 2,
+              density: 'regular',
+              widgets: [
+                {
+                  id: 'metric-1',
+                  size,
+                  visible: true,
+                  metric: { kind: 'volume', period: '4W' },
+                },
+                {
+                  id: 'metric-2',
+                  size,
+                  visible: true,
+                  metric: { kind: 'workouts', period: '4W' },
+                },
+              ],
+            }}
+            tiles={{}}
+            data={{ history: [], now: 0 }}
+            disabled={false}
+            onEdit={() => {}}
+          />
+        </AppThemeProvider>,
+      );
+    });
+    const dimensions = (testID: string) => {
+      const tile = view.root.findAllByProps({ testID })[0];
+      const style = StyleSheet.flatten(
+        tile.findAll(isPressable)[0].props.style({ pressed: false }),
+      );
+      expect(style.width).toBeGreaterThan(0);
+      if (size === 'icon') expect(style.width).toEqual(style.height);
+      else expect(style.height).toBeGreaterThan(style.width);
+      return { width: style.width, height: style.height };
+    };
+    expect(dimensions('widget-metric-1')).toEqual(
+      dimensions('widget-metric-2'),
     );
-  });
-  const dimensions = (testID: string) => {
-    const tile = view.root.findAllByProps({ testID })[0];
-    const style = StyleSheet.flatten(
-      tile.findAll(isPressable)[0].props.style({ pressed: false }),
-    );
-    expect(style.width).toBeGreaterThan(0);
-    expect(style.width).toEqual(style.height);
-    return style.width;
-  };
-  expect(dimensions('widget-metric-1')).toEqual(dimensions('widget-metric-2'));
-  await act(async () => view.unmount());
-});
+    await act(async () => view.unmount());
+  },
+);
