@@ -62,6 +62,7 @@ jest.mock('react-native-reanimated', () => ({
         },
       };
     }, []),
+  withSpring: jest.fn((value) => value),
   withTiming: jest.fn((value, _config, complete) => {
     complete?.(true);
     return value;

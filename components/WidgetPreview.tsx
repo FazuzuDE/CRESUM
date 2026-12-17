@@ -1,6 +1,16 @@
-import { useRef, useState, useEffect } from 'react';
 import {
-  Animated,
+  useCallback,
+  useEffect,
+  useLayoutEffect,
+  useMemo,
+  useRef,
+  useState,
+  type ReactNode,
+  type RefObject,
+} from 'react';
+import {
+  Animated as CoreAnimated,
+  AppState,
   View,
   Pressable,
   useWindowDimensions,
@@ -8,6 +18,13 @@ import {
   type GestureResponderEvent,
   StyleSheet,
 } from 'react-native';
+import Animated, {
+  cancelAnimation,
+  useAnimatedStyle,
+  useSharedValue,
+  withSpring,
+  withTiming,
+} from 'react-native-reanimated';
 import {
   useLayoutDirection,
   LocalizedText as Text,
@@ -28,9 +45,25 @@ import {
   type Definition,
   type WidgetSize,
 } from '@/lib/widget-layout';
-import { gridFrames, spans, snapSize } from '@/lib/widget-grid';
+import { gridFrames, spans, snapSize, type Frame } from '@/lib/widget-grid';
+
+type Point = { x: number; y: number };
+type TileMotion = {
+  start: () => Point;
+  follow: (point: Point) => void;
+};
+type Hint = {
+  index: number;
+  resize: boolean;
+  target: number;
+  size?: WidgetSize;
+  slots?: number;
+};
 
 type Drag = {
+  id: string;
+  origin: Point;
+  hint: Hint;
   index: number;
   resize: boolean;
   x: number;
@@ -65,26 +98,22 @@ export function WidgetPreview<Id extends string>({
   const [measured, measure] = useState<number>();
   const gap = layout.density === 'compact' ? spacing.xs : spacing.sm;
   const boardWidth = measured ?? Math.min(width, 600) - 2 * spacing.md;
-  const grid = gridFrames(layout.widgets, boardWidth, gap);
-  const drag = useRef<Drag | null>(null),
-    rects = useRef(new Map<string, LayoutRectangle>());
-  const [hint, setHint] = useState<{
-    index: number;
-    resize: boolean;
-    target: number;
-    size?: WidgetSize;
-    slots?: number;
-    dx: number;
-    dy: number;
-  }>();
+  const grid = useMemo(
+    () => gridFrames(layout.widgets, boardWidth, gap),
+    [layout.widgets, boardWidth, gap],
+  );
+  const drag = useRef<Drag | null>(null);
+  const rects = useRef(new Map<string, LayoutRectangle>());
+  const motion = useRef(new Map<string, TileMotion>());
+  const [hint, setHint] = useState<Hint>();
   const reduce = useReducedMotionPreference();
-  const [wiggle] = useState(() => new Animated.Value(0));
+  const [wiggle] = useState(() => new CoreAnimated.Value(0));
   useEffect(() => {
     if (reduce) return;
-    const animation = Animated.loop(
-      Animated.sequence(
+    const animation = CoreAnimated.loop(
+      CoreAnimated.sequence(
         [1, -1].map((toValue) =>
-          Animated.timing(wiggle, {
+          CoreAnimated.timing(wiggle, {
             toValue,
             duration: 160,
             useNativeDriver: true,
@@ -105,11 +134,27 @@ export function WidgetPreview<Id extends string>({
       ? metricSizes
       : definitions.find((def) => def.id === w.id)!.supportedSizes;
   };
-  function finish() {
+  const finish = useCallback(() => {
+    if (!drag.current) return;
     drag.current = null;
     lock(false);
     setHint(undefined);
-  }
+  }, [lock]);
+  useLayoutEffect(() => {
+    finish();
+  }, [layout, boardWidth, rtl, disabled, finish]);
+  useEffect(() => {
+    const subscription = AppState.addEventListener('change', (state) => {
+      if (state !== 'active') finish();
+    });
+    return () => {
+      subscription.remove();
+      if (drag.current) {
+        drag.current = null;
+        lock(false);
+      }
+    };
+  }, [finish, lock]);
   function target(e: GestureResponderEvent, d: Drag) {
     const dx = e.nativeEvent.pageX - d.x,
       dy = e.nativeEvent.pageY - d.y;
@@ -167,7 +212,7 @@ export function WidgetPreview<Id extends string>({
         ),
       };
     }
-    return size
+    return size && size !== (layout.widgets[index].size ?? 'medium')
       ? {
           ...layout,
           widgets: layout.widgets.map((w, i) =>
@@ -188,36 +233,67 @@ export function WidgetPreview<Id extends string>({
         style={resize ? s.corner : StyleSheet.absoluteFill}
         onStartShouldSetResponder={() => !disabled && !drag.current}
         onResponderGrant={(e) => {
+          if (disabled || drag.current) return;
           const rect = rects.current.get(item.id);
           if (!rect) return;
+          const tile = motion.current.get(item.id);
+          if (!tile) return;
+          const initial = { index, resize, target: index };
           drag.current = {
+            id: item.id,
             index,
             resize,
+            origin: tile.start(),
+            hint: initial,
             rect,
             rects: new Map(rects.current),
             x: e.nativeEvent.pageX,
             y: e.nativeEvent.pageY,
           };
           lock(true);
-          setHint({ index, resize, target: index, dx: 0, dy: 0 });
+          setHint(initial);
         }}
         onResponderTerminationRequest={() => false}
-        onResponderTerminate={finish}
+        onResponderTerminate={() => {
+          if (drag.current?.id === item.id) finish();
+        }}
         onResponderMove={(e) => {
-          if (drag.current)
-            setHint({ index, resize, ...target(e, drag.current) });
+          const d = drag.current;
+          if (!d || d.id !== item.id || d.resize !== resize) return;
+          const { dx, dy, ...snap } = target(e, d);
+          if (!resize)
+            motion.current.get(d.id)?.follow({
+              x: d.origin.x + dx,
+              y: d.origin.y + dy,
+            });
+          // Only a new destination changes the layout preview. Ordinary
+          // pointer movement writes transforms without rendering the board.
+          if (
+            snap.target !== d.hint.target ||
+            snap.size !== d.hint.size ||
+            snap.slots !== d.hint.slots
+          ) {
+            d.hint = { index, resize, ...snap };
+            setHint(d.hint);
+          }
         }}
         onResponderRelease={(e) => {
           const d = drag.current;
-          if (!d) return;
+          if (!d || d.id !== item.id || d.resize !== resize) return;
           const drop = target(e, d);
+          if (!resize)
+            motion.current.get(d.id)?.follow({
+              x: d.origin.x + drop.dx,
+              y: d.origin.y + drop.dy,
+            });
           finish();
           if (disabled) return;
           if (Math.hypot(drop.dx, drop.dy) < 5) {
             select(item.id);
             return;
           }
-          change(next(index, drop.target, drop.size, drop.slots));
+          const updated = next(index, drop.target, drop.size, drop.slots);
+          if (updated !== layout) change(updated);
         }}
       >
         {resize ? <View style={s.grip} /> : null}
@@ -246,33 +322,19 @@ export function WidgetPreview<Id extends string>({
         const size = (held && hint?.size) || item.size || 'medium';
         const angle = index % 2 ? 0.65 : -0.65;
         return (
-          <Animated.View
+          <PreviewTile
             key={id}
-            onLayout={(e) => {
-              rects.current.set(id, e.nativeEvent.layout);
-            }}
-            style={{
-              position: 'absolute',
-              start: f.x,
-              top: f.y,
-              width: f.width,
-              height: f.height,
-              zIndex: held ? 10 : 1,
-              transform: held
-                ? [
-                    { translateX: active.resize ? 0 : active.dx },
-                    { translateY: active.resize ? 0 : active.dy },
-                    { scale: reduce ? 1 : 1.04 },
-                  ]
-                : [
-                    {
-                      rotate: wiggle.interpolate({
-                        inputRange: [-1, 1],
-                        outputRange: [-angle + 'deg', angle + 'deg'],
-                      }),
-                    },
-                  ],
-            }}
+            id={id}
+            frame={f}
+            rtl={rtl}
+            lifted={held}
+            following={held && !active.resize}
+            animating={active !== undefined}
+            reduce={reduce}
+            wiggle={wiggle}
+            angle={angle}
+            rects={rects}
+            motion={motion}
           >
             <View pointerEvents="none" style={[s.tile, held && s.highlight]}>
               {item.metric ? (
@@ -323,12 +385,125 @@ export function WidgetPreview<Id extends string>({
                 {dimensions[size]}
               </Text>
             ) : null}
-          </Animated.View>
+          </PreviewTile>
         );
       })}
     </View>
   );
 }
+function PreviewTile({
+  id,
+  frame,
+  rtl,
+  lifted,
+  following,
+  animating,
+  reduce,
+  wiggle,
+  angle,
+  rects,
+  motion,
+  children,
+}: {
+  id: string;
+  frame: Frame;
+  rtl: boolean;
+  lifted: boolean;
+  following: boolean;
+  animating: boolean;
+  reduce: boolean;
+  wiggle: CoreAnimated.Value;
+  angle: number;
+  rects: RefObject<Map<string, LayoutRectangle>>;
+  motion: RefObject<Map<string, TileMotion>>;
+  children: ReactNode;
+}) {
+  const x = rtl ? -frame.x : frame.x;
+  const y = frame.y;
+  // Absolute visual position is independent from layout. At drop/cancel
+  // Yoga can adopt the destination without changing the displayed position.
+  const visualX = useSharedValue(x);
+  const visualY = useSharedValue(y);
+  const wasEditing = useRef(false);
+  const wasFollowing = useRef(false);
+  useLayoutEffect(() => {
+    const positions = motion.current;
+    const measurements = rects.current;
+    positions.set(id, {
+      start: () => {
+        cancelAnimation(visualX);
+        cancelAnimation(visualY);
+        return { x: visualX.get(), y: visualY.get() };
+      },
+      follow: (point) => {
+        visualX.set(point.x);
+        visualY.set(point.y);
+      },
+    });
+    return () => {
+      positions.delete(id);
+      measurements.delete(id);
+      cancelAnimation(visualX);
+      cancelAnimation(visualY);
+    };
+  }, [id, motion, rects, visualX, visualY]);
+  useLayoutEffect(() => {
+    if (!following) {
+      const settle = (value: number) => {
+        if (reduce || (!animating && !wasEditing.current)) return value;
+        if (wasFollowing.current)
+          return withSpring(value, { duration: 400, dampingRatio: 1 });
+        return withTiming(value, { duration: 150 });
+      };
+      visualX.set(settle(x));
+      visualY.set(settle(y));
+    }
+    wasEditing.current = animating;
+    wasFollowing.current = following;
+  }, [animating, following, reduce, visualX, visualY, x, y]);
+  const position = useAnimatedStyle(() => ({
+    transform: [
+      { translateX: visualX.get() - x },
+      { translateY: visualY.get() - y },
+    ],
+  }));
+  return (
+    <Animated.View
+      testID={'preview-tile-' + id}
+      onLayout={(e) => rects.current.set(id, e.nativeEvent.layout)}
+      style={[
+        {
+          position: 'absolute',
+          start: frame.x,
+          top: frame.y,
+          width: frame.width,
+          height: frame.height,
+          zIndex: lifted ? 10 : 1,
+        },
+        position,
+      ]}
+    >
+      <CoreAnimated.View
+        style={{
+          flex: 1,
+          transform: [
+            lifted
+              ? { scale: reduce ? 1 : 1.04 }
+              : {
+                  rotate: wiggle.interpolate({
+                    inputRange: [-1, 1],
+                    outputRange: [-angle + 'deg', angle + 'deg'],
+                  }),
+                },
+          ],
+        }}
+      >
+        {children}
+      </CoreAnimated.View>
+    </Animated.View>
+  );
+}
+
 const useStyles = createThemedStyles((c) => ({
   tile: {
     flex: 1,
