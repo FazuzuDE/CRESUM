@@ -711,19 +711,14 @@ export function searchEquipment(query: string, locale?: AppLocale) {
       ];
     }),
   );
-  if (locale === 'ga' && !irishEquipmentIndex) {
-    irishEquipmentIndex = new Map(
-      exerciseEquipmentCatalog.map((item) => {
-        const id = item.id as keyof SearchAliasCatalog['equipment'];
-        const key =
-          'messageKey' in item ? item.messageKey : `catalog.equipment.${id}`;
-        return [
-          id,
-          field([label('ga', key), ...searchAliases.ga.equipment[id]]),
-        ];
-      }),
-    );
-  }
+  irishEquipmentIndex ??= new Map(
+    exerciseEquipmentCatalog.map((item) => {
+      const id = item.id as keyof SearchAliasCatalog['equipment'];
+      const key =
+        'messageKey' in item ? item.messageKey : `catalog.equipment.${id}`;
+      return [id, field([label('ga', key), ...searchAliases.ga.equipment[id]])];
+    }),
+  );
   const catalanIndex = catalanEquipmentIndex;
   return exerciseEquipmentCatalog.filter(
     (item) =>
@@ -732,10 +727,11 @@ export function searchEquipment(query: string, locale?: AppLocale) {
           ? fieldScore(catalanIndex.get(item.id)!, term) > 0
           : catalanIndex.get(item.id)!.values.includes(term),
       ) ||
-      (locale === 'ga' &&
-        terms.values.some(
-          (term) => fieldScore(irishEquipmentIndex!.get(item.id)!, term) > 0,
-        )) ||
+      terms.values.some((term) =>
+        locale === 'ga'
+          ? fieldScore(irishEquipmentIndex!.get(item.id)!, term) > 0
+          : irishEquipmentIndex!.get(item.id)!.values.includes(term),
+      ) ||
       terms.values.some((term) => fieldScore(index.get(item.id)!, term) > 0) ||
       hebrewTerms.some(
         (term) => fieldScore(hebrewEquipmentIndex!.get(item.id)!, term) > 0,

@@ -68,3 +68,12 @@ it('adds an exact Gaelic hit without adding Irish fuzzy tokens to older language
   expect(score(full, 'de')).toBe(1);
   expect(score('preas ingearach agus tú sín', 'de')).toBe(0);
 });
+
+it('finds an exact Irish attachment alias without adding fuzzy legacy matches', () => {
+  const alias = aliases.equipment.rope[0];
+  expect(searchEquipment(alias).map(({ id }) => id)).toContain('rope');
+  expect(searchEquipment(alias, 'de').map(({ id }) => id)).toContain('rope');
+  expect(
+    searchEquipment(alias.slice(0, -2), 'de').map(({ id }) => id),
+  ).not.toContain('rope');
+});
