@@ -50,6 +50,7 @@ it.each([
   ['ar', 'id'],
   ['ar', 'ko'],
   ['ur', 'en'],
+  ['he', 'en'],
   ['ur', 'te'],
   ['ur', 'ta'],
 ] as const)(
@@ -112,7 +113,9 @@ it.each([
     act(() =>
       view!.root
         .findByType(TextInput)
-        .props.onChangeText(rtl === 'ur' ? '۱۲٫۵۰' : '١٢٫٥٠'),
+        .props.onChangeText(
+          rtl === 'he' ? '12.50' : rtl === 'ur' ? '۱۲٫۵۰' : '١٢٫٥٠',
+        ),
     );
     expect(view!.root.findByType(TextInput).props.value).toBe('12.50');
     await act(async () => {

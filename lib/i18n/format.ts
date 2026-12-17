@@ -32,6 +32,7 @@ import {
 } from '../workout-time';
 export function displayNumberingSystem(locale: AppLocale) {
   if (locale === 'ar') return 'arab';
+  if (locale === 'he') return 'latn';
   if (locale === 'ur') return 'arabext';
   if (locale === 'te') return 'telu';
   if (locale === 'ta') return 'tamldec';
@@ -41,6 +42,7 @@ export function formatLocaleTag(locale: AppLocale) {
   if (locale === 'sr-Cyrl' || locale === 'sr-Latn') return locale + '-RS';
   if (locale === 'lv') return 'lv-LV';
   if (locale === 'kk') return 'kk-KZ';
+  if (locale === 'he') return 'he-IL';
   if (locale === 'sq') return 'sq-AL';
   if (locale === 'is') return 'is-IS';
   if (locale === 'be') return 'be-BY';
@@ -102,7 +104,7 @@ export function formatDate(
     return formatAlbanianDateFallback(new Date(epochMs), options);
   return new Intl.DateTimeFormat(formatLocaleTag(locale), {
     numberingSystem: displayNumberingSystem(locale),
-    ...(locale === 'th' ? { calendar: 'gregory' } : {}),
+    ...(locale === 'th' || locale === 'he' ? { calendar: 'gregory' } : {}),
     ...options,
   }).format(new Date(epochMs));
 }

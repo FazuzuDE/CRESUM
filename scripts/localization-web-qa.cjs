@@ -340,7 +340,8 @@ async function main() {
           lithuanian ||
           slovenian ||
           bulgarian;
-        const verifyRtlRoundTrip = ['te', 'ta', 'ur'].includes(locale);
+        const hebrew = locale === 'he';
+        const verifyRtlRoundTrip = ['te', 'ta', 'ur', 'he'].includes(locale);
         const offlineWorkout =
           (verifyRtlRoundTrip && locale !== 'ur') || taiwan || regionalLocale;
         const context = await browser.newContext({
@@ -631,7 +632,7 @@ async function main() {
             };
             if (!expand) {
               await expectDirection('ltr');
-              const alternate = offlineWorkout ? 'ur' : 'en';
+              const alternate = offlineWorkout && !hebrew ? 'ur' : 'en';
               if (!danish && !czech && !portuguese)
                 await selectLanguage('en', locale);
               if (portuguese) {
@@ -656,6 +657,7 @@ async function main() {
               await expectDirection(localeRegistry[locale].direction);
             }
             if (locale === 'ur') result.urduRtl = true;
+            if (hebrew) result.hebrewRtl = true;
             if (locale === 'te') result.teluguLtr = true;
             if (locale === 'ta') result.tamilLtr = true;
           }
@@ -1240,6 +1242,15 @@ async function main() {
                   'bodyweight-squat',
                   'bodyweight-floor-reverse-crunch',
                 ].map((id) => [aliases.kk.exercise[id][0], id]);
+              if (hebrew)
+                localizedQueries = [
+                  ['סקוואט ללא משקולות', 'bodyweight-squat'],
+                  ['סְקְוָואט ללא משקולות', 'bodyweight-squat'],
+                  [
+                    aliases.he.exercise['barbell-deadlift'][0],
+                    'barbell-deadlift',
+                  ],
+                ];
               for (const [term, exercise] of localizedQueries) {
                 await query.fill(term);
                 await page
@@ -1258,6 +1269,7 @@ async function main() {
               else if (danish) result.danishOfflineSearch = true;
               else if (czech) result.czechOfflineSearch = true;
               else if (serbian) result.serbianOfflineSearch = true;
+              else if (hebrew) result.hebrewOfflineSearch = true;
               else if (slovenian) result.slovenianOfflineSearch = true;
               else if (estonian) result.estonianOfflineSearch = true;
               else if (latvian) result.latvianOfflineSearch = true;
@@ -1579,6 +1591,7 @@ async function main() {
           await button('entry.useKeypad').click();
           const manualWeight =
             portuguese ||
+            hebrew ||
             kazakh ||
             [
               'cs',
@@ -2057,6 +2070,20 @@ async function main() {
             belarusian
           ) {
             await button('home.openCalendar').click();
+            if (hebrew) {
+              const formatted = formatDate(
+                'he',
+                await page.evaluate(() => Date.now()),
+                {
+                  month: 'long',
+                  year: 'numeric',
+                },
+              );
+              await page
+                .getByRole('heading', { name: formatted, exact: true })
+                .waitFor();
+              result.hebrewCalendar = formatted;
+            }
             if (kazakh) {
               const formatted = formatDate(
                 'kk',
@@ -2112,7 +2139,7 @@ async function main() {
             assert.ok(
               previousBox &&
                 nextBox &&
-                (locale === 'ur'
+                (localeRegistry[locale].direction === 'rtl'
                   ? previousBox.x > nextBox.x
                   : previousBox.x < nextBox.x),
               'Calendar navigation follows the selected layout direction',

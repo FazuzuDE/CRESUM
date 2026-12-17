@@ -1,0 +1,5 @@
+{
+  "ios": {
+    "NSCameraUsageDescription": "כדי ש־CRESUM תוכל לסרוק קודי QR של תוכניות אימון, יש לאפשר גישה למצלמה."
+  }
+}
