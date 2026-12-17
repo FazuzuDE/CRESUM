@@ -146,9 +146,24 @@ test('fallback matches Irish Intl for the date formats used by the app when full
   for (const epoch of [march, instant]) {
     for (const pattern of patterns) {
       const options = { ...pattern, ...utc };
-      expect(formatIrishDateFallback(new Date(epoch), options)).toBe(
-        new english('ga-IE', options).format(epoch),
-      );
+      const date = new Date(epoch);
+      const native = new english('ga-IE', options).format(epoch);
+      const fallback = formatIrishDateFallback(date, options);
+      expect(formatDate('ga', epoch, options)).toBe(native);
+      if (pattern.dateStyle === 'short') {
+        // CLDR 47 (e.g. CI's ICU 77) uses dd/MM/yyyy for short dates.
+        // CLDR 48 uses d/M/yy. Both must identify the same civil day.
+        const day = date.getUTCDate();
+        const month = date.getUTCMonth() + 1;
+        const year = String(date.getUTCFullYear());
+        expect(fallback).toBe(`${day}/${month}/${year.slice(-2)}`);
+        expect([
+          fallback,
+          `${String(day).padStart(2, '0')}/${String(month).padStart(2, '0')}/${year}`,
+        ]).toContain(native);
+      } else {
+        expect(fallback).toBe(native);
+      }
     }
   }
 });
