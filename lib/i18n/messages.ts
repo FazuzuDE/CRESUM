@@ -474,6 +474,20 @@ import heProgress from './locales/he/progress';
 import heSharing from './locales/he/sharing';
 import heTechniqueContent from './locales/he/technique-content';
 import heWorkout from './locales/he/workout';
+import uzCatalog from './locales/uz/catalog';
+import uzCommon from './locales/uz/common';
+import uzEditor from './locales/uz/editor';
+import uzEquipment from './locales/uz/equipment';
+import uzHistory from './locales/uz/history';
+import uzHome from './locales/uz/home';
+import uzLibrary from './locales/uz/library';
+import uzOnboarding from './locales/uz/onboarding';
+import uzProfile from './locales/uz/profile';
+import uzProgramTechnique from './locales/uz/program-technique';
+import uzProgress from './locales/uz/progress';
+import uzSharing from './locales/uz/sharing';
+import uzTechniqueContent from './locales/uz/technique-content';
+import uzWorkout from './locales/uz/workout';
 import gaCatalog from './locales/ga/catalog';
 import gaCommon from './locales/ga/common';
 import gaEditor from './locales/ga/editor';
@@ -1368,6 +1382,22 @@ const he = {
   ...heTechniqueContent,
   ...heWorkout,
 };
+const uz = {
+  ...uzCatalog,
+  ...uzCommon,
+  ...uzEditor,
+  ...uzEquipment,
+  ...uzHistory,
+  ...uzHome,
+  ...uzLibrary,
+  ...uzOnboarding,
+  ...uzProfile,
+  ...uzProgramTechnique,
+  ...uzProgress,
+  ...uzSharing,
+  ...uzTechniqueContent,
+  ...uzWorkout,
+};
 const ga = {
   ...gaCatalog,
   ...gaCommon,
@@ -1544,6 +1574,7 @@ export const catalogs = {
   et,
   lv,
   sq,
+  uz,
   ga,
   ca,
   he,

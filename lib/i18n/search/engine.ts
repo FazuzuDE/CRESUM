@@ -158,11 +158,28 @@ const field = (values: readonly string[]): Field => {
 const withoutHebrewMarks = (text: string) =>
   text.replace(/[\u0591-\u05bd\u05bf\u05c1\u05c2\u05c4\u05c5\u05c7]/gu, '');
 const hebrewQueryValues = new WeakMap<Field, string[]>();
+const uzbekQueryValues = new WeakMap<Field, string[]>();
+
+// Compare keyboard spellings in Uzbek only. Preserve an intraword marker
+// instead of conflating Uzbek O/G with Oʻ/Gʻ or dropping the tutuq sign.
+// Outside Latin words, treat apostrophes as ordinary punctuation.
+export const uzbekSearchSpelling = (text: string): string =>
+  text.replace(/['‘’ʻʼ]/gu, (_mark, offset: number) => {
+    const before = text[offset - 1] ?? '';
+    const after = text[offset + 1] ?? '';
+    return /\p{Script=Latin}/u.test(before) &&
+      (!after || /\p{Script=Latin}/u.test(after))
+      ? 'ʻ'
+      : "'";
+  });
+
 export const prepareExerciseQuery = (query: string): Field => {
   const ordinary = field([query]);
   const unpointed = withoutHebrewMarks(query);
   if (unpointed !== query)
     hebrewQueryValues.set(ordinary, field([unpointed]).values);
+  const uzbek = uzbekSearchSpelling(query);
+  if (uzbek !== query) uzbekQueryValues.set(ordinary, field([uzbek]).values);
   return ordinary;
 };
 type SearchDocument = { names: Field; equipment: Field; muscle: Field };
@@ -179,6 +196,7 @@ const defaultLocales = (Object.keys(localeRegistry) as AppLocale[]).filter(
     locale !== 'he' &&
     locale !== 'ca' &&
     locale !== 'ga' &&
+    locale !== 'uz' &&
     locale !== 'sq' &&
     locale !== 'is' &&
     locale !== 'be' &&
@@ -198,6 +216,7 @@ function localSearchTerms(locale: AppLocale, values: readonly string[]) {
       return joined === value ? [value] : [value, joined];
     });
   if (locale === 'he') return values.map(withoutHebrewMarks);
+  if (locale === 'uz') return values.map(uzbekSearchSpelling);
   if (locale !== 'is') return values;
   return values.flatMap((value) => {
     const lowercase = value.toLowerCase();
@@ -321,6 +340,20 @@ const irishCrossLocaleNames = new Map(
   ]),
 );
 let irishDocuments: Map<string, SearchDocument> | undefined;
+const uzbekCrossLocaleNames = new Map(
+  exerciseLibrary.map(({ id }) => [
+    id,
+    new Set(
+      field(
+        localSearchTerms('uz', [
+          label('uz', `catalog.exercise.${id}`),
+          ...searchAliases.uz.exercise[id],
+        ]),
+      ).values,
+    ),
+  ]),
+);
+let uzbekDocuments: Map<string, SearchDocument> | undefined;
 const catalanCrossLocaleNames = new Map(
   exerciseLibrary.map(({ id }) => [
     id,
@@ -382,6 +415,8 @@ function searchDocumentsFor(locale: AppLocale) {
   }
   if (locale === 'ga')
     return (irishDocuments ??= buildSearchDocuments([...defaultLocales, 'ga']));
+  if (locale === 'uz')
+    return (uzbekDocuments ??= buildSearchDocuments([...defaultLocales, 'uz']));
   if (locale === 'ca') {
     return (catalanDocuments ??= buildSearchDocuments([
       ...defaultLocales,
@@ -497,9 +532,14 @@ export function exerciseSearchScore(
   const snapshot = snapshotName ? field([snapshotName]) : undefined;
   let best = 0;
   const unpointed = hebrewQueryValues.get(query);
-  for (const value of locale === 'he'
-    ? (unpointed ?? query.values)
-    : query.values) {
+  const uzbek = uzbekQueryValues.get(query);
+  const values =
+    locale === 'he'
+      ? (unpointed ?? query.values)
+      : locale === 'uz' && uzbek
+        ? [...new Set([...query.values, ...uzbek])]
+        : query.values;
+  for (const value of values) {
     const snapshotScore = snapshot ? fieldScore(snapshot, value) : 0;
     if (snapshotScore) best = Math.max(best, 900 + snapshotScore);
     if (!document || !id) continue;
@@ -527,6 +567,8 @@ export function exerciseSearchScore(
       best = Math.max(best, 1000.5);
     if (locale === 'ga' && irishExact.get(id)?.names.values.includes(value))
       best = Math.max(best, 1000.5);
+    if (locale === 'uz' && uzbekCrossLocaleNames.get(id)?.has(value))
+      best = Math.max(best, 1000.5);
     if (locale === 'ca' && catalanExact.get(id)?.names.values.includes(value))
       best = Math.max(best, 1000.5);
     if (locale === 'sq' && albanianExact.get(id)?.names.values.includes(value))
@@ -548,7 +590,11 @@ export function exerciseSearchScore(
     const displayLabel = label(locale, `catalog.exercise.${id}`);
     if (
       forms(
-        locale === 'he' ? withoutHebrewMarks(displayLabel) : displayLabel,
+        locale === 'he'
+          ? withoutHebrewMarks(displayLabel)
+          : locale === 'uz'
+            ? uzbekSearchSpelling(displayLabel)
+            : displayLabel,
       ).includes(value)
     )
       best = Math.max(best, 1001);
@@ -638,6 +684,12 @@ export function exerciseSearchScore(
     const exactNames = irishCrossLocaleNames.get(id);
     if (query.values.some((value) => exactNames?.has(value))) return 1;
   }
+  // Other UIs receive only exact Uzbek names, never fuzzy terms or reranking.
+  if (!best && id && locale !== 'uz') {
+    const exactNames = uzbekCrossLocaleNames.get(id);
+    if ((uzbek ?? query.values).some((value) => exactNames?.has(value)))
+      return 1;
+  }
   return best;
 }
 
@@ -645,13 +697,15 @@ export function exerciseSearchScore(
 let equipmentIndex: Map<string, Field> | undefined;
 let catalanEquipmentIndex: Map<string, Field> | undefined;
 let irishEquipmentIndex: Map<string, Field> | undefined;
+let uzbekEquipmentIndex: Map<string, Field> | undefined;
 let hebrewEquipmentIndex: Map<string, Field> | undefined;
 export function searchEquipment(query: string, locale?: AppLocale) {
   const terms = prepareExerciseQuery(query);
   if (!terms.values.length) return exerciseEquipmentCatalog;
   if (!equipmentIndex) {
     const locales = (Object.keys(localeRegistry) as AppLocale[]).filter(
-      (entry) => entry !== 'he' && entry !== 'ca' && entry !== 'ga',
+      (entry) =>
+        entry !== 'he' && entry !== 'ca' && entry !== 'ga' && entry !== 'uz',
     );
     equipmentIndex = new Map(
       exerciseEquipmentCatalog.map((item) => {
@@ -719,6 +773,26 @@ export function searchEquipment(query: string, locale?: AppLocale) {
       return [id, field([label('ga', key), ...searchAliases.ga.equipment[id]])];
     }),
   );
+  // Uzbek keyboard variants are folded only against this dedicated index.
+  // Outside Uzbek, allow complete names only (legacy equipment lookup contract).
+  uzbekEquipmentIndex ??= new Map(
+    exerciseEquipmentCatalog.map((item) => {
+      const id = item.id as keyof SearchAliasCatalog['equipment'];
+      const key =
+        'messageKey' in item ? item.messageKey : `catalog.equipment.${id}`;
+      return [
+        id,
+        field(
+          localSearchTerms('uz', [
+            label('uz', key),
+            ...searchAliases.uz.equipment[id],
+          ]),
+        ),
+      ];
+    }),
+  );
+  const uzbekIndex = uzbekEquipmentIndex;
+  const uzbekTerms = uzbekQueryValues.get(terms) ?? terms.values;
   const catalanIndex = catalanEquipmentIndex;
   return exerciseEquipmentCatalog.filter(
     (item) =>
@@ -731,6 +805,11 @@ export function searchEquipment(query: string, locale?: AppLocale) {
         locale === 'ga'
           ? fieldScore(irishEquipmentIndex!.get(item.id)!, term) > 0
           : irishEquipmentIndex!.get(item.id)!.values.includes(term),
+      ) ||
+      uzbekTerms.some((term) =>
+        locale === 'uz'
+          ? fieldScore(uzbekIndex.get(item.id)!, term) > 0
+          : uzbekIndex.get(item.id)!.values.includes(term),
       ) ||
       terms.values.some((term) => fieldScore(index.get(item.id)!, term) > 0) ||
       hebrewTerms.some(

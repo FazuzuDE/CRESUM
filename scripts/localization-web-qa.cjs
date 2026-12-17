@@ -322,6 +322,7 @@ async function main() {
 
         // Irish locale/browser evidence (#549 extension)
         const irish = locale === 'ga';
+        const uzbek = locale === 'uz';
         const kazakh = locale === 'kk';
         const icelandic = locale === 'is';
         const belarusian = locale === 'be';
@@ -340,6 +341,7 @@ async function main() {
           albanian ||
           catalan ||
           irish ||
+          uzbek ||
           kazakh ||
           icelandic ||
           belarusian ||
@@ -534,6 +536,14 @@ async function main() {
         try {
           await page.goto(origin);
 
+          if (uzbek) {
+            assert.equal(
+              await page.evaluate(() => navigator.language),
+              'uz-Latn-UZ',
+            );
+            assert.equal(localeRegistry.uz.nativeName, 'Oʻzbekcha');
+          }
+
           if (irish) {
             assert.equal(
               await page.evaluate(() => navigator.language),
@@ -619,6 +629,15 @@ async function main() {
                   )?.preference === 'ga',
               );
               result.irishExplicitLanguagePicker = true;
+            } else if (uzbek) {
+              await page.waitForFunction(
+                () =>
+                  document.documentElement.lang === 'uz-Latn-UZ' &&
+                  JSON.parse(
+                    localStorage.getItem('cresum_language_preference_v1'),
+                  )?.preference === 'uz',
+              );
+              result.uzbekExplicitLanguagePicker = 'Oʻzbekcha';
             }
             await page.reload();
             await page
@@ -652,6 +671,7 @@ async function main() {
               albanian ||
               catalan ||
               irish ||
+              uzbek ||
               kazakh ||
               icelandic ||
               belarusian ||
@@ -680,6 +700,11 @@ async function main() {
                   () => document.documentElement.lang === 'ga-IE',
                 );
                 result.irishSystemLocale = 'ga-IE';
+              } else if (uzbek) {
+                await page.waitForFunction(
+                  () => document.documentElement.lang === 'uz-Latn-UZ',
+                );
+                result.uzbekSystemLocale = 'uz-Latn-UZ';
               } else if (lithuanian) result.lithuanianDeviceLanguage = true;
               else if (bulgarian) result.bulgarianDeviceLanguage = true;
               else result.slovakDeviceLanguage = true;
@@ -1088,6 +1113,7 @@ async function main() {
               albanian ||
               catalan ||
               irish ||
+              uzbek ||
               kazakh ||
               icelandic ||
               belarusian ||
@@ -1119,6 +1145,15 @@ async function main() {
                   () => document.documentElement.lang === 'ga-IE',
                 );
                 result.irishSettingsSelectionPersists = true;
+              } else if (uzbek) {
+                await page.waitForFunction(
+                  () =>
+                    document.documentElement.lang === 'uz-Latn-UZ' &&
+                    JSON.parse(
+                      localStorage.getItem('cresum_language_preference_v1'),
+                    )?.preference === 'uz',
+                );
+                result.uzbekSettingsSelectionPersists = true;
               } else if (lithuanian)
                 result.lithuanianSettingsSelectionPersists = true;
               else if (bulgarian)
@@ -1378,6 +1413,19 @@ async function main() {
                 );
                 localizedQueries = [[term, id]];
               }
+              if (uzbek) {
+                const term = 'Smitda qiya koʻkrak pressi';
+                const id = 'incline-smith-machine-press';
+                assert.ok(
+                  aliases.uz.exercise[id].includes(term),
+                  'Exact Uzbek exercise alias',
+                );
+                localizedQueries = [
+                  term,
+                  term.replaceAll('ʻ', "'"),
+                  term.replaceAll('ʻ', '’'),
+                ].map((query) => [query, id]);
+              }
               for (const [term, exercise] of localizedQueries) {
                 await query.fill(term);
                 await page
@@ -1409,6 +1457,8 @@ async function main() {
               else if (catalan) result.catalanOfflineSearch = true;
               else if (irish)
                 result.irishOfflineExerciseSearch = localizedQueries[0];
+              else if (uzbek)
+                result.uzbekOfflineExerciseSearch = localizedQueries;
               else if (lithuanian) result.lithuanianOfflineSearch = true;
               else if (bulgarian) result.bulgarianOfflineSearch = true;
               else if (slovak) result.slovakOfflineSearch = true;
@@ -1616,12 +1666,12 @@ async function main() {
           await capture('exercise');
           await button('editor.addExercise').click();
           await button('editor.save').waitFor();
-          if (irish) {
-            const queryText = 'meáchan láimhe';
+          if (irish || uzbek) {
+            const queryText = uzbek ? 'Qoʻl ganteli' : 'meáchan láimhe';
             const id = 'dumbbell';
             assert.ok(
-              aliases.ga.equipment[id].includes(queryText),
-              'Exact Irish equipment alias',
+              aliases[locale].equipment[id].includes(queryText),
+              'Exact localized equipment alias',
             );
             await button('equipment.catalog').click();
             const input = page.getByRole('textbox', {
@@ -1632,16 +1682,26 @@ async function main() {
             await item.waitFor({ state: 'attached' });
             const other = page.getByTestId('catalog-treadmill-machine');
             await other.waitFor({ state: 'attached' });
-            await input.fill(queryText);
-            await other.waitFor({ state: 'hidden' });
-            assert.equal(await input.inputValue(), queryText);
-            await item.scrollIntoViewIfNeeded();
-            await item.waitFor();
-            assert.equal(
-              await item.getAttribute('aria-label'),
-              text('catalog.equipment.dumbbell'),
-            );
-            result.irishOfflineEquipmentSearch = [queryText, id];
+            const queries = uzbek
+              ? [
+                  queryText,
+                  queryText.replaceAll('ʻ', "'"),
+                  queryText.replaceAll('ʻ', '’'),
+                ]
+              : [queryText];
+            for (const term of queries) {
+              await input.fill(term);
+              await other.waitFor({ state: 'hidden' });
+              assert.equal(await input.inputValue(), term);
+              await item.scrollIntoViewIfNeeded();
+              await item.waitFor();
+              assert.equal(
+                await item.getAttribute('aria-label'),
+                text('catalog.equipment.dumbbell'),
+              );
+            }
+            if (uzbek) result.uzbekOfflineEquipmentSearch = { queries, id };
+            else result.irishOfflineEquipmentSearch = [queryText, id];
             await page
               .getByRole('dialog')
               .filter({ has: input })
@@ -1811,8 +1871,11 @@ async function main() {
               belarusian ||
               lithuanian) &&
             width === 390;
-          const weightInput =
-            taiwan && !asciiDigitCase
+          const weightInput = uzbek
+            ? width === 390
+              ? '12.5'
+              : '12,5'
+            : taiwan && !asciiDigitCase
               ? '６２．５'
               : asciiDigitCase
                 ? String(manualWeight)
@@ -1825,7 +1888,7 @@ async function main() {
                 : formatNumber(entryLocale, manualReps);
           if (taiwan)
             result.taiwanInput = { weight: weightInput, reps: repsInput };
-          if (regionalLocale && !irish) {
+          if (regionalLocale && !irish && !uzbek) {
             assert.equal(
               weightInput,
               (danish ||
@@ -1873,6 +1936,11 @@ async function main() {
             assert.equal(weightInput, '12.5');
             assert.equal(repsInput, '8');
             result.irishInput = { weight: weightInput, reps: repsInput };
+          } else if (uzbek) {
+            assert.equal(numberLocale(12.5), '12,5');
+            assert.equal(formatEntryNumber('uz', '12.5'), '12,5');
+            assert.equal(repsInput, '8');
+            result.uzbekInput = { weight: weightInput, reps: repsInput };
           }
           if (locale === 'te')
             result.teluguInput = { weight: weightInput, reps: repsInput };
@@ -1909,6 +1977,14 @@ async function main() {
           if (irish)
             result.irishPersistedDecimal =
               entered.activeWorkout.exercises[0].sets[0].weight;
+          if (uzbek) {
+            const savedWeight =
+              entered.activeWorkout.exercises[0].sets[0].weight;
+            assert.equal(savedWeight, '12.5');
+            await editFirst.getByText('12,5', { exact: true }).waitFor();
+            result.uzbekPersistedDecimal = savedWeight;
+            result.uzbekDisplayedDecimal = '12,5';
+          }
           const completeFirstSet = page.getByRole('checkbox', {
             name: text('workout.completeNamed', { index: 1 }),
             exact: true,
@@ -2099,6 +2175,10 @@ async function main() {
             if (czech) result.czechOfflineHistoryVerified = true;
             if (portuguese) result.portugueseOfflineHistoryVerified = true;
             if (irish) result.irishOfflineHistoryVerified = true;
+            if (uzbek) {
+              assert.ok(expectedSet.includes('12,5'));
+              result.uzbekOfflineHistoryVerified = true;
+            }
             await context.setOffline(false);
           }
           await page.reload();
@@ -2276,6 +2356,7 @@ async function main() {
             albanian ||
             catalan ||
             irish ||
+            uzbek ||
             kazakh ||
             icelandic ||
             belarusian
@@ -2369,14 +2450,14 @@ async function main() {
                   : previousBox.x < nextBox.x),
               'Calendar navigation follows the selected layout direction',
             );
-            if (irish) {
+            if (irish || uzbek) {
               const { year, month } = await page.evaluate(() => {
                 const now = new Date();
                 return { year: now.getFullYear(), month: now.getMonth() };
               });
               const heading = (index) =>
                 page.getByRole('heading', {
-                  name: formatDate('ga', Date.UTC(year, index, 15), {
+                  name: formatDate(locale, Date.UTC(year, index, 15), {
                     month: 'long',
                     year: 'numeric',
                     timeZone: 'UTC',
@@ -2395,18 +2476,23 @@ async function main() {
                 }
               }
               const december = page.getByRole('heading', {
-                name: 'Nollaig ' + year,
+                name: uzbek
+                  ? new RegExp('^dekabr, ' + year + '$', 'i')
+                  : 'Nollaig ' + year,
                 exact: true,
               });
               await december.waitFor();
-              result.irishDecemberCalendar = await december.innerText();
-              await capture('irish-december');
+              if (uzbek)
+                result.uzbekDecemberCalendar = await december.innerText();
+              else result.irishDecemberCalendar = await december.innerText();
+              await capture(uzbek ? 'uzbek-december' : 'irish-december');
               for (let index = 10; index >= month; index--) {
                 await previousMonth.click();
                 await heading(index).waitFor();
               }
               await heading(month).waitFor();
-              result.irishCalendarMonthRestored = true;
+              if (uzbek) result.uzbekCalendarMonthRestored = true;
+              else result.irishCalendarMonthRestored = true;
             } else {
               await previousMonth.click();
               await nextMonth.click();
@@ -2554,9 +2640,8 @@ async function main() {
           );
           assert.deepEqual(plannedFinished.templates, discarded.templates);
           await button('common.done').click();
-          if (irish) {
-            // The real clock advances for Irish rest QA. Mount Progress fresh
-            // so its per-minute cutoff sees the newly saved workout.
+          if (irish || uzbek) {
+            // Mount Progress fresh so the per-minute cutoff sees the newly saved workout.
             await page.reload();
             await page
               .getByRole('tab', { name: contains(text('nav.progress')) })
