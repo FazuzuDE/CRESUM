@@ -1,0 +1,22 @@
+{
+  "home.tonnes": {
+    "text": "{{value}} t",
+    "reason": "Standard Catalan and SI symbol for tonne; the measurement renderer extracts t from this template."
+  },
+  "sharing.weight": {
+    "text": "{{weight}} kg",
+    "reason": "Standard Catalan and SI symbol for kilogram, preserving the integer or decimal value placeholder."
+  },
+  "onboarding.cm": {
+    "text": "cm",
+    "reason": "Standard Catalan and SI symbol for centimetre in the compact numeric control."
+  },
+  "onboarding.kg": {
+    "text": "kg",
+    "reason": "Standard Catalan and SI symbol for kilogram in the compact numeric control."
+  },
+  "progress.kg": {
+    "text": "kg",
+    "reason": "Shared standard Catalan and SI symbol for kilogram in plots, input and workout interpolation."
+  }
+}

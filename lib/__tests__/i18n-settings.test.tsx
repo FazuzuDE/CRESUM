@@ -36,6 +36,7 @@ it('opens at the effective language, stages wheel choices, and saves only with D
   expect(view!.root.findByType(AppPicker).props.columns[0]).toEqual([
     '🇮🇩  Bahasa Indonesia',
     '🇲🇾  Bahasa Melayu',
+    '🇪🇸  Català',
     '🇨🇿  Čeština',
     '🇩🇰  Dansk',
     '🇩🇪  Deutsch',
@@ -125,6 +126,8 @@ it.each([
   ['et-EE', '🇪🇪  Eesti'],
   ['lv-LV', '🇱🇻  Latviešu'],
   ['sq-AL', '🇦🇱  Shqip'],
+  ['ca-ES', '🇪🇸  Català'],
+  ['ca-AD', '🇪🇸  Català'],
   ['he-IL', '🇮🇱  עברית'],
   ['iw-IL', '🇮🇱  עברית'],
   ['kk-KZ', '🇰🇿  Қазақша'],

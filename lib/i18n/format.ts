@@ -43,6 +43,7 @@ export function formatLocaleTag(locale: AppLocale) {
   if (locale === 'lv') return 'lv-LV';
   if (locale === 'kk') return 'kk-KZ';
   if (locale === 'he') return 'he-IL';
+  if (locale === 'ca') return 'ca-ES';
   if (locale === 'sq') return 'sq-AL';
   if (locale === 'is') return 'is-IS';
   if (locale === 'be') return 'be-BY';

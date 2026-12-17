@@ -11,6 +11,7 @@ import srLatn from './sr-Latn';
 import et from './et';
 import lv from './lv';
 import sq from './sq';
+import ca from './ca';
 import he from './he';
 import kk from './kk';
 import is from './is';
@@ -80,6 +81,7 @@ export const searchAliases: Record<AppLocale, SearchAliasCatalog> = {
   et,
   lv,
   sq,
+  ca,
   he,
   kk,
   is,

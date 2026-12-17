@@ -138,7 +138,10 @@ export function ExerciseEquipmentCatalog({
   );
   const accent =
     useAppTheme().palette === 'limeTempo' ? colors.primary : colors.success;
-  const results = useMemo(() => searchEquipment(query), [query]);
+  const results = useMemo(
+    () => searchEquipment(query, locale),
+    [query, locale],
+  );
   async function open() {
     setError(false);
     setOpening(true);

@@ -474,6 +474,20 @@ import heProgress from './locales/he/progress';
 import heSharing from './locales/he/sharing';
 import heTechniqueContent from './locales/he/technique-content';
 import heWorkout from './locales/he/workout';
+import caCatalog from './locales/ca/catalog';
+import caCommon from './locales/ca/common';
+import caEditor from './locales/ca/editor';
+import caEquipment from './locales/ca/equipment';
+import caHistory from './locales/ca/history';
+import caHome from './locales/ca/home';
+import caLibrary from './locales/ca/library';
+import caOnboarding from './locales/ca/onboarding';
+import caProfile from './locales/ca/profile';
+import caProgramTechnique from './locales/ca/program-technique';
+import caProgress from './locales/ca/progress';
+import caSharing from './locales/ca/sharing';
+import caTechniqueContent from './locales/ca/technique-content';
+import caWorkout from './locales/ca/workout';
 import sqCatalog from './locales/sq/catalog';
 import sqCommon from './locales/sq/common';
 import sqEditor from './locales/sq/editor';
@@ -1340,6 +1354,22 @@ const he = {
   ...heTechniqueContent,
   ...heWorkout,
 };
+const ca = {
+  ...caCatalog,
+  ...caCommon,
+  ...caEditor,
+  ...caEquipment,
+  ...caHistory,
+  ...caHome,
+  ...caLibrary,
+  ...caOnboarding,
+  ...caProfile,
+  ...caProgramTechnique,
+  ...caProgress,
+  ...caSharing,
+  ...caTechniqueContent,
+  ...caWorkout,
+};
 const sq = {
   ...sqCatalog,
   ...sqCommon,
@@ -1484,6 +1514,7 @@ export const catalogs = {
   et,
   lv,
   sq,
+  ca,
   he,
   kk,
   is,
