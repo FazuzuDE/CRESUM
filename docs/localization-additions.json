@@ -11522,5 +11522,29 @@
     "context": "StringLiteral/BinaryExpression/PropertyAssignment:backgroundColor/ObjectLiteralExpression/BinaryExpression",
     "kind": "internal",
     "reason": "Hex opacity suffix for the dark dock backdrop."
+  },
+  {
+    "file": "components/Workout.tsx",
+    "line": 866,
+    "text": "text",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:presentation/JsxAttributes",
+    "kind": "internal",
+    "reason": "Button presentation style for the exercise replacement action."
+  },
+  {
+    "file": "components/Workout.tsx",
+    "line": 866,
+    "text": "settings",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:presentation/JsxAttributes",
+    "kind": "internal",
+    "reason": "Button presentation style for the exercise replacement action."
+  },
+  {
+    "file": "components/WorkoutHistory.tsx",
+    "line": 438,
+    "text": "numeric",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:year/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Date formatter option for workouts from a different year."
   }
 ]

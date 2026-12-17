@@ -7,9 +7,7 @@ import {
   type ImageStyle,
   type StyleProp,
 } from 'react-native';
-import { randomUUID } from 'expo-crypto';
-import { Directory, File, Paths } from 'expo-file-system';
-import { launchImageLibraryAsync } from 'expo-image-picker';
+import { createWorkoutSnapshotId } from '@/lib/workout-snapshot-id';
 import { coverIds, isPhotoId } from '@/lib/workout-cover';
 import { spacing, radius, typography } from '@/lib/theme';
 import { useAppColors } from './AppThemeProvider';
@@ -40,19 +38,24 @@ const images = [
   require('../assets/raw/covers/20.jpg'),
 ];
 const grip = require('../assets/raw/grip.jpg');
-const directory = () => new Directory(Paths.document, 'workout-covers');
+function photoStorage() {
+  type Storage = typeof import('expo-file-system');
+  // eslint-disable-next-line @typescript-eslint/no-require-imports -- Bundled covers need no native file access.
+  const { Directory, File, Paths } = require('expo-file-system') as Storage;
+  return { File, folder: new Directory(Paths.document, 'workout-covers') };
+}
 
 export function clearWorkoutPhotos() {
   if (Platform.OS === 'web') return;
-  const folder = directory();
+  const { folder } = photoStorage();
   if (folder.exists) folder.delete();
 }
 
 export function storePhoto(uri: string) {
-  const folder = directory();
+  const { File, folder } = photoStorage();
   folder.create({ intermediates: true, idempotent: true });
   const source = new File(uri);
-  const id = randomUUID() + source.extension.toLowerCase();
+  const id = createWorkoutSnapshotId() + source.extension.toLowerCase();
   if (!isPhotoId(id) || !source.size || source.size > 20000000)
     throw new Error('cover');
   const file = new File(folder, id);
@@ -77,7 +80,8 @@ export function WorkoutCover({
   else if (coverId && failed !== coverId) {
     if (isPhotoId(coverId)) {
       try {
-        source = { uri: new File(directory(), coverId).uri };
+        const { File, folder } = photoStorage();
+        source = { uri: new File(folder, coverId).uri };
       } catch {
         /* Local documents are unavailable on some preview targets. */
       }
@@ -124,7 +128,10 @@ export function CoverPicker({
     setLoading(true);
     setError(false);
     try {
-      const result = await launchImageLibraryAsync({
+      type Picker = typeof import('expo-image-picker');
+      // eslint-disable-next-line @typescript-eslint/no-require-imports -- Load only on an explicit library request.
+      const picker = require('expo-image-picker') as Picker;
+      const result = await picker.launchImageLibraryAsync({
         mediaTypes: ['images'],
         allowsEditing: true,
         aspect: [1, 1],

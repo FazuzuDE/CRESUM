@@ -1,5 +1,5 @@
 import { useRawFace } from './RawPerformance';
-import { CoverThumbnail } from './WorkoutCover';
+import { CoverThumbnail, WorkoutCover } from './WorkoutCover';
 import { ProgramBaseline } from './ProgramBaseline';
 import {
   programAssignmentId,
@@ -19,8 +19,15 @@ import {
 } from '@/lib/cardio-timer';
 import { findExercise } from '@/lib/exercise-library';
 import { catalogLabel, workoutExerciseLabel } from '@/lib/i18n/catalog';
-import { createThemedStyles, useAppTheme } from '@/components/AppThemeProvider';
-import { LocalizedText as Text } from '@/components/LayoutDirection';
+import {
+  createThemedStyles,
+  useAppTheme,
+  useAppColors,
+} from '@/components/AppThemeProvider';
+import {
+  LocalizedText as Text,
+  DirectionalIcon,
+} from '@/components/LayoutDirection';
 import { ExerciseEquipmentCatalog } from './ExerciseEquipmentCatalog';
 import { ExerciseEquipmentRow } from './ExerciseEquipmentRow';
 import { setNumberInGroup } from '@/lib/exercise-groups';
@@ -35,11 +42,11 @@ import {
 import { AppButton } from './AppButton';
 import { GlassCard } from './GlassCard';
 import { duration } from './Workout';
-import { newestFirstHistory } from '@/lib/workout-history';
+import { workoutCompletionDay } from '@/lib/workout-time';
 import { completedSetCount } from '@/lib/workout-engine';
 import { volume } from '@/lib/workout-metrics';
 import { isSetComplete, type WorkoutSession } from '@/lib/workout-model';
-import { spacing, typography } from '@/lib/theme';
+import { radius, spacing, typography } from '@/lib/theme';
 import { useLocalization } from './LocalizationProvider';
 import { useWeightUnits } from './WeightUnitsProvider';
 import {
@@ -97,6 +104,7 @@ export function WorkoutHistory({
   const s = useStyles();
   const raw = useAppTheme().palette === 'raw';
   const face = useRawFace(raw);
+  const colors = useAppColors();
   const { t, locale } = useLocalization();
   const { mass, recordedWeight, entry: weightText } = useWeightUnits();
   const [selectedId, setSelectedId] = useState(initialWorkoutId);
@@ -110,9 +118,10 @@ export function WorkoutHistory({
     () => filterHistory(history, filter),
     [history, filter],
   );
-  const ordered = useMemo(() => newestFirstHistory(history), [history]);
   const { selected, baselines } = useMemo(() => {
-    const workout = ordered.find((item) => item.id === selectedId);
+    const workout = selectedId
+      ? history.find((item) => item.id === selectedId)
+      : undefined;
     return {
       selected: workout,
       baselines: projectProgramBaselines(
@@ -123,7 +132,7 @@ export function WorkoutHistory({
         assignmentsByTemplate,
       ),
     };
-  }, [ordered, history, selectedId, assignmentsByTemplate]);
+  }, [history, selectedId, assignmentsByTemplate]);
 
   useEffect(() => {
     let active = true;
@@ -363,6 +372,8 @@ export function WorkoutHistory({
     );
   }
 
+  const filterLabel = localizedHistoryFilterLabel(t, locale, filter);
+  const year = String(new Date().getFullYear());
   return (
     <View style={s.section}>
       <Text
@@ -370,66 +381,136 @@ export function WorkoutHistory({
       >
         {t('history.title')}
       </Text>
-      <AppButton
-        title={t('history.filterButton', {
-          filter: localizedHistoryFilterLabel(t, locale, filter),
-        })}
-        accessibilityLabel={t('history.filter')}
-        secondary
-        onPress={() => setFilterOpen(true)}
-      />
+      {raw ? (
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel={t('history.filter')}
+          accessibilityValue={{ text: filterLabel }}
+          style={s.rawFilter}
+          onPress={() => setFilterOpen(true)}
+        >
+          <Text
+            style={[
+              s.summaryTitle,
+              face,
+              { flex: 1, fontSize: 21, lineHeight: 30 },
+            ]}
+          >
+            {filterLabel}
+          </Text>
+          <DirectionalIcon
+            name="chevron-down"
+            size={18}
+            color={colors.textPrimary}
+          />
+        </Pressable>
+      ) : (
+        <AppButton
+          title={t('history.filterButton', { filter: filterLabel })}
+          accessibilityLabel={t('history.filter')}
+          secondary
+          onPress={() => setFilterOpen(true)}
+        />
+      )}
 
       {visible.length ? (
-        visible.map((workout) => (
-          <Pressable
-            key={workout.id}
-            accessibilityRole="button"
-            accessibilityLabel={t('history.open', { name: workout.name })}
-            accessibilityHint={t('history.hint')}
-            onPress={() => setSelectedId(workout.id)}
-            style={({ pressed }) => [s.summaryButton, pressed && s.pressed]}
-          >
-            <GlassCard style={raw ? s.rawRow : s.summaryCard}>
-              <View
-                style={{
-                  flexDirection: 'row',
-                  alignItems: 'center',
-                  gap: spacing.sm,
-                }}
-              >
-                {raw || workout.coverId ? (
-                  <CoverThumbnail coverId={workout.coverId} />
-                ) : null}
-                <View style={{ flex: 1 }}>
-                  <Text
-                    style={[
-                      s.summaryTitle,
-                      face,
-                      raw && { fontSize: 22, lineHeight: 31 },
-                    ]}
-                    numberOfLines={2}
-                  >
-                    {workout.name}
-                  </Text>
-                  <Text style={s.metadata}>
+        visible.map((workout, index) => {
+          const day = raw ? workoutCompletionDay(workout) : '';
+          const showDay =
+            raw &&
+            (index === 0 || day !== workoutCompletionDay(visible[index - 1]));
+          const load = raw ? mass(volume(workout)) : undefined;
+          return (
+            <Pressable
+              key={workout.id}
+              accessibilityRole="button"
+              accessibilityLabel={t('history.open', { name: workout.name })}
+              accessibilityHint={t('history.hint')}
+              onPress={() => setSelectedId(workout.id)}
+              style={({ pressed }) => [s.summaryButton, pressed && s.pressed]}
+            >
+              <GlassCard style={raw ? s.rawRow : s.summaryCard}>
+                {showDay ? (
+                  <Text style={s.rawDate}>
                     {formatWorkoutCompletion(locale, workout, {
-                      year: 'numeric',
-                      month: 'numeric',
                       day: 'numeric',
-                      hour: 'numeric',
-                      minute: 'numeric',
-                      second: 'numeric',
+                      month: 'long',
+                      year: day.startsWith(year) ? undefined : 'numeric',
                     })}
                   </Text>
-                  <Text style={s.metadata}>
-                    {workoutMetadata(workout, t, mass)}
-                    {workout.deload ? ` · ${t('deload.title')}` : ''}
-                  </Text>
+                ) : null}
+                <View
+                  style={{
+                    flexDirection: 'row',
+                    alignItems: 'center',
+                    gap: spacing.sm,
+                  }}
+                >
+                  {raw ? (
+                    <WorkoutCover
+                      coverId={workout.coverId}
+                      style={{ width: 88, height: 88, borderRadius: radius.sm }}
+                    />
+                  ) : workout.coverId ? (
+                    <CoverThumbnail coverId={workout.coverId} />
+                  ) : null}
+                  <View style={{ flex: 1 }}>
+                    <Text
+                      style={[
+                        s.summaryTitle,
+                        face,
+                        raw && { fontSize: 22, lineHeight: 31 },
+                      ]}
+                      numberOfLines={2}
+                    >
+                      {workout.name}
+                    </Text>
+                    {raw && load ? (
+                      <>
+                        <Text style={s.metadata}>
+                          {duration(completedAt(workout) - workout.startedAt)} ·{' '}
+                          {t('library.count', {
+                            count: workout.exercises.length,
+                          })}
+                          {workout.deload ? <> · {t('deload.title')}</> : null}
+                        </Text>
+                        <Text
+                          style={[s.summaryTitle, { color: colors.accentText }]}
+                        >
+                          {load.value} {load.weightUnit}
+                        </Text>
+                      </>
+                    ) : (
+                      <>
+                        <Text style={s.metadata}>
+                          {formatWorkoutCompletion(locale, workout, {
+                            year: 'numeric',
+                            month: 'numeric',
+                            day: 'numeric',
+                            hour: 'numeric',
+                            minute: 'numeric',
+                            second: 'numeric',
+                          })}
+                        </Text>
+                        <Text style={s.metadata}>
+                          {workoutMetadata(workout, t, mass)}
+                          {workout.deload ? <> · {t('deload.title')}</> : null}
+                        </Text>
+                      </>
+                    )}
+                  </View>
+                  {raw ? (
+                    <DirectionalIcon
+                      name="chevron-forward"
+                      size={20}
+                      color={colors.textPrimary}
+                    />
+                  ) : null}
                 </View>
-              </View>
-            </GlassCard>
-          </Pressable>
-        ))
+              </GlassCard>
+            </Pressable>
+          );
+        })
       ) : (
         <GlassCard>
           <Text style={s.metadata}>
@@ -458,7 +539,21 @@ const useStyles = createThemedStyles((colors) => ({
   detailHeader: { gap: spacing.sm },
   summaryButton: { minHeight: 44 },
   pressed: { opacity: 0.65 },
+  rawFilter: {
+    flexDirection: 'row',
+    gap: spacing.sm,
+    alignItems: 'center',
+    minHeight: 50,
+    borderBottomWidth: 1,
+    borderColor: colors.separator,
+  },
+  rawDate: {
+    ...typography.headline,
+    color: colors.textPrimary,
+    marginBottom: spacing.sm,
+  },
   rawRow: {
+    paddingTop: spacing.sm,
     backgroundColor: 'transparent',
     paddingHorizontal: 0,
     borderBottomWidth: 1,
