@@ -474,6 +474,20 @@ import heProgress from './locales/he/progress';
 import heSharing from './locales/he/sharing';
 import heTechniqueContent from './locales/he/technique-content';
 import heWorkout from './locales/he/workout';
+import hyCatalog from './locales/hy/catalog';
+import hyCommon from './locales/hy/common';
+import hyEditor from './locales/hy/editor';
+import hyEquipment from './locales/hy/equipment';
+import hyHistory from './locales/hy/history';
+import hyHome from './locales/hy/home';
+import hyLibrary from './locales/hy/library';
+import hyOnboarding from './locales/hy/onboarding';
+import hyProfile from './locales/hy/profile';
+import hyProgramTechnique from './locales/hy/program-technique';
+import hyProgress from './locales/hy/progress';
+import hySharing from './locales/hy/sharing';
+import hyTechniqueContent from './locales/hy/technique-content';
+import hyWorkout from './locales/hy/workout';
 import kaCatalog from './locales/ka/catalog';
 import kaCommon from './locales/ka/common';
 import kaEditor from './locales/ka/editor';
@@ -1396,6 +1410,22 @@ const he = {
   ...heTechniqueContent,
   ...heWorkout,
 };
+const hy = {
+  ...hyCatalog,
+  ...hyCommon,
+  ...hyEditor,
+  ...hyEquipment,
+  ...hyHistory,
+  ...hyHome,
+  ...hyLibrary,
+  ...hyOnboarding,
+  ...hyProfile,
+  ...hyProgramTechnique,
+  ...hyProgress,
+  ...hySharing,
+  ...hyTechniqueContent,
+  ...hyWorkout,
+};
 const ka = {
   ...kaCatalog,
   ...kaCommon,
@@ -1604,6 +1634,7 @@ export const catalogs = {
   et,
   lv,
   sq,
+  hy,
   ka,
   uz,
   ga,
