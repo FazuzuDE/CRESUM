@@ -460,6 +460,20 @@ import kkProgress from './locales/kk/progress';
 import kkSharing from './locales/kk/sharing';
 import kkTechniqueContent from './locales/kk/technique-content';
 import kkWorkout from './locales/kk/workout';
+import heCatalog from './locales/he/catalog';
+import heCommon from './locales/he/common';
+import heEditor from './locales/he/editor';
+import heEquipment from './locales/he/equipment';
+import heHistory from './locales/he/history';
+import heHome from './locales/he/home';
+import heLibrary from './locales/he/library';
+import heOnboarding from './locales/he/onboarding';
+import heProfile from './locales/he/profile';
+import heProgramTechnique from './locales/he/program-technique';
+import heProgress from './locales/he/progress';
+import heSharing from './locales/he/sharing';
+import heTechniqueContent from './locales/he/technique-content';
+import heWorkout from './locales/he/workout';
 import sqCatalog from './locales/sq/catalog';
 import sqCommon from './locales/sq/common';
 import sqEditor from './locales/sq/editor';
@@ -1310,6 +1324,22 @@ const kk = {
   ...kkTechniqueContent,
   ...kkWorkout,
 };
+const he = {
+  ...heCatalog,
+  ...heCommon,
+  ...heEditor,
+  ...heEquipment,
+  ...heHistory,
+  ...heHome,
+  ...heLibrary,
+  ...heOnboarding,
+  ...heProfile,
+  ...heProgramTechnique,
+  ...heProgress,
+  ...heSharing,
+  ...heTechniqueContent,
+  ...heWorkout,
+};
 const sq = {
   ...sqCatalog,
   ...sqCommon,
@@ -1454,6 +1484,7 @@ export const catalogs = {
   et,
   lv,
   sq,
+  he,
   kk,
   is,
   be,

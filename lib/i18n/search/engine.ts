@@ -153,7 +153,18 @@ const field = (values: readonly string[]): Field => {
     tokens: [...new Set(normalized.flatMap((x) => x.split(' ')))],
   };
 };
-export const prepareExerciseQuery = (query: string): Field => field([query]);
+// Only Hebrew search consumes these extra forms. The ordinary query and
+// every existing fuzzy index keep their marks and normalization unchanged.
+const withoutHebrewMarks = (text: string) =>
+  text.replace(/[\u0591-\u05bd\u05bf\u05c1\u05c2\u05c4\u05c5\u05c7]/gu, '');
+const hebrewQueryValues = new WeakMap<Field, string[]>();
+export const prepareExerciseQuery = (query: string): Field => {
+  const ordinary = field([query]);
+  const unpointed = withoutHebrewMarks(query);
+  if (unpointed !== query)
+    hebrewQueryValues.set(ordinary, field([unpointed]).values);
+  return ordinary;
+};
 type SearchDocument = { names: Field; equipment: Field; muscle: Field };
 
 const isSerbian = (locale: AppLocale) =>
@@ -165,6 +176,7 @@ const defaultLocales = (Object.keys(localeRegistry) as AppLocale[]).filter(
     locale !== 'et' &&
     locale !== 'lv' &&
     locale !== 'kk' &&
+    locale !== 'he' &&
     locale !== 'sq' &&
     locale !== 'is' &&
     locale !== 'be' &&
@@ -176,6 +188,7 @@ const defaultLocales = (Object.keys(localeRegistry) as AppLocale[]).filter(
     locale !== 'bg',
 );
 function localSearchTerms(locale: AppLocale, values: readonly string[]) {
+  if (locale === 'he') return values.map(withoutHebrewMarks);
   if (locale !== 'is') return values;
   return values.flatMap((value) => {
     const lowercase = value.toLowerCase();
@@ -270,6 +283,21 @@ const belarusianExact = buildSearchDocuments(['be']);
 let belarusianDocuments: Map<string, SearchDocument> | undefined;
 const kazakhExact = buildSearchDocuments(['kk']);
 let kazakhDocuments: Map<string, SearchDocument> | undefined;
+const hebrewExact = buildSearchDocuments(['he']);
+const hebrewCrossLocaleNames = new Map(
+  exerciseLibrary.map(({ id }) => [
+    id,
+    new Set(
+      field(
+        [
+          label('he', `catalog.exercise.${id}`),
+          ...searchAliases.he.exercise[id],
+        ].map(withoutHebrewMarks),
+      ).values,
+    ),
+  ]),
+);
+let hebrewDocuments: Map<string, SearchDocument> | undefined;
 const albanianExact = buildSearchDocuments(['sq']);
 let albanianDocuments: Map<string, SearchDocument> | undefined;
 const estonianExact = buildSearchDocuments(['et']);
@@ -307,6 +335,12 @@ function searchDocumentsFor(locale: AppLocale) {
     return (kazakhDocuments ??= buildSearchDocuments([
       ...defaultLocales,
       'kk',
+    ]));
+  }
+  if (locale === 'he') {
+    return (hebrewDocuments ??= buildSearchDocuments([
+      ...defaultLocales,
+      'he',
     ]));
   }
   if (locale === 'sq') {
@@ -417,7 +451,10 @@ export function exerciseSearchScore(
   const exactSlovak = id && locale !== 'sk' ? slovakExact.get(id) : undefined;
   const snapshot = snapshotName ? field([snapshotName]) : undefined;
   let best = 0;
-  for (const value of query.values) {
+  const unpointed = hebrewQueryValues.get(query);
+  for (const value of locale === 'he'
+    ? (unpointed ?? query.values)
+    : query.values) {
     const snapshotScore = snapshot ? fieldScore(snapshot, value) : 0;
     if (snapshotScore) best = Math.max(best, 900 + snapshotScore);
     if (!document || !id) continue;
@@ -441,6 +478,8 @@ export function exerciseSearchScore(
       best = Math.max(best, 1000.5);
     if (locale === 'kk' && kazakhExact.get(id)?.names.values.includes(value))
       best = Math.max(best, 1000.5);
+    if (locale === 'he' && hebrewExact.get(id)?.names.values.includes(value))
+      best = Math.max(best, 1000.5);
     if (locale === 'sq' && albanianExact.get(id)?.names.values.includes(value))
       best = Math.max(best, 1000.5);
     if (locale === 'lv' && latvianExact.get(id)?.names.values.includes(value))
@@ -457,7 +496,12 @@ export function exerciseSearchScore(
     const nameScore = fieldScore(document.names, value);
     if (nameScore) best = Math.max(best, 900 + nameScore);
     // For equivalent results, favor the current display language's exact name.
-    if (forms(label(locale, `catalog.exercise.${id}`)).includes(value))
+    const displayLabel = label(locale, `catalog.exercise.${id}`);
+    if (
+      forms(
+        locale === 'he' ? withoutHebrewMarks(displayLabel) : displayLabel,
+      ).includes(value)
+    )
       best = Math.max(best, 1001);
     const equipmentScore = fieldScore(document.equipment, value);
     if (equipmentScore) best = Math.max(best, 400 + equipmentScore);
@@ -529,16 +573,25 @@ export function exerciseSearchScore(
     const exactNames = kazakhExact.get(id)?.names.values;
     if (query.values.some((value) => exactNames?.includes(value))) return 1;
   }
+  // Hebrew names fill missing legacy matches without changing any positive score.
+  if (!best && id && locale !== 'he') {
+    const exactNames = hebrewCrossLocaleNames.get(id);
+    if ((unpointed ?? query.values).some((value) => exactNames?.has(value)))
+      return 1;
+  }
   return best;
 }
 
 // A separate equipment index keeps exercise ranking and history IDs unchanged.
 let equipmentIndex: Map<string, Field> | undefined;
+let hebrewEquipmentIndex: Map<string, Field> | undefined;
 export function searchEquipment(query: string) {
   const terms = prepareExerciseQuery(query);
   if (!terms.values.length) return exerciseEquipmentCatalog;
   if (!equipmentIndex) {
-    const locales = Object.keys(localeRegistry) as AppLocale[];
+    const locales = (Object.keys(localeRegistry) as AppLocale[]).filter(
+      (locale) => locale !== 'he',
+    );
     equipmentIndex = new Map(
       exerciseEquipmentCatalog.map((item) => {
         const id = item.id as keyof SearchAliasCatalog['equipment'];
@@ -560,7 +613,32 @@ export function searchEquipment(query: string) {
     );
   }
   const index = equipmentIndex;
-  return exerciseEquipmentCatalog.filter((item) =>
-    terms.values.some((term) => fieldScore(index.get(item.id)!, term) > 0),
+  const hebrewTerms = (hebrewQueryValues.get(terms) ?? terms.values).filter(
+    (term) => /\p{Script=Hebrew}/u.test(term),
+  );
+  if (hebrewTerms.length && !hebrewEquipmentIndex) {
+    hebrewEquipmentIndex = new Map(
+      exerciseEquipmentCatalog.map((item) => {
+        const id = item.id as keyof SearchAliasCatalog['equipment'];
+        const key =
+          'messageKey' in item ? item.messageKey : `catalog.equipment.${id}`;
+        return [
+          id,
+          field(
+            localSearchTerms('he', [
+              label('he', key),
+              ...searchAliases.he.equipment[id],
+            ]),
+          ),
+        ];
+      }),
+    );
+  }
+  return exerciseEquipmentCatalog.filter(
+    (item) =>
+      terms.values.some((term) => fieldScore(index.get(item.id)!, term) > 0) ||
+      hebrewTerms.some(
+        (term) => fieldScore(hebrewEquipmentIndex!.get(item.id)!, term) > 0,
+      ),
   );
 }

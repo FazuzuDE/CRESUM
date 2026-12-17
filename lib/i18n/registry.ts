@@ -45,6 +45,7 @@ export const localeRegistry = {
     released: false,
   },
   kk: { flag: '🇰🇿', nativeName: 'Қазақша', direction: 'ltr', released: false },
+  he: { flag: '🇮🇱', nativeName: 'עברית', direction: 'rtl', released: false },
   sq: { flag: '🇦🇱', nativeName: 'Shqip', direction: 'ltr', released: false },
   et: { flag: '🇪🇪', nativeName: 'Eesti', direction: 'ltr', released: false },
   sl: {
@@ -166,6 +167,7 @@ export function resolveLocale(
     if (language === 'pt')
       return tag.toLowerCase() === 'pt-pt' ? 'pt-PT' : 'pt-BR';
     if (language === 'no') return 'nb';
+    if (language === 'iw') return 'he';
     if (language === 'zh') {
       const parts = tag.toLowerCase().split('-');
       if (parts.includes('hans')) return 'zh-Hans';

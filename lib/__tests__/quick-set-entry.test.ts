@@ -52,6 +52,20 @@ it.each(Object.keys(catalogs) as AppLocale[])(
   },
 );
 
+it('accepts a straight keyboard quote for Hebrew kg without accepting unknown units', () => {
+  const kg = catalogs.he['progress.kg'];
+  const typed = parseQuickSets('60 ק"ג 10 8', exercise, 'he', kg, 2);
+  expect(typed).toEqual({
+    unit: 'kg',
+    sets: [
+      { weight: '60', reps: '10' },
+      { weight: '60', reps: '8' },
+    ],
+  });
+  expect(parseQuickSets('60 ק"ד 10', exercise, 'he', kg, 2)).toBeUndefined();
+  expect(parseQuickSets('60 k"g 10', exercise, 'en', 'kg', 2)).toBeUndefined();
+});
+
 it.each([
   'Присед 60 кг 10',
   '60 xyz 10',
