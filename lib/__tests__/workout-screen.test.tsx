@@ -937,6 +937,12 @@ it('preserves logged sets and the rest deadline across theme switches and relaun
     expect(workout()).toEqual(before);
 
     await selectAppearance('Raw Performance V2');
+    // React Native rejects even a single whitespace child of a native View.
+    for (const node of view!.root.findByType(Workout).findAllByType(View)) {
+      expect(
+        node.children.filter((child: unknown) => typeof child === 'string'),
+      ).toEqual([]);
+    }
     expect(restTextColor()).toBe(appPalettes.raw.primary);
     expect(workout()).toEqual(before);
     expect(

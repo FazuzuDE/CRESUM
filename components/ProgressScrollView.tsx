@@ -12,7 +12,7 @@ import { useProgressLayout } from './useHomeLayout';
 import { AppButton } from './AppButton';
 import { useLocalization } from './LocalizationProvider';
 import { LocalizedText as Text } from './LayoutDirection';
-import { useAppColors } from './AppThemeProvider';
+import { useAppColors, useAppTheme } from './AppThemeProvider';
 import {
   PROGRESS_WIDGET_LAYOUT,
   defaultProgressLayout,
@@ -56,6 +56,17 @@ function ProgressDashboard({
   data = { history: [], now: 0 },
 }: Props) {
   const prefs = useProgressLayout();
+  const raw = useAppTheme().palette === 'raw';
+  const reset = () => {
+    const base = defaultProgressLayout();
+    if (raw)
+      base.widgets.sort(
+        (a, b) =>
+          Number(b.id === 'performance') - Number(a.id === 'performance'),
+      );
+    return base;
+  };
+  const layout = raw && !prefs.customized ? reset() : prefs.layout;
   const [focusMetric, setFocusMetric] = useState<ProgressWidgetId | MetricId>();
   const [editing, setEditing] = useState(false);
   const { t, locale } = useLocalization(),
@@ -76,19 +87,18 @@ function ProgressDashboard({
       branded
       dockAware
       contentContainerStyle={contentContainerStyle}
-      sectionPositions={prefs.layout.widgets.flatMap(
-        ({ id, visible, metric }) =>
-          visible && offsets[id] !== undefined
-            ? [
-                {
-                  id,
-                  label: metric
-                    ? metricTitle(t, locale, metric)
-                    : tiles[id].label,
-                  y: top + offsets[id],
-                },
-              ]
-            : [],
+      sectionPositions={layout.widgets.flatMap(({ id, visible, metric }) =>
+        visible && offsets[id] !== undefined
+          ? [
+              {
+                id,
+                label: metric
+                  ? metricTitle(t, locale, metric)
+                  : tiles[id].label,
+                y: top + offsets[id],
+              },
+            ]
+          : [],
       )}
     >
       <View>{sections.find((s) => s.id === 'overview')?.content}</View>
@@ -121,13 +131,13 @@ function ProgressDashboard({
             secondary
             disabled={busy}
             title={t('home.restoreOrder')}
-            onPress={() => void prefs.save(defaultProgressLayout())}
+            onPress={() => void prefs.save(reset())}
           />
         </View>
       ) : null}
       <WidgetBoard
         data={data}
-        layout={prefs.layout}
+        layout={layout}
         tiles={tiles}
         onEdit={open}
         disabled={busy || prefs.loadError || editing}
@@ -141,8 +151,8 @@ function ProgressDashboard({
           data={data}
           focusMetric={focusMetric}
           definitions={PROGRESS_WIDGET_LAYOUT}
-          reset={defaultProgressLayout}
-          initial={prefs.layout}
+          reset={reset}
+          initial={layout}
           labelFor={(id) => tiles[id].label}
           saving={prefs.saving}
           error={prefs.saveError}

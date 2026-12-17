@@ -1,3 +1,4 @@
+import { clearWorkoutPhotos } from '@/components/WorkoutCover';
 import { useRawFace } from '@/components/RawPerformance';
 import { AnnualWrapped, wrappedTitle } from '@/components/AnnualWrapped';
 import { projectActivityBreakdown } from '@/lib/activity-breakdown';
@@ -1534,6 +1535,11 @@ function AppContent({
         await personalNotesRepository.waitForPendingWrites();
       });
       store.resetAfterLocalDataRemoval();
+      try {
+        clearWorkoutPhotos();
+      } catch (problem) {
+        setResetError({ problem });
+      }
       restNotifications.onCommitted(null);
       await localization.store?.load();
       await localBackups.refresh();

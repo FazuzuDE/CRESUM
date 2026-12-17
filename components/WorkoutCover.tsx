@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import {
   Image,
+  Platform,
   Pressable,
   View,
   type ImageStyle,
@@ -41,7 +42,12 @@ const images = [
 const grip = require('../assets/raw/grip.jpg');
 const directory = () => new Directory(Paths.document, 'workout-covers');
 
-// Commit picker-cache files only when saving a valid template.
+export function clearWorkoutPhotos() {
+  if (Platform.OS === 'web') return;
+  const folder = directory();
+  if (folder.exists) folder.delete();
+}
+
 export function storePhoto(uri: string) {
   const folder = directory();
   folder.create({ intermediates: true, idempotent: true });

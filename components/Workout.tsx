@@ -1,4 +1,4 @@
-import { CoverThumbnail } from './WorkoutCover';
+import { CoverThumbnail, CoverPicker, storePhoto } from './WorkoutCover';
 import { useRawFace } from './RawPerformance';
 import { gymSetting } from '@/lib/gym-profiles';
 import { PersonalRecordBanner } from './PersonalRecordBanner';
@@ -218,7 +218,12 @@ export function Workout({
   const limeTempo = palette === 'limeTempo';
   const s = useWorkoutStyles();
   const { t, locale } = useLocalization();
-  const { entry: weightText, mass, unit } = useWeightUnits();
+  const {
+    entry: weightText,
+    mass,
+    unit,
+    label: weightLabel,
+  } = useWeightUnits();
   const [plateSetups, setPlateSetups] = useState<
     Partial<Record<WeightUnit, PlateSetup>>
   >({});
@@ -1068,6 +1073,25 @@ export function Workout({
                   </Text>
                 </View>
               </View>
+              {(!exercise || raw) && (
+                <CoverPicker
+                  value={session.coverId}
+                  disabled={busy || !!pendingSet}
+                  onChange={(preset, uri) => {
+                    try {
+                      const coverId = uri ? storePhoto(uri).name : preset;
+                      update((current) =>
+                        current.id === session.id
+                          ? { ...current, coverId }
+                          : current,
+                      );
+                      setInputError(null);
+                    } catch (problem) {
+                      setInputError(problem);
+                    }
+                  }}
+                />
+              )}
               {estimateCaption ? (
                 <Text style={s.summary}>{estimateCaption}</Text>
               ) : null}
@@ -1628,7 +1652,7 @@ export function Workout({
                                   №
                                 </Text>
                                 <Text style={[s.rawColumn, s.flex]}>
-                                  {displayedVolume.weightUnit}
+                                  {weightLabel}
                                 </Text>
                                 <Text style={[s.rawColumn, s.flex]}>
                                   {t('entry.repsHeading')}
