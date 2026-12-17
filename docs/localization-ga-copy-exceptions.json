@@ -1,0 +1,50 @@
+{
+  "home.tonnes": {
+    "text": "{{value}} t",
+    "reason": "International measurement symbol retained in Gaeilge."
+  },
+  "onboarding.cm": {
+    "text": "cm",
+    "reason": "International measurement symbol retained in Gaeilge."
+  },
+  "onboarding.kg": {
+    "text": "kg",
+    "reason": "International measurement symbol retained in Gaeilge."
+  },
+  "conflict.setValue": {
+    "text": "{{weight}} kg × {{reps}} · {{status}}",
+    "reason": "Numeric summary, international unit, and localized status; no English text."
+  },
+  "conflict.setValueBoth": {
+    "text": "{{weight}} kg × {{reps}} / {{other}} · {{status}}",
+    "reason": "Numeric summary, international unit, and localized status; no English text."
+  },
+  "catalog.muscle.gluteus-maximus": {
+    "text": "Gluteus maximus",
+    "reason": "Standard Latin anatomical name retained to match the anatomical diagram and exercise terminology."
+  },
+  "catalog.muscle.infraspinatus": {
+    "text": "Infraspinatus",
+    "reason": "Standard Latin anatomical name retained to match the anatomical diagram and exercise terminology."
+  },
+  "catalog.muscle.gluteus-medius": {
+    "text": "Gluteus medius",
+    "reason": "Standard Latin anatomical name retained to match the anatomical diagram and exercise terminology."
+  },
+  "catalog.muscle.gluteus-minimus": {
+    "text": "Gluteus minimus",
+    "reason": "Standard Latin anatomical name retained to match the anatomical diagram and exercise terminology."
+  },
+  "catalog.muscle.tensor-fasciae-latae": {
+    "text": "Tensor fasciae latae",
+    "reason": "Standard Latin anatomical name retained to match the anatomical diagram and exercise terminology."
+  },
+  "progress.kg": {
+    "text": "kg",
+    "reason": "International measurement symbol retained in Gaeilge."
+  },
+  "sharing.weight": {
+    "text": "{{weight}} kg",
+    "reason": "International measurement symbol retained in Gaeilge."
+  }
+}

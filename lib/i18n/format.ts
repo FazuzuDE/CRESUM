@@ -22,6 +22,10 @@ import {
   needsKazakhDateFallback,
   needsKazakhNumberFallback,
 } from './kazakh-formats';
+import {
+  formatIrishDateFallback,
+  needsIrishDateFallback,
+} from './irish-formats';
 import type { AppLocale } from './registry';
 import type { WorkoutSession } from '../workout-model';
 import {
@@ -44,6 +48,7 @@ export function formatLocaleTag(locale: AppLocale) {
   if (locale === 'kk') return 'kk-KZ';
   if (locale === 'he') return 'he-IL';
   if (locale === 'ca') return 'ca-ES';
+  if (locale === 'ga') return 'ga-IE';
   if (locale === 'sq') return 'sq-AL';
   if (locale === 'is') return 'is-IS';
   if (locale === 'be') return 'be-BY';
@@ -103,6 +108,8 @@ export function formatDate(
     return formatKazakhDateFallback(new Date(epochMs), options);
   if (locale === 'sq' && needsAlbanianDateFallback())
     return formatAlbanianDateFallback(new Date(epochMs), options);
+  if (locale === 'ga' && needsIrishDateFallback())
+    return formatIrishDateFallback(new Date(epochMs), options);
   return new Intl.DateTimeFormat(formatLocaleTag(locale), {
     numberingSystem: displayNumberingSystem(locale),
     ...(locale === 'th' || locale === 'he' ? { calendar: 'gregory' } : {}),

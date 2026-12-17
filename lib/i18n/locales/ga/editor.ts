@@ -1,0 +1,65 @@
+export default {
+  'quick.title': 'Iontráil thapa téacs',
+  'quick.hint':
+    'Iontráil an meáchan, an t-aonad agus na hathrá. Sampla: {{example}}',
+  'quick.error':
+    'Seiceáil an cleachtadh, an meáchan, an t-aonad agus na hathrá. Ná húsáid ach na tacair atá fágtha.',
+  'editor.restSeconds': 'Scíth sa phlean seo (soicindí)',
+  'error.editorEmpty': 'Roghnaigh cleachtadh amháin ar a laghad.',
+  'error.editorUnavailable':
+    'Bain amach nó athsholáthair cleachtaí nach bhfuil ar fáil sula sábhálann tú.',
+  'error.editorMissing': 'Níl an teimpléad ar fáil a thuilleadh.',
+  'editor.discardTitle': 'Caith amach athruithe an tseisiúin?',
+  'editor.discardMessage':
+    'Caillfear na hathruithe nár sábháladh sa seisiún traenála.',
+  'editor.discard': 'Caith amach na hathruithe',
+  'editor.keep': 'Lean den eagarthóireacht',
+  'editor.create': 'Cruthaigh seisiún traenála',
+  'editor.edit': 'Cuir seisiún traenála in eagar',
+  'editor.name': 'Ainm an tseisiúin traenála',
+  'editor.next': 'Ar aghaidh',
+  'editor.unavailable': 'Cleachtadh nach bhfuil ar fáil',
+  'editor.unavailableNamed': 'Níl cleachtadh {{id}} ar fáil',
+  'editor.sets': 'Tacair phleanáilte',
+  'editor.weight': 'Meáchan tosaigh ({{weightUnit}}) · roghnach',
+  'editor.weightLabel': 'Meáchan tosaigh i gcileagraim',
+  'editor.unset': 'Gan socrú',
+  'editor.help':
+    'Is féidir na luachanna pleanáilte a athrú le linn do sheisiúin traenála.',
+  'editor.updateExercise': 'Nuashonraigh an cleachtadh',
+  'editor.addExercise': 'Cuir cleachtadh leis',
+  'editor.exercises': {
+    one: '{{count, number}} chleachtadh',
+    two: '{{count, number}} chleachtadh',
+    few: '{{count, number}} chleachtadh',
+    many: '{{count, number}} gcleachtadh',
+    other: '{{count, number}} cleachtadh',
+  },
+  'editor.planned': '{{sets}} · {{weight}}',
+  'editor.setCount': {
+    one: '{{count, number}} tacar',
+    two: '{{count, number}} thacar',
+    few: '{{count, number}} thacar',
+    many: '{{count, number}} dtacar',
+    other: '{{count, number}} tacar',
+  },
+  'editor.weightValue': '{{weight}} {{weightUnit}}',
+  'editor.weightUnset': 'meáchan gan socrú',
+  'editor.editNamed': 'Cuir {{name}} in eagar',
+  'editor.up': 'Bog {{name}} suas',
+  'editor.down': 'Bog {{name}} síos',
+  'editor.remove': 'Bain {{name}} amach',
+  'editor.saving': 'Á shábháil…',
+  'editor.save': 'Sábháil an seisiún traenála',
+  'editor.back': 'Ar ais',
+  'editor.cancel': 'Cealaigh',
+  'error.editorName': 'Iontráil ainm don seisiún traenála.',
+  'error.editorDuplicate': 'Tá an cleachtadh seo sa seisiún traenála cheana.',
+  'error.editorSets': 'Iontráil idir 1 agus 20 tacar pleanáilte.',
+  'error.editorWeight':
+    'Iontráil meáchan bailí atá cothrom le nialas nó níos mó.',
+  'error.editorReview':
+    'Seiceáil ainm an tseisiúin, na cleachtaí agus na luachanna pleanáilte sula sábhálann tú.',
+  'error.editorSave':
+    'Níorbh fhéidir an seisiún traenála a shábháil. Bain triail eile as.',
+} as const;
