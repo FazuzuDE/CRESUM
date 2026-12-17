@@ -33,7 +33,90 @@ type ThemeStorage = {
   setItem(key: string, value: string): Promise<void>;
 };
 
+export const rawSwatches = [
+  '#D9FC53',
+  '#60F3B0',
+  '#52E4F6',
+  '#83B8FF',
+  '#C6A7FF',
+  '#FF91BF',
+  '#FF947C',
+  '#FFD36A',
+  '#F6F5EB',
+] as const;
+type RawChoices = { buttons: string; accent: string };
+const original = { buttons: rawSwatches[0], accent: rawSwatches[0] };
+const colorKey = 'cresum.raw.colors.v1';
+
+function useRawColors(storage: ThemeStorage, enabled: boolean) {
+  const [choices, setChoices] = useState<RawChoices>(original);
+  const [failed, setFailed] = useState(false);
+  const changed = useRef(false);
+  const writes = useRef(Promise.resolve());
+  useEffect(() => {
+    if (!enabled || changed.current) return;
+    let alive = true;
+    void storage
+      .getItem(colorKey)
+      .then((value) => {
+        if (!value || !alive || changed.current) return;
+        const input = JSON.parse(value);
+        if (
+          rawSwatches.includes(input?.buttons) &&
+          rawSwatches.includes(input?.accent)
+        )
+          setChoices({ buttons: input.buttons, accent: input.accent });
+      })
+      .catch(() => {
+        if (alive) setFailed(true);
+      });
+    return () => {
+      alive = false;
+    };
+  }, [storage, enabled]);
+  const choose = useCallback(
+    (key: keyof RawChoices, color: string) => {
+      if (!rawSwatches.some((item) => item === color)) return;
+      changed.current = true;
+      const next = { ...choices, [key]: color };
+      setChoices(next);
+      writes.current = writes.current
+        .then(() => storage.setItem(colorKey, JSON.stringify(next)))
+        .then(
+          () => setFailed(false),
+          () => setFailed(true),
+        );
+    },
+    [choices, storage],
+  );
+  const colors = useMemo(() => {
+    const accent = choices.accent;
+    return accent === original.accent
+      ? appPalettes.raw
+      : {
+          ...appPalettes.raw,
+          primary: accent,
+          accentText: accent,
+          libraryActionInk: accent,
+          primaryTint:
+            '#' +
+            [1, 3, 5]
+              .map((i) =>
+                Math.round(
+                  parseInt(accent.slice(i, i + 2), 16) * 0.16 + 24,
+                ).toString(16),
+              )
+              .join(''),
+        };
+  }, [choices.accent]);
+  return useMemo(
+    () => ({ choices, choose, failed, colors }),
+    [choices, choose, failed, colors],
+  );
+}
+
 const ThemeContext = createContext<{
+  customization?: ReturnType<typeof useRawColors>;
   preference: ThemePreference;
   scheme: AppColorScheme;
   palette: AppPalette;
@@ -113,9 +196,10 @@ export function AppThemeProvider({
       : preference;
   const palette: AppPalette =
     homeDesign.value === 'raw' ? 'raw' : darkDesign ? 'limeTempo' : scheme;
+  const customization = useRawColors(storage, palette === 'raw');
   const value = useMemo(
-    () => ({ preference, scheme, palette, homeDesign, select }),
-    [preference, scheme, palette, homeDesign, select],
+    () => ({ preference, scheme, palette, homeDesign, select, customization }),
+    [preference, scheme, palette, homeDesign, select, customization],
   );
   return (
     <ThemeContext.Provider value={value}>{children}</ThemeContext.Provider>
@@ -127,7 +211,10 @@ export function useAppTheme() {
 }
 
 export function useAppColors() {
-  return appPalettes[useAppTheme().palette];
+  const { palette, customization } = useAppTheme();
+  return palette === 'raw' && customization
+    ? customization.colors
+    : appPalettes[palette];
 }
 
 type NamedStyles = Record<string, ViewStyle | TextStyle | ImageStyle>;
@@ -141,7 +228,16 @@ export function createThemedStyles<Styles extends NamedStyles>(
     raw: StyleSheet.create(createStyles(appPalettes.raw)),
     limeTempo: StyleSheet.create(createStyles(appPalettes.limeTempo)),
   };
+  const custom = new WeakMap<AppColors, typeof styles.raw>();
   return function useThemedStyles() {
-    return styles[useAppTheme().palette];
+    const { palette } = useAppTheme();
+    const colors = useAppColors();
+    if (colors === appPalettes[palette]) return styles[palette];
+    let result = custom.get(colors);
+    if (!result) {
+      result = StyleSheet.create(createStyles(colors));
+      custom.set(colors, result);
+    }
+    return result;
   };
 }

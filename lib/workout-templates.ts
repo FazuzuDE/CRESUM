@@ -1,3 +1,4 @@
+import { coverFields } from './workout-cover';
 import { defaultTemplates } from './workout-catalog';
 import {
   moveGroupedItems,
@@ -14,7 +15,7 @@ import {
 
 export type TemplateDraft = Pick<
   WorkoutTemplate,
-  'name' | 'exerciseIds' | 'plannedExercises'
+  'name' | 'exerciseIds' | 'plannedExercises' | 'coverId'
 >;
 
 export type TemplateValidation =
@@ -40,6 +41,7 @@ export const isBuiltInTemplate = (id: string): boolean => builtInIds.has(id);
 export const createTemplateDraft = (
   template?: WorkoutTemplate,
 ): TemplateDraft => ({
+  ...coverFields(template?.coverId),
   name: template?.name ?? '',
   exerciseIds: (template?.exerciseIds ?? []).map(normalizeExerciseId),
   ...(template?.plannedExercises === undefined
@@ -136,6 +138,7 @@ export const validateTemplateDraft = (
   return {
     ok: true,
     draft: {
+      ...coverFields(draft.coverId),
       name,
       exerciseIds,
       ...(plannedExercises === undefined ? {} : { plannedExercises }),
@@ -264,7 +267,9 @@ export const updateTemplate = (
     throw new Error('Duplicate template IDs cannot be changed safely.');
   const normalized = validDraft(draft);
   return templates.map((template) =>
-    template.id === templateId ? { ...template, ...normalized } : template,
+    template.id === templateId
+      ? { ...template, coverId: normalized.coverId, ...normalized }
+      : template,
   );
 };
 

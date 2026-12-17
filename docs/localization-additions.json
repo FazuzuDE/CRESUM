@@ -11274,5 +11274,253 @@
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
     "kind": "internal",
     "reason": "Internal theme, field, font, icon or test identifier."
+  },
+  {
+    "file": "components/AppThemeProvider.tsx",
+    "line": 37,
+    "text": "#D9FC53",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Raw V2 color token for the appearance picker."
+  },
+  {
+    "file": "components/AppThemeProvider.tsx",
+    "line": 38,
+    "text": "#60F3B0",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Raw V2 color token for the appearance picker."
+  },
+  {
+    "file": "components/AppThemeProvider.tsx",
+    "line": 39,
+    "text": "#52E4F6",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Raw V2 color token for the appearance picker."
+  },
+  {
+    "file": "components/AppThemeProvider.tsx",
+    "line": 40,
+    "text": "#83B8FF",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Raw V2 color token for the appearance picker."
+  },
+  {
+    "file": "components/AppThemeProvider.tsx",
+    "line": 41,
+    "text": "#C6A7FF",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Raw V2 color token for the appearance picker."
+  },
+  {
+    "file": "components/AppThemeProvider.tsx",
+    "line": 42,
+    "text": "#FF91BF",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Raw V2 color token for the appearance picker."
+  },
+  {
+    "file": "components/AppThemeProvider.tsx",
+    "line": 43,
+    "text": "#FF947C",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Raw V2 color token for the appearance picker."
+  },
+  {
+    "file": "components/AppThemeProvider.tsx",
+    "line": 44,
+    "text": "#FFD36A",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Raw V2 color token for the appearance picker."
+  },
+  {
+    "file": "components/AppThemeProvider.tsx",
+    "line": 45,
+    "text": "#F6F5EB",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Raw V2 color token for the appearance picker."
+  },
+  {
+    "file": "components/AppThemeProvider.tsx",
+    "line": 49,
+    "text": "cresum.raw.colors.v1",
+    "context": "StringLiteral/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Stable key for local appearance preferences."
+  },
+  {
+    "file": "components/Dock.tsx",
+    "line": 29,
+    "text": "raw.gym",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/AsExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Translated message key resolved through the active locale."
+  },
+  {
+    "file": "components/Dock.tsx",
+    "line": 30,
+    "text": "history",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/AsExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Internal layout, style or navigation identifier."
+  },
+  {
+    "file": "components/Dock.tsx",
+    "line": 30,
+    "text": "history.title",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/AsExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Translated message key resolved through the active locale."
+  },
+  {
+    "file": "components/Dock.tsx",
+    "line": 30,
+    "text": "time-outline",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/AsExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Icon name for a navigation or disclosure control."
+  },
+  {
+    "file": "components/Dock.tsx",
+    "line": 80,
+    "text": "transparent",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:color/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal layout, style or navigation identifier."
+  },
+  {
+    "file": "components/HomeDashboard.tsx",
+    "line": 419,
+    "text": "transparent",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:backgroundColor/ObjectLiteralExpression/ArrayLiteralExpression",
+    "kind": "internal",
+    "reason": "Internal layout, style or navigation identifier."
+  },
+  {
+    "file": "components/HomeDashboard.tsx",
+    "line": 1252,
+    "text": "regular",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:density/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Internal layout, style or navigation identifier."
+  },
+  {
+    "file": "components/HomeDashboard.tsx",
+    "line": 1252,
+    "text": "compact",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:density/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Internal layout, style or navigation identifier."
+  },
+  {
+    "file": "components/HomeDashboard.tsx",
+    "line": 1257,
+    "text": "home.densityRegular",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Translated message key resolved through the active locale."
+  },
+  {
+    "file": "components/HomeDashboard.tsx",
+    "line": 1257,
+    "text": "home.densityCompact",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Translated message key resolved through the active locale."
+  },
+  {
+    "file": "components/ProfileSettings.tsx",
+    "line": 393,
+    "text": "C",
+    "context": "StringLiteral/BinaryExpression/CallExpression/ElementAccessExpression/JsxExpression",
+    "kind": "brand",
+    "reason": "CRESUM wordmark initial when the profile has no name."
+  },
+  {
+    "file": "components/ProfileSettings.tsx",
+    "line": 631,
+    "text": "buttons",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "Internal layout, style or navigation identifier."
+  },
+  {
+    "file": "components/ProfileSettings.tsx",
+    "line": 631,
+    "text": "accent",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "Internal layout, style or navigation identifier."
+  },
+  {
+    "file": "components/ProfileSettings.tsx",
+    "line": 632,
+    "text": "raw.buttons",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Translated message key resolved through the active locale."
+  },
+  {
+    "file": "components/ProfileSettings.tsx",
+    "line": 632,
+    "text": "raw.accent",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Translated message key resolved through the active locale."
+  },
+  {
+    "file": "components/WorkoutCover.tsx",
+    "line": 118,
+    "text": "images",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:mediaTypes/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "Expo image picker media type."
+  },
+  {
+    "file": "components/WorkoutCover.tsx",
+    "line": 151,
+    "text": "chevron-up",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Icon name for a navigation or disclosure control."
+  },
+  {
+    "file": "components/WorkoutCover.tsx",
+    "line": 151,
+    "text": "chevron-down",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Icon name for a navigation or disclosure control."
+  },
+  {
+    "file": "components/WorkoutCover.tsx",
+    "line": 212,
+    "text": "common.loading",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:title",
+    "kind": "internal",
+    "reason": "Translated message key resolved through the active locale."
+  },
+  {
+    "file": "components/WorkoutCover.tsx",
+    "line": 212,
+    "text": "raw.photo",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:title",
+    "kind": "internal",
+    "reason": "Translated message key resolved through the active locale."
+  },
+  {
+    "file": "components/Dock.tsx",
+    "line": 73,
+    "text": "BD",
+    "context": "StringLiteral/BinaryExpression/PropertyAssignment:backgroundColor/ObjectLiteralExpression/BinaryExpression",
+    "kind": "internal",
+    "reason": "Hex opacity suffix for the dark dock backdrop."
   }
 ]

@@ -1,6 +1,7 @@
 import {
   createThemedStyles,
   useAppColors,
+  useAppTheme,
 } from '@/components/AppThemeProvider';
 import {
   LocalizedText as Text,
@@ -14,6 +15,7 @@ import { spacing, typography } from '@/lib/theme';
 
 export function AppButton({
   title,
+  forward = false,
   accessibilityLabel,
   detail,
   icon,
@@ -32,6 +34,7 @@ export function AppButton({
   swipeBack = false,
 }: {
   title: string;
+  forward?: boolean;
   accessibilityLabel?: string;
   detail?: string;
   icon?: ComponentProps<typeof Ionicons>['name'];
@@ -51,6 +54,7 @@ export function AppButton({
 }) {
   useBackSwipeAction(swipeBack ? { onPress, disabled } : undefined, 'inline');
   const colors = useAppColors();
+  const { palette, customization } = useAppTheme();
   const s = useStyles();
   const schedule = presentation === 'row' && !!detail;
   const settings = presentation === 'settings';
@@ -68,11 +72,23 @@ export function AppButton({
       onPress={onPress}
       style={({ pressed }) => [
         s.button,
+        forward && s.row,
+        palette === 'raw' &&
+          presentation === 'button' && {
+            backgroundColor: customization?.choices.buttons ?? colors.primary,
+            borderRadius: 10,
+          },
+
         secondary && s.secondary,
         outlined && s.outlined,
         destructive && s.destructive,
         (presentation === 'row' || choice || settings) && s.row,
         settings && s.settings,
+        settings &&
+          palette === 'raw' && {
+            backgroundColor: colors.background,
+            paddingHorizontal: 0,
+          },
         schedule && s.schedule,
         choice && s.choice,
         choice && (selected || highlighted) && s.highlighted,
@@ -90,16 +106,19 @@ export function AppButton({
       ) : null}
       <View
         style={
-          choice
-            ? s.choiceContent
-            : presentation === 'row' || settings
-              ? s.rowContent
-              : s.buttonContent
+          forward
+            ? s.rowContent
+            : choice
+              ? s.choiceContent
+              : presentation === 'row' || settings
+                ? s.rowContent
+                : s.buttonContent
         }
       >
         <Text
           style={[
             s.text,
+            forward && { textAlign: 'left' },
             secondary && s.secondaryText,
             outlined && s.linkText,
             destructive && s.destructiveText,
@@ -118,6 +137,14 @@ export function AppButton({
           <Text style={schedule ? s.scheduleFocus : s.detail}>{detail}</Text>
         ) : null}
       </View>
+      {forward ? (
+        <Ionicons
+          name="arrow-forward"
+          color={colors.background}
+          size={24}
+          accessible={false}
+        />
+      ) : null}
       {choice && selected !== undefined ? (
         <Ionicons
           name={selected ? 'radio-button-on' : 'radio-button-off'}

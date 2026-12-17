@@ -114,6 +114,7 @@ export const isSessionEffort = (value: unknown): value is number =>
   value <= 10;
 
 export type WorkoutSession = {
+  coverId?: string;
   gym?: GymProfile;
   deload?: DeloadWeek;
   programSlot?: ProgramSlotContext;
@@ -138,6 +139,7 @@ export type WorkoutSession = {
 
 export type PlanOrigin = { publicationId: string; version: number };
 export type WorkoutTemplate = {
+  coverId?: string;
   origin?: PlanOrigin;
   id: string;
   name: string;

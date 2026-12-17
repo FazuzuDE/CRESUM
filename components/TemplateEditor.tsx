@@ -1,3 +1,4 @@
+import { CoverPicker, storePhoto } from './WorkoutCover';
 import { WeightInput } from './WeightInput';
 import { useWeightUnits } from './WeightUnitsProvider';
 import {
@@ -94,6 +95,7 @@ export function TemplateEditor({
   >({});
   const [groupDirty, setGroupDirty] = useState(false);
   const configurationCache = useRef<Record<string, Configuration>>({});
+  const [photo, setPhoto] = useState<string>();
   const [draft, setDraft] = useState(() => createTemplateDraft(template));
   const selectedExercise = draft.exerciseIds.includes(initialExerciseId ?? '')
     ? initialExerciseId
@@ -166,6 +168,7 @@ export function TemplateEditor({
     setError('');
   };
   const changed =
+    !!photo ||
     groupDirty ||
     JSON.stringify(draft) !== JSON.stringify(createTemplateDraft(template)) ||
     (configuration !== undefined &&
@@ -300,8 +303,15 @@ export function TemplateEditor({
     }
     setSaving(true);
     setError('');
+    let pending: ReturnType<typeof storePhoto> | undefined;
     try {
-      const result = await onSave(validation.draft);
+      if (photo) pending = storePhoto(photo);
+      const result = await onSave(
+        pending
+          ? { ...validation.draft, coverId: pending.name }
+          : validation.draft,
+      );
+      if (result.ok) pending = undefined;
       if (!result.ok)
         setError(
           result.code === 'template_missing'
@@ -312,6 +322,13 @@ export function TemplateEditor({
       setError('error.editorSave');
     } finally {
       setSaving(false);
+      if (pending) {
+        try {
+          pending.delete();
+        } catch {
+          /* Do not hide the original save error. */
+        }
+      }
     }
   };
 
@@ -348,6 +365,15 @@ export function TemplateEditor({
               returnKeyType="next"
               onSubmitEditing={nextFromName}
               style={s.input}
+            />
+            <CoverPicker
+              disabled={disabled}
+              value={draft.coverId}
+              preview={photo}
+              onChange={(coverId, uri) => {
+                setPhoto(uri);
+                setDraft((current) => ({ ...current, coverId }));
+              }}
             />
             {error ? (
               <Text accessibilityRole="alert" style={s.error}>

@@ -1,3 +1,5 @@
+import { useRawFace } from './RawPerformance';
+import { CoverThumbnail } from './WorkoutCover';
 import { ProgramBaseline } from './ProgramBaseline';
 import {
   programAssignmentId,
@@ -17,7 +19,7 @@ import {
 } from '@/lib/cardio-timer';
 import { findExercise } from '@/lib/exercise-library';
 import { catalogLabel, workoutExerciseLabel } from '@/lib/i18n/catalog';
-import { createThemedStyles } from '@/components/AppThemeProvider';
+import { createThemedStyles, useAppTheme } from '@/components/AppThemeProvider';
 import { LocalizedText as Text } from '@/components/LayoutDirection';
 import { ExerciseEquipmentCatalog } from './ExerciseEquipmentCatalog';
 import { ExerciseEquipmentRow } from './ExerciseEquipmentRow';
@@ -93,6 +95,8 @@ export function WorkoutHistory({
   effortControls?: SessionEffortControls;
 }) {
   const s = useStyles();
+  const raw = useAppTheme().palette === 'raw';
+  const face = useRawFace(raw);
   const { t, locale } = useLocalization();
   const { mass, recordedWeight, entry: weightText } = useWeightUnits();
   const [selectedId, setSelectedId] = useState(initialWorkoutId);
@@ -361,7 +365,11 @@ export function WorkoutHistory({
 
   return (
     <View style={s.section}>
-      <Text style={s.sectionTitle}>{t('history.title')}</Text>
+      <Text
+        style={[s.sectionTitle, face, raw && { fontSize: 40, lineHeight: 56 }]}
+      >
+        {t('history.title')}
+      </Text>
       <AppButton
         title={t('history.filterButton', {
           filter: localizedHistoryFilterLabel(t, locale, filter),
@@ -381,24 +389,44 @@ export function WorkoutHistory({
             onPress={() => setSelectedId(workout.id)}
             style={({ pressed }) => [s.summaryButton, pressed && s.pressed]}
           >
-            <GlassCard style={s.summaryCard}>
-              <Text style={s.summaryTitle} numberOfLines={2}>
-                {workout.name}
-              </Text>
-              <Text style={s.metadata}>
-                {formatWorkoutCompletion(locale, workout, {
-                  year: 'numeric',
-                  month: 'numeric',
-                  day: 'numeric',
-                  hour: 'numeric',
-                  minute: 'numeric',
-                  second: 'numeric',
-                })}
-              </Text>
-              <Text style={s.metadata}>
-                {workoutMetadata(workout, t, mass)}
-                {workout.deload ? ` · ${t('deload.title')}` : ''}
-              </Text>
+            <GlassCard style={raw ? s.rawRow : s.summaryCard}>
+              <View
+                style={{
+                  flexDirection: 'row',
+                  alignItems: 'center',
+                  gap: spacing.sm,
+                }}
+              >
+                {raw || workout.coverId ? (
+                  <CoverThumbnail coverId={workout.coverId} />
+                ) : null}
+                <View style={{ flex: 1 }}>
+                  <Text
+                    style={[
+                      s.summaryTitle,
+                      face,
+                      raw && { fontSize: 22, lineHeight: 31 },
+                    ]}
+                    numberOfLines={2}
+                  >
+                    {workout.name}
+                  </Text>
+                  <Text style={s.metadata}>
+                    {formatWorkoutCompletion(locale, workout, {
+                      year: 'numeric',
+                      month: 'numeric',
+                      day: 'numeric',
+                      hour: 'numeric',
+                      minute: 'numeric',
+                      second: 'numeric',
+                    })}
+                  </Text>
+                  <Text style={s.metadata}>
+                    {workoutMetadata(workout, t, mass)}
+                    {workout.deload ? ` · ${t('deload.title')}` : ''}
+                  </Text>
+                </View>
+              </View>
             </GlassCard>
           </Pressable>
         ))
@@ -430,6 +458,15 @@ const useStyles = createThemedStyles((colors) => ({
   detailHeader: { gap: spacing.sm },
   summaryButton: { minHeight: 44 },
   pressed: { opacity: 0.65 },
+  rawRow: {
+    backgroundColor: 'transparent',
+    paddingHorizontal: 0,
+    borderBottomWidth: 1,
+    borderColor: colors.separator,
+    borderRadius: 0,
+    shadowOpacity: 0,
+    elevation: 0,
+  },
   summaryCard: { width: '100%', gap: spacing.xxs },
   summaryTitle: { ...typography.headline, color: colors.textPrimary },
   metadata: { ...typography.footnote, color: colors.textSecondary },

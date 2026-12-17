@@ -1,11 +1,8 @@
 import { useEffect, useState } from 'react';
-import {
-  Image,
-  Pressable,
-  StyleSheet,
-  View,
-  useWindowDimensions,
-} from 'react-native';
+import { Pressable, StyleSheet, View, useWindowDimensions } from 'react-native';
+import { WorkoutCover } from './WorkoutCover';
+import { useAppTheme, useAppColors } from './AppThemeProvider';
+import Svg, { Defs, LinearGradient, Stop, Rect } from 'react-native-svg';
 import { loadAsync } from 'expo-font';
 import { rawColors as colors, spacing, radius, typography } from '@/lib/theme';
 import {
@@ -15,16 +12,19 @@ import {
 import { useLocalization } from './LocalizationProvider';
 import type { HomeHeroState } from './HomeRouteHero';
 
+let registered = false;
 export function useRawFace(enabled: boolean) {
-  const [ready, setReady] = useState(false);
+  const [ready, setReady] = useState(registered);
   useEffect(() => {
     if (!enabled) return;
+    if (registered) return;
     let alive = true;
     void loadAsync(
       'RawOswald',
       require('../assets/raw/Oswald_700Bold.ttf'),
     ).then(
       () => {
+        registered = true;
         if (alive) setReady(true);
       },
       () => {
@@ -35,15 +35,16 @@ export function useRawFace(enabled: boolean) {
       alive = false;
     };
   }, [enabled]);
-  return enabled && ready ? styles.face : undefined;
+  return enabled && (ready || registered) ? styles.face : undefined;
 }
 
 export function RawWordmark() {
   const face = useRawFace(true);
+  const palette = useAppColors();
   return (
     <View style={styles.brand}>
-      <View style={styles.mark} />
-      <View style={styles.mark} />
+      <View style={[styles.mark, { backgroundColor: palette.primary }]} />
+      <View style={[styles.mark, { backgroundColor: palette.primary }]} />
       <Text accessibilityRole="header" style={[styles.wordmark, face]}>
         CRESUM
       </Text>
@@ -57,34 +58,73 @@ export function RawHero({
   onPreview,
   disabled,
   compact,
+  coverId,
 }: {
   state: HomeHeroState;
   onAction: () => void;
   onPreview?: () => void;
   disabled: boolean;
   compact: boolean;
+  coverId?: string;
 }) {
   const { t } = useLocalization();
   const face = useRawFace(true);
+  const palette = useAppColors();
   const { width, height, fontScale } = useWindowDimensions();
-  const photo = !compact && height >= 680 && fontScale < 1.4;
+  const { customization } = useAppTheme();
+  const small = compact || height < 680 || fontScale >= 1.4;
+  const long = state.title.length > 18;
+  const size = small ? 32 : long ? 43 : Math.min(64, width * 0.155);
   return (
     <View testID="home-raw-hero" style={styles.hero}>
-      <View style={styles.cover}>
-        {photo ? (
-          <Image
-            accessible={false}
-            testID="raw-cover"
-            source={require('../assets/raw/grip.jpg')}
-            resizeMode="cover"
-            style={{ width: '100%', height: Math.min(230, width * 0.48) }}
-          />
-        ) : null}
-        <View style={photo ? styles.caption : undefined}>
-          <Text style={styles.badge}>{state.badge}</Text>
+      <View
+        style={[
+          styles.cover,
+          { minHeight: small ? 190 : Math.min(388, width * 0.84) },
+        ]}
+      >
+        <WorkoutCover
+          testID="raw-cover"
+          coverId={coverId}
+          style={{ ...StyleSheet.absoluteFill, width: '100%', height: '100%' }}
+        />
+        <View pointerEvents="none" style={StyleSheet.absoluteFill}>
+          <Svg width="100%" height="100%">
+            <Defs>
+              <LinearGradient id="fade" x1="0%" y1="0%" x2="0%" y2="100%">
+                <Stop
+                  offset="0"
+                  stopColor={colors.background}
+                  stopOpacity={0.04}
+                />
+                <Stop
+                  offset="0.5"
+                  stopColor={colors.background}
+                  stopOpacity={0.28}
+                />
+                <Stop
+                  offset="1"
+                  stopColor={colors.background}
+                  stopOpacity={1}
+                />
+              </LinearGradient>
+            </Defs>
+            <Rect width="100%" height="100%" fill="url(#fade)" />
+          </Svg>
+        </View>
+        <View style={styles.caption}>
+          {state.progress !== undefined ? (
+            <Text style={[styles.badge, { color: palette.primary }]}>
+              {state.badge}
+            </Text>
+          ) : null}
           <Text
             accessibilityRole="header"
-            style={[styles.name, photo && styles.large, face]}
+            style={[
+              styles.name,
+              face,
+              { fontSize: size, lineHeight: Math.round(size * 1.17) },
+            ]}
           >
             {state.title}
           </Text>
@@ -100,7 +140,7 @@ export function RawHero({
             style={{
               width: `${state.progress * 100}%`,
               height: '100%',
-              backgroundColor: colors.primary,
+              backgroundColor: palette.primary,
             }}
           />
         </View>
@@ -112,6 +152,9 @@ export function RawHero({
         onPress={onAction}
         style={({ pressed }) => [
           styles.start,
+          {
+            backgroundColor: customization?.choices.buttons ?? palette.primary,
+          },
           (pressed || disabled) && styles.dim,
         ]}
       >
@@ -150,25 +193,31 @@ const styles = StyleSheet.create({
     transform: [{ skewX: '-8deg' }],
   },
   hero: { gap: spacing.sm },
-  cover: { overflow: 'hidden' },
+  cover: {
+    marginHorizontal: -spacing.md,
+    overflow: 'hidden',
+    justifyContent: 'flex-end',
+  },
   caption: {
-    marginTop: -spacing.xl,
-    backgroundColor: 'rgba(17,18,16,0.84)',
-    paddingTop: spacing.xs,
+    paddingHorizontal: spacing.md,
+    paddingTop: spacing.md,
+    gap: spacing.xs,
   },
   badge: {
     ...typography.caption,
     fontWeight: '700',
     letterSpacing: 1,
-    color: colors.primary,
+    textTransform: 'uppercase',
   },
   name: {
     fontWeight: '900',
-    fontSize: 32,
-    lineHeight: 46,
+    textTransform: 'uppercase',
+    transform: [{ skewX: '-8deg' }],
+    paddingHorizontal: spacing.sm,
     color: colors.textPrimary,
+    textShadowColor: '#000000',
+    textShadowRadius: 8,
   },
-  large: { fontSize: 42, lineHeight: 60, textTransform: 'uppercase' },
   copy: { ...typography.subheadline, color: colors.textSecondary },
   track: { height: 5, backgroundColor: colors.separator },
   start: {

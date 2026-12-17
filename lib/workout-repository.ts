@@ -1,3 +1,4 @@
+import { coverFields } from './workout-cover';
 import { isDeloadWeek } from './training-programs/deload';
 import { csvSourceWorkoutId } from './workout-snapshot-id';
 import { isProgramPhaseSnapshot } from './training-programs/phases';
@@ -143,6 +144,7 @@ function template(value: unknown): WorkoutTemplate {
   }
   return {
     id: value.id,
+    ...coverFields(value.coverId),
     name: value.name,
     ...(value.origin === undefined ? {} : { origin: { ...value.origin } }),
     exerciseIds,
@@ -420,6 +422,7 @@ function session(
         ...(slot.phase && { phase: { ...slot.phase } }),
       },
     }),
+    ...coverFields(value.coverId),
     name: value.name,
     templateId: string(value.templateId) ? value.templateId : 'legacy',
     startedAt,

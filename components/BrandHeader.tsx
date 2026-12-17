@@ -1,6 +1,7 @@
 import {
   createThemedStyles,
   useAppColors,
+  useAppTheme,
 } from '@/components/AppThemeProvider';
 import {
   DirectionalIcon,
@@ -45,14 +46,15 @@ export function BrandHeader({
   const s = useStyles();
   const { t } = useLocalization();
   const { width, fontScale } = useWindowDimensions();
-  const compact = width < 360 || fontScale >= 1.3;
+  const raw = useAppTheme().palette === 'raw';
+  const compact = raw || width < 360 || fontScale >= 1.3;
   const backdropProvided = useContext(HeaderBackdropProvided);
   return (
     <View testID="brand-header" pointerEvents="box-none" style={s.root}>
       {backdropProvided ? null : (
         <BrandHeaderBackdrop horizontalInset={backdropInset} />
       )}
-      <BrandWordmark />
+      {raw ? null : <BrandWordmark />}
       <View
         pointerEvents="box-none"
         style={[
@@ -61,12 +63,16 @@ export function BrandHeader({
           back && (compact ? s.compactGutters : s.gutters),
         ]}
       >
-        <Text
-          testID="brand-tagline"
-          style={[s.tagline, back && s.taglineWithBack]}
-        >
-          {t('brand.tagline')}
-        </Text>
+        {raw ? (
+          <View style={{ height: 44 }} />
+        ) : (
+          <Text
+            testID="brand-tagline"
+            style={[s.tagline, back && s.taglineWithBack]}
+          >
+            {t('brand.tagline')}
+          </Text>
+        )}
         {back ? (
           <Pressable
             disabled={back.disabled}

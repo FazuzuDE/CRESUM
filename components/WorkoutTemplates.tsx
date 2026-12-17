@@ -1,3 +1,4 @@
+import { CoverThumbnail } from './WorkoutCover';
 import {
   createThemedStyles,
   useAppColors,
@@ -421,6 +422,9 @@ export function WorkoutTemplates({
                 )}
               >
                 <View style={s.row}>
+                  {template.coverId ? (
+                    <CoverThumbnail coverId={template.coverId} />
+                  ) : null}
                   <Pressable
                     accessibilityRole="button"
                     accessibilityLabel={t(

@@ -1,3 +1,4 @@
+import { coverIds, coverFields } from '../workout-cover';
 import { defaultTemplates } from '../workout-catalog';
 import type { WorkoutTemplate } from '../workout-model';
 import { startWorkout } from '../workout-engine';
@@ -10,6 +11,7 @@ import { WorkoutStore } from '../workout-store';
 import {
   createTemplate,
   createTemplateDraft,
+  duplicateTemplate,
   deleteTemplate,
   isBuiltInTemplate,
   moveDraftExercise,
@@ -38,6 +40,55 @@ function memoryStorage(): KeyValueStorage & { values: Map<string, string> } {
 }
 
 describe('workout template domain', () => {
+  it('keeps cover snapshots across edits, copies and repository reloads', async () => {
+    const personal = 'f6b3172a-0f38-47ad-a900-23cc2ba49200.jpg';
+    const template = createTemplate(
+      [],
+      { ...createTemplateDraft(custom), coverId: '09' },
+      () => custom.id,
+    ).template;
+    const activeWorkout = startWorkout(template, [], 1000, () => 'active');
+    const history = [{ ...activeWorkout, id: 'done', finishedAt: 2000 }];
+    const edited = updateTemplate([template], template.id, {
+      ...createTemplateDraft(template),
+      coverId: personal,
+    });
+    const copy = duplicateTemplate(edited, template.id, () => 'copied');
+    const repository = new WorkoutRepository(memoryStorage());
+    await repository.save({
+      schemaVersion: 1,
+      activeWorkout,
+      history,
+      templates: copy.templates,
+    });
+    const loaded = await repository.load();
+    expect(loaded.activeWorkout?.coverId).toBe('09');
+    expect(loaded.history[0].coverId).toBe('09');
+    expect(
+      loaded.templates.filter((item) => item.coverId === personal),
+    ).toHaveLength(2);
+    expect(
+      updateTemplate(edited, template.id, {
+        ...createTemplateDraft(template),
+        coverId: undefined,
+      })[0].coverId,
+    ).toBeUndefined();
+  });
+  it('accepts twenty offline IDs and rejects external URLs and unsafe photo paths', () => {
+    expect(new Set(coverIds).size).toBe(20);
+    for (const id of coverIds) expect(coverFields(id)).toEqual({ coverId: id });
+    for (const value of [
+      undefined,
+      null,
+      1,
+      '21',
+      '00',
+      '../../other.jpg',
+      'https://example.com/image.jpg',
+      'file:///tmp/x.png',
+    ])
+      expect(coverFields(value)).toEqual({});
+  });
   it('creates an isolated draft and canonicalizes known legacy ids in order', () => {
     const source: WorkoutTemplate = {
       id: 'legacy-template',
