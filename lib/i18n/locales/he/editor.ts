@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'תמונת שער לאימון',
+  'raw.photo': 'בחירת תמונה',
+  'raw.buttons': 'כפתורים',
+  'raw.accent': 'צבע הדגשה',
+  'raw.gym': 'אימון',
   'quick.title': 'הזנה מהירה של טקסט',
   'quick.hint': 'יש להזין משקל, יחידת מידה ומספר חזרות. דוגמה: ⁨{{example}}⁩',
   'quick.error':

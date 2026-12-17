@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'Forsidebilde for økt',
+  'raw.photo': 'Velg bilde',
+  'raw.buttons': 'Knapper',
+  'raw.accent': 'Uthevingsfarge',
+  'raw.gym': 'Senter',
   'quick.title': 'Rask tekstinntasting',
   'quick.hint': 'Skriv inn vekt, enhet og repetisjoner. Eksempel {{example}}',
   'quick.error':

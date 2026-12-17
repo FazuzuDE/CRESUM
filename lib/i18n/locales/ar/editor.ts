@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'غلاف التمرين',
+  'raw.photo': 'اختر صورة',
+  'raw.buttons': 'الأزرار',
+  'raw.accent': 'لون التمييز',
+  'raw.gym': 'النادي',
   'quick.title': 'إدخال نصي سريع',
   'quick.hint': 'أدخل الوزن والوحدة والتكرارات. مثال {{example}}',
   'quick.error':

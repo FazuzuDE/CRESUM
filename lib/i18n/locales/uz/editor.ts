@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'Mashg‘ulot muqovasi',
+  'raw.photo': 'Rasm tanlash',
+  'raw.buttons': 'Tugmalar',
+  'raw.accent': 'Urg‘u rangi',
+  'raw.gym': 'Zal',
   'quick.title': 'Matn orqali tez kiritish',
   'quick.hint':
     'Vazn, oʻlchov birligi va takrorlar sonini kiriting. Masalan: {{example}}',

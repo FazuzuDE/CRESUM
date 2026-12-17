@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': '운동 표지',
+  'raw.photo': '사진 선택',
+  'raw.buttons': '버튼',
+  'raw.accent': '강조색',
+  'raw.gym': '헬스장',
   'quick.title': '빠른 텍스트 입력',
   'quick.hint': '중량, 단위, 반복 횟수를 입력하세요. 예 {{example}}',
   'quick.error':

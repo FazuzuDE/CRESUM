@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'Ảnh bìa buổi tập',
+  'raw.photo': 'Chọn ảnh',
+  'raw.buttons': 'Nút',
+  'raw.accent': 'Màu nhấn',
+  'raw.gym': 'Phòng tập',
   'quick.title': 'Nhập nhanh bằng văn bản',
   'quick.hint': 'Nhập mức tạ, đơn vị và số lần lặp. Ví dụ {{example}}',
   'quick.error':

@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'Portada del entrenamiento',
+  'raw.photo': 'Elegir foto',
+  'raw.buttons': 'Botones',
+  'raw.accent': 'Color de acento',
+  'raw.gym': 'Gimnasio',
   'quick.title': 'Entrada rápida por texto',
   'quick.hint': 'Introduce peso, unidad y repeticiones. Ejemplo {{example}}',
   'quick.error':

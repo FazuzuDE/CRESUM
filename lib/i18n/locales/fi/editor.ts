@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'Treenin kansikuva',
+  'raw.photo': 'Valitse kuva',
+  'raw.buttons': 'Painikkeet',
+  'raw.accent': 'Korostusväri',
+  'raw.gym': 'Sali',
   'quick.title': 'Nopea tekstisyöttö',
   'quick.hint': 'Anna paino, yksikkö ja toistot. Esimerkki {{example}}',
   'quick.error':

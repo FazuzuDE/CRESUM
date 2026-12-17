@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'Treeningu kaanepilt',
+  'raw.photo': 'Vali foto',
+  'raw.buttons': 'Nupud',
+  'raw.accent': 'Rõhuvärv',
+  'raw.gym': 'Saal',
   'quick.title': 'Kiire tekstisisestus',
   'quick.hint': 'Sisesta raskus, ühik ja korduste arv. Näide: {{example}}',
   'quick.error':

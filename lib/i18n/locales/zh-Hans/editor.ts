@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': '训练封面',
+  'raw.photo': '选取照片',
+  'raw.buttons': '按钮',
+  'raw.accent': '强调色',
+  'raw.gym': '健身房',
   'quick.title': '文本快速输入',
   'quick.hint': '输入重量、单位和次数。示例 {{example}}',
   'quick.error': '检查动作、重量、单位和次数。只能填写剩余组数。',

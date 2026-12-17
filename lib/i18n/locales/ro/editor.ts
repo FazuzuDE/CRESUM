@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'Coperta antrenamentului',
+  'raw.photo': 'Alege o fotografie',
+  'raw.buttons': 'Butoane',
+  'raw.accent': 'Culoare de accent',
+  'raw.gym': 'Sală',
   'quick.title': 'Introducere rapidă din text',
   'quick.hint':
     'Introdu greutatea, unitatea și repetările. Exemplu: {{example}}',

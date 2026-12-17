@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'Antrenman kapağı',
+  'raw.photo': 'Fotoğraf seç',
+  'raw.buttons': 'Düğmeler',
+  'raw.accent': 'Vurgu rengi',
+  'raw.gym': 'Salon',
   'quick.title': 'Hızlı metin girişi',
   'quick.hint': 'Ağırlığı, birimi ve tekrarları gir. Örnek {{example}}',
   'quick.error':

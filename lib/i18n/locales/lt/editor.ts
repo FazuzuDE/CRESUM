@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'Treniruotės viršelis',
+  'raw.photo': 'Pasirinkti nuotrauką',
+  'raw.buttons': 'Mygtukai',
+  'raw.accent': 'Akcento spalva',
+  'raw.gym': 'Salė',
   'quick.title': 'Greitas įvedimas tekstu',
   'quick.hint':
     'Įveskite svorį, matavimo vienetą ir pakartojimų skaičių. Pavyzdys: {{example}}',

@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'ورزش کا سرورق',
+  'raw.photo': 'تصویر منتخب کریں',
+  'raw.buttons': 'بٹن',
+  'raw.accent': 'نمایاں رنگ',
+  'raw.gym': 'جم',
   'quick.title': 'فوری متنی اندراج',
   'quick.hint': 'وزن، اکائی اور تکرار درج کریں۔ مثال {{example}}',
   'quick.error':

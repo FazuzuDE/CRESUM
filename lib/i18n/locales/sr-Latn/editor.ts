@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'Naslovna slika treninga',
+  'raw.photo': 'Izaberi fotografiju',
+  'raw.buttons': 'Dugmad',
+  'raw.accent': 'Boja isticanja',
+  'raw.gym': 'Teretana',
   'quick.title': 'Brzi unos teksta',
   'quick.hint':
     'Unesi težinu, jedinicu mere i broj ponavljanja. Primer: {{example}}',

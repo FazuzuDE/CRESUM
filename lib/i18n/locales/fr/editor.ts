@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'Couverture de la séance',
+  'raw.photo': 'Choisir une photo',
+  'raw.buttons': 'Boutons',
+  'raw.accent': 'Couleur d’accentuation',
+  'raw.gym': 'Salle',
   'quick.title': 'Saisie rapide par texte',
   'quick.hint':
     'Entrez le poids, l’unité et les répétitions. Exemple {{example}}',

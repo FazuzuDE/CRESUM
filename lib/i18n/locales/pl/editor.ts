@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'Okładka treningu',
+  'raw.photo': 'Wybierz zdjęcie',
+  'raw.buttons': 'Przyciski',
+  'raw.accent': 'Kolor akcentu',
+  'raw.gym': 'Siłownia',
   'quick.title': 'Szybkie wpisywanie tekstem',
   'quick.hint': 'Podaj ciężar, jednostkę i powtórzenia. Przykład {{example}}',
   'quick.error':

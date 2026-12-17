@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'Обложка тренировки',
+  'raw.photo': 'Выбрать фото',
+  'raw.buttons': 'Кнопки',
+  'raw.accent': 'Цвет акцентов',
+  'raw.gym': 'Зал',
   'quick.title': 'Быстрый ввод строкой',
   'quick.hint': 'Введите вес, единицу и повторы. Пример {{example}}',
   'quick.error':

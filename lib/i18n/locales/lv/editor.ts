@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'Treniņa vāks',
+  'raw.photo': 'Izvēlēties fotoattēlu',
+  'raw.buttons': 'Pogas',
+  'raw.accent': 'Akcenta krāsa',
+  'raw.gym': 'Zāle',
   'quick.title': 'Ātrā teksta ievade',
   'quick.hint':
     'Ievadi svaru, mērvienību un atkārtojumu skaitu. Piemērs: {{example}}',

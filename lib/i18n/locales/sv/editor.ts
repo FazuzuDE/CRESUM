@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'Träningsomslag',
+  'raw.photo': 'Välj foto',
+  'raw.buttons': 'Knappar',
+  'raw.accent': 'Accentfärg',
+  'raw.gym': 'Träning',
   'quick.title': 'Snabb textinmatning',
   'quick.hint': 'Ange vikt, enhet och repetitioner. Exempel {{example}}',
   'quick.error':
