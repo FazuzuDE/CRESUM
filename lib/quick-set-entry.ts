@@ -24,14 +24,19 @@ export function parseQuickSets(
   limit: number,
 ): QuickDraft | undefined {
   const match =
-    /^(?:(.+?)\s+)?(\d+(?:[.,]\d+)?)\s*([\p{L}\p{M}]+\.?)\s+(\d+(?:\s+\d+)*)$/u.exec(
+    /^(?:(.+?)\s+)?(\d+(?:[.,]\d+)?)\s*([\p{L}\p{M}״"]+\.?)\s+(\d+(?:\s+\d+)*)$/u.exec(
       normalizeInputDigits(line).trim(),
     );
   if (!match) return;
   const [, name, weight, suffix, repList] = match;
   const code = suffix.toLocaleLowerCase();
+  // Hebrew kg uses gershayim, also commonly typed as a straight quote.
+  const localizedKg = kgLabel.toLocaleLowerCase();
+  const matchesKg =
+    code === localizedKg ||
+    (locale === 'he' && code.replace(/"/g, '״') === localizedKg);
   const unit =
-    code === 'kg' || code === 'кг' || code === kgLabel.toLocaleLowerCase()
+    code === 'kg' || code === 'кг' || matchesKg
       ? 'kg'
       : code === 'lb' || code === 'lbs'
         ? 'lb'
