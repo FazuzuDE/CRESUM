@@ -1,6 +1,6 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { StrictMode } from 'react';
-import { Modal, Switch } from 'react-native';
+import { Modal } from 'react-native';
 import { HomeDashboard } from '../../components/HomeDashboard';
 import { spacing } from '../theme';
 import { DashboardGrid } from '../../components/DashboardGrid';
@@ -66,15 +66,30 @@ const move = async (v: any, label: string) => {
       .props.onPress(),
   );
 };
-const hideSummary = async (v: any) => {
+const hideSummary = async (v: any) => move(v, 'Hidden · Training summary');
+const moveLatest = async (v: any) => {
   await act(async () =>
     v.root
-      .findAllByType(Switch)
-      .find((n: any) => n.props.accessibilityLabel === 'Show Training summary')
-      .props.onValueChange(false),
+      .findAllByProps({ testID: 'move-latest' })[0]
+      .props.onAccessibilityTap(),
   );
+  await move(v, 'Move Latest workout up');
+  await act(async () => v.root.findByType(Modal).props.onRequestClose());
 };
-
+it('restores a hidden widget with the plus button before saving', async () => {
+  const view = await render();
+  await open(view);
+  await hideSummary(view);
+  expect(view.root.findAllByProps({ testID: 'move-summary' })).toHaveLength(0);
+  await move(view, 'Add widgets');
+  await act(async () => button(view, 'Training summary').props.onPress());
+  expect(
+    view.root.findAllByProps({ testID: 'move-summary' }).length,
+  ).toBeGreaterThan(0);
+  await act(async () => button(view, 'Done').props.onPress());
+  expect(ids(view)).toContain('summary');
+  await act(async () => view.unmount());
+});
 it('ignores an obsolete initial read after an effect replay', async () => {
   let releaseOld!: (raw: string | null) => void;
   let releaseCurrent!: (raw: string | null) => void;
@@ -168,7 +183,7 @@ it('keeps the sheet open and disables duplicate writes and dismissal until savin
       });
       return original(key, value);
     });
-  const save = button(view, 'Save layout').props.onPress;
+  const save = button(view, 'Done').props.onPress;
   await act(async () => {
     void save();
     void save();
@@ -187,8 +202,9 @@ it('keeps the sheet open and disables duplicate writes and dismissal until savin
 it('edits transactionally, cancels without writes, then saves and restores order/visibility after remount', async () => {
   let view = await render();
   await open(view);
+  await move(view, 'Card spacing');
   await move(view, 'Compact');
-  await move(view, 'Move Latest workout up');
+  await moveLatest(view);
   await hideSummary(view);
   expect(ids(view)).toEqual([
     'week',
@@ -200,10 +216,11 @@ it('edits transactionally, cancels without writes, then saves and restores order
   await act(async () => button(view, 'Cancel').props.onPress());
   expect(await AsyncStorage.getItem(HOME_LAYOUT_KEY)).toBeNull();
   await open(view);
+  await move(view, 'Card spacing');
   await move(view, 'Compact');
-  await move(view, 'Move Latest workout up');
+  await moveLatest(view);
   await hideSummary(view);
-  await act(async () => button(view, 'Save layout').props.onPress());
+  await act(async () => button(view, 'Done').props.onPress());
   expect(ids(view)).toEqual(['week', 'primary', 'latest', 'templates']);
   await act(async () => view.unmount());
   view = await render();
@@ -212,18 +229,20 @@ it('edits transactionally, cancels without writes, then saves and restores order
   await open(view);
   expect(
     view.root
-      .findAllByType(Switch)
+      .findAll(isPressable)
       .some(
         (n: any) =>
-          n.props.accessibilityLabel === 'Show Start / resume workout',
+          n.props.accessibilityLabel === 'Hidden · Start / resume workout',
       ),
   ).toBe(false);
+  await move(view, 'Card spacing');
   await act(async () => button(view, 'Restore default order').props.onPress());
   await act(async () => view.root.findByType(Modal).props.onRequestClose());
   expect(ids(view)).toEqual(['week', 'primary', 'latest', 'templates']);
   await open(view);
+  await move(view, 'Card spacing');
   await act(async () => button(view, 'Restore default order').props.onPress());
-  await act(async () => button(view, 'Save layout').props.onPress());
+  await act(async () => button(view, 'Done').props.onPress());
   expect(view.root.findByType(DashboardGrid).props.gap).toBe(spacing.lg);
   expect(ids(view)).toEqual(defaultHomeLayout().widgets.map((w) => w.id));
   await act(async () => view.unmount());
@@ -234,11 +253,11 @@ it('keeps the editor and saved Home unchanged on write failure and allows retry'
   await open(view);
   await hideSummary(view);
   jest.spyOn(AsyncStorage, 'setItem').mockRejectedValueOnce(Error('full'));
-  await act(async () => button(view, 'Save layout').props.onPress());
+  await act(async () => button(view, 'Done').props.onPress());
   expect(ids(view)).toContain('summary');
   expect(JSON.stringify(view.toJSON())).toContain('Could not save Home layout');
-  expect(button(view, 'Save layout')).toBeDefined();
-  await act(async () => button(view, 'Save layout').props.onPress());
+  expect(button(view, 'Done')).toBeDefined();
+  await act(async () => button(view, 'Done').props.onPress());
   expect(ids(view)).not.toContain('summary');
   await act(async () => view.unmount());
 });

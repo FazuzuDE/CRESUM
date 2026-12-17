@@ -29,7 +29,9 @@ import { AppButton } from './AppButton';
 export function MetricCatalog({
   add,
   back,
+  hidden,
 }: {
+  hidden?: React.ReactElement;
   add: (spec: Metric) => void;
   back: () => void;
 }) {
@@ -75,6 +77,7 @@ export function MetricCatalog({
         <Text style={s.title}>{t('library.emptyHint')}</Text>
       ) : null}
       <FlatList
+        ListHeaderComponent={query.trim() ? undefined : hidden}
         data={entries}
         key={query}
         keyboardShouldPersistTaps="handled"

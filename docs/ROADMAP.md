@@ -1,5 +1,14 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-17 — Raw Performance V2 and Home widget editing
+
+First slice covers Home, Workout and Home widget editing. Verify on physical
+iOS and Android devices: switch styles mid-session and after restart, compare
+rest deadlines, check kg/lb and long translations, test RTL and large text,
+then hold, drag, resize, hide, restore and cancel in both Home layouts.
+Check offline image/font fallback and screen reader access. Other V2 mockups
+and adaptive duration remain separate work.
+
 ## Competitive follow-up — approved 2026-12-16
 
 | Priority | Direction                                                     | Existing workstream extended                |

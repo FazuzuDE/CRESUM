@@ -936,6 +936,17 @@ it('preserves logged sets and the rest deadline across theme switches and relaun
     expect(restTextColor()).toBe(appPalettes.limeTempo.primary);
     expect(workout()).toEqual(before);
 
+    await selectAppearance('Raw Performance V2');
+    expect(restTextColor()).toBe(appPalettes.raw.primary);
+    expect(workout()).toEqual(before);
+    expect(
+      view!.root.findAllByProps({ testID: 'raw-set-value' }).length,
+    ).toBeGreaterThan(0);
+    await act(async () => pressable('Increase repetitions').props.onPress());
+    expect(workout().exercises[0].sets[1].reps).toBe('8');
+    expect(workout().exercises[0].sets[0]).toEqual(before.exercises[0].sets[0]);
+    expect(workout().restEndsAt).toEqual(before.restEndsAt);
+    await act(async () => pressable('Decrease repetitions').props.onPress());
     await act(async () => button('Skip rest').props.onPress());
     expect(workout().restEndsAt).toBeUndefined();
     expect(workout().exercises).toEqual(before.exercises);

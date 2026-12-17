@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 
-export type HomeDesign = 'original' | 'bca';
+export type HomeDesign = 'original' | 'bca' | 'raw';
 export const HOME_DESIGN_KEY = 'cresum.homeDesign.v1';
 type Storage = {
   getItem(key: string): Promise<string | null>;
@@ -19,7 +19,8 @@ export function useHomeDesign(storage: Storage) {
     void storage
       .getItem(HOME_DESIGN_KEY)
       .then((saved) => {
-        if (alive) setValue(saved === 'bca' ? 'bca' : 'original');
+        if (alive)
+          setValue(saved === 'bca' || saved === 'raw' ? saved : 'original');
       })
       .catch(() => {})
       .finally(() => {

@@ -1,5 +1,14 @@
 # CRESUM Decision Log
 
+## 2026-12-17 — Raw Performance V2 and Home widget editing
+
+Approved an additional Raw Performance V2 theme starting with Home and
+Workout. Preserve Original, Lime Tempo, all preferences and workout recovery.
+Replace the long Home settings list with iOS-style contextual editing. Keep
+the existing storage keys and grid geometry. The runtime cover is an optimized
+export of the approved generated Studio mockup artwork. Oswald Bold is bundled
+with its SIL OFL in assets/raw. No new runtime dependency or schema migration.
+
 ## 2026-12-16 — Competitive roadmap and universal data portability
 
 Owner approved P0 synchronization with universal workout import/export;

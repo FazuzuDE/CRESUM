@@ -40,6 +40,7 @@ import { WidgetPreview } from './WidgetPreview';
 type Props<Id extends string> = {
   initial: WidgetLayout<Id>;
   data: MetricData;
+  startAdding?: boolean;
   focusMetric?: Id | MetricId;
   saving: boolean;
   error: boolean;
@@ -68,6 +69,7 @@ export function WidgetEditor<Id extends string>({
   labelFor: baseLabel,
   data,
   focusMetric,
+  startAdding = false,
   home = false,
   initial,
   saving,
@@ -85,7 +87,7 @@ export function WidgetEditor<Id extends string>({
   const s = useStyles();
   const { t, locale } = useLocalization();
   const [draft, setDraft] = useState(initial);
-  const [catalog, setCatalog] = useState(false);
+  const [catalog, setCatalog] = useState(startAdding);
   const [selected, select] = useState<Id | MetricId | undefined>(focusMetric);
   const current = draft.widgets.find((w) => w.id === selected);
   const labelFor = (id: Id | MetricId) => {
@@ -117,6 +119,7 @@ export function WidgetEditor<Id extends string>({
   function move(index: number, delta: number) {
     setDraft(moveWidget(draft, index, index + delta));
   }
+  const [options, setOptions] = useState(false);
   const close = () => {
     if (!saving) onClose();
   };
@@ -192,6 +195,44 @@ export function WidgetEditor<Id extends string>({
         ))}
       </View>
     ) : null;
+  const hiddenWidgets = draft.widgets.some((w) => !w.visible) ? (
+    <View style={s.card}>
+      {draft.widgets.map((w) =>
+        w.visible ? null : (
+          <AppButton
+            key={w.id}
+            disabled={saving}
+            secondary
+            title={labelFor(w.id)}
+            icon="add-outline"
+            onPress={() => {
+              setDraft({
+                ...draft,
+                widgets: draft.widgets.map((x) =>
+                  x.id === w.id ? { ...x, visible: true } : x,
+                ),
+              });
+              setCatalog(false);
+            }}
+          />
+        ),
+      )}
+    </View>
+  ) : undefined;
+  const plus = (
+    <Pressable
+      accessibilityRole="button"
+      accessibilityLabel={t('home.addWidgets')}
+      disabled={saving || locked}
+      style={s.move}
+      onPress={() => {
+        back();
+        setCatalog(true);
+      }}
+    >
+      <Ionicons name="add" size={26} color={colors.primary} />
+    </Pressable>
+  );
   if (quick && current)
     return (
       <ScreenModal
@@ -236,6 +277,12 @@ export function WidgetEditor<Id extends string>({
             >
               <Text style={s.label}>{labelFor(current.id)}</Text>
               {sizeMenu}
+              {home ? (
+                <View style={s.controls}>
+                  {plus}
+                  <Text style={s.copy}>{t('home.addWidgets')}</Text>
+                </View>
+              ) : null}
               {error ? (
                 <Text accessibilityRole="alert" style={s.copy}>
                   {t('home.saveError')}
@@ -259,7 +306,13 @@ export function WidgetEditor<Id extends string>({
                 <AppButton
                   secondary
                   disabled={saving}
-                  title={detail ? t('templates.delete') : t('home.hidden')}
+                  title={
+                    detail
+                      ? t('templates.delete')
+                      : home
+                        ? t('home.hidden') + ' · ' + labelFor(current.id)
+                        : t('home.hidden')
+                  }
                   onPress={() => {
                     if (detail)
                       setDraft({
@@ -293,8 +346,87 @@ export function WidgetEditor<Id extends string>({
       <SafeAreaView edges={['left', 'right', 'bottom']} style={s.screen}>
         {catalog ? (
           <View style={[s.content, { flex: 1 }]}>
-            <MetricCatalog back={back} add={add} />
+            <MetricCatalog
+              back={back}
+              add={add}
+              hidden={home ? hiddenWidgets : undefined}
+            />
           </View>
+        ) : home && !current ? (
+          <>
+            <View style={[s.controls, s.toolbar]}>
+              {plus}
+              <AppButton
+                secondary
+                presentation="text"
+                title={t('home.cancel')}
+                disabled={saving || locked}
+                onPress={close}
+                swipeBack
+              />
+              <AppButton
+                presentation="text"
+                title={saving ? t('home.saving') : t('home.done')}
+                disabled={saving || locked}
+                onPress={() => onSave(draft)}
+              />
+            </View>
+            {error ? (
+              <Text accessibilityRole="alert" style={s.error}>
+                {t('home.editorError')}
+              </Text>
+            ) : null}
+            <AppScrollView
+              scrollEnabled={!locked}
+              contentContainerStyle={s.content}
+            >
+              <WidgetPreview
+                data={data}
+                select={select}
+                layout={draft}
+                label={labelFor}
+                definitions={definitions}
+                disabled={saving}
+                change={setDraft}
+                lock={setLocked}
+              />
+              <Pressable
+                accessibilityRole="button"
+                accessibilityLabel={t('home.density')}
+                accessibilityState={{ expanded: options }}
+                style={s.option}
+                onPress={() => setOptions(!options)}
+              >
+                <Text style={s.copy}>{t('home.density')}</Text>
+                <Ionicons
+                  name={options ? 'chevron-up' : 'chevron-down'}
+                  size={18}
+                  color={colors.primary}
+                />
+              </Pressable>
+              {options ? (
+                <>
+                  <SegmentedControl<HomeLayout['density']>
+                    accessibilityLabel={t('home.density')}
+                    options={[
+                      { value: 'regular', label: t('home.densityRegular') },
+                      { value: 'compact', label: t('home.densityCompact') },
+                    ]}
+                    value={draft.density}
+                    disabled={saving}
+                    onChange={(density) => setDraft({ ...draft, density })}
+                  />
+                  <AppButton
+                    title={t('home.restoreOrder')}
+                    secondary
+                    disabled={saving}
+                    onPress={() => setDraft(reset())}
+                  />
+                  <Text style={s.copy}>{t('home.storage')}</Text>
+                </>
+              ) : null}
+            </AppScrollView>
+          </>
         ) : (
           <AppScrollView
             key={selected ?? 'board'}
@@ -312,6 +444,64 @@ export function WidgetEditor<Id extends string>({
                 />
                 <Text style={s.label}>{labelFor(current.id)}</Text>
                 {sizeMenu}
+                {home ? (
+                  <>
+                    <View style={s.controls}>
+                      {([-1, 1] as const).map((delta) => {
+                        const index = draft.widgets.indexOf(current);
+                        const disabled =
+                          saving ||
+                          index + delta < 0 ||
+                          index + delta >= draft.widgets.length;
+                        return (
+                          <Pressable
+                            key={delta}
+                            accessibilityRole="button"
+                            accessibilityState={{ disabled }}
+                            disabled={disabled}
+                            accessibilityLabel={t(
+                              delta === -1 ? 'home.moveUp' : 'home.moveDown',
+                              { label: labelFor(current.id) },
+                            )}
+                            style={[s.move, disabled && s.dim]}
+                            onPress={() => move(index, delta)}
+                          >
+                            <Ionicons
+                              name={delta === -1 ? 'arrow-up' : 'arrow-down'}
+                              size={22}
+                              color={colors.primary}
+                            />
+                          </Pressable>
+                        );
+                      })}
+                    </View>
+                    <Text style={s.copy}>{t('home.spaceBefore')}</Text>
+                    <SegmentedControl
+                      disabled={saving}
+                      accessibilityLabel={t('home.spaceBefore')}
+                      value={String(current.spaceBefore ?? 0)}
+                      options={[0, 1, 2, 4].map((v) => ({
+                        label: v ? v + '×1' : '0',
+                        value: String(v),
+                      }))}
+                      onChange={(v) =>
+                        setDraft({
+                          ...draft,
+                          widgets: draft.widgets.map((w) =>
+                            w.id === current.id
+                              ? {
+                                  ...w,
+                                  slots: undefined,
+                                  spaceBefore:
+                                    (Number(v) as 1 | 2 | 4) || undefined,
+                                }
+                              : w,
+                          ),
+                        })
+                      }
+                    />
+                  </>
+                ) : null}
                 {detail && frame ? (
                   <>
                     <View
@@ -380,9 +570,6 @@ export function WidgetEditor<Id extends string>({
                 <Text accessibilityRole="header" style={s.title}>
                   {t(home ? 'home.customize' : 'home.customizeProgress')}
                 </Text>
-                {home ? (
-                  <Text style={s.copy}>{t('home.editorIntro')}</Text>
-                ) : null}
                 <AppButton
                   disabled={saving}
                   title={t('home.addWidgets')}
@@ -399,30 +586,7 @@ export function WidgetEditor<Id extends string>({
                   change={setDraft}
                   lock={setLocked}
                 />
-                {draft.widgets.some((w) => !w.visible) ? (
-                  <GlassCard style={s.card}>
-                    <Text style={s.label}>{t('home.addWidgets')}</Text>
-                    {draft.widgets.map((w) =>
-                      w.visible ? null : (
-                        <AppButton
-                          key={w.id}
-                          disabled={saving}
-                          secondary
-                          title={labelFor(w.id)}
-                          icon="add-outline"
-                          onPress={() =>
-                            setDraft({
-                              ...draft,
-                              widgets: draft.widgets.map((x) =>
-                                x.id === w.id ? { ...x, visible: true } : x,
-                              ),
-                            })
-                          }
-                        />
-                      ),
-                    )}
-                  </GlassCard>
-                ) : null}
+                {hiddenWidgets}{' '}
                 <GlassCard style={s.card}>
                   <Text style={s.label}>{t('home.density')}</Text>
                   <SegmentedControl<HomeLayout['density']>
@@ -594,7 +758,6 @@ export function WidgetEditor<Id extends string>({
                     );
                   })}
                 </View>
-                {home ? <Text style={s.copy}>{t('home.storage')}</Text> : null}
                 <AppButton
                   title={t('home.restoreOrder')}
                   secondary
@@ -605,7 +768,7 @@ export function WidgetEditor<Id extends string>({
             )}
           </AppScrollView>
         )}
-        {!catalog ? (
+        {!catalog && (!home || current) ? (
           <View style={s.content}>
             {error ? (
               <Text accessibilityRole="alert" style={s.error}>
@@ -624,6 +787,17 @@ export function WidgetEditor<Id extends string>({
   );
 }
 const useStyles = createThemedStyles((colors) => ({
+  toolbar: {
+    paddingHorizontal: spacing.md,
+    paddingVertical: spacing.xs,
+    justifyContent: 'space-between',
+  },
+  option: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    minHeight: 44,
+  },
   screen: { flex: 1, backgroundColor: colors.background },
   content: {
     padding: spacing.md,

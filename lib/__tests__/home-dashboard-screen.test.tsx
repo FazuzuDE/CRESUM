@@ -136,6 +136,7 @@ it.each([
   ['light', 'light', 'original'],
   ['dark', 'dark', 'original'],
   ['limeTempo', 'light', 'bca'],
+  ['raw', 'light', 'raw'],
 ] as const)(
   'keeps Home widgets, the calendar and the installed schedule usable in %s',
   async (palette, mode, design) => {
@@ -205,8 +206,17 @@ it.each([
         'week',
       ]);
       expect(grid.props.gap).toBe(spacing.sm);
-      await open('Customize Home');
+      if (design === 'raw') await press('Customize Home');
+      else await open('Customize Home');
       await open('Cancel');
+      if (design === 'raw') {
+        expect(
+          view.root.findAllByProps({ testID: 'home-raw-hero' }).length,
+        ).toBeGreaterThan(0);
+        expect(view.root.findAllByProps({ testID: 'raw-cover' })).toHaveLength(
+          0,
+        );
+      }
       if (design === 'bca') {
         const hero = view.root.findAllByProps({ testID: 'home-bca-hero' })[0];
         expect(StyleSheet.flatten(hero.props.style).backgroundColor).toBe(
