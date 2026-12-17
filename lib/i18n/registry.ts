@@ -38,6 +38,12 @@ export const localeRegistry = {
   },
   el: { flag: '🇬🇷', nativeName: 'Ελληνικά', direction: 'ltr', released: false },
   lv: { flag: '🇱🇻', nativeName: 'Latviešu', direction: 'ltr', released: false },
+  be: {
+    flag: '🇧🇾',
+    nativeName: 'Беларуская',
+    direction: 'ltr',
+    released: false,
+  },
   sq: { flag: '🇦🇱', nativeName: 'Shqip', direction: 'ltr', released: false },
   et: { flag: '🇪🇪', nativeName: 'Eesti', direction: 'ltr', released: false },
   sl: {

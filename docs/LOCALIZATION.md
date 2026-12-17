@@ -1351,3 +1351,21 @@ separate checks. Store listings are not part of this package.
 - Includes UI, program and sharing text, all exercise technique guides, and the native iOS camera description.
 - Icelandic search accepts Icelandic letters and keyboard variants (d for ð, th for þ, and ae for æ). The variants are indexed only in Icelandic exercise search. Exact native Icelandic names and aliases can add previously missing matches in other interfaces without displacing existing scores.
 - Review localized numbers, dates and saved workout values on iOS, Android and web. Keep release acceptance flags unset until independent linguistic and device checks are complete.
+
+## Belarusian (Беларуская)
+
+Belarusian device tags such as `be-BY` select `Беларуская` in System mode;
+`ru-BY` remains Russian and a manual selection takes precedence. The shared
+workout input accepts `62,5` and `62.5`. Editable entries display a comma;
+thousands separators and month forms follow Belarusian locale data.
+
+This pack covers the interface, exercise technique, equipment and muscle
+labels, offline exercise/equipment synonyms, the iOS workout-plan QR camera
+prompt, and the technique-video label. Belarusian fuzzy matching is scoped
+to the Belarusian interface. On older interfaces a matching Belarusian exact
+name or synonym fills in a missing result instead of outranking existing ones.
+
+Check language reselection after relaunch, enlarged text, offline workout entry
+and history, equipment and exercise lookup, and calendar month names.
+Physical iOS/Android and independent language review are separate from CI
+and browser checks. Store listings are not in scope.
