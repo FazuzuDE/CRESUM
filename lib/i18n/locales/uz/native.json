@@ -1,0 +1,5 @@
+{
+  "ios": {
+    "NSCameraUsageDescription": "Mashgʻulot rejalarining QR kodlarini skanerlash uchun CRESUMga kameradan foydalanishga ruxsat bering."
+  }
+}

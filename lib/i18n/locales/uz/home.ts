@@ -1,0 +1,117 @@
+export default {
+  'home.customizeProgress': 'Natijalar koʻrinishini sozlash',
+  'home.widgetSize': 'Vidjet oʻlchami',
+  'home.spaceBefore': 'Vidjet oldidagi boʻsh joy',
+  'home.layoutReadError': 'Joylashuvni yuklab boʻlmadi.',
+  'home.layoutWriteError': 'Joylashuvni saqlab boʻlmadi.',
+  'home.addWidgets': 'Vidjet qoʻshish',
+  'home.density': 'Kartalar oraligʻi',
+  'home.densityRegular': 'Standart',
+  'home.densityCompact': 'Ixcham',
+  'home.today': 'Bugun',
+  'home.noAvailable': 'Bajarish mumkin boʻlgan mashqlari bor shablonlar yoʻq',
+  'home.noTemplates': 'Mashgʻulot shablonlari yoʻq',
+  'home.editTemplate':
+    'Bajarish mumkin boʻlgan mashqlarni tanlash uchun Profil boʻlimida shablonni tahrirlang.',
+  'home.createTemplate': 'Boshlash uchun Profil boʻlimida shablon yarating.',
+  'home.resume': 'Davom ettirish: {{name}}',
+  'home.startNamed': 'Boshlash: {{name}}',
+  'home.inProgress': 'Davom etmoqda',
+  'home.quickStart': 'Tez boshlash',
+  'home.active': 'Faol mashgʻulot',
+  'home.saved': 'Saqlangan mashgʻulot',
+  'home.ready': 'Mashgʻulotni davom ettirishingiz mumkin.',
+  'home.planned': {
+    one: '{{count, number}} ta rejalashtirilgan set',
+    other: '{{count, number}} ta rejalashtirilgan set',
+  },
+  'home.exercises': {
+    one: '{{count, number}} ta mashq',
+    other: '{{count, number}} ta mashq',
+  },
+  'home.availability':
+    '{{available, number}} ta mavjud · {{unavailable, number}} ta mavjud emas',
+  'home.fourWeeks': 'Oxirgi 4 hafta',
+  'home.completed': {
+    one: '{{count, number}} ta yakunlangan mashgʻulot',
+    other: '{{count, number}} ta yakunlangan mashgʻulot',
+  },
+  'home.local': ' · qurilmada saqlangan',
+  'home.totalVolume': 'Umumiy hajm',
+  'home.tonnes': '{{value}} t',
+  'home.kilograms': '{{value}} {{weightUnit}}',
+  'home.week': 'Haftangiz',
+  'home.workouts': {
+    one: '{{count, number}} ta mashgʻulot',
+    other: '{{count, number}} ta mashgʻulot',
+  },
+  'home.month': 'Oy',
+  'home.openCalendar': 'Oylik taqvimni ochish',
+  'home.day': '{{date}}: {{completed}}',
+  'home.dayToday': '{{date}}: {{completed}}, bugun',
+  'home.last': 'OXIRGI MASHGʻULOT',
+  'home.volume': 'Hajm: {{value}} {{weightUnit}}',
+  'home.empty':
+    'Hali yakunlangan mashgʻulot yoʻq. Soʻnggi mashgʻulotlaringizni koʻrish uchun bittasini yakunlang.',
+  'home.templates': 'Mashgʻulot shablonlari',
+  'home.moreTemplates': 'Yana shablonlar',
+  'home.finishFirst':
+    'Boshqa mashgʻulotni boshlash uchun joriy mashgʻulotni yakunlang.',
+  'home.finishHint':
+    'Boshqa mashgʻulotni boshlashdan oldin joriy mashgʻulotni yakunlang.',
+  'home.start': 'Boshlash',
+  'home.welcomeNamed': 'Qaytganingizdan xursandmiz, {{name}}!',
+  'home.welcomeBack': 'Qaytganingizdan xursandmiz',
+  'home.welcome': 'Xush kelibsiz',
+  'home.greeting': 'Bugun oldinga siljish uchun yaxshi kun.',
+  'home.openProfile': 'Profilni ochish',
+  'home.customize': 'Bosh sahifani sozlash',
+  'home.loadError':
+    'Bosh sahifa joylashuvini yuklab boʻlmadi. Standart bloklar koʻrsatilmoqda; mashgʻulotlaringiz hamon mavjud.',
+  'home.retry': 'Joylashuvni qayta yuklash',
+  'home.reset': 'Bosh sahifa joylashuvini tiklash',
+  'home.saveError':
+    'Bosh sahifa joylashuvini saqlab boʻlmadi. Qayta urinib koʻring.',
+  'home.editHint':
+    'Blokni koʻchirish uchun bosib turing va sudrang. Saqlash uchun «Tayyor»ni tanlang.',
+  'home.cancel': 'Bekor qilish',
+  'home.saving': 'Joylashuv saqlanmoqda…',
+  'home.done': 'Tayyor',
+  'home.order': 'Tartib va koʻrinish',
+  'home.saveDraftError':
+    'Bosh sahifa joylashuvini saqlab boʻlmadi. «Tayyor»ni yana bosing yoki «Bekor qilish»ni tanlang.',
+  'home.editorIntro':
+    'Qaysi bloklar koʻrinishini va ularning tartibini tanlang. Mashgʻulotni boshlash yoki davom ettirish tugmasi doim koʻrinadi.',
+  'home.widget.week': 'Haftangiz',
+  'home.widget.primary': 'Mashgʻulotni boshlash / davom ettirish',
+  'home.widget.summary': 'Mashgʻulotlar sarhisobi',
+  'home.widget.latest': 'Eng soʻnggi mashgʻulot',
+  'home.widget.templates': 'Boshqa mashgʻulotlar',
+  'home.moveUp': '{{label}} blokini yuqoriga koʻchirish',
+  'home.moveDown': '{{label}} blokini pastga koʻchirish',
+  'home.always': 'Doim koʻrinadi',
+  'home.shown': 'Koʻrsatilgan',
+  'home.hidden': 'Yashirilgan',
+  'home.show': 'Koʻrsatish: {{label}}',
+  'home.storage':
+    'Shu qurilmada saqlanadi. Ayrim bloklar faqat maʼlumot boʻlsa koʻrinadi. Mashgʻulot maʼlumotlari tozalansa ham Bosh sahifa joylashuvi oʻzgarmaydi. U zaxira fayllariga kiritilmaydi va bulut bilan sinxronlanmaydi.',
+  'home.editorError':
+    'Bosh sahifa joylashuvini saqlab boʻlmadi. Qayta urinib koʻring yoki bekor qiling.',
+  'home.saveLayout': 'Joylashuvni saqlash',
+  'home.restoreOrder': 'Standart tartibni tiklash',
+  'home.editAnnounce':
+    'Bosh sahifa tahrirlanmoqda. Bloklarni koʻchiring, keyin «Tayyor» yoki «Bekor qilish»ni tanlang.',
+  'home.moved':
+    'Blok {{total, number}} ta oʻrindan {{index, number}}-oʻringa koʻchirildi.',
+  'home.position':
+    '{{label}}, {{total, number}} ta oʻrindan {{index, number}}-oʻrinda',
+  'home.dragHint':
+    'Tartibni oʻzgartirish uchun bosib turing va sudrang. Tugmalarni ishlatish uchun «Tartib va koʻrinish»ni oching.',
+  'calendar.title': 'Taqvim',
+  'calendar.close': 'Taqvimni yopish',
+  'calendar.empty': 'Bu sanada yakunlangan mashgʻulot yoʻq.',
+  'calendar.session': '{{time}} · {{volume}}',
+  'calendar.previous': 'Oldingi oy',
+  'calendar.next': 'Keyingi oy',
+  'calendar.legend': 'Koʻk sanalar · yakunlangan mashgʻulotlar',
+} as const;

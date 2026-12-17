@@ -1,0 +1,30 @@
+{
+  "home.tonnes": {
+    "text": "{{value}} t",
+    "reason": "International measurement symbol retained in Uzbek."
+  },
+  "onboarding.kg": {
+    "text": "kg",
+    "reason": "International measurement symbol retained in Uzbek."
+  },
+  "conflict.setValue": {
+    "text": "{{weight}} kg × {{reps}} · {{status}}",
+    "reason": "Numeric summary with the international unit kg and a separately localized status."
+  },
+  "conflict.setValueBoth": {
+    "text": "{{weight}} kg × {{reps}} / {{other}} · {{status}}",
+    "reason": "Numeric summary with the international unit kg and a separately localized status."
+  },
+  "progress.kg": {
+    "text": "kg",
+    "reason": "International measurement symbol retained in Uzbek."
+  },
+  "sharing.weight": {
+    "text": "{{weight}} kg",
+    "reason": "International measurement symbol retained in Uzbek."
+  },
+  "workout.tableSet": {
+    "text": "SET",
+    "reason": "Established Uzbek strength-training loanword retained as a column label."
+  }
+}

@@ -7,6 +7,11 @@ import {
   needsKazakhDateFallback,
 } from './i18n/kazakh-formats';
 import {
+  formatUzbekDateFallback,
+  needsUzbekDateFallback,
+  uzbekLocaleTag,
+} from './i18n/uzbek-formats';
+import {
   formatIcelandicDateFallback,
   needsIcelandicDateFallback,
 } from './i18n/icelandic-formats';
@@ -42,6 +47,12 @@ export function projectDatePicker(
     (locale === 'ga' || locale === 'ga-IE') && needsIrishDateFallback();
   const firstYear = new Date(minimum).getFullYear();
   const lastYear = new Date(maximum).getFullYear();
+  const useUzbekFallback =
+    (locale === 'uz' ||
+      locale === 'uz-UZ' ||
+      locale === 'uz-Latn' ||
+      locale === uzbekLocaleTag) &&
+    needsUzbekDateFallback();
   return {
     columns: [
       Array.from(
@@ -67,6 +78,8 @@ export function projectDatePicker(
           needsBelarusianDateFallback()
         )
           return formatBelarusianDateFallback(date, { month: 'long' });
+        if (useUzbekFallback)
+          return formatUzbekDateFallback(date, { month: 'long' });
         return (locale === 'sq' || locale === 'sq-AL') &&
           needsAlbanianDateFallback()
           ? formatAlbanianDateFallback(date, { month: 'long' })

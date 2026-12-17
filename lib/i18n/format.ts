@@ -1,4 +1,11 @@
 import {
+  formatUzbekDateFallback,
+  formatUzbekNumberFallback,
+  needsUzbekDateFallback,
+  needsUzbekNumberFallback,
+  uzbekLocaleTag,
+} from './uzbek-formats';
+import {
   formatIcelandicDateFallback,
   formatIcelandicNumberFallback,
   needsIcelandicDateFallback,
@@ -42,6 +49,7 @@ export function displayNumberingSystem(locale: AppLocale) {
   if (locale === 'ta') return 'tamldec';
 }
 export function formatLocaleTag(locale: AppLocale) {
+  if (locale === 'uz') return uzbekLocaleTag;
   if (locale === 'ta') return 'ta-IN';
   if (locale === 'sr-Cyrl' || locale === 'sr-Latn') return locale + '-RS';
   if (locale === 'lv') return 'lv-LV';
@@ -82,6 +90,8 @@ export function formatNumber(
   value: number,
   options?: Intl.NumberFormatOptions,
 ): string {
+  if (locale === 'uz' && needsUzbekNumberFallback())
+    return formatUzbekNumberFallback(value, options);
   if (locale === 'is' && needsIcelandicNumberFallback())
     return formatIcelandicNumberFallback(value, options);
   if (locale === 'be' && needsBelarusianNumberFallback())
@@ -100,6 +110,8 @@ export function formatDate(
   epochMs: number,
   options?: Intl.DateTimeFormatOptions,
 ): string {
+  if (locale === 'uz' && needsUzbekDateFallback())
+    return formatUzbekDateFallback(new Date(epochMs), options);
   if (locale === 'is' && needsIcelandicDateFallback())
     return formatIcelandicDateFallback(new Date(epochMs), options);
   if (locale === 'be' && needsBelarusianDateFallback())

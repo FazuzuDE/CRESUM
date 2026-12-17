@@ -14,6 +14,12 @@ export const localeRegistry = {
   cs: { flag: '🇨🇿', nativeName: 'Čeština', direction: 'ltr', released: false },
   da: { flag: '🇩🇰', nativeName: 'Dansk', direction: 'ltr', released: false },
   fi: { flag: '🇫🇮', nativeName: 'Suomi', direction: 'ltr', released: false },
+  uz: {
+    flag: '🇺🇿',
+    nativeName: 'Oʻzbekcha',
+    direction: 'ltr',
+    released: false,
+  },
   nb: {
     flag: '🇳🇴',
     nativeName: 'Norsk bokmål',
@@ -165,6 +171,17 @@ export function resolveLocale(
       if (subtags[0] === 'cyrl') return 'sr-Cyrl';
       if (subtags[0] === 'latn' || region === 'me') return 'sr-Latn';
       return 'sr-Cyrl';
+    }
+    if (language === 'uz') {
+      const languageSubtags = tag.toLowerCase().split('-').slice(1);
+      const [first, second] = languageSubtags;
+      const script = /^[a-z]{4}$/.test(first ?? '') ? first : undefined;
+      const region = script ? second : first;
+      // The released translation uses the Latin script. Arabic-script Uzbek
+      // (the default in Afghanistan) and Cyrillic are not covered by it.
+      if ((script && script !== 'latn') || (!script && region === 'af'))
+        continue;
+      return 'uz';
     }
     if (language === 'pt')
       return tag.toLowerCase() === 'pt-pt' ? 'pt-PT' : 'pt-BR';
