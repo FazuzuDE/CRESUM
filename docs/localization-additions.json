@@ -645,6 +645,22 @@
   },
   {
     "file": "components/TabContentMotion.tsx",
+    "line": 135,
+    "text": "visible",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:mode/JsxAttributes",
+    "kind": "internal",
+    "reason": "React Activity mode controlling the lifecycle of retained tab content."
+  },
+  {
+    "file": "components/TabContentMotion.tsx",
+    "line": 135,
+    "text": "hidden",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:mode/JsxAttributes",
+    "kind": "internal",
+    "reason": "React Activity mode controlling the lifecycle of retained tab content."
+  },
+  {
+    "file": "components/TabContentMotion.tsx",
     "line": 136,
     "text": "`tab-scene-${name}`",
     "context": "TemplateExpression/JsxExpression/JsxAttribute:testID/JsxAttributes/JsxOpeningElement",
