@@ -1,5 +1,7 @@
 import {
+  Activity,
   createContext,
+  useMemo,
   useCallback,
   useLayoutEffect,
   useRef,
@@ -116,6 +118,23 @@ export function useTabNavigation(initial: DockTab) {
   return { ...navigation, select, press, headerHeight, setHeaderHeight };
 }
 
+// Hide only after the outgoing slide. Activity preserves native views and
+// scroll position, disconnects effects and defers updates while off screen.
+function VisitedDashboard({
+  visible,
+  children,
+}: {
+  visible: boolean;
+  children: ReactNode;
+}) {
+  const [visited, setVisited] = useState(visible);
+  if (!visited) {
+    if (!visible) return null;
+    setVisited(true);
+  }
+  return <Activity mode={visible ? 'visible' : 'hidden'}>{children}</Activity>;
+}
+
 export function TabScene({
   name,
   active,
@@ -132,6 +151,11 @@ export function TabScene({
   const selected = name === active;
   const visible = selected || name === transition?.from;
   const entering = selected ? transition : undefined;
+  const contentTransition = raw ? undefined : entering;
+  const layout = useMemo(
+    () => ({ transition: contentTransition, headerHeight, visible }),
+    [contentTransition, headerHeight, visible],
+  );
   const progress = entering?.progress;
   const { width } = useWindowDimensions();
   const travel = Math.sign(entering?.offset ?? 0) * width;
@@ -159,13 +183,7 @@ export function TabScene({
       accessibilityElementsHidden={!selected}
       importantForAccessibility={selected ? 'auto' : 'no-hide-descendants'}
     >
-      <TabContentLayout.Provider
-        value={{
-          transition: raw ? undefined : entering,
-          headerHeight,
-          visible,
-        }}
-      >
+      <TabContentLayout.Provider value={layout}>
         <Animated.View style={[styles.clip, reveal]}>
           <Animated.View
             style={[
@@ -174,7 +192,11 @@ export function TabScene({
               fixed,
             ]}
           >
-            {children}
+            {raw && (name === 'home' || name === 'history') ? (
+              <VisitedDashboard visible={visible}>{children}</VisitedDashboard>
+            ) : (
+              children
+            )}
           </Animated.View>
         </Animated.View>
       </TabContentLayout.Provider>

@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useMemo } from 'react';
 import {
   Image,
   Platform,
@@ -38,6 +38,23 @@ const images = [
   require('../assets/raw/covers/20.jpg'),
 ];
 const grip = require('../assets/raw/grip.jpg');
+function bundledCover(id?: string) {
+  return id ? (images[coverIds.indexOf(id)] ?? grip) : grip;
+}
+
+// Metro and web can serve bundled assets over HTTP. Never prefetch a user
+// URI or pass a local photo to the network cache. Native bundles are local.
+export function prefetchWorkoutCovers(ids: readonly (string | undefined)[]) {
+  if (!Image.resolveAssetSource || !Image.prefetch) return;
+  const urls = new Set<string>();
+  for (const id of ids) {
+    if (isPhotoId(id)) continue;
+    const uri = Image.resolveAssetSource(bundledCover(id))?.uri;
+    if (uri && /^https?:\/\//i.test(uri)) urls.add(uri);
+  }
+  for (const uri of urls) void Image.prefetch(uri).catch(() => {});
+}
+
 function photoStorage() {
   type Storage = typeof import('expo-file-system');
   // eslint-disable-next-line @typescript-eslint/no-require-imports -- Bundled covers need no native file access.
@@ -75,23 +92,23 @@ export function WorkoutCover({
   testID?: string;
 }) {
   const [failed, setFailed] = useState<string>();
-  let source = grip;
-  if (preview) source = { uri: preview };
-  else if (coverId && failed !== coverId) {
-    if (isPhotoId(coverId)) {
-      try {
-        const { File, folder } = photoStorage();
-        source = { uri: new File(folder, coverId).uri };
-      } catch {
-        /* Local documents are unavailable on some preview targets. */
-      }
-    } else source = images[coverIds.indexOf(coverId)] ?? grip;
-  }
+  const source = useMemo(() => {
+    if (preview) return { uri: preview };
+    if (!coverId || coverId === failed) return grip;
+    if (!isPhotoId(coverId)) return bundledCover(coverId);
+    try {
+      const { File, folder } = photoStorage();
+      return { uri: new File(folder, coverId).uri };
+    } catch {
+      return grip;
+    }
+  }, [coverId, preview, failed]);
   return (
     <Image
       testID={testID}
       accessible={false}
       source={source}
+      fadeDuration={0}
       resizeMode="cover"
       style={style}
       onError={() => setFailed(coverId)}

@@ -69,3 +69,13 @@ it('rejects reversed or invalid ranges and supports a single day and an empty ar
     }),
   ).toHaveLength(1);
 });
+
+it('matches a full stable sort for the first page of a 10,000-workout import', () => {
+  const history = Array.from({ length: 10000 }, (_, i) =>
+    saved(String(i), (i * 37) % 199),
+  );
+  const filter = defaultHistoryFilter(0);
+  expect(filterHistory(history, filter)).toEqual(
+    filterHistory(history, { ...filter, count: 0 }).slice(0, 3),
+  );
+});

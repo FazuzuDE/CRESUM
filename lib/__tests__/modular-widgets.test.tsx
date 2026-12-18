@@ -249,3 +249,42 @@ it.each(['icon', 'column'] as const)(
     await act(async () => view.unmount());
   },
 );
+
+it('does not paint the default Progress order before saved preferences arrive', async () => {
+  let resolve!: (value: string) => void;
+  const delayed = new Promise<string>((done) => {
+    resolve = done;
+  });
+  const read = AsyncStorage.getItem.bind(AsyncStorage);
+  jest
+    .spyOn(AsyncStorage, 'getItem')
+    .mockImplementation((key) =>
+      key === PROGRESS_LAYOUT_KEY ? delayed : read(key),
+    );
+  const sections = PROGRESS_WIDGET_LAYOUT.map(({ id }) => ({
+    id,
+    label: id,
+    content: <Text>{id}</Text>,
+  }));
+  let view: ReturnType<typeof create>;
+  try {
+    await act(async () => {
+      view = create(<ProgressScrollView editable sections={sections} />);
+    });
+    expect(view.root.findAllByType(WidgetBoard)).toHaveLength(0);
+    await act(async () =>
+      resolve(
+        JSON.stringify({
+          version: 2,
+          density: 'compact',
+          widgets: [{ id: 'records', visible: true }],
+        }),
+      ),
+    );
+    const layout = view.root.findByType(WidgetBoard).props.layout;
+    expect(layout.density).toBe('compact');
+    expect(layout.widgets[0].id).toBe('records');
+  } finally {
+    if (view) act(() => view.unmount());
+  }
+});

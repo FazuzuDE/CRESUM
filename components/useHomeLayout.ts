@@ -1,6 +1,10 @@
-import { useEffect, useRef, useState } from 'react';
+import { createContext, useContext, useEffect, useRef, useState } from 'react';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { defaultHomeLayout, HomeLayoutRepository } from '@/lib/home-layout';
+import {
+  defaultHomeLayout,
+  HomeLayoutRepository,
+  type HomeWidgetId,
+} from '@/lib/home-layout';
 
 import {
   LayoutRepository,
@@ -8,23 +12,36 @@ import {
   PROGRESS_WIDGET_LAYOUT,
   defaultProgressLayout,
   type WidgetLayout,
+  type ProgressWidgetId,
 } from '@/lib/widget-layout';
 const progressRepository = new LayoutRepository(
   AsyncStorage,
   PROGRESS_LAYOUT_KEY,
   PROGRESS_WIDGET_LAYOUT,
 );
+export const ProgressLayoutContext = createContext<ReturnType<
+  typeof useLayout<ProgressWidgetId>
+> | null>(null);
+export const HomeLayoutContext = createContext<ReturnType<
+  typeof useLayout<HomeWidgetId>
+> | null>(null);
+
 export function useProgressLayout() {
-  return useLayout(progressRepository, defaultProgressLayout);
+  const shared = useContext(ProgressLayoutContext);
+  const local = useLayout(progressRepository, defaultProgressLayout, !shared);
+  return shared ?? local;
 }
 const repository = new HomeLayoutRepository(AsyncStorage);
 
 export function useHomeLayout() {
-  return useLayout(repository, defaultHomeLayout);
+  const shared = useContext(HomeLayoutContext);
+  const local = useLayout(repository, defaultHomeLayout, !shared);
+  return shared ?? local;
 }
 function useLayout<Id extends string>(
   repository: LayoutRepository<Id>,
   defaults: () => WidgetLayout<Id>,
+  enabled: boolean,
 ) {
   const [customized, setCustomized] = useState(false);
   const [layout, setLayout] = useState(defaults);
@@ -53,6 +70,7 @@ function useLayout<Id extends string>(
     }
   }
   useEffect(() => {
+    if (!enabled) return;
     let current = true;
     mounted.current = true;
     busy.current = true;
@@ -80,7 +98,7 @@ function useLayout<Id extends string>(
       current = false;
       mounted.current = false;
     };
-  }, [repository, defaults]);
+  }, [repository, defaults, enabled]);
 
   async function save(next: WidgetLayout<Id>) {
     if (busy.current) return false;
