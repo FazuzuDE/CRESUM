@@ -49,17 +49,8 @@ export function RawLoadTrend({
     max === min ? 60 : 108 - ((weight - min) * 94) / (max - min);
   const date = (timestamp: number) =>
     formatDate(locale, timestamp, { day: 'numeric', month: 'short' });
-  const label = (count: 4 | 8) => {
-    try {
-      return new Intl.NumberFormat(locale, {
-        style: 'unit',
-        unit: 'week',
-        unitDisplay: 'long',
-      }).format(count);
-    } catch {
-      return count === 4 ? t('muscle.four') : t('muscle.four') + ' × 2';
-    }
-  };
+  const label = (count: 4 | 8) =>
+    count === 4 ? t('muscle.four') : t('progress.eightWeeks');
   return (
     <View style={{ gap: spacing.sm, paddingVertical: spacing.sm }}>
       <View
@@ -75,6 +66,7 @@ export function RawLoadTrend({
             key={count}
             accessibilityRole="button"
             accessibilityState={{ selected: count === weeks }}
+            accessibilityLabel={label(count)}
             style={{
               flex: 1,
               minHeight: 44,
@@ -86,7 +78,13 @@ export function RawLoadTrend({
             }}
             onPress={() => onChange(count)}
           >
-            <Text style={{ ...typography.headline, color: colors.textPrimary }}>
+            <Text
+              style={{
+                ...typography.headline,
+                textAlign: 'center',
+                color: colors.textPrimary,
+              }}
+            >
               {label(count)}
             </Text>
           </Pressable>

@@ -136,6 +136,7 @@ export default {
   'muscle.workout': 'Æfingalota',
   'muscle.seven': '7 dagar',
   'muscle.four': '4 vikur',
+  'progress.eightWeeks': '8 vikur',
   'muscle.current': 'Núverandi æfingalota',
   'muscle.latest': 'Síðasta lokna æfingalota',
   'muscle.lastSeven': 'Síðustu 7 dagar',

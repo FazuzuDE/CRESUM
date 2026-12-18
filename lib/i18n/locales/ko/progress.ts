@@ -129,6 +129,7 @@ export default {
   'muscle.workout': '운동',
   'muscle.seven': '7일',
   'muscle.four': '4주',
+  'progress.eightWeeks': '8주',
   'muscle.current': '현재 운동',
   'muscle.latest': '최근 완료한 운동',
   'muscle.lastSeven': '최근 7일',

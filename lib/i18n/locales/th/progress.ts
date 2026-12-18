@@ -121,6 +121,7 @@ export default {
   'muscle.workout': 'การฝึก',
   'muscle.seven': '7 วัน',
   'muscle.four': '4 สัปดาห์',
+  'progress.eightWeeks': '8 สัปดาห์',
   'muscle.current': 'การฝึกปัจจุบัน',
   'muscle.latest': 'การฝึกล่าสุดที่จบแล้ว',
   'muscle.lastSeven': '7 วันล่าสุด',

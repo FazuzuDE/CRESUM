@@ -130,6 +130,7 @@ export default {
   'muscle.workout': 'वर्कआउट',
   'muscle.seven': '7 दिन',
   'muscle.four': '4 हफ्ते',
+  'progress.eightWeeks': '8 हफ्ते',
   'muscle.current': 'चालू वर्कआउट',
   'muscle.latest': 'सबसे हाल का पूरा वर्कआउट',
   'muscle.lastSeven': 'पिछले 7 दिन',

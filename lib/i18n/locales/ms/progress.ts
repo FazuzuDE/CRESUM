@@ -139,6 +139,7 @@ export default {
   'muscle.workout': 'Sesi latihan',
   'muscle.seven': '7 hari',
   'muscle.four': '4 minggu',
+  'progress.eightWeeks': '8 minggu',
   'muscle.current': 'Sesi latihan semasa',
   'muscle.latest': 'Sesi latihan terakhir yang selesai',
   'muscle.lastSeven': '7 hari terakhir',

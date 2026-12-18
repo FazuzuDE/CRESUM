@@ -134,6 +134,7 @@ export default {
   'muscle.workout': 'Трэніроўка',
   'muscle.seven': '7 дзён',
   'muscle.four': '4 тыдні',
+  'progress.eightWeeks': '8 тыдняў',
   'muscle.current': 'Бягучая трэніроўка',
   'muscle.latest': 'Апошняя завершаная трэніроўка',
   'muscle.lastSeven': 'Апошнія 7 дзён',

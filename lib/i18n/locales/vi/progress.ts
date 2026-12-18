@@ -129,6 +129,7 @@ export default {
   'muscle.workout': 'Buổi tập',
   'muscle.seven': '7 ngày',
   'muscle.four': '4 tuần',
+  'progress.eightWeeks': '8 tuần',
   'muscle.current': 'Buổi tập hiện tại',
   'muscle.latest': 'Buổi tập hoàn thành gần nhất',
   'muscle.lastSeven': '7 ngày qua',

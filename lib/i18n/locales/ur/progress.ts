@@ -139,6 +139,7 @@ export default {
   'muscle.workout': 'سیشن',
   'muscle.seven': '7 دن',
   'muscle.four': '4 ہفتے',
+  'progress.eightWeeks': '8 ہفتے',
   'muscle.current': 'جاری سیشن',
   'muscle.latest': 'آخری مکمل سیشن',
   'muscle.lastSeven': 'گزشتہ 7 دن',

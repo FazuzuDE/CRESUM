@@ -2,11 +2,14 @@
 
 ## 2026-12-18 — Raw Performance V2 follow-up sequence
 
-1. P0, this slice. Stabilize tab switches, saved dashboard order and covers.
+1. P0, integrated in #562. Stabilize tab switches, saved dashboard order and covers.
    Compare cold and warm Home → History → Progress → Home, rapid reversals,
    reselection, slow storage and offline images on iOS and Android. Profile
    dropped frames at supported 60/120 Hz with and without Reduce Motion.
-2. P0. Fix long session durations, overlapping actions and period translations.
+2. P0, this slice. Show total hours for long workouts, separate the scroll
+   control from workout actions and localize both load chart periods.
+   Check one-hour and multi-day sessions, narrow layouts, large text, RTL,
+   keyboard dismissal and the final set above the dock on iOS and Android.
 3. P0. Match the approved Workout mockup and add optional focus mode.
 4. P0. Direct widget editing with live previews and fixed grid sizes.
 5. P1. Improve library rows and discovery. Keep the existing Add button design
@@ -18,7 +21,7 @@
 10. P0. Cross-theme visual review against approved mockups. Also apply the
     visual acceptance rule to each relevant PR before sign-off.
 
-Items 2–10 are follow-ups. Physical performance and visual sign-off are pending.
+Items 3–10 are follow-ups. Physical performance and visual sign-off are pending.
 
 ## 2026-12-17 — Raw Performance V2 and Home widget editing
 

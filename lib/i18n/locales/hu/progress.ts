@@ -136,6 +136,7 @@ export default {
   'muscle.workout': 'Edzés',
   'muscle.seven': '7 nap',
   'muscle.four': '4 hét',
+  'progress.eightWeeks': '8 hét',
   'muscle.current': 'Aktuális edzés',
   'muscle.latest': 'Legutóbbi befejezett edzés',
   'muscle.lastSeven': 'Elmúlt 7 nap',

@@ -137,6 +137,7 @@ export default {
   'muscle.workout': 'Жаттығу',
   'muscle.seven': '7 күн',
   'muscle.four': '4 апта',
+  'progress.eightWeeks': '8 апта',
   'muscle.current': 'Ағымдағы жаттығу',
   'muscle.latest': 'Соңғы аяқталған жаттығу',
   'muscle.lastSeven': 'Соңғы 7 күн',

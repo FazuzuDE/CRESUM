@@ -1,5 +1,21 @@
 import type { WorkoutSession } from './workout-model';
 
+// Elapsed time is an interval. Keep total hours even across multiple days.
+export function workoutClockParts(milliseconds: number) {
+  const total = Number.isFinite(milliseconds)
+    ? Math.max(0, Math.floor(milliseconds / 1000))
+    : 0;
+  const hours = Math.floor(total / 3600);
+  const minutes = Math.floor(total / 60) % 60;
+  const seconds = total % 60;
+  return hours ? [hours, minutes, seconds] : [minutes, seconds];
+}
+
+export const duration = (milliseconds: number) =>
+  workoutClockParts(milliseconds)
+    .map((value) => String(value).padStart(2, '0'))
+    .join(':');
+
 export type WorkoutTimeContext = {
   utcOffsetMinutes: number;
   timeZone?: string;

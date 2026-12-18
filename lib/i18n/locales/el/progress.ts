@@ -138,6 +138,7 @@ export default {
   'muscle.workout': 'Προπόνηση',
   'muscle.seven': '7 ημέρες',
   'muscle.four': '4 εβδομάδες',
+  'progress.eightWeeks': '8 εβδομάδες',
   'muscle.current': 'Τρέχουσα προπόνηση',
   'muscle.latest': 'Τελευταία ολοκληρωμένη προπόνηση',
   'muscle.lastSeven': 'Τελευταίες 7 ημέρες',

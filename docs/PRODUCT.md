@@ -7,6 +7,11 @@ History filter. Reselecting a tab returns to its root. Keep personal photos
 local. Changing accounts or restoring local data must never reuse another
 local workspace's layout. Exercise Library Add controls stay unchanged.
 
+Display elapsed workout time as MM:SS below one hour and HH:MM:SS thereafter.
+Keep counting hours across midnight and beyond 24 hours. Display changes must
+preserve the recorded timestamps. Use the selected app language for both
+four-week and eight-week load chart labels, including the empty state.
+
 Planned separately are session pause and explicit duration correction with
 no silent history edits, optional focused logging with adjustable steps and
 previous values, direct widget editing with live content, automatic template

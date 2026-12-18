@@ -2,6 +2,7 @@ import { formatWorkoutCompletion } from '../i18n/format';
 import { filterHistory } from '../history-filter';
 import {
   captureWorkoutTime,
+  duration,
   localCalendarDay,
   readWorkoutTime,
   workoutCompletionDay,
@@ -97,4 +98,18 @@ it('keeps the offset when the runtime cannot report an IANA zone', () => {
     offset.mockRestore();
     formatter.mockRestore();
   }
+});
+
+it.each([
+  [-1, '00:00'],
+  [0, '00:00'],
+  [90_000, '01:30'],
+  [3_599_999, '59:59'],
+  [3_600_000, '01:00:00'],
+  [3_661_999, '01:01:01'],
+  [86_400_000, '24:00:00'],
+  [(4426 * 60 + 42) * 1000, '73:46:42'],
+  [(9901 * 60 + 26) * 1000, '165:01:26'],
+] as const)('formats %d milliseconds as elapsed time %s', (ms, expected) => {
+  expect(duration(ms)).toBe(expected);
 });

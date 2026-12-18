@@ -133,6 +133,7 @@ export default {
   'muscle.workout': 'Økt',
   'muscle.seven': '7 dager',
   'muscle.four': '4 uker',
+  'progress.eightWeeks': '8 uker',
   'muscle.current': 'Aktiv økt',
   'muscle.latest': 'Siste fullførte økt',
   'muscle.lastSeven': 'Siste 7 dager',

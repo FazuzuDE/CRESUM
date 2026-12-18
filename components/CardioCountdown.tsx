@@ -22,6 +22,7 @@ import {
 } from '@/lib/cardio-timer';
 import { formatNumber, normalizeInputDigits } from '@/lib/i18n/format';
 import { radius, spacing, typography } from '@/lib/theme';
+import { workoutClockParts } from '@/lib/workout-time';
 import { newestFirstHistory } from '@/lib/workout-history';
 import type { WorkoutSession } from '@/lib/workout-model';
 
@@ -185,7 +186,14 @@ export function CardioCountdown({
   const showConfig = configuring && canConfigure;
   const phaseRemaining = intervals?.remaining ?? remaining;
   const time = (seconds: number) =>
-    `${formatNumber(locale, Math.floor(seconds / 60))}:${formatNumber(locale, seconds % 60, { minimumIntegerDigits: 2 })}`;
+    workoutClockParts(seconds * 1000)
+      .map((value, index, parts) =>
+        formatNumber(locale, value, {
+          minimumIntegerDigits: index === 0 && parts.length === 2 ? 1 : 2,
+          useGrouping: false,
+        }),
+      )
+      .join(':');
   return (
     <GlassCard style={s.card}>
       {failed ? (

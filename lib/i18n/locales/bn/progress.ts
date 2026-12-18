@@ -128,6 +128,7 @@ export default {
   'muscle.workout': 'ওয়ার্কআউট',
   'muscle.seven': '৭ দিন',
   'muscle.four': '৪ সপ্তাহ',
+  'progress.eightWeeks': '৮ সপ্তাহ',
   'muscle.current': 'বর্তমান ওয়ার্কআউট',
   'muscle.latest': 'সর্বশেষ সম্পন্ন ওয়ার্কআউট',
   'muscle.lastSeven': 'গত ৭ দিন',

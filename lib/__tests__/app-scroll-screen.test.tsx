@@ -1,3 +1,7 @@
+import {
+  ScrollReturnButton,
+  FloatingGlassButton,
+} from '../../components/ScrollReturnButton';
 import { HomeDashboard } from '../../components/HomeDashboard';
 import { DashboardGrid } from '../../components/DashboardGrid';
 import { DockSpace } from '../../components/DockSpace';
@@ -288,4 +292,51 @@ it('mounts the glass arrow on a visible tab without losing its measured scroll r
   act(() => view.update(tree(true)));
   expect(view.root.findAll(isPressable)).toHaveLength(1);
   act(() => view.unmount());
+});
+
+it('keeps the active workout action and jump button side by side outside the scroll viewport and above the dock', () => {
+  let view!: ReturnType<typeof create>;
+  const screen = (dock: number) => (
+    <DockSpace.Provider value={dock}>
+      <AppScrollView dockAware workoutFooter={<Text>Save set</Text>}>
+        <Text>Finish workout</Text>
+      </AppScrollView>
+    </DockSpace.Provider>
+  );
+  act(() => {
+    view = create(screen(92));
+  });
+  try {
+    const scroll = view.root.findByType(ScrollView);
+    const move = jest
+      .spyOn(scroll.instance, 'scrollTo')
+      .mockImplementation(() => {});
+    act(() =>
+      scroll.props.onLayout({
+        nativeEvent: { layout: { height: 420, width: 320 } },
+      }),
+    );
+    act(() => scroll.props.onContentSizeChange(320, 1300));
+    for (const height of [92, 120]) {
+      act(() => view.update(screen(height)));
+      const jump = view.root.findByType(ScrollReturnButton);
+      expect(jump.props.inline).toBe(true);
+      const footer = jump.parent;
+      expect(StyleSheet.flatten(footer.props.style)).toMatchObject({
+        flexDirection: 'row',
+        marginBottom: height,
+        gap: spacing.sm,
+      });
+      expect(footer.findByType(Text).props.children).toBe('Save set');
+      expect(scroll.findByType(Text).props.children).toBe('Finish workout');
+      expect(scroll.findAllByType(ScrollReturnButton)).toHaveLength(0);
+      act(() => jump.findByType(FloatingGlassButton).props.onPress());
+      expect(move).toHaveBeenLastCalledWith({
+        y: 880,
+        animated: expect.any(Boolean),
+      });
+    }
+  } finally {
+    act(() => view.unmount());
+  }
 });

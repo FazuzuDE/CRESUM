@@ -41,8 +41,7 @@ import {
 } from '@/lib/history-filter';
 import { AppButton } from './AppButton';
 import { GlassCard } from './GlassCard';
-import { duration } from './Workout';
-import { workoutCompletionDay } from '@/lib/workout-time';
+import { duration, workoutCompletionDay } from '@/lib/workout-time';
 import { completedSetCount } from '@/lib/workout-engine';
 import { volume } from '@/lib/workout-metrics';
 import { isSetComplete, type WorkoutSession } from '@/lib/workout-model';
