@@ -27,6 +27,15 @@ it('selects the Latin Azerbaijani pack, not a different script', () => {
   expect(resolveLocale('az', ['az-Cyrl-AZ'])).toBe('az');
 });
 
+it('falls back for regional defaults in unsupported scripts without overriding explicit Latin', () => {
+  for (const tag of ['az-IR', 'AZ-iq', 'az-RU', 'az-IR-u-nu-latn'])
+    expect(resolveLocale('system', [tag, 'de-DE'])).toBe('de');
+  for (const tag of ['az-Latn-IR', 'az-Latn-IQ', 'az-Latn-RU'])
+    expect(resolveLocale('system', [tag, 'de-DE'])).toBe('az');
+  expect(resolveLocale('system', ['az-IR'])).toBe('en');
+  expect(resolveLocale('az', ['az-IR', 'de-DE'])).toBe('az');
+});
+
 it('repairs reduced ICU and keeps grouped display separate from editable weight', () => {
   jest
     .spyOn(Intl, 'DateTimeFormat')

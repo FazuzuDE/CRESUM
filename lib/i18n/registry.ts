@@ -172,8 +172,19 @@ export function resolveLocale(
     if (!/^[a-z]{2,3}(?:-[a-z0-9]{2,8})*$/i.test(tag)) continue;
     const language = tag.split('-')[0].toLowerCase();
     if (language === 'az') {
-      const explicitScript = tag.toLowerCase().split('-')[1];
-      if (/^[a-z]{4}$/.test(explicitScript ?? '') && explicitScript !== 'latn')
+      const firstSubtag = tag.toLowerCase().split('-')[1];
+      const script = /^[a-z]{4}$/.test(firstSubtag ?? '')
+        ? firstSubtag
+        : undefined;
+      // CLDR likely subtags use Arabic in Iran/Iraq and Cyrillic in Russia.
+      // An explicit Latin script takes precedence over regional defaults.
+      if (
+        (script && script !== 'latn') ||
+        (!script &&
+          (firstSubtag === 'ir' ||
+            firstSubtag === 'iq' ||
+            firstSubtag === 'ru'))
+      )
         continue;
       return 'az';
     }
