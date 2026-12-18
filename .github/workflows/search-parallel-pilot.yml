@@ -1,0 +1,44 @@
+name: Search parallelism pilot
+
+on:
+  pull_request:
+    branches: [develop]
+    paths:
+      - '.github/workflows/search-parallel-pilot.yml'
+      - 'scripts/benchmark-exercise-search.cjs'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: search-parallel-pilot-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  compare:
+    if: github.head_ref == 'codex/locale-search-pilot' && github.event.pull_request.head.repo.full_name == github.repository
+    name: Search pilot (${{ matrix.group }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        group: [reference, '1', '2', '3', '4']
+    env:
+      CI: '1'
+      EXPO_NO_TELEMETRY: '1'
+      SEARCH_PILOT_GROUP: ${{ matrix.group }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Verify the PR version
+        run: npm run version:check
+      - run: npm ci
+      - name: Measure and verify exact search coverage
+        run: node scripts/benchmark-exercise-search.cjs "$SEARCH_PILOT_GROUP"
