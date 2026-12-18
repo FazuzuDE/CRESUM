@@ -336,11 +336,26 @@ export function previousExercise(
   libraryId: string,
   session?: WorkoutSession,
 ): WorkoutExercise | undefined {
-  return [...history]
-    .filter((item) => isPriorWorkout(item, session))
-    .sort((a, b) => b.finishedAt! - a.finishedAt!)
-    .flatMap((item) => item.exercises)
-    .find((exercise) => exerciseIdsMatch(exercise.libraryId, libraryId));
+  // Keep the first matching exercise on ties without sorting or flattening
+  // the complete training history on the way into a workout.
+  let latest = -Infinity;
+  let previous: WorkoutExercise | undefined;
+  for (const item of history) {
+    if (
+      item.finishedAt === undefined ||
+      item.finishedAt <= latest ||
+      !isPriorWorkout(item, session)
+    )
+      continue;
+    const match = item.exercises.find((exercise) =>
+      exerciseIdsMatch(exercise.libraryId, libraryId),
+    );
+    if (match) {
+      previous = match;
+      latest = item.finishedAt;
+    }
+  }
+  return previous;
 }
 
 export function previousEntry(

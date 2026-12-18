@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'Omslagfoto training',
+  'raw.photo': 'Foto kiezen',
+  'raw.buttons': 'Knoppen',
+  'raw.accent': 'Accentkleur',
+  'raw.gym': 'Sportzaal',
   'quick.title': 'Snelle tekstinvoer',
   'quick.hint':
     'Voer gewicht, eenheid en herhalingen in. Voorbeeld {{example}}',

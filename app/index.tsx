@@ -1,3 +1,5 @@
+import { clearWorkoutPhotos } from '@/components/WorkoutCover';
+import { useRawFace } from '@/components/RawPerformance';
 import { AnnualWrapped, wrappedTitle } from '@/components/AnnualWrapped';
 import { projectActivityBreakdown } from '@/lib/activity-breakdown';
 import {
@@ -193,6 +195,8 @@ function Stats({
   effortControls: SessionEffortControls;
   assignmentsByTemplate: ReadonlyMap<string, string>;
 }) {
+  const raw = useAppTheme().palette === 'raw';
+  const face = useRawFace(raw);
   const s = useStyles();
   const { t, locale } = useLocalization();
   const { unit, recordedWeight } = useWeightUnits();
@@ -280,12 +284,21 @@ function Stats({
                 <View style={{ gap: spacing.md }}>
                   <View style={s.progressHeader}>
                     <View style={s.progressHeading}>
-                      <Text style={s.progressTitle} accessibilityRole="header">
+                      <Text
+                        style={[
+                          s.progressTitle,
+                          face,
+                          raw && { fontSize: 42, lineHeight: 57 },
+                        ]}
+                        accessibilityRole="header"
+                      >
                         {t('progress.title')}
                       </Text>
-                      <Text style={s.progressSubtitle}>
-                        {t('progress.subtitle')}
-                      </Text>
+                      {raw ? null : (
+                        <Text style={s.progressSubtitle}>
+                          {t('progress.subtitle')}
+                        </Text>
+                      )}
                     </View>
                   </View>
                   <SegmentedControl
@@ -702,6 +715,7 @@ function AppContent({
   >({
     home: 0,
     workout: 0,
+    history: 0,
     progress: 0,
     profile: 0,
   });
@@ -1521,6 +1535,11 @@ function AppContent({
         await personalNotesRepository.waitForPendingWrites();
       });
       store.resetAfterLocalDataRemoval();
+      try {
+        clearWorkoutPhotos();
+      } catch (problem) {
+        setResetError({ problem });
+      }
       restNotifications.onCommitted(null);
       await localization.store?.load();
       await localBackups.refresh();
@@ -2078,7 +2097,9 @@ function AppContent({
             </SafeAreaView>
           ) : null}
           <View style={s.tabViewport}>
-            <TabHeaderMeasure onHeight={setHeaderHeight} />
+            {homeDesign.value === 'raw' ? null : (
+              <TabHeaderMeasure onHeight={setHeaderHeight} />
+            )}
             {tab === 'home' || transition?.from === 'home' ? (
               <TabScene
                 name="home"
@@ -2124,6 +2145,7 @@ function AppContent({
                 {...scenes}
               >
                 <Workout
+                  onHome={() => setTab('home', true)}
                   session={data.activeWorkout}
                   assignmentsByTemplate={assignmentsByTemplate}
                   programOrderTemplate={programOrderTemplate(
@@ -2234,6 +2256,21 @@ function AppContent({
                 />
               </TabScene>
             ) : null}
+            {tab === 'history' || transition?.from === 'history' ? (
+              <TabScene
+                name="history"
+                key={tabReselections.history}
+                {...scenes}
+              >
+                <AppScrollView dockAware contentContainerStyle={s.content}>
+                  <WorkoutHistory
+                    history={data.history}
+                    effortControls={effortControls}
+                    assignmentsByTemplate={assignmentsByTemplate}
+                  />
+                </AppScrollView>
+              </TabScene>
+            ) : null}
             {progressVisited ? (
               <TabScene name="progress" {...scenes}>
                 <Stats
@@ -2316,6 +2353,7 @@ function AppContent({
                 />
               ) : (
                 <ProfileSettings
+                  displayName={onboardingState.answers.displayName}
                   homeDesign={homeDesign}
                   workoutDisplay={restNotifications.display}
                   dockTransparency={dockGlass.value}

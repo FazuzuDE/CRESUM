@@ -1,8 +1,12 @@
+import { useRawFace } from './RawPerformance';
+import { RawLoadTrend } from './RawLoadTrend';
+import { windowStart } from '@/lib/raw-load-trend';
 import { useWeightUnits } from './WeightUnitsProvider';
 import { workoutExerciseLabel } from '@/lib/i18n/catalog';
 import {
   createThemedStyles,
   useAppColors,
+  useAppTheme,
 } from '@/components/AppThemeProvider';
 import { BrandHeader } from './BrandHeader';
 import {
@@ -45,9 +49,12 @@ export function ExercisePerformance({ history, period, now }: Props) {
   const s = useStyles();
   const { t, locale } = useLocalization();
   const { recordedWeight } = useWeightUnits();
-  const [identityKey, setIdentityKey] = useState<string>();
+  const raw = useAppTheme().palette === 'raw';
+  const face = useRawFace(raw);
+  const [picked, setIdentityKey] = useState<string>();
   const [selectorOpen, setSelectorOpen] = useState(false);
   const [setsOpen, setSetsOpen] = useState(false);
+  const [trendSource, setTrendSource] = useState(false);
   const [query, setQuery] = useState('');
   const choices = useMemo(
     () =>
@@ -61,6 +68,7 @@ export function ExercisePerformance({ history, period, now }: Props) {
       })),
     [history, now, locale],
   );
+  const identityKey = picked ?? (raw ? choices[0]?.identityKey : undefined);
   const selected = choices.find((choice) => choice.identityKey === identityKey);
   const choiceLabel = (choice: (typeof choices)[number]) =>
     choices.some(
@@ -70,6 +78,7 @@ export function ExercisePerformance({ history, period, now }: Props) {
     )
       ? `${choice.name} (${choice.sourceId})`
       : choice.name;
+  const [weeks, setWeeks] = useState<4 | 8>(8);
   const entries = useMemo(
     () =>
       identityKey
@@ -77,6 +86,15 @@ export function ExercisePerformance({ history, period, now }: Props) {
         : [],
     [history, period, now, identityKey],
   );
+  const weeklyEntries = useMemo(() => {
+    if (!raw || !identityKey) return [];
+    const start = windowStart(now, weeks);
+    const window =
+      period === '1W' || period === '1M'
+        ? projectExercisePerformance(history, '3M', now, identityKey)
+        : entries;
+    return window.filter((item) => item.finishedAt >= start);
+  }, [history, now, weeks, identityKey, raw, period, entries]);
   const estimates = useMemo(
     () =>
       identityKey
@@ -85,30 +103,36 @@ export function ExercisePerformance({ history, period, now }: Props) {
     [history, period, now, identityKey],
   );
   const searchQuery = prepareExerciseQuery(query);
-  const matches = choices
-    .map((choice) => ({
-      choice,
-      score: exerciseSearchScore(
-        choice.sourceId,
-        searchQuery,
-        locale,
-        choice.savedName,
-      ),
-    }))
-    .filter(({ score }) => score > 0)
-    .sort((a, b) => b.score - a.score)
-    .map(({ choice }) => choice);
+  const matches = !selectorOpen
+    ? []
+    : choices
+        .map((choice) => ({
+          choice,
+          score: exerciseSearchScore(
+            choice.sourceId,
+            searchQuery,
+            locale,
+            choice.savedName,
+          ),
+        }))
+        .filter(({ score }) => score > 0)
+        .sort((a, b) => b.score - a.score)
+        .map(({ choice }) => choice);
   const close = () => {
     setQuery('');
     setSelectorOpen(false);
   };
 
   return (
-    <GlassCard style={s.card}>
-      <Text style={s.title} accessibilityRole="header">
-        {t('performance.title')}
-      </Text>
-      <Text style={s.subtitle}>{t('performance.subtitle')}</Text>
+    <GlassCard style={raw ? s.flat : s.card}>
+      {!raw || !choices.length ? (
+        <View>
+          <Text style={s.title} accessibilityRole="header">
+            {t('performance.title')}
+          </Text>
+          <Text style={s.subtitle}>{t('performance.subtitle')}</Text>
+        </View>
+      ) : null}
       {choices.length === 0 ? (
         <Text style={s.empty}>
           {history.length === 0
@@ -121,9 +145,20 @@ export function ExercisePerformance({ history, period, now }: Props) {
             accessibilityRole="button"
             accessibilityLabel={t('performance.chooseA11y')}
             onPress={() => setSelectorOpen(true)}
-            style={({ pressed }) => [s.choose, pressed && s.pressed]}
+            style={({ pressed }) => [
+              s.choose,
+              raw && s.flat,
+              pressed && s.pressed,
+            ]}
           >
-            <Text style={[s.chooseText, !selected && s.choosePlaceholder]}>
+            <Text
+              style={[
+                s.chooseText,
+                raw && { fontSize: 28, lineHeight: 39 },
+                face,
+                !selected && s.choosePlaceholder,
+              ]}
+            >
               {selected ? choiceLabel(selected) : t('performance.choose')}
             </Text>
             <Ionicons
@@ -135,6 +170,18 @@ export function ExercisePerformance({ history, period, now }: Props) {
           </Pressable>
           {selected ? (
             <>
+              {raw && identityKey ? (
+                <RawLoadTrend
+                  entries={weeklyEntries}
+                  now={now}
+                  weeks={weeks}
+                  onChange={setWeeks}
+                  onOpen={() => {
+                    setTrendSource(true);
+                    setSetsOpen(true);
+                  }}
+                />
+              ) : null}
               {entries.some((entry) =>
                 entry.sets.some((set) => set.otherSideReps !== undefined),
               ) ? (
@@ -159,7 +206,10 @@ export function ExercisePerformance({ history, period, now }: Props) {
                   accessibilityRole="button"
                   accessibilityLabel={t('performance.viewSets')}
                   style={s.close}
-                  onPress={() => setSetsOpen(true)}
+                  onPress={() => {
+                    setTrendSource(false);
+                    setSetsOpen(true);
+                  }}
                 >
                   <Text style={s.closeText}>{t('performance.viewSets')}</Text>
                 </Pressable>
@@ -198,7 +248,7 @@ export function ExercisePerformance({ history, period, now }: Props) {
             contentContainerStyle={s.results}
           >
             <View style={s.entries}>
-              {entries.map((entry) => (
+              {(raw && trendSource ? weeklyEntries : entries).map((entry) => (
                 <View
                   key={`${entry.workoutId}:${entry.exerciseSnapshotId}`}
                   style={s.entry}
@@ -297,6 +347,15 @@ export function ExercisePerformance({ history, period, now }: Props) {
 }
 
 const useStyles = createThemedStyles((colors) => ({
+  flat: {
+    padding: 0,
+    paddingHorizontal: 0,
+    marginTop: 0,
+    backgroundColor: colors.background,
+    shadowOpacity: 0,
+    elevation: 0,
+    borderRadius: 0,
+  },
   card: { padding: spacing.md, borderRadius: radius.xxl },
   title: { ...progressTypography.sectionTitle, color: colors.textEmphasis },
   subtitle: {

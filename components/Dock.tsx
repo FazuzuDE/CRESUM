@@ -1,6 +1,7 @@
 import {
   createThemedStyles,
   useAppColors,
+  useAppTheme,
 } from '@/components/AppThemeProvider';
 import {
   LocalizedText as Text,
@@ -16,15 +17,21 @@ import { useLocalization } from './LocalizationProvider';
 import { SlidingSelection } from './SlidingSelection';
 import { useReducedTransparency } from './useReducedTransparency';
 
-const tabs = [
+const standardTabs = [
   ['home', 'nav.home', 'home-outline'],
   ['workout', 'nav.workout', 'barbell-outline'],
   ['progress', 'nav.progress', 'stats-chart-outline'],
   ['profile', 'nav.profile', 'person-outline'],
 ] as const;
 
-export { tabs as dockTabs };
-export type DockTab = (typeof tabs)[number][0];
+export const dockTabs = [
+  standardTabs[0],
+  ['workout', 'raw.gym', 'barbell-outline'],
+  ['history', 'history.title', 'time-outline'],
+  standardTabs[2],
+  standardTabs[3],
+] as const;
+export type DockTab = (typeof dockTabs)[number][0];
 
 export const DEFAULT_DOCK_TRANSPARENCY = DEFAULT_GLASS_TRANSPARENCY;
 
@@ -39,6 +46,8 @@ export function Dock({
   transparency?: number;
   onHeightChange?: (height: number) => void;
 }) {
+  const raw = useAppTheme().palette === 'raw';
+  const tabs = raw ? dockTabs : standardTabs;
   const colors = useAppColors();
   const s = useStyles();
   const { t } = useLocalization();
@@ -57,7 +66,16 @@ export function Dock({
         onHeightChange?.(nativeEvent.layout.height)
       }
     >
-      <View style={s.shadow}>
+      <View
+        style={[
+          s.shadow,
+          raw && {
+            backgroundColor: colors.background + 'BD',
+            borderWidth: 1,
+            borderColor: colors.separator,
+          },
+        ]}
+      >
         <View style={s.dock} accessibilityRole="tablist">
           <GlassMaterial
             borderRadius={radius.pill}
@@ -68,7 +86,7 @@ export function Dock({
             count={tabs.length}
             selected={selectedIndex}
             onPick={(index) => onChange(visualTabs[index][0])}
-            color={colors.primaryTint}
+            color={raw ? 'transparent' : colors.primaryTint}
             opacity={reduced ? 1 : 1 - clarity * 0.72}
           >
             {visualTabs.map(([id, label, icon]) => {
@@ -84,11 +102,19 @@ export function Dock({
                 >
                   <Ionicons
                     name={icon}
-                    size={23}
+                    size={raw ? 21 : 23}
                     color={selected ? colors.accentText : colors.textPrimary}
                     accessible={false}
                   />
-                  <Text style={[s.label, selected && s.selected]}>
+                  <Text
+                    numberOfLines={raw ? 1 : undefined}
+                    adjustsFontSizeToFit={raw}
+                    style={[
+                      s.label,
+                      raw && { fontSize: 11, color: colors.textSecondary },
+                      selected && s.selected,
+                    ]}
+                  >
                     {t(label)}
                   </Text>
                 </Pressable>

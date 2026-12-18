@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'Træningsforside',
+  'raw.photo': 'Vælg foto',
+  'raw.buttons': 'Knapper',
+  'raw.accent': 'Fremhævningsfarve',
+  'raw.gym': 'Center',
   'quick.title': 'Hurtig tekstindtastning',
   'quick.hint': 'Indtast vægt, enhed og gentagelser. Eksempel {{example}}',
   'quick.error':

@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'Obálka tréninku',
+  'raw.photo': 'Vybrat fotku',
+  'raw.buttons': 'Tlačítka',
+  'raw.accent': 'Barva zvýraznění',
+  'raw.gym': 'Fitko',
   'quick.title': 'Rychlý textový vstup',
   'quick.hint': 'Zadejte váhu, jednotku a opakování. Příklad {{example}}',
   'quick.error':

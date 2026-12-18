@@ -1,9 +1,14 @@
 import {
   createThemedStyles,
   themePreferences,
+  rawSwatches,
+  useAppColors,
   useAppTheme,
 } from '@/components/AppThemeProvider';
-import { LocalizedText as Text } from '@/components/LayoutDirection';
+import {
+  LocalizedText as Text,
+  DirectionalIcon,
+} from '@/components/LayoutDirection';
 import { AppSlider } from './AppSlider';
 import { HomeDesignSelector, limeTempoName, rawName } from './HomeRouteHero';
 import type { useHomeDesign } from './useHomeDesign';
@@ -43,6 +48,7 @@ import { radius, spacing, typography } from '@/lib/theme';
 import { catalogLabel, searchLocalizedExercises } from '@/lib/i18n/catalog';
 
 export type ProfileSettingsProps = {
+  displayName?: string;
   homeDesign?: ReturnType<typeof useHomeDesign>;
   workoutDisplay?: {
     enabled?: boolean;
@@ -87,6 +93,7 @@ export type ProfileSettingsProps = {
 };
 
 export function ProfileSettings({
+  displayName,
   homeDesign,
   workoutDisplay,
   dockTransparency,
@@ -119,7 +126,8 @@ export function ProfileSettings({
 }: ProfileSettingsProps) {
   const s = useStyles();
   const { t, locale } = useLocalization();
-  const { preference } = useAppTheme();
+  const { preference, palette } = useAppTheme();
+  const raw = palette === 'raw';
   const { model } = useExerciseCharacter();
   const dockSpace = useContext(DockSpace);
   const [detail, setDetail] = useState<
@@ -298,6 +306,7 @@ export function ProfileSettings({
                 />
               </ProfileGroup>
             ) : null}
+            {raw ? <RawAppearance /> : null}
             {!homeDesign || homeDesign.value === 'original' ? (
               <ThemeSetting />
             ) : null}
@@ -351,9 +360,49 @@ export function ProfileSettings({
       dockAware
       contentContainerStyle={s.content}
     >
-      <Text style={s.title} accessibilityRole="header">
+      <Text
+        style={[
+          s.title,
+          raw && { ...typography.headline, textAlign: 'center' },
+        ]}
+        accessibilityRole="header"
+      >
         {t('profile.title')}
       </Text>
+      {raw ? (
+        <View
+          style={{
+            flexDirection: 'row',
+            gap: spacing.md,
+            alignItems: 'center',
+          }}
+        >
+          <View
+            style={[
+              s.groupCard,
+              {
+                width: 96,
+                height: 96,
+                borderRadius: 48,
+                alignItems: 'center',
+                justifyContent: 'center',
+              },
+            ]}
+          >
+            <Text style={s.title}>
+              {Array.from(displayName?.trim() || 'C')[0]}
+            </Text>
+          </View>
+          <View style={{ flex: 1 }}>
+            <Text style={s.title}>
+              {displayName?.trim() || t('profile.title')}
+            </Text>
+            <Text style={s.sub}>
+              {t('home.workouts', { count: history?.length ?? 0 })}
+            </Text>
+          </View>
+        </View>
+      ) : null}
       <ProfileGroup title={t('profile.trainingSection')}>
         <AppButton
           title={t('profile.myWorkouts')}
@@ -572,6 +621,71 @@ function PercentSetting({
   );
 }
 
+function RawAppearance() {
+  const { customization } = useAppTheme();
+  const colors = useAppColors();
+  const { t } = useLocalization();
+  if (!customization) return null;
+  return (
+    <View style={{ gap: spacing.md }}>
+      {(['buttons', 'accent'] as const).map((key) => {
+        const title = t(key === 'buttons' ? 'raw.buttons' : 'raw.accent');
+        return (
+          <View key={key} style={{ gap: spacing.xs }}>
+            <Text style={{ ...typography.headline, color: colors.textPrimary }}>
+              {title}
+            </Text>
+            <View style={{ flexDirection: 'row', flexWrap: 'wrap' }}>
+              {rawSwatches.map((color) => {
+                const selected = customization.choices[key] === color;
+                return (
+                  <Pressable
+                    key={color}
+                    accessibilityRole="radio"
+                    accessibilityState={{ checked: selected }}
+                    accessibilityLabel={title + ' ' + color}
+                    onPress={() => customization.choose(key, color)}
+                    style={{
+                      width: 44,
+                      height: 48,
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                    }}
+                  >
+                    <View
+                      style={{
+                        width: 34,
+                        height: 34,
+                        borderRadius: 17,
+                        backgroundColor: color,
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                      }}
+                    >
+                      {selected ? (
+                        <DirectionalIcon
+                          name="checkmark"
+                          size={24}
+                          color={colors.background}
+                        />
+                      ) : null}
+                    </View>
+                  </Pressable>
+                );
+              })}
+            </View>
+          </View>
+        );
+      })}
+      {customization.failed ? (
+        <Text accessibilityRole="alert" style={{ color: colors.dangerText }}>
+          {t('home.saveError')}
+        </Text>
+      ) : null}
+    </View>
+  );
+}
+
 function ProfileGroup({
   title,
   children,
@@ -580,12 +694,18 @@ function ProfileGroup({
   children: ReactNode;
 }) {
   const s = useStyles();
+  const raw = useAppTheme().palette === 'raw';
   return (
     <View style={s.group}>
       <Text style={s.groupTitle} accessibilityRole="header">
         {title}
       </Text>
-      <View style={s.groupCard}>
+      <View
+        style={[
+          s.groupCard,
+          raw && { borderRadius: 0, backgroundColor: 'transparent' },
+        ]}
+      >
         {Children.toArray(children).map((row, index) => (
           <View key={index}>
             {index > 0 ? <View style={s.menuSeparator} /> : null}

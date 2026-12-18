@@ -10,6 +10,7 @@ import {
   adjustEntry,
   saveSetEntry,
   previousEntry,
+  previousExercise,
   confirmSetRepeat,
   proposeSetRepeat,
   suggestSetValues,
@@ -234,4 +235,26 @@ it('resolves region independently of language and converts pounds to exact kilog
   expect(displayWeight('78.5', 'lb')).toBe('173.06');
   expect(storedWeight('100,25', 'lb')).toBe('45.4726350925');
   expect(entryStep('barbell-bench-press', 'lb')).toBe(5);
+});
+
+it('keeps the newest eligible exercise and the first match on ties without reordering history', () => {
+  const active = startWorkout(defaultTemplates[0], exerciseLibrary, 6000);
+  const sample = (end: number) => ({
+    ...startWorkout(defaultTemplates[0], exerciseLibrary, 1000),
+    finishedAt: end,
+  });
+  const first = sample(4000);
+  const id = first.exercises[0].libraryId;
+  const noMatch = { ...sample(5500), exercises: [] };
+  const items = Object.freeze([
+    sample(1000),
+    noMatch,
+    first,
+    sample(4000),
+    sample(8000),
+    sample(3000),
+  ]);
+  expect(previousExercise(items, id, active)).toBe(first.exercises[0]);
+  expect(previousExercise(items, id)).toBe(items[4].exercises[0]);
+  expect(previousExercise([noMatch], id, active)).toBeUndefined();
 });

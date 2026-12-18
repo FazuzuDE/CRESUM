@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'Trainingscover',
+  'raw.photo': 'Foto auswählen',
+  'raw.buttons': 'Schaltflächen',
+  'raw.accent': 'Akzentfarbe',
+  'raw.gym': 'Studio',
   'quick.title': 'Texteingabe für Sätze',
   'quick.hint':
     'Gib Gewicht, Einheit und Wiederholungen ein. Beispiel {{example}}',

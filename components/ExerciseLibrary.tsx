@@ -7,6 +7,7 @@ import {
 import {
   createThemedStyles,
   useAppColors,
+  useAppTheme,
 } from '@/components/AppThemeProvider';
 import {
   LocalizedText as Text,
@@ -15,6 +16,7 @@ import {
 } from '@/components/LayoutDirection';
 import { ScreenModal } from './ScreenModal';
 import { AppFlatList } from './AppFlatList';
+import { useRawFace } from './RawPerformance';
 import { BrandHeader } from './BrandHeader';
 import { AppPicker } from './AppPicker';
 import { WheelPickerSheet } from './WheelPickerSheet';
@@ -92,6 +94,8 @@ export function ExerciseLibrary({
   overlay,
   onCloseOverlay,
 }: ExerciseLibraryProps) {
+  const raw = useAppTheme().palette === 'raw';
+  const face = useRawFace(raw);
   const colors = useAppColors();
   const s = useStyles();
   const { locale, t } = useLocalization();
@@ -305,7 +309,13 @@ export function ExerciseLibrary({
             <View style={s.listHeader}>
               <View style={s.header}>
                 <View style={s.headerCopy}>
-                  <Text style={s.title}>
+                  <Text
+                    style={[
+                      s.title,
+                      face,
+                      raw && { fontSize: 36, lineHeight: 49 },
+                    ]}
+                  >
                     {alternatives
                       ? t('workout.replaceExercise')
                       : t('library.title')}
@@ -385,7 +395,20 @@ export function ExerciseLibrary({
             return (
               <View
                 key={exercise.id}
-                style={[s.row, selected && s.selectedRow]}
+                style={[
+                  s.row,
+                  raw && {
+                    flexDirection: 'row-reverse',
+                    borderRadius: 0,
+                    shadowOpacity: 0,
+                    elevation: 0,
+                    paddingHorizontal: 0,
+                    backgroundColor: colors.background,
+                    borderBottomWidth: 1,
+                    borderColor: colors.separator,
+                  },
+                  selected && s.selectedRow,
+                ]}
               >
                 <View style={s.copy}>
                   <CopyContainer
@@ -396,7 +419,15 @@ export function ExerciseLibrary({
                     onPress={browsing ? () => openGuide(exercise) : undefined}
                     style={s.nameCopy}
                   >
-                    <Text style={s.name}>{name}</Text>
+                    <Text
+                      style={[
+                        s.name,
+                        face,
+                        raw && { fontSize: 20, lineHeight: 28 },
+                      ]}
+                    >
+                      {name}
+                    </Text>
                     <Text style={s.metadata}>
                       {exerciseMuscleRoles(exercise)
                         .primary.map((id) => exerciseMuscleLabel(locale, id))

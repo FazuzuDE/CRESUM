@@ -1,3 +1,4 @@
+import { CoverThumbnail, CoverPicker, storePhoto } from './WorkoutCover';
 import { useRawFace } from './RawPerformance';
 import { gymSetting } from '@/lib/gym-profiles';
 import { PersonalRecordBanner } from './PersonalRecordBanner';
@@ -72,7 +73,6 @@ import {
   confirmSetRepeat,
   entryIsValid,
   normalizedEntry,
-  previousEntry,
   previousExercise,
   proposeSetRepeat,
   suggestSetValues,
@@ -161,6 +161,7 @@ export function Workout({
   onStartTemplate,
   onStartPlan,
   onStartEmpty,
+  onHome,
   timedActivities,
   programOrderTemplate,
   assignmentsByTemplate,
@@ -192,6 +193,7 @@ export function Workout({
   onStartTemplate?: (template: WorkoutTemplate) => void;
   onStartPlan?: () => void;
   onStartEmpty?: () => void;
+  onHome?: () => void;
   removeExercises?: (
     sessionId: string,
     ids: readonly string[],
@@ -215,10 +217,16 @@ export function Workout({
   const limeTempo = palette === 'limeTempo';
   const s = useWorkoutStyles();
   const { t, locale } = useLocalization();
-  const { entry: weightText, mass, unit } = useWeightUnits();
+  const {
+    entry: weightText,
+    mass,
+    unit,
+    label: weightLabel,
+  } = useWeightUnits();
   const [plateSetups, setPlateSetups] = useState<
     Partial<Record<WeightUnit, PlateSetup>>
   >({});
+  const [showOverview, setShowOverview] = useState(false);
   const [now, setNow] = useState(Date.now());
   const startedAt = session?.startedAt;
   const assignmentId = programAssignmentId(session, assignmentsByTemplate);
@@ -247,6 +255,15 @@ export function Workout({
         ? workoutEstimatePlan(session, estimateSamples, exerciseRestSeconds)
         : null,
     [session, estimateSamples, exerciseRestSeconds],
+  );
+  const activeLibraryId =
+    session?.exercises[session.currentExerciseIndex]?.libraryId;
+  const priorExercise = useMemo(
+    () =>
+      session && activeLibraryId
+        ? previousExercise(history, activeLibraryId, session)
+        : undefined,
+    [history, activeLibraryId, session],
   );
   const [removal, setRemoval] = useState<{
     sessionId: string;
@@ -377,18 +394,35 @@ export function Workout({
               {t('workout.savedTemplates')}
             </Text>
             {templates.map((template) => (
-              <View style={s.templateRow} key={template.id}>
-                <AppButton
-                  title={catalogLabel(
-                    locale,
-                    'template',
-                    template.id,
-                    template.name,
-                  )}
-                  presentation="settings"
-                  onPress={() => onStartTemplate(template)}
-                  disabled={busy}
-                />
+              <View
+                style={[
+                  s.templateRow,
+                  template.coverId
+                    ? {
+                        flexDirection: 'row',
+                        alignItems: 'center',
+                        gap: spacing.sm,
+                      }
+                    : undefined,
+                ]}
+                key={template.id}
+              >
+                {template.coverId ? (
+                  <CoverThumbnail coverId={template.coverId} />
+                ) : null}
+                <View style={{ flex: 1 }}>
+                  <AppButton
+                    title={catalogLabel(
+                      locale,
+                      'template',
+                      template.id,
+                      template.name,
+                    )}
+                    presentation="settings"
+                    onPress={() => onStartTemplate(template)}
+                    disabled={busy}
+                  />
+                </View>
               </View>
             ))}
           </View>
@@ -458,20 +492,14 @@ export function Workout({
   const completed = completedSetCount(session);
   const total = totalSetCount(session);
   const displayedVolume = mass(volume(session));
-  const previous =
-    exercise &&
-    previousExercise(history, exercise.libraryId, session)?.sets.filter(
-      isSetComplete,
-    );
+  const previous = priorExercise?.sets.filter(isSetComplete);
   const nextSet = exercise?.sets.findIndex((set) => !isSetComplete(set)) ?? -1;
-  const historicalSet =
-    nextSet < 0 || !exercise
-      ? undefined
-      : previousEntry(history, exercise.libraryId, nextSet, session);
-  const editedHistoricalSet =
-    editedExercise && editedSet
-      ? previousEntry(history, editedExercise.libraryId, editedIndex, session)
-      : undefined;
+  const priorSet = (i: number) => {
+    const set = priorExercise?.sets[i];
+    return set && isSetComplete(set) ? set : undefined;
+  };
+  const historicalSet = priorSet(nextSet);
+  const editedHistoricalSet = entryOpen ? priorSet(editedIndex) : undefined;
   const comparable = (candidate: WorkoutSet, target: WorkoutSet) =>
     (candidate.type === 'warmup') === (target.type === 'warmup');
   const lastCompleted = (target: WorkoutExercise, setIndex: number) =>
@@ -831,9 +859,86 @@ export function Workout({
       ) : null}
     </GlassCard>
   );
+  const replaceControl =
+    exercise && alternatives.length ? (
+      <AppButton
+        title={t('workout.replaceExercise')}
+        presentation={raw ? 'text' : 'settings'}
+        secondary={raw}
+        disabled={busy || !!pendingSet}
+        onPress={() =>
+          setAlternativePicker({
+            sessionId: session.id,
+            exerciseId: exercise.id,
+          })
+        }
+      />
+    ) : null;
+  const exerciseTools = exercise ? (
+    <>
+      {gymDetails(exercise.libraryId)}
+      {originalExercise ? (
+        <Text style={s.previous}>
+          {t('workout.originalExercise', {
+            name: catalogLabel(
+              locale,
+              'exercise',
+              originalExercise.id,
+              originalExercise.name,
+            ),
+          })}
+        </Text>
+      ) : null}
+      {!raw || exercise.cardio || nextSet < 0 ? replaceControl : null}
+      <ExerciseEquipmentCatalog
+        key={exercise.libraryId}
+        exerciseId={exercise.libraryId}
+      />
+    </>
+  ) : null;
+  const setOptions =
+    exercise && !exercise.cardio ? (
+      <>
+        {exercise.target ? (
+          <View style={{ gap: spacing.sm }}>
+            <Text style={s.previous}>
+              {t(
+                exercise.target.perSide
+                  ? 'workout.targetPerSide'
+                  : 'workout.target',
+                {
+                  min: formatNumber(locale, exercise.target.repMin),
+                  max: formatNumber(locale, exercise.target.repMax),
+                  restMin: formatNumber(locale, exercise.target.restMin),
+                  restMax: formatNumber(locale, exercise.target.restMax),
+                },
+              )}
+            </Text>
+            <Text style={s.previous}>{t('workout.warmup')}</Text>
+          </View>
+        ) : null}
+        <ProgramBaseline baselines={baselines} exercise={exercise} />
+        {!exercise.cardio ? (
+          <ExerciseRestControls
+            key={exercise.id}
+            session={session}
+            exercise={exercise}
+            preference={exerciseRestPreference(
+              exerciseRestSeconds,
+              exercise.libraryId,
+            )}
+            busy={busy || !!pendingSet}
+            update={update}
+            save={saveExerciseRest}
+          />
+        ) : null}
+        {exercise.libraryId === 'bodyweight-step-up' ? (
+          <Text style={s.previous}>{t('workout.stepUp')}</Text>
+        ) : null}
+      </>
+    ) : null;
   const programControls = exercise ? (
     <>
-      {' '}
       <WorkoutProgram
         key={`${session.id}:${exercise.id}`}
         session={session}
@@ -911,44 +1016,107 @@ export function Workout({
         onLayout={onLayout}
         onContentSizeChange={onContentSizeChange}
         keyboardShouldPersistTaps="handled"
-        contentContainerStyle={s.content}
+        contentContainerStyle={[s.content, raw && { gap: spacing.sm }]}
       >
-        <View>
-          <View style={s.header}>
-            <View style={s.titleRow}>
-              <Text style={s.title} accessibilityRole="header">
-                {session.name}
-              </Text>
-              <View style={s.elapsed}>
-                <Text
-                  style={s.elapsedText}
-                  accessibilityLabel={t('workout.elapsed', {
-                    time: duration(now - session.startedAt),
-                  })}
-                >
-                  {duration(now - session.startedAt)}
-                </Text>
-              </View>
-            </View>
-            {estimateCaption ? (
-              <Text style={s.summary}>{estimateCaption}</Text>
-            ) : null}
-            {session.deload ? (
-              <Text style={s.summary}>{t('deload.title')}</Text>
-            ) : null}
-            {session.gym ? (
-              <Text style={s.summary}>{session.gym.name}</Text>
-            ) : null}
-            <Text style={s.summary}>
-              {t('workout.summary', {
-                completed: formatNumber(locale, completed),
-                count: total,
-                volume: displayedVolume.value,
-                weightUnit: displayedVolume.weightUnit,
-              })}
+        {raw && exercise ? (
+          <View style={s.rawTop}>
+            <Pressable
+              onPress={onHome}
+              disabled={!onHome}
+              accessibilityRole="button"
+              accessibilityLabel={t('library.back')}
+              style={s.rawBack}
+            >
+              <Ionicons
+                name="chevron-back"
+                size={23}
+                color={colors.textPrimary}
+              />
+            </Pressable>
+            <Text
+              style={[
+                s.summary,
+                {
+                  color: colors.textPrimary,
+                  fontWeight: '700',
+                  textAlign: 'center',
+                  flex: 1,
+                },
+              ]}
+            >
+              {t('muscle.results')} {formatNumber(locale, index + 1)} /{' '}
+              {formatNumber(locale, session.exercises.length)}
             </Text>
+            <Pressable
+              accessibilityRole="button"
+              accessibilityState={{ expanded: showOverview }}
+              accessibilityLabel={t('history.details')}
+              onPress={() => setShowOverview((value) => !value)}
+              style={s.rawBack}
+            >
+              <Text style={s.elapsedText}>
+                {duration(now - session.startedAt)}
+              </Text>
+            </Pressable>
           </View>
-        </View>
+        ) : null}
+        {!raw || !exercise || showOverview ? (
+          <View>
+            <View style={s.header}>
+              <View style={s.titleRow}>
+                <Text style={s.title} accessibilityRole="header">
+                  {session.name}
+                </Text>
+                <View style={s.elapsed}>
+                  <Text
+                    style={s.elapsedText}
+                    accessibilityLabel={t('workout.elapsed', {
+                      time: duration(now - session.startedAt),
+                    })}
+                  >
+                    {duration(now - session.startedAt)}
+                  </Text>
+                </View>
+              </View>
+              {(!exercise || raw) && (
+                <CoverPicker
+                  value={session.coverId}
+                  disabled={busy || !!pendingSet}
+                  onChange={(preset, uri) => {
+                    try {
+                      const coverId = uri ? storePhoto(uri).name : preset;
+                      update((current) =>
+                        current.id === session.id
+                          ? { ...current, coverId }
+                          : current,
+                      );
+                      setInputError(null);
+                    } catch (problem) {
+                      setInputError(problem);
+                    }
+                  }}
+                />
+              )}
+              {estimateCaption ? (
+                <Text style={s.summary}>{estimateCaption}</Text>
+              ) : null}
+              {session.deload ? (
+                <Text style={s.summary}>{t('deload.title')}</Text>
+              ) : null}
+              {session.gym ? (
+                <Text style={s.summary}>{session.gym.name}</Text>
+              ) : null}
+              <Text style={s.summary}>
+                {t('workout.summary', {
+                  completed: formatNumber(locale, completed),
+                  count: total,
+                  volume: displayedVolume.value,
+                  weightUnit: displayedVolume.weightUnit,
+                })}
+              </Text>
+            </View>
+          </View>
+        ) : null}
         {inputError ? (
           <Text accessibilityRole="alert" style={s.error}>
             {presentAppError(t, inputError, 'error.workoutOperation')}
@@ -958,13 +1126,23 @@ export function Workout({
         {exercise && (
           <GlassCard style={raw ? s.rawExercise : s.exerciseCard}>
             {raw ? (
-              <View accessible={false} style={s.rawTrack}>
-                <View
-                  style={[
-                    s.rawFill,
-                    { width: total ? `${(completed / total) * 100}%` : '0%' },
-                  ]}
-                />
+              <View style={{ flexDirection: 'row', gap: 4 }}>
+                {session.exercises.map((item, position) => (
+                  <View
+                    key={item.id}
+                    style={[
+                      s.rawTrack,
+                      {
+                        flex: 1,
+                        transform: [{ skewX: '-16deg' }],
+                        backgroundColor:
+                          position === index
+                            ? colors.primary
+                            : colors.separator,
+                      },
+                    ]}
+                  />
+                ))}
               </View>
             ) : null}
             {!raw && programControls}
@@ -1012,6 +1190,37 @@ export function Workout({
               </>
             ) : (
               <>
+                {raw && !exercise.cardio && nextSet >= 0 ? (
+                  <View style={s.activeSetHeader}>
+                    <Pressable
+                      accessibilityRole="button"
+                      accessibilityLabel={t('workout.removeNamed', {
+                        index: nextSet + 1,
+                      })}
+                      disabled={busy || exercise.sets.length === 1}
+                      onPress={() => remove(nextSet)}
+                      style={s.repeatSet}
+                    >
+                      <Text
+                        style={[
+                          s.rawColumn,
+                          {
+                            textTransform: 'uppercase',
+                            letterSpacing: 1,
+                            fontWeight: '700',
+                            color: colors.textPrimary,
+                          },
+                        ]}
+                      >
+                        {t('workout.activeSet', {
+                          index: nextSet + 1,
+                          count: exercise.sets.length,
+                        })}
+                      </Text>
+                    </Pressable>
+                    {replaceControl}
+                  </View>
+                ) : null}
                 <View style={s.exerciseHeading}>
                   <Text
                     style={[
@@ -1033,48 +1242,38 @@ export function Workout({
                       onPress={() =>
                         setTechnique(findExercise(exercise.libraryId) ?? null)
                       }
-                      style={s.techniqueEntry}
+                      style={[
+                        s.techniqueEntry,
+                        raw && {
+                          width: 44,
+                          minHeight: 44,
+                          justifyContent: 'center',
+                        },
+                      ]}
                     >
-                      <ExerciseArtwork
-                        imageKey={findExercise(exercise.libraryId)!.imageKey}
-                        size={76}
-                      />
-                      <Text style={s.techniqueLabel}>
-                        {t('library.technique')}
-                      </Text>
+                      {raw ? (
+                        <Ionicons
+                          name="information-circle-outline"
+                          size={24}
+                          color={colors.textSecondary}
+                        />
+                      ) : (
+                        <>
+                          <ExerciseArtwork
+                            imageKey={
+                              findExercise(exercise.libraryId)!.imageKey
+                            }
+                            size={76}
+                          />
+                          <Text style={s.techniqueLabel}>
+                            {t('library.technique')}
+                          </Text>
+                        </>
+                      )}
                     </Pressable>
                   ) : null}
                 </View>
-                {gymDetails(exercise.libraryId)}
-                {originalExercise ? (
-                  <Text style={s.previous}>
-                    {t('workout.originalExercise', {
-                      name: catalogLabel(
-                        locale,
-                        'exercise',
-                        originalExercise.id,
-                        originalExercise.name,
-                      ),
-                    })}
-                  </Text>
-                ) : null}
-                {alternatives.length ? (
-                  <AppButton
-                    title={t('workout.replaceExercise')}
-                    presentation="settings"
-                    disabled={busy || !!pendingSet}
-                    onPress={() =>
-                      setAlternativePicker({
-                        sessionId: session.id,
-                        exerciseId: exercise.id,
-                      })
-                    }
-                  />
-                ) : null}
-                <ExerciseEquipmentCatalog
-                  key={exercise.libraryId}
-                  exerciseId={exercise.libraryId}
-                />
+                {!raw || exercise.cardio ? exerciseTools : null}
                 {exercise.cardio ? (
                   <CardioCountdown
                     key={exercise.id}
@@ -1136,61 +1335,85 @@ export function Workout({
                           : t('workout.first')}
                       </Text>
                     ) : null}
-                    {exercise.target ? (
-                      <View style={{ gap: spacing.sm }}>
-                        <Text style={s.previous}>
-                          {t(
-                            exercise.target.perSide
-                              ? 'workout.targetPerSide'
-                              : 'workout.target',
-                            {
-                              min: formatNumber(locale, exercise.target.repMin),
-                              max: formatNumber(locale, exercise.target.repMax),
-                              restMin: formatNumber(
-                                locale,
-                                exercise.target.restMin,
-                              ),
-                              restMax: formatNumber(
-                                locale,
-                                exercise.target.restMax,
-                              ),
-                            },
-                          )}
-                        </Text>
-                        <Text style={s.previous}>{t('workout.warmup')}</Text>
-                      </View>
-                    ) : null}
-                    <ProgramBaseline
-                      baselines={baselines}
-                      exercise={exercise}
-                    />
-                    {!exercise.cardio ? (
-                      <ExerciseRestControls
-                        key={exercise.id}
-                        session={session}
-                        exercise={exercise}
-                        preference={exerciseRestPreference(
-                          exerciseRestSeconds,
-                          exercise.libraryId,
-                        )}
-                        busy={busy || !!pendingSet}
-                        update={update}
-                        save={saveExerciseRest}
-                      />
-                    ) : null}
-                    {exercise.libraryId === 'bodyweight-step-up' ? (
-                      <Text style={s.previous}>{t('workout.stepUp')}</Text>
-                    ) : null}
+                    {!raw ? setOptions : null}
                     {exercise.sets
-                      .map((set, i) => ({ set, i }))
+                      .flatMap((set, i) => {
+                        const row = { set, i, highlight: false };
+                        return raw && i === nextSet
+                          ? [row, { set, i, highlight: true }]
+                          : [row];
+                      })
                       .sort(
                         (a, b) =>
-                          Number(b.i === nextSet) - Number(a.i === nextSet),
+                          Number(!b.highlight && b.i === nextSet) -
+                          Number(!a.highlight && a.i === nextSet),
                       )
-                      .map(({ set, i }) => {
+                      .map(({ set, i, highlight }) => {
                         const done = isSetComplete(set);
                         const focused = i === nextSet;
+                        const repeatAction =
+                          focused &&
+                          !highlight &&
+                          repeat &&
+                          !set.dropSegments &&
+                          !set.performedToFailure ? (
+                            <View style={s.repeatAction}>
+                              <AppButton
+                                title={t('entry.repeat', {
+                                  summary: priorSummary!,
+                                })}
+                                secondary
+                                presentation="text"
+                                disabled={busy || !!pendingSet}
+                                onPress={() =>
+                                  setRepeatProposal(
+                                    proposeSetRepeat(
+                                      session,
+                                      exercise,
+                                      set,
+                                      repeat,
+                                      repeatSource,
+                                    ),
+                                  )
+                                }
+                              />
+                            </View>
+                          ) : null;
                         const shown = focused ? setValues(i) : set;
+                        if (highlight) {
+                          const weight = weightText(shown.weight);
+                          return (
+                            <View
+                              key={set.id + '-summary'}
+                              style={[s.setRow, s.rawCurrent]}
+                            >
+                              <Text style={[s.rawNumber, { width: 44 }]}>
+                                {String(i + 1).padStart(2, '0')}
+                              </Text>
+                              <Text style={[s.rawNumber, s.flex]}>
+                                {weight
+                                  ? formatEntryNumber(locale, weight)
+                                  : '—'}
+                              </Text>
+                              <Text style={[s.rawNumber, s.flex]}>
+                                {shown.reps
+                                  ? formatEntryNumber(locale, shown.reps)
+                                  : '—'}
+                              </Text>
+                              {shown.otherSideReps !== undefined ? (
+                                <Text style={[s.rawNumber, s.flex]}>
+                                  {shown.otherSideReps
+                                    ? formatEntryNumber(
+                                        locale,
+                                        shown.otherSideReps,
+                                      )
+                                    : '—'}
+                                </Text>
+                              ) : null}
+                              <View style={{ width: 44 }} />
+                            </View>
+                          );
+                        }
                         return (
                           <View
                             key={set.id}
@@ -1199,10 +1422,12 @@ export function Workout({
                                 ? raw
                                   ? s.rawSet
                                   : s.activeSet
-                                : undefined
+                                : raw
+                                  ? s.rawTableRow
+                                  : undefined
                             }
                           >
-                            {focused ? (
+                            {focused && !raw ? (
                               <>
                                 <View style={s.activeSetHeader}>
                                   <Pressable
@@ -1224,31 +1449,7 @@ export function Workout({
                                       })}
                                     </Text>
                                   </Pressable>
-                                  {repeat &&
-                                  !set.dropSegments &&
-                                  !set.performedToFailure ? (
-                                    <View style={s.repeatAction}>
-                                      <AppButton
-                                        title={t('entry.repeat', {
-                                          summary: priorSummary!,
-                                        })}
-                                        secondary
-                                        presentation="text"
-                                        disabled={busy || !!pendingSet}
-                                        onPress={() =>
-                                          setRepeatProposal(
-                                            proposeSetRepeat(
-                                              session,
-                                              exercise,
-                                              set,
-                                              repeat,
-                                              repeatSource,
-                                            ),
-                                          )
-                                        }
-                                      />
-                                    </View>
-                                  ) : null}
+                                  {repeatAction}
                                 </View>
                                 <Text style={s.previous}>
                                   {priorSummary
@@ -1303,7 +1504,11 @@ export function Workout({
                                   accessibilityHint={t('workout.confirmHint')}
                                   onPress={() => remove(i)}
                                 >
-                                  <Text style={s.setNumber}>{i + 1}</Text>
+                                  <Text style={s.setNumber}>
+                                    {raw
+                                      ? String(i + 1).padStart(2, '0')
+                                      : i + 1}
+                                  </Text>
                                 </Pressable>
                               ) : null}
                               {[
@@ -1368,6 +1573,7 @@ export function Workout({
                                     done && s.completed,
                                     focused && s.activeSetCell,
                                     raw && focused && s.rawCell,
+                                    raw && !focused && s.rawPlain,
                                   ]}
                                   onPress={() =>
                                     setEditing({
@@ -1394,6 +1600,11 @@ export function Workout({
                                     }
                                     style={[
                                       s.valueText,
+                                      raw &&
+                                        !focused && {
+                                          fontWeight: '400',
+                                          fontSize: 16,
+                                        },
                                       raw &&
                                         focused &&
                                         cell.value !== '' &&
@@ -1427,6 +1638,7 @@ export function Workout({
                                     s.target,
                                     s.check,
                                     done && s.checked,
+                                    raw && s.rawPlain,
                                     pendingSet?.id === set.id && s.unsavedSet,
                                     (pressed || busy) && s.dim,
                                   ]}
@@ -1474,7 +1686,33 @@ export function Workout({
                                 }}
                               />
                             ) : null}
-                            {focused ? (
+                            {raw && focused ? (
+                              <View style={s.activeSetHeader}>
+                                <Text style={[s.sub, { flexShrink: 1 }]}>
+                                  {historical
+                                    ? t('entry.previous', {
+                                        summary: repeatSummary(historical),
+                                      })
+                                    : t('entry.noPrevious')}
+                                </Text>
+                                {repeatAction}
+                              </View>
+                            ) : null}
+                            {raw && focused ? (
+                              <View style={[s.setRow, s.rawTableRow]}>
+                                <Text style={[s.rawColumn, { width: 44 }]}>
+                                  №
+                                </Text>
+                                <Text style={[s.rawColumn, s.flex]}>
+                                  {weightLabel}
+                                </Text>
+                                <Text style={[s.rawColumn, s.flex]}>
+                                  {t('entry.repsHeading')}
+                                </Text>
+                                <View style={{ width: 44 }} />
+                              </View>
+                            ) : null}
+                            {focused && !raw ? (
                               <AppButton
                                 title={
                                   pendingSet?.id === set.id
@@ -1495,6 +1733,29 @@ export function Workout({
                           </View>
                         );
                       })}
+                    {raw && nextSet >= 0 ? (
+                      <AppButton
+                        forward
+                        title={
+                          pendingSet?.id === exercise.sets[nextSet].id
+                            ? '!'
+                            : t('entry.saveSet')
+                        }
+                        accessibilityLabel={t('workout.completeNamed', {
+                          index: nextSet + 1,
+                        })}
+                        checked={false}
+                        disabled={
+                          busy ||
+                          !entryIsValid(setValues(nextSet), exercise.libraryId)
+                        }
+                        onPress={() =>
+                          toggle(nextSet, index, setValues(nextSet))
+                        }
+                      />
+                    ) : null}
+                    {raw ? setOptions : null}
+                    {raw ? exerciseTools : null}
                     <AppButton
                       title={t('workout.addSet')}
                       secondary

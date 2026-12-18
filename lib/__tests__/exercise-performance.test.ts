@@ -1,3 +1,4 @@
+import { weeklyLoads, windowStart } from '../raw-load-trend';
 import {
   listPerformanceExercises,
   projectExercisePerformance,
@@ -244,4 +245,30 @@ describe('exercise-specific logged performance', () => {
       [{ id: 'done', weight: 42, reps: 6 }],
     );
   });
+});
+
+it('uses the maximum completed load in each seven-day bucket and keeps missing weeks empty', () => {
+  const now = at(23);
+  const first = windowStart(now, 4);
+  const second = windowStart(now, 3);
+  const sessions = [first - 1, first, second - 1, second, now, now + 1].map(
+    (time, i) =>
+      workout(String(i), time, 'bench', 'Bench', [
+        savedSet('a', String([200, 60, 65, 75, 80, 170][i]), '8', time - 1),
+        { id: 'b', weight: '185', reps: '7' },
+      ]),
+  );
+  const entries = projectExercisePerformance(
+    sessions,
+    'ALL',
+    now,
+    'canonical:barbell-bench-press',
+  );
+  expect(weeklyLoads(entries, now, 4).map((b) => b.weight)).toEqual([
+    65,
+    75,
+    undefined,
+    80,
+  ]);
+  expect(weeklyLoads(entries, now, 8)).toHaveLength(8);
 });

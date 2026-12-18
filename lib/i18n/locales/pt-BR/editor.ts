@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'Capa do treino',
+  'raw.photo': 'Escolher foto',
+  'raw.buttons': 'Botões',
+  'raw.accent': 'Cor de destaque',
+  'raw.gym': 'Academia',
   'quick.title': 'Entrada rápida por texto',
   'quick.hint': 'Informe peso, unidade e repetições. Exemplo {{example}}',
   'quick.error':

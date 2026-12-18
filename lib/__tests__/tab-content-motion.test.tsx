@@ -61,18 +61,19 @@ it.each([
       expect(scene('workout').props.style.at(-1)).toBe(false);
       expect(scene('workout').props.pointerEvents).toBe('none');
       expect(scene('progress').props.pointerEvents).toBe('auto');
+      const staleFinish = finish!;
       act(() => {
         expect(navigation.press('home')).toBe(false);
         expect(navigation.press('home')).toBe(true);
         expect(navigation.press('workout')).toBe(false);
         expect(navigation.press('workout')).toBe(true);
       });
-      expect(navigation!.active).toBe('progress');
-      act(() => finish!(true));
+      expect(navigation!.active).toBe('workout');
+      act(() => staleFinish(true));
       expect(navigation!.active).toBe('workout');
       expect(navigation!.transition).toMatchObject({
-        from: 'progress',
-        offset: -forward,
+        from: 'home',
+        offset: forward,
       });
       act(() => onMotionChange!(true));
       expect(navigation!.transition).toBeUndefined();

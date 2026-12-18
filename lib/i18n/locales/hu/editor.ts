@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'Edzés borítóképe',
+  'raw.photo': 'Fotó kiválasztása',
+  'raw.buttons': 'Gombok',
+  'raw.accent': 'Kiemelőszín',
+  'raw.gym': 'Edzőterem',
   'quick.title': 'Gyors szöveges bevitel',
   'quick.hint':
     'Add meg a súlyt, a mértékegységet és az ismétléseket. Példa: {{example}}',

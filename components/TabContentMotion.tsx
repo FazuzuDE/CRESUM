@@ -23,7 +23,7 @@ import Animated, {
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { BrandHeader, HeaderBackdropProvided } from './BrandHeader';
 import { scheduleOnRN } from 'react-native-worklets';
-import { useAppColors } from './AppThemeProvider';
+import { useAppColors, useAppTheme } from './AppThemeProvider';
 import { useLayoutDirection } from './LayoutDirectionContext';
 import { useReducedMotionPreference } from './useReducedMotionPreference';
 import { dockTabs, type DockTab } from './Dock';
@@ -48,7 +48,7 @@ export function useTabNavigation(initial: DockTab) {
   const reduced = useReducedMotionPreference();
   const [navigation, setNavigation] = useState<Navigation>({ active: initial });
   const current = useRef(navigation);
-  const pending = useRef<DockTab | undefined>(undefined);
+
   const sequence = useRef(0);
   const preferences = useRef({ direction, reduced });
   const [headerHeight, setHeaderHeight] = useState<number>();
@@ -60,12 +60,8 @@ export function useTabNavigation(initial: DockTab) {
   const select = useCallback((next: DockTab, animate = false) => {
     const { active, transition } = current.current;
     const { direction, reduced } = preferences.current;
-    // Finish the visible handoff before starting the most recent dock request.
-    if (animate && !reduced && transition) {
-      pending.current = next === active ? undefined : next;
-      return;
-    }
-    pending.current = undefined;
+    // Supersede an in-flight slide immediately. The sequence check below
+    // ignores completion callbacks from an interrupted animation.
     if (next === active && !transition) return;
 
     const delta =
@@ -88,24 +84,17 @@ export function useTabNavigation(initial: DockTab) {
   }, []);
 
   const press = (next: DockTab) => {
-    // A second tap can arrive before a queued tab has been shown.
-    if (next === (pending.current ?? current.current.active)) return true;
+    if (next === current.current.active) return true;
     select(next, true);
     return false;
   };
 
-  const complete = useCallback(
-    (id: number) => {
-      if (current.current.transition?.id !== id) return;
-      const { active } = current.current;
-      const next = pending.current ?? active;
-      current.current = { active };
-      pending.current = undefined;
-      if (next !== active) select(next, true);
-      else setNavigation(current.current);
-    },
-    [select],
-  );
+  const complete = useCallback((id: number) => {
+    if (current.current.transition?.id !== id) return;
+    const { active } = current.current;
+    current.current = { active };
+    setNavigation(current.current);
+  }, []);
 
   const { transition } = navigation;
   useLayoutEffect(() => {
@@ -116,7 +105,7 @@ export function useTabNavigation(initial: DockTab) {
       return;
     }
     progress.set(
-      withTiming(1, { duration: 230 }, (finished) => {
+      withTiming(1, { duration: 185 }, (finished) => {
         'worklet';
         if (finished) scheduleOnRN(complete, id);
       }),
@@ -139,18 +128,23 @@ export function TabScene({
   children: ReactNode;
 }) {
   const colors = useAppColors();
+  const raw = useAppTheme().palette === 'raw';
   const selected = name === active;
   const visible = selected || name === transition?.from;
   const entering = selected ? transition : undefined;
   const progress = entering?.progress;
   const { width } = useWindowDimensions();
   const travel = Math.sign(entering?.offset ?? 0) * width;
+  // Raw has no shared masthead. Use one native slide, without a moving mask
+  // counter-translated against the scrolling view.
   const reveal = useAnimatedStyle(() => ({
     transform: [{ translateX: travel * (1 - (progress?.get() ?? 1)) }],
   }));
   // Counter the moving clip so the fixed header never slides with its edge.
   const fixed = useAnimatedStyle(() => ({
-    transform: [{ translateX: -travel * (1 - (progress?.get() ?? 1)) }],
+    transform: [
+      { translateX: raw ? 0 : -travel * (1 - (progress?.get() ?? 1)) },
+    ],
   }));
   return (
     <View
@@ -166,7 +160,11 @@ export function TabScene({
       importantForAccessibility={selected ? 'auto' : 'no-hide-descendants'}
     >
       <TabContentLayout.Provider
-        value={{ transition: entering, headerHeight, visible }}
+        value={{
+          transition: raw ? undefined : entering,
+          headerHeight,
+          visible,
+        }}
       >
         <Animated.View style={[styles.clip, reveal]}>
           <Animated.View

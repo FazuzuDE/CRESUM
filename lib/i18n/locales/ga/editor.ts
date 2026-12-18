@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'Clúdach na traenála',
+  'raw.photo': 'Roghnaigh grianghraf',
+  'raw.buttons': 'Cnaipí',
+  'raw.accent': 'Dath aibhsithe',
+  'raw.gym': 'Giomnáisiam',
   'quick.title': 'Iontráil thapa téacs',
   'quick.hint':
     'Iontráil an meáchan, an t-aonad agus na hathrá. Sampla: {{example}}',

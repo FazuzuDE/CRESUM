@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'Обкладинка тренування',
+  'raw.photo': 'Вибрати фото',
+  'raw.buttons': 'Кнопки',
+  'raw.accent': 'Колір акцентів',
+  'raw.gym': 'Зал',
   'quick.title': 'Швидке введення рядком',
   'quick.hint': 'Введіть вагу, одиницю й повторення. Приклад {{example}}',
   'quick.error':

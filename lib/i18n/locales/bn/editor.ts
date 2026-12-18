@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'ওয়ার্কআউটের কভার',
+  'raw.photo': 'ছবি বেছে নিন',
+  'raw.buttons': 'বোতাম',
+  'raw.accent': 'হাইলাইটের রং',
+  'raw.gym': 'জিম',
   'quick.title': 'দ্রুত টেক্সট এন্ট্রি',
   'quick.hint': 'ওজন, একক ও পুনরাবৃত্তি লিখুন। উদাহরণ {{example}}',
   'quick.error':

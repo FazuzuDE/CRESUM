@@ -213,9 +213,9 @@ it.each([
         expect(
           view.root.findAllByProps({ testID: 'home-raw-hero' }).length,
         ).toBeGreaterThan(0);
-        expect(view.root.findAllByProps({ testID: 'raw-cover' })).toHaveLength(
-          0,
-        );
+        expect(
+          view.root.findAllByProps({ testID: 'raw-cover' }).length,
+        ).toBeGreaterThan(0);
       }
       if (design === 'bca') {
         const hero = view.root.findAllByProps({ testID: 'home-bca-hero' })[0];

@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'Forsíðumynd æfingar',
+  'raw.photo': 'Velja mynd',
+  'raw.buttons': 'Hnappar',
+  'raw.accent': 'Áherslulitur',
+  'raw.gym': 'Ræktin',
   'quick.title': 'Flýtiskráning með texta',
   'quick.hint': 'Sláðu inn þyngd, einingu og endurtekningar. Dæmi: {{example}}',
   'quick.error':

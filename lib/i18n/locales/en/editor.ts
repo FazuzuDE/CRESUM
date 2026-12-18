@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'Workout cover',
+  'raw.photo': 'Choose photo',
+  'raw.buttons': 'Buttons',
+  'raw.accent': 'Accent color',
+  'raw.gym': 'Gym',
   'quick.title': 'Quick text entry',
   'quick.hint': 'Enter weight, unit and repetitions. Example {{example}}',
   'quick.error':

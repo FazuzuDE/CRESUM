@@ -1,3 +1,4 @@
+import { CoverThumbnail } from './WorkoutCover';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { workoutCompletionDay } from '@/lib/workout-time';
 import type { DeloadWeek } from '@/lib/training-programs/deload';
@@ -13,7 +14,7 @@ import {
   DirectionalIcon as Ionicons,
 } from '@/components/LayoutDirection';
 import { ExerciseStatistics } from './ExerciseStatistics';
-import { RawHero, RawWordmark } from './RawPerformance';
+import { RawHero, RawWordmark, useRawFace } from './RawPerformance';
 import { HomeRouteHero, type HomeHeroState } from './HomeRouteHero';
 import type { HomeDesign } from './useHomeDesign';
 import {
@@ -352,6 +353,8 @@ function TrainingWeekWidget({
   const { t, locale } = useLocalization();
   const { width } = useWindowDimensions();
   const [rowWidth, setRowWidth] = useState<number>();
+  const raw = useAppTheme().palette === 'raw';
+  const face = useRawFace(raw);
   const available = rowWidth ?? width - spacing.md * 4;
   const diameter = Math.min(
     44,
@@ -365,6 +368,85 @@ function TrainingWeekWidget({
   const circleSize = { width: diameter, height: diameter };
   const innerDiameter = Math.max(1, diameter - spacing.xs);
 
+  if (raw)
+    return (
+      <View style={{ gap: spacing.sm }}>
+        <View style={s.heroTop}>
+          <Text
+            accessibilityRole="header"
+            style={[s.section, { fontSize: 28, lineHeight: 40 }, face]}
+          >
+            {t('home.week')}
+          </Text>
+          <AppButton
+            presentation="text"
+            secondary
+            title={t('calendar.title')}
+            accessibilityLabel={t('home.openCalendar')}
+            onPress={() => onOpenCalendar()}
+          />
+        </View>
+        <View style={s.weekDays} testID="home-week-days">
+          {week.days.map((day) => {
+            const ink = day.isToday ? colors.background : colors.textPrimary;
+            return (
+              <Pressable
+                key={day.timestamp}
+                testID="home-week-marker-fill"
+                accessibilityRole="button"
+                accessibilityLabel={t(
+                  day.isToday ? 'home.dayToday' : 'home.day',
+                  {
+                    date: formatDate(locale, day.timestamp, {
+                      weekday: 'long',
+                      month: 'long',
+                      day: 'numeric',
+                    }),
+                    completed: t('home.completed', {
+                      count: day.completedCount,
+                    }),
+                  },
+                )}
+                style={[
+                  s.weekDay,
+                  {
+                    paddingVertical: spacing.sm,
+                    justifyContent: 'flex-start',
+                    gap: spacing.xxs,
+                    borderRadius: 10,
+                    backgroundColor: day.isToday
+                      ? colors.primary
+                      : 'transparent',
+                  },
+                ]}
+                onPress={() => onOpenCalendar(day.timestamp)}
+              >
+                <Text
+                  style={[s.dayLabel, { color: ink, fontWeight: '600' }]}
+                  numberOfLines={1}
+                  adjustsFontSizeToFit
+                >
+                  {formatDate(locale, day.timestamp, { weekday: 'short' })}
+                </Text>
+                <Text
+                  style={[
+                    s.dayNumber,
+                    { color: ink, fontSize: 19, fontWeight: '700' },
+                  ]}
+                >
+                  {day.dayOfMonth}
+                </Text>
+                {day.completedCount > 0 ? (
+                  <Ionicons name="checkmark" size={16} color={ink} />
+                ) : (
+                  <View style={{ height: 16 }} />
+                )}
+              </Pressable>
+            );
+          })}
+        </View>
+      </View>
+    );
   return (
     <GlassCard style={s.weekCard}>
       <View style={s.heroTop}>
@@ -506,6 +588,9 @@ function WorkoutTemplatesWidget({
         return (
           <GlassCard key={template.id}>
             <View style={s.quick}>
+              {template.coverId ? (
+                <CoverThumbnail coverId={template.coverId} />
+              ) : null}
               <View style={s.templateCopy}>
                 <Text style={s.templateName}>{name}</Text>
                 <Text style={s.sub}>{count}</Text>
@@ -937,11 +1022,28 @@ export function HomeDashboard({
   const content = {
     primary: raw ? (
       <RawHero
-        state={routeHero}
+        coverId={
+          activeWorkout
+            ? activeWorkout.coverId
+            : showResult
+              ? showResult.session.coverId
+              : freshRoute
+                ? undefined
+                : template?.coverId
+        }
+        state={{
+          ...routeHero,
+          action: activeWorkout
+            ? t('workout.continue')
+            : canPeek
+              ? t('templates.start')
+              : routeHero.action,
+          context: canPeek ? undefined : routeHero.context,
+        }}
         onAction={freshRoute ? onStartEmpty! : action}
         onPreview={canPeek ? openPreview : undefined}
         disabled={busy || Boolean(draft)}
-        compact={compact || !!activeWorkout}
+        compact={compact}
       />
     ) : isRoute ? (
       <HomeRouteHero
@@ -1063,7 +1165,7 @@ export function HomeDashboard({
       ]}
     >
       <AppScrollView
-        branded
+        branded={!raw}
         dockAware
         ref={attachRef}
         scrollEnabled={!dragging}
@@ -1086,19 +1188,93 @@ export function HomeDashboard({
             : [];
         })}
       >
-        <View style={[s.header, compact && s.compactHeader]}>
-          <View style={s.greetingRow}>
-            <View style={s.greetingCopy}>
-              <Text style={s.date}>
+        {raw ? (
+          <View>
+            <View style={s.greetingRow}>
+              <View style={{ flex: 1 }}>
+                <RawWordmark />
+              </View>
+              <Pressable
+                accessibilityRole="button"
+                accessibilityLabel={t('home.customize')}
+                disabled={editDisabled}
+                onPress={customize}
+                style={s.rawIcon}
+              >
+                <Ionicons
+                  name="grid-outline"
+                  size={22}
+                  color={colors.textPrimary}
+                />
+              </Pressable>
+              {onOpenProfile ? (
+                <Pressable
+                  accessibilityRole="button"
+                  accessibilityLabel={t('home.openProfile')}
+                  onPress={guardedProfile}
+                  style={s.rawIcon}
+                >
+                  <Ionicons
+                    name="menu-outline"
+                    size={26}
+                    color={colors.textPrimary}
+                  />
+                </Pressable>
+              ) : null}
+            </View>
+            <View style={s.greetingRow}>
+              <Text
+                style={[
+                  s.date,
+                  {
+                    fontSize: 12,
+                    letterSpacing: 1.2,
+                    textTransform: 'uppercase',
+                    fontWeight: '700',
+                    flex: 1,
+                    color: colors.textPrimary,
+                  },
+                ]}
+              >
                 {formatDate(locale, now, {
                   weekday: 'long',
                   day: 'numeric',
                   month: 'long',
                 })}
               </Text>
-              {raw ? (
-                <RawWordmark />
-              ) : (
+              <Pressable
+                accessibilityRole="button"
+                disabled={editDisabled || !!draft}
+                style={{ minHeight: 44, justifyContent: 'center' }}
+                onPress={() =>
+                  void homeLayout.save({
+                    ...layout,
+                    density: compact ? 'regular' : 'compact',
+                  })
+                }
+              >
+                <Text style={{ ...typography.body, color: colors.accentText }}>
+                  {t(compact ? 'home.densityRegular' : 'home.densityCompact')}
+                </Text>
+              </Pressable>
+            </View>
+            {homeLayout.saveError ? (
+              <Text accessibilityRole="alert" style={s.sub}>
+                {t('home.saveError')}
+              </Text>
+            ) : null}
+          </View>
+        ) : (
+          <View style={[s.header, compact && s.compactHeader]}>
+            <View style={s.greetingRow}>
+              <View style={s.greetingCopy}>
+                <Text style={s.date}>
+                  {formatDate(locale, now, {
+                    weekday: 'long',
+                    day: 'numeric',
+                    month: 'long',
+                  })}
+                </Text>
                 <Text style={s.title} accessibilityRole="header">
                   {isRoute
                     ? t('home.today')
@@ -1108,39 +1284,24 @@ export function HomeDashboard({
                         ? t('home.welcomeBack')
                         : t('home.welcome')}
                 </Text>
-              )}
+              </View>
+              {onOpenProfile ? (
+                <Pressable
+                  accessibilityRole="button"
+                  accessibilityLabel={t('home.openProfile')}
+                  onPress={guardedProfile}
+                  style={({ pressed }) => [s.avatar, pressed && s.pressed]}
+                >
+                  <Ionicons
+                    name="person-outline"
+                    size={22}
+                    color={colors.primary}
+                  />
+                </Pressable>
+              ) : null}
             </View>
-            {raw ? (
-              <Pressable
-                accessibilityRole="button"
-                accessibilityLabel={t('home.customize')}
-                disabled={editDisabled}
-                onPress={customize}
-                style={s.avatar}
-              >
-                <Ionicons
-                  name="grid-outline"
-                  size={22}
-                  color={colors.primary}
-                />
-              </Pressable>
-            ) : null}
-            {onOpenProfile ? (
-              <Pressable
-                accessibilityRole="button"
-                accessibilityLabel={t('home.openProfile')}
-                onPress={guardedProfile}
-                style={({ pressed }) => [s.avatar, pressed && s.pressed]}
-              >
-                <Ionicons
-                  name="person-outline"
-                  size={22}
-                  color={colors.primary}
-                />
-              </Pressable>
-            ) : null}
           </View>
-        </View>
+        )}
         {!raw ? (
           <AppButton
             title={t('home.customize')}
@@ -1637,6 +1798,12 @@ const useStyles = createThemedStyles((colors) => ({
   },
   header: { gap: spacing.xl, paddingVertical: spacing.sm },
   compactHeader: { gap: spacing.sm, paddingVertical: spacing.xxs },
+  rawIcon: {
+    width: 44,
+    height: 44,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
   greetingRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
   greetingCopy: { flex: 1, gap: spacing.xs },
   avatar: {

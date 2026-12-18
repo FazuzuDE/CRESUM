@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'ワークアウトのカバー',
+  'raw.photo': '写真を選択',
+  'raw.buttons': 'ボタン',
+  'raw.accent': 'アクセントカラー',
+  'raw.gym': 'ジム',
   'quick.title': 'テキストで簡単入力',
   'quick.hint': '重量、単位、回数を入力します。例 {{example}}',
   'quick.error':

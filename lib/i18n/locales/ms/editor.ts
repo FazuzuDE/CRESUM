@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'Kulit latihan',
+  'raw.photo': 'Pilih foto',
+  'raw.buttons': 'Butang',
+  'raw.accent': 'Warna penegasan',
+  'raw.gym': 'Gim',
   'quick.title': 'Input teks pantas',
   'quick.hint':
     'Masukkan berat, unit dan bilangan ulangan. Contoh: {{example}}',

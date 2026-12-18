@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'Sampul latihan',
+  'raw.photo': 'Pilih foto',
+  'raw.buttons': 'Tombol',
+  'raw.accent': 'Warna aksen',
+  'raw.gym': 'Gym',
   'quick.title': 'Entri teks cepat',
   'quick.hint': 'Masukkan beban, satuan, dan repetisi. Contoh {{example}}',
   'quick.error':

@@ -1,3 +1,4 @@
+import { coverFields } from './workout-cover';
 import { captureWorkoutTime } from './workout-time';
 import { workoutFragmentId } from './workout-fragment-id';
 import { nextSupersetSet } from './workout-supersets';
@@ -118,6 +119,7 @@ export const startWorkout = (
 ): WorkoutSession => ({
   ...(programSlot ? { programSlot: clone(programSlot) } : {}),
   id: idFactory(),
+  ...coverFields(template.coverId),
   templateId: template.id,
   name: template.name,
   startedAt: now,

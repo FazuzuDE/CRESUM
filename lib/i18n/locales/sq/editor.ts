@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'Kopertina e stërvitjes',
+  'raw.photo': 'Zgjidh fotografinë',
+  'raw.buttons': 'Butonat',
+  'raw.accent': 'Ngjyra e theksimit',
+  'raw.gym': 'Palestër',
   'quick.title': 'Futje e shpejtë me tekst',
   'quick.hint': 'Fut peshën, njësinë dhe përsëritjet. Shembull: {{example}}',
   'quick.error':

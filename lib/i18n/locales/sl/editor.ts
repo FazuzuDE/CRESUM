@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'Naslovnica vadbe',
+  'raw.photo': 'Izberi fotografijo',
+  'raw.buttons': 'Gumbi',
+  'raw.accent': 'Barva poudarka',
+  'raw.gym': 'Fitnes',
   'quick.title': 'Hiter vnos besedila',
   'quick.hint': 'Vnesi težo, mersko enoto in ponovitve. Primer: {{example}}',
   'quick.error':

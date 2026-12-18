@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'వ్యాయామ కవర్',
+  'raw.photo': 'ఫోటోను ఎంచుకోండి',
+  'raw.buttons': 'బటన్‌లు',
+  'raw.accent': 'హైలైట్ రంగు',
+  'raw.gym': 'జిమ్',
   'quick.title': 'త్వరిత టెక్స్ట్ నమోదు',
   'quick.hint': 'బరువు, ప్రమాణం, పునరావృతాలను నమోదు చేయండి. ఉదాహరణ {{example}}',
   'quick.error':

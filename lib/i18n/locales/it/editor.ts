@@ -1,4 +1,9 @@
 export default {
+  'raw.cover': 'Copertina allenamento',
+  'raw.photo': 'Scegli foto',
+  'raw.buttons': 'Pulsanti',
+  'raw.accent': 'Colore in risalto',
+  'raw.gym': 'Palestra',
   'quick.title': 'Inserimento rapido da testo',
   'quick.hint': 'Inserisci peso, unità e ripetizioni. Esempio {{example}}',
   'quick.error':

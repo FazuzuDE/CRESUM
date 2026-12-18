@@ -1,6 +1,35 @@
 import { createThemedStyles } from '@/components/AppThemeProvider';
 import { radius, spacing, tempoColors, typography } from '@/lib/theme';
 export const useWorkoutStyles = createThemedStyles((colors) => ({
+  rawTop: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
+  rawBack: {
+    minHeight: 44,
+    minWidth: 44,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  rawPlain: {
+    borderWidth: 0,
+    backgroundColor: colors.background,
+    borderRadius: 0,
+  },
+  rawColumn: {
+    ...typography.caption,
+    color: colors.textSecondary,
+    textAlign: 'center',
+  },
+  rawCurrent: {
+    minHeight: 48,
+    borderStartWidth: 3,
+    borderStartColor: colors.primary,
+    backgroundColor: colors.primaryTint,
+  },
+  rawNumber: { ...typography.body, color: colors.primary, textAlign: 'center' },
+  rawTableRow: {
+    borderBottomWidth: 1,
+    borderColor: colors.separator,
+    paddingVertical: 0,
+  },
   rawStep: {
     flex: 1,
     minHeight: 44,
@@ -14,7 +43,7 @@ export const useWorkoutStyles = createThemedStyles((colors) => ({
     backgroundColor: colors.surfaceSubtle,
     marginBottom: spacing.sm,
   },
-  rawFill: { height: '100%', backgroundColor: colors.primary },
+
   rawExercise: {
     padding: 0,
     backgroundColor: colors.background,
@@ -23,13 +52,15 @@ export const useWorkoutStyles = createThemedStyles((colors) => ({
     gap: spacing.xs,
   },
   rawSet: { gap: spacing.sm, paddingVertical: spacing.sm },
-  rawHeading: { fontSize: 32, lineHeight: 46 },
+  rawHeading: { fontSize: 38, lineHeight: 53 },
   rawCell: {
-    minHeight: 108,
+    borderWidth: 0,
+    borderRadius: radius.md,
+    minHeight: 134,
     backgroundColor: colors.surface,
     paddingVertical: spacing.sm,
   },
-  rawValue: { fontSize: 54, lineHeight: 76, fontWeight: '800' },
+  rawValue: { fontSize: 70, lineHeight: 94, fontWeight: '800' },
   rawRest: {
     gap: spacing.sm,
     padding: spacing.md,
