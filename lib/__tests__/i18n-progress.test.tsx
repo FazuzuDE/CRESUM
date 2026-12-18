@@ -513,6 +513,7 @@ it('uses localized four- and eight-week controls and empty chart text on languag
       ['pl', '4 tygodnie', '8 tygodni'],
       ['ar', '٤ أسابيع', '٨ أسابيع'],
       ['de', '4 Wochen', '8 Wochen'],
+      ['fil', '4 na linggo', '8 na linggo'],
       ['en', '4 weeks', '8 weeks'],
     ] as const) {
       await act(async () => {

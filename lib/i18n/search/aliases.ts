@@ -18,6 +18,7 @@ import ka from './ka';
 import hy from './hy';
 import az from './az';
 import af from './af';
+import fil from './fil';
 import he from './he';
 import kk from './kk';
 import is from './is';
@@ -94,6 +95,7 @@ export const searchAliases: Record<AppLocale, SearchAliasCatalog> = {
   hy,
   az,
   af,
+  fil,
   he,
   kk,
   is,

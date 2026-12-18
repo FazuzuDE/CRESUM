@@ -42,6 +42,12 @@ export const localeRegistry = {
     direction: 'ltr',
     released: false,
   },
+  fil: {
+    flag: '🇵🇭',
+    nativeName: 'Filipino',
+    direction: 'ltr',
+    released: false,
+  },
   ur: { flag: '🇵🇰', nativeName: 'اردو', direction: 'rtl', released: false },
   th: { flag: '🇹🇭', nativeName: 'ไทย', direction: 'ltr', released: false },
   sv: {
@@ -232,6 +238,12 @@ export function resolveLocale(
       return tag.toLowerCase() === 'pt-pt' ? 'pt-PT' : 'pt-BR';
     if (language === 'no') return 'nb';
     if (language === 'iw') return 'he';
+    if (language === 'fil' || language === 'tl') {
+      const explicitScript = tag.toLowerCase().split('-')[1];
+      if (/^[a-z]{4}$/.test(explicitScript ?? '') && explicitScript !== 'latn')
+        continue;
+      return 'fil';
+    }
     if (language === 'zh') {
       const parts = tag.toLowerCase().split('-');
       if (parts.includes('hans')) return 'zh-Hans';
