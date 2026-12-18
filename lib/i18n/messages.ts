@@ -530,6 +530,20 @@ import filProgress from './locales/fil/progress';
 import filSharing from './locales/fil/sharing';
 import filTechniqueContent from './locales/fil/technique-content';
 import filWorkout from './locales/fil/workout';
+import euCatalog from './locales/eu/catalog';
+import euCommon from './locales/eu/common';
+import euEditor from './locales/eu/editor';
+import euEquipment from './locales/eu/equipment';
+import euHistory from './locales/eu/history';
+import euHome from './locales/eu/home';
+import euLibrary from './locales/eu/library';
+import euOnboarding from './locales/eu/onboarding';
+import euProfile from './locales/eu/profile';
+import euProgramTechnique from './locales/eu/program-technique';
+import euProgress from './locales/eu/progress';
+import euSharing from './locales/eu/sharing';
+import euTechniqueContent from './locales/eu/technique-content';
+import euWorkout from './locales/eu/workout';
 import kaCatalog from './locales/ka/catalog';
 import kaCommon from './locales/ka/common';
 import kaEditor from './locales/ka/editor';
@@ -1516,6 +1530,22 @@ const fil = {
   ...filTechniqueContent,
   ...filWorkout,
 };
+const eu = {
+  ...euCatalog,
+  ...euCommon,
+  ...euEditor,
+  ...euEquipment,
+  ...euHistory,
+  ...euHome,
+  ...euLibrary,
+  ...euOnboarding,
+  ...euProfile,
+  ...euProgramTechnique,
+  ...euProgress,
+  ...euSharing,
+  ...euTechniqueContent,
+  ...euWorkout,
+};
 const ka = {
   ...kaCatalog,
   ...kaCommon,
@@ -1728,6 +1758,7 @@ export const catalogs = {
   az,
   af,
   fil,
+  eu,
   ka,
   uz,
   ga,

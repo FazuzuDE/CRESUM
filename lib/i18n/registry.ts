@@ -48,6 +48,7 @@ export const localeRegistry = {
     direction: 'ltr',
     released: false,
   },
+  eu: { flag: '🌐', nativeName: 'Euskara', direction: 'ltr', released: false },
   ur: { flag: '🇵🇰', nativeName: 'اردو', direction: 'rtl', released: false },
   th: { flag: '🇹🇭', nativeName: 'ไทย', direction: 'ltr', released: false },
   sv: {
