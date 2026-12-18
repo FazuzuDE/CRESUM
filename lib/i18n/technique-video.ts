@@ -38,6 +38,7 @@ export const techniqueVideoLabel = {
   ka: 'სავარჯიშოს შესრულების ვიდეო',
   hy: 'Վարժության կատարման տեխնիկայի տեսանյութ',
   az: 'Hərəkətin icra texnikası videosu',
+  af: 'Video oor oefentegniek',
   he: 'סרטון טכניקת התרגיל',
   kk: 'Жаттығуды орындау техникасының бейнесі',
   is: 'Myndskeið um framkvæmd æfingar',

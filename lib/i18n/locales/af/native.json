@@ -1,0 +1,5 @@
+{
+  "ios": {
+    "NSCameraUsageDescription": "CRESUM gebruik jou kamera om QR-kodes vir oefenplanne te skandeer."
+  }
+}

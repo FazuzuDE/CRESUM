@@ -36,6 +36,12 @@ export const localeRegistry = {
     released: false,
   },
   te: { flag: '🇮🇳', nativeName: 'తెలుగు', direction: 'ltr', released: false },
+  af: {
+    flag: '🇿🇦',
+    nativeName: 'Afrikaans',
+    direction: 'ltr',
+    released: false,
+  },
   ur: { flag: '🇵🇰', nativeName: 'اردو', direction: 'rtl', released: false },
   th: { flag: '🇹🇭', nativeName: 'ไทย', direction: 'ltr', released: false },
   sv: {
