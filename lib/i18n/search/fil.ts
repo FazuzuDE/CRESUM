@@ -318,10 +318,12 @@ export default {
     'standing-leg-curl': [
       'nakatayong hamstring curl',
       'leg curl sa makina habang nakatayo',
+      'pagbaluktot ng tuhod sa leg curl habang nakatayo',
     ],
     'glute-ham-raise': [
       'glute ham raise sa GHD',
       'hamstring raise sa glute ham developer',
+      'GHD hamstring raise',
     ],
     'barbell-romanian-deadlift': [
       'barbell RDL na nakatayo sa simula',
@@ -436,6 +438,9 @@ export default {
     'rotary-torso': [
       'torso rotation sa makina',
       'pag-ikot ng katawan sa rotary torso',
+      'nakaupong pag-ikot ng katawan sa makina',
+      'torso twist machine na nakaupo',
+      'seated rotary torso sa gym',
     ],
     'selectorized-preacher-curl': [
       'preacher curl sa weight stack machine',
@@ -453,6 +458,9 @@ export default {
     'machine-seated-back-extension': [
       'nakaupong lumbar extension machine',
       'back extension sa makinang may sandalan',
+      'seated lower back extension sa makina',
+      'pag-unat ng likod sa nakaupong makina',
+      'seated lumbar press para sa ibabang likod',
     ],
     'roller-reverse-hyperextension': [
       'reverse hyper na may roller',
