@@ -72,6 +72,7 @@
       "az": "./lib/i18n/locales/az/native.json",
       "af": "./lib/i18n/locales/af/native.json",
       "fil": "./lib/i18n/locales/fil/native.json",
+      "eu": "./lib/i18n/locales/eu/native.json",
       "he": "./lib/i18n/locales/he/native.json",
       "kk": "./lib/i18n/locales/kk/native.json",
       "be": "./lib/i18n/locales/be/native.json",

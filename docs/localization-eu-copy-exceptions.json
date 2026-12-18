@@ -1,0 +1,38 @@
+{
+  "sharing.weight": {
+    "text": "{{weight}} kg",
+    "reason": "Language-neutral SI unit, placeholders or mathematical separators."
+  },
+  "conflict.setValue": {
+    "text": "{{weight}} kg × {{reps}} · {{status}}",
+    "reason": "Language-neutral SI unit, placeholders or mathematical separators."
+  },
+  "conflict.setValueBoth": {
+    "text": "{{weight}} kg × {{reps}} / {{other}} · {{status}}",
+    "reason": "Language-neutral SI unit, placeholders or mathematical separators."
+  },
+  "progress.kg": {
+    "text": "kg",
+    "reason": "Language-neutral SI unit, placeholders or mathematical separators."
+  },
+  "home.tonnes": {
+    "text": "{{value}} t",
+    "reason": "Language-neutral SI unit, placeholders or mathematical separators."
+  },
+  "onboarding.cm": {
+    "text": "cm",
+    "reason": "Language-neutral SI unit, placeholders or mathematical separators."
+  },
+  "onboarding.kg": {
+    "text": "kg",
+    "reason": "Language-neutral SI unit, placeholders or mathematical separators."
+  },
+  "catalog.exercise.dead-bug": {
+    "text": "Dead bug",
+    "reason": "International exercise name retained in the Basque strength-training interface; Basque instruction text is translated."
+  },
+  "catalog.exercise.bird-dog": {
+    "text": "Bird dog",
+    "reason": "International exercise name retained in the Basque strength-training interface; Basque instruction text is translated."
+  }
+}

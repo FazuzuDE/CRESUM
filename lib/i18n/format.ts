@@ -1,4 +1,10 @@
 import {
+  formatBasqueDateFallback,
+  formatBasqueNumberFallback,
+  needsBasqueDateFallback,
+  needsBasqueNumberFallback,
+} from './basque-formats';
+import {
   formatUzbekDateFallback,
   formatUzbekNumberFallback,
   needsUzbekDateFallback,
@@ -77,6 +83,7 @@ export function formatLocaleTag(locale: AppLocale) {
   if (locale === 'az') return azerbaijaniLocaleTag;
   if (locale === 'af') return 'af-ZA';
   if (locale === 'fil') return 'fil-PH';
+  if (locale === 'eu') return 'eu-ES';
   if (locale === 'sr-Cyrl' || locale === 'sr-Latn') return locale + '-RS';
   if (locale === 'lv') return 'lv-LV';
   if (locale === 'kk') return 'kk-KZ';
@@ -116,6 +123,8 @@ export function formatNumber(
   value: number,
   options?: Intl.NumberFormatOptions,
 ): string {
+  if (locale === 'eu' && needsBasqueNumberFallback())
+    return formatBasqueNumberFallback(value, options);
   if (locale === 'uz' && needsUzbekNumberFallback())
     return formatUzbekNumberFallback(value, options);
   if (locale === 'hy' && needsArmenianNumberFallback())
@@ -142,6 +151,8 @@ export function formatDate(
   epochMs: number,
   options?: Intl.DateTimeFormatOptions,
 ): string {
+  if (locale === 'eu' && needsBasqueDateFallback())
+    return formatBasqueDateFallback(new Date(epochMs), options);
   if (locale === 'uz' && needsUzbekDateFallback())
     return formatUzbekDateFallback(new Date(epochMs), options);
   if (locale === 'hy' && needsArmenianDateFallback())
