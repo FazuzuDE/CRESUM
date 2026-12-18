@@ -32,6 +32,10 @@ import {
   formatArmenianDateFallback,
   needsArmenianDateFallback,
 } from './i18n/armenian-formats';
+import {
+  formatAzerbaijaniDateFallback,
+  needsAzerbaijaniDateFallback,
+} from './i18n/azerbaijani-formats';
 
 /** Local calendar dates; never use Date's special 1900 offset for years 1–99. */
 export function calendarTime(year: number, month: number, day: number) {
@@ -58,6 +62,10 @@ export function projectDatePicker(
     locale !== undefined &&
     /^hy(?:-armn)?(?:-[a-z]{2}|-\d{3})?$/i.test(locale) &&
     needsArmenianDateFallback();
+  const useAzerbaijaniFallback =
+    locale !== undefined &&
+    /^az(?:-latn)?(?:-[a-z]{2}|-\d{3})?$/i.test(locale) &&
+    needsAzerbaijaniDateFallback();
   const useGeorgianFallback =
     locale !== undefined &&
     /^ka(?:-geor)?(?:-[a-z]{2}|-\d{3})?$/i.test(locale) &&
@@ -80,6 +88,8 @@ export function projectDatePicker(
         const date = new Date(2000, i, 1);
         if (useArmenianFallback)
           return formatArmenianDateFallback(date, { month: 'long' });
+        if (useAzerbaijaniFallback)
+          return formatAzerbaijaniDateFallback(date, { month: 'long' });
         if (useGeorgianFallback)
           return formatGeorgianDateFallback(date, { month: 'long' });
         if (useIrishFallback)

@@ -76,7 +76,8 @@ export function createTranslator(
     locale === 'be' ||
     locale === 'kk' ||
     locale === 'uz' ||
-    locale === 'ka'
+    locale === 'ka' ||
+    locale === 'az'
   )
     engine.services.formatter?.addCached(
       'number',

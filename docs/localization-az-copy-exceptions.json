@@ -1,0 +1,82 @@
+{
+  "catalog.exercise.plank": {
+    "text": "Plank",
+    "reason": "Established exercise name retained in Azerbaijani."
+  },
+  "common.setCount.one": {
+    "text": "{{count, number}} set",
+    "reason": "Azerbaijani fitness term “set”; numeric placeholders carry no English copy."
+  },
+  "common.setCount.other": {
+    "text": "{{count, number}} set",
+    "reason": "Azerbaijani fitness term “set”; numeric placeholders carry no English copy."
+  },
+  "editor.setCount.one": {
+    "text": "{{count, number}} set",
+    "reason": "Azerbaijani fitness term “set”; numeric placeholders carry no English copy."
+  },
+  "editor.setCount.other": {
+    "text": "{{count, number}} set",
+    "reason": "Azerbaijani fitness term “set”; numeric placeholders carry no English copy."
+  },
+  "history.set": {
+    "text": "Set {{index, number}} · {{weight}} {{weightUnit}} × {{reps}}",
+    "reason": "Azerbaijani fitness term “set”; numeric placeholders carry no English copy."
+  },
+  "home.tonnes": {
+    "text": "{{value}} t",
+    "reason": "International unit symbol."
+  },
+  "program.universal": {
+    "text": "Universal",
+    "reason": "Azerbaijani adjective spelled “universal”."
+  },
+  "conflict.set": {
+    "text": "Set {{number}}",
+    "reason": "Azerbaijani fitness term “set”; numeric placeholders carry no English copy."
+  },
+  "muscle.setRole": {
+    "text": "Set {{index, number}} · {{role}}",
+    "reason": "Azerbaijani fitness term “set”; numeric placeholders carry no English copy."
+  },
+  "sharing.sets.one": {
+    "text": "{{count}} set",
+    "reason": "Azerbaijani fitness term “set”; numeric placeholders carry no English copy."
+  },
+  "sharing.sets.other": {
+    "text": "{{count}} set",
+    "reason": "Azerbaijani fitness term “set”; numeric placeholders carry no English copy."
+  },
+  "guide.dead-bug.scope": {
+    "text": "Dead Bug",
+    "reason": "Established exercise name retained in Azerbaijani."
+  },
+  "guide.bird-dog.scope": {
+    "text": "Bird Dog",
+    "reason": "Established exercise name retained in Azerbaijani."
+  },
+  "workout.summary.one": {
+    "text": "{{completed}}/{{count}} set · {{volume}} {{weightUnit}}",
+    "reason": "Azerbaijani fitness term “set”; numeric placeholders carry no English copy."
+  },
+  "workout.summary.other": {
+    "text": "{{completed}}/{{count}} set · {{volume}} {{weightUnit}}",
+    "reason": "Azerbaijani fitness term “set”; numeric placeholders carry no English copy."
+  },
+  "workout.tableSet": {
+    "text": "SET",
+    "reason": "Azerbaijani fitness term “set”; numeric placeholders carry no English copy."
+  },
+  "workout.savedSummary.one": {
+    "text": "{{count, number}} set · {{volume}} {{weightUnit}} · {{time}}",
+    "reason": "Azerbaijani fitness term “set”; numeric placeholders carry no English copy."
+  },
+  "workout.savedSummary.other": {
+    "text": "{{count, number}} set · {{volume}} {{weightUnit}} · {{time}}",
+    "reason": "Azerbaijani fitness term “set”; numeric placeholders carry no English copy."
+  },
+  "entry.title": {
+    "text": "Set {{index}}",
+    "reason": "Azerbaijani fitness term “set”; numeric placeholders carry no English copy."
+  }
+}

@@ -488,6 +488,20 @@ import hyProgress from './locales/hy/progress';
 import hySharing from './locales/hy/sharing';
 import hyTechniqueContent from './locales/hy/technique-content';
 import hyWorkout from './locales/hy/workout';
+import azCatalog from './locales/az/catalog';
+import azCommon from './locales/az/common';
+import azEditor from './locales/az/editor';
+import azEquipment from './locales/az/equipment';
+import azHistory from './locales/az/history';
+import azHome from './locales/az/home';
+import azLibrary from './locales/az/library';
+import azOnboarding from './locales/az/onboarding';
+import azProfile from './locales/az/profile';
+import azProgramTechnique from './locales/az/program-technique';
+import azProgress from './locales/az/progress';
+import azSharing from './locales/az/sharing';
+import azTechniqueContent from './locales/az/technique-content';
+import azWorkout from './locales/az/workout';
 import kaCatalog from './locales/ka/catalog';
 import kaCommon from './locales/ka/common';
 import kaEditor from './locales/ka/editor';
@@ -1426,6 +1440,22 @@ const hy = {
   ...hyTechniqueContent,
   ...hyWorkout,
 };
+const az = {
+  ...azCatalog,
+  ...azCommon,
+  ...azEditor,
+  ...azEquipment,
+  ...azHistory,
+  ...azHome,
+  ...azLibrary,
+  ...azOnboarding,
+  ...azProfile,
+  ...azProgramTechnique,
+  ...azProgress,
+  ...azSharing,
+  ...azTechniqueContent,
+  ...azWorkout,
+};
 const ka = {
   ...kaCatalog,
   ...kaCommon,
@@ -1635,6 +1665,7 @@ export const catalogs = {
   lv,
   sq,
   hy,
+  az,
   ka,
   uz,
   ga,

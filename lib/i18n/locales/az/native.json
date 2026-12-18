@@ -1,0 +1,5 @@
+{
+  "ios": {
+    "NSCameraUsageDescription": "Məşq proqramlarının QR kodlarını oxumaq üçün CRESUM-a kameradan istifadə etməyə icazə ver."
+  }
+}
