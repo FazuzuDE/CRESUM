@@ -45,6 +45,7 @@ it('opens at the effective language, stages wheel choices, and saves only with D
     '🇪🇪  Eesti',
     '🇬🇧  English',
     '🇪🇸  Español',
+    '🇵🇭  Filipino',
     '🇫🇷  Français',
     '🇮🇪  Gaeilge',
     '🇭🇷  Hrvatski',

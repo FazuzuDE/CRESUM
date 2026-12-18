@@ -516,6 +516,20 @@ import afProgress from './locales/af/progress';
 import afSharing from './locales/af/sharing';
 import afTechniqueContent from './locales/af/technique-content';
 import afWorkout from './locales/af/workout';
+import filCatalog from './locales/fil/catalog';
+import filCommon from './locales/fil/common';
+import filEditor from './locales/fil/editor';
+import filEquipment from './locales/fil/equipment';
+import filHistory from './locales/fil/history';
+import filHome from './locales/fil/home';
+import filLibrary from './locales/fil/library';
+import filOnboarding from './locales/fil/onboarding';
+import filProfile from './locales/fil/profile';
+import filProgramTechnique from './locales/fil/program-technique';
+import filProgress from './locales/fil/progress';
+import filSharing from './locales/fil/sharing';
+import filTechniqueContent from './locales/fil/technique-content';
+import filWorkout from './locales/fil/workout';
 import kaCatalog from './locales/ka/catalog';
 import kaCommon from './locales/ka/common';
 import kaEditor from './locales/ka/editor';
@@ -1486,6 +1500,22 @@ const af = {
   ...afTechniqueContent,
   ...afWorkout,
 };
+const fil = {
+  ...filCatalog,
+  ...filCommon,
+  ...filEditor,
+  ...filEquipment,
+  ...filHistory,
+  ...filHome,
+  ...filLibrary,
+  ...filOnboarding,
+  ...filProfile,
+  ...filProgramTechnique,
+  ...filProgress,
+  ...filSharing,
+  ...filTechniqueContent,
+  ...filWorkout,
+};
 const ka = {
   ...kaCatalog,
   ...kaCommon,
@@ -1697,6 +1727,7 @@ export const catalogs = {
   hy,
   az,
   af,
+  fil,
   ka,
   uz,
   ga,

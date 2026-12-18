@@ -1,0 +1,402 @@
+{
+  "sharing.sets.one": {
+    "text": "{{count}} set",
+    "reason": "Compact Taglish gym term used consistently with the Filipino workout interface."
+  },
+  "sharing.sets.other": {
+    "text": "{{count}} set",
+    "reason": "Compact Taglish gym term used consistently with the Filipino workout interface."
+  },
+  "sharing.weight": {
+    "text": "{{weight}} kg",
+    "reason": "Language-neutral SI unit, placeholders or mathematical separators."
+  },
+  "csv.reps": {
+    "text": "{{reps}} reps",
+    "reason": "Compact Taglish gym term used consistently with the Filipino workout interface."
+  },
+  "account.cresum": {
+    "text": "CRESUM account",
+    "reason": "CRESUM brand name."
+  },
+  "account.email": {
+    "text": "Email address",
+    "reason": "Email is the established Filipino interface loanword."
+  },
+  "conflict.set": {
+    "text": "Set {{number}}",
+    "reason": "Compact Taglish gym term used consistently with the Filipino workout interface."
+  },
+  "conflict.setValue": {
+    "text": "{{weight}} kg × {{reps}} · {{status}}",
+    "reason": "Language-neutral SI unit, placeholders or mathematical separators."
+  },
+  "conflict.setValueBoth": {
+    "text": "{{weight}} kg × {{reps}} / {{other}} · {{status}}",
+    "reason": "Language-neutral SI unit, placeholders or mathematical separators."
+  },
+  "catalog.muscle.gluteus-maximus": {
+    "text": "Gluteus maximus",
+    "reason": "Standard anatomical or gym name; Filipino search alternatives cover the corresponding muscle group."
+  },
+  "catalog.muscle.external-obliques": {
+    "text": "External obliques",
+    "reason": "Standard anatomical or gym name; Filipino search alternatives cover the corresponding muscle group."
+  },
+  "catalog.muscle.infraspinatus": {
+    "text": "Infraspinatus",
+    "reason": "Standard anatomical or gym name; Filipino search alternatives cover the corresponding muscle group."
+  },
+  "catalog.muscle.gluteus-medius": {
+    "text": "Gluteus medius",
+    "reason": "Standard anatomical or gym name; Filipino search alternatives cover the corresponding muscle group."
+  },
+  "catalog.muscle.gluteus-minimus": {
+    "text": "Gluteus minimus",
+    "reason": "Standard anatomical or gym name; Filipino search alternatives cover the corresponding muscle group."
+  },
+  "catalog.muscle.tensor-fasciae-latae": {
+    "text": "Tensor fasciae latae",
+    "reason": "Standard anatomical or gym name; Filipino search alternatives cover the corresponding muscle group."
+  },
+  "progress.kg": {
+    "text": "kg",
+    "reason": "Language-neutral SI unit, placeholders or mathematical separators."
+  },
+  "common.setCount.one": {
+    "text": "{{count, number}} set",
+    "reason": "Compact Taglish gym term used consistently with the Filipino workout interface."
+  },
+  "common.setCount.other": {
+    "text": "{{count, number}} set",
+    "reason": "Compact Taglish gym term used consistently with the Filipino workout interface."
+  },
+  "catalog.exercise.vertical-leg-press": {
+    "text": "Vertical leg press",
+    "reason": "Established international exercise name used in Filipino gym logging; the technique and search alternatives are localized."
+  },
+  "catalog.exercise.upright-stationary-bike": {
+    "text": "Upright stationary bike",
+    "reason": "Established international exercise name used in Filipino gym logging; the technique and search alternatives are localized."
+  },
+  "catalog.exercise.pec-deck-fly": {
+    "text": "Pec deck fly",
+    "reason": "Established international exercise name used in Filipino gym logging; the technique and search alternatives are localized."
+  },
+  "catalog.exercise.push-up": {
+    "text": "Push-up",
+    "reason": "Established international exercise name used in Filipino gym logging; the technique and search alternatives are localized."
+  },
+  "catalog.exercise.seated-cable-row": {
+    "text": "Seated cable row",
+    "reason": "Established international exercise name used in Filipino gym logging; the technique and search alternatives are localized."
+  },
+  "catalog.exercise.lat-pulldown": {
+    "text": "Lat pulldown",
+    "reason": "Established international exercise name used in Filipino gym logging; the technique and search alternatives are localized."
+  },
+  "catalog.exercise.chin-up": {
+    "text": "Chin-up",
+    "reason": "Established international exercise name used in Filipino gym logging; the technique and search alternatives are localized."
+  },
+  "catalog.exercise.pull-up": {
+    "text": "Pull-up",
+    "reason": "Established international exercise name used in Filipino gym logging; the technique and search alternatives are localized."
+  },
+  "catalog.exercise.assisted-pull-up": {
+    "text": "Assisted pull-up",
+    "reason": "Established international exercise name used in Filipino gym logging; the technique and search alternatives are localized."
+  },
+  "catalog.exercise.reverse-pec-deck": {
+    "text": "Reverse pec deck",
+    "reason": "Established international exercise name used in Filipino gym logging; the technique and search alternatives are localized."
+  },
+  "catalog.exercise.hammer-curl": {
+    "text": "Hammer curl",
+    "reason": "Established international exercise name used in Filipino gym logging; the technique and search alternatives are localized."
+  },
+  "catalog.exercise.leg-press": {
+    "text": "Leg press",
+    "reason": "Established international exercise name used in Filipino gym logging; the technique and search alternatives are localized."
+  },
+  "catalog.exercise.goblet-squat": {
+    "text": "Goblet squat",
+    "reason": "Established international exercise name used in Filipino gym logging; the technique and search alternatives are localized."
+  },
+  "catalog.exercise.bulgarian-split-squat": {
+    "text": "Bulgarian split squat",
+    "reason": "Established international exercise name used in Filipino gym logging; the technique and search alternatives are localized."
+  },
+  "catalog.exercise.leg-extension": {
+    "text": "Leg extension",
+    "reason": "Established international exercise name used in Filipino gym logging; the technique and search alternatives are localized."
+  },
+  "catalog.exercise.kettlebell-swing": {
+    "text": "Kettlebell swing",
+    "reason": "Established international exercise name used in Filipino gym logging; the technique and search alternatives are localized."
+  },
+  "catalog.exercise.dead-bug": {
+    "text": "Dead bug",
+    "reason": "Established international exercise name used in Filipino gym logging; the technique and search alternatives are localized."
+  },
+  "catalog.exercise.bird-dog": {
+    "text": "Bird dog",
+    "reason": "Established international exercise name used in Filipino gym logging; the technique and search alternatives are localized."
+  },
+  "catalog.exercise.plank": {
+    "text": "Plank",
+    "reason": "Established international exercise name used in Filipino gym logging; the technique and search alternatives are localized."
+  },
+  "catalog.exercise.rotary-torso": {
+    "text": "Seated torso rotation",
+    "reason": "Established international exercise name used in Filipino gym logging; the technique and search alternatives are localized."
+  },
+  "catalog.exercise.standing-ski-erg": {
+    "text": "Standing SkiErg",
+    "reason": "Established international exercise name used in Filipino gym logging; the technique and search alternatives are localized."
+  },
+  "catalog.exercise.back-extension": {
+    "text": "Back extension",
+    "reason": "Established international exercise name used in Filipino gym logging; the technique and search alternatives are localized."
+  },
+  "catalog.muscle.lats": {
+    "text": "Lats",
+    "reason": "Standard anatomical or gym name; Filipino search alternatives cover the corresponding muscle group."
+  },
+  "catalog.muscle.traps": {
+    "text": "Traps",
+    "reason": "Standard anatomical or gym name; Filipino search alternatives cover the corresponding muscle group."
+  },
+  "catalog.muscle.biceps": {
+    "text": "Biceps",
+    "reason": "Standard anatomical or gym name; Filipino search alternatives cover the corresponding muscle group."
+  },
+  "catalog.muscle.triceps": {
+    "text": "Triceps",
+    "reason": "Standard anatomical or gym name; Filipino search alternatives cover the corresponding muscle group."
+  },
+  "catalog.muscle.forearms": {
+    "text": "Forearms",
+    "reason": "Standard anatomical or gym name; Filipino search alternatives cover the corresponding muscle group."
+  },
+  "catalog.muscle.abs": {
+    "text": "Abs",
+    "reason": "Standard anatomical or gym name; Filipino search alternatives cover the corresponding muscle group."
+  },
+  "catalog.muscle.glutes": {
+    "text": "Glutes",
+    "reason": "Standard anatomical or gym name; Filipino search alternatives cover the corresponding muscle group."
+  },
+  "catalog.muscle.quadriceps": {
+    "text": "Quadriceps",
+    "reason": "Standard anatomical or gym name; Filipino search alternatives cover the corresponding muscle group."
+  },
+  "catalog.muscle.hamstrings": {
+    "text": "Hamstrings",
+    "reason": "Standard anatomical or gym name; Filipino search alternatives cover the corresponding muscle group."
+  },
+  "catalog.muscle.adductors": {
+    "text": "Adductors",
+    "reason": "Standard anatomical or gym name; Filipino search alternatives cover the corresponding muscle group."
+  },
+  "catalog.equipment.barbell": {
+    "text": "Barbell",
+    "reason": "Established equipment name used in Filipino gyms; descriptive Filipino search alternatives are supplied."
+  },
+  "catalog.equipment.dumbbell": {
+    "text": "Dumbbell",
+    "reason": "Established equipment name used in Filipino gyms; descriptive Filipino search alternatives are supplied."
+  },
+  "catalog.equipment.bench": {
+    "text": "Bench",
+    "reason": "Established equipment name used in Filipino gyms; descriptive Filipino search alternatives are supplied."
+  },
+  "catalog.equipment.cable": {
+    "text": "Cable",
+    "reason": "Established equipment name used in Filipino gyms; descriptive Filipino search alternatives are supplied."
+  },
+  "catalog.equipment.smith-machine": {
+    "text": "Smith machine",
+    "reason": "Established equipment name used in Filipino gyms; descriptive Filipino search alternatives are supplied."
+  },
+  "catalog.equipment.elliptical-cross-trainer": {
+    "text": "Elliptical cross-trainer",
+    "reason": "Established equipment name used in Filipino gyms; descriptive Filipino search alternatives are supplied."
+  },
+  "catalog.equipment.treadmill-machine": {
+    "text": "Treadmill",
+    "reason": "Established equipment name used in Filipino gyms; descriptive Filipino search alternatives are supplied."
+  },
+  "catalog.equipment.rowing-machine": {
+    "text": "Rowing machine",
+    "reason": "Established equipment name used in Filipino gyms; descriptive Filipino search alternatives are supplied."
+  },
+  "catalog.equipment.glute-ham-developer": {
+    "text": "Glute-ham developer (GHD)",
+    "reason": "Established equipment name used in Filipino gyms; descriptive Filipino search alternatives are supplied."
+  },
+  "catalog.equipment.rotary-torso-machine": {
+    "text": "Rotary torso machine",
+    "reason": "Established equipment name used in Filipino gyms; descriptive Filipino search alternatives are supplied."
+  },
+  "catalog.equipment.selectorized-preacher-machine": {
+    "text": "Preacher curl machine",
+    "reason": "Established equipment name used in Filipino gyms; descriptive Filipino search alternatives are supplied."
+  },
+  "catalog.equipment.ski-erg-machine": {
+    "text": "Ski ergometer",
+    "reason": "Established equipment name used in Filipino gyms; descriptive Filipino search alternatives are supplied."
+  },
+  "catalog.equipment.recumbent-bike-machine": {
+    "text": "Recumbent exercise bike",
+    "reason": "Established equipment name used in Filipino gyms; descriptive Filipino search alternatives are supplied."
+  },
+  "catalog.equipment.seated-triceps-press-machine": {
+    "text": "Seated triceps press machine",
+    "reason": "Established equipment name used in Filipino gyms; descriptive Filipino search alternatives are supplied."
+  },
+  "catalog.equipment.pull-up-bar": {
+    "text": "Pull-up bar",
+    "reason": "Established equipment name used in Filipino gyms; descriptive Filipino search alternatives are supplied."
+  },
+  "catalog.equipment.preacher-curl-bench": {
+    "text": "Preacher curl bench",
+    "reason": "Established equipment name used in Filipino gyms; descriptive Filipino search alternatives are supplied."
+  },
+  "catalog.equipment.lateral-raise-machine": {
+    "text": "Lateral raise machine",
+    "reason": "Established equipment name used in Filipino gyms; descriptive Filipino search alternatives are supplied."
+  },
+  "catalog.equipment.parallel-dip-bars": {
+    "text": "Parallel dip bars",
+    "reason": "Established equipment name used in Filipino gyms; descriptive Filipino search alternatives are supplied."
+  },
+  "catalog.equipment.kettlebell": {
+    "text": "Kettlebell",
+    "reason": "Established equipment name used in Filipino gyms; descriptive Filipino search alternatives are supplied."
+  },
+  "catalog.equipment.ez-bar": {
+    "text": "EZ bar",
+    "reason": "Established equipment name used in Filipino gyms; descriptive Filipino search alternatives are supplied."
+  },
+  "catalog.equipment.ab-wheel": {
+    "text": "Ab wheel",
+    "reason": "Established equipment name used in Filipino gyms; descriptive Filipino search alternatives are supplied."
+  },
+  "catalog.equipment.resistance-band": {
+    "text": "Resistance band",
+    "reason": "Established equipment name used in Filipino gyms; descriptive Filipino search alternatives are supplied."
+  },
+  "catalog.equipment.convertible-pec-deck": {
+    "text": "Convertible pec deck",
+    "reason": "Established equipment name used in Filipino gyms; descriptive Filipino search alternatives are supplied."
+  },
+  "catalog.equipment.lever-belt-squat-machine": {
+    "text": "Lever belt squat machine",
+    "reason": "Established equipment name used in Filipino gyms; descriptive Filipino search alternatives are supplied."
+  },
+  "catalog.equipment.assisted-pull-up-station": {
+    "text": "Assisted pull-up machine",
+    "reason": "Established equipment name used in Filipino gyms; descriptive Filipino search alternatives are supplied."
+  },
+  "catalog.equipment.inclined-leg-press-machine": {
+    "text": "45° leg press machine",
+    "reason": "Established equipment name used in Filipino gyms; descriptive Filipino search alternatives are supplied."
+  },
+  "catalog.equipment.leg-extension-machine": {
+    "text": "Leg extension machine",
+    "reason": "Established equipment name used in Filipino gyms; descriptive Filipino search alternatives are supplied."
+  },
+  "catalog.equipment.upright-exercise-bike": {
+    "text": "Upright exercise bike",
+    "reason": "Established equipment name used in Filipino gyms; descriptive Filipino search alternatives are supplied."
+  },
+  "catalog.equipment.sissy-squat-station": {
+    "text": "Sissy squat station",
+    "reason": "Established equipment name used in Filipino gyms; descriptive Filipino search alternatives are supplied."
+  },
+  "catalog.equipment.roman-chair": {
+    "text": "Roman chair",
+    "reason": "Established equipment name used in Filipino gyms; descriptive Filipino search alternatives are supplied."
+  },
+  "catalog.equipment.assisted-dip-station": {
+    "text": "Assisted dip station",
+    "reason": "Established equipment name used in Filipino gyms; descriptive Filipino search alternatives are supplied."
+  },
+  "nav.workout": {
+    "text": "Workout",
+    "reason": "Compact Taglish gym term used consistently with the Filipino workout interface."
+  },
+  "workout.summary.one": {
+    "text": "{{completed}}/{{count}} set · {{volume}} {{weightUnit}}",
+    "reason": "Compact Taglish gym term used consistently with the Filipino workout interface."
+  },
+  "workout.summary.other": {
+    "text": "{{completed}}/{{count}} set · {{volume}} {{weightUnit}}",
+    "reason": "Compact Taglish gym term used consistently with the Filipino workout interface."
+  },
+  "workout.tableSet": {
+    "text": "SET",
+    "reason": "Compact Taglish gym term used consistently with the Filipino workout interface."
+  },
+  "workout.tableReps": {
+    "text": "REPS",
+    "reason": "Compact Taglish gym term used consistently with the Filipino workout interface."
+  },
+  "workout.savedSummary.one": {
+    "text": "{{count, number}} set · {{volume}} {{weightUnit}} · {{time}}",
+    "reason": "Compact Taglish gym term used consistently with the Filipino workout interface."
+  },
+  "workout.savedSummary.other": {
+    "text": "{{count, number}} set · {{volume}} {{weightUnit}} · {{time}}",
+    "reason": "Compact Taglish gym term used consistently with the Filipino workout interface."
+  },
+  "entry.phReps": {
+    "text": "Reps",
+    "reason": "Compact Taglish gym term used consistently with the Filipino workout interface."
+  },
+  "home.tonnes": {
+    "text": "{{value}} t",
+    "reason": "Language-neutral SI unit, placeholders or mathematical separators."
+  },
+  "home.workouts.one": {
+    "text": "{{count, number}} workout",
+    "reason": "Compact Taglish gym term used consistently with the Filipino workout interface."
+  },
+  "home.workouts.other": {
+    "text": "{{count, number}} workout",
+    "reason": "Compact Taglish gym term used consistently with the Filipino workout interface."
+  },
+  "history.set": {
+    "text": "Set {{index, number}} · {{weight}} {{weightUnit}} × {{reps}}",
+    "reason": "Compact Taglish gym term used consistently with the Filipino workout interface."
+  },
+  "onboarding.cm": {
+    "text": "cm",
+    "reason": "Language-neutral SI unit, placeholders or mathematical separators."
+  },
+  "onboarding.kg": {
+    "text": "kg",
+    "reason": "Language-neutral SI unit, placeholders or mathematical separators."
+  },
+  "onboarding.workouts.one": {
+    "text": "{{count, number}} workout",
+    "reason": "Compact Taglish gym term used consistently with the Filipino workout interface."
+  },
+  "onboarding.workouts.other": {
+    "text": "{{count, number}} workout",
+    "reason": "Compact Taglish gym term used consistently with the Filipino workout interface."
+  },
+  "raw.gym": {
+    "text": "Gym",
+    "reason": "Compact Taglish gym term used consistently with the Filipino workout interface."
+  },
+  "editor.setCount.one": {
+    "text": "{{count, number}} set",
+    "reason": "Compact Taglish gym term used consistently with the Filipino workout interface."
+  },
+  "editor.setCount.other": {
+    "text": "{{count, number}} set",
+    "reason": "Compact Taglish gym term used consistently with the Filipino workout interface."
+  }
+}

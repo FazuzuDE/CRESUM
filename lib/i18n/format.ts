@@ -76,6 +76,7 @@ export function formatLocaleTag(locale: AppLocale) {
   if (locale === 'hy') return armenianLocaleTag;
   if (locale === 'az') return azerbaijaniLocaleTag;
   if (locale === 'af') return 'af-ZA';
+  if (locale === 'fil') return 'fil-PH';
   if (locale === 'sr-Cyrl' || locale === 'sr-Latn') return locale + '-RS';
   if (locale === 'lv') return 'lv-LV';
   if (locale === 'kk') return 'kk-KZ';
