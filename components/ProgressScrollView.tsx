@@ -1,7 +1,12 @@
 import type { MetricId } from '@/lib/widget-metrics';
 import type { ProgressWidgetId } from '@/lib/widget-layout';
 import { useState } from 'react';
-import { View, type StyleProp, type ViewStyle } from 'react-native';
+import {
+  ActivityIndicator,
+  View,
+  type StyleProp,
+  type ViewStyle,
+} from 'react-native';
 import { AppScrollView } from './AppScrollView';
 
 import { metricTitle, type MetricData } from './MetricWidget';
@@ -135,17 +140,24 @@ function ProgressDashboard({
           />
         </View>
       ) : null}
-      <WidgetBoard
-        data={data}
-        layout={layout}
-        tiles={tiles}
-        onEdit={open}
-        disabled={busy || prefs.loadError || editing}
-        onLayout={(e) => setTop(e.nativeEvent.layout.y)}
-        onRowLayout={(id, y) =>
-          setOffsets((old) => (old[id] === y ? old : { ...old, [id]: y }))
-        }
-      />
+      {prefs.loading && !prefs.loadError ? (
+        <ActivityIndicator
+          color={colors.primary}
+          accessibilityLabel={t('common.loading')}
+        />
+      ) : (
+        <WidgetBoard
+          data={data}
+          layout={layout}
+          tiles={tiles}
+          onEdit={open}
+          disabled={busy || prefs.loadError || editing}
+          onLayout={(e) => setTop(e.nativeEvent.layout.y)}
+          onRowLayout={(id, y) =>
+            setOffsets((old) => (old[id] === y ? old : { ...old, [id]: y }))
+          }
+        />
+      )}
       {editing ? (
         <WidgetEditor
           data={data}

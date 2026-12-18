@@ -1,5 +1,20 @@
 # CRESUM Design System v1.0
 
+## 2026-12-18 — Approved mockups and visual acceptance
+
+Treat the approved mockup for each screen as the implementation reference.
+Compare app captures at matching viewport, scale and state with the reference.
+Check typography, spacing, images, control placement, pressed, loading, empty
+and error states, including the first frame after a tab change. Record
+differences and obtain approval for intentional design changes. Passing CI
+alone cannot establish visual acceptance. Preserve accessibility, RTL, Reduce
+Motion and larger text. Keep the existing Exercise Library Add buttons,
+including their design, feedback, selection and removal behavior.
+
+During navigation preserve the saved widget order from the first populated
+frame. Keep the outgoing screen visible through the directional transition.
+Repeated taps on the active tab still return to its root.
+
 ## 2026-12-17 — Raw Performance V2 and Home widget editing
 
 Raw Performance V2 uses warm ivory on graphite, a lime action color, two

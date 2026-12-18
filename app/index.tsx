@@ -100,6 +100,7 @@ import { DEFAULT_GLASS_TRANSPARENCY } from '@/components/GlassMaterial';
 import { useGlassTransparency } from '@/components/useGlassTransparency';
 import { DockSpace } from '@/components/DockSpace';
 import { AppButton } from '@/components/AppButton';
+import { DashboardViewport } from '@/components/DashboardViewport';
 import { HomeDashboard } from '@/components/HomeDashboard';
 import { ProfileSettings } from '@/components/ProfileSettings';
 import { Onboarding } from '@/components/Onboarding';
@@ -1199,11 +1200,21 @@ function AppContent({
       );
     }
   };
-  const archivedTemplateIds = new Set(
-    archivedPrograms.flatMap(({ templates }) => templates.map(({ id }) => id)),
+  const archivedTemplateIds = useMemo(
+    () =>
+      new Set(
+        archivedPrograms.flatMap(({ templates }) =>
+          templates.map(({ id }) => id),
+        ),
+      ),
+    [archivedPrograms],
   );
-  const programTemplateHidden = (id: string) =>
-    archivedTemplateIds.has(id) || (!programReady && id.startsWith('program-'));
+  const programTemplateHidden = useCallback(
+    (id: string) =>
+      archivedTemplateIds.has(id) ||
+      (!programReady && id.startsWith('program-')),
+    [archivedTemplateIds, programReady],
+  );
   const startTemplate = (template: Template) => {
     if (archiveOperation.current || programTemplateHidden(template.id)) return;
     if (data.activeWorkout) {
@@ -1295,10 +1306,14 @@ function AppContent({
       setHiddenBusy(false);
     }
   };
-  const visibleTemplates = data.templates.filter(
-    (template) =>
-      !hiddenBuiltInIds.includes(template.id) &&
-      !programTemplateHidden(template.id),
+  const visibleTemplates = useMemo(
+    () =>
+      data.templates.filter(
+        (template) =>
+          !hiddenBuiltInIds.includes(template.id) &&
+          !programTemplateHidden(template.id),
+      ),
+    [data.templates, hiddenBuiltInIds, programTemplateHidden],
   );
   const cloud = useHistorySync(account, store);
   const csvUndoBatch = useMemo(() => {
@@ -2096,11 +2111,13 @@ function AppContent({
               <Text style={s.sub}>{t(onboardingErrorKey)}</Text>
             </SafeAreaView>
           ) : null}
-          <View style={s.tabViewport}>
+          <DashboardViewport style={s.tabViewport} history={data.history}>
             {homeDesign.value === 'raw' ? null : (
               <TabHeaderMeasure onHeight={setHeaderHeight} />
             )}
-            {tab === 'home' || transition?.from === 'home' ? (
+            {homeDesign.value === 'raw' ||
+            tab === 'home' ||
+            transition?.from === 'home' ? (
               <TabScene
                 name="home"
                 key={`home-${tabReselections.home}`}
@@ -2256,7 +2273,9 @@ function AppContent({
                 />
               </TabScene>
             ) : null}
-            {tab === 'history' || transition?.from === 'history' ? (
+            {homeDesign.value === 'raw' ||
+            tab === 'history' ||
+            transition?.from === 'history' ? (
               <TabScene
                 name="history"
                 key={tabReselections.history}
@@ -2496,7 +2515,7 @@ function AppContent({
                 />
               )}
             </TabScene>
-          </View>
+          </DashboardViewport>
           <Dock
             active={tab}
             onChange={(next) => {

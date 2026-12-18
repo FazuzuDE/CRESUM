@@ -1,5 +1,25 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-18 — Raw Performance V2 follow-up sequence
+
+1. P0, this slice. Stabilize tab switches, saved dashboard order and covers.
+   Compare cold and warm Home → History → Progress → Home, rapid reversals,
+   reselection, slow storage and offline images on iOS and Android. Profile
+   dropped frames at supported 60/120 Hz with and without Reduce Motion.
+2. P0. Fix long session durations, overlapping actions and period translations.
+3. P0. Match the approved Workout mockup and add optional focus mode.
+4. P0. Direct widget editing with live previews and fixed grid sizes.
+5. P1. Improve library rows and discovery. Keep the existing Add button design
+   and interaction unchanged, including immediate selection and removal.
+6. P1. Home hierarchy and automatic workout covers with manual overrides.
+7. P1. Progress periods, sparse data and interactive charts.
+8. P1. History discovery, quick periods and workout comparison.
+9. P2. Appearance presets, individual colors and live preview.
+10. P0. Cross-theme visual review against approved mockups. Also apply the
+    visual acceptance rule to each relevant PR before sign-off.
+
+Items 2–10 are follow-ups. Physical performance and visual sign-off are pending.
+
 ## 2026-12-17 — Raw Performance V2 and Home widget editing
 
 First slice covers Home, Workout and Home widget editing. Verify on physical

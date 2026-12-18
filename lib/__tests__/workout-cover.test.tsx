@@ -2,6 +2,7 @@ import { Image } from 'react-native';
 import { isPressable } from './pressable';
 import {
   WorkoutCover,
+  prefetchWorkoutCovers,
   storePhoto,
   CoverPicker,
 } from '../../components/WorkoutCover';
@@ -113,5 +114,33 @@ it('falls back to the bundled image when a restored photo is missing', () => {
     expect(image().props.source).toEqual(require('../../assets/raw/grip.jpg'));
   } finally {
     act(() => view.unmount());
+  }
+});
+
+it('warms distinct bundled URLs only, without resolving a private photo or following input URLs', async () => {
+  const resolve = jest.spyOn(Image, 'resolveAssetSource').mockReturnValue({
+    uri: 'https://assets.example/cover.jpg',
+    width: 88,
+    height: 88,
+    scale: 1,
+  });
+  const prefetch = jest
+    .spyOn(Image, 'prefetch')
+    .mockRejectedValue(new Error('offline'));
+  try {
+    prefetchWorkoutCovers(['00000000-0000-4000-8000-000000000001.jpg']);
+    expect(resolve).not.toHaveBeenCalled();
+    prefetchWorkoutCovers([
+      '01',
+      '01',
+      undefined,
+      'https://other.example/photo',
+    ]);
+    expect(prefetch).toHaveBeenCalledTimes(1);
+    expect(prefetch).toHaveBeenCalledWith('https://assets.example/cover.jpg');
+    await Promise.resolve();
+  } finally {
+    resolve.mockRestore();
+    prefetch.mockRestore();
   }
 });

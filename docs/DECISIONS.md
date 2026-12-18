@@ -1,5 +1,14 @@
 # CRESUM Decision Log
 
+## 2026-12-18 — Dashboard performance and mockup fidelity
+
+The owner approved the ten-step Raw Performance V2 follow-up plan in ROADMAP
+and the mockup comparison rule in DESIGN_SYSTEM. The explicit exception for
+Exercise Library Add controls takes precedence over proposed library changes.
+This first slice addresses navigation, layout hydration and image latency.
+No new dependency, storage key, schema or workout data migration. Device
+profiling and visual acceptance remain open.
+
 ## 2026-12-17 — Raw Performance V2 and Home widget editing
 
 Approved an additional Raw Performance V2 theme starting with Home and

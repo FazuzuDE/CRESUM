@@ -1,3 +1,5 @@
+import { PROGRESS_LAYOUT_KEY } from '../widget-layout';
+import { WorkoutHistory } from '../../components/WorkoutHistory';
 import App from '../../app/index';
 import { AppButton } from '../../components/AppButton';
 import { AppScrollView } from '../../components/AppScrollView';
@@ -653,4 +655,45 @@ it('deduplicates saved results only when both workout IDs match', () => {
   expect(shouldShowLatestWorkout('first-id', 'other-id')).toBe(true);
   expect(shouldShowLatestWorkout('same-id', undefined)).toBe(true);
   expect(shouldShowLatestWorkout(undefined, undefined)).toBe(true);
+});
+
+it('keeps visited Raw covers and filters alive and reads each dashboard layout once across tab reselections', async () => {
+  await AsyncStorage.clear();
+  await completeOnboardingForTest();
+  await AsyncStorage.setItem(HOME_DESIGN_KEY, 'raw');
+  const get = jest.spyOn(AsyncStorage, 'getItem');
+  get.mockClear();
+  let view!: ReturnType<typeof create>;
+  const press = async (tab: string) =>
+    act(async () => view.root.findByType(Dock).props.onChange(tab));
+  const cover = () => view.root.findAllByProps({ testID: 'raw-cover' }).at(-1);
+  try {
+    await act(async () => {
+      view = create(
+        <AppThemeProvider storage={AsyncStorage}>
+          <App />
+        </AppThemeProvider>,
+      );
+    });
+    const first = cover();
+    expect(first).toBeDefined();
+    expect(view.root.findAllByType(WorkoutHistory)).toHaveLength(0);
+    await press('history');
+    const history = view.root.findByType(WorkoutHistory);
+    await press('home');
+    expect(cover()).toBe(first);
+    await press('history');
+    expect(view.root.findByType(WorkoutHistory)).toBe(history);
+    await press('history');
+    expect(view.root.findByType(WorkoutHistory)).not.toBe(history);
+    await press('progress');
+    await press('progress');
+    await press('home');
+    await press('home');
+    expect(cover()).not.toBe(first);
+    for (const id of [HOME_LAYOUT_KEY, PROGRESS_LAYOUT_KEY])
+      expect(get.mock.calls.filter(([key]) => key === id)).toHaveLength(1);
+  } finally {
+    if (view) await act(async () => view.unmount());
+  }
 });

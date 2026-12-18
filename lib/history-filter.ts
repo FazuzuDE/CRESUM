@@ -1,4 +1,8 @@
-import { newestFirstHistory } from './workout-history';
+import {
+  newestFirstHistory,
+  recentHistory,
+  recentHistoryCount,
+} from './workout-history';
 import { localCalendarDay, workoutCompletionDay } from './workout-time';
 import type { WorkoutSession } from './workout-model';
 
@@ -16,7 +20,12 @@ export const localDay = (time: number): number => {
 export const defaultHistoryFilter = (now: number): HistoryFilter => {
   const from = new Date(localDay(now));
   from.setDate(from.getDate() - 6);
-  return { mode: 'count', count: 3, from: from.getTime(), to: localDay(now) };
+  return {
+    mode: 'count',
+    count: recentHistoryCount,
+    from: from.getTime(),
+    to: localDay(now),
+  };
 };
 export const validHistoryRange = (filter: HistoryFilter): boolean =>
   Number.isFinite(filter.from) &&
@@ -26,6 +35,8 @@ export const filterHistory = (
   history: readonly WorkoutSession[],
   filter: HistoryFilter,
 ): WorkoutSession[] => {
+  if (filter.mode === 'count' && filter.count === recentHistoryCount)
+    return recentHistory(history);
   const ordered = newestFirstHistory(history);
   if (filter.mode === 'count')
     return filter.count === 0

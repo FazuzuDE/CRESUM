@@ -25,6 +25,7 @@ import {
 import { HomeCalendar } from './HomeCalendar';
 import { isMetric, type MetricId } from '@/lib/widget-metrics';
 import {
+  ActivityIndicator,
   AppState,
   BackHandler,
   Pressable,
@@ -772,11 +773,21 @@ export function HomeDashboard({
   const [rowOffsets, setRowOffsets] = useState<Record<string, number>>({});
   useEffect(() => {
     const refresh = () => setNow(Date.now());
+    // A retained tab can resume after midnight without an AppState change.
+    const frame = requestAnimationFrame(() => {
+      const resumedAt = Date.now();
+      setNow((previous) =>
+        Math.floor(previous / 60000) === Math.floor(resumedAt / 60000)
+          ? previous
+          : resumedAt,
+      );
+    });
     const timer = setInterval(refresh, 60_000);
     const subscription = AppState.addEventListener('change', (state) => {
       if (state === 'active') refresh();
     });
     return () => {
+      cancelAnimationFrame(frame);
       clearInterval(timer);
       subscription.remove();
     };
@@ -785,30 +796,30 @@ export function HomeDashboard({
     () => (isRoute ? history.filter((item) => isPriorWorkout(item)) : history),
     [history, isRoute],
   );
-  const data = projectHomeDashboard(
-    dashboardHistory,
-    activeWorkout,
-    templates,
-    now,
+  const data = useMemo(
+    () => projectHomeDashboard(dashboardHistory, activeWorkout, templates, now),
+    [dashboardHistory, activeWorkout, templates, now],
   );
-  const program = projectHomeProgram(
-    assignment,
-    history,
-    templates,
-    now,
-    exerciseOrders,
+  const program = useMemo(
+    () =>
+      projectHomeProgram(assignment, history, templates, now, exerciseOrders),
+    [assignment, history, templates, now, exerciseOrders],
   );
   const comparison = useMemo(
     () => (isRoute ? routeComparison(history, now) : undefined),
     [history, isRoute, now],
   );
-  const routeWeek = isRoute
-    ? routeWeekCounts(
-        assignment,
-        history,
-        data.week.days.map((day) => day.timestamp),
-      )
-    : undefined;
+  const routeWeek = useMemo(
+    () =>
+      isRoute
+        ? routeWeekCounts(
+            assignment,
+            history,
+            data.week.days.map((day) => day.timestamp),
+          )
+        : undefined,
+    [isRoute, assignment, history, data.week.days],
+  );
   const routeSummary = routeWeek
     ? [
         `${formatNumber(locale, routeWeek.completed)}/${formatNumber(locale, routeWeek.planned)}`,
@@ -1137,6 +1148,7 @@ export function HomeDashboard({
       current[id] === y ? current : { ...current, [id]: y },
     );
 
+  const loadingLayout = homeLayout.loading && !homeLayout.loadError;
   const editDisabled =
     Boolean(draft) ||
     homeLayout.loading ||
@@ -1339,7 +1351,12 @@ export function HomeDashboard({
             ) : null}
           </GlassCard>
         ) : null}
-        {mixed ? (
+        {loadingLayout ? (
+          <ActivityIndicator
+            color={colors.primary}
+            accessibilityLabel={t('common.loading')}
+          />
+        ) : mixed ? (
           <WidgetBoard
             data={{ history, now }}
             layout={layout}
@@ -1381,7 +1398,7 @@ export function HomeDashboard({
             onRowLayout={rowLayout}
           />
         )}
-        {comparison ? (
+        {!loadingLayout && comparison ? (
           <GlassCard style={s.routeComparison}>
             <Text accessibilityRole="header" style={s.section}>
               {t('performance.title')}
@@ -1414,7 +1431,7 @@ export function HomeDashboard({
             />
           </GlassCard>
         ) : null}
-        {assignment && startProgramSlot ? (
+        {!loadingLayout && assignment && startProgramSlot ? (
           <AppButton
             title={t('onboarding.weeklySchedule')}
             secondary
@@ -1423,7 +1440,9 @@ export function HomeDashboard({
             onPress={() => setScheduleOpen(true)}
           />
         ) : null}
-        {changeProgramArchive && (assignment || archivedPrograms.length) ? (
+        {!loadingLayout &&
+        changeProgramArchive &&
+        (assignment || archivedPrograms.length) ? (
           <AppButton
             title={t('plan.archiveTitle')}
             secondary

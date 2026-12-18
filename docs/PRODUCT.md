@@ -1,5 +1,18 @@
 # CRESUM — Product Definition
 
+## 2026-12-18 — Dashboard continuity and approved follow-ups
+
+Returning to Raw Home or History should preserve the current position and
+History filter. Reselecting a tab returns to its root. Keep personal photos
+local. Changing accounts or restoring local data must never reuse another
+local workspace's layout. Exercise Library Add controls stay unchanged.
+
+Planned separately are session pause and explicit duration correction with
+no silent history edits, optional focused logging with adjustable steps and
+previous values, direct widget editing with live content, automatic template
+artwork with user overrides, unified chart periods, richer history filters
+and appearance presets with preview. Preserve existing actions and settings.
+
 ## 2026-12-17 — Raw Performance V2 and Home widget editing
 
 Profile → Appearance offers Raw Performance V2 as an opt-in style. It leaves
