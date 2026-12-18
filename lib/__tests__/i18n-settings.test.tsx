@@ -34,6 +34,7 @@ it('opens at the effective language, stages wheel choices, and saves only with D
   expect(view!.root.findByType(GlassMaterial).props.transparency).toBe(10);
   expect(view!.root.findByType(AppPicker).props.cyclic).toBe(true);
   expect(view!.root.findByType(AppPicker).props.columns[0]).toEqual([
+    '🇿🇦  Afrikaans',
     '🇦🇿  Azərbaycan dili',
     '🇮🇩  Bahasa Indonesia',
     '🇲🇾  Bahasa Melayu',
@@ -127,6 +128,7 @@ it('opens at the effective language, stages wheel choices, and saves only with D
   act(() => view!.unmount());
 });
 it.each([
+  ['af-ZA', '🇿🇦  Afrikaans'],
   ['de-DE', '🇩🇪  Deutsch'],
   ['et-EE', '🇪🇪  Eesti'],
   ['lv-LV', '🇱🇻  Latviešu'],

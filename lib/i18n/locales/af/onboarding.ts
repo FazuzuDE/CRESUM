@@ -1,0 +1,163 @@
+export default {
+  'onboarding.skipSchedule': 'Slaan oor en begin!',
+  'onboarding.scheduleFlexible':
+    'Dié skedule is voorlopig. Jy kan dit enige tyd verander.',
+  'onboarding.scheduleWelcome': 'Welkom!',
+  'onboarding.scheduleSaved': 'Jou skedule is opgestel.',
+  'onboarding.scheduleReady': 'Jy is gereed vir jou eerste oefensessie.',
+  'onboarding.personalRecords': 'Op nuwe persoonlike rekords!',
+  'onboarding.welcomeOk': 'OK',
+  'program.universal': 'Algemeen',
+  'onboarding.configureSchedule': 'Stel skedule op',
+  'onboarding.chooseWeekdays': 'Kies drie dae van die week.',
+  'program.chestAndArms': 'Bors en arms',
+  'program.treadmill': 'Stap op ’n trapmeul',
+  'program.bike': 'Oefenfiets',
+  'program.moderate': 'Matig',
+  'onboarding.decimalPart': 'Desimale deel',
+  'onboarding.welcomeTagline': 'Al jou oefensessies op een plek.',
+  'onboarding.bodyOptionalHelp':
+    'Voeg die besonderhede by wat jy wil. Jy kan dit in Profiel wysig.',
+  'onboarding.skipForNow': 'Slaan vir eers oor',
+  'onboarding.heightLabel': 'Lengte',
+  'onboarding.weightLabel': 'Gewig',
+  'onboarding.select': 'Kies',
+  'onboarding.cm': 'cm',
+  'onboarding.kg': 'kg',
+  'onboarding.startPath': 'Hoe wil jy begin?',
+  'onboarding.findProgram': 'Soek ’n program',
+  'onboarding.findProgramHelp':
+    'Kies ’n doel en kry ’n program om mee te begin.',
+  'onboarding.startOwn': 'Begin op my eie',
+  'onboarding.startOwnHelp': 'Gaan reguit na die tuisskerm.',
+  'onboarding.goalQuestion': 'Wat is jou oefendoel?',
+  'onboarding.loseWeight': 'Verloor gewig',
+  'onboarding.strengthPlan': 'Jou kragoefenplan',
+  'onboarding.trainingPlan': 'Jou oefenplan',
+  'onboarding.weeklySchedule': 'Weekskedule',
+  'onboarding.workoutIndex': 'Oefensessie {{index, number}}',
+  'onboarding.begin': 'Begin',
+  'onboarding.weeklyCount': {
+    one: '{{count, number}} oefensessie per week',
+    other: '{{count, number}} oefensessies per week',
+  },
+  'onboarding.workoutSaved':
+    'Jou oefensessie is gestoor, maar jou vordering met die opstelling kon nie gestoor word nie.',
+  'onboarding.firstWorkout': 'Jou eerste oefensessie',
+  'onboarding.firstWorkoutHelp':
+    'Skep ’n oefensessie wat jy later kan begin en wysig. Beplande waardes tel nie as voltooide stelle nie.',
+  'onboarding.welcome': 'Welkom by CRESUM',
+  'onboarding.intro': 'Oefen. Hou by. Groei. Jou vordering begin hier.',
+  'onboarding.nameQuestion': 'Wat moet ons jou noem?',
+  'onboarding.name': 'Jou naam',
+  'onboarding.continue': 'Gaan voort',
+  'onboarding.next': 'Volgende',
+  'onboarding.goal': 'Oefendoel',
+  'onboarding.goalHelp': 'Waarop wil jy fokus?',
+  'onboarding.muscle': 'Bou spiere',
+  'onboarding.strength': 'Word sterker',
+  'onboarding.fitness': 'Algemene fiksheid',
+  'onboarding.manual': 'Stel self oefensessies op',
+  'onboarding.experience': 'Oefenervaring',
+  'onboarding.experienceHelp': 'Kies die opsie wat die beste pas.',
+  'onboarding.beginner': 'Beginner',
+  'onboarding.some': '’n Bietjie ervaring',
+  'onboarding.experienced': 'Ervare',
+  'onboarding.body': 'Liggaamsbesonderhede',
+  'onboarding.bodyHelp':
+    'Opsionele besonderhede vir jou profiel. Dit bepaal nie jou werkgewig nie.',
+  'onboarding.optional': '{{label}} · opsioneel',
+  'onboarding.birth': 'Geboortedatum',
+  'onboarding.chooseDate': 'Kies datum',
+  'onboarding.height': 'Lengte (cm)',
+  'onboarding.weight': 'Liggaamsgewig ({{weightUnit}})',
+  'onboarding.notProvided': 'Nie verskaf nie',
+  'onboarding.skipBody': 'Gaan voort sonder liggaamsbesonderhede',
+  'onboarding.ready': 'Jy kan nou begin',
+  'onboarding.review': 'Gaan jou program na',
+  'onboarding.summary': {
+    one: '{{count, number}} kragsessie per week · Gimnasium · begin {{date}}',
+    other:
+      '{{count, number}} kragsessies per week · Gimnasium · begin {{date}}',
+  },
+  'onboarding.attribution':
+    'CRESUM het dié program aangepas op grond van gepubliseerde oefenprogramme en riglyne van ACSM, NSCA, ACE, HSS en NHS. Jy kies self jou werkgewigte; beplande waardes tel nie as voltooide stelle nie.',
+  'onboarding.hideProgram': 'Versteek volledige program',
+  'onboarding.viewProgram': 'Bekyk volledige program',
+  'onboarding.week': 'Week {{index, number}}: {{schedule}}',
+  'onboarding.slot': '{{key}} · {{date}}',
+  'onboarding.day': '{{key}} · {{name}}',
+  'onboarding.movement':
+    '{{name}} · {{sets, number}} × {{min, number}}–{{max, number}} · rus {{restMin, number}}–{{restMax, number}} s',
+  'onboarding.movementPerSide':
+    '{{name}} · {{sets, number}} × {{min, number}}–{{max, number}} per kant · rus {{restMin, number}}–{{restMax, number}} s',
+  'onboarding.warmup':
+    'Warm afsonderlik op. Kies ’n hanteerbare gewig waarmee jy nog 2–3 herhalings sou kon doen. Verhoog die gewig self wanneer jy die hoogste teikenaantal herhalings beheers kan doen. Die app verhoog dit nie outomaties nie.',
+  'onboarding.cardio':
+    'Stap of fietsry: werk geleidelik na 150 minute per week teen matige intensiteit. Begin met hanteerbare sessies van 10–15 minute. Kardioriglyne staan los van die aantekening van kragoefeninge.',
+  'onboarding.hideSchedule': 'Versteek skedule-opsies',
+  'onboarding.schedule': 'Skedule-opsies',
+  'onboarding.startDateValue': 'Begindatum · {{date}}',
+  'onboarding.startDate': 'Begindatum',
+  'onboarding.frequency': 'Oefensessies per week',
+  'onboarding.workouts': {
+    one: '{{count, number}} oefensessie',
+    other: '{{count, number}} oefensessies',
+  },
+  'onboarding.frequencyHelp':
+    'Vir dié doel en ervaringsvlak is net die aanbevole frekwensie nagegaan. Ander frekwensies moet jy self opstel.',
+  'onboarding.sessionDay':
+    'Sessie {{index, number}} · dag van die programweek (1–7)',
+  'onboarding.sessionDayLabel': 'Programweekdag vir sessie {{index, number}}',
+  'onboarding.reduced': 'Eerste sessie: 1 stel per oefening',
+  'onboarding.reduce': 'Nuut met oefen? Verminder die eerste sessie tot 1 stel',
+  'onboarding.retryStart': 'Probeer weer begin!',
+  'onboarding.saving': 'Stoor program tans…',
+  'onboarding.start': 'BEGIN!',
+  'onboarding.openSaved': 'Maak gestoorde oefensessies oop',
+  'onboarding.back': 'Terug',
+  'onboarding.backProfile': 'Terug na Profiel',
+  'onboarding.missing': 'Benodigde oefeninge nie beskikbaar nie: {{exercises}}',
+  'onboarding.retry': 'Probeer die opstelling weer',
+  'onboarding.bypass': 'Gaan voort na die app',
+  'onboarding.loading': 'Laai jou oefensessies tans…',
+  'onboarding.savedUnavailable':
+    'Gestoorde oefensessies is nie beskikbaar nie. Gebruik die knoppie hier bo om weer te probeer.',
+  'program.day.F': 'Vollyf',
+  'program.day.U': 'Bolyf',
+  'program.day.L': 'Onderlyf',
+  'program.day.A': 'Krag A',
+  'program.day.B': 'Krag B',
+  'program.day.C': 'Krag C',
+  'program.day.D': 'Krag D',
+  'program.day.E': 'Krag E',
+  'program.day.G': 'Fiksheid G',
+  'program.day.H': 'Fiksheid H',
+  'error.nameRequired': 'Voer jou naam in om voort te gaan.',
+  'error.birthDate': 'Voer ’n geldige geboortedatum in, of laat die veld leeg.',
+  'error.height': 'Voer ’n geldige lengte in, of laat die veld leeg.',
+  'error.bodyWeight':
+    'Voer ’n geldige liggaamsgewig in, of laat die veld leeg.',
+  'error.age': 'Voer ’n geldige ouderdom in, of laat die veld leeg.',
+  'error.under18':
+    'Beginprogramme vir volwassenes is nie vir mense onder 18 beskikbaar nie. Jy kan self oefensessies opstel.',
+  'error.programFrequency':
+    'Geen nagegane program vir dié frekwensie nie. Hou by die aanbevole frekwensie of stel self ’n plan op.',
+  'error.programMissing':
+    'Benodigde oefeninge is nie beskikbaar nie. Gaan die program na of stel self ’n plan op.',
+  'error.programSelection':
+    'Kies ’n doel en ervaringsvlak om jou program op te stel.',
+  'error.programProposal':
+    'Die programvoorstel is nie beskikbaar nie. Kontroleer alle benodigde oefeninge en datums.',
+  'error.programSchedule':
+    'Kies een datum vir elke beplande sessie. Vir ’n ander frekwensie het jy ’n nagegane program nodig.',
+  'error.programRest': 'Hou minstens een rusdag tussen vollyfsessies.',
+  'error.programSplitRest':
+    'Laat genoeg hersteltyd tussen sessies vir dieselfde liggaamsdeel.',
+  'error.programSave':
+    'Kon nie die program stoor nie. Probeer weer; jou oefensessies is veilig.',
+  'error.onboardingLoad':
+    'Jou gestoorde opstelling is nie beskikbaar nie. Probeer weer of gaan voort na die app; jou oefensessies is veilig.',
+  'error.onboardingSave':
+    'Kon nie jou opstellingsvordering stoor nie. Probeer weer voordat jy die app sluit.',
+} as const;

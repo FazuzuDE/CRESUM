@@ -1,0 +1,98 @@
+{
+  "sharing.experience.beginner": {
+    "text": "Beginner",
+    "reason": "Beginner is the standard Afrikaans noun."
+  },
+  "sharing.weight": {
+    "text": "{{weight}} kg",
+    "reason": "Language-neutral SI unit and interpolation."
+  },
+  "profile.dataSection": {
+    "text": "Data",
+    "reason": "Data is the standard Afrikaans noun."
+  },
+  "conflict.setValue": {
+    "text": "{{weight}} kg × {{reps}} · {{status}}",
+    "reason": "Language-neutral SI unit, separator and interpolations."
+  },
+  "conflict.setValueBoth": {
+    "text": "{{weight}} kg × {{reps}} / {{other}} · {{status}}",
+    "reason": "Language-neutral SI unit, separators and interpolations."
+  },
+  "catalog.muscle.infraspinatus": {
+    "text": "Infraspinatus",
+    "reason": "Established anatomical Latin name."
+  },
+  "catalog.muscle.tensor-fasciae-latae": {
+    "text": "Tensor fasciae latae",
+    "reason": "Established anatomical Latin name."
+  },
+  "muscle.group.arms": {
+    "text": "Arms",
+    "reason": "Arms is the standard Afrikaans plural."
+  },
+  "progress.period.1W": {
+    "text": "1W",
+    "reason": "Compact badge for een week; week takes W in both languages."
+  },
+  "progress.long.1W": {
+    "text": "1 week",
+    "reason": "The Afrikaans expression 1 week uses identical spelling."
+  },
+  "progress.kg": {
+    "text": "kg",
+    "reason": "Standard SI unit symbol."
+  },
+  "progress.bilateral": {
+    "text": "{{reps}} L / {{other}} R",
+    "reason": "L and R denote links and regs in Afrikaans."
+  },
+  "progress.loggedBilateral": {
+    "text": "{{weight}} {{weightUnit}} × {{reps}} L / {{other}} R",
+    "reason": "L and R denote links and regs; rest is notation."
+  },
+  "stats.volume": {
+    "text": "Volume",
+    "reason": "Volume is the standard Afrikaans term."
+  },
+  "catalog.muscle.hamstrings": {
+    "text": "Hamstrings",
+    "reason": "Hamstrings is familiar in South African gym usage; agterste dyspiere is searchable."
+  },
+  "catalog.equipment.kettlebell": {
+    "text": "Kettlebell",
+    "reason": "Kettlebell is a recognized gym term; ketelgewig is searchable."
+  },
+  "home.tonnes": {
+    "text": "{{value}} t",
+    "reason": "Tonnes is the Afrikaans plural of tonne."
+  },
+  "history.filterButton": {
+    "text": "Filter · {{filter}}",
+    "reason": "Filter is a natural Afrikaans label."
+  },
+  "onboarding.welcomeOk": {
+    "text": "OK",
+    "reason": "OK is a common acknowledgement in Afrikaans."
+  },
+  "onboarding.cm": {
+    "text": "cm",
+    "reason": "Standard SI unit symbol."
+  },
+  "onboarding.kg": {
+    "text": "kg",
+    "reason": "Standard SI unit symbol."
+  },
+  "onboarding.begin": {
+    "text": "Begin",
+    "reason": "Begin is the Afrikaans verb for starting."
+  },
+  "onboarding.beginner": {
+    "text": "Beginner",
+    "reason": "Beginner is the standard Afrikaans noun."
+  },
+  "onboarding.week": {
+    "text": "Week {{index, number}}: {{schedule}}",
+    "reason": "Week is the standard Afrikaans noun; the rest is interpolation."
+  }
+}

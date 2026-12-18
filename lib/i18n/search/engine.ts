@@ -200,6 +200,7 @@ const defaultLocales = (Object.keys(localeRegistry) as AppLocale[]).filter(
     locale !== 'ka' &&
     locale !== 'hy' &&
     locale !== 'az' &&
+    locale !== 'af' &&
     locale !== 'sq' &&
     locale !== 'is' &&
     locale !== 'be' &&
@@ -402,6 +403,18 @@ const azerbaijaniCrossLocaleNames = new Map(
   ]),
 );
 let azerbaijaniDocuments: Map<string, SearchDocument> | undefined;
+let afrikaansDocuments: Map<string, SearchDocument> | undefined;
+const afrikaansExactNames = new Map(
+  exerciseLibrary.map(({ id }) => [
+    id,
+    new Set(
+      field([
+        label('af', `catalog.exercise.${id}`),
+        ...searchAliases.af.exercise[id],
+      ]).values,
+    ),
+  ]),
+);
 const catalanCrossLocaleNames = new Map(
   exerciseLibrary.map(({ id }) => [
     id,
@@ -469,6 +482,11 @@ function searchDocumentsFor(locale: AppLocale) {
     return (georgianDocuments ??= buildSearchDocuments([
       ...defaultLocales,
       'ka',
+    ]));
+  if (locale === 'af')
+    return (afrikaansDocuments ??= buildSearchDocuments([
+      ...defaultLocales,
+      'af',
     ]));
   if (locale === 'az')
     return (azerbaijaniDocuments ??= buildSearchDocuments([
@@ -636,6 +654,8 @@ export function exerciseSearchScore(
       best = Math.max(best, 1000.5);
     if (locale === 'hy' && armenianCrossLocaleNames.get(id)?.has(value))
       best = Math.max(best, 1000.5);
+    if (locale === 'af' && afrikaansExactNames.get(id)?.has(value))
+      best = Math.max(best, 1000.5);
     if (locale === 'az' && azerbaijaniCrossLocaleNames.get(id)?.has(value))
       best = Math.max(best, 1000.5);
     if (locale === 'ca' && catalanExact.get(id)?.names.values.includes(value))
@@ -777,6 +797,11 @@ export function exerciseSearchScore(
     const exactNames = azerbaijaniCrossLocaleNames.get(id);
     if (query.values.some((value) => exactNames?.has(value))) return 1;
   }
+  // Expose exact Afrikaans names in other languages without overriding matches.
+  if (!best && id && locale !== 'af') {
+    const exactNames = afrikaansExactNames.get(id);
+    if (query.values.some((value) => exactNames?.has(value))) return 1;
+  }
   return best;
 }
 
@@ -788,6 +813,7 @@ let uzbekEquipmentIndex: Map<string, Field> | undefined;
 let georgianEquipmentIndex: Map<string, Field> | undefined;
 let armenianEquipmentIndex: Map<string, Field> | undefined;
 let azerbaijaniEquipmentIndex: Map<string, Field> | undefined;
+let afrikaansEquipmentIndex: Map<string, Field> | undefined;
 let hebrewEquipmentIndex: Map<string, Field> | undefined;
 export function searchEquipment(query: string, locale?: AppLocale) {
   const terms = prepareExerciseQuery(query);
@@ -801,7 +827,8 @@ export function searchEquipment(query: string, locale?: AppLocale) {
         entry !== 'uz' &&
         entry !== 'ka' &&
         entry !== 'hy' &&
-        entry !== 'az',
+        entry !== 'az' &&
+        entry !== 'af',
     );
     equipmentIndex = new Map(
       exerciseEquipmentCatalog.map((item) => {
@@ -937,6 +964,19 @@ export function searchEquipment(query: string, locale?: AppLocale) {
     );
   }
   const azerbaijaniIndex = azerbaijaniEquipmentIndex;
+  if (!afrikaansEquipmentIndex) {
+    afrikaansEquipmentIndex = new Map(
+      exerciseEquipmentCatalog.map((item) => {
+        const id = item.id as keyof SearchAliasCatalog['equipment'];
+        const key =
+          'messageKey' in item ? item.messageKey : `catalog.equipment.${id}`;
+        return [
+          id,
+          field([label('af', key), ...searchAliases.af.equipment[id]]),
+        ];
+      }),
+    );
+  }
   return exerciseEquipmentCatalog.filter(
     (item) =>
       terms.values.some((term) =>
@@ -972,6 +1012,11 @@ export function searchEquipment(query: string, locale?: AppLocale) {
         locale === 'az'
           ? fieldScore(azerbaijaniIndex.get(item.id)!, term) > 0
           : azerbaijaniIndex.get(item.id)!.values.includes(term),
+      ) ||
+      terms.values.some((term) =>
+        locale === 'af'
+          ? fieldScore(afrikaansEquipmentIndex!.get(item.id)!, term) > 0
+          : afrikaansEquipmentIndex!.get(item.id)!.values.includes(term),
       ) ||
       terms.values.some((term) => fieldScore(index.get(item.id)!, term) > 0) ||
       hebrewTerms.some(
