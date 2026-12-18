@@ -36,6 +36,7 @@ export const techniqueVideoLabel = {
   ga: 'Físeán de theicníc an chleachtaidh',
   uz: 'Mashqni bajarish texnikasi videosi',
   ka: 'სავარჯიშოს შესრულების ვიდეო',
+  hy: 'Վարժության կատարման տեխնիկայի տեսանյութ',
   he: 'סרטון טכניקת התרגיל',
   kk: 'Жаттығуды орындау техникасының бейнесі',
   is: 'Myndskeið um framkvæmd æfingar',
