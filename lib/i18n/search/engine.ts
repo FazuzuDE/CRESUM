@@ -199,6 +199,7 @@ const defaultLocales = (Object.keys(localeRegistry) as AppLocale[]).filter(
     locale !== 'uz' &&
     locale !== 'ka' &&
     locale !== 'hy' &&
+    locale !== 'az' &&
     locale !== 'sq' &&
     locale !== 'is' &&
     locale !== 'be' &&
@@ -389,6 +390,18 @@ const armenianCrossLocaleNames = new Map(
   ]),
 );
 let armenianDocuments: Map<string, SearchDocument> | undefined;
+const azerbaijaniCrossLocaleNames = new Map(
+  exerciseLibrary.map(({ id }) => [
+    id,
+    new Set(
+      field([
+        label('az', `catalog.exercise.${id}`),
+        ...searchAliases.az.exercise[id],
+      ]).values,
+    ),
+  ]),
+);
+let azerbaijaniDocuments: Map<string, SearchDocument> | undefined;
 const catalanCrossLocaleNames = new Map(
   exerciseLibrary.map(({ id }) => [
     id,
@@ -456,6 +469,11 @@ function searchDocumentsFor(locale: AppLocale) {
     return (georgianDocuments ??= buildSearchDocuments([
       ...defaultLocales,
       'ka',
+    ]));
+  if (locale === 'az')
+    return (azerbaijaniDocuments ??= buildSearchDocuments([
+      ...defaultLocales,
+      'az',
     ]));
   if (locale === 'hy')
     return (armenianDocuments ??= buildSearchDocuments([
@@ -618,6 +636,8 @@ export function exerciseSearchScore(
       best = Math.max(best, 1000.5);
     if (locale === 'hy' && armenianCrossLocaleNames.get(id)?.has(value))
       best = Math.max(best, 1000.5);
+    if (locale === 'az' && azerbaijaniCrossLocaleNames.get(id)?.has(value))
+      best = Math.max(best, 1000.5);
     if (locale === 'ca' && catalanExact.get(id)?.names.values.includes(value))
       best = Math.max(best, 1000.5);
     if (locale === 'sq' && albanianExact.get(id)?.names.values.includes(value))
@@ -751,6 +771,12 @@ export function exerciseSearchScore(
     const exactNames = armenianCrossLocaleNames.get(id);
     if (query.values.some((value) => exactNames?.has(value))) return 1;
   }
+  // Don't mix Azerbaijani fuzzy features into existing locales. Exact
+  // cross-language names can add a result without replacing a positive score.
+  if (!best && id && locale !== 'az') {
+    const exactNames = azerbaijaniCrossLocaleNames.get(id);
+    if (query.values.some((value) => exactNames?.has(value))) return 1;
+  }
   return best;
 }
 
@@ -761,6 +787,7 @@ let irishEquipmentIndex: Map<string, Field> | undefined;
 let uzbekEquipmentIndex: Map<string, Field> | undefined;
 let georgianEquipmentIndex: Map<string, Field> | undefined;
 let armenianEquipmentIndex: Map<string, Field> | undefined;
+let azerbaijaniEquipmentIndex: Map<string, Field> | undefined;
 let hebrewEquipmentIndex: Map<string, Field> | undefined;
 export function searchEquipment(query: string, locale?: AppLocale) {
   const terms = prepareExerciseQuery(query);
@@ -773,7 +800,8 @@ export function searchEquipment(query: string, locale?: AppLocale) {
         entry !== 'ga' &&
         entry !== 'uz' &&
         entry !== 'ka' &&
-        entry !== 'hy',
+        entry !== 'hy' &&
+        entry !== 'az',
     );
     equipmentIndex = new Map(
       exerciseEquipmentCatalog.map((item) => {
@@ -895,6 +923,20 @@ export function searchEquipment(query: string, locale?: AppLocale) {
   const catalanIndex = catalanEquipmentIndex;
   const georgianIndex = georgianEquipmentIndex;
   const armenianIndex = armenianEquipmentIndex;
+  if (!azerbaijaniEquipmentIndex) {
+    azerbaijaniEquipmentIndex = new Map(
+      exerciseEquipmentCatalog.map((item) => {
+        const id = item.id as keyof SearchAliasCatalog['equipment'];
+        const key =
+          'messageKey' in item ? item.messageKey : `catalog.equipment.${id}`;
+        return [
+          id,
+          field([label('az', key), ...searchAliases.az.equipment[id]]),
+        ];
+      }),
+    );
+  }
+  const azerbaijaniIndex = azerbaijaniEquipmentIndex;
   return exerciseEquipmentCatalog.filter(
     (item) =>
       terms.values.some((term) =>
@@ -925,6 +967,11 @@ export function searchEquipment(query: string, locale?: AppLocale) {
         locale === 'hy'
           ? fieldScore(armenianIndex.get(item.id)!, term) > 0
           : armenianIndex.get(item.id)!.values.includes(term),
+      ) ||
+      terms.values.some((term) =>
+        locale === 'az'
+          ? fieldScore(azerbaijaniIndex.get(item.id)!, term) > 0
+          : azerbaijaniIndex.get(item.id)!.values.includes(term),
       ) ||
       terms.values.some((term) => fieldScore(index.get(item.id)!, term) > 0) ||
       hebrewTerms.some(

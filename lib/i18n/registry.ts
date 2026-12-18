@@ -29,6 +29,12 @@ export const localeRegistry = {
   ta: { flag: '🇮🇳', nativeName: 'தமிழ்', direction: 'ltr', released: false },
   ka: { flag: '🇬🇪', nativeName: 'ქართული', direction: 'ltr', released: false },
   hy: { flag: '🇦🇲', nativeName: 'Հայերեն', direction: 'ltr', released: false },
+  az: {
+    flag: '🇦🇿',
+    nativeName: 'Azərbaycan dili',
+    direction: 'ltr',
+    released: false,
+  },
   te: { flag: '🇮🇳', nativeName: 'తెలుగు', direction: 'ltr', released: false },
   ur: { flag: '🇵🇰', nativeName: 'اردو', direction: 'rtl', released: false },
   th: { flag: '🇹🇭', nativeName: 'ไทย', direction: 'ltr', released: false },
@@ -165,6 +171,12 @@ export function resolveLocale(
   for (const tag of deviceTags) {
     if (!/^[a-z]{2,3}(?:-[a-z0-9]{2,8})*$/i.test(tag)) continue;
     const language = tag.split('-')[0].toLowerCase();
+    if (language === 'az') {
+      const explicitScript = tag.toLowerCase().split('-')[1];
+      if (/^[a-z]{4}$/.test(explicitScript ?? '') && explicitScript !== 'latn')
+        continue;
+      return 'az';
+    }
     if (language === 'hy') {
       const explicitScript = tag.toLowerCase().split('-')[1];
       if (/^[a-z]{4}$/.test(explicitScript ?? '') && explicitScript !== 'armn')

@@ -47,6 +47,13 @@ import {
   needsArmenianDateFallback,
   needsArmenianNumberFallback,
 } from './armenian-formats';
+import {
+  azerbaijaniLocaleTag,
+  formatAzerbaijaniDateFallback,
+  formatAzerbaijaniNumberFallback,
+  needsAzerbaijaniDateFallback,
+  needsAzerbaijaniNumberFallback,
+} from './azerbaijani-formats';
 import type { AppLocale } from './registry';
 import type { WorkoutSession } from '../workout-model';
 import {
@@ -67,6 +74,7 @@ export function formatLocaleTag(locale: AppLocale) {
   if (locale === 'ta') return 'ta-IN';
   if (locale === 'ka') return georgianLocaleTag;
   if (locale === 'hy') return armenianLocaleTag;
+  if (locale === 'az') return azerbaijaniLocaleTag;
   if (locale === 'sr-Cyrl' || locale === 'sr-Latn') return locale + '-RS';
   if (locale === 'lv') return 'lv-LV';
   if (locale === 'kk') return 'kk-KZ';
@@ -110,6 +118,8 @@ export function formatNumber(
     return formatUzbekNumberFallback(value, options);
   if (locale === 'hy' && needsArmenianNumberFallback())
     return formatArmenianNumberFallback(value, options);
+  if (locale === 'az' && needsAzerbaijaniNumberFallback())
+    return formatAzerbaijaniNumberFallback(value, options);
   if (locale === 'ka' && needsGeorgianNumberFallback())
     return formatGeorgianNumberFallback(value, options);
   if (locale === 'is' && needsIcelandicNumberFallback())
@@ -134,6 +144,8 @@ export function formatDate(
     return formatUzbekDateFallback(new Date(epochMs), options);
   if (locale === 'hy' && needsArmenianDateFallback())
     return formatArmenianDateFallback(new Date(epochMs), options);
+  if (locale === 'az' && needsAzerbaijaniDateFallback())
+    return formatAzerbaijaniDateFallback(new Date(epochMs), options);
   if (locale === 'ka' && needsGeorgianDateFallback())
     return formatGeorgianDateFallback(new Date(epochMs), options);
   if (locale === 'is' && needsIcelandicDateFallback())

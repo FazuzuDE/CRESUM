@@ -325,8 +325,15 @@ async function main() {
         const uzbek = locale === 'uz';
         const georgian = locale === 'ka';
         const armenian = locale === 'hy';
-        const caucasus = georgian || armenian;
-        const scriptLabel = georgian ? 'georgian' : 'armenian';
+        const azerbaijani = locale === 'az';
+        const caucasus = georgian || armenian || azerbaijani;
+        const scriptFixture = georgian
+          ? ['georgian', 'ka-Geor-GE', 'ka-Latn-GE', 'ქართული']
+          : armenian
+            ? ['armenian', 'hy-Armn-AM', 'hy-Latn-AM', 'Հայերեն']
+            : ['azerbaijani', 'az-Latn-AZ', 'az-Cyrl-AZ', 'Azərbaycan dili'];
+        const [scriptLabel, deviceTag, unsupportedTag, nativeName] =
+          scriptFixture;
         const kazakh = locale === 'kk';
         const icelandic = locale === 'is';
         const belarusian = locale === 'be';
@@ -360,9 +367,7 @@ async function main() {
         const context = await browser.newContext({
           viewport: { width, height: 850 },
           locale: caucasus
-            ? georgian
-              ? 'ka-Geor-GE'
-              : 'hy-Armn-AM'
+            ? deviceTag
             : taiwan || regionalLocale
               ? formatLocaleTag(locale)
               : locale,
@@ -554,16 +559,11 @@ async function main() {
           await page.goto(origin);
 
           if (caucasus) {
-            const deviceTag = georgian ? 'ka-Geor-GE' : 'hy-Armn-AM';
-            const unsupportedTag = georgian ? 'ka-Latn-GE' : 'hy-Latn-AM';
             assert.equal(
               await page.evaluate(() => navigator.language),
               deviceTag,
             );
-            assert.equal(
-              localeRegistry[locale].nativeName,
-              georgian ? 'ქართული' : 'Հայերեն',
-            );
+            assert.equal(localeRegistry[locale].nativeName, nativeName);
             const unsupported = await browser.newContext({
               viewport: { width, height: 850 },
               locale: unsupportedTag,
@@ -2125,6 +2125,31 @@ async function main() {
             assert.equal(repsInput, asciiDigitCase ? '8' : '௮');
             result.tamilInput = { weight: weightInput, reps: repsInput };
           }
+          if (azerbaijani) {
+            await context.grantPermissions([
+              'clipboard-read',
+              'clipboard-write',
+            ]);
+            await exactReps.fill(repsInput);
+            await page.evaluate(() =>
+              navigator.clipboard.writeText('12.345,6'),
+            );
+            await exactWeight.fill('');
+            await exactWeight.press('Control+V');
+            await page.waitForFunction(
+              (label) =>
+                document.querySelector(`input[aria-label="${label}"]`)
+                  ?.value === '12.345,6',
+              text('entry.exactWeight'),
+            );
+            assert.ok(await button('entry.saveValues').isDisabled());
+            assert.deepEqual(
+              await state(),
+              started,
+              'Grouped paste preserves Core',
+            );
+            result.azerbaijaniRejectedGroupedPaste = true;
+          }
           await exactWeight.fill(weightInput);
           await exactReps.fill(repsInput);
           await failNextWrite();
@@ -2671,7 +2696,9 @@ async function main() {
                     ? year + ' թ․ դեկտեմբեր'
                     : uzbek
                       ? new RegExp('^dekabr, ' + year + '$', 'i')
-                      : 'Nollaig ' + year,
+                      : azerbaijani
+                        ? 'dekabr ' + year
+                        : 'Nollaig ' + year,
                 exact: true,
               });
               await december.waitFor();
