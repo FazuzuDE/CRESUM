@@ -133,6 +133,7 @@ export default {
   'muscle.workout': 'Մարզում',
   'muscle.seven': '7 օր',
   'muscle.four': '4 շաբաթ',
+  'progress.eightWeeks': '8 շաբաթ',
   'muscle.current': 'Ընթացիկ մարզում',
   'muscle.latest': 'Վերջին ավարտված մարզումը',
   'muscle.lastSeven': 'Վերջին 7 օրը',

@@ -137,6 +137,7 @@ export default {
   'muscle.workout': 'Entrenament',
   'muscle.seven': '7 dies',
   'muscle.four': '4 setmanes',
+  'progress.eightWeeks': '8 setmanes',
   'muscle.current': 'Entrenament actual',
   'muscle.latest': 'Darrer entrenament completat',
   'muscle.lastSeven': 'Darrers 7 dies',

@@ -138,6 +138,7 @@ export default {
   'muscle.workout': 'ვარჯიში',
   'muscle.seven': '7 დღე',
   'muscle.four': '4 კვირა',
+  'progress.eightWeeks': '8 კვირა',
   'muscle.current': 'მიმდინარე ვარჯიში',
   'muscle.latest': 'ბოლო დასრულებული ვარჯიში',
   'muscle.lastSeven': 'ბოლო 7 დღე',

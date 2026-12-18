@@ -136,6 +136,7 @@ export default {
   'muscle.workout': 'பயிற்சி',
   'muscle.seven': '7 நாட்கள்',
   'muscle.four': '4 வாரங்கள்',
+  'progress.eightWeeks': '8 வாரங்கள்',
   'muscle.current': 'நடப்பு பயிற்சி',
   'muscle.latest': 'கடைசியாக முடிக்கப்பட்ட பயிற்சி',
   'muscle.lastSeven': 'கடந்த 7 நாட்கள்',

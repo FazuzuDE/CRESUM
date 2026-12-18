@@ -128,6 +128,7 @@ export default {
   'muscle.workout': 'ワークアウト',
   'muscle.seven': '7日間',
   'muscle.four': '4週間',
+  'progress.eightWeeks': '8週間',
   'muscle.current': '現在のワークアウト',
   'muscle.latest': '直近の完了ワークアウト',
   'muscle.lastSeven': '過去7日',

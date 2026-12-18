@@ -120,6 +120,7 @@ export default {
   'muscle.workout': '训练',
   'muscle.seven': '7 天',
   'muscle.four': '4 周',
+  'progress.eightWeeks': '8 周',
   'muscle.current': '当前训练',
   'muscle.latest': '最近完成的训练',
   'muscle.lastSeven': '最近 7 天',

@@ -132,6 +132,7 @@ export default {
   'muscle.workout': 'Treening',
   'muscle.seven': '7 päeva',
   'muscle.four': '4 nädalat',
+  'progress.eightWeeks': '8 nädalat',
   'muscle.current': 'Praegune treening',
   'muscle.latest': 'Viimane lõpetatud treening',
   'muscle.lastSeven': 'Viimased 7 päeva',

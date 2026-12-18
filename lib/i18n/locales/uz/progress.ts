@@ -141,6 +141,7 @@ export default {
   'muscle.workout': 'Mashgʻulot',
   'muscle.seven': '7 kun',
   'muscle.four': '4 hafta',
+  'progress.eightWeeks': '8 hafta',
   'muscle.current': 'Joriy mashgʻulot',
   'muscle.latest': 'Oxirgi yakunlangan mashgʻulot',
   'muscle.lastSeven': 'Oxirgi 7 kun',

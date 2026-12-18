@@ -137,6 +137,7 @@ export default {
   'muscle.workout': 'Treniruotė',
   'muscle.seven': '7 dienos',
   'muscle.four': '4 savaitės',
+  'progress.eightWeeks': '8 savaitės',
   'muscle.current': 'Vykstanti treniruotė',
   'muscle.latest': 'Paskutinė baigta treniruotė',
   'muscle.lastSeven': 'Pastarosios 7 dienos',

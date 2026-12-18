@@ -124,6 +124,7 @@ export default {
   'muscle.workout': 'אימון',
   'muscle.seven': '7 ימים',
   'muscle.four': '4 שבועות',
+  'progress.eightWeeks': '8 שבועות',
   'muscle.current': 'האימון הנוכחי',
   'muscle.latest': 'האימון האחרון שהושלם',
   'muscle.lastSeven': '7 הימים האחרונים',

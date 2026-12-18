@@ -136,6 +136,7 @@ export default {
   'muscle.workout': 'Məşq',
   'muscle.seven': '7 gün',
   'muscle.four': '4 həftə',
+  'progress.eightWeeks': '8 həftə',
   'muscle.current': 'Cari məşq',
   'muscle.latest': 'Son tamamlanmış məşq',
   'muscle.lastSeven': 'Son 7 gün',

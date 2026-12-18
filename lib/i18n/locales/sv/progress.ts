@@ -132,6 +132,7 @@ export default {
   'muscle.workout': 'Träningspass',
   'muscle.seven': '7 dagar',
   'muscle.four': '4 veckor',
+  'progress.eightWeeks': '8 veckor',
   'muscle.current': 'Pågående pass',
   'muscle.latest': 'Senast slutförda pass',
   'muscle.lastSeven': 'Sista 7 dagarna',

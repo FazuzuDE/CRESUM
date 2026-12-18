@@ -131,6 +131,7 @@ export default {
   'muscle.workout': 'Тренинг',
   'muscle.seven': '7 дана',
   'muscle.four': '4 недеље',
+  'progress.eightWeeks': '8 недеља',
   'muscle.current': 'Тренутни тренинг',
   'muscle.latest': 'Последњи завршени тренинг',
   'muscle.lastSeven': 'Последњих 7 дана',

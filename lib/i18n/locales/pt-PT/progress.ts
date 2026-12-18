@@ -136,6 +136,7 @@ export default {
   'muscle.workout': 'Treino',
   'muscle.seven': '7 dias',
   'muscle.four': '4 semanas',
+  'progress.eightWeeks': '8 semanas',
   'muscle.current': 'Treino atual',
   'muscle.latest': 'Último treino concluído',
   'muscle.lastSeven': 'Últimos 7 dias',

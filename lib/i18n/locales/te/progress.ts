@@ -124,6 +124,7 @@ export default {
   'muscle.workout': 'వర్కౌట్',
   'muscle.seven': '7 రోజులు',
   'muscle.four': '4 వారాలు',
+  'progress.eightWeeks': '8 వారాలు',
   'muscle.current': 'ప్రస్తుత వర్కౌట్',
   'muscle.latest': 'చివరి పూర్తి వర్కౌట్',
   'muscle.lastSeven': 'చివరి 7 రోజులు',

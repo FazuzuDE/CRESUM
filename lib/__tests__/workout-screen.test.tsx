@@ -1,3 +1,4 @@
+import { AppScrollView } from '../../components/AppScrollView';
 import { isPressable } from './pressable';
 import { editWorkoutSet } from './set-entry-fixture';
 import { Text, StyleSheet, View } from 'react-native';
@@ -948,6 +949,17 @@ it('preserves logged sets and the rest deadline across theme switches and relaun
     expect(
       view!.root.findAllByProps({ testID: 'raw-set-value' }).length,
     ).toBeGreaterThan(0);
+    const workoutScroll = view!.root
+      .findByType(Workout)
+      .findAllByType(AppScrollView)
+      .find(
+        (node: { props: { workoutFooter?: unknown } }) =>
+          node.props.workoutFooter,
+      );
+    expect(workoutScroll?.props.workoutFooter.props.title).toBe('Save set');
+    expect(workoutScroll?.props.workoutFooter.props.accessibilityLabel).toBe(
+      'Complete set 2',
+    );
     await act(async () => pressable('Increase repetitions').props.onPress());
     expect(workout().exercises[0].sets[1].reps).toBe('8');
     expect(workout().exercises[0].sets[0]).toEqual(before.exercises[0].sets[0]);

@@ -3,6 +3,7 @@ import { radius, spacing, tempoColors, typography } from '@/lib/theme';
 export const useWorkoutStyles = createThemedStyles((colors) => ({
   rawTop: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
   rawBack: {
+    maxWidth: '45%',
     minHeight: 44,
     minWidth: 44,
     justifyContent: 'center',
@@ -107,6 +108,7 @@ export const useWorkoutStyles = createThemedStyles((colors) => ({
   },
   title: { ...typography.largeTitle, flexShrink: 1, color: colors.textPrimary },
   elapsed: {
+    maxWidth: '100%',
     backgroundColor: colors.primaryTint,
     borderRadius: radius.md,
     padding: spacing.sm,

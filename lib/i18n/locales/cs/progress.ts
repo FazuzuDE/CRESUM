@@ -129,6 +129,7 @@ export default {
   'muscle.workout': 'Trénink',
   'muscle.seven': '7 dní',
   'muscle.four': '4 týdny',
+  'progress.eightWeeks': '8 týdnů',
   'muscle.current': 'Aktuální trénink',
   'muscle.latest': 'Poslední dokončený trénink',
   'muscle.lastSeven': 'Posledních 7 dní',

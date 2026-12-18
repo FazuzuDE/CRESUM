@@ -140,6 +140,7 @@ export default {
   'muscle.workout': 'Stërvitja',
   'muscle.seven': '7 ditë',
   'muscle.four': '4 javë',
+  'progress.eightWeeks': '8 javë',
   'muscle.current': 'Stërvitja aktuale',
   'muscle.latest': 'Stërvitja e fundit e përfunduar',
   'muscle.lastSeven': '7 ditët e fundit',

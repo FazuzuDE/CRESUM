@@ -424,3 +424,19 @@ it('date picker uses shared day/month/year wheels and retains leap-day selection
     act(() => view.unmount());
   }
 });
+
+it('shows total hours for a multi-day workout in the list and details without mutating timestamps', () => {
+  const workout = completed({
+    finishedAt: 1_700_000_000_000 + (9901 * 60 + 26) * 1000,
+  });
+  const before = { ...workout };
+  const view = render(<WorkoutHistory history={[workout]} />);
+  try {
+    expect(serialized(view)).toContain('165:01:26');
+    act(() => summary(view, workout.name).props.onPress());
+    expect(serialized(view)).toContain('165:01:26');
+    expect(workout).toEqual(before);
+  } finally {
+    act(() => view.unmount());
+  }
+});

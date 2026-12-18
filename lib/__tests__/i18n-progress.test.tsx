@@ -1,3 +1,4 @@
+import { RawLoadTrend } from '../../components/RawLoadTrend';
 import { Modal, Text, TextInput } from 'react-native';
 import { MuscleProgress } from '../../components/MuscleProgress';
 import { MuscleMap } from '../../components/MuscleMap';
@@ -490,6 +491,41 @@ it('localizes canonical exercise names in the Thai muscle history and preserves 
     expect(ui.text()).toContain('เบนช์เพรสบาร์เบล');
     expect(ui.text()).toContain('CUSTOM bench');
     expect(JSON.stringify(records)).toBe(before);
+  } finally {
+    act(() => ui.view.unmount());
+  }
+});
+
+it('uses localized four- and eight-week controls and empty chart text on language changes', async () => {
+  const change = jest.fn();
+  const ui = await setup(
+    <RawLoadTrend
+      entries={[]}
+      now={now}
+      weeks={8}
+      onChange={change}
+      onOpen={() => {}}
+    />,
+  );
+  try {
+    for (const [language, four, eight] of [
+      ['ru', '4 недели', '8 недель'],
+      ['pl', '4 tygodnie', '8 tygodni'],
+      ['ar', '٤ أسابيع', '٨ أسابيع'],
+      ['de', '4 Wochen', '8 Wochen'],
+      ['en', '4 weeks', '8 weeks'],
+    ] as const) {
+      await act(async () => {
+        await ui.locale.select(language);
+      });
+      expect(ui.text()).toContain(
+        createTranslator(language)('performance.noSets', { period: eight }),
+      );
+      await ui.press(four);
+      expect(change).toHaveBeenLastCalledWith(4);
+      await ui.press(eight);
+      expect(change).toHaveBeenLastCalledWith(8);
+    }
   } finally {
     act(() => ui.view.unmount());
   }

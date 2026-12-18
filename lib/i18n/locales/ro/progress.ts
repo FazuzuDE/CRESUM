@@ -140,6 +140,7 @@ export default {
   'muscle.workout': 'Antrenament',
   'muscle.seven': '7 zile',
   'muscle.four': '4 săptămâni',
+  'progress.eightWeeks': '8 săptămâni',
   'muscle.current': 'Antrenamentul în curs',
   'muscle.latest': 'Ultimul antrenament finalizat',
   'muscle.lastSeven': 'Ultimele 7 zile',

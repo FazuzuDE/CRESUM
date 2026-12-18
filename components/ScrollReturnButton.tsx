@@ -25,41 +25,47 @@ export function ScrollReturnButton({
   disabled = false,
   bottomOverlay = 0,
   safeAreaBottom = false,
+  inline = false,
 }: {
   control: ScrollReturn;
   disabled?: boolean;
   bottomOverlay?: number;
   safeAreaBottom?: boolean;
+  inline?: boolean;
 }) {
   const s = useStyles();
   const { t } = useLocalization();
   const colors = useAppColors();
   const keyboardInset = useContext(KeyboardControlsInset);
   if (!control.visible || disabled || keyboardInset > 0) return null;
+  const button = (
+    <FloatingGlassButton
+      accessibilityLabel={
+        control.atTop
+          ? t('scroll.down')
+          : control.toTop
+            ? t('scroll.top')
+            : t('scroll.section')
+      }
+      accessibilityHint={control.atTop ? undefined : t('scroll.hint')}
+      onPress={control.jump}
+    >
+      <Ionicons
+        name={control.atTop ? 'arrow-down' : 'arrow-up'}
+        size={24}
+        color={colors.textPrimary}
+        accessible={false}
+      />
+    </FloatingGlassButton>
+  );
+  if (inline) return button;
   return (
     <SafeAreaView
       pointerEvents="box-none"
       edges={safeAreaBottom ? ['bottom'] : []}
       style={[s.anchor, { bottom: spacing.sm + bottomOverlay }]}
     >
-      <FloatingGlassButton
-        accessibilityLabel={
-          control.atTop
-            ? t('scroll.down')
-            : control.toTop
-              ? t('scroll.top')
-              : t('scroll.section')
-        }
-        accessibilityHint={control.atTop ? undefined : t('scroll.hint')}
-        onPress={control.jump}
-      >
-        <Ionicons
-          name={control.atTop ? 'arrow-down' : 'arrow-up'}
-          size={24}
-          color={colors.textPrimary}
-          accessible={false}
-        />
-      </FloatingGlassButton>
+      {button}
     </SafeAreaView>
   );
 }

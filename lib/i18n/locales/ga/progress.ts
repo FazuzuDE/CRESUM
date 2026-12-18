@@ -144,6 +144,7 @@ export default {
   'muscle.workout': 'Seisiún traenála',
   'muscle.seven': '7 lá',
   'muscle.four': '4 seachtaine',
+  'progress.eightWeeks': '8 seachtaine',
   'muscle.current': 'Seisiún reatha',
   'muscle.latest': 'An seisiún deireanach a críochnaíodh',
   'muscle.lastSeven': '7 lá anuas',

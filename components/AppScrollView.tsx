@@ -29,7 +29,10 @@ import { TabContentLayout } from './TabContentMotion';
 import { useAppTheme } from './AppThemeProvider';
 import { GlassCard } from './GlassCard';
 import { useScrollReturn } from './useScrollReturn';
-import { ScrollReturnButton } from './ScrollReturnButton';
+import {
+  FLOATING_GLASS_BUTTON_SIZE,
+  ScrollReturnButton,
+} from './ScrollReturnButton';
 
 // Keep the native ref and event callbacks usable by workout drag/edge scrolling.
 export const AppScrollView = forwardRef<
@@ -38,6 +41,8 @@ export const AppScrollView = forwardRef<
     SafeAreaScrollProps & {
       sectionPositions?: ProgressSectionPosition[];
       dockAware?: boolean;
+      // Pass null to reserve only the jump control on an active workout.
+      workoutFooter?: ReactElement | null;
       branded?: boolean;
       back?: BrandBackAction;
     }
@@ -45,6 +50,7 @@ export const AppScrollView = forwardRef<
   {
     children,
     dockAware = false,
+    workoutFooter,
     branded = false,
     back,
     fixedHeader,
@@ -83,6 +89,20 @@ export const AppScrollView = forwardRef<
       isValidElement(child) ? String(child.key ?? i) : String(i),
     ),
   ]);
+  const separateActions = workoutFooter !== undefined;
+  const jump = (
+    <ScrollReturnButton
+      control={control}
+      inline={separateActions}
+      bottomOverlay={bottomOverlay}
+      safeAreaBottom={safeAreaEdges.includes('bottom')}
+      disabled={
+        (dockAware && tab?.visible === false) ||
+        props.horizontal ||
+        props.scrollEnabled === false
+      }
+    />
+  );
   return (
     <BackSwipeBoundary style={[{ flex: 1 }, style]}>
       <ContentScrollView
@@ -95,7 +115,11 @@ export const AppScrollView = forwardRef<
         style={{ flex: 1 }}
         contentContainerStyle={[
           contentContainerStyle,
-          { paddingBottom: spacing.xxxl + spacing.lg + bottomOverlay },
+          {
+            paddingBottom: separateActions
+              ? spacing.sm
+              : spacing.xxxl + spacing.lg + bottomOverlay,
+          },
         ]}
         scrollEventThrottle={props.scrollEventThrottle ?? 16}
         onLayout={(event) => {
@@ -133,16 +157,33 @@ export const AppScrollView = forwardRef<
           });
         })}
       </ContentScrollView>
-      <ScrollReturnButton
-        control={control}
-        bottomOverlay={bottomOverlay}
-        safeAreaBottom={safeAreaEdges.includes('bottom')}
-        disabled={
-          (dockAware && tab?.visible === false) ||
-          props.horizontal ||
-          props.scrollEnabled === false
-        }
-      />
+      {separateActions ? (
+        <View
+          style={{
+            marginBottom: bottomOverlay,
+            // Hiding the jump button during a drag must not resize the viewport.
+            minHeight: control.visible
+              ? FLOATING_GLASS_BUTTON_SIZE + 2 * spacing.xs
+              : undefined,
+            width: '100%',
+            maxWidth: 600,
+            alignSelf: 'center',
+            paddingHorizontal: spacing.md,
+            paddingVertical: spacing.xs,
+            flexDirection: 'row',
+            justifyContent: 'flex-end',
+            alignItems: 'center',
+            gap: spacing.sm,
+          }}
+        >
+          {workoutFooter ? (
+            <View style={{ flex: 1, minWidth: 0 }}>{workoutFooter}</View>
+          ) : null}
+          {jump}
+        </View>
+      ) : (
+        jump
+      )}
     </BackSwipeBoundary>
   );
 });

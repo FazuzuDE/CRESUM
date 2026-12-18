@@ -128,6 +128,7 @@ export default {
   'muscle.workout': 'व्यायाम सत्र',
   'muscle.seven': '7 दिवस',
   'muscle.four': '4 आठवडे',
+  'progress.eightWeeks': '8 आठवडे',
   'muscle.current': 'सध्याचे व्यायाम सत्र',
   'muscle.latest': 'सर्वात अलीकडील पूर्ण सत्र',
   'muscle.lastSeven': 'मागील 7 दिवस',

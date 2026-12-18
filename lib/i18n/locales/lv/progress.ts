@@ -136,6 +136,7 @@ export default {
   'muscle.workout': 'Treniņš',
   'muscle.seven': '7 dienas',
   'muscle.four': '4 nedēļas',
+  'progress.eightWeeks': '8 nedēļas',
   'muscle.current': 'Pašreizējais treniņš',
   'muscle.latest': 'Pēdējais pabeigtais treniņš',
   'muscle.lastSeven': 'Pēdējās 7 dienas',

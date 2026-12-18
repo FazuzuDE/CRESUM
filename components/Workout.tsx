@@ -1,3 +1,4 @@
+import { duration } from '@/lib/workout-time';
 import { CoverThumbnail, CoverPicker, storePhoto } from './WorkoutCover';
 import { useRawFace } from './RawPerformance';
 import { gymSetting } from '@/lib/gym-profiles';
@@ -134,13 +135,6 @@ export const successHaptic = () => {
     Haptics.NotificationFeedbackType.Success,
   ).catch(() => {});
 };
-export const duration = (milliseconds: number) => {
-  const seconds = Math.max(0, Math.floor(milliseconds / 1000));
-  return [Math.floor(seconds / 60), seconds % 60]
-    .map((value) => String(value).padStart(2, '0'))
-    .join(':');
-};
-
 export function Workout({
   session,
   history,
@@ -474,6 +468,7 @@ export function Workout({
     : undefined;
   const nextStation = (station?.indices.at(-1) ?? index) + 1;
   const rest = remainingRestSeconds(session, now);
+  const elapsed = duration(now - session.startedAt);
   const estimate =
     estimatePlan && remainingWorkoutEstimate(session, estimatePlan, now);
   const estimateCaption =
@@ -937,6 +932,31 @@ export function Workout({
         ) : null}
       </>
     ) : null;
+  const saveAction =
+    raw &&
+    exercise &&
+    !exercise.cardio &&
+    !(exercise.exerciseGroup && station) &&
+    nextSet >= 0 ? (
+      <AppButton
+        forward
+        title={
+          pendingSet?.id === exercise.sets[nextSet].id
+            ? '!'
+            : t('entry.saveSet')
+        }
+        accessibilityLabel={t('workout.completeNamed', {
+          index: nextSet + 1,
+        })}
+        checked={false}
+        disabled={
+          dragging ||
+          busy ||
+          !entryIsValid(setValues(nextSet), exercise.libraryId)
+        }
+        onPress={() => toggle(nextSet, index, setValues(nextSet))}
+      />
+    ) : null;
   const programControls = exercise ? (
     <>
       <WorkoutProgram
@@ -1009,6 +1029,7 @@ export function Workout({
       <AppScrollView
         branded
         dockAware
+        workoutFooter={saveAction}
         ref={attachRef}
         scrollEnabled={!dragging}
         onScroll={onScroll}
@@ -1051,11 +1072,18 @@ export function Workout({
               accessibilityRole="button"
               accessibilityState={{ expanded: showOverview }}
               accessibilityLabel={t('history.details')}
+              accessibilityValue={{
+                text: t('workout.elapsed', { time: elapsed }),
+              }}
               onPress={() => setShowOverview((value) => !value)}
               style={s.rawBack}
             >
-              <Text style={s.elapsedText}>
-                {duration(now - session.startedAt)}
+              <Text
+                style={s.elapsedText}
+                numberOfLines={1}
+                adjustsFontSizeToFit
+              >
+                {elapsed}
               </Text>
             </Pressable>
           </View>
@@ -1071,10 +1099,10 @@ export function Workout({
                   <Text
                     style={s.elapsedText}
                     accessibilityLabel={t('workout.elapsed', {
-                      time: duration(now - session.startedAt),
+                      time: elapsed,
                     })}
                   >
-                    {duration(now - session.startedAt)}
+                    {elapsed}
                   </Text>
                 </View>
               </View>
@@ -1733,27 +1761,6 @@ export function Workout({
                           </View>
                         );
                       })}
-                    {raw && nextSet >= 0 ? (
-                      <AppButton
-                        forward
-                        title={
-                          pendingSet?.id === exercise.sets[nextSet].id
-                            ? '!'
-                            : t('entry.saveSet')
-                        }
-                        accessibilityLabel={t('workout.completeNamed', {
-                          index: nextSet + 1,
-                        })}
-                        checked={false}
-                        disabled={
-                          busy ||
-                          !entryIsValid(setValues(nextSet), exercise.libraryId)
-                        }
-                        onPress={() =>
-                          toggle(nextSet, index, setValues(nextSet))
-                        }
-                      />
-                    ) : null}
                     {raw ? setOptions : null}
                     {raw ? exerciseTools : null}
                     <AppButton
