@@ -1,3 +1,7 @@
+import {
+  LIBRARY_FAVORITES_KEY,
+  waitForFavoriteWrites,
+} from './library-discovery';
 import { PERSONAL_NOTES_KEY } from './personal-notes';
 import { CARDIO_TIMERS_KEY } from './cardio-timer';
 import { BACKUP_POLICY_KEY } from './backup-policy';
@@ -13,6 +17,7 @@ import { LANGUAGE_PREFERENCE_KEY } from './i18n/preference-store';
 // Remove the canonical workout document last. If interrupted earlier, it still
 // protects the existing workouts from legacy re-import or first-run gating.
 export const LOCAL_DATA_KEYS = [
+  LIBRARY_FAVORITES_KEY,
   BODY_WEIGHT_KEY,
   ONBOARDING_KEY,
   PROGRAM_KEY,
@@ -54,6 +59,7 @@ export async function resetLocalData(
   let backup: (readonly [string, string | null])[];
   try {
     await waitForPendingWrites();
+    await waitForFavoriteWrites();
     backup = await Promise.all(
       RESET_DATA_KEYS.map(
         async (key) => [key, await storage.getItem(key)] as const,

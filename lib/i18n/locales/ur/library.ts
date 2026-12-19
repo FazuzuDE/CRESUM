@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'نچلی کمر کے نمایاں حصے فیشیا کے نیچے کی ساخت کا خاکہ ہیں۔',
   'exerciseMuscles.none': 'کوئی عضلہ درج نہیں',
+  'library.shortTitle': 'لائبریری',
+  'library.recent': 'حالیہ',
+  'library.favorites': 'پسندیدہ',
+  'library.resetFilters': 'فلٹرز ری سیٹ کریں',
+  'library.alphabetical': 'حروف تہجی کی ترتیب',
+  'library.addTitle': 'ورزشیں شامل کریں',
+  'library.backWorkout': 'ورزش پر واپس جائیں',
+  'library.inWorkout': 'ورزش میں',
+  'library.clearSearch': 'تلاش صاف کریں',
   'library.title': 'ورزشوں کی فہرست',
   'library.count': {
     one: '{{count, number}} ورزشیں',

@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'Najważniejsze punkty dolnych pleców to schematyczne projekcje poniżej powięzi.',
   'exerciseMuscles.none': 'Brak',
+  'library.shortTitle': 'Biblioteka',
+  'library.recent': 'Ostatnie',
+  'library.favorites': 'Ulubione',
+  'library.resetFilters': 'Wyczyść filtry',
+  'library.alphabetical': 'Kolejność alfabetyczna',
+  'library.addTitle': 'Dodaj ćwiczenia',
+  'library.backWorkout': 'Wróć do treningu',
+  'library.inWorkout': 'W treningu',
+  'library.clearSearch': 'Wyczyść wyszukiwanie',
   'library.title': 'Biblioteka ćwiczeń',
   'library.count': {
     one: '{{count, number}} ćwiczenie',

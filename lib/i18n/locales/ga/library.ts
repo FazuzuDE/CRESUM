@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'Is teilgin scéimreacha faoin bhfaiscia iad na réimsí aibhsithe in íochtar an droma.',
   'exerciseMuscles.none': 'Níl aon cheann liostaithe',
+  'library.shortTitle': 'Leabharlann',
+  'library.recent': 'Le déanaí',
+  'library.favorites': 'Ceanáin',
+  'library.resetFilters': 'Athshocraigh scagairí',
+  'library.alphabetical': 'Ord aibítre',
+  'library.addTitle': 'Cuir cleachtaí leis',
+  'library.backWorkout': 'Ar ais chuig an seisiún',
+  'library.inWorkout': 'Sa seisiún',
+  'library.clearSearch': 'Glan an cuardach',
   'library.title': 'Leabharlann cleachtaí',
   'library.count': {
     one: '{{count, number}} cleachtadh',

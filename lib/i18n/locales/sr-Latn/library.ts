@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'Oznake na donjem delu leđa šematski prikazuju mišiće ispod fascije.',
   'exerciseMuscles.none': 'Nema navedenih mišića',
+  'library.shortTitle': 'Biblioteka',
+  'library.recent': 'Nedavne',
+  'library.favorites': 'Omiljene',
+  'library.resetFilters': 'Poništi filtere',
+  'library.alphabetical': 'Po abecedi',
+  'library.addTitle': 'Dodaj vežbe',
+  'library.backWorkout': 'Nazad na trening',
+  'library.inWorkout': 'Na treningu',
+  'library.clearSearch': 'Obriši pretragu',
   'library.title': 'Biblioteka vežbi',
   'library.count': {
     one: '{{count, number}} vežba',

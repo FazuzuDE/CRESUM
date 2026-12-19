@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'Onderrug highlights zijn schematische projecties onder fascia.',
   'exerciseMuscles.none': 'Geen',
+  'library.shortTitle': 'Bibliotheek',
+  'library.recent': 'Onlangs',
+  'library.favorites': 'Favorieten',
+  'library.resetFilters': 'Filters wissen',
+  'library.alphabetical': 'Alfabetische volgorde',
+  'library.addTitle': 'Oefeningen toevoegen',
+  'library.backWorkout': 'Terug naar training',
+  'library.inWorkout': 'In training',
+  'library.clearSearch': 'Zoekopdracht wissen',
   'library.title': 'Oefeningenbibliotheek',
   'library.count': {
     one: '{{count, number}} oefening',

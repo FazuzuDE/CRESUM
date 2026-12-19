@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'Vùng tô ở lưng dưới là hình chiếu sơ đồ của các vùng bên dưới mạc cơ.',
   'exerciseMuscles.none': 'Không có mục nào',
+  'library.shortTitle': 'Thư viện',
+  'library.recent': 'Gần đây',
+  'library.favorites': 'Yêu thích',
+  'library.resetFilters': 'Đặt lại bộ lọc',
+  'library.alphabetical': 'Thứ tự chữ cái',
+  'library.addTitle': 'Thêm bài tập',
+  'library.backWorkout': 'Quay lại buổi tập',
+  'library.inWorkout': 'Trong buổi tập',
+  'library.clearSearch': 'Xóa tìm kiếm',
   'library.title': 'Thư viện bài tập',
   'library.count': {
     other: '{{count, number}} bài tập',

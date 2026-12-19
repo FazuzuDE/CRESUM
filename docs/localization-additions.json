@@ -12058,5 +12058,269 @@
     "context": "StringLiteral/ConditionalExpression/PropertyAssignment:display/ObjectLiteralExpression/JsxExpression",
     "kind": "internal",
     "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/ExerciseLibrary.tsx",
+    "line": 351,
+    "text": "library.backProfile",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:backLabel",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "components/ExerciseLibrary.tsx",
+    "line": 353,
+    "text": "library.backWorkout",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/CallExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "components/ExerciseLibrary.tsx",
+    "line": 354,
+    "text": "library.back",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/CallExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "components/ExerciseLibrary.tsx",
+    "line": 385,
+    "text": "workout.replaceExercise",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:title",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "components/ExerciseLibrary.tsx",
+    "line": 387,
+    "text": "library.shortTitle",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/CallExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "components/ExerciseLibrary.tsx",
+    "line": 388,
+    "text": "library.addTitle",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/CallExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "components/ExerciseLibrary.tsx",
+    "line": 520,
+    "text": "Statistics",
+    "context": "StringLiteral/CallExpression/ArrowFunction/ConditionalExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "components/RawLibrary.tsx",
+    "line": 83,
+    "text": "close",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "components/RawLibrary.tsx",
+    "line": 83,
+    "text": "menu-outline",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "components/RawLibrary.tsx",
+    "line": 115,
+    "text": "muscle",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "components/RawLibrary.tsx",
+    "line": 115,
+    "text": "equipment",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "components/RawLibrary.tsx",
+    "line": 176,
+    "text": "all",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "components/RawLibrary.tsx",
+    "line": 176,
+    "text": "recent",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "components/RawLibrary.tsx",
+    "line": 176,
+    "text": "favorites",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "components/RawLibrary.tsx",
+    "line": 177,
+    "text": "all",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "components/RawLibrary.tsx",
+    "line": 177,
+    "text": "favorites",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "components/RawLibrary.tsx",
+    "line": 242,
+    "text": "muscle",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "components/RawLibrary.tsx",
+    "line": 242,
+    "text": "equipment",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "components/RawLibrary.tsx",
+    "line": 250,
+    "text": "library.filterMuscle",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:accessibilityLabel",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "components/RawLibrary.tsx",
+    "line": 251,
+    "text": "library.filterEquipment",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:accessibilityLabel",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "components/RawLibrary.tsx",
+    "line": 445,
+    "text": "star",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "components/RawLibrary.tsx",
+    "line": 445,
+    "text": "star-outline",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "lib/library-discovery.ts",
+    "line": 4,
+    "text": "cresum_library_favorites_v1",
+    "context": "StringLiteral/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "lib/library-discovery.ts",
+    "line": 11,
+    "text": "Invalid exercise favorites",
+    "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "lib/library-discovery.ts",
+    "line": 34,
+    "text": "barbell-bench-press",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "lib/library-discovery.ts",
+    "line": 35,
+    "text": "lat-pulldown",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "lib/library-discovery.ts",
+    "line": 36,
+    "text": "leg-press",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "lib/library-discovery.ts",
+    "line": 37,
+    "text": "cable-chest-fly",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "lib/library-discovery.ts",
+    "line": 40,
+    "text": "machine-chest-press",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "lib/library-discovery.ts",
+    "line": 41,
+    "text": "plate-loaded-incline-chest-press",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "lib/library-discovery.ts",
+    "line": 42,
+    "text": "plate-loaded-decline-chest-press",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "components/ExerciseLibrary.tsx",
+    "line": 690,
+    "text": "fullScreen",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:presentationStyle/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "components/ExerciseLibrary.tsx",
+    "line": 690,
+    "text": "pageSheet",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:presentationStyle/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal library scope, identifier, icon name or React Native property."
   }
 ]

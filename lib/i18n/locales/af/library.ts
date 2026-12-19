@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'Die gemerkte laeruggebiede wys skematies waar die spiere onder die fassia lê.',
   'exerciseMuscles.none': 'Geen gelys nie',
+  'library.shortTitle': 'Biblioteek',
+  'library.recent': 'Onlangs',
+  'library.favorites': 'Gunstelinge',
+  'library.resetFilters': 'Stel filters terug',
+  'library.alphabetical': 'Alfabetiese volgorde',
+  'library.addTitle': 'Voeg oefeninge by',
+  'library.backWorkout': 'Terug na oefensessie',
+  'library.inWorkout': 'In oefensessie',
+  'library.clearSearch': 'Vee soektog uit',
   'library.title': 'Oefeningbiblioteek',
   'library.count': {
     one: '{{count, number}} oefening',

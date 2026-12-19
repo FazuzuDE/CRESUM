@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'Alaselän merkinnät kuvaavat kaavamaisesti lihaskalvon alla olevia alueita.',
   'exerciseMuscles.none': 'Ei lueteltuja lihaksia',
+  'library.shortTitle': 'Kirjasto',
+  'library.recent': 'Viimeisimmät',
+  'library.favorites': 'Suosikit',
+  'library.resetFilters': 'Nollaa suodattimet',
+  'library.alphabetical': 'Aakkosjärjestys',
+  'library.addTitle': 'Lisää liikkeitä',
+  'library.backWorkout': 'Takaisin harjoitukseen',
+  'library.inWorkout': 'Harjoituksessa',
+  'library.clearSearch': 'Tyhjennä haku',
   'library.title': 'Liikekirjasto',
   'library.count': {
     one: '{{count, number}} liike',

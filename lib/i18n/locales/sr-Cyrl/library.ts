@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'Ознаке на доњем делу леђа шематски приказују мишиће испод фасције.',
   'exerciseMuscles.none': 'Нема наведених мишића',
+  'library.shortTitle': 'Библиотека',
+  'library.recent': 'Недавне',
+  'library.favorites': 'Омиљене',
+  'library.resetFilters': 'Поништи филтере',
+  'library.alphabetical': 'По азбучном реду',
+  'library.addTitle': 'Додај вежбе',
+  'library.backWorkout': 'Назад на тренинг',
+  'library.inWorkout': 'На тренингу',
+  'library.clearSearch': 'Обриши претрагу',
   'library.title': 'Библиотека вежби',
   'library.count': {
     one: '{{count, number}} вежба',

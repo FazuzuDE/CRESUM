@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'Las formas en relieve de la zona lumbar son proyecciones esquemáticas bajo la fascia.',
   'exerciseMuscles.none': 'Ninguno incluido en la lista',
+  'library.shortTitle': 'Biblioteca',
+  'library.recent': 'Recientes',
+  'library.favorites': 'Favoritos',
+  'library.resetFilters': 'Restablecer filtros',
+  'library.alphabetical': 'Orden alfabético',
+  'library.addTitle': 'Añadir ejercicios',
+  'library.backWorkout': 'Volver al entrenamiento',
+  'library.inWorkout': 'En el entrenamiento',
+  'library.clearSearch': 'Borrar búsqueda',
   'library.title': 'Biblioteca de ejercicios',
   'library.count': {
     one: '{{count, number}} ejercicio',

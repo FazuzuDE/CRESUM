@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'הסימון בגב התחתון הוא ייצוג סכמטי של השרירים שמתחת למעטפת רקמת החיבור.',
   'exerciseMuscles.none': 'לא מופיעים שרירים',
+  'library.shortTitle': 'ספרייה',
+  'library.recent': 'אחרונים',
+  'library.favorites': 'מועדפים',
+  'library.resetFilters': 'איפוס מסננים',
+  'library.alphabetical': 'סדר אלפביתי',
+  'library.addTitle': 'הוספת תרגילים',
+  'library.backWorkout': 'חזרה לאימון',
+  'library.inWorkout': 'באימון',
+  'library.clearSearch': 'ניקוי החיפוש',
   'library.title': 'ספריית תרגילים',
   'library.count': {
     one: '{{count, number}} תרגיל',

@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'Os relevos da região lombar são projeções esquemáticas sob a fáscia.',
   'exerciseMuscles.none': 'Nenhum listado',
+  'library.shortTitle': 'Biblioteca',
+  'library.recent': 'Recentes',
+  'library.favorites': 'Favoritos',
+  'library.resetFilters': 'Limpar filtros',
+  'library.alphabetical': 'Ordem alfabética',
+  'library.addTitle': 'Adicionar exercícios',
+  'library.backWorkout': 'Voltar ao treino',
+  'library.inWorkout': 'No treino',
+  'library.clearSearch': 'Limpar busca',
   'library.title': 'Biblioteca de exercícios',
   'library.count': {
     zero: '{{count, number}} exercícios',

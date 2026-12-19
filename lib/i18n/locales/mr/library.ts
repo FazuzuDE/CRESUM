@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'पाठीच्या खालच्या भागातील ठळक भाग हे स्नायूंच्या आवरणाखालील योजनाबद्ध प्रक्षेप आहेत.',
   'exerciseMuscles.none': 'यादीत नाही',
+  'library.shortTitle': 'लायब्ररी',
+  'library.recent': 'अलीकडील',
+  'library.favorites': 'आवडते',
+  'library.resetFilters': 'फिल्टर रीसेट करा',
+  'library.alphabetical': 'वर्णक्रमानुसार',
+  'library.addTitle': 'व्यायाम जोडा',
+  'library.backWorkout': 'वर्कआउटवर परत जा',
+  'library.inWorkout': 'वर्कआउटमध्ये',
+  'library.clearSearch': 'शोध साफ करा',
   'library.title': 'व्यायाम ग्रंथालय',
   'library.count': {
     one: '{{count, number}} व्यायाम',

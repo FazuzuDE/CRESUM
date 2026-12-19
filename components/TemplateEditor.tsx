@@ -4,6 +4,7 @@ import { useWeightUnits } from './WeightUnitsProvider';
 import {
   createThemedStyles,
   useAppColors,
+  useAppTheme,
 } from '@/components/AppThemeProvider';
 import {
   LocalizedText as Text,
@@ -19,7 +20,11 @@ import {
   type EquipmentCompositionDraft,
 } from './ExerciseGroupComposer';
 import { createWorkoutSnapshotId } from '@/lib/workout-snapshot-id';
-import type { PlannedSet, WorkoutTemplate } from '@/lib/workout-model';
+import type {
+  PlannedSet,
+  WorkoutTemplate,
+  WorkoutSession,
+} from '@/lib/workout-model';
 import { applyEquipmentGroupDraft } from '@/lib/exercise-groups';
 import { useRef, useState } from 'react';
 import { ExerciseEquipmentRow } from './ExerciseEquipmentRow';
@@ -56,6 +61,7 @@ import { formatEntryNumber } from '@/lib/i18n/format';
 import type { MessageKey } from '@/lib/i18n/messages';
 
 type Props = {
+  history?: readonly WorkoutSession[];
   mode: 'create' | 'edit';
   template?: WorkoutTemplate;
   initialStep?: 'library' | 'composition';
@@ -75,6 +81,7 @@ type Configuration = {
 };
 
 export function TemplateEditor({
+  history,
   mode,
   template,
   busy,
@@ -84,6 +91,7 @@ export function TemplateEditor({
   initialExerciseId,
 }: Props) {
   const colors = useAppColors();
+  const raw = useAppTheme().palette === 'raw';
   const s = useStyles();
   const { t, locale } = useLocalization();
   const { unit, entry: weightText } = useWeightUnits();
@@ -783,6 +791,7 @@ export function TemplateEditor({
   return (
     <>
       <ExerciseLibrary
+        history={raw ? history : undefined}
         visible={step === 'library' || configuringFromLibrary}
         onClose={goBack}
         onAdd={(exercise) => selectExercise(exercise.id)}

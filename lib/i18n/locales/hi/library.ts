@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'पीठ के निचले भाग के हाइलाइट, फैशिया के नीचे की मांसपेशियों के सांकेतिक प्रक्षेप हैं।',
   'exerciseMuscles.none': 'कोई सूचीबद्ध नहीं',
+  'library.shortTitle': 'लाइब्रेरी',
+  'library.recent': 'हाल के',
+  'library.favorites': 'पसंदीदा',
+  'library.resetFilters': 'फ़िल्टर रीसेट करें',
+  'library.alphabetical': 'वर्णानुक्रम',
+  'library.addTitle': 'व्यायाम जोड़ें',
+  'library.backWorkout': 'वर्कआउट पर वापस जाएँ',
+  'library.inWorkout': 'वर्कआउट में',
+  'library.clearSearch': 'खोज साफ़ करें',
   'library.title': 'अभ्यास लाइब्रेरी',
   'library.count': {
     one: '{{count, number}} अभ्यास',

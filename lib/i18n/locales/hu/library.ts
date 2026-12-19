@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'A deréktáji kiemelések a fascia alatti képletek sematikus vetületei.',
   'exerciseMuscles.none': 'Nincs felsorolva',
+  'library.shortTitle': 'Gyűjtemény',
+  'library.recent': 'Legutóbbiak',
+  'library.favorites': 'Kedvencek',
+  'library.resetFilters': 'Szűrők törlése',
+  'library.alphabetical': 'Betűrend',
+  'library.addTitle': 'Gyakorlatok hozzáadása',
+  'library.backWorkout': 'Vissza az edzéshez',
+  'library.inWorkout': 'Az edzésben',
+  'library.clearSearch': 'Keresés törlése',
   'library.title': 'Gyakorlattár',
   'library.count': {
     one: '{{count, number}} gyakorlat',

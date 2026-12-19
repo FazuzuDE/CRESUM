@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'Merkingar í mjóbaki sýna á skýringarmynd vöðva sem liggja undir bandvefshimnu.',
   'exerciseMuscles.none': 'Engir skráðir',
+  'library.shortTitle': 'Safn',
+  'library.recent': 'Nýlegar',
+  'library.favorites': 'Uppáhalds',
+  'library.resetFilters': 'Hreinsa síur',
+  'library.alphabetical': 'Stafrófsröð',
+  'library.addTitle': 'Bæta við æfingum',
+  'library.backWorkout': 'Til baka í æfingu',
+  'library.inWorkout': 'Í æfingunni',
+  'library.clearSearch': 'Hreinsa leit',
   'library.title': 'Æfingasafn',
   'library.count': {
     one: '{{count, number}} æfing',

@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'கீழ் முதுகில் வண்ணமிட்ட பகுதிகள் தசை உறைக்குக் கீழுள்ள தசைகளின் தோராயமான இடத்தைக் காட்டுகின்றன.',
   'exerciseMuscles.none': 'பட்டியலிடப்படாத',
+  'library.shortTitle': 'நூலகம்',
+  'library.recent': 'சமீபத்தியவை',
+  'library.favorites': 'விருப்பங்கள்',
+  'library.resetFilters': 'வடிப்பான்களை மீட்டமை',
+  'library.alphabetical': 'அகர வரிசை',
+  'library.addTitle': 'பயிற்சிகளைச் சேர்',
+  'library.backWorkout': 'பயிற்சி அமர்வுக்குத் திரும்பு',
+  'library.inWorkout': 'அமர்வில்',
+  'library.clearSearch': 'தேடலை அழி',
   'library.title': 'பயிற்சி நூலகம்',
   'library.count': {
     one: '{{count, number}} பயிற்சி',

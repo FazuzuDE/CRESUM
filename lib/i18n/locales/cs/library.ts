@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'Vzpřimovače páteře v bedrech jsou schematicky znázorněné pod fascií.',
   'exerciseMuscles.none': 'Není uvedeno',
+  'library.shortTitle': 'Knihovna',
+  'library.recent': 'Nedávné',
+  'library.favorites': 'Oblíbené',
+  'library.resetFilters': 'Zrušit filtry',
+  'library.alphabetical': 'Podle abecedy',
+  'library.addTitle': 'Přidat cviky',
+  'library.backWorkout': 'Zpět na trénink',
+  'library.inWorkout': 'V tréninku',
+  'library.clearSearch': 'Vymazat hledání',
   'library.title': 'Knihovna cviků',
   'library.count': {
     one: '{{count, number}} cvik',

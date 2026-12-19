@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     '허리의 강조 표시는 근막 아래 근육의 개략적인 투영입니다.',
   'exerciseMuscles.none': '표시된 항목 없음',
+  'library.shortTitle': '라이브러리',
+  'library.recent': '최근 운동',
+  'library.favorites': '즐겨찾기',
+  'library.resetFilters': '필터 초기화',
+  'library.alphabetical': '이름순',
+  'library.addTitle': '운동 추가',
+  'library.backWorkout': '운동으로 돌아가기',
+  'library.inWorkout': '추가한 운동',
+  'library.clearSearch': '검색어 지우기',
   'library.title': '운동 라이브러리',
   'library.count': {
     other: '운동 {{count, number}}개',

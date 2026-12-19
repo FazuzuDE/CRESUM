@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'Գոտկատեղում նշված հատվածները ֆասցիայի տակ գտնվող մկանների սխեմատիկ պատկերներն են։',
   'exerciseMuscles.none': 'Ցանկում նշված չեն',
+  'library.shortTitle': 'Գրադարան',
+  'library.recent': 'Վերջինները',
+  'library.favorites': 'Ընտրանի',
+  'library.resetFilters': 'Զրոյացնել զտիչները',
+  'library.alphabetical': 'Այբբենական կարգ',
+  'library.addTitle': 'Ավելացնել վարժություններ',
+  'library.backWorkout': 'Վերադառնալ մարզմանը',
+  'library.inWorkout': 'Մարզման մեջ',
+  'library.clearSearch': 'Մաքրել որոնումը',
   'library.title': 'Վարժությունների գրադարան',
   'library.count': {
     one: '{{count, number}} վարժություն',

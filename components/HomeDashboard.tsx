@@ -1708,6 +1708,7 @@ export function HomeDashboard({
         ) : null}
         {builderOpen && createTemplate ? (
           <TemplateEditor
+            history={history}
             mode="create"
             busy={busy}
             onCancel={() => setBuilderOpen(false)}

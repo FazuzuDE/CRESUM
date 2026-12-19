@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     '腰背部の強調表示は筋膜の下にある筋肉を模式的に投影したものです。',
   'exerciseMuscles.none': '記載なし',
+  'library.shortTitle': 'ライブラリ',
+  'library.recent': '最近使った種目',
+  'library.favorites': 'お気に入り',
+  'library.resetFilters': 'フィルターをリセット',
+  'library.alphabetical': '名前順',
+  'library.addTitle': '種目を追加',
+  'library.backWorkout': 'トレーニングに戻る',
+  'library.inWorkout': '追加済みの種目',
+  'library.clearSearch': '検索をクリア',
   'library.title': 'エクササイズライブラリ',
   'library.count': {
     other: '{{count, number}}種目',

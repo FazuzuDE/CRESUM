@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'Jostasvietas izcēlumi shematiski attēlo apvidus zem fascijas.',
   'exerciseMuscles.none': 'Nav norādīti',
+  'library.shortTitle': 'Bibliotēka',
+  'library.recent': 'Nesenie',
+  'library.favorites': 'Izlase',
+  'library.resetFilters': 'Atiestatīt filtrus',
+  'library.alphabetical': 'Alfabēta secībā',
+  'library.addTitle': 'Pievienot vingrinājumus',
+  'library.backWorkout': 'Atpakaļ uz treniņu',
+  'library.inWorkout': 'Treniņā',
+  'library.clearSearch': 'Notīrīt meklēšanu',
   'library.title': 'Vingrinājumu bibliotēka',
   'library.count': {
     zero: 'Vingrinājumu skaits: {{count, number}}',

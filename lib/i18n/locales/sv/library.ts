@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'Markeringarna för ländryggen visar schematiskt området under bindväven.',
   'exerciseMuscles.none': 'Inga angivna',
+  'library.shortTitle': 'Bibliotek',
+  'library.recent': 'Senaste',
+  'library.favorites': 'Favoriter',
+  'library.resetFilters': 'Återställ filter',
+  'library.alphabetical': 'Alfabetisk ordning',
+  'library.addTitle': 'Lägg till övningar',
+  'library.backWorkout': 'Tillbaka till passet',
+  'library.inWorkout': 'I passet',
+  'library.clearSearch': 'Rensa sökning',
   'library.title': 'Övningsbibliotek',
   'library.count': {
     one: '{{count, number}} övning',

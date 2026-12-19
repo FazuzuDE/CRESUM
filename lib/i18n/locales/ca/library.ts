@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'La zona lumbar es mostra en una projecció esquemàtica per sota de la fàscia.',
   'exerciseMuscles.none': 'No se n’indica cap',
+  'library.shortTitle': 'Biblioteca',
+  'library.recent': 'Recents',
+  'library.favorites': 'Preferits',
+  'library.resetFilters': 'Restableix els filtres',
+  'library.alphabetical': 'Ordre alfabètic',
+  'library.addTitle': 'Afegeix exercicis',
+  'library.backWorkout': 'Torna a l’entrenament',
+  'library.inWorkout': 'A l’entrenament',
+  'library.clearSearch': 'Esborra la cerca',
   'library.title': 'Biblioteca d’exercicis',
   'library.count': {
     one: '{{count, number}} exercici',

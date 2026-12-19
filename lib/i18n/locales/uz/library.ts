@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'Bel mushaklari xaritada fastsiya ostidagi taxminiy joylashuviga koʻra belgilangan.',
   'exerciseMuscles.none': 'Roʻyxatda yoʻq',
+  'library.shortTitle': 'Kutubxona',
+  'library.recent': 'Oxirgilar',
+  'library.favorites': 'Sevimlilar',
+  'library.resetFilters': 'Filtrlarni tiklash',
+  'library.alphabetical': 'Alifbo tartibida',
+  'library.addTitle': 'Mashqlar qo‘shish',
+  'library.backWorkout': 'Mashg‘ulotga qaytish',
+  'library.inWorkout': 'Mashg‘ulotda',
+  'library.clearSearch': 'Qidiruvni tozalash',
   'library.title': 'Mashqlar kutubxonasi',
   'library.count': {
     one: '{{count, number}} ta mashq',

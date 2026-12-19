@@ -16,7 +16,15 @@ import {
 } from '@/components/LayoutDirection';
 import { ScreenModal } from './ScreenModal';
 import { AppFlatList } from './AppFlatList';
-import { useRawFace } from './RawPerformance';
+import { RawLibraryBar, RawLibraryHeader, RawLibraryRow } from './RawLibrary';
+import { useLibraryFavorites } from './useLibraryFavorites';
+import {
+  libraryMatches,
+  groupMuscleResults,
+  recentExerciseIds,
+  type LibraryScope,
+} from '@/lib/library-discovery';
+import { formatLocaleTag } from '@/lib/i18n/format';
 import { BrandHeader } from './BrandHeader';
 import { AppPicker } from './AppPicker';
 import { WheelPickerSheet } from './WheelPickerSheet';
@@ -95,7 +103,17 @@ export function ExerciseLibrary({
   onCloseOverlay,
 }: ExerciseLibraryProps) {
   const raw = useAppTheme().palette === 'raw';
-  const face = useRawFace(raw);
+  const favorites = useLibraryFavorites(raw && visible);
+  const [scope, setScope] = useState<LibraryScope>('all');
+  const [scrolled, setScrolled] = useState(false);
+  const [sorted, sort] = useState(false);
+  const recent = useMemo(
+    () =>
+      raw && visible && scope === 'recent' && history
+        ? recentExerciseIds(history)
+        : [],
+    [raw, visible, scope, history],
+  );
   const colors = useAppColors();
   const s = useStyles();
   const { locale, t } = useLocalization();
@@ -147,6 +165,10 @@ export function ExerciseLibrary({
       equipmentFilterOptions.findIndex((item) => item.id === equipment) + 1,
   };
 
+  const openFilter = (group: FilterGroup) => {
+    Keyboard.dismiss();
+    setFilterDraft({ group, row: selectedRows[group] });
+  };
   const reset = () => {
     setFilterDraft(undefined);
     setQuery('');
@@ -163,11 +185,16 @@ export function ExerciseLibrary({
     setGobletId(undefined);
     setGobletEquipmentOpen(false);
     reset();
+    setScope('all');
+    sort(false);
     onClose();
   };
 
   useEffect(() => {
     if (!visible) {
+      setScrolled(false);
+      setScope('all');
+      sort(false);
       setDetailAddition(undefined);
       setGobletId(undefined);
       setGobletEquipmentOpen(false);
@@ -198,19 +225,53 @@ export function ExerciseLibrary({
     return () => clearTimeout(timer);
   }, [visible, detailAdded, detailAddition]);
 
-  const results = useMemo(
+  const exact = Boolean(alternatives) || (raw && scope !== 'all');
+  const matches = useMemo(
     () =>
       visible
         ? searchLocalizedExercises(
             { query, muscle, equipment },
             locale,
-            Boolean(alternatives),
+            exact,
           ).filter(
             (exercise) =>
               !alternatives || alternatives.ids.includes(exercise.id),
           )
         : [],
-    [visible, query, muscle, equipment, locale, alternatives],
+    [visible, query, muscle, equipment, locale, alternatives, exact],
+  );
+  const favoriteIds = scope === 'favorites' ? favorites.ids : undefined;
+  const ranked = useMemo(() => {
+    if (!raw) return matches;
+    const searching = !!(query.trim() || muscle || equipment);
+    const list = libraryMatches(
+      matches,
+      scope,
+      favoriteIds ?? recent,
+      searching,
+      muscle === 'chest' && equipment === 'machine',
+    );
+    if (!sorted || searching) return list;
+    const collator = new Intl.Collator(formatLocaleTag(locale));
+    const label = (x: LibraryExercise) =>
+      catalogLabel(locale, 'exercise', x.id, x.name);
+    return list.sort((a, b) => collator.compare(label(a), label(b)));
+  }, [
+    matches,
+    raw,
+    sorted,
+    scope,
+    locale,
+    query,
+    muscle,
+    equipment,
+    favoriteIds,
+    recent,
+  ]);
+  const { items: results, primaryCount } = useMemo(
+    () =>
+      groupMuscleResults(ranked, raw && scope === 'all' ? muscle : undefined),
+    [ranked, raw, scope, muscle],
   );
   const selectionMode = Boolean(onToggle);
   const browsing = !selectionMode && !onAdd && !alternatives;
@@ -276,6 +337,8 @@ export function ExerciseLibrary({
     );
   };
 
+  const live = !!onAdd && allowCardio;
+  const libraryBack = overlay ? (onCloseOverlay ?? close) : close;
   const content = (
     <SafeAreaView edges={[]} style={s.sheet}>
       <View
@@ -285,90 +348,154 @@ export function ExerciseLibrary({
       >
         <AppFlatList
           safeAreaEdges={['top', 'left', 'right']}
-          dockAware={presentation === 'page'}
+          dockAware={!raw && presentation === 'page'}
+          hideScrollReturn={raw && !scrolled}
+          onScroll={
+            raw
+              ? ({ nativeEvent }) => {
+                  const next = nativeEvent.contentOffset.y > 60;
+                  if (next !== scrolled) setScrolled(next);
+                }
+              : undefined
+          }
           fixedHeader={
-            <BrandHeader
-              back={{
-                accessibilityLabel: t(
-                  presentation === 'page'
+            raw ? (
+              <RawLibraryBar
+                browse={browsing}
+                close={libraryBack}
+                backLabel={t(
+                  browsing
                     ? 'library.backProfile'
-                    : 'library.closeLibrary',
-                ),
-                onPress: overlay ? (onCloseOverlay ?? close) : close,
-              }}
-            />
+                    : live
+                      ? 'library.backWorkout'
+                      : 'library.back',
+                )}
+                openFilter={openFilter}
+              />
+            ) : (
+              <BrandHeader
+                back={{
+                  accessibilityLabel: t(
+                    presentation === 'page'
+                      ? 'library.backProfile'
+                      : 'library.closeLibrary',
+                  ),
+                  onPress: overlay ? (onCloseOverlay ?? close) : close,
+                }}
+              />
+            )
           }
           keyboardShouldPersistTaps="handled"
-          contentContainerStyle={s.content}
+          contentContainerStyle={
+            raw ? { paddingHorizontal: spacing.md } : s.content
+          }
           data={results}
           keyExtractor={(exercise) => exercise.id}
           initialNumToRender={8}
           maxToRenderPerBatch={8}
           windowSize={5}
           ListHeaderComponent={
-            <View style={s.listHeader}>
-              <View style={s.header}>
-                <View style={s.headerCopy}>
-                  <Text
-                    style={[
-                      s.title,
-                      face,
-                      raw && { fontSize: 36, lineHeight: 49 },
-                    ]}
-                  >
-                    {alternatives
-                      ? t('workout.replaceExercise')
-                      : t('library.title')}
-                  </Text>
-                  <Text style={s.subtitle}>
-                    {t('library.count', { count: results.length })}
-                  </Text>
+            raw ? (
+              <RawLibraryHeader
+                title={t(
+                  alternatives
+                    ? 'workout.replaceExercise'
+                    : browsing
+                      ? 'library.shortTitle'
+                      : 'library.addTitle',
+                )}
+                scope={scope}
+                onScope={(next) => {
+                  setScope(next);
+                  sort(false);
+                }}
+                query={query}
+                search={setQuery}
+                openFilter={openFilter}
+                reset={reset}
+                filters={{
+                  muscle:
+                    muscle === 'chest'
+                      ? t('muscle.group.chest')
+                      : muscle
+                        ? filters.muscle[selectedRows.muscle]
+                        : undefined,
+                  equipment: equipment
+                    ? filters.equipment[selectedRows.equipment]
+                    : undefined,
+                }}
+                sorted={sorted}
+                sort={() => sort(!sorted)}
+                count={primaryCount}
+                selected={live ? selectedIds.length : undefined}
+                browse={browsing}
+                favorites={favorites}
+                feedback={inlineFeedback}
+                hasHistory={history !== undefined}
+              />
+            ) : (
+              <View style={s.listHeader}>
+                <View style={s.header}>
+                  <View style={s.headerCopy}>
+                    <Text style={s.title}>
+                      {alternatives
+                        ? t('workout.replaceExercise')
+                        : t('library.title')}
+                    </Text>
+                    <Text style={s.subtitle}>
+                      {t('library.count', { count: results.length })}
+                    </Text>
+                  </View>
+                </View>
+
+                {inlineFeedback}
+                <TextInput
+                  accessibilityLabel={t('library.searchLabel')}
+                  value={query}
+                  onChangeText={setQuery}
+                  onSubmitEditing={Keyboard.dismiss}
+                  placeholder={t('library.searchPlaceholder')}
+                  placeholderTextColor={colors.textSecondary}
+                  returnKeyType="search"
+                  style={s.search}
+                />
+
+                <View style={s.filterBar}>
+                  <GlassMaterial
+                    borderRadius={radius.pill}
+                    solid={Platform.OS === 'ios' && reduceTransparency}
+                  />
+                  {(['muscle', 'equipment'] as const).map((group) => (
+                    <FilterButton
+                      key={group}
+                      group={group}
+                      title={filterTitles[group]}
+                      value={filters[group][selectedRows[group]]}
+                      filtered={selectedRows[group] > 0}
+                      onPress={() => {
+                        Keyboard.dismiss();
+                        setFilterDraft({ group, row: selectedRows[group] });
+                      }}
+                    />
+                  ))}
                 </View>
               </View>
-
-              {inlineFeedback}
-              <TextInput
-                accessibilityLabel={t('library.searchLabel')}
-                value={query}
-                onChangeText={setQuery}
-                onSubmitEditing={Keyboard.dismiss}
-                placeholder={t('library.searchPlaceholder')}
-                placeholderTextColor={colors.textSecondary}
-                returnKeyType="search"
-                style={s.search}
-              />
-
-              <View style={s.filterBar}>
-                <GlassMaterial
-                  borderRadius={radius.pill}
-                  solid={Platform.OS === 'ios' && reduceTransparency}
-                />
-                {(['muscle', 'equipment'] as const).map((group) => (
-                  <FilterButton
-                    key={group}
-                    group={group}
-                    title={filterTitles[group]}
-                    value={filters[group][selectedRows[group]]}
-                    filtered={selectedRows[group] > 0}
-                    onPress={() => {
-                      Keyboard.dismiss();
-                      setFilterDraft({ group, row: selectedRows[group] });
-                    }}
-                  />
-                ))}
-              </View>
-            </View>
+            )
           }
           ListEmptyComponent={
-            <View style={s.empty}>
-              <Text style={s.emptyTitle}>{t('library.empty')}</Text>
-              <Text style={s.subtitle}>{t('library.emptyHint')}</Text>
-            </View>
+            raw &&
+            scope === 'favorites' &&
+            favorites.state !== 'ready' ? undefined : (
+              <View style={s.empty}>
+                <Text style={s.emptyTitle}>{t('library.empty')}</Text>
+                <Text style={s.subtitle}>{t('library.emptyHint')}</Text>
+              </View>
+            )
           }
-          ItemSeparatorComponent={LibraryRowSpacer}
-          renderItem={({ item: listedExercise }) => {
+          ItemSeparatorComponent={raw ? undefined : LibraryRowSpacer}
+          renderItem={({ item: listedExercise, index }) => {
             const exercise =
-              !alternatives && listedExercise.id === 'goblet-squat'
+              !exact && listedExercise.id === 'goblet-squat'
                 ? findExercise(
                     gobletId ??
                       selectedIds.find(
@@ -392,23 +519,44 @@ export function ExerciseLibrary({
             const programOnly =
               readOnly &&
               Object.values(cardioExerciseIds).some((id) => id === exercise.id);
+            const equipmentControl =
+              !exact && listedExercise.id === 'goblet-squat' ? (
+                <ExerciseEquipmentRow
+                  exerciseId={exercise.id}
+                  onPress={() => setGobletEquipmentOpen(true)}
+                />
+              ) : null;
+            if (raw)
+              return (
+                <RawLibraryRow
+                  filtered={!!(query.trim() || muscle || equipment)}
+                  secondaryCount={
+                    index === primaryCount
+                      ? results.length - primaryCount
+                      : undefined
+                  }
+                  exercise={exercise}
+                  name={name}
+                  selected={selected}
+                  favorites={favorites}
+                  action={renderAction(exercise, name)}
+                  technique={() => openGuide(exercise)}
+                  statistics={
+                    history !== undefined
+                      ? () => openGuide(exercise, 'Statistics')
+                      : undefined
+                  }
+                >
+                  {equipmentControl}
+                  {programOnly ? (
+                    <Text style={s.metadata}>{t('library.programCardio')}</Text>
+                  ) : null}
+                </RawLibraryRow>
+              );
             return (
               <View
                 key={exercise.id}
-                style={[
-                  s.row,
-                  raw && {
-                    flexDirection: 'row-reverse',
-                    borderRadius: 0,
-                    shadowOpacity: 0,
-                    elevation: 0,
-                    paddingHorizontal: 0,
-                    backgroundColor: colors.background,
-                    borderBottomWidth: 1,
-                    borderColor: colors.separator,
-                  },
-                  selected && s.selectedRow,
-                ]}
+                style={[s.row, selected && s.selectedRow]}
               >
                 <View style={s.copy}>
                   <CopyContainer
@@ -419,15 +567,7 @@ export function ExerciseLibrary({
                     onPress={browsing ? () => openGuide(exercise) : undefined}
                     style={s.nameCopy}
                   >
-                    <Text
-                      style={[
-                        s.name,
-                        face,
-                        raw && { fontSize: 20, lineHeight: 28 },
-                      ]}
-                    >
-                      {name}
-                    </Text>
+                    <Text style={s.name}>{name}</Text>
                     <Text style={s.metadata}>
                       {exerciseMuscleRoles(exercise)
                         .primary.map((id) => exerciseMuscleLabel(locale, id))
@@ -454,12 +594,7 @@ export function ExerciseLibrary({
                       </Text>
                     </Pressable>
                   ) : null}
-                  {!alternatives && listedExercise.id === 'goblet-squat' ? (
-                    <ExerciseEquipmentRow
-                      exerciseId={exercise.id}
-                      onPress={() => setGobletEquipmentOpen(true)}
-                    />
-                  ) : null}
+                  {equipmentControl}
                   {renderAction(exercise, name)}
                   {programOnly ? (
                     <Text style={s.metadata}>{t('library.programCardio')}</Text>
@@ -547,12 +682,12 @@ export function ExerciseLibrary({
       ) : null}
     </SafeAreaView>
   );
-  if (presentation === 'page') return visible ? content : null;
+  if (presentation === 'page' && !raw) return visible ? content : null;
   return (
     <ScreenModal
       visible={visible}
       animationType="slide"
-      presentationStyle="pageSheet"
+      presentationStyle={raw ? 'fullScreen' : 'pageSheet'}
       onRequestClose={overlay ? onCloseOverlay : close}
     >
       {content}

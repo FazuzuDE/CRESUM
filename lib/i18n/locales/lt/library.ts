@@ -12,6 +12,15 @@ export default {
     'Apatinės nugaros dalies paryškinimai schemiškai rodo sritis po fascija.',
   'exerciseMuscles.none': 'Nenurodyta',
 
+  'library.shortTitle': 'Biblioteka',
+  'library.recent': 'Naujausi',
+  'library.favorites': 'Mėgstami',
+  'library.resetFilters': 'Atkurti filtrus',
+  'library.alphabetical': 'Pagal abėcėlę',
+  'library.addTitle': 'Pridėti pratimų',
+  'library.backWorkout': 'Grįžti į treniruotę',
+  'library.inWorkout': 'Treniruotėje',
+  'library.clearSearch': 'Išvalyti paiešką',
   'library.title': 'Pratimų biblioteka',
   'library.count': {
     one: '{{count, number}} pratimas',

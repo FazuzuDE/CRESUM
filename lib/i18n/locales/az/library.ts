@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'Bel nahiyəsindəki işarələr fassiyanın altındakı əzələlərin sxematik proyeksiyasıdır.',
   'exerciseMuscles.none': 'Siyahıda yoxdur',
+  'library.shortTitle': 'Kitabxana',
+  'library.recent': 'Sonuncular',
+  'library.favorites': 'Seçilmişlər',
+  'library.resetFilters': 'Filtrləri sıfırla',
+  'library.alphabetical': 'Əlifba sırası',
+  'library.addTitle': 'Hərəkətlər əlavə et',
+  'library.backWorkout': 'Məşqə qayıt',
+  'library.inWorkout': 'Məşqdə',
+  'library.clearSearch': 'Axtarışı təmizlə',
   'library.title': 'Hərəkət kitabxanası',
   'library.count': {
     one: '{{count, number}} hərəkət',

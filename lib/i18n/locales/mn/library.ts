@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'Нурууны доод хэсгийг булчинг бүрхсэн хальсны доорх байрлалаар нь тоймлон үзүүлсэн.',
   'exerciseMuscles.none': 'Жагсаасан булчин алга',
+  'library.shortTitle': 'Сан',
+  'library.recent': 'Сүүлийнх',
+  'library.favorites': 'Дуртай',
+  'library.resetFilters': 'Шүүлтүүрийг арилгах',
+  'library.alphabetical': 'Цагаан толгойн дарааллаар',
+  'library.addTitle': 'Дасгал нэмэх',
+  'library.backWorkout': 'Бэлтгэл рүү буцах',
+  'library.inWorkout': 'Бэлтгэлд',
+  'library.clearSearch': 'Хайлтыг арилгах',
   'library.title': 'Дасгалын сан',
   'library.count': {
     one: '{{count, number}} дасгал',
