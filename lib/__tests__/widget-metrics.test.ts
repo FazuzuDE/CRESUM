@@ -104,3 +104,24 @@ it('retains independently configured instances without changing built-ins', () =
   expect(parseHomeLayout(draft)).toEqual(draft);
   expect(parseHomeLayout({ ...draft, version: 1 })).toEqual(base);
 });
+it('keeps eight-week exercise and aggregate comparisons independent of four weeks', () => {
+  const history = [
+    workout(1, 90),
+    workout(16, 80),
+    workout(37, 65),
+    workout(60, 40),
+  ];
+  const longer = { ...spec, period: '8W' } as const;
+  expect(readMetric(longer)).toEqual(longer);
+  expect(projectMetric(history, spec, now)).toMatchObject({
+    value: 90,
+    delta: 10,
+  });
+  expect(projectMetric(history, longer, now)).toMatchObject({
+    value: 90,
+    delta: 25,
+  });
+  expect(
+    projectMetric(history, { kind: 'workouts', period: '8W' }, now),
+  ).toMatchObject({ value: 3, delta: 2 });
+});

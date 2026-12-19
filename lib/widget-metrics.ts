@@ -4,7 +4,7 @@ import { completedSetMetrics, volume } from './workout-metrics';
 import type { WorkoutSession } from './workout-model';
 import { progressPeriodStart } from './progress-periods';
 
-export const windows = ['1W', '4W', '3M', '1Y'] as const;
+export const windows = ['1W', '4W', '8W', '3M', '1Y'] as const;
 export type MetricWindow = (typeof windows)[number];
 export const totals = ['volume', 'workouts', 'duration', 'sets'] as const;
 export type Aggregate = (typeof totals)[number];
@@ -34,9 +34,10 @@ export function readMetric(raw: unknown): Metric | undefined {
   if (id && kindsFor(id).includes(kind)) return { kind, period, exercise: id };
 }
 export function metricStart(period: MetricWindow, now: number) {
-  if (period !== '4W') return progressPeriodStart(period, now)!;
+  if (period !== '4W' && period !== '8W')
+    return progressPeriodStart(period, now)!;
   const date = new Date(now);
-  date.setDate(date.getDate() - 28);
+  date.setDate(date.getDate() - (period === '8W' ? 56 : 28));
   return date.getTime();
 }
 function exerciseSample(session: WorkoutSession, spec: Metric) {

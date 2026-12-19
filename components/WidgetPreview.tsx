@@ -45,6 +45,7 @@ import {
   metricSizes,
   moveWidget,
   type WidgetLayout,
+  type Widget,
   type Definition,
   type WidgetSize,
 } from '@/lib/widget-layout';
@@ -94,7 +95,15 @@ function previewGrid(
     const item = layout.widgets[i];
     if (item.size) return;
     const height =
-      item.id === 'primary' ? 196 : item.id === 'week' ? 136 : f.height;
+      item.id === 'primary'
+        ? 196
+        : item.id === 'week'
+          ? 136
+          : item.id === 'records'
+            ? 68
+            : item.id === 'volume'
+              ? Math.max(224, Math.min(256, f.width * 0.7))
+              : f.height;
     offset += height - f.height;
     f.height = height;
   });
@@ -111,9 +120,13 @@ export function WidgetPreview<Id extends string>({
   data,
   select,
   rawHome,
+  renderProgress,
+  selected,
   scroll,
 }: {
   rawHome?: RawHomePreview;
+  renderProgress?: (item: Widget<Id | MetricId>, frame: Frame) => ReactNode;
+  selected?: string;
   scroll?: ProgramScroll;
   layout: WidgetLayout<Id>;
   definitions: readonly Definition<Id>[];
@@ -132,7 +145,7 @@ export function WidgetPreview<Id extends string>({
   const [measured, measure] = useState<number>();
   const gap = layout.density === 'compact' ? spacing.xs : spacing.sm;
   const boardWidth = measured ?? Math.min(width, 600) - 2 * spacing.md;
-  const raw = !!rawHome;
+  const raw = !!rawHome || !!renderProgress;
   const [resized, markResized] = useState<string>();
   const grid = useMemo(
     () => previewGrid(layout, boardWidth, gap, raw),
@@ -492,23 +505,33 @@ export function WidgetPreview<Id extends string>({
             rects={rects}
             motion={motion}
           >
-            {rawHome ? (
+            {rawHome || renderProgress ? (
               <View
                 pointerEvents="none"
                 accessibilityElementsHidden
                 importantForAccessibility="no-hide-descendants"
                 style={{ flex: 1 }}
               >
-                <RawHomeTile
-                  home={rawHome}
-                  item={{
-                    ...item,
-                    size: held && hint?.size ? hint.size : item.size,
-                  }}
-                  data={data}
-                  frame={f}
-                />
-                {held || showSize ? (
+                {rawHome ? (
+                  <RawHomeTile
+                    home={rawHome}
+                    item={{
+                      ...item,
+                      size: held && hint?.size ? hint.size : item.size,
+                    }}
+                    data={data}
+                    frame={f}
+                  />
+                ) : (
+                  renderProgress?.(
+                    {
+                      ...item,
+                      size: held && hint?.size ? hint.size : item.size,
+                    },
+                    f,
+                  )
+                )}
+                {held || showSize || (!active && selected === id) ? (
                   <View
                     style={[
                       StyleSheet.absoluteFill,
@@ -552,6 +575,7 @@ export function WidgetPreview<Id extends string>({
                 style={[
                   s.minus,
                   raw && s.rawMinus,
+                  !!renderProgress && { backgroundColor: colors.primary },
                   raw &&
                     id === 'week' &&
                     (!item.size || item.size === 'medium') && {

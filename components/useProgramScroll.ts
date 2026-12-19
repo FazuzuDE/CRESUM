@@ -106,6 +106,7 @@ export function useProgramScroll() {
   );
   return {
     attachRef,
+    scrollToStart: () => ref.current?.scrollTo?.({ y: 0, animated: false }),
     control,
     dragging,
     onScroll(event: NativeSyntheticEvent<NativeScrollEvent>) {

@@ -255,7 +255,7 @@ it('does not paint the default Progress order before saved preferences arrive', 
   const delayed = new Promise<string>((done) => {
     resolve = done;
   });
-  const read = AsyncStorage.getItem.bind(AsyncStorage);
+  const read = jest.mocked(AsyncStorage.getItem).getMockImplementation()!;
   jest
     .spyOn(AsyncStorage, 'getItem')
     .mockImplementation((key) =>
@@ -285,6 +285,98 @@ it('does not paint the default Progress order before saved preferences arrive', 
     expect(layout.density).toBe('compact');
     expect(layout.widgets[0].id).toBe('records');
   } finally {
+    jest.mocked(AsyncStorage.getItem).mockImplementation(read);
     if (view) act(() => view.unmount());
   }
+});
+
+it('stages Raw Progress gallery choices until Done, preserving Home and recovery after write failure', async () => {
+  await AsyncStorage.multiSet([
+    [HOME_LAYOUT_KEY, legacy],
+    [HOME_DESIGN_KEY, 'raw'],
+  ]);
+  let view: any;
+  const onPeriodChange = jest.fn();
+  await act(async () => {
+    view = create(
+      <AppThemeProvider storage={AsyncStorage}>
+        <ProgressScrollView
+          editable
+          period="1M"
+          onPeriodChange={onPeriodChange}
+          sections={[
+            'overview',
+            ...PROGRESS_WIDGET_LAYOUT.map((x) => x.id),
+          ].map((id) => ({ id, label: id, content: <Text>{id}</Text> }))}
+        />
+      </AppThemeProvider>,
+    );
+  });
+  const button = (label: string) =>
+    view.root
+      .findAll(isPressable)
+      .find(
+        (n: any) =>
+          n.props.accessibilityLabel === label ||
+          n.findAllByType(Text).some((t: any) => t.props.children === label),
+      );
+  const click = async (label: string) =>
+    act(async () => {
+      button(label).props.onPress();
+    });
+  const get = (testID: string) => view.root.findAllByProps({ testID })[0];
+  const press = async (testID: string) =>
+    act(async () => {
+      get(testID).props.onPress();
+    });
+  const start = async () =>
+    act(async () => {
+      view.root
+        .findAllByType(AppButton)
+        .find((n: any) => n.props.title === 'Customize Progress')
+        .props.onPress();
+    });
+  await start();
+  await click('3M');
+  expect(onPeriodChange).toHaveBeenCalledWith('3M');
+  await press('progress-add');
+  await click('Metrics');
+  await click('Add · Training volume');
+  await click('Back');
+  expect(button('Metrics').props.accessibilityState.selected).toBe(true);
+  await click('Add · Training volume');
+  await click('Add widget');
+  expect(get('move-metric-1')).toBeDefined();
+  await click('Cancel');
+  expect(await AsyncStorage.getItem(PROGRESS_LAYOUT_KEY)).toBeNull();
+  await start();
+  await press('progress-add');
+  await click('Add · Barbell Bench Press');
+  await click('Working weight');
+  await click('Estimated 1RM');
+  await click('8 weeks');
+  await click('2×2');
+  await click('Add widget');
+  expect(get('resize-metric-1')).toBeDefined();
+  await click('Hidden · Barbell Bench Press');
+  expect(get('move-metric-1')).toBeUndefined();
+  await press('progress-add');
+  await click('Metrics');
+  await click('Add · Barbell Bench Press');
+  expect(get('move-metric-1')).toBeDefined();
+  expect(await AsyncStorage.getItem(PROGRESS_LAYOUT_KEY)).toBeNull();
+  jest.spyOn(AsyncStorage, 'setItem').mockRejectedValueOnce(new Error('disk'));
+  await press('progress-done');
+  expect(get('move-metric-1')).toBeDefined();
+  await press('progress-done');
+  const saved = JSON.parse((await AsyncStorage.getItem(PROGRESS_LAYOUT_KEY))!);
+  expect(saved.widgets).toHaveLength(PROGRESS_WIDGET_LAYOUT.length + 1);
+  expect(saved.widgets[0]).toEqual({
+    id: 'metric-1',
+    size: 'small',
+    visible: true,
+    metric: { kind: 'estimate', exercise: 'barbell-bench-press', period: '8W' },
+  });
+  expect(await AsyncStorage.getItem(HOME_LAYOUT_KEY)).toBe(legacy);
+  await act(async () => view.unmount());
 });

@@ -11762,5 +11762,301 @@
     "context": "StringLiteral/JsxAttribute:d/JsxAttributes/JsxSelfClosingElement/JsxElement",
     "kind": "internal",
     "reason": "Vector path for the diagonal resize grip."
+  },
+  {
+    "file": "components/RawProgressEditor.tsx",
+    "line": 236,
+    "text": "no-hide-descendants",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:importantForAccessibility/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawProgressEditor.tsx",
+    "line": 236,
+    "text": "auto",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:importantForAccessibility/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawProgressEditor.tsx",
+    "line": 237,
+    "text": "none",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:pointerEvents/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawProgressEditor.tsx",
+    "line": 237,
+    "text": "auto",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:pointerEvents/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawProgressEditor.tsx",
+    "line": 353,
+    "text": "chevron-up",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawProgressEditor.tsx",
+    "line": 353,
+    "text": "chevron-down",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawProgressEditor.tsx",
+    "line": 381,
+    "text": "padding",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:behavior/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawWidgetGallery.tsx",
+    "line": 20,
+    "text": "barbell-bench-press",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawWidgetGallery.tsx",
+    "line": 21,
+    "text": "leg-press",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawWidgetGallery.tsx",
+    "line": 22,
+    "text": "lat-pulldown",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawWidgetGallery.tsx",
+    "line": 23,
+    "text": "treadmill-running",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawWidgetGallery.tsx",
+    "line": 150,
+    "text": "totals",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:key/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawWidgetGallery.tsx",
+    "line": 150,
+    "text": "exercises",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:key/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawWidgetGallery.tsx",
+    "line": 188,
+    "text": "time-outline",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/JsxExpression/JsxAttribute:name",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawWidgetGallery.tsx",
+    "line": 190,
+    "text": "calendar-outline",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/ConditionalExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawWidgetGallery.tsx",
+    "line": 191,
+    "text": "stats-chart-outline",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/ConditionalExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawWidgetSettings.tsx",
+    "line": 30,
+    "text": "icon",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawWidgetSettings.tsx",
+    "line": 30,
+    "text": "small",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawWidgetSettings.tsx",
+    "line": 30,
+    "text": "medium",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawWidgetSettings.tsx",
+    "line": 30,
+    "text": "large",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawWidgetSettings.tsx",
+    "line": 31,
+    "text": "4W",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawWidgetSettings.tsx",
+    "line": 31,
+    "text": "8W",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawWidgetSettings.tsx",
+    "line": 96,
+    "text": "chevron-up",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawWidgetSettings.tsx",
+    "line": 96,
+    "text": "chevron-down",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawWidgetSettings.tsx",
+    "line": 159,
+    "text": "chevron-down",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawWidgetSettings.tsx",
+    "line": 159,
+    "text": "chevron-forward",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawWidgetSettings.tsx",
+    "line": 213,
+    "text": "strip",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/ConditionalExpression",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawWidgetSettings.tsx",
+    "line": 213,
+    "text": "column",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/ConditionalExpression",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawWidgetSettings.tsx",
+    "line": 274,
+    "text": "home.moveUp",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:accessibilityLabel",
+    "kind": "internal",
+    "reason": "Translation key for moving a progress widget."
+  },
+  {
+    "file": "components/RawWidgetSettings.tsx",
+    "line": 274,
+    "text": "home.moveDown",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:accessibilityLabel",
+    "kind": "internal",
+    "reason": "Translation key for moving a progress widget."
+  },
+  {
+    "file": "components/RawWidgetSettings.tsx",
+    "line": 280,
+    "text": "arrow-up",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawWidgetSettings.tsx",
+    "line": 280,
+    "text": "arrow-down",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawWidgetSettings.tsx",
+    "line": 348,
+    "text": "add",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawWidgetSettings.tsx",
+    "line": 348,
+    "text": "checkmark",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "lib/widget-metrics.ts",
+    "line": 7,
+    "text": "8W",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawProgressEditor.tsx",
+    "line": 417,
+    "text": "none",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:display/ObjectLiteralExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
+  },
+  {
+    "file": "components/RawProgressEditor.tsx",
+    "line": 417,
+    "text": "flex",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:display/ObjectLiteralExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Internal Progress widget identifier, presentation mode, icon name or React Native layout value."
   }
 ]

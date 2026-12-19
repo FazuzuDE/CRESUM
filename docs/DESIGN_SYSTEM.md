@@ -1,5 +1,19 @@
 # CRESUM Design System v1.0
 
+## 2026-12-19 — Raw Performance V2 Progress editor
+
+Compare the three approved Progress frames at 398 × 920. Check the lower
+gallery sheet with search, Exercises and Metrics, four featured stations
+and the volume entry. Use the same equipment as Home. In setup, show
+the live preview above the measurement, four/eight-week selector and
+1×1, 2×2, 4×2 and 4×4 shapes. Keep additional periods and sizes behind
+the corresponding headings. Pin the add action below the scroll area.
+On the grid, check plus, Cancel, Done, the six period options, selected
+outline, minus and diagonal grip. Use a saved layout with volume and
+records first to compare against the reference after adding a bench
+press. Preserve the actual order, units and values. Check compact widths,
+RTL, large text, keyboard, edge scrolling and native gestures on both platforms.
+
 ## 2026-12-19 — Raw Performance V2 Home editor
 
 Compare the three approved Home frames at 398 × 920. Hold a 2×2 exercise

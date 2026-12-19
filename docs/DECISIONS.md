@@ -1,5 +1,13 @@
 # CRESUM Decision Log
 
+## 2026-12-19 — Progress widget gallery and settings
+
+After Home #569, implement the approved Progress panels as step 4.2 of
+Raw Performance V2. Keep the existing Progress storage and draft boundary.
+Use a rolling eight-week window alongside the existing metric periods.
+The gallery, preview and editor use local history and library artwork.
+Native visual acceptance remains pending.
+
 ## 2026-12-19 — Direct widget editing in two PRs
 
 Both widget mockups were approved with consistent equipment previews and

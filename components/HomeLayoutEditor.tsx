@@ -704,7 +704,7 @@ export function WidgetEditor<Id extends string>({
                   change={setDraft}
                   lock={setLocked}
                 />
-                {hiddenWidgets}{' '}
+                {hiddenWidgets}
                 <GlassCard style={s.card}>
                   <Text style={s.label}>{t('home.density')}</Text>
                   <SegmentedControl<HomeLayout['density']>

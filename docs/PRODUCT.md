@@ -1,5 +1,16 @@
 # CRESUM — Product Definition
 
+## 2026-12-19 — Progress widgets, step 4.2
+
+In Raw Performance V2, open Customize Progress or hold a widget. Use plus
+to search the exercise library, choose an aggregate metric or restore a
+hidden card. Check the preview against recorded sessions, choose a
+measurement, window and size, then add it to the draft. Back returns to
+the gallery. Done on the grid saves Progress independently of Home.
+Cancel discards the draft. A failed write keeps the draft for retry.
+The dashboard period controls built-in analytics. Each metric retains
+its own period, including the new eight-week comparison.
+
 ## 2026-12-19 — Home widgets, step 4.1
 
 In Raw Performance V2, hold a metric to inspect the current value and
