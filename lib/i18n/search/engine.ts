@@ -204,6 +204,7 @@ const defaultLocales = (Object.keys(localeRegistry) as AppLocale[]).filter(
     locale !== 'fil' &&
     locale !== 'eu' &&
     locale !== 'lb' &&
+    locale !== 'mn' &&
     locale !== 'sq' &&
     locale !== 'is' &&
     locale !== 'be' &&
@@ -230,6 +231,12 @@ function localSearchTerms(locale: AppLocale, values: readonly string[]) {
       // keyboard spellings in Armenian fields only, never in the base index.
       const lower = value.toLowerCase();
       return [value, lower.replace(/և/g, 'եւ'), lower.replace(/եւ/g, 'և')];
+    });
+  if (locale === 'mn')
+    return values.flatMap((value) => {
+      const folded = normalizeSearch(value);
+      const latin = romanize(folded.replace(/ө/g, 'o').replace(/ү/g, 'u'));
+      return latin === folded ? [value] : [value, latin];
     });
   if (locale !== 'is') return values;
   return values.flatMap((value) => {
@@ -430,6 +437,7 @@ const filipinoExactNames = new Map(
     ),
   ]),
 );
+let mongolianDocuments: Map<string, SearchDocument> | undefined;
 let luxembourgishDocuments: Map<string, SearchDocument> | undefined;
 let basqueDocuments: Map<string, SearchDocument> | undefined;
 const basqueExactNames = new Map(
@@ -439,6 +447,17 @@ const basqueExactNames = new Map(
       field([
         label('eu', `catalog.exercise.${id}`),
         ...searchAliases.eu.exercise[id],
+      ]).values,
+    ),
+  ]),
+);
+const mongolianExactNames = new Map(
+  exerciseLibrary.map(({ id }) => [
+    id,
+    new Set(
+      field([
+        label('mn', `catalog.exercise.${id}`),
+        ...searchAliases.mn.exercise[id],
       ]).values,
     ),
   ]),
@@ -531,6 +550,11 @@ function searchDocumentsFor(locale: AppLocale) {
     return (filipinoDocuments ??= buildSearchDocuments([
       ...defaultLocales,
       'fil',
+    ]));
+  if (locale === 'mn')
+    return (mongolianDocuments ??= buildSearchDocuments([
+      ...defaultLocales,
+      'mn',
     ]));
   if (locale === 'lb')
     return (luxembourgishDocuments ??= buildSearchDocuments([
@@ -714,6 +738,8 @@ export function exerciseSearchScore(
       best = Math.max(best, 1000.5);
     if (locale === 'eu' && basqueExactNames.get(id)?.has(value))
       best = Math.max(best, 1000.5);
+    if (locale === 'mn' && mongolianExactNames.get(id)?.has(value))
+      best = Math.max(best, 1000.5);
     if (locale === 'lb' && luxembourgishExactNames.get(id)?.has(value))
       best = Math.max(best, 1000.5);
     if (locale === 'az' && azerbaijaniCrossLocaleNames.get(id)?.has(value))
@@ -872,6 +898,11 @@ export function exerciseSearchScore(
     const exactNames = basqueExactNames.get(id);
     if (query.values.some((value) => exactNames?.has(value))) return 1;
   }
+  // A Mongolian exact name can add a result, but never changes an existing score.
+  if (!best && id && locale !== 'mn') {
+    const exactNames = mongolianExactNames.get(id);
+    if (query.values.some((value) => exactNames?.has(value))) return 1;
+  }
   // Exact Luxembourgish names can be discovered in older UIs without outranking matches.
   if (!best && id && locale !== 'lb') {
     const exactNames = luxembourgishExactNames.get(id);
@@ -890,6 +921,7 @@ let armenianEquipmentIndex: Map<string, Field> | undefined;
 let azerbaijaniEquipmentIndex: Map<string, Field> | undefined;
 let afrikaansEquipmentIndex: Map<string, Field> | undefined;
 let filipinoEquipmentIndex: Map<string, Field> | undefined;
+let mongolianEquipmentIndex: Map<string, Field> | undefined;
 let luxembourgishEquipmentIndex: Map<string, Field> | undefined;
 let basqueEquipmentIndex: Map<string, Field> | undefined;
 let hebrewEquipmentIndex: Map<string, Field> | undefined;
@@ -909,6 +941,7 @@ export function searchEquipment(query: string, locale?: AppLocale) {
         entry !== 'af' &&
         entry !== 'eu' &&
         entry !== 'lb' &&
+        entry !== 'mn' &&
         entry !== 'fil',
     );
     equipmentIndex = new Map(
@@ -1071,6 +1104,24 @@ export function searchEquipment(query: string, locale?: AppLocale) {
       }),
     );
   }
+  if (locale === 'mn' && !mongolianEquipmentIndex) {
+    mongolianEquipmentIndex = new Map(
+      exerciseEquipmentCatalog.map((item) => {
+        const id = item.id as keyof SearchAliasCatalog['equipment'];
+        const key =
+          'messageKey' in item ? item.messageKey : `catalog.equipment.${id}`;
+        return [
+          id,
+          field(
+            localSearchTerms('mn', [
+              label('mn', key),
+              ...searchAliases.mn.equipment[id],
+            ]),
+          ),
+        ];
+      }),
+    );
+  }
   if (!luxembourgishEquipmentIndex) {
     luxembourgishEquipmentIndex = new Map(
       exerciseEquipmentCatalog.map((item) => {
@@ -1148,6 +1199,11 @@ export function searchEquipment(query: string, locale?: AppLocale) {
           ? fieldScore(basqueEquipmentIndex!.get(item.id)!, term) > 0
           : basqueEquipmentIndex!.get(item.id)!.values.includes(term),
       ) ||
+      (locale === 'mn' &&
+        terms.values.some(
+          (term) =>
+            fieldScore(mongolianEquipmentIndex!.get(item.id)!, term) > 0,
+        )) ||
       terms.values.some((term) =>
         locale === 'lb'
           ? fieldScore(luxembourgishEquipmentIndex!.get(item.id)!, term) > 0
