@@ -1104,7 +1104,7 @@ export function searchEquipment(query: string, locale?: AppLocale) {
       }),
     );
   }
-  if (locale === 'mn' && !mongolianEquipmentIndex) {
+  if (!mongolianEquipmentIndex) {
     mongolianEquipmentIndex = new Map(
       exerciseEquipmentCatalog.map((item) => {
         const id = item.id as keyof SearchAliasCatalog['equipment'];
@@ -1199,11 +1199,11 @@ export function searchEquipment(query: string, locale?: AppLocale) {
           ? fieldScore(basqueEquipmentIndex!.get(item.id)!, term) > 0
           : basqueEquipmentIndex!.get(item.id)!.values.includes(term),
       ) ||
-      (locale === 'mn' &&
-        terms.values.some(
-          (term) =>
-            fieldScore(mongolianEquipmentIndex!.get(item.id)!, term) > 0,
-        )) ||
+      terms.values.some((term) =>
+        locale === 'mn'
+          ? fieldScore(mongolianEquipmentIndex!.get(item.id)!, term) > 0
+          : mongolianEquipmentIndex!.get(item.id)!.values.includes(term),
+      ) ||
       terms.values.some((term) =>
         locale === 'lb'
           ? fieldScore(luxembourgishEquipmentIndex!.get(item.id)!, term) > 0

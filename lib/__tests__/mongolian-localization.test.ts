@@ -55,5 +55,10 @@ it('matches local equipment terms without leaking them into older indexes', () =
   expect(ids('гийр', 'mn')).toContain('kettlebell');
   expect(ids('турник', 'mn')).toContain('pull-up-bar');
   expect(ids('dasgalyn uyan tuuz', 'mn')).toContain('resistance-band');
-  expect(ids('dasgalyn uyan tuuz', 'en')).not.toContain('resistance-band');
+  expect(ids('dasgalyn uyan tuuz', 'en')).toContain('resistance-band');
+  expect(ids('dasgalyn uyan', 'mn')).toContain('resistance-band');
+  expect(ids('dasgalyn uyan', 'en')).not.toContain('resistance-band');
+  expect(searchEquipment('трицепсийн олс').map(({ id }) => id)).toContain(
+    'rope',
+  );
 });
