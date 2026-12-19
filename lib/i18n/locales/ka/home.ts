@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'მორგება',
+  'home.duplicateWidget': 'ასლის შექმნა',
+  'home.editScreen': 'ეკრანის რედაქტირება',
+  'home.thisWeek': 'ამ კვირაში',
   'home.customizeProgress': 'პროგრესის ხედის მორგება',
   'home.widgetSize': 'ვიჯეტის ზომა',
   'home.spaceBefore': 'სივრცე ვიჯეტის წინ',

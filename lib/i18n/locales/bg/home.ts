@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'Настройване',
+  'home.duplicateWidget': 'Дублиране',
+  'home.editScreen': 'Редактиране на екрана',
+  'home.thisWeek': 'Тази седмица',
   'home.customizeProgress': 'Персонализиране на напредъка',
   'home.widgetSize': 'Размер на уиджета',
   'home.spaceBefore': 'Място преди уиджета',

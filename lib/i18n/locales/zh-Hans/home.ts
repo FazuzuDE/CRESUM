@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': '自定义',
+  'home.duplicateWidget': '创建副本',
+  'home.editScreen': '编辑屏幕',
+  'home.thisWeek': '本周',
   'home.customizeProgress': '自定义进度页',
   'home.widgetSize': '小组件大小',
   'home.spaceBefore': '组件前的空白',

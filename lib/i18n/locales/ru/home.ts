@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'Настроить',
+  'home.duplicateWidget': 'Дублировать',
+  'home.editScreen': 'Изменить экран',
+  'home.thisWeek': 'Эта неделя',
   'home.customizeProgress': 'Настроить Прогресс',
   'home.widgetSize': 'Размер виджета',
   'home.spaceBefore': 'Место перед виджетом',

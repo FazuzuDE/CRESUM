@@ -1,5 +1,18 @@
 # CRESUM Design System v1.0
 
+## 2026-12-19 — Raw Performance V2 Home editor
+
+Compare the three approved Home frames at 398 × 920. Hold a 2×2 exercise
+with two comparable sessions (80 and 90 kg in four weeks). Check the
+outlined preview, 1×1, 2×2 and 4×2 shortcuts and contextual actions above
+the dimmed dashboard. On the full screen keep plus, Cancel and Done above
+the compact workout cover, action and week when using the default order.
+Show the actual exercise equipment and saved units. Use the same bench
+and barbell layers across sizes. Test the dashed destination, reflow, edge
+scroll and the diagonal resize grip from the Progress reference. Check the
+4×2 badge after release. Explicit cell spans must not depend on image
+availability. Respect reduced motion, narrow widths and mirrored layouts.
+
 ## 2026-12-19 — Raw Performance V2 active set
 
 Reference the Workout panel in the approved Raw Performance V2 preview.

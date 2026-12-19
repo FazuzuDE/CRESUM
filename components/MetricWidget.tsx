@@ -1,5 +1,12 @@
+import { useRawFace } from './RawPerformance';
 import { useMemo } from 'react';
-import { Image, Pressable, View, useWindowDimensions } from 'react-native';
+import {
+  Image,
+  Pressable,
+  View,
+  useWindowDimensions,
+  type GestureResponderEvent,
+} from 'react-native';
 import Svg, { Polyline, Circle } from 'react-native-svg';
 import {
   LocalizedText as Text,
@@ -75,8 +82,8 @@ export function metricTitle(t: Translate, locale: AppLocale, spec: Metric) {
 export function windowTitle(t: Translate, p: MetricWindow) {
   return p === '4W' ? t('muscle.four') : t(`progress.period.${p}`);
 }
-// These catalog thumbnails contain a baked-in background.
-const opaque = new Set([
+// Prefer station images to individual pieces of equipment.
+const accessories = new Set([
   'ankle-strap',
   'barbell',
   'bench',
@@ -96,13 +103,73 @@ function equipmentArt(id: string, selection?: readonly string[]) {
     selection === undefined ? verifiedEquipmentPreview(id) : undefined;
   const keys = selection ?? illustratedExerciseEquipment(id);
   for (const key of preview ? [preview, ...keys] : keys) {
-    const source = opaque.has(key) ? undefined : catalogArtwork[key];
+    const source = accessories.has(key) ? undefined : catalogArtwork[key];
     if (source) return { id: key, source };
   }
-  return undefined;
+  // Older equipment packs had opaque backgrounds. The catalogue now
+  // ships transparent replacements. Keep the same fallback as the plan.
+  const key = keys.find((k) => catalogArtwork[k]);
+  const source = key && catalogArtwork[key];
+  return key && source ? { id: key, source } : undefined;
 }
 export function equipmentSource(id: string) {
   return equipmentArt(id)?.source;
+}
+// Assemble the same two offline catalogue layers for a flat bench press
+// in the plan, widget picker, dashboard and editing states.
+function BenchPress({ size }: { size: number }) {
+  return (
+    <View
+      testID="bench-press-equipment"
+      style={{ width: size, height: size, direction: 'ltr' }}
+    >
+      <View
+        style={{
+          position: 'absolute',
+          left: size * 0.49,
+          top: size * 0.2,
+          height: size * 0.42,
+          width: size * 0.033,
+          backgroundColor: '#989897',
+        }}
+      />
+      <Image
+        accessible={false}
+        resizeMode="contain"
+        source={catalogArtwork.bench}
+        style={{
+          width: size * 0.81,
+          height: size * 0.81,
+          position: 'absolute',
+          top: size * 0.24,
+          left: 0,
+        }}
+      />
+      <View
+        style={{
+          position: 'absolute',
+          left: size * 0.79,
+          top: size * 0.24,
+          height: size * 0.5,
+          width: size * 0.035,
+          backgroundColor: '#bbbcb9',
+        }}
+      />
+      <Image
+        accessible={false}
+        resizeMode="contain"
+        source={catalogArtwork.barbell}
+        style={{
+          width: size * 0.7,
+          height: size * 0.7,
+          position: 'absolute',
+          top: -size * 0.14,
+          left: size * 0.3,
+          transform: [{ scaleX: -1 }],
+        }}
+      />
+    </View>
+  );
 }
 export function PlanArtwork({
   selection,
@@ -114,30 +181,23 @@ export function PlanArtwork({
   size: number;
 }) {
   const keys = selection ?? illustratedExerciseEquipment(exercise);
+  if (
+    exercise === 'barbell-bench-press' &&
+    keys.includes('barbell') &&
+    keys.includes('bench')
+  )
+    return <BenchPress size={size} />;
   const machine = equipmentArt(exercise, selection);
   if (machine) return <EquipmentThumbnail {...machine} size={size} />;
-  const key = keys.find((id) => catalogArtwork[id] || id === 'kettlebell');
-  const source = key && catalogArtwork[key];
+  if (keys.includes('kettlebell'))
+    return <KettlebellCatalogArtwork size={size} />;
   const imageKey = findExercise(exercise)?.imageKey;
-  if (key === 'kettlebell')
-    return (
-      <View style={{ borderRadius: radius.md, overflow: 'hidden' }}>
-        <KettlebellCatalogArtwork size={size} />
-      </View>
-    );
-  if (source)
-    return (
-      <Image
-        accessible={false}
-        source={source}
-        resizeMode="contain"
-        style={{ width: size, height: size, borderRadius: radius.md }}
-      />
-    );
   return imageKey ? <ExerciseArtwork size={size} imageKey={imageKey} /> : null;
 }
 export function MetricArt({ spec, size }: { spec: Metric; size: number }) {
   const c = useAppColors();
+  if (spec.exercise === 'barbell-bench-press')
+    return <BenchPress size={size} />;
   const item = spec.exercise ? equipmentArt(spec.exercise) : undefined;
   if (item && equipmentWordmark(item.id)) {
     return <EquipmentThumbnail id={item.id} source={item.source} size={size} />;
@@ -173,6 +233,7 @@ export function MetricWidget({
   data,
   spec,
   size = 'medium',
+  rawHome = false,
   edit,
   detailVisible,
   frame,
@@ -183,16 +244,18 @@ export function MetricWidget({
   spec: Metric;
   size?: WidgetSize;
   detailVisible?: boolean;
+  rawHome?: boolean | 'menu';
   frame?: { width: number; height: number };
   expanded?: boolean;
   onToggle?: () => void;
-  edit?: () => void;
+  edit?: (event: GestureResponderEvent) => void;
 }) {
   const { t, locale } = useLocalization();
   const { mass } = useWeightUnits();
   const c = useAppColors(),
     s = styles();
 
+  const face = useRawFace(!!rawHome);
   const { fontScale } = useWindowDimensions();
   const { history, now } = data;
   const { points, value, delta, ratio } = useMemo(
@@ -239,18 +302,25 @@ export function MetricWidget({
   const small = size === 'small' && !expanded;
   const fixed = frame && !expanded;
   const side = frame?.width ?? 100;
+  const spark =
+    rawHome &&
+    fixed &&
+    !spec.exercise &&
+    points.length > 1 &&
+    (small || size === 'medium');
   const chart = size === 'large' || expanded;
   const dates = (n: number) =>
     formatDate(locale, n, { day: 'numeric', month: 'short' });
   const min = points.reduce((v, p) => Math.min(v, p.value), Infinity),
     max = points.reduce((v, p) => Math.max(v, p.value), -Infinity);
   const last = points.length - 1;
-  const coords = chart
-    ? points.map((p, i) => [
-        4 + (i * 292) / Math.max(1, last),
-        max === min ? 50 : 94 - (88 * (p.value - min)) / (max - min),
-      ])
-    : [];
+  const coords =
+    chart || spark
+      ? points.map((p, i) => [
+          4 + (i * 292) / Math.max(1, last),
+          max === min ? 50 : 94 - (88 * (p.value - min)) / (max - min),
+        ])
+      : [];
   const desc = [
     name,
     current?.value ?? t('volume.noData'),
@@ -261,33 +331,49 @@ export function MetricWidget({
   ]
     .filter(Boolean)
     .join(' · ');
+  const raw = rawHome && fixed && (small || size === 'medium');
+  const menu = rawHome === 'menu' && small;
+  const scale = frame ? Math.min(frame.height / 178, 1.22) : 1;
   const trend = (
     <Text
       numberOfLines={1}
       adjustsFontSizeToFit
       minimumFontScale={0.55}
       maxFontSizeMultiplier={1}
-      style={[icon ? s.tiny : s.delta, { color }]}
+      style={[
+        icon ? s.tiny : s.delta,
+        raw && [
+          face,
+          {
+            fontSize: (menu ? 12 : small ? 15 : 19) * scale,
+            lineHeight: (small ? 20 : 26) * scale,
+          },
+        ],
+        { color },
+      ]}
     >
       {change}
-      {percent ? ' │ ' + percent : ''}
+      {percent ? (menu ? ' │' : ' │ ') + percent : ''}
     </Text>
   );
-  const artSize = frame
-    ? Math.max(
-        18,
-        Math.min(
-          frame.width - 8,
-          icon
-            ? frame.height - 41
-            : strip
-              ? frame.height - 16
-              : small
-                ? frame.height - 100
-                : frame.height * (chart ? 0.45 : 0.76),
-        ),
-      )
-    : 112;
+  const artSize =
+    raw && frame
+      ? frame.height * (small ? (menu ? 0.76 : 0.43) : 1)
+      : frame
+        ? Math.max(
+            18,
+            Math.min(
+              frame.width - 8,
+              icon
+                ? frame.height - 41
+                : strip
+                  ? frame.height - 16
+                  : small
+                    ? frame.height - 100
+                    : frame.height * (chart ? 0.45 : 0.76),
+            ),
+          )
+        : 112;
   const art = (
     <View
       style={{
@@ -321,7 +407,133 @@ export function MetricWidget({
         pressed && { opacity: 0.8 },
       ]}
     >
-      {fixed && !icon ? (
+      {raw && frame ? (
+        <View
+          style={{ flex: 1, justifyContent: small ? 'flex-end' : 'center' }}
+        >
+          <View
+            style={{
+              position: 'absolute',
+              top: -spacing.xs,
+              end: small ? 0 : -spacing.xs,
+              start: small ? 0 : undefined,
+              alignItems: 'center',
+            }}
+          >
+            {spark ? (
+              <View
+                style={{
+                  width: frame.width * (small ? 0.76 : 0.4),
+                  height: frame.height * (small ? 0.23 : 0.5),
+                  marginTop: frame.height * (small ? 0.08 : 0.25),
+                  marginEnd: small ? 0 : spacing.md,
+                }}
+              >
+                <Svg
+                  width="100%"
+                  height="100%"
+                  viewBox="-4 -4 308 108"
+                  preserveAspectRatio="none"
+                >
+                  <Polyline
+                    points={coords.map((p) => p.join(',')).join(' ')}
+                    fill="none"
+                    stroke={c.primary}
+                    strokeWidth={5}
+                  />
+                  {coords.map(([x, y], i) =>
+                    i === 0 || i === last || coords.length <= 12 ? (
+                      <Circle key={i} cx={x} cy={y} r={8} fill={c.primary} />
+                    ) : null,
+                  )}
+                </Svg>
+              </View>
+            ) : (
+              art
+            )}
+          </View>
+          <View
+            style={{
+              flexDirection: menu ? 'row' : 'column',
+              alignItems: menu ? 'center' : 'stretch',
+              width: small ? '100%' : '52%',
+              paddingStart: small ? spacing.xxs : spacing.xs,
+            }}
+          >
+            {!menu ? (
+              <Text
+                adjustsFontSizeToFit
+                numberOfLines={1}
+                maxFontSizeMultiplier={1}
+                style={[
+                  s.name,
+                  face,
+                  {
+                    fontSize: (small ? 18 : 21) * scale,
+                    lineHeight: (small ? 25 : 33) * scale,
+                  },
+                ]}
+              >
+                {title}
+              </Text>
+            ) : null}
+            <Text
+              adjustsFontSizeToFit
+              numberOfLines={1}
+              maxFontSizeMultiplier={1}
+              style={[
+                s.value,
+                face,
+                {
+                  fontSize: (small ? 32 : 52) * scale,
+                  lineHeight: (small ? 39 : 67) * scale,
+                },
+                menu && { maxWidth: '44%' },
+              ]}
+            >
+              {current?.value ?? '—'}
+              {current?.weightUnit ? (
+                <Text
+                  style={{
+                    fontSize: (small ? 14 : 22) * scale,
+                    color: c.textPrimary,
+                  }}
+                >
+                  {' ' + current.weightUnit}
+                </Text>
+              ) : null}
+            </Text>
+            <View
+              style={[
+                menu && {
+                  flex: 1,
+                  borderStartWidth: 1,
+                  borderColor: c.separator,
+                  paddingStart: spacing.xxs,
+                  marginStart: spacing.xxs,
+                },
+                small && !menu && { paddingEnd: spacing.md },
+              ]}
+            >
+              {trend}
+              <Text
+                adjustsFontSizeToFit
+                numberOfLines={1}
+                maxFontSizeMultiplier={1}
+                style={[
+                  s.sub,
+                  {
+                    fontSize: (small ? 13 : 17) * scale,
+                    lineHeight: (small ? 17 : 24) * scale,
+                  },
+                ]}
+              >
+                {period}
+              </Text>
+            </View>
+          </View>
+        </View>
+      ) : fixed && !icon ? (
         <>
           <View
             style={{

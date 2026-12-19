@@ -11618,5 +11618,149 @@
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
     "reason": "Directional icon identifier for the previous result disclosure.",
     "kind": "internal"
+  },
+  {
+    "file": "components/HomeDashboard.tsx",
+    "line": 390,
+    "text": "home.thisWeek",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Localized key for the week heading in the editor or on Home."
+  },
+  {
+    "file": "components/HomeDashboard.tsx",
+    "line": 390,
+    "text": "home.week",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Localized key for the week heading in the editor or on Home."
+  },
+  {
+    "file": "components/HomeLayoutEditor.tsx",
+    "line": 424,
+    "text": "fullScreen",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:presentationStyle/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal Home preview mode, widget size or React Native layout value."
+  },
+  {
+    "file": "components/HomeLayoutEditor.tsx",
+    "line": 424,
+    "text": "pageSheet",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:presentationStyle/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal Home preview mode, widget size or React Native layout value."
+  },
+  {
+    "file": "components/HomeLayoutEditor.tsx",
+    "line": 428,
+    "text": "left",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/JsxExpression/JsxAttribute:edges",
+    "kind": "internal",
+    "reason": "Internal Home preview mode, widget size or React Native layout value."
+  },
+  {
+    "file": "components/HomeLayoutEditor.tsx",
+    "line": 428,
+    "text": "right",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/JsxExpression/JsxAttribute:edges",
+    "kind": "internal",
+    "reason": "Internal Home preview mode, widget size or React Native layout value."
+  },
+  {
+    "file": "components/HomeLayoutEditor.tsx",
+    "line": 428,
+    "text": "bottom",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/JsxExpression/JsxAttribute:edges",
+    "kind": "internal",
+    "reason": "Internal Home preview mode, widget size or React Native layout value."
+  },
+  {
+    "file": "components/MetricWidget.tsx",
+    "line": 406,
+    "text": "flex-end",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:justifyContent/ObjectLiteralExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Internal Home preview mode, widget size or React Native layout value."
+  },
+  {
+    "file": "components/MetricWidget.tsx",
+    "line": 406,
+    "text": "center",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:justifyContent/ObjectLiteralExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Internal Home preview mode, widget size or React Native layout value."
+  },
+  {
+    "file": "components/MetricWidget.tsx",
+    "line": 452,
+    "text": "center",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:alignItems/ObjectLiteralExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Internal Home preview mode, widget size or React Native layout value."
+  },
+  {
+    "file": "components/MetricWidget.tsx",
+    "line": 452,
+    "text": "stretch",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:alignItems/ObjectLiteralExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Internal Home preview mode, widget size or React Native layout value."
+  },
+  {
+    "file": "components/RawHomeMenu.tsx",
+    "line": 68,
+    "text": "icon",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Internal Home preview mode, widget size or React Native layout value."
+  },
+  {
+    "file": "components/RawHomeMenu.tsx",
+    "line": 68,
+    "text": "small",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Internal Home preview mode, widget size or React Native layout value."
+  },
+  {
+    "file": "components/RawHomeMenu.tsx",
+    "line": 68,
+    "text": "medium",
+    "context": "StringLiteral/ArrayLiteralExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Internal Home preview mode, widget size or React Native layout value."
+  },
+  {
+    "file": "components/RawHomeTile.tsx",
+    "line": 38,
+    "text": "menu",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:rawHome/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal Home preview mode, widget size or React Native layout value."
+  },
+  {
+    "file": "components/RawHomeTile.tsx",
+    "line": 60,
+    "text": "row",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:flexDirection/ObjectLiteralExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Internal Home preview mode, widget size or React Native layout value."
+  },
+  {
+    "file": "components/RawHomeTile.tsx",
+    "line": 60,
+    "text": "column",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:flexDirection/ObjectLiteralExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Internal Home preview mode, widget size or React Native layout value."
+  },
+  {
+    "file": "components/WidgetPreview.tsx",
+    "line": 406,
+    "text": "M3 8V3H8 M3 3L8 8 M10 10L15 15 M10 15H15V10",
+    "context": "StringLiteral/JsxAttribute:d/JsxAttributes/JsxSelfClosingElement/JsxElement",
+    "kind": "internal",
+    "reason": "Vector path for the diagonal resize grip."
   }
 ]

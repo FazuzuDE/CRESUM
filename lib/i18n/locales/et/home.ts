@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'Kohanda',
+  'home.duplicateWidget': 'Dubleeri',
+  'home.editScreen': 'Muuda ekraani',
+  'home.thisWeek': 'See nädal',
   'home.customizeProgress': 'Kohanda edenemisvaadet',
   'home.widgetSize': 'Vidina suurus',
   'home.spaceBefore': 'Vahe enne vidinat',

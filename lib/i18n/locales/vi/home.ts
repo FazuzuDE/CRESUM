@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'Tùy chỉnh',
+  'home.duplicateWidget': 'Nhân bản',
+  'home.editScreen': 'Sửa màn hình',
+  'home.thisWeek': 'Tuần này',
   'home.customizeProgress': 'Tùy chỉnh tiến độ',
   'home.widgetSize': 'Kích thước tiện ích',
   'home.spaceBefore': 'Khoảng trống trước tiện ích',

@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'I-customize',
+  'home.duplicateWidget': 'Gumawa ng kopya',
+  'home.editScreen': 'I-edit ang screen',
+  'home.thisWeek': 'Ngayong linggo',
   'home.customizeProgress': 'Ayusin ang Progress',
   'home.widgetSize': 'Laki ng widget',
   'home.spaceBefore': 'Puwang bago ang widget',

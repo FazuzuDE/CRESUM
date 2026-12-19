@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'Personalizo',
+  'home.duplicateWidget': 'Dyfisho',
+  'home.editScreen': 'Redakto ekranin',
+  'home.thisWeek': 'Këtë javë',
   'home.customizeProgress': 'Personalizo Përparimin',
   'home.widgetSize': 'Madhësia e widget-it',
   'home.spaceBefore': 'Hapësira para widget-it',

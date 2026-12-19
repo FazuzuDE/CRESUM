@@ -1,3 +1,7 @@
+import { RawHomeMenu } from '../../components/RawHomeMenu';
+import { AppThemeProvider } from '../../components/AppThemeProvider';
+import { HOME_DESIGN_KEY } from '../../components/useHomeDesign';
+import { PROGRESS_LAYOUT_KEY } from '../widget-layout';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { StrictMode } from 'react';
 import { Modal } from 'react-native';
@@ -306,4 +310,110 @@ it('opens a themed scrollable plan with a large square for every exercise', asyn
   } finally {
     await act(async () => v.unmount());
   }
+});
+
+it('edits Raw Home from the live menu, with reversible changes and independent Progress storage', async () => {
+  const initial = defaultHomeLayout();
+  initial.density = 'compact';
+  initial.widgets.unshift(
+    {
+      id: 'metric-1',
+      size: 'small',
+      visible: true,
+      metric: { kind: 'weight', exercise: 'barbell-bench-press', period: '4W' },
+    },
+    {
+      id: 'metric-2',
+      size: 'small',
+      visible: true,
+      metric: { kind: 'volume', period: '3M' },
+    },
+  );
+  const saved = JSON.stringify(initial);
+  await AsyncStorage.multiSet([
+    [HOME_LAYOUT_KEY, saved],
+    [HOME_DESIGN_KEY, 'raw'],
+    [PROGRESS_LAYOUT_KEY, 'untouched'],
+  ]);
+  let v: any;
+  await act(async () => {
+    v = create(
+      <AppThemeProvider storage={AsyncStorage}>
+        <HomeDashboard
+          design="raw"
+          activeWorkout={null}
+          history={[]}
+          templates={defaultTemplates}
+          startTemplate={jest.fn()}
+          onResume={jest.fn()}
+        />
+      </AppThemeProvider>,
+    );
+  });
+  const find = (testID: string) => v.root.findAllByProps({ testID })[0];
+  const menu = () => v.root.findByType(RawHomeMenu);
+  const hold = async () =>
+    act(async () =>
+      find('widget-metric-1').findAll(isPressable)[0].props.onLongPress(),
+    );
+  const tap = async (title: string) =>
+    act(async () => button(v, title).props.onPress());
+  const event = (x: number) => ({ nativeEvent: { pageX: x, pageY: 80 } });
+  const gesture = async (id: string, delta: number, cancel = false) => {
+    const props = () => find(id).props;
+    await act(async () => props().onResponderGrant(event(40)));
+    await act(async () => props().onResponderMove(event(40 + delta)));
+    if (id.startsWith('move-'))
+      expect(find('widget-destination')).toBeDefined();
+    await act(async () =>
+      cancel
+        ? props().onResponderTerminate()
+        : props().onResponderRelease(event(40 + delta)),
+    );
+    expect(find('widget-destination')).toBeUndefined();
+  };
+  await hold();
+  expect(menu().props.size).toBe('small');
+  expect(find('raw-home-menu')).toBeDefined();
+  expect(
+    v.root.findAllByProps({ testID: 'bench-press-equipment' }).length,
+  ).toBeGreaterThan(1);
+  await act(async () => menu().props.duplicate());
+  expect(find('move-metric-3')).toBeDefined();
+  await tap('Cancel');
+  expect(await AsyncStorage.getItem(HOME_LAYOUT_KEY)).toBe(saved);
+  await hold();
+  await act(async () => menu().props.remove());
+  expect(find('move-metric-1')).toBeUndefined();
+  await tap('Cancel');
+  await hold();
+  await act(async () => menu().props.edit());
+  expect(find('resize-primary')).toBeUndefined();
+  expect(find('home-week-days')).toBeDefined();
+  await act(async () =>
+    find('widget-preview').props.onLayout({
+      nativeEvent: { layout: { width: 360 } },
+    }),
+  );
+  await gesture('move-metric-1', 186, true);
+  await gesture('move-metric-1', 186);
+  await gesture('move-metric-1', -186);
+  await gesture('resize-metric-1', 180);
+  expect(await AsyncStorage.getItem(HOME_LAYOUT_KEY)).toBe(saved);
+  await tap('Done');
+  const result = JSON.parse((await AsyncStorage.getItem(HOME_LAYOUT_KEY))!);
+  expect(result).toEqual({
+    ...initial,
+    widgets: [
+      { ...initial.widgets[0], size: 'medium' },
+      ...initial.widgets.slice(1),
+    ],
+  });
+  await hold();
+  await act(async () => menu().props.resize('icon'));
+  expect(
+    JSON.parse((await AsyncStorage.getItem(HOME_LAYOUT_KEY))!).widgets[0].size,
+  ).toBe('icon');
+  expect(await AsyncStorage.getItem(PROGRESS_LAYOUT_KEY)).toBe('untouched');
+  await act(async () => v.unmount());
 });

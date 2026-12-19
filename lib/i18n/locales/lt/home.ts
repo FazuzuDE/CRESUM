@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'Tinkinti',
+  'home.duplicateWidget': 'Dubliuoti',
+  'home.editScreen': 'Redaguoti ekraną',
+  'home.thisWeek': 'Šią savaitę',
   'home.customizeProgress': 'Tinkinti pažangą',
   'home.widgetSize': 'Valdiklio dydis',
   'home.spaceBefore': 'Tarpas prieš valdiklį',

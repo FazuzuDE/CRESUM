@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'اپنی مرضی کے مطابق بنائیں',
+  'home.duplicateWidget': 'نقل بنائیں',
+  'home.editScreen': 'اسکرین میں ترمیم کریں',
+  'home.thisWeek': 'اس ہفتے',
   'home.customizeProgress': 'پیش رفت کی ترتیب بدلیں',
   'home.widgetSize': 'ویجٹ کا سائز',
   'home.spaceBefore': 'ویجٹ سے پہلے جگہ',

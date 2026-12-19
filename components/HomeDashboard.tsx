@@ -25,6 +25,7 @@ import {
 import { HomeCalendar } from './HomeCalendar';
 import { isMetric, type MetricId } from '@/lib/widget-metrics';
 import {
+  type LayoutRectangle,
   ActivityIndicator,
   AppState,
   BackHandler,
@@ -341,10 +342,12 @@ function TrainingSummaryWidget({
 }
 
 function TrainingWeekWidget({
+  preview = false,
   week,
   onOpenCalendar,
   routeSummary,
 }: {
+  preview?: boolean;
   routeSummary?: string;
   week: ReturnType<typeof projectHomeDashboard>['week'];
   onOpenCalendar: (date?: number) => void;
@@ -375,17 +378,26 @@ function TrainingWeekWidget({
         <View style={s.heroTop}>
           <Text
             accessibilityRole="header"
-            style={[s.section, { fontSize: 28, lineHeight: 40 }, face]}
+            numberOfLines={preview ? 1 : undefined}
+            adjustsFontSizeToFit={preview}
+            style={[
+              s.section,
+              { fontSize: 28, lineHeight: 40 },
+              face,
+              preview && { maxWidth: '68%' },
+            ]}
           >
-            {t('home.week')}
+            {t(preview ? 'home.thisWeek' : 'home.week')}
           </Text>
-          <AppButton
-            presentation="text"
-            secondary
-            title={t('calendar.title')}
-            accessibilityLabel={t('home.openCalendar')}
-            onPress={() => onOpenCalendar()}
-          />
+          {preview ? null : (
+            <AppButton
+              presentation="text"
+              secondary
+              title={t('calendar.title')}
+              accessibilityLabel={t('home.openCalendar')}
+              onPress={() => onOpenCalendar()}
+            />
+          )}
         </View>
         <View style={s.weekDays} testID="home-week-days">
           {week.days.map((day) => {
@@ -678,6 +690,7 @@ export function HomeDashboard({
     exerciseId: string;
     name: string;
   }>();
+  const [anchor, setAnchor] = useState<LayoutRectangle>();
   const [focusMetric, setFocusMetric] = useState<HomeWidgetId | MetricId>();
   const [adding, setAdding] = useState(false);
   const [editingLayout, setEditingLayout] = useState(false);
@@ -1030,32 +1043,36 @@ export function HomeDashboard({
     isRoute && !homeLayout.customized ? routeDefault() : homeLayout.layout;
   const layout = draft ?? savedLayout;
   const compact = layout.density === 'compact';
+  const rawHero = (preview = false) => (
+    <RawHero
+      preview={preview}
+      coverId={
+        activeWorkout
+          ? activeWorkout.coverId
+          : showResult
+            ? showResult.session.coverId
+            : freshRoute
+              ? undefined
+              : template?.coverId
+      }
+      state={{
+        ...routeHero,
+        action: activeWorkout
+          ? t('workout.continue')
+          : canPeek
+            ? t('templates.start')
+            : routeHero.action,
+        context: canPeek ? undefined : routeHero.context,
+      }}
+      onAction={freshRoute ? onStartEmpty! : action}
+      onPreview={canPeek ? openPreview : undefined}
+      disabled={busy || Boolean(draft)}
+      compact={compact}
+    />
+  );
   const content = {
     primary: raw ? (
-      <RawHero
-        coverId={
-          activeWorkout
-            ? activeWorkout.coverId
-            : showResult
-              ? showResult.session.coverId
-              : freshRoute
-                ? undefined
-                : template?.coverId
-        }
-        state={{
-          ...routeHero,
-          action: activeWorkout
-            ? t('workout.continue')
-            : canPeek
-              ? t('templates.start')
-              : routeHero.action,
-          context: canPeek ? undefined : routeHero.context,
-        }}
-        onAction={freshRoute ? onStartEmpty! : action}
-        onPreview={canPeek ? openPreview : undefined}
-        disabled={busy || Boolean(draft)}
-        compact={compact}
-      />
+      rawHero()
     ) : isRoute ? (
       <HomeRouteHero
         state={routeHero}
@@ -1358,6 +1375,7 @@ export function HomeDashboard({
           />
         ) : mixed ? (
           <WidgetBoard
+            rawHome={raw}
             data={{ history, now }}
             layout={layout}
             tiles={tiles}
@@ -1367,7 +1385,8 @@ export function HomeDashboard({
               homeLayout.loadError ||
               editingLayout
             }
-            onEdit={(id) => {
+            onEdit={(id, bounds) => {
+              setAnchor(bounds);
               setFocusMetric(id);
               homeLayout.clearSaveError();
               setEditingLayout(true);
@@ -1390,6 +1409,7 @@ export function HomeDashboard({
             onBegin={beginEditing}
             onInspect={(id) => {
               cancelEditing();
+              setAnchor(undefined);
               setFocusMetric(id);
               setEditingLayout(true);
             }}
@@ -1701,6 +1721,27 @@ export function HomeDashboard({
         {editingLayout ? (
           <HomeLayoutEditor
             data={{ history, now }}
+            rawHome={
+              raw
+                ? {
+                    anchor,
+                    tiles: {
+                      ...tiles,
+                      primary: { ...tiles.primary, content: rawHero(true) },
+                      week: {
+                        ...tiles.week,
+                        content: (
+                          <TrainingWeekWidget
+                            preview
+                            week={data.week}
+                            onOpenCalendar={openCalendar}
+                          />
+                        ),
+                      },
+                    },
+                  }
+                : undefined
+            }
             startAdding={adding}
             focusMetric={focusMetric}
             initial={layout}

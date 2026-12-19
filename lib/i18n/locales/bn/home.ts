@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'কাস্টমাইজ করুন',
+  'home.duplicateWidget': 'অনুলিপি তৈরি করুন',
+  'home.editScreen': 'স্ক্রিন সম্পাদনা করুন',
+  'home.thisWeek': 'এই সপ্তাহ',
   'home.customizeProgress': 'অগ্রগতি সাজান',
   'home.widgetSize': 'উইজেটের আকার',
   'home.spaceBefore': 'উইজেটের আগে ফাঁকা জায়গা',

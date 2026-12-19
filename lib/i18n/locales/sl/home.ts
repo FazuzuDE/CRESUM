@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'Prilagodi',
+  'home.duplicateWidget': 'Podvoji',
+  'home.editScreen': 'Uredi zaslon',
+  'home.thisWeek': 'Ta teden',
   'home.customizeProgress': 'Prilagodi napredek',
   'home.widgetSize': 'Velikost gradnika',
   'home.spaceBefore': 'Prostor pred gradnikom',

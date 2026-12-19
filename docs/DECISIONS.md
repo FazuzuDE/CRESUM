@@ -1,5 +1,15 @@
 # CRESUM Decision Log
 
+## 2026-12-19 — Direct widget editing in two PRs
+
+Both widget mockups were approved with consistent equipment previews and
+the diagonal grip from the Progress panel. Step 4.1 covers Raw Home. Step
+4.2 covers the Progress editor and gallery. Reuse the current layout format,
+device storage keys, metric projections, equipment assets and detailed
+controls. Keep the exercise library Add interaction unchanged. Use actual
+workout data in place of illustrative metrics. Native visual review remains
+open.
+
 ## 2026-12-19 — Workout and optional focus mode
 
 The owner approved step 3 of the Raw Performance V2 plan. Use the approved

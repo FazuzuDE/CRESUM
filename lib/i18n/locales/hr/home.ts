@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'Prilagodi',
+  'home.duplicateWidget': 'Dupliciraj',
+  'home.editScreen': 'Uredi zaslon',
+  'home.thisWeek': 'Ovaj tjedan',
   'home.customizeProgress': 'Prilagodi napredak',
   'home.widgetSize': 'Veličina widgeta',
   'home.spaceBefore': 'Prostor ispred widgeta',

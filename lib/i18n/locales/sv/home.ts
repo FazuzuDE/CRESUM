@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'Anpassa',
+  'home.duplicateWidget': 'Duplicera',
+  'home.editScreen': 'Redigera skärm',
+  'home.thisWeek': 'Den här veckan',
   'home.customizeProgress': 'Anpassa framsteg',
   'home.widgetSize': 'Widgetstorlek',
   'home.spaceBefore': 'Utrymme före widgeten',
