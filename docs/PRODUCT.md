@@ -1,5 +1,15 @@
 # CRESUM — Product Definition
 
+## 2026-12-19 — Home widgets, step 4.1
+
+In Raw Performance V2, hold a metric to inspect the current value and
+change its size directly, configure it, duplicate it, edit the screen or
+remove it. A quick size choice persists immediately. Other changes stay in
+the editor until saved. Cancel discards the draft, including duplicates and
+removals. The minus control hides a widget for later restoration with plus.
+Primary start/resume stays available. A tap in the editor opens the existing
+settings for size, position, spacing and metric options.
+
 ## 2026-12-19 — Raw Performance V2 workout logging
 
 Start in the normal view. Expand from the workout header to focus on a set.

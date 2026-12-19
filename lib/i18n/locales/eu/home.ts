@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'Pertsonalizatu',
+  'home.duplicateWidget': 'Bikoiztu',
+  'home.editScreen': 'Editatu pantaila',
+  'home.thisWeek': 'Aste honetan',
   'home.customizeProgress': 'Pertsonalizatu aurrerapen-atala',
   'home.widgetSize': 'Widgetaren tamaina',
   'home.spaceBefore': 'Widgetaren aurreko tartea',

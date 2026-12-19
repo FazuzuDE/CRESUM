@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'Անհատականացնել',
+  'home.duplicateWidget': 'Կրկնօրինակել',
+  'home.editScreen': 'Խմբագրել էկրանը',
+  'home.thisWeek': 'Այս շաբաթ',
   'home.customizeProgress': 'Կարգավորել առաջընթացի էջը',
   'home.widgetSize': 'Վիջեթի չափը',
   'home.spaceBefore': 'Վիջեթից առաջ բացատ',

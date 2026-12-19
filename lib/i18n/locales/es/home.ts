@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'Personalizar',
+  'home.duplicateWidget': 'Duplicar',
+  'home.editScreen': 'Editar pantalla',
+  'home.thisWeek': 'Esta semana',
   'home.customizeProgress': 'Personalizar el progreso',
   'home.widgetSize': 'Tamaño del widget',
   'home.spaceBefore': 'Espacio antes del widget',

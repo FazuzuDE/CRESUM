@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'Тохируулах',
+  'home.duplicateWidget': 'Хувилах',
+  'home.editScreen': 'Дэлгэц засах',
+  'home.thisWeek': 'Энэ долоо хоног',
   'home.customizeProgress': 'Ахицын дэлгэцийг тохируулах',
   'home.widgetSize': 'Виджетийн хэмжээ',
   'home.spaceBefore': 'Виджетийн өмнөх зай',

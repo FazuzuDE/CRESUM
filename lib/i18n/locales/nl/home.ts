@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'Aanpassen',
+  'home.duplicateWidget': 'Dupliceren',
+  'home.editScreen': 'Scherm bewerken',
+  'home.thisWeek': 'Deze week',
   'home.customizeProgress': 'Voortgang aanpassen',
   'home.widgetSize': 'Widgetgrootte',
   'home.spaceBefore': 'Ruimte vóór widget',

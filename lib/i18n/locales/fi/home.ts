@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'Mukauta',
+  'home.duplicateWidget': 'Monista',
+  'home.editScreen': 'Muokkaa näyttöä',
+  'home.thisWeek': 'Tällä viikolla',
   'home.customizeProgress': 'Mukauta edistymisnäkymää',
   'home.widgetSize': 'Widgetin koko',
   'home.spaceBefore': 'Tila ennen widgetiä',

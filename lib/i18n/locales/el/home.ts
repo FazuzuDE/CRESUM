@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'Προσαρμογή',
+  'home.duplicateWidget': 'Δημιουργία αντιγράφου',
+  'home.editScreen': 'Επεξεργασία οθόνης',
+  'home.thisWeek': 'Αυτή την εβδομάδα',
   'home.customizeProgress': 'Προσαρμογή προόδου',
   'home.widgetSize': 'Μέγεθος γραφικού στοιχείου',
   'home.spaceBefore': 'Κενό πριν από το στοιχείο',

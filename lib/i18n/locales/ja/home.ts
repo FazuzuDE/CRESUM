@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'カスタマイズ',
+  'home.duplicateWidget': '複製',
+  'home.editScreen': '画面を編集',
+  'home.thisWeek': '今週',
   'home.customizeProgress': '進捗をカスタマイズ',
   'home.widgetSize': 'ウィジェットのサイズ',
   'home.spaceBefore': 'ウィジェットの前の余白',

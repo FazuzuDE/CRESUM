@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'Prispôsobiť',
+  'home.duplicateWidget': 'Duplikovať',
+  'home.editScreen': 'Upraviť obrazovku',
+  'home.thisWeek': 'Tento týždeň',
   'home.customizeProgress': 'Prispôsobiť pokrok',
   'home.widgetSize': 'Veľkosť miniaplikácie',
   'home.spaceBefore': 'Miesto pred miniaplikáciou',

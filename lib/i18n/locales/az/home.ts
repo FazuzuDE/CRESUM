@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'Fərdiləşdir',
+  'home.duplicateWidget': 'Surətini yarat',
+  'home.editScreen': 'Ekranı redaktə et',
+  'home.thisWeek': 'Bu həftə',
   'home.customizeProgress': 'İrəliləyiş səhifəsini fərdiləşdir',
   'home.widgetSize': 'Vidcetin ölçüsü',
   'home.spaceBefore': 'Vidcetdən əvvəl boşluq',

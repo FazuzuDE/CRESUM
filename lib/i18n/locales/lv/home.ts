@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'Pielāgot',
+  'home.duplicateWidget': 'Dublēt',
+  'home.editScreen': 'Rediģēt ekrānu',
+  'home.thisWeek': 'Šonedēļ',
   'home.customizeProgress': 'Pielāgot progresa skatu',
   'home.widgetSize': 'Logrīka izmērs',
   'home.spaceBefore': 'Atstarpe pirms logrīka',

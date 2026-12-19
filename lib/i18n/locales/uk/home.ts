@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'Налаштувати',
+  'home.duplicateWidget': 'Дублювати',
+  'home.editScreen': 'Змінити екран',
+  'home.thisWeek': 'Цей тиждень',
   'home.customizeProgress': 'Налаштувати прогрес',
   'home.widgetSize': 'Розмір віджета',
   'home.spaceBefore': 'Місце перед віджетом',

@@ -9,7 +9,16 @@ import {
 import { SegmentedControl } from './SegmentedControl';
 import { ScreenModal } from './ScreenModal';
 import { useState } from 'react';
-import { Pressable, ScrollView, Switch, View } from 'react-native';
+import { RawHomeMenu } from './RawHomeMenu';
+import { RawHomeTile, type RawHomePreview } from './RawHomeTile';
+import { useProgramScroll } from './useProgramScroll';
+import {
+  Pressable,
+  ScrollView,
+  Switch,
+  View,
+  useWindowDimensions,
+} from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { AppScrollView } from './AppScrollView';
@@ -38,6 +47,7 @@ import { type MetricId, type Metric, isMetric } from '@/lib/widget-metrics';
 import { gridFrames } from '@/lib/widget-grid';
 import { WidgetPreview } from './WidgetPreview';
 type Props<Id extends string> = {
+  rawHome?: RawHomePreview;
   initial: WidgetLayout<Id>;
   data: MetricData;
   startAdding?: boolean;
@@ -71,6 +81,7 @@ export function WidgetEditor<Id extends string>({
   focusMetric,
   startAdding = false,
   home = false,
+  rawHome,
   initial,
   saving,
   error,
@@ -82,6 +93,8 @@ export function WidgetEditor<Id extends string>({
   labelFor: (id: Id) => string;
   home?: boolean;
 }) {
+  const scroll = useProgramScroll();
+  const screen = useWindowDimensions();
   const [locked, setLocked] = useState(false);
   const colors = useAppColors();
   const s = useStyles();
@@ -95,7 +108,11 @@ export function WidgetEditor<Id extends string>({
     const metric = draft.widgets.find((w) => w.id === id)?.metric;
     return metric ? metricTitle(t, locale, metric) : t('home.addWidgets');
   };
-  function add(metric: Metric, size: Widget<string>['size'] = 'icon') {
+  function add(
+    metric: Metric,
+    size: Widget<string>['size'] = 'icon',
+    showBoard = false,
+  ) {
     let n = 1;
     while (draft.widgets.some((w) => w.id === 'metric-' + n)) n++;
     const id: MetricId = `metric-${n}`;
@@ -104,7 +121,8 @@ export function WidgetEditor<Id extends string>({
       widgets: [...draft.widgets, { id, metric, size, visible: true }],
     });
     setCatalog(false);
-    select(id);
+    if (showBoard) back();
+    else select(id);
   }
   function update(
     changes: Pick<Partial<Widget<MetricId>>, 'size' | 'metric' | 'visible'>,
@@ -143,6 +161,26 @@ export function WidgetEditor<Id extends string>({
     setCatalog(false);
     select(undefined);
   };
+  function resize(value: NonNullable<Widget<string>['size']>) {
+    if (!quick) return update({ size: value });
+    const next = {
+      ...draft,
+      widgets: draft.widgets.map((w) =>
+        w.id === selected ? { ...w, size: value } : w,
+      ),
+    };
+    setDraft(next);
+    onSave(next);
+  }
+  function remove() {
+    if (detail)
+      setDraft({
+        ...draft,
+        widgets: draft.widgets.filter((w) => w.id !== selected),
+      });
+    else update({ visible: false });
+    back();
+  }
   const sizeMenu =
     current && sizes.length > 1 ? (
       <View
@@ -163,18 +201,7 @@ export function WidgetEditor<Id extends string>({
             accessibilityLabel={
               labelFor(current.id) + ' · ' + dimensions[value]
             }
-            onPress={() => {
-              if (quick) {
-                const next = {
-                  ...draft,
-                  widgets: draft.widgets.map((w) =>
-                    w.id === selected ? { ...w, size: value } : w,
-                  ),
-                };
-                setDraft(next);
-                onSave(next);
-              } else update({ size: value });
-            }}
+            onPress={() => resize(value)}
             style={{
               padding: spacing.xs,
               minHeight: 44,
@@ -224,15 +251,77 @@ export function WidgetEditor<Id extends string>({
       accessibilityRole="button"
       accessibilityLabel={t('home.addWidgets')}
       disabled={saving || locked}
-      style={s.move}
+      style={[
+        s.move,
+        rawHome && {
+          borderRadius: radius.pill,
+          borderWidth: 1,
+          borderColor: colors.separator,
+          backgroundColor: colors.surface,
+        },
+      ]}
       onPress={() => {
         back();
         setCatalog(true);
       }}
     >
-      <Ionicons name="add" size={26} color={colors.primary} />
+      <Ionicons
+        name="add"
+        size={26}
+        color={rawHome ? colors.textPrimary : colors.primary}
+      />
     </Pressable>
   );
+  if (quick && current && rawHome) {
+    const bounds = rawHome.anchor;
+    const previewFrame = gridFrames(
+      [{ size: current.size, visible: true }],
+      Math.min(screen.width - spacing.md * 2, 568),
+      draft.density === 'compact' ? spacing.xs : spacing.sm,
+    ).frames[0]!;
+    if (bounds && bounds.width > 0 && bounds.width <= screen.width) {
+      previewFrame.width = bounds.width;
+      previewFrame.height = bounds.height;
+    }
+    return (
+      <ScreenModal
+        key="quick"
+        visible
+        transparent
+        animationType="fade"
+        onRequestClose={close}
+      >
+        <RawHomeMenu
+          anchor={bounds}
+          frame={previewFrame}
+          preview={
+            <RawHomeTile
+              menu
+              home={rawHome}
+              item={current}
+              frame={previewFrame}
+              data={data}
+            />
+          }
+          label={labelFor(current.id)}
+          size={current.size ?? 'medium'}
+          sizes={sizes}
+          disabled={saving}
+          error={error}
+          close={close}
+          resize={resize}
+          configure={() => setQuick(false)}
+          duplicate={
+            detail
+              ? () => add(detail, current.size ?? 'medium', true)
+              : undefined
+          }
+          edit={back}
+          remove={current.id === 'primary' ? undefined : remove}
+        />
+      </ScreenModal>
+    );
+  }
   if (quick && current)
     return (
       <ScreenModal
@@ -313,15 +402,7 @@ export function WidgetEditor<Id extends string>({
                         ? t('home.hidden') + ' · ' + labelFor(current.id)
                         : t('home.hidden')
                   }
-                  onPress={() => {
-                    if (detail)
-                      setDraft({
-                        ...draft,
-                        widgets: draft.widgets.filter((w) => w.id !== selected),
-                      });
-                    else update({ visible: false });
-                    back();
-                  }}
+                  onPress={remove}
                 />
               ) : null}
               <AppButton
@@ -340,10 +421,13 @@ export function WidgetEditor<Id extends string>({
     <ScreenModal
       visible
       animationType="slide"
-      presentationStyle="pageSheet"
+      presentationStyle={rawHome ? 'fullScreen' : 'pageSheet'}
       onRequestClose={catalog || current ? back : close}
     >
-      <SafeAreaView edges={['left', 'right', 'bottom']} style={s.screen}>
+      <SafeAreaView
+        edges={rawHome ? undefined : ['left', 'right', 'bottom']}
+        style={s.screen}
+      >
         {catalog ? (
           <View style={[s.content, { flex: 1 }]}>
             <MetricCatalog
@@ -354,22 +438,43 @@ export function WidgetEditor<Id extends string>({
           </View>
         ) : home && !current ? (
           <>
-            <View style={[s.controls, s.toolbar]}>
-              {plus}
-              <AppButton
-                secondary
-                presentation="text"
-                title={t('home.cancel')}
-                disabled={saving || locked}
-                onPress={close}
-                swipeBack
-              />
-              <AppButton
-                presentation="text"
-                title={saving ? t('home.saving') : t('home.done')}
-                disabled={saving || locked}
-                onPress={() => onSave(draft)}
-              />
+            <View
+              style={[
+                s.controls,
+                s.toolbar,
+                rawHome && { gap: 0, flexWrap: 'nowrap' },
+              ]}
+            >
+              {rawHome ? (
+                <View style={{ flex: 1, alignItems: 'flex-start' }}>
+                  {plus}
+                </View>
+              ) : (
+                plus
+              )}
+              <View style={rawHome ? { flexShrink: 1 } : undefined}>
+                <AppButton
+                  secondary
+                  presentation="text"
+                  title={t('home.cancel')}
+                  neutralText={!!rawHome}
+                  disabled={saving || locked}
+                  onPress={close}
+                  swipeBack
+                />
+              </View>
+              <View
+                style={
+                  rawHome ? { flex: 1, alignItems: 'flex-end' } : undefined
+                }
+              >
+                <AppButton
+                  presentation="text"
+                  title={saving ? t('home.saving') : t('home.done')}
+                  disabled={saving || locked}
+                  onPress={() => onSave(draft)}
+                />
+              </View>
             </View>
             {error ? (
               <Text accessibilityRole="alert" style={s.error}>
@@ -377,10 +482,22 @@ export function WidgetEditor<Id extends string>({
               </Text>
             ) : null}
             <AppScrollView
+              {...(rawHome
+                ? {
+                    focusMode: true,
+                    ref: scroll.attachRef,
+                    onScroll: scroll.onScroll,
+                    onLayout: scroll.onLayout,
+                    onContentSizeChange: scroll.onContentSizeChange,
+                    scrollEventThrottle: 16,
+                  }
+                : {})}
               scrollEnabled={!locked}
               contentContainerStyle={s.content}
             >
               <WidgetPreview
+                rawHome={rawHome}
+                scroll={rawHome ? scroll.control : undefined}
                 data={data}
                 select={select}
                 layout={draft}
@@ -510,6 +627,7 @@ export function WidgetEditor<Id extends string>({
                     >
                       <MetricWidget
                         data={data}
+                        rawHome={!!rawHome}
                         spec={detail}
                         size={current.size}
                         frame={frame}

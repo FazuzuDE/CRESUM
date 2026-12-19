@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'தனிப்பயனாக்கு',
+  'home.duplicateWidget': 'நகலெடு',
+  'home.editScreen': 'திரையைத் திருத்து',
+  'home.thisWeek': 'இந்த வாரம்',
   'home.customizeProgress': 'முன்னேற்றத்தைத் தனிப்பயனாக்கு',
   'home.widgetSize': 'விட்ஜெட் அளவு',
   'home.spaceBefore': 'விட்ஜெட்டுக்கு முன் இடைவெளி',

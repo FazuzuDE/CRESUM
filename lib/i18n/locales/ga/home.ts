@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'Saincheap',
+  'home.duplicateWidget': 'Dúbláil',
+  'home.editScreen': 'Cuir an scáileán in eagar',
+  'home.thisWeek': 'An tseachtain seo',
   'home.customizeProgress': 'Saincheap Dul chun cinn',
   'home.widgetSize': 'Méid an ghiuirléid',
   'home.spaceBefore': 'Spás roimh an ngiuirléid',

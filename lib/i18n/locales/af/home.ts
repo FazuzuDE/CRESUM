@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'Stel in',
+  'home.duplicateWidget': 'Dupliseer',
+  'home.editScreen': 'Wysig skerm',
+  'home.thisWeek': 'Hierdie week',
   'home.customizeProgress': 'Pas Vorderingskerm aan',
   'home.widgetSize': 'Grootte van legstuk',
   'home.spaceBefore': 'Spasie voor legstuk',

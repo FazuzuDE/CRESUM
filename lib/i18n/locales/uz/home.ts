@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'Moslash',
+  'home.duplicateWidget': 'Nusxa yaratish',
+  'home.editScreen': 'Ekranni tahrirlash',
+  'home.thisWeek': 'Bu hafta',
   'home.customizeProgress': 'Natijalar koʻrinishini sozlash',
   'home.widgetSize': 'Vidjet oʻlchami',
   'home.spaceBefore': 'Vidjet oldidagi boʻsh joy',

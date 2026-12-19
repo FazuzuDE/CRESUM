@@ -15,7 +15,6 @@ import {
   Pressable,
   useWindowDimensions,
   type LayoutRectangle,
-  type GestureResponderEvent,
   StyleSheet,
 } from 'react-native';
 import Animated, {
@@ -36,6 +35,10 @@ import { useReducedMotionPreference } from './useReducedMotionPreference';
 import { radius, spacing, typography } from '@/lib/theme';
 import { MetricWidget, type MetricData } from './MetricWidget';
 import type { MetricId } from '@/lib/widget-metrics';
+import * as Haptics from 'expo-haptics';
+import Svg, { Path } from 'react-native-svg';
+import { RawHomeTile, type RawHomePreview } from './RawHomeTile';
+import type { ProgramScroll } from './useProgramScroll';
 import { symbols } from './WidgetBoard';
 import {
   dimensions,
@@ -62,6 +65,9 @@ type Hint = {
 
 type Drag = {
   id: string;
+  finger: Point;
+  offset: number;
+  scrolling: boolean;
   origin: Point;
   hint: Hint;
   index: number;
@@ -71,6 +77,30 @@ type Drag = {
   rect: LayoutRectangle;
   rects: Map<string, LayoutRectangle>;
 };
+// Only intrinsic full-width bands use a compact editorial height.
+// Explicit sizes always occupy the same number of cells as on the saved board.
+function previewGrid(
+  layout: WidgetLayout<string>,
+  width: number,
+  gap: number,
+  raw: boolean,
+) {
+  const grid = gridFrames(layout.widgets, width, gap);
+  if (!raw) return grid;
+  let offset = 0;
+  grid.frames.forEach((f, i) => {
+    if (!f) return;
+    f.y += offset;
+    const item = layout.widgets[i];
+    if (item.size) return;
+    const height =
+      item.id === 'primary' ? 196 : item.id === 'week' ? 136 : f.height;
+    offset += height - f.height;
+    f.height = height;
+  });
+  grid.height += offset;
+  return grid;
+}
 export function WidgetPreview<Id extends string>({
   layout,
   definitions,
@@ -80,7 +110,11 @@ export function WidgetPreview<Id extends string>({
   lock,
   data,
   select,
+  rawHome,
+  scroll,
 }: {
+  rawHome?: RawHomePreview;
+  scroll?: ProgramScroll;
   layout: WidgetLayout<Id>;
   definitions: readonly Definition<Id>[];
   label: (id: Id | MetricId) => string;
@@ -98,9 +132,11 @@ export function WidgetPreview<Id extends string>({
   const [measured, measure] = useState<number>();
   const gap = layout.density === 'compact' ? spacing.xs : spacing.sm;
   const boardWidth = measured ?? Math.min(width, 600) - 2 * spacing.md;
+  const raw = !!rawHome;
+  const [resized, markResized] = useState<string>();
   const grid = useMemo(
-    () => gridFrames(layout.widgets, boardWidth, gap),
-    [layout.widgets, boardWidth, gap],
+    () => previewGrid(layout, boardWidth, gap, raw),
+    [layout, boardWidth, gap, raw],
   );
   const drag = useRef<Drag | null>(null);
   const rects = useRef(new Map<string, LayoutRectangle>());
@@ -109,7 +145,7 @@ export function WidgetPreview<Id extends string>({
   const reduce = useReducedMotionPreference();
   const [wiggle] = useState(() => new CoreAnimated.Value(0));
   useEffect(() => {
-    if (reduce) return;
+    if (reduce || raw) return;
     const animation = CoreAnimated.loop(
       CoreAnimated.sequence(
         [1, -1].map((toValue) =>
@@ -127,7 +163,7 @@ export function WidgetPreview<Id extends string>({
       animation.stop();
       wiggle.setValue(0);
     };
-  }, [reduce, wiggle]);
+  }, [reduce, wiggle, raw]);
   const sizes = (i: number) => {
     const w = layout.widgets[i];
     return w.metric
@@ -137,9 +173,10 @@ export function WidgetPreview<Id extends string>({
   const finish = useCallback(() => {
     if (!drag.current) return;
     drag.current = null;
+    scroll?.stop();
     lock(false);
     setHint(undefined);
-  }, [lock]);
+  }, [lock, scroll]);
   useLayoutEffect(() => {
     finish();
   }, [layout, boardWidth, rtl, disabled, finish]);
@@ -151,13 +188,14 @@ export function WidgetPreview<Id extends string>({
       subscription.remove();
       if (drag.current) {
         drag.current = null;
+        scroll?.stop();
         lock(false);
       }
     };
-  }, [finish, lock]);
-  function target(e: GestureResponderEvent, d: Drag) {
-    const dx = e.nativeEvent.pageX - d.x,
-      dy = e.nativeEvent.pageY - d.y;
+  }, [finish, lock, scroll]);
+  function target(d: Drag) {
+    const dx = d.finger.x - d.x,
+      dy = d.finger.y - d.y + d.offset;
     if (d.resize) {
       const choices: readonly WidgetSize[] = sizes(d.index);
       return {
@@ -221,6 +259,24 @@ export function WidgetPreview<Id extends string>({
         }
       : moveWidget(layout, index, to);
   }
+  function follow(d: Drag) {
+    const { dx, dy, ...snap } = target(d);
+    if (!d.resize)
+      motion.current.get(d.id)?.follow({
+        x: d.origin.x + dx,
+        y: d.origin.y + dy,
+      });
+    // Only a new destination changes the layout preview. Ordinary
+    // pointer movement writes transforms without rendering the board.
+    if (
+      snap.target !== d.hint.target ||
+      snap.size !== d.hint.size ||
+      snap.slots !== d.hint.slots
+    ) {
+      d.hint = { index: d.index, resize: d.resize, ...snap };
+      setHint(d.hint);
+    }
+  }
   function handle(index: number, resize: boolean) {
     const item = layout.widgets[index];
     return (
@@ -230,11 +286,42 @@ export function WidgetPreview<Id extends string>({
         accessibilityRole="button"
         accessibilityLabel={label(item.id)}
         onAccessibilityTap={() => select(item.id)}
-        style={resize ? s.corner : StyleSheet.absoluteFill}
+        style={
+          resize
+            ? [
+                s.corner,
+                raw && { width: 44, height: 44 },
+                raw &&
+                  item.size === 'icon' && {
+                    top: -spacing.xxs,
+                    end: -spacing.xxs,
+                    justifyContent: 'flex-start',
+                  },
+                raw &&
+                  item.id === 'week' &&
+                  (!item.size || item.size === 'medium') && {
+                    top: 0,
+                    end: 48,
+                    justifyContent: 'center',
+                  },
+              ]
+            : StyleSheet.absoluteFill
+        }
         onStartShouldSetResponder={() => !disabled && !drag.current}
         onResponderGrant={(e) => {
           if (disabled || drag.current) return;
-          const rect = rects.current.get(item.id);
+          // A reorder can change only x/y. Some renderers only emit
+          // onLayout for a size change. Freeze the actual grid at pickup.
+          const snapshot = new Map(rects.current);
+          if (raw)
+            grid.frames.forEach((f, i) => {
+              if (f)
+                snapshot.set(layout.widgets[i].id, {
+                  ...f,
+                  x: rtl ? boardWidth - f.width - f.x : f.x,
+                });
+            });
+          const rect = snapshot.get(item.id);
           if (!rect) return;
           const tile = motion.current.get(item.id);
           if (!tile) return;
@@ -243,13 +330,22 @@ export function WidgetPreview<Id extends string>({
             id: item.id,
             index,
             resize,
+            finger: { x: e.nativeEvent.pageX, y: e.nativeEvent.pageY },
+            offset: 0,
+            scrolling: false,
             origin: tile.start(),
             hint: initial,
             rect,
-            rects: new Map(rects.current),
+            rects: snapshot,
             x: e.nativeEvent.pageX,
             y: e.nativeEvent.pageY,
           };
+          if (raw) {
+            markResized(undefined);
+            void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(
+              () => {},
+            );
+          }
           lock(true);
           setHint(initial);
         }}
@@ -260,27 +356,33 @@ export function WidgetPreview<Id extends string>({
         onResponderMove={(e) => {
           const d = drag.current;
           if (!d || d.id !== item.id || d.resize !== resize) return;
-          const { dx, dy, ...snap } = target(e, d);
-          if (!resize)
-            motion.current.get(d.id)?.follow({
-              x: d.origin.x + dx,
-              y: d.origin.y + dy,
-            });
-          // Only a new destination changes the layout preview. Ordinary
-          // pointer movement writes transforms without rendering the board.
-          if (
-            snap.target !== d.hint.target ||
-            snap.size !== d.hint.size ||
-            snap.slots !== d.hint.slots
-          ) {
-            d.hint = { index, resize, ...snap };
-            setHint(d.hint);
+          d.finger = { x: e.nativeEvent.pageX, y: e.nativeEvent.pageY };
+          if (scroll && !resize) {
+            if (
+              !d.scrolling &&
+              Math.hypot(d.finger.x - d.x, d.finger.y - d.y) >= 5
+            ) {
+              d.scrolling = true;
+              scroll.start(
+                d.finger.y,
+                (delta) => {
+                  if (drag.current !== d) return;
+                  d.offset = delta;
+                  follow(d);
+                },
+                finish,
+              );
+              scroll.range(-d.rect.y, grid.height - d.rect.y - d.rect.height);
+            }
+            scroll.finger(d.finger.y);
           }
+          follow(d);
         }}
         onResponderRelease={(e) => {
           const d = drag.current;
           if (!d || d.id !== item.id || d.resize !== resize) return;
-          const drop = target(e, d);
+          d.finger = { x: e.nativeEvent.pageX, y: e.nativeEvent.pageY };
+          const drop = target(d);
           if (!resize)
             motion.current.get(d.id)?.follow({
               x: d.origin.x + drop.dx,
@@ -292,11 +394,34 @@ export function WidgetPreview<Id extends string>({
             select(item.id);
             return;
           }
+          if (raw && resize) markResized(item.id);
           const updated = next(index, drop.target, drop.size, drop.slots);
           if (updated !== layout) change(updated);
         }}
       >
-        {resize ? <View style={s.grip} /> : null}
+        {resize ? (
+          raw ? (
+            <View style={s.rawGrip}>
+              <Svg
+                width={18}
+                height={18}
+                viewBox="0 0 18 18"
+                style={{ transform: [{ scaleX: rtl ? -1 : 1 }] }}
+              >
+                <Path
+                  d="M3 8V3H8 M3 3L8 8 M10 10L15 15 M10 15H15V10"
+                  stroke={colors.primary}
+                  strokeWidth={1.8}
+                  fill="none"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </Svg>
+            </View>
+          ) : (
+            <View style={s.grip} />
+          )
+        ) : null}
       </View>
     );
   }
@@ -304,13 +429,32 @@ export function WidgetPreview<Id extends string>({
   const preview = active
     ? next(active.index, active.target, active.size, active.slots)
     : layout;
-  const live = gridFrames(preview.widgets, boardWidth, gap);
+  const live = active ? previewGrid(preview, boardWidth, gap, raw) : grid;
+  const destination =
+    raw && active && !active.resize ? live.frames[active.target] : undefined;
   return (
     <View
       testID="widget-preview"
       onLayout={(e) => measure(e.nativeEvent.layout.width)}
       style={{ height: Math.max(grid.height, live.height) }}
     >
+      {destination ? (
+        <View
+          pointerEvents="none"
+          testID="widget-destination"
+          style={[
+            s.destination,
+            {
+              start: destination.x,
+              top: destination.y,
+              width: destination.width,
+              height: destination.height,
+            },
+          ]}
+        >
+          <Icon name="move-outline" color={colors.primary} size={28} />
+        </View>
+      ) : null}
       {layout.widgets.map((item, index) => {
         if (!item.visible) return null;
         const { id } = item,
@@ -320,6 +464,17 @@ export function WidgetPreview<Id extends string>({
             ? grid.frames[index]!
             : live.frames[preview.widgets.findIndex((w) => w.id === id)]!;
         const size = (held && hint?.size) || item.size || 'medium';
+        const showSize = raw
+          ? held
+            ? active.resize
+            : !active && resized === id
+          : held;
+        // Keep the full week clear while another tile is being adjusted.
+        const quietWeek =
+          raw &&
+          id === 'week' &&
+          (!item.size || item.size === 'medium') &&
+          (active ? !held : !!resized && resized !== id);
         const angle = index % 2 ? 0.65 : -0.65;
         return (
           <PreviewTile
@@ -327,6 +482,7 @@ export function WidgetPreview<Id extends string>({
             id={id}
             frame={f}
             rtl={rtl}
+            raw={raw}
             lifted={held}
             following={held && !active.resize}
             animating={active !== undefined}
@@ -336,37 +492,74 @@ export function WidgetPreview<Id extends string>({
             rects={rects}
             motion={motion}
           >
-            <View pointerEvents="none" style={[s.tile, held && s.highlight]}>
-              {item.metric ? (
-                <MetricWidget
+            {rawHome ? (
+              <View
+                pointerEvents="none"
+                accessibilityElementsHidden
+                importantForAccessibility="no-hide-descendants"
+                style={{ flex: 1 }}
+              >
+                <RawHomeTile
+                  home={rawHome}
+                  item={{
+                    ...item,
+                    size: held && hint?.size ? hint.size : item.size,
+                  }}
                   data={data}
-                  spec={item.metric}
-                  size={size}
                   frame={f}
                 />
-              ) : (
-                <>
-                  <Icon
-                    name={
-                      symbols[id as keyof typeof symbols] ?? 'barbell-outline'
-                    }
-                    color={colors.primary}
-                    size={22}
+                {held || showSize ? (
+                  <View
+                    style={[
+                      StyleSheet.absoluteFill,
+                      s.highlight,
+                      { borderRadius: radius.lg },
+                    ]}
                   />
-                  <Text numberOfLines={2} adjustsFontSizeToFit style={s.name}>
-                    {label(id)}
-                  </Text>
-                </>
-              )}
-            </View>
+                ) : null}
+              </View>
+            ) : (
+              <View pointerEvents="none" style={[s.tile, held && s.highlight]}>
+                {item.metric ? (
+                  <MetricWidget
+                    data={data}
+                    spec={item.metric}
+                    size={size}
+                    frame={f}
+                  />
+                ) : (
+                  <>
+                    <Icon
+                      name={
+                        symbols[id as keyof typeof symbols] ?? 'barbell-outline'
+                      }
+                      color={colors.primary}
+                      size={22}
+                    />
+                    <Text numberOfLines={2} adjustsFontSizeToFit style={s.name}>
+                      {label(id)}
+                    </Text>
+                  </>
+                )}
+              </View>
+            )}
             {handle(index, false)}
-            {id !== 'primary' ? (
+            {id !== 'primary' && !quietWeek ? (
               <Pressable
                 disabled={disabled}
                 accessibilityRole="button"
                 accessibilityLabel={t('home.hidden') + ' · ' + label(id)}
-                style={s.minus}
-                hitSlop={6}
+                style={[
+                  s.minus,
+                  raw && s.rawMinus,
+                  raw &&
+                    id === 'week' &&
+                    (!item.size || item.size === 'medium') && {
+                      start: f.width - 32,
+                      top: spacing.xs,
+                    },
+                ]}
+                hitSlop={raw ? 8 : 6}
                 onPress={() =>
                   change({
                     ...layout,
@@ -376,12 +569,31 @@ export function WidgetPreview<Id extends string>({
                   })
                 }
               >
-                <Icon name="remove" size={19} color={colors.textPrimary} />
+                <Icon
+                  name="remove"
+                  size={19}
+                  color={raw ? colors.background : colors.textPrimary}
+                />
               </Pressable>
             ) : null}
-            {sizes(index).length > 1 ? handle(index, true) : null}
-            {held ? (
-              <Text pointerEvents="none" style={s.badge}>
+            {!quietWeek && sizes(index).length > 1 ? handle(index, true) : null}
+            {showSize ? (
+              <Text
+                pointerEvents="none"
+                maxFontSizeMultiplier={1}
+                style={
+                  raw
+                    ? [
+                        s.rawBadge,
+                        size === 'icon' && {
+                          top: spacing.lg,
+                          bottom: undefined,
+                          end: spacing.xxs,
+                        },
+                      ]
+                    : s.badge
+                }
+              >
                 {dimensions[size]}
               </Text>
             ) : null}
@@ -396,6 +608,7 @@ function PreviewTile({
   frame,
   rtl,
   lifted,
+  raw,
   following,
   animating,
   reduce,
@@ -409,6 +622,7 @@ function PreviewTile({
   frame: Frame;
   rtl: boolean;
   lifted: boolean;
+  raw: boolean;
   following: boolean;
   animating: boolean;
   reduce: boolean;
@@ -487,8 +701,9 @@ function PreviewTile({
         style={{
           flex: 1,
           transform: [
+            ...(raw && following && !reduce ? [{ rotate: '-3deg' }] : []),
             lifted
-              ? { scale: reduce ? 1 : 1.04 }
+              ? { scale: reduce || (raw && !following) ? 1 : 1.04 }
               : {
                   rotate: wiggle.interpolate({
                     inputRange: [-1, 1],
@@ -540,6 +755,43 @@ const useStyles = createThemedStyles((c) => ({
     height: 36,
     alignItems: 'flex-end',
     justifyContent: 'flex-end',
+  },
+  rawMinus: {
+    width: 28,
+    height: 28,
+    top: -8,
+    start: -8,
+    backgroundColor: c.textSecondary,
+  },
+  rawGrip: {
+    width: 26,
+    height: 26,
+    borderWidth: 1.5,
+    borderColor: c.primary,
+    borderRadius: 8,
+    backgroundColor: c.background,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  rawBadge: {
+    ...typography.caption,
+    fontWeight: '700',
+    position: 'absolute',
+    bottom: spacing.xxs,
+    end: 32,
+    color: c.background,
+    backgroundColor: c.primary,
+    paddingHorizontal: spacing.xxs,
+    borderRadius: spacing.xxs,
+  },
+  destination: {
+    position: 'absolute',
+    borderRadius: radius.lg,
+    borderStyle: 'dashed',
+    borderWidth: 2,
+    borderColor: c.primary,
+    justifyContent: 'center',
+    alignItems: 'center',
   },
   grip: {
     width: 20,

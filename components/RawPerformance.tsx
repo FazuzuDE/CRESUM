@@ -53,6 +53,7 @@ export function RawWordmark() {
 }
 
 export function RawHero({
+  preview = false,
   state,
   onAction,
   onPreview,
@@ -60,6 +61,7 @@ export function RawHero({
   compact,
   coverId,
 }: {
+  preview?: boolean;
   state: HomeHeroState;
   onAction: () => void;
   onPreview?: () => void;
@@ -74,13 +76,26 @@ export function RawHero({
   const { customization } = useAppTheme();
   const small = compact || height < 680 || fontScale >= 1.4;
   const long = state.title.length > 18;
-  const size = small ? 32 : long ? 43 : Math.min(64, width * 0.155);
+  const size = preview
+    ? long
+      ? 30
+      : 40
+    : small
+      ? 32
+      : long
+        ? 43
+        : Math.min(64, width * 0.155);
   return (
-    <View testID="home-raw-hero" style={styles.hero}>
+    <View
+      testID="home-raw-hero"
+      style={[styles.hero, preview && { flex: 1, gap: 0 }]}
+    >
       <View
         style={[
           styles.cover,
-          { minHeight: small ? 190 : Math.min(388, width * 0.84) },
+          preview
+            ? { flex: 1, marginHorizontal: 0, justifyContent: 'center' }
+            : { minHeight: small ? 190 : Math.min(388, width * 0.84) },
         ]}
       >
         <WorkoutCover
@@ -112,29 +127,39 @@ export function RawHero({
             <Rect width="100%" height="100%" fill="url(#fade)" />
           </Svg>
         </View>
-        <View style={styles.caption}>
-          {state.progress !== undefined ? (
+        <View
+          style={[
+            styles.caption,
+            preview && { padding: 0, paddingHorizontal: 0, paddingTop: 0 },
+          ]}
+        >
+          {!preview && state.progress !== undefined ? (
             <Text style={[styles.badge, { color: palette.primary }]}>
               {state.badge}
             </Text>
           ) : null}
           <Text
+            adjustsFontSizeToFit={preview}
+            numberOfLines={preview ? 2 : undefined}
             accessibilityRole="header"
             style={[
               styles.name,
+              preview && !long && { maxWidth: '69%' },
               face,
               { fontSize: size, lineHeight: Math.round(size * 1.17) },
             ]}
           >
             {state.title}
           </Text>
-          {state.context ? (
+          {!preview && state.context ? (
             <Text style={styles.copy}>{state.context}</Text>
           ) : null}
-          {state.meta ? <Text style={styles.copy}>{state.meta}</Text> : null}
+          {!preview && state.meta ? (
+            <Text style={styles.copy}>{state.meta}</Text>
+          ) : null}
         </View>
       </View>
-      {state.progress !== undefined ? (
+      {!preview && state.progress !== undefined ? (
         <View style={styles.track}>
           <View
             style={{
@@ -152,16 +177,23 @@ export function RawHero({
         onPress={onAction}
         style={({ pressed }) => [
           styles.start,
+          preview && { minHeight: 50 },
           {
             backgroundColor: customization?.choices.buttons ?? palette.primary,
           },
           (pressed || disabled) && styles.dim,
         ]}
       >
-        <Text style={styles.action}>{state.action}</Text>
+        <Text
+          style={styles.action}
+          numberOfLines={preview ? 1 : undefined}
+          adjustsFontSizeToFit={preview}
+        >
+          {state.action}
+        </Text>
         <Icon name="arrow-forward" size={24} color={colors.background} />
       </Pressable>
-      {onPreview ? (
+      {!preview && onPreview ? (
         <Pressable
           accessibilityRole="button"
           disabled={disabled}

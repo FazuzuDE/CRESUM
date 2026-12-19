@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'Tilpass',
+  'home.duplicateWidget': 'Dupliser',
+  'home.editScreen': 'Rediger skjerm',
+  'home.thisWeek': 'Denne uken',
   'home.customizeProgress': 'Tilpass fremgang',
   'home.widgetSize': 'Widgetstørrelse',
   'home.spaceBefore': 'Plass før widgeten',

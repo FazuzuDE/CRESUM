@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'Баптау',
+  'home.duplicateWidget': 'Көшірмесін жасау',
+  'home.editScreen': 'Экранды өңдеу',
+  'home.thisWeek': 'Осы апта',
   'home.customizeProgress': 'Ілгерілеу бетін баптау',
   'home.widgetSize': 'Виджет өлшемі',
   'home.spaceBefore': 'Виджет алдындағы бос орын',

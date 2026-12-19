@@ -5,6 +5,8 @@ import {
   View,
   useWindowDimensions,
   type ViewProps,
+  type LayoutRectangle,
+  type GestureResponderEvent,
 } from 'react-native';
 import {
   LocalizedText as Text,
@@ -67,6 +69,7 @@ function MiniTrend({ values }: { values: readonly number[] }) {
 export function WidgetBoard<Id extends string>({
   layout,
   tiles,
+  rawHome = false,
   data,
   onEdit,
   disabled,
@@ -75,8 +78,9 @@ export function WidgetBoard<Id extends string>({
 }: {
   layout: WidgetLayout<Id>;
   tiles: Record<Id, Tile>;
+  rawHome?: boolean;
   data: MetricData;
-  onEdit: (id?: Id | MetricId) => void;
+  onEdit: (id?: Id | MetricId, anchor?: LayoutRectangle) => void;
   disabled: boolean;
   onLayout?: ViewProps['onLayout'];
   onRowLayout?: (id: string, y: number) => void;
@@ -146,7 +150,21 @@ export function WidgetBoard<Id extends string>({
               const f = frames[i]!;
               const tile = isMetric(id) ? undefined : tiles[id];
               const open = expanded === id;
-              const edit = disabled ? undefined : () => onEdit(id);
+              const edit = disabled
+                ? undefined
+                : (event?: GestureResponderEvent) => {
+                    if (!rawHome || !event) return onEdit(id);
+                    const { pageX, pageY, locationX, locationY } =
+                      event.nativeEvent;
+                    const x = pageX - locationX,
+                      y = pageY - locationY;
+                    onEdit(
+                      id,
+                      Number.isFinite(x) && Number.isFinite(y)
+                        ? { ...f, x, y }
+                        : undefined,
+                    );
+                  };
               const icon = size === 'icon';
               return (
                 <View
@@ -164,6 +182,7 @@ export function WidgetBoard<Id extends string>({
                 >
                   {metric ? (
                     <MetricWidget
+                      rawHome={rawHome}
                       spec={metric}
                       data={data}
                       size={size}
