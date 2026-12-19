@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Fokusa režīms',
+  'raw.exercise': 'Vingrinājums',
+  'raw.summary': 'Kopsavilkums',
+  'raw.replace': 'Aizstāt',
+  'raw.logSet': 'Reģistrēt piegājienu',
+  'raw.sameDay': 'tā pati diena',
+  'raw.weight': 'SVARS · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'Šī secība attieksies arī uz turpmākajiem šīs pašas programmas dienas un fāzes treniņiem.',
   'workout.orderThisSession': 'Tikai šim treniņam',

@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Mode concentration',
+  'raw.exercise': 'Exercice',
+  'raw.summary': 'Bilan',
+  'raw.replace': 'Remplacer',
+  'raw.logSet': 'Enregistrer la série',
+  'raw.sameDay': 'même séance',
+  'raw.weight': 'POIDS · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'L’ordre s’applique aux prochaines séances du même jour et de la même phase du programme.',
   'workout.orderThisSession': 'Cette séance uniquement',

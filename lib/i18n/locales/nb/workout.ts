@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Fokusmodus',
+  'raw.exercise': 'Øvelse',
+  'raw.summary': 'Oversikt',
+  'raw.replace': 'Bytt',
+  'raw.logSet': 'Loggfør sett',
+  'raw.sameDay': 'samme dag',
+  'raw.weight': 'VEKT · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'Rekkefølgen gjelder kommende økter på samme programdag og i samme fase.',
   'workout.orderThisSession': 'Bare denne treningen',

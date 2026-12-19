@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Focusmodus',
+  'raw.exercise': 'Oefening',
+  'raw.summary': 'Overzicht',
+  'raw.replace': 'Vervangen',
+  'raw.logSet': 'Set vastleggen',
+  'raw.sameDay': 'dezelfde trainingsdag',
+  'raw.weight': 'GEWICHT · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'De volgorde geldt voor toekomstige trainingen van dezelfde programmadag en fase.',
   'workout.orderThisSession': 'Alleen deze training',

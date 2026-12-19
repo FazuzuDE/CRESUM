@@ -340,3 +340,32 @@ it('keeps the active workout action and jump button side by side outside the scr
     act(() => view.unmount());
   }
 });
+
+it('keeps focus logging outside the viewport with no jump overlay, even on a long workout', () => {
+  let view!: ReturnType<typeof create>;
+  act(() => {
+    view = create(
+      <AppScrollView dockAware focusMode workoutFooter={<Text>Log set</Text>}>
+        <Text>Exercise</Text>
+      </AppScrollView>,
+    );
+  });
+  try {
+    const scroll = view.root.findByType(ScrollView);
+    act(() =>
+      scroll.props.onLayout({
+        nativeEvent: { layout: { height: 320, width: 320 } },
+      }),
+    );
+    act(() => scroll.props.onContentSizeChange(320, 1300));
+    expect(view.root.findAllByType(ScrollReturnButton)).toHaveLength(0);
+    expect(scroll.findByType(Text).props.children).toBe('Exercise');
+    expect(
+      view.root
+        .findAllByType(Text)
+        .map((text: { props: { children: string } }) => text.props.children),
+    ).toEqual(['Exercise', 'Log set']);
+  } finally {
+    act(() => view.unmount());
+  }
+});

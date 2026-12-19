@@ -11,6 +11,7 @@ import {
   saveSetEntry,
   previousEntry,
   previousExercise,
+  previousExerciseSource,
   confirmSetRepeat,
   proposeSetRepeat,
   suggestSetValues,
@@ -254,6 +255,9 @@ it('keeps the newest eligible exercise and the first match on ties without reord
     sample(8000),
     sample(3000),
   ]);
+  const source = previousExerciseSource(items, id, active);
+  expect(source?.workout).toBe(first);
+  expect(source?.exercise).toBe(first.exercises[0]);
   expect(previousExercise(items, id, active)).toBe(first.exercises[0]);
   expect(previousExercise(items, id)).toBe(items[4].exercises[0]);
   expect(previousExercise([noMatch], id, active)).toBeUndefined();

@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'கவனப் பயன்முறை',
+  'raw.exercise': 'பயிற்சி',
+  'raw.summary': 'சுருக்கம்',
+  'raw.replace': 'மாற்று',
+  'raw.logSet': 'செட்டைப் பதிவு செய்',
+  'raw.sameDay': 'அதே நாள்',
+  'raw.weight': 'எடை · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'இந்த வரிசை அதே திட்ட நாள் மற்றும் கட்டத்தின் இனிவரும் பயிற்சி அமர்வுகளுக்குப் பொருந்தும்.',
   'workout.orderThisSession': 'இந்தப் பயிற்சி மட்டும்',

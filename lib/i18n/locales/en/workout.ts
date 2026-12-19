@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Focus mode',
+  'raw.exercise': 'Exercise',
+  'raw.summary': 'Summary',
+  'raw.replace': 'Replace',
+  'raw.logSet': 'Log set',
+  'raw.sameDay': 'same training day',
+  'raw.weight': 'WEIGHT · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'The order applies to future sessions of the same program day and phase.',
   'workout.orderThisSession': 'This workout only',

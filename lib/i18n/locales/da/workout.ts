@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Fokustilstand',
+  'raw.exercise': 'Øvelse',
+  'raw.summary': 'Oversigt',
+  'raw.replace': 'Udskift',
+  'raw.logSet': 'Registrér sæt',
+  'raw.sameDay': 'samme dag',
+  'raw.weight': 'VÆGT · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'Rækkefølgen bruges til kommende pas på samme programdag og i samme fase.',
   'workout.orderThisSession': 'Kun denne træning',

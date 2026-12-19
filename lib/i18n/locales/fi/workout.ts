@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Keskittymistila',
+  'raw.exercise': 'Liike',
+  'raw.summary': 'Kooste',
+  'raw.replace': 'Vaihda',
+  'raw.logSet': 'Kirjaa sarja',
+  'raw.sameDay': 'sama päivä',
+  'raw.weight': 'PAINO · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'Järjestys koskee saman ohjelmapäivän ja vaiheen tulevia harjoituksia.',
   'workout.orderThisSession': 'Vain tämä harjoitus',

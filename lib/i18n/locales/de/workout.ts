@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Fokusmodus',
+  'raw.exercise': 'Übung',
+  'raw.summary': 'Gesamt',
+  'raw.replace': 'Ersetzen',
+  'raw.logSet': 'Satz eintragen',
+  'raw.sameDay': 'gleicher Trainingstag',
+  'raw.weight': 'GEWICHT · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'Die Reihenfolge gilt für kommende Einheiten am selben Programmtag in derselben Phase.',
   'workout.orderThisSession': 'Nur dieses Training',

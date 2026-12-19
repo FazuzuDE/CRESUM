@@ -960,6 +960,26 @@ it('preserves logged sets and the rest deadline across theme switches and relaun
     expect(workoutScroll?.props.workoutFooter.props.accessibilityLabel).toBe(
       'Complete set 2',
     );
+    await act(async () => pressable('Focus mode').props.onPress());
+    expect(view!.root.findAllByType(Dock)).toHaveLength(0);
+    expect(button('Log set').props.accessibilityLabel).toBe('Complete set 2');
+    expect(button('Add exercise')).toBeUndefined();
+    expect(workout()).toEqual(before);
+    await act(async () => pressable('Summary').props.onPress());
+    expect(button('Focus mode').props.checked).toBe(true);
+    expect(button('Add exercise')).toBeDefined();
+    await act(async () => pressable('Step · 1.25 kg').props.onPress());
+    expect(workout()).toEqual(before);
+    await act(async () => pressable('Summary').props.onPress());
+    await act(async () => pressable('Increase weight').props.onPress());
+    expect(workout().exercises[0].sets[1].weight).toBe('63.75');
+    expect(workout().restEndsAt).toEqual(before.restEndsAt);
+    await act(async () => pressable('Decrease weight').props.onPress());
+    await act(async () => pressable('Summary').props.onPress());
+    await act(async () => button('Focus mode').props.onPress());
+    expect(view!.root.findAllByType(Dock)).toHaveLength(1);
+    expect(button('Save set')).toBeDefined();
+    expect(workout().exercises).toEqual(before.exercises);
     await act(async () => pressable('Increase repetitions').props.onPress());
     expect(workout().exercises[0].sets[1].reps).toBe('8');
     expect(workout().exercises[0].sets[0]).toEqual(before.exercises[0].sets[0]);

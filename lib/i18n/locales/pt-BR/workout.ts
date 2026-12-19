@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Modo foco',
+  'raw.exercise': 'Exercício',
+  'raw.summary': 'Resumo',
+  'raw.replace': 'Substituir',
+  'raw.logSet': 'Registrar série',
+  'raw.sameDay': 'mesmo dia',
+  'raw.weight': 'PESO · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'A ordem vale para as próximas sessões do mesmo dia e da mesma fase do programa.',
   'workout.orderThisSession': 'Apenas este treino',

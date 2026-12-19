@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Režim soustředění',
+  'raw.exercise': 'Cvik',
+  'raw.summary': 'Souhrn',
+  'raw.replace': 'Nahradit',
+  'raw.logSet': 'Zapsat sérii',
+  'raw.sameDay': 'stejný den',
+  'raw.weight': 'VÁHA · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'Pořadí platí pro budoucí tréninky stejného dne a fáze programu.',
   'workout.orderThisSession': 'Jen tento trénink',

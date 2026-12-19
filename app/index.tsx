@@ -730,6 +730,21 @@ function AppContent({
   if (tab === 'progress' && !progressVisited) setProgressVisited(true);
   const [dockSpace, setDockSpace] = useState(78);
   const { homeDesign } = useAppTheme();
+  // View preferences belong to the live session, never to its recorded data.
+  const [focusSession, setFocusSession] = useState<string>();
+  const [increments, setIncrements] = useState<{
+    sessionId: string;
+    values: Record<string, number>;
+  }>();
+  const activeSessionId = data.activeWorkout?.id;
+  const focusedWorkout =
+    homeDesign.value === 'raw' &&
+    !!activeSessionId &&
+    activeSessionId === focusSession &&
+    !!data.activeWorkout?.exercises.length;
+  const hideDock = focusedWorkout && tab === 'workout';
+  const steps =
+    increments?.sessionId === activeSessionId ? increments?.values : undefined;
   const dockGlass = useGlassTransparency(
     DOCK_TRANSPARENCY_KEY,
     DEFAULT_DOCK_TRANSPARENCY,
@@ -1650,9 +1665,16 @@ function AppContent({
     hiddenReady &&
     !(onboardingError && showOnboarding) &&
     (showOnboarding || acceptingProgram);
+  const focusEdges = ['left', 'right', 'bottom'] as const;
   const content = (
     <SafeAreaView
-      edges={showDock || showOnboardingPage ? ['left', 'right'] : undefined}
+      edges={
+        hideDock
+          ? focusEdges
+          : showDock || showOnboardingPage
+            ? ['left', 'right']
+            : undefined
+      }
       style={[s.root, (showOnboarding || acceptingProgram) && s.onboardingRoot]}
     >
       {sharingOpen && ready && localDataAccess.ready ? (
@@ -2102,7 +2124,7 @@ function AppContent({
           }}
         />
       ) : (
-        <DockSpace.Provider value={dockSpace}>
+        <DockSpace.Provider value={hideDock ? 0 : dockSpace}>
           {onboardingError ? (
             <SafeAreaView
               edges={['top']}
@@ -2163,6 +2185,18 @@ function AppContent({
                 {...scenes}
               >
                 <Workout
+                  focusMode={focusedWorkout}
+                  onFocusModeChange={(enabled) =>
+                    setFocusSession(enabled ? activeSessionId : undefined)
+                  }
+                  weightSteps={steps}
+                  onWeightStepChange={(key, step) => {
+                    if (activeSessionId)
+                      setIncrements({
+                        sessionId: activeSessionId,
+                        values: { ...steps, [key]: step },
+                      });
+                  }}
                   onHome={() => setTab('home', true)}
                   session={data.activeWorkout}
                   assignmentsByTemplate={assignmentsByTemplate}
@@ -2517,23 +2551,25 @@ function AppContent({
               )}
             </TabScene>
           </DashboardViewport>
-          <Dock
-            active={tab}
-            onChange={(next) => {
-              if (!pressTab(next)) return;
-              if (next === 'profile') {
-                if (personalizationOperation.current) return;
-                closePersonalization();
-              }
-              if (next === 'progress') setProgressSection('overview');
-              setTabReselections((counts) => ({
-                ...counts,
-                [next]: counts[next] + 1,
-              }));
-            }}
-            onHeightChange={setDockSpace}
-            transparency={dockGlass.value}
-          />
+          {!hideDock && (
+            <Dock
+              active={tab}
+              onChange={(next) => {
+                if (!pressTab(next)) return;
+                if (next === 'profile') {
+                  if (personalizationOperation.current) return;
+                  closePersonalization();
+                }
+                if (next === 'progress') setProgressSection('overview');
+                setTabReselections((counts) => ({
+                  ...counts,
+                  [next]: counts[next] + 1,
+                }));
+              }}
+              onHeightChange={setDockSpace}
+              transparency={dockGlass.value}
+            />
+          )}
         </DockSpace.Provider>
       )}
     </SafeAreaView>
@@ -2565,7 +2601,9 @@ function AppContent({
       <HeaderTransparency.Provider value={headerGlass.value}>
         <ScrollReturnTransparency.Provider value={dockGlass.value}>
           <WeightUnitsProvider unit={weightUnit}>
-            <KeyboardControls bottomOverlay={showDock ? dockSpace : 0}>
+            <KeyboardControls
+              bottomOverlay={showDock && !hideDock ? dockSpace : 0}
+            >
               {content}
             </KeyboardControls>
           </WeightUnitsProvider>

@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'ఫోకస్ మోడ్',
+  'raw.exercise': 'వ్యాయామం',
+  'raw.summary': 'సారాంశం',
+  'raw.replace': 'మార్చండి',
+  'raw.logSet': 'సెట్‌ను నమోదు చేయండి',
+  'raw.sameDay': 'అదే రోజు',
+  'raw.weight': 'బరువు · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'ఇదే కార్యక్రమ దినం, దశకు చెందిన రాబోయే సెషన్‌లకు ఈ క్రమం వర్తిస్తుంది.',
   'workout.orderThisSession': 'ఈ వ్యాయామం మాత్రమే',

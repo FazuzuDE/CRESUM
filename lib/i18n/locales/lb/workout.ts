@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Fokusmodus',
+  'raw.exercise': 'Übung',
+  'raw.summary': 'Iwwersiicht',
+  'raw.replace': 'Ersetzen',
+  'raw.logSet': 'Saz androen',
+  'raw.sameDay': 'selwechten Trainingsdag',
+  'raw.weight': 'GEWIICHT · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'Dës Reiefolleg gëllt fir zukünfteg Trainingseenheete vum selwechte Programmdag an där selwechter Phas.',
   'workout.orderThisSession': 'Nëmmen dës Trainingseenheet',

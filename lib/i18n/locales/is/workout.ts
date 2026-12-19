@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Einbeitingarhamur',
+  'raw.exercise': 'Æfing',
+  'raw.summary': 'Yfirlit',
+  'raw.replace': 'Skipta út',
+  'raw.logSet': 'Skrá lotu',
+  'raw.sameDay': 'sami dagur',
+  'raw.weight': 'ÞYNGD · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'Röðin gildir um komandi æfingalotur á sama degi og í sama fasa æfingakerfisins.',
   'workout.orderThisSession': 'Aðeins þessi æfingalota',

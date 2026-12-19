@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Режим фокусировки',
+  'raw.exercise': 'Упражнение',
+  'raw.summary': 'Итог',
+  'raw.replace': 'Заменить',
+  'raw.logSet': 'Записать подход',
+  'raw.sameDay': 'этот день',
+  'raw.weight': 'Вес, {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'Порядок применится к будущим занятиям того же дня программы в той же фазе.',
   'workout.orderThisSession': 'Только эта тренировка',

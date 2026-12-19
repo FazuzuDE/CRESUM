@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Կենտրոնացման ռեժիմ',
+  'raw.exercise': 'Վարժություն',
+  'raw.summary': 'Ամփոփում',
+  'raw.replace': 'Փոխարինել',
+  'raw.logSet': 'Գրանցել մոտեցումը',
+  'raw.sameDay': 'նույն օրը',
+  'raw.weight': 'ՔԱՇ · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'Հերթականությունը կկիրառվի ծրագրի նույն օրվա և փուլի հետագա մարզումներում։',
   'workout.orderThisSession': 'Միայն այս մարզումը',

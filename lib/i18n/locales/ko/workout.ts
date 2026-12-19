@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': '집중 모드',
+  'raw.exercise': '운동',
+  'raw.summary': '요약',
+  'raw.replace': '교체',
+  'raw.logSet': '세트 기록',
+  'raw.sameDay': '같은 운동일',
+  'raw.weight': '중량 · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     '같은 프로그램 요일과 단계의 이후 세션에 이 순서가 적용됩니다.',
   'workout.orderThisSession': '이번 운동에만 적용',

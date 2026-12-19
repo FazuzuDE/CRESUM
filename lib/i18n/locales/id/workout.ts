@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Mode fokus',
+  'raw.exercise': 'Latihan',
+  'raw.summary': 'Ringkasan',
+  'raw.replace': 'Ganti',
+  'raw.logSet': 'Catat set',
+  'raw.sameDay': 'hari yang sama',
+  'raw.weight': 'BEBAN · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'Urutan ini berlaku untuk sesi mendatang pada hari dan fase program yang sama.',
   'workout.orderThisSession': 'Hanya latihan ini',

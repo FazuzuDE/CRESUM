@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'ფოკუსის რეჟიმი',
+  'raw.exercise': 'ვარჯიში',
+  'raw.summary': 'შეჯამება',
+  'raw.replace': 'შეცვლა',
+  'raw.logSet': 'სეტის ჩაწერა',
+  'raw.sameDay': 'იგივე დღე',
+  'raw.weight': 'ᲬᲝᲜᲐ · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'ეს რიგი გავრცელდება პროგრამის იმავე დღისა და ფაზის მომავალ ვარჯიშებზეც.',
   'workout.orderThisSession': 'მხოლოდ ეს ვარჯიში',

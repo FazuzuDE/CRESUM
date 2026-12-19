@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Mod fokus',
+  'raw.exercise': 'Senaman',
+  'raw.summary': 'Ringkasan',
+  'raw.replace': 'Ganti',
+  'raw.logSet': 'Rekod set',
+  'raw.sameDay': 'hari yang sama',
+  'raw.weight': 'BEBAN · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'Susunan ini digunakan untuk sesi akan datang pada hari dan fasa program yang sama.',
   'workout.orderThisSession': 'Latihan ini sahaja',

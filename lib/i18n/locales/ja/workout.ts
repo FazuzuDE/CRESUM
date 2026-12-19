@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': '集中モード',
+  'raw.exercise': '種目',
+  'raw.summary': '概要',
+  'raw.replace': '入れ替え',
+  'raw.logSet': 'セットを記録',
+  'raw.sameDay': '同じトレーニング日',
+  'raw.weight': '重量・{{weightUnitUpper}}',
   'workout.orderFutureScope':
     '同じプログラム日・フェーズの今後のワークアウトにこの順序が適用されます。',
   'workout.orderThisSession': '今回のワークアウトのみ',

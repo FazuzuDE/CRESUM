@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'فوکس موڈ',
+  'raw.exercise': 'ورزش',
+  'raw.summary': 'خلاصہ',
+  'raw.replace': 'تبدیل کریں',
+  'raw.logSet': 'سیٹ درج کریں',
+  'raw.sameDay': 'وہی دن',
+  'raw.weight': 'وزن · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'یہ ترتیب پروگرام کے اسی دن اور مرحلے کے آئندہ سیشنز پر لاگو ہوگی۔',
   'workout.orderThisSession': 'صرف یہ ورزش',

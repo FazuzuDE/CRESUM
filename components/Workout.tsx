@@ -26,7 +26,11 @@ import { equipmentPolicyFor } from '@/lib/exercise-equipment';
 import { projectExerciseGroups, setNumberInGroup } from '@/lib/exercise-groups';
 import { useLocalization } from './LocalizationProvider';
 import { catalogLabel, workoutExerciseLabel } from '@/lib/i18n/catalog';
-import { formatEntryNumber, formatNumber } from '@/lib/i18n/format';
+import {
+  formatEntryNumber,
+  formatNumber,
+  formatWorkoutCompletion,
+} from '@/lib/i18n/format';
 import { presentAppError } from '@/lib/i18n/errors';
 import { AppScrollView } from './AppScrollView';
 import { useEffect, useMemo, useState } from 'react';
@@ -38,6 +42,7 @@ import {
 import {
   AppState,
   KeyboardAvoidingView,
+  useWindowDimensions,
   Platform,
   Pressable,
   View,
@@ -74,7 +79,7 @@ import {
   confirmSetRepeat,
   entryIsValid,
   normalizedEntry,
-  previousExercise,
+  previousExerciseSource,
   proposeSetRepeat,
   suggestSetValues,
   saveSetEntry,
@@ -136,6 +141,10 @@ export const successHaptic = () => {
   ).catch(() => {});
 };
 export function Workout({
+  focusMode = false,
+  onFocusModeChange,
+  weightSteps,
+  onWeightStepChange,
   session,
   history,
   update,
@@ -161,6 +170,10 @@ export function Workout({
   assignmentsByTemplate,
   saveExerciseOrder,
 }: {
+  focusMode?: boolean;
+  onFocusModeChange?: (enabled: boolean) => void;
+  weightSteps?: Record<string, number>;
+  onWeightStepChange?: (key: string, step: number) => void;
   session: WorkoutSession | null;
   timedActivities?: { hold?: ProgramHold; cardio?: CardioGuidance };
   programOrderTemplate?: WorkoutTemplate;
@@ -208,6 +221,7 @@ export function Workout({
   const { palette } = useAppTheme();
   const raw = palette === 'raw';
   const face = useRawFace(raw);
+  const { width, height } = useWindowDimensions();
   const limeTempo = palette === 'limeTempo';
   const s = useWorkoutStyles();
   const { t, locale } = useLocalization();
@@ -252,13 +266,15 @@ export function Workout({
   );
   const activeLibraryId =
     session?.exercises[session.currentExerciseIndex]?.libraryId;
-  const priorExercise = useMemo(
+  const prior = useMemo(
     () =>
       session && activeLibraryId
-        ? previousExercise(history, activeLibraryId, session)
+        ? previousExerciseSource(history, activeLibraryId, session)
         : undefined,
     [history, activeLibraryId, session],
   );
+  const priorExercise = prior?.exercise;
+  const [expandedSet, setExpandedSet] = useState<string>();
   const [removal, setRemoval] = useState<{
     sessionId: string;
     ids: string[];
@@ -466,6 +482,18 @@ export function Workout({
   const originalExercise = exercise?.alternativeTo
     ? findExercise(exercise.alternativeTo)
     : undefined;
+  const focus = raw && focusMode && !!exercise;
+  const spacious = focus && width >= 405 && height >= 870;
+  // Scope manual increments to the exercise snapshot and display unit.
+  const stepKey = JSON.stringify([exercise?.id, unit]);
+  const step = exercise
+    ? ((raw ? weightSteps?.[stepKey] : undefined) ??
+      entryStep(exercise.libraryId, unit))
+    : 1;
+  const toggleFocus = () => {
+    setShowOverview(false);
+    onFocusModeChange?.(!focus);
+  };
   const nextStation = (station?.indices.at(-1) ?? index) + 1;
   const rest = remainingRestSeconds(session, now);
   const elapsed = duration(now - session.startedAt);
@@ -489,6 +517,13 @@ export function Workout({
   const displayedVolume = mass(volume(session));
   const previous = priorExercise?.sets.filter(isSetComplete);
   const nextSet = exercise?.sets.findIndex((set) => !isSetComplete(set)) ?? -1;
+  const minimal =
+    focus &&
+    !timedActivities &&
+    !showOverview &&
+    nextSet >= 0 &&
+    !exercise.cardio &&
+    !exercise.exerciseGroup;
   const priorSet = (i: number) => {
     const set = priorExercise?.sets[i];
     return set && isSetComplete(set) ? set : undefined;
@@ -857,7 +892,8 @@ export function Workout({
   const replaceControl =
     exercise && alternatives.length ? (
       <AppButton
-        title={t('workout.replaceExercise')}
+        title={raw ? t('raw.replace') : t('workout.replaceExercise')}
+        accessibilityLabel={t('workout.replaceExercise')}
         presentation={raw ? 'text' : 'settings'}
         secondary={raw}
         disabled={busy || !!pendingSet}
@@ -940,10 +976,13 @@ export function Workout({
     nextSet >= 0 ? (
       <AppButton
         forward
+        prominent={spacious}
         title={
           pendingSet?.id === exercise.sets[nextSet].id
             ? '!'
-            : t('entry.saveSet')
+            : focus
+              ? t('raw.logSet')
+              : t('entry.saveSet')
         }
         accessibilityLabel={t('workout.completeNamed', {
           index: nextSet + 1,
@@ -1030,6 +1069,7 @@ export function Workout({
         branded
         dockAware
         workoutFooter={saveAction}
+        focusMode={focus}
         ref={attachRef}
         scrollEnabled={!dragging}
         onScroll={onScroll}
@@ -1037,16 +1077,20 @@ export function Workout({
         onLayout={onLayout}
         onContentSizeChange={onContentSizeChange}
         keyboardShouldPersistTaps="handled"
-        contentContainerStyle={[s.content, raw && { gap: spacing.sm }]}
+        contentContainerStyle={[
+          s.content,
+          raw && { gap: spacing.sm },
+          focus && s.focusContent,
+        ]}
       >
         {raw && exercise ? (
-          <View style={s.rawTop}>
+          <View style={[s.rawTop, spacious && s.focusTop]}>
             <Pressable
               onPress={onHome}
               disabled={!onHome}
               accessibilityRole="button"
               accessibilityLabel={t('library.back')}
-              style={s.rawBack}
+              style={[s.rawBack, focus && s.focusBack]}
             >
               <Ionicons
                 name="chevron-back"
@@ -1057,6 +1101,7 @@ export function Workout({
             <Text
               style={[
                 s.summary,
+                focus && s.focusPosition,
                 {
                   color: colors.textPrimary,
                   fontWeight: '700',
@@ -1065,13 +1110,15 @@ export function Workout({
                 },
               ]}
             >
-              {t('muscle.results')} {formatNumber(locale, index + 1)} /{' '}
+              {t('raw.exercise')} {formatNumber(locale, index + 1)} /{' '}
               {formatNumber(locale, session.exercises.length)}
             </Text>
             <Pressable
               accessibilityRole="button"
               accessibilityState={{ expanded: showOverview }}
-              accessibilityLabel={t('history.details')}
+              accessibilityLabel={
+                focus ? t('raw.summary') : t('history.details')
+              }
               accessibilityValue={{
                 text: t('workout.elapsed', { time: elapsed }),
               }}
@@ -1083,14 +1130,70 @@ export function Workout({
                 numberOfLines={1}
                 adjustsFontSizeToFit
               >
-                {elapsed}
+                {focus ? t('raw.summary') : elapsed}
               </Text>
             </Pressable>
+            {!focus && onFocusModeChange ? (
+              <Pressable
+                accessibilityRole="button"
+                accessibilityLabel={t('raw.focus')}
+                style={s.rawBack}
+                onPress={toggleFocus}
+              >
+                <Ionicons
+                  name="expand-outline"
+                  size={22}
+                  color={colors.primary}
+                />
+              </Pressable>
+            ) : null}
           </View>
         ) : null}
         {!raw || !exercise || showOverview ? (
           <View>
             <View style={s.header}>
+              {raw && exercise && onFocusModeChange ? (
+                <AppButton
+                  title={t('raw.focus')}
+                  checked={focus}
+                  presentation="choice"
+                  selected={focus}
+                  onPress={toggleFocus}
+                />
+              ) : null}
+              {raw &&
+              exercise &&
+              !exercise.cardio &&
+              !exercise.exerciseGroup &&
+              exercise.libraryId !== 'bodyweight-step-up' &&
+              onWeightStepChange ? (
+                <View style={s.stepChoices}>
+                  <Text style={s.stepCaption}>
+                    {t('entry.stepWeight', {
+                      step: formatNumber(locale, step),
+                    })}
+                  </Text>
+                  {(unit === 'lb'
+                    ? [1, 2.5, 5, 10]
+                    : [0.5, 1, 1.25, 2.5, 5]
+                  ).map((amount) => (
+                    <Pressable
+                      key={amount}
+                      accessibilityRole="button"
+                      accessibilityLabel={t('entry.stepWeight', {
+                        step: formatNumber(locale, amount),
+                      })}
+                      accessibilityState={{ selected: amount === step }}
+                      onPress={() => onWeightStepChange(stepKey, amount)}
+                      style={[s.rawStep, amount === step && s.selectedStep]}
+                    >
+                      <Text style={s.stepText}>
+                        {formatNumber(locale, amount)}
+                      </Text>
+                    </Pressable>
+                  ))}
+                </View>
+              ) : null}
               <View style={s.titleRow}>
                 <Text style={s.title} accessibilityRole="header">
                   {session.name}
@@ -1219,7 +1322,7 @@ export function Workout({
             ) : (
               <>
                 {raw && !exercise.cardio && nextSet >= 0 ? (
-                  <View style={s.activeSetHeader}>
+                  <View style={[s.activeSetHeader, spacious && s.focusHeader]}>
                     <Pressable
                       accessibilityRole="button"
                       accessibilityLabel={t('workout.removeNamed', {
@@ -1255,13 +1358,14 @@ export function Workout({
                       s.heading,
                       s.exerciseName,
                       raw && s.rawHeading,
+                      spacious && s.focusHeading,
                       face,
                     ]}
                     accessibilityRole="header"
                   >
                     {workoutExerciseLabel(locale, exercise)}
                   </Text>
-                  {findExercise(exercise.libraryId) ? (
+                  {!minimal && findExercise(exercise.libraryId) ? (
                     <Pressable
                       accessibilityRole="button"
                       accessibilityLabel={t('library.techniqueFor', {
@@ -1413,17 +1517,23 @@ export function Workout({
                           return (
                             <View
                               key={set.id + '-summary'}
-                              style={[s.setRow, s.rawCurrent]}
+                              style={[
+                                s.setRow,
+                                s.rawCurrent,
+                                spacious && s.focusTable,
+                              ]}
                             >
-                              <Text style={[s.rawNumber, { width: 44 }]}>
+                              <Text
+                                style={[s.rawNumber, s.rawIndex, s.focusIndex]}
+                              >
                                 {String(i + 1).padStart(2, '0')}
                               </Text>
-                              <Text style={[s.rawNumber, s.flex]}>
+                              <Text style={[s.rawNumber, s.rawLoadColumn]}>
                                 {weight
                                   ? formatEntryNumber(locale, weight)
                                   : '—'}
                               </Text>
-                              <Text style={[s.rawNumber, s.flex]}>
+                              <Text style={[s.rawNumber, s.rawRepsColumn]}>
                                 {shown.reps
                                   ? formatEntryNumber(locale, shown.reps)
                                   : '—'}
@@ -1451,7 +1561,7 @@ export function Workout({
                                   ? s.rawSet
                                   : s.activeSet
                                 : raw
-                                  ? s.rawTableRow
+                                  ? [s.rawTableRow, spacious && s.focusTable]
                                   : undefined
                             }
                           >
@@ -1518,11 +1628,14 @@ export function Workout({
                                 {t('workout.toFailure')}
                               </Text>
                             ) : null}
-                            <View style={s.setRow}>
+                            <View
+                              style={[s.setRow, raw && focused && s.rawCells]}
+                            >
                               {!focused ? (
                                 <Pressable
                                   style={({ pressed }) => [
                                     s.target,
+                                    raw && s.rawIndex,
                                     pressed && s.dim,
                                   ]}
                                   disabled={busy || exercise.sets.length === 1}
@@ -1532,7 +1645,9 @@ export function Workout({
                                   accessibilityHint={t('workout.confirmHint')}
                                   onPress={() => remove(i)}
                                 >
-                                  <Text style={s.setNumber}>
+                                  <Text
+                                    style={[s.setNumber, raw && s.rawIndexText]}
+                                  >
                                     {raw
                                       ? String(i + 1).padStart(2, '0')
                                       : i + 1}
@@ -1544,7 +1659,9 @@ export function Workout({
                                   field: 'weight',
                                   value: weightText(shown.weight),
                                   placeholder: '—',
-                                  label: t('entry.weightHeading'),
+                                  label: raw
+                                    ? t('raw.weight')
+                                    : t('entry.weightHeading'),
                                 },
                                 {
                                   field:
@@ -1554,7 +1671,9 @@ export function Workout({
                                   value: shown.reps,
                                   label:
                                     set.otherSideReps === undefined
-                                      ? t('entry.repsHeading')
+                                      ? raw
+                                        ? t('entry.phReps')
+                                        : t('entry.repsHeading')
                                       : t('entry.leftHeading'),
                                   placeholder: t(
                                     set.otherSideReps === undefined
@@ -1572,82 +1691,180 @@ export function Workout({
                                         placeholder: t('entry.phRight'),
                                       },
                                     ]),
-                              ].map((cell) => (
-                                <Pressable
-                                  key={cell.field}
-                                  accessibilityRole="button"
-                                  accessibilityLabel={t(
-                                    cell.field === 'weight'
-                                      ? 'workout.editWeight'
-                                      : cell.field === 'right repetitions'
-                                        ? 'workout.editRight'
-                                        : cell.field === 'left repetitions'
-                                          ? 'workout.editLeft'
-                                          : 'workout.editReps',
-                                    { index: i + 1 },
-                                  )}
-                                  accessibilityValue={{
-                                    text: cell.value
-                                      ? formatEntryNumber(locale, cell.value)
-                                      : t('workout.notEntered'),
-                                  }}
-                                  accessibilityState={{
-                                    disabled: done || busy,
-                                  }}
-                                  disabled={done || busy}
-                                  style={[
-                                    s.input,
-                                    s.valueCell,
-                                    done && s.completed,
-                                    focused && s.activeSetCell,
-                                    raw && focused && s.rawCell,
-                                    raw && !focused && s.rawPlain,
-                                  ]}
-                                  onPress={() =>
-                                    setEditing({
-                                      sessionId: session.id,
-                                      exerciseId: exercise.id,
-                                      setId: set.id,
-                                    })
-                                  }
-                                >
-                                  {focused ? (
-                                    <Text style={s.activeSetLabel}>
-                                      {cell.label}
-                                    </Text>
-                                  ) : null}
-                                  <Text
-                                    testID={
-                                      raw && focused
-                                        ? 'raw-set-value'
-                                        : undefined
-                                    }
-                                    adjustsFontSizeToFit={raw && focused}
-                                    numberOfLines={
-                                      raw && focused ? 1 : undefined
-                                    }
+                              ].map((cell) => {
+                                const editor = (
+                                  <Pressable
+                                    key={cell.field}
+                                    accessibilityRole="button"
+                                    accessibilityLabel={t(
+                                      cell.field === 'weight'
+                                        ? 'workout.editWeight'
+                                        : cell.field === 'right repetitions'
+                                          ? 'workout.editRight'
+                                          : cell.field === 'left repetitions'
+                                            ? 'workout.editLeft'
+                                            : 'workout.editReps',
+                                      { index: i + 1 },
+                                    )}
+                                    accessibilityValue={{
+                                      text: cell.value
+                                        ? formatEntryNumber(locale, cell.value)
+                                        : t('workout.notEntered'),
+                                    }}
+                                    accessibilityState={{
+                                      disabled: done || busy,
+                                    }}
+                                    disabled={done || busy}
                                     style={[
-                                      s.valueText,
+                                      s.input,
+                                      s.valueCell,
+                                      done && s.completed,
+                                      focused && s.activeSetCell,
+                                      raw && focused && s.rawEditor,
+                                      raw && !focused && s.rawPlain,
                                       raw &&
-                                        !focused && {
-                                          fontWeight: '400',
-                                          fontSize: 16,
-                                        },
+                                        !focused &&
+                                        cell.field === 'weight' &&
+                                        s.rawLoadColumn,
                                       raw &&
-                                        focused &&
-                                        cell.value !== '' &&
-                                        cell.value !== undefined &&
-                                        s.rawValue,
-                                      focused && face,
+                                        !focused &&
+                                        cell.field !== 'weight' &&
+                                        s.rawRepsColumn,
+                                    ]}
+                                    onPress={() =>
+                                      setEditing({
+                                        sessionId: session.id,
+                                        exerciseId: exercise.id,
+                                        setId: set.id,
+                                      })
+                                    }
+                                  >
+                                    {focused ? (
+                                      <Text
+                                        style={[
+                                          s.activeSetLabel,
+                                          raw && s.rawLabel,
+                                        ]}
+                                      >
+                                        {cell.label}
+                                      </Text>
+                                    ) : null}
+                                    <Text
+                                      testID={
+                                        raw && focused
+                                          ? 'raw-set-value'
+                                          : undefined
+                                      }
+                                      adjustsFontSizeToFit={raw && focused}
+                                      numberOfLines={
+                                        raw && focused ? 1 : undefined
+                                      }
+                                      style={[
+                                        s.valueText,
+                                        raw &&
+                                          !focused && {
+                                            fontWeight: '400',
+                                            fontSize: 17,
+                                            alignSelf: 'flex-start',
+                                          },
+                                        raw &&
+                                          focused &&
+                                          cell.value !== '' &&
+                                          cell.value !== undefined &&
+                                          s.rawValue,
+                                        spacious &&
+                                          focused &&
+                                          !!cell.value &&
+                                          s.focusValue,
+                                        raw &&
+                                          focused &&
+                                          !!cell.value &&
+                                          cell.value.length >
+                                            (width < 370 ? 2 : 3) && {
+                                            fontSize: Math.min(
+                                              54,
+                                              (width *
+                                                (shown.otherSideReps ===
+                                                undefined
+                                                  ? 0.6
+                                                  : 0.4)) /
+                                                cell.value.length,
+                                            ),
+                                          },
+                                        focused && face,
+                                      ]}
+                                    >
+                                      {cell.value
+                                        ? formatEntryNumber(locale, cell.value)
+                                        : raw
+                                          ? '—'
+                                          : cell.placeholder}
+                                    </Text>
+                                  </Pressable>
+                                );
+                                if (!raw || !focused) return editor;
+                                const simple =
+                                  !set.dropSegments &&
+                                  !set.performedToFailure &&
+                                  shown.otherSideReps === undefined;
+                                return (
+                                  <View
+                                    key={cell.field}
+                                    style={[
+                                      s.rawCell,
+                                      spacious && s.focusCell,
+                                      simple &&
+                                        cell.field === 'weight' &&
+                                        s.rawWeight,
                                     ]}
                                   >
-                                    {cell.value
-                                      ? formatEntryNumber(locale, cell.value)
-                                      : cell.placeholder}
-                                  </Text>
-                                </Pressable>
-                              ))}
-                              {!focused ? (
+                                    {editor}
+                                    {simple ? (
+                                      <RawSetAdjustments
+                                        field={
+                                          cell.field === 'weight'
+                                            ? 'weight'
+                                            : 'reps'
+                                        }
+                                        spacious={spacious}
+                                        step={step}
+                                        libraryId={exercise.libraryId}
+                                        unit={unit}
+                                        shown={shown}
+                                        busy={busy || !!pendingSet}
+                                        onChange={(changed) => {
+                                          update((current) => {
+                                            const target =
+                                              current.exercises[index];
+                                            if (
+                                              current.id !== session.id ||
+                                              current.currentExerciseIndex !==
+                                                index ||
+                                              target?.id !== exercise.id ||
+                                              target.sets[i] !== set
+                                            )
+                                              return current;
+                                            return saveSetEntry(
+                                              current,
+                                              session.id,
+                                              exercise.id,
+                                              set.id,
+                                              changed,
+                                            );
+                                          });
+                                        }}
+                                      />
+                                    ) : null}
+                                  </View>
+                                );
+                              })}
+                              {!focused &&
+                              focus &&
+                              !done &&
+                              !entryIsValid(set, exercise.libraryId) &&
+                              pendingSet?.id !== set.id ? (
+                                <View style={s.rawEmpty} />
+                              ) : !focused ? (
                                 <Pressable
                                   accessibilityRole="checkbox"
                                   accessibilityLabel={t(
@@ -1671,74 +1888,118 @@ export function Workout({
                                     (pressed || busy) && s.dim,
                                   ]}
                                 >
-                                  <Text
-                                    style={[s.checkText, done && s.checkedText]}
-                                  >
-                                    {pendingSet?.id === set.id
-                                      ? '!'
-                                      : done
-                                        ? '✓'
-                                        : '○'}
-                                  </Text>
+                                  {raw && done && pendingSet?.id !== set.id ? (
+                                    <Ionicons
+                                      name="checkmark"
+                                      size={20}
+                                      color={colors.textPrimary}
+                                    />
+                                  ) : (
+                                    <Text
+                                      style={[
+                                        s.checkText,
+                                        done && s.checkedText,
+                                      ]}
+                                    >
+                                      {pendingSet?.id === set.id
+                                        ? '!'
+                                        : done
+                                          ? '✓'
+                                          : '○'}
+                                    </Text>
+                                  )}
                                 </Pressable>
                               ) : null}
                             </View>
-                            {raw &&
-                            focused &&
-                            !set.dropSegments &&
-                            !set.performedToFailure &&
-                            shown.otherSideReps === undefined &&
-                            entryIsValid(shown, exercise.libraryId) ? (
-                              <RawSetAdjustments
-                                libraryId={exercise.libraryId}
-                                unit={unit}
-                                shown={shown}
-                                busy={busy || !!pendingSet}
-                                onChange={(changed) => {
-                                  update((current) => {
-                                    const target = current.exercises[index];
-                                    if (
-                                      current.currentExerciseIndex !== index ||
-                                      target?.id !== exercise.id ||
-                                      target.sets[i] !== set
-                                    )
-                                      return current;
-                                    return saveSetEntry(
-                                      current,
-                                      session.id,
-                                      exercise.id,
-                                      set.id,
-                                      changed,
-                                    );
-                                  });
-                                }}
-                              />
-                            ) : null}
                             {raw && focused ? (
-                              <View style={s.activeSetHeader}>
-                                <Text style={[s.sub, { flexShrink: 1 }]}>
-                                  {historical
-                                    ? t('entry.previous', {
-                                        summary: repeatSummary(historical),
-                                      })
-                                    : t('entry.noPrevious')}
-                                </Text>
-                                {repeatAction}
-                              </View>
-                            ) : null}
-                            {raw && focused ? (
-                              <View style={[s.setRow, s.rawTableRow]}>
-                                <Text style={[s.rawColumn, { width: 44 }]}>
-                                  №
-                                </Text>
-                                <Text style={[s.rawColumn, s.flex]}>
-                                  {weightLabel}
-                                </Text>
-                                <Text style={[s.rawColumn, s.flex]}>
-                                  {t('entry.repsHeading')}
-                                </Text>
-                                <View style={{ width: 44 }} />
-                              </View>
+                              <>
+                                {historical && prior ? (
+                                  <Pressable
+                                    accessibilityRole="button"
+                                    accessibilityState={{
+                                      expanded: expandedSet === set.id,
+                                    }}
+                                    onPress={() =>
+                                      setExpandedSet(
+                                        expandedSet === set.id
+                                          ? undefined
+                                          : set.id,
+                                      )
+                                    }
+                                    style={s.rawPrevious}
+                                  >
+                                    <View style={s.flex}>
+                                      <Text style={s.rawPreviousTitle}>
+                                        {formatWorkoutCompletion(
+                                          locale,
+                                          prior.workout,
+                                          { day: 'numeric', month: 'short' },
+                                        )}
+                                        {session.templateId &&
+                                        prior.workout.templateId ===
+                                          session.templateId
+                                          ? ' · ' + t('raw.sameDay')
+                                          : ''}
+                                      </Text>
+                                      <Text style={s.rawPreviousValue}>
+                                        {repeatSummary(historical)}
+                                      </Text>
+                                    </View>
+                                    <Ionicons
+                                      name={
+                                        expandedSet === set.id
+                                          ? 'chevron-down'
+                                          : 'chevron-forward'
+                                      }
+                                      size={19}
+                                      color={colors.textPrimary}
+                                    />
+                                  </Pressable>
+                                ) : (
+                                  <Text style={s.sub}>
+                                    {t('entry.noPrevious')}
+                                  </Text>
+                                )}
+                                {historical && expandedSet === set.id ? (
+                                  <Text style={s.sub}>
+                                    {t('workout.last', {
+                                      summary:
+                                        previous
+                                          ?.map(repeatSummary)
+                                          .join(' · ') ?? '',
+                                    })}
+                                  </Text>
+                                ) : null}
+                                {!historical || expandedSet === set.id
+                                  ? repeatAction
+                                  : null}
+                                <View
+                                  style={[
+                                    s.setRow,
+                                    s.rawTableRow,
+                                    spacious && s.focusTable,
+                                  ]}
+                                >
+                                  <Text style={[s.rawColumn, s.rawIndex]}>
+                                    №
+                                  </Text>
+                                  <Text style={[s.rawColumn, s.rawLoadColumn]}>
+                                    {weightLabel.charAt(0).toUpperCase() +
+                                      weightLabel.slice(1)}
+                                  </Text>
+                                  <Text style={[s.rawColumn, s.rawRepsColumn]}>
+                                    {set.otherSideReps === undefined
+                                      ? t('entry.phReps')
+                                      : t('entry.leftHeading')}
+                                  </Text>
+                                  {set.otherSideReps !== undefined ? (
+                                    <Text style={[s.rawColumn, s.flex]}>
+                                      {t('entry.rightHeading')}
+                                    </Text>
+                                  ) : null}
+                                  <View style={{ width: 44 }} />
+                                </View>
+                              </>
                             ) : null}
                             {focused && !raw ? (
                               <AppButton
@@ -1761,24 +2022,26 @@ export function Workout({
                           </View>
                         );
                       })}
-                    {raw ? setOptions : null}
-                    {raw ? exerciseTools : null}
-                    <AppButton
-                      title={t('workout.addSet')}
-                      secondary
-                      disabled={busy}
-                      onPress={() =>
-                        update((current) => addSet(current, index))
-                      }
-                    />
+                    {raw && !minimal ? setOptions : null}
+                    {raw && !minimal ? exerciseTools : null}
+                    {!minimal && (
+                      <AppButton
+                        title={t('workout.addSet')}
+                        secondary
+                        disabled={busy}
+                        onPress={() =>
+                          update((current) => addSet(current, index))
+                        }
+                      />
+                    )}
                   </>
                 )}
               </>
             )}
-            {raw && programControls}
+            {raw && !minimal && programControls}
           </GlassCard>
         )}
-        {timedActivities ? (
+        {!minimal && timedActivities ? (
           <>
             <ProgramTimedActivities {...timedActivities} />
             {timedActivities.cardio?.activity ? (
@@ -1794,54 +2057,60 @@ export function Workout({
           </>
         ) : null}
         {!raw && restPanel}
-        <View style={s.actionRow}>
-          <View style={s.action}>
-            <AppButton
-              title={t('workout.addExercise')}
-              secondary
-              disabled={busy}
-              onPress={() => setPicker(true)}
-            />
-          </View>
-          {nextStation < session.exercises.length && (
-            <View style={s.action}>
-              <AppButton
-                title={t('workout.nextExercise')}
-                secondary
-                disabled={busy}
-                onPress={() =>
-                  update((current) => setCurrentExercise(current, nextStation))
-                }
-              />
+        {!minimal && (
+          <>
+            <View style={s.actionRow}>
+              <View style={s.action}>
+                <AppButton
+                  title={t('workout.addExercise')}
+                  secondary
+                  disabled={busy}
+                  onPress={() => setPicker(true)}
+                />
+              </View>
+              {nextStation < session.exercises.length && (
+                <View style={s.action}>
+                  <AppButton
+                    title={t('workout.nextExercise')}
+                    secondary
+                    disabled={busy}
+                    onPress={() =>
+                      update((current) =>
+                        setCurrentExercise(current, nextStation),
+                      )
+                    }
+                  />
+                </View>
+              )}
             </View>
-          )}
-        </View>
-        <WorkoutSupersetControls
-          key={session.id}
-          session={session}
-          busy={busy || !!pendingSet}
-          update={update}
-        />
-        <AppButton
-          title={
-            busy
-              ? t('workout.saving')
-              : workoutIsComplete(session, now)
-                ? t('workout.finishSave')
-                : t('workout.finish')
-          }
-          disabled={busy || !hasWorkoutResults(session, now)}
-          onPress={finish}
-        />
-        {discard ? (
-          <AppButton
-            title={t('workout.discard')}
-            destructive
-            presentation="text"
-            disabled={busy}
-            onPress={discard}
-          />
-        ) : null}
+            <WorkoutSupersetControls
+              key={session.id}
+              session={session}
+              busy={busy || !!pendingSet}
+              update={update}
+            />
+            <AppButton
+              title={
+                busy
+                  ? t('workout.saving')
+                  : workoutIsComplete(session, now)
+                    ? t('workout.finishSave')
+                    : t('workout.finish')
+              }
+              disabled={busy || !hasWorkoutResults(session, now)}
+              onPress={finish}
+            />
+            {discard ? (
+              <AppButton
+                title={t('workout.discard')}
+                destructive
+                presentation="text"
+                disabled={busy}
+                onPress={discard}
+              />
+            ) : null}
+          </>
+        )}
       </AppScrollView>
       <ExerciseLibrary
         history={history}
@@ -1938,6 +2207,7 @@ export function Workout({
       ) : null}
       {entryOpen && editing && editedSet && editedExercise ? (
         <SetEntrySheet
+          weightStep={raw ? weightSteps?.[stepKey] : undefined}
           key={`${editing.sessionId}:${editing.exerciseId}:${editing.setId}`}
           set={
             editedSet.id === exercise.sets[nextSet]?.id
@@ -2064,6 +2334,9 @@ export function Workout({
 }
 
 function RawSetAdjustments({
+  spacious,
+  field,
+  step,
   libraryId,
   unit,
   shown,
@@ -2071,6 +2344,9 @@ function RawSetAdjustments({
   onChange,
 }: {
   libraryId: string;
+  spacious: boolean;
+  field: 'weight' | 'reps';
+  step: number;
   unit: WeightUnit;
   shown: SetValues;
   busy: boolean;
@@ -2081,56 +2357,54 @@ function RawSetAdjustments({
   const { t } = useLocalization();
   return (
     <View style={s.setRow}>
-      {(['weight', 'reps'] as const).map((field) => (
-        <View key={field} style={[s.flex, s.setRow]}>
-          {([-1, 1] as const).map((sign) => {
-            const load = field === 'weight';
-            const label = load
-              ? sign < 0
-                ? 'entry.decreaseWeight'
-                : 'entry.increaseWeight'
-              : sign < 0
-                ? 'entry.decreaseReps'
-                : 'entry.increaseReps';
-            const value = load ? displayWeight(shown.weight, unit) : shown.reps;
-            const next = adjustEntry(
-              value,
-              sign,
-              load ? entryStep(libraryId, unit) : 1,
-              load ? 0 : 1,
-            );
-            const changed = {
-              ...shown,
-              [field]: load ? storedWeight(next, unit) : next,
-            };
-            const disabled =
-              busy || next === value || !entryIsValid(changed, libraryId);
-            return (
-              <Pressable
-                key={sign}
-                accessibilityRole="button"
-                accessibilityLabel={t(label)}
-                disabled={disabled}
-                accessibilityState={{ disabled }}
-                style={({ pressed }) => [
-                  s.rawStep,
-                  (pressed || disabled) && s.dim,
-                ]}
-                onPress={() => {
-                  if (disabled) return;
-                  onChange(changed);
-                }}
-              >
-                <Ionicons
-                  name={sign < 0 ? 'remove' : 'add'}
-                  size={22}
-                  color={colors.textPrimary}
-                />
-              </Pressable>
-            );
-          })}
-        </View>
-      ))}
+      {([-1, 1] as const).map((sign) => {
+        const load = field === 'weight';
+        const label = load
+          ? sign < 0
+            ? 'entry.decreaseWeight'
+            : 'entry.increaseWeight'
+          : sign < 0
+            ? 'entry.decreaseReps'
+            : 'entry.increaseReps';
+        const value = load ? displayWeight(shown.weight, unit) : shown.reps;
+        const next =
+          !load && !value
+            ? '1'
+            : adjustEntry(value || '0', sign, load ? step : 1, load ? 0 : 1);
+        const changed = {
+          ...shown,
+          [field]: load ? storedWeight(next, unit) : next,
+        };
+        const disabled =
+          busy ||
+          (!value && sign < 0) ||
+          next === value ||
+          !entryIsValid(changed, libraryId);
+        return (
+          <Pressable
+            key={sign}
+            accessibilityRole="button"
+            accessibilityLabel={t(label)}
+            disabled={disabled}
+            accessibilityState={{ disabled }}
+            style={({ pressed }) => [
+              s.rawStep,
+              spacious && s.focusStep,
+              (pressed || disabled) && s.dim,
+            ]}
+            onPress={() => {
+              if (disabled) return;
+              onChange(changed);
+            }}
+          >
+            <Ionicons
+              name={sign < 0 ? 'remove' : 'add'}
+              size={22}
+              color={colors.textPrimary}
+            />
+          </Pressable>
+        );
+      })}
     </View>
   );
 }

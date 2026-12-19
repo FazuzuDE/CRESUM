@@ -16,6 +16,7 @@ import { spacing, typography } from '@/lib/theme';
 export function AppButton({
   title,
   forward = false,
+  prominent = false,
   accessibilityLabel,
   detail,
   icon,
@@ -35,6 +36,7 @@ export function AppButton({
 }: {
   title: string;
   forward?: boolean;
+  prominent?: boolean;
   accessibilityLabel?: string;
   detail?: string;
   icon?: ComponentProps<typeof Ionicons>['name'];
@@ -79,6 +81,7 @@ export function AppButton({
             borderRadius: 10,
           },
 
+        prominent && { minHeight: 62 },
         secondary && s.secondary,
         outlined && s.outlined,
         destructive && s.destructive,
@@ -119,6 +122,7 @@ export function AppButton({
           style={[
             s.text,
             forward && { textAlign: 'left' },
+            prominent && typography.title3,
             secondary && s.secondaryText,
             outlined && s.linkText,
             destructive && s.destructiveText,
@@ -141,7 +145,7 @@ export function AppButton({
         <Ionicons
           name="arrow-forward"
           color={colors.background}
-          size={24}
+          size={prominent ? 28 : 24}
           accessible={false}
         />
       ) : null}

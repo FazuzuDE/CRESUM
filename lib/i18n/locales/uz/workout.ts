@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Diqqat rejimi',
+  'raw.exercise': 'Mashq',
+  'raw.summary': 'Xulosa',
+  'raw.replace': 'Almashtirish',
+  'raw.logSet': 'Setni qayd etish',
+  'raw.sameDay': 'shu kun',
+  'raw.weight': 'VAZN · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'Bu tartib dasturning ayni kuni va bosqichidagi keyingi mashgʻulotlarga ham qoʻllanadi.',
   'workout.orderThisSession': 'Faqat shu mashgʻulot',

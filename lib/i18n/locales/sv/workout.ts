@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Fokusläge',
+  'raw.exercise': 'Övning',
+  'raw.summary': 'Översikt',
+  'raw.replace': 'Ersätt',
+  'raw.logSet': 'Logga set',
+  'raw.sameDay': 'samma dag',
+  'raw.weight': 'VIKT · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'Ordningen gäller kommande pass på samma programdag och i samma fas.',
   'workout.orderThisSession': 'Bara det här passet',
