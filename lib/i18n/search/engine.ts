@@ -203,6 +203,7 @@ const defaultLocales = (Object.keys(localeRegistry) as AppLocale[]).filter(
     locale !== 'af' &&
     locale !== 'fil' &&
     locale !== 'eu' &&
+    locale !== 'lb' &&
     locale !== 'sq' &&
     locale !== 'is' &&
     locale !== 'be' &&
@@ -429,6 +430,7 @@ const filipinoExactNames = new Map(
     ),
   ]),
 );
+let luxembourgishDocuments: Map<string, SearchDocument> | undefined;
 let basqueDocuments: Map<string, SearchDocument> | undefined;
 const basqueExactNames = new Map(
   exerciseLibrary.map(({ id }) => [
@@ -437,6 +439,17 @@ const basqueExactNames = new Map(
       field([
         label('eu', `catalog.exercise.${id}`),
         ...searchAliases.eu.exercise[id],
+      ]).values,
+    ),
+  ]),
+);
+const luxembourgishExactNames = new Map(
+  exerciseLibrary.map(({ id }) => [
+    id,
+    new Set(
+      field([
+        label('lb', `catalog.exercise.${id}`),
+        ...searchAliases.lb.exercise[id],
       ]).values,
     ),
   ]),
@@ -518,6 +531,11 @@ function searchDocumentsFor(locale: AppLocale) {
     return (filipinoDocuments ??= buildSearchDocuments([
       ...defaultLocales,
       'fil',
+    ]));
+  if (locale === 'lb')
+    return (luxembourgishDocuments ??= buildSearchDocuments([
+      ...defaultLocales,
+      'lb',
     ]));
   if (locale === 'eu')
     return (basqueDocuments ??= buildSearchDocuments([
@@ -696,6 +714,8 @@ export function exerciseSearchScore(
       best = Math.max(best, 1000.5);
     if (locale === 'eu' && basqueExactNames.get(id)?.has(value))
       best = Math.max(best, 1000.5);
+    if (locale === 'lb' && luxembourgishExactNames.get(id)?.has(value))
+      best = Math.max(best, 1000.5);
     if (locale === 'az' && azerbaijaniCrossLocaleNames.get(id)?.has(value))
       best = Math.max(best, 1000.5);
     if (locale === 'ca' && catalanExact.get(id)?.names.values.includes(value))
@@ -852,6 +872,11 @@ export function exerciseSearchScore(
     const exactNames = basqueExactNames.get(id);
     if (query.values.some((value) => exactNames?.has(value))) return 1;
   }
+  // Exact Luxembourgish names can be discovered in older UIs without outranking matches.
+  if (!best && id && locale !== 'lb') {
+    const exactNames = luxembourgishExactNames.get(id);
+    if (query.values.some((value) => exactNames?.has(value))) return 1;
+  }
   return best;
 }
 
@@ -865,6 +890,7 @@ let armenianEquipmentIndex: Map<string, Field> | undefined;
 let azerbaijaniEquipmentIndex: Map<string, Field> | undefined;
 let afrikaansEquipmentIndex: Map<string, Field> | undefined;
 let filipinoEquipmentIndex: Map<string, Field> | undefined;
+let luxembourgishEquipmentIndex: Map<string, Field> | undefined;
 let basqueEquipmentIndex: Map<string, Field> | undefined;
 let hebrewEquipmentIndex: Map<string, Field> | undefined;
 export function searchEquipment(query: string, locale?: AppLocale) {
@@ -882,6 +908,7 @@ export function searchEquipment(query: string, locale?: AppLocale) {
         entry !== 'az' &&
         entry !== 'af' &&
         entry !== 'eu' &&
+        entry !== 'lb' &&
         entry !== 'fil',
     );
     equipmentIndex = new Map(
@@ -1044,6 +1071,19 @@ export function searchEquipment(query: string, locale?: AppLocale) {
       }),
     );
   }
+  if (!luxembourgishEquipmentIndex) {
+    luxembourgishEquipmentIndex = new Map(
+      exerciseEquipmentCatalog.map((item) => {
+        const id = item.id as keyof SearchAliasCatalog['equipment'];
+        const key =
+          'messageKey' in item ? item.messageKey : `catalog.equipment.${id}`;
+        return [
+          id,
+          field([label('lb', key), ...searchAliases.lb.equipment[id]]),
+        ];
+      }),
+    );
+  }
   if (!basqueEquipmentIndex) {
     basqueEquipmentIndex = new Map(
       exerciseEquipmentCatalog.map((item) => {
@@ -1107,6 +1147,11 @@ export function searchEquipment(query: string, locale?: AppLocale) {
         locale === 'eu'
           ? fieldScore(basqueEquipmentIndex!.get(item.id)!, term) > 0
           : basqueEquipmentIndex!.get(item.id)!.values.includes(term),
+      ) ||
+      terms.values.some((term) =>
+        locale === 'lb'
+          ? fieldScore(luxembourgishEquipmentIndex!.get(item.id)!, term) > 0
+          : luxembourgishEquipmentIndex!.get(item.id)!.values.includes(term),
       ) ||
       terms.values.some((term) => fieldScore(index.get(item.id)!, term) > 0) ||
       hebrewTerms.some(

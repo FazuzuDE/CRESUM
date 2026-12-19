@@ -20,6 +20,7 @@ import az from './az';
 import af from './af';
 import fil from './fil';
 import eu from './eu';
+import lb from './lb';
 import he from './he';
 import kk from './kk';
 import is from './is';
@@ -98,6 +99,7 @@ export const searchAliases: Record<AppLocale, SearchAliasCatalog> = {
   af,
   fil,
   eu,
+  lb,
   he,
   kk,
   is,

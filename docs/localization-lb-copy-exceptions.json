@@ -1,0 +1,102 @@
+{
+  "filter.all": {
+    "text": "All",
+    "reason": "Natural Luxembourgish word, UI convention or common gym term shared with English."
+  },
+  "home.densityRegular": {
+    "text": "Standard",
+    "reason": "Natural Luxembourgish word, UI convention or common gym term shared with English."
+  },
+  "home.tonnes": {
+    "text": "{{value}} t",
+    "reason": "Language-neutral SI unit, placeholders or mathematical separators."
+  },
+  "home.start": {
+    "text": "Start",
+    "reason": "Natural Luxembourgish word, UI convention or common gym term shared with English."
+  },
+  "library.all": {
+    "text": "All",
+    "reason": "Natural Luxembourgish word, UI convention or common gym term shared with English."
+  },
+  "onboarding.welcomeOk": {
+    "text": "OK",
+    "reason": "Natural Luxembourgish word, UI convention or common gym term shared with English."
+  },
+  "onboarding.cm": {
+    "text": "cm",
+    "reason": "Language-neutral SI unit, placeholders or mathematical separators."
+  },
+  "onboarding.kg": {
+    "text": "kg",
+    "reason": "Language-neutral SI unit, placeholders or mathematical separators."
+  },
+  "onboarding.start": {
+    "text": "START!",
+    "reason": "Natural Luxembourgish word, UI convention or common gym term shared with English."
+  },
+  "profile.homeDesignOriginal": {
+    "text": "Original",
+    "reason": "Natural Luxembourgish word, UI convention or common gym term shared with English."
+  },
+  "conflict.setValue": {
+    "text": "{{weight}} kg × {{reps}} · {{status}}",
+    "reason": "Language-neutral SI unit, placeholders or mathematical separators."
+  },
+  "conflict.setValueBoth": {
+    "text": "{{weight}} kg × {{reps}} / {{other}} · {{status}}",
+    "reason": "Language-neutral SI unit, placeholders or mathematical separators."
+  },
+  "catalog.muscle.infraspinatus": {
+    "text": "Infraspinatus",
+    "reason": "Standard anatomical name retained in this locale."
+  },
+  "catalog.muscle.tensor-fasciae-latae": {
+    "text": "Tensor fasciae latae",
+    "reason": "Standard anatomical name retained in this locale."
+  },
+  "progress.kg": {
+    "text": "kg",
+    "reason": "Language-neutral SI unit, placeholders or mathematical separators."
+  },
+  "progress.bilateral": {
+    "text": "{{reps}} L / {{other}} R",
+    "reason": "Language-neutral SI unit, placeholders or mathematical separators."
+  },
+  "progress.loggedBilateral": {
+    "text": "{{weight}} {{weightUnit}} × {{reps}} L / {{other}} R",
+    "reason": "Language-neutral SI unit, placeholders or mathematical separators."
+  },
+  "sharing.all": {
+    "text": "All",
+    "reason": "Natural Luxembourgish word, UI convention or common gym term shared with English."
+  },
+  "sharing.goal.general_fitness": {
+    "text": "Fitness",
+    "reason": "Natural Luxembourgish word, UI convention or common gym term shared with English."
+  },
+  "sharing.weight": {
+    "text": "{{weight}} kg",
+    "reason": "Language-neutral SI unit, placeholders or mathematical separators."
+  },
+  "workout.dropStage": {
+    "text": "Drop {{index}}",
+    "reason": "Common localized gym loanword with a localized index placeholder."
+  },
+  "catalog.equipment.glute-ham-developer": {
+    "text": "Glute-Ham Developer (GHD)",
+    "reason": "Common gym equipment name retained in Luxembourgish."
+  },
+  "catalog.equipment.kettlebell": {
+    "text": "Kettlebell",
+    "reason": "Common gym equipment name retained in Luxembourgish."
+  },
+  "notes.link": {
+    "text": "Link",
+    "reason": "Natural Luxembourgish word, UI convention or common gym term shared with English."
+  },
+  "technique.start": {
+    "text": "START",
+    "reason": "Natural Luxembourgish word, UI convention or common gym term shared with English."
+  }
+}
