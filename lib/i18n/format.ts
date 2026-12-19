@@ -91,6 +91,7 @@ export function formatLocaleTag(locale: AppLocale) {
   if (locale === 'fil') return 'fil-PH';
   if (locale === 'eu') return 'eu-ES';
   if (locale === 'lb') return 'lb-LU';
+  if (locale === 'mn') return 'mn-MN';
   if (locale === 'sr-Cyrl' || locale === 'sr-Latn') return locale + '-RS';
   if (locale === 'lv') return 'lv-LV';
   if (locale === 'kk') return 'kk-KZ';
