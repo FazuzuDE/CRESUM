@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'Ang mga highlight sa ibabang likod ay tinatayang posisyon ng mga kalamnang nasa ilalim ng fascia.',
   'exerciseMuscles.none': 'Walang nakalista',
+  'library.shortTitle': 'Aklatan',
+  'library.recent': 'Kamakailan',
+  'library.favorites': 'Mga paborito',
+  'library.resetFilters': 'I-reset ang mga filter',
+  'library.alphabetical': 'Ayos ayon sa alpabeto',
+  'library.addTitle': 'Magdagdag ng mga ehersisyo',
+  'library.backWorkout': 'Bumalik sa pagsasanay',
+  'library.inWorkout': 'Sa pagsasanay',
+  'library.clearSearch': 'Burahin ang paghahanap',
   'library.title': 'Aklatan ng mga ehersisyo',
   'library.count': {
     one: '{{count, number}} ehersisyo',

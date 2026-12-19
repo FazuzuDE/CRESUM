@@ -12,6 +12,15 @@ export default {
     'Позначки в зоні попереку схематично показують м’язи під фасцією.',
   'exerciseMuscles.none': 'Нічого не вказано',
 
+  'library.shortTitle': 'Бібліотека',
+  'library.recent': 'Нещодавні',
+  'library.favorites': 'Обране',
+  'library.resetFilters': 'Скинути фільтри',
+  'library.alphabetical': 'За абеткою',
+  'library.addTitle': 'Додати вправи',
+  'library.backWorkout': 'До тренування',
+  'library.inWorkout': 'У тренуванні',
+  'library.clearSearch': 'Очистити пошук',
   'library.title': 'Бібліотека вправ',
   'library.count': {
     one: '{{count, number}} вправа',

@@ -12,6 +12,15 @@ export default {
     'Подсветка поясницы — схематическая проекция мышц под фасцией.',
   'exerciseMuscles.none': 'Не указаны',
 
+  'library.shortTitle': 'Библиотека',
+  'library.recent': 'Недавние',
+  'library.favorites': 'Избранное',
+  'library.resetFilters': 'Сбросить фильтры',
+  'library.alphabetical': 'По алфавиту',
+  'library.addTitle': 'Добавить упражнения',
+  'library.backWorkout': 'К тренировке',
+  'library.inWorkout': 'В тренировке',
+  'library.clearSearch': 'Очистить поиск',
   'library.title': 'Библиотека упражнений',
   'library.count': {
     one: '{{count, number}} упражнение',
@@ -55,3 +64,13 @@ export default {
   'library.filterMuscle': 'Фильтр мышц: {{label}}',
   'library.filterEquipment': 'Фильтр оборудования: {{label}}',
 } as const;
+
+// Short display forms for the Raw list only. Keep the full catalog strings for
+// search, exercise details, assistive technology and every other surface.
+export const compactLibraryLabels: Partial<Record<string, string>> = {
+  'plate-loaded-incline-chest-press': 'Жим от груди в наклонном тренажёре',
+  'plate-loaded-decline-chest-press': 'Жим от груди под отрицательным углом',
+  'leg-extension': 'Разгибание ног',
+  'lat-pulldown.equipment': 'Верхний блок',
+  'cable-chest-fly.equipment': 'Кроссовер',
+};

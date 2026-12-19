@@ -183,6 +183,7 @@ export function ProfileSettings({
         <Text style={s.subtitle}>{t('profile.routines')}</Text>
         <View style={s.section}>
           <WorkoutTemplates
+            history={history}
             showHeading={false}
             templates={templates}
             busy={busy}

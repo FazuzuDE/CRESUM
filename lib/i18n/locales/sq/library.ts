@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'Zonat e theksuara të pjesës së poshtme të shpinës paraqesin në mënyrë skematike muskujt nën fascie.',
   'exerciseMuscles.none': 'Nuk është renditur asnjë',
+  'library.shortTitle': 'Biblioteka',
+  'library.recent': 'Të fundit',
+  'library.favorites': 'Të preferuarat',
+  'library.resetFilters': 'Rivendos filtrat',
+  'library.alphabetical': 'Rendi alfabetik',
+  'library.addTitle': 'Shto ushtrime',
+  'library.backWorkout': 'Kthehu te stërvitja',
+  'library.inWorkout': 'Në stërvitje',
+  'library.clearSearch': 'Pastro kërkimin',
   'library.title': 'Biblioteka e ushtrimeve',
   'library.count': {
     one: '{{count, number}} ushtrim',

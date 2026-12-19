@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'წელის კუნთების მონიშვნა სქემატურად აჩვენებს მათ მდებარეობას ფასციის ქვეშ.',
   'exerciseMuscles.none': 'არ არის ჩამოთვლილი',
+  'library.shortTitle': 'ბიბლიოთეკა',
+  'library.recent': 'ბოლო',
+  'library.favorites': 'რჩეულები',
+  'library.resetFilters': 'ფილტრების გასუფთავება',
+  'library.alphabetical': 'ანბანური რიგი',
+  'library.addTitle': 'ვარჯიშების დამატება',
+  'library.backWorkout': 'ვარჯიშზე დაბრუნება',
+  'library.inWorkout': 'ვარჯიშში',
+  'library.clearSearch': 'ძიების გასუფთავება',
   'library.title': 'სავარჯიშოების ბიბლიოთეკა',
   'library.count': {
     one: '{{count, number}} სავარჯიშო',

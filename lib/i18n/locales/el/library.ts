@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'Οι επισημάνσεις στη μέση είναι σχηματικές προβολές κάτω από την περιτονία.',
   'exerciseMuscles.none': 'Δεν αναφέρονται μύες',
+  'library.shortTitle': 'Βιβλιοθήκη',
+  'library.recent': 'Πρόσφατες',
+  'library.favorites': 'Αγαπημένες',
+  'library.resetFilters': 'Επαναφορά φίλτρων',
+  'library.alphabetical': 'Αλφαβητική σειρά',
+  'library.addTitle': 'Προσθήκη ασκήσεων',
+  'library.backWorkout': 'Στην προπόνηση',
+  'library.inWorkout': 'Στην προπόνηση',
+  'library.clearSearch': 'Εκκαθάριση αναζήτησης',
   'library.title': 'Βιβλιοθήκη ασκήσεων',
   'library.count': {
     one: '{{count, number}} άσκηση',

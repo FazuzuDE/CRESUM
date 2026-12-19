@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'Вылучаныя зоны паясніцы схэматычна паказваюць мышцы пад фасцыяй.',
   'exerciseMuscles.none': 'Няма ў спісе',
+  'library.shortTitle': 'Бібліятэка',
+  'library.recent': 'Нядаўнія',
+  'library.favorites': 'Абранае',
+  'library.resetFilters': 'Скінуць фільтры',
+  'library.alphabetical': 'Па алфавіце',
+  'library.addTitle': 'Дадаць практыкаванні',
+  'library.backWorkout': 'Да трэніроўкі',
+  'library.inWorkout': 'У трэніроўцы',
+  'library.clearSearch': 'Ачысціць пошук',
   'library.title': 'Бібліятэка практыкаванняў',
   'library.count': {
     one: '{{count, number}} практыкаванне',

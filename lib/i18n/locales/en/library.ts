@@ -12,6 +12,15 @@ export default {
     'Lower-back highlights are schematic projections beneath fascia.',
   'exerciseMuscles.none': 'None listed',
 
+  'library.shortTitle': 'Library',
+  'library.recent': 'Recent',
+  'library.favorites': 'Favorites',
+  'library.resetFilters': 'Reset filters',
+  'library.alphabetical': 'Alphabetical order',
+  'library.addTitle': 'Add exercises',
+  'library.backWorkout': 'Back to workout',
+  'library.inWorkout': 'In workout',
+  'library.clearSearch': 'Clear search',
   'library.title': 'Exercise Library',
   'library.count': {
     one: '{{count, number}} exercise',

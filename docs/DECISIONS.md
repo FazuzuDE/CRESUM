@@ -1,5 +1,14 @@
 # CRESUM Decision Log
 
+## 2026-12-19 — Exercise library and system warm-ups
+
+Following Progress #571, deliver the approved Raw library discovery views
+in 5.1. Retain the current Add component, selection, confirmation and
+removal behavior. Favorites are local and reset with local data.
+The nine destination, set and logging mockups and warm-up personalization
+are approved for 5.2. Extend existing set types and workload rules across
+surfaces. Device review remains open.
+
 ## 2026-12-19 — Progress widget gallery and settings
 
 After Home #569, implement the approved Progress panels as step 4.2 of

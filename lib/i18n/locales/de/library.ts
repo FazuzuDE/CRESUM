@@ -12,6 +12,15 @@ export default {
     'Die Markierungen am unteren Rücken sind schematische Projektionen unter der Faszie.',
   'exerciseMuscles.none': 'Keine angegeben',
 
+  'library.shortTitle': 'Bibliothek',
+  'library.recent': 'Zuletzt',
+  'library.favorites': 'Favoriten',
+  'library.resetFilters': 'Filter zurücksetzen',
+  'library.alphabetical': 'Alphabetisch sortieren',
+  'library.addTitle': 'Übungen hinzufügen',
+  'library.backWorkout': 'Zum Training',
+  'library.inWorkout': 'Im Training',
+  'library.clearSearch': 'Suche löschen',
   'library.title': 'Übungsbibliothek',
   'library.count': {
     one: '{{count, number}} Übung',

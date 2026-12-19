@@ -12,6 +12,15 @@ export default {
     'Esiletõstetud alaseljalihased on fastsia all ja kaardil esitatud skemaatiliselt.',
   'exerciseMuscles.none': 'Pole loetletud',
 
+  'library.shortTitle': 'Teek',
+  'library.recent': 'Hiljutised',
+  'library.favorites': 'Lemmikud',
+  'library.resetFilters': 'Lähtesta filtrid',
+  'library.alphabetical': 'Tähestiku järgi',
+  'library.addTitle': 'Lisa harjutusi',
+  'library.backWorkout': 'Tagasi trenni',
+  'library.inWorkout': 'Trennis',
+  'library.clearSearch': 'Tühjenda otsing',
   'library.title': 'Harjutuste kogu',
   'library.count': {
     one: '{{count, number}} harjutus',

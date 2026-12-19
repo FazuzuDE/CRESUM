@@ -1,5 +1,31 @@
 # CRESUM — Product Definition
 
+## 2026-12-19 — Exercise discovery, step 5.1
+
+Raw Performance V2 opens the full catalog, recent exercises from finished
+sessions and on-device favorites. Recent and saved entries keep their exact
+equipment variants. Filter within a tab, clear just the search, or reset the
+search and both filters. In All, show secondary muscle matches separately.
+Keep exercise details and statistics independent of selection. The workout
+picker uses the current workout count and the original add/remove actions.
+
+### Approved follow-up, step 5.2
+
+In the standalone All tab, choose the current workout, a saved routine or a
+new routine with a name and one of 20 covers or a personal image. Then edit
+weight, reps and rest before committing. Keep the target visible and
+switchable, retain position and filters, prevent duplicates and allow undo.
+The existing in-workout picker continues to act immediately.
+
+Quick warm-up inserts an independently editable warm-up before the working
+sets. Support multiple warm-ups and separate numbering, previous values and
+rest timers. Offer personalization for weight percentage (initially 50%),
+rounding to equipment increments, reps and rest. Suggestions must never
+overwrite logged sets. Use the existing set type throughout templates,
+programs, normal and focused logging, history and analytics. Break total
+volume into warm-up and working volume. Exclude warm-ups from records,
+estimated one-rep max and progression.
+
 ## 2026-12-19 — Progress widgets, step 4.2
 
 In Raw Performance V2, open Customize Progress or hold a widget. Use plus

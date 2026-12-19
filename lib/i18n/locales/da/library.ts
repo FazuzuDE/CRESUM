@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'Markeringerne i lænden viser skematisk, hvor musklerne ligger under fascien.',
   'exerciseMuscles.none': 'Ingen muskler på listen',
+  'library.shortTitle': 'Bibliotek',
+  'library.recent': 'Seneste',
+  'library.favorites': 'Favoritter',
+  'library.resetFilters': 'Nulstil filtre',
+  'library.alphabetical': 'Alfabetisk orden',
+  'library.addTitle': 'Tilføj øvelser',
+  'library.backWorkout': 'Tilbage til træning',
+  'library.inWorkout': 'I træningen',
+  'library.clearSearch': 'Ryd søgning',
   'library.title': 'Øvelsesbibliotek',
   'library.count': {
     one: '{{count, number}} øvelse',

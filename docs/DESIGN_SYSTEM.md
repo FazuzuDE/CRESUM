@@ -1,5 +1,22 @@
 # CRESUM Design System v1.0
 
+## 2026-12-19 — Raw Performance V2 library
+
+Step 5.1 uses the three approved views at 398 × 920. Show the wordmark,
+grid and menu, condensed title, search, segmented tabs and paired filters.
+Use flat separated rows, large transparent equipment artwork on the left,
+a trailing star, compact metadata and separate technique and statistics
+controls. Active filters use lime outlines and a reset link. In the workout
+picker show Back, the wordmark, the selected count and highlighted rows
+with the unchanged V7 action and adjacent detail icons. Allow wrapping on
+narrow screens. Keep full catalog labels available in details.
+
+The nine approved follow-up panels for 5.2 cover the standalone action,
+destination picker, creation with cover, set setup before and after quick
+warm-up, return with target and feedback, warm-up and working entries in
+Focus Mode, and the history breakdown. Use a flame and a text label for
+warm-ups. Keep working numbers independent of warm-up numbers.
+
 ## 2026-12-19 — Raw Performance V2 Progress editor
 
 Compare the three approved Progress frames at 398 × 920. Check the lower

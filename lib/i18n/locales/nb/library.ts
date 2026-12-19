@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'Uthevingene i korsryggen er skjematiske projeksjoner under bindevevshinnen.',
   'exerciseMuscles.none': 'Ingen oppført',
+  'library.shortTitle': 'Bibliotek',
+  'library.recent': 'Nylige',
+  'library.favorites': 'Favoritter',
+  'library.resetFilters': 'Nullstill filtre',
+  'library.alphabetical': 'Alfabetisk rekkefølge',
+  'library.addTitle': 'Legg til øvelser',
+  'library.backWorkout': 'Tilbake til økten',
+  'library.inWorkout': 'I økten',
+  'library.clearSearch': 'Tøm søk',
   'library.title': 'Øvelsesbibliotek',
   'library.count': {
     one: '{{count, number}} øvelse',

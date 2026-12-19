@@ -683,3 +683,106 @@ it('uses the selected V7 action to remove from the active workout with three cho
   expect(view.root.findByType(ExerciseLibrary).props.visible).toBe(true);
   act(() => view.unmount());
 });
+
+it('keeps Raw favorites, details and discovery independent from the original workout actions', async () => {
+  await AsyncStorage.clear();
+  await AsyncStorage.setItem(HOME_DESIGN_KEY, 'raw');
+  const onAdd = jest.fn(),
+    onRemove = jest.fn();
+  const session = startWorkout(
+    {
+      ...defaultTemplates[0],
+      exerciseIds: ['leg-press', 'barbell-bench-press'],
+    },
+    exerciseLibrary,
+    1000,
+  );
+  let view!: ReturnType<typeof create>;
+  const mount = () =>
+    act(async () => {
+      view = create(
+        <AppThemeProvider storage={AsyncStorage}>
+          <ExerciseLibrary
+            visible
+            history={[{ ...session, finishedAt: 2000 }]}
+            onClose={jest.fn()}
+            onAdd={onAdd}
+            onRemove={onRemove}
+            allowCardio
+            selectedIds={['leg-press']}
+          />
+        </AppThemeProvider>,
+      );
+    });
+  const press = (label: string) =>
+    act(async () => findPressable(view, label).props.onPress());
+  const tap = (label: string) =>
+    act(async () => {
+      const control = view.root
+        .findAll(isPressable)
+        .find((node: ReturnType<typeof create>['root']) =>
+          node
+            .findAllByType(Text)
+            .some(
+              (t: { props: { children: unknown } }) =>
+                t.props.children === label,
+            ),
+        );
+      control.props.onPress();
+    });
+  try {
+    await mount();
+    expect(resultLabels(view, 'View ').slice(0, 3)).toEqual([
+      'View Barbell Bench Press',
+      'View Lat Pulldown',
+      'View Leg Press',
+    ]);
+    await press('Favorites · Barbell Bench Press');
+    expect(await AsyncStorage.getItem('cresum_library_favorites_v1')).toBe(
+      '["barbell-bench-press"]',
+    );
+    await act(async () => view.unmount());
+    await mount();
+    await tap('Favorites');
+    expect(resultLabels(view, 'View ')).toEqual(['View Barbell Bench Press']);
+    await press('Statistics for Barbell Bench Press');
+    expect(view.root.findByType(ExerciseTechnique).props.initialTab).toBe(
+      'Statistics',
+    );
+    await press('Close exercise details');
+    await press('Technique for Barbell Bench Press');
+    expect(view.root.findByType(ExerciseTechnique).props.initialTab).toBe(
+      'Technique',
+    );
+    await press('Close exercise details');
+    await press('Favorites · Barbell Bench Press');
+    expect(resultLabels(view, 'View ')).toEqual([]);
+    await tap('All');
+    act(() => view.root.findByType(TextInput).props.onChangeText('press'));
+    chooseFilter(view, 'Filter muscle All', 'Chest');
+    chooseFilter(view, 'Filter equipment All', 'Machine');
+    expect(resultLabels(view, 'View Leg Press')).toEqual([]);
+    await tap('Reset filters');
+    expect(view.root.findByType(TextInput).props.value).toBe('');
+    await tap('Recent');
+    expect(resultLabels(view, 'View ')).toEqual([
+      'View Leg Press',
+      'View Barbell Bench Press',
+    ]);
+    expect(onAdd).not.toHaveBeenCalled();
+    expect(onRemove).not.toHaveBeenCalled();
+    await press('Add Barbell Bench Press');
+    await press('Remove Leg Press from the current workout');
+    expect(onAdd).toHaveBeenCalledWith(findExercise('barbell-bench-press'));
+    expect(onRemove).toHaveBeenCalledWith(findExercise('leg-press'));
+    jest.mocked(AsyncStorage.setItem).mockRejectedValueOnce(new Error('disk'));
+    await press('Favorites · Barbell Bench Press');
+    expect(
+      findPressable(view, 'Favorites · Barbell Bench Press').props
+        .accessibilityState,
+    ).toMatchObject({ checked: false, disabled: true });
+  } finally {
+    if (view) await act(async () => view.unmount());
+    await AsyncStorage.clear();
+  }
+});

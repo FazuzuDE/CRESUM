@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'Бел аймағындағы белгілер шандыр астындағы бұлшықеттердің шартты кескінін көрсетеді.',
   'exerciseMuscles.none': 'Көрсетілмеген',
+  'library.shortTitle': 'Кітапхана',
+  'library.recent': 'Соңғылар',
+  'library.favorites': 'Таңдаулылар',
+  'library.resetFilters': 'Сүзгілерді тазалау',
+  'library.alphabetical': 'Әліпби ретімен',
+  'library.addTitle': 'Жаттығуларды қосу',
+  'library.backWorkout': 'Жаттығуға оралу',
+  'library.inWorkout': 'Жаттығуда',
+  'library.clearSearch': 'Іздеуді тазалау',
   'library.title': 'Жаттығулар кітапханасы',
   'library.count': {
     one: '{{count, number}} жаттығу',

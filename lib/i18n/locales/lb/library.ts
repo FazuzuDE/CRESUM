@@ -12,6 +12,15 @@ export default {
     'D’Markéierungen um ënneschte Réck weise vereinfacht d’Positioun vun de Muskelen ënner der Faszie.',
   'exerciseMuscles.none': 'Keng opgelëscht',
 
+  'library.shortTitle': 'Bibliothéik',
+  'library.recent': 'Rezent',
+  'library.favorites': 'Favoritten',
+  'library.resetFilters': 'Filter zrécksetzen',
+  'library.alphabetical': 'Alphabetesch sortéieren',
+  'library.addTitle': 'Übunge bäifügen',
+  'library.backWorkout': 'Zréck an den Training',
+  'library.inWorkout': 'Am Training',
+  'library.clearSearch': 'Sich läschen',
   'library.title': 'Übungsbibliothéik',
   'library.count': {
     one: '{{count, number}} Übung',

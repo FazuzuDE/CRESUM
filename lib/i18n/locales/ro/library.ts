@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'Zonele lombare evidențiate sunt proiecții schematice ale mușchilor de sub fascie.',
   'exerciseMuscles.none': 'Niciun mușchi în listă',
+  'library.shortTitle': 'Bibliotecă',
+  'library.recent': 'Recente',
+  'library.favorites': 'Favorite',
+  'library.resetFilters': 'Resetează filtrele',
+  'library.alphabetical': 'Ordine alfabetică',
+  'library.addTitle': 'Adaugă exerciții',
+  'library.backWorkout': 'Înapoi la antrenament',
+  'library.inWorkout': 'În antrenament',
+  'library.clearSearch': 'Șterge căutarea',
   'library.title': 'Biblioteca de exerciții',
   'library.count': {
     one: '{{count, number}} exercițiu',

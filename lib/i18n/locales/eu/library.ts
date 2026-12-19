@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'Gerrialdean nabarmendutako eremuak fasziaren azpiko proiekzio eskematikoak dira.',
   'exerciseMuscles.none': 'Ez da bat ere zerrendatu',
+  'library.shortTitle': 'Liburutegia',
+  'library.recent': 'Azkenak',
+  'library.favorites': 'Gogokoak',
+  'library.resetFilters': 'Berrezarri iragazkiak',
+  'library.alphabetical': 'Ordena alfabetikoa',
+  'library.addTitle': 'Gehitu ariketak',
+  'library.backWorkout': 'Itzuli entrenamendura',
+  'library.inWorkout': 'Entrenamenduan',
+  'library.clearSearch': 'Garbitu bilaketa',
   'library.title': 'Ariketen liburutegia',
   'library.count': {
     one: '{{count, number}} ariketa',

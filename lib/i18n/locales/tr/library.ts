@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'Alt sırt vurguları fasyanın altında şematik projeksiyonlardır.',
   'exerciseMuscles.none': 'Listelenen yok',
+  'library.shortTitle': 'Kütüphane',
+  'library.recent': 'Son kullanılanlar',
+  'library.favorites': 'Favoriler',
+  'library.resetFilters': 'Filtreleri sıfırla',
+  'library.alphabetical': 'Alfabetik sıra',
+  'library.addTitle': 'Egzersiz ekle',
+  'library.backWorkout': 'Antrenmana dön',
+  'library.inWorkout': 'Antrenmanda',
+  'library.clearSearch': 'Aramayı temizle',
   'library.title': 'Egzersiz kütüphanesi',
   'library.count': {
     one: '{{count, number}} egzersiz',

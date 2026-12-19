@@ -12,6 +12,15 @@ export default {
     'Оцветените зони в долната част на гърба схематично показват мускулите под фасцията.',
   'exerciseMuscles.none': 'Няма посочени мускули',
 
+  'library.shortTitle': 'Библиотека',
+  'library.recent': 'Скорошни',
+  'library.favorites': 'Любими',
+  'library.resetFilters': 'Изчисти филтрите',
+  'library.alphabetical': 'По азбучен ред',
+  'library.addTitle': 'Добави упражнения',
+  'library.backWorkout': 'Към тренировката',
+  'library.inWorkout': 'В тренировката',
+  'library.clearSearch': 'Изчисти търсенето',
   'library.title': 'Библиотека с упражнения',
   'library.count': {
     one: '{{count, number}} упражнение',

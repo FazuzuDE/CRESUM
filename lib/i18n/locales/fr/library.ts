@@ -12,6 +12,15 @@ export default {
     'Le surlignage du bas du dos est une projection schématique sous le fascia.',
   'exerciseMuscles.none': 'Aucun indiqué',
 
+  'library.shortTitle': 'Bibliothèque',
+  'library.recent': 'Récents',
+  'library.favorites': 'Favoris',
+  'library.resetFilters': 'Réinitialiser les filtres',
+  'library.alphabetical': 'Ordre alphabétique',
+  'library.addTitle': 'Ajouter des exercices',
+  'library.backWorkout': 'Retour à la séance',
+  'library.inWorkout': 'Dans la séance',
+  'library.clearSearch': 'Effacer la recherche',
   'library.title': 'Bibliothèque d’exercices',
   'library.count': {
     one: '{{count, number}} exercice',

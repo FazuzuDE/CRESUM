@@ -16,9 +16,15 @@
    logging on devices before visual acceptance.
 4. P0. Direct widget editing with live previews and fixed grid sizes.
    - 4.1, integrated in #569. Raw Home context menu, drag, resize and draft controls.
-   - 4.2, this slice. Progress widgets, chooser and configuration preview.
+   - 4.2, integrated in #571. Progress widgets, chooser and configuration preview.
 5. P1. Improve library rows and discovery. Keep the existing Add button design
    and interaction unchanged, including immediate selection and removal.
+   - 5.1, this slice. Raw library, search, combined filters, recent and favorite
+     exercise variants, and existing workout picker. Verify all three states
+     with matching data and screen sizes on iOS and Android.
+   - 5.2, approved next. Standalone destination, creation and covers, set
+     configuration, quick warm-ups, personalization and end-to-end warm-up
+     handling through logging, history and analytics.
 6. P1. Home hierarchy and automatic workout covers with manual overrides.
 7. P1. Progress periods, sparse data and interactive charts.
 8. P1. History discovery, quick periods and workout comparison.
@@ -26,7 +32,7 @@
 10. P0. Cross-theme visual review against approved mockups. Also apply the
     visual acceptance rule to each relevant PR before sign-off.
 
-Items 5–10 are follow-ups. Physical performance and visual sign-off are pending.
+Step 5.2 and items 6–10 are follow-ups. Physical performance and visual sign-off are pending.
 
 ## 2026-12-17 — Raw Performance V2 and Home widget editing
 

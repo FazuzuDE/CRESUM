@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'কোমরের পেশির রঙিন অংশগুলো ফ্যাসিয়ার নিচের অবস্থানের আনুমানিক চিত্র।',
   'exerciseMuscles.none': 'কোনোটিই তালিকাভুক্ত নয়',
+  'library.shortTitle': 'লাইব্রেরি',
+  'library.recent': 'সাম্প্রতিক',
+  'library.favorites': 'পছন্দের',
+  'library.resetFilters': 'ফিল্টার রিসেট করুন',
+  'library.alphabetical': 'বর্ণানুক্রমে',
+  'library.addTitle': 'ব্যায়াম যোগ করুন',
+  'library.backWorkout': 'ওয়ার্কআউটে ফিরুন',
+  'library.inWorkout': 'ওয়ার্কআউটে',
+  'library.clearSearch': 'অনুসন্ধান মুছুন',
   'library.title': 'ব্যায়ামের লাইব্রেরি',
   'library.count': {
     one: '{{count, number}} ব্যায়াম',

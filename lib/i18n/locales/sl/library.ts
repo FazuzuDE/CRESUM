@@ -12,6 +12,15 @@ export default {
     'Označbe spodnjega dela hrbta so shematski prikaz področij pod fascijo.',
   'exerciseMuscles.none': 'Brez navedb',
 
+  'library.shortTitle': 'Knjižnica',
+  'library.recent': 'Nedavne',
+  'library.favorites': 'Priljubljene',
+  'library.resetFilters': 'Ponastavi filtre',
+  'library.alphabetical': 'Po abecedi',
+  'library.addTitle': 'Dodaj vaje',
+  'library.backWorkout': 'Nazaj na vadbo',
+  'library.inWorkout': 'V vadbi',
+  'library.clearSearch': 'Počisti iskanje',
   'library.title': 'Knjižnica vaj',
   'library.count': {
     one: '{{count, number}} vaja',

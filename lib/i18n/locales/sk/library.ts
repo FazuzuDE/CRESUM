@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'Svaly dolnej časti chrbta pod fasciou sú znázornené schematicky.',
   'exerciseMuscles.none': 'Nie sú uvedené žiadne svaly',
+  'library.shortTitle': 'Knižnica',
+  'library.recent': 'Nedávne',
+  'library.favorites': 'Obľúbené',
+  'library.resetFilters': 'Zrušiť filtre',
+  'library.alphabetical': 'Podľa abecedy',
+  'library.addTitle': 'Pridať cviky',
+  'library.backWorkout': 'Späť na tréning',
+  'library.inWorkout': 'V tréningu',
+  'library.clearSearch': 'Vymazať hľadanie',
   'library.title': 'Knižnica cvikov',
   'library.count': {
     one: '{{count, number}} cvik',

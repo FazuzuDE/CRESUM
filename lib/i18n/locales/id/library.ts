@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'Sorotan punggung bawah merupakan proyeksi skematis di bawah fasia.',
   'exerciseMuscles.none': 'Tidak ada yang tercantum',
+  'library.shortTitle': 'Pustaka',
+  'library.recent': 'Terbaru',
+  'library.favorites': 'Favorit',
+  'library.resetFilters': 'Atur ulang filter',
+  'library.alphabetical': 'Urutan abjad',
+  'library.addTitle': 'Tambahkan latihan',
+  'library.backWorkout': 'Kembali ke sesi',
+  'library.inWorkout': 'Dalam sesi',
+  'library.clearSearch': 'Hapus pencarian',
   'library.title': 'Pustaka latihan',
   'library.count': {
     other: '{{count, number}} latihan',

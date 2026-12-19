@@ -11,6 +11,15 @@ export default {
   'exerciseMuscles.lowerBack':
     'I punti salienti della parte bassa sono proiezioni schematiche sotto fascia.',
   'exerciseMuscles.none': 'Nessuna lista',
+  'library.shortTitle': 'Libreria',
+  'library.recent': 'Recenti',
+  'library.favorites': 'Preferiti',
+  'library.resetFilters': 'Azzera filtri',
+  'library.alphabetical': 'Ordine alfabetico',
+  'library.addTitle': 'Aggiungi esercizi',
+  'library.backWorkout': 'Torna all’allenamento',
+  'library.inWorkout': 'Nell’allenamento',
+  'library.clearSearch': 'Cancella ricerca',
   'library.title': 'Libreria esercizi',
   'library.count': {
     one: '{{count, number}} esercizio',

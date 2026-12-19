@@ -24,7 +24,7 @@ import { GlassCard } from './GlassCard';
 import { TemplateEditor } from './TemplateEditor';
 import { successHaptic } from './Workout';
 import { templateDetails } from '@/lib/home-dashboard';
-import type { WorkoutTemplate } from '@/lib/workout-model';
+import type { WorkoutTemplate, WorkoutSession } from '@/lib/workout-model';
 import type { TemplateMutationResult } from '@/lib/workout-store';
 import type { TemplateDraft } from '@/lib/workout-templates';
 import { isBuiltInTemplate } from '@/lib/workout-templates';
@@ -42,6 +42,7 @@ const quickActionsWidth =
   quickActionSize * 2 + quickActionGap + quickActionInset * 2;
 
 type WorkoutTemplatesProps = {
+  history?: readonly WorkoutSession[];
   templates: WorkoutTemplate[];
   busy: boolean;
   onCreate: (draft: TemplateDraft) => Promise<TemplateMutationResult>;
@@ -59,6 +60,7 @@ type WorkoutTemplatesProps = {
 };
 
 export function WorkoutTemplates({
+  history,
   templates,
   busy,
   onCreate,
@@ -291,6 +293,7 @@ export function WorkoutTemplates({
 
       {editor ? (
         <TemplateEditor
+          history={history}
           key={
             editor.mode === 'edit'
               ? `edit-${editor.templateId}`
