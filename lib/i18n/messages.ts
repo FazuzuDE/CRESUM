@@ -544,6 +544,20 @@ import euProgress from './locales/eu/progress';
 import euSharing from './locales/eu/sharing';
 import euTechniqueContent from './locales/eu/technique-content';
 import euWorkout from './locales/eu/workout';
+import lbCatalog from './locales/lb/catalog';
+import lbCommon from './locales/lb/common';
+import lbEditor from './locales/lb/editor';
+import lbEquipment from './locales/lb/equipment';
+import lbHistory from './locales/lb/history';
+import lbHome from './locales/lb/home';
+import lbLibrary from './locales/lb/library';
+import lbOnboarding from './locales/lb/onboarding';
+import lbProfile from './locales/lb/profile';
+import lbProgramTechnique from './locales/lb/program-technique';
+import lbProgress from './locales/lb/progress';
+import lbSharing from './locales/lb/sharing';
+import lbTechniqueContent from './locales/lb/technique-content';
+import lbWorkout from './locales/lb/workout';
 import kaCatalog from './locales/ka/catalog';
 import kaCommon from './locales/ka/common';
 import kaEditor from './locales/ka/editor';
@@ -1546,6 +1560,22 @@ const eu = {
   ...euTechniqueContent,
   ...euWorkout,
 };
+const lb = {
+  ...lbCatalog,
+  ...lbCommon,
+  ...lbEditor,
+  ...lbEquipment,
+  ...lbHistory,
+  ...lbHome,
+  ...lbLibrary,
+  ...lbOnboarding,
+  ...lbProfile,
+  ...lbProgramTechnique,
+  ...lbProgress,
+  ...lbSharing,
+  ...lbTechniqueContent,
+  ...lbWorkout,
+};
 const ka = {
   ...kaCatalog,
   ...kaCommon,
@@ -1759,6 +1789,7 @@ export const catalogs = {
   af,
   fil,
   eu,
+  lb,
   ka,
   uz,
   ga,

@@ -41,6 +41,7 @@ export const techniqueVideoLabel = {
   af: 'Video oor oefentegniek',
   fil: 'Video ng tamang paraan ng ehersisyo',
   eu: 'Ariketa egiteko teknikaren bideoa',
+  lb: 'Video zur Ausféierung vun der Übung',
   he: 'סרטון טכניקת התרגיל',
   kk: 'Жаттығуды орындау техникасының бейнесі',
   is: 'Myndskeið um framkvæmd æfingar',
