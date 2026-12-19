@@ -26,7 +26,7 @@ import { BackSwipeBoundary } from './BackSwipe';
 import { BrandHeader, type BrandBackAction } from './BrandHeader';
 import { DockSpace } from './DockSpace';
 import { TabContentLayout } from './TabContentMotion';
-import { useAppTheme } from './AppThemeProvider';
+import { useAppTheme, useAppColors } from './AppThemeProvider';
 import { GlassCard } from './GlassCard';
 import { useScrollReturn } from './useScrollReturn';
 import {
@@ -43,6 +43,7 @@ export const AppScrollView = forwardRef<
       dockAware?: boolean;
       // Pass null to reserve only the jump control on an active workout.
       workoutFooter?: ReactElement | null;
+      focusMode?: boolean;
       branded?: boolean;
       back?: BrandBackAction;
     }
@@ -51,6 +52,7 @@ export const AppScrollView = forwardRef<
     children,
     dockAware = false,
     workoutFooter,
+    focusMode = false,
     branded = false,
     back,
     fixedHeader,
@@ -68,7 +70,9 @@ export const AppScrollView = forwardRef<
 ) {
   // Mount the native glass with a visible backdrop, even on preloaded tabs.
   const tab = useContext(TabContentLayout);
-  const raw = useAppTheme().palette === 'raw';
+  const { palette } = useAppTheme();
+  const colors = useAppColors();
+  const raw = palette === 'raw';
   const showBrand = branded && (!raw || !!back);
   const dockSpace = useContext(DockSpace);
   const bottomOverlay = dockAware ? dockSpace : 0;
@@ -89,8 +93,10 @@ export const AppScrollView = forwardRef<
       isValidElement(child) ? String(child.key ?? i) : String(i),
     ),
   ]);
-  const separateActions = workoutFooter !== undefined;
-  const jump = (
+  const separateActions = focusMode
+    ? !!workoutFooter
+    : workoutFooter !== undefined;
+  const jump = focusMode ? null : (
     <ScrollReturnButton
       control={control}
       inline={separateActions}
@@ -116,9 +122,10 @@ export const AppScrollView = forwardRef<
         contentContainerStyle={[
           contentContainerStyle,
           {
-            paddingBottom: separateActions
-              ? spacing.sm
-              : spacing.xxxl + spacing.lg + bottomOverlay,
+            paddingBottom:
+              separateActions || focusMode
+                ? spacing.sm
+                : spacing.xxxl + spacing.lg + bottomOverlay,
           },
         ]}
         scrollEventThrottle={props.scrollEventThrottle ?? 16}
@@ -162,14 +169,18 @@ export const AppScrollView = forwardRef<
           style={{
             marginBottom: bottomOverlay,
             // Hiding the jump button during a drag must not resize the viewport.
-            minHeight: control.visible
-              ? FLOATING_GLASS_BUTTON_SIZE + 2 * spacing.xs
-              : undefined,
+            minHeight:
+              !focusMode && control.visible
+                ? FLOATING_GLASS_BUTTON_SIZE + 2 * spacing.xs
+                : undefined,
             width: '100%',
             maxWidth: 600,
             alignSelf: 'center',
-            paddingHorizontal: spacing.md,
-            paddingVertical: spacing.xs,
+            paddingHorizontal: focusMode ? spacing.lg : spacing.md,
+            paddingTop: focusMode ? spacing.sm : spacing.xs,
+            paddingBottom: focusMode ? spacing.lg : spacing.xs,
+            borderTopWidth: focusMode ? 1 : 0,
+            borderTopColor: colors.separator,
             flexDirection: 'row',
             justifyContent: 'flex-end',
             alignItems: 'center',

@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'फ़ोकस मोड',
+  'raw.exercise': 'व्यायाम',
+  'raw.summary': 'सारांश',
+  'raw.replace': 'बदलें',
+  'raw.logSet': 'सेट दर्ज करें',
+  'raw.sameDay': 'वही दिन',
+  'raw.weight': 'वजन · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'यह क्रम कार्यक्रम के उसी दिन और चरण के आने वाले सत्रों पर लागू होगा।',
   'workout.orderThisSession': 'केवल यह वर्कआउट',

@@ -1,5 +1,21 @@
 # CRESUM — Product Definition
 
+## 2026-12-19 — Raw Performance V2 workout logging
+
+Start in the normal view. Expand from the workout header to focus on a set.
+Open Summary to see elapsed time, change the increment for this exercise,
+return to normal logging or reach secondary actions. The increment applies
+to the inline controls and the full set editor. Choose 0.5, 1, 1.25, 2.5
+or 5 kg, or 1, 2.5, 5 or 10 lb. Keep equipment defaults until changed.
+Focus and increments are session view preferences kept in memory across
+tab changes. Relaunch restores the workout with the normal view and defaults.
+
+Show the date of the workout that supplied the prior matching set, using
+its recorded time context. Only label it as the same training day for a
+matching template. Expand the result to see previous sets and the existing
+repeat confirmation. Preserve the current workout's repeat priority.
+Mode changes never log a set, reset a timer or write to history.
+
 ## 2026-12-18 — Dashboard continuity and approved follow-ups
 
 Returning to Raw Home or History should preserve the current position and
@@ -13,8 +29,7 @@ preserve the recorded timestamps. Use the selected app language for both
 four-week and eight-week load chart labels, including the empty state.
 
 Planned separately are session pause and explicit duration correction with
-no silent history edits, optional focused logging with adjustable steps and
-previous values, direct widget editing with live content, automatic template
+no silent history edits, direct widget editing with live content, automatic template
 artwork with user overrides, unified chart periods, richer history filters
 and appearance presets with preview. Preserve existing actions and settings.
 

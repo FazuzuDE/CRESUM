@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Fokus rejimi',
+  'raw.exercise': 'Hərəkət',
+  'raw.summary': 'Yekun',
+  'raw.replace': 'Əvəz et',
+  'raw.logSet': 'Seti qeyd et',
+  'raw.sameDay': 'eyni gün',
+  'raw.weight': 'ÇƏKİ · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'Bu sıra proqramın eyni günü və mərhələsinin gələcək məşqlərinə tətbiq olunur.',
   'workout.orderThisSession': 'Yalnız bu məşq',

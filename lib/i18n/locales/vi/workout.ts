@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Chế độ tập trung',
+  'raw.exercise': 'Bài tập',
+  'raw.summary': 'Tóm tắt',
+  'raw.replace': 'Thay thế',
+  'raw.logSet': 'Ghi hiệp',
+  'raw.sameDay': 'cùng ngày tập',
+  'raw.weight': 'MỨC TẠ · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'Thứ tự này áp dụng cho các buổi sau thuộc cùng ngày và giai đoạn của chương trình.',
   'workout.orderThisSession': 'Chỉ buổi tập này',

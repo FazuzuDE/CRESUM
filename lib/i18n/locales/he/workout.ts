@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'מצב ריכוז',
+  'raw.exercise': 'תרגיל',
+  'raw.summary': 'סיכום',
+  'raw.replace': 'החלפה',
+  'raw.logSet': 'רישום סט',
+  'raw.sameDay': 'אותו יום',
+  'raw.weight': 'משקל · ⁨{{weightUnitUpper}}⁩',
   'workout.orderFutureScope':
     'הסדר יחול גם על אימונים עתידיים באותו יום ובאותו שלב בתוכנית.',
   'workout.orderThisSession': 'רק באימון הזה',

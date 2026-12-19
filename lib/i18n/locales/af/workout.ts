@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Fokusmodus',
+  'raw.exercise': 'Oefening',
+  'raw.summary': 'Oorsig',
+  'raw.replace': 'Vervang',
+  'raw.logSet': 'Teken stel aan',
+  'raw.sameDay': 'dieselfde dag',
+  'raw.weight': 'GEWIG · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'Dié volgorde geld vir toekomstige sessies op dieselfde programdag en in dieselfde fase.',
   'workout.orderThisSession': 'Net hierdie oefensessie',

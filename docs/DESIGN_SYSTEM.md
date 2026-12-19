@@ -1,5 +1,22 @@
 # CRESUM Design System v1.0
 
+## 2026-12-19 — Raw Performance V2 active set
+
+Reference the Workout panel in the approved Raw Performance V2 preview.
+In focus mode, use Back, exercise position and Summary above the slanted
+segments. Follow with set position, Replace, the exercise name, weight and
+repetition cards with separate pairs of controls, the previous result and
+the ordered table. Mark completed sets with ticks and the active set with
+a leading accent and a tint. Keep Log set full-width below the scrolling
+content and inside the safe area. Omit the floating arrow and dock. Keep
+the live rest controls available. Summary restores the full action list.
+The normal view retains its elapsed clock, technique link, dock and arrow.
+
+Compare at the same set state (exercise 1/4, set 3/4, 85 kg × 8, prior
+82.5 kg × 8). Allow long names to wrap and scroll on small devices. Check
+that a full set editor remains reachable, including for bilateral and drop
+sets. Confirm focus exit, previous-result disclosure and rest on hardware.
+
 ## 2026-12-18 — Approved mockups and visual acceptance
 
 Treat the approved mockup for each screen as the implementation reference.

@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Način osredotočenosti',
+  'raw.exercise': 'Vaja',
+  'raw.summary': 'Povzetek',
+  'raw.replace': 'Zamenjaj',
+  'raw.logSet': 'Zabeleži serijo',
+  'raw.sameDay': 'isti dan',
+  'raw.weight': 'TEŽA · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'Vrstni red velja za prihodnje treninge istega dne programa in iste faze.',
   'workout.orderThisSession': 'Samo ta trening',

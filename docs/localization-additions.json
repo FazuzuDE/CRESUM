@@ -11562,5 +11562,61 @@
     "context": "StringLiteral/ConditionalExpression/PropertyAssignment:year/ObjectLiteralExpression/CallExpression",
     "kind": "internal",
     "reason": "Date formatter option for workouts from a different year."
+  },
+  {
+    "file": "app/index.tsx",
+    "line": 1668,
+    "text": "left",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "reason": "Native safe area edges while the workout dock is hidden.",
+    "kind": "internal"
+  },
+  {
+    "file": "app/index.tsx",
+    "line": 1668,
+    "text": "right",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "reason": "Native safe area edges while the workout dock is hidden.",
+    "kind": "internal"
+  },
+  {
+    "file": "app/index.tsx",
+    "line": 1668,
+    "text": "bottom",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "reason": "Native safe area edges while the workout dock is hidden.",
+    "kind": "internal"
+  },
+  {
+    "file": "components/Workout.tsx",
+    "line": 1781,
+    "text": "weight",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:field/JsxAttributes",
+    "reason": "Field identifier for the inline set stepper.",
+    "kind": "internal"
+  },
+  {
+    "file": "components/Workout.tsx",
+    "line": 1782,
+    "text": "reps",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:field/JsxAttributes",
+    "reason": "Field identifier for the inline set stepper.",
+    "kind": "internal"
+  },
+  {
+    "file": "components/Workout.tsx",
+    "line": 1888,
+    "text": "chevron-down",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "reason": "Directional icon identifier for the previous result disclosure.",
+    "kind": "internal"
+  },
+  {
+    "file": "components/Workout.tsx",
+    "line": 1889,
+    "text": "chevron-forward",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "reason": "Directional icon identifier for the previous result disclosure.",
+    "kind": "internal"
   }
 ]

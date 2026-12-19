@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'โหมดโฟกัส',
+  'raw.exercise': 'ท่าฝึก',
+  'raw.summary': 'สรุป',
+  'raw.replace': 'เปลี่ยน',
+  'raw.logSet': 'บันทึกเซต',
+  'raw.sameDay': 'วันฝึกเดียวกัน',
+  'raw.weight': 'น้ำหนัก · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'ลำดับนี้ใช้กับการฝึกครั้งต่อ ๆ ไปของวันและช่วงเดียวกันในโปรแกรม',
   'workout.orderThisSession': 'เฉพาะการฝึกครั้งนี้',

@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Kontzentrazio modua',
+  'raw.exercise': 'Ariketa',
+  'raw.summary': 'Laburpena',
+  'raw.replace': 'Ordeztu',
+  'raw.logSet': 'Erregistratu seriea',
+  'raw.sameDay': 'egun bera',
+  'raw.weight': 'PISUA · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'Ordena programaren fase eta egun bereko hurrengo saioetan erabiliko da.',
   'workout.orderThisSession': 'Entrenamendu honetan bakarrik',

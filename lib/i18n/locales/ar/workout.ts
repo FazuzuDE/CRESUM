@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'وضع التركيز',
+  'raw.exercise': 'التمرين',
+  'raw.summary': 'الملخص',
+  'raw.replace': 'استبدال',
+  'raw.logSet': 'تسجيل المجموعة',
+  'raw.sameDay': 'اليوم نفسه',
+  'raw.weight': 'الوزن · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'يسري الترتيب على الجلسات القادمة في اليوم والمرحلة نفسيهما من البرنامج.',
   'workout.orderThisSession': 'هذا التمرين فقط',

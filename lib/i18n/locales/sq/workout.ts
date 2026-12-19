@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Modaliteti i fokusit',
+  'raw.exercise': 'Ushtrimi',
+  'raw.summary': 'Përmbledhje',
+  'raw.replace': 'Zëvendëso',
+  'raw.logSet': 'Regjistro serinë',
+  'raw.sameDay': 'e njëjta ditë',
+  'raw.weight': 'PESHA · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'Kjo renditje zbatohet për seancat e ardhshme të së njëjtës ditë dhe fazë të programit.',
   'workout.orderThisSession': 'Vetëm kjo stërvitje',

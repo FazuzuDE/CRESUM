@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Susikaupimo režimas',
+  'raw.exercise': 'Pratimas',
+  'raw.summary': 'Suvestinė',
+  'raw.replace': 'Pakeisti',
+  'raw.logSet': 'Įrašyti seriją',
+  'raw.sameDay': 'ta pati diena',
+  'raw.weight': 'SVORIS · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'Ši tvarka taikoma būsimoms tos pačios programos dienos ir to paties etapo treniruotėms.',
   'workout.orderThisSession': 'Tik ši treniruotė',

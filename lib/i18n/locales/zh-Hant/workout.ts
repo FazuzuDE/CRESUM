@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': '專注模式',
+  'raw.exercise': '動作',
+  'raw.summary': '摘要',
+  'raw.replace': '替換',
+  'raw.logSet': '記錄此組',
+  'raw.sameDay': '相同訓練日',
+  'raw.weight': '重量 · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     '此順序適用於計畫中同一訓練日、同一階段的後續訓練。',
   'workout.orderThisSession': '僅本次訓練',

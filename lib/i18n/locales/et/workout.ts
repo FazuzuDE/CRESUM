@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Keskendumisrežiim',
+  'raw.exercise': 'Harjutus',
+  'raw.summary': 'Kokku',
+  'raw.replace': 'Asenda',
+  'raw.logSet': 'Salvesta seeria',
+  'raw.sameDay': 'sama päev',
+  'raw.weight': 'RASKUS · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'See järjestus kehtib ka sama kava päeva ja etapi tulevastel treeningutel.',
   'workout.orderThisSession': 'Ainult see treening',

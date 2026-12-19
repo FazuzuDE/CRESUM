@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Mode ng pagtutok',
+  'raw.exercise': 'Ehersisyo',
+  'raw.summary': 'Buod',
+  'raw.replace': 'Palitan',
+  'raw.logSet': 'Itala ang set',
+  'raw.sameDay': 'parehong araw',
+  'raw.weight': 'BIGAT · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'Ilalapat ang ayos sa mga susunod na sesyon ng araw at yugtong ito ng programa.',
   'workout.orderThisSession': 'Sa workout na ito lang',

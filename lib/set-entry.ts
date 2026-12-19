@@ -336,10 +336,19 @@ export function previousExercise(
   libraryId: string,
   session?: WorkoutSession,
 ): WorkoutExercise | undefined {
+  return previousExerciseSource(history, libraryId, session)?.exercise;
+}
+
+export function previousExerciseSource(
+  history: readonly WorkoutSession[],
+  libraryId: string,
+  session?: WorkoutSession,
+) {
   // Keep the first matching exercise on ties without sorting or flattening
   // the complete training history on the way into a workout.
   let latest = -Infinity;
-  let previous: WorkoutExercise | undefined;
+  let previous:
+    { exercise: WorkoutExercise; workout: WorkoutSession } | undefined;
   for (const item of history) {
     if (
       item.finishedAt === undefined ||
@@ -351,7 +360,7 @@ export function previousExercise(
       exerciseIdsMatch(exercise.libraryId, libraryId),
     );
     if (match) {
-      previous = match;
+      previous = { exercise: match, workout: item };
       latest = item.finishedAt;
     }
   }

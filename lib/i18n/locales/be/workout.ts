@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Рэжым засяроджвання',
+  'raw.exercise': 'Практыкаванне',
+  'raw.summary': 'Вынік',
+  'raw.replace': 'Замяніць',
+  'raw.logSet': 'Запісаць падыход',
+  'raw.sameDay': 'гэты дзень',
+  'raw.weight': 'ВАГА · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'Гэты парадак будзе дзейнічаць у наступных трэніроўках таго ж дня і фазы праграмы.',
   'workout.orderThisSession': 'Толькі ў гэтай трэніроўцы',

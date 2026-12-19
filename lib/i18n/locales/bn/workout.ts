@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'ফোকাস মোড',
+  'raw.exercise': 'ব্যায়াম',
+  'raw.summary': 'সারাংশ',
+  'raw.replace': 'বদলান',
+  'raw.logSet': 'সেট রেকর্ড করুন',
+  'raw.sameDay': 'একই দিন',
+  'raw.weight': 'ওজন · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'এই ক্রম একই প্রোগ্রাম-দিন ও পর্যায়ের পরবর্তী সেশনগুলোতে প্রযোজ্য।',
   'workout.orderThisSession': 'শুধু এই ওয়ার্কআউট',

@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Odak modu',
+  'raw.exercise': 'Egzersiz',
+  'raw.summary': 'Özet',
+  'raw.replace': 'Değiştir',
+  'raw.logSet': 'Seti kaydet',
+  'raw.sameDay': 'aynı gün',
+  'raw.weight': 'AĞIRLIK · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'Sıralama, programın aynı gününe ve aşamasına ait sonraki seanslarda geçerlidir.',
   'workout.orderThisSession': 'Yalnızca bu antrenman',

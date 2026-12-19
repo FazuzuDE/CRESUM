@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Mód dírithe',
+  'raw.exercise': 'Cleachtadh',
+  'raw.summary': 'Achoimre',
+  'raw.replace': 'Ionadaigh',
+  'raw.logSet': 'Taifead an tacar',
+  'raw.sameDay': 'an lá céanna',
+  'raw.weight': 'MEÁCHAN · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'Bainfear úsáid as an ord seo i seisiúin eile don lá agus don chéim chéanna den chlár.',
   'workout.orderThisSession': 'An seisiún seo amháin',

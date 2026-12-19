@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Fókusz mód',
+  'raw.exercise': 'Gyakorlat',
+  'raw.summary': 'Összegzés',
+  'raw.replace': 'Csere',
+  'raw.logSet': 'Sorozat rögzítése',
+  'raw.sameDay': 'azonos edzésnap',
+  'raw.weight': 'SÚLY · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'A sorrend a program azonos napjához és szakaszához tartozó későbbi edzésekre érvényes.',
   'workout.orderThisSession': 'Csak ez az edzés',

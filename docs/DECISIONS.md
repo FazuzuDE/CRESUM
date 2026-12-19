@@ -1,5 +1,13 @@
 # CRESUM Decision Log
 
+## 2026-12-19 — Workout and optional focus mode
+
+The owner approved step 3 of the Raw Performance V2 plan. Use the approved
+active-set panel as the focus reference. Retain the regular navigation and
+all workout operations. The two views share the same workout, set validation
+and rest deadlines. No dependency, storage schema or history migration.
+Native visual acceptance remains pending.
+
 ## 2026-12-18 — Dashboard performance and mockup fidelity
 
 The owner approved the ten-step Raw Performance V2 follow-up plan in ROADMAP

@@ -58,6 +58,7 @@ import { radius, spacing, typography } from '@/lib/theme';
 export function SetEntrySheet({
   set,
   setNumber,
+  weightStep,
   libraryId,
   previous,
   busy = false,
@@ -72,6 +73,7 @@ export function SetEntrySheet({
 }: {
   set: WorkoutSet;
   setNumber: number;
+  weightStep?: number;
   libraryId: string;
   previous?: WorkoutSet;
   busy?: boolean;
@@ -119,7 +121,7 @@ export function SetEntrySheet({
     summary: string;
   }>();
   const [error, setError] = useState(false);
-  const step = entryStep(libraryId, unit);
+  const step = weightStep ?? entryStep(libraryId, unit);
   const canonical = (draft: SetValues, originalWeight: string) =>
     normalizedEntry({
       ...draft,

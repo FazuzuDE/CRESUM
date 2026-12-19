@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Mod concentrare',
+  'raw.exercise': 'Exercițiu',
+  'raw.summary': 'Sumar',
+  'raw.replace': 'Înlocuiește',
+  'raw.logSet': 'Înregistrează seria',
+  'raw.sameDay': 'aceeași zi',
+  'raw.weight': 'GREUTATE · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'Ordinea se aplică sesiunilor viitoare din aceeași zi și fază a programului.',
   'workout.orderThisSession': 'Doar acest antrenament',

@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Зейін режимі',
+  'raw.exercise': 'Жаттығу',
+  'raw.summary': 'Қорытынды',
+  'raw.replace': 'Ауыстыру',
+  'raw.logSet': 'Тәсілді жазу',
+  'raw.sameDay': 'сол күн',
+  'raw.weight': 'САЛМАҚ · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'Бұл рет бағдарламаның сол күні мен кезеңіндегі алдағы жаттығуларға қолданылады.',
   'workout.orderThisSession': 'Тек осы жаттығуға',

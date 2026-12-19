@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Mode de concentració',
+  'raw.exercise': 'Exercici',
+  'raw.summary': 'Resum',
+  'raw.replace': 'Substitueix',
+  'raw.logSet': 'Registra la sèrie',
+  'raw.sameDay': 'mateix dia',
+  'raw.weight': 'PES · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'L’ordre s’aplica als entrenaments futurs del mateix dia i fase del programa.',
   'workout.orderThisSession': 'Només en aquest entrenament',

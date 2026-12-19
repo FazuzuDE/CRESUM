@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Λειτουργία συγκέντρωσης',
+  'raw.exercise': 'Άσκηση',
+  'raw.summary': 'Σύνοψη',
+  'raw.replace': 'Αλλαγή',
+  'raw.logSet': 'Καταγραφή σετ',
+  'raw.sameDay': 'ίδια ημέρα',
+  'raw.weight': 'ΒΑΡΟΣ · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'Η σειρά ισχύει για τις επόμενες προπονήσεις της ίδιας ημέρας και φάσης του προγράμματος.',
   'workout.orderThisSession': 'Μόνο αυτή η προπόνηση',

@@ -6,11 +6,14 @@
    Compare cold and warm Home → History → Progress → Home, rapid reversals,
    reselection, slow storage and offline images on iOS and Android. Profile
    dropped frames at supported 60/120 Hz with and without Reduce Motion.
-2. P0, this slice. Show total hours for long workouts, separate the scroll
+2. P0, integrated in #563. Show total hours for long workouts, separate the scroll
    control from workout actions and localize both load chart periods.
    Check one-hour and multi-day sessions, narrow layouts, large text, RTL,
    keyboard dismissal and the final set above the dock on iOS and Android.
-3. P0. Match the approved Workout mockup and add optional focus mode.
+3. P0, this slice. Align active set entry with the approved Workout mockup
+   and offer optional focus mode. Check live rest, previous values, changes
+   of units, a long exercise name, large text, RTL and the return to normal
+   logging on devices before visual acceptance.
 4. P0. Direct widget editing with live previews and fixed grid sizes.
 5. P1. Improve library rows and discovery. Keep the existing Add button design
    and interaction unchanged, including immediate selection and removal.
@@ -21,7 +24,7 @@
 10. P0. Cross-theme visual review against approved mockups. Also apply the
     visual acceptance rule to each relevant PR before sign-off.
 
-Items 3–10 are follow-ups. Physical performance and visual sign-off are pending.
+Items 4–10 are follow-ups. Physical performance and visual sign-off are pending.
 
 ## 2026-12-17 — Raw Performance V2 and Home widget editing
 

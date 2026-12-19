@@ -1,4 +1,11 @@
 export default {
+  'raw.focus': 'Tryb skupienia',
+  'raw.exercise': 'Ćwiczenie',
+  'raw.summary': 'Podsumowanie',
+  'raw.replace': 'Zamień',
+  'raw.logSet': 'Zapisz serię',
+  'raw.sameDay': 'ten sam dzień',
+  'raw.weight': 'CIĘŻAR · {{weightUnitUpper}}',
   'workout.orderFutureScope':
     'Kolejność obowiązuje w przyszłych treningach tego samego dnia i etapu programu.',
   'workout.orderThisSession': 'Tylko ten trening',
