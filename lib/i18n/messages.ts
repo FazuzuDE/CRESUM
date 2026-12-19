@@ -558,6 +558,20 @@ import lbProgress from './locales/lb/progress';
 import lbSharing from './locales/lb/sharing';
 import lbTechniqueContent from './locales/lb/technique-content';
 import lbWorkout from './locales/lb/workout';
+import mnCatalog from './locales/mn/catalog';
+import mnCommon from './locales/mn/common';
+import mnEditor from './locales/mn/editor';
+import mnEquipment from './locales/mn/equipment';
+import mnHistory from './locales/mn/history';
+import mnHome from './locales/mn/home';
+import mnLibrary from './locales/mn/library';
+import mnOnboarding from './locales/mn/onboarding';
+import mnProfile from './locales/mn/profile';
+import mnProgramTechnique from './locales/mn/program-technique';
+import mnProgress from './locales/mn/progress';
+import mnSharing from './locales/mn/sharing';
+import mnTechniqueContent from './locales/mn/technique-content';
+import mnWorkout from './locales/mn/workout';
 import kaCatalog from './locales/ka/catalog';
 import kaCommon from './locales/ka/common';
 import kaEditor from './locales/ka/editor';
@@ -1576,6 +1590,22 @@ const lb = {
   ...lbTechniqueContent,
   ...lbWorkout,
 };
+const mn = {
+  ...mnCatalog,
+  ...mnCommon,
+  ...mnEditor,
+  ...mnEquipment,
+  ...mnHistory,
+  ...mnHome,
+  ...mnLibrary,
+  ...mnOnboarding,
+  ...mnProfile,
+  ...mnProgramTechnique,
+  ...mnProgress,
+  ...mnSharing,
+  ...mnTechniqueContent,
+  ...mnWorkout,
+};
 const ka = {
   ...kaCatalog,
   ...kaCommon,
@@ -1790,6 +1820,7 @@ export const catalogs = {
   fil,
   eu,
   lb,
+  mn,
   ka,
   uz,
   ga,

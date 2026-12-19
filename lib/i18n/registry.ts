@@ -55,6 +55,12 @@ export const localeRegistry = {
     direction: 'ltr',
     released: false,
   },
+  mn: {
+    flag: '🇲🇳',
+    nativeName: 'Монгол хэл',
+    direction: 'ltr',
+    released: false,
+  },
   ur: { flag: '🇵🇰', nativeName: 'اردو', direction: 'rtl', released: false },
   th: { flag: '🇹🇭', nativeName: 'ไทย', direction: 'ltr', released: false },
   sv: {
@@ -206,6 +212,14 @@ export function resolveLocale(
       )
         continue;
       return 'az';
+    }
+    if (language === 'mn') {
+      const first = tag.toLowerCase().split('-')[1];
+      const script = /^[a-z]{4}$/.test(first ?? '') ? first : undefined;
+      // This catalog is Cyrillic, not traditional Mongolian script.
+      if ((script && script !== 'cyrl') || (!script && first === 'cn'))
+        continue;
+      return 'mn';
     }
     if (language === 'hy') {
       const explicitScript = tag.toLowerCase().split('-')[1];
