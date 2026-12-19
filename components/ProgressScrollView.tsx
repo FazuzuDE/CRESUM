@@ -12,6 +12,8 @@ import { AppScrollView } from './AppScrollView';
 import { metricTitle, type MetricData } from './MetricWidget';
 
 import { WidgetBoard, type Tile } from './WidgetBoard';
+import { RawProgressEditor } from './RawProgressEditor';
+import type { ProgressPeriodId } from '@/lib/progress-periods';
 import { WidgetEditor } from './HomeLayoutEditor';
 import { useProgressLayout } from './useHomeLayout';
 import { AppButton } from './AppButton';
@@ -26,17 +28,23 @@ type Props = {
   sections: (Tile & { id: string })[];
   contentContainerStyle?: StyleProp<ViewStyle>;
   editable?: boolean;
+  period?: ProgressPeriodId;
+  onPeriodChange?: (value: ProgressPeriodId) => void;
   data?: MetricData;
 };
 export function ProgressScrollView({
   sections,
   contentContainerStyle,
   editable,
+  period,
+  onPeriodChange,
   data,
 }: Props) {
   if (editable)
     return (
       <ProgressDashboard
+        period={period}
+        onPeriodChange={onPeriodChange}
         data={data}
         sections={sections}
         contentContainerStyle={contentContainerStyle}
@@ -56,6 +64,8 @@ export function ProgressScrollView({
 }
 
 function ProgressDashboard({
+  period,
+  onPeriodChange,
   sections,
   contentContainerStyle,
   data = { history: [], now: 0 },
@@ -147,6 +157,7 @@ function ProgressDashboard({
         />
       ) : (
         <WidgetBoard
+          rawHome={raw && 'progress'}
           data={data}
           layout={layout}
           tiles={tiles}
@@ -158,7 +169,23 @@ function ProgressDashboard({
           }
         />
       )}
-      {editing ? (
+      {editing && raw ? (
+        <RawProgressEditor
+          data={data}
+          tiles={tiles}
+          period={period}
+          onPeriodChange={onPeriodChange}
+          initial={layout}
+          focus={focusMetric}
+          reset={reset}
+          saving={prefs.saving}
+          error={prefs.saveError}
+          close={() => setEditing(false)}
+          save={async (next) => {
+            if (await prefs.save(next)) setEditing(false);
+          }}
+        />
+      ) : editing ? (
         <WidgetEditor
           data={data}
           focusMetric={focusMetric}

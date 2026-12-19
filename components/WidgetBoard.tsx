@@ -78,7 +78,7 @@ export function WidgetBoard<Id extends string>({
 }: {
   layout: WidgetLayout<Id>;
   tiles: Record<Id, Tile>;
-  rawHome?: boolean;
+  rawHome?: boolean | 'progress';
   data: MetricData;
   onEdit: (id?: Id | MetricId, anchor?: LayoutRectangle) => void;
   disabled: boolean;

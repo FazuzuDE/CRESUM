@@ -79,7 +79,25 @@ export function metricTitle(t: Translate, locale: AppLocale, spec: Metric) {
     ? catalogLabel(locale, 'exercise', ex.id, ex.name)
     : metricKind(t, spec.kind);
 }
+// Display compact names on featured cards. Search and accessibility keep the full library label.
+export function featuredTitle(
+  t: Translate,
+  exercise: string | undefined,
+  fallback: string,
+) {
+  switch (exercise) {
+    case 'barbell-bench-press':
+      return t('widget.bench');
+    case 'lat-pulldown':
+      return t('widget.pulldown');
+    case 'treadmill-running':
+      return t('widget.treadmill');
+    default:
+      return fallback;
+  }
+}
 export function windowTitle(t: Translate, p: MetricWindow) {
+  if (p === '8W') return t('progress.eightWeeks');
   return p === '4W' ? t('muscle.four') : t(`progress.period.${p}`);
 }
 // Prefer station images to individual pieces of equipment.
@@ -244,7 +262,7 @@ export function MetricWidget({
   spec: Metric;
   size?: WidgetSize;
   detailVisible?: boolean;
-  rawHome?: boolean | 'menu';
+  rawHome?: boolean | 'menu' | 'progress';
   frame?: { width: number; height: number };
   expanded?: boolean;
   onToggle?: () => void;
@@ -332,6 +350,7 @@ export function MetricWidget({
     .filter(Boolean)
     .join(' · ');
   const raw = rawHome && fixed && (small || size === 'medium');
+  const progress = rawHome === 'progress';
   const menu = rawHome === 'menu' && small;
   const scale = frame ? Math.min(frame.height / 178, 1.22) : 1;
   const trend = (
@@ -358,7 +377,9 @@ export function MetricWidget({
   );
   const artSize =
     raw && frame
-      ? frame.height * (small ? (menu ? 0.76 : 0.43) : 1)
+      ? progress && !small
+        ? Math.min(frame.height, frame.width * 0.49)
+        : frame.height * (small ? (menu ? 0.76 : 0.43) : 1)
       : frame
         ? Math.max(
             18,
@@ -396,6 +417,7 @@ export function MetricWidget({
       onPress={onToggle}
       style={({ pressed }) => [
         s.card,
+        progress && { backgroundColor: c.background },
         icon && s.icon,
         fixed && {
           height: frame.height,
@@ -414,7 +436,10 @@ export function MetricWidget({
           <View
             style={{
               position: 'absolute',
-              top: -spacing.xs,
+              top:
+                progress && !small
+                  ? (frame.height - artSize) / 2 - spacing.xs
+                  : -spacing.xs,
               end: small ? 0 : -spacing.xs,
               start: small ? 0 : undefined,
               alignItems: 'center',
@@ -469,12 +494,12 @@ export function MetricWidget({
                   s.name,
                   face,
                   {
-                    fontSize: (small ? 18 : 21) * scale,
-                    lineHeight: (small ? 25 : 33) * scale,
+                    fontSize: (small ? 18 : progress ? 27 : 21) * scale,
+                    lineHeight: (small ? 25 : progress ? 37 : 33) * scale,
                   },
                 ]}
               >
-                {title}
+                {progress ? featuredTitle(t, spec.exercise, title) : title}
               </Text>
             ) : null}
             <Text
@@ -495,7 +520,7 @@ export function MetricWidget({
               {current?.weightUnit ? (
                 <Text
                   style={{
-                    fontSize: (small ? 14 : 22) * scale,
+                    fontSize: (small ? 14 : progress ? 30 : 22) * scale,
                     color: c.textPrimary,
                   }}
                 >
