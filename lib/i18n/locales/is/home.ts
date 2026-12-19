@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'Sérsníða',
+  'home.duplicateWidget': 'Afrita',
+  'home.editScreen': 'Breyta skjá',
+  'home.thisWeek': 'Í þessari viku',
   'home.customizeProgress': 'Sérsníða framfarasýn',
   'home.widgetSize': 'Stærð viðmótshluta',
   'home.spaceBefore': 'Bil á undan viðmótshluta',

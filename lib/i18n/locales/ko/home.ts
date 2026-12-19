@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': '사용자화',
+  'home.duplicateWidget': '복제',
+  'home.editScreen': '화면 편집',
+  'home.thisWeek': '이번 주',
   'home.customizeProgress': '진행 상황 맞춤 설정',
   'home.widgetSize': '위젯 크기',
   'home.spaceBefore': '위젯 앞 여백',

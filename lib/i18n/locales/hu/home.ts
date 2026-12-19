@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'Testreszabás',
+  'home.duplicateWidget': 'Megkettőzés',
+  'home.editScreen': 'Képernyő szerkesztése',
+  'home.thisWeek': 'Ezen a héten',
   'home.customizeProgress': 'Haladás testreszabása',
   'home.widgetSize': 'Widget mérete',
   'home.spaceBefore': 'Hely a widget előtt',

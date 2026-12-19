@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'Upassen',
+  'home.duplicateWidget': 'Duplizéieren',
+  'home.editScreen': 'Bildschierm änneren',
+  'home.thisWeek': 'Dës Woch',
   'home.customizeProgress': 'Fortschrëtt personaliséieren',
   'home.widgetSize': 'Widgetgréisst',
   'home.spaceBefore': 'Ofstand virum Widget',

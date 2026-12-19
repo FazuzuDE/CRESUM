@@ -31,6 +31,7 @@ export function AppButton({
   checked,
   destructive = false,
   presentation = 'button',
+  neutralText = false,
   wordmark = false,
   swipeBack = false,
 }: {
@@ -51,6 +52,7 @@ export function AppButton({
   checked?: boolean;
   destructive?: boolean;
   presentation?: 'button' | 'row' | 'text' | 'choice' | 'settings';
+  neutralText?: boolean;
   wordmark?: boolean;
   swipeBack?: boolean;
 }) {
@@ -132,6 +134,7 @@ export function AppButton({
             choice && s.choiceTitle,
             presentation === 'text' && s.actionText,
             presentation === 'text' && !destructive && s.linkText,
+            neutralText && s.secondaryText,
             wordmark && s.wordmark,
           ]}
         >

@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'सानुकूलित करा',
+  'home.duplicateWidget': 'प्रत तयार करा',
+  'home.editScreen': 'स्क्रीन संपादित करा',
+  'home.thisWeek': 'या आठवड्यात',
   'home.customizeProgress': 'प्रगती विभाग सानुकूल करा',
   'home.widgetSize': 'विजेटचा आकार',
   'home.spaceBefore': 'विजेटपूर्वीची जागा',

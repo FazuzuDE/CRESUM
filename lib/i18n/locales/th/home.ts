@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'ปรับแต่ง',
+  'home.duplicateWidget': 'ทำสำเนา',
+  'home.editScreen': 'แก้ไขหน้าจอ',
+  'home.thisWeek': 'สัปดาห์นี้',
   'home.customizeProgress': 'ปรับแต่งหน้าความคืบหน้า',
   'home.widgetSize': 'ขนาดวิดเจ็ต',
   'home.spaceBefore': 'พื้นที่ว่างก่อนวิดเจ็ต',

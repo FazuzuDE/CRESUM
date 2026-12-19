@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'Sesuaikan',
+  'home.duplicateWidget': 'Duplikat',
+  'home.editScreen': 'Edit layar',
+  'home.thisWeek': 'Minggu ini',
   'home.customizeProgress': 'Sesuaikan kemajuan',
   'home.widgetSize': 'Ukuran widget',
   'home.spaceBefore': 'Ruang sebelum widget',

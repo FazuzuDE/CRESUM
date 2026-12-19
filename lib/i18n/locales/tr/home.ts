@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'Özelleştir',
+  'home.duplicateWidget': 'Çoğalt',
+  'home.editScreen': 'Ekranı düzenle',
+  'home.thisWeek': 'Bu hafta',
   'home.customizeProgress': 'İlerlemeyi özelleştir',
   'home.widgetSize': 'Widget boyutu',
   'home.spaceBefore': 'Widget öncesi boşluk',

@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'అనుకూలీకరించు',
+  'home.duplicateWidget': 'నకలు సృష్టించు',
+  'home.editScreen': 'స్క్రీన్‌ను సవరించు',
+  'home.thisWeek': 'ఈ వారం',
   'home.customizeProgress': 'పురోగతిని అనుకూలీకరించండి',
   'home.widgetSize': 'విడ్జెట్ పరిమాణం',
   'home.spaceBefore': 'విడ్జెట్ ముందు ఖాళీ',

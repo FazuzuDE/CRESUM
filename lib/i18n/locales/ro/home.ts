@@ -1,4 +1,8 @@
 export default {
+  'home.configureWidget': 'Personalizează',
+  'home.duplicateWidget': 'Duplică',
+  'home.editScreen': 'Editează ecranul',
+  'home.thisWeek': 'Săptămâna aceasta',
   'home.customizeProgress': 'Personalizează progresul',
   'home.widgetSize': 'Dimensiunea widgetului',
   'home.spaceBefore': 'Spațiu înaintea widgetului',
