@@ -1,0 +1,5 @@
+{
+  "ios": {
+    "NSCameraUsageDescription": "به CRESUM اجازه دهید کدهای QR برنامهٔ تمرینی را اسکن کند."
+  }
+}

@@ -22,6 +22,7 @@ import fil from './fil';
 import eu from './eu';
 import lb from './lb';
 import mn from './mn';
+import fa from './fa';
 import he from './he';
 import kk from './kk';
 import is from './is';
@@ -102,6 +103,7 @@ export const searchAliases: Record<AppLocale, SearchAliasCatalog> = {
   eu,
   lb,
   mn,
+  fa,
   he,
   kk,
   is,

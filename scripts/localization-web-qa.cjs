@@ -361,14 +361,17 @@ async function main() {
           slovenian ||
           bulgarian;
         const hebrew = locale === 'he';
-        const verifyRtlRoundTrip = ['te', 'ta', 'ur', 'he'].includes(locale);
+        const persian = locale === 'fa';
+        const verifyRtlRoundTrip = ['te', 'ta', 'ur', 'he', 'fa'].includes(
+          locale,
+        );
         const offlineWorkout =
           (verifyRtlRoundTrip && locale !== 'ur') || taiwan || regionalLocale;
         const context = await browser.newContext({
           viewport: { width, height: 850 },
           locale: caucasus
             ? deviceTag
-            : taiwan || regionalLocale
+            : taiwan || regionalLocale || persian
               ? formatLocaleTag(locale)
               : locale,
         });
@@ -386,7 +389,7 @@ async function main() {
         result.searchSynonym = synonym;
         const numberLocale = (value) => formatNumber(locale, value);
         const page = await context.newPage();
-        page.setDefaultTimeout(12000);
+        page.setDefaultTimeout(persian ? 30000 : 12000);
         page.on('pageerror', (error) => result.errors.push(error.message));
         await context.route('**/*', (route) => {
           const url = route.request().url();
@@ -801,18 +804,23 @@ async function main() {
           }
           if (verifyRtlRoundTrip || danish || czech || portuguese) {
             const expectDirection = async (dir) => {
-              await page.waitForFunction((expected) => {
-                const header = document.querySelector(
-                  '[data-testid="brand-header"]',
-                );
-                return (
-                  header && getComputedStyle(header).direction === expected
-                );
-              }, dir);
+              const header = page.getByTestId('brand-header');
+              await header.waitFor({ state: 'visible' });
+              await page.waitForFunction(
+                (expected) => {
+                  const node = document.querySelector(
+                    '[data-testid="brand-header"]',
+                  );
+                  return node && getComputedStyle(node).direction === expected;
+                },
+                dir,
+                { polling: 100 },
+              );
             };
             if (!expand) {
               await expectDirection('ltr');
-              const alternate = offlineWorkout && !hebrew ? 'ur' : 'en';
+              const alternate =
+                offlineWorkout && !hebrew && !persian ? 'ur' : 'en';
               if (!danish && !czech && !portuguese)
                 await selectLanguage('en', locale);
               if (portuguese) {
@@ -838,6 +846,7 @@ async function main() {
             }
             if (locale === 'ur') result.urduRtl = true;
             if (hebrew) result.hebrewRtl = true;
+            if (persian) result.persianRtl = true;
             if (locale === 'te') result.teluguLtr = true;
             if (locale === 'ta') result.tamilLtr = true;
           }
@@ -1030,7 +1039,7 @@ async function main() {
             day.setDate(
               day.getDate() + assignment.program.schedule[0][slotIndex].offset,
             );
-            if (irish) await page.clock.setSystemTime(day);
+            if (irish || persian) await page.clock.setSystemTime(day);
             else await page.clock.setFixedTime(day);
             await page.reload();
           };
@@ -2603,6 +2612,20 @@ async function main() {
                 .getByRole('heading', { name: formatted, exact: true })
                 .waitFor();
               result.hebrewCalendar = formatted;
+            }
+            if (persian) {
+              const formatted = formatDate(
+                'fa',
+                await page.evaluate(() => Date.now()),
+                {
+                  month: 'long',
+                  year: 'numeric',
+                },
+              );
+              await page
+                .getByRole('heading', { name: formatted, exact: true })
+                .waitFor();
+              result.persianGregorianCalendar = formatted;
             }
             if (kazakh) {
               const formatted = formatDate(

@@ -572,6 +572,20 @@ import mnProgress from './locales/mn/progress';
 import mnSharing from './locales/mn/sharing';
 import mnTechniqueContent from './locales/mn/technique-content';
 import mnWorkout from './locales/mn/workout';
+import faCatalog from './locales/fa/catalog';
+import faCommon from './locales/fa/common';
+import faEditor from './locales/fa/editor';
+import faEquipment from './locales/fa/equipment';
+import faHistory from './locales/fa/history';
+import faHome from './locales/fa/home';
+import faLibrary from './locales/fa/library';
+import faOnboarding from './locales/fa/onboarding';
+import faProfile from './locales/fa/profile';
+import faProgramTechnique from './locales/fa/program-technique';
+import faProgress from './locales/fa/progress';
+import faSharing from './locales/fa/sharing';
+import faTechniqueContent from './locales/fa/technique-content';
+import faWorkout from './locales/fa/workout';
 import kaCatalog from './locales/ka/catalog';
 import kaCommon from './locales/ka/common';
 import kaEditor from './locales/ka/editor';
@@ -1606,6 +1620,22 @@ const mn = {
   ...mnTechniqueContent,
   ...mnWorkout,
 };
+const fa = {
+  ...faCatalog,
+  ...faCommon,
+  ...faEditor,
+  ...faEquipment,
+  ...faHistory,
+  ...faHome,
+  ...faLibrary,
+  ...faOnboarding,
+  ...faProfile,
+  ...faProgramTechnique,
+  ...faProgress,
+  ...faSharing,
+  ...faTechniqueContent,
+  ...faWorkout,
+};
 const ka = {
   ...kaCatalog,
   ...kaCommon,
@@ -1821,6 +1851,7 @@ export const catalogs = {
   eu,
   lb,
   mn,
+  fa,
   ka,
   uz,
   ga,
