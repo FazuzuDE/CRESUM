@@ -2,7 +2,11 @@ import type { SearchAliasCatalog } from './types';
 
 export default {
   exercise: {
-    'vertical-leg-press': ['پرس عمودی پا', 'دستگاه پرس پا عمودی'],
+    'vertical-leg-press': [
+      'پرس عمودی پا',
+      'دستگاه پرس پا عمودی',
+      'پرس پا روی دستگاه عمودی',
+    ],
     'upright-stationary-bike': ['دوچرخه ثابت قائم', 'دوچرخه ثابت نشسته'],
     'elliptical-trainer': ['اسکی فضایی', 'الپتیکال باشگاهی', 'کراس ترینر'],
     'treadmill-running': ['دویدن رو تردمیل', 'دوی تردمیل'],
@@ -227,6 +231,9 @@ export default {
       'دیپ روی پارالل',
       'شنا پارالل',
       'دیپ با میله های موازی',
+      'میله‌های پارالل',
+      'پارالل',
+      'میله دیپ',
     ],
     'assisted-dip-machine': ['دیپ دستگاه کمک دار', 'پارالل کمکی دستگاه'],
     'barbell-back-squat': [
