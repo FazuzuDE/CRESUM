@@ -600,6 +600,20 @@ import neProgress from './locales/ne/progress';
 import neSharing from './locales/ne/sharing';
 import neTechniqueContent from './locales/ne/technique-content';
 import neWorkout from './locales/ne/workout';
+import amCatalog from './locales/am/catalog';
+import amCommon from './locales/am/common';
+import amEditor from './locales/am/editor';
+import amEquipment from './locales/am/equipment';
+import amHistory from './locales/am/history';
+import amHome from './locales/am/home';
+import amLibrary from './locales/am/library';
+import amOnboarding from './locales/am/onboarding';
+import amProfile from './locales/am/profile';
+import amProgramTechnique from './locales/am/program-technique';
+import amProgress from './locales/am/progress';
+import amSharing from './locales/am/sharing';
+import amTechniqueContent from './locales/am/technique-content';
+import amWorkout from './locales/am/workout';
 import kaCatalog from './locales/ka/catalog';
 import kaCommon from './locales/ka/common';
 import kaEditor from './locales/ka/editor';
@@ -1666,6 +1680,22 @@ const ne = {
   ...neTechniqueContent,
   ...neWorkout,
 };
+const am = {
+  ...amCatalog,
+  ...amCommon,
+  ...amEditor,
+  ...amEquipment,
+  ...amHistory,
+  ...amHome,
+  ...amLibrary,
+  ...amOnboarding,
+  ...amProfile,
+  ...amProgramTechnique,
+  ...amProgress,
+  ...amSharing,
+  ...amTechniqueContent,
+  ...amWorkout,
+};
 const ka = {
   ...kaCatalog,
   ...kaCommon,
@@ -1883,6 +1913,7 @@ export const catalogs = {
   mn,
   fa,
   ne,
+  am,
   ka,
   uz,
   ga,
