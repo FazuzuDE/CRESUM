@@ -29,7 +29,7 @@ jobs:
     # PR checks need time for the full suite and both Expo exports.
     timeout-minutes: >-
       ${{ (github.event_name == 'pull_request' ||
-      (github.event_name == 'push' && github.ref == 'refs/heads/develop')) && 60 || 25 }}
+      (github.event_name == 'push' && github.ref == 'refs/heads/develop')) && 90 || 25 }}
     env:
       CI: '1'
       EXPO_NO_TELEMETRY: '1'
