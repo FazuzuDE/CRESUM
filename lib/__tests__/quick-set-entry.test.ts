@@ -52,6 +52,22 @@ it.each(Object.keys(catalogs) as AppLocale[])(
   },
 );
 
+it('accepts the exact Amharic kilogram abbreviation and rejects other dotted units', () => {
+  const kg = catalogs.am['progress.kg'];
+  expect(parseQuickSets('60 ኪ.ግ. 10 8', exercise, 'am', kg, 2)).toEqual({
+    unit: 'kg',
+    sets: [
+      { weight: '60', reps: '10' },
+      { weight: '60', reps: '8' },
+    ],
+  });
+  for (const invalid of ['ኪ..ግ.', 'ኪ.ል.', 'k.g.']) {
+    expect(
+      parseQuickSets('60 ' + invalid + ' 10', exercise, 'am', kg, 2),
+    ).toBeUndefined();
+  }
+});
+
 it('accepts a straight keyboard quote for Hebrew kg without accepting unknown units', () => {
   const kg = catalogs.he['progress.kg'];
   const typed = parseQuickSets('60 ק"ג 10 8', exercise, 'he', kg, 2);

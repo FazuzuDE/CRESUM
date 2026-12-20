@@ -23,8 +23,9 @@ export function parseQuickSets(
   kgLabel: string,
   limit: number,
 ): QuickDraft | undefined {
+  // Some localized unit abbreviations contain internal periods (for example ኪ.ግ.).
   const match =
-    /^(?:(.+?)\s+)?(\d+(?:[.,]\d+)?)\s*([\p{L}\p{M}״"]+\.?)\s+(\d+(?:\s+\d+)*)$/u.exec(
+    /^(?:(.+?)\s+)?(\d+(?:[.,]\d+)?)\s*([\p{L}\p{M}״"]+(?:\.[\p{L}\p{M}״"]+)*\.?)\s+(\d+(?:\s+\d+)*)$/u.exec(
       normalizeInputDigits(line).trim(),
     );
   if (!match) return;
