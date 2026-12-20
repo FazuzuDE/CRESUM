@@ -78,6 +78,7 @@ export function displayNumberingSystem(locale: AppLocale) {
   if (locale === 'ar') return 'arab';
   if (locale === 'he') return 'latn';
   if (locale === 'ur' || locale === 'fa') return 'arabext';
+  if (locale === 'ne') return 'deva';
   if (locale === 'te') return 'telu';
   if (locale === 'ta') return 'tamldec';
 }
@@ -97,6 +98,7 @@ export function formatLocaleTag(locale: AppLocale) {
   if (locale === 'kk') return 'kk-KZ';
   if (locale === 'he') return 'he-IL';
   if (locale === 'fa') return 'fa-IR';
+  if (locale === 'ne') return 'ne-NP';
   if (locale === 'ca') return 'ca-ES';
   if (locale === 'ga') return 'ga-IE';
   if (locale === 'sq') return 'sq-AL';
@@ -186,7 +188,7 @@ export function formatDate(
     return formatIrishDateFallback(new Date(epochMs), options);
   return new Intl.DateTimeFormat(formatLocaleTag(locale), {
     numberingSystem: displayNumberingSystem(locale),
-    ...(locale === 'th' || locale === 'he' || locale === 'fa'
+    ...(locale === 'th' || locale === 'he' || locale === 'fa' || locale === 'ne'
       ? { calendar: 'gregory' }
       : {}),
     ...options,

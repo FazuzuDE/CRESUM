@@ -1383,3 +1383,17 @@ equipment catalog. Search for `لت سیم‌کش دست باز` with and withou
 half-space or an Arabic keyboard. Enter `۱۲٫۵` and `12.5`, complete a set,
 and verify History and Progress show the same weight. Repeat with larger
 text and check that mixed-direction exercise names and labels remain readable.
+
+## Nepali (नेपाली)
+
+CRESUM bundles the Devanagari Nepali catalog as `ne`, with Nepali (Nepal)
+number grouping and Gregorian workout dates. The picker follows `ne-NP`
+and `ne-Deva-NP`; an explicitly different script is not auto-selected.
+The numeric editor accepts both Devanagari and ASCII digits. Exercise,
+equipment, attachment and muscle aliases are available offline.
+
+Test the picker in System and manual modes, a `१२.५` kg entry, exact V-handle
+and wide-grip search results, dip station distinctions, and the localized
+camera permission before scanning a plan QR code. Check narrow layouts and
+large text on iOS and Android. Physical-device and independent linguistic
+acceptance remain pending; this package does not publish to either store.
