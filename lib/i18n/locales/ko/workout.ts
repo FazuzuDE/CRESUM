@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': '불규칙 간격',
+  'stack.marks': '중량판 표시',
+  'stack.deltas': '증가량',
+  'stack.sequence': '중량 순서',
+  'stack.add': '중량 추가',
+  'stack.undo': '실행 취소',
+  'stack.clear': '비우기',
+  'stack.save': '저장',
+  'stack.ruler': '눈금자',
   'raw.focus': '집중 모드',
   'raw.exercise': '운동',
   'raw.summary': '요약',

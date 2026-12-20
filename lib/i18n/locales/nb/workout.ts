@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Variable trinn',
+  'stack.marks': 'Vektplater',
+  'stack.deltas': 'Økninger',
+  'stack.sequence': 'Vektrekke',
+  'stack.add': 'Legg til vekt',
+  'stack.undo': 'Angre',
+  'stack.clear': 'Tøm',
+  'stack.save': 'Lagre',
+  'stack.ruler': 'Skala',
   'raw.focus': 'Fokusmodus',
   'raw.exercise': 'Øvelse',
   'raw.summary': 'Oversikt',

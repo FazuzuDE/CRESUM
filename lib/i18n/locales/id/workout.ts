@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Langkah bervariasi',
+  'stack.marks': 'Beban pada pelat',
+  'stack.deltas': 'Penambahan',
+  'stack.sequence': 'Urutan beban',
+  'stack.add': 'Tambah beban',
+  'stack.undo': 'Urungkan',
+  'stack.clear': 'Kosongkan',
+  'stack.save': 'Simpan',
+  'stack.ruler': 'Skala',
   'raw.focus': 'Mode fokus',
   'raw.exercise': 'Latihan',
   'raw.summary': 'Ringkasan',

@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'የተለያዩ ደረጃዎች',
+  'stack.marks': 'የሰሌዳ ክብደቶች',
+  'stack.deltas': 'ጭማሪዎች',
+  'stack.sequence': 'የክብደት ቅደም ተከተል',
+  'stack.add': 'ክብደት ጨምር',
+  'stack.undo': 'ቀልብስ',
+  'stack.clear': 'አጽዳ',
+  'stack.save': 'አስቀምጥ',
+  'stack.ruler': 'መለኪያ',
   'raw.focus': 'የትኩረት ሁነታ',
   'raw.exercise': 'እንቅስቃሴ',
   'raw.summary': 'ማጠቃለያ',

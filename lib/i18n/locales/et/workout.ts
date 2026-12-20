@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Muutuv samm',
+  'stack.marks': 'Plaatide raskused',
+  'stack.deltas': 'Juurdekasvud',
+  'stack.sequence': 'Raskuste jada',
+  'stack.add': 'Lisa raskus',
+  'stack.undo': 'Võta tagasi',
+  'stack.clear': 'Tühjenda',
+  'stack.save': 'Salvesta',
+  'stack.ruler': 'Skaala',
   'raw.focus': 'Keskendumisrežiim',
   'raw.exercise': 'Harjutus',
   'raw.summary': 'Kokku',

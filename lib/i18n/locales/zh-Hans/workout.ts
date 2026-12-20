@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': '不等间隔',
+  'stack.marks': '配重片刻度',
+  'stack.deltas': '增量',
+  'stack.sequence': '重量序列',
+  'stack.add': '添加重量',
+  'stack.undo': '撤销',
+  'stack.clear': '清空',
+  'stack.save': '保存',
+  'stack.ruler': '标尺',
   'raw.focus': '专注模式',
   'raw.exercise': '动作',
   'raw.summary': '汇总',

@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Vaihtelevat askeleet',
+  'stack.marks': 'Levyjen painot',
+  'stack.deltas': 'Lisäykset',
+  'stack.sequence': 'Painosarja',
+  'stack.add': 'Lisää paino',
+  'stack.undo': 'Kumoa',
+  'stack.clear': 'Tyhjennä',
+  'stack.save': 'Tallenna',
+  'stack.ruler': 'Asteikko',
   'raw.focus': 'Keskittymistila',
   'raw.exercise': 'Liike',
   'raw.summary': 'Kooste',

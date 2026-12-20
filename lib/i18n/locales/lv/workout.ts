@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Mainīgs solis',
+  'stack.marks': 'Plākšņu svars',
+  'stack.deltas': 'Pieaugumi',
+  'stack.sequence': 'Svaru secība',
+  'stack.add': 'Pievienot svaru',
+  'stack.undo': 'Atsaukt',
+  'stack.clear': 'Notīrīt',
+  'stack.save': 'Saglabāt',
+  'stack.ruler': 'Skala',
   'raw.focus': 'Fokusa režīms',
   'raw.exercise': 'Vingrinājums',
   'raw.summary': 'Kopsavilkums',

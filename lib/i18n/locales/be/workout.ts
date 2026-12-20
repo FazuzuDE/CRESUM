@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Нераўнамерна',
+  'stack.marks': 'Вага на плітах',
+  'stack.deltas': 'Прыбаўкі',
+  'stack.sequence': 'Паслядоўнасць вагі',
+  'stack.add': 'Дадаць вагу',
+  'stack.undo': 'Адмяніць',
+  'stack.clear': 'Ачысціць',
+  'stack.save': 'Захаваць',
+  'stack.ruler': 'Лінейка',
   'raw.focus': 'Рэжым засяроджвання',
   'raw.exercise': 'Практыкаванне',
   'raw.summary': 'Вынік',

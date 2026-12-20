@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'अलग-अलग अंतर',
+  'stack.marks': 'प्लेटों के वज़न',
+  'stack.deltas': 'बढ़ोतरी',
+  'stack.sequence': 'वज़नों का क्रम',
+  'stack.add': 'वज़न जोड़ें',
+  'stack.undo': 'पूर्ववत करें',
+  'stack.clear': 'साफ़ करें',
+  'stack.save': 'सहेजें',
+  'stack.ruler': 'पैमाना',
   'raw.focus': 'फ़ोकस मोड',
   'raw.exercise': 'व्यायाम',
   'raw.summary': 'सारांश',

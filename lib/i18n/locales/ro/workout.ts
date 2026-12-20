@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Pași variabili',
+  'stack.marks': 'Greutăți pe plăci',
+  'stack.deltas': 'Creșteri',
+  'stack.sequence': 'Șir de greutăți',
+  'stack.add': 'Adaugă greutate',
+  'stack.undo': 'Anulează',
+  'stack.clear': 'Golește',
+  'stack.save': 'Salvează',
+  'stack.ruler': 'Scară',
   'raw.focus': 'Mod concentrare',
   'raw.exercise': 'Exercițiu',
   'raw.summary': 'Sumar',

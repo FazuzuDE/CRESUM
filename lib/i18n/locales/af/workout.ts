@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Wisselende stappe',
+  'stack.marks': 'Plaatgewigte',
+  'stack.deltas': 'Verhogings',
+  'stack.sequence': 'Gewigreeks',
+  'stack.add': 'Voeg gewig by',
+  'stack.undo': 'Ontdoen',
+  'stack.clear': 'Maak skoon',
+  'stack.save': 'Stoor',
+  'stack.ruler': 'Skaal',
   'raw.focus': 'Fokusmodus',
   'raw.exercise': 'Oefening',
   'raw.summary': 'Oorsig',

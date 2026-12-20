@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Değişken adım',
+  'stack.marks': 'Plaka ağırlıkları',
+  'stack.deltas': 'Artışlar',
+  'stack.sequence': 'Ağırlık dizisi',
+  'stack.add': 'Ağırlık ekle',
+  'stack.undo': 'Geri al',
+  'stack.clear': 'Temizle',
+  'stack.save': 'Kaydet',
+  'stack.ruler': 'Ölçek',
   'raw.focus': 'Odak modu',
   'raw.exercise': 'Egzersiz',
   'raw.summary': 'Özet',

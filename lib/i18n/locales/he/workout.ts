@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'מרווחים משתנים',
+  'stack.marks': 'משקלי הלוחות',
+  'stack.deltas': 'תוספות',
+  'stack.sequence': 'רצף משקלים',
+  'stack.add': 'הוספת משקל',
+  'stack.undo': 'ביטול הפעולה',
+  'stack.clear': 'ניקוי',
+  'stack.save': 'שמירה',
+  'stack.ruler': 'סרגל',
   'raw.focus': 'מצב ריכוז',
   'raw.exercise': 'תרגיל',
   'raw.summary': 'סיכום',

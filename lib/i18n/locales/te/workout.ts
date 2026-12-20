@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'వేర్వేరు దశలు',
+  'stack.marks': 'ప్లేట్ల బరువులు',
+  'stack.deltas': 'పెంపులు',
+  'stack.sequence': 'బరువుల వరుస',
+  'stack.add': 'బరువు జోడించు',
+  'stack.undo': 'రద్దు చేయి',
+  'stack.clear': 'తుడిచివేయి',
+  'stack.save': 'సేవ్ చేయి',
+  'stack.ruler': 'కొలమానం',
   'raw.focus': 'ఫోకస్ మోడ్',
   'raw.exercise': 'వ్యాయామం',
   'raw.summary': 'సారాంశం',

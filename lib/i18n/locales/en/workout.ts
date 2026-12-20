@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Uneven steps',
+  'stack.marks': 'Plate weights',
+  'stack.deltas': 'Increments',
+  'stack.sequence': 'Weight sequence',
+  'stack.add': 'Add weight',
+  'stack.undo': 'Undo',
+  'stack.clear': 'Clear',
+  'stack.save': 'Save',
+  'stack.ruler': 'Ruler',
   'raw.focus': 'Focus mode',
   'raw.exercise': 'Exercise',
   'raw.summary': 'Summary',

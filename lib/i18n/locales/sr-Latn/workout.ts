@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Različiti koraci',
+  'stack.marks': 'Težine ploča',
+  'stack.deltas': 'Povećanja',
+  'stack.sequence': 'Niz težina',
+  'stack.add': 'Dodaj težinu',
+  'stack.undo': 'Opozovi',
+  'stack.clear': 'Očisti',
+  'stack.save': 'Sačuvaj',
+  'stack.ruler': 'Skala',
   'raw.focus': 'Režim fokusa',
   'raw.exercise': 'Vežba',
   'raw.summary': 'Pregled',

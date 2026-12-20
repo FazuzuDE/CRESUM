@@ -12322,5 +12322,93 @@
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:presentationStyle/JsxAttributes",
     "kind": "internal",
     "reason": "Internal library scope, identifier, icon name or React Native property."
+  },
+  {
+    "file": "lib/plate-chain.ts",
+    "line": 131,
+    "text": "cresum_plate_chains_v1",
+    "context": "StringLiteral/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "Local storage key for exercise weight templates."
+  },
+  {
+    "file": "lib/plate-chain.ts",
+    "line": 150,
+    "text": "Invalid plate templates",
+    "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "Internal template decoder failure. The screen provides translated feedback."
+  },
+  {
+    "file": "lib/plate-chain.ts",
+    "line": 165,
+    "text": "Invalid plate chain",
+    "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "Internal storage guard. The editor displays localized feedback."
+  },
+  {
+    "file": "components/PlateChainSheet.tsx",
+    "line": 82,
+    "text": "increment",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/ArrayLiteralExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Native adjustable control action name."
+  },
+  {
+    "file": "components/PlateChainSheet.tsx",
+    "line": 82,
+    "text": "decrement",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/ArrayLiteralExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Native adjustable control action name."
+  },
+  {
+    "file": "components/PlateChainSheet.tsx",
+    "line": 144,
+    "text": "entry.increaseWeight",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:accessibilityLabel",
+    "kind": "internal",
+    "reason": "Translated weight control label key."
+  },
+  {
+    "file": "components/PlateChainSheet.tsx",
+    "line": 144,
+    "text": "entry.decreaseWeight",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxAttribute:accessibilityLabel",
+    "kind": "internal",
+    "reason": "Translated weight control label key."
+  },
+  {
+    "file": "components/PlateChainSheet.tsx",
+    "line": 223,
+    "text": "erase",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAccessExpression/CallExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Local keypad command rendered as a backspace glyph with a localized accessibility label."
+  },
+  {
+    "file": "components/PlateChainSheet.tsx",
+    "line": 431,
+    "text": "stack.marks",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Translation key for the manual weight sheet."
+  },
+  {
+    "file": "components/PlateChainSheet.tsx",
+    "line": 431,
+    "text": "stack.deltas",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Translation key for the manual increment sheet."
+  },
+  {
+    "file": "components/PlateChainSheet.tsx",
+    "line": 640,
+    "text": "tabular-nums",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:fontVariant/ObjectLiteralExpression/PropertyAssignment:large",
+    "kind": "internal",
+    "reason": "React Native font variant for fixed-width digits."
   }
 ]

@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Breytileg skref',
+  'stack.marks': 'Þyngd platna',
+  'stack.deltas': 'Hækkanir',
+  'stack.sequence': 'Þyngdaröð',
+  'stack.add': 'Bæta við þyngd',
+  'stack.undo': 'Afturkalla',
+  'stack.clear': 'Hreinsa',
+  'stack.save': 'Vista',
+  'stack.ruler': 'Kvarði',
   'raw.focus': 'Einbeitingarhamur',
   'raw.exercise': 'Æfing',
   'raw.summary': 'Yfirlit',

@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Kintamas žingsnis',
+  'stack.marks': 'Plokščių svoriai',
+  'stack.deltas': 'Prieaugiai',
+  'stack.sequence': 'Svorių seka',
+  'stack.add': 'Pridėti svorį',
+  'stack.undo': 'Atšaukti',
+  'stack.clear': 'Išvalyti',
+  'stack.save': 'Išsaugoti',
+  'stack.ruler': 'Skalė',
   'raw.focus': 'Susikaupimo režimas',
   'raw.exercise': 'Pratimas',
   'raw.summary': 'Suvestinė',

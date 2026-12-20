@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Zmienne kroki',
+  'stack.marks': 'Ciężary na płytkach',
+  'stack.deltas': 'Przyrosty',
+  'stack.sequence': 'Kolejność ciężarów',
+  'stack.add': 'Dodaj ciężar',
+  'stack.undo': 'Cofnij',
+  'stack.clear': 'Wyczyść',
+  'stack.save': 'Zapisz',
+  'stack.ruler': 'Podziałka',
   'raw.focus': 'Tryb skupienia',
   'raw.exercise': 'Ćwiczenie',
   'raw.summary': 'Podsumowanie',

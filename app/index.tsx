@@ -1,3 +1,4 @@
+import type { WeightStep } from '@/lib/plate-chain';
 import { clearWorkoutPhotos } from '@/components/WorkoutCover';
 import { useRawFace } from '@/components/RawPerformance';
 import { AnnualWrapped, wrappedTitle } from '@/components/AnnualWrapped';
@@ -736,7 +737,7 @@ function AppContent({
   const [focusSession, setFocusSession] = useState<string>();
   const [increments, setIncrements] = useState<{
     sessionId: string;
-    values: Record<string, number>;
+    values: Record<string, WeightStep>;
   }>();
   const activeSessionId = data.activeWorkout?.id;
   const focusedWorkout =

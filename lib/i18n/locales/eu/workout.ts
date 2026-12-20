@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Urrats aldakorrak',
+  'stack.marks': 'Plaken pisuak',
+  'stack.deltas': 'Gehikuntzak',
+  'stack.sequence': 'Pisuen segida',
+  'stack.add': 'Gehitu pisua',
+  'stack.undo': 'Desegin',
+  'stack.clear': 'Garbitu',
+  'stack.save': 'Gorde',
+  'stack.ruler': 'Eskala',
   'raw.focus': 'Kontzentrazio modua',
   'raw.exercise': 'Ariketa',
   'raw.summary': 'Laburpena',

@@ -1,5 +1,19 @@
 # CRESUM Design System v1.0
 
+## 2026-12-21 — Raw Performance V2 plate chains (V11)
+
+The [approved Russian interaction reference](../prototypes/sets-v11/index.html)
+covers the set plan, machine picker, interval builder, help and plate list.
+Use the repo fonts and artwork after npm ci. Open the file with the fragment
+`#chain` for direct access. This is a standalone design fixture outside Metro.
+It does not represent shipping coverage of every screen.
+
+For manual entry use a dedicated sheet. Keep the 0.05-unit ruler and
+0.01-unit decimal pad in the same footprint, without a system keyboard.
+Keep the next calculation and actions outside the scrolling chain. Highlight
+the newest weight and show its delta in increments mode. Use the handle or
+header for downward dismissal, preserving horizontal ruler tracking.
+
 ## 2026-12-19 — Raw Performance V2 library
 
 Step 5.1 uses the three approved views at 398 × 920. Show the wordmark,

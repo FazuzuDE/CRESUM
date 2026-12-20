@@ -968,6 +968,33 @@ it('preserves logged sets and the rest deadline across theme switches and relaun
     await act(async () => pressable('Summary').props.onPress());
     expect(button('Focus mode').props.checked).toBe(true);
     expect(button('Add exercise')).toBeDefined();
+    await act(async () => pressable('Uneven steps').props.onPress());
+    await act(async () =>
+      view!.root
+        .findAll(isPressable)
+        .filter((node: any) => node.props.accessibilityLabel === 'Increments')
+        .at(-1)
+        .props.onPress(),
+    );
+    await act(async () =>
+      view!.root
+        .findAll(isPressable)
+        .filter((node: any) => node.props.accessibilityLabel === 'Increments')
+        .at(-1)
+        .props.onPress(),
+    );
+    await act(async () => pressable('Add weight').props.onPress());
+    expect(button('Save').props.disabled).toBe(true);
+    await act(async () => pressable('Add weight').props.onPress());
+    await act(async () => pressable('Undo').props.onPress());
+    await act(async () => pressable('Add weight').props.onPress());
+    await act(async () => button('Save').props.onPress());
+    expect(workout()).toEqual(before);
+    await act(async () => button('Save').props.onPress());
+    expect(workout()).toEqual(before);
+    expect(
+      Object.values(view!.root.findByType(Workout).props.weightSteps),
+    ).toContainEqual([900, 1400]);
     await act(async () => pressable('Step · 1.25 kg').props.onPress());
     expect(workout()).toEqual(before);
     await act(async () => pressable('Summary').props.onPress());

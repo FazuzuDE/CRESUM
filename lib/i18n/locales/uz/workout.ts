@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Turli qadamlar',
+  'stack.marks': 'Plita ogʻirliklari',
+  'stack.deltas': 'Qoʻshimchalar',
+  'stack.sequence': 'Ogʻirliklar ketma-ketligi',
+  'stack.add': 'Ogʻirlik qoʻshish',
+  'stack.undo': 'Bekor qilish',
+  'stack.clear': 'Tozalash',
+  'stack.save': 'Saqlash',
+  'stack.ruler': 'Shkala',
   'raw.focus': 'Diqqat rejimi',
   'raw.exercise': 'Mashq',
   'raw.summary': 'Xulosa',

@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'बदलते अंतर',
+  'stack.marks': 'प्लेटची वजने',
+  'stack.deltas': 'वाढ',
+  'stack.sequence': 'वजनांचा क्रम',
+  'stack.add': 'वजन जोडा',
+  'stack.undo': 'पूर्ववत करा',
+  'stack.clear': 'साफ करा',
+  'stack.save': 'जतन करा',
+  'stack.ruler': 'मापनपट्टी',
   'raw.focus': 'फोकस मोड',
   'raw.exercise': 'व्यायाम',
   'raw.summary': 'सारांश',

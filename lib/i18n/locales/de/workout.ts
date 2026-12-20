@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Variable Schritte',
+  'stack.marks': 'Plattengewichte',
+  'stack.deltas': 'Zunahmen',
+  'stack.sequence': 'Gewichtsfolge',
+  'stack.add': 'Gewicht hinzufügen',
+  'stack.undo': 'Rückgängig',
+  'stack.clear': 'Leeren',
+  'stack.save': 'Speichern',
+  'stack.ruler': 'Skala',
   'raw.focus': 'Fokusmodus',
   'raw.exercise': 'Übung',
   'raw.summary': 'Gesamt',

@@ -1,5 +1,13 @@
 # CRESUM Decision Log
 
+## 2026-12-21 — Raw Performance V2 plate chains (V11)
+
+Approved the V11 sets reference. Replace keyboard-dependent multiline
+plate entry with an isolated draft, a ruler or built-in decimal pad,
+a scrollable sequence and undo. Use the same interaction for direct
+weights and increments. The active workout integration is separate
+from the full plan builder. Device acceptance remains open.
+
 ## 2026-12-19 — Exercise library and system warm-ups
 
 Following Progress #571, deliver the approved Raw library discovery views

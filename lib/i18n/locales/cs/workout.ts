@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Různé kroky',
+  'stack.marks': 'Hmotnosti desek',
+  'stack.deltas': 'Přírůstky',
+  'stack.sequence': 'Řada závaží',
+  'stack.add': 'Přidat váhu',
+  'stack.undo': 'Zpět',
+  'stack.clear': 'Vymazat',
+  'stack.save': 'Uložit',
+  'stack.ruler': 'Stupnice',
   'raw.focus': 'Režim soustředění',
   'raw.exercise': 'Cvik',
   'raw.summary': 'Souhrn',

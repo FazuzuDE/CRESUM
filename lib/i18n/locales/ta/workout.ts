@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'மாறும் படிகள்',
+  'stack.marks': 'தகடுகளின் எடைகள்',
+  'stack.deltas': 'அதிகரிப்புகள்',
+  'stack.sequence': 'எடைகளின் வரிசை',
+  'stack.add': 'எடை சேர்',
+  'stack.undo': 'செயலைத் திரும்பப் பெறு',
+  'stack.clear': 'அழி',
+  'stack.save': 'சேமி',
+  'stack.ruler': 'அளவுகோல்',
   'raw.focus': 'கவனப் பயன்முறை',
   'raw.exercise': 'பயிற்சி',
   'raw.summary': 'சுருக்கம்',

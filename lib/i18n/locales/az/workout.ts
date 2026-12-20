@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Dəyişən addım',
+  'stack.marks': 'Plitə çəkiləri',
+  'stack.deltas': 'Artımlar',
+  'stack.sequence': 'Çəki sırası',
+  'stack.add': 'Çəki əlavə et',
+  'stack.undo': 'Geri al',
+  'stack.clear': 'Təmizlə',
+  'stack.save': 'Saxla',
+  'stack.ruler': 'Şkala',
   'raw.focus': 'Fokus rejimi',
   'raw.exercise': 'Hərəkət',
   'raw.summary': 'Yekun',

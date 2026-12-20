@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'ขั้นไม่เท่ากัน',
+  'stack.marks': 'น้ำหนักบนแผ่น',
+  'stack.deltas': 'น้ำหนักที่เพิ่ม',
+  'stack.sequence': 'ลำดับน้ำหนัก',
+  'stack.add': 'เพิ่มน้ำหนัก',
+  'stack.undo': 'เลิกทำ',
+  'stack.clear': 'ล้าง',
+  'stack.save': 'บันทึก',
+  'stack.ruler': 'สเกล',
   'raw.focus': 'โหมดโฟกัส',
   'raw.exercise': 'ท่าฝึก',
   'raw.summary': 'สรุป',

@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Wisselende stappen',
+  'stack.marks': 'Plaatgewichten',
+  'stack.deltas': 'Verhogingen',
+  'stack.sequence': 'Gewichtsreeks',
+  'stack.add': 'Gewicht toevoegen',
+  'stack.undo': 'Ongedaan maken',
+  'stack.clear': 'Wissen',
+  'stack.save': 'Opslaan',
+  'stack.ruler': 'Schaal',
   'raw.focus': 'Focusmodus',
   'raw.exercise': 'Oefening',
   'raw.summary': 'Overzicht',
