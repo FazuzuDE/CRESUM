@@ -1397,3 +1397,10 @@ and wide-grip search results, dip station distinctions, and the localized
 camera permission before scanning a plan QR code. Check narrow layouts and
 large text on iOS and Android. Physical-device and independent linguistic
 acceptance remain pending; this package does not publish to either store.
+
+## Amharic (አማርኛ)
+
+CRESUM bundles Amharic as `am` and uses `am-ET` formatting with Latin digits
+and the Gregorian calendar. An explicit non-Ethiopic script is not auto-selected.
+The package includes the interface, exercise technique, offline catalog and search,
+and the iOS workout-plan camera permission.
