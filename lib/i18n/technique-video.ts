@@ -44,6 +44,7 @@ export const techniqueVideoLabel = {
   lb: 'Video zur Ausféierung vun der Übung',
   mn: 'Дасгалын гүйцэтгэлийн бичлэг',
   he: 'סרטון טכניקת התרגיל',
+  fa: 'ویدیوی نحوهٔ اجرای حرکت',
   kk: 'Жаттығуды орындау техникасының бейнесі',
   is: 'Myndskeið um framkvæmd æfingar',
   be: 'Відэа з тэхнікай практыкавання',

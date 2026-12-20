@@ -2,7 +2,7 @@
   "expo": {
     "name": "CRESUM",
     "slug": "cresum",
-    "version": "0.5.72",
+    "version": "0.5.73",
     "orientation": "portrait",
     "scheme": ["cresum", "fitflow"],
     "userInterfaceStyle": "automatic",
@@ -75,6 +75,7 @@
       "eu": "./lib/i18n/locales/eu/native.json",
       "lb": "./lib/i18n/locales/lb/native.json",
       "mn": "./lib/i18n/locales/mn/native.json",
+      "fa": "./lib/i18n/locales/fa/native.json",
       "he": "./lib/i18n/locales/he/native.json",
       "kk": "./lib/i18n/locales/kk/native.json",
       "be": "./lib/i18n/locales/be/native.json",

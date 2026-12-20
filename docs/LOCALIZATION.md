@@ -1369,3 +1369,17 @@ Check language reselection after relaunch, enlarged text, offline workout entry
 and history, equipment and exercise lookup, and calendar month names.
 Physical iOS/Android and independent language review are separate from CI
 and browser checks. Store listings are not in scope.
+
+## Iranian Persian (فارسی)
+
+The `fa` catalog uses Iranian Persian and right-to-left layout. System mode
+recognizes `fa`, `fa-IR` and `fa-Arab-IR`, without selecting Iranian Persian
+for Afghan Dari. Formatting uses Persian digits and an explicit Gregorian
+calendar. Stored workout data and date grouping are unchanged.
+
+On both physical platforms, verify language selection and restart, mirrored
+controls, accessible navigation, the camera prompt, and the exercise and
+equipment catalog. Search for `لت سیم‌کش دست باز` with and without the
+half-space or an Arabic keyboard. Enter `۱۲٫۵` and `12.5`, complete a set,
+and verify History and Progress show the same weight. Repeat with larger
+text and check that mixed-direction exercise names and labels remain readable.
