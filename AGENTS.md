@@ -8,6 +8,9 @@ CRESUM is a commercial React Native + Expo + TypeScript fitness tracker focused 
 
 On a new chat/account/environment, read `docs/START_HERE.md` and revalidate its
 dated snapshot against current refs and PRs. Do not treat snapshot statuses as live.
+Before transferring work to another account, refresh the dated checkpoint linked
+from START_HERE, preserve older snapshots, and separate merged code and CI from
+device acceptance, store releases, and unpublished or private artifacts.
 
 Before UI work, read `docs/DESIGN_SYSTEM.md`.
 Before product/feature work, read `docs/PRODUCT.md` and `docs/ROADMAP.md`.
