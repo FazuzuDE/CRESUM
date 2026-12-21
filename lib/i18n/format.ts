@@ -66,6 +66,7 @@ import {
   needsAzerbaijaniDateFallback,
   needsAzerbaijaniNumberFallback,
 } from './azerbaijani-formats';
+import { formatLaoDate, formatLaoNumber } from './lao-formats';
 import type { AppLocale } from './registry';
 import type { WorkoutSession } from '../workout-model';
 import {
@@ -82,6 +83,7 @@ export function displayNumberingSystem(locale: AppLocale) {
   if (locale === 'am') return 'latn';
   if (locale === 'km') return 'khmr';
   if (locale === 'my') return 'mymr';
+  if (locale === 'lo') return 'latn';
   if (locale === 'te') return 'telu';
   if (locale === 'ta') return 'tamldec';
 }
@@ -105,6 +107,7 @@ export function formatLocaleTag(locale: AppLocale) {
   if (locale === 'am') return 'am-ET';
   if (locale === 'km') return 'km-KH';
   if (locale === 'my') return 'my-MM';
+  if (locale === 'lo') return 'lo-LA';
   if (locale === 'ca') return 'ca-ES';
   if (locale === 'ga') return 'ga-IE';
   if (locale === 'sq') return 'sq-AL';
@@ -176,6 +179,7 @@ export function formatNumber(
   options?: Intl.NumberFormatOptions,
 ): string {
   if (locale === 'km') return formatKhmerNumber(value, options);
+  if (locale === 'lo') return formatLaoNumber(value, options);
   if (locale === 'lb' && needsLuxembourgishNumberFallback())
     return formatLuxembourgishNumberFallback(value, options);
   if (locale === 'eu' && needsBasqueNumberFallback())
@@ -206,6 +210,7 @@ export function formatDate(
   epochMs: number,
   options?: Intl.DateTimeFormatOptions,
 ): string {
+  if (locale === 'lo') return formatLaoDate(epochMs, options);
   if (locale === 'lb' && needsLuxembourgishDateFallback())
     return formatLuxembourgishDateFallback(new Date(epochMs), options);
   if (locale === 'eu' && needsBasqueDateFallback())
@@ -298,6 +303,9 @@ export function normalizeInputDigits(raw: string): string {
     )
     .replace(/[\u1040-\u1049]/g, (digit) =>
       String(digit.charCodeAt(0) - 0x1040),
+    )
+    .replace(/[\u0ed0-\u0ed9]/g, (digit) =>
+      String(digit.charCodeAt(0) - 0x0ed0),
     )
     .replace(/\uff0e/g, '.')
     .replace(/\uff0c/g, ',')

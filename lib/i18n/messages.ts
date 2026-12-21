@@ -642,6 +642,20 @@ import myProgress from './locales/my/progress';
 import mySharing from './locales/my/sharing';
 import myTechniqueContent from './locales/my/technique-content';
 import myWorkout from './locales/my/workout';
+import loCatalog from './locales/lo/catalog';
+import loCommon from './locales/lo/common';
+import loEditor from './locales/lo/editor';
+import loEquipment from './locales/lo/equipment';
+import loHistory from './locales/lo/history';
+import loHome from './locales/lo/home';
+import loLibrary from './locales/lo/library';
+import loOnboarding from './locales/lo/onboarding';
+import loProfile from './locales/lo/profile';
+import loProgramTechnique from './locales/lo/program-technique';
+import loProgress from './locales/lo/progress';
+import loSharing from './locales/lo/sharing';
+import loTechniqueContent from './locales/lo/technique-content';
+import loWorkout from './locales/lo/workout';
 import kaCatalog from './locales/ka/catalog';
 import kaCommon from './locales/ka/common';
 import kaEditor from './locales/ka/editor';
@@ -1756,6 +1770,22 @@ const my = {
   ...myTechniqueContent,
   ...myWorkout,
 };
+const lo = {
+  ...loCatalog,
+  ...loCommon,
+  ...loEditor,
+  ...loEquipment,
+  ...loHistory,
+  ...loHome,
+  ...loLibrary,
+  ...loOnboarding,
+  ...loProfile,
+  ...loProgramTechnique,
+  ...loProgress,
+  ...loSharing,
+  ...loTechniqueContent,
+  ...loWorkout,
+};
 const ka = {
   ...kaCatalog,
   ...kaCommon,
@@ -1976,6 +2006,7 @@ export const catalogs = {
   am,
   km,
   my,
+  lo,
   ka,
   uz,
   ga,
