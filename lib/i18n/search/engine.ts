@@ -111,6 +111,11 @@ function forms(value: string): string[] {
     /(\p{Script=Thai}) +(?=\p{Script=Thai})/gu,
     '$1',
   );
+  // Khmer may use spaces or zero-width word breaks; retain vowel marks.
+  const khmerJoined = folded.replace(
+    /(\p{Script=Khmer}) +(?=\p{Script=Khmer})/gu,
+    '$1',
+  );
   // Fold optional spaces and join controls in Telugu compound search terms.
   const teluguJoined = folded.replace(
     /(\p{Script=Telugu}) +(?=\p{Script=Telugu})/gu,
@@ -138,6 +143,7 @@ function forms(value: string): string[] {
       romanize(folded),
       german,
       thaiJoined,
+      khmerJoined,
       teluguJoined,
       tamilJoined,
       presentation,
