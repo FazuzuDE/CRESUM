@@ -44,6 +44,7 @@ import {
   normalizedEntry,
   repOptions,
   weightOptions,
+  stepWindow,
   type SetValues,
 } from '@/lib/set-entry';
 import type {
@@ -217,6 +218,7 @@ export function SetEntrySheet({
           reps: formatEntryNumber(locale, value.reps),
           other: formatEntryNumber(locale, value.otherSideReps),
         });
+  const fixed = typeof weightStep === 'number' ? weightStep : undefined;
   const [columns, setColumns] = useState(() => {
     const initial = normalizedEntry(draft);
     return keys.map((key) => [
@@ -224,7 +226,9 @@ export function SetEntrySheet({
       ...(key === 'weight'
         ? typeof step !== 'number'
           ? chainOptions(step, initial.weight)
-          : weightOptions(initial.weight, step, unit === 'lb' ? 1100 : 500)
+          : fixed
+            ? stepWindow(initial.weight, fixed)
+            : weightOptions(initial.weight, step, unit === 'lb' ? 1100 : 500)
         : repOptions(initial[key]!)),
     ]);
   });
@@ -245,7 +249,11 @@ export function SetEntrySheet({
     setColumns((current) =>
       current.map((column, index) => {
         const value = values[keys[index]];
-        if (value === undefined || column.includes(value)) return column;
+        if (value === undefined) return column;
+        if (column.includes(value) && (index || !fixed || value !== '0'))
+          return column;
+        if (!index && fixed)
+          return [...(value ? [] : ['']), ...stepWindow(value, fixed)];
         return [...column, value].sort((a, b) =>
           a === '' ? -1 : b === '' ? 1 : Number(a) - Number(b),
         );
@@ -502,8 +510,23 @@ export function SetEntrySheet({
                         !busy &&
                         keys[component] &&
                         columns[component][row] !== undefined
-                      )
-                        change(keys[component], columns[component][row]);
+                      ) {
+                        const next = columns[component][row];
+                        change(keys[component], next);
+                        if (
+                          component === 0 &&
+                          fixed &&
+                          next &&
+                          (next === '0' ||
+                            row >= columns[0].length - 5 ||
+                            (row < 5 && Number(columns[0][0]) > 0))
+                        ) {
+                          setColumns((current) => [
+                            stepWindow(next, fixed),
+                            ...current.slice(1),
+                          ]);
+                        }
+                      }
                     }}
                   />
                 </View>

@@ -1,5 +1,17 @@
 # CRESUM Design System v1.0
 
+## 2026-12-21 — Raw V11 precision steps and plate views
+
+Use one Weight step row with a stack icon, the current step or plate
+range, and a disclosure arrow. Show the exercise thumbnail, help,
+Even steps and Uneven steps in the sheet. Keep numeric changes in the
+draft until Save. Use a 0.05 ruler and a keypad for hundredths.
+
+Stack and Grid share plate order, units and additional load. Mark a
+deviation with an exclamation point, an accent and a spoken description.
+Restart the comparison at every stage. Keep the help examples accessible
+from both the planner and the live workout.
+
 ## 2026-12-21 — Raw V11 plate templates and pre-workout planning
 
 Use the same Raw set rows, artwork, rest controls and equipment picker

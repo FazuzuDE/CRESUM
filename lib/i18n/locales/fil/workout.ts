@@ -6,6 +6,12 @@ export default {
   'setPlan.work': 'Pangunahing set',
   'setPlan.copy':
     'Kopyahin ang bigat at mga ulit sa natitirang pangunahing set',
+  'stack.weightStep': 'Dagdag na bigat',
+  'stack.even': 'Pantay',
+  'stack.block': 'Salansan',
+  'stack.grid': 'Sala-sala',
+  'stack.wheelHint': 'Pareho ang hakbang ng gulong at mga pindutang ±.',
+  'stack.exception': 'Iba ang dagdag sa siklo',
   'stack.templates': 'Mga template ng pabigat',
   'stack.pick': 'Pumili sa hanay ng mga pabigat',
   'stack.name': 'Pangalan ng template',

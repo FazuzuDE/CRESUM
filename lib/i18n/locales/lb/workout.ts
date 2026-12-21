@@ -6,6 +6,12 @@ export default {
   'setPlan.work': 'Aarbechtssaz',
   'setPlan.copy':
     'Gewiicht a Widderhuelungen an déi aner Aarbechtssätz kopéieren',
+  'stack.weightStep': 'Gewiichtsschrëtt',
+  'stack.even': 'Gläichméisseg',
+  'stack.block': 'Block',
+  'stack.grid': 'Gitter',
+  'stack.wheelHint': 'D’Rad an d’±-Knäppercher benotzen dee selwechte Schrëtt.',
+  'stack.exception': 'De Schrëtt wäicht vum Muster of',
   'stack.templates': 'Virlagë fir de Gewiichtsblock',
   'stack.pick': 'Um Gewiichtsblock auswielen',
   'stack.name': 'Numm vun der Virlag',

@@ -6,6 +6,13 @@ export default {
   'setPlan.work': 'Arbeitssatz',
   'setPlan.copy':
     'Gewicht und Wiederholungen in die übrigen Arbeitssätze kopieren',
+  'stack.weightStep': 'Gewichtsschritt',
+  'stack.even': 'Gleichmäßig',
+  'stack.block': 'Block',
+  'stack.grid': 'Raster',
+  'stack.wheelHint':
+    'Das Drehrad und die Tasten ± verwenden dieselbe Schrittweite.',
+  'stack.exception': 'Schritt weicht vom Muster ab',
   'stack.templates': 'Gewichtsblock-Vorlagen',
   'stack.pick': 'Am Gewichtsblock auswählen',
   'stack.name': 'Name der Vorlage',

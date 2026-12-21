@@ -6,6 +6,12 @@ export default {
   'setPlan.work': 'Darba piegājiens',
   'setPlan.copy':
     'Kopēt svaru un atkārtojumus uz atlikušajiem darba piegājieniem',
+  'stack.weightStep': 'Svara solis',
+  'stack.even': 'Vienmērīgi',
+  'stack.block': 'Bloks',
+  'stack.grid': 'Režģis',
+  'stack.wheelHint': 'Ritenītis un pogas ± izmanto vienādu soli.',
+  'stack.exception': 'Solis atšķiras no cikla',
   'stack.templates': 'Svaru bloka veidnes',
   'stack.pick': 'Izvēlēties svaru blokā',
   'stack.name': 'Veidnes nosaukums',

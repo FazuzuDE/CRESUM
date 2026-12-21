@@ -5,6 +5,13 @@ export default {
   'setPlan.warm': 'Разминка',
   'setPlan.work': 'Рабочий подход',
   'setPlan.copy': 'Скопировать вес и повторы в остальные рабочие подходы',
+  'stack.weightStep': 'Шаг веса',
+  'stack.even': 'Равномерно',
+  'stack.block': 'Блок',
+  'stack.grid': 'Сетка',
+  'stack.wheelHint':
+    'Колесо и кнопки «−» и «+» меняют вес на один и тот же шаг.',
+  'stack.exception': 'Прибавка отличается от цикла',
   'stack.templates': 'Шаблоны блока',
   'stack.pick': 'Выбрать на блоке плит',
   'stack.name': 'Название шаблона',

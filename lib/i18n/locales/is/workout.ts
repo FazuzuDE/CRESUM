@@ -6,6 +6,12 @@ export default {
   'setPlan.work': 'Vinnusett',
   'setPlan.copy':
     'Afrita þyngd og endurtekningar í þau vinnusett sem eftir eru',
+  'stack.weightStep': 'Þyngdarskref',
+  'stack.even': 'Jöfn skref',
+  'stack.block': 'Stafli',
+  'stack.grid': 'Reitir',
+  'stack.wheelHint': 'Hjólið og ± hnapparnir nota sama skref.',
+  'stack.exception': 'Skrefið víkur frá mynstrinu',
   'stack.templates': 'Sniðmát fyrir lóð',
   'stack.pick': 'Velja í lóðastæðu',
   'stack.name': 'Heiti sniðmáts',

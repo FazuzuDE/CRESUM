@@ -5,6 +5,13 @@ export default {
   'setPlan.warm': 'Размінка',
   'setPlan.work': 'Рабочы падыход',
   'setPlan.copy': 'Скапіяваць вагу і паўторы ў астатнія рабочыя падыходы',
+  'stack.weightStep': 'Крок вагі',
+  'stack.even': 'Раўнамерна',
+  'stack.block': 'Блок',
+  'stack.grid': 'Сетка',
+  'stack.wheelHint':
+    'Кола і кнопкі «−» і «+» змяняюць вагу на аднолькавы крок.',
+  'stack.exception': 'Прыбаўка адрозніваецца ад цыкла',
   'stack.templates': 'Шаблоны блока',
   'stack.pick': 'Выбраць на блоку пліт',
   'stack.name': 'Назва шаблона',

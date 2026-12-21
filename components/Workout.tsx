@@ -1046,11 +1046,7 @@ export function Workout({
     !exercise.exerciseGroup &&
     exercise.libraryId !== 'bodyweight-step-up' &&
     onWeightStepChange ? (
-      <WeightStepControls
-        step={step}
-        onChange={(amount) => onWeightStepChange(stepKey, amount)}
-        onOpen={() => openStack(stackId)}
-      />
+      <WeightStepControls step={step} onOpen={() => openStack(stackId)} />
     ) : null;
   return (
     <KeyboardAvoidingView
@@ -2277,6 +2273,18 @@ export function Workout({
       {raw && stackFor === stackId && exercise && onWeightStepChange ? (
         <PlateChainSheet
           key={stackId}
+          fixed={{
+            step:
+              typeof step === 'number'
+                ? step
+                : entryStep(exercise.libraryId, unit),
+            weight:
+              exercise.sets.find((row) => row.type !== 'warmup')?.weight || '',
+            apply: (amount) => {
+              onWeightStepChange(stepKey, amount);
+              openStack(undefined);
+            },
+          }}
           name={workoutExerciseLabel(locale, exercise)}
           exerciseId={exercise.libraryId}
           initial={typeof step === 'number' ? undefined : step}
@@ -2300,7 +2308,11 @@ export function Workout({
           }
           weightStep={
             raw
-              ? weightSteps?.[JSON.stringify([editedExercise.id, unit])]
+              ? (weightSteps?.[JSON.stringify([editedExercise.id, unit])] ??
+                (!editedExercise.exerciseGroup &&
+                editedExercise.libraryId !== 'bodyweight-step-up'
+                  ? entryStep(editedExercise.libraryId, unit)
+                  : undefined))
               : undefined
           }
           key={`${editing.sessionId}:${editing.exerciseId}:${editing.setId}`}

@@ -1,5 +1,18 @@
 # CRESUM — Product Definition
 
+## 2026-12-21 — Raw V11 precision steps and plate views
+
+In Raw, open Weight step before or during a strength workout. Set an
+even increment with the ruler, presets or keypad. The preview starts
+at the first working weight. Save applies the step to that exercise
+occurrence in the current unit. The wheel and buttons advance from the
+exact load, including values between multiples of the step.
+
+Use Stack or Grid to select and edit the same physical plates. A single
+correction preserves other marks and the underlying cycle. Changing
+the bounds or step sequence of a stage regenerates that stage. Manual
+lists have no assumed cycle.
+
 ## 2026-12-21 — Raw V11 plate templates and pre-workout planning
 
 In Raw, open Set plan from the idle Workout tab to assemble strength

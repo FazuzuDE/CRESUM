@@ -5,6 +5,13 @@ export default {
   'setPlan.warm': 'Қыздыру',
   'setPlan.work': 'Жұмыс тәсілі',
   'setPlan.copy': 'Салмақ пен қайталау санын қалған жұмыс тәсілдеріне көшіру',
+  'stack.weightStep': 'Салмақ қадамы',
+  'stack.even': 'Біркелкі',
+  'stack.block': 'Блок',
+  'stack.grid': 'Тор',
+  'stack.wheelHint':
+    'Дөңгелек пен ± түймелері салмақты бірдей қадаммен өзгертеді.',
+  'stack.exception': 'Қадам циклден өзгеше',
   'stack.templates': 'Салмақ блогының үлгілері',
   'stack.pick': 'Салмақ блогынан таңдау',
   'stack.name': 'Үлгі атауы',

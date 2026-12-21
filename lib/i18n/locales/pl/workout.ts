@@ -5,6 +5,13 @@ export default {
   'setPlan.warm': 'Rozgrzewka',
   'setPlan.work': 'Seria robocza',
   'setPlan.copy': 'Skopiuj ciężar i powtórzenia do pozostałych serii roboczych',
+  'stack.weightStep': 'Skok ciężaru',
+  'stack.even': 'Równomiernie',
+  'stack.block': 'Stos',
+  'stack.grid': 'Siatka',
+  'stack.wheelHint':
+    'Pokrętło i przyciski ± zmieniają ciężar o tę samą wartość.',
+  'stack.exception': 'Skok odbiega od cyklu',
   'stack.templates': 'Szablony stosu',
   'stack.pick': 'Wybierz na stosie obciążeń',
   'stack.name': 'Nazwa szablonu',

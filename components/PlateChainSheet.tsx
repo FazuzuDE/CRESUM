@@ -42,6 +42,8 @@ import {
 import {
   baseMarks,
   buildRanges,
+  correctPlate,
+  plateExceptions,
   effectiveMarks,
   nextRange,
   restoreTemplate,
@@ -50,6 +52,9 @@ import {
   type PlateTemplate,
 } from '@/lib/plate-ranges';
 import { WorkoutListRow } from './WorkoutListRow';
+import { adjustEntry } from '@/lib/set-entry';
+import { displayWeight } from '@/lib/weight-units';
+import { PlanArtwork } from './MetricWidget';
 import { PlateStack } from './PlateStack';
 
 function tick() {
@@ -59,7 +64,9 @@ function tick() {
 function Scale({
   amount,
   onSet,
+  minimum = 0,
 }: {
+  minimum?: number;
   amount: number;
   onSet: (value: number) => void;
 }) {
@@ -70,7 +77,7 @@ function Scale({
   const move = (dx: number) => {
     const n = Math.min(
       maxLevel,
-      Math.max(0, start.current - Math.round(dx / 8) * 5),
+      Math.max(minimum, start.current - Math.round(dx / 8) * 5),
     );
     if (n !== last.current) {
       last.current = n;
@@ -94,10 +101,19 @@ function Scale({
       accessible
       accessibilityRole="adjustable"
       accessibilityLabel={t('stack.ruler')}
-      accessibilityValue={{ min: 0, max: maxLevel / 100, now: amount / 100 }}
+      accessibilityValue={{
+        min: minimum / 100,
+        max: maxLevel / 100,
+        now: amount / 100,
+      }}
       accessibilityActions={[{ name: 'increment' }, { name: 'decrement' }]}
       onAccessibilityAction={(e) =>
-        onSet(amount + (e.nativeEvent.actionName === 'increment' ? 5 : -5))
+        onSet(
+          Math.max(
+            minimum,
+            amount + (e.nativeEvent.actionName === 'increment' ? 5 : -5),
+          ),
+        )
       }
     >
       {Array.from({ length: 61 }, (_, i) => {
@@ -134,6 +150,7 @@ function AmountControl({
   relative = false,
   base = 0,
   nudge = 5,
+  minimum = 0,
 }: {
   amount: string;
   caption: string;
@@ -143,6 +160,7 @@ function AmountControl({
   relative?: boolean;
   base?: number;
   nudge?: number;
+  minimum?: number;
 }) {
   const [pad, setPad] = useState(false);
   const { locale, t } = useLocalization(),
@@ -161,10 +179,11 @@ function AmountControl({
       accessibilityLabel={t(
         sign > 0 ? 'entry.increaseWeight' : 'entry.decreaseWeight',
       )}
-      style={s.round}
+      style={[s.round, (sign < 0 ? n <= minimum : n >= maxLevel) && s.dim]}
+      disabled={sign < 0 ? n <= minimum : n >= maxLevel}
       onPress={() => {
         tick();
-        set(n + sign * nudge);
+        set(Math.max(minimum, n + sign * nudge));
       }}
     >
       <Text style={s.symbol} numberOfLines={1} adjustsFontSizeToFit>
@@ -252,7 +271,7 @@ function AmountControl({
           </View>
         ) : (
           <>
-            <Scale amount={n} onSet={set} />
+            <Scale amount={n} minimum={minimum} onSet={set} />
             <Text style={s.legend}>
               {fmt(5)}　·　{fmt(10)}　·　{fmt(100)} {label}
             </Text>
@@ -261,7 +280,17 @@ function AmountControl({
                 <Pressable
                   accessibilityRole="button"
                   key={x}
-                  style={[s.key, s.flex]}
+                  accessibilityLabel={
+                    minimum
+                      ? t('entry.stepWeight', { step: fmt(x) })
+                      : undefined
+                  }
+                  accessibilityState={{ selected: !relative && n === x }}
+                  style={[
+                    s.key,
+                    s.flex,
+                    !relative && n === x && s.activePreset,
+                  ]}
                   disabled={base + x > maxLevel}
                   onPress={() => {
                     tick();
@@ -471,7 +500,15 @@ function RangeEditor({
     Math.round(Number(v.amount) * 100),
   );
   const next = ranges.slice();
-  next[index] = { low, high, steps };
+  const original = ranges[index];
+  if (
+    !original ||
+    low !== original.low ||
+    high !== original.high ||
+    steps.length !== original.steps.length ||
+    steps.some((n, i) => n !== original.steps[i])
+  )
+    next[index] = { low, high, steps };
   const fmt = (n: number) => formatEntryNumber(locale, displayLevel(n));
   const first = (previous?.high ?? -1) + 1,
     last = Math.min(maxLevel - extra, (following?.low ?? maxLevel + 1) - 1);
@@ -689,12 +726,66 @@ function SingleEditor({
     </>
   );
 }
+function StepGuide() {
+  const { t, locale } = useLocalization(),
+    { label } = useWeightUnits(),
+    s = useStyles();
+  const num = (n: number) => formatNumber(locale, n);
+  const example = (values: number[]) =>
+    values.map(num).join(' → ') + ' ' + label;
+  return (
+    <>
+      <Text style={s.body}>
+        {t('stack.even')} ·{' '}
+        {t('entry.stepWeight', { step: formatNumber(locale, 5) })}
+      </Text>
+      <View style={s.example}>
+        <Text style={s.accent}>{example([27, 32, 37])}</Text>
+      </View>
+      <Text style={s.small}>{t('stack.wheelHint')}</Text>
+      <Text style={s.body}>
+        {t('stack.uneven')} · {t('stack.steps')}
+      </Text>
+      <View style={s.example}>
+        <Text style={s.body}>
+          {t('stack.step')} {num(1)}　+{num(5)}　·　{t('stack.step')} {num(2)}
+          　+{num(4)}　⊕
+        </Text>
+        <Text style={s.accent}>{example([9, 14, 18, 23, 27])}</Text>
+      </View>
+      <Text style={s.body}>{t('stack.addRange')}</Text>
+      <View style={s.example}>
+        <Text style={s.body}>
+          {t('stack.stage')} {num(1)}　{num(9)}–{num(50)}　·　{t('stack.stage')}{' '}
+          {num(2)}　{num(55)}–{num(120)}
+        </Text>
+        <Text style={s.accent}>{example([45, 50, 55, 60, 64])}</Text>
+      </View>
+      <Text style={s.body}>
+        {t('stack.manual')} · {t('stack.deltas')}
+      </Text>
+      <View style={s.example}>
+        <Text style={s.body}>
+          {t('stack.marks')}　{num(9)}　+{num(5)}　+{num(4)}　+{num(5)}
+        </Text>
+        <Text style={s.accent}>{example([9, 14, 18, 23])}</Text>
+      </View>
+      <Text style={s.body}>
+        {t('stack.extra')} · +{formatNumber(locale, 2.3)} {label}
+      </Text>
+      <View style={s.example}>
+        <Text style={s.accent}>{example([11.3, 16.3, 20.3, 25.3])}</Text>
+      </View>
+    </>
+  );
+}
 export function PlateChainSheet({
   initial,
   exerciseId,
   name,
   onApply,
   pickWeight = false,
+  fixed,
   onClose,
 }: {
   initial?: readonly number[];
@@ -702,6 +793,7 @@ export function PlateChainSheet({
   name: string;
   onApply: (v: readonly number[], weight?: string) => void;
   pickWeight?: boolean;
+  fixed?: { step: number; weight: string; apply: (value: number) => void };
   onClose: () => void;
 }) {
   const { t, locale } = useLocalization(),
@@ -710,6 +802,27 @@ export function PlateChainSheet({
     colors = useAppColors(),
     face = useRawFace(true);
   const [mode, setMode] = useState<ChainMode>('marks');
+  const [uniform, showUniform] = useState(!!fixed && !initial);
+  const [guide, showGuide] = useState(false);
+  const [increment, dispatchStep] = useReducer(
+    updateChain,
+    fixed?.step ?? 1,
+    (step) => createChain('marks', [], Math.round(step * 100)),
+  );
+  const single = proposal(increment);
+  const validIncrement = single.valid && single.value > 0;
+  const startWeight = displayWeight(fixed?.weight || '0', unit).replace(
+    ',',
+    '.',
+  );
+  const following = adjustEntry(startWeight, 1, single.value / 100, 0);
+  const preview = [
+    startWeight,
+    following,
+    adjustEntry(following, 1, single.value / 100, 0),
+  ]
+    .map((value) => formatEntryNumber(locale, value))
+    .join(' → ');
   const [panel, setPanel] = useState<Panel | null>(null);
   const [template, setTemplate] = useState<PlateTemplate>();
   const [manual, setManual] = useState<readonly number[]>();
@@ -725,6 +838,11 @@ export function PlateChainSheet({
   );
   const levels = useMemo(
     () => template && effectiveMarks(template),
+    [template],
+  );
+  const exceptions = useMemo(
+    () =>
+      template?.kind === 'steps' ? plateExceptions(template.ranges) : undefined,
     [template],
   );
   const extra = template?.extra ?? 0;
@@ -823,7 +941,9 @@ export function PlateChainSheet({
   };
   const close = () => {
     if (saving || held) return;
-    if (panel) setPanel(null);
+    if (guide) showGuide(false);
+    else if (uniform) onClose();
+    else if (panel) setPanel(null);
     else if (page !== 'list' && book?.items.length) {
       setPage('list');
       setError(false);
@@ -845,6 +965,10 @@ export function PlateChainSheet({
       if (g.dy > 65 || (g.dy > 24 && g.vy > 0.8)) close();
     },
   });
+  const overview =
+    !!fixed &&
+    !panel &&
+    (uniform || page === 'list' || (page === 'edit' && !book?.items.length));
   const title = t(mode === 'marks' ? 'stack.marks' : 'stack.deltas');
   const fmt = (x: number) => formatEntryNumber(locale, displayLevel(x));
   return (
@@ -863,24 +987,43 @@ export function PlateChainSheet({
             <View style={s.bar}>
               <Icon name="layers-outline" size={25} color={colors.primary} />
               <Text style={[s.heading, face]} accessibilityRole="header">
-                {page === 'list'
-                  ? t('stack.templates')
-                  : page === 'pick'
-                    ? t(pickWeight ? 'stack.pick' : 'stack.templates')
-                    : panel?.type === 'list'
-                      ? title
-                      : panel?.type === 'range'
-                        ? panel.index === ranges.length
-                          ? t('stack.addRange')
-                          : t('stack.stage') +
-                            ' ' +
-                            formatNumber(locale, panel.index + 1)
-                        : panel?.type === 'extra'
-                          ? t('stack.extra')
-                          : panel?.type === 'plate'
-                            ? t('stack.marks')
-                            : t('stack.uneven')}
+                {guide || overview
+                  ? t('stack.weightStep')
+                  : page === 'list'
+                    ? t('stack.templates')
+                    : page === 'pick'
+                      ? t(pickWeight ? 'stack.pick' : 'stack.templates')
+                      : panel?.type === 'list'
+                        ? title
+                        : panel?.type === 'range'
+                          ? panel.index === ranges.length
+                            ? t('stack.addRange')
+                            : t('stack.stage') +
+                              ' ' +
+                              formatNumber(locale, panel.index + 1)
+                          : panel?.type === 'extra'
+                            ? t('stack.extra')
+                            : panel?.type === 'plate'
+                              ? t('stack.marks')
+                              : t('stack.uneven')}
               </Text>
+              {!guide && !panel ? (
+                <Pressable
+                  style={s.link}
+                  disabled={saving}
+                  onPress={() => showGuide(true)}
+                  accessibilityRole="button"
+                  accessibilityLabel={
+                    t('stack.weightStep') + ' · ' + t('exerciseMuscles.more')
+                  }
+                >
+                  <Icon
+                    name="information-circle-outline"
+                    size={24}
+                    color={colors.primary}
+                  />
+                </Pressable>
+              ) : null}
               <Pressable
                 accessibilityRole="button"
                 accessibilityLabel={t('library.close')}
@@ -892,18 +1035,75 @@ export function PlateChainSheet({
             </View>
           </View>
           <ScrollView
-            key={panel?.type ?? page}
+            key={guide ? 'guide' : uniform ? 'uniform' : (panel?.type ?? page)}
             scrollEnabled={!held}
             automaticallyAdjustKeyboardInsets
             nestedScrollEnabled
             keyboardShouldPersistTaps="handled"
             contentContainerStyle={s.content}
           >
-            {page === 'list' && book ? (
+            {guide || overview ? (
+              <View style={s.bar}>
+                <PlanArtwork exercise={exerciseId} size={56} />
+                <Text style={[s.heading, face]}>{name}</Text>
+              </View>
+            ) : null}
+            {overview && !guide ? (
+              <SegmentedControl
+                value={uniform ? 'even' : 'uneven'}
+                options={[
+                  { value: 'even', label: t('stack.even') },
+                  { value: 'uneven', label: t('stack.uneven') },
+                ]}
+                disabled={saving}
+                onChange={(choice) => showUniform(choice === 'even')}
+              />
+            ) : null}
+            {guide ? (
+              <StepGuide />
+            ) : uniform ? (
               <>
-                <Text style={s.small}>
-                  {name} · {label}
-                </Text>
+                <AmountControl
+                  caption={t('stack.even')}
+                  amount={increment.amount}
+                  minimum={1}
+                  set={(amount) =>
+                    dispatchStep({ type: 'set', amount: Math.max(1, amount) })
+                  }
+                  digit={(key) => dispatchStep({ type: 'digit', key })}
+                  presets={
+                    unit === 'kg'
+                      ? [50, 100, 125, 250, 500, 1000]
+                      : [100, 250, 500, 1000]
+                  }
+                />
+                <View style={s.formula}>
+                  <Text
+                    style={validIncrement ? s.accent : s.error}
+                    accessibilityLiveRegion="polite"
+                    numberOfLines={1}
+                    adjustsFontSizeToFit
+                  >
+                    {validIncrement
+                      ? preview + ' ' + label
+                      : t('stack.step') +
+                        ' ' +
+                        fmt(1) +
+                        ' – ' +
+                        fmt(maxLevel) +
+                        ' ' +
+                        label}
+                  </Text>
+                </View>
+                <Text style={s.small}>{t('stack.wheelHint')}</Text>
+              </>
+            ) : page === 'list' && book ? (
+              <>
+                {!overview ? (
+                  <Text style={s.small}>
+                    {name} · {label}
+                  </Text>
+                ) : null}
                 <AppButton
                   secondary
                   title={t('library.add')}
@@ -1021,6 +1221,7 @@ export function PlateChainSheet({
                   </Text>
                 ) : null}
                 <PlateStack
+                  exceptions={exceptions}
                   marks={marks}
                   extra={extra}
                   disabled={saving}
@@ -1073,14 +1274,20 @@ export function PlateChainSheet({
                 }
                 quick={false}
                 apply={(v) =>
-                  changeManual(marks.map((x, i) => (i === panel.index ? v : x)))
+                  steps
+                    ? changeRanges(correctPlate(ranges, panel.index, v))
+                    : changeManual(
+                        marks.map((x, i) => (i === panel.index ? v : x)),
+                      )
                 }
               />
             ) : template ? (
               <>
-                <Text style={s.small}>
-                  {name} · {label}
-                </Text>
+                {!overview ? (
+                  <Text style={s.small}>
+                    {name} · {label}
+                  </Text>
+                ) : null}
                 <LocalizedTextInput
                   accessibilityLabel={t('stack.name')}
                   placeholder={t('stack.name')}
@@ -1219,6 +1426,7 @@ export function PlateChainSheet({
                       {fmt(levels[levels.length - 1])} {label}
                     </Text>
                     <PlateStack
+                      exceptions={exceptions}
                       marks={marks}
                       extra={extra}
                       edit={(index) => setPanel({ type: 'plate', index })}
@@ -1234,7 +1442,7 @@ export function PlateChainSheet({
             ) : !error ? (
               <Text style={s.body}>{t('common.loading')}</Text>
             ) : null}
-            {error && !panel ? (
+            {error && !panel && !guide && !uniform ? (
               <>
                 <Text style={s.error}>{t('error.workoutUnsaved')}</Text>
                 <AppButton
@@ -1248,7 +1456,18 @@ export function PlateChainSheet({
               </>
             ) : null}
           </ScrollView>
-          {page === 'edit' && !panel && template ? (
+          {guide ? (
+            <AppButton title={t('common.done')} onPress={close} />
+          ) : uniform && fixed ? (
+            <AppButton
+              title={t('stack.save')}
+              prominent
+              disabled={!validIncrement}
+              onPress={() => {
+                if (validIncrement) fixed.apply(single.value / 100);
+              }}
+            />
+          ) : page === 'edit' && !panel && template ? (
             <AppButton
               title={t('stack.save')}
               prominent
@@ -1320,6 +1539,11 @@ const useStyles = createThemedStyles((c) => ({
   },
   add: {
     flex: 1.55,
+    backgroundColor: c.primaryTint,
+    borderColor: c.primary,
+    borderWidth: 1,
+  },
+  activePreset: {
     backgroundColor: c.primaryTint,
     borderColor: c.primary,
     borderWidth: 1,
@@ -1403,6 +1627,13 @@ const useStyles = createThemedStyles((c) => ({
     borderRadius: radius.sm,
     alignItems: 'center',
     justifyContent: 'center',
+  },
+  example: {
+    backgroundColor: c.primaryTint,
+    padding: spacing.sm,
+    borderRadius: radius.md,
+    gap: spacing.xxs,
+    alignItems: 'center',
   },
   formula: {
     height: 36,

@@ -6,6 +6,12 @@ export default {
   'setPlan.work': 'Sraith oibre',
   'setPlan.copy':
     'Cóipeáil an meáchan agus na hathráite chuig na sraitheanna oibre atá fágtha',
+  'stack.weightStep': 'Céim mheáchain',
+  'stack.even': 'Céimeanna cothroma',
+  'stack.block': 'Cruach',
+  'stack.grid': 'Greille',
+  'stack.wheelHint': 'Úsáideann an roth agus na cnaipí ± an chéim chéanna.',
+  'stack.exception': 'Tá an chéim éagsúil leis an timthriall',
   'stack.templates': 'Teimpléid meáchain',
   'stack.pick': 'Roghnaigh ón gcruach meáchain',
   'stack.name': 'Ainm an teimpléid',

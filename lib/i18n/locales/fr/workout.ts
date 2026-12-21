@@ -6,6 +6,12 @@ export default {
   'setPlan.work': 'Série de travail',
   'setPlan.copy':
     'Copier la charge et les répétitions dans les séries de travail restantes',
+  'stack.weightStep': 'Incrément de poids',
+  'stack.even': 'Régulier',
+  'stack.block': 'Pile',
+  'stack.grid': 'Grille',
+  'stack.wheelHint': 'La molette et les boutons ± utilisent le même incrément.',
+  'stack.exception': 'L’incrément diffère du cycle',
   'stack.templates': 'Modèles de plaques',
   'stack.pick': 'Choisir sur la pile de poids',
   'stack.name': 'Nom du modèle',

@@ -12413,9 +12413,9 @@
   },
   {
     "file": "components/PlateStack.tsx",
-    "line": 37,
+    "line": 56,
     "text": "CRESUM",
-    "context": "JsxText/JsxElement/JsxElement/JsxElement/ParenthesizedExpression",
+    "context": "JsxText/JsxElement/JsxElement/JsxElement/JsxFragment",
     "kind": "brand",
     "reason": "CRESUM wordmark on the plate stack."
   },
@@ -12586,5 +12586,53 @@
     "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
     "kind": "internal",
     "reason": "Internal validation error mapped to a localized workout error."
+  },
+  {
+    "file": "components/PlateChainSheet.tsx",
+    "line": 1029,
+    "text": "guide",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:key/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal picker mode or panel key. Display text uses localized messages."
+  },
+  {
+    "file": "components/PlateChainSheet.tsx",
+    "line": 1029,
+    "text": "uniform",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/JsxExpression/JsxAttribute:key",
+    "kind": "internal",
+    "reason": "Internal picker mode or panel key. Display text uses localized messages."
+  },
+  {
+    "file": "components/PlateChainSheet.tsx",
+    "line": 1044,
+    "text": "even",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:value/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal picker mode or panel key. Display text uses localized messages."
+  },
+  {
+    "file": "components/PlateChainSheet.tsx",
+    "line": 1044,
+    "text": "uneven",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:value/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal picker mode or panel key. Display text uses localized messages."
+  },
+  {
+    "file": "components/PlateStack.tsx",
+    "line": 43,
+    "text": "grid",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:value/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal picker mode or panel key. Display text uses localized messages."
+  },
+  {
+    "file": "components/PlateStack.tsx",
+    "line": 43,
+    "text": "block",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:value/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal picker mode or panel key. Display text uses localized messages."
   }
 ]
