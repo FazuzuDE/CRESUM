@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'Сетийн төлөвлөгөө',
+  'setPlan.choose': 'Төхөөрөмж сонгох',
+  'setPlan.add': 'Төхөөрөмж нэмэх',
+  'setPlan.warm': 'Халаалт',
+  'setPlan.work': 'Үндсэн сет',
+  'setPlan.copy': 'Жин болон давталтыг үлдсэн үндсэн сетүүдэд хуулах',
   'stack.steps': 'Алхмаар',
   'stack.manual': 'Гараар',
   'stack.stage': 'Үе шат',

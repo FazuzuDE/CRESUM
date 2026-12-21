@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'Setlar rejasi',
+  'setPlan.choose': 'Trenajyorni tanlash',
+  'setPlan.add': 'Trenajyor qoʻshish',
+  'setPlan.warm': 'Qizish',
+  'setPlan.work': 'Ishchi set',
+  'setPlan.copy': 'Vazn va takrorlarni qolgan ishchi setlarga nusxalash',
   'stack.steps': 'Qadamlar bilan',
   'stack.manual': 'Qo‘lda',
   'stack.stage': 'Bosqich',

@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'План серија',
+  'setPlan.choose': 'Изабери справу',
+  'setPlan.add': 'Додај справу',
+  'setPlan.warm': 'Загревање',
+  'setPlan.work': 'Радна серија',
+  'setPlan.copy': 'Копирај тежину и понављања у преостале радне серије',
   'stack.steps': 'По корацима',
   'stack.manual': 'Ручно',
   'stack.stage': 'Фаза',

@@ -1,3 +1,7 @@
+import { RawSetPlan } from '../../components/RawSetPlan';
+import { WorkoutListRow } from '../../components/WorkoutListRow';
+import { SetEntrySheet } from '../../components/SetEntrySheet';
+import { ExerciseLibrary } from '../../components/ExerciseLibrary';
 import { AppScrollView } from '../../components/AppScrollView';
 import { isPressable } from './pressable';
 import { editWorkoutSet } from './set-entry-fixture';
@@ -949,6 +953,26 @@ it('preserves logged sets and the rest deadline across theme switches and relaun
     expect(
       view!.root.findAllByProps({ testID: 'raw-set-value' }).length,
     ).toBeGreaterThan(0);
+    await act(async () => pressable('Set plan').props.onPress());
+    const plan = () => view!.root.findByType(RawSetPlan);
+    const rows = () => plan().findAllByType(WorkoutListRow);
+    expect(rows()[0].props.onPress).toBeUndefined();
+    await act(async () => rows()[1].props.onPress());
+    await act(async () =>
+      view!.root.findByType(SetEntrySheet).props.onCancel(),
+    );
+    await act(async () => pressable('Choose equipment').props.onPress());
+    expect(rows()[0].props.selected).toBe(true);
+    await act(async () => pressable('Add equipment').props.onPress());
+    const library = view!.root
+      .findByType(Workout)
+      .findAllByType(ExerciseLibrary)
+      .find((n: any) => n.props.visible);
+    expect(library).toBeDefined();
+    await act(async () => library.props.onClose());
+    await act(async () => rows()[0].props.onPress());
+    await act(async () => plan().props.onClose());
+    expect(workout()).toEqual(before);
     const workoutScroll = view!.root
       .findByType(Workout)
       .findAllByType(AppScrollView)

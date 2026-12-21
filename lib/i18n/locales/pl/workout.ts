@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'Plan serii',
+  'setPlan.choose': 'Wybierz sprzęt',
+  'setPlan.add': 'Dodaj sprzęt',
+  'setPlan.warm': 'Rozgrzewka',
+  'setPlan.work': 'Seria robocza',
+  'setPlan.copy': 'Skopiuj ciężar i powtórzenia do pozostałych serii roboczych',
   'stack.steps': 'Krokami',
   'stack.manual': 'Ręcznie',
   'stack.stage': 'Etap',

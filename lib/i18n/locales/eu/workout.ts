@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'Serieen plana',
+  'setPlan.choose': 'Aukeratu makina',
+  'setPlan.add': 'Gehitu makina',
+  'setPlan.warm': 'Beroketa',
+  'setPlan.work': 'Lan-seriea',
+  'setPlan.copy': 'Kopiatu pisua eta errepikapenak gainerako lan-serieetara',
   'stack.steps': 'Urratsez urrats',
   'stack.manual': 'Eskuz',
   'stack.stage': 'Tartea',

@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'Seeriate plaan',
+  'setPlan.choose': 'Vali seade',
+  'setPlan.add': 'Lisa seade',
+  'setPlan.warm': 'Soojendus',
+  'setPlan.work': 'Tööseeria',
+  'setPlan.copy': 'Kopeeri raskus ja kordused ülejäänud tööseeriatesse',
   'stack.steps': 'Sammudega',
   'stack.manual': 'Käsitsi',
   'stack.stage': 'Etapp',

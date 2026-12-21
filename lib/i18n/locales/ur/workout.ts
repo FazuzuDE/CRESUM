@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'سیٹ کا منصوبہ',
+  'setPlan.choose': 'مشین منتخب کریں',
+  'setPlan.add': 'مشین شامل کریں',
+  'setPlan.warm': 'وارم اپ',
+  'setPlan.work': 'بنیادی سیٹ',
+  'setPlan.copy': 'وزن اور تکرار باقی بنیادی سیٹوں میں کاپی کریں',
   'stack.steps': 'مرحلہ وار',
   'stack.manual': 'دستی طور پر',
   'stack.stage': 'مرحلہ',

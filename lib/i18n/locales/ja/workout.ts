@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'セット計画',
+  'setPlan.choose': '器具を選択',
+  'setPlan.add': '器具を追加',
+  'setPlan.warm': 'ウォームアップ',
+  'setPlan.work': 'メインセット',
+  'setPlan.copy': '残りのメインセットに重量と回数をコピー',
   'stack.steps': '刻み幅で設定',
   'stack.manual': '手動入力',
   'stack.stage': '区間',

@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'План на сериите',
+  'setPlan.choose': 'Избор на уред',
+  'setPlan.add': 'Добавяне на уред',
+  'setPlan.warm': 'Загрявка',
+  'setPlan.work': 'Работна серия',
+  'setPlan.copy': 'Копирай тежестта и повторенията в останалите работни серии',
   'stack.steps': 'По стъпки',
   'stack.manual': 'Ръчно',
   'stack.stage': 'Етап',

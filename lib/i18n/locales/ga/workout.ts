@@ -1,4 +1,11 @@
 export default {
+  'setPlan.title': 'Plean na sraitheanna',
+  'setPlan.choose': 'Roghnaigh trealamh',
+  'setPlan.add': 'Cuir trealamh leis',
+  'setPlan.warm': 'Téamh suas',
+  'setPlan.work': 'Sraith oibre',
+  'setPlan.copy':
+    'Cóipeáil an meáchan agus na hathráite chuig na sraitheanna oibre atá fágtha',
   'stack.steps': 'De réir céimeanna',
   'stack.manual': 'De láimh',
   'stack.stage': 'Cuid',

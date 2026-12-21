@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'Sorozatterv',
+  'setPlan.choose': 'Gép kiválasztása',
+  'setPlan.add': 'Gép hozzáadása',
+  'setPlan.warm': 'Bemelegítés',
+  'setPlan.work': 'Munkasorozat',
+  'setPlan.copy': 'Súly és ismétlések másolása a hátralévő munkasorozatokba',
   'stack.steps': 'Lépésenként',
   'stack.manual': 'Kézzel',
   'stack.stage': 'Szakasz',

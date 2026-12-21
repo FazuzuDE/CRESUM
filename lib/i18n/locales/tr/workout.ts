@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'Set planı',
+  'setPlan.choose': 'Makine seç',
+  'setPlan.add': 'Makine ekle',
+  'setPlan.warm': 'Isınma',
+  'setPlan.work': 'Çalışma seti',
+  'setPlan.copy': 'Ağırlığı ve tekrarları kalan çalışma setlerine kopyala',
   'stack.steps': 'Adım adım',
   'stack.manual': 'Elle',
   'stack.stage': 'Aşama',

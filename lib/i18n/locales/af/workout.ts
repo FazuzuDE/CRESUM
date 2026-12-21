@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'Stelplan',
+  'setPlan.choose': 'Kies toerusting',
+  'setPlan.add': 'Voeg toerusting by',
+  'setPlan.warm': 'Opwarming',
+  'setPlan.work': 'Werkstel',
+  'setPlan.copy': 'Kopieer gewig en herhalings na die ander werkstelle',
   'stack.steps': 'Volgens stappe',
   'stack.manual': 'Handmatig',
   'stack.stage': 'Fase',

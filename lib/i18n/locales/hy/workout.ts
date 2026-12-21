@@ -1,4 +1,11 @@
 export default {
+  'setPlan.title': 'Մոտեցումների պլան',
+  'setPlan.choose': 'Ընտրել մարզասարք',
+  'setPlan.add': 'Ավելացնել մարզասարք',
+  'setPlan.warm': 'Նախավարժանք',
+  'setPlan.work': 'Աշխատանքային մոտեցում',
+  'setPlan.copy':
+    'Պատճենել քաշն ու կրկնությունները մնացած աշխատանքային մոտեցումներում',
   'stack.steps': 'Քայլերով',
   'stack.manual': 'Ձեռքով',
   'stack.stage': 'Փուլ',

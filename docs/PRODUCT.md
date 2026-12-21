@@ -1,5 +1,20 @@
 # CRESUM — Product Definition
 
+## 2026-12-21 — Raw V11 set plan and equipment picker
+
+Open Sets in the Raw active workout to edit the current exercise. The
+pencil opens equipment selection for this session. Adding equipment uses
+the existing exercise library. Each row represents one occurrence or
+one equipment group. Removing a station with progress keeps the existing
+choice to save its results, discard them or cancel.
+
+Plan edits take effect in the active session. Right swipe copies load
+and repetitions to the other unfinished working sets with the same side
+layout. Exclude warm-up targets, failure sets and drop sets. Keep completed
+rows fixed. Undo the latest list change only while its result still matches.
+Done returns to the workout. Retain the same units, plate scale and rest
+settings as in quick logging.
+
 ## 2026-12-21 — Raw plate ranges and extra load
 
 In the Raw active workout, use By steps to build a scale from one or more

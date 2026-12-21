@@ -12426,5 +12426,85 @@
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxElement/JsxElement",
     "kind": "canonical",
     "reason": "Pounds unit symbol shared by the weight controls."
+  },
+  {
+    "file": "components/RawSetPlan.tsx",
+    "line": 47,
+    "text": "finger-print-outline",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/AsExpression/ParenthesizedExpression",
+    "kind": "internal",
+    "reason": "Ionicons glyph identifier for gesture illustrations."
+  },
+  {
+    "file": "components/RawSetPlan.tsx",
+    "line": 53,
+    "text": "pencil",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/AsExpression/ParenthesizedExpression",
+    "kind": "internal",
+    "reason": "Ionicons glyph identifier for gesture illustrations."
+  },
+  {
+    "file": "components/RawSetPlan.tsx",
+    "line": 55,
+    "text": "arrow-forward",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/AsExpression/ParenthesizedExpression",
+    "kind": "internal",
+    "reason": "Ionicons glyph identifier for gesture illustrations."
+  },
+  {
+    "file": "components/RawSetPlan.tsx",
+    "line": 55,
+    "text": "copy-outline",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/AsExpression/ParenthesizedExpression",
+    "kind": "internal",
+    "reason": "Ionicons glyph identifier for gesture illustrations."
+  },
+  {
+    "file": "components/RawSetPlan.tsx",
+    "line": 57,
+    "text": "arrow-back",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/AsExpression/ParenthesizedExpression",
+    "kind": "internal",
+    "reason": "Ionicons glyph identifier for gesture illustrations."
+  },
+  {
+    "file": "components/RawSetPlan.tsx",
+    "line": 59,
+    "text": "trash-outline",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/AsExpression/ParenthesizedExpression",
+    "kind": "internal",
+    "reason": "Ionicons glyph identifier for gesture illustrations."
+  },
+  {
+    "file": "components/RawSetPlan.tsx",
+    "line": 61,
+    "text": "hand-left-outline",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/AsExpression/ParenthesizedExpression",
+    "kind": "internal",
+    "reason": "Ionicons glyph identifier for gesture illustrations."
+  },
+  {
+    "file": "components/RawSetPlan.tsx",
+    "line": 61,
+    "text": "swap-vertical",
+    "context": "StringLiteral/ArrayLiteralExpression/ArrayLiteralExpression/AsExpression/ParenthesizedExpression",
+    "kind": "internal",
+    "reason": "Ionicons glyph identifier for gesture illustrations."
+  },
+  {
+    "file": "components/RawSetPlan.tsx",
+    "line": 235,
+    "text": "machines",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:key/JsxAttributes",
+    "kind": "internal",
+    "reason": "Scroll view identity for plan panels."
+  },
+  {
+    "file": "components/RawSetPlan.tsx",
+    "line": 235,
+    "text": "tips",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/JsxExpression/JsxAttribute:key",
+    "kind": "internal",
+    "reason": "Scroll view identity for plan panels."
   }
 ]

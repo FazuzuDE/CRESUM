@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'Πλάνο σετ',
+  'setPlan.choose': 'Επιλογή οργάνου',
+  'setPlan.add': 'Προσθήκη οργάνου',
+  'setPlan.warm': 'Προθέρμανση',
+  'setPlan.work': 'Κύριο σετ',
+  'setPlan.copy': 'Αντιγραφή βάρους και επαναλήψεων στα υπόλοιπα κύρια σετ',
   'stack.steps': 'Ανά βήμα',
   'stack.manual': 'Χειροκίνητα',
   'stack.stage': 'Στάδιο',

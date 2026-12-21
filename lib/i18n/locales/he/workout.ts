@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'תוכנית הסטים',
+  'setPlan.choose': 'בחירת מכשיר',
+  'setPlan.add': 'הוספת מכשיר',
+  'setPlan.warm': 'חימום',
+  'setPlan.work': 'סט עבודה',
+  'setPlan.copy': 'העתקת המשקל והחזרות ליתר סטי העבודה',
   'stack.steps': 'לפי מדרגות',
   'stack.manual': 'ידנית',
   'stack.stage': 'שלב',

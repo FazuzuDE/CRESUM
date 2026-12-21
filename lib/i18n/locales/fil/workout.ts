@@ -1,4 +1,11 @@
 export default {
+  'setPlan.title': 'Plano ng mga set',
+  'setPlan.choose': 'Pumili ng kagamitan',
+  'setPlan.add': 'Magdagdag ng kagamitan',
+  'setPlan.warm': 'Pagpapainit',
+  'setPlan.work': 'Pangunahing set',
+  'setPlan.copy':
+    'Kopyahin ang bigat at mga ulit sa natitirang pangunahing set',
   'stack.steps': 'Bawat hakbang',
   'stack.manual': 'Manu-mano',
   'stack.stage': 'Yugto',

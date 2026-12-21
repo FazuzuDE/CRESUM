@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'Serijų planas',
+  'setPlan.choose': 'Pasirinkti treniruoklį',
+  'setPlan.add': 'Pridėti treniruoklį',
+  'setPlan.warm': 'Apšilimas',
+  'setPlan.work': 'Darbinė serija',
+  'setPlan.copy': 'Kopijuoti svorį ir pakartojimus į likusias darbines serijas',
   'stack.steps': 'Žingsniais',
   'stack.manual': 'Rankiniu būdu',
   'stack.stage': 'Etapas',

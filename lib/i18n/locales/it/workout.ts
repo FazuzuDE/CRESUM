@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'Piano delle serie',
+  'setPlan.choose': 'Scegli attrezzo',
+  'setPlan.add': 'Aggiungi attrezzo',
+  'setPlan.warm': 'Riscaldamento',
+  'setPlan.work': 'Serie allenante',
+  'setPlan.copy': 'Copia peso e ripetizioni nelle serie allenanti rimanenti',
   'stack.steps': 'Per incrementi',
   'stack.manual': 'A mano',
   'stack.stage': 'Fase',

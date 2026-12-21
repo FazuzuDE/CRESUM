@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'सेट योजना',
+  'setPlan.choose': 'उपकरण छान्नुहोस्',
+  'setPlan.add': 'उपकरण थप्नुहोस्',
+  'setPlan.warm': 'वार्म-अप',
+  'setPlan.work': 'मुख्य सेट',
+  'setPlan.copy': 'तौल र दोहोराइ बाँकी मुख्य सेटहरूमा प्रतिलिपि गर्नुहोस्',
   'stack.steps': 'चरणअनुसार',
   'stack.manual': 'हातैले',
   'stack.stage': 'खण्ड',

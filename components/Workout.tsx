@@ -2,6 +2,7 @@ import { PlateChainSheet } from './PlateChainSheet';
 import { adjacentLevel, type WeightStep } from '@/lib/plate-chain';
 import { duration } from '@/lib/workout-time';
 import { CoverThumbnail, CoverPicker, storePhoto } from './WorkoutCover';
+import { RawSetPlan } from './RawSetPlan';
 import { useRawFace } from './RawPerformance';
 import { gymSetting } from '@/lib/gym-profiles';
 import { PersonalRecordBanner } from './PersonalRecordBanner';
@@ -283,6 +284,10 @@ export function Workout({
     ids: string[];
     name: string;
     failed?: boolean;
+  }>();
+  const [planPanel, setPlanPanel] = useState<{
+    sessionId: string;
+    machines: boolean;
   }>();
   const [picker, setPicker] = useState(false);
   const [alternativePicker, setAlternativePicker] = useState<{
@@ -1022,6 +1027,60 @@ export function Workout({
       ) : null}
     </>
   ) : null;
+  const inPlan = raw && planPanel?.sessionId === session.id;
+  const stepControls =
+    raw &&
+    exercise &&
+    !exercise.cardio &&
+    !exercise.exerciseGroup &&
+    exercise.libraryId !== 'bodyweight-step-up' &&
+    onWeightStepChange ? (
+      <View style={s.stepChoices}>
+        <Text style={s.stepCaption}>
+          {typeof step === 'number'
+            ? t('entry.stepWeight', {
+                step: formatNumber(locale, step),
+              })
+            : t('stack.sequence') +
+              ' · ' +
+              formatNumber(locale, step[0] / 100) +
+              '–' +
+              formatNumber(locale, step[step.length - 1] / 100) +
+              ' ' +
+              weightLabel}
+        </Text>
+        {(unit === 'lb' ? [1, 2.5, 5, 10] : [0.5, 1, 1.25, 2.5, 5]).map(
+          (amount) => (
+            <Pressable
+              key={amount}
+              accessibilityRole="button"
+              accessibilityLabel={t('entry.stepWeight', {
+                step: formatNumber(locale, amount),
+              })}
+              accessibilityState={{ selected: amount === step }}
+              onPress={() => onWeightStepChange(stepKey, amount)}
+              style={[s.rawStep, amount === step && s.selectedStep]}
+            >
+              <Text style={s.stepText}>{formatNumber(locale, amount)}</Text>
+            </Pressable>
+          ),
+        )}
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel={t('stack.uneven')}
+          accessibilityState={{ selected: typeof step !== 'number' }}
+          onPress={() => openStack(stackId)}
+          style={[
+            s.rawStep,
+            { flexBasis: '100%', flexDirection: 'row', gap: 8 },
+            typeof step !== 'number' && s.selectedStep,
+          ]}
+        >
+          <Ionicons name="layers-outline" size={20} color={colors.primary} />
+          <Text style={s.rawNumber}>{t('stack.uneven')}</Text>
+        </Pressable>
+      </View>
+    ) : null;
   return (
     <KeyboardAvoidingView
       style={s.flex}
@@ -1102,21 +1161,51 @@ export function Workout({
                 color={colors.textPrimary}
               />
             </Pressable>
-            <Text
-              style={[
-                s.summary,
-                focus && s.focusPosition,
-                {
-                  color: colors.textPrimary,
-                  fontWeight: '700',
-                  textAlign: 'center',
-                  flex: 1,
-                },
-              ]}
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel={
+                exercise.cardio ? t('setPlan.choose') : t('setPlan.title')
+              }
+              style={{
+                flex: 1,
+                minHeight: 44,
+                alignItems: 'center',
+                justifyContent: 'center',
+              }}
+              onPress={() =>
+                setPlanPanel({
+                  sessionId: session.id,
+                  machines: !!exercise.cardio,
+                })
+              }
             >
-              {t('raw.exercise')} {formatNumber(locale, index + 1)} /{' '}
-              {formatNumber(locale, session.exercises.length)}
-            </Text>
+              <View
+                style={{
+                  flexDirection: 'row',
+                  alignItems: 'center',
+                  gap: spacing.xxs,
+                }}
+              >
+                <Ionicons name="list" color={colors.primary} size={19} />
+                <Text
+                  numberOfLines={1}
+                  adjustsFontSizeToFit
+                  style={[s.heading, face, { flexShrink: 1 }]}
+                >
+                  {exercise.cardio
+                    ? t('setPlan.choose')
+                    : t('equipment.configureSets')}
+                </Text>
+              </View>
+              <Text
+                numberOfLines={1}
+                adjustsFontSizeToFit
+                style={[s.summary, focus && s.focusPosition]}
+              >
+                {t('raw.exercise')} {formatNumber(locale, index + 1)} /{' '}
+                {formatNumber(locale, session.exercises.length)}
+              </Text>
+            </Pressable>
             <Pressable
               accessibilityRole="button"
               accessibilityState={{ expanded: showOverview }}
@@ -1165,65 +1254,7 @@ export function Workout({
                   onPress={toggleFocus}
                 />
               ) : null}
-              {raw &&
-              exercise &&
-              !exercise.cardio &&
-              !exercise.exerciseGroup &&
-              exercise.libraryId !== 'bodyweight-step-up' &&
-              onWeightStepChange ? (
-                <View style={s.stepChoices}>
-                  <Text style={s.stepCaption}>
-                    {typeof step === 'number'
-                      ? t('entry.stepWeight', {
-                          step: formatNumber(locale, step),
-                        })
-                      : t('stack.sequence') +
-                        ' · ' +
-                        formatNumber(locale, step[0] / 100) +
-                        '–' +
-                        formatNumber(locale, step[step.length - 1] / 100) +
-                        ' ' +
-                        weightLabel}
-                  </Text>
-                  {(unit === 'lb'
-                    ? [1, 2.5, 5, 10]
-                    : [0.5, 1, 1.25, 2.5, 5]
-                  ).map((amount) => (
-                    <Pressable
-                      key={amount}
-                      accessibilityRole="button"
-                      accessibilityLabel={t('entry.stepWeight', {
-                        step: formatNumber(locale, amount),
-                      })}
-                      accessibilityState={{ selected: amount === step }}
-                      onPress={() => onWeightStepChange(stepKey, amount)}
-                      style={[s.rawStep, amount === step && s.selectedStep]}
-                    >
-                      <Text style={s.stepText}>
-                        {formatNumber(locale, amount)}
-                      </Text>
-                    </Pressable>
-                  ))}
-                  <Pressable
-                    accessibilityRole="button"
-                    accessibilityLabel={t('stack.uneven')}
-                    accessibilityState={{ selected: typeof step !== 'number' }}
-                    onPress={() => openStack(stackId)}
-                    style={[
-                      s.rawStep,
-                      { flexBasis: '100%', flexDirection: 'row', gap: 8 },
-                      typeof step !== 'number' && s.selectedStep,
-                    ]}
-                  >
-                    <Ionicons
-                      name="layers-outline"
-                      size={20}
-                      color={colors.primary}
-                    />
-                    <Text style={s.rawNumber}>{t('stack.uneven')}</Text>
-                  </Pressable>
-                </View>
-              ) : null}
+              {stepControls}
               <View style={s.titleRow}>
                 <Text style={s.title} accessibilityRole="header">
                   {session.name}
@@ -2142,6 +2173,43 @@ export function Workout({
           </>
         )}
       </AppScrollView>
+      {inPlan &&
+      stackFor !== stackId &&
+      !picker &&
+      !entryOpen &&
+      (exercise || planPanel.machines) ? (
+        <RawSetPlan
+          key={session.id}
+          session={session}
+          update={update}
+          busy={busy || !!pendingSet}
+          machines={planPanel.machines || !!exercise?.cardio}
+          setMachines={(machines) =>
+            setPlanPanel({ sessionId: session.id, machines })
+          }
+          onClose={() => setPlanPanel(undefined)}
+          onEdit={(setId) =>
+            setEditing({
+              sessionId: session.id,
+              exerciseId: exercise.id,
+              setId,
+            })
+          }
+          onAdd={() => setPicker(true)}
+          stepControls={stepControls}
+          dialog={removalDialog}
+          onRemove={
+            removeExercises
+              ? (entries, name) => {
+                  const ids = entries.map((item) => item.id);
+                  if (entries.some(hasExerciseProgress))
+                    setRemoval({ sessionId: session.id, ids, name });
+                  else void removeExercises(session.id, ids, false);
+                }
+              : undefined
+          }
+        />
+      ) : null}
       <ExerciseLibrary
         history={history}
         visible={picker}
@@ -2277,20 +2345,26 @@ export function Workout({
               ? editedHistoricalSet
               : undefined)
           }
-          incomplete={editedExercise.sets.flatMap((set, index) =>
-            isSetComplete(set) || set.dropSegments || set.performedToFailure
+          incomplete={
+            inPlan
               ? []
-              : [
-                  {
-                    id: set.id,
-                    index: setNumberInGroup(
-                      session,
-                      session.exercises.indexOf(editedExercise),
-                      index,
-                    ),
-                  },
-                ],
-          )}
+              : editedExercise.sets.flatMap((set, index) =>
+                  isSetComplete(set) ||
+                  set.dropSegments ||
+                  set.performedToFailure
+                    ? []
+                    : [
+                        {
+                          id: set.id,
+                          index: setNumberInGroup(
+                            session,
+                            session.exercises.indexOf(editedExercise),
+                            index,
+                          ),
+                        },
+                      ],
+                )
+          }
           quickExerciseName={workoutExerciseLabel(locale, editedExercise)}
           onQuickApply={(changes) => {
             if (busy || pendingSet) return;
@@ -2323,6 +2397,22 @@ export function Workout({
           onCancel={() => setEditing(null)}
           onSave={(values, type, extensions) => {
             if (busy || pendingSet) return;
+            if (inPlan) {
+              update((current) =>
+                saveSetEntry(
+                  current,
+                  editing.sessionId,
+                  editing.exerciseId,
+                  editing.setId,
+                  values,
+                  'always',
+                  { ...extensions, type },
+                ),
+              );
+              setEditing(null);
+              setInputError(null);
+              return;
+            }
             if (extensions) {
               const child = session.exercises.indexOf(editedExercise);
               toggle(editedIndex, child, values, { ...extensions, type });

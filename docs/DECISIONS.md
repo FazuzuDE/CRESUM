@@ -1,5 +1,16 @@
 # CRESUM Decision Log
 
+## 2026-12-21 — Raw V11 set plan and equipment picker
+
+Continue the approved V11 port in the active Raw session. Use the existing
+set editor, station projection, catalog and protected removal path. Preserve
+snapshot identities when an exercise occurs twice. Plan edits do not mark
+sets complete or reset the active rest timer. No new storage format.
+
+Keep the parallel PR checks for subsequent changes. Check all six Jest
+partitions and four search partitions alongside static checks, exports
+and database contracts. Require the aggregate gate on the tested revision.
+
 ## 2026-12-21 — Raw plate ranges and extra load
 
 Extend the approved V11 Raw weight editor with separate cycles per range

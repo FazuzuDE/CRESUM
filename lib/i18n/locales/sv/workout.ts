@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'Setplan',
+  'setPlan.choose': 'Välj utrustning',
+  'setPlan.add': 'Lägg till utrustning',
+  'setPlan.warm': 'Uppvärmning',
+  'setPlan.work': 'Arbetsset',
+  'setPlan.copy': 'Kopiera vikt och repetitioner till återstående arbetsset',
   'stack.steps': 'Stegvis',
   'stack.manual': 'Manuellt',
   'stack.stage': 'Etapp',

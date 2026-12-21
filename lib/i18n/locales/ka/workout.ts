@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'სეტების გეგმა',
+  'setPlan.choose': 'ტრენაჟორის არჩევა',
+  'setPlan.add': 'ტრენაჟორის დამატება',
+  'setPlan.warm': 'გახურება',
+  'setPlan.work': 'სამუშაო სეტი',
+  'setPlan.copy': 'გადაიტანეთ წონა და გამეორებები დარჩენილ სამუშაო სეტებში',
   'stack.steps': 'ბიჯებით',
   'stack.manual': 'ხელით',
   'stack.stage': 'ეტაპი',

@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'Plani i serive',
+  'setPlan.choose': 'Zgjidh pajisjen',
+  'setPlan.add': 'Shto pajisje',
+  'setPlan.warm': 'Nxehje',
+  'setPlan.work': 'Seri pune',
+  'setPlan.copy': 'Kopjo peshën dhe përsëritjet te seritë e mbetura të punës',
   'stack.steps': 'Me hapa',
   'stack.manual': 'Me dorë',
   'stack.stage': 'Faza',

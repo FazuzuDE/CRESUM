@@ -1,4 +1,11 @@
 export default {
+  'setPlan.title': 'Settaáætlun',
+  'setPlan.choose': 'Velja tæki',
+  'setPlan.add': 'Bæta við tæki',
+  'setPlan.warm': 'Upphitun',
+  'setPlan.work': 'Vinnusett',
+  'setPlan.copy':
+    'Afrita þyngd og endurtekningar í þau vinnusett sem eftir eru',
   'stack.steps': 'Í skrefum',
   'stack.manual': 'Handvirkt',
   'stack.stage': 'Hluti',

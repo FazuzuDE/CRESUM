@@ -1,4 +1,11 @@
 export default {
+  'setPlan.title': 'Piegājienu plāns',
+  'setPlan.choose': 'Izvēlēties trenažieri',
+  'setPlan.add': 'Pievienot trenažieri',
+  'setPlan.warm': 'Iesildīšanās',
+  'setPlan.work': 'Darba piegājiens',
+  'setPlan.copy':
+    'Kopēt svaru un atkārtojumus uz atlikušajiem darba piegājieniem',
   'stack.steps': 'Pa soļiem',
   'stack.manual': 'Manuāli',
   'stack.stage': 'Posms',

@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'Sætplan',
+  'setPlan.choose': 'Vælg udstyr',
+  'setPlan.add': 'Tilføj udstyr',
+  'setPlan.warm': 'Opvarmning',
+  'setPlan.work': 'Arbejdssæt',
+  'setPlan.copy': 'Kopiér vægt og gentagelser til de resterende arbejdssæt',
   'stack.steps': 'Trinvis',
   'stack.manual': 'Manuelt',
   'stack.stage': 'Afsnit',

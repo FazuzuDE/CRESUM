@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'Plán sérií',
+  'setPlan.choose': 'Vybrať stroj',
+  'setPlan.add': 'Pridať stroj',
+  'setPlan.warm': 'Zahriatie',
+  'setPlan.work': 'Pracovná séria',
+  'setPlan.copy': 'Skopírovať váhu a opakovania do zvyšných pracovných sérií',
   'stack.steps': 'Po krokoch',
   'stack.manual': 'Ručne',
   'stack.stage': 'Úsek',
