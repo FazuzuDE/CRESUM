@@ -1179,3 +1179,54 @@ it('records and restores kneeling leg curl reps per side', async () => {
     });
   }
 });
+
+it('starts the prescription once in station order with fresh timing and no workout results', async () => {
+  const store = new WorkoutStore(new WorkoutRepository(memoryStorage()));
+  await store.load();
+  const draft = startWorkout(
+    {
+      id: 'ad-hoc',
+      name: 'Draft',
+      exerciseIds: ['barbell-bench-press', 'seated-cable-row'],
+    },
+    exerciseLibrary,
+    1000,
+  );
+  draft.currentExerciseIndex = 1;
+  draft.setTypeRestSeconds = { warmup: 60, working: 120 };
+  draft.restEndsAt = 5000;
+  const row = draft.exercises[0].sets[0];
+  Object.assign(row, {
+    weight: '28',
+    reps: '10',
+    entered: true,
+    completedAt: 1050,
+  });
+  expect(() => store.startPrepared(draft)).toThrow();
+  expect(store.getSnapshot().data.activeWorkout).toBeNull();
+  delete row.completedAt;
+  const id = store.startPrepared(draft);
+  expect(id).not.toBe(draft.id);
+  expect(() => store.startPrepared(draft)).toThrow('Resume');
+  row.weight = '99';
+  await store.waitForPendingWrites();
+  await store.load();
+  const active = store.getSnapshot().data.activeWorkout!;
+  expect(active).toMatchObject({
+    id,
+    currentExerciseIndex: 0,
+    setTypeRestSeconds: draft.setTypeRestSeconds,
+  });
+  expect(active.startedAt).toBeGreaterThan(draft.startedAt);
+  expect(active.restEndsAt).toBeUndefined();
+  expect(active.exercises.map((e) => e.id)).toEqual(
+    draft.exercises.map((e) => e.id),
+  );
+  expect(active.exercises[0].sets[0]).toMatchObject({
+    weight: '28',
+    plannedReps: true,
+    plannedWeight: true,
+  });
+  expect(hasWorkoutResults(active)).toBe(false);
+  expect(store.getSnapshot().data.history).toHaveLength(0);
+});

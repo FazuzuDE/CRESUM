@@ -12506,5 +12506,85 @@
     "context": "StringLiteral/ConditionalExpression/ConditionalExpression/JsxExpression/JsxAttribute:key",
     "kind": "internal",
     "reason": "Scroll view identity for plan panels."
+  },
+  {
+    "file": "components/PlateChainSheet.tsx",
+    "line": 759,
+    "text": "pick",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ExpressionStatement/Block",
+    "kind": "internal",
+    "reason": "Plate template panel identifier."
+  },
+  {
+    "file": "components/PlateChainSheet.tsx",
+    "line": 759,
+    "text": "edit",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ExpressionStatement/Block",
+    "kind": "internal",
+    "reason": "Plate template panel identifier."
+  },
+  {
+    "file": "components/PlateChainSheet.tsx",
+    "line": 863,
+    "text": "stack.pick",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ConditionalExpression/ConditionalExpression",
+    "kind": "internal",
+    "reason": "Lookup key for the localized plate picker."
+  },
+  {
+    "file": "components/PlateChainSheet.tsx",
+    "line": 863,
+    "text": "stack.templates",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ConditionalExpression/ConditionalExpression",
+    "kind": "internal",
+    "reason": "Lookup key for the localized plate picker."
+  },
+  {
+    "file": "components/PlateChainSheet.tsx",
+    "line": 954,
+    "text": "checkmark-circle",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Plate row icon identifier."
+  },
+  {
+    "file": "components/PlateChainSheet.tsx",
+    "line": 954,
+    "text": "layers-outline",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Plate row icon identifier."
+  },
+  {
+    "file": "lib/workout-store.ts",
+    "line": 566,
+    "text": "Invalid planned exercise rows.",
+    "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
+    "kind": "internal",
+    "reason": "Internal validation error mapped to a localized workout error."
+  },
+  {
+    "file": "lib/plate-chain.ts",
+    "line": 238,
+    "text": "Missing template",
+    "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
+    "kind": "internal",
+    "reason": "Internal validation error mapped to a localized workout error."
+  },
+  {
+    "file": "lib/plate-chain.ts",
+    "line": 263,
+    "text": "Invalid template position",
+    "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
+    "kind": "internal",
+    "reason": "Internal validation error mapped to a localized workout error."
+  },
+  {
+    "file": "lib/plate-chain.ts",
+    "line": 284,
+    "text": "Plate list changed",
+    "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
+    "kind": "internal",
+    "reason": "Internal validation error mapped to a localized workout error."
   }
 ]

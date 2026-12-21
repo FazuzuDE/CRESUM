@@ -1,5 +1,16 @@
 # CRESUM Design System v1.0
 
+## 2026-12-21 — Raw V11 plate templates and pre-workout planning
+
+Use the same Raw set rows, artwork, rest controls and equipment picker
+before and during a workout. Show Add equipment and Start Workout in
+the pre-start editor. Keep Done for the live editor and nested panels.
+
+Show the saved scale name, base range, steps and extra load in the picker.
+Mark one selection and reuse the list gestures and accessible menu.
+Open a stack preview before applying or editing. The name field belongs
+on the overview so the numeric editors retain their in-place controls.
+
 ## 2026-12-21 — Raw V11 set plan and equipment picker
 
 Use the V11 Sets title, pencil, catalog thumbnail, list icon, gesture

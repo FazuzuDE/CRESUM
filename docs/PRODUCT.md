@@ -1,5 +1,20 @@
 # CRESUM — Product Definition
 
+## 2026-12-21 — Raw V11 plate templates and pre-workout planning
+
+In Raw, open Set plan from the idle Workout tab to assemble strength
+exercises, adjust individual sets, select equipment and set rest times.
+The draft lives in memory. Confirm before discarding a populated plan.
+Start Workout creates one fresh session at the first station, with the
+current gym and planned values. Planning time and edits never count as
+performed work. Quick start, saved workouts and program starts stay separate.
+
+Save multiple optional names and scale recipes per exercise and display
+unit on this device. Choose on weight stack opens setup for the first
+scale, then the saved list. Picking a physical plate changes the pending
+weight and the wheel scale while preserving repetitions. Template saves
+are independent of cancelling the workout draft.
+
 ## 2026-12-21 — Raw V11 set plan and equipment picker
 
 Open Sets in the Raw active workout to edit the current exercise. The

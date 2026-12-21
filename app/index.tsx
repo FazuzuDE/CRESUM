@@ -2193,6 +2193,18 @@ function AppContent({
                     setFocusSession(enabled ? activeSessionId : undefined)
                   }
                   weightSteps={steps}
+                  onStartPrepared={(draft, values) => {
+                    if (archiveOperation.current) return;
+                    try {
+                      const sessionId = store.startPrepared(draft);
+                      if (sessionId) setIncrements({ sessionId, values });
+                    } catch (problem) {
+                      Alert.alert(
+                        t('plan.startError'),
+                        presentAppError(t, problem, 'error.workoutOperation'),
+                      );
+                    }
+                  }}
                   onWeightStepChange={(key, step) => {
                     if (activeSessionId)
                       setIncrements({

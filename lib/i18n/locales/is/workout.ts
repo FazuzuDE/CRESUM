@@ -6,6 +6,9 @@ export default {
   'setPlan.work': 'Vinnusett',
   'setPlan.copy':
     'Afrita þyngd og endurtekningar í þau vinnusett sem eftir eru',
+  'stack.templates': 'Sniðmát fyrir lóð',
+  'stack.pick': 'Velja í lóðastæðu',
+  'stack.name': 'Heiti sniðmáts',
   'stack.steps': 'Í skrefum',
   'stack.manual': 'Handvirkt',
   'stack.stage': 'Hluti',

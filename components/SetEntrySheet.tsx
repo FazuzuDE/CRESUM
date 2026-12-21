@@ -1,3 +1,4 @@
+import { PlateChainSheet } from './PlateChainSheet';
 import {
   adjacentLevel,
   chainOptions,
@@ -64,6 +65,7 @@ export function SetEntrySheet({
   set,
   setNumber,
   weightStep,
+  onScale,
   libraryId,
   previous,
   busy = false,
@@ -79,6 +81,7 @@ export function SetEntrySheet({
   set: WorkoutSet;
   setNumber: number;
   weightStep?: WeightStep;
+  onScale?: (levels: readonly number[]) => void;
   libraryId: string;
   previous?: WorkoutSet;
   busy?: boolean;
@@ -126,6 +129,7 @@ export function SetEntrySheet({
     summary: string;
   }>();
   const [error, setError] = useState(false);
+  const [stackOpen, setStackOpen] = useState(false);
   const step = weightStep ?? entryStep(libraryId, unit);
   const canonical = (draft: SetValues, originalWeight: string) =>
     normalizedEntry({
@@ -308,6 +312,27 @@ export function SetEntrySheet({
       : confirmation
         ? () => setConfirmation(undefined)
         : onCancel;
+  if (stackOpen && onScale)
+    return (
+      <PlateChainSheet
+        pickWeight
+        initial={typeof step === 'number' ? undefined : step}
+        exerciseId={libraryId}
+        name={quickExerciseName ?? t('stack.templates')}
+        onClose={() => setStackOpen(false)}
+        onApply={(levels, weight) => {
+          if (weight === undefined) return;
+          onScale(levels);
+          setColumns((current) => [
+            chainOptions(levels, weight),
+            ...current.slice(1),
+          ]);
+          change('weight', weight);
+          setError(false);
+          setStackOpen(false);
+        }}
+      />
+    );
   return (
     <Modal
       visible
@@ -522,6 +547,17 @@ export function SetEntrySheet({
               contentContainerStyle={s.footerContent}
               keyboardShouldPersistTaps="handled"
             >
+              {onScale && libraryId !== 'bodyweight-step-up' ? (
+                <AppButton
+                  secondary
+                  title={t('stack.pick')}
+                  disabled={locked}
+                  onPress={() => {
+                    Keyboard.dismiss();
+                    setStackOpen(true);
+                  }}
+                />
+              ) : null}
               {showCalculator ? (
                 <AppButton
                   title={t('plates.title')}

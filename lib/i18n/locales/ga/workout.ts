@@ -6,6 +6,9 @@ export default {
   'setPlan.work': 'Sraith oibre',
   'setPlan.copy':
     'Cóipeáil an meáchan agus na hathráite chuig na sraitheanna oibre atá fágtha',
+  'stack.templates': 'Teimpléid meáchain',
+  'stack.pick': 'Roghnaigh ón gcruach meáchain',
+  'stack.name': 'Ainm an teimpléid',
   'stack.steps': 'De réir céimeanna',
   'stack.manual': 'De láimh',
   'stack.stage': 'Cuid',

@@ -474,6 +474,9 @@ function session(
   };
 }
 
+export const readActiveWorkout = (value: unknown): WorkoutSession =>
+  session(value, 'active');
+
 // Shared strict Core reader for completed-history adapters; no storage access.
 export const readCompletedWorkout = (value: unknown): WorkoutSession =>
   session(value, 'history');

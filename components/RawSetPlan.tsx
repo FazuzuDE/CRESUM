@@ -88,6 +88,7 @@ export function RawSetPlan({
   onEdit,
   onAdd,
   onRemove,
+  onStart,
   stepControls,
   dialog,
 }: {
@@ -100,6 +101,7 @@ export function RawSetPlan({
   onEdit: (id: string) => void;
   onAdd: () => void;
   onRemove?: (entries: WorkoutExercise[], name: string) => void;
+  onStart?: () => void;
   stepControls?: ReactNode;
   dialog: ReactNode;
 }) {
@@ -158,6 +160,7 @@ export function RawSetPlan({
     }),
   );
   const addDisabled = blocked || (!!e?.exerciseGroup && e.sets.length >= 20);
+  const launch = !machines && !help && onStart;
   let warmCount = 0,
     workCount = 0;
   return (
@@ -322,7 +325,9 @@ export function RawSetPlan({
                   </WorkoutListRow>
                 );
               })}
-              <Text style={s.small}>{t('workout.dragHint')}</Text>
+              {groups.length ? (
+                <Text style={s.small}>{t('workout.dragHint')}</Text>
+              ) : null}
             </>
           ) : (
             <>
@@ -337,6 +342,22 @@ export function RawSetPlan({
                 </View>
                 <PlanArtwork exercise={e.libraryId} size={78} />
               </View>
+              {onStart && e.exerciseGroup
+                ? session.exercises.map((member, i) =>
+                    member.exerciseGroup?.id === e.exerciseGroup?.id &&
+                    i !== session.currentExerciseIndex ? (
+                      <AppButton
+                        key={member.id}
+                        secondary
+                        title={workoutExerciseLabel(locale, member)}
+                        disabled={blocked}
+                        onPress={() =>
+                          update((current) => setCurrentExercise(current, i))
+                        }
+                      />
+                    ) : null,
+                  )
+                : null}
               <View style={s.section}>
                 <View style={s.bar}>
                   <Icon name="list" size={23} color={c.primary} />
@@ -522,9 +543,20 @@ export function RawSetPlan({
             ) : null}
           </View>
         ) : null}
+        {launch ? (
+          <Pressable
+            style={s.add}
+            disabled={blocked}
+            accessibilityRole="button"
+            onPress={onAdd}
+          >
+            <Icon name="add" size={22} color={c.primary} />
+            <Text style={s.link}>{t('setPlan.add')}</Text>
+          </Pressable>
+        ) : null}
         <AppButton
-          title={t('common.done')}
-          onPress={close}
+          title={launch ? t('templates.start') : t('common.done')}
+          onPress={launch || close}
           disabled={blocked}
         />
         {dialog}

@@ -6,6 +6,9 @@ export default {
   'setPlan.work': 'Darba piegājiens',
   'setPlan.copy':
     'Kopēt svaru un atkārtojumus uz atlikušajiem darba piegājieniem',
+  'stack.templates': 'Svaru bloka veidnes',
+  'stack.pick': 'Izvēlēties svaru blokā',
+  'stack.name': 'Veidnes nosaukums',
   'stack.steps': 'Pa soļiem',
   'stack.manual': 'Manuāli',
   'stack.stage': 'Posms',
