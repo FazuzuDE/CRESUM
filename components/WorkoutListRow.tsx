@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState, type ReactNode } from 'react';
+import { useLayoutEffect, useMemo, useState, type ReactNode } from 'react';
 import { Animated, Pressable, View } from 'react-native';
 import { Gesture, GestureDetector } from 'react-native-gesture-handler';
 import * as Haptics from 'expo-haptics';
@@ -27,7 +27,66 @@ type RowProps = {
   warm?: boolean;
 };
 
-// Stable recognizers across clock ticks, with permissions rechecked on release.
+// Keep gesture state outside rendering. Timer ticks can change permissions
+// without interrupting an active drag or resetting its target.
+function createRowMotion(row: RowProps, setHeld: (value: boolean) => void) {
+  const x = new Animated.Value(0),
+    y = new Animated.Value(0);
+  let height = 0,
+    target = row.index,
+    active = false;
+  return {
+    x,
+    y,
+    update(next: RowProps) {
+      row = next;
+    },
+    measure(value: number) {
+      height = value;
+    },
+    offset(dx: number) {
+      x.setValue(
+        Math.max(row.onDelete ? -84 : 0, Math.min(row.onCopy ? 84 : 0, dx)),
+      );
+    },
+    release(dx: number, ok: boolean) {
+      if (!ok || row.disabled) return;
+      if (dx <= -54 && row.onDelete) row.setMenu(true);
+      if (dx >= 54) row.onCopy?.();
+    },
+    lift() {
+      active = true;
+      target = row.index;
+      setHeld(true);
+      row.onLift(true);
+      void Haptics.selectionAsync?.().catch(() => {});
+    },
+    move(dy: number) {
+      if (!height) return;
+      const delta = Math.round(dy / height);
+      target = row.index;
+      for (let n = 0; n < Math.abs(delta); n++) {
+        if (!row.canMove(target + Math.sign(delta))) break;
+        target += Math.sign(delta);
+      }
+      const center = (target - row.index) * height;
+      y.setValue(
+        Math.max(center - height / 2, Math.min(center + height / 2, dy)),
+      );
+    },
+    drop(ok: boolean) {
+      if (ok && !row.disabled && row.canMove(target)) row.onMove(target);
+    },
+    reset() {
+      if (!active) return;
+      active = false;
+      row.onLift(false);
+      setHeld(false);
+      y.setValue(0);
+    },
+  };
+}
+
 export function WorkoutListRow(props: RowProps) {
   const {
     children,
@@ -47,14 +106,10 @@ export function WorkoutListRow(props: RowProps) {
   const { t } = useLocalization(),
     c = useAppColors(),
     s = useStyles();
-  const current = useRef(props);
-  current.current = props;
-  const x = useRef(new Animated.Value(0)).current,
-    y = useRef(new Animated.Value(0)).current;
   const [held, setHeld] = useState(false);
-  const height = useRef(0),
-    target = useRef(index),
-    active = useRef(false);
+  const [motion] = useState(() => createRowMotion(props, setHeld));
+  useLayoutEffect(() => motion.update(props), [motion, props]);
+  const { x, y, offset, release, lift, move, drop, reset } = motion;
   const movable =
     !disabled && !menu && (canMove(index - 1) || canMove(index + 1));
   const swipeable = !disabled && Boolean(onDelete || onCopy);
@@ -65,65 +120,20 @@ export function WorkoutListRow(props: RowProps) {
       .activeOffsetX([-12, 12])
       .failOffsetY([-10, 10])
       .runOnJS(true)
-      .onUpdate(({ translationX: dx }) => {
-        x.setValue(
-          Math.max(
-            current.current.onDelete ? -84 : 0,
-            Math.min(current.current.onCopy ? 84 : 0, dx),
-          ),
-        );
-      })
-      .onEnd(({ translationX: dx }, success) => {
-        const row = current.current;
-        if (!success || row.disabled) return;
-        if (dx <= -54 && row.onDelete) row.setMenu(true);
-        if (dx >= 54) row.onCopy?.();
-      })
-      .onFinalize(() => x.setValue(0));
+      .onUpdate((e) => offset(e.translationX))
+      .onEnd((e, ok) => release(e.translationX, ok))
+      .onFinalize(() => offset(0));
     const drag = Gesture.Pan()
       .enabled(movable)
       .maxPointers(1)
       .activateAfterLongPress(420)
       .runOnJS(true)
-      .onStart(() => {
-        active.current = true;
-        target.current = current.current.index;
-        setHeld(true);
-        current.current.onLift(true);
-        void Haptics.selectionAsync?.().catch(() => {});
-      })
-      .onUpdate(({ translationY: dy }) => {
-        if (!height.current) return;
-        const row = current.current,
-          delta = Math.round(dy / height.current);
-        let to = row.index;
-        for (let n = 0; n < Math.abs(delta); n++) {
-          if (!row.canMove(to + Math.sign(delta))) break;
-          to += Math.sign(delta);
-        }
-        target.current = to;
-        const center = (to - row.index) * height.current;
-        y.setValue(
-          Math.max(
-            center - height.current / 2,
-            Math.min(center + height.current / 2, dy),
-          ),
-        );
-      })
-      .onEnd((_, success) => {
-        const row = current.current;
-        if (success && !row.disabled && row.canMove(target.current))
-          row.onMove(target.current);
-      })
-      .onFinalize(() => {
-        if (!active.current) return;
-        active.current = false;
-        current.current.onLift(false);
-        setHeld(false);
-        y.setValue(0);
-      });
+      .onStart(lift)
+      .onUpdate((e) => move(e.translationY))
+      .onEnd((_, ok) => drop(ok))
+      .onFinalize(reset);
     return Gesture.Race(swipe, drag);
-  }, [movable, swipeable, x, y]);
+  }, [movable, swipeable, offset, release, lift, move, drop, reset]);
   const actions = [
     ...(canMove(index - 1)
       ? [{ label: t('workout.moveUp'), run: () => onMove(index - 1) }]
@@ -138,7 +148,7 @@ export function WorkoutListRow(props: RowProps) {
     <View
       style={[s.slot, held && s.lifted]}
       onLayout={(e) => {
-        height.current = e.nativeEvent.layout.height;
+        motion.measure(e.nativeEvent.layout.height);
       }}
     >
       {onCopy || onDelete ? (
