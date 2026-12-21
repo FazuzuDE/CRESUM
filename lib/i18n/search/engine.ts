@@ -121,6 +121,12 @@ function forms(value: string): string[] {
     /(\p{Script=Myanmar}) +(?=\p{Script=Myanmar})/gu,
     '$1',
   );
+  // Lao word breaks and optional consonant ligatures are search-only variants.
+  // Keep vowel and tone marks and the original written label.
+  const laoJoined = folded
+    .replace(/(\p{Script=Lao}) +(?=\p{Script=Lao})/gu, '$1')
+    .replace(/ໜ/gu, 'ຫນ')
+    .replace(/ໝ/gu, 'ຫມ');
   // Fold optional spaces and join controls in Telugu compound search terms.
   const teluguJoined = folded.replace(
     /(\p{Script=Telugu}) +(?=\p{Script=Telugu})/gu,
@@ -150,6 +156,7 @@ function forms(value: string): string[] {
       thaiJoined,
       khmerJoined,
       myanmarJoined,
+      laoJoined,
       teluguJoined,
       tamilJoined,
       presentation,

@@ -1427,3 +1427,19 @@ Myanmar-script terms without stripping dependent vowel signs. Keep the
 English source ledger synchronized after reviewing affected Burmese copy.
 Physical-device and independent linguistic acceptance remain separate from
 automated validation.
+
+## Lao (ລາວ)
+
+CRESUM bundles Lao as `lo`, using `lo-LA` formatting with Latin display
+digits and the Gregorian calendar. Device tags `lo`, `lo-LA` and
+`lo-Laoo-LA` select Lao; unsupported explicit scripts fall through to the
+next supported device language. Numeric entry accepts Lao digits and stores
+weights and repetitions in their canonical form. On clients without Lao ICU
+data, the fallback preserves the decimal comma, localized unit labels, and
+Lao Gregorian month and weekday names.
+
+The package covers the interface, exercise technique, offline catalog, search
+and iOS camera permission. Lao search supports optional word breaks and the
+common consonant ligature spellings in Lao terms without changing stored names
+or removing tone marks. Physical-device and independent linguistic acceptance
+remain separate from automated validation.

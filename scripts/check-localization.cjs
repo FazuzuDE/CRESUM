@@ -92,6 +92,7 @@ const strictCopyLocales = [
   'am',
   'km',
   'my',
+  'lo',
 ];
 
 const sourceReviewedLocales = [
@@ -134,6 +135,7 @@ const sourceReviewedLocales = [
   'am',
   'km',
   'my',
+  'lo',
 ];
 
 function validateReviewedSource(locale, current, reviewed) {
