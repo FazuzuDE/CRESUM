@@ -91,6 +91,12 @@ export const localeRegistry = {
   km: { flag: '🇰🇭', nativeName: 'ភាសាខ្មែរ', direction: 'ltr', released: false },
   my: { flag: '🇲🇲', nativeName: 'မြန်မာ', direction: 'ltr', released: false },
   lo: { flag: '🇱🇦', nativeName: 'ລາວ', direction: 'ltr', released: false },
+  mk: {
+    flag: '🇲🇰',
+    nativeName: 'Македонски',
+    direction: 'ltr',
+    released: false,
+  },
   ca: { flag: '🇪🇸', nativeName: 'Català', direction: 'ltr', released: false },
   ga: { flag: '🇮🇪', nativeName: 'Gaeilge', direction: 'ltr', released: false },
   sq: { flag: '🇦🇱', nativeName: 'Shqip', direction: 'ltr', released: false },
@@ -282,6 +288,11 @@ export function resolveLocale(
       const script = tag.toLowerCase().split('-')[1];
       if (/^[a-z]{4}$/.test(script ?? '') && script !== 'laoo') continue;
       return 'lo';
+    }
+    if (language === 'mk') {
+      const script = tag.toLowerCase().split('-')[1];
+      if (/^[a-z]{4}$/.test(script ?? '') && script !== 'cyrl') continue;
+      return 'mk';
     }
     if (language === 'km') {
       const script = tag.toLowerCase().split('-')[1];
