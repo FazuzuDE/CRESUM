@@ -26,10 +26,7 @@ jobs:
       github.actor == github.repository_owner &&
       github.triggering_actor == github.repository_owner &&
       fromJSON('["self-hosted","Linux","ARM64","cresum-ci"]') || fromJSON('["ubuntu-latest"]') }}
-    # PR checks need time for the full suite and both Expo exports.
-    timeout-minutes: >-
-      ${{ (github.event_name == 'pull_request' ||
-      (github.event_name == 'push' && github.ref == 'refs/heads/develop')) && 90 || 25 }}
+    timeout-minutes: 120
     env:
       CI: '1'
       EXPO_NO_TELEMETRY: '1'
@@ -148,9 +145,12 @@ jobs:
           exit 1
 
       - run: npm ci
-      - run: npm run check
-        env:
-          CRESUM_CI_EXCLUDE_EXHAUSTIVE_SEARCH: ${{ github.event_name == 'pull_request' && '1' || '0' }}
+      - name: Check PR configuration, source and localization
+        if: github.event_name == 'pull_request'
+        run: npm run check:static
+      - name: Run full checks outside pull requests
+        if: github.event_name != 'pull_request'
+        run: npm run check
       - name: Export Expo bundles on GitHub-hosted Linux
         id: hosted_export
         if: runner.environment == 'github-hosted'
@@ -199,21 +199,100 @@ jobs:
             "$RUNNER_TEMP"/cresum-oracle-npm.*) rm -rf -- "$npm_config_cache" ;;
           esac
 
+  tests_1:
+    name: Jest (1/6)
+    if: &only-pr github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      TEST_PART: '1'
+    outputs:
+      verified_part: ${{ steps.tests.outputs.verified_part }}
+    steps: &test-steps
+      - *checkout
+      - &hosted-node
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Verify Jest partition
+        id: tests
+        shell: bash
+        env:
+          CRESUM_CI_EXCLUDE_EXHAUSTIVE_SEARCH: '1'
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          npm test -- --shard="$TEST_PART/6" --bail
+          printf 'verified_part=%s/6:%s\n' "$TEST_PART" "$GITHUB_SHA" >> "$GITHUB_OUTPUT"
+
+  tests_2:
+    name: Jest (2/6)
+    if: *only-pr
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      TEST_PART: '2'
+    outputs:
+      verified_part: ${{ steps.tests.outputs.verified_part }}
+    steps: *test-steps
+
+  tests_3:
+    name: Jest (3/6)
+    if: *only-pr
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      TEST_PART: '3'
+    outputs:
+      verified_part: ${{ steps.tests.outputs.verified_part }}
+    steps: *test-steps
+
+  tests_4:
+    name: Jest (4/6)
+    if: *only-pr
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      TEST_PART: '4'
+    outputs:
+      verified_part: ${{ steps.tests.outputs.verified_part }}
+    steps: *test-steps
+
+  tests_5:
+    name: Jest (5/6)
+    if: *only-pr
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      TEST_PART: '5'
+    outputs:
+      verified_part: ${{ steps.tests.outputs.verified_part }}
+    steps: *test-steps
+
+  tests_6:
+    name: Jest (6/6)
+    if: *only-pr
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      TEST_PART: '6'
+    outputs:
+      verified_part: ${{ steps.tests.outputs.verified_part }}
+    steps: *test-steps
+
   search_1:
     name: Authored search synonyms (1/4)
-    if: &search-pr github.event_name == 'pull_request'
+    if: *only-pr
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     env:
       CRESUM_SEARCH_SHARD: '1'
     outputs:
       verified_shard: ${{ steps.synonyms.outputs.verified_shard }}
     steps: &search-steps
       - *checkout
-      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
-        with:
-          node-version-file: .nvmrc
-          cache: npm
+      - *hosted-node
       - run: npm ci
       - name: Verify authored synonym shard
         id: synonyms
@@ -225,9 +304,9 @@ jobs:
 
   search_2:
     name: Authored search synonyms (2/4)
-    if: *search-pr
+    if: *only-pr
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     env:
       CRESUM_SEARCH_SHARD: '2'
     outputs:
@@ -236,9 +315,9 @@ jobs:
 
   search_3:
     name: Authored search synonyms (3/4)
-    if: *search-pr
+    if: *only-pr
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     env:
       CRESUM_SEARCH_SHARD: '3'
     outputs:
@@ -247,9 +326,9 @@ jobs:
 
   search_4:
     name: Authored search synonyms (4/4)
-    if: *search-pr
+    if: *only-pr
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     env:
       CRESUM_SEARCH_SHARD: '4'
     outputs:
@@ -261,15 +340,40 @@ jobs:
     # this name for a given event; non-PR runs still use the original job directly.
     name: ${{ github.event_name == 'pull_request' && 'Quality checks' || 'PR quality gate (not applicable)' }}
     if: ${{ always() && github.event_name == 'pull_request' }}
-    needs: [quality, search_1, search_2, search_3, search_4]
+    needs:
+      [
+        quality,
+        tests_1,
+        tests_2,
+        tests_3,
+        tests_4,
+        tests_5,
+        tests_6,
+        search_1,
+        search_2,
+        search_3,
+        search_4,
+      ]
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Require core and every exact search shard
+      - name: Require core and every Jest and search partition
         shell: bash
         env:
           CORE: ${{ needs.quality.result }}
           CORE_SHA: ${{ needs.quality.outputs.verified_sha }}
+          TESTS_1: ${{ needs.tests_1.result }}
+          TESTS_2: ${{ needs.tests_2.result }}
+          TESTS_3: ${{ needs.tests_3.result }}
+          TESTS_4: ${{ needs.tests_4.result }}
+          TESTS_5: ${{ needs.tests_5.result }}
+          TESTS_6: ${{ needs.tests_6.result }}
+          PART_1: ${{ needs.tests_1.outputs.verified_part }}
+          PART_2: ${{ needs.tests_2.outputs.verified_part }}
+          PART_3: ${{ needs.tests_3.outputs.verified_part }}
+          PART_4: ${{ needs.tests_4.outputs.verified_part }}
+          PART_5: ${{ needs.tests_5.outputs.verified_part }}
+          PART_6: ${{ needs.tests_6.outputs.verified_part }}
           SEARCH_1: ${{ needs.search_1.result }}
           SEARCH_2: ${{ needs.search_2.result }}
           SEARCH_3: ${{ needs.search_3.result }}
@@ -280,11 +384,18 @@ jobs:
           SHARD_4: ${{ needs.search_4.outputs.verified_shard }}
         run: |
           failed=0
+          for index in 1 2 3 4 5 6; do
+            receipt="PART_$index"
+            if [[ "${!receipt}" != "$index/6:$GITHUB_SHA" ]]; then
+              printf 'Jest partition %s did not verify its partition and revision.\n' "$index" >&2
+              failed=1
+            fi
+          done
           if [[ -z "$GITHUB_SHA" || "$CORE_SHA" != "$GITHUB_SHA" ]]; then
             printf 'Quality core did not verify this PR revision.\n' >&2
             failed=1
           fi
-          for job in CORE SEARCH_1 SEARCH_2 SEARCH_3 SEARCH_4; do
+          for job in CORE TESTS_1 TESTS_2 TESTS_3 TESTS_4 TESTS_5 TESTS_6 SEARCH_1 SEARCH_2 SEARCH_3 SEARCH_4; do
             if [[ "${!job}" != success ]]; then
               printf '%s did not succeed: %s\n' "$job" "${!job}" >&2
               failed=1

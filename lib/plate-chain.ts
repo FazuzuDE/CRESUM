@@ -1,26 +1,19 @@
 import type { WeightUnit } from './weight-units';
 
+import {
+  effectiveMarks,
+  maxLevel,
+  maxPlates,
+  validChain,
+  type PlateTemplate,
+} from './plate-ranges';
+export { maxLevel, maxPlates, validChain } from './plate-ranges';
+
 // The wheel and buttons share a single scale. Stack levels are integer
 // hundredths of the selected display unit. Fixed steps stay in display units.
 export type WeightStep = number | readonly number[];
 export type ChainMode = 'marks' | 'deltas';
-export const maxLevel = 99900;
-export const maxPlates = 999;
 export const displayLevel = (n: number) => String(n / 100);
-export function validChain(levels: unknown): levels is number[] {
-  return (
-    Array.isArray(levels) &&
-    levels.length >= 2 &&
-    levels.length <= maxPlates &&
-    levels.every(
-      (n, i) =>
-        Number.isInteger(n) &&
-        n >= 0 &&
-        n <= maxLevel &&
-        (!i || n > levels[i - 1]),
-    )
-  );
-}
 export function chainOptions(levels: readonly number[], current: string) {
   const rows = levels.map(displayLevel);
   const exact = current.trim().replace(',', '.');
@@ -135,9 +128,37 @@ type Storage = {
   getItem: (key: string) => Promise<string | null>;
   setItem: (key: string, value: string) => Promise<unknown>;
 };
+function validStoredTemplate(value: unknown): value is PlateTemplate {
+  if (
+    !value ||
+    typeof value !== 'object' ||
+    !('kind' in value) ||
+    !('extra' in value) ||
+    typeof value.extra !== 'number'
+  )
+    return false;
+  if (value.kind === 'manual' && 'marks' in value && validChain(value.marks)) {
+    return !!effectiveMarks({
+      kind: 'manual',
+      marks: value.marks,
+      extra: value.extra,
+    });
+  }
+  return (
+    value.kind === 'steps' &&
+    'ranges' in value &&
+    Array.isArray(value.ranges) &&
+    !!effectiveMarks({
+      kind: 'steps',
+      ranges: value.ranges,
+      extra: value.extra,
+    })
+  );
+}
+
 async function readTemplates(
   storage: Storage,
-): Promise<Record<string, number[]>> {
+): Promise<Record<string, number[] | PlateTemplate>> {
   const source = await storage.getItem(CHAIN_KEY);
   if (source === null) return {};
   const data = JSON.parse(source);
@@ -145,24 +166,35 @@ async function readTemplates(
     !data ||
     typeof data !== 'object' ||
     Array.isArray(data) ||
-    !Object.values(data).every(validChain)
+    !Object.values(data).every((x) => validChain(x) || validStoredTemplate(x))
   )
     throw new Error('Invalid plate templates');
   return data;
 }
 let pending = Promise.resolve();
 export const waitForChainWrites = () => pending;
-export async function readChain(storage: Storage, key: string) {
+export async function readTemplate(
+  storage: Storage,
+  key: string,
+): Promise<PlateTemplate | undefined> {
   await pending;
-  return (await readTemplates(storage))[key] ?? [];
+  const value = (await readTemplates(storage))[key];
+  return Array.isArray(value)
+    ? { kind: 'manual', marks: value, extra: 0 }
+    : value;
+}
+export async function readChain(storage: Storage, key: string) {
+  const saved = await readTemplate(storage, key);
+  return saved ? (effectiveMarks(saved) ?? []) : [];
 }
 export function saveChain(
   storage: Storage,
   key: string,
-  chain: readonly number[],
+  chain: readonly number[] | PlateTemplate,
 ) {
   const result = pending.then(async () => {
-    if (!validChain(chain)) throw new Error('Invalid plate chain');
+    if (!('kind' in chain ? effectiveMarks(chain) : validChain(chain)))
+      throw new Error('Invalid plate chain');
     const templates = await readTemplates(storage);
     await storage.setItem(
       CHAIN_KEY,

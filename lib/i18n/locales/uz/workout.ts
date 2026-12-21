@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'Qadamlar bilan',
+  'stack.manual': 'Qo‘lda',
+  'stack.stage': 'Bosqich',
+  'stack.addRange': 'Oraliq qo‘shish',
+  'stack.low': 'Boshlanish',
+  'stack.high': 'Oxiri',
+  'stack.step': 'Qadam',
+  'stack.extra': 'Qo‘shimcha vazn',
   'stack.uneven': 'Turli qadamlar',
   'stack.marks': 'Plita ogʻirliklari',
   'stack.deltas': 'Qoʻshimchalar',

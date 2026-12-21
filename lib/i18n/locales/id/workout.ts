@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'Per langkah',
+  'stack.manual': 'Secara manual',
+  'stack.stage': 'Tahap',
+  'stack.addRange': 'Tambah rentang',
+  'stack.low': 'Dari',
+  'stack.high': 'Hingga',
+  'stack.step': 'Langkah',
+  'stack.extra': 'Beban tambahan',
   'stack.uneven': 'Langkah bervariasi',
   'stack.marks': 'Beban pada pelat',
   'stack.deltas': 'Penambahan',

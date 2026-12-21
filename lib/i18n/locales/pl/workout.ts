@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'Krokami',
+  'stack.manual': 'Ręcznie',
+  'stack.stage': 'Etap',
+  'stack.addRange': 'Dodaj zakres',
+  'stack.low': 'Od',
+  'stack.high': 'Do',
+  'stack.step': 'Krok',
+  'stack.extra': 'Dodatkowe obciążenie',
   'stack.uneven': 'Zmienne kroki',
   'stack.marks': 'Ciężary na płytkach',
   'stack.deltas': 'Przyrosty',

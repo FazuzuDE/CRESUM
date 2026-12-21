@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'Volgens stappe',
+  'stack.manual': 'Handmatig',
+  'stack.stage': 'Fase',
+  'stack.addRange': 'Voeg reeks by',
+  'stack.low': 'Van',
+  'stack.high': 'Tot',
+  'stack.step': 'Stap',
+  'stack.extra': 'Ekstra gewig',
   'stack.uneven': 'Wisselende stappe',
   'stack.marks': 'Plaatgewigte',
   'stack.deltas': 'Verhogings',

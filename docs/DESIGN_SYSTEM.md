@@ -1,5 +1,18 @@
 # CRESUM Design System v1.0
 
+## 2026-12-21 — Raw plate ranges and extra load
+
+In the uneven-step sheet, keep By steps and Manual above a shared stack.
+Show each stage with its bounds and cycle. Tap to edit, or add a new range.
+Place the plus beside the last step. Selecting either boundary or a step
+retargets the same ruler and in-place decimal pad. Use quick ±5 adjustments
+for bounds and extra load. Back or a downward header swipe cancels the
+innermost draft. Keep the outer Save outside the scrolling content.
+
+Show the CRESUM stack with indexed plates, pin holes, both units and actual
+increments. Plate edits use base markings. Show the effective weight span
+with extra load enabled. Keep the manual list editor keyboard-free.
+
 ## 2026-12-21 — Raw Performance V2 plate chains (V11)
 
 The [approved Russian interaction reference](../prototypes/sets-v11/index.html)

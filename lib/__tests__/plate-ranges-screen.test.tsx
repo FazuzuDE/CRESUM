@@ -1,0 +1,141 @@
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import { TextInput } from 'react-native';
+import { PlateChainSheet } from '../../components/PlateChainSheet';
+import { PlateStack } from '../../components/PlateStack';
+import { AppButton } from '../../components/AppButton';
+import { isPressable } from './pressable';
+import { readTemplate, templateKey } from '../plate-chain';
+const { act, create } = jest.requireActual('react-test-renderer');
+jest.mock('@react-native-async-storage/async-storage', () =>
+  jest.requireActual(
+    '@react-native-async-storage/async-storage/jest/async-storage-mock',
+  ),
+);
+jest.mock('react-native-safe-area-context', () => ({
+  SafeAreaView: jest.requireActual('react-native').View,
+}));
+jest.mock('@expo/vector-icons', () => ({
+  Ionicons: jest.requireActual('react-native').View,
+}));
+jest.mock('expo-font', () => ({ loadAsync: jest.fn(async () => {}) }));
+jest.mock('expo-haptics', () => ({ selectionAsync: jest.fn(async () => {}) }));
+jest.mock('expo-blur', () => ({
+  BlurView: jest.requireActual('react-native').View,
+}));
+
+let view: ReturnType<typeof create>;
+const apply = jest.fn(),
+  close = jest.fn();
+const press = (label: string) =>
+  act(() => {
+    const target =
+      view.root
+        .findAll(isPressable)
+        .find((n: any) => n.props.accessibilityLabel === label) ??
+      view.root
+        .findAllByType(AppButton)
+        .find((n: any) => n.props.title === label);
+    if (!target || target.props.disabled) throw new Error(label);
+    target.props.onPress();
+  });
+const stack = () => view.root.findByType(PlateStack).props;
+beforeEach(async () => {
+  await AsyncStorage.clear();
+  apply.mockClear();
+  close.mockClear();
+  await act(async () => {
+    view = create(
+      <PlateChainSheet
+        exerciseId="bench"
+        name="Bench"
+        onApply={apply}
+        onClose={close}
+      />,
+    );
+  });
+});
+afterEach(() => {
+  act(() => view.unmount());
+});
+it('keeps new ranges isolated until both saves and never summons a text keyboard', async () => {
+  press('By steps');
+  expect(stack().marks.at(-1)).toBe(5000);
+  press('Add range');
+  expect(view.root.findAllByType(TextInput)).toHaveLength(0);
+  press('To');
+  press('Increase weight');
+  press('Add · Step');
+  press('Decrease weight');
+  press('Close');
+  expect(stack().marks.at(-1)).toBe(5000);
+  expect(close).not.toHaveBeenCalled();
+  press('Add range');
+  press('To');
+  press('Increase weight');
+  press('Add · Step');
+  press('Decrease weight');
+  press('Add range');
+  expect(stack().marks.slice(9, 14)).toEqual([5000, 5500, 6000, 6400, 6795]);
+  expect(stack().marks.at(-1)).toBe(10100);
+  press('Extra weight');
+  press('Increase weight');
+  press('Save');
+  expect(stack().extra).toBe(500);
+  expect(apply).not.toHaveBeenCalled();
+  await act(async () => {
+    press('Save');
+  });
+  expect(apply).toHaveBeenCalledTimes(1);
+  expect(apply.mock.calls[0][0].slice(9, 14)).toEqual([
+    5500, 6000, 6500, 6900, 7295,
+  ]);
+  const saved = await readTemplate(AsyncStorage, templateKey('bench', 'kg'));
+  expect(saved).toMatchObject({
+    kind: 'steps',
+    extra: 500,
+    ranges: [{ steps: [500, 400] }, { steps: [500, 400, 395] }],
+  });
+});
+it('previews the same levels in manual modes and edits a single mark without shifting its neighbors', () => {
+  press('By steps');
+  press('Manual');
+  press('Increments');
+  const initial = stack().marks;
+  press('Edit · Increments');
+  press('Add weight');
+  press('Undo');
+  press('Save');
+  expect(stack().marks).toEqual(initial);
+  press('Plate weights');
+  act(() => stack().edit(1));
+  press('Increase weight');
+  press('Save');
+  expect(stack().marks.slice(0, 3)).toEqual([900, 1405, 1800]);
+  expect(apply).not.toHaveBeenCalled();
+});
+it('sets the second endpoint and extra load exactly using the built-in pad', () => {
+  press('By steps');
+  press('Add range');
+  press('To');
+  const keypad = () =>
+    act(() =>
+      view.root
+        .findAll(isPressable)
+        .find((node: any) => node.props.children?.props?.children === 'Keypad')
+        .props.onPress(),
+    );
+  keypad();
+  for (const digit of '120') press(digit);
+  press('Add range');
+  expect(stack().marks.at(-1)).toBe(12000);
+  press('Extra weight');
+  keypad();
+  for (const digit of '2.31') press(digit);
+  press('Save');
+  expect(stack().extra).toBe(231);
+  press('Extra weight');
+  press('Decrease weight');
+  press('Close');
+  expect(stack().extra).toBe(231);
+  expect(apply).not.toHaveBeenCalled();
+});

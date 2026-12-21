@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'A Schrëtt',
+  'stack.manual': 'Vun Hand',
+  'stack.stage': 'Etapp',
+  'stack.addRange': 'Beräich dobäisetzen',
+  'stack.low': 'Vun',
+  'stack.high': 'Bis',
+  'stack.step': 'Schrëtt',
+  'stack.extra': 'Zousazgewiicht',
   'stack.uneven': 'Variabel Schrëtt',
   'stack.marks': 'Gewiichter op de Placken',
   'stack.deltas': 'Erhéijungen',

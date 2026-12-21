@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'Žingsniais',
+  'stack.manual': 'Rankiniu būdu',
+  'stack.stage': 'Etapas',
+  'stack.addRange': 'Pridėti intervalą',
+  'stack.low': 'Nuo',
+  'stack.high': 'Iki',
+  'stack.step': 'Žingsnis',
+  'stack.extra': 'Papildomas svoris',
   'stack.uneven': 'Kintamas žingsnis',
   'stack.marks': 'Plokščių svoriai',
   'stack.deltas': 'Prieaugiai',

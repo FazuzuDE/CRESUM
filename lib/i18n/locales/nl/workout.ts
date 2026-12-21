@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'In stappen',
+  'stack.manual': 'Handmatig',
+  'stack.stage': 'Fase',
+  'stack.addRange': 'Bereik toevoegen',
+  'stack.low': 'Van',
+  'stack.high': 'Tot',
+  'stack.step': 'Stap',
+  'stack.extra': 'Extra gewicht',
   'stack.uneven': 'Wisselende stappen',
   'stack.marks': 'Plaatgewichten',
   'stack.deltas': 'Verhogingen',

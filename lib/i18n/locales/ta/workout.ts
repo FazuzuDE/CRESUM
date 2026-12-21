@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'படிப்படியாக',
+  'stack.manual': 'கைமுறையாக',
+  'stack.stage': 'கட்டம்',
+  'stack.addRange': 'வரம்பைச் சேர்',
+  'stack.low': 'தொடக்கம்',
+  'stack.high': 'முடிவு',
+  'stack.step': 'படி',
+  'stack.extra': 'கூடுதல் எடை',
   'stack.uneven': 'மாறும் படிகள்',
   'stack.marks': 'தகடுகளின் எடைகள்',
   'stack.deltas': 'அதிகரிப்புகள்',

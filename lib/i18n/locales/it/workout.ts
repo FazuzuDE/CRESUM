@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'Per incrementi',
+  'stack.manual': 'A mano',
+  'stack.stage': 'Fase',
+  'stack.addRange': 'Aggiungi intervallo',
+  'stack.low': 'Da',
+  'stack.high': 'A',
+  'stack.step': 'Passo',
+  'stack.extra': 'Peso aggiuntivo',
   'stack.uneven': 'Passi variabili',
   'stack.marks': 'Pesi delle piastre',
   'stack.deltas': 'Incrementi',

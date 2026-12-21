@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'Urratsez urrats',
+  'stack.manual': 'Eskuz',
+  'stack.stage': 'Tartea',
+  'stack.addRange': 'Gehitu tartea',
+  'stack.low': 'Hasiera',
+  'stack.high': 'Amaiera',
+  'stack.step': 'Urratsa',
+  'stack.extra': 'Pisu gehigarria',
   'stack.uneven': 'Urrats aldakorrak',
   'stack.marks': 'Plaken pisuak',
   'stack.deltas': 'Gehikuntzak',

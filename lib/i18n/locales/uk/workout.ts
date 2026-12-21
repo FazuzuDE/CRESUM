@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'За кроками',
+  'stack.manual': 'Вручну',
+  'stack.stage': 'Етап',
+  'stack.addRange': 'Додати проміжок',
+  'stack.low': 'Від',
+  'stack.high': 'До',
+  'stack.step': 'Крок',
+  'stack.extra': 'Додатковий вантаж',
   'stack.uneven': 'Нерівномірно',
   'stack.marks': 'Вага на плитах',
   'stack.deltas': 'Прирости',

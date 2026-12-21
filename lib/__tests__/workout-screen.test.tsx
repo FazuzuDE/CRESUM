@@ -969,20 +969,8 @@ it('preserves logged sets and the rest deadline across theme switches and relaun
     expect(button('Focus mode').props.checked).toBe(true);
     expect(button('Add exercise')).toBeDefined();
     await act(async () => pressable('Uneven steps').props.onPress());
-    await act(async () =>
-      view!.root
-        .findAll(isPressable)
-        .filter((node: any) => node.props.accessibilityLabel === 'Increments')
-        .at(-1)
-        .props.onPress(),
-    );
-    await act(async () =>
-      view!.root
-        .findAll(isPressable)
-        .filter((node: any) => node.props.accessibilityLabel === 'Increments')
-        .at(-1)
-        .props.onPress(),
-    );
+    await act(async () => pressable('Increments').props.onPress());
+    await act(async () => pressable('Edit · Increments').props.onPress());
     await act(async () => pressable('Add weight').props.onPress());
     expect(button('Save').props.disabled).toBe(true);
     await act(async () => pressable('Add weight').props.onPress());

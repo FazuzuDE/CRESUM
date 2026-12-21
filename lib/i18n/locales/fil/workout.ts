@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'Bawat hakbang',
+  'stack.manual': 'Manu-mano',
+  'stack.stage': 'Yugto',
+  'stack.addRange': 'Magdagdag ng saklaw',
+  'stack.low': 'Mula',
+  'stack.high': 'Hanggang',
+  'stack.step': 'Hakbang',
+  'stack.extra': 'Dagdag na bigat',
   'stack.uneven': 'Iba-ibang agwat',
   'stack.marks': 'Bigat ng mga plato',
   'stack.deltas': 'Mga dagdag',

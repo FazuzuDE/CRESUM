@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'Me hapa',
+  'stack.manual': 'Me dorë',
+  'stack.stage': 'Faza',
+  'stack.addRange': 'Shto interval',
+  'stack.low': 'Nga',
+  'stack.high': 'Deri në',
+  'stack.step': 'Hapi',
+  'stack.extra': 'Peshë shtesë',
   'stack.uneven': 'Hapa të ndryshëm',
   'stack.marks': 'Peshat e pllakave',
   'stack.deltas': 'Shtesat',

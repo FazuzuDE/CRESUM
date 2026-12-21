@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'Po koracima',
+  'stack.manual': 'Ručno',
+  'stack.stage': 'Faza',
+  'stack.addRange': 'Dodaj raspon',
+  'stack.low': 'Od',
+  'stack.high': 'Do',
+  'stack.step': 'Korak',
+  'stack.extra': 'Dodatno opterećenje',
   'stack.uneven': 'Različiti koraci',
   'stack.marks': 'Težine ploča',
   'stack.deltas': 'Povećanja',

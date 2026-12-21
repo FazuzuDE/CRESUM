@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'По корацима',
+  'stack.manual': 'Ручно',
+  'stack.stage': 'Фаза',
+  'stack.addRange': 'Додај опсег',
+  'stack.low': 'Од',
+  'stack.high': 'До',
+  'stack.step': 'Корак',
+  'stack.extra': 'Додатна тежина',
   'stack.uneven': 'Различити кораци',
   'stack.marks': 'Тежине плоча',
   'stack.deltas': 'Повећања',

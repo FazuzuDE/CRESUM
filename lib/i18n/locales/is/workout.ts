@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'Í skrefum',
+  'stack.manual': 'Handvirkt',
+  'stack.stage': 'Hluti',
+  'stack.addRange': 'Bæta við bili',
+  'stack.low': 'Frá',
+  'stack.high': 'Til',
+  'stack.step': 'Skref',
+  'stack.extra': 'Aukaþyngd',
   'stack.uneven': 'Breytileg skref',
   'stack.marks': 'Þyngd platna',
   'stack.deltas': 'Hækkanir',

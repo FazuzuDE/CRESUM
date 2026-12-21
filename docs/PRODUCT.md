@@ -1,5 +1,21 @@
 # CRESUM — Product Definition
 
+## 2026-12-21 — Raw plate ranges and extra load
+
+In the Raw active workout, use By steps to build a scale from one or more
+ordered, non-overlapping weight ranges. Each starts at its own first plate
+and repeats its positive increments independently. The final plate is the
+specified maximum, even for an incomplete cycle. For example, 9–50 and
+55–120 with steps 5, 4 yield 41, 45, 50, 55, 60, 64 near the boundary and
+118, 120 at the end. Store hundredths, up to 999 plates and 999 units.
+
+Keep the additional load separate from the machine markings. Add it once
+to every level for the preview, wheel and inline controls. Saving a single
+plate correction switches to a manual sequence, preserving adjacent marks.
+Saving the outer sheet stores one editable recipe per exercise and unit.
+Read older arrays as manual scales with zero extra load. Reopening respects
+the current session if a stored template differs. No set or history writes.
+
 ## 2026-12-21 — Raw Performance V2 plate chains (V11)
 
 In the active workout, use the uneven-step control next to the standard steps.

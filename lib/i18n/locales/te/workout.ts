@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'దశలవారీగా',
+  'stack.manual': 'మాన్యువల్‌గా',
+  'stack.stage': 'భాగం',
+  'stack.addRange': 'పరిధిని జోడించండి',
+  'stack.low': 'ప్రారంభం',
+  'stack.high': 'ముగింపు',
+  'stack.step': 'దశ',
+  'stack.extra': 'అదనపు బరువు',
   'stack.uneven': 'వేర్వేరు దశలు',
   'stack.marks': 'ప్లేట్ల బరువులు',
   'stack.deltas': 'పెంపులు',

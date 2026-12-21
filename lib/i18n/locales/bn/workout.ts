@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'ধাপে ধাপে',
+  'stack.manual': 'নিজে লিখুন',
+  'stack.stage': 'পর্যায়',
+  'stack.addRange': 'সীমা যোগ করুন',
+  'stack.low': 'শুরু',
+  'stack.high': 'শেষ',
+  'stack.step': 'ধাপ',
+  'stack.extra': 'অতিরিক্ত ওজন',
   'stack.uneven': 'ভিন্ন ধাপ',
   'stack.marks': 'প্লেটের ওজন',
   'stack.deltas': 'বৃদ্ধি',

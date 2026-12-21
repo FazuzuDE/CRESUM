@@ -1,5 +1,13 @@
 # CRESUM Decision Log
 
+## 2026-12-21 — Raw plate ranges and extra load
+
+Extend the approved V11 Raw weight editor with separate cycles per range
+and an optional load added once. A shortened final increment preserves the
+explicit maximum. An individual plate correction becomes a manual draft.
+Retain existing plain arrays on read. The outer Save activates the scale.
+Physical device review remains open.
+
 ## 2026-12-21 — Raw Performance V2 plate chains (V11)
 
 Approved the V11 sets reference. Replace keyboard-dependent multiline

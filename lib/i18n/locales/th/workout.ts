@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'ตามขั้น',
+  'stack.manual': 'ป้อนเอง',
+  'stack.stage': 'ช่วง',
+  'stack.addRange': 'เพิ่มช่วง',
+  'stack.low': 'จาก',
+  'stack.high': 'ถึง',
+  'stack.step': 'ขั้น',
+  'stack.extra': 'น้ำหนักเสริม',
   'stack.uneven': 'ขั้นไม่เท่ากัน',
   'stack.marks': 'น้ำหนักบนแผ่น',
   'stack.deltas': 'น้ำหนักที่เพิ่ม',

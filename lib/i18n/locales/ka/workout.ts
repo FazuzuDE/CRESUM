@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'ბიჯებით',
+  'stack.manual': 'ხელით',
+  'stack.stage': 'ეტაპი',
+  'stack.addRange': 'შუალედის დამატება',
+  'stack.low': 'დასაწყისი',
+  'stack.high': 'დასასრული',
+  'stack.step': 'ბიჯი',
+  'stack.extra': 'დამატებითი წონა',
   'stack.uneven': 'ცვლადი ბიჯი',
   'stack.marks': 'ფილების წონა',
   'stack.deltas': 'ნამატები',

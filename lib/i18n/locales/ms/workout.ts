@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'Mengikut langkah',
+  'stack.manual': 'Secara manual',
+  'stack.stage': 'Peringkat',
+  'stack.addRange': 'Tambah julat',
+  'stack.low': 'Dari',
+  'stack.high': 'Hingga',
+  'stack.step': 'Langkah',
+  'stack.extra': 'Beban tambahan',
   'stack.uneven': 'Langkah berubah',
   'stack.marks': 'Berat plat',
   'stack.deltas': 'Pertambahan',

@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'Քայլերով',
+  'stack.manual': 'Ձեռքով',
+  'stack.stage': 'Փուլ',
+  'stack.addRange': 'Ավելացնել միջակայք',
+  'stack.low': 'Սկիզբ',
+  'stack.high': 'Վերջ',
+  'stack.step': 'Քայլ',
+  'stack.extra': 'Լրացուցիչ քաշ',
   'stack.uneven': 'Փոփոխական քայլ',
   'stack.marks': 'Սալերի քաշերը',
   'stack.deltas': 'Հավելումներ',

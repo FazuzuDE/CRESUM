@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'Stegvis',
+  'stack.manual': 'Manuellt',
+  'stack.stage': 'Etapp',
+  'stack.addRange': 'Lägg till intervall',
+  'stack.low': 'Från',
+  'stack.high': 'Till',
+  'stack.step': 'Steg',
+  'stack.extra': 'Extra vikt',
   'stack.uneven': 'Varierande steg',
   'stack.marks': 'Viktplattornas vikter',
   'stack.deltas': 'Ökningar',

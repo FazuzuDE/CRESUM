@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'Per passos',
+  'stack.manual': 'Manualment',
+  'stack.stage': 'Tram',
+  'stack.addRange': 'Afegeix un tram',
+  'stack.low': 'Des de',
+  'stack.high': 'Fins a',
+  'stack.step': 'Pas',
+  'stack.extra': 'Pes addicional',
   'stack.uneven': 'Passos variables',
   'stack.marks': 'Pesos de les plaques',
   'stack.deltas': 'Increments de pes',

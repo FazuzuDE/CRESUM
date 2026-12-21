@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'By steps',
+  'stack.manual': 'Manual',
+  'stack.stage': 'Stage',
+  'stack.addRange': 'Add range',
+  'stack.low': 'From',
+  'stack.high': 'To',
+  'stack.step': 'Step',
+  'stack.extra': 'Extra weight',
   'stack.uneven': 'Uneven steps',
   'stack.marks': 'Plate weights',
   'stack.deltas': 'Increments',

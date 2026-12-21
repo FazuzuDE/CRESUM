@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'Қадам бойынша',
+  'stack.manual': 'Қолмен',
+  'stack.stage': 'Кезең',
+  'stack.addRange': 'Аралық қосу',
+  'stack.low': 'Басы',
+  'stack.high': 'Соңы',
+  'stack.step': 'Қадам',
+  'stack.extra': 'Қосымша салмақ',
   'stack.uneven': 'Әртүрлі қадам',
   'stack.marks': 'Плиталардағы салмақ',
   'stack.deltas': 'Қосылатын салмақ',

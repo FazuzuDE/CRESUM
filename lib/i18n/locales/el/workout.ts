@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'Ανά βήμα',
+  'stack.manual': 'Χειροκίνητα',
+  'stack.stage': 'Στάδιο',
+  'stack.addRange': 'Προσθήκη εύρους',
+  'stack.low': 'Από',
+  'stack.high': 'Έως',
+  'stack.step': 'Βήμα',
+  'stack.extra': 'Πρόσθετο βάρος',
   'stack.uneven': 'Μεταβλητά βήματα',
   'stack.marks': 'Βάρη πλακών',
   'stack.deltas': 'Αυξήσεις',

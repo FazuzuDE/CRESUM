@@ -12410,5 +12410,21 @@
     "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:fontVariant/ObjectLiteralExpression/PropertyAssignment:large",
     "kind": "internal",
     "reason": "React Native font variant for fixed-width digits."
+  },
+  {
+    "file": "components/PlateStack.tsx",
+    "line": 37,
+    "text": "CRESUM",
+    "context": "JsxText/JsxElement/JsxElement/JsxElement/ParenthesizedExpression",
+    "kind": "brand",
+    "reason": "CRESUM wordmark on the plate stack."
+  },
+  {
+    "file": "components/PlateStack.tsx",
+    "line": 89,
+    "text": "lb",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxElement/JsxElement",
+    "kind": "canonical",
+    "reason": "Pounds unit symbol shared by the weight controls."
   }
 ]

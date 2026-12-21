@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'Adım adım',
+  'stack.manual': 'Elle',
+  'stack.stage': 'Aşama',
+  'stack.addRange': 'Aralık ekle',
+  'stack.low': 'Başlangıç',
+  'stack.high': 'Bitiş',
+  'stack.step': 'Adım',
+  'stack.extra': 'Ek ağırlık',
   'stack.uneven': 'Değişken adım',
   'stack.marks': 'Plaka ağırlıkları',
   'stack.deltas': 'Artışlar',

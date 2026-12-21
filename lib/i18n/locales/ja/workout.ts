@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': '刻み幅で設定',
+  'stack.manual': '手動入力',
+  'stack.stage': '区間',
+  'stack.addRange': '区間を追加',
+  'stack.low': '開始',
+  'stack.high': '終了',
+  'stack.step': '刻み幅',
+  'stack.extra': '追加ウェイト',
   'stack.uneven': '不均等な間隔',
   'stack.marks': 'プレートの表示重量',
   'stack.deltas': '増分',

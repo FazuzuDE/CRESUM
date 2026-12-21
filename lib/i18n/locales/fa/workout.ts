@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'گام‌به‌گام',
+  'stack.manual': 'دستی',
+  'stack.stage': 'مرحله',
+  'stack.addRange': 'افزودن بازه',
+  'stack.low': 'از',
+  'stack.high': 'تا',
+  'stack.step': 'گام',
+  'stack.extra': 'وزنهٔ اضافی',
   'stack.uneven': 'گام‌های متغیر',
   'stack.marks': 'وزن صفحات',
   'stack.deltas': 'افزایش‌ها',

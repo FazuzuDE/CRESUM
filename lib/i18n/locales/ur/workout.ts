@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'مرحلہ وار',
+  'stack.manual': 'دستی طور پر',
+  'stack.stage': 'مرحلہ',
+  'stack.addRange': 'حد شامل کریں',
+  'stack.low': 'سے',
+  'stack.high': 'تک',
+  'stack.step': 'قدم',
+  'stack.extra': 'اضافی وزن',
   'stack.uneven': 'مختلف وقفے',
   'stack.marks': 'پلیٹوں کے وزن',
   'stack.deltas': 'اضافے',

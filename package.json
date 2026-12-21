@@ -1,6 +1,6 @@
 {
   "name": "cresum",
-  "version": "0.5.79",
+  "version": "0.5.80",
   "private": true,
   "engines": {
     "node": ">=22.16.0 <23",
@@ -22,7 +22,8 @@
     "config:check": "node scripts/check-config.cjs && expo config --type public",
     "deps:check": "expo install --check",
     "check:preflight": "npm run version:check && npm run deps:check",
-    "check": "npm run check:preflight && npm run typecheck && npm run lint && npm run format:check && npm run anatomy:check && npm run i18n:check && npm test && npm run config:check",
+    "check": "npm run check:static && npm test",
+    "check:static": "npm run check:preflight && npm run typecheck && npm run lint && npm run format:check && npm run anatomy:check && npm run i18n:check && npm run config:check",
     "i18n:check": "node scripts/build-sharing-catalog.cjs --check && node scripts/build-catalog-labels.cjs --check && node scripts/build-technique-messages.cjs --check && node scripts/check-localization.cjs",
     "i18n:report": "node scripts/check-localization.cjs --report",
     "anatomy:check": "node scripts/build-anatomical-muscle-map.cjs --check",

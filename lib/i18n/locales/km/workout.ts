@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'តាមជំហាន',
+  'stack.manual': 'បញ្ចូលដោយដៃ',
+  'stack.stage': 'ដំណាក់កាល',
+  'stack.addRange': 'បន្ថែមចន្លោះ',
+  'stack.low': 'ពី',
+  'stack.high': 'ដល់',
+  'stack.step': 'ជំហាន',
+  'stack.extra': 'ទម្ងន់បន្ថែម',
   'stack.uneven': 'ជំហានទម្ងន់មិនស្មើគ្នា',
   'stack.marks': 'ទម្ងន់លើផ្ទាំង',
   'stack.deltas': 'ទម្ងន់បន្ថែមតាមជំហាន',
