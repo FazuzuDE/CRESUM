@@ -40,6 +40,7 @@ import {
 } from './workout-model';
 import {
   emptyWorkoutState,
+  readActiveWorkout,
   readCompletedWorkout,
   WorkoutRepository,
 } from './workout-repository';
@@ -503,11 +504,21 @@ export class WorkoutStore {
   startEmpty(name: string) {
     this.startSession({ id: 'ad-hoc', name, exerciseIds: [] }, true);
   }
+  startPrepared(draft: WorkoutSession) {
+    return this.startSession(
+      { id: 'ad-hoc', name: draft.name, exerciseIds: [] },
+      false,
+      undefined,
+      undefined,
+      draft,
+    );
+  }
   private startSession(
     template: WorkoutTemplate,
     allowEmpty: boolean,
     programSlot?: ProgramSlotContext,
     deload?: DeloadWeek,
+    prepared?: WorkoutSession,
   ) {
     const { data, ready, busy } = this.snapshot;
     if (!ready || busy) return;
@@ -533,6 +544,40 @@ export class WorkoutStore {
       createWorkoutSnapshotId,
       programSlot,
     );
+    if (prepared) {
+      // Reuse only the prescription. Session identity, timing, gym and position
+      // belong to the actual start, even after a long editing session.
+      const plan = readActiveWorkout({
+        ...activeWorkout,
+        exercises: prepared.exercises,
+        setTypeRestSeconds: prepared.setTypeRestSeconds,
+      });
+      if (
+        prepared.finishedAt !== undefined ||
+        plan.exercises.some(
+          (e) =>
+            e.cardio ||
+            !e.sets.length ||
+            e.sets.some((set) => set.completedAt !== undefined),
+        )
+      )
+        throw new AppError(
+          'invalid_set_values',
+          'Invalid planned exercise rows.',
+        );
+      for (const exercise of plan.exercises) {
+        for (const set of exercise.sets) {
+          delete set.entered;
+          delete set.repeatUndo;
+          if (set.weight.trim()) set.plannedWeight = true;
+          if (set.reps.trim()) set.plannedReps = true;
+          set.type ??= 'working';
+        }
+      }
+      activeWorkout.exercises = plan.exercises;
+      if (plan.setTypeRestSeconds)
+        activeWorkout.setTypeRestSeconds = plan.setTypeRestSeconds;
+    }
     if (!allowEmpty && !activeWorkout.exercises.length)
       throw new Error('This template has no available exercises.');
     const gym = data.gyms?.profiles.find(
@@ -546,6 +591,7 @@ export class WorkoutStore {
         ...(deload ? { deload } : {}),
       },
     });
+    return activeWorkout.id;
   }
 
   async changeDeloadWeek(week: DeloadWeek) {

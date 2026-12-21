@@ -1,3 +1,5 @@
+import { PlanLauncher, type StartPrepared } from './PreWorkoutPlan';
+import { WeightStepControls } from './WeightStepControls';
 import { PlateChainSheet } from './PlateChainSheet';
 import { adjacentLevel, type WeightStep } from '@/lib/plate-chain';
 import { duration } from '@/lib/workout-time';
@@ -148,6 +150,7 @@ export function Workout({
   onFocusModeChange,
   weightSteps,
   onWeightStepChange,
+  onStartPrepared,
   session,
   history,
   update,
@@ -176,6 +179,7 @@ export function Workout({
   focusMode?: boolean;
   onFocusModeChange?: (enabled: boolean) => void;
   weightSteps?: Record<string, WeightStep>;
+  onStartPrepared?: StartPrepared;
   onWeightStepChange?: (key: string, step: WeightStep) => void;
   session: WorkoutSession | null;
   timedActivities?: { hold?: ProgramHold; cardio?: CardioGuidance };
@@ -395,6 +399,13 @@ export function Workout({
               title={t('workout.startFromPlan')}
               disabled={busy}
               onPress={onStartPlan}
+            />
+          ) : null}
+          {raw && onStartPrepared ? (
+            <PlanLauncher
+              start={onStartPrepared}
+              history={history}
+              busy={busy}
             />
           ) : null}
           {onStartEmpty ? (
@@ -1035,51 +1046,11 @@ export function Workout({
     !exercise.exerciseGroup &&
     exercise.libraryId !== 'bodyweight-step-up' &&
     onWeightStepChange ? (
-      <View style={s.stepChoices}>
-        <Text style={s.stepCaption}>
-          {typeof step === 'number'
-            ? t('entry.stepWeight', {
-                step: formatNumber(locale, step),
-              })
-            : t('stack.sequence') +
-              ' · ' +
-              formatNumber(locale, step[0] / 100) +
-              '–' +
-              formatNumber(locale, step[step.length - 1] / 100) +
-              ' ' +
-              weightLabel}
-        </Text>
-        {(unit === 'lb' ? [1, 2.5, 5, 10] : [0.5, 1, 1.25, 2.5, 5]).map(
-          (amount) => (
-            <Pressable
-              key={amount}
-              accessibilityRole="button"
-              accessibilityLabel={t('entry.stepWeight', {
-                step: formatNumber(locale, amount),
-              })}
-              accessibilityState={{ selected: amount === step }}
-              onPress={() => onWeightStepChange(stepKey, amount)}
-              style={[s.rawStep, amount === step && s.selectedStep]}
-            >
-              <Text style={s.stepText}>{formatNumber(locale, amount)}</Text>
-            </Pressable>
-          ),
-        )}
-        <Pressable
-          accessibilityRole="button"
-          accessibilityLabel={t('stack.uneven')}
-          accessibilityState={{ selected: typeof step !== 'number' }}
-          onPress={() => openStack(stackId)}
-          style={[
-            s.rawStep,
-            { flexBasis: '100%', flexDirection: 'row', gap: 8 },
-            typeof step !== 'number' && s.selectedStep,
-          ]}
-        >
-          <Ionicons name="layers-outline" size={20} color={colors.primary} />
-          <Text style={s.rawNumber}>{t('stack.uneven')}</Text>
-        </Pressable>
-      </View>
+      <WeightStepControls
+        step={step}
+        onChange={(amount) => onWeightStepChange(stepKey, amount)}
+        onOpen={() => openStack(stackId)}
+      />
     ) : null;
   return (
     <KeyboardAvoidingView
@@ -2318,6 +2289,15 @@ export function Workout({
       ) : null}
       {entryOpen && editing && editedSet && editedExercise ? (
         <SetEntrySheet
+          onScale={
+            raw && onWeightStepChange && !editedExercise.exerciseGroup
+              ? (levels) =>
+                  onWeightStepChange(
+                    JSON.stringify([editedExercise.id, unit]),
+                    levels,
+                  )
+              : undefined
+          }
           weightStep={
             raw
               ? weightSteps?.[JSON.stringify([editedExercise.id, unit])]

@@ -156,9 +156,44 @@ function validStoredTemplate(value: unknown): value is PlateTemplate {
   );
 }
 
+export type NamedScale = { name: string; recipe: PlateTemplate };
+export type PlateBook = { items: NamedScale[]; selected: number };
+type Stored = number[] | PlateTemplate | PlateBook;
+function validBook(value: unknown): value is PlateBook {
+  if (
+    !value ||
+    typeof value !== 'object' ||
+    !('items' in value) ||
+    !Array.isArray(value.items) ||
+    !('selected' in value)
+  )
+    return false;
+  const { items, selected } = value;
+  return (
+    typeof selected === 'number' &&
+    Number.isInteger(selected) &&
+    (items.length
+      ? selected >= 0 && selected < items.length
+      : selected === -1) &&
+    items.every(
+      (item) =>
+        item &&
+        typeof item.name === 'string' &&
+        validStoredTemplate(item.recipe),
+    )
+  );
+}
+function unpack(value?: Stored): PlateBook {
+  if (!value) return { items: [], selected: -1 };
+  if ('items' in value) return value;
+  const recipe: PlateTemplate = Array.isArray(value)
+    ? { kind: 'manual', marks: value, extra: 0 }
+    : value;
+  return { items: [{ name: '', recipe }], selected: 0 };
+}
 async function readTemplates(
   storage: Storage,
-): Promise<Record<string, number[] | PlateTemplate>> {
+): Promise<Record<string, Stored>> {
   const source = await storage.getItem(CHAIN_KEY);
   if (source === null) return {};
   const data = JSON.parse(source);
@@ -166,43 +201,106 @@ async function readTemplates(
     !data ||
     typeof data !== 'object' ||
     Array.isArray(data) ||
-    !Object.values(data).every((x) => validChain(x) || validStoredTemplate(x))
+    !Object.values(data).every(
+      (x) => validChain(x) || validStoredTemplate(x) || validBook(x),
+    )
   )
     throw new Error('Invalid plate templates');
   return data;
 }
 let pending = Promise.resolve();
 export const waitForChainWrites = () => pending;
+export async function readPlateBook(storage: Storage, key: string) {
+  await pending;
+  return unpack((await readTemplates(storage))[key]);
+}
 export async function readTemplate(
   storage: Storage,
   key: string,
 ): Promise<PlateTemplate | undefined> {
-  await pending;
-  const value = (await readTemplates(storage))[key];
-  return Array.isArray(value)
-    ? { kind: 'manual', marks: value, extra: 0 }
-    : value;
+  const book = await readPlateBook(storage, key);
+  return book.items[book.selected]?.recipe;
 }
 export async function readChain(storage: Storage, key: string) {
   const saved = await readTemplate(storage, key);
   return saved ? (effectiveMarks(saved) ?? []) : [];
 }
-export function saveChain(
+
+export type PlateAction =
+  | { type: 'save'; item: NamedScale; index?: number }
+  | { type: 'move'; index: number; to: number }
+  | { type: 'remove' | 'select'; index: number };
+
+export function editPlateBook(book: PlateBook, action: PlateAction): PlateBook {
+  const items = book.items.slice();
+  const selected = items[book.selected];
+  const { index } = action;
+  if (index !== undefined && !items[index]) throw new Error('Missing template');
+  if (action.type === 'save') {
+    const item = { ...action.item, name: action.item.name.trim() };
+    if (!validStoredTemplate(item.recipe))
+      throw new Error('Invalid plate chain');
+    if (index !== undefined) {
+      items[index] = item;
+      return { items, selected: index };
+    }
+    const same = items.findIndex(
+      (other) =>
+        other.name === item.name &&
+        JSON.stringify(other.recipe) === JSON.stringify(item.recipe),
+    );
+    if (same >= 0) return { items, selected: same };
+    return { items: [item, ...items], selected: 0 };
+  }
+  if (action.type === 'select') return { items, selected: action.index };
+  const [entry] = items.splice(action.index, 1);
+  if (action.type === 'move') {
+    if (
+      !Number.isInteger(action.to) ||
+      action.to < 0 ||
+      action.to > items.length
+    )
+      throw new Error('Invalid template position');
+    items.splice(action.to, 0, entry);
+  }
+  return {
+    items,
+    selected: items.length ? Math.max(0, items.indexOf(selected)) : -1,
+  };
+}
+
+// Serialize all exercise/unit writes under the existing reset-aware storage key.
+// Refuse stale positional edits rather than replacing a different scale.
+export function writePlateBook(
+  storage: Storage,
+  key: string,
+  action: PlateAction,
+  expected?: PlateBook,
+) {
+  const result = pending.then(async () => {
+    const all = await readTemplates(storage),
+      book = unpack(all[key]);
+    if (expected && JSON.stringify(expected) !== JSON.stringify(book))
+      throw new Error('Plate list changed');
+    const next = editPlateBook(book, action);
+    await storage.setItem(CHAIN_KEY, JSON.stringify({ ...all, [key]: next }));
+    return next;
+  });
+  pending = result.then(
+    () => {},
+    () => {},
+  );
+  return result;
+}
+export async function saveChain(
   storage: Storage,
   key: string,
   chain: readonly number[] | PlateTemplate,
 ) {
-  const result = pending.then(async () => {
-    if (!('kind' in chain ? effectiveMarks(chain) : validChain(chain)))
-      throw new Error('Invalid plate chain');
-    const templates = await readTemplates(storage);
-    await storage.setItem(
-      CHAIN_KEY,
-      JSON.stringify({ ...templates, [key]: chain }),
-    );
+  const recipe: PlateTemplate =
+    'kind' in chain ? chain : { kind: 'manual', marks: chain, extra: 0 };
+  await writePlateBook(storage, key, {
+    type: 'save',
+    item: { name: '', recipe },
   });
-  pending = result.catch(() => {
-    /* The editor retains the draft for retry. */
-  });
-  return result;
 }

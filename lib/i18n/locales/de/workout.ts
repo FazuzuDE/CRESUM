@@ -6,6 +6,9 @@ export default {
   'setPlan.work': 'Arbeitssatz',
   'setPlan.copy':
     'Gewicht und Wiederholungen in die übrigen Arbeitssätze kopieren',
+  'stack.templates': 'Gewichtsblock-Vorlagen',
+  'stack.pick': 'Am Gewichtsblock auswählen',
+  'stack.name': 'Name der Vorlage',
   'stack.steps': 'Schrittweise',
   'stack.manual': 'Manuell',
   'stack.stage': 'Abschnitt',

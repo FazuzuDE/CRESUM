@@ -1,5 +1,17 @@
 # CRESUM Decision Log
 
+## 2026-12-21 — Raw V11 plate templates and pre-workout planning
+
+Keep pre-start prescriptions outside the active workout store until
+explicit start. Validate them through the active session reader and
+preserve exercise identities for per-session wheel settings. Reuse
+the plate storage key and serialized write queue. Read previous arrays
+and single recipes as one template. Keep the extra load separate from
+the physical markings and reject edits to a stale list.
+
+Retain the six Jest and four search partitions, full static checks,
+native exports, database contracts and required aggregate gate.
+
 ## 2026-12-21 — Raw V11 set plan and equipment picker
 
 Continue the approved V11 port in the active Raw session. Use the existing

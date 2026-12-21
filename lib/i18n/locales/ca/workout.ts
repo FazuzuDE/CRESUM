@@ -6,6 +6,9 @@ export default {
   'setPlan.work': 'Sèrie de treball',
   'setPlan.copy':
     'Copia el pes i les repeticions a les sèries de treball restants',
+  'stack.templates': 'Plantilles de plaques',
+  'stack.pick': 'Tria a la pila de pesos',
+  'stack.name': 'Nom de la plantilla',
   'stack.steps': 'Per passos',
   'stack.manual': 'Manualment',
   'stack.stage': 'Tram',

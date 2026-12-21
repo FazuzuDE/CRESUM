@@ -1,4 +1,6 @@
 import {
+  readPlateBook,
+  writePlateBook,
   adjacentLevel,
   chainOptions,
   createChain,
@@ -68,4 +70,63 @@ it('separates saved templates by exercise and display unit and refuses to overwr
   raw = 'bad';
   await expect(saveChain(storage, kg, [100, 200])).rejects.toThrow();
   expect(raw).toBe('bad');
+});
+
+it('upgrades a legacy scale, keeps selection on reorder and rejects stale positional writes', async () => {
+  const key = templateKey('bench', 'kg');
+  let raw = JSON.stringify({ [key]: [900, 1400] });
+  const storage = {
+    getItem: async () => raw,
+    setItem: async (_: string, v: string) => {
+      raw = v;
+    },
+  };
+  const legacy = await readPlateBook(storage, key);
+  expect(legacy.items[0].recipe).toEqual({
+    kind: 'manual',
+    marks: [900, 1400],
+    extra: 0,
+  });
+  const item = {
+    name: ' Gym B ',
+    recipe: {
+      kind: 'steps' as const,
+      extra: 230,
+      ranges: [{ low: 900, high: 1800, steps: [500, 400] }],
+    },
+  };
+  const saved = await writePlateBook(
+    storage,
+    key,
+    { type: 'save', item },
+    legacy,
+  );
+  expect(saved.items.map((x) => x.name)).toEqual(['Gym B', '']);
+  expect(await readChain(storage, key)).toEqual([1130, 1630, 2030]);
+  expect(await writePlateBook(storage, key, { type: 'save', item })).toEqual(
+    saved,
+  );
+  await writePlateBook(storage, key, { type: 'move', index: 0, to: 1 }, saved);
+  expect((await readPlateBook(storage, key)).selected).toBe(1);
+  await expect(
+    writePlateBook(storage, key, { type: 'remove', index: 1 }, saved),
+  ).rejects.toThrow();
+  await writePlateBook(storage, key, { type: 'select', index: 0 });
+  expect(await readChain(storage, key)).toEqual([900, 1400]);
+  await writePlateBook(storage, key, {
+    type: 'save',
+    index: 1,
+    item: { ...item, name: 'Second' },
+  });
+  expect((await readPlateBook(storage, key)).items.map((x) => x.name)).toEqual([
+    '',
+    'Second',
+  ]);
+  await writePlateBook(storage, key, { type: 'remove', index: 1 });
+  expect(await readChain(storage, key)).toEqual([900, 1400]);
+  await writePlateBook(storage, key, { type: 'remove', index: 0 });
+  expect(await readPlateBook(storage, key)).toEqual({
+    items: [],
+    selected: -1,
+  });
 });

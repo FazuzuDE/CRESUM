@@ -6,6 +6,9 @@ export default {
   'setPlan.work': 'Arbeidssett',
   'setPlan.copy':
     'Kopier vekt og repetisjoner til de resterende arbeidssettene',
+  'stack.templates': 'Vektmagasinmaler',
+  'stack.pick': 'Velg på vektmagasinet',
+  'stack.name': 'Malnavn',
   'stack.steps': 'Trinnvis',
   'stack.manual': 'Manuelt',
   'stack.stage': 'Del',

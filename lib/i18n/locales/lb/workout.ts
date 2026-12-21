@@ -6,6 +6,9 @@ export default {
   'setPlan.work': 'Aarbechtssaz',
   'setPlan.copy':
     'Gewiicht a Widderhuelungen an déi aner Aarbechtssätz kopéieren',
+  'stack.templates': 'Virlagë fir de Gewiichtsblock',
+  'stack.pick': 'Um Gewiichtsblock auswielen',
+  'stack.name': 'Numm vun der Virlag',
   'stack.steps': 'A Schrëtt',
   'stack.manual': 'Vun Hand',
   'stack.stage': 'Etapp',

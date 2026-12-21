@@ -1,3 +1,4 @@
+import { WorkoutListRow } from '../../components/WorkoutListRow';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { TextInput } from 'react-native';
 import { PlateChainSheet } from '../../components/PlateChainSheet';
@@ -138,4 +139,56 @@ it('sets the second endpoint and extra load exactly using the built-in pad', () 
   press('Close');
   expect(stack().extra).toBe(231);
   expect(apply).not.toHaveBeenCalled();
+});
+
+it('adds another named scale, changes the ordering and edits one recipe without overwriting the other', async () => {
+  const rename = (name: string) =>
+    act(() => view.root.findByType(TextInput).props.onChangeText(name));
+  const rows = () => view.root.findAllByType(WorkoutListRow);
+  const save = async () =>
+    act(async () => {
+      press('Save');
+    });
+  const reopen = async () =>
+    act(async () => {
+      view.update(
+        <PlateChainSheet
+          key={apply.mock.calls.length}
+          exerciseId="bench"
+          name="Bench"
+          onApply={apply}
+          onClose={close}
+        />,
+      );
+    });
+  press('By steps');
+  rename('A');
+  await save();
+  await reopen();
+  expect(rows()).toHaveLength(1);
+  press('Add');
+  press('By steps');
+  rename('B');
+  press('Extra weight');
+  press('Increase weight');
+  press('Save');
+  await save();
+  await reopen();
+  expect(rows()).toHaveLength(2);
+  expect(rows()[0].props.label).toContain('B');
+  await act(async () => rows()[0].props.onMove(1));
+  expect(rows()[1].props.selected).toBe(true);
+  act(() => rows()[1].props.onPress());
+  expect(stack().extra).toBe(500);
+  press('Edit');
+  rename('Updated');
+  await save();
+  await reopen();
+  expect(rows()[1].props.label).toContain('Updated');
+  act(() => rows()[0].props.onPress());
+  expect(stack().extra).toBe(0);
+  await act(async () => {
+    press('Select');
+  });
+  expect(apply.mock.calls.at(-1)[0][0]).toBe(900);
 });

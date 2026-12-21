@@ -6,6 +6,9 @@ export default {
   'setPlan.work': 'Pangunahing set',
   'setPlan.copy':
     'Kopyahin ang bigat at mga ulit sa natitirang pangunahing set',
+  'stack.templates': 'Mga template ng pabigat',
+  'stack.pick': 'Pumili sa hanay ng mga pabigat',
+  'stack.name': 'Pangalan ng template',
   'stack.steps': 'Bawat hakbang',
   'stack.manual': 'Manu-mano',
   'stack.stage': 'Yugto',

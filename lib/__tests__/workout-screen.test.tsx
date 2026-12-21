@@ -1,3 +1,6 @@
+import { HOME_DESIGN_KEY } from '../../components/useHomeDesign';
+import { exerciseLibrary } from '../workout-catalog';
+import { PlateStack } from '../../components/PlateStack';
 import { RawSetPlan } from '../../components/RawSetPlan';
 import { WorkoutListRow } from '../../components/WorkoutListRow';
 import { SetEntrySheet } from '../../components/SetEntrySheet';
@@ -1031,3 +1034,116 @@ it('preserves logged sets and the rest deadline across theme switches and relaun
     if (view) await act(async () => view!.unmount());
   }
 }, 15_000);
+
+it('plans before starting, picks a saved plate, and restores targets without logging results', async () => {
+  await AsyncStorage.clear();
+  await completeOnboardingForTest();
+  await AsyncStorage.setItem(HOME_DESIGN_KEY, 'raw');
+  let view: ReturnType<typeof create>;
+  const mount = async () => {
+    await act(async () => {
+      view = create(
+        <AppThemeProvider storage={AsyncStorage}>
+          <App />
+        </AppThemeProvider>,
+      );
+    });
+    await act(async () => view.root.findByType(Dock).props.onChange('workout'));
+  };
+  const click = async (label: string) =>
+    act(async () => {
+      const n =
+        view.root
+          .findAllByType(AppButton)
+          .find(
+            (b: any) =>
+              b.props.title === label || b.props.accessibilityLabel === label,
+          ) ??
+        view.root
+          .findAll(isPressable)
+          .find((b: any) => b.props.accessibilityLabel === label);
+      if (!n || n.props.disabled) throw Error(label);
+      n.props.onPress();
+    });
+  const workout = () => view.root.findByType(Workout).props;
+  const plan = () => view.root.findByType(RawSetPlan).props;
+  const row = async (i: number) =>
+    act(async () => view.root.findAllByType(WorkoutListRow)[i].props.onPress());
+  const bench = exerciseLibrary.find((x) => x.id === 'barbell-bench-press')!;
+  const add = async () => {
+    await click('Add equipment');
+    await act(async () =>
+      view.root.findByType(ExerciseLibrary).props.onAdd(bench),
+    );
+  };
+  await mount();
+  try {
+    await click('Set plan');
+    await add();
+    await act(async () => plan().onClose());
+    await act(async () =>
+      view.root
+        .findAllByType(Confirmation)
+        .find((x: any) => x.props.visible)
+        .props.onConfirm(),
+    );
+    expect(workout().session).toBeFalsy();
+    await click('Set plan');
+    await add();
+    await click('Warm-up');
+    await row(0);
+    await click('Choose on weight stack');
+    await click('By steps');
+    await click('Extra weight');
+    await click('Increase weight');
+    await click('Save');
+    await act(async () =>
+      view.root.findByType(LocalizedTextInput).props.onChangeText('Bench A'),
+    );
+    await click('Save');
+    await act(async () => view.root.findByType(PlateStack).props.edit(1));
+    await click('Save set values');
+    expect(plan().session.exercises[0].sets[0]).toMatchObject({
+      weight: '19',
+      type: 'warmup',
+    });
+    await row(1);
+    await click('Choose on weight stack');
+    await row(0);
+    await act(async () => view.root.findByType(PlateStack).props.edit(2));
+    await click('Save set values');
+    const id = plan().session.exercises[0].id;
+    expect(workout().session).toBeFalsy();
+    expect(
+      JSON.parse((await AsyncStorage.getItem(STATE_KEY)) ?? '{}').activeWorkout,
+    ).toBeFalsy();
+    const earliest = Date.now();
+    await click('Start Workout');
+    expect(workout().session.startedAt).toBeGreaterThanOrEqual(earliest);
+    expect(
+      workout().weightSteps[JSON.stringify([id, 'kg'])].slice(0, 3),
+    ).toEqual([1400, 1900, 2300]);
+    const verify = () => {
+      const active = workout().session as WorkoutSession;
+      expect(active.restEndsAt).toBeUndefined();
+      expect(active.exercises[0].sets).toHaveLength(4);
+      expect(active.exercises[0].sets[1]).toMatchObject({
+        weight: '23',
+        reps: '10',
+        plannedWeight: true,
+        plannedReps: true,
+        type: 'working',
+      });
+      for (const set of active.exercises[0].sets) {
+        expect(set.completedAt).toBeUndefined();
+        expect(set.entered).toBeUndefined();
+      }
+    };
+    verify();
+    await act(async () => view.unmount());
+    await mount();
+    verify();
+  } finally {
+    await act(async () => view.unmount());
+  }
+});

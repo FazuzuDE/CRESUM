@@ -1,20 +1,25 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-21 — Raw V11 plate templates and pre-workout planning
+
+Step 5.2 follows #582 with multiple device-local plate templates and
+the standalone Raw strength planner. Verify the small-screen keyboard,
+library transitions, drag gestures, discard confirmation and launch
+on iOS and Android. Check both mass units and right-to-left layouts.
+
 ## 2026-12-21 — Raw V11 set plan and equipment picker
 
 Step 5.2 follows #580 with the active Raw set plan, equipment selection,
 illustrated gesture guide, swipe actions, undo and hold-to-reorder.
 Verify touch arbitration, small-screen layout, RTL, haptics and nested
-modal transitions on iOS and Android. Multiple named plate templates
-and a standalone pre-workout builder remain separate follow-ups.
+modal transitions on iOS and Android.
 
 ## 2026-12-21 — Raw plate ranges and extra load
 
 Step 5.2 follows the manual editor merged in #578 with independently
 repeating ranges, single-plate corrections, a shared stack preview and
 additional load. Check the stage boundary, extra load, nested scrolling
-and swipe cancellation on small phones and in RTL. Remaining V11 work
-includes the plan editor, equipment list gestures and multiple templates.
+and swipe cancellation on small phones and in RTL.
 
 ## 2026-12-21 — Raw Performance V2 plate chains (V11)
 

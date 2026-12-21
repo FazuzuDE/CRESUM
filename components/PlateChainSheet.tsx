@@ -12,6 +12,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import * as Haptics from 'expo-haptics';
 import {
   LocalizedText as Text,
+  LocalizedTextInput,
   LocalizedModal as Modal,
   DirectionalIcon as Icon,
 } from './LayoutDirection';
@@ -27,8 +28,10 @@ import {
   createChain,
   displayLevel,
   proposal,
-  readTemplate,
-  saveChain,
+  readPlateBook,
+  writePlateBook,
+  type PlateBook,
+  type PlateAction,
   updateChain,
   validChain,
   templateKey,
@@ -46,6 +49,7 @@ import {
   type PlateRange,
   type PlateTemplate,
 } from '@/lib/plate-ranges';
+import { WorkoutListRow } from './WorkoutListRow';
 import { PlateStack } from './PlateStack';
 
 function tick() {
@@ -690,12 +694,14 @@ export function PlateChainSheet({
   exerciseId,
   name,
   onApply,
+  pickWeight = false,
   onClose,
 }: {
   initial?: readonly number[];
   exerciseId: string;
   name: string;
-  onApply: (v: readonly number[]) => void;
+  onApply: (v: readonly number[], weight?: string) => void;
+  pickWeight?: boolean;
   onClose: () => void;
 }) {
   const { t, locale } = useLocalization(),
@@ -723,15 +729,54 @@ export function PlateChainSheet({
   );
   const extra = template?.extra ?? 0;
   const steps = template?.kind === 'steps';
+  const [book, setBook] = useState<PlateBook>();
+  const [page, setPage] = useState<'list' | 'edit' | 'pick'>('edit');
+  const [held, setHeld] = useState(false);
+  const [menu, setMenu] = useState<number>();
+  const [index, setIndex] = useState<number>();
+  const [nickname, setNickname] = useState('');
+  const selectedIndex = useMemo(() => {
+    if (!book || !initial) return book?.selected;
+    const matches = ({ recipe }: PlateBook['items'][number]) =>
+      restoreTemplate(recipe, initial) === recipe;
+    const selected = book.items[book.selected];
+    return selected && matches(selected)
+      ? book.selected
+      : book.items.findIndex(matches);
+  }, [book, initial]);
+  const open = useCallback(
+    (
+      data: PlateBook,
+      position?: number,
+      preview = false,
+      active?: readonly number[],
+    ) => {
+      const item = position === undefined ? undefined : data.items[position];
+      const recipe = restoreTemplate(item?.recipe, active);
+      setTemplate(recipe);
+      setError(false);
+      setIndex(position);
+      setMenu(undefined);
+      setNickname(item?.name ?? '');
+      setRanges(recipe.kind === 'steps' ? recipe.ranges : [nextRange()]);
+      setManual(
+        recipe.kind === 'manual' && recipe.marks.length
+          ? recipe.marks
+          : undefined,
+      );
+      setMode('marks');
+      setPage(preview ? 'pick' : 'edit');
+    },
+    [],
+  );
   useEffect(() => {
     let active = true;
-    readTemplate(AsyncStorage, key)
+    readPlateBook(AsyncStorage, key)
       .then((data) => {
         if (!active) return;
-        const restored = restoreTemplate(data, initial);
-        setTemplate(restored);
-        if (restored.kind === 'steps') setRanges(restored.ranges);
-        else setManual(restored.marks.length ? restored.marks : undefined);
+        setBook(data);
+        if (data.items.length) setPage('list');
+        else open(data, undefined, false, initial);
       })
       .catch(() => {
         if (active) setError(true);
@@ -739,24 +784,50 @@ export function PlateChainSheet({
     return () => {
       active = false;
     };
-  }, [key, initial, retry]);
-  const save = async () => {
-    if (!template || !levels || saving) return;
+  }, [key, initial, retry, open]);
+  const commit = async (
+    action: PlateAction,
+    after?: (data: PlateBook) => void,
+  ) => {
+    if (!book || saving) return;
     setSaving(true);
     setError(false);
+    setMenu(undefined);
     try {
-      await saveChain(AsyncStorage, key, template);
-      onApply(levels);
+      const data = await writePlateBook(AsyncStorage, key, action, book);
+      setBook(data);
+      after?.(data);
     } catch {
       setError(true);
+    } finally {
       setSaving(false);
     }
   };
+  const save = () => {
+    if (!template || !levels) return;
+    void commit(
+      { type: 'save', index, item: { name: nickname, recipe: template } },
+      (data) => {
+        if (pickWeight) open(data, data.selected, true);
+        else onApply(levels);
+      },
+    );
+  };
+  const choose = (plate?: number) => {
+    if (index === undefined || !levels) return;
+    void commit({ type: 'select', index }, () =>
+      plate === undefined
+        ? onApply(levels)
+        : onApply(levels, displayLevel(levels[plate])),
+    );
+  };
   const close = () => {
-    if (!saving) {
-      if (panel) setPanel(null);
-      else onClose();
-    }
+    if (saving || held) return;
+    if (panel) setPanel(null);
+    else if (page !== 'list' && book?.items.length) {
+      setPage('list');
+      setError(false);
+    } else onClose();
   };
   const changeManual = (values: readonly number[]) => {
     setManual(values);
@@ -792,19 +863,23 @@ export function PlateChainSheet({
             <View style={s.bar}>
               <Icon name="layers-outline" size={25} color={colors.primary} />
               <Text style={[s.heading, face]} accessibilityRole="header">
-                {panel?.type === 'list'
-                  ? title
-                  : panel?.type === 'range'
-                    ? panel.index === ranges.length
-                      ? t('stack.addRange')
-                      : t('stack.stage') +
-                        ' ' +
-                        formatNumber(locale, panel.index + 1)
-                    : panel?.type === 'extra'
-                      ? t('stack.extra')
-                      : panel?.type === 'plate'
-                        ? t('stack.marks')
-                        : t('stack.uneven')}
+                {page === 'list'
+                  ? t('stack.templates')
+                  : page === 'pick'
+                    ? t(pickWeight ? 'stack.pick' : 'stack.templates')
+                    : panel?.type === 'list'
+                      ? title
+                      : panel?.type === 'range'
+                        ? panel.index === ranges.length
+                          ? t('stack.addRange')
+                          : t('stack.stage') +
+                            ' ' +
+                            formatNumber(locale, panel.index + 1)
+                        : panel?.type === 'extra'
+                          ? t('stack.extra')
+                          : panel?.type === 'plate'
+                            ? t('stack.marks')
+                            : t('stack.uneven')}
               </Text>
               <Pressable
                 accessibilityRole="button"
@@ -817,12 +892,149 @@ export function PlateChainSheet({
             </View>
           </View>
           <ScrollView
-            key={panel?.type ?? 'overview'}
+            key={panel?.type ?? page}
+            scrollEnabled={!held}
+            automaticallyAdjustKeyboardInsets
             nestedScrollEnabled
             keyboardShouldPersistTaps="handled"
             contentContainerStyle={s.content}
           >
-            {panel?.type === 'list' ? (
+            {page === 'list' && book ? (
+              <>
+                <Text style={s.small}>
+                  {name} · {label}
+                </Text>
+                <AppButton
+                  secondary
+                  title={t('library.add')}
+                  disabled={saving}
+                  onPress={() =>
+                    open(
+                      book,
+                      undefined,
+                      false,
+                      selectedIndex === -1 ? initial : undefined,
+                    )
+                  }
+                />
+                {book.items.map((item, i) => {
+                  const base = baseMarks(item.recipe)!;
+                  const span =
+                    fmt(base[0]) +
+                    ' – ' +
+                    fmt(base[base.length - 1]) +
+                    ' ' +
+                    label;
+                  const chain =
+                    item.recipe.kind === 'steps'
+                      ? item.recipe.ranges
+                          .map((r) => r.steps.map(fmt).join(' / '))
+                          .join(' · ')
+                      : base
+                          .slice(1, 9)
+                          .map((v, n) => fmt(v - base[n]))
+                          .join(' / ');
+                  const current = selectedIndex === i;
+                  const caption = [
+                    span,
+                    item.recipe.extra
+                      ? '+' + fmt(item.recipe.extra) + ' ' + label
+                      : '',
+                  ]
+                    .filter(Boolean)
+                    .join(' · ');
+                  return (
+                    <WorkoutListRow
+                      key={i}
+                      index={i}
+                      disabled={saving}
+                      label={
+                        (item.name ? item.name + ' · ' : '') +
+                        caption +
+                        ' · ' +
+                        t('stack.step') +
+                        ' ' +
+                        chain +
+                        ' ' +
+                        label
+                      }
+                      selected={current}
+                      menu={menu === i}
+                      setMenu={(v) => setMenu(v ? i : undefined)}
+                      onLift={setHeld}
+                      canMove={(to) =>
+                        to !== i && to >= 0 && to < book.items.length
+                      }
+                      onMove={(to) =>
+                        void commit({ type: 'move', index: i, to })
+                      }
+                      onDelete={() => void commit({ type: 'remove', index: i })}
+                      onPress={() => open(book, i, true)}
+                    >
+                      <Icon
+                        name={current ? 'checkmark-circle' : 'layers-outline'}
+                        size={22}
+                        color={current ? colors.primary : colors.textSecondary}
+                      />
+                      <View style={s.details}>
+                        {item.name ? (
+                          <Text style={s.body} numberOfLines={1}>
+                            {item.name}
+                          </Text>
+                        ) : null}
+                        <Text
+                          adjustsFontSizeToFit
+                          style={[s.body, current && s.selected]}
+                          numberOfLines={1}
+                        >
+                          {caption}
+                        </Text>
+                        <Text style={s.small} numberOfLines={1}>
+                          {t('stack.step')} · {chain} {label}
+                        </Text>
+                      </View>
+                      <Icon
+                        name="chevron-forward"
+                        size={18}
+                        color={colors.textSecondary}
+                      />
+                    </WorkoutListRow>
+                  );
+                })}
+              </>
+            ) : page === 'pick' && template && levels ? (
+              <>
+                <View style={s.bar}>
+                  <Text style={[s.body, s.flex]}>
+                    {nickname || name} · {label}
+                  </Text>
+                  <AppButton
+                    secondary
+                    title={t('templates.edit')}
+                    disabled={saving}
+                    onPress={() => setPage('edit')}
+                  />
+                </View>
+                {extra ? (
+                  <Text style={s.small}>
+                    {t('stack.extra')} +{fmt(extra)} {label}
+                  </Text>
+                ) : null}
+                <PlateStack
+                  marks={marks}
+                  extra={extra}
+                  disabled={saving}
+                  edit={(i) => choose(pickWeight ? i : undefined)}
+                />
+                {!pickWeight ? (
+                  <AppButton
+                    title={t('library.select')}
+                    disabled={saving}
+                    onPress={() => choose()}
+                  />
+                ) : null}
+              </>
+            ) : panel?.type === 'list' ? (
               <ChainEditor initial={marks} mode={mode} apply={changeManual} />
             ) : panel?.type === 'range' ? (
               <RangeEditor
@@ -869,6 +1081,17 @@ export function PlateChainSheet({
                 <Text style={s.small}>
                   {name} · {label}
                 </Text>
+                <LocalizedTextInput
+                  accessibilityLabel={t('stack.name')}
+                  placeholder={t('stack.name')}
+                  placeholderTextColor={colors.textSecondary}
+                  style={[s.body, s.name]}
+                  editable={!saving}
+                  maxLength={60}
+                  value={nickname}
+                  onChangeText={setNickname}
+                  returnKeyType="done"
+                />
                 <SegmentedControl
                   value={template.kind}
                   options={[
@@ -1018,14 +1241,14 @@ export function PlateChainSheet({
                   title={t('common.retry')}
                   onPress={() => {
                     setError(false);
-                    if (template) void save();
+                    if (page === 'edit' && template) save();
                     else reload(retry + 1);
                   }}
                 />
               </>
             ) : null}
           </ScrollView>
-          {!panel && template ? (
+          {page === 'edit' && !panel && template ? (
             <AppButton
               title={t('stack.save')}
               prominent
@@ -1065,6 +1288,18 @@ const useStyles = createThemedStyles((c) => ({
     justifyContent: 'space-between',
     gap: spacing.xs,
   },
+  details: {
+    flex: 1,
+    paddingHorizontal: spacing.xs,
+    paddingVertical: spacing.xs,
+  },
+  name: {
+    minHeight: 44,
+    backgroundColor: c.surfaceSubtle,
+    borderRadius: radius.sm,
+    paddingHorizontal: spacing.sm,
+  },
+  selected: { color: c.primary },
   heading: { flex: 1, ...typography.title1, color: c.textPrimary },
   body: { ...typography.callout, color: c.textPrimary },
   small: { ...typography.footnote, color: c.textSecondary },

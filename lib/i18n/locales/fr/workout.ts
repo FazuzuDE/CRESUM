@@ -6,6 +6,9 @@ export default {
   'setPlan.work': 'Série de travail',
   'setPlan.copy':
     'Copier la charge et les répétitions dans les séries de travail restantes',
+  'stack.templates': 'Modèles de plaques',
+  'stack.pick': 'Choisir sur la pile de poids',
+  'stack.name': 'Nom du modèle',
   'stack.steps': 'Par paliers',
   'stack.manual': 'Manuellement',
   'stack.stage': 'Plage',
