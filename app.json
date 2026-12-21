@@ -78,6 +78,7 @@
       "fa": "./lib/i18n/locales/fa/native.json",
       "ne": "./lib/i18n/locales/ne/native.json",
       "am": "./lib/i18n/locales/am/native.json",
+      "km": "./lib/i18n/locales/km/native.json",
       "he": "./lib/i18n/locales/he/native.json",
       "kk": "./lib/i18n/locales/kk/native.json",
       "be": "./lib/i18n/locales/be/native.json",

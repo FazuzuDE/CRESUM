@@ -1404,3 +1404,10 @@ CRESUM bundles Amharic as `am` and uses `am-ET` formatting with Latin digits
 and the Gregorian calendar. An explicit non-Ethiopic script is not auto-selected.
 The package includes the interface, exercise technique, offline catalog and search,
 and the iOS workout-plan camera permission.
+
+## Khmer (ភាសាខ្មែរ)
+
+CRESUM bundles Khmer as `km`, with `km-KH` formatting, Khmer display digits,
+and the Gregorian calendar. Numeric entry accepts both Khmer and ASCII digits.
+The package includes the interface, exercise technique, offline catalog and search,
+and the iOS workout-plan camera permission.

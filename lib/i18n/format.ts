@@ -80,6 +80,7 @@ export function displayNumberingSystem(locale: AppLocale) {
   if (locale === 'ur' || locale === 'fa') return 'arabext';
   if (locale === 'ne') return 'deva';
   if (locale === 'am') return 'latn';
+  if (locale === 'km') return 'khmr';
   if (locale === 'te') return 'telu';
   if (locale === 'ta') return 'tamldec';
 }
@@ -101,6 +102,7 @@ export function formatLocaleTag(locale: AppLocale) {
   if (locale === 'fa') return 'fa-IR';
   if (locale === 'ne') return 'ne-NP';
   if (locale === 'am') return 'am-ET';
+  if (locale === 'km') return 'km-KH';
   if (locale === 'ca') return 'ca-ES';
   if (locale === 'ga') return 'ga-IE';
   if (locale === 'sq') return 'sq-AL';
@@ -131,11 +133,47 @@ export function formatEntryNumber(locale: AppLocale, raw: string): string {
   }
   return normalized.replace('.', separator);
 }
+const khmerNumberSupport = new WeakMap<typeof Intl.NumberFormat, boolean>();
+
+function formatKhmerNumber(value: number, options?: Intl.NumberFormatOptions) {
+  const intl = Intl.NumberFormat;
+  let supported = khmerNumberSupport.get(intl);
+  if (supported === undefined) {
+    supported =
+      new intl('km-KH', { numberingSystem: 'khmr' }).format(1234.5) ===
+      '១.២៣៤,៥';
+    khmerNumberSupport.set(intl, supported);
+  }
+  const numbers = new intl(supported ? 'km-KH' : 'en-US', {
+    numberingSystem: supported ? 'khmr' : 'latn',
+    ...options,
+  });
+  if (supported) return numbers.format(value);
+  // Older ICU builds use the root number separators for Khmer.
+  const nativeDigits =
+    !options?.numberingSystem || options.numberingSystem === 'khmr';
+  return numbers
+    .formatToParts(value)
+    .map(({ type, value: part }) => {
+      if (type === 'decimal') return ',';
+      if (type === 'group') return '.';
+      if (
+        nativeDigits &&
+        ['integer', 'fraction', 'exponentInteger'].includes(type)
+      )
+        return part.replace(/[0-9]/g, (digit) =>
+          String.fromCharCode(0x17e0 + Number(digit)),
+        );
+      return part;
+    })
+    .join('');
+}
 export function formatNumber(
   locale: AppLocale,
   value: number,
   options?: Intl.NumberFormatOptions,
 ): string {
+  if (locale === 'km') return formatKhmerNumber(value, options);
   if (locale === 'lb' && needsLuxembourgishNumberFallback())
     return formatLuxembourgishNumberFallback(value, options);
   if (locale === 'eu' && needsBasqueNumberFallback())
@@ -194,7 +232,8 @@ export function formatDate(
     locale === 'he' ||
     locale === 'fa' ||
     locale === 'ne' ||
-    locale === 'am'
+    locale === 'am' ||
+    locale === 'km'
       ? { calendar: 'gregory' }
       : {}),
     ...options,
@@ -250,6 +289,9 @@ export function normalizeInputDigits(raw: string): string {
     )
     .replace(/[\uff10-\uff19]/g, (digit) =>
       String(digit.charCodeAt(0) - 0xff10),
+    )
+    .replace(/[\u17e0-\u17e9]/g, (digit) =>
+      String(digit.charCodeAt(0) - 0x17e0),
     )
     .replace(/\uff0e/g, '.')
     .replace(/\uff0c/g, ',')
