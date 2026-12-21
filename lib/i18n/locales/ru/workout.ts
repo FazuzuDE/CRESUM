@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Неравномерно',
+  'stack.marks': 'Отметки на плитах',
+  'stack.deltas': 'Прибавки',
+  'stack.sequence': 'Цепочка весов',
+  'stack.add': 'Добавить вес',
+  'stack.undo': 'Отменить',
+  'stack.clear': 'Очистить',
+  'stack.save': 'Сохранить',
+  'stack.ruler': 'Линейка',
   'raw.focus': 'Режим фокусировки',
   'raw.exercise': 'Упражнение',
   'raw.summary': 'Итог',

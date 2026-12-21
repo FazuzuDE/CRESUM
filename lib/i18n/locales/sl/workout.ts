@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Različni koraki',
+  'stack.marks': 'Teže plošč',
+  'stack.deltas': 'Povečanja',
+  'stack.sequence': 'Zaporedje tež',
+  'stack.add': 'Dodaj težo',
+  'stack.undo': 'Razveljavi',
+  'stack.clear': 'Počisti',
+  'stack.save': 'Shrani',
+  'stack.ruler': 'Lestvica',
   'raw.focus': 'Način osredotočenosti',
   'raw.exercise': 'Vaja',
   'raw.summary': 'Povzetek',

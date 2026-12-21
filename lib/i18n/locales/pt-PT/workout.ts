@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Passos variáveis',
+  'stack.marks': 'Pesos das placas',
+  'stack.deltas': 'Aumentos',
+  'stack.sequence': 'Sequência de pesos',
+  'stack.add': 'Adicionar peso',
+  'stack.undo': 'Desfazer',
+  'stack.clear': 'Limpar',
+  'stack.save': 'Guardar',
+  'stack.ruler': 'Escala',
   'raw.focus': 'Modo de concentração',
   'raw.exercise': 'Exercício',
   'raw.summary': 'Resumo',

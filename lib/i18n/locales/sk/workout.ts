@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Rôzne kroky',
+  'stack.marks': 'Hmotnosti platní',
+  'stack.deltas': 'Prírastky',
+  'stack.sequence': 'Rad závaží',
+  'stack.add': 'Pridať váhu',
+  'stack.undo': 'Späť',
+  'stack.clear': 'Vymazať',
+  'stack.save': 'Uložiť',
+  'stack.ruler': 'Stupnica',
   'raw.focus': 'Režim sústredenia',
   'raw.exercise': 'Cvik',
   'raw.summary': 'Prehľad',

@@ -6,6 +6,7 @@ import { SYNC_DEVICE_KEY, SYNC_METADATA_KEY } from '../sync/storage';
 import { LANGUAGE_PREFERENCE_KEY } from '../i18n/preference-store';
 
 const original = new Map([
+  ['cresum_plate_chains_v1', '{}'],
   ['cresum_library_favorites_v1', '["leg-press"]'],
   [
     'cresum_backup_policy_v1',

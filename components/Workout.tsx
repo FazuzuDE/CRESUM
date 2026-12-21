@@ -1,3 +1,5 @@
+import { PlateChainSheet } from './PlateChainSheet';
+import { adjacentLevel, type WeightStep } from '@/lib/plate-chain';
 import { duration } from '@/lib/workout-time';
 import { CoverThumbnail, CoverPicker, storePhoto } from './WorkoutCover';
 import { useRawFace } from './RawPerformance';
@@ -172,8 +174,8 @@ export function Workout({
 }: {
   focusMode?: boolean;
   onFocusModeChange?: (enabled: boolean) => void;
-  weightSteps?: Record<string, number>;
-  onWeightStepChange?: (key: string, step: number) => void;
+  weightSteps?: Record<string, WeightStep>;
+  onWeightStepChange?: (key: string, step: WeightStep) => void;
   session: WorkoutSession | null;
   timedActivities?: { hold?: ProgramHold; cardio?: CardioGuidance };
   programOrderTemplate?: WorkoutTemplate;
@@ -234,6 +236,7 @@ export function Workout({
   const [plateSetups, setPlateSetups] = useState<
     Partial<Record<WeightUnit, PlateSetup>>
   >({});
+  const [stackFor, openStack] = useState<string>();
   const [showOverview, setShowOverview] = useState(false);
   const [now, setNow] = useState(Date.now());
   const startedAt = session?.startedAt;
@@ -490,6 +493,7 @@ export function Workout({
     ? ((raw ? weightSteps?.[stepKey] : undefined) ??
       entryStep(exercise.libraryId, unit))
     : 1;
+  const stackId = JSON.stringify([session.id, stepKey]);
   const toggleFocus = () => {
     setShowOverview(false);
     onFocusModeChange?.(!focus);
@@ -1169,9 +1173,17 @@ export function Workout({
               onWeightStepChange ? (
                 <View style={s.stepChoices}>
                   <Text style={s.stepCaption}>
-                    {t('entry.stepWeight', {
-                      step: formatNumber(locale, step),
-                    })}
+                    {typeof step === 'number'
+                      ? t('entry.stepWeight', {
+                          step: formatNumber(locale, step),
+                        })
+                      : t('stack.sequence') +
+                        ' · ' +
+                        formatNumber(locale, step[0] / 100) +
+                        '–' +
+                        formatNumber(locale, step[step.length - 1] / 100) +
+                        ' ' +
+                        weightLabel}
                   </Text>
                   {(unit === 'lb'
                     ? [1, 2.5, 5, 10]
@@ -1192,6 +1204,24 @@ export function Workout({
                       </Text>
                     </Pressable>
                   ))}
+                  <Pressable
+                    accessibilityRole="button"
+                    accessibilityLabel={t('stack.uneven')}
+                    accessibilityState={{ selected: typeof step !== 'number' }}
+                    onPress={() => openStack(stackId)}
+                    style={[
+                      s.rawStep,
+                      { flexBasis: '100%', flexDirection: 'row', gap: 8 },
+                      typeof step !== 'number' && s.selectedStep,
+                    ]}
+                  >
+                    <Ionicons
+                      name="layers-outline"
+                      size={20}
+                      color={colors.primary}
+                    />
+                    <Text style={s.rawNumber}>{t('stack.uneven')}</Text>
+                  </Pressable>
                 </View>
               ) : null}
               <View style={s.titleRow}>
@@ -2205,9 +2235,26 @@ export function Workout({
           onClose={() => setTechnique(null)}
         />
       ) : null}
+      {raw && stackFor === stackId && exercise && onWeightStepChange ? (
+        <PlateChainSheet
+          key={stackId}
+          name={workoutExerciseLabel(locale, exercise)}
+          exerciseId={exercise.libraryId}
+          initial={typeof step === 'number' ? undefined : step}
+          onClose={() => openStack(undefined)}
+          onApply={(chain) => {
+            onWeightStepChange(stepKey, chain);
+            openStack(undefined);
+          }}
+        />
+      ) : null}
       {entryOpen && editing && editedSet && editedExercise ? (
         <SetEntrySheet
-          weightStep={raw ? weightSteps?.[stepKey] : undefined}
+          weightStep={
+            raw
+              ? weightSteps?.[JSON.stringify([editedExercise.id, unit])]
+              : undefined
+          }
           key={`${editing.sessionId}:${editing.exerciseId}:${editing.setId}`}
           set={
             editedSet.id === exercise.sets[nextSet]?.id
@@ -2346,7 +2393,7 @@ function RawSetAdjustments({
   libraryId: string;
   spacious: boolean;
   field: 'weight' | 'reps';
-  step: number;
+  step: WeightStep;
   unit: WeightUnit;
   shown: SetValues;
   busy: boolean;
@@ -2370,7 +2417,14 @@ function RawSetAdjustments({
         const next =
           !load && !value
             ? '1'
-            : adjustEntry(value || '0', sign, load ? step : 1, load ? 0 : 1);
+            : load && typeof step !== 'number'
+              ? adjacentLevel(step, value || '0', sign)
+              : adjustEntry(
+                  value || '0',
+                  sign,
+                  load && typeof step === 'number' ? step : 1,
+                  load ? 0 : 1,
+                );
         const changed = {
           ...shown,
           [field]: load ? storedWeight(next, unit) : next,

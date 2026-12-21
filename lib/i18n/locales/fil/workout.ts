@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Iba-ibang agwat',
+  'stack.marks': 'Bigat ng mga plato',
+  'stack.deltas': 'Mga dagdag',
+  'stack.sequence': 'Pagkakasunod ng bigat',
+  'stack.add': 'Magdagdag ng bigat',
+  'stack.undo': 'Ibalik',
+  'stack.clear': 'Burahin',
+  'stack.save': 'I-save',
+  'stack.ruler': 'Panukat',
   'raw.focus': 'Mode ng pagtutok',
   'raw.exercise': 'Ehersisyo',
   'raw.summary': 'Buod',

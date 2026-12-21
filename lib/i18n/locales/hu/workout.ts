@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Változó lépések',
+  'stack.marks': 'Súlylapok értékei',
+  'stack.deltas': 'Növekmények',
+  'stack.sequence': 'Súlysor',
+  'stack.add': 'Súly hozzáadása',
+  'stack.undo': 'Visszavonás',
+  'stack.clear': 'Törlés',
+  'stack.save': 'Mentés',
+  'stack.ruler': 'Skála',
   'raw.focus': 'Fókusz mód',
   'raw.exercise': 'Gyakorlat',
   'raw.summary': 'Összegzés',

@@ -1,4 +1,9 @@
 import {
+  adjacentLevel,
+  chainOptions,
+  type WeightStep,
+} from '@/lib/plate-chain';
+import {
   createThemedStyles,
   useAppColors,
 } from '@/components/AppThemeProvider';
@@ -73,7 +78,7 @@ export function SetEntrySheet({
 }: {
   set: WorkoutSet;
   setNumber: number;
-  weightStep?: number;
+  weightStep?: WeightStep;
   libraryId: string;
   previous?: WorkoutSet;
   busy?: boolean;
@@ -213,7 +218,9 @@ export function SetEntrySheet({
     return keys.map((key) => [
       ...(initial[key] ? [] : ['']),
       ...(key === 'weight'
-        ? weightOptions(initial.weight, step, unit === 'lb' ? 1100 : 500)
+        ? typeof step !== 'number'
+          ? chainOptions(step, initial.weight)
+          : weightOptions(initial.weight, step, unit === 'lb' ? 1100 : 500)
         : repOptions(initial[key]!)),
     ]);
   });
@@ -270,12 +277,15 @@ export function SetEntrySheet({
   const adjust = (key: keyof SetValues, sign: number) => {
     if (locked) return;
     const current = draft[key]!,
-      next = adjustEntry(
-        current,
-        sign,
-        key === 'weight' ? step : 1,
-        key === 'weight' ? 0 : 1,
-      );
+      next =
+        key === 'weight' && typeof step !== 'number'
+          ? adjacentLevel(step, current, sign)
+          : adjustEntry(
+              current,
+              sign,
+              key === 'weight' && typeof step === 'number' ? step : 1,
+              key === 'weight' ? 0 : 1,
+            );
     if (next !== current) {
       if (mode === 'wheel') retainWheelValues({ [key]: next });
       change(key, next);
@@ -532,9 +542,11 @@ export function SetEntrySheet({
                           {sign === 1 && !compact ? (
                             <Text style={[s.step, { flex: 1 }]}>
                               {k === 'weight'
-                                ? t('entry.stepWeight', {
-                                    step: formatNumber(locale, step),
-                                  })
+                                ? typeof step !== 'number'
+                                  ? t('stack.sequence')
+                                  : t('entry.stepWeight', {
+                                      step: formatNumber(locale, step),
+                                    })
                                 : t('entry.stepReps')}
                             </Text>
                           ) : null}
@@ -545,6 +557,10 @@ export function SetEntrySheet({
                             )}
                             disabled={
                               locked ||
+                              (k === 'weight' &&
+                                typeof step !== 'number' &&
+                                adjacentLevel(step, draft.weight, sign) ===
+                                  draft.weight) ||
                               !draft[k]!.trim() ||
                               !Number.isFinite(
                                 Number(draft[k]!.replace(',', '.')),
@@ -566,9 +582,11 @@ export function SetEntrySheet({
                     {compact ? (
                       <Text style={s.step}>
                         {k === 'weight'
-                          ? t('entry.stepWeight', {
-                              step: formatNumber(locale, step),
-                            })
+                          ? typeof step !== 'number'
+                            ? t('stack.sequence')
+                            : t('entry.stepWeight', {
+                                step: formatNumber(locale, step),
+                              })
                           : t('entry.stepReps')}
                       </Text>
                     ) : null}

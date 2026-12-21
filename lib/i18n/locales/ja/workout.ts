@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': '不均等な間隔',
+  'stack.marks': 'プレートの表示重量',
+  'stack.deltas': '増分',
+  'stack.sequence': '重量の並び',
+  'stack.add': '重量を追加',
+  'stack.undo': '元に戻す',
+  'stack.clear': 'クリア',
+  'stack.save': '保存',
+  'stack.ruler': '目盛り',
   'raw.focus': '集中モード',
   'raw.exercise': '種目',
   'raw.summary': '概要',

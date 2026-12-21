@@ -1,5 +1,14 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-21 — Raw Performance V2 plate chains (V11)
+
+Approved V11 reference for step 5.2. Native scope here is the manual plate
+chain and its use in active Raw workouts. Check the lowest and highest
+settings, repeated deltas, exact entry, RTL, narrow phones, haptics, and
+swipe dismissal on iOS and Android. The standalone plan editor, machine
+list gestures, cyclic ranges, extra load and multiple templates in the
+reference remain follow-up integration work.
+
 ## 2026-12-18 — Raw Performance V2 follow-up sequence
 
 1. P0, integrated in #562. Stabilize tab switches, saved dashboard order and covers.

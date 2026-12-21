@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Хувьсах алхам',
+  'stack.marks': 'Хавтангийн жин',
+  'stack.deltas': 'Нэмэгдэл',
+  'stack.sequence': 'Жингийн дараалал',
+  'stack.add': 'Жин нэмэх',
+  'stack.undo': 'Буцаах',
+  'stack.clear': 'Цэвэрлэх',
+  'stack.save': 'Хадгалах',
+  'stack.ruler': 'Хуваарь',
   'raw.focus': 'Төвлөрөх горим',
   'raw.exercise': 'Дасгал',
   'raw.summary': 'Тойм',

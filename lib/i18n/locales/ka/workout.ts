@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'ცვლადი ბიჯი',
+  'stack.marks': 'ფილების წონა',
+  'stack.deltas': 'ნამატები',
+  'stack.sequence': 'წონების რიგი',
+  'stack.add': 'წონის დამატება',
+  'stack.undo': 'გაუქმება',
+  'stack.clear': 'გასუფთავება',
+  'stack.save': 'შენახვა',
+  'stack.ruler': 'სკალა',
   'raw.focus': 'ფოკუსის რეჟიმი',
   'raw.exercise': 'ვარჯიში',
   'raw.summary': 'შეჯამება',

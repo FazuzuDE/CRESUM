@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Varierande steg',
+  'stack.marks': 'Viktplattornas vikter',
+  'stack.deltas': 'Ökningar',
+  'stack.sequence': 'Viktföljd',
+  'stack.add': 'Lägg till vikt',
+  'stack.undo': 'Ångra',
+  'stack.clear': 'Rensa',
+  'stack.save': 'Spara',
+  'stack.ruler': 'Skala',
   'raw.focus': 'Fokusläge',
   'raw.exercise': 'Övning',
   'raw.summary': 'Översikt',

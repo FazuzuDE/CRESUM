@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Passi variabili',
+  'stack.marks': 'Pesi delle piastre',
+  'stack.deltas': 'Incrementi',
+  'stack.sequence': 'Sequenza di pesi',
+  'stack.add': 'Aggiungi peso',
+  'stack.undo': 'Annulla',
+  'stack.clear': 'Svuota',
+  'stack.save': 'Salva',
+  'stack.ruler': 'Scala',
   'raw.focus': 'Modalità concentrazione',
   'raw.exercise': 'Esercizio',
   'raw.summary': 'Riepilogo',

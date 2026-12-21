@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'ভিন্ন ধাপ',
+  'stack.marks': 'প্লেটের ওজন',
+  'stack.deltas': 'বৃদ্ধি',
+  'stack.sequence': 'ওজনের ক্রম',
+  'stack.add': 'ওজন যোগ করুন',
+  'stack.undo': 'পূর্বাবস্থায় ফেরান',
+  'stack.clear': 'মুছুন',
+  'stack.save': 'সংরক্ষণ করুন',
+  'stack.ruler': 'স্কেল',
   'raw.focus': 'ফোকাস মোড',
   'raw.exercise': 'ব্যায়াম',
   'raw.summary': 'সারাংশ',

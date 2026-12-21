@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'گام‌های متغیر',
+  'stack.marks': 'وزن صفحات',
+  'stack.deltas': 'افزایش‌ها',
+  'stack.sequence': 'دنبالهٔ وزن‌ها',
+  'stack.add': 'افزودن وزن',
+  'stack.undo': 'واگرد',
+  'stack.clear': 'پاک کردن',
+  'stack.save': 'ذخیره',
+  'stack.ruler': 'خط‌کش',
   'raw.focus': 'حالت تمرکز',
   'raw.exercise': 'حرکت',
   'raw.summary': 'خلاصه',

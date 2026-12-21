@@ -1,5 +1,22 @@
 # CRESUM — Product Definition
 
+## 2026-12-21 — Raw Performance V2 plate chains (V11)
+
+In the active workout, use the uneven-step control next to the standard steps.
+Open the list to enter ascending plate weights, or the first weight followed
+by positive increments. Repeated increments are valid. A proposal only joins
+the chain on Add. Undo removes one plate and makes its value editable.
+Clear is reversible. Save the list to return to the same mode, then save the
+scale to activate it. Dismissing either layer discards just that draft.
+
+Store the latest manual template locally per exercise variant and display
+unit. Opening the template does not activate it. The active choice still
+belongs to the current session, exercise snapshot and unit. Selecting a
+fixed increment switches back. Both inline controls and the full set editor
+use adjacent plates. Keep exact off-grid input available. Changing the scale
+cannot log or overwrite a set, reset rest, or alter history. Include local
+templates in device data reset.
+
 ## 2026-12-19 — Exercise discovery, step 5.1
 
 Raw Performance V2 opens the full catalog, recent exercises from finished

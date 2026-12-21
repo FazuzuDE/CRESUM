@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Различни стъпки',
+  'stack.marks': 'Тегла на плочите',
+  'stack.deltas': 'Увеличения',
+  'stack.sequence': 'Поредица от тежести',
+  'stack.add': 'Добави тежест',
+  'stack.undo': 'Отмени',
+  'stack.clear': 'Изчисти',
+  'stack.save': 'Запази',
+  'stack.ruler': 'Скала',
   'raw.focus': 'Режим на фокусиране',
   'raw.exercise': 'Упражнение',
   'raw.summary': 'Общо',

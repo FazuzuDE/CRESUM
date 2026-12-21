@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Փոփոխական քայլ',
+  'stack.marks': 'Սալերի քաշերը',
+  'stack.deltas': 'Հավելումներ',
+  'stack.sequence': 'Քաշերի շարք',
+  'stack.add': 'Ավելացնել քաշ',
+  'stack.undo': 'Հետարկել',
+  'stack.clear': 'Մաքրել',
+  'stack.save': 'Պահել',
+  'stack.ruler': 'Սանդղակ',
   'raw.focus': 'Կենտրոնացման ռեժիմ',
   'raw.exercise': 'Վարժություն',
   'raw.summary': 'Ամփոփում',

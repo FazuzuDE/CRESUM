@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'مختلف وقفے',
+  'stack.marks': 'پلیٹوں کے وزن',
+  'stack.deltas': 'اضافے',
+  'stack.sequence': 'وزن کی ترتیب',
+  'stack.add': 'وزن شامل کریں',
+  'stack.undo': 'واپس لیں',
+  'stack.clear': 'صاف کریں',
+  'stack.save': 'محفوظ کریں',
+  'stack.ruler': 'پیمانہ',
   'raw.focus': 'فوکس موڈ',
   'raw.exercise': 'ورزش',
   'raw.summary': 'خلاصہ',

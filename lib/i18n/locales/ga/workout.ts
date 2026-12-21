@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Céimeanna éagsúla',
+  'stack.marks': 'Meáchain na bplátaí',
+  'stack.deltas': 'Incrimintí',
+  'stack.sequence': 'Seicheamh meáchain',
+  'stack.add': 'Cuir meáchan leis',
+  'stack.undo': 'Cealaigh',
+  'stack.clear': 'Glan',
+  'stack.save': 'Sábháil',
+  'stack.ruler': 'Scála',
   'raw.focus': 'Mód dírithe',
   'raw.exercise': 'Cleachtadh',
   'raw.summary': 'Achoimre',

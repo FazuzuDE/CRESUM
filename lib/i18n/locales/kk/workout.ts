@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Әртүрлі қадам',
+  'stack.marks': 'Плиталардағы салмақ',
+  'stack.deltas': 'Қосылатын салмақ',
+  'stack.sequence': 'Салмақтар қатары',
+  'stack.add': 'Салмақ қосу',
+  'stack.undo': 'Болдырмау',
+  'stack.clear': 'Тазарту',
+  'stack.save': 'Сақтау',
+  'stack.ruler': 'Шкала',
   'raw.focus': 'Зейін режимі',
   'raw.exercise': 'Жаттығу',
   'raw.summary': 'Қорытынды',

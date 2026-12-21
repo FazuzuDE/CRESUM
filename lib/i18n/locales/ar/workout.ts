@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'خطوات متفاوتة',
+  'stack.marks': 'أوزان الصفائح',
+  'stack.deltas': 'الزيادات',
+  'stack.sequence': 'تسلسل الأوزان',
+  'stack.add': 'إضافة وزن',
+  'stack.undo': 'تراجع',
+  'stack.clear': 'مسح',
+  'stack.save': 'حفظ',
+  'stack.ruler': 'التدريج',
   'raw.focus': 'وضع التركيز',
   'raw.exercise': 'التمرين',
   'raw.summary': 'الملخص',

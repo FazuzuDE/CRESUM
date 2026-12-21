@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Pas variables',
+  'stack.marks': 'Poids des plaques',
+  'stack.deltas': 'Incréments',
+  'stack.sequence': 'Suite de poids',
+  'stack.add': 'Ajouter un poids',
+  'stack.undo': 'Annuler',
+  'stack.clear': 'Effacer',
+  'stack.save': 'Enregistrer',
+  'stack.ruler': 'Règle',
   'raw.focus': 'Mode concentration',
   'raw.exercise': 'Exercice',
   'raw.summary': 'Bilan',

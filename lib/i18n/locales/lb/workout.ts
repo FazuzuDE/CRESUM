@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Variabel Schrëtt',
+  'stack.marks': 'Gewiichter op de Placken',
+  'stack.deltas': 'Erhéijungen',
+  'stack.sequence': 'Gewiichtsfolleg',
+  'stack.add': 'Gewiicht dobäisetzen',
+  'stack.undo': 'Réckgängeg',
+  'stack.clear': 'Läschen',
+  'stack.save': 'Späicheren',
+  'stack.ruler': 'Skala',
   'raw.focus': 'Fokusmodus',
   'raw.exercise': 'Übung',
   'raw.summary': 'Iwwersiicht',

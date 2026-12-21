@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Hapa të ndryshëm',
+  'stack.marks': 'Peshat e pllakave',
+  'stack.deltas': 'Shtesat',
+  'stack.sequence': 'Radha e peshave',
+  'stack.add': 'Shto peshë',
+  'stack.undo': 'Zhbëj',
+  'stack.clear': 'Pastro',
+  'stack.save': 'Ruaj',
+  'stack.ruler': 'Shkalla',
   'raw.focus': 'Modaliteti i fokusit',
   'raw.exercise': 'Ushtrimi',
   'raw.summary': 'Përmbledhje',

@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Bước thay đổi',
+  'stack.marks': 'Mức tạ trên phiến',
+  'stack.deltas': 'Mức tăng',
+  'stack.sequence': 'Dãy mức tạ',
+  'stack.add': 'Thêm mức tạ',
+  'stack.undo': 'Hoàn tác',
+  'stack.clear': 'Xóa hết',
+  'stack.save': 'Lưu',
+  'stack.ruler': 'Thước đo',
   'raw.focus': 'Chế độ tập trung',
   'raw.exercise': 'Bài tập',
   'raw.summary': 'Tóm tắt',

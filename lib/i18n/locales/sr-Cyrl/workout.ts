@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Различити кораци',
+  'stack.marks': 'Тежине плоча',
+  'stack.deltas': 'Повећања',
+  'stack.sequence': 'Низ тежина',
+  'stack.add': 'Додај тежину',
+  'stack.undo': 'Опозови',
+  'stack.clear': 'Очисти',
+  'stack.save': 'Сачувај',
+  'stack.ruler': 'Скала',
   'raw.focus': 'Режим фокуса',
   'raw.exercise': 'Вежба',
   'raw.summary': 'Преглед',

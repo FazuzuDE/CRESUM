@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Variable trin',
+  'stack.marks': 'Pladevægte',
+  'stack.deltas': 'Stigninger',
+  'stack.sequence': 'Vægtrække',
+  'stack.add': 'Tilføj vægt',
+  'stack.undo': 'Fortryd',
+  'stack.clear': 'Ryd',
+  'stack.save': 'Gem',
+  'stack.ruler': 'Skala',
   'raw.focus': 'Fokustilstand',
   'raw.exercise': 'Øvelse',
   'raw.summary': 'Oversigt',

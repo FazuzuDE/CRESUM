@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Μεταβλητά βήματα',
+  'stack.marks': 'Βάρη πλακών',
+  'stack.deltas': 'Αυξήσεις',
+  'stack.sequence': 'Σειρά βαρών',
+  'stack.add': 'Προσθήκη βάρους',
+  'stack.undo': 'Αναίρεση',
+  'stack.clear': 'Εκκαθάριση',
+  'stack.save': 'Αποθήκευση',
+  'stack.ruler': 'Κλίμακα',
   'raw.focus': 'Λειτουργία συγκέντρωσης',
   'raw.exercise': 'Άσκηση',
   'raw.summary': 'Σύνοψη',

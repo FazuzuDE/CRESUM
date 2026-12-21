@@ -1,4 +1,13 @@
 export default {
+  'stack.uneven': 'Langkah berubah',
+  'stack.marks': 'Berat plat',
+  'stack.deltas': 'Pertambahan',
+  'stack.sequence': 'Urutan berat',
+  'stack.add': 'Tambah berat',
+  'stack.undo': 'Buat asal',
+  'stack.clear': 'Kosongkan',
+  'stack.save': 'Simpan',
+  'stack.ruler': 'Skala',
   'raw.focus': 'Mod fokus',
   'raw.exercise': 'Senaman',
   'raw.summary': 'Ringkasan',
