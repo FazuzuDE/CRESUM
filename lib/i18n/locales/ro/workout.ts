@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'În pași',
+  'stack.manual': 'Introducere manuală',
+  'stack.stage': 'Etapă',
+  'stack.addRange': 'Adaugă interval',
+  'stack.low': 'De la',
+  'stack.high': 'Până la',
+  'stack.step': 'Pas',
+  'stack.extra': 'Greutate suplimentară',
   'stack.uneven': 'Pași variabili',
   'stack.marks': 'Greutăți pe plăci',
   'stack.deltas': 'Creșteri',

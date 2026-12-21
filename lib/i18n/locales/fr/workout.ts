@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'Par paliers',
+  'stack.manual': 'Manuellement',
+  'stack.stage': 'Plage',
+  'stack.addRange': 'Ajouter une plage',
+  'stack.low': 'De',
+  'stack.high': 'À',
+  'stack.step': 'Palier',
+  'stack.extra': 'Charge supplémentaire',
   'stack.uneven': 'Pas variables',
   'stack.marks': 'Poids des plaques',
   'stack.deltas': 'Incréments',

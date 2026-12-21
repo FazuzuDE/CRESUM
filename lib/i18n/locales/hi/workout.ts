@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'चरणों में',
+  'stack.manual': 'मैन्युअल',
+  'stack.stage': 'खंड',
+  'stack.addRange': 'सीमा जोड़ें',
+  'stack.low': 'शुरुआत',
+  'stack.high': 'अंत',
+  'stack.step': 'वृद्धि',
+  'stack.extra': 'अतिरिक्त वज़न',
   'stack.uneven': 'अलग-अलग अंतर',
   'stack.marks': 'प्लेटों के वज़न',
   'stack.deltas': 'बढ़ोतरी',

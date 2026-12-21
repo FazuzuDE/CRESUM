@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': '按增量',
+  'stack.manual': '手動輸入',
+  'stack.stage': '階段',
+  'stack.addRange': '新增區間',
+  'stack.low': '起始',
+  'stack.high': '結束',
+  'stack.step': '增量',
+  'stack.extra': '額外配重',
   'stack.uneven': '不等間距',
   'stack.marks': '配重片刻度',
   'stack.deltas': '增加量',

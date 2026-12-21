@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'Po krokoch',
+  'stack.manual': 'Ručne',
+  'stack.stage': 'Úsek',
+  'stack.addRange': 'Pridať rozsah',
+  'stack.low': 'Od',
+  'stack.high': 'Do',
+  'stack.step': 'Krok',
+  'stack.extra': 'Prídavná záťaž',
   'stack.uneven': 'Rôzne kroky',
   'stack.marks': 'Hmotnosti platní',
   'stack.deltas': 'Prírastky',

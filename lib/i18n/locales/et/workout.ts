@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'Sammudega',
+  'stack.manual': 'Käsitsi',
+  'stack.stage': 'Etapp',
+  'stack.addRange': 'Lisa vahemik',
+  'stack.low': 'Algus',
+  'stack.high': 'Lõpp',
+  'stack.step': 'Samm',
+  'stack.extra': 'Lisaraskus',
   'stack.uneven': 'Muutuv samm',
   'stack.marks': 'Plaatide raskused',
   'stack.deltas': 'Juurdekasvud',

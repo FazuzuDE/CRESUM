@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'Schrittweise',
+  'stack.manual': 'Manuell',
+  'stack.stage': 'Abschnitt',
+  'stack.addRange': 'Bereich hinzufügen',
+  'stack.low': 'Von',
+  'stack.high': 'Bis',
+  'stack.step': 'Schritt',
+  'stack.extra': 'Zusatzgewicht',
   'stack.uneven': 'Variable Schritte',
   'stack.marks': 'Plattengewichte',
   'stack.deltas': 'Zunahmen',

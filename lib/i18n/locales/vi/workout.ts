@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'Theo bước',
+  'stack.manual': 'Nhập tay',
+  'stack.stage': 'Giai đoạn',
+  'stack.addRange': 'Thêm khoảng',
+  'stack.low': 'Từ',
+  'stack.high': 'Đến',
+  'stack.step': 'Bước',
+  'stack.extra': 'Tạ bổ sung',
   'stack.uneven': 'Bước thay đổi',
   'stack.marks': 'Mức tạ trên phiến',
   'stack.deltas': 'Mức tăng',

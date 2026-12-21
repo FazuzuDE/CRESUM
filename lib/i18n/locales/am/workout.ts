@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'በደረጃ',
+  'stack.manual': 'በእጅ',
+  'stack.stage': 'ክፍል',
+  'stack.addRange': 'ክልል ጨምር',
+  'stack.low': 'መነሻ',
+  'stack.high': 'መጨረሻ',
+  'stack.step': 'ጭማሪ',
+  'stack.extra': 'ተጨማሪ ክብደት',
   'stack.uneven': 'የተለያዩ ደረጃዎች',
   'stack.marks': 'የሰሌዳ ክብደቶች',
   'stack.deltas': 'ጭማሪዎች',

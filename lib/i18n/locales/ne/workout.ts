@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'चरणअनुसार',
+  'stack.manual': 'हातैले',
+  'stack.stage': 'खण्ड',
+  'stack.addRange': 'दायरा थप्नुहोस्',
+  'stack.low': 'सुरु',
+  'stack.high': 'अन्त्य',
+  'stack.step': 'चरण',
+  'stack.extra': 'थप तौल',
   'stack.uneven': 'फरक चरणहरू',
   'stack.marks': 'प्लेटका तौलहरू',
   'stack.deltas': 'थप तौल',

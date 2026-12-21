@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'Lépésenként',
+  'stack.manual': 'Kézzel',
+  'stack.stage': 'Szakasz',
+  'stack.addRange': 'Tartomány hozzáadása',
+  'stack.low': 'Kezdet',
+  'stack.high': 'Vég',
+  'stack.step': 'Lépés',
+  'stack.extra': 'Többletsúly',
   'stack.uneven': 'Változó lépések',
   'stack.marks': 'Súlylapok értékei',
   'stack.deltas': 'Növekmények',

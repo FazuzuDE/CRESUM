@@ -27,7 +27,7 @@ import {
   createChain,
   displayLevel,
   proposal,
-  readChain,
+  readTemplate,
   saveChain,
   updateChain,
   validChain,
@@ -35,6 +35,18 @@ import {
   maxLevel,
   type ChainMode,
 } from '@/lib/plate-chain';
+
+import {
+  baseMarks,
+  buildRanges,
+  effectiveMarks,
+  nextRange,
+  restoreTemplate,
+  maxPlates,
+  type PlateRange,
+  type PlateTemplate,
+} from '@/lib/plate-ranges';
+import { PlateStack } from './PlateStack';
 
 function tick() {
   void Haptics.selectionAsync?.().catch(() => {});
@@ -109,34 +121,36 @@ function Scale({
   );
 }
 
-function ChainEditor({
-  initial,
-  mode,
-  apply,
+function AmountControl({
+  amount,
+  caption,
+  set,
+  digit,
+  presets,
+  relative = false,
+  base = 0,
+  nudge = 5,
 }: {
-  initial: readonly number[];
-  mode: ChainMode;
-  apply: (v: readonly number[]) => void;
+  amount: string;
+  caption: string;
+  set: (value: number) => void;
+  digit: (key: string) => void;
+  presets: number[];
+  relative?: boolean;
+  base?: number;
+  nudge?: number;
 }) {
-  const [draft, send] = useReducer(
-    updateChain,
-    createChain(mode, initial, initial[0] ?? 900),
-  );
   const [pad, setPad] = useState(false);
   const { locale, t } = useLocalization(),
     { label } = useWeightUnits(),
     s = useStyles(),
     face = useRawFace(true);
-  const list = useRef<ComponentRef<typeof ScrollView>>(null);
-  const { levels, amount } = draft;
-  const { value, previous, valid } = proposal(draft);
   const n = Math.round(Number(amount) * 100);
   const fmt = useCallback(
     (v: number) => formatEntryNumber(locale, displayLevel(v)),
     [locale],
   );
-  const set = (v: number) => send({ type: 'set', amount: v });
-  const inc = previous !== undefined && mode === 'deltas';
+
   const adjust = (sign: number) => (
     <Pressable
       accessibilityRole="button"
@@ -146,35 +160,19 @@ function ChainEditor({
       style={s.round}
       onPress={() => {
         tick();
-        set(n + sign * 5);
+        set(n + sign * nudge);
       }}
     >
-      <Text style={s.symbol}>{sign > 0 ? '+' : '−'}</Text>
+      <Text style={s.symbol} numberOfLines={1} adjustsFontSizeToFit>
+        {sign > 0 ? '+' : '−'}
+        {nudge === 500 ? fmt(nudge) : ''}
+      </Text>
     </Pressable>
-  );
-  const chain = useMemo(
-    () =>
-      levels.map((x, i) => (
-        <View key={x} style={[s.tile, i === levels.length - 1 && s.active]}>
-          {mode === 'deltas' && i > 0 ? (
-            <Text style={[s.small, i === levels.length - 1 && s.ink]}>
-              +{fmt(x - levels[i - 1])}
-            </Text>
-          ) : null}
-          <Text style={[s.number, i === levels.length - 1 && s.ink]}>
-            {fmt(x)}
-          </Text>
-        </View>
-      )),
-    [levels, mode, s, fmt],
   );
   return (
     <>
       <View style={s.bar}>
-        <Text style={[s.body, s.flex]}>
-          {formatNumber(locale, levels.length + 1)} ·{' '}
-          {inc ? t('stack.deltas') : t('raw.weight')}
-        </Text>
+        <Text style={[s.body, s.flex]}>{caption}</Text>
         <Pressable
           accessibilityRole="button"
           style={s.link}
@@ -225,11 +223,17 @@ function ChainEditor({
               <Pressable
                 key={k}
                 accessibilityRole="button"
-                accessibilityLabel={k === 'erase' ? t('stack.undo') : undefined}
+                accessibilityLabel={
+                  k === 'erase'
+                    ? t('stack.undo')
+                    : k === '.'
+                      ? (formatNumber(locale, 1.1).match(/[.,٫]/)?.[0] ?? '.')
+                      : formatNumber(locale, Number(k))
+                }
                 style={s.digit}
                 onPress={() => {
                   tick();
-                  send({ type: 'digit', key: k });
+                  digit(k);
                 }}
               >
                 <Text style={s.number}>
@@ -249,22 +253,19 @@ function ChainEditor({
               {fmt(5)}　·　{fmt(10)}　·　{fmt(100)} {label}
             </Text>
             <View style={s.bar}>
-              {(previous === undefined
-                ? [100, 250, 500, 900, 1000]
-                : [50, 100, 250, 400, 500]
-              ).map((x) => (
+              {presets.map((x) => (
                 <Pressable
                   accessibilityRole="button"
                   key={x}
                   style={[s.key, s.flex]}
-                  disabled={(previous ?? 0) + x > maxLevel}
+                  disabled={base + x > maxLevel}
                   onPress={() => {
                     tick();
-                    set(inc ? x : (previous ?? 0) + x);
+                    set(base + x);
                   }}
                 >
                   <Text style={s.number} numberOfLines={1} adjustsFontSizeToFit>
-                    {previous === undefined ? '' : '+'}
+                    {relative && x > 0 ? '+' : ''}
                     {fmt(x)}
                   </Text>
                 </Pressable>
@@ -273,6 +274,68 @@ function ChainEditor({
           </>
         )}
       </View>
+    </>
+  );
+}
+function ChainEditor({
+  initial,
+  mode,
+  apply,
+}: {
+  initial: readonly number[];
+  mode: ChainMode;
+  apply: (v: readonly number[]) => void;
+}) {
+  const [draft, send] = useReducer(
+    updateChain,
+    createChain(mode, initial, initial[0] ?? 900),
+  );
+  const { locale, t } = useLocalization(),
+    { label } = useWeightUnits(),
+    s = useStyles();
+  const list = useRef<ComponentRef<typeof ScrollView>>(null);
+  const { levels, amount } = draft;
+  const { value, previous, valid } = proposal(draft);
+  const fmt = useCallback(
+    (v: number) => formatEntryNumber(locale, displayLevel(v)),
+    [locale],
+  );
+  const inc = previous !== undefined && mode === 'deltas';
+  const chain = useMemo(
+    () =>
+      levels.map((x, i) => (
+        <View key={x} style={[s.tile, i === levels.length - 1 && s.active]}>
+          {mode === 'deltas' && i > 0 ? (
+            <Text style={[s.small, i === levels.length - 1 && s.ink]}>
+              +{fmt(x - levels[i - 1])}
+            </Text>
+          ) : null}
+          <Text style={[s.number, i === levels.length - 1 && s.ink]}>
+            {fmt(x)}
+          </Text>
+        </View>
+      )),
+    [levels, mode, s, fmt],
+  );
+  return (
+    <>
+      <AmountControl
+        caption={
+          formatNumber(locale, levels.length + 1) +
+          ' · ' +
+          (inc ? t('stack.deltas') : t('raw.weight'))
+        }
+        amount={amount}
+        set={(v) => send({ type: 'set', amount: v })}
+        digit={(key) => send({ type: 'digit', key })}
+        relative={previous !== undefined}
+        base={inc ? 0 : (previous ?? 0)}
+        presets={
+          previous === undefined
+            ? [100, 250, 500, 900, 1000]
+            : [50, 100, 250, 400, 500]
+        }
+      />
       <View style={s.formula}>
         <Text
           accessibilityLiveRegion="polite"
@@ -364,6 +427,264 @@ function ChainEditor({
   );
 }
 
+type Panel =
+  | { type: 'list' }
+  | { type: 'range'; index: number }
+  | { type: 'extra' }
+  | { type: 'plate'; index: number };
+
+function RangeEditor({
+  ranges,
+  index,
+  extra,
+  apply,
+}: {
+  ranges: readonly PlateRange[];
+  index: number;
+  extra: number;
+  apply: (ranges: PlateRange[]) => void;
+}) {
+  const { t, locale } = useLocalization(),
+    { label } = useWeightUnits(),
+    s = useStyles(),
+    face = useRawFace(true);
+  const adding = index === ranges.length;
+  const [removing, confirm] = useState(false);
+
+  const previous = ranges[index - 1],
+    following = ranges[index + 1];
+  const [fields, setFields] = useState(() => {
+    const r = ranges[index] ?? nextRange(previous);
+    return [r.low, r.high, ...r.steps].map((x) => createChain('marks', [], x));
+  });
+  const [selected, select] = useState(0);
+  const value = fields[selected];
+  const edit = (event: Parameters<typeof updateChain>[1]) =>
+    setFields((old) =>
+      old.map((v, i) => (i === selected ? updateChain(v, event) : v)),
+    );
+  const [low, high, ...steps] = fields.map((v) =>
+    Math.round(Number(v.amount) * 100),
+  );
+  const next = ranges.slice();
+  next[index] = { low, high, steps };
+  const fmt = (n: number) => formatEntryNumber(locale, displayLevel(n));
+  const first = (previous?.high ?? -1) + 1,
+    last = Math.min(maxLevel - extra, (following?.low ?? maxLevel + 1) - 1);
+  const number = (n: number) => formatNumber(locale, n);
+  const caption = (i: number) =>
+    i === 0
+      ? t('stack.low')
+      : i === 1
+        ? t('stack.high')
+        : t('stack.step') + ' ' + number(i - 1);
+  const invalid = fields.findIndex((v) => !v.amount || v.amount.endsWith('.'));
+  const error =
+    invalid >= 0
+      ? caption(invalid) + ' …'
+      : low < first
+        ? t('stack.low') + ' ≥ ' + fmt(first)
+        : high <= low
+          ? t('stack.high') + ' > ' + fmt(low)
+          : high > last
+            ? t('stack.high') + ' ≤ ' + fmt(last)
+            : steps.includes(0)
+              ? caption(steps.indexOf(0) + 2) + ' > 0'
+              : !buildRanges(next)
+                ? t('stack.marks') + ' ≤ ' + number(maxPlates)
+                : null;
+  const preview = error ? [] : buildRanges([next[index]])!;
+  const field = (i: number) => (
+    <Pressable
+      key={i}
+      style={[s.field, i === selected && s.focus]}
+      accessibilityRole="button"
+      accessibilityLabel={caption(i)}
+      accessibilityValue={{ text: formatEntryNumber(locale, fields[i].amount) }}
+      accessibilityState={{ selected: i === selected }}
+      onPress={() => select(i)}
+    >
+      <Text numberOfLines={1} adjustsFontSizeToFit style={s.small}>
+        {caption(i)}
+      </Text>
+      <Text
+        numberOfLines={1}
+        adjustsFontSizeToFit
+        style={[s.fieldValue, face, i === selected && s.accent]}
+      >
+        {fields[i].amount ? formatEntryNumber(locale, fields[i].amount) : '—'}
+      </Text>
+    </Pressable>
+  );
+  return (
+    <>
+      <View style={s.bar}>
+        <Text style={s.body}>
+          {t('stack.stage')} {number(index + 1)} · {label}
+        </Text>
+        {previous ? (
+          <Text style={s.small}>
+            {fmt(previous.low)} – {fmt(previous.high)} →
+          </Text>
+        ) : null}
+      </View>
+      <View style={s.bar}>
+        {field(0)}
+        {field(1)}
+      </View>
+      <View style={s.fields}>
+        {steps.map((_, i) => field(i + 2))}
+        <Pressable
+          style={[s.key, s.plus]}
+          accessibilityRole="button"
+          disabled={steps.length >= maxPlates - 1}
+          accessibilityLabel={t('library.add') + ' · ' + t('stack.step')}
+          onPress={() => {
+            setFields([
+              ...fields,
+              createChain('marks', [], steps.at(-1) || 500),
+            ]);
+            select(fields.length);
+          }}
+        >
+          <Text style={s.accent}>＋</Text>
+        </Pressable>
+      </View>
+      <AmountControl
+        caption={caption(selected)}
+        amount={value.amount}
+        set={(amount) => edit({ type: 'set', amount })}
+        digit={(key) => edit({ type: 'digit', key })}
+        nudge={selected < 2 ? 500 : 5}
+        presets={
+          selected < 2 ? [100, 500, 1000, 2500, 5000] : [50, 100, 250, 400, 500]
+        }
+        relative={selected < 2}
+        base={selected < 2 ? Math.round(Number(value.amount) * 100) : 0}
+      />
+      <View style={s.formula}>
+        <Text
+          style={error ? s.error : s.accent}
+          numberOfLines={1}
+          adjustsFontSizeToFit
+          accessibilityLiveRegion="polite"
+        >
+          {error ??
+            preview.slice(0, 4).map(fmt).join(' → ') +
+              (preview.length > 4 ? ' … ' + fmt(high) : '') +
+              ' ' +
+              label}
+        </Text>
+      </View>
+      {selected >= 2 && steps.length > 1 ? (
+        <AppButton
+          secondary
+          title={t('templates.delete') + ' · ' + caption(selected)}
+          onPress={() => {
+            setFields(fields.filter((_, i) => i !== selected));
+            select(Math.min(selected, fields.length - 2));
+          }}
+        />
+      ) : null}
+      {!adding && ranges.length > 1 ? (
+        removing ? (
+          <View style={s.bar}>
+            <View style={s.flex}>
+              <AppButton
+                title={t('common.cancel')}
+                secondary
+                onPress={() => confirm(false)}
+              />
+            </View>
+            <View style={s.flex}>
+              <AppButton
+                destructive
+                title={t('templates.delete')}
+                onPress={() => apply(ranges.filter((_, i) => i !== index))}
+              />
+            </View>
+          </View>
+        ) : (
+          <AppButton
+            destructive
+            secondary
+            title={
+              t('templates.delete') +
+              ' · ' +
+              t('stack.stage') +
+              ' ' +
+              number(index + 1)
+            }
+            onPress={() => confirm(true)}
+          />
+        )
+      ) : null}
+      <AppButton
+        prominent
+        title={adding ? t('stack.addRange') : t('stack.save')}
+        disabled={!!error}
+        onPress={() => {
+          if (!error) apply(next);
+        }}
+      />
+    </>
+  );
+}
+
+function SingleEditor({
+  caption,
+  initial,
+  low,
+  high,
+  quick,
+  apply,
+}: {
+  caption: string;
+  initial: number;
+  low: number;
+  high: number;
+  quick: boolean;
+  apply: (v: number) => void;
+}) {
+  const { t, locale } = useLocalization(),
+    s = useStyles(),
+    { label } = useWeightUnits();
+  const [value, edit] = useReducer(
+    updateChain,
+    createChain('marks', [], initial),
+  );
+  const n = Math.round(Number(value.amount) * 100);
+  const ok =
+    !!value.amount && !value.amount.endsWith('.') && n >= low && n <= high;
+  return (
+    <>
+      <AmountControl
+        caption={caption}
+        amount={value.amount}
+        set={(amount) => edit({ type: 'set', amount })}
+        digit={(key) => edit({ type: 'digit', key })}
+        nudge={quick ? 500 : 5}
+        presets={quick ? [0, 50, 100, 250, 500] : [50, 100, 250, 400, 500]}
+        relative={!quick}
+        base={quick ? 0 : low - 1}
+      />
+      <View style={s.formula}>
+        <Text style={ok ? s.small : s.error}>
+          {formatNumber(locale, low / 100)} – {formatNumber(locale, high / 100)}{' '}
+          {label}
+        </Text>
+      </View>
+      <AppButton
+        title={t('stack.save')}
+        prominent
+        disabled={!ok}
+        onPress={() => {
+          if (ok) apply(n);
+        }}
+      />
+    </>
+  );
+}
 export function PlateChainSheet({
   initial,
   exerciseId,
@@ -383,19 +704,34 @@ export function PlateChainSheet({
     colors = useAppColors(),
     face = useRawFace(true);
   const [mode, setMode] = useState<ChainMode>('marks');
-  const [editing, setEditing] = useState(false);
-  const [levels, setLevels] = useState(initial);
+  const [panel, setPanel] = useState<Panel | null>(null);
+  const [template, setTemplate] = useState<PlateTemplate>();
+  const [manual, setManual] = useState<readonly number[]>();
+  const [ranges, setRanges] = useState<readonly PlateRange[]>([nextRange()]);
   const [retry, reload] = useState(0);
   const [error, setError] = useState(false),
     [saving, setSaving] = useState(false);
   const key = templateKey(exerciseId, unit);
   const { height } = useWindowDimensions();
+  const marks = useMemo(
+    () => (template && baseMarks(template)) || [],
+    [template],
+  );
+  const levels = useMemo(
+    () => template && effectiveMarks(template),
+    [template],
+  );
+  const extra = template?.extra ?? 0;
+  const steps = template?.kind === 'steps';
   useEffect(() => {
-    if (initial) return;
     let active = true;
-    readChain(AsyncStorage, key)
+    readTemplate(AsyncStorage, key)
       .then((data) => {
-        if (active) setLevels(data);
+        if (!active) return;
+        const restored = restoreTemplate(data, initial);
+        setTemplate(restored);
+        if (restored.kind === 'steps') setRanges(restored.ranges);
+        else setManual(restored.marks.length ? restored.marks : undefined);
       })
       .catch(() => {
         if (active) setError(true);
@@ -405,11 +741,11 @@ export function PlateChainSheet({
     };
   }, [key, initial, retry]);
   const save = async () => {
-    if (!levels || saving || !validChain(levels)) return;
+    if (!template || !levels || saving) return;
     setSaving(true);
     setError(false);
     try {
-      await saveChain(AsyncStorage, key, levels);
+      await saveChain(AsyncStorage, key, template);
       onApply(levels);
     } catch {
       setError(true);
@@ -418,9 +754,19 @@ export function PlateChainSheet({
   };
   const close = () => {
     if (!saving) {
-      if (editing) setEditing(false);
+      if (panel) setPanel(null);
       else onClose();
     }
+  };
+  const changeManual = (values: readonly number[]) => {
+    setManual(values);
+    setTemplate({ kind: 'manual', marks: values, extra });
+    setPanel(null);
+  };
+  const changeRanges = (values: PlateRange[]) => {
+    setRanges(values);
+    setTemplate({ kind: 'steps', ranges: values, extra });
+    setPanel(null);
   };
   const pan = PanResponder.create({
     onMoveShouldSetPanResponder: (_, g) => g.dy > 8 && g.dy > Math.abs(g.dx),
@@ -446,7 +792,19 @@ export function PlateChainSheet({
             <View style={s.bar}>
               <Icon name="layers-outline" size={25} color={colors.primary} />
               <Text style={[s.heading, face]} accessibilityRole="header">
-                {editing ? title : t('stack.uneven')}
+                {panel?.type === 'list'
+                  ? title
+                  : panel?.type === 'range'
+                    ? panel.index === ranges.length
+                      ? t('stack.addRange')
+                      : t('stack.stage') +
+                        ' ' +
+                        formatNumber(locale, panel.index + 1)
+                    : panel?.type === 'extra'
+                      ? t('stack.extra')
+                      : panel?.type === 'plate'
+                        ? t('stack.marks')
+                        : t('stack.uneven')}
               </Text>
               <Pressable
                 accessibilityRole="button"
@@ -459,45 +817,138 @@ export function PlateChainSheet({
             </View>
           </View>
           <ScrollView
+            key={panel?.type ?? 'overview'}
             nestedScrollEnabled
             keyboardShouldPersistTaps="handled"
             contentContainerStyle={s.content}
           >
-            {editing && levels ? (
-              <ChainEditor
-                initial={levels}
-                mode={mode}
-                apply={(next) => {
-                  setLevels(next);
-                  setEditing(false);
+            {panel?.type === 'list' ? (
+              <ChainEditor initial={marks} mode={mode} apply={changeManual} />
+            ) : panel?.type === 'range' ? (
+              <RangeEditor
+                ranges={ranges}
+                index={panel.index}
+                extra={extra}
+                apply={changeRanges}
+              />
+            ) : panel?.type === 'extra' && template ? (
+              <SingleEditor
+                caption={t('stack.extra') + ' · ' + label}
+                initial={extra}
+                low={0}
+                high={maxLevel - (marks.at(-1) ?? 0)}
+                quick
+                apply={(v) => {
+                  setTemplate({ ...template, extra: v });
+                  setPanel(null);
                 }}
               />
-            ) : (
+            ) : panel?.type === 'plate' ? (
+              <SingleEditor
+                caption={
+                  t('stack.manual') +
+                  ' · ' +
+                  t('stack.marks') +
+                  ' ' +
+                  formatNumber(locale, panel.index + 1)
+                }
+                initial={marks[panel.index]}
+                low={panel.index ? marks[panel.index - 1] + 1 : 0}
+                high={
+                  panel.index === marks.length - 1
+                    ? maxLevel - extra
+                    : marks[panel.index + 1] - 1
+                }
+                quick={false}
+                apply={(v) =>
+                  changeManual(marks.map((x, i) => (i === panel.index ? v : x)))
+                }
+              />
+            ) : template ? (
               <>
                 <Text style={s.small}>
                   {name} · {label}
                 </Text>
                 <SegmentedControl
-                  value={mode}
+                  value={template.kind}
                   options={[
-                    { value: 'marks', label: t('stack.marks') },
-                    { value: 'deltas', label: t('stack.deltas') },
+                    { value: 'steps', label: t('stack.steps') },
+                    { value: 'manual', label: t('stack.manual') },
                   ]}
-                  onChange={setMode}
                   disabled={saving}
+                  onChange={(kind) => {
+                    if (kind === template.kind) return;
+                    setTemplate(
+                      kind === 'steps'
+                        ? { kind, ranges, extra }
+                        : { kind, marks: manual ?? marks, extra },
+                    );
+                  }}
                 />
-                {levels ? (
+                {steps ? (
                   <>
+                    {ranges.map((r, i) => {
+                      const stage =
+                        t('stack.stage') + ' ' + formatNumber(locale, i + 1);
+                      return (
+                        <Pressable
+                          key={i}
+                          style={s.rangeRow}
+                          accessibilityRole="button"
+                          disabled={saving}
+                          onPress={() => setPanel({ type: 'range', index: i })}
+                        >
+                          <View style={s.flex}>
+                            <Text style={s.body}>
+                              {stage} · {fmt(r.low)} – {fmt(r.high)} {label}
+                            </Text>
+                            <Text style={s.stepText} numberOfLines={2}>
+                              {r.steps.map((v) => '+' + fmt(v)).join('  →  ')}
+                            </Text>
+                          </View>
+                          <Icon
+                            name="pencil"
+                            size={20}
+                            color={colors.primary}
+                          />
+                        </Pressable>
+                      );
+                    })}
+                    <AppButton
+                      secondary
+                      icon="add"
+                      title={t('stack.addRange')}
+                      disabled={
+                        saving ||
+                        ranges.at(-1)!.high + extra >= maxLevel - 1 ||
+                        marks.length > maxPlates - 2
+                      }
+                      onPress={() =>
+                        setPanel({ type: 'range', index: ranges.length })
+                      }
+                    />
+                  </>
+                ) : (
+                  <>
+                    <SegmentedControl
+                      value={mode}
+                      options={[
+                        { value: 'marks', label: t('stack.marks') },
+                        { value: 'deltas', label: t('stack.deltas') },
+                      ]}
+                      onChange={setMode}
+                      disabled={saving}
+                    />
                     <Pressable
                       style={s.preview}
                       accessibilityRole="button"
-                      accessibilityLabel={title}
+                      accessibilityLabel={t('templates.edit') + ' · ' + title}
                       disabled={saving}
-                      onPress={() => setEditing(true)}
+                      onPress={() => setPanel({ type: 'list' })}
                     >
                       <View style={s.bar}>
                         <Text style={[s.accent, s.flex]}>
-                          {title} · {levels.length}
+                          {title} · {formatNumber(locale, marks.length)}
                         </Text>
                         <Icon name="pencil" size={21} color={colors.primary} />
                       </View>
@@ -506,59 +957,82 @@ export function PlateChainSheet({
                         numberOfLines={2}
                         ellipsizeMode="middle"
                       >
-                        {levels.length
-                          ? levels
+                        {marks.length
+                          ? marks
                               .map((x, i) =>
                                 mode === 'deltas' && i
-                                  ? '+' + fmt(x - levels[i - 1])
+                                  ? '+' + fmt(x - marks[i - 1])
                                   : fmt(x),
                               )
-                              .join('   ')
+                              .join('  ')
                           : '＋ ' + t('stack.add')}
                       </Text>
                     </Pressable>
-                    {levels.length ? (
-                      <ScrollView nestedScrollEnabled style={s.stack}>
-                        {levels.map((x, i) => (
-                          <View key={x} style={s.plate}>
-                            <Text style={s.small}>{i + 1}</Text>
-                            <Text style={s.accent}>○</Text>
-                            <Text style={[s.plateValue, face]}>
-                              {fmt(x)} {label}
-                            </Text>
-                            <Text style={s.small}>
-                              {i ? '+' + fmt(x - levels[i - 1]) : '—'}
-                            </Text>
-                          </View>
-                        ))}
-                      </ScrollView>
-                    ) : null}
-                    <AppButton
-                      title={t('stack.save')}
-                      prominent
-                      disabled={saving || !validChain(levels)}
-                      onPress={() => void save()}
-                    />
                   </>
-                ) : !error ? (
-                  <Text style={s.body}>{t('common.loading')}</Text>
-                ) : null}
-                {error ? (
+                )}
+                <Pressable
+                  accessibilityRole="button"
+                  accessibilityLabel={t('stack.extra')}
+                  accessibilityValue={{ text: fmt(extra) + ' ' + label }}
+                  disabled={saving}
+                  style={s.rangeRow}
+                  onPress={() => setPanel({ type: 'extra' })}
+                >
+                  <Text style={[s.body, s.flex]}>{t('stack.extra')}</Text>
+                  <Text style={s.accent}>
+                    +{fmt(extra)} {label}
+                  </Text>
+                  <Icon
+                    name="chevron-forward"
+                    size={18}
+                    color={colors.primary}
+                  />
+                </Pressable>
+                {levels ? (
                   <>
-                    <Text style={s.error}>{t('error.workoutUnsaved')}</Text>
-                    <AppButton
-                      title={t('common.retry')}
-                      onPress={() => {
-                        setError(false);
-                        if (levels) void save();
-                        else reload(retry + 1);
-                      }}
+                    <Text style={s.small}>
+                      {t('stack.sequence')} ·{' '}
+                      {formatNumber(locale, marks.length)} · {fmt(levels[0])} –{' '}
+                      {fmt(levels[levels.length - 1])} {label}
+                    </Text>
+                    <PlateStack
+                      marks={marks}
+                      extra={extra}
+                      edit={(index) => setPanel({ type: 'plate', index })}
+                      disabled={saving}
                     />
                   </>
+                ) : marks.length ? (
+                  <Text style={s.error}>
+                    {t('plates.total')} ≤ {fmt(maxLevel)} {label}
+                  </Text>
                 ) : null}
               </>
-            )}
+            ) : !error ? (
+              <Text style={s.body}>{t('common.loading')}</Text>
+            ) : null}
+            {error && !panel ? (
+              <>
+                <Text style={s.error}>{t('error.workoutUnsaved')}</Text>
+                <AppButton
+                  title={t('common.retry')}
+                  onPress={() => {
+                    setError(false);
+                    if (template) void save();
+                    else reload(retry + 1);
+                  }}
+                />
+              </>
+            ) : null}
           </ScrollView>
+          {!panel && template ? (
+            <AppButton
+              title={t('stack.save')}
+              prominent
+              disabled={saving || !levels}
+              onPress={() => void save()}
+            />
+          ) : null}
         </View>
       </SafeAreaView>
     </Modal>
@@ -734,29 +1208,35 @@ const useStyles = createThemedStyles((c) => ({
     backgroundColor: c.background,
     marginVertical: spacing.xs,
   },
-  stack: {
-    maxHeight: 224,
+  field: {
+    flexGrow: 1,
+    flexBasis: 78,
+    alignItems: 'center',
+    justifyContent: 'center',
+    minHeight: 62,
+    borderRadius: radius.md,
+    borderWidth: 1,
+    borderColor: c.separator,
     backgroundColor: c.background,
     paddingHorizontal: spacing.xs,
-    borderRadius: radius.md,
-    marginBottom: spacing.xs,
   },
-  plate: {
-    backgroundColor: c.surfaceSubtle,
-    borderRadius: radius.sm,
-    marginVertical: 2,
-    minHeight: 44,
+  focus: { backgroundColor: c.primaryTint, borderColor: c.primary },
+  fieldValue: { ...typography.title2, color: c.textPrimary },
+  fields: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.xs },
+  plus: {
+    width: 48,
+    backgroundColor: c.primaryTint,
+    borderWidth: 1,
+    borderColor: c.primary,
+  },
+  rangeRow: {
     flexDirection: 'row',
     alignItems: 'center',
-    paddingHorizontal: spacing.md,
-    gap: spacing.md,
-    borderTopWidth: 1,
-    borderColor: c.wheelSelectionSeparator,
+    gap: spacing.xs,
+    paddingVertical: spacing.xs,
+    minHeight: 48,
+    borderBottomWidth: 1,
+    borderBottomColor: c.separator,
   },
-  plateValue: {
-    ...typography.title2,
-    flex: 1,
-    textAlign: 'center',
-    color: c.textPrimary,
-  },
+  stepText: { ...typography.headline, color: c.primary },
 }));

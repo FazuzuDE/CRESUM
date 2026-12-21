@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'حسب الزيادات',
+  'stack.manual': 'يدويًا',
+  'stack.stage': 'المرحلة',
+  'stack.addRange': 'إضافة نطاق',
+  'stack.low': 'من',
+  'stack.high': 'إلى',
+  'stack.step': 'الزيادة',
+  'stack.extra': 'وزن إضافي',
   'stack.uneven': 'خطوات متفاوتة',
   'stack.marks': 'أوزان الصفائح',
   'stack.deltas': 'الزيادات',

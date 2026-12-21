@@ -1,5 +1,13 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-21 — Raw plate ranges and extra load
+
+Step 5.2 follows the manual editor merged in #578 with independently
+repeating ranges, single-plate corrections, a shared stack preview and
+additional load. Check the stage boundary, extra load, nested scrolling
+and swipe cancellation on small phones and in RTL. Remaining V11 work
+includes the plan editor, equipment list gestures and multiple templates.
+
 ## 2026-12-21 — Raw Performance V2 plate chains (V11)
 
 Approved V11 reference for step 5.2. Native scope here is the manual plate

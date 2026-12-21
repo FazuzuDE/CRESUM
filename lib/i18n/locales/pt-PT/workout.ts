@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'Por etapas',
+  'stack.manual': 'Manualmente',
+  'stack.stage': 'Etapa',
+  'stack.addRange': 'Adicionar intervalo',
+  'stack.low': 'De',
+  'stack.high': 'Até',
+  'stack.step': 'Passo',
+  'stack.extra': 'Carga adicional',
   'stack.uneven': 'Passos variáveis',
   'stack.marks': 'Pesos das placas',
   'stack.deltas': 'Aumentos',

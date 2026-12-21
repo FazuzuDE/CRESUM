@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'По стъпки',
+  'stack.manual': 'Ръчно',
+  'stack.stage': 'Етап',
+  'stack.addRange': 'Добавяне на диапазон',
+  'stack.low': 'От',
+  'stack.high': 'До',
+  'stack.step': 'Стъпка',
+  'stack.extra': 'Допълнителна тежест',
   'stack.uneven': 'Различни стъпки',
   'stack.marks': 'Тегла на плочите',
   'stack.deltas': 'Увеличения',

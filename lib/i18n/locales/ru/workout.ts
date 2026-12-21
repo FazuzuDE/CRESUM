@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'По шагам',
+  'stack.manual': 'Вручную',
+  'stack.stage': 'Этап',
+  'stack.addRange': 'Добавить промежуток',
+  'stack.low': 'От',
+  'stack.high': 'До',
+  'stack.step': 'Шаг',
+  'stack.extra': 'Дополнительный груз',
   'stack.uneven': 'Неравномерно',
   'stack.marks': 'Отметки на плитах',
   'stack.deltas': 'Прибавки',

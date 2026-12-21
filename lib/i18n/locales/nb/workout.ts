@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'Trinnvis',
+  'stack.manual': 'Manuelt',
+  'stack.stage': 'Del',
+  'stack.addRange': 'Legg til intervall',
+  'stack.low': 'Fra',
+  'stack.high': 'Til',
+  'stack.step': 'Trinn',
+  'stack.extra': 'Ekstra vekt',
   'stack.uneven': 'Variable trinn',
   'stack.marks': 'Vektplater',
   'stack.deltas': 'Økninger',

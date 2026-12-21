@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'Askeleittain',
+  'stack.manual': 'Käsin',
+  'stack.stage': 'Vaihe',
+  'stack.addRange': 'Lisää painoväli',
+  'stack.low': 'Alku',
+  'stack.high': 'Loppu',
+  'stack.step': 'Askel',
+  'stack.extra': 'Lisäpaino',
   'stack.uneven': 'Vaihtelevat askeleet',
   'stack.marks': 'Levyjen painot',
   'stack.deltas': 'Lisäykset',

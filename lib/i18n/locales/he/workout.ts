@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'לפי מדרגות',
+  'stack.manual': 'ידנית',
+  'stack.stage': 'שלב',
+  'stack.addRange': 'הוספת טווח',
+  'stack.low': 'מ־',
+  'stack.high': 'עד',
+  'stack.step': 'מדרגה',
+  'stack.extra': 'משקל נוסף',
   'stack.uneven': 'מרווחים משתנים',
   'stack.marks': 'משקלי הלוחות',
   'stack.deltas': 'תוספות',

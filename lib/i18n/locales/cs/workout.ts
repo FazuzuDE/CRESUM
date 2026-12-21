@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'Po krocích',
+  'stack.manual': 'Ručně',
+  'stack.stage': 'Úsek',
+  'stack.addRange': 'Přidat rozsah',
+  'stack.low': 'Od',
+  'stack.high': 'Do',
+  'stack.step': 'Krok',
+  'stack.extra': 'Přídavná zátěž',
   'stack.uneven': 'Různé kroky',
   'stack.marks': 'Hmotnosti desek',
   'stack.deltas': 'Přírůstky',

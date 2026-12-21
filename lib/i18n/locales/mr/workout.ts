@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'टप्प्यांनुसार',
+  'stack.manual': 'हाताने',
+  'stack.stage': 'टप्पा',
+  'stack.addRange': 'श्रेणी जोडा',
+  'stack.low': 'सुरुवात',
+  'stack.high': 'शेवट',
+  'stack.step': 'वाढ',
+  'stack.extra': 'अतिरिक्त वजन',
   'stack.uneven': 'बदलते अंतर',
   'stack.marks': 'प्लेटची वजने',
   'stack.deltas': 'वाढ',

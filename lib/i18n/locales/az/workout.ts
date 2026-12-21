@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'Addımlarla',
+  'stack.manual': 'Əl ilə',
+  'stack.stage': 'Mərhələ',
+  'stack.addRange': 'Aralıq əlavə et',
+  'stack.low': 'Başlanğıc',
+  'stack.high': 'Son',
+  'stack.step': 'Addım',
+  'stack.extra': 'Əlavə çəki',
   'stack.uneven': 'Dəyişən addım',
   'stack.marks': 'Plitə çəkiləri',
   'stack.deltas': 'Artımlar',

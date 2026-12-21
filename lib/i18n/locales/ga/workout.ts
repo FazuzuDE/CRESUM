@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'De réir céimeanna',
+  'stack.manual': 'De láimh',
+  'stack.stage': 'Cuid',
+  'stack.addRange': 'Cuir raon leis',
+  'stack.low': 'Ó',
+  'stack.high': 'Go',
+  'stack.step': 'Céim',
+  'stack.extra': 'Meáchan breise',
   'stack.uneven': 'Céimeanna éagsúla',
   'stack.marks': 'Meáchain na bplátaí',
   'stack.deltas': 'Incrimintí',

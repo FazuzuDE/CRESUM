@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': '단계별',
+  'stack.manual': '직접 입력',
+  'stack.stage': '구간',
+  'stack.addRange': '구간 추가',
+  'stack.low': '시작',
+  'stack.high': '끝',
+  'stack.step': '증가 폭',
+  'stack.extra': '추가 중량',
   'stack.uneven': '불규칙 간격',
   'stack.marks': '중량판 표시',
   'stack.deltas': '증가량',

@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'Pa soļiem',
+  'stack.manual': 'Manuāli',
+  'stack.stage': 'Posms',
+  'stack.addRange': 'Pievienot intervālu',
+  'stack.low': 'No',
+  'stack.high': 'Līdz',
+  'stack.step': 'Solis',
+  'stack.extra': 'Papildu svars',
   'stack.uneven': 'Mainīgs solis',
   'stack.marks': 'Plākšņu svars',
   'stack.deltas': 'Pieaugumi',

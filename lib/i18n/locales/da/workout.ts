@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'Trinvis',
+  'stack.manual': 'Manuelt',
+  'stack.stage': 'Afsnit',
+  'stack.addRange': 'Tilføj interval',
+  'stack.low': 'Fra',
+  'stack.high': 'Til',
+  'stack.step': 'Trin',
+  'stack.extra': 'Ekstra vægt',
   'stack.uneven': 'Variable trin',
   'stack.marks': 'Pladevægte',
   'stack.deltas': 'Stigninger',

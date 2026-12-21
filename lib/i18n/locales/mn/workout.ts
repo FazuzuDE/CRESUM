@@ -1,4 +1,12 @@
 export default {
+  'stack.steps': 'Алхмаар',
+  'stack.manual': 'Гараар',
+  'stack.stage': 'Үе шат',
+  'stack.addRange': 'Муж нэмэх',
+  'stack.low': 'Эхлэл',
+  'stack.high': 'Төгсгөл',
+  'stack.step': 'Алхам',
+  'stack.extra': 'Нэмэлт жин',
   'stack.uneven': 'Хувьсах алхам',
   'stack.marks': 'Хавтангийн жин',
   'stack.deltas': 'Нэмэгдэл',
