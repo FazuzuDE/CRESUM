@@ -6,6 +6,12 @@ export default {
   'setPlan.work': 'Sèrie de treball',
   'setPlan.copy':
     'Copia el pes i les repeticions a les sèries de treball restants',
+  'stack.weightStep': 'Increment de pes',
+  'stack.even': 'Uniforme',
+  'stack.block': 'Pila',
+  'stack.grid': 'Graella',
+  'stack.wheelHint': 'La roda i els botons ± fan servir el mateix increment.',
+  'stack.exception': 'L’increment difereix del cicle',
   'stack.templates': 'Plantilles de plaques',
   'stack.pick': 'Tria a la pila de pesos',
   'stack.name': 'Nom de la plantilla',

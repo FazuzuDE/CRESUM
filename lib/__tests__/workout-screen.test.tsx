@@ -995,6 +995,7 @@ it('preserves logged sets and the rest deadline across theme switches and relaun
     await act(async () => pressable('Summary').props.onPress());
     expect(button('Focus mode').props.checked).toBe(true);
     expect(button('Add exercise')).toBeDefined();
+    await act(async () => pressable('Weight step').props.onPress());
     await act(async () => pressable('Uneven steps').props.onPress());
     await act(async () => pressable('Increments').props.onPress());
     await act(async () => pressable('Edit · Increments').props.onPress());
@@ -1010,7 +1011,13 @@ it('preserves logged sets and the rest deadline across theme switches and relaun
     expect(
       Object.values(view!.root.findByType(Workout).props.weightSteps),
     ).toContainEqual([900, 1400]);
+    await act(async () => pressable('Weight step').props.onPress());
+    await act(async () => pressable('Even steps').props.onPress());
     await act(async () => pressable('Step · 1.25 kg').props.onPress());
+    expect(
+      Object.values(view!.root.findByType(Workout).props.weightSteps),
+    ).toContainEqual([900, 1400]);
+    await act(async () => button('Save').props.onPress());
     expect(workout()).toEqual(before);
     await act(async () => pressable('Summary').props.onPress());
     await act(async () => pressable('Increase weight').props.onPress());
@@ -1090,6 +1097,9 @@ it('plans before starting, picks a saved plate, and restores targets without log
     expect(workout().session).toBeFalsy();
     await click('Set plan');
     await add();
+    await click('Weight step');
+    await click('Step · 1.25 kg');
+    await click('Save');
     await click('Warm-up');
     await row(0);
     await click('Choose on weight stack');

@@ -1,5 +1,14 @@
 # CRESUM Decision Log
 
+## 2026-12-21 — Raw V11 precision steps and plate views
+
+Use the same decimal adjustment function for Raw wheel rows, the preview
+and the increment buttons. Limit the wheel to 200 rows on either side of
+the current load. Keep the exact selection when advancing the window.
+Store corrected marks only on the affected stage of a saved recipe.
+Existing stage definitions without corrections still generate their
+original levels. Keep all parallel CI partitions and the aggregate gate.
+
 ## 2026-12-21 — Raw V11 plate templates and pre-workout planning
 
 Keep pre-start prescriptions outside the active workout store until

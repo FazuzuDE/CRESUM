@@ -139,6 +139,18 @@ function PreWorkoutPlan({
     return (
       <PlateChainSheet
         name={name}
+        fixed={{
+          step:
+            typeof step === 'number'
+              ? step
+              : entryStep(exercise.libraryId, unit),
+          weight:
+            exercise.sets.find((row) => row.type !== 'warmup')?.weight || '',
+          apply: (amount) => {
+            change(amount);
+            openStack(false);
+          },
+        }}
         exerciseId={exercise.libraryId}
         initial={typeof step === 'number' ? undefined : step}
         onApply={(levels) => {
@@ -200,11 +212,7 @@ function PreWorkoutPlan({
         exercise &&
         !exercise.exerciseGroup &&
         exercise.libraryId !== 'bodyweight-step-up' ? (
-          <WeightStepControls
-            step={step}
-            onChange={change}
-            onOpen={() => openStack(true)}
-          />
+          <WeightStepControls step={step} onOpen={() => openStack(true)} />
         ) : null
       }
       dialog={

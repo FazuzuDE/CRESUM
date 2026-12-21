@@ -6,6 +6,12 @@ export default {
   'setPlan.work': 'Série de trabalho',
   'setPlan.copy':
     'Copiar peso e repetições para as restantes séries de trabalho',
+  'stack.weightStep': 'Incremento de peso',
+  'stack.even': 'Uniforme',
+  'stack.block': 'Pilha',
+  'stack.grid': 'Grelha',
+  'stack.wheelHint': 'A roda e os botões ± usam o mesmo incremento.',
+  'stack.exception': 'O incremento difere do ciclo',
   'stack.templates': 'Modelos de placas',
   'stack.pick': 'Escolher na coluna de pesos',
   'stack.name': 'Nome do modelo',

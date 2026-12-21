@@ -585,3 +585,30 @@ it('copies the previous bilateral set and requires confirmation before applying 
     act(() => view.unmount());
   }
 });
+
+it('keeps the Raw step aligned after exact typing, a wheel boundary and button adjustments', () => {
+  const v = render({
+    weightStep: 0.35,
+    set: { id: 's', weight: '27', reps: '8' },
+  });
+  const picker = () => v.root.findByType(AppPicker).props;
+  const selected = () => picker().columns[0][picker().selected[0]];
+  try {
+    act(() => button(v, 'Increase weight')!.props.onPress());
+    expect(selected()).toBe('27.35');
+    act(() => button(v, 'Use keypad')!.props.onPress());
+    act(() =>
+      field(v, 'Exact weight in kilograms')!.props.onChangeText('27,11'),
+    );
+    act(() => button(v, 'Use wheel')!.props.onPress());
+    expect(picker().columns[0][picker().selected[0] + 1]).toBe('27.46');
+    const end = picker().columns[0].at(-1);
+    act(() => picker().onChange(0, picker().columns[0].length - 1));
+    expect(selected()).toBe(end);
+    expect(picker().selected[0]).toBeLessThan(picker().columns[0].length - 1);
+    act(() => button(v, 'Decrease weight')!.props.onPress());
+    expect(selected()).toBe('96.76');
+  } finally {
+    act(() => v.unmount());
+  }
+});

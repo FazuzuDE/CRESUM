@@ -5,6 +5,8 @@ export type PlateRange = {
   low: number;
   high: number;
   steps: readonly number[];
+  // A corrected physical stack retains its cycle for comparison.
+  marks?: readonly number[];
 };
 export type PlateTemplate = {
   extra: number;
@@ -41,6 +43,17 @@ export function buildRanges(ranges: readonly PlateRange[]): number[] | null {
       !steps.every((v) => inBounds(v) && v > 0)
     )
       return null;
+    if (range.marks !== undefined) {
+      if (
+        !validChain(range.marks) ||
+        range.marks[0] !== low ||
+        range.marks.at(-1) !== high ||
+        levels.length + range.marks.length > maxPlates
+      )
+        return null;
+      levels.push(...range.marks);
+      continue;
+    }
     levels.push(low);
     let at = low;
     let index = 0;
@@ -94,4 +107,36 @@ export function restoreTemplate(
   )
     return saved;
   return { kind: 'manual', marks: active, extra: 0 };
+}
+
+// Restart comparison at each stage. The gap between two stages is deliberate.
+export function plateExceptions(ranges: readonly PlateRange[]) {
+  const indices = new Set<number>();
+  let offset = 0;
+  for (const range of ranges) {
+    const marks = buildRanges([range]);
+    if (!marks) break;
+    for (let i = 1; i < marks.length; i++) {
+      if (marks[i] - marks[i - 1] !== range.steps[(i - 1) % range.steps.length])
+        indices.add(offset + i);
+    }
+    offset += marks.length;
+  }
+  return indices;
+}
+
+export function correctPlate(
+  ranges: readonly PlateRange[],
+  index: number,
+  value: number,
+) {
+  let offset = 0;
+  return ranges.map((range) => {
+    const marks = buildRanges([range])!;
+    const i = index - offset;
+    offset += marks.length;
+    if (i < 0 || i >= marks.length || value === marks[i]) return range;
+    marks[i] = value;
+    return { ...range, low: marks[0], high: marks[marks.length - 1], marks };
+  });
 }

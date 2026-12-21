@@ -1,5 +1,16 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-21 — Raw V11 precision steps and plate views
+
+Continue #583 with the precise fixed step, illustrated examples, both
+plate views and per-stage cycle deviations. Verify fractional steps,
+keyboard transitions, RTL, VoiceOver and TalkBack on real devices.
+
+Remaining V11 work includes the compact set entry and rest editors,
+input feedback preferences, consistent list gestures and downward
+dismissal across the remaining sheets. Check gesture arbitration,
+large text and visual fidelity on iOS and Android before sign-off.
+
 ## 2026-12-21 — Raw V11 plate templates and pre-workout planning
 
 Step 5.2 follows #582 with multiple device-local plate templates and
@@ -26,9 +37,9 @@ and swipe cancellation on small phones and in RTL.
 Approved V11 reference for step 5.2. Native scope here is the manual plate
 chain and its use in active Raw workouts. Check the lowest and highest
 settings, repeated deltas, exact entry, RTL, narrow phones, haptics, and
-swipe dismissal on iOS and Android. The standalone plan editor, machine
-list gestures, cyclic ranges, extra load and multiple templates in the
-reference remain follow-up integration work.
+swipe dismissal on iOS and Android. The follow-up slices through #583
+cover the standalone editor, equipment list gestures, cyclic ranges,
+extra load and multiple templates.
 
 ## 2026-12-18 — Raw Performance V2 follow-up sequence
 

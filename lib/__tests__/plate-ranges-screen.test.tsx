@@ -192,3 +192,51 @@ it('adds another named scale, changes the ordering and edits one recipe without 
   });
   expect(apply.mock.calls.at(-1)[0][0]).toBe(900);
 });
+
+it('shows the same selectable plates and cycle deviations in both views and remembers corrections', async () => {
+  press('By steps');
+  press('Grid');
+  press('Plate weights 2 · 14 kg · +5');
+  press('Increase weight');
+  press('Save');
+  expect(stack().marks.slice(0, 3)).toEqual([900, 1405, 1800]);
+  expect([...stack().exceptions]).toEqual([1, 2]);
+  press('Grid');
+  press('Stack');
+  await act(async () => {
+    press('Save');
+  });
+  const stored = await readTemplate(AsyncStorage, templateKey('bench', 'kg'));
+  expect(stored).toMatchObject({
+    kind: 'steps',
+    ranges: [{ low: 900, high: 5000, steps: [500, 400] }],
+  });
+  if (stored?.kind === 'steps') expect(stored.ranges[0].marks?.[1]).toBe(1405);
+});
+it('keeps precision edits local while reading help, switching tabs and cancelling', async () => {
+  const fixed = jest.fn();
+  await act(async () =>
+    view.update(
+      <PlateChainSheet
+        key="fixed"
+        exerciseId="barbell-bench-press"
+        name="Bench"
+        fixed={{ weight: '27', step: 5, apply: fixed }}
+        onApply={apply}
+        onClose={close}
+      />,
+    ),
+  );
+  press('Increase weight');
+  press('Weight step · More details');
+  press('Close');
+  press('Uneven steps');
+  press('Even steps');
+  expect(fixed).not.toHaveBeenCalled();
+  press('Close');
+  expect(close).toHaveBeenCalledTimes(1);
+  expect(fixed).not.toHaveBeenCalled();
+  press('Save');
+  expect(fixed).toHaveBeenCalledWith(5.05);
+  expect(apply).not.toHaveBeenCalled();
+});

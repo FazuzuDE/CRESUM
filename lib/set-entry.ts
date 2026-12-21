@@ -95,6 +95,22 @@ export function adjustEntry(
     .replace(/0+$/, '');
   return (result / scale).toString() + (fraction ? '.' + fraction : '');
 }
+// A Raw step starts at the entered load, which may be off the zero-based
+// equipment grid. Keep the native wheel bounded even for hundredth steps.
+export function stepWindow(raw: string, step: number) {
+  const center = normalizeDecimalInput(raw) || '0';
+  if (!Number.isFinite(Number(center)) || !Number.isFinite(step) || step < 0.01)
+    return [center];
+  const below: string[] = [],
+    above: string[] = [];
+  for (let i = 1; i <= 200; i++) {
+    if (Number(center) > 0 && below.at(-1) !== '0')
+      below.push(adjustEntry(center, -i, step, 0));
+    above.push(adjustEntry(center, i, step, 0));
+  }
+  return [...below.reverse(), center, ...above];
+}
+
 export function suggestSetValues(
   exercise: WorkoutExercise,
   set: WorkoutSet,

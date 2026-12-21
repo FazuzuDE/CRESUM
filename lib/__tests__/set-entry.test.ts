@@ -7,6 +7,7 @@ import {
   entryStep,
   applySetEntry,
   weightOptions,
+  stepWindow,
   adjustEntry,
   saveSetEntry,
   previousEntry,
@@ -261,4 +262,29 @@ it('keeps the newest eligible exercise and the first match on ties without reord
   expect(previousExercise(items, id, active)).toBe(first.exercises[0]);
   expect(previousExercise(items, id)).toBe(items[4].exercises[0]);
   expect(previousExercise([noMatch], id, active)).toBeUndefined();
+});
+
+it('keeps a bounded exact step window aligned to an off-grid load', () => {
+  const values = stepWindow('27', 5);
+  const at = values.indexOf('27');
+  expect(values.slice(at - 1, at + 3)).toEqual(['22', '27', '32', '37']);
+  for (const [center, step] of [
+    ['87.95', 0.35],
+    ['63.750000000000001', 0.01],
+    ['1100', 0.05],
+  ] as const) {
+    const choices = stepWindow(center, step);
+    const pos = choices.indexOf(center);
+    expect(choices.length).toBeLessThanOrEqual(401);
+    expect(new Set(choices).size).toBe(choices.length);
+    expect(choices[pos - 1]).toBe(adjustEntry(center, -1, step, 0));
+    expect(choices[pos + 1]).toBe(adjustEntry(center, 1, step, 0));
+  }
+  expect(stepWindow('0,00', 5).slice(0, 3)).toEqual(['0.00', '5', '10']);
+  expect(stepWindow('', 0.05).slice(0, 4)).toEqual([
+    '0',
+    '0.05',
+    '0.1',
+    '0.15',
+  ]);
 });

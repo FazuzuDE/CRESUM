@@ -1,5 +1,7 @@
 import {
   buildRanges,
+  plateExceptions,
+  correctPlate,
   effectiveMarks,
   nextRange,
   restoreTemplate,
@@ -90,4 +92,17 @@ it('loads legacy arrays, restores recipes and applies the add-on exactly once to
   expect(raw).toBe(before);
   raw = JSON.stringify({ bad: { kind: 'steps', ranges: [null], extra: 0 } });
   await expect(readTemplate(storage, 'bad')).rejects.toThrow();
+});
+
+it('keeps corrections local, restarts each cycle and flags only unexpected increments', () => {
+  const corrected = correctPlate(ranges, 3, 2400);
+  expect(buildRanges(corrected)!.slice(0, 6)).toEqual([
+    900, 1400, 1800, 2400, 2700, 3200,
+  ]);
+  expect(buildRanges(ranges)![3]).toBe(2300);
+  expect([...plateExceptions(corrected)]).toEqual([3, 4, 25]);
+  expect(plateExceptions(ranges).has(10)).toBe(false);
+  expect(buildRanges(correctPlate(ranges, 3, 2800))).toBeNull();
+  expect(buildRanges([{ ...first, marks: [900, 4900] }])).toBeNull();
+  expect(buildRanges([{ ...first, marks: [900, 900, 5000] }])).toBeNull();
 });

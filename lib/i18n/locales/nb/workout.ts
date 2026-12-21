@@ -6,6 +6,12 @@ export default {
   'setPlan.work': 'Arbeidssett',
   'setPlan.copy':
     'Kopier vekt og repetisjoner til de resterende arbeidssettene',
+  'stack.weightStep': 'Vekttrinn',
+  'stack.even': 'Like trinn',
+  'stack.block': 'Stabel',
+  'stack.grid': 'Rutenett',
+  'stack.wheelHint': 'Hjulet og ±-knappene bruker samme trinn.',
+  'stack.exception': 'Trinnet avviker fra mønsteret',
   'stack.templates': 'Vektmagasinmaler',
   'stack.pick': 'Velg på vektmagasinet',
   'stack.name': 'Malnavn',
