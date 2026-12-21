@@ -103,14 +103,14 @@ it('moves the prescription with its alternative and never removes the last set',
   e.sets = e.sets.slice(0, 1);
   expect(changePlan(s, { kind: 'remove', index: 0 })).toBeUndefined();
 });
-let session: WorkoutSession;
+const session = (): WorkoutSession =>
+  view.root.findByType(RawSetPlan).props.session;
 const add = jest.fn(),
   remove = jest.fn(),
   edit = jest.fn();
 function Screen() {
   const [machines, setMachines] = useState(false);
   const [s, update] = useState(fixture);
-  session = s;
   return (
     <RawSetPlan
       session={s}
@@ -163,39 +163,39 @@ it('uses the same gesture callbacks for editable sets and distinct machine snaps
   await act(async () => {
     view = create(<Screen />);
   });
-  const original = session.exercises[0],
-    other = session.exercises[1];
+  const original = session().exercises[0],
+    other = session().exercises[1];
   press(row(0).props.label);
   expect(edit).toHaveBeenCalledWith(original.sets[0].id);
   swipe(0, 80, false);
-  expect(session.exercises[0]).toBe(original);
+  expect(session().exercises[0]).toBe(original);
   swipe(0, 80);
-  expect(session.exercises[0].sets[2].weight).toBe('40');
+  expect(session().exercises[0].sets[2].weight).toBe('40');
   press('Undo');
-  expect(session.exercises[0].sets).toEqual(original.sets);
+  expect(session().exercises[0].sets).toEqual(original.sets);
   press('Warm-up');
-  expect(session.exercises[0].sets[0].type).toBe('warmup');
+  expect(session().exercises[0].sets[0].type).toBe('warmup');
   swipe(0, -80);
-  expect(session.exercises[0].sets).toHaveLength(4);
+  expect(session().exercises[0].sets).toHaveLength(4);
   press('Delete');
-  expect(session.exercises[0].sets).toEqual(original.sets);
+  expect(session().exercises[0].sets).toEqual(original.sets);
   press('Undo');
-  expect(session.exercises[0].sets).toHaveLength(4);
+  expect(session().exercises[0].sets).toHaveLength(4);
   drag(0, false);
-  expect(session.exercises[0].sets[0].type).toBe('warmup');
+  expect(session().exercises[0].sets[0].type).toBe('warmup');
   drag(0);
-  expect(session.exercises[0].sets[1].type).toBe('warmup');
+  expect(session().exercises[0].sets[1].type).toBe('warmup');
   press('Choose equipment');
   press('Add equipment');
   expect(add).toHaveBeenCalled();
   drag(0);
-  expect(session.exercises[0].id).toBe(other.id);
-  expect(session.currentExerciseIndex).toBe(1);
+  expect(session().exercises[0].id).toBe(other.id);
+  expect(session().currentExerciseIndex).toBe(1);
   expect(row(1).props.selected).toBe(true);
   swipe(0, -75);
   press('Delete');
   expect(remove).toHaveBeenCalledWith([other], expect.any(String));
   act(() => row(0).props.onPress());
-  expect(session.currentExerciseIndex).toBe(0);
+  expect(session().currentExerciseIndex).toBe(0);
   act(() => view.unmount());
 });
