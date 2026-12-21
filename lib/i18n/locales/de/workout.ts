@@ -1,4 +1,11 @@
 export default {
+  'setPlan.title': 'Satzplan',
+  'setPlan.choose': 'Gerät auswählen',
+  'setPlan.add': 'Gerät hinzufügen',
+  'setPlan.warm': 'Aufwärmen',
+  'setPlan.work': 'Arbeitssatz',
+  'setPlan.copy':
+    'Gewicht und Wiederholungen in die übrigen Arbeitssätze kopieren',
   'stack.steps': 'Schrittweise',
   'stack.manual': 'Manuell',
   'stack.stage': 'Abschnitt',

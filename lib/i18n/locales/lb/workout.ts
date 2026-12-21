@@ -1,4 +1,11 @@
 export default {
+  'setPlan.title': 'Sazplang',
+  'setPlan.choose': 'Apparat auswielen',
+  'setPlan.add': 'Apparat dobäisetzen',
+  'setPlan.warm': 'Opwiermen',
+  'setPlan.work': 'Aarbechtssaz',
+  'setPlan.copy':
+    'Gewiicht a Widderhuelungen an déi aner Aarbechtssätz kopéieren',
   'stack.steps': 'A Schrëtt',
   'stack.manual': 'Vun Hand',
   'stack.stage': 'Etapp',

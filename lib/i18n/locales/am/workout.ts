@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'የዙሮች ዕቅድ',
+  'setPlan.choose': 'መሣሪያ ይምረጡ',
+  'setPlan.add': 'መሣሪያ ያክሉ',
+  'setPlan.warm': 'ማሟሟቂያ',
+  'setPlan.work': 'ዋና ዙር',
+  'setPlan.copy': 'ክብደትና ድግግሞሽን ወደ ቀሪዎቹ ዋና ዙሮች ይቅዱ',
   'stack.steps': 'በደረጃ',
   'stack.manual': 'በእጅ',
   'stack.stage': 'ክፍል',

@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'แผนเซ็ต',
+  'setPlan.choose': 'เลือกอุปกรณ์',
+  'setPlan.add': 'เพิ่มอุปกรณ์',
+  'setPlan.warm': 'วอร์มอัพ',
+  'setPlan.work': 'เซ็ตหลัก',
+  'setPlan.copy': 'คัดลอกน้ำหนักและจำนวนครั้งไปยังเซ็ตหลักที่เหลือ',
   'stack.steps': 'ตามขั้น',
   'stack.manual': 'ป้อนเอง',
   'stack.stage': 'ช่วง',

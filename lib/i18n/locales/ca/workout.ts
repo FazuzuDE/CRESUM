@@ -1,4 +1,11 @@
 export default {
+  'setPlan.title': 'Pla de sèries',
+  'setPlan.choose': 'Tria la màquina',
+  'setPlan.add': 'Afegeix una màquina',
+  'setPlan.warm': 'Escalfament',
+  'setPlan.work': 'Sèrie de treball',
+  'setPlan.copy':
+    'Copia el pes i les repeticions a les sèries de treball restants',
   'stack.steps': 'Per passos',
   'stack.manual': 'Manualment',
   'stack.stage': 'Tram',

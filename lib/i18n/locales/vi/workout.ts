@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'Kế hoạch hiệp',
+  'setPlan.choose': 'Chọn thiết bị',
+  'setPlan.add': 'Thêm thiết bị',
+  'setPlan.warm': 'Khởi động',
+  'setPlan.work': 'Hiệp chính',
+  'setPlan.copy': 'Sao chép mức tạ và số lần lặp sang các hiệp chính còn lại',
   'stack.steps': 'Theo bước',
   'stack.manual': 'Nhập tay',
   'stack.stage': 'Giai đoạn',

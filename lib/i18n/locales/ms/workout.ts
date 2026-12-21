@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'Pelan set',
+  'setPlan.choose': 'Pilih peralatan',
+  'setPlan.add': 'Tambah peralatan',
+  'setPlan.warm': 'Pemanasan',
+  'setPlan.work': 'Set kerja',
+  'setPlan.copy': 'Salin beban dan ulangan ke baki set kerja',
   'stack.steps': 'Mengikut langkah',
   'stack.manual': 'Secara manual',
   'stack.stage': 'Peringkat',

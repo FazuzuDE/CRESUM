@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'Sarjasuunnitelma',
+  'setPlan.choose': 'Valitse laite',
+  'setPlan.add': 'Lisää laite',
+  'setPlan.warm': 'Lämmittely',
+  'setPlan.work': 'Työsarja',
+  'setPlan.copy': 'Kopioi paino ja toistot jäljellä oleviin työsarjoihin',
   'stack.steps': 'Askeleittain',
   'stack.manual': 'Käsin',
   'stack.stage': 'Vaihe',

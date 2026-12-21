@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'အတွဲအစီအစဉ်',
+  'setPlan.choose': 'စက်ရွေးရန်',
+  'setPlan.add': 'စက်ထည့်ရန်',
+  'setPlan.warm': 'သွေးပူ',
+  'setPlan.work': 'အဓိက အတွဲ',
+  'setPlan.copy': 'ကျန်အဓိကအတွဲများသို့ အလေးချိန်နှင့် အကြိမ်ရေကို ကူးယူရန်',
   'stack.steps': 'အဆင့်လိုက်',
   'stack.manual': 'ကိုယ်တိုင်ထည့်ရန်',
   'stack.stage': 'အဆင့်',

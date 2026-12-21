@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'Тәсілдер жоспары',
+  'setPlan.choose': 'Жаттығу құрылғысын таңдау',
+  'setPlan.add': 'Құрылғы қосу',
+  'setPlan.warm': 'Қыздыру',
+  'setPlan.work': 'Жұмыс тәсілі',
+  'setPlan.copy': 'Салмақ пен қайталау санын қалған жұмыс тәсілдеріне көшіру',
   'stack.steps': 'Қадам бойынша',
   'stack.manual': 'Қолмен',
   'stack.stage': 'Кезең',

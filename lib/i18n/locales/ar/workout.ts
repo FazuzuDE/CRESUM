@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'خطة المجموعات',
+  'setPlan.choose': 'اختيار الجهاز',
+  'setPlan.add': 'إضافة جهاز',
+  'setPlan.warm': 'إحماء',
+  'setPlan.work': 'مجموعة أساسية',
+  'setPlan.copy': 'نسخ الوزن والتكرارات إلى المجموعات الأساسية المتبقية',
   'stack.steps': 'حسب الزيادات',
   'stack.manual': 'يدويًا',
   'stack.stage': 'المرحلة',

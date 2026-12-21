@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'ផែនការសិត',
+  'setPlan.choose': 'ជ្រើសរើសឧបករណ៍',
+  'setPlan.add': 'បន្ថែមឧបករណ៍',
+  'setPlan.warm': 'កម្ដៅសាច់ដុំ',
+  'setPlan.work': 'សិតចម្បង',
+  'setPlan.copy': 'ចម្លងទម្ងន់ និងចំនួនដងទៅសិតចម្បងដែលនៅសល់',
   'stack.steps': 'តាមជំហាន',
   'stack.manual': 'បញ្ចូលដោយដៃ',
   'stack.stage': 'ដំណាក់កាល',

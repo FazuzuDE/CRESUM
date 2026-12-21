@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'برنامهٔ ست‌ها',
+  'setPlan.choose': 'انتخاب دستگاه',
+  'setPlan.add': 'افزودن دستگاه',
+  'setPlan.warm': 'گرم‌کردن',
+  'setPlan.work': 'ست اصلی',
+  'setPlan.copy': 'وزنه و تکرارها را در ست‌های اصلی باقی‌مانده کپی کنید',
   'stack.steps': 'گام‌به‌گام',
   'stack.manual': 'دستی',
   'stack.stage': 'مرحله',

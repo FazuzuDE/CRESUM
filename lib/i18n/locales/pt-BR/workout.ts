@@ -1,4 +1,11 @@
 export default {
+  'setPlan.title': 'Plano de séries',
+  'setPlan.choose': 'Escolher aparelho',
+  'setPlan.add': 'Adicionar aparelho',
+  'setPlan.warm': 'Aquecimento',
+  'setPlan.work': 'Série de trabalho',
+  'setPlan.copy':
+    'Copiar carga e repetições para as séries de trabalho restantes',
   'stack.steps': 'Por etapas',
   'stack.manual': 'Manualmente',
   'stack.stage': 'Etapa',

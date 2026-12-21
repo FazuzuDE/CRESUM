@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'செட் திட்டம்',
+  'setPlan.choose': 'கருவியைத் தேர்ந்தெடு',
+  'setPlan.add': 'கருவியைச் சேர்',
+  'setPlan.warm': 'வார்ம் அப்',
+  'setPlan.work': 'முக்கிய செட்',
+  'setPlan.copy': 'எடை மற்றும் எண்ணிக்கையை மீதமுள்ள முக்கிய செட்களில் நகலெடு',
   'stack.steps': 'படிப்படியாக',
   'stack.manual': 'கைமுறையாக',
   'stack.stage': 'கட்டம்',

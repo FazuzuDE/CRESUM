@@ -1,5 +1,13 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-21 — Raw V11 set plan and equipment picker
+
+Step 5.2 follows #580 with the active Raw set plan, equipment selection,
+illustrated gesture guide, swipe actions, undo and hold-to-reorder.
+Verify touch arbitration, small-screen layout, RTL, haptics and nested
+modal transitions on iOS and Android. Multiple named plate templates
+and a standalone pre-workout builder remain separate follow-ups.
+
 ## 2026-12-21 — Raw plate ranges and extra load
 
 Step 5.2 follows the manual editor merged in #578 with independently

@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'సెట్ల ప్రణాళిక',
+  'setPlan.choose': 'పరికరాన్ని ఎంచుకోండి',
+  'setPlan.add': 'పరికరాన్ని జోడించండి',
+  'setPlan.warm': 'సన్నాహకం',
+  'setPlan.work': 'ప్రధాన సెట్',
+  'setPlan.copy': 'బరువు మరియు రెప్స్‌ను మిగిలిన ప్రధాన సెట్లకు కాపీ చేయండి',
   'stack.steps': 'దశలవారీగా',
   'stack.manual': 'మాన్యువల్‌గా',
   'stack.stage': 'భాగం',

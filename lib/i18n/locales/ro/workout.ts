@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'Plan de serii',
+  'setPlan.choose': 'Alege aparatul',
+  'setPlan.add': 'Adaugă aparat',
+  'setPlan.warm': 'Încălzire',
+  'setPlan.work': 'Serie de lucru',
+  'setPlan.copy': 'Copiază greutatea și repetările în seriile de lucru rămase',
   'stack.steps': 'În pași',
   'stack.manual': 'Introducere manuală',
   'stack.stage': 'Etapă',

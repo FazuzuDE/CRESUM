@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'Setplanning',
+  'setPlan.choose': 'Apparaat kiezen',
+  'setPlan.add': 'Apparaat toevoegen',
+  'setPlan.warm': 'Warming-up',
+  'setPlan.work': 'Werkset',
+  'setPlan.copy': 'Kopieer gewicht en herhalingen naar de resterende werksets',
   'stack.steps': 'In stappen',
   'stack.manual': 'Handmatig',
   'stack.stage': 'Fase',

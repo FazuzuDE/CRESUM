@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'সেট পরিকল্পনা',
+  'setPlan.choose': 'সরঞ্জাম বাছুন',
+  'setPlan.add': 'সরঞ্জাম যোগ করুন',
+  'setPlan.warm': 'ওয়ার্ম-আপ',
+  'setPlan.work': 'মূল সেট',
+  'setPlan.copy': 'বাকি মূল সেটগুলোতে ওজন ও রিপ কপি করুন',
   'stack.steps': 'ধাপে ধাপে',
   'stack.manual': 'নিজে লিখুন',
   'stack.stage': 'পর্যায়',

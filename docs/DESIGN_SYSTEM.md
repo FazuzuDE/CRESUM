@@ -1,5 +1,18 @@
 # CRESUM Design System v1.0
 
+## 2026-12-21 — Raw V11 set plan and equipment picker
+
+Use the V11 Sets title, pencil, catalog thumbnail, list icon, gesture
+guide and numbered diagonal rows in Raw. Warm-ups have a flame and a
+filled accent. The equipment picker uses a checklist, a library action,
+leading artwork and circular selection.
+
+Share the workout row interaction across set and equipment lists. Hold
+to lift, drag vertically and release to move. A left swipe reveals Delete
+and requires a tap. A right swipe copies eligible set values. Keep menu
+alternatives for precise moves and non-gesture access. A downward header
+swipe returns one level.
+
 ## 2026-12-21 — Raw plate ranges and extra load
 
 In the uneven-step sheet, keep By steps and Manual above a shared stack.

@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': '세트 계획',
+  'setPlan.choose': '기구 선택',
+  'setPlan.add': '기구 추가',
+  'setPlan.warm': '워밍업',
+  'setPlan.work': '본 세트',
+  'setPlan.copy': '남은 본 세트에 무게와 반복 횟수 복사',
   'stack.steps': '단계별',
   'stack.manual': '직접 입력',
   'stack.stage': '구간',

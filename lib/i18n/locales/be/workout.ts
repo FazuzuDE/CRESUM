@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'План падыходаў',
+  'setPlan.choose': 'Выбар трэнажора',
+  'setPlan.add': 'Дадаць трэнажор',
+  'setPlan.warm': 'Размінка',
+  'setPlan.work': 'Рабочы падыход',
+  'setPlan.copy': 'Скапіяваць вагу і паўторы ў астатнія рабочыя падыходы',
   'stack.steps': 'Па кроках',
   'stack.manual': 'Уручную',
   'stack.stage': 'Этап',

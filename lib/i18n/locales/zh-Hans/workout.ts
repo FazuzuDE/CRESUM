@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': '组数计划',
+  'setPlan.choose': '选择器械',
+  'setPlan.add': '添加器械',
+  'setPlan.warm': '热身',
+  'setPlan.work': '正式组',
+  'setPlan.copy': '将重量和次数复制到剩余正式组',
   'stack.steps': '按步长',
   'stack.manual': '手动输入',
   'stack.stage': '阶段',

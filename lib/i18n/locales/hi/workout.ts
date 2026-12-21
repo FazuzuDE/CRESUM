@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'सेट योजना',
+  'setPlan.choose': 'मशीन चुनें',
+  'setPlan.add': 'मशीन जोड़ें',
+  'setPlan.warm': 'वार्म-अप',
+  'setPlan.work': 'मुख्य सेट',
+  'setPlan.copy': 'वज़न और रेप्स को बाकी मुख्य सेट में कॉपी करें',
   'stack.steps': 'चरणों में',
   'stack.manual': 'मैन्युअल',
   'stack.stage': 'खंड',

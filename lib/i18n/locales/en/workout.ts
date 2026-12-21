@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'Set plan',
+  'setPlan.choose': 'Choose equipment',
+  'setPlan.add': 'Add equipment',
+  'setPlan.warm': 'Warm-up',
+  'setPlan.work': 'Working set',
+  'setPlan.copy': 'Copy weight and reps to remaining working sets',
   'stack.steps': 'By steps',
   'stack.manual': 'Manual',
   'stack.stage': 'Stage',

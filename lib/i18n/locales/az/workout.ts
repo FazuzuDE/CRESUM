@@ -1,4 +1,10 @@
 export default {
+  'setPlan.title': 'Set planı',
+  'setPlan.choose': 'Trenajor seç',
+  'setPlan.add': 'Trenajor əlavə et',
+  'setPlan.warm': 'İsinmə',
+  'setPlan.work': 'İş seti',
+  'setPlan.copy': 'Çəki və təkrarları qalan iş setlərinə köçür',
   'stack.steps': 'Addımlarla',
   'stack.manual': 'Əl ilə',
   'stack.stage': 'Mərhələ',

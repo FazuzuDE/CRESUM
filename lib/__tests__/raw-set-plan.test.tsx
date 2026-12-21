@@ -1,0 +1,201 @@
+import { useState } from 'react';
+import { RawSetPlan } from '../../components/RawSetPlan';
+import { WorkoutListRow } from '../../components/WorkoutListRow';
+import { isPressable } from './pressable';
+import { startWorkout } from '../workout-engine';
+import { exerciseLibrary } from '../exercise-library';
+import { changePlan, commitPlan } from '../raw-set-plan';
+import type { WorkoutSession } from '../workout-model';
+const { act, create } = jest.requireActual('react-test-renderer');
+jest.mock('@react-native-async-storage/async-storage', () =>
+  jest.requireActual(
+    '@react-native-async-storage/async-storage/jest/async-storage-mock',
+  ),
+);
+jest.mock('react-native-safe-area-context', () => ({
+  SafeAreaView: jest.requireActual('react-native').View,
+}));
+jest.mock('@expo/vector-icons', () => ({
+  Ionicons: jest.requireActual('react-native').View,
+}));
+jest.mock('expo-font', () => ({ loadAsync: jest.fn(async () => {}) }));
+jest.mock('expo-haptics', () => ({ selectionAsync: jest.fn(async () => {}) }));
+jest.mock('expo-blur', () => ({
+  BlurView: jest.requireActual('react-native').View,
+}));
+
+let view: ReturnType<typeof create>;
+const fixture = () => {
+  const exerciseIds = ['barbell-bench-press', 'barbell-bench-press'];
+  const s = startWorkout(
+    { id: 'demo', name: 'Demo', exerciseIds },
+    exerciseLibrary,
+  );
+  s.exercises[0].sets[0].weight = '40';
+  s.exercises[0].sets[0].reps = '8';
+  return s;
+};
+it('keeps logged sets, failure, drop segments, warmups and unmatched sides intact', () => {
+  const s = fixture(),
+    e = s.exercises[0];
+  const base = { weight: '20', reps: '10' };
+  e.sets.push(
+    { ...base, id: 'warm', type: 'warmup' },
+    { ...base, id: 'done', completedAt: 1 },
+    { ...base, id: 'failed', performedToFailure: true },
+    {
+      ...base,
+      id: 'drop',
+      dropSegments: [{ id: 'd', weight: '10', reps: '5' }],
+    },
+    { ...base, id: 'side', otherSideReps: '8' },
+  );
+  const next = changePlan(s, { kind: 'copy', index: 0 })!;
+  expect(next.sets.slice(3)).toEqual(e.sets.slice(3));
+  expect(next.sets[1]).toMatchObject({
+    weight: '40',
+    reps: '8',
+    entered: true,
+  });
+  expect(e.sets[1].weight).toBe('');
+  expect(changePlan(s, { kind: 'move', index: 1, to: 5 })).toBeUndefined();
+  expect(changePlan(s, { kind: 'remove', index: 4 })).toBeUndefined();
+  const withTimer = { ...s, restEndsAt: 123 };
+  const applied = commitPlan(withTimer, s.id, e, next);
+  expect(applied.restEndsAt).toBe(123);
+  expect(applied.exercises[1]).toBe(s.exercises[1]);
+  applied.exercises[0] = {
+    ...next,
+    sets: next.sets.map((set) => ({ ...set, completedAt: 2 })),
+  };
+  expect(commitPlan(applied, s.id, next, e)).toBe(applied);
+  expect(commitPlan(s, 'other', e, next)).toBe(s);
+});
+it('copies both sides to working rows above and below the source', () => {
+  const s = fixture(),
+    e = s.exercises[0];
+  e.sets.forEach((set) => {
+    set.otherSideReps = '7';
+  });
+  e.sets[1] = { ...e.sets[1], weight: '25', reps: '12', otherSideReps: '11' };
+  const next = changePlan(s, { kind: 'copy', index: 1 })!;
+  expect(next.sets.map((x) => x.id)).toEqual(e.sets.map((x) => x.id));
+  for (const set of next.sets)
+    expect(set).toMatchObject({
+      weight: '25',
+      reps: '12',
+      otherSideReps: '11',
+    });
+});
+it('moves the prescription with its alternative and never removes the last set', () => {
+  const s = fixture(),
+    e = s.exercises[0];
+  e.originalPrescription = {
+    sets: [{ weight: '1' }, { weight: '2' }, { weight: '3' }],
+  };
+  const moved = changePlan(s, { kind: 'move', index: 0, to: 2 })!;
+  expect(moved.originalPrescription?.sets.map((x) => x.weight)).toEqual([
+    '2',
+    '3',
+    '1',
+  ]);
+  expect(moved.sets[2]).toBe(e.sets[0]);
+  e.sets = e.sets.slice(0, 1);
+  expect(changePlan(s, { kind: 'remove', index: 0 })).toBeUndefined();
+});
+const session = (): WorkoutSession =>
+  view.root.findByType(RawSetPlan).props.session;
+const add = jest.fn(),
+  remove = jest.fn(),
+  edit = jest.fn();
+function Screen() {
+  const [machines, setMachines] = useState(false);
+  const [s, update] = useState(fixture);
+  return (
+    <RawSetPlan
+      session={s}
+      busy={false}
+      update={update}
+      machines={machines}
+      setMachines={setMachines}
+      onClose={jest.fn()}
+      onEdit={edit}
+      onRemove={remove}
+      onAdd={add}
+      dialog={null}
+    />
+  );
+}
+const press = (label: string) =>
+  act(() =>
+    view.root
+      .findAll(isPressable)
+      .find((n: any) => n.props.accessibilityLabel === label)
+      .props.onPress(),
+  );
+const row = (i: number) => view.root.findAllByType(WorkoutListRow)[i];
+const gesture = (i: number, n: number) =>
+  row(i).find(
+    (x: any) => x.props.gesture?.gestures && typeof x.type !== 'string',
+  ).props.gesture.gestures[n].handlers;
+const swipe = (i: number, translationX: number, ok = true) =>
+  act(() => {
+    const g = gesture(i, 0);
+    g.onUpdate({ translationX });
+    g.onEnd({ translationX }, ok);
+    g.onFinalize();
+  });
+const drag = (i: number, ok = true) => {
+  const g = gesture(i, 1);
+  act(() =>
+    row(i)
+      .findAll((x: any) => x.props.onLayout)[0]
+      .props.onLayout({ nativeEvent: { layout: { height: 70 } } }),
+  );
+  act(() => g.onStart({}));
+  act(() => g.onUpdate({ translationY: 80 }));
+  act(() => {
+    g.onEnd({}, ok);
+    g.onFinalize();
+  });
+};
+it('uses the same gesture callbacks for editable sets and distinct machine snapshots', async () => {
+  await act(async () => {
+    view = create(<Screen />);
+  });
+  const original = session().exercises[0],
+    other = session().exercises[1];
+  press(row(0).props.label);
+  expect(edit).toHaveBeenCalledWith(original.sets[0].id);
+  swipe(0, 80, false);
+  expect(session().exercises[0]).toBe(original);
+  swipe(0, 80);
+  expect(session().exercises[0].sets[2].weight).toBe('40');
+  press('Undo');
+  expect(session().exercises[0].sets).toEqual(original.sets);
+  press('Warm-up');
+  expect(session().exercises[0].sets[0].type).toBe('warmup');
+  swipe(0, -80);
+  expect(session().exercises[0].sets).toHaveLength(4);
+  press('Delete');
+  expect(session().exercises[0].sets).toEqual(original.sets);
+  press('Undo');
+  expect(session().exercises[0].sets).toHaveLength(4);
+  drag(0, false);
+  expect(session().exercises[0].sets[0].type).toBe('warmup');
+  drag(0);
+  expect(session().exercises[0].sets[1].type).toBe('warmup');
+  press('Choose equipment');
+  press('Add equipment');
+  expect(add).toHaveBeenCalled();
+  drag(0);
+  expect(session().exercises[0].id).toBe(other.id);
+  expect(session().currentExerciseIndex).toBe(1);
+  expect(row(1).props.selected).toBe(true);
+  swipe(0, -75);
+  press('Delete');
+  expect(remove).toHaveBeenCalledWith([other], expect.any(String));
+  act(() => row(0).props.onPress());
+  expect(session().currentExerciseIndex).toBe(0);
+  act(() => view.unmount());
+});
