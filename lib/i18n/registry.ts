@@ -89,6 +89,7 @@ export const localeRegistry = {
   ne: { flag: '🇳🇵', nativeName: 'नेपाली', direction: 'ltr', released: false },
   am: { flag: '🇪🇹', nativeName: 'አማርኛ', direction: 'ltr', released: false },
   km: { flag: '🇰🇭', nativeName: 'ភាសាខ្មែរ', direction: 'ltr', released: false },
+  my: { flag: '🇲🇲', nativeName: 'မြန်မာ', direction: 'ltr', released: false },
   ca: { flag: '🇪🇸', nativeName: 'Català', direction: 'ltr', released: false },
   ga: { flag: '🇮🇪', nativeName: 'Gaeilge', direction: 'ltr', released: false },
   sq: { flag: '🇦🇱', nativeName: 'Shqip', direction: 'ltr', released: false },
@@ -270,6 +271,11 @@ export function resolveLocale(
       // The Iranian catalog does not cover Afghan Dari or non-Arabic scripts.
       if ((script && script !== 'arab') || region === 'af') continue;
       return 'fa';
+    }
+    if (language === 'my') {
+      const script = tag.toLowerCase().split('-')[1];
+      if (/^[a-z]{4}$/.test(script ?? '') && script !== 'mymr') continue;
+      return 'my';
     }
     if (language === 'km') {
       const script = tag.toLowerCase().split('-')[1];

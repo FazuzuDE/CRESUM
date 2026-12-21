@@ -81,6 +81,7 @@ export function displayNumberingSystem(locale: AppLocale) {
   if (locale === 'ne') return 'deva';
   if (locale === 'am') return 'latn';
   if (locale === 'km') return 'khmr';
+  if (locale === 'my') return 'mymr';
   if (locale === 'te') return 'telu';
   if (locale === 'ta') return 'tamldec';
 }
@@ -103,6 +104,7 @@ export function formatLocaleTag(locale: AppLocale) {
   if (locale === 'ne') return 'ne-NP';
   if (locale === 'am') return 'am-ET';
   if (locale === 'km') return 'km-KH';
+  if (locale === 'my') return 'my-MM';
   if (locale === 'ca') return 'ca-ES';
   if (locale === 'ga') return 'ga-IE';
   if (locale === 'sq') return 'sq-AL';
@@ -233,7 +235,8 @@ export function formatDate(
     locale === 'fa' ||
     locale === 'ne' ||
     locale === 'am' ||
-    locale === 'km'
+    locale === 'km' ||
+    locale === 'my'
       ? { calendar: 'gregory' }
       : {}),
     ...options,
@@ -292,6 +295,9 @@ export function normalizeInputDigits(raw: string): string {
     )
     .replace(/[\u17e0-\u17e9]/g, (digit) =>
       String(digit.charCodeAt(0) - 0x17e0),
+    )
+    .replace(/[\u1040-\u1049]/g, (digit) =>
+      String(digit.charCodeAt(0) - 0x1040),
     )
     .replace(/\uff0e/g, '.')
     .replace(/\uff0c/g, ',')

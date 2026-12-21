@@ -628,6 +628,20 @@ import kmProgress from './locales/km/progress';
 import kmSharing from './locales/km/sharing';
 import kmTechniqueContent from './locales/km/technique-content';
 import kmWorkout from './locales/km/workout';
+import myCatalog from './locales/my/catalog';
+import myCommon from './locales/my/common';
+import myEditor from './locales/my/editor';
+import myEquipment from './locales/my/equipment';
+import myHistory from './locales/my/history';
+import myHome from './locales/my/home';
+import myLibrary from './locales/my/library';
+import myOnboarding from './locales/my/onboarding';
+import myProfile from './locales/my/profile';
+import myProgramTechnique from './locales/my/program-technique';
+import myProgress from './locales/my/progress';
+import mySharing from './locales/my/sharing';
+import myTechniqueContent from './locales/my/technique-content';
+import myWorkout from './locales/my/workout';
 import kaCatalog from './locales/ka/catalog';
 import kaCommon from './locales/ka/common';
 import kaEditor from './locales/ka/editor';
@@ -1726,6 +1740,22 @@ const km = {
   ...kmTechniqueContent,
   ...kmWorkout,
 };
+const my = {
+  ...myCatalog,
+  ...myCommon,
+  ...myEditor,
+  ...myEquipment,
+  ...myHistory,
+  ...myHome,
+  ...myLibrary,
+  ...myOnboarding,
+  ...myProfile,
+  ...myProgramTechnique,
+  ...myProgress,
+  ...mySharing,
+  ...myTechniqueContent,
+  ...myWorkout,
+};
 const ka = {
   ...kaCatalog,
   ...kaCommon,
@@ -1945,6 +1975,7 @@ export const catalogs = {
   ne,
   am,
   km,
+  my,
   ka,
   uz,
   ga,
