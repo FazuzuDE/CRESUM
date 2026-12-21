@@ -1443,3 +1443,17 @@ and iOS camera permission. Lao search supports optional word breaks and the
 common consonant ligature spellings in Lao terms without changing stored names
 or removing tone marks. Physical-device and independent linguistic acceptance
 remain separate from automated validation.
+
+## Macedonian (Македонски)
+
+CRESUM bundles Macedonian as `mk`, with Macedonian Cyrillic labels and
+`mk-MK` formatting. Device tags `mk`, `mk-MK` and `mk-Cyrl-MK` select
+Macedonian; unsupported explicit scripts fall through to the next supported
+device language. Decimal-comma input retains canonical numeric storage. On
+clients without Macedonian ICU data, formatting preserves Macedonian numbers,
+Gregorian dates and count forms.
+
+The package covers the interface, exercise technique, offline catalog, search
+and iOS camera permission. Search aliases for exercises, equipment, attachments
+and muscles also work when the interface uses another language. Physical-device
+and independent linguistic acceptance remain separate from automated validation.

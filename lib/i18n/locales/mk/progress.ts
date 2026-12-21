@@ -1,0 +1,313 @@
+export default {
+  'wrapped.asOf': 'Заклучно со {{date}}',
+  'wrapped.export': 'Извези ја картичката',
+  'activity.title': 'Активност според видот',
+  'activity.strength': 'Тренинг за сила',
+  'activity.cardio': 'Кардиотренинг',
+  'activity.duration': 'Запишано време: {{time}}',
+  'activity.unknown': 'Некласифицирани серии: {{count, number}}',
+  'catalog.muscle.pectoralis-major-clavicular':
+    'Клучнични влакна на големиот граден мускул',
+  'catalog.muscle.pectoralis-major-sternocostal':
+    'Градноребрени влакна на големиот граден мускул',
+  'catalog.muscle.gluteus-maximus': 'Голем седален мускул',
+  'catalog.muscle.external-obliques': 'Надворешни коси стомачни мускули',
+  'catalog.muscle.rhomboids': 'Ромбоидни мускули',
+  'catalog.muscle.trapezius-middle': 'Среден дел на трапезниот мускул',
+  'catalog.muscle.infraspinatus': 'Подгребен мускул',
+  'muscle.action.rhomboids': 'Ги повлекуваат лопатките кон ’рбетот.',
+  'muscle.action.trapezius-middle': 'Помага при приближување на лопатките.',
+  'muscle.action.infraspinatus': 'Ја врти надлактицата нанадвор.',
+  'catalog.muscle.gluteus-medius': 'Среден седален мускул',
+  'catalog.muscle.gluteus-minimus': 'Мал седален мускул',
+  'catalog.muscle.tensor-fasciae-latae': 'Затегнувач на широката фасција',
+  'catalog.muscle.gluteus-maximus-upper':
+    'Горни влакна на големиот седален мускул',
+  'muscle.action.gluteus-medius':
+    'Го движи бутот нанадвор во колкот и помага да се стабилизира карлицата.',
+  'muscle.action.gluteus-minimus':
+    'Помага да се придвижи бутот нанадвор и да се стабилизира колкот. Се наоѓа под средниот седален мускул.',
+  'muscle.action.tensor-fasciae-latae':
+    'Помага при движење на бутот нанадвор. Картата го прикажува неговиот видлив дел на горната, предно-надворешна страна на бутот.',
+  'muscle.action.gluteus-maximus-upper':
+    'Може да помогне при движење на бутот нанадвор. Површинскиот модел го прикажува целиот мускул, без посебна граница за овие влакна.',
+  'muscle.guideExample': 'Пример со една завршена серија',
+  'muscle.guideNoSets': 'Сивата боја означува дека нема запишани серии',
+  'muscle.guideCount':
+    'Една серија може да се брои за повеќе мускули. За секој мускул се бележи неговата улога во вежбата.',
+  'muscle.function': 'Што прави',
+  'muscle.periodHistory': 'Во овој период',
+  'muscle.action.chest': 'Ги приближува надлактиците кон градите при потисок.',
+  'muscle.action.upper-back':
+    'Мускулите меѓу лопатките помагаат тие да се приближат и да останат стабилни при веслање.',
+  'muscle.action.lats':
+    'Ги повлекува надлактиците надолу и наназад при влечење.',
+  'muscle.action.traps':
+    'Делови од трапезниот мускул ги креваат, придвижуваат и стабилизираат лопатките.',
+  'muscle.action.front-delts':
+    'Ја крева раката нанапред и помага при потисок над глава.',
+  'muscle.action.side-delts': 'Ја крева раката настрана.',
+  'muscle.action.rear-delts':
+    'Ја движи надлактицата наназад и нанадвор при влечење.',
+  'muscle.action.biceps':
+    'Го свиткува лактот и помага да се заврти дланката нагоре.',
+  'muscle.action.triceps': 'Го исправа лактот при потисок и екстензии.',
+  'muscle.action.forearms':
+    'Помагаат при фаќање на рачката и го стабилизираат рачниот зглоб.',
+  'muscle.action.abs': 'Го свиткуваат трупот и помагаат да остане стабилен.',
+  'muscle.action.lower-back':
+    'Помага при исправање на трупот и го стабилизира под оптоварување.',
+  'muscle.action.glutes':
+    'Го исправаат колкот и помагаат да се стабилизира карлицата.',
+  'muscle.action.quadriceps':
+    'Го исправа коленото при чучнувања и екстензии на нозете.',
+  'muscle.action.hamstrings':
+    'Го свиткуваат коленото и помагаат при исправање на колкот.',
+  'muscle.action.calves':
+    'Ја креваат петицата со насочување на стапалото надолу.',
+  'muscle.action.adductors':
+    'Го приближуваат бутот кон средишната линија и помагаат да се стабилизираат колковите.',
+  'muscle.discover': 'Најди вежби',
+  'muscle.choose': 'Избери мускули',
+  'muscle.chooseHint': 'Избери мускули на картата или во списокот.',
+  'muscle.showExercises': 'Прикажи вежби',
+  'muscle.results': 'Вежби',
+  'muscle.matchAll': 'Сите избрани',
+  'muscle.matchAny': 'Барем еден од избраните',
+  'muscle.readMap': 'Како се чита картата',
+  'muscle.setsByMuscle': 'Серии по мускул',
+  'muscle.clearSelection': 'Исчисти го изборот',
+  'muscle.shortMeaning':
+    'Бојата ја покажува улогата на мускулот во запишаните вежби. Ако ги имал двете улоги, се прикажува главната.',
+  'muscle.catalogBasis':
+    'Совпаѓањата се засноваат на улогите на мускулите во каталогот на CRESUM.',
+  'muscle.area.upper': 'Горен дел на телото',
+  'muscle.area.core': 'Труп',
+  'muscle.area.lower': 'Долен дел на телото',
+  'muscle.group.chest': 'Гради',
+  'muscle.group.arms': 'Раце',
+  'muscle.group.back': 'Грб',
+  'muscle.group.shoulders': 'Рамена',
+  'muscle.group.core': 'Труп',
+  'muscle.group.hips': 'Колкови',
+  'muscle.group.legs': 'Нозе',
+  'muscle.adductorRegion':
+    'За адукторите се означени само избрани видливи делови од внатрешната страна на бутот. Границите се приближни, а длабоките делови не се прикажани.',
+  'muscle.rearDeltRegion':
+    'Задниот дел на делтоидниот мускул е прикажан шематски. Границата со страничниот дел е приближна.',
+  'muscle.upperBackProjection':
+    'Горниот дел на грбот е означен со шематска проекција под трапезниот мускул, а не со точни граници на видливи делови од ромбоидните мускули.',
+  'volume.recentSummary':
+    'Обем на последните тренинзи во килограми: {{points}}',
+  'progress.title': 'Напредок',
+  'progress.overview': 'Преглед',
+  'progress.muscles': 'Мускули',
+  'progress.subtitle': 'Обем на тренинг и проценети рекорди во сила',
+  'progress.periodGroup': 'Период за напредокот',
+  'progress.periodAction': 'Период за напредокот: {{period}}',
+  'progress.periodHint': 'Прикажи го напредокот за {{period}}',
+  'progress.period.1W': '1 нед.',
+  'progress.period.1M': '1 мес.',
+  'progress.period.3M': '3 мес.',
+  'progress.period.6M': '6 мес.',
+  'progress.period.1Y': '1 год.',
+  'progress.period.ALL': 'СÈ',
+  'progress.long.1W': '1 недела',
+  'progress.long.1M': 'Последните 30 дена',
+  'progress.long.3M': '3 месеци',
+  'progress.long.6M': '6 месеци',
+  'progress.long.1Y': '1 година',
+  'progress.long.ALL': 'Целиот период',
+  'progress.trainingVolume': 'Обем на тренинг',
+  'progress.estimated': 'Проценет 1RM',
+  'progress.estimateContext': 'Формула на Епли · според завршените серии',
+  'progress.excluded': 'Некои зачувани серии не можеа да се вклучат.',
+  'progress.noRecords': 'Нема проценети рекорди во овој период.',
+  'progress.topPR': 'ЛИЧНИ РЕКОРДИ',
+  'progress.kg': 'кг',
+  'progress.close': 'Затвори',
+  'progress.saving': 'Се зачувува…',
+  'progress.vsPrevious': 'во споредба со претходниот период',
+  'progress.valueKg': '{{value}} {{weightUnit}}',
+  'progress.point': '{{name}}, {{date}}, {{value}} {{weightUnit}}',
+  'progress.bilateral': '{{reps}} Л / {{other}} Д',
+  'progress.loggedSet': '{{weight}} {{weightUnit}} × {{reps}}',
+  'progress.loggedBilateral':
+    '{{weight}} {{weightUnit}} × {{reps}} Л / {{other}} Д',
+  'muscle.map': 'Карта на мускули',
+  'muscle.workout': 'Тренинг',
+  'muscle.seven': '7 дена',
+  'muscle.four': '4 недели',
+  'progress.eightWeeks': '8 недели',
+  'muscle.current': 'Тековен тренинг',
+  'muscle.latest': 'Последен завршен тренинг',
+  'muscle.lastSeven': 'Последните 7 дена',
+  'muscle.lastFour': 'Последните 4 недели',
+  'muscle.primary': 'Главна улога',
+  'muscle.secondary': 'Помошна улога',
+  'muscle.neutral': 'Не е означено',
+  'muscle.meaning':
+    'Анатомските региони се шематски. Не се мерат активацијата ниту закрепнувањето. Бојата ја покажува улогата, а не интензитетот. Кога се застапени двете улоги, се прикажува главната.',
+  'muscle.coverage':
+    'Неозначените делови можеби немаат доделен регион на картата. Овие групи сè уште не се прикажани: {{groups}}. Бројот на нивните серии е достапен подолу. Означените делови на долниот грб се шематски проекции под фасцијата.',
+  'muscle.empty':
+    'Нема завршени серии во овој период. Запиши серија за да видиш кои мускули работат.',
+  'muscle.basis':
+    'Податоците се засноваат на поврзувањата во тековниот каталог на вежби. Една серија може да вклучува повеќе мускули. Сериите со главна и со помошна улога се бројат одделно и не се собираат. Една запишана серија за двете страни се брои еднаш.',
+  'muscle.counts':
+    '{{primary, number}} со главна · {{secondary, number}} со помошна улога',
+  'muscle.row':
+    '{{name}} · {{primary, number}} со главна · {{secondary, number}} со помошна улога',
+  'muscle.rowA11y':
+    '{{name}}, {{primary, number}} серии со главна улога, {{secondary, number}} серии со помошна улога. Прикажи детали',
+  'muscle.contributing': 'Вежби што го активираат мускулот',
+  'muscle.noSets':
+    'Нема завршени серии поврзани со овој мускул во овој период.',
+  'muscle.showSets': 'Прикажи ги завршените серии',
+  'muscle.hideSets': 'Скриј ги завршените серии',
+  'muscle.setRole': 'Серија {{index, number}} · {{role}}',
+  'muscle.logged':
+    'Запишана тежина: {{weight}} {{weightUnit}} · Запишани повторувања: {{reps}}',
+  'muscle.front': 'Однапред',
+  'muscle.back': 'Одзади',
+  'volume.heading': 'ОБЕМ НА ТРЕНИНГ',
+  'volume.noData': 'Нема податоци',
+  'volume.noChange': 'Без промена',
+  'volume.noComparison': 'Нема податоци за споредба на обемот на тренинг',
+  'volume.unchanged': 'Обемот на тренинг е ист како во претходниот период',
+  'volume.increased':
+    'Обемот на тренинг е зголемен за {{amount}} {{weightUnit}} во споредба со претходниот период',
+  'volume.decreased':
+    'Обемот на тренинг е намален за {{amount}} {{weightUnit}} во споредба со претходниот период',
+  'volume.empty': 'Сè уште нема тренинзи во овој период.',
+  'volume.recent': 'Последни тренинзи · {{shown, number}} од {{total, number}}',
+  'volume.lastThirty': 'Последните 30 дена · {{weightUnit}}',
+  'volume.byWorkout': 'Обем по тренинг · {{weightUnit}}',
+  'volume.viewAll': 'Прикажи ги сите тренинзи за {{period}}',
+  'volume.listTitle': 'Обем на тренинзите',
+  'volume.close': 'Затвори го прегледот на обемот',
+  'chart.summary': '{{measure}} во килограми: {{points}}',
+  'chart.scale': '{{measure}} · скала во килограми',
+  'chart.title': '{{measure}} · графикон',
+  'chart.curve': '{{measure}} · крива',
+  'chart.curveSelected': '{{measure}} · крива: {{point}}',
+  'chart.hint':
+    'Допри ја кривата за избор: {{item}}. Повлечи нагоре или надолу за промена на избраната ставка: {{item}}.',
+  'chart.next': '{{item}} · следен запис',
+  'chart.previous': '{{item}} · претходен запис',
+  'chart.viewSelected': 'Прикажи го изборот: {{item}}',
+  'chart.workout': 'тренинг',
+  'chart.measurement': 'мерење',
+  'chart.workoutVolume': 'Обем на тренинг',
+  'chart.oneWorkout': 'Зачуван е еден тренинг; сè уште нема крива.',
+  'chart.point': '{{measure}}: {{point}}',
+  'series.point':
+    'Проценет 1RM: {{name}}, {{date}}, {{value}} {{weightUnit}}, според {{weight}} {{weightUnit}} × {{reps}}',
+  'series.value': '{{value}} {{weightUnit}} (процена)',
+  'series.source': 'Според {{weight}} {{weightUnit}} × {{reps}}',
+  'series.title': 'Проценет 1RM · по тренинг',
+  'series.empty': 'Нема проценет 1RM за оваа вежба во {{period}}.',
+  'series.one': 'Зачувана е една процена; сè уште нема тренд.',
+  'series.viewAll': 'Прикажи ги сите процени за {{period}}',
+  'series.modalTitle': 'Проценет 1RM · {{period}}',
+  'series.close': 'Затвори ги точките со проценет 1RM',
+  'stats.volume': 'Обем',
+  'stats.topWeight': 'Најголема тежина',
+  'stats.periodGroup': 'Период за статистиката на вежбата',
+  'stats.periodAction': 'Период за вежбата: {{period}}',
+  'stats.metricGroup': 'Показател за статистиката на вежбата',
+  'stats.metricAction': 'Показател за вежбата: {{metric}}',
+  'stats.comparisonUnavailable': 'Споредбата не е достапна',
+  'stats.noPrevious': 'Нема податоци за претходниот период',
+  'stats.volumeHelp': 'Обем на завршените тренинзи во овој период',
+  'stats.weightHelp': 'Најголема запишана тежина во овој период',
+  'stats.estimateHelp': 'Највисока процена по тренинг',
+  'stats.noEstimate':
+    'Нема 1RM за серии со одделно запишани страни или без оптоварување. Избери „Обем“ или „Најголема тежина“.',
+  'stats.empty': 'Нема завршени серии за оваа вежба во овој период.',
+  'stats.estimateNote':
+    'Процена според формулата на Епли, а не измерен максимум. Сериите со одделно запишани страни и сериите без оптоварување се исклучени.',
+  'stats.tap': 'Допри точка за да ги видиш завршените серии.',
+  'stats.workouts': 'Тренинзи',
+  'stats.completed': 'Завршени серии',
+  'stats.viewSets': 'Прикажи ги сериите за {{name}} {{id}}',
+  'stats.logged': 'Запишани серии',
+  'stats.back': '‹ Статистика',
+  'stats.backA11y': 'Назад кон статистиката за вежбата',
+  'stats.source':
+    'Според {{weight}} {{weightUnit}} × {{reps}} · процена по Епли',
+  'stats.included': 'Вклучени се само завршените серии за оваа вежба.',
+  'performance.title': 'Запишани резултати по вежба',
+  'performance.subtitle': 'Зачувани завршени серии · тежина × повторувања',
+  'performance.first': 'Заврши тренинг за да ги видиш запишаните резултати.',
+  'performance.empty': 'Сè уште нема важечки завршени серии.',
+  'performance.chooseA11y': 'Избери вежба за приказ на запишаните резултати',
+  'performance.choose': 'Избери вежба',
+  'performance.paired':
+    'Нема 1RM за серии со одделно запишана лева и десна страна. Резултатите остануваат запишани за двете страни.',
+  'performance.zero':
+    'Нема 1RM за серии без оптоварување. Надворешното оптоварување не е телесна тежина.',
+  'performance.noSets': 'Нема запишани серии за оваа вежба во {{period}}.',
+  'performance.viewSets': 'Прикажи ги запишаните серии',
+  'performance.loggedTitle': 'Запишани серии · {{name}}',
+  'performance.closeSets': 'Затвори ги запишаните серии',
+  'performance.selectorTitle': 'Изведени вежби',
+  'performance.closeSelector': 'Затвори ги изведените вежби',
+  'performance.search': 'Пребарај изведени вежби',
+  'performance.noMatches': 'Не се пронајдени изведени вежби.',
+  'performance.choice': 'Прикажи ги резултатите за {{name}}',
+  'body.title': 'Телесна тежина',
+  'body.add': 'Додај мерење',
+  'body.recorded': 'Запишани мерења · {{weightUnit}}',
+  'body.loadError':
+    'Зачуваната телесна тежина не е достапна. Твоите мерења не се променети.',
+  'body.retry': 'Обиди се повторно да ги вчиташ мерењата',
+  'body.initial': 'Почетна',
+  'body.current': 'Тековна',
+  'body.change': '{{change}} {{weightUnit}} од првото мерење',
+  'body.empty':
+    'Додај го првото мерење за да почнеш да ја следиш телесната тежина.',
+  'body.point': '{{date}} · {{value}} {{weightUnit}}',
+  'body.one': 'Зачувано е едно мерење. Додај уште едно за да го видиш трендот.',
+  'body.noPeriod': 'Нема мерења во {{period}}. Претходните мерења се зачувани.',
+  'body.addCurrent': 'Додај го тековното мерење. {{date}}',
+  'body.input': 'Тековна телесна тежина ({{weightUnit}})',
+  'body.save': 'Зачувај го мерењето',
+  'body.invalid': 'Внеси важечка телесна тежина од 0 до 1.000 кг.',
+  'body.saveError': 'Мерењето не е зачувано. Обиди се повторно.',
+  'muscle.completed': {
+    one: '{{count, number}} завршена серија',
+    other: '{{count, number}} завршени серии',
+  },
+  'muscle.unmapped': {
+    one: '{{count, number}} завршена серија не е поврзана со каталогот и не е прикажана на картата.',
+    other:
+      '{{count, number}} завршени серии не се поврзани со каталогот и не се прикажани на картата.',
+  },
+  'volume.workouts': {
+    one: '{{count, number}} завршен тренинг во {{period}}',
+    other: '{{count, number}} завршени тренинзи во {{period}}',
+  },
+  'volume.viewAllA11y': {
+    one: 'Прикажи го обемот за {{count, number}} тренинг во {{period}}',
+    other: 'Прикажи го обемот за сите {{count, number}} тренинзи во {{period}}',
+  },
+  'volume.all': {
+    one: 'Вкупно {{count, number}} тренинг во {{period}}',
+    other: 'Сите {{count, number}} тренинзи во {{period}}',
+  },
+  'series.count': {
+    one: '{{count, number}} тренинг во {{period}} · процена во {{weightUnit}}',
+    other:
+      '{{count, number}} тренинзи во {{period}} · процена во {{weightUnit}}',
+  },
+  'series.viewAllA11y': {
+    one: 'Прикажи {{count, number}} точка со проценет 1RM во {{period}}',
+    other:
+      'Прикажи ги сите {{count, number}} точки со проценет 1RM во {{period}}',
+  },
+  'stats.trainingSets': {
+    one: 'Обем на тренинг · {{count, number}} завршена серија',
+    other: 'Обем на тренинг · {{count, number}} завршени серии',
+  },
+} as const;

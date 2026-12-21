@@ -1,4 +1,5 @@
 import 'intl-pluralrules';
+import PolyfillPluralRules from 'intl-pluralrules/plural-rules';
 import type { WeightUnit } from '../weight-units';
 import { createInstance } from 'i18next';
 import { catalogs, type MessageCatalog, type Translate } from './messages';
@@ -77,14 +78,33 @@ export function createTranslator(
     locale === 'kk' ||
     locale === 'uz' ||
     locale === 'ka' ||
-    locale === 'az'
+    locale === 'az' ||
+    locale === 'mk'
   )
     engine.services.formatter?.addCached(
       'number',
       (_, options) => (value: number) => formatNumber(locale, value, options),
     );
-  const translate = ((key: string, options?: Record<string, unknown>) =>
-    engine.t(key, options)) as Translate;
+  const mkPlural =
+    locale === 'mk' && !Intl.PluralRules.supportedLocalesOf('mk').length
+      ? new PolyfillPluralRules('mk')
+      : undefined;
+  const translate = ((key: string, options?: Record<string, unknown>) => {
+    if (
+      mkPlural &&
+      typeof options?.count === 'number' &&
+      !options.ordinal &&
+      !options.context
+    ) {
+      const value = overrides?.[key] ?? (catalogs.mk as MessageCatalog)[key];
+      if (value && typeof value === 'object') {
+        const variant = `${key}_${mkPlural.select(options.count)}`;
+        if (engine.exists(variant, { lng: locale, fallbackLng: false }))
+          return engine.t(variant, options);
+      }
+    }
+    return engine.t(key, options);
+  }) as Translate;
   if (!overrides) translators.set(cacheKey, translate);
   return translate;
 }
