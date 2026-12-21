@@ -1,0 +1,25 @@
+export default {
+  'brand.tagline': 'လေ့ကျင့်ပါ။ မှတ်တမ်းတင်ပါ။ တိုးတက်ပါ။',
+  'artwork.placeholder': '{{name}} အတွက် သရုပ်ပြပုံ မရှိသေးပါ',
+  'artwork.generic': 'လေ့ကျင့်ခန်း သရုပ်ပြပုံ မရှိသေးပါ',
+  'backup.shareTitle': 'CRESUM အရန်ကူးဖိုင် သိမ်းရန်',
+  'workout.retrySaveLoad': 'သိမ်းခြင်း သို့မဟုတ် ဖွင့်ခြင်းကို ထပ်စမ်းရန်',
+  'scroll.down': 'အောက်သို့ ရွှေ့ရန်',
+  'scroll.top': 'စာမျက်နှာထိပ်သို့ ပြန်သွားရန်',
+  'scroll.section': 'ကဏ္ဍအစသို့ ပြန်သွားရန်',
+  'scroll.hint': 'ပထမအကြိမ် နှိပ်လျှင် လက်ရှိကဏ္ဍအစ၊ နောက်တစ်ကြိမ် နှိပ်လျှင် စာမျက်နှာထိပ်သို့ ရောက်ပါမည်',
+  'common.retry': 'ထပ်စမ်းရန်',
+  'common.cancel': 'ပယ်ဖျက်ရန်',
+  'common.done': 'ပြီးပါပြီ',
+  'common.loading': 'ဖွင့်နေသည်…',
+  'common.named': '{{name}}',
+  'common.setCount': {
+    other: '{{count, number}} တွဲ',
+  },
+  'language.title': 'ဘာသာစကား',
+  'language.system': 'စက်၏ ဘာသာစကား',
+  'language.readError':
+    'ဘာသာစကားဆက်တင်ကို ဖွင့်မရပါ။ လေ့ကျင့်မှုမှတ်တမ်းများကို ဆက်သုံးနိုင်ပါသည်။ ထပ်စမ်းကြည့်ပါ။',
+  'language.saveError': 'ဘာသာစကားကို သိမ်းမရပါ။ ယခင်ရွေးချယ်မှု မပြောင်းလဲပါ။ ထပ်စမ်းကြည့်ပါ။',
+  'language.description': 'ဤစက်တွင် အသုံးပြုမည့် ဘာသာစကားကို ရွေးပါ။',
+} as const;

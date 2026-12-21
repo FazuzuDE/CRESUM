@@ -116,6 +116,11 @@ function forms(value: string): string[] {
     /(\p{Script=Khmer}) +(?=\p{Script=Khmer})/gu,
     '$1',
   );
+  // Myanmar text can have optional spaces between words; keep vowel marks.
+  const myanmarJoined = folded.replace(
+    /(\p{Script=Myanmar}) +(?=\p{Script=Myanmar})/gu,
+    '$1',
+  );
   // Fold optional spaces and join controls in Telugu compound search terms.
   const teluguJoined = folded.replace(
     /(\p{Script=Telugu}) +(?=\p{Script=Telugu})/gu,
@@ -144,6 +149,7 @@ function forms(value: string): string[] {
       german,
       thaiJoined,
       khmerJoined,
+      myanmarJoined,
       teluguJoined,
       tamilJoined,
       presentation,

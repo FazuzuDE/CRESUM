@@ -1411,3 +1411,19 @@ CRESUM bundles Khmer as `km`, with `km-KH` formatting, Khmer display digits,
 and the Gregorian calendar. Numeric entry accepts both Khmer and ASCII digits.
 The package includes the interface, exercise technique, offline catalog and search,
 and the iOS workout-plan camera permission.
+
+## Burmese (မြန်မာ)
+
+CRESUM bundles Burmese as `my`, formats numbers with Myanmar digits using
+`my-MM`, and uses the Gregorian calendar. Device tags `my`, `my-MM` and
+`my-Mymr-MM` select Burmese; unsupported explicit scripts fall through to the
+next supported device language. Numeric entry accepts both Myanmar and ASCII
+digits, with canonical stored weights and repetitions.
+
+The package covers interface, catalog, exercise technique, iOS camera
+permission and Burmese search alternatives for exercises, equipment, cable
+attachments and muscles. The search index accepts optional spaces within
+Myanmar-script terms without stripping dependent vowel signs. Keep the
+English source ledger synchronized after reviewing affected Burmese copy.
+Physical-device and independent linguistic acceptance remain separate from
+automated validation.
