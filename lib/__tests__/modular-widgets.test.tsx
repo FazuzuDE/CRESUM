@@ -11,6 +11,7 @@ import { HOME_DESIGN_KEY } from '../../components/useHomeDesign';
 import { HOME_LAYOUT_KEY, HomeLayoutRepository } from '../home-layout';
 import {
   PROGRESS_LAYOUT_KEY,
+  LayoutRepository,
   PROGRESS_WIDGET_LAYOUT,
   parseLayout,
 } from '../widget-layout';
@@ -379,4 +380,62 @@ it('stages Raw Progress gallery choices until Done, preserving Home and recovery
   });
   expect(await AsyncStorage.getItem(HOME_LAYOUT_KEY)).toBe(legacy);
   await act(async () => view.unmount());
+});
+
+it('preserves independent metrics and Home when Progress widget defaults change', async () => {
+  const metrics = [
+    {
+      id: 'metric-2',
+      visible: false,
+      size: 'small',
+      slots: 4,
+      spaceBefore: 1,
+      metric: { kind: 'volume', period: '8W' },
+    },
+    {
+      id: 'metric-1',
+      visible: true,
+      size: 'medium',
+      slots: 8,
+      spaceBefore: 2,
+      metric: { kind: 'volume', period: '4W' },
+    },
+  ] as const;
+  const raw = JSON.stringify({
+    version: 2,
+    density: 'compact',
+    widgets: [
+      metrics[0],
+      { id: 'volume', visible: false, size: 'small' },
+      metrics[1],
+      { id: 'history', visible: true },
+    ],
+  });
+  await AsyncStorage.multiSet([
+    [PROGRESS_LAYOUT_KEY, raw],
+    [HOME_LAYOUT_KEY, legacy],
+  ]);
+  const changedDefaults = PROGRESS_WIDGET_LAYOUT.filter(
+    ({ id }) => id !== 'history',
+  );
+  const repo = new LayoutRepository(
+    AsyncStorage,
+    PROGRESS_LAYOUT_KEY,
+    changedDefaults,
+  );
+  const loaded = await repo.load();
+  expect(loaded.density).toBe('compact');
+  expect(loaded.widgets.slice(0, 3)).toEqual([
+    metrics[0],
+    { id: 'volume', visible: false, size: 'small' },
+    metrics[1],
+  ]);
+  expect(loaded.widgets.some(({ id }) => id === 'history')).toBe(false);
+  expect(loaded.widgets.filter(({ id }) => id === 'records')).toEqual([
+    { id: 'records', visible: true },
+  ]);
+  expect(await AsyncStorage.getItem(PROGRESS_LAYOUT_KEY)).toBe(raw);
+  await repo.save(loaded);
+  expect(await repo.load()).toEqual(loaded);
+  expect(await AsyncStorage.getItem(HOME_LAYOUT_KEY)).toBe(legacy);
 });
