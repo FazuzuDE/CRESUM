@@ -71,6 +71,7 @@ import {
   formatMacedonianDate,
   formatMacedonianNumber,
 } from './macedonian-formats';
+import { formatTajikDate, formatTajikNumber } from './tajik-formats';
 import type { AppLocale } from './registry';
 import type { WorkoutSession } from '../workout-model';
 import {
@@ -113,6 +114,7 @@ export function formatLocaleTag(locale: AppLocale) {
   if (locale === 'my') return 'my-MM';
   if (locale === 'lo') return 'lo-LA';
   if (locale === 'mk') return 'mk-MK';
+  if (locale === 'tg') return 'tg-TJ';
   if (locale === 'ca') return 'ca-ES';
   if (locale === 'ga') return 'ga-IE';
   if (locale === 'sq') return 'sq-AL';
@@ -186,6 +188,7 @@ export function formatNumber(
   if (locale === 'km') return formatKhmerNumber(value, options);
   if (locale === 'lo') return formatLaoNumber(value, options);
   if (locale === 'mk') return formatMacedonianNumber(value, options);
+  if (locale === 'tg') return formatTajikNumber(value, options);
   if (locale === 'lb' && needsLuxembourgishNumberFallback())
     return formatLuxembourgishNumberFallback(value, options);
   if (locale === 'eu' && needsBasqueNumberFallback())
@@ -218,6 +221,7 @@ export function formatDate(
 ): string {
   if (locale === 'lo') return formatLaoDate(epochMs, options);
   if (locale === 'mk') return formatMacedonianDate(epochMs, options);
+  if (locale === 'tg') return formatTajikDate(epochMs, options);
   if (locale === 'lb' && needsLuxembourgishDateFallback())
     return formatLuxembourgishDateFallback(new Date(epochMs), options);
   if (locale === 'eu' && needsBasqueDateFallback())

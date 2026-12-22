@@ -29,6 +29,7 @@ import km from './km';
 import my from './my';
 import lo from './lo';
 import mk from './mk';
+import tg from './tg';
 import he from './he';
 import kk from './kk';
 import is from './is';
@@ -116,6 +117,7 @@ export const searchAliases: Record<AppLocale, SearchAliasCatalog> = {
   my,
   lo,
   mk,
+  tg,
   he,
   kk,
   is,

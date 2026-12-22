@@ -670,6 +670,20 @@ import mkProgress from './locales/mk/progress';
 import mkSharing from './locales/mk/sharing';
 import mkTechniqueContent from './locales/mk/technique-content';
 import mkWorkout from './locales/mk/workout';
+import tgCatalog from './locales/tg/catalog';
+import tgCommon from './locales/tg/common';
+import tgEditor from './locales/tg/editor';
+import tgEquipment from './locales/tg/equipment';
+import tgHistory from './locales/tg/history';
+import tgHome from './locales/tg/home';
+import tgLibrary from './locales/tg/library';
+import tgOnboarding from './locales/tg/onboarding';
+import tgProfile from './locales/tg/profile';
+import tgProgramTechnique from './locales/tg/program-technique';
+import tgProgress from './locales/tg/progress';
+import tgSharing from './locales/tg/sharing';
+import tgTechniqueContent from './locales/tg/technique-content';
+import tgWorkout from './locales/tg/workout';
 import kaCatalog from './locales/ka/catalog';
 import kaCommon from './locales/ka/common';
 import kaEditor from './locales/ka/editor';
@@ -1816,6 +1830,22 @@ const mk = {
   ...mkTechniqueContent,
   ...mkWorkout,
 };
+const tg = {
+  ...tgCatalog,
+  ...tgCommon,
+  ...tgEditor,
+  ...tgEquipment,
+  ...tgHistory,
+  ...tgHome,
+  ...tgLibrary,
+  ...tgOnboarding,
+  ...tgProfile,
+  ...tgProgramTechnique,
+  ...tgProgress,
+  ...tgSharing,
+  ...tgTechniqueContent,
+  ...tgWorkout,
+};
 const ka = {
   ...kaCatalog,
   ...kaCommon,
@@ -2038,6 +2068,7 @@ export const catalogs = {
   my,
   lo,
   mk,
+  tg,
   ka,
   uz,
   ga,
