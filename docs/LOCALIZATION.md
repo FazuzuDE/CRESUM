@@ -1457,3 +1457,17 @@ The package covers the interface, exercise technique, offline catalog, search
 and iOS camera permission. Search aliases for exercises, equipment, attachments
 and muscles also work when the interface uses another language. Physical-device
 and independent linguistic acceptance remain separate from automated validation.
+
+## Tajik (Тоҷикӣ)
+
+The Cyrillic Tajik package uses `tg` and resolves Tajikistan’s `tg-TJ` and
+`tg-Cyrl-TJ` settings without covering non-Cyrillic script choices. The catalog
+includes the interface, exercise technique, iOS camera permission, and
+search aliases for exercises, equipment, attachments, and muscles.
+
+Numbers use a decimal comma. Tajik cardinal selection follows [Unicode
+CLDR](https://www.unicode.org/cldr/charts/50/supplemental/language_plural_rules.html#tg);
+runtimes without Tajik plural data use a local fallback. Select Тоҷикӣ in
+Settings, restart, search for `жим лёжа бо штанга`, and verify recording
+`12,5` kg and reading it back from History. Physical-device and independent
+linguistic acceptance are not implied by the package or CI checks.

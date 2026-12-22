@@ -79,7 +79,8 @@ export function createTranslator(
     locale === 'uz' ||
     locale === 'ka' ||
     locale === 'az' ||
-    locale === 'mk'
+    locale === 'mk' ||
+    locale === 'tg'
   )
     engine.services.formatter?.addCached(
       'number',
@@ -89,16 +90,25 @@ export function createTranslator(
     locale === 'mk' && !Intl.PluralRules.supportedLocalesOf('mk').length
       ? new PolyfillPluralRules('mk')
       : undefined;
+  const tajikPluralFallback =
+    locale === 'tg' && !Intl.PluralRules.supportedLocalesOf('tg').length;
   const translate = ((key: string, options?: Record<string, unknown>) => {
     if (
-      mkPlural &&
+      (mkPlural || tajikPluralFallback) &&
       typeof options?.count === 'number' &&
       !options.ordinal &&
       !options.context
     ) {
-      const value = overrides?.[key] ?? (catalogs.mk as MessageCatalog)[key];
+      const value =
+        overrides?.[key] ?? (catalogs[locale] as MessageCatalog)[key];
       if (value && typeof value === 'object') {
-        const variant = `${key}_${mkPlural.select(options.count)}`;
+        // CLDR Tajik cardinal: i = 0 or n = 1. The existing plural polyfill
+        // does not supply Tajik and otherwise resolves it as English.
+        const n = Math.abs(options.count);
+        const category =
+          mkPlural?.select(options.count) ??
+          (Number.isFinite(n) && (n < 1 || n === 1) ? 'one' : 'other');
+        const variant = `${key}_${category}`;
         if (engine.exists(variant, { lng: locale, fallbackLng: false }))
           return engine.t(variant, options);
       }
