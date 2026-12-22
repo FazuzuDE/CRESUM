@@ -41,7 +41,19 @@ checks the declared version's encoding and all four synchronized fields:
 package version, lock root version, lock root package version, and Expo version.
 The check also verifies the generated handoff page; a missing or stale page fails the same existing gate. Checks never write files or query GitHub. Generation preserves dependency versions and native identities.
 
-When the PR changes approved decisions, supported locales, implementation status or visual references, update the owning docs and handoff references in the same PR. The generated page tracks the version and points there; it does not infer decision, CI, or release status. No follow-up bot commit is needed.
+In every PR, refresh the generated handoff page with the version stamp. The
+locale counts are taken from the actual app registry and checked by the
+existing version guard. This page links to live CI and does not infer a merge
+SHA, CI conclusion, physical-device acceptance, or store release.
+
+Update changed decisions, visual references, and the next step for any affected
+workstream in its owning docs in the same PR. After every merge, verify the
+actual `develop` revision, generated version and counts, and the CI conclusion
+for its exact merge SHA. If CI has not finished, record it as pending. Do not
+create a follow-up commit solely to report an already visible CI result. If
+substantive context is missing, correct the owning docs in the next scoped PR.
+When refreshing a cross-account snapshot, preserve the old Markdown/JSON pair,
+pin an already observed base and CI, and link the new pair from START_HERE.
 
 `npm run check:preflight` runs the version guard and Expo's dependency check
 before TypeScript, lint and the full test suite, both locally and in CI. This
