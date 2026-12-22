@@ -150,13 +150,15 @@ Never claim completion while relevant checks fail. Clearly distinguish pre-exist
 ## Application version per PR
 
 - Follow `docs/PR_VERSIONING.md`: after opening a draft PR, use its actual number
-  with `npm run version:pr -- <number>`, commit the synchronized metadata and
+  with `npm run version:pr -- <number>`, commit the synchronized metadata and generated `docs/handoff/CURRENT.md`, and
   verify before marking ready. Never predict the next PR number or hand-edit a
   padded value into package/Expo SemVer. Apply this to every PR, including docs.
 - Commits within the same PR retain that PR's version. Do not change native
   build counters, installation IDs or data/schema versions for this rule.
 
 ## Approved decision sync
+
+- In the same PR, update the owning docs and handoff links when an approved design, locale coverage, priority, or implementation status changes. Update `docs/handoff/VISUAL_GALLERY.md` when an approved visual source changes. Keep dated snapshots historical; never mark an unapproved proposal or an unverified release as done.
 
 - An explicitly approved product or design decision is not permanent until it is synchronized to its owning repository document and merged.
 - Use this sequence: Approved → Approved — pending Git sync → Codex documentation sync → implementation/checks → commit/PR → GitHub becomes canonical after integration.

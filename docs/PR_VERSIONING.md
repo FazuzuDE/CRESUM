@@ -29,7 +29,7 @@ counters. Release/store publication remains a separate workflow.
 3. Open a draft PR and obtain its actual number. Do not predict the next number:
    GitHub shares the issue/PR number sequence.
 4. Run `npm run version:pr -- <actual-number>`. Commit package.json,
-   package-lock.json and app.json with the calculated normalized version.
+   package-lock.json, app.json and the generated [current handoff page](handoff/CURRENT.md).
 5. Run checks and make the PR ready after validation. Repeat for every PR,
    including documentation-only changes. A version-stamp commit uses the same
    PR number; commits do not independently increment the version.
@@ -39,8 +39,9 @@ CI it reads `GITHUB_EVENT_PATH` and validates against `pull_request.number`;
 missing/malformed PR metadata fails closed. Locally and on non-PR events it
 checks the declared version's encoding and all four synchronized fields:
 package version, lock root version, lock root package version, and Expo version.
-Checks never write files or query GitHub. Version generation writes only these
-metadata fields and preserves dependency versions and native identities.
+The check also verifies the generated handoff page; a missing or stale page fails the same existing gate. Checks never write files or query GitHub. Generation preserves dependency versions and native identities.
+
+When the PR changes approved decisions, supported locales, implementation status or visual references, update the owning docs and handoff references in the same PR. The generated page tracks the version and points there; it does not infer decision, CI, or release status. No follow-up bot commit is needed.
 
 `npm run check:preflight` runs the version guard and Expo's dependency check
 before TypeScript, lint and the full test suite, both locally and in CI. This

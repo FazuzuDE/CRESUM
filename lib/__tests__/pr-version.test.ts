@@ -86,6 +86,17 @@ it('synchronizes metadata and rejects stale versions in a PR check without writi
       android: { package: 'com.fitflow.app' },
     });
     expect(() => syncProjectVersion(root, 105, true)).not.toThrow();
+    const handoff = join(root, 'docs/handoff/CURRENT.md');
+    const original = readFileSync(handoff, 'utf8');
+    expect(original).toContain('**0.1.05**');
+    expect(original).toContain('/pull/105');
+    writeFileSync(handoff, original.replace('0.1.05', '0.1.06'));
+    expect(() => syncProjectVersion(root, 105, true)).toThrow(/handoff/i);
+    expect(readFileSync(handoff, 'utf8')).toContain('**0.1.06**');
+    rmSync(handoff);
+    expect(() => syncProjectVersion(root, 105, true)).toThrow(/handoff/i);
+    syncProjectVersion(root, 105);
+    expect(readFileSync(handoff, 'utf8')).toBe(original);
     const event = join(root, 'event.json');
     write('event.json', { pull_request: { number: 106 } });
     const options = {
