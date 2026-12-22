@@ -1,5 +1,12 @@
 # CRESUM Decision Log
 
+## 2026-12-22 — Multi-agent development coordination
+
+The owner approved [Multi-Agent Development Protocol V1](MULTI_AGENT_PROTOCOL.md):
+GitHub task reservation and checkpoints, sequential integration and scoped parallel
+work, optional notifications through the existing Telegram bot, and owner-controlled
+merges. No new bot, server, database or application behavior is approved here.
+
 ## 2026-12-22 — Competitive follow-up
 
 The owner approved all 14 explicit Roadmap proposals from the December 20 and
