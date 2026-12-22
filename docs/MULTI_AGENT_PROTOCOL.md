@@ -84,30 +84,43 @@ the task after handoff. Resume the next action; do not rebuild completed or
 unpublished work from guesswork. If the checkpoint or private artifact is
 unavailable, mark Blocked and ask the owner/previous agent to recover it.
 
-## 4. Parallel preparation, serial integration
+## 4. Parallel preparation, one active versioned PR
 
-Use sequential work by default for a single complex feature. Run independent
-tasks in parallel only after checking scope and affected paths; e.g., one agent
-implements Raw Performance V11 while another prepares device QA or recovers
-an existing localization draft. Another localization or UI change may overlap
-shared text files, registry, dictionaries, common UI or storage contracts.
-Coordinate such changes sequentially; do not assume two feature names imply
-independence. Preserve full translation and search coverage for the live registry.
+Agents may prepare different translations in parallel, each in its own local
+branch/worktree. Agree on disjoint language scope and check shared files before
+editing. Revalidate complete translation and search coverage against the live
+registry before publication. Shared registry, generated catalog, common UI and
+storage changes must not overwrite the other agent's work.
 
-Every PR, even documentation-only, touches shared version metadata and the
-generated CURRENT handoff page. Use the actual assigned PR number, never
-predict it (Issues share numbering). The owner controls the merge queue.
-Integrate active PRs in increasing PR-number order; historical dormant drafts
-are not active tasks and must not be resumed without approval. If an older
-active PR is deferred or superseded, replan its integration with the owner
-rather than merging a lower application version later.
+The owner's primary account coordinates the publication queue and reviews the
+work. At most **one active PR introducing a new application version** may target
+`develop` at any time, including a newly opened draft PR and documentation-only
+changes. A second agent may continue local preparation, but must not open a
+second active versioned PR or assume its publication turn is free.
 
-Before a PR is ready to merge, refresh against the current `develop`, resolve
-overlaps without discarding either agent's work, regenerate its version stamp
-for its own actual PR number, recheck locale coverage and run the prescribed
-checks. If another PR merges first, repeat against the new base. After merge,
-verify the exact merge SHA, generated version and CI outcome; distinguish
-pending CI, device acceptance and release. Only the owner merges PRs.
+Before opening the next PR:
+
+1. Consult the current queue, the primary account's coordination, the actual
+   `develop` HEAD, open PRs, and the shared shift log when available.
+2. Verify that the previous active numbered PR is merged and that the required
+   CI checks for its **exact merge commit on develop** completed successfully.
+   Candidate PR CI is not a substitute for post-merge CI.
+3. If another agent already opened an active PR, any relevant PR/develop checks
+   are pending or failing, or conflicts remain, continue preparation locally.
+   Do not publish a second PR while waiting. Leave historical inactive drafts
+   untouched; do not close, resume, modify or count them as the active slot.
+4. Refresh the local branch against current `develop`, reconcile shared changes
+   without discarding either agent's work, and repeat the prescribed checks.
+   Only when the slot is clear may the assigned agent open its draft PR.
+   Use the actual assigned PR number for version metadata and generated CURRENT
+   handoff; never predict it (Issues share numbering). Do not alter versions
+   before opening the assigned PR.
+
+Before marking ready or merging, verify current base/head, prescribed checks
+and queue coordination again. Preserve the owner's merge authorization rules.
+After a merge, verify the exact merge SHA, generated version and successful
+post-merge CI before opening the next versioned PR. Distinguish pending CI,
+device acceptance and store release.
 
 ## 5. Telegram is optional notification transport
 
