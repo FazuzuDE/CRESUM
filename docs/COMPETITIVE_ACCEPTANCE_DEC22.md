@@ -1,0 +1,47 @@
+# CRESUM competitive follow-up — approved 2026-12-22
+
+Scope: the seven Roadmap proposals explicitly listed in each CRESUM competitor
+report (2026-12-20 and 2026-12-22), approved by the owner on 2026-12-22.
+Competitor plans and other ideas mentioned in the reports are not independent
+implementation commitments. Approval is not evidence that a feature shipped.
+
+| ID     | Priority | Requirement and acceptance boundary                                                                                                                                                                                                                                                          |
+| ------ | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| C20-01 | P0       | Rest alerts must not stop music or leave it quieter after the alert. Verify Spotify/Apple Music, Bluetooth and a locked/backgrounded phone; keep expiry and delivery correct.                                                                                                                |
+| C20-02 | P0       | Add regression cases to existing suites: library freeze, chart correctness and input controls, Live Activity cleanup, widget migration, and expired auth not blocking local workout/history. Use device checks where mocks cannot establish behavior.                                        |
+| C20-03 | P1       | Reuse the same weight/reps parsing, drafts, controls and validation across active Workout, Focus Mode, Program editor and adding from Library. Retain the approved Raw V11 sequence and controls; compare entry time and navigation on device.                                               |
+| C20-04 | P1       | Show prescribed rep range, previous result and actual reps as distinct values. Explain when to raise the weight without overwriting logged sets; test an 8–12 target with 10 actual reps.                                                                                                    |
+| C20-05 | P2       | HealthKit/Health Connect must show last status, data origin and actionable errors. Retry without duplicates; handle permission revocation and allow local logging while disconnected.                                                                                                        |
+| C20-06 | P2       | Use Health Connect for local Android integration; do not add legacy Google Fit API. Assess cloud Google Health separately, including data, permissions, policy and actual use cases.                                                                                                         |
+| C20-07 | P2       | Prepare public beta gates for TestFlight and Play testing: separate test data, backup/restore and migration checks, stable fallback tested with realistic history. Publishing or enrolling remains separately controlled.                                                                    |
+| C22-01 | P0       | Verify actual effects of saved timer, notification, sound and haptic choices after relaunch, update and theme changes, including permissions and denied settings. Do not equate switch state with device behavior.                                                                           |
+| C22-02 | P1       | After a modified workout, offer update entire program, update only load and reps, or keep program unchanged. Commit the actual workout in all three cases. Load/reps-only preserves exercises, ordering and set counts, including omitted work. Match by stable identity, not display index. |
+| C22-03 | P1       | Audit paired dumbbells end-to-end: identify per-dumbbell/per-side/total semantics and verify volume, records, CSV import/export and history. Do not silently reinterpret old entries.                                                                                                        |
+| C22-04 | P1       | Explain progression and cap it to available equipment steps; account for failed sets, RIR and intra-session fatigue. Allow decline, never silently change prior results or claim unsupported precision.                                                                                      |
+| C22-05 | P1       | Extend formatted exercise notes with safe clickable video/other links. A link is explicit and optional; no automatic playback, embedding or remote fetch. Test invalid URLs, persistence and existing note compatibility.                                                                    |
+| C22-06 | P2       | Extend the private photo diary to a group per measurement/day, with named views, same-view comparison, and independent deletion. Preserve single-photo compatibility and private defaults.                                                                                                   |
+| C22-07 | P3       | Research Garmin pairing/APIs, constraints, and realistic strength-workout exchange. Output a feasibility decision; do not start a dedicated watch client on this approval.                                                                                                                   |
+
+## Sequence and evidence
+
+1. Strengthen current Core quality and the settings/notification regression
+   matrix. Add cases to existing suites rather than adding a second QA system.
+2. Finish the approved Raw V11 input sequence, then implement the program
+   update choices and prescribed-vs-actual display. Audit load semantics
+   before relying on them for progression; keep notes independent.
+3. Extend health, photo-diary and beta workstreams using their existing
+   privacy, backup and migration contracts. Garmin remains discovery.
+4. Link this checklist from Roadmap and Decision Log. Update it only with
+   verified evidence (tests, actual device acceptance, merged PRs or releases).
+
+### Physical-device P0 gate
+
+Run on iOS and Android (including supported builds with native rest display).
+Use the same rest set with silence, active audio, Bluetooth and locked screen;
+then disable sound/notifications, relaunch, switch theme, and repeat. Check
+that unrelated playback volume and route recover, that only the allowed
+alerts occur, and that extending/skipping/finishing removes stale timer UI.
+Verify a safe theme switch, update with retained preferences and widget
+layout, expired auth with readable local history, and actual notifications
+when OS permission changes. Record OS, build, audio app, route and result;
+a mocked test does not close this gate.

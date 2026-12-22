@@ -1,5 +1,12 @@
 # CRESUM Decision Log
 
+## 2026-12-22 — Competitive follow-up
+
+The owner approved all 14 explicit Roadmap proposals from the December 20 and
+22 competitor reports. Record approvals in the [acceptance checklist](COMPETITIVE_ACCEPTANCE_DEC22.md),
+keep the Raw V11 implementation sequence and distinguish product changes,
+physical-device verification and research. Garmin approval covers research only.
+
 ## 2026-12-21 — Raw V11 precision steps and plate views
 
 Use the same decimal adjustment function for Raw wheel rows, the preview

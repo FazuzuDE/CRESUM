@@ -271,6 +271,7 @@ export function useRestNotifications(locale: AppLocale, unit: WeightUnit) {
       sync(
         previous === undefined ||
           previous?.id !== session?.id ||
+          previous?.finishedAt !== session?.finishedAt ||
           previous?.restEndsAt !== session?.restEndsAt,
       );
     },

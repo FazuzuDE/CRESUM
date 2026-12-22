@@ -1,5 +1,12 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-22 — Competitive follow-up
+
+The owner approved all 14 Roadmap proposals from the December 20 and 22
+competitor reports. Keep Raw V11 sequencing and implement the additional
+acceptance criteria in their existing workstreams. See the [priority and
+acceptance checklist](COMPETITIVE_ACCEPTANCE_DEC22.md). Approved is not shipped.
+
 ## 2026-12-21 — Raw V11 precision steps and plate views
 
 Continue #583 with the precise fixed step, illustrated examples, both

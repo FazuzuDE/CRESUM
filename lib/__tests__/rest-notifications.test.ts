@@ -133,3 +133,40 @@ it('reconciles a restored workout deadline and a committed skip across restarts'
     (await new WorkoutRepository(storage).load()).activeWorkout?.restEndsAt,
   ).toBeUndefined();
 });
+
+it('cancels a retained native alert when permission is revoked after app restart', async () => {
+  const native = port();
+  const rest = { id: 'session', restEndsAt: 30_000 };
+  const id = REST_NOTIFICATION_PREFIX + rest.id + '.30000';
+  await new RestNotifications(native, () => 5_000).reconcile(
+    rest,
+    'Rest complete',
+    true,
+  );
+  expect(native.scheduled.get(id)).toBe('Rest complete');
+
+  const reopened = new RestNotifications(native, () => 10_000);
+  await reopened.reconcile(rest, 'Rest complete', false);
+  expect(native.cancel).toHaveBeenCalledWith(id);
+  expect([...native.scheduled.keys()]).toEqual(['unrelated']);
+
+  await reopened.reconcile(rest, 'Rest complete', true);
+  await reopened.reconcile(rest, 'Rest complete', true);
+  expect(native.schedule).toHaveBeenCalledTimes(2);
+  expect(native.scheduled.get(id)).toBe('Rest complete');
+});
+
+it('cancels a rest alert for a finished workout even if its old deadline is still present', async () => {
+  const native = port();
+  const sync = new RestNotifications(native, () => 5_000);
+  const rest = { id: 'session', restEndsAt: 30_000 };
+
+  await sync.reconcile(rest, 'Rest complete', true);
+  expect(native.scheduled.size).toBe(2);
+
+  const finished = { ...rest, finishedAt: 4_000 };
+  await sync.reconcile(finished, 'Rest complete', true);
+  await sync.reconcile(finished, 'Rest complete', true);
+  expect(native.schedule).toHaveBeenCalledTimes(1);
+  expect([...native.scheduled.keys()]).toEqual(['unrelated']);
+});

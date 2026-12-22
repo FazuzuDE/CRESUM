@@ -1,7 +1,10 @@
 import type { WorkoutSession } from './workout-model';
 
 export const REST_NOTIFICATION_PREFIX = 'cresum.rest.';
-export type RestDeadline = Pick<WorkoutSession, 'id' | 'restEndsAt'>;
+export type RestDeadline = Pick<
+  WorkoutSession,
+  'id' | 'restEndsAt' | 'finishedAt'
+>;
 
 type ScheduledRest = { identifier: string; title?: string | null };
 type NotificationPort = {
@@ -34,7 +37,11 @@ export class RestNotifications {
         if (revision !== this.revision) return;
         const deadline = rest?.restEndsAt;
         const identifier =
-          allowed && rest && deadline !== undefined && deadline > this.clock()
+          allowed &&
+          rest &&
+          rest.finishedAt === undefined &&
+          deadline !== undefined &&
+          deadline > this.clock()
             ? REST_NOTIFICATION_PREFIX + rest.id + '.' + deadline
             : undefined;
         const retained = scheduled.some(
