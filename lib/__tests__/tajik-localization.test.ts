@@ -131,3 +131,15 @@ it('retains decimal comma and Cyrillic dates when device ICU omits Tajik', () =>
     dateSpy.mockRestore();
   }
 });
+
+it.each([
+  ['da', 'T-bar-romaskine med bryststøtte'],
+  ['mk', 'Т бар машина со потпора'],
+] as const)(
+  'preserves the first T-bar search result in %s',
+  (locale, query) => {
+    expect(searchLocalizedExercises({ query }, locale)[0]?.id).toBe(
+      'chest-supported-t-bar-row',
+    );
+  },
+);

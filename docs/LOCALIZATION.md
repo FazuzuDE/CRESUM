@@ -1463,7 +1463,9 @@ and independent linguistic acceptance remain separate from automated validation.
 The Cyrillic Tajik package uses `tg` and resolves Tajikistan’s `tg-TJ` and
 `tg-Cyrl-TJ` settings without covering non-Cyrillic script choices. The catalog
 includes the interface, exercise technique, iOS camera permission, and
-search aliases for exercises, equipment, attachments, and muscles.
+search aliases for exercises, equipment, attachments, and muscles. Tajik
+fuzzy matching is scoped to the Tajik UI; exact Tajik matches remain available
+in other interfaces without displacing already scored exercise results.
 
 Numbers use a decimal comma. Tajik cardinal selection follows [Unicode
 CLDR](https://www.unicode.org/cldr/charts/50/supplemental/language_plural_rules.html#tg);
