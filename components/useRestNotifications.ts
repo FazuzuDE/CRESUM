@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { AppState, Platform } from 'react-native';
+import { loadRestNotifications } from '@/lib/load-rest-notifications';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { workoutExerciseLabel } from '@/lib/i18n/catalog';
 import { createTranslator } from '@/lib/i18n/engine';
@@ -27,7 +28,7 @@ let loading: Promise<Notifications> | undefined;
 let scheduler: RestNotifications | undefined;
 
 function getNativeNotifications() {
-  loading ??= import('expo-notifications').then((api) => {
+  loading ??= loadRestNotifications().then((api) => {
     api.setNotificationHandler({
       handleNotification: async ({ request }) => {
         const show = !request.identifier.startsWith(REST_NOTIFICATION_PREFIX);
