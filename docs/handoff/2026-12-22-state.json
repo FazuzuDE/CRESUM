@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-22T00:55:00+01:00",
+  "timezone": "Europe/Berlin",
+  "kind": "dated-handoff-not-live-status",
+  "repository": "FazuzuDE/CRESUM",
+  "integration_branch": "develop",
+  "develop": {
+    "sha": "bb5c59f4abc8ae3d3d14ada2b52990ae922eb824",
+    "version": "0.5.86",
+    "latest_merged_pr": 586,
+    "post_merge_ci_run": 50929793826,
+    "post_merge_ci_status": "in_progress",
+    "jest_tests": null,
+    "distinct_languages": 64,
+    "locale_picker_variants": 67,
+    "latest_merged_locale_pr": 586
+  },
+  "open_prs": [
+    {
+      "number": 17,
+      "draft": true,
+      "status": "historical_open_do_not_resume_without_confirmation"
+    },
+    {
+      "number": 67,
+      "draft": true,
+      "status": "historical_open_do_not_resume_without_confirmation"
+    }
+  ],
+  "next_checks": {
+    "raw_v11": "compare with the approved prototype on a physical iPhone",
+    "localization": "verify the post-merge CI for PR 586; Tajik is next"
+  },
+  "not_established_by_this_snapshot": [
+    "store availability",
+    "physical-device acceptance of Raw V11",
+    "access to private references or unpublished working files",
+    "authority to merge or publish"
+  ],
+  "raw_v11": {
+    "approved_reference": "prototypes/sets-v11/index.html",
+    "merged_prs": [578, 580, 582, 583, 585],
+    "latest_merged_design_pr": 585,
+    "physical_device_acceptance": "open",
+    "implementation_gaps_from_code_comparison": [
+      "increment-mode Add caption after the first weight",
+      "sheet tracking before gesture release"
+    ],
+    "planned_remaining": [
+      "compact set editor",
+      "separate warm-up and working-set rest controls",
+      "input feedback options",
+      "remaining sheet and list gestures",
+      "physical iOS and Android acceptance"
+    ]
+  }
+}
