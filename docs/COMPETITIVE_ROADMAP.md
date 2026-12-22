@@ -1,5 +1,12 @@
 # Competitive development specification — approved 2026-11-26
 
+## Follow-up — approved 2026-12-22
+
+The [December 20 and 22 acceptance checklist](COMPETITIVE_ACCEPTANCE_DEC22.md)
+extends the existing P0–P3 workstreams. Preserve existing Core, device, CI and
+release gates; do not duplicate implementations or treat competitor feature
+announcements as separately approved CRESUM work.
+
 ## Follow-up — approved 2026-12-16
 
 Extend existing workstreams; preserve Core gates. These are approved
