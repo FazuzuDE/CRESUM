@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-22T22:52:45+01:00",
+  "timezone": "Europe/Berlin",
+  "kind": "dated-handoff-not-live-status",
+  "repository": "FazuzuDE/CRESUM",
+  "integration_branch": "develop",
+  "develop": {
+    "sha": "ba8c90edfc09c9013ab03c98902b36041c267c93",
+    "version": "0.5.91",
+    "latest_merged_pr": 591,
+    "post_merge_ci_run": 51179282594,
+    "post_merge_ci_status": "in_progress",
+    "distinct_languages": 65,
+    "locale_picker_variants": 68,
+    "latest_merged_locale_pr": 588
+  },
+  "open_prs": [
+    {
+      "number": 17,
+      "draft": true,
+      "status": "historical_open_do_not_resume_without_confirmation"
+    },
+    {
+      "number": 67,
+      "draft": true,
+      "status": "historical_open_do_not_resume_without_confirmation"
+    }
+  ],
+  "next_checks": {
+    "raw_v11": "compare the add-increment caption and touch-tracking sheet with the approved prototype on a physical iPhone",
+    "localization": "Turkmen is not merged; obtain and verify the existing draft before continuing",
+    "competitive_core": "verify expired auth with readable local history and rejection of a stale cloud response"
+  },
+  "competitive_follow_up": {
+    "approved_requirements_doc": "docs/COMPETITIVE_ACCEPTANCE_DEC22.md",
+    "merged_regression_prs": [589, 590],
+    "physical_device_acceptance": "open"
+  },
+  "raw_v11": {
+    "approved_reference": "prototypes/sets-v11/index.html",
+    "latest_merged_design_pr": 585,
+    "physical_device_acceptance": "open"
+  },
+  "not_established_by_this_snapshot": [
+    "store availability",
+    "physical-device acceptance of Raw V11 or notification and widget changes",
+    "access to private references or unpublished working files",
+    "authority to merge or publish"
+  ],
+  "last_green_develop_ci": {
+    "pull_request": 590,
+    "sha": "5f97e91888822a35d17fb30edd8804f59070d972",
+    "run": 51143252454
+  }
+}

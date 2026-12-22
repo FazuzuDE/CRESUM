@@ -26,7 +26,53 @@ function pullRequestFromVersion(version) {
 
 const handoffDoc = 'docs/handoff/CURRENT.md';
 
-function renderCurrentHandoff({ displayVersion, pullRequest }) {
+function currentLocaleCounts(root) {
+  const ts = require('typescript');
+  const registryPath = path.join(root, 'lib/i18n/registry.ts');
+  const source = ts.createSourceFile(
+    registryPath,
+    fs.readFileSync(registryPath, 'utf8'),
+    ts.ScriptTarget.Latest,
+    true,
+  );
+  for (const statement of source.statements) {
+    if (!ts.isVariableStatement(statement)) continue;
+    const declaration = statement.declarationList.declarations.find(
+      ({ name }) => ts.isIdentifier(name) && name.text === 'localeRegistry',
+    );
+    if (!declaration) continue;
+    let registry = declaration.initializer;
+    while (
+      registry &&
+      (ts.isAsExpression(registry) ||
+        ts.isSatisfiesExpression(registry) ||
+        ts.isParenthesizedExpression(registry))
+    )
+      registry = registry.expression;
+    if (!registry || !ts.isObjectLiteralExpression(registry)) break;
+    const codes = registry.properties.map((property) => {
+      if (
+        !ts.isPropertyAssignment(property) ||
+        (!ts.isIdentifier(property.name) && !ts.isStringLiteral(property.name))
+      )
+        throw Error('Use explicit localeRegistry keys for handoff counts');
+      return property.name.text;
+    });
+    if (
+      !codes.length ||
+      new Set(codes).size !== codes.length ||
+      codes.some((code) => !/^[a-z]{2,3}(?:-[a-zA-Z0-9]{2,8})*$/.test(code))
+    )
+      throw Error('Invalid localeRegistry keys for handoff counts');
+    return {
+      languages: new Set(codes.map((code) => code.split('-')[0])).size,
+      pickerVariants: codes.length,
+    };
+  }
+  throw Error('Missing explicit localeRegistry for handoff counts');
+}
+
+function renderCurrentHandoff({ displayVersion, pullRequest }, localeCounts) {
   return [
     '# Текущая версия CRESUM',
     '',
@@ -34,8 +80,11 @@ function renderCurrentHandoff({ displayVersion, pullRequest }) {
     '',
     `Версия в этой ветке: **${displayVersion}** · [PR #${pullRequest}](https://github.com/FazuzuDE/CRESUM/pull/${pullRequest}).`,
     '',
+    `Реестр в этой ветке: **${localeCounts.languages}** языков, **${localeCounts.pickerVariants}** вариантов в меню, без пункта «Системный». Это покрытие кода, не выпуск в магазинах.`,
+    '',
     'Номер не подтверждает прохождение CI, слияние или публикацию в App Store и Google Play. Проверяйте эти статусы отдельно.',
     '',
+    '- [CI ветки develop](https://github.com/FazuzuDE/CRESUM/actions/workflows/ci.yml?query=branch%3Adevelop): сверить точный SHA слияния.',
     '- [Начать работу](../START_HERE.md)',
     '- [Правила для агента](../../AGENTS.md)',
     '- [Дорожная карта](../ROADMAP.md)',
@@ -61,7 +110,7 @@ function syncProjectVersion(root, pullRequest, checkOnly = false) {
     app.expo.version,
   ];
   const handoffPath = path.join(root, handoffDoc);
-  const handoff = renderCurrentHandoff(result);
+  const handoff = renderCurrentHandoff(result, currentLocaleCounts(root));
   if (checkOnly) {
     if (values.some((value) => value !== result.version))
       throw Error(

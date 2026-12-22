@@ -1,4 +1,10 @@
-import { mkdtempSync, readFileSync, writeFileSync, rmSync } from 'node:fs';
+import {
+  mkdirSync,
+  mkdtempSync,
+  readFileSync,
+  writeFileSync,
+  rmSync,
+} from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { execFileSync, spawnSync } from 'node:child_process';
@@ -63,6 +69,14 @@ it('synchronizes metadata and rejects stale versions in a PR check without writi
         android: { package: 'com.fitflow.app' },
       },
     });
+    const registryDir = join(root, 'lib/i18n');
+    mkdirSync(registryDir, { recursive: true });
+    const registry = join(registryDir, 'registry.ts');
+    const initialRegistry = `export const localeRegistry = {
+      en: {}, 'pt-BR': {}, 'pt-PT': {}, 'sr-Cyrl': {}, 'sr-Latn': {}
+    } as const satisfies Record<string, object>;`;
+    const initialCodes = initialRegistry + '\n';
+    writeFileSync(registry, initialCodes);
     const before = ['package.json', 'package-lock.json', 'app.json'].map((f) =>
       readFileSync(join(root, f), 'utf8'),
     );
@@ -90,6 +104,18 @@ it('synchronizes metadata and rejects stale versions in a PR check without writi
     const original = readFileSync(handoff, 'utf8');
     expect(original).toContain('**0.1.05**');
     expect(original).toContain('/pull/105');
+    expect(original).toContain('**3** языков, **5** вариантов');
+    writeFileSync(registry, initialCodes.replace('en: {}', 'en: {}, tk: {}'));
+    expect(() => syncProjectVersion(root, 105, true)).toThrow(/handoff/i);
+    expect(readFileSync(handoff, 'utf8')).toBe(original);
+    syncProjectVersion(root, 105);
+    expect(readFileSync(handoff, 'utf8')).toContain(
+      '**4** языков, **6** вариантов',
+    );
+    writeFileSync(registry, 'export const localeRegistry = { ...other };');
+    expect(() => syncProjectVersion(root, 105, true)).toThrow(/explicit/i);
+    writeFileSync(registry, initialCodes);
+
     writeFileSync(handoff, original.replace('0.1.05', '0.1.06'));
     expect(() => syncProjectVersion(root, 105, true)).toThrow(/handoff/i);
     expect(readFileSync(handoff, 'utf8')).toContain('**0.1.06**');

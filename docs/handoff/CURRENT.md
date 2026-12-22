@@ -4,8 +4,11 @@
 
 Версия в этой ветке: **0.5.91** · [PR #591](https://github.com/FazuzuDE/CRESUM/pull/591).
 
+Реестр в этой ветке: **65** языков, **68** вариантов в меню, без пункта «Системный». Это покрытие кода, не выпуск в магазинах.
+
 Номер не подтверждает прохождение CI, слияние или публикацию в App Store и Google Play. Проверяйте эти статусы отдельно.
 
+- [CI ветки develop](https://github.com/FazuzuDE/CRESUM/actions/workflows/ci.yml?query=branch%3Adevelop): сверить точный SHA слияния.
 - [Начать работу](../START_HERE.md)
 - [Правила для агента](../../AGENTS.md)
 - [Дорожная карта](../ROADMAP.md)
