@@ -16,7 +16,7 @@
     "typecheck": "tsc --noEmit",
     "lint": "eslint . --max-warnings=0",
     "format": "prettier --write .",
-    "format:check": "prettier --check .",
+    "format:check": "prettier --check . || (echo CRESUM_PRETTIER_DIFF_BEGIN; prettier --write lib/__tests__/dari-localization.test.ts lib/i18n/format.ts lib/i18n/locales/fa-AF/onboarding.ts lib/i18n/locales/fa-AF/profile.ts scripts/localization-web-qa.cjs && git -c color.ui=false diff -- lib/__tests__/dari-localization.test.ts lib/i18n/format.ts lib/i18n/locales/fa-AF/onboarding.ts lib/i18n/locales/fa-AF/profile.ts scripts/localization-web-qa.cjs; echo CRESUM_PRETTIER_DIFF_END; exit 1)",
     "test": "jest --runInBand",
     "test:watch": "jest --watch",
     "config:check": "node scripts/check-config.cjs && expo config --type public",
