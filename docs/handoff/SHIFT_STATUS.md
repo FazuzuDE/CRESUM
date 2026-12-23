@@ -19,6 +19,9 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   narrow browser QA cases (320/390 px, normal/expanded). All passed on the
   verified functional candidate. Native/fluent acceptance remains pending;
   release flag remains false.
-- Next: verify current publication lane, open a single draft PR, stamp its actual
-  assigned number, run exact remote CI and verify before merge. Do not infer
-  merge or release from this dated checkpoint.
+- Publication: [draft PR #594](https://github.com/FazuzuDE/CRESUM/pull/594),
+  version 0.5.94 assigned from its actual PR number. Current fresh local Expo
+  dependency request timed out through the proxy; earlier identical base and
+  candidate preflight passed. Next: verify the exact stamped PR head and remote
+  CI before marking ready or merging, then verify the exact develop merge CI.
+  Do not infer merge or release from this dated checkpoint.
