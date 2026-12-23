@@ -107,8 +107,7 @@ export default {
   },
   'onboarding.frequencyHelp':
     'فقط تعداد جلسات پیشنهادی برای این هدف و سطح تجربه برنامهٔ بررسی‌شده دارد. برای تعداد جلسات دیگر، برنامه را دستی تنظیم کنید.',
-  'onboarding.sessionDay':
-    'جلسهٔ {{index, number}} · روز هفتهٔ برنامه (۱ تا ۷)',
+  'onboarding.sessionDay': 'جلسهٔ {{index, number}} · روز هفتهٔ برنامه (۱ تا ۷)',
   'onboarding.sessionDayLabel': 'روز هفتهٔ برنامه برای جلسهٔ {{index, number}}',
   'onboarding.reduced': 'جلسهٔ اول: ۱ ست برای هر حرکت',
   'onboarding.reduce':

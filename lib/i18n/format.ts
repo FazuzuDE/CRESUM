@@ -92,7 +92,12 @@ import {
 export function displayNumberingSystem(locale: AppLocale) {
   if (locale === 'ar') return 'arab';
   if (locale === 'he') return 'latn';
-  if (locale === 'ur' || locale === 'fa' || locale === 'ps' || locale === 'fa-AF')
+  if (
+    locale === 'ur' ||
+    locale === 'fa' ||
+    locale === 'ps' ||
+    locale === 'fa-AF'
+  )
     return 'arabext';
   if (locale === 'ne') return 'deva';
   if (locale === 'am') return 'latn';

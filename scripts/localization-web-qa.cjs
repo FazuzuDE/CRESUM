@@ -362,9 +362,14 @@ async function main() {
           bulgarian;
         const hebrew = locale === 'he';
         const persian = locale === 'fa' || locale === 'fa-AF';
-        const verifyRtlRoundTrip = ['te', 'ta', 'ur', 'he', 'fa', 'fa-AF'].includes(
-          locale,
-        );
+        const verifyRtlRoundTrip = [
+          'te',
+          'ta',
+          'ur',
+          'he',
+          'fa',
+          'fa-AF',
+        ].includes(locale);
         const offlineWorkout =
           (verifyRtlRoundTrip && locale !== 'ur') || taiwan || regionalLocale;
         const context = await browser.newContext({

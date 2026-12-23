@@ -26,9 +26,9 @@ it('selects Afghan Dari without replacing Iranian Persian', () => {
     expect(resolveLocale('system', [tag, 'en'])).toBe('fa');
   expect(resolveLocale('fa-AF', ['fa-IR'])).toBe('fa-AF');
   expect(localeRegistry['fa-AF'].direction).toBe('rtl');
-  expect(catalogs['fa-AF']['catalog.exercise.upright-stationary-bike']).toContain(
-    'بایسکل',
-  );
+  expect(
+    catalogs['fa-AF']['catalog.exercise.upright-stationary-bike'],
+  ).toContain('بایسکل');
 });
 
 it('formats Afghan Persian digits with the Gregorian calendar', () => {
@@ -137,7 +137,12 @@ it.each(['۱۲٫۵', '12,5', '12.5'])(
     const updated = applyQuickSets(session, session.id, target.id, [
       { id: target.sets[0].id, values },
     ]);
-    const completed = toggleSet(updated, 0, 0, session.startedAt + 1_000).session;
+    const completed = toggleSet(
+      updated,
+      0,
+      0,
+      session.startedAt + 1_000,
+    ).session;
     const history = newestFirstHistory([
       finishWorkout(completed, session.startedAt + 2_000),
     ]);
@@ -145,6 +150,8 @@ it.each(['۱۲٫۵', '12,5', '12.5'])(
       weight: '12.5',
       reps: '8',
     });
-    expect(parseQuickSets('۱۲٫٫۵ kg ۸', target, 'fa-AF', kg, 1)).toBeUndefined();
+    expect(
+      parseQuickSets('۱۲٫٫۵ kg ۸', target, 'fa-AF', kg, 1),
+    ).toBeUndefined();
   },
 );
