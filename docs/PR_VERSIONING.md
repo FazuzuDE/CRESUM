@@ -25,7 +25,14 @@ counters. Release/store publication remains a separate workflow.
    before opening a PR. If the unchanged base fails, fix the SDK compatibility
    mismatch in a separate maintenance PR before publishing feature work. Limit
    upgrades to versions Expo expects for the installed SDK; do not install
-   unrelated updates or bypass the gate.
+   unrelated updates or bypass the gate. For the public-develop CI optimization
+   and subsequent localization PRs, the owner also permits fast targeted local
+   checks followed by the full online Expo check in GitHub draft CI. Document
+   any unavailable local network/dependency checks in the draft; do not mark it
+   ready or merge until the actual versioned head passes every required check,
+   including the fresh online Expo check. A successful prior run or an offline
+   check is not a substitute. Keep the one-active-PR queue and exact successful
+   previous develop CI requirement.
 3. Open a draft PR and obtain its actual number. Do not predict the next number:
    GitHub shares the issue/PR number sequence.
 4. Run `npm run version:pr -- <actual-number>`. Commit package.json,
