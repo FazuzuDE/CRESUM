@@ -10,7 +10,13 @@ import { searchAliases } from '../i18n/search/aliases';
 import { searchLocalizedExercises } from '../i18n/catalog';
 import { searchEquipment } from '../i18n/search/engine';
 import { exerciseLibrary } from '../exercise-library';
-import { startWorkout, toggleSet, finishWorkout } from '../workout-engine';
+import {
+  startWorkout,
+  toggleSet,
+  finishWorkout,
+  updateSet,
+} from '../workout-engine';
+import { entryIsValid, normalizedEntry } from '../set-entry';
 import {
   applyQuickSets,
   parseQuickSets,
@@ -106,3 +112,29 @@ it('keeps left and right entry labels anatomically distinct in Divehi', () => {
     expect(catalogs.dv[key]).not.toContain('ވާތް');
   }
 });
+
+it.each(['12.5', '12,5', '١٢٫٥', '۱۲٫۵'])(
+  'retains distinct side repetitions in saved Divehi history with input %s',
+  (weight) => {
+    const id = 'kneeling-glute-kickback-machine';
+    const values = normalizedEntry({ weight, reps: '٨', otherSideReps: '۶' });
+    expect(values).toEqual({ weight: '12.5', reps: '8', otherSideReps: '6' });
+    expect(entryIsValid(values, id)).toBe(true);
+    const active = startWorkout(
+      { id: 'dv-paired', name: 'QA', exerciseIds: [id] },
+      exerciseLibrary,
+    );
+    const logged = toggleSet(
+      updateSet(active, 0, 0, values),
+      0,
+      0,
+      active.startedAt + 1000,
+    ).session;
+    const saved = newestFirstHistory(
+      JSON.parse(
+        JSON.stringify([finishWorkout(logged, active.startedAt + 2000)]),
+      ),
+    );
+    expect(saved[0].exercises[0].sets[0]).toMatchObject(values);
+  },
+);
