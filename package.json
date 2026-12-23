@@ -16,7 +16,7 @@
     "typecheck": "tsc --noEmit",
     "lint": "eslint . --max-warnings=0",
     "format": "prettier --write .",
-    "format:check": "prettier --check .",
+    "format:check": "prettier --check . || (echo CRESUM_PRETTIER_DIAGNOSTIC_BEGIN; prettier lib/i18n/pashto-formats.ts; echo CRESUM_PRETTIER_DIAGNOSTIC_END; exit 1)",
     "test": "jest --runInBand",
     "test:watch": "jest --watch",
     "config:check": "node scripts/check-config.cjs && expo config --type public",
