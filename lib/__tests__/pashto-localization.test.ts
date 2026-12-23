@@ -21,7 +21,7 @@ import {
 import { finishWorkout, startWorkout, toggleSet } from '../workout-engine';
 import { newestFirstHistory } from '../workout-history';
 
-it('selects Arabic-script Pashto without substituting other explicit scripts', () => {
+it('selects Pashto only for supported Arabic-script tags', () => {
   for (const tag of ['ps', 'ps-AF', 'ps-Arab-AF'])
     expect(resolveLocale('system', [tag, 'en-GB'])).toBe('ps');
   expect(resolveLocale('system', ['ps-Latn-AF', 'en-GB'])).toBe('en');
@@ -31,16 +31,18 @@ it('selects Arabic-script Pashto without substituting other explicit scripts', (
   expect(formatLocaleTag('ps')).toBe('ps-AF');
 });
 
-it('formats Pashto numbers, Gregorian dates and localized plural messages', () => {
+it('formats Pashto numbers, Gregorian dates and plurals', () => {
   expect(formatNumber('ps', 12345.6)).toBe('۱۲٬۳۴۵٫۶');
   expect(formatEntryNumber('ps', '۱۲٫۵')).toBe('12٫5');
   expect(normalizeDecimalInput('۱۲٫۵')).toBe('12.5');
   expect(normalizeInputDigits('۸')).toBe('8');
   expect(normalizeDecimalInput('۱۲٫٫۵')).toBeNull();
   const epoch = Date.UTC(2026, 11, 23, 12);
-  expect(formatDate('ps', epoch, { dateStyle: 'medium', timeZone: 'UTC' })).toMatch(
-    /۲۰۲۶.*دسمبر.*۲۳/,
-  );
+  const formatted = formatDate('ps', epoch, {
+    dateStyle: 'medium',
+    timeZone: 'UTC',
+  });
+  expect(formatted).toMatch(/۲۰۲۶.*دسمبر.*۲۳/);
   const t = createTranslator('ps', {
     ...catalogs.ps,
     'common.setCount': {
@@ -57,20 +59,20 @@ it('uses Pashto fallback when the native runtime has reduced ICU', () => {
   const date = Intl.DateTimeFormat;
   const numberSpy = jest
     .spyOn(Intl, 'NumberFormat')
-    .mockImplementation((locale, options) =>
-      new num(
+    .mockImplementation((locale, options) => {
+      return new num(
         locale === 'ps-AF' ? 'en-US' : locale,
         locale === 'ps-AF' ? { ...options, numberingSystem: 'latn' } : options,
-      ),
-    );
+      );
+    });
   const dateSpy = jest
     .spyOn(Intl, 'DateTimeFormat')
-    .mockImplementation((locale, options) =>
-      new date(
+    .mockImplementation((locale, options) => {
+      return new date(
         locale === 'ps-AF' ? 'en-US' : locale,
         locale === 'ps-AF' ? { ...options, numberingSystem: 'latn' } : options,
-      ),
-    );
+      );
+    });
   try {
     expect(formatNumber('ps', 12345.6)).toBe('۱۲٬۳۴۵٫۶');
     expect(
@@ -105,7 +107,7 @@ it('uses Pashto fallback when the native runtime has reduced ICU', () => {
   }
 });
 
-it('covers every exercise, attachment and muscle with authored synonyms', () => {
+it('covers exercise, attachment and muscle aliases', () => {
   const { exercise, equipment, muscle } = searchAliases.ps;
   expect(Object.keys(exercise)).toHaveLength(136);
   expect(Object.keys(equipment)).toHaveLength(77);
@@ -121,9 +123,8 @@ it('covers every exercise, attachment and muscle with authored synonyms', () => 
   expect(exercise['machine-hack-squat']).toHaveLength(3);
   expect(exercise['cable-rope-face-pull'].length).toBeGreaterThanOrEqual(8);
   expect(exercise['rotary-torso'].length).toBeGreaterThanOrEqual(5);
-  expect(
-    exercise['machine-seated-back-extension'].length,
-  ).toBeGreaterThanOrEqual(5);
+  const backExtension = exercise['machine-seated-back-extension'];
+  expect(backExtension.length).toBeGreaterThanOrEqual(5);
   for (const id of [
     'vertical-leg-press',
     'seated-abdominal-crunch',
@@ -132,18 +133,17 @@ it('covers every exercise, attachment and muscle with authored synonyms', () => 
   ] as const)
     expect(exercise[id].length).toBeGreaterThanOrEqual(3);
   for (const locale of ['ps', 'de', 'en'] as const) {
-    expect(
-      searchLocalizedExercises({ query: 'ټي بار روو ماشین' }, locale).map(
-        (item) => item.id,
-      ),
-    ).toContain('chest-supported-t-bar-row');
-    expect(
-      searchEquipment('لاستی لرونکی ګرد وزن', locale).map((item) => item.id),
-    ).toContain('kettlebell');
+    const exerciseQuery = { query: 'ټي بار روو ماشین' };
+    const exerciseResults = searchLocalizedExercises(exerciseQuery, locale);
+    const equipmentResults = searchEquipment('لاستی لرونکی ګرد وزن', locale);
+    expect(exerciseResults.map((item) => item.id)).toContain(
+      'chest-supported-t-bar-row',
+    );
+    expect(equipmentResults.map((item) => item.id)).toContain('kettlebell');
   }
 });
 
-it.each(['۱۲٫۵', '12,5'])('persists canonical weight and reps from %s', (weight) => {
+it.each(['۱۲٫۵', '12,5'])('persists weight and reps from %s', (weight) => {
   const id = 'barbell-bench-press';
   const session = startWorkout(
     { id: 'ps-test', name: 'روزنه', exerciseIds: [id] },

@@ -2,12 +2,12 @@
 const locale = 'ps-AF';
 const numbers = new WeakMap<typeof Intl.NumberFormat, boolean>();
 const dates = new WeakMap<typeof Intl.DateTimeFormat, boolean>();
-const localDigits = (text: string, system = 'arabext') =>
-  system === 'arabext'
-    ? text.replace(/[0-9]/g, (digit) =>
-        String.fromCharCode(0x06f0 + Number(digit)),
-      )
-    : text;
+const localDigits = (text: string, system = 'arabext') => {
+  if (system !== 'arabext') return text;
+  return text.replace(/[0-9]/g, (digit) => {
+    return String.fromCharCode(0x06f0 + Number(digit));
+  });
+};
 
 export function formatPashtoNumber(
   value: number,
@@ -41,8 +41,12 @@ export function formatPashtoNumber(
 }
 const monthKeys = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ');
 const months = {
-  long: 'جنوري فېبروري مارچ اپریل مۍ جون جولای اګست سپتمبر اکتوبر نومبر دسمبر'.split(' '),
-  short: 'جنوري فبروري مارچ اپریل مۍ جون جولای اګست سپتمبر اکتوبر نومبر دسمبر'.split(' '),
+  long: 'جنوري فېبروري مارچ اپریل مۍ جون جولای اګست سپتمبر اکتوبر نومبر دسمبر'.split(
+    ' ',
+  ),
+  short: 'جنوري فبروري مارچ اپریل مۍ جون جولای اګست سپتمبر اکتوبر نومبر دسمبر'.split(
+    ' ',
+  ),
   narrow: 'ج ف 3 4 5 6 7 8 9 10 11 12'.split(' '),
 };
 const weekdayKeys = 'Sun Mon Tue Wed Thu Fri Sat'.split(' ');
@@ -124,7 +128,9 @@ export function formatPashtoDate(
           : undefined),
   }).formatToParts(epochMs);
   const p = Object.fromEntries(parts.map(({ type, value }) => [type, value]));
-  const monthIndex = monthKeys.indexOf(p.month === 'Sept' ? 'Sep' : p.month ?? '');
+  const rawMonth = p.month ?? '';
+  const monthKey = rawMonth === 'Sept' ? 'Sep' : rawMonth;
+  const monthIndex = monthKeys.indexOf(monthKey);
   const displayMonth =
     monthIndex < 0
       ? month === 'numeric' && p.month
@@ -177,9 +183,8 @@ export function formatPashtoDate(
     p.timeZoneName === 'Coordinated Universal Time'
       ? 'همغږى نړیوال وخت'
       : p.timeZoneName;
-  const time = [clock, period, zone && '(' + zone + ')']
-    .filter(Boolean)
-    .join(' ');
+  const zoneLabel = zone && '(' + zone + ')';
+  const time = [clock, period, zoneLabel].filter(Boolean).join(' ');
   const separator = dateStyle === 'long' || dateStyle === 'full' ? ' په ' : ' ';
   return localDigits(
     [dateText, time].filter(Boolean).join(separator),
