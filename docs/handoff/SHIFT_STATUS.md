@@ -25,3 +25,24 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   candidate preflight passed. Next: verify the exact stamped PR head and remote
   CI before marking ready or merging, then verify the exact develop merge CI.
   Do not infer merge or release from this dated checkpoint.
+
+## 2026-12-23 — Turkmen (tk-TM)
+
+- Workstream: localization, primary account (Agent A). Agent B owns Dzongkha,
+  Dhivehi and Greenlandic; its Faroese PR #594 is already merged.
+- Base develop: `f58390bf5c9676c132b18224f8b2bd1ae8929a63` (0.5.94).
+  [Exact post-merge CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51288078896)
+  completed successfully, including Expo exports and Database contracts.
+- Local candidate: 2475 message keys / 2507 string leaves, including 864
+  technique keys; 460 authored search aliases for 230 catalog IDs.
+  Exact source parity and source review snapshot, 562 search replay checks and
+  canonical quick-set weight/reps round trip passed. Earlier browser, Jest and
+  native-export results apply to the prior candidate, not this new base.
+- The owner authorized a draft before local online Expo preflight because the
+  workspace cannot access the npm registry and Expo API. Require the exact
+  versioned PR's full online dependency, formatting, test and export checks
+  before marking ready or merging. The native/fluent acceptance is pending and
+  release flag remains false.
+- Next: verify current PR slot and exact head, obtain the assigned PR version,
+  then verify the exact CI and post-merge develop revision. Pashto and Dari
+  remain separate locally prepared tasks.
