@@ -121,3 +121,8 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   another versioned PR or the preceding develop CI is active. Fresh mandatory
   online Expo and full CI are not yet established on this candidate. Independent
   linguistic and physical-device acceptance remains pending; released is false.
+
+- Draft publication: [PR #598](https://github.com/FazuzuDE/CRESUM/pull/598),
+  version 0.5.98 assigned from the actual PR number. Functional checkpoint
+  `050fb1189ee5dc38e9324c91d8aa8e366643c297`. Verify exact stamped head
+  and all mandatory checks before readiness or merge.
