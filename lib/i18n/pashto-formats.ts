@@ -22,10 +22,10 @@ export function formatPashtoNumber(
     numbers.set(intl, supported);
   }
   const system = options.numberingSystem ?? 'arabext';
-  if (supported)
-    return new intl(locale, { numberingSystem: 'arabext', ...options }).format(
-      value,
-    );
+  if (supported) {
+    const nativeOptions = { numberingSystem: 'arabext', ...options };
+    return new intl(locale, nativeOptions).format(value);
+  }
   return new intl('en-US', { ...options, numberingSystem: 'latn' })
     .formatToParts(value)
     .map(({ type, value: part }) => {
@@ -150,29 +150,22 @@ export function formatPashtoDate(
   const date = [p.year, displayMonth, displayDay]
     .filter(Boolean)
     .join(monthIndex >= 0 ? ' ' : dateStyle === 'short' ? '/' : '-');
-  const dateText =
-    dateStyle === 'full'
-      ? [
-          dayName,
-          p.year && 'د ' + p.year,
-          displayMonth && 'د ' + displayMonth,
-          displayDay,
-        ]
-          .filter(Boolean)
-          .join(' ')
-      : [dayName, [date, p.era].filter(Boolean).join(' ')]
-          .filter(Boolean)
-          .join(', ');
-  const clock =
-    [
-      options.hour12 && p.hour && fields.hour !== '2-digit'
-        ? String(Number(p.hour))
-        : p.hour,
-      p.minute,
-      p.second,
+  const dateWithEra = [date, p.era].filter(Boolean).join(' ');
+  let dateText = [dayName, dateWithEra].filter(Boolean).join(', ');
+  if (dateStyle === 'full') {
+    dateText = [
+      dayName,
+      p.year && 'د ' + p.year,
+      displayMonth && 'د ' + displayMonth,
+      displayDay,
     ]
       .filter(Boolean)
-      .join(':') + (p.fractionalSecond ? ',' + p.fractionalSecond : '');
+      .join(' ');
+  }
+  const shortHour = options.hour12 && p.hour && fields.hour !== '2-digit';
+  const hour = shortHour ? String(Number(p.hour)) : p.hour;
+  const fraction = p.fractionalSecond ? ',' + p.fractionalSecond : '';
+  const clock = [hour, p.minute, p.second].filter(Boolean).join(':') + fraction;
   const period =
     p.dayPeriod?.toLowerCase() === 'am'
       ? 'غ.م.'
@@ -185,9 +178,8 @@ export function formatPashtoDate(
       : p.timeZoneName;
   const zoneLabel = zone && '(' + zone + ')';
   const time = [clock, period, zoneLabel].filter(Boolean).join(' ');
-  const separator = dateStyle === 'long' || dateStyle === 'full' ? ' په ' : ' ';
-  return localDigits(
-    [dateText, time].filter(Boolean).join(separator),
-    options.numberingSystem,
-  );
+  const longDate = dateStyle === 'long' || dateStyle === 'full';
+  const separator = longDate ? ' په ' : ' ';
+  const result = [dateText, time].filter(Boolean).join(separator);
+  return localDigits(result, options.numberingSystem);
 }
