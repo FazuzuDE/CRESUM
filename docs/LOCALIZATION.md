@@ -1505,3 +1505,19 @@ decimal comma, nonbreaking-space grouping and localized Gregorian dates.
 Select Türkmençe and restart, enter `62,5` kg, save the workout and verify the
 weight in History. Physical-device and native-speaker acceptance remain
 separate from automated validation.
+
+## Pashto (پښتو)
+
+The Afghan Pashto (`ps`, `ps-AF`) candidate uses Arabic script and RTL. It
+keeps Gregorian calendar dates for workout history, uses Eastern Arabic
+presentation digits, and accepts English and Eastern Arabic numeric input.
+The search catalog includes at least two authored names per exercise,
+equipment, attachment and muscle ID (477 aliases), including the catalog-specific
+minimums. Fuzzy matching is limited to the Pashto interface.
+
+Before merging, validate the full locale contract and search replay, Expo iOS
+and Android exports and both 320/390 px browser scenarios at normal/expanded
+text sizes. Select پښتو, restart, enter `۱۲٫۵ kg ۸` and `12,5 kg 8`, save
+and inspect actual workout history. Review RTL reading order and usable
+controls. Independent fluent linguistic review and physical-device acceptance
+remain separate; keep the release flag false.

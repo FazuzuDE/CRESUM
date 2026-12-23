@@ -1,0 +1,18 @@
+{
+  "home.tonnes": {
+    "text": "{{value}} t",
+    "reason": "International SI unit symbol intentionally retained."
+  },
+  "onboarding.cm": {
+    "text": "cm",
+    "reason": "International SI unit symbol intentionally retained."
+  },
+  "onboarding.kg": {
+    "text": "kg",
+    "reason": "International SI unit symbol intentionally retained."
+  },
+  "sharing.weight": {
+    "text": "{{weight}} kg",
+    "reason": "International SI unit symbol intentionally retained."
+  }
+}

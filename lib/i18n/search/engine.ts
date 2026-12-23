@@ -236,6 +236,7 @@ const defaultLocales = (Object.keys(localeRegistry) as AppLocale[]).filter(
     locale !== 'tg' &&
     locale !== 'fo' &&
     locale !== 'tk' &&
+    locale !== 'ps' &&
     locale !== 'bg',
 );
 function localSearchTerms(locale: AppLocale, values: readonly string[]) {
@@ -255,7 +256,7 @@ function localSearchTerms(locale: AppLocale, values: readonly string[]) {
       const lower = value.toLowerCase();
       return [value, lower.replace(/և/g, 'եւ'), lower.replace(/եւ/g, 'և')];
     });
-  if (locale === 'fa')
+  if (locale === 'fa' || locale === 'ps')
     return values.flatMap((value) => {
       // Index the usual forms with and without a Persian half-space.
       const joined = value.replace(/\u200c/g, '');
@@ -342,6 +343,8 @@ let faroeseDocuments: Map<string, SearchDocument> | undefined;
 let tajikDocuments: Map<string, SearchDocument> | undefined;
 const turkmenExact = buildSearchDocuments(['tk']);
 let turkmenDocuments: Map<string, SearchDocument> | undefined;
+const pashtoExact = buildSearchDocuments(['ps']);
+let pashtoDocuments: Map<string, SearchDocument> | undefined;
 const hungarianExact = buildSearchDocuments(['hu']);
 const croatianExact = buildSearchDocuments(['hr']);
 const bulgarianExact = buildSearchDocuments(['bg']);
@@ -563,6 +566,12 @@ function searchDocumentsFor(locale: AppLocale) {
     return (turkmenDocuments ??= buildSearchDocuments([
       ...defaultLocales,
       'tk',
+    ]));
+  }
+  if (locale === 'ps') {
+    return (pashtoDocuments ??= buildSearchDocuments([
+      ...defaultLocales,
+      'ps',
     ]));
   }
   if (isSerbian(locale)) {
@@ -1025,6 +1034,20 @@ export function exerciseSearchScore(
     )
       return 1;
   }
+  // Pashto fuzzy tokens must not affect ranking in existing interface languages.
+  if (!best && id && locale !== 'ps') {
+    const exactPashto = pashtoExact.get(id);
+    if (
+      exactPashto &&
+      query.values.some(
+        (value) =>
+          exactPashto.names.values.includes(value) ||
+          exactPashto.equipment.values.includes(value) ||
+          exactPashto.muscle.values.includes(value),
+      )
+    )
+      return 1;
+  }
   return best;
 }
 
@@ -1046,6 +1069,7 @@ let hebrewEquipmentIndex: Map<string, Field> | undefined;
 let tajikEquipmentIndex: Map<string, Field> | undefined;
 let faroeseEquipmentIndex: Map<string, Field> | undefined;
 let turkmenEquipmentIndex: Map<string, Field> | undefined;
+let pashtoEquipmentIndex: Map<string, Field> | undefined;
 export function searchEquipment(query: string, locale?: AppLocale) {
   const terms = prepareExerciseQuery(query);
   if (!terms.values.length) return exerciseEquipmentCatalog;
@@ -1067,6 +1091,7 @@ export function searchEquipment(query: string, locale?: AppLocale) {
         entry !== 'tg' &&
         entry !== 'fo' &&
         entry !== 'tk' &&
+        entry !== 'ps' &&
         entry !== 'fil',
     );
     equipmentIndex = new Map(
@@ -1315,6 +1340,14 @@ export function searchEquipment(query: string, locale?: AppLocale) {
       return [id, field([label('tk', key), ...searchAliases.tk.equipment[id]])];
     }),
   );
+  pashtoEquipmentIndex ??= new Map(
+    exerciseEquipmentCatalog.map((item) => {
+      const id = item.id as keyof SearchAliasCatalog['equipment'];
+      const key =
+        'messageKey' in item ? item.messageKey : `catalog.equipment.${id}`;
+      return [id, field([label('ps', key), ...searchAliases.ps.equipment[id]])];
+    }),
+  );
   return exerciseEquipmentCatalog.filter(
     (item) =>
       terms.values.some((term) =>
@@ -1395,6 +1428,11 @@ export function searchEquipment(query: string, locale?: AppLocale) {
         locale === 'tk'
           ? fieldScore(turkmenEquipmentIndex!.get(item.id)!, term) > 0
           : turkmenEquipmentIndex!.get(item.id)!.values.includes(term),
+      ) ||
+      terms.values.some((term) =>
+        locale === 'ps'
+          ? fieldScore(pashtoEquipmentIndex!.get(item.id)!, term) > 0
+          : pashtoEquipmentIndex!.get(item.id)!.values.includes(term),
       ) ||
       terms.values.some((term) => fieldScore(index.get(item.id)!, term) > 0) ||
       hebrewTerms.some(

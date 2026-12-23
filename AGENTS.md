@@ -16,7 +16,7 @@ Before UI work, read `docs/DESIGN_SYSTEM.md`.
 Before product/feature work, read `docs/PRODUCT.md` and `docs/ROADMAP.md`.
 These documents are the source of truth.
 
-For work across agents or accounts, follow [the Multi-Agent Development Protocol V1](docs/MULTI_AGENT_PROTOCOL.md): reserve the task, preserve checkpoints, coordinate overlapping scope, and leave merge to the owner.
+For work across agents or accounts, follow [the Multi-Agent Development Protocol V1](docs/MULTI_AGENT_PROTOCOL.md): reserve the task, preserve checkpoints, coordinate overlapping scope, and leave merge to the owner or the owner-authorized primary coordinator under the protocol.
 
 ## Before every task
 

@@ -1,0 +1,163 @@
+export default {
+  'onboarding.skipSchedule': 'مهالوېش پرېږدئ او پیل وکړئ!',
+  'onboarding.scheduleFlexible': 'دا مهالوېش لنډمهالی دی. هر وخت یې بدلولی شئ.',
+  'onboarding.scheduleWelcome': 'ښه راغلاست!',
+  'onboarding.scheduleSaved': 'ستاسې مهالوېش جوړ شو.',
+  'onboarding.scheduleReady': 'تاسې د خپلې لومړۍ روزنې لپاره چمتو یاست.',
+  'onboarding.personalRecords': 'د نویو شخصي ریکارډونو پر لور!',
+  'onboarding.welcomeOk': 'سمه ده',
+  'program.universal': 'عمومي',
+  'onboarding.configureSchedule': 'مهالوېش وټاکئ',
+  'onboarding.chooseWeekdays': 'د اوونۍ درې ورځې وټاکئ.',
+  'program.chestAndArms': 'سینه او مټې',
+  'program.treadmill': 'پر ټرېډمېل قدم وهل',
+  'program.bike': 'ثابت تمریني بایسکل',
+  'program.moderate': 'منځنی',
+  'onboarding.decimalPart': 'اعشاري برخه',
+  'onboarding.welcomeTagline': 'ستاسې ټول تمرینونه په یوه ځای کې.',
+  'onboarding.bodyOptionalHelp':
+    'هر هغه معلومات ورزیات کړئ چې غواړئ. وروسته یې په پروفایل کې بدلولی شئ.',
+  'onboarding.skipForNow': 'اوس یې پرېږدئ',
+  'onboarding.heightLabel': 'قد',
+  'onboarding.weightLabel': 'وزن',
+  'onboarding.select': 'وټاکئ',
+  'onboarding.cm': 'cm',
+  'onboarding.kg': 'kg',
+  'onboarding.startPath': 'څنګه پیل کول غواړئ؟',
+  'onboarding.findProgram': 'یو پروګرام ومومئ',
+  'onboarding.findProgramHelp': 'موخه وټاکئ او د پیل لپاره پلان ترلاسه کړئ.',
+  'onboarding.startOwn': 'په خپله پیل کوم',
+  'onboarding.startOwnHelp': 'مستقیم اصلي پاڼې ته لاړ شئ.',
+  'onboarding.goalQuestion': 'ستاسې د تمرین موخه څه ده؟',
+  'onboarding.loseWeight': 'د وزن کمول',
+  'onboarding.strengthPlan': 'ستاسې د ځواک د زیاتولو پلان',
+  'onboarding.trainingPlan': 'ستاسې د روزنې پلان',
+  'onboarding.weeklySchedule': 'د اوونۍ مهالوېش',
+  'onboarding.workoutIndex': 'تمرین {{index, number}}',
+  'onboarding.begin': 'پیل',
+  'onboarding.weeklyCount': {
+    one: 'په اوونۍ کې {{count, number}} تمرین',
+    other: 'په اوونۍ کې {{count, number}} تمرینونه',
+  },
+  'onboarding.workoutSaved':
+    'ستاسې روزنه خوندي شوه، خو د پیلېز بهیر حالت خوندي نه شو.',
+  'onboarding.firstWorkout': 'ستاسې لومړۍ روزنه',
+  'onboarding.firstWorkoutHelp':
+    'داسې روزنه جوړه کړئ چې وروسته یې پیل او بدلولی شئ. پلان شوې شمېرې بشپړې شوې دورې نه دي.',
+  'onboarding.welcome': 'CRESUM ته ښه راغلاست',
+  'onboarding.intro':
+    'تمرین وکړئ، ثبت یې کړئ او پرمختګ وکړئ. ستاسې پرمختګ له همدې ځایه پیلېږي.',
+  'onboarding.nameQuestion': 'تاسې په کوم نوم یاد کړو؟',
+  'onboarding.name': 'ستاسې نوم',
+  'onboarding.continue': 'دوام ورکړئ',
+  'onboarding.next': 'بل',
+  'onboarding.goal': 'د روزنې موخه',
+  'onboarding.goalHelp': 'غواړئ پر څه تمرکز وکړئ؟',
+  'onboarding.muscle': 'عضلې لویول',
+  'onboarding.strength': 'ځواک زیاتول',
+  'onboarding.fitness': 'عمومي بدني چمتووالی',
+  'onboarding.manual': 'خپلې روزنې په خپله برابروم',
+  'onboarding.experience': 'د تمرین تجربه',
+  'onboarding.experienceHelp': 'هغه انتخاب وټاکئ چې تر ټولو ښه درسره سمون لري.',
+  'onboarding.beginner': 'نوی پیل کوونکی',
+  'onboarding.some': 'لږه تجربه',
+  'onboarding.experienced': 'تجربه لرونکی',
+  'onboarding.body': 'بدني معلومات',
+  'onboarding.bodyHelp':
+    'دا ستاسې د پروفایل اختیاري معلومات دي. د تمرین وزن نه ټاکي.',
+  'onboarding.optional': '{{label}} · اختیاري',
+  'onboarding.birth': 'د زېږون نېټه',
+  'onboarding.chooseDate': 'نېټه وټاکئ',
+  'onboarding.height': 'قد (cm)',
+  'onboarding.weight': 'د بدن وزن ({{weightUnit}})',
+  'onboarding.notProvided': 'نه دي ورکړل شوي',
+  'onboarding.skipBody': 'له بدني معلوماتو پرته دوام ورکړئ',
+  'onboarding.ready': 'تاسې د پیل لپاره چمتو یاست',
+  'onboarding.review': 'خپل پروګرام وګورئ',
+  'onboarding.summary': {
+    one: 'په اوونۍ کې {{count, number}} ځواکي روزنه · د تمرین تالار · پیل: {{date}}',
+    other:
+      'په اوونۍ کې {{count, number}} ځواکي روزنې · د تمرین تالار · پیل: {{date}}',
+  },
+  'onboarding.attribution':
+    'CRESUM دا خپاره شوي روزنیز پروګرامونه د ACSM، NSCA، ACE، HSS او NHS له لارښوونو سره سم برابر کړي دي. د تمرین وزن په خپله وټاکئ؛ پلان شوې شمېرې بشپړې شوې دورې نه شمېرل کېږي.',
+  'onboarding.hideProgram': 'بشپړ پروګرام پټ کړئ',
+  'onboarding.viewProgram': 'بشپړ پروګرام وګورئ',
+  'onboarding.week': 'اوونۍ {{index, number}}: {{schedule}}',
+  'onboarding.slot': '{{key}} · {{date}}',
+  'onboarding.day': '{{key}} · {{name}}',
+  'onboarding.movement':
+    '{{name}} · {{sets, number}} × {{min, number}}–{{max, number}} · دمه {{restMin, number}}–{{restMax, number}} ثانیې',
+  'onboarding.movementPerSide':
+    '{{name}} · د هر اړخ لپاره {{sets, number}} × {{min, number}}–{{max, number}} · دمه {{restMin, number}}–{{restMax, number}} ثانیې',
+  'onboarding.warmup':
+    'ځان جلا ګرم کړئ. داسې وزن وکاروئ چې له دورې وروسته مو د ۲–۳ نورو تکرارونو وس پاتې وي. کله چې د تکرارونو تر لوړې ټاکلې شمېرې حرکت په کنټرول کولی شئ، وزن په خپله زیات کړئ؛ وزن په اوتومات ډول نه زیاتېږي.',
+  'onboarding.cardio':
+    'قدم وهل یا بایسکل چلول: ورو ورو په اوونۍ کې د منځني شدت ۱۵۰ دقیقو ته ورسېږئ. له اسانه ۱۰–۱۵ دقیقو تمرینونو پیل وکړئ. دا لارښوونې د ځواکي تمرینونو له ثبت څخه جلا دي.',
+  'onboarding.hideSchedule': 'د مهالوېش اختیارونه پټ کړئ',
+  'onboarding.schedule': 'د مهالوېش اختیارونه',
+  'onboarding.startDateValue': 'د پیل نېټه · {{date}}',
+  'onboarding.startDate': 'د پیل نېټه',
+  'onboarding.frequency': 'په اوونۍ کې د روزنو شمېر',
+  'onboarding.workouts': {
+    one: '{{count, number}} روزنه',
+    other: '{{count, number}} روزنې',
+  },
+  'onboarding.frequencyHelp':
+    'د دې موخې او تجربې لپاره یوازې وړاندیز شوی شمېر ازمویل شوی پروګرام لري. د بل شمېر لپاره په خپله مهالوېش جوړ کړئ.',
+  'onboarding.sessionDay': 'روزنه {{index, number}} · د پلان د اوونۍ ورځ (۱–۷)',
+  'onboarding.sessionDayLabel':
+    'د {{index, number}}مې روزنې ورځ د پلان په اوونۍ کې',
+  'onboarding.reduced': 'لومړۍ روزنه: د هر حرکت یوه دوره',
+  'onboarding.reduce':
+    'تازه پیل کوئ؟ په لومړۍ روزنه کې د هر حرکت لپاره یوازې یوه دوره وکړئ.',
+  'onboarding.retryStart': 'د پیل لپاره بیا هڅه وکړئ!',
+  'onboarding.saving': 'پروګرام خوندي کېږي…',
+  'onboarding.start': 'پیل!',
+  'onboarding.openSaved': 'خوندي شوې روزنې پرانیزئ',
+  'onboarding.back': 'شاته',
+  'onboarding.backProfile': 'بېرته پروفایل ته',
+  'onboarding.missing': 'اړین حرکتونه نشته: {{exercises}}',
+  'onboarding.retry': 'د پیلېز بهیر بیا هڅه وکړئ',
+  'onboarding.bypass': 'اپ ته لاړ شئ',
+  'onboarding.loading': 'ستاسې روزنې پورته کېږي…',
+  'onboarding.savedUnavailable':
+    'خوندي شوې روزنې نه شي پرانیستل کېدای. پورته بیا هڅه وکړئ.',
+  'program.day.F': 'ټول بدن',
+  'program.day.U': 'د بدن پورتنۍ برخه',
+  'program.day.L': 'د بدن لاندینۍ برخه',
+  'program.day.A': 'ځواک A',
+  'program.day.B': 'ځواک B',
+  'program.day.C': 'ځواک C',
+  'program.day.D': 'ځواک D',
+  'program.day.E': 'ځواک E',
+  'program.day.G': 'بدني چمتووالی G',
+  'program.day.H': 'بدني چمتووالی H',
+  'error.nameRequired': 'د دوام لپاره خپل نوم ولیکئ.',
+  'error.birthDate': 'د زېږون سمه نېټه ولیکئ یا دا ځای تش پرېږدئ.',
+  'error.height': 'سم قد ولیکئ یا دا ځای تش پرېږدئ.',
+  'error.bodyWeight': 'د بدن سم وزن ولیکئ یا دا ځای تش پرېږدئ.',
+  'error.age': 'سم عمر ولیکئ یا دا ځای تش پرېږدئ.',
+  'error.under18':
+    'د لویانو پیلېز پروګرامونه تر ۱۸ کلنۍ کم عمر لرونکو ته نه وړاندې کېږي. خپلې روزنې په خپله جوړولی شئ.',
+  'error.programFrequency':
+    'د دې شمېر لپاره ازمویل شوی پروګرام نشته. وړاندیز شوی شمېر وساتئ یا په خپله یې برابر کړئ.',
+  'error.programMissing':
+    'اړین حرکتونه نشته. پروګرام وګورئ یا په خپله یې برابر کړئ.',
+  'error.programSelection':
+    'د پروګرام د برابرولو لپاره موخه او د تجربې کچه وټاکئ.',
+  'error.programProposal':
+    'د پروګرام وړاندیز نشته. ټول اړین حرکتونه او نېټې وګورئ.',
+  'error.programSchedule':
+    'د هرې پلان شوې روزنې لپاره یوه نېټه وټاکئ. د روزنو بدیل شمېر ازمویل شوی پروګرام غواړي.',
+  'error.programRest':
+    'د ټول بدن د دوو روزنو ترمنځ لږ تر لږه یوه ورځ دمه وکړئ.',
+  'error.programSplitRest':
+    'د بدن د پورتنۍ یا لاندینۍ برخې د تکراري روزنو ترمنځ د رغېدو لپاره وخت پرېږدئ.',
+  'error.programSave':
+    'پروګرام خوندي نه شو. بیا هڅه وکړئ؛ ستاسې روزنې خوندي دي.',
+  'error.onboardingLoad':
+    'خوندي شوی پیلېز بهیر نشته. بیا هڅه وکړئ یا اپ ته لاړ شئ؛ ستاسې روزنې خوندي دي.',
+  'error.onboardingSave':
+    'د پیلېز بهیر پرمختګ خوندي نه شو. د اپ له تړلو مخکې بیا هڅه وکړئ.',
+} as const;
