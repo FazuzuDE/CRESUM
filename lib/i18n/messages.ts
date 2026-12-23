@@ -684,6 +684,20 @@ import tgProgress from './locales/tg/progress';
 import tgSharing from './locales/tg/sharing';
 import tgTechniqueContent from './locales/tg/technique-content';
 import tgWorkout from './locales/tg/workout';
+import foCatalog from './locales/fo/catalog';
+import foCommon from './locales/fo/common';
+import foEditor from './locales/fo/editor';
+import foEquipment from './locales/fo/equipment';
+import foHistory from './locales/fo/history';
+import foHome from './locales/fo/home';
+import foLibrary from './locales/fo/library';
+import foOnboarding from './locales/fo/onboarding';
+import foProfile from './locales/fo/profile';
+import foProgramTechnique from './locales/fo/program-technique';
+import foProgress from './locales/fo/progress';
+import foSharing from './locales/fo/sharing';
+import foTechniqueContent from './locales/fo/technique-content';
+import foWorkout from './locales/fo/workout';
 import kaCatalog from './locales/ka/catalog';
 import kaCommon from './locales/ka/common';
 import kaEditor from './locales/ka/editor';
@@ -1846,6 +1860,22 @@ const tg = {
   ...tgTechniqueContent,
   ...tgWorkout,
 };
+const fo = {
+  ...foCatalog,
+  ...foCommon,
+  ...foEditor,
+  ...foEquipment,
+  ...foHistory,
+  ...foHome,
+  ...foLibrary,
+  ...foOnboarding,
+  ...foProfile,
+  ...foProgramTechnique,
+  ...foProgress,
+  ...foSharing,
+  ...foTechniqueContent,
+  ...foWorkout,
+};
 const ka = {
   ...kaCatalog,
   ...kaCommon,
@@ -2069,6 +2099,7 @@ export const catalogs = {
   lo,
   mk,
   tg,
+  fo,
   ka,
   uz,
   ga,

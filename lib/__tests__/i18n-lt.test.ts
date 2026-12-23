@@ -8,7 +8,8 @@ it('selects Lithuanian by system tag without changing an explicit manual prefere
   expect(resolveLocale('system', ['lt-LT'])).toBe('lt');
   expect(resolveLocale('system', ['lt'])).toBe('lt');
   expect(resolveLocale('system', ['lv-LV', 'de-DE'])).toBe('lv');
-  expect(resolveLocale('system', ['fo-FO', 'de-DE'])).toBe('de');
+  expect(resolveLocale('system', ['fo-FO', 'de-DE'])).toBe('fo');
+  expect(resolveLocale('system', ['fo-Cyrl-FO', 'de-DE'])).toBe('de');
   expect(resolveLocale('de', ['lt-LT'])).toBe('de');
 });
 

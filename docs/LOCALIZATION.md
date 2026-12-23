@@ -1473,3 +1473,20 @@ runtimes without Tajik plural data use a local fallback. Select Тоҷикӣ in
 Settings, restart, search for `жим лёжа бо штанга`, and verify recording
 `12,5` kg and reading it back from History. Physical-device and independent
 linguistic acceptance are not implied by the package or CI checks.
+
+## Faroese (Føroyskt) — publication candidate
+
+The Faroese (`fo`) candidate follows the `fo-FO` device locale, with Latin-script
+selection, Faroe Islands flag, and LTR. It contains all English-source message
+keys, equipment and exercise labels, guide instructions and locally authored
+search alternatives; shared publications preserve the existing English fallback.
+The candidate uses native Gregorian date names and decimal-comma notation, with
+standalone reduced-ICU fallback. It follows the existing registry-driven language
+wheel and exact cross-locale search without changing existing language rankings.
+
+The owner authorized publication of the technically verified candidate on 2026-12-23. Independent fluent linguistic review,
+including exact exercise variants and safety-critical technique instructions,
+physical iOS/Android narrow-screen, keyboard and accessibility acceptance remain
+pending. Keep the release flag false. Do not merge until required PR CI is
+verified; do not promote release acceptance without the recorded independent
+linguistic and physical-device evidence.

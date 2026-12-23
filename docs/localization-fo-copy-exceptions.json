@@ -1,0 +1,82 @@
+{
+  "sharing.weight": {
+    "text": "{{weight}} kg",
+    "reason": "International SI unit symbols or numeric notation retained."
+  },
+  "conflict.setValue": {
+    "text": "{{weight}} kg × {{reps}} · {{status}}",
+    "reason": "International SI unit symbols or numeric notation retained."
+  },
+  "conflict.setValueBoth": {
+    "text": "{{weight}} kg × {{reps}} / {{other}} · {{status}}",
+    "reason": "International SI unit symbols or numeric notation retained."
+  },
+  "catalog.muscle.gluteus-maximus": {
+    "text": "Gluteus maximus",
+    "reason": "International anatomical nomenclature maintained verbatim; fluent review pending."
+  },
+  "catalog.muscle.infraspinatus": {
+    "text": "Infraspinatus",
+    "reason": "International anatomical nomenclature maintained verbatim; fluent review pending."
+  },
+  "catalog.muscle.gluteus-medius": {
+    "text": "Gluteus medius",
+    "reason": "International anatomical nomenclature maintained verbatim; fluent review pending."
+  },
+  "catalog.muscle.gluteus-minimus": {
+    "text": "Gluteus minimus",
+    "reason": "International anatomical nomenclature maintained verbatim; fluent review pending."
+  },
+  "catalog.muscle.tensor-fasciae-latae": {
+    "text": "Tensor fasciae latae",
+    "reason": "International anatomical nomenclature maintained verbatim; fluent review pending."
+  },
+  "progress.period.1M": {
+    "text": "1M",
+    "reason": "Compact month interval code; verify localized display with fluent reviewer."
+  },
+  "progress.period.3M": {
+    "text": "3M",
+    "reason": "Compact month interval code; verify localized display with fluent reviewer."
+  },
+  "progress.period.6M": {
+    "text": "6M",
+    "reason": "Compact month interval code; verify localized display with fluent reviewer."
+  },
+  "progress.kg": {
+    "text": "kg",
+    "reason": "International SI unit symbols or numeric notation retained."
+  },
+  "catalog.muscle.biceps": {
+    "text": "Biceps",
+    "reason": "International anatomical nomenclature maintained verbatim; fluent review pending."
+  },
+  "catalog.muscle.triceps": {
+    "text": "Triceps",
+    "reason": "International anatomical nomenclature maintained verbatim; fluent review pending."
+  },
+  "catalog.equipment.kettlebell": {
+    "text": "Kettlebell",
+    "reason": "International borrowed equipment name; candidate local term and alternative alias require fluent review."
+  },
+  "workout.minus15": {
+    "text": "−15s",
+    "reason": "International SI unit symbols or numeric notation retained."
+  },
+  "workout.plus15": {
+    "text": "+15s",
+    "reason": "International SI unit symbols or numeric notation retained."
+  },
+  "home.tonnes": {
+    "text": "{{value}} t",
+    "reason": "International SI unit symbols or numeric notation retained."
+  },
+  "onboarding.cm": {
+    "text": "cm",
+    "reason": "International SI unit symbols or numeric notation retained."
+  },
+  "onboarding.kg": {
+    "text": "kg",
+    "reason": "International SI unit symbols or numeric notation retained."
+  }
+}
