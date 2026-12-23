@@ -225,6 +225,7 @@ const defaultLocales = (Object.keys(localeRegistry) as AppLocale[]).filter(
     locale !== 'lb' &&
     locale !== 'mn' &&
     locale !== 'fa' &&
+    locale !== 'fa-AF' &&
     locale !== 'sq' &&
     locale !== 'is' &&
     locale !== 'be' &&
@@ -256,7 +257,7 @@ function localSearchTerms(locale: AppLocale, values: readonly string[]) {
       const lower = value.toLowerCase();
       return [value, lower.replace(/և/g, 'եւ'), lower.replace(/եւ/g, 'և')];
     });
-  if (locale === 'fa' || locale === 'ps')
+  if (locale === 'fa' || locale === 'ps' || locale === 'fa-AF')
     return values.flatMap((value) => {
       // Index the usual forms with and without a Persian half-space.
       const joined = value.replace(/\u200c/g, '');
@@ -339,6 +340,8 @@ function buildSearchDocuments(locales: readonly AppLocale[]) {
 const documents = buildSearchDocuments(defaultLocales);
 const tajikExact = buildSearchDocuments(['tg']);
 const faroeseExact = buildSearchDocuments(['fo']);
+const dariExact = buildSearchDocuments(['fa-AF']);
+let dariDocuments: Map<string, SearchDocument> | undefined;
 let faroeseDocuments: Map<string, SearchDocument> | undefined;
 let tajikDocuments: Map<string, SearchDocument> | undefined;
 const turkmenExact = buildSearchDocuments(['tk']);
@@ -629,6 +632,11 @@ function searchDocumentsFor(locale: AppLocale) {
       ...defaultLocales,
       'mn',
     ]));
+  if (locale === 'fa-AF')
+    return (dariDocuments ??= buildSearchDocuments([
+      ...defaultLocales,
+      'fa-AF',
+    ]));
   if (locale === 'fa')
     return (persianDocuments ??= buildSearchDocuments([
       ...defaultLocales,
@@ -817,6 +825,8 @@ export function exerciseSearchScore(
     if (locale === 'eu' && basqueExactNames.get(id)?.has(value))
       best = Math.max(best, 1000.5);
     if (locale === 'mn' && mongolianExactNames.get(id)?.has(value))
+      best = Math.max(best, 1000.5);
+    if (locale === 'fa-AF' && dariExact.get(id)?.names.values.includes(value))
       best = Math.max(best, 1000.5);
     if (locale === 'fa' && persianExactNames.get(id)?.has(value))
       best = Math.max(best, 1000.5);
@@ -1048,6 +1058,20 @@ export function exerciseSearchScore(
     )
       return 1;
   }
+  // Dari fuzzy tokens must not affect ranking in existing interface languages.
+  if (!best && id && locale !== 'fa-AF') {
+    const exactDari = dariExact.get(id);
+    if (
+      exactDari &&
+      query.values.some(
+        (value) =>
+          exactDari.names.values.includes(value) ||
+          exactDari.equipment.values.includes(value) ||
+          exactDari.muscle.values.includes(value),
+      )
+    )
+      return 1;
+  }
   return best;
 }
 
@@ -1062,6 +1086,7 @@ let azerbaijaniEquipmentIndex: Map<string, Field> | undefined;
 let afrikaansEquipmentIndex: Map<string, Field> | undefined;
 let filipinoEquipmentIndex: Map<string, Field> | undefined;
 let mongolianEquipmentIndex: Map<string, Field> | undefined;
+let dariEquipmentIndex: Map<string, Field> | undefined;
 let persianEquipmentIndex: Map<string, Field> | undefined;
 let luxembourgishEquipmentIndex: Map<string, Field> | undefined;
 let basqueEquipmentIndex: Map<string, Field> | undefined;
@@ -1088,6 +1113,7 @@ export function searchEquipment(query: string, locale?: AppLocale) {
         entry !== 'lb' &&
         entry !== 'mn' &&
         entry !== 'fa' &&
+        entry !== 'fa-AF' &&
         entry !== 'tg' &&
         entry !== 'fo' &&
         entry !== 'tk' &&
@@ -1290,6 +1316,24 @@ export function searchEquipment(query: string, locale?: AppLocale) {
       }),
     );
   }
+  if (!dariEquipmentIndex) {
+    dariEquipmentIndex = new Map(
+      exerciseEquipmentCatalog.map((item) => {
+        const id = item.id as keyof SearchAliasCatalog['equipment'];
+        const key =
+          'messageKey' in item ? item.messageKey : `catalog.equipment.${id}`;
+        return [
+          id,
+          field(
+            localSearchTerms('fa-AF', [
+              label('fa-AF', key),
+              ...searchAliases['fa-AF'].equipment[id],
+            ]),
+          ),
+        ];
+      }),
+    );
+  }
   if (!luxembourgishEquipmentIndex) {
     luxembourgishEquipmentIndex = new Map(
       exerciseEquipmentCatalog.map((item) => {
@@ -1408,6 +1452,11 @@ export function searchEquipment(query: string, locale?: AppLocale) {
         locale === 'fa'
           ? fieldScore(persianEquipmentIndex!.get(item.id)!, term) > 0
           : persianEquipmentIndex!.get(item.id)!.values.includes(term),
+      ) ||
+      terms.values.some((term) =>
+        locale === 'fa-AF'
+          ? fieldScore(dariEquipmentIndex!.get(item.id)!, term) > 0
+          : dariEquipmentIndex!.get(item.id)!.values.includes(term),
       ) ||
       terms.values.some((term) =>
         locale === 'lb'

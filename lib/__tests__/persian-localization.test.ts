@@ -12,7 +12,7 @@ import { searchEquipment } from '../i18n/search/engine';
 it('selects Iranian Persian without substituting it for Afghan Dari', () => {
   for (const tag of ['fa', 'fa-IR', 'fa-Arab-IR'])
     expect(resolveLocale('system', [tag, 'en-GB'])).toBe('fa');
-  for (const tag of ['fa-AF', 'fa-Arab-AF', 'prs-AF', 'fa-Latn-IR'])
+  for (const tag of ['fa-Latn-IR', 'fa-Latn-AF', 'prs-Latn-AF'])
     expect(resolveLocale('system', [tag, 'en-GB'])).toBe('en');
   expect(resolveLocale('fa', ['en-GB'])).toBe('fa');
   expect(localeRegistry.fa.direction).toBe('rtl');

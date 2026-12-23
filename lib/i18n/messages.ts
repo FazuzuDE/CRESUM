@@ -586,6 +586,20 @@ import faProgress from './locales/fa/progress';
 import faSharing from './locales/fa/sharing';
 import faTechniqueContent from './locales/fa/technique-content';
 import faWorkout from './locales/fa/workout';
+import dariCatalog from './locales/fa-AF/catalog';
+import dariCommon from './locales/fa-AF/common';
+import dariEditor from './locales/fa-AF/editor';
+import dariEquipment from './locales/fa-AF/equipment';
+import dariHistory from './locales/fa-AF/history';
+import dariHome from './locales/fa-AF/home';
+import dariLibrary from './locales/fa-AF/library';
+import dariOnboarding from './locales/fa-AF/onboarding';
+import dariProfile from './locales/fa-AF/profile';
+import dariProgramTechnique from './locales/fa-AF/program-technique';
+import dariProgress from './locales/fa-AF/progress';
+import dariSharing from './locales/fa-AF/sharing';
+import dariTechniqueContent from './locales/fa-AF/technique-content';
+import dariWorkout from './locales/fa-AF/workout';
 import neCatalog from './locales/ne/catalog';
 import neCommon from './locales/ne/common';
 import neEditor from './locales/ne/editor';
@@ -1776,6 +1790,22 @@ const fa = {
   ...faTechniqueContent,
   ...faWorkout,
 };
+const dari = {
+  ...dariCatalog,
+  ...dariCommon,
+  ...dariEditor,
+  ...dariEquipment,
+  ...dariHistory,
+  ...dariHome,
+  ...dariLibrary,
+  ...dariOnboarding,
+  ...dariProfile,
+  ...dariProgramTechnique,
+  ...dariProgress,
+  ...dariSharing,
+  ...dariTechniqueContent,
+  ...dariWorkout,
+};
 const ne = {
   ...neCatalog,
   ...neCommon,
@@ -2152,6 +2182,7 @@ export const catalogs = {
   lb,
   mn,
   fa,
+  'fa-AF': dari,
   ne,
   am,
   km,

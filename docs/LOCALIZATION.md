@@ -1384,6 +1384,22 @@ half-space or an Arabic keyboard. Enter `۱۲٫۵` and `12.5`, complete a set,
 and verify History and Progress show the same weight. Repeat with larger
 text and check that mixed-direction exercise names and labels remain readable.
 
+## Afghan Dari (دری)
+
+The separately selectable `fa-AF` variant uses Afghan Persian vocabulary,
+right-to-left layout, Persian digits and the explicit Gregorian workout
+calendar. System selection maps `fa-AF`, `fa-Arab-AF`, `prs` and `prs-AF`
+to Dari and keeps generic Iranian Persian (`fa`) separate. Explicitly
+non-Arabic scripts are not automatically selected. This adds one picker
+variant, not a second distinct language.
+
+Validate the camera prompt, native keyboard entry (`۱۲٫۵` and `12.5`),
+recorded set retention in History and Progress, and mixed-direction labels on
+both physical platforms, including larger text. Afghan search terms such as
+`بایسکل ثابت قائم` and `چوکی تمرین` must resolve in other UI languages without
+changing the rank of existing matches. Independent fluent review and
+physical device acceptance remain pending.
+
 ## Nepali (नेपाली)
 
 CRESUM bundles the Devanagari Nepali catalog as `ne`, with Nepali (Nepal)

@@ -83,7 +83,8 @@ export function createTranslator(
     locale === 'tg' ||
     locale === 'fo' ||
     locale === 'tk' ||
-    locale === 'ps'
+    locale === 'ps' ||
+    locale === 'fa-AF'
   )
     engine.services.formatter?.addCached(
       'number',

@@ -361,8 +361,8 @@ async function main() {
           slovenian ||
           bulgarian;
         const hebrew = locale === 'he';
-        const persian = locale === 'fa';
-        const verifyRtlRoundTrip = ['te', 'ta', 'ur', 'he', 'fa'].includes(
+        const persian = locale === 'fa' || locale === 'fa-AF';
+        const verifyRtlRoundTrip = ['te', 'ta', 'ur', 'he', 'fa', 'fa-AF'].includes(
           locale,
         );
         const offlineWorkout =
@@ -2615,7 +2615,7 @@ async function main() {
             }
             if (persian) {
               const formatted = formatDate(
-                'fa',
+                locale,
                 await page.evaluate(() => Date.now()),
                 {
                   month: 'long',

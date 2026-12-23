@@ -98,3 +98,26 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   actual version 0.5.97, candidate checkpoint
   `0f3a06eb6d4c38bc509bbb93293a820a2261bce5`. Verify exact stamped head
   and full required GitHub CI before readiness or integration.
+
+- Exact #597 head `4b47c65b8e3b186105e8ee3cc6022fecc54f1bbd`:
+  [all 13 PR checks passed](https://github.com/FazuzuDE/CRESUM/actions/runs/51336596056),
+  including fresh online Expo, Prettier and native iOS/Android exports.
+  Squash merged as `edc176e3e1370b61b374303e60b139169203ce9f`, version
+  0.5.97, registry 68 languages / 71 picker variants.
+  [Exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51339264141)
+  completed all 13 mandatory checks successfully before the next PR.
+
+## 2026-12-23 — Afghan Dari (fa-AF)
+
+- Workstream: localization, primary account (Agent A), separate from Agent B.
+- Base develop: `edc176e3e1370b61b374303e60b139169203ce9f` (0.5.97).
+  Rebase preserves both Pashto and previous locale changes.
+- Local source parity: 2475 keys / 2507 string leaves, including 864 technique
+  keys. 601 authored search aliases for 230 catalog IDs; 703 direct
+  replay cases passed. Also confirmed Pashto/Turkmen replay (579/579 each),
+  50 catalog-specific cases, six quick-set parsing forms, 50 Dari and 25 Pashto
+  native/reduced ICU date-time comparisons on this exact rebased candidate.
+- Keep the package separate from other languages; do not open a PR while
+  another versioned PR or the preceding develop CI is active. Fresh mandatory
+  online Expo and full CI are not yet established on this candidate. Independent
+  linguistic and physical-device acceptance remains pending; released is false.
