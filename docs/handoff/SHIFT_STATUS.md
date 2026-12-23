@@ -34,8 +34,8 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   [Exact post-merge CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51288078896)
   completed successfully, including Expo exports and Database contracts.
 - Local candidate: 2475 message keys / 2507 string leaves, including 864
-  technique keys; 460 authored search aliases for 230 catalog IDs.
-  Exact source parity and source review snapshot, 562 search replay checks and
+  technique keys; 477 authored search aliases for 230 catalog IDs.
+  Exact source parity and source review snapshot, 579 search replay checks and
   canonical quick-set weight/reps round trip passed. Earlier browser, Jest and
   native-export results apply to the prior candidate, not this new base.
 - The owner authorized a draft before local online Expo preflight because the
@@ -50,3 +50,8 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   version 0.5.95. Remote functional checkpoint:
   `4410eef9331473b3d36e1b38610f1135328ec5d9`. This is not a CI
   acceptance or merge receipt; verify the stamped head separately.
+
+- First exact CI validated version, online Expo dependencies, TypeScript, ESLint,
+  all four search partitions and Database contracts. It reported formatting and
+  additional required exercise alias counts; corrected those without weakening
+  tests. Full CI on the corrected head is required.

@@ -4,7 +4,8 @@ export default {
   'notes.italic': 'Gyşyk ýazgy',
   'notes.list': 'Belgili sanaw',
   'notes.link': 'Salgy',
-  'notes.error': 'Bellikler ýüklenmedi ýa-da ýatda saklanmady. Gaýtadan synanyşyň.',
+  'notes.error':
+    'Bellikler ýüklenmedi ýa-da ýatda saklanmady. Gaýtadan synanyşyň.',
   'notes.invalidLink': 'Dogry HTTP ýa-da HTTPS salgysyny giriziň.',
   'notes.openError': 'Salgy açylmady.',
   'plan.baselineStart': 'Maksatnamanyň başy',
@@ -13,9 +14,12 @@ export default {
   'plan.baselineMissing': 'Deňeşdirmek üçin öňki toplum ýok',
   'plan.archiveTitle': 'Maksatnama arhiwi',
   'plan.archiveAction': 'Maksatnamany arhiwle',
-  'plan.archiveConfirm': 'Bu maksatnamany we meýilleşdirilen türgenleşiklerini gizlemelimi? Türgenleşik taryhyňyz saklanar.',
-  'plan.archiveActiveWorkout': 'Maksatnamany arhiwlemezden öň dowam edýän türgenleşigi tamamlaň.',
-  'plan.archiveRestoreConflict': 'Başga maksatnamany dikeltmezden öň häzirki maksatnamany arhiwläň.',
+  'plan.archiveConfirm':
+    'Bu maksatnamany we meýilleşdirilen türgenleşiklerini gizlemelimi? Türgenleşik taryhyňyz saklanar.',
+  'plan.archiveActiveWorkout':
+    'Maksatnamany arhiwlemezden öň dowam edýän türgenleşigi tamamlaň.',
+  'plan.archiveRestoreConflict':
+    'Başga maksatnamany dikeltmezden öň häzirki maksatnamany arhiwläň.',
   'phase.title': 'Maksatnamanyň tapgyrlary',
   'phase.add': 'Tapgyr goş',
   'phase.name': 'Tapgyryň ady',
@@ -24,7 +28,8 @@ export default {
   'phase.instructions': 'Görkezmeler',
   'phase.repMin': 'Iň az gaýtalama sany',
   'phase.repMax': 'Iň köp gaýtalama sany',
-  'phase.invalid': 'Tapgyryň adyny, hepdeleriň aralygyny we maksatlary barlaň. Tapgyrlar gabat gelip bilmez.',
+  'phase.invalid':
+    'Tapgyryň adyny, hepdeleriň aralygyny we maksatlary barlaň. Tapgyrlar gabat gelip bilmez.',
   'phase.saveError': 'Tapgyrlar ýatda saklanmady. Gaýtadan synanyşyň.',
   'deload.title': 'Ýeňilleşdirilen hepde',
   'deload.reason': 'Dikeliş üçin türgenleşigiň göwrümini wagtlaýyn azaldyň.',
@@ -33,14 +38,18 @@ export default {
   'deload.sets': 'Iş toplumlary',
   'deload.load': 'Meýilleşdirilen ýük',
   'deload.empty': 'Şu hepdäniň galan maşklarynda üýtgedip bolýan maksat ýok.',
-  'deload.invalid': 'Iş toplumlarynyň sanyny ýa-da meýilleşdirilen ýüki azaldyň.',
-  'deload.conflict': 'Käbir maksatlar üýtgedi. Şol maşklar üçin maksatnamadaky häzirki bahalar ulanylar.',
+  'deload.invalid':
+    'Iş toplumlarynyň sanyny ýa-da meýilleşdirilen ýüki azaldyň.',
+  'deload.conflict':
+    'Käbir maksatlar üýtgedi. Şol maşklar üçin maksatnamadaky häzirki bahalar ulanylar.',
   'deload.remove': 'Ýeňilleşdirilen meýilnamany aýyr',
-  'deload.removeConfirm': 'Tassyklamak üçin «Ýeňilleşdirilen meýilnamany aýyr» düwmesine ýene basyň.',
+  'deload.removeConfirm':
+    'Tassyklamak üçin «Ýeňilleşdirilen meýilnamany aýyr» düwmesine ýene basyň.',
   'deload.ordinary': 'Maksatnamanyň adaty maksatlary',
   'technique.image': '{{name}}: {{phase}}',
   'templates.deleteTitle': 'Türgenleşigi pozmalymy?',
-  'templates.deleteMessage': '«{{name}}» pozulmalymy? Dowam edýän we tamamlanan türgenleşikler üýtgemez.',
+  'templates.deleteMessage':
+    '«{{name}}» pozulmalymy? Dowam edýän we tamamlanan türgenleşikler üýtgemez.',
   'templates.deleteConfirm': 'Türgenleşigi poz',
   'templates.keep': 'Türgenleşigi sakla',
   'templates.resume': 'Dowam edýän türgenleşigi aç',
@@ -63,7 +72,8 @@ export default {
   'templates.resumeNamed': '{{name}} boýunça dowam edýän türgenleşige dolan',
   'templates.startNamed': 'Başla: {{name}}',
   'templates.hint': 'Goşmaça hereketler üçin basyp saklaň',
-  'templates.duplicateError': 'Türgenleşigiň nusgasy döredilmedi. Gaýtadan synanyşyň.',
+  'templates.duplicateError':
+    'Türgenleşigiň nusgasy döredilmedi. Gaýtadan synanyşyň.',
   'templates.hideError': 'Türgenleşik gizlenmedi. Gaýtadan synanyşyň.',
   'templates.deleteError': 'Türgenleşik pozulmady. Gaýtadan synanyşyň.',
   'plan.startError': 'Türgenleşige başlap bolmady',
@@ -79,17 +89,23 @@ export default {
   'plan.completed': 'Tamamlandy',
   'plan.missed': 'Geçirildi · taýýar bolanyňyzda saýlaň',
   'plan.planned': 'Meýilleşdirildi',
-  'plan.recovery': 'Beýleki günler dikeliş üçin. Geçirilen türgenleşikleriň toplumlary başga türgenleşige goşulmaýar.',
-  'plan.reduced': 'Saýlawyňyza görä, ilkinji meýilleşdirilen türgenleşikde her maşk üçin 1 iş toplumy.',
+  'plan.recovery':
+    'Beýleki günler dikeliş üçin. Geçirilen türgenleşikleriň toplumlary başga türgenleşige goşulmaýar.',
+  'plan.reduced':
+    'Saýlawyňyza görä, ilkinji meýilleşdirilen türgenleşikde her maşk üçin 1 iş toplumy.',
   'plan.cardio': 'Kardio maslahaty',
-  'plan.cardioHelp': 'Ýöremek ýa-da welosiped sürmek · kem-kemden hepdede orta güýçde {{minutes, number}} minuta ýetiň. Ilki 10–15 minutlyk amatly türgenleşiklerden başlaň.',
+  'plan.cardioHelp':
+    'Ýöremek ýa-da welosiped sürmek · kem-kemden hepdede orta güýçde {{minutes, number}} minuta ýetiň. Ilki 10–15 minutlyk amatly türgenleşiklerden başlaň.',
   'plan.cardioDay': '{{date}} · maksat: {{minutes, number}} min',
-  'plan.unavailable': 'Maksatnamadaky bu türgenleşik üýtgedildi, pozuldy ýa-da elýeterli däl. Profilde türgenleşikleri gözden geçiriň; özbaşdak türgenleşikler elýeterli.',
+  'plan.unavailable':
+    'Maksatnamadaky bu türgenleşik üýtgedildi, pozuldy ýa-da elýeterli däl. Profilde türgenleşikleri gözden geçiriň; özbaşdak türgenleşikler elýeterli.',
   'plan.start': 'Meýilleşdirilen türgenleşige başla · {{key}}',
-  'plan.resume': 'Täze türgenleşige başlamazdan öň ýokarda görkezilen türgenleşigi dowam etdiriň.',
+  'plan.resume':
+    'Täze türgenleşige başlamazdan öň ýokarda görkezilen türgenleşigi dowam etdiriň.',
   'plan.complete': 'Şu hepdä meýilleşdirilen türgenleşikler tamamlandy.',
   'plan.manage': 'Profilde türgenleşikleri gözden geçir',
-  'plan.recoveryError': 'Maksatnamany dikeltmek tamamlanmady. Türgenleşikleriňiz elýeterli. Gaýtadan synanyşyň, maksatnamany täzeden döretmäň.',
+  'plan.recoveryError':
+    'Maksatnamany dikeltmek tamamlanmady. Türgenleşikleriňiz elýeterli. Gaýtadan synanyşyň, maksatnamany täzeden döretmäň.',
   'plan.retry': 'Maksatnamany gaýtadan dikelt',
   'technique.title': 'Ýerine ýetiriş usuly',
   'technique.statistics': 'Statistika',
@@ -102,14 +118,18 @@ export default {
   'technique.checks': 'Esasy barlaglar',
   'technique.mistakes': 'Ýygy goýberilýän ýalňyşlar',
   'technique.sources': 'Çeşmeler',
-  'technique.sourceNote': 'CRESUM aşakdaky çeşmeleri gysgaça düşündirýär; bu şahsy baha beriş däl.',
+  'technique.sourceNote':
+    'CRESUM aşakdaky çeşmeleri gysgaça düşündirýär; bu şahsy baha beriş däl.',
   'technique.sourceCheckedOn': 'Çeşmäniň barlanan senesi: {{date}}.',
   'technique.openSource': 'Çeşmäni aç: {{title}}',
-  'technique.linkError': 'Çeşme açylmady. Internete birigeniňizde gaýtadan synanyşyň.',
-  'technique.safety': 'Gözegçilik edip biljek agramyňyzy saýlaň we ulanýan enjamyňyzyň sazlama görkezmelerine eýeriň. Hereket agyry döredýän bolsa saklanyň; alamatlar ýüze çyksa ýa-da enjam size nätanyş bolsa, hünärli adamdan maslahat alyň.',
+  'technique.linkError':
+    'Çeşme açylmady. Internete birigeniňizde gaýtadan synanyşyň.',
+  'technique.safety':
+    'Gözegçilik edip biljek agramyňyzy saýlaň we ulanýan enjamyňyzyň sazlama görkezmelerine eýeriň. Hereket agyry döredýän bolsa saklanyň; alamatlar ýüze çyksa ýa-da enjam size nätanyş bolsa, hünärli adamdan maslahat alyň.',
   'technique.unavailable': 'Bu maşkyň ýerine ýetiriş usuly elýeterli däl.',
   'technique.closeViewer': 'Doly ekranly suraty ýapmak',
-  'technique.viewerNote': 'BAŞLANGYÇ we AHYRKY suratlar wizual barlagdan soň şu ýerde peýda bolar.',
+  'technique.viewerNote':
+    'BAŞLANGYÇ we AHYRKY suratlar wizual barlagdan soň şu ýerde peýda bolar.',
   'technique.start': 'BAŞLANGYÇ',
   'technique.finish': 'AHYRKY ÝAGDAÝ',
   'technique.showStart': 'BAŞLANGYJY görkez',

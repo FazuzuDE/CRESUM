@@ -11,7 +11,6 @@ export default {
   'exerciseMuscles.lowerBack':
     'Bil myşsalary fassiýanyň aşagyndaky ýerleşişine görä shema görnüşinde görkezilýär.',
   'exerciseMuscles.none': 'Sanawda ýok',
-
   'library.shortTitle': 'Kitaphana',
   'library.recent': 'Soňkylar',
   'library.favorites': 'Halananlar',
@@ -40,7 +39,8 @@ export default {
   'library.emptyHint': 'Başga gözleg sözüni ýa-da süzgüji synap görüň.',
   'library.view': '{{name}} maşkyny görmek',
   'library.statisticsFor': '{{name}}: statistika',
-  'library.statisticsHint': 'Maşky saýlamazdan, ýatda saklanan netijeleri açýar',
+  'library.statisticsHint':
+    'Maşky saýlamazdan, ýatda saklanan netijeleri açýar',
   'library.statistics': 'Statistika',
   'library.selectName': '{{name}} maşkyny saýlamak',
   'library.select': 'Saýla',

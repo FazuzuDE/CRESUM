@@ -5,11 +5,14 @@ export default {
   'raw.accent': 'Tapawutlandyryjy reňk',
   'raw.gym': 'Sport zaly',
   'quick.title': 'Çalt tekst girizişi',
-  'quick.hint': 'Agramy, ölçeg birligini we gaýtalama sanyny giriziň. Mysal: {{example}}',
-  'quick.error': 'Maşky, agramy, ölçeg birligini we gaýtalamalary barlaň. Diňe galan toplumlary ulanyň.',
+  'quick.hint':
+    'Agramy, ölçeg birligini we gaýtalama sanyny giriziň. Mysal: {{example}}',
+  'quick.error':
+    'Maşky, agramy, ölçeg birligini we gaýtalamalary barlaň. Diňe galan toplumlary ulanyň.',
   'editor.restSeconds': 'Bu meýilnamadaky dynç (sekunt)',
   'error.editorEmpty': 'Iň bolmanda bir maşk saýlaň.',
-  'error.editorUnavailable': 'Ýatda saklamazdan öň elýeterli däl maşklary aýryň ýa-da çalşyň.',
+  'error.editorUnavailable':
+    'Ýatda saklamazdan öň elýeterli däl maşklary aýryň ýa-da çalşyň.',
   'error.editorMissing': 'Şablon indi elýeterli däl.',
   'editor.discardTitle': 'Türgenleşikdäki üýtgeşmeleri ýatyrmalymy?',
   'editor.discardMessage': 'Ýatda saklanmadyk üýtgeşmeleriňiz ýitiriler.',
@@ -25,7 +28,8 @@ export default {
   'editor.weight': 'Başlangyç agram ({{weightUnit}}) · hökmany däl',
   'editor.weightLabel': 'Başlangyç agram, kilogramda',
   'editor.unset': 'Bellenmedik',
-  'editor.help': 'Meýilleşdirilen bahalary türgenleşik wagtynda üýtgedip bolýar.',
+  'editor.help':
+    'Meýilleşdirilen bahalary türgenleşik wagtynda üýtgedip bolýar.',
   'editor.updateExercise': 'Maşky täzele',
   'editor.addExercise': 'Maşk goş',
   'editor.exercises': {
@@ -49,8 +53,10 @@ export default {
   'editor.cancel': 'Ýatyr',
   'error.editorName': 'Türgenleşigiň adyny giriziň.',
   'error.editorDuplicate': 'Bu maşk eýýäm şu türgenleşikde bar.',
-  'error.editorSets': 'Meýilleşdirilen toplumlaryň sanyny 1–20 aralygynda giriziň.',
+  'error.editorSets':
+    'Meýilleşdirilen toplumlaryň sanyny 1–20 aralygynda giriziň.',
   'error.editorWeight': 'Noldan kiçi bolmadyk dogry agramy giriziň.',
-  'error.editorReview': 'Ýatda saklamazdan öň türgenleşigiň adyny, maşklary we meýilleşdirilen bahalary barlaň.',
+  'error.editorReview':
+    'Ýatda saklamazdan öň türgenleşigiň adyny, maşklary we meýilleşdirilen bahalary barlaň.',
   'error.editorSave': 'Türgenleşik ýatda saklanmady. Gaýtadan synanyşyň.',
 } as const;

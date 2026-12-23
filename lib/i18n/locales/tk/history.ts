@@ -11,16 +11,19 @@ export default {
     one: '{{count, number}} tamamlanan toplum',
     other: '{{count, number}} tamamlanan toplum',
   },
-  'history.set': 'Toplum {{index, number}} · {{weight}} {{weightUnit}} × {{reps}}',
+  'history.set':
+    'Toplum {{index, number}} · {{weight}} {{weightUnit}} × {{reps}}',
   'history.bilateralSet':
     'Toplum {{index, number}} · {{weight}} {{weightUnit}} × {{reps}} çep / {{other}} sag',
   'history.noSets': 'Tamamlanan toplum ýok',
   'history.filterButton': 'Süzgüç · {{filter}}',
   'history.filter': 'Taryhy süzmek',
   'history.open': '{{name}} türgenleşiginiň jikme-jikliklerini açmak',
-  'history.hint': 'Ýatda saklanan maşklary, agramlary we gaýtalamalary görkezýär',
+  'history.hint':
+    'Ýatda saklanan maşklary, agramlary we gaýtalamalary görkezýär',
   'history.noRange': 'Bu seneleriň arasynda türgenleşik ýok.',
-  'history.empty': 'Ilkinji türgenleşigiňizi tamamlasaňyz, ol şu ýerde görkeziler.',
+  'history.empty':
+    'Ilkinji türgenleşigiňizi tamamlasaňyz, ol şu ýerde görkeziler.',
   'history.allWorkouts': 'Ähli türgenleşikler',
   'history.lastCount': {
     one: 'Soňky {{count, number}} türgenleşik',

@@ -7,7 +7,8 @@ export default {
   'scroll.down': 'Aşak süýşüriň',
   'scroll.top': 'Sahypanyň başyna dolanmak',
   'scroll.section': 'Bölümiň başyna dolanmak',
-  'scroll.hint': 'Birinji gezek basanyňyzda bölümiň başyna, ikinji gezek basanyňyzda sahypanyň başyna geçersiňiz',
+  'scroll.hint':
+    'Birinji gezek basanyňyzda bölümiň başyna, ikinji gezek basanyňyzda sahypanyň başyna geçersiňiz',
   'common.retry': 'Gaýtadan synanyşyň',
   'common.cancel': 'Ýatyr',
   'common.done': 'Taýýar',
@@ -19,7 +20,9 @@ export default {
   },
   'language.title': 'Dil',
   'language.system': 'Ulgamyň dili',
-  'language.readError': 'Dil sazlamalary ýüklenmedi. Türgenleşikleriňiz elýeterli. Gaýtadan synanyşyň.',
-  'language.saveError': 'Dil ýatda saklanmady. Öňki saýlawyňyz üýtgemedi. Gaýtadan synanyşyň.',
+  'language.readError':
+    'Dil sazlamalary ýüklenmedi. Türgenleşikleriňiz elýeterli. Gaýtadan synanyşyň.',
+  'language.saveError':
+    'Dil ýatda saklanmady. Öňki saýlawyňyz üýtgemedi. Gaýtadan synanyşyň.',
   'language.description': 'Şu enjamda ulanyljak dili saýlaň.',
 } as const;

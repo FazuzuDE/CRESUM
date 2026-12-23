@@ -27,7 +27,8 @@ export default {
   'home.today': 'Şu gün',
   'home.noAvailable': 'Elýeterli maşklary bolan şablon ýok',
   'home.noTemplates': 'Türgenleşik şablony elýeterli däl',
-  'home.editTemplate': 'Elýeterli maşklary saýlamak üçin Profilde şablony üýtgediň.',
+  'home.editTemplate':
+    'Elýeterli maşklary saýlamak üçin Profilde şablony üýtgediň.',
   'home.createTemplate': 'Başlamak üçin Profilde şablon dörediň.',
   'home.resume': 'Dowam et: {{name}}',
   'home.startNamed': 'Başla: {{name}}',
@@ -44,7 +45,8 @@ export default {
     one: '{{count, number}} maşk',
     other: '{{count, number}} maşk',
   },
-  'home.availability': '{{available, number}} elýeterli · {{unavailable, number}} elýeterli däl',
+  'home.availability':
+    '{{available, number}} elýeterli · {{unavailable, number}} elýeterli däl',
   'home.fourWeeks': 'Soňky 4 hepde',
   'home.completed': {
     one: '{{count, number}} tamamlanan türgenleşik',
@@ -65,11 +67,14 @@ export default {
   'home.dayToday': '{{date}}: {{completed}}, şu gün',
   'home.last': 'SOŇKY TÜRGENLEŞIK',
   'home.volume': 'Göwrüm: {{value}} {{weightUnit}}',
-  'home.empty': 'Entek tamamlanan türgenleşik ýok. Ilkinji türgenleşigiňizi tamamlasaňyz, ol şu ýerde görkeziler.',
+  'home.empty':
+    'Entek tamamlanan türgenleşik ýok. Ilkinji türgenleşigiňizi tamamlasaňyz, ol şu ýerde görkeziler.',
   'home.templates': 'Türgenleşik şablonlary',
   'home.moreTemplates': 'Has köp şablon',
-  'home.finishFirst': 'Başga türgenleşige başlamazdan öň häzirki türgenleşigi tamamlaň.',
-  'home.finishHint': 'Täze türgenleşikden öň dowam edýän türgenleşigi tamamlaň.',
+  'home.finishFirst':
+    'Başga türgenleşige başlamazdan öň häzirki türgenleşigi tamamlaň.',
+  'home.finishHint':
+    'Täze türgenleşikden öň dowam edýän türgenleşigi tamamlaň.',
   'home.start': 'Başla',
   'home.welcomeNamed': 'Hoş geldiňiz, {{name}}!',
   'home.welcomeBack': 'Täzeden hoş geldiňiz',
@@ -77,17 +82,22 @@ export default {
   'home.greeting': 'Ösüş üçin amatly gün.',
   'home.openProfile': 'Profili aç',
   'home.customize': 'Baş sahypany sazla',
-  'home.loadError': 'Baş sahypanyň ýerleşişi ýüklenmedi. Adaty bloklar görkezilýär; türgenleşikleriňiz elýeterli.',
+  'home.loadError':
+    'Baş sahypanyň ýerleşişi ýüklenmedi. Adaty bloklar görkezilýär; türgenleşikleriňiz elýeterli.',
   'home.retry': 'Ýerleşişi gaýtadan ýükle',
   'home.reset': 'Baş sahypanyň adaty ýerleşişini dikelt',
-  'home.saveError': 'Baş sahypanyň ýerleşişi ýatda saklanmady. Gaýtadan synanyşyň.',
-  'home.editHint': 'Bloklary göçürmek üçin basyp saklaň we süýşüriň. Ýatda saklamak üçin «Taýýar» düwmesine basyň.',
+  'home.saveError':
+    'Baş sahypanyň ýerleşişi ýatda saklanmady. Gaýtadan synanyşyň.',
+  'home.editHint':
+    'Bloklary göçürmek üçin basyp saklaň we süýşüriň. Ýatda saklamak üçin «Taýýar» düwmesine basyň.',
   'home.cancel': 'Ýatyr',
   'home.saving': 'Ýerleşiş ýatda saklanýar…',
   'home.done': 'Taýýar',
   'home.order': 'Tertip we görünüş',
-  'home.saveDraftError': 'Baş sahypanyň ýerleşişi ýatda saklanmady. «Taýýar» düwmesine gaýtadan basyň ýa-da ýatyryň.',
-  'home.editorIntro': 'Haýsy bloklaryň görünjegini we olaryň tertibini saýlaň. Türgenleşik düwmesi görünmegini dowam etdirer.',
+  'home.saveDraftError':
+    'Baş sahypanyň ýerleşişi ýatda saklanmady. «Taýýar» düwmesine gaýtadan basyň ýa-da ýatyryň.',
+  'home.editorIntro':
+    'Haýsy bloklaryň görünjegini we olaryň tertibini saýlaň. Türgenleşik düwmesi görünmegini dowam etdirer.',
   'home.widget.week': 'Hepdäňiz',
   'home.widget.primary': 'Türgenleşige başla / dowam et',
   'home.widget.summary': 'Türgenleşigiň gysgaça maglumaty',
@@ -99,14 +109,18 @@ export default {
   'home.shown': 'Görkezilýär',
   'home.hidden': 'Gizlenen',
   'home.show': 'Görkez: {{label}}',
-  'home.storage': 'Sazlama şu enjamda ýatda saklanýar. Käbir bloklar diňe maglumat bar bolsa görünýär. Türgenleşik maglumatlary arassalansa-da, baş sahypanyň ýerleşişi saklanýar; ol ätiýaçlyk nusgalaryna we bulut sinhronlamasyna goşulmaýar.',
-  'home.editorError': 'Baş sahypanyň ýerleşişi ýatda saklanmady. Gaýtadan synanyşyň ýa-da ýatyryň.',
+  'home.storage':
+    'Sazlama şu enjamda ýatda saklanýar. Käbir bloklar diňe maglumat bar bolsa görünýär. Türgenleşik maglumatlary arassalansa-da, baş sahypanyň ýerleşişi saklanýar; ol ätiýaçlyk nusgalaryna we bulut sinhronlamasyna goşulmaýar.',
+  'home.editorError':
+    'Baş sahypanyň ýerleşişi ýatda saklanmady. Gaýtadan synanyşyň ýa-da ýatyryň.',
   'home.saveLayout': 'Ýerleşişi ýatda sakla',
   'home.restoreOrder': 'Adaty tertibi dikelt',
-  'home.editAnnounce': 'Baş sahypa üýtgedilýär. Bloklary süýşüriň, soň «Taýýar» ýa-da «Ýatyr» düwmesine basyň.',
+  'home.editAnnounce':
+    'Baş sahypa üýtgedilýär. Bloklary süýşüriň, soň «Taýýar» ýa-da «Ýatyr» düwmesine basyň.',
   'home.moved': 'Blok süýşürildi. Ýeri: {{index, number}} / {{total, number}}.',
   'home.position': '{{label}}, ýeri: {{index, number}} / {{total, number}}',
-  'home.dragHint': 'Tertibi üýtgetmek üçin basyp saklaň we süýşüriň. Düwmeler «Tertip we görünüş» bölüminde bar.',
+  'home.dragHint':
+    'Tertibi üýtgetmek üçin basyp saklaň we süýşüriň. Düwmeler «Tertip we görünüş» bölüminde bar.',
   'calendar.title': 'Senenama',
   'calendar.close': 'Senenamany ýapmak',
   'calendar.empty': 'Bu senede tamamlanan türgenleşik ýok.',

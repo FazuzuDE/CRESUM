@@ -17,9 +17,12 @@ export default {
   'equipment.configureSets': 'Toplumlar',
   'equipment.plannedReps': 'Meýilleşdirilen gaýtalamalar',
   'equipment.addSets': 'Toplum goş',
-  'equipment.valuesError': 'Tutawaç saýlaň we 1–20 toplum üçin dogry agram hem gaýtalama sanyny giriziň.',
-  'equipment.duplicate': 'Bu görnüş eýýäm toparyň daşynda bar. Üýtgetmek üçin şol maşky açyň.',
-  'equipment.saveError': 'Ýatda saklanmady. Sazlamalaryňyz ýerinde; gaýtadan synanyşyň.',
+  'equipment.valuesError':
+    'Tutawaç saýlaň we 1–20 toplum üçin dogry agram hem gaýtalama sanyny giriziň.',
+  'equipment.duplicate':
+    'Bu görnüş eýýäm toparyň daşynda bar. Üýtgetmek üçin şol maşky açyň.',
+  'equipment.saveError':
+    'Ýatda saklanmady. Sazlamalaryňyz ýerinde; gaýtadan synanyşyň.',
   'equipment.rowWeight': 'Toplum {{index}}: agram',
   'equipment.rowReps': 'Toplum {{index}}: gaýtalamalar',
   'equipment.removeRow': 'Meýilleşdirilen toplumy aýyrmak: {{index}}',
@@ -27,8 +30,10 @@ export default {
   'equipment.addGroup': 'Topary türgenleşige goşmak',
   'equipment.cancel': 'Yza',
   'equipment.changeAttachment': 'Indiki toplumlar üçin goşundyny çalyşmak',
-  'equipment.syncPending': 'Goşundy toparlary şu enjamda ýatda saklanýar. Bulut goldawy täzeleme talap edýär; beýleki türgenleşikler sinhronlanyp bilýär.',
-  'equipment.sharePending': 'Bu meýilnama şu enjamda ýatda saklandy. Goşundy toparlaryny çap etmek üçin serweri täzelemeli.',
+  'equipment.syncPending':
+    'Goşundy toparlary şu enjamda ýatda saklanýar. Bulut goldawy täzeleme talap edýär; beýleki türgenleşikler sinhronlanyp bilýär.',
+  'equipment.sharePending':
+    'Bu meýilnama şu enjamda ýatda saklandy. Goşundy toparlaryny çap etmek üçin serweri täzelemeli.',
   'equipment.handle': 'Tutawaç',
   'equipment.accessories': 'Goşundylar',
   'equipment.compact': 'Gysga ergonomik tutawaç',

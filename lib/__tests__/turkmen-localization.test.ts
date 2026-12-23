@@ -73,7 +73,7 @@ it('preserves Turkmen dates and numbers without device ICU support', () => {
   }
 });
 
-it('covers every exercise, attachment and muscle with two authored synonyms', () => {
+it('covers exercise, equipment and muscle aliases', () => {
   const { exercise, equipment, muscle } = searchAliases.tk;
   expect(Object.keys(exercise)).toHaveLength(136);
   expect(Object.keys(equipment)).toHaveLength(77);
@@ -82,8 +82,12 @@ it('covers every exercise, attachment and muscle with two authored synonyms', ()
     ...Object.values(exercise),
     ...Object.values(equipment),
     ...Object.values(muscle),
-  ])
-    expect(new Set(terms).size).toBe(2);
+  ]) {
+    expect(terms.length).toBeGreaterThanOrEqual(2);
+    expect(new Set(terms).size).toBe(terms.length);
+  }
+  expect(exercise['machine-hack-squat']).toHaveLength(3);
+  expect(exercise['cable-rope-face-pull'].length).toBeGreaterThanOrEqual(8);
   for (const locale of ['tk', 'de', 'fr'] as const) {
     for (const query of [
       'Döş daýançly T-mil çekişi',
