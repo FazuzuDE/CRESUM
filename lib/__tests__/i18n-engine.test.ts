@@ -106,7 +106,8 @@ it('resolves ordered device locales safely and respects manual choice', () => {
   expect(resolveLocale('system', ['da-DK', 'de-AT'])).toBe('da');
   expect(resolveLocale('system', ['da', 'de-AT'])).toBe('da');
   expect(resolveLocale('system', ['is-IS', 'de-AT'])).toBe('is');
-  expect(resolveLocale('system', ['fo-FO', 'de-AT'])).toBe('de');
+  expect(resolveLocale('system', ['fo-FO', 'de-AT'])).toBe('fo');
+  expect(resolveLocale('system', ['fo-Cyrl-FO', 'de-AT'])).toBe('de');
   expect(resolveLocale('de', ['is-IS'])).toBe('de');
   expect(resolveLocale('system', ['???', 'zh-CN'])).toBe('zh-Hans');
   expect(resolveLocale('system', ['zh-Hant', 'de-AT'])).toBe('zh-Hant');

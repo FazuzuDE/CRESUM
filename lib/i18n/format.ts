@@ -24,6 +24,12 @@ import {
   needsIcelandicNumberFallback,
 } from './icelandic-formats';
 import {
+  formatFaroeseDateFallback,
+  formatFaroeseNumberFallback,
+  needsFaroeseDateFallback,
+  needsFaroeseNumberFallback,
+} from './faroese-formats';
+import {
   formatAlbanianDateFallback,
   formatAlbanianNumberFallback,
   needsAlbanianDateFallback,
@@ -115,6 +121,7 @@ export function formatLocaleTag(locale: AppLocale) {
   if (locale === 'lo') return 'lo-LA';
   if (locale === 'mk') return 'mk-MK';
   if (locale === 'tg') return 'tg-TJ';
+  if (locale === 'fo') return 'fo-FO';
   if (locale === 'ca') return 'ca-ES';
   if (locale === 'ga') return 'ga-IE';
   if (locale === 'sq') return 'sq-AL';
@@ -189,6 +196,8 @@ export function formatNumber(
   if (locale === 'lo') return formatLaoNumber(value, options);
   if (locale === 'mk') return formatMacedonianNumber(value, options);
   if (locale === 'tg') return formatTajikNumber(value, options);
+  if (locale === 'fo' && needsFaroeseNumberFallback())
+    return formatFaroeseNumberFallback(value, options);
   if (locale === 'lb' && needsLuxembourgishNumberFallback())
     return formatLuxembourgishNumberFallback(value, options);
   if (locale === 'eu' && needsBasqueNumberFallback())
@@ -222,6 +231,8 @@ export function formatDate(
   if (locale === 'lo') return formatLaoDate(epochMs, options);
   if (locale === 'mk') return formatMacedonianDate(epochMs, options);
   if (locale === 'tg') return formatTajikDate(epochMs, options);
+  if (locale === 'fo' && needsFaroeseDateFallback())
+    return formatFaroeseDateFallback(new Date(epochMs), options);
   if (locale === 'lb' && needsLuxembourgishDateFallback())
     return formatLuxembourgishDateFallback(new Date(epochMs), options);
   if (locale === 'eu' && needsBasqueDateFallback())

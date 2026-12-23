@@ -234,6 +234,7 @@ const defaultLocales = (Object.keys(localeRegistry) as AppLocale[]).filter(
     locale !== 'hr' &&
     locale !== 'sk' &&
     locale !== 'tg' &&
+    locale !== 'fo' &&
     locale !== 'bg',
 );
 function localSearchTerms(locale: AppLocale, values: readonly string[]) {
@@ -335,6 +336,8 @@ function buildSearchDocuments(locales: readonly AppLocale[]) {
 
 const documents = buildSearchDocuments(defaultLocales);
 const tajikExact = buildSearchDocuments(['tg']);
+const faroeseExact = buildSearchDocuments(['fo']);
+let faroeseDocuments: Map<string, SearchDocument> | undefined;
 let tajikDocuments: Map<string, SearchDocument> | undefined;
 const hungarianExact = buildSearchDocuments(['hu']);
 const croatianExact = buildSearchDocuments(['hr']);
@@ -544,6 +547,12 @@ let slovakDocuments: Map<string, SearchDocument> | undefined;
 let croatianDocuments: Map<string, SearchDocument> | undefined;
 let hungarianDocuments: Map<string, SearchDocument> | undefined;
 function searchDocumentsFor(locale: AppLocale) {
+  if (locale === 'fo') {
+    return (faroeseDocuments ??= buildSearchDocuments([
+      ...defaultLocales,
+      'fo',
+    ]));
+  }
   if (locale === 'tg') {
     return (tajikDocuments ??= buildSearchDocuments([...defaultLocales, 'tg']));
   }
@@ -979,6 +988,20 @@ export function exerciseSearchScore(
     )
       return 1;
   }
+  // Faroese fuzzy tokens must not affect ranking in existing interface languages.
+  if (!best && id && locale !== 'fo') {
+    const exactFaroese = faroeseExact.get(id);
+    if (
+      exactFaroese &&
+      query.values.some(
+        (value) =>
+          exactFaroese.names.values.includes(value) ||
+          exactFaroese.equipment.values.includes(value) ||
+          exactFaroese.muscle.values.includes(value),
+      )
+    )
+      return 1;
+  }
   return best;
 }
 
@@ -998,6 +1021,7 @@ let luxembourgishEquipmentIndex: Map<string, Field> | undefined;
 let basqueEquipmentIndex: Map<string, Field> | undefined;
 let hebrewEquipmentIndex: Map<string, Field> | undefined;
 let tajikEquipmentIndex: Map<string, Field> | undefined;
+let faroeseEquipmentIndex: Map<string, Field> | undefined;
 export function searchEquipment(query: string, locale?: AppLocale) {
   const terms = prepareExerciseQuery(query);
   if (!terms.values.length) return exerciseEquipmentCatalog;
@@ -1017,6 +1041,7 @@ export function searchEquipment(query: string, locale?: AppLocale) {
         entry !== 'mn' &&
         entry !== 'fa' &&
         entry !== 'tg' &&
+        entry !== 'fo' &&
         entry !== 'fil',
     );
     equipmentIndex = new Map(
@@ -1249,6 +1274,14 @@ export function searchEquipment(query: string, locale?: AppLocale) {
       return [id, field([label('tg', key), ...searchAliases.tg.equipment[id]])];
     }),
   );
+  faroeseEquipmentIndex ??= new Map(
+    exerciseEquipmentCatalog.map((item) => {
+      const id = item.id as keyof SearchAliasCatalog['equipment'];
+      const key =
+        'messageKey' in item ? item.messageKey : `catalog.equipment.${id}`;
+      return [id, field([label('fo', key), ...searchAliases.fo.equipment[id]])];
+    }),
+  );
   return exerciseEquipmentCatalog.filter(
     (item) =>
       terms.values.some((term) =>
@@ -1319,6 +1352,11 @@ export function searchEquipment(query: string, locale?: AppLocale) {
         locale === 'tg'
           ? fieldScore(tajikEquipmentIndex!.get(item.id)!, term) > 0
           : tajikEquipmentIndex!.get(item.id)!.values.includes(term),
+      ) ||
+      terms.values.some((term) =>
+        locale === 'fo'
+          ? fieldScore(faroeseEquipmentIndex!.get(item.id)!, term) > 0
+          : faroeseEquipmentIndex!.get(item.id)!.values.includes(term),
       ) ||
       terms.values.some((term) => fieldScore(index.get(item.id)!, term) > 0) ||
       hebrewTerms.some(

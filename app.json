@@ -83,6 +83,7 @@
       "lo": "./lib/i18n/locales/lo/native.json",
       "mk": "./lib/i18n/locales/mk/native.json",
       "tg": "./lib/i18n/locales/tg/native.json",
+      "fo": "./lib/i18n/locales/fo/native.json",
       "he": "./lib/i18n/locales/he/native.json",
       "kk": "./lib/i18n/locales/kk/native.json",
       "be": "./lib/i18n/locales/be/native.json",

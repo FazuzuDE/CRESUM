@@ -80,7 +80,8 @@ export function createTranslator(
     locale === 'ka' ||
     locale === 'az' ||
     locale === 'mk' ||
-    locale === 'tg'
+    locale === 'tg' ||
+    locale === 'fo'
   )
     engine.services.formatter?.addCached(
       'number',
@@ -92,9 +93,11 @@ export function createTranslator(
       : undefined;
   const tajikPluralFallback =
     locale === 'tg' && !Intl.PluralRules.supportedLocalesOf('tg').length;
+  const faroesePluralFallback =
+    locale === 'fo' && !Intl.PluralRules.supportedLocalesOf('fo').length;
   const translate = ((key: string, options?: Record<string, unknown>) => {
     if (
-      (mkPlural || tajikPluralFallback) &&
+      (mkPlural || tajikPluralFallback || faroesePluralFallback) &&
       typeof options?.count === 'number' &&
       !options.ordinal &&
       !options.context
@@ -107,7 +110,9 @@ export function createTranslator(
         const n = Math.abs(options.count);
         const category =
           mkPlural?.select(options.count) ??
-          (Number.isFinite(n) && (n < 1 || n === 1) ? 'one' : 'other');
+          (Number.isFinite(n) && (n === 1 || (tajikPluralFallback && n < 1))
+            ? 'one'
+            : 'other');
         const variant = `${key}_${category}`;
         if (engine.exists(variant, { lng: locale, fallbackLng: false }))
           return engine.t(variant, options);
