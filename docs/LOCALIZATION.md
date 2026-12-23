@@ -1537,3 +1537,24 @@ text sizes. Select پښتو, restart, enter `۱۲٫۵ kg ۸` and `12,5 kg 8`, sa
 and inspect actual workout history. Review RTL reading order and usable
 controls. Independent fluent linguistic review and physical-device acceptance
 remain separate; keep the release flag false.
+
+## Divehi (dv-MV)
+
+Divehi uses canonical app locale `dv`, Maldives device locale `dv-MV` and
+the Thaana right-to-left script; explicit non-Thaana script tags are not selected.
+The registry drives the Maldives flag, native name and cyclic selector. CLDR
+default Latin digits are retained, Arabic-Indic keyboard digits normalize to
+the stored decimal value, and the cardinal rule is one iff n = 1. Gregorian
+date fallback uses government-attested full month and weekday names when
+device Intl lacks Divehi. Review abbreviation/clock conventions on physical
+devices. The offline exercise/equipment/muscle identifiers are unchanged;
+Divehi exact alternatives work in other interface languages without changing
+existing fuzzy rankings.
+
+Owner authorized Google-assisted public locale text translation on 2026-12-23.
+All candidate text, exercise technique and search alternatives are structurally
+covered; independent fluent review of the exercise terminology, safety
+instructions and natural gym aliases remains pending. Keep the release flag
+false until web, native and linguistic acceptance. Inspect mixed-direction
+text, numeric input, name wrapping, actual glyphs and narrow-screen layout
+using both physical platforms before release.

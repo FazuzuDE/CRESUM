@@ -1,0 +1,87 @@
+import { catalogs } from '../i18n/messages';
+import { localeRegistry, resolveLocale } from '../i18n/registry';
+import {
+  formatLocaleTag,
+  formatNumber,
+  formatEntryNumber,
+} from '../i18n/format';
+import { createTranslator } from '../i18n/engine';
+import { searchAliases } from '../i18n/search/aliases';
+import { searchLocalizedExercises } from '../i18n/catalog';
+import { searchEquipment } from '../i18n/search/engine';
+import { exerciseLibrary } from '../exercise-library';
+import { startWorkout, toggleSet, finishWorkout } from '../workout-engine';
+import {
+  applyQuickSets,
+  parseQuickSets,
+  quickSetValues,
+} from '../quick-set-entry';
+import { newestFirstHistory } from '../workout-history';
+
+it('selects canonical Divehi, preserves Thaana RTL and Gregorian numeric entry', () => {
+  for (const tag of ['dv', 'dv-MV', 'dv-Thaa-MV'])
+    expect(resolveLocale('system', [tag, 'en'])).toBe('dv');
+  expect(resolveLocale('system', ['dv-Latn-MV', 'en'])).toBe('en');
+  expect(localeRegistry.dv).toMatchObject({
+    direction: 'rtl',
+    released: false,
+  });
+  expect(formatLocaleTag('dv')).toBe('dv-MV');
+  expect(formatNumber('dv', 1234.5)).toBe('1,234.5');
+  expect(formatEntryNumber('dv', '١٢٫٥٠')).toBe('12.50');
+  expect(Object.keys(catalogs.dv).sort()).toEqual(
+    Object.keys(catalogs.en).sort(),
+  );
+});
+
+it('retains the local search index with exact Thaana alternatives from other UI languages', () => {
+  expect(Object.keys(searchAliases.dv.exercise)).toHaveLength(136);
+  expect(Object.keys(searchAliases.dv.equipment)).toHaveLength(77);
+  expect(Object.keys(searchAliases.dv.muscle)).toHaveLength(17);
+  const aliases = searchAliases.dv.exercise['barbell-bench-press'];
+  const query = aliases.find((v) => /\p{Script=Thaana}/u.test(v))!;
+  for (const locale of ['dv', 'de'] as const) {
+    expect(
+      searchLocalizedExercises({ query }, locale).map((x) => x.id),
+    ).toContain('barbell-bench-press');
+  }
+  const eq = searchAliases.dv.equipment.barbell.find((v) =>
+    /\p{Script=Thaana}/u.test(v),
+  )!;
+  for (const locale of ['dv', 'de'] as const)
+    expect(searchEquipment(eq, locale).map((x) => x.id)).toContain('barbell');
+});
+
+it.each(['12.5', '12,5', '١٢٫٥', '۱۲٫۵'])(
+  'keeps canonical weight and reps through Divehi input %s and saved history',
+  (weight) => {
+    const id = 'barbell-bench-press';
+    const session = startWorkout(
+      { id: 'dv-test', name: 'ކަސްރަތު', exerciseIds: [id] },
+      exerciseLibrary,
+    );
+    const target = session.exercises[0];
+    const kg = catalogs.dv['progress.kg'];
+    const draft = parseQuickSets(`${weight} ${kg} 10`, target, 'dv', kg, 1)!;
+    const values = quickSetValues(draft.sets[0], draft.unit, id)!;
+    const updated = applyQuickSets(session, session.id, target.id, [
+      { id: target.sets[0].id, values },
+    ]);
+    const completed = toggleSet(
+      updated,
+      0,
+      0,
+      session.startedAt + 1000,
+    ).session;
+    const saved = newestFirstHistory([
+      finishWorkout(completed, session.startedAt + 2000),
+    ]);
+    expect(saved[0].exercises[0].sets[0]).toMatchObject({
+      weight: '12.5',
+      reps: '10',
+    });
+    expect(
+      createTranslator('dv')('common.setCount', { count: 2 }),
+    ).not.toContain('{{');
+  },
+);

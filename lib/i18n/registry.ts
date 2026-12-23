@@ -98,6 +98,7 @@ export const localeRegistry = {
     direction: 'ltr',
     released: false,
   },
+  dv: { flag: '🇲🇻', nativeName: 'ދިވެހިބަސް', direction: 'rtl', released: false },
   tg: { flag: '🇹🇯', nativeName: 'Тоҷикӣ', direction: 'ltr', released: false },
   fo: { flag: '🇫🇴', nativeName: 'Føroyskt', direction: 'ltr', released: false },
   tk: {
@@ -324,6 +325,11 @@ export function resolveLocale(
       const script = tag.toLowerCase().split('-')[1];
       if (/^[a-z]{4}$/.test(script ?? '') && script !== 'arab') continue;
       return 'ps';
+    }
+    if (language === 'dv') {
+      const script = tag.toLowerCase().split('-')[1];
+      if (/^[a-z]{4}$/.test(script ?? '') && script !== 'thaa') continue;
+      return 'dv';
     }
     if (language === 'tg') {
       const script = tag.toLowerCase().split('-')[1];

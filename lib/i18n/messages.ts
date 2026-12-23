@@ -740,6 +740,20 @@ import psProgress from './locales/ps/progress';
 import psSharing from './locales/ps/sharing';
 import psTechniqueContent from './locales/ps/technique-content';
 import psWorkout from './locales/ps/workout';
+import dvCatalog from './locales/dv/catalog';
+import dvCommon from './locales/dv/common';
+import dvEditor from './locales/dv/editor';
+import dvEquipment from './locales/dv/equipment';
+import dvHistory from './locales/dv/history';
+import dvHome from './locales/dv/home';
+import dvLibrary from './locales/dv/library';
+import dvOnboarding from './locales/dv/onboarding';
+import dvProfile from './locales/dv/profile';
+import dvProgramTechnique from './locales/dv/program-technique';
+import dvProgress from './locales/dv/progress';
+import dvSharing from './locales/dv/sharing';
+import dvTechniqueContent from './locales/dv/technique-content';
+import dvWorkout from './locales/dv/workout';
 import kaCatalog from './locales/ka/catalog';
 import kaCommon from './locales/ka/common';
 import kaEditor from './locales/ka/editor';
@@ -1966,6 +1980,22 @@ const ps = {
   ...psTechniqueContent,
   ...psWorkout,
 };
+const dv = {
+  ...dvCatalog,
+  ...dvCommon,
+  ...dvEditor,
+  ...dvEquipment,
+  ...dvHistory,
+  ...dvHome,
+  ...dvLibrary,
+  ...dvOnboarding,
+  ...dvProfile,
+  ...dvProgramTechnique,
+  ...dvProgress,
+  ...dvSharing,
+  ...dvTechniqueContent,
+  ...dvWorkout,
+};
 const ka = {
   ...kaCatalog,
   ...kaCommon,
@@ -2193,6 +2223,7 @@ export const catalogs = {
   fo,
   tk,
   ps,
+  dv,
   ka,
   uz,
   ga,

@@ -84,7 +84,8 @@ export function createTranslator(
     locale === 'fo' ||
     locale === 'tk' ||
     locale === 'ps' ||
-    locale === 'fa-AF'
+    locale === 'fa-AF' ||
+    locale === 'dv'
   )
     engine.services.formatter?.addCached(
       'number',
@@ -98,9 +99,14 @@ export function createTranslator(
     locale === 'tg' && !Intl.PluralRules.supportedLocalesOf('tg').length;
   const faroesePluralFallback =
     locale === 'fo' && !Intl.PluralRules.supportedLocalesOf('fo').length;
+  const divehiPluralFallback =
+    locale === 'dv' && !Intl.PluralRules.supportedLocalesOf('dv').length;
   const translate = ((key: string, options?: Record<string, unknown>) => {
     if (
-      (mkPlural || tajikPluralFallback || faroesePluralFallback) &&
+      (mkPlural ||
+        tajikPluralFallback ||
+        faroesePluralFallback ||
+        divehiPluralFallback) &&
       typeof options?.count === 'number' &&
       !options.ordinal &&
       !options.context

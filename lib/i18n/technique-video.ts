@@ -56,6 +56,7 @@ export const techniqueVideoLabel = {
   fo: 'Sjónband um rætta venjingartøkni',
   tk: 'Maşkyň ýerine ýetirilişiniň wideosy',
   ps: 'د حرکت د سمې طریقې ویډیو',
+  dv: 'ވިޑިއޯ',
   kk: 'Жаттығуды орындау техникасының бейнесі',
   is: 'Myndskeið um framkvæmd æfingar',
   be: 'Відэа з тэхнікай практыкавання',
