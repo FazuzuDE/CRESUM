@@ -55,3 +55,46 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   all four search partitions and Database contracts. It reported formatting and
   additional required exercise alias counts; corrected those without weakening
   tests. Full CI on the corrected head is required.
+
+- Final exact PR #595 head `cd29ec998d1f78035eaefaf0043cd94b9dbe1123`:
+  [all 13 PR checks passed](https://github.com/FazuzuDE/CRESUM/actions/runs/51307612888),
+  including online Expo compatibility and both native exports.
+- Squash merged as `fed48d8425096eebabae75a0af65e175de4fdfa3` (0.5.95,
+  67 languages / 70 picker variants).
+  [Exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51310242313)
+  completed successfully before the next PR was opened.
+
+## 2026-12-23 — Pashto (ps-AF)
+
+- Workstream: localization, primary account (Agent A), separate from Agent B.
+- Base develop: `38d16c91d2fac4ba6c77fb6dc13d891c83bd694f` (0.5.96).
+  The candidate is locally rebased onto the exact merged tree; all prior
+  develop checks passed.
+- Local source parity: 2475 keys / 2507 string leaves, including 864 technique
+  keys. 477 authored search aliases for 230 catalog IDs; 579 direct
+  replay cases passed. Catalog-specific alias thresholds, six quick-set
+  parsing cases and 25 native/reduced ICU formatting comparisons passed.
+- Keep the package separate from other languages; do not open a PR while
+  another versioned PR or the preceding develop CI is active. Fresh mandatory
+  online Expo and full CI are not yet established on this candidate. Independent
+  linguistic and physical-device acceptance remains pending; released is false.
+
+## 2026-12-23 — Public develop CI optimization
+
+- [PR #596](https://github.com/FazuzuDE/CRESUM/pull/596), version 0.5.96:
+  exact PR head `037b4d71775db55243366ca9aa099c9c5695dff0`;
+  [all 13 checks passed](https://github.com/FazuzuDE/CRESUM/actions/runs/51322662668).
+- Merged as `38d16c91d2fac4ba6c77fb6dc13d891c83bd694f`. The current registry
+  remains 67 languages / 70 picker variants. Public develop now uses the
+  same partitioned validation and SHA aggregate as PRs; no tests removed.
+- [Exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51325528846)
+  passed all 13 mandatory jobs for the exact merge SHA. Merge-to-final-gate
+  elapsed time was 18m13s versus 80m30s on the previous serial benchmark
+  (#594), a 62m17s improvement on this comparison. The owner authorized
+  agreed changes to be merged by the primary coordinator after every required check and approval passes,
+  without an extra confirmation. The single active PR queue remains.
+
+- Pashto publication: [draft PR #597](https://github.com/FazuzuDE/CRESUM/pull/597),
+  actual version 0.5.97, candidate checkpoint
+  `0f3a06eb6d4c38bc509bbb93293a820a2261bce5`. Verify exact stamped head
+  and full required GitHub CI before readiness or integration.

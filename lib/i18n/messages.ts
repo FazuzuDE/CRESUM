@@ -712,6 +712,20 @@ import tkProgress from './locales/tk/progress';
 import tkSharing from './locales/tk/sharing';
 import tkTechniqueContent from './locales/tk/technique-content';
 import tkWorkout from './locales/tk/workout';
+import psCatalog from './locales/ps/catalog';
+import psCommon from './locales/ps/common';
+import psEditor from './locales/ps/editor';
+import psEquipment from './locales/ps/equipment';
+import psHistory from './locales/ps/history';
+import psHome from './locales/ps/home';
+import psLibrary from './locales/ps/library';
+import psOnboarding from './locales/ps/onboarding';
+import psProfile from './locales/ps/profile';
+import psProgramTechnique from './locales/ps/program-technique';
+import psProgress from './locales/ps/progress';
+import psSharing from './locales/ps/sharing';
+import psTechniqueContent from './locales/ps/technique-content';
+import psWorkout from './locales/ps/workout';
 import kaCatalog from './locales/ka/catalog';
 import kaCommon from './locales/ka/common';
 import kaEditor from './locales/ka/editor';
@@ -1906,6 +1920,22 @@ const tk = {
   ...tkTechniqueContent,
   ...tkWorkout,
 };
+const ps = {
+  ...psCatalog,
+  ...psCommon,
+  ...psEditor,
+  ...psEquipment,
+  ...psHistory,
+  ...psHome,
+  ...psLibrary,
+  ...psOnboarding,
+  ...psProfile,
+  ...psProgramTechnique,
+  ...psProgress,
+  ...psSharing,
+  ...psTechniqueContent,
+  ...psWorkout,
+};
 const ka = {
   ...kaCatalog,
   ...kaCommon,
@@ -2131,6 +2161,7 @@ export const catalogs = {
   tg,
   fo,
   tk,
+  ps,
   ka,
   uz,
   ga,

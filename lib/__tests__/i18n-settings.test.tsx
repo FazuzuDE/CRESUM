@@ -88,6 +88,7 @@ it('opens at the effective language, stages wheel choices, and saves only with D
     '🇮🇱  עברית',
     '🇵🇰  اردو',
     '🇸🇦  العربية',
+    '🇦🇫  پښتو',
     '🇮🇷  فارسی',
     '🇪🇹  አማርኛ',
     '🇳🇵  नेपाली',

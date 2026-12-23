@@ -117,7 +117,13 @@ Before opening the next PR:
    before opening the assigned PR.
 
 Before marking ready or merging, verify current base/head, prescribed checks
-and queue coordination again. Preserve the owner's merge authorization rules.
+and queue coordination again. As approved by the owner on 2026-12-23, the
+primary coordinator may merge agreed CRESUM changes into `develop` without
+asking for individual confirmation when the exact current PR head passes every
+mandatory check, there are no conflicts, and all applicable content/design
+approvals and acceptance gates have been satisfied. This does not grant the
+secondary agent independent merge authority or permit store releases, scope
+changes, bypassing CI or concurrent publication.
 After a merge, verify the exact merge SHA, generated version and successful
 post-merge CI before opening the next versioned PR. Distinguish pending CI,
 device acceptance and store release.
