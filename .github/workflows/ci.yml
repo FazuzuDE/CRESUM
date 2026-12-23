@@ -16,8 +16,13 @@ concurrency:
 
 jobs:
   quality:
-    name: ${{ github.event_name == 'pull_request' && 'Quality core' || 'Quality checks' }}
-    # Keep pre-merge and other CI runs on GitHub-hosted Linux.
+    name: >-
+      ${{ (github.event_name == 'pull_request' ||
+      (github.event_name == 'push' &&
+      github.ref == 'refs/heads/develop' &&
+      github.repository == 'FazuzuDE/CRESUM' &&
+      toJSON(github.event.repository.private) == 'false')) && 'Quality core' || 'Quality checks' }}
+    # Keep pre-merge and public develop CI on GitHub-hosted Linux.
     runs-on: &trusted-oracle-or-hosted >-
       ${{ github.event_name == 'push' &&
       github.ref == 'refs/heads/develop' &&
@@ -145,11 +150,21 @@ jobs:
           exit 1
 
       - run: npm ci
-      - name: Check PR configuration, source and localization
-        if: github.event_name == 'pull_request'
+      - name: Check configuration, source and localization
+        if: &parallel-ci >-
+          github.event_name == 'pull_request' ||
+          (github.event_name == 'push' &&
+          github.ref == 'refs/heads/develop' &&
+          github.repository == 'FazuzuDE/CRESUM' &&
+          toJSON(github.event.repository.private) == 'false')
         run: npm run check:static
-      - name: Run full checks outside pull requests
-        if: github.event_name != 'pull_request'
+      - name: Run full checks on non-partitioned events
+        if: >-
+          ${{ !(github.event_name == 'pull_request' ||
+          (github.event_name == 'push' &&
+          github.ref == 'refs/heads/develop' &&
+          github.repository == 'FazuzuDE/CRESUM' &&
+          toJSON(github.event.repository.private) == 'false')) }}
         run: npm run check
       - name: Export Expo bundles on GitHub-hosted Linux
         id: hosted_export
@@ -159,9 +174,15 @@ jobs:
         if: runner.environment == 'self-hosted'
         run: bash scripts/ci-oracle-expo-export.sh
 
-      - name: Record verified PR core revision
+      - name: Record verified core revision
         id: quality_pr_receipt
-        if: github.event_name == 'pull_request' && steps.hosted_export.outcome == 'success'
+        if: >-
+          (github.event_name == 'pull_request' ||
+          (github.event_name == 'push' &&
+          github.ref == 'refs/heads/develop' &&
+          github.repository == 'FazuzuDE/CRESUM' &&
+          toJSON(github.event.repository.private) == 'false')) &&
+          steps.hosted_export.outcome == 'success'
         shell: bash
         run: |
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
@@ -201,7 +222,7 @@ jobs:
 
   tests_1:
     name: Jest (1/6)
-    if: &only-pr github.event_name == 'pull_request'
+    if: *parallel-ci
     runs-on: ubuntu-latest
     timeout-minutes: 120
     env:
@@ -228,7 +249,7 @@ jobs:
 
   tests_2:
     name: Jest (2/6)
-    if: *only-pr
+    if: *parallel-ci
     runs-on: ubuntu-latest
     timeout-minutes: 120
     env:
@@ -239,7 +260,7 @@ jobs:
 
   tests_3:
     name: Jest (3/6)
-    if: *only-pr
+    if: *parallel-ci
     runs-on: ubuntu-latest
     timeout-minutes: 120
     env:
@@ -250,7 +271,7 @@ jobs:
 
   tests_4:
     name: Jest (4/6)
-    if: *only-pr
+    if: *parallel-ci
     runs-on: ubuntu-latest
     timeout-minutes: 120
     env:
@@ -261,7 +282,7 @@ jobs:
 
   tests_5:
     name: Jest (5/6)
-    if: *only-pr
+    if: *parallel-ci
     runs-on: ubuntu-latest
     timeout-minutes: 120
     env:
@@ -272,7 +293,7 @@ jobs:
 
   tests_6:
     name: Jest (6/6)
-    if: *only-pr
+    if: *parallel-ci
     runs-on: ubuntu-latest
     timeout-minutes: 120
     env:
@@ -283,7 +304,7 @@ jobs:
 
   search_1:
     name: Authored search synonyms (1/4)
-    if: *only-pr
+    if: *parallel-ci
     runs-on: ubuntu-latest
     timeout-minutes: 120
     env:
@@ -304,7 +325,7 @@ jobs:
 
   search_2:
     name: Authored search synonyms (2/4)
-    if: *only-pr
+    if: *parallel-ci
     runs-on: ubuntu-latest
     timeout-minutes: 120
     env:
@@ -315,7 +336,7 @@ jobs:
 
   search_3:
     name: Authored search synonyms (3/4)
-    if: *only-pr
+    if: *parallel-ci
     runs-on: ubuntu-latest
     timeout-minutes: 120
     env:
@@ -326,7 +347,7 @@ jobs:
 
   search_4:
     name: Authored search synonyms (4/4)
-    if: *only-pr
+    if: *parallel-ci
     runs-on: ubuntu-latest
     timeout-minutes: 120
     env:
@@ -336,10 +357,21 @@ jobs:
     steps: *search-steps
 
   quality_pr_gate:
-    # Preserve the existing required status context. Only one job in CI can have
-    # this name for a given event; non-PR runs still use the original job directly.
-    name: ${{ github.event_name == 'pull_request' && 'Quality checks' || 'PR quality gate (not applicable)' }}
-    if: ${{ always() && github.event_name == 'pull_request' }}
+    # Preserve the existing required status context. Only the aggregate job
+    # reports Quality checks on partitioned events; other runs retain full checks.
+    name: >-
+      ${{ (github.event_name == 'pull_request' ||
+      (github.event_name == 'push' &&
+      github.ref == 'refs/heads/develop' &&
+      github.repository == 'FazuzuDE/CRESUM' &&
+      toJSON(github.event.repository.private) == 'false')) &&
+      'Quality checks' || 'Parallel quality gate (not applicable)' }}
+    if: >-
+      ${{ always() && (github.event_name == 'pull_request' ||
+      (github.event_name == 'push' &&
+      github.ref == 'refs/heads/develop' &&
+      github.repository == 'FazuzuDE/CRESUM' &&
+      toJSON(github.event.repository.private) == 'false')) }}
     needs:
       [
         quality,
@@ -392,7 +424,7 @@ jobs:
             fi
           done
           if [[ -z "$GITHUB_SHA" || "$CORE_SHA" != "$GITHUB_SHA" ]]; then
-            printf 'Quality core did not verify this PR revision.\n' >&2
+            printf 'Quality core did not verify this revision.\n' >&2
             failed=1
           fi
           for job in CORE TESTS_1 TESTS_2 TESTS_3 TESTS_4 TESTS_5 TESTS_6 SEARCH_1 SEARCH_2 SEARCH_3 SEARCH_4; do
