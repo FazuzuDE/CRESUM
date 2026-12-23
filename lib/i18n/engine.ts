@@ -81,7 +81,8 @@ export function createTranslator(
     locale === 'az' ||
     locale === 'mk' ||
     locale === 'tg' ||
-    locale === 'fo'
+    locale === 'fo' ||
+    locale === 'tk'
   )
     engine.services.formatter?.addCached(
       'number',

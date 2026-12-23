@@ -1,0 +1,26 @@
+{
+  "home.tonnes": {
+    "text": "{{value}} t",
+    "reason": "International SI unit symbol and mathematical placeholders are identical across locales."
+  },
+  "onboarding.kg": {
+    "text": "kg",
+    "reason": "International SI unit symbol and mathematical placeholders are identical across locales."
+  },
+  "conflict.setValue": {
+    "text": "{{weight}} kg × {{reps}} · {{status}}",
+    "reason": "International SI unit symbol and mathematical placeholders are identical across locales."
+  },
+  "conflict.setValueBoth": {
+    "text": "{{weight}} kg × {{reps}} / {{other}} · {{status}}",
+    "reason": "International SI unit symbol and mathematical placeholders are identical across locales."
+  },
+  "progress.kg": {
+    "text": "kg",
+    "reason": "International SI unit symbol and mathematical placeholders are identical across locales."
+  },
+  "sharing.weight": {
+    "text": "{{weight}} kg",
+    "reason": "International SI unit symbol and mathematical placeholders are identical across locales."
+  }
+}

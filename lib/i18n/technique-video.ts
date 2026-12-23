@@ -53,6 +53,7 @@ export const techniqueVideoLabel = {
   mk: 'Видео за правилно изведување на вежбата',
   tg: 'Видеои тарзи дурусти иҷрои машқ',
   fo: 'Sjónband um rætta venjingartøkni',
+  tk: 'Maşkyň ýerine ýetirilişiniň wideosy',
   kk: 'Жаттығуды орындау техникасының бейнесі',
   is: 'Myndskeið um framkvæmd æfingar',
   be: 'Відэа з тэхнікай практыкавання',

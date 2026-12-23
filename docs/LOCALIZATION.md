@@ -1490,3 +1490,18 @@ physical iOS/Android narrow-screen, keyboard and accessibility acceptance remain
 pending. Keep the release flag false. Do not merge until required PR CI is
 verified; do not promote release acceptance without the recorded independent
 linguistic and physical-device evidence.
+
+## Turkmen (Türkmençe)
+
+The Turkmen Latin package uses `tk` and resolves `tk-TM` and `tk-Latn-TM`.
+Other explicit scripts fall through to the next supported preference. The
+package includes the app interface, exercise technique, iOS camera permission,
+and search names for exercises, equipment, attachments and muscles. Fuzzy
+search is scoped to the Turkmen interface; exact Turkmen matches remain
+discoverable elsewhere without overriding existing exercise scores.
+
+[Unicode CLDR](https://www.unicode.org/cldr/charts/48/summary/tk.html) defines
+decimal comma, nonbreaking-space grouping and localized Gregorian dates.
+Select Türkmençe and restart, enter `62,5` kg, save the workout and verify the
+weight in History. Physical-device and native-speaker acceptance remain
+separate from automated validation.

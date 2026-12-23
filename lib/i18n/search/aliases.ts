@@ -31,6 +31,7 @@ import lo from './lo';
 import mk from './mk';
 import tg from './tg';
 import fo from './fo';
+import tk from './tk';
 import he from './he';
 import kk from './kk';
 import is from './is';
@@ -120,6 +121,7 @@ export const searchAliases: Record<AppLocale, SearchAliasCatalog> = {
   mk,
   tg,
   fo,
+  tk,
   he,
   kk,
   is,
