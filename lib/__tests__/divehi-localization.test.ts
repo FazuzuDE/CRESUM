@@ -85,3 +85,24 @@ it.each(['12.5', '12,5', '١٢٫٥', '۱۲٫۵'])(
     ).not.toContain('{{');
   },
 );
+
+it('keeps left and right entry labels anatomically distinct in Divehi', () => {
+  for (const key of [
+    'workout.editLeft',
+    'entry.exactLeft',
+    'entry.decreaseLeft',
+    'entry.increaseLeft',
+  ] as const) {
+    expect(catalogs.dv[key]).toContain('ވާތް ފަރާތު');
+    expect(catalogs.dv[key]).not.toContain('ކަނާތް');
+  }
+  for (const key of [
+    'workout.editRight',
+    'entry.exactRight',
+    'entry.decreaseRight',
+    'entry.increaseRight',
+  ] as const) {
+    expect(catalogs.dv[key]).toContain('ކަނާތް ފަރާތު');
+    expect(catalogs.dv[key]).not.toContain('ވާތް');
+  }
+});
