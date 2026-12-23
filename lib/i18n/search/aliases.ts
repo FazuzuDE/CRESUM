@@ -23,6 +23,7 @@ import eu from './eu';
 import lb from './lb';
 import mn from './mn';
 import fa from './fa';
+import dari from './fa-AF';
 import ne from './ne';
 import am from './am';
 import km from './km';
@@ -114,6 +115,7 @@ export const searchAliases: Record<AppLocale, SearchAliasCatalog> = {
   lb,
   mn,
   fa,
+  'fa-AF': dari,
   ne,
   am,
   km,

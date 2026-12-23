@@ -78,6 +78,7 @@ import {
   formatMacedonianNumber,
 } from './macedonian-formats';
 import { formatTajikDate, formatTajikNumber } from './tajik-formats';
+import { formatDariDate, formatDariNumber } from './dari-formats';
 import { formatTurkmenDate, formatTurkmenNumber } from './turkmen-formats';
 import { formatPashtoDate, formatPashtoNumber } from './pashto-formats';
 import type { AppLocale } from './registry';
@@ -91,7 +92,13 @@ import {
 export function displayNumberingSystem(locale: AppLocale) {
   if (locale === 'ar') return 'arab';
   if (locale === 'he') return 'latn';
-  if (locale === 'ur' || locale === 'fa' || locale === 'ps') return 'arabext';
+  if (
+    locale === 'ur' ||
+    locale === 'fa' ||
+    locale === 'ps' ||
+    locale === 'fa-AF'
+  )
+    return 'arabext';
   if (locale === 'ne') return 'deva';
   if (locale === 'am') return 'latn';
   if (locale === 'km') return 'khmr';
@@ -116,6 +123,7 @@ export function formatLocaleTag(locale: AppLocale) {
   if (locale === 'kk') return 'kk-KZ';
   if (locale === 'he') return 'he-IL';
   if (locale === 'fa') return 'fa-IR';
+  if (locale === 'fa-AF') return 'fa-AF';
   if (locale === 'ne') return 'ne-NP';
   if (locale === 'am') return 'am-ET';
   if (locale === 'km') return 'km-KH';
@@ -201,6 +209,7 @@ export function formatNumber(
   if (locale === 'mk') return formatMacedonianNumber(value, options);
   if (locale === 'tg') return formatTajikNumber(value, options);
   if (locale === 'ps') return formatPashtoNumber(value, options);
+  if (locale === 'fa-AF') return formatDariNumber(value, options);
   if (locale === 'fo' && needsFaroeseNumberFallback())
     return formatFaroeseNumberFallback(value, options);
   if (locale === 'tk') return formatTurkmenNumber(value, options);
@@ -238,6 +247,7 @@ export function formatDate(
   if (locale === 'mk') return formatMacedonianDate(epochMs, options);
   if (locale === 'tg') return formatTajikDate(epochMs, options);
   if (locale === 'ps') return formatPashtoDate(epochMs, options);
+  if (locale === 'fa-AF') return formatDariDate(epochMs, options);
   if (locale === 'fo' && needsFaroeseDateFallback())
     return formatFaroeseDateFallback(new Date(epochMs), options);
   if (locale === 'tk') return formatTurkmenDate(epochMs, options);
