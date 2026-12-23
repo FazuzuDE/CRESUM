@@ -93,3 +93,8 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   (#594), a 62m17s improvement on this comparison. The owner authorized
   agreed changes to be merged by the primary coordinator after every required check and approval passes,
   without an extra confirmation. The single active PR queue remains.
+
+- Pashto publication: [draft PR #597](https://github.com/FazuzuDE/CRESUM/pull/597),
+  actual version 0.5.97, candidate checkpoint
+  `0f3a06eb6d4c38bc509bbb93293a820a2261bce5`. Verify exact stamped head
+  and full required GitHub CI before readiness or integration.
