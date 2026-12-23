@@ -46,3 +46,7 @@ active versioned PR may target develop; old inactive drafts remain untouched.
 - Next: verify current PR slot and exact head, obtain the assigned PR version,
   then verify the exact CI and post-merge develop revision. Pashto and Dari
   remain separate locally prepared tasks.
+- Draft publication: [PR #595](https://github.com/FazuzuDE/CRESUM/pull/595),
+  version 0.5.95. Remote functional checkpoint:
+  `4410eef9331473b3d36e1b38610f1135328ec5d9`. This is not a CI
+  acceptance or merge receipt; verify the stamped head separately.
