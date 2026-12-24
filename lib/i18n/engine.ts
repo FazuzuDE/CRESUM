@@ -107,7 +107,8 @@ export function createTranslator(
       (mkPlural ||
         tajikPluralFallback ||
         faroesePluralFallback ||
-        divehiPluralFallback) &&
+        divehiPluralFallback ||
+        locale === 'cy') &&
       typeof options?.count === 'number' &&
       !options.ordinal &&
       !options.context
@@ -119,6 +120,17 @@ export function createTranslator(
         // does not supply Tajik and otherwise resolves it as English.
         const n = Math.abs(options.count);
         const category =
+          (locale === 'cy'
+            ? ((
+                {
+                  0: 'zero',
+                  1: 'one',
+                  2: 'two',
+                  3: 'few',
+                  6: 'many',
+                } as Record<number, string>
+              )[n] ?? 'other')
+            : undefined) ??
           mkPlural?.select(options.count) ??
           (Number.isFinite(n) && (n === 1 || (tajikPluralFallback && n < 1))
             ? 'one'

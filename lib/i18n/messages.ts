@@ -768,6 +768,20 @@ import dvProgress from './locales/dv/progress';
 import dvSharing from './locales/dv/sharing';
 import dvTechniqueContent from './locales/dv/technique-content';
 import dvWorkout from './locales/dv/workout';
+import cyCatalog from './locales/cy/catalog';
+import cyCommon from './locales/cy/common';
+import cyEditor from './locales/cy/editor';
+import cyEquipment from './locales/cy/equipment';
+import cyHistory from './locales/cy/history';
+import cyHome from './locales/cy/home';
+import cyLibrary from './locales/cy/library';
+import cyOnboarding from './locales/cy/onboarding';
+import cyProfile from './locales/cy/profile';
+import cyProgramTechnique from './locales/cy/program-technique';
+import cyProgress from './locales/cy/progress';
+import cySharing from './locales/cy/sharing';
+import cyTechniqueContent from './locales/cy/technique-content';
+import cyWorkout from './locales/cy/workout';
 import kaCatalog from './locales/ka/catalog';
 import kaCommon from './locales/ka/common';
 import kaEditor from './locales/ka/editor';
@@ -2026,6 +2040,22 @@ const dv = {
   ...dvTechniqueContent,
   ...dvWorkout,
 };
+const cy = {
+  ...cyCatalog,
+  ...cyCommon,
+  ...cyEditor,
+  ...cyEquipment,
+  ...cyHistory,
+  ...cyHome,
+  ...cyLibrary,
+  ...cyOnboarding,
+  ...cyProfile,
+  ...cyProgramTechnique,
+  ...cyProgress,
+  ...cySharing,
+  ...cyTechniqueContent,
+  ...cyWorkout,
+};
 const ka = {
   ...kaCatalog,
   ...kaCommon,
@@ -2255,6 +2285,7 @@ export const catalogs = {
   ps,
   dv,
   gl,
+  cy,
   ka,
   uz,
   ga,

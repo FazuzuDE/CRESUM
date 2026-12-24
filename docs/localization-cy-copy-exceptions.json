@@ -1,0 +1,110 @@
+{
+  "common.setCount.one": {
+    "text": "{{count, number}} set",
+    "reason": "Welsh uses the singular noun set after these numerals; the shared English spelling is intentional."
+  },
+  "common.setCount.two": {
+    "text": "{{count, number}} set",
+    "reason": "Welsh uses the singular noun set after these numerals; the shared English spelling is intentional."
+  },
+  "common.setCount.few": {
+    "text": "{{count, number}} set",
+    "reason": "Welsh uses the singular noun set after these numerals; the shared English spelling is intentional."
+  },
+  "common.setCount.many": {
+    "text": "{{count, number}} set",
+    "reason": "Welsh uses the singular noun set after these numerals; the shared English spelling is intentional."
+  },
+  "editor.setCount.one": {
+    "text": "{{count, number}} set",
+    "reason": "Welsh uses the singular noun set after these numerals; the shared English spelling is intentional."
+  },
+  "editor.setCount.two": {
+    "text": "{{count, number}} set",
+    "reason": "Welsh uses the singular noun set after these numerals; the shared English spelling is intentional."
+  },
+  "editor.setCount.few": {
+    "text": "{{count, number}} set",
+    "reason": "Welsh uses the singular noun set after these numerals; the shared English spelling is intentional."
+  },
+  "editor.setCount.many": {
+    "text": "{{count, number}} set",
+    "reason": "Welsh uses the singular noun set after these numerals; the shared English spelling is intentional."
+  },
+  "equipment.cardioGroup": {
+    "text": "Cardio",
+    "reason": "Cardio is an established Welsh fitness loanword."
+  },
+  "home.tonnes": {
+    "text": "{{value}} t",
+    "reason": "Shared SI unit or numeric unit notation."
+  },
+  "onboarding.cm": {
+    "text": "cm",
+    "reason": "Shared SI unit or numeric unit notation."
+  },
+  "onboarding.kg": {
+    "text": "kg",
+    "reason": "Shared SI unit or numeric unit notation."
+  },
+  "conflict.setValue": {
+    "text": "{{weight}} kg × {{reps}} · {{status}}",
+    "reason": "Language-neutral weight, repetition and status interpolation."
+  },
+  "conflict.setValueBoth": {
+    "text": "{{weight}} kg × {{reps}} / {{other}} · {{status}}",
+    "reason": "Language-neutral weight, repetition and status interpolation."
+  },
+  "catalog.muscle.gluteus-maximus": {
+    "text": "Gluteus maximus",
+    "reason": "Standard Latin anatomical term; shared across languages."
+  },
+  "catalog.muscle.infraspinatus": {
+    "text": "Infraspinatus",
+    "reason": "Standard Latin anatomical term; shared across languages."
+  },
+  "catalog.muscle.gluteus-medius": {
+    "text": "Gluteus medius",
+    "reason": "Standard Latin anatomical term; shared across languages."
+  },
+  "catalog.muscle.gluteus-minimus": {
+    "text": "Gluteus minimus",
+    "reason": "Standard Latin anatomical term; shared across languages."
+  },
+  "catalog.muscle.tensor-fasciae-latae": {
+    "text": "Tensor fasciae latae",
+    "reason": "Standard Latin anatomical term; shared across languages."
+  },
+  "progress.kg": {
+    "text": "kg",
+    "reason": "Shared SI unit or numeric unit notation."
+  },
+  "sharing.sets.one": {
+    "text": "{{count}} set",
+    "reason": "Welsh uses the singular noun set after these numerals; the shared English spelling is intentional."
+  },
+  "sharing.sets.two": {
+    "text": "{{count}} set",
+    "reason": "Welsh uses the singular noun set after these numerals; the shared English spelling is intentional."
+  },
+  "sharing.sets.few": {
+    "text": "{{count}} set",
+    "reason": "Welsh uses the singular noun set after these numerals; the shared English spelling is intentional."
+  },
+  "sharing.sets.many": {
+    "text": "{{count}} set",
+    "reason": "Welsh uses the singular noun set after these numerals; the shared English spelling is intentional."
+  },
+  "sharing.weight": {
+    "text": "{{weight}} kg",
+    "reason": "Shared SI unit or numeric unit notation."
+  },
+  "workout.minus15": {
+    "text": "−15s",
+    "reason": "Shared mathematical notation and seconds abbreviation."
+  },
+  "workout.plus15": {
+    "text": "+15s",
+    "reason": "Shared mathematical notation and seconds abbreviation."
+  }
+}

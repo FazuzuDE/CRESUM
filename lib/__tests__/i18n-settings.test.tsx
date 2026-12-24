@@ -40,6 +40,7 @@ it('opens at the effective language, stages wheel choices, and saves only with D
     '🇲🇾  Bahasa Melayu',
     '🇪🇸  Català',
     '🇨🇿  Čeština',
+    '🏴󠁧󠁢󠁷󠁬󠁳󠁿  Cymraeg',
     '🇩🇰  Dansk',
     '🇩🇪  Deutsch',
     '🇪🇪  Eesti',

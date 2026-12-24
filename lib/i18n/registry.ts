@@ -104,6 +104,7 @@ export const localeRegistry = {
     direction: 'ltr',
     released: false,
   },
+  cy: { flag: '🏴󠁧󠁢󠁷󠁬󠁳󠁿', nativeName: 'Cymraeg', direction: 'ltr', released: false },
   dv: {
     flag: '🇲🇻',
     nativeName: 'ދިވެހިބަސް (Preview)',
@@ -345,6 +346,11 @@ export function resolveLocale(
     // Divehi is an owner-approved opt-in preview, not a system default.
     // Explicit preference selection above remains available and persistent.
     if (language === 'dv') continue;
+    if (language === 'cy') {
+      const script = tag.toLowerCase().split('-')[1];
+      if (/^[a-z]{4}$/.test(script ?? '') && script !== 'latn') continue;
+      return 'cy';
+    }
     if (language === 'tg') {
       const script = tag.toLowerCase().split('-')[1];
       if (/^[a-z]{4}$/.test(script ?? '') && script !== 'cyrl') continue;
