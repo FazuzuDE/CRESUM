@@ -27,6 +27,8 @@ on both platforms. Record the commit, phone, OS, build type and results.
 
 1. Choose the app language. Check automatic selection with the phone set to
    the matching language, and confirm the explicit selection survives restart.
+   For an explicitly opt-in preview locale, verify that System instead uses
+   the next supported device language or English.
 2. Find an exercise with a local alias from `lib/i18n/search/`. Open its technique
    and inspect the exercise, equipment and muscle names.
 3. Enter an exact weight with the locale's decimal separator and enter reps.
@@ -1541,8 +1543,12 @@ remain separate; keep the release flag false.
 ## Divehi (dv-MV)
 
 Divehi uses canonical app locale `dv`, Maldives device locale `dv-MV` and
-the Thaana right-to-left script; explicit non-Thaana script tags are not selected.
-The registry drives the Maldives flag, native name and cyclic selector. CLDR
+the Thaana right-to-left script. As approved by the owner on 2026-12-24,
+Divehi is a manual opt-in preview: all `dv` device tags are skipped in System
+language mode, and a saved explicit `dv` preference remains valid. The registry
+drives the Maldives flag, native name and cyclic selector; the fixed Preview
+status suffix is part of the displayed locale name, not a translation of the
+language's autonym. CLDR
 default Latin digits are retained, Arabic-Indic keyboard digits normalize to
 the stored decimal value, and the cardinal rule is one iff n = 1. Gregorian
 date fallback uses government-attested full month and weekday names when
@@ -1553,8 +1559,12 @@ existing fuzzy rankings.
 
 Owner authorized Google-assisted public locale text translation on 2026-12-23.
 All candidate text, exercise technique and search alternatives are structurally
-covered; independent fluent review of the exercise terminology, safety
-instructions and natural gym aliases remains pending. Keep the release flag
-false until web, native and linguistic acceptance. Inspect mixed-direction
+covered. Supplemental backtranslation and contextual correction covered all
+864 technique/warning messages, 235 catalog labels and 677 authored aliases.
+Independent fluent review of the exercise terminology, safety instructions
+and natural gym aliases remains pending. The owner accepted this status only
+for a visibly labeled, manually selected preview in develop after all required
+CI checks pass. Keep the release flag false and do not claim full linguistic
+acceptance or store release. Inspect mixed-direction
 text, numeric input, name wrapping, actual glyphs and narrow-screen layout
 using both physical platforms before release.

@@ -24,11 +24,14 @@ import {
 } from '../quick-set-entry';
 import { newestFirstHistory } from '../workout-history';
 
-it('selects canonical Divehi, preserves Thaana RTL and Gregorian numeric entry', () => {
-  for (const tag of ['dv', 'dv-MV', 'dv-Thaa-MV'])
-    expect(resolveLocale('system', [tag, 'en'])).toBe('dv');
-  expect(resolveLocale('system', ['dv-Latn-MV', 'en'])).toBe('en');
+it('offers Divehi only by explicit selection and preserves Thaana RTL and numeric entry', () => {
+  for (const tag of ['dv', 'dv-MV', 'dv-Thaa-MV', 'dv-Latn-MV']) {
+    expect(resolveLocale('system', [tag])).toBe('en');
+    expect(resolveLocale('system', [tag, 'de-DE'])).toBe('de');
+    expect(resolveLocale('dv', [tag, 'en'])).toBe('dv');
+  }
   expect(localeRegistry.dv).toMatchObject({
+    nativeName: 'ދިވެހިބަސް (Preview)',
     direction: 'rtl',
     released: false,
   });

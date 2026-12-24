@@ -1,5 +1,16 @@
 # CRESUM Decision Log
 
+## 2026-12-24 — Divehi manual opt-in preview
+
+The owner approved integrating PR #599 only after all required CI checks pass,
+with the Divehi language visibly identified as Preview and selected solely by
+an explicit user choice. System mode skips Divehi tags; saved manual selection
+persists. Supplemental contextual review is complete, but independent fluent
+review and physical-device acceptance remain pending. Preserve the false release
+flag and do not claim full localization or store publication. This exception is
+specific to Divehi, not permission to publish other incomplete translations.
+See [Localization](LOCALIZATION.md#divehi-dv-mv).
+
 ## 2026-12-22 — Multi-agent development coordination
 
 The owner approved [Multi-Agent Development Protocol V1](MULTI_AGENT_PROTOCOL.md):

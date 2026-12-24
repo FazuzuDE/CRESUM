@@ -136,3 +136,12 @@ active versioned PR may target develop; old inactive drafts remain untouched.
 - Handoff: primary coordinator owns subsequent changes, CI, review, readiness and merge; Agent B stops editing this PR after actual-number version stamp. Recheck exact merge SHA and post-merge CI before any later numbered PR. Dzongkha and Greenlandic remain independent local drafts with unresolved language-content blockers.
 
 - Initial stamped head `01271ae5cb1ba0831f63bef60ef08f31a32feca8` passed [all 13 GitHub checks](https://github.com/FazuzuDE/CRESUM/actions/runs/51364332159). The primary coordinator's independent review found systematic upper/lower back, hand/arm and left/right label collisions despite structural green checks. Targeted terminology fixes and a side-label regression test follow; exact new-head CI and contextual content acceptance are still required. This is not a full fluent-language review or release approval.
+
+- 2026-12-24: the primary coordinator completed supplemental backtranslation of
+  864 technique/warning messages, 235 catalog labels and 677 authored aliases,
+  with contextual corrections. The owner approved integration as a visibly
+  labeled, manual opt-in preview, not as fluent-language certification.
+  System language resolution skips all Divehi device tags; explicit selection
+  persists. Keep the release flag false; physical-device and independent fluent
+  acceptance remain pending. Require all 13 mandatory checks on the new exact
+  PR head and the exact develop merge before the next PR. No store publication.
