@@ -2,9 +2,12 @@
   "expo": {
     "name": "CRESUM",
     "slug": "cresum",
-    "version": "0.5.99",
+    "version": "0.6.0",
     "orientation": "portrait",
-    "scheme": ["cresum", "fitflow"],
+    "scheme": [
+      "cresum",
+      "fitflow"
+    ],
     "userInterfaceStyle": "automatic",
     "plugins": [
       "expo-router",

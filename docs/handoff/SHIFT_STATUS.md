@@ -163,3 +163,8 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   Keep the release flag false. Do not mark ready or merge without the
   actual versioned head passing every mandatory check. Verify exact
   develop CI before the next PR. No store publication.
+
+- Draft publication: [PR #600](https://github.com/FazuzuDE/CRESUM/pull/600),
+  version 0.6.00. Functional checkpoint
+  `0f446aa52600b86201d66a72207d21bbc9b305c8`. The actual stamped head still requires
+  full CI; do not infer acceptance or release from this checkpoint.
