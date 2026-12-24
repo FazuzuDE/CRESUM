@@ -1582,3 +1582,21 @@ allows exact alternatives elsewhere.
 
 Independent fluent linguistic and physical-device acceptance remain pending.
 Keep `released: false`; an integrated package is not a store release.
+
+## Welsh (Cymraeg)
+
+The Welsh package uses `cy` and resolves compatible Latin-script `cy-GB`
+device preferences. All 2475 source keys (2635 text/plural leaves), 864
+technique messages, native camera permission and 288 authored aliases for
+230 catalog identities are included. Welsh uses decimal points, comma
+grouping, Gregorian dates and all six cardinal plural categories. The
+Welsh date fallback matches native Intl in 108 direct date/time scenarios;
+fuzzy Welsh search is scoped to the Welsh interface, with exact matches
+available elsewhere.
+
+The primary coordinator reviewed the transferred candidate against the
+English source, including safety instructions, movement directions and
+exercise/equipment terminology. Independent fluent linguistic review and
+physical-device acceptance remain pending. Keep `released: false`; an
+integrated language is not a store release. Verify all required PR CI
+checks and the exact develop merge before proceeding.
