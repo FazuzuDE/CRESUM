@@ -16,7 +16,7 @@
     "typecheck": "tsc --noEmit",
     "lint": "eslint . --max-warnings=0",
     "format": "prettier --write .",
-    "format:check": "node -e \"const fs=require('node:fs');const p=require('prettier');const file='lib/__tests__/history-sync-app.test.tsx';(async()=>{const cfg=await p.resolveConfig(file);const f=await p.format(fs.readFileSync(file,'utf8'),{...cfg,filepath:file});const b=Buffer.from(f).toString('base64');for(let i=0;i<b.length;i+=1000)console.log('CRESUM_FORMAT_603:'+String(i/1000).padStart(3,'0')+':'+b.slice(i,i+1000));})().catch(e=>{console.error(e);process.exitCode=1;})\" && prettier --check .",
+    "format:check": "prettier --check .",
     "test": "jest --runInBand",
     "test:watch": "jest --watch",
     "config:check": "node scripts/check-config.cjs && expo config --type public",

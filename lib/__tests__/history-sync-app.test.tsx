@@ -8,6 +8,7 @@ import { Dock } from '../../components/Dock';
 import { AppButton } from '../../components/AppButton';
 import { ProfileSettings } from '../../components/ProfileSettings';
 import { WorkoutHistory } from '../../components/WorkoutHistory';
+import { HistorySyncPanel } from '../../components/HistorySyncPanel';
 import { HomeDashboard } from '../../components/HomeDashboard';
 import { Workout } from '../../components/Workout';
 import { Confirmation } from '../../components/Confirmation';
@@ -88,7 +89,7 @@ beforeEach(async () => {
     }),
   );
 });
-function account() {
+function account(modernProtocol = false) {
   let listener: ((identity: AuthIdentity | null) => void) | undefined;
   let identity: AuthIdentity | null = { id: 'A', email: 'a@example.com' };
   const changeIdentity = (next: AuthIdentity | null) => {
@@ -114,13 +115,34 @@ function account() {
     },
     dispose: jest.fn(),
     historyRpc: async (userId, name, args) => {
-      if (name === 'publish_completed_workout') {
+      if (name === 'get_equipment_group_capabilities')
+        return {
+          data: modernProtocol
+            ? {
+                historyGroups: 1,
+                historyProtocol: 2,
+                historySetTypes: 1,
+                historyTimeContext: 1,
+                historySetExtensions: 1,
+              }
+            : null,
+          error: null,
+        };
+      const publishName = modernProtocol
+        ? 'publish_completed_workout_v5'
+        : 'publish_completed_workout';
+      const pullName = modernProtocol
+        ? 'pull_completed_workouts_v5'
+        : 'pull_completed_workouts';
+      if (name === publishName) {
         sent.push({ userId, workoutId: args.p_workout_id as string });
-        return { data: { revision: 1, changeSequence: '2' }, error: null };
+        return {
+          data: { revision: 1, changeSequence: String(sent.length + 1) },
+          error: null,
+        };
       }
-      if (hold) {
-        if (name === 'pull_completed_workouts')
-          heldPulls.push({ userId, after: args.p_after });
+      if (name === pullName && hold) {
+        heldPulls.push({ userId, after: args.p_after });
         await hold;
       }
       const remote =
@@ -149,7 +171,8 @@ function account() {
   return {
     repository,
     sent,
-    switchTo: (id: string) => changeIdentity({ id, email: id + '@example.com' }),
+    switchTo: (id: string) =>
+      changeIdentity({ id, email: id + '@example.com' }),
     expire: () => changeIdentity(null),
     heldPulls,
     hold: () => {
@@ -432,6 +455,9 @@ it('keeps visible and persisted history when auth expires during a held pull', a
       button(view!, 'Enable cloud backup')!.props.onPress();
       await flush();
     });
+    // Wait for the actual history pull, not the preceding protocol probe.
+    for (let attempt = 0; attempt < 30 && !a.heldPulls.length; attempt++)
+      await act(flush);
     // The A pull is outstanding; its late response contains a distinct remote
     // workout. Expire the auth session without pressing Sign Out.
     expect(a.heldPulls).toContainEqual({ userId: 'A', after: '0' });
@@ -470,7 +496,9 @@ it('keeps visible and persisted history when auth expires during a held pull', a
 });
 
 it('saves a workout while signed out and reconciles it once after the same account reconnects', async () => {
-  const a = account();
+  // A newly completed workout can contain typed sets and time context. The
+  // simulated server must advertise the corresponding current RPC contract.
+  const a = account(true);
   let view: ReturnType<typeof create> | undefined;
   const flush = async () => {
     await tick();
@@ -561,19 +589,30 @@ it('saves a workout while signed out and reconciles it once after the same accou
       await flush();
     });
     // Same identity may resume its enabled backup automatically; if backup is
-    // off, the user explicitly enables it. A later sync must not duplicate it.
-    const enable = button(view!, 'Enable cloud backup');
-    if (enable)
+    // off or paused, the user explicitly re-enables it using the actual panel.
+    const syncPanel = () => view!.root.findByType(HistorySyncPanel);
+    const status = () => syncPanel().props.snapshot.status;
+    if (status() === 'disabled' || status() === 'paused')
       await act(async () => {
-        enable.props.onPress();
+        syncPanel().findAllByType(AppButton).at(-1)!.props.onPress();
         await flush();
       });
-    const sync = button(view!, 'Sync Now');
-    if (sync)
-      await act(async () => {
-        sync.props.onPress();
-        await flush();
-      });
+    for (let attempt = 0; attempt < 30 && status() !== 'synced'; attempt++)
+      await act(flush);
+    expect(status()).toBe('synced');
+    expect(a.sent.filter((row) => row.workoutId === active.id)).toEqual([
+      { userId: 'A', workoutId: active.id },
+    ]);
+
+    // Request another real sync through its rendered button. It must not
+    // duplicate the saved workout or send it again.
+    await act(async () => {
+      syncPanel().findAllByType(AppButton).at(-1)!.props.onPress();
+      await flush();
+    });
+    for (let attempt = 0; attempt < 30 && status() !== 'synced'; attempt++)
+      await act(flush);
+    expect(status()).toBe('synced');
     await assertSaved();
     expect(a.sent.filter((row) => row.workoutId === active.id)).toEqual([
       { userId: 'A', workoutId: active.id },
