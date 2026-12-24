@@ -1,0 +1,74 @@
+{
+  "conflict.setValue": {
+    "text": "{{weight}} kg × {{reps}} · {{status}}",
+    "reason": "Standard measurement or time symbol and retained interpolation."
+  },
+  "conflict.setValueBoth": {
+    "text": "{{weight}} kg × {{reps}} / {{other}} · {{status}}",
+    "reason": "Standard measurement or time symbol and retained interpolation."
+  },
+  "entry.phReps": {
+    "text": "Reps",
+    "reason": "Established fitness abbreviation in Galician."
+  },
+  "equipment.cardioGroup": {
+    "text": "Cardio",
+    "reason": "Established fitness abbreviation in Galician."
+  },
+  "home.tonnes": {
+    "text": "{{value}} t",
+    "reason": "Standard measurement or time symbol and retained interpolation."
+  },
+  "onboarding.cm": {
+    "text": "cm",
+    "reason": "Standard measurement or time symbol and retained interpolation."
+  },
+  "onboarding.kg": {
+    "text": "kg",
+    "reason": "Standard measurement or time symbol and retained interpolation."
+  },
+  "program.universal": {
+    "text": "Universal",
+    "reason": "Identical valid Galician vocabulary."
+  },
+  "progress.kg": {
+    "text": "kg",
+    "reason": "Standard measurement or time symbol and retained interpolation."
+  },
+  "progress.period.1M": {
+    "text": "1M",
+    "reason": "Identical abbreviated month count in Galician."
+  },
+  "progress.period.3M": {
+    "text": "3M",
+    "reason": "Identical abbreviated month count in Galician."
+  },
+  "progress.period.6M": {
+    "text": "6M",
+    "reason": "Identical abbreviated month count in Galician."
+  },
+  "sharing.weight": {
+    "text": "{{weight}} kg",
+    "reason": "Standard measurement or time symbol and retained interpolation."
+  },
+  "stack.manual": {
+    "text": "Manual",
+    "reason": "Identical valid Galician vocabulary."
+  },
+  "stats.volume": {
+    "text": "Volume",
+    "reason": "Identical valid Galician vocabulary."
+  },
+  "workout.minus15": {
+    "text": "−15s",
+    "reason": "Standard measurement or time symbol and retained interpolation."
+  },
+  "workout.plus15": {
+    "text": "+15s",
+    "reason": "Standard measurement or time symbol and retained interpolation."
+  },
+  "workout.tableReps": {
+    "text": "REPS",
+    "reason": "Established fitness abbreviation in Galician."
+  }
+}

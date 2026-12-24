@@ -740,6 +740,20 @@ import psProgress from './locales/ps/progress';
 import psSharing from './locales/ps/sharing';
 import psTechniqueContent from './locales/ps/technique-content';
 import psWorkout from './locales/ps/workout';
+import glCatalog from './locales/gl/catalog';
+import glCommon from './locales/gl/common';
+import glEditor from './locales/gl/editor';
+import glEquipment from './locales/gl/equipment';
+import glHistory from './locales/gl/history';
+import glHome from './locales/gl/home';
+import glLibrary from './locales/gl/library';
+import glOnboarding from './locales/gl/onboarding';
+import glProfile from './locales/gl/profile';
+import glProgramTechnique from './locales/gl/program-technique';
+import glProgress from './locales/gl/progress';
+import glSharing from './locales/gl/sharing';
+import glTechniqueContent from './locales/gl/technique-content';
+import glWorkout from './locales/gl/workout';
 import dvCatalog from './locales/dv/catalog';
 import dvCommon from './locales/dv/common';
 import dvEditor from './locales/dv/editor';
@@ -1980,6 +1994,22 @@ const ps = {
   ...psTechniqueContent,
   ...psWorkout,
 };
+const gl = {
+  ...glCatalog,
+  ...glCommon,
+  ...glEditor,
+  ...glEquipment,
+  ...glHistory,
+  ...glHome,
+  ...glLibrary,
+  ...glOnboarding,
+  ...glProfile,
+  ...glProgramTechnique,
+  ...glProgress,
+  ...glSharing,
+  ...glTechniqueContent,
+  ...glWorkout,
+};
 const dv = {
   ...dvCatalog,
   ...dvCommon,
@@ -2224,6 +2254,7 @@ export const catalogs = {
   tk,
   ps,
   dv,
+  gl,
   ka,
   uz,
   ga,

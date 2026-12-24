@@ -57,6 +57,7 @@ export const techniqueVideoLabel = {
   tk: 'Maşkyň ýerine ýetirilişiniň wideosy',
   ps: 'د حرکت د سمې طریقې ویډیو',
   dv: 'ވިޑިއޯ',
+  gl: 'Vídeo da técnica do exercicio',
   kk: 'Жаттығуды орындау техникасының бейнесі',
   is: 'Myndskeið um framkvæmd æfingar',
   be: 'Відэа з тэхнікай практыкавання',
