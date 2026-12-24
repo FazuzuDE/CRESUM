@@ -108,7 +108,10 @@ export function formatWelshDateFallback(
         return months[monthStyle][monthIndex] ?? p.value;
       if (p.type === 'weekday' && weekdayStyle)
         return weekdays[weekdayStyle][weekdayIndex] ?? p.value;
-      if (p.type === 'year' && (parts.year === '2-digit' || dateStyle === 'short'))
+      if (
+        p.type === 'year' &&
+        (parts.year === '2-digit' || dateStyle === 'short')
+      )
         return p.value.slice(-2);
       if (p.type === 'dayPeriod') return p.value.toUpperCase();
       if (p.type === 'literal') return p.value.replace(/\u202f/g, ' ');

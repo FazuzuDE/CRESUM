@@ -226,7 +226,7 @@ export default {
   'catalog.muscle.glutes': 'Cyhyrau’r pen-ôl',
   'catalog.muscle.quadriceps': 'Cyhyrau pedwarpen',
   'catalog.muscle.hamstrings': 'Cyhyrau llinyn y gar',
-  'catalog.muscle.calves': "Cyhyrau croth y goes",
+  'catalog.muscle.calves': 'Cyhyrau croth y goes',
   'catalog.muscle.adductors': 'Cyhyrau tynnu’r coesau i mewn',
   'catalog.equipment.barbell': 'Bar pwysau',
   'catalog.equipment.dumbbell': 'Pwysau llaw (dumbbell)',
