@@ -157,6 +157,9 @@ export default {
     'rotary-torso': [
       'rotacións de tronco en máquina',
       'xiro de tronco sentado',
+      'rotación abdominal sentada con resistencia',
+      'máquina de rotación do torso',
+      'xiros de cintura na máquina sentada',
     ],
     'seated-abdominal-crunch': [
       'abdominais en máquina sentado',
