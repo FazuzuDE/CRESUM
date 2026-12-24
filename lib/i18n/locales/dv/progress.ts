@@ -115,10 +115,10 @@ export default {
   'progress.vsPrevious': 'ކުރީ މުއްދަތުގައި ވާދަކުރިއެވެ',
   'progress.valueKg': '{{value}} {{weightUnit}}',
   'progress.point': '{{name}}, {{date}}, {{value}} {{weightUnit}}',
-  'progress.bilateral': '{{reps}} L / {{other}} ރ',
+  'progress.bilateral': '{{reps}} ލެފްޓް / {{other}} ރައިޓް',
   'progress.loggedSet': '{{weight}} {{weightUnit}} × {{reps}}',
   'progress.loggedBilateral':
-    '{{weight}} {{weightUnit}} × {{reps}} L / {{other}} ރ',
+    '{{weight}} {{weightUnit}} × {{reps}} ލެފްޓް / {{other}} ރައިޓް',
   'muscle.map': 'މަސް މެޕް',
   'muscle.workout': 'ކަސްރަތު',
   'muscle.seven': '7 ދުވަސް',
@@ -225,7 +225,7 @@ export default {
   'performance.chooseA11y': 'ލޮގްކޮށްފައިވާ ޕާފޯމަންސަށް ކަސްރަތު ހޮވާށެވެ',
   'performance.choose': 'ކަސްރަތު ހޮވާށެވެ',
   'performance.paired':
-    'ޖޯޑުކޮށްފައިވާ ވާތް/ކަނާތް ސެޓްތަކަށް 1އާރްއެމް ނުލިބެއެވެ. ދެފަރާތް ވެސް އަދިވެސް އޮތީ ލޮގް ކުރެވިފައިވާ ނަތީޖާގަ އެވެ.',
+    'ޖޯޑުކޮށްފައިވާ ލެފްޓް/ރައިޓް ސެޓްތަކަށް 1އާރްއެމް ނުލިބެއެވެ. ދެފަރާތް ވެސް އަދިވެސް އޮތީ ލޮގް ކުރެވިފައިވާ ނަތީޖާގަ އެވެ.',
   'performance.zero': 'ޒީރޯ ލޯޑް ސެޓްތަކަށް 1އާރްއެމް ލިބެން ނެތެވެ. ބޭރު ލޯޑަކީ ހަށިގަނޑުގެ ބަރުދަނެއް ނޫނެވެ.',
   'performance.noSets': '{{period}} ގައި މި ކަސްރަތަށް ލޮގް ކުރެވިފައިވާ ސެޓެއް ނެތެވެ.',
   'performance.viewSets': 'ލޮގް ކުރެވިފައިވާ ސެޓްތައް ބަލާށެވެ',

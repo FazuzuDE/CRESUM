@@ -14,7 +14,7 @@ export default {
   'history.set':
     '{{index, number}} · {{weight}} {{weightUnit}} × {{reps}} ސެޓްކުރުން',
   'history.bilateralSet':
-    'ސެޓް {{index, number}} · {{weight}} {{weightUnit}} × {{reps}} L / {{other}} ރ',
+    'ސެޓް {{index, number}} · {{weight}} {{weightUnit}} × {{reps}} ލެފްޓް / {{other}} ރައިޓް',
   'history.noSets': 'ފުރިހަމަ ސެޓްތަކެއް ނެތެވެ',
   'history.filterButton': 'ފިލްޓަރ · {{filter}}',
   'history.filter': 'ފިލްޓަރ ހީސްޓްރީ',
@@ -30,8 +30,8 @@ export default {
   'history.range': '{{from}} – {{to}}',
   'filter.back': 'ފަހަތަށް',
   'filter.recent': 'ފަހުގެ ވޯކްއައުޓްތަކެވެ',
-  'filter.fromDate': 'ތާރީޚުން ފެށިގެންނެވެ',
-  'filter.toDate': 'މިއަދާ ހަމައަށް',
+  'filter.fromDate': 'ފެށުމުގެ ތާރީޚު',
+  'filter.toDate': 'ނިމުމުގެ ތާރީޚު',
   'filter.title': 'ތާރީޚު ފިލްޓަރ',
   'filter.all': 'ހުރިހާ...',
   'filter.chooseCount': 'ވޯކްއައުޓް ކުރާނެ އަދަދު ހޮވާށެވެ',
@@ -43,7 +43,7 @@ export default {
   'filter.from': 'އިން · {{date}}',
   'filter.to': 'އަށް · {{date}} އަށް',
   'filter.inclusive': 'ދެ ތާރީޚުވެސް ހިމެނެއެވެ',
-  'filter.invalid': 'From date ގައި ނުވަތަ އޭގެ ފަހުން To date އެއް ހޮވާށެވެ.',
+  'filter.invalid': 'ނިމުމުގެ ތާރީޚު ފެށުމުގެ ތާރީޚާ އެއްގޮތް ނުވަތަ އޭގެ ފަހުގެ ތާރީޚަކަށް ހޮވާށެވެ.',
   'filter.show': 'ދައްކާ',
   'filter.countLabel': 'ފަހުގެ ވޯކްއައުޓްތަކުގެ އަދަދު',
   'date.day': 'ދުވަސް',
