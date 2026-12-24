@@ -135,10 +135,15 @@ export function formatGalicianDateFallback(
   const hour = parts.hour ?? (timeStyle ? '2-digit' : undefined);
   const minute = parts.minute ?? (timeStyle ? '2-digit' : undefined);
   const second =
-    parts.second ?? (timeStyle && timeStyle !== 'short' ? '2-digit' : undefined);
+    parts.second ??
+    (timeStyle && timeStyle !== 'short' ? '2-digit' : undefined);
   const timeZoneName =
     parts.timeZoneName ??
-    (timeStyle === 'full' ? 'long' : timeStyle === 'long' ? 'short' : undefined);
+    (timeStyle === 'full'
+      ? 'long'
+      : timeStyle === 'long'
+        ? 'short'
+        : undefined);
   const extracted = Object.fromEntries(
     new Intl.DateTimeFormat('en-US', {
       calendar: 'gregory',
@@ -170,7 +175,9 @@ export function formatGalicianDateFallback(
   const dayMonth = wordMonth
     ? [d, displayMonth].filter(Boolean).join(' de ')
     : [d, displayMonth].filter(Boolean).join('/');
-  const dateFields = [dayMonth, y].filter(Boolean).join(wordMonth ? ' de ' : '/');
+  const dateFields = [dayMonth, y]
+    .filter(Boolean)
+    .join(wordMonth ? ' de ' : '/');
   const era =
     extracted.era === 'BC'
       ? 'a.C.'

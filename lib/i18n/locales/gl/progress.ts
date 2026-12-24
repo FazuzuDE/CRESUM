@@ -62,8 +62,7 @@ export default {
   'muscle.action.glutes': 'Estende a cadeira e axuda a estabilizar a pelve.',
   'muscle.action.quadriceps':
     'Estende o xeonllo durante os agachamentos e as extensións de pernas.',
-  'muscle.action.hamstrings':
-    'Flexiona o xeonllo e axuda a estender a cadeira.',
+  'muscle.action.hamstrings': 'Flexiona o xeonllo e axuda a estender a cadeira.',
   'muscle.action.calves': 'Eleva o talón mediante a flexión plantar do pé.',
   'muscle.action.adductors':
     'Achega a coxa á liña media e axuda a estabilizar as cadeiras.',
@@ -210,8 +209,7 @@ export default {
   'series.value': '{{value}} {{weightUnit}} estimados',
   'series.source': 'A partir de {{weight}} {{weightUnit}} × {{reps}}',
   'series.title': '1RM estimada · por adestramento',
-  'series.empty':
-    'Non hai datos de 1RM estimada deste exercicio en {{period}}.',
+  'series.empty': 'Non hai datos de 1RM estimada deste exercicio en {{period}}.',
   'series.one': 'Unha estimación gardada; aínda non hai tendencia.',
   'series.viewAll': 'Ver todas as estimacións de {{period}}',
   'series.modalTitle': '1RM estimada · {{period}}',
@@ -246,8 +244,7 @@ export default {
   'performance.subtitle': 'Series completadas gardadas · peso × repeticións',
   'performance.first':
     'Remata un adestramento para ver o rendemento rexistrado no exercicio.',
-  'performance.empty':
-    'Aínda non hai series válidas de exercicios completadas.',
+  'performance.empty': 'Aínda non hai series válidas de exercicios completadas.',
   'performance.chooseA11y':
     'Escoller exercicio para ver o rendemento rexistrado',
   'performance.choose': 'Escoller exercicio',
@@ -325,8 +322,7 @@ export default {
       '{{count, number}} de adestramentos en {{period}} · {{weightUnit}} estimados',
   },
   'series.viewAllA11y': {
-    one:
-      'Ver todos os puntos de 1RM estimada ({{count, number}}) en {{period}}',
+    one: 'Ver todos os puntos de 1RM estimada ({{count, number}}) en {{period}}',
     other:
       'Ver todos os puntos de 1RM estimada ({{count, number}}) en {{period}}',
     many:

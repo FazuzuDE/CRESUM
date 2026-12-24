@@ -1573,7 +1573,7 @@ using both physical platforms before release.
 
 The Galician package uses `gl` and resolves compatible Latin-script
 `gl-ES` device preferences. It includes all 2475 English-source message
-keys, 864 technique messages, camera permission and 467 authored search
+keys, 864 technique messages, camera permission and 474 authored search
 aliases for 230 catalog identities. Galician uses decimal commas and
 Gregorian dates; local fallback labels follow Unicode CLDR 48. Additional
 `many` forms accommodate the CLDR 49 cardinal category on future runtimes.

@@ -150,6 +150,9 @@ export default {
     'machine-seated-back-extension': [
       'extensión lumbar sentado en máquina',
       'máquina lumbar de extensión sentado',
+      'extensión das costas en máquina sentada',
+      'extensión do tronco sentado con resistencia',
+      'máquina de extensión lumbar con asento',
     ],
     'rotary-torso': [
       'rotacións de tronco en máquina',
@@ -158,15 +161,22 @@ export default {
     'seated-abdominal-crunch': [
       'abdominais en máquina sentado',
       'crunch sentado en máquina',
+      'flexión abdominal sentada na máquina',
     ],
     'glute-ham-raise': [
       'GHD para glúteos e isquiotibiais',
       'flexión de xeonllos en banco GHD',
+      'elevación do tronco con flexión femoral no GHD',
     ],
-    'standing-leg-curl': ['curl femoral de pé', 'flexión de xeonllo de pé'],
+    'standing-leg-curl': [
+      'curl femoral de pé',
+      'flexión de xeonllo de pé',
+      'curl femoral vertical a unha perna',
+    ],
     'vertical-leg-press': [
       'prensa de pernas vertical',
       'prensa de pernas cara arriba',
+      'prensa vertical deitada boca arriba',
     ],
     'stair-climbing': [
       'subir chanzos en máquina',

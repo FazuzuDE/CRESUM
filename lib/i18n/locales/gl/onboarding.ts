@@ -47,8 +47,7 @@ export default {
   'onboarding.firstWorkoutHelp':
     'Crea un adestramento que poidas comezar e editar máis tarde. Os valores planificados non son series completadas.',
   'onboarding.welcome': 'Dámosche a benvida a CRESUM',
-  'onboarding.intro':
-    'Adestra. Rexistra. Progresa. O teu progreso comeza aquí.',
+  'onboarding.intro': 'Adestra. Rexistra. Progresa. O teu progreso comeza aquí.',
   'onboarding.nameQuestion': 'Como queres que che chamemos?',
   'onboarding.name': 'O teu nome',
   'onboarding.continue': 'Continuar',

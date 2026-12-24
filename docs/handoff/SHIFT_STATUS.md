@@ -154,7 +154,7 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   0.5.99); [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51570060648)
   completed all 13 mandatory checks successfully.
 - Candidate: 2475 keys / 2539 leaves (32 optional CLDR many forms), 864
-  technique messages and 467 authored search aliases for 230 catalog IDs.
+  technique messages and 474 authored search aliases for 230 catalog IDs.
   Direct static source parity, placeholders, 16 source SHA256 snapshots,
   alias collisions, locale selection and 36 reduced-ICU date comparisons
   passed. The full dependency, formatting, test and export checks are
@@ -168,3 +168,10 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   version 0.6.00. Functional checkpoint
   `0f446aa52600b86201d66a72207d21bbc9b305c8`. The actual stamped head still requires
   full CI; do not infer acceptance or release from this checkpoint.
+
+- Initial exact CI passed TypeScript, ESLint, all four authored-synonym
+  partitions and database contracts. Prettier reported six files and Jest
+  found exercise-specific alias minima. Added seven authored Galician
+  alternatives for the vertical leg press, seated abdominal crunch, glute-ham
+  raise, standing leg curl and seated back extension. No checks were removed.
+  The corrected head requires a full fresh CI run.

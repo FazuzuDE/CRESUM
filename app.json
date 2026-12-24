@@ -4,10 +4,7 @@
     "slug": "cresum",
     "version": "0.6.0",
     "orientation": "portrait",
-    "scheme": [
-      "cresum",
-      "fitflow"
-    ],
+    "scheme": ["cresum", "fitflow"],
     "userInterfaceStyle": "automatic",
     "plugins": [
       "expo-router",

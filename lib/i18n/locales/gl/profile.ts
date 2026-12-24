@@ -281,8 +281,7 @@ export default {
     'Confirmouse a eliminación da conta, pero a limpeza da sesión local está incompleta. Volve tentar a limpeza. Consérvanse os teus adestramentos locais.',
   'error.deletionPending':
     'A eliminación da conta non está confirmada. A copia de seguranza na nube permanece en pausa. Volve tentar a eliminación ou segue usando os adestramentos locais.',
-  'error.backupOpen':
-    'Non se puido abrir a copia de seguranza. Téntao de novo.',
+  'error.backupOpen': 'Non se puido abrir a copia de seguranza. Téntao de novo.',
   'error.backupInvalid':
     'Esta non é unha copia de seguranza válida de CRESUM. Non se modificaron os datos locais.',
   'error.backupSettings':
@@ -304,8 +303,7 @@ export default {
     'Remata ou descarta o adestramento activo antes de restaurar unha copia de seguranza.',
   'error.backupUnsaved':
     'Garda os cambios do adestramento ou volve tentar gardalos antes de usar as copias de seguranza e a restauración.',
-  'error.backupNoSaved':
-    'Non hai ningunha copia gardada utilizable dispoñible.',
+  'error.backupNoSaved': 'Non hai ningunha copia gardada utilizable dispoñible.',
   'error.hiddenWorkouts':
     'Non se puideron actualizar os adestramentos ocultos. Téntao de novo.',
   'backup.savedExport':
@@ -330,8 +328,7 @@ export default {
   'conflict.signOutError': 'Non se puido pechar a sesión. Téntao de novo.',
   'conflict.otherAccount':
     'Este adestramento pertence a outra conta. Non se pode substituír aquí.',
-  'conflict.active':
-    'Este adestramento está activo. Remátao antes de revisalo.',
+  'conflict.active': 'Este adestramento está activo. Remátao antes de revisalo.',
   'conflict.same':
     'Estas versións agora coinciden. Volve tentar a sincronización para actualizar a lista de conflitos.',
   'conflict.unavailable':
@@ -410,8 +407,7 @@ export default {
     many: 'Importar {{count}} de adestramentos',
   },
   'backup.imported': {
-    one:
-      'Importouse {{count}} adestramento. Conservouse o historial existente.',
+    one: 'Importouse {{count}} adestramento. Conservouse o historial existente.',
     other:
       'Importáronse {{count}} adestramentos. Conservouse o historial existente.',
     many:

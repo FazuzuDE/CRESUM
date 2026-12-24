@@ -569,7 +569,10 @@ function searchDocumentsFor(locale: AppLocale) {
     ]));
   }
   if (locale === 'gl') {
-    return (galicianDocuments ??= buildSearchDocuments([...defaultLocales, 'gl']));
+    return (galicianDocuments ??= buildSearchDocuments([
+      ...defaultLocales,
+      'gl',
+    ]));
   }
   if (locale === 'dv') {
     return (divehiDocuments ??= buildSearchDocuments([
@@ -1022,11 +1025,16 @@ export function exerciseSearchScore(
   // Galician exact names are available cross-language without changing existing ranks.
   if (!best && id && locale !== 'gl') {
     const galician = galicianExact.get(id);
-    if (galician && query.values.some((value) =>
-      galician.names.values.includes(value) ||
-      galician.equipment.values.includes(value) ||
-      galician.muscle.values.includes(value),
-    )) return 1;
+    if (
+      galician &&
+      query.values.some(
+        (value) =>
+          galician.names.values.includes(value) ||
+          galician.equipment.values.includes(value) ||
+          galician.muscle.values.includes(value),
+      )
+    )
+      return 1;
   }
   // Divehi exact aliases are available cross-language without changing existing ranks.
   if (!best && id && locale !== 'dv') {
