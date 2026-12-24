@@ -50,11 +50,17 @@ state into a second dashboard.
 
 ## 3. Checkpoint and switch accounts
 
-Commit focused intermediate work and push the verified checkpoint to the
-canonical task branch before approaching a usage limit, when authorized and
-safe to publish. Never push secrets, private visual references or personal
-chat transcripts to the public repository. Private work stays in the
-appropriate authorized private workspace; record only safe references.
+Commit focused intermediate work at the end of each coherent slice, before a
+long or higher-risk check, after a significant CI result, and before ending a
+session or handing off. Waiting until a usage-limit warning is not reliable.
+When authorized and safe to publish, push that verified checkpoint to the
+canonical task branch and record its actual remote SHA. A checkpoint is not a
+new numbered release PR; the publication gates in §4 still apply. If the
+current release slot or owner direction limits publication, keep the checkpoint
+local and mark it unpublished rather than implying it is recoverable remotely.
+Never push secrets, private visual references or personal chat transcripts to
+the public repository. Private work stays in the appropriate authorized
+private workspace; record only safe references.
 
 Update the Issue/linked PR with a compact handoff:
 
@@ -116,6 +122,20 @@ Before opening the next PR:
    handoff; never predict it (Issues share numbering). Do not alter versions
    before opening the assigned PR.
 
+For localization and other assigned tasks, Agent B prepares the scoped changes,
+performs the required quick checks, and hands the exact checkpoint and its
+verification status to the primary coordinator. If the owner explicitly
+assigns Agent B publication and the queue is clear, Agent B may open the scoped
+versioned draft PR and hand off its link and exact head SHA. Otherwise the
+coordinator owns publication. After handoff, Agent B stops editing the shared
+candidate unless the coordinator requests a specific correction. The coordinator
+reviews scope and exact head, monitors CI, corrects scoped defects on the same
+branch, repeats every mandatory check, and merges only after all applicable
+acceptance gates pass. Do not edit unpublished Agent B work or make concurrent
+branch updates. If the head changes unexpectedly, reconcile ownership and the
+actual head before continuing; never overwrite another agent's work or bypass
+required checks.
+
 Before marking ready or merging, verify current base/head, prescribed checks
 and queue coordination again. As approved by the owner on 2026-12-23, the
 primary coordinator may merge agreed CRESUM changes into `develop` without
@@ -128,7 +148,18 @@ After a merge, verify the exact merge SHA, generated version and successful
 post-merge CI before opening the next versioned PR. Distinguish pending CI,
 device acceptance and store release.
 
-## 5. Telegram is optional notification transport
+## 5. Coordination and optional notification transport
+
+Use the owner-approved shared Slack channel to coordinate assigned scope,
+publication order, explicit handoff, actionable blockers and development
+questions. Keep communication work-only; avoid duplicate notifications or bot
+loops. GitHub remains the authoritative source for PR status, version, SHA and
+CI. Do not copy private workspace identifiers, channel links, credentials,
+full discussions or other private information into the public repository.
+Slack availability does not grant GitHub publication or merge authority.
+
+Read the [operations overview](INFRASTRUCTURE.md) before relying on Oracle,
+Expo Preview or Telegram; a previous setup report does not verify live service state.
 
 Reuse the existing Telegram bot if it is confirmed to support this workflow
 and is authorized for the destination. Do not create a second bot, server,

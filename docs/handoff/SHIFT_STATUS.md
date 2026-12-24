@@ -202,3 +202,14 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   Independent fluent and physical-device acceptance remain pending; keep the
   release flag false. The candidate contains 71 languages including one
   manual preview (70 excluding it), 75 picker variants. No store publication.
+
+- Final exact PR head `db0a2e453ed7dc19252e1ea346256b1970b7cca4`
+  passed all 13 mandatory checks in [run 51672485949](https://github.com/FazuzuDE/CRESUM/actions/runs/51672485949),
+  including online Expo, pinned Prettier, TypeScript, ESLint, all Jest and
+  search partitions, database contracts and iOS/Android exports. The temporary
+  formatter diagnostic was removed and the original format gate restored.
+  Merged as `3834af1eabe9cde39710ccb359f392623eeb2db2`. Exact
+  [develop CI 51675170967](https://github.com/FazuzuDE/CRESUM/actions/runs/51675170967)
+  passed all 13 mandatory checks. 71 distinct languages including one
+  manual preview, 70 excluding it; 75 picker variants. This is coverage in code,
+  not independent fluent review, device acceptance or store publication.
