@@ -7,6 +7,12 @@ import { STATE_KEY } from '../workout-repository';
 import { Dock } from '../../components/Dock';
 import { AppButton } from '../../components/AppButton';
 import { ProfileSettings } from '../../components/ProfileSettings';
+import { WorkoutHistory } from '../../components/WorkoutHistory';
+import { HomeDashboard } from '../../components/HomeDashboard';
+import { Workout } from '../../components/Workout';
+import { Confirmation } from '../../components/Confirmation';
+import { defaultTemplates } from '../workout-catalog';
+import { toggleSet, updateSet } from '../workout-engine';
 import {
   encodeHistoryWorkout,
   decodeHistoryWorkout,
@@ -83,20 +89,28 @@ beforeEach(async () => {
   );
 });
 function account() {
-  let listener!: (identity: AuthIdentity | null) => void;
+  let listener: ((identity: AuthIdentity | null) => void) | undefined;
+  let identity: AuthIdentity | null = { id: 'A', email: 'a@example.com' };
+  const changeIdentity = (next: AuthIdentity | null) => {
+    identity = next;
+    listener?.(next);
+  };
+  const heldPulls: { userId: string; after: unknown }[] = [];
   const sent: { userId: string; workoutId: string }[] = [];
   let hold: Promise<void> | null = null;
   let release!: () => void;
   const repository: AuthRepository = {
-    getIdentity: async () => ({ id: 'A', email: 'a@example.com' }),
+    getIdentity: async () => identity,
     onAuthChange: (l) => {
       listener = l;
-      return () => {};
+      return () => {
+        if (listener === l) listener = undefined;
+      };
     },
     sendEmailOtp: async () => {},
     verifyEmailOtp: async () => ({ id: 'A', email: 'a@example.com' }),
     signOut: async () => {
-      listener(null);
+      changeIdentity(null);
     },
     dispose: jest.fn(),
     historyRpc: async (userId, name, args) => {
@@ -104,7 +118,11 @@ function account() {
         sent.push({ userId, workoutId: args.p_workout_id as string });
         return { data: { revision: 1, changeSequence: '2' }, error: null };
       }
-      if (hold) await hold;
+      if (hold) {
+        if (name === 'pull_completed_workouts')
+          heldPulls.push({ userId, after: args.p_after });
+        await hold;
+      }
       const remote =
         userId === 'A' && args.p_after === '0'
           ? [
@@ -131,7 +149,9 @@ function account() {
   return {
     repository,
     sent,
-    switchTo: (id: string) => listener({ id, email: id + '@example.com' }),
+    switchTo: (id: string) => changeIdentity({ id, email: id + '@example.com' }),
+    expire: () => changeIdentity(null),
+    heldPulls,
     hold: () => {
       hold = new Promise<void>((r) => {
         release = r;
@@ -357,6 +377,213 @@ it('enables actual Account & Sync, merges history and keeps A history out of B u
     if (view) await act(async () => view.unmount());
   }
 });
+it('keeps visible and persisted history when auth expires during a held pull', async () => {
+  const a = account();
+  const finishedAt = Date.now();
+  await AsyncStorage.setItem(
+    STATE_KEY,
+    JSON.stringify({
+      schemaVersion: 1,
+      history: [
+        {
+          ...workout('local'),
+          startedAt: finishedAt - 60_000,
+          finishedAt,
+        },
+      ],
+      activeWorkout: null,
+      templates: [],
+    }),
+  );
+  let view: ReturnType<typeof create> | undefined;
+  let holding = false;
+  const flush = async () => {
+    await tick();
+    await tick();
+  };
+  const expectLocalHistory = async () => {
+    const historyNodes = view!.root.findAllByType(WorkoutHistory);
+    expect(historyNodes.length).toBeGreaterThan(0);
+    for (const node of historyNodes)
+      expect(node.props.history.map((w: WorkoutSession) => w.id)).toEqual([
+        'local',
+      ]);
+    expect(
+      view!.root.findAllByProps({
+        accessibilityLabel: 'Open local workout details',
+      }).length,
+    ).toBeGreaterThan(0);
+    expect(
+      JSON.parse((await AsyncStorage.getItem(STATE_KEY))!).history.map(
+        (w: WorkoutSession) => w.id,
+      ),
+    ).toEqual(['local']);
+  };
+  try {
+    await act(async () => {
+      view = create(<App />);
+      await flush();
+    });
+    act(() => view!.root.findByType(Dock).props.onChange('profile'));
+    act(() => button(view!, 'Account')!.props.onPress());
+    a.hold();
+    holding = true;
+    await act(async () => {
+      button(view!, 'Enable cloud backup')!.props.onPress();
+      await flush();
+    });
+    // The A pull is outstanding; its late response contains a distinct remote
+    // workout. Expire the auth session without pressing Sign Out.
+    expect(a.heldPulls).toContainEqual({ userId: 'A', after: '0' });
+    await act(async () => {
+      a.expire();
+      await flush();
+    });
+    expect(JSON.stringify(view!.toJSON())).toContain('Send code');
+    expect(JSON.stringify(view!.toJSON())).not.toContain('Synced');
+    act(() => view!.root.findByType(Dock).props.onChange('history'));
+    await expectLocalHistory();
+
+    await act(async () => {
+      a.release();
+      holding = false;
+      await flush();
+    });
+    await expectLocalHistory();
+    expect(a.sent).toEqual([]);
+
+    await act(async () => {
+      view!.unmount();
+      view = undefined;
+    });
+    await act(async () => {
+      view = create(<App />);
+      await flush();
+    });
+    act(() => view!.root.findByType(Dock).props.onChange('history'));
+    await expectLocalHistory();
+    expect(a.sent).toEqual([]);
+  } finally {
+    if (holding) a.release();
+    if (view) await act(async () => view!.unmount());
+  }
+});
+
+it('saves a workout while signed out and reconciles it once after the same account reconnects', async () => {
+  const a = account();
+  let view: ReturnType<typeof create> | undefined;
+  const flush = async () => {
+    await tick();
+    await tick();
+  };
+  const storedHistory = async () =>
+    JSON.parse((await AsyncStorage.getItem(STATE_KEY))!)
+      .history as WorkoutSession[];
+  try {
+    await act(async () => {
+      view = create(<App />);
+      await flush();
+    });
+    act(() => view!.root.findByType(Dock).props.onChange('profile'));
+    act(() => button(view!, 'Account')!.props.onPress());
+    await act(async () => {
+      button(view!, 'Enable cloud backup')!.props.onPress();
+      await flush();
+    });
+    expect(JSON.stringify(view!.toJSON())).toContain('Synced');
+    const sentBefore = [...a.sent];
+    await act(async () => {
+      a.expire();
+      await flush();
+    });
+    expect(JSON.stringify(view!.toJSON())).toContain('Send code');
+
+    act(() => view!.root.findByType(Dock).props.onChange('home'));
+    await act(async () => {
+      view!.root
+        .findByType(HomeDashboard)
+        .props.startTemplate(defaultTemplates[0]);
+      await flush();
+    });
+    const active = view!.root.findByType(Workout).props
+      .session as WorkoutSession;
+    await act(async () => {
+      view!.root
+        .findByType(Workout)
+        .props.update(
+          (current: WorkoutSession) =>
+            toggleSet(
+              updateSet(current, 0, 0, { weight: '62.5', reps: '8' }),
+              0,
+              0,
+            ).session,
+        );
+      await flush();
+    });
+    act(() => view!.root.findByType(Workout).props.finish());
+    const confirmation = view!.root
+      .findAllByType(Confirmation)
+      .find(
+        (node: { props: { visible: boolean; title: string } }) =>
+          node.props.visible && node.props.title === 'Finish workout?',
+      );
+    expect(confirmation).toBeDefined();
+    await act(async () => {
+      confirmation!.props.onConfirm();
+      await flush();
+    });
+    const assertSaved = async () => {
+      const history = await storedHistory();
+      expect(history.filter((w) => w.id === active.id)).toHaveLength(1);
+      expect(
+        history.find((w) => w.id === active.id)?.exercises[0].sets[0],
+      ).toMatchObject({ weight: '62.5', reps: '8' });
+      expect(history.map((w) => w.id)).toEqual(
+        expect.arrayContaining(['local', 'remote']),
+      );
+    };
+    await assertSaved();
+    expect(a.sent).toEqual(sentBefore);
+
+    await act(async () => {
+      view!.unmount();
+      view = undefined;
+    });
+    await act(async () => {
+      view = create(<App />);
+      await flush();
+    });
+    await assertSaved();
+    act(() => view!.root.findByType(Dock).props.onChange('profile'));
+    act(() => button(view!, 'Account')!.props.onPress());
+    await act(async () => {
+      a.switchTo('A');
+      await flush();
+    });
+    // Same identity may resume its enabled backup automatically; if backup is
+    // off, the user explicitly enables it. A later sync must not duplicate it.
+    const enable = button(view!, 'Enable cloud backup');
+    if (enable)
+      await act(async () => {
+        enable.props.onPress();
+        await flush();
+      });
+    const sync = button(view!, 'Sync Now');
+    if (sync)
+      await act(async () => {
+        sync.props.onPress();
+        await flush();
+      });
+    await assertSaved();
+    expect(a.sent.filter((row) => row.workoutId === active.id)).toEqual([
+      { userId: 'A', workoutId: active.id },
+    ]);
+    expect(a.sent.every((row) => row.userId === 'A')).toBe(true);
+  } finally {
+    if (view) await act(async () => view!.unmount());
+  }
+});
+
 it('full restore pauses pending sync without waiting on its network reply or replacing the auth owner', async () => {
   const a = account();
   let view!: ReturnType<typeof create>;

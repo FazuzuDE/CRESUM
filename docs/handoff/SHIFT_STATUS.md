@@ -213,3 +213,17 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   passed all 13 mandatory checks. 71 distinct languages including one
   manual preview, 70 excluding it; 75 picker variants. This is coverage in code,
   not independent fluent review, device acceptance or store publication.
+
+## 2026-12-25 — P0 local-history session recovery
+
+- Operations/handoff [PR #602](https://github.com/FazuzuDE/CRESUM/pull/602)
+  merged as `9310d04e1598f771e2da0dc76cb6df4bce5be780` (0.6.02).
+  Exact PR [CI 51679484398](https://github.com/FazuzuDE/CRESUM/actions/runs/51679484398)
+  and exact [develop CI 51681953540](https://github.com/FazuzuDE/CRESUM/actions/runs/51681953540)
+  both passed all 13 mandatory jobs. No changes to application behavior,
+  live infrastructure or deployment.
+- C20-02: add two mounted-app regression scenarios for expiry during a held
+  cloud pull and completing a workout while signed out, restarting and
+  reconnecting the same account. Verify local history, stale reply fencing,
+  and exactly-once reconciliation. This is a test-only package; real devices
+  and live account acceptance remain separate.
