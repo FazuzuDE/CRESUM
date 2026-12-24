@@ -1587,7 +1587,7 @@ Keep `released: false`; an integrated package is not a store release.
 
 The Welsh package uses `cy` and resolves compatible Latin-script `cy-GB`
 device preferences. All 2475 source keys (2635 text/plural leaves), 864
-technique messages, native camera permission and 288 authored aliases for
+technique messages, native camera permission and 305 authored aliases for
 230 catalog identities are included. Welsh uses decimal points, comma
 grouping, Gregorian dates and all six cardinal plural categories. The
 Welsh date fallback matches native Intl in 108 direct date/time scenarios;

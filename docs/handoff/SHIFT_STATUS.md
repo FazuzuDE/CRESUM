@@ -191,7 +191,7 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   0.6.00); exact develop CI 13/13 successful.
 - Original transferred patch independently verified against the complete Git
   tree. Final functional candidate `ecf78bec71e7ef45987a5183c27a9bdfdbf33693`
-  includes 2475 keys, 2635 text/plural leaves and 288 aliases for 230 IDs.
+  includes 2475 keys, 2635 text/plural leaves and 305 aliases for 230 IDs.
   The coordinator reviewed and corrected 218 technique messages, 110 catalog
   labels and 21 other interface messages. Key/placeholder parity and 108
   direct date/time comparisons passed. Full locked formatting, Jest,

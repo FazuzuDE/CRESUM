@@ -70,10 +70,22 @@ export default {
     'bodyweight-squat': ['cyrcydu heb bwysau', 'sgwat heb bwysau'],
     'dead-bug': ["estyn y fraich a'r goes gyferbyn wrth orwedd ar y cefn"],
     'bird-dog': ["codi'r fraich a'r goes gyferbyn ar bob pedwar"],
-    'selectorized-preacher-curl': ["cyrlio'r breichiau ar beiriant Scott"],
-    'standing-ski-erg': ['ymarfer ar ergomedr sgïo wrth sefyll'],
-    'recumbent-bike': ['beicio ar feic gorweddol'],
-    'seated-triceps-press': ['gwasg cyhyrau triphen wrth eistedd ar beiriant'],
+    'selectorized-preacher-curl': [
+      "cyrlio'r breichiau ar beiriant Scott",
+      "plygu'r penelinoedd wrth eistedd ar beiriant Scott",
+    ],
+    'standing-ski-erg': [
+      'ymarfer ar ergomedr sgïo wrth sefyll',
+      'tynnu dwy handlen ergomedr sgïo',
+    ],
+    'recumbent-bike': [
+      'beicio ar feic gorweddol',
+      'beicio ar feic ymarfer â chynhalydd cefn',
+    ],
+    'seated-triceps-press': [
+      'gwasg cyhyrau triphen wrth eistedd ar beiriant',
+      'estyn y penelinoedd i lawr ar beiriant eistedd',
+    ],
     'machine-seated-back-extension': [
       'estyn y cefn wrth eistedd ar beiriant',
       'estyn rhan isaf y cefn ar beiriant eistedd',
@@ -277,22 +289,41 @@ export default {
     ],
     'roman-chair': ['mainc Rufeinig'],
     'floor-landmine-attachment': ['atodiad colyn Landmine ar y llawr'],
-    'inclined-leg-press-machine': ['peiriant gwasg goesau ar oledd'],
-    'seated-leg-curl-machine': ["peiriant plygu'r coesau wrth eistedd"],
-    'leg-extension-machine': ['peiriant estyn y pen-glin'],
-    'lying-leg-curl-machine': ["peiriant plygu'r coesau wrth orwedd ar y bol"],
-    'upright-exercise-bike': ['beic ymarfer corff unionsyth'],
+    'inclined-leg-press-machine': [
+      'peiriant gwasg goesau ar oledd',
+      'peiriant gwthio plât troed ar ongl 45 gradd',
+    ],
+    'seated-leg-curl-machine': [
+      "peiriant plygu'r coesau wrth eistedd",
+      "peiriant plygu'r pengliniau wrth eistedd ar gyfer llinyn y gar",
+    ],
+    'leg-extension-machine': [
+      'peiriant estyn y pen-glin',
+      "peiriant sythu'r pengliniau gyda rholer",
+    ],
+    'lying-leg-curl-machine': [
+      "peiriant plygu'r coesau wrth orwedd ar y bol",
+      "peiriant plygu'r pengliniau wyneb i lawr",
+    ],
+    'upright-exercise-bike': [
+      'beic ymarfer corff unionsyth',
+      'beic llonydd â sedd unionsyth',
+    ],
     'plate-loaded-seated-chest-press-machine': [
       'peiriant gwasg frest â phlatiau pwysau wrth eistedd',
+      "peiriant gwthio o'r frest wrth eistedd â disgiau pwysau",
     ],
     'selectorized-shoulder-press-machine': [
       'peiriant gwasg ysgwyddau gyda stac pwysau',
+      'peiriant gwasg uwchben â phwysau detholadwy',
     ],
     'plate-loaded-shoulder-press-machine': [
       'peiriant gwasg ysgwyddau â phlatiau pwysau',
+      'peiriant gwthio uwchben â disgiau pwysau annibynnol',
     ],
     'plate-loaded-high-row-machine': [
       'peiriant rhwyfo uchel â phlatiau pwysau',
+      "peiriant tynnu'r breichiau yn ôl o safle uchel â disgiau pwysau",
     ],
     'open-high-pulley-tower': ['tŵr pwli uchel agored'],
     'hack-squat-sled': ['peiriant sgwat Hack ar gledrau'],
@@ -310,11 +341,21 @@ export default {
     'chest-supported-t-bar-row-machine': [
       "peiriant rhwyfo bar T gyda chefnogaeth i'r frest",
     ],
-    'selectorized-preacher-machine': ['peiriant cyrlio Scott'],
-    'ski-erg-machine': ['ergomedr sgïo'],
-    'recumbent-bike-machine': ['beic ymarfer corff gorweddol'],
+    'selectorized-preacher-machine': [
+      'peiriant cyrlio Scott',
+      'peiriant Scott â phwysau detholadwy',
+    ],
+    'ski-erg-machine': [
+      'ergomedr sgïo',
+      'peiriant ymarfer sgïo â dolenni tynnu',
+    ],
+    'recumbent-bike-machine': [
+      'beic ymarfer corff gorweddol',
+      'beic llonydd â sedd orweddol a chynhalydd cefn',
+    ],
     'seated-triceps-press-machine': [
       'peiriant gwasg cyhyrau triphen wrth eistedd',
+      'peiriant gwthio i lawr ar gyfer y cyhyrau triphen wrth eistedd',
     ],
     'seated-back-extension-machine': [
       'peiriant estyn y cefn wrth eistedd',
