@@ -126,3 +126,22 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   version 0.5.98 assigned from the actual PR number. Functional checkpoint
   `050fb1189ee5dc38e9324c91d8aa8e366643c297`. Verify exact stamped head
   and all mandatory checks before readiness or merge.
+
+## 2026-12-23 — Divehi (dv-MV)
+
+- Workstream: localization, Agent B. Exact base `e9dc7fa48d644a25ca46f0bd9ab49d1f593396f0` (#598, 0.5.98); [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51351274831) 13/13 successful before publication.
+- [Draft PR #599](https://github.com/FazuzuDE/CRESUM/pull/599), actual version 0.5.99; remote functional checkpoint `882914d7b4ee17be1b55c15a37f3b3f538aa3f96` matches the restored local candidate tree. 2475 keys / 2507 string leaves, 864 technique messages, authored search aliases for 230 catalog IDs, RTL/Thaana, formats and locale selection. Previous locales retained.
+- Fresh base checks: npm ci (Node24/npm11 warning), lockfile Prettier 3.10.1, TypeScript, scoped ESLint, i18n (4654/0 unclassified), online Expo compatibility, focused Divehi Jest passed. Actual local web export and dedicated RTL scenario passed at 320/390 px: mirrored dock, Thaana and Latin search, mixed text/numeric input, technique, language wheel and persistence. Physical-device checks and full exact-head native exports remain pending; all 13 mandatory GitHub checks required.
+- Known reviewed anatomy collisions corrected; independent fluent contextual review of all technique/warning content and exact catalog names/aliases remains a content-acceptance gate. Keep `released: false`. Technical CI does not establish linguistic or device acceptance.
+- Handoff: primary coordinator owns subsequent changes, CI, review, readiness and merge; Agent B stops editing this PR after actual-number version stamp. Recheck exact merge SHA and post-merge CI before any later numbered PR. Dzongkha and Greenlandic remain independent local drafts with unresolved language-content blockers.
+
+- Initial stamped head `01271ae5cb1ba0831f63bef60ef08f31a32feca8` passed [all 13 GitHub checks](https://github.com/FazuzuDE/CRESUM/actions/runs/51364332159). The primary coordinator's independent review found systematic upper/lower back, hand/arm and left/right label collisions despite structural green checks. Targeted terminology fixes and a side-label regression test follow; exact new-head CI and contextual content acceptance are still required. This is not a full fluent-language review or release approval.
+
+- 2026-12-24: the primary coordinator completed supplemental backtranslation of
+  864 technique/warning messages, 235 catalog labels and 677 authored aliases,
+  with contextual corrections. The owner approved integration as a visibly
+  labeled, manual opt-in preview, not as fluent-language certification.
+  System language resolution skips all Divehi device tags; explicit selection
+  persists. Keep the release flag false; physical-device and independent fluent
+  acceptance remain pending. Require all 13 mandatory checks on the new exact
+  PR head and the exact develop merge before the next PR. No store publication.

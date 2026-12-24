@@ -98,6 +98,12 @@ export const localeRegistry = {
     direction: 'ltr',
     released: false,
   },
+  dv: {
+    flag: '🇲🇻',
+    nativeName: 'ދިވެހިބަސް (Preview)',
+    direction: 'rtl',
+    released: false,
+  },
   tg: { flag: '🇹🇯', nativeName: 'Тоҷикӣ', direction: 'ltr', released: false },
   fo: { flag: '🇫🇴', nativeName: 'Føroyskt', direction: 'ltr', released: false },
   tk: {
@@ -325,6 +331,9 @@ export function resolveLocale(
       if (/^[a-z]{4}$/.test(script ?? '') && script !== 'arab') continue;
       return 'ps';
     }
+    // Divehi is an owner-approved opt-in preview, not a system default.
+    // Explicit preference selection above remains available and persistent.
+    if (language === 'dv') continue;
     if (language === 'tg') {
       const script = tag.toLowerCase().split('-')[1];
       if (/^[a-z]{4}$/.test(script ?? '') && script !== 'cyrl') continue;

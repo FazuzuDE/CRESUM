@@ -91,6 +91,7 @@ it('opens at the effective language, stages wheel choices, and saves only with D
     '🇦🇫  پښتو',
     '🇦🇫  دری',
     '🇮🇷  فارسی',
+    '🇲🇻  ދިވެހިބަސް (Preview)',
     '🇪🇹  አማርኛ',
     '🇳🇵  नेपाली',
     '🇮🇳  मराठी',
@@ -167,6 +168,8 @@ it.each([
   ['lo-Laoo-LA', '🇱🇦  ລາວ'],
   ['mk-MK', '🇲🇰  Македонски'],
   ['mk-Cyrl-MK', '🇲🇰  Македонски'],
+  ['dv-MV', '🇬🇧  English'],
+  ['dv-Thaa-MV', '🇬🇧  English'],
   ['tg-TJ', '🇹🇯  Тоҷикӣ'],
   ['fo-FO', '🇫🇴  Føroyskt'],
   ['fo-Latn-FO', '🇫🇴  Føroyskt'],
@@ -236,6 +239,62 @@ it.each([
     act(() => view!.unmount());
   },
 );
+it('labels the Divehi preview and persists only an explicit wheel selection', async () => {
+  let saved: string | null = null;
+  const storage = {
+    getItem: async () => saved,
+    setItem: async (_key: string, value: string) => {
+      saved = value;
+    },
+  };
+  const tags = () => ['dv-MV', 'de-DE'];
+  const store = new LocaleStore(storage, tags);
+  let view!: ReturnType<typeof create>;
+  await act(async () => {
+    view = create(
+      <LocalizationProvider store={store}>
+        <LanguageSettings settingsRow />
+      </LocalizationProvider>,
+    );
+  });
+  try {
+    expect(store.getSnapshot()).toMatchObject({
+      preference: 'system',
+      locale: 'de',
+    });
+    const settings = () => view.root.findAllByType(AppButton)[0];
+    act(() => settings().props.onPress());
+    const picker = view.root.findByType(AppPicker);
+    const row = picker.props.columns[0].indexOf('🇲🇻  ދިވެހިބަސް (Preview)');
+    expect(row).toBeGreaterThanOrEqual(0);
+    act(() => picker.props.onChange(0, row));
+    expect(saved).toBeNull();
+    await act(async () =>
+      view.root.findByType(Modal).findAllByType(AppButton)[2].props.onPress(),
+    );
+    expect(store.getSnapshot()).toMatchObject({
+      preference: 'dv',
+      locale: 'dv',
+    });
+    expect(settings().props.value).toBe('ދިވެހިބަސް (Preview)');
+    const reloaded = new LocaleStore(storage, tags);
+    await reloaded.load();
+    expect(reloaded.getSnapshot()).toMatchObject({
+      preference: 'dv',
+      locale: 'dv',
+    });
+    await act(async () => store.select('system'));
+    expect(store.getSnapshot()).toMatchObject({
+      preference: 'system',
+      locale: 'de',
+    });
+    await reloaded.load();
+    expect(reloaded.getSnapshot().locale).toBe('de');
+  } finally {
+    act(() => view.unmount());
+  }
+});
+
 it('keeps a failed language draft available for retry', async () => {
   let fail = true;
   const store = new LocaleStore(

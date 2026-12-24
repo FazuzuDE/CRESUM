@@ -234,6 +234,7 @@ const defaultLocales = (Object.keys(localeRegistry) as AppLocale[]).filter(
     locale !== 'hu' &&
     locale !== 'hr' &&
     locale !== 'sk' &&
+    locale !== 'dv' &&
     locale !== 'tg' &&
     locale !== 'fo' &&
     locale !== 'tk' &&
@@ -338,6 +339,8 @@ function buildSearchDocuments(locales: readonly AppLocale[]) {
 }
 
 const documents = buildSearchDocuments(defaultLocales);
+const divehiExact = buildSearchDocuments(['dv']);
+let divehiDocuments: Map<string, SearchDocument> | undefined;
 const tajikExact = buildSearchDocuments(['tg']);
 const faroeseExact = buildSearchDocuments(['fo']);
 const dariExact = buildSearchDocuments(['fa-AF']);
@@ -560,6 +563,12 @@ function searchDocumentsFor(locale: AppLocale) {
     return (faroeseDocuments ??= buildSearchDocuments([
       ...defaultLocales,
       'fo',
+    ]));
+  }
+  if (locale === 'dv') {
+    return (divehiDocuments ??= buildSearchDocuments([
+      ...defaultLocales,
+      'dv',
     ]));
   }
   if (locale === 'tg') {
@@ -1002,6 +1011,20 @@ export function exerciseSearchScore(
     const exactNames = luxembourgishExactNames.get(id);
     if (query.values.some((value) => exactNames?.has(value))) return 1;
   }
+  // Divehi exact aliases are available cross-language without changing existing ranks.
+  if (!best && id && locale !== 'dv') {
+    const exactDivehi = divehiExact.get(id);
+    if (
+      exactDivehi &&
+      query.values.some(
+        (value) =>
+          exactDivehi.names.values.includes(value) ||
+          exactDivehi.equipment.values.includes(value) ||
+          exactDivehi.muscle.values.includes(value),
+      )
+    )
+      return 1;
+  }
   // Tajik fuzzy tokens must not affect ranking in existing interface languages.
   if (!best && id && locale !== 'tg') {
     const exactTajik = tajikExact.get(id);
@@ -1091,6 +1114,7 @@ let persianEquipmentIndex: Map<string, Field> | undefined;
 let luxembourgishEquipmentIndex: Map<string, Field> | undefined;
 let basqueEquipmentIndex: Map<string, Field> | undefined;
 let hebrewEquipmentIndex: Map<string, Field> | undefined;
+let divehiEquipmentIndex: Map<string, Field> | undefined;
 let tajikEquipmentIndex: Map<string, Field> | undefined;
 let faroeseEquipmentIndex: Map<string, Field> | undefined;
 let turkmenEquipmentIndex: Map<string, Field> | undefined;
@@ -1118,6 +1142,7 @@ export function searchEquipment(query: string, locale?: AppLocale) {
         entry !== 'fo' &&
         entry !== 'tk' &&
         entry !== 'ps' &&
+        entry !== 'dv' &&
         entry !== 'fil',
     );
     equipmentIndex = new Map(
@@ -1360,6 +1385,14 @@ export function searchEquipment(query: string, locale?: AppLocale) {
       }),
     );
   }
+  divehiEquipmentIndex ??= new Map(
+    exerciseEquipmentCatalog.map((item) => {
+      const id = item.id as keyof SearchAliasCatalog['equipment'];
+      const key =
+        'messageKey' in item ? item.messageKey : `catalog.equipment.${id}`;
+      return [id, field([label('dv', key), ...searchAliases.dv.equipment[id]])];
+    }),
+  );
   tajikEquipmentIndex ??= new Map(
     exerciseEquipmentCatalog.map((item) => {
       const id = item.id as keyof SearchAliasCatalog['equipment'];
@@ -1462,6 +1495,11 @@ export function searchEquipment(query: string, locale?: AppLocale) {
         locale === 'lb'
           ? fieldScore(luxembourgishEquipmentIndex!.get(item.id)!, term) > 0
           : luxembourgishEquipmentIndex!.get(item.id)!.values.includes(term),
+      ) ||
+      terms.values.some((term) =>
+        locale === 'dv'
+          ? fieldScore(divehiEquipmentIndex!.get(item.id)!, term) > 0
+          : divehiEquipmentIndex!.get(item.id)!.values.includes(term),
       ) ||
       terms.values.some((term) =>
         locale === 'tg'

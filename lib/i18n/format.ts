@@ -81,6 +81,7 @@ import { formatTajikDate, formatTajikNumber } from './tajik-formats';
 import { formatDariDate, formatDariNumber } from './dari-formats';
 import { formatTurkmenDate, formatTurkmenNumber } from './turkmen-formats';
 import { formatPashtoDate, formatPashtoNumber } from './pashto-formats';
+import { formatDivehiDate, formatDivehiNumber } from './divehi-formats';
 import type { AppLocale } from './registry';
 import type { WorkoutSession } from '../workout-model';
 import {
@@ -90,6 +91,7 @@ import {
   type WorkoutTimeContext,
 } from '../workout-time';
 export function displayNumberingSystem(locale: AppLocale) {
+  if (locale === 'dv') return 'latn';
   if (locale === 'ar') return 'arab';
   if (locale === 'he') return 'latn';
   if (
@@ -130,6 +132,7 @@ export function formatLocaleTag(locale: AppLocale) {
   if (locale === 'my') return 'my-MM';
   if (locale === 'lo') return 'lo-LA';
   if (locale === 'mk') return 'mk-MK';
+  if (locale === 'dv') return 'dv-MV';
   if (locale === 'tg') return 'tg-TJ';
   if (locale === 'fo') return 'fo-FO';
   if (locale === 'tk') return 'tk-TM';
@@ -207,6 +210,7 @@ export function formatNumber(
   if (locale === 'km') return formatKhmerNumber(value, options);
   if (locale === 'lo') return formatLaoNumber(value, options);
   if (locale === 'mk') return formatMacedonianNumber(value, options);
+  if (locale === 'dv') return formatDivehiNumber(value, options);
   if (locale === 'tg') return formatTajikNumber(value, options);
   if (locale === 'ps') return formatPashtoNumber(value, options);
   if (locale === 'fa-AF') return formatDariNumber(value, options);
@@ -245,6 +249,7 @@ export function formatDate(
 ): string {
   if (locale === 'lo') return formatLaoDate(epochMs, options);
   if (locale === 'mk') return formatMacedonianDate(epochMs, options);
+  if (locale === 'dv') return formatDivehiDate(epochMs, options);
   if (locale === 'tg') return formatTajikDate(epochMs, options);
   if (locale === 'ps') return formatPashtoDate(epochMs, options);
   if (locale === 'fa-AF') return formatDariDate(epochMs, options);

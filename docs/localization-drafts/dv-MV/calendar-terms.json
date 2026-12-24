@@ -1,0 +1,38 @@
+{
+  "status": "source-attested-spellings-unregistered",
+  "note": "Gregorian calendar names are attested in Maldives government material. Variants exist; use a fluent reviewer for abbreviation and date-pattern choice. No device QA or runtime integration claimed.",
+  "months": [
+    {
+      "name": "ޖެނުއަރީ",
+      "source": "https://health.gov.mv/storage/uploads/5qRxBawx/mgodgyuv.pdf#page=15"
+    },
+    { "name": "ފެބްރުއަރީ", "source": "https://raa.gov.mv/resource/75" },
+    { "name": "މާރޗް", "source": "https://bodufolhudhoo.gov.mv/reports" },
+    { "name": "އޭޕްރީލް", "source": "https://bodufolhudhoo.gov.mv/reports" },
+    { "name": "މެއި", "source": "https://www.gazette.gov.mv/iulaan/345087" },
+    { "name": "ޖޫން", "source": "https://csc.gov.mv/Page/PermanentSecretary" },
+    {
+      "name": "ޖުލައި",
+      "source": "https://fuvahmulah.gov.mv/council/reports/procurement-report"
+    },
+    { "name": "އޯގަސްޓް", "source": "https://fonadhoo.gov.mv/5929" },
+    {
+      "name": "ސެޕްޓެންބަރު",
+      "source": "https://presidency.gov.mv/Press/Article/28887?term=0"
+    },
+    {
+      "name": "އޮކްޓޫބަރު",
+      "source": "https://meteorology.gov.mv/dv/single-news/25"
+    },
+    {
+      "name": "ނޮވެމްބަރު",
+      "source": "https://meteorology.gov.mv/dv/single-news/25"
+    },
+    {
+      "name": "ޑިސެމްބަރު",
+      "source": "https://meteorology.gov.mv/dv/single-news/25"
+    }
+  ],
+  "weekdaysSundayFirst": ["އާދީއްތަ", "ހޯމަ", "އަންގާރަ", "ބުދަ", "ބުރާސްފަތި", "ހުކުރު", "ހޮނިހިރު"],
+  "weekdaySource": "https://www.gazette.gov.mv/iulaan/print/111965"
+}
