@@ -96,14 +96,14 @@ export function formatGalicianDateFallback(
   const { dateStyle, timeStyle, ...parts } = options;
   const hasFields = Boolean(
     parts.weekday ||
-      parts.year ||
-      parts.month ||
-      parts.day ||
-      parts.hour ||
-      parts.minute ||
-      parts.second ||
-      parts.timeZoneName ||
-      parts.era,
+    parts.year ||
+    parts.month ||
+    parts.day ||
+    parts.hour ||
+    parts.minute ||
+    parts.second ||
+    parts.timeZoneName ||
+    parts.era,
   );
   const defaultDate = !hasFields && !dateStyle && !timeStyle;
   const year =
