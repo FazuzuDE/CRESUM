@@ -1568,3 +1568,17 @@ CI checks pass. Keep the release flag false and do not claim full linguistic
 acceptance or store release. Inspect mixed-direction
 text, numeric input, name wrapping, actual glyphs and narrow-screen layout
 using both physical platforms before release.
+
+## Galician (Galego)
+
+The Galician package uses `gl` and resolves compatible Latin-script
+`gl-ES` device preferences. It includes all 2475 English-source message
+keys, 864 technique messages, camera permission and 477 authored search
+aliases for 230 catalog identities. Galician uses decimal commas and
+Gregorian dates; local fallback labels follow Unicode CLDR 48. Additional
+`many` forms accommodate the CLDR 49 cardinal category on future runtimes.
+Search keeps fuzzy Galician matches scoped to the Galician interface and
+allows exact alternatives elsewhere.
+
+Independent fluent linguistic and physical-device acceptance remain pending.
+Keep `released: false`; an integrated package is not a store release.

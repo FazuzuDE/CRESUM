@@ -5229,3 +5229,14 @@ The plate-loaded donkey calf machine is optional and does not replace the
 selectorized example. The Roman chair is an option for the generic back extension,
 not the seated back-extension machine; its adjustment angles are not asserted.
 The floor Landmine is an attachment and does not replace the shared barbell ID.
+
+## 2026-12-24 — Galician and Welsh localization priority
+
+The owner paused Dzongkha and Greenlandic and requested Galician and Welsh
+instead. Preserve their existing work without progressing or publishing it.
+Agent A owns Galician; Agent B owns Welsh. One active versioned PR at a time,
+with all mandatory checks and exact develop post-merge CI required before the
+next publication. Count distinct languages separately from regional picker
+variants and visibly labeled previews; independent linguistic and device
+acceptance stays separate from integration. The target after both is 70
+non-preview languages, not a store release claim.

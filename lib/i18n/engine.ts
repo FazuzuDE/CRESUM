@@ -85,6 +85,7 @@ export function createTranslator(
     locale === 'tk' ||
     locale === 'ps' ||
     locale === 'fa-AF' ||
+    locale === 'gl' ||
     locale === 'dv'
   )
     engine.services.formatter?.addCached(

@@ -235,6 +235,7 @@ const defaultLocales = (Object.keys(localeRegistry) as AppLocale[]).filter(
     locale !== 'hr' &&
     locale !== 'sk' &&
     locale !== 'dv' &&
+    locale !== 'gl' &&
     locale !== 'tg' &&
     locale !== 'fo' &&
     locale !== 'tk' &&
@@ -339,6 +340,8 @@ function buildSearchDocuments(locales: readonly AppLocale[]) {
 }
 
 const documents = buildSearchDocuments(defaultLocales);
+const galicianExact = buildSearchDocuments(['gl']);
+let galicianDocuments: Map<string, SearchDocument> | undefined;
 const divehiExact = buildSearchDocuments(['dv']);
 let divehiDocuments: Map<string, SearchDocument> | undefined;
 const tajikExact = buildSearchDocuments(['tg']);
@@ -563,6 +566,12 @@ function searchDocumentsFor(locale: AppLocale) {
     return (faroeseDocuments ??= buildSearchDocuments([
       ...defaultLocales,
       'fo',
+    ]));
+  }
+  if (locale === 'gl') {
+    return (galicianDocuments ??= buildSearchDocuments([
+      ...defaultLocales,
+      'gl',
     ]));
   }
   if (locale === 'dv') {
@@ -858,6 +867,8 @@ export function exerciseSearchScore(
       lithuanianExact.get(id)?.names.values.includes(value)
     )
       best = Math.max(best, 1000.5);
+    if (locale === 'gl' && galicianExact.get(id)?.names.values.includes(value))
+      best = Math.max(best, 1000.5);
     const nameScore = fieldScore(document.names, value);
     if (nameScore) best = Math.max(best, 900 + nameScore);
     // For equivalent results, favor the current display language's exact name.
@@ -1011,6 +1022,20 @@ export function exerciseSearchScore(
     const exactNames = luxembourgishExactNames.get(id);
     if (query.values.some((value) => exactNames?.has(value))) return 1;
   }
+  // Galician exact names are available cross-language without changing existing ranks.
+  if (!best && id && locale !== 'gl') {
+    const galician = galicianExact.get(id);
+    if (
+      galician &&
+      query.values.some(
+        (value) =>
+          galician.names.values.includes(value) ||
+          galician.equipment.values.includes(value) ||
+          galician.muscle.values.includes(value),
+      )
+    )
+      return 1;
+  }
   // Divehi exact aliases are available cross-language without changing existing ranks.
   if (!best && id && locale !== 'dv') {
     const exactDivehi = divehiExact.get(id);
@@ -1114,6 +1139,7 @@ let persianEquipmentIndex: Map<string, Field> | undefined;
 let luxembourgishEquipmentIndex: Map<string, Field> | undefined;
 let basqueEquipmentIndex: Map<string, Field> | undefined;
 let hebrewEquipmentIndex: Map<string, Field> | undefined;
+let galicianEquipmentIndex: Map<string, Field> | undefined;
 let divehiEquipmentIndex: Map<string, Field> | undefined;
 let tajikEquipmentIndex: Map<string, Field> | undefined;
 let faroeseEquipmentIndex: Map<string, Field> | undefined;
@@ -1143,6 +1169,7 @@ export function searchEquipment(query: string, locale?: AppLocale) {
         entry !== 'tk' &&
         entry !== 'ps' &&
         entry !== 'dv' &&
+        entry !== 'gl' &&
         entry !== 'fil',
     );
     equipmentIndex = new Map(
@@ -1385,6 +1412,14 @@ export function searchEquipment(query: string, locale?: AppLocale) {
       }),
     );
   }
+  galicianEquipmentIndex ??= new Map(
+    exerciseEquipmentCatalog.map((item) => {
+      const id = item.id as keyof SearchAliasCatalog['equipment'];
+      const key =
+        'messageKey' in item ? item.messageKey : `catalog.equipment.${id}`;
+      return [id, field([label('gl', key), ...searchAliases.gl.equipment[id]])];
+    }),
+  );
   divehiEquipmentIndex ??= new Map(
     exerciseEquipmentCatalog.map((item) => {
       const id = item.id as keyof SearchAliasCatalog['equipment'];
@@ -1495,6 +1530,11 @@ export function searchEquipment(query: string, locale?: AppLocale) {
         locale === 'lb'
           ? fieldScore(luxembourgishEquipmentIndex!.get(item.id)!, term) > 0
           : luxembourgishEquipmentIndex!.get(item.id)!.values.includes(term),
+      ) ||
+      terms.values.some((term) =>
+        locale === 'gl'
+          ? fieldScore(galicianEquipmentIndex!.get(item.id)!, term) > 0
+          : galicianEquipmentIndex!.get(item.id)!.values.includes(term),
       ) ||
       terms.values.some((term) =>
         locale === 'dv'

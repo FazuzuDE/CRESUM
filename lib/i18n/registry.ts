@@ -98,6 +98,12 @@ export const localeRegistry = {
     direction: 'ltr',
     released: false,
   },
+  gl: {
+    flag: '🇪🇸',
+    nativeName: 'Galego',
+    direction: 'ltr',
+    released: false,
+  },
   dv: {
     flag: '🇲🇻',
     nativeName: 'ދިވެހިބަސް (Preview)',
@@ -330,6 +336,11 @@ export function resolveLocale(
       const script = tag.toLowerCase().split('-')[1];
       if (/^[a-z]{4}$/.test(script ?? '') && script !== 'arab') continue;
       return 'ps';
+    }
+    if (language === 'gl') {
+      const script = tag.toLowerCase().split('-')[1];
+      if (/^[a-z]{4}$/.test(script ?? '') && script !== 'latn') continue;
+      return 'gl';
     }
     // Divehi is an owner-approved opt-in preview, not a system default.
     // Explicit preference selection above remains available and persistent.

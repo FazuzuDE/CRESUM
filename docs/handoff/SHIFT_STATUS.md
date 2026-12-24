@@ -145,3 +145,33 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   persists. Keep the release flag false; physical-device and independent fluent
   acceptance remain pending. Require all 13 mandatory checks on the new exact
   PR head and the exact develop merge before the next PR. No store publication.
+
+## 2026-12-24 — Galician (gl-ES)
+
+- Workstream: localization, Agent A. Agent B owns Welsh; Dzongkha and
+  Greenlandic are paused with their work preserved.
+- Exact base develop: `d63248491b0414136bb7e4c87aa486582c46388e` (#599,
+  0.5.99); [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51570060648)
+  completed all 13 mandatory checks successfully.
+- Candidate: 2475 keys / 2539 leaves (32 optional CLDR many forms), 864
+  technique messages and 477 authored search aliases for 230 catalog IDs.
+  Direct static source parity, placeholders, 16 source SHA256 snapshots,
+  alias collisions, locale selection and 36 reduced-ICU date comparisons
+  passed. The full dependency, formatting, test and export checks are
+  pending GitHub draft CI; local npm dependencies are unavailable.
+- The independent fluent and physical-device acceptance remains pending.
+  Keep the release flag false. Do not mark ready or merge without the
+  actual versioned head passing every mandatory check. Verify exact
+  develop CI before the next PR. No store publication.
+
+- Draft publication: [PR #600](https://github.com/FazuzuDE/CRESUM/pull/600),
+  version 0.6.00. Functional checkpoint
+  `0f446aa52600b86201d66a72207d21bbc9b305c8`. The actual stamped head still requires
+  full CI; do not infer acceptance or release from this checkpoint.
+
+- Initial exact CI passed TypeScript, ESLint, all four authored-synonym
+  partitions and database contracts. Prettier reported six files and Jest
+  found exercise-specific alias minima. Added ten authored Galician
+  alternatives for the vertical leg press, seated abdominal crunch, glute-ham
+  raise, standing leg curl, seated back extension and rotary torso. No checks were removed.
+  The corrected head requires a full fresh CI run.
