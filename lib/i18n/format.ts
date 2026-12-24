@@ -1,4 +1,8 @@
 import {
+  formatWelshDateFallback,
+  needsWelshDateFallback,
+} from './welsh-formats';
+import {
   formatLuxembourgishDateFallback,
   formatLuxembourgishNumberFallback,
   needsLuxembourgishDateFallback,
@@ -141,6 +145,7 @@ export function formatLocaleTag(locale: AppLocale) {
   if (locale === 'mk') return 'mk-MK';
   if (locale === 'dv') return 'dv-MV';
   if (locale === 'gl') return galicianLocaleTag;
+  if (locale === 'cy') return 'cy-GB';
   if (locale === 'tg') return 'tg-TJ';
   if (locale === 'fo') return 'fo-FO';
   if (locale === 'tk') return 'tk-TM';
@@ -257,6 +262,8 @@ export function formatDate(
   epochMs: number,
   options?: Intl.DateTimeFormatOptions,
 ): string {
+  if (locale === 'cy' && needsWelshDateFallback())
+    return formatWelshDateFallback(new Date(epochMs), options);
   if (locale === 'lo') return formatLaoDate(epochMs, options);
   if (locale === 'mk') return formatMacedonianDate(epochMs, options);
   if (locale === 'dv') return formatDivehiDate(epochMs, options);

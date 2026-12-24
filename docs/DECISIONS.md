@@ -1,5 +1,14 @@
 # CRESUM Decision Log
 
+## 2026-12-24 — Localization priorities
+
+The owner prioritized Galician and Welsh to reach 70 non-preview languages.
+Preserve the unfinished Dzongkha and Greenlandic packages, but stop work on
+both until reactivated. Agent A owns integration, CI and merge; Agent B
+prepared Welsh and transferred the candidate for coordinator review.
+Do not treat incomplete languages as approved previews; maintain the one-PR
+queue and verify the exact develop merge CI before the next PR.
+
 ## 2026-12-24 — Divehi manual opt-in preview
 
 The owner approved integrating PR #599 only after all required CI checks pass,

@@ -175,3 +175,30 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   alternatives for the vertical leg press, seated abdominal crunch, glute-ham
   raise, standing leg curl, seated back extension and rotary torso. No checks were removed.
   The corrected head requires a full fresh CI run.
+
+- Final Galician exact PR head `1ebb720ffbfb665d46726326c39503a4315855af`
+  passed all 13 mandatory checks in [run 51594238511](https://github.com/FazuzuDE/CRESUM/actions/runs/51594238511).
+  Merged as `e7fdddd16880b0de05dac1a939843f9c78c462b5`; the exact
+  [develop CI 51597582245](https://github.com/FazuzuDE/CRESUM/actions/runs/51597582245)
+  also passed all 13 checks. 70 distinct languages including one manual
+  preview, 74 picker variants. No store release.
+
+## 2026-12-24 — Welsh (cy-GB)
+
+- Workstream: localization, Agent B prepared the original candidate; Agent A
+  recovered and reviewed it. Dzongkha and Greenlandic remain paused.
+- Exact develop base: `e7fdddd16880b0de05dac1a939843f9c78c462b5` (#600,
+  0.6.00); exact develop CI 13/13 successful.
+- Original transferred patch independently verified against the complete Git
+  tree. Final functional candidate `ecf78bec71e7ef45987a5183c27a9bdfdbf33693`
+  includes 2475 keys, 2635 text/plural leaves and 305 aliases for 230 IDs.
+  The coordinator reviewed and corrected 218 technique messages, 110 catalog
+  labels and 21 other interface messages. Key/placeholder parity and 108
+  direct date/time comparisons passed. Full locked formatting, Jest,
+  TypeScript, Expo dependency validation and exports remain pending draft CI.
+- Draft [PR #601](https://github.com/FazuzuDE/CRESUM/pull/601), version 0.6.01
+  from its actual PR number. Verify the exact stamped head and all mandatory
+  CI checks before merge; verify exact develop CI before any next PR.
+  Independent fluent and physical-device acceptance remain pending; keep the
+  release flag false. The candidate contains 71 languages including one
+  manual preview (70 excluding it), 75 picker variants. No store publication.
