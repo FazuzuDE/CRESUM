@@ -99,7 +99,8 @@ it('keeps left and right entry labels anatomically distinct in Divehi', () => {
     'entry.decreaseLeft',
     'entry.increaseLeft',
   ] as const) {
-    expect(catalogs.dv[key]).toContain('ވާތް ފަރާތު');
+    expect(catalogs.dv[key]).toContain('ލެފްޓް ފަރާތު');
+    expect(catalogs.dv[key]).not.toContain('ރައިޓް');
     expect(catalogs.dv[key]).not.toContain('ކަނާތް');
   }
   for (const key of [
@@ -108,8 +109,18 @@ it('keeps left and right entry labels anatomically distinct in Divehi', () => {
     'entry.decreaseRight',
     'entry.increaseRight',
   ] as const) {
-    expect(catalogs.dv[key]).toContain('ކަނާތް ފަރާތު');
+    expect(catalogs.dv[key]).toContain('ރައިޓް ފަރާތު');
+    expect(catalogs.dv[key]).not.toContain('ލެފްޓް');
     expect(catalogs.dv[key]).not.toContain('ވާތް');
+  }
+  expect(catalogs.dv['entry.phLeft']).toBe('ލެފްޓް');
+  expect(catalogs.dv['entry.phRight']).toBe('ރައިޓް');
+  for (const key of [
+    'history.bilateralSet',
+    'progress.bilateral',
+    'progress.loggedBilateral',
+  ] as const) {
+    expect(catalogs.dv[key]).toContain('{{reps}} ލެފްޓް / {{other}} ރައިޓް');
   }
 });
 
