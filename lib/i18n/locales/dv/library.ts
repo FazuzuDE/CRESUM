@@ -47,7 +47,7 @@ export default {
   'library.removeName': 'މިހާރު ކުރިއަށްދާ ވޯކްއައުޓުން {{name}} ނަގާށެވެ',
   'library.removeQuestion': 'މިހާރު ކުރިއަށްދާ ވޯކްއައުޓުން “{{name}}” ނައްތާލާނީ؟',
   'library.removeWarning': 'މިއީ ސޭވް ނުކުރެވި ހުރި ޑޭޓާ އުކާލާނެ ކަމެކެވެ.',
-  'library.saveAndRemove': 'ރައްކާކޮށް ނައްތާލާށެވެ',
+  'library.saveAndRemove': 'ފުރަތަމަ ސޭވްކޮށް ދެން ނައްތާލާށެވެ',
   'library.discardAndRemove': 'ސޭވް ނުކޮށް ނަގާށެވެ',
   'library.addName': '{{name}} އިތުރުކުރުން',
   'library.alreadyAddedName': 'މިހާރުވެސް އިތުރުކޮށްފައިވަނީ {{name}} އެވެ',
