@@ -88,6 +88,38 @@ it('matches only exact names, keeps explicit overrides and converts unknown load
   ).toHaveLength(2);
 });
 
+it('does not infer paired dumbbell weight or missing side reps from external CSV', async () => {
+  const sources = [
+    [
+      'title,start_time,end_time,exercise_title,set_index,set_type,weight_kg,reps',
+      'Upper,2026-07-15T09:52:00Z,2026-07-15T10:52:00Z,Bench Press (Dumbbell),0,normal,20,10',
+    ].join('\n'),
+    [
+      'Date,Workout Name,Duration,Exercise Name,Set Order,Weight,Reps',
+      '2026-07-15T09:52:00+02:00,Upper,45m,Bench Press (Dumbbell),1,20,10',
+    ].join('\n'),
+  ];
+  for (const csv of sources) {
+    const review = csvImportReview(
+      previewWorkoutCsv(csv, []),
+      [],
+      new Map(),
+      'kg',
+    );
+    expect(review).toMatchObject({
+      unresolved: 0,
+      needsUnit: false,
+      skippedRows: 0,
+    });
+    const [{ workout }] = await finalizeCsvHistory(review.entries);
+    expect(workout.exercises[0].libraryId).toBe('dumbbell-bench-press');
+    const [set] = workout.exercises[0].sets;
+    expect(set).toMatchObject({ weight: '20', reps: '10' });
+    expect(set.otherSideReps).toBeUndefined();
+    expect(volume(workout)).toBe(200);
+  }
+});
+
 it('stores timed cardio and set types using existing history fields', async () => {
   const hevy = [
     'title,start_time,end_time,exercise_title,set_index,set_type,weight_kg,reps,duration_seconds',

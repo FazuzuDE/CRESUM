@@ -35,6 +35,38 @@ describe('completed-set analytics boundary', () => {
     });
   });
 
+  it('counts explicit unequal sides without inventing reps or an estimate', () => {
+    const earlier = { ...done('20', '8'), otherSideReps: '6' };
+    const later = { ...done('20', '8'), otherSideReps: '10' };
+    expect(completedSetMetrics(earlier)).toEqual({
+      weight: 20,
+      reps: 8,
+      otherSideReps: 6,
+      volume: 280,
+    });
+    expect(completedSetMetrics(later)).toEqual({
+      weight: 20,
+      reps: 8,
+      otherSideReps: 10,
+      volume: 360,
+    });
+    expect(volume({ exercises: [{ sets: [earlier, later] }] })).toBe(640);
+    expect(completedSetMetrics(done('20', '10'))).toMatchObject({
+      weight: 20,
+      reps: 10,
+      volume: 200,
+    });
+  });
+
+  it.each(['', '0', '-1', '1.5', 'Infinity'])(
+    'rejects invalid explicit second-side values: %s',
+    (otherSideReps) => {
+      expect(
+        completedSetMetrics({ ...done('20', '8'), otherSideReps }),
+      ).toBeUndefined();
+    },
+  );
+
   it('requires a completed set', () => {
     expect(completedSetMetrics({ weight: '50', reps: '10' })).toBeUndefined();
   });

@@ -45,3 +45,20 @@ Verify a safe theme switch, update with retained preferences and widget
 layout, expired auth with readable local history, and actual notifications
 when OS permission changes. Record OS, build, audio app, route and result;
 a mocked test does not close this gate.
+
+### C22-03 — existing load semantics audit
+
+The existing set schema records one weight and repetitions, with an optional
+explicit second-side repetition count. The equipment taxonomy does not specify
+whether a dumbbell load is per hand or the combined load. A legacy record of
+20 kg × 10 therefore remains 200 kg; do not silently double, divide, or infer
+missing repetitions. A record with 20 kg and explicit sides 8/6 contributes
+280 kg, and 8/10 contributes 360 kg. Paired sets do not yield a single 1RM
+estimate. Check both sides in drop segments and CRESUM CSV/backup/cloud codecs.
+External Strong/Hevy scalar imports remain scalar even for a dumbbell exercise.
+
+The reps widget currently projects only the first side; this is a known gap,
+not evidence of completed bilateral progress reporting. Explicit load basis,
+compatible comparisons, and how both sides are presented in compact widgets
+remain separate implementation and acceptance work. Do not silently reinterpret
+existing load or compare incompatible bases.
