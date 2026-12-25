@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': 'የእያንዳንዱ ጎን ከፍተኛ የድግግሞሽ ብዛት',
+  'stats.unpairedReps': 'አንዳንድ ዙሮች በግራና በቀኝ ተለይተው አልተመዘገቡም።',
   'wrapped.asOf': 'እስከ {{date}}',
   'wrapped.export': 'ካርዱን ወደ ፋይል ላክ',
   'activity.title': 'እንቅስቃሴ በዓይነት',

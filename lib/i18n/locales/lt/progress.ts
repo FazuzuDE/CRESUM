@@ -1,4 +1,7 @@
 export default {
+  'stats.sidePeaks': 'Didžiausias pakartojimų skaičius kiekvienai pusei',
+  'stats.unpairedReps':
+    'Kai kurios serijos neįrašytos atskirai kiekvienai pusei.',
   'wrapped.asOf': 'Duomenys iki {{date}}',
   'wrapped.export': 'Eksportuoti kortelę',
   'activity.title': 'Aktyvumas pagal rūšį',

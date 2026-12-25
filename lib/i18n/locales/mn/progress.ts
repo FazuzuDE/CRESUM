@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': 'Тал бүрийн хамгийн олон давталт',
+  'stats.unpairedReps': 'Зарим сетийг тал бүрээр тусад нь бүртгээгүй.',
   'wrapped.asOf': '{{date}}-ны байдлаар',
   'wrapped.export': 'Картыг экспортлох',
   'activity.title': 'Төрлөөр ангилсан бэлтгэл',

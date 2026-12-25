@@ -1,4 +1,7 @@
 export default {
+  'stats.sidePeaks': 'Μέγιστες επαναλήψεις ανά πλευρά',
+  'stats.unpairedReps':
+    'Ορισμένα σετ δεν καταγράφηκαν ξεχωριστά για κάθε πλευρά.',
   'wrapped.asOf': 'Έως {{date}}',
   'wrapped.export': 'Εξαγωγή κάρτας',
   'activity.title': 'Δραστηριότητα ανά τύπο',

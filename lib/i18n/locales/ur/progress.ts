@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': 'ہر طرف کے لیے زیادہ سے زیادہ تکرار',
+  'stats.unpairedReps': 'کچھ سیٹ ہر طرف کے لیے الگ الگ درج نہیں کیے گئے۔',
   'wrapped.asOf': '{{date}} تک',
   'wrapped.export': 'کارڈ برآمد کریں',
   'activity.title': 'قسم کے لحاظ سے سرگرمی',

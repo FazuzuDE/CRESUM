@@ -332,27 +332,51 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   remain pending. See the combined gesture and archive fallback checks in
   [competitive acceptance](../COMPETITIVE_ACCEPTANCE_DEC22.md).
 
-## 2026-12-25 — Raw V11 rest controls, Issue #612
+## 2026-12-25 — Bilateral repetitions in a single widget
 
-- Agent B prepared the [set plan changes](https://github.com/FazuzuDE/CRESUM/issues/612)
-  in `work/issue-612` on develop `179ed408077883a2b285b0588ed5978039d38b91`
-  (#611, 0.6.11). [Post-merge CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51747924513)
-  passed for that base. No versioned PR for this task yet.
-- Implementation `5be4e90c5a50b3883470bb730b0ed687b09c60a8` separates
-  warm-up and working rest in the Raw planner and live Sets panel.
-  The controls adjust session settings in 15-second steps up to 900 seconds
-  and retain exact entry through 3600. Empty restores inherited rest.
-  Zero skips rest. A running timer keeps the original deadline.
-- TypeScript, scoped lint, diff checks and seven editor tests passed.
-  See Issue #612 for the latest branch SHA and additional check results.
-  Full PR CI and native testing remain pending. Verify narrow screens,
-  larger text, keyboard, RTL, cancellation and timer behavior on both platforms.
-- Next step for the coordinator is to review this branch against current
-  develop and confirm the publication queue before opening a versioned draft.
-- Owner revision on 2026-12-25 supersedes the earlier adjustment buttons.
-  Use the wheel with 15-second steps and a pencil for exact seconds.
-  Save is first and Cancel second in a single equal-width row. See
-  [Raw rest editor](../DESIGN_SYSTEM.md#2026-12-25--raw-v11-rest-editor).
-  Continue from the remote SHA recorded in #612. Reconcile this journal
-  with the latest develop before publication. Test large type, narrow
-  screens, numeric keyboard and wheel settling on iOS and Android.
+- [PR #611](https://github.com/FazuzuDE/CRESUM/pull/611) merged as
+  `179ed408077883a2b285b0588ed5978039d38b91` (0.6.11). Exact
+  [PR CI 51745494947](https://github.com/FazuzuDE/CRESUM/actions/runs/51745494947)
+  and [develop CI 51747924513](https://github.com/FazuzuDE/CRESUM/actions/runs/51747924513)
+  both passed all 13 mandatory jobs on the first attempt.
+- C22-03: owner selected visual option 1, one card. Separate explicitly
+  recorded session maxima, deltas and ratios on the existing widget, detail
+  chart with common axes and real gaps. Two new translated strings in all
+  75 variants; only the English progress source review hashes refreshed.
+  No stored data, layout, exercise catalog, dependency, or CI gate change.
+  Isolated projection/chart tests passed 9/9; full candidate CI pending.
+  The approved visual reference is indexed in
+  [Visual Gallery](VISUAL_GALLERY.md), physical acceptance pending.
+
+## 2026-12-25 — Shared design-tool baseline
+
+- [PR #613](https://github.com/FazuzuDE/CRESUM/pull/613) merged as
+  `85ce9dfeda2b1f8d59267221007c299f45348c7b` (0.6.13). Exact
+  [PR CI 51772076207](https://github.com/FazuzuDE/CRESUM/actions/runs/51772076207)
+  and [develop CI 51774515828](https://github.com/FazuzuDE/CRESUM/actions/runs/51774515828)
+  both passed all 13 mandatory jobs after formatting corrections.
+  Physical acceptance remains pending.
+- Owner requested shared design-tool synchronization across accounts.
+  Document the common baseline, public skill sources, verification and
+  fallback rules; preserve approved mockups and existing tokens. Tool
+  availability may differ between accounts. No paid services, runtime
+  change, dependency change or CI weakening. Exact candidate CI pending.
+
+## 2026-12-25 — Raw V11 rest editor, Issue #612
+
+- Agent B resumed the owner-approved editor at
+  [ba4a912](https://github.com/FazuzuDE/CRESUM/commit/ba4a9121635dc12cf94ae1e16d40cda663645a98)
+  and reconciled with [PR #614](https://github.com/FazuzuDE/CRESUM/pull/614)
+  on develop `3188569562db6877cb0bf39a657e733967d3e330` (0.6.14).
+  [Exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51780506172).
+- Before and during Raw workouts, edit warm-up and working rest separately.
+  The three-row wheel replaces the adjustment buttons from the first
+  [checkpoint](https://github.com/FazuzuDE/CRESUM/commit/5be4e90c5a50b3883470bb730b0ed687b09c60a8).
+  Use 15-second steps and the pencil for exact entry from 0 to 3600.
+  Empty restores inherited rest, zero skips rest, and active deadlines stay
+  unchanged. Save and Cancel share a row in that order. See the
+  [design notes](../DESIGN_SYSTEM.md#2026-12-25--raw-v11-rest-editor).
+- Local TypeScript, scoped lint, formatting and 23 mounted tests passed on
+  ba4a912. Track the exact publication SHA and CI in [Issue #612](https://github.com/FazuzuDE/CRESUM/issues/612)
+  and its linked PR. Native acceptance remains pending. Exercise wheel
+  settling, exact input, large type, narrow screens and RTL on both platforms.

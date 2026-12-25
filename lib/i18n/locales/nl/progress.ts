@@ -1,4 +1,7 @@
 export default {
+  'stats.sidePeaks': 'Maximaal aantal herhalingen per kant',
+  'stats.unpairedReps':
+    'Sommige sets zijn niet afzonderlijk per kant vastgelegd.',
   'wrapped.asOf': 'Stand op {{date}}',
   'wrapped.export': 'Kaart exporteren',
   'activity.title': 'Activiteit per type',

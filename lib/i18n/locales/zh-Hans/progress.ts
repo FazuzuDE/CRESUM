@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': '每侧最大重复次数',
+  'stats.unpairedReps': '部分训练组未按左右侧分别记录。',
   'wrapped.asOf': '截至 {{date}}',
   'wrapped.export': '导出卡片',
   'activity.title': '按类型查看活动',

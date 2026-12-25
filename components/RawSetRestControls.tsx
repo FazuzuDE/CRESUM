@@ -15,6 +15,7 @@ import { AppPicker } from './AppPicker';
 import { RawWordmark, useRawFace } from './RawPerformance';
 import { createThemedStyles, useAppColors } from './AppThemeProvider';
 
+const pointerMode = { enabled: 'auto', disabled: 'none' } as const;
 const times = Array.from({ length: 3600 / 15 + 1 }, (_, i) => i * 15);
 const timeLabels = times.map((n) => duration(n * 1000));
 
@@ -166,7 +167,12 @@ export function RawSetRestControls({
               <Text accessibilityRole="header" style={[s.title, face]}>
                 {labels[draft.type]}
               </Text>
-              <View style={s.wheel} pointerEvents={busy ? 'none' : 'auto'}>
+              <View
+                style={s.wheel}
+                pointerEvents={
+                  busy ? pointerMode.disabled : pointerMode.enabled
+                }
+              >
                 <AppPicker
                   flexible
                   emphasized

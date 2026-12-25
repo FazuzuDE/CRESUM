@@ -1,4 +1,7 @@
 export default {
+  'stats.sidePeaks': 'Maksimālais atkārtojumu skaits katrai pusei',
+  'stats.unpairedReps':
+    'Dažiem piegājieniem dati nav reģistrēti atsevišķi katrai pusei.',
   'wrapped.asOf': 'Stāvoklis uz {{date}}',
   'wrapped.export': 'Eksportēt kartīti',
   'activity.title': 'Aktivitātes pēc veida',

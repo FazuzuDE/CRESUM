@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': 'Enimmäistoistot kummallakin puolella',
+  'stats.unpairedReps': 'Joitakin sarjoja ei kirjattu puolittain erikseen.',
   'wrapped.asOf': 'Tilanne {{date}}',
   'wrapped.export': 'Vie kortti',
   'activity.title': 'Aktiivisuus tyypeittäin',

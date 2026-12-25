@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': 'Максимум повторения за всяка страна',
+  'stats.unpairedReps': 'Някои серии не са записани поотделно за всяка страна.',
   'wrapped.asOf': 'Към {{date}}',
   'wrapped.export': 'Експортирай картата',
   'activity.title': 'Активност по вид',

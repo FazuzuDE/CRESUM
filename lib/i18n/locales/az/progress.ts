@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': 'Hər tərəf üzrə maksimum təkrar sayı',
+  'stats.unpairedReps': 'Bəzi setlər tərəflər üzrə ayrıca qeyd edilməyib.',
   'wrapped.asOf': '{{date}} tarixinə',
   'wrapped.export': 'Kartı ixrac et',
   'activity.title': 'Növ üzrə aktivlik',

@@ -1,4 +1,7 @@
 export default {
+  'stats.sidePeaks': 'Her tarap üçin iň köp gaýtalama sany',
+  'stats.unpairedReps':
+    'Käbir toplumlar her tarap üçin aýratyn ýazga alynmandyr.',
   'wrapped.asOf': 'Sene: {{date}}',
   'wrapped.export': 'Karty eksport et',
   'activity.title': 'Görnüş boýunça işjeňlik',

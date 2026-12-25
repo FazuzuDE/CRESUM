@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': 'Шумораи бештарини такрорҳо барои ҳар тараф',
+  'stats.unpairedReps': 'Баъзе сетҳо барои ҳар тараф алоҳида сабт нашудаанд.',
   'wrapped.asOf': 'То {{date}}',
   'wrapped.export': 'Содир кардани корт',
   'activity.title': 'Фаъолият аз рӯи навъ',

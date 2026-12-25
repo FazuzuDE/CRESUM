@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': 'بیشترین تعداد تکرار در هر سمت',
+  'stats.unpairedReps': 'برخی ست‌ها برای هر سمت جداگانه ثبت نشده‌اند.',
   'wrapped.asOf': 'تا {{date}}',
   'wrapped.export': 'خروجی گرفتن از کارت',
   'activity.title': 'فعالیت بر اساس نوع',

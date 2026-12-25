@@ -1,4 +1,7 @@
 export default {
+  'stats.sidePeaks': 'Máximo de repeticiones por lado',
+  'stats.unpairedReps':
+    'Algunas series no se registraron por separado para cada lado.',
   'wrapped.asOf': 'Datos al {{date}}',
   'wrapped.export': 'Exportar tarjeta',
   'activity.title': 'Actividad por tipo',

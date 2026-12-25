@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': 'Maximalt antal repetitioner per sida',
+  'stats.unpairedReps': 'Vissa set registrerades inte separat för varje sida.',
   'wrapped.asOf': 'Per {{date}}',
   'wrapped.export': 'Exportera kort',
   'activity.title': 'Aktivitet per typ',

@@ -1,6 +1,10 @@
 import { canonicalExerciseId, findExercise } from './exercise-library';
 import { cardioElapsed, isCardioExerciseId } from './cardio-timer';
-import { completedSetMetrics, volume } from './workout-metrics';
+import {
+  completedSetMetrics,
+  completedSetTimestamp,
+  volume,
+} from './workout-metrics';
 import type { WorkoutSession } from './workout-model';
 import { progressPeriodStart } from './progress-periods';
 
@@ -59,7 +63,9 @@ function exerciseSample(session: WorkoutSession, spec: Metric) {
         spec.kind === 'estimate'
           ? m.estimatedOneRepMax
           : spec.kind === 'reps'
-            ? m.reps
+            ? m.otherSideReps === undefined
+              ? m.reps
+              : undefined
             : m.weight;
       if (v !== undefined && Number.isFinite(v)) peak = Math.max(peak ?? v, v);
     }
@@ -132,4 +138,165 @@ export function projectMetric(
       : undefined;
   const ratio = delta !== undefined && baseline ? delta / baseline : undefined;
   return { points, value, baseline, delta, ratio };
+}
+
+export type BilateralSessionSample = {
+  workoutId: string;
+  time: number;
+  hasUnpaired: boolean;
+  left?: number;
+  right?: number;
+};
+
+// Explicit per-side repetition data is a separate series from legacy scalar
+// repetitions. Per-session peaks are independent: they need not come from
+// the same set, so never present them as a single recorded pair of reps.
+export function projectBilateralReps(
+  history: readonly WorkoutSession[],
+  spec: Metric,
+  now: number,
+) {
+  if (spec.kind !== 'reps' || !spec.exercise) return;
+  const start = metricStart(spec.period, now);
+  const sessions: BilateralSessionSample[] = [];
+  let latestUnpaired: number | undefined;
+  for (const session of history) {
+    const time = session.finishedAt;
+    if (
+      time === undefined ||
+      !Number.isFinite(time) ||
+      !Number.isFinite(session.startedAt) ||
+      session.startedAt < 0 ||
+      time < session.startedAt ||
+      time < start ||
+      time > now
+    )
+      continue;
+    let leftPeak: number | undefined;
+    let rightPeak: number | undefined;
+    let hasUnpaired = false;
+    for (const item of session.exercises) {
+      if (canonicalExerciseId(item.libraryId) !== spec.exercise) continue;
+      for (const set of item.sets) {
+        if (set.type === 'warmup') continue;
+        const completedAt = completedSetTimestamp(set, time);
+        if (
+          completedAt === undefined ||
+          completedAt < session.startedAt ||
+          completedAt > time
+        )
+          continue;
+        const m = completedSetMetrics(set);
+        if (!m || !Number.isSafeInteger(m.reps)) continue;
+        if (m.otherSideReps === undefined) {
+          latestUnpaired = Math.max(latestUnpaired ?? time, time);
+          hasUnpaired = true;
+          continue;
+        }
+        leftPeak = Math.max(leftPeak ?? m.reps, m.reps);
+        rightPeak = Math.max(rightPeak ?? m.otherSideReps, m.otherSideReps);
+      }
+    }
+    if (leftPeak !== undefined && rightPeak !== undefined) {
+      sessions.push({
+        workoutId: session.id,
+        time,
+        hasUnpaired,
+        left: leftPeak,
+        right: rightPeak,
+      });
+    } else if (hasUnpaired) {
+      // Preserve the session on the common chart axis, but leave both
+      // series missing rather than treating legacy scalar reps as a side.
+      sessions.push({ workoutId: session.id, time, hasUnpaired });
+    }
+  }
+  sessions.sort(
+    (a, b) => a.time - b.time || a.workoutId.localeCompare(b.workoutId),
+  );
+  const left: MetricPoint[] = [];
+  const right: MetricPoint[] = [];
+  for (const row of sessions) {
+    if (row.left === undefined || row.right === undefined) continue;
+    left.push({ time: row.time, value: row.left });
+    right.push({ time: row.time, value: row.right });
+  }
+  if (!left.length) return;
+  const summarize = (points: MetricPoint[]) => {
+    const value = points.at(-1)?.value;
+    const baseline = points.length > 1 ? points[0].value : undefined;
+    const delta =
+      value !== undefined && baseline !== undefined
+        ? value - baseline
+        : undefined;
+    const ratio =
+      delta !== undefined && baseline ? delta / baseline : undefined;
+    return { points, value, baseline, delta, ratio };
+  };
+  return {
+    sessions,
+    left: summarize(left),
+    right: summarize(right),
+    latestUnpaired,
+  };
+}
+
+export type BilateralReps = NonNullable<
+  ReturnType<typeof projectBilateralReps>
+>;
+export type BilateralChartPoint = {
+  index: number;
+  x: number;
+  y: number;
+};
+
+// Shared workout-order axis and integer repetition scale. An unpaired session breaks
+// each path rather than connecting across a missing observation or plotting 0.
+export function bilateralRepChart(sessions: readonly BilateralSessionSample[]) {
+  const values = sessions.flatMap(({ left, right }) =>
+    left === undefined || right === undefined ? [] : [left, right],
+  );
+  if (!values.length) return;
+  const low = values.reduce((a, b) => Math.min(a, b), Infinity);
+  const high = values.reduce((a, b) => Math.max(a, b), 0);
+  const step = Math.max(1, Math.ceil((high - low + 2) / 3));
+  const min = Math.max(0, Math.floor((low - 1) / step) * step);
+  const max = Math.max(min + step, Math.ceil((high + 1) / step) * step);
+  const x = (index: number) =>
+    sessions.length === 1 ? 171 : 36 + (270 * index) / (sessions.length - 1);
+  const y = (value: number) => 105 - (94 * (value - min)) / (max - min);
+  const ticks = Array.from(
+    { length: Math.round((max - min) / step) + 1 },
+    (_, index) => {
+      const value = min + index * step;
+      return { value, y: y(value) };
+    },
+  );
+  const side = (name: 'left' | 'right') => {
+    const paths: BilateralChartPoint[][] = [];
+    let path: BilateralChartPoint[] = [];
+    sessions.forEach((session, index) => {
+      const value = session[name];
+      if (value === undefined) {
+        if (path.length) paths.push(path);
+        path = [];
+      } else {
+        path.push({ index, x: x(index), y: y(value) });
+      }
+    });
+    if (path.length) paths.push(path);
+    return paths;
+  };
+  const labelCount = Math.min(4, sessions.length);
+  const labels = Array.from(
+    new Set(
+      Array.from({ length: labelCount }, (_, index) =>
+        Math.round(
+          (index * (sessions.length - 1)) / Math.max(1, labelCount - 1),
+        ),
+      ),
+    ),
+    (index) => ({ index, x: x(index), time: sessions[index].time }),
+  );
+  return { ticks, left: side('left'), right: side('right'), labels };
 }

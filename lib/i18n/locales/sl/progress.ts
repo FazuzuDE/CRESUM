@@ -1,4 +1,7 @@
 export default {
+  'stats.sidePeaks': 'Največ ponovitev na vsako stran',
+  'stats.unpairedReps':
+    'Nekatere serije niso bile zabeležene ločeno za vsako stran.',
   'wrapped.asOf': 'Stanje na dan {{date}}',
   'wrapped.export': 'Izvozi kartico',
   'activity.title': 'Dejavnost po vrstah',

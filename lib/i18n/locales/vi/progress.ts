@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': 'Số lần lặp tối đa mỗi bên',
+  'stats.unpairedReps': 'Một số hiệp không được ghi riêng cho từng bên.',
   'wrapped.asOf': 'Tính đến {{date}}',
   'wrapped.export': 'Xuất thẻ',
   'activity.title': 'Hoạt động theo loại',

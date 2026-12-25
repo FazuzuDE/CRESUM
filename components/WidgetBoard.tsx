@@ -267,6 +267,7 @@ export function WidgetBoard<Id extends string>({
                 spec={current.metric}
                 data={data}
                 expanded
+                pairedRaw={!!rawHome}
                 onToggle={close}
               />
             ) : !isMetric(current.id) ? (

@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': 'Maximum repetitions per side',
+  'stats.unpairedReps': 'Some sets were not recorded separately by side.',
   'wrapped.asOf': 'As of {{date}}',
   'wrapped.export': 'Export card',
   'activity.title': 'Activity by type',

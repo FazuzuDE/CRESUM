@@ -1,6 +1,13 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { Text, StyleSheet } from 'react-native';
 import { WidgetBoard } from '../../components/WidgetBoard';
+import { MetricWidget } from '../../components/MetricWidget';
+import { LocalizationProvider } from '../../components/LocalizationProvider';
+import { LocaleStore } from '../i18n/preference-store';
+import { createTranslator } from '../i18n/engine';
+import { formatNumber } from '../i18n/format';
+import { Circle, Polyline } from 'react-native-svg';
+import type { WorkoutSession } from '../workout-model';
 import { AppButton } from '../../components/AppButton';
 import { ProgressScrollView } from '../../components/ProgressScrollView';
 import {
@@ -439,3 +446,268 @@ it('preserves independent metrics and Home when Progress widget defaults change'
   expect(await repo.load()).toEqual(loaded);
   expect(await AsyncStorage.getItem(HOME_LAYOUT_KEY)).toBe(legacy);
 });
+
+const pairedNow = new Date(2026, 11, 24, 12).getTime();
+const pairedExercise = 'single-leg-seated-leg-curl';
+const pairedMetric = {
+  kind: 'reps',
+  exercise: pairedExercise,
+  period: '4W',
+} as const;
+function pairedSession(
+  id: string,
+  days: number,
+  left: number,
+  right?: number,
+): WorkoutSession {
+  const end = pairedNow - days * 86400000;
+  return {
+    id,
+    templateId: 'paired-plan',
+    name: 'Legs',
+    startedAt: end - 600000,
+    finishedAt: end,
+    currentExerciseIndex: 0,
+    restDurationSeconds: 60,
+    exercises: [
+      {
+        id,
+        libraryId: pairedExercise,
+        name: 'Single-leg seated curl',
+        muscle: 'hamstrings',
+        sets: [
+          {
+            id,
+            weight: '20',
+            reps: String(left),
+            ...(right === undefined ? {} : { otherSideReps: String(right) }),
+            completedAt: end - 1000,
+          },
+        ],
+      },
+    ],
+  };
+}
+const pairedHistory = [
+  pairedSession('a', 14, 8, 6),
+  pairedSession('gap', 7, 99),
+  pairedSession('b', 1, 8, 10),
+];
+it.each([
+  ['icon', 82, 82],
+  ['strip', 352, 82],
+  ['column', 82, 352],
+  ['small', 172, 172],
+  ['medium', 352, 172],
+  ['large', 352, 352],
+] as const)(
+  'shows both recorded sides in an unchanged %s frame',
+  async (size, width, height) => {
+    let view: any;
+    await act(async () => {
+      view = create(
+        <MetricWidget
+          spec={pairedMetric}
+          data={{ history: pairedHistory, now: pairedNow }}
+          size={size}
+          frame={{ width, height }}
+          onToggle={() => {}}
+          rawHome="progress"
+        />,
+      );
+    });
+    const button = view.root
+      .findAll(isPressable)
+      .find((node: any) => node.props.testID === 'bilateral-reps');
+    expect(button).toBeDefined();
+    expect(button.props.accessibilityLabel).toContain('Left · 8 · 0 · 0%');
+    expect(button.props.accessibilityLabel).toContain(
+      'Right · 10 · +4 · +66.7%',
+    );
+    expect(button.props.accessibilityLabel).not.toContain('99');
+    expect(
+      StyleSheet.flatten(button.props.style({ pressed: false })),
+    ).toMatchObject({
+      width,
+      height,
+    });
+    expect(
+      view.root.findAllByProps({ testID: 'bilateral-reps-value-left' }).length,
+    ).toBeGreaterThan(0);
+    expect(
+      view.root.findAllByProps({ testID: 'bilateral-reps-value-right' }).length,
+    ).toBeGreaterThan(0);
+    expect(
+      view.root.findAllByProps({ testID: 'bilateral-reps-chart' }),
+    ).toHaveLength(0);
+    await act(async () => view.unmount());
+  },
+);
+
+it('opens one two-sided detail chart, with matching x coordinates and a real gap', async () => {
+  let view: any;
+  await act(async () => {
+    view = create(
+      <MetricWidget
+        expanded
+        spec={pairedMetric}
+        data={{ history: pairedHistory, now: pairedNow }}
+        onToggle={() => {}}
+      />,
+    );
+  });
+  const lines = (side: string) =>
+    view.root
+      .findAllByType(Polyline)
+      .filter((node: any) => node.props.testID === 'bilateral-line-' + side);
+  const points = (side: string) =>
+    view.root
+      .findAllByType(Circle)
+      .filter((node: any) => node.props.testID === 'bilateral-point-' + side);
+  expect(lines('left')).toHaveLength(2);
+  expect(lines('right')).toHaveLength(2);
+  expect(lines('right')[0].props.strokeDasharray).toBe('5 4');
+  expect(points('left').map((p: any) => p.props.cx)).toEqual(
+    points('right').map((p: any) => p.props.cx),
+  );
+  expect(points('left')).toHaveLength(2);
+  expect(points('right')).toHaveLength(2);
+  expect(points('right')[1].props.cy).toBeLessThan(points('right')[0].props.cy);
+  expect(
+    view.root
+      .findAllByType(Text)
+      .some((n: any) =>
+        JSON.stringify(n.props.children).includes(
+          'Some sets were not recorded separately by side.',
+        ),
+      ),
+  ).toBe(true);
+  await act(async () => view.unmount());
+});
+
+it('dates the last true paired result when a newer scalar session exists', async () => {
+  let view: any;
+  await act(async () => {
+    view = create(
+      <MetricWidget
+        spec={pairedMetric}
+        data={{
+          history: [...pairedHistory, pairedSession('newer', 0, 98)],
+          now: pairedNow,
+        }}
+        frame={{ width: 352, height: 172 }}
+        onToggle={() => {}}
+      />,
+    );
+  });
+  const button = view.root
+    .findAll(isPressable)
+    .find((node: any) => node.props.testID === 'bilateral-reps');
+  expect(button.props.accessibilityLabel).toContain('Right · 10');
+  expect(button.props.accessibilityLabel).not.toContain('98');
+  expect(button.props.accessibilityLabel).toContain('As of');
+  expect(
+    view.root
+      .findAllByType(Text)
+      .some(
+        (n: any) =>
+          typeof n.props.children === 'string' &&
+          n.props.children.startsWith('As of'),
+      ),
+  ).toBe(true);
+  await act(async () => view.unmount());
+});
+
+it('keeps scalar legacy widgets and their saved preference unchanged', async () => {
+  const row = {
+    id: 'metric-1',
+    visible: true,
+    size: 'medium',
+    slots: 8,
+    spaceBefore: 2,
+    metric: pairedMetric,
+  } as const;
+  const layout = parseLayout(
+    {
+      version: 2,
+      density: 'compact',
+      widgets: [row],
+    },
+    PROGRESS_WIDGET_LAYOUT,
+  );
+  expect(layout.widgets[0]).toEqual(row);
+  let view: any;
+  await act(async () => {
+    view = create(
+      <MetricWidget
+        spec={pairedMetric}
+        data={{ history: [pairedSession('legacy', 1, 9)], now: pairedNow }}
+        frame={{ width: 352, height: 172 }}
+        onToggle={() => {}}
+      />,
+    );
+  });
+  expect(view.root.findAllByProps({ testID: 'bilateral-reps' })).toHaveLength(
+    0,
+  );
+  expect(view.root.findAll(isPressable)[0].props.accessibilityLabel).toContain(
+    '9',
+  );
+  await act(async () => view.unmount());
+});
+
+it.each([
+  ['light', 'original', 'en'],
+  ['dark', 'original', 'de'],
+  ['light', 'bca', 'ar'],
+  ['dark', 'raw', 'ru'],
+] as const)(
+  'keeps named sides and a shared chart in %s %s %s',
+  async (mode, design, locale) => {
+    await AsyncStorage.multiSet([
+      [THEME_PREFERENCE_KEY, mode],
+      [HOME_DESIGN_KEY, design],
+    ]);
+    const store = new LocaleStore(
+      {
+        getItem: async () => JSON.stringify({ version: 1, preference: locale }),
+        setItem: async () => {},
+      },
+      () => ['en'],
+    );
+    let view: any;
+    await act(async () => {
+      view = create(
+        <AppThemeProvider storage={AsyncStorage}>
+          <LocalizationProvider store={store}>
+            <MetricWidget
+              expanded
+              pairedRaw={design === 'raw'}
+              spec={pairedMetric}
+              data={{ history: pairedHistory, now: pairedNow }}
+              onToggle={() => {}}
+            />
+          </LocalizationProvider>
+        </AppThemeProvider>,
+      );
+    });
+    const button = view.root
+      .findAll(isPressable)
+      .find((node: any) => node.props.testID === 'bilateral-reps');
+    const t = createTranslator(locale);
+    const number = (n: number) =>
+      formatNumber(locale, n, { maximumFractionDigits: 0 });
+    expect(button.props.accessibilityLabel).toContain(t('stats.sidePeaks'));
+    expect(button.props.accessibilityLabel).toContain(
+      t('entry.phLeft') + ' · ' + number(8),
+    );
+    expect(button.props.accessibilityLabel).toContain(
+      t('entry.phRight') + ' · ' + number(10),
+    );
+    expect(button.props.accessibilityLabel).toContain(t('stats.unpairedReps'));
+    expect(
+      view.root.findAllByProps({ testID: 'bilateral-reps-chart' }).length,
+    ).toBeGreaterThan(0);
+    await act(async () => view.unmount());
+  },
+);

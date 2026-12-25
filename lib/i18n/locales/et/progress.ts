@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': 'Maksimaalne korduste arv kummalgi poolel',
+  'stats.unpairedReps': 'Mõned seeriad pole poolte kaupa eraldi salvestatud.',
   'wrapped.asOf': 'Seisuga {{date}}',
   'wrapped.export': 'Ekspordi kaart',
   'activity.title': 'Treeninguliikide kaupa',

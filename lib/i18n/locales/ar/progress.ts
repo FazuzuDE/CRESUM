@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': 'أقصى عدد تكرارات لكل جانب',
+  'stats.unpairedReps': 'بعض المجموعات لم تُسجّل لكل جانب على حدة.',
   'wrapped.asOf': 'حتى {{date}}',
   'wrapped.export': 'تصدير البطاقة',
   'activity.title': 'النشاط حسب النوع',

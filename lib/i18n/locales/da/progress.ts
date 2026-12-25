@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': 'Maksimalt antal gentagelser pr. side',
+  'stats.unpairedReps': 'Nogle sæt er ikke registreret separat for hver side.',
   'wrapped.asOf': 'Status pr. {{date}}',
   'wrapped.export': 'Eksportér kort',
   'activity.title': 'Aktivitet efter type',
