@@ -281,11 +281,10 @@ async function main() {
           exact: true,
         });
         await save.waitFor({ state: 'visible' });
-        assert.equal(
-          (await save.innerText()).replace(/\s+/g, ' ').trim(),
-          catalog['stack.save'],
-          'Compact plan editor retains the Save action',
-        );
+        // The confirmation mark is a decorative sibling of the localized label.
+        await save
+          .getByText(catalog['stack.save'], { exact: true })
+          .waitFor({ state: 'visible' });
         assert.ok(await save.isEnabled(), 'Selected set must be saveable');
         const rulerLabel = catalog['entry.weightHeading'].replace(
           '{{weightUnitUpper}}',
@@ -379,7 +378,9 @@ async function main() {
                       .map((box) => box.y + box.height / 2)
                       .filter(
                         (center) =>
-                          repBox && center >= repBox.y && center <= repBox.bottom,
+                          repBox &&
+                          center >= repBox.y &&
+                          center <= repBox.bottom,
                       )
                   : [];
               const repCenters = centersFor('8');
