@@ -28,6 +28,7 @@ export default {
   'stack.deltas': 'Incrimintí',
   'stack.sequence': 'Seicheamh meáchain',
   'stack.add': 'Cuir meáchan leis',
+  'stack.addIncrement': 'Cuir incrimint leis',
   'stack.undo': 'Cealaigh',
   'stack.clear': 'Glan',
   'stack.save': 'Sábháil',

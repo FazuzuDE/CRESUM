@@ -1001,9 +1001,9 @@ it('preserves logged sets and the rest deadline across theme switches and relaun
     await act(async () => pressable('Edit · Increments').props.onPress());
     await act(async () => pressable('Add weight').props.onPress());
     expect(button('Save').props.disabled).toBe(true);
-    await act(async () => pressable('Add weight').props.onPress());
+    await act(async () => pressable('Add increment').props.onPress());
     await act(async () => pressable('Undo').props.onPress());
-    await act(async () => pressable('Add weight').props.onPress());
+    await act(async () => pressable('Add increment').props.onPress());
     await act(async () => button('Save').props.onPress());
     expect(workout()).toEqual(before);
     await act(async () => button('Save').props.onPress());

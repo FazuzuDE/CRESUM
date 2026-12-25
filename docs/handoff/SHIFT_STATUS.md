@@ -317,3 +317,17 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   downward drag. Preserve nested panel cancellation, normal scroll and
   explicit close, saving and held-input guards, and reduced motion.
   Exact candidate CI and physical-device acceptance remain pending.
+
+## 2026-12-25 — V11 increment caption
+
+- [PR #610](https://github.com/FazuzuDE/CRESUM/pull/610) merged as
+  `ddc97c3e54d13af7d64d250852a32075f94d644e` (0.6.10). Exact
+  [PR CI 51738715620](https://github.com/FazuzuDE/CRESUM/actions/runs/51738715620)
+  and [develop CI 51741390892](https://github.com/FazuzuDE/CRESUM/actions/runs/51741390892)
+  passed all 13 mandatory jobs.
+- C20-03/C22-01: distinguish first absolute weight from later increments;
+  add a localized button/accessibility caption in all 75 locale variants.
+  Preserve first-weight and absolute-plate-mode semantics. Refresh English
+  workout review fingerprints only. Exact candidate CI and physical acceptance
+  remain pending. See the combined gesture and archive fallback checks in
+  [competitive acceptance](../COMPETITIVE_ACCEPTANCE_DEC22.md).

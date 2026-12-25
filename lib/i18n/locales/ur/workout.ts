@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'اضافے',
   'stack.sequence': 'وزن کی ترتیب',
   'stack.add': 'وزن شامل کریں',
+  'stack.addIncrement': 'اضافہ شامل کریں',
   'stack.undo': 'واپس لیں',
   'stack.clear': 'صاف کریں',
   'stack.save': 'محفوظ کریں',

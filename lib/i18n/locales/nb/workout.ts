@@ -28,6 +28,7 @@ export default {
   'stack.deltas': 'Økninger',
   'stack.sequence': 'Vektrekke',
   'stack.add': 'Legg til vekt',
+  'stack.addIncrement': 'Legg til økning',
   'stack.undo': 'Angre',
   'stack.clear': 'Tøm',
   'stack.save': 'Lagre',

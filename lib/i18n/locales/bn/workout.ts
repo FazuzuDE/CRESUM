@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'বৃদ্ধি',
   'stack.sequence': 'ওজনের ক্রম',
   'stack.add': 'ওজন যোগ করুন',
+  'stack.addIncrement': 'বৃদ্ধির পরিমাণ যোগ করুন',
   'stack.undo': 'পূর্বাবস্থায় ফেরান',
   'stack.clear': 'মুছুন',
   'stack.save': 'সংরক্ষণ করুন',

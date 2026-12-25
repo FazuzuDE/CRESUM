@@ -27,6 +27,7 @@ export default {
   'stack.deltas': '増分',
   'stack.sequence': '重量の並び',
   'stack.add': '重量を追加',
+  'stack.addIncrement': '増分を追加',
   'stack.undo': '元に戻す',
   'stack.clear': 'クリア',
   'stack.save': '保存',

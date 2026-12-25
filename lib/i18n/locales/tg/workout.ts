@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'Афзоиши вазн',
   'stack.sequence': 'Пайдарпайии вазнҳо',
   'stack.add': 'Илова кардани вазн',
+  'stack.addIncrement': 'Илова кардани қадами вазн',
   'stack.undo': 'Баргардондан',
   'stack.clear': 'Тоза кардан',
   'stack.save': 'Захира кардан',

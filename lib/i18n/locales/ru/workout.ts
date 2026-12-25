@@ -28,6 +28,7 @@ export default {
   'stack.deltas': 'Прибавки',
   'stack.sequence': 'Цепочка весов',
   'stack.add': 'Добавить вес',
+  'stack.addIncrement': 'Добавить прибавку',
   'stack.undo': 'Отменить',
   'stack.clear': 'Очистить',
   'stack.save': 'Сохранить',

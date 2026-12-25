@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'Artımlar',
   'stack.sequence': 'Çəki sırası',
   'stack.add': 'Çəki əlavə et',
+  'stack.addIncrement': 'Artım əlavə et',
   'stack.undo': 'Geri al',
   'stack.clear': 'Təmizlə',
   'stack.save': 'Saxla',

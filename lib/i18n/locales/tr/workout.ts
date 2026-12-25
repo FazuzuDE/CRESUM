@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'Artışlar',
   'stack.sequence': 'Ağırlık dizisi',
   'stack.add': 'Ağırlık ekle',
+  'stack.addIncrement': 'Artış ekle',
   'stack.undo': 'Geri al',
   'stack.clear': 'Temizle',
   'stack.save': 'Kaydet',

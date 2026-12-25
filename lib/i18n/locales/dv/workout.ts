@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'އިންކްރިމެންޓްސް',
   'stack.sequence': 'ބަރުދަނުގެ ތަރުތީބެވެ',
   'stack.add': 'ބަރުދަން އިތުރުކުރުން',
+  'stack.addIncrement': 'އިންކްރިމެންޓް އިތުރުކުރުން',
   'stack.undo': 'އަންޑޯ',
   'stack.clear': 'ސާފުކުރުން',
   'stack.save': 'ސޭވް ކުރާށެވެ',

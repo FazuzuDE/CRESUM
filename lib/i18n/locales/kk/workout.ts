@@ -28,6 +28,7 @@ export default {
   'stack.deltas': 'Қосылатын салмақ',
   'stack.sequence': 'Салмақтар қатары',
   'stack.add': 'Салмақ қосу',
+  'stack.addIncrement': 'Салмақ өсімін қосу',
   'stack.undo': 'Болдырмау',
   'stack.clear': 'Тазарту',
   'stack.save': 'Сақтау',

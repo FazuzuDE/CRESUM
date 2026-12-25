@@ -28,6 +28,7 @@ export default {
   'stack.deltas': 'Przyrosty',
   'stack.sequence': 'Kolejność ciężarów',
   'stack.add': 'Dodaj ciężar',
+  'stack.addIncrement': 'Dodaj przyrost',
   'stack.undo': 'Cofnij',
   'stack.clear': 'Wyczyść',
   'stack.save': 'Zapisz',

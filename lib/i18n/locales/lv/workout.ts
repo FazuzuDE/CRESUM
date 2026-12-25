@@ -28,6 +28,7 @@ export default {
   'stack.deltas': 'Pieaugumi',
   'stack.sequence': 'Svaru secība',
   'stack.add': 'Pievienot svaru',
+  'stack.addIncrement': 'Pievienot pieaugumu',
   'stack.undo': 'Atsaukt',
   'stack.clear': 'Notīrīt',
   'stack.save': 'Saglabāt',

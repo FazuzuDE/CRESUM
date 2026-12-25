@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'Növekmények',
   'stack.sequence': 'Súlysor',
   'stack.add': 'Súly hozzáadása',
+  'stack.addIncrement': 'Növekmény hozzáadása',
   'stack.undo': 'Visszavonás',
   'stack.clear': 'Törlés',
   'stack.save': 'Mentés',

@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'बढ़ोतरी',
   'stack.sequence': 'वज़नों का क्रम',
   'stack.add': 'वज़न जोड़ें',
+  'stack.addIncrement': 'बढ़ोतरी जोड़ें',
   'stack.undo': 'पूर्ववत करें',
   'stack.clear': 'साफ़ करें',
   'stack.save': 'सहेजें',

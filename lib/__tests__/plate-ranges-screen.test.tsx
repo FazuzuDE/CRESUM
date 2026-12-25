@@ -104,7 +104,7 @@ it('previews the same levels in manual modes and edits a single mark without shi
   press('Increments');
   const initial = stack().marks;
   press('Edit · Increments');
-  press('Add weight');
+  press('Add increment');
   press('Undo');
   press('Save');
   expect(stack().marks).toEqual(initial);
@@ -357,4 +357,23 @@ it('returns from a nested range editor without saving or dismissing the modal', 
   expect(stack().marks).toEqual(before);
   expect(apply).not.toHaveBeenCalled();
   expect(close).not.toHaveBeenCalled();
+});
+
+it('labels the first weight and later increments independently of absolute marks', () => {
+  press('By steps');
+  press('Manual');
+  press('Increments');
+  const count = stack().marks.length;
+  press('Edit · Increments');
+  for (let i = 0; i < count; i++) press('Undo');
+  press('Add weight');
+  press('Add increment');
+  press('Undo');
+  press('Undo');
+  press('Add weight');
+  press('Close');
+  press('Plate weights');
+  press('Edit · Plate weights');
+  press('Add weight');
+  expect(apply).not.toHaveBeenCalled();
 });

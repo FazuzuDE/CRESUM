@@ -28,6 +28,7 @@ export default {
   'stack.deltas': 'Hækkanir',
   'stack.sequence': 'Þyngdaröð',
   'stack.add': 'Bæta við þyngd',
+  'stack.addIncrement': 'Bæta við hækkun',
   'stack.undo': 'Afturkalla',
   'stack.clear': 'Hreinsa',
   'stack.save': 'Vista',

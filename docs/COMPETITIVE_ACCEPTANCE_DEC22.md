@@ -113,3 +113,32 @@ nested editor without saving, or dismiss the root modal. Preserve normal
 scrolling, the close button, saving/held-input protection and reduced motion.
 Verify actual motion on iOS and Android; renderer regressions alone do not
 close physical-device acceptance.
+
+### C20-03 and C22-01 — increment button and native verification
+
+In increments mode the first absolute entry is "Add weight"; once a first
+weight exists, the action is "Add increment" (also accessible by that name).
+Absolute plate-weight mode continues to say "Add weight". Undo and Clear
+restore the appropriate first-entry caption. Preserve existing increments,
+storage, and the 75 locale variants; this is one new translated label, not a
+new language.
+
+Verify the exact served Expo Preview revision before a native acceptance
+session. On the same build, drag and hold the V11 sheet header, release a short
+drag back to rest, and dismiss the root once without a visual flash. Cancel an
+unsaved nested range without applying it; confirm normal body scrolling,
+explicit close and Android Back, interrupted/second-finger gesture, and cold
+launch with Reduce Motion enabled. Check Progress → Muscles separately:
+downward dismissal must begin at the top; reaching the top while scrolling
+mid-content must not dismiss it (PR #389). Record device, OS, source SHA and
+observed result for both platforms. No physical pass is implied by renderer
+tests or successful Expo exports.
+
+### C20-07 — fallback archive drill
+
+The new writer always creates version-six archives; the preceding reader
+accepts versions one through five only. Before a native fallback drill, retain
+a separate pre-update archive and do not replace it with a new archive. Use a
+disposable test profile: old archive on new preserves existing scales and
+favorites, new on old rejects before writes, and new on new restores both.
+Do not test an incompatible downgrade on personal data.

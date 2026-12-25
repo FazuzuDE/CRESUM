@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'Нэмэгдэл',
   'stack.sequence': 'Жингийн дараалал',
   'stack.add': 'Жин нэмэх',
+  'stack.addIncrement': 'Жингийн нэмэгдэл оруулах',
   'stack.undo': 'Буцаах',
   'stack.clear': 'Цэвэрлэх',
   'stack.save': 'Хадгалах',

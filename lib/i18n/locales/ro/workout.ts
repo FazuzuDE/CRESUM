@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'Creșteri',
   'stack.sequence': 'Șir de greutăți',
   'stack.add': 'Adaugă greutate',
+  'stack.addIncrement': 'Adaugă creștere',
   'stack.undo': 'Anulează',
   'stack.clear': 'Golește',
   'stack.save': 'Salvează',

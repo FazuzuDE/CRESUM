@@ -28,6 +28,7 @@ export default {
   'stack.deltas': 'Erhéijungen',
   'stack.sequence': 'Gewiichtsfolleg',
   'stack.add': 'Gewiicht dobäisetzen',
+  'stack.addIncrement': 'Erhéijung dobäisetzen',
   'stack.undo': 'Réckgängeg',
   'stack.clear': 'Läschen',
   'stack.save': 'Späicheren',

@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'Prírastky',
   'stack.sequence': 'Rad závaží',
   'stack.add': 'Pridať váhu',
+  'stack.addIncrement': 'Pridať prírastok',
   'stack.undo': 'Späť',
   'stack.clear': 'Vymazať',
   'stack.save': 'Uložiť',

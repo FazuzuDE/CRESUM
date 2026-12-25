@@ -27,6 +27,7 @@ export default {
   'stack.deltas': '증가량',
   'stack.sequence': '중량 순서',
   'stack.add': '중량 추가',
+  'stack.addIncrement': '증가량 추가',
   'stack.undo': '실행 취소',
   'stack.clear': '비우기',
   'stack.save': '저장',

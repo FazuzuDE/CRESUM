@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'Shtesat',
   'stack.sequence': 'Radha e peshave',
   'stack.add': 'Shto peshë',
+  'stack.addIncrement': 'Shto shtesë',
   'stack.undo': 'Zhbëj',
   'stack.clear': 'Pastro',
   'stack.save': 'Ruaj',

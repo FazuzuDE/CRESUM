@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'ຄ່າເພີ່ມ',
   'stack.sequence': 'ລຳດັບນ້ຳໜັກ',
   'stack.add': 'ເພີ່ມນ້ຳໜັກ',
+  'stack.addIncrement': 'ເພີ່ມຂັ້ນນ້ຳໜັກ',
   'stack.undo': 'ຍົກເລີກການປ່ຽນຫຼ້າສຸດ',
   'stack.clear': 'ລ້າງ',
   'stack.save': 'ບັນທຶກ',

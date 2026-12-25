@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'Lisäykset',
   'stack.sequence': 'Painosarja',
   'stack.add': 'Lisää paino',
+  'stack.addIncrement': 'Lisää lisäys',
   'stack.undo': 'Kumoa',
   'stack.clear': 'Tyhjennä',
   'stack.save': 'Tallenna',

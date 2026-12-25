@@ -339,6 +339,7 @@ function ChainEditor({
     [locale],
   );
   const inc = previous !== undefined && mode === 'deltas';
+  const addLabel = inc ? t('stack.addIncrement') : t('stack.add');
   const chain = useMemo(
     () =>
       levels.map((x, i) => (
@@ -414,7 +415,7 @@ function ChainEditor({
         </Pressable>
         <Pressable
           accessibilityRole="button"
-          accessibilityLabel={t('stack.add')}
+          accessibilityLabel={addLabel}
           disabled={!valid}
           style={[s.key, s.add, !valid && s.dim]}
           onPress={() => {
@@ -423,7 +424,7 @@ function ChainEditor({
           }}
         >
           <Text style={s.accent} adjustsFontSizeToFit numberOfLines={2}>
-            ＋ {t('stack.add')}
+            ＋ {addLabel}
           </Text>
         </Pressable>
       </View>

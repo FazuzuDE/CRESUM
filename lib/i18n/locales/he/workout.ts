@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'תוספות',
   'stack.sequence': 'רצף משקלים',
   'stack.add': 'הוספת משקל',
+  'stack.addIncrement': 'הוספת מדרגת משקל',
   'stack.undo': 'ביטול הפעולה',
   'stack.clear': 'ניקוי',
   'stack.save': 'שמירה',

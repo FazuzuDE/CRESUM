@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'Verhogingen',
   'stack.sequence': 'Gewichtsreeks',
   'stack.add': 'Gewicht toevoegen',
+  'stack.addIncrement': 'Verhoging toevoegen',
   'stack.undo': 'Ongedaan maken',
   'stack.clear': 'Wissen',
   'stack.save': 'Opslaan',

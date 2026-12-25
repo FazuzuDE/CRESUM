@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'Stigninger',
   'stack.sequence': 'Vægtrække',
   'stack.add': 'Tilføj vægt',
+  'stack.addIncrement': 'Tilføj vægtstigning',
   'stack.undo': 'Fortryd',
   'stack.clear': 'Ryd',
   'stack.save': 'Gem',

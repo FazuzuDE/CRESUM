@@ -28,6 +28,7 @@ export default {
   'stack.deltas': 'Прыбаўкі',
   'stack.sequence': 'Паслядоўнасць вагі',
   'stack.add': 'Дадаць вагу',
+  'stack.addIncrement': 'Дадаць прыбаўку',
   'stack.undo': 'Адмяніць',
   'stack.clear': 'Ачысціць',
   'stack.save': 'Захаваць',
