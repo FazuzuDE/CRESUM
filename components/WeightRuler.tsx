@@ -152,13 +152,16 @@ export function WeightRuler({
           <View
             key={index}
             style={[
-              s.tick,
-              {
-                height: major ? 36 : index % 2 === 0 ? 22 : 14,
-                transform: [{ translateX: (index - base) * pitch }],
-              },
+              s.division,
+              { transform: [{ translateX: (index - base) * pitch }] },
             ]}
           >
+            <View
+              style={[
+                s.tick,
+                { height: major ? 36 : index % 2 === 0 ? 22 : 14 },
+              ]}
+            />
             {major ? (
               <Text style={s.marker} numberOfLines={1} adjustsFontSizeToFit>
                 {values ? values[index] : formatNumber(locale, index / 20)}
@@ -263,18 +266,18 @@ const useStyles = createThemedStyles((c) => ({
     alignItems: 'center',
     direction: 'ltr',
   },
-  tick: {
+  division: {
     position: 'absolute',
     bottom: spacing.xs,
-    width: 2,
+    width: 76,
     alignItems: 'center',
-    backgroundColor: c.textSecondary,
   },
+  tick: { width: 2, backgroundColor: c.textSecondary },
   marker: {
     position: 'absolute',
     bottom: 40,
     width: 76,
-    ...typography.headline,
+    ...typography.footnote,
     color: c.textPrimary,
     textAlign: 'center',
   },

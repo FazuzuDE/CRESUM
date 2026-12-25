@@ -656,7 +656,7 @@ it('keeps keypad hundredths and applies the fixed step from the exact entry', ()
     expect(v.root.findAllByType(TextInput)).toHaveLength(0);
     for (const k of ['2', '7', '.', '1', '1'])
       act(() => button(v, k).props.onPress());
-    act(() => button(v, 'Use wheel').props.onPress());
+    act(() => button(v, 'Ruler').props.onPress());
     const ruler = v.root.findByType(WeightRuler).props;
     expect(ruler.values[ruler.position]).toBe('27.11');
     expect(ruler.values[ruler.position + 1]).toBe('27.46');

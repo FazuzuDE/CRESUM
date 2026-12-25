@@ -329,6 +329,25 @@ export function SetEntrySheet({
   };
   const pickerOffset = rawRuler ? 1 : 0;
   const weightLabel = displayColumns[0][selected[0]];
+  const modeSwitch = (
+    <SegmentedControl
+      options={[
+        {
+          value: 'wheel',
+          label: rawRuler ? t('stack.ruler') : t('entry.wheel'),
+          accessibilityLabel: rawRuler ? t('stack.ruler') : t('entry.useWheel'),
+        },
+        {
+          value: 'keypad',
+          label: t('entry.keypad'),
+          accessibilityLabel: t('entry.useKeypad'),
+        },
+      ]}
+      value={mode}
+      disabled={locked}
+      onChange={switchMode}
+    />
+  );
   const closeCalculator = () => {
     Keyboard.dismiss();
     setCalculatorOpen(false);
@@ -365,16 +384,25 @@ export function SetEntrySheet({
         }}
       />
     );
+  // Keep the native swipe-to-dismiss sheet on iOS. Other platforms need
+  // an explicit bottom surface to avoid stretching the ruler across the screen.
+  const bottomSheet =
+    rawRuler &&
+    Platform.OS !== 'ios' &&
+    !calculatorOpen &&
+    !confirmation &&
+    !quickTargets;
   return (
     <Modal
       visible
+      transparent={bottomSheet}
       animationType="slide"
-      presentationStyle="pageSheet"
+      presentationStyle={bottomSheet ? undefined : sheetStyle.page}
       allowSwipeDismissal={!calculatorOpen}
       onRequestClose={closePage}
       swipeBack={{ onPress: closePage }}
     >
-      <RulerArea style={s.root}>
+      <RulerArea style={bottomSheet ? s.backdrop : s.root}>
         {calculatorOpen ? (
           <PlateCalculator
             key={unit}
@@ -430,12 +458,16 @@ export function SetEntrySheet({
           </ScrollView>
         ) : (
           <KeyboardAvoidingView
-            style={s.container}
+            style={[
+              s.container,
+              rawRuler && s.rawContainer,
+              bottomSheet && s.panel,
+            ]}
             behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
           >
             <ScrollView
               style={s.header}
-              contentContainerStyle={s.headerContent}
+              contentContainerStyle={[s.headerContent, rawRuler && s.rawHeader]}
               keyboardShouldPersistTaps="handled"
             >
               <View style={s.titleRow}>
@@ -453,11 +485,13 @@ export function SetEntrySheet({
                   </Pressable>
                 ) : null}
               </View>
-              <Text style={s.previous}>
-                {previous
-                  ? t('entry.previous', { summary: entrySummary(previous) })
-                  : t('entry.noPrevious')}
-              </Text>
+              {previous || !rawRuler ? (
+                <Text style={s.previous}>
+                  {previous
+                    ? t('entry.previous', { summary: entrySummary(previous) })
+                    : t('entry.noPrevious')}
+                </Text>
+              ) : null}
               {canCopy ? (
                 <AppButton
                   title={t('entry.copyPrevious')}
@@ -490,24 +524,9 @@ export function SetEntrySheet({
                 disabled={locked || drops.length > 0}
                 onChange={setSetType}
               />
-              <SegmentedControl
-                options={[
-                  {
-                    value: 'wheel',
-                    label: t(rawRuler ? 'stack.ruler' : 'entry.wheel'),
-                    accessibilityLabel: t('entry.useWheel'),
-                  },
-                  {
-                    value: 'keypad',
-                    label: t('entry.keypad'),
-                    accessibilityLabel: t('entry.useKeypad'),
-                  },
-                ]}
-                value={mode}
-                disabled={locked}
-                onChange={switchMode}
-              />
+              {!rawRuler ? modeSwitch : null}
             </ScrollView>
+            {rawRuler ? modeSwitch : null}
             <View
               style={[
                 s.fields,
@@ -615,7 +634,7 @@ export function SetEntrySheet({
             </View>
             <ScrollView
               style={s.footer}
-              contentContainerStyle={s.footerContent}
+              contentContainerStyle={[s.footerContent, rawRuler && s.rawHeader]}
               keyboardShouldPersistTaps="handled"
             >
               {onScale && libraryId !== 'bodyweight-step-up' ? (
@@ -640,66 +659,68 @@ export function SetEntrySheet({
                   }}
                 />
               ) : null}
-              <View style={s.adjusters}>
-                {keys.map((k) => (
-                  <View key={k} style={s.adjuster}>
-                    <View style={s.buttons}>
-                      {([-1, 1] as const).map((sign) => (
-                        <Fragment key={sign}>
-                          {sign === 1 && !compact ? (
-                            <Text style={[s.step, { flex: 1 }]}>
-                              {k === 'weight'
-                                ? typeof step !== 'number'
-                                  ? t('stack.sequence')
-                                  : t('entry.stepWeight', {
-                                      step: formatNumber(locale, step),
-                                    })
-                                : t('entry.stepReps')}
-                            </Text>
-                          ) : null}
-                          <Pressable
-                            accessibilityRole="button"
-                            accessibilityLabel={t(
-                              adjustLabels[k][sign < 0 ? 'minus' : 'plus'],
-                            )}
-                            disabled={
-                              locked ||
-                              (k === 'weight' &&
-                                typeof step !== 'number' &&
-                                adjacentLevel(step, draft.weight, sign) ===
-                                  draft.weight) ||
-                              !draft[k]!.trim() ||
-                              !Number.isFinite(
-                                Number(draft[k]!.replace(',', '.')),
-                              ) ||
-                              (sign < 0 &&
-                                Number(draft[k]!.replace(',', '.')) <=
-                                  (k === 'weight' ? 0 : 1))
-                            }
-                            onPress={() => adjust(k, sign)}
-                            style={s.stepButton}
-                          >
-                            <Text style={s.stepSymbol}>
-                              {sign < 0 ? '−' : '+'}
-                            </Text>
-                          </Pressable>
-                        </Fragment>
-                      ))}
+              {!rawRuler || mode === 'wheel' ? (
+                <View style={s.adjusters}>
+                  {keys.map((k) => (
+                    <View key={k} style={s.adjuster}>
+                      <View style={s.buttons}>
+                        {([-1, 1] as const).map((sign) => (
+                          <Fragment key={sign}>
+                            {sign === 1 && !compact ? (
+                              <Text style={[s.step, { flex: 1 }]}>
+                                {k === 'weight'
+                                  ? typeof step !== 'number'
+                                    ? t('stack.sequence')
+                                    : t('entry.stepWeight', {
+                                        step: formatNumber(locale, step),
+                                      })
+                                  : t('entry.stepReps')}
+                              </Text>
+                            ) : null}
+                            <Pressable
+                              accessibilityRole="button"
+                              accessibilityLabel={t(
+                                adjustLabels[k][sign < 0 ? 'minus' : 'plus'],
+                              )}
+                              disabled={
+                                locked ||
+                                (k === 'weight' &&
+                                  typeof step !== 'number' &&
+                                  adjacentLevel(step, draft.weight, sign) ===
+                                    draft.weight) ||
+                                !draft[k]!.trim() ||
+                                !Number.isFinite(
+                                  Number(draft[k]!.replace(',', '.')),
+                                ) ||
+                                (sign < 0 &&
+                                  Number(draft[k]!.replace(',', '.')) <=
+                                    (k === 'weight' ? 0 : 1))
+                              }
+                              onPress={() => adjust(k, sign)}
+                              style={s.stepButton}
+                            >
+                              <Text style={s.stepSymbol}>
+                                {sign < 0 ? '−' : '+'}
+                              </Text>
+                            </Pressable>
+                          </Fragment>
+                        ))}
+                      </View>
+                      {compact ? (
+                        <Text style={s.step}>
+                          {k === 'weight'
+                            ? typeof step !== 'number'
+                              ? t('stack.sequence')
+                              : t('entry.stepWeight', {
+                                  step: formatNumber(locale, step),
+                                })
+                            : t('entry.stepReps')}
+                        </Text>
+                      ) : null}
                     </View>
-                    {compact ? (
-                      <Text style={s.step}>
-                        {k === 'weight'
-                          ? typeof step !== 'number'
-                            ? t('stack.sequence')
-                            : t('entry.stepWeight', {
-                                step: formatNumber(locale, step),
-                              })
-                          : t('entry.stepReps')}
-                      </Text>
-                    ) : null}
-                  </View>
-                ))}
-              </View>
+                  ))}
+                </View>
+              ) : null}
               {repetitions ? (
                 <View style={s.extendedFields}>
                   {drops.map((segment, index) => {
@@ -874,7 +895,20 @@ export function SetEntrySheet({
     </Modal>
   );
 }
+const sheetStyle = { page: 'pageSheet' } as const;
 const useStyles = createThemedStyles((colors) => ({
+  backdrop: {
+    flex: 1,
+    justifyContent: 'flex-end',
+    backgroundColor: colors.scrim,
+  },
+  panel: {
+    maxHeight: 704,
+    backgroundColor: colors.surface,
+    borderTopLeftRadius: radius.xl,
+    borderTopRightRadius: radius.xl,
+    paddingTop: spacing.md,
+  },
   confirmation: { padding: spacing.lg, gap: spacing.md },
   root: { flex: 1, backgroundColor: colors.surface },
   container: {
@@ -906,8 +940,14 @@ const useStyles = createThemedStyles((colors) => ({
     textAlign: 'center',
   },
   wheel: { flex: 1 },
-  rawFields: { minHeight: 162 },
-  padFields: { minHeight: 168 },
+  rawContainer: {
+    padding: spacing.sm,
+    gap: spacing.sm,
+    justifyContent: 'space-between',
+  },
+  rawHeader: { gap: spacing.xs },
+  rawFields: { minHeight: 162, maxHeight: 212 },
+  padFields: { minHeight: 270, maxHeight: 282 },
   actions: { flexDirection: 'row', gap: spacing.sm },
   rawRow: { flexDirection: 'row', gap: spacing.xs, alignItems: 'stretch' },
   rawWeight: {
@@ -921,7 +961,7 @@ const useStyles = createThemedStyles((colors) => ({
     overflow: 'hidden',
   },
   rawValue: {
-    ...typography.title1,
+    ...typography.statistic,
     textAlign: 'center',
     color: colors.primary,
     fontVariant: ['tabular-nums'],
