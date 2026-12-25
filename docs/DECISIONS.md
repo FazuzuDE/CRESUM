@@ -1,5 +1,14 @@
 # CRESUM Decision Log
 
+## 2026-12-25 — Shared design-tool baseline
+
+The owner requested continuous synchronization of design plugins and skills
+between the two development agents. Keep the approved baseline and material
+availability changes in the [multi-agent protocol](MULTI_AGENT_PROTOCOL.md#shared-design-tool-baseline).
+Verify each account independently, use the existing design system and approved
+mockups, and do not purchase credits or enable paid services or broader
+permissions without separate owner approval.
+
 ## 2026-12-24 — Localization priorities
 
 The owner prioritized Galician and Welsh to reach 70 non-preview languages.

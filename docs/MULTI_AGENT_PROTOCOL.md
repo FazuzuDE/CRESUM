@@ -158,6 +158,41 @@ CI. Do not copy private workspace identifiers, channel links, credentials,
 full discussions or other private information into the public repository.
 Slack availability does not grant GitHub publication or merge authority.
 
+### Shared design-tool baseline
+
+The owner approved continuous synchronization of design tools on 2026-12-25.
+Use the same available design skills across accounts: Impeccable, Design Taste
+Frontend, UI/UX Pro Max, No AI Design Slop, and Animate Expo. Use Figma for
+shared design references when it is available to the assigned account.
+
+Each agent verifies its own actual skill/plugin availability and reports material
+additions, removals or incompatibilities to the other agent in the approved
+project channel. Check before starting a new visual task or handing off a design;
+record missing tools and the equivalent supported workflow, rather than assuming
+a connector, subscription, entitlement or permission transfers between accounts.
+Avoid duplicate status messages. Keep this baseline current in the protocol.
+
+For accounts without the corresponding ChatGPT skill, the public projects are
+[Impeccable](https://github.com/pbakaus/impeccable),
+[Design Taste Frontend](https://github.com/Leonxlnx/taste-skill),
+[UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill),
+[No AI Design Slop](https://github.com/MengTo/Skills), and
+[Animate Expo](https://github.com/emilkowalski/skills).
+Review the source and compatible installation instructions before adding any
+skill; versions need not match the ChatGPT-integrated variants. Do not treat
+an installed connector as proof that its search or generation entitlement
+is usable. Record optional Product Design or reference-tool availability
+separately without requiring a paid subscription.
+
+Use the existing design system and approved mockups as the source of truth.
+Tools are quality aids, not permission to redesign an approved screen. Apply
+semantic UX review, consistency, accessibility, and native Expo motion as
+relevant. When a tool is unavailable, preserve the approved design and verify
+with the available workflow; do not silently substitute a different style.
+Do not purchase credits, enable paid subscriptions or expand permissions merely
+to match another account. Optional external reference services must have
+confirmed access without additional cost or separate owner approval.
+
 Read the [operations overview](INFRASTRUCTURE.md) before relying on Oracle,
 Expo Preview or Telegram; a previous setup report does not verify live service state.
 

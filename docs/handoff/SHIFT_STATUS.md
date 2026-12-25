@@ -347,3 +347,17 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   Isolated projection/chart tests passed 9/9; full candidate CI pending.
   The approved visual reference is indexed in
   [Visual Gallery](VISUAL_GALLERY.md), physical acceptance pending.
+
+## 2026-12-25 — Shared design-tool baseline
+
+- [PR #613](https://github.com/FazuzuDE/CRESUM/pull/613) merged as
+  `85ce9dfeda2b1f8d59267221007c299f45348c7b` (0.6.13). Exact
+  [PR CI 51772076207](https://github.com/FazuzuDE/CRESUM/actions/runs/51772076207)
+  and [develop CI 51774515828](https://github.com/FazuzuDE/CRESUM/actions/runs/51774515828)
+  both passed all 13 mandatory jobs after formatting corrections.
+  Physical acceptance remains pending.
+- Owner requested shared design-tool synchronization across accounts.
+  Document the common baseline, public skill sources, verification and
+  fallback rules; preserve approved mockups and existing tokens. Tool
+  availability may differ between accounts. No paid services, runtime
+  change, dependency change or CI weakening. Exact candidate CI pending.

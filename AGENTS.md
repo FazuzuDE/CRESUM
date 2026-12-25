@@ -36,6 +36,8 @@ Do not start AI Coach, social, nutrition, wearables, Oracle marketing infrastruc
 ## UI
 
 Follow `docs/DESIGN_SYSTEM.md`.
+For cross-account visual work, also follow the
+[shared design-tool baseline](docs/MULTI_AGENT_PROTOCOL.md#shared-design-tool-baseline).
 
 - Light, premium, Apple-inspired direction.
 - Reuse theme tokens and shared components.
