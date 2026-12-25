@@ -24,7 +24,8 @@ import {
   View,
   useWindowDimensions,
 } from 'react-native';
-import { SafeAreaView } from 'react-native-safe-area-context';
+import { RulerArea, WeightRuler } from './WeightRuler';
+import { RawSetKeypad } from './RawSetKeypad';
 import * as Haptics from 'expo-haptics';
 import { AppPicker } from './AppPicker';
 import { AppButton } from './AppButton';
@@ -183,7 +184,10 @@ export function SetEntrySheet({
     entryIsValid(previous, libraryId) &&
     bilateral === (previous.otherSideReps !== undefined);
   const [wheelActive, setWheelActive] = useState(false);
-  const locked = busy || wheelActive;
+  const rawRuler =
+    !!onScale && repetitions && libraryId !== 'bodyweight-step-up';
+  const [rulerActive, setRulerActive] = useState(false);
+  const locked = busy || wheelActive || rulerActive;
   const { width, fontScale } = useWindowDimensions();
   const compact = bilateral || width < 375 || fontScale > 1.2;
   const keys: (keyof SetValues)[] = bilateral
@@ -250,6 +254,8 @@ export function SetEntrySheet({
       current.map((column, index) => {
         const value = values[keys[index]];
         if (value === undefined) return column;
+        if (!index && rawRuler && typeof step !== 'number')
+          return [...(value ? [] : ['']), ...chainOptions(step, value)];
         if (column.includes(value) && (index || !fixed || value !== '0'))
           return column;
         if (!index && fixed)
@@ -305,6 +311,24 @@ export function SetEntrySheet({
     }
   };
   const summary = entrySummary(values);
+  const pick = (component: number, row: number) => {
+    if (busy || !keys[component] || columns[component][row] === undefined)
+      return;
+    const next = columns[component][row];
+    change(keys[component], next);
+    if (
+      component === 0 &&
+      fixed &&
+      next &&
+      (next === '0' ||
+        row >= columns[0].length - 5 ||
+        (row < 5 && Number(columns[0][0]) > 0))
+    ) {
+      setColumns((current) => [stepWindow(next, fixed), ...current.slice(1)]);
+    }
+  };
+  const pickerOffset = rawRuler ? 1 : 0;
+  const weightLabel = displayColumns[0][selected[0]];
   const closeCalculator = () => {
     Keyboard.dismiss();
     setCalculatorOpen(false);
@@ -350,7 +374,7 @@ export function SetEntrySheet({
       onRequestClose={closePage}
       swipeBack={{ onPress: closePage }}
     >
-      <SafeAreaView style={s.root}>
+      <RulerArea style={s.root}>
         {calculatorOpen ? (
           <PlateCalculator
             key={unit}
@@ -418,14 +442,16 @@ export function SetEntrySheet({
                 <Text accessibilityRole="header" style={s.title}>
                   {t('entry.title', { index: setNumber })}
                 </Text>
-                <Pressable
-                  accessibilityRole="button"
-                  accessibilityLabel={t('entry.cancelLabel')}
-                  onPress={onCancel}
-                  style={s.cancel}
-                >
-                  <Text style={s.link}>{t('common.cancel')}</Text>
-                </Pressable>
+                {!rawRuler ? (
+                  <Pressable
+                    accessibilityRole="button"
+                    accessibilityLabel={t('entry.cancelLabel')}
+                    onPress={onCancel}
+                    style={s.cancel}
+                  >
+                    <Text style={s.link}>{t('common.cancel')}</Text>
+                  </Pressable>
+                ) : null}
               </View>
               <Text style={s.previous}>
                 {previous
@@ -468,7 +494,7 @@ export function SetEntrySheet({
                 options={[
                   {
                     value: 'wheel',
-                    label: t('entry.wheel'),
+                    label: t(rawRuler ? 'stack.ruler' : 'entry.wheel'),
                     accessibilityLabel: t('entry.useWheel'),
                   },
                   {
@@ -482,7 +508,12 @@ export function SetEntrySheet({
                 onChange={switchMode}
               />
             </ScrollView>
-            <View style={s.fields}>
+            <View
+              style={[
+                s.fields,
+                rawRuler && (mode === 'wheel' ? s.rawFields : s.padFields),
+              ]}
+            >
               <View style={s.labels}>
                 {labels.map((l) => (
                   <Text key={l} style={s.label}>
@@ -492,44 +523,61 @@ export function SetEntrySheet({
               </View>
               {mode === 'wheel' ? (
                 <View
-                  style={s.wheel}
+                  style={[s.wheel, rawRuler && s.rawRow]}
                   pointerEvents={busy ? 'none' : 'auto'}
                   accessibilityElementsHidden={busy}
                   importantForAccessibility={
                     busy ? 'no-hide-descendants' : 'auto'
                   }
                 >
-                  <AppPicker
-                    flexible
-                    columns={displayColumns}
-                    selected={selected}
-                    labels={labels}
-                    onInteractionChange={setWheelActive}
-                    onChange={(component, row) => {
-                      if (
-                        !busy &&
-                        keys[component] &&
-                        columns[component][row] !== undefined
-                      ) {
-                        const next = columns[component][row];
-                        change(keys[component], next);
-                        if (
-                          component === 0 &&
-                          fixed &&
-                          next &&
-                          (next === '0' ||
-                            row >= columns[0].length - 5 ||
-                            (row < 5 && Number(columns[0][0]) > 0))
-                        ) {
-                          setColumns((current) => [
-                            stepWindow(next, fixed),
-                            ...current.slice(1),
-                          ]);
-                        }
+                  {rawRuler ? (
+                    <View style={s.rawWeight}>
+                      <Text
+                        numberOfLines={1}
+                        adjustsFontSizeToFit
+                        style={s.rawValue}
+                      >
+                        {weightLabel}
+                      </Text>
+                      <WeightRuler
+                        position={selected[0]}
+                        values={displayColumns[0]}
+                        minimum={0}
+                        maximum={columns[0].length - 1}
+                        accessibilityValue={{ text: weightLabel }}
+                        onActive={setRulerActive}
+                        onSet={(row) => pick(0, row)}
+                      />
+                    </View>
+                  ) : null}
+                  <View
+                    style={
+                      rawRuler
+                        ? [s.repPicker, { flex: keys.length - 1 }]
+                        : s.wheel
+                    }
+                  >
+                    <AppPicker
+                      flexible
+                      emphasized={rawRuler}
+                      columns={displayColumns.slice(pickerOffset)}
+                      selected={selected.slice(pickerOffset)}
+                      labels={labels.slice(pickerOffset)}
+                      onInteractionChange={setWheelActive}
+                      onChange={(component, row) =>
+                        pick(component + pickerOffset, row)
                       }
-                    }}
-                  />
+                    />
+                  </View>
                 </View>
+              ) : rawRuler ? (
+                <RawSetKeypad
+                  draft={draft}
+                  fields={keys}
+                  labels={labels}
+                  change={change}
+                  busy={busy}
+                />
               ) : (
                 <ScrollView
                   keyboardShouldPersistTaps="handled"
@@ -785,29 +833,44 @@ export function SetEntrySheet({
                 }}
               />
             ) : null}
-            <AppButton
-              accessibilityLabel={t('entry.saveValues')}
-              title={
-                canSave && !extended
-                  ? t('entry.saveSummary', { summary })
-                  : t('entry.saveSet')
-              }
-              disabled={locked || !canSave}
-              onPress={() => {
-                if (locked || !canSave) return;
-                if (extended)
-                  onSave(
-                    values,
-                    setType === 'unclassified' ? undefined : setType,
-                    extensions,
-                  );
-                else if (setType === 'unclassified') onSave(values);
-                else onSave(values, setType);
-              }}
-            />
+            <View style={rawRuler ? s.actions : undefined}>
+              <AppButton
+                paired={rawRuler}
+                accessibilityLabel={t('entry.saveValues')}
+                title={
+                  rawRuler
+                    ? t('stack.save')
+                    : canSave && !extended
+                      ? t('entry.saveSummary', { summary })
+                      : t('entry.saveSet')
+                }
+                disabled={locked || !canSave}
+                onPress={() => {
+                  if (locked || !canSave) return;
+                  if (extended)
+                    onSave(
+                      values,
+                      setType === 'unclassified' ? undefined : setType,
+                      extensions,
+                    );
+                  else if (setType === 'unclassified') onSave(values);
+                  else onSave(values, setType);
+                }}
+              />
+              {rawRuler ? (
+                <AppButton
+                  paired
+                  secondary
+                  disabled={busy}
+                  title={t('common.cancel')}
+                  accessibilityLabel={t('entry.cancelLabel')}
+                  onPress={onCancel}
+                />
+              ) : null}
+            </View>
           </KeyboardAvoidingView>
         )}
-      </SafeAreaView>
+      </RulerArea>
     </Modal>
   );
 }
@@ -843,6 +906,27 @@ const useStyles = createThemedStyles((colors) => ({
     textAlign: 'center',
   },
   wheel: { flex: 1 },
+  rawFields: { minHeight: 162 },
+  padFields: { minHeight: 168 },
+  actions: { flexDirection: 'row', gap: spacing.sm },
+  rawRow: { flexDirection: 'row', gap: spacing.xs, alignItems: 'stretch' },
+  rawWeight: {
+    flex: 1,
+    minWidth: 0,
+    justifyContent: 'center',
+    borderRadius: radius.md,
+    borderWidth: 1,
+    borderColor: colors.primary,
+    backgroundColor: colors.background,
+    overflow: 'hidden',
+  },
+  rawValue: {
+    ...typography.title1,
+    textAlign: 'center',
+    color: colors.primary,
+    fontVariant: ['tabular-nums'],
+  },
+  repPicker: { justifyContent: 'center', minWidth: 0 },
   keypad: { flex: 1 },
   inputs: { flexDirection: 'row', gap: spacing.sm },
   input: {

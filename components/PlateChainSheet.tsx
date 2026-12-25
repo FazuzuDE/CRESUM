@@ -1,3 +1,4 @@
+import { EntryKeypad } from './EntryKeypad';
 import { useCallback, useMemo, type ComponentRef } from 'react';
 import { useEffect, useReducer, useRef, useState } from 'react';
 import { Pressable, ScrollView, View, useWindowDimensions } from 'react-native';
@@ -153,47 +154,7 @@ function AmountControl({
           {adjust(1)}
         </View>
         {pad ? (
-          <View style={s.pad}>
-            {[
-              '1',
-              '2',
-              '3',
-              '4',
-              '5',
-              '6',
-              '7',
-              '8',
-              '9',
-              '.',
-              '0',
-              'erase',
-            ].map((k) => (
-              <Pressable
-                key={k}
-                accessibilityRole="button"
-                accessibilityLabel={
-                  k === 'erase'
-                    ? t('stack.undo')
-                    : k === '.'
-                      ? (formatNumber(locale, 1.1).match(/[.,٫]/)?.[0] ?? '.')
-                      : formatNumber(locale, Number(k))
-                }
-                style={s.digit}
-                onPress={() => {
-                  tick();
-                  digit(k);
-                }}
-              >
-                <Text style={s.number}>
-                  {k === 'erase'
-                    ? '⌫'
-                    : k === '.'
-                      ? (formatNumber(locale, 1.1).match(/[.,٫]/)?.[0] ?? '.')
-                      : formatNumber(locale, Number(k))}
-                </Text>
-              </Pressable>
-            ))}
-          </View>
+          <EntryKeypad digit={digit} />
         ) : (
           <>
             <WeightRuler
@@ -1598,20 +1559,6 @@ const useStyles = createThemedStyles((c) => ({
     ...typography.caption,
     color: c.textSecondary,
     textAlign: 'center',
-  },
-  pad: {
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    justifyContent: 'space-between',
-    rowGap: 2,
-  },
-  digit: {
-    width: '32.5%',
-    height: 44,
-    backgroundColor: c.surfaceSubtle,
-    borderRadius: radius.sm,
-    alignItems: 'center',
-    justifyContent: 'center',
   },
   example: {
     backgroundColor: c.primaryTint,

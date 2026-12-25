@@ -1,3 +1,4 @@
+import { WeightRuler } from '../../components/WeightRuler';
 import { useState } from 'react';
 import { Modal, Switch, TextInput } from 'react-native';
 import { SetEntrySheet } from '../../components/SetEntrySheet';
@@ -608,6 +609,66 @@ it('keeps the Raw step aligned after exact typing, a wheel boundary and button a
     expect(picker().selected[0]).toBeLessThan(picker().columns[0].length - 1);
     act(() => button(v, 'Decrease weight')!.props.onPress());
     expect(selected()).toBe('96.76');
+  } finally {
+    act(() => v.unmount());
+  }
+});
+
+it('uses the plate order in Raw, keeps reps separate and blocks Save until rest', () => {
+  const onSave = jest.fn(),
+    onCancel = jest.fn();
+  const v = render({
+    weightStep: [900, 1400, 1800, 2300],
+    onScale: jest.fn(),
+    onSave,
+    onCancel,
+    set: { id: 's', weight: '14', reps: '8' },
+  });
+  const ruler = () => v.root.findByType(WeightRuler).props;
+  const picker = () => v.root.findByType(AppPicker).props;
+  try {
+    expect(ruler().values).toEqual(['9', '14', '18', '23']);
+    expect(picker().columns).toHaveLength(1);
+    act(() => ruler().onActive(true));
+    act(() => ruler().onSet(2));
+    expect(save(v).props.disabled).toBe(true);
+    act(() => save(v).props.onPress());
+    expect(onSave).not.toHaveBeenCalled();
+    act(() => ruler().onActive(false));
+    act(() => picker().onChange(0, picker().columns[0].indexOf('10')));
+    expect(save(v).props.paired).toBe(true);
+    const cancel = v.root
+      .findAllByType(AppButton)
+      .find((b: any) => b.props.title === 'Cancel');
+    expect(cancel.parent).toBe(save(v).parent);
+    act(() => save(v).props.onPress());
+    expect(onSave).toHaveBeenCalledWith({ weight: '18', reps: '10' });
+  } finally {
+    act(() => v.unmount());
+  }
+});
+it('keeps keypad hundredths and applies the fixed step from the exact entry', () => {
+  const onSave = jest.fn(),
+    onCancel = jest.fn();
+  const v = render({ weightStep: 0.35, onScale: jest.fn(), onSave, onCancel });
+  try {
+    act(() => button(v, 'Use keypad').props.onPress());
+    expect(v.root.findAllByType(TextInput)).toHaveLength(0);
+    for (const k of ['2', '7', '.', '1', '1'])
+      act(() => button(v, k).props.onPress());
+    act(() => button(v, 'Use wheel').props.onPress());
+    const ruler = v.root.findByType(WeightRuler).props;
+    expect(ruler.values[ruler.position]).toBe('27.11');
+    expect(ruler.values[ruler.position + 1]).toBe('27.46');
+    act(() => ruler.onSet(ruler.position + 1));
+    act(() =>
+      v.root
+        .findAllByType(AppButton)
+        .find((b: any) => b.props.title === 'Cancel')
+        .props.onPress(),
+    );
+    expect(onCancel).toHaveBeenCalledTimes(1);
+    expect(onSave).not.toHaveBeenCalled();
   } finally {
     act(() => v.unmount());
   }
