@@ -244,7 +244,11 @@ function compareReceipts(baselinePath, candidatePath) {
     const a = imageData(path.dirname(baselinePath), screen);
     const b = imageData(path.dirname(candidatePath), other);
     for (const png of [a, b]) {
-      assert.equal(png.width, screen.width, 'Screenshot receipt width mismatch');
+      assert.equal(
+        png.width,
+        screen.width,
+        'Screenshot receipt width mismatch',
+      );
       assert.equal(
         png.height,
         screen.height,
@@ -276,7 +280,12 @@ function compareReceipts(baselinePath, candidatePath) {
   };
 }
 
-module.exports = { comparePixels, compareReceipts, createCaptureReceipt, digest };
+module.exports = {
+  comparePixels,
+  compareReceipts,
+  createCaptureReceipt,
+  digest,
+};
 
 if (require.main === module) {
   try {
