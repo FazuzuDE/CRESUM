@@ -60,6 +60,8 @@ import { displayWeight } from '@/lib/weight-units';
 import { PlanArtwork } from './MetricWidget';
 import { PlateStack } from './PlateStack';
 
+const sheetMotion = { reduced: 'fade', normal: 'slide' } as const;
+
 function tick() {
   void Haptics.selectionAsync?.().catch(() => {});
 }
@@ -1049,7 +1051,7 @@ export function PlateChainSheet({
     <Modal
       visible
       transparent
-      animationType={reduceMotion ? 'fade' : 'slide'}
+      animationType={reduceMotion ? sheetMotion.reduced : sheetMotion.normal}
       onRequestClose={close}
       swipeBack={{ onPress: close, disabled: saving || held }}
     >
