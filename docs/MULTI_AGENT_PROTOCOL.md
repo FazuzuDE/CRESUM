@@ -183,6 +183,11 @@ skill; versions need not match the ChatGPT-integrated variants. Do not treat
 an installed connector as proof that its search or generation entitlement
 is usable. Record optional Product Design or reference-tool availability
 separately without requiring a paid subscription.
+On 2026-12-25 both agents confirmed Product Design availability; Lead verified
+its accessible workflows. The shared Figma Starter foundations mirror uses
+exact code tokens, and its URL is distributed only in the approved private
+coordination channel. The [visual regression workflow](VISUAL_REGRESSION.md)
+defines the common capture and acceptance contract.
 
 Use the existing design system and approved mockups as the source of truth.
 Tools are quality aids, not permission to redesign an approved screen. Apply

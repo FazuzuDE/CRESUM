@@ -1,5 +1,15 @@
 # CRESUM Decision Log
 
+## 2026-12-25 — Shared foundations and visual regression
+
+The owner approved a shared design system, UX audit and automated comparison
+of actual screenshots with approved visual references. Use source tokens,
+confirmed tooling and synthetic data; distinguish semantic mockup review
+from pixel comparison of reviewed compatible actual captures. Never regenerate
+accepted baselines automatically. See [visual regression](VISUAL_REGRESSION.md).
+The first comparator tests are development-only; real capture/baseline and
+native acceptance remain separate. No extra paid services or new app style.
+
 ## 2026-12-25 — Shared design-tool baseline
 
 The owner requested continuous synchronization of design plugins and skills

@@ -23,14 +23,17 @@
     "deps:check": "expo install --check",
     "check:preflight": "npm run version:check && npm run deps:check",
     "check": "npm run check:static && npm test",
-    "check:static": "npm run check:preflight && npm run typecheck && npm run lint && npm run format:check && npm run anatomy:check && npm run i18n:check && npm run config:check",
+    "check:static": "npm run check:preflight && npm run typecheck && npm run lint && npm run format:check && npm run anatomy:check && npm run i18n:check && npm run config:check && npm run visual:check",
     "i18n:check": "node scripts/build-sharing-catalog.cjs --check && node scripts/build-catalog-labels.cjs --check && node scripts/build-technique-messages.cjs --check && node scripts/check-localization.cjs",
     "i18n:report": "node scripts/check-localization.cjs --report",
     "anatomy:check": "node scripts/build-anatomical-muscle-map.cjs --check",
     "export:check": "expo export --platform ios --platform android",
     "i18n:web:qa": "expo export --platform web --clear --output-dir .tools/localization-web-export && node scripts/localization-web-qa.cjs --export-dir .tools/localization-web-export",
     "version:pr": "node scripts/pr-version.cjs",
-    "version:check": "node scripts/pr-version.cjs --check"
+    "version:check": "node scripts/pr-version.cjs --check",
+    "visual:check": "node --test scripts/visual-regression.test.cjs",
+    "visual:receipt": "node scripts/visual-regression.cjs capture",
+    "visual:compare": "node scripts/visual-regression.cjs"
   },
   "dependencies": {
     "@expo/ui": "~58.2.1",
@@ -86,6 +89,7 @@
     "eslint-config-expo": "~58.0.4",
     "jest": "~30.5.2",
     "jest-expo": "~58.0.18",
+    "pngjs": "3.4.0",
     "prettier": "^3.9.8",
     "react-dom": "19.3.0",
     "react-test-renderer": "19.3.0",

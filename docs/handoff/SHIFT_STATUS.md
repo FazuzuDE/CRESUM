@@ -361,3 +361,20 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   fallback rules; preserve approved mockups and existing tokens. Tool
   availability may differ between accounts. No paid services, runtime
   change, dependency change or CI weakening. Exact candidate CI pending.
+
+## 2026-12-25 — Shared design foundations and visual QA
+
+- Base develop: `3188569562db6877cb0bf39a657e733967d3e330` (#614, 0.6.14).
+  [Exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51780506172)
+  all 13 mandatory jobs passed before the next PR.
+- The owner authorized shared foundations, UX audit and visual comparison;
+  the Figma Starter mirror of `lib/theme.ts` contains 317 verified variables
+  and four palettes. Private file access stays outside the public repository.
+  Both agents confirmed Product Design availability; the existing shared
+  tools and visual gallery remain the authoritative workflow.
+- The first pixel comparator and capture receipt tests pass locally with the
+  available PNG decoder; exact pinned decoder and full required CI remain
+  mandatory. Existing CI gates are retained. The next step is a real
+  synthetic screenshot and separately reviewed baseline, not a claim that
+  native screens have already been accepted. C22-02 finish mockup approval
+  is still separate.
