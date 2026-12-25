@@ -21,7 +21,8 @@ import { SyncRepository } from '../sync/repository';
 import { SYNC_DEVICE_KEY, SYNC_METADATA_KEY } from '../sync/storage';
 import { LANGUAGE_PREFERENCE_KEY } from '../i18n/preference-store';
 import { duplicateTemplate } from '../workout-templates';
-import { importBackupHistory } from '../history-import';
+import { importBackupHistory, previewHistoryImport } from '../history-import';
+import { volume } from '../workout-metrics';
 const now = 100000;
 
 it('preserves both recorded time zones through backup restore and history import', async () => {
@@ -593,4 +594,89 @@ it('preserves personal notes in a full backup and restores older backups without
 
   await restoreLocalBackup(target, legacy);
   expect(target.values.has(PERSONAL_NOTES_KEY)).toBe(false);
+});
+
+it('round trips a realistic synthetic training history and reimports it without duplicates', async () => {
+  const source = storage();
+  const repository = new WorkoutRepository(source);
+  const templates = [
+    defaultTemplates[0],
+    defaultTemplates[1],
+    {
+      ...defaultTemplates[2],
+      exerciseIds: [
+        ...defaultTemplates[2].exerciseIds,
+        'single-leg-seated-leg-curl',
+      ],
+    },
+  ];
+  let nextId = 0;
+  const id = () => 'synthetic-' + String(++nextId);
+  const day = 86_400_000;
+  const trainingDays = 240;
+  const history = Array.from({ length: trainingDays }, (_, index) => {
+    const startedAt = Date.UTC(2025, 0, 1) + index * 2 * day;
+    const workout = startWorkout(
+      templates[index % templates.length],
+      exerciseLibrary,
+      startedAt,
+      id,
+    );
+    workout.exercises.forEach((exercise, exerciseIndex) => {
+      exercise.sets.forEach((set, setIndex) => {
+        // Preserve the occasional skipped exercise without making up results.
+        if (index % 10 === 0 && exerciseIndex === 3) return;
+        set.weight = String(20 + exerciseIndex * 5 + (index % 12) * 0.5);
+        set.reps = String(8 + (setIndex % 3));
+        if (set.otherSideReps !== undefined)
+          set.otherSideReps = String(7 + (setIndex % 3));
+        set.completedAt =
+          startedAt + (exerciseIndex * 12 + setIndex * 3 + 1) * 60_000;
+        if (index % 8 === 0 && exerciseIndex === 0 && setIndex === 2) {
+          set.type = 'working';
+          set.performedToFailure = true;
+        }
+      });
+    });
+    return finishWorkout(workout, startedAt + 60 * 60_000);
+  }).reverse();
+  await repository.save({ ...emptyWorkoutState(), templates, history });
+  const before = await repository.load();
+  expect(before.history).toHaveLength(trainingDays);
+  expect(before.schemaVersion).toBe(2);
+  expect(
+    before.history.some((workout) =>
+      workout.exercises.some((exercise) =>
+        exercise.sets.some((set) => set.otherSideReps !== undefined),
+      ),
+    ),
+  ).toBe(true);
+  const sourceSnapshot = new Map(source.values);
+  const archived = await createLocalBackup(source, Date.UTC(2026, 11, 25));
+  const prepared = await parseLocalBackup(archived);
+  expect(prepared.summary.workouts).toBe(trainingDays);
+  const target = storage();
+  await restoreLocalBackup(target, prepared);
+  const restored = await new WorkoutRepository(target).load();
+  expect(restored).toEqual(before);
+  expect(restored.history.map(volume)).toEqual(before.history.map(volume));
+  expect(source.values).toEqual(sourceSnapshot);
+
+  const imported = storage();
+  const importing = new WorkoutRepository(imported);
+  expect(previewHistoryImport(await importing.load(), prepared)).toEqual({
+    total: trainingDays,
+    added: trainingDays,
+    existing: 0,
+  });
+  expect(await importBackupHistory(imported, prepared)).toBe(trainingDays);
+  const firstImport = await importing.load();
+  expect(firstImport.history).toEqual(before.history);
+  expect(previewHistoryImport(firstImport, prepared)).toEqual({
+    total: trainingDays,
+    added: 0,
+    existing: trainingDays,
+  });
+  expect(await importBackupHistory(imported, prepared)).toBe(0);
+  expect(await importing.load()).toEqual(firstImport);
 });
