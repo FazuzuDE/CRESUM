@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': 'ຈຳນວນຄັ້ງສູງສຸດຕໍ່ຂ້າງ',
+  'stats.unpairedReps': 'ບາງຊຸດບໍ່ໄດ້ບັນທຶກແຍກຕາມຂ້າງ.',
   'wrapped.asOf': 'ຂໍ້ມູນຮອດ {{date}}',
   'wrapped.export': 'ສົ່ງອອກບັດ',
   'activity.title': 'ກິດຈະກຳຕາມປະເພດ',

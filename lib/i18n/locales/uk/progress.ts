@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': 'Максимум повторень кожної сторони',
+  'stats.unpairedReps': 'Деякі підходи записано без поділу за сторонами.',
   'wrapped.asOf': 'Станом на {{date}}',
   'wrapped.export': 'Експортувати картку',
   'activity.title': 'Активність за типами',

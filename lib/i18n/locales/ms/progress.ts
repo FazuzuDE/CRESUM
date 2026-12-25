@@ -1,4 +1,7 @@
 export default {
+  'stats.sidePeaks': 'Ulangan maksimum setiap sisi',
+  'stats.unpairedReps':
+    'Sesetengah set tidak direkodkan secara berasingan bagi setiap sisi.',
   'wrapped.asOf': 'Setakat {{date}}',
   'wrapped.export': 'Eksport kad',
   'activity.title': 'Aktiviti mengikut jenis',

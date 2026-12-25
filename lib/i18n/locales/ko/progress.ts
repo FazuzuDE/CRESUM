@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': '좌우 각각의 최대 반복 횟수',
+  'stats.unpairedReps': '일부 세트는 좌우를 구분하여 기록하지 않았습니다.',
   'wrapped.asOf': '{{date}} 기준',
   'wrapped.export': '카드 내보내기',
   'activity.title': '유형별 활동',

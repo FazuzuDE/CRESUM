@@ -1,4 +1,7 @@
 export default {
+  'stats.sidePeaks': 'Maximum opakování na každou stranu',
+  'stats.unpairedReps':
+    'Některé série nebyly zaznamenány zvlášť pro každou stranu.',
   'wrapped.asOf': 'K datu {{date}}',
   'wrapped.export': 'Exportovat kartu',
   'activity.title': 'Aktivita podle typu',

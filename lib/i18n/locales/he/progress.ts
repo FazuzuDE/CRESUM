@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': 'מספר חזרות מרבי לכל צד',
+  'stats.unpairedReps': 'חלק מהסטים לא נרשמו בנפרד לכל צד.',
   'wrapped.asOf': 'נכון ל־⁨{{date}}⁩',
   'wrapped.export': 'ייצוא כרטיס',
   'activity.title': 'פעילות לפי סוג',

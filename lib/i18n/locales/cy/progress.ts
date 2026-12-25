@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': 'Uchafswm ailadroddiadau ar bob ochr',
+  'stats.unpairedReps': 'Ni chofnodwyd rhai setiau ar wahân ar gyfer pob ochr.',
   'wrapped.asOf': 'Fel o {{date}}',
   'wrapped.export': 'Allforio cerdyn',
   'activity.title': 'Gweithgaredd yn ôl math',

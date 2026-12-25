@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': 'จำนวนครั้งสูงสุดของแต่ละข้าง',
+  'stats.unpairedReps': 'บางเซตไม่ได้บันทึกแยกตามข้าง',
   'wrapped.asOf': 'ข้อมูล ณ {{date}}',
   'wrapped.export': 'ส่งออกการ์ด',
   'activity.title': 'กิจกรรมตามประเภท',

@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': 'Әр жақтағы қайталаудың ең көп саны',
+  'stats.unpairedReps': 'Кейбір тәсілдер әр жақ үшін бөлек жазылмаған.',
   'wrapped.asOf': '{{date}} күнгі жағдай',
   'wrapped.export': 'Картаны экспорттау',
   'activity.title': 'Белсенділік түрлері',

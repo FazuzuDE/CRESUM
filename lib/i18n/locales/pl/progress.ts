@@ -1,4 +1,7 @@
 export default {
+  'stats.sidePeaks': 'Maksymalna liczba powtórzeń na stronę',
+  'stats.unpairedReps':
+    'Niektóre serie nie zostały zapisane oddzielnie dla każdej strony.',
   'wrapped.asOf': 'Stan na {{date}}',
   'wrapped.export': 'Eksportuj kartę',
   'activity.title': 'Aktywność według rodzaju',

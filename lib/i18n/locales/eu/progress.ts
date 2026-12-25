@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': 'Alde bakoitzeko gehieneko errepikapenak',
+  'stats.unpairedReps': 'Serie batzuk ez dira aldeka bereizita erregistratu.',
   'wrapped.asOf': '{{date}} arte',
   'wrapped.export': 'Esportatu txartela',
   'activity.title': 'Jarduera motaren arabera',

@@ -1,4 +1,7 @@
 export default {
+  'stats.sidePeaks': 'Repetisi maksimum per sisi',
+  'stats.unpairedReps':
+    'Beberapa set tidak dicatat secara terpisah untuk setiap sisi.',
   'wrapped.asOf': 'Data per {{date}}',
   'wrapped.export': 'Ekspor kartu',
   'activity.title': 'Aktivitas menurut jenis',

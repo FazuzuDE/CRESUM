@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': 'Максімум паўтораў кожнага боку',
+  'stats.unpairedReps': 'Некаторыя падыходы запісаны без падзелу па баках.',
   'wrapped.asOf': 'На {{date}}',
   'wrapped.export': 'Экспартаваць картку',
   'activity.title': 'Актыўнасць па відах',

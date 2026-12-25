@@ -142,3 +142,23 @@ a separate pre-update archive and do not replace it with a new archive. Use a
 disposable test profile: old archive on new preserves existing scales and
 favorites, new on old rejects before writes, and new on new restores both.
 Do not test an incompatible downgrade on personal data.
+
+### C22-03 — one bilateral repetition widget (approved 2026-12-25)
+
+The owner selected **option 1**, one card, from the two
+[visual references](handoff/VISUAL_GALLERY.md#повторения-по-сторонам-одна-карточка).
+Retain its saved metric ID, size, order, and offsets. Keep compact left/right
+values, independent changes, and a common detail chart. At very small sizes
+prioritize the two labeled values and date; details retain all trends.
+
+For each finished matching exercise session, take the maximum valid explicitly
+recorded repetitions for each side independently. These maxima may come from
+different sets. Compare first and last paired sessions, never sum the sides.
+Legacy scalar-only sessions remain scalar if no paired records exist; in a
+paired chart they remain gaps, not zero or inferred sides. Mixed sessions
+include only explicit paired values. Date the last paired result if a newer
+unpaired session exists. Preserve one shared y-scale, chronological session
+axis, missing-data breaks, visible labels, distinct solid/dashed lines and
+markers. Do not change stored training records, load basis, 1RM, or layout
+schema. Full GitHub CI and physical narrow-screen, large-type, RTL, Light,
+Dark, Lime Tempo, and Raw acceptance remain required.

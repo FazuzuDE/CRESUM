@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': 'हर तरफ़ की अधिकतम पुनरावृत्तियाँ',
+  'stats.unpairedReps': 'कुछ सेट हर तरफ़ के लिए अलग से दर्ज नहीं किए गए।',
   'wrapped.asOf': '{{date}} तक',
   'wrapped.export': 'कार्ड निर्यात करें',
   'activity.title': 'प्रकार के अनुसार गतिविधि',

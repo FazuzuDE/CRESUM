@@ -1,4 +1,7 @@
 export default {
+  'stats.sidePeaks': 'Numri maksimal i përsëritjeve për secilën anë',
+  'stats.unpairedReps':
+    'Disa seri nuk janë regjistruar veçmas për secilën anë.',
   'wrapped.asOf': 'Deri më {{date}}',
   'wrapped.export': 'Eksporto kartën',
   'activity.title': 'Aktiviteti sipas llojit',

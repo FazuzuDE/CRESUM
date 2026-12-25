@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': '左右それぞれの最大反復回数',
+  'stats.unpairedReps': '左右別に記録されていないセットがあります。',
   'wrapped.asOf': '{{date}} 時点',
   'wrapped.export': 'カードを書き出す',
   'activity.title': '種類別の活動',

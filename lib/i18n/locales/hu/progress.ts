@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': 'Ismétlések maximuma oldalanként',
+  'stats.unpairedReps': 'Néhány sorozatot nem oldalanként külön rögzítettek.',
   'wrapped.asOf': 'Adatok ekkor: {{date}}',
   'wrapped.export': 'Kártya exportálása',
   'activity.title': 'Aktivitás típus szerint',

@@ -1,4 +1,7 @@
 export default {
+  'stats.sidePeaks': 'Mesta tal av endurtøkum á hvørjari síðu',
+  'stats.unpairedReps':
+    'Summir settir eru ikki skrásettir fyri hvørja síðu sær.',
   'wrapped.asOf': 'Fram til {{date}}',
   'wrapped.export': 'Flyt kort út',
   'activity.title': 'Virkni eftir slagi',

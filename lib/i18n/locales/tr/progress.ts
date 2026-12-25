@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': 'Her taraf için en yüksek tekrar sayısı',
+  'stats.unpairedReps': 'Bazı setler her taraf için ayrı ayrı kaydedilmedi.',
   'wrapped.asOf': '{{date}} itibarıyla',
   'wrapped.export': 'Kartı dışa aktar',
   'activity.title': 'Türe göre aktivite',

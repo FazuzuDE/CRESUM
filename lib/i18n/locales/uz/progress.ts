@@ -1,4 +1,7 @@
 export default {
+  'stats.sidePeaks': 'Har bir tomon uchun eng koʻp takrorlar',
+  'stats.unpairedReps':
+    'Baʼzi setlar har bir tomon uchun alohida qayd etilmagan.',
   'wrapped.asOf': '{{date}} holatiga koʻra',
   'wrapped.export': 'Kartani eksport qilish',
   'activity.title': 'Faollik turlari boʻyicha',

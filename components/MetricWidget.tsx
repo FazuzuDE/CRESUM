@@ -7,7 +7,7 @@ import {
   useWindowDimensions,
   type GestureResponderEvent,
 } from 'react-native';
-import Svg, { Polyline, Circle } from 'react-native-svg';
+import Svg, { Polyline, Circle, Line, Text as SvgText } from 'react-native-svg';
 import {
   LocalizedText as Text,
   DirectionalIcon as Icon,
@@ -33,6 +33,9 @@ import type { WorkoutSession } from '@/lib/workout-model';
 import type { WidgetSize } from '@/lib/widget-layout';
 import {
   projectMetric,
+  projectBilateralReps,
+  bilateralRepChart,
+  type BilateralReps,
   type Metric,
   type MetricWindow,
   type MetricKind,
@@ -252,6 +255,7 @@ export function MetricWidget({
   spec,
   size = 'medium',
   rawHome = false,
+  pairedRaw = false,
   edit,
   detailVisible,
   frame,
@@ -263,6 +267,7 @@ export function MetricWidget({
   size?: WidgetSize;
   detailVisible?: boolean;
   rawHome?: boolean | 'menu' | 'progress';
+  pairedRaw?: boolean;
   frame?: { width: number; height: number };
   expanded?: boolean;
   onToggle?: () => void;
@@ -273,13 +278,31 @@ export function MetricWidget({
   const c = useAppColors(),
     s = styles();
 
-  const face = useRawFace(!!rawHome);
+  const face = useRawFace(!!rawHome || pairedRaw);
   const { fontScale } = useWindowDimensions();
   const { history, now } = data;
   const { points, value, delta, ratio } = useMemo(
     () => projectMetric(history, spec, now),
     [history, spec, now],
   );
+  const bilateral = useMemo(
+    () => projectBilateralReps(history, spec, now),
+    [history, spec, now],
+  );
+  if (bilateral)
+    return (
+      <BilateralRepsWidget
+        spec={spec}
+        result={bilateral}
+        size={size}
+        frame={frame}
+        face={face}
+        expanded={expanded}
+        detailVisible={detailVisible}
+        onToggle={onToggle}
+        edit={edit}
+      />
+    );
   const title = metricTitle(t, locale, spec),
     period = windowTitle(t, spec.period);
   const kind = metricKind(t, spec.kind);
@@ -737,6 +760,388 @@ export function MetricWidget({
     </Pressable>
   );
 }
+
+function BilateralRepsWidget({
+  spec,
+  result,
+  size,
+  frame,
+  face,
+  expanded,
+  detailVisible,
+  onToggle,
+  edit,
+}: {
+  spec: Metric;
+  result: BilateralReps;
+  size: WidgetSize;
+  frame?: { width: number; height: number };
+  face: ReturnType<typeof useRawFace>;
+  expanded: boolean;
+  detailVisible?: boolean;
+  onToggle?: () => void;
+  edit?: (event: GestureResponderEvent) => void;
+}) {
+  const { t, locale } = useLocalization();
+  const c = useAppColors();
+  const s = bilateralStyles();
+  const fixed = !!frame && !expanded;
+  const icon = fixed && size === 'icon';
+  const column = fixed && size === 'column';
+  const strip = fixed && size === 'strip';
+  const small = fixed && size === 'small';
+  const miniature = icon || strip;
+  const title = metricTitle(t, locale, spec);
+  const period = windowTitle(t, spec.period);
+  const header = t('stats.sidePeaks');
+  const date = (time: number) =>
+    formatDate(locale, time, { day: 'numeric', month: 'short' });
+  const number = (value: number) =>
+    formatNumber(locale, value, { maximumFractionDigits: 0 });
+  const pairedTime = result.left.points.at(-1)!.time;
+  const stale =
+    result.latestUnpaired !== undefined && result.latestUnpaired > pairedTime;
+  const asOf = t('wrapped.asOf', { date: date(pairedTime) });
+  const warning = t('stats.unpairedReps');
+  const sides = [
+    { key: 'left', label: t('entry.phLeft'), series: result.left },
+    { key: 'right', label: t('entry.phRight'), series: result.right },
+  ] as const;
+  const trend = (series: BilateralReps['left']) => {
+    const { delta, ratio } = series;
+    if (delta === undefined) return '—';
+    const sign = delta < 0 ? '−' : delta > 0 ? '+' : '';
+    const amount = sign + number(Math.abs(delta));
+    const rate =
+      ratio === undefined || !Number.isFinite(ratio)
+        ? undefined
+        : sign +
+          formatNumber(locale, Math.abs(ratio), {
+            style: 'percent',
+            maximumFractionDigits: 1,
+          });
+    return rate === undefined ? amount : amount + ' · ' + rate;
+  };
+  const labels = sides.map(({ label, series }) =>
+    [label, number(series.value!), trend(series)].join(' · '),
+  );
+  const desc = [
+    title,
+    header,
+    ...labels,
+    period,
+    asOf,
+    result.latestUnpaired !== undefined ? warning : undefined,
+  ]
+    .filter(Boolean)
+    .join(' · ');
+  const showArt =
+    !!frame && fixed && !miniature && !small && !column && frame.width >= 250;
+  const artSize =
+    frame && showArt ? Math.min(frame.height * 0.7, frame.width * 0.31) : 0;
+  const showTrend = !miniature;
+  const chart = expanded ? bilateralRepChart(result.sessions) : undefined;
+  const context = stale ? asOf : period;
+  const chartTitle = t('chart.title', { measure: t('entry.phReps') });
+  const anchors = { first: 'start', last: 'end', middle: 'middle' } as const;
+  return (
+    <Pressable
+      testID="bilateral-reps"
+      accessibilityRole="button"
+      accessibilityLabel={desc}
+      accessibilityState={{ expanded: detailVisible ?? expanded }}
+      onLongPress={edit}
+      onPress={onToggle}
+      disabled={!onToggle}
+      style={({ pressed }) => [
+        s.card,
+        fixed &&
+          frame && {
+            width: frame.width,
+            height: frame.height,
+            overflow: 'hidden',
+            padding: icon || column ? spacing.xxs : spacing.xs,
+          },
+        miniature && { gap: 2 },
+        pressed && { opacity: 0.8 },
+      ]}
+    >
+      {!icon ? (
+        <Text
+          numberOfLines={fixed ? (column ? 3 : 1) : undefined}
+          adjustsFontSizeToFit={fixed}
+          maxFontSizeMultiplier={fixed ? 1.1 : undefined}
+          style={[s.title, face, strip && s.compactTitle]}
+        >
+          {title}
+        </Text>
+      ) : null}
+      {!miniature ? (
+        <Text
+          numberOfLines={fixed ? (column ? 3 : 2) : undefined}
+          adjustsFontSizeToFit={fixed}
+          maxFontSizeMultiplier={fixed ? 1.1 : undefined}
+          style={s.sub}
+        >
+          {header}
+        </Text>
+      ) : null}
+      <View
+        style={[
+          s.content,
+          fixed && { flex: 1 },
+          column && { flexDirection: 'column' },
+        ]}
+      >
+        <View
+          style={[
+            s.sides,
+            column && { flexDirection: 'column', justifyContent: 'center' },
+          ]}
+        >
+          {sides.map(({ key, label, series }, index) => (
+            <View
+              key={key}
+              testID={'bilateral-reps-' + key}
+              style={[
+                s.side,
+                icon && s.iconSide,
+                index === 1 && (column ? s.dividerTop : s.dividerStart),
+              ]}
+            >
+              <Text
+                numberOfLines={1}
+                adjustsFontSizeToFit={fixed}
+                maxFontSizeMultiplier={fixed ? 1.1 : undefined}
+                style={[s.sub, miniature && s.tiny]}
+              >
+                {label}
+              </Text>
+              <Text
+                testID={'bilateral-reps-value-' + key}
+                numberOfLines={1}
+                adjustsFontSizeToFit={fixed}
+                maxFontSizeMultiplier={fixed ? 1.1 : undefined}
+                style={[
+                  s.value,
+                  face,
+                  miniature
+                    ? s.miniValue
+                    : small || column
+                      ? s.smallValue
+                      : undefined,
+                ]}
+              >
+                {number(series.value!)}
+              </Text>
+              {showTrend ? (
+                <Text
+                  testID={'bilateral-reps-trend-' + key}
+                  numberOfLines={fixed ? 2 : undefined}
+                  adjustsFontSizeToFit={fixed}
+                  maxFontSizeMultiplier={fixed ? 1.1 : undefined}
+                  style={[
+                    s.trend,
+                    {
+                      color:
+                        series.delta === undefined || series.delta === 0
+                          ? c.textSecondary
+                          : series.delta < 0
+                            ? c.dangerText
+                            : c.accentText,
+                    },
+                  ]}
+                >
+                  {trend(series)}
+                </Text>
+              ) : null}
+            </View>
+          ))}
+        </View>
+        {showArt ? <MetricArt spec={spec} size={artSize} /> : null}
+      </View>
+      <Text
+        numberOfLines={fixed ? (icon || column ? 2 : 1) : undefined}
+        adjustsFontSizeToFit={fixed}
+        maxFontSizeMultiplier={fixed ? 1.1 : undefined}
+        style={[s.sub, miniature && s.tiny]}
+      >
+        {context}
+      </Text>
+      {chart ? (
+        <View style={s.details} testID="bilateral-reps-chart">
+          <Text style={[s.title, face]}>{chartTitle}</Text>
+          <Text style={s.sub}>{header}</Text>
+          <View style={s.legend}>
+            {sides.map(({ key, label }) => (
+              <View key={key} style={s.legendItem}>
+                <Svg width={25} height={14} viewBox="0 0 25 14">
+                  <Line
+                    x1={1}
+                    y1={7}
+                    x2={24}
+                    y2={7}
+                    stroke={key === 'left' ? c.textPrimary : c.primary}
+                    strokeWidth={2}
+                    strokeDasharray={key === 'right' ? '4 3' : undefined}
+                  />
+                  <Circle
+                    cx={12}
+                    cy={7}
+                    r={3}
+                    stroke={key === 'left' ? c.textPrimary : c.primary}
+                    strokeWidth={1.5}
+                    fill={key === 'left' ? c.surface : c.primary}
+                  />
+                </Svg>
+                <Text style={s.sub}>{label}</Text>
+              </View>
+            ))}
+          </View>
+          <View style={{ direction: 'ltr' }}>
+            <Svg width="100%" height={170} viewBox="0 0 320 134">
+              {chart.ticks.map(({ value, y }) => (
+                <ViewForChartTick
+                  key={value}
+                  value={number(value)}
+                  y={y}
+                  separator={c.separator}
+                  ink={c.textSecondary}
+                />
+              ))}
+              {chart.labels.map(({ index, x, time }) => (
+                <SvgText
+                  key={index}
+                  x={x}
+                  y={122}
+                  fontSize={9}
+                  fill={c.textSecondary}
+                  textAnchor={
+                    index === 0
+                      ? anchors.first
+                      : index === result.sessions.length - 1
+                        ? anchors.last
+                        : anchors.middle
+                  }
+                >
+                  {date(time)}
+                </SvgText>
+              ))}
+              {sides.map(({ key }) =>
+                chart[key].map((path, index) => (
+                  <Polyline
+                    key={key + index}
+                    testID={'bilateral-line-' + key}
+                    points={path.map(({ x, y }) => x + ',' + y).join(' ')}
+                    fill="none"
+                    stroke={key === 'left' ? c.textPrimary : c.primary}
+                    strokeWidth={2}
+                    strokeDasharray={key === 'right' ? '5 4' : undefined}
+                  />
+                )),
+              )}
+              {sides.map(({ key }) =>
+                chart[key]
+                  .flat()
+                  .map(({ index, x, y }) => (
+                    <Circle
+                      key={key + index}
+                      testID={'bilateral-point-' + key}
+                      cx={x}
+                      cy={y}
+                      r={key === 'left' ? 4 : 2.7}
+                      stroke={key === 'left' ? c.textPrimary : c.primary}
+                      strokeWidth={1.4}
+                      fill={key === 'left' ? c.surface : c.primary}
+                    />
+                  )),
+              )}
+            </Svg>
+          </View>
+          {result.latestUnpaired !== undefined ? (
+            <Text style={s.sub}>
+              {date(result.latestUnpaired)} · {warning}
+            </Text>
+          ) : null}
+          {stale ? <Text style={s.sub}>{asOf}</Text> : null}
+        </View>
+      ) : null}
+    </Pressable>
+  );
+}
+
+function ViewForChartTick({
+  value,
+  y,
+  separator,
+  ink,
+}: {
+  value: string;
+  y: number;
+  separator: string;
+  ink: string;
+}) {
+  return (
+    <>
+      <Line x1={36} x2={306} y1={y} y2={y} stroke={separator} />
+      <SvgText x={30} y={y + 3} fontSize={10} textAnchor="end" fill={ink}>
+        {value}
+      </SvgText>
+    </>
+  );
+}
+
+const bilateralStyles = createThemedStyles((c) => ({
+  card: {
+    backgroundColor: c.surface,
+    borderRadius: radius.lg,
+    padding: spacing.sm,
+    gap: spacing.xxs,
+    flexGrow: 1,
+  },
+  title: { ...typography.headline, color: c.textPrimary },
+  compactTitle: { fontSize: 12, lineHeight: 16 },
+  sub: { ...typography.caption, color: c.textSecondary },
+  tiny: { fontSize: 10, lineHeight: 13 },
+  content: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    gap: spacing.xxs,
+  },
+  sides: {
+    flex: 1,
+    flexDirection: 'row',
+    alignItems: 'stretch',
+    justifyContent: 'space-between',
+    gap: spacing.xxs,
+  },
+  side: { flex: 1, minWidth: 0, justifyContent: 'center' },
+  iconSide: { alignItems: 'center' },
+  dividerStart: {
+    borderStartWidth: 1,
+    borderColor: c.separator,
+    paddingStart: spacing.xxs,
+  },
+  dividerTop: {
+    borderTopWidth: 1,
+    borderColor: c.separator,
+    paddingTop: spacing.xxs,
+  },
+  value: {
+    ...typography.title2,
+    color: c.textPrimary,
+    fontSize: 36,
+    lineHeight: 44,
+  },
+  smallValue: { fontSize: 25, lineHeight: 32 },
+  miniValue: { fontSize: 18, lineHeight: 24 },
+  trend: { ...typography.footnote, fontWeight: '600' },
+  details: { gap: spacing.xs, paddingTop: spacing.md },
+  legend: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.md },
+  legendItem: { flexDirection: 'row', alignItems: 'center', gap: spacing.xxs },
+}));
+
 const styles = createThemedStyles((c) => ({
   card: {
     backgroundColor: c.surface,
