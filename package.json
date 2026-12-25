@@ -16,7 +16,7 @@
     "typecheck": "tsc --noEmit",
     "lint": "eslint . --max-warnings=0",
     "format": "prettier --write .",
-    "format:check": "node -e \"(async()=>{const p=require('prettier'),fs=require('fs'),f='lib/local-backup.ts',s=await p.format(fs.readFileSync(f,'utf8'),{...(await p.resolveConfig(f)),filepath:f}),b=Buffer.from(s).toString('base64');for(let i=0;i<b.length;i+=2000)console.log('BACKUP_FORMAT_CHUNK_'+i+' '+b.slice(i,i+2000));})().catch(e=>{console.error(e);process.exit(1)})\" && prettier --check .",
+    "format:check": "prettier --check .",
     "test": "jest --runInBand",
     "test:watch": "jest --watch",
     "config:check": "node scripts/check-config.cjs && expo config --type public",

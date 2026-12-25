@@ -348,8 +348,7 @@ export async function restoreLocalBackup(
       // A successful journal deletion is the commit point, even if its promise rejected.
       if ((await storage.getItem(RESTORE_JOURNAL_KEY)) === null) {
         const actual = await readValues(storage);
-        if (LOCAL_DATA_KEYS.every((k) => actual[k] === values[k]))
-          return;
+        if (LOCAL_DATA_KEYS.every((k) => actual[k] === values[k])) return;
       }
       await recoverLocalRestore(storage);
       throw new AppError(
