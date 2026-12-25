@@ -1,7 +1,7 @@
 export default {
   'stats.sidePeaks': 'Màxim de repeticions per costat',
   'stats.unpairedReps':
-    'Algunes sèries no s\'han registrat per separat per costat.',
+    "Algunes sèries no s'han registrat per separat per costat.",
   'wrapped.asOf': 'A data de {{date}}',
   'wrapped.export': 'Exporta la targeta',
   'activity.title': 'Activitat per tipus',

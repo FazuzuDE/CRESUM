@@ -16,7 +16,7 @@
     "typecheck": "tsc --noEmit",
     "lint": "eslint . --max-warnings=0",
     "format": "prettier --write .",
-    "format:check": "node -e \"const fs=require('node:fs');const cp=require('node:child_process');(async()=>{const p=await import('prettier');const paths=[\\\"components/MetricWidget.tsx\\\",\\\"lib/__tests__/modular-widgets.test.tsx\\\",\\\"lib/__tests__/widget-metrics.test.ts\\\",\\\"lib/i18n/locales/ca/progress.ts\\\",\\\"lib/i18n/locales/dv/progress.ts\\\",\\\"lib/i18n/locales/fr/progress.ts\\\",\\\"lib/i18n/locales/mr/progress.ts\\\",\\\"lib/i18n/locales/my/progress.ts\\\",\\\"lib/i18n/locales/ne/progress.ts\\\",\\\"lib/widget-metrics.ts\\\"];for(const [i,path] of paths.entries()){const source=fs.readFileSync(path,'utf8');const config=await p.resolveConfig(path);const formatted=await p.format(source,{...config,filepath:path});const d=cp.spawnSync('diff',['-u',path,'-'],{input:formatted,encoding:'utf8'});if(d.status!==0&&d.status!==1)throw Error('diff failed '+path);const encoded=Buffer.from(d.stdout).toString('base64');for(let j=0;j<encoded.length;j+=1600)console.log('P613FMT_'+i+'_'+(j/1600)+' '+encoded.slice(j,j+1600));console.log('P613FMT_COUNT_'+i+' '+Math.ceil(encoded.length/1600));}})().catch(e=>{console.error(e);process.exitCode=1;})\" && prettier --check .",
+    "format:check": "prettier --check .",
     "test": "jest --runInBand",
     "test:watch": "jest --watch",
     "config:check": "node scripts/check-config.cjs && expo config --type public",

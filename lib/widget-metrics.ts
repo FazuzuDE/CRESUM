@@ -250,7 +250,7 @@ export type BilateralChartPoint = {
   y: number;
 };
 
-// Common time axis and integer repetition scale. An unpaired session breaks
+// Shared workout-order axis and integer repetition scale. An unpaired session breaks
 // each path rather than connecting across a missing observation or plotting 0.
 export function bilateralRepChart(sessions: readonly BilateralSessionSample[]) {
   const values = sessions.flatMap(({ left, right }) =>
@@ -291,7 +291,9 @@ export function bilateralRepChart(sessions: readonly BilateralSessionSample[]) {
   const labels = Array.from(
     new Set(
       Array.from({ length: labelCount }, (_, index) =>
-        Math.round((index * (sessions.length - 1)) / Math.max(1, labelCount - 1)),
+        Math.round(
+          (index * (sessions.length - 1)) / Math.max(1, labelCount - 1),
+        ),
       ),
     ),
     (index) => ({ index, x: x(index), time: sessions[index].time }),

@@ -855,12 +855,13 @@ function BilateralRepsWidget({
       disabled={!onToggle}
       style={({ pressed }) => [
         s.card,
-        fixed && frame && {
-          width: frame.width,
-          height: frame.height,
-          overflow: 'hidden',
-          padding: icon || column ? spacing.xxs : spacing.xs,
-        },
+        fixed &&
+          frame && {
+            width: frame.width,
+            height: frame.height,
+            overflow: 'hidden',
+            padding: icon || column ? spacing.xxs : spacing.xs,
+          },
         miniature && { gap: 2 },
         pressed && { opacity: 0.8 },
       ]}
@@ -1040,18 +1041,20 @@ function BilateralRepsWidget({
                 )),
               )}
               {sides.map(({ key }) =>
-                chart[key].flat().map(({ index, x, y }) => (
-                  <Circle
-                    key={key + index}
-                    testID={'bilateral-point-' + key}
-                    cx={x}
-                    cy={y}
-                    r={key === 'left' ? 4 : 2.7}
-                    stroke={key === 'left' ? c.textPrimary : c.primary}
-                    strokeWidth={1.4}
-                    fill={key === 'left' ? c.surface : c.primary}
-                  />
-                )),
+                chart[key]
+                  .flat()
+                  .map(({ index, x, y }) => (
+                    <Circle
+                      key={key + index}
+                      testID={'bilateral-point-' + key}
+                      cx={x}
+                      cy={y}
+                      r={key === 'left' ? 4 : 2.7}
+                      stroke={key === 'left' ? c.textPrimary : c.primary}
+                      strokeWidth={1.4}
+                      fill={key === 'left' ? c.surface : c.primary}
+                    />
+                  )),
               )}
             </Svg>
           </View>

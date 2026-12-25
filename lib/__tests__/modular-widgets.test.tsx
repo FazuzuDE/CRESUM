@@ -521,9 +521,13 @@ it.each([
       .find((node: any) => node.props.testID === 'bilateral-reps');
     expect(button).toBeDefined();
     expect(button.props.accessibilityLabel).toContain('Left · 8 · 0 · 0%');
-    expect(button.props.accessibilityLabel).toContain('Right · 10 · +4 · +66.7%');
+    expect(button.props.accessibilityLabel).toContain(
+      'Right · 10 · +4 · +66.7%',
+    );
     expect(button.props.accessibilityLabel).not.toContain('99');
-    expect(StyleSheet.flatten(button.props.style({ pressed: false }))).toMatchObject({
+    expect(
+      StyleSheet.flatten(button.props.style({ pressed: false })),
+    ).toMatchObject({
       width,
       height,
     });
@@ -553,13 +557,13 @@ it('opens one two-sided detail chart, with matching x coordinates and a real gap
     );
   });
   const lines = (side: string) =>
-    view.root.findAllByType(Polyline).filter(
-      (node: any) => node.props.testID === 'bilateral-line-' + side,
-    );
+    view.root
+      .findAllByType(Polyline)
+      .filter((node: any) => node.props.testID === 'bilateral-line-' + side);
   const points = (side: string) =>
-    view.root.findAllByType(Circle).filter(
-      (node: any) => node.props.testID === 'bilateral-point-' + side,
-    );
+    view.root
+      .findAllByType(Circle)
+      .filter((node: any) => node.props.testID === 'bilateral-point-' + side);
   expect(lines('left')).toHaveLength(2);
   expect(lines('right')).toHaveLength(2);
   expect(lines('right')[0].props.strokeDasharray).toBe('5 4');
@@ -569,9 +573,15 @@ it('opens one two-sided detail chart, with matching x coordinates and a real gap
   expect(points('left')).toHaveLength(2);
   expect(points('right')).toHaveLength(2);
   expect(points('right')[1].props.cy).toBeLessThan(points('right')[0].props.cy);
-  expect(view.root.findAllByType(Text).some(
-    (n: any) => JSON.stringify(n.props.children).includes('Some sets were not recorded separately by side.'),
-  )).toBe(true);
+  expect(
+    view.root
+      .findAllByType(Text)
+      .some((n: any) =>
+        JSON.stringify(n.props.children).includes(
+          'Some sets were not recorded separately by side.',
+        ),
+      ),
+  ).toBe(true);
   await act(async () => view.unmount());
 });
 
@@ -596,9 +606,15 @@ it('dates the last true paired result when a newer scalar session exists', async
   expect(button.props.accessibilityLabel).toContain('Right · 10');
   expect(button.props.accessibilityLabel).not.toContain('98');
   expect(button.props.accessibilityLabel).toContain('As of');
-  expect(view.root.findAllByType(Text).some(
-    (n: any) => typeof n.props.children === 'string' && n.props.children.startsWith('As of'),
-  )).toBe(true);
+  expect(
+    view.root
+      .findAllByType(Text)
+      .some(
+        (n: any) =>
+          typeof n.props.children === 'string' &&
+          n.props.children.startsWith('As of'),
+      ),
+  ).toBe(true);
   await act(async () => view.unmount());
 });
 
@@ -631,10 +647,12 @@ it('keeps scalar legacy widgets and their saved preference unchanged', async () 
       />,
     );
   });
-  expect(
-    view.root.findAllByProps({ testID: 'bilateral-reps' }),
-  ).toHaveLength(0);
-  expect(view.root.findAll(isPressable)[0].props.accessibilityLabel).toContain('9');
+  expect(view.root.findAllByProps({ testID: 'bilateral-reps' })).toHaveLength(
+    0,
+  );
+  expect(view.root.findAll(isPressable)[0].props.accessibilityLabel).toContain(
+    '9',
+  );
   await act(async () => view.unmount());
 });
 
@@ -677,10 +695,15 @@ it.each([
       .findAll(isPressable)
       .find((node: any) => node.props.testID === 'bilateral-reps');
     const t = createTranslator(locale);
-    const number = (n: number) => formatNumber(locale, n, { maximumFractionDigits: 0 });
+    const number = (n: number) =>
+      formatNumber(locale, n, { maximumFractionDigits: 0 });
     expect(button.props.accessibilityLabel).toContain(t('stats.sidePeaks'));
-    expect(button.props.accessibilityLabel).toContain(t('entry.phLeft') + ' · ' + number(8));
-    expect(button.props.accessibilityLabel).toContain(t('entry.phRight') + ' · ' + number(10));
+    expect(button.props.accessibilityLabel).toContain(
+      t('entry.phLeft') + ' · ' + number(8),
+    );
+    expect(button.props.accessibilityLabel).toContain(
+      t('entry.phRight') + ' · ' + number(10),
+    );
     expect(button.props.accessibilityLabel).toContain(t('stats.unpairedReps'));
     expect(
       view.root.findAllByProps({ testID: 'bilateral-reps-chart' }).length,

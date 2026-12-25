@@ -1,7 +1,7 @@
 export default {
   'stats.sidePeaks': 'Maximum de répétitions par côté',
   'stats.unpairedReps':
-    'Certaines séries n\'ont pas été enregistrées séparément par côté.',
+    "Certaines séries n'ont pas été enregistrées séparément par côté.",
   'wrapped.asOf': 'Au {{date}}',
   'wrapped.export': 'Exporter la carte',
   'activity.title': 'Activité par type',

@@ -211,7 +211,11 @@ it('keeps an unpaired day as a gap on both sides of the common timeline', () => 
   const legacy = bilateralWorkout(7, 99, 99);
   delete legacy.exercises[0].sets[0].otherSideReps;
   const newer = bilateralWorkout(1, 8, 10);
-  const result = projectBilateralReps([newer, legacy, older], bilateralSpec, now)!;
+  const result = projectBilateralReps(
+    [newer, legacy, older],
+    bilateralSpec,
+    now,
+  )!;
   expect(result.sessions).toEqual([
     {
       workoutId: older.id,
@@ -248,8 +252,14 @@ it('uses a common scale and breaks both lines at scalar-only sessions', () => {
   const c = bilateralWorkout(1, 8, 10);
   const projected = projectBilateralReps([c, b, a], bilateralSpec, now)!;
   const chart = bilateralRepChart(projected.sessions)!;
-  expect(chart.left.map((part) => part.map((p) => p.index))).toEqual([[0], [2]]);
-  expect(chart.right.map((part) => part.map((p) => p.index))).toEqual([[0], [2]]);
+  expect(chart.left.map((part) => part.map((p) => p.index))).toEqual([
+    [0],
+    [2],
+  ]);
+  expect(chart.right.map((part) => part.map((p) => p.index))).toEqual([
+    [0],
+    [2],
+  ]);
   expect(chart.left[0][0].x).toBe(chart.right[0][0].x);
   expect(chart.left[0][0].y).toBe(chart.left[1][0].y);
   expect(chart.right[1][0].y).toBeLessThan(chart.right[0][0].y);
@@ -258,7 +268,11 @@ it('uses a common scale and breaks both lines at scalar-only sessions', () => {
 });
 
 it('centers a single paired observation with finite chart coordinates', () => {
-  const projected = projectBilateralReps([bilateralWorkout(1, 8, 8)], bilateralSpec, now)!;
+  const projected = projectBilateralReps(
+    [bilateralWorkout(1, 8, 8)],
+    bilateralSpec,
+    now,
+  )!;
   const chart = bilateralRepChart(projected.sessions)!;
   expect(chart.left[0][0]).toEqual(chart.right[0][0]);
   expect(chart.left[0][0].x).toBe(171);
