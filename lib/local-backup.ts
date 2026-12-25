@@ -8,6 +8,16 @@ import { OnboardingRepository, ONBOARDING_KEY } from './onboarding-repository';
 import { ProgramRepository, PROGRAM_KEY } from './training-programs/repository';
 import { STATE_KEY, WorkoutRepository } from './workout-repository';
 import { defaultTemplates } from './workout-catalog';
+import {
+  CHAIN_KEY,
+  readPlateTemplates,
+  waitForChainWrites,
+} from './plate-chain';
+import {
+  LIBRARY_FAVORITES_KEY,
+  readFavorites,
+  waitForFavoriteWrites,
+} from './library-discovery';
 
 export const RESTORE_JOURNAL_KEY = 'cresum_restore_journal_v1';
 export const MAX_BACKUP_CHARACTERS = 10_000_000;
@@ -27,6 +37,7 @@ const documents = {
 } as const;
 export type PreparedBackup = {
   readonly text: string;
+  readonly includesLibrarySettings?: true;
   readonly summary: {
     createdAt: number;
     workouts: number;
@@ -66,6 +77,8 @@ function unique(ids: string[]) {
 async function validate(values: Values) {
   readCardioTimers(values[CARDIO_TIMERS_KEY]);
   readPersonalNotes(values[PERSONAL_NOTES_KEY]);
+  readPlateTemplates(values[CHAIN_KEY]);
+  readFavorites(values[LIBRARY_FAVORITES_KEY]);
   const reader = memory(values);
   const workouts = await new WorkoutRepository(reader).load();
   unique(workouts.templates.map((t) => t.id));
@@ -110,7 +123,8 @@ export async function parseLocalBackup(text: string): Promise<PreparedBackup> {
         envelope.version !== 2 &&
         envelope.version !== 3 &&
         envelope.version !== 4 &&
-        envelope.version !== 5) ||
+        envelope.version !== 5 &&
+        envelope.version !== 6) ||
       typeof envelope.createdAt !== 'number' ||
       !Number.isFinite(envelope.createdAt) ||
       envelope.createdAt < 0 ||
@@ -121,10 +135,14 @@ export async function parseLocalBackup(text: string): Promise<PreparedBackup> {
     const data = envelope.data;
     const hasCardio = Object.hasOwn(data, 'cardio');
     const hasNotes = Object.hasOwn(data, 'notes');
+    const includesLibrarySettings = envelope.version === 6;
     if (
       Object.keys(data).length !==
-        Object.keys(documents).length + Number(hasCardio) + Number(hasNotes) ||
-      hasNotes !== (envelope.version === 5) ||
+        Object.keys(documents).length +
+          Number(hasCardio) +
+          Number(hasNotes) +
+          (includesLibrarySettings ? 2 : 0) ||
+      (!includesLibrarySettings && hasNotes !== (envelope.version === 5)) ||
       (envelope.version < 3 && hasCardio) ||
       (envelope.version === 3 && !hasCardio) ||
       !object(data.workouts)
@@ -149,6 +167,19 @@ export async function parseLocalBackup(text: string): Promise<PreparedBackup> {
       if (!object(data.notes)) throw invalid();
       values[PERSONAL_NOTES_KEY] = JSON.stringify(data.notes);
     }
+    if (includesLibrarySettings) {
+      if (
+        !Object.hasOwn(data, 'plateChains') ||
+        !Object.hasOwn(data, 'favorites') ||
+        (data.plateChains !== null && !object(data.plateChains)) ||
+        (data.favorites !== null && !Array.isArray(data.favorites))
+      )
+        throw invalid();
+      values[CHAIN_KEY] =
+        data.plateChains === null ? null : JSON.stringify(data.plateChains);
+      values[LIBRARY_FAVORITES_KEY] =
+        data.favorites === null ? null : JSON.stringify(data.favorites);
+    }
     // A backup file is portable data, never authorization to replay a deletion.
     const restoredWorkouts = { ...data.workouts };
     delete restoredWorkouts.csvImportBatch;
@@ -162,6 +193,9 @@ export async function parseLocalBackup(text: string): Promise<PreparedBackup> {
       throw invalid();
     return {
       text,
+      ...(includesLibrarySettings
+        ? { includesLibrarySettings: true as const }
+        : {}),
       values,
       summary: {
         createdAt: envelope.createdAt,
@@ -184,6 +218,8 @@ export async function createLocalBackup(
       'backup_pending',
       'Finish local data recovery before exporting.',
     );
+  await waitForChainWrites();
+  await waitForFavoriteWrites();
   const values = await readValues(storage);
   const { workouts } = await validate(values);
   const data = Object.fromEntries(
@@ -205,24 +241,15 @@ export async function createLocalBackup(
   const notes = readPersonalNotes(values[PERSONAL_NOTES_KEY]);
   if (Object.keys(notes.exercise).length || Object.keys(notes.program).length)
     data.notes = { version: 1, ...notes };
+  data.plateChains =
+    values[CHAIN_KEY] === null ? null : JSON.parse(values[CHAIN_KEY]!);
+  data.favorites =
+    values[LIBRARY_FAVORITES_KEY] === null
+      ? null
+      : JSON.parse(values[LIBRARY_FAVORITES_KEY]!);
   const text = JSON.stringify({
     format: 'cresum-local-backup',
-    version: data.notes
-      ? 5
-      : workouts.schemaVersion === 2
-        ? 4
-        : cardio.size
-          ? 3
-          : workouts.templates.some((t) =>
-                t.plannedExercises?.some(
-                  (e) => e.exerciseGroup || e.plannedSets,
-                ),
-              ) ||
-              [workouts.activeWorkout, ...workouts.history].some((w) =>
-                w?.exercises.some((e) => e.exerciseGroup),
-              )
-            ? 2
-            : 1,
+    version: 6,
     createdAt: now,
     data,
   });
@@ -293,7 +320,18 @@ export async function restoreLocalBackup(
         'Finish local data recovery before restoring.',
       );
     const checked = await parseLocalBackup(prepared.text);
+    await waitForChainWrites();
+    await waitForFavoriteWrites();
     const before = await readValues(storage);
+    // Older files never contained these libraries. Do not erase current
+    // user-created values merely because an old archive cannot restore them.
+    const values = checked.includesLibrarySettings
+      ? checked.values
+      : {
+          ...checked.values,
+          [CHAIN_KEY]: before[CHAIN_KEY],
+          [LIBRARY_FAVORITES_KEY]: before[LIBRARY_FAVORITES_KEY],
+        };
     if ((await new WorkoutRepository(memory(before)).load()).activeWorkout)
       throw new AppError(
         'backup_active',
@@ -304,14 +342,13 @@ export async function restoreLocalBackup(
       await storage.setItem(RESTORE_JOURNAL_KEY, journal);
       if ((await storage.getItem(RESTORE_JOURNAL_KEY)) !== journal)
         throw Error('Journal could not be verified.');
-      await writeValues(storage, checked.values);
+      await writeValues(storage, values);
       await clearJournal(storage);
     } catch {
       // A successful journal deletion is the commit point, even if its promise rejected.
       if ((await storage.getItem(RESTORE_JOURNAL_KEY)) === null) {
         const actual = await readValues(storage);
-        if (LOCAL_DATA_KEYS.every((k) => actual[k] === checked.values[k]))
-          return;
+        if (LOCAL_DATA_KEYS.every((k) => actual[k] === values[k])) return;
       }
       await recoverLocalRestore(storage);
       throw new AppError(

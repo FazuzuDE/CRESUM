@@ -23,6 +23,17 @@ import { LANGUAGE_PREFERENCE_KEY } from '../i18n/preference-store';
 import { duplicateTemplate } from '../workout-templates';
 import { importBackupHistory, previewHistoryImport } from '../history-import';
 import { volume } from '../workout-metrics';
+import {
+  CHAIN_KEY,
+  readPlateBook,
+  templateKey,
+  writePlateBook,
+} from '../plate-chain';
+import {
+  LIBRARY_FAVORITES_KEY,
+  queueFavoriteWrite,
+  readFavorites,
+} from '../library-discovery';
 const now = 100000;
 
 it('preserves both recorded time zones through backup restore and history import', async () => {
@@ -164,6 +175,12 @@ function storage() {
     },
   };
 }
+function legacyBackup(text: string, version: 1 | 3 | 4 | 5) {
+  const envelope = JSON.parse(text);
+  delete envelope.data.plateChains;
+  delete envelope.data.favorites;
+  return JSON.stringify({ ...envelope, version });
+}
 it('exports and restores local cardio timers and clears them when restoring an older backup', async () => {
   const source = storage();
   const cardio = {
@@ -173,15 +190,20 @@ it('exports and restores local cardio timers and clears them when restoring an o
   };
   await source.setItem(CARDIO_TIMERS_KEY, JSON.stringify({ session: cardio }));
   const backup = await createLocalBackup(source, now);
-  expect(JSON.parse(backup).version).toBe(3);
+  expect(JSON.parse(backup).version).toBe(6);
   const target = storage();
-  await restoreLocalBackup(target, await parseLocalBackup(backup));
+  await restoreLocalBackup(
+    target,
+    await parseLocalBackup(legacyBackup(backup, 3)),
+  );
   expect(
     readCardioTimers(await target.getItem(CARDIO_TIMERS_KEY)).get('session'),
   ).toEqual(cardio);
   await restoreLocalBackup(
     target,
-    await parseLocalBackup(await createLocalBackup(storage(), now)),
+    await parseLocalBackup(
+      legacyBackup(await createLocalBackup(storage(), now), 1),
+    ),
   );
   expect(await target.getItem(CARDIO_TIMERS_KEY)).toBeNull();
 });
@@ -566,7 +588,9 @@ it('round-trips a shared plan origin and authored targets without credentials', 
 
 it('preserves personal notes in a full backup and restores older backups without notes', async () => {
   const source = storage();
-  const legacy = await parseLocalBackup(await createLocalBackup(source, now));
+  const legacy = await parseLocalBackup(
+    legacyBackup(await createLocalBackup(source, now), 1),
+  );
   const repository = new PersonalNotesRepository(source);
   const exercise = { text: 'Keep *both* feet planted' };
   const program = {
@@ -579,7 +603,7 @@ it('preserves personal notes in a full backup and restores older backups without
   ]);
 
   const text = await createLocalBackup(source, now);
-  expect(JSON.parse(text).version).toBe(5);
+  expect(JSON.parse(text).version).toBe(6);
   const prepared = await parseLocalBackup(text);
   const target = storage();
   await restoreLocalBackup(target, prepared);
@@ -594,6 +618,13 @@ it('preserves personal notes in a full backup and restores older backups without
 
   await restoreLocalBackup(target, legacy);
   expect(target.values.has(PERSONAL_NOTES_KEY)).toBe(false);
+  await restoreLocalBackup(
+    target,
+    await parseLocalBackup(legacyBackup(text, 5)),
+  );
+  expect(
+    await new PersonalNotesRepository(target).load('program', 'program-1'),
+  ).toEqual(program);
 });
 
 it('round trips a realistic synthetic training history and reimports it without duplicates', async () => {
@@ -655,6 +686,8 @@ it('round trips a realistic synthetic training history and reimports it without 
   const archived = await createLocalBackup(source, Date.UTC(2026, 11, 25));
   const prepared = await parseLocalBackup(archived);
   expect(prepared.summary.workouts).toBe(trainingDays);
+  const oldSchemaTwo = await parseLocalBackup(legacyBackup(archived, 4));
+  expect(oldSchemaTwo.summary.workouts).toBe(trainingDays);
   const target = storage();
   await restoreLocalBackup(target, prepared);
   const restored = await new WorkoutRepository(target).load();
@@ -679,4 +712,207 @@ it('round trips a realistic synthetic training history and reimports it without 
   });
   expect(await importBackupHistory(imported, prepared)).toBe(0);
   expect(await importing.load()).toEqual(firstImport);
+});
+
+it('preserves selected plate scales and favorites in a full portable backup', async () => {
+  const source = storage();
+  const key = templateKey('lat-pulldown', 'kg');
+  const lbKey = templateKey('lat-pulldown', 'lb');
+  await writePlateBook(source, key, {
+    type: 'save',
+    item: {
+      name: 'Stack A',
+      recipe: {
+        kind: 'manual',
+        marks: [900, 1400, 1800, 2600],
+        extra: 50,
+      },
+    },
+  });
+  await writePlateBook(source, key, {
+    type: 'save',
+    item: {
+      name: 'Stack B',
+      recipe: {
+        kind: 'steps',
+        ranges: [{ low: 500, high: 2500, steps: [500, 300] }],
+        extra: 0,
+      },
+    },
+  });
+  await writePlateBook(source, key, { type: 'select', index: 1 });
+  await writePlateBook(source, lbKey, {
+    type: 'save',
+    item: {
+      name: 'Pounds',
+      recipe: { kind: 'manual', marks: [1000, 2000, 3000], extra: 0 },
+    },
+  });
+  await source.setItem(
+    LIBRARY_FAVORITES_KEY,
+    JSON.stringify(['lat-pulldown', 'leg-press']),
+  );
+  const workout = startWorkout(defaultTemplates[0], exerciseLibrary, now);
+  Object.assign(workout.exercises[0].sets[0], {
+    weight: '40',
+    reps: '10',
+    completedAt: now + 30_000,
+  });
+  await new WorkoutRepository(source).save({
+    ...emptyWorkoutState(),
+    history: [finishWorkout(workout, now + 60_000)],
+  });
+  const before = new Map(source.values);
+  const text = await createLocalBackup(source, now);
+  expect(JSON.parse(text).version).toBe(6);
+  const target = storage();
+  await restoreLocalBackup(target, await parseLocalBackup(text));
+  expect(await readPlateBook(target, key)).toEqual(
+    await readPlateBook(source, key),
+  );
+  expect(await readPlateBook(target, lbKey)).toEqual(
+    await readPlateBook(source, lbKey),
+  );
+  expect(readFavorites(await target.getItem(LIBRARY_FAVORITES_KEY))).toEqual([
+    'lat-pulldown',
+    'leg-press',
+  ]);
+  expect(source.values).toEqual(before);
+
+  const historyOnly = storage();
+  await writePlateBook(historyOnly, key, {
+    type: 'save',
+    item: {
+      name: 'Local scale',
+      recipe: { kind: 'manual', marks: [1000, 2000], extra: 0 },
+    },
+  });
+  await historyOnly.setItem(
+    LIBRARY_FAVORITES_KEY,
+    JSON.stringify(['barbell-bench-press']),
+  );
+  expect(
+    await importBackupHistory(historyOnly, await parseLocalBackup(text)),
+  ).toBe(1);
+  expect((await readPlateBook(historyOnly, key)).items[0].name).toBe(
+    'Local scale',
+  );
+  expect(
+    readFavorites(await historyOnly.getItem(LIBRARY_FAVORITES_KEY)),
+  ).toEqual(['barbell-bench-press']);
+
+  const old = legacyBackup(await createLocalBackup(storage(), now), 1);
+  await restoreLocalBackup(target, await parseLocalBackup(old));
+  expect(await target.getItem(CHAIN_KEY)).toBe(await source.getItem(CHAIN_KEY));
+  expect(await target.getItem(LIBRARY_FAVORITES_KEY)).toBe(
+    await source.getItem(LIBRARY_FAVORITES_KEY),
+  );
+
+  const empty = await createLocalBackup(storage(), now);
+  await restoreLocalBackup(target, await parseLocalBackup(empty));
+  expect(await target.getItem(CHAIN_KEY)).toBeNull();
+  expect(await target.getItem(LIBRARY_FAVORITES_KEY)).toBeNull();
+});
+
+it('rejects invalid or incomplete version-six library documents before restoring', async () => {
+  const source = storage();
+  const original = JSON.parse(await createLocalBackup(source, now));
+  const invalidCases = [
+    { ...original.data, favorites: ['leg-press', 7] },
+    { ...original.data, plateChains: { invalid: [2000, 1000] } },
+    { ...original.data, favorites: undefined },
+    { ...original.data, plateChains: undefined },
+    { ...original.data, unexpected: {} },
+  ];
+  for (const data of invalidCases) {
+    await expect(
+      parseLocalBackup(JSON.stringify({ ...original, data })),
+    ).rejects.toThrow();
+  }
+  expect(source.values.has(RESTORE_JOURNAL_KEY)).toBe(false);
+});
+
+it('takes the backup snapshot after pending plate and favorite writes settle', async () => {
+  const source = storage();
+  const key = templateKey('lat-pulldown', 'kg');
+  let release!: () => void;
+  const blocked = new Promise<void>((resolve) => {
+    release = resolve;
+  });
+  let entered!: () => void;
+  const arrived = new Promise<void>((resolve) => {
+    entered = resolve;
+  });
+  const put = source.setItem;
+  source.setItem = async (storageKey, value) => {
+    if (storageKey === CHAIN_KEY) {
+      entered();
+      await blocked;
+    }
+    await put(storageKey, value);
+  };
+  const chainWrite = writePlateBook(source, key, {
+    type: 'save',
+    item: {
+      name: 'Stack',
+      recipe: { kind: 'manual', marks: [1000, 2000], extra: 0 },
+    },
+  });
+  const favoriteWrite = queueFavoriteWrite(async () => {
+    await blocked;
+    await source.setItem(LIBRARY_FAVORITES_KEY, JSON.stringify(['leg-press']));
+  });
+  await arrived;
+  const read = source.getItem;
+  let snapshotStarted = false;
+  source.getItem = async (storageKey) => {
+    if (storageKey === STATE_KEY) snapshotStarted = true;
+    return read(storageKey);
+  };
+  const backup = createLocalBackup(source, now);
+  await Promise.resolve();
+  await Promise.resolve();
+  const startedBeforeWritesSettled = snapshotStarted;
+  release();
+  await Promise.all([chainWrite, favoriteWrite]);
+  expect(startedBeforeWritesSettled).toBe(false);
+  const target = storage();
+  await restoreLocalBackup(target, await parseLocalBackup(await backup));
+  expect(await readPlateBook(target, key)).toEqual(
+    await readPlateBook(source, key),
+  );
+  expect(readFavorites(await target.getItem(LIBRARY_FAVORITES_KEY))).toEqual([
+    'leg-press',
+  ]);
+});
+
+it('rolls back both previous libraries if restoring one of their documents fails', async () => {
+  const key = templateKey('lat-pulldown', 'kg');
+  const source = storage();
+  const target = storage();
+  for (const [device, marks, exerciseId] of [
+    [source, [1000, 2000], 'lat-pulldown'],
+    [target, [900, 1400], 'leg-press'],
+  ] as const) {
+    await writePlateBook(device, key, {
+      type: 'save',
+      item: { name: 'Stack', recipe: { kind: 'manual', marks, extra: 0 } },
+    });
+    await device.setItem(LIBRARY_FAVORITES_KEY, JSON.stringify([exerciseId]));
+  }
+  const before = new Map(target.values);
+  const prepared = await parseLocalBackup(await createLocalBackup(source, now));
+  const put = target.setItem;
+  let failed = false;
+  target.setItem = async (storageKey, value) => {
+    if (storageKey === LIBRARY_FAVORITES_KEY && !failed) {
+      failed = true;
+      throw Error('disk');
+    }
+    await put(storageKey, value);
+  };
+  await expect(restoreLocalBackup(target, prepared)).rejects.toThrow(
+    'restored',
+  );
+  expect(target.values).toEqual(before);
 });

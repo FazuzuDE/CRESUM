@@ -292,3 +292,16 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   exercise verified backup, restore and repeat import with 240 synthetic
   training sessions. Exact candidate CI is pending. No new dependencies,
   native integration or store enrollment; physical gates remain open.
+
+## 2026-12-25 — Portable equipment settings
+
+- [PR #608](https://github.com/FazuzuDE/CRESUM/pull/608) merged as
+  `a1874fad3b693002a1fe24a670ed3ff7846ffdad` (0.6.08). Exact
+  [PR CI 51720150802](https://github.com/FazuzuDE/CRESUM/actions/runs/51720150802)
+  and [develop CI 51722451849](https://github.com/FazuzuDE/CRESUM/actions/runs/51722451849)
+  passed all 13 mandatory jobs on the first attempt.
+- C20-07: fix full-backup omission of saved plate scales and favorites.
+  Explicit version-six archive fields; legacy restore preserves the two
+  local documents. Validate readback, rollback and import isolation. No
+  workout-state schema, UI, native dependency or CI gate change.
+  Exact candidate CI and physical acceptance remain pending.

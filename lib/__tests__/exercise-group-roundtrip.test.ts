@@ -157,7 +157,11 @@ it('uses a new backup envelope for grouped data so an old reader cannot silently
     },
   };
   const backup = await createLocalBackup(storage, 300);
-  expect(JSON.parse(backup).version).toBe(2);
+  const envelope = JSON.parse(backup);
+  expect(envelope.version).toBe(6);
+  delete envelope.data.plateChains;
+  delete envelope.data.favorites;
+  const legacy = JSON.stringify({ ...envelope, version: 2 });
   const target = new Map<string, string>();
   const destination = {
     getItem: async (k: string) => target.get(k) ?? null,
@@ -169,6 +173,11 @@ it('uses a new backup envelope for grouped data so an old reader cannot silently
     },
   };
   await restoreLocalBackup(destination, await parseLocalBackup(backup));
+  expect(
+    (await new WorkoutRepository(destination).load()).templates[0]
+      .plannedExercises,
+  ).toEqual(template().plannedExercises);
+  await restoreLocalBackup(destination, await parseLocalBackup(legacy));
   expect(
     (await new WorkoutRepository(destination).load()).templates[0]
       .plannedExercises,

@@ -93,3 +93,12 @@ bilateral repetitions, skipped exercises, history volume, verified restore
 and repeat import without duplicates. The candidate requires exact CI;
 no health or Garmin adapter, real-device acceptance or store release is
 established by these changes.
+
+### C20-07 — portable equipment settings
+
+The full-backup archive previously omitted saved plate chains and exercise
+favorites even though restore removed their local keys. Extend the portable
+format to version six, validate both documents and preserve existing local
+values when restoring older archives that never captured these settings.
+The current snapshot replaces both documents, with explicit null clearing an
+absent library. Retain the prior data rollback and history-only import scope.
