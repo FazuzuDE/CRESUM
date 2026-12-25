@@ -28,7 +28,7 @@ export function PersonalNotes({ scope, id }: NoteProps) {
     <GlassCard>
       {open ? (
         <NoteEditor
-          key={`${scope}:${id}`}
+          key={JSON.stringify([scope, id])}
           scope={scope}
           id={id}
           close={() => setOpen(false)}
