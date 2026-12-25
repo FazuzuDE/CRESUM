@@ -25,6 +25,7 @@ import {
   finishWorkout,
 } from '../workout-engine';
 import { defaultTemplates, exerciseLibrary } from '../workout-catalog';
+import { cardioExerciseIds } from '../cardio-timer';
 import { WorkoutRepository, type KeyValueStorage } from '../workout-repository';
 
 it('confirms a repeat only on the current draft and persists an undo without touching recorded sets', async () => {
@@ -196,6 +197,73 @@ it('finds the same completed set ordinal in the newest finished matching session
   ).toBeUndefined();
 });
 
+it('does not let a skipped exercise hide the last recorded result', () => {
+  const first = startWorkout(defaultTemplates[0], exerciseLibrary, 1000);
+  first.exercises[0].sets[0] = {
+    id: 'recorded',
+    weight: '60',
+    reps: '8',
+    completedAt: 1900,
+  };
+
+  const previous = finishWorkout(first, 2000);
+  const exercise = previous.exercises[0];
+
+  const second = startWorkout(defaultTemplates[0], exerciseLibrary, 3000);
+  second.exercises[1].sets[0] = {
+    id: 'other-recorded',
+    weight: '20',
+    reps: '10',
+    completedAt: 3900,
+  };
+  const skipped = finishWorkout(second, 4000);
+  const id = exercise.libraryId;
+  expect(previousExerciseSource([skipped, previous], id)?.workout).toBe(
+    previous,
+  );
+  expect(previousEntry([skipped, previous], id, 0)).toBe(exercise.sets[0]);
+  expect(previousEntry([skipped, previous], id, 1)).toBeUndefined();
+  expect(previousExerciseSource([skipped], id)).toBeUndefined();
+
+  const duplicate = {
+    ...exercise,
+    id: 'repeated-exercise',
+    sets: exercise.sets.map((set) =>
+      set.completedAt === undefined ? set : { ...set, completedAt: 3900 },
+    ),
+  };
+  const repeated = {
+    ...skipped,
+    exercises: [...skipped.exercises, duplicate],
+  };
+  expect(previousExerciseSource([repeated, previous], id)?.exercise).toBe(
+    duplicate,
+  );
+});
+
+it('keeps elapsed cardio eligible but ignores an unused cardio timer', () => {
+  const id = Object.values(cardioExerciseIds)[0];
+  const template = { id: 'cardio', name: 'Cardio', exerciseIds: [id] };
+  const performed = startWorkout(template, exerciseLibrary, 1000);
+  performed.exercises[0].cardio!.elapsedMs = 1000;
+  const previous = finishWorkout(performed, 2000);
+  const skipped = startWorkout(
+    { ...template, exerciseIds: [id, 'barbell-bench-press'] },
+    exerciseLibrary,
+    3000,
+  );
+  skipped.exercises[1].sets[0] = {
+    id: 'recorded',
+    weight: '40',
+    reps: '8',
+    completedAt: 3900,
+  };
+  const recent = finishWorkout(skipped, 4000);
+  expect(previousExerciseSource([recent, previous], id)?.workout).toBe(
+    previous,
+  );
+});
+
 it('applies both repetition counts only to confirmed incomplete sets', () => {
   const session = startWorkout(defaultTemplates[0], exerciseLibrary, 1000);
   session.restEndsAt = 8000;
@@ -241,10 +309,16 @@ it('resolves region independently of language and converts pounds to exact kilog
 
 it('keeps the newest eligible exercise and the first match on ties without reordering history', () => {
   const active = startWorkout(defaultTemplates[0], exerciseLibrary, 6000);
-  const sample = (end: number) => ({
-    ...startWorkout(defaultTemplates[0], exerciseLibrary, 1000),
-    finishedAt: end,
-  });
+  const sample = (end: number) => {
+    const workout = startWorkout(defaultTemplates[0], exerciseLibrary, 1000);
+    workout.exercises[0].sets[0] = {
+      id: 'recorded',
+      weight: '40',
+      reps: '8',
+      completedAt: end,
+    };
+    return { ...workout, finishedAt: end };
+  };
   const first = sample(4000);
   const id = first.exercises[0].libraryId;
   const noMatch = { ...sample(5500), exercises: [] };

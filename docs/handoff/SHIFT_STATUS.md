@@ -268,3 +268,15 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   regressions for invalid links, cancellation, persisted explicit HTTPS
   video URLs, opening only on user action, and a failed native open followed
   by retry. Existing note storage and appearance remain unchanged.
+
+## 2026-12-25 — Previous recorded exercise result
+
+- [PR #606](https://github.com/FazuzuDE/CRESUM/pull/606) merged as
+  `fd10a49ed9645c7cf912cb261dc0d7a9f51b3d62` (0.6.06). Exact
+  [PR CI 51708678086](https://github.com/FazuzuDE/CRESUM/actions/runs/51708678086)
+  and [develop CI 51711228567](https://github.com/FazuzuDE/CRESUM/actions/runs/51711228567)
+  passed all 13 mandatory jobs after a technical key-expression correction.
+- C20-04: select the newest finished session with recorded results for the
+  matching exercise, not a skipped planned row. Preserve recorded set
+  ordinal, cutoff, first eligible tie, and cardio with elapsed time. Do not
+  fill missing set ordinals from older sessions. Full exact-head CI required.
