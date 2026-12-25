@@ -47,6 +47,7 @@ import { RawSetKeypad } from './RawSetKeypad';
 import * as Haptics from 'expo-haptics';
 import { AppPicker } from './AppPicker';
 import { AppButton } from './AppButton';
+import { useRawFace } from './RawPerformance';
 import { SegmentedControl } from './SegmentedControl';
 import { QuickSetEditor } from './QuickSetEditor';
 import type { QuickSetChange } from '@/lib/quick-set-entry';
@@ -221,6 +222,7 @@ export function SetEntrySheet({
   const compact = bilateral || width < 375 || fontScale > 1.2;
   const compactPlan = !!planHost && rawRuler && !compact && height >= 700;
   const showDetails = !compactPlan || showPlanDetails;
+  const compactFace = useRawFace(compactPlan);
   const planTitle =
     setType === 'warmup' && planWarmNumber !== undefined
       ? [t('setPlan.warm'), formatNumber(locale, planWarmNumber)].join(' ')
@@ -504,7 +506,10 @@ export function SetEntrySheet({
   const panelBehavior = Platform.OS === 'ios' ? 'padding' : 'height';
   const entryTitle = (
     <View style={[s.titleRow, compactPlan && s.compactTitleRow]}>
-      <Text accessibilityRole="header" style={s.title}>
+      <Text
+        accessibilityRole="header"
+        style={[s.title, compactPlan && s.compactTitle, compactFace]}
+      >
         {compactPlan ? planTitle : t('entry.title', { index: setNumber })}
       </Text>
       {compactPlan ? (
@@ -660,6 +665,7 @@ export function SetEntrySheet({
             >
               <AppPicker
                 flexible
+                inline={compactPlan}
                 emphasized={rawRuler}
                 columns={displayColumns.slice(pickerOffset)}
                 selected={selected.slice(pickerOffset)}
@@ -960,6 +966,7 @@ export function SetEntrySheet({
         ) : null}
         <AppButton
           paired={rawRuler}
+          confirmMark={compactPlan}
           accessibilityLabel={t('entry.saveValues')}
           title={
             rawRuler
@@ -1164,6 +1171,7 @@ const useStyles = createThemedStyles((colors) => ({
     gap: spacing.sm,
   },
   title: { ...typography.title2, color: colors.textPrimary, flex: 1 },
+  compactTitle: { ...typography.title1 },
   cancel: { minHeight: 44, justifyContent: 'center', flexShrink: 1 },
   link: { ...typography.body, color: colors.primary, maxWidth: '100%' },
   previous: { ...typography.subheadline, color: colors.textSecondary },

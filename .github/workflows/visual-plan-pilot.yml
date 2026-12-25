@@ -45,7 +45,7 @@ jobs:
           const fs = require('node:fs');
           const cp = require('node:child_process');
           const assert = require('node:assert/strict');
-          const paths = ["components/RawSetPlan.tsx","components/PreWorkoutPlan.tsx","components/Workout.tsx","components/SetEntrySheet.tsx","components/PlateChainSheet.tsx","scripts/visual-web-capture.cjs","lib/__tests__/raw-set-plan.test.tsx","lib/__tests__/set-entry-screen.test.tsx","lib/__tests__/workout-screen.test.tsx"];
+          const paths = ["components/RawSetPlan.tsx","components/PreWorkoutPlan.tsx","components/Workout.tsx","components/SetEntrySheet.tsx","components/PlateChainSheet.tsx","scripts/visual-web-capture.cjs","lib/__tests__/raw-set-plan.test.tsx","lib/__tests__/set-entry-screen.test.tsx","lib/__tests__/workout-screen.test.tsx","components/AppButton.tsx"];
           const cli = require('node:path').join(require('node:path').dirname(require.resolve('prettier/package.json')), 'bin/prettier.cjs');
           for (const [i, path] of paths.entries()) {
             const formatted = cp.execFileSync(process.execPath, [cli, path], {maxBuffer: 1024 * 1024});
@@ -69,7 +69,7 @@ jobs:
           node - <<'NODE'
           const fs = require('node:fs');
           const assert = require('node:assert/strict');
-          const paths = ['v11-edit-set-raw-ru.png', 'candidate.json', 'report.json', 'repeat/v11-edit-set-raw-ru.png', 'repeat/candidate.json', 'failure.png', 'repeat/failure.png'];
+          const paths = ['v11-edit-set-raw-ru.png', 'candidate.json', 'report.json', 'repeat/v11-edit-set-raw-ru.png', 'repeat/candidate.json', 'failure.png', 'repeat/failure.png', 'narrow/narrow.png', 'narrow/failure.png'];
           for (const [index, path] of paths.entries()) {
             const file = '.tools/visual-web-capture/' + path;
             if (!fs.existsSync(file)) continue;

@@ -138,11 +138,16 @@ async function main() {
     const origin = 'http://127.0.0.1:' + server.address().port;
     browser = await chromium.launch({ headless: true });
     const captures = [];
-    for (let attempt = 0; attempt < 2; attempt++) {
-      const captureDir = attempt === 0 ? out : path.join(out, 'repeat');
+    let narrowReachability = false;
+    for (let attempt = 0; attempt < 3; attempt++) {
+      const narrow = attempt === 2;
+      const captureDir =
+        attempt === 0 ? out : path.join(out, narrow ? 'narrow' : 'repeat');
       if (attempt) fs.mkdirSync(captureDir);
       const context = await browser.newContext({
-        viewport: { width: 398, height: 918 },
+        viewport: narrow
+          ? { width: 374, height: 700 }
+          : { width: 398, height: 918 },
         deviceScaleFactor: 1,
         locale: 'ru-RU',
         timezoneId: 'UTC',
@@ -206,6 +211,49 @@ async function main() {
         await page
           .getByRole('button', { name: /^1 Разминка 18 .+ × 8$/ })
           .click();
+        if (narrow) {
+          const plan = page.getByTestId('raw-plan-content');
+          const panel = page.getByTestId('raw-plan-entry-panel');
+          await panel.waitFor({ state: 'visible' });
+          assert.equal(await plan.getAttribute('aria-hidden'), 'true');
+          const save = page.getByRole('button', {
+            name: catalog['entry.saveValues'],
+            exact: true,
+          });
+          const cancel = page.getByRole('button', {
+            name: catalog['entry.cancelLabel'],
+            exact: true,
+          });
+          const keypad = page.getByRole('button', {
+            name: catalog['entry.useKeypad'],
+            exact: true,
+          });
+          assert.ok(await save.isEnabled());
+          await keypad.click();
+          await page
+            .getByRole('button', { name: catalog['stack.ruler'], exact: true })
+            .click();
+          await page.screenshot({
+            path: path.join(captureDir, 'narrow.png'),
+            animations: 'disabled',
+            caret: 'hide',
+            scale: 'css',
+          });
+          assert.equal(
+            await page.evaluate(
+              () => document.body.scrollWidth <= innerWidth + 1,
+            ),
+            true,
+          );
+          await cancel.click();
+          await page
+            .getByRole('button', { name: /^1 Разминка 18 .+ × 8$/ })
+            .waitFor({ state: 'visible' });
+          assert.notEqual(await plan.getAttribute('aria-hidden'), 'true');
+          assert.deepEqual(failures, []);
+          narrowReachability = true;
+          continue;
+        }
         await page
           .getByRole('heading', { name: 'Разминка 1', exact: true })
           .waitFor({ state: 'visible' });
@@ -318,27 +366,33 @@ async function main() {
                 ),
               );
               const repBox = rect(reps);
-              const repCenters = reps
-                ? [...reps.querySelectorAll('*')]
-                    .filter(
-                      (element) =>
-                        !element.children.length &&
-                        element.textContent.trim() === '8',
-                    )
-                    .map(rect)
-                    .filter(visible)
-                    .map((box) => box.y + box.height / 2)
-                : [];
+              const centersFor = (value) =>
+                reps
+                  ? [...reps.querySelectorAll('*')]
+                      .filter(
+                        (element) =>
+                          !element.children.length &&
+                          element.textContent.trim() === value,
+                      )
+                      .map(rect)
+                      .filter(visible)
+                      .map((box) => box.y + box.height / 2)
+                      .filter(
+                        (center) =>
+                          repBox && center >= repBox.y && center <= repBox.bottom,
+                      )
+                  : [];
+              const repCenters = centersFor('8');
+              const beforeCenters = centersFor('7');
+              const afterCenters = centersFor('9');
               const repsPass = Boolean(
                 visible(band) &&
                 visible(repBox) &&
                 repCenters.some(
-                  (center) =>
-                    center >= band.y - 2 &&
-                    center <= band.bottom + 2 &&
-                    center >= repBox.y &&
-                    center <= repBox.bottom,
-                ),
+                  (center) => center >= band.y - 2 && center <= band.bottom + 2,
+                ) &&
+                beforeCenters.some((center) => center < band.y) &&
+                afterCenters.some((center) => center > band.bottom),
               );
               return {
                 ruler: {
@@ -352,6 +406,8 @@ async function main() {
                 reps: {
                   value: '8',
                   centers: repCenters,
+                  beforeCenters,
+                  afterCenters,
                   band: band ? { top: band.y, bottom: band.bottom } : null,
                   pass: repsPass,
                 },
@@ -612,6 +668,7 @@ async function main() {
           drift,
           geometry: { first: a.geometry, second: b.geometry },
           geometryPass: a.geometry.pass && b.geometry.pass,
+          narrowReachability,
         },
         null,
         2,
@@ -623,6 +680,11 @@ async function main() {
     assert.ok(
       a.geometry.pass && b.geometry.pass,
       'Ruler/repetitions geometry mismatch; inspect both saved candidate screenshots and report.',
+    );
+    assert.ok(drift.pass, 'Repeat capture differs; inspect both images.');
+    assert.ok(
+      narrowReachability,
+      'Narrow fallback controls must remain reachable.',
     );
   } finally {
     if (browser) await browser.close();

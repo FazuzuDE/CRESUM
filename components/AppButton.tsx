@@ -16,6 +16,7 @@ import { spacing, typography } from '@/lib/theme';
 export function AppButton({
   title,
   forward = false,
+  confirmMark = false,
   prominent = false,
   paired = false,
   accessibilityLabel,
@@ -38,6 +39,7 @@ export function AppButton({
 }: {
   title: string;
   forward?: boolean;
+  confirmMark?: boolean;
   prominent?: boolean;
   paired?: boolean;
   accessibilityLabel?: string;
@@ -79,7 +81,7 @@ export function AppButton({
       style={({ pressed }) => [
         s.button,
         paired && s.paired,
-        forward && s.row,
+        (forward || confirmMark) && s.row,
         palette === 'raw' &&
           presentation === 'button' && {
             backgroundColor: customization?.choices.buttons ?? colors.primary,
@@ -114,7 +116,7 @@ export function AppButton({
       ) : null}
       <View
         style={
-          forward
+          forward || confirmMark
             ? s.rowContent
             : choice
               ? s.choiceContent
@@ -126,7 +128,7 @@ export function AppButton({
         <Text
           style={[
             s.text,
-            forward && { textAlign: 'left' },
+            (forward || confirmMark) && { textAlign: 'left' },
             prominent && typography.title3,
             secondary && s.secondaryText,
             outlined && s.linkText,
@@ -152,6 +154,14 @@ export function AppButton({
           name="arrow-forward"
           color={colors.background}
           size={prominent ? 28 : 24}
+          accessible={false}
+        />
+      ) : null}
+      {confirmMark && !forward ? (
+        <Ionicons
+          name="checkmark"
+          color={colors.background}
+          size={24}
           accessible={false}
         />
       ) : null}
