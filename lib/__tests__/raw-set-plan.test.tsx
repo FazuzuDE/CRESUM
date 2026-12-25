@@ -1,4 +1,6 @@
 import { useState } from 'react';
+import { AppButton } from '../../components/AppButton';
+import { RestSecondsInput } from '../../components/RestSecondsInput';
 import { RawSetPlan } from '../../components/RawSetPlan';
 import { WorkoutListRow } from '../../components/WorkoutListRow';
 import { isPressable } from './pressable';
@@ -108,9 +110,15 @@ const session = (): WorkoutSession =>
 const add = jest.fn(),
   remove = jest.fn(),
   edit = jest.fn();
-function Screen() {
+function Screen({
+  initial,
+  onStart,
+}: {
+  initial?: WorkoutSession;
+  onStart?: () => void;
+}) {
   const [machines, setMachines] = useState(false);
-  const [s, update] = useState(fixture);
+  const [s, update] = useState(initial ?? fixture);
   return (
     <RawSetPlan
       session={s}
@@ -118,6 +126,7 @@ function Screen() {
       update={update}
       machines={machines}
       setMachines={setMachines}
+      onStart={onStart}
       onClose={jest.fn()}
       onEdit={edit}
       onRemove={remove}
@@ -198,4 +207,127 @@ it('uses the same gesture callbacks for editable sets and distinct machine snaps
   act(() => row(0).props.onPress());
   expect(session().currentExerciseIndex).toBe(0);
   act(() => view.unmount());
+});
+
+const warmRest = 'Rest after warm-up (seconds)';
+const workRest = 'Rest after working set (seconds)';
+const button = (title: string) =>
+  view.root.findAllByType(AppButton).find((n: any) => n.props.title === title)
+    .props;
+const tap = (title: string) => act(() => button(title).onPress());
+const input = () => view.root.findByType(RestSecondsInput).props;
+const typeTime = (value: string) => act(() => input().onChange(value));
+
+it('edits one rest type at a time without moving the live deadline or writing on cancel', async () => {
+  const initial = fixture();
+  initial.restEndsAt = 123456;
+  initial.setTypeRestSeconds = { warmup: 60, working: 105 };
+  await act(async () => {
+    view = create(<Screen initial={initial} />);
+  });
+  try {
+    expect(
+      view.root
+        .findAllByType(AppButton)
+        .some((n: any) => n.props.title === warmRest),
+    ).toBe(false);
+    press('Warm-up');
+    const before = session();
+    tap(warmRest);
+    tap('−15s');
+    expect(input().value).toBe('45');
+    tap('Cancel');
+    expect(session()).toBe(before);
+    tap(warmRest);
+    typeTime('8');
+    tap('−15s');
+    expect(input().value).toBe('0');
+    expect(button('−15s').disabled).toBe(true);
+    tap('Save');
+    expect(session().setTypeRestSeconds).toEqual({ warmup: 0, working: 105 });
+    tap(workRest);
+    tap('+15s');
+    tap('Save');
+    expect(session().setTypeRestSeconds).toEqual({ warmup: 0, working: 120 });
+    expect(session().restEndsAt).toBe(123456);
+    expect(session().exercises).toBe(before.exercises);
+  } finally {
+    act(() => view.unmount());
+  }
+});
+
+it('keeps exact overrides, inherited rest and quick bounds separate before launch', async () => {
+  const initial = fixture(),
+    launch = jest.fn();
+  initial.exercises[0].plannedRestSeconds = 72;
+  await act(async () => {
+    view = create(<Screen initial={initial} onStart={launch} />);
+  });
+  try {
+    tap(workRest);
+    expect(input().value).toBe('');
+    tap('+15s');
+    expect(input().value).toBe('87');
+    typeTime('895');
+    tap('+15s');
+    expect(input().value).toBe('900');
+    expect(button('+15s').disabled).toBe(true);
+    typeTime('3601');
+    expect(button('Save').disabled).toBe(true);
+    typeTime('٣٦٠٠');
+    tap('Save');
+    expect(session().setTypeRestSeconds).toEqual({ working: 3600 });
+    tap(workRest);
+    expect(input().value).toBe('3600');
+    tap('−15s');
+    expect(input().value).toBe('3585');
+    typeTime('');
+    tap('Save');
+    expect(session().setTypeRestSeconds).toBeUndefined();
+    expect(session().restEndsAt).toBeUndefined();
+    expect(launch).not.toHaveBeenCalled();
+  } finally {
+    act(() => view.unmount());
+  }
+});
+
+it('uses the saved exercise rest and rejects a stale edit without dropping the other type', async () => {
+  const initial = fixture();
+  const update = jest.fn();
+  const plan = (s: WorkoutSession) => (
+    <RawSetPlan
+      session={s}
+      exerciseRestSeconds={{ [initial.exercises[0].libraryId]: 93 }}
+      busy={false}
+      update={update}
+      machines={false}
+      setMachines={jest.fn()}
+      onClose={jest.fn()}
+      onEdit={edit}
+      onRemove={remove}
+      onAdd={add}
+      dialog={null}
+    />
+  );
+  await act(async () => {
+    view = create(plan(initial));
+  });
+  try {
+    tap(workRest);
+    tap('+15s');
+    expect(input().value).toBe('108');
+    const pending = button('Save').onPress;
+    const newer = { ...initial, setTypeRestSeconds: { working: 22 } };
+    act(() => view.update(plan(newer)));
+    expect(button('Save').disabled).toBe(true);
+    act(() => pending());
+    const apply = update.mock.calls[0][0];
+    expect(apply(newer)).toBe(newer);
+    expect(
+      apply({ ...initial, setTypeRestSeconds: { warmup: 15 } })
+        .setTypeRestSeconds,
+    ).toEqual({ working: 108, warmup: 15 });
+  } finally {
+    act(() => view.unmount());
+  }
 });
