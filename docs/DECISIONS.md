@@ -1,5 +1,28 @@
 # CRESUM Decision Log
 
+## 2026-12-25 — Graphify project memory and safe branch preparation
+
+The owner requested shared project memory and a reversible migration of the
+GitHub default branch so the free Graphify graph can follow develop. The
+first five public project rules were saved and returned as published in the
+primary account; code anchoring and cross-account retrieval remain to be
+verified. Before edits, recall relevant facts and validate against the current
+source; after approved decisions or verified incident lessons, store only
+concise public evidence. GitHub remains canonical for approval, queue and CI.
+The [migration plan](INFRASTRUCTURE.md#план-обратимой-смены-default-branch-для-graphify)
+preserves both branch histories and the old setting; no setting, deployment,
+access or branch protection change is claimed by this documentation update.
+
+## 2026-12-25 — Shared foundations and visual regression
+
+The owner approved a shared design system, UX audit and automated comparison
+of actual screenshots with approved visual references. Use source tokens,
+confirmed tooling and synthetic data; distinguish semantic mockup review
+from pixel comparison of reviewed compatible actual captures. Never regenerate
+accepted baselines automatically. See [visual regression](VISUAL_REGRESSION.md).
+The first comparator tests are development-only; real capture/baseline and
+native acceptance remain separate. No extra paid services or new app style.
+
 ## 2026-12-25 — Shared design-tool baseline
 
 The owner requested continuous synchronization of design plugins and skills

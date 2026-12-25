@@ -10,6 +10,15 @@ Use equal-width actions, primary Save on the left and secondary Cancel
 on the right in left-to-right layouts. Wait for the wheel to settle
 before allowing Save. Cancel and dismissal discard the draft.
 
+## 2026-12-25 — Shared foundations and visual QA
+
+The existing source palette, spacing, radius and type scales in `lib/theme.ts`
+remain authoritative. Mirror them in the shared Figma foundations without
+changing the app. Before accepting a visual change, review actual rendered
+evidence against the approved reference; the separate [visual regression
+workflow](VISUAL_REGRESSION.md) compares compatible actual screenshots only.
+No automatic baseline replacement or claim of physical-device acceptance.
+
 ## 2026-12-21 — Raw V11 precision steps and plate views
 
 Use one Weight step row with a stack icon, the current step or plate

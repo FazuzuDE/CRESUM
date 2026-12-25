@@ -362,13 +362,49 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   availability may differ between accounts. No paid services, runtime
   change, dependency change or CI weakening. Exact candidate CI pending.
 
+## 2026-12-25 — Shared design foundations and visual QA
+
+- Base develop: `3188569562db6877cb0bf39a657e733967d3e330` (#614, 0.6.14).
+  [Exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51780506172)
+  all 13 mandatory jobs passed before the next PR.
+- The owner authorized shared foundations, UX audit and visual comparison;
+  the Figma Starter mirror of `lib/theme.ts` contains 317 verified variables
+  and four palettes. Private file access stays outside the public repository.
+  Both agents confirmed Product Design availability; the existing shared
+  tools and visual gallery remain the authoritative workflow.
+- The first pixel comparator and capture receipt tests pass locally with the
+  available PNG decoder; exact pinned decoder and full required CI remain
+  mandatory. Existing CI gates are retained. The next step is a real
+  synthetic screenshot and separately reviewed baseline, not a claim that
+  native screens have already been accepted. C22-02 finish mockup approval
+  is still separate.
+
+## 2026-12-25 — Graphify project memory and branch-change readiness
+
+- [PR #615](https://github.com/FazuzuDE/CRESUM/pull/615) merged as
+  `182b5910bc181c6adceb47f338cca79986e35ec6` (0.6.15).
+  [Exact PR CI 51791455862](https://github.com/FazuzuDE/CRESUM/actions/runs/51791455862)
+  and [develop CI 51793869281](https://github.com/FazuzuDE/CRESUM/actions/runs/51793869281)
+  passed all 13 mandatory jobs; screenshot receipt fixture checks passed 10/10.
+  Actual capture, approved baseline and native-device acceptance remain pending.
+- Graphify shared memory: the primary account retrieved five published public
+  project facts, but source anchoring and second-account recall are unverified.
+  Record the approved workflow and reversible migration prerequisites; GitHub
+  remains canonical. No setting, access, dependency, infrastructure or runtime
+  change is made by this documentation patch. Exact candidate CI is pending.
+- Next: verify current refs, queue, external integration dependencies and the
+  administrator's ability to switch the default branch. Keep `main` intact;
+  stop if any required verification is missing. C22-02 remains subject to
+  separate visual approval.
+
 ## 2026-12-25 — Raw V11 rest editor, Issue #612
 
 - Agent B resumed the owner-approved editor at
   [ba4a912](https://github.com/FazuzuDE/CRESUM/commit/ba4a9121635dc12cf94ae1e16d40cda663645a98)
-  and reconciled with [PR #614](https://github.com/FazuzuDE/CRESUM/pull/614)
-  on develop `3188569562db6877cb0bf39a657e733967d3e330` (0.6.14).
-  [Exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51780506172).
+  and reconciled [1c807dc](https://github.com/FazuzuDE/CRESUM/commit/1c807dcf9a5411699bf3a4ead5ed5f0eb414561a)
+  with [PR #616](https://github.com/FazuzuDE/CRESUM/pull/616) on develop
+  `df2736254884bfc99c1c848eb86f3ec4c0aac22d` (0.6.16).
+  [Exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51799990119).
 - Before and during Raw workouts, edit warm-up and working rest separately.
   The three-row wheel replaces the adjustment buttons from the first
   [checkpoint](https://github.com/FazuzuDE/CRESUM/commit/5be4e90c5a50b3883470bb730b0ed687b09c60a8).
@@ -376,7 +412,7 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   Empty restores inherited rest, zero skips rest, and active deadlines stay
   unchanged. Save and Cancel share a row in that order. See the
   [design notes](../DESIGN_SYSTEM.md#2026-12-25--raw-v11-rest-editor).
-- Local TypeScript, scoped lint, formatting and 23 mounted tests passed on
-  ba4a912. Track the exact publication SHA and CI in [Issue #612](https://github.com/FazuzuDE/CRESUM/issues/612)
+- Local TypeScript, scoped lint, formatting and 139 targeted tests passed on
+  1c807dc. Track the exact publication SHA and CI in [Issue #612](https://github.com/FazuzuDE/CRESUM/issues/612)
   and its linked PR. Native acceptance remains pending. Exercise wheel
   settling, exact input, large type, narrow screens and RTL on both platforms.
