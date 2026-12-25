@@ -349,3 +349,10 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   larger text, keyboard, RTL, cancellation and timer behavior on both platforms.
 - Next step for the coordinator is to review this branch against current
   develop and confirm the publication queue before opening a versioned draft.
+- Owner revision on 2026-12-25 supersedes the earlier adjustment buttons.
+  Use the wheel with 15-second steps and a pencil for exact seconds.
+  Save is first and Cancel second in a single equal-width row. See
+  [Raw rest editor](../DESIGN_SYSTEM.md#2026-12-25--raw-v11-rest-editor).
+  Continue from the remote SHA recorded in #612. Reconcile this journal
+  with the latest develop before publication. Test large type, narrow
+  screens, numeric keyboard and wheel settling on iOS and Android.

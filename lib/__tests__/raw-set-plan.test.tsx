@@ -1,3 +1,4 @@
+import { AppPicker } from '../../components/AppPicker';
 import { useState } from 'react';
 import { AppButton } from '../../components/AppButton';
 import { RestSecondsInput } from '../../components/RestSecondsInput';
@@ -215,6 +216,20 @@ const button = (title: string) =>
   view.root.findAllByType(AppButton).find((n: any) => n.props.title === title)
     .props;
 const tap = (title: string) => act(() => button(title).onPress());
+const wheel = () => view.root.findByType(AppPicker).props;
+const atTime = () => wheel().columns[0][wheel().selected[0]];
+const chooseTime = (time: string) => {
+  const index = wheel().columns[0].indexOf(time);
+  expect(index).toBeGreaterThanOrEqual(0);
+  act(() => wheel().onChange(0, index));
+};
+const manual = () =>
+  act(() =>
+    view.root
+      .findAll(isPressable)
+      .find((n: any) => n.props.testID === 'rest-manual-entry')
+      .props.onPress(),
+  );
 const input = () => view.root.findByType(RestSecondsInput).props;
 const typeTime = (value: string) => act(() => input().onChange(value));
 
@@ -234,19 +249,16 @@ it('edits one rest type at a time without moving the live deadline or writing on
     press('Warm-up');
     const before = session();
     tap(warmRest);
-    tap('−15s');
-    expect(input().value).toBe('45');
+    chooseTime('00:45');
+    expect(atTime()).toBe('00:45');
     tap('Cancel');
     expect(session()).toBe(before);
     tap(warmRest);
-    typeTime('8');
-    tap('−15s');
-    expect(input().value).toBe('0');
-    expect(button('−15s').disabled).toBe(true);
+    chooseTime('00:00');
     tap('Save');
     expect(session().setTypeRestSeconds).toEqual({ warmup: 0, working: 105 });
     tap(workRest);
-    tap('+15s');
+    chooseTime('02:00');
     tap('Save');
     expect(session().setTypeRestSeconds).toEqual({ warmup: 0, working: 120 });
     expect(session().restEndsAt).toBe(123456);
@@ -256,7 +268,7 @@ it('edits one rest type at a time without moving the live deadline or writing on
   }
 });
 
-it('keeps exact overrides, inherited rest and quick bounds separate before launch', async () => {
+it('keeps exact overrides, inherited rest and wheel values separate before launch', async () => {
   const initial = fixture(),
     launch = jest.fn();
   initial.exercises[0].plannedRestSeconds = 72;
@@ -265,22 +277,24 @@ it('keeps exact overrides, inherited rest and quick bounds separate before launc
   });
   try {
     tap(workRest);
+    expect(atTime()).toBe('01:12');
+    manual();
     expect(input().value).toBe('');
-    tap('+15s');
-    expect(input().value).toBe('87');
-    typeTime('895');
-    tap('+15s');
-    expect(input().value).toBe('900');
-    expect(button('+15s').disabled).toBe(true);
+    typeTime('83');
+    tap('Save');
+    tap(workRest);
+    expect(atTime()).toBe('01:23');
+    manual();
+    expect(input().value).toBe('83');
     typeTime('3601');
     expect(button('Save').disabled).toBe(true);
     typeTime('٣٦٠٠');
     tap('Save');
     expect(session().setTypeRestSeconds).toEqual({ working: 3600 });
     tap(workRest);
+    expect(atTime()).toBe('01:00:00');
+    manual();
     expect(input().value).toBe('3600');
-    tap('−15s');
-    expect(input().value).toBe('3585');
     typeTime('');
     tap('Save');
     expect(session().setTypeRestSeconds).toBeUndefined();
@@ -314,8 +328,8 @@ it('uses the saved exercise rest and rejects a stale edit without dropping the o
   });
   try {
     tap(workRest);
-    tap('+15s');
-    expect(input().value).toBe('108');
+    expect(atTime()).toBe('01:33');
+    chooseTime('01:45');
     const pending = button('Save').onPress;
     const newer = { ...initial, setTypeRestSeconds: { working: 22 } };
     act(() => view.update(plan(newer)));
@@ -326,7 +340,44 @@ it('uses the saved exercise rest and rejects a stale edit without dropping the o
     expect(
       apply({ ...initial, setTypeRestSeconds: { warmup: 15 } })
         .setTypeRestSeconds,
-    ).toEqual({ working: 108, warmup: 15 });
+    ).toEqual({ working: 105, warmup: 15 });
+  } finally {
+    act(() => view.unmount());
+  }
+});
+
+it('shows only Save then Cancel below the pencil and waits for wheel settling', async () => {
+  const initial = fixture();
+  initial.setTypeRestSeconds = { working: 120 };
+  await act(async () => {
+    view = create(<Screen initial={initial} />);
+  });
+  try {
+    tap(workRest);
+    expect(
+      wheel().columns[0].slice(
+        wheel().selected[0] - 1,
+        wheel().selected[0] + 2,
+      ),
+    ).toEqual(['01:45', '02:00', '02:15']);
+    const actions = view.root
+      .findAllByType(AppButton)
+      .filter((n: any) =>
+        ['−15s', '+15s', 'Save', 'Cancel'].includes(n.props.title),
+      );
+    expect(actions.map((n: any) => n.props.title)).toEqual(['Save', 'Cancel']);
+    expect(actions.every((n: any) => n.props.paired)).toBe(true);
+    expect(actions[0].parent).toBe(actions[1].parent);
+    expect(actions[0].parent.props.style.flexDirection).toBe('row');
+    act(() => wheel().onInteractionChange(true));
+    expect(button('Save').disabled).toBe(true);
+    act(() => wheel().onInteractionChange(false));
+    chooseTime('02:15');
+    manual();
+    expect(input().value).toBe('135');
+    typeTime('137');
+    tap('Cancel');
+    expect(session()).toBe(initial);
   } finally {
     act(() => view.unmount());
   }

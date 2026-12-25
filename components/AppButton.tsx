@@ -17,6 +17,7 @@ export function AppButton({
   title,
   forward = false,
   prominent = false,
+  paired = false,
   accessibilityLabel,
   detail,
   icon,
@@ -38,6 +39,7 @@ export function AppButton({
   title: string;
   forward?: boolean;
   prominent?: boolean;
+  paired?: boolean;
   accessibilityLabel?: string;
   detail?: string;
   icon?: ComponentProps<typeof Ionicons>['name'];
@@ -76,6 +78,7 @@ export function AppButton({
       onPress={onPress}
       style={({ pressed }) => [
         s.button,
+        paired && s.paired,
         forward && s.row,
         palette === 'raw' &&
           presentation === 'button' && {
@@ -175,6 +178,7 @@ export function AppButton({
   );
 }
 const useStyles = createThemedStyles((colors) => ({
+  paired: { flex: 1, minWidth: 0, paddingHorizontal: spacing.xs },
   button: {
     minHeight: 56,
     borderRadius: 16,
