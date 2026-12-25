@@ -268,6 +268,12 @@ function offset() {
   return StyleSheet.flatten(sheet.props.style).transform;
 }
 
+function updateDrag(gesture: PanGesture, event: never) {
+  const update = gesture.config.onUpdate;
+  if (typeof update !== 'function') throw new Error('Missing drag update');
+  update(event);
+}
+
 function endDrag(
   gesture: PanGesture,
   values: {
@@ -285,7 +291,7 @@ function endDrag(
     ...values,
   } as never;
   act(() => {
-    gesture.config.onUpdate?.(event);
+    updateDrag(gesture, event);
     gesture.config.onDeactivate?.(event);
     gesture.config.onFinalize?.(event);
   });
@@ -295,7 +301,7 @@ it('follows the header drag and returns to rest when released below the threshol
   const gesture = sheetPan();
   act(() => {
     gesture.config.onActivate?.({} as never);
-    gesture.config.onUpdate?.({ translationY: 40 } as never);
+    updateDrag(gesture, { translationY: 40 } as never);
   });
   expect(offset()).toEqual([{ translateY: 40 }]);
   endDrag(sheetPan(), { translationY: 40 });
@@ -318,7 +324,7 @@ it('rejects upward, diagonal, cancelled and multi-touch drags', () => {
   const gesture = sheetPan();
   act(() => {
     gesture.config.onActivate?.({} as never);
-    gesture.config.onUpdate?.({ translationY: 40 } as never);
+    updateDrag(gesture, { translationY: 40 } as never);
     gesture.config.onTouchesDown?.({ numberOfTouches: 2 } as never);
   });
   endDrag(gesture);
