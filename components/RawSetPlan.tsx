@@ -1,4 +1,4 @@
-import { useRef, useState, type ReactNode } from 'react';
+import { useRef, useState, type ReactNode, type ComponentRef } from 'react';
 import {
   PanResponder,
   Platform,
@@ -131,7 +131,7 @@ export function RawSetPlan({
     { entry, label, mass } = useWeightUnits();
   const { width, height, fontScale } = useWindowDimensions();
   const pinExercise = width >= 375 && height >= 700 && fontScale <= 1.2;
-  const blurTarget = useRef<View | null>(null);
+  const blurTarget = useRef<ComponentRef<typeof BlurTargetView> | null>(null);
   const reduceTransparency = useReducedTransparency(!!entryOverlay);
   const blurPlan =
     !!entryOverlay && (Platform.OS !== 'ios' || !reduceTransparency);
@@ -193,17 +193,18 @@ export function RawSetPlan({
   const launch = !machines && !help && onStart;
   let warmCount = 0,
     workCount = 0;
-  const exercise = !machines && !help && e ? (
-    <View style={s.exercise} testID="raw-plan-exercise">
-      <View style={s.fill}>
-        <Text testID="raw-plan-exercise-title" style={[s.heading, face]}>
-          {workoutExerciseLabel(locale, e)}
-        </Text>
-        <Text style={s.small}>{workoutMuscleLabel(locale, e.muscle)}</Text>
+  const exercise =
+    !machines && !help && e ? (
+      <View style={s.exercise} testID="raw-plan-exercise">
+        <View style={s.fill}>
+          <Text testID="raw-plan-exercise-title" style={[s.heading, face]}>
+            {workoutExerciseLabel(locale, e)}
+          </Text>
+          <Text style={s.small}>{workoutMuscleLabel(locale, e.muscle)}</Text>
+        </View>
+        <PlanArtwork exercise={e.libraryId} size={78} />
       </View>
-      <PlanArtwork exercise={e.libraryId} size={78} />
-    </View>
-  ) : null;
+    ) : null;
   const plan = (
     <SafeAreaView
       style={s.screen}
@@ -211,9 +212,7 @@ export function RawSetPlan({
       aria-hidden={!!entryOverlay}
       pointerEvents={entryOverlay ? 'none' : 'auto'}
       accessibilityElementsHidden={!!entryOverlay}
-      importantForAccessibility={
-        entryOverlay ? 'no-hide-descendants' : 'auto'
-      }
+      importantForAccessibility={entryOverlay ? 'no-hide-descendants' : 'auto'}
     >
       <View style={s.header} testID="raw-plan-header" {...pan.panHandlers}>
         <View style={s.handle} />
@@ -231,17 +230,9 @@ export function RawSetPlan({
               {[true, false].map((marked, i) => (
                 <View key={i} style={s.bar}>
                   {marked ? (
-                    <Icon
-                      name="checkbox-outline"
-                      size={14}
-                      color={c.primary}
-                    />
+                    <Icon name="checkbox-outline" size={14} color={c.primary} />
                   ) : (
-                    <Icon
-                      name="square-outline"
-                      size={14}
-                      color={c.primary}
-                    />
+                    <Icon name="square-outline" size={14} color={c.primary} />
                   )}
                   <View style={s.line} />
                 </View>
@@ -284,6 +275,7 @@ export function RawSetPlan({
       {pinExercise ? exercise : null}
       <ScrollView
         key={machines ? 'machines' : help ? 'tips' : e.id}
+        testID="raw-plan-scroll"
         style={s.scroll}
         scrollEnabled={!held}
         contentContainerStyle={s.list}
@@ -339,9 +331,7 @@ export function RawSetPlan({
                       }),
                     )
                   }
-                  onDelete={
-                    onRemove ? () => onRemove(items, name) : undefined
-                  }
+                  onDelete={onRemove ? () => onRemove(items, name) : undefined}
                 >
                   <View style={s.art}>
                     <PlanArtwork exercise={first.libraryId} size={56} />
@@ -359,11 +349,7 @@ export function RawSetPlan({
                     </Text>
                   </View>
                   {selected ? (
-                    <Icon
-                      name="checkmark-circle"
-                      size={25}
-                      color={c.primary}
-                    />
+                    <Icon name="checkmark-circle" size={25} color={c.primary} />
                   ) : (
                     <Icon
                       name="ellipse-outline"
@@ -400,10 +386,7 @@ export function RawSetPlan({
             <View style={s.section}>
               <View style={s.bar}>
                 <Icon name="list" size={23} color={c.primary} />
-                <Text
-                  accessibilityRole="header"
-                  style={[s.sectionTitle, face]}
-                >
+                <Text accessibilityRole="header" style={[s.sectionTitle, face]}>
                   {t('setPlan.title')}
                 </Text>
                 <Pressable
@@ -434,9 +417,7 @@ export function RawSetPlan({
             <View style={s.legend}>
               <Text style={[s.small, s.kind]}>{t('workout.tableSet')}</Text>
               <Text style={[s.small, s.value]}>{t('raw.weight')}</Text>
-              <Text style={[s.small, s.value]}>
-                {t('workout.tableReps')}
-              </Text>
+              <Text style={[s.small, s.value]}>{t('workout.tableReps')}</Text>
             </View>
             {e.sets.map((set, i) => {
               const locked = isSetComplete(set),
@@ -449,9 +430,7 @@ export function RawSetPlan({
               const weight = entry(set.weight) || '—';
               const reps = [
                 set.reps,
-                ...(set.otherSideReps === undefined
-                  ? []
-                  : [set.otherSideReps]),
+                ...(set.otherSideReps === undefined ? [] : [set.otherSideReps]),
               ]
                 .map((r) => formatEntryNumber(locale, r) || '—')
                 .join(' / ');

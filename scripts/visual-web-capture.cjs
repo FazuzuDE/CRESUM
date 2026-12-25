@@ -208,9 +208,25 @@ async function main() {
         await page
           .getByRole('heading', { name: 'Подходы', exact: true })
           .waitFor({ state: 'visible' });
-        await page
-          .getByRole('button', { name: /^1 Разминка 18 .+ × 8$/ })
-          .click();
+        const warmup = page.getByRole('button', {
+          name: /^1 Разминка 18 .+ × 8$/,
+        });
+        if (!narrow) {
+          // Start each synthetic capture at the top using a real scroll gesture.
+          // Wait for fonts/layout before selecting a row; do not mutate the DOM.
+          await page.evaluate(() => document.fonts.ready);
+          const scroll = page.getByTestId('raw-plan-scroll');
+          await scroll.hover();
+          await page.mouse.wheel(0, -2000);
+          await page.waitForFunction(
+            () =>
+              document.querySelector('[data-testid="raw-plan-scroll"]')
+                ?.scrollTop === 0,
+          );
+          await warmup.scrollIntoViewIfNeeded();
+          assert.equal(await scroll.evaluate((node) => node.scrollTop), 0);
+        }
+        await warmup.click();
         if (narrow) {
           const plan = page.getByTestId('raw-plan-content');
           const panel = page.getByTestId('raw-plan-entry-panel');
@@ -261,6 +277,13 @@ async function main() {
         const panel = page.getByTestId('raw-plan-entry-panel');
         assert.equal(await plan.getAttribute('aria-hidden'), 'true');
         await panel.waitFor({ state: 'visible' });
+        assert.equal(
+          await page
+            .getByTestId('raw-plan-scroll')
+            .evaluate((node) => node.scrollTop),
+          0,
+          'Opening the editor must preserve the initial visible plan position',
+        );
         const close = page.getByRole('button', {
           name: catalog['entry.cancelLabel'],
           exact: true,
@@ -367,27 +390,27 @@ async function main() {
                 : '';
               const titlePass = Boolean(
                 visible(headerBox) &&
-                  visible(exerciseBox) &&
-                  visible(titleBox) &&
-                  panelBox &&
-                  titleBox.y >= headerBox.bottom - 1 &&
-                  titleBox.bottom <= panelBox.y + 1 &&
-                  titleBox.y >= exerciseBox.y - 1 &&
-                  titleBox.bottom <= exerciseBox.bottom + 1 &&
-                  lineBoxes.length > 0 &&
-                  lineBoxes.every(
-                    (box) =>
-                      visible(box) &&
-                      box.y >= headerBox.bottom - 1 &&
-                      box.bottom <= exerciseBox.bottom + 1,
-                  ),
+                visible(exerciseBox) &&
+                visible(titleBox) &&
+                panelBox &&
+                titleBox.y >= headerBox.bottom - 1 &&
+                titleBox.bottom <= panelBox.y + 1 &&
+                titleBox.y >= exerciseBox.y - 1 &&
+                titleBox.bottom <= exerciseBox.bottom + 1 &&
+                lineBoxes.length > 0 &&
+                lineBoxes.every(
+                  (box) =>
+                    visible(box) &&
+                    box.y >= headerBox.bottom - 1 &&
+                    box.bottom <= exerciseBox.bottom + 1,
+                ),
               );
               const blurPass = Boolean(
                 visible(blurBox) &&
-                  blurBox.width >= innerWidth - 1 &&
-                  blurBox.height >= innerHeight - 1 &&
-                  /blur\([1-9][0-9.]*px\)/.test(backdropFilter) &&
-                  getComputedStyle(blur).pointerEvents === 'none',
+                blurBox.width >= innerWidth - 1 &&
+                blurBox.height >= innerHeight - 1 &&
+                /blur\([1-9][0-9.]*px\)/.test(backdropFilter) &&
+                getComputedStyle(blur).pointerEvents === 'none',
               );
               const rulerBox = rect(ruler);
               const needle = rect(ruler?.lastElementChild);
