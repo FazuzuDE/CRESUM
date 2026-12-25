@@ -219,11 +219,13 @@ async function main() {
         });
         await close.waitFor({ state: 'visible' });
         const details = page.getByRole('button', {
-          name: catalog['workout.setType'], exact: true,
+          name: catalog['workout.setType'],
+          exact: true,
         });
         assert.equal(await details.getAttribute('aria-expanded'), 'false');
         const keyboardMode = page.getByRole('button', {
-          name: catalog['entry.useKeypad'], exact: true,
+          name: catalog['entry.useKeypad'],
+          exact: true,
         });
         await keyboardMode.waitFor({ state: 'visible' });
         const save = page.getByRole('button', {
@@ -371,11 +373,15 @@ async function main() {
         });
         assert.deepEqual(failures, []);
         const boundsBefore = await panel.boundingBox();
-        assert.ok(boundsBefore && boundsBefore.y > 490 && boundsBefore.height <= 420,
-          'Compact plan editor must leave the underlying plan visibly present');
+        assert.ok(
+          boundsBefore && boundsBefore.y > 490 && boundsBefore.height <= 420,
+          'Compact plan editor must leave the underlying plan visibly present',
+        );
         const planBounds = await plan.boundingBox();
-        assert.ok(planBounds && planBounds.height >= 850,
-          'The real plan remains mounted behind the editor');
+        assert.ok(
+          planBounds && planBounds.height >= 850,
+          'The real plan remains mounted behind the editor',
+        );
         const geometryBefore = await readGeometry();
         const file = 'v11-edit-set-raw-ru.png';
         await page.screenshot({
@@ -454,14 +460,23 @@ async function main() {
         await details.click();
         assert.equal(await details.getAttribute('aria-expanded'), 'true');
         assert.equal(
-          await page.getByRole('button', { name: catalog['workout.setWarmup'], exact: true }).getAttribute('aria-pressed'),
+          await page
+            .getByRole('button', {
+              name: catalog['workout.setWarmup'],
+              exact: true,
+            })
+            .getAttribute('aria-pressed'),
           'true',
         );
         await details.click();
         await keyboardMode.click();
-        await page.getByRole('button', { name: catalog['stack.ruler'], exact: true }).click();
+        await page
+          .getByRole('button', { name: catalog['stack.ruler'], exact: true })
+          .click();
         await close.click();
-        await page.getByRole('button', { name: /^1 Разминка 18 .+ × 8$/ }).waitFor({ state: 'visible' });
+        await page
+          .getByRole('button', { name: /^1 Разминка 18 .+ × 8$/ })
+          .waitFor({ state: 'visible' });
         assert.notEqual(await plan.getAttribute('aria-hidden'), 'true');
         assert.equal(git('rev-parse', 'HEAD'), commit);
         assert.equal(git('status', '--porcelain', '--untracked-files=no'), '');

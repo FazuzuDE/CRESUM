@@ -1,5 +1,11 @@
 import { EntryKeypad } from './EntryKeypad';
-import { useCallback, useLayoutEffect, useMemo, type ComponentRef, type RefObject } from 'react';
+import {
+  useCallback,
+  useLayoutEffect,
+  useMemo,
+  type ComponentRef,
+  type RefObject,
+} from 'react';
 import { useEffect, useReducer, useRef, useState } from 'react';
 import { Pressable, ScrollView, View, useWindowDimensions } from 'react-native';
 import { RulerArea, WeightRuler } from './WeightRuler';
@@ -852,7 +858,9 @@ export function PlateChainSheet({
   useLayoutEffect(() => {
     if (!embeddedBack) return;
     embeddedBack.current = close;
-    return () => { embeddedBack.current = undefined; };
+    return () => {
+      embeddedBack.current = undefined;
+    };
   });
   const changeManual = (values: readonly number[]) => {
     setManual(values);
@@ -948,509 +956,499 @@ export function PlateChainSheet({
   const title = t(mode === 'marks' ? 'stack.marks' : 'stack.deltas');
   const fmt = (x: number) => formatEntryNumber(locale, displayLevel(x));
   const content = (
-      <RulerArea style={s.scrim} accessibilityViewIsModal={!!embeddedBack}>
-        <Pressable accessible={false} style={s.flex} onPress={close} />
-        <Animated.View
-          testID="plate-chain-sheet"
-          style={[s.sheet, { maxHeight: height * 0.93 }, dragStyle]}
-        >
-          <GestureDetector gesture={pan}>
-            <View collapsable={false}>
-              <View style={s.handle} />
-              <View style={s.bar}>
-                <Icon name="layers-outline" size={25} color={colors.primary} />
-                <Text style={[s.heading, face]} accessibilityRole="header">
-                  {guide || overview
-                    ? t('stack.weightStep')
-                    : page === 'list'
-                      ? t('stack.templates')
-                      : page === 'pick'
-                        ? t(pickWeight ? 'stack.pick' : 'stack.templates')
-                        : panel?.type === 'list'
-                          ? title
-                          : panel?.type === 'range'
-                            ? panel.index === ranges.length
-                              ? t('stack.addRange')
-                              : t('stack.stage') +
-                                ' ' +
-                                formatNumber(locale, panel.index + 1)
-                            : panel?.type === 'extra'
-                              ? t('stack.extra')
-                              : panel?.type === 'plate'
-                                ? t('stack.marks')
-                                : t('stack.uneven')}
-                </Text>
-                {!guide && !panel ? (
-                  <Pressable
-                    style={s.link}
-                    disabled={saving}
-                    onPress={() => showGuide(true)}
-                    accessibilityRole="button"
-                    accessibilityLabel={
-                      t('stack.weightStep') + ' · ' + t('exerciseMuscles.more')
-                    }
-                  >
-                    <Icon
-                      name="information-circle-outline"
-                      size={24}
-                      color={colors.primary}
-                    />
-                  </Pressable>
-                ) : null}
+    <RulerArea style={s.scrim} accessibilityViewIsModal={!!embeddedBack}>
+      <Pressable accessible={false} style={s.flex} onPress={close} />
+      <Animated.View
+        testID="plate-chain-sheet"
+        style={[s.sheet, { maxHeight: height * 0.93 }, dragStyle]}
+      >
+        <GestureDetector gesture={pan}>
+          <View collapsable={false}>
+            <View style={s.handle} />
+            <View style={s.bar}>
+              <Icon name="layers-outline" size={25} color={colors.primary} />
+              <Text style={[s.heading, face]} accessibilityRole="header">
+                {guide || overview
+                  ? t('stack.weightStep')
+                  : page === 'list'
+                    ? t('stack.templates')
+                    : page === 'pick'
+                      ? t(pickWeight ? 'stack.pick' : 'stack.templates')
+                      : panel?.type === 'list'
+                        ? title
+                        : panel?.type === 'range'
+                          ? panel.index === ranges.length
+                            ? t('stack.addRange')
+                            : t('stack.stage') +
+                              ' ' +
+                              formatNumber(locale, panel.index + 1)
+                          : panel?.type === 'extra'
+                            ? t('stack.extra')
+                            : panel?.type === 'plate'
+                              ? t('stack.marks')
+                              : t('stack.uneven')}
+              </Text>
+              {!guide && !panel ? (
                 <Pressable
-                  accessibilityRole="button"
-                  accessibilityLabel={t('library.close')}
                   style={s.link}
-                  onPress={close}
-                >
-                  <Icon name="close" size={24} color={colors.textPrimary} />
-                </Pressable>
-              </View>
-            </View>
-          </GestureDetector>
-          <ScrollView
-            key={guide ? 'guide' : uniform ? 'uniform' : (panel?.type ?? page)}
-            scrollEnabled={!held}
-            automaticallyAdjustKeyboardInsets
-            nestedScrollEnabled
-            keyboardShouldPersistTaps="handled"
-            contentContainerStyle={s.content}
-          >
-            {guide || overview ? (
-              <View style={s.bar}>
-                <PlanArtwork exercise={exerciseId} size={56} />
-                <Text style={[s.heading, face]}>{name}</Text>
-              </View>
-            ) : null}
-            {overview && !guide ? (
-              <SegmentedControl
-                value={uniform ? 'even' : 'uneven'}
-                options={[
-                  { value: 'even', label: t('stack.even') },
-                  { value: 'uneven', label: t('stack.uneven') },
-                ]}
-                disabled={saving}
-                onChange={(choice) => showUniform(choice === 'even')}
-              />
-            ) : null}
-            {guide ? (
-              <StepGuide />
-            ) : uniform ? (
-              <>
-                <AmountControl
-                  caption={t('stack.even')}
-                  amount={increment.amount}
-                  minimum={1}
-                  set={(amount) =>
-                    dispatchStep({ type: 'set', amount: Math.max(1, amount) })
-                  }
-                  digit={(key) => dispatchStep({ type: 'digit', key })}
-                  presets={
-                    unit === 'kg'
-                      ? [50, 100, 125, 250, 500, 1000]
-                      : [100, 250, 500, 1000]
-                  }
-                />
-                <View style={s.formula}>
-                  <Text
-                    style={validIncrement ? s.accent : s.error}
-                    accessibilityLiveRegion="polite"
-                    numberOfLines={1}
-                    adjustsFontSizeToFit
-                  >
-                    {validIncrement
-                      ? preview + ' ' + label
-                      : t('stack.step') +
-                        ' ' +
-                        fmt(1) +
-                        ' – ' +
-                        fmt(maxLevel) +
-                        ' ' +
-                        label}
-                  </Text>
-                </View>
-                <Text style={s.small}>{t('stack.wheelHint')}</Text>
-              </>
-            ) : page === 'list' && book ? (
-              <>
-                {!overview ? (
-                  <Text style={s.small}>
-                    {name} · {label}
-                  </Text>
-                ) : null}
-                <AppButton
-                  secondary
-                  title={t('library.add')}
                   disabled={saving}
-                  onPress={() =>
-                    open(
-                      book,
-                      undefined,
-                      false,
-                      selectedIndex === -1 ? initial : undefined,
-                    )
-                  }
-                />
-                {book.items.map((item, i) => {
-                  const base = baseMarks(item.recipe)!;
-                  const span =
-                    fmt(base[0]) +
-                    ' – ' +
-                    fmt(base[base.length - 1]) +
-                    ' ' +
-                    label;
-                  const chain =
-                    item.recipe.kind === 'steps'
-                      ? item.recipe.ranges
-                          .map((r) => r.steps.map(fmt).join(' / '))
-                          .join(' · ')
-                      : base
-                          .slice(1, 9)
-                          .map((v, n) => fmt(v - base[n]))
-                          .join(' / ');
-                  const current = selectedIndex === i;
-                  const caption = [
-                    span,
-                    item.recipe.extra
-                      ? '+' + fmt(item.recipe.extra) + ' ' + label
-                      : '',
-                  ]
-                    .filter(Boolean)
-                    .join(' · ');
-                  return (
-                    <WorkoutListRow
-                      key={i}
-                      index={i}
-                      disabled={saving}
-                      label={
-                        (item.name ? item.name + ' · ' : '') +
-                        caption +
-                        ' · ' +
-                        t('stack.step') +
-                        ' ' +
-                        chain +
-                        ' ' +
-                        label
-                      }
-                      selected={current}
-                      menu={menu === i}
-                      setMenu={(v) => setMenu(v ? i : undefined)}
-                      onLift={setHeld}
-                      canMove={(to) =>
-                        to !== i && to >= 0 && to < book.items.length
-                      }
-                      onMove={(to) =>
-                        void commit({ type: 'move', index: i, to })
-                      }
-                      onDelete={() => void commit({ type: 'remove', index: i })}
-                      onPress={() => open(book, i, true)}
-                    >
-                      <Icon
-                        name={current ? 'checkmark-circle' : 'layers-outline'}
-                        size={22}
-                        color={current ? colors.primary : colors.textSecondary}
-                      />
-                      <View style={s.details}>
-                        {item.name ? (
-                          <Text style={s.body} numberOfLines={1}>
-                            {item.name}
-                          </Text>
-                        ) : null}
-                        <Text
-                          adjustsFontSizeToFit
-                          style={[s.body, current && s.selected]}
-                          numberOfLines={1}
-                        >
-                          {caption}
-                        </Text>
-                        <Text style={s.small} numberOfLines={1}>
-                          {t('stack.step')} · {chain} {label}
-                        </Text>
-                      </View>
-                      <Icon
-                        name="chevron-forward"
-                        size={18}
-                        color={colors.textSecondary}
-                      />
-                    </WorkoutListRow>
-                  );
-                })}
-              </>
-            ) : page === 'pick' && template && levels ? (
-              <>
-                <View style={s.bar}>
-                  <Text style={[s.body, s.flex]}>
-                    {nickname || name} · {label}
-                  </Text>
-                  <AppButton
-                    secondary
-                    title={t('templates.edit')}
-                    disabled={saving}
-                    onPress={() => setPage('edit')}
-                  />
-                </View>
-                {extra ? (
-                  <Text style={s.small}>
-                    {t('stack.extra')} +{fmt(extra)} {label}
-                  </Text>
-                ) : null}
-                <PlateStack
-                  exceptions={exceptions}
-                  marks={marks}
-                  extra={extra}
-                  disabled={saving}
-                  edit={(i) => choose(pickWeight ? i : undefined)}
-                />
-                {!pickWeight ? (
-                  <AppButton
-                    title={t('library.select')}
-                    disabled={saving}
-                    onPress={() => choose()}
-                  />
-                ) : null}
-              </>
-            ) : panel?.type === 'list' ? (
-              <ChainEditor initial={marks} mode={mode} apply={changeManual} />
-            ) : panel?.type === 'range' ? (
-              <RangeEditor
-                ranges={ranges}
-                index={panel.index}
-                extra={extra}
-                apply={changeRanges}
-              />
-            ) : panel?.type === 'extra' && template ? (
-              <SingleEditor
-                caption={t('stack.extra') + ' · ' + label}
-                initial={extra}
-                low={0}
-                high={maxLevel - (marks.at(-1) ?? 0)}
-                quick
-                apply={(v) => {
-                  setTemplate({ ...template, extra: v });
-                  setPanel(null);
-                }}
-              />
-            ) : panel?.type === 'plate' ? (
-              <SingleEditor
-                caption={
-                  t('stack.manual') +
-                  ' · ' +
-                  t('stack.marks') +
-                  ' ' +
-                  formatNumber(locale, panel.index + 1)
-                }
-                initial={marks[panel.index]}
-                low={panel.index ? marks[panel.index - 1] + 1 : 0}
-                high={
-                  panel.index === marks.length - 1
-                    ? maxLevel - extra
-                    : marks[panel.index + 1] - 1
-                }
-                quick={false}
-                apply={(v) =>
-                  steps
-                    ? changeRanges(correctPlate(ranges, panel.index, v))
-                    : changeManual(
-                        marks.map((x, i) => (i === panel.index ? v : x)),
-                      )
-                }
-              />
-            ) : template ? (
-              <>
-                {!overview ? (
-                  <Text style={s.small}>
-                    {name} · {label}
-                  </Text>
-                ) : null}
-                <LocalizedTextInput
-                  accessibilityLabel={t('stack.name')}
-                  placeholder={t('stack.name')}
-                  placeholderTextColor={colors.textSecondary}
-                  style={[s.body, s.name]}
-                  editable={!saving}
-                  maxLength={60}
-                  value={nickname}
-                  onChangeText={setNickname}
-                  returnKeyType="done"
-                />
-                <SegmentedControl
-                  value={template.kind}
-                  options={[
-                    { value: 'steps', label: t('stack.steps') },
-                    { value: 'manual', label: t('stack.manual') },
-                  ]}
-                  disabled={saving}
-                  onChange={(kind) => {
-                    if (kind === template.kind) return;
-                    setTemplate(
-                      kind === 'steps'
-                        ? { kind, ranges, extra }
-                        : { kind, marks: manual ?? marks, extra },
-                    );
-                  }}
-                />
-                {steps ? (
-                  <>
-                    {ranges.map((r, i) => {
-                      const stage =
-                        t('stack.stage') + ' ' + formatNumber(locale, i + 1);
-                      return (
-                        <Pressable
-                          key={i}
-                          style={s.rangeRow}
-                          accessibilityRole="button"
-                          disabled={saving}
-                          onPress={() => setPanel({ type: 'range', index: i })}
-                        >
-                          <View style={s.flex}>
-                            <Text style={s.body}>
-                              {stage} · {fmt(r.low)} – {fmt(r.high)} {label}
-                            </Text>
-                            <Text style={s.stepText} numberOfLines={2}>
-                              {r.steps.map((v) => '+' + fmt(v)).join('  →  ')}
-                            </Text>
-                          </View>
-                          <Icon
-                            name="pencil"
-                            size={20}
-                            color={colors.primary}
-                          />
-                        </Pressable>
-                      );
-                    })}
-                    <AppButton
-                      secondary
-                      icon="add"
-                      title={t('stack.addRange')}
-                      disabled={
-                        saving ||
-                        ranges.at(-1)!.high + extra >= maxLevel - 1 ||
-                        marks.length > maxPlates - 2
-                      }
-                      onPress={() =>
-                        setPanel({ type: 'range', index: ranges.length })
-                      }
-                    />
-                  </>
-                ) : (
-                  <>
-                    <SegmentedControl
-                      value={mode}
-                      options={[
-                        { value: 'marks', label: t('stack.marks') },
-                        { value: 'deltas', label: t('stack.deltas') },
-                      ]}
-                      onChange={setMode}
-                      disabled={saving}
-                    />
-                    <Pressable
-                      style={s.preview}
-                      accessibilityRole="button"
-                      accessibilityLabel={t('templates.edit') + ' · ' + title}
-                      disabled={saving}
-                      onPress={() => setPanel({ type: 'list' })}
-                    >
-                      <View style={s.bar}>
-                        <Text style={[s.accent, s.flex]}>
-                          {title} · {formatNumber(locale, marks.length)}
-                        </Text>
-                        <Icon name="pencil" size={21} color={colors.primary} />
-                      </View>
-                      <Text
-                        style={s.body}
-                        numberOfLines={2}
-                        ellipsizeMode="middle"
-                      >
-                        {marks.length
-                          ? marks
-                              .map((x, i) =>
-                                mode === 'deltas' && i
-                                  ? '+' + fmt(x - marks[i - 1])
-                                  : fmt(x),
-                              )
-                              .join('  ')
-                          : '＋ ' + t('stack.add')}
-                      </Text>
-                    </Pressable>
-                  </>
-                )}
-                <Pressable
+                  onPress={() => showGuide(true)}
                   accessibilityRole="button"
-                  accessibilityLabel={t('stack.extra')}
-                  accessibilityValue={{ text: fmt(extra) + ' ' + label }}
-                  disabled={saving}
-                  style={s.rangeRow}
-                  onPress={() => setPanel({ type: 'extra' })}
+                  accessibilityLabel={
+                    t('stack.weightStep') + ' · ' + t('exerciseMuscles.more')
+                  }
                 >
-                  <Text style={[s.body, s.flex]}>{t('stack.extra')}</Text>
-                  <Text style={s.accent}>
-                    +{fmt(extra)} {label}
-                  </Text>
                   <Icon
-                    name="chevron-forward"
-                    size={18}
+                    name="information-circle-outline"
+                    size={24}
                     color={colors.primary}
                   />
                 </Pressable>
-                {levels ? (
-                  <>
-                    <Text style={s.small}>
-                      {t('stack.sequence')} ·{' '}
-                      {formatNumber(locale, marks.length)} · {fmt(levels[0])} –{' '}
-                      {fmt(levels[levels.length - 1])} {label}
-                    </Text>
-                    <PlateStack
-                      exceptions={exceptions}
-                      marks={marks}
-                      extra={extra}
-                      edit={(index) => setPanel({ type: 'plate', index })}
-                      disabled={saving}
-                    />
-                  </>
-                ) : marks.length ? (
-                  <Text style={s.error}>
-                    {t('plates.total')} ≤ {fmt(maxLevel)} {label}
-                  </Text>
-                ) : null}
-              </>
-            ) : !error ? (
-              <Text style={s.body}>{t('common.loading')}</Text>
-            ) : null}
-            {error && !panel && !guide && !uniform ? (
-              <>
-                <Text style={s.error}>{t('error.workoutUnsaved')}</Text>
-                <AppButton
-                  title={t('common.retry')}
-                  onPress={() => {
-                    setError(false);
-                    if (page === 'edit' && template) save();
-                    else reload(retry + 1);
-                  }}
-                />
-              </>
-            ) : null}
-          </ScrollView>
-          {guide ? (
-            <AppButton title={t('common.done')} onPress={close} />
-          ) : uniform && fixed ? (
-            <AppButton
-              title={t('stack.save')}
-              prominent
-              disabled={!validIncrement}
-              onPress={() => {
-                if (validIncrement) fixed.apply(single.value / 100);
-              }}
-            />
-          ) : page === 'edit' && !panel && template ? (
-            <AppButton
-              title={t('stack.save')}
-              prominent
-              disabled={saving || !levels}
-              onPress={() => void save()}
+              ) : null}
+              <Pressable
+                accessibilityRole="button"
+                accessibilityLabel={t('library.close')}
+                style={s.link}
+                onPress={close}
+              >
+                <Icon name="close" size={24} color={colors.textPrimary} />
+              </Pressable>
+            </View>
+          </View>
+        </GestureDetector>
+        <ScrollView
+          key={guide ? 'guide' : uniform ? 'uniform' : (panel?.type ?? page)}
+          scrollEnabled={!held}
+          automaticallyAdjustKeyboardInsets
+          nestedScrollEnabled
+          keyboardShouldPersistTaps="handled"
+          contentContainerStyle={s.content}
+        >
+          {guide || overview ? (
+            <View style={s.bar}>
+              <PlanArtwork exercise={exerciseId} size={56} />
+              <Text style={[s.heading, face]}>{name}</Text>
+            </View>
+          ) : null}
+          {overview && !guide ? (
+            <SegmentedControl
+              value={uniform ? 'even' : 'uneven'}
+              options={[
+                { value: 'even', label: t('stack.even') },
+                { value: 'uneven', label: t('stack.uneven') },
+              ]}
+              disabled={saving}
+              onChange={(choice) => showUniform(choice === 'even')}
             />
           ) : null}
-        </Animated.View>
-      </RulerArea>
+          {guide ? (
+            <StepGuide />
+          ) : uniform ? (
+            <>
+              <AmountControl
+                caption={t('stack.even')}
+                amount={increment.amount}
+                minimum={1}
+                set={(amount) =>
+                  dispatchStep({ type: 'set', amount: Math.max(1, amount) })
+                }
+                digit={(key) => dispatchStep({ type: 'digit', key })}
+                presets={
+                  unit === 'kg'
+                    ? [50, 100, 125, 250, 500, 1000]
+                    : [100, 250, 500, 1000]
+                }
+              />
+              <View style={s.formula}>
+                <Text
+                  style={validIncrement ? s.accent : s.error}
+                  accessibilityLiveRegion="polite"
+                  numberOfLines={1}
+                  adjustsFontSizeToFit
+                >
+                  {validIncrement
+                    ? preview + ' ' + label
+                    : t('stack.step') +
+                      ' ' +
+                      fmt(1) +
+                      ' – ' +
+                      fmt(maxLevel) +
+                      ' ' +
+                      label}
+                </Text>
+              </View>
+              <Text style={s.small}>{t('stack.wheelHint')}</Text>
+            </>
+          ) : page === 'list' && book ? (
+            <>
+              {!overview ? (
+                <Text style={s.small}>
+                  {name} · {label}
+                </Text>
+              ) : null}
+              <AppButton
+                secondary
+                title={t('library.add')}
+                disabled={saving}
+                onPress={() =>
+                  open(
+                    book,
+                    undefined,
+                    false,
+                    selectedIndex === -1 ? initial : undefined,
+                  )
+                }
+              />
+              {book.items.map((item, i) => {
+                const base = baseMarks(item.recipe)!;
+                const span =
+                  fmt(base[0]) +
+                  ' – ' +
+                  fmt(base[base.length - 1]) +
+                  ' ' +
+                  label;
+                const chain =
+                  item.recipe.kind === 'steps'
+                    ? item.recipe.ranges
+                        .map((r) => r.steps.map(fmt).join(' / '))
+                        .join(' · ')
+                    : base
+                        .slice(1, 9)
+                        .map((v, n) => fmt(v - base[n]))
+                        .join(' / ');
+                const current = selectedIndex === i;
+                const caption = [
+                  span,
+                  item.recipe.extra
+                    ? '+' + fmt(item.recipe.extra) + ' ' + label
+                    : '',
+                ]
+                  .filter(Boolean)
+                  .join(' · ');
+                return (
+                  <WorkoutListRow
+                    key={i}
+                    index={i}
+                    disabled={saving}
+                    label={
+                      (item.name ? item.name + ' · ' : '') +
+                      caption +
+                      ' · ' +
+                      t('stack.step') +
+                      ' ' +
+                      chain +
+                      ' ' +
+                      label
+                    }
+                    selected={current}
+                    menu={menu === i}
+                    setMenu={(v) => setMenu(v ? i : undefined)}
+                    onLift={setHeld}
+                    canMove={(to) =>
+                      to !== i && to >= 0 && to < book.items.length
+                    }
+                    onMove={(to) => void commit({ type: 'move', index: i, to })}
+                    onDelete={() => void commit({ type: 'remove', index: i })}
+                    onPress={() => open(book, i, true)}
+                  >
+                    <Icon
+                      name={current ? 'checkmark-circle' : 'layers-outline'}
+                      size={22}
+                      color={current ? colors.primary : colors.textSecondary}
+                    />
+                    <View style={s.details}>
+                      {item.name ? (
+                        <Text style={s.body} numberOfLines={1}>
+                          {item.name}
+                        </Text>
+                      ) : null}
+                      <Text
+                        adjustsFontSizeToFit
+                        style={[s.body, current && s.selected]}
+                        numberOfLines={1}
+                      >
+                        {caption}
+                      </Text>
+                      <Text style={s.small} numberOfLines={1}>
+                        {t('stack.step')} · {chain} {label}
+                      </Text>
+                    </View>
+                    <Icon
+                      name="chevron-forward"
+                      size={18}
+                      color={colors.textSecondary}
+                    />
+                  </WorkoutListRow>
+                );
+              })}
+            </>
+          ) : page === 'pick' && template && levels ? (
+            <>
+              <View style={s.bar}>
+                <Text style={[s.body, s.flex]}>
+                  {nickname || name} · {label}
+                </Text>
+                <AppButton
+                  secondary
+                  title={t('templates.edit')}
+                  disabled={saving}
+                  onPress={() => setPage('edit')}
+                />
+              </View>
+              {extra ? (
+                <Text style={s.small}>
+                  {t('stack.extra')} +{fmt(extra)} {label}
+                </Text>
+              ) : null}
+              <PlateStack
+                exceptions={exceptions}
+                marks={marks}
+                extra={extra}
+                disabled={saving}
+                edit={(i) => choose(pickWeight ? i : undefined)}
+              />
+              {!pickWeight ? (
+                <AppButton
+                  title={t('library.select')}
+                  disabled={saving}
+                  onPress={() => choose()}
+                />
+              ) : null}
+            </>
+          ) : panel?.type === 'list' ? (
+            <ChainEditor initial={marks} mode={mode} apply={changeManual} />
+          ) : panel?.type === 'range' ? (
+            <RangeEditor
+              ranges={ranges}
+              index={panel.index}
+              extra={extra}
+              apply={changeRanges}
+            />
+          ) : panel?.type === 'extra' && template ? (
+            <SingleEditor
+              caption={t('stack.extra') + ' · ' + label}
+              initial={extra}
+              low={0}
+              high={maxLevel - (marks.at(-1) ?? 0)}
+              quick
+              apply={(v) => {
+                setTemplate({ ...template, extra: v });
+                setPanel(null);
+              }}
+            />
+          ) : panel?.type === 'plate' ? (
+            <SingleEditor
+              caption={
+                t('stack.manual') +
+                ' · ' +
+                t('stack.marks') +
+                ' ' +
+                formatNumber(locale, panel.index + 1)
+              }
+              initial={marks[panel.index]}
+              low={panel.index ? marks[panel.index - 1] + 1 : 0}
+              high={
+                panel.index === marks.length - 1
+                  ? maxLevel - extra
+                  : marks[panel.index + 1] - 1
+              }
+              quick={false}
+              apply={(v) =>
+                steps
+                  ? changeRanges(correctPlate(ranges, panel.index, v))
+                  : changeManual(
+                      marks.map((x, i) => (i === panel.index ? v : x)),
+                    )
+              }
+            />
+          ) : template ? (
+            <>
+              {!overview ? (
+                <Text style={s.small}>
+                  {name} · {label}
+                </Text>
+              ) : null}
+              <LocalizedTextInput
+                accessibilityLabel={t('stack.name')}
+                placeholder={t('stack.name')}
+                placeholderTextColor={colors.textSecondary}
+                style={[s.body, s.name]}
+                editable={!saving}
+                maxLength={60}
+                value={nickname}
+                onChangeText={setNickname}
+                returnKeyType="done"
+              />
+              <SegmentedControl
+                value={template.kind}
+                options={[
+                  { value: 'steps', label: t('stack.steps') },
+                  { value: 'manual', label: t('stack.manual') },
+                ]}
+                disabled={saving}
+                onChange={(kind) => {
+                  if (kind === template.kind) return;
+                  setTemplate(
+                    kind === 'steps'
+                      ? { kind, ranges, extra }
+                      : { kind, marks: manual ?? marks, extra },
+                  );
+                }}
+              />
+              {steps ? (
+                <>
+                  {ranges.map((r, i) => {
+                    const stage =
+                      t('stack.stage') + ' ' + formatNumber(locale, i + 1);
+                    return (
+                      <Pressable
+                        key={i}
+                        style={s.rangeRow}
+                        accessibilityRole="button"
+                        disabled={saving}
+                        onPress={() => setPanel({ type: 'range', index: i })}
+                      >
+                        <View style={s.flex}>
+                          <Text style={s.body}>
+                            {stage} · {fmt(r.low)} – {fmt(r.high)} {label}
+                          </Text>
+                          <Text style={s.stepText} numberOfLines={2}>
+                            {r.steps.map((v) => '+' + fmt(v)).join('  →  ')}
+                          </Text>
+                        </View>
+                        <Icon name="pencil" size={20} color={colors.primary} />
+                      </Pressable>
+                    );
+                  })}
+                  <AppButton
+                    secondary
+                    icon="add"
+                    title={t('stack.addRange')}
+                    disabled={
+                      saving ||
+                      ranges.at(-1)!.high + extra >= maxLevel - 1 ||
+                      marks.length > maxPlates - 2
+                    }
+                    onPress={() =>
+                      setPanel({ type: 'range', index: ranges.length })
+                    }
+                  />
+                </>
+              ) : (
+                <>
+                  <SegmentedControl
+                    value={mode}
+                    options={[
+                      { value: 'marks', label: t('stack.marks') },
+                      { value: 'deltas', label: t('stack.deltas') },
+                    ]}
+                    onChange={setMode}
+                    disabled={saving}
+                  />
+                  <Pressable
+                    style={s.preview}
+                    accessibilityRole="button"
+                    accessibilityLabel={t('templates.edit') + ' · ' + title}
+                    disabled={saving}
+                    onPress={() => setPanel({ type: 'list' })}
+                  >
+                    <View style={s.bar}>
+                      <Text style={[s.accent, s.flex]}>
+                        {title} · {formatNumber(locale, marks.length)}
+                      </Text>
+                      <Icon name="pencil" size={21} color={colors.primary} />
+                    </View>
+                    <Text
+                      style={s.body}
+                      numberOfLines={2}
+                      ellipsizeMode="middle"
+                    >
+                      {marks.length
+                        ? marks
+                            .map((x, i) =>
+                              mode === 'deltas' && i
+                                ? '+' + fmt(x - marks[i - 1])
+                                : fmt(x),
+                            )
+                            .join('  ')
+                        : '＋ ' + t('stack.add')}
+                    </Text>
+                  </Pressable>
+                </>
+              )}
+              <Pressable
+                accessibilityRole="button"
+                accessibilityLabel={t('stack.extra')}
+                accessibilityValue={{ text: fmt(extra) + ' ' + label }}
+                disabled={saving}
+                style={s.rangeRow}
+                onPress={() => setPanel({ type: 'extra' })}
+              >
+                <Text style={[s.body, s.flex]}>{t('stack.extra')}</Text>
+                <Text style={s.accent}>
+                  +{fmt(extra)} {label}
+                </Text>
+                <Icon name="chevron-forward" size={18} color={colors.primary} />
+              </Pressable>
+              {levels ? (
+                <>
+                  <Text style={s.small}>
+                    {t('stack.sequence')} · {formatNumber(locale, marks.length)}{' '}
+                    · {fmt(levels[0])} – {fmt(levels[levels.length - 1])}{' '}
+                    {label}
+                  </Text>
+                  <PlateStack
+                    exceptions={exceptions}
+                    marks={marks}
+                    extra={extra}
+                    edit={(index) => setPanel({ type: 'plate', index })}
+                    disabled={saving}
+                  />
+                </>
+              ) : marks.length ? (
+                <Text style={s.error}>
+                  {t('plates.total')} ≤ {fmt(maxLevel)} {label}
+                </Text>
+              ) : null}
+            </>
+          ) : !error ? (
+            <Text style={s.body}>{t('common.loading')}</Text>
+          ) : null}
+          {error && !panel && !guide && !uniform ? (
+            <>
+              <Text style={s.error}>{t('error.workoutUnsaved')}</Text>
+              <AppButton
+                title={t('common.retry')}
+                onPress={() => {
+                  setError(false);
+                  if (page === 'edit' && template) save();
+                  else reload(retry + 1);
+                }}
+              />
+            </>
+          ) : null}
+        </ScrollView>
+        {guide ? (
+          <AppButton title={t('common.done')} onPress={close} />
+        ) : uniform && fixed ? (
+          <AppButton
+            title={t('stack.save')}
+            prominent
+            disabled={!validIncrement}
+            onPress={() => {
+              if (validIncrement) fixed.apply(single.value / 100);
+            }}
+          />
+        ) : page === 'edit' && !panel && template ? (
+          <AppButton
+            title={t('stack.save')}
+            prominent
+            disabled={saving || !levels}
+            onPress={() => void save()}
+          />
+        ) : null}
+      </Animated.View>
+    </RulerArea>
   );
   if (embeddedBack) return content;
   return (

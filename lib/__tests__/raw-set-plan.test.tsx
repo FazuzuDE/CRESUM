@@ -387,7 +387,8 @@ it('shows only Save then Cancel below the pencil and waits for wheel settling', 
 
 it('preserves the mounted plan under an inert editor and routes back to the editor first', async () => {
   const initial = fixture();
-  const closePlan = jest.fn(), closeEntry = jest.fn();
+  const closePlan = jest.fn(),
+    closeEntry = jest.fn();
   const plan = (open: boolean) => (
     <RawSetPlan
       session={initial}
@@ -403,19 +404,31 @@ it('preserves the mounted plan under an inert editor and routes back to the edit
       onEntryBack={closeEntry}
     />
   );
-  await act(async () => { view = create(plan(false)); });
+  await act(async () => {
+    view = create(plan(false));
+  });
   try {
-    const content = () => view.root.findAllByType(View).find((node: any) => node.props.testID === 'raw-plan-content');
-    const modal = () => view.root.findAllByType(LocalizedModal).find((node: any) => node.props.swipeBack && node.props.onRequestClose);
+    const content = () =>
+      view.root
+        .findAllByType(View)
+        .find((node: any) => node.props.testID === 'raw-plan-content');
+    const modal = () =>
+      view.root
+        .findAllByType(LocalizedModal)
+        .find((node: any) => node.props.swipeBack && node.props.onRequestClose);
     const before = content();
     expect(before.props.pointerEvents).toBe('auto');
     act(() => view.update(plan(true)));
     expect(content()).toBe(before);
     expect(content().props.pointerEvents).toBe('none');
     expect(content().props.accessibilityElementsHidden).toBe(true);
-    expect(content().props.importantForAccessibility).toBe('no-hide-descendants');
+    expect(content().props.importantForAccessibility).toBe(
+      'no-hide-descendants',
+    );
     expect(content().props['aria-hidden']).toBe(true);
-    expect(view.root.findAllByProps({ testID: 'test-entry-overlay' }).length).toBeGreaterThan(0);
+    expect(
+      view.root.findAllByProps({ testID: 'test-entry-overlay' }).length,
+    ).toBeGreaterThan(0);
     act(() => modal().props.onRequestClose());
     expect(closeEntry).toHaveBeenCalledTimes(1);
     expect(closePlan).not.toHaveBeenCalled();
@@ -425,5 +438,7 @@ it('preserves the mounted plan under an inert editor and routes back to the edit
     expect(content().props['aria-hidden']).toBe(false);
     act(() => modal().props.onRequestClose());
     expect(closePlan).toHaveBeenCalledTimes(1);
-  } finally { act(() => view.unmount()); }
+  } finally {
+    act(() => view.unmount());
+  }
 });

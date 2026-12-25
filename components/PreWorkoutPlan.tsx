@@ -170,34 +170,37 @@ function PreWorkoutPlan({
   const index = exercise?.sets.findIndex((row) => row.id === editing);
   const set = exercise?.sets[index];
   const entryOverlay = set ? (
-      <SetEntrySheet
-        key={set.id}
-        planHost={entryBack}
-        planWarmNumber={exercise.sets.slice(0, index).filter(row => row.type === 'warmup').length + 1}
-        set={set}
-        libraryId={exercise.libraryId}
-        quickExerciseName={name}
-        setNumber={setNumberInGroup(draft, draft.currentExerciseIndex, index)}
-        weightStep={step}
-        onScale={exercise.exerciseGroup ? undefined : change}
-        busy={busy}
-        onSave={(values, type, extensions) => {
-          update((current) =>
-            saveSetEntry(
-              current,
-              draft.id,
-              exercise.id,
-              set.id,
-              values,
-              'always',
-              { type, ...extensions },
-            ),
-          );
-          edit(undefined);
-        }}
-        onCancel={() => edit(undefined)}
-      />
-    ) : null;
+    <SetEntrySheet
+      key={set.id}
+      planHost={entryBack}
+      planWarmNumber={
+        exercise.sets.slice(0, index).filter((row) => row.type === 'warmup')
+          .length + 1
+      }
+      set={set}
+      libraryId={exercise.libraryId}
+      quickExerciseName={name}
+      setNumber={setNumberInGroup(draft, draft.currentExerciseIndex, index)}
+      weightStep={step}
+      onScale={exercise.exerciseGroup ? undefined : change}
+      busy={busy}
+      onSave={(values, type, extensions) => {
+        update((current) =>
+          saveSetEntry(
+            current,
+            draft.id,
+            exercise.id,
+            set.id,
+            values,
+            'always',
+            { type, ...extensions },
+          ),
+        );
+        edit(undefined);
+      }}
+      onCancel={() => edit(undefined)}
+    />
+  ) : null;
   return (
     <RawSetPlan
       exerciseRestSeconds={exerciseRestSeconds}

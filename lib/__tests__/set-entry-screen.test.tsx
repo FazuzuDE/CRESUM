@@ -702,15 +702,22 @@ it('keeps keypad hundredths and applies the fixed step from the exact entry', ()
 it('keeps an embedded plan entry in the existing modal and cancels through host Back without saving', () => {
   const cancel = jest.fn();
   const onSave = jest.fn();
-  const planHost: { current: (() => void) | undefined } = { current: undefined };
+  const planHost: { current: (() => void) | undefined } = {
+    current: undefined,
+  };
   const v = render({
-    onScale: jest.fn(), planHost, planWarmNumber: 1,
+    onScale: jest.fn(),
+    planHost,
+    planWarmNumber: 1,
     set: { id: 'warm', type: 'warmup', weight: '18', reps: '8' },
-    onCancel: cancel, onSave,
+    onCancel: cancel,
+    onSave,
   });
   try {
     expect(v.root.findAllByType(Modal)).toHaveLength(0);
-    expect(v.root.findAllByProps({ testID: 'raw-plan-entry-panel' }).length).toBeGreaterThan(0);
+    expect(
+      v.root.findAllByProps({ testID: 'raw-plan-entry-panel' }).length,
+    ).toBeGreaterThan(0);
     expect(typeof planHost.current).toBe('function');
     act(() => planHost.current?.());
     expect(cancel).toHaveBeenCalledTimes(1);
