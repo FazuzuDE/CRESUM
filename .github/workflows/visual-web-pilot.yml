@@ -44,7 +44,7 @@ jobs:
           const fs = require('node:fs');
           const prettier = require('prettier');
           (async () => {
-            const paths = ['docs/handoff/SHIFT_STATUS.md', 'scripts/visual-web-capture.cjs'];
+            const paths = ['docs/handoff/SHIFT_STATUS.md', 'scripts/visual-web-capture.cjs', 'scripts/visual-web-fixture.json', 'lib/__tests__/visual-web-fixture.test.ts'];
             for (const [index, path] of paths.entries()) {
               const source = fs.readFileSync(path, 'utf8');
               const formatted = await prettier.format(source, { ...await prettier.resolveConfig(path), filepath: path });
@@ -58,6 +58,8 @@ jobs:
             }
           })().catch((error) => { console.error(error); process.exitCode = 1; });
           NODE
+      - name: Verify the exact synthetic storage fixture
+        run: npm test -- --runTestsByPath lib/__tests__/visual-web-fixture.test.ts
       - name: Provision isolated browser
         run: |
           npm install --prefix "$RUNNER_TEMP/cresum-visual-browser" --no-audit --no-fund --save-exact playwright@1.62.1

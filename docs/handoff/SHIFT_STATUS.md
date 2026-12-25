@@ -417,7 +417,6 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   and its linked PR. Native acceptance remains pending. Exercise wheel
   settling, exact input, large type, narrow screens and RTL on both platforms.
 
-
 ## 2026-12-25 — Actual Raw V11 screenshot pilot
 
 - [PR #617](https://github.com/FazuzuDE/CRESUM/pull/617) merged as

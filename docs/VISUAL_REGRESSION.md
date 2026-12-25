@@ -65,7 +65,8 @@ do not start paid EAS builds or change signing/access for this workflow.
 
 The first state is the warm-up set editor (machine shoulder press, 18 kg
 and 8 repetitions), Russian and Raw, at 398 × 918 CSS pixels, DPR 1.
-The fixture is synthetic. The approved visual reference is
+The fixture is synthetic and validated by the strict workout repository before
+capture. The approved visual reference is
 `docs/handoff/raw-v2-gallery/v11-07-edit-set.jpg`. The real current
 implementation may differ; document the differences rather than accepting
 the candidate unconditionally.
