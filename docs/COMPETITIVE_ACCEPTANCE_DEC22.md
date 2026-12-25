@@ -73,3 +73,13 @@ Exercise and program notes with the same ID remain independent. Verify that
 an invalid URL leaves the draft unchanged, cancellation preserves the draft,
 and a saved explicit video URL opens only on a press after reopening the
 note. A failed native open shows an error without modifying saved text.
+
+### C20-04 — previous recorded result
+
+A finished workout can contain a skipped planned exercise. Select the latest
+finished workout that has a recorded result for the matching exercise rather
+than hiding a real earlier result behind an unused planned row. A completed
+cardio timer with recorded elapsed time remains eligible. Preserve the set
+ordinal and leave missing results empty, without borrowing from older
+workouts. Validate skipped and repeated exercises, cardio, ties, and cutoff.
+This does not implement progression or modify saved history.

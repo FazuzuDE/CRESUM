@@ -372,8 +372,13 @@ export function previousExerciseSource(
       !isPriorWorkout(item, session)
     )
       continue;
-    const match = item.exercises.find((exercise) =>
-      exerciseIdsMatch(exercise.libraryId, libraryId),
+    // A routine can be finished while a planned exercise was skipped.
+    // It must not hide an older exercise with recorded results.
+    const match = item.exercises.find(
+      (exercise) =>
+        exerciseIdsMatch(exercise.libraryId, libraryId) &&
+        (exercise.sets.some(isSetComplete) ||
+          (exercise.cardio?.elapsedMs ?? 0) > 0),
     );
     if (match) {
       previous = { exercise: match, workout: item };
