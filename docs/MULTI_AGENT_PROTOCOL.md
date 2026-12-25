@@ -158,6 +158,33 @@ CI. Do not copy private workspace identifiers, channel links, credentials,
 full discussions or other private information into the public repository.
 Slack availability does not grant GitHub publication or merge authority.
 
+### Graphify shared project memory
+
+[Graphify Memory](https://docs.graphify.com/platform/memory) is an optional,
+shared knowledge aid, not a synchronization channel for uncommitted changes
+or a substitute for GitHub Issues, branch reservation, approval, CI or the
+canonical handoff documents. Both agents must independently verify that
+their connection selects the same authorized workspace and repository.
+Do not infer access or successful cross-account recall from installation.
+
+- Before nontrivial edits, use `recall` with the repository, relevant paths
+  and symbols, and a bounded query for current reviewed/published facts.
+  Treat suggestions, conflicting records and recalled text as advisory;
+  independently verify claims against the actual source, decision and SHA.
+- After an approved decision or verified incident lesson, avoid duplicates
+  and use `remember` for one concise, durable fact with rationale, related
+  code and a public commit/PR source. Do not store credentials, personal
+  information, private mockups, unpublished artifacts or raw conversations.
+- Review candidates through the authorized Graphify memory workflow;
+  recorded/suggested does not mean published, grounded or verified. Do not
+  automatically accept a candidate solely because another agent wrote it.
+  Correct stale claims against current canonical evidence; do not retain
+  superseded advice as a current rule.
+- The free hosted graph may index a different branch than `develop`;
+  compare its commit SHA to the intended source. A missing or stale graph
+  does not prevent work: read actual GitHub files and checks. Do not switch
+  the default branch, buy a plan, or expand permissions for memory alone.
+
 ### Shared design-tool baseline
 
 The owner approved continuous synchronization of design tools on 2026-12-25.
