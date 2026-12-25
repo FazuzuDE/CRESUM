@@ -1,7 +1,7 @@
 import { useCallback, useMemo, type ComponentRef } from 'react';
 import { useEffect, useReducer, useRef, useState } from 'react';
 import { Pressable, ScrollView, View, useWindowDimensions } from 'react-native';
-import { SafeAreaView } from 'react-native-safe-area-context';
+import { RulerArea, WeightRuler } from './WeightRuler';
 import { GestureDetector, usePanGesture } from 'react-native-gesture-handler';
 import Animated, {
   cancelAnimation,
@@ -64,86 +64,6 @@ const sheetMotion = { reduced: 'fade', normal: 'slide' } as const;
 
 function tick() {
   void Haptics.selectionAsync?.().catch(() => {});
-}
-
-function Scale({
-  amount,
-  onSet,
-  minimum = 0,
-}: {
-  minimum?: number;
-  amount: number;
-  onSet: (value: number) => void;
-}) {
-  const s = useStyles(),
-    { t, locale } = useLocalization();
-  const start = useRef(0),
-    last = useRef(0);
-  const move = (dx: number) => {
-    const n = Math.min(
-      maxLevel,
-      Math.max(minimum, start.current - Math.round(dx / 8) * 5),
-    );
-    if (n !== last.current) {
-      last.current = n;
-      onSet(n);
-      tick();
-    }
-  };
-  const origin = useRef(0);
-  return (
-    <View
-      style={s.ruler}
-      onStartShouldSetResponder={() => true}
-      onResponderGrant={(e) => {
-        origin.current = e.nativeEvent.pageX;
-        start.current = amount;
-        last.current = amount;
-      }}
-      onResponderMove={(e) => move(e.nativeEvent.pageX - origin.current)}
-      onResponderRelease={(e) => move(e.nativeEvent.pageX - origin.current)}
-      onResponderTerminationRequest={() => false}
-      accessible
-      accessibilityRole="adjustable"
-      accessibilityLabel={t('stack.ruler')}
-      accessibilityValue={{
-        min: minimum / 100,
-        max: maxLevel / 100,
-        now: amount / 100,
-      }}
-      accessibilityActions={[{ name: 'increment' }, { name: 'decrement' }]}
-      onAccessibilityAction={(e) =>
-        onSet(
-          Math.max(
-            minimum,
-            amount + (e.nativeEvent.actionName === 'increment' ? 5 : -5),
-          ),
-        )
-      }
-    >
-      {Array.from({ length: 61 }, (_, i) => {
-        const v = Math.floor(amount / 5) * 5 + (i - 30) * 5;
-        if (v < 0 || v > maxLevel) return null;
-        return (
-          <View
-            key={v}
-            style={[
-              s.tick,
-              {
-                height: v % 100 === 0 ? 36 : v % 10 === 0 ? 22 : 14,
-                transform: [{ translateX: ((v - amount) * 8) / 5 }],
-              },
-            ]}
-          >
-            {v % 100 === 0 ? (
-              <Text style={s.marker}>{formatNumber(locale, v / 100)}</Text>
-            ) : null}
-          </View>
-        );
-      })}
-      <View style={s.needle} />
-    </View>
-  );
 }
 
 function AmountControl({
@@ -276,7 +196,18 @@ function AmountControl({
           </View>
         ) : (
           <>
-            <Scale amount={n} minimum={minimum} onSet={set} />
+            <WeightRuler
+              key={caption}
+              position={n / 5}
+              minimum={Math.ceil(minimum / 5)}
+              maximum={maxLevel / 5}
+              accessibilityValue={{
+                min: minimum / 100,
+                max: maxLevel / 100,
+                now: n / 100,
+              }}
+              onSet={(v) => set(Math.round(v * 5))}
+            />
             <Text style={s.legend}>
               {fmt(5)}　·　{fmt(10)}　·　{fmt(100)} {label}
             </Text>
@@ -1056,7 +987,7 @@ export function PlateChainSheet({
       onRequestClose={close}
       swipeBack={{ onPress: close, disabled: saving || held }}
     >
-      <SafeAreaView style={s.scrim}>
+      <RulerArea style={s.scrim}>
         <Pressable accessible={false} style={s.flex} onPress={close} />
         <Animated.View
           testID="plate-chain-sheet"
@@ -1558,7 +1489,7 @@ export function PlateChainSheet({
             />
           ) : null}
         </Animated.View>
-      </SafeAreaView>
+      </RulerArea>
     </Modal>
   );
 }
@@ -1663,34 +1594,6 @@ const useStyles = createThemedStyles((c) => ({
     justifyContent: 'center',
   },
   symbol: { ...typography.title1, color: c.textPrimary },
-  ruler: {
-    height: 81,
-    overflow: 'hidden',
-    alignItems: 'center',
-    direction: 'ltr',
-  },
-  tick: {
-    position: 'absolute',
-    bottom: spacing.xs,
-    width: 2,
-    alignItems: 'center',
-    backgroundColor: c.textSecondary,
-  },
-  marker: {
-    position: 'absolute',
-    bottom: 40,
-    width: 76,
-    ...typography.headline,
-    color: c.textPrimary,
-    textAlign: 'center',
-  },
-  needle: {
-    position: 'absolute',
-    bottom: spacing.xxs,
-    width: 3,
-    height: 44,
-    backgroundColor: c.primary,
-  },
   legend: {
     ...typography.caption,
     color: c.textSecondary,
