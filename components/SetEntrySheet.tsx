@@ -497,11 +497,9 @@ export function SetEntrySheet({
     s.container,
     rawRuler && s.rawContainer,
     bottomSheet && s.panel,
-    compactPlan &&
-      !showDetails && [
-        s.compactPlanPanel,
-        { height: mode === 'wheel' ? 374 : 508 },
-      ],
+    compactPlan && !showDetails
+      ? [s.compactPlanPanel, { height: mode === 'wheel' ? 374 : 508 }]
+      : s.expandedContainer,
   ];
   const panelBehavior = Platform.OS === 'ios' ? 'padding' : 'height';
   const entryTitle = (
@@ -1105,7 +1103,16 @@ const useStyles = createThemedStyles((colors) => ({
     borderTopRightRadius: radius.xl,
     paddingTop: spacing.md,
   },
-  compactPlanPanel: { flex: 0, paddingTop: spacing.xs, gap: spacing.xs },
+  // A zero flex basis overrides explicit height on React Native Web.
+  // Use auto basis and no shrink for the fixed-height compact panel.
+  compactPlanPanel: {
+    flexGrow: 0,
+    flexShrink: 0,
+    flexBasis: 'auto',
+    paddingTop: spacing.xs,
+    gap: spacing.xs,
+  },
+  expandedContainer: { flex: 1 },
   planHandleArea: {
     minHeight: 16,
     alignItems: 'center',
@@ -1142,7 +1149,6 @@ const useStyles = createThemedStyles((colors) => ({
   confirmation: { padding: spacing.lg, gap: spacing.md },
   root: { flex: 1, backgroundColor: colors.surface },
   container: {
-    flex: 1,
     padding: spacing.lg,
     gap: spacing.md,
     width: '100%',

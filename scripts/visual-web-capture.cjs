@@ -280,7 +280,14 @@ async function main() {
                 (element) => element.getAttribute('aria-label') === repsLabel,
               );
               const rect = (element) => element?.getBoundingClientRect();
-              const visible = (box) => box && box.width > 0 && box.height > 0;
+              const visible = (box) =>
+                box &&
+                box.width > 0 &&
+                box.height > 0 &&
+                box.x >= -1 &&
+                box.y >= -1 &&
+                box.right <= innerWidth + 1 &&
+                box.bottom <= innerHeight + 1;
               const rulerBox = rect(ruler);
               const needle = rect(ruler?.lastElementChild);
               const weightText = ruler?.previousElementSibling;
@@ -374,7 +381,11 @@ async function main() {
         assert.deepEqual(failures, []);
         const boundsBefore = await panel.boundingBox();
         assert.ok(
-          boundsBefore && boundsBefore.y > 490 && boundsBefore.height <= 420,
+          boundsBefore &&
+            boundsBefore.y > 490 &&
+            boundsBefore.height >= 350 &&
+            boundsBefore.height <= 420 &&
+            boundsBefore.y + boundsBefore.height <= 919,
           'Compact plan editor must leave the underlying plan visibly present',
         );
         const planBounds = await plan.boundingBox();
@@ -382,6 +393,22 @@ async function main() {
           planBounds && planBounds.height >= 850,
           'The real plan remains mounted behind the editor',
         );
+        for (const [label, control] of [
+          ['Details', details],
+          ['Close', close],
+          ['Keyboard', keyboardMode],
+          ['Save', save],
+        ]) {
+          const box = await control.boundingBox();
+          assert.ok(
+            box &&
+              box.x >= 0 &&
+              box.y >= boundsBefore.y &&
+              box.x + box.width <= 399 &&
+              box.y + box.height <= 919,
+            `${label} must be fully reachable inside the visible panel`,
+          );
+        }
         const geometryBefore = await readGeometry();
         const file = 'v11-edit-set-raw-ru.png';
         await page.screenshot({

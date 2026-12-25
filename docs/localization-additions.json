@@ -12650,5 +12650,93 @@
     "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:fontVariant/ObjectLiteralExpression/PropertyAssignment:rawValue",
     "kind": "internal",
     "reason": "React Native font variant for fixed-width weight digits."
+  },
+  {
+    "file": "components/RawSetPlan.tsx",
+    "line": 199,
+    "text": "none",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:pointerEvents/JsxAttributes",
+    "kind": "internal",
+    "reason": "React Native pointer events for the inactive plan behind the embedded editor."
+  },
+  {
+    "file": "components/RawSetPlan.tsx",
+    "line": 199,
+    "text": "auto",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:pointerEvents/JsxAttributes",
+    "kind": "internal",
+    "reason": "React Native pointer events for the inactive plan behind the embedded editor."
+  },
+  {
+    "file": "components/RawSetPlan.tsx",
+    "line": 202,
+    "text": "no-hide-descendants",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:importantForAccessibility/JsxAttributes",
+    "kind": "internal",
+    "reason": "React Native accessibility visibility for the inactive plan behind the editor."
+  },
+  {
+    "file": "components/RawSetPlan.tsx",
+    "line": 202,
+    "text": "auto",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:importantForAccessibility/JsxAttributes",
+    "kind": "internal",
+    "reason": "React Native accessibility visibility for the inactive plan behind the editor."
+  },
+  {
+    "file": "components/SetEntrySheet.tsx",
+    "line": 504,
+    "text": "padding",
+    "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "React Native keyboard avoiding behavior identifier."
+  },
+  {
+    "file": "components/SetEntrySheet.tsx",
+    "line": 504,
+    "text": "height",
+    "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "React Native keyboard avoiding behavior identifier."
+  },
+  {
+    "file": "components/SetEntrySheet.tsx",
+    "line": 952,
+    "text": "keypad",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ArrowFunction/JsxExpression",
+    "kind": "internal",
+    "reason": "Internal set-entry input-mode discriminant; accessible label is localized."
+  },
+  {
+    "file": "components/SetEntrySheet.tsx",
+    "line": 952,
+    "text": "wheel",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ArrowFunction/JsxExpression",
+    "kind": "internal",
+    "reason": "Internal set-entry input-mode discriminant; accessible label is localized."
+  },
+  {
+    "file": "components/SetEntrySheet.tsx",
+    "line": 955,
+    "text": "keypad-outline",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Ionicons glyph identifiers for localized input-mode control."
+  },
+  {
+    "file": "components/SetEntrySheet.tsx",
+    "line": 955,
+    "text": "options-outline",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Ionicons glyph identifiers for localized input-mode control."
+  },
+  {
+    "file": "components/SetEntrySheet.tsx",
+    "line": 1007,
+    "text": "raw-plan-entry-panel",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
+    "kind": "internal",
+    "reason": "Stable test identifier for the embedded plan entry panel."
   }
 ]
