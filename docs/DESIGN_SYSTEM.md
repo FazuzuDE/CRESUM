@@ -16,11 +16,20 @@ keypad. Keep Save left and Cancel right in left-to-right layouts. Wait
 for motion to settle before saving. Sound, touch and visual acceptance
 on physical iOS and Android devices remain separate checks.
 
-At 398 × 918 with default text size, align the compact ruler sheet with
-V11 07 at y=562 (356 points tall). Preserve the wheel, controls and touch
-targets by tightening the vertical gaps. In the full-height narrow plan,
-show the selected repetitions and adjacent rows immediately on return
-from the keypad. The configured weight and reps must stay unchanged.
+The standard single-sided plan editor uses one bottom sheet at 398 × 918,
+374 × 700 and 320 × 640. Keep the 356-point ruler height (top 562, 344 and
+284 respectively), adjusting side insets on narrow screens. Retain the
+handle, set title, type control and Cancel above the horizontal weight ruler
+and separate reps wheel. Keep the stack link, keyboard and marked Save
+action in that order. On compact plans the header close button cancels.
+Do not collapse touch targets below 44 points. Allow scrolling for large
+type, bilateral entries, very short heights and expanded controls.
+
+Use the same keyboard button in both modes. Show the keyboard to enter
+digits and the shared slashed keyboard to hide them. Expose a localized
+action and expanded state on the button. The decorative icon has no
+separate accessible name. On return, immediately center the selected
+repetitions with their available neighbors and preserve the weight.
 
 Keep the current exercise name and thumbnail above the scrolling set list
 on regular phone viewports. In the compact plan editor the underlying plan

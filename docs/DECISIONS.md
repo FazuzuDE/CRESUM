@@ -1,5 +1,13 @@
 # CRESUM Decision Log
 
+## 2026-12-26 — Raw V11 phone widths (#621)
+
+Keep the same compact plan editor composition on narrow phones. Adapt
+spacing and the keypad height to the viewport. Preserve the approved ruler,
+repetition wheel and the marked Save action. Toggle the inline keypad using
+the keyboard and its existing crossed-out variant. The owner reviews the
+three rendered sizes before integration. See [visual QA](VISUAL_REGRESSION.md).
+
 ## 2026-12-25 — Visual fidelity as a pre-merge requirement
 
 The owner approved mandatory visual comparison before merging UI changes.

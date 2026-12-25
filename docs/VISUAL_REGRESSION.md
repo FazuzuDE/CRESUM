@@ -106,12 +106,22 @@ or cancellation behavior.
 
 ### Compact height and narrow returns (Issue #621)
 
-At 398 × 918 the reference sheet starts at y=562 and is 356 px tall.
-At 374 × 700 use the full-height fallback. Switch from ruler to keypad
-and back twice. Each return must show the aligned 18 kg graduation and
-8 centered between 7 and 9 before and after capture. Compare the narrow
-PNGs byte for byte and record both measurements in the report. Cancel
-must restore the unchanged plan. Do not mask late rows with a delay.
+Run the same exercise through two fresh contexts per size at 398 × 918,
+374 × 700 and 320 × 640. Check the 356 px bottom sheet starts at y=562,
+344 and 284 respectively. Require the visible exercise title, actual web
+blur, ruler needle, highlighted repetitions, secondary controls and
+unobstructed actions on all three sizes. Check keyboard button semantics
+and the decorative SVG separately.
+
+Use real clicks. Switch to the keypad and back twice per context. Measure
+18 kg and centered 7 / 8 / 9 immediately after each return and again after
+capture. Do not mask late rows with a delay. Check 1, 12, 99, 100 and 8
+through digit entry. Verify Cancel leaves the 18 × 8 row unchanged after
+an edit, then Save commits 18 × 12. Compare exact PNG bytes within each
+context and run the zero-tolerance pixel comparison across contexts.
+The report and per-width first/repeat folders retain receipts, geometry,
+keypad and return states. Compare the actual candidate to V11 07 visually.
+Never treat repeatability as owner approval.
 
 ### Earlier horizontal ruler follow-up (Issue #619)
 
