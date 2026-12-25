@@ -86,6 +86,29 @@ export hashes, PNGs, receipts and repeat drift. Output is written beneath
 evidence is not approval; never compare a mockup as a pixel baseline.
 A physical iPhone and Android check remains separate.
 
+### First observed pilot result
+
+[Draft run 51811535243](https://github.com/FazuzuDE/CRESUM/actions/runs/51811535243)
+captured the actual web screen twice from
+`72776e37248e0039a67c31409bc3d8e9eb989096` (0.6.18).
+Both 398 × 918 PNGs and their receipts were recovered from the job logs and
+independently checked against their SHA-256 hashes and the approved reference.
+The selected values were 18 kg and 8 repetitions and both were centered in
+the selection band in both captures. The exact synthetic repository fixture
+passed both targeted tests.
+
+The two screenshots differed by 179 of 365364 pixels (0.049%), with maximum
+channel difference 125 in a small region of the repetitions wheel. The
+strict zero-drift comparison failed; capture succeeded, but no tolerance
+or accepted baseline was established. The observed web screen uses a
+full-height editor with visible vertical wheels and a large empty area,
+rather than the approved compact bottom sheet over the set plan. This
+is a design-review finding, not evidence that native iOS or Android behaves
+the same. Confirm on physical devices and review the horizontal ruler
+work in Issue #619 before accepting a new baseline. The temporary capture
+workflow was removed before the final production CI; the required 13 CI
+gates remain unchanged.
+
 ## Compare actual captures
 
 The comparator uses the already resolved, pinned PNG decoder for
