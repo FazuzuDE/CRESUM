@@ -532,3 +532,97 @@ it('uses localized four- and eight-week controls and empty chart text on languag
     act(() => ui.view.unmount());
   }
 });
+
+it('keeps chart selection and activation within the visible workouts after narrowing the period', async () => {
+  const oldest = {
+    workoutId: 'old',
+    workoutName: 'OUTSIDE_WINDOW',
+    finishedAt: now - 2 * 86400000,
+    volume: 41.25,
+  };
+  const earlier = {
+    workoutId: 'second',
+    workoutName: 'EARLY_SESSION',
+    finishedAt: now - 1200,
+    volume: 61.5,
+  };
+  const later = {
+    workoutId: 'third',
+    workoutName: 'LATER_SESSION',
+    finishedAt: earlier.finishedAt,
+    volume: 85.75,
+  };
+  // Exercise stable ID ordering for equal timestamps, not the input order.
+  const values = [later, oldest, earlier];
+  const before = JSON.stringify(values);
+  const onSelectPoint = jest.fn();
+  const ui = await setup(
+    <VolumeTrendChart
+      workouts={values}
+      start={now - 3 * 86400000}
+      end={now}
+      onSelectPoint={onSelectPoint}
+    />,
+  );
+  const chart = () =>
+    ui.view.root
+      .findAll(isPressable)
+      .find(
+        (n: { props: { accessibilityRole?: string } }) =>
+          n.props.accessibilityRole === 'adjustable',
+      )!;
+  const label = () => chart().props.accessibilityLabel;
+  const action = (actionName: 'increment' | 'decrement' | 'activate') =>
+    act(async () => {
+      chart().props.onAccessibilityAction({ nativeEvent: { actionName } });
+    });
+  const renderWindow = (workouts: typeof values) =>
+    act(async () => {
+      ui.view.update(
+        <LocalizationProvider store={ui.locale}>
+          <VolumeTrendChart
+            workouts={workouts}
+            start={now - 86400000}
+            end={now}
+            onSelectPoint={onSelectPoint}
+          />
+        </LocalizationProvider>,
+      );
+    });
+  try {
+    expect(label()).toContain('LATER_SESSION');
+    await action('decrement');
+    expect(label()).toContain('EARLY_SESSION');
+    await action('decrement');
+    expect(label()).toContain('OUTSIDE_WINDOW');
+
+    await renderWindow([later, earlier]);
+    expect(label()).toContain('LATER_SESSION');
+    expect(label()).not.toContain('OUTSIDE_WINDOW');
+    await action('increment');
+    expect(label()).toContain('LATER_SESSION');
+    await action('decrement');
+    await action('decrement');
+    expect(label()).toContain('EARLY_SESSION');
+    await action('activate');
+    expect(onSelectPoint).toHaveBeenLastCalledWith(earlier);
+
+    await renderWindow([later]);
+    expect(label()).toContain('LATER_SESSION');
+    await action('activate');
+    expect(onSelectPoint).toHaveBeenLastCalledWith(later);
+
+    await renderWindow([]);
+    const t = createTranslator('ru');
+    expect(label()).toBe(
+      t('chart.curve', { measure: t('chart.workoutVolume') }),
+    );
+    await action('increment');
+    await action('decrement');
+    await action('activate');
+    expect(onSelectPoint.mock.calls).toEqual([[earlier], [later]]);
+    expect(JSON.stringify(values)).toBe(before);
+  } finally {
+    act(() => ui.view.unmount());
+  }
+});

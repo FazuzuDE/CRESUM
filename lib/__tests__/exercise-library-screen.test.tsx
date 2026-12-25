@@ -786,3 +786,76 @@ it('keeps Raw favorites, details and discovery independent from the original wor
     await AsyncStorage.clear();
   }
 });
+
+it.each(['original', 'raw'] as const)(
+  'keeps rapid query changes, filters and selection correct in the %s library',
+  async (design) => {
+    const onToggle = jest.fn();
+    const onClose = jest.fn();
+    const selectedIds = ['barbell-bench-press'];
+    const storage = {
+      getItem: async (key: string) =>
+        ({ [HOME_DESIGN_KEY]: design })[key] ?? null,
+      setItem: async () => {},
+    };
+    let view!: ReturnType<typeof create>;
+    const library = (visible: boolean) => (
+      <AppThemeProvider storage={storage}>
+        <ExerciseLibrary
+          visible={visible}
+          onClose={onClose}
+          onToggle={onToggle}
+          selectedIds={selectedIds}
+        />
+      </AppThemeProvider>
+    );
+    const search = () => view.root.findByType(TextInput);
+    const changeQuery = (query: string) =>
+      act(() => search().props.onChangeText(query));
+    try {
+      await act(async () => {
+        view = create(library(true));
+      });
+      changeQuery('not-a-real-exercise');
+      expect(renderedText(view.toJSON())).toContain('No exercises found');
+
+      changeQuery('');
+      chooseFilter(view, 'Filter muscle All', 'Chest');
+      chooseFilter(view, 'Filter equipment All', 'Dumbbell');
+      act(() => {
+        search().props.onChangeText('not-a-real-exercise');
+        search().props.onChangeText('');
+        search().props.onChangeText('incline dumbbell press');
+      });
+      expect(search().props.value).toBe('incline dumbbell press');
+      expect(resultLabels(view, 'Select Incline Dumbbell Press')).toHaveLength(
+        1,
+      );
+      expect(resultLabels(view, 'Select Barbell Bench Press')).toEqual([]);
+      expect(onToggle).not.toHaveBeenCalled();
+
+      await act(async () => {
+        view.update(library(false));
+      });
+      await act(async () => {
+        view.update(library(true));
+      });
+      expect(search().props.value).toBe('');
+      expect(findPressable(view, 'Filter muscle All')).toBeDefined();
+      expect(findPressable(view, 'Filter equipment All')).toBeDefined();
+      expect(
+        findPressable(view, 'Select Barbell Bench Press')?.props
+          .accessibilityState,
+      ).toMatchObject({ checked: true });
+
+      changeQuery('молотки');
+      expect(resultLabels(view, 'Select Hammer Curl')).toHaveLength(1);
+      expect(onToggle).not.toHaveBeenCalled();
+      act(() => findPressable(view, 'Select Hammer Curl').props.onPress());
+      expect(onToggle.mock.calls).toEqual([['hammer-curl']]);
+      expect(selectedIds).toEqual(['barbell-bench-press']);
+    } finally {
+      if (view) await act(async () => view.unmount());
+    }
+  },
+);
