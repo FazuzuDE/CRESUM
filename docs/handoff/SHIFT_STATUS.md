@@ -378,3 +378,21 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   synthetic screenshot and separately reviewed baseline, not a claim that
   native screens have already been accepted. C22-02 finish mockup approval
   is still separate.
+
+## 2026-12-25 — Graphify project memory and branch-change readiness
+
+- [PR #615](https://github.com/FazuzuDE/CRESUM/pull/615) merged as
+  `182b5910bc181c6adceb47f338cca79986e35ec6` (0.6.15).
+  [Exact PR CI 51791455862](https://github.com/FazuzuDE/CRESUM/actions/runs/51791455862)
+  and [develop CI 51793869281](https://github.com/FazuzuDE/CRESUM/actions/runs/51793869281)
+  passed all 13 mandatory jobs; screenshot receipt fixture checks passed 10/10.
+  Actual capture, approved baseline and native-device acceptance remain pending.
+- Graphify shared memory: the primary account retrieved five published public
+  project facts, but source anchoring and second-account recall are unverified.
+  Record the approved workflow and reversible migration prerequisites; GitHub
+  remains canonical. No setting, access, dependency, infrastructure or runtime
+  change is made by this documentation patch. Exact candidate CI is pending.
+- Next: verify current refs, queue, external integration dependencies and the
+  administrator's ability to switch the default branch. Keep `main` intact;
+  stop if any required verification is missing. C22-02 remains subject to
+  separate visual approval.

@@ -23,6 +23,9 @@ HEAD и статусы PR: датированные снимки ниже не �
 ## Координация нескольких агентов
 
 Перед началом или передачей задачи прочитать [Multi-Agent Development Protocol V1](MULTI_AGENT_PROTOCOL.md).
+Если Graphify доступен, применять [общую проектную память](MULTI_AGENT_PROTOCOL.md#graphify-shared-project-memory),
+сверяя факты с актуальным GitHub. [План обратимой смены default branch](INFRASTRUCTURE.md#план-обратимой-смены-default-branch-для-graphify)
+не является подтверждением уже выполненного перехода.
 Для визуальных задач сверить [набор дизайн-инструментов](MULTI_AGENT_PROTOCOL.md#shared-design-tool-baseline) и доступность в своём аккаунте. GitHub Issue и рабочая ветка фиксируют владельца, checkpoint и следующий шаг. Не дублировать занятую задачу; слияние контролирует владелец.
 
 ## Новое упражнение или тренажёр
