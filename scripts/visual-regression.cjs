@@ -1,6 +1,7 @@
 // Development-only screenshot comparison. Never imported by the application.
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
+const { Buffer } = require('node:buffer');
 const path = require('node:path');
 const crypto = require('node:crypto');
 const { PNG } = require('pngjs');

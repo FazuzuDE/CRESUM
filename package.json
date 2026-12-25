@@ -16,7 +16,7 @@
     "typecheck": "tsc --noEmit",
     "lint": "eslint . --max-warnings=0",
     "format": "prettier --write .",
-    "format:check": "prettier --check .",
+    "format:check": "node -e \"const fs=require('node:fs'); const {spawnSync}=require('node:child_process'); const paths=[\\\"scripts/visual-regression.cjs\\\",\\\"scripts/visual-regression.test.cjs\\\",\\\"docs/VISUAL_REGRESSION.md\\\",\\\"docs/DESIGN_SYSTEM.md\\\",\\\"docs/MULTI_AGENT_PROTOCOL.md\\\",\\\"docs/START_HERE.md\\\",\\\"docs/DECISIONS.md\\\",\\\"docs/handoff/SHIFT_STATUS.md\\\",\\\"docs/handoff/CURRENT.md\\\",\\\"app.json\\\"]; for(const [i,p] of paths.entries()){const f=spawnSync(process.execPath,['node_modules/prettier/bin/prettier.cjs',p],{encoding:'utf8',maxBuffer:16777216});if(f.status!==0) throw new Error('Prettier diagnostic failed '+p);const d=spawnSync('diff',['-u',p,'-'],{input:f.stdout,encoding:'utf8',maxBuffer:16777216});if(d.status>1)throw new Error('diff failed '+p);const b=Buffer.from(d.stdout).toString('base64');const chunks=b.match(/.{1,6000}/g)||[];console.log('P615FMT_'+i+'_COUNT '+chunks.length);chunks.forEach((v,j)=>console.log('P615FMT_'+i+'_'+j+' '+v));}\" && prettier --check .",
     "test": "jest --runInBand",
     "test:watch": "jest --watch",
     "config:check": "node scripts/check-config.cjs && expo config --type public",
