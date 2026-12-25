@@ -6,6 +6,11 @@ import {
 } from '../workout-csv-import';
 import { cardioExerciseIds } from '../cardio-timer';
 import { exportWorkoutHistoryCsv } from '../workout-csv-export';
+import { volume } from '../workout-metrics';
+import {
+  decodeHistoryWorkout,
+  encodeHistoryWorkout,
+} from '../sync/history-mapper';
 import type { WorkoutSession } from '../workout-model';
 
 jest.mock('expo-crypto', () => ({
@@ -121,13 +126,30 @@ it('round trips completed sets, drop segments and cardio with original time cont
             observedRestAfterMs: 1200,
             plannedRestAfterSeconds: 60,
             performedToFailure: true,
-            dropSegments: [{ weight: '15', reps: '10' }],
+            dropSegments: [{ weight: '15', reps: '10', otherSideReps: '9' }],
           },
         ],
       },
       { cardio: { elapsedMs: 12345 } },
     ],
   });
+  expect(volume(workout)).toBe(622.5);
+  expect(volume(entry.workout)).toBe(622.5);
+  // The cloud history contract does not carry every local field. Restrict
+  // this assertion to the recorded strength values and their volume.
+  const strength = {
+    ...entry.workout,
+    exercises: [entry.workout.exercises[0]],
+  };
+  const restored = decodeHistoryWorkout(encodeHistoryWorkout(strength));
+  const [restoredSet] = restored.exercises[0].sets;
+  expect(restoredSet).toMatchObject({
+    weight: '22.5',
+    reps: '8',
+    otherSideReps: '7',
+    dropSegments: [{ weight: '15', reps: '10', otherSideReps: '9' }],
+  });
+  expect(volume(restored)).toBe(622.5);
   expect(
     previewWorkoutCsv(csv, [workout]).workouts[0].possibleHistoryDuplicate,
   ).toBe(true);

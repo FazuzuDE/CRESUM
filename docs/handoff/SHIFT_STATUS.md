@@ -242,3 +242,16 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   exercise selection in both Classic and Raw layouts. These deterministic
   regressions do not establish native gesture accuracy or measured
   frame-rate improvements, which remain separate device checks.
+
+## 2026-12-25 — Paired load and transfer audit
+
+- [PR #604](https://github.com/FazuzuDE/CRESUM/pull/604) merged as
+  `53dd9bb8622d2caabd77e9a3d82ed89bdc8bbcf3` (0.6.04). Exact
+  [PR CI 51693397550](https://github.com/FazuzuDE/CRESUM/actions/runs/51693397550)
+  and [develop CI 51695706273](https://github.com/FazuzuDE/CRESUM/actions/runs/51695706273)
+  passed all 13 mandatory jobs on the first attempt.
+- C22-03: audit current scalar and explicit two-side load semantics; extend
+  existing analytics, CSV and history codec regressions. Confirm both side
+  counts in imported drop segments; do not double external dumbbell loads
+  without an explicit basis. The new basis model and bilateral widget display
+  remain separate work; no production behavior or live cloud change here.
