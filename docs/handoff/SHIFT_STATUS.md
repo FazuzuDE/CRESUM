@@ -416,3 +416,27 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   1c807dc. Track the exact publication SHA and CI in [Issue #612](https://github.com/FazuzuDE/CRESUM/issues/612)
   and its linked PR. Native acceptance remains pending. Exercise wheel
   settling, exact input, large type, narrow screens and RTL on both platforms.
+
+## 2026-12-25 — Actual Raw V11 screenshot pilot
+
+- [PR #617](https://github.com/FazuzuDE/CRESUM/pull/617) merged as
+  `58c7c32fe16088d63cea59fc5f5280306408626c` (0.6.17).
+  [Exact PR CI 51802362090](https://github.com/FazuzuDE/CRESUM/actions/runs/51802362090)
+  and [develop CI 51803994009](https://github.com/FazuzuDE/CRESUM/actions/runs/51803994009)
+  passed all 13 mandatory jobs. Physical rest editor acceptance is pending.
+- Prepare two independent real web captures against approved gallery V11 07
+  using the same synthetic warm-up, locale, theme, viewport and fixed clock.
+  Record actual source and bundle hashes, then review the real screenshot
+  and repeat drift. No accepted baseline, native acceptance, or store release
+  is inferred from this draft. See [visual QA](../VISUAL_REGRESSION.md).
+
+- [Draft visual pilot 51811535243](https://github.com/FazuzuDE/CRESUM/actions/runs/51811535243)
+  succeeded at `72776e37248e0039a67c31409bc3d8e9eb989096`. The two actual
+  web screenshots have verified hashes and centered values 18 kg × 8.
+  Strict repeat drift did not pass (179 pixels, 0.049%); layout differs
+  from approved compact bottom sheet. No visual baseline or native
+  acceptance. Exact evidence and scope are documented in
+  [visual QA](../VISUAL_REGRESSION.md#first-observed-pilot-result).
+  Remove the temporary pilot workflow; run all 13 mandatory checks on
+  the clean final head. Issue #619 remains separate and waits for exact
+  post-merge develop CI.
