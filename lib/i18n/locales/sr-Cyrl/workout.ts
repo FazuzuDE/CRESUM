@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'Повећања',
   'stack.sequence': 'Низ тежина',
   'stack.add': 'Додај тежину',
+  'stack.addIncrement': 'Додај повећање',
   'stack.undo': 'Опозови',
   'stack.clear': 'Очисти',
   'stack.save': 'Сачувај',

@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'ទម្ងន់បន្ថែមតាមជំហាន',
   'stack.sequence': 'លំដាប់ទម្ងន់',
   'stack.add': 'បន្ថែមទម្ងន់',
+  'stack.addIncrement': 'បន្ថែមជំហានទម្ងន់',
   'stack.undo': 'មិនធ្វើវិញ',
   'stack.clear': 'សម្អាត',
   'stack.save': 'រក្សាទុក',

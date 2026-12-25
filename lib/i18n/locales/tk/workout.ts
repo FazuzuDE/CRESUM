@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'Artmalar',
   'stack.sequence': 'Agramlaryň yzygiderliligi',
   'stack.add': 'Agram goş',
+  'stack.addIncrement': 'Agramyň ädimini goş',
   'stack.undo': 'Yza al',
   'stack.clear': 'Arassala',
   'stack.save': 'Ýatda sakla',

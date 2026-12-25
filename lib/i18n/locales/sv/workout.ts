@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'Ökningar',
   'stack.sequence': 'Viktföljd',
   'stack.add': 'Lägg till vikt',
+  'stack.addIncrement': 'Lägg till viktökning',
   'stack.undo': 'Ångra',
   'stack.clear': 'Rensa',
   'stack.save': 'Spara',

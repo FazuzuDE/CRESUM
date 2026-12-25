@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'थप तौल',
   'stack.sequence': 'तौलको क्रम',
   'stack.add': 'तौल थप्नुहोस्',
+  'stack.addIncrement': 'तौलको अन्तर थप्नुहोस्',
   'stack.undo': 'उल्टाउनुहोस्',
   'stack.clear': 'खाली गर्नुहोस्',
   'stack.save': 'सुरक्षित गर्नुहोस्',

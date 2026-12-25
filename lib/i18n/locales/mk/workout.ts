@@ -28,6 +28,7 @@ export default {
   'stack.deltas': 'Зголемувања',
   'stack.sequence': 'Низа на тежини',
   'stack.add': 'Додај тежина',
+  'stack.addIncrement': 'Додај зголемување',
   'stack.undo': 'Врати го последното дејство',
   'stack.clear': 'Исчисти',
   'stack.save': 'Зачувај',

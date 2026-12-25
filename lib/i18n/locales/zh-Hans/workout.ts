@@ -27,6 +27,7 @@ export default {
   'stack.deltas': '增量',
   'stack.sequence': '重量序列',
   'stack.add': '添加重量',
+  'stack.addIncrement': '添加增量',
   'stack.undo': '撤销',
   'stack.clear': '清空',
   'stack.save': '保存',

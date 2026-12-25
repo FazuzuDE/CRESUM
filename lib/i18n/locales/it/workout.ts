@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'Incrementi',
   'stack.sequence': 'Sequenza di pesi',
   'stack.add': 'Aggiungi peso',
+  'stack.addIncrement': 'Aggiungi incremento',
   'stack.undo': 'Annulla',
   'stack.clear': 'Svuota',
   'stack.save': 'Salva',

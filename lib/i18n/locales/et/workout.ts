@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'Juurdekasvud',
   'stack.sequence': 'Raskuste jada',
   'stack.add': 'Lisa raskus',
+  'stack.addIncrement': 'Lisa juurdekasv',
   'stack.undo': 'Võta tagasi',
   'stack.clear': 'Tühjenda',
   'stack.save': 'Salvesta',

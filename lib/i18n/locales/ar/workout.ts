@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'الزيادات',
   'stack.sequence': 'تسلسل الأوزان',
   'stack.add': 'إضافة وزن',
+  'stack.addIncrement': 'إضافة مقدار الزيادة',
   'stack.undo': 'تراجع',
   'stack.clear': 'مسح',
   'stack.save': 'حفظ',

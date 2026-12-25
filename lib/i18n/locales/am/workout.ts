@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'ጭማሪዎች',
   'stack.sequence': 'የክብደት ቅደም ተከተል',
   'stack.add': 'ክብደት ጨምር',
+  'stack.addIncrement': 'ጭማሪ ጨምር',
   'stack.undo': 'ቀልብስ',
   'stack.clear': 'አጽዳ',
   'stack.save': 'አስቀምጥ',

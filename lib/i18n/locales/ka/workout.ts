@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'ნამატები',
   'stack.sequence': 'წონების რიგი',
   'stack.add': 'წონის დამატება',
+  'stack.addIncrement': 'ნამატის დამატება',
   'stack.undo': 'გაუქმება',
   'stack.clear': 'გასუფთავება',
   'stack.save': 'შენახვა',

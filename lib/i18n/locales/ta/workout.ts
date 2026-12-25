@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'அதிகரிப்புகள்',
   'stack.sequence': 'எடைகளின் வரிசை',
   'stack.add': 'எடை சேர்',
+  'stack.addIncrement': 'அதிகரிப்பைச் சேர்',
   'stack.undo': 'செயலைத் திரும்பப் பெறு',
   'stack.clear': 'அழி',
   'stack.save': 'சேமி',

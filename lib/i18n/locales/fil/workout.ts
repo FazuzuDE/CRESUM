@@ -28,6 +28,7 @@ export default {
   'stack.deltas': 'Mga dagdag',
   'stack.sequence': 'Pagkakasunod ng bigat',
   'stack.add': 'Magdagdag ng bigat',
+  'stack.addIncrement': 'Magdagdag ng hakbang sa bigat',
   'stack.undo': 'Ibalik',
   'stack.clear': 'Burahin',
   'stack.save': 'I-save',

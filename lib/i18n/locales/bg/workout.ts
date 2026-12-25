@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'Увеличения',
   'stack.sequence': 'Поредица от тежести',
   'stack.add': 'Добави тежест',
+  'stack.addIncrement': 'Добави увеличение',
   'stack.undo': 'Отмени',
   'stack.clear': 'Изчисти',
   'stack.save': 'Запази',

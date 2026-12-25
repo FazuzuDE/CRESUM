@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'น้ำหนักที่เพิ่ม',
   'stack.sequence': 'ลำดับน้ำหนัก',
   'stack.add': 'เพิ่มน้ำหนัก',
+  'stack.addIncrement': 'เพิ่มขั้นน้ำหนัก',
   'stack.undo': 'เลิกทำ',
   'stack.clear': 'ล้าง',
   'stack.save': 'บันทึก',

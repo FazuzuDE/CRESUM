@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'Penambahan',
   'stack.sequence': 'Urutan beban',
   'stack.add': 'Tambah beban',
+  'stack.addIncrement': 'Tambah kenaikan',
   'stack.undo': 'Urungkan',
   'stack.clear': 'Kosongkan',
   'stack.save': 'Simpan',

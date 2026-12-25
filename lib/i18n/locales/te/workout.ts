@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'పెంపులు',
   'stack.sequence': 'బరువుల వరుస',
   'stack.add': 'బరువు జోడించు',
+  'stack.addIncrement': 'పెంపును జోడించు',
   'stack.undo': 'రద్దు చేయి',
   'stack.clear': 'తుడిచివేయి',
   'stack.save': 'సేవ్ చేయి',

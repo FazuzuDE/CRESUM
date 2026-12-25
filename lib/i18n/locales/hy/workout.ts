@@ -28,6 +28,7 @@ export default {
   'stack.deltas': 'Հավելումներ',
   'stack.sequence': 'Քաշերի շարք',
   'stack.add': 'Ավելացնել քաշ',
+  'stack.addIncrement': 'Ավելացնել քաշի քայլ',
   'stack.undo': 'Հետարկել',
   'stack.clear': 'Մաքրել',
   'stack.save': 'Պահել',

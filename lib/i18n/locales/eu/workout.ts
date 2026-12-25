@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'Gehikuntzak',
   'stack.sequence': 'Pisuen segida',
   'stack.add': 'Gehitu pisua',
+  'stack.addIncrement': 'Gehitu gehikuntza',
   'stack.undo': 'Desegin',
   'stack.clear': 'Garbitu',
   'stack.save': 'Gorde',

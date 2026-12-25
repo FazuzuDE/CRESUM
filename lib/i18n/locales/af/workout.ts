@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'Verhogings',
   'stack.sequence': 'Gewigreeks',
   'stack.add': 'Voeg gewig by',
+  'stack.addIncrement': 'Voeg verhoging by',
   'stack.undo': 'Ontdoen',
   'stack.clear': 'Maak skoon',
   'stack.save': 'Stoor',

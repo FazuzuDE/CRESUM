@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'Økingar',
   'stack.sequence': 'Raðfylgja av vektum',
   'stack.add': 'Legg vekt aftrat',
+  'stack.addIncrement': 'Legg øking aftrat',
   'stack.undo': 'Angra',
   'stack.clear': 'Strika',
   'stack.save': 'Goym',

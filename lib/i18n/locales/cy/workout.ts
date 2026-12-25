@@ -28,6 +28,7 @@ export default {
   'stack.deltas': 'Cynyddiadau',
   'stack.sequence': 'Dilyniant pwysau',
   'stack.add': 'Ychwanegu pwysau',
+  'stack.addIncrement': 'Ychwanegu cynyddiad',
   'stack.undo': 'Dadwneud',
   'stack.clear': 'Clir',
   'stack.save': 'Arbed',

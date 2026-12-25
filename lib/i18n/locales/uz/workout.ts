@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'Qoʻshimchalar',
   'stack.sequence': 'Ogʻirliklar ketma-ketligi',
   'stack.add': 'Ogʻirlik qoʻshish',
+  'stack.addIncrement': 'Vazn qadamini qoʻshish',
   'stack.undo': 'Bekor qilish',
   'stack.clear': 'Tozalash',
   'stack.save': 'Saqlash',

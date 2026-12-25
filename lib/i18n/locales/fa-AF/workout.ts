@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'افزایش‌ها',
   'stack.sequence': 'دنبالهٔ وزن‌ها',
   'stack.add': 'افزودن وزن',
+  'stack.addIncrement': 'افزودن مقدار افزایش',
   'stack.undo': 'برگرداندن آخرین تغییر',
   'stack.clear': 'پاک کردن',
   'stack.save': 'ذخیره',

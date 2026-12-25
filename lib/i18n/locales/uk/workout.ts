@@ -28,6 +28,7 @@ export default {
   'stack.deltas': 'Прирости',
   'stack.sequence': 'Послідовність ваг',
   'stack.add': 'Додати вагу',
+  'stack.addIncrement': 'Додати приріст',
   'stack.undo': 'Скасувати',
   'stack.clear': 'Очистити',
   'stack.save': 'Зберегти',

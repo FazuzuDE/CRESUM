@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'Αυξήσεις',
   'stack.sequence': 'Σειρά βαρών',
   'stack.add': 'Προσθήκη βάρους',
+  'stack.addIncrement': 'Προσθήκη αύξησης',
   'stack.undo': 'Αναίρεση',
   'stack.clear': 'Εκκαθάριση',
   'stack.save': 'Αποθήκευση',

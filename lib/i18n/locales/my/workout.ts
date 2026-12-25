@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'တိုးနှုန်းများ',
   'stack.sequence': 'အလေးချိန် အစဉ်',
   'stack.add': 'အလေးချိန် ထည့်ရန်',
+  'stack.addIncrement': 'အလေးချိန်အဆင့် ထည့်ရန်',
   'stack.undo': 'နောက်ဆုံးပြောင်းလဲမှု ပြန်ဖြေရန်',
   'stack.clear': 'ရှင်းရန်',
   'stack.save': 'သိမ်းရန်',

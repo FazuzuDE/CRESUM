@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'Mức tăng',
   'stack.sequence': 'Dãy mức tạ',
   'stack.add': 'Thêm mức tạ',
+  'stack.addIncrement': 'Thêm mức tăng',
   'stack.undo': 'Hoàn tác',
   'stack.clear': 'Xóa hết',
   'stack.save': 'Lưu',

@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'Prieaugiai',
   'stack.sequence': 'Svorių seka',
   'stack.add': 'Pridėti svorį',
+  'stack.addIncrement': 'Pridėti prieaugį',
   'stack.undo': 'Atšaukti',
   'stack.clear': 'Išvalyti',
   'stack.save': 'Išsaugoti',

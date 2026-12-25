@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'زیاتوالی',
   'stack.sequence': 'د وزنونو ترتیب',
   'stack.add': 'وزن ورزیات کړئ',
+  'stack.addIncrement': 'د وزن ګام ورزیات کړئ',
   'stack.undo': 'وروستی بدلون بېرته واړوئ',
   'stack.clear': 'پاکول',
   'stack.save': 'خوندي کول',

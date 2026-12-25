@@ -27,6 +27,7 @@ export default {
   'stack.deltas': 'वाढ',
   'stack.sequence': 'वजनांचा क्रम',
   'stack.add': 'वजन जोडा',
+  'stack.addIncrement': 'वाढ जोडा',
   'stack.undo': 'पूर्ववत करा',
   'stack.clear': 'साफ करा',
   'stack.save': 'जतन करा',
