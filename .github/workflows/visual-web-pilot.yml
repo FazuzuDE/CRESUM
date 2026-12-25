@@ -38,6 +38,26 @@ jobs:
         with:
           node-version-file: .nvmrc
       - run: npm ci
+      - name: Emit pinned format suggestions for the draft
+        run: |
+          node - <<'NODE'
+          const fs = require('node:fs');
+          const prettier = require('prettier');
+          (async () => {
+            const paths = ['docs/handoff/SHIFT_STATUS.md', 'scripts/visual-web-capture.cjs'];
+            for (const [index, path] of paths.entries()) {
+              const source = fs.readFileSync(path, 'utf8');
+              const formatted = await prettier.format(source, { ...await prettier.resolveConfig(path), filepath: path });
+              if (source === formatted) {
+                console.log('CRESUM_FORMAT_' + index + '_COUNT 0');
+                continue;
+              }
+              const chunks = Buffer.from(formatted).toString('base64').match(/.{1,4096}/g);
+              console.log('CRESUM_FORMAT_' + index + '_COUNT ' + chunks.length);
+              for (const [part, data] of chunks.entries()) console.log('CRESUM_FORMAT_' + index + '_' + part + ' ' + data);
+            }
+          })().catch((error) => { console.error(error); process.exitCode = 1; });
+          NODE
       - name: Provision isolated browser
         run: |
           npm install --prefix "$RUNNER_TEMP/cresum-visual-browser" --no-audit --no-fund --save-exact playwright@1.62.1

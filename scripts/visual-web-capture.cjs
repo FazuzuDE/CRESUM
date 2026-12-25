@@ -10,6 +10,7 @@ const { execFileSync } = require('node:child_process');
 const { URL } = require('node:url');
 const { comparePixels, createCaptureReceipt, digest } = require('./visual-regression.cjs');
 const { PNG } = require('pngjs');
+const { readCatalogs } = require('./localization-web-qa.cjs');
 
 const clock = Date.parse('2026-12-01T10:00:00Z');
 const exercise = {
@@ -78,13 +79,21 @@ async function main() {
   const git = (...args) => execFileSync('git', args, { cwd: root, encoding: 'utf8' }).trim();
   assert.equal(git('status', '--porcelain', '--untracked-files=no'), '', 'Tracked source must be clean');
   const commit = git('rev-parse', 'HEAD');
+  const catalog = readCatalogs(root).ru;
+  assert.equal(catalog['raw.gym'], 'Зал', 'Raw workout tab label must match the shipped catalog');
   const exportPath = path.resolve(root, '.tools/visual-web-export');
   assert.ok(!fs.existsSync(exportPath), 'Use a fresh export directory');
   const expo = path.join(root, 'node_modules/.bin/expo');
   assert.ok(fs.existsSync(expo), 'Install locked dependencies first');
-  execFileSync(expo, ['export', '--platform', 'web', '--clear', '--output-dir', exportPath], {
-    cwd: root, stdio: 'inherit', env: { ...process.env, CI: '1', EXPO_NO_TELEMETRY: '1', EXPO_NO_DOTENV: '1', EXPO_PUBLIC_SUPABASE_URL: 'disabled', EXPO_PUBLIC_SUPABASE_ANON_KEY: 'disabled', EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY: 'disabled' },
-  });
+  try {
+    execFileSync(expo, ['export', '--platform', 'web', '--clear', '--output-dir', exportPath], {
+      cwd: root, stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 8 * 1024 * 1024, env: { ...process.env, CI: '1', EXPO_NO_TELEMETRY: '1', EXPO_NO_DOTENV: '1', EXPO_PUBLIC_SUPABASE_URL: 'disabled', EXPO_PUBLIC_SUPABASE_ANON_KEY: 'disabled', EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY: 'disabled' },
+    });
+    console.log('Expo web export completed.');
+  } catch (error) {
+    console.error(String(error.stdout || '').slice(-4000), String(error.stderr || '').slice(-4000));
+    throw error;
+  }
   assert.equal(git('rev-parse', 'HEAD'), commit);
   assert.equal(git('status', '--porcelain', '--untracked-files=no'), '');
   const exportDir = fs.realpathSync(exportPath);
@@ -124,7 +133,7 @@ async function main() {
       return route.abort();
     });
     const page = await context.newPage();
-    page.on('pageerror', () => failures.push('Browser runtime error'));
+    page.on('pageerror', (error) => failures.push('Browser runtime error: ' + String(error.message).slice(0, 300)));
     page.on('response', (response) => {
       if (response.status() >= 400) failures.push('HTTP ' + response.status());
     });
@@ -142,8 +151,9 @@ async function main() {
         localStorage.setItem('fitflow_state_v1', JSON.stringify(state));
       }
     }, syntheticState);
+    try {
     await page.goto(origin);
-    await page.getByRole('tab', { name: /Тренировка/ }).click();
+    await page.getByRole('tab', { name: catalog['raw.gym'], exact: true }).click();
     await page.getByTestId('raw-set-value').first().waitFor({ state: 'visible' });
     await page.getByRole('button', { name: 'План подходов', exact: true }).click();
     await page.getByRole('heading', { name: 'Подходы', exact: true }).waitFor({ state: 'visible' });
@@ -213,7 +223,19 @@ async function main() {
     for (const [name, hash] of Object.entries(bundleHashes)) assert.equal(digest(fs.readFileSync(path.join(entryDir, name))), hash);
     assert.equal(git('rev-parse', 'HEAD'), commit);
     assert.equal(git('status', '--porcelain', '--untracked-files=no'), '');
-    await context.close();
+    } catch (error) {
+      // The fixture is synthetic and cloud access is disabled. Print only
+      // bounded visible labels and errors, never storage or request data.
+      const diagnostic = await page.evaluate(() => ({
+        title: document.title.slice(0, 160),
+        body: (document.body?.innerText || '').slice(0, 1800),
+        roles: [...document.querySelectorAll('[role]')].slice(0, 60).map((node) => [node.getAttribute('role'), (node.getAttribute('aria-label') || node.textContent || '').slice(0, 100)]),
+      })).catch(() => ({ unavailable: true }));
+      console.error('CRESUM_VISUAL_FAILURE ' + JSON.stringify({ diagnostic, errors: failures.slice(0, 20) }));
+      throw error;
+    } finally {
+      await context.close();
+    }
     }
     const [a, b] = captures;
     const { sha256: hashA, ...metadataA } = a.receipt.screens[0];
