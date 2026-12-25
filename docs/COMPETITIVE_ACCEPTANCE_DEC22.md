@@ -62,3 +62,14 @@ not evidence of completed bilateral progress reporting. Explicit load basis,
 compatible comparisons, and how both sides are presented in compact widgets
 remain separate implementation and acceptance work. Do not silently reinterpret
 existing load or compare incompatible bases.
+
+### C22-05 — personal note isolation and safe links
+
+The existing note editor supports explicit HTTP(S) links in formatted notes,
+without embedding or fetching video. Keep the editor identity aligned with
+the stored scope and ID, including when a parent switches context without
+unmounting. A previous unsaved draft must not overwrite a different note.
+Exercise and program notes with the same ID remain independent. Verify that
+an invalid URL leaves the draft unchanged, cancellation preserves the draft,
+and a saved explicit video URL opens only on a press after reopening the
+note. A failed native open shows an error without modifying saved text.
