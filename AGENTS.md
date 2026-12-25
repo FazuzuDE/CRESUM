@@ -65,6 +65,14 @@ For cross-account visual work, also follow the
 - Phone-sized layouts are primary.
 - Implement relevant loading, empty, error, offline, disabled and pressed states.
 - Preserve accessibility and practical touch targets.
+- Before merging any UI-changing PR, compare actual rendered screens and
+  relevant interaction states from the candidate build with their approved
+  visual references. Record the source SHA, fixture, theme, locale, viewport
+  and observed differences. Correct mismatches or obtain the owner's explicit
+  approval of the deviation before merge. All mandatory CI checks must still
+  pass; green CI does not replace visual review. Follow
+  [visual regression](docs/VISUAL_REGRESSION.md) and distinguish web evidence
+  from native-device acceptance.
 
 ## Engineering
 

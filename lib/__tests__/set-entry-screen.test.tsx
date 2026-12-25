@@ -1,3 +1,4 @@
+import { WeightRuler } from '../../components/WeightRuler';
 import { useState } from 'react';
 import { Modal, Switch, TextInput } from 'react-native';
 import { SetEntrySheet } from '../../components/SetEntrySheet';
@@ -611,4 +612,118 @@ it('keeps the Raw step aligned after exact typing, a wheel boundary and button a
   } finally {
     act(() => v.unmount());
   }
+});
+
+it('uses the plate order in Raw, keeps reps separate and blocks Save until rest', () => {
+  const onSave = jest.fn(),
+    onCancel = jest.fn();
+  const v = render({
+    weightStep: [900, 1400, 1800, 2300],
+    onScale: jest.fn(),
+    onSave,
+    onCancel,
+    set: { id: 's', weight: '14', reps: '8' },
+  });
+  const ruler = () => v.root.findByType(WeightRuler).props;
+  const picker = () => v.root.findByType(AppPicker).props;
+  try {
+    expect(ruler().values).toEqual(['9', '14', '18', '23']);
+    expect(ruler().accessibilityLabel).toBe('WEIGHT · KG');
+    expect(ruler().accessibilityValue).toEqual({
+      min: 0,
+      max: 3,
+      now: 1,
+      text: '14',
+    });
+    const weightSlider = v.root
+      .findByType(WeightRuler)
+      .findAll((node: any) => node.props.accessibilityRole === 'adjustable')[0];
+    expect(weightSlider.props.accessibilityLabel).toBe('WEIGHT · KG');
+    expect(weightSlider.props.accessibilityValue).toEqual(
+      ruler().accessibilityValue,
+    );
+    expect(weightSlider.props['aria-valuemin']).toBe(0);
+    expect(weightSlider.props['aria-valuemax']).toBe(3);
+    expect(weightSlider.props['aria-valuenow']).toBe(1);
+    expect(weightSlider.props['aria-valuetext']).toBe('14');
+    expect(picker().columns).toHaveLength(1);
+    expect(picker().labels).toEqual(['REPETITIONS']);
+    act(() => ruler().onActive(true));
+    act(() => ruler().onSet(2));
+    expect(ruler().accessibilityValue).toEqual({
+      min: 0,
+      max: 3,
+      now: 2,
+      text: '18',
+    });
+    expect(save(v).props.disabled).toBe(true);
+    act(() => save(v).props.onPress());
+    expect(onSave).not.toHaveBeenCalled();
+    act(() => ruler().onActive(false));
+    act(() => picker().onChange(0, picker().columns[0].indexOf('10')));
+    expect(save(v).props.paired).toBe(true);
+    const cancel = v.root
+      .findAllByType(AppButton)
+      .find((b: any) => b.props.title === 'Cancel');
+    expect(cancel.parent).toBe(save(v).parent);
+    act(() => save(v).props.onPress());
+    expect(onSave).toHaveBeenCalledWith({ weight: '18', reps: '10' });
+  } finally {
+    act(() => v.unmount());
+  }
+});
+it('keeps keypad hundredths and applies the fixed step from the exact entry', () => {
+  const onSave = jest.fn(),
+    onCancel = jest.fn();
+  const v = render({ weightStep: 0.35, onScale: jest.fn(), onSave, onCancel });
+  try {
+    act(() => button(v, 'Use keypad').props.onPress());
+    expect(v.root.findAllByType(TextInput)).toHaveLength(0);
+    for (const k of ['2', '7', '.', '1', '1'])
+      act(() => button(v, k).props.onPress());
+    act(() => button(v, 'Ruler').props.onPress());
+    const ruler = v.root.findByType(WeightRuler).props;
+    expect(ruler.values[ruler.position]).toBe('27.11');
+    expect(ruler.values[ruler.position + 1]).toBe('27.46');
+    act(() => ruler.onSet(ruler.position + 1));
+    act(() =>
+      v.root
+        .findAllByType(AppButton)
+        .find((b: any) => b.props.title === 'Cancel')
+        .props.onPress(),
+    );
+    expect(onCancel).toHaveBeenCalledTimes(1);
+    expect(onSave).not.toHaveBeenCalled();
+  } finally {
+    act(() => v.unmount());
+  }
+});
+
+it('keeps an embedded plan entry in the existing modal and cancels through host Back without saving', () => {
+  const cancel = jest.fn();
+  const onSave = jest.fn();
+  const planHost: { current: (() => void) | null } = {
+    current: null,
+  };
+  const v = render({
+    onScale: jest.fn(),
+    planHost,
+    planWarmNumber: 1,
+    set: { id: 'warm', type: 'warmup', weight: '18', reps: '8' },
+    onCancel: cancel,
+    onSave,
+  });
+  try {
+    expect(v.root.findAllByType(Modal)).toHaveLength(0);
+    expect(
+      v.root.findAllByProps({ testID: 'raw-plan-entry-panel' }).length,
+    ).toBeGreaterThan(0);
+    expect(typeof planHost.current).toBe('function');
+    act(() => planHost.current?.());
+    expect(cancel).toHaveBeenCalledTimes(1);
+    expect(onSave).not.toHaveBeenCalled();
+  } finally {
+    act(() => v.unmount());
+  }
+  expect(planHost.current).toBeNull();
 });

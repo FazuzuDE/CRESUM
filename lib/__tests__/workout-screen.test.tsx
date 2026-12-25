@@ -1,6 +1,7 @@
 import { HOME_DESIGN_KEY } from '../../components/useHomeDesign';
 import { exerciseLibrary } from '../workout-catalog';
 import { PlateStack } from '../../components/PlateStack';
+import { PlateChainSheet } from '../../components/PlateChainSheet';
 import { RawSetPlan } from '../../components/RawSetPlan';
 import { WorkoutListRow } from '../../components/WorkoutListRow';
 import { SetEntrySheet } from '../../components/SetEntrySheet';
@@ -1119,7 +1120,12 @@ it('plans before starting, picks a saved plate, and restores targets without log
     });
     await row(1);
     await click('Choose on weight stack');
-    await row(0);
+    await act(async () =>
+      view.root
+        .findByType(PlateChainSheet)
+        .findAllByType(WorkoutListRow)[0]
+        .props.onPress(),
+    );
     await act(async () => view.root.findByType(PlateStack).props.edit(2));
     await click('Save set values');
     const id = plan().session.exercises[0].id;

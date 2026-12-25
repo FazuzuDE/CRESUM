@@ -440,3 +440,40 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   Remove the temporary pilot workflow; run all 13 mandatory checks on
   the clean final head. Issue #619 remains separate and waits for exact
   post-merge develop CI.
+
+## 2026-12-25 — Raw V11 weight ruler, Issue #619
+
+- [Issue #619](https://github.com/FazuzuDE/CRESUM/issues/619) resumes the
+  Agent B checkpoint `f4ef3f3f857fffb495eafdd55f12ba4e7fe1aab8` on
+  exact develop `6584b382af211faf200912260674ecdd661f3230` (0.6.18).
+  [Exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51815057139)
+  passed all 13 mandatory jobs before integration.
+- Preserve the configured weight stops, bounded inertia, quiet feedback,
+  separate repetitions wheel, exact keypad and paired Save/Cancel.
+  The integration restores the localized weight/units and range semantics for
+  accessibility; explicit ARIA values also expose the selected value on web.
+  No version stamp, new dependency or service change before publication.
+- Captured both real synthetic Raw/RU web screens at source
+  `eae5dce3c7fa3f036445e559607e078cc64465c0`. Both 398 × 918 captures
+  show exact 18 kg × 8 with centered ruler and reps, identical image hashes,
+  and zero repeat drift. The actual panel is higher than the original
+  compact approved reference. See [visual QA](../VISUAL_REGRESSION.md#horizontal-ruler-follow-up-issue-619).
+- Local `check:static` (including online Expo dependency check), 33 focused
+  tests and web export/visual capture passed at the captured source.
+  No approved baseline or physical-device certification. Real visual
+  deviations require correction or explicit approval before merge; the
+  coordinator owns publication, full mandatory CI and merge.
+
+- Agent B / Codex handoff: clean head `02f7c888ba274045d36c68b4425561c11b139648`
+  passed [all 13 mandatory jobs](https://github.com/FazuzuDE/CRESUM/actions/runs/51839215447).
+  The previous [actual web pilot](https://github.com/FazuzuDE/CRESUM/actions/runs/51837654948)
+  on `7eff0f7ee575d2adcc505a861d9929a722e9c2f8` produced two identical
+  398 × 918 Raw/RU captures, centered 18 kg × 8, 0/365364 changed pixels.
+  The compact panel was restored, but the exercise heading behind it was
+  partly clipped and the background sharper than the reference.
+- Owner requested correction before merge. Agent A resumes the existing
+  draft #620 to keep the current exercise title fully visible on regular
+  viewports and restore the soft backdrop while retaining the approved
+  weight ruler, repetitions wheel and accessibility. Require the new exact
+  visual capture, clean required CI and native acceptance separately.
+  No design exception or automatic baseline approval was granted.

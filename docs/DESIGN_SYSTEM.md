@@ -1,5 +1,28 @@
 # CRESUM Design System v1.0
 
+## 2026-12-25 — Raw V11 weight ruler
+
+Use the [V11 ruler](../prototypes/sets-v11/index.html) in the shared plate
+editor and Raw strength set entry with weight-step controls. Follow the
+finger, glide only after a recent fast swipe longer than 44 points and
+ease out to a division within 490 ms. Stop on the next touch. Skip glide
+with reduced motion. Give quiet, rate-limited clicks and selection haptics
+on changed divisions. Opening, synchronization and cancellation stay quiet.
+
+Keep the plate editor at 0.05 per division with 0.01 keypad precision.
+In a set, use the configured step from the exact entry or the actual
+plate sequence. Keep repetitions on their own wheel and offer the inline
+keypad. Keep Save left and Cancel right in left-to-right layouts. Wait
+for motion to settle before saving. Sound, touch and visual acceptance
+on physical iOS and Android devices remain separate checks.
+
+Keep the current exercise name and thumbnail above the scrolling set list
+on regular phone viewports. In the compact plan editor the underlying plan
+stays visible, inert, dimmed and softly blurred, with the full exercise title
+unobscured by the header. Smaller screens or large text keep the exercise row
+in the scrollable plan. Respect reduced transparency and a dim-only fallback
+on older Android devices.
+
 ## 2026-12-25 — Raw V11 rest editor
 
 In both Raw set plans, center the selected duration between two accent

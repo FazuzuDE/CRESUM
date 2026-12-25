@@ -138,11 +138,16 @@ async function main() {
     const origin = 'http://127.0.0.1:' + server.address().port;
     browser = await chromium.launch({ headless: true });
     const captures = [];
-    for (let attempt = 0; attempt < 2; attempt++) {
-      const captureDir = attempt === 0 ? out : path.join(out, 'repeat');
+    let narrowReachability = false;
+    for (let attempt = 0; attempt < 3; attempt++) {
+      const narrow = attempt === 2;
+      const captureDir =
+        attempt === 0 ? out : path.join(out, narrow ? 'narrow' : 'repeat');
       if (attempt) fs.mkdirSync(captureDir);
       const context = await browser.newContext({
-        viewport: { width: 398, height: 918 },
+        viewport: narrow
+          ? { width: 374, height: 700 }
+          : { width: 398, height: 918 },
         deviceScaleFactor: 1,
         locale: 'ru-RU',
         timezoneId: 'UTC',
@@ -203,103 +208,307 @@ async function main() {
         await page
           .getByRole('heading', { name: 'Подходы', exact: true })
           .waitFor({ state: 'visible' });
-        await page
-          .getByRole('button', { name: /^1 Разминка 18 .+ × 8$/ })
-          .click();
-        await page
-          .getByRole('heading', { name: 'Подход 1', exact: true })
-          .waitFor({ state: 'visible' });
-        await page
-          .getByRole('button', {
-            name: 'Отменить редактирование подхода',
+        const warmup = page.getByRole('button', {
+          name: /^1 Разминка 18 .+ × 8$/,
+        });
+        if (!narrow) {
+          // Start each synthetic capture at the top using a real scroll gesture.
+          // Wait for fonts/layout before selecting a row; do not mutate the DOM.
+          await page.evaluate(() => document.fonts.ready);
+          const scroll = page.getByTestId('raw-plan-scroll');
+          await scroll.hover();
+          await page.mouse.wheel(0, -2000);
+          await page.waitForFunction(
+            () =>
+              document.querySelector('[data-testid="raw-plan-scroll"]')
+                ?.scrollTop === 0,
+          );
+          await warmup.scrollIntoViewIfNeeded();
+          assert.equal(await scroll.evaluate((node) => node.scrollTop), 0);
+        }
+        await warmup.click();
+        if (narrow) {
+          const plan = page.getByTestId('raw-plan-content');
+          const panel = page.getByTestId('raw-plan-entry-panel');
+          await panel.waitFor({ state: 'visible' });
+          assert.equal(await plan.getAttribute('aria-hidden'), 'true');
+          const save = page.getByRole('button', {
+            name: catalog['entry.saveValues'],
             exact: true,
-          })
-          .waitFor();
+          });
+          const cancel = page.getByRole('button', {
+            name: catalog['entry.cancelLabel'],
+            exact: true,
+          });
+          const keypad = page.getByRole('button', {
+            name: catalog['entry.useKeypad'],
+            exact: true,
+          });
+          assert.ok(await save.isEnabled());
+          await keypad.click();
+          await page
+            .getByRole('button', { name: catalog['stack.ruler'], exact: true })
+            .click();
+          await page.screenshot({
+            path: path.join(captureDir, 'narrow.png'),
+            animations: 'disabled',
+            caret: 'hide',
+            scale: 'css',
+          });
+          assert.equal(
+            await page.evaluate(
+              () => document.body.scrollWidth <= innerWidth + 1,
+            ),
+            true,
+          );
+          await cancel.click();
+          await page
+            .getByRole('button', { name: /^1 Разминка 18 .+ × 8$/ })
+            .waitFor({ state: 'visible' });
+          assert.notEqual(await plan.getAttribute('aria-hidden'), 'true');
+          assert.deepEqual(failures, []);
+          narrowReachability = true;
+          continue;
+        }
+        await page
+          .getByRole('heading', { name: 'Разминка 1', exact: true })
+          .waitFor({ state: 'visible' });
+        const plan = page.getByTestId('raw-plan-content');
+        const panel = page.getByTestId('raw-plan-entry-panel');
+        assert.equal(await plan.getAttribute('aria-hidden'), 'true');
+        await panel.waitFor({ state: 'visible' });
         assert.equal(
           await page
-            .getByRole('button', { name: 'Разминочный', exact: true })
-            .getAttribute('aria-pressed'),
-          'true',
-          'Warm-up must be selected',
+            .getByTestId('raw-plan-scroll')
+            .evaluate((node) => node.scrollTop),
+          0,
+          'Opening the editor must preserve the initial visible plan position',
         );
-        assert.equal(
-          await page
-            .getByRole('button', { name: 'Использовать колесо', exact: true })
-            .getAttribute('aria-pressed'),
-          'true',
-          'Default wheel, not keypad',
-        );
-        // Verify the actual editable values independently of pixel geometry.
-        // On web the wheel's ScrollView may not expose accessibilityValue.
+        const close = page.getByRole('button', {
+          name: catalog['entry.cancelLabel'],
+          exact: true,
+        });
+        await close.waitFor({ state: 'visible' });
+        const details = page.getByRole('button', {
+          name: catalog['workout.setType'],
+          exact: true,
+        });
+        assert.equal(await details.getAttribute('aria-expanded'), 'false');
+        const keyboardMode = page.getByRole('button', {
+          name: catalog['entry.useKeypad'],
+          exact: true,
+        });
+        await keyboardMode.waitFor({ state: 'visible' });
         const save = page.getByRole('button', {
           name: catalog['entry.saveValues'],
           exact: true,
         });
         await save.waitFor({ state: 'visible' });
-        assert.equal(
-          (await save.innerText()).replace(/\s+/g, ' ').trim(),
-          'Сохранить · 18 кг × 8',
-          'The visible save summary must confirm the actual selected values',
+        // The confirmation mark is a decorative sibling of the localized label.
+        await save
+          .getByText(catalog['stack.save'], { exact: true })
+          .waitFor({ state: 'visible' });
+        assert.ok(await save.isEnabled(), 'Selected set must be saveable');
+        const rulerLabel = catalog['entry.weightHeading'].replace(
+          '{{weightUnitUpper}}',
+          catalog['progress.kg'].toUpperCase(),
         );
-        await page.getByRole('slider', { name: /^ВЕС ·/ }).waitFor();
+        const ruler = page.getByRole('slider', {
+          name: rulerLabel,
+          exact: true,
+        });
+        await ruler.waitFor({ state: 'visible' });
+        assert.equal(
+          await ruler.getAttribute('aria-valuetext'),
+          '18',
+          'Horizontal ruler must select exactly 18 kg',
+        );
+        const repsLabel = catalog['entry.repsHeading'];
         await page
-          .getByRole('slider', { name: 'ПОВТОРЕНИЯ', exact: true })
-          .waitFor();
+          .getByRole('slider', { name: repsLabel, exact: true })
+          .waitFor({ state: 'visible' });
         await page
           .getByTestId('wheel-selection-lines')
           .waitFor({ state: 'visible' });
 
-        // Observe band and text boxes in one DOM read; separate locator
-        // reads can straddle virtual-list layout updates. Geometry failure
-        // must be reported with the real screenshot, not hidden by skipping
-        // the capture or centering a row programmatically.
+        // Observe the actual visible ruler value, needle/tick alignment and
+        // repetitions selection independently, in one DOM read. WeightRuler
+        // renders the translated track first and its fixed needle last; the
+        // selected weight text is the sibling immediately before the ruler.
+        // No assumption that 18 itself is a labeled major graduation.
         const readGeometry = () =>
-          page.evaluate(() => {
-            const band = document
-              .querySelector('[data-testid="wheel-selection-lines"]')
-              ?.getBoundingClientRect();
-            const sliders = [...document.querySelectorAll('[role="slider"]')];
-            const rows = ['18', '8'].map((value, i) => {
-              const wheel = sliders.find((element) =>
-                i === 0
-                  ? /^ВЕС ·/.test(element.getAttribute('aria-label') || '')
-                  : element.getAttribute('aria-label') === 'ПОВТОРЕНИЯ',
+          page.evaluate(
+            ({ rulerLabel, repsLabel }) => {
+              const sliders = [...document.querySelectorAll('[role="slider"]')];
+              const ruler = sliders.find(
+                (element) => element.getAttribute('aria-label') === rulerLabel,
               );
-              const viewport = wheel?.getBoundingClientRect();
-              const centers = wheel
-                ? [...wheel.querySelectorAll('*')]
-                    .filter(
-                      (element) =>
-                        !element.children.length &&
-                        element.textContent.trim() === value,
-                    )
-                    .map((element) => element.getBoundingClientRect())
-                    .filter((box) => box.height > 0 && box.width > 0)
-                    .map((box) => box.y + box.height / 2)
+              const band = document
+                .querySelector('[data-testid="wheel-selection-lines"]')
+                ?.getBoundingClientRect();
+              const reps = sliders.find(
+                (element) => element.getAttribute('aria-label') === repsLabel,
+              );
+              const rect = (element) => element?.getBoundingClientRect();
+              const visible = (box) =>
+                box &&
+                box.width > 0 &&
+                box.height > 0 &&
+                box.x >= -1 &&
+                box.y >= -1 &&
+                box.right <= innerWidth + 1 &&
+                box.bottom <= innerHeight + 1;
+              const planHeader = document.querySelector(
+                '[data-testid="raw-plan-header"]',
+              );
+              const exerciseTitle = document.querySelector(
+                '[data-testid="raw-plan-exercise-title"]',
+              );
+              const exercise = document.querySelector(
+                '[data-testid="raw-plan-exercise"]',
+              );
+              const planPanel = document.querySelector(
+                '[data-testid="raw-plan-entry-panel"]',
+              );
+              const blur = document.querySelector(
+                '[data-testid="raw-plan-background-blur"]',
+              );
+              const headerBox = rect(planHeader);
+              const exerciseBox = rect(exercise);
+              const titleBox = rect(exerciseTitle);
+              const panelBox = rect(planPanel);
+              const blurBox = rect(blur);
+              const lineBoxes = exerciseTitle
+                ? (() => {
+                    const range = document.createRange();
+                    range.selectNodeContents(exerciseTitle);
+                    return Array.from(range.getClientRects());
+                  })()
                 : [];
-              return {
-                value,
-                centers,
-                centered: Boolean(
-                  band &&
-                  band.height > 0 &&
-                  viewport &&
-                  centers.some(
-                    (center) =>
-                      center >= band.y - 2 &&
-                      center <= band.bottom + 2 &&
-                      center >= viewport.y &&
-                      center <= viewport.bottom,
-                  ),
+              const backdropFilter = blur
+                ? getComputedStyle(blur).backdropFilter
+                : '';
+              const titlePass = Boolean(
+                visible(headerBox) &&
+                visible(exerciseBox) &&
+                visible(titleBox) &&
+                panelBox &&
+                titleBox.y >= headerBox.bottom - 1 &&
+                titleBox.bottom <= panelBox.y + 1 &&
+                titleBox.y >= exerciseBox.y - 1 &&
+                titleBox.bottom <= exerciseBox.bottom + 1 &&
+                lineBoxes.length > 0 &&
+                lineBoxes.every(
+                  (box) =>
+                    visible(box) &&
+                    box.y >= headerBox.bottom - 1 &&
+                    box.bottom <= exerciseBox.bottom + 1,
                 ),
+              );
+              const blurPass = Boolean(
+                visible(blurBox) &&
+                blurBox.width >= innerWidth - 1 &&
+                blurBox.height >= innerHeight - 1 &&
+                /blur\([1-9][0-9.]*px\)/.test(backdropFilter) &&
+                getComputedStyle(blur).pointerEvents === 'none',
+              );
+              const rulerBox = rect(ruler);
+              const needle = rect(ruler?.lastElementChild);
+              const weightText = ruler?.previousElementSibling;
+              const weightBox = rect(weightText);
+              const xCenter = (box) => box.x + box.width / 2;
+              const tickCenters = Array.from(
+                ruler?.firstElementChild?.children || [],
+              )
+                .map((division) => rect(division.firstElementChild))
+                .filter(
+                  (box) =>
+                    visible(box) &&
+                    rulerBox &&
+                    xCenter(box) >= rulerBox.x &&
+                    xCenter(box) <= rulerBox.right,
+                )
+                .map(xCenter);
+              const weightPass = Boolean(
+                visible(rulerBox) &&
+                visible(needle) &&
+                visible(weightBox) &&
+                ruler.getAttribute('aria-valuetext') === '18' &&
+                weightText.textContent.trim() === '18' &&
+                Math.abs(xCenter(weightBox) - xCenter(rulerBox)) <= 2 &&
+                Math.abs(xCenter(needle) - xCenter(rulerBox)) <= 2 &&
+                tickCenters.some(
+                  (center) => Math.abs(center - xCenter(needle)) <= 2,
+                ),
+              );
+              const repBox = rect(reps);
+              const centersFor = (value) =>
+                reps
+                  ? [...reps.querySelectorAll('*')]
+                      .filter(
+                        (element) =>
+                          !element.children.length &&
+                          element.textContent.trim() === value,
+                      )
+                      .map(rect)
+                      .filter(visible)
+                      .map((box) => box.y + box.height / 2)
+                      .filter(
+                        (center) =>
+                          repBox &&
+                          center >= repBox.y &&
+                          center <= repBox.bottom,
+                      )
+                  : [];
+              const repCenters = centersFor('8');
+              const beforeCenters = centersFor('7');
+              const afterCenters = centersFor('9');
+              const repsPass = Boolean(
+                visible(band) &&
+                visible(repBox) &&
+                repCenters.some(
+                  (center) => center >= band.y - 2 && center <= band.bottom + 2,
+                ) &&
+                beforeCenters.some((center) => center < band.y) &&
+                afterCenters.some((center) => center > band.bottom),
+              );
+              return {
+                ruler: {
+                  value: ruler?.getAttribute('aria-valuetext') || null,
+                  text: weightText?.textContent.trim() || null,
+                  center: rulerBox ? xCenter(rulerBox) : null,
+                  needle: needle ? xCenter(needle) : null,
+                  tickCenters,
+                  pass: weightPass,
+                },
+                reps: {
+                  value: '8',
+                  centers: repCenters,
+                  beforeCenters,
+                  afterCenters,
+                  band: band ? { top: band.y, bottom: band.bottom } : null,
+                  pass: repsPass,
+                },
+                planHeading: {
+                  title: exerciseTitle?.textContent.trim() || null,
+                  headerBottom: headerBox?.bottom ?? null,
+                  top: titleBox?.y ?? null,
+                  bottom: titleBox?.bottom ?? null,
+                  lines: lineBoxes.map((box) => ({
+                    top: box.y,
+                    bottom: box.bottom,
+                  })),
+                  pass: titlePass,
+                },
+                backdrop: {
+                  filter: backdropFilter,
+                  pass: blurPass,
+                },
+                pass: weightPass && repsPass && titlePass && blurPass,
               };
-            });
-            return {
-              band: band ? { top: band.y, bottom: band.bottom } : null,
-              rows,
-              pass: rows.every((row) => row.centered),
-            };
-          });
+            },
+            { rulerLabel, repsLabel },
+          );
         // Wait for fonts/layout before measuring and preserve both the
         // before/after geometry observations for the reviewer.
         await page.evaluate(async () => {
@@ -319,6 +528,36 @@ async function main() {
             throw Error('Horizontal page overflow');
         });
         assert.deepEqual(failures, []);
+        const boundsBefore = await panel.boundingBox();
+        assert.ok(
+          boundsBefore &&
+            boundsBefore.y > 490 &&
+            boundsBefore.height >= 350 &&
+            boundsBefore.height <= 420 &&
+            boundsBefore.y + boundsBefore.height <= 919,
+          'Compact plan editor must leave the underlying plan visibly present',
+        );
+        const planBounds = await plan.boundingBox();
+        assert.ok(
+          planBounds && planBounds.height >= 850,
+          'The real plan remains mounted behind the editor',
+        );
+        for (const [label, control] of [
+          ['Details', details],
+          ['Close', close],
+          ['Keyboard', keyboardMode],
+          ['Save', save],
+        ]) {
+          const box = await control.boundingBox();
+          assert.ok(
+            box &&
+              box.x >= 0 &&
+              box.y >= boundsBefore.y &&
+              box.x + box.width <= 399 &&
+              box.y + box.height <= 919,
+            `${label} must be fully reachable inside the visible panel`,
+          );
+        }
         const geometryBefore = await readGeometry();
         const file = 'v11-edit-set-raw-ru.png';
         await page.screenshot({
@@ -332,6 +571,8 @@ async function main() {
         const geometry = {
           before: geometryBefore,
           after: geometryAfter,
+          planPanel: boundsBefore,
+          underlyingPlan: planBounds,
           pass: geometryBefore.pass && geometryAfter.pass,
         };
         const descriptor = {
@@ -341,9 +582,9 @@ async function main() {
           synthetic: true,
           screens: [
             {
-              id: 'v11-edit-warmup-wheel-raw-ru',
+              id: 'v11-edit-warmup-ruler-raw-ru',
               fixture:
-                'v11-edit-warmup-wheel-v1-' +
+                'v11-edit-warmup-ruler-v1-' +
                 digest(JSON.stringify(syntheticState)),
               locale: 'ru',
               theme: 'raw',
@@ -390,11 +631,83 @@ async function main() {
             digest(fs.readFileSync(path.join(entryDir, name))),
             hash,
           );
+        // Confirm the earlier approved type and all secondary controls remain
+        // reachable, then return to the exact compact state before cancellation.
+        const logControls = async (stage) => {
+          const box = await details.evaluate((button) => {
+            const ancestors = [];
+            for (
+              let node = button;
+              node && ancestors.length < 8;
+              node = node.parentElement
+            ) {
+              const rect = node.getBoundingClientRect();
+              const style = getComputedStyle(node);
+              ancestors.push({
+                tag: node.tagName,
+                rect: {
+                  x: rect.x,
+                  y: rect.y,
+                  width: rect.width,
+                  height: rect.height,
+                },
+                overflow: style.overflow,
+                scrollTop: node.scrollTop,
+                transform: style.transform,
+              });
+            }
+            return {
+              viewport: { width: innerWidth, height: innerHeight },
+              ancestors,
+            };
+          });
+          console.log(
+            'CRESUM_VISUAL_CONTROLS ' +
+              JSON.stringify({
+                stage,
+                panel: await panel.boundingBox(),
+                close: await close.boundingBox(),
+                keyboard: await keyboardMode.boundingBox(),
+                details: box,
+              }),
+          );
+        };
+        await logControls('before expand');
+        await details.click();
+        assert.equal(await details.getAttribute('aria-expanded'), 'true');
+        assert.equal(
+          await page
+            .getByRole('button', {
+              name: catalog['workout.setWarmup'],
+              exact: true,
+            })
+            .getAttribute('aria-pressed'),
+          'true',
+        );
+        await logControls('before collapse');
+        await details.click();
+        await keyboardMode.click();
+        await page
+          .getByRole('button', { name: catalog['stack.ruler'], exact: true })
+          .click();
+        await close.click();
+        await page
+          .getByRole('button', { name: /^1 Разминка 18 .+ × 8$/ })
+          .waitFor({ state: 'visible' });
+        assert.notEqual(await plan.getAttribute('aria-hidden'), 'true');
         assert.equal(git('rev-parse', 'HEAD'), commit);
         assert.equal(git('status', '--porcelain', '--untracked-files=no'), '');
       } catch (error) {
         // The fixture is synthetic and cloud access is disabled. Print only
         // bounded visible labels and errors, never storage or request data.
+        await page
+          .screenshot({
+            path: path.join(captureDir, 'failure.png'),
+            animations: 'disabled',
+            caret: 'hide',
+            scale: 'css',
+          })
+          .catch(() => undefined);
         const diagnostic = await page
           .evaluate(() => ({
             title: document.title.slice(0, 160),
@@ -448,6 +761,7 @@ async function main() {
           drift,
           geometry: { first: a.geometry, second: b.geometry },
           geometryPass: a.geometry.pass && b.geometry.pass,
+          narrowReachability,
         },
         null,
         2,
@@ -458,7 +772,12 @@ async function main() {
     );
     assert.ok(
       a.geometry.pass && b.geometry.pass,
-      'Wheel geometry mismatch; inspect both saved candidate screenshots and report.',
+      'Ruler/repetitions geometry mismatch; inspect both saved candidate screenshots and report.',
+    );
+    assert.ok(drift.pass, 'Repeat capture differs; inspect both images.');
+    assert.ok(
+      narrowReachability,
+      'Narrow fallback controls must remain reachable.',
     );
   } finally {
     if (browser) await browser.close();

@@ -23,6 +23,20 @@ iOS/Android behavior. No accepted rendered baseline exists at the initial
 tooling checkpoint. All real-screen acceptance remains pending until evidence
 is captured and reviewed.
 
+## Required visual review before merge
+
+For every PR that changes the UI, review actual rendered candidate screens
+and relevant interaction states against the corresponding approved visual
+references before merging. Record the exact source SHA, synthetic fixture,
+theme, locale, viewport, renderer and observed differences; show both the
+approved reference and actual capture in the review. Fix material deviations
+or obtain the owner's explicit approval of the difference before merge.
+Every mandatory CI check must also pass on the exact candidate head; a green
+CI, a successful web export, or an automated pixel comparison does not alone
+establish design fidelity. Web evidence cannot establish native iOS/Android
+appearance or physical gesture, audio or haptic behavior. Record any
+unperformed device acceptance separately and never silently accept a baseline.
+
 ## Capture matrix
 
 Start with synthetic data, a fixed workout and date, stable typography and
@@ -85,6 +99,42 @@ export hashes, PNGs, receipts and repeat drift. Output is written beneath
 `.tools/visual-web-capture/`; use a fresh directory for each run. Candidate
 evidence is not approval; never compare a mockup as a pixel baseline.
 A physical iPhone and Android check remains separate.
+For the compact plan state, confirm that every rendered exercise-title line
+fits beneath the plan header and above the editor; verify the actual blur
+layer covers the underlying plan without accepting a change in ruler, wheel,
+or cancellation behavior.
+
+### Horizontal ruler follow-up (Issue #619)
+
+The current candidate uses the approved Raw V11 horizontal weight ruler and
+a separate repetitions wheel. The capture checks the accessible and visible
+18 kg value, the ruler needle and graduation alignment, the selected 8
+repetitions within the wheel selection band, and the paired Save/Cancel
+controls. Keep the two independent captures and exact source and export
+hashes. The original wheel pilot below is historical; its image is not a
+baseline for the new ruler. The panel height is a separate design finding,
+not silently approved as part of this ruler change.
+
+Observed local candidate at
+`eae5dce3c7fa3f036445e559607e078cc64465c0`: both 398 × 918 captures
+succeeded in Chromium 143.0.7499.0 with the fixed Russian Raw fixture.
+The reported ruler center and needle were at x=104, with the selected
+18 kg tick and number centered; 8 repetitions were centered in their
+own band. Both PNGs had SHA-256
+`20e9c4c9633330928e0e3f0ef0ba91065855bf8d598cac40906511f9c6e498b6`;
+0 of 365364 pixels changed. This is repeatability evidence, not visual
+approval. The exported entry SHA-256 was
+`e0d6e84d3f9c309b818fe5d3f0b36c8597fdeda97f394fe39e31a94a1f6a50d7`.
+
+The gallery's original 18 × 8 reference shows the compact editor and
+pre-ruler weight and repetition cards. The candidate reflects the later
+approved horizontal ruler, separate repetitions wheel and paired
+Save/Cancel controls. Its web sheet extends from approximately y=214
+to the bottom, versus y=562 in the gallery reference. The panel-height
+discrepancy remains a separate design acceptance question; correct it
+or obtain explicit owner approval before merging the UI PR. No
+compatible rendered baseline was approved, and native iOS/Android
+appearance, audio, haptics and touch were not verified physically.
 
 ### First observed pilot result
 

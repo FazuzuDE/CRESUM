@@ -38,7 +38,7 @@ import {
 } from '@/lib/i18n/format';
 import { presentAppError } from '@/lib/i18n/errors';
 import { AppScrollView } from './AppScrollView';
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   remainingWorkoutEstimate,
   workoutEstimatePlan,
@@ -308,6 +308,7 @@ export function Workout({
     exerciseId: string;
     setId: string;
   } | null>(null);
+  const entryBack = useRef<(() => void) | null>(null);
   const [removeIndex, setRemoveIndex] = useState<{
     exerciseId: string;
     setId: string;
@@ -1048,6 +1049,158 @@ export function Workout({
     exercise.libraryId !== 'bodyweight-step-up' &&
     onWeightStepChange ? (
       <WeightStepControls step={step} onOpen={() => openStack(stackId)} />
+    ) : null;
+  const entrySheet =
+    entryOpen && editing && editedSet && editedExercise ? (
+      <SetEntrySheet
+        planHost={inPlan ? entryBack : undefined}
+        planWarmNumber={
+          editedExercise.sets
+            .slice(0, editedIndex)
+            .filter((row) => row.type === 'warmup').length + 1
+        }
+        onScale={
+          raw && onWeightStepChange && !editedExercise.exerciseGroup
+            ? (levels) =>
+                onWeightStepChange(
+                  JSON.stringify([editedExercise.id, unit]),
+                  levels,
+                )
+            : undefined
+        }
+        weightStep={
+          raw
+            ? (weightSteps?.[JSON.stringify([editedExercise.id, unit])] ??
+              (!editedExercise.exerciseGroup &&
+              editedExercise.libraryId !== 'bodyweight-step-up'
+                ? entryStep(editedExercise.libraryId, unit)
+                : undefined))
+            : undefined
+        }
+        key={`${editing.sessionId}:${editing.exerciseId}:${editing.setId}`}
+        set={
+          editedSet.id === exercise.sets[nextSet]?.id
+            ? { ...editedSet, ...setValues(nextSet) }
+            : editedSet
+        }
+        setNumber={setNumberInGroup(
+          session,
+          session.exercises.findIndex((e) => e.id === editedExercise.id),
+          editedIndex,
+        )}
+        libraryId={editedExercise.libraryId}
+        plateSetup={plateSetups[unit]}
+        onPlateSetup={(setup) =>
+          setPlateSetups((current) => ({ ...current, [unit]: setup }))
+        }
+        previous={
+          lastCompleted(editedExercise, editedIndex) ??
+          (editedHistoricalSet && comparable(editedHistoricalSet, editedSet)
+            ? editedHistoricalSet
+            : undefined)
+        }
+        incomplete={
+          inPlan
+            ? []
+            : editedExercise.sets.flatMap((set, index) =>
+                isSetComplete(set) || set.dropSegments || set.performedToFailure
+                  ? []
+                  : [
+                      {
+                        id: set.id,
+                        index: setNumberInGroup(
+                          session,
+                          session.exercises.indexOf(editedExercise),
+                          index,
+                        ),
+                      },
+                    ],
+              )
+        }
+        quickExerciseName={workoutExerciseLabel(locale, editedExercise)}
+        onQuickApply={(changes) => {
+          if (busy || pendingSet) return;
+          update((current) =>
+            applyQuickSets(
+              current,
+              editing.sessionId,
+              editing.exerciseId,
+              changes,
+            ),
+          );
+          setEditing(null);
+          setInputError(null);
+        }}
+        onApply={(ids, values) => {
+          if (busy) return;
+          update((current) =>
+            applySetEntry(
+              current,
+              editing.sessionId,
+              editing.exerciseId,
+              ids,
+              values,
+            ),
+          );
+          setEditing(null);
+          setInputError(null);
+        }}
+        busy={busy}
+        onCancel={() => setEditing(null)}
+        onSave={(values, type, extensions) => {
+          if (busy || pendingSet) return;
+          if (inPlan) {
+            update((current) =>
+              saveSetEntry(
+                current,
+                editing.sessionId,
+                editing.exerciseId,
+                editing.setId,
+                values,
+                'always',
+                { ...extensions, type },
+              ),
+            );
+            setEditing(null);
+            setInputError(null);
+            return;
+          }
+          if (extensions) {
+            const child = session.exercises.indexOf(editedExercise);
+            toggle(editedIndex, child, values, { ...extensions, type });
+            setEditing(null);
+            return;
+          }
+          const plan = normalizedEntry(
+            suggestSetValues(editedExercise, editedSet),
+          );
+          const saveValues =
+            !editedExercise.target ||
+            plan.weight !== values.weight ||
+            plan.reps !== values.reps ||
+            plan.otherSideReps !== values.otherSideReps;
+          update((current) => {
+            const entered = saveValues
+              ? saveSetEntry(
+                  current,
+                  editing.sessionId,
+                  editing.exerciseId,
+                  editing.setId,
+                  values,
+                )
+              : current;
+            return setWorkoutSetType(
+              entered,
+              editing.sessionId,
+              editing.exerciseId,
+              editing.setId,
+              type,
+            );
+          });
+          setEditing(null);
+          setInputError(null);
+        }}
+      />
     ) : null;
   return (
     <KeyboardAvoidingView
@@ -2144,10 +2297,11 @@ export function Workout({
       {inPlan &&
       stackFor !== stackId &&
       !picker &&
-      !entryOpen &&
       (exercise || planPanel.machines) ? (
         <RawSetPlan
           exerciseRestSeconds={exerciseRestSeconds}
+          entryOverlay={entrySheet}
+          onEntryBack={() => entryBack.current?.()}
           key={session.id}
           session={session}
           update={update}
@@ -2297,153 +2451,7 @@ export function Workout({
           }}
         />
       ) : null}
-      {entryOpen && editing && editedSet && editedExercise ? (
-        <SetEntrySheet
-          onScale={
-            raw && onWeightStepChange && !editedExercise.exerciseGroup
-              ? (levels) =>
-                  onWeightStepChange(
-                    JSON.stringify([editedExercise.id, unit]),
-                    levels,
-                  )
-              : undefined
-          }
-          weightStep={
-            raw
-              ? (weightSteps?.[JSON.stringify([editedExercise.id, unit])] ??
-                (!editedExercise.exerciseGroup &&
-                editedExercise.libraryId !== 'bodyweight-step-up'
-                  ? entryStep(editedExercise.libraryId, unit)
-                  : undefined))
-              : undefined
-          }
-          key={`${editing.sessionId}:${editing.exerciseId}:${editing.setId}`}
-          set={
-            editedSet.id === exercise.sets[nextSet]?.id
-              ? { ...editedSet, ...setValues(nextSet) }
-              : editedSet
-          }
-          setNumber={setNumberInGroup(
-            session,
-            session.exercises.findIndex((e) => e.id === editedExercise.id),
-            editedIndex,
-          )}
-          libraryId={editedExercise.libraryId}
-          plateSetup={plateSetups[unit]}
-          onPlateSetup={(setup) =>
-            setPlateSetups((current) => ({ ...current, [unit]: setup }))
-          }
-          previous={
-            lastCompleted(editedExercise, editedIndex) ??
-            (editedHistoricalSet && comparable(editedHistoricalSet, editedSet)
-              ? editedHistoricalSet
-              : undefined)
-          }
-          incomplete={
-            inPlan
-              ? []
-              : editedExercise.sets.flatMap((set, index) =>
-                  isSetComplete(set) ||
-                  set.dropSegments ||
-                  set.performedToFailure
-                    ? []
-                    : [
-                        {
-                          id: set.id,
-                          index: setNumberInGroup(
-                            session,
-                            session.exercises.indexOf(editedExercise),
-                            index,
-                          ),
-                        },
-                      ],
-                )
-          }
-          quickExerciseName={workoutExerciseLabel(locale, editedExercise)}
-          onQuickApply={(changes) => {
-            if (busy || pendingSet) return;
-            update((current) =>
-              applyQuickSets(
-                current,
-                editing.sessionId,
-                editing.exerciseId,
-                changes,
-              ),
-            );
-            setEditing(null);
-            setInputError(null);
-          }}
-          onApply={(ids, values) => {
-            if (busy) return;
-            update((current) =>
-              applySetEntry(
-                current,
-                editing.sessionId,
-                editing.exerciseId,
-                ids,
-                values,
-              ),
-            );
-            setEditing(null);
-            setInputError(null);
-          }}
-          busy={busy}
-          onCancel={() => setEditing(null)}
-          onSave={(values, type, extensions) => {
-            if (busy || pendingSet) return;
-            if (inPlan) {
-              update((current) =>
-                saveSetEntry(
-                  current,
-                  editing.sessionId,
-                  editing.exerciseId,
-                  editing.setId,
-                  values,
-                  'always',
-                  { ...extensions, type },
-                ),
-              );
-              setEditing(null);
-              setInputError(null);
-              return;
-            }
-            if (extensions) {
-              const child = session.exercises.indexOf(editedExercise);
-              toggle(editedIndex, child, values, { ...extensions, type });
-              setEditing(null);
-              return;
-            }
-            const plan = normalizedEntry(
-              suggestSetValues(editedExercise, editedSet),
-            );
-            const saveValues =
-              !editedExercise.target ||
-              plan.weight !== values.weight ||
-              plan.reps !== values.reps ||
-              plan.otherSideReps !== values.otherSideReps;
-            update((current) => {
-              const entered = saveValues
-                ? saveSetEntry(
-                    current,
-                    editing.sessionId,
-                    editing.exerciseId,
-                    editing.setId,
-                    values,
-                  )
-                : current;
-              return setWorkoutSetType(
-                entered,
-                editing.sessionId,
-                editing.exerciseId,
-                editing.setId,
-                type,
-              );
-            });
-            setEditing(null);
-            setInputError(null);
-          }}
-        />
-      ) : null}
+      {!inPlan ? entrySheet : null}
       {personalRecord?.sessionId === session.id &&
       session.exercises.some(
         (item) =>
