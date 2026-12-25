@@ -27,6 +27,7 @@ jest.mock('expo-font', () => ({ loadAsync: jest.fn(async () => {}) }));
 jest.mock('expo-haptics', () => ({ selectionAsync: jest.fn(async () => {}) }));
 jest.mock('expo-blur', () => ({
   BlurView: jest.requireActual('react-native').View,
+  BlurTargetView: jest.requireActual('react-native').View,
 }));
 
 let view: ReturnType<typeof create>;
@@ -416,10 +417,17 @@ it('preserves the mounted plan under an inert editor and routes back to the edit
       view.root
         .findAllByType(LocalizedModal)
         .find((node: any) => node.props.swipeBack && node.props.onRequestClose);
+    const exercise = () =>
+      view.root
+        .findAllByType(View)
+        .find((node: any) => node.props.testID === 'raw-plan-exercise');
     const before = content();
+    const beforeExercise = exercise();
+    expect(beforeExercise).toBeDefined();
     expect(before.props.pointerEvents).toBe('auto');
     act(() => view.update(plan(true)));
     expect(content()).toBe(before);
+    expect(exercise()).toBe(beforeExercise);
     expect(content().props.pointerEvents).toBe('none');
     expect(content().props.accessibilityElementsHidden).toBe(true);
     expect(content().props.importantForAccessibility).toBe(
@@ -434,6 +442,7 @@ it('preserves the mounted plan under an inert editor and routes back to the edit
     expect(closePlan).not.toHaveBeenCalled();
     act(() => view.update(plan(false)));
     expect(content()).toBe(before);
+    expect(exercise()).toBe(beforeExercise);
     expect(content().props.pointerEvents).toBe('auto');
     expect(content().props['aria-hidden']).toBe(false);
     act(() => modal().props.onRequestClose());

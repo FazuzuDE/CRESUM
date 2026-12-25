@@ -99,6 +99,10 @@ export hashes, PNGs, receipts and repeat drift. Output is written beneath
 `.tools/visual-web-capture/`; use a fresh directory for each run. Candidate
 evidence is not approval; never compare a mockup as a pixel baseline.
 A physical iPhone and Android check remains separate.
+For the compact plan state, confirm that every rendered exercise-title line
+fits beneath the plan header and above the editor; verify the actual blur
+layer covers the underlying plan without accepting a change in ruler, wheel,
+or cancellation behavior.
 
 ### Horizontal ruler follow-up (Issue #619)
 

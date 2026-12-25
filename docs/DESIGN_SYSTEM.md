@@ -16,6 +16,13 @@ keypad. Keep Save left and Cancel right in left-to-right layouts. Wait
 for motion to settle before saving. Sound, touch and visual acceptance
 on physical iOS and Android devices remain separate checks.
 
+Keep the current exercise name and thumbnail above the scrolling set list
+on regular phone viewports. In the compact plan editor the underlying plan
+stays visible, inert, dimmed and softly blurred, with the full exercise title
+unobscured by the header. Smaller screens or large text keep the exercise row
+in the scrollable plan. Respect reduced transparency and a dim-only fallback
+on older Android devices.
+
 ## 2026-12-25 — Raw V11 rest editor
 
 In both Raw set plans, center the selected duration between two accent

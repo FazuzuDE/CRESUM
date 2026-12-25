@@ -335,6 +335,60 @@ async function main() {
                 box.y >= -1 &&
                 box.right <= innerWidth + 1 &&
                 box.bottom <= innerHeight + 1;
+              const planHeader = document.querySelector(
+                '[data-testid="raw-plan-header"]',
+              );
+              const exerciseTitle = document.querySelector(
+                '[data-testid="raw-plan-exercise-title"]',
+              );
+              const exercise = document.querySelector(
+                '[data-testid="raw-plan-exercise"]',
+              );
+              const planPanel = document.querySelector(
+                '[data-testid="raw-plan-entry-panel"]',
+              );
+              const blur = document.querySelector(
+                '[data-testid="raw-plan-background-blur"]',
+              );
+              const headerBox = rect(planHeader);
+              const exerciseBox = rect(exercise);
+              const titleBox = rect(exerciseTitle);
+              const panelBox = rect(planPanel);
+              const blurBox = rect(blur);
+              const lineBoxes = exerciseTitle
+                ? (() => {
+                    const range = document.createRange();
+                    range.selectNodeContents(exerciseTitle);
+                    return Array.from(range.getClientRects());
+                  })()
+                : [];
+              const backdropFilter = blur
+                ? getComputedStyle(blur).backdropFilter
+                : '';
+              const titlePass = Boolean(
+                visible(headerBox) &&
+                  visible(exerciseBox) &&
+                  visible(titleBox) &&
+                  panelBox &&
+                  titleBox.y >= headerBox.bottom - 1 &&
+                  titleBox.bottom <= panelBox.y + 1 &&
+                  titleBox.y >= exerciseBox.y - 1 &&
+                  titleBox.bottom <= exerciseBox.bottom + 1 &&
+                  lineBoxes.length > 0 &&
+                  lineBoxes.every(
+                    (box) =>
+                      visible(box) &&
+                      box.y >= headerBox.bottom - 1 &&
+                      box.bottom <= exerciseBox.bottom + 1,
+                  ),
+              );
+              const blurPass = Boolean(
+                visible(blurBox) &&
+                  blurBox.width >= innerWidth - 1 &&
+                  blurBox.height >= innerHeight - 1 &&
+                  /blur\([1-9][0-9.]*px\)/.test(backdropFilter) &&
+                  getComputedStyle(blur).pointerEvents === 'none',
+              );
               const rulerBox = rect(ruler);
               const needle = rect(ruler?.lastElementChild);
               const weightText = ruler?.previousElementSibling;
@@ -412,7 +466,22 @@ async function main() {
                   band: band ? { top: band.y, bottom: band.bottom } : null,
                   pass: repsPass,
                 },
-                pass: weightPass && repsPass,
+                planHeading: {
+                  title: exerciseTitle?.textContent.trim() || null,
+                  headerBottom: headerBox?.bottom ?? null,
+                  top: titleBox?.y ?? null,
+                  bottom: titleBox?.bottom ?? null,
+                  lines: lineBoxes.map((box) => ({
+                    top: box.y,
+                    bottom: box.bottom,
+                  })),
+                  pass: titlePass,
+                },
+                backdrop: {
+                  filter: backdropFilter,
+                  pass: blurPass,
+                },
+                pass: weightPass && repsPass && titlePass && blurPass,
               };
             },
             { rulerLabel, repsLabel },

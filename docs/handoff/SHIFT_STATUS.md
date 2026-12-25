@@ -463,3 +463,17 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   No approved baseline or physical-device certification. Real visual
   deviations require correction or explicit approval before merge; the
   coordinator owns publication, full mandatory CI and merge.
+
+- Agent B / Codex handoff: clean head `02f7c888ba274045d36c68b4425561c11b139648`
+  passed [all 13 mandatory jobs](https://github.com/FazuzuDE/CRESUM/actions/runs/51839215447).
+  The previous [actual web pilot](https://github.com/FazuzuDE/CRESUM/actions/runs/51837654948)
+  on `7eff0f7ee575d2adcc505a861d9929a722e9c2f8` produced two identical
+  398 × 918 Raw/RU captures, centered 18 kg × 8, 0/365364 changed pixels.
+  The compact panel was restored, but the exercise heading behind it was
+  partly clipped and the background sharper than the reference.
+- Owner requested correction before merge. Agent A resumes the existing
+  draft #620 to keep the current exercise title fully visible on regular
+  viewports and restore the soft backdrop while retaining the approved
+  weight ruler, repetitions wheel and accessibility. Require the new exact
+  visual capture, clean required CI and native acceptance separately.
+  No design exception or automatic baseline approval was granted.
