@@ -331,3 +331,21 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   workout review fingerprints only. Exact candidate CI and physical acceptance
   remain pending. See the combined gesture and archive fallback checks in
   [competitive acceptance](../COMPETITIVE_ACCEPTANCE_DEC22.md).
+
+## 2026-12-25 — Raw V11 rest controls, Issue #612
+
+- Agent B prepared the [set plan changes](https://github.com/FazuzuDE/CRESUM/issues/612)
+  in `work/issue-612` on develop `179ed408077883a2b285b0588ed5978039d38b91`
+  (#611, 0.6.11). [Post-merge CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51747924513)
+  passed for that base. No versioned PR for this task yet.
+- Implementation `5be4e90c5a50b3883470bb730b0ed687b09c60a8` separates
+  warm-up and working rest in the Raw planner and live Sets panel.
+  The controls adjust session settings in 15-second steps up to 900 seconds
+  and retain exact entry through 3600. Empty restores inherited rest.
+  Zero skips rest. A running timer keeps the original deadline.
+- TypeScript, scoped lint, diff checks and seven editor tests passed.
+  See Issue #612 for the latest branch SHA and additional check results.
+  Full PR CI and native testing remain pending. Verify narrow screens,
+  larger text, keyboard, RTL, cancellation and timer behavior on both platforms.
+- Next step for the coordinator is to review this branch against current
+  develop and confirm the publication queue before opening a versioned draft.
