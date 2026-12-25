@@ -280,3 +280,15 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   matching exercise, not a skipped planned row. Preserve recorded set
   ordinal, cutoff, first eligible tie, and cardio with elapsed time. Do not
   fill missing set ordinals from older sessions. Full exact-head CI required.
+
+## 2026-12-25 — Integration and beta readiness
+
+- [PR #607](https://github.com/FazuzuDE/CRESUM/pull/607) merged as
+  `4b3a323c1c3d7a5ceb92950859578febc8b1b8d8` (0.6.07). Exact
+  [PR CI 51713910855](https://github.com/FazuzuDE/CRESUM/actions/runs/51713910855)
+  and [develop CI 51716172843](https://github.com/FazuzuDE/CRESUM/actions/runs/51716172843)
+  both passed all 13 mandatory jobs on the first attempt.
+- C20-05/06/07 and C22-07: document local health, Garmin and beta gates;
+  exercise verified backup, restore and repeat import with 240 synthetic
+  training sessions. Exact candidate CI is pending. No new dependencies,
+  native integration or store enrollment; physical gates remain open.

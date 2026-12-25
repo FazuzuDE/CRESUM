@@ -83,3 +83,13 @@ cardio timer with recorded elapsed time remains eligible. Preserve the set
 ordinal and leave missing results empty, without borrowing from older
 workouts. Validate skipped and repeated exercises, cardio, ties, and cutoff.
 This does not implement progression or modify saved history.
+
+### C20-05, C20-06, C20-07 and C22-07 — integration readiness
+
+See [integration and beta readiness](COMPETITIVE_INTEGRATION_READINESS.md)
+for the local health-export boundary, Garmin feasibility and the beta gate.
+The large-history fixture covers 240 synthetic sessions, including explicit
+bilateral repetitions, skipped exercises, history volume, verified restore
+and repeat import without duplicates. The candidate requires exact CI;
+no health or Garmin adapter, real-device acceptance or store release is
+established by these changes.
