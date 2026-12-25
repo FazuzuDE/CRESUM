@@ -227,3 +227,18 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   reconnecting the same account. Verify local history, stale reply fencing,
   and exactly-once reconciliation. This is a test-only package; real devices
   and live account acceptance remain separate.
+
+## 2026-12-25 — P0 chart and library regression coverage
+
+- [PR #603](https://github.com/FazuzuDE/CRESUM/pull/603) merged as
+  `123adac992d4f7d45fa9888b9af60a68d9bff4d2` (0.6.03). Exact
+  [PR CI 51686887333](https://github.com/FazuzuDE/CRESUM/actions/runs/51686887333)
+  and [develop CI 51689244408](https://github.com/FazuzuDE/CRESUM/actions/runs/51689244408)
+  passed all 13 mandatory jobs. Both new mounted history recovery tests
+  passed; no production behavior or live account acceptance changes.
+- C20-02: add chart period replacement and accessibility selection tests
+  with equal timestamps, bounded navigation, and no empty-state activation;
+  exercise rapid query changes, combined filters, reopening and controlled
+  exercise selection in both Classic and Raw layouts. These deterministic
+  regressions do not establish native gesture accuracy or measured
+  frame-rate improvements, which remain separate device checks.
