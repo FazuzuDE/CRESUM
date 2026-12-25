@@ -1,6 +1,7 @@
 import { createThemedStyles } from '@/components/AppThemeProvider';
 import {
   useEffect,
+  useLayoutEffect,
   useRef,
   useReducer,
   useState,
@@ -204,6 +205,12 @@ function WheelColumn({
     [height, inline],
   );
   const physical = useRef(origin + selected);
+  // React Native Web ignores ScrollView's initial contentOffset. A full
+  // three-row viewport may never resize, so align the Raw wheel before paint.
+  useLayoutEffect(() => {
+    if (Platform.OS === 'web' && inline && emphasized)
+      scrollToRow(physical.current, false);
+  }, [inline, emphasized, scrollToRow]);
   const [scrollOffset] = useState(
     () => new Animated.Value((origin + selected) * height),
   );
