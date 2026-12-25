@@ -61,6 +61,30 @@ Jest renderer result, healthy Metro server or iOS JavaScript export is not a
 native screenshot. Follow [DEVICE_BUILDS](DEVICE_BUILDS.md) for native evidence;
 do not start paid EAS builds or change signing/access for this workflow.
 
+## Raw V11 web capture pilot
+
+The first state is the warm-up set editor (machine shoulder press, 18 kg
+and 8 repetitions), Russian and Raw, at 398 × 918 CSS pixels, DPR 1.
+The fixture is synthetic. The approved visual reference is
+`docs/handoff/raw-v2-gallery/v11-07-edit-set.jpg`. The real current
+implementation may differ; document the differences rather than accepting
+the candidate unconditionally.
+
+With the pinned application dependencies installed in a clean checkout and
+the provisioned Playwright Chromium module available, run:
+
+```sh
+PLAYWRIGHT_MODULE=/absolute/path/to/playwright node scripts/visual-web-capture.cjs
+```
+
+The script performs a fresh web export, disables remote data access, serves
+it locally, loads the same fixture in two fresh browser contexts, validates
+the actual selected set and wheel state, and records the exact source SHA,
+export hashes, PNGs, receipts and repeat drift. Output is written beneath
+`.tools/visual-web-capture/`; use a fresh directory for each run. Candidate
+evidence is not approval; never compare a mockup as a pixel baseline.
+A physical iPhone and Android check remains separate.
+
 ## Compare actual captures
 
 The comparator uses the already resolved, pinned PNG decoder for

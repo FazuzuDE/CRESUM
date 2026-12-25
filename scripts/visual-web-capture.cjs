@@ -1,0 +1,230 @@
+/* global __dirname */
+// Development-only pilot. Run from a clean CRESUM checkout with an offline
+// synthetic Expo web export and an explicitly provisioned Playwright module.
+const fs = require('node:fs');
+const path = require('node:path');
+const http = require('node:http');
+const os = require('node:os');
+const assert = require('node:assert/strict');
+const { execFileSync } = require('node:child_process');
+const { URL } = require('node:url');
+const { comparePixels, createCaptureReceipt, digest } = require('./visual-regression.cjs');
+const { PNG } = require('pngjs');
+
+const clock = Date.parse('2026-12-01T10:00:00Z');
+const exercise = {
+  id: 'visual-qa-exercise',
+  libraryId: 'machine-shoulder-press',
+  name: 'Machine Shoulder Press',
+  muscle: 'Shoulders',
+  sets: ['18', '27', '41', '41', '41'].map((weight, i) => ({
+    id: 'visual-qa-set-' + (i + 1),
+    weight,
+    reps: '8',
+    type: i < 2 ? 'warmup' : 'working',
+    plannedWeight: true,
+    plannedReps: true,
+  })),
+};
+const syntheticState = {
+  schemaVersion: 1,
+  activeWorkout: {
+    id: 'visual-qa-workout',
+    name: 'Грудь и руки',
+    startedAt: clock - 120000,
+    currentExerciseIndex: 0,
+    restDurationSeconds: 90,
+    exercises: [exercise],
+  },
+  history: [],
+  templates: [],
+};
+
+const contentTypes = {
+  '.html': 'text/html',
+  '.js': 'text/javascript',
+  '.json': 'application/json',
+  '.css': 'text/css',
+  '.ttf': 'font/ttf',
+  '.woff': 'font/woff',
+  '.woff2': 'font/woff2',
+  '.png': 'image/png',
+  '.jpg': 'image/jpeg',
+  '.jpeg': 'image/jpeg',
+  '.webp': 'image/webp',
+  '.svg': 'image/svg+xml',
+  '.wav': 'audio/wav',
+};
+
+function createServer(exportDir) {
+  return http.createServer((req, res) => {
+    try {
+      const url = new URL(req.url, 'http://localhost');
+      const relative = url.pathname === '/' ? '/index.html' : url.pathname;
+      const file = fs.realpathSync(path.resolve(exportDir, '.' + decodeURIComponent(relative)));
+      assert.ok(file.startsWith(exportDir + path.sep));
+      assert.ok(fs.statSync(file).isFile());
+      res.setHeader('content-type', contentTypes[path.extname(file)] || 'application/octet-stream');
+      res.end(fs.readFileSync(file));
+    } catch {
+      res.writeHead(404);
+      res.end();
+    }
+  });
+}
+
+async function main() {
+  const root = path.resolve(__dirname, '..');
+  const git = (...args) => execFileSync('git', args, { cwd: root, encoding: 'utf8' }).trim();
+  assert.equal(git('status', '--porcelain', '--untracked-files=no'), '', 'Tracked source must be clean');
+  const commit = git('rev-parse', 'HEAD');
+  const exportPath = path.resolve(root, '.tools/visual-web-export');
+  assert.ok(!fs.existsSync(exportPath), 'Use a fresh export directory');
+  const expo = path.join(root, 'node_modules/.bin/expo');
+  assert.ok(fs.existsSync(expo), 'Install locked dependencies first');
+  execFileSync(expo, ['export', '--platform', 'web', '--clear', '--output-dir', exportPath], {
+    cwd: root, stdio: 'inherit', env: { ...process.env, CI: '1', EXPO_NO_TELEMETRY: '1', EXPO_NO_DOTENV: '1', EXPO_PUBLIC_SUPABASE_URL: 'disabled', EXPO_PUBLIC_SUPABASE_ANON_KEY: 'disabled', EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY: 'disabled' },
+  });
+  assert.equal(git('rev-parse', 'HEAD'), commit);
+  assert.equal(git('status', '--porcelain', '--untracked-files=no'), '');
+  const exportDir = fs.realpathSync(exportPath);
+  const out = path.resolve(root, '.tools/visual-web-capture');
+  assert.ok(!fs.existsSync(out), 'Use a fresh capture directory');
+  fs.mkdirSync(out, { recursive: true });
+  const reference = 'docs/handoff/raw-v2-gallery/v11-07-edit-set.jpg';
+  const referenceSha256 = digest(fs.readFileSync(path.join(root, reference)));
+  const entryDir = path.join(exportDir, '_expo/static/js/web');
+  const entries = fs.readdirSync(entryDir).filter((name) => /^entry-.*\.js$/.test(name));
+  assert.equal(entries.length, 1, 'Expected one exported web entry');
+  const exportSha256 = digest(fs.readFileSync(path.join(entryDir, entries[0])));
+  const bundleHashes = Object.fromEntries(fs.readdirSync(entryDir).filter((name) => name.endsWith('.js')).sort().map((name) => [name, digest(fs.readFileSync(path.join(entryDir, name)))]));
+  const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
+  const server = createServer(exportDir);
+  let browser;
+  try {
+    await new Promise((resolve, reject) => {
+      server.once('error', reject);
+      server.listen(0, '127.0.0.1', resolve);
+    });
+    const origin = 'http://127.0.0.1:' + server.address().port;
+    browser = await chromium.launch({ headless: true });
+    const captures = [];
+    for (let attempt = 0; attempt < 2; attempt++) {
+    const captureDir = attempt === 0 ? out : path.join(out, 'repeat');
+    if (attempt) fs.mkdirSync(captureDir);
+    const context = await browser.newContext({
+      viewport: { width: 398, height: 918 },
+      deviceScaleFactor: 1, locale: 'ru-RU', timezoneId: 'UTC', reducedMotion: 'reduce',
+    });
+    const failures = [];
+    await context.route('**/*', (route) => {
+      const url = route.request().url();
+      if (url.startsWith(origin + '/') || url.startsWith('data:')) return route.continue();
+      failures.push('External request');
+      return route.abort();
+    });
+    const page = await context.newPage();
+    page.on('pageerror', () => failures.push('Browser runtime error'));
+    page.on('response', (response) => {
+      if (response.status() >= 400) failures.push('HTTP ' + response.status());
+    });
+    await page.clock.setFixedTime(new Date(clock));
+    await context.addInitScript((state) => {
+      if (!localStorage.getItem('visual-qa-seeded')) {
+        localStorage.setItem('visual-qa-seeded', '1');
+        localStorage.setItem('cresum.homeDesign.v1', 'raw');
+        localStorage.setItem('cresum.colorScheme', 'dark');
+        localStorage.setItem('cresum_language_preference_v1', JSON.stringify({ version: 1, preference: 'ru' }));
+        localStorage.setItem('cresum_onboarding_v1', JSON.stringify({
+          version: 1, status: 'completed', step: 'complete',
+          answers: { weightPreference: 'kg' },
+        }));
+        localStorage.setItem('fitflow_state_v1', JSON.stringify(state));
+      }
+    }, syntheticState);
+    await page.goto(origin);
+    await page.getByRole('tab', { name: /Тренировка/ }).click();
+    await page.getByTestId('raw-set-value').first().waitFor({ state: 'visible' });
+    await page.getByRole('button', { name: 'План подходов', exact: true }).click();
+    await page.getByRole('heading', { name: 'Подходы', exact: true }).waitFor({ state: 'visible' });
+    await page.getByRole('button', { name: /^1 Разминка 18 .+ × 8$/ }).click();
+    await page.getByRole('heading', { name: 'Подход 1', exact: true }).waitFor({ state: 'visible' });
+    await page.getByRole('button', { name: 'Отменить редактирование подхода', exact: true }).waitFor();
+    assert.equal(await page.getByRole('button', { name: 'Разминочный', exact: true }).getAttribute('aria-pressed'), 'true', 'Warm-up must be selected');
+    assert.equal(await page.getByRole('button', { name: 'Использовать колесо', exact: true }).getAttribute('aria-pressed'), 'true', 'Default wheel, not keypad');
+    // React Native Web does not reliably reflect ScrollView accessibilityValue.
+    // Verify the visible central row instead of merely finding an offscreen option.
+    const weightWheel = page.getByRole('slider', { name: /^ВЕС ·/ });
+    const repsWheel = page.getByRole('slider', { name: 'ПОВТОРЕНИЯ', exact: true });
+    const selection = page.getByTestId('wheel-selection-lines');
+    await selection.waitFor({ state: 'visible' });
+    async function checkSelected(wheel, expected) {
+      await wheel.waitFor({ state: 'visible' });
+      await wheel.getByText(expected, { exact: true }).waitFor({ state: 'visible' });
+      const line = await selection.boundingBox();
+      assert.ok(line && line.height > 0, 'Missing wheel selection band');
+      const value = await wheel.getByText(expected, { exact: true }).boundingBox();
+      assert.ok(value && value.height > 0, 'Missing displayed selection');
+      const center = value.y + value.height / 2;
+      assert.ok(center >= line.y - 2 && center <= line.y + line.height + 2, 'Expected ' + expected + ' within the visible selection band');
+    }
+    // Wait for the real wheel to settle before the exact geometry assertion.
+    await page.waitForFunction(() => {
+      const band = document.querySelector('[data-testid="wheel-selection-lines"]')?.getBoundingClientRect();
+      if (!band || band.height <= 0) return false;
+      const sliders = [...document.querySelectorAll('[role="slider"]')];
+      return ['18', '8'].every((value, i) => {
+        const wheel = sliders.find((element) => i === 0 ? /^ВЕС ·/.test(element.getAttribute('aria-label') || '') : element.getAttribute('aria-label') === 'ПОВТОРЕНИЯ');
+        if (!wheel) return false;
+        return [...wheel.querySelectorAll('*')].some((element) => {
+          if (element.children.length || element.textContent.trim() !== value) return false;
+          const box = element.getBoundingClientRect();
+          const center = box.y + box.height / 2;
+          return box.height > 0 && center >= band.y - 2 && center <= band.bottom + 2;
+        });
+      });
+    }, undefined, { timeout: 10000 });
+    await checkSelected(weightWheel, '18');
+    await checkSelected(repsWheel, '8');
+    await page.evaluate(async () => {
+      await document.fonts.ready;
+      await Promise.all([...document.images].filter((image) => image.getBoundingClientRect().width > 0).map((image) => image.decode()));
+      if (document.body.scrollWidth > innerWidth + 1) throw Error('Horizontal page overflow');
+    });
+    assert.deepEqual(failures, []);
+    const file = 'v11-edit-set-raw-ru.png';
+    await page.screenshot({ path: path.join(captureDir, file), animations: 'disabled', caret: 'hide', scale: 'css' });
+    assert.deepEqual(failures, []);
+    const descriptor = {
+      schema: 1, kind: 'capture', commit, synthetic: true,
+      screens: [{
+        id: 'v11-edit-warmup-wheel-raw-ru', fixture: 'v11-edit-warmup-wheel-v1-' + digest(JSON.stringify(syntheticState)),
+        locale: 'ru', theme: 'raw', platform: 'web',
+        environment: 'Chromium ' + browser.version() + ' / ' + os.platform() + ' ' + os.release() + ' ' + os.arch() + ' / DPR=1 / UTC / reduced-motion / fixed time',
+        width: 398, height: 918, reference, referenceSha256, file,
+      }],
+    };
+    const descriptorPath = path.join(captureDir, 'descriptor.json');
+    fs.writeFileSync(descriptorPath, JSON.stringify(descriptor, null, 2) + '\n');
+    const receipt = createCaptureReceipt(descriptorPath);
+    fs.writeFileSync(path.join(captureDir, 'candidate.json'), JSON.stringify(receipt, null, 2) + '\n');
+    captures.push({ receipt, image: path.join(captureDir, file) });
+    assert.equal(digest(fs.readFileSync(path.join(entryDir, entries[0]))), exportSha256);
+    for (const [name, hash] of Object.entries(bundleHashes)) assert.equal(digest(fs.readFileSync(path.join(entryDir, name))), hash);
+    assert.equal(git('rev-parse', 'HEAD'), commit);
+    assert.equal(git('status', '--porcelain', '--untracked-files=no'), '');
+    await context.close();
+    }
+    const [a, b] = captures;
+    const { sha256: hashA, ...metadataA } = a.receipt.screens[0];
+    const { sha256: hashB, ...metadataB } = b.receipt.screens[0];
+    assert.deepEqual(metadataA, metadataB, 'Repeat capture metadata must match');
+    const drift = comparePixels(PNG.sync.read(fs.readFileSync(a.image)), PNG.sync.read(fs.readFileSync(b.image)), 0, 0);
+    fs.writeFileSync(path.join(out, 'report.json'), JSON.stringify({ commit, exportSha256, bundleHashes, synthetic: true, acceptedBaseline: false, hashA, hashB, drift }, null, 2) + '\n');
+    console.log('Visual capture ready; candidate only, not an accepted baseline.');
+  } finally {
+    if (browser) await browser.close();
+    if (server.listening) await new Promise((resolve) => server.close(resolve));
+  }
+}
+if (require.main === module) main().catch((error) => { console.error(error.message); process.exitCode = 1; });

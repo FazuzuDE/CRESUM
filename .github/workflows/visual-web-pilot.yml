@@ -1,0 +1,63 @@
+name: Visual QA pilot
+
+on:
+  pull_request:
+    branches: [develop]
+    paths:
+      - scripts/visual-web-capture.cjs
+      - .github/workflows/visual-web-pilot.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: visual-qa-pilot-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  capture:
+    # Temporary, explicitly scoped to the owner's draft branch. Never on
+    # Oracle, private repositories, fork PRs, or unrelated changes.
+    if: >-
+      ${{ github.repository == 'FazuzuDE/CRESUM' &&
+      github.event.repository.private == false &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.head.ref == 'codex/visual-web-capture' &&
+      github.event.pull_request.draft == true }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      CI: '1'
+      EXPO_NO_TELEMETRY: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version-file: .nvmrc
+      - run: npm ci
+      - name: Provision isolated browser
+        run: |
+          npm install --prefix "$RUNNER_TEMP/cresum-visual-browser" --no-audit --no-fund --save-exact playwright@1.62.1
+          node "$RUNNER_TEMP/cresum-visual-browser/node_modules/playwright/cli.js" install chromium --with-deps
+          echo "PLAYWRIGHT_MODULE=$RUNNER_TEMP/cresum-visual-browser/node_modules/playwright" >> "$GITHUB_ENV"
+      - name: Capture actual Raw screen
+        run: node scripts/visual-web-capture.cjs
+      - name: Export bounded synthetic evidence
+        run: |
+          node - <<'NODE'
+          const fs = require('node:fs');
+          const assert = require('node:assert/strict');
+          const paths = ['v11-edit-set-raw-ru.png', 'candidate.json', 'report.json', 'repeat/v11-edit-set-raw-ru.png', 'repeat/candidate.json'];
+          for (const [index, path] of paths.entries()) {
+            const bytes = fs.readFileSync('.tools/visual-web-capture/' + path);
+            assert.ok(bytes.length <= 256 * 1024, 'Pilot evidence exceeds size budget');
+            const chunks = bytes.toString('base64').match(/.{1,4096}/g);
+            console.log('CRESUM_VISUAL_' + index + '_COUNT ' + chunks.length);
+            for (const [n, data] of chunks.entries()) {
+              console.log('CRESUM_VISUAL_' + index + '_' + n + ' ' + data);
+            }
+          }
+          NODE
