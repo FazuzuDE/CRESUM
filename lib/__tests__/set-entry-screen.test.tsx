@@ -1,6 +1,6 @@
 import { WeightRuler } from '../../components/WeightRuler';
 import { useState } from 'react';
-import { Modal, Switch, TextInput } from 'react-native';
+import { Modal, StyleSheet, Switch, TextInput } from 'react-native';
 import { SetEntrySheet } from '../../components/SetEntrySheet';
 import { AppPicker } from '../../components/AppPicker';
 import { AppButton } from '../../components/AppButton';
@@ -727,3 +727,37 @@ it('keeps an embedded plan entry in the existing modal and cancels through host 
   }
   expect(planHost.current).toBeNull();
 });
+
+it.each([
+  [374, 700],
+  [398, 918],
+])(
+  'restores the selected Raw plan row immediately after keypad at %i × %i',
+  (width, height) => {
+    const dimensions = jest
+      .spyOn(jest.requireActual('react-native'), 'useWindowDimensions')
+      .mockReturnValue({ width, height, scale: 1, fontScale: 1 });
+    const v = render({
+      onScale: jest.fn(),
+      planHost: { current: null },
+      planWarmNumber: 1,
+      set: { id: 'warm', type: 'warmup', weight: '18', reps: '8' },
+    });
+    try {
+      act(() => button(v, 'Use keypad').props.onPress());
+      act(() => button(v, 'Ruler').props.onPress());
+      const picker = v.root.findByType(AppPicker).props;
+      expect(picker.columns[0][picker.selected[0]]).toBe('8');
+      expect(picker.inline).toBe(true);
+      if (width === 398) {
+        const panel = v.root.findAllByProps({
+          testID: 'raw-plan-entry-panel',
+        })[0];
+        expect(StyleSheet.flatten(panel.props.style).height).toBe(356);
+      }
+    } finally {
+      act(() => v.unmount());
+      dimensions.mockRestore();
+    }
+  },
+);

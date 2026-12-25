@@ -139,6 +139,7 @@ async function main() {
     browser = await chromium.launch({ headless: true });
     const captures = [];
     let narrowReachability = false;
+    const narrowCaptures = [];
     for (let attempt = 0; attempt < 3; attempt++) {
       const narrow = attempt === 2;
       const captureDir =
@@ -226,6 +227,11 @@ async function main() {
           await warmup.scrollIntoViewIfNeeded();
           assert.equal(await scroll.evaluate((node) => node.scrollTop), 0);
         }
+        const rulerLabel = catalog['entry.weightHeading'].replace(
+          '{{weightUnitUpper}}',
+          catalog['progress.kg'].toUpperCase(),
+        );
+        const repsLabel = catalog['entry.repsHeading'];
         await warmup.click();
         if (narrow) {
           const plan = page.getByTestId('raw-plan-content');
@@ -245,16 +251,39 @@ async function main() {
             exact: true,
           });
           assert.ok(await save.isEnabled());
-          await keypad.click();
-          await page
-            .getByRole('button', { name: catalog['stack.ruler'], exact: true })
-            .click();
-          await page.screenshot({
-            path: path.join(captureDir, 'narrow.png'),
-            animations: 'disabled',
-            caret: 'hide',
-            scale: 'css',
-          });
+          await page.evaluate(() => document.fonts.ready);
+          // Check both returns immediately. Waiting for the digit itself would
+          // hide a blank frame while the selected row is being mounted.
+          for (const file of ['narrow.png', 'narrow-repeat.png']) {
+            await keypad.click();
+            await page
+              .getByRole('button', {
+                name: catalog['stack.ruler'],
+                exact: true,
+              })
+              .click();
+            const before = await readGeometry();
+            const png = await page.screenshot({
+              path: path.join(captureDir, file),
+              animations: 'disabled',
+              caret: 'hide',
+              scale: 'css',
+            });
+            const after = await readGeometry();
+            narrowCaptures.push({ file, sha256: digest(png), before, after });
+            for (const state of [before, after]) {
+              assert.ok(
+                state.ruler.pass && state.reps.pass,
+                'Narrow keypad return must show centered 18 kg × 8 with adjacent rows: ' +
+                  JSON.stringify(state),
+              );
+            }
+          }
+          assert.equal(
+            narrowCaptures[0].sha256,
+            narrowCaptures[1].sha256,
+            'Repeated narrow keypad returns must render identically',
+          );
           assert.equal(
             await page.evaluate(
               () => document.body.scrollWidth <= innerWidth + 1,
@@ -309,10 +338,6 @@ async function main() {
           .getByText(catalog['stack.save'], { exact: true })
           .waitFor({ state: 'visible' });
         assert.ok(await save.isEnabled(), 'Selected set must be saveable');
-        const rulerLabel = catalog['entry.weightHeading'].replace(
-          '{{weightUnitUpper}}',
-          catalog['progress.kg'].toUpperCase(),
-        );
         const ruler = page.getByRole('slider', {
           name: rulerLabel,
           exact: true,
@@ -323,7 +348,6 @@ async function main() {
           '18',
           'Horizontal ruler must select exactly 18 kg',
         );
-        const repsLabel = catalog['entry.repsHeading'];
         await page
           .getByRole('slider', { name: repsLabel, exact: true })
           .waitFor({ state: 'visible' });
@@ -336,8 +360,8 @@ async function main() {
         // renders the translated track first and its fixed needle last; the
         // selected weight text is the sibling immediately before the ruler.
         // No assumption that 18 itself is a labeled major graduation.
-        const readGeometry = () =>
-          page.evaluate(
+        function readGeometry() {
+          return page.evaluate(
             ({ rulerLabel, repsLabel }) => {
               const sliders = [...document.querySelectorAll('[role="slider"]')];
               const ruler = sliders.find(
@@ -467,7 +491,8 @@ async function main() {
                 visible(band) &&
                 visible(repBox) &&
                 repCenters.some(
-                  (center) => center >= band.y - 2 && center <= band.bottom + 2,
+                  (center) =>
+                    Math.abs(center - (band.y + band.bottom) / 2) <= 2,
                 ) &&
                 beforeCenters.some((center) => center < band.y) &&
                 afterCenters.some((center) => center > band.bottom),
@@ -509,6 +534,7 @@ async function main() {
             },
             { rulerLabel, repsLabel },
           );
+        }
         // Wait for fonts/layout before measuring and preserve both the
         // before/after geometry observations for the reviewer.
         await page.evaluate(async () => {
@@ -531,9 +557,8 @@ async function main() {
         const boundsBefore = await panel.boundingBox();
         assert.ok(
           boundsBefore &&
-            boundsBefore.y > 490 &&
-            boundsBefore.height >= 350 &&
-            boundsBefore.height <= 420 &&
+            Math.abs(boundsBefore.y - 562) <= 1 &&
+            Math.abs(boundsBefore.height - 356) <= 1 &&
             boundsBefore.y + boundsBefore.height <= 919,
           'Compact plan editor must leave the underlying plan visibly present',
         );
@@ -762,6 +787,7 @@ async function main() {
           geometry: { first: a.geometry, second: b.geometry },
           geometryPass: a.geometry.pass && b.geometry.pass,
           narrowReachability,
+          narrowCaptures,
         },
         null,
         2,
