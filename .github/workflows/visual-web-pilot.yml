@@ -68,11 +68,16 @@ jobs:
       - name: Capture actual Raw screen
         run: node scripts/visual-web-capture.cjs
       - name: Export bounded synthetic evidence
+        if: always()
         run: |
           node - <<'NODE'
           const fs = require('node:fs');
           const assert = require('node:assert/strict');
           const paths = ['v11-edit-set-raw-ru.png', 'candidate.json', 'report.json', 'repeat/v11-edit-set-raw-ru.png', 'repeat/candidate.json'];
+          if (!paths.every(path => fs.existsSync('.tools/visual-web-capture/' + path))) {
+            console.log('No complete visual capture available; inspect the failed capture step.');
+            process.exit(0);
+          }
           for (const [index, path] of paths.entries()) {
             const bytes = fs.readFileSync('.tools/visual-web-capture/' + path);
             assert.ok(bytes.length <= 256 * 1024, 'Pilot evidence exceeds size budget');

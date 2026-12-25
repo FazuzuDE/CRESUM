@@ -229,68 +229,78 @@ async function main() {
           'true',
           'Default wheel, not keypad',
         );
-        // React Native Web does not reliably reflect ScrollView accessibilityValue.
-        // Verify the visible central row instead of merely finding an offscreen option.
-        const weightWheel = page.getByRole('slider', { name: /^ВЕС ·/ });
-        const repsWheel = page.getByRole('slider', {
-          name: 'ПОВТОРЕНИЯ',
-          exact: true,
-        });
-        const selection = page.getByTestId('wheel-selection-lines');
-        await selection.waitFor({ state: 'visible' });
-        async function checkSelected(wheel, expected) {
-          await wheel.waitFor({ state: 'visible' });
-          await wheel
-            .getByText(expected, { exact: true })
-            .waitFor({ state: 'visible' });
-          const line = await selection.boundingBox();
-          assert.ok(line && line.height > 0, 'Missing wheel selection band');
-          const value = await wheel
-            .getByText(expected, { exact: true })
-            .boundingBox();
-          assert.ok(value && value.height > 0, 'Missing displayed selection');
-          const center = value.y + value.height / 2;
-          assert.ok(
-            center >= line.y - 2 && center <= line.y + line.height + 2,
-            'Expected ' + expected + ' within the visible selection band',
-          );
-        }
-        // Wait for the real wheel to settle before the exact geometry assertion.
-        await page.waitForFunction(
-          () => {
+        // Verify the actual editable values independently of pixel geometry.
+        // On web the wheel's ScrollView may not expose accessibilityValue.
+        await page
+          .getByRole('button', { name: 'Сохранить · 18 кг × 8', exact: true })
+          .waitFor({ state: 'visible' });
+        await page.getByRole('slider', { name: /^ВЕС ·/ }).waitFor();
+        await page
+          .getByRole('slider', { name: 'ПОВТОРЕНИЯ', exact: true })
+          .waitFor();
+        await page
+          .getByTestId('wheel-selection-lines')
+          .waitFor({ state: 'visible' });
+
+        // Observe band and text boxes in one DOM read; separate locator
+        // reads can straddle virtual-list layout updates. Geometry failure
+        // must be reported with the real screenshot, not hidden by skipping
+        // the capture or centering a row programmatically.
+        const readGeometry = () =>
+          page.evaluate(() => {
             const band = document
               .querySelector('[data-testid="wheel-selection-lines"]')
               ?.getBoundingClientRect();
-            if (!band || band.height <= 0) return false;
             const sliders = [...document.querySelectorAll('[role="slider"]')];
-            return ['18', '8'].every((value, i) => {
+            const rows = ['18', '8'].map((value, i) => {
               const wheel = sliders.find((element) =>
                 i === 0
                   ? /^ВЕС ·/.test(element.getAttribute('aria-label') || '')
                   : element.getAttribute('aria-label') === 'ПОВТОРЕНИЯ',
               );
-              if (!wheel) return false;
-              return [...wheel.querySelectorAll('*')].some((element) => {
-                if (
-                  element.children.length ||
-                  element.textContent.trim() !== value
-                )
-                  return false;
-                const box = element.getBoundingClientRect();
-                const center = box.y + box.height / 2;
-                return (
-                  box.height > 0 &&
-                  center >= band.y - 2 &&
-                  center <= band.bottom + 2
-                );
-              });
+              const viewport = wheel?.getBoundingClientRect();
+              const centers = wheel
+                ? [...wheel.querySelectorAll('*')]
+                    .filter(
+                      (element) =>
+                        !element.children.length &&
+                        element.textContent.trim() === value,
+                    )
+                    .map((element) => element.getBoundingClientRect())
+                    .filter((box) => box.height > 0 && box.width > 0)
+                    .map((box) => box.y + box.height / 2)
+                : [];
+              return {
+                value,
+                centers,
+                centered: Boolean(
+                  band &&
+                    band.height > 0 &&
+                    viewport &&
+                    centers.some(
+                      (center) =>
+                        center >= band.y - 2 &&
+                        center <= band.bottom + 2 &&
+                        center >= viewport.y &&
+                        center <= viewport.bottom,
+                    ),
+                ),
+              };
             });
-          },
-          undefined,
-          { timeout: 10000 },
-        );
-        await checkSelected(weightWheel, '18');
-        await checkSelected(repsWheel, '8');
+            return {
+              band: band ? { top: band.y, bottom: band.bottom } : null,
+              rows,
+              pass: rows.every((row) => row.centered),
+            };
+          });
+        // Wait for fonts/layout before measuring and preserve both the
+        // before/after geometry observations for the reviewer.
+        await page.evaluate(async () => {
+          await document.fonts.ready;
+          await new Promise((resolve) =>
+            requestAnimationFrame(() => requestAnimationFrame(resolve)),
+          );
+        });
         await page.evaluate(async () => {
           await document.fonts.ready;
           await Promise.all(
@@ -302,6 +312,7 @@ async function main() {
             throw Error('Horizontal page overflow');
         });
         assert.deepEqual(failures, []);
+        const geometryBefore = await readGeometry();
         const file = 'v11-edit-set-raw-ru.png';
         await page.screenshot({
           path: path.join(captureDir, file),
@@ -310,6 +321,12 @@ async function main() {
           scale: 'css',
         });
         assert.deepEqual(failures, []);
+        const geometryAfter = await readGeometry();
+        const geometry = {
+          before: geometryBefore,
+          after: geometryAfter,
+          pass: geometryBefore.pass && geometryAfter.pass,
+        };
         const descriptor = {
           schema: 1,
           kind: 'capture',
@@ -352,7 +369,7 @@ async function main() {
           path.join(captureDir, 'candidate.json'),
           JSON.stringify(receipt, null, 2) + '\n',
         );
-        captures.push({ receipt, image: path.join(captureDir, file) });
+        captures.push({ receipt, image: path.join(captureDir, file), geometry });
         assert.equal(
           digest(fs.readFileSync(path.join(entryDir, entries[0]))),
           exportSha256,
@@ -418,6 +435,8 @@ async function main() {
           hashA,
           hashB,
           drift,
+          geometry: { first: a.geometry, second: b.geometry },
+          geometryPass: a.geometry.pass && b.geometry.pass,
         },
         null,
         2,
@@ -425,6 +444,10 @@ async function main() {
     );
     console.log(
       'Visual capture ready; candidate only, not an accepted baseline.',
+    );
+    assert.ok(
+      a.geometry.pass && b.geometry.pass,
+      'Wheel geometry mismatch; inspect both saved candidate screenshots and report.',
     );
   } finally {
     if (browser) await browser.close();

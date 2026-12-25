@@ -65,9 +65,7 @@
       {
         "id": "visual-qa-template",
         "name": "Грудь и руки",
-        "exerciseIds": [
-          "machine-shoulder-press"
-        ]
+        "exerciseIds": ["machine-shoulder-press"]
       }
     ]
   }
