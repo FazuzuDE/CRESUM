@@ -231,9 +231,16 @@ async function main() {
         );
         // Verify the actual editable values independently of pixel geometry.
         // On web the wheel's ScrollView may not expose accessibilityValue.
-        await page
-          .getByRole('button', { name: 'Сохранить · 18 кг × 8', exact: true })
-          .waitFor({ state: 'visible' });
+        const save = page.getByRole('button', {
+          name: catalog['entry.saveValues'],
+          exact: true,
+        });
+        await save.waitFor({ state: 'visible' });
+        assert.equal(
+          (await save.innerText()).replace(/\s+/g, ' ').trim(),
+          'Сохранить · 18 кг × 8',
+          'The visible save summary must confirm the actual selected values',
+        );
         await page.getByRole('slider', { name: /^ВЕС ·/ }).waitFor();
         await page
           .getByRole('slider', { name: 'ПОВТОРЕНИЯ', exact: true })
@@ -275,15 +282,15 @@ async function main() {
                 centers,
                 centered: Boolean(
                   band &&
-                    band.height > 0 &&
-                    viewport &&
-                    centers.some(
-                      (center) =>
-                        center >= band.y - 2 &&
-                        center <= band.bottom + 2 &&
-                        center >= viewport.y &&
-                        center <= viewport.bottom,
-                    ),
+                  band.height > 0 &&
+                  viewport &&
+                  centers.some(
+                    (center) =>
+                      center >= band.y - 2 &&
+                      center <= band.bottom + 2 &&
+                      center >= viewport.y &&
+                      center <= viewport.bottom,
+                  ),
                 ),
               };
             });
@@ -369,7 +376,11 @@ async function main() {
           path.join(captureDir, 'candidate.json'),
           JSON.stringify(receipt, null, 2) + '\n',
         );
-        captures.push({ receipt, image: path.join(captureDir, file), geometry });
+        captures.push({
+          receipt,
+          image: path.join(captureDir, file),
+          geometry,
+        });
         assert.equal(
           digest(fs.readFileSync(path.join(entryDir, entries[0]))),
           exportSha256,
