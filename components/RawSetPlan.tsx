@@ -1,5 +1,5 @@
 import { useState, type ReactNode } from 'react';
-import { PanResponder, Pressable, ScrollView, View } from 'react-native';
+import { PanResponder, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import {
   LocalizedModal as Modal,
@@ -95,6 +95,8 @@ export function RawSetPlan({
   exerciseRestSeconds,
   stepControls,
   dialog,
+  entryOverlay,
+  onEntryBack,
 }: {
   session: WorkoutSession;
   busy: boolean;
@@ -109,6 +111,8 @@ export function RawSetPlan({
   exerciseRestSeconds?: Readonly<Record<string, number>>;
   stepControls?: ReactNode;
   dialog: ReactNode;
+  entryOverlay?: ReactNode;
+  onEntryBack?: () => void;
 }) {
   const s = useStyles(),
     c = useAppColors(),
@@ -125,7 +129,7 @@ export function RawSetPlan({
   const e = session.exercises[session.currentExerciseIndex];
   const groups = projectExerciseGroups(session.exercises);
   const order = groups.map((g) => session.exercises[g.indices[0]].id);
-  const blocked = busy || !!dialog;
+  const blocked = busy || !!dialog || !!entryOverlay;
   const showMachines = (value: boolean) => {
     setMenu(undefined);
     setMachines(value);
@@ -136,8 +140,12 @@ export function RawSetPlan({
     else if (machines && e && !e.cardio) showMachines(false);
     else onClose();
   };
+  const requestClose = () => {
+    if (entryOverlay) onEntryBack?.();
+    else close();
+  };
   const pan = PanResponder.create({
-    onMoveShouldSetPanResponder: (_, g) => g.dy > 8 && g.dy > Math.abs(g.dx),
+    onMoveShouldSetPanResponder: (_, g) => !entryOverlay && g.dy > 8 && g.dy > Math.abs(g.dx),
     onPanResponderRelease: (_, g) => {
       if (g.dy > 65 || (g.dy > 24 && g.vy > 0.8)) close();
     },
@@ -173,10 +181,18 @@ export function RawSetPlan({
       visible
       transparent
       animationType="slide"
-      onRequestClose={close}
-      swipeBack={{ onPress: close }}
+      onRequestClose={requestClose}
+      swipeBack={{ onPress: requestClose, disabled: !!entryOverlay }}
     >
-      <SafeAreaView style={s.screen}>
+      <View style={s.modalRoot}>
+      <SafeAreaView
+        style={s.screen}
+        testID="raw-plan-content"
+        aria-hidden={!!entryOverlay}
+        pointerEvents={entryOverlay ? 'none' : 'auto'}
+        accessibilityElementsHidden={!!entryOverlay}
+        importantForAccessibility={entryOverlay ? 'no-hide-descendants' : 'auto'}
+      >
         <View {...pan.panHandlers}>
           <View style={s.handle} />
           <View style={s.bar}>
@@ -571,10 +587,17 @@ export function RawSetPlan({
         />
         {dialog}
       </SafeAreaView>
+      {entryOverlay ? (
+        <View style={StyleSheet.absoluteFill} accessibilityViewIsModal>
+          {entryOverlay}
+        </View>
+      ) : null}
+      </View>
     </Modal>
   );
 }
 const useStyles = createThemedStyles((c) => ({
+  modalRoot: { flex: 1 },
   screen: {
     flex: 1,
     backgroundColor: c.background,

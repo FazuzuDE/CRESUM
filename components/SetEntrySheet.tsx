@@ -12,8 +12,9 @@ import {
   LocalizedModal as Modal,
   LocalizedText as Text,
   LocalizedTextInput as TextInput,
+  DirectionalIcon as Icon,
 } from '@/components/LayoutDirection';
-import { Fragment, useMemo, useState } from 'react';
+import { Fragment, useLayoutEffect, useMemo, useRef, useState, type RefObject } from 'react';
 import {
   Keyboard,
   KeyboardAvoidingView,
@@ -25,6 +26,9 @@ import {
   useWindowDimensions,
 } from 'react-native';
 import { RulerArea, WeightRuler } from './WeightRuler';
+import { GestureDetector, usePanGesture } from 'react-native-gesture-handler';
+import Animated, { cancelAnimation, useAnimatedStyle, useReducedMotion, useSharedValue, withSpring } from 'react-native-reanimated';
+import { scheduleOnRN } from 'react-native-worklets';
 import { RawSetKeypad } from './RawSetKeypad';
 import * as Haptics from 'expo-haptics';
 import { AppPicker } from './AppPicker';
@@ -62,6 +66,8 @@ import {
 } from '@/lib/workout-set-extensions';
 import { radius, spacing, typography } from '@/lib/theme';
 
+const AnimatedKeyboardAvoidingView = Animated.createAnimatedComponent(KeyboardAvoidingView);
+
 /** Mounted per snapshot; drafts never reach storage before Save. */
 export function SetEntrySheet({
   set,
@@ -79,6 +85,8 @@ export function SetEntrySheet({
   onQuickApply,
   plateSetup,
   onPlateSetup,
+  planHost,
+  planWarmNumber,
 }: {
   set: WorkoutSet;
   setNumber: number;
@@ -99,6 +107,8 @@ export function SetEntrySheet({
   onQuickApply?: (changes: QuickSetChange[]) => void;
   plateSetup?: PlateSetup;
   onPlateSetup?: (setup: PlateSetup) => void;
+  planHost?: RefObject<(() => void) | undefined>;
+  planWarmNumber?: number;
 }) {
   const colors = useAppColors();
   const s = useStyles();
@@ -122,6 +132,9 @@ export function SetEntrySheet({
     })),
   );
   const [failure, setFailure] = useState(set.performedToFailure === true);
+  const [showPlanDetails, setShowPlanDetails] = useState(
+    !!set.dropSegments?.length || set.performedToFailure === true,
+  );
   const [mode, setMode] = useState<'wheel' | 'keypad'>('wheel');
   const [calculatorOpen, setCalculatorOpen] = useState(false);
   const [quickTargets, setQuickTargets] = useState<typeof incomplete>();
@@ -132,6 +145,7 @@ export function SetEntrySheet({
   }>();
   const [error, setError] = useState(false);
   const [stackOpen, setStackOpen] = useState(false);
+  const stackBack = useRef<(() => void) | undefined>(undefined);
   const step = weightStep ?? entryStep(libraryId, unit);
   const canonical = (draft: SetValues, originalWeight: string) =>
     normalizedEntry({
@@ -188,8 +202,14 @@ export function SetEntrySheet({
     !!onScale && repetitions && libraryId !== 'bodyweight-step-up';
   const [rulerActive, setRulerActive] = useState(false);
   const locked = busy || wheelActive || rulerActive;
-  const { width, fontScale } = useWindowDimensions();
+  const { width, height, fontScale } = useWindowDimensions();
   const compact = bilateral || width < 375 || fontScale > 1.2;
+  const compactPlan = !!planHost && rawRuler && !compact && height >= 700;
+  const showDetails = !compactPlan || showPlanDetails;
+  const planTitle =
+    setType === 'warmup' && planWarmNumber !== undefined
+      ? [t('setPlan.warm'), formatNumber(locale, planWarmNumber)].join(' ')
+      : t('entry.title', { index: setNumber });
   const keys: (keyof SetValues)[] = bilateral
     ? ['weight', 'reps', 'otherSideReps']
     : ['weight', 'reps'];
@@ -363,9 +383,75 @@ export function SetEntrySheet({
       : confirmation
         ? () => setConfirmation(undefined)
         : onCancel;
+  useLayoutEffect(() => {
+    if (!planHost) return;
+    planHost.current = () => {
+      if (busy) return;
+      if (stackOpen) stackBack.current?.();
+      else closePage();
+    };
+    return () => { planHost.current = undefined; };
+  });
+  const reduceMotion = useReducedMotion();
+  const dragOffset = useSharedValue(0);
+  const dragStart = useSharedValue(0);
+  const dragging = useSharedValue(false);
+  useLayoutEffect(() => {
+    if (locked || !compactPlan) {
+      dragging.set(false);
+      cancelAnimation(dragOffset);
+      dragOffset.set(0);
+    }
+  }, [locked, compactPlan, dragging, dragOffset]);
+  const dragStyle = useAnimatedStyle(() => ({
+    transform: [{ translateY: dragOffset.get() }],
+  }));
+  const restoreDrag = () => {
+    'worklet';
+    dragging.set(false);
+    dragOffset.set(reduceMotion ? 0 : withSpring(0, { duration: 300, dampingRatio: 0.8 }));
+  };
+  const planPan = usePanGesture({
+    enabled: compactPlan && !locked,
+    maxPointers: 1,
+    activeOffsetY: 8,
+    failOffsetY: -8,
+    failOffsetX: [-12, 12],
+    onActivate: () => {
+      'worklet';
+      if (locked) return;
+      cancelAnimation(dragOffset);
+      dragStart.set(dragOffset.get());
+      dragging.set(true);
+    },
+    onUpdate: ({ translationY }) => {
+      'worklet';
+      if (dragging.get() && !reduceMotion)
+        dragOffset.set(Math.max(0, dragStart.get() + translationY));
+    },
+    onTouchesDown: ({ numberOfTouches }) => {
+      'worklet';
+      if (numberOfTouches > 1 && dragging.get()) restoreDrag();
+    },
+    onDeactivate: ({ canceled, translationX, translationY, velocityY }) => {
+      'worklet';
+      if (!dragging.get()) return;
+      const commit = !canceled && translationY > Math.abs(translationX) &&
+        (translationY > 65 || (translationY > 24 && velocityY > 800));
+      if (commit) {
+        dragging.set(false);
+        scheduleOnRN(onCancel);
+      } else restoreDrag();
+    },
+    onFinalize: () => {
+      'worklet';
+      if (dragging.get()) restoreDrag();
+    },
+  });
   if (stackOpen && onScale)
     return (
       <PlateChainSheet
+        embeddedBack={planHost ? stackBack : undefined}
         pickWeight
         initial={typeof step === 'number' ? undefined : step}
         exerciseId={libraryId}
@@ -388,21 +474,16 @@ export function SetEntrySheet({
   // an explicit bottom surface to avoid stretching the ruler across the screen.
   const bottomSheet =
     rawRuler &&
-    Platform.OS !== 'ios' &&
+    (Platform.OS !== 'ios' || !!planHost) &&
     !calculatorOpen &&
     !confirmation &&
     !quickTargets;
-  return (
-    <Modal
-      visible
-      transparent={bottomSheet}
-      animationType="slide"
-      presentationStyle={bottomSheet ? undefined : sheetStyle.page}
-      allowSwipeDismissal={!calculatorOpen}
-      onRequestClose={closePage}
-      swipeBack={{ onPress: closePage }}
-    >
-      <RulerArea style={bottomSheet ? s.backdrop : s.root}>
+  const EntryContainer = compactPlan ? AnimatedKeyboardAvoidingView : KeyboardAvoidingView;
+  const content = (
+      <RulerArea
+        style={bottomSheet ? s.backdrop : s.root}
+        accessibilityViewIsModal={!!planHost}
+      >
         {calculatorOpen ? (
           <PlateCalculator
             key={unit}
@@ -457,14 +538,24 @@ export function SetEntrySheet({
             />
           </ScrollView>
         ) : (
-          <KeyboardAvoidingView
+          <EntryContainer
+            testID={planHost ? 'raw-plan-entry-panel' : undefined}
             style={[
               s.container,
               rawRuler && s.rawContainer,
               bottomSheet && s.panel,
+              compactPlan && !showDetails && [s.compactPlanPanel, { height: mode === 'wheel' ? 374 : 508 }],
+              compactPlan && dragStyle,
             ]}
             behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
           >
+            {compactPlan ? (
+              <GestureDetector gesture={planPan}>
+                <View collapsable={false} style={s.planHandleArea}>
+                  <View style={s.planHandle} />
+                </View>
+              </GestureDetector>
+            ) : null}
             <ScrollView
               style={s.header}
               contentContainerStyle={[s.headerContent, rawRuler && s.rawHeader]}
@@ -472,9 +563,31 @@ export function SetEntrySheet({
             >
               <View style={s.titleRow}>
                 <Text accessibilityRole="header" style={s.title}>
-                  {t('entry.title', { index: setNumber })}
+                  {compactPlan ? planTitle : t('entry.title', { index: setNumber })}
                 </Text>
-                {!rawRuler ? (
+                {compactPlan ? (
+                  <>
+                    <Pressable
+                      accessibilityRole="button"
+                      accessibilityLabel={t('workout.setType')}
+                      accessibilityState={{ expanded: showPlanDetails, disabled: locked }}
+                      disabled={locked}
+                      style={s.planIcon}
+                      onPress={() => setShowPlanDetails(value => !value)}
+                    >
+                      <Icon name="options-outline" color={colors.textSecondary} size={22} />
+                    </Pressable>
+                    <Pressable
+                      accessibilityRole="button"
+                      accessibilityLabel={t('entry.cancelLabel')}
+                      disabled={busy}
+                      style={s.planIcon}
+                      onPress={onCancel}
+                    >
+                      <Icon name="close" color={colors.textPrimary} size={23} />
+                    </Pressable>
+                  </>
+                ) : !rawRuler ? (
                   <Pressable
                     accessibilityRole="button"
                     accessibilityLabel={t('entry.cancelLabel')}
@@ -485,14 +598,14 @@ export function SetEntrySheet({
                   </Pressable>
                 ) : null}
               </View>
-              {previous || !rawRuler ? (
+              {showDetails && (previous || !rawRuler) ? (
                 <Text style={s.previous}>
                   {previous
                     ? t('entry.previous', { summary: entrySummary(previous) })
                     : t('entry.noPrevious')}
                 </Text>
               ) : null}
-              {canCopy ? (
+              {showDetails && canCopy ? (
                 <AppButton
                   title={t('entry.copyPrevious')}
                   secondary
@@ -510,6 +623,7 @@ export function SetEntrySheet({
                   }}
                 />
               ) : null}
+              {showDetails ? (
               <SegmentedControl
                 accessibilityLabel={t('workout.setType')}
                 options={[
@@ -524,9 +638,10 @@ export function SetEntrySheet({
                 disabled={locked || drops.length > 0}
                 onChange={setSetType}
               />
+              ) : null}
               {!rawRuler ? modeSwitch : null}
             </ScrollView>
-            {rawRuler ? modeSwitch : null}
+            {rawRuler && !compactPlan ? modeSwitch : null}
             <View
               style={[
                 s.fields,
@@ -643,7 +758,19 @@ export function SetEntrySheet({
               contentContainerStyle={[s.footerContent, rawRuler && s.rawHeader]}
               keyboardShouldPersistTaps="handled"
             >
-              {onScale && libraryId !== 'bodyweight-step-up' ? (
+              {onScale && libraryId !== 'bodyweight-step-up' ? compactPlan ? (
+                <Pressable
+                  accessibilityRole="button"
+                  accessibilityLabel={t('stack.pick')}
+                  style={s.planPlateLink}
+                  disabled={locked}
+                  onPress={() => { Keyboard.dismiss(); setStackOpen(true); }}
+                >
+                  <Icon name="layers-outline" color={colors.primary} size={22} />
+                  <Text style={[s.link, s.planPlateName]}>{t('stack.pick')}</Text>
+                  <Icon name="chevron-forward" color={colors.primary} size={22} />
+                </Pressable>
+              ) : (
                 <AppButton
                   secondary
                   title={t('stack.pick')}
@@ -654,7 +781,7 @@ export function SetEntrySheet({
                   }}
                 />
               ) : null}
-              {showCalculator ? (
+              {showDetails && showCalculator ? (
                 <AppButton
                   title={t('plates.title')}
                   secondary
@@ -665,7 +792,7 @@ export function SetEntrySheet({
                   }}
                 />
               ) : null}
-              {!rawRuler || mode === 'wheel' ? (
+              {showDetails && (!rawRuler || mode === 'wheel') ? (
                 <View style={s.adjusters}>
                   {keys.map((k) => (
                     <View key={k} style={s.adjuster}>
@@ -727,7 +854,7 @@ export function SetEntrySheet({
                   ))}
                 </View>
               ) : null}
-              {repetitions ? (
+              {showDetails && repetitions ? (
                 <View style={s.extendedFields}>
                   {drops.map((segment, index) => {
                     const title = t('workout.dropStage', {
@@ -861,6 +988,17 @@ export function SetEntrySheet({
               />
             ) : null}
             <View style={rawRuler ? s.actions : undefined}>
+              {compactPlan ? (
+                <Pressable
+                  accessibilityRole="button"
+                  accessibilityLabel={mode === 'wheel' ? t('entry.useKeypad') : t('stack.ruler')}
+                  disabled={locked}
+                  style={s.planKeypad}
+                  onPress={() => switchMode(mode === 'wheel' ? 'keypad' : 'wheel')}
+                >
+                  <Icon name={mode === 'wheel' ? 'keypad-outline' : 'options-outline'} size={25} color={colors.textPrimary} />
+                </Pressable>
+              ) : null}
               <AppButton
                 paired={rawRuler}
                 accessibilityLabel={t('entry.saveValues')}
@@ -884,7 +1022,7 @@ export function SetEntrySheet({
                   else onSave(values, setType);
                 }}
               />
-              {rawRuler ? (
+              {rawRuler && !compactPlan ? (
                 <AppButton
                   paired
                   secondary
@@ -895,9 +1033,22 @@ export function SetEntrySheet({
                 />
               ) : null}
             </View>
-          </KeyboardAvoidingView>
+          </EntryContainer>
         )}
       </RulerArea>
+  );
+  if (planHost) return content;
+  return (
+    <Modal
+      visible
+      transparent={bottomSheet}
+      animationType="slide"
+      presentationStyle={bottomSheet ? undefined : sheetStyle.page}
+      allowSwipeDismissal={!calculatorOpen}
+      onRequestClose={closePage}
+      swipeBack={{ onPress: closePage }}
+    >
+      {content}
     </Modal>
   );
 }
@@ -915,6 +1066,13 @@ const useStyles = createThemedStyles((colors) => ({
     borderTopRightRadius: radius.xl,
     paddingTop: spacing.md,
   },
+  compactPlanPanel: { flex: 0, paddingTop: spacing.xs, gap: spacing.xs },
+  planHandleArea: { minHeight: 16, alignItems: 'center', justifyContent: 'center' },
+  planHandle: { width: 40, height: 5, borderRadius: radius.pill, backgroundColor: colors.textSecondary },
+  planIcon: { minWidth: 44, minHeight: 44, alignItems: 'center', justifyContent: 'center' },
+  planPlateLink: { flexDirection: 'row', minHeight: 44, alignItems: 'center', gap: spacing.sm },
+  planPlateName: { flex: 1 },
+  planKeypad: { width: 56, minHeight: 56, borderRadius: radius.md, backgroundColor: colors.surfaceSubtle, alignItems: 'center', justifyContent: 'center' },
   confirmation: { padding: spacing.lg, gap: spacing.md },
   root: { flex: 1, backgroundColor: colors.surface },
   container: {

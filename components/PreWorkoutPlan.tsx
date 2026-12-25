@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { AppButton } from './AppButton';
 import { AppScrollView } from './AppScrollView';
 import { Confirmation } from './Confirmation';
@@ -81,6 +81,7 @@ function PreWorkoutPlan({
     [composition, setComposition] = useState<string>();
   const [editing, edit] = useState<string>(),
     [stack, openStack] = useState(false);
+  const entryBack = useRef<(() => void) | undefined>(undefined);
   const exercise = draft.exercises[draft.currentExerciseIndex];
   const key = JSON.stringify([exercise?.id, unit]);
   const step =
@@ -168,9 +169,11 @@ function PreWorkoutPlan({
     );
   const index = exercise?.sets.findIndex((row) => row.id === editing);
   const set = exercise?.sets[index];
-  if (set)
-    return (
+  const entryOverlay = set ? (
       <SetEntrySheet
+        key={set.id}
+        planHost={entryBack}
+        planWarmNumber={exercise.sets.slice(0, index).filter(row => row.type === 'warmup').length + 1}
         set={set}
         libraryId={exercise.libraryId}
         quickExerciseName={name}
@@ -194,10 +197,12 @@ function PreWorkoutPlan({
         }}
         onCancel={() => edit(undefined)}
       />
-    );
+    ) : null;
   return (
     <RawSetPlan
       exerciseRestSeconds={exerciseRestSeconds}
+      entryOverlay={entryOverlay}
+      onEntryBack={() => entryBack.current?.()}
       session={draft}
       busy={busy}
       update={update}

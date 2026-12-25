@@ -1,5 +1,5 @@
 import { EntryKeypad } from './EntryKeypad';
-import { useCallback, useMemo, type ComponentRef } from 'react';
+import { useCallback, useLayoutEffect, useMemo, type ComponentRef, type RefObject } from 'react';
 import { useEffect, useReducer, useRef, useState } from 'react';
 import { Pressable, ScrollView, View, useWindowDimensions } from 'react-native';
 import { RulerArea, WeightRuler } from './WeightRuler';
@@ -685,6 +685,7 @@ export function PlateChainSheet({
   pickWeight = false,
   fixed,
   onClose,
+  embeddedBack,
 }: {
   initial?: readonly number[];
   exerciseId: string;
@@ -693,6 +694,7 @@ export function PlateChainSheet({
   pickWeight?: boolean;
   fixed?: { step: number; weight: string; apply: (value: number) => void };
   onClose: () => void;
+  embeddedBack?: RefObject<(() => void) | undefined>;
 }) {
   const { t, locale } = useLocalization(),
     { unit, label } = useWeightUnits(),
@@ -847,6 +849,11 @@ export function PlateChainSheet({
       setError(false);
     } else onClose();
   };
+  useLayoutEffect(() => {
+    if (!embeddedBack) return;
+    embeddedBack.current = close;
+    return () => { embeddedBack.current = undefined; };
+  });
   const changeManual = (values: readonly number[]) => {
     setManual(values);
     setTemplate({ kind: 'manual', marks: values, extra });
@@ -940,15 +947,8 @@ export function PlateChainSheet({
     (uniform || page === 'list' || (page === 'edit' && !book?.items.length));
   const title = t(mode === 'marks' ? 'stack.marks' : 'stack.deltas');
   const fmt = (x: number) => formatEntryNumber(locale, displayLevel(x));
-  return (
-    <Modal
-      visible
-      transparent
-      animationType={reduceMotion ? sheetMotion.reduced : sheetMotion.normal}
-      onRequestClose={close}
-      swipeBack={{ onPress: close, disabled: saving || held }}
-    >
-      <RulerArea style={s.scrim}>
+  const content = (
+      <RulerArea style={s.scrim} accessibilityViewIsModal={!!embeddedBack}>
         <Pressable accessible={false} style={s.flex} onPress={close} />
         <Animated.View
           testID="plate-chain-sheet"
@@ -1451,6 +1451,17 @@ export function PlateChainSheet({
           ) : null}
         </Animated.View>
       </RulerArea>
+  );
+  if (embeddedBack) return content;
+  return (
+    <Modal
+      visible
+      transparent
+      animationType={reduceMotion ? sheetMotion.reduced : sheetMotion.normal}
+      onRequestClose={close}
+      swipeBack={{ onPress: close, disabled: saving || held }}
+    >
+      {content}
     </Modal>
   );
 }
