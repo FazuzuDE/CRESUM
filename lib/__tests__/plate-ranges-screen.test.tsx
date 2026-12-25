@@ -1,6 +1,7 @@
 import { WorkoutListRow } from '../../components/WorkoutListRow';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { TextInput } from 'react-native';
+import { StyleSheet, TextInput } from 'react-native';
+import { GestureDetector, type PanGesture } from 'react-native-gesture-handler';
 import { PlateChainSheet } from '../../components/PlateChainSheet';
 import { PlateStack } from '../../components/PlateStack';
 import { AppButton } from '../../components/AppButton';
@@ -239,4 +240,115 @@ it('keeps precision edits local while reading help, switching tabs and cancellin
   press('Save');
   expect(fixed).toHaveBeenCalledWith(5.05);
   expect(apply).not.toHaveBeenCalled();
+});
+
+function sheetPan(): PanGesture {
+  const match = view.root
+    .findAllByType(GestureDetector)
+    .map((node: any) => node.props.gesture)
+    .find((gesture: PanGesture) => gesture?.config?.activeOffsetYEnd === 8);
+  if (!match) throw new Error('Missing vertical sheet gesture');
+  return match;
+}
+
+const screen = () => (
+  <PlateChainSheet
+    exerciseId="bench"
+    name="Bench"
+    onApply={apply}
+    onClose={close}
+  />
+);
+
+function offset() {
+  act(() => view.update(screen()));
+  const sheet = view.root.findAll(
+    (node: any) => node.props.testID === 'plate-chain-sheet',
+  )[0];
+  return StyleSheet.flatten(sheet.props.style).transform;
+}
+
+function endDrag(
+  gesture: PanGesture,
+  values: {
+    translationY?: number;
+    translationX?: number;
+    velocityY?: number;
+    canceled?: boolean;
+  } = {},
+) {
+  const event = {
+    translationY: 100,
+    translationX: 0,
+    velocityY: 100,
+    canceled: false,
+    ...values,
+  } as never;
+  act(() => {
+    gesture.config.onUpdate?.(event);
+    gesture.config.onDeactivate?.(event);
+    gesture.config.onFinalize?.(event);
+  });
+}
+
+it('follows the header drag and returns to rest when released below the threshold', () => {
+  const gesture = sheetPan();
+  act(() => {
+    gesture.config.onActivate?.({} as never);
+    gesture.config.onUpdate?.({ translationY: 40 } as never);
+  });
+  expect(offset()).toEqual([{ translateY: 40 }]);
+  endDrag(sheetPan(), { translationY: 40 });
+  expect(offset()).toEqual([{ translateY: 0 }]);
+  expect(close).not.toHaveBeenCalled();
+  expect(apply).not.toHaveBeenCalled();
+});
+
+it('rejects upward, diagonal, cancelled and multi-touch drags', () => {
+  for (const values of [
+    { translationY: -100 },
+    { translationY: 80, translationX: 100 },
+    { canceled: true },
+  ]) {
+    const gesture = sheetPan();
+    act(() => gesture.config.onActivate?.({} as never));
+    endDrag(gesture, values);
+    expect(offset()).toEqual([{ translateY: 0 }]);
+  }
+  const gesture = sheetPan();
+  act(() => {
+    gesture.config.onActivate?.({} as never);
+    gesture.config.onUpdate?.({ translationY: 40 } as never);
+    gesture.config.onTouchesDown?.({ numberOfTouches: 2 } as never);
+  });
+  endDrag(gesture);
+  expect(offset()).toEqual([{ translateY: 0 }]);
+  expect(close).not.toHaveBeenCalled();
+  expect(apply).not.toHaveBeenCalled();
+});
+
+it.each([{ translationY: 100 }, { translationY: 30, velocityY: 900 }])(
+  'closes the root exactly once on a deliberate downward drag',
+  (values) => {
+    const gesture = sheetPan();
+    act(() => gesture.config.onActivate?.({} as never));
+    endDrag(gesture, values);
+    expect(close).toHaveBeenCalledTimes(1);
+    expect(apply).not.toHaveBeenCalled();
+  },
+);
+
+it('returns from a nested range editor without saving or dismissing the modal', () => {
+  press('By steps');
+  const before = stack().marks;
+  press('Add range');
+  press('To');
+  press('Increase weight');
+  const gesture = sheetPan();
+  act(() => gesture.config.onActivate?.({} as never));
+  endDrag(gesture);
+  expect(offset()).toEqual([{ translateY: 0 }]);
+  expect(stack().marks).toEqual(before);
+  expect(apply).not.toHaveBeenCalled();
+  expect(close).not.toHaveBeenCalled();
 });

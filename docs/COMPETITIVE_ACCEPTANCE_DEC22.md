@@ -102,3 +102,14 @@ format to version six, validate both documents and preserve existing local
 values when restoring older archives that never captured these settings.
 The current snapshot replaces both documents, with explicit null clearing an
 absent library. Retain the prior data rollback and history-only import scope.
+
+### C20-03 and C22-01 — plate-chain sheet drag
+
+The plate-chain sheet previously waited for release before closing, without
+following the finger. Use a vertical header gesture with UI-thread
+translation, restoring the sheet on a short, cancelled or interrupted drag.
+A deliberate downward swipe retains the existing back action: close a
+nested editor without saving, or dismiss the root modal. Preserve normal
+scrolling, the close button, saving/held-input protection and reduced motion.
+Verify actual motion on iOS and Android; renderer regressions alone do not
+close physical-device acceptance.

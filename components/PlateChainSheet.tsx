@@ -1,13 +1,16 @@
 import { useCallback, useMemo, type ComponentRef } from 'react';
 import { useEffect, useReducer, useRef, useState } from 'react';
-import {
-  PanResponder,
-  Pressable,
-  ScrollView,
-  View,
-  useWindowDimensions,
-} from 'react-native';
+import { Pressable, ScrollView, View, useWindowDimensions } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { GestureDetector, usePanGesture } from 'react-native-gesture-handler';
+import Animated, {
+  cancelAnimation,
+  useAnimatedStyle,
+  useReducedMotion,
+  useSharedValue,
+  withSpring,
+} from 'react-native-reanimated';
+import { scheduleOnRN } from 'react-native-worklets';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import * as Haptics from 'expo-haptics';
 import {
@@ -959,10 +962,81 @@ export function PlateChainSheet({
     setTemplate({ kind: 'steps', ranges: values, extra });
     setPanel(null);
   };
-  const pan = PanResponder.create({
-    onMoveShouldSetPanResponder: (_, g) => g.dy > 8 && g.dy > Math.abs(g.dx),
-    onPanResponderRelease: (_, g) => {
-      if (g.dy > 65 || (g.dy > 24 && g.vy > 0.8)) close();
+  const reduceMotion = useReducedMotion();
+  const dragOffset = useSharedValue(0);
+  const dragStart = useSharedValue(0);
+  const dragging = useSharedValue(false);
+  const returnsInside =
+    guide ||
+    (!uniform && (!!panel || (page !== 'list' && !!book?.items.length)));
+  useEffect(() => {
+    if (saving || held) {
+      dragging.set(false);
+      cancelAnimation(dragOffset);
+      dragOffset.set(0);
+    }
+  }, [saving, held, dragging, dragOffset]);
+  const dragStyle = useAnimatedStyle(() => ({
+    transform: [{ translateY: dragOffset.get() }],
+  }));
+  const pan = usePanGesture({
+    enabled: !saving && !held,
+    maxPointers: 1,
+    activeOffsetY: 8,
+    failOffsetY: -8,
+    failOffsetX: [-12, 12],
+    onActivate: () => {
+      'worklet';
+      if (saving || held) return;
+      cancelAnimation(dragOffset);
+      dragStart.set(dragOffset.get());
+      dragging.set(true);
+    },
+    onUpdate: ({ translationY }) => {
+      'worklet';
+      if (dragging.get() && !reduceMotion) {
+        dragOffset.set(Math.max(0, dragStart.get() + translationY));
+      }
+    },
+    onTouchesDown: ({ numberOfTouches }) => {
+      'worklet';
+      if (numberOfTouches <= 1 || !dragging.get()) return;
+      dragging.set(false);
+      dragOffset.set(
+        reduceMotion ? 0 : withSpring(0, { duration: 300, dampingRatio: 0.8 }),
+      );
+    },
+    onDeactivate: ({ canceled, translationX, translationY, velocityY }) => {
+      'worklet';
+      if (!dragging.get()) return;
+      dragging.set(false);
+      const commit =
+        !canceled &&
+        translationY > Math.abs(translationX) &&
+        (translationY > 65 || (translationY > 24 && velocityY > 800));
+      if (!commit || returnsInside) {
+        dragOffset.set(
+          reduceMotion
+            ? 0
+            : withSpring(0, {
+                duration: 300,
+                dampingRatio: 0.8,
+                velocity: velocityY,
+                overshootClamping: true,
+              }),
+        );
+      }
+      // A root dismissal uses the native Modal slide from the dragged position.
+      // An inner dismissal returns to the previous panel without closing.
+      if (commit) scheduleOnRN(close);
+    },
+    onFinalize: () => {
+      'worklet';
+      if (!dragging.get()) return;
+      dragging.set(false);
+      dragOffset.set(
+        reduceMotion ? 0 : withSpring(0, { duration: 300, dampingRatio: 0.8 }),
+      );
     },
   });
   const overview =
@@ -975,65 +1049,70 @@ export function PlateChainSheet({
     <Modal
       visible
       transparent
-      animationType="slide"
+      animationType={reduceMotion ? 'fade' : 'slide'}
       onRequestClose={close}
-      swipeBack={{ onPress: close }}
+      swipeBack={{ onPress: close, disabled: saving || held }}
     >
       <SafeAreaView style={s.scrim}>
         <Pressable accessible={false} style={s.flex} onPress={close} />
-        <View style={[s.sheet, { maxHeight: height * 0.93 }]}>
-          <View {...pan.panHandlers}>
-            <View style={s.handle} />
-            <View style={s.bar}>
-              <Icon name="layers-outline" size={25} color={colors.primary} />
-              <Text style={[s.heading, face]} accessibilityRole="header">
-                {guide || overview
-                  ? t('stack.weightStep')
-                  : page === 'list'
-                    ? t('stack.templates')
-                    : page === 'pick'
-                      ? t(pickWeight ? 'stack.pick' : 'stack.templates')
-                      : panel?.type === 'list'
-                        ? title
-                        : panel?.type === 'range'
-                          ? panel.index === ranges.length
-                            ? t('stack.addRange')
-                            : t('stack.stage') +
-                              ' ' +
-                              formatNumber(locale, panel.index + 1)
-                          : panel?.type === 'extra'
-                            ? t('stack.extra')
-                            : panel?.type === 'plate'
-                              ? t('stack.marks')
-                              : t('stack.uneven')}
-              </Text>
-              {!guide && !panel ? (
+        <Animated.View
+          testID="plate-chain-sheet"
+          style={[s.sheet, { maxHeight: height * 0.93 }, dragStyle]}
+        >
+          <GestureDetector gesture={pan}>
+            <View collapsable={false}>
+              <View style={s.handle} />
+              <View style={s.bar}>
+                <Icon name="layers-outline" size={25} color={colors.primary} />
+                <Text style={[s.heading, face]} accessibilityRole="header">
+                  {guide || overview
+                    ? t('stack.weightStep')
+                    : page === 'list'
+                      ? t('stack.templates')
+                      : page === 'pick'
+                        ? t(pickWeight ? 'stack.pick' : 'stack.templates')
+                        : panel?.type === 'list'
+                          ? title
+                          : panel?.type === 'range'
+                            ? panel.index === ranges.length
+                              ? t('stack.addRange')
+                              : t('stack.stage') +
+                                ' ' +
+                                formatNumber(locale, panel.index + 1)
+                            : panel?.type === 'extra'
+                              ? t('stack.extra')
+                              : panel?.type === 'plate'
+                                ? t('stack.marks')
+                                : t('stack.uneven')}
+                </Text>
+                {!guide && !panel ? (
+                  <Pressable
+                    style={s.link}
+                    disabled={saving}
+                    onPress={() => showGuide(true)}
+                    accessibilityRole="button"
+                    accessibilityLabel={
+                      t('stack.weightStep') + ' · ' + t('exerciseMuscles.more')
+                    }
+                  >
+                    <Icon
+                      name="information-circle-outline"
+                      size={24}
+                      color={colors.primary}
+                    />
+                  </Pressable>
+                ) : null}
                 <Pressable
-                  style={s.link}
-                  disabled={saving}
-                  onPress={() => showGuide(true)}
                   accessibilityRole="button"
-                  accessibilityLabel={
-                    t('stack.weightStep') + ' · ' + t('exerciseMuscles.more')
-                  }
+                  accessibilityLabel={t('library.close')}
+                  style={s.link}
+                  onPress={close}
                 >
-                  <Icon
-                    name="information-circle-outline"
-                    size={24}
-                    color={colors.primary}
-                  />
+                  <Icon name="close" size={24} color={colors.textPrimary} />
                 </Pressable>
-              ) : null}
-              <Pressable
-                accessibilityRole="button"
-                accessibilityLabel={t('library.close')}
-                style={s.link}
-                onPress={close}
-              >
-                <Icon name="close" size={24} color={colors.textPrimary} />
-              </Pressable>
+              </View>
             </View>
-          </View>
+          </GestureDetector>
           <ScrollView
             key={guide ? 'guide' : uniform ? 'uniform' : (panel?.type ?? page)}
             scrollEnabled={!held}
@@ -1475,7 +1554,7 @@ export function PlateChainSheet({
               onPress={() => void save()}
             />
           ) : null}
-        </View>
+        </Animated.View>
       </SafeAreaView>
     </Modal>
   );

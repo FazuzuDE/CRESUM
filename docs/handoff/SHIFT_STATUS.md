@@ -305,3 +305,15 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   local documents. Validate readback, rollback and import isolation. No
   workout-state schema, UI, native dependency or CI gate change.
   Exact candidate CI and physical acceptance remain pending.
+
+## 2026-12-25 — V11 plate-chain sheet gesture
+
+- [PR #609](https://github.com/FazuzuDE/CRESUM/pull/609) merged as
+  `71992a969e29ed44ba709584adf8d4fd2a998aba` (0.6.09). Exact
+  [PR CI 51729254846](https://github.com/FazuzuDE/CRESUM/actions/runs/51729254846)
+  and [develop CI 51731162371](https://github.com/FazuzuDE/CRESUM/actions/runs/51731162371)
+  passed all 13 mandatory jobs.
+- C20-03/C22-01: replace the release-only header swipe with a UI-thread
+  downward drag. Preserve nested panel cancellation, normal scroll and
+  explicit close, saving and held-input guards, and reduced motion.
+  Exact candidate CI and physical-device acceptance remain pending.
