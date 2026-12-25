@@ -500,7 +500,10 @@ export function SetEntrySheet({
     rawRuler && s.rawContainer,
     bottomSheet && s.panel,
     compactPlan && !showDetails
-      ? [s.compactPlanPanel, { height: mode === 'wheel' ? 374 : 508 }]
+      ? [
+          s.compactPlanPanel,
+          mode === 'wheel' ? s.compactRulerPanel : { height: 508 },
+        ]
       : s.expandedContainer,
   ];
   const panelBehavior = Platform.OS === 'ios' ? 'padding' : 'height';
@@ -665,7 +668,9 @@ export function SetEntrySheet({
             >
               <AppPicker
                 flexible
-                inline={compactPlan}
+                // Mount the bounded repetitions with their initial offset on
+                // keypad return, including the narrow plan layout.
+                inline={!!planHost && rawRuler}
                 emphasized={rawRuler}
                 columns={displayColumns.slice(pickerOffset)}
                 selected={selected.slice(pickerOffset)}
@@ -1118,6 +1123,13 @@ const useStyles = createThemedStyles((colors) => ({
     flexBasis: 'auto',
     paddingTop: spacing.xs,
     gap: spacing.xs,
+  },
+  // The reference leaves 356 points below the plan. Tighten only the
+  // gaps around the controls, keeping the wheel and touch targets intact.
+  compactRulerPanel: {
+    height: 356,
+    paddingTop: spacing.xxs,
+    gap: spacing.xxs,
   },
   expandedContainer: { flex: 1 },
   planHandleArea: {

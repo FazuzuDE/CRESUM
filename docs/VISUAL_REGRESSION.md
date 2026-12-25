@@ -104,7 +104,16 @@ fits beneath the plan header and above the editor; verify the actual blur
 layer covers the underlying plan without accepting a change in ruler, wheel,
 or cancellation behavior.
 
-### Horizontal ruler follow-up (Issue #619)
+### Compact height and narrow returns (Issue #621)
+
+At 398 × 918 the reference sheet starts at y=562 and is 356 px tall.
+At 374 × 700 use the full-height fallback. Switch from ruler to keypad
+and back twice. Each return must show the aligned 18 kg graduation and
+8 centered between 7 and 9 before and after capture. Compare the narrow
+PNGs byte for byte and record both measurements in the report. Cancel
+must restore the unchanged plan. Do not mask late rows with a delay.
+
+### Earlier horizontal ruler follow-up (Issue #619)
 
 The current candidate uses the approved Raw V11 horizontal weight ruler and
 a separate repetitions wheel. The capture checks the accessible and visible

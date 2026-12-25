@@ -254,6 +254,10 @@ async function main() {
           await page.evaluate(() => document.fonts.ready);
           // Check both returns immediately. Waiting for the digit itself would
           // hide a blank frame while the selected row is being mounted.
+          const readNarrowSelection = async () => {
+            const { ruler, reps } = await readGeometry();
+            return { ruler, reps };
+          };
           for (const file of ['narrow.png', 'narrow-repeat.png']) {
             await keypad.click();
             await page
@@ -262,14 +266,14 @@ async function main() {
                 exact: true,
               })
               .click();
-            const before = await readGeometry();
+            const before = await readNarrowSelection();
             const png = await page.screenshot({
               path: path.join(captureDir, file),
               animations: 'disabled',
               caret: 'hide',
               scale: 'css',
             });
-            const after = await readGeometry();
+            const after = await readNarrowSelection();
             narrowCaptures.push({ file, sha256: digest(png), before, after });
             for (const state of [before, after]) {
               assert.ok(

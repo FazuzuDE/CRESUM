@@ -16,6 +16,12 @@ keypad. Keep Save left and Cancel right in left-to-right layouts. Wait
 for motion to settle before saving. Sound, touch and visual acceptance
 on physical iOS and Android devices remain separate checks.
 
+At 398 × 918 with default text size, align the compact ruler sheet with
+V11 07 at y=562 (356 points tall). Preserve the wheel, controls and touch
+targets by tightening the vertical gaps. In the full-height narrow plan,
+show the selected repetitions and adjacent rows immediately on return
+from the keypad. The configured weight and reps must stay unchanged.
+
 Keep the current exercise name and thumbnail above the scrolling set list
 on regular phone viewports. In the compact plan editor the underlying plan
 stays visible, inert, dimmed and softly blurred, with the full exercise title
