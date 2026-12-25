@@ -137,7 +137,10 @@ it('round trips completed sets, drop segments and cardio with original time cont
   expect(volume(entry.workout)).toBe(622.5);
   // The cloud history contract does not carry every local field. Restrict
   // this assertion to the recorded strength values and their volume.
-  const strength = { ...entry.workout, exercises: [entry.workout.exercises[0]] };
+  const strength = {
+    ...entry.workout,
+    exercises: [entry.workout.exercises[0]],
+  };
   const restored = decodeHistoryWorkout(encodeHistoryWorkout(strength));
   const [restoredSet] = restored.exercises[0].sets;
   expect(restoredSet).toMatchObject({
