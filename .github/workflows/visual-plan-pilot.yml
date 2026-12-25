@@ -64,13 +64,16 @@ jobs:
       - name: Capture actual Raw screen
         run: node scripts/visual-web-capture.cjs
       - name: Export bounded synthetic evidence
+        if: always()
         run: |
           node - <<'NODE'
           const fs = require('node:fs');
           const assert = require('node:assert/strict');
-          const paths = ['v11-edit-set-raw-ru.png', 'candidate.json', 'report.json', 'repeat/v11-edit-set-raw-ru.png', 'repeat/candidate.json'];
+          const paths = ['v11-edit-set-raw-ru.png', 'candidate.json', 'report.json', 'repeat/v11-edit-set-raw-ru.png', 'repeat/candidate.json', 'failure.png', 'repeat/failure.png'];
           for (const [index, path] of paths.entries()) {
-            const bytes = fs.readFileSync('.tools/visual-web-capture/' + path);
+            const file = '.tools/visual-web-capture/' + path;
+            if (!fs.existsSync(file)) continue;
+            const bytes = fs.readFileSync(file);
             assert.ok(bytes.length <= 256 * 1024, 'Pilot evidence exceeds size budget');
             const chunks = bytes.toString('base64').match(/.{1,4096}/g);
             console.log('CRESUM_VISUAL_' + index + '_COUNT ' + chunks.length);

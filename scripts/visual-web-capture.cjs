@@ -457,6 +457,46 @@ async function main() {
           );
         // Confirm the earlier approved type and all secondary controls remain
         // reachable, then return to the exact compact state before cancellation.
+        const logControls = async (stage) => {
+          const box = await details.evaluate((button) => {
+            const ancestors = [];
+            for (
+              let node = button;
+              node && ancestors.length < 8;
+              node = node.parentElement
+            ) {
+              const rect = node.getBoundingClientRect();
+              const style = getComputedStyle(node);
+              ancestors.push({
+                tag: node.tagName,
+                rect: {
+                  x: rect.x,
+                  y: rect.y,
+                  width: rect.width,
+                  height: rect.height,
+                },
+                overflow: style.overflow,
+                scrollTop: node.scrollTop,
+                transform: style.transform,
+              });
+            }
+            return {
+              viewport: { width: innerWidth, height: innerHeight },
+              ancestors,
+            };
+          });
+          console.log(
+            'CRESUM_VISUAL_CONTROLS ' +
+              JSON.stringify({
+                stage,
+                panel: await panel.boundingBox(),
+                close: await close.boundingBox(),
+                keyboard: await keyboardMode.boundingBox(),
+                details: box,
+              }),
+          );
+        };
+        await logControls('before expand');
         await details.click();
         assert.equal(await details.getAttribute('aria-expanded'), 'true');
         assert.equal(
@@ -468,6 +508,7 @@ async function main() {
             .getAttribute('aria-pressed'),
           'true',
         );
+        await logControls('before collapse');
         await details.click();
         await keyboardMode.click();
         await page
@@ -483,6 +524,14 @@ async function main() {
       } catch (error) {
         // The fixture is synthetic and cloud access is disabled. Print only
         // bounded visible labels and errors, never storage or request data.
+        await page
+          .screenshot({
+            path: path.join(captureDir, 'failure.png'),
+            animations: 'disabled',
+            caret: 'hide',
+            scale: 'css',
+          })
+          .catch(() => undefined);
         const diagnostic = await page
           .evaluate(() => ({
             title: document.title.slice(0, 160),

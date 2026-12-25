@@ -81,7 +81,7 @@ function PreWorkoutPlan({
     [composition, setComposition] = useState<string>();
   const [editing, edit] = useState<string>(),
     [stack, openStack] = useState(false);
-  const entryBack = useRef<(() => void) | undefined>(undefined);
+  const entryBack = useRef<(() => void) | null>(null);
   const exercise = draft.exercises[draft.currentExerciseIndex];
   const key = JSON.stringify([exercise?.id, unit]);
   const step =

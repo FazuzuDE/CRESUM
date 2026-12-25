@@ -702,8 +702,8 @@ it('keeps keypad hundredths and applies the fixed step from the exact entry', ()
 it('keeps an embedded plan entry in the existing modal and cancels through host Back without saving', () => {
   const cancel = jest.fn();
   const onSave = jest.fn();
-  const planHost: { current: (() => void) | undefined } = {
-    current: undefined,
+  const planHost: { current: (() => void) | null } = {
+    current: null,
   };
   const v = render({
     onScale: jest.fn(),
@@ -725,5 +725,5 @@ it('keeps an embedded plan entry in the existing modal and cancels through host 
   } finally {
     act(() => v.unmount());
   }
-  expect(planHost.current).toBeUndefined();
+  expect(planHost.current).toBeNull();
 });

@@ -308,7 +308,7 @@ export function Workout({
     exerciseId: string;
     setId: string;
   } | null>(null);
-  const entryBack = useRef<(() => void) | undefined>(undefined);
+  const entryBack = useRef<(() => void) | null>(null);
   const [removeIndex, setRemoveIndex] = useState<{
     exerciseId: string;
     setId: string;

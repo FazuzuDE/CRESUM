@@ -1,7 +1,7 @@
 import { EntryKeypad } from './EntryKeypad';
 import {
   useCallback,
-  useLayoutEffect,
+  useImperativeHandle,
   useMemo,
   type ComponentRef,
   type RefObject,
@@ -700,7 +700,7 @@ export function PlateChainSheet({
   pickWeight?: boolean;
   fixed?: { step: number; weight: string; apply: (value: number) => void };
   onClose: () => void;
-  embeddedBack?: RefObject<(() => void) | undefined>;
+  embeddedBack?: RefObject<(() => void) | null>;
 }) {
   const { t, locale } = useLocalization(),
     { unit, label } = useWeightUnits(),
@@ -855,13 +855,7 @@ export function PlateChainSheet({
       setError(false);
     } else onClose();
   };
-  useLayoutEffect(() => {
-    if (!embeddedBack) return;
-    embeddedBack.current = close;
-    return () => {
-      embeddedBack.current = undefined;
-    };
-  });
+  useImperativeHandle(embeddedBack, () => close);
   const changeManual = (values: readonly number[]) => {
     setManual(values);
     setTemplate({ kind: 'manual', marks: values, extra });

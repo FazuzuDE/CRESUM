@@ -16,6 +16,7 @@ import {
 } from '@/components/LayoutDirection';
 import {
   Fragment,
+  useImperativeHandle,
   useLayoutEffect,
   useMemo,
   useRef,
@@ -121,7 +122,7 @@ export function SetEntrySheet({
   onQuickApply?: (changes: QuickSetChange[]) => void;
   plateSetup?: PlateSetup;
   onPlateSetup?: (setup: PlateSetup) => void;
-  planHost?: RefObject<(() => void) | undefined>;
+  planHost?: RefObject<(() => void) | null>;
   planWarmNumber?: number;
 }) {
   const colors = useAppColors();
@@ -159,7 +160,7 @@ export function SetEntrySheet({
   }>();
   const [error, setError] = useState(false);
   const [stackOpen, setStackOpen] = useState(false);
-  const stackBack = useRef<(() => void) | undefined>(undefined);
+  const stackBack = useRef<(() => void) | null>(null);
   const step = weightStep ?? entryStep(libraryId, unit);
   const canonical = (draft: SetValues, originalWeight: string) =>
     normalizedEntry({
@@ -397,16 +398,10 @@ export function SetEntrySheet({
       : confirmation
         ? () => setConfirmation(undefined)
         : onCancel;
-  useLayoutEffect(() => {
-    if (!planHost) return;
-    planHost.current = () => {
-      if (busy) return;
-      if (stackOpen) stackBack.current?.();
-      else closePage();
-    };
-    return () => {
-      planHost.current = undefined;
-    };
+  useImperativeHandle(planHost, () => () => {
+    if (busy) return;
+    if (stackOpen) stackBack.current?.();
+    else closePage();
   });
   const reduceMotion = useReducedMotion();
   const dragOffset = useSharedValue(0);
@@ -509,6 +504,53 @@ export function SetEntrySheet({
       ],
   ];
   const panelBehavior = Platform.OS === 'ios' ? 'padding' : 'height';
+  const entryTitle = (
+    <View style={[s.titleRow, compactPlan && s.compactTitleRow]}>
+      <Text accessibilityRole="header" style={s.title}>
+        {compactPlan ? planTitle : t('entry.title', { index: setNumber })}
+      </Text>
+      {compactPlan ? (
+        <>
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel={t('workout.setType')}
+            aria-expanded={showPlanDetails}
+            accessibilityState={{
+              expanded: showPlanDetails,
+              disabled: locked,
+            }}
+            disabled={locked}
+            style={s.planIcon}
+            onPress={() => setShowPlanDetails((value) => !value)}
+          >
+            <Icon
+              name="options-outline"
+              color={colors.textSecondary}
+              size={22}
+            />
+          </Pressable>
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel={t('entry.cancelLabel')}
+            disabled={busy}
+            style={s.planIcon}
+            onPress={onCancel}
+          >
+            <Icon name="close" color={colors.textPrimary} size={23} />
+          </Pressable>
+        </>
+      ) : !rawRuler ? (
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel={t('entry.cancelLabel')}
+          onPress={onCancel}
+          style={s.cancel}
+        >
+          <Text style={s.link}>{t('common.cancel')}</Text>
+        </Pressable>
+      ) : null}
+    </View>
+  );
   const panelChildren = (
     <>
       {compactPlan ? (
@@ -518,99 +560,58 @@ export function SetEntrySheet({
           </View>
         </GestureDetector>
       ) : null}
-      <ScrollView
-        style={s.header}
-        contentContainerStyle={[s.headerContent, rawRuler && s.rawHeader]}
-        keyboardShouldPersistTaps="handled"
-      >
-        <View style={s.titleRow}>
-          <Text accessibilityRole="header" style={s.title}>
-            {compactPlan ? planTitle : t('entry.title', { index: setNumber })}
-          </Text>
-          {compactPlan ? (
-            <>
-              <Pressable
-                accessibilityRole="button"
-                accessibilityLabel={t('workout.setType')}
-                aria-expanded={showPlanDetails}
-                accessibilityState={{
-                  expanded: showPlanDetails,
-                  disabled: locked,
-                }}
-                disabled={locked}
-                style={s.planIcon}
-                onPress={() => setShowPlanDetails((value) => !value)}
-              >
-                <Icon
-                  name="options-outline"
-                  color={colors.textSecondary}
-                  size={22}
-                />
-              </Pressable>
-              <Pressable
-                accessibilityRole="button"
-                accessibilityLabel={t('entry.cancelLabel')}
-                disabled={busy}
-                style={s.planIcon}
-                onPress={onCancel}
-              >
-                <Icon name="close" color={colors.textPrimary} size={23} />
-              </Pressable>
-            </>
-          ) : !rawRuler ? (
-            <Pressable
-              accessibilityRole="button"
-              accessibilityLabel={t('entry.cancelLabel')}
-              onPress={onCancel}
-              style={s.cancel}
-            >
-              <Text style={s.link}>{t('common.cancel')}</Text>
-            </Pressable>
+      {compactPlan ? entryTitle : null}
+      {!compactPlan || showDetails ? (
+        <ScrollView
+          style={s.header}
+          contentContainerStyle={[s.headerContent, rawRuler && s.rawHeader]}
+          keyboardShouldPersistTaps="handled"
+        >
+          {!compactPlan ? entryTitle : null}
+          {showDetails && (previous || !rawRuler) ? (
+            <Text style={s.previous}>
+              {previous
+                ? t('entry.previous', { summary: entrySummary(previous) })
+                : t('entry.noPrevious')}
+            </Text>
           ) : null}
-        </View>
-        {showDetails && (previous || !rawRuler) ? (
-          <Text style={s.previous}>
-            {previous
-              ? t('entry.previous', { summary: entrySummary(previous) })
-              : t('entry.noPrevious')}
-          </Text>
-        ) : null}
-        {showDetails && canCopy ? (
-          <AppButton
-            title={t('entry.copyPrevious')}
-            secondary
-            disabled={locked}
-            onPress={() => {
-              const copied = normalizedEntry(previous);
-              const next = {
-                ...copied,
-                weight: displayWeight(copied.weight, unit),
-              };
-              setSourceWeight(copied.weight);
-              setDraft(next);
-              retainWheelValues(next);
-              setError(false);
-            }}
-          />
-        ) : null}
-        {showDetails ? (
-          <SegmentedControl
-            accessibilityLabel={t('workout.setType')}
-            options={[
-              {
-                value: 'unclassified',
-                label: t('workout.setUnclassified'),
-              },
-              { value: 'warmup', label: t('workout.setWarmup') },
-              { value: 'working', label: t('workout.setWorking') },
-            ]}
-            value={setType}
-            disabled={locked || drops.length > 0}
-            onChange={setSetType}
-          />
-        ) : null}
-        {!rawRuler ? modeSwitch : null}
-      </ScrollView>
+          {showDetails && canCopy ? (
+            <AppButton
+              title={t('entry.copyPrevious')}
+              secondary
+              disabled={locked}
+              onPress={() => {
+                const copied = normalizedEntry(previous);
+                const next = {
+                  ...copied,
+                  weight: displayWeight(copied.weight, unit),
+                };
+                setSourceWeight(copied.weight);
+                setDraft(next);
+                retainWheelValues(next);
+                setError(false);
+              }}
+            />
+          ) : null}
+          {showDetails ? (
+            <SegmentedControl
+              accessibilityLabel={t('workout.setType')}
+              options={[
+                {
+                  value: 'unclassified',
+                  label: t('workout.setUnclassified'),
+                },
+                { value: 'warmup', label: t('workout.setWarmup') },
+                { value: 'working', label: t('workout.setWorking') },
+              ]}
+              value={setType}
+              disabled={locked || drops.length > 0}
+              onChange={setSetType}
+            />
+          ) : null}
+          {!rawRuler ? modeSwitch : null}
+        </ScrollView>
+      ) : null}
       {rawRuler && !compactPlan ? modeSwitch : null}
       <View
         style={[
@@ -630,17 +631,11 @@ export function SetEntrySheet({
             style={[s.wheel, rawRuler && s.rawRow]}
             pointerEvents={busy ? 'none' : 'auto'}
             accessibilityElementsHidden={busy}
-            importantForAccessibility={
-              busy ? 'no-hide-descendants' : 'auto'
-            }
+            importantForAccessibility={busy ? 'no-hide-descendants' : 'auto'}
           >
             {rawRuler ? (
               <View style={s.rawWeight}>
-                <Text
-                  numberOfLines={1}
-                  adjustsFontSizeToFit
-                  style={s.rawValue}
-                >
+                <Text numberOfLines={1} adjustsFontSizeToFit style={s.rawValue}>
                   {weightLabel}
                 </Text>
                 <WeightRuler
@@ -662,9 +657,7 @@ export function SetEntrySheet({
             ) : null}
             <View
               style={
-                rawRuler
-                  ? [s.repPicker, { flex: keys.length - 1 }]
-                  : s.wheel
+                rawRuler ? [s.repPicker, { flex: keys.length - 1 }] : s.wheel
               }
             >
               <AppPicker
@@ -705,9 +698,7 @@ export function SetEntrySheet({
                           ? t('entry.exactLeft')
                           : t('entry.exactReps')
                   }
-                  keyboardType={
-                    k === 'weight' ? 'decimal-pad' : 'number-pad'
-                  }
+                  keyboardType={k === 'weight' ? 'decimal-pad' : 'number-pad'}
                   value={draft[k]}
                   editable={!busy}
                   onChangeText={(value) => change(k, value)}
@@ -737,19 +728,9 @@ export function SetEntrySheet({
                 setStackOpen(true);
               }}
             >
-              <Icon
-                name="layers-outline"
-                color={colors.primary}
-                size={22}
-              />
-              <Text style={[s.link, s.planPlateName]}>
-                {t('stack.pick')}
-              </Text>
-              <Icon
-                name="chevron-forward"
-                color={colors.primary}
-                size={22}
-              />
+              <Icon name="layers-outline" color={colors.primary} size={22} />
+              <Text style={[s.link, s.planPlateName]}>{t('stack.pick')}</Text>
+              <Icon name="chevron-forward" color={colors.primary} size={22} />
             </Pressable>
           ) : (
             <AppButton
@@ -814,9 +795,7 @@ export function SetEntrySheet({
                         onPress={() => adjust(k, sign)}
                         style={s.stepButton}
                       >
-                        <Text style={s.stepSymbol}>
-                          {sign < 0 ? '−' : '+'}
-                        </Text>
+                        <Text style={s.stepSymbol}>{sign < 0 ? '−' : '+'}</Text>
                       </Pressable>
                     </Fragment>
                   ))}
@@ -947,9 +926,7 @@ export function SetEntrySheet({
           onPress={() => {
             Keyboard.dismiss();
             setQuickTargets(
-              incomplete.slice(
-                incomplete.findIndex(({ id }) => id === set.id),
-              ),
+              incomplete.slice(incomplete.findIndex(({ id }) => id === set.id)),
             );
           }}
         />
@@ -974,9 +951,7 @@ export function SetEntrySheet({
             }
             disabled={locked}
             style={s.planKeypad}
-            onPress={() =>
-              switchMode(mode === 'wheel' ? 'keypad' : 'wheel')
-            }
+            onPress={() => switchMode(mode === 'wheel' ? 'keypad' : 'wheel')}
           >
             <Icon
               name={mode === 'wheel' ? 'keypad-outline' : 'options-outline'}
@@ -1142,6 +1117,7 @@ const useStyles = createThemedStyles((colors) => ({
     borderRadius: radius.pill,
     backgroundColor: colors.textSecondary,
   },
+  compactTitleRow: { minHeight: 44, flexShrink: 0 },
   planIcon: {
     minWidth: 44,
     minHeight: 44,
