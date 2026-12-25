@@ -193,7 +193,9 @@ export async function parseLocalBackup(text: string): Promise<PreparedBackup> {
       throw invalid();
     return {
       text,
-      ...(includesLibrarySettings ? { includesLibrarySettings: true as const } : {}),
+      ...(includesLibrarySettings
+        ? { includesLibrarySettings: true as const }
+        : {}),
       values,
       summary: {
         createdAt: envelope.createdAt,

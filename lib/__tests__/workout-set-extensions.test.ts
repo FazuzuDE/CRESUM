@@ -195,7 +195,7 @@ it('keeps a failed set write pending and retries the same segment IDs under sche
   });
 });
 
-it('round trips extended History through backup v4, including existing cardio and additive import', async () => {
+it('round trips extended History through backup v6 and reads legacy v4', async () => {
   const source = memory();
   const workout = finishWorkout(recordDropSet(), 5000);
   await new WorkoutRepository(source.storage).save({
@@ -212,8 +212,12 @@ it('round trips extended History through backup v4, including existing cardio an
   await source.storage.setItem(CARDIO_TIMERS_KEY, cardio);
   const text = await createLocalBackup(source.storage);
   const envelope = JSON.parse(text);
-  expect(envelope.version).toBe(4);
+  expect(envelope.version).toBe(6);
   expect(envelope.data.workouts.schemaVersion).toBe(2);
+  delete envelope.data.plateChains;
+  delete envelope.data.favorites;
+  const legacy = JSON.stringify({ ...envelope, version: 4 });
+  expect((await parseLocalBackup(legacy)).summary.workouts).toBe(1);
   await expect(
     parseLocalBackup(JSON.stringify({ ...envelope, version: 3 })),
   ).rejects.toThrow();
