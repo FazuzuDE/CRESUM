@@ -13,7 +13,7 @@ import { useWeightUnits } from './WeightUnitsProvider';
 import { createThemedStyles, useAppColors } from './AppThemeProvider';
 import { WorkoutListRow } from './WorkoutListRow';
 import { PlanArtwork } from './MetricWidget';
-import { SetTypeRestControls } from './SetTypeRestControls';
+import { RawSetRestControls } from './RawSetRestControls';
 import { AppButton } from './AppButton';
 import { spacing, radius, typography } from '@/lib/theme';
 import {
@@ -23,7 +23,10 @@ import {
 } from '@/lib/workout-model';
 import { workoutExerciseLabel, workoutMuscleLabel } from '@/lib/i18n/catalog';
 import { formatEntryNumber, formatNumber } from '@/lib/i18n/format';
-import { setCurrentExercise } from '@/lib/workout-engine';
+import {
+  exerciseRestPreference,
+  setCurrentExercise,
+} from '@/lib/workout-engine';
 import { moveWorkoutStation } from '@/lib/training-programs/exercise-order';
 import { projectExerciseGroups } from '@/lib/exercise-groups';
 import {
@@ -89,6 +92,7 @@ export function RawSetPlan({
   onAdd,
   onRemove,
   onStart,
+  exerciseRestSeconds,
   stepControls,
   dialog,
 }: {
@@ -102,6 +106,7 @@ export function RawSetPlan({
   onAdd: () => void;
   onRemove?: (entries: WorkoutExercise[], name: string) => void;
   onStart?: () => void;
+  exerciseRestSeconds?: Readonly<Record<string, number>>;
   stepControls?: ReactNode;
   dialog: ReactNode;
 }) {
@@ -506,7 +511,12 @@ export function RawSetPlan({
                 <Text style={s.link}>{t('setPlan.work')}</Text>
               </Pressable>
               {stepControls}
-              <SetTypeRestControls
+              <RawSetRestControls
+                key={JSON.stringify([session.id, e.id])}
+                preference={exerciseRestPreference(
+                  exerciseRestSeconds,
+                  e.libraryId,
+                )}
                 session={session}
                 update={update}
                 busy={blocked}

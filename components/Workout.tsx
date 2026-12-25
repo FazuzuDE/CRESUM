@@ -403,6 +403,7 @@ export function Workout({
           ) : null}
           {raw && onStartPrepared ? (
             <PlanLauncher
+              exerciseRestSeconds={exerciseRestSeconds}
               start={onStartPrepared}
               history={history}
               busy={busy}
@@ -2146,6 +2147,7 @@ export function Workout({
       !entryOpen &&
       (exercise || planPanel.machines) ? (
         <RawSetPlan
+          exerciseRestSeconds={exerciseRestSeconds}
           key={session.id}
           session={session}
           update={update}

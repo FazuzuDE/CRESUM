@@ -1,5 +1,15 @@
 # CRESUM Design System v1.0
 
+## 2026-12-25 — Raw V11 rest editor
+
+In both Raw set plans, center the selected duration between two accent
+lines on a three-row wheel. Use 15-second steps and preserve an exact
+off-step value when reopening. The pencil and localized seconds form
+one tap target for numeric entry. Omit the separate adjustment buttons.
+Use equal-width actions, primary Save on the left and secondary Cancel
+on the right in left-to-right layouts. Wait for the wheel to settle
+before allowing Save. Cancel and dismissal discard the draft.
+
 ## 2026-12-25 — Shared foundations and visual QA
 
 The existing source palette, spacing, radius and type scales in `lib/theme.ts`

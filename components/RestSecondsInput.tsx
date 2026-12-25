@@ -21,11 +21,13 @@ export function RestSecondsInput({
   value,
   onChange,
   disabled,
+  autoFocus = false,
 }: {
   label: string;
   value: string;
   onChange: (value: string) => void;
   disabled: boolean;
+  autoFocus?: boolean;
 }) {
   const s = useStyles();
   const { t } = useLocalization();
@@ -38,6 +40,8 @@ export function RestSecondsInput({
         accessibilityLabel={label}
         value={value}
         onChangeText={onChange}
+        autoFocus={autoFocus}
+        selectTextOnFocus={autoFocus}
         editable={!disabled}
         keyboardType="number-pad"
         style={s.input}

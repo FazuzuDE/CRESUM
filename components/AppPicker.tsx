@@ -27,6 +27,7 @@ import { useWheelClick } from './useWheelClick';
 
 type Props = {
   flexible?: boolean;
+  emphasized?: boolean;
   inline?: boolean;
   cyclic?: boolean;
   audible?: boolean;
@@ -38,7 +39,12 @@ type Props = {
 };
 type NativeProps = Omit<
   Props,
-  'onChange' | 'onInteractionChange' | 'cyclic' | 'audible' | 'inline'
+  | 'onChange'
+  | 'onInteractionChange'
+  | 'cyclic'
+  | 'audible'
+  | 'inline'
+  | 'emphasized'
 > &
   ViewProps & {
     selectionRevision: number;
@@ -62,6 +68,7 @@ export function AppPicker({
   onChange,
   onInteractionChange,
   flexible = false,
+  emphasized = false,
   inline = false,
   cyclic = false,
   audible = false,
@@ -76,21 +83,26 @@ export function AppPicker({
   const { fontScale } = useWindowDimensions();
   const height = Math.max(
     44,
-    Math.ceil(typography.title2.lineHeight * fontScale + spacing.sm),
+    Math.ceil(
+      (emphasized ? typography.statistic : typography.title2).lineHeight *
+        fontScale +
+        spacing.sm,
+    ),
   );
+  const rowsHeight = height * (emphasized ? 3 : 5);
   const viewport = flexible
-    ? Math.max(height, available ?? height * 5)
-    : height * 5;
+    ? Math.max(height, available ?? rowsHeight)
+    : rowsHeight;
   const geometry = flexible
-    ? { flex: 1, minHeight: height, maxHeight: height * 5 }
-    : { height: height * 5 };
+    ? { flex: 1, minHeight: height, maxHeight: rowsHeight }
+    : { height: rowsHeight };
   return (
     <View
       testID="picker-viewport"
       style={[s.columns, geometry]}
       onLayout={({ nativeEvent }) => setAvailable(nativeEvent.layout.height)}
     >
-      {NativePicker && !cyclic ? (
+      {NativePicker && !cyclic && !emphasized ? (
         <NativePicker
           columns={columns}
           selected={selected}
@@ -112,6 +124,7 @@ export function AppPicker({
             options={options}
             inline={inline && !cyclic}
             cyclic={cyclic}
+            emphasized={emphasized}
             audible={audible}
             selected={selected[component] ?? 0}
             label={labels[component]}
@@ -126,7 +139,11 @@ export function AppPicker({
       <View
         testID="wheel-selection-lines"
         pointerEvents="none"
-        style={[s.selectionLines, { height, marginTop: -height / 2 }]}
+        style={[
+          s.selectionLines,
+          emphasized && s.accentLines,
+          { height, marginTop: -height / 2 },
+        ]}
       />
     </View>
   );
@@ -134,6 +151,7 @@ export function AppPicker({
 function WheelColumn({
   options,
   inline,
+  emphasized,
   cyclic,
   audible,
   selected,
@@ -146,6 +164,7 @@ function WheelColumn({
 }: {
   options: string[];
   inline: boolean;
+  emphasized: boolean;
   cyclic: boolean;
   audible: boolean;
   selected: number;
@@ -401,6 +420,7 @@ function WheelColumn({
           adjustsFontSizeToFit
           style={[
             s.text,
+            emphasized && index % options.length === selected && s.emphasized,
             {
               opacity,
               transform: [{ perspective: 480 }, { rotateX: tilt }],
@@ -452,6 +472,8 @@ const useStyles = createThemedStyles((colors) => ({
     overflow: 'hidden',
   },
   nativePicker: { flex: 1, alignSelf: 'stretch' },
+  accentLines: { borderColor: colors.primary },
+  emphasized: { ...typography.statistic, color: colors.primary },
   selectionLines: {
     position: 'absolute',
     left: 0,

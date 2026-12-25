@@ -32,7 +32,12 @@ export type StartPrepared = (
   draft: WorkoutSession,
   steps: Record<string, WeightStep>,
 ) => void;
-type Props = { start: StartPrepared; history: WorkoutSession[]; busy: boolean };
+type Props = {
+  exerciseRestSeconds?: Readonly<Record<string, number>>;
+  start: StartPrepared;
+  history: WorkoutSession[];
+  busy: boolean;
+};
 
 export function PlanLauncher(props: Props) {
   const [open, setOpen] = useState(false);
@@ -52,6 +57,7 @@ export function PlanLauncher(props: Props) {
 
 function PreWorkoutPlan({
   start,
+  exerciseRestSeconds,
   history,
   busy,
   close,
@@ -191,6 +197,7 @@ function PreWorkoutPlan({
     );
   return (
     <RawSetPlan
+      exerciseRestSeconds={exerciseRestSeconds}
       session={draft}
       busy={busy}
       update={update}

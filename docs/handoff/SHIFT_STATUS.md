@@ -396,3 +396,23 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   administrator's ability to switch the default branch. Keep `main` intact;
   stop if any required verification is missing. C22-02 remains subject to
   separate visual approval.
+
+## 2026-12-25 — Raw V11 rest editor, Issue #612
+
+- Agent B resumed the owner-approved editor at
+  [ba4a912](https://github.com/FazuzuDE/CRESUM/commit/ba4a9121635dc12cf94ae1e16d40cda663645a98)
+  and reconciled [1c807dc](https://github.com/FazuzuDE/CRESUM/commit/1c807dcf9a5411699bf3a4ead5ed5f0eb414561a)
+  with [PR #616](https://github.com/FazuzuDE/CRESUM/pull/616) on develop
+  `df2736254884bfc99c1c848eb86f3ec4c0aac22d` (0.6.16).
+  [Exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51799990119).
+- Before and during Raw workouts, edit warm-up and working rest separately.
+  The three-row wheel replaces the adjustment buttons from the first
+  [checkpoint](https://github.com/FazuzuDE/CRESUM/commit/5be4e90c5a50b3883470bb730b0ed687b09c60a8).
+  Use 15-second steps and the pencil for exact entry from 0 to 3600.
+  Empty restores inherited rest, zero skips rest, and active deadlines stay
+  unchanged. Save and Cancel share a row in that order. See the
+  [design notes](../DESIGN_SYSTEM.md#2026-12-25--raw-v11-rest-editor).
+- Local TypeScript, scoped lint, formatting and 139 targeted tests passed on
+  1c807dc. Track the exact publication SHA and CI in [Issue #612](https://github.com/FazuzuDE/CRESUM/issues/612)
+  and its linked PR. Native acceptance remains pending. Exercise wheel
+  settling, exact input, large type, narrow screens and RTL on both platforms.
