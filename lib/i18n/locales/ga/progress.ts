@@ -1,4 +1,7 @@
 export default {
+  'stats.sidePeaks': 'Uasmhéid athrá ar gach taobh',
+  'stats.unpairedReps':
+    'Níor taifeadadh roinnt tacair ar leithligh do gach taobh.',
   'wrapped.asOf': 'Amhail {{date}}',
   'wrapped.export': 'Easpórtáil an cárta',
   'activity.title': 'Gníomhaíocht de réir cineáil',

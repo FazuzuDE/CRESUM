@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': 'د هر اړخ د تکرارونو تر ټولو لوړه شمېره',
+  'stats.unpairedReps': 'ځینې دورې د هر اړخ لپاره جلا نه دي ثبت شوې.',
   'wrapped.asOf': 'تر {{date}} پورې',
   'wrapped.export': 'کارت صادر کړه',
   'activity.title': 'فعالیت د ډول له مخې',

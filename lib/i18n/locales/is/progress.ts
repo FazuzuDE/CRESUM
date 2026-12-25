@@ -1,4 +1,7 @@
 export default {
+  'stats.sidePeaks': 'Hámarksfjöldi endurtekninga á hvorri hlið',
+  'stats.unpairedReps':
+    'Sumar lotur voru ekki skráðar sérstaklega fyrir hvora hlið.',
   'wrapped.asOf': 'Miðað við {{date}}',
   'wrapped.export': 'Flytja kort út',
   'activity.title': 'Virkni eftir tegund',

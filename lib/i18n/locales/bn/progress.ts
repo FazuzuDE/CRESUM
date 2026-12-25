@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': 'প্রতি পাশের সর্বাধিক পুনরাবৃত্তি',
+  'stats.unpairedReps': 'কিছু সেট দুই পাশের জন্য আলাদাভাবে নথিভুক্ত করা হয়নি।',
   'wrapped.asOf': '{{date}} পর্যন্ত',
   'wrapped.export': 'কার্ড রপ্তানি করুন',
   'activity.title': 'ধরন অনুযায়ী কার্যকলাপ',

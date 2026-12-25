@@ -1,4 +1,7 @@
 export default {
+  'stats.sidePeaks': 'Număr maxim de repetări pe fiecare parte',
+  'stats.unpairedReps':
+    'Unele serii nu au fost înregistrate separat pe fiecare parte.',
   'wrapped.asOf': 'La data de {{date}}',
   'wrapped.export': 'Exportă cardul',
   'activity.title': 'Activitate după tip',

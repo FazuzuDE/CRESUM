@@ -331,3 +331,19 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   workout review fingerprints only. Exact candidate CI and physical acceptance
   remain pending. See the combined gesture and archive fallback checks in
   [competitive acceptance](../COMPETITIVE_ACCEPTANCE_DEC22.md).
+
+## 2026-12-25 — Bilateral repetitions in a single widget
+
+- [PR #611](https://github.com/FazuzuDE/CRESUM/pull/611) merged as
+  `179ed408077883a2b285b0588ed5978039d38b91` (0.6.11). Exact
+  [PR CI 51745494947](https://github.com/FazuzuDE/CRESUM/actions/runs/51745494947)
+  and [develop CI 51747924513](https://github.com/FazuzuDE/CRESUM/actions/runs/51747924513)
+  both passed all 13 mandatory jobs on the first attempt.
+- C22-03: owner selected visual option 1, one card. Separate explicitly
+  recorded session maxima, deltas and ratios on the existing widget, detail
+  chart with common axes and real gaps. Two new translated strings in all
+  75 variants; only the English progress source review hashes refreshed.
+  No stored data, layout, exercise catalog, dependency, or CI gate change.
+  Isolated projection/chart tests passed 9/9; full candidate CI pending.
+  The approved visual reference is indexed in
+  [Visual Gallery](VISUAL_GALLERY.md), physical acceptance pending.

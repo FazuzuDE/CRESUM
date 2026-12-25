@@ -1,4 +1,7 @@
 export default {
+  'stats.sidePeaks': 'Максимум повторений каждой стороны',
+  'stats.unpairedReps':
+    'Некоторые подходы записаны без разделения по сторонам.',
   'wrapped.asOf': 'На {{date}}',
   'wrapped.export': 'Экспорт карточки',
   'activity.title': 'Активность по типам',

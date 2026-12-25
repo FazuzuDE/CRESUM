@@ -1,4 +1,7 @@
 export default {
+  'stats.sidePeaks': 'Maximale Wiederholungen pro Seite',
+  'stats.unpairedReps':
+    'Einige Sätze wurden nicht getrennt nach Seiten erfasst.',
   'wrapped.asOf': 'Stand {{date}}',
   'wrapped.export': 'Karte exportieren',
   'activity.title': 'Aktivität nach Typ',

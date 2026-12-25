@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': 'ចំនួនដងធ្វើឡើងវិញអតិបរមាក្នុងមួយចំហៀង',
+  'stats.unpairedReps': 'សិតខ្លះមិនត្រូវបានកត់ត្រាដាច់ដោយឡែកតាមចំហៀងទេ។',
   'wrapped.asOf': 'គិតត្រឹម {{date}}',
   'wrapped.export': 'នាំចេញកាត',
   'activity.title': 'សកម្មភាពតាមប្រភេទ',

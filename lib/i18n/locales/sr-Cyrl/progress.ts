@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': 'Максималан број понављања по страни',
+  'stats.unpairedReps': 'Неке серије нису забележене одвојено за сваку страну.',
   'wrapped.asOf': 'Стање на дан {{date}}',
   'wrapped.export': 'Извези картицу',
   'activity.title': 'Активност по врсти',

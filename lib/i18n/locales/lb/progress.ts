@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': 'Maximal Widderhuelunge pro Säit',
+  'stats.unpairedReps': 'E puer Sätz goufen net getrennt no Säit erfaasst.',
   'wrapped.asOf': 'Stand vum {{date}}',
   'wrapped.export': 'Kaart exportéieren',
   'activity.title': 'Aktivitéit no Zort',

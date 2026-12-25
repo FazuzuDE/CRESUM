@@ -1,4 +1,7 @@
 export default {
+  'stats.sidePeaks': 'Pinakamaraming pag-uulit sa bawat panig',
+  'stats.unpairedReps':
+    'Hindi naitala nang hiwalay ayon sa panig ang ilang set.',
   'wrapped.asOf': 'Hanggang {{date}}',
   'wrapped.export': 'I-export ang card',
   'activity.title': 'Aktibidad ayon sa uri',

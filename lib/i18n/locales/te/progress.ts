@@ -1,4 +1,6 @@
 export default {
+  'stats.sidePeaks': 'ప్రతి వైపు గరిష్ఠ రెప్స్',
+  'stats.unpairedReps': 'కొన్ని సెట్లు ప్రతి వైపుకు విడిగా నమోదు కాలేదు.',
   'wrapped.asOf': '{{date}} నాటికి',
   'wrapped.export': 'కార్డ్‌ను ఎగుమతి చేయండి',
   'activity.title': 'రకం వారీగా కార్యకలాపం',
