@@ -255,3 +255,16 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   counts in imported drop segments; do not double external dumbbell loads
   without an explicit basis. The new basis model and bilateral widget display
   remain separate work; no production behavior or live cloud change here.
+
+## 2026-12-25 — Personal note isolation and video links
+
+- [PR #605](https://github.com/FazuzuDE/CRESUM/pull/605) merged as
+  `65e7ff78057753261d97d2d807084d2021f8990a` (0.6.05). Exact
+  [PR CI 51701163293](https://github.com/FazuzuDE/CRESUM/actions/runs/51701163293)
+  and [develop CI 51703624634](https://github.com/FazuzuDE/CRESUM/actions/runs/51703624634)
+  passed all 13 mandatory jobs after a format-only correction.
+- C22-05: isolate a note editor by its full scope and identifier so a draft
+  cannot carry over between exercise and program notes. Extend mounted
+  regressions for invalid links, cancellation, persisted explicit HTTPS
+  video URLs, opening only on user action, and a failed native open followed
+  by retry. Existing note storage and appearance remain unchanged.
