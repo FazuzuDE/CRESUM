@@ -54,6 +54,7 @@ export function WeightRuler({
   maximum,
   values,
   accessibilityValue,
+  accessibilityLabel,
   onSet,
   onActive,
 }: {
@@ -62,6 +63,7 @@ export function WeightRuler({
   maximum: number;
   values?: readonly string[];
   accessibilityValue: AccessibilityValue;
+  accessibilityLabel?: string;
   onSet: (position: number) => void;
   onActive?: (active: boolean) => void;
 }) {
@@ -233,8 +235,12 @@ export function WeightRuler({
       }}
       accessible
       accessibilityRole="adjustable"
-      accessibilityLabel={t('stack.ruler')}
+      accessibilityLabel={accessibilityLabel ?? t('stack.ruler')}
       accessibilityValue={accessibilityValue}
+      aria-valuemin={accessibilityValue.min}
+      aria-valuemax={accessibilityValue.max}
+      aria-valuenow={accessibilityValue.now}
+      aria-valuetext={accessibilityValue.text}
       accessibilityActions={[{ name: 'increment' }, { name: 'decrement' }]}
       onAccessibilityAction={({ nativeEvent: e }) => {
         stop();

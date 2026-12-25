@@ -628,9 +628,34 @@ it('uses the plate order in Raw, keeps reps separate and blocks Save until rest'
   const picker = () => v.root.findByType(AppPicker).props;
   try {
     expect(ruler().values).toEqual(['9', '14', '18', '23']);
+    expect(ruler().accessibilityLabel).toBe('WEIGHT · KG');
+    expect(ruler().accessibilityValue).toEqual({
+      min: 0,
+      max: 3,
+      now: 1,
+      text: '14',
+    });
+    const weightSlider = v.root
+      .findByType(WeightRuler)
+      .findAll((node: any) => node.props.accessibilityRole === 'adjustable')[0];
+    expect(weightSlider.props.accessibilityLabel).toBe('WEIGHT · KG');
+    expect(weightSlider.props.accessibilityValue).toEqual(
+      ruler().accessibilityValue,
+    );
+    expect(weightSlider.props['aria-valuemin']).toBe(0);
+    expect(weightSlider.props['aria-valuemax']).toBe(3);
+    expect(weightSlider.props['aria-valuenow']).toBe(1);
+    expect(weightSlider.props['aria-valuetext']).toBe('14');
     expect(picker().columns).toHaveLength(1);
+    expect(picker().labels).toEqual(['REPETITIONS']);
     act(() => ruler().onActive(true));
     act(() => ruler().onSet(2));
+    expect(ruler().accessibilityValue).toEqual({
+      min: 0,
+      max: 3,
+      now: 2,
+      text: '18',
+    });
     expect(save(v).props.disabled).toBe(true);
     act(() => save(v).props.onPress());
     expect(onSave).not.toHaveBeenCalled();

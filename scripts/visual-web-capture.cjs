@@ -1,0 +1,526 @@
+/* global __dirname */
+// Development-only pilot. Run from a clean CRESUM checkout with an offline
+// synthetic Expo web export and an explicitly provisioned Playwright module.
+const fs = require('node:fs');
+const path = require('node:path');
+const http = require('node:http');
+const os = require('node:os');
+const assert = require('node:assert/strict');
+const { execFileSync } = require('node:child_process');
+const { URL } = require('node:url');
+const {
+  comparePixels,
+  createCaptureReceipt,
+  digest,
+} = require('./visual-regression.cjs');
+const { PNG } = require('pngjs');
+const { readCatalogs } = require('./localization-web-qa.cjs');
+
+const { clock, syntheticState } = require('./visual-web-fixture.json');
+
+const contentTypes = {
+  '.html': 'text/html',
+  '.js': 'text/javascript',
+  '.json': 'application/json',
+  '.css': 'text/css',
+  '.ttf': 'font/ttf',
+  '.woff': 'font/woff',
+  '.woff2': 'font/woff2',
+  '.png': 'image/png',
+  '.jpg': 'image/jpeg',
+  '.jpeg': 'image/jpeg',
+  '.webp': 'image/webp',
+  '.svg': 'image/svg+xml',
+  '.wav': 'audio/wav',
+};
+
+function createServer(exportDir) {
+  return http.createServer((req, res) => {
+    try {
+      const url = new URL(req.url, 'http://localhost');
+      const relative = url.pathname === '/' ? '/index.html' : url.pathname;
+      const file = fs.realpathSync(
+        path.resolve(exportDir, '.' + decodeURIComponent(relative)),
+      );
+      assert.ok(file.startsWith(exportDir + path.sep));
+      assert.ok(fs.statSync(file).isFile());
+      res.setHeader(
+        'content-type',
+        contentTypes[path.extname(file)] || 'application/octet-stream',
+      );
+      res.end(fs.readFileSync(file));
+    } catch {
+      res.writeHead(404);
+      res.end();
+    }
+  });
+}
+
+async function main() {
+  const root = path.resolve(__dirname, '..');
+  const git = (...args) =>
+    execFileSync('git', args, { cwd: root, encoding: 'utf8' }).trim();
+  assert.equal(
+    git('status', '--porcelain', '--untracked-files=no'),
+    '',
+    'Tracked source must be clean',
+  );
+  const commit = git('rev-parse', 'HEAD');
+  const catalog = readCatalogs(root).ru;
+  assert.equal(
+    catalog['raw.gym'],
+    'Зал',
+    'Raw workout tab label must match the shipped catalog',
+  );
+  const exportPath = path.resolve(root, '.tools/visual-web-export');
+  assert.ok(!fs.existsSync(exportPath), 'Use a fresh export directory');
+  const expo = path.join(root, 'node_modules/.bin/expo');
+  assert.ok(fs.existsSync(expo), 'Install locked dependencies first');
+  try {
+    execFileSync(
+      expo,
+      ['export', '--platform', 'web', '--clear', '--output-dir', exportPath],
+      {
+        cwd: root,
+        stdio: ['ignore', 'pipe', 'pipe'],
+        maxBuffer: 8 * 1024 * 1024,
+        env: {
+          ...process.env,
+          CI: '1',
+          EXPO_NO_TELEMETRY: '1',
+          EXPO_NO_DOTENV: '1',
+          EXPO_PUBLIC_SUPABASE_URL: 'disabled',
+          EXPO_PUBLIC_SUPABASE_ANON_KEY: 'disabled',
+          EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY: 'disabled',
+        },
+      },
+    );
+    console.log('Expo web export completed.');
+  } catch (error) {
+    console.error(
+      String(error.stdout || '').slice(-4000),
+      String(error.stderr || '').slice(-4000),
+    );
+    throw error;
+  }
+  assert.equal(git('rev-parse', 'HEAD'), commit);
+  assert.equal(git('status', '--porcelain', '--untracked-files=no'), '');
+  const exportDir = fs.realpathSync(exportPath);
+  const out = path.resolve(root, '.tools/visual-web-capture');
+  assert.ok(!fs.existsSync(out), 'Use a fresh capture directory');
+  fs.mkdirSync(out, { recursive: true });
+  const reference = 'docs/handoff/raw-v2-gallery/v11-07-edit-set.jpg';
+  const referenceSha256 = digest(fs.readFileSync(path.join(root, reference)));
+  const entryDir = path.join(exportDir, '_expo/static/js/web');
+  const entries = fs
+    .readdirSync(entryDir)
+    .filter((name) => /^entry-.*\.js$/.test(name));
+  assert.equal(entries.length, 1, 'Expected one exported web entry');
+  const exportSha256 = digest(fs.readFileSync(path.join(entryDir, entries[0])));
+  const bundleHashes = Object.fromEntries(
+    fs
+      .readdirSync(entryDir)
+      .filter((name) => name.endsWith('.js'))
+      .sort()
+      .map((name) => [
+        name,
+        digest(fs.readFileSync(path.join(entryDir, name))),
+      ]),
+  );
+  const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
+  const server = createServer(exportDir);
+  let browser;
+  try {
+    await new Promise((resolve, reject) => {
+      server.once('error', reject);
+      server.listen(0, '127.0.0.1', resolve);
+    });
+    const origin = 'http://127.0.0.1:' + server.address().port;
+    browser = await chromium.launch({ headless: true });
+    const captures = [];
+    for (let attempt = 0; attempt < 2; attempt++) {
+      const captureDir = attempt === 0 ? out : path.join(out, 'repeat');
+      if (attempt) fs.mkdirSync(captureDir);
+      const context = await browser.newContext({
+        viewport: { width: 398, height: 918 },
+        deviceScaleFactor: 1,
+        locale: 'ru-RU',
+        timezoneId: 'UTC',
+        reducedMotion: 'reduce',
+      });
+      const failures = [];
+      await context.route('**/*', (route) => {
+        const url = route.request().url();
+        if (url.startsWith(origin + '/') || url.startsWith('data:'))
+          return route.continue();
+        failures.push('External request');
+        return route.abort();
+      });
+      const page = await context.newPage();
+      page.on('pageerror', (error) =>
+        failures.push(
+          'Browser runtime error: ' + String(error.message).slice(0, 300),
+        ),
+      );
+      page.on('response', (response) => {
+        if (response.status() >= 400)
+          failures.push('HTTP ' + response.status());
+      });
+      await page.clock.setFixedTime(new Date(clock));
+      await context.addInitScript((state) => {
+        if (!localStorage.getItem('visual-qa-seeded')) {
+          localStorage.setItem('visual-qa-seeded', '1');
+          localStorage.setItem('cresum.homeDesign.v1', 'raw');
+          localStorage.setItem('cresum.colorScheme', 'dark');
+          localStorage.setItem(
+            'cresum_language_preference_v1',
+            JSON.stringify({ version: 1, preference: 'ru' }),
+          );
+          localStorage.setItem(
+            'cresum_onboarding_v1',
+            JSON.stringify({
+              version: 1,
+              status: 'completed',
+              step: 'complete',
+              answers: { weightPreference: 'kg' },
+            }),
+          );
+          localStorage.setItem('fitflow_state_v1', JSON.stringify(state));
+        }
+      }, syntheticState);
+      try {
+        await page.goto(origin);
+        await page
+          .getByRole('tab', { name: catalog['raw.gym'], exact: true })
+          .click();
+        await page
+          .getByTestId('raw-set-value')
+          .first()
+          .waitFor({ state: 'visible' });
+        await page
+          .getByRole('button', { name: 'План подходов', exact: true })
+          .click();
+        await page
+          .getByRole('heading', { name: 'Подходы', exact: true })
+          .waitFor({ state: 'visible' });
+        await page
+          .getByRole('button', { name: /^1 Разминка 18 .+ × 8$/ })
+          .click();
+        await page
+          .getByRole('heading', { name: 'Подход 1', exact: true })
+          .waitFor({ state: 'visible' });
+        await page
+          .getByRole('button', {
+            name: 'Отменить редактирование подхода',
+            exact: true,
+          })
+          .waitFor();
+        assert.equal(
+          await page
+            .getByRole('button', { name: 'Разминочный', exact: true })
+            .getAttribute('aria-pressed'),
+          'true',
+          'Warm-up must be selected',
+        );
+        assert.equal(
+          await page
+            .getByRole('button', { name: catalog['stack.ruler'], exact: true })
+            .getAttribute('aria-pressed'),
+          'true',
+          'Default horizontal weight ruler, not keypad',
+        );
+        const save = page.getByRole('button', {
+          name: catalog['entry.saveValues'],
+          exact: true,
+        });
+        await save.waitFor({ state: 'visible' });
+        assert.equal(
+          (await save.innerText()).replace(/\s+/g, ' ').trim(),
+          catalog['stack.save'],
+          'Raw editor has the paired Save/Cancel actions',
+        );
+        assert.ok(await save.isEnabled(), 'Selected set must be saveable');
+        const rulerLabel = catalog['entry.weightHeading'].replace(
+          '{{weightUnitUpper}}',
+          catalog['progress.kg'].toUpperCase(),
+        );
+        const ruler = page.getByRole('slider', {
+          name: rulerLabel,
+          exact: true,
+        });
+        await ruler.waitFor({ state: 'visible' });
+        assert.equal(
+          await ruler.getAttribute('aria-valuetext'),
+          '18',
+          'Horizontal ruler must select exactly 18 kg',
+        );
+        const repsLabel = catalog['entry.repsHeading'];
+        await page
+          .getByRole('slider', { name: repsLabel, exact: true })
+          .waitFor({ state: 'visible' });
+        await page
+          .getByTestId('wheel-selection-lines')
+          .waitFor({ state: 'visible' });
+
+        // Observe the actual visible ruler value, needle/tick alignment and
+        // repetitions selection independently, in one DOM read. WeightRuler
+        // renders the translated track first and its fixed needle last; the
+        // selected weight text is the sibling immediately before the ruler.
+        // No assumption that 18 itself is a labeled major graduation.
+        const readGeometry = () =>
+          page.evaluate(
+            ({ rulerLabel, repsLabel }) => {
+              const sliders = [...document.querySelectorAll('[role="slider"]')];
+              const ruler = sliders.find(
+                (element) => element.getAttribute('aria-label') === rulerLabel,
+              );
+              const band = document
+                .querySelector('[data-testid="wheel-selection-lines"]')
+                ?.getBoundingClientRect();
+              const reps = sliders.find(
+                (element) => element.getAttribute('aria-label') === repsLabel,
+              );
+              const rect = (element) => element?.getBoundingClientRect();
+              const visible = (box) => box && box.width > 0 && box.height > 0;
+              const rulerBox = rect(ruler);
+              const needle = rect(ruler?.lastElementChild);
+              const weightText = ruler?.previousElementSibling;
+              const weightBox = rect(weightText);
+              const xCenter = (box) => box.x + box.width / 2;
+              const tickCenters = Array.from(
+                ruler?.firstElementChild?.children || [],
+              )
+                .map((division) => rect(division.firstElementChild))
+                .filter(
+                  (box) =>
+                    visible(box) &&
+                    rulerBox &&
+                    xCenter(box) >= rulerBox.x &&
+                    xCenter(box) <= rulerBox.right,
+                )
+                .map(xCenter);
+              const weightPass = Boolean(
+                visible(rulerBox) &&
+                visible(needle) &&
+                visible(weightBox) &&
+                ruler.getAttribute('aria-valuetext') === '18' &&
+                weightText.textContent.trim() === '18' &&
+                Math.abs(xCenter(weightBox) - xCenter(rulerBox)) <= 2 &&
+                Math.abs(xCenter(needle) - xCenter(rulerBox)) <= 2 &&
+                tickCenters.some(
+                  (center) => Math.abs(center - xCenter(needle)) <= 2,
+                ),
+              );
+              const repBox = rect(reps);
+              const repCenters = reps
+                ? [...reps.querySelectorAll('*')]
+                    .filter(
+                      (element) =>
+                        !element.children.length &&
+                        element.textContent.trim() === '8',
+                    )
+                    .map(rect)
+                    .filter(visible)
+                    .map((box) => box.y + box.height / 2)
+                : [];
+              const repsPass = Boolean(
+                visible(band) &&
+                visible(repBox) &&
+                repCenters.some(
+                  (center) =>
+                    center >= band.y - 2 &&
+                    center <= band.bottom + 2 &&
+                    center >= repBox.y &&
+                    center <= repBox.bottom,
+                ),
+              );
+              return {
+                ruler: {
+                  value: ruler?.getAttribute('aria-valuetext') || null,
+                  text: weightText?.textContent.trim() || null,
+                  center: rulerBox ? xCenter(rulerBox) : null,
+                  needle: needle ? xCenter(needle) : null,
+                  tickCenters,
+                  pass: weightPass,
+                },
+                reps: {
+                  value: '8',
+                  centers: repCenters,
+                  band: band ? { top: band.y, bottom: band.bottom } : null,
+                  pass: repsPass,
+                },
+                pass: weightPass && repsPass,
+              };
+            },
+            { rulerLabel, repsLabel },
+          );
+        // Wait for fonts/layout before measuring and preserve both the
+        // before/after geometry observations for the reviewer.
+        await page.evaluate(async () => {
+          await document.fonts.ready;
+          await new Promise((resolve) =>
+            requestAnimationFrame(() => requestAnimationFrame(resolve)),
+          );
+        });
+        await page.evaluate(async () => {
+          await document.fonts.ready;
+          await Promise.all(
+            [...document.images]
+              .filter((image) => image.getBoundingClientRect().width > 0)
+              .map((image) => image.decode()),
+          );
+          if (document.body.scrollWidth > innerWidth + 1)
+            throw Error('Horizontal page overflow');
+        });
+        assert.deepEqual(failures, []);
+        const geometryBefore = await readGeometry();
+        const file = 'v11-edit-set-raw-ru.png';
+        await page.screenshot({
+          path: path.join(captureDir, file),
+          animations: 'disabled',
+          caret: 'hide',
+          scale: 'css',
+        });
+        assert.deepEqual(failures, []);
+        const geometryAfter = await readGeometry();
+        const geometry = {
+          before: geometryBefore,
+          after: geometryAfter,
+          pass: geometryBefore.pass && geometryAfter.pass,
+        };
+        const descriptor = {
+          schema: 1,
+          kind: 'capture',
+          commit,
+          synthetic: true,
+          screens: [
+            {
+              id: 'v11-edit-warmup-ruler-raw-ru',
+              fixture:
+                'v11-edit-warmup-ruler-v1-' +
+                digest(JSON.stringify(syntheticState)),
+              locale: 'ru',
+              theme: 'raw',
+              platform: 'web',
+              environment:
+                'Chromium ' +
+                browser.version() +
+                ' / ' +
+                os.platform() +
+                ' ' +
+                os.release() +
+                ' ' +
+                os.arch() +
+                ' / DPR=1 / UTC / reduced-motion / fixed time',
+              width: 398,
+              height: 918,
+              reference,
+              referenceSha256,
+              file,
+            },
+          ],
+        };
+        const descriptorPath = path.join(captureDir, 'descriptor.json');
+        fs.writeFileSync(
+          descriptorPath,
+          JSON.stringify(descriptor, null, 2) + '\n',
+        );
+        const receipt = createCaptureReceipt(descriptorPath);
+        fs.writeFileSync(
+          path.join(captureDir, 'candidate.json'),
+          JSON.stringify(receipt, null, 2) + '\n',
+        );
+        captures.push({
+          receipt,
+          image: path.join(captureDir, file),
+          geometry,
+        });
+        assert.equal(
+          digest(fs.readFileSync(path.join(entryDir, entries[0]))),
+          exportSha256,
+        );
+        for (const [name, hash] of Object.entries(bundleHashes))
+          assert.equal(
+            digest(fs.readFileSync(path.join(entryDir, name))),
+            hash,
+          );
+        assert.equal(git('rev-parse', 'HEAD'), commit);
+        assert.equal(git('status', '--porcelain', '--untracked-files=no'), '');
+      } catch (error) {
+        // The fixture is synthetic and cloud access is disabled. Print only
+        // bounded visible labels and errors, never storage or request data.
+        const diagnostic = await page
+          .evaluate(() => ({
+            title: document.title.slice(0, 160),
+            body: (document.body?.innerText || '').slice(0, 1800),
+            roles: [...document.querySelectorAll('[role]')]
+              .slice(0, 60)
+              .map((node) => [
+                node.getAttribute('role'),
+                (
+                  node.getAttribute('aria-label') ||
+                  node.textContent ||
+                  ''
+                ).slice(0, 100),
+              ]),
+          }))
+          .catch(() => ({ unavailable: true }));
+        console.error(
+          'CRESUM_VISUAL_FAILURE ' +
+            JSON.stringify({ diagnostic, errors: failures.slice(0, 20) }),
+        );
+        throw error;
+      } finally {
+        await context.close();
+      }
+    }
+    const [a, b] = captures;
+    const { sha256: hashA, ...metadataA } = a.receipt.screens[0];
+    const { sha256: hashB, ...metadataB } = b.receipt.screens[0];
+    assert.deepEqual(
+      metadataA,
+      metadataB,
+      'Repeat capture metadata must match',
+    );
+    const drift = comparePixels(
+      PNG.sync.read(fs.readFileSync(a.image)),
+      PNG.sync.read(fs.readFileSync(b.image)),
+      0,
+      0,
+    );
+    fs.writeFileSync(
+      path.join(out, 'report.json'),
+      JSON.stringify(
+        {
+          commit,
+          exportSha256,
+          bundleHashes,
+          synthetic: true,
+          acceptedBaseline: false,
+          hashA,
+          hashB,
+          drift,
+          geometry: { first: a.geometry, second: b.geometry },
+          geometryPass: a.geometry.pass && b.geometry.pass,
+        },
+        null,
+        2,
+      ) + '\n',
+    );
+    console.log(
+      'Visual capture ready; candidate only, not an accepted baseline.',
+    );
+    assert.ok(
+      a.geometry.pass && b.geometry.pass,
+      'Ruler/repetitions geometry mismatch; inspect both saved candidate screenshots and report.',
+    );
+  } finally {
+    if (browser) await browser.close();
+    if (server.listening) await new Promise((resolve) => server.close(resolve));
+  }
+}
+if (require.main === module)
+  main().catch((error) => {
+    console.error(error.message);
+    process.exitCode = 1;
+  });

@@ -1,0 +1,72 @@
+{
+  "clock": 1796119200000,
+  "syntheticState": {
+    "schemaVersion": 1,
+    "activeWorkout": {
+      "id": "visual-qa-workout",
+      "name": "Грудь и руки",
+      "templateId": "visual-qa-template",
+      "startedAt": 1796119080000,
+      "currentExerciseIndex": 0,
+      "restDurationSeconds": 90,
+      "exercises": [
+        {
+          "id": "visual-qa-exercise",
+          "libraryId": "machine-shoulder-press",
+          "name": "Machine Shoulder Press",
+          "muscle": "Shoulders",
+          "sets": [
+            {
+              "id": "visual-qa-set-1",
+              "weight": "18",
+              "reps": "8",
+              "type": "warmup",
+              "plannedWeight": true,
+              "plannedReps": true
+            },
+            {
+              "id": "visual-qa-set-2",
+              "weight": "27",
+              "reps": "8",
+              "type": "warmup",
+              "plannedWeight": true,
+              "plannedReps": true
+            },
+            {
+              "id": "visual-qa-set-3",
+              "weight": "41",
+              "reps": "8",
+              "type": "working",
+              "plannedWeight": true,
+              "plannedReps": true
+            },
+            {
+              "id": "visual-qa-set-4",
+              "weight": "41",
+              "reps": "8",
+              "type": "working",
+              "plannedWeight": true,
+              "plannedReps": true
+            },
+            {
+              "id": "visual-qa-set-5",
+              "weight": "41",
+              "reps": "8",
+              "type": "working",
+              "plannedWeight": true,
+              "plannedReps": true
+            }
+          ]
+        }
+      ]
+    },
+    "history": [],
+    "templates": [
+      {
+        "id": "visual-qa-template",
+        "name": "Грудь и руки",
+        "exerciseIds": ["machine-shoulder-press"]
+      }
+    ]
+  }
+}

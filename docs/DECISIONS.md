@@ -1,5 +1,14 @@
 # CRESUM Decision Log
 
+## 2026-12-25 — Visual fidelity as a pre-merge requirement
+
+The owner approved mandatory visual comparison before merging UI changes.
+Review the actual candidate screens and relevant interaction states against
+approved references on matching fixtures, theme, locale and dimensions.
+Correct discrepancies or obtain explicit owner approval of the deviation.
+All mandatory CI remains required; visual review and physical-device
+acceptance are distinct. See [visual regression](VISUAL_REGRESSION.md).
+
 ## 2026-12-25 — Graphify project memory and safe branch preparation
 
 The owner requested shared project memory and a reversible migration of the

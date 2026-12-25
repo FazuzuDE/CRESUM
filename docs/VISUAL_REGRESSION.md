@@ -23,6 +23,20 @@ iOS/Android behavior. No accepted rendered baseline exists at the initial
 tooling checkpoint. All real-screen acceptance remains pending until evidence
 is captured and reviewed.
 
+## Required visual review before merge
+
+For every PR that changes the UI, review actual rendered candidate screens
+and relevant interaction states against the corresponding approved visual
+references before merging. Record the exact source SHA, synthetic fixture,
+theme, locale, viewport, renderer and observed differences; show both the
+approved reference and actual capture in the review. Fix material deviations
+or obtain the owner's explicit approval of the difference before merge.
+Every mandatory CI check must also pass on the exact candidate head; a green
+CI, a successful web export, or an automated pixel comparison does not alone
+establish design fidelity. Web evidence cannot establish native iOS/Android
+appearance or physical gesture, audio or haptic behavior. Record any
+unperformed device acceptance separately and never silently accept a baseline.
+
 ## Capture matrix
 
 Start with synthetic data, a fixed workout and date, stable typography and
@@ -60,6 +74,86 @@ Record OS/device, scale, theme, locale and exact fixture. A web screenshot,
 Jest renderer result, healthy Metro server or iOS JavaScript export is not a
 native screenshot. Follow [DEVICE_BUILDS](DEVICE_BUILDS.md) for native evidence;
 do not start paid EAS builds or change signing/access for this workflow.
+
+## Raw V11 web capture pilot
+
+The first state is the warm-up set editor (machine shoulder press, 18 kg
+and 8 repetitions), Russian and Raw, at 398 × 918 CSS pixels, DPR 1.
+The fixture is synthetic and validated by the strict workout repository before
+capture. The approved visual reference is
+`docs/handoff/raw-v2-gallery/v11-07-edit-set.jpg`. The real current
+implementation may differ; document the differences rather than accepting
+the candidate unconditionally.
+
+With the pinned application dependencies installed in a clean checkout and
+the provisioned Playwright Chromium module available, run:
+
+```sh
+PLAYWRIGHT_MODULE=/absolute/path/to/playwright node scripts/visual-web-capture.cjs
+```
+
+The script performs a fresh web export, disables remote data access, serves
+it locally, loads the same fixture in two fresh browser contexts, validates
+the actual selected set and wheel state, and records the exact source SHA,
+export hashes, PNGs, receipts and repeat drift. Output is written beneath
+`.tools/visual-web-capture/`; use a fresh directory for each run. Candidate
+evidence is not approval; never compare a mockup as a pixel baseline.
+A physical iPhone and Android check remains separate.
+
+### Horizontal ruler follow-up (Issue #619)
+
+The current candidate uses the approved Raw V11 horizontal weight ruler and
+a separate repetitions wheel. The capture checks the accessible and visible
+18 kg value, the ruler needle and graduation alignment, the selected 8
+repetitions within the wheel selection band, and the paired Save/Cancel
+controls. Keep the two independent captures and exact source and export
+hashes. The original wheel pilot below is historical; its image is not a
+baseline for the new ruler. The panel height is a separate design finding,
+not silently approved as part of this ruler change.
+
+Observed local candidate at
+`eae5dce3c7fa3f036445e559607e078cc64465c0`: both 398 × 918 captures
+succeeded in Chromium 143.0.7499.0 with the fixed Russian Raw fixture.
+The reported ruler center and needle were at x=104, with the selected
+18 kg tick and number centered; 8 repetitions were centered in their
+own band. Both PNGs had SHA-256
+`20e9c4c9633330928e0e3f0ef0ba91065855bf8d598cac40906511f9c6e498b6`;
+0 of 365364 pixels changed. This is repeatability evidence, not visual
+approval. The exported entry SHA-256 was
+`e0d6e84d3f9c309b818fe5d3f0b36c8597fdeda97f394fe39e31a94a1f6a50d7`.
+
+The gallery's original 18 × 8 reference shows the compact editor and
+pre-ruler weight and repetition cards. The candidate reflects the later
+approved horizontal ruler, separate repetitions wheel and paired
+Save/Cancel controls. Its web sheet extends from approximately y=214
+to the bottom, versus y=562 in the gallery reference. The panel-height
+discrepancy remains a separate design acceptance question; correct it
+or obtain explicit owner approval before merging the UI PR. No
+compatible rendered baseline was approved, and native iOS/Android
+appearance, audio, haptics and touch were not verified physically.
+
+### First observed pilot result
+
+[Draft run 51811535243](https://github.com/FazuzuDE/CRESUM/actions/runs/51811535243)
+captured the actual web screen twice from
+`72776e37248e0039a67c31409bc3d8e9eb989096` (0.6.18).
+Both 398 × 918 PNGs and their receipts were recovered from the job logs and
+independently checked against their SHA-256 hashes and the approved reference.
+The selected values were 18 kg and 8 repetitions and both were centered in
+the selection band in both captures. The exact synthetic repository fixture
+passed both targeted tests.
+
+The two screenshots differed by 179 of 365364 pixels (0.049%), with maximum
+channel difference 125 in a small region of the repetitions wheel. The
+strict zero-drift comparison failed; capture succeeded, but no tolerance
+or accepted baseline was established. The observed web screen uses a
+full-height editor with visible vertical wheels and a large empty area,
+rather than the approved compact bottom sheet over the set plan. This
+is a design-review finding, not evidence that native iOS or Android behaves
+the same. Confirm on physical devices and review the horizontal ruler
+work in Issue #619 before accepting a new baseline. The temporary capture
+workflow was removed before the final production CI; the required 13 CI
+gates remain unchanged.
 
 ## Compare actual captures
 

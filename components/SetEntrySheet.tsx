@@ -563,7 +563,13 @@ export function SetEntrySheet({
                         values={displayColumns[0]}
                         minimum={0}
                         maximum={columns[0].length - 1}
-                        accessibilityValue={{ text: weightLabel }}
+                        accessibilityLabel={labels[0]}
+                        accessibilityValue={{
+                          min: 0,
+                          max: columns[0].length - 1,
+                          now: selected[0],
+                          text: weightLabel,
+                        }}
                         onActive={setRulerActive}
                         onSet={(row) => pick(0, row)}
                       />
