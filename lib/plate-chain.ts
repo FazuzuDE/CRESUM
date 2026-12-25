@@ -191,10 +191,9 @@ function unpack(value?: Stored): PlateBook {
     : value;
   return { items: [{ name: '', recipe }], selected: 0 };
 }
-async function readTemplates(
-  storage: Storage,
-): Promise<Record<string, Stored>> {
-  const source = await storage.getItem(CHAIN_KEY);
+export function readPlateTemplates(
+  source: string | null,
+): Record<string, Stored> {
   if (source === null) return {};
   const data = JSON.parse(source);
   if (
@@ -207,6 +206,9 @@ async function readTemplates(
   )
     throw new Error('Invalid plate templates');
   return data;
+}
+async function readTemplates(storage: Storage) {
+  return readPlateTemplates(await storage.getItem(CHAIN_KEY));
 }
 let pending = Promise.resolve();
 export const waitForChainWrites = () => pending;

@@ -136,3 +136,14 @@ acceptance, real account verification or store approval.
 - [Google Play testing requirements](https://support.google.com/googleplay/android-developer/answer/14151465)
 - [Google Play testing tracks](https://support.google.com/googleplay/android-developer/answer/9845334)
 - [Google Play health apps declaration](https://support.google.com/googleplay/android-developer/answer/14738291)
+
+### Equipment setup and favorites
+
+A complete portable backup must preserve the user's saved plate templates,
+selected scale and exercise favorites. Earlier archive formats omitted
+these two local libraries even though restore cleared their storage keys.
+Version six explicitly includes both, including an explicit null when absent.
+Restore legacy files without erasing any existing plate scales or favorites;
+use the same validated readers and wait for pending library writes first.
+History-only import does not modify either library. Physical restore and
+fallback acceptance on both platforms remains required.
