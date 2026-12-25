@@ -43,6 +43,7 @@ import Animated, {
   withSpring,
 } from 'react-native-reanimated';
 import { scheduleOnRN } from 'react-native-worklets';
+import { KeyboardGlyph } from './KeyboardGlyph';
 import { RawSetKeypad } from './RawSetKeypad';
 import * as Haptics from 'expo-haptics';
 import { AppPicker } from './AppPicker';
@@ -220,7 +221,12 @@ export function SetEntrySheet({
   const locked = busy || wheelActive || rulerActive;
   const { width, height, fontScale } = useWindowDimensions();
   const compact = bilateral || width < 375 || fontScale > 1.2;
-  const compactPlan = !!planHost && rawRuler && !compact && height >= 700;
+  const planRuler = !!planHost && rawRuler;
+  const compactPlan =
+    planRuler && !bilateral && fontScale <= 1.2 && height >= 600;
+  const scrollPlan =
+    planRuler && (!compactPlan || (showPlanDetails && height < 700));
+  const narrowPlan = compactPlan && width < 375;
   const showDetails = !compactPlan || showPlanDetails;
   const compactFace = useRawFace(compactPlan);
   const planTitle =
@@ -502,7 +508,10 @@ export function SetEntrySheet({
     compactPlan && !showDetails
       ? [
           s.compactPlanPanel,
-          mode === 'wheel' ? s.compactRulerPanel : { height: 508 },
+          mode === 'wheel'
+            ? s.compactRulerPanel
+            : { height: Math.min(508, Math.max(474, height - 166)) },
+          narrowPlan && s.narrowPlan,
         ]
       : s.expandedContainer,
   ];
@@ -956,15 +965,21 @@ export function SetEntrySheet({
           <Pressable
             accessibilityRole="button"
             accessibilityLabel={
-              mode === 'wheel' ? t('entry.useKeypad') : t('stack.ruler')
+              mode === 'wheel'
+                ? t('entry.useKeypad')
+                : t('library.hideKeyboard')
             }
             disabled={locked}
+            accessibilityState={{
+              expanded: mode === 'keypad',
+              disabled: locked,
+            }}
+            aria-expanded={mode === 'keypad'}
             style={s.planKeypad}
             onPress={() => switchMode(mode === 'wheel' ? 'keypad' : 'wheel')}
           >
-            <Icon
-              name={mode === 'wheel' ? 'keypad-outline' : 'options-outline'}
-              size={25}
+            <KeyboardGlyph
+              hide={mode === 'keypad'}
               color={colors.textPrimary}
             />
           </Pressable>
@@ -1006,13 +1021,25 @@ export function SetEntrySheet({
       </View>
     </>
   );
+  const panelBody = scrollPlan ? (
+    <ScrollView
+      testID="raw-plan-entry-scroll"
+      nestedScrollEnabled
+      keyboardShouldPersistTaps="handled"
+      contentContainerStyle={s.scrollPlan}
+    >
+      {panelChildren}
+    </ScrollView>
+  ) : (
+    panelChildren
+  );
   const entryPanel = compactPlan ? (
     <AnimatedKeyboardAvoidingView
       testID="raw-plan-entry-panel"
       style={[panelStyle, dragStyle]}
       behavior={panelBehavior}
     >
-      {panelChildren}
+      {panelBody}
     </AnimatedKeyboardAvoidingView>
   ) : (
     <KeyboardAvoidingView
@@ -1020,7 +1047,7 @@ export function SetEntrySheet({
       style={panelStyle}
       behavior={panelBehavior}
     >
-      {panelChildren}
+      {panelBody}
     </KeyboardAvoidingView>
   );
   const content = (
@@ -1131,6 +1158,8 @@ const useStyles = createThemedStyles((colors) => ({
     paddingTop: spacing.xxs,
     gap: spacing.xxs,
   },
+  narrowPlan: { paddingHorizontal: spacing.xs },
+  scrollPlan: { flexGrow: 1, gap: spacing.sm },
   expandedContainer: { flex: 1 },
   planHandleArea: {
     minHeight: 16,

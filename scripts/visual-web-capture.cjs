@@ -138,17 +138,22 @@ async function main() {
     const origin = 'http://127.0.0.1:' + server.address().port;
     browser = await chromium.launch({ headless: true });
     const captures = [];
-    let narrowReachability = false;
-    const narrowCaptures = [];
-    for (let attempt = 0; attempt < 3; attempt++) {
-      const narrow = attempt === 2;
-      const captureDir =
-        attempt === 0 ? out : path.join(out, narrow ? 'narrow' : 'repeat');
-      if (attempt) fs.mkdirSync(captureDir);
+    const sizes = [
+      [398, 918],
+      [374, 700],
+      [320, 640],
+    ];
+    for (const [index, [width, height]] of sizes
+      .flatMap((size) => [size, size])
+      .entries()) {
+      const captureDir = path.join(
+        out,
+        String(width),
+        index % 2 ? 'repeat' : 'first',
+      );
+      fs.mkdirSync(captureDir, { recursive: true });
       const context = await browser.newContext({
-        viewport: narrow
-          ? { width: 374, height: 700 }
-          : { width: 398, height: 918 },
+        viewport: { width, height },
         deviceScaleFactor: 1,
         locale: 'ru-RU',
         timezoneId: 'UTC',
@@ -212,7 +217,7 @@ async function main() {
         const warmup = page.getByRole('button', {
           name: /^1 Разминка 18 .+ × 8$/,
         });
-        if (!narrow) {
+        {
           // Start each synthetic capture at the top using a real scroll gesture.
           // Wait for fonts/layout before selecting a row; do not mutate the DOM.
           await page.evaluate(() => document.fonts.ready);
@@ -233,76 +238,6 @@ async function main() {
         );
         const repsLabel = catalog['entry.repsHeading'];
         await warmup.click();
-        if (narrow) {
-          const plan = page.getByTestId('raw-plan-content');
-          const panel = page.getByTestId('raw-plan-entry-panel');
-          await panel.waitFor({ state: 'visible' });
-          assert.equal(await plan.getAttribute('aria-hidden'), 'true');
-          const save = page.getByRole('button', {
-            name: catalog['entry.saveValues'],
-            exact: true,
-          });
-          const cancel = page.getByRole('button', {
-            name: catalog['entry.cancelLabel'],
-            exact: true,
-          });
-          const keypad = page.getByRole('button', {
-            name: catalog['entry.useKeypad'],
-            exact: true,
-          });
-          assert.ok(await save.isEnabled());
-          await page.evaluate(() => document.fonts.ready);
-          // Check both returns immediately. Waiting for the digit itself would
-          // hide a blank frame while the selected row is being mounted.
-          const readNarrowSelection = async () => {
-            const { ruler, reps } = await readGeometry();
-            return { ruler, reps };
-          };
-          for (const file of ['narrow.png', 'narrow-repeat.png']) {
-            await keypad.click();
-            await page
-              .getByRole('button', {
-                name: catalog['stack.ruler'],
-                exact: true,
-              })
-              .click();
-            const before = await readNarrowSelection();
-            const png = await page.screenshot({
-              path: path.join(captureDir, file),
-              animations: 'disabled',
-              caret: 'hide',
-              scale: 'css',
-            });
-            const after = await readNarrowSelection();
-            narrowCaptures.push({ file, sha256: digest(png), before, after });
-            for (const state of [before, after]) {
-              assert.ok(
-                state.ruler.pass && state.reps.pass,
-                'Narrow keypad return must show centered 18 kg × 8 with adjacent rows: ' +
-                  JSON.stringify(state),
-              );
-            }
-          }
-          assert.equal(
-            narrowCaptures[0].sha256,
-            narrowCaptures[1].sha256,
-            'Repeated narrow keypad returns must render identically',
-          );
-          assert.equal(
-            await page.evaluate(
-              () => document.body.scrollWidth <= innerWidth + 1,
-            ),
-            true,
-          );
-          await cancel.click();
-          await page
-            .getByRole('button', { name: /^1 Разминка 18 .+ × 8$/ })
-            .waitFor({ state: 'visible' });
-          assert.notEqual(await plan.getAttribute('aria-hidden'), 'true');
-          assert.deepEqual(failures, []);
-          narrowReachability = true;
-          continue;
-        }
         await page
           .getByRole('heading', { name: 'Разминка 1', exact: true })
           .waitFor({ state: 'visible' });
@@ -364,9 +299,9 @@ async function main() {
         // renders the translated track first and its fixed needle last; the
         // selected weight text is the sibling immediately before the ruler.
         // No assumption that 18 itself is a labeled major graduation.
-        function readGeometry() {
+        function readGeometry(expected = 8) {
           return page.evaluate(
-            ({ rulerLabel, repsLabel }) => {
+            ({ rulerLabel, repsLabel, expected }) => {
               const sliders = [...document.querySelectorAll('[role="slider"]')];
               const ruler = sliders.find(
                 (element) => element.getAttribute('aria-label') === rulerLabel,
@@ -488,9 +423,9 @@ async function main() {
                           center <= repBox.bottom,
                       )
                   : [];
-              const repCenters = centersFor('8');
-              const beforeCenters = centersFor('7');
-              const afterCenters = centersFor('9');
+              const repCenters = centersFor(String(expected));
+              const beforeCenters = centersFor(String(expected - 1));
+              const afterCenters = centersFor(String(expected + 1));
               const repsPass = Boolean(
                 visible(band) &&
                 visible(repBox) &&
@@ -498,8 +433,10 @@ async function main() {
                   (center) =>
                     Math.abs(center - (band.y + band.bottom) / 2) <= 2,
                 ) &&
-                beforeCenters.some((center) => center < band.y) &&
-                afterCenters.some((center) => center > band.bottom),
+                (expected === 1 ||
+                  beforeCenters.some((center) => center < band.y)) &&
+                (expected === 100 ||
+                  afterCenters.some((center) => center > band.bottom)),
               );
               return {
                 ruler: {
@@ -511,7 +448,7 @@ async function main() {
                   pass: weightPass,
                 },
                 reps: {
-                  value: '8',
+                  value: String(expected),
                   centers: repCenters,
                   beforeCenters,
                   afterCenters,
@@ -536,7 +473,7 @@ async function main() {
                 pass: weightPass && repsPass && titlePass && blurPass,
               };
             },
-            { rulerLabel, repsLabel },
+            { rulerLabel, repsLabel, expected },
           );
         }
         // Wait for fonts/layout before measuring and preserve both the
@@ -561,14 +498,14 @@ async function main() {
         const boundsBefore = await panel.boundingBox();
         assert.ok(
           boundsBefore &&
-            Math.abs(boundsBefore.y - 562) <= 1 &&
+            Math.abs(boundsBefore.y - (height - 356)) <= 1 &&
             Math.abs(boundsBefore.height - 356) <= 1 &&
-            boundsBefore.y + boundsBefore.height <= 919,
+            boundsBefore.y + boundsBefore.height <= height + 1,
           'Compact plan editor must leave the underlying plan visibly present',
         );
         const planBounds = await plan.boundingBox();
         assert.ok(
-          planBounds && planBounds.height >= 850,
+          planBounds && planBounds.height >= height - 68,
           'The real plan remains mounted behind the editor',
         );
         for (const [label, control] of [
@@ -582,10 +519,118 @@ async function main() {
             box &&
               box.x >= 0 &&
               box.y >= boundsBefore.y &&
-              box.x + box.width <= 399 &&
-              box.y + box.height <= 919,
+              box.x + box.width <= width + 1 &&
+              box.y + box.height <= height + 1 &&
+              box.width >= 44 &&
+              box.height >= 44,
             `${label} must be fully reachable inside the visible panel`,
           );
+        }
+        const byName = (name) =>
+          page.getByRole('button', { name, exact: true });
+        const hide = byName(catalog['library.hideKeyboard']);
+        // The localized action and state belong to the button, not its SVG.
+        async function verifyIcon(button, open) {
+          assert.equal(
+            await button.getAttribute('aria-expanded'),
+            String(open),
+          );
+          const glyph = button.locator('svg');
+          assert.ok(await glyph.isVisible());
+          assert.equal(await glyph.getAttribute('aria-hidden'), 'true');
+          assert.equal(
+            (await glyph.locator('path').getAttribute('d')).includes(
+              'M3 3l18 18',
+            ),
+            open,
+          );
+          const box = await button.boundingBox();
+          assert.ok(
+            box &&
+              box.width >= 44 &&
+              box.height >= 44 &&
+              box.y + box.height <= height + 1,
+          );
+        }
+        async function checkLayout() {
+          const targets = [
+            details,
+            close,
+            keyboardMode,
+            save,
+            ruler,
+            page.getByRole('slider', { name: repsLabel, exact: true }),
+            byName(catalog['stack.pick']),
+            page.getByRole('heading', { name: 'Разминка 1', exact: true }),
+          ];
+          const boxes = [];
+          for (const control of targets) {
+            const box = await control.boundingBox();
+            assert.ok(
+              box &&
+                box.x >= 0 &&
+                box.y >= boundsBefore.y &&
+                box.x + box.width <= width + 1 &&
+                box.y + box.height <= height + 1,
+              'Clipping ' + control + JSON.stringify(box),
+            );
+            for (const other of boxes)
+              assert.ok(
+                box.x + box.width <= other.x + 1 ||
+                  other.x + other.width <= box.x + 1 ||
+                  box.y + box.height <= other.y + 1 ||
+                  other.y + other.height <= box.y + 1,
+                'Overlap ' + control,
+              );
+            boxes.push(box);
+          }
+          assert.ok(
+            boxes[2].x < boxes[3].x &&
+              boxes[4].x < boxes[5].x &&
+              boxes[4].y < boxes[6].y &&
+              boxes[6].y < boxes[2].y,
+          );
+          return boxes;
+        }
+        const controls = await checkLayout();
+        const visits = [];
+        async function roundTrip(expected, edit, file) {
+          await verifyIcon(keyboardMode, false);
+          await keyboardMode.click();
+          await verifyIcon(hide, true);
+          if (edit) {
+            await byName(repsLabel).click();
+            for (const digit of String(expected)) await byName(digit).click();
+          }
+          if (file === 'return-1.png')
+            await page.screenshot({
+              path: path.join(captureDir, 'keypad.png'),
+              animations: 'disabled',
+              scale: 'css',
+            });
+          await hide.click();
+          // First read after the action. Never wait for a missing wheel row.
+          const before = await readGeometry(expected);
+          assert.ok(before.pass, 'Immediate return ' + JSON.stringify(before));
+          const png = file
+            ? await page.screenshot({
+                path: path.join(captureDir, file),
+                animations: 'disabled',
+                caret: 'hide',
+                scale: 'css',
+              })
+            : null;
+          const after = await readGeometry(expected);
+          assert.ok(after.pass, 'After return ' + JSON.stringify(after));
+          await verifyIcon(keyboardMode, false);
+          assert.deepEqual(await checkLayout(), controls);
+          visits.push({
+            expected,
+            before,
+            after,
+            file,
+            sha256: png ? digest(png) : undefined,
+          });
         }
         const geometryBefore = await readGeometry();
         const file = 'v11-edit-set-raw-ru.png';
@@ -597,7 +642,22 @@ async function main() {
         });
         assert.deepEqual(failures, []);
         const geometryAfter = await readGeometry();
+        await roundTrip(8, false, 'return-1.png');
+        await roundTrip(8, false, 'return-2.png');
+        assert.equal(
+          visits[0].sha256,
+          visits[1].sha256,
+          'Two keypad returns must match',
+        );
+        assert.equal(
+          visits[0].sha256,
+          digest(fs.readFileSync(path.join(captureDir, file))),
+          'Return must match the initial view',
+        );
+        for (const count of [1, 12, 99, 100, 8]) await roundTrip(count, true);
         const geometry = {
+          controls,
+          visits,
           before: geometryBefore,
           after: geometryAfter,
           planPanel: boundsBefore,
@@ -628,8 +688,8 @@ async function main() {
                 ' ' +
                 os.arch() +
                 ' / DPR=1 / UTC / reduced-motion / fixed time',
-              width: 398,
-              height: 918,
+              width,
+              height,
               reference,
               referenceSha256,
               file,
@@ -715,15 +775,18 @@ async function main() {
         );
         await logControls('before collapse');
         await details.click();
-        await keyboardMode.click();
-        await page
-          .getByRole('button', { name: catalog['stack.ruler'], exact: true })
-          .click();
+        await roundTrip(12, true);
         await close.click();
+        await warmup.waitFor({ state: 'visible' });
+        assert.notEqual(await plan.getAttribute('aria-hidden'), 'true');
+        await warmup.click();
+        await roundTrip(12, true);
+        await save.click();
         await page
-          .getByRole('button', { name: /^1 Разминка 18 .+ × 8$/ })
+          .getByRole('button', { name: /^1 Разминка 18 .+ × 12$/ })
           .waitFor({ state: 'visible' });
         assert.notEqual(await plan.getAttribute('aria-hidden'), 'true');
+        assert.deepEqual(failures, []);
         assert.equal(git('rev-parse', 'HEAD'), commit);
         assert.equal(git('status', '--porcelain', '--untracked-files=no'), '');
       } catch (error) {
@@ -762,52 +825,54 @@ async function main() {
         await context.close();
       }
     }
-    const [a, b] = captures;
-    const { sha256: hashA, ...metadataA } = a.receipt.screens[0];
-    const { sha256: hashB, ...metadataB } = b.receipt.screens[0];
-    assert.deepEqual(
-      metadataA,
-      metadataB,
-      'Repeat capture metadata must match',
-    );
-    const drift = comparePixels(
-      PNG.sync.read(fs.readFileSync(a.image)),
-      PNG.sync.read(fs.readFileSync(b.image)),
-      0,
-      0,
-    );
+    const results = sizes.map(([width, height], i) => {
+      const [a, b] = captures.slice(2 * i, 2 * i + 2);
+      const { sha256: hashA, ...metadataA } = a.receipt.screens[0];
+      const { sha256: hashB, ...metadataB } = b.receipt.screens[0];
+      assert.deepEqual(
+        metadataA,
+        metadataB,
+        'Repeat capture metadata must match',
+      );
+      const drift = comparePixels(
+        PNG.sync.read(fs.readFileSync(a.image)),
+        PNG.sync.read(fs.readFileSync(b.image)),
+        0,
+        0,
+      );
+      return {
+        width,
+        height,
+        hashA,
+        hashB,
+        drift,
+        geometry: { first: a.geometry, second: b.geometry },
+        geometryPass: a.geometry.pass && b.geometry.pass,
+      };
+    });
     fs.writeFileSync(
       path.join(out, 'report.json'),
       JSON.stringify(
         {
           commit,
+          clock,
           exportSha256,
           bundleHashes,
           synthetic: true,
           acceptedBaseline: false,
-          hashA,
-          hashB,
-          drift,
-          geometry: { first: a.geometry, second: b.geometry },
-          geometryPass: a.geometry.pass && b.geometry.pass,
-          narrowReachability,
-          narrowCaptures,
+          results,
         },
         null,
         2,
       ) + '\n',
     );
+    for (const result of results) {
+      assert.ok(result.geometryPass, 'Geometry mismatch at ' + result.width);
+      assert.ok(result.drift.pass, 'Repeat capture differs at ' + result.width);
+      assert.equal(result.hashA, result.hashB);
+    }
     console.log(
       'Visual capture ready; candidate only, not an accepted baseline.',
-    );
-    assert.ok(
-      a.geometry.pass && b.geometry.pass,
-      'Ruler/repetitions geometry mismatch; inspect both saved candidate screenshots and report.',
-    );
-    assert.ok(drift.pass, 'Repeat capture differs; inspect both images.');
-    assert.ok(
-      narrowReachability,
-      'Narrow fallback controls must remain reachable.',
     );
   } finally {
     if (browser) await browser.close();

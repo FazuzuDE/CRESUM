@@ -1284,12 +1284,20 @@
     "reason": "Static vector outline or affine transform; never shown as text."
   },
   {
-    "file": "components/KeyboardControls.tsx",
-    "line": 166,
+    "file": "components/KeyboardGlyph.tsx",
+    "line": 22,
     "text": "M3 8v9a2 2 0 0 0 2 2h13M7 6h12a2 2 0 0 1 2 2v8M7 11h.01m3 0h.01m4 0h.01m3 0h.01M8 15h7M3 3l18 18",
-    "context": "StringLiteral/JsxAttribute:d/JsxAttributes/JsxSelfClosingElement/JsxElement",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:d/JsxAttributes",
     "kind": "internal",
-    "reason": "SVG path for the existing crossed-out keyboard icon."
+    "reason": "Decorative keyboard SVG path. The parent button has a localized action label."
+  },
+  {
+    "file": "components/KeyboardGlyph.tsx",
+    "line": 23,
+    "text": "M5 6h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2ZM7 11h.01m3 0h.01m4 0h.01m3 0h.01M8 15h7",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:d/JsxAttributes",
+    "kind": "internal",
+    "reason": "Decorative keyboard SVG path. The parent button has a localized action label."
   },
   {
     "file": "app/index.tsx",
@@ -12714,22 +12722,6 @@
     "context": "StringLiteral/ConditionalExpression/CallExpression/ArrowFunction/JsxExpression",
     "kind": "internal",
     "reason": "Internal set-entry input-mode discriminant; accessible label is localized."
-  },
-  {
-    "file": "components/SetEntrySheet.tsx",
-    "line": 955,
-    "text": "keypad-outline",
-    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
-    "kind": "internal",
-    "reason": "Ionicons glyph identifiers for localized input-mode control."
-  },
-  {
-    "file": "components/SetEntrySheet.tsx",
-    "line": 955,
-    "text": "options-outline",
-    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
-    "kind": "internal",
-    "reason": "Ionicons glyph identifiers for localized input-mode control."
   },
   {
     "file": "components/SetEntrySheet.tsx",

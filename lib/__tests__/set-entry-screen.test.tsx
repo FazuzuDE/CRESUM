@@ -729,6 +729,7 @@ it('keeps an embedded plan entry in the existing modal and cancels through host 
 });
 
 it.each([
+  [320, 640],
   [374, 700],
   [398, 918],
 ])(
@@ -744,17 +745,76 @@ it.each([
       set: { id: 'warm', type: 'warmup', weight: '18', reps: '8' },
     });
     try {
-      act(() => button(v, 'Use keypad').props.onPress());
-      act(() => button(v, 'Ruler').props.onPress());
-      const picker = v.root.findByType(AppPicker).props;
-      expect(picker.columns[0][picker.selected[0]]).toBe('8');
-      expect(picker.inline).toBe(true);
-      if (width === 398) {
-        const panel = v.root.findAllByProps({
-          testID: 'raw-plan-entry-panel',
-        })[0];
-        expect(StyleSheet.flatten(panel.props.style).height).toBe(356);
+      const panel = () =>
+        StyleSheet.flatten(
+          v.root.findAllByProps({
+            testID: 'raw-plan-entry-panel',
+          })[0].props.style,
+        );
+      expect(panel().height).toBe(356);
+      expect(save(v).props.confirmMark).toBe(true);
+      for (let i = 0; i < 2; i++) {
+        const toggle = button(v, 'Use keypad');
+        expect(toggle.props.accessibilityRole).toBe('button');
+        expect(toggle.props.accessibilityState.expanded).toBe(false);
+        act(() => toggle.props.onPress());
+        const hide = button(v, 'Hide keyboard');
+        expect(hide).toBe(toggle);
+        expect(hide.props.accessibilityState.expanded).toBe(true);
+        expect(panel().height).toBeLessThan(height);
+        act(() => hide.props.onPress());
+        expect(panel().height).toBe(356);
+        const picker = v.root.findByType(AppPicker).props;
+        expect(picker.columns[0][picker.selected[0]]).toBe('8');
+        expect(
+          picker.columns[0].slice(
+            picker.selected[0] - 1,
+            picker.selected[0] + 2,
+          ),
+        ).toEqual(['7', '8', '9']);
+        expect(picker.inline).toBe(true);
+        expect(
+          v.root.findByType(WeightRuler).props.accessibilityValue.text,
+        ).toBe('18');
       }
+    } finally {
+      act(() => v.unmount());
+      dimensions.mockRestore();
+    }
+  },
+);
+
+it.each([
+  [320, 420, 1, false],
+  [374, 700, 1.6, false],
+  [398, 918, 1, true],
+] as const)(
+  'keeps scrolling available at %i × %i with scale %f and bilateral %s',
+  (width, height, fontScale, both) => {
+    const dimensions = jest
+      .spyOn(jest.requireActual('react-native'), 'useWindowDimensions')
+      .mockReturnValue({ width, height, fontScale, scale: 1 });
+    const v = render({
+      onScale: jest.fn(),
+      planHost: { current: null },
+      planWarmNumber: 1,
+      set: {
+        id: 's',
+        type: 'warmup',
+        weight: '18',
+        reps: '8',
+        ...(both ? { otherSideReps: '7' } : {}),
+      },
+    });
+    try {
+      expect(
+        v.root.findAllByProps({ testID: 'raw-plan-entry-scroll' }).length,
+      ).toBeGreaterThan(0);
+      expect(v.root.findByType(AppPicker).props.columns).toHaveLength(
+        both ? 2 : 1,
+      );
+      expect(button(v, 'Cancel set editing')).toBeDefined();
+      expect(save(v)).toBeDefined();
     } finally {
       act(() => v.unmount());
       dimensions.mockRestore();
