@@ -2,6 +2,16 @@
 
 ## 2026-12-26 — C14-01 history sync status
 
+Draft #640 follow-up • [Jest 3/6](https://github.com/FazuzuDE/CRESUM/actions/runs/52015216330/job/160826710666)
+on `fdc7385922800c44e24bde2b04bd7926820ee0f7` expected the retired Russian
+conflict action label. Align the test with the approved «Сравнить версии»
+and exercise the enabled review action across ru, de, fr and en without
+triggering sync. Only the test and this checkpoint change. Quality core
+including online Expo and platform exports passed on the preceding head.
+Repeat the full gate on the new head. The existing 0.6.40 app captures use
+identical runtime source. Browser checks also covered restart, a late reply
+after sign-out, another account and a conflicting pull.
+
 Agent B (Кузьма) • [#639](https://github.com/FazuzuDE/CRESUM/issues/639)
 • work/issue-639 • base `a4b37a09a413e84369a3da46fdcea7c4eeedb433`,
 [develop CI 13/13](https://github.com/FazuzuDE/CRESUM/actions/runs/51998018807).
