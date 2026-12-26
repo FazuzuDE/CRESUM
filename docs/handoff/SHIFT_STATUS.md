@@ -605,3 +605,25 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   exports. Mandatory online Expo/CI remain required; no external delivery,
   backup limit change or physical-device claim. Preserve #633's independent
   checkpoint; reconcile the shared localization inventory before the next PR.
+
+## 2026-12-26 — #635 merged, staged export integrity
+
+- [PR #635](https://github.com/FazuzuDE/CRESUM/pull/635) merged as
+  `f6d24ed8dfbff0128a4743cbdef15791c44ae776` (0.6.35). The exact checked
+  head `c2570b00231db92569a076d1062e6c17559cbc09` and merge have identical trees.
+  [Exact PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51981415183)
+  and [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51983609561)
+  both passed all 13 mandatory jobs; Issue #634 completed.
+- Native backup/CSV staging and web Blob bytes are reopened and compared
+  before sharing/download; feedback ZIP is reopened and checked against
+  the intended inventory and contents. All 64 focused tests passed.
+  External destination persistence, capacity changes and native acceptance
+  remain separate.
+- Public develop duplicate exhaustive search execution was independently
+  observed in the ordinary Jest 2/6 logs (1017.737 s in #635, 901.154 s
+  in #632, 791.718 s in #630), despite four dedicated search jobs.
+  Agent A reserves [#636](https://github.com/FazuzuDE/CRESUM/issues/636)
+  to align the existing flag with partitioned public develop CI; no
+  required coverage or status is removed. Preserve the independently
+  verified #633 handoff for the next functional publication after this
+  narrow CI correction and its exact develop gate.
