@@ -583,3 +583,25 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   and scoped lint. Final exact versioned source visual comparison and
   owner acceptance are required before merging. Physical-device acceptance
   remains separate.
+
+## 2026-12-26 — #632 merged, verified narrow Details and date controls
+
+- [PR #632](https://github.com/FazuzuDE/CRESUM/pull/632) merged as
+  `2a5afa74175ed4e83dab82c9d551722eb29f94f0` (0.6.32). The owner accepted
+  actual side-by-side visual comparisons for exact head
+  `9b618c37e3ce31114a1deb339c6e09a9333c8cab`; all eleven changed blobs match.
+  [Exact PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51969843584)
+  and [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51976821890)
+  passed all 13 mandatory jobs.
+- Actual Raw/RU Expo Web at 320, 374 and 398: 31 first/repeat pairs with zero
+  pixel drift; 15 protected prior captures unchanged. Repetition controls
+  align at 320 with 44 pt targets; full December and September labels and
+  date selection verified. Issues #625 and #631 closed. Physical iOS/Android
+  acceptance remains separate; direct workout entry is tracked separately
+  in [#633](https://github.com/FazuzuDE/CRESUM/issues/633).
+- Agent A reserves [#634](https://github.com/FazuzuDE/CRESUM/issues/634) for
+  bounded C26-02 staged backup, CSV and feedback ZIP integrity verification.
+  64 focused tests passed, including corrupted or unreadable generated
+  exports. Mandatory online Expo/CI remain required; no external delivery,
+  backup limit change or physical-device claim. Preserve #633's independent
+  checkpoint; reconcile the shared localization inventory before the next PR.

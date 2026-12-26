@@ -1,9 +1,13 @@
 import { pickBackupFile, shareBackupFile } from '../backup-files';
 import * as Sharing from 'expo-sharing';
 import * as Picker from 'expo-document-picker';
-const mockWrite = jest.fn(async () => {}),
+let mockFileBytes = new Uint8Array();
+const mockWrite = jest.fn(async (text: string) => {
+    mockFileBytes = Uint8Array.from(Buffer.from(text, 'utf8'));
+  }),
   mockDelete = jest.fn(),
-  mockText = jest.fn(async () => '{"backup":true}');
+  mockText = jest.fn(async () => '{"backup":true}'),
+  mockBytes = jest.fn(async () => mockFileBytes);
 jest.mock('expo-file-system', () => ({
   Paths: { cache: 'cache' },
   File: class {
@@ -14,6 +18,7 @@ jest.mock('expo-file-system', () => ({
     write = mockWrite;
     delete = mockDelete;
     text = mockText;
+    bytes = mockBytes;
   },
 }));
 jest.mock('expo-sharing', () => ({
@@ -23,7 +28,10 @@ jest.mock('expo-sharing', () => ({
 jest.mock('expo-document-picker', () => ({
   getDocumentAsync: jest.fn(async () => ({ canceled: true })),
 }));
-beforeEach(() => jest.clearAllMocks());
+beforeEach(() => {
+  jest.clearAllMocks();
+  mockFileBytes = new Uint8Array();
+});
 it('writes JSON and opens the native share sheet, cleaning only the exported cache file', async () => {
   await shareBackupFile('{"backup":true}');
   expect(mockWrite).toHaveBeenCalledWith('{"backup":true}');
@@ -102,4 +110,46 @@ it('copies a selected native file to cache before reading its text', async () =>
   expect(Picker.getDocumentAsync).toHaveBeenCalledWith(
     expect.objectContaining({ copyToCacheDirectory: true, multiple: false }),
   );
+});
+
+it.each([
+  ['truncated JSON', '{"workouts": ['],
+  ['changed but same-length JSON', '{"backup":null}'],
+])(
+  'does not open the native chooser for %s after a reported successful write',
+  async (_label, actual) => {
+    mockBytes.mockResolvedValueOnce(
+      Uint8Array.from(Buffer.from(actual, 'utf8')),
+    );
+    await expect(shareBackupFile('{"backup":true}')).rejects.toThrow(
+      'verified',
+    );
+    expect(Sharing.shareAsync).not.toHaveBeenCalled();
+    expect(mockDelete).toHaveBeenCalledTimes(1);
+  },
+);
+it('does not share when the generated cache file cannot be reopened', async () => {
+  mockBytes.mockRejectedValueOnce(Error('read interrupted'));
+  await expect(shareBackupFile('{"backup":true}')).rejects.toThrow(
+    'read interrupted',
+  );
+  expect(Sharing.shareAsync).not.toHaveBeenCalled();
+  expect(mockDelete).toHaveBeenCalledTimes(1);
+});
+it('verifies exact UTF-8 bytes before sharing CSV, including the BOM and non-ASCII characters', async () => {
+  const csv = '\uFEFFworkout_id,note\r\n"workout-1","Сила 💪"\r\n';
+  await shareBackupFile(csv, 'Export', 'csv');
+  expect(mockBytes).toHaveBeenCalledTimes(1);
+  expect(mockBytes.mock.invocationCallOrder[0]).toBeLessThan(
+    jest.mocked(Sharing.shareAsync).mock.invocationCallOrder[0],
+  );
+  jest.clearAllMocks();
+  mockBytes.mockResolvedValueOnce(
+    Uint8Array.from(Buffer.from(csv.slice(1), 'utf8')),
+  );
+  await expect(shareBackupFile(csv, 'Export', 'csv')).rejects.toThrow(
+    'verified',
+  );
+  expect(Sharing.shareAsync).not.toHaveBeenCalled();
+  expect(mockDelete).toHaveBeenCalledTimes(1);
 });
