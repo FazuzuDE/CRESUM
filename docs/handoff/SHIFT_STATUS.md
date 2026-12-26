@@ -5,7 +5,11 @@
 Agent B (Кузьма) • [#639](https://github.com/FazuzuDE/CRESUM/issues/639)
 • work/issue-639 • base `a4b37a09a413e84369a3da46fdcea7c4eeedb433`,
 [develop CI 13/13](https://github.com/FazuzuDE/CRESUM/actions/runs/51998018807).
-Owner approved the Raw reference. Candidate includes completion and Account,
+[Draft #640](https://github.com/FazuzuDE/CRESUM/pull/640) • 0.6.40.
+Functional commit `85d08c032368654ef501c0666c3f92bd1c23324c`.
+Local results before versioning: 164 targeted tests, TypeScript, scoped lint,
+formatting and localization passed. Recheck CI and visual captures on the
+stamped head. The Raw reference has owner approval. Candidate includes completion and Account,
 per-owner full-sync time and five new strings across all 75 locale variants.
 The existing v1 sync ledger has an optional display field. Workout records,
 local backups and server APIs are unchanged. Regressions cover a lost reply,
