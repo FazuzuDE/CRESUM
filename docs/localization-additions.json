@@ -12826,5 +12826,45 @@
     "context": "StringLiteral/CallExpression/ThrowStatement/IfStatement/Block",
     "kind": "diagnostic",
     "reason": "Internal staged ZIP size verification diagnostic; FeedbackPage catches and renders localized feedback.error. No raw English error is displayed."
+  },
+  {
+    "file": "components/SetEntrySheet.tsx",
+    "line": 1119,
+    "text": "top",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/JsxExpression/JsxAttribute:edges",
+    "kind": "internal",
+    "reason": "Safe-area edge for the compact set editor. The panel provides its own bottom inset."
+  },
+  {
+    "file": "components/SetEntrySheet.tsx",
+    "line": 1119,
+    "text": "left",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/JsxExpression/JsxAttribute:edges",
+    "kind": "internal",
+    "reason": "Safe-area edge for the compact set editor. The panel provides its own bottom inset."
+  },
+  {
+    "file": "components/SetEntrySheet.tsx",
+    "line": 1119,
+    "text": "right",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/JsxExpression/JsxAttribute:edges",
+    "kind": "internal",
+    "reason": "Safe-area edge for the compact set editor. The panel provides its own bottom inset."
+  },
+  {
+    "file": "components/SetEntrySheet.tsx",
+    "line": 424,
+    "text": "raw-direct-weight-value",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
+    "kind": "internal",
+    "reason": "Stable test-only identifier for the idle direct-entry weight or repetitions value; user-facing labels are localized."
+  },
+  {
+    "file": "components/SetEntrySheet.tsx",
+    "line": 424,
+    "text": "raw-direct-reps-value",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
+    "kind": "internal",
+    "reason": "Stable test-only identifier for the idle direct-entry weight or repetitions value; user-facing labels are localized."
   }
 ]

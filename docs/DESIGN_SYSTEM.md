@@ -1,5 +1,25 @@
 # CRESUM Design System v1.0
 
+## 2026-12-26 — Raw set entry from an active workout (#633)
+
+Opening a standard strength set from its weight or repetitions in an active
+workout uses the same compact V11 editor as opening it from the plan.
+Keep the workout visible behind the panel. For direct active-workout entry,
+show centered weight and repetitions with accessible minus/plus controls
+by default. Compact the idle panel to 320 pt and its two cards to 92 pt
+without shrinking 44 pt targets. The touched value alone reveals its existing
+precise horizontal ruler or vertical repetition wheel with the other card
+remaining idle. Expand to the existing 356 pt panel and 116 pt cards for
+the active picker, so all three repetition values and ruler graduations
+remain readable. Return to the shorter idle value/step cards after selection
+or touch motion settles, or on returning from keypad or expanded options.
+The tap itself never changes either value. Preserve the already-approved
+plan route and keep Save locked until motion settles. Show the previous-set copy,
+calculator, quick text entry and batch actions in the expanded options when
+applicable. Preserve the current draft when toggling options or the keypad.
+Keep existing drop sets and failure markers visible on opening. Retain the
+expanded layout for bilateral sets, short screens and larger text.
+
 ## 2026-12-26 — Responsive popups (#625)
 
 Preserve the reference layout, control order and visual hierarchy on phones

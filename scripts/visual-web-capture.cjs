@@ -1203,6 +1203,226 @@ async function main() {
           }
         }
         await byName(catalog['common.cancel']).click();
+        // Exercise direct Raw entry separately from the embedded Set plan.
+        const live = structuredClone(syntheticState);
+        const station = live.activeWorkout.exercises[0];
+        station.libraryId = 'barbell-back-squat';
+        station.name = 'Barbell Back Squat';
+        station.muscle = 'Quadriceps';
+        station.sets = [
+          { id: 'live-1', weight: '60', reps: '6', completedAt: clock - 60000 },
+          { id: 'live-2', weight: '', reps: '6' },
+          { id: 'live-3', weight: '', reps: '6' },
+        ];
+        await page.evaluate((state) => {
+          localStorage.setItem('fitflow_state_v1', JSON.stringify(state));
+        }, live);
+        await page.reload();
+        await page
+          .getByRole('tab', { name: catalog['raw.gym'], exact: true })
+          .click();
+        const activeValues = page.getByTestId('raw-set-value');
+        await activeValues.first().waitFor();
+        await page.evaluate(() => document.fonts.ready);
+        await activeValues.first().click();
+        await panel.waitFor({ timeout: 5000 });
+        await page.waitForFunction(() =>
+          document
+            .getAnimations()
+            .every(
+              (animation) =>
+                animation.playState !== 'running' ||
+                animation.effect?.getTiming().iterations === Infinity,
+            ),
+        );
+        await panel
+          .getByRole('heading', { name: 'Подход 2', exact: true })
+          .waitFor();
+        const liveBox = await panel.boundingBox();
+        assert.equal(liveBox.height, 320);
+        assert.equal(liveBox.y, height - 320);
+        await page.getByTestId('raw-workout-background-blur').waitFor();
+        for (const name of ['weight', 'reps']) {
+          await panel.getByTestId('raw-plan-' + name + '-card').waitFor();
+        }
+        assert.equal(await details.getAttribute('aria-expanded'), 'false');
+        assert.equal(await byName(catalog['entry.applyIncomplete']).count(), 0);
+        await verifyIcon(keyboardMode, false);
+        const idleWeight = panel.getByTestId('raw-direct-weight-value');
+        const idleReps = panel.getByTestId('raw-direct-reps-value');
+        const repsWheel = panel.getByRole('slider', {
+          name: repsLabel,
+          exact: true,
+        });
+        await idleWeight.waitFor();
+        await idleReps.waitFor();
+        assert.equal(await idleReps.innerText(), '6');
+        assert.equal(await ruler.count(), 0, 'No ruler before touch');
+        assert.equal(
+          await repsWheel.count(),
+          0,
+          'No repetition wheel before touch',
+        );
+        await checkPopup(panel, 'active-set.png');
+        await keyboardMode.click();
+        await verifyIcon(hide, true);
+        for (const digit of '35') await byName(digit).click();
+        await checkPopup(panel, 'active-keypad.png');
+        await hide.click();
+        await verifyIcon(keyboardMode, false);
+        await idleWeight.waitFor();
+        assert.equal(await idleWeight.innerText(), '35');
+        assert.equal(await ruler.count(), 0, 'Keypad return is idle');
+        assert.equal(await idleReps.innerText(), '6');
+        assert.equal(
+          await repsWheel.count(),
+          0,
+          'Keypad return keeps reps idle',
+        );
+        assert.equal((await panel.boundingBox()).height, 320);
+        for (const [field, sign] of [
+          ['Weight', 'decrease'],
+          ['Weight', 'increase'],
+          ['Reps', 'decrease'],
+          ['Reps', 'increase'],
+        ]) {
+          const box = await panel
+            .getByRole('button', {
+              name: catalog['entry.' + sign + field],
+              exact: true,
+            })
+            .boundingBox();
+          assert.ok(
+            box && box.width >= 44 && box.height >= 44,
+            'Idle step touch target',
+          );
+        }
+        await checkPopup(panel, 'active-value.png');
+        await idleWeight.click();
+        await ruler.waitFor();
+        assert.equal(await ruler.getAttribute('aria-valuetext'), '35');
+        assert.equal((await panel.boundingBox()).height, 356);
+        assert.equal(await idleReps.innerText(), '6');
+        assert.equal(await repsWheel.count(), 0, 'Only touched weight opens');
+        assert.equal(
+          await ruler.getByText('35', { exact: true }).count(),
+          0,
+          'The central tick must not repeat the weight above the needle',
+        );
+        assert.ok(await save.isEnabled());
+        await checkPopup(panel, 'active-ruler.png');
+        const liveRulerBox = await ruler.boundingBox();
+        assert.ok(liveRulerBox && liveRulerBox.height >= 44);
+        const cx = liveRulerBox.x + liveRulerBox.width / 2;
+        const cy = liveRulerBox.y + liveRulerBox.height / 2;
+        await page.mouse.move(cx, cy);
+        await page.mouse.down();
+        await page.mouse.move(cx - 20, cy, { steps: 4 });
+        await page.mouse.up();
+        await idleWeight.waitFor();
+        assert.equal(await idleWeight.innerText(), '37,5');
+        assert.equal(await ruler.count(), 0, 'Ruler hides after settlement');
+        await panel
+          .getByRole('button', {
+            name: catalog['entry.decreaseWeight'],
+            exact: true,
+          })
+          .click();
+        assert.equal(await idleWeight.innerText(), '35');
+        assert.equal((await panel.boundingBox()).height, 320);
+        await panel
+          .getByRole('button', {
+            name: catalog['entry.increaseReps'],
+            exact: true,
+          })
+          .click();
+        assert.equal(await idleReps.innerText(), '7');
+        await panel
+          .getByRole('button', {
+            name: catalog['entry.decreaseReps'],
+            exact: true,
+          })
+          .click();
+        assert.equal(await idleReps.innerText(), '6');
+        await idleReps.click();
+        await repsWheel.waitFor();
+        assert.equal((await panel.boundingBox()).height, 356);
+        assert.equal(await idleWeight.innerText(), '35');
+        assert.equal(await ruler.count(), 0, 'Only touched reps opens');
+        assert.equal(await repsWheel.getAttribute('aria-valuetext'), '6');
+        const visibleReps = await repsWheel.evaluate((node) => {
+          const viewport = node.getBoundingClientRect();
+          return [...node.querySelectorAll('div')]
+            .filter((row) => {
+              if (row.children.length || !row.textContent) return false;
+              const rect = row.getBoundingClientRect();
+              const center = rect.y + rect.height / 2;
+              return center > viewport.top && center < viewport.bottom;
+            })
+            .map((row) => row.textContent);
+        });
+        assert.deepEqual(visibleReps, ['5', '6', '7']);
+        await checkPopup(panel, 'active-reps.png');
+        await repsWheel.getByText('7', { exact: true }).click();
+        await idleReps.waitFor();
+        assert.equal(await idleReps.innerText(), '7');
+        assert.equal(await repsWheel.count(), 0, 'Selection closes reps wheel');
+        assert.equal((await panel.boundingBox()).height, 320);
+        await panel
+          .getByRole('button', {
+            name: catalog['entry.decreaseReps'],
+            exact: true,
+          })
+          .click();
+        assert.equal(await idleReps.innerText(), '6');
+        await details.click();
+        const liveWheel = panel.getByRole('slider', {
+          name: repsLabel,
+          exact: true,
+        });
+        const neighbors = await liveWheel.evaluate((node) => {
+          const viewport = node.getBoundingClientRect();
+          return [...node.querySelectorAll('div')]
+            .filter((row) => {
+              if (row.children.length || !row.textContent) return false;
+              const rect = row.getBoundingClientRect();
+              const center = rect.y + rect.height / 2;
+              return center > viewport.top && center < viewport.bottom;
+            })
+            .map((row) => row.textContent);
+        });
+        assert.deepEqual(neighbors, ['5', '6', '7']);
+        await checkPopup(panel, 'active-options.png');
+        for (const key of [
+          'entry.copyPrevious',
+          'plates.title',
+          'quick.title',
+          'entry.applyIncomplete',
+        ]) {
+          await panel
+            .getByRole('button', { name: catalog[key], exact: true })
+            .waitFor({ timeout: 4000 });
+        }
+        await details.click();
+        await idleWeight.waitFor();
+        assert.equal(await idleWeight.innerText(), '35');
+        assert.equal(await ruler.count(), 0, 'Options return to idle');
+        assert.equal(
+          await repsWheel.count(),
+          0,
+          'Options return keeps reps idle',
+        );
+        assert.equal(await idleReps.innerText(), '6');
+        assert.equal((await panel.boundingBox()).height, 320);
+        await close.click();
+        await panel.waitFor({ state: 'hidden' });
+        assert.equal(await activeValues.first().innerText(), '—');
+        await activeValues.last().click();
+        await keyboardMode.click();
+        for (const digit of '35') await byName(digit).click();
+        await save.click();
+        await panel.waitFor({ state: 'hidden' });
+        assert.deepEqual(await activeValues.allInnerTexts(), ['35', '6']);
         assert.deepEqual(failures, []);
         assert.equal(git('rev-parse', 'HEAD'), commit);
         assert.equal(git('status', '--porcelain', '--untracked-files=no'), '');

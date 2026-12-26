@@ -890,3 +890,167 @@ it.each([
     }
   },
 );
+it.each([
+  [320, 640],
+  [374, 700],
+  [398, 918],
+  [402, 874],
+])(
+  'opens the compact Raw editor directly in a workout at %i × %i',
+  (width, height) => {
+    const dimensions = jest
+      .spyOn(jest.requireActual('react-native'), 'useWindowDimensions')
+      .mockReturnValue({ width, height, scale: 1, fontScale: 1 });
+    const onApply = jest.fn(),
+      onSave = jest.fn(),
+      onCancel = jest.fn();
+    const v = render({
+      set: { id: 's', weight: '', reps: '6' },
+      setNumber: 2,
+      previous: { id: 'last', weight: '60', reps: '6' },
+      incomplete: [
+        { id: 's', index: 2 },
+        { id: 'next', index: 3 },
+      ],
+      quickExerciseName: 'Bench',
+      onQuickApply: jest.fn(),
+      onApply,
+      onSave,
+      onCancel,
+      onScale: jest.fn(),
+      weightStep: 2.5,
+    });
+    const action = (title: string) =>
+      v.root.findAllByType(AppButton).find((b: any) => b.props.title === title);
+    const options = () => button(v, 'Set type');
+    const secondary = [
+      'Copy previous set',
+      'Quick text entry',
+      'Apply to incomplete sets',
+      'Plate calculator',
+    ];
+    try {
+      expect(v.root.findByType(Modal).props.transparent).toBe(true);
+      expect(
+        StyleSheet.flatten(
+          v.root.findByProps({ testID: 'raw-plan-entry-panel' }).props.style,
+        ).height,
+      ).toBe(320);
+      expect(v.root.findAllByType(WeightRuler)).toHaveLength(0);
+      expect(button(v, 'Ruler').props.accessibilityState.expanded).toBe(false);
+      expect(v.root.findAllByType(AppPicker)).toHaveLength(0);
+      const repsValue = () =>
+        button(v, 'REPETITIONS').props.accessibilityValue.text;
+      expect(repsValue()).toBe('6');
+      act(() => button(v, 'Increase repetitions').props.onPress());
+      expect(repsValue()).toBe('7');
+      act(() => button(v, 'Decrease repetitions').props.onPress());
+      expect(repsValue()).toBe('6');
+      expect(save(v).props.confirmMark).toBe(true);
+      expect(options().props.accessibilityState.expanded).toBe(false);
+      for (const title of secondary) expect(action(title)).toBeUndefined();
+      act(() => button(v, 'Use keypad').props.onPress());
+      for (const k of ['3', '5']) act(() => button(v, k).props.onPress());
+      act(() => button(v, 'Hide keyboard').props.onPress());
+      const weightValue = () =>
+        button(v, 'Ruler').props.accessibilityValue.text;
+      expect(v.root.findAllByType(WeightRuler)).toHaveLength(0);
+      expect(weightValue()).toBe('35');
+      const plus = button(v, 'Increase weight');
+      const minus = button(v, 'Decrease weight');
+      expect(StyleSheet.flatten(plus.props.style)).toMatchObject({
+        minWidth: 44,
+        minHeight: 44,
+      });
+      act(() => plus.props.onPress());
+      expect(weightValue()).toBe('37.5');
+      act(() => minus.props.onPress());
+      expect(weightValue()).toBe('35');
+      act(() => button(v, 'Ruler').props.onPress());
+      const ruler = () => v.root.findByType(WeightRuler).props;
+      expect(ruler().planCard).toBe(true);
+      expect(ruler().accessibilityValue.text).toBe('35');
+      act(() => ruler().onActive(true));
+      act(() => ruler().onSet(ruler().position + 1));
+      expect(save(v).props.disabled).toBe(true);
+      act(() => ruler().onActive(false));
+      expect(v.root.findAllByType(WeightRuler)).toHaveLength(0);
+      expect(weightValue()).toBe('37.5');
+      act(() => button(v, 'Decrease weight').props.onPress());
+      expect(weightValue()).toBe('35');
+      expect(repsValue()).toBe('6');
+      act(() => button(v, 'REPETITIONS').props.onPress());
+      const repsWheel = () => v.root.findByType(AppPicker).props;
+      expect(repsWheel().planCard).toBe(true);
+      expect(repsWheel().columns[0][repsWheel().selected[0]]).toBe('6');
+      // Geometry synchronization is not a real user settlement.
+      act(() => repsWheel().onInteractionChange(false));
+      expect(v.root.findAllByType(AppPicker)).toHaveLength(1);
+      act(() => repsWheel().onInteractionChange(true));
+      expect(save(v).props.disabled).toBe(true);
+      act(() => repsWheel().onChange(0, repsWheel().selected[0] + 1));
+      act(() => {
+        repsWheel().onInteractionChange(false);
+        repsWheel().onSettled();
+      });
+      expect(v.root.findAllByType(AppPicker)).toHaveLength(0);
+      expect(repsValue()).toBe('7');
+      act(() => button(v, 'Decrease repetitions').props.onPress());
+      expect(repsValue()).toBe('6');
+      act(() => button(v, 'Ruler').props.onPress());
+      act(() => options().props.onPress());
+      expect(v.root.findByType(AppPicker).props.inline).toBe(true);
+      for (const title of secondary) expect(action(title)).toBeDefined();
+      act(() => action('Copy previous set').props.onPress());
+      act(() => action('Apply to incomplete sets').props.onPress());
+      expect(onApply).not.toHaveBeenCalled();
+      act(() => action('Cancel').props.onPress());
+      act(() => options().props.onPress());
+      expect(v.root.findAllByType(WeightRuler)).toHaveLength(0);
+      expect(weightValue()).toBe('60');
+      act(() => button(v, 'Cancel set editing').props.onPress());
+      expect(onCancel).toHaveBeenCalledTimes(1);
+      expect(onSave).not.toHaveBeenCalled();
+      expect(onApply).not.toHaveBeenCalled();
+    } finally {
+      act(() => v.unmount());
+      dimensions.mockRestore();
+    }
+  },
+);
+
+it('reveals the direct ruler on demand without replacing exact uneven plate levels', () => {
+  const dimensions = jest
+    .spyOn(jest.requireActual('react-native'), 'useWindowDimensions')
+    .mockReturnValue({ width: 398, height: 918, scale: 1, fontScale: 1 });
+  const onSave = jest.fn();
+  const v = render({
+    set: { id: 's', weight: '14', reps: '8' },
+    onScale: jest.fn(),
+    weightStep: [900, 1400, 1800, 2300],
+    onSave,
+  });
+  const value = () => button(v, 'Ruler').props.accessibilityValue.text;
+  try {
+    expect(value()).toBe('14');
+    expect(v.root.findAllByType(WeightRuler)).toHaveLength(0);
+    act(() => button(v, 'Increase weight').props.onPress());
+    expect(value()).toBe('18');
+    act(() => button(v, 'Decrease weight').props.onPress());
+    expect(value()).toBe('14');
+    act(() => button(v, 'Ruler').props.onPress());
+    const ruler = () => v.root.findByType(WeightRuler).props;
+    expect(ruler().values).toEqual(['9', '14', '18', '23']);
+    expect(ruler().accessibilityValue.text).toBe('14');
+    act(() => ruler().onActive(true));
+    act(() => ruler().onSet(2));
+    act(() => ruler().onActive(false));
+    expect(value()).toBe('18');
+    expect(v.root.findAllByType(WeightRuler)).toHaveLength(0);
+    act(() => save(v).props.onPress());
+    expect(onSave).toHaveBeenCalledWith({ weight: '18', reps: '8' });
+  } finally {
+    act(() => v.unmount());
+    dimensions.mockRestore();
+  }
+});

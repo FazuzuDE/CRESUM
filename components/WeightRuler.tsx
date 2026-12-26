@@ -144,46 +144,53 @@ export function WeightRuler({
     frame.current = requestAnimationFrame(run);
   };
 
-  // Cache a strip wider than the sheet and slide it, rebuilding only at block boundaries.
+  // Slide a cached strip while its block and central label stay the same.
   const base = Math.round(position / 20) * 20;
-  const marks = useMemo(
-    () =>
-      Array.from({ length: 101 }, (_, i) => {
-        const index = base + i - 50;
-        if (index < minimum || index > maximum) return null;
-        const major = index % (planCard ? 3 : values ? 4 : 20) === 0;
-        const [long, mid, short] = planCard ? [12, 8, 5] : [36, 22, 14];
-        return (
+  // The card already prints the selected value directly above the needle.
+  const centerMark = planCard && position % 3 === 0 ? position : null;
+  const marks = useMemo(() => {
+    // Cards occupy at most half the 600pt sheet. Allow ten extra steps
+    // either side of the visible strip for the rounded block origin.
+    const span = planCard ? 20 : 50;
+    return Array.from({ length: 2 * span + 1 }, (_, i) => {
+      const index = base + i - span;
+      if (index < minimum || index > maximum) return null;
+      const major = index % (planCard ? 3 : values ? 4 : 20) === 0;
+      const [long, mid, short] = planCard ? [12, 8, 5] : [36, 22, 14];
+      return (
+        <View
+          key={index}
+          style={[
+            s.division,
+            planCard && s.cardDivision,
+            { transform: [{ translateX: (index - base) * pitch }] },
+          ]}
+        >
           <View
-            key={index}
             style={[
-              s.division,
-              planCard && s.cardDivision,
-              { transform: [{ translateX: (index - base) * pitch }] },
+              s.tick,
+              {
+                height: major ? long : index % 2 === 0 ? mid : short,
+              },
             ]}
-          >
-            <View
+          />
+          {major && index !== centerMark ? (
+            <Text
               style={[
-                s.tick,
-                {
-                  height: major ? long : index % 2 === 0 ? mid : short,
-                },
+                s.marker,
+                planCard && s.cardMarker,
+                planCard && (values?.[index]?.length ?? 0) > 3 && s.smallMarker,
               ]}
-            />
-            {major ? (
-              <Text
-                style={[s.marker, planCard && s.cardMarker]}
-                numberOfLines={1}
-                adjustsFontSizeToFit
-              >
-                {values ? values[index] : formatNumber(locale, index / 20)}
-              </Text>
-            ) : null}
-          </View>
-        );
-      }),
-    [base, minimum, maximum, values, s, locale, pitch, planCard],
-  );
+              numberOfLines={1}
+              adjustsFontSizeToFit
+            >
+              {values ? values[index] : formatNumber(locale, index / 20)}
+            </Text>
+          ) : null}
+        </View>
+      );
+    });
+  }, [base, minimum, maximum, values, s, locale, pitch, planCard, centerMark]);
   return (
     <View
       style={[s.ruler, planCard && s.cardRuler]}
@@ -303,6 +310,7 @@ const useStyles = createThemedStyles((c) => ({
   cardRuler: { flex: 1, minHeight: 44 },
   cardDivision: { bottom: spacing.xxs },
   cardMarker: { bottom: 13, ...typography.caption, lineHeight: 14 },
+  smallMarker: { fontSize: 10 },
   cardNeedle: { height: 16, bottom: 2 },
   needle: {
     position: 'absolute',

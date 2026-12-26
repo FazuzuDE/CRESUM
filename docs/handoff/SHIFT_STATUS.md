@@ -627,3 +627,30 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   required coverage or status is removed. Preserve the independently
   verified #633 handoff for the next functional publication after this
   narrow CI correction and its exact develop gate.
+
+## 2026-12-26 — #637 merged, partitioned CI duplicate eliminated
+
+- [PR #637](https://github.com/FazuzuDE/CRESUM/pull/637) merged as
+  `a79abac392ad9e04340f7a47096a37bd9b1c0b06` (0.6.37). Exact checked head
+  `a553faaac6e077408f470670cd55878dee308868` and merge have identical trees.
+  [Exact PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51987497289)
+  and [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51989234457)
+  passed all 13 mandatory jobs on the first attempt. Issue #636 completed.
+- The six ordinary Jest jobs collectively passed 310 unique files once
+  each (5,040 assertions, including the guard); the four dedicated search
+  jobs passed all 75 locale variants once (19/19/19/18), verified from their
+  exact logs. Local and nonpartitioned runs retain exhaustive coverage.
+  Observed complete required-check elapsed time was 27m48s for #635 and
+  14m58s for #637 (saving 12m50s, approximately 46%). These are observed
+  runs, not a future timing guarantee. No runtime, dependency, UI, native
+  or store release change.
+- Agent A reviews [#633](https://github.com/FazuzuDE/CRESUM/issues/633)
+  from Agent B checkpoint `f45c3ef7500f03de44c3ff355d725a93ef64414a`
+  and this exact develop base. Preserve both parents and reconcile shared
+  localization inventory. Direct active-set entry should use the existing
+  compact Raw V11 strength editor, preserving the existing plan route,
+  bilateral/large-text and non-Raw behavior. Local focused review passed
+  176 tests, static checks and provisional synthetic Web interaction
+  comparison. Re-render the exact versioned candidate at 398, 374 and
+  320 logical points, verify relevant interaction states and obtain owner
+  visual acceptance before merge; native acceptance remains separate.

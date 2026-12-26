@@ -620,3 +620,94 @@ it.each([
     }
   },
 );
+
+it('settles an on-demand bounded repetitions wheel before dismissing, not on initial layout or drag release', () => {
+  jest.useFakeTimers();
+  const changed = jest.fn();
+  const interaction = jest.fn();
+  const settled = jest.fn();
+  let view!: ReturnType<typeof create>;
+  act(() => {
+    view = create(
+      <AppPicker
+        planCard
+        emphasized
+        commitOnSettle
+        columns={[['5', '6', '7', '8']]}
+        selected={[1]}
+        labels={['Repetitions']}
+        onChange={changed}
+        onInteractionChange={interaction}
+        onSettled={settled}
+      />,
+    );
+  });
+  try {
+    expect(settled).not.toHaveBeenCalled();
+    const list = view.root.findByType(FlatList);
+    expect(list.props['aria-valuetext']).toBe('6');
+    expect(list.props['aria-valuenow']).toBe(1);
+    const height = list.props.snapToInterval;
+    const event = (row: number) => ({
+      nativeEvent: { contentOffset: { y: row * height } },
+    });
+    act(() => list.props.onScrollBeginDrag());
+    act(() => list.props.onScroll(event(2)));
+    act(() => list.props.onScrollEndDrag(event(2)));
+    expect(interaction).toHaveBeenLastCalledWith(true);
+    expect(changed).not.toHaveBeenCalled();
+    expect(settled).not.toHaveBeenCalled();
+    act(() => list.props.onMomentumScrollBegin());
+    act(() => list.props.onScroll(event(3)));
+    act(() => list.props.onMomentumScrollEnd(event(3)));
+    expect(changed).toHaveBeenCalledWith(0, 3);
+    expect(interaction).toHaveBeenLastCalledWith(false);
+    expect(settled).toHaveBeenCalledTimes(1);
+  } finally {
+    act(() => view.unmount());
+    jest.useRealTimers();
+  }
+});
+
+it('settles an on-demand bounded wheel after release when momentum callbacks are absent', () => {
+  jest.useFakeTimers();
+  const changed = jest.fn(),
+    settled = jest.fn(),
+    interaction = jest.fn();
+  let view!: ReturnType<typeof create>;
+  act(() => {
+    view = create(
+      <AppPicker
+        planCard
+        emphasized
+        commitOnSettle
+        columns={[['5', '6', '7']]}
+        selected={[1]}
+        labels={['Repetitions']}
+        onChange={changed}
+        onInteractionChange={interaction}
+        onSettled={settled}
+      />,
+    );
+  });
+  try {
+    const list = view.root.findByType(FlatList);
+    const event = {
+      nativeEvent: { contentOffset: { y: 2 * list.props.snapToInterval } },
+    };
+    act(() => list.props.onScrollBeginDrag());
+    act(() => list.props.onScrollEndDrag(event));
+    act(() => jest.advanceTimersByTime(199));
+    expect(changed).not.toHaveBeenCalled();
+    expect(settled).not.toHaveBeenCalled();
+    act(() => jest.advanceTimersByTime(1));
+    expect(changed).toHaveBeenCalledWith(0, 2);
+    expect(interaction).toHaveBeenLastCalledWith(false);
+    expect(settled).toHaveBeenCalledTimes(1);
+    act(() => jest.advanceTimersByTime(500));
+    expect(settled).toHaveBeenCalledTimes(1);
+  } finally {
+    act(() => view.unmount());
+    jest.useRealTimers();
+  }
+});
