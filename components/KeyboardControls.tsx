@@ -20,7 +20,7 @@ import {
   useWindowDimensions,
   type KeyboardEvent,
 } from 'react-native';
-import Svg, { Path } from 'react-native-svg';
+import { KeyboardGlyph } from './KeyboardGlyph';
 import { spacing } from '@/lib/theme';
 import {
   KeyboardControlsInset,
@@ -170,21 +170,7 @@ function KeyboardLayer({
               accessibilityLabel={t('library.hideKeyboard')}
               onPress={Keyboard.dismiss}
             >
-              <Svg
-                width={24}
-                height={24}
-                viewBox="0 0 24 24"
-                accessible={false}
-              >
-                <Path
-                  d="M3 8v9a2 2 0 0 0 2 2h13M7 6h12a2 2 0 0 1 2 2v8M7 11h.01m3 0h.01m4 0h.01m3 0h.01M8 15h7M3 3l18 18"
-                  fill="none"
-                  stroke={colors.textPrimary}
-                  strokeWidth={1.75}
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-              </Svg>
+              <KeyboardGlyph hide color={colors.textPrimary} />
             </FloatingGlassButton>
           </View>
         ) : null}

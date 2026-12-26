@@ -104,7 +104,38 @@ fits beneath the plan header and above the editor; verify the actual blur
 layer covers the underlying plan without accepting a change in ruler, wheel,
 or cancellation behavior.
 
-### Horizontal ruler follow-up (Issue #619)
+### V11 07 card review (Issue #621)
+
+Compare the unmodified gallery JPEG and both actual Raw RU captures at
+18 kg × 8. Verify both field surfaces, in-card symbols and localized labels,
+the selected digits, horizontal ruler and visible 7/8/9 wheel, plate action,
+separator, keyboard toggle and checked Save. Keep the 398 × 918 footer at
+y=826 with a 36 px bottom inset. Check the full plate action in both input
+modes, including 320 × 640. Keep the three sizes and all interaction and
+drift checks below. Report the extra height required by the wheel relative
+to the original stepper cards, any remaining deviations and the source SHA
+on the draft PR. Only the owner accepts the visual comparison.
+
+### Compact height and narrow returns (Issue #621)
+
+Run the same exercise through two fresh contexts per size at 398 × 918,
+374 × 700 and 320 × 640. Check the 356 px bottom sheet starts at y=562,
+344 and 284 respectively. Require the visible exercise title, actual web
+blur, ruler needle, highlighted repetitions, secondary controls and
+unobstructed actions on all three sizes. Check keyboard button semantics
+and the decorative SVG separately.
+
+Use real clicks. Switch to the keypad and back twice per context. Measure
+18 kg and centered 7 / 8 / 9 immediately after each return and again after
+capture. Do not mask late rows with a delay. Check 1, 12, 99, 100 and 8
+through digit entry. Verify Cancel leaves the 18 × 8 row unchanged after
+an edit, then Save commits 18 × 12. Compare exact PNG bytes within each
+context and run the zero-tolerance pixel comparison across contexts.
+The report and per-width first/repeat folders retain receipts, geometry,
+keypad and return states. Compare the actual candidate to V11 07 visually.
+Never treat repeatability as owner approval.
+
+### Earlier horizontal ruler follow-up (Issue #619)
 
 The current candidate uses the approved Raw V11 horizontal weight ruler and
 a separate repetitions wheel. The capture checks the accessible and visible

@@ -49,6 +49,7 @@ export function RulerArea(props: ComponentProps<typeof SafeAreaView>) {
 
 type Gesture = Drag & { origin: number; local: number };
 export function WeightRuler({
+  planCard = false,
   position,
   minimum,
   maximum,
@@ -58,6 +59,7 @@ export function WeightRuler({
   onSet,
   onActive,
 }: {
+  planCard?: boolean;
   position: number;
   minimum: number;
   maximum: number;
@@ -149,34 +151,42 @@ export function WeightRuler({
       Array.from({ length: 101 }, (_, i) => {
         const index = base + i - 50;
         if (index < minimum || index > maximum) return null;
-        const major = index % (values ? 4 : 20) === 0;
+        const major = index % (planCard ? 3 : values ? 4 : 20) === 0;
+        const [long, mid, short] = planCard ? [12, 8, 5] : [36, 22, 14];
         return (
           <View
             key={index}
             style={[
               s.division,
+              planCard && s.cardDivision,
               { transform: [{ translateX: (index - base) * pitch }] },
             ]}
           >
             <View
               style={[
                 s.tick,
-                { height: major ? 36 : index % 2 === 0 ? 22 : 14 },
+                {
+                  height: major ? long : index % 2 === 0 ? mid : short,
+                },
               ]}
             />
             {major ? (
-              <Text style={s.marker} numberOfLines={1} adjustsFontSizeToFit>
+              <Text
+                style={[s.marker, planCard && s.cardMarker]}
+                numberOfLines={1}
+                adjustsFontSizeToFit
+              >
                 {values ? values[index] : formatNumber(locale, index / 20)}
               </Text>
             ) : null}
           </View>
         );
       }),
-    [base, minimum, maximum, values, s, locale, pitch],
+    [base, minimum, maximum, values, s, locale, pitch, planCard],
   );
   return (
     <View
-      style={s.ruler}
+      style={[s.ruler, planCard && s.cardRuler]}
       onLayout={(e) => {
         width.current = e.nativeEvent.layout.width;
       }}
@@ -260,7 +270,10 @@ export function WeightRuler({
       >
         {marks}
       </View>
-      <View pointerEvents={transparentToTouches} style={s.needle} />
+      <View
+        pointerEvents={transparentToTouches}
+        style={[s.needle, planCard && s.cardNeedle]}
+      />
     </View>
   );
 }
@@ -287,6 +300,10 @@ const useStyles = createThemedStyles((c) => ({
     color: c.textPrimary,
     textAlign: 'center',
   },
+  cardRuler: { flex: 1, minHeight: 44 },
+  cardDivision: { bottom: spacing.xxs },
+  cardMarker: { bottom: 13, ...typography.caption, lineHeight: 14 },
+  cardNeedle: { height: 16, bottom: 2 },
   needle: {
     position: 'absolute',
     bottom: spacing.xxs,

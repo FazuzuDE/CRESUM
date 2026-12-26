@@ -3,24 +3,30 @@ import { Pressable, ScrollView, View } from 'react-native';
 import { formatEntryNumber, formatNumber } from '@/lib/i18n/format';
 import { radius, spacing, typography } from '@/lib/theme';
 import type { SetValues } from '@/lib/set-entry';
-import { createThemedStyles } from './AppThemeProvider';
+import { createThemedStyles, useAppColors } from './AppThemeProvider';
+import { entryCard, EntryCaption } from './RawEntryCard';
+import { useRawFace } from './RawPerformance';
 import { EntryKeypad } from './EntryKeypad';
 import { LocalizedText as Text } from './LayoutDirection';
 import { useLocalization } from './LocalizationProvider';
 
 export function RawSetKeypad({
+  planCards = false,
   draft,
   fields,
   labels,
   change,
   busy,
 }: {
+  planCards?: boolean;
   draft: SetValues;
   fields: (keyof SetValues)[];
   labels: string[];
   change: (key: keyof SetValues, value: string) => void;
   busy: boolean;
 }) {
+  const colors = useAppColors(),
+    face = useRawFace(planCards);
   const s = useStyles(),
     { locale } = useLocalization();
   const [field, select] = useState<keyof SetValues>('weight');
@@ -40,8 +46,8 @@ export function RawSetKeypad({
     change(field, next);
   };
   return (
-    <ScrollView contentContainerStyle={s.body}>
-      <View style={s.row}>
+    <ScrollView contentContainerStyle={[s.body, planCards && s.planBody]}>
+      <View style={[s.row, planCards && entryCard.row]}>
         {fields.map((key, i) => {
           const raw = draft[key] ?? '';
           const display = raw.endsWith('.')
@@ -51,7 +57,17 @@ export function RawSetKeypad({
           return (
             <Pressable
               key={key}
-              style={[s.field, field === key && s.active]}
+              style={
+                planCards
+                  ? [
+                      entryCard.surface,
+                      field === key && [
+                        entryCard.active,
+                        { borderColor: colors.primary },
+                      ],
+                    ]
+                  : [s.field, field === key && s.active]
+              }
               accessibilityRole="button"
               accessibilityState={{ selected: field === key }}
               accessibilityLabel={labels[i]}
@@ -62,7 +78,21 @@ export function RawSetKeypad({
                 setReplace(true);
               }}
             >
-              <Text numberOfLines={1} adjustsFontSizeToFit style={s.number}>
+              {planCards ? (
+                <EntryCaption
+                  weight={key === 'weight'}
+                  active={field === key}
+                />
+              ) : null}
+              <Text
+                numberOfLines={1}
+                adjustsFontSizeToFit
+                style={[
+                  s.number,
+                  planCards && [entryCard.number, face],
+                  planCards && field === key && { color: colors.primary },
+                ]}
+              >
                 {display || '—'}
               </Text>
             </Pressable>
@@ -75,6 +105,7 @@ export function RawSetKeypad({
 }
 const useStyles = createThemedStyles((c) => ({
   body: { gap: spacing.sm },
+  planBody: { gap: spacing.xs },
   row: { flexDirection: 'row', gap: spacing.xs },
   field: {
     flex: 1,

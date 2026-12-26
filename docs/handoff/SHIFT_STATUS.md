@@ -477,3 +477,26 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   weight ruler, repetitions wheel and accessibility. Require the new exact
   visual capture, clean required CI and native acceptance separately.
   No design exception or automatic baseline approval was granted.
+
+## 2026-12-26 — Raw V11 phone widths (Agent B, #621)
+
+- #620 merged into develop at `beafe393c8ce5318832e6e34b5c1caa4ac12dfde`.
+  [Exact merge CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51847979646)
+  passed 13/13. [Draft #622](https://github.com/FazuzuDE/CRESUM/pull/622)
+  stays on work/issue-621 at version 0.6.22. The
+  [previous 13/13 run](https://github.com/FazuzuDE/CRESUM/actions/runs/51851173934)
+  pertains only to the handed-off `ab383c1331ca69ce8d5a9a59b9d5fbc3f6fc6c50`.
+- Functional checkpoint `b707c503dbe2fc8ea8fbb6d83b5900894a3a8c03`.
+  Three new regression cases failed on the previous implementation.
+  On the revised UI the two independent Raw RU Expo Web captures at
+  each size matched exactly (398 × 918, 374 × 700, 320 × 640). Panel
+  height 356, top 562 / 344 / 284, web blur 3.6 px. Two keypad returns
+  per context, centered 18 × 8 with neighbors, edge values 1/12/99/100,
+  secondary controls, cancel and save passed. The 398 px comparison
+  with the previous UI changed only the keyboard glyph. See
+  [capture contract](../VISUAL_REGRESSION.md#compact-height-and-narrow-returns-issue-621).
+- Verify the final head's [mandatory checks](https://github.com/FazuzuDE/CRESUM/pull/622/checks)
+  and exact evidence on the linked PR. Keep this draft open pending owner
+  visual approval and Lead coordination. No baseline approval, native
+  device, haptic, sound, inertia or release acceptance. Other Raw sheets
+  and common downward dismissal belong to a separate task.

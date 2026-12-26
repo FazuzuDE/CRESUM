@@ -1,5 +1,16 @@
 # CRESUM Design System v1.0
 
+## 2026-12-26 — Raw plan entry cards (#621)
+
+Keep the [V11 07](handoff/raw-v2-gallery/v11-07-edit-set.jpg) pair of
+rounded cards with the weight and repetitions symbols and localized labels
+inside. Use the original prototype's olive active surface and lime outline,
+dark neutral repetitions card, Oswald values, stack link and separator.
+Keep the outlined keyboard and checked Save in the bottom row. The original
+stepper artwork documents the styling. The later horizontal ruler, separate
+wheel with neighboring repetitions and reversible keypad govern input.
+Keep the type action and cancel target accessible in the header.
+
 ## 2026-12-25 — Raw V11 weight ruler
 
 Use the [V11 ruler](../prototypes/sets-v11/index.html) in the shared plate
@@ -15,6 +26,21 @@ plate sequence. Keep repetitions on their own wheel and offer the inline
 keypad. Keep Save left and Cancel right in left-to-right layouts. Wait
 for motion to settle before saving. Sound, touch and visual acceptance
 on physical iOS and Android devices remain separate checks.
+
+The standard single-sided plan editor uses one bottom sheet at 398 × 918,
+374 × 700 and 320 × 640. Keep the 356-point ruler height (top 562, 344 and
+284 respectively), adjusting side insets on narrow screens. Retain the
+handle, set title, type control and Cancel above the horizontal weight ruler
+and separate reps wheel. Keep the stack link, keyboard and marked Save
+action in that order. On compact plans the header close button cancels.
+Do not collapse touch targets below 44 points. Allow scrolling for large
+type, bilateral entries, very short heights and expanded controls.
+
+Use the same keyboard button in both modes. Show the keyboard to enter
+digits and the shared slashed keyboard to hide them. Expose a localized
+action and expanded state on the button. The decorative icon has no
+separate accessible name. On return, immediately center the selected
+repetitions with their available neighbors and preserve the weight.
 
 Keep the current exercise name and thumbnail above the scrolling set list
 on regular phone viewports. In the compact plan editor the underlying plan

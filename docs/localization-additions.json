@@ -421,7 +421,7 @@
   },
   {
     "file": "components/AppButton.tsx",
-    "line": 60,
+    "line": 72,
     "text": "button",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:accessibilityRole/JsxAttributes",
     "kind": "internal",
@@ -429,7 +429,7 @@
   },
   {
     "file": "components/AppButton.tsx",
-    "line": 60,
+    "line": 72,
     "text": "checkbox",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:accessibilityRole/JsxAttributes",
     "kind": "internal",
@@ -1284,12 +1284,20 @@
     "reason": "Static vector outline or affine transform; never shown as text."
   },
   {
-    "file": "components/KeyboardControls.tsx",
-    "line": 166,
+    "file": "components/KeyboardGlyph.tsx",
+    "line": 22,
     "text": "M3 8v9a2 2 0 0 0 2 2h13M7 6h12a2 2 0 0 1 2 2v8M7 11h.01m3 0h.01m4 0h.01m3 0h.01M8 15h7M3 3l18 18",
-    "context": "StringLiteral/JsxAttribute:d/JsxAttributes/JsxSelfClosingElement/JsxElement",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:d/JsxAttributes",
     "kind": "internal",
-    "reason": "SVG path for the existing crossed-out keyboard icon."
+    "reason": "Decorative keyboard SVG path. The parent button has a localized action label."
+  },
+  {
+    "file": "components/KeyboardGlyph.tsx",
+    "line": 23,
+    "text": "M5 6h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2ZM7 11h.01m3 0h.01m4 0h.01m3 0h.01M8 15h7",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:d/JsxAttributes",
+    "kind": "internal",
+    "reason": "Decorative keyboard SVG path. The parent button has a localized action label."
   },
   {
     "file": "app/index.tsx",
@@ -1917,7 +1925,7 @@
   },
   {
     "file": "components/AppPicker.tsx",
-    "line": 304,
+    "line": 342,
     "text": "increment",
     "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/ArrayLiteralExpression/PropertyAssignment:accessibilityActions",
     "kind": "internal",
@@ -1925,7 +1933,7 @@
   },
   {
     "file": "components/AppPicker.tsx",
-    "line": 304,
+    "line": 342,
     "text": "decrement",
     "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/ArrayLiteralExpression/PropertyAssignment:accessibilityActions",
     "kind": "internal",
@@ -1933,7 +1941,7 @@
   },
   {
     "file": "components/AppPicker.tsx",
-    "line": 325,
+    "line": 363,
     "text": "normal",
     "context": "StringLiteral/ConditionalExpression/PropertyAssignment:decelerationRate/ObjectLiteralExpression/VariableDeclaration",
     "kind": "internal",
@@ -1941,7 +1949,7 @@
   },
   {
     "file": "components/AppPicker.tsx",
-    "line": 325,
+    "line": 363,
     "text": "fast",
     "context": "StringLiteral/ConditionalExpression/PropertyAssignment:decelerationRate/ObjectLiteralExpression/VariableDeclaration",
     "kind": "internal",
@@ -12349,7 +12357,7 @@
   },
   {
     "file": "components/WeightRuler.tsx",
-    "line": 238,
+    "line": 254,
     "text": "increment",
     "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/ArrayLiteralExpression/JsxExpression",
     "kind": "internal",
@@ -12357,7 +12365,7 @@
   },
   {
     "file": "components/WeightRuler.tsx",
-    "line": 238,
+    "line": 254,
     "text": "decrement",
     "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/ArrayLiteralExpression/JsxExpression",
     "kind": "internal",
@@ -12637,7 +12645,7 @@
   },
   {
     "file": "components/RawSetKeypad.tsx",
-    "line": 93,
+    "line": 124,
     "text": "tabular-nums",
     "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:fontVariant/ObjectLiteralExpression/PropertyAssignment:number",
     "kind": "internal",
@@ -12645,7 +12653,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 967,
+    "line": 1339,
     "text": "tabular-nums",
     "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:fontVariant/ObjectLiteralExpression/PropertyAssignment:rawValue",
     "kind": "internal",
@@ -12685,7 +12693,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 504,
+    "line": 530,
     "text": "padding",
     "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
     "kind": "internal",
@@ -12693,7 +12701,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 504,
+    "line": 530,
     "text": "height",
     "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
     "kind": "internal",
@@ -12701,7 +12709,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 952,
+    "line": 1031,
     "text": "keypad",
     "context": "StringLiteral/ConditionalExpression/CallExpression/ArrowFunction/JsxExpression",
     "kind": "internal",
@@ -12709,7 +12717,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 952,
+    "line": 1031,
     "text": "wheel",
     "context": "StringLiteral/ConditionalExpression/CallExpression/ArrowFunction/JsxExpression",
     "kind": "internal",
@@ -12717,26 +12725,82 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 955,
-    "text": "keypad-outline",
-    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
-    "kind": "internal",
-    "reason": "Ionicons glyph identifiers for localized input-mode control."
-  },
-  {
-    "file": "components/SetEntrySheet.tsx",
-    "line": 955,
-    "text": "options-outline",
-    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
-    "kind": "internal",
-    "reason": "Ionicons glyph identifiers for localized input-mode control."
-  },
-  {
-    "file": "components/SetEntrySheet.tsx",
-    "line": 1007,
+    "line": 1099,
     "text": "raw-plan-entry-panel",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
     "kind": "internal",
     "reason": "Stable test identifier for the embedded plan entry panel."
+  },
+  {
+    "file": "components/RawEntryCard.tsx",
+    "line": 43,
+    "text": "tabular-nums",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:fontVariant/ObjectLiteralExpression/PropertyAssignment:number",
+    "kind": "internal",
+    "reason": "Fixed-width typographic variant for Raw set values."
+  },
+  {
+    "file": "components/RawEntryCard.tsx",
+    "line": 86,
+    "text": "M6.5 9h11L21 20H3L6.5 9Z",
+    "context": "StringLiteral/JsxAttribute:d/JsxAttributes/JsxSelfClosingElement/JsxFragment",
+    "kind": "internal",
+    "reason": "SVG path geometry from the V11 prototype."
+  },
+  {
+    "file": "components/RawEntryCard.tsx",
+    "line": 93,
+    "text": "M4 13V9a3 3 0 0 1 3-3h13m-4-4 4 4-4 4M20 11v4a3 3 0 0 1-3 3H4m4 4-4-4 4-4",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:d/JsxAttributes",
+    "kind": "internal",
+    "reason": "SVG path geometry from the V11 prototype."
+  },
+  {
+    "file": "components/RawEntryCard.tsx",
+    "line": 94,
+    "text": "M7 2v3m10-3v3M3 5h18v5H3zM3 10h18v5H3zM3 15h18v5H3zM14 12.5h8",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:d/JsxAttributes",
+    "kind": "internal",
+    "reason": "SVG path geometry from the V11 prototype."
+  },
+  {
+    "file": "components/RawEntryCard.tsx",
+    "line": 123,
+    "text": "weight",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal icon identifier for the localized field caption."
+  },
+  {
+    "file": "components/RawEntryCard.tsx",
+    "line": 123,
+    "text": "reps",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Internal icon identifier for the localized field caption."
+  },
+  {
+    "file": "components/SetEntrySheet.tsx",
+    "line": 669,
+    "text": "raw-plan-weight-card",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
+    "kind": "internal",
+    "reason": "Automation identifier for the real Raw plan card."
+  },
+  {
+    "file": "components/SetEntrySheet.tsx",
+    "line": 708,
+    "text": "raw-plan-reps-card",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
+    "kind": "internal",
+    "reason": "Automation identifier for the real Raw plan card."
+  },
+  {
+    "file": "components/SetEntrySheet.tsx",
+    "line": 1036,
+    "text": "#c6c7c1",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:color/JsxAttributes",
+    "kind": "internal",
+    "reason": "V11 keyboard glyph color."
   }
 ]

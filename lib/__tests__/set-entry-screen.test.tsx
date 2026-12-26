@@ -1,6 +1,6 @@
 import { WeightRuler } from '../../components/WeightRuler';
 import { useState } from 'react';
-import { Modal, Switch, TextInput } from 'react-native';
+import { Modal, StyleSheet, Switch, TextInput } from 'react-native';
 import { SetEntrySheet } from '../../components/SetEntrySheet';
 import { AppPicker } from '../../components/AppPicker';
 import { AppButton } from '../../components/AppButton';
@@ -727,3 +727,113 @@ it('keeps an embedded plan entry in the existing modal and cancels through host 
   }
   expect(planHost.current).toBeNull();
 });
+
+it.each([
+  [320, 640],
+  [374, 700],
+  [398, 918],
+])(
+  'restores the selected Raw plan row immediately after keypad at %i × %i',
+  (width, height) => {
+    const dimensions = jest
+      .spyOn(jest.requireActual('react-native'), 'useWindowDimensions')
+      .mockReturnValue({ width, height, scale: 1, fontScale: 1 });
+    const v = render({
+      onScale: jest.fn(),
+      planHost: { current: null },
+      planWarmNumber: 1,
+      set: { id: 'warm', type: 'warmup', weight: '18', reps: '8' },
+    });
+    try {
+      const panel = () =>
+        StyleSheet.flatten(
+          v.root.findAllByProps({
+            testID: 'raw-plan-entry-panel',
+          })[0].props.style,
+        );
+      expect(panel().height).toBe(356);
+      expect(save(v).props.confirmMark).toBe(true);
+      const card = (name: string) =>
+        v.root.findByProps({ testID: 'raw-plan-' + name + '-card' });
+      const weight = card('weight');
+      const reps = card('reps');
+      expect(StyleSheet.flatten(weight.props.style)).toMatchObject({
+        backgroundColor: '#292e1c',
+        borderWidth: 1.5,
+        borderRadius: 14,
+      });
+      expect(StyleSheet.flatten(reps.props.style)).toMatchObject({
+        backgroundColor: '#181917',
+        borderWidth: 1,
+        borderColor: '#484a40',
+      });
+      expect(weight.findByType(WeightRuler)).toBeTruthy();
+      expect(reps.findByType(AppPicker).props.planCard).toBe(true);
+      for (let i = 0; i < 2; i++) {
+        const toggle = button(v, 'Use keypad');
+        expect(toggle.props.accessibilityRole).toBe('button');
+        expect(toggle.props.accessibilityState.expanded).toBe(false);
+        act(() => toggle.props.onPress());
+        const hide = button(v, 'Hide keyboard');
+        expect(hide).toBe(toggle);
+        expect(hide.props.accessibilityState.expanded).toBe(true);
+        expect(panel().height).toBeLessThan(height);
+        act(() => hide.props.onPress());
+        expect(panel().height).toBe(356);
+        const picker = v.root.findByType(AppPicker).props;
+        expect(picker.columns[0][picker.selected[0]]).toBe('8');
+        expect(
+          picker.columns[0].slice(
+            picker.selected[0] - 1,
+            picker.selected[0] + 2,
+          ),
+        ).toEqual(['7', '8', '9']);
+        expect(picker.inline).toBe(true);
+        expect(
+          v.root.findByType(WeightRuler).props.accessibilityValue.text,
+        ).toBe('18');
+      }
+    } finally {
+      act(() => v.unmount());
+      dimensions.mockRestore();
+    }
+  },
+);
+
+it.each([
+  [320, 420, 1, false],
+  [374, 700, 1.6, false],
+  [398, 918, 1, true],
+] as const)(
+  'keeps scrolling available at %i × %i with scale %f and bilateral %s',
+  (width, height, fontScale, both) => {
+    const dimensions = jest
+      .spyOn(jest.requireActual('react-native'), 'useWindowDimensions')
+      .mockReturnValue({ width, height, fontScale, scale: 1 });
+    const v = render({
+      onScale: jest.fn(),
+      planHost: { current: null },
+      planWarmNumber: 1,
+      set: {
+        id: 's',
+        type: 'warmup',
+        weight: '18',
+        reps: '8',
+        ...(both ? { otherSideReps: '7' } : {}),
+      },
+    });
+    try {
+      expect(
+        v.root.findAllByProps({ testID: 'raw-plan-entry-scroll' }).length,
+      ).toBeGreaterThan(0);
+      expect(v.root.findByType(AppPicker).props.columns).toHaveLength(
+        both ? 2 : 1,
+      );
+      expect(button(v, 'Cancel set editing')).toBeDefined();
+      expect(save(v)).toBeDefined();
+    } finally {
+      act(() => v.unmount());
+      dimensions.mockRestore();
+    }
+  },
+);
