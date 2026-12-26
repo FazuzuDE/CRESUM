@@ -1,0 +1,100 @@
+# CRESUM competitive follow-up — approved 2026-12-26
+
+The owner approved these seven additions to the Roadmap on 2026-12-26.
+Extend existing workstreams rather than introducing parallel systems.
+Approval is not evidence of implementation, CI, device acceptance or release.
+
+## P0 — Core quality
+
+### C26-01 — Exercise technique and artwork feedback
+
+Extend [diagnostics and feedback](COMPETITIVE_ROADMAP.md#p0--diagnostics-and-feedback)
+and the existing [Technique guide](EXERCISE_TECHNIQUE.md) and
+[artwork QA](EXERCISE_ASSETS.md). Enable reports on a specific exercise's
+instructions or illustration, with the stable exercise ID and relevant
+section or artwork phase/revision when available. Reuse the optional text,
+attachment, consent and share flow; do not imply confirmed delivery.
+Validate cancellation, offline behavior, localized labels, exact variant
+identity and missing artwork. Reporting must not edit a workout, change an
+exercise ID or bypass biomechanics review.
+
+### C26-02 — Archive integrity and completeness
+
+Extend the existing [local backup](PRODUCT.md#local-file-backup-and-restore--2026-10-15),
+[beta backup gate](COMPETITIVE_ACCEPTANCE_DEC22.md#c20-07--fallback-archive-drill),
+feedback archive and [visual-source archive](VISUAL_STORAGE.md) contracts
+as applicable. Compare the output inventory with the intended source
+inventory, reopen and validate each generated archive, verify content
+checksums or semantic roundtrip as appropriate, and disclose missing
+entries and failures before claiming success. Retain the last verified
+copy on failure. Test incomplete, truncated, duplicate and unreadable
+entries, large archives and write/read interruptions. Keep historical
+missing visual sources explicit; no new archive format or external
+upload is authorized merely by this approval.
+
+## P1 — Program planning
+
+### C26-03 — Reusable training blocks
+
+Extend existing workout templates, program planning and
+[supersets](PRODUCT.md#supersets-in-active-workouts). Support reusable
+ordered planned exercise blocks with their stable identities, set
+prescriptions and supported grouping. Distinguish this from complete
+workout templates and equipment plate-chain templates. Test inserting
+the same block more than once, modifying an instance and preserving
+group ordering. Saved History must not be changed by later template
+edits.
+
+### C26-04 — Temporary and permanent exercise exclusions
+
+Extend [temporary exercise alternatives](PRODUCT.md#temporary-exercise-alternatives)
+and existing equipment compatibility. Allow user-controlled temporary
+and persistent planning exclusions; make them reversible and make
+temporary scope/expiry explicit. Respect them when proposing exercises
+or building future plans. Explain an unavailable alternative instead
+of silently selecting an excluded exercise. Preserve saved sessions and
+stable identities. This is separate from excluding atypical sets from
+analytics.
+
+### C26-05 — Exercise diversity and goal alignment
+
+Extend goal-based starter programs, adaptive planning and the owner's
+2026-12-18 training-balance direction. Use existing muscle, movement,
+goal and equipment metadata to explain coverage, unnecessary
+repetition and fit with selected goals. Respect intentional repetition,
+progression, equipment availability and exercise exclusions. Test
+narrow equipment availability, insufficient data and a user retaining
+an intentionally repetitive program. No automatic rewriting of plans,
+separate balance engine or AI coaching system is approved.
+
+## P2 — Commercial principles
+
+### C26-06 — Non-intrusive subscription
+
+Refine [existing entitlement principles](PRODUCT.md#future-access-monetization-and-rewards).
+Paid functionality must remain additive; do not interrupt workout
+logging, restrict access to existing History or lock export of the
+user's own data. Keep any offers optional, dismissible and clearly
+described. Pricing, paid bundles, trials, billing provider and paywall
+implementation remain unapproved. No change to the free initial
+release or entitlement architecture is implied.
+
+## P3 — Discovery
+
+### C26-07 — Open API and CRESUM ecosystem
+
+Extend integration and
+[external assistant discovery](COMPETITIVE_ROADMAP.md#p3--external-ai-assistants),
+including the previously approved MCP research direction. Assess
+realistic use cases, read/write boundaries, consent, authentication,
+scopes, versioning, abuse limits, privacy, portability and developer
+documentation. Produce a feasibility decision with risks and staged
+options. No public API deployment, new paid service or unrestricted
+third-party data access is approved.
+
+## Delivery gate
+
+Keep the existing Raw V11 sequence and all P0 acceptance gates.
+Use focused implementation slices, existing checks and device acceptance
+where applicable. Do not duplicate tasks or mark these requirements
+implemented until verified.

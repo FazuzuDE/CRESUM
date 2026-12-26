@@ -1,5 +1,16 @@
 # CRESUM Decision Log
 
+## 2026-12-26 — Competitive Roadmap follow-up
+
+The owner explicitly approved seven additions: P0 technique/artwork feedback
+and archive integrity/completeness; P1 reusable training blocks, temporary
+and permanent exercise exclusions, and diversity/goal alignment; P2
+non-intrusive subscription principles; P3 open API/ecosystem research.
+See the [Roadmap](ROADMAP.md#2026-12-26--competitive-follow-up) and
+[acceptance criteria](COMPETITIVE_ACCEPTANCE_DEC26.md). Extend current
+workstreams, preserve existing data and Raw V11 sequencing, and do not
+interpret approval as implementation or device acceptance.
+
 ## 2026-12-26 — Shared popup layout on narrow phones (#625)
 
 The owner extended the Raw set editor's layout principle to other popups.
