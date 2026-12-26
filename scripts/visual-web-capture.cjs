@@ -937,9 +937,17 @@ async function main() {
         const equipment = page
           .getByRole('button', { name: /^Фильтр оборудования/ })
           .last();
-        // Wait for the library transition, then measure both controls in
-        // the same layout pass so motion cannot skew their relative position.
-        await equipment.click({ trial: true });
+        // A trial click can scroll the list while its modal is sliding in.
+        await equipment.waitFor();
+        await page.waitForFunction(() =>
+          document
+            .getAnimations()
+            .every(
+              (animation) =>
+                animation.playState !== 'running' ||
+                animation.effect?.getTiming().iterations === Infinity,
+            ),
+        );
         await equipment.evaluate((button) => {
           // Full-bleed rows must cancel exactly the list's responsive inset.
           for (let el = button.parentElement; el; el = el.parentElement) {
@@ -975,6 +983,11 @@ async function main() {
         await checkPopup(dialog, 'equipment-filter.png');
         await byName(catalog['common.cancel']).click();
         await equipment.waitFor();
+        assert.equal(
+          (await equipment.boundingBox())?.y,
+          right.y,
+          'Opening and closing the picker must preserve the library scroll position',
+        );
         assert.deepEqual(failures, []);
         assert.equal(git('rev-parse', 'HEAD'), commit);
         assert.equal(git('status', '--porcelain', '--untracked-files=no'), '');
