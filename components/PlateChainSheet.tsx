@@ -962,7 +962,10 @@ export function PlateChainSheet({
             <View style={s.handle} />
             <View style={s.bar}>
               <Icon name="layers-outline" size={25} color={colors.primary} />
-              <Text style={[s.heading, face]} accessibilityRole="header">
+              <Text
+                style={[s.heading, face, width < 375 && s.narrowHeading]}
+                accessibilityRole="header"
+              >
                 {guide || overview
                   ? t('stack.weightStep')
                   : page === 'list'
@@ -1497,7 +1500,8 @@ const useStyles = createThemedStyles((c) => ({
     paddingHorizontal: spacing.sm,
   },
   selected: { color: c.primary },
-  heading: { flex: 1, ...typography.title1, color: c.textPrimary },
+  narrowHeading: { ...typography.title2 },
+  heading: { flex: 1, minWidth: 0, ...typography.title1, color: c.textPrimary },
   body: { ...typography.callout, color: c.textPrimary },
   small: { ...typography.footnote, color: c.textSecondary },
   number: {

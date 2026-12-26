@@ -869,6 +869,95 @@ async function main() {
           .getByRole('button', { name: /^1 Разминка 18 .+ × 12$/ })
           .waitFor({ state: 'visible' });
         assert.notEqual(await plan.getAttribute('aria-hidden'), 'true');
+        // Exercise neighboring sheets after the repeatability captures.
+        const checkPopup = async (container, file) => {
+          const box = await container.boundingBox();
+          assert.ok(
+            box &&
+              box.x >= 0 &&
+              box.y >= 0 &&
+              box.x + box.width <= width + 1 &&
+              box.y + box.height <= height + 1,
+            file,
+          );
+          assert.ok(
+            await container.evaluate(
+              (node) => node.scrollWidth <= node.clientWidth + 1,
+            ),
+            file,
+          );
+          await page.screenshot({
+            path: path.join(captureDir, file),
+            animations: 'disabled',
+            scale: 'css',
+          });
+        };
+        await page
+          .getByRole('button', { name: /^1 Разминка 18 .+ × 12$/ })
+          .click();
+        await byName(catalog['stack.pick']).click();
+        const plates = page.getByTestId('plate-chain-sheet');
+        await plates.waitFor();
+        const dismiss = plates.getByRole('button', {
+          name: catalog['library.close'],
+          exact: true,
+        });
+        const dismissBox = await dismiss.boundingBox();
+        assert.ok(
+          dismissBox &&
+            dismissBox.width >= 44 &&
+            dismissBox.x + dismissBox.width <= width - 12,
+          'Plate header must keep the entire close target inside its padding',
+        );
+        await checkPopup(plates, 'plates.png');
+        await dismiss.click();
+        await close.click();
+        const dialog = page.getByTestId('glass-dialog-panel');
+        await page
+          .getByText(catalog['workout.warmupRest'], { exact: true })
+          .click();
+        const rows = await dialog
+          .getByTestId('picker-viewport')
+          .evaluate((node) => {
+            const viewport = node.getBoundingClientRect();
+            return [...node.querySelectorAll('*')]
+              .filter((el) => {
+                if (el.children.length || !el.textContent) return false;
+                const box = el.getBoundingClientRect();
+                const center = box.y + box.height / 2;
+                return center > viewport.top && center < viewport.bottom;
+              })
+              .map((el) => el.textContent);
+          });
+        assert.deepEqual(rows, ['01:15', '01:30', '01:45']);
+        await checkPopup(dialog, 'rest.png');
+        await byName(catalog['common.cancel']).click();
+        await byName(catalog['setPlan.choose']).click();
+        await byName(catalog['setPlan.add']).click();
+        const equipment = page
+          .getByRole('button', { name: /^Фильтр оборудования/ })
+          .last();
+        const muscle = page
+          .getByRole('button', { name: /^Фильтр мышц/ })
+          .last();
+        await equipment.waitFor();
+        const left = await muscle.boundingBox(),
+          right = await equipment.boundingBox();
+        assert.ok(
+          left &&
+            right &&
+            left.y === right.y &&
+            left.height >= 44 &&
+            right.height >= 44 &&
+            left.x >= 0 &&
+            left.x + left.width <= right.x &&
+            right.x + right.width <= width,
+          'Keep both filters on the same row',
+        );
+        await equipment.click();
+        await checkPopup(dialog, 'equipment-filter.png');
+        await byName(catalog['common.cancel']).click();
+        await equipment.waitFor();
         assert.deepEqual(failures, []);
         assert.equal(git('rev-parse', 'HEAD'), commit);
         assert.equal(git('status', '--porcelain', '--untracked-files=no'), '');
