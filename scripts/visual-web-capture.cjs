@@ -592,12 +592,70 @@ async function main() {
           );
           return boxes;
         }
+        // A stable screenshot alone can miss a missing card or detached heading.
+        const cards = [];
+        for (const [id, label, fill, border] of [
+          ['weight', 'Вес, кг', 'rgb(41, 46, 28)', 'rgb(217, 252, 83)'],
+          ['reps', 'Повторы', 'rgb(24, 25, 23)', 'rgb(72, 74, 64)'],
+        ]) {
+          const card = page.getByTestId('raw-plan-' + id + '-card');
+          const box = await card.boundingBox();
+          const style = await card.evaluate((node) => {
+            const css = getComputedStyle(node);
+            return [css.backgroundColor, css.borderTopColor, css.borderRadius];
+          });
+          assert.deepEqual(style, [fill, border, '14px']);
+          assert.ok(box && box.y === height - 264 && box.height === 116);
+          const title = await card
+            .getByText(label, { exact: true })
+            .boundingBox();
+          const icon = await card.locator('svg').boundingBox();
+          assert.ok(
+            title &&
+              icon &&
+              title.y > box.y &&
+              icon.y > box.y &&
+              icon.x >= box.x &&
+              icon.x + icon.width <= title.x &&
+              title.x + title.width <= box.x + box.width,
+          );
+          cards.push({ id, box, title, icon, style });
+        }
+        assert.equal(cards[0].box.width, cards[1].box.width);
+        assert.equal(cards[1].box.x - cards[0].box.x - cards[0].box.width, 10);
         const controls = await checkLayout();
+        const checkFooter = async () => {
+          const link = await byName(catalog['stack.pick']).boundingBox();
+          const action = await save.boundingBox();
+          assert.ok(
+            link &&
+              action &&
+              link.height >= 44 &&
+              action.height >= 56 &&
+              link.y + link.height <= action.y &&
+              action.y + action.height <= height,
+          );
+          assert.ok(
+            await byName(catalog['stack.pick']).evaluate((node) => {
+              const box = node.getBoundingClientRect();
+              return node.contains(
+                document.elementFromPoint(
+                  box.x + box.width / 2,
+                  box.bottom - 2,
+                ),
+              );
+            }),
+            'Plate action clipped at bottom',
+          );
+        };
+        await checkFooter();
+
         const visits = [];
         async function roundTrip(expected, edit, file) {
           await verifyIcon(keyboardMode, false);
           await keyboardMode.click();
           await verifyIcon(hide, true);
+          await checkFooter();
           if (edit) {
             await byName(repsLabel).click();
             for (const digit of String(expected)) await byName(digit).click();
@@ -657,6 +715,7 @@ async function main() {
         for (const count of [1, 12, 99, 100, 8]) await roundTrip(count, true);
         const geometry = {
           controls,
+          cards,
           visits,
           before: geometryBefore,
           after: geometryAfter,

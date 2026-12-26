@@ -1,5 +1,11 @@
 # CRESUM Decision Log
 
+## 2026-12-26 — Restore V11 07 card styling (#621)
+
+Owner requested the original [plan entry card treatment](DESIGN_SYSTEM.md)
+around the later ruler and wheel. The owner reviews the candidate against
+the gallery image before integration. Repeatability alone cannot approve it.
+
 ## 2026-12-26 — Raw V11 phone widths (#621)
 
 Keep the same compact plan editor composition on narrow phones. Adapt

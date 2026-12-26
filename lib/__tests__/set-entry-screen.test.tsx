@@ -753,6 +753,22 @@ it.each([
         );
       expect(panel().height).toBe(356);
       expect(save(v).props.confirmMark).toBe(true);
+      const card = (name: string) =>
+        v.root.findByProps({ testID: 'raw-plan-' + name + '-card' });
+      const weight = card('weight');
+      const reps = card('reps');
+      expect(StyleSheet.flatten(weight.props.style)).toMatchObject({
+        backgroundColor: '#292e1c',
+        borderWidth: 1.5,
+        borderRadius: 14,
+      });
+      expect(StyleSheet.flatten(reps.props.style)).toMatchObject({
+        backgroundColor: '#181917',
+        borderWidth: 1,
+        borderColor: '#484a40',
+      });
+      expect(weight.findByType(WeightRuler)).toBeTruthy();
+      expect(reps.findByType(AppPicker).props.planCard).toBe(true);
       for (let i = 0; i < 2; i++) {
         const toggle = button(v, 'Use keypad');
         expect(toggle.props.accessibilityRole).toBe('button');

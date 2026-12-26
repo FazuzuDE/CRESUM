@@ -4,14 +4,16 @@ import Svg, { Path } from 'react-native-svg';
 export function KeyboardGlyph({
   hide,
   color,
+  size = 24,
 }: {
   hide: boolean;
   color: string;
+  size?: number;
 }) {
   return (
     <Svg
-      width={24}
-      height={24}
+      width={size}
+      height={size}
       viewBox="0 0 24 24"
       accessible={false}
       aria-hidden
@@ -24,7 +26,7 @@ export function KeyboardGlyph({
         }
         fill="none"
         stroke={color}
-        strokeWidth={1.75}
+        strokeWidth={(1.75 * 24) / size}
         strokeLinecap="round"
         strokeLinejoin="round"
       />

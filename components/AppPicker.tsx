@@ -24,9 +24,12 @@ import { requireNativeView, requireOptionalNativeModule } from 'expo';
 import * as Haptics from 'expo-haptics';
 import { spacing, typography } from '@/lib/theme';
 import { useLocalization } from './LocalizationProvider';
+import { entryCard } from './RawEntryCard';
+import { useRawFace } from './RawPerformance';
 import { useWheelClick } from './useWheelClick';
 
 type Props = {
+  planCard?: boolean;
   flexible?: boolean;
   emphasized?: boolean;
   inline?: boolean;
@@ -44,6 +47,7 @@ type NativeProps = Omit<
   | 'onInteractionChange'
   | 'cyclic'
   | 'audible'
+  | 'planCard'
   | 'inline'
   | 'emphasized'
 > &
@@ -68,6 +72,7 @@ export function AppPicker({
   labels,
   onChange,
   onInteractionChange,
+  planCard = false,
   flexible = false,
   emphasized = false,
   inline = false,
@@ -82,14 +87,16 @@ export function AppPicker({
     refreshSelection();
   };
   const { fontScale } = useWindowDimensions();
-  const height = Math.max(
-    44,
-    Math.ceil(
-      (emphasized ? typography.statistic : typography.title2).lineHeight *
-        fontScale +
-        spacing.sm,
-    ),
-  );
+  const height = planCard
+    ? 44
+    : Math.max(
+        44,
+        Math.ceil(
+          (emphasized ? typography.statistic : typography.title2).lineHeight *
+            fontScale +
+            spacing.sm,
+        ),
+      );
   const rowsHeight = height * (emphasized ? 3 : 5);
   const viewport = flexible
     ? Math.max(height, available ?? rowsHeight)
@@ -125,6 +132,7 @@ export function AppPicker({
             options={options}
             inline={inline && !cyclic}
             cyclic={cyclic}
+            planCard={planCard}
             emphasized={emphasized}
             audible={audible}
             selected={selected[component] ?? 0}
@@ -143,6 +151,7 @@ export function AppPicker({
         style={[
           s.selectionLines,
           emphasized && s.accentLines,
+          planCard && s.cardLines,
           { height, marginTop: -height / 2 },
         ]}
       />
@@ -152,6 +161,7 @@ export function AppPicker({
 function WheelColumn({
   options,
   inline,
+  planCard,
   emphasized,
   cyclic,
   audible,
@@ -164,6 +174,7 @@ function WheelColumn({
   onInteractionChange,
 }: {
   options: string[];
+  planCard: boolean;
   inline: boolean;
   emphasized: boolean;
   cyclic: boolean;
@@ -178,6 +189,7 @@ function WheelColumn({
 }) {
   const s = useStyles();
   const { t } = useLocalization();
+  const face = useRawFace(planCard);
   // Keep a large virtualized runway in both directions, then silently move back
   // to its middle when scrolling stops. Only logical option indices escape.
   const looping = cyclic && options.length > 1;
@@ -402,6 +414,15 @@ function WheelColumn({
       outputRange: [58, 22, 0, -22, -58].map((angle) => `${angle}deg`),
       extrapolate: 'clamp',
     });
+    // Keep 44pt snap intervals. Bring only the painted neighboring
+    // numbers toward the center so the short V11 card shows both in full.
+    const inset = planCard
+      ? scrollOffset.interpolate({
+          inputRange,
+          outputRange: [-12, -12, 0, 12, 12],
+          extrapolate: 'clamp',
+        })
+      : 0;
     const opacity = scrollOffset.interpolate({
       inputRange,
       outputRange: [0.14, 0.58, 1, 0.58, 0.14],
@@ -428,9 +449,17 @@ function WheelColumn({
           style={[
             s.text,
             emphasized && index % options.length === selected && s.emphasized,
+            planCard &&
+              (index % options.length === selected
+                ? [entryCard.number, face, s.cardNumber]
+                : s.neighbor),
             {
               opacity,
-              transform: [{ perspective: 480 }, { rotateX: tilt }],
+              transform: [
+                { translateY: inset },
+                { perspective: 480 },
+                { rotateX: tilt },
+              ],
             },
           ]}
         >
@@ -479,6 +508,13 @@ const useStyles = createThemedStyles((colors) => ({
     overflow: 'hidden',
   },
   nativePicker: { flex: 1, alignSelf: 'stretch' },
+  cardNumber: { color: colors.textPrimary },
+  neighbor: { ...typography.subheadline },
+  cardLines: {
+    borderColor: colors.separator,
+    left: spacing.xs,
+    right: spacing.xs,
+  },
   accentLines: { borderColor: colors.primary },
   emphasized: { ...typography.statistic, color: colors.primary },
   selectionLines: {

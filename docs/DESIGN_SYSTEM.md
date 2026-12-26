@@ -1,5 +1,16 @@
 # CRESUM Design System v1.0
 
+## 2026-12-26 — Raw plan entry cards (#621)
+
+Keep the [V11 07](handoff/raw-v2-gallery/v11-07-edit-set.jpg) pair of
+rounded cards with the weight and repetitions symbols and localized labels
+inside. Use the original prototype's olive active surface and lime outline,
+dark neutral repetitions card, Oswald values, stack link and separator.
+Keep the outlined keyboard and checked Save in the bottom row. The original
+stepper artwork documents the styling. The later horizontal ruler, separate
+wheel with neighboring repetitions and reversible keypad govern input.
+Keep the type action and cancel target accessible in the header.
+
 ## 2026-12-25 — Raw V11 weight ruler
 
 Use the [V11 ruler](../prototypes/sets-v11/index.html) in the shared plate

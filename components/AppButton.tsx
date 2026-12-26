@@ -88,6 +88,7 @@ export function AppButton({
             borderRadius: 10,
           },
 
+        confirmMark && palette === 'raw' && s.planSave,
         prominent && { minHeight: 62 },
         secondary && s.secondary,
         outlined && s.outlined,
@@ -188,6 +189,7 @@ export function AppButton({
   );
 }
 const useStyles = createThemedStyles((colors) => ({
+  planSave: { paddingHorizontal: spacing.md, borderRadius: spacing.sm },
   paired: { flex: 1, minWidth: 0, paddingHorizontal: spacing.xs },
   button: {
     minHeight: 56,

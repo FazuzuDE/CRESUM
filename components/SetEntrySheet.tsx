@@ -43,6 +43,12 @@ import Animated, {
   withSpring,
 } from 'react-native-reanimated';
 import { scheduleOnRN } from 'react-native-worklets';
+import {
+  entryCard,
+  EntryBackdrop,
+  EntryCaption,
+  EntrySymbol,
+} from './RawEntryCard';
 import { KeyboardGlyph } from './KeyboardGlyph';
 import { RawSetKeypad } from './RawSetKeypad';
 import * as Haptics from 'expo-haptics';
@@ -226,6 +232,7 @@ export function SetEntrySheet({
     planRuler && !bilateral && fontScale <= 1.2 && height >= 600;
   const scrollPlan =
     planRuler && (!compactPlan || (showPlanDetails && height < 700));
+  const cards = compactPlan && !showPlanDetails;
   const narrowPlan = compactPlan && width < 375;
   const showDetails = !compactPlan || showPlanDetails;
   const compactFace = useRawFace(compactPlan);
@@ -501,6 +508,7 @@ export function SetEntrySheet({
     !calculatorOpen &&
     !confirmation &&
     !quickTargets;
+  const keypadHeight = Math.min(508, Math.max(474, height - 166));
   const panelStyle = [
     s.container,
     rawRuler && s.rawContainer,
@@ -510,7 +518,11 @@ export function SetEntrySheet({
           s.compactPlanPanel,
           mode === 'wheel'
             ? s.compactRulerPanel
-            : { height: Math.min(508, Math.max(474, height - 166)) },
+            : {
+                height: keypadHeight,
+                // Body needs 458pt for all four digit rows and the plate action.
+                paddingBottom: Math.min(36, keypadHeight - 458),
+              },
           narrowPlan && s.narrowPlan,
         ]
       : s.expandedContainer,
@@ -568,6 +580,7 @@ export function SetEntrySheet({
   );
   const panelChildren = (
     <>
+      {cards ? <EntryBackdrop /> : null}
       {compactPlan ? (
         <GestureDetector gesture={planPan}>
           <View collapsable={false} style={s.planHandleArea}>
@@ -632,28 +645,48 @@ export function SetEntrySheet({
         style={[
           s.fields,
           rawRuler && (mode === 'wheel' ? s.rawFields : s.padFields),
+          cards && mode === 'wheel' && s.planFields,
         ]}
       >
-        <View style={s.labels}>
-          {labels.map((l) => (
-            <Text key={l} style={s.label}>
-              {l}
-            </Text>
-          ))}
-        </View>
+        {!cards ? (
+          <View style={s.labels}>
+            {labels.map((l) => (
+              <Text key={l} style={s.label}>
+                {l}
+              </Text>
+            ))}
+          </View>
+        ) : null}
         {mode === 'wheel' ? (
           <View
-            style={[s.wheel, rawRuler && s.rawRow]}
+            style={[s.wheel, rawRuler && s.rawRow, cards && entryCard.row]}
             pointerEvents={busy ? 'none' : 'auto'}
             accessibilityElementsHidden={busy}
             importantForAccessibility={busy ? 'no-hide-descendants' : 'auto'}
           >
             {rawRuler ? (
-              <View style={s.rawWeight}>
-                <Text numberOfLines={1} adjustsFontSizeToFit style={s.rawValue}>
+              <View
+                testID={cards ? 'raw-plan-weight-card' : undefined}
+                style={[
+                  s.rawWeight,
+                  cards && entryCard.surface,
+                  cards && entryCard.active,
+                  cards && { borderColor: colors.primary },
+                ]}
+              >
+                {cards ? <EntryCaption weight active /> : null}
+                <Text
+                  numberOfLines={1}
+                  adjustsFontSizeToFit
+                  style={[
+                    s.rawValue,
+                    cards && [entryCard.number, compactFace, s.cardValue],
+                  ]}
+                >
                   {weightLabel}
                 </Text>
                 <WeightRuler
+                  planCard={cards}
                   position={selected[0]}
                   values={displayColumns[0]}
                   minimum={0}
@@ -671,11 +704,20 @@ export function SetEntrySheet({
               </View>
             ) : null}
             <View
+              testID={cards ? 'raw-plan-reps-card' : undefined}
               style={
-                rawRuler ? [s.repPicker, { flex: keys.length - 1 }] : s.wheel
+                rawRuler
+                  ? [
+                      s.repPicker,
+                      { flex: keys.length - 1 },
+                      cards && entryCard.surface,
+                    ]
+                  : s.wheel
               }
             >
+              {cards ? <EntryCaption weight={false} active={false} /> : null}
               <AppPicker
+                planCard={cards}
                 flexible
                 // Mount the bounded repetitions with their initial offset on
                 // keypad return, including the narrow plan layout.
@@ -693,6 +735,7 @@ export function SetEntrySheet({
           </View>
         ) : rawRuler ? (
           <RawSetKeypad
+            planCards={cards}
             draft={draft}
             fields={keys}
             labels={labels}
@@ -739,15 +782,23 @@ export function SetEntrySheet({
             <Pressable
               accessibilityRole="button"
               accessibilityLabel={t('stack.pick')}
-              style={s.planPlateLink}
+              style={[s.planPlateLink, cards && s.cardPlateLink]}
               disabled={locked}
               onPress={() => {
                 Keyboard.dismiss();
                 setStackOpen(true);
               }}
             >
-              <Icon name="layers-outline" color={colors.primary} size={22} />
-              <Text style={[s.link, s.planPlateName]}>{t('stack.pick')}</Text>
+              <EntrySymbol name="stack" color={colors.primary} />
+              <Text
+                style={[
+                  s.link,
+                  s.planPlateName,
+                  cards && typography.subheadline,
+                ]}
+              >
+                {t('stack.pick')}
+              </Text>
               <Icon name="chevron-forward" color={colors.primary} size={22} />
             </Pressable>
           ) : (
@@ -960,7 +1011,7 @@ export function SetEntrySheet({
           }}
         />
       ) : null}
-      <View style={rawRuler ? s.actions : undefined}>
+      <View style={rawRuler ? [s.actions, cards && s.cardActions] : undefined}>
         {compactPlan ? (
           <Pressable
             accessibilityRole="button"
@@ -975,12 +1026,13 @@ export function SetEntrySheet({
               disabled: locked,
             }}
             aria-expanded={mode === 'keypad'}
-            style={s.planKeypad}
+            style={[s.planKeypad, mode === 'keypad' && s.planKeypadOn]}
             onPress={() => switchMode(mode === 'wheel' ? 'keypad' : 'wheel')}
           >
             <KeyboardGlyph
+              size={32}
               hide={mode === 'keypad'}
-              color={colors.textPrimary}
+              color={mode === 'keypad' ? colors.background : '#c6c7c1'}
             />
           </Pressable>
         ) : null}
@@ -1148,17 +1200,33 @@ const useStyles = createThemedStyles((colors) => ({
     flexGrow: 0,
     flexShrink: 0,
     flexBasis: 'auto',
-    paddingTop: spacing.xs,
-    gap: spacing.xs,
+    paddingTop: 7,
+    paddingHorizontal: 18,
+    paddingBottom: 36,
+    borderTopWidth: 1,
+    borderColor: '#44463d',
+    borderTopLeftRadius: radius.xxl,
+    borderTopRightRadius: radius.xxl,
+    overflow: 'hidden',
+    gap: 0,
+    justifyContent: 'flex-start',
   },
   // The reference leaves 356 points below the plan. Tighten only the
   // gaps around the controls, keeping the wheel and touch targets intact.
   compactRulerPanel: {
     height: 356,
-    paddingTop: spacing.xxs,
-    gap: spacing.xxs,
   },
-  narrowPlan: { paddingHorizontal: spacing.xs },
+  narrowPlan: { paddingHorizontal: spacing.sm },
+  // Place the top edge at V11's y=654 on a 918pt screen. The extra 12pt
+  // below the original cards keep both neighboring wheel values visible.
+  planFields: { marginTop: spacing.md, minHeight: 116, maxHeight: 116 },
+  cardActions: { marginTop: spacing.sm, gap: 11 },
+  cardPlateLink: {
+    borderBottomWidth: 1,
+    borderBottomColor: colors.separator,
+    gap: spacing.xs,
+  },
+  cardValue: { position: 'absolute', top: '50%', marginTop: -8, width: '100%' },
   scrollPlan: { flexGrow: 1, gap: spacing.sm },
   expandedContainer: { flex: 1 },
   planHandleArea: {
@@ -1167,12 +1235,18 @@ const useStyles = createThemedStyles((colors) => ({
     justifyContent: 'center',
   },
   planHandle: {
-    width: 40,
+    width: 42,
     height: 5,
     borderRadius: radius.pill,
-    backgroundColor: colors.textSecondary,
+    backgroundColor: '#787974',
   },
-  compactTitleRow: { minHeight: 44, flexShrink: 0 },
+  compactTitleRow: {
+    minHeight: 44,
+    flexShrink: 0,
+    marginTop: spacing.xs,
+    marginBottom: 0,
+    marginEnd: -6,
+  },
   planIcon: {
     minWidth: 44,
     minHeight: 44,
@@ -1187,12 +1261,18 @@ const useStyles = createThemedStyles((colors) => ({
   },
   planPlateName: { flex: 1 },
   planKeypad: {
-    width: 56,
+    width: 57,
     minHeight: 56,
-    borderRadius: radius.md,
-    backgroundColor: colors.surfaceSubtle,
+    borderRadius: 12,
+    backgroundColor: '#30312c',
+    borderColor: '#52544b',
+    borderWidth: 1,
     alignItems: 'center',
     justifyContent: 'center',
+  },
+  planKeypadOn: {
+    backgroundColor: colors.primary,
+    borderColor: colors.primary,
   },
   confirmation: { padding: spacing.lg, gap: spacing.md },
   root: { flex: 1, backgroundColor: colors.surface },
@@ -1212,7 +1292,12 @@ const useStyles = createThemedStyles((colors) => ({
     gap: spacing.sm,
   },
   title: { ...typography.title2, color: colors.textPrimary, flex: 1 },
-  compactTitle: { ...typography.title1 },
+  compactTitle: {
+    ...typography.title1,
+    fontSize: 29,
+    lineHeight: 39,
+    letterSpacing: -0.8,
+  },
   cancel: { minHeight: 44, justifyContent: 'center', flexShrink: 1 },
   link: { ...typography.body, color: colors.primary, maxWidth: '100%' },
   previous: { ...typography.subheadline, color: colors.textSecondary },

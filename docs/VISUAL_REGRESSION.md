@@ -104,6 +104,18 @@ fits beneath the plan header and above the editor; verify the actual blur
 layer covers the underlying plan without accepting a change in ruler, wheel,
 or cancellation behavior.
 
+### V11 07 card review (Issue #621)
+
+Compare the unmodified gallery JPEG and both actual Raw RU captures at
+18 kg × 8. Verify both field surfaces, in-card symbols and localized labels,
+the selected digits, horizontal ruler and visible 7/8/9 wheel, plate action,
+separator, keyboard toggle and checked Save. Keep the 398 × 918 footer at
+y=826 with a 36 px bottom inset. Check the full plate action in both input
+modes, including 320 × 640. Keep the three sizes and all interaction and
+drift checks below. Report the extra height required by the wheel relative
+to the original stepper cards, any remaining deviations and the source SHA
+on the draft PR. Only the owner accepts the visual comparison.
+
 ### Compact height and narrow returns (Issue #621)
 
 Run the same exercise through two fresh contexts per size at 398 × 918,
