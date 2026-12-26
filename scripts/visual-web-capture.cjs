@@ -937,12 +937,16 @@ async function main() {
         const equipment = page
           .getByRole('button', { name: /^Фильтр оборудования/ })
           .last();
-        const muscle = page
-          .getByRole('button', { name: /^Фильтр мышц/ })
-          .last();
-        await equipment.waitFor();
-        const left = await muscle.boundingBox(),
-          right = await equipment.boundingBox();
+        // Wait for the library transition, then measure both controls in
+        // the same layout pass so motion cannot skew their relative position.
+        await equipment.click({ trial: true });
+        const [left, right] = await page
+          .getByRole('button', { name: /^Фильтр (мышц|оборудования):/ })
+          .evaluateAll((nodes) =>
+            nodes
+              .map((node) => node.getBoundingClientRect().toJSON())
+              .sort((a, b) => a.x - b.x),
+          );
         assert.ok(
           left &&
             right &&
@@ -952,7 +956,8 @@ async function main() {
             left.x >= 0 &&
             left.x + left.width <= right.x &&
             right.x + right.width <= width,
-          'Keep both filters on the same row',
+          'Keep both filters on the same row: ' +
+            JSON.stringify({ left, right }),
         );
         await equipment.click();
         await checkPopup(dialog, 'equipment-filter.png');
