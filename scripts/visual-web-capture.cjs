@@ -940,6 +940,18 @@ async function main() {
         // Wait for the library transition, then measure both controls in
         // the same layout pass so motion cannot skew their relative position.
         await equipment.click({ trial: true });
+        await equipment.evaluate((button) => {
+          // Full-bleed rows must cancel exactly the list's responsive inset.
+          for (let el = button.parentElement; el; el = el.parentElement) {
+            if (
+              el.clientWidth === innerWidth &&
+              el.scrollWidth > el.clientWidth
+            )
+              throw Error(
+                `Library overflows horizontally: ${el.scrollWidth} > ${el.clientWidth}`,
+              );
+          }
+        });
         const [left, right] = await page
           .getByRole('button', { name: /^Фильтр (мышц|оборудования):/ })
           .evaluateAll((nodes) =>

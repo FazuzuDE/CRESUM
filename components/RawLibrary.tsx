@@ -358,6 +358,7 @@ export function RawLibraryRow({
     face = useRawFace(true);
   const { width, fontScale } = useWindowDimensions();
   const narrow = width / fontScale < 370;
+  const inset = popupInset(width);
   const compact = locale === 'ru' ? compactLibraryLabels : undefined;
   const muscle = exercise.primaryMuscles[0];
   const size = Math.round(
@@ -365,7 +366,7 @@ export function RawLibraryRow({
       action ? 120 : filtered ? 125 : 117,
       Math.max(
         76,
-        (Math.min(width, 560) - 2 * popupInset(width)) *
+        (Math.min(width, 560) - 2 * inset) *
           (narrow ? 0.29 : filtered ? 0.345 : 0.33),
       ),
     ),
@@ -454,7 +455,11 @@ export function RawLibraryRow({
       <View
         style={[
           s.row,
-          { minHeight: action ? 140 : filtered ? 164 : 123 },
+          {
+            minHeight: action ? 140 : filtered ? 164 : 123,
+            marginHorizontal: -inset,
+            paddingHorizontal: inset,
+          },
           selected && s.selected,
         ]}
       >
@@ -610,8 +615,6 @@ const styles = createThemedStyles((c) => ({
     flexShrink: 1,
   },
   row: {
-    marginHorizontal: -spacing.md,
-    paddingHorizontal: spacing.md,
     flexDirection: 'row',
     alignItems: 'center',
     gap: 14,
