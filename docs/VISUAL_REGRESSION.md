@@ -104,6 +104,17 @@ fits beneath the plan header and above the editor; verify the actual blur
 layer covers the underlying plan without accepting a change in ruler, wheel,
 or cancellation behavior.
 
+### Direct workout entry (Issue #633)
+
+Test direct workout entry independently of the plan. Use a completed
+synthetic squat set followed by an empty weight and six repetitions.
+Open the second set from its weight, enter 35, return to the ruler, check
+options and cancel. Reopen from repetitions and save. Verify both the
+unchanged draft after cancel and the saved 35 × 6 on the workout screen.
+Review active-set.png, active-keypad.png, active-ruler.png and
+active-options.png at each phone size. On iOS verify that the compact
+editor opens over the workout and respects Reduce Transparency.
+
 ### V11 07 card review (Issue #621)
 
 Compare the unmodified gallery JPEG and both actual Raw RU captures at

@@ -1,5 +1,15 @@
 # CRESUM Design System v1.0
 
+## 2026-12-26 — Raw set entry from an active workout (#633)
+
+Opening a standard strength set from its weight or repetitions in an active
+workout uses the same compact V11 editor as opening it from the plan.
+Keep the workout visible behind the panel. Show the previous-set copy,
+calculator, quick text entry and batch actions in the expanded options when
+applicable. Preserve the current draft when toggling options or the keypad.
+Keep existing drop sets and failure markers visible on opening. Retain the
+expanded layout for bilateral sets, short screens and larger text.
+
 ## 2026-12-26 — Responsive popups (#625)
 
 Preserve the reference layout, control order and visual hierarchy on phones

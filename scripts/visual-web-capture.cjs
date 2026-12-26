@@ -1256,7 +1256,10 @@ async function main() {
         await hide.click();
         await verifyIcon(keyboardMode, false);
         assert.equal(await ruler.getAttribute('aria-valuetext'), '35');
+        assert.ok(await save.isEnabled());
+        await checkPopup(panel, 'active-ruler.png');
         await details.click();
+        await checkPopup(panel, 'active-options.png');
         for (const key of [
           'entry.copyPrevious',
           'plates.title',
@@ -1277,7 +1280,6 @@ async function main() {
         await save.click();
         await panel.waitFor({ state: 'hidden' });
         assert.deepEqual(await activeValues.allInnerTexts(), ['35', '6']);
-
         assert.deepEqual(failures, []);
         assert.equal(git('rev-parse', 'HEAD'), commit);
         assert.equal(git('status', '--porcelain', '--untracked-files=no'), '');
