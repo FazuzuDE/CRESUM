@@ -32,6 +32,19 @@ repetition wheel and the marked Save action. Toggle the inline keypad using
 the keyboard and its existing crossed-out variant. The owner reviews the
 three rendered sizes before integration. See [visual QA](VISUAL_REGRESSION.md).
 
+## 2026-12-26 — Remaining competitive Roadmap follow-up (14 and 24 December)
+
+The owner explicitly approved fourteen additional requirements: P0 guided
+transfer and transparent synchronization; P1 duplicate merge, temporary
+environment adaptation, per-equipment units, load precision, catalog
+requests, compact matrix, batch editing and widget personalization; P2
+exchange completeness, HYROX and autonomous watches; P3 photo-import
+feasibility. See the [Roadmap](ROADMAP.md#competitive-follow-up--reports-14-and-24-december-approved-2026-12-26)
+and [acceptance checklist](COMPETITIVE_ACCEPTANCE_DEC14_DEC24.md).
+Extend existing workstreams, preserve original data and approved V11
+designs, and distinguish approval from implementation and device
+acceptance. This is separate from the seven-item Dec 26 package.
+
 ## 2026-12-25 — Visual fidelity as a pre-merge requirement
 
 The owner approved mandatory visual comparison before merging UI changes.
@@ -189,6 +202,18 @@ active-set panel as the focus reference. Retain the regular navigation and
 all workout operations. The two views share the same workout, set validation
 and rest deadlines. No dependency, storage schema or history migration.
 Native visual acceptance remains pending.
+
+## 2026-12-18 — Competitive Roadmap follow-up
+
+The owner explicitly approved eight additions: P0 history/notes/search/CSV
+load testing and before/after redesign usability and speed comparison;
+P1 program pause/vacation/return, Mobility & Stretching, training balance,
+and optional first-28-days consistency support; P2 photo widget after the
+private photo diary; P3 MCP research for ChatGPT and Claude.
+See [Roadmap](ROADMAP.md#2026-12-18--competitive-follow-up) and
+[acceptance criteria](COMPETITIVE_ACCEPTANCE_DEC18.md). These extend
+existing workstreams without duplicating implementation or claiming
+device acceptance. December 26 synchronization remains separate.
 
 ## 2026-12-18 — Dashboard performance and mockup fidelity
 

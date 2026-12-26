@@ -21,6 +21,20 @@ competitor reports. Keep Raw V11 sequencing and implement the additional
 acceptance criteria in their existing workstreams. See the [priority and
 acceptance checklist](COMPETITIVE_ACCEPTANCE_DEC22.md). Approved is not shipped.
 
+## Competitive follow-up — reports 14 and 24 December, approved 2026-12-26
+
+The owner approved all fourteen remaining proposals:
+
+- P0: guided data transfer; transparent sync status.
+- P1: reversible History duplicate merge; temporary environment adaptation; per-equipment kg/lb; equipment load precision; exercise/equipment requests; compact training matrix; batch editing; expanded widget personalization.
+- P2: exchange-field completeness; HYROX training support; autonomous Apple Watch and Wear OS.
+- P3: photo-based workout import feasibility.
+
+See the [acceptance checklist](COMPETITIVE_ACCEPTANCE_DEC14_DEC24.md).
+Extend existing portability, planning, equipment, widget, integration and
+feedback workstreams, including the Dec 18, Dec 20/22 and Dec 26
+requirements. Approval is not evidence of implementation or release.
+
 ## 2026-12-21 — Raw V11 precision steps and plate views
 
 Continue #583 with the precise fixed step, illustrated examples, both
@@ -61,6 +75,19 @@ settings, repeated deltas, exact entry, RTL, narrow phones, haptics, and
 swipe dismissal on iOS and Android. The follow-up slices through #583
 cover the standalone editor, equipment list gestures, cyclic ranges,
 extra load and multiple templates.
+
+## 2026-12-18 — Competitive follow-up
+
+The owner approved eight additions to existing workstreams:
+
+- P0: workload coverage for history, notes, search and CSV; comparable usability and speed checks before and after redesign.
+- P1: program pause, vacation and return; Mobility & Stretching library; training balance analysis; optional support for consistency in the first 28 days.
+- P2: private photo widget after private photo diary implementation and acceptance.
+- P3: MCP research for ChatGPT and Claude, not deployment.
+
+See the [acceptance checklist](COMPETITIVE_ACCEPTANCE_DEC18.md).
+Extend existing workstreams and preserve the Raw V2 sequence. Approval
+does not imply implementation or physical-device acceptance.
 
 ## 2026-12-18 — Raw Performance V2 follow-up sequence
 
