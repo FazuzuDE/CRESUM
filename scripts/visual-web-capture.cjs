@@ -1248,6 +1248,9 @@ async function main() {
         assert.equal(await details.getAttribute('aria-expanded'), 'false');
         assert.equal(await byName(catalog['entry.applyIncomplete']).count(), 0);
         await verifyIcon(keyboardMode, false);
+        const idleWeight = panel.getByTestId('raw-direct-weight-value');
+        await idleWeight.waitFor();
+        assert.equal(await ruler.count(), 0, 'No ruler before touch');
         await checkPopup(panel, 'active-set.png');
         await keyboardMode.click();
         await verifyIcon(hide, true);
@@ -1255,6 +1258,12 @@ async function main() {
         await checkPopup(panel, 'active-keypad.png');
         await hide.click();
         await verifyIcon(keyboardMode, false);
+        await idleWeight.waitFor();
+        assert.equal(await idleWeight.innerText(), '35');
+        assert.equal(await ruler.count(), 0, 'Keypad return is idle');
+        await checkPopup(panel, 'active-value.png');
+        await idleWeight.click();
+        await ruler.waitFor();
         assert.equal(await ruler.getAttribute('aria-valuetext'), '35');
         assert.equal(
           await ruler.getByText('35', { exact: true }).count(),
@@ -1263,6 +1272,24 @@ async function main() {
         );
         assert.ok(await save.isEnabled());
         await checkPopup(panel, 'active-ruler.png');
+        const liveRulerBox = await ruler.boundingBox();
+        assert.ok(liveRulerBox && liveRulerBox.height >= 44);
+        const cx = liveRulerBox.x + liveRulerBox.width / 2;
+        const cy = liveRulerBox.y + liveRulerBox.height / 2;
+        await page.mouse.move(cx, cy);
+        await page.mouse.down();
+        await page.mouse.move(cx - 20, cy, { steps: 4 });
+        await page.mouse.up();
+        await idleWeight.waitFor();
+        assert.equal(await idleWeight.innerText(), '37,5');
+        assert.equal(await ruler.count(), 0, 'Ruler hides after settlement');
+        await panel
+          .getByRole('button', {
+            name: catalog['entry.decreaseWeight'],
+            exact: true,
+          })
+          .click();
+        assert.equal(await idleWeight.innerText(), '35');
         await details.click();
         const liveWheel = panel.getByRole('slider', {
           name: repsLabel,
@@ -1292,6 +1319,9 @@ async function main() {
             .waitFor({ timeout: 4000 });
         }
         await details.click();
+        await idleWeight.waitFor();
+        assert.equal(await idleWeight.innerText(), '35');
+        assert.equal(await ruler.count(), 0, 'Options return to idle');
         await close.click();
         await panel.waitFor({ state: 'hidden' });
         assert.equal(await activeValues.first().innerText(), '—');

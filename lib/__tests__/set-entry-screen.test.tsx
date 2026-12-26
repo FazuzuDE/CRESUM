@@ -936,7 +936,8 @@ it.each([
           v.root.findByProps({ testID: 'raw-plan-entry-panel' }).props.style,
         ).height,
       ).toBe(356);
-      expect(v.root.findByType(WeightRuler).props.planCard).toBe(true);
+      expect(v.root.findAllByType(WeightRuler)).toHaveLength(0);
+      expect(button(v, 'Ruler').props.accessibilityState.expanded).toBe(false);
       expect(v.root.findByType(AppPicker).props.planCard).toBe(true);
       expect(save(v).props.confirmMark).toBe(true);
       expect(options().props.accessibilityState.expanded).toBe(false);
@@ -944,9 +945,33 @@ it.each([
       act(() => button(v, 'Use keypad').props.onPress());
       for (const k of ['3', '5']) act(() => button(v, k).props.onPress());
       act(() => button(v, 'Hide keyboard').props.onPress());
-      expect(v.root.findByType(WeightRuler).props.accessibilityValue.text).toBe(
-        '35',
-      );
+      const weightValue = () =>
+        button(v, 'Ruler').props.accessibilityValue.text;
+      expect(v.root.findAllByType(WeightRuler)).toHaveLength(0);
+      expect(weightValue()).toBe('35');
+      const plus = button(v, 'Increase weight');
+      const minus = button(v, 'Decrease weight');
+      expect(StyleSheet.flatten(plus.props.style)).toMatchObject({
+        minWidth: 44,
+        minHeight: 44,
+      });
+      act(() => plus.props.onPress());
+      expect(weightValue()).toBe('37.5');
+      act(() => minus.props.onPress());
+      expect(weightValue()).toBe('35');
+      act(() => button(v, 'Ruler').props.onPress());
+      const ruler = () => v.root.findByType(WeightRuler).props;
+      expect(ruler().planCard).toBe(true);
+      expect(ruler().accessibilityValue.text).toBe('35');
+      act(() => ruler().onActive(true));
+      act(() => ruler().onSet(ruler().position + 1));
+      expect(save(v).props.disabled).toBe(true);
+      act(() => ruler().onActive(false));
+      expect(v.root.findAllByType(WeightRuler)).toHaveLength(0);
+      expect(weightValue()).toBe('37.5');
+      act(() => button(v, 'Decrease weight').props.onPress());
+      expect(weightValue()).toBe('35');
+      act(() => button(v, 'Ruler').props.onPress());
       act(() => options().props.onPress());
       expect(v.root.findByType(AppPicker).props.inline).toBe(true);
       for (const title of secondary) expect(action(title)).toBeDefined();
@@ -955,9 +980,8 @@ it.each([
       expect(onApply).not.toHaveBeenCalled();
       act(() => action('Cancel').props.onPress());
       act(() => options().props.onPress());
-      expect(v.root.findByType(WeightRuler).props.accessibilityValue.text).toBe(
-        '60',
-      );
+      expect(v.root.findAllByType(WeightRuler)).toHaveLength(0);
+      expect(weightValue()).toBe('60');
       act(() => button(v, 'Cancel set editing').props.onPress());
       expect(onCancel).toHaveBeenCalledTimes(1);
       expect(onSave).not.toHaveBeenCalled();
@@ -968,3 +992,39 @@ it.each([
     }
   },
 );
+
+it('reveals the direct ruler on demand without replacing exact uneven plate levels', () => {
+  const dimensions = jest
+    .spyOn(jest.requireActual('react-native'), 'useWindowDimensions')
+    .mockReturnValue({ width: 398, height: 918, scale: 1, fontScale: 1 });
+  const onSave = jest.fn();
+  const v = render({
+    set: { id: 's', weight: '14', reps: '8' },
+    onScale: jest.fn(),
+    weightStep: [900, 1400, 1800, 2300],
+    onSave,
+  });
+  const value = () => button(v, 'Ruler').props.accessibilityValue.text;
+  try {
+    expect(value()).toBe('14');
+    expect(v.root.findAllByType(WeightRuler)).toHaveLength(0);
+    act(() => button(v, 'Increase weight').props.onPress());
+    expect(value()).toBe('18');
+    act(() => button(v, 'Decrease weight').props.onPress());
+    expect(value()).toBe('14');
+    act(() => button(v, 'Ruler').props.onPress());
+    const ruler = () => v.root.findByType(WeightRuler).props;
+    expect(ruler().values).toEqual(['9', '14', '18', '23']);
+    expect(ruler().accessibilityValue.text).toBe('14');
+    act(() => ruler().onActive(true));
+    act(() => ruler().onSet(2));
+    act(() => ruler().onActive(false));
+    expect(value()).toBe('18');
+    expect(v.root.findAllByType(WeightRuler)).toHaveLength(0);
+    act(() => save(v).props.onPress());
+    expect(onSave).toHaveBeenCalledWith({ weight: '18', reps: '8' });
+  } finally {
+    act(() => v.unmount());
+    dimensions.mockRestore();
+  }
+});
