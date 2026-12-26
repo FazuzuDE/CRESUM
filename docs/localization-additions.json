@@ -12804,6 +12804,30 @@
     "reason": "V11 keyboard glyph color."
   },
   {
+    "file": "lib/archive-integrity.ts",
+    "line": 13,
+    "text": "The generated export could not be verified. No share was opened.",
+    "context": "StringLiteral/CallExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "Internal export byte or inventory verification diagnostic. Backup uses the existing localized local-operation fallback; FeedbackPage catches failures and renders localized feedback.error. No raw English error is displayed."
+  },
+  {
+    "file": "lib/archive-integrity.ts",
+    "line": 36,
+    "text": "The generated export inventory could not be verified. No share was opened.",
+    "context": "StringLiteral/CallExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "Internal export byte or inventory verification diagnostic. Backup uses the existing localized local-operation fallback; FeedbackPage catches failures and renders localized feedback.error. No raw English error is displayed."
+  },
+  {
+    "file": "lib/feedback-attachments.ts",
+    "line": 83,
+    "text": "The generated export could not be verified. No share was opened.",
+    "context": "StringLiteral/CallExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "Internal staged ZIP size verification diagnostic; FeedbackPage catches and renders localized feedback.error. No raw English error is displayed."
+  },
+  {
     "file": "components/SetEntrySheet.tsx",
     "line": 1119,
     "text": "top",

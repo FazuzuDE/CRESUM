@@ -1,6 +1,7 @@
 import { AppError } from './app-error';
 import { getDocumentAsync } from 'expo-document-picker';
 import { MAX_BACKUP_BYTES } from './local-backup';
+import { verifyBackupExport } from './archive-integrity';
 export async function shareBackupFile(
   text: string,
   _dialogTitle?: string,
@@ -14,6 +15,7 @@ export async function shareBackupFile(
       'backup_too_large',
       'Backup exceeds the 20 MiB file limit.',
     );
+  verifyBackupExport(text, new Uint8Array(await blob.arrayBuffer()));
   const url = URL.createObjectURL(blob),
     link = document.createElement('a');
   link.href = url;

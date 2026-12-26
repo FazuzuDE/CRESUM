@@ -583,3 +583,74 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   and scoped lint. Final exact versioned source visual comparison and
   owner acceptance are required before merging. Physical-device acceptance
   remains separate.
+
+## 2026-12-26 — #632 merged, verified narrow Details and date controls
+
+- [PR #632](https://github.com/FazuzuDE/CRESUM/pull/632) merged as
+  `2a5afa74175ed4e83dab82c9d551722eb29f94f0` (0.6.32). The owner accepted
+  actual side-by-side visual comparisons for exact head
+  `9b618c37e3ce31114a1deb339c6e09a9333c8cab`; all eleven changed blobs match.
+  [Exact PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51969843584)
+  and [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51976821890)
+  passed all 13 mandatory jobs.
+- Actual Raw/RU Expo Web at 320, 374 and 398: 31 first/repeat pairs with zero
+  pixel drift; 15 protected prior captures unchanged. Repetition controls
+  align at 320 with 44 pt targets; full December and September labels and
+  date selection verified. Issues #625 and #631 closed. Physical iOS/Android
+  acceptance remains separate; direct workout entry is tracked separately
+  in [#633](https://github.com/FazuzuDE/CRESUM/issues/633).
+- Agent A reserves [#634](https://github.com/FazuzuDE/CRESUM/issues/634) for
+  bounded C26-02 staged backup, CSV and feedback ZIP integrity verification.
+  64 focused tests passed, including corrupted or unreadable generated
+  exports. Mandatory online Expo/CI remain required; no external delivery,
+  backup limit change or physical-device claim. Preserve #633's independent
+  checkpoint; reconcile the shared localization inventory before the next PR.
+
+## 2026-12-26 — #635 merged, staged export integrity
+
+- [PR #635](https://github.com/FazuzuDE/CRESUM/pull/635) merged as
+  `f6d24ed8dfbff0128a4743cbdef15791c44ae776` (0.6.35). The exact checked
+  head `c2570b00231db92569a076d1062e6c17559cbc09` and merge have identical trees.
+  [Exact PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51981415183)
+  and [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51983609561)
+  both passed all 13 mandatory jobs; Issue #634 completed.
+- Native backup/CSV staging and web Blob bytes are reopened and compared
+  before sharing/download; feedback ZIP is reopened and checked against
+  the intended inventory and contents. All 64 focused tests passed.
+  External destination persistence, capacity changes and native acceptance
+  remain separate.
+- Public develop duplicate exhaustive search execution was independently
+  observed in the ordinary Jest 2/6 logs (1017.737 s in #635, 901.154 s
+  in #632, 791.718 s in #630), despite four dedicated search jobs.
+  Agent A reserves [#636](https://github.com/FazuzuDE/CRESUM/issues/636)
+  to align the existing flag with partitioned public develop CI; no
+  required coverage or status is removed. Preserve the independently
+  verified #633 handoff for the next functional publication after this
+  narrow CI correction and its exact develop gate.
+
+## 2026-12-26 — #637 merged, partitioned CI duplicate eliminated
+
+- [PR #637](https://github.com/FazuzuDE/CRESUM/pull/637) merged as
+  `a79abac392ad9e04340f7a47096a37bd9b1c0b06` (0.6.37). Exact checked head
+  `a553faaac6e077408f470670cd55878dee308868` and merge have identical trees.
+  [Exact PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51987497289)
+  and [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51989234457)
+  passed all 13 mandatory jobs on the first attempt. Issue #636 completed.
+- The six ordinary Jest jobs collectively passed 310 unique files once
+  each (5,040 assertions, including the guard); the four dedicated search
+  jobs passed all 75 locale variants once (19/19/19/18), verified from their
+  exact logs. Local and nonpartitioned runs retain exhaustive coverage.
+  Observed complete required-check elapsed time was 27m48s for #635 and
+  14m58s for #637 (saving 12m50s, approximately 46%). These are observed
+  runs, not a future timing guarantee. No runtime, dependency, UI, native
+  or store release change.
+- Agent A reviews [#633](https://github.com/FazuzuDE/CRESUM/issues/633)
+  from Agent B checkpoint `f45c3ef7500f03de44c3ff355d725a93ef64414a`
+  and this exact develop base. Preserve both parents and reconcile shared
+  localization inventory. Direct active-set entry should use the existing
+  compact Raw V11 strength editor, preserving the existing plan route,
+  bilateral/large-text and non-Raw behavior. Local focused review passed
+  176 tests, static checks and provisional synthetic Web interaction
+  comparison. Re-render the exact versioned candidate at 398, 374 and
+  320 logical points, verify relevant interaction states and obtain owner
+  visual acceptance before merge; native acceptance remains separate.
