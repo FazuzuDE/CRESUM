@@ -1,5 +1,18 @@
 # CRESUM Design System v1.0
 
+## 2026-12-26 — Responsive popups (#625)
+
+Preserve the reference layout, control order and visual hierarchy on phones
+from 320 to 398 points wide. Reduce empty space first. Keep wheel rows, type
+and touch targets usable. In centered dialogs, interpolate outer margins from
+12 to 24 and inner margins from 12 to 16. Use the same inner margins for
+sheet content and its header. Keep paired library filters and two-field
+adjustments together at normal text sizes. Allow wrapping and scrolling
+when content, increased text size or the keyboard needs more space.
+
+Keep the specific V11 ruler dimensions below. Respect safe areas and
+preserve existing Cancel, Save and dismissal behavior.
+
 ## 2026-12-26 — Raw plan entry cards (#621)
 
 Keep the [V11 07](handoff/raw-v2-gallery/v11-07-edit-set.jpg) pair of

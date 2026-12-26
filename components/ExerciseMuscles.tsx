@@ -1,3 +1,4 @@
+import { popupInset } from './popupLayout';
 import {
   createThemedStyles,
   useAppColors,
@@ -43,6 +44,7 @@ export function ExerciseMuscles({ exercise }: { exercise: LibraryExercise }) {
   const focus = useEquipmentFocus(open);
   const { locale, t } = useLocalization();
   const { width, fontScale } = useWindowDimensions();
+  const paddingHorizontal = popupInset(width);
   const stacked =
     width < muscleMapPresentation.compactStackWidth ||
     fontScale > muscleMapPresentation.compactStackFontScale;
@@ -155,11 +157,11 @@ export function ExerciseMuscles({ exercise }: { exercise: LibraryExercise }) {
         >
           <SafeAreaView
             edges={['top', 'left', 'right']}
-            style={s.modal}
+            style={[s.modal, { paddingHorizontal }]}
             accessibilityViewIsModal
           >
             <BrandHeader
-              backdropInset={spacing.md}
+              backdropInset={paddingHorizontal}
               back={{
                 accessibilityLabel: t('exerciseMuscles.close'),
                 onPress: () => setOpen(false),
@@ -246,7 +248,6 @@ const useStyles = createThemedStyles((colors) => ({
   modal: {
     flex: 1,
     backgroundColor: colors.surface,
-    paddingHorizontal: spacing.md,
   },
   heading: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
   modalTitle: { ...typography.title2, color: colors.textPrimary, flex: 1 },

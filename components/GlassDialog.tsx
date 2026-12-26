@@ -1,3 +1,4 @@
+import { useDialogInsets } from './popupLayout';
 import { LocalizedModal as Modal } from '@/components/LayoutDirection';
 import type { ReactNode } from 'react';
 import {
@@ -30,6 +31,7 @@ export function GlassDialog({
 }) {
   const reduceTransparency = useReducedTransparency(visible && !opaque);
   const { dialogScrim } = useAppColors();
+  const { panel, ...overlay } = useDialogInsets();
   const Overlay = avoidKeyboard ? KeyboardAvoidingView : View;
   return (
     <Modal
@@ -40,7 +42,8 @@ export function GlassDialog({
     >
       <SafeAreaView style={[s.safeArea, { backgroundColor: dialogScrim }]}>
         <Overlay
-          style={s.overlay}
+          testID="glass-dialog-overlay"
+          style={[s.overlay, overlay]}
           {...(avoidKeyboard
             ? {
                 behavior:
@@ -55,7 +58,11 @@ export function GlassDialog({
             style={StyleSheet.absoluteFill}
             onPress={onClose}
           />
-          <View style={s.panel} accessibilityViewIsModal>
+          <View
+            testID="glass-dialog-panel"
+            style={[s.panel, { paddingHorizontal: panel }]}
+            accessibilityViewIsModal
+          >
             <GlassMaterial
               borderRadius={radius.xxl}
               transparency={transparency}
@@ -77,7 +84,6 @@ const s = StyleSheet.create({
     flex: 1,
     alignItems: 'center',
     justifyContent: 'center',
-    padding: spacing.lg,
   },
   panel: {
     ...cardShadow,
@@ -85,7 +91,7 @@ const s = StyleSheet.create({
     maxWidth: 380,
     maxHeight: '100%',
     borderRadius: radius.xxl,
-    padding: spacing.md,
+    paddingVertical: spacing.md,
     gap: spacing.sm,
   },
 });

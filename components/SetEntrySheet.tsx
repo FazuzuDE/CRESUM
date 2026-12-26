@@ -1,3 +1,4 @@
+import { popupInset, stackPopupControls } from './popupLayout';
 import { PlateChainSheet } from './PlateChainSheet';
 import {
   adjacentLevel,
@@ -226,7 +227,7 @@ export function SetEntrySheet({
   const [rulerActive, setRulerActive] = useState(false);
   const locked = busy || wheelActive || rulerActive;
   const { width, height, fontScale } = useWindowDimensions();
-  const compact = bilateral || width < 375 || fontScale > 1.2;
+  const compact = bilateral || stackPopupControls(width, fontScale);
   const planRuler = !!planHost && rawRuler;
   const compactPlan =
     planRuler && !bilateral && fontScale <= 1.2 && height >= 600;
@@ -511,6 +512,7 @@ export function SetEntrySheet({
   const keypadHeight = Math.min(508, Math.max(474, height - 166));
   const panelStyle = [
     s.container,
+    !rawRuler && { paddingHorizontal: popupInset(width, spacing.lg) },
     rawRuler && s.rawContainer,
     bottomSheet && s.panel,
     compactPlan && !showDetails

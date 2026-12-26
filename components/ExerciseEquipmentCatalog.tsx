@@ -1,3 +1,4 @@
+import { popupInset } from './popupLayout';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import {
   createThemedStyles,
@@ -127,11 +128,12 @@ export function ExerciseEquipmentCatalog({
   const [query, setQuery] = useState('');
   const [group, setGroup] = useState<EquipmentGroup>();
   const { width } = useWindowDimensions();
+  const paddingHorizontal = popupInset(width);
   const [measured, measure] = useState<number>();
   const size = Math.max(
     1,
     Math.floor(
-      ((measured ?? width - spacing.md * 2) -
+      ((measured ?? width - paddingHorizontal * 2) -
         (equipmentGridColumns - 1) * spacing.xxs) /
         equipmentGridColumns,
     ),
@@ -294,7 +296,7 @@ export function ExerciseEquipmentCatalog({
         >
           <SafeAreaView style={s.sheet} accessibilityViewIsModal>
             <GestureDetector gesture={dismiss}>
-              <View style={s.header}>
+              <View style={[s.header, { paddingHorizontal }]}>
                 <Pressable
                   accessibilityRole="button"
                   accessibilityLabel={t('equipment.cancel')}
@@ -330,7 +332,7 @@ export function ExerciseEquipmentCatalog({
               bounces
               keyboardShouldPersistTaps="handled"
               keyboardDismissMode="on-drag"
-              contentContainerStyle={s.body}
+              contentContainerStyle={[s.body, { paddingHorizontal }]}
             >
               <View
                 testID="equipment-grid-measure"
@@ -443,7 +445,6 @@ const useStyles = createThemedStyles((colors) => ({
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    paddingHorizontal: spacing.md,
     borderBottomWidth: 1,
     borderColor: colors.separator,
     backgroundColor: colors.surface,
@@ -454,7 +455,7 @@ const useStyles = createThemedStyles((colors) => ({
     minHeight: 44,
     flexShrink: 1,
   },
-  body: { paddingHorizontal: spacing.md, gap: spacing.sm },
+  body: { gap: spacing.sm },
   row: {
     flexDirection: 'row',
     alignItems: 'center',

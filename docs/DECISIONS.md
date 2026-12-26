@@ -1,5 +1,12 @@
 # CRESUM Decision Log
 
+## 2026-12-26 — Shared popup layout on narrow phones (#625)
+
+The owner extended the Raw set editor's layout principle to other popups.
+Adapt available space and keep the same controls on standard phone widths.
+See [responsive popups](DESIGN_SYSTEM.md#2026-12-26--responsive-popups-625).
+Native visual and accessibility checks remain separate.
+
 ## 2026-12-26 — Restore V11 07 card styling (#621)
 
 Owner requested the original [plan entry card treatment](DESIGN_SYSTEM.md)

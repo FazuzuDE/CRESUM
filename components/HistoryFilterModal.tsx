@@ -1,7 +1,8 @@
+import { useDialogWheelStyle } from './popupLayout';
 import { createThemedStyles } from '@/components/AppThemeProvider';
 import { LocalizedText as Text } from '@/components/LayoutDirection';
 import { useState } from 'react';
-import { Pressable, View, useWindowDimensions } from 'react-native';
+import { Pressable, View } from 'react-native';
 import { ContentScrollView } from './ContentScrollView';
 import { GlassDialog } from './GlassDialog';
 import { AppButton } from './AppButton';
@@ -42,7 +43,7 @@ export function HistoryFilterModal({
     setDateDraft(draft[field]);
     setPane(field);
   };
-  const { height } = useWindowDimensions();
+  const wheelStyle = useDialogWheelStyle();
   return (
     <GlassDialog onClose={back}>
       <Text accessibilityRole="header" style={s.title}>
@@ -143,7 +144,7 @@ export function HistoryFilterModal({
         </ContentScrollView>
       ) : pane === 'count' ? (
         <>
-          <View style={{ height: Math.min(220, height * 0.32), flexShrink: 1 }}>
+          <View style={wheelStyle}>
             <HistoryCountWheel
               maximum={maximum}
               value={countDraft}
@@ -160,7 +161,7 @@ export function HistoryFilterModal({
         </>
       ) : (
         <>
-          <View style={{ height: Math.min(220, height * 0.32), flexShrink: 1 }}>
+          <View style={wheelStyle}>
             <HistoryDatePicker
               flexible
               value={dateDraft}

@@ -1,3 +1,4 @@
+import { useSheetInset, popupInset, stackPopupControls } from './popupLayout';
 import { useState, type ReactNode } from 'react';
 import {
   ActivityIndicator,
@@ -41,6 +42,7 @@ export function RawLibraryBar({
   const c = useAppColors(),
     s = styles();
   const { t } = useLocalization();
+  const paddingHorizontal = useSheetInset();
   const [menu, show] = useState(false);
   const back = menu ? () => show(false) : close;
   useBackSwipeAction({ onPress: back });
@@ -50,7 +52,7 @@ export function RawLibraryBar({
     </View>
   );
   return (
-    <View style={s.top}>
+    <View style={[s.top, { paddingHorizontal }]}>
       <View style={s.bar}>
         {browse ? (
           <>
@@ -184,7 +186,7 @@ export function RawLibraryHeader({
     scope === 'all' ? t('workout.allExercises') : t(`library.${scope}`);
   const busy = favorites.state === 'loading' && scope === 'favorites';
   const { width, fontScale } = useWindowDimensions();
-  const compact = width / fontScale < 340;
+  const compact = stackPopupControls(width, fontScale);
   return (
     <View>
       <Text
@@ -256,7 +258,12 @@ export function RawLibraryHeader({
                     : 'library.filterEquipment',
                   { label: value ?? t('library.all') },
                 )}
-                style={[s.filter, !compact && { flex: 1 }, !!value && s.chosen]}
+                style={[
+                  s.filter,
+                  !compact && { flex: 1 },
+                  width < 375 && s.tightFilter,
+                  !!value && s.chosen,
+                ]}
                 onPress={() => openFilter(group)}
               >
                 <Text style={[s.bold, !!value && { color: c.primary }]}>
@@ -358,7 +365,7 @@ export function RawLibraryRow({
       action ? 120 : filtered ? 125 : 117,
       Math.max(
         76,
-        (Math.min(width, 560) - 2 * spacing.md) *
+        (Math.min(width, 560) - 2 * popupInset(width)) *
           (narrow ? 0.29 : filtered ? 0.345 : 0.33),
       ),
     ),
@@ -491,7 +498,7 @@ export function RawLibraryRow({
 }
 // Raw Performance V2 library surfaces from the approved search panel.
 const styles = createThemedStyles((c) => ({
-  top: { backgroundColor: c.background, paddingHorizontal: spacing.md },
+  top: { backgroundColor: c.background },
   bar: {
     flexDirection: 'row',
     minHeight: 53,
@@ -584,6 +591,7 @@ const styles = createThemedStyles((c) => ({
     paddingVertical: spacing.xs,
     borderRadius: 11,
   },
+  tightFilter: { paddingHorizontal: spacing.xs, gap: spacing.xxs },
   chosen: { backgroundColor: '#222719', borderColor: '#65743a' },
   subtitle: {
     flexDirection: 'row',

@@ -1,3 +1,4 @@
+import { popupInset } from './popupLayout';
 import { EntryKeypad } from './EntryKeypad';
 import {
   useCallback,
@@ -737,7 +738,7 @@ export function PlateChainSheet({
   const [error, setError] = useState(false),
     [saving, setSaving] = useState(false);
   const key = templateKey(exerciseId, unit);
-  const { height } = useWindowDimensions();
+  const { width } = useWindowDimensions();
   const marks = useMemo(
     () => (template && baseMarks(template)) || [],
     [template],
@@ -954,7 +955,7 @@ export function PlateChainSheet({
       <Pressable accessible={false} style={s.flex} onPress={close} />
       <Animated.View
         testID="plate-chain-sheet"
-        style={[s.sheet, { maxHeight: height * 0.93 }, dragStyle]}
+        style={[s.sheet, { paddingHorizontal: popupInset(width) }, dragStyle]}
       >
         <GestureDetector gesture={pan}>
           <View collapsable={false}>
@@ -1464,7 +1465,7 @@ const useStyles = createThemedStyles((c) => ({
     backgroundColor: c.surface,
     borderTopLeftRadius: radius.xxl,
     borderTopRightRadius: radius.xxl,
-    paddingHorizontal: spacing.md,
+    maxHeight: '93%',
     paddingTop: spacing.sm,
     paddingBottom: spacing.sm,
     flexShrink: 1,

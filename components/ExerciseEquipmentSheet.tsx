@@ -1,3 +1,4 @@
+import { useSheetInset } from './popupLayout';
 import {
   createThemedStyles,
   useAppColors,
@@ -33,6 +34,7 @@ export function ExerciseEquipmentSheet({
   onClose: () => void;
   inline?: boolean;
 }) {
+  const paddingHorizontal = useSheetInset();
   const colors = useAppColors();
   const s = useStyles();
   const { t, locale } = useLocalization();
@@ -53,7 +55,7 @@ export function ExerciseEquipmentSheet({
       />
       <SafeAreaView
         edges={['left', 'right']}
-        style={s.sheet}
+        style={[s.sheet, { paddingHorizontal }]}
         accessibilityViewIsModal
       >
         <View style={s.grabber} />
@@ -165,7 +167,6 @@ const useStyles = createThemedStyles((colors) => ({
     borderTopLeftRadius: radius.xxl,
     borderTopRightRadius: radius.xxl,
     height: '80%',
-    paddingHorizontal: spacing.md,
     paddingTop: spacing.xs,
   },
   grabber: {
