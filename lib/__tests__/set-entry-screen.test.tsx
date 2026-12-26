@@ -948,6 +948,7 @@ it.each([
         '35',
       );
       act(() => options().props.onPress());
+      expect(v.root.findByType(AppPicker).props.inline).toBe(true);
       for (const title of secondary) expect(action(title)).toBeDefined();
       act(() => action('Copy previous set').props.onPress());
       act(() => action('Apply to incomplete sets').props.onPress());

@@ -144,7 +144,7 @@ export function WeightRuler({
     frame.current = requestAnimationFrame(run);
   };
 
-  // Cache a strip wider than the sheet and slide it, rebuilding only at block boundaries.
+  // Slide a cached strip while its block and central label stay the same.
   const base = Math.round(position / 20) * 20;
   // The card already prints the selected value directly above the needle.
   const centerMark = planCard && position % 3 === 0 ? position : null;

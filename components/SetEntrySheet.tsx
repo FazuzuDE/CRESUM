@@ -730,9 +730,9 @@ export function SetEntrySheet({
               <AppPicker
                 planCard={cards}
                 flexible
-                // Mount the bounded repetitions with their initial offset on
-                // keypad return, including the narrow plan layout.
-                inline={cards || (!!planHost && rawRuler)}
+                // Keep both neighbors mounted through keypad and options
+                // transitions, including entry outside the plan modal.
+                inline={rawRuler && (!!planHost || compactEntry)}
                 emphasized={rawRuler}
                 columns={displayColumns.slice(pickerOffset)}
                 selected={selected.slice(pickerOffset)}

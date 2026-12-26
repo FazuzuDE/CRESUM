@@ -1264,6 +1264,22 @@ async function main() {
         assert.ok(await save.isEnabled());
         await checkPopup(panel, 'active-ruler.png');
         await details.click();
+        const liveWheel = panel.getByRole('slider', {
+          name: repsLabel,
+          exact: true,
+        });
+        const neighbors = await liveWheel.evaluate((node) => {
+          const viewport = node.getBoundingClientRect();
+          return [...node.querySelectorAll('div')]
+            .filter((row) => {
+              if (row.children.length || !row.textContent) return false;
+              const rect = row.getBoundingClientRect();
+              const center = rect.y + rect.height / 2;
+              return center > viewport.top && center < viewport.bottom;
+            })
+            .map((row) => row.textContent);
+        });
+        assert.deepEqual(neighbors, ['5', '6', '7']);
         await checkPopup(panel, 'active-options.png');
         for (const key of [
           'entry.copyPrevious',
