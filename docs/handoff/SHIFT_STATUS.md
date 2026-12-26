@@ -525,3 +525,61 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   The local fresh locked install succeeded, but the online Expo CLI call
   timed out at the HTTP proxy; the mandatory fresh online CI check remains
   required on the exact candidate. Keep one active numbered PR.
+
+## 2026-12-26 — #624 merged, fresh Progress after completion
+
+- [PR #624](https://github.com/FazuzuDE/CRESUM/pull/624) merged as
+  `88f238ef33140f11b6e76970718ddeb3772a63cc` (0.6.24). The accepted head
+  `c53cc5a90e0db8bc2a26cf17c500c84a24f3b3f4` matches all nine changed blobs.
+  [Exact PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51940102417)
+  and [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51942496486)
+  passed all 13 mandatory jobs. Two mounted regressions reproduced stale
+  right-side repetitions when completing or returning to Progress in the
+  same minute; 25 focused tests passed after correction. Native widget
+  refresh and physical-device acceptance remain separate.
+
+## 2026-12-26 — #626 merged, narrow popup follow-up
+
+- [PR #626](https://github.com/FazuzuDE/CRESUM/pull/626) merged as
+  `4ab8ab831a60d143ec69a6551b1fcb5f01c992f8` (0.6.26); the exact head
+  `a8c220403dd2b8a40f25ce89f937752c8732e281` and merge have identical trees.
+  [Exact PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51946095506)
+  and [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51953100832)
+  both passed all 13 mandatory jobs. The merge does not establish visual acceptance.
+- Actual synthetic Raw/RU Expo Web at 320 × 640 showed the repetitions
+  plus control wrapping below minus and the selected December label
+  truncated in History's date filter. The two defects were not corrected by
+  the merged tree. Keep the approved #622 ruler/keypad, other #626 layouts,
+  complete localized month values, 44 pt targets and existing edit/confirm/
+  cancellation behavior. The owner acknowledged a separate focused fix;
+  [Issue #625](https://github.com/FazuzuDE/CRESUM/issues/625) remains open
+  until its residual visual defects are resolved. No native acceptance or
+  store publication is implied.
+
+## 2026-12-26 — #628 merged, competitive Roadmap follow-up
+
+- [PR #628](https://github.com/FazuzuDE/CRESUM/pull/628) merged as
+  `f2a1f096d73a12ec36ea40e9e9cbceddd9ca0120` (0.6.28). All eight changed
+  blobs match its accepted head `8f95d866b4b50267f1734861d47b765af99f1415`.
+  [Exact PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51955856605)
+  and [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51958010778)
+  passed all 13 mandatory jobs. Seven owner-approved Dec 26 requirements
+  were documented, not implemented. See [acceptance criteria](../COMPETITIVE_ACCEPTANCE_DEC26.md).
+
+## 2026-12-26 — #630 merged, remaining competitive Roadmap decisions
+
+- [PR #630](https://github.com/FazuzuDE/CRESUM/pull/630) merged as
+  `4438312d3a0a1a7bb5f7cad9ac8ceea3d79d1a0c` (0.6.30). All nine changed
+  blobs match exact head `1829dd4207a68506c292287b9ad2ee3634834073`.
+  [Exact PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51963375459)
+  and [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51966125442)
+  passed all 13 mandatory jobs. Twenty-two approved requirements were
+  documented and deduplicated; no runtime, dependency, UI or deployment
+  change. See [December 18](../COMPETITIVE_ACCEPTANCE_DEC18.md) and
+  [December 14/24](../COMPETITIVE_ACCEPTANCE_DEC14_DEC24.md).
+- Agent A reserves [Issue #631](https://github.com/FazuzuDE/CRESUM/issues/631)
+  from this exact base for the remaining #625 narrow popup defects.
+  The saved local correction passes 43 focused mounted tests, TypeScript,
+  and scoped lint. Final exact versioned source visual comparison and
+  owner acceptance are required before merging. Physical-device acceptance
+  remains separate.

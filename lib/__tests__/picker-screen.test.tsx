@@ -577,7 +577,7 @@ it.each([
         view = create(
           <DatePickerSheet
             title="Date"
-            value={new Date(2026, 0, 5).getTime()}
+            value={new Date(2026, 11, 5).getTime()}
             onCancel={jest.fn()}
             onConfirm={jest.fn()}
             onClear={jest.fn()}
@@ -598,6 +598,12 @@ it.each([
       );
       const picker = view.root.findByType(AppPicker);
       expect(picker.props.columns).toHaveLength(3);
+      expect(picker.props.columns[1][picker.props.selected[1]]).toBe(
+        'December',
+      );
+      expect(picker.props.columnFlexes).toEqual(
+        width < 375 ? [0.8, 1.4, 0.8] : undefined,
+      );
       expect(
         StyleSheet.flatten(
           view.root.findByType(AppDatePicker).parent!.props.style,
