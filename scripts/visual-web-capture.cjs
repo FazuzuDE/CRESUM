@@ -1239,8 +1239,8 @@ async function main() {
           .getByRole('heading', { name: 'Подход 2', exact: true })
           .waitFor();
         const liveBox = await panel.boundingBox();
-        assert.equal(liveBox.height, 356);
-        assert.equal(liveBox.y, height - 356);
+        assert.equal(liveBox.height, 320);
+        assert.equal(liveBox.y, height - 320);
         await page.getByTestId('raw-workout-background-blur').waitFor();
         for (const name of ['weight', 'reps']) {
           await panel.getByTestId('raw-plan-' + name + '-card').waitFor();
@@ -1249,8 +1249,20 @@ async function main() {
         assert.equal(await byName(catalog['entry.applyIncomplete']).count(), 0);
         await verifyIcon(keyboardMode, false);
         const idleWeight = panel.getByTestId('raw-direct-weight-value');
+        const idleReps = panel.getByTestId('raw-direct-reps-value');
+        const repsWheel = panel.getByRole('slider', {
+          name: repsLabel,
+          exact: true,
+        });
         await idleWeight.waitFor();
+        await idleReps.waitFor();
+        assert.equal(await idleReps.innerText(), '6');
         assert.equal(await ruler.count(), 0, 'No ruler before touch');
+        assert.equal(
+          await repsWheel.count(),
+          0,
+          'No repetition wheel before touch',
+        );
         await checkPopup(panel, 'active-set.png');
         await keyboardMode.click();
         await verifyIcon(hide, true);
@@ -1261,10 +1273,37 @@ async function main() {
         await idleWeight.waitFor();
         assert.equal(await idleWeight.innerText(), '35');
         assert.equal(await ruler.count(), 0, 'Keypad return is idle');
+        assert.equal(await idleReps.innerText(), '6');
+        assert.equal(
+          await repsWheel.count(),
+          0,
+          'Keypad return keeps reps idle',
+        );
+        assert.equal((await panel.boundingBox()).height, 320);
+        for (const [field, sign] of [
+          ['Weight', 'decrease'],
+          ['Weight', 'increase'],
+          ['Reps', 'decrease'],
+          ['Reps', 'increase'],
+        ]) {
+          const box = await panel
+            .getByRole('button', {
+              name: catalog['entry.' + sign + field],
+              exact: true,
+            })
+            .boundingBox();
+          assert.ok(
+            box && box.width >= 44 && box.height >= 44,
+            'Idle step touch target',
+          );
+        }
         await checkPopup(panel, 'active-value.png');
         await idleWeight.click();
         await ruler.waitFor();
         assert.equal(await ruler.getAttribute('aria-valuetext'), '35');
+        assert.equal((await panel.boundingBox()).height, 356);
+        assert.equal(await idleReps.innerText(), '6');
+        assert.equal(await repsWheel.count(), 0, 'Only touched weight opens');
         assert.equal(
           await ruler.getByText('35', { exact: true }).count(),
           0,
@@ -1290,6 +1329,52 @@ async function main() {
           })
           .click();
         assert.equal(await idleWeight.innerText(), '35');
+        assert.equal((await panel.boundingBox()).height, 320);
+        await panel
+          .getByRole('button', {
+            name: catalog['entry.increaseReps'],
+            exact: true,
+          })
+          .click();
+        assert.equal(await idleReps.innerText(), '7');
+        await panel
+          .getByRole('button', {
+            name: catalog['entry.decreaseReps'],
+            exact: true,
+          })
+          .click();
+        assert.equal(await idleReps.innerText(), '6');
+        await idleReps.click();
+        await repsWheel.waitFor();
+        assert.equal((await panel.boundingBox()).height, 356);
+        assert.equal(await idleWeight.innerText(), '35');
+        assert.equal(await ruler.count(), 0, 'Only touched reps opens');
+        assert.equal(await repsWheel.getAttribute('aria-valuetext'), '6');
+        const visibleReps = await repsWheel.evaluate((node) => {
+          const viewport = node.getBoundingClientRect();
+          return [...node.querySelectorAll('div')]
+            .filter((row) => {
+              if (row.children.length || !row.textContent) return false;
+              const rect = row.getBoundingClientRect();
+              const center = rect.y + rect.height / 2;
+              return center > viewport.top && center < viewport.bottom;
+            })
+            .map((row) => row.textContent);
+        });
+        assert.deepEqual(visibleReps, ['5', '6', '7']);
+        await checkPopup(panel, 'active-reps.png');
+        await repsWheel.getByText('7', { exact: true }).click();
+        await idleReps.waitFor();
+        assert.equal(await idleReps.innerText(), '7');
+        assert.equal(await repsWheel.count(), 0, 'Selection closes reps wheel');
+        assert.equal((await panel.boundingBox()).height, 320);
+        await panel
+          .getByRole('button', {
+            name: catalog['entry.decreaseReps'],
+            exact: true,
+          })
+          .click();
+        assert.equal(await idleReps.innerText(), '6');
         await details.click();
         const liveWheel = panel.getByRole('slider', {
           name: repsLabel,
@@ -1322,6 +1407,13 @@ async function main() {
         await idleWeight.waitFor();
         assert.equal(await idleWeight.innerText(), '35');
         assert.equal(await ruler.count(), 0, 'Options return to idle');
+        assert.equal(
+          await repsWheel.count(),
+          0,
+          'Options return keeps reps idle',
+        );
+        assert.equal(await idleReps.innerText(), '6');
+        assert.equal((await panel.boundingBox()).height, 320);
         await close.click();
         await panel.waitFor({ state: 'hidden' });
         assert.equal(await activeValues.first().innerText(), '—');

@@ -12850,5 +12850,21 @@
     "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/JsxExpression/JsxAttribute:edges",
     "kind": "internal",
     "reason": "Safe-area edge for the compact set editor. The panel provides its own bottom inset."
+  },
+  {
+    "file": "components/SetEntrySheet.tsx",
+    "line": 424,
+    "text": "raw-direct-weight-value",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
+    "kind": "internal",
+    "reason": "Stable test-only identifier for the idle direct-entry weight or repetitions value; user-facing labels are localized."
+  },
+  {
+    "file": "components/SetEntrySheet.tsx",
+    "line": 424,
+    "text": "raw-direct-reps-value",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
+    "kind": "internal",
+    "reason": "Stable test-only identifier for the idle direct-entry weight or repetitions value; user-facing labels are localized."
   }
 ]

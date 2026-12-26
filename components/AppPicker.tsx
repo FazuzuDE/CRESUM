@@ -35,6 +35,8 @@ type Props = {
   inline?: boolean;
   cyclic?: boolean;
   audible?: boolean;
+  commitOnSettle?: boolean;
+  onSettled?: () => void;
   columns: string[][];
   columnFlexes?: readonly number[];
   selected: number[];
@@ -52,6 +54,8 @@ type NativeProps = Omit<
   | 'inline'
   | 'emphasized'
   | 'columnFlexes'
+  | 'commitOnSettle'
+  | 'onSettled'
 > &
   ViewProps & {
     selectionRevision: number;
@@ -81,6 +85,8 @@ export function AppPicker({
   inline = false,
   cyclic = false,
   audible = false,
+  commitOnSettle = false,
+  onSettled,
 }: Props) {
   const s = useStyles();
   const [revision, refreshSelection] = useReducer((n: number) => n + 1, 0);
@@ -113,7 +119,7 @@ export function AppPicker({
       style={[s.columns, geometry]}
       onLayout={({ nativeEvent }) => setAvailable(nativeEvent.layout.height)}
     >
-      {NativePicker && !cyclic && !emphasized ? (
+      {NativePicker && !cyclic && !emphasized && !commitOnSettle ? (
         <NativePicker
           columns={columns}
           selected={selected}
@@ -145,6 +151,8 @@ export function AppPicker({
             viewport={viewport}
             revision={revision}
             onInteractionChange={onInteractionChange}
+            commitOnSettle={commitOnSettle}
+            onSettled={onSettled}
             onChange={(row) => changed(component, row)}
           />
         ))
@@ -177,6 +185,8 @@ function WheelColumn({
   revision,
   onChange,
   onInteractionChange,
+  commitOnSettle,
+  onSettled,
 }: {
   options: string[];
   columnFlex?: number;
@@ -192,6 +202,8 @@ function WheelColumn({
   revision: number;
   onChange: (row: number) => void;
   onInteractionChange?: (active: boolean) => void;
+  commitOnSettle: boolean;
+  onSettled?: () => void;
 }) {
   const s = useStyles();
   const { t } = useLocalization();
@@ -199,6 +211,7 @@ function WheelColumn({
   // Keep a large virtualized runway in both directions, then silently move back
   // to its middle when scrolling stops. Only logical option indices escape.
   const looping = cyclic && options.length > 1;
+  const deferSelection = looping || commitOnSettle;
   const click = useWheelClick(cyclic && audible);
   const origin = looping ? options.length * 100 : 0;
   const rows = useMemo(
@@ -309,6 +322,7 @@ function WheelColumn({
     if (userMotion) choose(physical.current, false);
     recenter();
     onInteractionChange?.(false);
+    if (userMotion) onSettled?.();
   };
   const waitForIdle = () => {
     clearSettle();
@@ -325,7 +339,7 @@ function WheelColumn({
       useNativeDriver: Platform.OS !== 'web',
       listener: (event: { nativeEvent: { contentOffset: { y: number } } }) => {
         const offset = event.nativeEvent.contentOffset.y;
-        if (looping) {
+        if (deferSelection) {
           if (dragging.current || momentum.current) {
             track(offset);
             if (released.current) waitForIdle();
@@ -345,6 +359,14 @@ function WheelColumn({
       now: selected,
       text: options[selected],
     },
+    ...(commitOnSettle
+      ? {
+          'aria-valuemin': 0,
+          'aria-valuemax': Math.max(0, options.length - 1),
+          'aria-valuenow': selected,
+          'aria-valuetext': options[selected],
+        }
+      : {}),
     accessibilityActions: [{ name: 'increment' }, { name: 'decrement' }],
     onAccessibilityAction: ({ nativeEvent }) => {
       if (
@@ -363,6 +385,7 @@ function WheelColumn({
       scrollOffset.setValue(physical.current * height);
       scrollToRow(physical.current, false);
       onInteractionChange?.(false);
+      onSettled?.();
     },
     contentContainerStyle: { paddingVertical: padding },
     snapToInterval: height,
@@ -378,7 +401,7 @@ function WheelColumn({
     },
     onScroll: scroll,
     onScrollEndDrag: ({ nativeEvent }) => {
-      if (looping) {
+      if (deferSelection) {
         track(nativeEvent.contentOffset.y);
         dragging.current = false;
         released.current = true;
@@ -393,11 +416,11 @@ function WheelColumn({
     onMomentumScrollBegin: () => {
       clearSettle();
       if (momentum.current) onInteractionChange?.(true);
-      if (looping && momentum.current) waitForIdle();
-      else if (!looping) dragging.current = momentum.current;
+      if (deferSelection && momentum.current) waitForIdle();
+      else if (!deferSelection) dragging.current = momentum.current;
     },
     onMomentumScrollEnd: ({ nativeEvent }) => {
-      if (looping) {
+      if (deferSelection) {
         if (dragging.current || momentum.current)
           track(nativeEvent.contentOffset.y);
         finish();
@@ -447,6 +470,7 @@ function WheelColumn({
           choose(index);
           scrollToRow(index, true);
           onInteractionChange?.(false);
+          onSettled?.();
         }}
       >
         <Animated.Text

@@ -108,14 +108,18 @@ or cancellation behavior.
 
 Test direct workout entry independently of the plan. Use a completed
 synthetic squat set followed by an empty weight and six repetitions.
-Open the second set from its weight. Confirm the ruler is absent at rest,
-enter 35 on the keypad, return to the idle value, then tap it to reveal the
-ruler. Drag one division, verify that the ruler hides after settling and
-the changed weight is retained; use decrement to return to 35. Check
-options and cancel. Reopen from repetitions and save. Verify both the
-unchanged draft after cancel and the saved 35 × 6 on the workout screen.
+Open the second set from its weight. Confirm the idle panel is 320 pt,
+both picker controls are absent and both step pairs have 44 pt targets.
+Enter 35 on the keypad, return to the idle value, then tap it to reveal the
+ruler alone. Drag one division, verify that the ruler hides after settling
+and the changed weight is retained; use decrement to return to 35.
+Change repetitions with +/- and tap the repetition value to reveal only
+its wheel in the 356 pt panel. Select the next repetition and verify the
+wheel closes back to the shorter panel; restore six. Check options and
+cancel. Reopen from repetitions and save. Verify both the unchanged draft
+after cancel and the saved 35 × 6 on the workout screen.
 Review active-set.png, active-keypad.png, active-value.png,
-active-ruler.png and active-options.png at each phone size. On iOS verify that the compact
+active-ruler.png, active-reps.png and active-options.png at each phone size. On iOS verify that the compact
 editor opens over the workout and respects Reduce Transparency.
 
 ### V11 07 card review (Issue #621)

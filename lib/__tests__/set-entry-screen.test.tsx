@@ -935,10 +935,17 @@ it.each([
         StyleSheet.flatten(
           v.root.findByProps({ testID: 'raw-plan-entry-panel' }).props.style,
         ).height,
-      ).toBe(356);
+      ).toBe(320);
       expect(v.root.findAllByType(WeightRuler)).toHaveLength(0);
       expect(button(v, 'Ruler').props.accessibilityState.expanded).toBe(false);
-      expect(v.root.findByType(AppPicker).props.planCard).toBe(true);
+      expect(v.root.findAllByType(AppPicker)).toHaveLength(0);
+      const repsValue = () =>
+        button(v, 'REPETITIONS').props.accessibilityValue.text;
+      expect(repsValue()).toBe('6');
+      act(() => button(v, 'Increase repetitions').props.onPress());
+      expect(repsValue()).toBe('7');
+      act(() => button(v, 'Decrease repetitions').props.onPress());
+      expect(repsValue()).toBe('6');
       expect(save(v).props.confirmMark).toBe(true);
       expect(options().props.accessibilityState.expanded).toBe(false);
       for (const title of secondary) expect(action(title)).toBeUndefined();
@@ -971,6 +978,25 @@ it.each([
       expect(weightValue()).toBe('37.5');
       act(() => button(v, 'Decrease weight').props.onPress());
       expect(weightValue()).toBe('35');
+      expect(repsValue()).toBe('6');
+      act(() => button(v, 'REPETITIONS').props.onPress());
+      const repsWheel = () => v.root.findByType(AppPicker).props;
+      expect(repsWheel().planCard).toBe(true);
+      expect(repsWheel().columns[0][repsWheel().selected[0]]).toBe('6');
+      // Geometry synchronization is not a real user settlement.
+      act(() => repsWheel().onInteractionChange(false));
+      expect(v.root.findAllByType(AppPicker)).toHaveLength(1);
+      act(() => repsWheel().onInteractionChange(true));
+      expect(save(v).props.disabled).toBe(true);
+      act(() => repsWheel().onChange(0, repsWheel().selected[0] + 1));
+      act(() => {
+        repsWheel().onInteractionChange(false);
+        repsWheel().onSettled();
+      });
+      expect(v.root.findAllByType(AppPicker)).toHaveLength(0);
+      expect(repsValue()).toBe('7');
+      act(() => button(v, 'Decrease repetitions').props.onPress());
+      expect(repsValue()).toBe('6');
       act(() => button(v, 'Ruler').props.onPress());
       act(() => options().props.onPress());
       expect(v.root.findByType(AppPicker).props.inline).toBe(true);
