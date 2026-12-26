@@ -24,6 +24,8 @@ import { GlassCard } from '../../components/GlassCard';
 import { LocalizedTextInput } from '../../components/LayoutDirection';
 import { Workout } from '../../components/Workout';
 import { TrainingVolume } from '../../components/TrainingVolume';
+import { ProgressScrollView } from '../../components/ProgressScrollView';
+import { projectBilateralReps } from '../widget-metrics';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { completeOnboardingForTest } from './onboarding-fixture';
 import { STATE_KEY } from '../workout-repository';
@@ -1163,3 +1165,133 @@ it('plans before starting, picks a saved plate, and restores targets without log
     await act(async () => view.unmount());
   }
 });
+
+it('shows a real saved right-side improvement when returning to Progress in the same minute', async () => {
+  await AsyncStorage.clear();
+  await completeOnboardingForTest();
+  const minute = new Date(2026, 9, 22, 12).getTime();
+  const clock = jest.spyOn(Date, 'now').mockReturnValue(minute + 10_000);
+  const completed = (
+    id: string,
+    finishedAt: number,
+    right: number,
+  ): WorkoutSession => ({
+    id,
+    templateId: 'custom',
+    name: id,
+    startedAt: finishedAt - 600_000,
+    finishedAt,
+    currentExerciseIndex: 0,
+    restDurationSeconds: 90,
+    exercises: [
+      {
+        id: id + '-exercise',
+        libraryId: 'single-leg-seated-leg-curl',
+        name: 'Seated leg curl',
+        muscle: 'Hamstrings',
+        sets: [
+          {
+            id: id + '-set',
+            weight: '20',
+            reps: '8',
+            otherSideReps: String(right),
+            completedAt: finishedAt - 100,
+          },
+        ],
+      },
+    ],
+  });
+  const prior = completed('prior', minute - 86_400_000, 6);
+  const future = completed('future', minute + 58_000, 99);
+  const active = completed('improved', minute, 10);
+  delete active.finishedAt;
+  // The actual save path must add the new finished workout to the history.
+  // The future fixture must remain excluded from the visible analytics.
+  await AsyncStorage.setItem(
+    STATE_KEY,
+    JSON.stringify({
+      schemaVersion: 1,
+      activeWorkout: active,
+      history: [future, prior],
+      templates: [],
+    }),
+  );
+  let view: ReturnType<typeof create>;
+  try {
+    await act(async () => {
+      view = create(<App />);
+    });
+    const open = async (tab: DockTab) => {
+      await act(async () => {
+        view.root.findByType(Dock).props.onChange(tab);
+      });
+    };
+    const reps = () => {
+      const { history, now } =
+        view.root.findByType(ProgressScrollView).props.data;
+      return projectBilateralReps(
+        history,
+        { kind: 'reps', exercise: 'single-leg-seated-leg-curl', period: '4W' },
+        now,
+      );
+    };
+    await open('progress');
+    expect(reps()?.right.value).toBe(6);
+    expect(view.root.findByType(TrainingVolume).props.totalVolume).toBe(280);
+    await open('workout');
+    clock.mockReturnValue(minute + 42_000);
+    const finish = view.root
+      .findAllByType(AppButton)
+      .find(
+        (node: { props: { title: string } }) =>
+          node.props.title === 'Finish and save',
+      );
+    expect(finish?.props.disabled).toBe(false);
+    await act(async () => {
+      finish!.props.onPress();
+    });
+    const confirmation = view.root
+      .findAllByType(Confirmation)
+      .find(
+        (node: { props: { title: string } }) =>
+          node.props.title === 'Finish workout?',
+      );
+    expect(confirmation?.props.visible).toBe(true);
+    await act(async () => {
+      confirmation!.props.onConfirm();
+    });
+    const saved = JSON.parse((await AsyncStorage.getItem(STATE_KEY))!);
+    expect(saved.activeWorkout).toBeNull();
+    expect(saved.history).toHaveLength(3);
+    expect(
+      saved.history.find(({ id }: WorkoutSession) => id === active.id),
+    ).toMatchObject({
+      finishedAt: minute + 42_000,
+      exercises: [
+        expect.objectContaining({
+          sets: [
+            expect.objectContaining({
+              weight: '20',
+              reps: '8',
+              otherSideReps: '10',
+            }),
+          ],
+        }),
+      ],
+    });
+    expect(reps()?.right).toMatchObject({ baseline: 6, value: 10, delta: 4 });
+    expect(reps()?.left).toMatchObject({ baseline: 8, value: 8, delta: 0 });
+    expect(view.root.findByType(TrainingVolume).props.totalVolume).toBe(640);
+    expect(reps()?.right.points.map(({ time }) => time)).toEqual([
+      prior.finishedAt,
+      minute + 42_000,
+    ]);
+  } finally {
+    if (view!)
+      await act(async () => {
+        view.unmount();
+      });
+    clock.mockRestore();
+    await AsyncStorage.clear();
+  }
+}, 15_000);

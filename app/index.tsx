@@ -218,16 +218,20 @@ function Stats({
           : next,
       );
     };
-    refresh();
+    // A workout can be saved or synchronized within the current minute.
+    // Use the actual clock on entry, history changes and foregrounding;
+    // only routine timer ticks may skip an unchanged minute.
+    const refreshExact = () => setNow(Date.now());
+    refreshExact();
     const timer = setInterval(refresh, 60_000);
     const subscription = AppState.addEventListener('change', (state) => {
-      if (state === 'active') refresh();
+      if (state === 'active') refreshExact();
     });
     return () => {
       clearInterval(timer);
       subscription.remove();
     };
-  }, [active]);
+  }, [active, history]);
   const analytics = useMemo(
     () => projectPeriodAnalytics(history, period, now),
     [history, period, now],

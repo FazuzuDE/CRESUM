@@ -162,3 +162,21 @@ axis, missing-data breaks, visible labels, distinct solid/dashed lines and
 markers. Do not change stored training records, load basis, 1RM, or layout
 schema. Full GitHub CI and physical narrow-screen, large-type, RTL, Light,
 Dark, Lime Tempo, and Raw acceptance remain required.
+
+### C20-02 — Same-minute Progress freshness
+
+The retained Progress pane used minute-bucket equality even on reentry.
+A newly completed workout could therefore be excluded by its prior clock
+until the next minute, hiding its per-side progress and volume. Refresh
+against the actual clock on pane entry, immutable history changes and
+foregrounding; retain the minute guard only for periodic ticks.
+
+Two existing mounted suites now cover reentry with synthetic future-dated
+history and the actual Finish workout confirmation and save path. Both
+regressions fail on the preceding implementation. The saved 20 kg ×
+8-left/10-right set appears immediately after the prior 8-left/6-right set,
+with right +4, left unchanged and combined volume 640 kg; a genuinely
+future-dated record remains excluded. Verify persisted history identity,
+no extra workout, unchanged existing filters and no UI design or schema
+changes. Local mounted tests establish the app logic, not physical-device
+acceptance.
