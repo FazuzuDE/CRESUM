@@ -1,6 +1,7 @@
 import { AppError } from './app-error';
 /* eslint-disable @typescript-eslint/no-require-imports -- Native APIs are loaded only on file actions; web uses a separate adapter. */
 import { MAX_BACKUP_BYTES } from './local-backup';
+import { verifyBackupExport } from './archive-integrity';
 
 export async function shareBackupFile(
   text: string,
@@ -27,6 +28,7 @@ export async function shareBackupFile(
         'backup_too_large',
         'Backup exceeds the 20 MiB file limit.',
       );
+    verifyBackupExport(text, await file.bytes());
     await Sharing.shareAsync(file.uri, {
       mimeType: format === 'csv' ? 'text/csv' : 'application/json',
       UTI:

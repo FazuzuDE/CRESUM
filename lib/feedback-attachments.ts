@@ -3,6 +3,7 @@ import { Directory, File, Paths } from 'expo-file-system';
 import type { ImagePickerAsset } from 'expo-image-picker';
 import { isAvailableAsync, shareAsync } from 'expo-sharing';
 import { strToU8, zipSync } from 'fflate';
+import { verifyFeedbackArchive } from './archive-integrity';
 
 export const feedbackAttachmentCountLimit = 5;
 const byteLimit = 20_000_000;
@@ -75,7 +76,13 @@ export async function shareFeedbackWithAttachments(
   exportDirectory.create();
   try {
     const archive = new File(exportDirectory, 'CRESUM-feedback.zip');
-    archive.write(zipSync(items, { level: 0 }));
+    const encoded = zipSync(items, { level: 0 });
+    await archive.write(encoded);
+    if (archive.size !== encoded.byteLength)
+      throw Error(
+        'The generated export could not be verified. No share was opened.',
+      );
+    verifyFeedbackArchive(encoded, await archive.bytes(), items);
     await shareAsync(archive.uri, {
       mimeType: 'application/zip',
       UTI: 'public.zip-archive',
