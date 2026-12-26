@@ -219,6 +219,11 @@ export default {
     'Pliki kopii zapasowej zawierają dane osobowe i nie są zaszyfrowane.',
   'backup.activeImport':
     'Zakończ lub odrzuć aktywny trening przed importem lub przywróceniem. Eksport pozostaje dostępny.',
+  'sync.savedHere': 'Zapisano na urządzeniu',
+  'sync.lastFull': 'Ostatnia pełna synchronizacja',
+  'sync.never': 'Jeszcze nie wykonano',
+  'sync.different': 'Wersje się różnią',
+  'sync.signIn': 'Zaloguj się, aby zsynchronizować',
   'sync.off': 'Backup w chmurze wyłączony',
   'sync.paused': 'Backup w chmurze jest zatrzymany',
   'sync.synced': 'Synded',

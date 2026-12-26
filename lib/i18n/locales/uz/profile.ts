@@ -223,6 +223,11 @@ export default {
     'Zaxira fayllarida shaxsiy maʼlumotlar bor va ular shifrlanmagan. Eksport uchun ulashish oynasida saqlash joyini tanlang.',
   'backup.activeImport':
     'Import yoki tiklashdan oldin faol mashgʻulotni yakunlang yoki bekor qiling. Eksport qilish mumkin.',
+  'sync.savedHere': 'Qurilmada saqlandi',
+  'sync.lastFull': 'Oxirgi toʻliq sinxronlash',
+  'sync.never': 'Hali bajarilmagan',
+  'sync.different': 'Versiyalar farq qiladi',
+  'sync.signIn': 'Sinxronlash uchun tizimga kiring',
   'sync.off': 'Bulutda zaxiralash oʻchiq',
   'sync.paused': 'Bulutda zaxiralash toʻxtatilgan',
   'sync.synced': 'Sinxronlandi',

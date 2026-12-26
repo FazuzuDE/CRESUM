@@ -218,6 +218,11 @@ export default {
     'Ätiýaçlyk nusgasynyň faýllarynda şahsy maglumatlar bar we olar şifrlenmedik. Eksport paýlaşma penjiresinde saklanjak ýerini saýlaň.',
   'backup.activeImport':
     'Import etmezden ýa-da dikeltmezden öň dowam edýän türgenleşigi tamamlaň ýa-da ýatyryň. Eksport henizem elýeterli.',
+  'sync.savedHere': 'Enjamda ýatda saklandy',
+  'sync.lastFull': 'Soňky doly sinhronlaşdyrma',
+  'sync.never': 'Entek geçirilmedi',
+  'sync.different': 'Wersiýalar tapawutlanýar',
+  'sync.signIn': 'Sinhronlaşdyrmak üçin ulgama giriň',
   'sync.off': 'Buluda ätiýaçlyk nusgasyny ýazmak öçürilen',
   'sync.paused': 'Buluda ätiýaçlyk nusgasyny ýazmak wagtlaýyn togtadylan',
   'sync.synced': 'Sinhronlandy',

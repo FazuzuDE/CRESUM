@@ -216,6 +216,11 @@ export default {
     'Súbory záloh obsahujú osobné údaje a nie sú šifrované. Pri exporte vyberte v ponuke zdieľania miesto uloženia.',
   'backup.activeImport':
     'Pred importom alebo obnovením dokončite alebo zahoďte rozpracovaný tréning. Export zostáva dostupný.',
+  'sync.savedHere': 'Uložené v zariadení',
+  'sync.lastFull': 'Posledná úplná synchronizácia',
+  'sync.never': 'Zatiaľ neprebehla',
+  'sync.different': 'Verzie sa líšia',
+  'sync.signIn': 'Na synchronizáciu sa prihláste',
   'sync.off': 'Zálohovanie v cloude je vypnuté',
   'sync.paused': 'Zálohovanie v cloude je pozastavené',
   'sync.synced': 'Synchronizované',

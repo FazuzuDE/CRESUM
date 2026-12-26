@@ -221,6 +221,11 @@ export default {
     'Back-upbestanden bevatten persoonlijke gegevens en zijn niet versleuteld. Kies een opgeslagen bestemming in de export sheet.',
   'backup.activeImport':
     'Maak je actieve training af of gooi deze weg voordat u deze importeert of herstelt. Exporteert blijft beschikbaar.',
+  'sync.savedHere': 'Op dit apparaat opgeslagen',
+  'sync.lastFull': 'Laatste volledige synchronisatie',
+  'sync.never': 'Nog niet uitgevoerd',
+  'sync.different': 'Versies verschillen',
+  'sync.signIn': 'Log in om te synchroniseren',
   'sync.off': 'Cloud back-up is uitgeschakeld',
   'sync.paused': 'Cloud-backup is gepauzeerd',
   'sync.synced': 'Gesynchroniseerd',

@@ -220,6 +220,11 @@ export default {
     'Sikkerhetskopier inneholder personopplysninger og er ikke kryptert. Velg lagringssted i delingsmenyen ved eksport.',
   'backup.activeImport':
     'Fullfør eller forkast den aktive økta før du importerer eller gjenoppretter. Du kan fortsatt eksportere.',
+  'sync.savedHere': 'Lagret på enheten',
+  'sync.lastFull': 'Siste fullstendige synkronisering',
+  'sync.never': 'Ikke ennå',
+  'sync.different': 'Versjonene er forskjellige',
+  'sync.signIn': 'Logg inn for å synkronisere',
   'sync.off': 'Sikkerhetskopiering i skyen er av',
   'sync.paused': 'Sikkerhetskopiering i skyen er satt på pause',
   'sync.synced': 'Synkronisert',

@@ -44,6 +44,7 @@ export const AppScrollView = forwardRef<
       // Pass null to reserve only the jump control on an active workout.
       workoutFooter?: ReactElement | null;
       focusMode?: boolean;
+      hideScrollReturn?: boolean;
       branded?: boolean;
       back?: BrandBackAction;
     }
@@ -53,6 +54,7 @@ export const AppScrollView = forwardRef<
     dockAware = false,
     workoutFooter,
     focusMode = false,
+    hideScrollReturn = false,
     branded = false,
     back,
     fixedHeader,
@@ -96,19 +98,20 @@ export const AppScrollView = forwardRef<
   const separateActions = focusMode
     ? !!workoutFooter
     : workoutFooter !== undefined;
-  const jump = focusMode ? null : (
-    <ScrollReturnButton
-      control={control}
-      inline={separateActions}
-      bottomOverlay={bottomOverlay}
-      safeAreaBottom={safeAreaEdges.includes('bottom')}
-      disabled={
-        (dockAware && tab?.visible === false) ||
-        props.horizontal ||
-        props.scrollEnabled === false
-      }
-    />
-  );
+  const jump =
+    focusMode || hideScrollReturn ? null : (
+      <ScrollReturnButton
+        control={control}
+        inline={separateActions}
+        bottomOverlay={bottomOverlay}
+        safeAreaBottom={safeAreaEdges.includes('bottom')}
+        disabled={
+          (dockAware && tab?.visible === false) ||
+          props.horizontal ||
+          props.scrollEnabled === false
+        }
+      />
+    );
   return (
     <BackSwipeBoundary style={[{ flex: 1 }, style]}>
       <ContentScrollView

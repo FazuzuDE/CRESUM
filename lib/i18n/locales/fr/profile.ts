@@ -219,6 +219,11 @@ export default {
     'Les fichiers de sauvegarde contiennent des données personnelles et ne sont pas chiffrés. Choisissez une destination dans le menu de partage.',
   'backup.activeImport':
     'Terminez ou abandonnez la séance en cours avant l’importation ou la restauration. L’exportation reste disponible.',
+  'sync.savedHere': 'Enregistré sur cet appareil',
+  'sync.lastFull': 'Dernière synchronisation complète',
+  'sync.never': 'Pas encore effectuée',
+  'sync.different': 'Les versions diffèrent',
+  'sync.signIn': 'Connectez-vous pour synchroniser',
   'sync.off': 'Sauvegarde cloud désactivée',
   'sync.paused': 'Sauvegarde cloud en pause',
   'sync.synced': 'Synchronisé',

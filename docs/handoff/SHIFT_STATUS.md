@@ -1,5 +1,26 @@
 # CRESUM shift status
 
+## 2026-12-26 — C14-01 history sync status
+
+Agent B (Кузьма) • [#639](https://github.com/FazuzuDE/CRESUM/issues/639)
+• work/issue-639 • base `a4b37a09a413e84369a3da46fdcea7c4eeedb433`,
+[develop CI 13/13](https://github.com/FazuzuDE/CRESUM/actions/runs/51998018807).
+Owner approved the Raw reference. Candidate includes completion and Account,
+per-owner full-sync time and five new strings across all 75 locale variants.
+The existing v1 sync ledger has an optional display field. Workout records,
+local backups and server APIs are unchanged. Regressions cover a lost reply,
+a pending ledger request with an empty queue, rejected pulls, stale writes,
+retry, restart and account changes. See [reference](VISUAL_GALLERY.md#c14-01).
+
+Local Expo online preflight hit a proxy timeout. Require the online check
+on the stamped draft head and the full parallel CI with existing limits.
+Use synthetic ru Raw web exports at 320×640, 374×700, 398×918. The fixture
+uses local mocked RPC responses, one completed exercise, HTTP 503 then retry.
+Check a single history record and one successful publish, last full exchange
+17:20 → 18:42 Europe/Berlin. No live account or device acceptance claimed.
+Lead (Валера) owns exact-head verification, integration conflicts and merge
+after green CI and visual acceptance. No concurrent versioned PR.
+
 This journal is a checkpoint, not a live CI dashboard. Before publishing, verify
 actual develop HEAD, open PRs, and CI of the exact latest merge SHA. Only one
 active versioned PR may target develop; old inactive drafts remain untouched.

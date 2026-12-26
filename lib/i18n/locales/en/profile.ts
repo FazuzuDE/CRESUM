@@ -215,6 +215,11 @@ export default {
     'Backup files contain personal data and are not encrypted. Choose a save destination in the export share sheet.',
   'backup.activeImport':
     'Finish or discard your active workout before importing or restoring. Export stays available.',
+  'sync.savedHere': 'Workout saved on this device',
+  'sync.lastFull': 'Last full sync',
+  'sync.never': 'Not yet',
+  'sync.different': 'Versions differ',
+  'sync.signIn': 'Sign in to sync',
   'sync.off': 'Cloud backup is off',
   'sync.paused': 'Cloud backup is paused',
   'sync.synced': 'Synced',

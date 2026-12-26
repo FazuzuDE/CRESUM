@@ -221,6 +221,11 @@ export default {
     'Fișierele cu copii de rezervă conțin date personale și nu sunt criptate. Alege destinația în meniul de distribuire pentru export.',
   'backup.activeImport':
     'Încheie antrenamentul în curs sau renunță la el înainte de import sau restaurare. Exportul rămâne disponibil.',
+  'sync.savedHere': 'Salvat pe dispozitiv',
+  'sync.lastFull': 'Ultima sincronizare completă',
+  'sync.never': 'Încă nu a avut loc',
+  'sync.different': 'Versiunile diferă',
+  'sync.signIn': 'Autentifică-te pentru sincronizare',
   'sync.off': 'Copia de rezervă în cloud este dezactivată',
   'sync.paused': 'Copia de rezervă în cloud este suspendată',
   'sync.synced': 'Sincronizat',

@@ -221,6 +221,11 @@ export default {
     'Sicherungsdateien enthalten persönliche Daten und sind nicht verschlüsselt. Wähle im Teilen-Menü ein Speicherziel.',
   'backup.activeImport':
     'Beende oder verwerfe dein aktives Training vor dem Import oder der Wiederherstellung. Der Export bleibt verfügbar.',
+  'sync.savedHere': 'Auf diesem Gerät gespeichert',
+  'sync.lastFull': 'Letzte vollständige Synchronisierung',
+  'sync.never': 'Noch nie',
+  'sync.different': 'Versionen unterscheiden sich',
+  'sync.signIn': 'Zum Synchronisieren anmelden',
   'sync.off': 'Cloud-Sicherung ist ausgeschaltet',
   'sync.paused': 'Cloud-Sicherung ist pausiert',
   'sync.synced': 'Synchronisiert',

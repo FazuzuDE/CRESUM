@@ -1,5 +1,18 @@
 # CRESUM Decision Log
 
+## C14-01
+
+The owner approved the compact C14-01 design and per-account persistence.
+A pull cursor can advance before upload. An empty intent list can coexist
+with an unresolved request. Neither proves full success. Store the device
+completion instant in optional `lastFullSyncAt` (epoch ms) on the existing
+`cresum_history_sync_v1` account only after confirmed pull, apply and push,
+with no remaining page, queued intent, request, resolution, conflict or
+rerun. Serialize the write and roll back invalidation during persistence.
+Older accounts start without a time. No backfill, workout migration, backup
+format, new service, RPC or database change. The timestamp is local evidence
+of the completed exchange, not a server-provided clock.
+
 ## 2026-12-26 — Competitive Roadmap follow-up
 
 The owner explicitly approved seven additions: P0 technique/artwork feedback

@@ -386,10 +386,17 @@ it('enables actual Account & Sync, merges history and keeps A history out of B u
       ),
     ).toEqual(['local', 'remote']);
     expect(a.sent).toEqual([{ userId: 'A', workoutId: 'local' }]);
+    expect(
+      view.root.findByType(HistorySyncPanel).props.snapshot.lastFullSyncAt,
+    ).toEqual(expect.any(Number));
     await act(async () => {
       a.switchTo('B');
       await tick();
     });
+    expect(
+      view.root.findByType(HistorySyncPanel).props.snapshot.lastFullSyncAt,
+    ).toBeUndefined();
+    expect(JSON.stringify(view.toJSON())).not.toContain('Last full sync');
     await act(async () => {
       button(view, 'Enable cloud backup')!.props.onPress();
       await tick();
@@ -571,6 +578,10 @@ it('saves a workout while signed out and reconciles it once after the same accou
       );
     };
     await assertSaved();
+    expect(JSON.stringify(view!.toJSON())).toContain(
+      'Workout saved on this device',
+    );
+    expect(JSON.stringify(view!.toJSON())).toContain('Sign in to sync');
     expect(a.sent).toEqual(sentBefore);
 
     await act(async () => {

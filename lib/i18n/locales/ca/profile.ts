@@ -224,6 +224,11 @@ export default {
     'Els fitxers de còpia de seguretat contenen dades personals i no estan xifrats. Tria on desar el fitxer al menú per compartir de l’exportació.',
   'backup.activeImport':
     'Acaba o descarta l’entrenament actiu abans d’importar o restaurar les dades. Pots continuar exportant.',
+  'sync.savedHere': 'Desat al dispositiu',
+  'sync.lastFull': 'Darrera sincronització completa',
+  'sync.never': 'Encara no s’ha fet',
+  'sync.different': 'Les versions són diferents',
+  'sync.signIn': 'Inicia la sessió per sincronitzar',
   'sync.off': 'La còpia de seguretat al núvol està desactivada',
   'sync.paused': 'La còpia de seguretat al núvol està en pausa',
   'sync.synced': 'Sincronitzat',

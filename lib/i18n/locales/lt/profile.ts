@@ -223,6 +223,11 @@ export default {
     'Atsarginių kopijų failuose yra asmens duomenų ir jie nešifruojami. Eksporto bendrinimo lange pasirinkite, kur išsaugoti failą.',
   'backup.activeImport':
     'Prieš importuodami ar atkurdami užbaikite vykstančią treniruotę arba jos atsisakykite. Eksportuoti vis tiek galite.',
+  'sync.savedHere': 'Išsaugota įrenginyje',
+  'sync.lastFull': 'Paskutinis visiškas sinchronizavimas',
+  'sync.never': 'Dar neatliktas',
+  'sync.different': 'Versijos skiriasi',
+  'sync.signIn': 'Prisijunkite, kad sinchronizuotumėte',
   'sync.off': 'Atsarginės kopijos debesyje išjungtos',
   'sync.paused': 'Atsarginės kopijos debesyje pristabdytos',
   'sync.synced': 'Sinchronizuota',

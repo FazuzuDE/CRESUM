@@ -223,6 +223,11 @@ export default {
     'Os ficheiros de copia de seguranza conteñen datos persoais e non están cifrados. Escolle un destino para gardalos no menú de compartir da exportación.',
   'backup.activeImport':
     'Remata ou descarta o adestramento activo antes de importar ou restaurar. A exportación segue dispoñible.',
+  'sync.savedHere': 'Gardado no dispositivo',
+  'sync.lastFull': 'Última sincronización completa',
+  'sync.never': 'Aínda non se realizou',
+  'sync.different': 'As versións son diferentes',
+  'sync.signIn': 'Inicia sesión para sincronizar',
   'sync.off': 'A copia de seguranza na nube está desactivada',
   'sync.paused': 'A copia de seguranza na nube está en pausa',
   'sync.synced': 'Sincronizado',

@@ -1,5 +1,19 @@
 # CRESUM — Product Definition
 
+## 2026-12-26 — C14-01 history sync status
+
+A completed workout gets its local confirmation after the store commits.
+A separate account-scoped indicator tracks history backup. Show cloud success
+in the recap only for a confirmed ID belonging to the current account.
+Distinguish disabled, paused, pending, syncing, synced, conflict, unavailable,
+failure and sign-in. A retryable error alone cannot establish offline status.
+Keep email sign-in optional and preserve local history through sign-out.
+
+Account shows the device-local completion time for the last successful
+full history exchange or an empty state. A failed retry keeps the previous
+value. Hide it on session errors or sign-out. Active workouts and settings
+are outside this receipt. See [the persistence decision](DECISIONS.md#c14-01).
+
 ## 2026-12-26 — Approved competitive follow-up
 
 Extend the current feedback flow so users can report a specific exercise's

@@ -219,6 +219,11 @@ export default {
     'Sikkerhedskopier indeholder personoplysninger og er ikke krypterede. Vælg en placering i delingsmenuen, når du eksporterer.',
   'backup.activeImport':
     'Afslut eller kassér den aktive træning, før du importerer eller gendanner. Du kan stadig eksportere.',
+  'sync.savedHere': 'Gemt på enheden',
+  'sync.lastFull': 'Seneste fulde synkronisering',
+  'sync.never': 'Ikke endnu',
+  'sync.different': 'Versionerne er forskellige',
+  'sync.signIn': 'Log ind for at synkronisere',
   'sync.off': 'Sikkerhedskopiering i skyen er slået fra',
   'sync.paused': 'Sikkerhedskopiering i skyen er sat på pause',
   'sync.synced': 'Synkroniseret',

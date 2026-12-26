@@ -213,6 +213,11 @@ export default {
     '백업 파일에는 개인정보가 포함되며 암호화되지 않습니다. 내보내기 공유 화면에서 저장 위치를 선택하세요.',
   'backup.activeImport':
     '가져오기 또는 복원 전에 진행 중인 운동을 완료하거나 버리세요. 내보내기는 계속 가능합니다.',
+  'sync.savedHere': '기기에 저장됨',
+  'sync.lastFull': '마지막 전체 동기화',
+  'sync.never': '아직 없음',
+  'sync.different': '버전이 다릅니다',
+  'sync.signIn': '동기화하려면 로그인하세요',
   'sync.off': '클라우드 백업 꺼짐',
   'sync.paused': '클라우드 백업 일시 중지',
   'sync.synced': '동기화됨',

@@ -220,6 +220,11 @@ export default {
     'Skedarët e kopjeve rezervë përmbajnë të dhëna personale dhe nuk janë të enkriptuar. Zgjidh ku t’i ruash në menynë e shpërndarjes kur i eksporton.',
   'backup.activeImport':
     'Përfundoje ose hidhe poshtë stërvitjen aktive para importit ose rikthimit. Eksporti mbetet i disponueshëm.',
+  'sync.savedHere': 'U ruajt në pajisje',
+  'sync.lastFull': 'Sinkronizimi i fundit i plotë',
+  'sync.never': 'Ende nuk është kryer',
+  'sync.different': 'Versionet ndryshojnë',
+  'sync.signIn': 'Hyr për të sinkronizuar',
   'sync.off': 'Kopjet rezervë në renë kompjuterike janë çaktivizuar',
   'sync.paused': 'Kopjet rezervë në renë kompjuterike janë pezulluar',
   'sync.synced': 'Sinkronizimi përfundoi',

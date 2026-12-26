@@ -216,6 +216,11 @@ export default {
     'Dublējumkopiju faili satur personas datus un nav šifrēti. Eksportējot izvēlies saglabāšanas vietu kopīgošanas izvēlnē.',
   'backup.activeImport':
     'Pirms importēšanas vai atjaunošanas pabeidz vai atmet pašreizējo treniņu. Eksportēšana joprojām ir pieejama.',
+  'sync.savedHere': 'Saglabāts ierīcē',
+  'sync.lastFull': 'Pēdējā pilnā sinhronizācija',
+  'sync.never': 'Vēl nav veikta',
+  'sync.different': 'Versijas atšķiras',
+  'sync.signIn': 'Pierakstieties, lai sinhronizētu',
   'sync.off': 'Dublēšana mākonī ir izslēgta',
   'sync.paused': 'Dublēšana mākonī ir apturēta',
   'sync.synced': 'Sinhronizēts',

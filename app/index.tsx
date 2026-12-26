@@ -42,6 +42,7 @@ import * as Linking from 'expo-linking';
 import { SharingHub } from '@/components/workout-sharing/SharingHub';
 import { SharingClient, sharingConfig } from '@/lib/workout-sharing/client';
 import { parsePlanLink } from '@/lib/workout-sharing/links';
+import { WorkoutSyncStatus } from '@/components/HistorySyncPanel';
 import { useHistorySync } from '@/components/useHistorySync';
 import { useAccount } from '@/components/useAccount';
 import type { AccountSectionProps } from '@/components/AccountSection';
@@ -646,6 +647,7 @@ function AppContent({
   const colors = useAppColors();
   const s = useStyles();
   const localization = useLocalization();
+  const { width: screenWidth } = useWindowDimensions();
   const { t, locale } = localization;
   const [onboardingState, setOnboardingState] = useState<OnboardingState>(
     initialOnboardingState,
@@ -1865,10 +1867,7 @@ function AppContent({
         </GlassDialog>
       ) : null}
       {tab === 'progress' && summary && recap ? (
-        <GlassDialog
-          transparency={notificationGlass.value}
-          onClose={() => setSummary(null)}
-        >
+        <GlassDialog opaque onClose={() => setSummary(null)}>
           <ContentScrollView
             style={s.notificationScroll}
             contentContainerStyle={s.notificationContent}
@@ -1880,27 +1879,31 @@ function AppContent({
                 color={colors.success}
                 accessible={false}
               />
-              <Text accessibilityRole="header" style={s.recapHeading}>
-                {t('workout.saved')}
+              <Text
+                accessibilityRole="header"
+                style={[
+                  s.recapHeading,
+                  screenWidth < 350 && typography.headline,
+                ]}
+              >
+                {t('sync.savedHere')}
               </Text>
             </View>
+            <WorkoutSyncStatus
+              snapshot={cloud.controls.snapshot}
+              workoutId={summary.id}
+              signedOut={account.snapshot.status === 'signed_out'}
+            />
             <Text style={s.h3}>{summary.name}</Text>
-            <View style={s.recapMetrics}>
-              <Text style={s.h3}>
-                {t('workout.elapsed', {
-                  time: duration(
-                    (summary.finishedAt ?? summary.startedAt) -
-                      summary.startedAt,
-                  ),
-                })}
-              </Text>
-              <Text style={s.h3}>
-                {t('workout.exercisesDone', { count: recap.exercises })}
-              </Text>
-              <Text style={s.h3}>
-                {t('home.volume', displayMass(recap.totalVolume))}
-              </Text>
-            </View>
+            <Text style={s.recapMetrics}>
+              {[
+                duration(
+                  (summary.finishedAt ?? summary.startedAt) - summary.startedAt,
+                ),
+                t('home.exercises', { count: recap.exercises }),
+                t('progress.valueKg', displayMass(recap.totalVolume)),
+              ].join(' · ')}
+            </Text>
             <Text style={s.sub}>
               {recap.change === undefined
                 ? t('volume.noComparison')
@@ -2647,13 +2650,8 @@ const useStyles = createThemedStyles((colors) => ({
   notificationScroll: { flexGrow: 0, flexShrink: 1 },
   notificationContent: { gap: spacing.sm },
   recapTitle: { flexDirection: 'row', alignItems: 'center', gap: spacing.xs },
-  recapHeading: { ...typography.title2, color: colors.textPrimary, flex: 1 },
-  recapMetrics: {
-    padding: spacing.sm,
-    backgroundColor: colors.surfaceSubtle,
-    borderRadius: radius.md,
-    gap: spacing.xs,
-  },
+  recapHeading: { ...typography.title3, color: colors.textPrimary, flex: 1 },
+  recapMetrics: { ...typography.subheadline, color: colors.textSecondary },
   empty: {
     flex: 1,
     alignItems: 'center',

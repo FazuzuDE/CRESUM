@@ -219,6 +219,11 @@ export default {
     'Rugsteunlêers bevat persoonlike data en is nie geënkripteer nie. Kies ’n stoorplek in die deelkieslys wanneer jy uitvoer.',
   'backup.activeImport':
     'Voltooi jou aktiewe oefensessie of gooi dit weg voordat jy invoer of herstel. Jy kan steeds uitvoer.',
+  'sync.savedHere': 'Op die toestel gestoor',
+  'sync.lastFull': 'Laaste volledige sinchronisasie',
+  'sync.never': 'Nog nie gedoen nie',
+  'sync.different': 'Weergawes verskil',
+  'sync.signIn': 'Meld aan om te sinchroniseer',
   'sync.off': 'Wolkrugsteun is af',
   'sync.paused': 'Wolkrugsteun is onderbreek',
   'sync.synced': 'Gesinkroniseer',

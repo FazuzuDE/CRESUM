@@ -220,6 +220,11 @@ export default {
     'Varukoopiafailid sisaldavad isikuandmeid ega ole krüpteeritud. Vali salvestuskoht eksportimisel avanevas jagamismenüüs.',
   'backup.activeImport':
     'Enne importimist või taastamist lõpeta aktiivne treening või loobu sellest. Eksport on endiselt saadaval.',
+  'sync.savedHere': 'Seadmesse salvestatud',
+  'sync.lastFull': 'Viimane täielik sünkroonimine',
+  'sync.never': 'Pole veel toimunud',
+  'sync.different': 'Versioonid erinevad',
+  'sync.signIn': 'Sünkroonimiseks logi sisse',
   'sync.off': 'Pilvevarundus on välja lülitatud',
   'sync.paused': 'Pilvevarundus on peatatud',
   'sync.synced': 'Sünkroonitud',

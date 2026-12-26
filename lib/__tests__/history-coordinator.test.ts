@@ -434,6 +434,7 @@ it('recovers server-success/client-timeout on restart without duplicate publicat
     status: 'error',
     kind: 'retryable',
   });
+  expect(x.engine.getSnapshot().lastFullSyncAt).toBeUndefined();
   expect(x.server.events).toHaveLength(1);
   x.engine.dispose();
   const next = x.create();
@@ -475,6 +476,7 @@ it('keeps both sides on a same-ID conflict and never reports Synced', async () =
     status: 'error',
     kind: 'conflict',
   });
+  expect(x.engine.getSnapshot().lastFullSyncAt).toBeUndefined();
   expect(x.store.getSnapshot().data.history[0].name).toBe('local');
   expect(x.server.rows.get('A')!.get('local')!.workout!.name).toBe(
     'different cloud',
@@ -776,4 +778,154 @@ it('does not undo a legacy ID-only import or publish an unverified legacy deleti
     workout: old,
     revision: 1,
   });
+});
+
+it('preserves the last full receipt on failure and restart, hides it on account changes and ignores stale pulls', async () => {
+  const x = await setup();
+  const api = x.server.api('A');
+  await x.engine.setAccount('A', api);
+  await x.engine.enable();
+  const stamp = x.engine.getSnapshot().lastFullSyncAt;
+  expect(stamp).toEqual(expect.any(Number));
+  expect(x.engine.getSnapshot().confirmedIds?.has('local')).toBe(true);
+  x.engine.changed();
+  expect(x.engine.getSnapshot().status).toBe('pending');
+  await x.engine.request();
+  const saved = x.engine.getSnapshot().lastFullSyncAt;
+  x.engine.dispose();
+  const next = x.create();
+  await next.setAccount('A', {
+    ...api,
+    pull: async () => {
+      throw new Error('network');
+    },
+  });
+  expect(next.getSnapshot()).toMatchObject({
+    status: 'error',
+    kind: 'retryable',
+    lastFullSyncAt: saved,
+  });
+  let release!: () => void;
+  const hold = new Promise<void>((r) => {
+    release = r;
+  });
+  let started!: () => void;
+  const ready = new Promise<void>((r) => {
+    started = r;
+  });
+  const late = next.setAccount('A', {
+    ...api,
+    pull: async () => {
+      started();
+      await hold;
+      return api.pull();
+    },
+  });
+  await ready;
+  await next.setAccount(null);
+  expect(next.getSnapshot().lastFullSyncAt).toBeUndefined();
+  await next.setAccount('B', x.server.api('B'));
+  expect(next.getSnapshot().lastFullSyncAt).toBeUndefined();
+  await next.enable();
+  expect(next.getSnapshot().confirmedIds?.has('local')).toBe(false);
+  release();
+  await late;
+  expect(next.getSnapshot().ownerId).toBe('B');
+  expect(
+    JSON.parse(x.values.get(HISTORY_LEDGER_KEY)!).accounts[0].lastFullSyncAt,
+  ).toBe(saved);
+});
+
+it('does not stamp an orphan request even with an empty intent queue', async () => {
+  const x = await setup([]);
+  await x.engine.setAccount('A', x.server.api('A'));
+  x.values.set(
+    HISTORY_LEDGER_KEY,
+    JSON.stringify({
+      version: 1,
+      claims: [],
+      accounts: [
+        {
+          userId: 'A',
+          enabled: true,
+          facts: [],
+          requests: [
+            {
+              id: 'missing',
+              hash: 'a'.repeat(64),
+              expectedRevision: null,
+              token: { generation: 'g', entityId: 'missing', sequence: 1 },
+            },
+          ],
+        },
+      ],
+    }),
+  );
+  await x.engine.request();
+  expect(x.engine.getSnapshot().status).toBe('pending');
+  expect(x.engine.getSnapshot().lastFullSyncAt).toBeUndefined();
+});
+
+it('rolls back a receipt invalidated during its storage write', async () => {
+  const x = await setup();
+  const save = x.storage.setItem;
+  let invalidate = true;
+  x.storage.setItem = async (k, v) => {
+    await save(k, v);
+    if (
+      invalidate &&
+      k === HISTORY_LEDGER_KEY &&
+      JSON.parse(v).accounts[0]?.lastFullSyncAt
+    ) {
+      invalidate = false;
+      await x.engine.setAccount(null);
+    }
+  };
+  await x.engine.setAccount('A', x.server.api('A'));
+  await x.engine.enable();
+  expect(invalidate).toBe(false);
+  expect(
+    JSON.parse(x.values.get(HISTORY_LEDGER_KEY)!).accounts[0].lastFullSyncAt,
+  ).toBeUndefined();
+  expect(x.engine.getSnapshot().lastFullSyncAt).toBeUndefined();
+});
+it('keeps the previous receipt across rejected pulls and only advances after retry', async () => {
+  const x = await setup();
+  const api = x.server.api('A');
+  let problem: 'auth' | 'retryable' | null = null;
+  const clock = jest.spyOn(Date, 'now').mockReturnValue(1800000000000);
+  try {
+    await x.engine.setAccount('A', {
+      ...api,
+      pull: async (...args) => {
+        if (problem) throw new HistoryProtocolError(problem);
+        return api.pull(...args);
+      },
+    });
+    await x.engine.enable();
+    const stamp = x.engine.getSnapshot().lastFullSyncAt;
+    expect(stamp).toBe(Date.now());
+    clock.mockReturnValue(1800000060000);
+    problem = 'retryable';
+    await x.engine.request();
+    expect(x.engine.getSnapshot()).toMatchObject({
+      kind: 'retryable',
+      lastFullSyncAt: stamp,
+    });
+    problem = 'auth';
+    await x.engine.request();
+    expect(x.engine.getSnapshot().lastFullSyncAt).toBeUndefined();
+    expect(
+      JSON.parse(x.values.get(HISTORY_LEDGER_KEY)!).accounts[0].lastFullSyncAt,
+    ).toBe(stamp);
+    problem = null;
+    await x.engine.request(true);
+    expect(x.engine.getSnapshot()).toMatchObject({
+      status: 'synced',
+      lastFullSyncAt: Date.now(),
+    });
+    expect(x.server.events).toHaveLength(1);
+  } finally {
+    clock.mockRestore();
+  }
 });

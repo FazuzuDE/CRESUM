@@ -152,6 +152,9 @@ function AccountSectionContent({
         </>
       ) : (
         <>
+          {snapshot.status === 'signed_out' && snapshot.configured ? (
+            <Text style={s.title}>{t('sync.signIn')}</Text>
+          ) : null}
           <Text style={s.copy}>{t('account.optional')}</Text>
           {!snapshot.configured && snapshot.status !== 'initializing' ? (
             <Text style={s.copy}>{t('account.unavailable')}</Text>

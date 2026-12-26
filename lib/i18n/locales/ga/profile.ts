@@ -221,6 +221,11 @@ export default {
     'Tá sonraí pearsanta i gcomhaid chúltaca agus níl siad criptithe. Roghnaigh áit shábhála sa roghchlár comhroinnte agus an comhad á easpórtáil.',
   'backup.activeImport':
     'Críochnaigh nó caith uait an seisiún gníomhach roimh iompórtáil nó athchóiriú. Tá easpórtáil ar fáil fós.',
+  'sync.savedHere': 'Sábháilte ar an ngléas',
+  'sync.lastFull': 'An sioncronú iomlán is déanaí',
+  'sync.never': 'Ní dhearnadh fós é',
+  'sync.different': 'Tá na leaganacha difriúil',
+  'sync.signIn': 'Sínigh isteach chun sioncronú',
   'sync.off': 'Tá cúltaca néil múchta',
   'sync.paused': 'Tá cúltaca néil ar sos',
   'sync.synced': 'Sioncronaithe',

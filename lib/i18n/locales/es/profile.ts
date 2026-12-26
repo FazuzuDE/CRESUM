@@ -224,6 +224,11 @@ export default {
     'Los archivos de copia de seguridad contienen datos personales y no están cifrados. Elija un destino guardado en la hoja de acciones de exportación.',
   'backup.activeImport':
     'Terminar o desechar su entrenamiento activo antes de importar o restaurar. Exportar permanece disponible.',
+  'sync.savedHere': 'Guardado en el dispositivo',
+  'sync.lastFull': 'Última sincronización completa',
+  'sync.never': 'Aún no se ha realizado',
+  'sync.different': 'Las versiones difieren',
+  'sync.signIn': 'Inicia sesión para sincronizar',
   'sync.off': 'Copia de seguridad en la nube desactivada',
   'sync.paused': 'La copia de seguridad de la nube está pausada',
   'sync.synced': 'Sincronizado',

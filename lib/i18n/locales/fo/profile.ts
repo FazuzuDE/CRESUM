@@ -215,6 +215,11 @@ export default {
     'Trygdaravritsfílur innihalda persónligar dátur og eru ikki bronglaðar. Vel goymslustað í deilingarvalmyndini við útflutningi.',
   'backup.activeImport':
     'Ger lidnan ella strika virkna venjingartíman, áðrenn tú flytur inn ella endurskapar. Útflutningur er framvegis tøkur.',
+  'sync.savedHere': 'Goymt á tólinum',
+  'sync.lastFull': 'Seinasta fulla samstilling',
+  'sync.never': 'Ikki enn',
+  'sync.different': 'Útgávurnar eru ymiskar',
+  'sync.signIn': 'Rita inn fyri at samstilla',
   'sync.off': 'Trygdaravrit í skýnum er óvirkið',
   'sync.paused': 'Trygdaravrit í skýnum er steðgað',
   'sync.synced': 'Samstillt',

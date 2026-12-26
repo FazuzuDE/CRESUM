@@ -1,6 +1,10 @@
 import { createThemedStyles } from '@/components/AppThemeProvider';
-import { LocalizedText as Text } from '@/components/LayoutDirection';
+import {
+  LocalizedText as Text,
+  DirectionalIcon as Ionicons,
+} from '@/components/LayoutDirection';
 import { useLocalization } from './LocalizationProvider';
+import { formatDate } from '@/lib/i18n/format';
 import { View } from 'react-native';
 import { AppButton } from './AppButton';
 import type { HistorySyncSnapshot } from '@/lib/sync/history-coordinator';
@@ -23,6 +27,45 @@ export type HistorySyncControls = {
   review?: HistoryReviewActions;
   onReview?: () => void;
 };
+
+const states = {
+  disabled: ['sync.off', 'phone-portrait-outline', 'textSecondary'],
+  paused: ['sync.paused', 'pause-circle-outline', 'warning'],
+  pending: ['sync.pending', 'cloud-upload-outline', 'warning'],
+  synced: ['sync.synced', 'cloud-done-outline', 'success'],
+  syncing: ['sync.syncing', 'sync-outline', 'primary'],
+  unavailable: ['sync.unavailable', 'cloud-outline', 'textSecondary'],
+  error: ['sync.error', 'alert-circle-outline', 'danger'],
+  conflict: ['sync.different', 'git-compare-outline', 'warning'],
+  auth: ['sync.signIn', 'person-outline', 'textSecondary'],
+} as const;
+function syncState({ status, kind }: HistorySyncSnapshot) {
+  return kind === 'auth' || kind === 'conflict' ? kind : status;
+}
+export function WorkoutSyncStatus({
+  snapshot,
+  workoutId,
+  signedOut,
+}: {
+  snapshot: HistorySyncSnapshot;
+  workoutId: string;
+  signedOut: boolean;
+}) {
+  const s = useStyles();
+  const { t } = useLocalization();
+  const state = signedOut ? 'auth' : syncState(snapshot);
+  // Account-wide success cannot vouch for a different owner's workout.
+  if (state === 'synced' && !snapshot.confirmedIds?.has(workoutId)) return null;
+  const [key, icon, color] = states[state];
+  return (
+    <View style={s.recap}>
+      <Ionicons accessible={false} name={icon} size={20} style={s[color]} />
+      <Text accessibilityLiveRegion="polite" style={[s.copy, s.flex]}>
+        {t(key)}
+      </Text>
+    </View>
+  );
+}
 export function HistorySyncPanel({
   snapshot,
   onEnable,
@@ -31,65 +74,108 @@ export function HistorySyncPanel({
   onReview,
 }: HistorySyncControls) {
   const s = useStyles();
-  const { t } = useLocalization();
-  const { status, kind } = snapshot;
-  const title =
-    status === 'disabled'
-      ? t('sync.off')
-      : status === 'paused'
-        ? t('sync.paused')
-        : status === 'synced'
-          ? t('sync.synced')
-          : status === 'syncing'
-            ? t('sync.syncing')
-            : status === 'error'
-              ? t('sync.error')
-              : status === 'unavailable'
-                ? t('sync.unavailable')
-                : t('sync.pending');
+  const { t, locale } = useLocalization();
+  const { status, kind, lastFullSyncAt } = snapshot;
+  const [key, icon, color] = states[syncState(snapshot)];
   const detail =
     status === 'disabled'
-      ? t('sync.offHint')
+      ? 'sync.offHint'
       : status === 'paused'
-        ? t('sync.pausedHint')
+        ? 'sync.pausedHint'
         : status === 'synced'
-          ? t('sync.syncedHint')
+          ? 'sync.syncedHint'
           : kind === 'conflict'
-            ? t('sync.conflictHint')
+            ? 'sync.conflictHint'
             : kind === 'unsupported'
-              ? t('equipment.syncPending')
+              ? 'equipment.syncPending'
               : kind === 'auth'
-                ? t('sync.authHint')
+                ? 'sync.authHint'
                 : kind === 'invalid'
-                  ? t('sync.invalidHint')
-                  : t('sync.localHint');
+                  ? 'sync.invalidHint'
+                  : 'sync.localHint';
+  const compare = kind === 'conflict' && review && onReview;
+  const enable = status === 'disabled' || status === 'paused';
+  const action = compare
+    ? 'sync.review'
+    : status === 'disabled'
+      ? 'sync.enable'
+      : status === 'paused'
+        ? 'sync.resume'
+        : status === 'error'
+          ? 'common.retry'
+          : status === 'syncing'
+            ? 'sync.syncing'
+            : 'sync.now';
   return (
     <View style={s.root}>
-      <Text style={s.title} accessibilityLiveRegion="polite">
-        {title}
-      </Text>
-      <Text style={s.copy}>{detail}</Text>
-      {kind === 'conflict' && review && onReview ? (
-        <AppButton title={t('sync.review')} onPress={onReview} />
+      <View style={s.row}>
+        <Ionicons accessible={false} name={icon} size={24} style={s[color]} />
+        <View style={s.flex}>
+          <Text style={s.title} accessibilityLiveRegion="polite">
+            {t(key)}
+          </Text>
+          <Text style={s.copy}>{t(detail)}</Text>
+        </View>
+      </View>
+      {status !== 'disabled' && status !== 'unavailable' && kind !== 'auth' ? (
+        <View style={s.time}>
+          <Text style={s.label}>{t('sync.lastFull')}</Text>
+          <Text style={s.stamp}>
+            {lastFullSyncAt
+              ? formatDate(locale, lastFullSyncAt, {
+                  day: 'numeric',
+                  month: 'short',
+                  year:
+                    new Date(lastFullSyncAt).getFullYear() ===
+                    new Date().getFullYear()
+                      ? undefined
+                      : 'numeric',
+                  hour: '2-digit',
+                  minute: '2-digit',
+                })
+              : t('sync.never')}
+          </Text>
+        </View>
       ) : null}
       <AppButton
-        title={
-          status === 'disabled'
-            ? t('sync.enable')
-            : status === 'paused'
-              ? t('sync.resume')
-              : t('sync.now')
-        }
+        title={t(action)}
         disabled={status === 'syncing' || status === 'unavailable'}
-        onPress={
-          status === 'disabled' || status === 'paused' ? onEnable : onSync
-        }
+        onPress={compare || (enable ? onEnable : onSync)}
       />
     </View>
   );
 }
 const useStyles = createThemedStyles((colors) => ({
-  root: { gap: spacing.sm },
+  root: {
+    gap: spacing.md,
+    borderTopWidth: 1,
+    borderTopColor: colors.separator,
+    paddingTop: spacing.md,
+  },
+  flex: { flex: 1, minWidth: 0, gap: spacing.xxs },
+  row: { flexDirection: 'row', alignItems: 'flex-start', gap: spacing.xs },
+  recap: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: spacing.xs,
+    paddingStart: spacing.xl,
+    borderBottomWidth: 1,
+    borderBottomColor: colors.separator,
+    paddingBottom: spacing.sm,
+  },
   title: { ...typography.headline, color: colors.textPrimary },
-  copy: { ...typography.body, color: colors.textSecondary },
+  copy: { ...typography.subheadline, color: colors.textSecondary },
+  time: { gap: spacing.xxs },
+  label: { ...typography.footnote, color: colors.textSecondary },
+  stamp: {
+    ...typography.subheadline,
+    fontWeight: '600',
+    color: colors.textPrimary,
+    fontVariant: ['tabular-nums'],
+  },
+  success: { color: colors.success },
+  primary: { color: colors.primary },
+  danger: { color: colors.danger },
+  warning: { color: colors.warning },
+  textSecondary: { color: colors.textSecondary },
 }));

@@ -1,5 +1,16 @@
 # CRESUM Design System v1.0
 
+## 2026-12-26 — C14-01 history sync status
+
+The approved [C14-01 reference](handoff/VISUAL_GALLERY.md#c14-01)
+separates the local save check from a small, labeled cloud state. Keep the
+workout name and wrapping metrics below a divider in the opaque completion
+dialog. Preserve the existing volume comparison, effort controls and Done.
+Use the same status icon and text in Account, with a description, last full
+exchange and one primary action. Keep Sign Out separate and available during
+sync. Keep scrolling available without a floating button covering Retry.
+Respect dynamic type, RTL, theme tokens and the 320–398 pt layout.
+
 ## 2026-12-26 — Raw set entry from an active workout (#633)
 
 Opening a standard strength set from its weight or repetitions in an active

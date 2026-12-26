@@ -216,6 +216,11 @@ export default {
     'Varmuuskopiotiedostot sisältävät henkilötietoja, eikä niitä ole salattu. Valitse tallennuskohde viennin jakovalikosta.',
   'backup.activeImport':
     'Päätä tai hylkää käynnissä oleva treeni ennen tuontia tai palautusta. Vienti on edelleen käytettävissä.',
+  'sync.savedHere': 'Tallennettu laitteelle',
+  'sync.lastFull': 'Viimeisin täydellinen synkronointi',
+  'sync.never': 'Ei vielä tehty',
+  'sync.different': 'Versiot eroavat toisistaan',
+  'sync.signIn': 'Kirjaudu sisään synkronoidaksesi',
   'sync.off': 'Pilvivarmuuskopiointi ei ole käytössä',
   'sync.paused': 'Pilvivarmuuskopiointi on tauolla',
   'sync.synced': 'Synkronoitu',

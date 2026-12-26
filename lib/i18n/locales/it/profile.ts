@@ -218,6 +218,11 @@ export default {
     'I file di backup contengono dati personali e non sono crittografati. Scegliere una destinazione di salvataggio nel foglio di condivisione di esportazione.',
   'backup.activeImport':
     'Termina o scarta il tuo allenamento attivo prima di importare o ripristinare. Esporta rimane disponibile.',
+  'sync.savedHere': 'Salvato sul dispositivo',
+  'sync.lastFull': 'Ultima sincronizzazione completa',
+  'sync.never': 'Non ancora eseguita',
+  'sync.different': 'Le versioni sono diverse',
+  'sync.signIn': 'Accedi per sincronizzare',
   'sync.off': 'Il backup del cloud è disattivato',
   'sync.paused': 'Il backup del cloud è in pausa',
   'sync.synced': 'Sincronizzato',

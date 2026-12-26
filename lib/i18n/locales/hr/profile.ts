@@ -215,6 +215,11 @@ export default {
     'Sigurnosne kopije sadrže osobne podatke i nisu šifrirane. Pri izvozu odaberi odredište u izborniku za dijeljenje.',
   'backup.activeImport':
     'Završi ili odbaci trening u tijeku prije uvoza ili vraćanja. Izvoz ostaje dostupan.',
+  'sync.savedHere': 'Spremljeno na uređaju',
+  'sync.lastFull': 'Posljednja potpuna sinkronizacija',
+  'sync.never': 'Još nije izvršena',
+  'sync.different': 'Verzije se razlikuju',
+  'sync.signIn': 'Prijavite se za sinkronizaciju',
   'sync.off': 'Sigurnosno kopiranje u oblak je isključeno',
   'sync.paused': 'Sigurnosno kopiranje u oblak je pauzirano',
   'sync.synced': 'Sinkronizirano',

@@ -216,6 +216,11 @@ export default {
     'A biztonsági mentések személyes adatokat tartalmaznak, és nincsenek titkosítva. Exportáláskor a megosztási menüben választhatsz mentési helyet.',
   'backup.activeImport':
     'Importálás vagy visszaállítás előtt fejezd be vagy vesd el a folyamatban lévő edzést. Az exportálás továbbra is elérhető.',
+  'sync.savedHere': 'Mentve az eszközön',
+  'sync.lastFull': 'Utolsó teljes szinkronizálás',
+  'sync.never': 'Még nem történt meg',
+  'sync.different': 'A verziók eltérnek',
+  'sync.signIn': 'A szinkronizáláshoz jelentkezz be',
   'sync.off': 'A felhőalapú mentés ki van kapcsolva',
   'sync.paused': 'A felhőalapú mentés szünetel',
   'sync.synced': 'Szinkronizálva',
