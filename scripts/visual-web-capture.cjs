@@ -1256,6 +1256,11 @@ async function main() {
         await hide.click();
         await verifyIcon(keyboardMode, false);
         assert.equal(await ruler.getAttribute('aria-valuetext'), '35');
+        assert.equal(
+          await ruler.getByText('35', { exact: true }).count(),
+          0,
+          'The central tick must not repeat the weight above the needle',
+        );
         assert.ok(await save.isEnabled());
         await checkPopup(panel, 'active-ruler.png');
         await details.click();

@@ -159,7 +159,7 @@ export function SetEntrySheet({
     })),
   );
   const [failure, setFailure] = useState(set.performedToFailure === true);
-  const [showDetailsOpen, setShowDetailsOpen] = useState(
+  const [detailsOpen, setDetailsOpen] = useState(
     !!set.dropSegments?.length || set.performedToFailure === true,
   );
   const [mode, setMode] = useState<'wheel' | 'keypad'>('wheel');
@@ -239,11 +239,11 @@ export function SetEntrySheet({
   const directEntry = compactEntry && !planHost;
   const reduceTransparency = useReducedTransparency(directEntry);
   const scrollEntry = compactEntry
-    ? showDetailsOpen && (directEntry || height < 700)
+    ? detailsOpen && (directEntry || height < 700)
     : !!planHost && rawRuler;
-  const cards = compactEntry && !showDetailsOpen;
+  const cards = compactEntry && !detailsOpen;
   const narrowPlan = compactEntry && width < 375;
-  const showDetails = !compactEntry || showDetailsOpen;
+  const showDetails = !compactEntry || detailsOpen;
   const compactFace = useRawFace(compactEntry);
   const planTitle =
     setType === 'warmup' && planWarmNumber !== undefined
@@ -551,14 +551,14 @@ export function SetEntrySheet({
           <Pressable
             accessibilityRole="button"
             accessibilityLabel={t('workout.setType')}
-            aria-expanded={showDetailsOpen}
+            aria-expanded={detailsOpen}
             accessibilityState={{
-              expanded: showDetailsOpen,
+              expanded: detailsOpen,
               disabled: locked,
             }}
             disabled={locked}
             style={s.planIcon}
-            onPress={() => setShowDetailsOpen((value) => !value)}
+            onPress={() => setDetailsOpen((value) => !value)}
           >
             <Icon
               name="options-outline"

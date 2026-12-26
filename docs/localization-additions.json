@@ -12802,5 +12802,29 @@
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:color/JsxAttributes",
     "kind": "internal",
     "reason": "V11 keyboard glyph color."
+  },
+  {
+    "file": "components/SetEntrySheet.tsx",
+    "line": 1119,
+    "text": "top",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/JsxExpression/JsxAttribute:edges",
+    "kind": "internal",
+    "reason": "Safe-area edge for the compact set editor. The panel provides its own bottom inset."
+  },
+  {
+    "file": "components/SetEntrySheet.tsx",
+    "line": 1119,
+    "text": "left",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/JsxExpression/JsxAttribute:edges",
+    "kind": "internal",
+    "reason": "Safe-area edge for the compact set editor. The panel provides its own bottom inset."
+  },
+  {
+    "file": "components/SetEntrySheet.tsx",
+    "line": 1119,
+    "text": "right",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/JsxExpression/JsxAttribute:edges",
+    "kind": "internal",
+    "reason": "Safe-area edge for the compact set editor. The panel provides its own bottom inset."
   }
 ]
