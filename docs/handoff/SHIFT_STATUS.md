@@ -500,3 +500,28 @@ active versioned PR may target develop; old inactive drafts remain untouched.
   visual approval and Lead coordination. No baseline approval, native
   device, haptic, sound, inertia or release acceptance. Other Raw sheets
   and common downward dismissal belong to a separate task.
+
+## 2026-12-26 — #622 merged, Raw V11 card treatment
+
+- Owner accepted the actual corrected V11 comparison at
+  `959d83013f80339fec51446f3cdb40830d2f21b2`.
+  [PR #622](https://github.com/FazuzuDE/CRESUM/pull/622) merged as
+  `84843a2ac87e9d37500045e41904e0366eb9c2f0` (0.6.22).
+  All 19 changed file blobs match the accepted head.
+- [Exact PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51933680490)
+  and [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/51936317411)
+  both passed all 13 mandatory jobs. Actual Raw/RU web comparison restores
+  the two cards and footer; the accepted cards are 12 px taller to retain
+  the ruler and neighboring wheel values. Independent two-context captures
+  at 398 × 918, 374 × 700 and 320 × 640 have zero repeat drift, including
+  keypad returns. Fractional 18,55, RTL, alternate repetitions, save,
+  cancellation and drag verified on web; physical-device acceptance,
+  audio, haptics and store releases remain separate.
+- Agent A reserves [Issue #623](https://github.com/FazuzuDE/CRESUM/issues/623)
+  for C20-02 same-minute Progress chart correctness, with no layout or
+  persistence changes. The two mounted regressions reproduced stale
+  right-side repetitions before correction; all 25 tests in their existing
+  two suites passed after correction, as did TypeScript and targeted lint.
+  The local fresh locked install succeeded, but the online Expo CLI call
+  timed out at the HTTP proxy; the mandatory fresh online CI check remains
+  required on the exact candidate. Keep one active numbered PR.

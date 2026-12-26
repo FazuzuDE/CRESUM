@@ -6,6 +6,8 @@ import { ExerciseStatistics } from '../../components/ExerciseStatistics';
 import { ExercisePerformance } from '../../components/ExercisePerformance';
 import { BodyWeight } from '../../components/BodyWeight';
 import { TrainingVolume } from '../../components/TrainingVolume';
+import { ProgressScrollView } from '../../components/ProgressScrollView';
+import { projectBilateralReps } from '../widget-metrics';
 import { VolumeTrendChart } from '../../components/VolumeTrendChart';
 import { EstimatedOneRepMaxSeries } from '../../components/EstimatedOneRepMaxSeries';
 import { projectEstimatedOneRepMaxSeries } from '../exercise-performance';
@@ -624,5 +626,90 @@ it('keeps chart selection and activation within the visible workouts after narro
     expect(JSON.stringify(values)).toBe(before);
   } finally {
     act(() => ui.view.unmount());
+  }
+});
+
+it('refreshes completed progress on returning within the same minute without admitting future data', async () => {
+  await AsyncStorage.clear();
+  const clock = jest.spyOn(Date, 'now').mockReturnValue(now + 10_000);
+  const record = (
+    id: string,
+    finishedAt: number,
+    left: number,
+    right: number,
+  ) =>
+    ({
+      id,
+      templateId: 'custom',
+      name: id,
+      startedAt: finishedAt - 600_000,
+      finishedAt,
+      currentExerciseIndex: 0,
+      restDurationSeconds: 90,
+      exercises: [
+        {
+          id: id + '-exercise',
+          libraryId: 'single-leg-seated-leg-curl',
+          name: 'Seated leg curl',
+          muscle: 'Hamstrings',
+          sets: [
+            {
+              id: id + '-set',
+              weight: '20',
+              reps: String(left),
+              otherSideReps: String(right),
+              completedAt: finishedAt,
+            },
+          ],
+        },
+      ],
+    }) satisfies WorkoutSession;
+  // Synthetic history intentionally includes records later than the initial
+  // clock. The real Progress entry point must filter them by the live clock.
+  const prior = record('prior', now - 86_400_000, 8, 6);
+  const improved = record('improved', now + 42_000, 8, 10);
+  const future = record('future', now + 58_000, 99, 99);
+  await AsyncStorage.setItem(
+    STATE_KEY,
+    JSON.stringify({
+      schemaVersion: 1,
+      activeWorkout: null,
+      history: [future, improved, prior],
+      templates: [],
+    }),
+  );
+  const ui = await setup(<App />);
+  const open = async (tab: string) => {
+    await act(async () => {
+      ui.view.root.findByType(Dock).props.onChange(tab);
+    });
+  };
+  const reps = () => {
+    const { history, now } =
+      ui.view.root.findByType(ProgressScrollView).props.data;
+    return projectBilateralReps(
+      history,
+      { kind: 'reps', exercise: 'single-leg-seated-leg-curl', period: '4W' },
+      now,
+    );
+  };
+  try {
+    await open('progress');
+    expect(reps()?.right.value).toBe(6);
+    expect(ui.view.root.findByType(TrainingVolume).props.totalVolume).toBe(280);
+    await open('home');
+    clock.mockReturnValue(now + 45_000);
+    await open('progress');
+    expect(reps()?.right).toMatchObject({ baseline: 6, value: 10, delta: 4 });
+    expect(reps()?.left).toMatchObject({ baseline: 8, value: 8, delta: 0 });
+    expect(ui.view.root.findByType(TrainingVolume).props.totalVolume).toBe(640);
+    expect(reps()?.right.points.map(({ time }) => time)).toEqual([
+      prior.finishedAt,
+      improved.finishedAt,
+    ]);
+  } finally {
+    act(() => ui.view.unmount());
+    clock.mockRestore();
+    await AsyncStorage.clear();
   }
 });
