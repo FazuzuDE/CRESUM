@@ -96,6 +96,26 @@ use adjacent plates. Keep exact off-grid input available. Changing the scale
 cannot log or overwrite a set, reset rest, or alter history. Include local
 templates in device data reset.
 
+## 2026-12-26 — Remaining competitive follow-up (14 and 24 December)
+
+Guide data transfer with existing adapters and make synchronization
+status factual and actionable. Let users review and safely undo confirmed
+History duplicate merges. Adapt future planning temporarily to the
+available environment, preserving original programs and recorded
+work. Support per-equipment unit preferences and verified load markings.
+Extend existing exercise/equipment requests and feedback, not a new
+catalog pipeline.
+
+Prepare compact training overview, batch editing and additional widget
+personalization without replacing approved controls or layouts.
+Explain the completeness and limitations of each supported exchange;
+extend mixed-activity logging for HYROX and investigate autonomous
+watch operation under native platform gates. Photo-based workout import
+remains feasibility research with privacy, editable review and no
+automatic History writes.
+
+See [scope and acceptance criteria](COMPETITIVE_ACCEPTANCE_DEC14_DEC24.md).
+
 ## 2026-12-19 — Exercise discovery, step 5.1
 
 Raw Performance V2 opens the full catalog, recent exercises from finished
@@ -158,6 +178,26 @@ its recorded time context. Only label it as the same training day for a
 matching template. Expand the result to see previous sets and the existing
 repeat confirmation. Preserve the current workout's repeat priority.
 Mode changes never log a set, reset a timer or write to history.
+
+## 2026-12-18 — Approved competitive follow-up
+
+Test history, notes, search and CSV with representative multi-year
+data. Compare usability and speed on equivalent tasks before and after
+redesign; retain the existing approved controls and visual acceptance gates.
+
+Allow reversible program pauses and vacation/return without rewriting
+History or presenting skipped work as completed. Extend the exercise
+library with reviewed Mobility & Stretching exercises. Explain training
+balance with factual data and limitations, while retaining user goals
+and control. Offer optional first-28-days consistency support, without
+coercion or fabricated progress.
+
+After the private photo diary is accepted, consider a private local photo
+widget using the existing modular layouts and privacy contract. Research
+MCP for ChatGPT and Claude with limited read-only access, explicit consent
+and revocation; no deployment or write access is approved.
+
+See [scope and acceptance criteria](COMPETITIVE_ACCEPTANCE_DEC18.md).
 
 ## 2026-12-18 — Dashboard continuity and approved follow-ups
 
