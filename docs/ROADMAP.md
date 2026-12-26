@@ -1,5 +1,19 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-26 — Competitive follow-up
+
+The owner approved seven additions to existing workstreams:
+
+- P0: exercise technique and artwork feedback; integrity and completeness of created archives.
+- P1: reusable training blocks; temporary and permanent exercise exclusions; exercise diversity and goal alignment.
+- P2: non-intrusive subscription principles.
+- P3: open API and CRESUM ecosystem research, not deployment.
+
+See the [acceptance checklist](COMPETITIVE_ACCEPTANCE_DEC26.md). Extend existing
+requirements, including the approved December 18 balance and MCP research
+directions, without duplicating implementations. Preserve the existing
+Raw V11 sequence and acceptance gates. Approved is not shipped.
+
 ## 2026-12-22 — Competitive follow-up
 
 The owner approved all 14 Roadmap proposals from the December 20 and 22

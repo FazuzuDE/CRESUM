@@ -1,5 +1,25 @@
 # CRESUM — Product Definition
 
+## 2026-12-26 — Approved competitive follow-up
+
+Extend the current feedback flow so users can report a specific exercise's
+technique or artwork without changing the catalog or recorded workout.
+Verify created archives against the intended inventory before reporting
+success; preserve the last verified copy and disclose missing contents.
+
+Reuse planned exercise blocks across routines and programs without changing
+historical records. Let users manage reversible temporary and permanent
+exercise exclusions in planning. Explain diversity and goal fit using
+existing program and exercise metadata while preserving intentional
+repetition, equipment constraints and user control.
+
+Keep future subscription offers optional and dismissible, without interrupting
+Core logging or restricting existing History or own-data export. Open API and
+ecosystem work remains discovery only; no provider, access or deployment
+decision follows from this approval.
+
+See [scope and acceptance criteria](COMPETITIVE_ACCEPTANCE_DEC26.md).
+
 ## 2026-12-21 — Raw V11 precision steps and plate views
 
 In Raw, open Weight step before or during a strength workout. Set an
