@@ -1,4 +1,4 @@
-import { popupInset, stackPopupControls } from './popupLayout';
+import { popupInset } from './popupLayout';
 import { PlateChainSheet } from './PlateChainSheet';
 import {
   adjacentLevel,
@@ -227,7 +227,9 @@ export function SetEntrySheet({
   const [rulerActive, setRulerActive] = useState(false);
   const locked = busy || wheelActive || rulerActive;
   const { width, height, fontScale } = useWindowDimensions();
-  const compact = bilateral || stackPopupControls(width, fontScale);
+  // Two 44pt controls need the full row at narrow widths. Move only the
+  // step caption below the pair, as in the original compact editor.
+  const compact = bilateral || width < 375 || fontScale > 1.2;
   const planRuler = !!planHost && rawRuler;
   const compactPlan =
     planRuler && !bilateral && fontScale <= 1.2 && height >= 600;

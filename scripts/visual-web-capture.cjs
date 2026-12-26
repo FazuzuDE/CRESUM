@@ -832,6 +832,46 @@ async function main() {
             .getAttribute('aria-pressed'),
           'true',
         );
+        // A 44pt target that wraps onto the next line is still a layout bug.
+        // Inspect both stepper pairs in one layout pass, not separate trials.
+        const adjusters = [
+          ['entry.decreaseWeight', 'entry.increaseWeight'],
+          ['entry.decreaseReps', 'entry.increaseReps'],
+        ];
+        for (const [minusKey, plusKey] of adjusters) {
+          const minus = panel.getByRole('button', {
+            name: catalog[minusKey],
+            exact: true,
+          });
+          const plus = panel.getByRole('button', {
+            name: catalog[plusKey],
+            exact: true,
+          });
+          await minus.scrollIntoViewIfNeeded();
+          const [a, b] = await Promise.all([
+            minus.boundingBox(),
+            plus.boundingBox(),
+          ]);
+          assert.ok(
+            a &&
+              b &&
+              Math.abs(a.y - b.y) <= 0.5 &&
+              [a, b].every(
+                (box) =>
+                  box.width >= 44 &&
+                  box.height >= 44 &&
+                  box.x >= 0 &&
+                  box.x + box.width <= width + 1,
+              ),
+            'Keep both stepper targets in the same row: ' +
+              JSON.stringify({ minusKey, a, b }),
+          );
+        }
+        await page.screenshot({
+          path: path.join(captureDir, 'details-step.png'),
+          animations: 'disabled',
+          scale: 'css',
+        });
         await logControls('before collapse');
         await details.click();
         await roundTrip(12, true);
@@ -908,6 +948,32 @@ async function main() {
             dismissBox.width >= 44 &&
             dismissBox.x + dismissBox.width <= width - 12,
           'Plate header must keep the entire close target inside its padding',
+        );
+        // The segmented highlight is animated by Reanimated rather than a
+        // CSS animation. Wait for it to align with each selected button.
+        await page.waitForFunction(
+          (labels) =>
+            labels.every((label) => {
+              const button = [...document.querySelectorAll('button')].find(
+                (node) =>
+                  node.getAttribute('aria-label') === label &&
+                  node.getAttribute('aria-pressed') === 'true',
+              );
+              const indicator =
+                button?.parentElement &&
+                [...button.parentElement.children].find(
+                  (node) =>
+                    getComputedStyle(node).position === 'absolute' &&
+                    getComputedStyle(node).pointerEvents === 'none',
+                );
+              if (!indicator) return false;
+              const a = button.getBoundingClientRect();
+              const b = indicator.getBoundingClientRect();
+              return (
+                Math.abs(a.x - b.x) <= 1 && Math.abs(a.width - b.width) <= 1
+              );
+            }),
+          [catalog['stack.manual'], catalog['stack.marks']],
         );
         await checkPopup(plates, 'plates.png');
         await dismiss.click();
@@ -988,6 +1054,155 @@ async function main() {
           right.y,
           'Opening and closing the picker must preserve the library scroll position',
         );
+        // Keep History's fixture separate from the preceding approved plan
+        // captures; use a synthetic copy only after those checks finish.
+        const historyState = structuredClone(syntheticState);
+        const saved = structuredClone(historyState.activeWorkout);
+        saved.id = 'visual-qa-saved';
+        saved.name = 'Тестовая тренировка';
+        saved.startedAt = clock - 86_400_000 - 600_000;
+        saved.finishedAt = clock - 86_400_000;
+        saved.exercises = saved.exercises.map((exercise) => ({
+          ...exercise,
+          id: exercise.id + '-saved',
+          sets: [
+            {
+              ...exercise.sets[0],
+              id: exercise.sets[0].id + '-saved',
+              completedAt: saved.finishedAt - 1000,
+            },
+          ],
+        }));
+        historyState.history = [saved];
+        await page.evaluate((state) => {
+          localStorage.setItem('fitflow_state_v1', JSON.stringify(state));
+        }, historyState);
+        await page.reload();
+        await page
+          .getByRole('tab', { name: catalog['history.title'], exact: true })
+          .click();
+        await byName(catalog['history.filter']).click();
+        await page
+          .getByRole('radio', { name: catalog['filter.range'] })
+          .click();
+        for (const [field, trigger, month] of [
+          ['from', /^С ·/, 'ноябрь'],
+          ['to', /^По ·/, 'декабрь'],
+        ]) {
+          await page.getByRole('button', { name: trigger }).click();
+          await dialog
+            .getByRole('heading', {
+              name: catalog[
+                field === 'from' ? 'filter.fromDate' : 'filter.toDate'
+              ],
+              exact: true,
+            })
+            .waitFor();
+          await page.evaluate(() => document.fonts.ready);
+          // The virtualized year column may mount preceding rows after the
+          // selected row. Observe the settled rows without scrolling them.
+          const yearWheel = dialog.getByRole('slider', {
+            name: catalog['date.year'],
+            exact: true,
+          });
+          for (const year of ['2024', '2025', '2026', '2027', '2028'])
+            await yearWheel
+              .getByText(year, { exact: true })
+              .waitFor({ state: 'visible' });
+          const dayWheel = dialog.getByRole('slider', {
+            name: catalog['date.day'],
+            exact: true,
+          });
+          const monthWheel = dialog.getByRole('slider', {
+            name: catalog['date.month'],
+            exact: true,
+          });
+          for (const day of field === 'from'
+            ? ['23', '24', '25', '26', '27']
+            : ['1', '2', '3'])
+            await dayWheel
+              .getByText(day, { exact: true })
+              .waitFor({ state: 'visible' });
+          for (const entry of field === 'from'
+            ? ['сентябрь', 'октябрь', 'ноябрь', 'декабрь']
+            : ['октябрь', 'ноябрь', 'декабрь'])
+            await monthWheel
+              .getByText(entry, { exact: true })
+              .waitFor({ state: 'visible' });
+          const checkMonth = async (label) => {
+            const metrics = await monthWheel
+              .getByText(label, { exact: true })
+              .evaluate((node) => {
+                const range = document.createRange();
+                range.selectNodeContents(node);
+                return {
+                  width: node.getBoundingClientRect().width,
+                  textWidth: range.getBoundingClientRect().width,
+                  client: node.clientWidth,
+                  scroll: node.scrollWidth,
+                };
+              });
+            assert.ok(
+              metrics.textWidth <= metrics.width + 1 &&
+                metrics.scroll <= metrics.client + 1,
+              'Selected localized month must remain readable: ' +
+                JSON.stringify({ month: label, metrics }),
+            );
+          };
+          await checkMonth(month);
+          for (const key of ['common.done', 'filter.back']) {
+            const action = dialog.getByRole('button', {
+              name: catalog[key],
+              exact: true,
+            });
+            const box = await action.boundingBox();
+            assert.ok(
+              box &&
+                box.width >= 44 &&
+                box.height >= 44 &&
+                box.x >= 0 &&
+                box.x + box.width <= width + 1 &&
+                box.y >= 0 &&
+                box.y + box.height <= height + 1,
+              key,
+            );
+          }
+          await checkPopup(dialog, 'date-' + field + '.png');
+          const checkLongMonth = width === 320 && field === 'from';
+          if (checkLongMonth) {
+            // September is longer than December in Russian. Select the real
+            // row and verify the full label and exact committed calendar date.
+            await monthWheel.getByText('сентябрь', { exact: true }).click();
+            await page.waitForFunction((label) => {
+              const wheel = [
+                ...document.querySelectorAll('[role=slider]'),
+              ].find((node) => node.getAttribute('aria-label') === label);
+              const row =
+                wheel &&
+                [...wheel.querySelectorAll('div')].find(
+                  (node) =>
+                    node.textContent === 'сентябрь' &&
+                    node.children.length === 0,
+                );
+              if (!row || Number(getComputedStyle(row).opacity) < 0.99)
+                return false;
+              const a = row.getBoundingClientRect(),
+                b = wheel.getBoundingClientRect();
+              return Math.abs(a.y + a.height / 2 - b.y - b.height / 2) <= 1;
+            }, catalog['date.month']);
+            await checkMonth('сентябрь');
+            await checkPopup(dialog, 'date-september.png');
+          }
+          await dialog
+            .getByRole('button', { name: catalog['common.done'], exact: true })
+            .click();
+          if (checkLongMonth) {
+            await dialog
+              .getByRole('button', { name: /^С · 25\.09\.2026$/ })
+              .waitFor();
+          }
+        }
+        await byName(catalog['common.cancel']).click();
         assert.deepEqual(failures, []);
         assert.equal(git('rev-parse', 'HEAD'), commit);
         assert.equal(git('status', '--porcelain', '--untracked-files=no'), '');

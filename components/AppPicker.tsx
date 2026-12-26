@@ -36,6 +36,7 @@ type Props = {
   cyclic?: boolean;
   audible?: boolean;
   columns: string[][];
+  columnFlexes?: readonly number[];
   selected: number[];
   labels: string[];
   onChange: (component: number, row: number) => void;
@@ -50,6 +51,7 @@ type NativeProps = Omit<
   | 'planCard'
   | 'inline'
   | 'emphasized'
+  | 'columnFlexes'
 > &
   ViewProps & {
     selectionRevision: number;
@@ -68,6 +70,7 @@ const NativePicker: ComponentType<NativeProps> | null =
 /** All app wheels share this seam: native Apple wheels on iOS, accessible fallback elsewhere. */
 export function AppPicker({
   columns,
+  columnFlexes,
   selected,
   labels,
   onChange,
@@ -130,6 +133,7 @@ export function AppPicker({
           <WheelColumn
             key={component}
             options={options}
+            columnFlex={columnFlexes?.[component]}
             inline={inline && !cyclic}
             cyclic={cyclic}
             planCard={planCard}
@@ -160,6 +164,7 @@ export function AppPicker({
 }
 function WheelColumn({
   options,
+  columnFlex,
   inline,
   planCard,
   emphasized,
@@ -174,6 +179,7 @@ function WheelColumn({
   onInteractionChange,
 }: {
   options: string[];
+  columnFlex?: number;
   planCard: boolean;
   inline: boolean;
   emphasized: boolean;
@@ -469,7 +475,12 @@ function WheelColumn({
     );
   };
   return (
-    <View style={{ flex: 1, height: viewport }}>
+    <View
+      style={[
+        { flex: 1, height: viewport },
+        columnFlex !== undefined && { flex: columnFlex, minWidth: 0 },
+      ]}
+    >
       {inline ? (
         // The bounded inline wheel keeps its own scrolling inside the form.
         <Animated.ScrollView

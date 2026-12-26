@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { Modal, StyleSheet, Switch, TextInput } from 'react-native';
 import { SetEntrySheet } from '../../components/SetEntrySheet';
 import { AppPicker } from '../../components/AppPicker';
+import { LocalizedText } from '../../components/LayoutDirection';
 import { AppButton } from '../../components/AppButton';
 import { Workout } from '../../components/Workout';
 import { isPressable } from './pressable';
@@ -831,6 +832,58 @@ it.each([
       );
       expect(button(v, 'Cancel set editing')).toBeDefined();
       expect(save(v)).toBeDefined();
+    } finally {
+      act(() => v.unmount());
+      dimensions.mockRestore();
+    }
+  },
+);
+
+it.each([
+  [320, 640, true],
+  [374, 700, true],
+  [398, 918, false],
+] as const)(
+  'keeps repetition step captions out of the control pair when narrow (%i)',
+  (width, height, below) => {
+    const dimensions = jest
+      .spyOn(jest.requireActual('react-native'), 'useWindowDimensions')
+      .mockReturnValue({ width, height, scale: 1, fontScale: 1 });
+    const v = render({
+      onScale: jest.fn(),
+      planHost: { current: null },
+      planWarmNumber: 1,
+      set: { id: 'warm', type: 'warmup', weight: '18', reps: '8' },
+    });
+    try {
+      act(() => button(v, 'Set type').props.onPress());
+      const minus = button(v, 'Decrease repetitions');
+      const plus = button(v, 'Increase repetitions');
+      const caption = v.root
+        .findAllByType(LocalizedText)
+        .find((node: any) => node.props.children === 'Step · 1 rep');
+      expect(minus.parent === plus.parent).toBe(true);
+      expect(StyleSheet.flatten(minus.props.style)).toMatchObject({
+        minWidth: 44,
+        minHeight: 44,
+      });
+      expect(StyleSheet.flatten(plus.props.style)).toMatchObject({
+        minWidth: 44,
+        minHeight: 44,
+      });
+      expect(Boolean(caption)).toBe(true);
+      expect(minus.parent.findAllByType(LocalizedText).includes(caption)).toBe(
+        !below,
+      );
+      const selectedReps = () => {
+        const picker = v.root.findByType(AppPicker).props;
+        return picker.columns[0][picker.selected[0]];
+      };
+      expect(selectedReps()).toBe('8');
+      act(() => plus.props.onPress());
+      expect(selectedReps()).toBe('9');
+      act(() => minus.props.onPress());
+      expect(selectedReps()).toBe('8');
     } finally {
       act(() => v.unmount());
       dimensions.mockRestore();
