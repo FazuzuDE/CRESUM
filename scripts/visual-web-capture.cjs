@@ -1203,6 +1203,81 @@ async function main() {
           }
         }
         await byName(catalog['common.cancel']).click();
+        // Exercise direct Raw entry separately from the embedded Set plan.
+        const live = structuredClone(syntheticState);
+        const station = live.activeWorkout.exercises[0];
+        station.libraryId = 'barbell-back-squat';
+        station.name = 'Barbell Back Squat';
+        station.muscle = 'Quadriceps';
+        station.sets = [
+          { id: 'live-1', weight: '60', reps: '6', completedAt: clock - 60000 },
+          { id: 'live-2', weight: '', reps: '6' },
+          { id: 'live-3', weight: '', reps: '6' },
+        ];
+        await page.evaluate((state) => {
+          localStorage.setItem('fitflow_state_v1', JSON.stringify(state));
+        }, live);
+        await page.reload();
+        await page
+          .getByRole('tab', { name: catalog['raw.gym'], exact: true })
+          .click();
+        const activeValues = page.getByTestId('raw-set-value');
+        await activeValues.first().waitFor();
+        await page.evaluate(() => document.fonts.ready);
+        await activeValues.first().click();
+        await panel.waitFor({ timeout: 5000 });
+        await page.waitForFunction(() =>
+          document
+            .getAnimations()
+            .every(
+              (animation) =>
+                animation.playState !== 'running' ||
+                animation.effect?.getTiming().iterations === Infinity,
+            ),
+        );
+        await panel
+          .getByRole('heading', { name: 'Подход 2', exact: true })
+          .waitFor();
+        const liveBox = await panel.boundingBox();
+        assert.equal(liveBox.height, 356);
+        assert.equal(liveBox.y, height - 356);
+        await page.getByTestId('raw-workout-background-blur').waitFor();
+        for (const name of ['weight', 'reps']) {
+          await panel.getByTestId('raw-plan-' + name + '-card').waitFor();
+        }
+        assert.equal(await details.getAttribute('aria-expanded'), 'false');
+        assert.equal(await byName(catalog['entry.applyIncomplete']).count(), 0);
+        await verifyIcon(keyboardMode, false);
+        await checkPopup(panel, 'active-set.png');
+        await keyboardMode.click();
+        await verifyIcon(hide, true);
+        for (const digit of '35') await byName(digit).click();
+        await checkPopup(panel, 'active-keypad.png');
+        await hide.click();
+        await verifyIcon(keyboardMode, false);
+        assert.equal(await ruler.getAttribute('aria-valuetext'), '35');
+        await details.click();
+        for (const key of [
+          'entry.copyPrevious',
+          'plates.title',
+          'quick.title',
+          'entry.applyIncomplete',
+        ]) {
+          await panel
+            .getByRole('button', { name: catalog[key], exact: true })
+            .waitFor({ timeout: 4000 });
+        }
+        await details.click();
+        await close.click();
+        await panel.waitFor({ state: 'hidden' });
+        assert.equal(await activeValues.first().innerText(), '—');
+        await activeValues.last().click();
+        await keyboardMode.click();
+        for (const digit of '35') await byName(digit).click();
+        await save.click();
+        await panel.waitFor({ state: 'hidden' });
+        assert.deepEqual(await activeValues.allInnerTexts(), ['35', '6']);
+
         assert.deepEqual(failures, []);
         assert.equal(git('rev-parse', 'HEAD'), commit);
         assert.equal(git('status', '--porcelain', '--untracked-files=no'), '');

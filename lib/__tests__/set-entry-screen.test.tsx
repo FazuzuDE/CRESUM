@@ -890,3 +890,80 @@ it.each([
     }
   },
 );
+it.each([
+  [320, 640],
+  [374, 700],
+  [398, 918],
+  [402, 874],
+])(
+  'opens the compact Raw editor directly in a workout at %i × %i',
+  (width, height) => {
+    const dimensions = jest
+      .spyOn(jest.requireActual('react-native'), 'useWindowDimensions')
+      .mockReturnValue({ width, height, scale: 1, fontScale: 1 });
+    const onApply = jest.fn(),
+      onSave = jest.fn(),
+      onCancel = jest.fn();
+    const v = render({
+      set: { id: 's', weight: '', reps: '6' },
+      setNumber: 2,
+      previous: { id: 'last', weight: '60', reps: '6' },
+      incomplete: [
+        { id: 's', index: 2 },
+        { id: 'next', index: 3 },
+      ],
+      quickExerciseName: 'Bench',
+      onQuickApply: jest.fn(),
+      onApply,
+      onSave,
+      onCancel,
+      onScale: jest.fn(),
+      weightStep: 2.5,
+    });
+    const action = (title: string) =>
+      v.root.findAllByType(AppButton).find((b: any) => b.props.title === title);
+    const options = () => button(v, 'Set type');
+    const secondary = [
+      'Copy previous set',
+      'Quick text entry',
+      'Apply to incomplete sets',
+      'Plate calculator',
+    ];
+    try {
+      expect(v.root.findByType(Modal).props.transparent).toBe(true);
+      expect(
+        StyleSheet.flatten(
+          v.root.findByProps({ testID: 'raw-plan-entry-panel' }).props.style,
+        ).height,
+      ).toBe(356);
+      expect(v.root.findByType(WeightRuler).props.planCard).toBe(true);
+      expect(v.root.findByType(AppPicker).props.planCard).toBe(true);
+      expect(save(v).props.confirmMark).toBe(true);
+      expect(options().props.accessibilityState.expanded).toBe(false);
+      for (const title of secondary) expect(action(title)).toBeUndefined();
+      act(() => button(v, 'Use keypad').props.onPress());
+      for (const k of ['3', '5']) act(() => button(v, k).props.onPress());
+      act(() => button(v, 'Hide keyboard').props.onPress());
+      expect(v.root.findByType(WeightRuler).props.accessibilityValue.text).toBe(
+        '35',
+      );
+      act(() => options().props.onPress());
+      for (const title of secondary) expect(action(title)).toBeDefined();
+      act(() => action('Copy previous set').props.onPress());
+      act(() => action('Apply to incomplete sets').props.onPress());
+      expect(onApply).not.toHaveBeenCalled();
+      act(() => action('Cancel').props.onPress());
+      act(() => options().props.onPress());
+      expect(v.root.findByType(WeightRuler).props.accessibilityValue.text).toBe(
+        '60',
+      );
+      act(() => button(v, 'Cancel set editing').props.onPress());
+      expect(onCancel).toHaveBeenCalledTimes(1);
+      expect(onSave).not.toHaveBeenCalled();
+      expect(onApply).not.toHaveBeenCalled();
+    } finally {
+      act(() => v.unmount());
+      dimensions.mockRestore();
+    }
+  },
+);

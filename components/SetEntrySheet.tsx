@@ -30,6 +30,7 @@ import {
   Platform,
   Pressable,
   ScrollView,
+  StyleSheet,
   Switch,
   View,
   useWindowDimensions,
@@ -50,6 +51,8 @@ import {
   EntryCaption,
   EntrySymbol,
 } from './RawEntryCard';
+import { BlurView } from 'expo-blur';
+import { useReducedTransparency } from './useReducedTransparency';
 import { KeyboardGlyph } from './KeyboardGlyph';
 import { RawSetKeypad } from './RawSetKeypad';
 import * as Haptics from 'expo-haptics';
@@ -156,7 +159,7 @@ export function SetEntrySheet({
     })),
   );
   const [failure, setFailure] = useState(set.performedToFailure === true);
-  const [showPlanDetails, setShowPlanDetails] = useState(
+  const [showDetailsOpen, setShowDetailsOpen] = useState(
     !!set.dropSegments?.length || set.performedToFailure === true,
   );
   const [mode, setMode] = useState<'wheel' | 'keypad'>('wheel');
@@ -230,15 +233,18 @@ export function SetEntrySheet({
   // Two 44pt controls need the full row at narrow widths. Move only the
   // step caption below the pair, as in the original compact editor.
   const compact = bilateral || width < 375 || fontScale > 1.2;
-  const planRuler = !!planHost && rawRuler;
-  const compactPlan =
-    planRuler && !bilateral && fontScale <= 1.2 && height >= 600;
-  const scrollPlan =
-    planRuler && (!compactPlan || (showPlanDetails && height < 700));
-  const cards = compactPlan && !showPlanDetails;
-  const narrowPlan = compactPlan && width < 375;
-  const showDetails = !compactPlan || showPlanDetails;
-  const compactFace = useRawFace(compactPlan);
+  // The host controls modal ownership, not the presentation of a Raw set.
+  const compactEntry =
+    rawRuler && !bilateral && fontScale <= 1.2 && height >= 600;
+  const directEntry = compactEntry && !planHost;
+  const reduceTransparency = useReducedTransparency(directEntry);
+  const scrollEntry = compactEntry
+    ? showDetailsOpen && (directEntry || height < 700)
+    : !!planHost && rawRuler;
+  const cards = compactEntry && !showDetailsOpen;
+  const narrowPlan = compactEntry && width < 375;
+  const showDetails = !compactEntry || showDetailsOpen;
+  const compactFace = useRawFace(compactEntry);
   const planTitle =
     setType === 'warmup' && planWarmNumber !== undefined
       ? [t('setPlan.warm'), formatNumber(locale, planWarmNumber)].join(' ')
@@ -426,12 +432,12 @@ export function SetEntrySheet({
   const dragStart = useSharedValue(0);
   const dragging = useSharedValue(false);
   useLayoutEffect(() => {
-    if (locked || !compactPlan) {
+    if (locked || !compactEntry) {
       dragging.set(false);
       cancelAnimation(dragOffset);
       dragOffset.set(0);
     }
-  }, [locked, compactPlan, dragging, dragOffset]);
+  }, [locked, compactEntry, dragging, dragOffset]);
   const dragStyle = useAnimatedStyle(() => ({
     transform: [{ translateY: dragOffset.get() }],
   }));
@@ -443,7 +449,7 @@ export function SetEntrySheet({
     );
   };
   const planPan = usePanGesture({
-    enabled: compactPlan && !locked,
+    enabled: compactEntry && !locked,
     maxPointers: 1,
     activeOffsetY: 8,
     failOffsetY: -8,
@@ -503,11 +509,11 @@ export function SetEntrySheet({
         }}
       />
     );
-  // Keep the native swipe-to-dismiss sheet on iOS. Other platforms need
-  // an explicit bottom surface to avoid stretching the ruler across the screen.
+  // Compact entries use the same anchored panel and drag handle on iOS.
+  // Leave native page sheets available to expanded standalone editors.
   const bottomSheet =
     rawRuler &&
-    (Platform.OS !== 'ios' || !!planHost) &&
+    (Platform.OS !== 'ios' || !!planHost || directEntry) &&
     !calculatorOpen &&
     !confirmation &&
     !quickTargets;
@@ -517,9 +523,9 @@ export function SetEntrySheet({
     !rawRuler && { paddingHorizontal: popupInset(width, spacing.lg) },
     rawRuler && s.rawContainer,
     bottomSheet && s.panel,
-    compactPlan && !showDetails
+    compactEntry && !showDetails
       ? [
-          s.compactPlanPanel,
+          s.compactEntryPanel,
           mode === 'wheel'
             ? s.compactRulerPanel
             : {
@@ -533,26 +539,26 @@ export function SetEntrySheet({
   ];
   const panelBehavior = Platform.OS === 'ios' ? 'padding' : 'height';
   const entryTitle = (
-    <View style={[s.titleRow, compactPlan && s.compactTitleRow]}>
+    <View style={[s.titleRow, compactEntry && s.compactTitleRow]}>
       <Text
         accessibilityRole="header"
-        style={[s.title, compactPlan && s.compactTitle, compactFace]}
+        style={[s.title, compactEntry && s.compactTitle, compactFace]}
       >
-        {compactPlan ? planTitle : t('entry.title', { index: setNumber })}
+        {compactEntry ? planTitle : t('entry.title', { index: setNumber })}
       </Text>
-      {compactPlan ? (
+      {compactEntry ? (
         <>
           <Pressable
             accessibilityRole="button"
             accessibilityLabel={t('workout.setType')}
-            aria-expanded={showPlanDetails}
+            aria-expanded={showDetailsOpen}
             accessibilityState={{
-              expanded: showPlanDetails,
+              expanded: showDetailsOpen,
               disabled: locked,
             }}
             disabled={locked}
             style={s.planIcon}
-            onPress={() => setShowPlanDetails((value) => !value)}
+            onPress={() => setShowDetailsOpen((value) => !value)}
           >
             <Icon
               name="options-outline"
@@ -585,21 +591,21 @@ export function SetEntrySheet({
   const panelChildren = (
     <>
       {cards ? <EntryBackdrop /> : null}
-      {compactPlan ? (
+      {compactEntry ? (
         <GestureDetector gesture={planPan}>
           <View collapsable={false} style={s.planHandleArea}>
             <View style={s.planHandle} />
           </View>
         </GestureDetector>
       ) : null}
-      {compactPlan ? entryTitle : null}
-      {!compactPlan || showDetails ? (
+      {compactEntry ? entryTitle : null}
+      {!compactEntry || showDetails ? (
         <ScrollView
           style={s.header}
           contentContainerStyle={[s.headerContent, rawRuler && s.rawHeader]}
           keyboardShouldPersistTaps="handled"
         >
-          {!compactPlan ? entryTitle : null}
+          {!compactEntry ? entryTitle : null}
           {showDetails && (previous || !rawRuler) ? (
             <Text style={s.previous}>
               {previous
@@ -644,7 +650,7 @@ export function SetEntrySheet({
           {!rawRuler ? modeSwitch : null}
         </ScrollView>
       ) : null}
-      {rawRuler && !compactPlan ? modeSwitch : null}
+      {rawRuler && !compactEntry ? modeSwitch : null}
       <View
         style={[
           s.fields,
@@ -726,7 +732,7 @@ export function SetEntrySheet({
                 flexible
                 // Mount the bounded repetitions with their initial offset on
                 // keypad return, including the narrow plan layout.
-                inline={!!planHost && rawRuler}
+                inline={cards || (!!planHost && rawRuler)}
                 emphasized={rawRuler}
                 columns={displayColumns.slice(pickerOffset)}
                 selected={selected.slice(pickerOffset)}
@@ -783,7 +789,7 @@ export function SetEntrySheet({
         keyboardShouldPersistTaps="handled"
       >
         {onScale && libraryId !== 'bodyweight-step-up' ? (
-          compactPlan ? (
+          compactEntry ? (
             <Pressable
               accessibilityRole="button"
               accessibilityLabel={t('stack.pick')}
@@ -987,7 +993,8 @@ export function SetEntrySheet({
           </Text>
         ) : null}
       </ScrollView>
-      {onQuickApply &&
+      {showDetails &&
+      onQuickApply &&
       quickExerciseName &&
       repetitions &&
       !bilateral &&
@@ -1005,7 +1012,7 @@ export function SetEntrySheet({
           }}
         />
       ) : null}
-      {onApply && incomplete.length > 1 && !extended ? (
+      {showDetails && onApply && incomplete.length > 1 && !extended ? (
         <AppButton
           title={t('entry.applyIncomplete')}
           secondary
@@ -1017,7 +1024,7 @@ export function SetEntrySheet({
         />
       ) : null}
       <View style={rawRuler ? [s.actions, cards && s.cardActions] : undefined}>
-        {compactPlan ? (
+        {compactEntry ? (
           <Pressable
             accessibilityRole="button"
             accessibilityLabel={
@@ -1043,7 +1050,7 @@ export function SetEntrySheet({
         ) : null}
         <AppButton
           paired={rawRuler}
-          confirmMark={compactPlan}
+          confirmMark={compactEntry}
           accessibilityLabel={t('entry.saveValues')}
           title={
             rawRuler
@@ -1065,7 +1072,7 @@ export function SetEntrySheet({
             else onSave(values, setType);
           }}
         />
-        {rawRuler && !compactPlan ? (
+        {rawRuler && !compactEntry ? (
           <AppButton
             paired
             secondary
@@ -1078,7 +1085,7 @@ export function SetEntrySheet({
       </View>
     </>
   );
-  const panelBody = scrollPlan ? (
+  const panelBody = scrollEntry ? (
     <ScrollView
       testID="raw-plan-entry-scroll"
       nestedScrollEnabled
@@ -1090,7 +1097,7 @@ export function SetEntrySheet({
   ) : (
     panelChildren
   );
-  const entryPanel = compactPlan ? (
+  const entryPanel = compactEntry ? (
     <AnimatedKeyboardAvoidingView
       testID="raw-plan-entry-panel"
       style={[panelStyle, dragStyle]}
@@ -1109,6 +1116,7 @@ export function SetEntrySheet({
   );
   const content = (
     <RulerArea
+      edges={cards ? ['top', 'left', 'right'] : undefined}
       style={bottomSheet ? s.backdrop : s.root}
       accessibilityViewIsModal={!!planHost}
     >
@@ -1171,16 +1179,31 @@ export function SetEntrySheet({
     </RulerArea>
   );
   if (planHost) return content;
+  const transparent = directEntry || bottomSheet;
   return (
     <Modal
       visible
-      transparent={bottomSheet}
+      transparent={transparent}
       animationType="slide"
-      presentationStyle={bottomSheet ? undefined : sheetStyle.page}
-      allowSwipeDismissal={!calculatorOpen}
+      presentationStyle={transparent ? undefined : sheetStyle.page}
+      allowSwipeDismissal={!directEntry && !calculatorOpen}
       onRequestClose={closePage}
       swipeBack={{ onPress: closePage }}
     >
+      {directEntry &&
+      bottomSheet &&
+      (Platform.OS === 'web' ||
+        (Platform.OS === 'ios' && !reduceTransparency)) ? (
+        <BlurView
+          testID="raw-workout-background-blur"
+          pointerEvents="none"
+          accessible={false}
+          aria-hidden
+          style={StyleSheet.absoluteFill}
+          intensity={18}
+          tint="default"
+        />
+      ) : null}
       {content}
     </Modal>
   );
@@ -1201,7 +1224,7 @@ const useStyles = createThemedStyles((colors) => ({
   },
   // A zero flex basis overrides explicit height on React Native Web.
   // Use auto basis and no shrink for the fixed-height compact panel.
-  compactPlanPanel: {
+  compactEntryPanel: {
     flexGrow: 0,
     flexShrink: 0,
     flexBasis: 'auto',
