@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Pressable, View } from 'react-native';
+import { Platform, Pressable, View } from 'react-native';
 import { formatEntryNumber, formatNumber } from '@/lib/i18n/format';
 import { spacing, typography } from '@/lib/theme';
 import { restSecondsForExercise } from '@/lib/workout-engine';
@@ -176,6 +176,9 @@ export function RawSetRestControls({
                 <AppPicker
                   flexible
                   emphasized
+                  // Web's virtualized list can paint the selected row before
+                  // the preceding duration. Mount the bounded list at its offset.
+                  inline={Platform.OS === 'web'}
                   columns={[draft.options.labels]}
                   selected={[draft.options.values.indexOf(effective)]}
                   labels={[labels[draft.type]]}

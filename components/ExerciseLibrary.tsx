@@ -1,3 +1,4 @@
+import { useSheetInset } from './popupLayout';
 import { exerciseMuscleRoles } from '@/lib/exercise-muscle-roles';
 import {
   exerciseMuscleLabel,
@@ -105,6 +106,7 @@ export function ExerciseLibrary({
   const raw = useAppTheme().palette === 'raw';
   const favorites = useLibraryFavorites(raw && visible);
   const [scope, setScope] = useState<LibraryScope>('all');
+  const paddingHorizontal = useSheetInset();
   const [scrolled, setScrolled] = useState(false);
   const [sorted, sort] = useState(false);
   const recent = useMemo(
@@ -386,9 +388,7 @@ export function ExerciseLibrary({
             )
           }
           keyboardShouldPersistTaps="handled"
-          contentContainerStyle={
-            raw ? { paddingHorizontal: spacing.md } : s.content
-          }
+          contentContainerStyle={[!raw && s.content, { paddingHorizontal }]}
           data={results}
           keyExtractor={(exercise) => exercise.id}
           initialNumToRender={8}
@@ -754,7 +754,7 @@ const useStyles = createThemedStyles((colors) => ({
     left: 0,
     backgroundColor: colors.background,
   },
-  content: { paddingTop: spacing.sm, paddingHorizontal: spacing.md },
+  content: { paddingTop: spacing.sm },
   header: {
     minHeight: 56,
     flexDirection: 'row',

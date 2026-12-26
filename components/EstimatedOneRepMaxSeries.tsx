@@ -1,3 +1,4 @@
+import { useSheetInset } from './popupLayout';
 import { useWeightUnits } from './WeightUnitsProvider';
 import { type WeightUnit } from '@/lib/weight-units';
 import { createThemedStyles } from '@/components/AppThemeProvider';
@@ -101,6 +102,7 @@ function PointRow({ point }: { point: EstimatedOneRepMaxPoint }) {
 }
 
 export function EstimatedOneRepMaxSeries({ points, period, now }: Props) {
+  const paddingHorizontal = useSheetInset();
   const s = useStyles();
   const { t, locale } = useLocalization();
   const { unit } = useWeightUnits();
@@ -187,9 +189,12 @@ export function EstimatedOneRepMaxSeries({ points, period, now }: Props) {
         presentationStyle="pageSheet"
         onRequestClose={() => setAllOpen(false)}
       >
-        <SafeAreaView edges={['top', 'left', 'right']} style={s.sheet}>
+        <SafeAreaView
+          edges={['top', 'left', 'right']}
+          style={[s.sheet, { paddingHorizontal }]}
+        >
           <BrandHeader
-            backdropInset={spacing.md}
+            backdropInset={paddingHorizontal}
             back={{
               accessibilityLabel: t('series.close'),
               onPress: () => setAllOpen(false),
@@ -251,7 +256,6 @@ const useStyles = createThemedStyles((colors) => ({
   sheet: {
     flex: 1,
     backgroundColor: colors.background,
-    paddingHorizontal: spacing.md,
   },
   header: {
     minHeight: 56,

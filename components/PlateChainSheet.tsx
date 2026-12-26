@@ -1,3 +1,4 @@
+import { popupInset } from './popupLayout';
 import { EntryKeypad } from './EntryKeypad';
 import {
   useCallback,
@@ -737,7 +738,7 @@ export function PlateChainSheet({
   const [error, setError] = useState(false),
     [saving, setSaving] = useState(false);
   const key = templateKey(exerciseId, unit);
-  const { height } = useWindowDimensions();
+  const { width } = useWindowDimensions();
   const marks = useMemo(
     () => (template && baseMarks(template)) || [],
     [template],
@@ -954,14 +955,17 @@ export function PlateChainSheet({
       <Pressable accessible={false} style={s.flex} onPress={close} />
       <Animated.View
         testID="plate-chain-sheet"
-        style={[s.sheet, { maxHeight: height * 0.93 }, dragStyle]}
+        style={[s.sheet, { paddingHorizontal: popupInset(width) }, dragStyle]}
       >
         <GestureDetector gesture={pan}>
           <View collapsable={false}>
             <View style={s.handle} />
             <View style={s.bar}>
               <Icon name="layers-outline" size={25} color={colors.primary} />
-              <Text style={[s.heading, face]} accessibilityRole="header">
+              <Text
+                style={[s.heading, face, width < 375 && s.narrowHeading]}
+                accessibilityRole="header"
+              >
                 {guide || overview
                   ? t('stack.weightStep')
                   : page === 'list'
@@ -1464,7 +1468,7 @@ const useStyles = createThemedStyles((c) => ({
     backgroundColor: c.surface,
     borderTopLeftRadius: radius.xxl,
     borderTopRightRadius: radius.xxl,
-    paddingHorizontal: spacing.md,
+    maxHeight: '93%',
     paddingTop: spacing.sm,
     paddingBottom: spacing.sm,
     flexShrink: 1,
@@ -1496,7 +1500,8 @@ const useStyles = createThemedStyles((c) => ({
     paddingHorizontal: spacing.sm,
   },
   selected: { color: c.primary },
-  heading: { flex: 1, ...typography.title1, color: c.textPrimary },
+  narrowHeading: { ...typography.title2 },
+  heading: { flex: 1, minWidth: 0, ...typography.title1, color: c.textPrimary },
   body: { ...typography.callout, color: c.textPrimary },
   small: { ...typography.footnote, color: c.textSecondary },
   number: {

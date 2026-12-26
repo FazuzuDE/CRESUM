@@ -1,3 +1,4 @@
+import { useSheetInset } from './popupLayout';
 import { useRawFace } from './RawPerformance';
 import { RawLoadTrend } from './RawLoadTrend';
 import { windowStart } from '@/lib/raw-load-trend';
@@ -46,6 +47,7 @@ type Props = {
 
 export function ExercisePerformance({ history, period, now }: Props) {
   const colors = useAppColors();
+  const paddingHorizontal = useSheetInset();
   const s = useStyles();
   const { t, locale } = useLocalization();
   const { recordedWeight } = useWeightUnits();
@@ -224,9 +226,12 @@ export function ExercisePerformance({ history, period, now }: Props) {
         presentationStyle="pageSheet"
         onRequestClose={() => setSetsOpen(false)}
       >
-        <SafeAreaView edges={['top', 'left', 'right']} style={s.sheet}>
+        <SafeAreaView
+          edges={['top', 'left', 'right']}
+          style={[s.sheet, { paddingHorizontal }]}
+        >
           <BrandHeader
-            backdropInset={spacing.md}
+            backdropInset={paddingHorizontal}
             back={{
               accessibilityLabel: t('performance.closeSets'),
               onPress: () => setSetsOpen(false),
@@ -290,9 +295,12 @@ export function ExercisePerformance({ history, period, now }: Props) {
         presentationStyle="pageSheet"
         onRequestClose={close}
       >
-        <SafeAreaView edges={['top', 'left', 'right']} style={s.sheet}>
+        <SafeAreaView
+          edges={['top', 'left', 'right']}
+          style={[s.sheet, { paddingHorizontal }]}
+        >
           <BrandHeader
-            backdropInset={spacing.md}
+            backdropInset={paddingHorizontal}
             back={{
               accessibilityLabel: t('performance.closeSelector'),
               onPress: close,
@@ -424,7 +432,6 @@ const useStyles = createThemedStyles((colors) => ({
   sheet: {
     flex: 1,
     backgroundColor: colors.background,
-    paddingHorizontal: spacing.md,
   },
   header: {
     minHeight: 56,

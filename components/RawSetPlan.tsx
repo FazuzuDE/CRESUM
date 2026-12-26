@@ -1,3 +1,4 @@
+import { popupInset } from './popupLayout';
 import { useRef, useState, type ReactNode, type ComponentRef } from 'react';
 import {
   PanResponder,
@@ -207,7 +208,7 @@ export function RawSetPlan({
     ) : null;
   const plan = (
     <SafeAreaView
-      style={s.screen}
+      style={[s.screen, { paddingHorizontal: popupInset(width) }]}
       testID="raw-plan-content"
       aria-hidden={!!entryOverlay}
       pointerEvents={entryOverlay ? 'none' : 'auto'}
@@ -633,7 +634,6 @@ const useStyles = createThemedStyles((c) => ({
   screen: {
     flex: 1,
     backgroundColor: c.background,
-    paddingHorizontal: spacing.md,
     paddingBottom: spacing.sm,
   },
   fill: { flex: 1 },

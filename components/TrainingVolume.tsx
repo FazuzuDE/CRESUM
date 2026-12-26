@@ -1,3 +1,4 @@
+import { popupInset } from './popupLayout';
 import { useLargeChart } from './WidgetBoard';
 import {
   createThemedStyles,
@@ -62,6 +63,7 @@ export function TrainingVolume({
     });
   const [allOpen, setAllOpen] = useState(false);
   const { width, fontScale } = useWindowDimensions();
+  const paddingHorizontal = popupInset(width);
   const [measuredWidth, setMeasuredWidth] = useState<number>();
   const recent = workoutVolumes.slice(0, 7).reverse();
   const scale = volumeChartScale(recent.map((point) => point.volume));
@@ -393,9 +395,12 @@ export function TrainingVolume({
         presentationStyle="pageSheet"
         onRequestClose={() => setAllOpen(false)}
       >
-        <SafeAreaView edges={['top', 'left', 'right']} style={s.sheet}>
+        <SafeAreaView
+          edges={['top', 'left', 'right']}
+          style={[s.sheet, { paddingHorizontal }]}
+        >
           <BrandHeader
-            backdropInset={spacing.md}
+            backdropInset={paddingHorizontal}
             back={{
               accessibilityLabel: t('volume.close'),
               onPress: () => setAllOpen(false),
@@ -576,7 +581,6 @@ const useStyles = createThemedStyles((colors) => ({
   sheet: {
     flex: 1,
     backgroundColor: colors.background,
-    paddingHorizontal: spacing.md,
   },
   header: {
     minHeight: 64,

@@ -560,3 +560,57 @@ it('clicks on user-crossed language rows but not mount, repeated offsets or sile
     act(() => view.unmount());
   }
 });
+
+it.each([
+  [398, 918, 24, 16, 220],
+  [374, 700, 20, 15, 220],
+  [320, 640, 12, 12, 205],
+])(
+  'fits the same three-column date dialog and actions at %i × %i',
+  (width, height, outer, inner, wheel) => {
+    const dimensions = jest
+      .spyOn(jest.requireActual('react-native'), 'useWindowDimensions')
+      .mockReturnValue({ width, height, scale: 1, fontScale: 1 });
+    let view!: ReturnType<typeof create>;
+    try {
+      act(() => {
+        view = create(
+          <DatePickerSheet
+            title="Date"
+            value={new Date(2026, 0, 5).getTime()}
+            onCancel={jest.fn()}
+            onConfirm={jest.fn()}
+            onClear={jest.fn()}
+          />,
+        );
+      });
+      const panel = view.root.findAllByProps({
+        testID: 'glass-dialog-panel',
+      })[0];
+      const overlay = view.root.findAllByProps({
+        testID: 'glass-dialog-overlay',
+      })[0];
+      expect(StyleSheet.flatten(panel.props.style).paddingHorizontal).toBe(
+        inner,
+      );
+      expect(StyleSheet.flatten(overlay.props.style).paddingHorizontal).toBe(
+        outer,
+      );
+      const picker = view.root.findByType(AppPicker);
+      expect(picker.props.columns).toHaveLength(3);
+      expect(
+        StyleSheet.flatten(
+          view.root.findByType(AppDatePicker).parent!.props.style,
+        ),
+      ).toMatchObject({ height: wheel, flexShrink: 1 });
+      expect(
+        view.root
+          .findAllByType(AppButton)
+          .map((button: any) => button.props.title),
+      ).toEqual(['Done', 'Cancel', 'Clear date']);
+    } finally {
+      if (view) act(() => view.unmount());
+      dimensions.mockRestore();
+    }
+  },
+);

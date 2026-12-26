@@ -1,3 +1,4 @@
+import { useSheetInset } from './popupLayout';
 import { SegmentedControl } from './SegmentedControl';
 import { useWeightUnits } from './WeightUnitsProvider';
 import { formatMass } from '@/lib/i18n/measurements';
@@ -321,6 +322,7 @@ function LoggedExerciseSets({
   showEquipment?: boolean;
   onClose: () => void;
 }) {
+  const paddingHorizontal = useSheetInset();
   const s = useStyles();
   const { t, locale } = useLocalization();
   const { unit, recordedWeight } = useWeightUnits();
@@ -335,9 +337,12 @@ function LoggedExerciseSets({
       allowSwipeDismissal
       onRequestClose={onClose}
     >
-      <SafeAreaView edges={['top', 'left', 'right']} style={s.sheet}>
+      <SafeAreaView
+        edges={['top', 'left', 'right']}
+        style={[s.sheet, { paddingHorizontal }]}
+      >
         <BrandHeader
-          backdropInset={spacing.md}
+          backdropInset={paddingHorizontal}
           back={{ accessibilityLabel: t('stats.backA11y'), onPress: onClose }}
         />
         <AppScrollView
@@ -472,7 +477,6 @@ const useStyles = createThemedStyles((colors) => ({
   sheet: {
     flex: 1,
     backgroundColor: colors.background,
-    paddingHorizontal: spacing.md,
   },
   pageTitle: { ...typography.largeTitle, color: colors.textPrimary },
   setRow: {

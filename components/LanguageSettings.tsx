@@ -1,7 +1,8 @@
+import { useDialogWheelStyle } from './popupLayout';
 import { createThemedStyles } from '@/components/AppThemeProvider';
 import { LocalizedText as Text } from '@/components/LayoutDirection';
 import { useMemo, useState } from 'react';
-import { View, useWindowDimensions } from 'react-native';
+import { View } from 'react-native';
 import { GlassDialog } from './GlassDialog';
 import { AppPicker } from './AppPicker';
 import { useLocalization } from './LocalizationProvider';
@@ -23,7 +24,7 @@ export function LanguageSettings({
   const { t, locale, preference, saving, error, select, store } =
     useLocalization();
   const systemLocale = store?.getSystemLocale() ?? locale;
-  const { height } = useWindowDimensions();
+  const wheelStyle = useDialogWheelStyle();
   const options = useMemo(
     () =>
       [...(store?.enabledLocales ?? [])].sort((a, b) =>
@@ -91,7 +92,7 @@ export function LanguageSettings({
             }
           />
           <View
-            style={{ height: Math.min(220, height * 0.32), flexShrink: 1 }}
+            style={wheelStyle}
             pointerEvents={saving ? 'none' : 'auto'}
             accessibilityElementsHidden={saving}
             importantForAccessibility={saving ? 'no-hide-descendants' : 'auto'}

@@ -1,3 +1,4 @@
+import { popupInset } from './popupLayout';
 import { useState } from 'react';
 import {
   Pressable,
@@ -405,6 +406,7 @@ export function RawProgressEditor({
                 style={[
                   s.sheet,
                   {
+                    paddingHorizontal: popupInset(width),
                     marginTop: settings
                       ? Math.min(58, height * 0.07)
                       : Math.min(234, height * 0.255),
@@ -541,7 +543,6 @@ const styles = createThemedStyles((c) => ({
     borderColor: c.separator,
     borderWidth: 1,
     backgroundColor: c.surface,
-    paddingHorizontal: spacing.md,
     paddingBottom: spacing.md,
   },
   handle: {

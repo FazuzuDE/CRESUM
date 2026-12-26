@@ -1,7 +1,8 @@
+import { useDialogWheelStyle } from './popupLayout';
 import { createThemedStyles } from '@/components/AppThemeProvider';
 import { LocalizedText as Text } from '@/components/LayoutDirection';
 import type { ReactNode } from 'react';
-import { View, useWindowDimensions } from 'react-native';
+import { View } from 'react-native';
 import { GlassDialog } from './GlassDialog';
 import { AppButton } from './AppButton';
 import { useLocalization } from './LocalizationProvider';
@@ -24,15 +25,13 @@ export function WheelPickerSheet({
 }) {
   const s = useStyles();
   const { t } = useLocalization();
-  const { height } = useWindowDimensions();
+  const wheelStyle = useDialogWheelStyle();
   return (
     <GlassDialog onClose={onCancel}>
       <Text accessibilityRole="header" style={s.title}>
         {title}
       </Text>
-      <View style={{ height: Math.min(220, height * 0.32), flexShrink: 1 }}>
-        {children}
-      </View>
+      <View style={wheelStyle}>{children}</View>
       <View style={s.actions}>
         <AppButton
           title={t('common.done')}
