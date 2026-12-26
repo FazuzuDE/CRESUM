@@ -1,5 +1,13 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-26 — C14-01 history sync status
+
+P0 [C14-01](COMPETITIVE_ACCEPTANCE_DEC14_DEC24.md#c14-01--transparent-synchronization-status)
+has an approved design and a candidate on [#639](https://github.com/FazuzuDE/CRESUM/issues/639).
+Exact-head CI and rendered review precede integration. Next in the owner's
+queue are C26-01 (technique and artwork feedback), then C22-02 (post-workout
+program update choices). Both still need separate design approval.
+
 ## 2026-12-26 — Competitive follow-up
 
 The owner approved seven additions to existing workstreams:

@@ -12866,5 +12866,357 @@
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
     "kind": "internal",
     "reason": "Stable test-only identifier for the idle direct-entry weight or repetitions value; user-facing labels are localized."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 32,
+    "text": "sync.off",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:disabled/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "History sync message key translated through the locale catalog."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 32,
+    "text": "phone-portrait-outline",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:disabled/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "History sync status, icon, theme or date formatting token."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 32,
+    "text": "textSecondary",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:disabled/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "History sync status, icon, theme or date formatting token."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 33,
+    "text": "sync.paused",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:paused/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "History sync message key translated through the locale catalog."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 33,
+    "text": "pause-circle-outline",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:paused/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "History sync status, icon, theme or date formatting token."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 33,
+    "text": "warning",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:paused/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "History sync status, icon, theme or date formatting token."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 34,
+    "text": "sync.pending",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:pending/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "History sync message key translated through the locale catalog."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 34,
+    "text": "cloud-upload-outline",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:pending/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "History sync status, icon, theme or date formatting token."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 34,
+    "text": "warning",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:pending/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "History sync status, icon, theme or date formatting token."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 35,
+    "text": "sync.synced",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:synced/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "History sync message key translated through the locale catalog."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 35,
+    "text": "cloud-done-outline",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:synced/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "History sync status, icon, theme or date formatting token."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 35,
+    "text": "success",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:synced/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "History sync status, icon, theme or date formatting token."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 36,
+    "text": "sync.syncing",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:syncing/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "History sync message key translated through the locale catalog."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 36,
+    "text": "sync-outline",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:syncing/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "History sync status, icon, theme or date formatting token."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 36,
+    "text": "primary",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:syncing/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "History sync status, icon, theme or date formatting token."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 37,
+    "text": "sync.unavailable",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:unavailable/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "History sync message key translated through the locale catalog."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 37,
+    "text": "cloud-outline",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:unavailable/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "History sync status, icon, theme or date formatting token."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 37,
+    "text": "textSecondary",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:unavailable/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "History sync status, icon, theme or date formatting token."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 38,
+    "text": "sync.error",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:error/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "History sync message key translated through the locale catalog."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 38,
+    "text": "alert-circle-outline",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:error/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "History sync status, icon, theme or date formatting token."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 38,
+    "text": "danger",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:error/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "History sync status, icon, theme or date formatting token."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 39,
+    "text": "sync.different",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:conflict/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "History sync message key translated through the locale catalog."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 39,
+    "text": "git-compare-outline",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:conflict/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "History sync status, icon, theme or date formatting token."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 39,
+    "text": "warning",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:conflict/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "History sync status, icon, theme or date formatting token."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 40,
+    "text": "sync.signIn",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:auth/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "History sync message key translated through the locale catalog."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 40,
+    "text": "person-outline",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:auth/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "History sync status, icon, theme or date formatting token."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 40,
+    "text": "textSecondary",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:auth/ObjectLiteralExpression/AsExpression",
+    "kind": "internal",
+    "reason": "History sync status, icon, theme or date formatting token."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 56,
+    "text": "auth",
+    "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "History sync status, icon, theme or date formatting token."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 82,
+    "text": "sync.offHint",
+    "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "History sync message key translated through the locale catalog."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 84,
+    "text": "sync.pausedHint",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "History sync message key translated through the locale catalog."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 86,
+    "text": "sync.syncedHint",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/ConditionalExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "History sync message key translated through the locale catalog."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 88,
+    "text": "sync.conflictHint",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/ConditionalExpression/ConditionalExpression",
+    "kind": "internal",
+    "reason": "History sync message key translated through the locale catalog."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 90,
+    "text": "equipment.syncPending",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/ConditionalExpression/ConditionalExpression",
+    "kind": "internal",
+    "reason": "History sync message key translated through the locale catalog."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 92,
+    "text": "sync.authHint",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/ConditionalExpression/ConditionalExpression",
+    "kind": "internal",
+    "reason": "History sync message key translated through the locale catalog."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 94,
+    "text": "sync.invalidHint",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/ConditionalExpression/ConditionalExpression",
+    "kind": "internal",
+    "reason": "History sync message key translated through the locale catalog."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 95,
+    "text": "sync.localHint",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/ConditionalExpression/ConditionalExpression",
+    "kind": "internal",
+    "reason": "History sync message key translated through the locale catalog."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 99,
+    "text": "sync.review",
+    "context": "StringLiteral/ConditionalExpression/VariableDeclaration/VariableDeclarationList/FirstStatement",
+    "kind": "internal",
+    "reason": "History sync message key translated through the locale catalog."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 101,
+    "text": "sync.enable",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "History sync message key translated through the locale catalog."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 103,
+    "text": "sync.resume",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/ConditionalExpression/VariableDeclaration",
+    "kind": "internal",
+    "reason": "History sync message key translated through the locale catalog."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 105,
+    "text": "common.retry",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/ConditionalExpression/ConditionalExpression",
+    "kind": "internal",
+    "reason": "History sync message key translated through the locale catalog."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 107,
+    "text": "sync.syncing",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/ConditionalExpression/ConditionalExpression",
+    "kind": "internal",
+    "reason": "History sync message key translated through the locale catalog."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 108,
+    "text": "sync.now",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/ConditionalExpression/ConditionalExpression",
+    "kind": "internal",
+    "reason": "History sync message key translated through the locale catalog."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 132,
+    "text": "numeric",
+    "context": "StringLiteral/ConditionalExpression/PropertyAssignment:year/ObjectLiteralExpression/CallExpression",
+    "kind": "internal",
+    "reason": "History sync status, icon, theme or date formatting token."
+  },
+  {
+    "file": "components/HistorySyncPanel.tsx",
+    "line": 174,
+    "text": "tabular-nums",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:fontVariant/ObjectLiteralExpression/PropertyAssignment:stamp",
+    "kind": "internal",
+    "reason": "History sync status, icon, theme or date formatting token."
   }
 ]

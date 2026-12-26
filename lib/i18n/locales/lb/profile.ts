@@ -223,6 +223,11 @@ export default {
     'Sécherheetskopië enthalen perséinlech Donnéeën a sinn net verschlësselt. Wielt am Deelemenü vum Export, wou de Fichier gespäichert soll ginn.',
   'backup.activeImport':
     'Schléisst Är lafend Trainingseenheet of oder verwerft se, éier Dir Donnéeën importéiert oder erëm hierstellt. Den Export bleift disponibel.',
+  'sync.savedHere': 'Um Apparat gespäichert',
+  'sync.lastFull': 'Lescht vollstänneg Synchroniséierung',
+  'sync.never': 'Nach net gemaach',
+  'sync.different': 'D’Versioune sinn ënnerschiddlech',
+  'sync.signIn': 'Mell dech un, fir ze synchroniséieren',
   'sync.off': 'Sécherung an der Cloud ass aus',
   'sync.paused': 'Sécherung an der Cloud ass pauséiert',
   'sync.synced': 'Synchroniséiert',

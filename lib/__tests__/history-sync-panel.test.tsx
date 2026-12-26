@@ -1,12 +1,15 @@
 import { HistorySyncPanel } from '../../components/HistorySyncPanel';
 import { AppButton } from '../../components/AppButton';
+jest.mock('@expo/vector-icons', () => ({
+  Ionicons: jest.requireActual('react-native').View,
+}));
 const { act, create } = jest.requireActual('react-test-renderer');
 it.each([
   ['disabled', 'Enable cloud backup', 'Cloud backup is off'],
   ['paused', 'Resume cloud backup', 'Cloud backup is paused'],
   ['synced', 'Sync Now', 'Synced'],
-  ['syncing', 'Sync Now', 'Syncing…'],
-  ['error', 'Sync Now', 'Couldn’t sync'],
+  ['syncing', 'Syncing…', 'Syncing…'],
+  ['error', 'Retry', 'Versions differ'],
 ])('shows truthful %s controls', async (status, title, copy) => {
   const enable = jest.fn(),
     syncNow = jest.fn();

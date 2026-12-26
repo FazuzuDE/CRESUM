@@ -217,6 +217,11 @@ export default {
     "Mae ffeiliau wrth gefn yn cynnwys data personol ac nid ydynt wedi'u hamgryptio. Dewiswch gyrchfan arbed yn y daflen cyfran allforio.",
   'backup.activeImport':
     'Gorffennwch neu waredu eich sesiwn ymarfer weithredol cyn mewnforio neu adfer. Mae allforio yn dal ar gael.',
+  'sync.savedHere': 'Wedi cadw ar y ddyfais',
+  'sync.lastFull': 'Cysoni llawn diwethaf',
+  'sync.never': 'Dim eto',
+  'sync.different': 'Mae’r fersiynau’n wahanol',
+  'sync.signIn': 'Mewngofnodwch i gysoni',
   'sync.off': 'Mae copi wrth gefn cwmwl i ffwrdd',
   'sync.paused': "Mae copi wrth gefn cwmwl wedi'i seibio",
   'sync.synced': 'Wedi cysoni',

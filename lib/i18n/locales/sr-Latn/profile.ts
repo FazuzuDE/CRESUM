@@ -215,6 +215,11 @@ export default {
     'Rezervne kopije sadrže lične podatke i nisu šifrovane. Mesto za čuvanje izaberi u meniju za deljenje pri izvozu.',
   'backup.activeImport':
     'Završi ili odbaci trening u toku pre uvoza ili vraćanja podataka. Izvoz je i dalje dostupan.',
+  'sync.savedHere': 'Sačuvano na uređaju',
+  'sync.lastFull': 'Poslednja potpuna sinhronizacija',
+  'sync.never': 'Još nije obavljena',
+  'sync.different': 'Verzije se razlikuju',
+  'sync.signIn': 'Prijavite se za sinhronizaciju',
   'sync.off': 'Kopije u oblaku su isključene',
   'sync.paused': 'Kopije u oblaku su pauzirane',
   'sync.synced': 'Sinhronizovano',

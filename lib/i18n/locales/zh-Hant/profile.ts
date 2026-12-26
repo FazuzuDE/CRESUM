@@ -202,6 +202,11 @@ export default {
   'backup.privacy':
     '備份檔案包含個人檔案，且未加密。請在匯出分享面板中選擇儲存位置。',
   'backup.activeImport': '匯入或還原前，請先完成或放棄當前訓練。匯出仍可使用。',
+  'sync.savedHere': '已儲存在此裝置上',
+  'sync.lastFull': '上次完整同步',
+  'sync.never': '尚未完成',
+  'sync.different': '版本不一致',
+  'sync.signIn': '登入以同步',
   'sync.off': '雲備份已關閉',
   'sync.paused': '雲備份已暫停',
   'sync.synced': '已同步',

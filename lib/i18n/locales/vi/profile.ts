@@ -213,6 +213,11 @@ export default {
     'Tệp sao lưu chứa dữ liệu cá nhân và không được mã hóa. Chọn nơi lưu trong bảng chia sẻ khi xuất.',
   'backup.activeImport':
     'Kết thúc hoặc bỏ buổi tập đang diễn ra trước khi nhập hoặc khôi phục. Bạn vẫn có thể xuất dữ liệu.',
+  'sync.savedHere': 'Đã lưu trên thiết bị',
+  'sync.lastFull': 'Lần đồng bộ toàn bộ gần nhất',
+  'sync.never': 'Chưa có',
+  'sync.different': 'Các phiên bản khác nhau',
+  'sync.signIn': 'Đăng nhập để đồng bộ',
   'sync.off': 'Sao lưu đám mây đang tắt',
   'sync.paused': 'Sao lưu đám mây tạm dừng',
   'sync.synced': 'Đã đồng bộ',

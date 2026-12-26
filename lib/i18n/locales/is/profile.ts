@@ -216,6 +216,11 @@ export default {
     'Öryggisafrit innihalda persónuupplýsingar og eru ekki dulkóðuð. Veldu vistunarstað í deilivalmynd útflutningsins.',
   'backup.activeImport':
     'Ljúktu virkri æfingalotu eða hentu henni áður en þú flytur inn eða endurheimtir. Enn er hægt að flytja gögn út.',
+  'sync.savedHere': 'Vistað í tækinu',
+  'sync.lastFull': 'Síðasta heildarsamstilling',
+  'sync.never': 'Ekki enn',
+  'sync.different': 'Útgáfur eru ólíkar',
+  'sync.signIn': 'Skráðu þig inn til að samstilla',
   'sync.off': 'Slökkt er á öryggisafritun í skýið',
   'sync.paused': 'Öryggisafritun í skýið er í bið',
   'sync.synced': 'Samstillt',

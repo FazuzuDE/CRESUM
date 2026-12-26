@@ -213,6 +213,11 @@ export default {
     'Fail sandaran mengandungi data peribadi dan tidak disulitkan. Pilih lokasi simpan dalam menu perkongsian eksport.',
   'backup.activeImport':
     'Tamatkan atau buang sesi latihan aktif sebelum mengimport atau memulihkan data. Eksport masih tersedia.',
+  'sync.savedHere': 'Disimpan pada peranti',
+  'sync.lastFull': 'Penyegerakan penuh terakhir',
+  'sync.never': 'Belum pernah',
+  'sync.different': 'Versi berbeza',
+  'sync.signIn': 'Log masuk untuk menyegerak',
   'sync.off': 'Sandaran awan dimatikan',
   'sync.paused': 'Sandaran awan dijeda',
   'sync.synced': 'Disegerakkan',

@@ -215,6 +215,11 @@ export default {
     'Ehtiyat nüsxə fayllarında şəxsi məlumatlar var və onlar şifrələnməyib. İxracın paylaşım menyusunda saxlama yeri seç.',
   'backup.activeImport':
     'İdxal və ya bərpadan əvvəl aktiv məşqi bitir və ya ləğv et. İxrac mümkün olaraq qalır.',
+  'sync.savedHere': 'Cihazda saxlanıldı',
+  'sync.lastFull': 'Son tam sinxronizasiya',
+  'sync.never': 'Hələ aparılmayıb',
+  'sync.different': 'Versiyalar fərqlidir',
+  'sync.signIn': 'Sinxronizasiya üçün daxil olun',
   'sync.off': 'Bulud ehtiyat nüsxələməsi söndürülüb',
   'sync.paused': 'Bulud ehtiyat nüsxələməsi dayandırılıb',
   'sync.synced': 'Sinxronlaşdırılıb',

@@ -220,6 +220,11 @@ export default {
     'May personal na datos ang mga backup file at hindi naka-encrypt ang mga ito. Pumili ng lokasyon sa menu ng pagbabahagi kapag nag-export.',
   'backup.activeImport':
     'Tapusin o burahin muna ang kasalukuyan mong workout bago mag-import o mag-restore. Maaari ka pa ring mag-export.',
+  'sync.savedHere': 'Na-save sa device',
+  'sync.lastFull': 'Huling buong pag-sync',
+  'sync.never': 'Wala pa',
+  'sync.different': 'Magkaiba ang mga bersyon',
+  'sync.signIn': 'Mag-sign in para mag-sync',
   'sync.off': 'Naka-off ang backup sa cloud',
   'sync.paused': 'Naka-pause ang backup sa cloud',
   'sync.synced': 'Naka-sync na',

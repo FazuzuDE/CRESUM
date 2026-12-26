@@ -59,7 +59,7 @@ const copy = {
     import: 'Импортировать историю',
     open: 'Не удалось открыть копию. Попробуйте ещё раз.',
     deletion: 'Удаление аккаунта пока недоступно в этой версии.',
-    conflict: 'Проверить конфликтующие тренировки',
+    conflict: 'Сравнить версии',
   },
   de: {
     email: 'E-Mail-Adresse',
@@ -355,6 +355,7 @@ it('hides unknown picker diagnostics in every locale and keeps import failed', a
 });
 it('translates disabled deletion and sync conflict without enabling or retrying either', async () => {
   const sync = jest.fn();
+  const review = jest.fn();
   const ui = await setup(
     <>
       <AccountSection
@@ -377,7 +378,7 @@ it('translates disabled deletion and sync conflict without enabling or retrying 
           resolve: jest.fn(),
           sync: jest.fn(),
         }}
-        onReview={() => {}}
+        onReview={review}
       />
     </>,
   );
@@ -385,7 +386,10 @@ it('translates disabled deletion and sync conflict without enabling or retrying 
     for (const locale of ['ru', 'de', 'fr', 'en'] as const) {
       await ui.select(locale);
       expect(ui.text()).toContain(copy[locale].deletion);
-      expect(ui.button(copy[locale].conflict)).toBeDefined();
+      expect(ui.button(copy[locale].conflict)?.props.disabled).toBe(false);
+      await ui.press(copy[locale].conflict);
+      expect(review).toHaveBeenCalledTimes(1);
+      review.mockClear();
       expect(ui.text()).toContain('USER@EXAMPLE.COM');
     }
     expect(sync).not.toHaveBeenCalled();

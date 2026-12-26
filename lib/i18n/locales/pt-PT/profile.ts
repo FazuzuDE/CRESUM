@@ -222,6 +222,11 @@ export default {
     'Os ficheiros de cópia de segurança contêm dados pessoais e não estão cifrados. Ao exportar, escolha o destino no menu de partilha.',
   'backup.activeImport':
     'Termine ou descarte o treino ativo antes de importar ou restaurar. A exportação continua disponível.',
+  'sync.savedHere': 'Guardado no dispositivo',
+  'sync.lastFull': 'Última sincronização completa',
+  'sync.never': 'Ainda não realizada',
+  'sync.different': 'As versões são diferentes',
+  'sync.signIn': 'Inicie sessão para sincronizar',
   'sync.off': 'A cópia de segurança da nuvem está desligada',
   'sync.paused': 'A cópia de segurança da nuvem está pausada',
   'sync.synced': 'Sincronizado',

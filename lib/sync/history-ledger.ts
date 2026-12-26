@@ -23,6 +23,7 @@ export type PendingHistoryRequest = {
 export type HistoryAccount = {
   userId: string;
   enabled: boolean;
+  lastFullSyncAt?: number;
   facts: HistoryFact[];
   requests: PendingHistoryRequest[];
   resolutions?: HistoryResolutionIntent[];
@@ -79,6 +80,13 @@ function parse(raw: string): HistoryLedgerDocument {
       !Array.isArray(a.requests)
     )
       throw new SyncMetadataError();
+    // Older ledgers have no timestamp. A damaged optional display value
+    // must not prevent recovery of a workout or an in-flight mutation.
+    if (
+      !positiveInteger(a.lastFullSyncAt) ||
+      a.lastFullSyncAt > 8640000000000000
+    )
+      delete a.lastFullSyncAt;
     users.add(a.userId);
     const facts = new Set<string>(),
       requests = new Set<string>();
@@ -175,6 +183,35 @@ export class HistoryLedger {
       const raw = JSON.stringify(doc);
       parse(raw);
       await writeVerified(this.storage, HISTORY_LEDGER_KEY, raw);
+    });
+  }
+  recordCompletion(userId: string, allowed: () => boolean) {
+    return serializeSync(this.storage, async () => {
+      const doc = await this.load();
+      const account = historyAccount(doc, userId);
+      if (
+        !allowed() ||
+        !account.enabled ||
+        account.requests.length ||
+        account.resolutions?.length ||
+        account.facts.some((f) => f.conflict)
+      )
+        return;
+      const previous = JSON.stringify(doc);
+      const stamp = Date.now();
+      account.lastFullSyncAt = stamp;
+      await writeVerified(
+        this.storage,
+        HISTORY_LEDGER_KEY,
+        JSON.stringify(doc),
+      );
+      // Hold the same storage lock until we know the cycle is still valid.
+      // No new account or reset write can be overwritten by this rollback.
+      if (!allowed()) {
+        await writeVerified(this.storage, HISTORY_LEDGER_KEY, previous);
+        return;
+      }
+      return stamp;
     });
   }
   paused(): Promise<boolean> {

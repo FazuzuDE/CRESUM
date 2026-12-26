@@ -216,6 +216,11 @@ export default {
     'Yedekleme dosyaları kişisel verileri içerir ve şifrelenmez. Aktarma paylaşım sayfasında bir kaydetme hedefi seçin.',
   'backup.activeImport':
     'İçe aktarmadan veya geri yüklemeden önce aktif egzersizinizi bitirin veya atın. İhracat mevcut kalır.',
+  'sync.savedHere': 'Cihaza kaydedildi',
+  'sync.lastFull': 'Son tam eşitleme',
+  'sync.never': 'Henüz yapılmadı',
+  'sync.different': 'Sürümler farklı',
+  'sync.signIn': 'Eşitlemek için oturum açın',
   'sync.off': 'Bulut yedekleme kapalı',
   'sync.paused': 'Bulut yedekleme duraklatıldı',
   'sync.synced': 'Eşzamanlı',

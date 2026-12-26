@@ -218,6 +218,11 @@ export default {
     'Säkerhetskopior innehåller personuppgifter och är inte krypterade. Välj en säker plats i delningsmenyn vid export.',
   'backup.activeImport':
     'Avsluta eller kasta det pågående passet innan du importerar eller återställer. Export går fortfarande att göra.',
+  'sync.savedHere': 'Sparat på enheten',
+  'sync.lastFull': 'Senaste fullständiga synkronisering',
+  'sync.never': 'Inte än',
+  'sync.different': 'Versionerna skiljer sig åt',
+  'sync.signIn': 'Logga in för att synkronisera',
   'sync.off': 'Säkerhetskopiering till molnet är av',
   'sync.paused': 'Säkerhetskopiering till molnet är pausad',
   'sync.synced': 'Synkroniserad',

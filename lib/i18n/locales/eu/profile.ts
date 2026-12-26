@@ -220,6 +220,11 @@ export default {
     'Babeskopia-fitxategiek datu pertsonalak dituzte eta ez daude zifratuta. Aukeratu non gorde nahi dituzun esportatzeko menuan.',
   'backup.activeImport':
     'Amaitu edo baztertu martxan dagoen entrenamendua inportatu edo berreskuratu aurretik. Esportazioa erabilgarri dago oraindik.',
+  'sync.savedHere': 'Gailuan gordeta',
+  'sync.lastFull': 'Azken sinkronizazio osoa',
+  'sync.never': 'Oraindik ez da egin',
+  'sync.different': 'Bertsioak desberdinak dira',
+  'sync.signIn': 'Hasi saioa sinkronizatzeko',
   'sync.off': 'Hodeiko babeskopia desaktibatuta',
   'sync.paused': 'Hodeiko babeskopia pausatuta',
   'sync.synced': 'Sinkronizatuta',

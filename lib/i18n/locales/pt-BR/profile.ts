@@ -219,6 +219,11 @@ export default {
     'Os arquivos de backup contêm dados pessoais e não são criptografados. Escolha onde salvar o arquivo no menu de compartilhamento.',
   'backup.activeImport':
     'Termine ou descarte seu treino ativo antes de importar ou restaurar. Exportar permanece disponível.',
+  'sync.savedHere': 'Salvo no dispositivo',
+  'sync.lastFull': 'Última sincronização completa',
+  'sync.never': 'Ainda não realizada',
+  'sync.different': 'As versões são diferentes',
+  'sync.signIn': 'Entre para sincronizar',
   'sync.off': 'O backup da nuvem está desligado',
   'sync.paused': 'Backup em nuvem é pausado',
   'sync.synced': 'Sincronizado',

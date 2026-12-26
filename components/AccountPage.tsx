@@ -45,13 +45,17 @@ function AccountPageContent({
     <AppScrollView
       branded
       dockAware
+      hideScrollReturn={!!owner && !!account.sync && !reviewing}
       contentContainerStyle={s.content}
       back={{
         accessibilityLabel: reviewing ? t('account.back') : t('profile.back'),
         onPress: reviewing ? () => setReviewOwner(null) : onClose,
       }}
     >
-      <Text style={s.title} accessibilityRole="header">
+      <Text
+        style={[s.title, account.sync && !reviewing && typography.title3]}
+        accessibilityRole="header"
+      >
         {account.sync ? t('account.syncTitle') : t('account.title')}
       </Text>
       {reviewing && account.sync?.review ? (

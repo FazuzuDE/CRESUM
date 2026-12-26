@@ -215,6 +215,11 @@ export default {
     'Soubory záloh obsahují nešifrované osobní údaje. Při exportu zvolte v nabídce sdílení, kam soubor uložit.',
   'backup.activeImport':
     'Před importem nebo obnovou dokončete nebo zahoďte probíhající trénink. Export je dál dostupný.',
+  'sync.savedHere': 'Uloženo v zařízení',
+  'sync.lastFull': 'Poslední úplná synchronizace',
+  'sync.never': 'Zatím neproběhla',
+  'sync.different': 'Verze se liší',
+  'sync.signIn': 'Pro synchronizaci se přihlaste',
   'sync.off': 'Zálohování do cloudu je vypnuté',
   'sync.paused': 'Zálohování do cloudu je pozastavené',
   'sync.synced': 'Synchronizováno',

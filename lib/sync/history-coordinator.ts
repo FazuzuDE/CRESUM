@@ -26,6 +26,8 @@ import {
 } from './history-resolver';
 export type HistorySyncSnapshot = {
   ownerId?: string | null;
+  lastFullSyncAt?: number;
+  confirmedIds?: ReadonlySet<string>;
   status:
     | 'unavailable'
     | 'disabled'
@@ -46,6 +48,7 @@ export class HistoryCoordinator {
   private userId: string | null = null;
   private api: Api | null = null;
   private epoch = 0;
+  private lastFullSyncAt?: number;
   private disposed = false;
   private suspended = 0;
   private running: { epoch: number; promise: Promise<void> } | null = null;
@@ -77,9 +80,16 @@ export class HistoryCoordinator {
   private publish(
     status: HistorySyncSnapshot['status'],
     kind: SyncErrorKind | null = null,
+    confirmedIds?: ReadonlySet<string>,
   ) {
     if (this.disposed) return;
-    this.snapshot = { status, kind, ownerId: this.userId };
+    this.snapshot = {
+      status,
+      kind,
+      ownerId: this.userId,
+      confirmedIds,
+      lastFullSyncAt: kind === 'auth' ? undefined : this.lastFullSyncAt,
+    };
     this.listeners.forEach((l) => l());
   }
   private current(c: Context) {
@@ -109,6 +119,7 @@ export class HistoryCoordinator {
   ): Promise<void> {
     ++this.epoch;
     this.userId = userId;
+    this.lastFullSyncAt = undefined;
     this.api = api;
     this.rerun = false;
     this.publish(userId && api ? 'disabled' : 'unavailable');
@@ -118,7 +129,9 @@ export class HistoryCoordinator {
       const paused = await this.ledger.paused();
       const doc = await this.ledger.read();
       if (!this.current(c)) return;
-      const enabled = doc.accounts.find((a) => a.userId === c.userId)?.enabled;
+      const account = doc.accounts.find((a) => a.userId === c.userId);
+      const enabled = account?.enabled;
+      this.lastFullSyncAt = account?.lastFullSyncAt;
       this.publish(paused ? 'paused' : enabled ? 'pending' : 'disabled');
       if (enabled && !paused) await this.request();
     } catch {
@@ -157,6 +170,7 @@ export class HistoryCoordinator {
   }
   changed(): void {
     if (this.applying) return;
+    if (this.snapshot.status === 'synced') this.publish('pending');
     if (
       this.running?.epoch === this.epoch ||
       this.resolutionRun?.epoch === this.epoch
@@ -263,7 +277,45 @@ export class HistoryCoordinator {
       this.publish('error', blocked.error ?? 'invalid');
       return;
     }
-    this.publish(pending.intents.length || this.rerun ? 'pending' : 'synced');
+    const canComplete = () => {
+      const state = this.options.store.getSnapshot();
+      return (
+        this.current(c) &&
+        !this.rerun &&
+        state.ready &&
+        !state.busy &&
+        !state.error
+      );
+    };
+    if (
+      pending.generation !== q.generation ||
+      pending.intents.length ||
+      account.requests.length ||
+      account.resolutions?.length ||
+      !canComplete()
+    ) {
+      this.publish('pending');
+      return;
+    }
+    const stamp = await this.ledger.recordCompletion(c.userId, canComplete);
+    if (!this.current(c)) return;
+    if (stamp === undefined || !canComplete()) {
+      this.publish('pending');
+      return;
+    }
+    this.lastFullSyncAt = stamp;
+    const owned = new Set(
+      end.claims.filter((p) => p.userId === c.userId).map((p) => p.id),
+    );
+    this.publish(
+      'synced',
+      null,
+      new Set(
+        account.facts
+          .filter((f) => !f.deleted && owned.has(f.id))
+          .map((f) => f.id),
+      ),
+    );
   }
   private resolver(c: Context): HistoryResolver {
     return new HistoryResolver({
@@ -588,6 +640,21 @@ export class HistoryCoordinator {
             workout.id,
             intent.token,
             fact.revision,
+          );
+        // A lost upload response may have been reconciled by pull. Retire
+        // only a request for the exact local content confirmed by the cloud.
+        if (
+          a.requests.some((r) => r.id === workout.id && r.hash === hash) &&
+          this.current(c)
+        )
+          await this.ledger.change(
+            (d) => {
+              const current = historyAccount(d, c.userId);
+              current.requests = current.requests.filter(
+                (r) => r.id !== workout.id || r.hash !== hash,
+              );
+            },
+            () => this.current(c),
           );
         continue;
       }

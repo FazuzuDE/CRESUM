@@ -200,6 +200,11 @@ export default {
   'backup.privacy':
     '备份文件包含个人数据，且未加密。请在导出分享面板中选择保存位置。',
   'backup.activeImport': '导入或恢复前，请先完成或放弃当前训练。导出仍可使用。',
+  'sync.savedHere': '已保存在此设备上',
+  'sync.lastFull': '上次完整同步',
+  'sync.never': '尚未完成',
+  'sync.different': '版本不一致',
+  'sync.signIn': '登录以同步',
   'sync.off': '云备份已关闭',
   'sync.paused': '云备份已暂停',
   'sync.synced': '已同步',

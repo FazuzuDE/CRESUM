@@ -1,5 +1,40 @@
 # CRESUM shift status
 
+## 2026-12-26 — C14-01 history sync status
+
+Draft #640 follow-up • [Jest 3/6](https://github.com/FazuzuDE/CRESUM/actions/runs/52015216330/job/160826710666)
+on `fdc7385922800c44e24bde2b04bd7926820ee0f7` expected the retired Russian
+conflict action label. Align the test with the approved «Сравнить версии»
+and exercise the enabled review action across ru, de, fr and en without
+triggering sync. Only the test and this checkpoint change. Quality core
+including online Expo and platform exports passed on the preceding head.
+Repeat the full gate on the new head. The existing 0.6.40 app captures use
+identical runtime source. Browser checks also covered restart, a late reply
+after sign-out, another account and a conflicting pull.
+
+Agent B (Кузьма) • [#639](https://github.com/FazuzuDE/CRESUM/issues/639)
+• work/issue-639 • base `a4b37a09a413e84369a3da46fdcea7c4eeedb433`,
+[develop CI 13/13](https://github.com/FazuzuDE/CRESUM/actions/runs/51998018807).
+[Draft #640](https://github.com/FazuzuDE/CRESUM/pull/640) • 0.6.40.
+Functional commit `85d08c032368654ef501c0666c3f92bd1c23324c`.
+Local results before versioning: 164 targeted tests, TypeScript, scoped lint,
+formatting and localization passed. Recheck CI and visual captures on the
+stamped head. The Raw reference has owner approval. Candidate includes completion and Account,
+per-owner full-sync time and five new strings across all 75 locale variants.
+The existing v1 sync ledger has an optional display field. Workout records,
+local backups and server APIs are unchanged. Regressions cover a lost reply,
+a pending ledger request with an empty queue, rejected pulls, stale writes,
+retry, restart and account changes. See [reference](VISUAL_GALLERY.md#c14-01).
+
+Local Expo online preflight hit a proxy timeout. Require the online check
+on the stamped draft head and the full parallel CI with existing limits.
+Use synthetic ru Raw web exports at 320×640, 374×700, 398×918. The fixture
+uses local mocked RPC responses, one completed exercise, HTTP 503 then retry.
+Check a single history record and one successful publish, last full exchange
+17:20 → 18:42 Europe/Berlin. No live account or device acceptance claimed.
+Lead (Валера) owns exact-head verification, integration conflicts and merge
+after green CI and visual acceptance. No concurrent versioned PR.
+
 This journal is a checkpoint, not a live CI dashboard. Before publishing, verify
 actual develop HEAD, open PRs, and CI of the exact latest merge SHA. Only one
 active versioned PR may target develop; old inactive drafts remain untouched.

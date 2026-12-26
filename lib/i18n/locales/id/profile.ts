@@ -214,6 +214,11 @@ export default {
     'File cadangan berisi data pribadi dan tidak dienkripsi. Pilih tujuan penyimpanan pada lembar berbagi ekspor.',
   'backup.activeImport':
     'Selesaikan atau buang sesi latihan aktif sebelum mengimpor atau memulihkan. Ekspor tetap tersedia.',
+  'sync.savedHere': 'Disimpan di perangkat',
+  'sync.lastFull': 'Sinkronisasi penuh terakhir',
+  'sync.never': 'Belum pernah',
+  'sync.different': 'Versi berbeda',
+  'sync.signIn': 'Masuk untuk menyinkronkan',
   'sync.off': 'Pencadangan cloud nonaktif',
   'sync.paused': 'Pencadangan cloud dijeda',
   'sync.synced': 'Tersinkron',
