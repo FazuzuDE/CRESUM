@@ -12653,7 +12653,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 1337,
+    "line": 1339,
     "text": "tabular-nums",
     "context": "StringLiteral/ArrayLiteralExpression/PropertyAssignment:fontVariant/ObjectLiteralExpression/PropertyAssignment:rawValue",
     "kind": "internal",
@@ -12709,7 +12709,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 1030,
+    "line": 1031,
     "text": "keypad",
     "context": "StringLiteral/ConditionalExpression/CallExpression/ArrowFunction/JsxExpression",
     "kind": "internal",
@@ -12717,7 +12717,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 1030,
+    "line": 1031,
     "text": "wheel",
     "context": "StringLiteral/ConditionalExpression/CallExpression/ArrowFunction/JsxExpression",
     "kind": "internal",
@@ -12725,7 +12725,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 1098,
+    "line": 1099,
     "text": "raw-plan-entry-panel",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
     "kind": "internal",
@@ -12789,7 +12789,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 707,
+    "line": 708,
     "text": "raw-plan-reps-card",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:testID/JsxAttributes",
     "kind": "internal",
@@ -12797,7 +12797,7 @@
   },
   {
     "file": "components/SetEntrySheet.tsx",
-    "line": 1035,
+    "line": 1036,
     "text": "#c6c7c1",
     "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:color/JsxAttributes",
     "kind": "internal",

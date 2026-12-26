@@ -839,6 +839,30 @@ async function main() {
         await warmup.waitFor({ state: 'visible' });
         assert.notEqual(await plan.getAttribute('aria-hidden'), 'true');
         await warmup.click();
+        await keyboardMode.click();
+        for (const digit of '18,55') await byName(digit).click();
+        await hide.click();
+        assert.equal(await ruler.getAttribute('aria-valuetext'), '18,55');
+        assert.ok(
+          await ruler.evaluate((track) => {
+            const weight = track.previousElementSibling;
+            const ticks = [...track.firstElementChild.children]
+              .map((node) => node.lastElementChild)
+              .filter((node) => node?.textContent);
+            return (
+              weight.textContent === '18,55' &&
+              ticks.length > 0 &&
+              ticks.every(
+                (label) =>
+                  label.getBoundingClientRect().top >=
+                  weight.getBoundingClientRect().bottom + 2,
+              )
+            );
+          }),
+          'Precise weight must clear ruler labels',
+        );
+        await close.click();
+        await warmup.click();
         await roundTrip(12, true);
         await save.click();
         await page

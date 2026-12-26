@@ -681,6 +681,7 @@ export function SetEntrySheet({
                   style={[
                     s.rawValue,
                     cards && [entryCard.number, compactFace, s.cardValue],
+                    cards && weightLabel.length > 2 && s.longCardValue,
                   ]}
                 >
                   {weightLabel}
@@ -1226,6 +1227,7 @@ const useStyles = createThemedStyles((colors) => ({
     borderBottomColor: colors.separator,
     gap: spacing.xs,
   },
+  longCardValue: { marginTop: -13, fontSize: 28, lineHeight: 36 },
   cardValue: { position: 'absolute', top: '50%', marginTop: -8, width: '100%' },
   scrollPlan: { flexGrow: 1, gap: spacing.sm },
   expandedContainer: { flex: 1 },
