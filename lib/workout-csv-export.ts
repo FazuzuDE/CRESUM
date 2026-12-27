@@ -4,18 +4,26 @@ import type { WorkoutSession } from './workout-model';
 import { readSetNumbers } from './workout-set-extensions';
 
 import {
+  canonicalCsvDecimalText,
   cresumCsvColumns,
   cresumCsvRestColumn,
   isCsvFormulaText,
 } from './cresum-csv-format';
 
-type Cell = string | number | undefined;
+type DecimalCell = { decimal: string };
+type Cell = string | number | DecimalCell | undefined;
+
+function exactWeightCell(raw: string): DecimalCell | undefined {
+  const decimal = canonicalCsvDecimalText(raw);
+  return decimal === undefined ? undefined : { decimal };
+}
 
 function csvRow(values: readonly Cell[]): string {
   return values
     .map((value) => {
       if (value === undefined) return '';
       if (typeof value === 'number') return String(value);
+      if (typeof value === 'object') return value.decimal;
       // Quoting keeps cell boundaries intact. A leading apostrophe also
       // prevents spreadsheets from treating user-authored text as a formula.
       const text =
@@ -72,7 +80,7 @@ export function exportWorkoutHistoryCsv(
             undefined,
             type,
             completed,
-            numbers?.weight,
+            numbers ? exactWeightCell(set.weight) : undefined,
             numbers?.reps,
             numbers?.otherSideReps,
             set.performedToFailure ? 1 : undefined,
@@ -93,7 +101,7 @@ export function exportWorkoutHistoryCsv(
               segmentIndex + 1,
               type,
               completed,
-              values?.weight,
+              values ? exactWeightCell(segment.weight) : undefined,
               values?.reps,
               values?.otherSideReps,
               undefined,

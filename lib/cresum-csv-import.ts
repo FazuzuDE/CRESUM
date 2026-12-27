@@ -1,5 +1,6 @@
 import { isCardioExerciseId } from './cardio-timer';
 import {
+  canonicalCsvDecimalText,
   cresumCsvColumns,
   expandCsvDecimal,
   isCsvFormulaText,
@@ -138,7 +139,9 @@ function readRow(group: Group, row: CsvRecord): boolean {
   const completedAt = utc(completed);
   if (!Number.isFinite(completedAt)) return false;
   const entry = {
-    weight: expandCsvDecimal(Number(weight)),
+    // Historical exports could contain exponent notation. Preserve their
+    // existing bounded Number conversion, but never round plain decimal text.
+    weight: canonicalCsvDecimalText(weight) ?? expandCsvDecimal(Number(weight)),
     reps,
     ...(otherReps ? { otherSideReps: otherReps } : {}),
   };

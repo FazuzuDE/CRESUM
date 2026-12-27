@@ -44,3 +44,18 @@ export function expandCsvDecimal(value: number): string {
   }
   return decimal;
 }
+
+// Keep accepted decimal text exact instead of rounding it through IEEE 754.
+// This also retains historical canonical zero/leading/trailing-zero behavior.
+export function canonicalCsvDecimalText(raw: string): string | undefined {
+  const normalized = raw.trim().replace(',', '.');
+  if (
+    !/^\d+(?:\.\d+)?$/.test(normalized) ||
+    !Number.isFinite(Number(normalized))
+  )
+    return undefined;
+  const [whole, fraction = ''] = normalized.split('.');
+  const integer = whole.replace(/^0+(?=\d)/, '');
+  const decimal = fraction.replace(/0+$/, '');
+  return integer + (decimal ? '.' + decimal : '');
+}
