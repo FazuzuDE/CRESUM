@@ -30,7 +30,7 @@ requirements is not integration of their implementations.
   merged with exact PR 13/13; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52047090719)
   passed 13/13, #650 closed. Verified widget persistence [#654](https://github.com/FazuzuDE/CRESUM/pull/654)
   merged with exact PR 13/13; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52052030834)
-  pending. Lead owns #653 native automatic-backup byte verification, #655
+  passed 13/13, #651 closed. Lead owns #653 native automatic-backup byte verification, #655
   processing-limit presentation is queued separately, and
   #646 separate identity review awaiting approved design.
   Agent B owns exercise actions/feedback [#641](https://github.com/FazuzuDE/CRESUM/issues/641).
@@ -51,7 +51,7 @@ requirements is not integration of their implementations.
 | C18-01 | Existing mounted History/calendar/Progress tests; #645 merged with CSV, notes and backup workload/guard evidence, exact PR/develop CI 13/13. Native performance and heavy full backup capacity remain open.                                                                       |
 | C18-02 | #615 visual comparison tooling; #622/#632/#638 actual web captures. Comparable device action counts, time, frame rate and accessibility before/after remain open.                                                                                                                 |
 | C20-01 | Rest/audio contracts; #649 merged foreground rest cue ownership across tabs. Real music, Bluetooth, locked/background iOS and Android audio route and volume acceptance remain open.                                                                                              |
-| C20-02 | #603/#604/#624 cover auth, offline history, chart freshness; #654 merged Home/Progress layout write/readback and recovery; exact integrated CI pending. Physical library, Live Activity and widget migration remain open.                                                         |
+| C20-02 | #603/#604/#624 cover auth, offline history, chart freshness; #654 merged Home/Progress layout write/readback and recovery; exact integrated CI passed 13/13. Physical library, Live Activity and widget migration remain open.                                                    |
 | C22-01 | #610/#611, V11 and #649 cover gesture/entry and foreground rest cue; actual saved sound, haptic and notification behavior across relaunch, permissions, theme and update still needs device acceptance.                                                                           |
 | C24-01 | Existing import/review/backup; #647 merged stale file actions and web CSV identity (34 tests, three web widths, PR/develop 13/13). #646 is separate WIP awaiting visual approval. Guided transfer and native acceptance remain.                                                   |
 | C26-01 | #641 reserved for technique/artwork feedback and exercise actions. Verify exact visible variant/phase, optional diagnostics, privacy and approved rendered design. Do not duplicate feedback flow.                                                                                |
