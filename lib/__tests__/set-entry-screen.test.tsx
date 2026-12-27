@@ -10,7 +10,10 @@ import { isPressable } from './pressable';
 import { startWorkout, toggleSet } from '../workout-engine';
 import { defaultTemplates, exerciseLibrary } from '../workout-catalog';
 const { act, create } = jest.requireActual('react-test-renderer');
-jest.mock('expo', () => ({ requireOptionalNativeModule: () => null }));
+jest.mock('expo', () => ({
+  ...jest.requireActual('expo'),
+  requireOptionalNativeModule: () => null,
+}));
 jest.mock('../workout-snapshot-id', () => ({
   createWorkoutSnapshotId: () => jest.requireActual('node:crypto').randomUUID(),
 }));
