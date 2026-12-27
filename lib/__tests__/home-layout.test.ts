@@ -74,6 +74,9 @@ it('persists only layout preferences and restores them with a fresh repository',
     setItem: async (key: string, value: string) => {
       values.set(key, value);
     },
+    removeItem: async (key: string) => {
+      values.delete(key);
+    },
   };
   const repo = new HomeLayoutRepository(storage);
   expect(await repo.load()).toEqual(defaultHomeLayout());
@@ -91,6 +94,7 @@ it('reports storage failures and preserves corrupt data until an explicit save',
   const storage = {
     getItem: jest.fn(async () => '{broken'),
     setItem: jest.fn(async () => {}),
+    removeItem: jest.fn(async () => {}),
   };
   const repo = new HomeLayoutRepository(storage);
   await expect(repo.load()).rejects.toThrow();
@@ -99,4 +103,140 @@ it('reports storage failures and preserves corrupt data until an explicit save',
   await expect(repo.load()).rejects.toThrow();
   storage.setItem.mockRejectedValueOnce(Error('full'));
   await expect(repo.save(defaultHomeLayout())).rejects.toThrow();
+});
+
+it('accepts a write that threw after persisting the exact intended layout', async () => {
+  let raw: string | null = JSON.stringify(defaultHomeLayout());
+  const storage = {
+    getItem: async () => raw,
+    setItem: async (_key: string, value: string) => {
+      raw = value;
+      throw new Error('late write error');
+    },
+    removeItem: async () => {
+      raw = null;
+    },
+  };
+  const next = defaultHomeLayout();
+  next.density = 'compact';
+  const repo = new HomeLayoutRepository(storage);
+  await expect(repo.save(next)).resolves.toEqual(next);
+  expect(await repo.load()).toEqual(next);
+});
+
+it.each([
+  null,
+  '{broken',
+  JSON.stringify({ version: 1, widgets: [{ id: 'week', visible: false }] }),
+])(
+  'restores exact previous bytes (including absent, corrupt and legacy) on silent truncation: %p',
+  async (prior) => {
+    let raw = prior;
+    let fail = true;
+    const storage = {
+      getItem: async () => raw,
+      setItem: async (_key: string, value: string) => {
+        raw = fail ? value.slice(0, -4) : value;
+        fail = false;
+      },
+      removeItem: async () => {
+        raw = null;
+      },
+    };
+    const next = defaultHomeLayout();
+    next.density = 'compact';
+    const repo = new HomeLayoutRepository(storage);
+    await expect(repo.save(next)).rejects.toThrow('could not be verified');
+    expect(raw).toBe(prior);
+    await expect(repo.save(next)).resolves.toEqual(next);
+    expect(await repo.load()).toEqual(next);
+  },
+);
+
+it('does not attempt a write when the exact previous bytes cannot be read', async () => {
+  const storage = {
+    getItem: jest.fn(async () => {
+      throw Error('unreadable');
+    }),
+    setItem: jest.fn(async () => {}),
+    removeItem: jest.fn(async () => {}),
+  };
+  await expect(
+    new HomeLayoutRepository(storage).save(defaultHomeLayout()),
+  ).rejects.toThrow('unreadable');
+  expect(storage.setItem).not.toHaveBeenCalled();
+  expect(storage.removeItem).not.toHaveBeenCalled();
+});
+
+it('restores previous bytes after an uncertain readback, and does not report unverified recovery as success', async () => {
+  const prior = JSON.stringify(defaultHomeLayout());
+  const next = defaultHomeLayout();
+  next.density = 'compact';
+  let raw = prior;
+  let reads = 0;
+  let rejectRecovery = false;
+  const storage = {
+    getItem: async () => {
+      if (++reads === 2) throw Error('unavailable readback');
+      return raw;
+    },
+    setItem: async (_key: string, value: string) => {
+      if (rejectRecovery && value === prior)
+        throw Error('recovery unavailable');
+      raw = value;
+    },
+    removeItem: async () => {},
+  };
+  const repo = new HomeLayoutRepository(storage);
+  await expect(repo.save(next)).rejects.toThrow('could not be verified');
+  expect(raw).toBe(prior);
+  rejectRecovery = true;
+  reads = 0;
+  await expect(repo.save(next)).rejects.toThrow(
+    'previous copy could not be verified',
+  );
+  // Storage is no longer guaranteed to hold the previous copy; no successful
+  // result is returned. A subsequent read or explicit retry can recover it.
+  expect(raw).toBe(JSON.stringify(next));
+});
+
+it('serializes saved layouts and does not read a partial document during recovery', async () => {
+  const prior = JSON.stringify(defaultHomeLayout());
+  let raw = prior;
+  let release!: () => void;
+  let entered!: () => void;
+  const started = new Promise<void>((resolve) => {
+    entered = resolve;
+  });
+  let first = true;
+  const storage = {
+    getItem: async () => raw,
+    setItem: async (_key: string, value: string) => {
+      if (first) {
+        first = false;
+        raw = value.slice(0, -4);
+        await new Promise<void>((resolve) => {
+          release = resolve;
+          entered();
+        });
+      } else {
+        raw = value;
+      }
+    },
+    removeItem: async () => {},
+  };
+  const repo = new HomeLayoutRepository(storage);
+  const a = defaultHomeLayout();
+  a.density = 'compact';
+  const b = defaultHomeLayout();
+  b.widgets.reverse();
+  const saveA = repo.save(a);
+  const rejectA = expect(saveA).rejects.toThrow('could not be verified');
+  await started;
+  const saveB = repo.save(b);
+  const load = repo.load();
+  release();
+  await rejectA;
+  await expect(saveB).resolves.toEqual(b);
+  await expect(load).resolves.toEqual(b);
 });

@@ -167,8 +167,11 @@ export function moveWidget<Id extends string>(
 type Storage = {
   getItem: (key: string) => Promise<string | null>;
   setItem: (key: string, value: string) => Promise<unknown>;
+  removeItem: (key: string) => Promise<unknown>;
 };
 export class LayoutRepository<Id extends string> {
+  private writes: Promise<void> = Promise.resolve();
+
   constructor(
     private storage: Storage,
     private key: string,
@@ -176,6 +179,8 @@ export class LayoutRepository<Id extends string> {
     private required?: Id,
   ) {}
   async read() {
+    // A remount must not read an intermediate failed write/rollback.
+    await this.writes;
     const raw = await this.storage.getItem(this.key);
     return raw === null
       ? null
@@ -186,7 +191,47 @@ export class LayoutRepository<Id extends string> {
   }
   async save(layout: WidgetLayout<Id>) {
     const clean = parseLayout(layout, this.definitions, this.required);
-    await this.storage.setItem(this.key, JSON.stringify(clean));
-    return clean;
+    const target = JSON.stringify(clean);
+    const write = this.writes.then(async () => {
+      // Preserve the exact prior bytes, including legacy or invalid documents
+      // that the user explicitly chose to reset. Do not write if unreadable.
+      const prior = await this.storage.getItem(this.key);
+      if (prior === target) return clean;
+      let writeFailure: unknown;
+      try {
+        await this.storage.setItem(this.key, target);
+      } catch (problem) {
+        writeFailure = problem;
+      }
+      const readback = await this.readback();
+      // A late exception is not a failed save if the intended bytes persisted.
+      if (readback === target) return clean;
+      if (readback !== prior) {
+        try {
+          if (prior === null) await this.storage.removeItem(this.key);
+          else await this.storage.setItem(this.key, prior);
+        } catch {
+          // A restoration may also report an error after committing.
+        }
+        if ((await this.readback()) !== prior)
+          throw Error(
+            'Widget layout write and previous copy could not be verified.',
+          );
+      }
+      throw writeFailure ?? Error('Widget layout write could not be verified.');
+    });
+    this.writes = write.then(
+      () => undefined,
+      () => undefined,
+    );
+    return write;
+  }
+
+  private async readback(): Promise<string | null | undefined> {
+    try {
+      return await this.storage.getItem(this.key);
+    } catch {
+      return undefined;
+    }
   }
 }
