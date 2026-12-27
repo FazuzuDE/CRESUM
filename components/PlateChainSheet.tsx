@@ -386,6 +386,7 @@ function RangeEditor({
     { label } = useWeightUnits(),
     s = useStyles(),
     face = useRawFace(true);
+  const colors = useAppColors();
   const adding = index === ranges.length;
   const [removing, confirm] = useState(false);
 
@@ -479,7 +480,31 @@ function RangeEditor({
         {field(1)}
       </View>
       <View style={s.fields}>
-        {steps.map((_, i) => field(i + 2))}
+        {steps.map((_, i) => (
+          <View key={i} style={s.cycleItem}>
+            {field(i + 2)}
+            {steps.length > 1 ? (
+              <Pressable
+                style={s.removeStep}
+                accessibilityRole="button"
+                accessibilityLabel={
+                  t('templates.delete') + ' · ' + caption(i + 2)
+                }
+                onPress={() => {
+                  const removed = i + 2;
+                  setFields(fields.filter((_, n) => n !== removed));
+                  select(
+                    selected > removed
+                      ? selected - 1
+                      : Math.min(selected, fields.length - 2),
+                  );
+                }}
+              >
+                <Icon name="trash-outline" size={20} color={colors.danger} />
+              </Pressable>
+            ) : null}
+          </View>
+        ))}
         <Pressable
           style={[s.key, s.plus]}
           accessibilityRole="button"
@@ -522,16 +547,6 @@ function RangeEditor({
               label}
         </Text>
       </View>
-      {selected >= 2 && steps.length > 1 ? (
-        <AppButton
-          secondary
-          title={t('templates.delete') + ' · ' + caption(selected)}
-          onPress={() => {
-            setFields(fields.filter((_, i) => i !== selected));
-            select(Math.min(selected, fields.length - 2));
-          }}
-        />
-      ) : null}
       {!adding && ranges.length > 1 ? (
         removing ? (
           <View style={s.bar}>
@@ -1455,7 +1470,10 @@ export function PlateChainSheet({
       transparent
       animationType={reduceMotion ? sheetMotion.reduced : sheetMotion.normal}
       onRequestClose={close}
-      swipeBack={{ onPress: close, disabled: saving || held }}
+      swipeBack={{
+        onPress: close,
+        disabled: saving || held || uniform || !!panel,
+      }}
     >
       {content}
     </Modal>
@@ -1628,6 +1646,18 @@ const useStyles = createThemedStyles((c) => ({
   },
   focus: { backgroundColor: c.primaryTint, borderColor: c.primary },
   fieldValue: { ...typography.title2, color: c.textPrimary },
+  cycleItem: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    flexBasis: 120,
+    flexGrow: 1,
+  },
+  removeStep: {
+    width: 44,
+    minHeight: 48,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
   fields: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.xs },
   plus: {
     width: 48,

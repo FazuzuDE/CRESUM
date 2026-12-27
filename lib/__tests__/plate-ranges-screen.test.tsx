@@ -377,3 +377,19 @@ it('labels the first weight and later increments independently of absolute marks
   press('Add weight');
   expect(apply).not.toHaveBeenCalled();
 });
+
+it('removes any step even with a boundary selected and keeps one positive step', () => {
+  press('By steps');
+  press('Add range');
+  press('Add · Step');
+  press('Decrease weight');
+  press('From');
+  press('Delete · Step 2');
+  expect(() => press('Step 3')).toThrow();
+  press('Step 2');
+  press('Delete · Step 1');
+  expect(() => press('Delete · Step 1')).toThrow();
+  press('Add range');
+  expect(stack().marks.slice(10, 13)).toEqual([5500, 5895, 6290]);
+  expect(apply).not.toHaveBeenCalled();
+});

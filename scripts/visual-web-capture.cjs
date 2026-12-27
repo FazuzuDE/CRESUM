@@ -1301,27 +1301,46 @@ async function main() {
         await idleWeight.click();
         await ruler.waitFor();
         assert.equal(await ruler.getAttribute('aria-valuetext'), '35');
-        assert.equal((await panel.boundingBox()).height, 356);
-        assert.equal(await idleReps.innerText(), '6');
-        assert.equal(await repsWheel.count(), 0, 'Only touched weight opens');
+        const wide = page.getByTestId('active-weight-panel');
+        const bounds = await wide.boundingBox();
+        assert.equal(bounds.width, width);
+        assert.equal(bounds.y + bounds.height, height);
+        assert.equal(await idleReps.count(), 0, 'Isolate the weight draft');
+        assert.equal(await repsWheel.count(), 0);
         assert.equal(
           await ruler.getByText('35', { exact: true }).count(),
           0,
           'The central tick must not repeat the weight above the needle',
         );
         assert.ok(await save.isEnabled());
-        await checkPopup(panel, 'active-ruler.png');
+        await checkPopup(wide, 'active-ruler.png');
         const liveRulerBox = await ruler.boundingBox();
-        assert.ok(liveRulerBox && liveRulerBox.height >= 44);
+        assert.ok(
+          liveRulerBox &&
+            liveRulerBox.height >= 44 &&
+            liveRulerBox.width === width,
+        );
         const cx = liveRulerBox.x + liveRulerBox.width / 2;
         const cy = liveRulerBox.y + liveRulerBox.height / 2;
         await page.mouse.move(cx, cy);
         await page.mouse.down();
         await page.mouse.move(cx - 20, cy, { steps: 4 });
         await page.mouse.up();
+        assert.equal(await ruler.getAttribute('aria-valuetext'), '37,5');
+        const drag = async (dx) => {
+          await page.mouse.move(cx, cy);
+          await page.mouse.down();
+          await page.mouse.move(cx + dx, cy, { steps: 10 });
+          await page.mouse.up();
+        };
+        await drag(60);
+        assert.equal(await ruler.getAttribute('aria-valuetext'), '30');
+        await drag(-60);
+        assert.equal(await ruler.getAttribute('aria-valuetext'), '37,5');
+        await save.click();
         await idleWeight.waitFor();
         assert.equal(await idleWeight.innerText(), '37,5');
-        assert.equal(await ruler.count(), 0, 'Ruler hides after settlement');
+        assert.equal(await ruler.count(), 0, 'Save returns to the editor');
         await panel
           .getByRole('button', {
             name: catalog['entry.decreaseWeight'],
@@ -1375,6 +1394,28 @@ async function main() {
           })
           .click();
         assert.equal(await idleReps.innerText(), '6');
+        for (const exit of ['outside', 'cross', 'down']) {
+          await idleWeight.click();
+          await drag(-40);
+          assert.equal(await ruler.getAttribute('aria-valuetext'), '40');
+          if (exit === 'outside')
+            await page.mouse.click(width / 2, bounds.y - 33);
+          if (exit === 'cross')
+            await wide
+              .getByRole('button', {
+                name: catalog['library.close'],
+                exact: true,
+              })
+              .click();
+          if (exit === 'down') {
+            await page.mouse.move(width / 2, bounds.y + 16);
+            await page.mouse.down();
+            await page.mouse.move(width / 2, bounds.y + 120, { steps: 14 });
+            await page.mouse.up();
+          }
+          await idleWeight.waitFor({ timeout: 4000 });
+          assert.equal(await idleWeight.innerText(), '35');
+        }
         await details.click();
         const liveWheel = panel.getByRole('slider', {
           name: repsLabel,
@@ -1403,10 +1444,43 @@ async function main() {
             .getByRole('button', { name: catalog[key], exact: true })
             .waitFor({ timeout: 4000 });
         }
+        await panel
+          .getByRole('button', {
+            name: catalog['stack.weightStep'],
+            exact: true,
+          })
+          .click();
+        await checkPopup(plates, 'active-step.png');
+        await plates
+          .getByRole('button', {
+            name: catalog['entry.stepWeight']
+              .replace('{{step}}', '5')
+              .replace('{{weightUnit}}', catalog['progress.kg']),
+            exact: true,
+          })
+          .click();
+        await plates
+          .getByRole('button', { name: catalog['stack.save'], exact: true })
+          .click();
+        await panel.waitFor();
         await details.click();
         await idleWeight.waitFor();
         assert.equal(await idleWeight.innerText(), '35');
         assert.equal(await ruler.count(), 0, 'Options return to idle');
+        await panel
+          .getByRole('button', {
+            name: catalog['entry.increaseWeight'],
+            exact: true,
+          })
+          .click();
+        assert.equal(await idleWeight.innerText(), '40');
+        await panel
+          .getByRole('button', {
+            name: catalog['entry.decreaseWeight'],
+            exact: true,
+          })
+          .click();
+        assert.equal(await idleWeight.innerText(), '35');
         assert.equal(
           await repsWheel.count(),
           0,

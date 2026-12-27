@@ -1048,6 +1048,19 @@ export function Workout({
             .slice(0, editedIndex)
             .filter((row) => row.type === 'warmup').length + 1
         }
+        onStep={
+          raw &&
+          onWeightStepChange &&
+          !editedExercise.exerciseGroup &&
+          editedExercise.libraryId !== 'bodyweight-step-up' &&
+          !inPlan
+            ? (value) =>
+                onWeightStepChange(
+                  JSON.stringify([editedExercise.id, unit]),
+                  value,
+                )
+            : undefined
+        }
         onScale={
           raw && onWeightStepChange && !editedExercise.exerciseGroup
             ? (levels) =>

@@ -147,7 +147,8 @@ export function WeightRuler({
   // Slide a cached strip while its block and central label stay the same.
   const base = Math.round(position / 20) * 20;
   // The card already prints the selected value directly above the needle.
-  const centerMark = planCard && position % 3 === 0 ? position : null;
+  const centerMark =
+    values && position % (planCard ? 3 : 4) === 0 ? position : null;
   const marks = useMemo(() => {
     // Cards occupy at most half the 600pt sheet. Allow ten extra steps
     // either side of the visible strip for the rounded block origin.

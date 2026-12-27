@@ -1,5 +1,14 @@
 # CRESUM — Product Definition
 
+## 2026-12-27 — Active weight ruler and step editing (#669)
+
+In an active Raw strength set, saving the large ruler updates the pending
+weight. Recording the set still requires the editor action. Canceling the
+ruler leaves the previous weight, repetitions and set status intact.
+Explicitly saving a step from the editor changes the active exercise step
+in the current unit independently of set completion. Uneven cycles retain
+at least one step.
+
 ## 2026-12-27 — Exercise actions and shared gyms (#641)
 
 The exercise header opens personal notes, equipment weight settings and
