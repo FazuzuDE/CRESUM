@@ -1,4 +1,21 @@
 export default {
+  'csv.transferTitle': 'Жаттығуларды тасымалдау',
+  'csv.transferStep': '{{total}} қадамның {{step}}-қадамы · Дереккөз және файл',
+  'csv.transferPrompt': 'Жаттығу тарихының дереккөзін таңдаңыз.',
+  'csv.transferAuto': 'Автоматты анықтау',
+  'csv.transferAutoHint': 'Файл бұрыннан бар болса',
+  'csv.transferChoose': 'CSV таңдау',
+  'csv.transferHelp': '{{source}} қолданбасынан файлды алу жолы',
+  'csv.transferSave': 'Жаттығуларды экспорттап, CSV файлын сақтаңыз.',
+  'csv.transferBackupHint':
+    'Толық JSON сақтық көшірмесі бөлек қалпына келтіріледі.',
+  'csv.transferMismatch':
+    '{{expected}} таңдалды, {{actual}} анықталды. Жалғастырмас бұрын пішімді тексеріңіз.',
+  'csv.transferUseDetected': '{{source}} пайдалану',
+  'csv.transferHevyPath':
+    'Профиль → Баптаулар → Деректерді экспорттау және импорттау',
+  'csv.transferStrongPath': 'Баптаулар → Деректерді экспорттау (iOS / Android)',
+  'csv.transferWorkoutHistory': 'Жаттығу тарихы',
   'csv.identityImport': 'Импорттау',
   'csv.identityVerified': 'Расталған көшірмелер',
   'csv.identityReady': 'Импорттауға дайын',

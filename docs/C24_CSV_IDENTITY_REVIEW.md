@@ -1,10 +1,9 @@
 # C24-01 / C24-02 — external CSV identity review (#646)
 
-Current state: **owner-approved design and implemented review candidate**.
-The verified local candidate preserves existing history, provides explicit
+Current state: **owner-approved review integrated in #663 (0.6.63)**.
+The verified implementation preserves existing history, provides explicit
 choices for ambiguous incoming groups, and requires final confirmation.
-Publication still requires the preceding develop CI, exact candidate CI and
-actual visual comparison. Native device acceptance remains separate. Issue
+[#663](https://github.com/FazuzuDE/CRESUM/pull/663) merged at `2b2501bfe86612c252306ef1b640627976504bab`; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52101606607) passed 13/13. Exact PR CI passed 13/13 and actual Web comparison matched 48/48. Native device acceptance remains separate. Issue
 #646 records the original four failing regressions from exact develop
 067c4256 (0.6.42). It is distinct from #644 (replacement-file actions and
 Web runtime identity). No existing saved workout may be rewritten.
@@ -186,3 +185,7 @@ localization (4,779 / zero unclassified), 74 focused tests and all 12 actual
 Web flows. All 48 captures matched the previous candidate pixel for pixel.
 The exact numbered PR, final schema-independent source and its CI remain
 separate gates. No native device or store-release claim.
+
+## 2026-12-27 — integration receipt
+
+[#663](https://github.com/FazuzuDE/CRESUM/pull/663) merged at `2b2501bfe86612c252306ef1b640627976504bab`; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52101606607) passed 13/13. Exact PR head `94cd0b1155ab391b398ce4288a397c9046dc6d17`, [PR CI 52099996013](https://github.com/FazuzuDE/CRESUM/actions/runs/52099996013) passed 13/13. The exact stamped checkout passed TypeScript, all 75 locale contracts (4779/0), 99/99 focused tests and all 12 actual Web flows. All 48 final captures matched the reviewed candidate pixel-for-pixel. Issue #646 closed. No general saved-history merge, physical-device or store acceptance claim.

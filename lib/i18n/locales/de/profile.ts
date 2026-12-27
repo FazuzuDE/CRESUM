@@ -1,4 +1,22 @@
 export default {
+  'csv.transferTitle': 'Training übertragen',
+  'csv.transferStep': 'Schritt {{step}} von {{total}} · Quelle und Datei',
+  'csv.transferPrompt': 'Wähle die Quelle deines Trainingsverlaufs.',
+  'csv.transferAuto': 'Automatisch erkennen',
+  'csv.transferAutoHint': 'Wenn du die Datei schon hast',
+  'csv.transferChoose': 'CSV auswählen',
+  'csv.transferHelp': 'So erhältst du die Datei aus {{source}}',
+  'csv.transferSave': 'Exportiere die Trainings und speichere die CSV.',
+  'csv.transferBackupHint':
+    'Ein vollständiges JSON-Backup wird separat wiederhergestellt.',
+  'csv.transferMismatch':
+    '{{expected}} ausgewählt, {{actual}} erkannt. Prüfe das erkannte Format vor dem Fortfahren.',
+  'csv.transferUseDetected': '{{source}} verwenden',
+  'csv.transferHevyPath':
+    'Profil → Einstellungen → Daten exportieren und importieren',
+  'csv.transferStrongPath':
+    'Einstellungen → Strong-Daten exportieren (iOS) / Daten exportieren (Android)',
+  'csv.transferWorkoutHistory': 'Trainingsverlauf',
   'csv.identityImport': 'Importieren',
   'csv.identityVerified': 'Bestätigte Duplikate',
   'csv.identityReady': 'Bereit zum Import',

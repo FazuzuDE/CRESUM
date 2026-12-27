@@ -1,4 +1,20 @@
 export default {
+  'csv.transferTitle': 'Дасгалын түүх шилжүүлэх',
+  'csv.transferStep': 'Алхам {{step}} / {{total}} · Эх сурвалж ба файл',
+  'csv.transferPrompt': 'Дасгалын түүхийн эх сурвалжаа сонгоно уу.',
+  'csv.transferAuto': 'Автоматаар таних',
+  'csv.transferAutoHint': 'Файл аль хэдийн байгаа бол',
+  'csv.transferChoose': 'CSV сонгох',
+  'csv.transferHelp': '{{source}}-аас файлыг хэрхэн авах вэ',
+  'csv.transferSave': 'Дасгалуудаа экспортолж CSV файлыг хадгална уу.',
+  'csv.transferBackupHint': 'Бүрэн JSON нөөц хуулбарыг тусад нь сэргээнэ.',
+  'csv.transferMismatch':
+    '{{expected}} сонгосон, {{actual}} танигдлаа. Үргэлжлүүлэхээс өмнө форматыг шалгана уу.',
+  'csv.transferUseDetected': '{{source}} ашиглах',
+  'csv.transferHevyPath':
+    'Профайл → Тохиргоо → Өгөгдөл экспортлох ба импортлох',
+  'csv.transferStrongPath': 'Тохиргоо → Өгөгдөл экспортлох (iOS / Android)',
+  'csv.transferWorkoutHistory': 'Дасгалын түүх',
   'csv.identityImport': 'Импортлох',
   'csv.identityVerified': 'Баталгаажсан давхардал',
   'csv.identityReady': 'Импортлоход бэлэн',

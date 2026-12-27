@@ -1,4 +1,20 @@
 export default {
+  'csv.transferTitle': 'Пренос тренинга',
+  'csv.transferStep': 'Корак {{step}} од {{total}} · Извор и датотека',
+  'csv.transferPrompt': 'Изаберите извор своје историје.',
+  'csv.transferAuto': 'Аутоматско препознавање',
+  'csv.transferAutoHint': 'Ако већ имате датотеку',
+  'csv.transferChoose': 'Изабери CSV',
+  'csv.transferHelp': 'Како добити датотеку из {{source}}',
+  'csv.transferSave': 'Извезите тренинге и сачувајте CSV.',
+  'csv.transferBackupHint': 'Потпуна JSON резервна копија се враћа засебно.',
+  'csv.transferMismatch':
+    'Изабрано {{expected}}, препознато {{actual}}. Проверите формат пре наставка.',
+  'csv.transferUseDetected': 'Користи {{source}}',
+  'csv.transferHevyPath': 'Профил → Подешавања → Извоз и увоз података',
+  'csv.transferStrongPath':
+    'Подешавања → Извоз података Strong (iOS) / Извоз података (Android)',
+  'csv.transferWorkoutHistory': 'Историја тренинга',
   'csv.identityImport': 'Увези',
   'csv.identityVerified': 'Потврђени дупликати',
   'csv.identityReady': 'Спремно за увоз',

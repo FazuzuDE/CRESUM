@@ -9,8 +9,8 @@ gym removal paths display the target name and require a completed slide.
 Destructive AppButton actions use the same slider by default. Opening a
 separate confirmation is a regular tap. Retain accessible activation and
 Cancel. Show the existing crossed keyboard glyph on the focused input
-surface, including sheets and nested dialogs. Review the rendered result
-before accepting it as a new visual reference.
+surface, including sheets and nested dialogs. The owner approved the shown
+Profile editor and slider. [Checks and scope](handoff/GYM-665.md).
 
 ## 2026-12-27 — CSV identity review (#646)
 

@@ -1,4 +1,20 @@
 export default {
+  'csv.transferTitle': 'Transfer workouts',
+  'csv.transferStep': 'Step {{step}} of {{total}} · Source and file',
+  'csv.transferPrompt': 'Choose where your history comes from.',
+  'csv.transferAuto': 'Auto-detect',
+  'csv.transferAutoHint': 'If you already have the file',
+  'csv.transferChoose': 'Choose CSV',
+  'csv.transferHelp': 'How to get the file from {{source}}',
+  'csv.transferSave': 'Export workouts and save the CSV.',
+  'csv.transferBackupHint': 'Full JSON backup is restored separately.',
+  'csv.transferMismatch':
+    'Selected {{expected}}; detected {{actual}}. Review the detected format before continuing.',
+  'csv.transferUseDetected': 'Use {{source}}',
+  'csv.transferHevyPath': 'Profile → Settings → Export & Import Data',
+  'csv.transferStrongPath':
+    'Settings → Export Strong Data (iOS) / Export Data (Android)',
+  'csv.transferWorkoutHistory': 'Workout history',
   'csv.identityImport': 'Import',
   'csv.identityVerified': 'Verified repeats',
   'csv.identityReady': 'Ready to import',

@@ -8,7 +8,7 @@ import {
   DirectionalIcon as Ionicons,
 } from '@/components/LayoutDirection';
 
-import { useState } from 'react';
+import { useLayoutEffect, useState } from 'react';
 import { Image, View } from 'react-native';
 import { resolveExerciseDisplayFrame } from '@/lib/exercise-artwork-display';
 import { resolveExerciseArtwork } from '@/lib/exercise-artwork';
@@ -19,14 +19,22 @@ import { useLocalization } from './LocalizationProvider';
 import { useExerciseCharacter } from './ExerciseCharacterProvider';
 
 /** Future reviewed asset pairs attach here. Never render an unrelated or unapproved image. */
+type VisiblePhaseChange = (
+  imageKey: string,
+  model: ReturnType<typeof useExerciseCharacter>['model'],
+  phase: TechniquePhase | undefined,
+) => void;
+
 export function TechniqueArtwork({
   imageKey,
   phase,
   expanded = false,
+  onVisiblePhaseChange,
 }: {
   imageKey: string;
   phase: TechniquePhase;
   expanded?: boolean;
+  onVisiblePhaseChange?: VisiblePhaseChange;
 }) {
   const colors = useAppColors();
   const s = useStyles();
@@ -47,6 +55,7 @@ export function TechniqueArtwork({
         imageKey={imageKey}
         phase={phase}
         model={model}
+        onVisiblePhaseChange={onVisiblePhaseChange}
       />
     );
   return (
@@ -77,10 +86,12 @@ function TechniqueImagePair({
   imageKey,
   phase,
   model,
+  onVisiblePhaseChange,
 }: {
   imageKey: string;
   phase: TechniquePhase;
   model: ReturnType<typeof useExerciseCharacter>['model'];
+  onVisiblePhaseChange?: VisiblePhaseChange;
 }) {
   const s = useStyles();
   const { t, locale } = useLocalization();
@@ -90,6 +101,12 @@ function TechniqueImagePair({
   );
   const other: TechniquePhase = phase === 'START' ? 'FINISH' : 'START';
   const shown = ready[phase] ? phase : ready[other] ? other : initialPhase;
+  const loadedPhase = ready[shown] ? shown : undefined;
+  // Report only a loaded, committed frame, never a requested buffered phase.
+  useLayoutEffect(() => {
+    onVisiblePhaseChange?.(imageKey, model, loadedPhase);
+    return () => onVisiblePhaseChange?.(imageKey, model, undefined);
+  }, [imageKey, model, loadedPhase, onVisiblePhaseChange]);
   const frame = resolveExerciseDisplayFrame(imageKey, model);
   const name = catalogLabel(locale, 'exercise', imageKey, imageKey);
   return (

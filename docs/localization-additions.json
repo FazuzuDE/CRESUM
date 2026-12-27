@@ -13660,6 +13660,94 @@
     "reason": "Typed csv_identity_review AppError; UI renders the localized csv.identityStale via presentAppError, never the diagnostic."
   },
   {
+    "file": "components/CsvTransferSourceChooser.tsx",
+    "line": 15,
+    "text": "auto",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Internal automatic-detection choice; its visible label uses the localized csv.transferAuto key."
+  },
+  {
+    "file": "components/CsvTransferSourceChooser.tsx",
+    "line": 15,
+    "text": "Hevy",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "brand",
+    "reason": "Exact supported provider brand or parser source identifier; provider names are not translated."
+  },
+  {
+    "file": "components/CsvTransferSourceChooser.tsx",
+    "line": 15,
+    "text": "Strong",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "brand",
+    "reason": "Exact supported provider brand or parser source identifier; provider names are not translated."
+  },
+  {
+    "file": "components/CsvTransferSourceChooser.tsx",
+    "line": 15,
+    "text": "CRESUM",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "brand",
+    "reason": "Exact supported provider brand or parser source identifier; provider names are not translated."
+  },
+  {
+    "file": "components/CsvTransferSourceChooser.tsx",
+    "line": 37,
+    "text": "Hevy",
+    "context": "StringLiteral/BinaryExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "brand",
+    "reason": "Exact supported provider brand or parser source identifier; provider names are not translated."
+  },
+  {
+    "file": "components/CsvTransferSourceChooser.tsx",
+    "line": 39,
+    "text": "Strong",
+    "context": "StringLiteral/BinaryExpression/ConditionalExpression/ConditionalExpression/VariableDeclaration",
+    "kind": "brand",
+    "reason": "Exact supported provider brand or parser source identifier; provider names are not translated."
+  },
+  {
+    "file": "components/CsvTransferSourceChooser.tsx",
+    "line": 91,
+    "text": "CSV",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAccessExpression/CallExpression/ConditionalExpression",
+    "kind": "internal",
+    "reason": "Standard CSV file format acronym paired with localized workout history label."
+  },
+  {
+    "file": "components/CsvTransferSourceChooser.tsx",
+    "line": 95,
+    "text": "radio-button-on",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Ionicons radio glyph name; the control has a localized accessible label and checked state."
+  },
+  {
+    "file": "components/CsvTransferSourceChooser.tsx",
+    "line": 95,
+    "text": "radio-button-off",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Ionicons radio glyph name; the control has a localized accessible label and checked state."
+  },
+  {
+    "file": "components/WorkoutCsvPreviewPage.tsx",
+    "line": 191,
+    "text": "csv.preview",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/BinaryExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Message key selected by file state and resolved using the locale catalog."
+  },
+  {
+    "file": "components/WorkoutCsvPreviewPage.tsx",
+    "line": 191,
+    "text": "csv.transferTitle",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/BinaryExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Message key selected by file state and resolved using the locale catalog."
+  },
+  {
     "file": "components/SlideConfirm.tsx",
     "line": 87,
     "text": "activate",

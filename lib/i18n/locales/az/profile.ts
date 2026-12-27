@@ -1,4 +1,21 @@
 export default {
+  'csv.transferTitle': 'Məşqləri köçür',
+  'csv.transferStep': 'Addım {{step}} / {{total}} · Mənbə və fayl',
+  'csv.transferPrompt': 'Məşq tarixçənizin mənbəyini seçin.',
+  'csv.transferAuto': 'Avtomatik aşkarlama',
+  'csv.transferAutoHint': 'Fayl artıq sizdədirsə',
+  'csv.transferChoose': 'CSV seçin',
+  'csv.transferHelp': '{{source}} tətbiqindən faylı necə əldə etməli',
+  'csv.transferSave': 'Məşqləri ixrac edin və CSV faylını yadda saxlayın.',
+  'csv.transferBackupHint': 'Tam JSON ehtiyat nüsxəsi ayrıca bərpa olunur.',
+  'csv.transferMismatch':
+    '{{expected}} seçilib, {{actual}} aşkarlandı. Davam etməzdən əvvəl formatı yoxlayın.',
+  'csv.transferUseDetected': '{{source}} istifadə et',
+  'csv.transferHevyPath':
+    'Profil → Parametrlər → Məlumatların ixracı və idxalı',
+  'csv.transferStrongPath':
+    'Parametrlər → Məlumatları ixrac et (iOS / Android)',
+  'csv.transferWorkoutHistory': 'Məşq tarixçəsi',
   'csv.identityImport': 'İdxal et',
   'csv.identityVerified': 'Təsdiqlənmiş təkrar qeydlər',
   'csv.identityReady': 'İdxala hazır',

@@ -1,4 +1,21 @@
 export default {
+  'csv.transferTitle': 'ვარჯიშების გადატანა',
+  'csv.transferStep': 'ნაბიჯი {{step}} / {{total}} · წყარო და ფაილი',
+  'csv.transferPrompt': 'აირჩიეთ ვარჯიშების ისტორიის წყარო.',
+  'csv.transferAuto': 'ავტომატური ამოცნობა',
+  'csv.transferAutoHint': 'თუ ფაილი უკვე გაქვთ',
+  'csv.transferChoose': 'CSV-ის არჩევა',
+  'csv.transferHelp': 'როგორ მიიღოთ ფაილი {{source}}-დან',
+  'csv.transferSave': 'გაიტანეთ ვარჯიშები და შეინახეთ CSV ფაილი.',
+  'csv.transferBackupHint': 'სრული JSON სარეზერვო ასლი ცალკე აღდგება.',
+  'csv.transferMismatch':
+    'არჩეულია {{expected}}, აღმოჩენილია {{actual}}. გაგრძელებამდე შეამოწმეთ ფორმატი.',
+  'csv.transferUseDetected': 'გამოიყენეთ {{source}}',
+  'csv.transferHevyPath':
+    'პროფილი → პარამეტრები → მონაცემების ექსპორტი და იმპორტი',
+  'csv.transferStrongPath':
+    'პარამეტრები → მონაცემების ექსპორტი (iOS / Android)',
+  'csv.transferWorkoutHistory': 'ვარჯიშების ისტორია',
   'csv.identityImport': 'იმპორტი',
   'csv.identityVerified': 'დადასტურებული დუბლიკატები',
   'csv.identityReady': 'იმპორტისთვის მზადაა',

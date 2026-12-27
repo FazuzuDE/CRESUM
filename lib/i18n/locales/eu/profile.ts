@@ -1,4 +1,20 @@
 export default {
+  'csv.transferTitle': 'Entrenamenduak transferitu',
+  'csv.transferStep': '{{step}}. urratsa / {{total}} · Iturria eta fitxategia',
+  'csv.transferPrompt': 'Aukeratu zure historiaren iturria.',
+  'csv.transferAuto': 'Detekzio automatikoa',
+  'csv.transferAutoHint': 'Fitxategia dagoeneko baduzu',
+  'csv.transferChoose': 'Aukeratu CSV',
+  'csv.transferHelp': 'Nola lortu fitxategia {{source}} aplikaziotik',
+  'csv.transferSave': 'Esportatu entrenamenduak eta gorde CSV fitxategia.',
+  'csv.transferBackupHint': 'JSON babeskopia osoa bereiz leheneratzen da.',
+  'csv.transferMismatch':
+    '{{expected}} hautatu da eta {{actual}} detektatu da. Egiaztatu formatua jarraitu aurretik.',
+  'csv.transferUseDetected': 'Erabili {{source}}',
+  'csv.transferHevyPath':
+    'Profila → Ezarpenak → Datuak esportatu eta inportatu',
+  'csv.transferStrongPath': 'Ezarpenak → Datuak esportatu (iOS / Android)',
+  'csv.transferWorkoutHistory': 'Entrenamenduen historia',
   'csv.identityImport': 'Inportatu',
   'csv.identityVerified': 'Berretsitako bikoiztuak',
   'csv.identityReady': 'Inportatzeko prest',

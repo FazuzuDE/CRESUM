@@ -1,5 +1,53 @@
 # CRESUM shift status
 
+## 2026-12-27 — Agent B · Profile gyms #665
+
+[Issue #665](https://github.com/FazuzuDE/CRESUM/issues/665) on
+`work/issue-665` integrates #666, #668 and #671. Exact develop
+`f5e382084ff5fdc0467514f315a428ed7d0e2c05` passed
+[13/13](https://github.com/FazuzuDE/CRESUM/actions/runs/52120937669).
+Reuse the integrated native guard. Owner approved the Profile gym editor
+and slider visuals. [Verification and remaining checks](GYM-665.md).
+Lead reviews the stamped candidate. Keep #669 independent.
+
+## 2026-12-27 — Native gym host guard, isolated from #665
+
+[#668](https://github.com/FazuzuDE/CRESUM/pull/668) merged at
+`81da7998aa346dbe458be3b1d4562f956842ab2f` (0.6.68). Exact PR
+[52107799455](https://github.com/FazuzuDE/CRESUM/actions/runs/52107799455)
+and exact develop [52109176974](https://github.com/FazuzuDE/CRESUM/actions/runs/52109176974)
+both passed 13/13. #667 closed; 20 focused tests, 107/107 exact stamped Web
+comparison captures, 48/48 protected downstream captures unchanged from
+#663. Native acceptance remains separate. Owner approved a narrow crash
+guard only, Lead [#670](https://github.com/FazuzuDE/CRESUM/issues/670).
+Keep the existing native gesture recognizer; subscribe to DOM touch events
+only on web with callable listener methods. Agent B retains full #665 and
+separate #669; rebase after this exact develop control. No global
+confirmation, keyboard, layout, data, locale or dependency changes.
+The former DOM binding reproduced `node.addEventListener is not a function`
+on a native-like host; the isolated helper test failed before the platform
+and API checks, then passed. 17/17 targeted tests (including actual mounted
+picker, web registration/cleanup and existing gym/equipment regressions).
+Native device acceptance remains separate.
+
+## 2026-12-27 — Guided source/file transfer
+
+[#666](https://github.com/FazuzuDE/CRESUM/pull/666) merged at
+`f1946478ad856f1582b47eac24f12d4c7557da03` (0.6.66), exact PR CI
+[52103411398](https://github.com/FazuzuDE/CRESUM/actions/runs/52103411398)
+13/13. Exact develop CI [52105241555](https://github.com/FazuzuDE/CRESUM/actions/runs/52105241555)
+passed all 13 mandatory jobs; #664 closed. 24/24 exact focused
+tests and actual Web buffered/unbuffered source comparisons verified; native
+acceptance stays separate. Lead owns [#667](https://github.com/FazuzuDE/CRESUM/issues/667)
+on work/issue-667, owner-approved first stage of the existing guided CSV
+transfer, [scope and verification](../C24_GUIDED_TRANSFER.md). Separate Agent
+B issue #665 is not part of this diff. Keep exact visual and CI gates; do not
+infer a store release or physical acceptance.
+
+## 2026-12-27 — Buffered illustration report target
+
+[#663](https://github.com/FazuzuDE/CRESUM/pull/663) merged at `2b2501bfe86612c252306ef1b640627976504bab`; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52101606607) passed 13/13. Exact PR CI [52099996013](https://github.com/FazuzuDE/CRESUM/actions/runs/52099996013) passed 13/13, 99 focused exact local tests and 48/48 actual Web captures matched; native/file picker device QA remains separate. #646 closed. Lead owns [#664](https://github.com/FazuzuDE/CRESUM/issues/664), reproduced incorrect report phase on actual merged #662 before fixing; rebased on #663, four focused suites 24/24, typecheck, lint and localization 4780/0. Keep one numbered PR, exact candidate visual and full CI. No external feedback or store release claimed.
+
 ## 2026-12-27 — CSV identity review after exercise settings
 
 [#662](https://github.com/FazuzuDE/CRESUM/pull/662) merged at `e30ad75f74bc48745d09d3ac158e45d6d4757e7c`; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52097428082) passed 13/13. Exact PR CI [52096076779](https://github.com/FazuzuDE/CRESUM/actions/runs/52096076779) passed 13/13; owner accepted exact rendered Raw RU 398/320 candidate after Lead correction of active gym step across themes. Native QA pending. Lead owns [#646](https://github.com/FazuzuDE/CRESUM/issues/646), owner approved four comparison states. Preserve existing history, explicit group choice and final confirmation; all 75 locale variants preserved alongside #662. Preliminary combined local checks and actual rendered review passed; exact published-candidate CI/visual verification still mandatory. Single numbered PR queue; no public release inferred.

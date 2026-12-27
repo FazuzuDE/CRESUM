@@ -3,13 +3,24 @@
 ## 2026-12-27 — Profile gyms and input safety (#665)
 
 [Issue #665](https://github.com/FazuzuDE/CRESUM/issues/665) follows #662.
-Fix native gym row mounting. Verify shared keyboard dismissal, Profile
+Reuse the native gym guard from #671. Verify shared keyboard dismissal, Profile
 editing and grouping, persisted identity, reorder and slide confirmation.
-[Handoff and device checks](handoff/GYM-665.md). Owner review pending.
+[Handoff and device checks](handoff/GYM-665.md). Owner approved editor and slider visuals. Device checks pending.
+
+## 2026-12-27 — C24 guided transfer source chooser (#667)
+
+Owner-approved first stage: Auto, Hevy, Strong and CRESUM source guidance,
+actual parser remains authoritative, explicit mismatch acknowledgement before
+mapping, existing review/confirmation/undo preserved. See [source chooser scope](C24_GUIDED_TRANSFER.md).
+Wider transfer and physical device acceptance remain separate.
+
+## 2026-12-27 — C26-01 buffered image feedback correction (#664)
+
+A reproduced report target error can label a buffered START frame as requested FINISH. Correct the initial loaded inline phase and retain explicit report selection with its draft. No redesign or external delivery. [#666](https://github.com/FazuzuDE/CRESUM/pull/666) merged at `f1946478ad856f1582b47eac24f12d4c7557da03` after exact PR CI 13/13; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52105241555) passed 13/13. Device acceptance remains separate.
 
 ## 2026-12-27 — C24 CSV identity review (#646)
 
-Owner approved the comparison and explicit skip/separate flow. Candidate preserves existing history, refuses unsafe changed-group additions, resets stale decisions and requires final confirmation. Exact candidate CI and native acceptance remain separate. This does not close general History merge or the wider transfer wizard.
+Owner approved the comparison and explicit skip/separate flow. [#663](https://github.com/FazuzuDE/CRESUM/pull/663) merged at `2b2501bfe86612c252306ef1b640627976504bab`; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52101606607) passed 13/13. Actual Web verified 12/12 flows, 48/48 capture matches. Preserves existing history, refuses unsafe changed-group additions, resets stale decisions and requires final confirmation. Native acceptance remains separate. This does not close general History merge or the wider transfer wizard.
 
 ## 2026-12-27 — C26-01 exercise actions
 

@@ -6,9 +6,24 @@ Use the existing profile ID and verified write path. The optional group
 label on GymProfile supports filtering and reuse across gyms with no
 separate index or migration. The existing settings map stores exercise
 notes and must not be used for group metadata. Only a weight action may
-replace the stored presets. A native host may pass an HTMLElement check
-without implementing the browser event API. Web-only code also checks
-the platform and listener methods before subscribing.
+replace the stored presets. Retain the native host guard from #671.
+
+## 2026-12-27 — Isolate native gym picker crash (#670)
+
+Owner approved the DOM host guard separately from the broader Profile gym
+and destructive-confirmation changes in #665. A native host can pass an
+HTMLElement check without browser listener methods. Bind touchmove only
+on web with both callable listener methods, retain the native gesture
+recognizer and existing web cleanup. No visual or persistence change.
+Preserve Agent B's branch and separate visual acceptance.
+
+## 2026-12-27 — Guided CSV transfer source chooser
+
+Owner approved the source/file chooser: Auto detection (default fast path), Hevy, Strong and CRESUM, concise source-specific instructions, prominent file action above the dock, narrow-screen scroll access without a floating cue covering the button. Preserve the existing #663 inspection/mapping/identity/confirmation/undo routes. Source choice is guidance, not a forced parser; validate actual source and require review for disagreement. Full JSON backup remains separate. No extra service, account or schema. [Hevy export instructions](https://help.hevyapp.com/hc/en-us/articles/43708290987415-Exporting-Your-Data-from-Hevy) and [Strong CSV instructions](https://help.strongapp.io/article/235-export-workout-data) verified 27 December. Private visual approval is retained outside the public repository. Implementation reserved in [#667](C24_GUIDED_TRANSFER.md).
+
+## 2026-12-27 — Artwork report target consistency (#664)
+
+Initialize illustration feedback from the successfully loaded inline artwork phase for the exact exercise and character. A requested or separately loaded full-screen phase is not proof of the committed inline display. Preserve the explicitly selected report target while its draft lives. A missing, unloaded or video state uses the explicit phase selection, not an asserted loaded frame. No visual redesign or automatic sharing.
 
 ## 2026-12-27 — CSV identity review (#646)
 
