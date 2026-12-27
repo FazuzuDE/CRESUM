@@ -209,7 +209,9 @@ export function RawGym({
     face = useRawFace(true),
     { t, locale } = useLocalization(),
     { label, unit, entry } = useWeightUnits();
-  const { width, fontScale } = useWindowDimensions();
+  const { width, height, fontScale } = useWindowDimensions();
+  const compact = height <= 740;
+  const small = height <= 660;
   const equipment = findExercise(e.libraryId)?.equipment[0];
   const done = e.sets.filter(isSetComplete).length;
   const summary = stepSummary(step);
@@ -276,7 +278,7 @@ export function RawGym({
       );
     }
     return (
-      <View style={[s.card, weight && s.load]}>
+      <View style={[s.card, compact && { minHeight: 90 }, weight && s.load]}>
         <Pressable
           style={[s.row, { justifyContent: 'center' }]}
           accessibilityRole="button"
@@ -324,7 +326,7 @@ export function RawGym({
   return (
     <View testID="gym-live">
       <Pressable
-        style={[s.row, s.hero]}
+        style={[s.row, s.hero, compact && { paddingVertical: small ? 1 : 4 }]}
         accessibilityRole="button"
         disabled={!technique}
         onPress={technique}
@@ -340,6 +342,7 @@ export function RawGym({
               s.title,
               face,
               width < 375 && { fontSize: 24, lineHeight: 33 },
+              small && { fontSize: 20, lineHeight: 25 },
             ]}
           >
             {workoutExerciseLabel(locale, e)}
@@ -359,9 +362,12 @@ export function RawGym({
               : ''}
           </Text>
         </View>
-        <PlanArtwork exercise={e.libraryId} size={width < 360 ? 72 : 88} />
+        <PlanArtwork
+          exercise={e.libraryId}
+          size={small ? 60 : width < 380 ? 72 : 88}
+        />
       </Pressable>
-      <View style={[s.row, { minHeight: 52 }]}>
+      <View style={[s.row, { minHeight: compact ? 44 : 52 }]}>
         <Icon name="list" size={22} color={c.primary} />
         <Text style={[s.heading, face, s.fill]}>
           {t('equipment.configureSets')} {formatNumber(locale, done)} / 
@@ -377,7 +383,7 @@ export function RawGym({
           <Text style={s.link}>{t('gym.plan')}</Text>
         </Pressable>
       </View>
-      <View style={{ gap: 6 }}>
+      <View style={{ gap: compact ? 4 : 6 }}>
         {e.sets.map((set, index) => {
           const isWarm = set.type === 'warmup',
             n = formatNumber(locale, isWarm ? ++warm : ++work),
@@ -458,7 +464,7 @@ export function RawGym({
           return (
             <Pressable
               key={set.id}
-              style={[s.row, s.compact]}
+              style={[s.row, s.compact, compact && { minHeight: 44 }]}
               disabled={busy || complete}
               accessibilityRole="button"
               accessibilityState={{

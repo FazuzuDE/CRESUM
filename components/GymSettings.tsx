@@ -103,6 +103,12 @@ export function GymSettings({
       : undefined;
   const compare = (value: GymHistoryMode) =>
     gymHistorySet(rows, index, prior?.sets, value);
+  const warm = rows[index]?.type === 'warmup';
+  const ordinal =
+    rows.slice(0, index).filter((set) => (set.type === 'warmup') === warm)
+      .length + 1;
+  const source = prior?.sets.filter((set) => (set.type === 'warmup') === warm);
+  const showActual = !!source?.length && index >= 0;
   const current =
     exercise && index >= 0
       ? suggestSetValues(exercise, rows[index], compare(mode ?? 'ordinal'))
@@ -153,12 +159,18 @@ export function GymSettings({
           <ContentScrollView contentContainerStyle={{ gap: 10 }}>
             <Text style={s.title}>{t('gym.settings')}</Text>
             <Text style={[s.caption, { fontSize: 16 }]}>
-              {t('gym.previous')}
+              {t('gym.previous')} ·{' '}
+              {showActual
+                ? workoutExerciseLabel(locale, exercise!)
+                : t('muscle.guideExample')}
             </Text>
             <Text style={[s.caption, { color: c.textPrimary }]}>
-              {[20, 29, 36, 30]
-                .map((weight) => entry(String(weight)))
-                .join('   ·   ')}{' '}
+              {(showActual
+                ? source.map((set) =>
+                    isSetComplete(set) ? entry(set.weight) : '—',
+                  )
+                : [20, 29, 36, 30].map((weight) => entry(String(weight)))
+              ).join('  ·  ')}{' '}
               {label}
             </Text>
             {(['ordinal', 'last'] as const).map((option) => {
@@ -175,18 +187,20 @@ export function GymSettings({
                   />
                   <Text style={s.example}>
                     {t('entry.title', {
-                      index: formatEntryNumber(locale, '3'),
+                      index: formatEntryNumber(
+                        locale,
+                        showActual ? String(ordinal) : '3',
+                      ),
                     })}{' '}
-                    → {entry(String(option === 'ordinal' ? 36 : 30))} {label}
+                    →{' '}
+                    {showActual
+                      ? previous
+                        ? summary(previous)
+                        : t('entry.noPrevious')
+                      : entry(String(option === 'ordinal' ? 36 : 30)) +
+                        ' ' +
+                        label}
                   </Text>
-                  {current ? (
-                    <Text style={s.caption}>
-                      {exercise
-                        ? workoutExerciseLabel(locale, exercise) + ' · '
-                        : ''}
-                      {previous ? summary(previous) : t('entry.noPrevious')}
-                    </Text>
-                  ) : null}
                 </View>
               );
             })}

@@ -2398,6 +2398,7 @@ export function Workout({
         contentContainerStyle={[
           s.content,
           raw && { gap: spacing.sm },
+          gym && { paddingTop: height <= 740 ? 0 : spacing.xs },
           focus && s.focusContent,
         ]}
       >
