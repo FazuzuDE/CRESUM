@@ -61,6 +61,39 @@ for PC download. Oracle's upload/verification workflow below remains deferred;
 its `pending-upload` status must not be changed to `archive-verified` based on
 local retention, ZIP preparation or user selection.
 
+## Verify a cumulative ZIP before delivery
+
+For C26-02, use the existing independent intended inventory (relative
+`sourcePath`, exact byte count `bytes` and `sha256` for each included
+source/reference/prompt/model). Do not reconstruct that inventory from the
+ZIP itself. Compare the explicit intended original source directory and
+the separately generated ZIP by running the read-only verifier:
+
+```bash
+python3 -B scripts/verify_visual_source_archive.py \
+  --inventory /path/to/retained-inventory.json \
+  --source-root /path/to/authorized-originals \
+  --archive /path/to/source-archive.zip \
+  --metadata manifest.json /path/to/retained-inventory.json \
+  --metadata SHA256SUMS /path/to/retained-SHA256SUMS
+```
+
+The two metadata arguments are examples for archives using those exact member
+names. Use the actual separately retained metadata file and member name;
+repeat `--metadata` for each separately generated metadata file. Omit
+`--source-root` only when the original directory is not available; the report
+then validates only the supplied archive against the independent inventory.
+Omit `--archive` to check availability of originals without an archive.
+Neither command creates, extracts, changes, replaces, uploads or deletes
+files. The verifier hashes in bounded 1 MiB chunks and checks exact counts,
+SHA-256, missing/unexpected entries, duplicate or unsafe paths and unreadable
+members; a nonzero exit means no successful verification. An output report is
+scoped to the supplied inventory, never proof that every historical original,
+reference or exact prompt was captured, or that Oracle has verified any object.
+Retain existing verified copies and disclose omissions before sending a ZIP.
+Run fixture tests with `python3 -B scripts/test_visual_source_archive.py`
+(the existing Quality core CI job runs them without a new job or dependency).
+
 ## Current inventory and migration
 
 `visual-archive-backfill.json` lists 87 available generated PNGs and four final

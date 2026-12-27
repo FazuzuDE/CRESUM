@@ -1,5 +1,49 @@
 # CRESUM shift status
 
+## 2026-12-27 — Verified widget preference persistence
+
+Base `17e3eb94443b7bde3bc75f9d58ed2761e37e3e57` (0.6.52),
+[#652 PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52045643158)
+13/13, merged; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52047090719)
+pending at this checkpoint. #650 closes only after integrated control.
+Visual-source verifier does not establish historical originals or remote
+Oracle archive. Lead owns [#651](https://github.com/FazuzuDE/CRESUM/issues/651)
+work/issue-651. Two red probes demonstrated false success after silent
+layout truncation and false failure after a late but exact committed write.
+Shared LayoutRepository serializes writes, preserves exact previous raw
+bytes or absence on verified recovery, accepts only exact target readback.
+Mounted Home and Raw Progress keep existing draft/error/retry on failure;
+no layout, schema, locale or workout data changes. Five focused suites
+72/72 on prior exact candidate; repeat on current base and CI. Physical
+storage/theme/accessibility remains separate. #646 provisional WIP
+`8e5f2603c6e5b742cc033dd9c53137d001e7fe53` (71/71) awaits design approval.
+Agent B retains #641. No concurrent numbered PR; exact previous integrated
+CI required before next publication.
+
+## 2026-12-27 — Visual-source archive verification
+
+Base `440799180ec00f6b0ea93b7ae13bdab101e9c0ac` (0.6.49), #649 merged
+with [exact PR CI 13/13](https://github.com/FazuzuDE/CRESUM/actions/runs/52042267743).
+Its [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52043679383)
+passed 13/13; #648 closed. Lead owns [#650](https://github.com/FazuzuDE/CRESUM/issues/650) on
+work/issue-650. Offline verifier checks independent intended inventory,
+exact names, sizes, SHA-256, missing/unexpected, unsafe/duplicate and
+corrupt/truncated members in bounded chunks. Twelve local fixture tests,
+including actual committed equipment-style WebP source 1/1 and temporary
+ZIP 2/2 with its retained manifest. No source extraction, writes, upload,
+new archive format, app/locale/dependency change or new CI job.
+
+Checked-in historical inventory: 91 distinct entries, 150,900,419 bytes,
+all pending-upload. Current available authoring root does not contain
+those original paths; this is not evidence that they were lost. Real
+historical cumulative ZIP and independent intended inventory remain to be
+verified, and Oracle upload stays deferred. Separate #646 WIP
+`8e5f2603c6e5b742cc033dd9c53137d001e7fe53` (71/71, 10,000 synthetic
+records) awaits private design approval. Agent B retains #641. Keep
+one versioned PR, exact previous integrated green before opening the next.
+#651 separately reserved for verified widget preference write/readback and
+recovery, not included in this archive correction.
+
 ## 2026-12-27 — Foreground rest completion feedback
 
 Verified develop `d7a801d1c29b5348400c67e4af332235234c06be` (0.6.47),
