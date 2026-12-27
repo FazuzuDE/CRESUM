@@ -4,6 +4,7 @@ import {
   useState,
   useMemo,
   useLayoutEffect,
+  useRef,
 } from 'react';
 import { Animated, View, Pressable, Keyboard } from 'react-native';
 import { Gesture, GestureDetector } from 'react-native-gesture-handler';
@@ -90,12 +91,27 @@ function GymRow(props: RowProps) {
     };
   });
   const [held, setHeld] = useState(false);
+  const row = useRef<React.ComponentRef<typeof View>>(null);
+  const dragging = useRef(false);
   const [x] = useState(() => new Animated.Value(0)),
     [y] = useState(() => new Animated.Value(0));
 
   useLayoutEffect(() => {
     motion.update(props);
-  }, [props, motion]);
+    dragging.current = held;
+  }, [props, motion, held]);
+  // Web decides whether it owns the pan on the first movement. Keep normal
+  // scrolling until the long press activates, then let the drag finish.
+  useLayoutEffect(() => {
+    const node = row.current;
+    if (typeof HTMLElement === 'undefined' || !(node instanceof HTMLElement))
+      return;
+    const keepDrag = (event: TouchEvent) => {
+      if (dragging.current && event.cancelable) event.preventDefault();
+    };
+    node.addEventListener('touchmove', keepDrag, { passive: false });
+    return () => node.removeEventListener('touchmove', keepDrag);
+  }, []);
   useLayoutEffect(() => {
     const target = revealed ? -tray : 0;
     if (reduced) x.setValue(target);
@@ -169,7 +185,7 @@ function GymRow(props: RowProps) {
     { label: t('gym.remove'), run: props.remove },
   ];
   return (
-    <View style={[s.slot, held && s.front]}>
+    <View ref={row} style={[s.slot, held && s.front]}>
       <Pressable
         aria-hidden={!revealed}
         disabled={!revealed || disabled}
