@@ -67,8 +67,15 @@ The heavy workload, boundary and locale presentation tests cover the distinction
 The mounted Profile backup screen additionally verifies a valid JSON replacement
 with whitespace above the processing ceiling (below the byte ceiling), clears
 stale import controls, distinguishes malformed input, and permits a later valid
-selection without an unintended import or restore. Physical memory and native
-device capacity remain separate. The new copy is
+selection without an unintended import or restore. A synthetic Expo Web
+replacement at 320×640 in Russian reproduced the error above the viewport
+when preview scroll offset was reused. Separate scroll keys and a one-time
+reveal of the existing overview card on failure keep the same layout and
+message visible. At the proof build, the error moved from y=-11 to y=394–430;
+English at 320, 374 and 398 widths and Russian at 320 had no page errors,
+unchanged stored history, no stale import control, and successful valid retry.
+No new mockup or design changes. Repeat exact candidate visual evidence after
+rebase and version stamp. Physical memory and native device capacity remain separate. The new copy is
 reviewed against existing terminology, not native-speaker certified.
 
 ### C18-02 — Measurable usability before and after redesign
