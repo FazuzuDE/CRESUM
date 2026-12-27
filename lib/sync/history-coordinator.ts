@@ -131,7 +131,9 @@ export class HistoryCoordinator {
       if (!this.current(c)) return;
       const account = doc.accounts.find((a) => a.userId === c.userId);
       const enabled = account?.enabled;
-      this.lastFullSyncAt = account?.lastFullSyncAt;
+      const stamp = await this.ledger.completion(c.userId);
+      if (!this.current(c)) return;
+      this.lastFullSyncAt = stamp;
       this.publish(paused ? 'paused' : enabled ? 'pending' : 'disabled');
       if (enabled && !paused) await this.request();
     } catch {
@@ -262,6 +264,7 @@ export class HistoryCoordinator {
     }
     await this.pushCsvUndos(c);
     if (!this.current(c)) return;
+    const pushedHistory = this.options.store.getSnapshot().data.history;
     await this.pushLocal(c, manual);
     if (!this.current(c)) return;
     const end = await this.ledger.read(),
@@ -279,6 +282,8 @@ export class HistoryCoordinator {
     }
     const canComplete = () => {
       const state = this.options.store.getSnapshot();
+      if (this.current(c) && state.data.history !== pushedHistory)
+        this.rerun = true;
       return (
         this.current(c) &&
         !this.rerun &&
@@ -297,13 +302,15 @@ export class HistoryCoordinator {
       this.publish('pending');
       return;
     }
-    const stamp = await this.ledger.recordCompletion(c.userId, canComplete);
+    const receipt = await this.ledger.recordCompletion(c.userId, canComplete);
     if (!this.current(c)) return;
-    if (stamp === undefined || !canComplete()) {
+    if (!receipt.complete || !canComplete()) {
       this.publish('pending');
       return;
     }
-    this.lastFullSyncAt = stamp;
+    // A display-only storage failure cannot undo a confirmed exchange.
+    // Retain the last verified time rather than claim a new one.
+    if (receipt.stamp !== undefined) this.lastFullSyncAt = receipt.stamp;
     const owned = new Set(
       end.claims.filter((p) => p.userId === c.userId).map((p) => p.id),
     );
