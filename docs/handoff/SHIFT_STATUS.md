@@ -16,7 +16,10 @@ Mounted Home and Raw Progress keep existing draft/error/retry on failure;
 no layout, schema, locale or workout data changes. Five focused suites
 72/72 on the current rebased candidate; config, TypeScript, scoped lint,
 formatting and version guard passed. Local fresh online Expo check hit an
-HTTP proxy timeout; full exact online PR CI remains mandatory. Physical
+HTTP proxy timeout; full exact online PR CI remains mandatory. The initial
+PR CI confirmed online Expo compatibility but flagged two internal storage
+diagnostics not registered in the strict copy inventory. Their exact syntax
+contexts are now classified; existing localized error UI is unchanged. Physical
 storage/theme/accessibility remains separate. #646 provisional WIP
 `8e5f2603c6e5b742cc033dd9c53137d001e7fe53` (71/71) awaits design approval.
 Agent B retains #641; #653 independent native automatic-backup byte
