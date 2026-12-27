@@ -291,6 +291,8 @@ export default {
     'A recuperação de dados locais está incompleta. Mantenha o aplicativo aberto e tente novamente a recuperação antes de continuar.',
   'error.reset':
     'Os dados locais não puderam ser redefinidos. Tente novamente.',
+  'error.backupProcessingLimit':
+    'Este backup é grande demais para ser processado com segurança.',
   'error.backupTooLarge': 'Escolha um backup menor que 20 MiB.',
   'error.backupShare':
     'O compartilhamento de arquivos não está disponível neste dispositivo.',

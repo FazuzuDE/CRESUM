@@ -289,6 +289,8 @@ export default {
   'error.localRecovery':
     "Il recupero dati locale è incompleto. Mantenere l'app aperta e riprovare il recupero prima di continuare.",
   'error.reset': 'Impossibile ripristinare i dati locali. Riprovare.',
+  'error.backupProcessingLimit':
+    'Questo backup è troppo grande per essere elaborato in sicurezza.',
   'error.backupTooLarge': 'Scegliere un backup inferiore a 20 MiB.',
   'error.backupShare':
     'La condivisione dei file non è disponibile su questo dispositivo.',

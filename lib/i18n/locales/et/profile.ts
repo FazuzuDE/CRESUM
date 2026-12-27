@@ -291,6 +291,8 @@ export default {
   'error.localRecovery':
     'Kohalike andmete taastamine jäi pooleli. Hoia rakendus avatuna ja proovi enne jätkamist uuesti taastada.',
   'error.reset': 'Kohalikke andmeid ei õnnestunud lähtestada. Proovi uuesti.',
+  'error.backupProcessingLimit':
+    'See varukoopia on turvaliseks töötlemiseks liiga suur.',
   'error.backupTooLarge': 'Vali varukoopia, mis on väiksem kui 20 MiB.',
   'error.backupShare': 'Selles seadmes pole failide jagamine saadaval.',
   'error.backupRead': 'Valitud faili ei õnnestunud lugeda.',

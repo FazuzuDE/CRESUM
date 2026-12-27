@@ -283,6 +283,7 @@ export default {
   'error.localRecovery':
     '기기 데이터 복구가 완료되지 않았습니다. 앱을 열어 둔 채 복구를 다시 시도한 후 계속하세요.',
   'error.reset': '기기 데이터를 초기화할 수 없습니다. 다시 시도하세요.',
+  'error.backupProcessingLimit': '이 백업은 안전하게 처리하기에는 너무 큽니다.',
   'error.backupTooLarge': '20 MiB보다 작은 백업을 선택하세요.',
   'error.backupShare': '이 기기에서 파일 공유를 이용할 수 없습니다.',
   'error.backupRead': '선택한 파일을 읽을 수 없습니다.',

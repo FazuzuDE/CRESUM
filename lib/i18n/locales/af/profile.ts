@@ -289,6 +289,8 @@ export default {
   'error.localRecovery':
     'Herstel van plaaslike data is onvolledig. Hou die app oop en probeer herstel weer voordat jy voortgaan.',
   'error.reset': 'Kon nie plaaslike data terugstel nie. Probeer weer.',
+  'error.backupProcessingLimit':
+    'Hierdie rugsteun is te groot om veilig te verwerk.',
   'error.backupTooLarge': 'Kies ’n rugsteun kleiner as 20 MiB.',
   'error.backupShare': 'Jy kan nie lêers op dié toestel deel nie.',
   'error.backupRead': 'Kon nie die gekose lêer lees nie.',

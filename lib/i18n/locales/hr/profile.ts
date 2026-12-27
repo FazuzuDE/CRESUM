@@ -287,6 +287,8 @@ export default {
   'error.localRecovery':
     'Oporavak lokalnih podataka nije dovršen. Ostavi aplikaciju otvorenu i ponovno pokreni oporavak prije nastavka.',
   'error.reset': 'Lokalne podatke nije bilo moguće izbrisati. Pokušaj ponovno.',
+  'error.backupProcessingLimit':
+    'Ova sigurnosna kopija prevelika je za sigurnu obradu.',
   'error.backupTooLarge': 'Odaberi sigurnosnu kopiju manju od 20 MiB.',
   'error.backupShare': 'Dijeljenje datoteka nije dostupno na ovom uređaju.',
   'error.backupRead': 'Odabranu datoteku nije moguće pročitati.',

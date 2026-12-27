@@ -300,6 +300,8 @@ export default {
     'La recuperació de dades locals no s’ha completat. Mantén l’aplicació oberta i torna a provar la recuperació abans de continuar.',
   'error.reset':
     'No s’han pogut restablir les dades locals. Torna-ho a provar.',
+  'error.backupProcessingLimit':
+    'Aquesta còpia de seguretat és massa gran per processar-la amb seguretat.',
   'error.backupTooLarge': 'Tria una còpia de seguretat de menys de 20 MiB.',
   'error.backupShare': 'No es poden compartir fitxers en aquest dispositiu.',
   'error.backupRead': 'No s’ha pogut llegir el fitxer seleccionat.',

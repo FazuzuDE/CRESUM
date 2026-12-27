@@ -295,6 +295,8 @@ export default {
     'Lokale data recovery is onvolledig. Houd de app open en probeer herstel voordat u verder gaat.',
   'error.reset':
     'Lokale gegevens konden niet opnieuw worden ingesteld. Probeer het opnieuw.',
+  'error.backupProcessingLimit':
+    'Deze back-up is te groot om veilig te verwerken.',
   'error.backupTooLarge': 'Kies een reservekopie kleiner dan 20 MiB.',
   'error.backupShare': 'Bestanden delen is niet beschikbaar op dit apparaat.',
   'error.backupRead': 'Het geselecteerde bestand kon niet worden gelezen.',

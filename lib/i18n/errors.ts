@@ -20,6 +20,7 @@ const errorMessages = {
   deletion_pending: 'error.deletionPending',
   backup_invalid: 'error.backupInvalid',
   backup_too_large: 'error.backupTooLarge',
+  backup_processing_limit: 'error.backupProcessingLimit',
   backup_share: 'error.backupShare',
   backup_read: 'error.backupRead',
   backup_restore: 'error.backupRestore',

@@ -286,6 +286,8 @@ export default {
   'error.localRecovery':
     'Mae adfer data lleol yn anghyflawn. Cadwch yr ap ar agor a rhowch gynnig arall arni cyn parhau.',
   'error.reset': 'Nid oedd modd ailosod data lleol. Ceisiwch eto.',
+  'error.backupProcessingLimit':
+    "Mae'r copi wrth gefn hwn yn rhy fawr i'w brosesu'n ddiogel.",
   'error.backupTooLarge': "Dewiswch gopi wrth gefn sy'n llai nag 20 MiB.",
   'error.backupShare': 'Nid yw rhannu ffeiliau ar gael ar y ddyfais hon.',
   'error.backupRead': 'Nid oedd modd darllen y ffeil a ddewiswyd.',

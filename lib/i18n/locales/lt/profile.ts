@@ -296,6 +296,8 @@ export default {
   'error.localRecovery':
     'Vietiniai duomenys atkurti nevisiškai. Neužverkite programėlės ir prieš tęsdami bandykite atkurti dar kartą.',
   'error.reset': 'Nepavyko pašalinti vietinių duomenų. Bandykite dar kartą.',
+  'error.backupProcessingLimit':
+    'Ši atsarginė kopija per didelė, kad ją būtų galima saugiai apdoroti.',
   'error.backupTooLarge': 'Pasirinkite mažesnę nei 20 MiB atsarginę kopiją.',
   'error.backupShare': 'Šiame įrenginyje failų bendrinti negalima.',
   'error.backupRead': 'Nepavyko perskaityti pasirinkto failo.',

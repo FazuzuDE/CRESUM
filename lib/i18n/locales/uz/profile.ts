@@ -296,6 +296,8 @@ export default {
     'Mahalliy maʼlumotlarni tiklash yakunlanmadi. Ilovani ochiq qoldiring va davom etishdan oldin tiklashga qayta urinib koʻring.',
   'error.reset':
     'Mahalliy maʼlumotlarni tozalab boʻlmadi. Qayta urinib koʻring.',
+  'error.backupProcessingLimit':
+    'Bu zaxira nusxasi xavfsiz qayta ishlash uchun juda katta.',
   'error.backupTooLarge': '20 MiB dan kichik zaxira nusxasini tanlang.',
   'error.backupShare': 'Bu qurilmada fayl ulashish mavjud emas.',
   'error.backupRead': 'Tanlangan faylni oʻqib boʻlmadi.',

@@ -286,6 +286,8 @@ export default {
   'error.localRecovery':
     'Lokalni podatki še niso v celoti obnovljeni. Pusti aplikacijo odprto in pred nadaljevanjem poskusi obnovitev znova.',
   'error.reset': 'Lokalnih podatkov ni bilo mogoče odstraniti. Poskusi znova.',
+  'error.backupProcessingLimit':
+    'Ta varnostna kopija je prevelika za varno obdelavo.',
   'error.backupTooLarge': 'Izberi varnostno kopijo, manjšo od 20 MiB.',
   'error.backupShare': 'Deljenje datotek v tej napravi ni na voljo.',
   'error.backupRead': 'Izbrane datoteke ni bilo mogoče prebrati.',

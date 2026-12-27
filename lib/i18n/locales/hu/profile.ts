@@ -290,6 +290,8 @@ export default {
     'A helyi adatok helyreállítása nem fejeződött be. Hagyd nyitva az alkalmazást, és a folytatás előtt próbáld újra a helyreállítást.',
   'error.reset':
     'Nem sikerült alaphelyzetbe állítani a helyi adatokat. Próbáld újra.',
+  'error.backupProcessingLimit':
+    'Ez a biztonsági mentés túl nagy a biztonságos feldolgozáshoz.',
   'error.backupTooLarge': 'Válassz 20 MiB-nál kisebb biztonsági mentést.',
   'error.backupShare': 'A fájlmegosztás nem érhető el ezen az eszközön.',
   'error.backupRead': 'Nem sikerült beolvasni a kiválasztott fájlt.',

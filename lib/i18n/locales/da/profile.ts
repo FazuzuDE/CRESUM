@@ -291,6 +291,8 @@ export default {
   'error.localRecovery':
     'Gendannelsen af lokale data er ikke fuldført. Hold appen åben, og prøv at gendanne igen, før du fortsætter.',
   'error.reset': 'Lokale data kunne ikke nulstilles. Prøv igen.',
+  'error.backupProcessingLimit':
+    'Denne sikkerhedskopi er for stor til at kunne behandles sikkert.',
   'error.backupTooLarge': 'Vælg en sikkerhedskopi på under 20 MiB.',
   'error.backupShare': 'Fildeling er ikke tilgængelig på denne enhed.',
   'error.backupRead': 'Den valgte fil kunne ikke læses.',

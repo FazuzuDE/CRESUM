@@ -113,8 +113,12 @@ async function validate(values: Values) {
   return { workouts, measurements };
 }
 export async function parseLocalBackup(text: string): Promise<PreparedBackup> {
+  if (text.length > MAX_BACKUP_CHARACTERS)
+    throw new AppError(
+      'backup_processing_limit',
+      'Backup exceeds the safe processing limit.',
+    );
   try {
-    if (text.length > MAX_BACKUP_CHARACTERS) throw invalid();
     const envelope = JSON.parse(text);
     if (
       !object(envelope) ||

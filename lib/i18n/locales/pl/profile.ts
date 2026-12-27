@@ -290,6 +290,8 @@ export default {
   'error.localRecovery':
     'Lokalne odzyskiwanie danych jest niepełne. Przed kontynuowaniem należy zachować otwartą aplikację i ponownie spróbować jej odzyskać.',
   'error.reset': 'Lokalne dane nie mogły zostać zresetowane. Spróbuj ponownie.',
+  'error.backupProcessingLimit':
+    'Ta kopia zapasowa jest zbyt duża, aby można ją było bezpiecznie przetworzyć.',
   'error.backupTooLarge': 'Wybierz kopię zapasową mniejszą niż 20 MiB.',
   'error.backupShare':
     'Udostępnianie plików jest niedostępne na tym urządzeniu.',

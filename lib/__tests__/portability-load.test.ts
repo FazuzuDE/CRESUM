@@ -1,3 +1,5 @@
+import { presentAppError } from '../i18n/errors';
+import { createTranslator } from '../i18n/engine';
 import { createHash } from 'node:crypto';
 import { performance } from 'node:perf_hooks';
 import { exportWorkoutHistoryCsv } from '../workout-csv-export';
@@ -289,7 +291,7 @@ it.each(cases)(
       expect(Buffer.byteLength(tooLarge)).toBeLessThan(MAX_BACKUP_BYTES);
       await expect(
         measure('backupRefused', () => createLocalBackup(storage, 1000)),
-      ).rejects.toMatchObject({ code: 'backup_invalid' });
+      ).rejects.toMatchObject({ code: 'backup_processing_limit' });
       const copies = new Map<ArchiveSlot, string>();
       const write = jest.fn(async (slot: ArchiveSlot, value: string) => {
         copies.set(slot, value);
@@ -313,11 +315,17 @@ it.each(cases)(
       const old = copies.get('a');
       write.mockClear();
       await expect(archive.save(tooLarge)).rejects.toMatchObject({
-        code: 'backup_invalid',
+        code: 'backup_processing_limit',
       });
       expect(write).not.toHaveBeenCalled();
       expect(copies.get('a')).toBe(old);
       expect((await archive.load())?.backup.text).toBe(prior);
+      const observed = await createLocalBackup(storage, 1000).catch(
+        (error) => error,
+      );
+      expect(
+        presentAppError(createTranslator('en'), observed, 'error.backupOpen'),
+      ).toBe('This backup is too large to process safely.');
       backupBytes = Buffer.byteLength(tooLarge);
     } else {
       const backup = await measure('backup', () => createLocalBackup(storage));

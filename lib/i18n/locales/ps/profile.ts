@@ -285,6 +285,7 @@ export default {
   'error.localRecovery':
     'د وسیلې د معلوماتو بېرته راګرځول لا بشپړ نه دي. اپ خلاص پرېږدئ او تر دوام مخکې بیا هڅه وکړئ.',
   'error.reset': 'د وسیلې معلومات پاک نه شول. بیا هڅه وکړئ.',
+  'error.backupProcessingLimit': 'دا شاتړ د خوندي پروسس لپاره ډېر لوی دی.',
   'error.backupTooLarge': 'تر ۲۰ MiB کوچنی شاتړ وټاکئ.',
   'error.backupShare': 'پر دې وسیله د فایلونو شریکول شوني نه دي.',
   'error.backupRead': 'ټاکل شوی فایل ونه لوستل شو.',

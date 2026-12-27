@@ -288,6 +288,8 @@ export default {
   'error.localRecovery':
     'Vietējo datu atkopšana nav pabeigta. Neaizver lietotni un pirms turpināšanas mēģini atkopt datus vēlreiz.',
   'error.reset': 'Neizdevās atiestatīt vietējos datus. Mēģini vēlreiz.',
+  'error.backupProcessingLimit':
+    'Šī dublējumkopija ir pārāk liela, lai to droši apstrādātu.',
   'error.backupTooLarge': 'Izvēlies dublējumkopiju, kas ir mazāka par 20 MiB.',
   'error.backupShare': 'Šajā ierīcē failu kopīgošana nav pieejama.',
   'error.backupRead': 'Neizdevās nolasīt izvēlēto failu.',

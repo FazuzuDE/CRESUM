@@ -290,6 +290,8 @@ export default {
   'error.localRecovery':
     'Ýerli maglumatlary dikeltmek tamamlanmady. Dowam etmezden öň programmany açyk saklaň we gaýtadan dikeltmäge synanyşyň.',
   'error.reset': 'Ýerli maglumatlar arassalanmady. Gaýtadan synanyşyň.',
+  'error.backupProcessingLimit':
+    'Bu ätiýaçlyk nusgasy howpsuz gaýtadan işlemek üçin juda uly.',
   'error.backupTooLarge': '20 MiB-den kiçi ätiýaçlyk nusgasyny saýlaň.',
   'error.backupShare': 'Şu enjamda faýl paýlaşmak elýeterli däl.',
   'error.backupRead': 'Saýlanan faýly okap bolmady.',
