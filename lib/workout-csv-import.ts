@@ -88,6 +88,7 @@ function sourceGroups(workout: CsvWorkout) {
 type CsvHistoryDraft = {
   sourceKey: string;
   legacySourceKey?: string;
+  groupedSourceKey?: string;
   legacyMatches?: readonly WorkoutSession[];
   explicitSeparate?: true;
   originalId?: string;
@@ -97,6 +98,7 @@ type CsvHistoryDraft = {
 
 export type CsvHistoryEntry = {
   originalId?: string;
+  groupedAlias?: string;
   // Transient review receipt; never persisted to workout data.
   legacyAlias?: {
     id: string;
@@ -140,13 +142,16 @@ function externalSourceIdentity(source: Source, workout: CsvWorkout) {
     workout.start.wallTime,
     workout.start.offsetMinutes,
   ];
+  const groupedSourceKey =
+    workout.externalSameStartGroup || workout.externalGroupNumber !== undefined
+      ? JSON.stringify([...identity, workout.externalGroupNumber ?? null])
+      : undefined;
   return {
-    sourceKey: JSON.stringify([
-      ...identity,
-      ...(workout.externalSameStartGroup
-        ? [workout.externalGroupNumber ?? null]
-        : []),
-    ]),
+    sourceKey:
+      workout.externalSameStartGroup && groupedSourceKey
+        ? groupedSourceKey
+        : JSON.stringify(identity),
+    ...(groupedSourceKey ? { groupedSourceKey } : {}),
     ...(workout.externalSameStartGroup
       ? { legacySourceKey: JSON.stringify(identity) }
       : {}),
@@ -277,36 +282,52 @@ export async function prepareWorkoutCsvPreview(
   history: readonly WorkoutSession[],
 ): Promise<WorkoutCsvPreview> {
   const preview = previewWorkoutCsv(text, history);
-  const index = csvHistoryIndex(history);
+  const index = csvHistoryIndex(history, false, preview.source !== 'CRESUM');
   if (!preview.workouts[0]?.cresumSession) {
-    // Only a file containing explicitly distinct groups at the same exact
-    // timestamp needs this legacy-alias review. Do not hash all 10k ordinary
-    // external workouts or assume a group number is a provider-wide ID.
-    const collisions = preview.workouts.filter(
-      (workout) => workout.externalSameStartGroup,
+    // Numbered subsets may refer to a previously grouped import even when
+    // this file contains just one group. Resolve candidates without treating
+    // a file-local group number as a durable provider-wide identifier.
+    const hasImportedHistory = history.some(
+      ({ id }) => !!csvSourceWorkoutId(id),
+    );
+    const candidates = preview.workouts.filter(
+      (workout) =>
+        workout.externalSameStartGroup ||
+        (hasImportedHistory && workout.externalGroupNumber !== undefined) ||
+        index.sameStartImported(workout.title, workout.start).length > 0,
     );
     const aliases = new Map<string, Promise<string>>();
-    for (let i = 0; i < collisions.length; i += 32) {
+    for (let i = 0; i < candidates.length; i += 32) {
       await Promise.all(
-        collisions.slice(i, i + 32).map(async (workout) => {
-          const { sourceKey, legacySourceKey } = externalSourceIdentity(
-            preview.source,
-            workout,
-          );
-          if (!legacySourceKey) return;
-          let alias = aliases.get(legacySourceKey);
-          if (!alias) {
-            alias = csvImportId(legacySourceKey);
-            aliases.set(legacySourceKey, alias);
+        candidates.slice(i, i + 32).map(async (workout) => {
+          const { sourceKey, groupedSourceKey, legacySourceKey } =
+            externalSourceIdentity(preview.source, workout);
+          if (groupedSourceKey) {
+            const id = await csvImportId(groupedSourceKey);
+            workout.externalImportId = id;
+            workout.possibleHistoryDuplicate ||= index.hasId(id);
           }
-          const [id, legacyId] = await Promise.all([
-            csvImportId(sourceKey),
-            alias,
-          ]);
-          workout.externalImportId = id;
-          workout.externalLegacyId = legacyId;
-          workout.possibleHistoryDuplicate ||=
-            index.hasId(id) || index.hasId(legacyId);
+          if (legacySourceKey) {
+            let alias = aliases.get(legacySourceKey);
+            if (!alias) {
+              alias = csvImportId(legacySourceKey);
+              aliases.set(legacySourceKey, alias);
+            }
+            workout.externalLegacyId = await alias;
+            workout.possibleHistoryDuplicate ||= index.hasId(
+              workout.externalLegacyId,
+            );
+          } else if (
+            index.sameStartImported(workout.title, workout.start).length
+          ) {
+            // A singleton's existing legacy hash still retains its original
+            // semantics. If it is absent but older imported groups collide at
+            // the exact start, numberless/renumbered exports need review.
+            workout.externalSingletonId = await csvImportId(sourceKey);
+            workout.possibleHistoryDuplicate ||= index.hasId(
+              workout.externalSingletonId,
+            );
+          }
         }),
       );
     }
@@ -335,6 +356,8 @@ export async function prepareWorkoutCsvPreview(
 }
 
 export type CsvIdentityConflict = {
+  kind: 'legacy-group' | 'grouped-source' | 'ambiguous-source';
+  resolutionSupported: boolean;
   legacyId: string;
   reviewToken: string;
   existing: readonly WorkoutSession[];
@@ -369,17 +392,34 @@ export function csvImportReview(
     ),
   );
   const historyByAlias = new Map<string, WorkoutSession[]>();
+  const groupedIds = new Set(
+    preview.workouts.flatMap((workout) =>
+      workout.externalImportId ? [workout.externalImportId] : [],
+    ),
+  );
+  const historyByGroupedId = new Map<string, WorkoutSession[]>();
+
   for (const existing of history) {
     const id = csvSourceWorkoutId(existing.id) ?? existing.id;
-    if (!aliases.has(id)) continue;
-    const matches = historyByAlias.get(id) ?? [];
-    matches.push(existing);
-    historyByAlias.set(id, matches);
-    index.reserveId(existing.id);
+    if (aliases.has(id)) {
+      const matches = historyByAlias.get(id) ?? [];
+      matches.push(existing);
+      historyByAlias.set(id, matches);
+      index.reserveId(existing.id);
+    }
+    if (groupedIds.has(id)) {
+      const matches = historyByGroupedId.get(id) ?? [];
+      matches.push(existing);
+      historyByGroupedId.set(id, matches);
+      index.reserveId(existing.id);
+    }
   }
-  for (const workout of preview.workouts)
+  for (const workout of preview.workouts) {
     if (workout.externalImportId && index.hasId(workout.externalImportId))
       index.reserveId(workout.externalImportId);
+    if (workout.externalSingletonId && index.hasId(workout.externalSingletonId))
+      index.reserveId(workout.externalSingletonId);
+  }
   const pending = new Map<
     string,
     {
@@ -399,6 +439,18 @@ export function csvImportReview(
     preview.skippedRows ??
     preview.issues.filter(({ type }) => type === 'invalid').length;
   let needsUnit = false;
+  const holdOrSkip = (conflict: CsvIdentityConflict) => {
+    const resolution = identityResolutions.get(conflict.legacyId);
+    if (
+      resolution?.reviewToken === conflict.reviewToken &&
+      resolution.choices.size === conflict.incoming.length &&
+      conflict.incoming.every(
+        ({ sourceKey }) => resolution.choices.get(sourceKey) === 'skip',
+      )
+    ) {
+      identitySkipped += conflict.incoming.length;
+    } else identityConflicts.push(conflict);
+  };
   for (const workout of preview.workouts) {
     const nativeId = workout.cresumSession?.id;
     const duplicate =
@@ -406,8 +458,12 @@ export function csvImportReview(
         ? index.hasId(nativeId) ||
           (workout.cresumImportId !== undefined &&
             index.hasId(workout.cresumImportId))
-        : workout.externalImportId !== undefined &&
-          index.hasId(workout.externalImportId);
+        : workout.externalSingletonId !== undefined &&
+          index.hasId(workout.externalSingletonId) &&
+          !(
+            workout.externalImportId &&
+            historyByGroupedId.has(workout.externalImportId)
+          );
     if (duplicate) {
       duplicates++;
       continue;
@@ -441,6 +497,43 @@ export function csvImportReview(
     const ready =
       !draft.needsUnit &&
       Array.from(groups.keys()).every((key) => choices.has(key));
+    const groupedId = workout.externalImportId;
+    const groupedHistory = groupedId
+      ? historyByGroupedId.get(groupedId)
+      : undefined;
+    if (groupedHistory?.length) {
+      needsUnit ||= draft.needsUnit;
+      if (!ready) continue;
+      if (!draft.draft) {
+        skippedRows += draft.skippedRows;
+        continue;
+      }
+      const fact = csvFactSignature(draft.draft.session);
+      if (
+        groupedHistory.length === 1 &&
+        fact !== undefined &&
+        csvFactSignature(groupedHistory[0]) === fact
+      ) {
+        duplicates++;
+        continue;
+      }
+      const incoming = [
+        {
+          sourceKey: draft.draft.sourceKey,
+          groupNumber: workout.externalGroupNumber,
+          session: draft.draft.session,
+        },
+      ];
+      holdOrSkip({
+        kind: 'grouped-source',
+        resolutionSupported: false,
+        legacyId: groupedId!,
+        reviewToken: JSON.stringify([groupedId, groupedHistory, incoming]),
+        existing: groupedHistory,
+        incoming,
+      });
+      continue;
+    }
     const alias = workout.externalLegacyId;
     if (alias && historyByAlias.has(alias)) {
       const current = pending.get(alias) ?? { ready: true, rows: [] };
@@ -471,6 +564,31 @@ export function csvImportReview(
       duplicates++;
       continue;
     }
+    const candidateId = groupedId ?? workout.externalSingletonId;
+    if (draft.draft && ready && candidateId) {
+      const prior = index.sameStartImported(
+        draft.draft.session.name,
+        draft.draft.start,
+      );
+      if (prior.length) {
+        const incoming = [
+          {
+            sourceKey: draft.draft.sourceKey,
+            groupNumber: workout.externalGroupNumber,
+            session: draft.draft.session,
+          },
+        ];
+        holdOrSkip({
+          kind: 'ambiguous-source',
+          resolutionSupported: false,
+          legacyId: candidateId,
+          reviewToken: JSON.stringify([candidateId, prior, incoming]),
+          existing: prior,
+          incoming,
+        });
+        continue;
+      }
+    }
     skippedRows += draft.skippedRows;
     needsUnit ||= draft.needsUnit;
     if (draft.draft) {
@@ -499,15 +617,23 @@ export function csvImportReview(
       const reviewToken = JSON.stringify([legacyId, existing, incoming]);
       const resolution = identityResolutions.get(legacyId);
       const valid =
-        existing.length === 1 &&
         resolution?.reviewToken === reviewToken &&
         resolution.choices.size === incoming.length &&
         incoming.every(({ sourceKey }) => {
           const choice = resolution.choices.get(sourceKey);
-          return choice === 'skip' || choice === 'import';
+          return (
+            choice === 'skip' || (choice === 'import' && existing.length === 1)
+          );
         });
       if (!valid || !resolution) {
-        identityConflicts.push({ legacyId, reviewToken, existing, incoming });
+        identityConflicts.push({
+          kind: 'legacy-group',
+          resolutionSupported: existing.length === 1,
+          legacyId,
+          reviewToken,
+          existing,
+          incoming,
+        });
         continue;
       }
       for (const row of group.rows) {
@@ -613,6 +739,9 @@ export async function finalizeCsvHistory(
           workout,
           originalId: draft.originalId,
           ...(legacyAlias ? { legacyAlias } : {}),
+          ...(draft.groupedSourceKey
+            ? { groupedAlias: await csvImportId(draft.groupedSourceKey) }
+            : {}),
         };
       }),
     );

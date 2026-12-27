@@ -73,3 +73,36 @@ provide localized feedback. Multiple prior matches, changed stable
 source IDs, source-number instability and broader history merge still need
 reviewed handling. This is not a full import conflict-resolution
 implementation and is not authorized to merge.
+
+## Changed grouped identity and partial-file safeguards — provisional
+
+The follow-up audit of the earlier WIP found two failing cases: a changed
+numbered group in a full file was treated as a confirmed duplicate, and a
+changed numbered singleton subset after importing the full file could add
+a third workout. Both now require a conflict review instead. Preparation
+resolves grouped candidate hashes for numbered subsets and legacy hashes
+for exact-start imported matches; the group number is still not treated
+as a universally stable provider ID. Review compares actual mapped facts
+before counting a known grouped ID as unchanged. A renumbered or numberless
+subset with differing facts and exact-start imported candidates is also
+held rather than inserted. The store independently revalidates grouped
+aliases and exact-start candidates before committing; the legacy stable
+singleton and native CRESUM ID paths retain their existing deduplication
+behavior. Changed grouped-ID and multiple-prior conflicts can be explicitly
+skipped using the reviewed token, but the prototype does **not** authorize
+an import-separately action for these additional ambiguous cases yet.
+The approved UI must reflect this limit and provide clear feedback.
+For the original single-legacy-record conflict, both explicit choices
+remain supported and the old record is preserved.
+
+The two earlier red cases, unchanged subset/re-numbered reimports,
+numberless changed subset, stale preview/commit, changed group commit,
+explicit safe skip and existing legacy review regressions now pass.
+A new ordinary synthetic Strong workload test imports 10,000 numbered
+sessions with a same-exact-start collision, confirms 10,000 distinct
+saved IDs, reloads every record and verifies zero additions on exact
+repeat. Local mocked-store run about 6.1s including Jest; 695,632 CSV bytes,
+peak RSS 402,920 KiB. This is diagnostic only, not a native performance
+budget. Four focused test suites pass 35/35, including the 10k workload.
+Full CI, current verified base, complete selected UI/locale/error
+presentation and owner-approved visual acceptance still required.

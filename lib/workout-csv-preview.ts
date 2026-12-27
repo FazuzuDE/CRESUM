@@ -52,6 +52,7 @@ export type CsvWorkout = {
   externalGroupNumber?: string;
   externalSameStartGroup?: boolean;
   externalImportId?: string;
+  externalSingletonId?: string;
   externalLegacyId?: string;
   possibleHistoryDuplicate: boolean;
   possibleFileDuplicate: boolean;
@@ -199,11 +200,14 @@ type CsvFactCandidate = { id: string; time: number; fact: string };
 export function csvHistoryIndex(
   history: readonly WorkoutSession[],
   compareFacts = false,
+  trackExactImported = compareFacts,
 ) {
   const wallTimes = new Set<string>();
   const instants = new Set<string>();
   const wallFacts = new Map<string, CsvFactCandidate[]>();
   const instantFacts = new Map<string, CsvFactCandidate[]>();
+  const exactImportedWall = new Map<string, WorkoutSession[]>();
+  const exactImportedInstant = new Map<string, WorkoutSession[]>();
   const matched = new Set<string>();
   const ids = new Set<string>();
   const csvIds = new Set<string>();
@@ -219,6 +223,18 @@ export function csvHistoryIndex(
     const candidates = map.get(key) ?? [];
     candidates.push({ id, time, fact });
     map.set(key, candidates);
+  };
+  const exactKey = (name: string, time: number) =>
+    JSON.stringify([csvNameKey(name), time]);
+  const addImported = (
+    map: Map<string, WorkoutSession[]>,
+    time: number,
+    session: WorkoutSession,
+  ) => {
+    const key = exactKey(session.name, time);
+    const group = map.get(key) ?? [];
+    group.push(session);
+    map.set(key, group);
   };
   const timeKey = (title: string, start: CsvWorkoutStart) =>
     minuteKey(title, start.wallTime - (start.offsetMinutes ?? 0) * 60_000);
@@ -236,7 +252,18 @@ export function csvHistoryIndex(
     addFact(instantFacts, session.name, session.startedAt, session.id, fact);
     ids.add(session.id);
     const csvId = csvSourceWorkoutId(session.id);
-    if (csvId) csvIds.add(csvId);
+    if (csvId) {
+      csvIds.add(csvId);
+      if (trackExactImported) {
+        addImported(exactImportedInstant, session.startedAt, session);
+        if (Number.isFinite(offset))
+          addImported(
+            exactImportedWall,
+            session.startedAt + offset * 60_000,
+            session,
+          );
+      }
+    }
   };
   history.forEach(add);
   const hasId = (id: string) =>
@@ -253,6 +280,13 @@ export function csvHistoryIndex(
       (start.offsetMinutes === undefined ? wallTimes : instants).has(
         timeKey(title, start),
       ),
+    sameStartImported: (title: string, start: CsvWorkoutStart) =>
+      (start.offsetMinutes === undefined
+        ? exactImportedWall
+        : exactImportedInstant
+      ).get(
+        exactKey(title, start.wallTime - (start.offsetMinutes ?? 0) * 60_000),
+      ) ?? [],
     takeMatchingFacts: (
       session: Omit<WorkoutSession, 'id'>,
       start: CsvWorkoutStart,

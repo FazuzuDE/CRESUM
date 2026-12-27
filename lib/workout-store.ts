@@ -51,7 +51,7 @@ import {
 import { withWorkoutSetSchema } from './workout-set-extensions';
 import { AppError, type AppErrorCode } from './app-error';
 import type { CsvHistoryEntry } from './workout-csv-import';
-import { csvHistoryIndex } from './workout-csv-preview';
+import { csvFactSignature, csvHistoryIndex } from './workout-csv-preview';
 import { encodeHistoryWorkout } from './sync/history-mapper';
 import { canonicalHistoryJson } from './sync/history-ledger';
 import {
@@ -890,11 +890,14 @@ export class WorkoutStore {
       }
     }
     const aliases = new Set(
-      entries.flatMap(({ legacyAlias }) =>
-        legacyAlias ? [legacyAlias.id] : [],
-      ),
+      entries.flatMap(({ legacyAlias, groupedAlias }) => [
+        ...(legacyAlias ? [legacyAlias.id] : []),
+        ...(groupedAlias ? [groupedAlias] : []),
+      ]),
     );
     const separatelyReviewedIds = new Set<string>();
+    const legacyReviewedIds = new Set<string>();
+    const groupedDuplicateIds = new Set<string>();
     if (aliases.size) {
       const bySource = new Map<string, WorkoutSession[]>();
       for (const session of data.history) {
@@ -904,8 +907,32 @@ export class WorkoutStore {
         matches.push(session);
         bySource.set(id, matches);
       }
+      // A file-local group number is a candidate, not an immutable provider
+      // identity. A prior full-file group may appear after a singleton
+      // review, or its facts may have changed before confirmation.
+      for (const { workout, groupedAlias } of entries) {
+        if (!groupedAlias) continue;
+        const candidates = bySource.get(groupedAlias);
+        if (!candidates?.length) continue;
+        const fact = csvFactSignature(workout);
+        if (
+          candidates.length !== 1 ||
+          fact === undefined ||
+          csvFactSignature(candidates[0]) !== fact
+        )
+          throw Error(
+            'A previously imported workout group changed. Review the matching workouts before importing.',
+          );
+        groupedDuplicateIds.add(workout.id);
+        existingIndex?.reserveId(candidates[0].id);
+      }
       for (const { workout, legacyAlias } of entries) {
-        if (!legacyAlias || existingIndex?.hasId(workout.id)) continue;
+        if (
+          !legacyAlias ||
+          existingIndex?.hasId(workout.id) ||
+          groupedDuplicateIds.has(workout.id)
+        )
+          continue;
         const candidates = bySource.get(legacyAlias.id);
         if (!candidates?.length) {
           if (legacyAlias.matched || legacyAlias.explicitSeparate)
@@ -924,6 +951,7 @@ export class WorkoutStore {
             'The previous imported workout cannot be identified safely. Review the matching workouts before importing.',
           );
         existingIndex?.reserveId(existing.id);
+        legacyReviewedIds.add(workout.id);
         if (legacyAlias.explicitSeparate) separatelyReviewedIds.add(workout.id);
       }
     }
@@ -933,6 +961,7 @@ export class WorkoutStore {
     const added: WorkoutSession[] = [];
     for (const { start, workout, originalId } of entries) {
       if (
+        groupedDuplicateIds.has(workout.id) ||
         workout.id === data.activeWorkout?.id ||
         (originalId !== undefined &&
           (originalId === data.activeWorkout?.id || index.hasId(originalId))) ||
@@ -943,6 +972,15 @@ export class WorkoutStore {
           : index.hasId(workout.id))
       )
         continue;
+      // Unknown or renumbered exact-time groups from previous imports
+      // require an explicit review. Do not silently add an unreviewed
+      // singleton if History changed since the user saw the preview.
+      if (
+        originalId === undefined &&
+        !legacyReviewedIds.has(workout.id) &&
+        existingIndex?.sameStartImported(workout.name, start).length
+      )
+        throw Error('A matching imported workout requires review.');
       let id = workout.id;
       for (let generation = 1; retiredIds.has(id); generation++)
         id = workout.id + '-' + generation;
