@@ -1,5 +1,29 @@
 # CRESUM shift status
 
+## 2026-12-27 — Visual-source archive verification
+
+Base `440799180ec00f6b0ea93b7ae13bdab101e9c0ac` (0.6.49), #649 merged
+with [exact PR CI 13/13](https://github.com/FazuzuDE/CRESUM/actions/runs/52042267743).
+Its [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52043679383)
+passed 13/13; #648 closed. Lead owns [#650](https://github.com/FazuzuDE/CRESUM/issues/650) on
+work/issue-650. Offline verifier checks independent intended inventory,
+exact names, sizes, SHA-256, missing/unexpected, unsafe/duplicate and
+corrupt/truncated members in bounded chunks. Twelve local fixture tests,
+including actual committed equipment-style WebP source 1/1 and temporary
+ZIP 2/2 with its retained manifest. No source extraction, writes, upload,
+new archive format, app/locale/dependency change or new CI job.
+
+Checked-in historical inventory: 91 distinct entries, 150,900,419 bytes,
+all pending-upload. Current available authoring root does not contain
+those original paths; this is not evidence that they were lost. Real
+historical cumulative ZIP and independent intended inventory remain to be
+verified, and Oracle upload stays deferred. Separate #646 WIP
+`8e5f2603c6e5b742cc033dd9c53137d001e7fe53` (71/71, 10,000 synthetic
+records) awaits private design approval. Agent B retains #641. Keep
+one versioned PR, exact previous integrated green before opening the next.
+#651 separately reserved for verified widget preference write/readback and
+recovery, not included in this archive correction.
+
 ## 2026-12-27 — Foreground rest completion feedback
 
 Verified develop `d7a801d1c29b5348400c67e4af332235234c06be` (0.6.47),

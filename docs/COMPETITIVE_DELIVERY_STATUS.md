@@ -24,7 +24,9 @@ requirements is not integration of their implementations.
   are integrated; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52035296280)
   passed 13/13. Transfer correction [#647](https://github.com/FazuzuDE/CRESUM/pull/647)
   is integrated; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52039736915)
-  passed 13/13, #644 closed. Lead owns #648 foreground rest cue and
+  passed 13/13, #644 closed. Foreground rest cue [#649](https://github.com/FazuzuDE/CRESUM/pull/649)
+  merged with exact PR CI 13/13; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52043679383)
+  passed 13/13, #648 closed. Lead owns #650 visual-source ZIP verification and
   #646 separate identity review awaiting approved design.
   Agent B owns exercise actions/feedback [#641](https://github.com/FazuzuDE/CRESUM/issues/641).
   Recheck the live queue; no concurrent versioned work. A checkpoint is not integration.
@@ -43,12 +45,12 @@ requirements is not integration of their implementations.
 | C14-01 | #640 and corrective #642 merged; exact PR and develop CI 13/13. Receipt isolation and stale completion are covered. Live account/native acceptance separate.                                                                    |
 | C18-01 | Existing mounted History/calendar/Progress tests; #645 merged with CSV, notes and backup workload/guard evidence, exact PR/develop CI 13/13. Native performance and heavy full backup capacity remain open.                     |
 | C18-02 | #615 visual comparison tooling; #622/#632/#638 actual web captures. Comparable device action counts, time, frame rate and accessibility before/after remain open.                                                               |
-| C20-01 | Rest/audio contracts; #648 corrects foreground rest cue ownership across tabs. Real music, Bluetooth, locked/background iOS and Android audio route and volume acceptance remain open.                                          |
+| C20-01 | Rest/audio contracts; #649 merged foreground rest cue ownership across tabs. Real music, Bluetooth, locked/background iOS and Android audio route and volume acceptance remain open.                                            |
 | C20-02 | #603/#604/#624 cover expired auth, offline history, filters, charts and same-minute freshness. Complete the physical library, Live Activity and widget-migration matrix; no global completion claim.                            |
-| C22-01 | #610/#611, V11 and #648 cover gesture/entry and foreground rest cue; actual saved sound, haptic and notification behavior across relaunch, permissions, theme and update still needs device acceptance.                         |
+| C22-01 | #610/#611, V11 and #649 cover gesture/entry and foreground rest cue; actual saved sound, haptic and notification behavior across relaunch, permissions, theme and update still needs device acceptance.                         |
 | C24-01 | Existing import/review/backup; #647 merged stale file actions and web CSV identity (34 tests, three web widths, PR/develop 13/13). #646 is separate WIP awaiting visual approval. Guided transfer and native acceptance remain. |
 | C26-01 | #641 reserved for technique/artwork feedback and exercise actions. Verify exact visible variant/phase, optional diagnostics, privacy and approved rendered design. Do not duplicate feedback flow.                              |
-| C26-02 | #635 verifies staged backup/CSV and feedback ZIP integrity. #645 merged large-archive safe-refusal regression; visual-source archive completeness and heavy native capacity remain separate.                                    |
+| C26-02 | #635 verifies staged backup/CSV and feedback ZIP; #645 merged large-archive safe-refusal. #650 adds offline visual-source ZIP verification; actual source completeness and heavy native capacity remain separate.               |
 
 ## P1 — Planning, precise logging and UI
 
