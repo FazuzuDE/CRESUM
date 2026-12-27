@@ -260,6 +260,7 @@ export default {
   'error.localRecovery':
     '本地数据恢复尚未完成。请保持应用打开，重试恢复后再继续。',
   'error.reset': '无法重置本地数据，请重试。',
+  'error.backupProcessingLimit': '此备份过大，无法安全处理。',
   'error.backupTooLarge': '请选择小于 20 MiB 的备份。',
   'error.backupShare': '此设备不支持文件分享。',
   'error.backupRead': '无法读取所选文件。',

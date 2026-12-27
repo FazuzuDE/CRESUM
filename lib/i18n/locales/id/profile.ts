@@ -283,6 +283,8 @@ export default {
   'error.localRecovery':
     'Pemulihan data lokal belum selesai. Biarkan aplikasi terbuka dan coba pemulihan lagi sebelum melanjutkan.',
   'error.reset': 'Data lokal tidak dapat diatur ulang. Coba lagi.',
+  'error.backupProcessingLimit':
+    'Cadangan ini terlalu besar untuk diproses dengan aman.',
   'error.backupTooLarge': 'Pilih cadangan yang lebih kecil dari 20 MiB.',
   'error.backupShare': 'Berbagi file tidak tersedia di perangkat ini.',
   'error.backupRead': 'File yang dipilih tidak dapat dibaca.',

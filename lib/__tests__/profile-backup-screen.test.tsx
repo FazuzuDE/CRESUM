@@ -6,7 +6,11 @@ import { Confirmation } from '../../components/Confirmation';
 import { isPressable } from './pressable';
 import { pickBackupFile } from '../backup-files';
 import { pickWorkoutCsv } from '../workout-csv-file';
-import { createLocalBackup } from '../local-backup';
+import {
+  createLocalBackup,
+  MAX_BACKUP_CHARACTERS,
+  MAX_BACKUP_BYTES,
+} from '../local-backup';
 import { exportWorkoutHistoryCsv } from '../workout-csv-export';
 import { emptyWorkoutState, STATE_KEY } from '../workout-repository';
 import { startWorkout, finishWorkout } from '../workout-engine';
@@ -522,6 +526,75 @@ it('invalidates an old JSON import preview when replacement validation fails', a
     expect(onImport).not.toHaveBeenCalled();
     await act(async () => button(view, 'Import history').props.onPress());
     expect(button(view, 'Import 1 workout')).toBeDefined();
+    act(() => button(view, 'Import 1 workout').props.onPress());
+    expect(onImport).toHaveBeenCalledTimes(1);
+    expect(onRestore).not.toHaveBeenCalled();
+  } finally {
+    act(() => view.unmount());
+  }
+});
+
+it('shows the specific processing-limit error for a valid large backup and clears stale import actions', async () => {
+  const a = make();
+  const raw = await createLocalBackup(
+    {
+      getItem: async (k) =>
+        k === STATE_KEY
+          ? JSON.stringify({ ...emptyWorkoutState(), history: [a] })
+          : null,
+      setItem: async () => {},
+      removeItem: async () => {},
+    },
+    1000,
+  );
+  // Whitespace keeps the same valid JSON document while exceeding only the
+  // processing ceiling, not the independent file byte limit.
+  const oversized = raw + ' '.repeat(MAX_BACKUP_CHARACTERS - raw.length + 1);
+  expect(oversized.length).toBe(MAX_BACKUP_CHARACTERS + 1);
+  expect(Buffer.byteLength(oversized)).toBeLessThan(MAX_BACKUP_BYTES);
+  const pick = jest.mocked(pickBackupFile);
+  pick
+    .mockResolvedValueOnce(raw)
+    .mockResolvedValueOnce(oversized)
+    .mockResolvedValueOnce('{invalid')
+    .mockResolvedValueOnce(raw);
+  const onImport = jest.fn(),
+    onRestore = jest.fn();
+  let view: any;
+  act(() => {
+    view = create(
+      <ProfileSettings
+        templates={[...defaultTemplates]}
+        busy={false}
+        createTemplate={jest.fn()}
+        updateTemplate={jest.fn()}
+        deleteTemplate={jest.fn()}
+        backup={{
+          disabled: false,
+          hasActiveWorkout: false,
+          onExport: jest.fn(),
+          onRestore,
+          onImport,
+        }}
+      />,
+    );
+  });
+  try {
+    act(() => button(view, 'Backup & restore').props.onPress());
+    await act(async () => button(view, 'Import history').props.onPress());
+    expect(button(view, 'Import 1 workout')).toBeDefined();
+    await act(async () => button(view, 'Choose another file').props.onPress());
+    expect(text(view)).toContain('This backup is too large to process safely.');
+    expect(text(view)).not.toContain('not a valid CRESUM backup');
+    expect(button(view, 'Import 1 workout')).toBeUndefined();
+    expect(onImport).not.toHaveBeenCalled();
+    expect(onRestore).not.toHaveBeenCalled();
+    await act(async () => button(view, 'Import history').props.onPress());
+    expect(text(view)).toContain('not a valid CRESUM backup');
+    expect(text(view)).not.toContain('too large to process safely');
+    await act(async () => button(view, 'Import history').props.onPress());
+    expect(button(view, 'Import 1 workout')).toBeDefined();
+    expect(onImport).not.toHaveBeenCalled();
     act(() => button(view, 'Import 1 workout').props.onPress());
     expect(onImport).toHaveBeenCalledTimes(1);
     expect(onRestore).not.toHaveBeenCalled();

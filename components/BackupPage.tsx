@@ -7,8 +7,8 @@ import {
   DirectionalIcon as Ionicons,
 } from '@/components/LayoutDirection';
 import { useLocalization } from './LocalizationProvider';
-import { useRef, useState } from 'react';
-import { Pressable, Switch, View } from 'react-native';
+import { useRef, useState, type ComponentRef } from 'react';
+import { Pressable, ScrollView, Switch, View } from 'react-native';
 
 import { AppScrollView } from './AppScrollView';
 import { GlassCard } from './GlassCard';
@@ -63,12 +63,15 @@ export function BackupPage({
   const [filename, setFilename] = useState('');
   const [csvOpen, setCsvOpen] = useState(false);
   const pickBusy = useRef(false);
+  const overviewScroll = useRef<ComponentRef<typeof ScrollView>>(null);
+  const revealError = useRef(false);
   const busy = backup.disabled || checking || !!backup.settingsBusy;
   const choose = async () => {
     if (busy || pickBusy.current || backup.hasActiveWorkout) return;
     pickBusy.current = true;
     setChecking(true);
     setError(undefined);
+    revealError.current = false;
     try {
       let selectedName = '';
       const text = await pickBackupFile((name) => {
@@ -81,6 +84,7 @@ export function BackupPage({
       }
     } catch (problem) {
       // Do not let an invalid replacement retain the preceding import action.
+      revealError.current = true;
       setFile(undefined);
       setFilename('');
       setImporting(false);
@@ -109,6 +113,7 @@ export function BackupPage({
   if (fullRestore)
     return (
       <AppScrollView
+        key="backup-full-restore"
         branded
         dockAware
         contentContainerStyle={s.content}
@@ -124,6 +129,7 @@ export function BackupPage({
   if (importing && file && preview)
     return (
       <AppScrollView
+        key="backup-import-preview"
         branded
         dockAware
         contentContainerStyle={s.content}
@@ -200,6 +206,10 @@ export function BackupPage({
     );
   return (
     <AppScrollView
+      // A replacement may close the preview while it is scrolled. Do not
+      // reuse that native/web offset in the overview and hide its error.
+      key="backup-overview"
+      ref={overviewScroll}
       branded
       dockAware
       contentContainerStyle={s.content}
@@ -213,7 +223,17 @@ export function BackupPage({
       <Text style={s.title} accessibilityRole="header">
         {t('backup.title')}
       </Text>
-      <GlassCard style={s.card}>
+      <GlassCard
+        style={s.card}
+        onLayout={({ nativeEvent: { layout } }) => {
+          if (!revealError.current) return;
+          revealError.current = false;
+          overviewScroll.current?.scrollTo({
+            y: Math.max(0, layout.y),
+            animated: false,
+          });
+        }}
+      >
         <View style={s.row}>
           <Ionicons
             name="archive-outline"

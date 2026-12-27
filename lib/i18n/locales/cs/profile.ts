@@ -286,6 +286,8 @@ export default {
   'error.localRecovery':
     'Obnova dat v zařízení není dokončená. Nechte aplikaci otevřenou a před pokračováním zkuste obnovu znovu.',
   'error.reset': 'Data v zařízení se nepodařilo smazat. Zkuste to znovu.',
+  'error.backupProcessingLimit':
+    'Tato záloha je příliš velká na bezpečné zpracování.',
   'error.backupTooLarge': 'Vyberte zálohu menší než 20 MiB.',
   'error.backupShare': 'Sdílení souborů je na tomto zařízení nedostupné.',
   'error.backupRead': 'Zvolený soubor nelze přečíst.',

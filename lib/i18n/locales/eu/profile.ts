@@ -292,6 +292,8 @@ export default {
   'error.localRecovery':
     'Gailuko datuak ez dira guztiz berreskuratu. Utzi aplikazioa irekita eta saiatu berriro datuak berreskuratzen jarraitu aurretik.',
   'error.reset': 'Ezin izan dira gailuko datuak berrezarri. Saiatu berriro.',
+  'error.backupProcessingLimit':
+    'Babeskopia hau handiegia da segurtasunez prozesatzeko.',
   'error.backupTooLarge': 'Aukeratu 20 MiB baino txikiagoa den babeskopia bat.',
   'error.backupShare': 'Ezin da gailu honetan fitxategirik partekatu.',
   'error.backupRead': 'Ezin izan da hautatutako fitxategia irakurri.',

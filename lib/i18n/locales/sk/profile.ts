@@ -288,6 +288,8 @@ export default {
   'error.localRecovery':
     'Obnovenie lokálnych údajov sa nedokončilo. Nezatvárajte aplikáciu a pred pokračovaním skúste údaje obnoviť znova.',
   'error.reset': 'Lokálne údaje sa nepodarilo vymazať. Skúste to znova.',
+  'error.backupProcessingLimit':
+    'Táto záloha je príliš veľká na bezpečné spracovanie.',
   'error.backupTooLarge': 'Vyberte zálohu menšiu ako 20 MiB.',
   'error.backupShare': 'V tomto zariadení nie je možné zdieľať súbory.',
   'error.backupRead': 'Vybraný súbor sa nepodarilo prečítať.',

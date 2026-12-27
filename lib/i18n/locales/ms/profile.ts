@@ -284,6 +284,8 @@ export default {
   'error.localRecovery':
     'Pemulihan data setempat belum selesai. Biarkan aplikasi terbuka dan cuba pulihkan semula sebelum meneruskan.',
   'error.reset': 'Data setempat tidak dapat ditetapkan semula. Cuba lagi.',
+  'error.backupProcessingLimit':
+    'Sandaran ini terlalu besar untuk diproses dengan selamat.',
   'error.backupTooLarge': 'Pilih sandaran yang lebih kecil daripada 20 MiB.',
   'error.backupShare': 'Perkongsian fail tidak tersedia pada peranti ini.',
   'error.backupRead': 'Fail yang dipilih tidak dapat dibaca.',

@@ -262,6 +262,7 @@ export default {
   'error.localRecovery':
     '本機資料還原尚未完成。請保持 App 開啟，再試一次還原後再繼續。',
   'error.reset': '無法重置本機資料，請再試一次。',
+  'error.backupProcessingLimit': '此備份過大，無法安全處理。',
   'error.backupTooLarge': '請選擇小於 20 MiB 的備份。',
   'error.backupShare': '此裝置不支援檔案分享。',
   'error.backupRead': '無法讀取所選檔案。',

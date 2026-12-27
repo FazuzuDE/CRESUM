@@ -287,6 +287,8 @@ export default {
   'error.localRecovery':
     'Yerli məlumatların bərpası yarımçıq qalıb. Davam etməzdən əvvəl tətbiqi açıq saxla və bərpanı yenidən sına.',
   'error.reset': 'Yerli məlumatları sıfırlamaq mümkün olmadı. Yenidən cəhd et.',
+  'error.backupProcessingLimit':
+    'Bu ehtiyat nüsxə təhlükəsiz emal üçün həddindən artıq böyükdür.',
   'error.backupTooLarge': '20 MiB-dan kiçik ehtiyat nüsxə seç.',
   'error.backupShare': 'Bu cihazda fayl paylaşımı mümkün deyil.',
   'error.backupRead': 'Seçilmiş faylı oxumaq mümkün olmadı.',

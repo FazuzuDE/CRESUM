@@ -296,6 +296,8 @@ export default {
     'Níor críochnaíodh aisghabháil na sonraí áitiúla. Coinnigh an aip ar oscailt agus bain triail eile as an aisghabháil sula leanann tú ar aghaidh.',
   'error.reset':
     'Níorbh fhéidir na sonraí áitiúla a athshocrú. Bain triail eile as.',
+  'error.backupProcessingLimit':
+    'Tá an cúltaca seo rómhór le próiseáil go sábháilte.',
   'error.backupTooLarge': 'Roghnaigh cúltaca atá níos lú ná 20 MiB.',
   'error.backupShare': 'Ní féidir comhaid a chomhroinnt ar an ngléas seo.',
   'error.backupRead': 'Níorbh fhéidir an comhad roghnaithe a léamh.',

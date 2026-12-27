@@ -296,6 +296,8 @@ export default {
     'Die Wiederherstellung lokaler Daten ist unvollständig. Lass die App geöffnet und wiederhole die Wiederherstellung, bevor du fortfährst.',
   'error.reset':
     'Lokale Daten konnten nicht zurückgesetzt werden. Bitte erneut versuchen.',
+  'error.backupProcessingLimit':
+    'Diese Sicherung ist zu groß, um sie sicher zu verarbeiten.',
   'error.backupTooLarge': 'Wähle eine Sicherung unter 20 MiB.',
   'error.backupShare': 'Dateifreigabe ist auf diesem Gerät nicht verfügbar.',
   'error.backupRead': 'Die ausgewählte Datei konnte nicht gelesen werden.',

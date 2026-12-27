@@ -287,6 +287,8 @@ export default {
   'error.localRecovery':
     'Paikallisten tietojen palautus on kesken. Pidä sovellus auki ja yritä palautusta uudelleen ennen jatkamista.',
   'error.reset': 'Paikallisia tietoja ei voitu nollata. Yritä uudelleen.',
+  'error.backupProcessingLimit':
+    'Tämä varmuuskopio on liian suuri käsiteltäväksi turvallisesti.',
   'error.backupTooLarge': 'Valitse 20 MiB:tä pienempi varmuuskopio.',
   'error.backupShare': 'Tiedostonjakoa ei ole saatavilla tällä laitteella.',
   'error.backupRead': 'Valittua tiedostoa ei voitu lukea.',
