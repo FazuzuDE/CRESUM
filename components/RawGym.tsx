@@ -137,7 +137,7 @@ export function GymFooter({
       </Text>
       <Pressable
         accessibilityRole="button"
-        style={[s.hit, s.fill]}
+        style={[s.fill, s.hit]}
         onPress={extend}
       >
         <Text style={s.link}>{t('workout.plus15')}</Text>
@@ -666,7 +666,7 @@ const useStyles = createThemedStyles((c) => ({
   cut: {
     position: 'absolute',
     bottom: -10,
-    end: -18,
+    end: -12,
     backgroundColor: c.background,
     width: 20,
     height: 20,
@@ -728,7 +728,8 @@ const useStyles = createThemedStyles((c) => ({
     borderColor: c.primary + '40',
     backgroundColor: c.primary + '15',
     borderRadius: 13,
-    paddingHorizontal: 10,
+    paddingHorizontal: 8,
+    gap: 4,
     minHeight: 52,
   },
 }));
