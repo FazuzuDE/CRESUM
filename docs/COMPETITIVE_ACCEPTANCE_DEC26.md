@@ -52,6 +52,27 @@ source 1/1 and archive 2/2 match. This selected WebP is not its historical
 original PNG. Synthetic and selected-reference success are not a verified
 historical ZIP or Oracle receipt.
 
+#### C26-02 — Native automatic archive byte verification
+
+[Issue #653](https://github.com/FazuzuDE/CRESUM/issues/653) reproduces a
+native file-adapter integrity gap with a mocked byte port: an invalid
+UTF-8 sequence can decode to the same replacement character in the
+intended JSON text. The previous text-only readback could accept a damaged
+new slot and later select that damaged slot as the latest copy. Adopt
+the existing exact-byte principle for the native automatic archive too.
+Verify the actual file through a read-only handle after writing and when
+reopening its decoded text. Compare bounded UTF-8 chunks without splitting
+surrogate pairs, accept partial native reads, require end-of-file, and
+close the handle even on failure. Reject and remove only the unverified
+new candidate; preserve the verified alternate, and do not overwrite an
+unreadable existing slot. Existing archive sequencing, semantic parser,
+text readback, format, size guard and native/web availability stay unchanged.
+This checks exact newly written bytes and UTF-8 decoding integrity on
+reopen; it does not detect every possible valid UTF-8 modification to an
+old archive without an independent checksum. Large real-device memory,
+performance, callback interruptions and filesystem acceptance remain
+separate. No new archive format or external release is implied.
+
 ## P1 — Program planning
 
 ### C26-03 — Reusable training blocks
