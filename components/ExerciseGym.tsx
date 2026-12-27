@@ -215,6 +215,9 @@ export function GymRow(props: RowProps) {
         setHeld(false);
         y.setValue(0);
       });
+    // On Web a pan activates at exactly the touch slop, but the hold
+    // fails only beyond it. Let the timer alone start a reorder.
+    if (Platform.OS === 'web') drag.minDistance(Number.MAX_SAFE_INTEGER);
     return Gesture.Race(swipe, drag);
   }, [disabled, editing, x, y, motion, stride]);
   const actions = [
