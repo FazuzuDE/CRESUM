@@ -23,6 +23,21 @@ iOS/Android behavior. No accepted rendered baseline exists at the initial
 tooling checkpoint. All real-screen acceptance remains pending until evidence
 is captured and reviewed.
 
+## 2026-12-27 — Raw live gym and set comparison (#673)
+
+Exercise the real Expo Web build with Raw, ru-RU, UTC, the fixed fixture clock,
+DPR 1 and reduced motion at 398×918, 374×700 and 320×640. Use three completed
+sets (warm-up 36, work 36 and 41 kg), then 41 kg × 8. Give the same exercise
+previous working sets of 20, 29, 36 and 30 kg × 8. Check the active card,
+41 → 41.05 in free mode, draft copy, both profile choices after reload,
+two-way dragging, all dismissals, both add actions and rest controls.
+
+Compare against the [approved concept](handoff/VISUAL_GALLERY.md). The web
+fixture has a single progress segment, a longer catalog title and the app's
+shared dock. On 320×640 the exercise heading can scroll above the viewport
+to expose the editable set. Review these differences before accepting a
+baseline. Native edge gestures and device motion need separate review.
+
 ## Required visual review before merge
 
 For every PR that changes the UI, review actual rendered candidate screens

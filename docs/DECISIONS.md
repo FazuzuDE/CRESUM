@@ -9,6 +9,14 @@ on web with both callable listener methods, retain the native gesture
 recognizer and existing web cleanup. No visual or persistence change.
 Preserve Agent B's branch and separate visual acceptance.
 
+## 2026-12-27 — Raw live gym and set comparison (#673)
+
+Use the approved Gym V11 revision for live Raw strength logging. Keep the
+existing session model and completion safeguards. Store the comparison mode
+as a resettable device preference, independent of workout history. Preserve
+warm-up and work ordinals and require an explicit action to copy prior values.
+Keep the free ruler temporary so it cannot change the saved equipment setup.
+
 ## 2026-12-27 — Guided CSV transfer source chooser
 
 Owner approved the source/file chooser: Auto detection (default fast path), Hevy, Strong and CRESUM, concise source-specific instructions, prominent file action above the dock, narrow-screen scroll access without a floating cue covering the button. Preserve the existing #663 inspection/mapping/identity/confirmation/undo routes. Source choice is guidance, not a forced parser; validate actual source and require review for disagreement. Full JSON backup remains separate. No extra service, account or schema. [Hevy export instructions](https://help.hevyapp.com/hc/en-us/articles/43708290987415-Exporting-Your-Data-from-Hevy) and [Strong CSV instructions](https://help.strongapp.io/article/235-export-workout-data) verified 27 December. Private visual approval is retained outside the public repository. Implementation reserved in [#667](C24_GUIDED_TRANSFER.md).

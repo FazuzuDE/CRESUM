@@ -4,6 +4,19 @@
 
 Keep mapping on the existing screen and use an explicit comparison step only for ambiguous incoming records. Saved identity and facts remain read-only; incoming choice radios are outlined with the current theme accent, and Continue remains disabled until every group is resolved. Uncertain changed groups show a disabled Add separately option and an explanatory note. Preserve the current navigation dock and usable controls at 320–398 pt, RTL, localized copy and no automatic save.
 
+## 2026-12-27 — Raw live gym and set comparison (#673)
+
+In the Raw live workout, pair the list icon and white display-face completion
+count with the plan pencil. Use diagonal stripes for working rows, a flame for
+warm-ups and a filled lime check circle for completed sets. Keep separate weight
+and rep cards, history copy, step, rest and both add actions within reach. Reveal
+the active row above the dock on compact screens.
+
+Tap the weight to open the full-width ruler. Horizontal dragging in either
+direction belongs to the ruler. Free mode moves by 0.05 displayed units
+(50 g in kg mode) without replacing the equipment step. Save commits the
+weight draft. The backdrop, close button and downward swipe discard it.
+
 ## 2026-12-27 — Exercise header, approved option 1 (#641)
 
 Place notes, weight and feedback in one row on the trailing side of the

@@ -20,6 +20,20 @@ and API checks, then passed. 17/17 targeted tests (including actual mounted
 picker, web registration/cleanup and existing gym/equipment regressions).
 Native device acceptance remains separate.
 
+## 2026-12-27 — Raw Gym V11 in the live workout
+
+Agent B / [#673](https://github.com/FazuzuDE/CRESUM/issues/673) · work/issue-673.
+Based on develop `f5e382084ff5fdc0467514f315a428ed7d0e2c05` and the separate
+#669 picker checkpoint `b3982b92d0dbe93544bbc2824f5f3f49c7169a5e`.
+Implementation `9ab376da7a4a8f047a27aec9a6e6f8f36b49f28a` covers the live
+strength list, free weight mode and Profile → My workouts comparison setting.
+Local check:static passed. After the narrow rest target adjustment, rechecked
+types, file lint/format, 9 focused suites (186 tests) and the Expo Web flow
+at 398×918, 374×700 and 320×640, Raw/RU. See [visual review](../VISUAL_REGRESSION.md).
+Private captures available to owner. No native sign-off. Coordinate after
+#672 and #669, refresh against develop, stamp only the actual PR and run
+the full parallel checks before integration. No release or merge here.
+
 ## 2026-12-27 — Guided source/file transfer
 
 [#666](https://github.com/FazuzuDE/CRESUM/pull/666) merged at
