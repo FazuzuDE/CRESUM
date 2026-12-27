@@ -21,6 +21,7 @@ import { SegmentedControl } from './SegmentedControl';
 import { radius, spacing, typography } from '@/lib/theme';
 import {
   gymNameLimit,
+  gymNameTaken,
   gymWeight,
   type GymProfile,
   type GymChange,
@@ -312,7 +313,7 @@ export function GymRow(props: RowProps) {
             </Pressable>
           </View>
         </GestureDetector>
-        {props.onEdit && !editing && (
+        {props.onEdit && (
           <Pressable
             disabled={disabled}
             accessibilityRole="button"
@@ -336,6 +337,8 @@ export function ExerciseGym({ exercise }: { exercise: LibraryExercise }) {
     c = useAppColors();
   const [open, setOpen] = useState(!gym),
     [adding, add] = useState(false),
+    [rename, setRename] = useState<string>(),
+    [editingTray, setEditingTray] = useState<string>(),
     [name, setName] = useState('');
   const [editing, edit] = useState(false),
     [swiped, reveal] = useState<string>(),
@@ -343,6 +346,13 @@ export function ExerciseGym({ exercise }: { exercise: LibraryExercise }) {
   const [error, setError] = useState(false);
   const profiles = controls?.value?.profiles ?? [];
   const disabled = !controls || controls.disabled;
+  const clearForm = () => {
+    setName('');
+    setRename(undefined);
+    add(false);
+    setError(false);
+    Keyboard.dismiss();
+  };
   const change = async (action: GymChange) => {
     if (!controls || disabled) return false;
     setError(false);
@@ -353,20 +363,21 @@ export function ExerciseGym({ exercise }: { exercise: LibraryExercise }) {
     }
     if ('select' in action || 'create' in action) {
       setOpen(false);
-      add(false);
-      setName('');
-      Keyboard.dismiss();
+      clearForm();
+    }
+    if ('rename' in action) {
+      clearForm();
+      edit(false);
     }
     if ('remove' in action) {
       remove(undefined);
       edit(false);
     }
+    setEditingTray(undefined);
     reveal(undefined);
     return true;
   };
-  const duplicate = profiles.some(
-    (g) => g.name.trim().toLowerCase() === name.trim().toLowerCase(),
-  );
+  const duplicate = gymNameTaken(profiles, name, rename);
   return (
     <View style={s.card}>
       <Text style={s.head}>{t('gym.setup')}</Text>
@@ -376,14 +387,14 @@ export function ExerciseGym({ exercise }: { exercise: LibraryExercise }) {
           t('gym.next') + ' · ' + (gym?.name ?? t('gym.none'))
         }
         accessibilityState={{ expanded: open }}
-        style={s.picker}
+        style={[s.picker, open && s.expanded]}
         onPress={() => {
           setOpen(!open);
           edit(false);
           reveal(undefined);
           remove(undefined);
-          add(false);
-          setError(false);
+          setEditingTray(undefined);
+          clearForm();
         }}
       >
         <Icon name="location-outline" color={c.accentText} size={20} />
@@ -397,7 +408,7 @@ export function ExerciseGym({ exercise }: { exercise: LibraryExercise }) {
         />
       </Pressable>
       {open && (
-        <View style={s.group}>
+        <View style={[s.group, { marginTop: -spacing.sm }]}>
           {removing ? (
             <>
               <Text style={[s.head, { padding: spacing.sm }]}>
@@ -425,7 +436,7 @@ export function ExerciseGym({ exercise }: { exercise: LibraryExercise }) {
                 <Text style={s.link}>{t('common.cancel')}</Text>
               </Pressable>
             </>
-          ) : adding ? (
+          ) : adding || rename ? (
             <>
               <Input
                 accessibilityLabel={t('gym.name')}
@@ -446,10 +457,8 @@ export function ExerciseGym({ exercise }: { exercise: LibraryExercise }) {
                 <Pressable
                   style={s.btn}
                   accessibilityRole="button"
-                  onPress={() => {
-                    add(false);
-                    setName('');
-                  }}
+                  disabled={disabled}
+                  onPress={clearForm}
                 >
                   <Text style={s.link}>{t('common.cancel')}</Text>
                 </Pressable>
@@ -457,9 +466,13 @@ export function ExerciseGym({ exercise }: { exercise: LibraryExercise }) {
                   style={[s.btn, (!name.trim() || duplicate) && s.off]}
                   accessibilityRole="button"
                   disabled={disabled || duplicate || !name.trim()}
-                  onPress={() => void change({ create: name })}
+                  onPress={() =>
+                    void change(rename ? { rename, name } : { create: name })
+                  }
                 >
-                  <Text style={s.link}>{t('library.add')}</Text>
+                  <Text style={s.link}>
+                    {rename ? t('stack.save') : t('library.add')}
+                  </Text>
                 </Pressable>
               </View>
             </>
@@ -490,11 +503,27 @@ export function ExerciseGym({ exercise }: { exercise: LibraryExercise }) {
                   selected={gym?.id === g.id}
                   editing={editing}
                   revealed={swiped === g.id}
+                  editRevealed={editingTray === g.id}
+                  onShowEdit={() => {
+                    reveal(undefined);
+                    setEditingTray(g.id);
+                  }}
+                  onEdit={() => {
+                    setName(g.name);
+                    setRename(g.id);
+                    setError(false);
+                    setEditingTray(undefined);
+                    reveal(undefined);
+                  }}
                   onHold={() => {
+                    setEditingTray(undefined);
                     edit(true);
                     reveal(undefined);
                   }}
-                  onReveal={(show) => reveal(show ? g.id : undefined)}
+                  onReveal={(show) => {
+                    setEditingTray(undefined);
+                    reveal(show ? g.id : undefined);
+                  }}
                   select={() => void change({ select: g.id })}
                   remove={() => {
                     reveal(undefined);
@@ -510,6 +539,7 @@ export function ExerciseGym({ exercise }: { exercise: LibraryExercise }) {
                   accessibilityRole="button"
                   onPress={() => {
                     reveal(undefined);
+                    setEditingTray(undefined);
                     add(true);
                   }}
                 >
@@ -808,9 +838,12 @@ const useStyles = createThemedStyles((c) => ({
     gap: spacing.xxs,
   },
   count: { width: '100%', minWidth: 0, textAlign: 'center' },
+  expanded: { borderBottomLeftRadius: 0, borderBottomRightRadius: 0 },
   group: {
     paddingVertical: spacing.xxs,
     borderRadius: radius.md,
+    borderTopLeftRadius: 0,
+    borderTopRightRadius: 0,
     backgroundColor: c.surface,
     overflow: 'hidden',
   },

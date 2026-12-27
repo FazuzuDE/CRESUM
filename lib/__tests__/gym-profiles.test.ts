@@ -250,3 +250,31 @@ it('renames one character and assigns, reuses and clears a group without touchin
   expect(current.weights).toEqual({ 'machine-shoulder-press': { kg: 2.5 } });
   expect(current.id).toBe(id);
 });
+
+it('renames by stable ID without replacing presets, notes, group or selected gym after reordering and restart', async () => {
+  const { store, repository } = await setup();
+  await store.changeGyms({ save: { ...north, group: 'Home' } });
+  await store.changeGyms({ create: 'South' });
+  const [first, second] = store.getSnapshot().data.gyms!.profiles;
+  await store.changeGyms({
+    weight: {
+      id: first.id,
+      exerciseId: 'machine-shoulder-press',
+      unit: 'kg',
+      value: [500, 750, 1250],
+    },
+  });
+  const before = store.getSnapshot().data.gyms!.profiles[0];
+  expect(before.weights).toBeDefined();
+  expect(await store.changeGyms({ move: first.id, to: 1 })).toBe(true);
+  for (const name of [' ', ' SOUTH '])
+    expect(await store.changeGyms({ rename: first.id, name })).toBe(false);
+  expect(await store.changeGyms({ rename: 'missing', name: 'X' })).toBe(false);
+  expect(await store.changeGyms({ rename: first.id, name: ' North1 ' })).toBe(
+    true,
+  );
+  expect((await repository.load()).gyms).toEqual({
+    selectedId: second.id,
+    profiles: [second, { ...before, name: 'North1' }],
+  });
+});

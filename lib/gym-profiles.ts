@@ -87,6 +87,7 @@ export type GymChange =
   | { save: Omit<GymProfile, 'id' | 'weights'>; id?: string }
   | { remove: string }
   | { create: string }
+  | { rename: string; name: string }
   | { move: string; to: number }
   | {
       weight: {
@@ -143,6 +144,15 @@ export function gymPlates(
   return w !== undefined && typeof w === 'object' && 'bar' in w ? w : undefined;
 }
 
+export function gymNameTaken(
+  profiles: GymProfile[],
+  name: string,
+  exceptId?: string,
+) {
+  const key = (s: string) => s.trim().normalize('NFC').toLowerCase();
+  return profiles.some((g) => g.id !== exceptId && key(g.name) === key(name));
+}
+
 // Merge into the latest verified profile, never a captured workout or a stale form.
 export function editGyms(
   current: GymProfiles,
@@ -180,13 +190,20 @@ export function editGyms(
             },
           },
     );
-  } else if ('create' in change) {
-    const name = change.create.trim();
+  } else if ('rename' in change) {
+    const name = change.name.trim();
     if (
       !name ||
-      profiles.some((g) => g.name.trim().toLowerCase() === name.toLowerCase())
+      !profiles.some((g) => g.id === change.rename) ||
+      gymNameTaken(profiles, name, change.rename)
     )
       return;
+    profiles = profiles.map((g) =>
+      g.id === change.rename ? { ...g, name } : g,
+    );
+  } else if ('create' in change) {
+    const name = change.create.trim();
+    if (!name || gymNameTaken(profiles, name)) return;
     selectedId = newId();
     profiles = [
       ...profiles,
@@ -199,12 +216,8 @@ export function editGyms(
     const key = (value: string) => value.trim().normalize('NFC').toLowerCase();
     if (
       !name ||
-      profiles.some(
-        (g) =>
-          g.id !== id &&
-          key(g.name) === key(name) &&
-          profiles.find((prev) => prev.id === id)?.name !== name,
-      )
+      (profiles.find((g) => g.id === id)?.name !== name &&
+        gymNameTaken(profiles, name, id))
     )
       return;
     const requested = change.save.group?.trim();

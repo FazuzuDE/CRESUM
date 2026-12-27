@@ -2,12 +2,13 @@
 
 ## 2026-12-27 — Profile gyms and input safety (#665)
 
-Profile and exercise equipment use the same local gyms. A gym has one optional
-group. Enter a group name or choose one already in use, or clear the field
-to leave it. Filters derive from current memberships. An empty group drops
-out of the filter. Names and groups are labels, never keys for weights.
-Renaming preserves the selected ID, presets by exercise variant and unit,
-and equipment notes. Active workouts and history retain their snapshots.
+Profile and exercise equipment use the same local gyms, selected ID and order.
+Name-only edits update that field by stable ID. A gym has one optional
+group. Enter a group name, choose one already in use or clear membership.
+An empty group drops out of the filter. Presets by exercise variant and
+unit, equipment and notes survive renaming. Active workouts and history
+retain their snapshots. The grid opens gym-specific exercise settings.
+It does not add exercises to a workout. Equipment choices stay separate.
 
 ## 2026-12-27 — Exercise actions and shared gyms (#641)
 

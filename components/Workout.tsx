@@ -2405,6 +2405,7 @@ export function Workout({
                   );
                   return (
                     <ExerciseLibraryAction
+                      techniqueAdd
                       label={t(selected ? 'library.added' : 'library.add')}
                       accessibilityLabel={t(
                         selected ? 'library.removeName' : 'library.addName',

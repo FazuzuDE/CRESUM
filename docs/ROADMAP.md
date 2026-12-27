@@ -3,9 +3,10 @@
 ## 2026-12-27 — Profile gyms and input safety (#665)
 
 [Issue #665](https://github.com/FazuzuDE/CRESUM/issues/665) follows #662.
-Reuse the native gym guard from #671. Verify shared keyboard dismissal, Profile
-editing and grouping, persisted identity, reorder and slide confirmation.
-[Handoff and device checks](handoff/GYM-665.md). Owner approved editor and slider visuals. Device checks pending.
+Reuse the native gym guard from #671. Check both gym lists, the four-column
+Profile editor, groups, identity, keyboard dismissal and slide confirmation.
+Owner approved the revised direction. [Rendered and device checks](handoff/GYM-665.md)
+are tracked separately for [#672](https://github.com/FazuzuDE/CRESUM/pull/672).
 
 ## 2026-12-27 — C24 guided transfer source chooser (#667)
 

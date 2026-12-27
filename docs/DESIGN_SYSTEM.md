@@ -2,15 +2,15 @@
 
 ## 2026-12-27 — Profile gyms and input safety (#665)
 
-In the Profile gym list, hold to reveal removal crosses and drag handles.
-A swipe left exposes Delete. Swipe right or tap the edit icon to open a
-compact dialog for name, group and expandable equipment settings. Both
-gym removal paths display the target name and require a completed slide.
-Destructive AppButton actions use the same slider by default. Opening a
-separate confirmation is a regular tap. Retain accessible activation and
-Cancel. Show the existing crossed keyboard glyph on the focused input
-surface, including sheets and nested dialogs. The owner approved the shown
-Profile editor and slider. [Checks and scope](handoff/GYM-665.md).
+Hold any gym in Profile or the exercise picker to show a removal cross,
+drag handle and edit pencil together. The picker has a single continuous
+surface. The Profile editor uses top cancel, delete and save actions,
+name and group, localized library search, muscle and equipment wheels,
+then the exercise and inventory tabs. Show four square START thumbnails
+per row with compact labels. Mark only settings saved for that gym and
+exercise. Use the existing green added-text token for both Add and Added
+on technique screens without changing the action. The prior editor
+reference is superseded. [Review status](handoff/GYM-665.md).
 
 ## 2026-12-27 — CSV identity review (#646)
 
