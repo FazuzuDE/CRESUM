@@ -1,5 +1,51 @@
 # CRESUM shift status
 
+## 2026-12-27 — Native automatic archive verification
+
+Base `f760a5efd5ddaae2f4874e506952de2b06bcf866` (0.6.54),
+[#654 exact PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52050065600)
+13/13, merged; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52052030834)
+pending at this checkpoint. The exact corrected candidate passed 72/72 focused
+checks. Lead owns [#653](https://github.com/FazuzuDE/CRESUM/issues/653),
+work/issue-653, native archive read/write exact UTF-8 bytes in bounded reads,
+all existing formats/caps unchanged. Two actual red cases confirmed malformed
+bytes could decode to the intended replacement character and be accepted.
+The prior verified alternate is retained; malformed existing bytes cannot
+qualify as a verified copy. No new UI or locale catalog strings. 29/29 focused
+checks and local complete localization check before rebase. Physical native
+capacity and valid UTF-8 changes to prior files without independent checksum
+remain separate. Run full `npm run i18n:check` before every new source-changing
+draft, including internal diagnostics. #655 processing-limit presentation
+separately prepared (57/57, 75 variants); #646 identity review awaits design.
+Agent B retains #641. No concurrent numbered PR; wait exact develop green.
+
+## 2026-12-27 — Verified widget preference persistence
+
+Base `17e3eb94443b7bde3bc75f9d58ed2761e37e3e57` (0.6.52),
+[#652 PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52045643158)
+13/13, merged; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52047090719)
+passed 13/13 on the exact merge SHA; #650 closed.
+Visual-source verifier does not establish historical originals or remote
+Oracle archive. Lead owns [#651](https://github.com/FazuzuDE/CRESUM/issues/651)
+work/issue-651. Two red probes demonstrated false success after silent
+layout truncation and false failure after a late but exact committed write.
+Shared LayoutRepository serializes writes, preserves exact previous raw
+bytes or absence on verified recovery, accepts only exact target readback.
+Mounted Home and Raw Progress keep existing draft/error/retry on failure;
+no layout, schema, locale or workout data changes. Five focused suites
+72/72 on the current rebased candidate; config, TypeScript, scoped lint,
+formatting and version guard passed. Local fresh online Expo check hit an
+HTTP proxy timeout; full exact online PR CI remains mandatory. The initial
+PR CI confirmed online Expo compatibility but flagged two internal storage
+diagnostics not registered in the strict copy inventory. Their exact syntax
+contexts are now classified; existing localized error UI is unchanged. Physical
+storage/theme/accessibility remains separate. #646 provisional WIP
+`8e5f2603c6e5b742cc033dd9c53137d001e7fe53` (71/71) awaits design approval.
+Agent B retains #641; #653 independent native automatic-backup byte
+verification is prepared separately (29/29 focused tests) and follows #651.
+No concurrent numbered PR; exact previous integrated
+CI required before next publication.
+
 ## 2026-12-27 — Visual-source archive verification
 
 Base `440799180ec00f6b0ea93b7ae13bdab101e9c0ac` (0.6.49), #649 merged
