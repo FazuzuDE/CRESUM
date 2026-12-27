@@ -1,5 +1,30 @@
 # CRESUM shift status
 
+## 2026-12-27 — Preserve exact accepted decimal load text in CSV
+
+Base `8d547989d88937b935648c14f2cdd446fbf002cb` (0.6.59),
+[#659 exact PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52062288118)
+13/13, merged; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52063686956)
+passed 13/13, #656 closed. All four exact PR and develop search partitions
+verified 38/38/38/36, no change in mandatory job count or source coverage.
+Observed integrated job-log span 818.484 to 716.206 seconds (12.5% shorter,
+excluding initial queue); single trial, runner variation, not a future guarantee. Lead owns [#660](https://github.com/FazuzuDE/CRESUM/issues/660),
+work/issue-660, C24-07/C20-03. Actual red on unmodified #658: exact accepted
+converted pound input stores `11.3958083034327686` kg, CRESUM CSV export and
+reimport previously returned `11.39580830343277`. Keep canonical plain decimal
+text exact in numeric cells and imported records, including drop segments.
+Preserve older exponent inputs and their bounded conversion, spreadsheet
+formula protection, file structure, source IDs, numerical preview metrics,
+other provider behavior and data schema. No visible design or localization
+change. Five local suites 20/20 (including 10k portability), exact two-test
+regression, TypeScript, scoped lint/format and full localization 4729/0 on
+prior candidate; exact rebased five suites 20/20 (26.73s), TypeScript,
+full localization 4729/0 and version guard passed. Local online dependency
+check unavailable due to execution network policy; exact GitHub online Expo
+check remains mandatory. Native device acceptance separate.
+#646 external grouping/review remains separate and awaits owner approval;
+#641 B separate. Wait exact integrated all13 before opening a numbered PR.
+
 ## 2026-12-27 — Redistribute exhaustive catalog search assertions
 
 Base `dca9ac124cf3b7756b1ea6dcb175313c3994afdc` (0.6.58),
