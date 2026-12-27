@@ -310,6 +310,7 @@ export function ExerciseLibrary({
     return (
       <ExerciseLibraryAction
         selected={selected}
+        techniqueAdd={inGuide && !selectionMode}
         toggle={selectionMode || removable}
         unavailable={unavailable}
         accessibilityHint={programOnly ? t('library.programCardio') : undefined}

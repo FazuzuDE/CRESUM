@@ -5,6 +5,8 @@ import { PlateChainSheet } from '../../components/PlateChainSheet';
 import { RawSetPlan } from '../../components/RawSetPlan';
 import { WorkoutListRow } from '../../components/WorkoutListRow';
 import { SetEntrySheet } from '../../components/SetEntrySheet';
+import { ExerciseArtwork } from '../../components/ExerciseArtwork';
+import { GymEditor } from '../../components/GymEditor';
 import { ExerciseLibrary } from '../../components/ExerciseLibrary';
 import { AppScrollView } from '../../components/AppScrollView';
 import { isPressable } from './pressable';
@@ -834,14 +836,47 @@ it('sets up and selects a gym from Profile, then displays its settings in Workou
     view.root.findByType(Dock).props.onChange('profile');
   });
   await press('Gyms');
-  await press('Add gym');
+  await act(async () =>
+    view.root
+      .findAll(isPressable)
+      .find((node: any) => node.props.accessibilityLabel === 'Add gym')
+      .props.onPress(),
+  );
   enter('Gym name', 'Downtown');
+  const tap = (name: string) =>
+    act(async () => {
+      view.root
+        .findAll(isPressable)
+        .find((node: any) => node.props.accessibilityLabel === name)
+        .props.onPress();
+    });
+  await tap('Inventory');
   await press('Barbell');
+  await tap('Exercises');
+  const tile = view.root
+    .findByType(GymEditor)
+    .findAllByType(ExerciseArtwork)[2];
+  expect(tile.props).toMatchObject({
+    startOnly: true,
+    imageKey: 'lat-pulldown-wide-pronated-bar',
+  });
+  await tap('Wide Pronated Bar Lat Pulldown');
+  enter('Step · kg', '2.5');
+  await press('Done');
+  await tap('Wide Pronated Bar Lat Pulldown');
+  enter('Step · kg', '5');
+  await press('Cancel');
   enter('Search exercise library', 'Barbell Bench Press');
-  await press('Barbell Bench Press');
+  await tap('Barbell Bench Press');
   enter('Machine settings', 'Rack 4');
-  await press('Save changes');
-  await press('Downtown');
+  await press('Done');
+  await tap('Save changes');
+  await act(async () =>
+    view.root
+      .findAll(isPressable)
+      .find((node: any) => node.props.accessibilityLabel === 'Downtown')
+      .props.onPress(),
+  );
   await act(async () => {
     view.root.findByType(Dock).props.onChange('home');
   });
@@ -857,6 +892,7 @@ it('sets up and selects a gym from Profile, then displays its settings in Workou
   expect(view.root.findByType(Workout).props.session.gym).toMatchObject({
     name: 'Downtown',
     equipment: ['barbell'],
+    weights: { 'lat-pulldown-wide-pronated-bar': { kg: 2.5 } },
     settings: { 'barbell-bench-press': 'Rack 4' },
   });
   const text = view.root

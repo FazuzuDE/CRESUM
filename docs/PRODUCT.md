@@ -1,5 +1,15 @@
 # CRESUM — Product Definition
 
+## 2026-12-27 — Profile gyms and input safety (#665)
+
+Profile and exercise equipment use the same local gyms, selected ID and order.
+Name-only edits update that field by stable ID. A gym has one optional
+group. Enter a group name, choose one already in use or clear membership.
+An empty group drops out of the filter. Presets by exercise variant and
+unit, equipment and notes survive renaming. Active workouts and history
+retain their snapshots. The grid opens gym-specific exercise settings.
+It does not add exercises to a workout. Equipment choices stay separate.
+
 ## 2026-12-27 — Exercise actions and shared gyms (#641)
 
 The exercise header opens personal notes, equipment weight settings and

@@ -13746,5 +13746,205 @@
     "context": "StringLiteral/ConditionalExpression/CallExpression/BinaryExpression/JsxExpression",
     "kind": "internal",
     "reason": "Message key selected by file state and resolved using the locale catalog."
+  },
+  {
+    "file": "components/SlideConfirm.tsx",
+    "line": 87,
+    "text": "activate",
+    "context": "StringLiteral/PropertyAssignment:name/ObjectLiteralExpression/ArrayLiteralExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "React Native accessibility activation event."
+  },
+  {
+    "file": "lib/gym-profiles.ts",
+    "line": 199,
+    "text": "NFC",
+    "context": "StringLiteral/CallExpression/PropertyAccessExpression/CallExpression/ArrowFunction",
+    "kind": "internal",
+    "reason": "Canonical Unicode normalization for user-entered gym names."
+  },
+  {
+    "file": "components/AppButton.tsx",
+    "line": 208,
+    "text": "chevron-forward",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Navigation indicator icon."
+  },
+  {
+    "file": "components/AppButton.tsx",
+    "line": 210,
+    "text": "chevron-up",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/JsxExpression/JsxAttribute:name",
+    "kind": "internal",
+    "reason": "Expanded equipment icon."
+  },
+  {
+    "file": "components/AppButton.tsx",
+    "line": 211,
+    "text": "chevron-down",
+    "context": "StringLiteral/ConditionalExpression/ConditionalExpression/JsxExpression/JsxAttribute:name",
+    "kind": "internal",
+    "reason": "Collapsed equipment icon."
+  },
+  {
+    "file": "components/GymProfilePage.tsx",
+    "line": 146,
+    "text": "text",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:presentation/JsxAttributes",
+    "kind": "internal",
+    "reason": "AppButton text presentation."
+  },
+  {
+    "file": "components/GymProfilePage.tsx",
+    "line": 146,
+    "text": "choice",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:presentation/JsxAttributes",
+    "kind": "internal",
+    "reason": "AppButton selection presentation."
+  },
+  {
+    "file": "components/GymEditor.tsx",
+    "line": 36,
+    "text": "barbell-bench-press",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAccessExpression/CallExpression/NewExpression",
+    "kind": "internal",
+    "reason": "Exercise catalog ID for initial gym grid order. Visible names use catalogLabel."
+  },
+  {
+    "file": "components/GymEditor.tsx",
+    "line": 37,
+    "text": "machine-chest-press",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAccessExpression/CallExpression/NewExpression",
+    "kind": "internal",
+    "reason": "Exercise catalog ID for initial gym grid order. Visible names use catalogLabel."
+  },
+  {
+    "file": "components/GymEditor.tsx",
+    "line": 38,
+    "text": "lat-pulldown-wide-pronated-bar",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAccessExpression/CallExpression/NewExpression",
+    "kind": "internal",
+    "reason": "Exercise catalog ID for initial gym grid order. Visible names use catalogLabel."
+  },
+  {
+    "file": "components/GymEditor.tsx",
+    "line": 39,
+    "text": "machine-shoulder-press",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAccessExpression/CallExpression/NewExpression",
+    "kind": "internal",
+    "reason": "Exercise catalog ID for initial gym grid order. Visible names use catalogLabel."
+  },
+  {
+    "file": "components/GymEditor.tsx",
+    "line": 40,
+    "text": "leg-press",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAccessExpression/CallExpression/NewExpression",
+    "kind": "internal",
+    "reason": "Exercise catalog ID for initial gym grid order. Visible names use catalogLabel."
+  },
+  {
+    "file": "components/GymEditor.tsx",
+    "line": 41,
+    "text": "leg-extension",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAccessExpression/CallExpression/NewExpression",
+    "kind": "internal",
+    "reason": "Exercise catalog ID for initial gym grid order. Visible names use catalogLabel."
+  },
+  {
+    "file": "components/GymEditor.tsx",
+    "line": 42,
+    "text": "seated-leg-curl",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAccessExpression/CallExpression/NewExpression",
+    "kind": "internal",
+    "reason": "Exercise catalog ID for initial gym grid order. Visible names use catalogLabel."
+  },
+  {
+    "file": "components/GymEditor.tsx",
+    "line": 43,
+    "text": "barbell-back-squat",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAccessExpression/CallExpression/NewExpression",
+    "kind": "internal",
+    "reason": "Exercise catalog ID for initial gym grid order. Visible names use catalogLabel."
+  },
+  {
+    "file": "components/GymEditor.tsx",
+    "line": 44,
+    "text": "dumbbell-biceps-curl",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAccessExpression/CallExpression/NewExpression",
+    "kind": "internal",
+    "reason": "Exercise catalog ID for initial gym grid order. Visible names use catalogLabel."
+  },
+  {
+    "file": "components/GymEditor.tsx",
+    "line": 45,
+    "text": "machine-high-row",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAccessExpression/CallExpression/NewExpression",
+    "kind": "internal",
+    "reason": "Exercise catalog ID for initial gym grid order. Visible names use catalogLabel."
+  },
+  {
+    "file": "components/GymEditor.tsx",
+    "line": 46,
+    "text": "incline-dumbbell-press",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAccessExpression/CallExpression/NewExpression",
+    "kind": "internal",
+    "reason": "Exercise catalog ID for initial gym grid order. Visible names use catalogLabel."
+  },
+  {
+    "file": "components/GymEditor.tsx",
+    "line": 47,
+    "text": "lying-leg-curl",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAccessExpression/CallExpression/NewExpression",
+    "kind": "internal",
+    "reason": "Exercise catalog ID for initial gym grid order. Visible names use catalogLabel."
+  },
+  {
+    "file": "components/GymEditor.tsx",
+    "line": 50,
+    "text": "exercise",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Internal tab discriminator. Labels use the locale catalog."
+  },
+  {
+    "file": "components/GymEditor.tsx",
+    "line": 50,
+    "text": "equipment",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Internal tab discriminator. Labels use the locale catalog."
+  },
+  {
+    "file": "components/GymEditor.tsx",
+    "line": 102,
+    "text": "add",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Ionicons glyph identifier for a separately labeled action."
+  },
+  {
+    "file": "components/GymEditor.tsx",
+    "line": 102,
+    "text": "close",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Ionicons glyph identifier for a separately labeled action."
+  },
+  {
+    "file": "components/GymProfilePage.tsx",
+    "line": 194,
+    "text": "ellipse-outline",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Ionicons glyph identifier for a separately labeled action."
+  },
+  {
+    "file": "components/GymProfilePage.tsx",
+    "line": 194,
+    "text": "checkmark-circle",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Ionicons glyph identifier for a separately labeled action."
   }
 ]

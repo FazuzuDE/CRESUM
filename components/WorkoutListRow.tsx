@@ -1,3 +1,4 @@
+import { SlideConfirm } from './SlideConfirm';
 import { useLayoutEffect, useMemo, useState, type ReactNode } from 'react';
 import { Animated, Pressable, View } from 'react-native';
 import { Gesture, GestureDetector } from 'react-native-gesture-handler';
@@ -17,6 +18,7 @@ type RowProps = {
   disabled: boolean;
   onPress?: () => void;
   onDelete?: () => void;
+  opensConfirmation?: boolean;
   onCopy?: () => void;
   index: number;
   canMove: (to: number) => boolean;
@@ -200,23 +202,36 @@ export function WorkoutListRow(props: RowProps) {
       </GestureDetector>
       {menu ? (
         <View style={s.actions}>
-          {actions.map((a) => (
-            <Pressable
-              accessibilityRole="button"
-              accessibilityLabel={a.label}
-              key={a.label}
-              disabled={disabled}
-              style={s.action}
-              onPress={() => {
-                setMenu(false);
-                a.run();
-              }}
-            >
-              <Text style={[s.text, a.run === onDelete && s.danger]}>
-                {a.label}
-              </Text>
-            </Pressable>
-          ))}
+          {actions.map((a) =>
+            a.run === onDelete && !props.opensConfirmation ? (
+              <View key={a.label} style={s.confirm}>
+                <SlideConfirm
+                  title={a.label}
+                  disabled={disabled}
+                  onConfirm={() => {
+                    setMenu(false);
+                    a.run();
+                  }}
+                />
+              </View>
+            ) : (
+              <Pressable
+                accessibilityRole="button"
+                accessibilityLabel={a.label}
+                key={a.label}
+                disabled={disabled}
+                style={s.action}
+                onPress={() => {
+                  setMenu(false);
+                  a.run();
+                }}
+              >
+                <Text style={[s.text, a.run === onDelete && s.danger]}>
+                  {a.label}
+                </Text>
+              </Pressable>
+            ),
+          )}
         </View>
       ) : null}
     </View>
@@ -263,6 +278,7 @@ const useStyles = createThemedStyles((c) => ({
     gap: spacing.xs,
     paddingTop: spacing.xxs,
   },
+  confirm: { width: '100%' },
   action: {
     minHeight: 44,
     justifyContent: 'center',
