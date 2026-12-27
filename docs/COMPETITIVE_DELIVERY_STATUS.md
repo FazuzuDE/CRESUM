@@ -32,8 +32,12 @@ requirements is not integration of their implementations.
   merged with exact PR 13/13; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52052030834)
   passed 13/13, #651 closed. Native automatic-backup integrity [#657](https://github.com/FazuzuDE/CRESUM/pull/657)
   merged with exact PR 13/13; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52056103634)
-  passed 13/13, #653 closed. Lead owns #655 processing-limit presentation, #656 CI search-partition improvement queued separately, and
-  #646 separate identity review awaiting approved design.
+  passed 13/13, #653 closed. Processing-limit correction [#658](https://github.com/FazuzuDE/CRESUM/pull/658)
+  merged, [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52059985480)
+  passed 13/13, #655 closed. CI search redistribution [#659](https://github.com/FazuzuDE/CRESUM/pull/659)
+  merged with exact PR 13/13; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52063686956)
+  pending at this checkpoint. Lead owns #660 exact decimal CRESUM CSV fidelity,
+  and #646 separate identity review awaiting approved design.
   Agent B owns exercise actions/feedback [#641](https://github.com/FazuzuDE/CRESUM/issues/641).
   Recheck the live queue; no concurrent versioned work. A checkpoint is not integration.
 - Then finish P0 portability/quality and the physical regression matrix.
@@ -46,17 +50,17 @@ requirements is not integration of their implementations.
 
 ## P0 — Quality and portability
 
-| ID     | Verified evidence / remaining acceptance                                                                                                                                                                                                                                                                                   |
-| ------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| C14-01 | #640 and corrective #642 merged; exact PR and develop CI 13/13. Receipt isolation and stale completion are covered. Live account/native acceptance separate.                                                                                                                                                               |
-| C18-01 | Existing mounted History/calendar/Progress tests; #645 merged with CSV, notes and backup workload/guard evidence, exact PR/develop CI 13/13. #655 distinguishes the processing ceiling from invalid data and verifies the visible error. Native performance and heavy full backup capacity remain open.                    |
-| C18-02 | #615 visual comparison tooling; #622/#632/#638 actual web captures. Comparable device action counts, time, frame rate and accessibility before/after remain open.                                                                                                                                                          |
-| C20-01 | Rest/audio contracts; #649 merged foreground rest cue ownership across tabs. Real music, Bluetooth, locked/background iOS and Android audio route and volume acceptance remain open.                                                                                                                                       |
-| C20-02 | #603/#604/#624 cover auth, offline history, chart freshness; #654 merged Home/Progress layout write/readback and recovery; exact integrated CI passed 13/13. Physical library, Live Activity and widget migration remain open.                                                                                             |
-| C22-01 | #610/#611, V11 and #649 cover gesture/entry and foreground rest cue; actual saved sound, haptic and notification behavior across relaunch, permissions, theme and update still needs device acceptance.                                                                                                                    |
-| C24-01 | Existing import/review/backup; #647 merged stale file actions and web CSV identity (34 tests, three web widths, PR/develop 13/13). #646 is separate WIP awaiting visual approval. Guided transfer and native acceptance remain.                                                                                            |
-| C26-01 | #641 reserved for technique/artwork feedback and exercise actions. Verify exact visible variant/phase, optional diagnostics, privacy and approved rendered design. Do not duplicate feedback flow.                                                                                                                         |
-| C26-02 | #635 verifies staged backup/CSV and feedback ZIP; #645 merged large-archive safe-refusal. #652 merged offline visual-source ZIP verifier; #657 merged bounded native automatic-archive UTF-8 verification, exact integrated control passed 13/13. Actual source completeness and physical native capacity remain separate. |
+| ID     | Verified evidence / remaining acceptance                                                                                                                                                                                                                                                                                                                          |
+| ------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| C14-01 | #640 and corrective #642 merged; exact PR and develop CI 13/13. Receipt isolation and stale completion are covered. Live account/native acceptance separate.                                                                                                                                                                                                      |
+| C18-01 | Existing mounted History/calendar/Progress tests; #645 merged with CSV, notes and backup workload/guard evidence, exact PR/develop CI 13/13. #658 merged distinct processing ceiling versus invalid data; exact develop CI 13/13 and Web 16/16 repeat states. Native performance and heavy full backup capacity remain open.                                      |
+| C18-02 | #615 visual comparison tooling; #622/#632/#638 actual web captures. Comparable device action counts, time, frame rate and accessibility before/after remain open.                                                                                                                                                                                                 |
+| C20-01 | Rest/audio contracts; #649 merged foreground rest cue ownership across tabs. Real music, Bluetooth, locked/background iOS and Android audio route and volume acceptance remain open.                                                                                                                                                                              |
+| C20-02 | #603/#604/#624 cover auth, offline history, chart freshness; #654 merged Home/Progress layout write/readback and recovery; exact integrated CI passed 13/13. Physical library, Live Activity and widget migration remain open.                                                                                                                                    |
+| C22-01 | #610/#611, V11 and #649 cover gesture/entry and foreground rest cue; actual saved sound, haptic and notification behavior across relaunch, permissions, theme and update still needs device acceptance.                                                                                                                                                           |
+| C24-01 | Existing import/review/backup; #647 merged stale file actions and web CSV identity (34 tests, three web widths, PR/develop 13/13). #646 is separate WIP awaiting visual approval. Guided transfer and native acceptance remain.                                                                                                                                   |
+| C26-01 | #641 reserved for technique/artwork feedback and exercise actions. Verify exact visible variant/phase, optional diagnostics, privacy and approved rendered design. Do not duplicate feedback flow.                                                                                                                                                                |
+| C26-02 | #635 verifies staged backup/CSV and feedback ZIP; #645 merged large-archive safe-refusal. #652 merged offline visual-source ZIP verifier; #657 merged bounded native automatic-archive UTF-8 verification, #658 distinct processing-limit presentation, exact integrated controls 13/13. Actual source completeness and physical native capacity remain separate. |
 
 ## P1 — Planning, precise logging and UI
 
@@ -86,17 +90,17 @@ requirements is not integration of their implementations.
 
 ## P2 — Integrations, privacy and commercial boundaries
 
-| ID     | Verified evidence / remaining acceptance                                                                                                                           |
-| ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| C18-07 | Only after private diary and privacy/device acceptance C22-06; local selectable photo widget, independent removal, separate visual acceptance.                     |
-| C20-05 | #608 readiness assessment only; actual HealthKit/Health Connect adapters and source/permission/retry status not established.                                       |
-| C20-06 | #608 documents local Health Connect rather than legacy Google Fit; separate cloud Google Health assessment, no cloud integration implied.                          |
-| C20-07 | #608/#609 backup fixture and v6 library settings; #635 verified staged files. Native fallback/restore/migration drill and beta enrollment/release remain distinct. |
-| C22-06 | Private photo diary contract; group/view/deletion behavior and privacy/device acceptance remain, no external share/upload.                                         |
-| C24-07 | Existing CSV and backup fidelity checks (#605/#609/#635); actual supported-provider fields/provenance/limitations and retry contracts remain.                      |
-| C14-05 | Existing mixed activity/cardio foundation; HYROX-style station/interval and measurement model/templates need reviewed content and UX. No affiliation claim.        |
-| C14-06 | Wearable readiness research; phone-independent capture requires Core, device, ownership, queue and reconnect acceptance, not Apple/Google store deployment.        |
-| C26-06 | Approved additive commercial principles only; no pricing, trial, billing or paywall implementation from this approval.                                             |
+| ID     | Verified evidence / remaining acceptance                                                                                                                                                                                     |
+| ------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| C18-07 | Only after private diary and privacy/device acceptance C22-06; local selectable photo widget, independent removal, separate visual acceptance.                                                                               |
+| C20-05 | #608 readiness assessment only; actual HealthKit/Health Connect adapters and source/permission/retry status not established.                                                                                                 |
+| C20-06 | #608 documents local Health Connect rather than legacy Google Fit; separate cloud Google Health assessment, no cloud integration implied.                                                                                    |
+| C20-07 | #608/#609 backup fixture and v6 library settings; #635 verified staged files. Native fallback/restore/migration drill and beta enrollment/release remain distinct.                                                           |
+| C22-06 | Private photo diary contract; group/view/deletion behavior and privacy/device acceptance remain, no external share/upload.                                                                                                   |
+| C24-07 | Existing CSV and backup fidelity checks (#605/#609/#635); #660 corrects exact decimal text fidelity for CRESUM CSV, pending integration; actual supported-provider fields/provenance/limitations and retry contracts remain. |
+| C14-05 | Existing mixed activity/cardio foundation; HYROX-style station/interval and measurement model/templates need reviewed content and UX. No affiliation claim.                                                                  |
+| C14-06 | Wearable readiness research; phone-independent capture requires Core, device, ownership, queue and reconnect acceptance, not Apple/Google store deployment.                                                                  |
+| C26-06 | Approved additive commercial principles only; no pricing, trial, billing or paywall implementation from this approval.                                                                                                       |
 
 ## P3 — Discovery
 

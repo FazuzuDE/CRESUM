@@ -5,32 +5,12 @@ import {
   isManualWorkoutExercise,
 } from '../exercise-library';
 import { searchLocalizedExercises } from '../i18n/catalog';
-import { localeRegistry, type AppLocale } from '../i18n/registry';
-import { searchAliases } from '../i18n/search/aliases';
 import { findMuscleExercises } from '../muscle-exercise-discovery';
 
 const libraryCardId = (id: string) =>
   id === 'kettlebell-goblet-squat' ? 'goblet-squat' : id;
 
-it('projects the whole catalog to browse, search and equipment filters in every app language', () => {
-  const expected = [
-    ...new Set(exerciseLibrary.map(({ id }) => libraryCardId(id))),
-  ].sort();
-  for (const locale of Object.keys(localeRegistry) as AppLocale[]) {
-    expect(
-      searchLocalizedExercises({}, locale)
-        .map(({ id }) => id)
-        .sort(),
-    ).toEqual(expected);
-    for (const exercise of exerciseLibrary) {
-      const id = libraryCardId(exercise.id);
-      const alias = searchAliases[locale].exercise[exercise.id][0];
-      expect(
-        searchLocalizedExercises({ query: alias }, locale).map((row) => row.id),
-      ).toContain(id);
-    }
-  }
-
+it('projects every declared equipment filter to the catalog', () => {
   for (const exercise of exerciseLibrary) {
     for (const equipment of exercise.equipment) {
       expect(
