@@ -17,7 +17,7 @@ import {
 
 import { useBackSwipeAction } from './BackSwipe';
 import { ScreenModal } from './ScreenModal';
-import { useState, type ReactNode } from 'react';
+import { useCallback, useRef, useState, type ReactNode } from 'react';
 import { BrandHeader } from './BrandHeader';
 import { ExerciseMuscles } from './ExerciseMuscles';
 import { ExerciseStatistics } from './ExerciseStatistics';
@@ -80,6 +80,28 @@ export function ExerciseTechnique({
   };
   useBackSwipeAction(raw ? back : undefined);
   const [action, setAction] = useState<ExerciseAction>();
+  const [reportStart, setReportStart] = useState<{
+    exerciseId: string;
+    phase: TechniquePhase;
+  }>();
+  const visibleArtwork = useRef<
+    | {
+        imageKey: string;
+        model: ReturnType<typeof useExerciseCharacter>['model'];
+        phase: TechniquePhase;
+      }
+    | undefined
+  >(undefined);
+  const onVisiblePhaseChange = useCallback(
+    (
+      imageKey: string,
+      model: ReturnType<typeof useExerciseCharacter>['model'],
+      phase: TechniquePhase | undefined,
+    ) => {
+      visibleArtwork.current = phase ? { imageKey, model, phase } : undefined;
+    },
+    [],
+  );
   const [hasNote, setHasNote] = useState(false);
   const colors = useAppColors();
   const s = useStyles();
@@ -117,6 +139,24 @@ export function ExerciseTechnique({
     setVideoSelected(false);
     setPhase(value);
   };
+  const selectAction = (next?: ExerciseAction) => {
+    if (next === 'report') {
+      const visible = visibleArtwork.current;
+      setReportStart({
+        exerciseId: exercise.id,
+        phase:
+          tab === 'Technique' &&
+          !video?.selected &&
+          !viewer &&
+          !equipmentOpen &&
+          visible?.imageKey === exercise.imageKey &&
+          visible.model === model
+            ? visible.phase
+            : phase,
+      });
+    }
+    setAction(next);
+  };
   return (
     <ScreenModal
       visible
@@ -146,7 +186,7 @@ export function ExerciseTechnique({
             }
             back={raw ? back : undefined}
             action={action}
-            select={setAction}
+            select={selectAction}
             hasNote={hasNote}
             setHasNote={setHasNote}
           />
@@ -195,7 +235,11 @@ export function ExerciseTechnique({
               action={action}
               exercise={exercise}
               name={exerciseName}
-              phase={phase}
+              phase={
+                reportStart?.exerciseId === exercise.id
+                  ? reportStart.phase
+                  : phase
+              }
               changePhase={changePhase}
               close={() => setAction(undefined)}
               onSaved={setHasNote}
@@ -272,6 +316,7 @@ export function ExerciseTechnique({
                   <TechniqueArtwork
                     imageKey={exercise.imageKey}
                     phase={phase}
+                    onVisiblePhaseChange={onVisiblePhaseChange}
                   />
                   <View style={s.expand}>
                     <Ionicons

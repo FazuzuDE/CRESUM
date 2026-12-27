@@ -1,5 +1,13 @@
 # CRESUM Decision Log
 
+## 2026-12-27 — Guided CSV transfer source chooser
+
+Owner approved the source/file chooser: Auto detection (default fast path), Hevy, Strong and CRESUM, concise source-specific instructions, prominent file action above the dock, narrow-screen scroll access without a floating cue covering the button. Preserve the existing #663 inspection/mapping/identity/confirmation/undo routes. Source choice is guidance, not a forced parser; validate actual source and require review for disagreement. Full JSON backup remains separate. No extra service, account or schema. [Hevy export instructions](https://help.hevyapp.com/hc/en-us/articles/43708290987415-Exporting-Your-Data-from-Hevy) and [Strong CSV instructions](https://help.strongapp.io/article/235-export-workout-data) verified 27 December. Private visual approval is retained outside the public repository. Implementation queued after #664.
+
+## 2026-12-27 — Artwork report target consistency (#664)
+
+Initialize illustration feedback from the successfully loaded inline artwork phase for the exact exercise and character. A requested or separately loaded full-screen phase is not proof of the committed inline display. Preserve the explicitly selected report target while its draft lives. A missing, unloaded or video state uses the explicit phase selection, not an asserted loaded frame. No visual redesign or automatic sharing.
+
 ## 2026-12-27 — CSV identity review (#646)
 
 Owner approved the four comparison states: inline mapping summary, saved and incoming facts, explicit skip/separate choice and safe skip-only for ambiguous changed grouped records. The saved workout is immutable. No inferred near-time matching, no silent overwrite, no storage write before final confirmation. Preserve the selected import subset and exact source IDs where trustworthy. [Boundary and evidence](C24_CSV_IDENTITY_REVIEW.md).
