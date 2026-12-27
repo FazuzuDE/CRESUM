@@ -44,6 +44,12 @@ export default {
   'feedback.shareWithMedia': 'Падзяліцца з укладаннямі',
   'feedback.attachmentError':
     'Не ўдалося дадаць файлы. Праверце ліміты і паспрабуйце яшчэ раз.',
+  'exerciseAction.notes': 'Нататкі',
+  'exerciseAction.weight': 'Вага',
+  'exerciseAction.report': 'Водгук',
+  'gym.new': 'Новая зала',
+  'exerciseAction.art': 'Ілюстрацыя',
+  'gym.saved': 'Захавана',
   'gym.title': 'Трэнажорныя залы',
   'gym.next': 'Зала для наступнай трэніроўкі',
   'gym.none': 'Без залы',

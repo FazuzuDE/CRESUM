@@ -43,6 +43,12 @@ export default {
   'feedback.shareWithMedia': 'Udostępnij z załącznikami',
   'feedback.attachmentError':
     'Nie udało się dodać plików. Sprawdź limity i spróbuj ponownie.',
+  'exerciseAction.notes': 'Notatki',
+  'exerciseAction.weight': 'Ciężar',
+  'exerciseAction.report': 'Zgłoś',
+  'gym.new': 'Nowa siłownia',
+  'exerciseAction.art': 'Ilustracja',
+  'gym.saved': 'Zapisano',
   'gym.title': 'Siłownie',
   'gym.next': 'Siłownia na następny trening',
   'gym.none': 'Bez siłowni',

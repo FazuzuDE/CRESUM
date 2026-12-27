@@ -43,6 +43,12 @@ export default {
   'feedback.shareWithMedia': 'Kopīgot ar pielikumiem',
   'feedback.attachmentError':
     'Failus neizdevās pievienot. Pārbaudi skaita un izmēra ierobežojumus un mēģini vēlreiz.',
+  'exerciseAction.notes': 'Piezīmes',
+  'exerciseAction.weight': 'Svars',
+  'exerciseAction.report': 'Ziņot',
+  'gym.new': 'Jauna sporta zāle',
+  'exerciseAction.art': 'Ilustrācija',
+  'gym.saved': 'Saglabāts',
   'gym.title': 'Sporta zāles',
   'gym.next': 'Sporta zāle nākamajam treniņam',
   'gym.none': 'Bez sporta zāles',

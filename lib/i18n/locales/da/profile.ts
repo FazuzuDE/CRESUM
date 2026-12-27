@@ -42,6 +42,12 @@ export default {
   'feedback.shareWithMedia': 'Del med bilag',
   'feedback.attachmentError':
     'Filerne kunne ikke tilføjes. Kontrollér grænserne, og prøv igen.',
+  'exerciseAction.notes': 'Noter',
+  'exerciseAction.weight': 'Vægt',
+  'exerciseAction.report': 'Rapportér',
+  'gym.new': 'Nyt træningscenter',
+  'exerciseAction.art': 'Illustration',
+  'gym.saved': 'Gemt',
   'gym.title': 'Træningscentre',
   'gym.next': 'Center til næste træning',
   'gym.none': 'Intet center',

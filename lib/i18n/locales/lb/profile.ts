@@ -45,6 +45,12 @@ export default {
   'feedback.shareWithMedia': 'Mat Unhäng deelen',
   'feedback.attachmentError':
     'D’Fichiere konnten net bäigesat ginn. Kontrolléiert d’Limiten a probéiert et nach eng Kéier.',
+  'exerciseAction.notes': 'Notizen',
+  'exerciseAction.weight': 'Gewiicht',
+  'exerciseAction.report': 'Mellen',
+  'gym.new': 'Neie Fitnessstudio',
+  'exerciseAction.art': 'Bild',
+  'gym.saved': 'Gespäichert',
   'gym.title': 'Fitnessstudioen',
   'gym.next': 'Fitnessstudio fir den nächsten Training',
   'gym.none': 'Kee Fitnessstudio',

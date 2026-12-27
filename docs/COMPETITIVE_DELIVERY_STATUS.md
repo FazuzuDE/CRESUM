@@ -36,8 +36,9 @@ requirements is not integration of their implementations.
   merged, [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52059985480)
   passed 13/13, #655 closed. CI search redistribution [#659](https://github.com/FazuzuDE/CRESUM/pull/659)
   merged with exact PR 13/13; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52063686956)
-  passed 13/13, #656 closed. Lead owns #660 exact decimal CRESUM CSV fidelity,
-  and #646 separate identity review awaiting approved design.
+  passed 13/13, #656 closed. Decimal CSV fidelity [#661](https://github.com/FazuzuDE/CRESUM/pull/661)
+  integrated with [13/13 checks](https://github.com/FazuzuDE/CRESUM/actions/runs/52067148272).
+  Lead owns #646 separate identity review awaiting approved design.
   Agent B owns exercise actions/feedback [#641](https://github.com/FazuzuDE/CRESUM/issues/641).
   Recheck the live queue; no concurrent versioned work. A checkpoint is not integration.
 - Then finish P0 portability/quality and the physical regression matrix.
@@ -59,7 +60,7 @@ requirements is not integration of their implementations.
 | C20-02 | #603/#604/#624 cover auth, offline history, chart freshness; #654 merged Home/Progress layout write/readback and recovery; exact integrated CI passed 13/13. Physical library, Live Activity and widget migration remain open.                                                                                                                                    |
 | C22-01 | #610/#611, V11 and #649 cover gesture/entry and foreground rest cue; actual saved sound, haptic and notification behavior across relaunch, permissions, theme and update still needs device acceptance.                                                                                                                                                           |
 | C24-01 | Existing import/review/backup; #647 merged stale file actions and web CSV identity (34 tests, three web widths, PR/develop 13/13). #646 is separate WIP awaiting visual approval. Guided transfer and native acceptance remain.                                                                                                                                   |
-| C26-01 | #641 reserved for technique/artwork feedback and exercise actions. Verify exact visible variant/phase, optional diagnostics, privacy and approved rendered design. Do not duplicate feedback flow.                                                                                                                                                                |
+| C26-01 | [#641 candidate](handoff/C26-01.md) adds inline actions, shared gyms and exact exercise feedback via the existing share flow. Pending visual, native and integration checks.                                                                                                                                                                                      |
 | C26-02 | #635 verifies staged backup/CSV and feedback ZIP; #645 merged large-archive safe-refusal. #652 merged offline visual-source ZIP verifier; #657 merged bounded native automatic-archive UTF-8 verification, #658 distinct processing-limit presentation, exact integrated controls 13/13. Actual source completeness and physical native capacity remain separate. |
 
 ## P1 — Planning, precise logging and UI

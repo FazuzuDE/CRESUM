@@ -44,6 +44,12 @@ export default {
   'feedback.shareWithMedia': 'Distribuie cu atașamente',
   'feedback.attachmentError':
     'Nu am putut adăuga fișierele. Verifică limitele și încearcă din nou.',
+  'exerciseAction.notes': 'Notițe',
+  'exerciseAction.weight': 'Greutate',
+  'exerciseAction.report': 'Raport',
+  'gym.new': 'Sală nouă',
+  'exerciseAction.art': 'Ilustrație',
+  'gym.saved': 'Salvat',
   'gym.title': 'Săli de sport',
   'gym.next': 'Sala pentru următorul antrenament',
   'gym.none': 'Nicio sală',

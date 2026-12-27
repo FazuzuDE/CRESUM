@@ -43,6 +43,12 @@ export default {
   'feedback.shareWithMedia': 'Megosztás mellékletekkel',
   'feedback.attachmentError':
     'Nem sikerült hozzáadni a fájlokat. Ellenőrizd a korlátokat, és próbáld újra.',
+  'exerciseAction.notes': 'Jegyzet',
+  'exerciseAction.weight': 'Súly',
+  'exerciseAction.report': 'Jelzés',
+  'gym.new': 'Új edzőterem',
+  'exerciseAction.art': 'Ábra',
+  'gym.saved': 'Mentve',
   'gym.title': 'Edzőtermek',
   'gym.next': 'A következő edzés helyszíne',
   'gym.none': 'Nincs kiválasztva edzőterem',

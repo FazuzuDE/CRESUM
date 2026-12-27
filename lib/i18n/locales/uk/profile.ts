@@ -42,6 +42,12 @@ export default {
   'feedback.shareWithMedia': 'Поділитися з вкладеннями',
   'feedback.attachmentError':
     'Не вдалося додати файли. Перевірте обмеження і спробуйте ще раз.',
+  'exerciseAction.notes': 'Нотатки',
+  'exerciseAction.weight': 'Вага',
+  'exerciseAction.report': 'Відгук',
+  'gym.new': 'Новий зал',
+  'exerciseAction.art': 'Ілюстрація',
+  'gym.saved': 'Збережено',
   'gym.title': 'Спортивні зали',
   'gym.next': 'Зал для наступного тренування',
   'gym.none': 'Без залу',

@@ -42,6 +42,12 @@ export default {
   'feedback.shareWithMedia': '첨부 파일과 함께 공유',
   'feedback.attachmentError':
     '파일을 추가하지 못했습니다. 제한을 확인하고 다시 시도해 주세요.',
+  'exerciseAction.notes': '메모',
+  'exerciseAction.weight': '무게',
+  'exerciseAction.report': '신고',
+  'gym.new': '새 헬스장',
+  'exerciseAction.art': '그림',
+  'gym.saved': '저장됨',
   'gym.title': '헬스장',
   'gym.next': '다음 운동에 사용할 헬스장',
   'gym.none': '헬스장 없음',

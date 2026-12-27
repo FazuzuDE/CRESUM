@@ -43,6 +43,12 @@ export default {
   'feedback.shareWithMedia': 'Goşundylar bilen paýlaş',
   'feedback.attachmentError':
     'Faýllar goşulmady. Çäkleri barlaň we gaýtadan synanyşyň.',
+  'exerciseAction.notes': 'Bellikler',
+  'exerciseAction.weight': 'Agram',
+  'exerciseAction.report': 'Habar ber',
+  'gym.new': 'Täze sport zaly',
+  'exerciseAction.art': 'Surat',
+  'gym.saved': 'Ýatda saklandy',
   'gym.title': 'Sport zallary',
   'gym.next': 'Indiki türgenleşigiň sport zaly',
   'gym.none': 'Sport zaly ýok',

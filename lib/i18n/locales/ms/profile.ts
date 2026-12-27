@@ -41,6 +41,12 @@ export default {
   'feedback.shareWithMedia': 'Kongsi dengan lampiran',
   'feedback.attachmentError':
     'Fail tidak dapat ditambah. Semak had dan cuba lagi.',
+  'exerciseAction.notes': 'Nota',
+  'exerciseAction.weight': 'Beban',
+  'exerciseAction.report': 'Lapor',
+  'gym.new': 'Gim baharu',
+  'exerciseAction.art': 'Ilustrasi',
+  'gym.saved': 'Disimpan',
   'gym.title': 'Gim',
   'gym.next': 'Gim untuk sesi latihan seterusnya',
   'gym.none': 'Tiada gim',

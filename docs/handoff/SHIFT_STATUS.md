@@ -1,5 +1,14 @@
 # CRESUM shift status
 
+## 2026-12-27 — Exercise header and gym presets
+
+Agent B (Кузьма) · [#641](https://github.com/FazuzuDE/CRESUM/issues/641) ·
+work/issue-641 · [scope and checks](C26-01.md). Refreshed on develop
+88b4b8af5a2b01dfcb7ba77ba396d9a2ece1a9cd after #661, all 13 integrated
+checks passed. Confirm generated version, fresh parallel CI, Russian Raw
+visual review and exact-head Lead approval before integration. No change to
+workflows or production services.
+
 ## 2026-12-27 — Preserve exact accepted decimal load text in CSV
 
 Base `8d547989d88937b935648c14f2cdd446fbf002cb` (0.6.59),

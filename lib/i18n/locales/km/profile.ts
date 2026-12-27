@@ -39,6 +39,12 @@ export default {
   'feedback.shareWithMedia': 'ចែករំលែកជាមួយឯកសារភ្ជាប់',
   'feedback.attachmentError':
     'មិនអាចបន្ថែមឯកសារបានទេ។ សូមពិនិត្យដែនកំណត់ រួចព្យាយាមម្តងទៀត។',
+  'exerciseAction.notes': 'កំណត់ត្រា',
+  'exerciseAction.weight': 'ទម្ងន់',
+  'exerciseAction.report': 'រាយការណ៍',
+  'gym.new': 'ក្លឹបហាត់ប្រាណថ្មី',
+  'exerciseAction.art': 'រូបភាព',
+  'gym.saved': 'បានរក្សាទុក',
   'gym.title': 'កន្លែងហាត់ប្រាណ',
   'gym.next': 'កន្លែងសម្រាប់វគ្គហាត់បន្ទាប់',
   'gym.none': 'គ្មានកន្លែងហាត់ប្រាណ',

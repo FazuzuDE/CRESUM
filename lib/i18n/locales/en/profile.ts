@@ -41,6 +41,12 @@ export default {
   'feedback.shareWithMedia': 'Share with attachments',
   'feedback.attachmentError':
     'Could not add the files. Check the limits and try again.',
+  'exerciseAction.notes': 'Notes',
+  'exerciseAction.weight': 'Weight',
+  'exerciseAction.report': 'Report',
+  'gym.new': 'New gym',
+  'exerciseAction.art': 'Artwork',
+  'gym.saved': 'Saved',
   'gym.title': 'Gyms',
   'gym.next': 'Gym for the next workout',
   'gym.none': 'No gym',

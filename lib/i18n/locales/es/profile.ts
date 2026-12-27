@@ -44,6 +44,12 @@ export default {
   'feedback.shareWithMedia': 'Compartir con archivos adjuntos',
   'feedback.attachmentError':
     'No se pudieron añadir los archivos. Comprueba los límites y vuelve a intentarlo.',
+  'exerciseAction.notes': 'Notas',
+  'exerciseAction.weight': 'Peso',
+  'exerciseAction.report': 'Avisar',
+  'gym.new': 'Nuevo gimnasio',
+  'exerciseAction.art': 'Ilustración',
+  'gym.saved': 'Guardado',
   'gym.title': 'Gimnasios',
   'gym.next': 'Gimnasio para el próximo entrenamiento',
   'gym.none': 'Sin gimnasio',

@@ -6,11 +6,7 @@ import {
   projectProgramExerciseOrder,
   type WorkoutOrderMove,
 } from './training-programs/exercise-order';
-import {
-  isGymProfiles,
-  type GymProfile,
-  type GymProfiles,
-} from './gym-profiles';
+import { editGyms, type GymChange } from './gym-profiles';
 import {
   createWorkoutSnapshotId,
   csvSourceWorkoutId,
@@ -624,33 +620,15 @@ export class WorkoutStore {
     }
   }
 
-  async changeGyms(
-    change:
-      | { select: string | undefined }
-      | { save: Omit<GymProfile, 'id'>; id?: string }
-      | { remove: string },
-  ) {
+  async changeGyms(change: GymChange) {
     const { data, ready, busy } = this.snapshot;
     if (!ready || busy || this.pendingSetData) return false;
-    const current: GymProfiles = data.gyms ?? { profiles: [] };
-    let { profiles, selectedId } = current;
-    if ('select' in change) {
-      selectedId = change.select;
-    } else if ('remove' in change) {
-      profiles = profiles.filter(({ id }) => id !== change.remove);
-      if (selectedId === change.remove) selectedId = undefined;
-    } else {
-      const id = change.id ?? createWorkoutSnapshotId();
-      const gym: GymProfile = { ...change.save, id };
-      if (change.id && !profiles.some((profile) => profile.id === id))
-        return false;
-      profiles = change.id
-        ? profiles.map((profile) => (profile.id === id ? gym : profile))
-        : [...profiles, gym];
-    }
-
-    const gyms = { profiles, selectedId };
-    if (!isGymProfiles(gyms)) return false;
+    const gyms = editGyms(
+      data.gyms ?? { profiles: [] },
+      change,
+      createWorkoutSnapshotId,
+    );
+    if (!gyms) return false;
     ++this.revision;
     this.publish({ busy: true });
     try {

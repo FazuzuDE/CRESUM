@@ -42,6 +42,12 @@ export default {
   'feedback.shareWithMedia': 'Подели с прилозима',
   'feedback.attachmentError':
     'Датотеке нису додате. Провери ограничења и пробај поново.',
+  'exerciseAction.notes': 'Белешке',
+  'exerciseAction.weight': 'Тежина',
+  'exerciseAction.report': 'Пријави',
+  'gym.new': 'Нова теретана',
+  'exerciseAction.art': 'Илустрација',
+  'gym.saved': 'Сачувано',
   'gym.title': 'Теретане',
   'gym.next': 'Теретана за следећи тренинг',
   'gym.none': 'Без теретане',

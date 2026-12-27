@@ -40,6 +40,12 @@ export default {
   'feedback.shareWithMedia': 'Chia sẻ kèm tệp đính kèm',
   'feedback.attachmentError':
     'Không thể thêm tệp. Hãy kiểm tra giới hạn và thử lại.',
+  'exerciseAction.notes': 'Ghi chú',
+  'exerciseAction.weight': 'Tạ',
+  'exerciseAction.report': 'Báo lỗi',
+  'gym.new': 'Phòng tập mới',
+  'exerciseAction.art': 'Hình minh họa',
+  'gym.saved': 'Đã lưu',
   'gym.title': 'Phòng tập',
   'gym.next': 'Phòng tập cho buổi tập tiếp theo',
   'gym.none': 'Không chọn phòng tập',

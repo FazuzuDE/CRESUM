@@ -43,6 +43,12 @@ export default {
   'feedback.shareWithMedia': 'Del med vedlegg',
   'feedback.attachmentError':
     'Kunne ikke legge til filene. Sjekk grensene og prøv igjen.',
+  'exerciseAction.notes': 'Notater',
+  'exerciseAction.weight': 'Vekt',
+  'exerciseAction.report': 'Rapporter',
+  'gym.new': 'Nytt treningssenter',
+  'exerciseAction.art': 'Illustrasjon',
+  'gym.saved': 'Lagret',
   'gym.title': 'Treningssentre',
   'gym.next': 'Senter for neste økt',
   'gym.none': 'Ingen senter',

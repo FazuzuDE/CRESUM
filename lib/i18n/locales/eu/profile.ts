@@ -45,6 +45,12 @@ export default {
   'feedback.shareWithMedia': 'Partekatu eranskinekin',
   'feedback.attachmentError':
     'Ezin izan dira fitxategiak gehitu. Egiaztatu mugak eta saiatu berriro.',
+  'exerciseAction.notes': 'Oharrak',
+  'exerciseAction.weight': 'Pisua',
+  'exerciseAction.report': 'Jakinarazi',
+  'gym.new': 'Gimnasio berria',
+  'exerciseAction.art': 'Irudia',
+  'gym.saved': 'Gordeta',
   'gym.title': 'Gimnasioak',
   'gym.next': 'Hurrengo entrenamendurako gimnasioa',
   'gym.none': 'Gimnasiorik ez',

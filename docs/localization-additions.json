@@ -13250,5 +13250,245 @@
     "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
     "kind": "diagnostic",
     "reason": "Typed AppError backup_processing_limit is presented by presentAppError with the localized error.backupProcessingLimit catalog key; raw diagnostic is not rendered."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 56,
+    "text": "bodyweight",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAccessExpression/CallExpression/PrefixUnaryExpression",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 57,
+    "text": "bench",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAccessExpression/CallExpression/PrefixUnaryExpression",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 58,
+    "text": "step-platform",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAccessExpression/CallExpression/PrefixUnaryExpression",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 59,
+    "text": "glute-ham-developer",
+    "context": "StringLiteral/ArrayLiteralExpression/PropertyAccessExpression/CallExpression/PrefixUnaryExpression",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 63,
+    "text": "notes",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 63,
+    "text": "weight",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 63,
+    "text": "report",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 64,
+    "text": "notes",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 64,
+    "text": "report",
+    "context": "StringLiteral/ArrayLiteralExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 199,
+    "text": "START",
+    "context": "StringLiteral/BinaryExpression/ConditionalExpression/CallExpression/PrefixUnaryExpression",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 199,
+    "text": "start",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/PrefixUnaryExpression/PrefixUnaryExpression",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 199,
+    "text": "finish",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/PrefixUnaryExpression/PrefixUnaryExpression",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 207,
+    "text": "START",
+    "context": "StringLiteral/BinaryExpression/ConditionalExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 212,
+    "text": "character.male",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ArrayLiteralExpression/ConditionalExpression",
+    "kind": "internal",
+    "reason": "Exercise action message key resolved through the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 212,
+    "text": "character.female",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ArrayLiteralExpression/ConditionalExpression",
+    "kind": "internal",
+    "reason": "Exercise action message key resolved through the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 241,
+    "text": "START",
+    "context": "StringLiteral/PropertyAssignment:value/ObjectLiteralExpression/ArrayLiteralExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 242,
+    "text": "FINISH",
+    "context": "StringLiteral/PropertyAssignment:value/ObjectLiteralExpression/ArrayLiteralExpression/JsxExpression",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 249,
+    "text": "setup",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 249,
+    "text": "movement",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 249,
+    "text": "checks",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseActions.tsx",
+    "line": 249,
+    "text": "mistakes",
+    "context": "StringLiteral/ArrayLiteralExpression/AsExpression/ParenthesizedExpression/PropertyAccessExpression",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseGym.tsx",
+    "line": 177,
+    "text": "yes",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:importantForAccessibility/JsxAttributes",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseGym.tsx",
+    "line": 177,
+    "text": "no-hide-descendants",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:importantForAccessibility/JsxAttributes",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseGym.tsx",
+    "line": 309,
+    "text": "chevron-up",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseGym.tsx",
+    "line": 309,
+    "text": "chevron-down",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseGym.tsx",
+    "line": 503,
+    "text": "marks",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseGym.tsx",
+    "line": 503,
+    "text": "step",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/ExerciseTechnique.tsx",
+    "line": 77,
+    "text": "technique.closeDetails",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/PropertyAssignment:accessibilityLabel/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Exercise action message key resolved through the locale catalog."
+  },
+  {
+    "file": "components/ExerciseTechnique.tsx",
+    "line": 77,
+    "text": "technique.close",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/PropertyAssignment:accessibilityLabel/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Exercise action message key resolved through the locale catalog."
+  },
+  {
+    "file": "components/ExerciseTechnique.tsx",
+    "line": 143,
+    "text": "Technique",
+    "context": "StringLiteral/BinaryExpression/ConditionalExpression/JsxExpression/JsxAttribute:title",
+    "kind": "internal",
+    "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
   }
 ]

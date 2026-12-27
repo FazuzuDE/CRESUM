@@ -1,3 +1,7 @@
+import { validChain, maxLevel } from './plate-ranges';
+import { plateWeights, type PlateSetup } from './plate-calculator';
+import type { WeightStep } from './plate-chain';
+import type { WeightUnit } from './weight-units';
 import { equipmentTaxonomy, type EquipmentId } from './exercise-taxonomy';
 
 export type GymProfile = {
@@ -5,6 +9,7 @@ export type GymProfile = {
   name: string;
   equipment: EquipmentId[];
   settings: Record<string, string>;
+  weights?: Record<string, Partial<Record<WeightUnit, GymWeight>>>;
 };
 
 export type GymProfiles = {
@@ -34,6 +39,18 @@ export function isGymProfile(value: unknown): value is GymProfile {
       (id) => typeof id === 'string' && equipmentIds.has(id),
     ) &&
     new Set(value.equipment).size === value.equipment.length &&
+    (value.weights === undefined ||
+      (record(value.weights) &&
+        Object.entries(value.weights).every(
+          ([key, units]) =>
+            textWithin(key, 160) &&
+            record(units) &&
+            Object.entries(units).every(
+              ([unit, setting]) =>
+                (unit === 'kg' || unit === 'lb') &&
+                validGymWeight(setting, unit),
+            ),
+        ))) &&
     record(value.settings) &&
     Object.entries(value.settings).every(
       ([id, note]) => textWithin(id, 160) && textWithin(note, gymSettingLimit),
@@ -60,4 +77,127 @@ export function gymSetting(
   return gym && Object.hasOwn(gym.settings, exerciseId)
     ? gym.settings[exerciseId]
     : undefined;
+}
+
+export type GymWeight = WeightStep | PlateSetup;
+export type GymChange =
+  | { select: string | undefined }
+  | { save: Omit<GymProfile, 'id' | 'weights'>; id?: string }
+  | { remove: string }
+  | { create: string }
+  | { move: string; to: number }
+  | {
+      weight: {
+        id: string;
+        exerciseId: string;
+        unit: WeightUnit;
+        value: GymWeight;
+      };
+    };
+
+function validGymWeight(value: unknown, unit: WeightUnit) {
+  if (typeof value === 'number')
+    return (
+      Number.isFinite(value) &&
+      value >= 0.01 &&
+      value <= maxLevel / 100 &&
+      Math.round(value * 100) / 100 === value
+    );
+  if (Array.isArray(value)) return validChain(value);
+  return (
+    record(value) &&
+    typeof value.bar === 'string' &&
+    /^\d{1,3}(?:\.\d{1,2})?$/.test(value.bar) &&
+    Number(value.bar) > 0 &&
+    Array.isArray(value.pairs) &&
+    value.pairs.length === plateWeights[unit].length &&
+    value.pairs.every((v) => typeof v === 'string' && /^\d{0,2}$/.test(v))
+  );
+}
+
+export function gymWeight(
+  gym: GymProfile | undefined,
+  id: string,
+  unit: WeightUnit,
+) {
+  return gym?.weights && Object.hasOwn(gym.weights, id)
+    ? gym.weights[id][unit]
+    : undefined;
+}
+export function gymStep(
+  gym: GymProfile | undefined,
+  id: string,
+  unit: WeightUnit,
+): WeightStep | undefined {
+  const w = gymWeight(gym, id, unit);
+  return w !== undefined && typeof w === 'object' && 'bar' in w ? undefined : w;
+}
+export function gymPlates(
+  gym: GymProfile | undefined,
+  id: string,
+  unit: WeightUnit,
+) {
+  const w = gymWeight(gym, id, unit);
+  return w !== undefined && typeof w === 'object' && 'bar' in w ? w : undefined;
+}
+
+// Merge into the latest verified profile, never a captured workout or a stale form.
+export function editGyms(
+  current: GymProfiles,
+  change: GymChange,
+  newId: () => string,
+): GymProfiles | undefined {
+  let { profiles, selectedId } = current;
+  if ('select' in change) selectedId = change.select;
+  else if ('remove' in change) {
+    profiles = profiles.filter((g) => g.id !== change.remove);
+    if (selectedId === change.remove) selectedId = undefined;
+  } else if ('move' in change) {
+    const index = profiles.findIndex((g) => g.id === change.move);
+    if (
+      index < 0 ||
+      !Number.isInteger(change.to) ||
+      change.to < 0 ||
+      change.to >= profiles.length
+    )
+      return;
+    profiles = [...profiles];
+    profiles.splice(change.to, 0, ...profiles.splice(index, 1));
+  } else if ('weight' in change) {
+    const { id, exerciseId, unit, value } = change.weight;
+    if (!profiles.some((g) => g.id === id) || !validGymWeight(value, unit))
+      return;
+    profiles = profiles.map((g) =>
+      g.id !== id
+        ? g
+        : {
+            ...g,
+            weights: {
+              ...g.weights,
+              [exerciseId]: { ...g.weights?.[exerciseId], [unit]: value },
+            },
+          },
+    );
+  } else if ('create' in change) {
+    const name = change.create.trim();
+    if (
+      !name ||
+      profiles.some((g) => g.name.trim().toLowerCase() === name.toLowerCase())
+    )
+      return;
+    selectedId = newId();
+    profiles = [
+      ...profiles,
+      { id: selectedId, name, equipment: [], settings: {} },
+    ];
+  } else {
+    const id = change.id ?? newId();
+    if (change.id && !profiles.some((g) => g.id === id)) return;
+    const gym = { ...change.save, id };
+    profiles = change.id
+      ? profiles.map((g) => (g.id === id ? { ...g, ...gym } : g))
+      : [...profiles, gym];
+  }
+  const gyms = { profiles, selectedId };
+  return isGymProfiles(gyms) ? gyms : undefined;
 }

@@ -44,6 +44,12 @@ export default {
   'feedback.shareWithMedia': 'დანართებით გაზიარება',
   'feedback.attachmentError':
     'ფაილები ვერ დაემატა. შეამოწმეთ შეზღუდვები და სცადეთ ხელახლა.',
+  'exerciseAction.notes': 'ჩანაწერი',
+  'exerciseAction.weight': 'წონა',
+  'exerciseAction.report': 'ცნობება',
+  'gym.new': 'ახალი დარბაზი',
+  'exerciseAction.art': 'ილუსტრაცია',
+  'gym.saved': 'შენახულია',
   'gym.title': 'დარბაზები',
   'gym.next': 'დარბაზი შემდეგი ვარჯიშისთვის',
   'gym.none': 'დარბაზის გარეშე',

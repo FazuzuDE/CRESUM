@@ -46,6 +46,12 @@ export default {
   'feedback.shareWithMedia': 'Biriktirmalar bilan ulashish',
   'feedback.attachmentError':
     'Fayllarni qoʻshib boʻlmadi. Cheklovlarni tekshirib, qayta urinib koʻring.',
+  'exerciseAction.notes': 'Qaydlar',
+  'exerciseAction.weight': 'Vazn',
+  'exerciseAction.report': 'Xabar',
+  'gym.new': 'Yangi zal',
+  'exerciseAction.art': 'Rasm',
+  'gym.saved': 'Saqlandi',
   'gym.title': 'Sport zallari',
   'gym.next': 'Keyingi mashgʻulot uchun zal',
   'gym.none': 'Zal tanlanmagan',

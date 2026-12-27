@@ -41,6 +41,12 @@ export default {
   'feedback.shareWithMedia': 'संलग्न फाइलसह शेअर करा',
   'feedback.attachmentError':
     'फाइल जोडता आल्या नाहीत. मर्यादा तपासून पुन्हा प्रयत्न करा.',
+  'exerciseAction.notes': 'नोंदी',
+  'exerciseAction.weight': 'वजन',
+  'exerciseAction.report': 'अहवाल',
+  'gym.new': 'नवीन जिम',
+  'exerciseAction.art': 'चित्र',
+  'gym.saved': 'जतन केले',
   'gym.title': 'व्यायामशाळा',
   'gym.next': 'पुढील व्यायामासाठी व्यायामशाळा',
   'gym.none': 'व्यायामशाळा नाही',

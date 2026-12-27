@@ -43,6 +43,12 @@ export default {
   'feedback.shareWithMedia': 'Rhannu gydag atodiadau',
   'feedback.attachmentError':
     "Methu ychwanegu'r ffeiliau. Gwiriwch y terfynau a cheisiwch eto.",
+  'exerciseAction.notes': 'Nodiadau',
+  'exerciseAction.weight': 'Pwysau',
+  'exerciseAction.report': 'Adrodd',
+  'gym.new': 'Campfa newydd',
+  'exerciseAction.art': 'Darlun',
+  'gym.saved': 'Cadwyd',
   'gym.title': 'Campfeydd',
   'gym.next': 'Campfa ar gyfer yr ymarfer nesaf',
   'gym.none': 'Dim campfa',

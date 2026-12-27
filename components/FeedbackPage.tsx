@@ -20,8 +20,10 @@ import {
 export function FeedbackPage({
   version,
   onBack,
+  context,
 }: {
   version?: string;
+  context?: string;
   onBack: () => void;
 }) {
   const { t } = useLocalization();
@@ -83,7 +85,7 @@ export function FeedbackPage({
   }
 
   async function share() {
-    const body = message.trim();
+    const body = [context, message.trim()].filter(Boolean).join('\n\n');
     if ((!body && !attachments.length) || pending.current) return;
     pending.current = true;
     setBusy(true);
@@ -102,16 +104,17 @@ export function FeedbackPage({
       setBusy(false);
     }
   }
-  return (
-    <AppScrollView
-      branded
-      dockAware
-      contentContainerStyle={s.page}
-      back={{ accessibilityLabel: t('profile.back'), onPress: onBack }}
-    >
-      <Text accessibilityRole="header" style={s.title}>
-        {t('feedback.title')}
-      </Text>
+  const form = (
+    <>
+      {context ? (
+        <Text selectable style={s.label}>
+          {context}
+        </Text>
+      ) : (
+        <Text accessibilityRole="header" style={s.title}>
+          {t('feedback.title')}
+        </Text>
+      )}
       <GlassCard style={s.card}>
         <Text style={s.label}>{t('feedback.prompt')}</Text>
         <LocalizedTextInput
@@ -178,12 +181,24 @@ export function FeedbackPage({
         </Text>
       )}
       <AppButton
-        disabled={busy || (!message.trim() && !attachments.length)}
+        disabled={busy || (!context && !message.trim() && !attachments.length)}
         title={t(
           attachments.length ? 'feedback.shareWithMedia' : 'feedback.share',
         )}
         onPress={() => void share()}
       />
+    </>
+  );
+  return context ? (
+    form
+  ) : (
+    <AppScrollView
+      branded
+      dockAware
+      contentContainerStyle={s.page}
+      back={{ accessibilityLabel: t('profile.back'), onPress: onBack }}
+    >
+      {form}
     </AppScrollView>
   );
 }

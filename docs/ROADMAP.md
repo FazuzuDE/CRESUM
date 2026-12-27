@@ -1,5 +1,12 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-27 — C26-01 exercise actions
+
+[Issue #641](https://github.com/FazuzuDE/CRESUM/issues/641) covers approved
+header option 1, exercise feedback and per-gym equipment presets. Candidate
+on work/issue-641, awaiting visual and native review. Refreshed through #661.
+C22-02 still awaits separate design approval.
+
 ## Competitive delivery checkpoint — 2026-12-27
 
 See the [delivery index](COMPETITIVE_DELIVERY_STATUS.md) for all 43 accepted

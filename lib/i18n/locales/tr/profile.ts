@@ -43,6 +43,12 @@ export default {
   'feedback.shareWithMedia': 'Eklerle paylaş',
   'feedback.attachmentError':
     'Dosyalar eklenemedi. Sınırları kontrol edip tekrar dene.',
+  'exerciseAction.notes': 'Notlar',
+  'exerciseAction.weight': 'Ağırlık',
+  'exerciseAction.report': 'Bildir',
+  'gym.new': 'Yeni spor salonu',
+  'exerciseAction.art': 'Görsel',
+  'gym.saved': 'Kaydedildi',
   'gym.title': 'Spor salonları',
   'gym.next': 'Sonraki antrenman için salon',
   'gym.none': 'Salon yok',

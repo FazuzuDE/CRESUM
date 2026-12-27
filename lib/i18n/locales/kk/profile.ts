@@ -44,6 +44,12 @@ export default {
   'feedback.shareWithMedia': 'Тіркемелермен бірге бөлісу',
   'feedback.attachmentError':
     'Файлдарды қосу мүмкін болмады. Шектеулерді тексеріп, қайталап көріңіз.',
+  'exerciseAction.notes': 'Жазбалар',
+  'exerciseAction.weight': 'Салмақ',
+  'exerciseAction.report': 'Хабарлау',
+  'gym.new': 'Жаңа зал',
+  'exerciseAction.art': 'Сурет',
+  'gym.saved': 'Сақталды',
   'gym.title': 'Жаттығу залдары',
   'gym.next': 'Келесі жаттығуға арналған зал',
   'gym.none': 'Зал таңдалмаған',
