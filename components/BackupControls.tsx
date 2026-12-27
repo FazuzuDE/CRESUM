@@ -37,6 +37,7 @@ export function BackupControls({
       const text = await pickBackupFile();
       if (text !== null) setBackup(await parseLocalBackup(text));
     } catch (problem) {
+      setBackup(undefined);
       setError({ problem });
     } finally {
       pickingRef.current = false;
@@ -94,7 +95,7 @@ export function BackupControls({
         cancelLabel={t('backup.keep')}
         destructive
         onConfirm={() => {
-          if (backup && !disabled && !hasActiveWorkout) {
+          if (backup && !disabled && !pickingRef.current && !hasActiveWorkout) {
             const selected = backup;
             setBackup(undefined);
             onRestore(selected);

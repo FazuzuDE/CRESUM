@@ -7,6 +7,7 @@ import { isPressable } from './pressable';
 import { pickBackupFile } from '../backup-files';
 import { pickWorkoutCsv } from '../workout-csv-file';
 import { createLocalBackup } from '../local-backup';
+import { exportWorkoutHistoryCsv } from '../workout-csv-export';
 import { emptyWorkoutState, STATE_KEY } from '../workout-repository';
 import { startWorkout, finishWorkout } from '../workout-engine';
 import { defaultTemplates, exerciseLibrary } from '../workout-catalog';
@@ -386,4 +387,282 @@ it('explains why a legacy CSV batch cannot be verified without offering deletion
   expect(onPrepare).not.toHaveBeenCalled();
   expect(onUndo).not.toHaveBeenCalled();
   act(() => view.unmount());
+});
+
+it('invalidates an old CSV preview after a failed replacement but not cancellation', async () => {
+  const csv = (name: string, workout: string) => ({
+    name,
+    text: [
+      'Date,Workout Name,Exercise Name,Set Order,Weight,Reps',
+      '2026-07-15 09:52:00,' + workout + ',Custom row,1,25,8',
+    ].join('\n'),
+  });
+  const pick = jest.mocked(pickWorkoutCsv);
+  pick
+    .mockResolvedValueOnce(csv('first.csv', 'First workout'))
+    .mockResolvedValueOnce(null)
+    .mockResolvedValueOnce({ name: 'invalid.csv', text: 'not,a,workout' })
+    .mockResolvedValueOnce(csv('second.csv', 'Second workout'))
+    .mockRejectedValueOnce(new Error('read failed'))
+    .mockResolvedValueOnce(csv('third.csv', 'Third workout'));
+  const onCsvImport = jest.fn(async () => ({ added: 1, duplicates: 0 }));
+  let view: any;
+  await act(async () => {
+    view = create(
+      <ProfileSettings
+        templates={[...defaultTemplates]}
+        busy={false}
+        createTemplate={jest.fn()}
+        updateTemplate={jest.fn()}
+        deleteTemplate={jest.fn()}
+        backup={{
+          disabled: false,
+          hasActiveWorkout: false,
+          onExport: jest.fn(),
+          onRestore: jest.fn(),
+          onCsvImport,
+        }}
+      />,
+    );
+  });
+  try {
+    act(() => button(view, 'Backup & restore').props.onPress());
+    act(() => button(view, 'CSV preview').props.onPress());
+    await act(async () =>
+      button(view, 'Choose a CRESUM, Hevy or Strong CSV').props.onPress(),
+    );
+    expect(text(view)).toContain('first.csv');
+    await act(async () => button(view, 'Choose another file').props.onPress());
+    expect(text(view)).toContain('first.csv');
+    expect(button(view, 'Match exercises')).toBeDefined();
+    await act(async () => button(view, 'Choose another file').props.onPress());
+    expect(text(view)).toContain(
+      'Choose a workout CSV exported from CRESUM, Hevy or Strong.',
+    );
+    expect(text(view)).not.toContain('first.csv');
+    expect(button(view, 'Match exercises')).toBeUndefined();
+    expect(onCsvImport).not.toHaveBeenCalled();
+    await act(async () =>
+      button(view, 'Choose a CRESUM, Hevy or Strong CSV').props.onPress(),
+    );
+    expect(text(view)).toContain('second.csv');
+    expect(button(view, 'Second workout')).toBeDefined();
+    expect(button(view, 'First workout')).toBeUndefined();
+    await act(async () => button(view, 'Choose another file').props.onPress());
+    expect(text(view)).not.toContain('second.csv');
+    expect(button(view, 'Match exercises')).toBeUndefined();
+    await act(async () =>
+      button(view, 'Choose a CRESUM, Hevy or Strong CSV').props.onPress(),
+    );
+    expect(text(view)).toContain('third.csv');
+    expect(button(view, 'Second workout')).toBeUndefined();
+    expect(onCsvImport).not.toHaveBeenCalled();
+  } finally {
+    act(() => view.unmount());
+  }
+});
+
+it('invalidates an old JSON import preview when replacement validation fails', async () => {
+  const a = make();
+  const raw = await createLocalBackup(
+    {
+      getItem: async (k) =>
+        k === STATE_KEY
+          ? JSON.stringify({ ...emptyWorkoutState(), history: [a] })
+          : null,
+      setItem: async () => {},
+      removeItem: async () => {},
+    },
+    1000,
+  );
+  const pick = jest.mocked(pickBackupFile);
+  pick
+    .mockResolvedValueOnce(raw)
+    .mockResolvedValueOnce(null)
+    .mockResolvedValueOnce('{invalid')
+    .mockResolvedValueOnce(raw)
+    .mockRejectedValueOnce(new Error('read failed'))
+    .mockResolvedValueOnce(raw);
+  const onImport = jest.fn(),
+    onRestore = jest.fn();
+  let view: any;
+  act(() => {
+    view = create(
+      <ProfileSettings
+        templates={[...defaultTemplates]}
+        busy={false}
+        createTemplate={jest.fn()}
+        updateTemplate={jest.fn()}
+        deleteTemplate={jest.fn()}
+        backup={{
+          disabled: false,
+          hasActiveWorkout: false,
+          onExport: jest.fn(),
+          onRestore,
+          onImport,
+        }}
+      />,
+    );
+  });
+  try {
+    act(() => button(view, 'Backup & restore').props.onPress());
+    await act(async () => button(view, 'Import history').props.onPress());
+    expect(button(view, 'Import 1 workout')).toBeDefined();
+    await act(async () => button(view, 'Choose another file').props.onPress());
+    expect(button(view, 'Import 1 workout')).toBeDefined();
+    await act(async () => button(view, 'Choose another file').props.onPress());
+    expect(text(view)).toContain('not a valid CRESUM backup');
+    expect(button(view, 'Import 1 workout')).toBeUndefined();
+    expect(onImport).not.toHaveBeenCalled();
+    expect(onRestore).not.toHaveBeenCalled();
+    await act(async () => button(view, 'Import history').props.onPress());
+    expect(button(view, 'Import 1 workout')).toBeDefined();
+    await act(async () => button(view, 'Choose another file').props.onPress());
+    expect(button(view, 'Import 1 workout')).toBeUndefined();
+    expect(onImport).not.toHaveBeenCalled();
+    await act(async () => button(view, 'Import history').props.onPress());
+    expect(button(view, 'Import 1 workout')).toBeDefined();
+    act(() => button(view, 'Import 1 workout').props.onPress());
+    expect(onImport).toHaveBeenCalledTimes(1);
+    expect(onRestore).not.toHaveBeenCalled();
+  } finally {
+    act(() => view.unmount());
+  }
+});
+
+it('reports actual imported counts and the skipped rows from the confirmed CSV attempt', async () => {
+  const onCsvImport = jest.fn(async () => ({ added: 0, duplicates: 1 }));
+  jest.mocked(pickWorkoutCsv).mockResolvedValueOnce({
+    name: 'strong.csv',
+    text: [
+      'Date,Workout Name,Exercise Name,Set Order,Weight,Reps',
+      '2026-07-15 09:52:00,Upper,Bench Press (Barbell),1,25,8',
+      '2026-07-15 09:52:00,Upper,Bench Press (Barbell),2,invalid,8',
+    ].join('\n'),
+  });
+  let view: any;
+  await act(async () => {
+    view = create(
+      <ProfileSettings
+        templates={[...defaultTemplates]}
+        busy={false}
+        createTemplate={jest.fn()}
+        updateTemplate={jest.fn()}
+        deleteTemplate={jest.fn()}
+        backup={{
+          disabled: false,
+          hasActiveWorkout: false,
+          onExport: jest.fn(),
+          onRestore: jest.fn(),
+          onCsvImport,
+        }}
+      />,
+    );
+  });
+  try {
+    act(() => button(view, 'Backup & restore').props.onPress());
+    act(() => button(view, 'CSV preview').props.onPress());
+    await act(async () =>
+      button(view, 'Choose a CRESUM, Hevy or Strong CSV').props.onPress(),
+    );
+    act(() => button(view, 'Match exercises').props.onPress());
+    act(() => button(view, 'kg').props.onPress());
+    act(() => button(view, 'Import 1 workout').props.onPress());
+    const confirmation = view.root
+      .findAllByType(Confirmation)
+      .find((node: any) => node.props.visible);
+    expect(confirmation.props.message).toContain('Rows skipped · 1');
+    expect(onCsvImport).not.toHaveBeenCalled();
+    await act(async () => confirmation.props.onConfirm());
+    expect(onCsvImport).toHaveBeenCalledTimes(1);
+    const report = view.root
+      .findAll((node: any) => node.props.accessibilityLiveRegion === 'polite')
+      .find((node: any) =>
+        node
+          .findAllByType(Text)
+          .some((n: any) =>
+            String(n.props.children).includes('0 workouts imported'),
+          ),
+      );
+    expect(report).toBeDefined();
+    const lines = report
+      .findAllByType(Text)
+      .map((n: any) => [n.props.children].flat().join(''))
+      .join(' ');
+    expect(lines).toContain('0 workouts imported');
+    expect(lines).toMatch(/Possible duplicates\s*·\s*1/);
+    expect(lines).toMatch(/Rows skipped\s*·\s*1/);
+    onCsvImport.mockRejectedValueOnce(new Error('interrupted'));
+    act(() => button(view, 'Import 1 workout').props.onPress());
+    const next = view.root
+      .findAllByType(Confirmation)
+      .find((node: any) => node.props.visible);
+    await act(async () => next.props.onConfirm());
+    expect(text(view)).not.toContain('0 workouts imported');
+  } finally {
+    act(() => view.unmount());
+  }
+});
+
+it('reports review duplicates plus distinct duplicates found on actual commit', async () => {
+  const a = make(),
+    b = { ...a, id: 'b' };
+  const onCsvImport = jest.fn(async () => ({ added: 0, duplicates: 1 }));
+  jest.mocked(pickWorkoutCsv).mockResolvedValueOnce({
+    name: 'cresum.csv',
+    text: exportWorkoutHistoryCsv([a, b]),
+  });
+  let view: any;
+  await act(async () => {
+    view = create(
+      <ProfileSettings
+        templates={[...defaultTemplates]}
+        history={[a]}
+        busy={false}
+        createTemplate={jest.fn()}
+        updateTemplate={jest.fn()}
+        deleteTemplate={jest.fn()}
+        backup={{
+          disabled: false,
+          hasActiveWorkout: false,
+          onExport: jest.fn(),
+          onRestore: jest.fn(),
+          onCsvImport,
+        }}
+      />,
+    );
+  });
+  try {
+    act(() => button(view, 'Backup & restore').props.onPress());
+    act(() => button(view, 'CSV preview').props.onPress());
+    await act(async () =>
+      button(view, 'Choose a CRESUM, Hevy or Strong CSV').props.onPress(),
+    );
+    act(() => button(view, 'Import history').props.onPress());
+    act(() => button(view, 'Import 1 workout').props.onPress());
+    const confirmation = view.root
+      .findAllByType(Confirmation)
+      .find((node: any) => node.props.visible);
+    expect(confirmation.props.message).toContain('Possible duplicates · 1');
+    await act(async () => confirmation.props.onConfirm());
+    const report = view.root
+      .findAll((node: any) => node.props.accessibilityLiveRegion === 'polite')
+      .find((node: any) =>
+        node
+          .findAllByType(Text)
+          .some((n: any) =>
+            String(n.props.children).includes('0 workouts imported'),
+          ),
+      );
+    expect(report).toBeDefined();
+    const lines = report
+      .findAllByType(Text)
+      .map((n: any) => [n.props.children].flat().join(''))
+      .join(' ');
+    expect(lines).toMatch(/Possible duplicates\s*·\s*2/);
+    expect(lines).toMatch(/Rows skipped\s*·\s*0/);
+    expect(onCsvImport).toHaveBeenCalledTimes(1);
+  } finally {
+    act(() => view.unmount());
+  }
 });

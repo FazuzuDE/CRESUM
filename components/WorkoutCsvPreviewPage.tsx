@@ -70,6 +70,12 @@ export function WorkoutCsvPreviewPage({
         setSelected(undefined);
       }
     } catch (problem) {
+      // A replacement that cannot be read/validated is not the previous
+      // selected file. Cancellation above is the only way to keep its preview.
+      setFile(undefined);
+      setSelected(undefined);
+      setShowIssues(false);
+      setReviewOpen(false);
       setError(problem instanceof WorkoutCsvError ? problem.code : 'read');
     } finally {
       picking.current = false;
@@ -227,7 +233,9 @@ export function WorkoutCsvPreviewPage({
                           ? 'backup.import'
                           : 'csv.match',
                       )}
-                      onPress={() => setReviewOpen(true)}
+                      onPress={() => {
+                        if (!picking.current && !disabled) setReviewOpen(true);
+                      }}
                       disabled={loading || disabled}
                     />
                   ) : null}

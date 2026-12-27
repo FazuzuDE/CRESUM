@@ -20,6 +20,28 @@ duplicate prevention and undo. Verify cancellation, mixed valid/invalid
 input, large files, locale/unit interpretation, interrupted transfer and
 successful/partial/failed outcomes.
 
+#### Transfer safety follow-up — 2026-12-27
+
+Mounted Profile → Backup/CSV regression probes reproduced a prior selection
+remaining actionable after trying to replace it with an invalid file. Both
+CSV and JSON import retained the earlier preview/commit action alongside
+the new error. Explicit picker cancellation, in contrast, legitimately
+keeps the previous verified preview. On invalid or unreadable replacement,
+discard the old candidate and require selecting and validating a new file.
+Prevent a stale confirm callback while a picker is active. No write or
+restore occurs without a newly verified explicit selection.
+
+For CSV, preserve the confirmed attempt's skipped-row count and candidate
+duplicates, plus distinct duplicate rejections from the actual commit.
+Report actual additions rather than infer from a later live review. Clear
+the prior result when another confirmed attempt starts so a failed attempt
+cannot show a stale success. Use existing localized labels and components;
+no new wizard layout, provider, import format or storage schema in this
+slice. [Issue #644](https://github.com/FazuzuDE/CRESUM/issues/644) records the
+mounted failure and corrective checkpoint; compare actual rendered states
+before integration. Device file picker cancellation, permissions, native
+share and the full source-selection wizard still need acceptance.
+
 ### C14-01 — Transparent synchronization status
 
 Extend existing [Account & Sync](PRODUCT.md#account--sync), history

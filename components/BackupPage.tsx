@@ -80,6 +80,10 @@ export function BackupPage({
         setImporting(true);
       }
     } catch (problem) {
+      // Do not let an invalid replacement retain the preceding import action.
+      setFile(undefined);
+      setFilename('');
+      setImporting(false);
       setError({ problem });
     } finally {
       setChecking(false);
@@ -170,7 +174,7 @@ export function BackupPage({
           title={t('backup.importCount', { count: preview.added })}
           disabled={busy || preview.added === 0 || backup.hasActiveWorkout}
           onPress={() => {
-            if (!busy && !backup.hasActiveWorkout) {
+            if (!busy && !pickBusy.current && !backup.hasActiveWorkout) {
               const selected = file;
               setFile(undefined);
               setImporting(false);
