@@ -1,5 +1,45 @@
 # CRESUM shift status
 
+## 2026-12-27 — Backup processing-limit presentation
+
+Base `3af7d6baa34899ccf213243b5dc6d90c8cf30d75` (0.6.57),
+[#657 exact PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52054167085)
+13/13, merged; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52056103634)
+pending at this checkpoint. Lead owns [#655](https://github.com/FazuzuDE/CRESUM/issues/655)
+work/issue-655. The established synthetic 10k multi-set archive safely refuses
+above the processing guard, below the separate byte guard; old user message
+incorrectly said invalid input. Distinct typed code and 75 authored locale
+variants (existing Preview unchanged), no cap, schema or data-write change.
+57/57 domain and 12/12 mounted tests before rebase. Actual synthetic Expo Web
+proof at 398/374/320 EN and 320 RU: failed replacement cleared stale controls,
+malformed file distinct, valid retry, same stored history. A scrolled preview
+formerly hid the RU error at y=-11; separate scroll keys plus one-time card
+reveal made it visible at y=394–430 (no layout/control styling change).
+Repeat actual visual check on the exact numbered candidate, native capacity
+and interaction separate. #656 remains a separate CI optimization, no
+measured GitHub speedup yet. #646 awaits owner design approval; #641 B separate.
+Keep one numbered PR, wait exact integrated all13 before opening.
+
+## 2026-12-27 — Native automatic archive verification
+
+Base `f760a5efd5ddaae2f4874e506952de2b06bcf866` (0.6.54),
+[#654 exact PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52050065600)
+13/13, merged; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52052030834)
+passed 13/13, #651 closed. The exact corrected candidate passed 72/72 focused
+checks. Lead owns [#653](https://github.com/FazuzuDE/CRESUM/issues/653),
+work/issue-653, native archive read/write exact UTF-8 bytes in bounded reads,
+all existing formats/caps unchanged. Two actual red cases confirmed malformed
+bytes could decode to the intended replacement character and be accepted.
+The prior verified alternate is retained; malformed existing bytes cannot
+qualify as a verified copy. No new UI or locale catalog strings. 29/29 focused
+checks, full i18n (4728/0) and online Expo compatibility on the exact rebased candidate. Physical native
+capacity and valid UTF-8 changes to prior files without independent checksum
+remain separate. Run full `npm run i18n:check` before every new source-changing
+draft, including internal diagnostics. #655 processing-limit presentation
+separately prepared (57/57, 75 variants); #656 CI search-partition improvement
+prepared separately (actual shard 4, 36/36 titles; no speed claim); #646 identity review awaits design.
+Agent B retains #641. No concurrent numbered PR; wait exact develop green.
+
 ## 2026-12-27 — Verified widget preference persistence
 
 Base `17e3eb94443b7bde3bc75f9d58ed2761e37e3e57` (0.6.52),
