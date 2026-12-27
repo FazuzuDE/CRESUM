@@ -95,6 +95,8 @@ export default {
   'gym.group': 'Gruppe av treningssentre',
   'gym.noGroup': 'Ingen gruppe',
   'gym.slide': 'Skyv for å bekrefte',
+  'gym.inventory': 'Utstyr',
+  'gym.configured': 'Konfigurert',
   'gym.title': 'Treningssentre',
   'gym.next': 'Senter for neste økt',
   'gym.none': 'Ingen senter',

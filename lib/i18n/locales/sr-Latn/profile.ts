@@ -93,6 +93,8 @@ export default {
   'gym.group': 'Grupa teretana',
   'gym.noGroup': 'Bez grupe',
   'gym.slide': 'Prevucite za potvrdu',
+  'gym.inventory': 'Oprema',
+  'gym.configured': 'Podešeno',
   'gym.title': 'Teretane',
   'gym.next': 'Teretana za sledeći trening',
   'gym.none': 'Bez teretane',

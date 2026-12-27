@@ -94,6 +94,8 @@ export default {
   'gym.group': 'Jõusaalide rühm',
   'gym.noGroup': 'Rühmata',
   'gym.slide': 'Kinnitamiseks libista',
+  'gym.inventory': 'Varustus',
+  'gym.configured': 'Seadistatud',
   'gym.title': 'Jõusaalid',
   'gym.next': 'Jõusaal järgmiseks treeninguks',
   'gym.none': 'Jõusaali pole valitud',

@@ -92,6 +92,8 @@ export default {
   'gym.group': 'مجموعة الصالات',
   'gym.noGroup': 'بلا مجموعة',
   'gym.slide': 'اسحب للتأكيد',
+  'gym.inventory': 'المعدات',
+  'gym.configured': 'إعدادات محفوظة',
   'gym.title': 'الصالات الرياضية',
   'gym.next': 'الصالة للتمرين القادم',
   'gym.none': 'بدون صالة',

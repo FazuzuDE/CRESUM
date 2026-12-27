@@ -93,6 +93,8 @@ export default {
   'gym.group': 'د جیمونو ډله',
   'gym.noGroup': 'له ډلې پرته',
   'gym.slide': 'د تایید لپاره یې راکش کړئ',
+  'gym.inventory': 'وسایل',
+  'gym.configured': 'امستنې لري',
   'gym.title': 'ورزشي تالارونه',
   'gym.next': 'د راتلونکې روزنې تالار',
   'gym.none': 'بې تالاره',

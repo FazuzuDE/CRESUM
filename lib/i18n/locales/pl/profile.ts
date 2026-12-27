@@ -95,6 +95,8 @@ export default {
   'gym.group': 'Grupa siłowni',
   'gym.noGroup': 'Bez grupy',
   'gym.slide': 'Przesuń, aby potwierdzić',
+  'gym.inventory': 'Sprzęt',
+  'gym.configured': 'Z ustawieniami',
   'gym.title': 'Siłownie',
   'gym.next': 'Siłownia na następny trening',
   'gym.none': 'Bez siłowni',

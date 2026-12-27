@@ -91,6 +91,8 @@ export default {
   'gym.group': 'Nhóm phòng tập',
   'gym.noGroup': 'Không có nhóm',
   'gym.slide': 'Trượt để xác nhận',
+  'gym.inventory': 'Dụng cụ',
+  'gym.configured': 'Đã thiết lập',
   'gym.title': 'Phòng tập',
   'gym.next': 'Phòng tập cho buổi tập tiếp theo',
   'gym.none': 'Không chọn phòng tập',

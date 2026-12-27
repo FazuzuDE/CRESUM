@@ -97,6 +97,8 @@ export default {
   'gym.group': 'Sporto klubų grupė',
   'gym.noGroup': 'Be grupės',
   'gym.slide': 'Slinkite, kad patvirtintumėte',
+  'gym.inventory': 'Inventorius',
+  'gym.configured': 'Yra nustatymų',
   'gym.title': 'Sporto salės',
   'gym.next': 'Kitos treniruotės sporto salė',
   'gym.none': 'Be sporto salės',

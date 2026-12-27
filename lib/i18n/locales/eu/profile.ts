@@ -97,6 +97,8 @@ export default {
   'gym.group': 'Gimnasio taldea',
   'gym.noGroup': 'Talderik gabe',
   'gym.slide': 'Irristatu berresteko',
+  'gym.inventory': 'Materiala',
+  'gym.configured': 'Konfiguratuta',
   'gym.title': 'Gimnasioak',
   'gym.next': 'Hurrengo entrenamendurako gimnasioa',
   'gym.none': 'Gimnasiorik ez',

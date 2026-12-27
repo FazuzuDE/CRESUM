@@ -95,6 +95,8 @@ export default {
   'gym.group': 'Bólkur av venjingarmiðstøðum',
   'gym.noGroup': 'Ongin bólkur',
   'gym.slide': 'Drag fyri at vátta',
+  'gym.inventory': 'Útgerð',
+  'gym.configured': 'Stillað',
   'gym.title': 'Venjingarmiðstøðir',
   'gym.next': 'Venjingarmiðstøð til næsta venjingartíma',
   'gym.none': 'Ongin venjingarmiðstøð',

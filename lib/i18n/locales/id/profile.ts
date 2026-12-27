@@ -94,6 +94,8 @@ export default {
   'gym.group': 'Grup pusat kebugaran',
   'gym.noGroup': 'Tanpa grup',
   'gym.slide': 'Geser untuk mengonfirmasi',
+  'gym.inventory': 'Inventaris',
+  'gym.configured': 'Sudah diatur',
   'gym.title': 'Gym',
   'gym.next': 'Gym untuk latihan berikutnya',
   'gym.none': 'Tanpa gym',

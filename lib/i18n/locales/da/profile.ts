@@ -91,6 +91,8 @@ export default {
   'gym.group': 'Gruppe af træningscentre',
   'gym.noGroup': 'Ingen gruppe',
   'gym.slide': 'Skub for at bekræfte',
+  'gym.inventory': 'Udstyr',
+  'gym.configured': 'Indstillet',
   'gym.title': 'Træningscentre',
   'gym.next': 'Center til næste træning',
   'gym.none': 'Intet center',

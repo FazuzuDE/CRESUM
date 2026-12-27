@@ -97,6 +97,8 @@ export default {
   'gym.group': 'Grupo de academias',
   'gym.noGroup': 'Sem grupo',
   'gym.slide': 'Deslize para confirmar',
+  'gym.inventory': 'Inventário',
+  'gym.configured': 'Com ajustes',
   'gym.title': 'Academias',
   'gym.next': 'Academia do próximo treino',
   'gym.none': 'Sem academia',

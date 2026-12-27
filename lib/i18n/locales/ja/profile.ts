@@ -96,6 +96,8 @@ export default {
   'gym.group': 'ジムのグループ',
   'gym.noGroup': 'グループなし',
   'gym.slide': 'スライドして確定',
+  'gym.inventory': '器具',
+  'gym.configured': '設定あり',
   'gym.title': 'ジム',
   'gym.next': '次回のワークアウトで使うジム',
   'gym.none': 'ジムなし',

@@ -95,6 +95,8 @@ export default {
   'gym.group': 'Grŵp campfeydd',
   'gym.noGroup': 'Dim grŵp',
   'gym.slide': 'Llithrwch i gadarnhau',
+  'gym.inventory': 'Offer',
+  'gym.configured': 'Wedi’i osod',
   'gym.title': 'Campfeydd',
   'gym.next': 'Campfa ar gyfer yr ymarfer nesaf',
   'gym.none': 'Dim campfa',

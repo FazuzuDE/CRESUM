@@ -89,6 +89,8 @@ export default {
   'gym.group': 'जिम समूह',
   'gym.noGroup': 'कोई समूह नहीं',
   'gym.slide': 'पुष्टि के लिए स्लाइड करें',
+  'gym.inventory': 'उपकरण',
+  'gym.configured': 'सेटिंग्स सहेजी गई हैं',
   'gym.title': 'जिम',
   'gym.next': 'अगली कसरत के लिए जिम',
   'gym.none': 'कोई जिम नहीं',

@@ -91,6 +91,8 @@ export default {
   'gym.group': 'জিমের গ্রুপ',
   'gym.noGroup': 'কোনো গ্রুপ নেই',
   'gym.slide': 'নিশ্চিত করতে স্লাইড করুন',
+  'gym.inventory': 'সরঞ্জাম',
+  'gym.configured': 'সেটিংস আছে',
   'gym.title': 'জিম',
   'gym.next': 'পরবর্তী ওয়ার্কআউটের জিম',
   'gym.none': 'জিম ছাড়া',

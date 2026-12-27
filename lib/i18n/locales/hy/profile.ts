@@ -99,6 +99,8 @@ export default {
   'gym.group': 'Մարզասրահների խումբ',
   'gym.noGroup': 'Առանց խմբի',
   'gym.slide': 'Սահեցրեք՝ հաստատելու համար',
+  'gym.inventory': 'Գույք',
+  'gym.configured': 'Կան կարգավորումներ',
   'gym.title': 'Մարզասրահներ',
   'gym.next': 'Հաջորդ մարզման մարզասրահը',
   'gym.none': 'Առանց մարզասրահի',

@@ -100,6 +100,8 @@ export default {
   'gym.group': 'Grupp vu Fitnesszenteren',
   'gym.noGroup': 'Keng Grupp',
   'gym.slide': 'Fir ze bestätege rutschen',
+  'gym.inventory': 'Ausrüstung',
+  'gym.configured': 'Agestallt',
   'gym.title': 'Fitnessstudioen',
   'gym.next': 'Fitnessstudio fir den nächsten Training',
   'gym.none': 'Kee Fitnessstudio',

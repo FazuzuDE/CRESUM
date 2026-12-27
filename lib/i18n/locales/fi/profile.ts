@@ -93,6 +93,8 @@ export default {
   'gym.group': 'Kuntosaliryhmä',
   'gym.noGroup': 'Ei ryhmää',
   'gym.slide': 'Vahvista liu’uttamalla',
+  'gym.inventory': 'Välineet',
+  'gym.configured': 'Asetukset tallennettu',
   'gym.title': 'Kuntosalit',
   'gym.next': 'Seuraavan treenin kuntosali',
   'gym.none': 'Ei kuntosalia',

@@ -92,6 +92,8 @@ export default {
   'gym.group': 'گروه باشگاه‌ها',
   'gym.noGroup': 'بدون گروه',
   'gym.slide': 'برای تأیید بکشید',
+  'gym.inventory': 'وسایل',
+  'gym.configured': 'دارای تنظیمات',
   'gym.title': 'باشگاه‌ها',
   'gym.next': 'باشگاه برای تمرین بعدی',
   'gym.none': 'بدون باشگاه',

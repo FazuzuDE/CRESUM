@@ -94,6 +94,8 @@ export default {
   'gym.group': 'Zal qrupu',
   'gym.noGroup': 'Qrupsuz',
   'gym.slide': 'Təsdiqləmək üçün sürüşdürün',
+  'gym.inventory': 'İnventar',
+  'gym.configured': 'Ayarlar var',
   'gym.title': 'İdman zalları',
   'gym.next': 'Növbəti məşq üçün zal',
   'gym.none': 'Zal seçilməyib',

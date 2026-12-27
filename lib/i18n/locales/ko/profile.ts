@@ -93,6 +93,8 @@ export default {
   'gym.group': '헬스장 그룹',
   'gym.noGroup': '그룹 없음',
   'gym.slide': '밀어서 확인',
+  'gym.inventory': '장비',
+  'gym.configured': '설정 있음',
   'gym.title': '헬스장',
   'gym.next': '다음 운동에 사용할 헬스장',
   'gym.none': '헬스장 없음',

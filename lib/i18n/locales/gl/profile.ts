@@ -96,6 +96,8 @@ export default {
   'gym.group': 'Grupo de ximnasios',
   'gym.noGroup': 'Sen grupo',
   'gym.slide': 'Desliza para confirmar',
+  'gym.inventory': 'Material',
+  'gym.configured': 'Con axustes',
   'gym.title': 'Ximnasios',
   'gym.next': 'Ximnasio para o seguinte adestramento',
   'gym.none': 'Sen ximnasio',

@@ -86,6 +86,8 @@ export default {
   'gym.group': 'กลุ่มยิม',
   'gym.noGroup': 'ไม่มีกลุ่ม',
   'gym.slide': 'เลื่อนเพื่อยืนยัน',
+  'gym.inventory': 'อุปกรณ์',
+  'gym.configured': 'ตั้งค่าแล้ว',
   'gym.title': 'ยิม',
   'gym.next': 'ยิมสำหรับการฝึกครั้งถัดไป',
   'gym.none': 'ไม่เลือกยิม',

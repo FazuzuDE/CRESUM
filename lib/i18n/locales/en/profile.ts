@@ -92,6 +92,8 @@ export default {
   'gym.group': 'Gym group',
   'gym.noGroup': 'No group',
   'gym.slide': 'Slide to confirm',
+  'gym.inventory': 'Inventory',
+  'gym.configured': 'Configured',
   'gym.title': 'Gyms',
   'gym.next': 'Gym for the next workout',
   'gym.none': 'No gym',

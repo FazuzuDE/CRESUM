@@ -4,7 +4,7 @@ import { AppFlatList } from './AppFlatList';
 import { AppButton } from './AppButton';
 import { AppPicker } from './AppPicker';
 import { WheelPickerSheet } from './WheelPickerSheet';
-import { SegmentedControl } from './SegmentedControl';
+
 import { GlassDialog } from './GlassDialog';
 import { ContentScrollView } from './ContentScrollView';
 import { useBackSwipeAction } from './BackSwipe';
@@ -29,6 +29,25 @@ import {
 } from '@/lib/gym-profiles';
 import { radius, spacing, typography } from '@/lib/theme';
 
+// Opening rows from the approved gym layout. Preserve ranked search and
+// filter results and leave every other catalog entry in its original order.
+const openingRows = new Map(
+  [
+    'barbell-bench-press',
+    'machine-chest-press',
+    'lat-pulldown',
+    'machine-shoulder-press',
+    'leg-press',
+    'leg-extension',
+    'seated-leg-curl',
+    'barbell-back-squat',
+    'dumbbell-biceps-curl',
+    'machine-high-row',
+    'incline-dumbbell-press',
+    'lying-leg-curl',
+  ].map((id, index) => [id, index]),
+);
+const tabs = ['exercise', 'equipment'] as const;
 type Filter = 'muscle' | 'equipment';
 const inventory = equipmentTaxonomy.filter(
   (e) => e.id !== 'open-high-pulley-tower',
@@ -42,18 +61,20 @@ type Props = {
   cancel: () => void;
   remove: () => void;
 };
-function Actions({
+export function GymToolbar({
   cancel,
   disabled,
   remove,
   save,
   valid,
+  add,
 }: {
   cancel: () => void;
   disabled: boolean;
   remove?: () => void;
   save: () => void;
   valid: boolean;
+  add?: () => void;
 }) {
   const s = useStyles(),
     c = useAppColors(),
@@ -63,11 +84,25 @@ function Actions({
     <View style={s.actions}>
       <Pressable
         accessibilityRole="button"
+        accessibilityLabel={t('profile.back')}
         disabled={disabled}
         onPress={cancel}
+        style={s.icon}
+      >
+        <Icon name="chevron-back" color={c.accentText} size={22} />
+      </Pressable>
+      <View style={{ flex: 1 }} />
+      <Pressable
+        accessibilityRole="button"
+        disabled={disabled}
+        accessibilityLabel={add ? t('library.add') : t('common.cancel')}
+        onPress={add ?? cancel}
         style={s.action}
       >
-        <Text style={s.plain}>{t('common.cancel')}</Text>
+        <Icon name={add ? 'add' : 'close'} color={c.textPrimary} size={22} />
+        <Text style={s.plain}>
+          {add ? t('library.add') : t('common.cancel')}
+        </Text>
       </Pressable>
       {remove && (
         <Pressable
@@ -75,20 +110,30 @@ function Actions({
           disabled={disabled}
           accessibilityLabel={t('gym.remove')}
           onPress={remove}
-          style={s.icon}
+          style={s.action}
         >
-          <Icon name="trash-outline" color={c.dangerText} size={21} />
+          <Icon name="trash-outline" color={c.dangerText} size={20} />
+          <Text style={[s.plain, s.error]}>{t('templates.delete')}</Text>
         </Pressable>
       )}
       <Pressable
         accessibilityRole="button"
-        accessibilityLabel={t('profile.savePersonalization')}
+        accessibilityLabel={
+          add ? t('common.done') : t('profile.savePersonalization')
+        }
         accessibilityState={{ disabled: disabled || !valid }}
         disabled={disabled || !valid}
         onPress={save}
         style={[s.action, s.end]}
       >
-        <Text style={valid ? s.save : s.muted}>{t('stack.save')}</Text>
+        <Icon
+          name="checkmark"
+          size={22}
+          color={valid ? c.accentText : c.textSecondary}
+        />
+        <Text style={[s.plain, valid && s.save]}>
+          {add ? t('common.done') : t('stack.save')}
+        </Text>
       </Pressable>
     </View>
   );
@@ -140,27 +185,28 @@ export function GymEditor({
     }),
     [locale, t],
   );
-  const matches = useMemo(
-    () =>
-      searchLocalizedExercises(
-        {
-          query,
-          muscle: muscleTaxonomy[filters.muscle - 1]?.id,
-          equipment: inventory[filters.equipment - 1]?.id,
-        },
-        locale,
-        true,
-      ),
-    [query, locale, filters],
-  );
+  const matches = useMemo(() => {
+    const results = searchLocalizedExercises(
+      {
+        query,
+        muscle: muscleTaxonomy[filters.muscle - 1]?.id,
+        equipment: inventory[filters.equipment - 1]?.id,
+      },
+      locale,
+      true,
+    );
+    if (query.trim() || filters.muscle || filters.equipment) return results;
+    return results.sort(
+      (a, b) =>
+        (openingRows.get(a.id) ?? openingRows.size) -
+        (openingRows.get(b.id) ?? openingRows.size),
+    );
+  }, [query, locale, filters]);
   const titles = {
     muscle: t('library.muscle'),
     equipment: t('library.equipment'),
   };
-  const size = Math.max(
-    44,
-    Math.floor((width - spacing.md * 2) / 4) - spacing.xs,
-  );
+  const size = Math.max(44, Math.floor((width - 26) / 4) - 8);
   const commit = () => {
     if (disabled || duplicate || !name) return;
     Keyboard.dismiss();
@@ -191,16 +237,11 @@ export function GymEditor({
   };
   const header = (
     <View style={s.block}>
+      <Text style={s.pageTitle} accessibilityRole="header">
+        {initial.id ? t('gym.edit') : t('gym.new')}
+      </Text>
       <View style={s.line}>
-        <Input
-          value={draft.name}
-          onChangeText={(name) => setDraft({ ...draft, name })}
-          maxLength={gymNameLimit}
-          placeholder={t('gym.name')}
-          accessibilityLabel={t('gym.name')}
-          editable={!disabled}
-          style={[s.input, s.name]}
-        />
+        <Text style={[s.secondary, { flex: 1 }]}>{t('gym.name')}</Text>
         <Pressable
           accessibilityRole="button"
           accessibilityLabel={t('gym.group')}
@@ -218,6 +259,16 @@ export function GymEditor({
           </Text>
         </Pressable>
       </View>
+      <Input
+        value={draft.name}
+        onChangeText={(name) => setDraft({ ...draft, name })}
+        maxLength={gymNameLimit}
+        placeholder={t('gym.name')}
+        accessibilityLabel={t('gym.name')}
+        editable={!disabled}
+        style={[s.input, s.nameField]}
+      />
+
       {duplicate && (
         <Text accessibilityRole="alert" style={s.error}>
           {t('library.alreadyAddedName', { name })}
@@ -242,6 +293,31 @@ export function GymEditor({
               clearButtonMode="while-editing"
             />
           </View>
+        </>
+      )}
+      <View style={s.tabs}>
+        {tabs.map((value) => (
+          <Pressable
+            key={value}
+            accessibilityRole="button"
+            accessibilityLabel={
+              value === 'exercise' ? t('muscle.results') : t('gym.inventory')
+            }
+            accessibilityState={{ selected: tab === value }}
+            style={[s.tab, tab === value && s.chosen]}
+            onPress={() => {
+              Keyboard.dismiss();
+              setTab(value);
+            }}
+          >
+            <Text style={[s.tabText, tab === value && s.chosenInk]}>
+              {value === 'exercise' ? t('muscle.results') : t('gym.inventory')}
+            </Text>
+          </Pressable>
+        ))}
+      </View>
+      {tab === 'exercise' && (
+        <>
           <View style={s.line}>
             {(Object.keys(titles) as Filter[]).map((key) => {
               const label = options[key][filters[key]];
@@ -266,24 +342,20 @@ export function GymEditor({
                   >
                     {filters[key] ? label : titles[key]}
                   </Text>
-                  <Icon name="chevron-down" size={16} color={c.accentText} />
+                  <Icon name="chevron-down" size={16} color={c.textPrimary} />
                 </Pressable>
               );
             })}
           </View>
         </>
       )}
-      <SegmentedControl
-        value={tab}
-        options={[
-          { value: 'exercise', label: t('muscle.results') },
-          { value: 'equipment', label: t('library.equipment') },
-        ]}
-        onChange={(v) => {
-          Keyboard.dismiss();
-          setTab(v);
-        }}
-      />
+      {tab === 'exercise' && (
+        <View style={s.legend}>
+          <Text style={s.subheading}>{t('muscle.results')}</Text>
+          <View style={s.dot} />
+          <Text style={s.savedLabel}>{t('gym.configured')}</Text>
+        </View>
+      )}
       {tab === 'equipment' &&
         gymEquipment.map(({ id, label }) => {
           const checked = draft.equipment.includes(id);
@@ -315,7 +387,7 @@ export function GymEditor({
         keyboardShouldPersistTaps="handled"
         onLayout={(e) => setWidth(e.nativeEvent.layout.width)}
         fixedHeader={
-          <Actions
+          <GymToolbar
             disabled={disabled}
             cancel={cancel}
             remove={
@@ -361,7 +433,7 @@ export function GymEditor({
                 });
               }}
             >
-              <View style={s.art}>
+              <View style={[s.art, configured && s.configured]}>
                 <ExerciseArtwork
                   startOnly
                   imageKey={item.imageKey}
@@ -369,11 +441,7 @@ export function GymEditor({
                 />
                 {configured && (
                   <View style={s.mark}>
-                    <Icon
-                      name="checkmark-circle"
-                      size={19}
-                      color={c.libraryAddedText}
-                    />
+                    <Icon name="checkmark" size={13} color={c.surface} />
                   </View>
                 )}
               </View>
@@ -472,30 +540,97 @@ export function GymEditor({
   );
 }
 const useStyles = createThemedStyles((c) => ({
+  pageTitle: {
+    ...typography.title1,
+    fontSize: 27,
+    fontWeight: '700',
+    color: c.textPrimary,
+    marginTop: 16,
+  },
+  secondary: { ...typography.footnote, color: c.textSecondary },
+  nameField: {
+    ...typography.headline,
+    paddingHorizontal: 12,
+    minHeight: 48,
+    flex: 0,
+    backgroundColor: c.surface,
+    borderWidth: 1,
+    borderColor: c.separator,
+    borderRadius: 13,
+  },
+  tabs: {
+    flexDirection: 'row',
+    borderRadius: 13,
+    padding: 4,
+    backgroundColor: c.surface,
+  },
+  tab: {
+    minHeight: 40,
+    flex: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
+    borderRadius: 10,
+    paddingHorizontal: 4,
+  },
+  chosen: { backgroundColor: c.accentText },
+  tabText: {
+    fontSize: 14,
+    fontWeight: '700',
+    color: c.textPrimary,
+    textAlign: 'center',
+  },
+  chosenInk: { color: c.background },
+  legend: { flexDirection: 'row', alignItems: 'center', gap: 6, marginTop: 3 },
+  subheading: {
+    ...typography.headline,
+    fontSize: 15,
+    color: c.textPrimary,
+    flex: 1,
+  },
+  dot: { height: 7, width: 7, borderRadius: 4, backgroundColor: c.primary },
+  savedLabel: { fontSize: 11, color: c.textSecondary, flexShrink: 1 },
+  configured: { borderColor: c.primary },
   actions: {
+    backgroundColor: c.surface,
+    paddingStart: 5,
+    paddingEnd: 16,
+    minHeight: 60,
     flexDirection: 'row',
     alignItems: 'center',
-    paddingHorizontal: spacing.md,
-    paddingVertical: spacing.xs,
+    gap: 5,
+    paddingVertical: 6,
   },
   action: {
-    flex: 1,
-    minHeight: 44,
+    minWidth: 46,
+    minHeight: 48,
+    maxWidth: '26%',
+    flexShrink: 1,
+    alignItems: 'center',
     justifyContent: 'center',
-    alignItems: 'flex-start',
+    paddingHorizontal: 6,
+    gap: 1,
   },
-  end: { alignItems: 'flex-end' },
+  end: {
+    borderRadius: radius.pill,
+    backgroundColor: c.primaryTint,
+    paddingHorizontal: 8,
+  },
   icon: {
     width: 44,
     height: 44,
-    alignItems: 'center',
     justifyContent: 'center',
+    alignItems: 'center',
   },
-  save: { ...typography.headline, color: c.accentText },
-  plain: { ...typography.body, color: c.textPrimary },
+  plain: {
+    fontSize: 10,
+    lineHeight: 13,
+    textAlign: 'center',
+    color: c.textSecondary,
+  },
+  save: { color: c.accentText },
   muted: { ...typography.body, color: c.textSecondary },
-  list: { paddingHorizontal: spacing.md },
-  block: { gap: spacing.xs, paddingBottom: spacing.sm },
+  list: { paddingHorizontal: 13 },
+  block: { gap: 10, paddingHorizontal: 3, paddingBottom: 8 },
   line: { flexDirection: 'row', gap: spacing.xs, alignItems: 'center' },
   field: {
     backgroundColor: c.surfaceSubtle,
@@ -513,54 +648,79 @@ const useStyles = createThemedStyles((c) => ({
   name: { ...typography.title1, color: c.textPrimary },
   search: {
     flexDirection: 'row',
-    gap: spacing.xs,
+    gap: 10,
     alignItems: 'center',
-    paddingHorizontal: spacing.sm,
-    backgroundColor: c.surfaceSubtle,
-    borderRadius: radius.md,
+    backgroundColor: c.surface,
+    borderWidth: 1,
+    borderColor: c.separator,
+    minHeight: 48,
+    paddingHorizontal: 13,
+    borderRadius: 13,
+    marginTop: 2,
   },
   group: {
-    maxWidth: '41%',
-    minWidth: 44,
-    minHeight: 44,
     flexDirection: 'row',
-    gap: spacing.xxs,
     alignItems: 'center',
+    minHeight: 44,
+    marginVertical: -11,
+    maxWidth: '47%',
+    gap: 4,
     justifyContent: 'flex-end',
   },
-  groupName: { ...typography.caption, flexShrink: 1, color: c.accentText },
+  groupName: { ...typography.caption, color: c.accentText, flexShrink: 1 },
   filter: {
     flex: 1,
-    minHeight: 44,
-    paddingHorizontal: spacing.sm,
     flexDirection: 'row',
     alignItems: 'center',
-    gap: spacing.xs,
-    backgroundColor: c.surfaceSubtle,
-    borderRadius: radius.pill,
+    gap: 5,
+    minHeight: 44,
+    paddingHorizontal: 10,
+    backgroundColor: c.surface,
+    borderRadius: 12,
+    borderColor: c.separator,
+    borderWidth: 1,
   },
-  active: { ...typography.footnote, flex: 1, color: c.accentText },
-  filterText: { ...typography.footnote, flex: 1, color: c.textPrimary },
+  active: {
+    ...typography.footnote,
+    fontWeight: '700',
+    color: c.accentText,
+    flex: 1,
+  },
+  filterText: {
+    ...typography.footnote,
+    fontWeight: '700',
+    color: c.textPrimary,
+    flex: 1,
+  },
   cell: {
     width: '25%',
     paddingHorizontal: 2,
-    paddingVertical: spacing.xs,
+    paddingBottom: 22,
     alignItems: 'center',
     gap: spacing.xxs,
   },
-  art: { alignItems: 'center' },
+  art: {
+    alignItems: 'center',
+    borderRadius: 12,
+    overflow: 'hidden',
+    borderWidth: 1,
+    borderColor: c.separator,
+  },
   mark: {
     position: 'absolute',
-    bottom: 2,
-    end: 2,
+    top: 4,
+    end: 4,
     borderRadius: radius.pill,
-    backgroundColor: c.surface,
-    padding: 1,
+    backgroundColor: c.accentText,
+    borderColor: c.surface,
+    borderWidth: 1,
+    padding: 2,
   },
   caption: {
     ...typography.caption,
     fontSize: 11,
-    lineHeight: 15,
+    fontWeight: '600',
+    lineHeight: 13,
     color: c.textPrimary,
     textAlign: 'center',
     maxWidth: '100%',

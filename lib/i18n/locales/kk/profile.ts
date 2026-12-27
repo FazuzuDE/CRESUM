@@ -97,6 +97,8 @@ export default {
   'gym.group': 'Залдар тобы',
   'gym.noGroup': 'Топсыз',
   'gym.slide': 'Растау үшін сырғытыңыз',
+  'gym.inventory': 'Мүкәммал',
+  'gym.configured': 'Баптаулар бар',
   'gym.title': 'Жаттығу залдары',
   'gym.next': 'Келесі жаттығуға арналған зал',
   'gym.none': 'Зал таңдалмаған',

@@ -62,6 +62,7 @@ export function bindGymTouch(node: unknown, dragging: () => boolean) {
   return () => node.removeEventListener('touchmove', keepDrag);
 }
 type RowProps = {
+  profile?: boolean;
   gym: GymProfile;
   index: number;
   count: number;
@@ -78,14 +79,20 @@ type RowProps = {
   remove: () => void;
   move: (to: number) => void;
 };
-const height = 56;
+const height = 50;
 const tray = 96;
 export function GymRow(props: RowProps) {
-  const { t } = useLocalization(),
+  const { t, locale } = useLocalization(),
     c = useAppColors(),
     s = useStyles(),
     reduced = useReducedMotionPreference();
-  const { gym, index, count, selected, disabled, editing, revealed } = props;
+  const { gym, index, count, selected, disabled, editing, revealed, profile } =
+    props;
+  const stride = profile ? 80 : height;
+  const configured = new Set([
+    ...Object.keys(gym.settings),
+    ...Object.keys(gym.weights ?? {}),
+  ]).size;
   // Keep the gesture instance stable while the held row enters editing mode.
   const [motion] = useState(() => {
     let latest = props,
@@ -189,8 +196,8 @@ export function GymRow(props: RowProps) {
         const p = motion.current();
         y.setValue(
           Math.max(
-            -p.index * height,
-            Math.min((p.count - 1 - p.index) * height, e.translationY),
+            -p.index * stride,
+            Math.min((p.count - 1 - p.index) * stride, e.translationY),
           ),
         );
       })
@@ -198,7 +205,7 @@ export function GymRow(props: RowProps) {
         const p = motion.current();
         const to = Math.max(
           0,
-          Math.min(p.count - 1, p.index + Math.round(e.translationY / height)),
+          Math.min(p.count - 1, p.index + Math.round(e.translationY / stride)),
         );
         motion.finish();
         if (ok && to !== p.index) p.move(to);
@@ -208,7 +215,7 @@ export function GymRow(props: RowProps) {
         y.setValue(0);
       });
     return Gesture.Race(swipe, drag);
-  }, [disabled, editing, x, y, motion]);
+  }, [disabled, editing, x, y, motion, stride]);
   const actions = [
     ...(index > 0
       ? [{ label: t('workout.moveUp'), run: () => props.move(index - 1) }]
@@ -220,7 +227,7 @@ export function GymRow(props: RowProps) {
     { label: t('gym.remove'), run: props.remove },
   ];
   return (
-    <View ref={row} style={[s.slot, held && s.front]}>
+    <View ref={row} style={[s.slot, profile && s.profileSlot, held && s.front]}>
       <Pressable
         aria-hidden={!revealed}
         disabled={!revealed || disabled}
@@ -228,7 +235,7 @@ export function GymRow(props: RowProps) {
         importantForAccessibility={revealed ? 'yes' : 'no-hide-descendants'}
         accessibilityRole="button"
         onPress={props.remove}
-        style={s.delete}
+        style={[s.delete, profile && s.profileSlot]}
       >
         <Text style={s.danger}>{t('templates.delete')}</Text>
       </Pressable>
@@ -242,7 +249,11 @@ export function GymRow(props: RowProps) {
           }
           disabled={!props.editRevealed || disabled}
           onPress={props.onEdit}
-          style={[s.delete, { right: undefined, left: 0 }]}
+          style={[
+            s.delete,
+            profile && s.profileSlot,
+            { right: undefined, left: 0 },
+          ]}
         >
           <Text style={s.link}>{t('templates.edit')}</Text>
         </Pressable>
@@ -250,25 +261,18 @@ export function GymRow(props: RowProps) {
       <Animated.View
         style={[
           s.row,
+          profile && s.profileSlot,
+          !profile && !selected && s.divider,
+          selected && s.chosen,
+          selected && profile && s.chosenProfile,
           {
             transform: [{ translateX: x }, { translateY: y }],
           },
           held && s.lift,
         ]}
       >
-        {editing && (
-          <Pressable
-            disabled={disabled}
-            accessibilityRole="button"
-            accessibilityLabel={t('gym.remove') + ' · ' + gym.name}
-            onPress={props.remove}
-            style={s.cross}
-          >
-            <Icon name="close-circle" size={23} color={c.dangerText} />
-          </Pressable>
-        )}
         <GestureDetector gesture={gesture} touchAction="pan-y">
-          <View style={s.fill}>
+          <View style={[s.fill, s.horizontal]}>
             <Pressable
               disabled={disabled}
               accessibilityRole="button"
@@ -286,44 +290,72 @@ export function GymRow(props: RowProps) {
                 if (revealed || props.editRevealed) props.onReveal(false);
                 else if (!editing) props.select();
               }}
-              style={s.item}
+              style={[s.item, s.fill]}
             >
               <View style={s.fill}>
                 <Text
                   numberOfLines={1}
-                  style={[s.body, selected && s.highlight]}
+                  style={[
+                    s.body,
+                    s.gymName,
+                    profile && s.profileName,
+                    selected && s.highlight,
+                  ]}
                 >
                   {gym.name}
                 </Text>
-                {gym.group && (
-                  <Text numberOfLines={1} style={s.hint}>
-                    {gym.group}
+                {(profile || gym.group) && (
+                  <Text numberOfLines={1} style={s.sub}>
+                    {gym.group ??
+                      (selected
+                        ? t('gym.next')
+                        : t('muscle.results') +
+                          ' · ' +
+                          formatNumber(locale, configured))}
                   </Text>
                 )}
               </View>
-              {editing ? (
+              {!editing && selected && !profile && (
+                <Icon name="checkmark" size={21} color={c.accentText} />
+              )}
+            </Pressable>
+            {props.onEdit && (editing || profile) && (
+              <Pressable
+                disabled={disabled}
+                accessibilityRole="button"
+                accessibilityLabel={t('gym.edit') + ' · ' + gym.name}
+                onPress={props.onEdit}
+                style={s.cross}
+              >
+                <Icon name="create-outline" color={c.accentText} size={19} />
+              </Pressable>
+            )}
+            {editing && (
+              <Pressable
+                disabled={disabled}
+                accessibilityRole="button"
+                accessibilityLabel={t('gym.remove') + ' · ' + gym.name}
+                onPress={props.remove}
+                style={s.cross}
+              >
+                <Icon
+                  name="close-circle-outline"
+                  size={20}
+                  color={c.dangerText}
+                />
+              </Pressable>
+            )}
+            {editing && (
+              <View style={s.cross} pointerEvents="none">
                 <Icon
                   name="reorder-three-outline"
-                  size={24}
+                  size={23}
                   color={c.textSecondary}
                 />
-              ) : selected ? (
-                <Icon name="checkmark" size={21} color={c.accentText} />
-              ) : null}
-            </Pressable>
+              </View>
+            )}
           </View>
         </GestureDetector>
-        {props.onEdit && (
-          <Pressable
-            disabled={disabled}
-            accessibilityRole="button"
-            accessibilityLabel={t('gym.edit') + ' · ' + gym.name}
-            onPress={props.onEdit}
-            style={s.cross}
-          >
-            <Icon name="create-outline" color={c.accentText} size={19} />
-          </Pressable>
-        )}
       </Animated.View>
     </View>
   );
@@ -387,7 +419,7 @@ export function ExerciseGym({ exercise }: { exercise: LibraryExercise }) {
           t('gym.next') + ' · ' + (gym?.name ?? t('gym.none'))
         }
         accessibilityState={{ expanded: open }}
-        style={[s.picker, open && s.expanded]}
+        style={s.picker}
         onPress={() => {
           setOpen(!open);
           edit(false);
@@ -408,7 +440,7 @@ export function ExerciseGym({ exercise }: { exercise: LibraryExercise }) {
         />
       </Pressable>
       {open && (
-        <View style={[s.group, { marginTop: -spacing.sm }]}>
+        <View style={s.group}>
           {removing ? (
             <>
               <Text style={[s.head, { padding: spacing.sm }]}>
@@ -479,19 +511,39 @@ export function ExerciseGym({ exercise }: { exercise: LibraryExercise }) {
           ) : (
             <>
               {profiles.length > 0 && (
-                <Pressable
-                  style={s.item}
-                  accessibilityRole="button"
-                  disabled={disabled}
-                  onPress={() => {
-                    if (editing) edit(false);
-                    else void change({ select: undefined });
-                  }}
-                >
-                  <Text style={editing ? s.link : s.hint}>
-                    {editing ? t('common.done') : t('gym.none')}
-                  </Text>
-                </Pressable>
+                <>
+                  <View style={s.pickerTitle}>
+                    <Text numberOfLines={1} style={[s.hint, s.fill]}>
+                      {t('gym.title')}
+                    </Text>
+                    <Pressable
+                      style={s.done}
+                      accessibilityRole="button"
+                      disabled={disabled}
+                      onPress={() => {
+                        edit(false);
+                        setEditingTray(undefined);
+                        reveal(undefined);
+                        if (!editing) setOpen(false);
+                      }}
+                    >
+                      <Text style={[s.link, s.gymName]}>
+                        {t('common.done')}
+                      </Text>
+                    </Pressable>
+                  </View>
+                  <Pressable
+                    style={s.none}
+                    accessibilityRole="button"
+                    disabled={disabled}
+                    onPress={() => {
+                      edit(false);
+                      void change({ select: undefined });
+                    }}
+                  >
+                    <Text style={s.hint}>{t('gym.none')}</Text>
+                  </Pressable>
+                </>
               )}
               {profiles.map((g, index) => (
                 <GymRow
@@ -532,21 +584,19 @@ export function ExerciseGym({ exercise }: { exercise: LibraryExercise }) {
                   move={(to) => void change({ move: g.id, to })}
                 />
               ))}
-              {!editing && (
-                <Pressable
-                  disabled={disabled}
-                  style={[s.item, { justifyContent: 'flex-start' }]}
-                  accessibilityRole="button"
-                  onPress={() => {
-                    reveal(undefined);
-                    setEditingTray(undefined);
-                    add(true);
-                  }}
-                >
-                  <Icon name="add" size={22} color={c.accentText} />
-                  <Text style={s.link}>{t('gym.new')}</Text>
-                </Pressable>
-              )}
+              <Pressable
+                disabled={disabled}
+                style={[s.item, { justifyContent: 'flex-start' }]}
+                accessibilityRole="button"
+                onPress={() => {
+                  reveal(undefined);
+                  setEditingTray(undefined);
+                  add(true);
+                }}
+              >
+                <Icon name="add" size={22} color={c.accentText} />
+                <Text style={[s.link, s.gymName]}>{t('gym.new')}</Text>
+              </Pressable>
             </>
           )}
         </View>
@@ -838,15 +888,30 @@ const useStyles = createThemedStyles((c) => ({
     gap: spacing.xxs,
   },
   count: { width: '100%', minWidth: 0, textAlign: 'center' },
-  expanded: { borderBottomLeftRadius: 0, borderBottomRightRadius: 0 },
+
   group: {
     paddingVertical: spacing.xxs,
     borderRadius: radius.md,
-    borderTopLeftRadius: 0,
-    borderTopRightRadius: 0,
+
     backgroundColor: c.surface,
     overflow: 'hidden',
   },
+  horizontal: { flexDirection: 'row', alignItems: 'center' },
+  profileSlot: { height: 72, borderRadius: 16 },
+  divider: { borderBottomWidth: 1, borderColor: c.separator },
+  chosen: { backgroundColor: c.primaryTint, borderRadius: 10 },
+  chosenProfile: { borderRadius: 16, borderWidth: 1, borderColor: c.primary },
+  gymName: { fontSize: 14, fontWeight: '700' },
+  profileName: { fontSize: 17, lineHeight: 22 },
+  sub: { fontSize: 11, lineHeight: 14, color: c.textSecondary },
+  none: { minHeight: 44, justifyContent: 'center', paddingHorizontal: 10 },
+  pickerTitle: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 5,
+    paddingHorizontal: 10,
+  },
+  done: { minWidth: 44, minHeight: 44, justifyContent: 'center' },
   slot: { height, overflow: 'hidden' },
   front: { zIndex: 2, overflow: 'visible' },
   row: {

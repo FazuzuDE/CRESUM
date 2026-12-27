@@ -97,6 +97,8 @@ export default {
   'gym.group': 'Sport zallarynyň topary',
   'gym.noGroup': 'Toparsyz',
   'gym.slide': 'Tassyklamak üçin süýşüriň',
+  'gym.inventory': 'Enjamlar',
+  'gym.configured': 'Sazlamalar bar',
   'gym.title': 'Sport zallary',
   'gym.next': 'Indiki türgenleşigiň sport zaly',
   'gym.none': 'Sport zaly ýok',

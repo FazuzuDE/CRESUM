@@ -87,6 +87,8 @@ export default {
   'gym.group': 'జిమ్‌ల సమూహం',
   'gym.noGroup': 'సమూహం లేదు',
   'gym.slide': 'నిర్ధారించడానికి స్లైడ్ చేయండి',
+  'gym.inventory': 'పరికరాలు',
+  'gym.configured': 'సెట్టింగ్‌లు ఉన్నాయి',
   'gym.title': 'జిమ్‌లు',
   'gym.next': 'తదుపరి వ్యాయామం కోసం జిమ్',
   'gym.none': 'జిమ్ లేదు',

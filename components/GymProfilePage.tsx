@@ -1,17 +1,20 @@
 import { GymRow } from './ExerciseGym';
 import { GlassDialog } from './GlassDialog';
-import { GymEditor } from './GymEditor';
+import { GymEditor, GymToolbar } from './GymEditor';
 import { SlideConfirm } from './SlideConfirm';
 import { useState } from 'react';
 import { Keyboard, View, Pressable } from 'react-native';
 import type { GymProfile, GymProfiles } from '@/lib/gym-profiles';
 import type { WorkoutStore } from '@/lib/workout-store';
 import { radius, spacing, typography } from '@/lib/theme';
-import { createThemedStyles } from './AppThemeProvider';
+import { createThemedStyles, useAppColors } from './AppThemeProvider';
 import { AppButton } from './AppButton';
 import { AppScrollView } from './AppScrollView';
-import { GlassCard } from './GlassCard';
-import { LocalizedText as Text } from './LayoutDirection';
+
+import {
+  LocalizedText as Text,
+  DirectionalIcon as Icon,
+} from './LayoutDirection';
 import { useLocalization } from './LocalizationProvider';
 
 export type GymProfileControls = {
@@ -27,7 +30,8 @@ export function GymProfilePage({
   onClose,
 }: GymProfileControls & { onClose: () => void }) {
   const { t } = useLocalization();
-  const s = useStyles();
+  const s = useStyles(),
+    c = useAppColors();
   const [draft, setDraft] = useState<GymProfile>();
   const [removing, setRemoving] = useState<GymProfile>();
   const [editing, edit] = useState(false);
@@ -111,18 +115,36 @@ export function GymProfilePage({
         {confirmation}
       </>
     );
+  const add = () => {
+    reveal(undefined);
+    setError(false);
+    setDraft({
+      id: '',
+      name: '',
+      group: selectedGroup,
+      equipment: [],
+      settings: {},
+    });
+  };
   return (
     <AppScrollView
-      branded
       dockAware
       hideScrollReturn
       keyboardShouldPersistTaps="handled"
       contentContainerStyle={s.content}
-      back={{
-        accessibilityLabel: t('profile.back'),
-        disabled,
-        onPress: onClose,
-      }}
+      fixedHeader={
+        <GymToolbar
+          cancel={onClose}
+          disabled={disabled}
+          valid
+          add={add}
+          save={() => {
+            reveal(undefined);
+            if (editing) edit(false);
+            else onClose();
+          }}
+        />
+      }
     >
       <Text style={s.title} accessibilityRole="header">
         {t('gym.title')}
@@ -133,7 +155,7 @@ export function GymProfilePage({
           {t('error.workoutOperation')}
         </Text>
       )}
-      <GlassCard style={s.card}>
+      <>
         <Text style={s.heading}>{t('gym.next')}</Text>
         {!!groups.length && !editing && (
           <View style={s.tags}>
@@ -155,22 +177,30 @@ export function GymProfilePage({
             ))}
           </View>
         )}
-        <AppButton
-          title={editing ? t('common.done') : t('gym.none')}
-          presentation={editing ? 'text' : 'choice'}
-          compactChoice
-          selected={!editing && !value?.selectedId}
+        <Pressable
+          accessibilityRole="button"
           disabled={disabled}
+          accessibilityState={{ selected: !value?.selectedId }}
+          style={s.none}
           onPress={() => {
             reveal(undefined);
-            if (editing) edit(false);
-            else void commit({ select: undefined });
+            edit(false);
+            void commit({ select: undefined });
           }}
-        />
+        >
+          <Icon name="location-outline" color={c.textSecondary} size={20} />
+          <Text style={[s.heading, { flex: 1 }]}>{t('gym.none')}</Text>
+          <Icon
+            name={value?.selectedId ? 'ellipse-outline' : 'checkmark-circle'}
+            color={value?.selectedId ? c.textSecondary : c.accentText}
+            size={22}
+          />
+        </Pressable>
         <View style={s.list}>
           {profiles.map((gym, index) => (
             <GymRow
               key={gym.id}
+              profile
               gym={gym}
               index={index}
               count={profiles.length}
@@ -204,31 +234,47 @@ export function GymProfilePage({
             />
           ))}
         </View>
-        {!editing && (
-          <AppButton
-            title={t('gym.add')}
-            disabled={disabled}
-            onPress={() => {
-              reveal(undefined);
-              setError(false);
-              setDraft({
-                id: '',
-                name: '',
-                group: selectedGroup,
-                equipment: [],
-                settings: {},
-              });
-            }}
-          />
-        )}
-      </GlassCard>
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel={t('gym.add')}
+          style={s.add}
+          disabled={disabled}
+          onPress={add}
+        >
+          <Icon name="add" size={22} color={c.accentText} />
+          <Text style={[s.link, { fontWeight: '700' }]}>{t('gym.add')}</Text>
+        </Pressable>
+        <Text style={s.hint}>{t('workout.dragHint')}</Text>
+      </>
       {confirmation}
     </AppScrollView>
   );
 }
 
 const useStyles = createThemedStyles((colors) => ({
-  list: { overflow: 'hidden', borderRadius: radius.md },
+  list: { gap: 8 },
+  none: {
+    minHeight: 50,
+    flexDirection: 'row',
+    alignItems: 'center',
+    paddingHorizontal: 10,
+    gap: 12,
+    borderBottomWidth: 1,
+    borderColor: colors.separator,
+  },
+  add: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 6,
+    paddingHorizontal: 9,
+    minHeight: 48,
+  },
+  hint: {
+    ...typography.footnote,
+    color: colors.textSecondary,
+    marginTop: 8,
+    lineHeight: 18,
+  },
 
   name: { ...typography.title1, color: colors.textPrimary },
   tags: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.xs },
@@ -242,10 +288,15 @@ const useStyles = createThemedStyles((colors) => ({
   },
   active: { backgroundColor: colors.primaryTint },
   link: { ...typography.body, color: colors.accentText },
-  content: { padding: spacing.md, gap: spacing.sm },
+  content: { padding: spacing.md, gap: 8 },
   card: { gap: spacing.xs, padding: spacing.sm },
 
-  title: { ...typography.title1, color: colors.textPrimary },
-  heading: { ...typography.body, color: colors.textPrimary },
+  title: {
+    ...typography.largeTitle,
+    fontSize: 32,
+    fontWeight: '700',
+    color: colors.textPrimary,
+  },
+  heading: { ...typography.subheadline, color: colors.textSecondary },
   error: { color: colors.danger },
 }));

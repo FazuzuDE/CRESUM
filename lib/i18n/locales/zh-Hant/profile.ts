@@ -86,6 +86,8 @@ export default {
   'gym.group': '健身房群組',
   'gym.noGroup': '未分組',
   'gym.slide': '滑動確認',
+  'gym.inventory': '器材',
+  'gym.configured': '已設定',
   'gym.title': '健身房',
   'gym.next': '下次訓練使用的健身房',
   'gym.none': '不選健身房',

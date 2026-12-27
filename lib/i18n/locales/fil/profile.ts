@@ -96,6 +96,8 @@ export default {
   'gym.group': 'Grupo ng mga gym',
   'gym.noGroup': 'Walang grupo',
   'gym.slide': 'I-slide para kumpirmahin',
+  'gym.inventory': 'Kagamitan',
+  'gym.configured': 'May mga setting',
   'gym.title': 'Mga gym',
   'gym.next': 'Gym para sa susunod na workout',
   'gym.none': 'Walang gym',

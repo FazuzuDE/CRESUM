@@ -96,6 +96,8 @@ export default {
   'gym.group': 'Gruppo di palestre',
   'gym.noGroup': 'Nessun gruppo',
   'gym.slide': 'Scorri per confermare',
+  'gym.inventory': 'Attrezzatura',
+  'gym.configured': 'Con impostazioni',
   'gym.title': 'Palestre',
   'gym.next': 'Palestra per il prossimo allenamento',
   'gym.none': 'Nessuna palestra',

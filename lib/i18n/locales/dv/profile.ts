@@ -87,6 +87,8 @@ export default {
   'gym.group': 'ޖިމް ގްރޫޕް',
   'gym.noGroup': 'ގްރޫޕެއް ނެތް',
   'gym.slide': 'ކަށަވަރުކުރުމަށް ސްލައިޑް ކުރޭ',
+  'gym.inventory': 'ސާމާނު',
+  'gym.configured': 'ސެޓިންގްސް އެބައޮތް',
   'gym.title': 'ޖިމްތަކެވެ',
   'gym.next': 'ދެން އޮންނަ ވޯކްއައުޓަކަށް ޖިމް',
   'gym.none': 'ޖިމެއް ނެތެވެ',

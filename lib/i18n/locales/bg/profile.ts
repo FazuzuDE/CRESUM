@@ -96,6 +96,8 @@ export default {
   'gym.group': 'Група зали',
   'gym.noGroup': 'Без група',
   'gym.slide': 'Плъзнете за потвърждение',
+  'gym.inventory': 'Инвентар',
+  'gym.configured': 'Има настройки',
   'gym.title': 'Фитнес зали',
   'gym.next': 'Зала за следващата тренировка',
   'gym.none': 'Без зала',

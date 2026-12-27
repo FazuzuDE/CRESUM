@@ -87,6 +87,8 @@ export default {
   'gym.group': 'ក្រុមកន្លែងហាត់ប្រាណ',
   'gym.noGroup': 'គ្មានក្រុម',
   'gym.slide': 'អូសដើម្បីបញ្ជាក់',
+  'gym.inventory': 'ឧបករណ៍',
+  'gym.configured': 'មានការកំណត់',
   'gym.title': 'កន្លែងហាត់ប្រាណ',
   'gym.next': 'កន្លែងសម្រាប់វគ្គហាត់បន្ទាប់',
   'gym.none': 'គ្មានកន្លែងហាត់ប្រាណ',

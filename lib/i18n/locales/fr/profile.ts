@@ -97,6 +97,8 @@ export default {
   'gym.group': 'Groupe de salles',
   'gym.noGroup': 'Sans groupe',
   'gym.slide': 'Glissez pour confirmer',
+  'gym.inventory': 'Matériel',
+  'gym.configured': 'Réglages enregistrés',
   'gym.title': 'Salles de sport',
   'gym.next': 'Salle pour la prochaine séance',
   'gym.none': 'Aucune salle',

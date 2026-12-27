@@ -97,6 +97,8 @@ export default {
   'gym.group': 'Grup de gimnasos',
   'gym.noGroup': 'Sense grup',
   'gym.slide': 'Llisca per confirmar',
+  'gym.inventory': 'Material',
+  'gym.configured': 'Amb configuració',
   'gym.title': 'Gimnasos',
   'gym.next': 'Gimnàs del proper entrenament',
   'gym.none': 'Sense gimnàs',

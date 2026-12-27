@@ -93,6 +93,8 @@ export default {
   'gym.group': 'Гурӯҳи толорҳо',
   'gym.noGroup': 'Бе гурӯҳ',
   'gym.slide': 'Барои тасдиқ лағжонед',
+  'gym.inventory': 'Таҷҳизот',
+  'gym.configured': 'Танзимот дорад',
   'gym.title': 'Толорҳои варзишӣ',
   'gym.next': 'Толор барои тамрини навбатӣ',
   'gym.none': 'Бе толор',

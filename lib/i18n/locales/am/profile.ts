@@ -86,6 +86,8 @@ export default {
   'gym.group': 'የጂም ቡድን',
   'gym.noGroup': 'ያለ ቡድን',
   'gym.slide': 'ለማረጋገጥ ያንሸራትቱ',
+  'gym.inventory': 'መሣሪያዎች',
+  'gym.configured': 'ቅንብር አለ',
   'gym.title': 'ጂሞች',
   'gym.next': 'ለቀጣዩ ልምምድ ጂም',
   'gym.none': 'ጂም የለም',

@@ -834,7 +834,12 @@ it('sets up and selects a gym from Profile, then displays its settings in Workou
     view.root.findByType(Dock).props.onChange('profile');
   });
   await press('Gyms');
-  await press('Add gym');
+  await act(async () =>
+    view.root
+      .findAll(isPressable)
+      .find((node: any) => node.props.accessibilityLabel === 'Add gym')
+      .props.onPress(),
+  );
   enter('Gym name', 'Downtown');
   const tap = (name: string) =>
     act(async () => {
@@ -843,7 +848,7 @@ it('sets up and selects a gym from Profile, then displays its settings in Workou
         .find((node: any) => node.props.accessibilityLabel === name)
         .props.onPress();
     });
-  await tap('Equipment');
+  await tap('Inventory');
   await press('Barbell');
   await tap('Exercises');
   enter('Search exercise library', 'Barbell Bench Press');

@@ -93,6 +93,8 @@ export default {
   'gym.group': 'Skupina posiloven',
   'gym.noGroup': 'Bez skupiny',
   'gym.slide': 'Potvrďte posunutím',
+  'gym.inventory': 'Vybavení',
+  'gym.configured': 'Nastaveno',
   'gym.title': 'Posilovny',
   'gym.next': 'Posilovna pro příští trénink',
   'gym.none': 'Bez posilovny',

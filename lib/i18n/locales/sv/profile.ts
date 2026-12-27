@@ -94,6 +94,8 @@ export default {
   'gym.group': 'Gymgrupp',
   'gym.noGroup': 'Ingen grupp',
   'gym.slide': 'Dra för att bekräfta',
+  'gym.inventory': 'Utrustning',
+  'gym.configured': 'Inställd',
   'gym.title': 'Gym',
   'gym.next': 'Gym för nästa träningspass',
   'gym.none': 'Inget gym',

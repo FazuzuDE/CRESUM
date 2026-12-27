@@ -94,6 +94,8 @@ export default {
   'gym.group': 'Grup palestrash',
   'gym.noGroup': 'Pa grup',
   'gym.slide': 'Rrëshqit për të konfirmuar',
+  'gym.inventory': 'Pajisje',
+  'gym.configured': 'Me cilësime',
   'gym.title': 'Palestrat',
   'gym.next': 'Palestra për stërvitjen e radhës',
   'gym.none': 'Pa palestër',

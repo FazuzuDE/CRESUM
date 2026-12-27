@@ -95,6 +95,8 @@ export default {
   'gym.group': 'گروه باشگاه‌ها',
   'gym.noGroup': 'بدون گروه',
   'gym.slide': 'برای تأیید بکشید',
+  'gym.inventory': 'وسایل',
+  'gym.configured': 'دارای تنظیمات',
   'gym.title': 'کلپ ورزشی‌ها',
   'gym.next': 'کلپ ورزشی برای تمرین بعدی',
   'gym.none': 'بدون کلپ ورزشی',

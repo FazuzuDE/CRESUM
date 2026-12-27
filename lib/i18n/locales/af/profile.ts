@@ -96,6 +96,8 @@ export default {
   'gym.group': 'Gimnasiumgroep',
   'gym.noGroup': 'Geen groep nie',
   'gym.slide': 'Skuif om te bevestig',
+  'gym.inventory': 'Inventaris',
+  'gym.configured': 'Ingestel',
   'gym.title': 'Gimnasiums',
   'gym.next': 'Gimnasium vir die volgende oefensessie',
   'gym.none': 'Geen gimnasium nie',

@@ -93,6 +93,8 @@ export default {
   'gym.group': 'Kumpulan gim',
   'gym.noGroup': 'Tanpa kumpulan',
   'gym.slide': 'Luncurkan untuk mengesahkan',
+  'gym.inventory': 'Inventori',
+  'gym.configured': 'Telah ditetapkan',
   'gym.title': 'Gim',
   'gym.next': 'Gim untuk sesi latihan seterusnya',
   'gym.none': 'Tiada gim',

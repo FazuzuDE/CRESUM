@@ -95,6 +95,8 @@ export default {
   'gym.group': 'Sporta zāļu grupa',
   'gym.noGroup': 'Bez grupas',
   'gym.slide': 'Velciet, lai apstiprinātu',
+  'gym.inventory': 'Inventārs',
+  'gym.configured': 'Ir iestatījumi',
   'gym.title': 'Sporta zāles',
   'gym.next': 'Sporta zāle nākamajam treniņam',
   'gym.none': 'Bez sporta zāles',

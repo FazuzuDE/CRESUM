@@ -3,10 +3,10 @@
 ## 2026-12-27 — Profile gyms and input safety (#665)
 
 Hold any gym in Profile or the exercise picker to show a removal cross,
-drag handle and edit pencil together. The picker has a single continuous
-surface. The Profile editor uses top cancel, delete and save actions,
-name and group, localized library search, muscle and equipment wheels,
-then the exercise and inventory tabs. Show four square START thumbnails
+drag handle and edit pencil together. Highlight the selected row on
+both surfaces. The picker uses compact rows and an inline Done action. The Profile editor uses top cancel, delete and save actions,
+name and group, localized library search, exercise and inventory tabs,
+then muscle and equipment wheels. Show four square START thumbnails
 per row with compact labels. Mark only settings saved for that gym and
 exercise. Use the existing green added-text token for both Add and Added
 on technique screens without changing the action. The prior editor

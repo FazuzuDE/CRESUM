@@ -94,6 +94,8 @@ export default {
   'gym.group': 'Группа залов',
   'gym.noGroup': 'Без группы',
   'gym.slide': 'Сдвиньте для подтверждения',
+  'gym.inventory': 'Инвентарь',
+  'gym.configured': 'Есть настройки',
   'gym.title': 'Спортивные залы',
   'gym.next': 'Зал для следующей тренировки',
   'gym.none': 'Без зала',

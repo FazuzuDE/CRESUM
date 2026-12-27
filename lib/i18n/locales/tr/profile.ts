@@ -94,6 +94,8 @@ export default {
   'gym.group': 'Spor salonu grubu',
   'gym.noGroup': 'Grup yok',
   'gym.slide': 'Onaylamak için kaydırın',
+  'gym.inventory': 'Envanter',
+  'gym.configured': 'Ayarlandı',
   'gym.title': 'Spor salonları',
   'gym.next': 'Sonraki antrenman için salon',
   'gym.none': 'Salon yok',

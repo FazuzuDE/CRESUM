@@ -100,6 +100,8 @@ export default {
   'gym.group': 'Zallar guruhi',
   'gym.noGroup': 'Guruhsiz',
   'gym.slide': 'Tasdiqlash uchun suring',
+  'gym.inventory': 'Anjomlar',
+  'gym.configured': 'Sozlamalar bor',
   'gym.title': 'Sport zallari',
   'gym.next': 'Keyingi mashgʻulot uchun zal',
   'gym.none': 'Zal tanlanmagan',

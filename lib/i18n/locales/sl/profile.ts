@@ -93,6 +93,8 @@ export default {
   'gym.group': 'Skupina fitnesov',
   'gym.noGroup': 'Brez skupine',
   'gym.slide': 'Za potrditev podrsajte',
+  'gym.inventory': 'Oprema',
+  'gym.configured': 'Nastavljeno',
   'gym.title': 'Fitnesi',
   'gym.next': 'Fitnes za naslednji trening',
   'gym.none': 'Brez fitnesa',

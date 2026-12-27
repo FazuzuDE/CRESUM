@@ -98,6 +98,8 @@ export default {
   'gym.group': 'Sportschoolgroep',
   'gym.noGroup': 'Geen groep',
   'gym.slide': 'Schuif om te bevestigen',
+  'gym.inventory': 'Materiaal',
+  'gym.configured': 'Ingesteld',
   'gym.title': 'Sportscholen',
   'gym.next': 'Sportschool voor de volgende training',
   'gym.none': 'Geen sportschool',

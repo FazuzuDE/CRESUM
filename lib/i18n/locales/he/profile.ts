@@ -90,6 +90,8 @@ export default {
   'gym.group': 'קבוצת חדרי כושר',
   'gym.noGroup': 'ללא קבוצה',
   'gym.slide': 'החליקו לאישור',
+  'gym.inventory': 'ציוד',
+  'gym.configured': 'יש הגדרות',
   'gym.title': 'חדרי כושר',
   'gym.next': 'חדר כושר לאימון הבא',
   'gym.none': 'ללא חדר כושר',

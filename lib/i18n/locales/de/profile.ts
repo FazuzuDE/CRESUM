@@ -99,6 +99,8 @@ export default {
   'gym.group': 'Studiogruppe',
   'gym.noGroup': 'Ohne Gruppe',
   'gym.slide': 'Zum Bestätigen schieben',
+  'gym.inventory': 'Inventar',
+  'gym.configured': 'Eingerichtet',
   'gym.title': 'Fitnessstudios',
   'gym.next': 'Studio für das nächste Training',
   'gym.none': 'Kein Studio',

@@ -92,6 +92,8 @@ export default {
   'gym.group': 'جم کا گروپ',
   'gym.noGroup': 'کوئی گروپ نہیں',
   'gym.slide': 'تصدیق کے لیے سلائیڈ کریں',
+  'gym.inventory': 'سامان',
+  'gym.configured': 'ترتیبات موجود ہیں',
   'gym.title': 'جم',
   'gym.next': 'اگلی ورزش کے لیے جم',
   'gym.none': 'کوئی جم نہیں',

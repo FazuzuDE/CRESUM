@@ -95,6 +95,8 @@ export default {
   'gym.group': 'Edzőteremcsoport',
   'gym.noGroup': 'Nincs csoport',
   'gym.slide': 'Húzd el a megerősítéshez',
+  'gym.inventory': 'Felszerelés',
+  'gym.configured': 'Beállítva',
   'gym.title': 'Edzőtermek',
   'gym.next': 'A következő edzés helyszíne',
   'gym.none': 'Nincs kiválasztva edzőterem',

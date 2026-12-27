@@ -95,6 +95,8 @@ export default {
   'gym.group': 'Hópur líkamsræktarstöðva',
   'gym.noGroup': 'Enginn hópur',
   'gym.slide': 'Renndu til að staðfesta',
+  'gym.inventory': 'Búnaður',
+  'gym.configured': 'Stillt',
   'gym.title': 'Líkamsræktarstöðvar',
   'gym.next': 'Líkamsræktarstöð fyrir næstu æfingu',
   'gym.none': 'Engin líkamsræktarstöð',

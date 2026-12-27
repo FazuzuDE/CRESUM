@@ -99,6 +99,8 @@ export default {
   'gym.group': 'Grúpa giomnáisiam',
   'gym.noGroup': 'Gan ghrúpa',
   'gym.slide': 'Sleamhnaigh le deimhniú',
+  'gym.inventory': 'Trealamh',
+  'gym.configured': 'Socraithe',
   'gym.title': 'Ionaid aclaíochta',
   'gym.next': 'Ionad aclaíochta don chéad seisiún eile',
   'gym.none': 'Gan ionad aclaíochta',

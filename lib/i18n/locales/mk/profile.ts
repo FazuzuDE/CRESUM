@@ -94,6 +94,8 @@ export default {
   'gym.group': 'Група на сали',
   'gym.noGroup': 'Без група',
   'gym.slide': 'Повлечете за потврда',
+  'gym.inventory': 'Опрема',
+  'gym.configured': 'Има поставки',
   'gym.title': 'Теретани',
   'gym.next': 'Теретана за следниот тренинг',
   'gym.none': 'Без теретана',

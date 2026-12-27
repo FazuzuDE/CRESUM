@@ -96,6 +96,8 @@ export default {
   'gym.group': 'Grup de săli',
   'gym.noGroup': 'Fără grup',
   'gym.slide': 'Glisează pentru a confirma',
+  'gym.inventory': 'Inventar',
+  'gym.configured': 'Cu setări',
   'gym.title': 'Săli de sport',
   'gym.next': 'Sala pentru următorul antrenament',
   'gym.none': 'Nicio sală',

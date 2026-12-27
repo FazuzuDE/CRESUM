@@ -96,6 +96,8 @@ export default {
   'gym.group': 'Grupo de ginásios',
   'gym.noGroup': 'Sem grupo',
   'gym.slide': 'Deslize para confirmar',
+  'gym.inventory': 'Inventário',
+  'gym.configured': 'Com definições',
   'gym.title': 'Ginásios',
   'gym.next': 'Ginásio para o próximo treino',
   'gym.none': 'Sem ginásio',
