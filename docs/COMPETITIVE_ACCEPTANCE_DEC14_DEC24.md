@@ -28,7 +28,9 @@ CSV and JSON import retained the earlier preview/commit action alongside
 the new error. Explicit picker cancellation, in contrast, legitimately
 keeps the previous verified preview. On invalid or unreadable replacement,
 discard the old candidate and require selecting and validating a new file.
-Prevent a stale confirm callback while a picker is active. No write or
+Keep the JSON replacement error beside the import action, not below the
+backup settings where it can be off-screen. Prevent a stale confirm
+callback while a picker is active. No write or
 restore occurs without a newly verified explicit selection.
 
 For CSV, preserve the confirmed attempt's skipped-row count and candidate
