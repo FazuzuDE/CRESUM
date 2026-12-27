@@ -1,12 +1,16 @@
 # CRESUM — Development Roadmap
 
+## Competitive delivery checkpoint — 2026-12-27
+
+See the [delivery index](COMPETITIVE_DELIVERY_STATUS.md) for all 43 accepted
+December checklist IDs, shared workstreams, evidence, remaining gates and
+sequence. The index distinguishes partial implementation from accepted
+device behavior and release; it does not duplicate or replace requirements.
+
 ## 2026-12-26 — C14-01 history sync status
 
 P0 [C14-01](COMPETITIVE_ACCEPTANCE_DEC14_DEC24.md#c14-01--transparent-synchronization-status)
-has an approved design and a candidate on [#639](https://github.com/FazuzuDE/CRESUM/issues/639).
-Exact-head CI and rendered review precede integration. Next in the owner's
-queue are C26-01 (technique and artwork feedback), then C22-02 (post-workout
-program update choices). Both still need separate design approval.
+has an approved design and integrated correction [#642](https://github.com/FazuzuDE/CRESUM/pull/642), with [exact develop CI 13/13](https://github.com/FazuzuDE/CRESUM/actions/runs/52030755993). The native and live-service acceptance gates remain open. Lead takes the independent portability regression #643 and transfer safety #644; Agent B owns C26-01 #641. Keep the single numbered PR queue. C22-02 program update choices and new UI require applicable design acceptance.
 
 ## 2026-12-26 — Competitive follow-up
 

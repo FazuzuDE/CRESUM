@@ -106,3 +106,22 @@ peak RSS 402,920 KiB. This is diagnostic only, not a native performance
 budget. Four focused test suites pass 35/35, including the 10k workload.
 Full CI, current verified base, complete selected UI/locale/error
 presentation and owner-approved visual acceptance still required.
+
+## 2026-12-27 — current merged-base WIP checkpoint
+
+Merged current develop `440799180ec00f6b0ea93b7ae13bdab101e9c0ac`
+(0.6.49) into the provisional branch without changing the model or existing
+new test blobs. Transfer correction #647 is integrated (exact PR and
+develop CI 13/13); #649 foreground rest feedback is merged with exact
+PR CI 13/13 and exact develop control
+[52043679383](https://github.com/FazuzuDE/CRESUM/actions/runs/52043679383)
+still pending at this checkpoint.
+
+Ten focused suites passed 71/71 on this WIP, including the 10k grouped
+workload, portability workload, current mounted Backup/CSV UI, history
+import/sync and Web identity parity. This establishes that the existing
+covered unaffected routes still pass, not that the unimplemented conflict
+review is ready. Both original legacy choices and the restricted
+safe-skip-only ambiguous cases still require confirmed visual direction,
+complete localized UI integration, exact stamped CI and device acceptance.
+Do not merge or publish a conflict UI on the basis of these model tests.

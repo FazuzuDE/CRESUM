@@ -46,6 +46,28 @@ layout, expired auth with readable local history, and actual notifications
 when OS permission changes. Record OS, build, audio app, route and result;
 a mocked test does not close this gate.
 
+### C20-01 and C22-01 — foreground rest feedback across navigation
+
+On the exact 0.6.47 develop source, a mounted app test reproduced an active
+rest expiring while the user was on Home after leaving Workout. The existing
+foreground haptic was owned by the unmounted screen, and the OS notification
+handler suppresses the rest notification in the foreground. The old
+implementation therefore emitted no completion cue on that path.
+
+Keep the existing success haptic and the existing OS/background notification
+policy. The application-level committed workout observer owns one foreground
+cue per active session/deadline. An extended, skipped, finished, switched or
+cleared deadline invalidates the previous cue; re-observing the same committed
+deadline cannot replay it. Resume may arm an unexpired deadline, but must
+never replay an elapsed suspended/reopened deadline. The Workout screen only
+updates its visible timestamp-based countdown. No new audio, setting,
+permissions, visual design, storage or locale change.
+
+[Issue #648](https://github.com/FazuzuDE/CRESUM/issues/648) records the mounted
+red-to-green regression and subsequent exact CI evidence. Native playback,
+silent mode, Bluetooth, iOS/Android background and actual physical haptic
+acceptance still require the physical-device matrix above.
+
 ### C22-03 — existing load semantics audit
 
 The existing set schema records one weight and repetitions, with an optional

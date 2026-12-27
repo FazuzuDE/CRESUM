@@ -19,6 +19,41 @@ Check correct results, failures, recovery, responsiveness and memory.
 Record comparable device measurements before setting numerical budgets;
 do not infer physical performance from a mocked test.
 
+#### Workload checkpoint — 2026-12-27
+
+The existing mounted History suite already covers 1,000 / 5,000 / 10,000
+sessions, browsing, logged-exercise search, charts and cold/warm reload.
+`lib/__tests__/portability-load.test.ts` adds actual CSV export, preview,
+review, confirmation, duplicate reimport, reload, formatted note isolation
+and backup restore on synthetic storage. Each supported roundtrip compares
+the complete saved History digest and all personal notes with the reopened
+restored result. No production history or private notes are used. The four
+cases run in the ordinary Jest partitions; the opt-in report only logs
+measurements and does not change the cases.
+
+| Fixture                          | CSV bytes | Backup bytes | Expected result                              |
+| -------------------------------- | --------: | -----------: | -------------------------------------------- |
+| 1,000, one set/session           |   220,583 |      837,135 | CSV and full backup/restore                  |
+| 5,000, one set/session           | 1,118,983 |    3,559,535 | CSV and full backup/restore                  |
+| 10,000, one set/session          | 2,241,983 |    6,962,535 | CSV and full backup/restore                  |
+| 10,000, two exercises × two sets | 9,146,663 |   13,777,792 | CSV/notes/reload; full backup safely refuses |
+
+The final row is a constructed candidate archive length, not an exported
+file. The existing parser rejects over 10,000,000 UTF-16 code units even
+when below the independent 20 MiB file limit. Verify no local-history or
+notes mutation and no overwrite of the preceding verified automatic copy.
+This capacity gap is unresolved, not a successful full backup. A change to
+the safety bounds or portable format needs a separate reviewed capacity and
+native memory/restore decision; do not silently raise the guard or present
+an invalid-input diagnostic as an actual corruption finding.
+
+Two Linux mocked-store runs passed all four cases; final run about 26
+seconds total process time and peak RSS about 951,888 KiB (includes
+Jest/Expo). The preceding cold run was about 30 seconds, 857,424 KiB.
+Timings are diagnostic, not numerical budgets for a phone. Native memory/responsiveness, picker/share and recovery are still
+open. See [delivery index](COMPETITIVE_DELIVERY_STATUS.md) and
+[#643](https://github.com/FazuzuDE/CRESUM/issues/643) for the actual status.
+
 ### C18-02 — Measurable usability before and after redesign
 
 Use the existing Raw V2 follow-up sequence and

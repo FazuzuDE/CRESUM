@@ -59,7 +59,9 @@ export function WorkoutCsvImportReview({
   const [confirmation, setConfirmation] = useState<Review>();
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState<{ problem: unknown }>();
-  const [result, setResult] = useState<Awaited<ReturnType<CommitCsvHistory>>>();
+  const [result, setResult] = useState<
+    Awaited<ReturnType<CommitCsvHistory>> & { skippedRows: number }
+  >();
   const committing = useRef(false);
   const review = useMemo(
     () => csvImportReview(preview, history, choices, unit),
@@ -81,10 +83,20 @@ export function WorkoutCsvImportReview({
     if (!confirmation || blocked || committing.current) return;
     committing.current = true;
     setSaving(true);
+    setResult(undefined);
     setError(undefined);
     try {
       const entries = await finalizeCsvHistory(confirmation.entries);
-      setResult(await onImport(entries));
+      const committed = await onImport(entries);
+      // The confirmed review excluded candidates before commit; the store can
+      // also reject duplicates that appeared in the meantime. Report the two
+      // disjoint sets and the rows skipped in this confirmed attempt, not the
+      // recalculated preview after History changes.
+      setResult({
+        added: committed.added,
+        duplicates: confirmation.duplicates + committed.duplicates,
+        skippedRows: confirmation.skippedRows,
+      });
       setConfirmation(undefined);
     } catch (problem) {
       setConfirmation(undefined);
@@ -220,6 +232,10 @@ export function WorkoutCsvImportReview({
                     {formatNumber(locale, result.duplicates)}
                   </Text>
                 ) : null}
+                <Text style={s.copy}>
+                  {t('csv.skippedRows')} ·{' '}
+                  {formatNumber(locale, result.skippedRows)}
+                </Text>
               </View>
             ) : null}
             {result?.added ? (
