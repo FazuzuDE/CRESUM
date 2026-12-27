@@ -1,4 +1,31 @@
 export default {
+  'csv.identityImport': 'আমদানি করুন',
+  'csv.identityVerified': 'নিশ্চিত সদৃশ রেকর্ড',
+  'csv.identityReady': 'আমদানির জন্য প্রস্তুত',
+  'csv.identityNeedsReview': 'পর্যালোচনা প্রয়োজন',
+  'csv.identityUnits': 'ওজনের একক',
+  'csv.identityCollision': 'একই শুরুর সময়ের ওয়ার্কআউট',
+  'csv.identityHint':
+    'ইতিহাসে আগে থেকেই একটি ওয়ার্কআউট আছে। আমদানির আগে ফাইলের তথ্য তুলনা করুন।',
+  'csv.identityReview': 'রেকর্ড তুলনা করুন ({{count}})',
+  'csv.identityTitle': 'ওয়ার্কআউট তুলনা',
+  'csv.identityHistory': 'ইতিহাসে',
+  'csv.identitySaved': 'সংরক্ষিত',
+  'csv.identityPreserve': 'সংরক্ষিত ওয়ার্কআউট বদলাবে না।',
+  'csv.identityFile': 'ফাইল থেকে',
+  'csv.identityChanged': 'তথ্য পরিবর্তিত হয়েছে',
+  'csv.identityUncertain':
+    'এটি আলাদা ওয়ার্কআউট কি না নিশ্চিতভাবে বলা যায় না। সংরক্ষিত রেকর্ড অপরিবর্তিত থাকবে।',
+  'csv.identitySkip': 'বাদ দিন',
+  'csv.identitySeparate': 'আলাদাভাবে যোগ করুন',
+  'csv.identityFurtherReview': 'আলাদাভাবে যোগ করতে আরও যাচাই প্রয়োজন।',
+  'csv.identitySelected': 'যোগ: {{added}} · বাদ: {{skipped}}',
+  'csv.identityChoose': 'প্রতিটি রেকর্ডের জন্য একটি কাজ নির্বাচন করুন।',
+  'csv.identityBeforeConfirm':
+    'আমদানি নিশ্চিত না করা পর্যন্ত কিছুই সংরক্ষিত হবে না।',
+  'csv.identitySkipped': 'ইচ্ছাকৃতভাবে বাদ দেওয়া রেকর্ড',
+  'csv.identityStale':
+    'তথ্য পরিবর্তিত হয়েছে। আমদানির আগে রেকর্ডগুলি আবার যাচাই করুন।',
   'csv.export': 'ওয়ার্কআউটের ইতিহাস CSV হিসেবে রপ্তানি করুন',
   'csv.undoUnavailable':
     'এই ইম্পোর্টে এমন কোনো ওয়ার্কআউট নেই যার মূল তথ্য যাচাই করা যায়।',

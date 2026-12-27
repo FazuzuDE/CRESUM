@@ -1,4 +1,31 @@
 export default {
+  'csv.identityImport': 'Nhập',
+  'csv.identityVerified': 'Bản ghi trùng đã xác minh',
+  'csv.identityReady': 'Sẵn sàng nhập',
+  'csv.identityNeedsReview': 'Cần đối chiếu',
+  'csv.identityUnits': 'Đơn vị khối lượng',
+  'csv.identityCollision': 'Các buổi tập có cùng giờ bắt đầu',
+  'csv.identityHint':
+    'Đã có một buổi tập trong lịch sử. Hãy đối chiếu dữ liệu trong tệp trước khi nhập.',
+  'csv.identityReview': 'Đối chiếu bản ghi ({{count}})',
+  'csv.identityTitle': 'Đối chiếu buổi tập',
+  'csv.identityHistory': 'TRONG LỊCH SỬ',
+  'csv.identitySaved': 'Đã lưu',
+  'csv.identityPreserve': 'Buổi tập đã lưu sẽ không thay đổi.',
+  'csv.identityFile': 'TỪ TỆP',
+  'csv.identityChanged': 'Dữ liệu đã thay đổi',
+  'csv.identityUncertain':
+    'Không thể xác định chắc chắn đây có phải là một buổi tập riêng hay không. Bản ghi đã lưu sẽ giữ nguyên.',
+  'csv.identitySkip': 'Bỏ qua',
+  'csv.identitySeparate': 'Thêm riêng',
+  'csv.identityFurtherReview': 'Cần kiểm tra thêm trước khi thêm riêng.',
+  'csv.identitySelected': 'Thêm: {{added}} · Bỏ qua: {{skipped}}',
+  'csv.identityChoose': 'Chọn thao tác cho từng bản ghi.',
+  'csv.identityBeforeConfirm':
+    'Không có gì được lưu cho đến khi bạn xác nhận nhập.',
+  'csv.identitySkipped': 'Các bản ghi được chủ động bỏ qua',
+  'csv.identityStale':
+    'Dữ liệu đã thay đổi. Hãy kiểm tra lại các bản ghi trước khi nhập.',
   'csv.export': 'Xuất lịch sử tập luyện dưới dạng CSV',
   'csv.undoUnavailable':
     'Lần nhập này không có buổi tập nào có dữ liệu gốc xác minh được.',

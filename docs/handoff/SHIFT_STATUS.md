@@ -1,5 +1,9 @@
 # CRESUM shift status
 
+## 2026-12-27 — CSV identity review after exercise settings
+
+[#662](https://github.com/FazuzuDE/CRESUM/pull/662) merged at `e30ad75f74bc48745d09d3ac158e45d6d4757e7c`; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52097428082) passed 13/13. Exact PR CI [52096076779](https://github.com/FazuzuDE/CRESUM/actions/runs/52096076779) passed 13/13; owner accepted exact rendered Raw RU 398/320 candidate after Lead correction of active gym step across themes. Native QA pending. Lead owns [#646](https://github.com/FazuzuDE/CRESUM/issues/646), owner approved four comparison states. Preserve existing history, explicit group choice and final confirmation; all 75 locale variants preserved alongside #662. Preliminary combined local checks and actual rendered review passed; exact published-candidate CI/visual verification still mandatory. Single numbered PR queue; no public release inferred.
+
 ## 2026-12-27 — Exercise header and gym presets
 
 Agent B (Кузьма) · [#641](https://github.com/FazuzuDE/CRESUM/issues/641) ·

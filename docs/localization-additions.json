@@ -13490,5 +13490,173 @@
     "context": "StringLiteral/BinaryExpression/ConditionalExpression/JsxExpression/JsxAttribute:title",
     "kind": "internal",
     "reason": "Equipment identifier, exercise action, phase, section, icon or accessibility state. Visible labels use the locale catalog."
+  },
+  {
+    "file": "components/CsvIdentityReview.tsx",
+    "line": 94,
+    "text": "`${time} · UTC${offset < 0 ? '−' : '+'}${hours}:${minutes}`",
+    "context": "TemplateExpression/ReturnStatement/Block/ArrowFunction/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Standard timestamp, numeric/source-group separator or interpolated locale message; not independent prose."
+  },
+  {
+    "file": "components/CsvIdentityReview.tsx",
+    "line": 100,
+    "text": "entry.singleSummary",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ArrowFunction/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Locale catalog message key passed to t; translated in current locale registry."
+  },
+  {
+    "file": "components/CsvIdentityReview.tsx",
+    "line": 101,
+    "text": "entry.bilateralSummary",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ArrowFunction/VariableDeclaration",
+    "kind": "internal",
+    "reason": "Locale catalog message key passed to t; translated in current locale registry."
+  },
+  {
+    "file": "components/CsvIdentityReview.tsx",
+    "line": 142,
+    "text": "` · ${t('common.setCount', { count: sets.length })}`",
+    "context": "TemplateExpression/ConditionalExpression/JsxExpression/JsxElement/JsxFragment",
+    "kind": "internal",
+    "reason": "Standard timestamp, numeric/source-group separator or interpolated locale message; not independent prose."
+  },
+  {
+    "file": "components/CsvIdentityReview.tsx",
+    "line": 148,
+    "text": "`${number(index + 1)} · `",
+    "context": "TemplateExpression/ConditionalExpression/JsxExpression/JsxElement/JsxElement",
+    "kind": "internal",
+    "reason": "Standard timestamp, numeric/source-group separator or interpolated locale message; not independent prose."
+  },
+  {
+    "file": "components/CsvIdentityReview.tsx",
+    "line": 229,
+    "text": "` · №${incoming.groupNumber}`",
+    "context": "TemplateExpression/ConditionalExpression/JsxExpression/JsxElement/JsxElement",
+    "kind": "internal",
+    "reason": "Standard timestamp, numeric/source-group separator or interpolated locale message; not independent prose."
+  },
+  {
+    "file": "components/CsvIdentityReview.tsx",
+    "line": 329,
+    "text": "radio-button-on",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Ionicons glyph name, with localized accessibility label."
+  },
+  {
+    "file": "components/CsvIdentityReview.tsx",
+    "line": 329,
+    "text": "radio-button-off",
+    "context": "StringLiteral/ConditionalExpression/JsxExpression/JsxAttribute:name/JsxAttributes",
+    "kind": "internal",
+    "reason": "Ionicons glyph name, with localized accessibility label."
+  },
+  {
+    "file": "components/WorkoutCsvImportReview.tsx",
+    "line": 162,
+    "text": "CSV review changed before confirmation.",
+    "context": "StringLiteral/NewExpression/PropertyAssignment:problem/ObjectLiteralExpression/CallExpression",
+    "kind": "diagnostic",
+    "reason": "Typed csv_identity_review AppError; UI renders the localized csv.identityStale via presentAppError, never the diagnostic."
+  },
+  {
+    "file": "components/WorkoutCsvImportReview.tsx",
+    "line": 176,
+    "text": "CSV review changed before confirmation.",
+    "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "Typed csv_identity_review AppError; UI renders the localized csv.identityStale via presentAppError, never the diagnostic."
+  },
+  {
+    "file": "components/WorkoutCsvImportReview.tsx",
+    "line": 205,
+    "text": "csv.identityReady",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ArrayLiteralExpression/ArrayLiteralExpression",
+    "kind": "internal",
+    "reason": "Locale catalog message key passed to t; translated in current locale registry."
+  },
+  {
+    "file": "components/WorkoutCsvImportReview.tsx",
+    "line": 206,
+    "text": "backup.new",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/ArrayLiteralExpression/ArrayLiteralExpression",
+    "kind": "internal",
+    "reason": "Locale catalog message key passed to t; translated in current locale registry."
+  },
+  {
+    "file": "components/WorkoutCsvImportReview.tsx",
+    "line": 340,
+    "text": "csv.identityUnits",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Locale catalog message key passed to t; translated in current locale registry."
+  },
+  {
+    "file": "components/WorkoutCsvImportReview.tsx",
+    "line": 341,
+    "text": "csv.units",
+    "context": "StringLiteral/ConditionalExpression/CallExpression/JsxExpression/JsxElement",
+    "kind": "internal",
+    "reason": "Locale catalog message key passed to t; translated in current locale registry."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 285,
+    "text": "CRESUM",
+    "context": "StringLiteral/BinaryExpression/CallExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Existing CSV source discriminator or external header literal; not app copy."
+  },
+  {
+    "file": "lib/workout-csv-import.ts",
+    "line": 383,
+    "text": "CRESUM",
+    "context": "StringLiteral/BinaryExpression/CallExpression/VariableDeclaration/VariableDeclarationList",
+    "kind": "internal",
+    "reason": "Existing CSV source discriminator or external header literal; not app copy."
+  },
+  {
+    "file": "lib/workout-csv-preview.ts",
+    "line": 561,
+    "text": "workout #",
+    "context": "StringLiteral/CallExpression/BinaryExpression/PropertyAssignment:externalGroupNumber/ObjectLiteralExpression",
+    "kind": "internal",
+    "reason": "Existing CSV source discriminator or external header literal; not app copy."
+  },
+  {
+    "file": "lib/workout-store.ts",
+    "line": 925,
+    "text": "A previously imported workout group changed. Review the matching workouts before importing.",
+    "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "Typed csv_identity_review AppError; UI renders the localized csv.identityStale via presentAppError, never the diagnostic."
+  },
+  {
+    "file": "lib/workout-store.ts",
+    "line": 942,
+    "text": "The previous imported workout changed after review.",
+    "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "Typed csv_identity_review AppError; UI renders the localized csv.identityStale via presentAppError, never the diagnostic."
+  },
+  {
+    "file": "lib/workout-store.ts",
+    "line": 956,
+    "text": "The previous imported workout cannot be identified safely. Review the matching workouts before importing.",
+    "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "Typed csv_identity_review AppError; UI renders the localized csv.identityStale via presentAppError, never the diagnostic."
+  },
+  {
+    "file": "lib/workout-store.ts",
+    "line": 990,
+    "text": "A matching imported workout requires review.",
+    "context": "StringLiteral/NewExpression/ThrowStatement/IfStatement/Block",
+    "kind": "diagnostic",
+    "reason": "Typed csv_identity_review AppError; UI renders the localized csv.identityStale via presentAppError, never the diagnostic."
   }
 ]

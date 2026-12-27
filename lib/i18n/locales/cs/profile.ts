@@ -1,4 +1,30 @@
 export default {
+  'csv.identityImport': 'Importovat',
+  'csv.identityVerified': 'Potvrzené duplicity',
+  'csv.identityReady': 'Připraveno k importu',
+  'csv.identityNeedsReview': 'Vyžaduje kontrolu',
+  'csv.identityUnits': 'Jednotky hmotnosti',
+  'csv.identityCollision': 'Záznamy se stejným časem',
+  'csv.identityHint':
+    'V historii už je trénink. Před importem porovnejte údaje ze souboru.',
+  'csv.identityReview': 'Porovnat záznamy ({{count}})',
+  'csv.identityTitle': 'Porovnání tréninků',
+  'csv.identityHistory': 'V HISTORII',
+  'csv.identitySaved': 'Uloženo',
+  'csv.identityPreserve': 'Uložený trénink se nezmění.',
+  'csv.identityFile': 'ZE SOUBORU',
+  'csv.identityChanged': 'Údaje se změnily',
+  'csv.identityUncertain':
+    'Nelze jednoznačně určit, zda jde o samostatný trénink. Uložený záznam zůstane beze změny.',
+  'csv.identitySkip': 'Přeskočit',
+  'csv.identitySeparate': 'Přidat samostatně',
+  'csv.identityFurtherReview': 'Samostatné přidání vyžaduje další kontrolu.',
+  'csv.identitySelected': 'Přidat: {{added}} · Přeskočit: {{skipped}}',
+  'csv.identityChoose': 'Zvolte akci pro každý záznam.',
+  'csv.identityBeforeConfirm': 'Nic se neuloží, dokud nepotvrdíte import.',
+  'csv.identitySkipped': 'Výslovně přeskočené záznamy',
+  'csv.identityStale':
+    'Údaje se změnily. Před importem záznamy znovu zkontrolujte.',
   'csv.export': 'Exportovat historii tréninků do CSV',
   'csv.undoUnavailable':
     'Tento import neobsahuje tréninky, jejichž původní data lze ověřit.',

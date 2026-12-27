@@ -1,4 +1,32 @@
 export default {
+  'csv.identityImport': 'I-import',
+  'csv.identityVerified': 'Mga kumpirmadong dobleng tala',
+  'csv.identityReady': 'Handa nang i-import',
+  'csv.identityNeedsReview': 'Kailangang suriin',
+  'csv.identityUnits': 'Mga yunit ng timbang',
+  'csv.identityCollision': 'Mga ehersisyong magkapareho ang oras ng simula',
+  'csv.identityHint':
+    'May ehersisyo na sa kasaysayan. Ihambing ang datos ng file bago mag-import.',
+  'csv.identityReview': 'Ihambing ang mga tala ({{count}})',
+  'csv.identityTitle': 'Paghahambing ng ehersisyo',
+  'csv.identityHistory': 'SA KASAYSAYAN',
+  'csv.identitySaved': 'Naka-save',
+  'csv.identityPreserve': 'Hindi magbabago ang naka-save na ehersisyo.',
+  'csv.identityFile': 'MULA SA FILE',
+  'csv.identityChanged': 'Nagbago ang datos',
+  'csv.identityUncertain':
+    'Hindi matiyak kung hiwalay na ehersisyo ito. Mananatiling hindi nagbabago ang naka-save na tala.',
+  'csv.identitySkip': 'Laktawan',
+  'csv.identitySeparate': 'Idagdag nang hiwalay',
+  'csv.identityFurtherReview':
+    'Kailangan ng karagdagang pagsusuri upang idagdag nang hiwalay.',
+  'csv.identitySelected': 'Idagdag: {{added}} · Laktawan: {{skipped}}',
+  'csv.identityChoose': 'Pumili ng aksyon para sa bawat tala.',
+  'csv.identityBeforeConfirm':
+    "Walang mase-save hangga't hindi mo kinukumpirma ang pag-import.",
+  'csv.identitySkipped': 'Mga talang sadyang nilaktawan',
+  'csv.identityStale':
+    'Nagbago ang datos. Suriin muli ang mga tala bago mag-import.',
   'csv.export': 'I-export ang kasaysayan ng workout bilang CSV',
   'csv.undoUnavailable':
     'Walang workout mula sa import na ito na mabeberipika ang orihinal na nilalaman.',

@@ -1,4 +1,32 @@
 export default {
+  'csv.identityImport': 'Importa',
+  'csv.identityVerified': 'Duplicati confermati',
+  'csv.identityReady': 'Pronti per l’importazione',
+  'csv.identityNeedsReview': 'Da verificare',
+  'csv.identityUnits': 'Unità di peso',
+  'csv.identityCollision': 'Registrazioni con lo stesso orario',
+  'csv.identityHint':
+    'Nella cronologia è già presente un allenamento. Confronta i dati del file prima di importare.',
+  'csv.identityReview': 'Confronta registrazioni ({{count}})',
+  'csv.identityTitle': 'Confronto degli allenamenti',
+  'csv.identityHistory': 'NELLA CRONOLOGIA',
+  'csv.identitySaved': 'Salvato',
+  'csv.identityPreserve': 'L’allenamento salvato non verrà modificato.',
+  'csv.identityFile': 'DAL FILE',
+  'csv.identityChanged': 'Dati modificati',
+  'csv.identityUncertain':
+    'Non è possibile stabilire con certezza se si tratta di un allenamento distinto. La registrazione salvata rimarrà invariata.',
+  'csv.identitySkip': 'Ignora',
+  'csv.identitySeparate': 'Aggiungi separatamente',
+  'csv.identityFurtherReview':
+    'L’aggiunta separata richiede un’ulteriore verifica.',
+  'csv.identitySelected': 'Aggiungi: {{added}} · Ignora: {{skipped}}',
+  'csv.identityChoose': 'Scegli un’azione per ogni registrazione.',
+  'csv.identityBeforeConfirm':
+    'Non verrà salvato nulla fino alla conferma dell’importazione.',
+  'csv.identitySkipped': 'Registrazioni ignorate esplicitamente',
+  'csv.identityStale':
+    'I dati sono cambiati. Confronta di nuovo le registrazioni prima di importare.',
   'csv.export': 'Esporta la cronologia degli allenamenti in CSV',
   'csv.undoUnavailable':
     'Questa importazione non contiene allenamenti di cui si possano verificare i dati originali.',

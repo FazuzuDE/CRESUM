@@ -1,4 +1,31 @@
 export default {
+  'csv.identityImport': 'Імпортувати',
+  'csv.identityVerified': 'Підтверджені дублікати',
+  'csv.identityReady': 'Готові до імпорту',
+  'csv.identityNeedsReview': 'Потребують звірки',
+  'csv.identityUnits': 'Одиниці ваги',
+  'csv.identityCollision': 'Записи з однаковим часом',
+  'csv.identityHint':
+    'В історії вже є тренування. Звірте дані з файлу перед імпортом.',
+  'csv.identityReview': 'Звірити записи ({{count}})',
+  'csv.identityTitle': 'Звірка тренувань',
+  'csv.identityHistory': 'В ІСТОРІЇ',
+  'csv.identitySaved': 'Збережено',
+  'csv.identityPreserve': 'Збережене тренування не зміниться.',
+  'csv.identityFile': 'З ФАЙЛУ',
+  'csv.identityChanged': 'Дані змінилися',
+  'csv.identityUncertain':
+    'Неможливо однозначно визначити, чи це окреме тренування. Збережений запис залишиться без змін.',
+  'csv.identitySkip': 'Пропустити',
+  'csv.identitySeparate': 'Додати окремо',
+  'csv.identityFurtherReview':
+    'Окреме додавання потребує додаткової перевірки.',
+  'csv.identitySelected': 'Додати: {{added}} · Пропустити: {{skipped}}',
+  'csv.identityChoose': 'Виберіть дію для кожного запису.',
+  'csv.identityBeforeConfirm':
+    'До підтвердження імпорту нічого не буде збережено.',
+  'csv.identitySkipped': 'Свідомо пропущені записи',
+  'csv.identityStale': 'Дані змінилися. Звірте записи знову перед імпортом.',
   'csv.export': 'Експортувати історію тренувань у CSV',
   'csv.undoUnavailable':
     'У цьому імпорті немає тренувань, початкові дані яких можна перевірити.',

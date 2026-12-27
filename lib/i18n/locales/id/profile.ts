@@ -1,4 +1,32 @@
 export default {
+  'csv.identityImport': 'Impor',
+  'csv.identityVerified': 'Duplikat terverifikasi',
+  'csv.identityReady': 'Siap diimpor',
+  'csv.identityNeedsReview': 'Perlu ditinjau',
+  'csv.identityUnits': 'Satuan berat',
+  'csv.identityCollision': 'Latihan dengan waktu mulai yang sama',
+  'csv.identityHint':
+    'Sudah ada latihan di riwayat. Bandingkan data dalam berkas sebelum mengimpor.',
+  'csv.identityReview': 'Bandingkan catatan ({{count}})',
+  'csv.identityTitle': 'Bandingkan latihan',
+  'csv.identityHistory': 'DALAM RIWAYAT',
+  'csv.identitySaved': 'Tersimpan',
+  'csv.identityPreserve': 'Latihan yang tersimpan tidak akan berubah.',
+  'csv.identityFile': 'DARI BERKAS',
+  'csv.identityChanged': 'Data berubah',
+  'csv.identityUncertain':
+    'Tidak dapat dipastikan apakah ini latihan yang terpisah. Catatan yang tersimpan tidak akan berubah.',
+  'csv.identitySkip': 'Lewati',
+  'csv.identitySeparate': 'Tambahkan secara terpisah',
+  'csv.identityFurtherReview':
+    'Penambahan secara terpisah memerlukan pemeriksaan lebih lanjut.',
+  'csv.identitySelected': 'Tambahkan: {{added}} · Lewati: {{skipped}}',
+  'csv.identityChoose': 'Pilih tindakan untuk setiap catatan.',
+  'csv.identityBeforeConfirm':
+    'Tidak ada yang disimpan sampai Anda mengonfirmasi impor.',
+  'csv.identitySkipped': 'Catatan yang sengaja dilewati',
+  'csv.identityStale':
+    'Data berubah. Tinjau kembali catatan sebelum mengimpor.',
   'csv.export': 'Ekspor riwayat latihan sebagai CSV',
   'csv.undoUnavailable':
     'Impor ini tidak berisi latihan yang data aslinya dapat diverifikasi.',

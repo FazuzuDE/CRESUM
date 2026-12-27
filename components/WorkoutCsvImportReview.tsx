@@ -1,14 +1,16 @@
-import { useMemo, useRef, useState } from 'react';
-import { View } from 'react-native';
+import { useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { Pressable, View } from 'react-native';
 import { catalogLabel, searchLocalizedExercises } from '@/lib/i18n/catalog';
 import { presentAppError } from '@/lib/i18n/errors';
 import { formatNumber } from '@/lib/i18n/format';
-import { spacing, typography } from '@/lib/theme';
+import { radius, spacing, typography } from '@/lib/theme';
 import type { WeightUnit } from '@/lib/weight-units';
 import {
   csvImportReview,
   finalizeCsvHistory,
   type CsvHistoryEntry,
+  type CsvIdentityConflict,
+  type CsvIdentityResolution,
 } from '@/lib/workout-csv-import';
 import type { WorkoutCsvPreview } from '@/lib/workout-csv-preview';
 import type { WorkoutSession } from '@/lib/workout-model';
@@ -24,6 +26,8 @@ import {
   LocalizedTextInput as TextInput,
 } from './LayoutDirection';
 import { useLocalization } from './LocalizationProvider';
+import { CsvIdentityReview, countIdentityChoices } from './CsvIdentityReview';
+import { AppError } from '@/lib/app-error';
 
 export type CommitCsvHistory = (
   entries: readonly CsvHistoryEntry[],
@@ -56,17 +60,86 @@ export function WorkoutCsvImportReview({
   const [unit, setUnit] = useState<WeightUnit>();
   const [editing, setEditing] = useState<Review['exercises'][number]>();
   const [query, setQuery] = useState('');
+  const [identityOpen, setIdentityOpen] = useState(false);
+  const [identityChoices, setIdentityChoices] = useState(
+    new Map<string, CsvIdentityResolution>(),
+  );
+  const [resolutions, setResolutions] = useState(
+    new Map<string, CsvIdentityResolution>(),
+  );
   const [confirmation, setConfirmation] = useState<Review>();
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState<{ problem: unknown }>();
   const [result, setResult] = useState<
-    Awaited<ReturnType<CommitCsvHistory>> & { skippedRows: number }
+    Awaited<ReturnType<CommitCsvHistory>> & {
+      skippedRows: number;
+      identitySkipped: number;
+      identityReviewed: boolean;
+    }
   >();
   const committing = useRef(false);
-  const review = useMemo(
+  const rawReview = useMemo(
     () => csvImportReview(preview, history, choices, unit),
     [preview, history, choices, unit],
   );
+  const review = useMemo(
+    () =>
+      resolutions.size
+        ? csvImportReview(preview, history, choices, unit, resolutions)
+        : rawReview,
+    [preview, history, choices, unit, resolutions, rawReview],
+  );
+  const currentReview = useRef(review);
+  const currentDisabled = useRef(disabled);
+  useLayoutEffect(() => {
+    currentReview.current = review;
+    currentDisabled.current = disabled;
+    return () => {
+      currentDisabled.current = true;
+    };
+  }, [review, disabled]);
+  const clearIdentity = () => {
+    setResolutions(new Map());
+    setIdentityChoices(new Map());
+    setConfirmation(undefined);
+    setResult(undefined);
+  };
+  const chooseIdentity = (
+    conflict: CsvIdentityConflict,
+    sourceKey: string,
+    choice: 'skip' | 'import',
+  ) => {
+    if (choice === 'import' && !conflict.resolutionSupported) return;
+    setIdentityChoices((previous) => {
+      const old = previous.get(conflict.legacyId);
+      const next = new Map(
+        old?.reviewToken === conflict.reviewToken ? old.choices : undefined,
+      );
+      next.set(sourceKey, choice);
+      return new Map(previous).set(conflict.legacyId, {
+        reviewToken: conflict.reviewToken,
+        choices: next,
+      });
+    });
+  };
+  const finishIdentity = () => {
+    if (
+      !countIdentityChoices(rawReview.identityConflicts, identityChoices)
+        .complete
+    )
+      return;
+    setResolutions(
+      new Map(
+        rawReview.identityConflicts.map((conflict) => [
+          conflict.legacyId,
+          identityChoices.get(conflict.legacyId)!,
+        ]),
+      ),
+    );
+    setIdentityOpen(false);
+    setResult(undefined);
+    setError(undefined);
+  };
   const catalog = useMemo(
     () => (editing ? searchLocalizedExercises({ query }, locale, true) : []),
     [editing, query, locale],
@@ -76,18 +149,41 @@ export function WorkoutCsvImportReview({
   const blocked = disabled || saving;
   const select = (exerciseId: string | null) => {
     if (!editing) return;
+    clearIdentity();
     setChoices((previous) => new Map(previous).set(editing.key, exerciseId));
     setEditing(undefined);
   };
   const commit = async () => {
     if (!confirmation || blocked || committing.current) return;
+    if (
+      confirmation !== currentReview.current ||
+      confirmation.identityConflicts.length ||
+      confirmation.needsUnit ||
+      confirmation.unresolved
+    ) {
+      setConfirmation(undefined);
+      setError({
+        problem: new AppError(
+          'csv_identity_review',
+          'CSV review changed before confirmation.',
+        ),
+      });
+      return;
+    }
     committing.current = true;
     setSaving(true);
     setResult(undefined);
     setError(undefined);
     try {
       const entries = await finalizeCsvHistory(confirmation.entries);
-      const committed = await onImport(entries);
+      if (confirmation !== currentReview.current || currentDisabled.current)
+        throw new AppError(
+          'csv_identity_review',
+          'CSV review changed before confirmation.',
+        );
+      const committed = entries.length
+        ? await onImport(entries)
+        : { added: 0, duplicates: 0 };
       // The confirmed review excluded candidates before commit; the store can
       // also reject duplicates that appeared in the meantime. Report the two
       // disjoint sets and the rows skipped in this confirmed attempt, not the
@@ -96,6 +192,8 @@ export function WorkoutCsvImportReview({
         added: committed.added,
         duplicates: confirmation.duplicates + committed.duplicates,
         skippedRows: confirmation.skippedRows,
+        identitySkipped: confirmation.identitySkipped,
+        identityReviewed: rawReview.identityConflicts.length > 0,
       });
       setConfirmation(undefined);
     } catch (problem) {
@@ -108,10 +206,51 @@ export function WorkoutCsvImportReview({
   };
   const report = (value: Review) =>
     [
-      [t('backup.new'), value.entries.length],
-      [t('csv.possibleDuplicates'), value.duplicates],
+      [
+        t(
+          rawReview.identityConflicts.length
+            ? 'csv.identityReady'
+            : 'backup.new',
+        ),
+        value.entries.length,
+      ],
+      ...(value.identityConflicts.length
+        ? [
+            [
+              t('csv.identityNeedsReview'),
+              value.identityConflicts.reduce(
+                (sum, conflict) => sum + conflict.incoming.length,
+                0,
+              ),
+            ] as const,
+          ]
+        : []),
+      ...(!rawReview.identityConflicts.length || value.duplicates
+        ? [
+            [
+              rawReview.identityConflicts.length
+                ? t('csv.identityVerified')
+                : t('csv.possibleDuplicates'),
+              value.duplicates,
+            ] as const,
+          ]
+        : []),
+      ...(value.identitySkipped
+        ? [[t('csv.identitySkipped'), value.identitySkipped] as const]
+        : []),
       [t('csv.skippedRows'), value.skippedRows],
     ] as const;
+  if (identityOpen)
+    return (
+      <CsvIdentityReview
+        conflicts={rawReview.identityConflicts}
+        choices={identityChoices}
+        disabled={blocked}
+        onChoice={chooseIdentity}
+        onContinue={finishIdentity}
+        onClose={() => setIdentityOpen(false)}
+      />
+    );
   if (editing) {
     return (
       <AppFlatList
@@ -168,6 +307,7 @@ export function WorkoutCsvImportReview({
       <AppFlatList
         key="csv-mapping"
         dockAware
+        hideScrollReturn={rawReview.identityConflicts.length > 0}
         data={review.exercises}
         keyExtractor={(item) => item.key}
         contentContainerStyle={s.content}
@@ -183,41 +323,111 @@ export function WorkoutCsvImportReview({
         }
         ListHeaderComponent={
           <View style={s.section}>
-            <Text style={s.title} accessibilityRole="header">
+            <Text
+              style={
+                rawReview.identityConflicts.length ? s.conflictTitle : s.title
+              }
+              accessibilityRole="header"
+            >
               {t(preview.source === 'CRESUM' ? 'backup.import' : 'csv.match')}
             </Text>
-            <GlassCard style={s.section}>
-              {report(review).map(([label, count]) => (
-                <Text key={label} style={s.body}>
-                  {label} · {formatNumber(locale, count)}
-                </Text>
-              ))}
+            <GlassCard
+              style={rawReview.identityConflicts.length ? s.summary : s.section}
+            >
+              {report(review).map(([label, count]) =>
+                rawReview.identityConflicts.length ? (
+                  <View key={label} style={s.countRow}>
+                    <Text style={[s.body, s.flex]}>{label}</Text>
+                    <Text style={s.count}>{formatNumber(locale, count)}</Text>
+                  </View>
+                ) : (
+                  <Text key={label} style={s.body}>
+                    {label} · {formatNumber(locale, count)}
+                  </Text>
+                ),
+              )}
               {review.unresolved > 0 ? (
                 <Text style={s.copy}>{t('csv.matchNeeded')}</Text>
               ) : null}
               {showUnits ? (
-                <View style={s.section}>
-                  <Text style={s.body}>{t('csv.units')}</Text>
+                <View
+                  style={
+                    rawReview.identityConflicts.length ? s.summary : s.section
+                  }
+                >
+                  {rawReview.identityConflicts.length ? (
+                    <View style={s.divider} />
+                  ) : null}
+                  <Text
+                    style={rawReview.identityConflicts.length ? s.copy : s.body}
+                  >
+                    {t(
+                      rawReview.identityConflicts.length
+                        ? 'csv.identityUnits'
+                        : 'csv.units',
+                    )}
+                  </Text>
                   {(['kg', 'lb'] as const).map((value) => (
                     <AppButton
                       key={value}
                       title={value}
                       presentation="choice"
+                      compactChoice={rawReview.identityConflicts.length > 0}
                       selected={unit === value}
                       disabled={blocked}
-                      onPress={() => setUnit(value)}
+                      onPress={() => {
+                        if (unit !== value) {
+                          clearIdentity();
+                          setUnit(value);
+                        }
+                      }}
                     />
                   ))}
                 </View>
               ) : null}
             </GlassCard>
+            {rawReview.identityConflicts.length ? (
+              <GlassCard style={s.conflictCard}>
+                <Text style={s.conflictHeading}>
+                  {t('csv.identityCollision')}
+                </Text>
+                <Text style={s.copy}>{t('csv.identityHint')}</Text>
+                <AppButton
+                  title={t('csv.identityReview', {
+                    count: rawReview.identityConflicts.reduce(
+                      (sum, conflict) => sum + conflict.incoming.length,
+                      0,
+                    ),
+                  })}
+                  subtleOutline
+                  disabled={
+                    blocked || review.unresolved > 0 || review.needsUnit
+                  }
+                  onPress={() => {
+                    setIdentityChoices(new Map(resolutions));
+                    setIdentityOpen(true);
+                  }}
+                />
+              </GlassCard>
+            ) : null}
             <AppButton
-              title={t('backup.importCount', { count: review.entries.length })}
+              title={
+                review.identityConflicts.length
+                  ? t('csv.identityImport')
+                  : !review.entries.length && review.identitySkipped
+                    ? t('common.done')
+                    : t('backup.importCount', { count: review.entries.length })
+              }
+              secondary={review.identityConflicts.length > 0}
+              neutralText={review.identityConflicts.length > 0}
+              dimWhenDisabled={!review.identityConflicts.length}
+              mutedDisabledText={review.identityConflicts.length > 0}
               disabled={
                 blocked ||
                 review.unresolved > 0 ||
                 review.needsUnit ||
-                !review.entries.length
+                review.identityConflicts.length > 0 ||
+                (!review.entries.length && !review.identitySkipped)
               }
               onPress={() => setConfirmation(review)}
             />
@@ -228,8 +438,16 @@ export function WorkoutCsvImportReview({
                 </Text>
                 {result.duplicates ? (
                   <Text style={s.copy}>
-                    {t('csv.possibleDuplicates')} ·{' '}
-                    {formatNumber(locale, result.duplicates)}
+                    {result.identityReviewed
+                      ? t('csv.identityVerified')
+                      : t('csv.possibleDuplicates')}{' '}
+                    · {formatNumber(locale, result.duplicates)}
+                  </Text>
+                ) : null}
+                {result.identitySkipped ? (
+                  <Text style={s.copy}>
+                    {t('csv.identitySkipped')} ·{' '}
+                    {formatNumber(locale, result.identitySkipped)}
                   </Text>
                 ) : null}
                 <Text style={s.copy}>
@@ -248,30 +466,57 @@ export function WorkoutCsvImportReview({
             ) : null}
           </View>
         }
-        renderItem={({ item }) => (
-          <AppButton
-            title={item.name}
-            detail={
-              item.exerciseId
-                ? catalogLabel(
-                    locale,
-                    'exercise',
-                    item.exerciseId,
-                    item.exerciseId,
-                  )
-                : item.exerciseId === null
-                  ? t('csv.skippedExercise')
-                  : t('csv.match')
-            }
-            presentation="row"
-            secondary
-            disabled={blocked}
-            onPress={() => {
-              setQuery('');
-              setEditing(item);
-            }}
-          />
-        )}
+        renderItem={({ item }) =>
+          rawReview.identityConflicts.length ? (
+            <Pressable
+              accessibilityRole="button"
+              disabled={blocked}
+              accessibilityState={{ disabled: blocked }}
+              onPress={() => {
+                setQuery('');
+                setEditing(item);
+              }}
+              style={s.mappingCard}
+            >
+              <Text style={s.copy}>{item.name}</Text>
+              <Text style={s.heading}>
+                {item.exerciseId
+                  ? catalogLabel(
+                      locale,
+                      'exercise',
+                      item.exerciseId,
+                      item.exerciseId,
+                    )
+                  : item.exerciseId === null
+                    ? t('csv.skippedExercise')
+                    : t('csv.match')}
+              </Text>
+            </Pressable>
+          ) : (
+            <AppButton
+              title={item.name}
+              detail={
+                item.exerciseId
+                  ? catalogLabel(
+                      locale,
+                      'exercise',
+                      item.exerciseId,
+                      item.exerciseId,
+                    )
+                  : item.exerciseId === null
+                    ? t('csv.skippedExercise')
+                    : t('csv.match')
+              }
+              presentation="row"
+              secondary
+              disabled={blocked}
+              onPress={() => {
+                setQuery('');
+                setEditing(item);
+              }}
+            />
+          )
+        }
       />
       <Confirmation
         visible={!!confirmation}
@@ -289,9 +534,13 @@ export function WorkoutCsvImportReview({
               ].join('\n')
             : ''
         }
-        confirmLabel={t('backup.importCount', {
-          count: confirmation?.entries.length ?? 0,
-        })}
+        confirmLabel={
+          confirmation?.entries.length === 0 && confirmation.identitySkipped
+            ? t('common.done')
+            : t('backup.importCount', {
+                count: confirmation?.entries.length ?? 0,
+              })
+        }
         cancelLabel={t('common.cancel')}
         busy={saving}
         opaque
@@ -311,6 +560,33 @@ const useStyles = createThemedStyles((colors) => ({
     gap: spacing.sm,
   },
   section: { gap: spacing.sm },
+  summary: { gap: spacing.xs },
+  conflictTitle: {
+    ...typography.title1,
+    fontSize: 30,
+    lineHeight: 36,
+    maxWidth: '90%',
+    color: colors.textPrimary,
+  },
+  mappingCard: {
+    backgroundColor: colors.surface,
+    borderRadius: radius.xl,
+    padding: spacing.md,
+    gap: spacing.xs,
+    minHeight: 44,
+  },
+  countRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.xs },
+  flex: { flex: 1, minWidth: 0 },
+  count: { ...typography.headline, color: colors.textPrimary },
+  divider: { height: 1, backgroundColor: colors.separator },
+  heading: { ...typography.headline, color: colors.textPrimary },
+  conflictHeading: { ...typography.title3, color: colors.textPrimary },
+  conflictCard: {
+    gap: spacing.sm,
+    borderWidth: 1,
+    borderColor: colors.separator,
+    borderRadius: radius.xl,
+  },
   title: { ...typography.largeTitle, color: colors.textPrimary },
   body: { ...typography.body, color: colors.textPrimary },
   copy: { ...typography.footnote, color: colors.textSecondary },

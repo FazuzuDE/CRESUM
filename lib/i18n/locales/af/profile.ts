@@ -1,4 +1,31 @@
 export default {
+  'csv.identityImport': 'Voer in',
+  'csv.identityVerified': 'Bevestigde duplikate',
+  'csv.identityReady': 'Gereed om in te voer',
+  'csv.identityNeedsReview': 'Moet nagegaan word',
+  'csv.identityUnits': 'Gewigseenhede',
+  'csv.identityCollision': 'Oefensessies met dieselfde begintyd',
+  'csv.identityHint':
+    'Daar is reeds ’n sessie in die geskiedenis. Vergelyk die lêer se besonderhede voor invoer.',
+  'csv.identityReview': 'Vergelyk rekords ({{count}})',
+  'csv.identityTitle': 'Vergelyk oefensessies',
+  'csv.identityHistory': 'IN GESKIEDENIS',
+  'csv.identitySaved': 'Gestoor',
+  'csv.identityPreserve': 'Die gestoorde oefensessie bly onveranderd.',
+  'csv.identityFile': 'UIT DIE LÊER',
+  'csv.identityChanged': 'Data het verander',
+  'csv.identityUncertain':
+    'Dit is nie moontlik om seker te bepaal of dit ’n aparte sessie is nie. Die gestoorde rekord bly onveranderd.',
+  'csv.identitySkip': 'Slaan oor',
+  'csv.identitySeparate': 'Voeg apart by',
+  'csv.identityFurtherReview': 'Aparte byvoeging vereis verdere kontrole.',
+  'csv.identitySelected': 'Voeg by: {{added}} · Slaan oor: {{skipped}}',
+  'csv.identityChoose': 'Kies ’n handeling vir elke rekord.',
+  'csv.identityBeforeConfirm':
+    'Niks word gestoor totdat jy die invoer bevestig nie.',
+  'csv.identitySkipped': 'Doelbewus oorgeslane rekords',
+  'csv.identityStale':
+    'Die data het verander. Gaan die rekords weer na voor invoer.',
   'csv.export': 'Voer oefengeskiedenis as CSV uit',
   'csv.undoUnavailable':
     'Die oorspronklike inhoud van geen oefensessie in dié invoer kan bevestig word nie.',

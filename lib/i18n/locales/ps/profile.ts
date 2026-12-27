@@ -1,4 +1,30 @@
 export default {
+  'csv.identityImport': 'واردول',
+  'csv.identityVerified': 'تایید شوي تکراري ثبتونه',
+  'csv.identityReady': 'واردولو ته چمتو',
+  'csv.identityNeedsReview': 'کتنې ته اړتیا لري',
+  'csv.identityUnits': 'د وزن واحدونه',
+  'csv.identityCollision': 'د یوه پیل وخت تمرینونه',
+  'csv.identityHint':
+    'په تاریخچه کې له مخکې یو تمرین شته. له واردولو مخکې د فایل معلومات پرتله کړئ.',
+  'csv.identityReview': 'ثبتونه پرتله کړئ ({{count}})',
+  'csv.identityTitle': 'د تمرینونو پرتله',
+  'csv.identityHistory': 'په تاریخچه کې',
+  'csv.identitySaved': 'خوندي شوی',
+  'csv.identityPreserve': 'خوندي شوی تمرین به بدل نه شي.',
+  'csv.identityFile': 'له فایل څخه',
+  'csv.identityChanged': 'معلومات بدل شوي',
+  'csv.identityUncertain':
+    'په ډاډ سره نه شي معلومېدای چې دا جلا تمرین دی که نه. خوندي شوی ثبت به بدل نه شي.',
+  'csv.identitySkip': 'پرېښودل',
+  'csv.identitySeparate': 'جلا ورزیاتول',
+  'csv.identityFurtherReview': 'جلا ورزیاتول نورې کتنې ته اړتیا لري.',
+  'csv.identitySelected': 'ورزیاتول: {{added}} · پرېښودل: {{skipped}}',
+  'csv.identityChoose': 'د هر ثبت لپاره یو عمل وټاکئ.',
+  'csv.identityBeforeConfirm':
+    'تر څو چې واردول تایید نه کړئ، هېڅ شی نه خوندي کېږي.',
+  'csv.identitySkipped': 'په خپله خوښه پرېښودل شوي ثبتونه',
+  'csv.identityStale': 'معلومات بدل شوي دي. له واردولو مخکې ثبتونه بیا وګورئ.',
   'csv.export': 'د روزنو تاریخچه د CSV په بڼه صادره کړئ',
   'csv.undoUnavailable':
     'په دې واردونه کې داسې روزنه نشته چې اصلي منځپانګه یې تاییدېدلی شي.',

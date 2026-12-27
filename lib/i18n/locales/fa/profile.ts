@@ -1,4 +1,30 @@
 export default {
+  'csv.identityImport': 'وارد کردن',
+  'csv.identityVerified': 'رکوردهای تکراری تأییدشده',
+  'csv.identityReady': 'آمادهٔ وارد کردن',
+  'csv.identityNeedsReview': 'نیازمند بررسی',
+  'csv.identityUnits': 'واحدهای وزن',
+  'csv.identityCollision': 'تمرین‌ها با زمان شروع یکسان',
+  'csv.identityHint':
+    'یک تمرین از قبل در تاریخچه وجود دارد. پیش از وارد کردن، اطلاعات فایل را مقایسه کنید.',
+  'csv.identityReview': 'مقایسهٔ رکوردها ({{count}})',
+  'csv.identityTitle': 'مقایسهٔ تمرین‌ها',
+  'csv.identityHistory': 'در تاریخچه',
+  'csv.identitySaved': 'ذخیره شده',
+  'csv.identityPreserve': 'تمرین ذخیره‌شده تغییر نمی‌کند.',
+  'csv.identityFile': 'از فایل',
+  'csv.identityChanged': 'داده‌ها تغییر کرده‌اند',
+  'csv.identityUncertain':
+    'نمی‌توان با اطمینان تعیین کرد که این تمرین جداگانه است یا نه. رکورد ذخیره‌شده بدون تغییر می‌ماند.',
+  'csv.identitySkip': 'رد کردن',
+  'csv.identitySeparate': 'افزودن جداگانه',
+  'csv.identityFurtherReview': 'افزودن جداگانه نیازمند بررسی بیشتر است.',
+  'csv.identitySelected': 'افزودن: {{added}} · رد کردن: {{skipped}}',
+  'csv.identityChoose': 'برای هر رکورد یک اقدام انتخاب کنید.',
+  'csv.identityBeforeConfirm': 'تا تأیید وارد کردن، هیچ چیز ذخیره نمی‌شود.',
+  'csv.identitySkipped': 'رکوردهایی که عمداً رد شده‌اند',
+  'csv.identityStale':
+    'داده‌ها تغییر کرده‌اند. پیش از وارد کردن دوباره رکوردها را بررسی کنید.',
   'csv.export': 'خروجی CSV از تاریخچهٔ تمرین',
   'csv.undoUnavailable':
     'در این درون‌ریزی، تمرینی که بتوان محتوای اولیهٔ آن را تأیید کرد وجود ندارد.',

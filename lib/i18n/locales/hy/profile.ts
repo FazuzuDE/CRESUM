@@ -1,4 +1,32 @@
 export default {
+  'csv.identityImport': 'Ներմուծել',
+  'csv.identityVerified': 'Հաստատված կրկնօրինակներ',
+  'csv.identityReady': 'Պատրաստ է ներմուծման',
+  'csv.identityNeedsReview': 'Ստուգման կարիք ունի',
+  'csv.identityUnits': 'Քաշի միավորներ',
+  'csv.identityCollision': 'Նույն մեկնարկի ժամով մարզումներ',
+  'csv.identityHint':
+    'Պատմության մեջ արդեն կա մարզում։ Ներմուծելուց առաջ համեմատեք ֆայլի տվյալները։',
+  'csv.identityReview': 'Համեմատել գրառումները ({{count}})',
+  'csv.identityTitle': 'Մարզումների համեմատում',
+  'csv.identityHistory': 'ՊԱՏՄՈՒԹՅԱՆ ՄԵՋ',
+  'csv.identitySaved': 'Պահված է',
+  'csv.identityPreserve': 'Պահված մարզումը չի փոխվի։',
+  'csv.identityFile': 'ՖԱՅԼԻՑ',
+  'csv.identityChanged': 'Տվյալները փոխվել են',
+  'csv.identityUncertain':
+    'Հնարավոր չէ վստահորեն որոշել՝ արդյոք սա առանձին մարզում է։ Պահված գրառումը կմնա անփոփոխ։',
+  'csv.identitySkip': 'Բաց թողնել',
+  'csv.identitySeparate': 'Ավելացնել առանձին',
+  'csv.identityFurtherReview':
+    'Առանձին ավելացնելու համար անհրաժեշտ է լրացուցիչ ստուգում։',
+  'csv.identitySelected': 'Ավելացնել՝ {{added}} · Բաց թողնել՝ {{skipped}}',
+  'csv.identityChoose': 'Յուրաքանչյուր գրառման համար ընտրեք գործողություն։',
+  'csv.identityBeforeConfirm':
+    'Ոչինչ չի պահպանվի, քանի դեռ չեք հաստատել ներմուծումը։',
+  'csv.identitySkipped': 'Գիտակցաբար բաց թողնված գրառումներ',
+  'csv.identityStale':
+    'Տվյալները փոխվել են։ Ներմուծելուց առաջ կրկին ստուգեք գրառումները։',
   'csv.export': 'Արտահանել մարզումների պատմությունը CSV ձևաչափով',
   'csv.undoUnavailable':
     'Այս ներմուծման մեջ չկա մարզում, որի սկզբնական բովանդակությունը հնարավոր է ստուգել։',

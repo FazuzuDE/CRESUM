@@ -1,5 +1,9 @@
 # CRESUM Decision Log
 
+## 2026-12-27 — CSV identity review (#646)
+
+Owner approved the four comparison states: inline mapping summary, saved and incoming facts, explicit skip/separate choice and safe skip-only for ambiguous changed grouped records. The saved workout is immutable. No inferred near-time matching, no silent overwrite, no storage write before final confirmation. Preserve the selected import subset and exact source IDs where trustworthy. [Boundary and evidence](C24_CSV_IDENTITY_REVIEW.md).
+
 ## 2026-12-27 — Local gym presets and exercise actions (#641)
 
 Owner selected header option 1 and requested small labels, a moving

@@ -1,4 +1,32 @@
 export default {
+  'csv.identityImport': 'Importa',
+  'csv.identityVerified': 'Duplicats confirmats',
+  'csv.identityReady': 'A punt per importar',
+  'csv.identityNeedsReview': 'Cal revisar',
+  'csv.identityUnits': 'Unitats de pes',
+  'csv.identityCollision': 'Entrades amb la mateixa hora',
+  'csv.identityHint':
+    'Ja hi ha un entrenament a l’historial. Compara les dades del fitxer abans d’importar.',
+  'csv.identityReview': 'Compara les entrades ({{count}})',
+  'csv.identityTitle': 'Compara els entrenaments',
+  'csv.identityHistory': 'A L’HISTORIAL',
+  'csv.identitySaved': 'Desat',
+  'csv.identityPreserve': 'L’entrenament desat no canviarà.',
+  'csv.identityFile': 'DEL FITXER',
+  'csv.identityChanged': 'Les dades han canviat',
+  'csv.identityUncertain':
+    'No es pot determinar amb certesa si és un entrenament diferent. El registre desat quedarà intacte.',
+  'csv.identitySkip': 'Omet',
+  'csv.identitySeparate': 'Afegeix per separat',
+  'csv.identityFurtherReview':
+    'Afegir per separat requereix una comprovació addicional.',
+  'csv.identitySelected': 'Afegeix: {{added}} · Omet: {{skipped}}',
+  'csv.identityChoose': 'Tria una acció per a cada entrada.',
+  'csv.identityBeforeConfirm':
+    'No es desarà res fins que confirmis la importació.',
+  'csv.identitySkipped': 'Entrades omeses expressament',
+  'csv.identityStale':
+    'Les dades han canviat. Torna a revisar les entrades abans d’importar.',
   'csv.export': 'Exporta l’historial d’entrenaments en CSV',
   'csv.undoUnavailable':
     'Aquesta importació no conté cap entrenament del qual es pugui verificar el contingut original.',

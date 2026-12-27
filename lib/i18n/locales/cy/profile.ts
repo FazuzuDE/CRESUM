@@ -1,4 +1,32 @@
 export default {
+  'csv.identityImport': 'Mewnforio',
+  'csv.identityVerified': "Dyblygiadau wedi'u cadarnhau",
+  'csv.identityReady': "Yn barod i'w mewnforio",
+  'csv.identityNeedsReview': 'Angen adolygu',
+  'csv.identityUnits': 'Unedau pwysau',
+  'csv.identityCollision': "Sesiynau â'r un amser dechrau",
+  'csv.identityHint':
+    "Mae sesiwn yn yr hanes eisoes. Cymharwch ddata'r ffeil cyn mewnforio.",
+  'csv.identityReview': 'Cymharu cofnodion ({{count}})',
+  'csv.identityTitle': 'Cymharu sesiynau',
+  'csv.identityHistory': 'YN YR HANES',
+  'csv.identitySaved': 'Wedi cadw',
+  'csv.identityPreserve': 'Ni fydd y sesiwn a gadwyd yn newid.',
+  'csv.identityFile': "O'R FFEIL",
+  'csv.identityChanged': "Mae'r data wedi newid",
+  'csv.identityUncertain':
+    "Ni ellir penderfynu'n sicr a yw hon yn sesiwn ar wahân. Ni fydd y cofnod a gadwyd yn newid.",
+  'csv.identitySkip': 'Hepgor',
+  'csv.identitySeparate': 'Ychwanegu ar wahân',
+  'csv.identityFurtherReview':
+    'Mae angen gwiriad ychwanegol i ychwanegu ar wahân.',
+  'csv.identitySelected': 'Ychwanegu: {{added}} · Hepgor: {{skipped}}',
+  'csv.identityChoose': 'Dewiswch weithred ar gyfer pob cofnod.',
+  'csv.identityBeforeConfirm':
+    "Ni chaiff dim ei gadw nes i chi gadarnhau'r mewnforio.",
+  'csv.identitySkipped': 'Cofnodion a hepgorwyd yn fwriadol',
+  'csv.identityStale':
+    "Mae'r data wedi newid. Gwiriwch y cofnodion eto cyn mewnforio.",
   'csv.export': 'Allforio hanes ymarfer corff fel CSV',
   'csv.undoUnavailable':
     'Nid oes gan y mewnforio hwn unrhyw weithfeydd y gellir gwirio eu cynnwys gwreiddiol.',

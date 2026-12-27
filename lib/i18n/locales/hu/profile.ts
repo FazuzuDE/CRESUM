@@ -1,4 +1,31 @@
 export default {
+  'csv.identityImport': 'Importálás',
+  'csv.identityVerified': 'Megerősített duplikátumok',
+  'csv.identityReady': 'Importra kész',
+  'csv.identityNeedsReview': 'Ellenőrzést igényel',
+  'csv.identityUnits': 'Súlymértékegységek',
+  'csv.identityCollision': 'Azonos kezdési idejű edzések',
+  'csv.identityHint':
+    'Az előzményekben már van egy edzés. Importálás előtt hasonlítsd össze a fájl adatait.',
+  'csv.identityReview': 'Bejegyzések összehasonlítása ({{count}})',
+  'csv.identityTitle': 'Edzések összehasonlítása',
+  'csv.identityHistory': 'AZ ELŐZMÉNYEKBEN',
+  'csv.identitySaved': 'Mentve',
+  'csv.identityPreserve': 'A mentett edzés nem változik.',
+  'csv.identityFile': 'A FÁJLBÓL',
+  'csv.identityChanged': 'Az adatok megváltoztak',
+  'csv.identityUncertain':
+    'Nem állapítható meg biztosan, hogy ez külön edzés-e. A mentett bejegyzés változatlan marad.',
+  'csv.identitySkip': 'Kihagyás',
+  'csv.identitySeparate': 'Külön hozzáadás',
+  'csv.identityFurtherReview': 'A külön hozzáadás további ellenőrzést igényel.',
+  'csv.identitySelected': 'Hozzáadás: {{added}} · Kihagyás: {{skipped}}',
+  'csv.identityChoose': 'Válassz műveletet minden bejegyzéshez.',
+  'csv.identityBeforeConfirm':
+    'Az import megerősítéséig semmi nem kerül mentésre.',
+  'csv.identitySkipped': 'Szándékosan kihagyott bejegyzések',
+  'csv.identityStale':
+    'Az adatok megváltoztak. Importálás előtt ellenőrizd újra a bejegyzéseket.',
   'csv.export': 'Edzéselőzmények exportálása CSV-be',
   'csv.undoUnavailable':
     'Ebben az importban nincsenek olyan edzések, amelyek eredeti adatai ellenőrizhetők.',

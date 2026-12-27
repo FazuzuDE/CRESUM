@@ -1,4 +1,31 @@
 export default {
+  'csv.identityImport': 'Importeren',
+  'csv.identityVerified': 'Bevestigde duplicaten',
+  'csv.identityReady': 'Klaar voor import',
+  'csv.identityNeedsReview': 'Controle nodig',
+  'csv.identityUnits': 'Gewichtseenheden',
+  'csv.identityCollision': 'Trainingen met dezelfde starttijd',
+  'csv.identityHint':
+    'Er staat al een training in je geschiedenis. Vergelijk de gegevens uit het bestand vóór de import.',
+  'csv.identityReview': 'Invoer vergelijken ({{count}})',
+  'csv.identityTitle': 'Trainingen vergelijken',
+  'csv.identityHistory': 'IN GESCHIEDENIS',
+  'csv.identitySaved': 'Opgeslagen',
+  'csv.identityPreserve': 'De opgeslagen training blijft ongewijzigd.',
+  'csv.identityFile': 'UIT BESTAND',
+  'csv.identityChanged': 'Gegevens gewijzigd',
+  'csv.identityUncertain':
+    'Het is niet zeker of dit een afzonderlijke training is. De opgeslagen registratie blijft ongewijzigd.',
+  'csv.identitySkip': 'Overslaan',
+  'csv.identitySeparate': 'Apart toevoegen',
+  'csv.identityFurtherReview': 'Apart toevoegen vereist een extra controle.',
+  'csv.identitySelected': 'Toevoegen: {{added}} · Overslaan: {{skipped}}',
+  'csv.identityChoose': 'Kies een actie voor elke registratie.',
+  'csv.identityBeforeConfirm':
+    'Er wordt niets opgeslagen totdat je de import bevestigt.',
+  'csv.identitySkipped': 'Bewust overgeslagen registraties',
+  'csv.identityStale':
+    'De gegevens zijn gewijzigd. Controleer de registraties opnieuw vóór de import.',
   'csv.export': 'Trainingsgeschiedenis exporteren als CSV',
   'csv.undoUnavailable':
     'Deze import bevat geen trainingen waarvan de oorspronkelijke gegevens kunnen worden geverifieerd.',

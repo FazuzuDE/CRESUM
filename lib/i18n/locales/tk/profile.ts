@@ -1,4 +1,31 @@
 export default {
+  'csv.identityImport': 'Import et',
+  'csv.identityVerified': 'Tassyklanan gaýtalanýan ýazgylar',
+  'csv.identityReady': 'Importa taýýar',
+  'csv.identityNeedsReview': 'Barlag gerek',
+  'csv.identityUnits': 'Agram birlikleri',
+  'csv.identityCollision': 'Başlanýan wagty birmeňzeş türgenleşikler',
+  'csv.identityHint':
+    'Taryhda eýýäm türgenleşik bar. Importdan öň faýldaky maglumatlary deňeşdiriň.',
+  'csv.identityReview': 'Ýazgylary deňeşdir ({{count}})',
+  'csv.identityTitle': 'Türgenleşikleri deňeşdirmek',
+  'csv.identityHistory': 'TARYHDA',
+  'csv.identitySaved': 'Ýatda saklanan',
+  'csv.identityPreserve': 'Ýatda saklanan türgenleşik üýtgemez.',
+  'csv.identityFile': 'FAÝLDAN',
+  'csv.identityChanged': 'Maglumatlar üýtgedi',
+  'csv.identityUncertain':
+    'Munuň aýratyn türgenleşikdigini anyk kesgitlemek mümkin däl. Ýatda saklanan ýazgy üýtgemän galar.',
+  'csv.identitySkip': 'Geçir',
+  'csv.identitySeparate': 'Aýratyn goş',
+  'csv.identityFurtherReview': 'Aýratyn goşmak goşmaça barlagy talap edýär.',
+  'csv.identitySelected': 'Goş: {{added}} · Geçir: {{skipped}}',
+  'csv.identityChoose': 'Her ýazgy üçin hereket saýlaň.',
+  'csv.identityBeforeConfirm':
+    'Importy tassyklaýançaňyz hiç zat ýatda saklanmaz.',
+  'csv.identitySkipped': 'Bilgeşleýin geçirilen ýazgylar',
+  'csv.identityStale':
+    'Maglumatlar üýtgedi. Importdan öň ýazgylary gaýtadan barlaň.',
   'csv.export': 'Türgenleşik taryhyny CSV görnüşinde eksport et',
   'csv.undoUnavailable':
     'Bu importda asyl mazmunyny barlap bolýan türgenleşik ýok.',

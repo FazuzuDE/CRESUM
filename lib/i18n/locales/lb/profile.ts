@@ -1,4 +1,32 @@
 export default {
+  'csv.identityImport': 'Importéieren',
+  'csv.identityVerified': 'Bestätegt Duplikater',
+  'csv.identityReady': 'Prett fir den Import',
+  'csv.identityNeedsReview': 'Musse kontrolléiert ginn',
+  'csv.identityUnits': 'Gewiichtseenheeten',
+  'csv.identityCollision': 'Trainings mat der selwechter Startzäit',
+  'csv.identityHint':
+    "Et gëtt schonn en Training am Verlaf. Vergläich d'Donnéeën aus der Datei virum Import.",
+  'csv.identityReview': 'Entréeë vergläichen ({{count}})',
+  'csv.identityTitle': 'Traininger vergläichen',
+  'csv.identityHistory': 'AM VERLAF',
+  'csv.identitySaved': 'Gespäichert',
+  'csv.identityPreserve': 'De gespäicherten Training bleift onverännert.',
+  'csv.identityFile': 'AUS DER DATEI',
+  'csv.identityChanged': "D'Donnéeë goufe geännert",
+  'csv.identityUncertain':
+    'Et kann net sécher festgestallt ginn, ob dëst en eegestännegen Training ass. Déi gespäichert Entrée bleift onverännert.',
+  'csv.identitySkip': 'Iwwersprangen',
+  'csv.identitySeparate': 'Separat dobäisetzen',
+  'csv.identityFurtherReview':
+    'Separat Dobäisetze verlaangt eng zousätzlech Kontroll.',
+  'csv.identitySelected': 'Dobäisetzen: {{added}} · Iwwersprangen: {{skipped}}',
+  'csv.identityChoose': 'Wiel eng Aktioun fir all Entrée.',
+  'csv.identityBeforeConfirm':
+    'Näischt gëtt gespäichert, bis du den Import bestätegs.',
+  'csv.identitySkipped': 'Bewosst iwwersprongen Entréeën',
+  'csv.identityStale':
+    "D'Donnéeë goufe geännert. Kontrolléier d'Entréeë virum Import nach eng Kéier.",
   'csv.export': 'Trainingsverlaf als CSV exportéieren',
   'csv.undoUnavailable':
     'Bei kengem Training aus dësem Import léisst sech den ursprénglechen Inhalt iwwerpréiwen.',

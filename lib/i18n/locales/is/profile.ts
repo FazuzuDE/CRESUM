@@ -1,4 +1,32 @@
 export default {
+  'csv.identityImport': 'Flytja inn',
+  'csv.identityVerified': 'Staðfestar tvíteknar færslur',
+  'csv.identityReady': 'Tilbúið til innflutnings',
+  'csv.identityNeedsReview': 'Þarf yfirferð',
+  'csv.identityUnits': 'Þyngdareiningar',
+  'csv.identityCollision': 'Æfingar með sama upphafstíma',
+  'csv.identityHint':
+    'Æfing er þegar til í ferlinum. Berðu gögn skrárinnar saman fyrir innflutning.',
+  'csv.identityReview': 'Bera færslur saman ({{count}})',
+  'csv.identityTitle': 'Samanburður æfinga',
+  'csv.identityHistory': 'Í FERLINUM',
+  'csv.identitySaved': 'Vistað',
+  'csv.identityPreserve': 'Vistaða æfingin breytist ekki.',
+  'csv.identityFile': 'ÚR SKRÁNNI',
+  'csv.identityChanged': 'Gögnin hafa breyst',
+  'csv.identityUncertain':
+    'Ekki er hægt að ákvarða með vissu hvort þetta sé sérstök æfing. Vistaða færslan helst óbreytt.',
+  'csv.identitySkip': 'Sleppa',
+  'csv.identitySeparate': 'Bæta við sérstaklega',
+  'csv.identityFurtherReview':
+    'Að bæta við sérstaklega krefst frekari yfirferðar.',
+  'csv.identitySelected': 'Bæta við: {{added}} · Sleppa: {{skipped}}',
+  'csv.identityChoose': 'Veldu aðgerð fyrir hverja færslu.',
+  'csv.identityBeforeConfirm':
+    'Ekkert vistast fyrr en þú staðfestir innflutninginn.',
+  'csv.identitySkipped': 'Færslum sleppt af ásettu ráði',
+  'csv.identityStale':
+    'Gögnin hafa breyst. Yfirfarðu færslurnar aftur fyrir innflutning.',
   'csv.export': 'Flytja æfingasögu út sem CSV',
   'csv.undoUnavailable':
     'Engar æfingalotur í þessum innflutningi hafa upprunalegt innihald sem hægt er að staðfesta.',

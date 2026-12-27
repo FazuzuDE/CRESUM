@@ -1,4 +1,32 @@
 export default {
+  'csv.identityImport': 'Importēt',
+  'csv.identityVerified': 'Apstiprināti dublikāti',
+  'csv.identityReady': 'Gatavi importēšanai',
+  'csv.identityNeedsReview': 'Jāpārbauda',
+  'csv.identityUnits': 'Svara vienības',
+  'csv.identityCollision': 'Treniņi ar vienādu sākuma laiku',
+  'csv.identityHint':
+    'Vēsturē jau ir treniņš. Pirms importēšanas salīdziniet faila datus.',
+  'csv.identityReview': 'Salīdzināt ierakstus ({{count}})',
+  'csv.identityTitle': 'Treniņu salīdzināšana',
+  'csv.identityHistory': 'VĒSTURĒ',
+  'csv.identitySaved': 'Saglabāts',
+  'csv.identityPreserve': 'Saglabātais treniņš netiks mainīts.',
+  'csv.identityFile': 'NO FAILA',
+  'csv.identityChanged': 'Dati ir mainīti',
+  'csv.identityUncertain':
+    'Nav iespējams droši noteikt, vai tas ir atsevišķs treniņš. Saglabātais ieraksts paliks nemainīts.',
+  'csv.identitySkip': 'Izlaist',
+  'csv.identitySeparate': 'Pievienot atsevišķi',
+  'csv.identityFurtherReview':
+    'Atsevišķai pievienošanai nepieciešama papildu pārbaude.',
+  'csv.identitySelected': 'Pievienot: {{added}} · Izlaist: {{skipped}}',
+  'csv.identityChoose': 'Izvēlieties darbību katram ierakstam.',
+  'csv.identityBeforeConfirm':
+    'Nekas netiks saglabāts, kamēr neapstiprināsiet importēšanu.',
+  'csv.identitySkipped': 'Apzināti izlaistie ieraksti',
+  'csv.identityStale':
+    'Dati ir mainīti. Pirms importēšanas vēlreiz pārbaudiet ierakstus.',
   'csv.export': 'Eksportēt treniņu vēsturi CSV formātā',
   'csv.undoUnavailable':
     'Šajā importā nav treniņu, kuru sākotnējos datus var pārbaudīt.',

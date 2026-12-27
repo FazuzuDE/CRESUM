@@ -1,4 +1,32 @@
 export default {
+  'csv.identityImport': 'Importar',
+  'csv.identityVerified': 'Duplicados confirmados',
+  'csv.identityReady': 'Listos para importar',
+  'csv.identityNeedsReview': 'Precisan revisión',
+  'csv.identityUnits': 'Unidades de peso',
+  'csv.identityCollision': 'Rexistros coa mesma hora de inicio',
+  'csv.identityHint':
+    'Xa hai un adestramento no historial. Compara os datos do ficheiro antes de importar.',
+  'csv.identityReview': 'Comparar rexistros ({{count}})',
+  'csv.identityTitle': 'Comparar adestramentos',
+  'csv.identityHistory': 'NO HISTORIAL',
+  'csv.identitySaved': 'Gardado',
+  'csv.identityPreserve': 'O adestramento gardado non cambiará.',
+  'csv.identityFile': 'DO FICHEIRO',
+  'csv.identityChanged': 'Os datos cambiaron',
+  'csv.identityUncertain':
+    'Non se pode determinar con certeza se é un adestramento distinto. O rexistro gardado permanecerá sen cambios.',
+  'csv.identitySkip': 'Omitir',
+  'csv.identitySeparate': 'Engadir por separado',
+  'csv.identityFurtherReview':
+    'Engadir por separado require unha comprobación adicional.',
+  'csv.identitySelected': 'Engadir: {{added}} · Omitir: {{skipped}}',
+  'csv.identityChoose': 'Escolle unha acción para cada rexistro.',
+  'csv.identityBeforeConfirm':
+    'Non se gardará nada ata confirmar a importación.',
+  'csv.identitySkipped': 'Rexistros omitidos expresamente',
+  'csv.identityStale':
+    'Os datos cambiaron. Revisa de novo os rexistros antes de importar.',
   'csv.export': 'Exportar historial de adestramentos como CSV',
   'csv.undoUnavailable':
     'Esta importación non ten adestramentos cuxos contidos orixinais poidan verificarse.',

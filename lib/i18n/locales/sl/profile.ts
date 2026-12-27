@@ -1,4 +1,30 @@
 export default {
+  'csv.identityImport': 'Uvozi',
+  'csv.identityVerified': 'Potrjeni dvojniki',
+  'csv.identityReady': 'Pripravljeno za uvoz',
+  'csv.identityNeedsReview': 'Potreben pregled',
+  'csv.identityUnits': 'Enote teže',
+  'csv.identityCollision': 'Vadbe z enakim začetnim časom',
+  'csv.identityHint':
+    'V zgodovini je že vadba. Pred uvozom primerjajte podatke iz datoteke.',
+  'csv.identityReview': 'Primerjaj zapise ({{count}})',
+  'csv.identityTitle': 'Primerjava vadb',
+  'csv.identityHistory': 'V ZGODOVINI',
+  'csv.identitySaved': 'Shranjeno',
+  'csv.identityPreserve': 'Shranjena vadba se ne bo spremenila.',
+  'csv.identityFile': 'IZ DATOTEKE',
+  'csv.identityChanged': 'Podatki so se spremenili',
+  'csv.identityUncertain':
+    'Ni mogoče zanesljivo ugotoviti, ali gre za ločeno vadbo. Shranjeni zapis bo ostal nespremenjen.',
+  'csv.identitySkip': 'Preskoči',
+  'csv.identitySeparate': 'Dodaj ločeno',
+  'csv.identityFurtherReview': 'Ločeno dodajanje zahteva dodaten pregled.',
+  'csv.identitySelected': 'Dodaj: {{added}} · Preskoči: {{skipped}}',
+  'csv.identityChoose': 'Izberite dejanje za vsak zapis.',
+  'csv.identityBeforeConfirm': 'Nič ne bo shranjeno do potrditve uvoza.',
+  'csv.identitySkipped': 'Izrecno preskočeni zapisi',
+  'csv.identityStale':
+    'Podatki so se spremenili. Pred uvozom znova preverite zapise.',
   'csv.export': 'Izvozi zgodovino vadb v CSV',
   'csv.undoUnavailable':
     'Ta uvoz ne vsebuje vadb, katerih prvotne podatke je mogoče preveriti.',

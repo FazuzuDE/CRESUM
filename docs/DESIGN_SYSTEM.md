@@ -1,5 +1,9 @@
 # CRESUM Design System v1.0
 
+## 2026-12-27 — CSV identity review (#646)
+
+Keep mapping on the existing screen and use an explicit comparison step only for ambiguous incoming records. Saved identity and facts remain read-only; incoming choice radios are outlined with the current theme accent, and Continue remains disabled until every group is resolved. Uncertain changed groups show a disabled Add separately option and an explanatory note. Preserve the current navigation dock and usable controls at 320–398 pt, RTL, localized copy and no automatic save.
+
 ## 2026-12-27 — Exercise header, approved option 1 (#641)
 
 Place notes, weight and feedback in one row on the trailing side of the

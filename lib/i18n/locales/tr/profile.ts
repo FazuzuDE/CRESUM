@@ -1,4 +1,31 @@
 export default {
+  'csv.identityImport': 'İçe aktar',
+  'csv.identityVerified': 'Doğrulanmış yinelenen kayıtlar',
+  'csv.identityReady': 'İçe aktarmaya hazır',
+  'csv.identityNeedsReview': 'İnceleme gerekiyor',
+  'csv.identityUnits': 'Ağırlık birimleri',
+  'csv.identityCollision': 'Aynı başlangıç saatine sahip antrenmanlar',
+  'csv.identityHint':
+    'Geçmişte zaten bir antrenman var. İçe aktarmadan önce dosyadaki verileri karşılaştırın.',
+  'csv.identityReview': 'Kayıtları karşılaştır ({{count}})',
+  'csv.identityTitle': 'Antrenmanları karşılaştır',
+  'csv.identityHistory': 'GEÇMİŞTE',
+  'csv.identitySaved': 'Kaydedildi',
+  'csv.identityPreserve': 'Kaydedilen antrenman değişmeyecek.',
+  'csv.identityFile': 'DOSYADAN',
+  'csv.identityChanged': 'Veriler değişti',
+  'csv.identityUncertain':
+    'Bunun ayrı bir antrenman olup olmadığı kesin olarak belirlenemiyor. Kaydedilen kayıt değişmeden kalacak.',
+  'csv.identitySkip': 'Atla',
+  'csv.identitySeparate': 'Ayrı olarak ekle',
+  'csv.identityFurtherReview': 'Ayrı olarak eklemek ek inceleme gerektirir.',
+  'csv.identitySelected': 'Ekle: {{added}} · Atla: {{skipped}}',
+  'csv.identityChoose': 'Her kayıt için bir işlem seçin.',
+  'csv.identityBeforeConfirm':
+    'İçe aktarmayı onaylayana kadar hiçbir şey kaydedilmez.',
+  'csv.identitySkipped': 'Bilinçli olarak atlanan kayıtlar',
+  'csv.identityStale':
+    'Veriler değişti. İçe aktarmadan önce kayıtları yeniden inceleyin.',
   'csv.export': 'Antrenman geçmişini CSV olarak dışa aktar',
   'csv.undoUnavailable':
     'Bu içe aktarmada özgün verileri doğrulanabilen antrenman yok.',

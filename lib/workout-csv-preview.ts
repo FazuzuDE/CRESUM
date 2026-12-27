@@ -49,6 +49,11 @@ export type CsvWorkout = {
   sets: CsvWorkoutSet[];
   cresumSession?: WorkoutSession;
   cresumImportId?: string;
+  externalGroupNumber?: string;
+  externalSameStartGroup?: boolean;
+  externalImportId?: string;
+  externalSingletonId?: string;
+  externalLegacyId?: string;
   possibleHistoryDuplicate: boolean;
   possibleFileDuplicate: boolean;
 };
@@ -140,37 +145,169 @@ export const csvNameKey = (name: string) =>
 const minuteKey = (name: string, time: number) =>
   JSON.stringify([csvNameKey(name), Math.floor(time / 60_000)]);
 
-export function csvHistoryIndex(history: readonly WorkoutSession[]) {
+// A title/time match is only a candidate, not an identity. Compare the
+// complete ordered factual workout payload before treating a weak match as
+// a repeated cross-source record. Do not compare generated IDs or labels.
+const comparableDecimal = (value: string) => {
+  const match = /^(-?)([0-9]+)(?:\.([0-9]+))?$/.exec(value);
+  if (!match) return value;
+  const integer = match[2].replace(/^0+(?=[0-9])/, '');
+  const fraction = (match[3] ?? '').replace(/0+$/, '');
+  return (
+    (integer === '0' && !fraction ? '' : match[1]) +
+    integer +
+    (fraction ? '.' + fraction : '')
+  );
+};
+export const csvFactSignature = (session: Omit<WorkoutSession, 'id'>) => {
+  const exercises = session.exercises.map((exercise) => [
+    exercise.libraryId,
+    exercise.cardio?.elapsedMs ?? null,
+    exercise.sets
+      .filter((set) => typeof set.completedAt === 'number')
+      .map((set) => [
+        set.type ?? 'working',
+        comparableDecimal(set.weight),
+        comparableDecimal(set.reps),
+        set.otherSideReps === undefined
+          ? null
+          : comparableDecimal(set.otherSideReps),
+        set.performedToFailure === true,
+        set.dropSegments?.map(({ weight, reps, otherSideReps }) => [
+          comparableDecimal(weight),
+          comparableDecimal(reps),
+          otherSideReps === undefined ? null : comparableDecimal(otherSideReps),
+        ]) ?? [],
+      ]),
+  ]);
+  if (
+    !exercises.some(
+      ([, elapsed, sets]) =>
+        (typeof elapsed === 'number' && elapsed > 0) ||
+        (Array.isArray(sets) && sets.length),
+    )
+  )
+    return undefined;
+  return JSON.stringify([
+    session.finishedAt === undefined
+      ? null
+      : session.finishedAt - session.startedAt,
+    exercises,
+  ]);
+};
+
+type CsvFactCandidate = { id: string; time: number; fact: string };
+export function csvHistoryIndex(
+  history: readonly WorkoutSession[],
+  compareFacts = false,
+  trackExactImported = compareFacts,
+) {
   const wallTimes = new Set<string>();
   const instants = new Set<string>();
+  const wallFacts = new Map<string, CsvFactCandidate[]>();
+  const instantFacts = new Map<string, CsvFactCandidate[]>();
+  const exactImportedWall = new Map<string, WorkoutSession[]>();
+  const exactImportedInstant = new Map<string, WorkoutSession[]>();
+  const matched = new Set<string>();
   const ids = new Set<string>();
   const csvIds = new Set<string>();
+  const addFact = (
+    map: Map<string, CsvFactCandidate[]>,
+    name: string,
+    time: number,
+    id: string,
+    fact?: string,
+  ) => {
+    if (fact === undefined) return;
+    const key = minuteKey(name, time);
+    const candidates = map.get(key) ?? [];
+    candidates.push({ id, time, fact });
+    map.set(key, candidates);
+  };
+  const exactKey = (name: string, time: number) =>
+    JSON.stringify([csvNameKey(name), time]);
+  const addImported = (
+    map: Map<string, WorkoutSession[]>,
+    time: number,
+    session: WorkoutSession,
+  ) => {
+    const key = exactKey(session.name, time);
+    const group = map.get(key) ?? [];
+    group.push(session);
+    map.set(key, group);
+  };
+  const timeKey = (title: string, start: CsvWorkoutStart) =>
+    minuteKey(title, start.wallTime - (start.offsetMinutes ?? 0) * 60_000);
   const add = (session: WorkoutSession) => {
     const offset =
       session.startTimeContext?.utcOffsetMinutes ??
       -new Date(session.startedAt).getTimezoneOffset();
-    if (Number.isFinite(offset))
-      wallTimes.add(
-        minuteKey(session.name, session.startedAt + offset * 60_000),
-      );
+    const fact = compareFacts ? csvFactSignature(session) : undefined;
+    if (Number.isFinite(offset)) {
+      const wallTime = session.startedAt + offset * 60_000;
+      wallTimes.add(minuteKey(session.name, wallTime));
+      addFact(wallFacts, session.name, wallTime, session.id, fact);
+    }
     instants.add(minuteKey(session.name, session.startedAt));
+    addFact(instantFacts, session.name, session.startedAt, session.id, fact);
     ids.add(session.id);
     const csvId = csvSourceWorkoutId(session.id);
-    if (csvId) csvIds.add(csvId);
+    if (csvId) {
+      csvIds.add(csvId);
+      if (trackExactImported) {
+        addImported(exactImportedInstant, session.startedAt, session);
+        if (Number.isFinite(offset))
+          addImported(
+            exactImportedWall,
+            session.startedAt + offset * 60_000,
+            session,
+          );
+      }
+    }
   };
   history.forEach(add);
+  const hasId = (id: string) =>
+    ids.has(id) || csvIds.has(csvSourceWorkoutId(id) ?? id);
+  const sourceId = (id: string) => csvSourceWorkoutId(id) ?? id;
   return {
     add,
-    hasId: (id: string) =>
-      ids.has(id) || csvIds.has(csvSourceWorkoutId(id) ?? id),
+    hasId,
+    reserveId: (id: string) => {
+      matched.add(sourceId(id));
+    },
     has: (title: string, start: CsvWorkoutStart, id?: string) =>
-      (id !== undefined &&
-        (ids.has(id) || csvIds.has(csvSourceWorkoutId(id) ?? id))) ||
+      (id !== undefined && hasId(id)) ||
+      (start.offsetMinutes === undefined ? wallTimes : instants).has(
+        timeKey(title, start),
+      ),
+    sameStartImported: (title: string, start: CsvWorkoutStart) =>
       (start.offsetMinutes === undefined
-        ? wallTimes.has(minuteKey(title, start.wallTime))
-        : instants.has(
-            minuteKey(title, start.wallTime - start.offsetMinutes * 60_000),
-          )),
+        ? exactImportedWall
+        : exactImportedInstant
+      ).get(
+        exactKey(title, start.wallTime - (start.offsetMinutes ?? 0) * 60_000),
+      ) ?? [],
+    takeMatchingFacts: (
+      session: Omit<WorkoutSession, 'id'>,
+      start: CsvWorkoutStart,
+    ) => {
+      const fact = csvFactSignature(session);
+      if (fact === undefined) return undefined;
+      const candidates = (
+        start.offsetMinutes === undefined ? wallFacts : instantFacts
+      ).get(timeKey(session.name, start));
+      const time = start.wallTime - (start.offsetMinutes ?? 0) * 60_000;
+      const eligible = (candidate: CsvFactCandidate) =>
+        candidate.fact === fact && !matched.has(sourceId(candidate.id));
+      // Identical facts at a different start are not proof of identity.
+      // A minute-only preview hint may flag these sessions, but do not omit one.
+      const candidate = candidates?.find(
+        (value) => value.time === time && eligible(value),
+      );
+      if (!candidate) return undefined;
+      matched.add(sourceId(candidate.id));
+      return candidate.id;
+    },
   };
 }
 
@@ -421,6 +558,7 @@ function adapter(source: ExternalSource, columns: string[]) {
       start,
       end,
       durationSeconds,
+      externalGroupNumber: get('workout #') || undefined,
       set,
       notes: get(hevy ? 'description' : 'workout notes') || undefined,
     } as const;
@@ -490,7 +628,8 @@ export function previewWorkoutCsv(
     }
     let group = workouts.get(row.key);
     if (!group) {
-      const { title, start, end, notes, durationSeconds } = row;
+      const { title, start, end, notes, durationSeconds, externalGroupNumber } =
+        row;
       const possibleHistoryDuplicate = historyIndex.has(title, start);
       group = {
         workout: {
@@ -500,6 +639,7 @@ export function previewWorkoutCsv(
           end,
           notes,
           durationSeconds,
+          externalGroupNumber,
           sets: [],
           possibleHistoryDuplicate,
           possibleFileDuplicate: false,
@@ -524,7 +664,18 @@ export function previewWorkoutCsv(
   }
   const grouped = [...workouts.values()].map(({ workout }) => workout);
   const sessionsByStart = new Map<string, CsvWorkout>();
+  const exactGroups = new Map<string, CsvWorkout>();
   for (const workout of grouped) {
+    const exactKey = JSON.stringify([
+      csvNameKey(workout.title),
+      workout.start.wallTime,
+      workout.start.offsetMinutes,
+    ]);
+    const exact = exactGroups.get(exactKey);
+    if (exact) {
+      exact.externalSameStartGroup = true;
+      workout.externalSameStartGroup = true;
+    } else exactGroups.set(exactKey, workout);
     const { offsetMinutes, wallTime } = workout.start;
     const sameStart =
       (offsetMinutes === undefined ? 'wall:' : 'offset:') +

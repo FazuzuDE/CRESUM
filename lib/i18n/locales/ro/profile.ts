@@ -1,4 +1,32 @@
 export default {
+  'csv.identityImport': 'Importă',
+  'csv.identityVerified': 'Duplicate confirmate',
+  'csv.identityReady': 'Gata de import',
+  'csv.identityNeedsReview': 'Necesită verificare',
+  'csv.identityUnits': 'Unități de greutate',
+  'csv.identityCollision': 'Antrenamente cu aceeași oră de începere',
+  'csv.identityHint':
+    'Există deja un antrenament în istoric. Compară datele din fișier înainte de import.',
+  'csv.identityReview': 'Compară înregistrările ({{count}})',
+  'csv.identityTitle': 'Compararea antrenamentelor',
+  'csv.identityHistory': 'ÎN ISTORIC',
+  'csv.identitySaved': 'Salvat',
+  'csv.identityPreserve': 'Antrenamentul salvat nu va fi modificat.',
+  'csv.identityFile': 'DIN FIȘIER',
+  'csv.identityChanged': 'Date modificate',
+  'csv.identityUncertain':
+    'Nu se poate stabili cu certitudine dacă este un antrenament separat. Înregistrarea salvată va rămâne neschimbată.',
+  'csv.identitySkip': 'Omite',
+  'csv.identitySeparate': 'Adaugă separat',
+  'csv.identityFurtherReview':
+    'Adăugarea separată necesită o verificare suplimentară.',
+  'csv.identitySelected': 'Adaugă: {{added}} · Omite: {{skipped}}',
+  'csv.identityChoose': 'Alege o acțiune pentru fiecare înregistrare.',
+  'csv.identityBeforeConfirm':
+    'Nimic nu se salvează până la confirmarea importului.',
+  'csv.identitySkipped': 'Înregistrări omise explicit',
+  'csv.identityStale':
+    'Datele s-au schimbat. Verifică din nou înregistrările înainte de import.',
   'csv.export': 'Exportă istoricul antrenamentelor în format CSV',
   'csv.undoUnavailable':
     'Acest import nu conține antrenamente ale căror date originale pot fi verificate.',

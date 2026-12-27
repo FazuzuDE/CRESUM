@@ -1,4 +1,32 @@
 export default {
+  'csv.identityImport': 'Flyt inn',
+  'csv.identityVerified': 'Váttaðar dupultskrásetingar',
+  'csv.identityReady': 'Klár til innflutnings',
+  'csv.identityNeedsReview': 'Skulu kannast',
+  'csv.identityUnits': 'Vekteindir',
+  'csv.identityCollision': 'Venjingar við somu byrjunartíð',
+  'csv.identityHint':
+    'Ein venjing er longu í søguni. Samanber upplýsingarnar í fíluni, áðrenn tú flytur inn.',
+  'csv.identityReview': 'Samanber skrásetingar ({{count}})',
+  'csv.identityTitle': 'Samanber venjingar',
+  'csv.identityHistory': 'Í SØGUNI',
+  'csv.identitySaved': 'Goymd',
+  'csv.identityPreserve': 'Goymda venjingin verður ikki broytt.',
+  'csv.identityFile': 'ÚR FÍLUNI',
+  'csv.identityChanged': 'Upplýsingarnar eru broyttar',
+  'csv.identityUncertain':
+    'Tað ber ikki til at staðfesta við vissu, um hetta er ein sjálvstøðug venjing. Goymda skrásetingin verður óbroytt.',
+  'csv.identitySkip': 'Loyp um',
+  'csv.identitySeparate': 'Legg afturat fyri seg',
+  'csv.identityFurtherReview':
+    'At leggja afturat fyri seg krevur nærri kanning.',
+  'csv.identitySelected': 'Legg afturat: {{added}} · Loyp um: {{skipped}}',
+  'csv.identityChoose': 'Vel eina gerð fyri hvørja skráseting.',
+  'csv.identityBeforeConfirm':
+    'Einki verður goymt, fyrr enn tú váttar innflutningin.',
+  'csv.identitySkipped': 'Skrásetingar, sum tú hevur lopið um',
+  'csv.identityStale':
+    'Upplýsingarnar eru broyttar. Kanna skrásetingarnar aftur, áðrenn tú flytur inn.',
   'csv.export': 'Flyt venjingarsøguna út sum CSV',
   'csv.undoUnavailable':
     'Hetta innflutningurin hevur ongar venjingartímar, har upprunaliga innihaldið kann staðfestast.',

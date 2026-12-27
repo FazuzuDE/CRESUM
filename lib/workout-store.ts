@@ -47,7 +47,7 @@ import {
 import { withWorkoutSetSchema } from './workout-set-extensions';
 import { AppError, type AppErrorCode } from './app-error';
 import type { CsvHistoryEntry } from './workout-csv-import';
-import { csvHistoryIndex } from './workout-csv-preview';
+import { csvFactSignature, csvHistoryIndex } from './workout-csv-preview';
 import { encodeHistoryWorkout } from './sync/history-mapper';
 import { canonicalHistoryJson } from './sync/history-ledger';
 import {
@@ -854,20 +854,119 @@ export class WorkoutStore {
 
     // Recheck the live snapshot after confirmation and asynchronous ID creation.
     const index = csvHistoryIndex(data.history);
+    const existingIndex = entries.some(
+      ({ originalId }) => originalId === undefined,
+    )
+      ? csvHistoryIndex(data.history, true)
+      : undefined;
+    if (existingIndex) {
+      for (const { workout, originalId } of entries) {
+        if (existingIndex.hasId(workout.id))
+          existingIndex.reserveId(workout.id);
+        if (originalId !== undefined && existingIndex.hasId(originalId))
+          existingIndex.reserveId(originalId);
+      }
+    }
+    const aliases = new Set(
+      entries.flatMap(({ legacyAlias, groupedAlias }) => [
+        ...(legacyAlias ? [legacyAlias.id] : []),
+        ...(groupedAlias ? [groupedAlias] : []),
+      ]),
+    );
+    const separatelyReviewedIds = new Set<string>();
+    const legacyReviewedIds = new Set<string>();
+    const groupedDuplicateIds = new Set<string>();
+    if (aliases.size) {
+      const bySource = new Map<string, WorkoutSession[]>();
+      for (const session of data.history) {
+        const id = csvSourceWorkoutId(session.id) ?? session.id;
+        if (!aliases.has(id)) continue;
+        const matches = bySource.get(id) ?? [];
+        matches.push(session);
+        bySource.set(id, matches);
+      }
+      // A file-local group number is a candidate, not an immutable provider
+      // identity. A prior full-file group may appear after a singleton
+      // review, or its facts may have changed before confirmation.
+      for (const { workout, groupedAlias } of entries) {
+        if (!groupedAlias) continue;
+        const candidates = bySource.get(groupedAlias);
+        if (!candidates?.length) continue;
+        const fact = csvFactSignature(workout);
+        if (
+          candidates.length !== 1 ||
+          fact === undefined ||
+          csvFactSignature(candidates[0]) !== fact
+        )
+          throw new AppError(
+            'csv_identity_review',
+            'A previously imported workout group changed. Review the matching workouts before importing.',
+          );
+        groupedDuplicateIds.add(workout.id);
+        existingIndex?.reserveId(candidates[0].id);
+      }
+      for (const { workout, legacyAlias } of entries) {
+        if (
+          !legacyAlias ||
+          existingIndex?.hasId(workout.id) ||
+          groupedDuplicateIds.has(workout.id)
+        )
+          continue;
+        const candidates = bySource.get(legacyAlias.id);
+        if (!candidates?.length) {
+          if (legacyAlias.matched || legacyAlias.explicitSeparate)
+            throw new AppError(
+              'csv_identity_review',
+              'The previous imported workout changed after review.',
+            );
+          continue;
+        }
+        const existing = candidates[0];
+        if (
+          candidates.length !== 1 ||
+          !legacyAlias.matched ||
+          existing.id !== legacyAlias.matched.id ||
+          JSON.stringify(readCompletedWorkout(existing)) !==
+            legacyAlias.matched.snapshot
+        )
+          throw new AppError(
+            'csv_identity_review',
+            'The previous imported workout cannot be identified safely. Review the matching workouts before importing.',
+          );
+        existingIndex?.reserveId(existing.id);
+        legacyReviewedIds.add(workout.id);
+        if (legacyAlias.explicitSeparate) separatelyReviewedIds.add(workout.id);
+      }
+    }
     const retiredIds = new Set(
       (data.csvUndoneWorkouts ?? []).map(({ id }) => id),
     );
     const added: WorkoutSession[] = [];
     for (const { start, workout, originalId } of entries) {
       if (
+        groupedDuplicateIds.has(workout.id) ||
         workout.id === data.activeWorkout?.id ||
         (originalId !== undefined &&
           (originalId === data.activeWorkout?.id || index.hasId(originalId))) ||
         (originalId === undefined
-          ? index.has(workout.name, start, workout.id)
+          ? index.hasId(workout.id) ||
+            (!separatelyReviewedIds.has(workout.id) &&
+              existingIndex?.takeMatchingFacts(workout, start))
           : index.hasId(workout.id))
       )
         continue;
+      // Unknown or renumbered exact-time groups from previous imports
+      // require an explicit review. Do not silently add an unreviewed
+      // singleton if History changed since the user saw the preview.
+      if (
+        originalId === undefined &&
+        !legacyReviewedIds.has(workout.id) &&
+        existingIndex?.sameStartImported(workout.name, start).length
+      )
+        throw new AppError(
+          'csv_identity_review',
+          'A matching imported workout requires review.',
+        );
       let id = workout.id;
       for (let generation = 1; retiredIds.has(id); generation++)
         id = workout.id + '-' + generation;

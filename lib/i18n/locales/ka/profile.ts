@@ -1,4 +1,30 @@
 export default {
+  'csv.identityImport': 'იმპორტი',
+  'csv.identityVerified': 'დადასტურებული დუბლიკატები',
+  'csv.identityReady': 'იმპორტისთვის მზადაა',
+  'csv.identityNeedsReview': 'საჭიროა შემოწმება',
+  'csv.identityUnits': 'წონის ერთეულები',
+  'csv.identityCollision': 'ვარჯიშები დაწყების ერთი და იმავე დროით',
+  'csv.identityHint':
+    'ისტორიაში უკვე არის ვარჯიში. იმპორტამდე შეადარეთ ფაილის მონაცემები.',
+  'csv.identityReview': 'ჩანაწერების შედარება ({{count}})',
+  'csv.identityTitle': 'ვარჯიშების შედარება',
+  'csv.identityHistory': 'ისტორიაში',
+  'csv.identitySaved': 'შენახულია',
+  'csv.identityPreserve': 'შენახული ვარჯიში არ შეიცვლება.',
+  'csv.identityFile': 'ფაილიდან',
+  'csv.identityChanged': 'მონაცემები შეიცვალა',
+  'csv.identityUncertain':
+    'შეუძლებელია ზუსტად დადგინდეს, არის თუ არა ეს ცალკე ვარჯიში. შენახული ჩანაწერი უცვლელი დარჩება.',
+  'csv.identitySkip': 'გამოტოვება',
+  'csv.identitySeparate': 'ცალკე დამატება',
+  'csv.identityFurtherReview': 'ცალკე დამატებას დამატებითი შემოწმება სჭირდება.',
+  'csv.identitySelected': 'დამატება: {{added}} · გამოტოვება: {{skipped}}',
+  'csv.identityChoose': 'აირჩიეთ მოქმედება თითოეული ჩანაწერისთვის.',
+  'csv.identityBeforeConfirm': 'იმპორტის დადასტურებამდე არაფერი შეინახება.',
+  'csv.identitySkipped': 'შეგნებულად გამოტოვებული ჩანაწერები',
+  'csv.identityStale':
+    'მონაცემები შეიცვალა. იმპორტამდე ხელახლა შეამოწმეთ ჩანაწერები.',
   'csv.export': 'ვარჯიშების ისტორიის CSV ფორმატით ექსპორტი',
   'csv.undoUnavailable':
     'ამ იმპორტში არცერთი ვარჯიშის თავდაპირველი შიგთავსის შემოწმება არ არის შესაძლებელი.',

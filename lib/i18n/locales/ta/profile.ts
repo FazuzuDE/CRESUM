@@ -1,4 +1,31 @@
 export default {
+  'csv.identityImport': 'இறக்குமதி செய்',
+  'csv.identityVerified': 'உறுதிசெய்யப்பட்ட நகல் பதிவுகள்',
+  'csv.identityReady': 'இறக்குமதிக்குத் தயார்',
+  'csv.identityNeedsReview': 'மதிப்பாய்வு தேவை',
+  'csv.identityUnits': 'எடை அலகுகள்',
+  'csv.identityCollision': 'ஒரே தொடக்க நேரம் கொண்ட பயிற்சிகள்',
+  'csv.identityHint':
+    'வரலாற்றில் ஏற்கெனவே ஒரு பயிற்சி உள்ளது. இறக்குமதிக்கு முன் கோப்பின் தரவை ஒப்பிடுங்கள்.',
+  'csv.identityReview': 'பதிவுகளை ஒப்பிடு ({{count}})',
+  'csv.identityTitle': 'பயிற்சிகளை ஒப்பிடு',
+  'csv.identityHistory': 'வரலாற்றில்',
+  'csv.identitySaved': 'சேமிக்கப்பட்டது',
+  'csv.identityPreserve': 'சேமிக்கப்பட்ட பயிற்சி மாறாது.',
+  'csv.identityFile': 'கோப்பிலிருந்து',
+  'csv.identityChanged': 'தரவு மாறியுள்ளது',
+  'csv.identityUncertain':
+    'இது தனிப் பயிற்சியா என உறுதியாகத் தீர்மானிக்க முடியாது. சேமிக்கப்பட்ட பதிவு மாறாமல் இருக்கும்.',
+  'csv.identitySkip': 'தவிர்',
+  'csv.identitySeparate': 'தனியாகச் சேர்',
+  'csv.identityFurtherReview': 'தனியாகச் சேர்க்க மேலும் சரிபார்ப்பு தேவை.',
+  'csv.identitySelected': 'சேர்: {{added}} · தவிர்: {{skipped}}',
+  'csv.identityChoose': 'ஒவ்வொரு பதிவுக்கும் ஒரு செயலைத் தேர்வுசெய்யுங்கள்.',
+  'csv.identityBeforeConfirm':
+    'இறக்குமதியை உறுதிப்படுத்தும் வரை எதுவும் சேமிக்கப்படாது.',
+  'csv.identitySkipped': 'தேர்வின்படி தவிர்க்கப்பட்ட பதிவுகள்',
+  'csv.identityStale':
+    'தரவு மாறியுள்ளது. இறக்குமதிக்கு முன் பதிவுகளை மீண்டும் சரிபாருங்கள்.',
   'csv.export': 'உடற்பயிற்சி வரலாற்றை CSV ஆக ஏற்றுமதி செய்',
   'csv.undoUnavailable':
     'அசல் தரவைச் சரிபார்க்கக்கூடிய பயிற்சிகள் இந்த இறக்குமதியில் இல்லை.',

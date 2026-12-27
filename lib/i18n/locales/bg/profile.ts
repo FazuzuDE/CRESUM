@@ -1,4 +1,32 @@
 export default {
+  'csv.identityImport': 'Импортиране',
+  'csv.identityVerified': 'Потвърдени дубликати',
+  'csv.identityReady': 'Готови за импортиране',
+  'csv.identityNeedsReview': 'За проверка',
+  'csv.identityUnits': 'Мерни единици за тегло',
+  'csv.identityCollision': 'Тренировки с еднакъв начален час',
+  'csv.identityHint':
+    'В историята вече има тренировка. Сравнете данните от файла преди импортиране.',
+  'csv.identityReview': 'Сравнете записите ({{count}})',
+  'csv.identityTitle': 'Сравняване на тренировки',
+  'csv.identityHistory': 'В ИСТОРИЯТА',
+  'csv.identitySaved': 'Запазено',
+  'csv.identityPreserve': 'Запазената тренировка няма да се промени.',
+  'csv.identityFile': 'ОТ ФАЙЛА',
+  'csv.identityChanged': 'Данните са променени',
+  'csv.identityUncertain':
+    'Не може да се установи със сигурност дали това е отделна тренировка. Запазеният запис остава непроменен.',
+  'csv.identitySkip': 'Пропуснете',
+  'csv.identitySeparate': 'Добавете отделно',
+  'csv.identityFurtherReview':
+    'Отделното добавяне изисква допълнителна проверка.',
+  'csv.identitySelected': 'Добавяне: {{added}} · Пропускане: {{skipped}}',
+  'csv.identityChoose': 'Изберете действие за всеки запис.',
+  'csv.identityBeforeConfirm':
+    'Нищо няма да се запази преди потвърждение на импортирането.',
+  'csv.identitySkipped': 'Изрично пропуснати записи',
+  'csv.identityStale':
+    'Данните са променени. Проверете записите отново преди импортиране.',
   'csv.export': 'Експортиране на историята на тренировките в CSV',
   'csv.undoUnavailable':
     'Това импортиране не съдържа тренировки, чиито първоначални данни могат да се проверят.',

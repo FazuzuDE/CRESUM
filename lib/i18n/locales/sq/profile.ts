@@ -1,4 +1,31 @@
 export default {
+  'csv.identityImport': 'Importo',
+  'csv.identityVerified': 'Dublikatat e konfirmuara',
+  'csv.identityReady': 'Gati për import',
+  'csv.identityNeedsReview': 'Kërkojnë shqyrtim',
+  'csv.identityUnits': 'Njësitë e peshës',
+  'csv.identityCollision': 'Stërvitje me të njëjtën orë fillimi',
+  'csv.identityHint':
+    'Në historik ekziston tashmë një stërvitje. Krahaso të dhënat e skedarit përpara importit.',
+  'csv.identityReview': 'Krahaso regjistrimet ({{count}})',
+  'csv.identityTitle': 'Krahasimi i stërvitjeve',
+  'csv.identityHistory': 'NË HISTORIK',
+  'csv.identitySaved': 'Ruajtur',
+  'csv.identityPreserve': 'Stërvitja e ruajtur nuk do të ndryshojë.',
+  'csv.identityFile': 'NGA SKEDARI',
+  'csv.identityChanged': 'Të dhënat kanë ndryshuar',
+  'csv.identityUncertain':
+    'Nuk mund të përcaktohet me siguri nëse kjo është një stërvitje më vete. Regjistrimi i ruajtur do të mbetet i pandryshuar.',
+  'csv.identitySkip': 'Anashkalo',
+  'csv.identitySeparate': 'Shto veçmas',
+  'csv.identityFurtherReview': 'Shtimi veçmas kërkon kontroll shtesë.',
+  'csv.identitySelected': 'Shto: {{added}} · Anashkalo: {{skipped}}',
+  'csv.identityChoose': 'Zgjidh një veprim për çdo regjistrim.',
+  'csv.identityBeforeConfirm':
+    'Asgjë nuk do të ruhet derisa të konfirmosh importin.',
+  'csv.identitySkipped': 'Regjistrime të anashkaluara me zgjedhje',
+  'csv.identityStale':
+    'Të dhënat kanë ndryshuar. Kontrollo përsëri regjistrimet përpara importit.',
   'csv.export': 'Eksporto historikun e stërvitjeve si CSV',
   'csv.undoUnavailable':
     'Në këtë import nuk ka stërvitje për të cilat mund të verifikohen të dhënat fillestare.',

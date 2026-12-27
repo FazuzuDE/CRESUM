@@ -27,6 +27,9 @@ export function AppButton({
   onPress,
   secondary = false,
   outlined = false,
+  subtleOutline = false,
+  compactChoice = false,
+  mutedDisabledText = false,
   disabled = false,
   dimWhenDisabled = true,
   selected,
@@ -50,6 +53,9 @@ export function AppButton({
   onPress: () => void;
   secondary?: boolean;
   outlined?: boolean;
+  subtleOutline?: boolean;
+  compactChoice?: boolean;
+  mutedDisabledText?: boolean;
   disabled?: boolean;
   dimWhenDisabled?: boolean;
   selected?: boolean;
@@ -92,6 +98,7 @@ export function AppButton({
         prominent && { minHeight: 62 },
         secondary && s.secondary,
         outlined && s.outlined,
+        subtleOutline && s.subtleOutline,
         destructive && s.destructive,
         (presentation === 'row' || choice || settings) && s.row,
         settings && s.settings,
@@ -102,6 +109,7 @@ export function AppButton({
           },
         schedule && s.schedule,
         choice && s.choice,
+        choice && compactChoice && s.compactChoice,
         choice && (selected || highlighted) && s.highlighted,
         presentation === 'text' && s.textAction,
         (pressed || (disabled && dimWhenDisabled)) && s.dim,
@@ -132,15 +140,17 @@ export function AppButton({
             (forward || confirmMark) && { textAlign: 'left' },
             prominent && typography.title3,
             secondary && s.secondaryText,
-            outlined && s.linkText,
+            (outlined || subtleOutline) && s.linkText,
             destructive && s.destructiveText,
             (presentation === 'row' || settings) && s.rowText,
             settings && s.settingsTitle,
             schedule && s.detail,
             choice && s.choiceTitle,
+            choice && compactChoice && s.compactChoiceText,
             presentation === 'text' && s.actionText,
             presentation === 'text' && !destructive && s.linkText,
             neutralText && s.secondaryText,
+            disabled && mutedDisabledText && s.mutedText,
             wordmark && s.wordmark,
           ]}
         >
@@ -169,7 +179,7 @@ export function AppButton({
       {choice && selected !== undefined ? (
         <Ionicons
           name={selected ? 'radio-button-on' : 'radio-button-off'}
-          size={24}
+          size={compactChoice ? 22 : 24}
           color={selected ? colors.primary : colors.textSecondary}
           accessible={false}
         />
@@ -205,6 +215,12 @@ const useStyles = createThemedStyles((colors) => ({
     borderWidth: 1,
     borderColor: colors.primary,
   },
+  subtleOutline: {
+    backgroundColor: colors.surface,
+    borderWidth: 1,
+    borderColor: colors.separator,
+    minHeight: 48,
+  },
   secondary: { backgroundColor: colors.surfaceSubtle },
   destructive: { backgroundColor: colors.surfaceSubtle },
   text: {
@@ -214,6 +230,8 @@ const useStyles = createThemedStyles((colors) => ({
     maxWidth: '100%',
   },
   secondaryText: { color: colors.textPrimary },
+  mutedText: { color: colors.textSecondary },
+  compactChoiceText: { ...typography.subheadline, fontWeight: '600' },
   destructiveText: { color: colors.dangerText },
   row: {
     flexDirection: 'row',
@@ -242,6 +260,11 @@ const useStyles = createThemedStyles((colors) => ({
     borderWidth: 1,
     borderColor: colors.separator,
     minHeight: 52,
+  },
+  compactChoice: {
+    minHeight: 44,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.xs,
   },
   highlighted: {
     borderColor: colors.primary,

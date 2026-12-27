@@ -1,10 +1,13 @@
 # CRESUM — Development Roadmap
 
+## 2026-12-27 — C24 CSV identity review (#646)
+
+Owner approved the comparison and explicit skip/separate flow. Candidate preserves existing history, refuses unsafe changed-group additions, resets stale decisions and requires final confirmation. Exact candidate CI and native acceptance remain separate. This does not close general History merge or the wider transfer wizard.
+
 ## 2026-12-27 — C26-01 exercise actions
 
 [Issue #641](https://github.com/FazuzuDE/CRESUM/issues/641) covers approved
-header option 1, exercise feedback and per-gym equipment presets. Candidate
-on work/issue-641, awaiting visual and native review. Refreshed through #661.
+header option 1, exercise feedback and per-gym equipment presets. [#662](https://github.com/FazuzuDE/CRESUM/pull/662) merged at `e30ad75f74bc48745d09d3ac158e45d6d4757e7c`; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52097428082) passed 13/13. Owner accepted the rendered interface. Native review remains separate.
 C22-02 still awaits separate design approval.
 
 ## Competitive delivery checkpoint — 2026-12-27

@@ -1,4 +1,31 @@
 export default {
+  'csv.identityImport': 'Importar',
+  'csv.identityVerified': 'Duplicados confirmados',
+  'csv.identityReady': 'Prontos a importar',
+  'csv.identityNeedsReview': 'A verificar',
+  'csv.identityUnits': 'Unidades de peso',
+  'csv.identityCollision': 'Registos com a mesma hora',
+  'csv.identityHint':
+    'Já existe um treino no histórico. Compare os dados do ficheiro antes de importar.',
+  'csv.identityReview': 'Comparar registos ({{count}})',
+  'csv.identityTitle': 'Comparar treinos',
+  'csv.identityHistory': 'NO HISTÓRICO',
+  'csv.identitySaved': 'Guardado',
+  'csv.identityPreserve': 'O treino guardado não será alterado.',
+  'csv.identityFile': 'DO FICHEIRO',
+  'csv.identityChanged': 'Dados alterados',
+  'csv.identityUncertain':
+    'Não é possível determinar com certeza se este é um treino distinto. O registo guardado permanecerá inalterado.',
+  'csv.identitySkip': 'Ignorar',
+  'csv.identitySeparate': 'Adicionar separadamente',
+  'csv.identityFurtherReview':
+    'A adição em separado requer uma verificação adicional.',
+  'csv.identitySelected': 'Adicionar: {{added}} · Ignorar: {{skipped}}',
+  'csv.identityChoose': 'Escolha uma ação para cada registo.',
+  'csv.identityBeforeConfirm': 'Nada será guardado até confirmar a importação.',
+  'csv.identitySkipped': 'Registos ignorados expressamente',
+  'csv.identityStale':
+    'Os dados foram alterados. Volte a verificar os registos antes de importar.',
   'csv.export': 'Exportar o histórico de treinos em CSV',
   'csv.undoUnavailable':
     'Esta importação não contém treinos cujos dados originais possam ser verificados.',

@@ -1,4 +1,31 @@
 export default {
+  'csv.identityImport': 'Tuo',
+  'csv.identityVerified': 'Vahvistetut kaksoiskappaleet',
+  'csv.identityReady': 'Valmiit tuontiin',
+  'csv.identityNeedsReview': 'Tarkistettavat',
+  'csv.identityUnits': 'Painoyksiköt',
+  'csv.identityCollision': 'Harjoitukset, joilla on sama aloitusaika',
+  'csv.identityHint':
+    'Historiassa on jo harjoitus. Vertaa tiedoston tietoja ennen tuontia.',
+  'csv.identityReview': 'Vertaa tietueita ({{count}})',
+  'csv.identityTitle': 'Harjoitusten vertailu',
+  'csv.identityHistory': 'HISTORIASSA',
+  'csv.identitySaved': 'Tallennettu',
+  'csv.identityPreserve': 'Tallennettu harjoitus ei muutu.',
+  'csv.identityFile': 'TIEDOSTOSTA',
+  'csv.identityChanged': 'Tiedot ovat muuttuneet',
+  'csv.identityUncertain':
+    'Ei voida varmasti päätellä, onko kyse erillisestä harjoituksesta. Tallennettu tietue säilyy muuttumattomana.',
+  'csv.identitySkip': 'Ohita',
+  'csv.identitySeparate': 'Lisää erikseen',
+  'csv.identityFurtherReview': 'Erikseen lisääminen vaatii lisätarkistuksen.',
+  'csv.identitySelected': 'Lisää: {{added}} · Ohita: {{skipped}}',
+  'csv.identityChoose': 'Valitse toiminto jokaiselle tietueelle.',
+  'csv.identityBeforeConfirm':
+    'Mitään ei tallenneta ennen tuonnin vahvistamista.',
+  'csv.identitySkipped': 'Tarkoituksella ohitetut tietueet',
+  'csv.identityStale':
+    'Tiedot ovat muuttuneet. Tarkista tietueet uudelleen ennen tuontia.',
   'csv.export': 'Vie treenihistoria CSV-tiedostoon',
   'csv.undoUnavailable':
     'Tämä tuonti ei sisällä treenejä, joiden alkuperäiset tiedot voidaan tarkistaa.',

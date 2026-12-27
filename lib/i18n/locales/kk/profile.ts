@@ -1,4 +1,31 @@
 export default {
+  'csv.identityImport': 'Импорттау',
+  'csv.identityVerified': 'Расталған көшірмелер',
+  'csv.identityReady': 'Импорттауға дайын',
+  'csv.identityNeedsReview': 'Тексеру қажет',
+  'csv.identityUnits': 'Салмақ бірліктері',
+  'csv.identityCollision': 'Басталу уақыты бірдей жаттығулар',
+  'csv.identityHint':
+    'Тарихта жаттығу бар. Импорттау алдында файлдағы деректерді салыстырыңыз.',
+  'csv.identityReview': 'Жазбаларды салыстыру ({{count}})',
+  'csv.identityTitle': 'Жаттығуларды салыстыру',
+  'csv.identityHistory': 'ТАРИХТА',
+  'csv.identitySaved': 'Сақталған',
+  'csv.identityPreserve': 'Сақталған жаттығу өзгермейді.',
+  'csv.identityFile': 'ФАЙЛДАН',
+  'csv.identityChanged': 'Деректер өзгерген',
+  'csv.identityUncertain':
+    'Бұл бөлек жаттығу екенін нақты анықтау мүмкін емес. Сақталған жазба өзгеріссіз қалады.',
+  'csv.identitySkip': 'Өткізіп жіберу',
+  'csv.identitySeparate': 'Бөлек қосу',
+  'csv.identityFurtherReview': 'Бөлек қосу қосымша тексеруді талап етеді.',
+  'csv.identitySelected': 'Қосу: {{added}} · Өткізу: {{skipped}}',
+  'csv.identityChoose': 'Әр жазба үшін әрекет таңдаңыз.',
+  'csv.identityBeforeConfirm':
+    'Импорттауды растағанға дейін ештеңе сақталмайды.',
+  'csv.identitySkipped': 'Әдейі өткізіп жіберілген жазбалар',
+  'csv.identityStale':
+    'Деректер өзгерді. Импорттау алдында жазбаларды қайта тексеріңіз.',
   'csv.export': 'Жаттығу тарихын CSV пішімінде экспорттау',
   'csv.undoUnavailable':
     'Бұл импортта бастапқы мазмұнын тексеруге болатын жаттығулар жоқ.',

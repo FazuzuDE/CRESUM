@@ -1,4 +1,30 @@
 export default {
+  'csv.identityImport': 'İdxal et',
+  'csv.identityVerified': 'Təsdiqlənmiş təkrar qeydlər',
+  'csv.identityReady': 'İdxala hazır',
+  'csv.identityNeedsReview': 'Yoxlama tələb olunur',
+  'csv.identityUnits': 'Çəki vahidləri',
+  'csv.identityCollision': 'Eyni başlama vaxtı olan məşqlər',
+  'csv.identityHint':
+    'Tarixçədə artıq bir məşq var. İdxaldan əvvəl fayldakı məlumatları müqayisə edin.',
+  'csv.identityReview': 'Qeydləri müqayisə et ({{count}})',
+  'csv.identityTitle': 'Məşqlərin müqayisəsi',
+  'csv.identityHistory': 'TARİXÇƏDƏ',
+  'csv.identitySaved': 'Saxlanılıb',
+  'csv.identityPreserve': 'Saxlanmış məşq dəyişməyəcək.',
+  'csv.identityFile': 'FAYLDAN',
+  'csv.identityChanged': 'Məlumatlar dəyişib',
+  'csv.identityUncertain':
+    'Bunun ayrıca məşq olub-olmadığını dəqiq müəyyən etmək mümkün deyil. Saxlanmış qeyd dəyişməz qalacaq.',
+  'csv.identitySkip': 'Ötür',
+  'csv.identitySeparate': 'Ayrıca əlavə et',
+  'csv.identityFurtherReview': 'Ayrıca əlavə etmək əlavə yoxlama tələb edir.',
+  'csv.identitySelected': 'Əlavə et: {{added}} · Ötür: {{skipped}}',
+  'csv.identityChoose': 'Hər qeyd üçün bir əməl seçin.',
+  'csv.identityBeforeConfirm': 'İdxalı təsdiqləyənədək heç nə saxlanmayacaq.',
+  'csv.identitySkipped': 'Qəsdən ötürülmüş qeydlər',
+  'csv.identityStale':
+    'Məlumatlar dəyişib. İdxaldan əvvəl qeydləri yenidən yoxlayın.',
   'csv.export': 'Məşq tarixçəsini CSV kimi ixrac et',
   'csv.undoUnavailable':
     'Bu idxalda ilkin məzmunu yoxlanıla bilən məşq yoxdur.',

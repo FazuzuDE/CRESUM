@@ -36,6 +36,7 @@ export type AppErrorCode =
   | 'deletion_account'
   | 'deletion_cleanup'
   | 'deletion_pending'
+  | 'csv_identity_review'
   | 'backup_invalid'
   | 'backup_too_large'
   | 'backup_processing_limit'

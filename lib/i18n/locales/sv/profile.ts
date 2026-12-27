@@ -1,4 +1,30 @@
 export default {
+  'csv.identityImport': 'Importera',
+  'csv.identityVerified': 'Bekräftade dubbletter',
+  'csv.identityReady': 'Klara att importera',
+  'csv.identityNeedsReview': 'Behöver granskas',
+  'csv.identityUnits': 'Viktenheter',
+  'csv.identityCollision': 'Pass med samma starttid',
+  'csv.identityHint':
+    'Det finns redan ett pass i historiken. Jämför filens uppgifter före import.',
+  'csv.identityReview': 'Jämför poster ({{count}})',
+  'csv.identityTitle': 'Jämför träningspass',
+  'csv.identityHistory': 'I HISTORIKEN',
+  'csv.identitySaved': 'Sparat',
+  'csv.identityPreserve': 'Det sparade passet ändras inte.',
+  'csv.identityFile': 'FRÅN FILEN',
+  'csv.identityChanged': 'Uppgifterna har ändrats',
+  'csv.identityUncertain':
+    'Det går inte att säkert avgöra om detta är ett separat pass. Den sparade posten förblir oförändrad.',
+  'csv.identitySkip': 'Hoppa över',
+  'csv.identitySeparate': 'Lägg till separat',
+  'csv.identityFurtherReview': 'Separat tillägg kräver ytterligare granskning.',
+  'csv.identitySelected': 'Lägg till: {{added}} · Hoppa över: {{skipped}}',
+  'csv.identityChoose': 'Välj en åtgärd för varje post.',
+  'csv.identityBeforeConfirm': 'Inget sparas innan du bekräftar importen.',
+  'csv.identitySkipped': 'Avsiktligt överhoppade poster',
+  'csv.identityStale':
+    'Uppgifterna har ändrats. Granska posterna igen före import.',
   'csv.export': 'Exportera träningshistorik som CSV',
   'csv.undoUnavailable':
     'Den här importen innehåller inga träningspass vars ursprungliga uppgifter kan verifieras.',

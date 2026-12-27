@@ -1,4 +1,30 @@
 export default {
+  'csv.identityImport': 'Impordi',
+  'csv.identityVerified': 'Kinnitatud duplikaadid',
+  'csv.identityReady': 'Importimiseks valmis',
+  'csv.identityNeedsReview': 'Vajavad kontrolli',
+  'csv.identityUnits': 'Kaaluühikud',
+  'csv.identityCollision': 'Sama algusajaga treeningud',
+  'csv.identityHint':
+    'Ajaloos on juba treening. Võrdle faili andmeid enne importimist.',
+  'csv.identityReview': 'Võrdle kirjeid ({{count}})',
+  'csv.identityTitle': 'Treeningute võrdlus',
+  'csv.identityHistory': 'AJALOOS',
+  'csv.identitySaved': 'Salvestatud',
+  'csv.identityPreserve': 'Salvestatud treening ei muutu.',
+  'csv.identityFile': 'FAILIST',
+  'csv.identityChanged': 'Andmed on muutunud',
+  'csv.identityUncertain':
+    'Ei saa kindlalt tuvastada, kas tegu on eraldi treeninguga. Salvestatud kirje jääb muutmata.',
+  'csv.identitySkip': 'Jäta vahele',
+  'csv.identitySeparate': 'Lisa eraldi',
+  'csv.identityFurtherReview': 'Eraldi lisamine vajab täiendavat kontrolli.',
+  'csv.identitySelected': 'Lisa: {{added}} · Jäta vahele: {{skipped}}',
+  'csv.identityChoose': 'Vali iga kirje jaoks toiming.',
+  'csv.identityBeforeConfirm': 'Enne impordi kinnitamist ei salvestata midagi.',
+  'csv.identitySkipped': 'Teadlikult vahele jäetud kirjed',
+  'csv.identityStale':
+    'Andmed on muutunud. Kontrolli kirjeid enne importimist uuesti.',
   'csv.export': 'Ekspordi treeninguajalugu CSV-failina',
   'csv.undoUnavailable':
     'Selles impordis pole treeninguid, mille algset sisu saaks kontrollida.',

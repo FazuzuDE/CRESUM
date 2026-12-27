@@ -1,4 +1,31 @@
 export default {
+  'csv.identityImport': 'Импортлох',
+  'csv.identityVerified': 'Баталгаажсан давхардал',
+  'csv.identityReady': 'Импортлоход бэлэн',
+  'csv.identityNeedsReview': 'Шалгах шаардлагатай',
+  'csv.identityUnits': 'Жингийн нэгж',
+  'csv.identityCollision': 'Ижил цагт эхэлсэн дасгалууд',
+  'csv.identityHint':
+    'Түүхэнд дасгал аль хэдийн байна. Импортлохоосоо өмнө файлын өгөгдлийг харьцуулна уу.',
+  'csv.identityReview': 'Бичлэгүүдийг харьцуулах ({{count}})',
+  'csv.identityTitle': 'Дасгалуудыг харьцуулах',
+  'csv.identityHistory': 'ТҮҮХЭНД',
+  'csv.identitySaved': 'Хадгалсан',
+  'csv.identityPreserve': 'Хадгалсан дасгал өөрчлөгдөхгүй.',
+  'csv.identityFile': 'ФАЙЛААС',
+  'csv.identityChanged': 'Өгөгдөл өөрчлөгдсөн',
+  'csv.identityUncertain':
+    'Энэ нь тусдаа дасгал мөн эсэхийг баттай тогтоох боломжгүй. Хадгалсан бичлэг өөрчлөгдөхгүй.',
+  'csv.identitySkip': 'Алгасах',
+  'csv.identitySeparate': 'Тусад нь нэмэх',
+  'csv.identityFurtherReview': 'Тусад нь нэмэхэд нэмэлт шалгалт шаардлагатай.',
+  'csv.identitySelected': 'Нэмэх: {{added}} · Алгасах: {{skipped}}',
+  'csv.identityChoose': 'Бичлэг бүрд хийх үйлдлийг сонгоно уу.',
+  'csv.identityBeforeConfirm':
+    'Импортыг баталгаажуулах хүртэл юу ч хадгалагдахгүй.',
+  'csv.identitySkipped': 'Зориуд алгассан бичлэгүүд',
+  'csv.identityStale':
+    'Өгөгдөл өөрчлөгдсөн. Импортлохоос өмнө бичлэгүүдийг дахин шалгана уу.',
   'csv.export': 'Бэлтгэлийн түүхийг CSV файлаар экспортлох',
   'csv.undoUnavailable':
     'Энэ импортоос анхны агуулгыг нь баталгаажуулж болох бэлтгэл байхгүй.',

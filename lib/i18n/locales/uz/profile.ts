@@ -1,4 +1,32 @@
 export default {
+  'csv.identityImport': 'Import qilish',
+  'csv.identityVerified': 'Tasdiqlangan takroriy yozuvlar',
+  'csv.identityReady': 'Importga tayyor',
+  'csv.identityNeedsReview': 'Tekshirish kerak',
+  'csv.identityUnits': 'Og‘irlik birliklari',
+  'csv.identityCollision': 'Bir xil vaqtda boshlangan mashg‘ulotlar',
+  'csv.identityHint':
+    'Tarixda allaqachon mashg‘ulot bor. Importdan oldin fayldagi ma’lumotlarni solishtiring.',
+  'csv.identityReview': 'Yozuvlarni solishtirish ({{count}})',
+  'csv.identityTitle': 'Mashg‘ulotlarni solishtirish',
+  'csv.identityHistory': 'TARIXDA',
+  'csv.identitySaved': 'Saqlangan',
+  'csv.identityPreserve': 'Saqlangan mashg‘ulot o‘zgarmaydi.',
+  'csv.identityFile': 'FAYLDAN',
+  'csv.identityChanged': 'Ma’lumotlar o‘zgargan',
+  'csv.identityUncertain':
+    'Bu alohida mashg‘ulot ekanini aniq aniqlab bo‘lmaydi. Saqlangan yozuv o‘zgarishsiz qoladi.',
+  'csv.identitySkip': 'O‘tkazib yuborish',
+  'csv.identitySeparate': 'Alohida qo‘shish',
+  'csv.identityFurtherReview':
+    'Alohida qo‘shish qo‘shimcha tekshiruvni talab qiladi.',
+  'csv.identitySelected': 'Qo‘shish: {{added}} · O‘tkazish: {{skipped}}',
+  'csv.identityChoose': 'Har bir yozuv uchun amalni tanlang.',
+  'csv.identityBeforeConfirm':
+    'Importni tasdiqlamaguningizcha hech narsa saqlanmaydi.',
+  'csv.identitySkipped': 'Ataylab o‘tkazib yuborilgan yozuvlar',
+  'csv.identityStale':
+    'Ma’lumotlar o‘zgargan. Importdan oldin yozuvlarni qayta tekshiring.',
   'csv.export': 'Mashgʻulotlar tarixini CSV formatida eksport qilish',
   'csv.undoUnavailable':
     'Bu importda dastlabki mazmunini tekshirish mumkin boʻlgan mashgʻulot yoʻq.',
