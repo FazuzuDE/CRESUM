@@ -13234,5 +13234,13 @@
     "context": "StringLiteral/CallExpression/BinaryExpression/ThrowStatement/Block",
     "kind": "diagnostic",
     "reason": "Internal layout storage recovery diagnostic. useHomeLayout catches it and displays the existing localized home.saveError; raw exception text is never rendered."
+  },
+  {
+    "file": "lib/automatic-backup-files.ts",
+    "line": 11,
+    "text": "The automatic backup file could not be verified.",
+    "context": "StringLiteral/CallExpression/ArrowFunction/VariableDeclaration/VariableDeclarationList",
+    "kind": "diagnostic",
+    "reason": "Internal archive verification exception. Backup operation errors use existing localized presentations; BackupPage uses error.backupSettings for settings errors rather than displaying exception text."
   }
 ]

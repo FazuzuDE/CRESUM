@@ -1,5 +1,25 @@
 # CRESUM shift status
 
+## 2026-12-27 — Native automatic archive verification
+
+Base `f760a5efd5ddaae2f4874e506952de2b06bcf866` (0.6.54),
+[#654 exact PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52050065600)
+13/13, merged; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52052030834)
+passed 13/13, #651 closed. The exact corrected candidate passed 72/72 focused
+checks. Lead owns [#653](https://github.com/FazuzuDE/CRESUM/issues/653),
+work/issue-653, native archive read/write exact UTF-8 bytes in bounded reads,
+all existing formats/caps unchanged. Two actual red cases confirmed malformed
+bytes could decode to the intended replacement character and be accepted.
+The prior verified alternate is retained; malformed existing bytes cannot
+qualify as a verified copy. No new UI or locale catalog strings. 29/29 focused
+checks, full i18n (4728/0) and online Expo compatibility on the exact rebased candidate. Physical native
+capacity and valid UTF-8 changes to prior files without independent checksum
+remain separate. Run full `npm run i18n:check` before every new source-changing
+draft, including internal diagnostics. #655 processing-limit presentation
+separately prepared (57/57, 75 variants); #656 CI search-partition improvement
+prepared separately (actual shard 4, 36/36 titles; no speed claim); #646 identity review awaits design.
+Agent B retains #641. No concurrent numbered PR; wait exact develop green.
+
 ## 2026-12-27 — Verified widget preference persistence
 
 Base `17e3eb94443b7bde3bc75f9d58ed2761e37e3e57` (0.6.52),
