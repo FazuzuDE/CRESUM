@@ -32,6 +32,26 @@ entries, large archives and write/read interruptions. Keep historical
 missing visual sources explicit; no new archive format or external
 upload is authorized merely by this approval.
 
+#### C26-02 — Visual-source ZIP verifier
+
+[Issue #650](https://github.com/FazuzuDE/CRESUM/issues/650) adds read-only
+comparison against the independently retained inventory, including SHA-256,
+byte counts, exact member names, duplicates, unsafe paths, missing entries,
+corrupt/truncated members and large streaming verification. Use
+[the documented verification command](VISUAL_STORAGE.md#verify-a-cumulative-zip-before-delivery)
+on actual authorized originals and the generated ZIP before delivery. The
+checked-in October inventory is internally consistent: 91 distinct entries,
+150,900,419 bytes, all pending-upload. A bounded check of the current
+available authoring work root could not locate those original paths; this
+does not establish that the originals were lost or absent on the owner's
+PC or in other approved storage. Matching historical cumulative ZIP and
+independent intended inventory must be available to establish any archive
+verification. Twelve fixture tests include a temporary ZIP built from the
+actual committed equipment-style WebP reference and its retained manifest;
+source 1/1 and archive 2/2 match. This selected WebP is not its historical
+original PNG. Synthetic and selected-reference success are not a verified
+historical ZIP or Oracle receipt.
+
 ## P1 — Program planning
 
 ### C26-03 — Reusable training blocks

@@ -45,7 +45,7 @@ requirements is not integration of their implementations.
 | C22-01 | #610/#611 and V11 tests cover gesture/entry effects; verify actual saved sound, haptic and notification behavior across relaunch, permissions, theme and update on devices.                                                |
 | C24-01 | Existing import/review/backup; #644 corrects stale file actions and web CSV identity (34 focused tests and three web widths). #646 is separate WIP awaiting visual approval. Guided transfer and native acceptance remain. |
 | C26-01 | #641 reserved for technique/artwork feedback and exercise actions. Verify exact visible variant/phase, optional diagnostics, privacy and approved rendered design. Do not duplicate feedback flow.                         |
-| C26-02 | #635 verifies staged backup/CSV and feedback ZIP integrity. #645 merged large-archive safe-refusal regression; visual-source archive completeness and heavy native capacity remain separate.                               |
+| C26-02 | #635 verifies staged backup/CSV and feedback ZIP; #645 merged large-archive safe-refusal. #650 adds offline visual-source ZIP verification; actual source completeness and heavy native capacity remain separate.          |
 
 ## P1 — Planning, precise logging and UI
 
