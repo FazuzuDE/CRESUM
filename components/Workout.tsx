@@ -1058,14 +1058,14 @@ export function Workout({
             : undefined
         }
         weightStep={
-          raw
-            ? (weightSteps?.[JSON.stringify([editedExercise.id, unit])] ??
-              (!editedExercise.exerciseGroup &&
-              editedExercise.libraryId !== 'bodyweight-step-up'
-                ? (gymStep(session.gym, editedExercise.libraryId, unit) ??
-                  entryStep(editedExercise.libraryId, unit))
-                : undefined))
-            : undefined
+          (raw
+            ? weightSteps?.[JSON.stringify([editedExercise.id, unit])]
+            : undefined) ??
+          (!editedExercise.exerciseGroup &&
+          editedExercise.libraryId !== 'bodyweight-step-up'
+            ? (gymStep(session.gym, editedExercise.libraryId, unit) ??
+              (raw ? entryStep(editedExercise.libraryId, unit) : undefined))
+            : undefined)
         }
         key={`${editing.sessionId}:${editing.exerciseId}:${editing.setId}`}
         set={
