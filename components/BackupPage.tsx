@@ -80,6 +80,10 @@ export function BackupPage({
         setImporting(true);
       }
     } catch (problem) {
+      // Do not let an invalid replacement retain the preceding import action.
+      setFile(undefined);
+      setFilename('');
+      setImporting(false);
       setError({ problem });
     } finally {
       setChecking(false);
@@ -170,7 +174,7 @@ export function BackupPage({
           title={t('backup.importCount', { count: preview.added })}
           disabled={busy || preview.added === 0 || backup.hasActiveWorkout}
           onPress={() => {
-            if (!busy && !backup.hasActiveWorkout) {
+            if (!busy && !pickBusy.current && !backup.hasActiveWorkout) {
               const selected = file;
               setFile(undefined);
               setImporting(false);
@@ -255,6 +259,11 @@ export function BackupPage({
           disabled={busy || backup.hasActiveWorkout}
           onPress={() => void choose()}
         />
+        {error ? (
+          <Text accessibilityRole="alert" style={s.error}>
+            {presentAppError(t, error.problem, 'error.backupOpen')}
+          </Text>
+        ) : null}
         <AppButton
           title={t('csv.preview')}
           secondary
@@ -365,11 +374,6 @@ export function BackupPage({
       {backup.hasActiveWorkout ? (
         <Text style={s.copy}>{t('backup.activeImport')}</Text>
       ) : null}
-      {error ? (
-        <Text accessibilityRole="alert" style={s.copy}>
-          {presentAppError(t, error.problem, 'error.backupOpen')}
-        </Text>
-      ) : null}
     </AppScrollView>
   );
 }
@@ -386,6 +390,7 @@ const useStyles = createThemedStyles((colors) => ({
   body: { ...typography.body, color: colors.textPrimary },
   copy: { ...typography.footnote, color: colors.textSecondary },
   success: { ...typography.footnote, color: colors.success },
+  error: { ...typography.footnote, color: colors.dangerText },
   card: { gap: spacing.md },
   row: {
     flexDirection: 'row',

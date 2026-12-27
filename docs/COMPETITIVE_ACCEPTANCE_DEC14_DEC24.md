@@ -20,6 +20,52 @@ duplicate prevention and undo. Verify cancellation, mixed valid/invalid
 input, large files, locale/unit interpretation, interrupted transfer and
 successful/partial/failed outcomes.
 
+#### Transfer safety follow-up — 2026-12-27
+
+Mounted Profile → Backup/CSV regression probes reproduced a prior selection
+remaining actionable after trying to replace it with an invalid file. Both
+CSV and JSON import retained the earlier preview/commit action alongside
+the new error. Explicit picker cancellation, in contrast, legitimately
+keeps the previous verified preview. On invalid or unreadable replacement,
+discard the old candidate and require selecting and validating a new file.
+Keep the JSON replacement error beside the import action, not below the
+backup settings where it can be off-screen. Prevent a stale confirm
+callback while a picker is active. No write or
+restore occurs without a newly verified explicit selection.
+
+For CSV, preserve the confirmed attempt's skipped-row count and candidate
+duplicates, plus distinct duplicate rejections from the actual commit.
+Report actual additions rather than infer from a later live review. Clear
+the prior result when another confirmed attempt starts so a failed attempt
+cannot show a stale success. Use existing localized labels and components;
+no new wizard layout, provider, import format or storage schema in this
+slice. [Issue #644](https://github.com/FazuzuDE/CRESUM/issues/644) records the
+mounted failure and corrective checkpoint; compare actual rendered states
+before integration. Device file picker cancellation, permissions, native
+share and the full source-selection wizard still need acceptance.
+
+Actual exported Expo Web review also reproduced a runtime crash when the
+CSV mapper first recognized a workout ID. The web-specific snapshot module
+did not export the CSV identity recognizer supplied by the native module;
+the regular native Jest/Expo build checks had not exercised this runtime
+path. Both platform modules now re-export the same unchanged recognizer;
+explicit platform-export parity and actual web mapping/commit are required.
+No change to the ID format, secure UUID generation or persisted history.
+
+Rebased against verified 0.6.45 (`290af6db3c01d98d63ed17f72fcec31c547682f9`,
+[develop CI 13/13](https://github.com/FazuzuDE/CRESUM/actions/runs/52035296280)).
+The exact #644 checkpoint passed six focused suites (34 tests) and its
+fresh Expo Web comparison at 398 × 918, 374 × 700 and 320 × 640. Valid
+CSV/JSON previews matched all six baseline captures pixel-for-pixel;
+the corrected import persisted one synthetic workout, reported one skipped
+row, displayed Undo above the dock after scrolling and cleared stale
+actions after invalid file selection. The Web build had no page errors.
+Repeat actual affected checks on the final stamped candidate. This is
+not the full guided wizard or physical-device acceptance.
+[#646](https://github.com/FazuzuDE/CRESUM/issues/646) separately addresses
+external CSV identity ambiguity; its pure-model WIP and private design
+proposal are not included in this correction.
+
 ### C14-01 — Transparent synchronization status
 
 Extend existing [Account & Sync](PRODUCT.md#account--sync), history
