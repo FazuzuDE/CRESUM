@@ -1,5 +1,6 @@
 import { Text, TextInput } from 'react-native';
 import { ProfileSettings } from '../../components/ProfileSettings';
+import { WorkoutCsvPreviewPage } from '../../components/WorkoutCsvPreviewPage';
 import { AppButton } from '../../components/AppButton';
 import { CsvUndoAction } from '../../components/CsvUndoAction';
 import { Confirmation } from '../../components/Confirmation';
@@ -224,9 +225,7 @@ it('opens CSV preview from Profile during an active workout without invoking his
   });
   act(() => button(view, 'Backup & restore').props.onPress());
   act(() => button(view, 'CSV preview').props.onPress());
-  await act(async () =>
-    button(view, 'Choose a CRESUM, Hevy or Strong CSV').props.onPress(),
-  );
+  await act(async () => button(view, 'Choose CSV').props.onPress());
   expect(text(view)).toContain('strong.csv');
   expect(text(view)).toContain('Possible duplicate');
   expect(text(view)).toContain('Preview only. Your history stays unchanged.');
@@ -279,9 +278,7 @@ it('requires a match, unit selection and explicit confirmation before committing
   });
   act(() => button(view, 'Backup & restore').props.onPress());
   act(() => button(view, 'CSV preview').props.onPress());
-  await act(async () =>
-    button(view, 'Choose a CRESUM, Hevy or Strong CSV').props.onPress(),
-  );
+  await act(async () => button(view, 'Choose CSV').props.onPress());
   act(() => button(view, 'Match exercises').props.onPress());
   expect(button(view, 'Import 0 workouts').props.disabled).toBe(true);
   act(() => button(view, 'Custom row').props.onPress());
@@ -432,9 +429,7 @@ it('invalidates an old CSV preview after a failed replacement but not cancellati
   try {
     act(() => button(view, 'Backup & restore').props.onPress());
     act(() => button(view, 'CSV preview').props.onPress());
-    await act(async () =>
-      button(view, 'Choose a CRESUM, Hevy or Strong CSV').props.onPress(),
-    );
+    await act(async () => button(view, 'Choose CSV').props.onPress());
     expect(text(view)).toContain('first.csv');
     await act(async () => button(view, 'Choose another file').props.onPress());
     expect(text(view)).toContain('first.csv');
@@ -446,18 +441,14 @@ it('invalidates an old CSV preview after a failed replacement but not cancellati
     expect(text(view)).not.toContain('first.csv');
     expect(button(view, 'Match exercises')).toBeUndefined();
     expect(onCsvImport).not.toHaveBeenCalled();
-    await act(async () =>
-      button(view, 'Choose a CRESUM, Hevy or Strong CSV').props.onPress(),
-    );
+    await act(async () => button(view, 'Choose CSV').props.onPress());
     expect(text(view)).toContain('second.csv');
     expect(button(view, 'Second workout')).toBeDefined();
     expect(button(view, 'First workout')).toBeUndefined();
     await act(async () => button(view, 'Choose another file').props.onPress());
     expect(text(view)).not.toContain('second.csv');
     expect(button(view, 'Match exercises')).toBeUndefined();
-    await act(async () =>
-      button(view, 'Choose a CRESUM, Hevy or Strong CSV').props.onPress(),
-    );
+    await act(async () => button(view, 'Choose CSV').props.onPress());
     expect(text(view)).toContain('third.csv');
     expect(button(view, 'Second workout')).toBeUndefined();
     expect(onCsvImport).not.toHaveBeenCalled();
@@ -635,9 +626,7 @@ it('reports actual imported counts and the skipped rows from the confirmed CSV a
   try {
     act(() => button(view, 'Backup & restore').props.onPress());
     act(() => button(view, 'CSV preview').props.onPress());
-    await act(async () =>
-      button(view, 'Choose a CRESUM, Hevy or Strong CSV').props.onPress(),
-    );
+    await act(async () => button(view, 'Choose CSV').props.onPress());
     act(() => button(view, 'Match exercises').props.onPress());
     act(() => button(view, 'kg').props.onPress());
     act(() => button(view, 'Import 1 workout').props.onPress());
@@ -708,9 +697,7 @@ it('reports review duplicates plus distinct duplicates found on actual commit', 
   try {
     act(() => button(view, 'Backup & restore').props.onPress());
     act(() => button(view, 'CSV preview').props.onPress());
-    await act(async () =>
-      button(view, 'Choose a CRESUM, Hevy or Strong CSV').props.onPress(),
-    );
+    await act(async () => button(view, 'Choose CSV').props.onPress());
     act(() => button(view, 'Import history').props.onPress());
     act(() => button(view, 'Import 1 workout').props.onPress());
     const confirmation = view.root
@@ -739,3 +726,185 @@ it('reports review duplicates plus distinct duplicates found on actual commit', 
     act(() => view.unmount());
   }
 });
+
+it('guides CSV source selection, keeps actual detection authoritative, and blocks mismatched mapping until explicit acceptance', async () => {
+  const pick = jest.mocked(pickWorkoutCsv);
+  const strong = {
+    name: 'strong.csv',
+    text: 'Date,Workout Name,Exercise Name,Set Order,Weight,Reps\n2026-07-15 09:52:00,Upper,Row,1,25,8',
+  };
+  pick
+    .mockResolvedValueOnce(null)
+    .mockResolvedValueOnce(strong)
+    .mockResolvedValueOnce(null)
+    .mockResolvedValueOnce({ name: 'invalid.csv', text: 'not,a,workout' })
+    .mockResolvedValueOnce(strong);
+  const onImport = jest.fn(async () => ({ added: 1, duplicates: 0 }));
+  let view: any;
+  await act(async () => {
+    view = create(
+      <WorkoutCsvPreviewPage
+        history={[]}
+        onImport={onImport}
+        onClose={() => {}}
+      />,
+    );
+  });
+  const radio = (label: string) =>
+    view.root
+      .findAll(isPressable)
+      .find(
+        (x: any) =>
+          x.props.accessibilityRole === 'radio' &&
+          x.props.accessibilityLabel === label,
+      );
+  try {
+    expect(radio('Auto-detect').props.accessibilityState.checked).toBe(true);
+    expect(text(view)).toContain('Transfer workouts');
+    act(() => radio('Hevy').props.onPress());
+    expect(radio('Hevy').props.accessibilityState.checked).toBe(true);
+    expect(text(view)).toContain('Profile → Settings → Export & Import Data');
+    await act(async () => button(view, 'Choose CSV').props.onPress());
+    expect(radio('Hevy').props.accessibilityState.checked).toBe(true);
+    expect(button(view, 'Match exercises')).toBeUndefined();
+    await act(async () => button(view, 'Choose CSV').props.onPress());
+    expect(text(view)).toContain('strong.csv');
+    expect(text(view)).toContain('Selected Hevy; detected Strong');
+    expect(button(view, 'Match exercises')).toBeUndefined();
+    await act(async () => button(view, 'Choose another file').props.onPress());
+    expect(text(view)).toContain('strong.csv');
+    expect(button(view, 'Use Strong')).toBeDefined();
+    expect(onImport).not.toHaveBeenCalled();
+    act(() => button(view, 'Use Strong').props.onPress());
+    expect(button(view, 'Match exercises')).toBeDefined();
+    expect(button(view, 'Use Strong')).toBeUndefined();
+    expect(onImport).not.toHaveBeenCalled();
+    await act(async () => button(view, 'Choose another file').props.onPress());
+    expect(text(view)).not.toContain('strong.csv');
+    expect(button(view, 'Match exercises')).toBeUndefined();
+    expect(radio('Strong').props.accessibilityState.checked).toBe(true);
+    await act(async () => button(view, 'Choose CSV').props.onPress());
+    expect(button(view, 'Match exercises')).toBeDefined();
+    expect(button(view, 'Use Strong')).toBeUndefined();
+    expect(onImport).not.toHaveBeenCalled();
+  } finally {
+    act(() => view.unmount());
+  }
+});
+
+it('rejects stale source or mismatch actions across a pending or replaced CSV selection', async () => {
+  const strong = (name: string) => ({
+    name,
+    text: 'Date,Workout Name,Exercise Name,Set Order,Weight,Reps\n2026-07-15 09:52:00,Upper,Row,1,25,8',
+  });
+  let resolve!: (value: ReturnType<typeof strong>) => void;
+  const pending = new Promise<ReturnType<typeof strong>>((r) => (resolve = r));
+  const pick = jest.mocked(pickWorkoutCsv);
+  pick
+    .mockReturnValueOnce(pending)
+    .mockResolvedValueOnce(strong('replacement.csv'));
+  const onImport = jest.fn(async () => ({ added: 1, duplicates: 0 }));
+  let view: any;
+  await act(async () => {
+    view = create(
+      <WorkoutCsvPreviewPage
+        history={[]}
+        onImport={onImport}
+        onClose={() => {}}
+      />,
+    );
+  });
+  const radio = (label: string) =>
+    view.root
+      .findAll(isPressable)
+      .find(
+        (x: any) =>
+          x.props.accessibilityRole === 'radio' &&
+          x.props.accessibilityLabel === label,
+      );
+  try {
+    act(() => radio('Hevy').props.onPress());
+    const staleSource = radio('Strong').props.onPress;
+    let choosing: Promise<void>;
+    act(() => {
+      choosing = button(view, 'Choose CSV').props.onPress();
+    });
+    expect(radio('Strong').props.accessibilityState.disabled).toBe(true);
+    act(() => staleSource());
+    await act(async () => {
+      resolve(strong('first.csv'));
+      await choosing!;
+    });
+    expect(text(view)).toContain('Selected Hevy; detected Strong');
+    const staleUse = button(view, 'Use Strong').props.onPress;
+    await act(async () => button(view, 'Choose another file').props.onPress());
+    expect(text(view)).toContain('replacement.csv');
+    act(() => staleUse());
+    expect(button(view, 'Match exercises')).toBeUndefined();
+    expect(button(view, 'Use Strong')).toBeDefined();
+    act(() => button(view, 'Use Strong').props.onPress());
+    expect(button(view, 'Match exercises')).toBeDefined();
+    expect(onImport).not.toHaveBeenCalled();
+  } finally {
+    act(() => view.unmount());
+  }
+});
+
+it.each([
+  {
+    source: 'Hevy',
+    csv: () =>
+      [
+        'title,start_time,end_time,description,exercise_title,superset_id,exercise_notes,set_index,set_type,weight_kg,reps,distance_km,duration_seconds,rpe',
+        'Upper,2026-07-15T09:52:00Z,2026-07-15T10:30:00Z,,Bench Press,,,0,normal,52.5,8,,,',
+      ].join('\n'),
+    next: 'Match exercises',
+  },
+  {
+    source: 'Strong',
+    csv: () =>
+      'Date,Workout Name,Exercise Name,Set Order,Weight,Reps\n2026-07-15 09:52:00,Upper,Row,1,25,8',
+    next: 'Match exercises',
+  },
+  {
+    source: 'CRESUM',
+    csv: () => exportWorkoutHistoryCsv([make()]),
+    next: 'Import history',
+  },
+])(
+  'accepts a matching real-format $source CSV without extra acknowledgement',
+  async ({ source, csv, next }) => {
+    jest.mocked(pickWorkoutCsv).mockResolvedValueOnce({
+      name: 'workouts.csv',
+      text: csv(),
+    });
+    const onImport = jest.fn(async () => ({ added: 1, duplicates: 0 }));
+    let view: any;
+    await act(async () => {
+      view = create(
+        <WorkoutCsvPreviewPage
+          history={[]}
+          onImport={onImport}
+          onClose={() => {}}
+        />,
+      );
+    });
+    try {
+      const sourceRadio = view.root
+        .findAll(isPressable)
+        .find(
+          (x: any) =>
+            x.props.accessibilityRole === 'radio' &&
+            x.props.accessibilityLabel === source,
+        );
+      act(() => sourceRadio.props.onPress());
+      await act(async () => button(view, 'Choose CSV').props.onPress());
+      expect(text(view)).toContain('workouts.csv');
+      expect(button(view, next)).toBeDefined();
+      expect(button(view, `Use ${source}`)).toBeUndefined();
+      expect(onImport).not.toHaveBeenCalled();
+    } finally {
+      act(() => view.unmount());
+    }
+  },
+);

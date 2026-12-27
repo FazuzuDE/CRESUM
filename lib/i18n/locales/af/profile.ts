@@ -1,4 +1,20 @@
 export default {
+  'csv.transferTitle': 'Dra oefensessies oor',
+  'csv.transferStep': 'Stap {{step}} van {{total}} · Bron en lêer',
+  'csv.transferPrompt': 'Kies waar jou oefengeskiedenis vandaan kom.',
+  'csv.transferAuto': 'Outomatiese herkenning',
+  'csv.transferAutoHint': 'As jy reeds die lêer het',
+  'csv.transferChoose': 'Kies CSV',
+  'csv.transferHelp': 'Hoe om die lêer by {{source}} te kry',
+  'csv.transferSave': 'Voer oefensessies uit en stoor die CSV.',
+  'csv.transferBackupHint':
+    'Die volledige JSON-rugsteun word afsonderlik herstel.',
+  'csv.transferMismatch':
+    '{{expected}} gekies, {{actual}} herken. Kontroleer die formaat voordat jy voortgaan.',
+  'csv.transferUseDetected': 'Gebruik {{source}}',
+  'csv.transferHevyPath': 'Profiel → Instellings → Voer data uit en in',
+  'csv.transferStrongPath': 'Instellings → Voer data uit (iOS / Android)',
+  'csv.transferWorkoutHistory': 'Oefengeskiedenis',
   'csv.identityImport': 'Voer in',
   'csv.identityVerified': 'Bevestigde duplikate',
   'csv.identityReady': 'Gereed om in te voer',

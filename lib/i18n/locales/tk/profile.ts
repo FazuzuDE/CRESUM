@@ -1,4 +1,22 @@
 export default {
+  'csv.transferTitle': 'Türgenleşikleri geçirmek',
+  'csv.transferStep': '{{step}} ädim / {{total}} · Çeşme we faýl',
+  'csv.transferPrompt': 'Türgenleşik taryhyňyzyň çeşmesini saýlaň.',
+  'csv.transferAuto': 'Awtomatiki kesgitlemek',
+  'csv.transferAutoHint': 'Faýl eýýäm bar bolsa',
+  'csv.transferChoose': 'CSV saýlaň',
+  'csv.transferHelp': '{{source}}-dan faýly nädip almaly',
+  'csv.transferSave':
+    'Türgenleşikleri eksport ediň we CSV faýlyny ýatda saklaň.',
+  'csv.transferBackupHint': 'Doly JSON ätiýaçlyk nusgasy aýratyn dikeldilýär.',
+  'csv.transferMismatch':
+    '{{expected}} saýlandy, {{actual}} kesgitlendi. Dowam etmezden öň formaty barlaň.',
+  'csv.transferUseDetected': '{{source}} ulanmak',
+  'csv.transferHevyPath':
+    'Profil → Sazlamalar → Maglumatlary eksport we import etmek',
+  'csv.transferStrongPath':
+    'Sazlamalar → Maglumatlary eksport etmek (iOS / Android)',
+  'csv.transferWorkoutHistory': 'Türgenleşik taryhy',
   'csv.identityImport': 'Import et',
   'csv.identityVerified': 'Tassyklanan gaýtalanýan ýazgylar',
   'csv.identityReady': 'Importa taýýar',

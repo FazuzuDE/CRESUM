@@ -1,4 +1,21 @@
 export default {
+  'csv.transferTitle': 'Aistrigh seisiúin aclaíochta',
+  'csv.transferStep': 'Céim {{step}} as {{total}} · Foinse agus comhad',
+  'csv.transferPrompt': 'Roghnaigh foinse do staire aclaíochta.',
+  'csv.transferAuto': 'Brath uathoibríoch',
+  'csv.transferAutoHint': 'Má tá an comhad agat cheana',
+  'csv.transferChoose': 'Roghnaigh CSV',
+  'csv.transferHelp': 'Conas an comhad a fháil ó {{source}}',
+  'csv.transferSave': 'Easpórtáil na seisiúin aclaíochta agus sábháil an CSV.',
+  'csv.transferBackupHint':
+    'Déantar cúltaca iomlán JSON a athchóiriú ar leithligh.',
+  'csv.transferMismatch':
+    'Roghnaíodh {{expected}}, aimsíodh {{actual}}. Seiceáil an fhormáid sula leanann tú ar aghaidh.',
+  'csv.transferUseDetected': 'Úsáid {{source}}',
+  'csv.transferHevyPath':
+    'Próifíl → Socruithe → Easpórtáil agus iompórtáil sonraí',
+  'csv.transferStrongPath': 'Socruithe → Easpórtáil sonraí (iOS / Android)',
+  'csv.transferWorkoutHistory': 'Stair aclaíochta',
   'csv.identityImport': 'Iompórtáil',
   'csv.identityVerified': 'Dúblaigh dheimhnithe',
   'csv.identityReady': 'Réidh le hiompórtáil',

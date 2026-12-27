@@ -1,4 +1,21 @@
 export default {
+  'csv.transferTitle': 'Mashg‘ulotlarni ko‘chirish',
+  'csv.transferStep': '{{total}} qadamdan {{step}}-qadam · Manba va fayl',
+  'csv.transferPrompt': 'Mashg‘ulot tarixingiz manbasini tanlang.',
+  'csv.transferAuto': 'Avtomatik aniqlash',
+  'csv.transferAutoHint': 'Fayl allaqachon sizda bo‘lsa',
+  'csv.transferChoose': 'CSV tanlash',
+  'csv.transferHelp': '{{source}} dan faylni qanday olish mumkin',
+  'csv.transferSave': 'Mashg‘ulotlarni eksport qiling va CSV faylini saqlang.',
+  'csv.transferBackupHint': 'To‘liq JSON zaxira nusxasi alohida tiklanadi.',
+  'csv.transferMismatch':
+    '{{expected}} tanlandi, {{actual}} aniqlandi. Davom etishdan oldin formatni tekshiring.',
+  'csv.transferUseDetected': '{{source}} dan foydalanish',
+  'csv.transferHevyPath':
+    'Profil → Sozlamalar → Ma’lumotlarni eksport va import qilish',
+  'csv.transferStrongPath':
+    'Sozlamalar → Ma’lumotlarni eksport qilish (iOS / Android)',
+  'csv.transferWorkoutHistory': 'Mashg‘ulotlar tarixi',
   'csv.identityImport': 'Import qilish',
   'csv.identityVerified': 'Tasdiqlangan takroriy yozuvlar',
   'csv.identityReady': 'Importga tayyor',

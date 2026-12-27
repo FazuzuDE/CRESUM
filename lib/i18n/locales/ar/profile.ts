@@ -1,4 +1,21 @@
 export default {
+  'csv.transferTitle': 'نقل التمارين',
+  'csv.transferStep': 'الخطوة {{step}} من {{total}} · المصدر والملف',
+  'csv.transferPrompt': 'اختر مصدر سجل تمارينك.',
+  'csv.transferAuto': 'اكتشاف تلقائي',
+  'csv.transferAutoHint': 'إذا كان الملف لديك بالفعل',
+  'csv.transferChoose': 'اختر CSV',
+  'csv.transferHelp': 'كيفية الحصول على الملف من {{source}}',
+  'csv.transferSave': 'صدّر التمارين واحفظ ملف CSV.',
+  'csv.transferBackupHint':
+    'تُستعاد النسخة الاحتياطية الكاملة بصيغة JSON بشكل منفصل.',
+  'csv.transferMismatch':
+    'تم اختيار {{expected}}، واكتشاف {{actual}}. راجع التنسيق قبل المتابعة.',
+  'csv.transferUseDetected': 'استخدم {{source}}',
+  'csv.transferHevyPath':
+    'الملف الشخصي ← الإعدادات ← تصدير البيانات واستيرادها',
+  'csv.transferStrongPath': 'الإعدادات ← تصدير البيانات (iOS / Android)',
+  'csv.transferWorkoutHistory': 'سجل التمارين',
   'csv.identityImport': 'استيراد',
   'csv.identityVerified': 'السجلات المكررة المؤكدة',
   'csv.identityReady': 'جاهزة للاستيراد',
