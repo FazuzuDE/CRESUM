@@ -63,8 +63,12 @@ this refusal before JSON parsing from invalid data and the 20 MiB file limit.
 The existing localized error presenter supplies the accurate message in all 75
 locale variants. No capacity, schema, layout, data-writing or archive-policy
 change. Both guards remain; the previous copy and local history are preserved.
-The heavy workload, boundary and locale presentation tests cover the distinction;
-physical memory and native device capacity remain separate. The new copy is
+The heavy workload, boundary and locale presentation tests cover the distinction.
+The mounted Profile backup screen additionally verifies a valid JSON replacement
+with whitespace above the processing ceiling (below the byte ceiling), clears
+stale import controls, distinguishes malformed input, and permits a later valid
+selection without an unintended import or restore. Physical memory and native
+device capacity remain separate. The new copy is
 reviewed against existing terminology, not native-speaker certified.
 
 ### C18-02 — Measurable usability before and after redesign
