@@ -5,12 +5,13 @@
 Base `3af7d6baa34899ccf213243b5dc6d90c8cf30d75` (0.6.57),
 [#657 exact PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52054167085)
 13/13, merged; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52056103634)
-pending at this checkpoint. Lead owns [#655](https://github.com/FazuzuDE/CRESUM/issues/655)
+passed 13/13, #653 closed. Lead owns [#655](https://github.com/FazuzuDE/CRESUM/issues/655)
 work/issue-655. The established synthetic 10k multi-set archive safely refuses
 above the processing guard, below the separate byte guard; old user message
 incorrectly said invalid input. Distinct typed code and 75 authored locale
 variants (existing Preview unchanged), no cap, schema or data-write change.
-57/57 domain and 12/12 mounted tests before rebase. Actual synthetic Expo Web
+76/76 focused tests on the exact rebased candidate, including mounted UI,
+backup files and automatic archive; i18n 4729/0, TypeScript and online Expo compatible. Actual synthetic Expo Web
 proof at 398/374/320 EN and 320 RU: failed replacement cleared stale controls,
 malformed file distinct, valid retry, same stored history. A scrolled preview
 formerly hid the RU error at y=-11; separate scroll keys plus one-time card
