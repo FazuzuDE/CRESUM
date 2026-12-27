@@ -5,6 +5,9 @@ import { AppButton } from './AppButton';
 import { AppPicker } from './AppPicker';
 import { WheelPickerSheet } from './WheelPickerSheet';
 
+import { WeightForm } from './ExerciseGym';
+import { useWeightUnits } from './WeightUnitsProvider';
+import type { LibraryExercise } from '@/lib/workout-model';
 import { GlassDialog } from './GlassDialog';
 import { ContentScrollView } from './ContentScrollView';
 import { useBackSwipeAction } from './BackSwipe';
@@ -25,6 +28,7 @@ import {
   gymNameTaken,
   gymSetting,
   type GymProfile,
+  type GymWeightEdit,
   type GymChange,
 } from '@/lib/gym-profiles';
 import { radius, spacing, typography } from '@/lib/theme';
@@ -35,7 +39,7 @@ const openingRows = new Map(
   [
     'barbell-bench-press',
     'machine-chest-press',
-    'lat-pulldown',
+    'lat-pulldown-wide-pronated-bar',
     'machine-shoulder-press',
     'leg-press',
     'leg-extension',
@@ -152,8 +156,10 @@ export function GymEditor({
     c = useAppColors();
   const [draft, setDraft] = useState(initial);
   const [group, setGroup] = useState<string>();
+  const { unit } = useWeightUnits();
+  const [edits, setEdits] = useState<GymWeightEdit[]>([]);
   const [note, setNote] = useState<{
-    id: string;
+    exercise: LibraryExercise;
     name: string;
     text: string;
   }>();
@@ -212,6 +218,7 @@ export function GymEditor({
     Keyboard.dismiss();
     if (
       initial.id &&
+      !edits.length &&
       draft.settings === initial.settings &&
       draft.equipment === initial.equipment &&
       draft.group === initial.group &&
@@ -222,6 +229,7 @@ export function GymEditor({
     }
     save({
       id: initial.id || undefined,
+      ...(edits.length ? { weightEdits: edits } : {}),
       save: {
         name,
         group: draft.group?.trim() || undefined,
@@ -427,7 +435,7 @@ export function GymEditor({
               onPress={() => {
                 Keyboard.dismiss();
                 setNote({
-                  id: item.id,
+                  exercise: item,
                   name: label,
                   text: gymSetting(draft, item.id) ?? '',
                 });
@@ -479,16 +487,59 @@ export function GymEditor({
             style={s.popup}
             contentContainerStyle={s.block}
           >
-            <Text style={s.name}>{note?.name ?? t('gym.group')}</Text>
             {note ? (
-              <Input
-                multiline
-                style={[s.input, s.note]}
-                value={note.text}
-                maxLength={gymSettingLimit}
-                accessibilityLabel={t('gym.setup')}
-                placeholder={t('gym.setupHint')}
-                onChangeText={(text) => setNote({ ...note, text })}
+              <View style={s.line}>
+                <ExerciseArtwork
+                  startOnly
+                  imageKey={note.exercise.imageKey}
+                  size={56}
+                />
+                <Text style={s.exerciseName}>{note.name}</Text>
+              </View>
+            ) : (
+              <Text style={s.name}>{t('gym.group')}</Text>
+            )}
+            {note ? (
+              <WeightForm
+                key={JSON.stringify([initial.id, note.exercise.id, unit])}
+                gym={initial}
+                exercise={note.exercise}
+                disabled={disabled}
+                editor={{
+                  pending: edits.find(
+                    (e) => e.exerciseId === note.exercise.id && e.unit === unit,
+                  )?.value,
+                  note: (
+                    <>
+                      <Text style={s.secondary}>{t('gym.setup')}</Text>
+                      <Input
+                        multiline
+                        style={[s.input, s.note]}
+                        value={note.text}
+                        maxLength={gymSettingLimit}
+                        accessibilityLabel={t('gym.setup')}
+                        placeholder={t('gym.setupHint')}
+                        onChangeText={(text) => setNote({ ...note, text })}
+                      />
+                    </>
+                  ),
+                  apply: (value) => {
+                    const exerciseId = note.exercise.id;
+                    if (value !== undefined)
+                      setEdits((current) => [
+                        ...current.filter(
+                          (e) => e.exerciseId !== exerciseId || e.unit !== unit,
+                        ),
+                        { exerciseId, unit, value },
+                      ]);
+                    const settings = { ...draft.settings };
+                    if (note.text.trim())
+                      settings[exerciseId] = note.text.trim();
+                    else delete settings[exerciseId];
+                    setDraft({ ...draft, settings });
+                    close();
+                  },
+                }}
               />
             ) : (
               <>
@@ -512,21 +563,15 @@ export function GymEditor({
                     }}
                   />
                 ))}
+                <AppButton
+                  title={t('common.done')}
+                  onPress={() => {
+                    setDraft({ ...draft, group: group?.trim() || undefined });
+                    close();
+                  }}
+                />
               </>
             )}
-            <AppButton
-              title={t('common.done')}
-              onPress={() => {
-                if (note) {
-                  const settings = { ...draft.settings };
-                  if (note.text.trim()) settings[note.id] = note.text.trim();
-                  else delete settings[note.id];
-                  setDraft({ ...draft, settings });
-                } else
-                  setDraft({ ...draft, group: group?.trim() || undefined });
-                close();
-              }}
-            />
             <AppButton
               secondary
               swipeBack
@@ -645,6 +690,7 @@ const useStyles = createThemedStyles((c) => ({
     ...typography.body,
     color: c.textPrimary,
   },
+  exerciseName: { ...typography.headline, color: c.textPrimary, flex: 1 },
   name: { ...typography.title1, color: c.textPrimary },
   search: {
     flexDirection: 'row',

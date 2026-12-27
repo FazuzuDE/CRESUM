@@ -278,3 +278,61 @@ it('renames by stable ID without replacing presets, notes, group or selected gym
     profiles: [second, { ...before, name: 'North1' }],
   });
 });
+
+it('commits only edited exercise units with the profile, keeping parent, other gym and active snapshot intact', async () => {
+  const { store } = await setup();
+  const exerciseId = 'lat-pulldown-wide-pronated-bar';
+  const parent = 'lat-pulldown';
+  expect(
+    await store.changeGyms({
+      save: north,
+      weightEdits: [
+        { exerciseId: parent, unit: 'kg', value: 10 },
+        { exerciseId, unit: 'lb', value: 15 },
+      ],
+    }),
+  ).toBe(true);
+  await store.changeGyms({ create: 'Other' });
+  const [first, other] = store.getSnapshot().data.gyms!.profiles;
+  expect(first.weights?.[parent]).toEqual({ kg: 10 });
+  await store.changeGyms({ select: first.id });
+  store.start(template);
+  await store.waitForPendingWrites();
+  const save = {
+    ...north,
+    name: 'North1',
+    settings: { ...north.settings, [exerciseId]: 'Seat 4' },
+  };
+  expect(
+    await store.changeGyms({
+      id: first.id,
+      save,
+      weightEdits: [
+        { exerciseId, unit: 'kg', value: 2.5 },
+        { exerciseId: bench, unit: 'kg', value: 0 },
+      ],
+    }),
+  ).toBe(false);
+  expect(store.getSnapshot().data.gyms!.profiles[0]).toEqual(first);
+  expect(
+    await store.changeGyms({
+      id: first.id,
+      save,
+      weightEdits: [{ exerciseId, unit: 'kg', value: 2.5 }],
+    }),
+  ).toBe(true);
+  await store.load();
+  const { gyms, activeWorkout } = store.getSnapshot().data;
+  expect(gyms).toEqual({
+    selectedId: first.id,
+    profiles: [
+      {
+        ...save,
+        id: first.id,
+        weights: { [parent]: { kg: 10 }, [exerciseId]: { kg: 2.5, lb: 15 } },
+      },
+      other,
+    ],
+  });
+  expect(activeWorkout?.gym).toEqual(first);
+});

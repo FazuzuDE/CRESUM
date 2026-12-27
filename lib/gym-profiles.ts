@@ -82,21 +82,23 @@ export function gymSetting(
 }
 
 export type GymWeight = WeightStep | PlateSetup;
+export type GymWeightEdit = {
+  exerciseId: string;
+  unit: WeightUnit;
+  value: GymWeight;
+};
 export type GymChange =
   | { select: string | undefined }
-  | { save: Omit<GymProfile, 'id' | 'weights'>; id?: string }
+  | {
+      save: Omit<GymProfile, 'id' | 'weights'>;
+      id?: string;
+      weightEdits?: GymWeightEdit[];
+    }
   | { remove: string }
   | { create: string }
   | { rename: string; name: string }
   | { move: string; to: number }
-  | {
-      weight: {
-        id: string;
-        exerciseId: string;
-        unit: WeightUnit;
-        value: GymWeight;
-      };
-    };
+  | { weight: GymWeightEdit & { id: string } };
 
 function validGymWeight(value: unknown, unit: WeightUnit) {
   if (typeof value === 'number')
@@ -225,11 +227,18 @@ export function editGyms(
       ? (profiles.find((g) => g.group && key(g.group) === key(requested))
           ?.group ?? requested)
       : undefined;
-    // The form does not own weights. Merge only editable fields by stable ID.
+    // Only explicit card edits can change weights. Never replay a form snapshot.
+    const edits = change.weightEdits ?? [];
+    const weights = { ...profiles.find((g) => g.id === id)?.weights };
+    for (const { exerciseId, unit, value } of edits) {
+      if (!textWithin(exerciseId, 160) || !validGymWeight(value, unit)) return;
+      weights[exerciseId] = { ...weights[exerciseId], [unit]: value };
+    }
     const gym = {
       id,
       name,
       ...('group' in change.save ? { group } : {}),
+      ...(edits.length ? { weights } : {}),
       equipment: change.save.equipment,
       settings: change.save.settings,
     };

@@ -13822,7 +13822,7 @@
   {
     "file": "components/GymEditor.tsx",
     "line": 38,
-    "text": "lat-pulldown",
+    "text": "lat-pulldown-wide-pronated-bar",
     "context": "StringLiteral/ArrayLiteralExpression/PropertyAccessExpression/CallExpression/NewExpression",
     "kind": "internal",
     "reason": "Exercise catalog ID for initial gym grid order. Visible names use catalogLabel."

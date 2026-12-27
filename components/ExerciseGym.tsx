@@ -1,3 +1,4 @@
+import { AppButton } from './AppButton';
 import { SlideConfirm } from './SlideConfirm';
 import {
   createContext,
@@ -637,22 +638,32 @@ export function ExerciseGym({ exercise }: { exercise: LibraryExercise }) {
     </View>
   );
 }
-function WeightForm({
+export function WeightForm({
   gym,
   exercise,
   save,
+  editor,
   disabled,
 }: {
   gym: GymProfile;
   exercise: LibraryExercise;
-  save: (value: GymWeight) => Promise<boolean>;
   disabled: boolean;
-}) {
+} & (
+  | { save: (value: GymWeight) => Promise<boolean>; editor?: never }
+  | {
+      save?: never;
+      editor: {
+        pending?: GymWeight;
+        note: React.ReactNode;
+        apply: (value?: GymWeight) => void;
+      };
+    }
+)) {
   const { unit, label } = useWeightUnits(),
     { t, locale } = useLocalization(),
     s = useStyles(),
     c = useAppColors();
-  const initial = gymWeight(gym, exercise.id, unit);
+  const initial = editor?.pending ?? gymWeight(gym, exercise.id, unit);
   const plate =
     initial && typeof initial === 'object' && 'bar' in initial
       ? initial
@@ -688,13 +699,17 @@ function WeightForm({
     : mode === 'step'
       ? amount > 0
       : validChain(levels);
+  const empty = isBar
+    ? !bar.trim() && pairs.every((v) => !v)
+    : !(mode === 'step' ? step : marks).trim();
+  const noteOnly = saved || (initial === undefined && empty);
+  const value = isBar
+    ? { bar: decimal(bar)!, pairs }
+    : mode === 'step'
+      ? amount
+      : levels;
   const submit = async () => {
-    if (!valid || disabled) return;
-    const value = isBar
-      ? { bar: decimal(bar)!, pairs }
-      : mode === 'step'
-        ? amount
-        : levels;
+    if (!valid || disabled || !save) return;
     if (await save(value)) {
       setSaved(true);
       Keyboard.dismiss();
@@ -820,15 +835,26 @@ function WeightForm({
           )}
         </>
       )}
-      <Pressable
-        accessibilityRole="button"
-        style={[s.btn, s.active, (!valid || disabled) && s.off]}
-        disabled={!valid || saved || disabled}
-        onPress={() => void submit()}
-      >
-        {saved && <Icon name="checkmark" size={18} color={c.accentText} />}
-        <Text style={s.link}>{saved ? t('gym.saved') : t('stack.save')}</Text>
-      </Pressable>
+      {editor ? (
+        <>
+          {editor.note}
+          <AppButton
+            title={t('common.done')}
+            disabled={disabled || (!noteOnly && !valid)}
+            onPress={() => editor.apply(noteOnly ? undefined : value)}
+          />
+        </>
+      ) : (
+        <Pressable
+          accessibilityRole="button"
+          style={[s.btn, s.active, (!valid || disabled) && s.off]}
+          disabled={!valid || saved || disabled}
+          onPress={() => void submit()}
+        >
+          {saved && <Icon name="checkmark" size={18} color={c.accentText} />}
+          <Text style={s.link}>{saved ? t('gym.saved') : t('stack.save')}</Text>
+        </Pressable>
+      )}
     </View>
   );
 }
