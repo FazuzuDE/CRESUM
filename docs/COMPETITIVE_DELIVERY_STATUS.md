@@ -26,7 +26,7 @@ requirements is not integration of their implementations.
   is integrated; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52039736915)
   passed 13/13, #644 closed. Foreground rest cue [#649](https://github.com/FazuzuDE/CRESUM/pull/649)
   merged with exact PR CI 13/13; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52043679383)
-  pending at this checkpoint. Lead owns #650 visual-source ZIP verification and
+  passed 13/13, #648 closed. Lead owns #650 visual-source ZIP verification and
   #646 separate identity review awaiting approved design.
   Agent B owns exercise actions/feedback [#641](https://github.com/FazuzuDE/CRESUM/issues/641).
   Recheck the live queue; no concurrent versioned work. A checkpoint is not integration.
