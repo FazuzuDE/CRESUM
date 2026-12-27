@@ -57,3 +57,13 @@ against actual Raw Russian captures; minor token/typography differences
 only, including the established swap icon and read-only safety copy. No
 physical device or store-release claim. Repeat exact versioned evidence
 before making the PR ready.
+
+## Exact integrated receipt
+
+[#668](https://github.com/FazuzuDE/CRESUM/pull/668) merged as
+`81da7998aa346dbe458be3b1d4562f956842ab2f` (0.6.68).
+[Exact PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52107799455)
+and [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52109176974)
+both passed 13/13. #667 closed. Exact stamped Web 107/107 matched the
+reviewed candidate; protected downstream 48/48 matched #663. Native/device
+and store acceptance remain separate.

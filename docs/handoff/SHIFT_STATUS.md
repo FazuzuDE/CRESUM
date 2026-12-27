@@ -1,5 +1,25 @@
 # CRESUM shift status
 
+## 2026-12-27 — Native gym host guard, isolated from #665
+
+[#668](https://github.com/FazuzuDE/CRESUM/pull/668) merged at
+`81da7998aa346dbe458be3b1d4562f956842ab2f` (0.6.68). Exact PR
+[52107799455](https://github.com/FazuzuDE/CRESUM/actions/runs/52107799455)
+and exact develop [52109176974](https://github.com/FazuzuDE/CRESUM/actions/runs/52109176974)
+both passed 13/13. #667 closed; 20 focused tests, 107/107 exact stamped Web
+comparison captures, 48/48 protected downstream captures unchanged from
+#663. Native acceptance remains separate. Owner approved a narrow crash
+guard only, Lead [#670](https://github.com/FazuzuDE/CRESUM/issues/670).
+Keep the existing native gesture recognizer; subscribe to DOM touch events
+only on web with callable listener methods. Agent B retains full #665 and
+separate #669; rebase after this exact develop control. No global
+confirmation, keyboard, layout, data, locale or dependency changes.
+The former DOM binding reproduced `node.addEventListener is not a function`
+on a native-like host; the isolated helper test failed before the platform
+and API checks, then passed. 17/17 targeted tests (including actual mounted
+picker, web registration/cleanup and existing gym/equipment regressions).
+Native device acceptance remains separate.
+
 ## 2026-12-27 — Guided source/file transfer
 
 [#666](https://github.com/FazuzuDE/CRESUM/pull/666) merged at
