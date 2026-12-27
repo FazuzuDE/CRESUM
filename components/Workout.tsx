@@ -52,7 +52,7 @@ import {
   Pressable,
   View,
 } from 'react-native';
-import * as Haptics from 'expo-haptics';
+import { successHaptic } from '@/lib/workout-feedback';
 import { GlassCard } from './GlassCard';
 import { AppButton } from './AppButton';
 import { Confirmation } from './Confirmation';
@@ -140,11 +140,7 @@ import { isSetComplete, WorkoutSession } from '@/lib/workout-model';
 import { volume } from '@/lib/workout-metrics';
 import { spacing } from '@/lib/theme';
 
-export const successHaptic = () => {
-  void Haptics.notificationAsync(
-    Haptics.NotificationFeedbackType.Success,
-  ).catch(() => {});
-};
+export { successHaptic } from '@/lib/workout-feedback';
 export function Workout({
   focusMode = false,
   onFocusModeChange,
@@ -345,22 +341,13 @@ export function Workout({
     if (!session?.id) return;
     let foreground =
       AppState.currentState == null || AppState.currentState === 'active';
-    let armed = false;
     const refresh = () => {
-      const time = Date.now();
-      setNow(time);
-      // Only a countdown observed in the foreground can play a haptic.
-      armed = foreground && deadline !== undefined && time < deadline;
+      setNow(Date.now());
     };
     refresh();
     const timer = setInterval(() => {
       if (!foreground) return;
-      const time = Date.now();
-      setNow(time);
-      if (armed && deadline !== undefined && time >= deadline) {
-        armed = false;
-        successHaptic();
-      }
+      setNow(Date.now());
     }, 1000);
     const subscription = AppState.addEventListener('change', (state) => {
       if (foreground === (state === 'active')) return;
