@@ -1,5 +1,20 @@
 # CRESUM shift status
 
+## 2026-12-27 — Portability workload and competitive delivery
+
+Verified base `067c42560f6cad3e767eaa7084fc6a1b592062f2`, version 0.6.42;
+[#642 PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52028868809)
+and [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52030755993)
+both 13/13. Issue #639 closed. Lead owns #643, the synthetic portability
+load regression and [43-ID delivery index](../COMPETITIVE_DELIVERY_STATUS.md).
+Focused rebased tests 45/45, TypeScript, scoped lint, formatting and i18n
+passed. Heavy full-backup refusal preserves the previous verified archive;
+native performance and capacity remain separate. Agent B retains #641.
+Lead #644 has a separate verified checkpoint `c1e7712ad5b04033f84368fce56462914acf61b8`
+for stale file actions and the actual web CSV identity regression; 29/29 focused tests,
+three web widths, not merged. Revalidate exact base and respective tests before
+publication; one numbered PR at a time, exact post-merge CI before the next.
+
 ## 2026-12-27 — C14-01 receipt persistence correction
 
 Lead (Agent A) • [#639](https://github.com/FazuzuDE/CRESUM/issues/639)
