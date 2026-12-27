@@ -478,3 +478,308 @@ it('preserves both native IDs in the same minute and skips exact reimports at ev
     );
   }
 });
+
+it('distinct external sessions in the same minute are not confirmed duplicates', async () => {
+  const csv = [
+    'Date,Workout Name,Duration,Exercise Name,Set Order,Weight,Reps',
+    '2026-07-15T09:52:01+02:00,Upper,45m,Bench Press (Barbell),1,100,8',
+    '2026-07-15T09:52:45+02:00,Upper,45m,Bench Press (Barbell),1,60,15',
+  ].join('\n');
+  const preview = previewWorkoutCsv(csv, []);
+  expect(preview.workouts).toHaveLength(2);
+  const review = csvImportReview(preview, [], new Map(), 'kg');
+  expect(review.duplicates).toBe(0);
+  expect(review.entries).toHaveLength(2);
+});
+
+it('a differing recorded workout sharing title and minute is not a confirmed duplicate', async () => {
+  const csv1 = [
+    'Date,Workout Name,Duration,Exercise Name,Set Order,Weight,Reps',
+    '2026-07-15T09:52:01+02:00,Upper,45m,Bench Press (Barbell),1,100,8',
+  ].join('\n');
+  const csv2 = csv1.replace('100,8', '60,15').replace('52:01', '52:45');
+  const one = csvImportReview(previewWorkoutCsv(csv1, []), [], new Map(), 'kg');
+  const history = (await finalizeCsvHistory(one.entries)).map((e) => e.workout);
+  const preview = previewWorkoutCsv(csv2, history);
+  expect(preview.workouts).toHaveLength(1);
+  const review = csvImportReview(preview, history, new Map(), 'kg');
+  expect(review.duplicates).toBe(0);
+  expect(review.entries).toHaveLength(1);
+});
+
+it('external workout numbers distinguish same-timestamp groups', async () => {
+  const csv = [
+    'Workout #,Date,Workout Name,Duration,Exercise Name,Set Order,Weight,Reps',
+    '1,2026-07-15T09:52:01+02:00,Upper,45m,Bench Press (Barbell),1,100,8',
+    '2,2026-07-15T09:52:01+02:00,Upper,45m,Bench Press (Barbell),1,60,15',
+  ].join('\n');
+  const preview = previewWorkoutCsv(csv, []);
+  expect(preview.workouts).toHaveLength(2);
+  const review = csvImportReview(preview, [], new Map(), 'kg');
+  expect(review.duplicates).toBe(0);
+  expect(review.entries).toHaveLength(2);
+});
+
+it('commit-stage recheck preserves independently finalized distinct CSV workouts', async () => {
+  const csv1 = [
+    'Date,Workout Name,Duration,Exercise Name,Set Order,Weight,Reps',
+    '2026-07-15T09:52:01+02:00,Upper,45m,Bench Press (Barbell),1,100,8',
+  ].join('\n');
+  const csv2 = csv1.replace('100,8', '60,15').replace('52:01', '52:45');
+  const entries = [];
+  for (const csv of [csv1, csv2]) {
+    const review = csvImportReview(
+      previewWorkoutCsv(csv, []),
+      [],
+      new Map(),
+      'kg',
+    );
+    entries.push(...(await finalizeCsvHistory(review.entries)));
+  }
+  expect(entries[0].workout.id).not.toBe(entries[1].workout.id);
+  let durable = JSON.stringify(emptyWorkoutState());
+  const store = new WorkoutStore(
+    new WorkoutRepository({
+      getItem: async () => durable,
+      setItem: async (_key, value) => {
+        durable = value;
+      },
+    }),
+  );
+  await store.load();
+  const result = await store.appendCsvHistory(entries);
+  expect(result).toEqual({ added: 2, duplicates: 0 });
+});
+
+it('same timestamp Strong groups survive commit and unchanged reimport', async () => {
+  const csv = [
+    'Workout #,Date,Workout Name,Duration,Exercise Name,Set Order,Weight,Reps',
+    '1,2026-07-15T09:52:01+02:00,Upper,45m,Bench Press (Barbell),1,100,8',
+    '2,2026-07-15T09:52:01+02:00,Upper,45m,Bench Press (Barbell),1,60,15',
+  ].join('\n');
+  const review = csvImportReview(
+    previewWorkoutCsv(csv, []),
+    [],
+    new Map(),
+    'kg',
+  );
+  const entries = await finalizeCsvHistory(review.entries);
+  expect(new Set(entries.map((e) => e.workout.id)).size).toBe(2);
+  let durable = JSON.stringify(emptyWorkoutState());
+  const store = new WorkoutStore(
+    new WorkoutRepository({
+      getItem: async () => durable,
+      setItem: async (_key, value) => {
+        durable = value;
+      },
+    }),
+  );
+  await store.load();
+  await expect(store.appendCsvHistory(entries)).resolves.toEqual({
+    added: 2,
+    duplicates: 0,
+  });
+  const history = store.getSnapshot().data.history;
+  expect(
+    csvImportReview(previewWorkoutCsv(csv, history), history, new Map(), 'kg')
+      .duplicates,
+  ).toBe(2);
+  await expect(store.appendCsvHistory(entries)).resolves.toEqual({
+    added: 0,
+    duplicates: 2,
+  });
+  const [header, first, second] = csv.split('\n');
+  const reordered = await finalizeCsvHistory(
+    csvImportReview(
+      previewWorkoutCsv([header, second, first].join('\n'), []),
+      [],
+      new Map(),
+      'kg',
+    ).entries,
+  );
+  expect(reordered.map((e) => e.workout.id).sort()).toEqual(
+    entries.map((e) => e.workout.id).sort(),
+  );
+});
+
+it('original legacy singleton is not duplicated when second group appears', async () => {
+  const header =
+    'Workout #,Date,Workout Name,Duration,Exercise Name,Set Order,Weight,Reps';
+  const first =
+    '1,2026-07-15T09:52:01+02:00,Upper,45m,Bench Press (Barbell),1,100,8';
+  const second =
+    '2,2026-07-15T09:52:01+02:00,Upper,45m,Bench Press (Barbell),1,60,15';
+  const old = await finalizeCsvHistory(
+    csvImportReview(
+      previewWorkoutCsv([header, first].join('\n'), []),
+      [],
+      new Map(),
+      'kg',
+    ).entries,
+  );
+  let durable = JSON.stringify({
+    ...emptyWorkoutState(),
+    history: old.map((e) => e.workout),
+  });
+  const store = new WorkoutStore(
+    new WorkoutRepository({
+      getItem: async () => durable,
+      setItem: async (_key, value) => {
+        durable = value;
+      },
+    }),
+  );
+  await store.load();
+  const history = store.getSnapshot().data.history;
+  const review = csvImportReview(
+    previewWorkoutCsv([header, first, second].join('\n'), history),
+    history,
+    new Map(),
+    'kg',
+  );
+  expect(review.duplicates).toBe(1);
+  expect(review.entries).toHaveLength(1);
+  await expect(
+    store.appendCsvHistory(await finalizeCsvHistory(review.entries)),
+  ).resolves.toEqual({ added: 1, duplicates: 0 });
+  expect(store.getSnapshot().data.history[0].id).toBe(old[0].workout.id);
+});
+
+it('one matching stored record cannot suppress multiple distinct file groups', async () => {
+  const header =
+    'Workout #,Date,Workout Name,Duration,Exercise Name,Set Order,Weight,Reps';
+  const first =
+    '1,2026-07-15T09:52:01+02:00,Upper,45m,Bench Press (Barbell),1,100,8';
+  const second = first.replace(/^1,/, '2,');
+  const original = await finalizeCsvHistory(
+    csvImportReview(
+      previewWorkoutCsv([header, first].join('\n'), []),
+      [],
+      new Map(),
+      'kg',
+    ).entries,
+  );
+  const history = original.map((e) => e.workout);
+  const review = csvImportReview(
+    previewWorkoutCsv([header, first, second].join('\n'), history),
+    history,
+    new Map(),
+    'kg',
+  );
+  expect(review.duplicates).toBe(1);
+  expect(review.entries).toHaveLength(1);
+  const all = await finalizeCsvHistory(
+    csvImportReview(
+      previewWorkoutCsv([header, first, second].join('\n'), []),
+      [],
+      new Map(),
+      'kg',
+    ).entries,
+  );
+  let durable = JSON.stringify({ ...emptyWorkoutState(), history });
+  const store = new WorkoutStore(
+    new WorkoutRepository({
+      getItem: async () => durable,
+      setItem: async (_key, value) => {
+        durable = value;
+      },
+    }),
+  );
+  await store.load();
+  await expect(store.appendCsvHistory(all)).rejects.toThrow(
+    'identified safely',
+  );
+  expect(store.getSnapshot().data.history).toHaveLength(1);
+  await expect(
+    store.appendCsvHistory(await finalizeCsvHistory(review.entries)),
+  ).resolves.toEqual({
+    added: 1,
+    duplicates: 0,
+  });
+  expect(store.getSnapshot().data.history).toHaveLength(2);
+});
+
+it('changed legacy record protects against importing both exact-time groups without review', async () => {
+  const header =
+    'Workout #,Date,Workout Name,Duration,Exercise Name,Set Order,Weight,Reps';
+  const first =
+    '1,2026-07-15T09:52:01+02:00,Upper,45m,Bench Press (Barbell),1,100,8';
+  const second =
+    '2,2026-07-15T09:52:01+02:00,Upper,45m,Bench Press (Barbell),1,60,15';
+  const old = await finalizeCsvHistory(
+    csvImportReview(
+      previewWorkoutCsv([header, first].join('\n'), []),
+      [],
+      new Map(),
+      'kg',
+    ).entries,
+  );
+  const edited = structuredClone(old[0].workout);
+  edited.exercises[0].sets[0].weight = '105';
+  let durable = JSON.stringify({ ...emptyWorkoutState(), history: [edited] });
+  const store = new WorkoutStore(
+    new WorkoutRepository({
+      getItem: async () => durable,
+      setItem: async (_key, value) => {
+        durable = value;
+      },
+    }),
+  );
+  await store.load();
+  const history = store.getSnapshot().data.history;
+  const review = csvImportReview(
+    previewWorkoutCsv([header, first, second].join('\n'), history),
+    history,
+    new Map(),
+    'kg',
+  );
+  const entries = await finalizeCsvHistory(review.entries);
+  await expect(store.appendCsvHistory(entries)).rejects.toThrow();
+  expect(store.getSnapshot().data.history).toHaveLength(1);
+  expect(store.getSnapshot().data.history[0].exercises[0].sets[0].weight).toBe(
+    '105',
+  );
+});
+
+it('legacy collision receipt is invalidated if factual history changes after review', async () => {
+  const header =
+    'Workout #,Date,Workout Name,Duration,Exercise Name,Set Order,Weight,Reps';
+  const first =
+    '1,2026-07-15T09:52:01+02:00,Upper,45m,Bench Press (Barbell),1,100,8';
+  const second =
+    '2,2026-07-15T09:52:01+02:00,Upper,45m,Bench Press (Barbell),1,60,15';
+  const old = await finalizeCsvHistory(
+    csvImportReview(
+      previewWorkoutCsv([header, first].join('\n'), []),
+      [],
+      new Map(),
+      'kg',
+    ).entries,
+  );
+  const history = old.map((e) => e.workout);
+  const review = csvImportReview(
+    previewWorkoutCsv([header, first, second].join('\n'), history),
+    history,
+    new Map(),
+    'kg',
+  );
+  const prepared = await finalizeCsvHistory(review.entries);
+  const changed = structuredClone(history[0]);
+  changed.exercises[0].sets[0].weight = '105';
+  let durable = JSON.stringify({ ...emptyWorkoutState(), history: [changed] });
+  const store = new WorkoutStore(
+    new WorkoutRepository({
+      getItem: async () => durable,
+      setItem: async (_key, value) => {
+        durable = value;
+      },
+    }),
+  );
+  await store.load();
+  const before = durable;
+  await expect(store.appendCsvHistory(prepared)).rejects.toThrow(
+    'identified safely',
+  );
+  expect(durable).toBe(before);
+  expect(store.getSnapshot().data.history).toHaveLength(1);
+});

@@ -876,6 +876,51 @@ export class WorkoutStore {
 
     // Recheck the live snapshot after confirmation and asynchronous ID creation.
     const index = csvHistoryIndex(data.history);
+    const existingIndex = entries.some(
+      ({ originalId }) => originalId === undefined,
+    )
+      ? csvHistoryIndex(data.history, true)
+      : undefined;
+    if (existingIndex) {
+      for (const { workout, originalId } of entries) {
+        if (existingIndex.hasId(workout.id))
+          existingIndex.reserveId(workout.id);
+        if (originalId !== undefined && existingIndex.hasId(originalId))
+          existingIndex.reserveId(originalId);
+      }
+    }
+    const aliases = new Set(
+      entries.flatMap(({ legacyAlias }) =>
+        legacyAlias ? [legacyAlias.id] : [],
+      ),
+    );
+    if (aliases.size) {
+      const bySource = new Map<string, WorkoutSession[]>();
+      for (const session of data.history) {
+        const id = csvSourceWorkoutId(session.id) ?? session.id;
+        if (!aliases.has(id)) continue;
+        const matches = bySource.get(id) ?? [];
+        matches.push(session);
+        bySource.set(id, matches);
+      }
+      for (const { workout, legacyAlias } of entries) {
+        if (!legacyAlias || existingIndex?.hasId(workout.id)) continue;
+        const candidates = bySource.get(legacyAlias.id);
+        if (!candidates?.length) continue;
+        const existing = candidates[0];
+        if (
+          candidates.length !== 1 ||
+          !legacyAlias.matched ||
+          existing.id !== legacyAlias.matched.id ||
+          JSON.stringify(readCompletedWorkout(existing)) !==
+            legacyAlias.matched.snapshot
+        )
+          throw Error(
+            'The previous imported workout cannot be identified safely. Review the matching workouts before importing.',
+          );
+        existingIndex?.reserveId(existing.id);
+      }
+    }
     const retiredIds = new Set(
       (data.csvUndoneWorkouts ?? []).map(({ id }) => id),
     );
@@ -886,7 +931,8 @@ export class WorkoutStore {
         (originalId !== undefined &&
           (originalId === data.activeWorkout?.id || index.hasId(originalId))) ||
         (originalId === undefined
-          ? index.has(workout.name, start, workout.id)
+          ? index.hasId(workout.id) ||
+            existingIndex?.takeMatchingFacts(workout, start)
           : index.hasId(workout.id))
       )
         continue;

@@ -86,6 +86,8 @@ function sourceGroups(workout: CsvWorkout) {
 
 type CsvHistoryDraft = {
   sourceKey: string;
+  legacySourceKey?: string;
+  legacyMatches?: readonly WorkoutSession[];
   originalId?: string;
   start: CsvWorkoutStart;
   session: Omit<WorkoutSession, 'id'>;
@@ -93,6 +95,8 @@ type CsvHistoryDraft = {
 
 export type CsvHistoryEntry = {
   originalId?: string;
+  // Transient review receipt; never persisted to workout data.
+  legacyAlias?: { id: string; matched?: { id: string; snapshot: string } };
   start: CsvWorkoutStart;
   workout: WorkoutSession;
 };
@@ -202,14 +206,23 @@ function workoutDraft(
     }
   }
   if (!exercises.length) return { skippedRows, needsUnit };
+  const sourceIdentity = [
+    1,
+    source,
+    csvNameKey(workout.title),
+    workout.start.wallTime,
+    workout.start.offsetMinutes,
+  ];
   const draft: CsvHistoryDraft = {
     sourceKey: JSON.stringify([
-      1,
-      source,
-      csvNameKey(workout.title),
-      workout.start.wallTime,
-      workout.start.offsetMinutes,
+      ...sourceIdentity,
+      ...(workout.externalSameStartGroup
+        ? [workout.externalGroupNumber ?? null]
+        : []),
     ]),
+    ...(workout.externalSameStartGroup
+      ? { legacySourceKey: JSON.stringify(sourceIdentity) }
+      : {}),
     start: workout.start,
     session: {
       templateId: 'csv-import',
@@ -282,10 +295,12 @@ export function csvImportReview(
   overrides: CsvExerciseChoices,
   fallbackUnit?: WeightUnit,
 ) {
-  const index = csvHistoryIndex(history);
+  const index = csvHistoryIndex(history, preview.source !== 'CRESUM');
   const choices = new Map(overrides);
   const names = new Map<string, string>();
   const entries: CsvHistoryDraft[] = [];
+  const legacyMatches = new Map<string, WorkoutSession[]>();
+  const historyById = new Map(history.map((entry) => [entry.id, entry]));
   let duplicates = 0;
   let skippedRows =
     preview.skippedRows ??
@@ -298,7 +313,7 @@ export function csvImportReview(
         ? index.hasId(nativeId) ||
           (workout.cresumImportId !== undefined &&
             index.hasId(workout.cresumImportId))
-        : index.has(workout.title, workout.start);
+        : false;
     if (duplicate) {
       duplicates++;
       continue;
@@ -329,12 +344,32 @@ export function csvImportReview(
       choices,
       fallbackUnit,
     );
+    const matchedHistoryId =
+      draft.draft &&
+      !draft.needsUnit &&
+      Array.from(groups.keys()).every((key) => choices.has(key))
+        ? index.takeMatchingFacts(draft.draft.session, draft.draft.start)
+        : undefined;
+    if (matchedHistoryId !== undefined && draft.draft) {
+      const match = historyById.get(matchedHistoryId);
+      const legacy = draft.draft.legacySourceKey;
+      if (match && legacy) {
+        const matches = legacyMatches.get(legacy) ?? [];
+        matches.push(match);
+        legacyMatches.set(legacy, matches);
+      }
+      duplicates++;
+      continue;
+    }
     skippedRows += draft.skippedRows;
     needsUnit ||= draft.needsUnit;
     if (draft.draft) {
       entries.push(draft.draft);
-      index.add({ ...draft.draft.session, id: draft.draft.sourceKey });
     }
+  }
+  for (const draft of entries) {
+    if (draft.legacySourceKey)
+      draft.legacyMatches = legacyMatches.get(draft.legacySourceKey);
   }
   const exercises = [...names].map(([key, name]) => ({
     key,
@@ -385,7 +420,30 @@ export async function finalizeCsvHistory(
             })),
           })),
         });
-        return { start: draft.start, workout, originalId: draft.originalId };
+        let legacyAlias: CsvHistoryEntry['legacyAlias'];
+        if (draft.legacySourceKey) {
+          const legacyId = await csvImportId(draft.legacySourceKey);
+          const match = draft.legacyMatches?.find(
+            ({ id }) => (csvSourceWorkoutId(id) ?? id) === legacyId,
+          );
+          legacyAlias = {
+            id: legacyId,
+            ...(match
+              ? {
+                  matched: {
+                    id: match.id,
+                    snapshot: JSON.stringify(readCompletedWorkout(match)),
+                  },
+                }
+              : {}),
+          };
+        }
+        return {
+          start: draft.start,
+          workout,
+          originalId: draft.originalId,
+          ...(legacyAlias ? { legacyAlias } : {}),
+        };
       }),
     );
     result.push(...batch);
