@@ -5,7 +5,7 @@
 Base `17e3eb94443b7bde3bc75f9d58ed2761e37e3e57` (0.6.52),
 [#652 PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52045643158)
 13/13, merged; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52047090719)
-pending at this checkpoint. #650 closes only after integrated control.
+passed 13/13 on the exact merge SHA; #650 closed.
 Visual-source verifier does not establish historical originals or remote
 Oracle archive. Lead owns [#651](https://github.com/FazuzuDE/CRESUM/issues/651)
 work/issue-651. Two red probes demonstrated false success after silent
@@ -14,10 +14,14 @@ Shared LayoutRepository serializes writes, preserves exact previous raw
 bytes or absence on verified recovery, accepts only exact target readback.
 Mounted Home and Raw Progress keep existing draft/error/retry on failure;
 no layout, schema, locale or workout data changes. Five focused suites
-72/72 on prior exact candidate; repeat on current base and CI. Physical
+72/72 on the current rebased candidate; config, TypeScript, scoped lint,
+formatting and version guard passed. Local fresh online Expo check hit an
+HTTP proxy timeout; full exact online PR CI remains mandatory. Physical
 storage/theme/accessibility remains separate. #646 provisional WIP
 `8e5f2603c6e5b742cc033dd9c53137d001e7fe53` (71/71) awaits design approval.
-Agent B retains #641. No concurrent numbered PR; exact previous integrated
+Agent B retains #641; #653 independent native automatic-backup byte
+verification is prepared separately (29/29 focused tests) and follows #651.
+No concurrent numbered PR; exact previous integrated
 CI required before next publication.
 
 ## 2026-12-27 — Visual-source archive verification

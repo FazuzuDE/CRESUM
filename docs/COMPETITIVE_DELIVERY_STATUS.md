@@ -28,7 +28,8 @@ requirements is not integration of their implementations.
   merged with exact PR CI 13/13; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52043679383)
   passed 13/13, #648 closed. Visual-source verifier [#652](https://github.com/FazuzuDE/CRESUM/pull/652)
   merged with exact PR 13/13; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52047090719)
-  pending at this checkpoint. Lead owns #651 widget write verification and
+  passed 13/13, #650 closed. Lead owns #651 widget write verification;
+  #653 native automatic-backup byte verification is queued separately, and
   #646 separate identity review awaiting approved design.
   Agent B owns exercise actions/feedback [#641](https://github.com/FazuzuDE/CRESUM/issues/641).
   Recheck the live queue; no concurrent versioned work. A checkpoint is not integration.
