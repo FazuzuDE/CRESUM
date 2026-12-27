@@ -20,10 +20,11 @@ requirements is not integration of their implementations.
 - Keep the single numbered PR queue; verify the exact previous merge SHA,
   existing mandatory CI, and all applicable visual/content/device gates.
 - C14-01 correction [#642](https://github.com/FazuzuDE/CRESUM/pull/642) is integrated; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52030755993) passed 13/13.
-  Agent A prepares the independent portability regression ([#643](https://github.com/FazuzuDE/CRESUM/issues/643))
-  while Agent B owns the exercise actions/feedback design and implementation
-  ([#641](https://github.com/FazuzuDE/CRESUM/issues/641)). Recheck the live queue;
-  no concurrent versioned work. Neither issue is proof of implementation.
+- Portability workload regression and this index [#645](https://github.com/FazuzuDE/CRESUM/pull/645)
+  are integrated; [exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52035296280)
+  passed 13/13. Lead continues the separate transfer fixes #644 and identity review #646.
+  Agent B owns exercise actions/feedback [#641](https://github.com/FazuzuDE/CRESUM/issues/641).
+  Recheck the live queue; no concurrent versioned work. A checkpoint is not integration.
 - Then finish P0 portability/quality and the physical regression matrix.
   C24-01 guided transfer and C22-02 program update need their applicable
   design approval before UI implementation. P1 follow-ups use existing
@@ -34,17 +35,17 @@ requirements is not integration of their implementations.
 
 ## P0 — Quality and portability
 
-| ID     | Verified evidence / remaining acceptance                                                                                                                                                                          |
-| ------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| C14-01 | #640 and corrective #642 merged; exact PR and develop CI 13/13. Receipt isolation and stale completion are covered. Live account/native acceptance separate.                                                      |
-| C18-01 | Existing mounted multi-year History/calendar/Progress tests; #643 adds CSV, notes and backup workload/guard evidence. Native performance remains open; heavy full backup capacity gap is documented.              |
-| C18-02 | #615 visual comparison tooling; #622/#632/#638 actual web captures. Comparable device action counts, time, frame rate and accessibility before/after remain open.                                                 |
-| C20-01 | Rest/audio contracts exist; real music, Bluetooth, locked/background iOS and Android audio route and volume acceptance are still open.                                                                            |
-| C20-02 | #603/#604/#624 cover expired auth, offline history, filters, charts and same-minute freshness. Complete the physical library, Live Activity and widget-migration matrix; no global completion claim.              |
-| C22-01 | #610/#611 and V11 tests cover gesture/entry effects; verify actual saved sound, haptic and notification behavior across relaunch, permissions, theme and update on devices.                                       |
-| C24-01 | Existing import/review/duplicate protection and backup; #644 checkpoint fixes stale file actions and web CSV identity, not merged. Guided transfer UX and native file acceptance remain. Reuse #643 fixtures.     |
-| C26-01 | #641 reserved for technique/artwork feedback and exercise actions. Verify exact visible variant/phase, optional diagnostics, privacy and approved rendered design. Do not duplicate feedback flow.                |
-| C26-02 | #635 verifies staged backup/CSV bytes and feedback ZIP inventory/content. #643 exercises large archive safe refusal; visual-source archive completeness and heavy native capacity are separate outstanding gates. |
+| ID     | Verified evidence / remaining acceptance                                                                                                                                                                                   |
+| ------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| C14-01 | #640 and corrective #642 merged; exact PR and develop CI 13/13. Receipt isolation and stale completion are covered. Live account/native acceptance separate.                                                               |
+| C18-01 | Existing mounted History/calendar/Progress tests; #645 merged with CSV, notes and backup workload/guard evidence, exact PR/develop CI 13/13. Native performance and heavy full backup capacity remain open.                |
+| C18-02 | #615 visual comparison tooling; #622/#632/#638 actual web captures. Comparable device action counts, time, frame rate and accessibility before/after remain open.                                                          |
+| C20-01 | Rest/audio contracts exist; real music, Bluetooth, locked/background iOS and Android audio route and volume acceptance are still open.                                                                                     |
+| C20-02 | #603/#604/#624 cover expired auth, offline history, filters, charts and same-minute freshness. Complete the physical library, Live Activity and widget-migration matrix; no global completion claim.                       |
+| C22-01 | #610/#611 and V11 tests cover gesture/entry effects; verify actual saved sound, haptic and notification behavior across relaunch, permissions, theme and update on devices.                                                |
+| C24-01 | Existing import/review/backup; #644 corrects stale file actions and web CSV identity (34 focused tests and three web widths). #646 is separate WIP awaiting visual approval. Guided transfer and native acceptance remain. |
+| C26-01 | #641 reserved for technique/artwork feedback and exercise actions. Verify exact visible variant/phase, optional diagnostics, privacy and approved rendered design. Do not duplicate feedback flow.                         |
+| C26-02 | #635 verifies staged backup/CSV and feedback ZIP integrity. #645 merged large-archive safe-refusal regression; visual-source archive completeness and heavy native capacity remain separate.                               |
 
 ## P1 — Planning, precise logging and UI
 
@@ -60,7 +61,7 @@ requirements is not integration of their implementations.
 | C22-03 | #605 verifies bilateral load and CSV; #613 one bilateral repetition widget. Explicit per-hand/combined load basis and compatible comparisons remain; preserve legacy scalar history.                                 |
 | C22-04 | Existing progression requirements and exact weight editor provide foundation. Verify fatigue/RIR/failed-set recommendations and equipment step limits; never silently change records.                                |
 | C22-05 | #606 verified independent formatted exercise/program notes and safe explicit links; no automatic playback/network fetch. Retain regression coverage; native link behavior remains separate.                          |
-| C24-02 | Existing CSV duplicate protection only, not a general History merge. Review candidate identity, explicit differences, reversible atomic merge, sync and undo before editing history.                                 |
+| C24-02 | Existing CSV duplicate protection; #646 provisional legacy CSV group ambiguity and explicit separate import (not merged). General History merge still requires reviewed identity, atomic undo and sync contract.     |
 | C24-03 | Existing program equipment compatibility and exercise alternatives. Review temporary environment without changing the saved program, excluded equipment or prior records.                                            |
 | C24-04 | Existing global units and V11 equipment scales; optional per-gym/exercise unit preference and preservation of entered unit/loading semantics remain; coordinate with #641.                                           |
 | C24-05 | Raw V11 irregular ranges/plate chains/manual off-grid steps foundation (#578/#583/#638). Review exact adjustable dumbbells and verified transmission ratios; no guessed coefficients.                                |

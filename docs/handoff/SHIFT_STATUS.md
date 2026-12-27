@@ -1,5 +1,25 @@
 # CRESUM shift status
 
+## 2026-12-27 — C24-01 transfer safety
+
+Verified base `290af6db3c01d98d63ed17f72fcec31c547682f9` (0.6.45),
+[#645 PR CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52033215297) and
+[exact develop CI](https://github.com/FazuzuDE/CRESUM/actions/runs/52035296280)
+both 13/13; #643 closed. Lead owns #644, stale file actions, truthful CSV
+results, and Web CSV identity parity, with 34/34 focused tests, TypeScript,
+scoped lint, formatting, i18n and version guard. Fresh actual Expo Web
+comparison at 320/374/398 Raw en-US: valid file previews 6/6 pixel identical,
+invalid replacements remove stale actions, real CSV import and Undo reachable,
+no candidate page errors. Native file handling separate. The local online
+Expo check hit an HTTP proxy timeout; full online CI remains mandatory.
+
+Separate [#646](https://github.com/FazuzuDE/CRESUM/issues/646) WIP checkpoint
+`66d9e6990e8740034a2a60a31251cd41ec84be85`: 27/27 focused tests for
+CSV group identity, legacy ambiguity and explicit reviewed selections.
+Private concept awaits owner approval; no production UI or new locale labels
+and no approval inferred. Do not mix this into #644. Agent B retains #641.
+Single versioned PR gate and exact develop CI apply before the next PR.
+
 ## 2026-12-27 — Portability workload and competitive delivery
 
 Verified base `067c42560f6cad3e767eaa7084fc6a1b592062f2`, version 0.6.42;
